@@ -1497,7 +1497,7 @@
       "id": "weg-ueber-die-berge",
       "sign": "plan",
       "from": "die-alpen-warten +6.3",
-      "to": "die-alpen-warten +12.59",
+      "to": "die-alpen-warten +10.35",
       "way": [
         [
           50114,
@@ -1525,7 +1525,7 @@
       "facts": [
         "pass-hard-not-impossible"
       ],
-      "assume": "Which pass is disputed; the way is the one the army takes in the look ahead (was-noch-kommt), chosen."
+      "assume": "Which pass is disputed; the way is the one the army takes in the look ahead (die-berge), chosen."
     },
     {
       "id": "die-frage",

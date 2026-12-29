@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "script": "rhone-uebergang",
+  "script": "rhone-uebergang-b",
   "episode": "ueber-die-alpen",
-  "version": 10,
+  "version": 11,
   "fidelity": "animatic",
   "scene": "rhone-uebergang",
   "changes": [
@@ -57,6 +57,13 @@
       "version": 10,
       "what": "The whole Rhône half of episode 4 (Script lane PR 286, #284; 44 beats, about 9 minutes): a cold open in the boats, the title, a recap on the campaign map (oath, Saguntum, the march), and after the crossing the Numidians, the envoys, the speech, the horsemen's skirmish, Scipio coming, the choice, the elephants on rafts, Scipio three days late, the brothers parting, the march towards the Alps. 27 new cards; the other cards' stills move with the new timing. The same pictures play in film cut 4. Not built where the see lines ask: a day counter, a ghosted replay of Livy's other story, a dotted line over the Alps from the envoys, a plan arrow (#222).",
       "answers": []
+    },
+    {
+      "version": 11,
+      "what": "The storyteller script (#375, script rhone-uebergang-b, 50 beats, about 9 min 36 s), told in the recorded voice's own time. Nine new cards: das-ufer, die-berge, der-feldherr, die-zahl, das-dilemma, die-reiter, geteilt, zwei-uhren, leeres-ufer; gone with their beats: was-noch-kommt, die-frage, geschrei (its close picture now ends ueberfahrt). The campaign map stands still in fixed views and speaks in signs instead of captions (the owner, 29 Dec); captions that only repeat the voice are gone. Placements are those of the rule that nobody stands where nobody can stand. Two elephants now really fall into the river. The same pictures play in the film cut of 29 Dec. Not built where the see lines ask: Livy's other elephant story as a ghosted replay, the elephants following the army north, gift marks along the way through Gaul, a dotted line from the envoys over the Alps.",
+      "answers": [
+        375
+      ]
     }
   ],
   "approved": null,
@@ -64,17 +71,17 @@
     "stages": [
       {
         "stage": "campaign",
-        "beats": "was-noch-kommt, titel to der-aufbruch, der-fluss (first 5 s), rom (first 6.5 s), zum-ersten-mal, die-brueder, die-alpen-warten",
+        "beats": "die-berge, titel to rom (der-fluss until the cut to the river), zum-ersten-mal, die-brueder, die-alpen-warten",
         "why": "Every episode gets time on the campaign map (owner, 8 Dec): the recap, Scipio's way, the march through Gaul, the brothers, the Alps ahead"
       },
       {
         "stage": "rhone",
-        "beats": "die-frage-der-folge, rom (after 6.5 s) and rom-sucht, gefecht to warum-nicht-hier, nicht-folgen",
+        "beats": "die-frage-der-folge, rom-sucht, die-reiter, geteilt, scipio-kommt to warum-nicht-hier, zwei-uhren, leeres-ufer, nicht-folgen",
         "why": "Everything between the crossing and the sea (and east to the Alps), outside the 20 m crossing stage (scene rhone-uebergang-muendung)"
       },
       {
         "stage": "rhone-crossing",
-        "beats": "everything else; the close ups (auf-dem-fluss, the crossing, the elephants' rafts) as scene rhone-uebergang-nah",
+        "beats": "everything else; the close ups (auf-dem-fluss, das-ufer, the end of ueberfahrt, the elephants on rafts) as scene rhone-uebergang-nah",
         "why": "The river with its real banks (owner, 9 Dec)"
       }
     ],
@@ -98,10 +105,10 @@
   "beats": [
     {
       "id": "auf-dem-fluss",
-      "made_from": "f65a799a39f9",
+      "made_from": "888f09dbc999",
       "stage": "rhone-crossing",
       "scene": "rhone-uebergang-nah",
-      "still": 10.3,
+      "still": 5.7,
       "camera": {
         "start": "The crossing close up, 5.4 km",
         "end": "Drifting in to 4.8 km",
@@ -192,10 +199,66 @@
       "changed_in": 10
     },
     {
-      "id": "wer-da-uebersetzt",
-      "made_from": "d772ab105d2b",
+      "id": "das-ufer",
+      "made_from": "29f9fff46c26",
       "stage": "rhone-crossing",
-      "still": 21,
+      "scene": "rhone-uebergang-nah",
+      "still": 12.5,
+      "camera": {
+        "start": "The boats midstream, 4.2 km",
+        "end": "The far bank, 3.4 km",
+        "why": "The danger the voice names is over there"
+      },
+      "happens": "The view leaves the boats and settles on the far bank, where the Gallic line stands at the water's edge.",
+      "layers": [
+        "ground",
+        "land",
+        "rivers",
+        "woods",
+        "light",
+        "paper",
+        "counters"
+      ],
+      "cast": [
+        {
+          "id": "gallier",
+          "element": "counter.foot",
+          "side": "gauls",
+          "for": "volcae",
+          "do": [
+            "move"
+          ],
+          "where": "East bank, at the water",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "unknown",
+        "sure": "assumed"
+      },
+      "effects": [],
+      "words": [],
+      "sound": "Shouting from the far bank",
+      "sources": [
+        {
+          "element": "Armed men shouting on the far bank",
+          "tag": "fact",
+          "facts": [
+            "shouting-on-both-banks",
+            "volcae-hold-the-far-bank"
+          ]
+        }
+      ],
+      "changed_in": 11
+    },
+    {
+      "id": "wer-da-uebersetzt",
+      "made_from": "8900f408a42b",
+      "stage": "rhone-crossing",
+      "still": 20.7,
       "camera": {
         "start": "The crossing, 14 km",
         "end": "Held",
@@ -264,17 +327,17 @@
       "changed_in": 10
     },
     {
-      "id": "was-noch-kommt",
-      "made_from": "abbade3cdf08",
+      "id": "die-berge",
+      "made_from": "07314431b95a",
       "stage": "campaign",
       "scene": "rhone-uebergang-karte",
-      "still": 35.6,
+      "still": 26,
       "camera": {
         "start": "The Rhône to the Alps, 600 km",
-        "end": "Pushed in to 520 km",
-        "why": "A look ahead: the river is only the first obstacle"
+        "end": "Held",
+        "why": "One of the fixed views of the campaign map: the river is only the first obstacle"
       },
-      "happens": "A gold line runs from the river over the Alps to the plain of the Po; '15 Tage' appears in the mountains and 'fast die Hälfte verloren' beyond them.",
+      "happens": "A line runs from the river over the Alps and the army sets out along it; a card says '15 Tage, bis die Alpen ihn freigeben'. No numbers of losses here: that is the next half's surprise.",
       "layers": [
         "ground",
         "rivers",
@@ -292,9 +355,9 @@
           "side": "carthage",
           "for": "carthaginian-army",
           "do": [
-            "appear"
+            "move"
           ],
-          "where": "West bank at the crossing",
+          "where": "From the crossing towards the mountains",
           "facts": [
             "rhone-crossing-place"
           ]
@@ -306,11 +369,10 @@
         "sure": "assumed"
       },
       "effects": [
-        "Highlight: the way over the Alps (drawn by the studio; the pass is disputed and not named)"
+        "Highlight: the way over the Alps"
       ],
       "words": [
-        "Label: '15 Tage'",
-        "Label: 'fast die Hälfte verloren'"
+        "Sign: 'Tage, bis die Alpen ihn freigeben'"
       ],
       "sources": [
         {
@@ -321,26 +383,19 @@
           ]
         },
         {
-          "element": "Nearly half lost",
-          "tag": "fact",
-          "facts": [
-            "army-at-the-rhone"
-          ]
-        },
-        {
           "element": "The way over the mountains",
           "tag": "invented",
           "why": "Which pass is disputed; the line says only 'over the mountains'"
         }
       ],
-      "changed_in": 10
+      "changed_in": 11
     },
     {
       "id": "die-frage-der-folge",
-      "made_from": "65a63869df1b",
+      "made_from": "03393ef3639e",
       "stage": "rhone",
       "scene": "rhone-uebergang-muendung",
-      "still": 48.6,
+      "still": 33.6,
       "camera": {
         "start": "Crossing to the sea, 110 km",
         "end": "Held",
@@ -418,11 +473,11 @@
       "made_from": "331c591c6bc3",
       "stage": "campaign",
       "scene": "rhone-uebergang-karte",
-      "still": 54.4,
+      "still": 37.4,
       "camera": {
-        "start": "The whole campaign map, 2,400 km",
+        "start": "A fixed view of the campaign map",
         "end": "Held",
-        "why": "The title over the war's whole ground"
+        "why": "The camera stands still on the campaign map (owner, 29 Dec); the title over the war's whole ground"
       },
       "happens": "The realms of 218 BC fade in and the title card 'Folge 4 · Über Rhône und Alpen' appears.",
       "layers": [
@@ -474,20 +529,20 @@
           "why": "A title"
         }
       ],
-      "changed_in": 10
+      "changed_in": 11
     },
     {
       "id": "der-schwur",
-      "made_from": "577869ca4101",
+      "made_from": "0fa4c8c8de25",
       "stage": "campaign",
       "scene": "rhone-uebergang-karte",
-      "still": 63.2,
+      "still": 50.5,
       "camera": {
-        "start": "Spain and Africa, 1,500 km",
+        "start": "A fixed view of the campaign map",
         "end": "Held",
-        "why": "Where the story starts: a boy's oath"
+        "why": "The camera stands still on the campaign map (owner, 29 Dec); where the story starts: a boy's oath"
       },
-      "happens": "A small flame burns at Carthage; the word 'Schwur' appears beside it.",
+      "happens": "A small flame burns at Carthage; a bubble gives the boy's oath in short: 'Roms Freund? Niemals!'",
       "layers": [
         "ground",
         "rivers",
@@ -520,7 +575,7 @@
       },
       "effects": [],
       "words": [
-        "Label: 'Schwur'"
+        "Sign: 'Roms Freund? Niemals!'"
       ],
       "sources": [
         {
@@ -536,18 +591,80 @@
           "why": "The sources do not say where the sacrifice was; Hamilcar set out from Carthage"
         }
       ],
-      "changed_in": 10
+      "changed_in": 11
+    },
+    {
+      "id": "der-feldherr",
+      "made_from": "6fc8896c6012",
+      "stage": "campaign",
+      "scene": "rhone-uebergang-karte",
+      "still": 56.5,
+      "camera": {
+        "start": "The western Mediterranean, the fixed view of the recap",
+        "end": "Held",
+        "why": "Spain and Carthage in one picture: the army chooses, the city agrees"
+      },
+      "happens": "Hannibal's army gathers in Spain and his card comes up; a light answers at Carthage.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "realms",
+        "light",
+        "paper",
+        "counters",
+        "words"
+      ],
+      "cast": [
+        {
+          "id": "heer-spanien",
+          "element": "counter.column",
+          "side": "carthage",
+          "for": "carthaginian-army",
+          "do": [
+            "appear"
+          ],
+          "where": "In the south of Spain, at New Carthage",
+          "facts": [
+            "army-elects-hannibal"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "unknown",
+        "sure": "assumed"
+      },
+      "effects": [],
+      "words": [
+        "Sign: 'Hannibal'"
+      ],
+      "sources": [
+        {
+          "element": "The army chooses Hannibal, Carthage confirms him",
+          "tag": "fact",
+          "facts": [
+            "army-elects-hannibal"
+          ]
+        },
+        {
+          "element": "Where the army stood when it chose him",
+          "tag": "invented",
+          "why": "No source used here names the place"
+        }
+      ],
+      "changed_in": 11
     },
     {
       "id": "sagunt",
-      "made_from": "0c83ddf271c9",
+      "made_from": "ab33f606b7f8",
       "stage": "campaign",
       "scene": "rhone-uebergang-karte",
-      "still": 80.3,
+      "still": 73.8,
       "camera": {
-        "start": "Saguntum, 600 km",
-        "end": "To Carthage, 600 km",
-        "why": "The cause of the war in two places"
+        "start": "A fixed view of the campaign map",
+        "end": "Held",
+        "why": "The camera stands still on the campaign map (owner, 29 Dec); the cause of the war in two places"
       },
       "happens": "A flash strikes Saguntum ('8 Monate Belagerung'); the view moves to Carthage, a Roman envoy counter comes before the council, and Rome's and Carthage's realms are lifted against the rest.",
       "layers": [
@@ -626,20 +743,20 @@
           ]
         }
       ],
-      "changed_in": 10
+      "changed_in": 11
     },
     {
       "id": "der-aufbruch",
-      "made_from": "ade109274de7",
+      "made_from": "cade2aecc01b",
       "stage": "campaign",
       "scene": "rhone-uebergang-karte",
-      "still": 97.3,
+      "still": 86,
       "camera": {
-        "start": "Spain, 1,100 km",
-        "end": "Held, then the dive to the Rhône",
-        "why": "The whole march to the river in one sentence"
+        "start": "A fixed view of the campaign map",
+        "end": "Held",
+        "why": "The camera stands still on the campaign map (owner, 29 Dec); the whole march to the river in one sentence"
       },
-      "happens": "A gold line draws itself from New Carthage over the Ebro and the Pyrenees to the Rhône; the army's column is seen setting out, at the Ebro ('90.000 zu Fuß · 12.000 Reiter') and after the Pyrenees ('50.000 · 9.000').",
+      "happens": "Hannibal's army sets out in Spain with 90,000 foot and 12,000 horse beside it, marches over the Ebro and on to the Pyrenees.",
       "layers": [
         "ground",
         "rivers",
@@ -677,8 +794,8 @@
         "Highlight: the way from New Carthage to the Rhône (drawn by the studio)"
       ],
       "words": [
-        "Label: '90.000 zu Fuß · 12.000 Reiter'",
-        "Label: '50.000 zu Fuß · 9.000 Reiter'"
+        "Caption: '1 Figur = 250 Mann'",
+        "Label: '90.000 zu Fuß · 12.000 Reiter'"
       ],
       "sources": [
         {
@@ -701,19 +818,88 @@
           "why": "No source gives it"
         }
       ],
-      "changed_in": 10
+      "changed_in": 11
+    },
+    {
+      "id": "die-zahl",
+      "made_from": "104f9d5eb644",
+      "stage": "campaign",
+      "scene": "rhone-uebergang-karte",
+      "still": 104,
+      "camera": {
+        "start": "Spain to the Rhône, the fixed view of the march",
+        "end": "Held",
+        "why": "The loss and the way in one picture"
+      },
+      "happens": "At the Pyrenees the army shrinks before the viewer's eyes: one part stays north of the Ebro, one walks home, the rest sinks into the ground. Then the smaller army marches on to the Rhône.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "realms",
+        "light",
+        "paper",
+        "counters",
+        "words"
+      ],
+      "cast": [
+        {
+          "id": "heer",
+          "element": "counter.column",
+          "side": "carthage",
+          "for": "carthaginian-army",
+          "do": [
+            "move"
+          ],
+          "where": "Pyrenees, then through southern Gaul",
+          "facts": [
+            "rhone-crossing-place"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "unknown",
+        "sure": "assumed"
+      },
+      "effects": [],
+      "words": [
+        "Label: '50.000 zu Fuß · 9.000 Reiter'"
+      ],
+      "sources": [
+        {
+          "element": "50,000 foot and 9,000 horse over the Pyrenees",
+          "tag": "fact",
+          "facts": [
+            "army-over-the-pyrenees"
+          ]
+        },
+        {
+          "element": "As many left with Hanno as sent home",
+          "tag": "fact",
+          "facts": [
+            "polybius-sent-home-by-design"
+          ]
+        },
+        {
+          "element": "Where the men stand, their way home, and the rest sinking into the ground",
+          "tag": "invented",
+          "why": "Polybius does not say what became of the rest"
+        }
+      ],
+      "changed_in": 11
     },
     {
       "id": "der-fluss",
-      "made_from": "9261f7f2a344",
+      "made_from": "9e8b4caeac5e",
       "stage": "rhone-crossing",
-      "still": 111.7,
+      "still": 129.9,
       "camera": {
         "start": "Campaign map: the western Mediterranean in 218 BC, 2,400 km, down to the lower Rhône, 520 km; cut to the Rhône stage, 110 km",
         "end": "The reckoned crossing, 40 km",
         "why": "Reveal: from the sea to the place four days up the river, so the viewer sees the distance before the voice gives it"
       },
-      "happens": "Hannibal's army (one counter) comes in from the west-southwest and halts on the west bank at the reckoned crossing.",
+      "happens": "The smaller army comes to the Rhône; then the picture cuts to the river, where it halts on the west bank at the reckoned crossing.",
       "layers": [
         "ground",
         "rivers",
@@ -766,8 +952,9 @@
         "highlight: the Rhône glows along its course"
       ],
       "words": [
+        "Label: 'Rhodanus'",
         "Caption: 'gerechnet: etwa 4 Tagesmärsche vom Meer'",
-        "Label at the place: 'Übergang · gerechnet, kein Ort überliefert'"
+        "Label: 'Übergang · gerechnet, kein Ort überliefert'"
       ],
       "sources": [
         {
@@ -792,24 +979,25 @@
           "why": "Today's river drawn from today's heights: below Arles the delta is not the river of 218 BC"
         }
       ],
-      "changed_in": 10,
       "also": {
         "scene": "rhone-uebergang-karte",
         "still": 105.3,
         "why": "The opening on the campaign map (first 5 s), before the cut to the Rhône stage"
-      }
+      },
+      "changed_in": 11
     },
     {
       "id": "rom",
-      "made_from": "7b50c2b507bd",
-      "stage": "rhone",
-      "still": 123.3,
+      "made_from": "fb885c6bed16",
+      "stage": "campaign",
+      "scene": "rhone-uebergang-karte",
+      "still": 140.5,
       "camera": {
-        "start": "Campaign map: the Ligurian coast from Pisae to the Rhône, 760 km; cut to the Rhône stage at the mouth, 95 km",
-        "end": "Coast and crossing together, 95 km",
-        "why": "Compare: Scipio's landing and Hannibal's army in one picture, so 'far away' is seen to be wrong"
+        "start": "A fixed view of the campaign map",
+        "end": "Held",
+        "why": "The camera stands still on the campaign map (owner, 29 Dec); compare: Scipio's landing and Hannibal's army in one picture, so 'far away' is seen to be wrong"
       },
-      "happens": "Five ships (props) come along today's coast from the east; one Roman counter goes ashore at the drawn mouth of the Rhône.",
+      "happens": "Scipio's ships come along the coast and his men stand ashore near Massalia; his card comes up, then his thought: 'Hannibal? Der ist noch weit.' Hannibal's army stands in the same picture.",
       "layers": [
         "ground",
         "rivers",
@@ -903,7 +1091,9 @@
       },
       "effects": [],
       "words": [
-        "Label: 'Rhônemündung heute'"
+        "Label: 'Pisae'",
+        "Sign: 'Publius Cornelius Scipio'",
+        "Sign: 'Hannibal? Der ist noch weit.'"
       ],
       "sources": [
         {
@@ -926,26 +1116,25 @@
           "why": "Today's coast and the drawn river's end; the Massaliote mouth of 218 BC is not drawn"
         }
       ],
-      "changed_in": 10,
       "also": {
         "scene": "rhone-uebergang-karte",
         "still": 116,
         "why": "Scipio's fleet along the coast from Pisae on the campaign map, Rome lifted by the spotlight at 'Und Rom?' (first 6.5 s)"
       },
-      "scene": "rhone-uebergang-muendung"
+      "changed_in": 11
     },
     {
       "id": "rom-sucht",
-      "made_from": "b58e621e496c",
+      "made_from": "68043152fead",
       "stage": "rhone",
       "scene": "rhone-uebergang-muendung",
-      "still": 135.2,
+      "still": 143.2,
       "camera": {
         "start": "The river mouth, 100 km",
         "end": "The same, held",
         "why": "Rome's first move towards Hannibal, small in a wide land: they are still far apart"
       },
-      "happens": "From the Roman counter at the mouth, one Roman horse counter sets off north along the river towards Hannibal's crossing, and is still far from it at the end.",
+      "happens": "A letter runs from the crossing down to the mouth: 'Er ist schon da!' Then one Roman body of horse sets off north along the river, and is still far from the crossing at the end.",
       "layers": [
         "ground",
         "land",
@@ -1022,7 +1211,9 @@
         "sure": "assumed"
       },
       "effects": [],
-      "words": [],
+      "words": [
+        "Sign: 'Er ist schon da!'"
+      ],
       "sources": [
         {
           "element": "Three hundred picked horsemen sent out",
@@ -1038,13 +1229,13 @@
           "why": "No source gives the riders' road; the counter only shows the direction"
         }
       ],
-      "changed_in": 10
+      "changed_in": 11
     },
     {
       "id": "boote",
-      "made_from": "256fa71eb07f",
+      "made_from": "4ceb8c2b932a",
       "stage": "rhone-crossing",
-      "still": 148.3,
+      "still": 162.8,
       "camera": {
         "start": "Coast and crossing, 95 km",
         "end": "The crossing, 22 km",
@@ -1110,7 +1301,8 @@
       },
       "effects": [],
       "words": [
-        "Date scroll: '1. Tag', then '2. Tag'"
+        "Date scroll: '1. Tag'",
+        "Date scroll: '2. Tag'"
       ],
       "sources": [
         {
@@ -1126,13 +1318,13 @@
           "why": "How fast they came is not told; the waves only show 'more and more'"
         }
       ],
-      "changed_in": 10
+      "changed_in": 11
     },
     {
       "id": "das-andere-ufer",
-      "made_from": "c3ee63c62f09",
+      "made_from": "281ce22823fa",
       "stage": "rhone-crossing",
-      "still": 159.4,
+      "still": 173.1,
       "camera": {
         "start": "The crossing, 22 km",
         "end": "The far bank, 20 km",
@@ -1231,16 +1423,16 @@
     },
     {
       "id": "zum-ersten-mal",
-      "made_from": "ef18b56a32e2",
+      "made_from": "d3879c1b5e80",
       "stage": "campaign",
       "scene": "rhone-uebergang-karte",
-      "still": 170.5,
+      "still": 180.4,
       "camera": {
-        "start": "Southern Gaul from the Pyrenees to the Rhône, 420 km",
-        "end": "Pushed in towards the Rhône, 340 km",
-        "why": "The whole way through Gaul at once, so the river is seen as the first place anyone stood against him"
+        "start": "A fixed view of the campaign map",
+        "end": "Held",
+        "why": "The camera stands still on the campaign map (owner, 29 Dec); the whole way through Gaul at once, so the river is seen as the first place anyone stood against him"
       },
-      "happens": "A gold line runs along Hannibal's way from the Pyrenees to the Rhône with no fight on it; at the river the Volcae counter appears on the far bank, opposite the army's.",
+      "happens": "The word 'Gallien' stands over the land; the line of Hannibal's way draws itself from the Pyrenees to the Rhône with no fight on it. At the river stand the Volcae: 'Der Fluss ist ihre Mauer'.",
       "layers": [
         "ground",
         "rivers",
@@ -1284,7 +1476,10 @@
       "effects": [
         "Highlight: a gold line along the way from the Pyrenees to the Rhône (scene field highlights; drawn by the studio, no source gives the road)"
       ],
-      "words": [],
+      "words": [
+        "Sign: 'Gallien'",
+        "Sign: 'Volcae'"
+      ],
       "sources": [
         {
           "element": "Gaul crossed by gifts and talks; the Rhône the first armed opposition",
@@ -1299,21 +1494,22 @@
           "why": "No source in the library gives the road; the line says only 'from there to here'"
         }
       ],
-      "changed_in": 10
+      "changed_in": 11
     },
     {
-      "id": "die-frage",
-      "made_from": "5b3b8508a0cc",
+      "id": "das-dilemma",
+      "made_from": "a89883d46393",
       "stage": "rhone-crossing",
-      "still": 178.2,
+      "still": 187.5,
       "camera": {
-        "start": "The far bank, 20 km",
-        "end": "The crossing, 16 km",
-        "why": "A slow push in on the empty river between the two lines: the question is the picture"
+        "start": "The crossing place, both banks",
+        "end": "Held",
+        "why": "Both ways out in one picture: over, or wait"
       },
-      "happens": "Nothing moves: boats on one bank, Gauls on the other, the river empty between them.",
+      "happens": "A line of light runs straight across the river into the Gallic line and goes out; then a ring closes round the waiting army and goes out too.",
       "layers": [
         "ground",
+        "land",
         "rivers",
         "woods",
         "light",
@@ -1322,23 +1518,14 @@
       ],
       "cast": [
         {
-          "id": "boote",
-          "element": "boat",
+          "id": "heer",
+          "element": "counter.column",
           "side": "carthage",
-          "count": 18,
+          "for": "carthaginian-army",
           "do": [],
-          "where": "Lining the west bank",
-          "place": {
-            "at": "crossing",
-            "side": "on-water",
-            "line": {
-              "n": 6,
-              "along": "river",
-              "spacing_m": 350
-            }
-          },
+          "where": "Behind the west bank",
           "facts": [
-            "dugout-canoes"
+            "rhone-crossing-place"
           ]
         },
         {
@@ -1349,14 +1536,73 @@
           "do": [
             "turn"
           ],
-          "where": "East bank opposite the boats",
-          "place": {
-            "at": "crossing",
-            "side": "east-bank",
-            "inland_m": 300
-          },
+          "where": "East bank, opposite the boats",
           "facts": [
             "volcae-hold-the-far-bank"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "unknown",
+        "sure": "assumed"
+      },
+      "effects": [
+        "Highlight: across the river",
+        "Highlight: a ring round the army"
+      ],
+      "words": [],
+      "sound": "Silence under the question",
+      "sources": [
+        {
+          "element": "He could neither cross in the face of the enemy nor wait and be surrounded",
+          "tag": "fact",
+          "facts": [
+            "hanno-sent-on-the-third-night"
+          ]
+        },
+        {
+          "element": "The line and the ring",
+          "tag": "invented",
+          "why": "They draw the two thoughts, not movements"
+        }
+      ],
+      "changed_in": 11
+    },
+    {
+      "id": "die-reiter",
+      "made_from": "226a9f0d6513",
+      "stage": "rhone",
+      "scene": "rhone-uebergang-muendung",
+      "still": 192.3,
+      "camera": {
+        "start": "The lower Rhône, from the crossing to the sea",
+        "end": "Held",
+        "why": "The clock: Rome is on its way while Hannibal waits"
+      },
+      "happens": "Scipio's horsemen ride north along the river; the crossing place lies far above them in the same picture.",
+      "layers": [
+        "ground",
+        "land",
+        "rivers",
+        "woods",
+        "light",
+        "paper",
+        "counters",
+        "words"
+      ],
+      "cast": [
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "rome",
+          "for": "publius-scipio",
+          "do": [
+            "move"
+          ],
+          "where": "East of the river, riding north",
+          "facts": [
+            "scipio-thinks-hannibal-far"
           ]
         },
         {
@@ -1365,14 +1611,20 @@
           "side": "carthage",
           "for": "carthaginian-army",
           "do": [],
-          "where": "Behind the west bank",
-          "place": {
-            "at": "crossing",
-            "side": "west-bank",
-            "inland_m": 800
-          },
+          "where": "West bank at the crossing",
           "facts": [
             "rhone-crossing-place"
+          ]
+        },
+        {
+          "id": "gallier",
+          "element": "counter.foot",
+          "side": "gauls",
+          "for": "volcae",
+          "do": [],
+          "where": "East bank at the crossing",
+          "facts": [
+            "volcae-hold-the-far-bank"
           ]
         }
       ],
@@ -1382,22 +1634,30 @@
         "sure": "assumed"
       },
       "effects": [],
-      "words": [],
-      "sound": "Silence under the question",
+      "words": [
+        "Label: 'Scipios Reiter'"
+      ],
       "sources": [
         {
-          "element": "The question",
+          "element": "Scipio sends 300 horsemen",
           "tag": "fact",
-          "why": "A question, without a fact (script)"
+          "facts": [
+            "scipio-thinks-hannibal-far"
+          ]
+        },
+        {
+          "element": "How far they have come at this moment",
+          "tag": "invented",
+          "why": "No source gives their stages"
         }
       ],
-      "changed_in": 10
+      "changed_in": 11
     },
     {
       "id": "hanno",
-      "made_from": "e77165a23c68",
+      "made_from": "d06542db25f2",
       "stage": "rhone-crossing",
-      "still": 189.2,
+      "still": 199.9,
       "camera": {
         "start": "The crossing, 16 km",
         "end": "Crossing to Hanno's crossing, 52 km",
@@ -1499,9 +1759,9 @@
     },
     {
       "id": "der-auftrag",
-      "made_from": "16dedbf40edd",
+      "made_from": "9253e5d20dde",
       "stage": "rhone-crossing",
-      "still": 202.9,
+      "still": 206.7,
       "camera": {
         "start": "The river from the crossing to Hanno's crossing, 52 km",
         "end": "The same",
@@ -1564,7 +1824,9 @@
         ]
       },
       "effects": [],
-      "words": [],
+      "words": [
+        "Date scroll: '3. Nacht'"
+      ],
       "sources": [
         {
           "element": "Mostly Spaniards; cross secretly, fall on the rear",
@@ -1584,13 +1846,116 @@
           "why": "The see line asks for a dotted arrow of the planned way; left out until the storytelling style sheet (#222) settles arrows, which the owner disliked"
         }
       ],
-      "changed_in": 10
+      "changed_in": 11
+    },
+    {
+      "id": "geteilt",
+      "made_from": "c8d6ca29a9f6",
+      "stage": "rhone",
+      "scene": "rhone-uebergang-muendung",
+      "still": 214,
+      "camera": {
+        "start": "The Rhône from Hanno to the horsemen, night",
+        "end": "Held",
+        "why": "The gap between the two halves of the army is the picture"
+      },
+      "happens": "Hanno's men stand far up the river, Hannibal's camp below; a line between them says 'ein Tagesmarsch'. At the lower edge the Roman horsemen come on.",
+      "layers": [
+        "ground",
+        "land",
+        "rivers",
+        "woods",
+        "light",
+        "paper",
+        "counters",
+        "words"
+      ],
+      "cast": [
+        {
+          "id": "hanno",
+          "element": "counter.foot",
+          "side": "carthage",
+          "for": "hanno-son-of-bomilcar",
+          "do": [],
+          "where": "Upstream, on the west bank",
+          "facts": [
+            "livy-hanno-orders"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.column",
+          "side": "carthage",
+          "for": "carthaginian-army",
+          "do": [],
+          "where": "West bank at the crossing",
+          "facts": [
+            "rhone-crossing-place"
+          ]
+        },
+        {
+          "id": "gallier",
+          "element": "counter.foot",
+          "side": "gauls",
+          "for": "volcae",
+          "do": [],
+          "where": "East bank at the crossing",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "rome",
+          "for": "publius-scipio",
+          "do": [
+            "move"
+          ],
+          "where": "Far south, riding north",
+          "facts": [
+            "scipio-thinks-hannibal-far"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "the third night",
+        "sure": "fact",
+        "facts": [
+          "hanno-sent-on-the-third-night"
+        ]
+      },
+      "effects": [
+        "Highlight: the distance between the two"
+      ],
+      "words": [
+        "Date scroll: '3. Nacht'",
+        "Label: 'Hanno'",
+        "Label: 'Hannibal'",
+        "Label: 'ein Tagesmarsch'"
+      ],
+      "sources": [
+        {
+          "element": "A day's march upstream",
+          "tag": "fact",
+          "facts": [
+            "livy-hanno-orders"
+          ]
+        },
+        {
+          "element": "The Roman horsemen on their way in the same night",
+          "tag": "invented",
+          "why": "No source sets the two side by side by the hour"
+        }
+      ],
+      "changed_in": 11
     },
     {
       "id": "die-insel",
-      "made_from": "26545a6dc66f",
+      "made_from": "7a8ad00686ee",
       "stage": "rhone-crossing",
-      "still": 215.8,
+      "still": 225.3,
       "camera": {
         "start": "The river, 44 km",
         "end": "Hanno's crossing, 20 km",
@@ -1660,6 +2025,7 @@
       },
       "effects": [],
       "words": [
+        "Date scroll: '3. Nacht'",
         "Label: 'Hannos Übergang · gerechnet'",
         "Caption: 'Polybius: 200 Stadien · Livius: etwa 25 Meilen'"
       ],
@@ -1690,13 +2056,13 @@
           "why": "Not drawn: today's river says nothing of the islands of 218 BC"
         }
       ],
-      "changed_in": 10
+      "changed_in": 11
     },
     {
       "id": "auf-der-anderen-seite",
-      "made_from": "f19dc35295f4",
+      "made_from": "a1f0fe827f8e",
       "stage": "rhone-crossing",
-      "still": 225.4,
+      "still": 234.4,
       "camera": {
         "start": "Hanno's crossing, 20 km",
         "end": "Pulled back to both, 50 km",
@@ -1775,9 +2141,9 @@
     },
     {
       "id": "rauch",
-      "made_from": "2fbb35097bef",
+      "made_from": "1479d22baa68",
       "stage": "rhone-crossing",
-      "still": 238,
+      "still": 243.9,
       "camera": {
         "start": "Hanno's crossing, 20 km",
         "end": "Hanno's men on the far bank and the smoke, 26 km",
@@ -1921,15 +2287,16 @@
     },
     {
       "id": "ueberfahrt",
-      "made_from": "01971b28cd11",
+      "made_from": "7f9dc9063055",
       "stage": "rhone-crossing",
-      "still": 249.4,
+      "scene": "rhone-uebergang-nah",
+      "still": 262,
       "camera": {
         "start": "Both banks, 40 km, pushing in",
         "end": "Cut at +2.5 s to the crossing close up, about 6 km, drifting with the boats",
         "why": "The owner asked to zoom in on the crossing; only the close stage draws the river wide enough to see boats cross"
       },
-      "happens": "All the boats push off: three larger boats upstream, the canoes in their lee, four swimming horses behind the sterns; the Gallic line moves down to the water.",
+      "happens": "The boats push off, the three larger ones upstream, the canoes in their lee, horses swimming behind. Then the picture goes close: the boats strain midstream and the Gauls come down to the water's edge to meet them.",
       "layers": [
         "ground",
         "rivers",
@@ -2055,7 +2422,9 @@
         "why": "Inferred from 'toward dawn'; the day rung stands for the morning until a morning sun exists (#146)"
       },
       "effects": [],
-      "words": [],
+      "words": [
+        "Date scroll: '5. Nacht'"
+      ],
       "sound": "Shouting from the boats, war songs from the far bank (for the cut)",
       "sources": [
         {
@@ -2084,121 +2453,24 @@
           "why": "Needs a hand-made set (#167); its 2.5D look is open until the owner's reference images. On the map the props stay small"
         }
       ],
-      "changed_in": 10,
       "also": {
         "scene": "rhone-uebergang-nah",
         "still": 257.4,
         "why": "The crossing close up: 2.5 s into the beat the picture cuts to the 20 m stage, where the Rhône has its real banks (about 300 m wide here) and the boats can be seen crossing. The ground is soft this close; a hand-made set (#167) is the open question."
-      }
-    },
-    {
-      "id": "geschrei",
-      "made_from": "53f8ebb47828",
-      "stage": "rhone-crossing",
-      "scene": "rhone-uebergang-nah",
-      "still": 268.4,
-      "camera": {
-        "start": "The crossing close up, 5 km",
-        "end": "The same, slowly drifting",
-        "why": "Close enough to see the boats strain against the current and the Gauls come down to the water"
       },
-      "happens": "Midstream the boats push on against the current; on the east bank the Gallic counters move down to the water's edge to meet them.",
-      "layers": [
-        "ground",
-        "land",
-        "rivers",
-        "woods",
-        "light",
-        "paper",
-        "counters"
-      ],
-      "cast": [
-        {
-          "id": "boote",
-          "element": "boat",
-          "side": "carthage",
-          "count": 6,
-          "do": [
-            "cross"
-          ],
-          "where": "Midstream, below the big boats",
-          "place": {
-            "at": "crossing",
-            "side": "on-water"
-          },
-          "facts": [
-            "dugout-canoes",
-            "boats-break-the-current"
-          ]
-        },
-        {
-          "id": "grosse-boote",
-          "element": "boat",
-          "side": "carthage",
-          "count": 3,
-          "do": [
-            "cross"
-          ],
-          "where": "Upstream of the small boats",
-          "place": {
-            "at": "crossing",
-            "side": "on-water",
-            "up_km": 0.4
-          },
-          "facts": [
-            "boats-break-the-current"
-          ]
-        },
-        {
-          "id": "gallier",
-          "element": "counter.foot",
-          "side": "gauls",
-          "for": "volcae",
-          "do": [
-            "move"
-          ],
-          "where": "Down to the east bank's edge",
-          "place": {
-            "at": "crossing",
-            "side": "east-bank",
-            "inland_m": 100
-          },
-          "facts": [
-            "volcae-hold-the-far-bank",
-            "shouting-on-both-banks"
-          ]
-        }
-      ],
-      "time": {
-        "light": "evening",
-        "hour": "unknown",
-        "sure": "assumed"
-      },
-      "effects": [],
-      "words": [],
-      "sound": "Rowers shouting, war songs from the far bank",
-      "sources": [
-        {
-          "element": "Shouting on both banks, shields shaken",
-          "tag": "fact",
-          "facts": [
-            "shouting-on-both-banks"
-          ]
-        }
-      ],
-      "changed_in": 10
+      "changed_in": 11
     },
     {
       "id": "von-hinten",
-      "made_from": "157f7fef9c9d",
+      "made_from": "d982e40a0ea8",
       "stage": "rhone-crossing",
-      "still": 287.2,
+      "still": 290,
       "camera": {
         "start": "Crossing and camp, 17 km",
         "end": "Closing on the two fronts, 8 km",
         "why": "Reveal the burning camp, then come close enough to see both fronts rub and the Gallic counters crack"
       },
-      "happens": "Hanno's counter strikes the camp (a flash, then fire); the first boats reach the east bank and three counters step off them in front of the Gallic line; they close and rub; Hanno's line presses in from behind and rubs against the middle; the Gallic counters crack, the middle one breaks and fades, the other two flee east.",
+      "happens": "Hanno's men strike the camp and it burns; the first boats land and three bodies step ashore in front of the Gallic line. The Gauls are caught between two fronts, are pushed from both sides, break and flee east.",
       "layers": [
         "ground",
         "rivers",
@@ -2380,13 +2652,13 @@
           "why": "A picture of the rout; the sources give no losses"
         }
       ],
-      "changed_in": 10
+      "changed_in": 11
     },
     {
       "id": "drueben",
-      "made_from": "15e0adfec40a",
+      "made_from": "fc86e450e368",
       "stage": "rhone-crossing",
-      "still": 296.5,
+      "still": 360.9,
       "camera": {
         "start": "Crossing and camp, 17 km",
         "end": "The crossing, 14 km",
@@ -2503,9 +2775,9 @@
     },
     {
       "id": "die-elefanten",
-      "made_from": "a676409828c7",
+      "made_from": "671babedcd70",
       "stage": "rhone-crossing",
-      "still": 304.9,
+      "still": 369.5,
       "camera": {
         "start": "Crossing and camp, 17 km",
         "end": "The near bank, 9 km",
@@ -2604,9 +2876,9 @@
     },
     {
       "id": "numidier",
-      "made_from": "1c2582623369",
+      "made_from": "64441e3f921f",
       "stage": "rhone-crossing",
-      "still": 312.8,
+      "still": 374.6,
       "camera": {
         "start": "The camp, 20 km",
         "end": "Held",
@@ -2646,7 +2918,7 @@
       },
       "effects": [],
       "words": [
-        "Counter: 'Am Tag danach'"
+        "Date scroll: 'Am Tag danach'"
       ],
       "sources": [
         {
@@ -2657,13 +2929,13 @@
           ]
         }
       ],
-      "changed_in": 10
+      "changed_in": 11
     },
     {
       "id": "gesandte",
-      "made_from": "e74d4df1d013",
+      "made_from": "1c5c0a180bca",
       "stage": "rhone-crossing",
-      "still": 324.1,
+      "still": 383.0,
       "camera": {
         "start": "The camp, 12 km",
         "end": "Held",
@@ -2724,15 +2996,15 @@
     },
     {
       "id": "angst",
-      "made_from": "1d60eb96427c",
+      "made_from": "f1ae7c57abaf",
       "stage": "rhone-crossing",
-      "still": 336,
+      "still": 390.2,
       "camera": {
         "start": "The camp, 12 km",
         "end": "Held",
         "why": "Fear is felt, not seen: the picture darkens"
       },
-      "happens": "The picture darkens around the camp (danger mood) while the counters stand still; a caption gives Livy.",
+      "happens": "The picture darkens around the camp while the army stands still.",
       "layers": [
         "ground",
         "land",
@@ -2760,9 +3032,7 @@
         "sure": "assumed"
       },
       "effects": [],
-      "words": [
-        "Caption: 'Livius: sie fürchten den Marsch und die Alpen'"
-      ],
+      "words": [],
       "sources": [
         {
           "element": "The fear",
@@ -2772,13 +3042,13 @@
           ]
         }
       ],
-      "changed_in": 10
+      "changed_in": 11
     },
     {
       "id": "die-rede",
-      "made_from": "a2f021ca5561",
+      "made_from": "9b73d703cb37",
       "stage": "rhone-crossing",
-      "still": 351.7,
+      "still": 400.9,
       "camera": {
         "start": "The camp, 12 km",
         "end": "Held",
@@ -2814,7 +3084,9 @@
         "sure": "assumed"
       },
       "effects": [],
-      "words": [],
+      "words": [
+        "Caption: 'Polybius · Livius: zwei Reden'"
+      ],
       "sources": [
         {
           "element": "Two speeches",
@@ -2825,14 +3097,13 @@
           ]
         }
       ],
-      "changed_in": 10
+      "changed_in": 11
     },
     {
       "id": "gefecht",
-      "made_from": "56a2ddfb63f2",
-      "stage": "rhone",
-      "scene": "rhone-uebergang-muendung",
-      "still": 365.9,
+      "made_from": "b84ba0575fa9",
+      "stage": "rhone-crossing",
+      "still": 419.5,
       "camera": {
         "start": "Between camp and sea, 30 km",
         "end": "Held",
@@ -2885,8 +3156,8 @@
       },
       "effects": [],
       "words": [
-        "Label: '~140'",
-        "Label: '200+'"
+        "Label: '~140 Römer und Gallier'",
+        "Label: '200+ Numidier'"
       ],
       "sources": [
         {
@@ -2902,20 +3173,19 @@
           "why": "No source names the place"
         }
       ],
-      "changed_in": 10
+      "changed_in": 11
     },
     {
       "id": "zweifel",
-      "made_from": "e38940d60b66",
-      "stage": "rhone",
-      "scene": "rhone-uebergang-muendung",
-      "still": 378.9,
+      "made_from": "2114c4709717",
+      "stage": "rhone-crossing",
+      "still": 430.5,
       "camera": {
         "start": "Held",
         "end": "Held",
         "why": "The numbers stay while the doubt is spoken"
       },
-      "happens": "The numbers stay; the caption 'Goldsworthy: übertrieben?' appears.",
+      "happens": "The numbers of the dead stay on screen under the doubt.",
       "layers": [
         "ground",
         "land",
@@ -2944,7 +3214,10 @@
         "sure": "assumed"
       },
       "effects": [],
-      "words": [],
+      "words": [
+        "Label: '~140 Römer und Gallier'",
+        "Label: '200+ Numidier'"
+      ],
       "sources": [
         {
           "element": "The doubt",
@@ -2954,14 +3227,14 @@
           ]
         }
       ],
-      "changed_in": 10
+      "changed_in": 11
     },
     {
       "id": "scipio-kommt",
-      "made_from": "338b10d5b88f",
+      "made_from": "de58ec08b646",
       "stage": "rhone",
       "scene": "rhone-uebergang-muendung",
-      "still": 392.8,
+      "still": 440.5,
       "camera": {
         "start": "Camp to sea, 80 km",
         "end": "Held",
@@ -3026,10 +3299,10 @@
     },
     {
       "id": "kaempfen-oder-gehen",
-      "made_from": "63f3c44a2420",
+      "made_from": "db3719d2110a",
       "stage": "rhone",
       "scene": "rhone-uebergang-muendung",
-      "still": 405,
+      "still": 449.8,
       "camera": {
         "start": "The Rhône to the Alps, 200 km",
         "end": "Held",
@@ -3095,10 +3368,10 @@
     },
     {
       "id": "warum-nicht-hier",
-      "made_from": "b9bf5629aacf",
+      "made_from": "8d7ee904198c",
       "stage": "rhone",
       "scene": "rhone-uebergang-muendung",
-      "still": 416.5,
+      "still": 455.3,
       "camera": {
         "start": "Held",
         "end": "Held",
@@ -3137,7 +3410,10 @@
       "effects": [
         "Highlight: the east line stays"
       ],
-      "words": [],
+      "words": [
+        "Label: 'kämpfen'",
+        "Label: 'weiterziehen'"
+      ],
       "sources": [
         {
           "element": "Why not fight here",
@@ -3147,13 +3423,13 @@
           ]
         }
       ],
-      "changed_in": 10
+      "changed_in": 11
     },
     {
       "id": "die-wahl",
-      "made_from": "5d960702ef7f",
+      "made_from": "8220ae7a8391",
       "stage": "rhone-crossing",
-      "still": 429.3,
+      "still": 467.7,
       "camera": {
         "start": "The camp, 20 km",
         "end": "Held",
@@ -3220,17 +3496,111 @@
       "changed_in": 10
     },
     {
+      "id": "zwei-uhren",
+      "made_from": "780dfd62714f",
+      "stage": "rhone",
+      "scene": "rhone-uebergang-muendung",
+      "still": 476.8,
+      "camera": {
+        "start": "The lower Rhône, from the crossing to the sea",
+        "end": "Held",
+        "why": "Two clocks in one picture"
+      },
+      "happens": "Scipio's army comes up from the sea; at the crossing the elephants still stand on the near bank while the foot is already leaving.",
+      "layers": [
+        "ground",
+        "land",
+        "rivers",
+        "woods",
+        "light",
+        "paper",
+        "counters",
+        "words"
+      ],
+      "cast": [
+        {
+          "id": "rom",
+          "element": "counter.foot",
+          "side": "rome",
+          "for": "romans",
+          "do": [
+            "move"
+          ],
+          "where": "Up the east bank from the mouth",
+          "facts": [
+            "scipio-marches-to-fight"
+          ]
+        },
+        {
+          "id": "elefanten",
+          "element": "elephant",
+          "side": "carthage",
+          "count": 6,
+          "do": [],
+          "where": "West bank at the crossing",
+          "facts": [
+            "elephants-thirty-seven"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.column",
+          "side": "carthage",
+          "for": "carthaginian-army",
+          "do": [
+            "move"
+          ],
+          "where": "Leaving north on the east bank",
+          "facts": [
+            "rhone-crossing-place"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "the days after the crossing",
+        "sure": "assumed"
+      },
+      "effects": [],
+      "words": [
+        "Label: 'Scipio'",
+        "Label: '37 Elefanten'"
+      ],
+      "sources": [
+        {
+          "element": "Scipio marches to fight",
+          "tag": "fact",
+          "facts": [
+            "scipio-marches-to-fight"
+          ]
+        },
+        {
+          "element": "37 elephants still to be brought over",
+          "tag": "fact",
+          "facts": [
+            "elephants-thirty-seven"
+          ]
+        },
+        {
+          "element": "How far Scipio has come at this moment",
+          "tag": "invented",
+          "why": "The sources give only that he came three days late"
+        }
+      ],
+      "changed_in": 11
+    },
+    {
       "id": "die-floesse",
-      "made_from": "6133f6d9a28f",
+      "made_from": "0e9cf9c2ee17",
       "stage": "rhone-crossing",
       "scene": "rhone-uebergang-nah",
-      "still": 447.1,
+      "still": 492.9,
       "camera": {
         "start": "The crossing close up, 3 km",
         "end": "Held",
         "why": "Close enough to see an elephant step onto a raft"
       },
-      "happens": "Elephant props on the west bank walk onto four earth-covered rafts; two boats tow the rafts out into the stream.",
+      "happens": "The elephants on the west bank walk onto four earth-covered rafts; two boats tow the rafts out into the stream.",
       "layers": [
         "ground",
         "land",
@@ -3289,9 +3659,7 @@
         "sure": "assumed"
       },
       "effects": [],
-      "words": [
-        "Caption: 'Livius: ein Floß, 200 Fuß lang, 50 breit'"
-      ],
+      "words": [],
       "sources": [
         {
           "element": "Rafts covered with earth",
@@ -3306,20 +3674,20 @@
           "why": "A few drawn for many"
         }
       ],
-      "changed_in": 10
+      "changed_in": 11
     },
     {
       "id": "im-wasser",
-      "made_from": "88a1067b5229",
+      "made_from": "9fe4a9145270",
       "stage": "rhone-crossing",
       "scene": "rhone-uebergang-nah",
-      "still": 459.6,
+      "still": 504.7,
       "camera": {
         "start": "Held",
         "end": "Held",
         "why": "The moment it goes wrong"
       },
-      "happens": "Midstream two of the elephants slip off their rafts and drift a little downstream.",
+      "happens": "Midstream two of the elephants fall off their rafts into the river.",
       "layers": [
         "ground",
         "land",
@@ -3362,14 +3730,14 @@
           ]
         }
       ],
-      "changed_in": 10
+      "changed_in": 11
     },
     {
       "id": "zwei-versionen",
-      "made_from": "8e16eb724c1c",
+      "made_from": "326e7004802a",
       "stage": "rhone-crossing",
       "scene": "rhone-uebergang-nah",
-      "still": 474.9,
+      "still": 516.0,
       "camera": {
         "start": "Pushed in to 2.6 km",
         "end": "Held",
@@ -3437,16 +3805,16 @@
     },
     {
       "id": "noch-eine-geschichte",
-      "made_from": "ef2e8c1cdadd",
+      "made_from": "81d9c2aeaa7f",
       "stage": "rhone-crossing",
       "scene": "rhone-uebergang-nah",
-      "still": 490.7,
+      "still": 527.3,
       "camera": {
         "start": "Held",
         "end": "Held",
         "why": "Livy's other story, told and set aside"
       },
-      "happens": "The rafts fade away; the caption 'Livius: noch eine Geschichte · er glaubt den Flößen' appears.",
+      "happens": "The rafts fade away behind the last elephants. Livy's other story is told, not shown.",
       "layers": [
         "ground",
         "land",
@@ -3477,9 +3845,7 @@
         "sure": "assumed"
       },
       "effects": [],
-      "words": [
-        "Caption: 'Livius: noch eine Geschichte · er glaubt den Flößen'"
-      ],
+      "words": [],
       "sources": [
         {
           "element": "The other story",
@@ -3494,13 +3860,14 @@
           "why": "The see line asks for a ghosted replay; not built, a caption tells it"
         }
       ],
-      "changed_in": 10
+      "changed_in": 11
     },
     {
       "id": "elefanten-drueben",
-      "made_from": "1cda07cf9f57",
+      "made_from": "9cf126232b59",
       "stage": "rhone-crossing",
-      "still": 501.3,
+      "scene": "rhone-uebergang-nah",
+      "still": 535.8,
       "camera": {
         "start": "Close up, then the camp at 20 km",
         "end": "Held",
@@ -3550,16 +3917,70 @@
       "changed_in": 10
     },
     {
+      "id": "leeres-ufer",
+      "made_from": "3f282ba34a62",
+      "stage": "rhone",
+      "scene": "rhone-uebergang-muendung",
+      "still": 540.8,
+      "camera": {
+        "start": "The lower Rhône, from the crossing to the sea",
+        "end": "Held",
+        "why": "Nobody is left at the crossing, and Scipio does not know it"
+      },
+      "happens": "The crossing place stands empty, no boats and no men; far down the river Scipio's army still comes on.",
+      "layers": [
+        "ground",
+        "land",
+        "rivers",
+        "woods",
+        "light",
+        "paper",
+        "counters"
+      ],
+      "cast": [
+        {
+          "id": "rom",
+          "element": "counter.foot",
+          "side": "rome",
+          "for": "romans",
+          "do": [
+            "move"
+          ],
+          "where": "Up the east bank",
+          "facts": [
+            "scipio-marches-to-fight"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "the days after the crossing",
+        "sure": "assumed"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "He finds the crossing left three days before",
+          "tag": "fact",
+          "facts": [
+            "scipio-three-days-late"
+          ]
+        }
+      ],
+      "changed_in": 11
+    },
+    {
       "id": "leeres-lager",
-      "made_from": "1ef467a44d8b",
+      "made_from": "76e69749b802",
       "stage": "rhone-crossing",
-      "still": 508.8,
+      "still": 547.8,
       "camera": {
         "start": "The crossing, 12 km",
         "end": "Held",
         "why": "Rome arrives too late"
       },
-      "happens": "The Roman army counter comes up the east bank to the crossing; the Carthaginian camp is pale and empty; 'etwa 3 Tage später', 'leeres Lager'.",
+      "happens": "The Roman army comes up the east bank to the crossing; the Carthaginian camp is pale and empty, no boats lie at the bank; 'etwa 3 Tage später', 'leeres Lager'.",
       "layers": [
         "ground",
         "land",
@@ -3604,7 +4025,7 @@
       },
       "effects": [],
       "words": [
-        "Counter: 'etwa 3 Tage später'",
+        "Date scroll: 'etwa 3 Tage später'",
         "Label: 'leeres Lager'"
       ],
       "sources": [
@@ -3616,20 +4037,20 @@
           ]
         }
       ],
-      "changed_in": 10
+      "changed_in": 11
     },
     {
       "id": "nicht-folgen",
-      "made_from": "9fb56d4975bd",
+      "made_from": "6700195ae73d",
       "stage": "rhone",
       "scene": "rhone-uebergang-muendung",
-      "still": 519.3,
+      "still": 554,
       "camera": {
         "start": "Crossing to sea, 90 km",
         "end": "Held",
         "why": "Why he stops: the ships far behind him"
       },
-      "happens": "The Roman counter at the crossing edges back south; the caption 'Gepäck auf den Schiffen · wenig Vorräte' appears.",
+      "happens": "The Roman army stands in the empty valley and turns back south.",
       "layers": [
         "ground",
         "land",
@@ -3660,9 +4081,7 @@
         "sure": "assumed"
       },
       "effects": [],
-      "words": [
-        "Caption: 'Gepäck auf den Schiffen · wenig Vorräte'"
-      ],
+      "words": [],
       "sources": [
         {
           "element": "Why he could not follow",
@@ -3672,20 +4091,20 @@
           ]
         }
       ],
-      "changed_in": 10
+      "changed_in": 11
     },
     {
       "id": "die-brueder",
-      "made_from": "453f4f490d48",
+      "made_from": "d3fe04d30936",
       "stage": "campaign",
       "scene": "rhone-uebergang-karte",
-      "still": 532.8,
+      "still": 565.6,
       "camera": {
-        "start": "The Gulf of Lion, 700 km",
+        "start": "A fixed view of the campaign map",
         "end": "Held",
-        "why": "A decision that shapes the war: two ways at sea"
+        "why": "The camera stands still on the campaign map (owner, 29 Dec); a decision that shapes the war: two ways at sea"
       },
-      "happens": "At the mouth two Roman ships sail west along the coast ('Gnaeus'), two sail east ('Publius').",
+      "happens": "At the mouth two Roman ships sail west along the coast ('Gnaeus, weiter nach Spanien'), two sail back east ('Publius, zurück, Hannibal entgegen').",
       "layers": [
         "ground",
         "rivers",
@@ -3735,8 +4154,8 @@
       },
       "effects": [],
       "words": [
-        "Label: 'Gnaeus'",
-        "Label: 'Publius'"
+        "Sign: 'Gnaeus'",
+        "Sign: 'Publius'"
       ],
       "sources": [
         {
@@ -3753,20 +4172,20 @@
           "why": "Drawn to show the direction"
         }
       ],
-      "changed_in": 10
+      "changed_in": 11
     },
     {
       "id": "die-alpen-warten",
-      "made_from": "bb4c0b5d629e",
+      "made_from": "6e2301ee8da6",
       "stage": "campaign",
       "scene": "rhone-uebergang-karte",
-      "still": 547,
+      "still": 572.5,
       "camera": {
-        "start": "The Rhône and the Alps, 520 km",
-        "end": "Pushed in to 380 km",
-        "why": "End on what comes next"
+        "start": "A fixed view of the campaign map",
+        "end": "Held",
+        "why": "The camera stands still on the campaign map (owner, 29 Dec); end on what comes next"
       },
-      "happens": "The army's column marches north up the Rhône; the Alps rise ahead, white at the top; the view holds on them.",
+      "happens": "Hannibal's army marches north up the Rhône; a dashed plan reaches out over the mountains with the question 'Hier hinüber?'. The view holds, and the closing sign asks: 'Halten ihn die Alpen auf?'",
       "layers": [
         "ground",
         "rivers",
@@ -3799,7 +4218,10 @@
         "sure": "assumed"
       },
       "effects": [],
-      "words": [],
+      "words": [
+        "Sign: 'Hier hinüber?'",
+        "Sign: 'Halten ihn die Alpen auf?'"
+      ],
       "sources": [
         {
           "element": "Away from the sea, towards the Alps",
@@ -3810,7 +4232,7 @@
           ]
         }
       ],
-      "changed_in": 10
+      "changed_in": 11
     }
   ]
 }

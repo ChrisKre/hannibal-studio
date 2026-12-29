@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "brief": "rhone-uebergang",
+  "brief": "rhone-uebergang-b",
   "corrections": [
     {
       "id": "k-music-rhone-uebergang-c-2026-12-16",
-      "brief": "rhone-uebergang",
+      "brief": "rhone-uebergang-b",
       "version": 10,
       "scene": "rhone-uebergang",
       "object": "music",

@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "script": "rhone-uebergang",
+  "script": "rhone-uebergang-b",
   "episode": "ueber-die-alpen",
   "why": "Dramatic is the series' default (series brief, the owner 9 Dec): danger first, the move, the cost. Each part's mood follows what it tells (content/episodes/ueber-die-alpen.json): tension in the boats, weight in the recap, waiting at the river, a hidden night march that breaks into the attack, the choice, the elephants in the water, a sombre end that turns to the mountains. Free music under CC BY 4.0 (the owner, 15 Dec), credited in the description.",
   "sections": [
@@ -12,6 +12,6 @@
     { "part": "hanno", "from": "ueberfahrt", "mark": "The smoke has risen and the boats push off: the night march breaks into the attack, so the music turns to action here.", "mood": "the attack: boats against the current, the Gauls caught from behind", "takes": ["music-the-descent", "music-hitman", "music-prelude-and-action"] },
     { "part": "rom-ist-da", "from": "numidier", "mood": "a threat closing in: the first touch with Rome, fear of the Alps, the choice", "takes": ["music-hitman", "music-crusade"] },
     { "part": "elefanten-auf-floessen", "from": "die-floesse", "mood": "the unknown in the water: rafts like land, animals in the river, two stories", "takes": ["music-interloper", "music-dark-times"] },
-    { "part": "drei-tage-zu-spaet", "from": "leeres-lager", "mood": "too late: an empty camp, a choice that shapes the war, then the mountains", "takes": ["music-hero-down", "music-crusade", "music-dark-times"] }
+    { "part": "drei-tage-zu-spaet", "from": "leeres-ufer", "mood": "too late: an empty bank, an empty camp, a choice that shapes the war, then the mountains", "takes": ["music-hero-down", "music-crusade", "music-dark-times"] }
   ]
 }
