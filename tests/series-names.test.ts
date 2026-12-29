@@ -17,7 +17,7 @@ const LEFT: Record<string, number> = {
   "src/scene/block-elements.ts": 2,
   "src/scene/blocks.ts": 1,
   "src/scene/canvas.ts": 1,
-  "src/scene/elements.ts": 2,
+  "src/scene/elements.ts": 1,
   "src/scene/release.ts": 1,
 };
 

@@ -8,7 +8,7 @@ import type { LeaderKey, Order } from "../scene/host.ts";
 import type { Bends } from "../scene/lead.ts";
 import type { Group } from "../scene/model.ts";
 import { GERMAN } from "../scene/settings.ts";
-import { KIT_NAMES } from "../kits/index.ts";
+import { GROUP_KITS, KIT_NAMES } from "../kits/index.ts";
 export { SIGN } from "../kits/signs/elements.ts";
 
 /** One of it, and several. */
@@ -22,9 +22,7 @@ const WHAT: Record<string, [string, string]> = {
   raft: ["Floß", "Flöße"],
   elephant: ["Elefant", "Elefanten"],
   horse: ["schwimmendes Pferd", "schwimmende Pferde"],
-  camp: ["Lager", "Lager"],
-  fire: ["Feuer", "Feuer"],
-  blaze: ["Brand", "Brände"],
+  ...Object.assign({}, ...GROUP_KITS.map((k) => k.german)),
 };
 export const SIDES: Record<string, string> = { ...GERMAN.sides, neutral: "ohne Seite" };
 /** An id as words, for who has no name here. */

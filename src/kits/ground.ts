@@ -1,6 +1,8 @@
 /** What the effects that stand on the ground put there, by their list (src/kits/index.ts). In Node and on the page. */
-import { KITS } from "./index.ts";
-import type { Ground, Stand } from "./kit.ts";
+import type { Mark } from "../scene/model.ts";
+import { isFire } from "./fire/index.ts";
+import { groupKit, KITS } from "./index.ts";
+import type { Camps, Ground, Site, Stand } from "./kit.ts";
 import { standSmoke } from "./smoke/ground.ts";
 
 const STAND: Record<string, Stand<any>> = {
@@ -8,6 +10,16 @@ const STAND: Record<string, Stand<any>> = {
 };
 
 /** Adds everything of theirs that stands at this second, in the collection's order. */
-export function standKits(out: Parameters<Stand<any>>[0], effects: Record<string, unknown[]>, ground: Omit<Ground, "i">): void {
+export function standKits(out: Camps, effects: Record<string, unknown[]>, ground: Omit<Ground, "i">): void {
   for (const { list } of KITS) if (STAND[list]) (effects[list] ?? []).forEach((now, i) => STAND[list]!(out, now, { ...ground, i }));
+}
+
+/** Adds a group's mark that is no troops, where its element is in the collection; says whether it is. */
+export function standGroup(out: Camps, n: Mark, site: Site): boolean {
+  const kit = groupKit(n.element);
+  if (!kit) return false;
+  // What stands round a fire burns in its place.
+  const inside = isFire(n) && site.marks.some((c) => c.alpha > 0.02 && Math.hypot(n.x - c.x, n.y - c.y) < (groupKit(c.element)?.burns?.(site) ?? 0));
+  if (!inside) kit.stand(out, n, site);
+  return true;
 }

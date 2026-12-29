@@ -7,11 +7,11 @@
  */
 import style from "../../../data/block-style.json" with { type: "json" };
 import type { Footing } from "../../scene/block-ground.ts";
-import type { Camps } from "../../scene/block-camps.ts";
 import { CITY_WIDE, type CityStand } from "../../scene/block-map.ts";
 import { H } from "../../scene/blocks.ts";
 import { CITY_PLANS, type CityPlan } from "../../scene/settings.ts";
 import { fbm } from "../../web/ground-shapes.ts";
+import type { Camps } from "../kit.ts";
 
 type P2 = [number, number];
 const MAP = style.campaign;
