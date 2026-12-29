@@ -6,10 +6,11 @@ import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import { test } from "node:test";
 import style from "../data/block-style.json" with { type: "json" };
-import type { Footing } from "../src/scene/block-ground.ts";
+import { readGround } from "../src/map/ground-pack.ts";
+import { blockGround, footing, type Footing } from "../src/scene/block-ground.ts";
 import { marching, notInBlocks, planAt } from "../src/scene/blocks.ts";
 import type { Men } from "../src/scene/counts.ts";
-import { closedAt, COMMANDERS, outline, standing } from "../src/scene/host.ts";
+import { bannerFoot, clothAt, closedAt, COMMANDERS, outline, standing } from "../src/scene/host.ts";
 import { type Group, momentOf, resolve, type SceneFile, type Script } from "../src/scene/model.ts";
 
 const WIDE = 1e6;
@@ -155,4 +156,24 @@ test("Host: on the map over time each army stands closed beside its spot, on lan
   const box = (l: typeof a) => [Math.min(...l!.map((m) => m.x)), Math.max(...l!.map((m) => m.x)), Math.min(...l!.map((m) => m.y)), Math.max(...l!.map((m) => m.y))] as const;
   const [p, q] = [box(a), box(b)];
   assert.ok(p[1] < q[0] || q[1] < p[0] || p[3] < q[2] || q[3] < p[2], "the two do not cross");
+});
+
+test("Banner: the portrait keeps its shape on the march, and the foot does not hop from summit to summit", () => {
+  // The camera looks down on the banner, so a move towards it shows as a stretch; the portrait ends 0.92 of the cloth's width under its bar.
+  const slant = Math.tan(((style.camera_degrees - style.banner.lean_degrees) * Math.PI) / 180);
+  const at = (x: number, d: number, t: number) => {
+    const [dx, dz] = clothAt(x, d, style.banner.wind.march, t);
+    return [x + dx, -d + dz * slant] as const;
+  };
+  const seen: number[][] = [];
+  for (let t = 0; t < 20; t += 0.1) {
+    const [a, b, c] = [at(-0.4, 0.05, t), at(-0.4, 0.92, t), at(0.4, 0.92, t)];
+    seen.push([a[1] - b[1], c[0] - b[0], a[0] - b[0], c[1] - b[1]]);
+  }
+  for (const i of [0, 1, 2, 3]) assert.ok(Math.max(...seen.map((q) => q[i]!)) - Math.min(...seen.map((q) => q[i]!)) < 0.03, `measure ${i}`);
+  // Over the hills between the Ebro and the Pyrenees: how far it rises and sinks on the way, in widths of the cloth.
+  const land = readGround(new URL("..", import.meta.url).pathname, "campaign")!;
+  const on = footing(blockGround(land.stage, land.relief, land.rivers));
+  const foot = Array.from({ length: 400 }, (_, i) => bannerFoot(on, -316000 + 533 * i, -26000 + 355 * i, 58000) / 58000);
+  assert.ok(foot.reduce((sum, z, i) => sum + (i ? Math.abs(z - foot[i - 1]!) : 0), 0) < 0.75);
 });
