@@ -99,10 +99,32 @@ export const numberOf = (k: Pick<Men, "foot" | "horse">): string => {
 };
 /** How wide the cloth of a leader's banner is, as a share of the picture's width: `large` from 0 (beside others) to 1 (the story is about him). */
 export const leaderWide = (large: number): number => mix(S.leader.small, S.leader.large, large);
-/** The foot of a banner: among mountains it stands nearly as high as the land round it, so that no ridge cuts the cloth. */
+/**
+ * How far a point of a banner's cloth is moved sideways and towards the camera, in widths of the cloth: `x` across it from its
+ * middle, `d` down from its bar, `wind` 0 to 1. The part with the portrait only swings a little, all of one piece: seen from
+ * above, a wave there would stretch the face. Below it the points or the fringe wave.
+ */
+export function clothAt(x: number, d: number, wind: number, t: number): Pair {
+  const free = ease((d - 0.85) / 0.55);
+  return [wind * (0.012 * d * Math.sin(1.7 * t) + 0.02 * free * Math.sin(3.4 * t - 1)), 0.09 * d + 0.11 * free * wind * Math.sin(6 * x - 4 * t)];
+}
+/** Where a banner's foot is felt for, in widths of its cloth: rings round it, close enough that no summit slips between two points. */
+const FEELS: readonly Pair[] = [[0, 1], [0.3, 6], [0.6, 12], [0.9, 18]].flatMap(([r, n]) => Array.from({ length: n! }, (_, i): Pair => [r! * Math.cos((2 * Math.PI * i) / n!), r! * Math.sin((2 * Math.PI * i) / n!)]));
+/**
+ * The foot of a banner: among mountains it stands higher than the land right under it, so that no ridge cuts the cloth. High land
+ * counts for more, and less the farther off it is, so the banner rises and sinks gently as it goes and does not hop at each summit.
+ */
 export function bannerFoot(on: Footing, x: number, y: number, side: number): number {
-  const round = [[0, 0], [1, 0], [-1, 0], [0, 1], [0, -1], [0.7, 0.7], [-0.7, 0.7], [0.7, -0.7], [-0.7, -0.7]].map(([p, q]) => on.height(x + 0.6 * side * p!, y + 0.6 * side * q!));
-  return mix(round.reduce((a, b) => a + b, 0) / round.length, Math.max(...round), 0.6);
+  const round = FEELS.map(([p, q]) => ({ h: on.height(x + side * p, y + side * q), w: 1 - (p * p + q * q) }));
+  const low = Math.min(...round.map((r) => r.h));
+  // A mean in which the high land weighs more.
+  let [sum, all] = [0, 0];
+  for (const { h, w } of round) {
+    const k = w * (1e-6 + (h - low) / side);
+    sum += k * h;
+    all += k;
+  }
+  return sum / all;
 }
 export function leaderAt(s: Scene, group: Group, n: Mark, t: number, wide: number, on: Footing, speed = 0): LeaderStand | null {
   const who = group.leader;

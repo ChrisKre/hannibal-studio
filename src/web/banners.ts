@@ -1,12 +1,12 @@
 /**
  * The commander's banner on the campaign map (#417, decided 29 Dec 2026): a cloth with a portrait or a letter hangs from a
  * bar on a pole under the sign of its side, and a plate over its upper edge carries the name and the number of men. It stands
- * at the head of the army and faces the camera; the cloth waves and the pole sways as the army goes. Everything follows from the stand and the second.
+ * at the head of the army and faces the camera; the lower edge of the cloth waves and the pole sways as the army goes; the portrait keeps its shape. Everything follows from the stand and the second.
  */
 import * as T from "three";
 import style from "../../data/block-style.json" with { type: "json" };
 import { TILT } from "../scene/block-ground.ts";
-import { BANNER, COMMANDERS, type LeaderStand } from "../scene/host.ts";
+import { BANNER, clothAt, COMMANDERS, type LeaderStand } from "../scene/host.ts";
 import { lookOfSide } from "../scene/settings.ts";
 
 const B = style.banner;
@@ -167,15 +167,13 @@ export class Banners {
       const k = Banners.plateScale(l);
       (b.plate.material as T.Material[])[4] = p.mat;
       b.plate.scale.set(p.wide * k, p.tall * k, 1);
-      // The cloth hangs from its bar and moves more towards its lower edge.
       const wind = B.wind.still + (B.wind.march - B.wind.still) * l.go;
       const [a, r] = [b.cloth.array as Float32Array, b.rest];
       for (let i = 0; i < a.length; i += 3) {
         const [x, y] = [r[i]!, r[i + 1]!];
-        const d = Math.max(0, BAR + 0.02 - y);
-        a[i] = x + 0.06 * d * wind * Math.sin(3.1 * t);
-        a[i + 1] = y + 0.05 * d * wind * Math.sin(7 * x - 5 * t);
-        a[i + 2] = r[i + 2]! + d * (0.09 + 0.1 * wind * Math.sin(6 * x + 2 * y - 5.5 * t));
+        const [dx, dz] = clothAt(x, BAR + 0.02 - y, wind, t);
+        a[i] = x + dx;
+        a[i + 2] = r[i + 2]! + dz;
       }
       b.cloth.needsUpdate = true;
       b.o.visible = true;
@@ -183,7 +181,7 @@ export class Banners {
       // It is set up out of the ground and taken down into it: a thing on the land does not fade.
       const s = l.side * l.alpha;
       b.o.scale.set(s, s * UP, s);
-      b.o.rotation.set(-LEAN, 0, B.sway * l.go * Math.sin(5.5 * t));
+      b.o.rotation.set(-LEAN, 0, B.sway * l.go * Math.sin(2.6 * t));
     }
   }
 }
