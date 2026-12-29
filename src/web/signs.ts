@@ -23,7 +23,7 @@ const SIDE_COLOURS = style.sides as Record<string, { top: string }>;
 const LEAVE = 0.35;
 /** Sizes of the letters, and how wide a line may run. */
 const SIZE = { region: 44, word: 21, note: 18, name: 21, line: 20, number: 150, counts: 32, says: 22, small: 17, bubble: 21, question: 46 };
-const WIDE: Partial<Record<SignKind, number>> = { word: 300, letter: 300, plan: 300, intro: 380, source: 376, speech: 290, thought: 290, question: 1000 };
+const WIDE: Partial<Record<SignKind, number>> = { word: 300, letter: 300, plan: 300, race: 300, intro: 380, source: 376, speech: 290, thought: 290, question: 1000 };
 /** Seconds between the lines of a card. */
 const STEP = 0.8;
 const MARGIN = 18;
@@ -31,7 +31,7 @@ const ease = (v: number) => ((v = Math.min(1, Math.max(0, v))), v * v * (3 - 2 *
 const seed = (id: string) => [...id].reduce((k, c) => (k * 31 + c.charCodeAt(0)) >>> 0, 7);
 
 /** Signs whose words are a small label. */
-const LABEL: readonly SignKind[] = ["word", "letter", "plan"];
+const LABEL: readonly SignKind[] = ["word", "letter", "plan", "race"];
 const SCRIBED = style.signs.ways;
 
 interface Line {
@@ -91,7 +91,7 @@ function linesOf(ctx: Ctx, l: Look, n: SignNow, u: number): { rows: Line[]; firs
       rows.push(q);
     }
   };
-  if (LABEL.includes(x.sign)) say("title", x.words, SIZE.word, 0), say("text", x.note, SIZE.note, 2);
+  if (LABEL.includes(x.sign)) say("title", x.number === undefined ? x.words : `${x.number.toLocaleString("de-DE")} ${x.words}`, SIZE.word, 0), say("text", x.note, SIZE.note, 2);
   else if (x.sign === "intro") say("title", x.words, SIZE.name, 0), x.lines!.forEach((q, i) => say("text", q.words, SIZE.line, i ? 4 : 10, 0.5 + i * STEP));
   else if (x.sign === "source") say("text", x.words, SIZE.says, 0), say("small", x.source, SIZE.small, 12);
   else if (x.sign === "number") say("title", x.number!.toLocaleString("de-DE"), SIZE.number * (l.number ?? 1), 0), say("title", x.words, SIZE.counts, l.plates?.includes("number") ? -14 : 4);
@@ -168,7 +168,7 @@ export function boxBeside(size: { w: number; h: number }, stand: Box, order: rea
   return { ...b, side, x: Math.max(margin, Math.min(W - margin - b.w, b.x)), y: Math.max(margin, Math.min(H - margin - b.h, b.y)) };
 }
 
-const ORDER: Partial<Record<SignKind, Side[]>> = { word: ["above", "below", "right", "left"], letter: ["above", "below", "right", "left"], plan: ["right", "above", "below", "left"], speech: ["above", "right", "left", "below"], thought: ["above", "right", "left", "below"] };
+const ORDER: Partial<Record<SignKind, Side[]>> = { word: ["above", "below", "right", "left"], letter: ["above", "below", "right", "left"], plan: ["right", "above", "below", "left"], race: ["right", "left", "above", "below"], speech: ["above", "right", "left", "below"], thought: ["above", "right", "left", "below"] };
 const BESIDE: Side[] = ["right", "left", "below", "above"];
 
 /** Draws the signs of a moment; `px` puts a place of the ground into the picture; `dark`: how far a
@@ -199,7 +199,7 @@ export function drawSigns(ctx: Ctx, signs: readonly SignNow[], u: number, px: (p
     const at = n.at ? px(n.at) : undefined;
     const spot: Point | undefined = n.sign.screen ? [n.sign.screen[0] * W, n.sign.screen[1] * H] : undefined;
     const bare = n.sign.sign === "region" || (["number", "question"].includes(n.sign.sign) && !l.plates?.includes(n.sign.sign));
-    const box = bare ? free(ctx, l, n, u, at ?? spot ?? [W / 2, 0.47 * H], W) : card(ctx, l, n, u, at, spot ?? [W / 2, 0.47 * H], n.way ? goes(ctx, n, u, px, behind) : stands(n), px, W, H);
+    const box = bare ? free(ctx, l, n, u, at ?? spot ?? [W / 2, 0.47 * H], W) : card(ctx, l, n, u, at, spot ?? [W / 2, 0.47 * H], n.way ? goes(ctx, n, u, px, behind) : n.span ? measure(ctx, n, u, px, behind) : stands(n), px, W, H);
     ctx.restore();
     out.push({ id: n.sign.id, box, ...(at ? { at } : {}) });
   }
@@ -215,12 +215,7 @@ function goes(ctx: Ctx, n: SignNow, u: number, px: (p: readonly [number, number]
   const back = line.findLast((p) => Math.hypot(p[0] - x, p[1] - y) > 8 * u) ?? line[0]!;
   const turn = Math.atan2(y - back[1], x - back[0]);
   ctx.save();
-  for (const b of behind) {
-    ctx.beginPath();
-    ctx.rect(0, 0, ctx.canvas.width, ctx.canvas.height);
-    ctx.rect(b.x, b.y, b.w, b.h);
-    ctx.clip("evenodd");
-  }
+  aside(ctx, behind);
   ctx.lineJoin = "round";
   ctx.lineCap = plan ? "butt" : "round";
   // The head of an arrow covers the end of its line.
@@ -257,6 +252,42 @@ function goes(ctx: Ctx, n: SignNow, u: number, px: (p: readonly [number, number]
   letter(ctx, x, y, u, n.of ? SIDE_COLOURS[n.of]?.top : undefined);
   const [w2, h2] = [SCRIBED.letter.size * u, 0.62 * SCRIBED.letter.size * u];
   return { x: x - w2 / 2, y: y - h2 / 2, w: w2, h: h2 };
+}
+/** The lead of one group over another: a measuring line from the one behind to the one ahead, with a stroke across each end. Returns its middle, for the words. */
+function measure(ctx: Ctx, n: SignNow, u: number, px: (p: readonly [number, number]) => Point, behind: readonly Box[]): Box {
+  const q = SCRIBED.race;
+  const [a, b] = n.span!.map(px) as [Point, Point];
+  const long = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1;
+  const [dx, dy] = [(b[0] - a[0]) / long, (b[1] - a[1]) / long];
+  // It keeps clear of both, and never more than a third of the way each.
+  const off = Math.min(q.clear * u, long / 3);
+  const from: Point = [a[0] + dx * off, a[1] + dy * off];
+  const reach = (long - 2 * off) * n.gone!;
+  const to: Point = [from[0] + dx * reach, from[1] + dy * reach];
+  const tick = q.tick * u;
+  ctx.save();
+  aside(ctx, behind);
+  ctx.lineCap = "round";
+  for (const [colour, more] of [[SCRIBED.halo, SCRIBED.around], [q.colour, 0]] as const) {
+    ctx.strokeStyle = colour;
+    ctx.lineWidth = (q.width + more) * u;
+    ctx.beginPath();
+    ctx.moveTo(...from);
+    ctx.lineTo(...to);
+    for (const [x, y] of [from, to]) ctx.moveTo(x - dy * tick, y + dx * tick), ctx.lineTo(x + dy * tick, y - dx * tick);
+    ctx.stroke();
+  }
+  ctx.restore();
+  return { x: (a[0] + b[0]) / 2, y: (a[1] + b[1]) / 2, w: 0, h: 0 };
+}
+/** What follows is drawn behind these boxes. */
+function aside(ctx: Ctx, boxes: readonly Box[]): void {
+  for (const b of boxes) {
+    ctx.beginPath();
+    ctx.rect(0, 0, ctx.canvas.width, ctx.canvas.height);
+    ctx.rect(b.x, b.y, b.w, b.h);
+    ctx.clip("evenodd");
+  }
 }
 /** A letter as it was sent: a sheet of papyrus rolled up and pressed flat, tied with a cord and closed with a seal in the colour of its side. */
 function letter(ctx: Ctx, x: number, y: number, u: number, side = SCRIBED.letter.seal): void {
