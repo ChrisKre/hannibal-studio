@@ -1,8 +1,8 @@
 {
   "event": "hannibal-turns-envoys-away",
-  "hash": "a6631d8406b9e11d38f2467144d744435f36ef1893a7b0dc7ec1ecd04375b0c8",
+  "hash": "6199d5b07e04c14b3c58cb5527673dc95dcaa681ec29f2056d5478b92a7e06b1",
   "verdict": "supported",
-  "reason": "Livy 21.9 has Hannibal's messengers meet the envoys at the sea during the siege and refuse them; the guessed date is not contradicted, though Polybius 3.15 tells of a granted interview at New Carthage instead.",
+  "reason": "Livy 21.9 [3] has men sent by Hannibal to meet the envoys at the sea (\"obviam ad mare missi\") and refuse them; the guessed 219 fits Hoyos c7.3, which puts the siege in the year after 220. Hoyos c7.3 and Goldsworthy p145 both reject the episode, but the title credits it to Livy only.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

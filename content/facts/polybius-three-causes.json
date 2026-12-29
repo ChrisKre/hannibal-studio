@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius names three causes of the war: the anger of Hamilcar, who regarded himself as unconquered in Sicily; the Roman taking of Sardinia with a further payment, which he calls the most important; and the success of Carthage in Iberia, which gave it confidence",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-9",
+      "words": "The cause of this war we must reckon to be the exasperation of Hamilcar"
+    },
+    {
+      "source": "polybius-shuckburgh-3-9",
+      "words": "He regarded himself as unconquered"
+    },
+    {
+      "source": "polybius-shuckburgh-3-10",
+      "words": "evacuated Sardinia, and consented to pay a sum of twelve hundred talents"
+    },
+    {
+      "source": "polybius-shuckburgh-3-10",
+      "words": "This is the second and the most important cause of the subsequent war"
+    },
+    {
+      "source": "polybius-shuckburgh-3-10",
+      "words": "as a third cause of the war the Carthaginian success in Iberia"
+    }
+  ],
+  "hook": "Polybius counts three causes, and Sardinia weighs most",
+  "status": "compared",
+  "compared": {
+    "hash": "ed8f124fd11bd90cb70195f690f600712f702b0e5e85a8b952e0319b47a9ac68"
+  }
+}

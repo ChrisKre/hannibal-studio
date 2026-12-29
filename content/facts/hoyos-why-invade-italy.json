@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos gives reasons why Hannibal went to Italy: waiting in Spain would leave Africa open to a landing, Rome could keep attacking until Carthage was exhausted even if it won, and victories in Italy might break up Rome's alliances",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c8.2"
+    }
+  ],
+  "hook": "Why Italy? Because waiting in Spain cannot win the war",
+  "status": "compared",
+  "compared": {
+    "hash": "3565035f0eb12327b9eb93054e9b0ee69135b8eb16be29af91bd31840c437859"
+  }
+}

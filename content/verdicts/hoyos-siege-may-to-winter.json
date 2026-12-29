@@ -1,0 +1,8 @@
+{
+  "fact": "hoyos-siege-may-to-winter",
+  "hash": "fe0837814f1142638617e1d32fd244408ae7711ca30ec9ba9ef59f4f420e24b3",
+  "verdict": "supported",
+  "reason": "Hoyos c8.1 works out these dates from Polybius' time details, with eight months of siege and the fall in winter.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

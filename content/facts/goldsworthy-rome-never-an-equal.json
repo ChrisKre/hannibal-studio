@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy calls the war a legacy of the first one, which had ended suddenly: after 241 Rome refused to treat Carthage as anything like an equal, while Carthaginians, with a large and wealthy state, saw no reason to be less",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p149"
+    }
+  ],
+  "hook": "One side expects obedience, the other sees an equal",
+  "status": "compared",
+  "compared": {
+    "hash": "964d2f593e4f96e26092042e9327bb6cf474ce59428459356c95c555ae5b4a4f"
+  }
+}

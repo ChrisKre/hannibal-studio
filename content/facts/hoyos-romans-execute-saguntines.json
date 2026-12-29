@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says Roman arbitrators called in to settle strife at Saguntum, probably just weeks before the embassy to Hannibal, had several opponents of the ruling party put to death; he thinks those men had more than likely wanted the town to join the Punic side",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c7.3"
+    }
+  ],
+  "hook": "Roman judges in Saguntum put men to death",
+  "status": "compared",
+  "compared": {
+    "hash": "f0018e05a762877b91b5b968678f3f0b34286c0cf0b8a1d1538e21b4f07ecf1a"
+  }
+}

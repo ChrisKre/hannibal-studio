@@ -1,8 +1,8 @@
 {
   "event": "saguntum-siege",
-  "hash": "bec89ae27431142f20008d4fdc7ceb2260fc64a69fc5264fe7336a7c1c5e3c73",
+  "hash": "4890025763b34a2a946789ebbd17170daf82de9f07434bbbb75781433ca87734",
   "verdict": "supported",
-  "reason": "Polybius 3.17 has Hannibal camp under the walls and besiege the town, and Livy 21.7 agrees; 219 is marked guessed and nothing contradicts it.",
+  "reason": "Polybius 3.17 puts Hannibal himself in camp below the walls directing the siege, and the guessed 219 fits Hoyos c8.1 (about May 219 to the turn of the year).",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

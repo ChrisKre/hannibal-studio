@@ -294,6 +294,55 @@
       "facts": [],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "c5.4": {
+      "date": "2026-12-28",
+      "hash": "a9d9e6760386ddfbad529ef2c7ce466a5203b6a5f71a45fff3384c49f4165530",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "c6.5": {
+      "date": "2026-12-28",
+      "hash": "ab7e48f2662affc4a245c400e3b2c2f341fd6abc3a9a069c965d7936b575d2df",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "c7.3": {
+      "date": "2026-12-28",
+      "hash": "cf9d10664e3c49d65540936f3ea18944a2c080ebac6e5c0ae7ec6ddf9c64a9f2",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "c7.4": {
+      "date": "2026-12-28",
+      "hash": "ecece70a612af174f24145a085379d369b0068444161a46b71fe13c2ca496fbc",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "c7.5": {
+      "date": "2026-12-28",
+      "hash": "e8dc3714fe554703c32ea4f236fc4f0c2378ff35d379748965039ca071304a88",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "c8.1": {
+      "date": "2026-12-28",
+      "hash": "fb8ffef0ec5573a56ef0c19dbc642f704502221bb67efd941c95e0af91d4a063",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "c8.2": {
+      "date": "2026-12-28",
+      "hash": "809332d6214622e79d5225c5b1ece745278aae16285ce9e595480a9827d17548",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

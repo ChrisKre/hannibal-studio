@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy says Hannibal meant from the start to take Saguntum by storm and not by hunger, far more aggressively than Carthage had fought its sieges in the first war with Rome, and lost more men for it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p144"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p145"
+    }
+  ],
+  "hook": "Hannibal wants Saguntum by storm, and pays for it",
+  "status": "compared",
+  "compared": {
+    "hash": "831f575ac82becc1bd625e6f7f5f178e91a24b8e478d1ac76e825522c0ba8f3d"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos dates the Roman embassy to Hasdrubal very likely early in 225, when a great Gallic army was gathering to invade Italy, and thinks the Romans feared he might use the moment, perhaps by marching into southern Gaul or northern Italy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c6.5"
+    }
+  ],
+  "hook": "Rome fears the Gauls, and sends envoys to Spain",
+  "status": "compared",
+  "compared": {
+    "hash": "4fc487f490ed679b4bcd940ef177cd02b72164b21b246336824ac5d8315e535a"
+  }
+}

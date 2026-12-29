@@ -1,8 +1,8 @@
 {
   "event": "war-declared-at-carthage",
-  "hash": "d3c2e2ccb4232915edf536e0398fb50efd70e847ce4901f7233fdd61c7816de5",
+  "hash": "5784d053dd33547e0e6bbc34819824204db9f4880da8ba25b8a43393ae3cee9a",
   "verdict": "supported",
-  "reason": "Livy 21.18 [3] and [13]-[14] put the declaration before the senate at Carthage, Polybius 3.33 agrees on the scene, and no passage contradicts the guessed 218 BC.",
+  "reason": "Livy 21.18 [3]-[14] puts the audience of the senate and the declaration at Carthage, and Polybius 3.33 agrees; the guessed 218 fits Hoyos c5.4, which dates the ultimatum to 218, and Goldsworthy p145, which has the embassy leave late in the winter.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

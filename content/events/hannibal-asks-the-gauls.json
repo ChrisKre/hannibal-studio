@@ -1,0 +1,26 @@
+{
+  "title": "Hannibal's agents sound out the Gauls",
+  "facts": [
+    "hoyos-agents-to-the-gauls",
+    "hoyos-why-invade-italy"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "219",
+      "to": "218",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "saguntum-falls"
+  ],
+  "before": [
+    "over-the-ebro"
+  ],
+  "topics": [
+    "strategy"
+  ]
+}

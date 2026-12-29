@@ -1564,6 +1564,68 @@
       "facts": [],
       "covered": [],
       "note": "Batch reading (#552)."
+    },
+    "p143": {
+      "date": "2026-12-28",
+      "hash": "1e522d78348d1cb54492406ca7e6377f9971d6c1b4d5b808c8e1c8c0934daff4",
+      "facts": [
+        "goldsworthy-ebro-no-great-restriction"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p144": {
+      "date": "2026-12-28",
+      "hash": "b5878b79ea54e35170ac235d4a943fec29de65335ec27e40be21acd8efab6b5b",
+      "facts": [
+        "goldsworthy-saguntum-far-south-of-the-ebro",
+        "goldsworthy-storm-not-starve"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p145": {
+      "date": "2026-12-28",
+      "hash": "edb7a92a6017e35c1433ddb6509e9c53b4f970c243c818e985fe89f2480eabac",
+      "facts": [
+        "goldsworthy-second-embassy-rejected",
+        "goldsworthy-storm-not-starve",
+        "goldsworthy-war-perhaps-voted-before",
+        "goldsworthy-who-led-the-last-embassy"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p146": {
+      "date": "2026-12-28",
+      "hash": "f8d432020ff78011639aa7f654483edcec4a0087b6b2a798e63e7bb3f3483c00",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p147": {
+      "date": "2026-12-28",
+      "hash": "7aa5aa136971367016655204268053aa88f230881eef53440c132a400ed4cd4c",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p148": {
+      "date": "2026-12-28",
+      "hash": "79ad0b34f9969ebb4d52c033f227731922b75665b119672d110a95911cc4a46f",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p149": {
+      "date": "2026-12-28",
+      "hash": "1d7ea4d1dd8c2145d5b9549f8d67fbf55fbb85f23bfe0e350655ceec8d450ece",
+      "facts": [
+        "goldsworthy-carthage-had-always-backed-down",
+        "goldsworthy-rome-never-an-equal"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
     }
   }
 }

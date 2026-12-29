@@ -1380,6 +1380,84 @@
       ],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.8": {
+      "date": "2026-12-28",
+      "hash": "56fe72e35a66b0b3f055fbf8f4703d19e4e04538911aef92f2a9e0f4c39fff90",
+      "facts": [
+        "polybius-against-fabius-on-hannibals-war"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.9": {
+      "date": "2026-12-28",
+      "hash": "cc5f194dc36f002c96f24a18d24ebefca59423b3153d35b6e12a884de7479123",
+      "facts": [
+        "polybius-three-causes"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.10": {
+      "date": "2026-12-28",
+      "hash": "8942fe328f9ea38d776d78c2f1f83e029a6b5d5f9acd2cfb258d52b832a2eb01",
+      "facts": [
+        "polybius-three-causes"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.12": {
+      "date": "2026-12-28",
+      "hash": "6edd9a35b5882b1bdce74126027d4e0b0d0f4eb8380f8682330a20285321eba1",
+      "facts": [
+        "polybius-hamilcar-inspired-hatred"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.24": {
+      "date": "2026-12-28",
+      "hash": "3a589fe8fd0d159809fc726129ff1960364373d3d82d5ce29ad5c0f719dfd0d2",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.27": {
+      "date": "2026-12-28",
+      "hash": "55c64ef344c208236157757103c40b17f72461f540d78906307378541618a365",
+      "facts": [],
+      "covered": [
+        "ebro-treaty-polybius",
+        "sardinia-given-up"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.28": {
+      "date": "2026-12-28",
+      "hash": "f335284bfa6a22680d0118a0635c9695ae2fb0b9f303b2634bcef5f9f71d16c4",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.29": {
+      "date": "2026-12-28",
+      "hash": "281af4c005cf4e82ae942e3b307e5b3fe15ebd308b69fbd388093aad5d2e0613",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.30": {
+      "date": "2026-12-28",
+      "hash": "2d9badf1cc12fcc4ca85fe542439d44b1a838936ed1ba6501427ef286a783eab",
+      "facts": [
+        "polybius-who-is-to-blame"
+      ],
+      "covered": [
+        "saguntum-in-romes-faith"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

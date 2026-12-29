@@ -1,0 +1,9 @@
+{
+  "fact": "hoyos-why-invade-italy",
+  "hash": "bac670882f55ba46ff1f3084fe40c6d5e302c1c15ce41adf505f2cac657e723d",
+  "verdict": "supported",
+  "reason": "Hoyos c8.2 gives all three reasons (Africa exposed to invasion, repeated attacks ending in exhaustion even after a win, allies defecting after victories) and says that winning in Spain would not finish the war, which carries the hook.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}
