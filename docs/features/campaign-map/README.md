@@ -162,10 +162,10 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 | Small label for a word | What a strange word means | Yes |
 | **Who goes where** | | |
 | The army is the arrow | Who marches where, and how the army melts | Yes; its trail not |
-| Arrow for a plan | What someone means to do | Partly: a solid arrow, not a dashed one |
+| Arrow for a plan | What someone means to do | Yes |
 | Fleet with a wake | An army on the sea | Partly: ships, no wake |
 | Race against each other | Two want the same place, one is too late | No |
-| Letter or envoys on the way | News travels, and it takes time | No |
+| Letter or envoys on the way | News travels, and it takes time | Yes |
 | **Who holds what** | | |
 | Spotlight | "Look at this power" | Yes |
 | Land changes sides | A region goes over | Partly: it fades, it does not spread from a place |
@@ -233,7 +233,20 @@ The default for all films without a choice of their own is one name, `signs.styl
 
 - **What is a guess in them:** the stone follows the coffin of Scipio Barbatus, but nobody carved speech bubbles. The book is more than 1,300 years younger than the story.
 
-In the map scene of the Rhône half, ten signs use all eight. In the [editor](../scene-editor/README.md#what-you-can-do-today) you click a sign, move it, change its time and its words, and delete it.
+In the map scene of the Rhône half, ten signs use all eight.
+
+### Signs with a way
+
+![A sealed letter on its way down the Rhône to the Romans; a dashed way from Hannibal's banner over the Alps](evidence/letter-and-plan.jpg)
+
+- **The letter:** a rolled papyrus with a seal in the colour of its side goes along its way and leaves dots behind it; its small label goes with it. In the Rhône film the report that Hannibal stands at the river reaches Scipio.
+- **The planned march:** a dashed line grows from the army to its goal, where a label waits. **Dashes are what somebody means to do, never what happened.** A march that happens is the army itself. In the Rhône film the line leads over the Alps while the narrator tells what the messengers said.
+- **Both need a fact, and must say what of their way is chosen,** because the sources rarely give the way itself. Their lines run behind the banners and look the same in every style; only the label follows the style.
+- **What is a guess:** the papyrus and its seal. Nobody says that this report was written.
+
+### In the editor
+
+In the [editor](../scene-editor/README.md#what-you-can-do-today) you click a sign, move it, change its time and its words, and delete it. The way of a letter or a plan cannot be pulled there yet; a note asks the agent.
 
 ## The story lights the map
 

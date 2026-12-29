@@ -5,12 +5,12 @@
  */
 import style from "../../data/block-style.json" with { type: "json" };
 import { type Side, SIDES } from "./settings.ts";
-import { type BeatTime, type Lockable, type Pair, type Pos, type Scene, groupAt, place, timeOf } from "./model.ts";
+import { type BeatTime, type Lockable, type Pair, type Pos, type Scene, ease, groupAt, place, timeOf } from "./model.ts";
 
 /** `region` the name of a land; `word` a small label that explains something; `intro` a card for a new person; `number`
  * one large number; `source` a card with who says so; `speech` what someone said; `thought` what someone believed;
- * `question` the question the story now asks. */
-export const SIGNS = ["region", "word", "intro", "number", "source", "speech", "thought", "question"] as const;
+ * `question` the question the story now asks; `letter` a message on its way; `plan` a way somebody means to go. */
+export const SIGNS = ["region", "word", "intro", "number", "source", "speech", "thought", "question", "letter", "plan"] as const;
 export type SignKind = (typeof SIGNS)[number];
 /** Which side of its place a sign stands on; the drawing picks the one with room unless said. */
 export const BESIDE = ["left", "right", "above", "below"] as const;
@@ -25,6 +25,8 @@ export interface Sign extends Lockable {
   on?: Pos | { group: string };
   /** Or a fixed spot in the picture, 0,0 top left to 1,1 bottom right. A number and a question stand in the middle unless said. */
   screen?: Pair;
+  /** `letter`, `plan`: instead of `on`, the points it goes through, first to last. */
+  way?: Pos[];
   beside?: (typeof BESIDE)[number];
   /** Whose it is, for a style that gives each side its own material; the side of its group unless said. */
   of?: Side;
@@ -51,10 +53,15 @@ export interface SignNow {
   of?: Side;
   at?: Pair;
   first?: Pair;
+  /** Its whole way as a curve, and how much of it is gone, 0 to 1. */
+  way?: Pair[];
+  gone?: number;
 }
 
 const BARE: readonly SignKind[] = ["number", "question"];
 const SAYS: readonly SignKind[] = ["source", "speech", "thought"];
+/** The signs with a way, and the share of its time each needs to the end of it; then it rests there. */
+export const GOES: Partial<Record<SignKind, number>> = { letter: 0.7, plan: 0.6 };
 export const LINES = 3;
 
 export const onGroup = (on: Sign["on"]): string | null => (on && typeof on === "object" && !Array.isArray(on) && "group" in on ? on.group : null);
@@ -73,7 +80,13 @@ export function checkSigns(s: Scene): void {
     if (timeOf(x.to, s.beats) <= timeOf(x.from, s.beats)) throw new Error(`${what}: "to" comes before "from"`);
     if (!x.words?.trim()) throw new Error(`${what}: has no "words"`);
     if (x.on && x.screen) throw new Error(`${what}: hangs on one thing: "on" or "screen", not both`);
-    if (!x.on && !x.screen && !BARE.includes(x.sign)) throw new Error(`${what}: say what it hangs on: "on" a place or a group, or a spot of the "screen"`);
+    if (x.sign in GOES) {
+      if (x.on || x.screen) throw new Error(`${what}: a ${x.sign} has a "way", not a place`);
+      if (!Array.isArray(x.way) || x.way.length < 2) throw new Error(`${what}: "way" is a list of two points or more`);
+      const p = x.way.map((q) => place(s.route, q, s.named));
+      if (p.some((q, k) => k > 0 && q[0] === p[k - 1]![0] && q[1] === p[k - 1]![1])) throw new Error(`${what}: two points of its "way" are the same`);
+    } else if (x.way) throw new Error(`${what}: a "way" belongs to ${Object.keys(GOES).join(" and ")}`);
+    else if (!x.on && !x.screen && !BARE.includes(x.sign)) throw new Error(`${what}: say what it hangs on: "on" a place or a group, or a spot of the "screen"`);
     if (x.beside !== undefined && !BESIDE.includes(x.beside)) throw new Error(`${what}: no side "${x.beside}" (${BESIDE.join(", ")})`);
     if (x.of !== undefined && !SIDES.includes(x.of)) throw new Error(`${what}: no side "${x.of}" it could be of (${SIDES.join(", ")})`);
     if (x.screen && !(x.screen.length === 2 && x.screen.every((v) => v >= 0 && v <= 1))) throw new Error(`${what}: "screen" is two numbers from 0 to 1`);
@@ -87,6 +100,34 @@ export function checkSigns(s: Scene): void {
   }
 }
 
+/** A curve through the points of a way (Catmull-Rom), so that a pulled point stays on it. */
+export function curve(points: readonly Pair[], steps = 16): Pair[] {
+  const out: Pair[] = [points[0]!];
+  for (let i = 1; i < points.length; i++) {
+    const [b, c] = [points[i - 1]!, points[i]!];
+    const [a, d] = [points[i - 2] ?? b, points[i + 1] ?? c];
+    for (let n = 1; n <= steps; n++) {
+      const v = n / steps;
+      out.push([0, 1].map((k) => 0.5 * (2 * b[k]! + (c[k]! - a[k]!) * v + (2 * a[k]! - 5 * b[k]! + 4 * c[k]! - d[k]!) * v ** 2 + (3 * b[k]! - a[k]! - 3 * c[k]! + d[k]!) * v ** 3)) as Pair);
+    }
+  }
+  return out;
+}
+/** The first part of a line, up to a share of its length; its last point is where one is then. */
+export function partOf(line: readonly Pair[], share: number): Pair[] {
+  const long = line.map((p, i) => (i ? Math.hypot(p[0] - line[i - 1]![0], p[1] - line[i - 1]![1]) : 0));
+  let left = Math.min(1, Math.max(0, share)) * long.reduce((k, v) => k + v, 0);
+  const out: Pair[] = [line[0]!];
+  for (let i = 1; i < line.length; i++) {
+    const [p, q] = [line[i - 1]!, line[i]!];
+    const f = Math.min(1, left / (long[i]! || 1));
+    out.push([p[0] + (q[0] - p[0]) * f, p[1] + (q[1] - p[1]) * f]);
+    if (left <= long[i]!) break;
+    left -= long[i]!;
+  }
+  return out;
+}
+
 /** The signs shown at a second, in the order of the file. */
 export function signsAt(s: Scene, t: number): SignNow[] {
   const out: SignNow[] = [];
@@ -94,7 +135,14 @@ export function signsAt(s: Scene, t: number): SignNow[] {
     const [a, b] = [timeOf(x.from, s.beats), timeOf(x.to, s.beats)];
     if (t < a || t >= b) continue;
     const of = x.of ?? s.file.groups.find((g) => g.id === onGroup(x.on))?.side;
-    out.push({ sign: x, age: t - a, left: b - t, ...(of ? { of } : {}), ...(x.on ? { at: anchor(s, x, t), first: anchor(s, x, a) } : {}) });
+    const now: SignNow = { sign: x, age: t - a, left: b - t, ...(of ? { of } : {}) };
+    if (x.way) {
+      const way = curve(x.way.map((p) => place(s.route, p, s.named)));
+      const gone = ease((t - a) / (GOES[x.sign]! * (b - a)));
+      // The words go with a letter and keep the side with room at the middle of its way; those of a plan stand at its goal.
+      const [here, first] = x.sign === "letter" ? [partOf(way, gone).at(-1)!, partOf(way, 0.5).at(-1)!] : [way.at(-1)!, way.at(-1)!];
+      out.push({ ...now, at: here, first, way, gone });
+    } else out.push({ ...now, ...(x.on ? { at: anchor(s, x, t), first: anchor(s, x, a) } : {}) });
   }
   return out;
 }
@@ -157,7 +205,8 @@ export function signProblems(s: Scene, claim: (fact: string) => string | null): 
   const spans = s.file.signs.map((x) => ({ x, a: timeOf(x.from, s.beats), b: timeOf(x.to, s.beats) }));
   for (const { x, a, b } of spans) {
     if (x.sign !== "question" && !x.facts?.length && !(x.assume ?? x.without_fact)?.trim()) say("error", x, `rests on nothing: name its "facts", or say in "assume" what is taken for granted`);
-    if (["number", "source", "speech", "thought"].includes(x.sign) && !x.facts?.length) say("error", x, `a ${x.sign} needs a fact`);
+    if (["number", "source", "speech", "thought", "letter", "plan"].includes(x.sign) && !x.facts?.length) say("error", x, `a ${x.sign} needs a fact`);
+    if (x.way && !x.assume?.trim()) say("error", x, `say in "assume" what of its way no source gives`);
     for (const l of x.lines ?? []) if (!l.facts?.length) say("error", x, `the line "${l.words}" names no fact`);
     for (const f of new Set([...(x.facts ?? []), ...(x.lines ?? []).flatMap((l) => l.facts ?? [])])) if (claim(f) === null) say("error", x, `no fact "${f}"`);
     if (x.sign === "number" && x.facts?.length && !x.facts.some((f) => numbersIn(claim(f) ?? "").has(x.number!))) say("error", x, `none of its facts gives the number ${x.number}`);
