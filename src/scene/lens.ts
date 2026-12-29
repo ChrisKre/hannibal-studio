@@ -87,6 +87,12 @@ export function lensOf(s: Scene, t: number): LensItem[] {
     out.push({ id: `texts/${i}`, what: `Text „${x.text}“`, sure: sureOf(x.facts, "assumed"), facts: x.facts ?? [], ...(x.without_fact ? { why: x.without_fact } : {}), ...(shape ? { shape } : {}) });
   });
 
+  for (const { sign: x, at: on } of m.signs) {
+    const facts = [...new Set([...(x.facts ?? []), ...(x.lines ?? []).flatMap((l) => l.facts)])];
+    const why = [x.source, x.assume ?? x.without_fact].filter(Boolean).join(" · ");
+    out.push({ id: `signs/${x.id}`, what: `Zeichen „${x.words}“`, sure: sureOf(facts, "assumed"), facts, ...(why ? { why } : {}), shape: on ? { ground: [on] } : { screen: x.screen ?? [0.5, 0.47] } });
+  }
+
   f.arrows.forEach((a, i) => {
     if (t < at(a.at)) return;
     out.push({ id: `arrows/${i}`, what: "Pfeil", sure: sureOf(a.facts, "assumed"), facts: a.facts ?? [], shape: { ground: [pos(a.from), pos(a.to)], line: true } });

@@ -23,8 +23,8 @@
     },
     {
       "from": "rom",
-      "to": "rom +6.5",
-      "why": "Scipio's fleet along the coast from Pisa, on the campaign map; then the landing on the Rhône stage"
+      "to": "rom.end",
+      "why": "Scipio's fleet along the coast from Pisa and his landing, on the campaign map: he thinks Hannibal far away while Hannibal's army stands in the same picture."
     },
     {
       "from": "zum-ersten-mal",
@@ -617,7 +617,7 @@
           "facing": 300
         },
         {
-          "at": "rom +6.5",
+          "at": "rom.end",
           "seconds": 0,
           "alpha": 0
         }
@@ -904,35 +904,68 @@
           "alpha": 0
         }
       ]
+    },
+    {
+      "id": "scipio",
+      "element": "counter.foot",
+      "side": "rome",
+      "for": "publius-scipio",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "scipio-lands-at-massalia",
+        "scipio-consul"
+      ],
+      "note": "Scipio's army at its landing. Where it stood by the river mouth is chosen; the number of its men is not told here.",
+      "men": [
+        {
+          "at": "rom",
+          "unknown": true,
+          "facts": [
+            "scipio-lands-at-massalia"
+          ]
+        }
+      ],
+      "leader": {
+        "person": "publius-scipio",
+        "number": false,
+        "keys": [
+          {
+            "at": "rom",
+            "seconds": 0,
+            "show": "small"
+          }
+        ]
+      },
+      "keys": [
+        {
+          "at": "rom",
+          "line": [
+            [
+              92000,
+              262000
+            ],
+            [
+              92000,
+              262000
+            ]
+          ],
+          "alpha": 0
+        },
+        {
+          "at": "rom +6",
+          "seconds": 0.6,
+          "alpha": 1
+        },
+        {
+          "at": "rom.end",
+          "seconds": 0,
+          "alpha": 0
+        }
+      ]
     }
   ],
   "texts": [
-    {
-      "text": "15 Tage",
-      "kind": "label",
-      "from": "was-noch-kommt +3",
-      "to": "die-frage-der-folge",
-      "on": [
-        338000,
-        470000
-      ],
-      "facts": [
-        "fifteen-days-over-the-alps"
-      ]
-    },
-    {
-      "text": "fast die Hälfte verloren",
-      "kind": "label",
-      "from": "was-noch-kommt +7",
-      "to": "die-frage-der-folge",
-      "on": [
-        338000,
-        420000
-      ],
-      "facts": [
-        "army-at-the-rhone"
-      ]
-    },
     {
       "text": "Folge 4 · Über Rhône und Alpen",
       "kind": "caption",
@@ -943,22 +976,6 @@
         0.5
       ],
       "without_fact": "label"
-    },
-    {
-      "text": "Schwur",
-      "kind": "label",
-      "from": "der-schwur +4",
-      "to": "der-schwur.end",
-      "on": {
-        "place": "carthage",
-        "shift": [
-          0,
-          150000
-        ]
-      },
-      "facts": [
-        "oath-at-the-altar"
-      ]
     },
     {
       "text": "8 Monate Belagerung",
@@ -1057,38 +1074,6 @@
       },
       "facts": [
         "scipio-lands-at-massalia"
-      ]
-    },
-    {
-      "text": "Gnaeus",
-      "kind": "label",
-      "from": "die-brueder +7",
-      "to": "die-brueder.end",
-      "on": {
-        "place": "mouth",
-        "shift": [
-          -100000,
-          -80000
-        ]
-      },
-      "facts": [
-        "gnaeus-sent-to-iberia"
-      ]
-    },
-    {
-      "text": "Publius",
-      "kind": "label",
-      "from": "die-brueder +10",
-      "to": "die-brueder.end",
-      "on": {
-        "place": "mouth",
-        "shift": [
-          100000,
-          -72000
-        ]
-      },
-      "facts": [
-        "gnaeus-sent-to-iberia"
       ]
     }
   ],
@@ -1274,6 +1259,169 @@
       "facts": [
         "army-over-the-pyrenees",
         "rhone-crossing-place"
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "id": "tage-in-den-alpen",
+      "sign": "number",
+      "from": "was-noch-kommt +2.9",
+      "to": "was-noch-kommt +6.4",
+      "number": 15,
+      "words": "Tage in den Alpen",
+      "screen": [
+        0.5,
+        0.72
+      ],
+      "facts": [
+        "fifteen-days-over-the-alps"
+      ]
+    },
+    {
+      "id": "verluste",
+      "sign": "source",
+      "from": "was-noch-kommt +6.6",
+      "to": "was-noch-kommt +11.8",
+      "on": [
+        236000,
+        460000
+      ],
+      "words": "Fast die Hälfte des Heeres bleibt in den Pässen.",
+      "source": "Polybios 3,60",
+      "facts": [
+        "army-at-the-rhone"
+      ]
+    },
+    {
+      "id": "schwur",
+      "sign": "speech",
+      "from": "der-schwur +5",
+      "to": "der-schwur.end",
+      "on": {
+        "group": "flamme"
+      },
+      "words": "Nie werde ich ein Freund Roms.",
+      "source": "Hannibal, nach Polybios 3,11",
+      "facts": [
+        "oath-at-the-altar"
+      ]
+    },
+    {
+      "id": "scipio",
+      "sign": "intro",
+      "from": "rom +0.9",
+      "to": "rom +6.4",
+      "screen": [
+        0.8,
+        0.22
+      ],
+      "words": "Publius Cornelius Scipio",
+      "lines": [
+        {
+          "words": "Konsul des Jahres 218 v. Chr.",
+          "facts": [
+            "scipio-consul"
+          ]
+        },
+        {
+          "words": "Ihm ist Spanien zugelost",
+          "facts": [
+            "scipio-consul"
+          ]
+        },
+        {
+          "words": "Kommt mit sechzig Schiffen",
+          "facts": [
+            "scipio-lands-at-massalia"
+          ]
+        }
+      ],
+      "facts": [
+        "scipio-consul"
+      ]
+    },
+    {
+      "id": "irrtum",
+      "sign": "thought",
+      "from": "rom +7",
+      "to": "rom.end",
+      "on": {
+        "group": "scipio"
+      },
+      "words": "Hannibal ist noch weit weg.",
+      "source": "Polybios 3,41",
+      "facts": [
+        "scipio-thinks-hannibal-far"
+      ],
+      "beside": "right"
+    },
+    {
+      "id": "gallien",
+      "sign": "region",
+      "from": "zum-ersten-mal +0.4",
+      "to": "zum-ersten-mal +6.6",
+      "on": [
+        -10000,
+        470000
+      ],
+      "words": "Gallien",
+      "without_fact": "The land's name, as the script says it"
+    },
+    {
+      "id": "volcae",
+      "sign": "word",
+      "from": "zum-ersten-mal +7.4",
+      "to": "zum-ersten-mal.end",
+      "on": {
+        "group": "volcae"
+      },
+      "words": "Volcae",
+      "note": "wohnen an beiden Ufern der Rhône",
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ],
+      "beside": "right"
+    },
+    {
+      "id": "gnaeus",
+      "sign": "word",
+      "from": "die-brueder +7",
+      "to": "die-brueder +10.5",
+      "on": {
+        "group": "schiffe-west"
+      },
+      "words": "Gnaeus",
+      "note": "mit dem Heer nach Spanien",
+      "facts": [
+        "gnaeus-sent-to-iberia"
+      ],
+      "beside": "below"
+    },
+    {
+      "id": "publius",
+      "sign": "word",
+      "from": "die-brueder +10.8",
+      "to": "die-brueder.end",
+      "on": {
+        "group": "schiffe-ost"
+      },
+      "words": "Publius",
+      "note": "zurück nach Italien",
+      "facts": [
+        "gnaeus-sent-to-iberia"
+      ],
+      "beside": "below"
+    },
+    {
+      "id": "die-frage",
+      "sign": "question",
+      "from": "die-alpen-warten +12.4",
+      "to": "die-alpen-warten.end +1.4",
+      "words": "Kommt er über die Alpen?",
+      "screen": [
+        0.5,
+        0.72
       ]
     }
   ]

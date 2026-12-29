@@ -2485,9 +2485,9 @@
       "why": "The question of the episode: the army at the river, the Gauls on the far bank, and far south the Romans at the coast, in one picture."
     },
     {
-      "from": "rom +6.5",
+      "from": "rom-sucht",
       "to": "rom-sucht.end",
-      "why": "Scipio's fleet off the river mouth, about 60 km south of the crossing, and his 300 horsemen setting off north (rom-sucht): outside the 20 m crossing stage, so on the wide Rhône stage."
+      "why": "His 300 horsemen setting off north from the mouth (rom-sucht), about 60 km south of the crossing: outside the 20 m crossing stage, so on the wide Rhône stage. The landing itself is on the campaign map."
     },
     {
       "from": "scipio-kommt",

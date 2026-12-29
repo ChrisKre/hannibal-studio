@@ -49,3 +49,5 @@ Make it again when `src/scene/block-map.ts`, `src/scene/counts.ts`, `src/web/blo
 `toolkit.jpg` (29 December): nine sketches from the workshop page, drawn over stills of the campaign stage. The page's code is in the project files, `campaign-map-toolkit/workshop-29-dec/`; the studio does not use it. The three ways over the Alps in it are invented lines, not researched routes.
 
 `still-camera.jpg` (29 December): `npm run scene -- stills rhone-uebergang-karte 64 104 38 129`, two and two.
+
+`signs.jpg` (29 December): `npm run scene -- stills rhone-uebergang-karte 29.5 33 61 140.5 144 186 192 624.5 642.8 --size 1280x720`, three and three. The rules behind them: `node --test tests/signs.test.ts` (1 second).

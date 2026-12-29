@@ -4,7 +4,7 @@ Nothing here is decided. A point that is settled moves into the [README](README.
 
 ## How the toolkit is used and built
 
-The set of tools and the rule that keeps it calm are decided ([README](README.md#the-toolkit)); **everything below is a proposal, and building it waits for the owner's word**. Discussion: [#243](https://github.com/ChrisKre/hannibal-studio/issues/243), questions: [#244](https://github.com/ChrisKre/hannibal-studio/issues/244).
+The set of tools and the rule that keeps it calm are decided, and the signs made of words are built ([README](README.md#signs-made-of-words)); **everything else below is a proposal, and building it waits for the owner's word**. Discussion: [#243](https://github.com/ChrisKre/hannibal-studio/issues/243), questions: [#244](https://github.com/ChrisKre/hannibal-studio/issues/244).
 
 ### Reusable: one tool, many scenes
 
@@ -16,22 +16,14 @@ What works today is already used this way: a banner, a spotlight or a date plate
 
 ### What the agent writes
 
-What exists keeps its own words: `texts`, `arrows`, `cities`, `spotlights`, `realms`, `moods`, and `groups` with `men` and `leader` ([scenes](../scenes/formats.md#scenes-contentscenesidjson)). **All new signs share one list, `signs`,** so that the check, the timeline and the editor learn them once and not thirty times. An invented example of the form:
+What exists keeps its own words: `texts`, `arrows`, `cities`, `spotlights`, `realms`, `moods`, and `groups` with `men` and `leader` ([scenes](../scenes/formats.md#scenes-contentscenesidjson)). **All signs share one list, `signs`** ([format](formats.md#signs-the-list-signs)), so that the check, the timeline and the editor learn them once and not thirty times. Signs of later steps join it with fields of their own. An invented example:
 
 ```json
-"signs": [
-  { "id": "gesandte", "sign": "letter", "from": "rom +1", "to": "rom.end",
-    "way": ["placentia", "crossing"], "facts": ["magalus-and-the-boii"] },
-  { "id": "irrtum", "sign": "thought", "from": "rom +4", "to": "rom.end",
-    "on": { "group": "scipio" }, "words": "Hannibal ist noch weit weg.",
-    "source": "Polybios 3,41", "facts": ["scipio-thinks-hannibal-far"] }
-]
+{ "id": "gesandte", "sign": "letter", "from": "rom +1", "to": "rom.end",
+  "way": ["placentia", "crossing"], "facts": ["magalus-and-the-boii"] }
 ```
 
-- **Every sign has** `id`, `sign`, `from`, `to`, and `facts` or `assume`. The `id` never changes, so that notes and corrections hold on to it. Some have `words`, a `way`, or a field of their own.
-- **Every sign hangs on one thing:** a free place, an army, a city, or a corner of the picture. That decides what a drag does.
-- **Numbers come from facts.** A sign shows a figure only if a fact it names gives it.
-- **`npm run check` would warn** when two signs begin in one sentence, when a fourth stands at the same time, and at the third sidebar of an episode. What is simply true on the map (banners, armies, cities, borders, siege rings, scars, the date plate, fog, night) does not count as a sign. *This line between sign and state is our reading.*
+The check would also warn at the third sidebar of an episode. What is simply true on the map (banners, armies, cities, borders, siege rings, scars, the date plate, fog, night) does not count as a sign. *This line between sign and state is our reading.*
 
 The way through the workflow: the script marks the moment in words ([below](#how-a-script-marks-a-map-moment)), the storyboard shows it as a picture, the scene designer writes the entry, the owner corrects it in the editor.
 
@@ -61,13 +53,6 @@ What the owner changes is locked and the agent leaves it, as everywhere in the [
 | The army is the arrow | A `march` in `intents` (works); its trail comes by itself | Pull the way (works) | 2 |
 | Spotlight | `spotlights` (works) | Time (works) | – |
 | Night | `moods` (works) | Time (works) | – |
-| Name of a land | `signs`: `region`, words, place | Like every sign | 1 |
-| Small label for a word | `signs`: `word`, words, the thing it explains | Like every sign | 1 |
-| Card for a new person | `signs`: `intro`, person, up to three lines, each with its fact | Like every sign | 1 |
-| One big number | `signs`: `number`, the fact, a word for it | Like every sign, but not the number | 1 |
-| Card with the source | `signs`: `source`, words, the passage | Like every sign, but not the passage | 1 |
-| Thought cloud, speech bubble | `signs`: `thought` or `speech`, who, words, the source | Like every sign | 1 |
-| The question | `signs`: `question`, words | Time, words | 1 |
 | Fleet with a wake | A `march` of ships (works); the wake comes by itself | Time | 2 |
 | Arrow for a plan | `arrows` with `plan: true`, a way of several points | Pull its points | 2 |
 | Letter or envoys on the way | `signs`: `letter`, `way` | Pull its points | 2 |
@@ -99,16 +84,15 @@ A step is built for a film that needs it, and only the tools its storyboard asks
 
 | Step | What | First needed by |
 |---|---|---|
-| **1. The list, and signs made of words** | `signs` in the scene file, the check, the editor's layer; before the first sign, change and delete in the editor ([#392](https://github.com/ChrisKre/hannibal-studio/issues/392)), as the [editor's proposal](../scene-editor/proposal.md#the-order-of-building) recommends too; then name, label, card, number, source, bubble, cloud, question. One plate drawn several ways, so the cheapest eight | The Rhône half of episode 4 |
+| 1. The list, and signs made of words | Built ([README](README.md#signs-made-of-words)); the editor's side is open | The Rhône half of episode 4 |
 | **2. What moves on the map** | Trail, wake, dashed plan, letter, race, fog, small map | The Rhône half of episode 4 |
 | **3. The mountains** | Stones for days, height, possible ways, snow | The Alps, episode 4 |
 | **4. The great battles** | Swords, scars, face-off, losses, two versions, sidebar, ribbon | Cannae, episode 10 |
 | **5. The cities change sides** | Siege ring, spreading colour, wavering city, bond, coins | Capua, episodes 11 to 17 |
 
-### Questions for the owner
+### Question for the owner
 
-1. **What may a speech bubble say?** *Recommended:* only what a source reports, in German; quotation marks only for direct speech in the source; the source's name small under the bubble; a reported belief as a thought cloud.
-2. **Start step 1?** *Recommended:* yes, with the tools the Rhône storyboard asks for.
+**What may a speech bubble say?** *Recommended:* only what a source reports, in German; quotation marks only for direct speech in the source; the source's name small under the bubble; a reported belief as a thought cloud. The signs in the Rhône film follow this until he decides.
 
 Our proposals on the page, not decided: one thing moves at a time (the camera [stands still](README.md#the-camera-stands-still) already); words stand at the place, not in a sidebar, unless three or more things are compared; at most six words on a label and twenty on a card, never the narrator's sentence; panels keep fixed corners; an episode takes about eight tools.
 

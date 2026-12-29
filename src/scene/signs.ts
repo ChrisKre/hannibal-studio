@@ -1,0 +1,173 @@
+/**
+ * Signs of the campaign map (#616): the storytelling tools that are laid over the map for the length of a sentence. A
+ * scene file's list `signs` says what a sign is, its words, its place and its facts; how it looks is one named style
+ * (`signs` in data/block-style.json), drawn by src/web/signs.ts. Exact format: docs/features/campaign-map/formats.md.
+ */
+import { type Side, SIDES } from "./elements.ts";
+import { type BeatTime, type Lockable, type Pair, type Pos, type Scene, groupAt, place, timeOf } from "./model.ts";
+
+/** `region` the name of a land; `word` a small label that explains something; `intro` a card for a new person; `number`
+ * one large number; `source` a card with who says so; `speech` what someone said; `thought` what someone believed;
+ * `question` the question the story now asks. */
+export const SIGNS = ["region", "word", "intro", "number", "source", "speech", "thought", "question"] as const;
+export type SignKind = (typeof SIGNS)[number];
+/** Which side of its place a sign stands on; the drawing picks the one with room unless said. */
+export const BESIDE = ["left", "right", "above", "below"] as const;
+
+export interface Sign extends Lockable {
+  /** Never changes: the editor and the notes know the sign by it. */
+  id: string;
+  sign: SignKind;
+  from: string;
+  to: string;
+  /** What it belongs to: a place on the ground, or a group, with which it goes. */
+  on?: Pos | { group: string };
+  /** Or a fixed spot in the picture, 0,0 top left to 1,1 bottom right. A number and a question stand in the middle unless said. */
+  screen?: Pair;
+  beside?: (typeof BESIDE)[number];
+  /** Whose it is, for a style that gives each side its own material; the side of its group unless said. */
+  of?: Side;
+  /** The land's name, the word, the person's name, what the number counts, what the source says, the words said or thought, the question. */
+  words: string;
+  /** `word`: what the word means, a few words more. */
+  note?: string;
+  /** `intro`: up to three lines about the person, each with its facts. */
+  lines?: { words: string; facts: string[] }[];
+  /** `number`: as its fact gives it. */
+  number?: number;
+  /** `source`, `speech`, `thought`: who says so, "Polybios 3,41". */
+  source?: string;
+  facts?: string[];
+  /** What is taken for granted, or why it needs no fact. */
+  assume?: string;
+  without_fact?: string;
+}
+/** A sign at a second: how long it has been there, how long it stays, where its place lies on the ground now and when it came. */
+export interface SignNow {
+  sign: Sign;
+  age: number;
+  left: number;
+  of?: Side;
+  at?: Pair;
+  first?: Pair;
+}
+
+const BARE: readonly SignKind[] = ["number", "question"];
+const SAYS: readonly SignKind[] = ["source", "speech", "thought"];
+export const LINES = 3;
+
+export const onGroup = (on: Sign["on"]): string | null => (on && typeof on === "object" && !Array.isArray(on) && "group" in on ? on.group : null);
+
+/** Refuses a sign that cannot be read. */
+export function checkSigns(s: Scene): void {
+  const seen = new Set<string>();
+  for (const [i, x] of s.file.signs.entries()) {
+    if (!/^[\w-]+$/.test(x.id ?? "")) throw new Error(`sign ${i}: needs an "id" of letters, digits and dashes`);
+    const what = `sign ${x.id}`;
+    if (seen.has(x.id)) throw new Error(`${what}: the id is there twice`);
+    seen.add(x.id);
+    if (!SIGNS.includes(x.sign)) throw new Error(`${what}: no sign "${x.sign}" (${SIGNS.join(", ")})`);
+    if (timeOf(x.to, s.beats) <= timeOf(x.from, s.beats)) throw new Error(`${what}: "to" comes before "from"`);
+    if (!x.words?.trim()) throw new Error(`${what}: has no "words"`);
+    if (x.on && x.screen) throw new Error(`${what}: hangs on one thing: "on" or "screen", not both`);
+    if (!x.on && !x.screen && !BARE.includes(x.sign)) throw new Error(`${what}: say what it hangs on: "on" a place or a group, or a spot of the "screen"`);
+    if (x.beside !== undefined && !BESIDE.includes(x.beside)) throw new Error(`${what}: no side "${x.beside}" (${BESIDE.join(", ")})`);
+    if (x.of !== undefined && !SIDES.includes(x.of)) throw new Error(`${what}: no side "${x.of}" it could be of (${SIDES.join(", ")})`);
+    if (x.screen && !(x.screen.length === 2 && x.screen.every((v) => v >= 0 && v <= 1))) throw new Error(`${what}: "screen" is two numbers from 0 to 1`);
+    const g = onGroup(x.on);
+    if (g !== null && !s.file.groups.some((q) => q.id === g)) throw new Error(`${what}: names no group "${g}"`);
+    if (g === null && x.on) place(s.route, x.on as Pos, s.named);
+    if ((x.sign === "speech" || x.sign === "thought") && !x.on) throw new Error(`${what}: hangs on whoever says it: "on" a group or a place`);
+    if ((x.sign === "number") !== (typeof x.number === "number")) throw new Error(`${what}: "number" belongs to the sign number, and only to it`);
+    if (SAYS.includes(x.sign) && !x.source?.trim()) throw new Error(`${what}: name in "source" who says so`);
+    if (x.sign === "intro" ? !x.lines?.length || x.lines.length > LINES : x.lines) throw new Error(`${what}: ${x.sign === "intro" ? `one to ${LINES} lines about the person` : `"lines" belong to an intro`}`);
+  }
+}
+
+/** The signs shown at a second, in the order of the file. */
+export function signsAt(s: Scene, t: number): SignNow[] {
+  const out: SignNow[] = [];
+  for (const x of s.file.signs) {
+    const [a, b] = [timeOf(x.from, s.beats), timeOf(x.to, s.beats)];
+    if (t < a || t >= b) continue;
+    const of = x.of ?? s.file.groups.find((g) => g.id === onGroup(x.on))?.side;
+    out.push({ sign: x, age: t - a, left: b - t, ...(of ? { of } : {}), ...(x.on ? { at: anchor(s, x, t), first: anchor(s, x, a) } : {}) });
+  }
+  return out;
+}
+function anchor(s: Scene, x: Sign, t: number): Pair {
+  const id = onGroup(x.on);
+  if (id === null) return place(s.route, x.on as Pos, s.named);
+  const marks = groupAt(s, s.file.groups.find((g) => g.id === id)!, t);
+  return [0, 1].map((i) => marks.reduce((k, m) => k + (i ? m.y : m.x), 0) / marks.length) as Pair;
+}
+
+// ---- Calm and evidence ---------------------------------------------------------------------------------------------
+
+export interface SignProblem {
+  level: "error" | "warning";
+  text: string;
+}
+/** Never more than this many at once, one a sentence (the owner, 29 Dec 2026). */
+export const AT_ONCE = 3;
+/** A sign may stay this long after its sentence: the time to look away. */
+const LINGER = 1;
+/** How far a sentence worked out from its words may lie beside the spoken one. */
+const LOOSE = 0.5;
+
+const sentences = (text: string) => text.split(/(?<=[.!?…])\s+(?=\S)/).filter((x) => x.trim());
+const count = (text: string) => text.split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
+/** From when to when each sentence is spoken, in seconds of the script: as the beat says, or by its words. */
+export function sentenceTimes(beats: readonly BeatTime[], pause: number): { beat: string; n: number; from: number; to: number }[] {
+  return beats.flatMap((b) => {
+    const list = sentences(b.text);
+    const long = Math.max(0.1, b.end - b.start - pause);
+    let words = 0;
+    const starts = b.sentences?.length === list.length ? b.sentences.map((x) => b.start + x) : list.map((x) => {
+      const at = b.start + (words / Math.max(1, b.words)) * long;
+      words += count(x);
+      return at;
+    });
+    return starts.map((from, i) => ({ beat: b.id, n: i + 1, from, to: starts[i + 1] ?? b.end }));
+  });
+}
+
+const ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split(" ");
+const TENS = "twenty thirty forty fifty sixty seventy eighty ninety".split(" ");
+/** The numbers a claim gives, in digits ("38,000", "8 000") or as an English word below a hundred. */
+export function numbersIn(claim: string): Set<number> {
+  const out = new Set([...claim.matchAll(/\d{1,3}(?:[, ]\d{3})+(?!\d)|\d+/g)].map((m) => Number(m[0].replace(/[, ]/g, ""))));
+  for (const w of claim.toLowerCase().match(/[a-z]+(?:-[a-z]+)?/g) ?? []) {
+    const [a, b] = w.split("-") as [string, string?];
+    if (b === undefined && ONES.includes(a)) out.add(ONES.indexOf(a));
+    else if (TENS.includes(a) && (b === undefined || ONES.indexOf(b) > 0)) out.add(20 + 10 * TENS.indexOf(a) + (b ? ONES.indexOf(b) : 0));
+  }
+  return out;
+}
+
+/** What is wrong with a scene's signs: nothing behind them, a number no fact gives, or more than the eye can take. */
+export function signProblems(s: Scene, claim: (fact: string) => string | null): SignProblem[] {
+  const out: SignProblem[] = [];
+  const say = (level: SignProblem["level"], x: Sign, text: string) => out.push({ level, text: `sign ${x.id}: ${text}` });
+  const spoken = sentenceTimes(s.beats, s.file.timing.pause);
+  const taken = new Map<unknown, string>();
+  const spans = s.file.signs.map((x) => ({ x, a: timeOf(x.from, s.beats), b: timeOf(x.to, s.beats) }));
+  for (const { x, a, b } of spans) {
+    if (x.sign !== "question" && !x.facts?.length && !(x.assume ?? x.without_fact)?.trim()) say("error", x, `rests on nothing: name its "facts", or say in "assume" what is taken for granted`);
+    if (["number", "source", "speech", "thought"].includes(x.sign) && !x.facts?.length) say("error", x, `a ${x.sign} needs a fact`);
+    for (const l of x.lines ?? []) if (!l.facts?.length) say("error", x, `the line "${l.words}" names no fact`);
+    for (const f of new Set([...(x.facts ?? []), ...(x.lines ?? []).flatMap((l) => l.facts ?? [])])) if (claim(f) === null) say("error", x, `no fact "${f}"`);
+    if (x.sign === "number" && x.facts?.length && !x.facts.some((f) => numbersIn(claim(f) ?? "").has(x.number!))) say("error", x, `none of its facts gives the number ${x.number}`);
+    if (/[„“”"»«]/.test(x.words)) say("warning", x, "quotation marks are for words a source gives as direct speech: is this one?");
+    // The sentence it belongs to: the one being spoken once the sign has come.
+    const mine = spoken.findLast((q) => q.from <= a + LOOSE);
+    if (mine) {
+      const other = taken.get(mine);
+      if (other) say("warning", x, `begins in the same sentence as ${other} (${mine.beat}, sentence ${mine.n}): one sign a sentence`);
+      else taken.set(mine, x.id);
+      if (b > mine.to + LINGER + LOOSE) say("warning", x, `stays ${(b - mine.to).toFixed(1)} s after its sentence (${mine.beat}, sentence ${mine.n}): a sign leaves with it`);
+    }
+    if (spans.filter((q) => q.a <= a && a < q.b).length > AT_ONCE) say("warning", x, `more than ${AT_ONCE} signs at once`);
+  }
+  return out;
+}

@@ -14,6 +14,8 @@ import type { Moment, Scene, View } from "../scene/model.ts";
 import { BlockRenderer } from "./blocks.ts";
 import { drawArrow, drawHighlight, drawShot, drawStrike } from "./effects.ts";
 import { credit } from "./ground.ts";
+import { drawSigns, type SignShown } from "./signs.ts";
+import { onGroup } from "../scene/signs.ts";
 
 type Ctx = CanvasRenderingContext2D;
 
@@ -71,6 +73,8 @@ export class BlockView {
   townsShown: TownStand[] = [];
   /** The commanders' portraits of the last picture, for a click. */
   headsShown: ReturnType<BlockView["head"]>[] = [];
+  /** The signs of the last picture and their boxes, for a click. */
+  signsShown: SignShown[] = [];
   private readonly g: BlockGround;
   private world: { stage: Stage & { projection: Projection }; realms: Record<string, RealmsInput> } | null = null;
   private readonly years = new Map<string, Realms>();
@@ -218,6 +222,11 @@ export class BlockView {
     if (this.r.on.map && this.named) this.names(ctx, cities, towns, u, heads.map((q) => q.box));
     this.water(ctx, plan, u);
     this.over(ctx, m, u);
+    // A sign of a group with a commander stands beside his banner.
+    this.signsShown = drawSigns(ctx, m.signs ?? [], u, (p) => this.px(p), ({ sign }) => {
+      const q = heads.find((h) => h.l.alpha > 0.3 && h.l.of.startsWith(`${onGroup(sign.on)}/`));
+      return q ? { x: q.box[0], y: q.box[1], w: q.box[2] - q.box[0], h: q.box[3] - q.box[1] } : null;
+    }, m.spot?.strength);
     ctx.restore();
     credit(ctx, u);
   }

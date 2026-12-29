@@ -49,7 +49,22 @@ const REALM_CUTS: Record<string, { far: [number, number, number]; middle: [numbe
   "realm.name": { far: [4, 41, 2400], middle: [-1, 39.5, 1200], close: [11.5, 41.6, 900] },
   "realm.spotlight": { far: [4, 41, 2400], middle: [4, 41, 2400], close: [11.5, 41.6, 1000], on: [["carthage"], ["rome"], ["roman-italy"]] },
 };
+/** Each sign on the campaign map at the same three cuts, over Rome or in the middle; the words claim nothing. */
+const SIGN_CUTS = { far: [4, 41, 2400], middle: [11.5, 41.6, 1000], close: [12.5, 41.9, 420] } as const;
+const SIGN_WORDS: Record<string, object> = {
+  region: { words: "Latium" },
+  word: { words: "Wort", note: "was es heißt" },
+  intro: { words: "Name", lines: ["erste Zeile", "zweite Zeile", "dritte Zeile"].map((words) => ({ words, facts: [] })) },
+  number: { number: 100, words: "wovon" },
+  source: { words: "Was die Quelle sagt, in unseren Worten", source: "Quelle, Stelle" },
+  speech: { words: "Was einer sagt.", source: "Quelle, Stelle" },
+  thought: { words: "Was einer glaubt.", source: "Quelle, Stelle" },
+  question: { words: "Was fragt die Geschichte?" },
+};
 const realmProjection = (): Projection => JSON.parse(readFileSync(new URL(`../../data/map/${REALM_STAGE}.json`, import.meta.url), "utf8")).projection;
+
+/** Rome. */
+const SIGN_AT = forward(realmProjection(), 12.4839, 41.8925).map(Math.round) as Pair;
 
 /** Which group kinds an element draws as, per side (the drawing code still keys on the old kinds). */
 const GROUPED = new Set(["counter.foot", "counter.horse", "counter.column", "counter.hero", "boat", "ship", "raft", "elephant", "horse", "camp", "fire", "blaze"]);
@@ -63,7 +78,8 @@ export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills
   if (NO_CANVAS[e.id]) return null;
   const name = `canvas-${e.id.replace(/\./g, "-")}`;
   const script = { id: name, title: `Canvas ${e.id}`, language: "de", beats: ZOOMS.map((z) => ({ id: z.id, text: WORDS })) } as unknown as Script;
-  const realm = REALM_CUTS[e.id];
+  const sign = e.id.startsWith("sign.") ? e.id.slice(5) : null;
+  const realm = sign ? { far: [...SIGN_CUTS.far], middle: [...SIGN_CUTS.middle], close: [...SIGN_CUTS.close] } as (typeof REALM_CUTS)[string] : REALM_CUTS[e.id];
   if (realm) {
     // The realm layer as the film draws it, the 218 snapshot; a spotlight lifts one realm in each cut.
     const scene = {
@@ -76,6 +92,7 @@ export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills
       }),
       groups: [], flashes: [], smoke: [], arrows: [], texts: [], moods: [], falls: [],
       realms: [{ at: "far", year: REALM_YEAR }],
+      ...(sign ? { signs: ZOOMS.map((z) => ({ id: `${sign}-${z.id}`, sign, from: z.id, to: `${z.id}.end`, assume: "canvas", ...(["number", "question"].includes(sign) ? {} : { on: SIGN_AT }), ...SIGN_WORDS[sign] })) } : {}),
       spotlights: (realm.on ?? []).map((on, i) => ({ on, from: `${ZOOMS[i]!.id} +0.3`, to: `${ZOOMS[i]!.id}.end`, seconds: 0.8 })),
     } as unknown as SceneFile;
     for (const [i, on] of (realm.on ?? []).entries()) (scene.texts as unknown[]).push({ text: `spotlight: ${on.join(", ")}`, from: ZOOMS[i]!.id, to: `${ZOOMS[i]!.id}.end`, kind: "caption", screen: [0.5, 0.92], without_fact: "canvas" });

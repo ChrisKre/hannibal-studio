@@ -25,6 +25,7 @@ import { cueProblems } from "../sound/cues.ts";
 import { readSounds } from "../sound/catalogue.ts";
 import { musicPicks, musicProblems, type MusicFile } from "../sound/music.ts";
 import { beatTimes, words } from "../scene/model.ts";
+import { signProblems } from "../scene/signs.ts";
 import { countProblems } from "../scene/counts.ts";
 import { MAP_CELL } from "../scene/block-ground.ts";
 import { checkUnlinked } from "./outline.ts";
@@ -581,6 +582,8 @@ export function checkProject(root: string, only?: string[]): Issue[] {
       try {
         const s = loadScene(p.root, id);
         out.push(...paceProblems(s, paceSpans(s)).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));
+        // Signs over the map (#616): facts behind each, numbers only from facts, one a sentence.
+        out.push(...signProblems(s, (f) => p.read<{ claim: string }>("facts", f)?.claim ?? null).map((x) => ({ level: x.level, where: `scenes/${id}`, text: x.text })));
         out.push(...nearFights(s).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));
         // One block for 1,000 men on the campaign map, and only there (the owner, 27 Dec 2026, #502).
         const stage = JSON.parse(readFileSync(join(p.root, "data", "map", `${s.file.stage}.json`), "utf8"));
