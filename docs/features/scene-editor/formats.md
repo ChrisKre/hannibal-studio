@@ -99,6 +99,7 @@ A way over a river gets an `afloat` span with its reason, because at this scale 
 | Words of a text | `set text` on `texts/N` |
 | Words of a sign | `set words` on `signs/ID` and `signs/ID/lines/N`, for a `word` also `note` (empty removes it). `number` and `source` are read only |
 | … and the facts do not say so | also `set why` on the text or the sign |
+| A point of a letter's or a plan's way | `move` on `signs/ID/way/N`, `by` metres or `to` a place; the page has no handle for it yet |
 | Delete | `remove` on what goes with it, then on the thing itself; in each list the later first, so that the numbers of the others still hold |
 | Lock | `lock` on the thing; for a group also on its intentions. A text, intention or sign that would be locked without a fact, `why` or `assume` gets `why` first |
 | Give back | `unlock` on every locked line of the thing: itself, its keys, its intentions; of a unit also the steps, meetings and ends it takes part in |

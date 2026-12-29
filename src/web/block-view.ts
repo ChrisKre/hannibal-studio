@@ -230,10 +230,8 @@ export class BlockView {
     this.water(ctx, plan, u);
     this.over(ctx, m, u);
     // A sign of a group with a commander stands beside his banner.
-    this.signsShown = drawSigns(ctx, m.signs ?? [], u, (p) => this.px(p), ({ sign }) => {
-      const q = heads.find((h) => h.l.alpha > 0.3 && h.l.of.startsWith(`${onGroup(sign.on)}/`));
-      return q ? { x: q.box[0], y: q.box[1], w: q.box[2] - q.box[0], h: q.box[3] - q.box[1] } : null;
-    }, m.spot?.strength, (of, kind) => look(of, this.signs ?? scene.file.sign_style, undefined, kind));
+    const banners = heads.filter((h) => h.l.alpha > 0.3).map((h) => ({ of: h.l.of, x: h.box[0], y: h.box[1], w: h.box[2] - h.box[0], h: h.box[3] - h.box[1] }));
+    this.signsShown = drawSigns(ctx, m.signs ?? [], u, (p) => this.px(p), ({ sign }) => banners.find((h) => h.of.startsWith(`${onGroup(sign.on)}/`)) ?? null, m.spot?.strength, (of, kind) => look(of, this.signs ?? scene.file.sign_style, undefined, kind), banners);
     ctx.restore();
     credit(ctx, u);
   }

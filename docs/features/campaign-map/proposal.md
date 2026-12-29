@@ -16,12 +16,7 @@ What works today is already used this way: a banner, a spotlight or a date plate
 
 ### What the agent writes
 
-What exists keeps its own words: `texts`, `arrows`, `cities`, `spotlights`, `realms`, `moods`, and `groups` with `men` and `leader` ([scenes](../scenes/formats.md#scenes-contentscenesidjson)). **All signs share one list, `signs`** ([format](formats.md#signs-the-list-signs)), so that the check, the timeline and the editor learn them once and not thirty times. Signs of later steps join it with fields of their own. An invented example:
-
-```json
-{ "id": "gesandte", "sign": "letter", "from": "rom +1", "to": "rom.end",
-  "way": ["placentia", "crossing"], "facts": ["magalus-and-the-boii"] }
-```
+What exists keeps its own words: `texts`, `arrows`, `cities`, `spotlights`, `realms`, `moods`, and `groups` with `men` and `leader` ([scenes](../scenes/formats.md#scenes-contentscenesidjson)). **All signs share one list, `signs`** ([format](formats.md#signs-the-list-signs)), so that the check, the timeline and the editor learn them once and not thirty times. Signs of later steps join it with fields of their own, as the letter did with its `way`.
 
 The check would also warn at the third sidebar of an episode. What is simply true on the map (banners, armies, cities, borders, siege rings, scars, the date plate, fog, night) does not count as a sign. *This line between sign and state is our reading.*
 
@@ -54,8 +49,8 @@ What the owner changes is locked and the agent leaves it, as everywhere in the [
 | Spotlight | `spotlights` (works) | Time (works) | – |
 | Night | `moods` (works) | Time (works) | – |
 | Fleet with a wake | A `march` of ships (works); the wake comes by itself | Time | 2 |
-| Arrow for a plan | `arrows` with `plan: true`, a way of several points | Pull its points | 2 |
-| Letter or envoys on the way | `signs`: `letter`, `way` | Pull its points | 2 |
+| Arrow for a plan | `signs`: `plan`, `way` (works) | Time, words, delete (work); its points | 2 |
+| Letter or envoys on the way | `signs`: `letter`, `way` (works) | Time, words, delete (work); its points | 2 |
 | Race against each other | `signs`: `race`, two armies, the fact for the gap | Time | 2 |
 | Fog | `fog`: whose view, from when, what lifts it | Time | 2 |
 | Small map in the corner | `signs`: `inset`; the frame follows the camera | Corner, time | 2 |
@@ -85,7 +80,7 @@ A step is built for a film that needs it, and only the tools its storyboard asks
 | Step | What | First needed by |
 |---|---|---|
 | 1. The list, and signs made of words | Built ([README](README.md#signs-made-of-words)); in the editor a sign is moved, timed, reworded and deleted; on which side of its army it stands (`beside`) is open there | The Rhône half of episode 4 |
-| **2. What moves on the map** | Trail, wake, dashed plan, letter, race, fog, small map | The Rhône half of episode 4 |
+| **2. What moves on the map** | Dashed plan and letter: built ([README](README.md#signs-with-a-way)). Left: trail, wake, race, fog, small map | The Rhône half of episode 4 |
 | **3. The mountains** | Stones for days, height, possible ways, snow | The Alps, episode 4 |
 | **4. The great battles** | Swords, scars, face-off, losses, two versions, sidebar, ribbon | Cannae, episode 10 |
 | **5. The cities change sides** | Siege ring, spreading colour, wavering city, bond, coins | Capua, episodes 11 to 17 |
