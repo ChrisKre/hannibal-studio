@@ -15,6 +15,14 @@
       "island-four-days"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "island-four-days"
+      ]
+    }
+  ],
   "when": {
     "clock": {
       "campaign": "rhone",

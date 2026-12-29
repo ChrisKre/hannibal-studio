@@ -1,8 +1,8 @@
 {
   "event": "rhone-forced-crossing",
-  "hash": "4d7e43c0ca9cd76d402d7c7c732f9304be3dbcfd5482681732847b2f6cbacc1e",
+  "hash": "b82c4498717862c0c0682adb0beface51a6e95a39c8a9d855d3f670bbeea849a",
   "verdict": "supported",
-  "reason": "Place: Polybius 3.42 [1]. Polybius 3.43 [9]-[12] and Livy 21.28 [3]-[4] have Hanno's men strike the Gauls from behind as Hannibal crosses. Reckoning: Hanno leaves on night 3 (3.42 [6]) and the attack comes toward dawn after night 5 (3.43 [1]), which falls on day 5 or 6 and so inside the span.",
+  "reason": "Polybius 3.42 gives the place. Counting from arrival, the detachment leaves on the third night and attacks around dawn after the fifth, which falls on day 5 or 6. Hannibal fights there himself (Polybius 3.43), and Livy 21.28 brings Hanno in person to the rear of the Gauls.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

@@ -13,6 +13,14 @@
       "hannibal-camps-near-zama"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "hannibal-camps-near-zama"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "202",

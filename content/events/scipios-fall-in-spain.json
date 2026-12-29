@@ -22,6 +22,20 @@
       "scipio-brothers-killed"
     ]
   },
+  "there": [
+    {
+      "who": "publius-scipio",
+      "from": [
+        "livy-publius-falls-in-a-night-march"
+      ]
+    },
+    {
+      "who": "gnaeus-scipio",
+      "from": [
+        "livy-two-stories-of-gnaeus-death"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "212",

@@ -1,0 +1,14 @@
+{
+  "name": "Temple of Hera Lacinia",
+  "point": [
+    17.20495,
+    39.02769
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "452332",
+    "url": "https://pleiades.stoa.org/places/452332",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

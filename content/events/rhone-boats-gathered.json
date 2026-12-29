@@ -15,6 +15,15 @@
       "rhone-crossing-place"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "rhone-crossing-place",
+        "dugout-canoes"
+      ]
+    }
+  ],
   "part_of": "rhone-crossing",
   "before": [
     "rhone-volcae-hold-far-bank"

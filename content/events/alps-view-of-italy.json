@@ -15,10 +15,21 @@
       "view-of-italy"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "view-of-italy"
+      ]
+    }
+  ],
   "when": {
     "clock": {
       "campaign": "alps",
-      "day": 10,
+      "day": [
+        10,
+        11
+      ],
       "of": 15,
       "sure": "reckoned"
     },

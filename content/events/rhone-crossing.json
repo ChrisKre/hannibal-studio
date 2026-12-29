@@ -16,6 +16,15 @@
       "rhone-crossing-place"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "rhone-crossing-place",
+        "boats-break-the-current"
+      ]
+    }
+  ],
   "before": [
     "march-to-the-alps"
   ],

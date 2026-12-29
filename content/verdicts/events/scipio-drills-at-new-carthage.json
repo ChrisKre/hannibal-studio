@@ -1,8 +1,8 @@
 {
   "event": "scipio-drills-at-new-carthage",
-  "hash": "057e17af93e168e662c1868ef97c602deb38370354f705bfee35cc572fbb92e2",
+  "hash": "a6a65d5c7b3a8c83dd1f97926a474844ba21e4bfea7f2f0ad2a6f5b6d9959fb2",
   "verdict": "supported",
-  "reason": "Polybius 10.20 states the place and the training of army and fleet, Livy 26.51 [3]-[6] agrees, and nothing contradicts the guessed 209 BC.",
+  "reason": "Polybius 10.20 and Livy 26.51 both have Scipio stay in the city and train legions and ships.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

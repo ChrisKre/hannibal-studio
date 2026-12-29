@@ -9,7 +9,7 @@ import { clearings, H, sideOf, type Plan, planAt, sizeAt } from "../scene/blocks
 import { between, borderBlocks, citiesOf, citySides, type CityStand, farmsteads, landUnder, MAP, type Realms, type RealmsInput, realmsOf, stateOf, type Then, thenKey, townParts, townsBetween, townsOf, type TownStand } from "../scene/block-map.ts";
 import type { Projection } from "../geo/projection.ts";
 import type { Stage } from "./ground.ts";
-import type { LeaderStand } from "../scene/host.ts";
+import { type LeaderStand, leaderWide } from "../scene/host.ts";
 import type { Moment, Scene, View } from "../scene/model.ts";
 import { BlockRenderer } from "./blocks.ts";
 import { drawArrow, drawHighlight, drawShot, drawStrike } from "./effects.ts";
@@ -69,6 +69,8 @@ export class BlockView {
   private last: Scene | null = null;
   /** The small towns in the last picture, for a page that lets them be clicked. */
   townsShown: TownStand[] = [];
+  /** The commanders' portraits of the last picture, for a click. */
+  headsShown: ReturnType<BlockView["head"]>[] = [];
   private readonly g: BlockGround;
   private world: { stage: Stage & { projection: Projection }; realms: Record<string, RealmsInput> } | null = null;
   private readonly years = new Map<string, Realms>();
@@ -195,7 +197,7 @@ export class BlockView {
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.globalAlpha = 1;
     ctx.drawImage(this.r.canvas, 0, 0, w, h);
-    const heads = plan.leaders.map((l) => this.head(l, view, u));
+    const heads = (this.headsShown = plan.leaders.map((l) => this.head(l, view, u)));
     if (realms && m.spot) this.spot(ctx, realms, m.spot, u, [
       ...cities.filter((c) => c.side && m.spot!.on.includes(c.side)).map((c) => [...this.px([c.x, c.y]), (2.2 * c.reach * u) / view.mpu] as const),
       ...m.marks.filter((q) => q.alpha > 0.5 && m.spot!.on.includes(q.side)).map((q) => [...this.px([q.x, q.y]), (plan.leaders.some((l) => l.of === `${q.group}/${q.index}`) ? 100 : 22) * u] as const),
@@ -336,6 +338,10 @@ export class BlockView {
     }
   }
 
+  /** How wide a leader's banner is with its plate, as a share of the picture's width. */
+  bannerWide(l: Pick<LeaderStand, "name" | "number" | "large">): number {
+    return 2 * this.r.banners.size({ ...l, side: leaderWide(l.large), alpha: 1 }).half;
+  }
   /** Where a leader's banner stands on the picture: its foot, width and height, and the box that names keep clear of. */
   private head(l: LeaderStand, view: View, u: number): { l: LeaderStand; x: number; y: number; w: number; h: number; box: [number, number, number, number] } {
     const [x, y] = this.r.px(l.x, l.y, l.z);

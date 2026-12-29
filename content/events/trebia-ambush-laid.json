@@ -11,6 +11,20 @@
     "place": "trebia",
     "sure": "guessed"
   },
+  "there": [
+    {
+      "who": "mago",
+      "from": [
+        "mago-hidden-by-the-stream"
+      ]
+    },
+    {
+      "who": "hannibal",
+      "from": [
+        "mago-hidden-by-the-stream"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "218-12",

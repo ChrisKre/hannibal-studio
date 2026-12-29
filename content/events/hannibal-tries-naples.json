@@ -13,6 +13,14 @@
       "livy-ambush-before-naples"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "livy-ambush-before-naples"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "216",

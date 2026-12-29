@@ -1,8 +1,8 @@
 {
   "event": "baecula-battle",
-  "hash": "652ad163034b373cc82f96a380b00aaddc3ee16087f030dad5a7f497a85ecf36",
+  "hash": "bfe73e3bec9852cd8a9e2fccf60e7d97877a2d6ded33e940d7bed911c5d481a2",
   "verdict": "supported",
-  "reason": "Polybius 10.38-39 and Livy 27.18-19 give the place, Scipio's win and Hasdrubal's escape; the guessed 209-208 includes the 208 of Goldsworthy p277 and Hoyos c12.2.",
+  "reason": "Polybius 10.38-39 puts both generals in person at the battle near Baecula, with Hasdrubal withdrawing towards the Tagus; the guessed 209-208 covers the 208 of Goldsworthy p277 and Hoyos c12.2.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

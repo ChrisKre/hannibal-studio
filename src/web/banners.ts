@@ -148,10 +148,10 @@ export class Banners {
   }
 
   /** A small banner's plate is larger for its cloth, so that the name can still be read. */
-  private static plateScale = (l: LeaderStand) => B.plate_small + (1 - B.plate_small) * l.large;
+  private static plateScale = (l: Pick<LeaderStand, "large">) => B.plate_small + (1 - B.plate_small) * l.large;
 
   /** Half the width of what stands on the picture and its height, in metres of the picture's width. */
-  size(l: LeaderStand): { half: number; tall: number } {
+  size(l: Pick<LeaderStand, "name" | "number" | "large" | "side" | "alpha">): { half: number; tall: number } {
     const p = this.words(l.name, l.number);
     const k = Banners.plateScale(l);
     return { half: l.side * l.alpha * Math.max(BANNER.half, (p.wide * k) / 2), tall: l.side * l.alpha * Math.max(BANNER.tall, PLATE + p.tall * k) };

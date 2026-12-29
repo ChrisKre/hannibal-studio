@@ -17,6 +17,20 @@
       "livy-locri-retaken"
     ]
   },
+  "there": [
+    {
+      "who": "scipio-africanus",
+      "from": [
+        "hoyos-hannibal-lets-scipio-go-at-locri"
+      ]
+    },
+    {
+      "who": "hannibal",
+      "from": [
+        "livy-a-bolt-beside-hannibal"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "205",

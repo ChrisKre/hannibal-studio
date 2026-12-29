@@ -1,8 +1,8 @@
 {
   "event": "tarentum-taken-by-night",
-  "hash": "9a7fafa500336089544b6aaff05a7148b88f37d759aecaec32184f572a906a1b",
+  "hash": "c3380dc5078725bd25baf4f39b838d1c74912854cf2dca188164633fa2c4d0ef",
   "verdict": "supported",
-  "reason": "Polybius 8.28-8.33 gives the night entry, the Tarentines and the Romans holding the citadel; 213-212 is marked guessed and fits Goldsworthy p231 (212) and Livy 25.11, who reports writers split between two successive years.",
+  "reason": "Polybius 8.30-33 has Hannibal enter by night and address the citizens in the market-place while the Romans hold the citadel; the guessed 213-212 fits the dispute over the year in Livy 25.11 and Goldsworthy p231.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

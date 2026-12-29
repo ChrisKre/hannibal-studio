@@ -1,8 +1,8 @@
 {
   "event": "rhone-scipio-lands",
-  "hash": "38b8f4205cd2a499dc90c19f9a986eea0cfd3c010016c6c874e471522bf30f06",
+  "hash": "279e3eebedffab01860b8e5970944ed101f4fe1bd4bc9b9b39a286b016f20e29",
   "verdict": "supported",
-  "reason": "Greek 3.41 [5] has the anchorage πρὸς τὸ πρῶτον στόμα τοῦ Ῥοδανοῦ, τὸ Μασσαλιωτικὸν, with the landing in [6]. Livy 21.26 [4] has 'ad proximum ostium Rhodani ... castra locat'. No time is asserted.",
+  "reason": "Polybius 3.41 has Scipio anchor and disembark at the Massaliote mouth, and Livy 21.26 has him camp by the nearest one; both put the consul there in person.",
   "by": "fact-verifier",
-  "date": "2026-12-08"
+  "date": "2026-12-28"
 }

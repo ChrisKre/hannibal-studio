@@ -1,8 +1,8 @@
 {
   "event": "spanish-leaders-join-scipio",
-  "hash": "5f9c45419e3a35f63b181ee3136ecadc846a3c0bf501daefa5af55dac647dca2",
+  "hash": "c2eeff0e4b94dc5a71bbb9a0e72960f466a05ee8b38c43fb354185a277c6f9c0",
   "verdict": "supported",
-  "reason": "Livy 27.17 [1]-[3] and Polybius 10.35 put the desertion of Indibilis (Andobales) and Mandonius in Spain, and nothing contradicts the guessed 209-208 BC; the event's \"who\" list omits the two leaders themselves.",
+  "reason": "27.17 has the two princes quit Hasdrubal for heights above his camp; Polybius 10.34 and 10.35 put Scipio at Tarraco.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

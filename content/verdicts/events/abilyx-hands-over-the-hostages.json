@@ -1,8 +1,8 @@
 {
   "event": "abilyx-hands-over-the-hostages",
-  "hash": "c2b27826c1821d4682a50cb175404b72e467622cb0721e09c71869be278445bd",
+  "hash": "f1896ac9f9e5cb1ebe913cdb658c1153c0291f877afa68027a600bf710e13576",
   "verdict": "supported",
-  "reason": "Polybius 3.98-99 and Livy 22.22 put the hostages in Saguntum and the handover to the Romans nearby, and Goldsworthy p249 fits the guessed 217.",
+  "reason": "Livy 22.22 brings both brothers over the Ebro to Saguntum, and Polybius 3.99 has Abilyx taken before the Roman commanders, in the plural, with Publius making the deal; the guessed year agrees with Goldsworthy p249.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

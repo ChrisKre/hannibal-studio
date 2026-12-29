@@ -1,8 +1,8 @@
 {
   "event": "hannibal-burns-herdonea",
-  "hash": "ba90462c5a61444c22c2b5b0cb4bed0a85eba5c7e9b07c9ddb933d0707ea4c5c",
+  "hash": "973b816b64c29f8b53bd65c0fbe0ee30d34187a273b61aa97db60264aead819f",
   "verdict": "supported",
-  "reason": "Livy 27.1 [3]-[14] states the place, Fulvius's defeat and the burning; Goldsworthy p236 dates the battle to 210, matching the guess.",
+  "reason": "Livy 27.1 brings Hannibal himself to Herdonea, where he defeats Fulvius and later sets fire to the emptied town; the guessed year 210 agrees with Goldsworthy p236.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

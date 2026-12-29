@@ -1,8 +1,8 @@
 {
   "event": "syracuse-joins-hannibal",
-  "hash": "0bd21dda70a7a57d7f67f058337912a59e287c1889ced629ea5ee64b0c4e9933",
+  "hash": "412b53634bc8a2f98191d83a800558e8db9884ab62ebe33c862c1ce955767cf0",
   "verdict": "supported",
-  "reason": "Livy 24.6.2-3 and Polybius 7.2 give the alliance; guessed place and date uncontradicted.",
+  "reason": "24.6 and Polybius 7.2 have the alliance made through envoys; the Hannibal who came to Syracuse was a namesake, so the empty list is right.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

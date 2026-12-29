@@ -1,8 +1,8 @@
 {
   "event": "consuls-join-at-the-trebia",
-  "hash": "516048c471d9b75b9736fc170fa6c3b61e6b8f2159eb54badf39c3fc825ce6dd",
+  "hash": "d6d5e600830fc538895abdb3dace2610d259cb024172373dfcfe85b983fb56a0",
   "verdict": "supported",
-  "reason": "Polybius 3.68.13-14 tells the junction and the camp beside Scipio, whom 3.68.4-6 places on the first hills across the Trebia. The place and date are marked guessed and nothing contradicts them.",
+  "reason": "Polybius 3.68 has Scipio camped just beyond the Trebia and Sempronius arriving to camp beside him and confer; the guessed date is not contradicted.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

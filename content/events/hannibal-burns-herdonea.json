@@ -16,6 +16,15 @@
       "livy-herdonea-revolts-and-is-burnt"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "livy-second-herdonea",
+        "livy-herdonea-revolts-and-is-burnt"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "210",

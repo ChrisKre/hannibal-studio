@@ -1,8 +1,8 @@
 {
   "event": "compsa-goes-over",
-  "hash": "c66baaff9e8a5ae3ce968561a8eea36aeb1abde20931095ddc24dc040b8161a3",
+  "hash": "b7c9d1e67cb6831ed22f00dfc5c0205d4ce9d4fde6f6cb2b50938402d8abc9fb",
   "verdict": "supported",
-  "reason": "23.1 [1]-[4] has Compsa handed over to Hannibal soon after Cannae, and nothing in it contradicts the year 216, which is marked guessed.",
+  "reason": "23.1 has the town handed over without a fight and Hannibal leave his booty there and divide his army.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

@@ -1,8 +1,8 @@
 {
   "event": "taurini-chief-town-falls",
-  "hash": "8a55e50f0cc8abe4c423a4f06509b43bea8115c6ad1c378ab3117d5a0ce676e1",
+  "hash": "842ee756ea2eed97b531b1c226301318087712843297a8993606a9bee6b2bd74",
   "verdict": "supported",
-  "reason": "Polybius 3.60 [9] has Hannibal invest 'τὴν βαρυτάτην πόλιν' of the Taurini and take it in three days. No time is claimed.",
+  "reason": "Polybius 3.60 has Hannibal surround the Taurini's most important town and take it within three days.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

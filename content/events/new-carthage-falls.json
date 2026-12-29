@@ -28,6 +28,21 @@
     "place": "new-carthage",
     "sure": "guessed"
   },
+  "there": [
+    {
+      "who": "scipio-africanus",
+      "from": [
+        "scipio-behind-three-shields"
+      ]
+    },
+    {
+      "who": "mago-at-new-carthage",
+      "from": [
+        "new-carthage-ladder-party",
+        "new-carthage-stormed"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "209",

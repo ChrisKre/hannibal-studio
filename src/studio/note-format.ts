@@ -4,7 +4,7 @@ import type { CityKey } from "../scene/model.ts";
 export const NOTE_STATES = ["draft", "sent", "answered", "kept", "refused"] as const;
 export interface Note {
   id: string;
-  /** What it is about: "groups/hanno" in a scene; "places/capua", "areas/sardinia" or "map" on the map. */
+  /** What it is about: "groups/hanno" in a scene; "places/capua", "areas/sardinia", "people/hannibal" or "map" on the map. */
   on: string;
   /** The moment: a sentence and an offset in a scene ("von-hinten +24"), an event's id on the map. */
   when: string;

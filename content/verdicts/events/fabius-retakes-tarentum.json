@@ -1,8 +1,8 @@
 {
   "event": "fabius-retakes-tarentum",
-  "hash": "5061571f2e3eb9eed40a525c9e899311dfe4083c09897ec5ac8e9d0719a99468",
+  "hash": "6925566a789ae6eb221913af175d38d6a0f97cf5ef624ea9f6058197eca33c5b",
   "verdict": "supported",
-  "reason": "Livy 27.15-16 puts Fabius's capture at Tarentum, and Goldsworthy p235 dates it to 209.",
+  "reason": "Livy 27.15-16 has the consul in person camped by the harbour, waiting under the eastern wall, then master of the city; the guessed year 209 agrees with Goldsworthy p235.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

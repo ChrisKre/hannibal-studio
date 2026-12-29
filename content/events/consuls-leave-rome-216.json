@@ -18,6 +18,26 @@
       "livy-varro-promises-a-quick-end"
     ]
   },
+  "there": [
+    {
+      "who": "fabius",
+      "from": [
+        "livy-fabius-advises-paullus"
+      ]
+    },
+    {
+      "who": "terentius-varro",
+      "from": [
+        "livy-varro-promises-a-quick-end"
+      ]
+    },
+    {
+      "who": "aemilius-paullus",
+      "from": [
+        "livy-paullus-fears-the-voters"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "216",

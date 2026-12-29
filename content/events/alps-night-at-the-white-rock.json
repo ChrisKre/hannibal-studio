@@ -13,6 +13,14 @@
       "night-at-the-white-rock"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "night-at-the-white-rock"
+      ]
+    }
+  ],
   "when": {
     "clock": {
       "campaign": "alps",

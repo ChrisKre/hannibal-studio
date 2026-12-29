@@ -1,8 +1,8 @@
 {
   "event": "winter-in-capua",
-  "hash": "64ba6b9a830f3bdf5416ac4a01bf46555cbeaf0c071ab3ab38583ece971c9d4b",
+  "hash": "6e7eca41f96cb9571fb9f8a4ef1c665af9b8f97059989b538770417c5f409976",
   "verdict": "supported",
-  "reason": "23.18 [9]-[10] says Hannibal went into winter quarters at Capua and kept the army under roofs there for the greater part of the winter, and nothing contradicts the guessed date.",
+  "reason": "23.18 has Hannibal withdraw to Capua for winter quarters and house the army there most of the season.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }
