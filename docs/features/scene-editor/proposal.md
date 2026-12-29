@@ -26,7 +26,7 @@ Without a place in the order: what is left for [armies on the campaign map](#arm
 - **A tight bend is not named.** A line needs a radius of half its width plus 2.5 block lengths; a tighter one looks crowded, and the editor does not say so.
 - **How tight the bends are** (eng, mittel, weit), as the wireframe asks: left out, because the drawn way says it already and the two could contradict each other.
 - **Turning about on the spot,** as a choice of its own.
-- **Moving a commander by his portrait** together with his unit.
+- **Moving a commander by his portrait** together with his unit, in a fight. On the campaign map it works.
 
 ## Encounters
 
