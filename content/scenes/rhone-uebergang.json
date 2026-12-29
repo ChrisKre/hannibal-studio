@@ -400,6 +400,19 @@
       "keys": []
     },
     {
+      "id": "heer-an-land",
+      "element": "counter.foot",
+      "side": "carthage",
+      "for": "carthaginian-army",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "army-across-and-camped"
+      ],
+      "note": "The rest of the army as it steps off the boats on the east bank in drueben: one unit for all of them, block by block in the battle am-ufer; from numidier on the group heer stands there.",
+      "keys": []
+    },
+    {
       "id": "lager-karthago",
       "element": "camp",
       "side": "carthage",
@@ -565,7 +578,15 @@
         "gauls-caught-from-behind"
       ],
       "note": "Hanno's detachment, one counter. Its way north on the near bank and south on the far bank is drawn along the river; no fact gives the road. In von-hinten the camp burns and his battle line ('Hanno's battle line', Livy) presses on the Gauls' backs, there drawn as three units (battles, am-ufer; how many says nothing, and where is the picture's; the fact says only 'from behind').",
-      "keys": []
+      "keys": [],
+      "stands": [
+        {
+          "from": "hanno +9.5",
+          "to": "hanno +14.5",
+          "in": "others",
+          "why": "Hanno's men set out from among the army at the river: they step out of it."
+        }
+      ]
     },
     {
       "id": "floesse",
@@ -733,21 +754,36 @@
       ]
     },
     {
-      "id": "heer-setzt-ueber",
-      "do": "cross",
+      "id": "heer-geht-an-bord",
+      "do": "march",
       "group": "heer",
       "from": "drueben",
-      "to": "drueben +12",
+      "to": "drueben +7",
       "via": [
         [
-          -8146,
-          -12822
-        ],
-        [
-          -5450,
-          -12200
+          -6950,
+          -12560
         ]
       ],
+      "vanish": {
+        "at": "drueben +2.5",
+        "seconds": 4.5
+      },
+      "facts": [
+        "army-across-and-camped"
+      ],
+      "why": "The rest of the army waits on the west bank, comes down to the water and goes aboard; the boats carry it over (the owner, 29 Dec 2026). It never stands on the river."
+    },
+    {
+      "id": "heer-drueben",
+      "do": "hold",
+      "group": "heer",
+      "from": "numidier",
+      "at": [
+        -5450,
+        -12200
+      ],
+      "fade": 0,
       "facts": [
         "army-across-and-camped"
       ]
@@ -797,20 +833,20 @@
       "at": {
         "points": [
           [
-            -6087,
-            -12366
+            -6186,
+            -12489
           ],
           [
-            -6564,
-            -12970
+            -6582,
+            -12991
           ],
           [
-            -7088,
-            -13586
+            -7071,
+            -13567
           ]
         ]
       },
-      "facing": 20,
+      "facing": 110,
       "fade": 0.7
     },
     {
@@ -823,16 +859,16 @@
         {
           "points": [
             [
-              -6087,
-              -12366
+              -6186,
+              -12489
             ],
             [
-              -6564,
-              -12970
+              -6582,
+              -12991
             ],
             [
-              -7088,
-              -13586
+              -7071,
+              -13567
             ]
           ]
         },
@@ -956,20 +992,20 @@
       "at": {
         "points": [
           [
-            -5726,
-            -10772
+            -5725,
+            -10801
           ],
           [
-            -5713,
-            -11618
+            -5759,
+            -11716
           ],
           [
-            -6009,
-            -12252
+            -5940,
+            -12103
           ]
         ]
       },
-      "facing": 20,
+      "facing": 110,
       "fade": 0.7
     },
     {
@@ -982,16 +1018,16 @@
         {
           "points": [
             [
-              -5726,
-              -10772
+              -5725,
+              -10801
             ],
             [
-              -5713,
-              -11618
+              -5759,
+              -11716
             ],
             [
-              -6009,
-              -12252
+              -5940,
+              -12103
             ]
           ]
         },
@@ -1115,20 +1151,20 @@
       "at": {
         "points": [
           [
-            -7181,
-            -13739
+            -7193,
+            -13762
           ],
           [
             -7495,
             -14349
           ],
           [
-            -7645,
-            -14870
+            -7636,
+            -14840
           ]
         ]
       },
-      "facing": 20,
+      "facing": 110,
       "fade": 0.7
     },
     {
@@ -1141,16 +1177,16 @@
         {
           "points": [
             [
-              -7181,
-              -13739
+              -7193,
+              -13762
             ],
             [
               -7495,
               -14349
             ],
             [
-              -7645,
-              -14870
+              -7636,
+              -14840
             ]
           ]
         },
@@ -1283,11 +1319,11 @@
           ],
           [
             -5738,
-            -10601
+            -10572
           ]
         ]
       },
-      "facing": 20,
+      "facing": 110,
       "fade": 0.7
     },
     {
@@ -1309,7 +1345,7 @@
             ],
             [
               -5738,
-              -10601
+              -10572
             ]
           ]
         },
@@ -1391,8 +1427,8 @@
       "at": {
         "points": [
           [
-            -7657,
-            -15038
+            -7661,
+            -15068
           ],
           [
             -7749,
@@ -1404,7 +1440,7 @@
           ]
         ]
       },
-      "facing": 20,
+      "facing": 110,
       "fade": 0.7
     },
     {
@@ -1417,8 +1453,8 @@
         {
           "points": [
             [
-              -7657,
-              -15038
+              -7661,
+              -15068
             ],
             [
               -7749,
@@ -1508,20 +1544,20 @@
       "at": {
         "points": [
           [
-            -5708,
-            -11606
+            -5710,
+            -11498
           ],
           [
-            -6046,
-            -12299
+            -6049,
+            -12304
           ],
           [
-            -6461,
-            -12829
+            -6444,
+            -12807
           ]
         ]
       },
-      "facing": 20,
+      "facing": 110,
       "fade": 0.7
     },
     {
@@ -1534,16 +1570,16 @@
         {
           "points": [
             [
-              -5708,
-              -11606
+              -5710,
+              -11498
             ],
             [
-              -6046,
-              -12299
+              -6049,
+              -12304
             ],
             [
-              -6461,
-              -12829
+              -6444,
+              -12807
             ]
           ]
         },
@@ -1680,7 +1716,7 @@
           ]
         ]
       },
-      "facing": 20,
+      "facing": 110,
       "fade": 0.8
     },
     {
@@ -1987,18 +2023,20 @@
         {
           "place": "hanno-crossing",
           "shift": [
-            1700,
-            -1400
+            1380,
+            -1200
           ]
         }
       ],
       "facts": [
-        "hanno-crosses-at-an-island"
+        "hanno-crosses-at-an-island",
+        "livy-hanno-orders"
       ],
       "vanish": {
         "at": "auf-der-anderen-seite +8",
         "seconds": 1
-      }
+      },
+      "how": "On the two rafts (hanno-crosses-at-an-island), and the Spaniards swam lying on their shields (livy-hanno-orders)."
     },
     {
       "id": "floesse-setzen-ueber",
@@ -3072,7 +3110,7 @@
       "facts": [
         "gauls-caught-from-behind"
       ],
-      "assume": "The sources say that Hanno's men fell on the Gauls from behind while others stepped off the boats, that they tried both ways, were thrown back and fled (Livy 21.28, Polybius 3.43). Everything finer is the picture's: three units on each side, where they stand, how long it lasts, who falls and which way they run. No number of blocks is a number of men, and no fact gives losses.",
+      "assume": "The sources say that Hanno's men fell on the Gauls from behind while others stepped off the boats, that they tried both ways, were thrown back and fled (Livy 21.28, Polybius 3.43). Everything finer is the picture's: three units on each side, where they stand, how long it lasts, who falls and which way they run. No number of blocks is a number of men, and no fact gives losses. In drueben the rest of the army steps off the same boats, one unit for all of them.",
       "units": [
         {
           "id": "g1",
@@ -3157,6 +3195,12 @@
           "group": "vorn",
           "blocks": 25,
           "files": 5
+        },
+        {
+          "id": "k1",
+          "group": "heer-an-land",
+          "blocks": 25,
+          "files": 5
         }
       ],
       "steps": [
@@ -3186,6 +3230,57 @@
             [
               300,
               290
+            ]
+          ]
+        },
+        {
+          "at": "von-hinten +78",
+          "units": [
+            "v1",
+            "v2",
+            "v3"
+          ],
+          "do": "march",
+          "to": [
+            [
+              0,
+              1000
+            ]
+          ],
+          "why": "The first over make room on the bank for the rest of the army, which steps ashore behind them in drueben."
+        },
+        {
+          "at": "von-hinten +78",
+          "units": [
+            "h1",
+            "h2",
+            "h3"
+          ],
+          "do": "march",
+          "to": [
+            [
+              0,
+              1500
+            ]
+          ],
+          "why": "With the men off the boats they make room on the bank."
+        },
+        {
+          "at": "drueben +5.5",
+          "units": [
+            "k1"
+          ],
+          "do": "land",
+          "from": [
+            "boote-1",
+            "boote-2",
+            "boote-3",
+            "boote-6"
+          ],
+          "form": [
+            [
+              0,
+              400
             ]
           ]
         }

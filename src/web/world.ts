@@ -271,6 +271,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
     const from = moving && JSON.stringify(moving.from) !== JSON.stringify(then) ? { then: moving.from, u: soft } : undefined;
     const m: Moment = { ...base, view, realms: { campaign: "hannibal", then, alpha: 1, ...(from ? { from } : {}) }, cities: looksShown, leaders: leadersNow(soft, seen()) };
     drawFrame(ctx, assets, scene, m, u);
+    for (const q of document.querySelectorAll<HTMLElement>("[data-stands]")) q.textContent = manFor(q.dataset.stands!);
     marks(ctx, u);
     setPins(k);
     if (f < 1) draw();
@@ -425,6 +426,12 @@ export async function main(store: Store = serverStore()): Promise<void> {
   };
 
   /** One line per commander: where he was last seen, or that his spot is not known. */
+  /** For how many soldiers one man of the picture stands: more where the land is tight, so it follows the view. */
+  const manFor = (who: string): string => {
+    const a = blocks.armies.find((q) => q.person === who);
+    return a?.why ? "In diesem Ausschnitt ist neben dem Ort kein Platz für seine Männer; näher heran stehen sie da." : `Ein Mann auf der Karte steht für ${(a?.per ?? 1000).toLocaleString("de-DE")}.`;
+  };
+  const stands = (who: string) => el("span", { "data-stands": who }, manFor(who));
   /** The men with him, in words. */
   const menOf = (who: string): string => {
     const a = armiesAt(world, at)[who];
@@ -453,7 +460,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
       s && el("h2", {}, "Fakten"),
       s && factList(s.facts),
       army && el("h2", {}, "Seine Männer"),
-      army && el("p", {}, `Rund ${menOf(who)}. Ein Mann auf der Karte steht für 1.000. Auf welcher Seite des Ortes sie stehen, sagt nichts über ihre wirkliche Stellung.`),
+      army && el("p", {}, `Rund ${menOf(who)}. `, stands(who), ` Auf welcher Seite des Ortes sie stehen, sagt nichts über ihre wirkliche Stellung.`),
       army && factList(army.facts),
       stops.length > 0 && el("div", {}, el("h2", {}, "Verlauf"), el("ul", {}, ...stops.map((e) => el("li", {}, eventLink(e), el("div", { class: "dim" }, nameOf(e.place!)))))),
     ];

@@ -71,6 +71,8 @@ export class BlockView {
   private last: Scene | null = null;
   /** The small towns in the last picture, for a page that lets them be clicked. */
   townsShown: TownStand[] = [];
+  /** The armies of the last picture on the map over time, and for how many soldiers a man stands there. */
+  armies: Plan["armies"] = [];
   /** The commanders' portraits of the last picture, for a click. */
   headsShown: ReturnType<BlockView["head"]>[] = [];
   /** The signs of the last picture and their boxes, for a click. */
@@ -197,6 +199,7 @@ export class BlockView {
     }
     this.r.draw(plan, w, h, { ss: this.ss, cities, clear: towns.map((t) => [t.x, t.y, 0.62 * t.wide * t.shown]) });
     this.townsShown = towns;
+    this.armies = plan.armies;
     ctx.save();
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.globalAlpha = 1;

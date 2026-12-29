@@ -44,6 +44,8 @@ export const MAP_FAR = 12800;
 /** Stages with larger cells than this are campaign maps. */
 export const MAP_CELL = 100;
 export const WOOD_STEP = 4;
+/** Above this many metres an army on the campaign map marches, but does not camp unless its scene says so (#631). */
+export const HIGH = 1500;
 
 const clamp = (t: number) => Math.min(1, Math.max(0, t));
 
@@ -103,21 +105,15 @@ export function heights(relief: Uint8Array, w: number, h: number, top: number, f
 /** Half the width a stream is drawn with, in metres, by the land above it in km². Invented: the lines have no width. */
 export const streamHalf = (km2: number, min: number) => 7 + 3.5 * Math.log2(Math.max(1, km2 / min));
 
-export function blockGround(stage: Stage, relief: Uint8Array, rivers: Rivers): BlockGround {
+/** Metres to the water's edge for every cell, from the flags in a stage's relief and its river lines. */
+export function shoreOf(stage: Stage, relief: Uint8Array, rivers: Rivers): Float32Array {
   const [w, h, cell] = [stage.width, stage.height, stage.box.cell];
   const n = w * h;
-  const z = heights(relief, w, h, stage.relief.top, stage.relief.fine);
   const map = cell > MAP_CELL;
   const far = map ? MAP_FAR : FAR;
   // A river is a line on the campaign map: a cell of 500 m is wider than it is.
   const { mask, banked } = map ? { mask: new Uint8Array(n), banked: [] } : riverCells(stage, relief, rivers);
-  const lake = new Uint8Array(n);
-  const sea = new Uint8Array(n);
-  for (let i = 0; i < n; i++) {
-    lake[i] = relief[4 * i + 2]! & 1;
-    sea[i] = relief[4 * i + 2]! & 4 ? 1 : 0;
-    if (lake[i] || sea[i]) mask[i] = 1;
-  }
+  for (let i = 0; i < n; i++) if (relief[4 * i + 2]! & 5) mask[i] = 1;
   const land = distance(w, h, (i) => mask[i] === 1);
   const deep = distance(w, h, (i) => mask[i] !== 1);
   const raw = land;
@@ -144,6 +140,21 @@ export function blockGround(stage: Stage, relief: Uint8Array, rivers: Rivers): B
         }
     }
   });
+  return shore;
+}
+
+export function blockGround(stage: Stage, relief: Uint8Array, rivers: Rivers): BlockGround {
+  const [w, h, cell] = [stage.width, stage.height, stage.box.cell];
+  const n = w * h;
+  const z = heights(relief, w, h, stage.relief.top, stage.relief.fine);
+  const map = cell > MAP_CELL;
+  const lake = new Uint8Array(n);
+  const sea = new Uint8Array(n);
+  for (let i = 0; i < n; i++) {
+    lake[i] = relief[4 * i + 2]! & 1;
+    sea[i] = relief[4 * i + 2]! & 4 ? 1 : 0;
+  }
+  const shore = shoreOf(stage, relief, rivers);
   const g: BlockGround = { west: stage.box.west, north: stage.box.north, w, h, cell, z, shore, raise: raiseOf(z, cell), wood: new Float32Array(0), ...(map ? { map: riverField(stage, rivers) } : {}) };
   const T = woodland(g, lake, sea);
   const [ww, wh] = [Math.ceil(w / WOOD_STEP), Math.ceil(h / WOOD_STEP)];
@@ -232,10 +243,15 @@ export interface Footing {
   shore(x: number, y: number): number;
   /** The ground is a campaign map. */
   map?: boolean;
+  /** The land lies above HIGH metres. */
+  high?(x: number, y: number): boolean;
 }
+/** The value of the cell a place lies in. */
+export const cellAt = (g: Pick<BlockGround, "west" | "north" | "w" | "h" | "cell">, a: ArrayLike<number>, x: number, y: number): number =>
+  a[Math.max(0, Math.min(g.h - 1, Math.floor((g.north - y) / g.cell))) * g.w + Math.max(0, Math.min(g.w - 1, Math.floor((x - g.west) / g.cell)))]!;
 export const footing = (g: BlockGround): Footing => {
   const shore = (x: number, y: number) => between(g.shore, g.w, g.h, g.west, g.north, g.cell, x, y);
-  return { shore, map: !!g.map, height: (x, y) => raised(between(g.z, g.w, g.h, g.west, g.north, g.cell, x, y), shore(x, y), !!g.map, g.raise) };
+  return { shore, map: !!g.map, high: (x, y) => cellAt(g, g.z, x, y) > HIGH, height: (x, y) => raised(between(g.z, g.w, g.h, g.west, g.north, g.cell, x, y), shore(x, y), !!g.map, g.raise) };
 };
 
 /** The view moved as far as it takes to keep the stage's edge out of the picture; the slanted camera sees further north and

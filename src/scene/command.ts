@@ -5,10 +5,12 @@
  *      `--size 1280x720`                     a picture size other than 1920x1080
  * `npm run scene -- times SCENE`             the beats and their times
  */
-import { drawnGround, groundProblems, groundSpans, STEP } from "./ground-check.ts";
+import { placementProblems } from "./stand-check.ts";
+import { STEP } from "./ground-check.ts";
 import { PACE, paceProblems, paceSpans } from "./pace-check.ts";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import { readStage } from "../map/ground-pack.ts";
 import { drawInChrome, type Site } from "../map/stills.ts";
 import { readWorld, worldFacts } from "../check/world.ts";
 import { type VoiceFile, voiceSeconds } from "../voice/lengths.ts";
@@ -43,9 +45,9 @@ export function loadScene(root: string, name: string): Scene {
   if (!existsSync(file)) throw new Error(`no scene content/scenes/${name}.json`);
   const scene = read<SceneFile>(file);
   const script = read<Script>(join(root, "content", "scripts", `${scene.script}.json`));
-  // Named places may be the stage's marks and places: from the built stage, or else from its file (marks only, in degrees, are not read).
-  const built = join(root, "data", "cache", "map", scene.stage, "stage.json");
-  const named = existsSync(built) ? stageNamed(read(built)) : {};
+  // Named places may be the stage's marks and places: from the built stage, or else from its small map in git.
+  const stage = readStage(root, scene.stage);
+  const named = stage ? stageNamed(stage) : {};
   // Beat lengths from the narration where it exists and still matches the script (#116).
   const voiceFile = join(root, "content", "voice", `${scene.script}.json`);
   const seconds = scene.timing.voice && existsSync(voiceFile) ? voiceSeconds(script, read<VoiceFile>(voiceFile), scene.timing.pause) : {};
@@ -74,6 +76,12 @@ export function needsThree(site: Site): void {
   if (!existsSync(join(site.dirs.three!, "build", "three.module.js"))) throw new Error("three.js is not installed, and the studio draws with it. Run: npm ci");
 }
 
+/** Draws nothing where somebody stands wrong (#631), in a film, a still or a trial: it is repaired first, or the scene says why. */
+export function needsRoom(root: string, name: string, s: Scene, seconds: readonly number[]): void {
+  const { problems } = placementProblems(root, s, seconds);
+  if (problems.length) throw new Error(`scene ${name} is not drawn, somebody stands where nobody can stand: ${problems.join("; ")}`);
+}
+
 /** Three moments in every beat: early, middle, late. */
 export const beatStills = (s: Scene) => s.beats.flatMap((b) => [0.3, 0.65, 0.95].map((f) => Math.round((b.start + f * (b.end - b.start)) * 10) / 10));
 
@@ -82,6 +90,7 @@ export async function sceneStills(root: string, name: string, times: number[], s
   if (!existsSync(join(root, "data", "cache", "map", s.file.stage, "stage.json"))) throw new Error(`stage ${s.file.stage} is not built. Run: npm run map -- build ${s.file.stage}`);
   const site = sceneSite(root, "/web/render.ts");
   needsThree(site);
+  needsRoom(root, name, s, times);
   const query = `scene=${encodeURIComponent(name)}&t=${times.join(",")}&w=${size.w}&h=${size.h}${lightQuery(light)}${troopsQuery(troops)}`;
   return drawInChrome(site, out, query);
 }
@@ -105,11 +114,11 @@ export async function scene(root: string, args: string[]): Promise<number> {
       return problems.length ? 1 : 0;
     }
     if (sub === "ground" && name) {
-      // Ships on water, troops on land, every 0.1 s of what the scene shows (src/scene/ground-check.ts).
+      // Ships on water, troops on land and with room of their own, over all the scene shows (ground-check.ts, stand-check.ts).
       const s = loadScene(root, name);
-      const problems = groundProblems(s, groundSpans(s, drawnGround(root, s.file.stage)));
-      for (const p of problems) console.log(p);
-      console.log(problems.length ? `${problems.length} groups on the wrong ground` : `every float on water and every counter on land, ${s.seconds.toFixed(1)} s checked every ${STEP} s`);
+      const { problems, notes } = placementProblems(root, s);
+      for (const p of [...problems, ...notes.map((n) => `note: ${n}`)]) console.log(p);
+      console.log(problems.length ? `${problems.length} groups stand wrong` : `everyone stands where they can stand, ${s.seconds.toFixed(1)} s checked`);
       return problems.length ? 1 : 0;
     }
     if (sub === "stills" && name) {

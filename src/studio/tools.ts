@@ -9,7 +9,8 @@ import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node
 import { join } from "node:path";
 import { checkProject, type Issue } from "../check/content.ts";
 import { loadScene, sceneStills } from "../scene/command.ts";
-import { drawnGround, groundProblems, groundSpans } from "../scene/ground-check.ts";
+import { readStage } from "../map/ground-pack.ts";
+import { placementProblems } from "../scene/stand-check.ts";
 import { momentOf, type SceneFile } from "../scene/model.ts";
 import { paceProblems, paceSpans } from "../scene/pace-check.ts";
 import { type Entry, type Outcome, Studio } from "./journal.ts";
@@ -119,7 +120,7 @@ export function quickProblems(root: string, scenes: string[]): Problems[] {
     try {
       const s = loadScene(root, id);
       out.errors.push(...paceProblems(s, paceSpans(s)));
-      if (existsSync(join(root, "data", "cache", "map", s.file.stage, "stage.json"))) out.errors.push(...groundProblems(s, groundSpans(s, drawnGround(root, s.file.stage))));
+      if (readStage(root, s.file.stage)) out.errors.push(...placementProblems(root, s).problems);
       else out.warnings.push(`ground not checked: stage ${s.file.stage} is not built here`);
     } catch (e) {
       out.errors.push((e as Error).message);
@@ -155,7 +156,7 @@ export function readiness(root: string, scene: string): Readiness {
   out.blockers.push(...checked!.errors.map((e) => `check: ${e}`));
   const [quick] = quickProblems(root, [scene]);
   for (const e of quick!.errors) if (!out.blockers.includes(`check: ${e}`)) out.blockers.push(e);
-  if (!existsSync(join(root, "data", "cache", "map", file.stage, "stage.json"))) out.blockers.push(`ground not checked: stage ${file.stage} is not built here (npm run map -- build ${file.stage})`);
+  if (!readStage(root, file.stage)) out.blockers.push(`ground not checked: stage ${file.stage} is not built here (npm run map -- build ${file.stage})`);
   const briefFile = join(root, "content", "briefs", `${file.script}.json`);
   if (!existsSync(briefFile)) out.notes.push(`no brief content/briefs/${file.script}.json: the scene was not made from an approved storyboard`);
   else {
