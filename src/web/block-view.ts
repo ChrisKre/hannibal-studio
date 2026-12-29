@@ -25,7 +25,7 @@ type Ctx = CanvasRenderingContext2D;
 const INK = { plate: "rgba(8, 8, 13, 0.78)", line: "#8a6a3a", text: "#e6d6ac", name: "#fbf6e8", water: "205, 220, 228", rope: "216, 190, 140", halo: "rgba(12, 9, 14, 0.7)" };
 
 async function letters(): Promise<void> {
-  for (const [family, file, weight] of [["Cinzel", "Cinzel.ttf", "400 900"], ["Alegreya Sans", "AlegreyaSans-Medium.ttf", "500"], ...Object.entries(SIGN_FONTS).map(([family, f]) => [family, f.file, f.weight] as const)] as const) document.fonts.add(await new FontFace(family, `url(/web/fonts/${file})`, { weight }).load());
+  for (const [family, file, weight] of [["Cinzel", "Cinzel.ttf", "400 900"], ["Alegreya Sans", "AlegreyaSans-Medium.ttf", "500"], ["Alegreya Sans", "AlegreyaSans-Bold.ttf", "700"], ["Alegreya Sans", "AlegreyaSans-ExtraBold.ttf", "800"], ...Object.entries(SIGN_FONTS).map(([family, f]) => [family, f.file, f.weight] as const)] as const) document.fonts.add(await new FontFace(family, `url(/web/fonts/${file})`, { weight }).load());
 }
 let fonts: Promise<void> | null = null;
 
