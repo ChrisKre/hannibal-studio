@@ -59,9 +59,16 @@ A unit of a battle is a thing of its own on the page: `battles/N/units/ID`, belo
 | A bar, or one of its ends | `retime` on the step, the meeting (`contact`) or the end it follows from. A march keeps its pace, so its end moves the whole march |
 | Give way, push | `add` a `give` step with `why` |
 | Withdraw, flee | `add` to `ends` with `why`; an earlier end of the same unit goes |
+| A way that ends on a foe | `add` to `meet`: `units`, `on`, `from` (left out for his front), `contact`, `why`. The march it was loses its last place, or is removed when nothing is left of it. A battle without a `version` gets `version` 1 |
+| From which side | `set from` on the meeting |
+| Another version | `set version` on the battle |
 | One unit for itself | It is taken out of the step or end and gets a copy of its own |
 
-Units, steps, meetings and ends may carry `locked`, steps and ends also `why`. A locked `ends`, `give` or `flee` without `why` is an error of the check. A deed that only the battle's version makes has no line in the file, so its bar cannot be pulled. Units that would stand in one another where the file puts them are named by the check too (`crowded` in `src/scene/unit-hand.ts`).
+Units, steps, meetings and ends may carry `locked`, steps, meetings and ends also `why`. A locked `ends`, `give` or `flee` without `why` is an error of the check. A deed that only the battle's version makes has no line in the file, so its bar cannot be pulled. 
+
+**The way onto a foe** (`src/scene/foe-hand.ts`). A foe is a unit of another side in the same battle that has not broken. Coming from within 50° of where he looks strikes his front, from more than 130° his rear, else his flank. Several units take him and those beside him in his line, in the order they stand in; at a flank all of them go at the one. The second of the first touch is an estimate from the length of the way; the encounter then finds when they set off. The editor refuses an attack that would touch less than a second before the battle ends or one of them breaks.
+
+Units that would stand in one another where the file puts them are named by the check too (`crowded` in `src/scene/unit-hand.ts`).
 
 `battleDeeds(scene, N)` in `src/scene/deeds.ts` says what each unit does from when to when: `stand`, `land`, `march`, `attack`, `fight`, `push`, `give`, `flee`. It reads the steps the battle is worked out from and who touched whom, and writes nothing. The deeds of a unit follow each other without a gap. Ground given or gained of less than a quarter of a block is left out, because nobody sees it.
 

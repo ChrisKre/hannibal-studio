@@ -1,14 +1,16 @@
 /**
  * Handles on the units of a fight, over the picture (#456): pull the unit to move it, the round handle behind it to turn
  * it, the two at its front to make it wider, the yellow arrow before it to give it a way; a way's places can be pulled,
- * added and taken out. While a pull lasts, the blocks are drawn as they will form up. One pull is one step to undo.
+ * added and taken out. A way that ends on a foe becomes a meeting (#539). While a pull lasts, the blocks are drawn as they will form up. One pull is one step to undo.
  */
+import type { Side } from "../scene/battle.ts";
 import type { Bends } from "../scene/lead.ts";
+import { type Foe, foeAt, foesOf, latest, pairsOf, reaches, sideFrom, struck } from "../scene/foe-hand.ts";
 import type { Pair, Scene } from "../scene/model.ts";
 import { battleDeeds } from "../scene/deeds.ts";
 import { ahead, beside, blocksOf, type March, marchesOf, pieceOfUnit, type Pose, secondsFor, sizeOf, type Standing, standing } from "../scene/unit-hand.ts";
 import type { Op } from "../studio/ops.ts";
-import { marchOps, moveOps, turnOps, unitField, wayOps } from "../studio/unit-ops.ts";
+import { marchOps, meetOps, moveOps, turnOps, unitField, wayOps } from "../studio/unit-ops.ts";
 import { type GripHooks, headingOf, mountGrips, towards } from "./editor-grips.ts";
 
 export interface UnitHooks extends GripHooks {
@@ -21,7 +23,12 @@ export interface UnitHooks extends GripHooks {
   idle(): boolean;
   act(ops: Op[], note: string): Promise<unknown>;
   clock(s: number): string;
+  nameOf(target: string): string;
+  /** Asks for a reason in one line; null when the owner cancels. */
+  why(question: string): Promise<string | null>;
 }
+/** From which side somebody comes at a unit, seen from that unit. */
+export const FROM: Record<Side | "front", string> = { front: "von vorn", left: "von links", right: "von rechts", rear: "von hinten" };
 export const UNIT = /^battles\/(\d+)\/units\/([\w-]+)$/;
 export const unitAt = (target: string) => {
   const m = UNIT.exec(target);
@@ -32,7 +39,7 @@ type Look = { poses: { id: string; on: Standing }[]; way: March | null; canGo: b
 
 export function mountUnits(wrap: HTMLElement, hooks: UnitHooks) {
   /** What a pull shows, on the stage; it stays until the scene has been worked out anew. */
-  let preview: { ghosts: Pose[]; way?: Pair[] } | null = null;
+  let preview: { ghosts: Pose[]; way?: Pair[]; foes?: Pose[] } | null = null;
   const { pull: follow, wet, grip, line, polygons, wipe, pulling } = mountGrips(wrap, "units", hooks, () => paint());
   const pull = (e: PointerEvent, on: (to: Pair) => string, drop: (to: Pair) => Promise<void>) => follow(e, on, drop, () => (preview = null));
 
@@ -115,15 +122,61 @@ export function mountUnits(wrap: HTMLElement, hooks: UnitHooks) {
     return true;
   };
 
+  /**
+   * What it means that a way ends here: a meeting, when a foe is under the hand. `way` are its places without the one under
+   * the hand; the first stretches are marched since `from`, the last one is the attack.
+   */
+  const meeting = (battle: number, mine: Look["poses"], foes: Foe[], way: Pair[], from: number, to: Pair) => {
+    const foe = mine.length ? foeAt(foes, to) : null;
+    if (!foe) return null;
+    const last = way.at(-1)!;
+    const side = sideFrom(foe.on, last);
+    const pairs = pairsOf(mine, foe, foes, side);
+    const m = { ...pairs, ...(side ? { from: side } : {}) };
+    const ghosts = struck(mine, m, foes);
+    const piece = mine[0]!.on.piece;
+    // Straight from where they stand everybody has a way of his own; after a march they come from its last place.
+    const legs = ghosts.map((g, i) => reaches([way.length > 1 ? last : mine.find((u) => u.id === m.units[i])!.on.at, g.at], piece, foe.on.piece));
+    const contact = from + (way.length > 1 ? secondsFor(way, piece) - 1 : 0) + Math.max(...legs);
+    const end = latest(hooks.scene(), battle, [...m.units, ...m.on]);
+    const name = m.on.length > 1 ? `${m.on.length} Einheiten` : hooks.nameOf(`battles/${battle}/units/${foe.id}`);
+    return { m, contact, end, ghosts, foes: foes.filter((q) => m.on.includes(q.id)).map((q) => q.on), way: [...way, middle(ghosts.map((on) => ({ id: "", on: on as Standing })))], words: `greift an: ${name}, ${FROM[side ?? "front"]} · Berührung etwa ${hooks.clock(contact)}`, name };
+  };
+  type Meeting = NonNullable<ReturnType<typeof meeting>>;
+  /** Writes the meeting, after its reason. `step` is the march that led there. */
+  const strike = async (battle: number, q: Meeting, half: number, step: number | null) => {
+    if (q.contact > q.end - 1) return hooks.say(`Sie kämen erst um ${hooks.clock(q.contact)} an, und um ${hooks.clock(q.end)} ist das Gefecht für einen von ihnen zu Ende. Schick sie früher los, oder lass den Gegner länger stehen. Es ist nichts geändert.`);
+    if (await wet(alongWay(q.way, half), "Der Weg führt durchs Wasser. Ohne Boote geht das nicht, deshalb ist nichts geändert.")) return;
+    const old = hooks.scene().file.battles[battle]!.version === undefined;
+    const why = await hooks.why(`${label(q.m.units.length, "Die Einheit")} ${q.m.units.length > 1 ? "greifen" : "greift"} ${FROM[q.m.from ?? "front"]} an: ${q.name}, Berührung um ${hooks.clock(q.contact)}. Das ist ein Ereignis. Sag in einem Satz, warum es so ist, oder nenne den Fakt.${old ? " Dieses Gefecht ist von der alten Art. Es bekommt damit Fassung 1, und alle seine Einheiten bewegen sich etwas anders." : ""}`);
+    if (why === null) return;
+    await hooks.act(meetOps(hooks.scene(), hooks.name, battle, q.m, q.contact, why, step === null ? undefined : { step, points: q.way.slice(1, -1) }), `Angriff ${FROM[q.m.from ?? "front"]} auf ${q.name}`);
+  };
+
   /** Pulls one place of a way; `add` puts a new one before it. */
   const pullPoint = (e: PointerEvent, w: March, i: number, add: boolean, poses: Look["poses"], battle: number) => {
     const bends = (hooks.scene().file.battles[battle]!.steps[w.step] as { bends?: Bends }).bends;
     const way = (to: Pair): Pair[] => [...w.points.slice(0, i), to, ...w.points.slice(add ? i : i + 1)];
     const piece = pieceOfUnit(hooks.scene(), hooks.scene().file.battles[battle]!, w.units[0]!);
+    // Pulled onto a foe, the end of the way is the beginning of a fight, for all who march there.
+    const ends = !add && i === w.points.length - 1;
+    const all = ends ? w.units.flatMap((id) => {
+      const on = standing(hooks.scene(), battle, id, Math.max(w.from, hooks.time()));
+      return on ? [{ id, on }] : [];
+    }) : [];
+    const foes = ends ? foesOf(hooks.scene(), battle, w.units, hooks.time()) : [];
+    const meets = (to: Pair) => (ends && all.length === w.units.length ? meeting(battle, all, foes, w.points.slice(0, -1), w.from, to) : null);
     pull(e, (to) => {
+      const q = meets(to);
+      if (q) {
+        preview = q;
+        return q.words;
+      }
       preview = { ghosts: arrived(poses, way(to), bends), way: way(to) };
       return `${Math.round(lengthOf(way(to)))} m · kommt etwa ${hooks.clock(w.from + secondsFor(way(to), piece))} an`;
     }, async (to) => {
+      const q = meets(to);
+      if (q) return strike(battle, q, halfOf(all), w.step);
       if (await wet(alongWay(way(to), halfOf(poses)), "Der Weg führt durchs Wasser. Ohne Boote geht das nicht, deshalb ist nichts geändert.")) return;
       await hooks.act(wayOps(hooks.scene(), hooks.name, battle, w.step, way(to).slice(1)), "Weg geändert");
     });
@@ -134,6 +187,7 @@ export function mountUnits(wrap: HTMLElement, hooks: UnitHooks) {
       wipe(pulling());
       if (preview.way) line(preview.way);
       polygons(preview.ghosts.flatMap(blocksOf));
+      polygons((preview.foes ?? []).flatMap(blocksOf), "ghost foe");
       return;
     }
     wipe();
@@ -190,14 +244,24 @@ export function mountUnits(wrap: HTMLElement, hooks: UnitHooks) {
       const L = sizeOf(first.on).L;
       const tip: Pair = [c[0] + f[0] * 2.6 * L, c[1] + f[1] * 2.6 * L];
       const piece = first.on.piece;
-      grip("go", "➤", `Ziehen gibt ${poses.length > 1 ? "den Einheiten" : "der Einheit"} einen Weg, ab ${hooks.clock(t)}`, tip, (e) =>
+      grip("go", "➤", `Ziehen gibt ${poses.length > 1 ? "den Einheiten" : "der Einheit"} einen Weg, ab ${hooks.clock(t)}. Auf einem Gegner wird ein Angriff daraus`, tip, (e) => {
+        const foes = foesOf(scene, battle, poses.map((p) => p.id), t);
+        const meets = (to: Pair) => meeting(battle, poses, foes, [c], t, to);
         pull(e, (to) => {
+          const q = meets(to);
+          if (q) {
+            preview = q;
+            return q.words;
+          }
           preview = { ghosts: arrived(poses, [c, to]), way: [c, to] };
           return `${Math.round(lengthOf([c, to]))} m · kommt etwa ${hooks.clock(t + secondsFor([c, to], piece))} an`;
         }, async (to) => {
+          const q = meets(to);
+          if (q) return strike(battle, q, halfOf(poses), null);
           if (await wet(alongWay([c, to], halfOf(poses)), "Der Weg führt durchs Wasser. Ohne Boote geht das nicht, deshalb ist nichts geändert.")) return;
           await hooks.act(marchOps(scene, hooks.name, battle, poses.map((p) => p.id), t, [to]), `${label(poses.length, "Einheit")} auf den Weg geschickt`);
-        })).style.rotate = `${(first.on.h * 180) / Math.PI}deg`;
+        });
+      }).style.rotate = `${(first.on.h * 180) / Math.PI}deg`;
     }
   };
   return {

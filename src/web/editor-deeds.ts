@@ -5,14 +5,15 @@
 import type { BattleStep } from "../scene/battle.ts";
 import { battleDeeds, type Deed } from "../scene/deeds.ts";
 import type { End } from "../scene/encounter.ts";
+import { breaksAt, meetingsOf } from "../scene/foe-hand.ts";
 import type { Bends } from "../scene/lead.ts";
-import type { Scene } from "../scene/model.ts";
+import { type Scene, timeOf } from "../scene/model.ts";
 import { type March, marchOf, passes, pieceOfUnit, type Ref, type Source, sourceOf, standing, unitOf } from "../scene/unit-hand.ts";
 import { BEND, PIECE } from "../studio/names.ts";
 import type { Op } from "../studio/ops.ts";
-import { aloneOps, endOps, giveOps, removeOps, shiftOps, splitWay, timeOps, unitField } from "../studio/unit-ops.ts";
+import { aloneOps, endOps, giveOps, removeOps, shiftOps, splitWay, timeOps, unitField, versionOps } from "../studio/unit-ops.ts";
 import { button, el } from "./dom.ts";
-import { unitAt } from "./editor-units.ts";
+import { FROM, unitAt } from "./editor-units.ts";
 
 export interface DeedHooks {
   name: string;
@@ -23,6 +24,9 @@ export interface DeedHooks {
   why(question: string): Promise<string | null>;
   seek(second: number): void;
   clock(s: number): string;
+  nameOf(target: string): string;
+  /** Shows other versions of a fight side by side. */
+  versions(battle: number): void;
 }
 /** What of a bar can be pulled. */
 export interface Hold {
@@ -40,7 +44,12 @@ export function mountDeeds(hooks: DeedHooks) {
   const things = (n: number) => (n > 1 ? ` (${n} Einheiten zusammen)` : "");
   /** Who gives way or breaks is an event: set by hand it needs a fact or a reason. Null when the owner cancels. */
   const reasoned = async (target: string, thing: string | null, ops: Op[]): Promise<Op[] | null> => {
-    const [, , list, i] = (thing ?? "").split("/") as [string, string, "steps" | "ends" | undefined, string | undefined];
+    const [, battle, list, i] = (thing ?? "").split("/") as [string, string, "steps" | "ends" | "meet" | undefined, string | undefined];
+    // From which side they came may be what a source says.
+    if (list === "meet" && ops.some((o) => o.op === "set" && o.field === "from") && !hooks.scene().file.battles[Number(battle)]!.meet![Number(i)]!.why) {
+      const why = await hooks.why("Von welcher Seite jemand angreift, kann eine Quelle sagen. Sag in einem Satz, warum es so ist, oder nenne den Fakt.");
+      return why === null ? null : [{ op: "set", scene: hooks.name, target: thing!, field: "why", value: why }, ...ops];
+    }
     const x = list === "steps" || list === "ends" ? (at(target).b[list]?.[Number(i)] as (BattleStep | End) | undefined) : undefined;
     if (!x || x.why || !("how" in x || x.do === "give" || x.do === "flee")) return ops;
     const why = await hooks.why("Wann jemand weicht oder flieht, ist ein Ereignis. Sag in einem Satz, warum es so ist, oder nenne den Fakt.");
@@ -94,6 +103,44 @@ export function mountDeeds(hooks: DeedHooks) {
     return rows;
   };
 
+  /** Which version of the fight plays, another one, and three beside each other. */
+  const versionRow = (battle: number): [string, Node][] => {
+    const now = hooks.scene().file.battles[battle]!.version;
+    if (now === undefined) return [];
+    const other = button("Andere", () => void hooks.act(versionOps(hooks.name, battle, now + 1), `Fassung ${now + 1}`), { class: "mini", title: "Dasselbe Ereignis, anders gespielt: wo die Reihe sich biegt, wo Blöcke fallen, wohin sie fliehen. Wer gewinnt und wann, bleibt" });
+    return [["Fassung", el("span", {}, `${now} `, other, button("Drei vergleichen", () => hooks.versions(battle), { class: "mini", title: "Drei Fassungen nebeneinander, zur selben Sekunde" }))]];
+  };
+  /** Who takes part in the fight a unit is in, from which side, and how it ends for them. */
+  const meetingRows = (battle: number, id: string, d: Deed): [string, string | Node][] => {
+    const [scene, name] = [hooks.scene(), (u: string) => hooks.nameOf(`battles/${battle}/units/${u}`)];
+    const b = scene.file.battles[battle]!;
+    /** "Fußvolk der Volker, 1. bis 3. von 3" as one name, whatever the order. */
+    const list = (ids: string[]) => {
+      const lines = new Map<string, { of: string; places: number[] }>();
+      for (const id of ids) {
+        const [, line, place, of] = /^(.*), (\d+)\. von (\d+)$/.exec(name(id)) ?? [];
+        if (line) lines.set(line, { of: of!, places: [...(lines.get(line)?.places ?? []), Number(place)].sort((p, q) => p - q) });
+        else lines.set(name(id), { of: "", places: [] });
+      }
+      return [...lines].map(([line, { of, places }]) => (!of ? line : places.length === Number(of) ? `${line}, alle ${of}` : `${line}, ${places.map((p) => `${p}.`).join(" und ")} von ${of}`)).join("; ");
+    };
+    const rows: [string, string | Node][] = meetingsOf(b, id).filter(({ m }) => timeOf(m.contact, scene.beats) < d.to + 0.5).flatMap(({ m, i }): [string, string | Node][] => {
+      const mine = m.units.includes(id);
+      const target = `battles/${battle}/meet/${i}`;
+      const from = pick(m.from ?? "front", FROM, "Von welcher Seite sie angreifen, vom Gegner aus gesehen", (v) => void change(target, target, [{ op: "set", scene: hooks.name, target, field: "from", value: v === "front" ? null : v }], `Angriff ${FROM[v]}`));
+      return [[mine ? "Greift an" : "Angegriffen", el("span", {}, `${mine ? list(m.on) : `von ${list(m.units)}`}, `, from)], ["Angriff belegt", m.why ?? (b.facts?.length ? b.facts.join(", ") : "angenommen, siehe unten")]];
+    });
+    const all = [...new Set(meetingsOf(b, id).flatMap(({ m }) => [...m.units, ...m.on]))];
+    const gone = all.map((u) => ({ u, t: breaksAt(scene, b, u), how: b.ends?.find((e) => e.units.includes(u))?.how })).filter((q) => q.t < Infinity);
+    const ends = new Map<string, string[]>();
+    for (const q of gone) {
+      const how = `${q.how === "withdraw" ? "Rückzug" : "Flucht"} um ${hooks.clock(q.t)}`;
+      ends.set(how, [...(ends.get(how) ?? []), q.u]);
+    }
+    if (all.length) rows.push(["Ausgang", ends.size ? [...ends].map(([how, us]) => `${how}: ${list(us)}`).join("; ") : "noch gibt niemand auf. Wähl den, der verliert, geh zu der Sekunde und drück „Fliehen“ oder „Zurückziehen“"]);
+    return rows;
+  };
+
   /** The rows and buttons for the unit at this second. */
   const panel = (target: string): { rows: [string, string | Node][]; actions: HTMLElement[]; words: string } => {
     const { battle, id, b } = at(target);
@@ -117,6 +164,7 @@ export function mountDeeds(hooks: DeedHooks) {
         const w = marchOf(scene, battle, s.index);
         if (w) rows.push(...marchRows(battle, s.index, w));
       }
+      if (d.do === "attack" || d.do === "fight") rows.push(...meetingRows(battle, id, d), ...versionRow(battle));
       if (s.list === "ends") rows.push(["Wie", pick(b.ends![s.index]!.how, { withdraw: "geordnet zurück", flee: "in alle Richtungen" }, "Wie sie den Kampf verlassen", (v) => void change(target, s.target, [{ op: "set", scene: hooks.name, target: s.target!, field: "how", value: v }], v === "flee" ? "Fliehen" : "Ziehen sich zurück"))]);
       const give = s.list === "steps" ? b.steps[s.index] : undefined;
       if (give?.do === "give")
@@ -140,11 +188,11 @@ export function mountDeeds(hooks: DeedHooks) {
     const words = !on
       ? "Jetzt ist sie nicht da."
       : on.anchor && d && ["stand", "land"].includes(d.do)
-        ? "Zieh sie im Bild an eine andere Stelle. Der Griff hinter ihr dreht sie, die blauen machen sie breiter, der gelbe Pfeil gibt ihr ab jetzt einen Weg. Umschalt + Klick nimmt weitere Einheiten dazu."
+        ? "Zieh sie im Bild an eine andere Stelle. Der Griff hinter ihr dreht sie, die blauen machen sie breiter, der gelbe Pfeil gibt ihr ab jetzt einen Weg; zieh ihn auf einen Gegner, und sie greift an. Umschalt + Klick nimmt weitere Einheiten dazu."
         : d?.do === "march"
           ? "Sie ist unterwegs: Zieh die Punkte ihres Weges. Die kleinen Punkte dazwischen machen einen Bogen, ein Doppelklick nimmt einen Punkt weg."
           : "Jetzt bestimmt der Kampf, wo sie steht. Verschieben und drehen geht, solange sie noch steht, wo du sie hingestellt hast.";
     return { rows, actions, words };
   };
-  return { panel, holdOf, pulled };
+  return { panel, holdOf, pulled, versionRow };
 }

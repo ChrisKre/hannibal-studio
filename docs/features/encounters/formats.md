@@ -73,12 +73,14 @@ Holds for every battle with a `version` (`src/scene/lead.ts`). Units on a march 
 | `meet[].units`, `on` | Who goes at whom: the first unit at the first foe, and so on; several may go at one | They must be there |
 | `meet[].from` | `left`, `right` or `rear`, seen from the foe | The front |
 | `meet[].contact` | The second of the first touch, hung on a beat | It must be there |
+| `meet[].why` | One sentence on why it happened so. The editor asks for it when you make an attack by hand | Nothing; the check does not ask |
 | `meet[].pace` | `walk` or `charge` | Horse charges, foot walks |
 | `meet[].stays` | `true`: horse stays in the fight. Needs a fact, as at Cannae | It rides off, gathers and strikes again |
 | `ends[]` | Which units break `at` which second, and `how`: `flee` or `withdraw`; `ways` out; `follow`: whoever fought them goes after them a little | The fight goes on to the battle's end; they leave to where nobody presses them |
 | `losses` | Blocks that fall in all, by unit | 42 in 100 of a unit that breaks, 16 in 100 of any other |
 
 - **The story fixes the moments, never the pace.** From the touch the studio reckons back when a unit sets off, plays the fight, and moves the start until they touch within 0.3 seconds. The check names a touch that is more than 1.5 seconds off.
+- **Who marches past his foe turns about and comes back.**
 - **What the version decides:** which unit arrives first (up to 1.6 seconds, when they do not come as one line), where and how far the line bends and sways, where along it blocks fall and in which bouts, at which end the flight begins and which way it goes.
 - **Never by the version:** who meets whom and from where, the first touch, who breaks and when, how many fall.
 - **Nobody falls before a foe has reached him.** Who finds no foe any more late in the fight falls in its first bout instead, so that the number stays. If that does not work either, the check says so.
