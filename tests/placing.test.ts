@@ -14,9 +14,10 @@ import type { DrawnGround } from "../src/scene/ground-check.ts";
 import { settled, standing } from "../src/scene/host.ts";
 import { type Group, momentOf, type Pair, resolve, type SceneFile, type Script } from "../src/scene/model.ts";
 import { roomAt } from "../src/scene/placing.ts";
-import { faultsAt, flatFooting, movedProblems, standFaults, standProblems } from "../src/scene/stand-check.ts";
+import { faultsAt, flatFooting, movedProblems, placementProblems, standFaults, standProblems } from "../src/scene/stand-check.ts";
 import { readWorld } from "../src/check/world.ts";
 import { forward } from "../src/map/projection.ts";
+import { loadScene, needsRoom } from "../src/scene/command.ts";
 import { armiesAt, seenAt } from "../src/map/world.ts";
 import { known } from "../src/studio/german.ts";
 
@@ -170,6 +171,21 @@ test("Small map of a stage: the same flags, names and high land as the built one
     const { from } = unpackGround(readFileSync(`${data}.ground.br`));
     assert.equal(from, (JSON.parse(readFileSync(`${data}.build.json`, "utf8")) as { outputs: Record<string, string> }).outputs["relief.bin"], `${id}: run npm run map -- build ${id}`);
   }
+});
+
+test("Stand check: a second the check forgives can be drawn: a man passing a ditch does not stop a film", () => {
+  const root = join(import.meta.dirname, "..");
+  const film = loadScene(root, "rhone-uebergang-karte");
+  const script = JSON.parse(readFileSync(join(root, `content/scripts/${film.file.script}.json`), "utf8")) as Script;
+  // An army leaves the river mouth past an arm of the river, on the Rhône stage; one of these seconds catches men in the ditch.
+  const place = (x: number, y: number): [Pair, Pair] => [[x, y], [x, y]];
+  const army = { id: "rom", element: "counter.foot", side: "rome", count: 1, basis: "invented", keys: [{ at: "scipio-kommt", line: place(-50, -83300), alpha: 1 }, { at: "scipio-kommt +7.13", seconds: 1, line: place(-300, -82900) }, { at: "scipio-kommt +8.66", seconds: 5.4, line: place(-1300, -79000) }] } as unknown as Group;
+  const file = { format: film.file.format, title: "Ditch", script: film.file.script, stage: "rhone", status: "draft", timing: film.file.timing, camera: [{ at: "scipio-kommt", look: [-6000, -62000], width_km: 80 }], groups: [army], texts: [], on_screen: [{ from: "scipio-kommt", to: "scipio-kommt.end", why: "test" }] } as unknown as SceneFile;
+  const s = resolve(file, script, null, Object.fromEntries(film.beats.map((b) => [b.id, b.end - b.start])));
+  const from = s.beats.find((b) => b.id === "scipio-kommt")!;
+  const seconds = Array.from({ length: Math.floor((from.end - from.start) * 4) }, (_, i) => from.start + i / 4);
+  assert.ok(placementProblems(root, s, seconds).problems.length, "one second alone is a fault");
+  assert.doesNotThrow(() => needsRoom(root, "ditch", s, seconds));
 });
 
 test("Placing: `afloat` carries an army only while its middle is out on the water; where it halts on land all its men are ashore", () => {

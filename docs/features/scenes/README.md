@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| **State** | Built. There are four scenes, all for the Rhône half of episode 4 and all drafts: one for the campaign map, one for the river mouth, one for the crossing and one close view of it. The crossing has two fights worked out block by block |
+| **State** | Built. There are three scenes, all for the Rhône half of episode 4 and all drafts: one for the campaign map, one for the crossing and one close view of it. The crossing has two fights worked out block by block |
 | **Still open** | [proposal.md](proposal.md): how the agent's taste is judged, and which movements of troops are missing |
 | **Decided in** | [decisions](../../decisions.md#from-a-book-to-a-film) |
 

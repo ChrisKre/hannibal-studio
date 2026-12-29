@@ -120,7 +120,7 @@ Without a checkout: `node scratch/world-page/export.ts DIR` writes the same page
 - **No slow push in, no flying to the place just named.** Light, a sign or a city that grows leads the eye there.
 - It costs little: men, banners and cities keep their share of the picture at any width. What gets smaller is the land itself.
 
-In the Rhône film the views are the whole west (2,400 km), Spain to the Alps (1,000 km) and the Rhône with the Alps and Italy (800 km). Before, its camera moved in 73 of 159 seconds; now in 3.
+In the Rhône film the views are the whole west (2,400 km), Spain to the Alps (1,000 km) the Rhône with the Alps and Italy (800 km) and the lower Rhône from the crossing to the sea (300 km), one more than the rule says. Before, its camera moved in 73 of 159 seconds; now in 3.
 
 ## Everything small has a job
 

@@ -7,7 +7,7 @@ Checked on 27 December 2026 from commit `f55e8af`, in the cloud container (4 cor
 | The same file with one worker and with three | `tests/film.test.ts` renders a small film twice and compares the bytes | ✔ today; in blocks at full size on 26 December, two seconds only |
 | No picture lost or doubled where the parts are joined | The same test counts every picture, also at the cut | ✔ today |
 | Every card's words stay clear of YouTube's boxes | The same test, as reckoned from the layout | ✔ today; not tried in YouTube Studio |
-| Every sentence of the Rhône half has its sources | `npm run package` on episode 4: 44 beats, 249 quotations from free texts, no draft banner | ✔ today, for the script `rhone-uebergang` |
+| Every sentence of the Rhône half has its sources | `npm run package` on episode 4: 44 beats, 249 quotations from free texts, no draft banner | ✔ for the first script, `rhone-uebergang` (deleted 29 Dec 2026) |
 | Words of the owner's books stay out | `tests/packaging.test.ts` with an invented book; today's page was compared with the real books, and none of its sentences had to be left out | ✔ today |
 | 20 minutes in 4K overnight | See below | **✘** |
 
@@ -49,7 +49,7 @@ The pixel that is left lies on bare ground; probably the ground's own drawing, n
 ```
 node --test tests/film.test.ts tests/packaging.test.ts                   # 1 minute, 14 tests
 HANNIBAL_LIBRARY=… npm run package -- ueber-die-alpen OUT --no-thumbnails   # seconds
-npm run film -- rhone-uebergang --from 118 --to 120 --size 1920x1080        # 2 minutes, needs the built stages
+npm run film -- rhone-uebergang-b --from 118 --to 120 --size 1920x1080        # 2 minutes, needs the built stages
 node scratch/card-probe/probe.ts --frames 60 --runs 21 --passes 1           # 10 minutes with a graphics card
 ```
 

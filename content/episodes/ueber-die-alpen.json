@@ -745,7 +745,7 @@
       "volcae-hold-the-far-bank"
     ]
   },
-  "script": "rhone-uebergang",
+  "script": "rhone-uebergang-b",
   "packaging": {
     "titles": [
       {
@@ -781,7 +781,7 @@
       {
         "id": "a",
         "scene": "rhone-uebergang-nah",
-        "at": 458,
+        "at": 495,
         "light": "golden",
         "focus": [
           0.5,
@@ -799,7 +799,7 @@
       {
         "id": "b",
         "scene": "rhone-uebergang-nah",
-        "at": 270,
+        "at": 262,
         "focus": [
           0.5,
           0.6

@@ -5,7 +5,7 @@
  *   is seen, an elephant trumpets once per scene at most, a fight clashes. They follow the picture, so they move with
  *   the beats like the keys they come from. Each has an id `auto:SOUND:GROUP` (`auto:SOUND` for a once-per-scene one,
  *   `auto:SOUND:A-B` for a fight).
- * - **Hand cues** in the scene file's `sounds`: `{ "sound": "crowd-shout", "at": "geschrei +0.5", "until": "geschrei.end",
+ * - **Hand cues** in the scene file's `sounds`: `{ "sound": "crowd-shout", "at": "von-hinten +0.5", "until": "von-hinten.end",
  *   "gain": -16 }`. A hand cue with a default's id replaces it; `{ "id": "auto:…", "off": true }` takes it away.
  *
  * A scene sounds only while it is on screen (its `on_screen` spans): a cue is cut where the film cuts away. The same
