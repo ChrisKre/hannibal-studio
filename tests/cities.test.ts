@@ -5,7 +5,7 @@ import type { Footing } from "../src/scene/block-ground.ts";
 import type { Camps } from "../src/scene/block-camps.ts";
 import { citiesOf, type CityStand, cityStates, MAP, type RealmsInput, townParts, townsBetween, townsOf } from "../src/scene/block-map.ts";
 import { momentOf, resolve, type SceneFile, type Script } from "../src/scene/model.ts";
-import { cityLand, cityPieces, cityScene, growing, standsUp } from "../src/scene/city-land.ts";
+import { cityLand, cityPieces, cityScene, growing, standsUp } from "../src/kits/cities/index.ts";
 import { CITIES, CITY_IDS, CITY_PLANS } from "../src/scene/settings.ts";
 
 const script: Script = { title: "Invented", beats: [

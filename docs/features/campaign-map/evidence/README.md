@@ -46,7 +46,7 @@ npm run map -- build campaign                       # about 7 minutes, needs the
 npm run map -- stills campaign --realms 218
 ```
 
-Make it again when `src/scene/block-map.ts`, `src/scene/counts.ts`, `src/web/block-cities.ts`, `src/map/realms.ts` or the files in `data/map/realms/` change.
+Make it again when `src/scene/block-map.ts`, `src/scene/counts.ts`, `src/kits/cities/draw.ts`, `src/map/realms.ts` or the files in `data/map/realms/` change.
 
 `column.jpg` (29 December, 1 figure = 500 men): `npm run scene -- stills rhone-uebergang-karte 121`, cropped. How the column goes: `node --test tests/host.test.ts`.
 

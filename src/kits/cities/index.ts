@@ -1,17 +1,17 @@
 /**
  * The cities of the campaign map (#657): the land that rises under each of them, and every wall, house and temple on it, as
- * plain lists worked out without a browser. They stand on the stage's own ground; src/web/block-cities.ts draws them.
+ * plain lists worked out without a browser. They stand on the stage's own ground; src/kits/cities/draw.ts draws them.
  *
  * One unit is one part of 41 across the largest city. The plans are in data/city-plans.json; every hill, wall and house is
  * invented (docs/features/map-and-terrain/formats.md, "What no fact backs").
  */
-import style from "../../data/block-style.json" with { type: "json" };
-import type { Footing } from "./block-ground.ts";
-import type { Camps } from "./block-camps.ts";
-import { CITY_WIDE, type CityStand } from "./block-map.ts";
-import { H } from "./blocks.ts";
-import { CITY_PLANS, type CityPlan } from "./settings.ts";
-import { fbm } from "../web/ground-shapes.ts";
+import style from "../../../data/block-style.json" with { type: "json" };
+import type { Footing } from "../../scene/block-ground.ts";
+import type { Camps } from "../../scene/block-camps.ts";
+import { CITY_WIDE, type CityStand } from "../../scene/block-map.ts";
+import { H } from "../../scene/blocks.ts";
+import { CITY_PLANS, type CityPlan } from "../../scene/settings.ts";
+import { fbm } from "../../web/ground-shapes.ts";
 
 type P2 = [number, number];
 const MAP = style.campaign;

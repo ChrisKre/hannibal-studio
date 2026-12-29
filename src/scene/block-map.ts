@@ -10,7 +10,7 @@ import { forward, type Projection } from "../geo/projection.ts";
 import { type BlockGround, distance, type Footing } from "./block-ground.ts";
 import type { Part } from "./block-camps.ts";
 import { type Block, H } from "./blocks.ts";
-import { cityMiddle } from "./city-land.ts";
+import { cityMiddle } from "../kits/cities/index.ts";
 import type { CityLook, Pair, View } from "./model.ts";
 import { CITIES, REALMS } from "./settings.ts";
 
