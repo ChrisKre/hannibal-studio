@@ -1,0 +1,29 @@
+{
+  "title": "The Boii trap a Roman army on the way to Mutina",
+  "facts": [
+    "boii-seize-the-land-commissioners",
+    "manlius-ambushed-in-the-woods",
+    "scipios-legions-sent-to-the-rescue"
+  ],
+  "who": [
+    "boii",
+    "romans"
+  ],
+  "where": {
+    "place": "plain-of-the-po",
+    "sure": "guessed"
+  },
+  "when": {
+    "date": {
+      "from": "218",
+      "to": "218",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "colonies-on-the-po"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

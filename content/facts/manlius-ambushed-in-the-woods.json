@@ -1,0 +1,41 @@
+{
+  "claim": "Livy says the praetor Lucius Manlius hurried angrily towards Mutina without scouting, was ambushed in woods and got out into open ground only after great slaughter; when his column entered woods again, the Gauls fell on its rear, killed seven hundred men (Spillan's translation: eight hundred) and took six standards, and the Romans made for Tannetum, a village near the Po; Polybius tells of one ambush in the woods, from all sides at once, and of the survivors shut in at the same village",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-25",
+      "words": "L. Manlius praetor ira accensus effusum agmen ad Mutinam ducit"
+    },
+    {
+      "source": "livy-latin-21-25",
+      "words": "inexplorato profectus in insidias praecipitatur multaque cum caede suorum aegre in apertos campos emersit"
+    },
+    {
+      "source": "livy-latin-21-25",
+      "words": "septingentos milites occiderunt, sex signa ademere"
+    },
+    {
+      "source": "livy-latin-21-25",
+      "words": "Tannetum, vicum propinquum Pado, contendere"
+    },
+    {
+      "source": "livy-spillan-21-25",
+      "words": "they slew eight hundred soldiers, and took six standards"
+    },
+    {
+      "source": "polybius-greek-3-40",
+      "words": "πανταχόθεν ἅμα προσπεσόντες πολλοὺς ἀπέκτειναν τῶν Ῥωμαίων"
+    },
+    {
+      "source": "polybius-greek-3-40",
+      "words": "συνέκλεισαν καὶ τούτους εἰς τὴν Τάννητος καλουμένην κώμην"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "A Roman army walks into the same kind of wood twice",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "044143f16423a7fd748d5164133e8cc7f3805c33a0e6832694b78eb742f8ae19"
+  }
+}
