@@ -18,6 +18,21 @@
       "polybius-seven-days-to-new-carthage"
     ]
   },
+  "there": [
+    {
+      "who": "scipio-africanus",
+      "from": [
+        "polybius-seven-days-to-new-carthage",
+        "polybius-poseidon-in-a-dream"
+      ]
+    },
+    {
+      "who": "laelius",
+      "from": [
+        "polybius-seven-days-to-new-carthage"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "209",

@@ -1,5 +1,5 @@
 {
-  "title": "Hannibal and Scipio learn that the other is near",
+  "title": "Hannibal and Scipio hear of each other in Italy",
   "facts": [
     "hannibal-and-scipio-astonished"
   ],
@@ -11,6 +11,20 @@
     "place": "plain-of-the-po",
     "sure": "guessed"
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "hannibal-and-scipio-astonished"
+      ]
+    },
+    {
+      "who": "publius-scipio",
+      "from": [
+        "hannibal-and-scipio-astonished"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "218-11",
@@ -19,7 +33,8 @@
     }
   },
   "after": [
-    "scipio-waits-in-the-po-valley"
+    "scipio-waits-in-the-po-valley",
+    "taurini-chief-town-falls"
   ],
   "before": [
     "ticinus-cavalry-fight"

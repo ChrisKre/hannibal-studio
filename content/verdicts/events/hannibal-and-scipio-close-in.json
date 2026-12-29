@@ -1,8 +1,8 @@
 {
   "event": "hannibal-and-scipio-close-in",
-  "hash": "f4b32708aa0cd1d659651c4ed317ca5253a4dbcbb4c3ba3ca699410497eac4fa",
+  "hash": "c3f038050625eb43a4ef5263cb549947eb22063053597edcaeb58094f3adc3d6",
   "verdict": "supported",
-  "reason": "Polybius 3.61.1-6 has Hannibal hear that Scipio had crossed the Padus and was near, and Scipio hear that Hannibal was safe and besieging towns in Italy. The place and date are marked guessed and fit.",
+  "reason": "Polybius 3.61 has Scipio already over the Po and close to Hannibal, who is besieging towns in Italy, each amazed at news of the other; the guessed place and date are not contradicted.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

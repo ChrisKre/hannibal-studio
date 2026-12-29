@@ -1,8 +1,8 @@
 {
   "event": "hannibal-tries-to-trick-salapia",
-  "hash": "e204acf1274e566d154eda744a942f0f453cebd478349ca13b7c16591623dc0f",
+  "hash": "600cd098c786dc27b80f92ea460a4297c8c0bb14ff4a15ad633cde6a50848704",
   "verdict": "supported",
-  "reason": "Livy 27.28 [5]-[13] states the letter forged in Marcellus' name, the approach to Salapia and its failure, and Hoyos c12.3 places it in 208.",
+  "reason": "Livy 27.28 tells of the letter forged in Marcellus' name and has Hannibal himself come up to the town by night; the guessed 208 fits Hoyos c12.3.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

@@ -15,6 +15,20 @@
       "livy-casilinum-retaken"
     ]
   },
+  "there": [
+    {
+      "who": "fabius",
+      "from": [
+        "livy-casilinum-retaken"
+      ]
+    },
+    {
+      "who": "marcellus",
+      "from": [
+        "livy-casilinum-retaken"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "214",

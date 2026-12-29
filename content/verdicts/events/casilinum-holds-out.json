@@ -1,8 +1,8 @@
 {
   "event": "casilinum-holds-out",
-  "hash": "f417c6a734ff0e73bda36116c3210363179763ed52d1dc8aba6d9ff371714b05",
+  "hash": "6ed5d88e20d39930f51bc09e0c2441bd6aab6e36ed20898f2dfa1a946bf5f89e",
   "verdict": "supported",
-  "reason": "23.18 [1]-[9] has Casilinum beat off Hannibal's assaults until he leaves for winter quarters, and nothing contradicts the guessed year 216.",
+  "reason": "23.18 has Hannibal camp right by the walls, lead the assaults himself and finally give up the attempt.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

@@ -15,6 +15,20 @@
       "abilyx-frees-the-hostages"
     ]
   },
+  "there": [
+    {
+      "who": "publius-scipio",
+      "from": [
+        "abilyx-frees-the-hostages"
+      ]
+    },
+    {
+      "who": "gnaeus-scipio",
+      "from": [
+        "abilyx-frees-the-hostages"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "217",

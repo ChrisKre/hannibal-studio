@@ -18,6 +18,14 @@
       "island-four-days"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "polybius-elder-brother"
+      ]
+    }
+  ],
   "part_of": "march-to-the-alps",
   "before": [
     "march-along-the-river"

@@ -1,8 +1,8 @@
 {
   "event": "casilinum-retaken",
-  "hash": "3e9c18bd9d83e635db58745a5e0ece390e01124c618e3885e0bc4b61903591b5",
+  "hash": "2c35732d392306351951bd4d30c00cd18754e2694d8e8814322a00299ac4b0e9",
   "verdict": "supported",
-  "reason": "Livy 24.19 has both consuls besiege and take Casilinum, and nothing contradicts the guessed 214; Goldsworthy p230, listed as telling it, does not mention the event.",
+  "reason": "Livy 24.19 has both consuls besieging Casilinum in person, Marcellus seizing the gate and Fabius sheltering the first fugitives; the guessed 214 is not contradicted.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

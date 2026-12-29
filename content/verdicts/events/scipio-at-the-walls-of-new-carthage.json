@@ -1,8 +1,8 @@
 {
   "event": "scipio-at-the-walls-of-new-carthage",
-  "hash": "4eefdcf6ee2e4360a68a44c85e08a42aaeb88561c82f5b4bd9fed387be8d10bf",
+  "hash": "71d37b4c0910ce388b5964acd419341cb9a1e29095809f0bf27536e3b5ec65d3",
   "verdict": "supported",
-  "reason": "Polybius 10.9 and Livy 26.42 [6] state the camp on the north side of New Carthage, Polybius 10.11 and Livy 26.43 give the speech, and the guessed year fits Goldsworthy p271.",
+  "reason": "Polybius 10.9 and 10.11 give the camp and the speech by Scipio himself. Livy 26.42 sends Laelius round with the ships and has fleet and army reach the city together, so both men are there; Polybius 10.9 alone gives only Laelius's orders. The 209 date is a marked guess and nothing contradicts it.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

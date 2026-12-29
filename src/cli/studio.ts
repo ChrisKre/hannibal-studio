@@ -209,6 +209,8 @@ function packet(args: string[]): number {
       who: (e.who ?? []).map((w) => named(w).name),
       where: e.where ? { place: named(e.where.place), sure: e.where.sure, from_passages: sourcesOf(e.where.from) } : null,
       when: e.when ? { clock: e.when.clock ?? null, date: e.when.date ? { ...e.when.date, era: "BC" } : null, part: e.when.part ?? null, from_passages: sourcesOf(e.when.from) } : null,
+      // Who stood at the place. Left out while nobody has judged it, so the verifier says nothing about it.
+      ...(e.there ? { there: e.there.map((x) => ({ who: named(x.who).name, from_passages: sourcesOf(x.from) })) } : {}),
       told_by_passages: sourcesOf(e.facts),
       passages: eventSources(p, e),
     });

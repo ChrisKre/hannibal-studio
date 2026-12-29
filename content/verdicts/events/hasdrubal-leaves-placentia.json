@@ -1,8 +1,8 @@
 {
   "event": "hasdrubal-leaves-placentia",
-  "hash": "c78e99b1bb5c542b7478feb363f3534731d81e6da2d78b15ef03443dc0d7f673",
+  "hash": "abc63bb6ed7679716694477a1739d109dacd7b5ccadc03aecd8ddeea8c5c9af0",
   "verdict": "supported",
-  "reason": "27.43 [1] gives the end of the siege of Placentia and the letter sent to Hannibal; the date is marked guessed and not contradicted.",
+  "reason": "27.43 has him abandon the siege and then send riders with a letter to Hannibal; the letter follows the withdrawal and its place of writing is not given.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

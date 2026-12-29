@@ -18,6 +18,15 @@
       "archimedes-killed"
     ]
   },
+  "there": [
+    {
+      "who": "marcellus",
+      "from": [
+        "livy-marcellus-honours-archimedes",
+        "livy-syracuse-plundered"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "212",

@@ -1,8 +1,8 @@
 {
   "event": "cannae-camps-surrender",
-  "hash": "9b405963c0cd6e2bfc023329467551de4cfc31c0475a4ab905067b1300667f80",
+  "hash": "ddde7f141d726c391059ac136a7f8db29a7a581438734de6aa38e664dd97689b",
   "verdict": "supported",
-  "reason": "22.52 [2]-[4] gives the surrender of both camps and [6] the burial of Hannibal's dead; place and year are marked guessed and nothing contradicts them.",
+  "reason": "22.52 has Hannibal lead the attack on the smaller camp, both camps yield, and his fallen gathered for burial; place marked guessed.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

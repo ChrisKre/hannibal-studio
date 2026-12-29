@@ -19,6 +19,27 @@
       "livy-hibera-keeps-hasdrubal-out"
     ]
   },
+  "there": [
+    {
+      "who": "hasdrubal-barca",
+      "from": [
+        "livy-hibera-the-centre-gives-way",
+        "livy-hibera-keeps-hasdrubal-out"
+      ]
+    },
+    {
+      "who": "publius-scipio",
+      "from": [
+        "livy-hibera-the-centre-gives-way"
+      ]
+    },
+    {
+      "who": "gnaeus-scipio",
+      "from": [
+        "livy-hibera-the-centre-gives-way"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "216",

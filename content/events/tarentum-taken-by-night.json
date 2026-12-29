@@ -29,6 +29,14 @@
       "hannibal-takes-tarentum"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "hannibal-takes-tarentum"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "213",

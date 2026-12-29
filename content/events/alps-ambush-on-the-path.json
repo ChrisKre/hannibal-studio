@@ -1,5 +1,5 @@
 {
-  "title": "The column is ambushed on the narrow path",
+  "title": "The column is attacked on the narrow path",
   "facts": [
     "column-attacked",
     "animals-over-the-edge",
@@ -19,6 +19,14 @@
       "animals-over-the-edge"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "hannibal-charges-down"
+      ]
+    }
+  ],
   "when": {
     "clock": {
       "campaign": "alps",

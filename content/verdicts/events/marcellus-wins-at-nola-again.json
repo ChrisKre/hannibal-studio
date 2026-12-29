@@ -1,8 +1,8 @@
 {
   "event": "marcellus-wins-at-nola-again",
-  "hash": "6b02fb2fd4090dbf59fa7a90aaeaa419240b151de46326d502a9f1be2a694fb1",
+  "hash": "49d76d4f3297152f6ce25c02c152998276c0eb79b88f8b5216b9ec2b49cbba2f",
   "verdict": "supported",
-  "reason": "Livy 23.45-46 has both commanders fighting by Nola and recalls a repulse there the year before, which backs \"again\"; the guessed 215 fits Hoyos c11.1; the title claims no winner.",
+  "reason": "Livy 23.45 has both generals urging on their men in the battle for Nola, and 23.46 has Marcellus return into the town and Hannibal leave it afterwards; the guessed 215 fits Hoyos c11.1.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

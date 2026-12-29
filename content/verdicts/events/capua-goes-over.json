@@ -1,8 +1,8 @@
 {
   "event": "capua-goes-over",
-  "hash": "6a1b495a40b2fddded8f5435e4533ff2dea65463e15a5ae8dc9f14dc180db307",
+  "hash": "18d16bfa65415a6fde9fd948f487592e7ce44929abfb6adb59c9e296b2d813f9",
   "verdict": "supported",
-  "reason": "Livy 23.7 gives the treaty and Hannibal's entry into Capua, and Hoyos c10.1 places it in the autumn after Cannae, which fits the guessed 216.",
+  "reason": "Livy 23.7 gives the treaty with the Campanians and then Hannibal's own entry into the city, while 22.61 lists them among the defectors. The 216 date is a marked guess that Hoyos c10.1 fits.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

@@ -38,11 +38,18 @@ export interface Where {
   sure: string;
   from?: string[];
 }
+/** One of `who` who stood at the event's place at its time, and the facts that say so. */
+export interface There {
+  who: string;
+  from: string[];
+}
 export interface Event {
   title: string;
   facts: string[];
   who?: string[];
   where?: Where;
+  /** Left out: not judged yet. An empty list: judged, and no source puts any of `who` there. */
+  there?: There[];
   when?: When;
   after?: string[];
   before?: string[];
@@ -188,6 +195,26 @@ export function checkEvent(p: Project, id: string, e: Event): Issue[] {
       entity(e.where.place, "where.place", ["place"]);
       sure(e.where.sure, "where", e.where.from);
       if (e.where.from !== undefined) for (const f of strings(e.where.from) ? e.where.from : [null]) fact(f, "where.from");
+    }
+  }
+  if (e.there !== undefined) {
+    if (!isObj(e.where)) err('"there" says who stood at the event\'s place, so it needs "where"');
+    if (!Array.isArray(e.there)) err('"there" must be a list of { "who", "from" }');
+    else {
+      const stood = new Set<unknown>();
+      for (const [i, x] of e.there.entries()) {
+        const at = `there/${i + 1}`;
+        if (!isObj(x)) {
+          err(`${at} must be { "who", "from" }`);
+          continue;
+        }
+        if (!strings(e.who) || !e.who.includes(x.who as string)) err(`${at} names "${String(x.who)}", who is not in the event's "who"`);
+        if (stood.has(x.who)) err(`${at} names "${String(x.who)}" twice`);
+        stood.add(x.who);
+        if (!(strings(x.from) && x.from.length)) err(`${at} needs "from": the facts that put them at the place`);
+        else
+          for (const f of x.from) if (!eventFacts(e).includes(f)) err(`${at}.from names "${f}", which is not among the event's facts`);
+      }
     }
   }
   if (e.when !== undefined) {
@@ -365,12 +392,12 @@ export function checkOrder(p: Project): Issue[] {
 // ── The verifier on an event's place and time ───────────────────────────────────────────────────────────────
 
 /**
- * What an event verdict covers: the title, who, where and when, what the place is called, and each named fact's claim,
+ * What an event verdict covers: the title, who, where and when, who stood there, what the place is called, and each named fact's claim,
  * words and passages. undefined while a fact is missing or a passage has no text: then there is nothing to judge against.
  */
 export function eventHash(p: Project, e: Event): string | undefined {
   const place = e.where ? p.read<Entity>("entities", e.where.place) : undefined;
-  const parts = [JSON.stringify({ title: e.title, who: e.who ?? [], where: e.where ?? null, when: e.when ?? null, place: place ? { name: place.name, names: place.names ?? {} } : null })];
+  const parts = [JSON.stringify({ title: e.title, who: e.who ?? [], where: e.where ?? null, when: e.when ?? null, ...(e.there ? { there: e.there } : {}), place: place ? { name: place.name, names: place.names ?? {} } : null })];
   const facts = eventFacts(e);
   if (!facts.length) return undefined;
   for (const fid of facts) {

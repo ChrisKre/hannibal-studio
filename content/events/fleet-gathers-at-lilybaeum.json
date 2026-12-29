@@ -16,6 +16,14 @@
       "livy-men-of-cannae-go-to-africa"
     ]
   },
+  "there": [
+    {
+      "who": "scipio-africanus",
+      "from": [
+        "livy-men-of-cannae-go-to-africa"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "204",
