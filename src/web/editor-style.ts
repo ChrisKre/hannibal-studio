@@ -76,6 +76,7 @@ a{color:#e0b070}
 #inspector .lock{color:#e0b070}
 #inspector>details{margin-top:12px;font-size:12px;color:#b7a486}
 #inspector summary{cursor:pointer}
+#words textarea{width:100%;box-sizing:border-box;margin:3px 0 8px;font:inherit;resize:vertical}
 .ask{margin:0 0 10px;padding:9px;border:1px solid #e39b3d;border-radius:7px;background:#3a2417}
 .strip{position:relative;height:30px;margin:10px 0 4px;background:#17110c;border:1px solid #4d3a2a;border-radius:4px}
 .strip .seg{position:absolute;top:0;bottom:0;border-right:1px solid #4d3a2a}

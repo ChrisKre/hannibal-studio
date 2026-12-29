@@ -596,8 +596,8 @@ function run(work: Files, g: SceneFile, op: Exclude<Op, NewOp>, who: Who, ctx: C
   }
 }
 
-/** What is locked when something at a path is touched: a place of an intention is no thing of its own. */
-const thingOf = (path: Seg[]): Seg[] => (path[0] === "intents" ? path.slice(0, 2) : path);
+/** What is locked when something at a path is touched: a place of an intention or a line of a sign is no thing of its own. */
+const thingOf = (path: Seg[]): Seg[] => (path[0] === "intents" || path[0] === "signs" ? path.slice(0, 2) : path);
 
 /**
  * The owner's hand wins (#299, scene-editor principle 5): what the owner moves, retimes, replaces, keys, sets or adds

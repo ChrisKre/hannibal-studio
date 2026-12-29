@@ -89,6 +89,25 @@ An army is a group with `men` ([format](../scenes/formats.md#scenes-contentscene
 
 A way over a river gets an `afloat` span with its reason, because at this scale a river is no obstacle; the sea is refused. A way is too fast when it passes `PACE.max` (`src/scene/pace.ts`), judged by the film's camera, not by the view on the page: the editor says so while you pull, and the check names it. Intentions may carry `locked` and `why`; a locked intention without a fact, `why` or `assume` is an error of the check.
 
+## Words, deleting and locks
+
+`src/studio/thing-ops.ts` makes the operations, one batch for one click. Pure; the page asks the questions.
+
+| By hand | Operation |
+|---|---|
+| Words of a text | `set text` on `texts/N` |
+| Words of a sign | `set words` on `signs/ID` and `signs/ID/lines/N`, for a `word` also `note` (empty removes it). `number` and `source` are read only |
+| … and the facts do not say so | also `set why` on the text or the sign |
+| Delete | `remove` on what goes with it, then on the thing itself; in each list the later first, so that the numbers of the others still hold |
+| Lock | `lock` on the thing; for a group also on its intentions. A text, intention or sign that would be locked without a fact, `why` or `assume` gets `why` first |
+| Give back | `unlock` on every locked line of the thing: itself, its keys, its intentions; of a unit also the steps, meetings and ends it takes part in |
+
+**No question** where only case, commas or full stops differ (a sign at a number counts as a change), and none for a `question` sign, because it states nothing.
+
+**What hangs on what** (`hangsOn`). A group takes along: intentions in which it acts, is the target or the loser; `fights`; `volleys`; `falls`; signs on it; sounds made for it. A group in a battle, or whose boats land troops in one, cannot go before the battle does. A place cannot go while anything names it. A single unit of a battle and a scene's last camera key cannot be deleted. Something without anything on it goes at once; else the page asks, also when it was locked.
+
+The hand locks a changed sign as a whole, not the single line.
+
 ## Takes: `content/takes/ID.json`
 
 The agent's answers to the owner's pins (#302, decided 15 Dec 2026: pins and takes on the Episode pages first). A take is a branch of a scene written as an operation batch; it never changes the scene by itself. Types and functions in `src/studio/takes.ts`.
