@@ -8,7 +8,9 @@ Made on 27 December 2026 from commit `592aabe`, in the cloud container.
 | Which areas hold follows the year | The same tests | ✔ |
 | One empire has one colour | `tests/block-style.test.ts` | ✔ |
 | Cities keep their share of the picture and carry the colour of who holds them that year | `tests/blocks.test.ts` | ✔ |
-| A scene hides, shows, names, lights and enlarges a city and cannot say who holds it; farmsteads keep off walls, water and slopes | `tests/cities.test.ts` (28 Dec) | ✔ |
+| A scene hides, shows, names, lights and enlarges a city and cannot say who holds it | `tests/cities.test.ts` (28 Dec) | ✔ |
+| Walls and houses keep off the water; a city grows, burns, is ringed and changes hands from the scene and the events | `tests/cities.test.ts` (29 Dec) | ✔ |
+| A siege names who besieges, never the holder | `tests/world.test.ts` (29 Dec) | ✔ |
 | One block is 1,000 men and 0.5 % of the picture; a number without a fact is refused | `tests/counts.test.ts` | ✔ |
 | Spotlight and a change of year run over their seconds | `tests/realm-motion.test.ts` | ✔ |
 | A realm that gains ground (`grows`) is drawn | The code refuses it: "blocks draw no grows yet" | ✘ not built |
@@ -16,6 +18,8 @@ Made on 27 December 2026 from commit `592aabe`, in the cloud container.
 40 of 40 tests passed in 17 seconds.
 
 **The pictures are older than this page.** The two from the studio are from 28 December (`npm run scene -- stills rhone-uebergang-karte 54 75`). Movement, life, light and the eight cities were drawn on 26 December with the kit in `scratch/blocks/campaign/`; they show what is decided, not what the studio draws. Clips: project files, `map-depth/campaign/` and `map-depth/cities/`; the private canvas is ["Campaign map in blocks"](https://claude.ai/artifact/8SZNAjYRCdiTvXPLcHMBtu).
+
+**The cities on their hills** (`eight-cities.jpg`, `cities-in-the-land.jpg`: above before, below after; `city-animations.jpg`) are drawn by the studio's renderer on 29 December, [made again like this](../../../../scratch/city-pictures/README.md). While the camera comes nearer in steps of 1.5 %, no wall of a city moves more than 1.8 pixels in a picture 1,920 wide, between 350 and 2,400 km (`zoom.ts` there).
 
 **Measured on 26 December with the kit:** 2 to 3 seconds a picture at 1280 × 720 without a graphics card, three running at once.
 

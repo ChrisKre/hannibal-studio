@@ -26,7 +26,7 @@ import { cueProblems } from "../sound/cues.ts";
 import { readSounds } from "../sound/catalogue.ts";
 import { musicPicks, musicProblems, type MusicFile } from "../sound/music.ts";
 import { beatTimes, words } from "../scene/model.ts";
-import { signProblems } from "../scene/signs.ts";
+import { signProblems } from "../kits/signs/index.ts";
 import { countProblems } from "../scene/counts.ts";
 import { MAP_CELL } from "../scene/block-ground.ts";
 import { checkUnlinked } from "./outline.ts";

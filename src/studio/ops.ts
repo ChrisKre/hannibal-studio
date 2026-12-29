@@ -329,7 +329,7 @@ function move(f: SceneFile, op: MoveOp, ctx: Context): void {
   const w = whereOf(f, ctx);
   // One place of an intention: where it sets off, or one it passes.
   if (path[0] === "intents" && ((path.length === 3 && (path[2] === "start" || path[2] === "at")) || (path.length === 4 && path[2] === "via"))) return void setAt(f, path, op.to ?? shiftSpot(t as unknown as Spot, op.by!, w));
-  // One point of the way of a letter or a plan (signs.ts).
+  // One point of the way of a letter or a plan (src/kits/signs/).
   if (path[0] === "signs" && path.length === 4 && path[2] === "way") return void setAt(f, path, op.to ?? shiftPos(t as unknown as Pos, op.by!, w));
   if (!isObj(t)) throw new Refused(`move ${op.target}: not a thing that stands somewhere`);
   const at = (p: Pos) => place(w.route, p, w.named);

@@ -17,12 +17,12 @@ import { type Assets, drawFrame } from "./frame.ts";
 import { zoomed } from "./free-view.ts";
 import { UNITS } from "./ground.ts";
 import { loadScene, lookOf } from "./scene-load.ts";
-import { SIGN_STYLE, SIGN_STYLES } from "./sign-look.ts";
+import { SIGN_STYLE, SIGN_STYLES } from "../kits/signs/look.ts";
 import { armyOf } from "../scene/army-hand.ts";
 import { arriving, beatTimeOf, keyHere, whatMoves, withKey } from "../scene/keys.ts";
 import { EASES, type Ease, timeOf } from "../scene/model.ts";
 import { shownFrom, shownSpans } from "../scene/shown.ts";
-import { groupsOf } from "../scene/signs.ts";
+import { groupsOf } from "../kits/signs/index.ts";
 import { button, el, minutes } from "./dom.ts";
 import { mountChanges } from "./editor-changes.ts";
 import { helpPage, type KeyId, keyOf, type Tool, TOOLS } from "./editor-keys.ts";
@@ -1361,12 +1361,13 @@ export async function main(): Promise<void> {
    */
   const act = (path: string, payload?: unknown, retry?: string): Promise<Answer | undefined> => {
     waiting++;
+    const before = said.get("change");
     // The next one need not wait for the picture: a step can be taken back while its fight is still being worked out.
-    const mine = line.then(() => send(path, payload, retry));
+    const mine = line.then(() => send(path, payload, retry, before));
     line = mine.catch(() => {});
     return mine.then(async (r) => (await reloading, r)).finally(() => waiting--);
   };
-  const send = async (path: string, payload: unknown, retry?: string): Promise<Answer | undefined> => {
+  const send = async (path: string, payload: unknown, retry: string | undefined, before: HTMLElement | undefined): Promise<Answer | undefined> => {
     changes.end();
     closeOver();
     if (working && path === "/session/apply") {
@@ -1392,7 +1393,11 @@ export async function main(): Promise<void> {
     } else if (r.kept) {
       const k = r.kept;
       say("change", el("div", {}, `Abgegeben${k.pushed ? "" : `, aber nur auf diesem Rechner (Branch ${k.branch})`}. ${k.corrections ? `${k.corrections} ${k.corrections === 1 ? "Korrektur" : "Korrekturen"} für den Szenen-Designer festgehalten. ` : ""}`, ...(k.url ? [el("a", { href: k.url, target: "_blank" }, k.url.includes("/pull/") ? "Pull Request" : "Pull Request öffnen")] : []), ...(k.problems.length ? [el("div", {}, k.problems.map(german).join(" · "))] : [])), k.problems.length ? "bad" : "good");
-    } else say("change", r.notes?.length ? r.notes.join(" · ") : null, "good");
+    } else {
+      // What the page has said or asked since this action began is newer than its answer, and stays (#658).
+      const now = said.get("change");
+      say(now && now !== before ? "earlier" : "change", r.notes?.length ? r.notes.join(" · ") : null, "good");
+    }
     if (changed || r.scenes?.includes(name)) reloading = reload().then(() => void recheck());
     return r;
   };

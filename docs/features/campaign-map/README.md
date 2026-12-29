@@ -63,13 +63,27 @@ At sea the same holds: a few ships, a dashed wake behind them.
 
 ## Cities
 
-![Eight cities](evidence/eight-cities.jpg)
+![Eight cities on their hills](evidence/eight-cities.jpg)
 
-Each important city is a small model with one shape that tells it apart: the round harbour of Carthage, the hills of Rome, the ridge of Saguntum, the island of Syracuse. These shapes come from general knowledge and have no source yet. The ground at its walls and the roof of the main building show who holds the city.
+**A city stands on its hill, in the land.** The hill is made of the map's own rock and grass, the walls follow the coast, and the houses have the same size in every city, so that a greater city has more of them. Fields and roads lie around it. Who holds the city shows in the soil at its walls and on the roof of the chief building.
 
-![A city in the land, before and after 28 December](evidence/cities-in-the-land.jpg)
+![Before and after 29 December](evidence/cities-in-the-land.jpg)
 
-A city sits in the land: walls in the land's colours, fields, farmsteads and roads around it, a small name. **The story decides what the viewer sees of it:** hidden, visible, named, lit or large ([`cities` in a scene](../scenes/formats.md#scenes-contentscenesidjson)). A scene cannot change who holds a city.
+Each important city has a plan that tells it apart: the round harbour of Carthage, the hills of Rome, the ridge of Saguntum. **All of it is invented**: hill, walls, houses, harbour ([what no fact backs](../map-and-terrain/formats.md)). Because a city is drawn far larger than it was, one on a headland moves a little inland; Carthage's middle lies up to 45 km from its true place on a map 2,400 km wide.
+
+**What a city can do**, each only when the story needs it:
+
+![Appearing, night, siege, fire, change of hands](evidence/city-animations.jpg)
+
+| | What the viewer sees | Comes from |
+|---|---|---|
+| Appear | The hill rises, then walls and houses, then the name | `cities` in the scene: from `hidden` to anything else |
+| Night | Windows light up | The night of the scene (`moods`) |
+| Siege | A ring of small posts in the besieger's colour | An event of the story with `besieged` and `by` |
+| Fire | Flames and smoke over the houses | A group `fire` or `blaze` standing in the city, with its facts |
+| Change of hands | Soil and roof take the new holder's colour | An event of the story |
+
+**The story decides what the viewer sees of it:** hidden, visible, named, lit or large ([`cities` in a scene](../scenes/formats.md#scenes-contentscenesidjson)). A scene cannot change who holds a city.
 
 ![Hidden, visible, named, lit, large](evidence/what-the-viewer-sees.jpg)
 
@@ -87,7 +101,7 @@ A city sits in the land: walls in the land's colours, fields, farmsteads and roa
 
 ![Small towns in 212 BC, the whole map and closer](evidence/small-towns.jpg)
 
-47 towns stand as a few houses on a round piece of ground. **The ground has the holder's colour where a fact says who held the town, and is plain earth where none does.** It changes with the same events as the land and the cities.
+47 towns stand as a few houses on the land itself. **The soil round them has the holder's colour where a fact says who held the town, and is plain earth where none does.** It changes with the same events as the land and the cities.
 
 - **Which towns:** the list `towns` in `data/map/realms/hannibal.json`, each with its spot from the gazetteer. The houses are invented, that the town was there is not. Placentia and Cremona appear with the event that founds them.
 - **Where two do not fit,** the later one in the list gives way, and all give way to the cities. Closer up they come back.
@@ -175,7 +189,7 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 | Spotlight | "Look at this power" | Yes |
 | Land changes sides | A region goes over | Partly: it fades, it does not spread from a place |
 | A city wavers | Loyalty is running out | No |
-| Siege ring | Who is shut in, and by whom | No |
+| Siege ring | Who is shut in, and by whom | Yes, from the events ([cities](#cities)) |
 | Bond between allies | Two powers join, or the bond breaks | No |
 | **What a battle did** | | |
 | Crossed swords | A battle was fought here, with name and year | No |
@@ -282,7 +296,7 @@ In the [editor](../scene-editor/README.md#what-you-can-do-today) you click a sig
 | Who holds what, and when | `changes` in `content/events/`, `begins` in `content/entities/` and in the realm file; `src/map/world.ts` | [What an event changes](../facts-and-library/formats.md#what-an-event-changes) |
 | The map over time | `npm run studio`, `/?map` (`src/web/world.ts`) | [Notes](../scene-editor/formats.md#notes-for-the-agent-contentnotes) |
 | A scene with realms, their growth and the spotlight | `content/scenes/` | [Scenes](../scenes/formats.md#scenes-contentscenesidjson) |
-| The drawing | `src/scene/block-map.ts`, `src/web/block-cities.ts` | [renderer](../renderer/README.md#the-campaign-map) |
+| The drawing | `src/scene/block-map.ts`; cities: `data/city-plans.json` (their plans), `src/scene/city-land.ts` (hill, walls, houses), `src/web/block-cities.ts` | [renderer](../renderer/README.md#the-campaign-map) |
 | One picture with realms | `npm run map -- stills campaign --realms 218` | |
 
 ## Other features

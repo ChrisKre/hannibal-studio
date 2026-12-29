@@ -4,7 +4,7 @@
  */
 import { beatTimeOf } from "../scene/keys.ts";
 import type { Pair, Scene, Text } from "../scene/model.ts";
-import { sentenceTimes, type Sign, type SignKind } from "../scene/signs.ts";
+import { sentenceTimes, type Sign, type SignKind } from "../kits/signs/index.ts";
 import type { Op } from "./ops.ts";
 
 export type Place = "ground" | "thing" | "thing-or-spot" | "spot" | "way" | "pair";

@@ -1,12 +1,12 @@
 /**
  * Draws the signs of the campaign map (#616): what each kind is made of and where it stands. Colours, letters, edges
- * and pointers come from the style (sign-look.ts). Lengths are layout units, 720 on the picture's short side. A sign
+ * and pointers come from the style (look.ts). Lengths are layout units, 720 on the picture's short side. A sign
  * keeps the side of its place it came on, so nothing jumps while its army walks.
  */
-import style from "../../data/block-style.json" with { type: "json" };
-import { partOf, type SignKind, type SignNow } from "../scene/signs.ts";
-import { type Box, type Ctx, letters, look, type Look, painterOf, type Role, type Surface, surface } from "./sign-look.ts";
-import { dust, mosaic, patches, sheet, type Sheet } from "./sign-sheets.ts";
+import style from "../../../data/block-style.json" with { type: "json" };
+import { partOf, type SignKind, type SignNow } from "./index.ts";
+import { type Box, type Ctx, letters, look, type Look, painterOf, type Role, type Surface, surface } from "./look.ts";
+import { dust, mosaic, patches, sheet, type Sheet } from "./sheets.ts";
 
 type Side = "left" | "right" | "above" | "below";
 type Point = [number, number];

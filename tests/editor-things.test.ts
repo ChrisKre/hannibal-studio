@@ -172,9 +172,10 @@ test("In Chrome: words changed by a double click, a sign moved and deleted, a gr
     await p.mouse("mouseReleased", writing.x + 70, writing.y);
     assert.equal(await p.value("studio.selected()"), "texts/0");
 
-    // Freed again, by one click.
+    // Freed again, by one click. The server's answer is held back: it comes only when the next question stands (#658).
+    await p.value("(() => { const f = window.fetch; window.fetch = async (...a) => { const r = await f(...a); if (String(a[0]).startsWith('/session/apply')) { window.fetch = f; await new Promise((ok) => (window.answer = ok)); } return r; }; })()");
     await press("Freigeben");
-    await seen("freed", (s) => !s.texts[0]!.locked);
+    await p.until("freed", () => p.value<boolean>("!!window.answer").then((held) => held && !now().texts[0]!.locked));
 
     // A place that things stand on is not deleted; a group says what goes with it first.
     await p.value("studio.select('places/furt')");
@@ -185,6 +186,8 @@ test("In Chrome: words changed by a double click, a sign moved and deleted, a gr
     await p.key("Delete", "Delete", 46);
     await p.until("the question", () => p.value<boolean>("/geht mit weg: .*Volcae/.test(document.querySelector('#notices').innerText)"));
     assert.equal(now().groups.length, 3, "nothing goes before the yes");
+    await p.value("window.answer()");
+    await p.until("the late answer", () => p.value<boolean>("!studio.scene().file.texts[0].locked"));
     await press("Ja, löschen", "#notices");
     await seen("deleted", (s) => s.groups.length === 2 && s.signs!.length === 2);
     assert.equal(await p.value("studio.selected()"), null);
