@@ -22,6 +22,8 @@ export interface Sight {
 
 /** How far from the water a man stands at least, in metres; the ground knows no distances beyond MAP_FAR. */
 export const ashore = (wide: number) => Math.min(0.006 * wide, 0.5 * MAP_FAR);
+/** How far an army's middle is out on the water, 0 to 1: a river or an inlet is not yet the sea it can be carried over. */
+export const atSea = (on: Footing, [x, y]: Pair, wide: number) => Math.min(1, Math.max(0, -on.shore(x, y) / ashore(wide)));
 /** Metres between men of two armies at least, as a share of the picture's width: two men's widths. */
 const APART = 0.0085;
 

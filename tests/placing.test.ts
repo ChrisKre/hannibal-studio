@@ -181,3 +181,13 @@ test("Stand check: a second the check forgives can be drawn: a man passing a dit
   const seconds = Array.from({ length: Math.floor((from.end - from.start) * 4) }, (_, i) => from.start + i / 4);
   assert.doesNotThrow(() => needsRoom(root, "rhone-uebergang-muendung", s, seconds));
 });
+
+test("Placing: `afloat` carries an army only while its middle is out on the water; where it halts on land all its men are ashore", () => {
+  // The whole time is said to be afloat, as for a march over rivers: one second on land, one out at sea.
+  const at = (x: number, more: Partial<Group> = {}) => scene(1000, [army("h", [x, 0], { afloat: [{ from: "a", to: "a.end", why: "it passes over rivers" }], ...more })]);
+  const land = at(-15000);
+  assert.deepEqual(men(land, coast).filter((q) => coast.shore(q.x, q.y) <= 0), []);
+  assert.ok(men(at(200000), coast).every((q) => coast.shore(q.x, q.y) < 0), "out at sea they are carried");
+  const g = { drawn: drawn((x) => x > 0), on: coast };
+  assert.deepEqual([standFaults(land, g), standFaults(at(200000), g)], [[], []]);
+});
