@@ -38,6 +38,8 @@ At sea the same holds: a few ships, a dashed wake behind them.
 
 ## The army and its commander
 
+![Hannibal's army as one column between Tarraco and Narbo: the banner ahead, the last units still leaving the camp](evidence/column.jpg)
+
 ![Hannibal's army before the column: loose bands at the Ebro, on the march, and closed; below, made up to show the banners: Scipio beside him, and two commanders without a face](evidence/army-and-commander.jpg)
 
 **The commander is a banner on a pole**, with his portrait, his name and the number of his men. His men are small, one for 250 ([#417](https://github.com/ChrisKre/hannibal-studio/issues/417)).
