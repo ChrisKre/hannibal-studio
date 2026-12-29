@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says the Romans were frightened by fresh omens: a wolf had come into the camp, torn those it met and got away unhurt, and a swarm of bees had settled in a tree over the general's tent; when these had been expiated, Scipio rode out with cavalry and light javelin men to look at the enemy from close by",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-46",
+      "words": "lupus intraverat castra laniatisque obviis ipse intactus evaserat, et examen apum in arbore praetorio imminente consederat"
+    },
+    {
+      "source": "livy-latin-21-46",
+      "words": "quibus procuratis Scipio cum equitatu iaculatoribusque expeditis profectus"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "A wolf walks through the Roman camp, and nobody stops it",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "2d17f0047fb3a593e45dcbe145ee0df43b6b8667d14b9ca3031234167af21eb6"
+  }
+}

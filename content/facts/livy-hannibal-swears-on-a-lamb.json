@@ -1,0 +1,29 @@
+{
+  "claim": "Livy says Hannibal promised his soldiers land in Italy, Africa or Spain as each wished, silver for those who preferred it, Carthaginian citizenship for allies who wanted it and freedom for the slaves who had come with their masters; then he held a lamb in his left hand and a flint in his right, prayed that if he broke his word Jupiter and the other gods should kill him as he killed the lamb, and crushed its head with the stone",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-45",
+      "words": "agrum sese daturum esse in Italia Africa Hispania, ubi quisque velit"
+    },
+    {
+      "source": "livy-latin-21-45",
+      "words": "qui pecuniam quam agrum maluisset, ei se argento satis facturum"
+    },
+    {
+      "source": "livy-latin-21-45",
+      "words": "servis quoque dominos prosecutis libertatem proponit"
+    },
+    {
+      "source": "livy-latin-21-45",
+      "words": "agnum laeva manu dextra silicem retinens, si falleret, Iovem ceterosque precatus deos, ita se mactarent quem ad modum ipse agnum mactasset, secundum precationem caput pecudis saxo elisit"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Hannibal swears by his own death, to his own men",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "67db82fddc1207f463022e084360f40a662f07d39fc955ab23c9897508fb5901"
+  }
+}

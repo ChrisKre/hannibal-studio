@@ -1,0 +1,24 @@
+{
+  "title": "Rome hears of the cavalry fight, and the other consul's army arrives",
+  "facts": [
+    "rome-explains-the-first-defeat-away",
+    "sempronius-men-march-forty-days"
+  ],
+  "who": [
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "218-11",
+      "to": "218-12",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "ticinus-cavalry-fight"
+  ],
+  "before": [],
+  "topics": [
+    "strategy"
+  ]
+}
