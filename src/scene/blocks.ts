@@ -11,7 +11,7 @@ import { addCamp, CAMP_WIDE, type Camps, column, flames } from "./block-camps.ts
 import { CLOSE, type Footing, MAP_CELL } from "./block-ground.ts";
 import { inRow, level } from "./block-rows.ts";
 import { army, lengthOf, menAt, type Pose, staying } from "./counts.ts";
-import { type Course, leaderAt, type LeaderStand, type Walker, walkers } from "./host.ts";
+import { type Course, leaderAt, leaderWide, type LeaderStand, type Walker, walkers } from "./host.ts";
 import { type Group, type Mark, type Moment, momentOf, type Pair, place, type Scene, type SceneFile, type View, type Troops } from "./model.ts";
 
 /** A number between 0 and 1 that follows from its place in the list alone. */
@@ -703,5 +703,6 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
   const night = Math.min(1, Math.max(0, ...m.moods.filter((q) => q.mood === "night").map((q) => q.strength)));
   // Dust and trodden ground belong to a scene that shows its troops alive, also in the seconds it draws them as blocks.
   const alive = !on.map && (m.troops !== "blocks" || scene.file.troops.some((k) => k.look !== "blocks"));
+  for (const l of on.map ? m.leaders ?? [] : []) leaders.push({ ...l, z: on.height(l.x, l.y), side: leaderWide(l.large) * 1280 * mpu });
   return { t, view: v, troops: m.troops, dust: alive ? dustAt(scene, on, t) : [], trodden: alive ? trodden(scene, on, t) : null, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, portraits, leaders, camps, flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named)), ...counted.map((q): Pair => [q.x, q.y]), ...walking] };
 }
