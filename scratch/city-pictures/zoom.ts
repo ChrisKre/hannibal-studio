@@ -1,5 +1,5 @@
 /** node scratch/city-pictures/zoom.ts : how far walls and middle of each city move while the camera comes nearer. */
-import { cityLand, cityPieces } from "../../src/scene/city-land.ts";
+import { cityLand, cityPieces } from "../../src/kits/cities/index.ts";
 import { CITIES } from "../../src/scene/settings.ts";
 import { citiesOf } from "../../src/scene/block-map.ts";
 import { checkGround } from "../../src/scene/stand-check.ts";

@@ -33,7 +33,7 @@ export interface City {
   id: string;
   /** 1: the largest, a realm's own city; 2 and 3: smaller. */
   rank: 1 | 2 | 3;
-  /** How far its walls reach from its middle, in units of its model (src/scene/city-land.ts). */
+  /** How far its walls reach from its middle, in units of its model (src/kits/cities/index.ts). */
   reach: number;
 }
 /** The cities with a model, by the stage's gazetteer names. Who holds one is what the story's events say (src/map/world.ts). */

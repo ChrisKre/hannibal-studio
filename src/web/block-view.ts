@@ -6,7 +6,7 @@
 import { Color } from "three";
 import style from "../../data/block-style.json" with { type: "json" };
 import { type BlockGround, held, TILT } from "../scene/block-ground.ts";
-import { cityScene } from "../scene/city-land.ts";
+import { cityScene } from "../kits/cities/index.ts";
 import { clearings, H, sideOf, type Plan, planAt, sizeAt } from "../scene/blocks.ts";
 import { between, borderBlocks, citiesOf, citySides, type CityStand, cityStates, landUnder, MAP, type Realms, type RealmsInput, realmsOf, stateOf, type Then, thenKey, townParts, townsBetween, townsOf, type TownStand } from "../scene/block-map.ts";
 import type { Projection } from "../geo/projection.ts";
