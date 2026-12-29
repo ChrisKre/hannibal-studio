@@ -6,7 +6,7 @@
 import style from "../../data/block-style.json" with { type: "json" };
 import type { SignKind, SignNow } from "../scene/signs.ts";
 import { type Box, type Ctx, letters, look, type Look, painterOf, type Role, type Surface, surface } from "./sign-look.ts";
-import { dust, sheet, type Sheet } from "./sign-sheets.ts";
+import { dust, mosaic, patches, sheet, type Sheet } from "./sign-sheets.ts";
 
 type Side = "left" | "right" | "above" | "below";
 type Point = [number, number];
@@ -95,21 +95,56 @@ function linesOf(ctx: Ctx, l: Look, n: SignNow, u: number): { rows: Line[]; firs
   else say("text", x.words, SIZE.bubble, 0), say("small", x.source, SIZE.small, 6);
   return { rows, first };
 }
-/** Letters as the style lays them on its surface: flat, or carved, with light on their lower right edges. */
-function write(ctx: Ctx, l: Look, text: string, x: number, y: number, size: number, colour: string, u: number): void {
-  if (l.finish === "carved") {
-    const d = Math.max(0.7, Math.min(2.2, size * 0.035)) * u;
-    ctx.fillStyle = "rgba(255, 250, 232, 0.75)";
-    ctx.fillText(text, x + d, y + 1.2 * d);
-    ctx.fillStyle = "rgba(30, 16, 8, 0.55)";
-    ctx.fillText(text, x - 0.6 * d, y - 0.7 * d);
-    ctx.lineJoin = "round";
-    ctx.lineWidth = Math.min(1.6, size * 0.022) * u;
-    ctx.strokeStyle = colour;
-    ctx.strokeText(text, x, y);
-  }
-  ctx.fillStyle = colour;
-  ctx.fillText(text, x, y);
+type Lay = { ctx: Ctx; text: string; x: number; y: number; size: number; role: Role; colour: string; u: number };
+const at = ({ ctx, text, x, y }: Lay, colour: string, d: number) => ((ctx.fillStyle = colour), ctx.fillText(text, x + d, y + d));
+/** The depth of a cut, in pixels: deeper in larger letters. */
+const deep = (q: Lay) => Math.max(0.7, Math.min(2.2, q.size * 0.035)) * q.u;
+const bold = ({ ctx, text, x, y, size, colour, u }: Lay, share: number) => {
+  ctx.lineJoin = "round";
+  ctx.lineWidth = Math.min(1.6, size * share) * u;
+  ctx.strokeStyle = colour;
+  ctx.strokeText(text, x, y);
+};
+/** Ways letters lie on their surface. One that gives back true has drawn the letters itself. */
+const FINISHES: Record<string, (q: Lay) => boolean | void> = {
+  flat() {},
+  /** Cut into light stone: light on the lower right edges. */
+  carved(q) {
+    at(q, "rgba(255, 250, 232, 0.75)", 1.1 * deep(q));
+    at(q, "rgba(30, 16, 8, 0.55)", -0.65 * deep(q));
+    bold(q, 0.022);
+  },
+  /** Cut into something dark. */
+  cut(q) {
+    at(q, "rgba(12, 6, 0, 0.9)", -0.95 * deep(q));
+    at(q, "rgba(255, 220, 150, 0.25)", deep(q));
+    bold(q, 0.012);
+  },
+  scratched: (q) => at(q, "rgba(0, 0, 0, 0.9)", -deep(q)),
+  /** Titles in gold leaf. */
+  gold(q) {
+    if (q.role !== "title") return;
+    const z = q.size * q.u;
+    const g = q.ctx.createLinearGradient(0, q.y - z * 0.8, 0, q.y + z * 0.1);
+    for (const [f, c] of [[0, "#fff0b0"], [0.45, "#e0ad3e"], [0.55, "#b87f20"], [1, "#f4d67a"]] as const) g.addColorStop(f, c);
+    q.ctx.lineJoin = "round";
+    q.ctx.lineWidth = z * 0.07;
+    q.ctx.strokeStyle = "rgba(20, 10, 4, 0.9)";
+    q.ctx.strokeText(q.text, q.x, q.y);
+    q.ctx.fillStyle = g;
+    q.ctx.fillText(q.text, q.x, q.y);
+    return true;
+  },
+  /** Large titles are laid in small stones, everything smaller is painted. */
+  stones(q) {
+    if (q.role === "title" && q.size > 40) return mosaic(q.ctx, q.text, q.x, q.y, q.size, q.colour, q.u), true;
+    at(q, "rgba(40, 10, 4, 0.7)", 1.1 * q.u);
+  },
+};
+function write(l: Look, q: Lay): void {
+  const f = FINISHES[l.finish ?? "flat"];
+  if (!f) throw new Error(`signs: no finish "${l.finish}" (${Object.keys(FINISHES).join(", ")})`);
+  if (!f(q)) at(q, q.colour, 0);
 }
 
 /** Where a box stands beside its place: the wanted side, else the first with room, and always inside the
@@ -215,7 +250,7 @@ function card(ctx: Ctx, l: Look, n: SignNow, u: number, at: Point | undefined, s
   const large = LARGE.includes(kind);
   const s: Surface = l.surfaces[bubble ? "bubble" : kind === "source" ? "paper" : "panel"];
   const painter = painterOf(l);
-  const side = n.of && n.of !== "neutral" ? SIDE_COLOURS[n.of]?.top : undefined;
+  const side = n.of && n.of !== "neutral" ? (l.sides ?? {})[n.of] ?? SIDE_COLOURS[n.of]?.top : undefined;
   const { rows, first } = linesOf(ctx, l, n, u);
   const tall = (r: Line) => r.size * LEAD * l.lettering[r.role].size * u;
   const wide = Math.max(...rows.map((r) => r.left * u + ctx.measureText(letters(ctx, l, r.role, r.text, r.size, u)).width));
@@ -270,6 +305,14 @@ function card(ctx: Ctx, l: Look, n: SignNow, u: number, at: Point | undefined, s
   const reach = (painter?.reach ?? 0) * u + 0.3 * b.h;
   const back = !!tip && tip[0] > b.x + b.w / 2;
   const open = (b.w + 2 * reach) * ease(k);
+  // A tablet opens like a book cover; a floor is laid stone field by stone field.
+  const turns = l.enter.how === "hinge" && k < 1;
+  if (turns) {
+    ctx.translate(b.x, 0);
+    ctx.scale(Math.max(0.02, ease(k)), 1);
+    ctx.translate(-b.x, 0);
+  }
+  if (l.enter.how === "tiles" && k < 1) patches(ctx, b.x - reach, b.y - reach, b.w + 2 * reach, b.h + 2 * reach, 26 * u, ease(k) * 1.15 - 0.1);
   if (rolls) {
     ctx.save();
     ctx.beginPath();
@@ -294,7 +337,7 @@ function card(ctx: Ctx, l: Look, n: SignNow, u: number, at: Point | undefined, s
     y += r.gap * u + tall(r);
     ctx.globalAlpha = alpha * (r.after === undefined ? 1 : ease((n.age - r.after) / 0.4));
     const text = letters(ctx, l, r.role, r.text, r.size, u);
-    write(ctx, l, text, middle ? b.x + left + wide / 2 : b.x + left + r.left * u, y - 0.3 * tall(r), r.size * l.lettering[r.role].size, s[r.role], u);
+    write(l, { ctx, text, x: middle ? b.x + left + wide / 2 : b.x + left + r.left * u, y: y - 0.3 * tall(r), size: r.size * l.lettering[r.role].size, role: r.role, colour: s[r.role], u });
   }
   ctx.globalAlpha = alpha;
   if (rolls) {
@@ -310,6 +353,20 @@ function card(ctx: Ctx, l: Look, n: SignNow, u: number, at: Point | undefined, s
       ctx.roundRect(x - 13 * u, b.y - 5 * u, 26 * u, b.h + 10 * u, 6 * u);
       ctx.fill();
     }
+  }
+  // Light runs over the metal.
+  if (l.enter.how === "gleam" && k > 0.25 && k < 1) {
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(b.x + 2 * u, b.y + 2 * u, b.w - 4 * u, b.h - 4 * u);
+    ctx.clip();
+    ctx.globalCompositeOperation = "screen";
+    const f = b.x - 160 * u + (b.w + 320 * u) * ((k - 0.25) / 0.75);
+    const g = ctx.createLinearGradient(f - 70 * u, b.y, f + 70 * u, b.y + 40 * u);
+    for (const [c, a] of [[0, 0], [0.5, 0.6], [1, 0]] as const) g.addColorStop(c, `rgba(255, 226, 160, ${a})`);
+    ctx.fillStyle = g;
+    ctx.fillRect(b.x, b.y, b.w, b.h);
+    ctx.restore();
   }
   if (l.enter.how === "drop" && l.material?.dust && k > 0.5) {
     ctx.save();

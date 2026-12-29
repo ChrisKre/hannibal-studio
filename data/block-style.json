@@ -91,12 +91,17 @@
   },
   "signs": {
     "about": "How the signs over the campaign map look (src/web/sign-look.ts, #616): `style` names the one in use; another name changes every sign and no scene file. A style: lettering of titles, text and small print (font from src/web/fonts, weight, size as a share of what the sign asks for, spacing in shares of the size, capitals); surfaces: panel (labels, cards), paper (what a source says), bubble (said or thought), bare (words without a plate): how it is filled (paint, fill), its edge (kind: none, top, full; width and radius in units), shadow, pad (room for the words, across and down) and the colours of its letters; pointer: line, tail or dots; shade: how dark the map goes behind a sign; enter: pop or fade. The colours of the sides are never part of a style",
-    "style": "studio",
+    "style": "stone",
     "fonts": {
       "Marcellus": { "file": "Marcellus.ttf", "weight": "400" },
       "Marcellus SC": { "file": "MarcellusSC.ttf", "weight": "400" },
       "Grenze Gotisch": { "file": "GrenzeGotisch.ttf", "weight": "100 900" },
-      "Fondamento": { "file": "Fondamento.ttf", "weight": "400" }
+      "Fondamento": { "file": "Fondamento.ttf", "weight": "400" },
+      "Alegreya": { "file": "Alegreya.ttf", "weight": "400 900" },
+      "Alegreya SC": { "file": "AlegreyaSC-ExtraBold.ttf", "weight": "800" },
+      "Almendra": { "file": "Almendra-Bold.ttf", "weight": "700" },
+      "Patrick Hand": { "file": "PatrickHand.ttf", "weight": "400" },
+      "Patrick Hand SC": { "file": "PatrickHandSC.ttf", "weight": "400" }
     },
     "styles": {
       "studio": {
@@ -174,6 +179,198 @@
         "name": "Stein und Buch",
         "what": "Facts on carved stone, words and sources in the book",
         "by_sign": { "speech": "book", "thought": "book", "source": "book", "none": "stone" }
+      },
+      "bronze": {
+        "name": "Bronze",
+        "what": "A bronze tablet: Hannibal had his army's numbers written on one in Italy (Polybius 3.33 and 3.56). How it looked is not known",
+        "lettering": {
+          "title": {"font": "Alegreya SC", "weight": 800, "size": 1.12, "spacing": 0},
+          "text": {"font": "Alegreya", "weight": 700, "size": 1.04, "spacing": 0},
+          "small": {"font": "Alegreya", "weight": 500, "size": 1.06, "spacing": 0}
+        },
+        "surfaces": {
+          "panel": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#d9b26a", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [30, 26, 30, 22], "title": "#ffdc8c", "text": "#f8ead0", "small": "#d9bd8b"},
+          "paper": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#d9b26a", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [30, 26, 30, 22], "title": "#ffdc8c", "text": "#f8ead0", "small": "#d9bd8b"},
+          "bubble": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#d9b26a", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [30, 26, 30, 22], "title": "#ffdc8c", "text": "#f8ead0", "small": "#d9bd8b"},
+          "bare": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#d9b26a", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [0, 0], "title": "#e6b765", "text": "#e6b765", "small": "#e6b765"}
+        },
+        "painter": "bronze",
+        "material": {"grain": "bronze", "base": "#5a4022", "lit": "rgba(255, 214, 140, 0.9)", "cut": "rgba(15, 8, 2, 0.8)", "rivet": ["#f0cd86", "#8a6230", "#2c1d0e"]},
+        "finish": "cut",
+        "room": {"large": [0, 0, 0, 0], "talk": [0, 0, 0, 0], "label": 0.74},
+        "plates": ["number", "question"],
+        "land": {"colour": "#e6b765", "spacing": 0.3},
+        "number": 0.8,
+        "talk": {"gap": 46, "aside": 0.3},
+        "pointer": {"label": "line", "speech": "tail", "thought": "dots"},
+        "shade": {"colour": "8, 8, 13", "intro": 0.3, "number": 0.35, "question": 0.6},
+        "enter": {"how": "gleam", "seconds": 0.9}
+      },
+      "papyrus": {
+        "name": "Papyrus",
+        "what": "The paper of the ancient Mediterranean, with red headings; the lettering is a modern pen",
+        "lettering": {
+          "title": {"font": "Almendra", "weight": 700, "size": 1.2, "spacing": 0},
+          "text": {"font": "Almendra", "weight": 700, "size": 1.08, "spacing": 0},
+          "small": {"font": "Almendra", "weight": 700, "size": 1.08, "spacing": 0}
+        },
+        "surfaces": {
+          "panel": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#d9b26a", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [30, 22, 30, 20], "title": "#8a2415", "text": "#24150b", "small": "#4c2d12"},
+          "paper": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#d9b26a", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [30, 22, 30, 20], "title": "#8a2415", "text": "#24150b", "small": "#4c2d12"},
+          "bubble": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#d9b26a", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [30, 22, 30, 20], "title": "#8a2415", "text": "#24150b", "small": "#4c2d12"},
+          "bare": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#d9b26a", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [0, 0], "title": "#ecd6a0", "text": "#ecd6a0", "small": "#ecd6a0"}
+        },
+        "painter": "papyrus",
+        "material": {"grain": "papyrus", "base": "#d8bd84", "lit": "rgba(255, 240, 200, 0.7)", "cut": "rgba(70, 40, 12, 0.7)", "age": "90, 50, 14", "roll": ["#7d5a24", "#ecd296", "#7d5a24"]},
+        "room": {"large": [0, 0, 0, 0], "talk": [0, 0, 0, 0], "label": 0.74},
+        "plates": ["number", "question"],
+        "land": {"colour": "#ecd6a0", "spacing": 0.3},
+        "number": 0.8,
+        "talk": {"gap": 46, "aside": 0.3},
+        "pointer": {"label": "line", "speech": "tail", "thought": "dots"},
+        "shade": {"colour": "8, 8, 13", "intro": 0.3, "number": 0.35, "question": 0.6},
+        "enter": {"how": "unroll", "seconds": 0.9}
+      },
+      "wax": {
+        "name": "Wachstafel",
+        "what": "The notepad and letter of the Romans: a wooden frame with dark wax, words scratched in, tied with a cord and sealed",
+        "lettering": {
+          "title": {"font": "Patrick Hand SC", "weight": 400, "size": 1.2, "spacing": 0},
+          "text": {"font": "Patrick Hand", "weight": 400, "size": 1.14, "spacing": 0},
+          "small": {"font": "Patrick Hand", "weight": 400, "size": 1.16, "spacing": 0}
+        },
+        "surfaces": {
+          "panel": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#d8c08e", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [36, 32, 36, 28], "title": "#f6dfae", "text": "#efe2c6", "small": "#cdb68c"},
+          "paper": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#d8c08e", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [36, 32, 36, 28], "title": "#f6dfae", "text": "#efe2c6", "small": "#cdb68c"},
+          "bubble": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#d8c08e", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [36, 32, 36, 28], "title": "#f6dfae", "text": "#efe2c6", "small": "#cdb68c"},
+          "bare": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#d8c08e", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [0, 0], "title": "#f0e2c2", "text": "#f0e2c2", "small": "#f0e2c2"}
+        },
+        "painter": "wax",
+        "material": {"grain": "wood", "inner": "wax", "base": "#7a4b26", "lit": "rgba(255, 214, 160, 0.55)", "cut": "rgba(20, 8, 0, 0.7)", "cord": "#d8c08e", "twist": "#8c7040", "seal": "#8f2a22"},
+        "finish": "scratched",
+        "sides": {"carthage": "#2f7a46", "rome": "#b0372c", "gauls": "#3f7ea6"},
+        "room": {"large": [0, 0, 0, 0], "talk": [0, 0, 0, 0], "label": 0.74},
+        "plates": ["number", "question"],
+        "land": {"colour": "#f0e2c2", "spacing": 0.3},
+        "number": 0.8,
+        "talk": {"gap": 46, "aside": 0.3},
+        "pointer": {"label": "line", "speech": "tail", "thought": "dots"},
+        "shade": {"colour": "8, 8, 13", "intro": 0.3, "number": 0.35, "question": 0.6},
+        "enter": {"how": "hinge", "seconds": 0.9}
+      },
+      "floor": {
+        "name": "Punischer Boden",
+        "what": "House floors of Kerkouane, a Punic town destroyed in the third century BC: red concrete with white stones set in it",
+        "lettering": {
+          "title": {"font": "Alegreya Sans", "weight": 800, "size": 1.42, "spacing": 0},
+          "text": {"font": "Alegreya Sans", "weight": 700, "size": 1.04, "spacing": 0},
+          "small": {"font": "Alegreya Sans", "weight": 700, "size": 1.08, "spacing": 0}
+        },
+        "surfaces": {
+          "panel": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#e8deca", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [34, 32, 34, 28], "title": "#ece2cb", "text": "#fff6e4", "small": "#efcdb4"},
+          "paper": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#e8deca", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [34, 32, 34, 28], "title": "#ece2cb", "text": "#fff6e4", "small": "#efcdb4"},
+          "bubble": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#e8deca", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [34, 32, 34, 28], "title": "#ece2cb", "text": "#fff6e4", "small": "#efcdb4"},
+          "bare": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#e8deca", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [0, 0], "title": "#e8deca", "text": "#e8deca", "small": "#e8deca"}
+        },
+        "painter": "floor",
+        "material": {"grain": "floor", "base": "#7d382a", "lit": "rgba(255, 200, 170, 0.5)", "cut": "rgba(30, 8, 4, 0.7)", "stone": "#e8deca"},
+        "finish": "stones",
+        "sides": {"carthage": "#2c7042", "rome": "#c43428", "gauls": "#3f7ea6"},
+        "room": {"large": [0, 0, 0, 0], "talk": [0, 0, 0, 0], "label": 0.74},
+        "plates": ["number", "question"],
+        "land": {"colour": "#e8deca", "spacing": 0.3},
+        "number": 0.72,
+        "talk": {"gap": 46, "aside": 0.3},
+        "pointer": {"label": "line", "speech": "tail", "thought": "dots"},
+        "shade": {"colour": "8, 8, 13", "intro": 0.3, "number": 0.35, "question": 0.6},
+        "enter": {"how": "tiles", "seconds": 0.9}
+      },
+      "lava": {
+        "name": "Stein, dunkel",
+        "what": "The carved stone in black lava; our own variation, no model",
+        "lettering": {
+          "title": {"font": "Marcellus SC", "weight": 400, "size": 1.16, "spacing": 0},
+          "text": {"font": "Marcellus", "weight": 400, "size": 1.06, "spacing": 0},
+          "small": {"font": "Marcellus", "weight": 400, "size": 1.1, "spacing": 0}
+        },
+        "surfaces": {
+          "panel": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#d9b26a", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [30, 26], "title": "#f0835c", "text": "#f3ead8", "small": "#d3c5ab"},
+          "paper": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#d9b26a", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [30, 26], "title": "#f0835c", "text": "#f3ead8", "small": "#d3c5ab"},
+          "bubble": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#d9b26a", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [30, 26], "title": "#f0835c", "text": "#f3ead8", "small": "#d3c5ab"},
+          "bare": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#d9b26a", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [0, 0], "title": "#e8dfcd", "text": "#e8dfcd", "small": "#e8dfcd"}
+        },
+        "painter": "stone",
+        "material": {"grain": "lava", "base": "#3a393d", "flank": "#2b2a2d", "foot": "#141316", "cut": "rgba(4, 4, 8, 0.85)", "lit": "rgba(205, 200, 195, 0.36)", "sun": "rgba(255, 225, 180, 0.12)", "accent": "#d2553a", "dust": "rgba(120, 115, 112, 0.8)"},
+        "finish": "cut",
+        "points": true,
+        "room": {"large": [0, 26, 0, 0], "talk": [0, 0, 0, 0], "label": 0.74},
+        "plates": ["number", "question"],
+        "land": {"colour": "#e8dfcd", "spacing": 0.3},
+        "number": 0.8,
+        "talk": {"gap": 46, "aside": 0.3},
+        "pointer": {"label": "line", "speech": "tail", "thought": "dots"},
+        "shade": {"colour": "8, 8, 13", "intro": 0.3, "number": 0.35, "question": 0.6},
+        "enter": {"how": "drop", "seconds": 0.9},
+        "sides": {"carthage": "#2f7a46", "rome": "#b0372c", "gauls": "#3f7ea6"}
+      },
+      "codex": {
+        "name": "Buch, reich",
+        "what": "A painted book of the 14th and 15th century: parchment, ivy and gold, a speech scroll and a cloud of blue waves; over 1,500 years later than the story",
+        "lettering": {
+          "title": {"font": "Grenze Gotisch", "weight": 700, "size": 1.4, "spacing": 0},
+          "text": {"font": "Fondamento", "weight": 400, "size": 1.1, "spacing": 0},
+          "small": {"font": "Fondamento", "weight": 400, "size": 1.18, "spacing": 0}
+        },
+        "surfaces": {
+          "panel": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#c4932f", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [32, 25, 32, 24], "title": "#9c2418", "text": "#22140b", "small": "#5b3a1c"},
+          "paper": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#c4932f", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [32, 25, 32, 24], "title": "#9c2418", "text": "#22140b", "small": "#5b3a1c"},
+          "bubble": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#c4932f", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [32, 25, 32, 24], "title": "#9c2418", "text": "#22140b", "small": "#5b3a1c"},
+          "bare": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#c4932f", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [0, 0], "title": "#e9c25f", "text": "#e9c25f", "small": "#e9c25f"}
+        },
+        "painter": "codex",
+        "material": {"grain": "vellum", "base": "#efe1bd", "under": "#d2ba88", "under_dark": "#a98d5c", "back": "#cdb27c", "back_dark": "#94753f", "ink": "#4a2c14", "age": "104, 62, 20", "lit": "rgba(255, 252, 232, 0.85)", "cut": "rgba(96, 58, 22, 0.75)", "rule": "#a63a22", "gold": "#c4932f", "accent": "#24477c", "leaves": ["#a8321f", "#2d5a94", "#3f7440"], "sky": ["#234a80", "#6f9cc9", "#e9f0f0"], "roll": ["#94753f", "#fbf0cf", "#a5854c"]},
+        "initial": true,
+        "room": {"large": [24, 4, 2, 22], "talk": [6, 0, 6, 0], "label": 0.74},
+        "plates": ["number", "question"],
+        "land": {"colour": "#e9c25f", "spacing": 0.08},
+        "number": 0.72,
+        "talk": {"gap": 46, "aside": 0.3},
+        "pointer": {"label": "line", "speech": "tail", "thought": "dots"},
+        "shade": {"colour": "8, 8, 13", "intro": 0.3, "number": 0.35, "question": 0.6},
+        "enter": {"how": "unroll", "seconds": 0.9}
+      },
+      "night": {
+        "name": "Buch, dunkel",
+        "what": "A black book of hours as painted in Bruges about 1470: gold letters on parchment dyed nearly black",
+        "lettering": {
+          "title": {"font": "Grenze Gotisch", "weight": 700, "size": 1.4, "spacing": 0},
+          "text": {"font": "Fondamento", "weight": 400, "size": 1.1, "spacing": 0},
+          "small": {"font": "Fondamento", "weight": 400, "size": 1.18, "spacing": 0}
+        },
+        "surfaces": {
+          "panel": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#c4932f", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [32, 25, 32, 24], "title": "#f0c860", "text": "#f6ecd4", "small": "#cdb785"},
+          "paper": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#c4932f", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [32, 25, 32, 24], "title": "#f0c860", "text": "#f6ecd4", "small": "#cdb785"},
+          "bubble": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#c4932f", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [32, 25, 32, 24], "title": "#f0c860", "text": "#f6ecd4", "small": "#cdb785"},
+          "bare": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#c4932f", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [0, 0], "title": "#f0c860", "text": "#f0c860", "small": "#f0c860"}
+        },
+        "painter": "codex",
+        "material": {"grain": "night", "base": "#24222d", "under": "#3b3746", "under_dark": "#0b0a0f", "back": "#3f3b4c", "back_dark": "#121118", "ink": "#c9a24a", "age": "0, 0, 0", "lit": "rgba(225, 200, 140, 0.45)", "cut": "rgba(0, 0, 0, 0.85)", "rule": "#8f7536", "gold": "#c4932f", "accent": "#2c4f96", "leaves": ["#4a78c0", "#c4573f", "#5f9a68"], "sky": ["#0f2348", "#2f5596", "#86a9d8"], "roll": ["#121118", "#5b5568", "#121118"]},
+        "initial": true,
+        "room": {"large": [24, 4, 2, 22], "talk": [6, 0, 6, 0], "label": 0.74},
+        "plates": ["number", "question"],
+        "land": {"colour": "#f0c860", "spacing": 0.08},
+        "number": 0.72,
+        "talk": {"gap": 46, "aside": 0.3},
+        "pointer": {"label": "line", "speech": "tail", "thought": "dots"},
+        "shade": {"colour": "8, 8, 13", "intro": 0.3, "number": 0.35, "question": 0.6},
+        "enter": {"how": "unroll", "seconds": 0.9},
+        "finish": "gold",
+        "sides": {"carthage": "#2f7a46", "rome": "#b0372c", "gauls": "#3f7ea6"}
+      },
+      "sides": {
+        "name": "Jede Seite ihr eigener",
+        "what": "Rome's signs are stone, Carthage's bronze, everything else papyrus",
+        "by": {"rome": "stone", "carthage": "bronze", "none": "papyrus"}
       }
     }
   },

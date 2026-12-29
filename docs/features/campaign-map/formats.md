@@ -42,14 +42,17 @@ The signs of [the toolkit](README.md#the-toolkit) in a scene file, and how their
 
 ## The look: `signs` in `data/block-style.json`
 
-`style` names the look films use by default. **A film that wants another names it in its scenes: `"sign_style": "stone"`**, in each scene of the script (`npm run check` warns when they differ). Such a film keeps its look when the default changes. The button "Im ganzen Film so" on the studio page writes it into all of them at once; an agent does it with the operation `set`, target `""`, and only on the owner's word.
+`style` names the look films use by default. **A film that wants another names it in its scenes: `"sign_style": "book"`**, in each scene of the script (`npm run check` warns when they differ). Such a film keeps its look when the default changes. The button "Im ganzen Film so" on the studio page writes it into all of them at once; an agent does it with the operation `set`, target `""`, and only on the owner's word.
 
 | Style | Looks like |
 |---|---|
-| `studio` (the default) | Dark plates with a bronze line, cream bubbles |
-| `stone` | Carved tuff with red letters, after the coffin of Scipio Barbatus |
+| `studio` | Dark plates with a bronze line, cream bubbles |
+| `stone` (the default) | Carved tuff with red letters, after the coffin of Scipio Barbatus |
 | `book` | A painted book: parchment, red titles, a gold first letter |
 | `stone-and-book` | A mix: facts on stone, words and sources in the book |
+| `bronze`, `papyrus`, `wax`, `floor` | The other materials of the workshop, each with the model it follows in its `what` |
+| `lava`, `codex`, `night` | The dark stone, the rich book and the dark book |
+| `sides` | A mix: Rome stone, Carthage bronze, everything else papyrus |
 
 **To try one on without changing the film:** the picker on the studio page ([how](README.md#signs-made-of-words)), `signs=NAME` in the address of any page that draws a scene, or `npm run scene -- stills SCENE S --signs NAME`.
 
@@ -59,16 +62,17 @@ The signs of [the toolkit](README.md#the-toolkit) in a scene file, and how their
 | `surfaces` | `panel` (labels, cards), `paper` (what a source says), `bubble` (said or thought), `bare` (words without a plate). Each: `paint` and `fill`, `edge` (`kind`: `none`, `top`, `full`; colour, width, radius), `shadow`, `pad` (room for the words: across and down, or left, top, right, bottom), the colours of the three letterings |
 | `pointer` | `line`, `tail` or `dots`, for a label, for speech and for a thought |
 | `shade` | How dark the map goes behind a card for a person, a number and the question |
-| `enter` | `pop`, `fade`, `drop` (falls into place) or `unroll`, and for how long |
+| `enter` | `pop`, `fade`, `drop` (falls into place), `unroll`, `gleam` (light runs over it), `hinge` (opens like a cover) or `tiles` (laid field by field), and for how long |
 | `name`, `what` | Its name in the picker (German), and what it is |
 
 A style made of a material adds:
 
 | Part | Holds |
 |---|---|
-| `painter` | Who paints the whole sign: `stone` or `book` (`PAINTERS` in `src/web/sign-sheets.ts`). `paint`, `fill`, `edge` and `shadow` then count only for the name of a land |
-| `material` | The painter's colours: `grain` (`tuff`, `skin`), `base`, `lit` and `cut` edges, and what else it asks for |
-| `finish` | `carved`: the letters are cut into the surface |
+| `painter` | Who paints the whole sign: `stone`, `book`, `bronze`, `papyrus`, `wax`, `floor` or `codex` (`PAINTERS` in `src/web/sign-sheets.ts`). `paint`, `fill`, `edge` and `shadow` then count only for the name of a land |
+| `material` | The painter's colours: `grain` (`GRAINS` in the same file), `base`, `lit` and `cut` edges, and what else it asks for |
+| `finish` | How letters lie on it: `carved` (into light stone), `cut` (into something dark), `scratched`, `gold` (titles in gold leaf), `stones` (large titles laid in small stones) |
+| `sides` | Other colours for the sides, where the usual ones are too dark on this surface |
 | `points`, `initial` | Points between the words of a short title; a large first letter on cards for a person and the question |
 | `plates` | The signs that get a plate where the studio's style writes on the map: `number`, `question` |
 | `room` | Extra room on large cards and round speech (left, top, right, bottom); the share of the room a label keeps |
