@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import type { Footing } from "../src/scene/block-ground.ts";
-import type { Camps } from "../src/scene/block-camps.ts";
+import type { Camps } from "../src/kits/kit.ts";
 import { citiesOf, type CityStand, cityStates, MAP, type RealmsInput, townParts, townsBetween, townsOf } from "../src/scene/block-map.ts";
 import { momentOf, resolve, type SceneFile, type Script } from "../src/scene/model.ts";
 import { cityLand, cityPieces, cityScene, growing, standsUp } from "../src/kits/cities/index.ts";

@@ -11,7 +11,8 @@ import { type Army, armiesAt, type Held, historyOf, introducedAt, looksAt, seenA
 import type { RealmFile } from "../geo/realms.ts";
 import { held } from "../scene/block-ground.ts";
 import { type Then } from "../scene/block-map.ts";
-import { BANNER, COMMANDERS, leaderWide, numberOf } from "../scene/host.ts";
+import { BANNER, COMMANDERS, leaderWide } from "../kits/banner/index.ts";
+import { numberOf } from "../scene/host.ts";
 import { CITY_SHOWS, type CityLook, type Moment, momentOf, type View } from "../scene/model.ts";
 import { CAMPAIGN, CAPITALS, CITIES, GERMAN, REALMS } from "../scene/settings.ts";
 import type { Note, Notebook, NoteStep } from "../studio/note-format.ts";

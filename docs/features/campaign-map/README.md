@@ -63,7 +63,7 @@ At sea the same holds: a few ships, a dashed wake behind them. The wake comes by
 
 **The banner** is a cloth on a pole: the commander's portrait on the side's colour, and over its upper edge a plate with the name and the number of men. **The side shows in the shape too:** Rome has an eagle on the pole and a square cloth with a fringe, Carthage a disc in a crescent and a cloth with three points. It stands on the land at the head of the army and faces the camera. Its lower edge waves a little while the army stands, more while it marches, and then the pole sways a little; the portrait keeps its shape. It casts no shadow, which would lie over a whole coast. Beside others it is small, with a plate larger for its cloth, so that the name can still be read.
 
-**Every commander has one.** Hannibal, Publius Scipio and the younger Scipio show a face; someone nobody has drawn yet shows the first letter of the name. A new one is an entry in `data/block-style.json`, `banner.letters` (with `from`, a face) or `portraits.people`, and one run of `python3 scratch/blocks/portrait.py PERSON`. The code: `src/scene/host.ts` (who is where), `src/web/troops.ts` (the men), `src/web/banners.ts` (the banner).
+**Every commander has one.** Hannibal, Publius Scipio and the younger Scipio show a face; someone nobody has drawn yet shows the first letter of the name. A new one is an entry in `data/block-style.json`, `banner.letters` (with `from`, a face) or `portraits.people`, and one run of `python3 scratch/blocks/portrait.py PERSON`. The code: `src/scene/host.ts` (who is where), `src/web/troops.ts` (the men), `src/kits/banner/draw.ts` (the banner).
 
 ## Cities
 

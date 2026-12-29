@@ -1,0 +1,41 @@
+{
+  "claim": "The Boii, joined by the Insubres, overran the land that Rome was allotting to settlers; the three Roman commissioners who had come to divide it fled to Mutina, and there, in Polybius, all three were seized against the pledge given when they came out to talk, so that the Boii could get their own hostages back (in Livy the Gauls only feign peace talks, and he is not sure whether envoys or the commissioners were the victims)",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-40",
+      "words": "κατέσυραν τὴν κατακεκληρουχημένην χώραν"
+    },
+    {
+      "source": "polybius-greek-3-40",
+      "words": "τρεῖς ἄνδρας τῶν ἐπιφανῶν συνέκλεισαν τοὺς ἐπὶ τὴν διαίρεσιν τῆς χώρας ἀπεσταλμένους"
+    },
+    {
+      "source": "polybius-greek-3-40",
+      "words": "παρασπονδήσαντες συνέλαβον αὐτούς, ἐλπίσαντες διὰ τούτων κομιεῖσθαι τοὺς αὑτῶν ὁμήρους"
+    },
+    {
+      "source": "polybius-shuckburgh-3-40",
+      "words": "treacherously seized them upon their leaving the town"
+    },
+    {
+      "source": "livy-latin-21-25",
+      "words": "ipsi triumviri Romani, qui ad agrum venerant adsignandum, diffisi Placentiae moenibus Mutinam confugerint"
+    },
+    {
+      "source": "livy-latin-21-25",
+      "words": "simulari coeptum de pace agi"
+    },
+    {
+      "source": "livy-latin-21-25",
+      "words": "id quoque dubium est"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Three Roman gentlemen come out to talk, and do not go back in",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e6441aee18381fd9fdbed574e19524adb4f80e1bf7907399c82a0116a3e9cac9"
+  }
+}

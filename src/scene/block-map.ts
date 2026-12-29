@@ -8,7 +8,7 @@ import { type Borders, type Edge, type PlacedArea, placeRealms, type RealmFile, 
 import { isPast, type State, stateAfter, stateInYear, type World } from "../geo/world.ts";
 import { forward, type Projection } from "../geo/projection.ts";
 import { type BlockGround, distance, type Footing } from "./block-ground.ts";
-import type { Part } from "./block-camps.ts";
+import type { Part } from "../kits/kit.ts";
 import { type Block, H } from "./blocks.ts";
 import { cityMiddle } from "../kits/cities/index.ts";
 import type { CityLook, Pair, View } from "./model.ts";

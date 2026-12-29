@@ -3,15 +3,23 @@ import assert from "node:assert/strict";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { test } from "node:test";
-import { KITS } from "../src/kits/index.ts";
+import style from "../data/block-style.json" with { type: "json" };
+import { standGroup } from "../src/kits/ground.ts";
+import { GROUP_KITS, KITS } from "../src/kits/index.ts";
+import type { Camps, Site } from "../src/kits/kit.ts";
+import { H } from "../src/scene/blocks.ts";
 import { ELEMENTS } from "../src/scene/elements.ts";
-import type { SceneFile } from "../src/scene/model.ts";
+import type { Mark, SceneFile } from "../src/scene/model.ts";
+import { GROUND_OF } from "../src/scene/placement.ts";
 import { DRAWING_CODE } from "../src/scene/release.ts";
-import { partName, problemTarget } from "../src/studio/names.ts";
+import { groupName, partName, problemTarget } from "../src/studio/names.ts";
 import { hangsOn } from "../src/studio/thing-ops.ts";
 
 const DIR = join(import.meta.dirname, "..", "src", "kits");
 const told = { at: (w: string) => Number(w), place: (p: unknown) => p as [number, number], marks: (g: string): [number, number][] => [[g.length, 0]] };
+/** Folders the engine calls by name, and those of what a scene places as a group. */
+const BY_NAME = ["signs", "cities", "banner", "trail", "wake"];
+const GROUPS = ["camp", "fire"];
 /** One entry of each, from second 1; whoever adds an effect adds its entry here. */
 const ENTRY: Record<string, object> = {
   flashes: { at: "1", on: [10, 20] },
@@ -22,7 +30,7 @@ const ENTRY: Record<string, object> = {
 };
 
 test("Collection: every folder is in the list, with a picture, and no two share a list", () => {
-  const folders = readdirSync(DIR, { withFileTypes: true }).filter((d) => d.isDirectory() && !["signs", "cities", "trail", "wake"].includes(d.name)).map((d) => d.name);
+  const folders = readdirSync(DIR, { withFileTypes: true }).filter((d) => d.isDirectory() && ![...BY_NAME, ...GROUPS].includes(d.name)).map((d) => d.name);
   assert.equal(folders.length, KITS.length);
   const pictures = ["draw.ts", "ground.ts"];
   for (const f of folders) assert.ok(existsSync(join(DIR, f, "index.ts")) && pictures.some((p) => existsSync(join(DIR, f, p))), f);
@@ -57,4 +65,31 @@ test("Collection: the editor names every effect, finds the one a problem means, 
     const [group] = k.groups?.(ENTRY[k.list]) ?? [];
     if (group) assert.deepEqual(hangsOn({ [k.list]: [ENTRY[k.list]] } as unknown as SceneFile, `groups/${group}`).goes, [`${k.list}/0`]);
   }
+});
+
+test("Collection: what is placed as a group stands on the ground, has a German name and a place in the catalogue, and burns where it can", () => {
+  assert.equal(GROUP_KITS.length, GROUPS.length);
+  const count = (c: Camps) => Object.values(c).reduce((n, l) => n + l.length, 0);
+  const mark = (element: string, x = 0) => ({ group: "g", index: 0, element, side: "neutral", x, y: 0, alpha: 1 }) as unknown as Mark;
+  const draw = (n: Mark, marks: Mark[]) => {
+    const out: Camps = { parts: [], soil: [], flames: [], smoke: [], glows: [] };
+    const site: Site = { H, t: 3, mpu: 4, size: 1, map: false, height: () => 0, id: 1, side: Object.keys(style.sides)[0]!, marks };
+    assert.ok(standGroup(out, n, site));
+    return out;
+  };
+  for (const k of GROUP_KITS) for (const e of k.elements) {
+    assert.ok(ELEMENTS.includes(e), e.id);
+    assert.equal(GROUND_OF[e.id], "land");
+    assert.equal(groupName({ element: e.id, side: "neutral", count: 1 }), k.german[e.id]![0]);
+    const n = mark(e.id);
+    const alone = draw(n, [n]);
+    assert.ok(count(alone) > 0, e.id);
+    assert.deepEqual(draw(n, [n]), alone);
+    if (!k.burns) continue;
+    const [near, far] = [mark("fire", 5), mark("fire", 1e5)];
+    assert.ok(draw(n, [n, near]).flames.length > 0 && !draw(n, [n, far]).flames.length, `${e.id} burns from a fire in it only`);
+    assert.equal(count(draw(near, [n, near])), 0, "a fire in it is not drawn by itself");
+    assert.ok(count(draw(far, [n, far])) > 0);
+  }
+  assert.equal(standGroup({ parts: [], soil: [], flames: [], smoke: [], glows: [] }, mark("counter.foot"), {} as Site), false);
 });

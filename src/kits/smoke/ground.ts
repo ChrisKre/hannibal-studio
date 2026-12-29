@@ -1,5 +1,5 @@
-import { column } from "../../scene/block-camps.ts";
 import { CLOSE } from "../../scene/block-ground.ts";
+import { column } from "../fire/index.ts";
 import type { Stand } from "../kit.ts";
 import type { SmokeNow } from "./index.ts";
 

@@ -33,7 +33,7 @@ How fast flames and smoke go stands once, under `fire` in `data/block-style.json
 
 **In the scene format, but not drawn in blocks:** arrow volleys (`volleys`), falls beside a mountain path (`falls`, they need a `route`), snow (`snow`), realms that gain ground (`grows`). A scene that uses one does not open, and the studio says why.
 
-**Camps.** Rome's `camp` is a square with ditch and streets, everyone else's an uneven palisade. A `fire` or `blaze` inside a camp sets its tents alight, as strongly as it is shown itself; no word in the scene file is needed. Code: `src/scene/block-camps.ts`.
+**Camps.** Rome's `camp` is a square with ditch and streets, everyone else's an uneven palisade. A `fire` or `blaze` inside a camp sets its tents alight, as strongly as it is shown itself; no word in the scene file is needed. Code: `src/kits/camp/` and `src/kits/fire/`.
 
 ## Effects make claims
 

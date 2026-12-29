@@ -1,0 +1,37 @@
+{
+  "claim": "Livy says that when Hannibal had crossed the Pyrenees, several Gallic peoples gathered in arms at Ruscino for fear of being enslaved; Hannibal, who feared delay more than war, invited their chiefs, saying he came as a guest and not as an enemy and would not draw his sword before Italy if the Gauls let him; they came to him, were won by gifts and let the army pass in peace",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-24",
+      "words": "metu servitutis ad arma consternati Ruscinonem aliquot populi conveniunt"
+    },
+    {
+      "source": "livy-latin-21-24",
+      "words": "moram magis quam bellum metuens oratores ad regulos eorum misit"
+    },
+    {
+      "source": "livy-latin-21-24",
+      "words": "hospitem enim se Galliae"
+    },
+    {
+      "source": "livy-latin-21-24",
+      "words": "nec stricturum ante gladium, si per Gallos liceat, quam in Italiam venisset"
+    },
+    {
+      "source": "livy-latin-21-24",
+      "words": "capti donis cum bona pace exercitum per fines suos praeter Ruscinonem oppidum transmiserunt"
+    },
+    {
+      "source": "livy-foster-21-24",
+      "words": "He had come into Gaul as a friend, not as an enemy"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Hannibal fears delay more than war, and pays with gifts",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "961e4934b5646f1458f78caab1298403cd2e208b84a69812c888f84f10ed2859"
+  }
+}

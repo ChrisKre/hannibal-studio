@@ -4,10 +4,10 @@
  * at the head of the army and faces the camera; the lower edge of the cloth waves and the pole sways as the army goes; the portrait keeps its shape. Everything follows from the stand and the second.
  */
 import * as T from "three";
-import style from "../../data/block-style.json" with { type: "json" };
-import { TILT } from "../scene/block-ground.ts";
-import { BANNER, clothAt, COMMANDERS, type LeaderStand } from "../scene/host.ts";
-import { lookOfSide } from "../scene/settings.ts";
+import style from "../../../data/block-style.json" with { type: "json" };
+import { TILT } from "../../scene/block-ground.ts";
+import { BANNER, clothAt, COMMANDERS, type LeaderStand } from "./index.ts";
+import { lookOfSide } from "../../scene/settings.ts";
 
 const B = style.banner;
 /** How far the banner leans back, and how much taller it is made so that the slanted camera sees its true shape. */

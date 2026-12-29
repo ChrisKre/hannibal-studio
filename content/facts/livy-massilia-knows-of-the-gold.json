@@ -1,0 +1,33 @@
+{
+  "claim": "Livy says the Roman envoys learned at Massilia, from their allies, that Hannibal had already won over the minds of the Gauls beforehand, but that not even he would find them tame enough unless their chiefs were won again and again with gold",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-20",
+      "words": "quam Massiliam venere"
+    },
+    {
+      "source": "livy-latin-21-20",
+      "words": "praeoccupatos iam ante ab Hannibale Gallorum animos esse"
+    },
+    {
+      "source": "livy-latin-21-20",
+      "words": "sed ne illi quidem ipsi satis mitem gentem fore"
+    },
+    {
+      "source": "livy-latin-21-20",
+      "words": "ni subinde auro, cuius avidissima gens est, principum animi concilientur"
+    },
+    {
+      "source": "livy-spillan-21-20",
+      "words": "that the minds of the Gauls had been already prepossessed by Hannibal"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Hannibal has won the Gauls' minds before the Romans come, and only gold keeps their chiefs won",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "72d0b998b131a8d47d95d89d8cb74c955edad403460ccec475892b6a066a20aa"
+  }
+}

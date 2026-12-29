@@ -1,0 +1,1765 @@
+{
+  "script": "krieg-in-der-toga-a",
+  "hash": "e777d32f6af704f08869f6518e5654876ff98b114f107b83ff55161db0e3d6f6",
+  "by": "fact-checker",
+  "date": "2026-12-29",
+  "sentences": [
+    {
+      "beat": "toga-frage",
+      "n": 1,
+      "text": "Karthago, im Rat.",
+      "verdict": "supported",
+      "reason": "Livy 21.18 [3]"
+    },
+    {
+      "beat": "toga-frage",
+      "n": 2,
+      "text": "Fünf ältere Männer aus Rom stehen vor den Senatoren.",
+      "verdict": "supported",
+      "reason": "Livy 21.18 [1], [3]"
+    },
+    {
+      "beat": "toga-frage",
+      "n": 3,
+      "text": "Sie haben nur eine Frage.",
+      "verdict": "supported",
+      "reason": "Livy 21.18 [3]"
+    },
+    {
+      "beat": "toga-frage",
+      "n": 4,
+      "text": "Hat Hannibal Sagunt auf eigene Faust angegriffen?",
+      "verdict": "supported",
+      "reason": "Livy 21.18 [1], [4], [6]"
+    },
+    {
+      "beat": "toga-frage",
+      "n": 5,
+      "text": "Oder wart ihr das?",
+      "verdict": "supported",
+      "reason": "Livy 21.18 [1]"
+    },
+    {
+      "beat": "toga-vertrag",
+      "n": 1,
+      "text": "Ein Karthager antwortet.",
+      "verdict": "supported",
+      "reason": "Livy 21.18 [3]"
+    },
+    {
+      "beat": "toga-vertrag",
+      "n": 2,
+      "text": "Ihr fragt das Falsche, sagt er.",
+      "verdict": "supported",
+      "reason": "Livy 21.18 [6]"
+    },
+    {
+      "beat": "toga-vertrag",
+      "n": 3,
+      "text": "Fragt lieber, ob er es durfte.",
+      "verdict": "supported",
+      "reason": "Livy 21.18 [6], [8]"
+    },
+    {
+      "beat": "toga-vertrag",
+      "n": 4,
+      "text": "In unserem Friedensvertrag steht von Sagunt kein Wort.",
+      "verdict": "supported",
+      "reason": "Livy 21.18 [9], Polybius 3.21"
+    },
+    {
+      "beat": "toga-vertrag",
+      "n": 5,
+      "text": "Das Abkommen über den Ebro?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "toga-vertrag",
+      "n": 6,
+      "text": "Das hat Hasdrubal geschlossen, und uns hat er nicht gefragt.",
+      "verdict": "supported",
+      "reason": "Livy 21.18 [11], Polybius 3.21"
+    },
+    {
+      "beat": "toga-vertrag",
+      "n": 7,
+      "text": "Ihr Römer habt doch selbst einmal einen Vertrag verworfen, weil euer Volk ihn nie beschlossen hatte.",
+      "verdict": "supported",
+      "reason": "Livy 21.18 [10], Polybius 3.21"
+    },
+    {
+      "beat": "toga-vertrag",
+      "n": 8,
+      "text": "Also redet nicht mehr von Sagunt und nicht mehr vom Ebro.",
+      "verdict": "supported",
+      "reason": "Livy 21.18 [12]"
+    },
+    {
+      "beat": "toga-vertrag",
+      "n": 9,
+      "text": "Sagt endlich, was ihr schon so lange mit euch herumtragt.",
+      "verdict": "supported",
+      "reason": "Livy 21.18 [12]"
+    },
+    {
+      "beat": "toga-krieg",
+      "n": 1,
+      "text": "Der älteste Römer zeigt auf eine Falte seiner Toga.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33"
+    },
+    {
+      "beat": "toga-krieg",
+      "n": 2,
+      "text": "Hier drin trage ich den Frieden und den Krieg, sagt er.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33"
+    },
+    {
+      "beat": "toga-krieg",
+      "n": 3,
+      "text": "Ich lasse euch da, was ihr wollt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33"
+    },
+    {
+      "beat": "toga-krieg",
+      "n": 4,
+      "text": "Such es dir selbst aus, sagt das Oberhaupt der Stadt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33, the Suffete"
+    },
+    {
+      "beat": "toga-krieg",
+      "n": 5,
+      "text": "Dann Krieg, sagt der Römer.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33"
+    },
+    {
+      "beat": "toga-krieg",
+      "n": 6,
+      "text": "Und viele im Saal schreien: Wir nehmen ihn an!",
+      "verdict": "supported",
+      "reason": "Polybius 3.33"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge drei: Krieg in der Toga.",
+      "verdict": "supported",
+      "reason": "label"
+    },
+    {
+      "beat": "zug-lage",
+      "n": 1,
+      "text": "Hannibal erfährt es in Neukarthago, in seinem Winterquartier.",
+      "verdict": "supported",
+      "reason": "Livy 21.21 [1]"
+    },
+    {
+      "beat": "zug-lage",
+      "n": 2,
+      "text": "Er soll in diesem Krieg nicht nur der Feldherr sein, heißt es jetzt.",
+      "verdict": "supported",
+      "reason": "Livy 21.21 [1]"
+    },
+    {
+      "beat": "zug-lage",
+      "n": 3,
+      "text": "Er soll auch schuld daran sein.",
+      "verdict": "supported",
+      "reason": "Livy 21.21 [1]"
+    },
+    {
+      "beat": "zug-lage",
+      "n": 4,
+      "text": "Mit diesem Krieg hat er gerechnet.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.2"
+    },
+    {
+      "beat": "zug-frage",
+      "n": 1,
+      "text": "Setz dich kurz auf seinen Platz.",
+      "verdict": "supported",
+      "reason": "address"
+    },
+    {
+      "beat": "zug-frage",
+      "n": 2,
+      "text": "Rom hat über zweihundert große Kriegsschiffe, Karthago hat viel weniger.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.2"
+    },
+    {
+      "beat": "zug-frage",
+      "n": 3,
+      "text": "Die Römer können bei dir in Spanien landen.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.2"
+    },
+    {
+      "beat": "zug-frage",
+      "n": 4,
+      "text": "Sie können auch drüben in Afrika landen, vor Karthago.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.2"
+    },
+    {
+      "beat": "zug-frage",
+      "n": 5,
+      "text": "Bleibst du hier und schlägst jeden, der kommt?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "zug-frage",
+      "n": 6,
+      "text": "Holst du dein Heer nach Afrika, um die Stadt zu beschützen?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "zug-frage",
+      "n": 7,
+      "text": "Oder gehst du zu ihnen, nach Italien?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "zug-frage",
+      "n": 8,
+      "text": "Was tust du?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "zug-rechnung",
+      "n": 1,
+      "text": "Wartest du in Spanien, dann hungern sie vielleicht Karthago aus.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.2"
+    },
+    {
+      "beat": "zug-rechnung",
+      "n": 2,
+      "text": "Und selbst wenn du sie überall zurückschlägst, hier und in Afrika, dann kommen sie wieder.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.2"
+    },
+    {
+      "beat": "zug-rechnung",
+      "n": 3,
+      "text": "Und noch einmal.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.2"
+    },
+    {
+      "beat": "zug-rechnung",
+      "n": 4,
+      "text": "Männer hat Rom fast ohne Ende.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.2"
+    },
+    {
+      "beat": "zug-rechnung",
+      "n": 5,
+      "text": "Beenden kannst du das nur bei ihnen zu Hause.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.2"
+    },
+    {
+      "beat": "zug-rechnung",
+      "n": 6,
+      "text": "In Italien leben die Verbündeten, die Rom so stark machen.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.2"
+    },
+    {
+      "beat": "zug-rechnung",
+      "n": 7,
+      "text": "Ein paar Siege vor deren Augen, und vielleicht zerbricht dieses Bündnis.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.2"
+    },
+    {
+      "beat": "zug-rechnung",
+      "n": 8,
+      "text": "So rechnet es der Historiker Dexter Hoyos vor.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.2, the reasoning is his"
+    },
+    {
+      "beat": "zug-weg",
+      "n": 1,
+      "text": "Also Italien, und zwar zu Fuß.",
+      "verdict": "supported",
+      "reason": "Livy 21.21 [10]"
+    },
+    {
+      "beat": "zug-weg",
+      "n": 2,
+      "text": "Durch Spanien, durch Gallien.",
+      "verdict": "supported",
+      "reason": "Livy 21.21 [10]"
+    },
+    {
+      "beat": "zug-weg",
+      "n": 3,
+      "text": "Und am Ende stehen da die Alpen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34 [5]-[6]"
+    },
+    {
+      "beat": "winter-boten",
+      "n": 1,
+      "text": "Darum hat Hannibal schon Boten losgeschickt, noch bevor Rom den Krieg erklärt hat.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.2, Polybius 3.34 [4]"
+    },
+    {
+      "beat": "winter-boten",
+      "n": 2,
+      "text": "Sie gehen zu den Kelten in den Alpen und in der Ebene am Po.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34 [2], [4]"
+    },
+    {
+      "beat": "winter-boten",
+      "n": 3,
+      "text": "Das Land dort ist reich, und die Kelten hassen Rom seit dem letzten Krieg.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34 [2]-[3]"
+    },
+    {
+      "beat": "winter-boten",
+      "n": 4,
+      "text": "Hannibal verspricht ihnen alles.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34 [4]"
+    },
+    {
+      "beat": "winter-boten",
+      "n": 5,
+      "text": "Ohne die Kelten, glaubt er, kann er in Italien nicht kämpfen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34 [5]"
+    },
+    {
+      "beat": "winter-boten",
+      "n": 6,
+      "text": "Jetzt wartet er auf ihre Antwort.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34 [1]"
+    },
+    {
+      "beat": "winter-heim",
+      "n": 1,
+      "text": "Seine spanischen Soldaten ruft er zusammen.",
+      "verdict": "supported",
+      "reason": "Livy 21.21 [2]"
+    },
+    {
+      "beat": "winter-heim",
+      "n": 2,
+      "text": "Bald geht es fort, sagt er, weit weg von daheim.",
+      "verdict": "supported",
+      "reason": "Livy 21.21 [5]"
+    },
+    {
+      "beat": "winter-heim",
+      "n": 3,
+      "text": "Keiner weiß, wann ihr eure Leute wiederseht.",
+      "verdict": "supported",
+      "reason": "Livy 21.21 [5]"
+    },
+    {
+      "beat": "winter-heim",
+      "n": 4,
+      "text": "Wer sie noch einmal besuchen will, der soll gehen.",
+      "verdict": "supported",
+      "reason": "Livy 21.21 [5]"
+    },
+    {
+      "beat": "winter-heim",
+      "n": 5,
+      "text": "Aber am Anfang des Frühlings seid ihr wieder hier.",
+      "verdict": "supported",
+      "reason": "Livy 21.21 [6]"
+    },
+    {
+      "beat": "winter-heim",
+      "n": 6,
+      "text": "Fast alle gehen gern.",
+      "verdict": "supported",
+      "reason": "Livy 21.21 [7]"
+    },
+    {
+      "beat": "winter-heim",
+      "n": 7,
+      "text": "Und im Frühling stehen sie wieder da.",
+      "verdict": "supported",
+      "reason": "Livy 21.21 [8]"
+    },
+    {
+      "beat": "winter-bruder",
+      "n": 1,
+      "text": "Wenn Hannibal fort ist, soll sein Bruder über Spanien wachen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33 [6], Livy 21.22 [1]-[2]"
+    },
+    {
+      "beat": "winter-bruder",
+      "n": 2,
+      "text": "Er heißt Hasdrubal, genau wie der tote Schwager.",
+      "verdict": "supported",
+      "reason": "Livy 21.22 [2], Livy 21.2 [3]-[6], Polybius 2.36"
+    },
+    {
+      "beat": "winter-bruder",
+      "n": 3,
+      "text": "Er bekommt Truppen, Schiffe und einundzwanzig Elefanten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33 [14]-[16], Livy 21.22 [2]-[4]"
+    },
+    {
+      "beat": "winter-bruder",
+      "n": 4,
+      "text": "Woher weiß man das so genau?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "winter-bruder",
+      "n": 5,
+      "text": "Von Hannibal selbst.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33 [18]"
+    },
+    {
+      "beat": "winter-bruder",
+      "n": 6,
+      "text": "Der lässt diese Zahlen später in Italien auf eine Bronzetafel schreiben, und Polybius hat sie dort gefunden.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33 [18]"
+    },
+    {
+      "beat": "winter-antwort",
+      "n": 1,
+      "text": "Dann sind die Boten zurück.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34 [6]"
+    },
+    {
+      "beat": "winter-antwort",
+      "n": 2,
+      "text": "Die Kelten warten auf dich, melden sie.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34 [6]"
+    },
+    {
+      "beat": "winter-antwort",
+      "n": 3,
+      "text": "Und die Alpen?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "winter-antwort",
+      "n": 4,
+      "text": "Mühsam, sagen die Boten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34 [6]"
+    },
+    {
+      "beat": "winter-antwort",
+      "n": 5,
+      "text": "Schwer.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34 [6]"
+    },
+    {
+      "beat": "winter-antwort",
+      "n": 6,
+      "text": "Aber nicht unmöglich.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34 [6]"
+    },
+    {
+      "beat": "winter-schwur",
+      "n": 1,
+      "text": "In Gades bringt er Herkules, was er ihm gelobt hat.",
+      "verdict": "supported",
+      "reason": "Livy 21.21 [9]"
+    },
+    {
+      "beat": "winter-schwur",
+      "n": 2,
+      "text": "Mit neun Jahren hat er an einem Altar geschworen, niemals ein Freund der Römer zu sein.",
+      "verdict": "supported",
+      "reason": "Polybius 3.11"
+    },
+    {
+      "beat": "winter-schwur",
+      "n": 3,
+      "text": "Jetzt steht er wieder vor einem Gott und legt neue Gelübde ab.",
+      "verdict": "supported",
+      "reason": "Livy 21.21 [9]"
+    },
+    {
+      "beat": "winter-schwur",
+      "n": 4,
+      "text": "Er wird sie einlösen, wenn auch alles Weitere gelingt.",
+      "verdict": "supported",
+      "reason": "Livy 21.21 [9]"
+    },
+    {
+      "beat": "winter-rede",
+      "n": 1,
+      "text": "Seinen Soldaten sagt er jetzt offen, wohin es geht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34 [7]"
+    },
+    {
+      "beat": "winter-rede",
+      "n": 2,
+      "text": "Gegen Rom.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34 [7]"
+    },
+    {
+      "beat": "winter-rede",
+      "n": 3,
+      "text": "Wisst ihr, was die Römer verlangt haben?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "winter-rede",
+      "n": 4,
+      "text": "Dass man mich ausliefert, und eure Offiziere dazu.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34 [8]"
+    },
+    {
+      "beat": "winter-rede",
+      "n": 5,
+      "text": "Er erzählt von dem fruchtbaren Land, in das sie ziehen, und von den Kelten, die dort auf sie warten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34 [6], [8]"
+    },
+    {
+      "beat": "winter-rede",
+      "n": 6,
+      "text": "Die Männer sind Feuer und Flamme.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34 [9]"
+    },
+    {
+      "beat": "winter-rede",
+      "n": 7,
+      "text": "Er lobt sie und nennt ihnen den Tag.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34 [9]"
+    },
+    {
+      "beat": "werben-bargusier",
+      "n": 1,
+      "text": "Hannibal hat Verbündete gefunden.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34 [6], [8]"
+    },
+    {
+      "beat": "werben-bargusier",
+      "n": 2,
+      "text": "Jetzt sucht Rom welche.",
+      "verdict": "supported",
+      "reason": "Livy 21.19 [6]"
+    },
+    {
+      "beat": "werben-bargusier",
+      "n": 3,
+      "text": "Die fünf Männer mit der Toga sind von Karthago gleich weiter nach Spanien gefahren.",
+      "verdict": "supported",
+      "reason": "Livy 21.18 [1], Livy 21.19 [6]"
+    },
+    {
+      "beat": "werben-bargusier",
+      "n": 4,
+      "text": "Zuerst kommen sie zu den Bargusiern, nördlich des Ebro.",
+      "verdict": "supported",
+      "reason": "Livy 21.19 [7], Polybius 3.35 [2]"
+    },
+    {
+      "beat": "werben-bargusier",
+      "n": 5,
+      "text": "Und die nehmen sie freundlich auf, denn von Karthago haben sie genug.",
+      "verdict": "supported",
+      "reason": "Livy 21.19 [7]"
+    },
+    {
+      "beat": "werben-bargusier",
+      "n": 6,
+      "text": "Merk dir die Bargusier.",
+      "verdict": "supported",
+      "reason": "address"
+    },
+    {
+      "beat": "werben-volkianer",
+      "n": 1,
+      "text": "Danach stehen sie im Rat der Volkianer, und der Älteste dort gibt ihnen Antwort.",
+      "verdict": "supported",
+      "reason": "Livy 21.19 [8]"
+    },
+    {
+      "beat": "werben-volkianer",
+      "n": 2,
+      "text": "Schämt ihr euch nicht, ihr Römer?",
+      "verdict": "supported",
+      "reason": "Livy 21.19 [9]"
+    },
+    {
+      "beat": "werben-volkianer",
+      "n": 3,
+      "text": "Ihr wollt unsere Freunde sein.",
+      "verdict": "supported",
+      "reason": "Livy 21.19 [9]"
+    },
+    {
+      "beat": "werben-volkianer",
+      "n": 4,
+      "text": "Das wart ihr von Sagunt auch.",
+      "verdict": "supported",
+      "reason": "Livy 21.19 [9]"
+    },
+    {
+      "beat": "werben-volkianer",
+      "n": 5,
+      "text": "Die Karthager haben Sagunt zerstört, aber als Feinde.",
+      "verdict": "supported",
+      "reason": "Livy 21.19 [9]"
+    },
+    {
+      "beat": "werben-volkianer",
+      "n": 6,
+      "text": "Ihr habt Sagunt verraten, als Verbündete.",
+      "verdict": "supported",
+      "reason": "Livy 21.19 [9]"
+    },
+    {
+      "beat": "werben-volkianer",
+      "n": 7,
+      "text": "Sucht euch Freunde dort, wo noch keiner gehört hat, was mit dieser Stadt geschehen ist.",
+      "verdict": "supported",
+      "reason": "Livy 21.19 [10]"
+    },
+    {
+      "beat": "werben-spanien",
+      "n": 1,
+      "text": "Diese Antwort spricht sich in ganz Spanien herum, und von da an hat kein Rat mehr ein freundlicheres Wort für sie.",
+      "verdict": "supported",
+      "reason": "Livy 21.19 [8], [11]"
+    },
+    {
+      "beat": "werben-spanien",
+      "n": 2,
+      "text": "Also versuchen sie es in Gallien.",
+      "verdict": "supported",
+      "reason": "Livy 21.19 [11]"
+    },
+    {
+      "beat": "werben-gelaechter",
+      "n": 1,
+      "text": "Dort kommen die Männer mit Waffen in die Versammlung, das ist bei ihnen so Brauch.",
+      "verdict": "supported",
+      "reason": "Livy 21.20 [1]"
+    },
+    {
+      "beat": "werben-gelaechter",
+      "n": 2,
+      "text": "Die Römer loben den Ruhm und die Größe ihres Volkes.",
+      "verdict": "supported",
+      "reason": "Livy 21.20 [2]"
+    },
+    {
+      "beat": "werben-gelaechter",
+      "n": 3,
+      "text": "Und dann bitten sie: Wenn Hannibal kommt, lasst ihn nicht durch.",
+      "verdict": "supported",
+      "reason": "Livy 21.20 [2]"
+    },
+    {
+      "beat": "werben-gelaechter",
+      "n": 4,
+      "text": "Da bricht ein solches Gelächter los, dass die Alten ihre jungen Männer kaum beruhigen können.",
+      "verdict": "supported",
+      "reason": "Livy 21.20 [3]"
+    },
+    {
+      "beat": "werben-gelaechter",
+      "n": 5,
+      "text": "Wir sollen uns den Krieg selbst ins Land holen, damit er euch in Italien nicht trifft?",
+      "verdict": "supported",
+      "reason": "Livy 21.20 [4]"
+    },
+    {
+      "beat": "werben-antwort",
+      "n": 1,
+      "text": "Als es wieder still ist, bekommen die Römer ihre Antwort.",
+      "verdict": "supported",
+      "reason": "Livy 21.20 [5]"
+    },
+    {
+      "beat": "werben-antwort",
+      "n": 2,
+      "text": "Von euch hatten wir nie etwas Gutes, und von den Karthagern nie etwas Böses.",
+      "verdict": "supported",
+      "reason": "Livy 21.20 [5]"
+    },
+    {
+      "beat": "werben-antwort",
+      "n": 3,
+      "text": "Aber eines hören wir.",
+      "verdict": "supported",
+      "reason": "Livy 21.20 [6]"
+    },
+    {
+      "beat": "werben-antwort",
+      "n": 4,
+      "text": "Drüben in Italien jagt ihr Leute unseres Volkes von ihrem Land.",
+      "verdict": "supported",
+      "reason": "Livy 21.20 [6]"
+    },
+    {
+      "beat": "werben-gold",
+      "n": 1,
+      "text": "Erst in Massilia, dem heutigen Marseille, hört ihnen wieder jemand freundlich zu.",
+      "verdict": "supported",
+      "reason": "Livy 21.20 [7]"
+    },
+    {
+      "beat": "werben-gold",
+      "n": 2,
+      "text": "Die Stadt ist mit Rom verbündet, und sie hat sich umgehört.",
+      "verdict": "supported",
+      "reason": "Livy 21.20 [8]"
+    },
+    {
+      "beat": "werben-gold",
+      "n": 3,
+      "text": "Hannibal ist euch zuvorgekommen, sagen sie.",
+      "verdict": "supported",
+      "reason": "Livy 21.20 [8]"
+    },
+    {
+      "beat": "werben-gold",
+      "n": 4,
+      "text": "Er hat die Gallier schon für sich gewonnen.",
+      "verdict": "supported",
+      "reason": "Livy 21.20 [8]"
+    },
+    {
+      "beat": "werben-gold",
+      "n": 5,
+      "text": "Aber wild, wie sie sind, bleiben sie auch ihm nur gewogen, wenn ihre Fürsten immer wieder Gold sehen.",
+      "verdict": "supported",
+      "reason": "Livy 21.20 [8]"
+    },
+    {
+      "beat": "werben-heim",
+      "n": 1,
+      "text": "Mit leeren Händen kommen die Gesandten nach Rom zurück.",
+      "verdict": "supported",
+      "reason": "Livy 21.20 [9], Livy 21.19 [11]"
+    },
+    {
+      "beat": "werben-heim",
+      "n": 2,
+      "text": "Die ganze Stadt wartet auf den Krieg.",
+      "verdict": "supported",
+      "reason": "Livy 21.20 [9]"
+    },
+    {
+      "beat": "werben-heim",
+      "n": 3,
+      "text": "Und eine Nachricht ist schon vor ihnen da.",
+      "verdict": "supported",
+      "reason": "Livy 21.20 [9]"
+    },
+    {
+      "beat": "werben-heim",
+      "n": 4,
+      "text": "Hannibal ist über den Ebro gegangen.",
+      "verdict": "supported",
+      "reason": "Livy 21.20 [9]"
+    },
+    {
+      "beat": "ebro-linie",
+      "n": 1,
+      "text": "Dieser Fluss war die Grenze.",
+      "verdict": "supported",
+      "reason": "Livy 21.2 [7], Polybius 2.13 [7]"
+    },
+    {
+      "beat": "ebro-linie",
+      "n": 2,
+      "text": "Bis hierher mit Waffen und nicht weiter, so hatten es Rom und Hasdrubal abgemacht, der Schwager.",
+      "verdict": "supported",
+      "reason": "Polybius 2.13 [7], Polybius 3.27, Livy 21.2 [3]"
+    },
+    {
+      "beat": "ebro-linie",
+      "n": 3,
+      "text": "Im späten Frühling ist Hannibal in Neukarthago losgezogen, immer die Küste hinauf.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p158, Livy 21.22 [5]"
+    },
+    {
+      "beat": "ebro-linie",
+      "n": 4,
+      "text": "Jetzt steht er am Ufer.",
+      "verdict": "supported",
+      "reason": "Livy 21.22 [5]-[6]"
+    },
+    {
+      "beat": "ebro-linie",
+      "n": 5,
+      "text": "Der Junge vom Altar führt neunzigtausend Mann zu Fuß und zwölftausend Reiter.",
+      "verdict": "supported",
+      "reason": "Livy 21.23 [1], Polybius 3.35 [1], Polybius 3.11"
+    },
+    {
+      "beat": "ebro-traum",
+      "n": 1,
+      "text": "Hier, so erzählt man sich, hat er einen Traum.",
+      "verdict": "supported",
+      "reason": "Livy 21.22 [5]-[6]"
+    },
+    {
+      "beat": "ebro-traum",
+      "n": 2,
+      "text": "Ein junger Mann steht vor ihm, und er sieht aus wie ein Gott.",
+      "verdict": "supported",
+      "reason": "Livy 21.22 [6]"
+    },
+    {
+      "beat": "ebro-traum",
+      "n": 3,
+      "text": "Jupiter schickt mich, sagt er.",
+      "verdict": "supported",
+      "reason": "Livy 21.22 [6]"
+    },
+    {
+      "beat": "ebro-traum",
+      "n": 4,
+      "text": "Ich führe dich nach Italien.",
+      "verdict": "supported",
+      "reason": "Livy 21.22 [6]"
+    },
+    {
+      "beat": "ebro-traum",
+      "n": 5,
+      "text": "Komm mit, und dreh dich nicht um.",
+      "verdict": "supported",
+      "reason": "Livy 21.22 [6]-[7]"
+    },
+    {
+      "beat": "ebro-traum",
+      "n": 6,
+      "text": "Hannibal folgt ihm voller Angst und schaut nicht nach rechts und nicht nach links.",
+      "verdict": "supported",
+      "reason": "Livy 21.22 [7]"
+    },
+    {
+      "beat": "ebro-traum",
+      "n": 7,
+      "text": "Aber was ist da hinter mir?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "ebro-traum",
+      "n": 8,
+      "text": "Was soll ich nicht sehen?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "ebro-traum",
+      "n": 9,
+      "text": "Er hält es nicht aus.",
+      "verdict": "supported",
+      "reason": "Livy 21.22 [7]"
+    },
+    {
+      "beat": "ebro-traum",
+      "n": 10,
+      "text": "Er dreht sich um.",
+      "verdict": "supported",
+      "reason": "Livy 21.22 [7]-[8]"
+    },
+    {
+      "beat": "ebro-schlange",
+      "n": 1,
+      "text": "Hinter ihm kommt eine Schlange, unfassbar groß.",
+      "verdict": "supported",
+      "reason": "Livy 21.22 [8]"
+    },
+    {
+      "beat": "ebro-schlange",
+      "n": 2,
+      "text": "Bäume und Büsche brechen unter ihr, und hinter ihr zieht mit krachendem Donner ein Unwetter heran.",
+      "verdict": "supported",
+      "reason": "Livy 21.22 [8]"
+    },
+    {
+      "beat": "ebro-schlange",
+      "n": 3,
+      "text": "Was ist das?, fragt er.",
+      "verdict": "supported",
+      "reason": "Livy 21.22 [9]"
+    },
+    {
+      "beat": "ebro-schlange",
+      "n": 4,
+      "text": "Das ist die Verwüstung Italiens.",
+      "verdict": "supported",
+      "reason": "Livy 21.22 [9]"
+    },
+    {
+      "beat": "ebro-schlange",
+      "n": 5,
+      "text": "Geh weiter und frag nicht.",
+      "verdict": "supported",
+      "reason": "Livy 21.22 [9]"
+    },
+    {
+      "beat": "ebro-spott",
+      "n": 1,
+      "text": "So steht der Traum bei Livius.",
+      "verdict": "supported",
+      "reason": "Livy 21.22 [6]-[9]"
+    },
+    {
+      "beat": "ebro-spott",
+      "n": 2,
+      "text": "Polybius hält von solchen Geschichten gar nichts.",
+      "verdict": "supported",
+      "reason": "Polybius 3.47 [6]-[9], Polybius 3.48 [7]-[9]"
+    },
+    {
+      "beat": "ebro-spott",
+      "n": 3,
+      "text": "Er schimpft über Schreiber, die einen Gott brauchen, damit Hannibal über die Alpen findet.",
+      "verdict": "supported",
+      "reason": "Polybius 3.47 [8]-[9], Polybius 3.48 [7]-[9]"
+    },
+    {
+      "beat": "ebro-spott",
+      "n": 4,
+      "text": "Hannibal, sagt er, hatte Führer aus der Gegend.",
+      "verdict": "supported",
+      "reason": "Polybius 3.48 [11]"
+    },
+    {
+      "beat": "ebro-drueber",
+      "n": 1,
+      "text": "Ob mit einem Gott oder ohne ihn: Hannibal teilt sein Heer in drei Kolonnen.",
+      "verdict": "supported",
+      "reason": "Livy 21.23 [1]"
+    },
+    {
+      "beat": "ebro-drueber",
+      "n": 2,
+      "text": "Dann gehen sie über die Grenze.",
+      "verdict": "supported",
+      "reason": "Livy 21.23 [1], Polybius 2.13 [7], Polybius 3.27"
+    },
+    {
+      "beat": "preis-staedte",
+      "n": 1,
+      "text": "Er will noch in diesem Jahr in Italien sein.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p158"
+    },
+    {
+      "beat": "preis-staedte",
+      "n": 2,
+      "text": "Doch zwischen dem Ebro und den Pyrenäen leben Völker, die er erst unterwerfen muss.",
+      "verdict": "supported",
+      "reason": "Polybius 3.35 [2], Livy 21.23 [2]"
+    },
+    {
+      "beat": "preis-staedte",
+      "n": 3,
+      "text": "Manche Städte stürmt er.",
+      "verdict": "supported",
+      "reason": "Polybius 3.35 [3]"
+    },
+    {
+      "beat": "preis-staedte",
+      "n": 4,
+      "text": "Es geht schneller, als irgendwer gedacht hätte.",
+      "verdict": "supported",
+      "reason": "Polybius 3.35 [3]"
+    },
+    {
+      "beat": "preis-staedte",
+      "n": 5,
+      "text": "Aber dieses Tempo kostet Männer.",
+      "verdict": "supported",
+      "reason": "Polybius 3.35 [3], Goldsworthy p158"
+    },
+    {
+      "beat": "preis-staedte",
+      "n": 6,
+      "text": "Vielleicht einen Monat lang wird hart gekämpft.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p158"
+    },
+    {
+      "beat": "preis-bargusier",
+      "n": 1,
+      "text": "Eines dieser Völker sind die Bargusier, die Roms Gesandte so freundlich aufgenommen haben.",
+      "verdict": "supported",
+      "reason": "Polybius 3.35 [2], Livy 21.19 [7]"
+    },
+    {
+      "beat": "preis-bargusier",
+      "n": 2,
+      "text": "Die Gesandten sind weitergezogen.",
+      "verdict": "supported",
+      "reason": "Livy 21.19 [8], [11]"
+    },
+    {
+      "beat": "preis-bargusier",
+      "n": 3,
+      "text": "Jetzt kommt Hannibal.",
+      "verdict": "supported",
+      "reason": "Polybius 3.35 [2]"
+    },
+    {
+      "beat": "preis-bargusier",
+      "n": 4,
+      "text": "Er traut den Bargusiern weniger als allen anderen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.35 [4]"
+    },
+    {
+      "beat": "preis-bargusier",
+      "n": 5,
+      "text": "Darum setzt er ihnen einen Mann vor die Nase, der über sie allein bestimmen darf.",
+      "verdict": "supported",
+      "reason": "Polybius 3.35 [4]"
+    },
+    {
+      "beat": "preis-bargusier",
+      "n": 6,
+      "text": "Der bekommt zehntausend Mann zu Fuß und tausend Reiter, und auch das Gepäck der Truppen bleibt bei ihm.",
+      "verdict": "supported",
+      "reason": "Polybius 3.35 [5]"
+    },
+    {
+      "beat": "pass-umkehr",
+      "n": 1,
+      "text": "Der Rest steigt hinauf in die Pyrenäen.",
+      "verdict": "supported",
+      "reason": "Livy 21.23 [4]"
+    },
+    {
+      "beat": "pass-umkehr",
+      "n": 2,
+      "text": "Und mitten auf dem Weg über die Berge machen dreitausend Mann kehrt.",
+      "verdict": "supported",
+      "reason": "Livy 21.23 [4]"
+    },
+    {
+      "beat": "pass-umkehr",
+      "n": 3,
+      "text": "Es sind Karpetaner, aus Spanien.",
+      "verdict": "supported",
+      "reason": "Livy 21.23 [2], [4], [5]"
+    },
+    {
+      "beat": "pass-umkehr",
+      "n": 4,
+      "text": "Vor dem Krieg fürchten sie sich weniger, heißt es.",
+      "verdict": "supported",
+      "reason": "Livy 21.23 [4]"
+    },
+    {
+      "beat": "pass-umkehr",
+      "n": 5,
+      "text": "Aber der Weg ist so weit.",
+      "verdict": "supported",
+      "reason": "Livy 21.23 [4]"
+    },
+    {
+      "beat": "pass-umkehr",
+      "n": 6,
+      "text": "Und dann kommen noch die Alpen, und über die kommt doch keiner.",
+      "verdict": "supported",
+      "reason": "Livy 21.23 [4]"
+    },
+    {
+      "beat": "pass-luege",
+      "n": 1,
+      "text": "Hannibal kann sie zurückrufen.",
+      "verdict": "supported",
+      "reason": "Livy 21.23 [5]"
+    },
+    {
+      "beat": "pass-luege",
+      "n": 2,
+      "text": "Er kann sie mit Gewalt festhalten.",
+      "verdict": "supported",
+      "reason": "Livy 21.23 [5]"
+    },
+    {
+      "beat": "pass-luege",
+      "n": 3,
+      "text": "Beides ist gefährlich, denn dann werden womöglich auch die anderen wild.",
+      "verdict": "supported",
+      "reason": "Livy 21.23 [5]"
+    },
+    {
+      "beat": "pass-luege",
+      "n": 4,
+      "text": "Also lässt er sie laufen.",
+      "verdict": "supported",
+      "reason": "Livy 21.23 [4]-[6]"
+    },
+    {
+      "beat": "pass-luege",
+      "n": 5,
+      "text": "Und er schickt sogar noch mehr Männer nach Hause.",
+      "verdict": "supported",
+      "reason": "Livy 21.23 [5]"
+    },
+    {
+      "beat": "pass-luege",
+      "n": 6,
+      "text": "Über siebentausend sind es, denn er hat gespürt, dass ihnen dieser Dienst zu schwer wird.",
+      "verdict": "supported",
+      "reason": "Livy 21.23 [5]-[6]"
+    },
+    {
+      "beat": "pass-luege",
+      "n": 7,
+      "text": "Und die Karpetaner?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "pass-luege",
+      "n": 8,
+      "text": "Die habe er auch entlassen, behauptet er.",
+      "verdict": "supported",
+      "reason": "Livy 21.23 [6]"
+    },
+    {
+      "beat": "pass-polybius",
+      "n": 1,
+      "text": "Bei Livius rettet er sich damit aus der Not.",
+      "verdict": "supported",
+      "reason": "Livy 21.23 [5]-[6]"
+    },
+    {
+      "beat": "pass-polybius",
+      "n": 2,
+      "text": "Bei Polybius steckt ein Plan dahinter.",
+      "verdict": "supported",
+      "reason": "Polybius 3.35 [6]"
+    },
+    {
+      "beat": "pass-polybius",
+      "n": 3,
+      "text": "Hannibal entlässt dort elftausend Mann, damit er in Spanien Freunde behält, und damit alle, die weiterziehen, an ihre eigene Heimkehr glauben.",
+      "verdict": "supported",
+      "reason": "Polybius 3.35 [5]-[6]"
+    },
+    {
+      "beat": "pass-zahl",
+      "n": 1,
+      "text": "Zähl mit.",
+      "verdict": "supported",
+      "reason": "address"
+    },
+    {
+      "beat": "pass-zahl",
+      "n": 2,
+      "text": "Neunzigtausend Mann zu Fuß sind über den Ebro gegangen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.35 [1], Livy 21.23 [1]"
+    },
+    {
+      "beat": "pass-zahl",
+      "n": 3,
+      "text": "Fünfzigtausend kommen aus den Pyrenäen heraus.",
+      "verdict": "supported",
+      "reason": "Polybius 3.35 [7], Goldsworthy p159"
+    },
+    {
+      "beat": "pass-zahl",
+      "n": 4,
+      "text": "Zieh alle ab, die zurückbleiben sollten, und alle, die nach Hause durften.",
+      "verdict": "supported",
+      "reason": "address"
+    },
+    {
+      "beat": "pass-zahl",
+      "n": 5,
+      "text": "Dann fehlen immer noch rund zwanzigtausend Mann.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p159"
+    },
+    {
+      "beat": "pass-zahl",
+      "n": 6,
+      "text": "Manche sind gefallen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.35 [3], Goldsworthy p159"
+    },
+    {
+      "beat": "pass-zahl",
+      "n": 7,
+      "text": "Die meisten, vermutet der Historiker Adrian Goldsworthy, sind unterwegs liegen geblieben oder davongelaufen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p159, marked as conjecture"
+    },
+    {
+      "beat": "pass-zahl",
+      "n": 8,
+      "text": "Und die Alpen kommen erst noch.",
+      "verdict": "supported",
+      "reason": "Livy 21.23 [4]"
+    },
+    {
+      "beat": "po-siedler",
+      "n": 1,
+      "text": "Hannibal ist noch lange nicht über die Alpen.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [1]-[2], Polybius 3.40 [1]"
+    },
+    {
+      "beat": "po-siedler",
+      "n": 2,
+      "text": "Aber am Po geht es los, als wäre er schon da.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [2]"
+    },
+    {
+      "beat": "po-siedler",
+      "n": 3,
+      "text": "Rom gründet dort zwei Städte.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40 [3]-[5], Livy 21.25 [2]"
+    },
+    {
+      "beat": "po-siedler",
+      "n": 4,
+      "text": "Placentia liegt auf der einen Seite des Flusses, Cremona auf der anderen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40 [5]"
+    },
+    {
+      "beat": "po-siedler",
+      "n": 5,
+      "text": "Sechstausend Siedler bekommt jede, und in dreißig Tagen müssen sie da sein.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40 [4]"
+    },
+    {
+      "beat": "po-siedler",
+      "n": 6,
+      "text": "An den Mauern wird mit aller Kraft gearbeitet.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40 [4]"
+    },
+    {
+      "beat": "po-siedler",
+      "n": 7,
+      "text": "Und beide Städte stehen auf gallischem Boden.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [2]"
+    },
+    {
+      "beat": "po-geiseln",
+      "n": 1,
+      "text": "In dieser Gegend leben die Boier.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [2]-[3], Polybius 3.40 [6]-[8]"
+    },
+    {
+      "beat": "po-geiseln",
+      "n": 2,
+      "text": "Rom hat gegen sie Krieg geführt, und seitdem hält es Geiseln von ihnen fest.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40 [7]"
+    },
+    {
+      "beat": "po-geiseln",
+      "n": 3,
+      "text": "Seit Langem warten sie nur auf eine Gelegenheit.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40 [6]"
+    },
+    {
+      "beat": "po-geiseln",
+      "n": 4,
+      "text": "Und jetzt kommt eins zum anderen.",
+      "verdict": "supported",
+      "reason": "transition"
+    },
+    {
+      "beat": "po-geiseln",
+      "n": 5,
+      "text": "Bei Livius machen vor allem die neuen Städte sie wütend.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [2]"
+    },
+    {
+      "beat": "po-geiseln",
+      "n": 6,
+      "text": "Bei Polybius ist es eine Nachricht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40 [7]"
+    },
+    {
+      "beat": "po-geiseln",
+      "n": 7,
+      "text": "Hannibal ist unterwegs.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40 [7]"
+    },
+    {
+      "beat": "po-flucht",
+      "n": 1,
+      "text": "Die Boier schlagen los, obwohl Rom ihre Geiseln hat.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40 [6]-[7], Livy 21.25 [2]-[3]"
+    },
+    {
+      "beat": "po-flucht",
+      "n": 2,
+      "text": "Ein zweites gallisches Volk zieht mit.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40 [8], Livy 21.25 [2]"
+    },
+    {
+      "beat": "po-flucht",
+      "n": 3,
+      "text": "Durch die Felder rennen die Siedler um ihr Leben, und unter ihnen drei hohe Herren aus Rom, die das Land verteilen sollen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40 [8]-[9], Livy 21.25 [3]"
+    },
+    {
+      "beat": "po-flucht",
+      "n": 4,
+      "text": "Sie retten sich hinter die Mauern von Mutina.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40 [8]-[9], Livy 21.25 [3]"
+    },
+    {
+      "beat": "po-flucht",
+      "n": 5,
+      "text": "Draußen lagern die Gallier.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40 [8], Livy 21.25 [6]"
+    },
+    {
+      "beat": "po-falle",
+      "n": 1,
+      "text": "Eine Stadt zu stürmen, das haben die Boier nie gelernt.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [6]"
+    },
+    {
+      "beat": "po-falle",
+      "n": 2,
+      "text": "Also reden sie auf einmal vom Frieden, erzählt Livius, zum Schein.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [6]"
+    },
+    {
+      "beat": "po-falle",
+      "n": 3,
+      "text": "Römer kommen aus der Stadt zum Gespräch.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [7], Polybius 3.40 [10]"
+    },
+    {
+      "beat": "po-falle",
+      "n": 4,
+      "text": "Man hat ihnen Sicherheit versprochen.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [7]"
+    },
+    {
+      "beat": "po-falle",
+      "n": 5,
+      "text": "Und dann packen die Boier zu.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [7], Polybius 3.40 [10]"
+    },
+    {
+      "beat": "po-falle",
+      "n": 6,
+      "text": "Ihr kommt frei, wenn wir unsere Geiseln zurückhaben.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [7]"
+    },
+    {
+      "beat": "wald-hinein",
+      "n": 1,
+      "text": "In der Nähe steht Lucius Manlius mit einem römischen Heer.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40 [11]"
+    },
+    {
+      "beat": "wald-hinein",
+      "n": 2,
+      "text": "Als er davon hört, packt ihn die Wut.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [8]"
+    },
+    {
+      "beat": "wald-hinein",
+      "n": 3,
+      "text": "Er marschiert sofort los.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40 [11], Livy 21.25 [8]"
+    },
+    {
+      "beat": "wald-hinein",
+      "n": 4,
+      "text": "Rechts und links der Straße ist Wald, das meiste Land hier ist noch Wildnis.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [9]"
+    },
+    {
+      "beat": "wald-hinein",
+      "n": 5,
+      "text": "Und Manlius hat niemanden vorausgeschickt.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [9]"
+    },
+    {
+      "beat": "wald-schlag",
+      "n": 1,
+      "text": "Sie kommen von allen Seiten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40 [12]"
+    },
+    {
+      "beat": "wald-schlag",
+      "n": 2,
+      "text": "Viele Römer sterben, bevor der Rest sich endlich hinaus ins offene Land kämpft.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [9], Polybius 3.40 [12]-[13]"
+    },
+    {
+      "beat": "wald-schlag",
+      "n": 3,
+      "text": "Dort schlagen sie ein Lager auf, und dort greift keiner an.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [10]"
+    },
+    {
+      "beat": "wald-schlag",
+      "n": 4,
+      "text": "Die Männer fassen wieder Mut.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [10]"
+    },
+    {
+      "beat": "wald-schlag",
+      "n": 5,
+      "text": "Sie ziehen weiter, über freies Feld, und so lange, erzählt Livius, zeigt sich kein Feind.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [11], attributed"
+    },
+    {
+      "beat": "wald-schlag",
+      "n": 6,
+      "text": "Dann kommt wieder Wald.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [12]"
+    },
+    {
+      "beat": "wald-dorf",
+      "n": 1,
+      "text": "Diesmal trifft es die Letzten in der Kolonne.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [12]"
+    },
+    {
+      "beat": "wald-dorf",
+      "n": 2,
+      "text": "Siebenhundert Mann bleiben im Wald, und sechs Feldzeichen sind verloren.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [12], the Latin has 700"
+    },
+    {
+      "beat": "wald-dorf",
+      "n": 3,
+      "text": "Wer übrig ist, rettet sich in ein Dorf am Po.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [13], Polybius 3.40 [13]"
+    },
+    {
+      "beat": "wald-dorf",
+      "n": 4,
+      "text": "Dort graben sie sich ein.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [14]"
+    },
+    {
+      "beat": "wald-dorf",
+      "n": 5,
+      "text": "Auf dem Fluss kommt etwas zu essen, und ein gallischer Stamm hilft ihnen sogar.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [14]"
+    },
+    {
+      "beat": "wald-dorf",
+      "n": 6,
+      "text": "Aber draußen werden es jeden Tag mehr.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [14]"
+    },
+    {
+      "beat": "rom-plan",
+      "n": 1,
+      "text": "In Rom hatten sie einen Plan.",
+      "verdict": "supported",
+      "reason": "Livy 21.17 [1], Polybius 3.40 [2]"
+    },
+    {
+      "beat": "rom-plan",
+      "n": 2,
+      "text": "Der eine Konsul geht nach Afrika.",
+      "verdict": "supported",
+      "reason": "Livy 21.17 [1], [6]"
+    },
+    {
+      "beat": "rom-plan",
+      "n": 3,
+      "text": "Der andere geht nach Spanien, gegen Hannibal, und seine Legionen sind schon beschlossen.",
+      "verdict": "supported",
+      "reason": "Livy 21.17 [1], [6], [8], Polybius 3.40 [14]"
+    },
+    {
+      "beat": "rom-plan",
+      "n": 4,
+      "text": "Da kommt die Nachricht vom Po: Eine Legion sitzt in der Falle.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40 [14]"
+    },
+    {
+      "beat": "rom-legionen",
+      "n": 1,
+      "text": "Also nimmt man dem zweiten Konsul Truppen wieder weg und schickt sie den Eingeschlossenen in aller Eile zu Hilfe.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40 [14], Livy 21.26 [2]"
+    },
+    {
+      "beat": "rom-legionen",
+      "n": 2,
+      "text": "Er selbst muss sich erst Ersatz aufstellen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40 [14], Livy 21.26 [3]"
+    },
+    {
+      "beat": "rom-legionen",
+      "n": 3,
+      "text": "Und Hannibal ist schneller unterwegs, als sie alle glauben.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40 [2], Polybius 3.41 [7]-[8]"
+    },
+    {
+      "beat": "gast-waffen",
+      "n": 1,
+      "text": "Hannibal ist inzwischen in Gallien.",
+      "verdict": "supported",
+      "reason": "Livy 21.24 [1]"
+    },
+    {
+      "beat": "gast-waffen",
+      "n": 2,
+      "text": "Und dort versammeln sich mehrere Völker mit Waffen bei der Stadt Ruscino.",
+      "verdict": "supported",
+      "reason": "Livy 21.24 [2]"
+    },
+    {
+      "beat": "gast-waffen",
+      "n": 3,
+      "text": "Sie wissen, dass er nach Italien will.",
+      "verdict": "supported",
+      "reason": "Livy 21.24 [2]"
+    },
+    {
+      "beat": "gast-waffen",
+      "n": 4,
+      "text": "Aber sie haben auch gehört, was er drüben in Spanien getan hat.",
+      "verdict": "supported",
+      "reason": "Livy 21.24 [2]"
+    },
+    {
+      "beat": "gast-waffen",
+      "n": 5,
+      "text": "Dort stehen jetzt seine Truppen im Land.",
+      "verdict": "supported",
+      "reason": "Livy 21.24 [2]"
+    },
+    {
+      "beat": "gast-waffen",
+      "n": 6,
+      "text": "Sie haben Angst, dass sie die Nächsten sind.",
+      "verdict": "supported",
+      "reason": "Livy 21.24 [2]"
+    },
+    {
+      "beat": "gast-geschenk",
+      "n": 1,
+      "text": "Mehr als den Kampf fürchtet Hannibal, dass er Zeit verliert.",
+      "verdict": "supported",
+      "reason": "Livy 21.24 [3]"
+    },
+    {
+      "beat": "gast-geschenk",
+      "n": 2,
+      "text": "Also schickt er Boten zu ihren Fürsten.",
+      "verdict": "supported",
+      "reason": "Livy 21.24 [3]"
+    },
+    {
+      "beat": "gast-geschenk",
+      "n": 3,
+      "text": "Kommt zu mir ins Lager, oder ich komme zu euch.",
+      "verdict": "supported",
+      "reason": "Livy 21.24 [3]-[4]"
+    },
+    {
+      "beat": "gast-geschenk",
+      "n": 4,
+      "text": "Ich bin euer Gast und nicht euer Feind.",
+      "verdict": "supported",
+      "reason": "Livy 21.24 [4]"
+    },
+    {
+      "beat": "gast-geschenk",
+      "n": 5,
+      "text": "Wenn ihr mich lasst, bleibt mein Schwert in der Scheide, bis ich in Italien bin.",
+      "verdict": "supported",
+      "reason": "Livy 21.24 [4]"
+    },
+    {
+      "beat": "gast-geschenk",
+      "n": 6,
+      "text": "Und sie kommen.",
+      "verdict": "supported",
+      "reason": "Livy 21.24 [5]"
+    },
+    {
+      "beat": "gast-geschenk",
+      "n": 7,
+      "text": "Er beschenkt sie, und dann zieht das ganze Heer an Ruscino vorbei, und keiner hebt die Hand.",
+      "verdict": "supported",
+      "reason": "Livy 21.24 [5]"
+    },
+    {
+      "beat": "ende-sommer",
+      "n": 1,
+      "text": "Es ist Spätsommer.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p159"
+    },
+    {
+      "beat": "ende-sommer",
+      "n": 2,
+      "text": "Fünfzigtausend Mann zu Fuß und neuntausend Reiter marschieren durch Gallien.",
+      "verdict": "supported",
+      "reason": "Polybius 3.35 [7]"
+    },
+    {
+      "beat": "ende-sommer",
+      "n": 3,
+      "text": "Ihr Gepäck haben sie zurückgelassen, und zu essen gibt es am Weg, denn das Korn ist reif.",
+      "verdict": "supported",
+      "reason": "Polybius 3.35 [5], [7], Goldsworthy p159"
+    },
+    {
+      "beat": "ende-sommer",
+      "n": 4,
+      "text": "Die Kämpfe in Spanien haben sie hart gemacht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.35 [8]"
+    },
+    {
+      "beat": "ende-scipio",
+      "n": 1,
+      "text": "Auch der Konsul ist jetzt unterwegs, dem sie die Truppen weggenommen haben.",
+      "verdict": "supported",
+      "reason": "Polybius 3.41 [2], Livy 21.26 [3]"
+    },
+    {
+      "beat": "ende-scipio",
+      "n": 2,
+      "text": "Mit sechzig Schiffen segelt er die Küste entlang nach Westen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.41 [2], [4], Livy 21.26 [3]-[4]"
+    },
+    {
+      "beat": "ende-scipio",
+      "n": 3,
+      "text": "Dass Hannibal schon über die Pyrenäen geht, hat er gehört.",
+      "verdict": "supported",
+      "reason": "Polybius 3.41 [6]"
+    },
+    {
+      "beat": "ende-scipio",
+      "n": 4,
+      "text": "Aber der ist noch weit weg, denkt er.",
+      "verdict": "supported",
+      "reason": "Polybius 3.41 [6]"
+    },
+    {
+      "beat": "ende-fluss",
+      "n": 1,
+      "text": "Er irrt sich.",
+      "verdict": "supported",
+      "reason": "Polybius 3.41 [6]-[8]"
+    },
+    {
+      "beat": "ende-fluss",
+      "n": 2,
+      "text": "Hannibal steht schon an der Rhone.",
+      "verdict": "supported",
+      "reason": "Polybius 3.41 [7], Livy 21.26 [6]"
+    },
+    {
+      "beat": "ende-fluss",
+      "n": 3,
+      "text": "Bisher haben ihm in Gallien Geschenke den Weg geöffnet, und manchmal Gewalt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.41 [7], Livy 21.24 [5]"
+    },
+    {
+      "beat": "ende-fluss",
+      "n": 4,
+      "text": "Aber drüben am anderen Ufer sammeln sich Männer mit Waffen in der Hand.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [4], Livy 21.26 [6]"
+    },
+    {
+      "beat": "ende-fluss",
+      "n": 5,
+      "text": "Und die wollen keinen Gast.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [4], Livy 21.26 [6]"
+    }
+  ]
+}

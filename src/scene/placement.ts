@@ -22,7 +22,7 @@ import { mainStem } from "../map/upriver.ts";
 import { held, TILT } from "./block-ground.ts";
 import { loadScene } from "./command.ts";
 import { momentOf, type Pair, type View } from "./model.ts";
-import { KIT_ELEMENTS } from "../kits/index.ts";
+import { GROUP_KITS, KIT_ELEMENTS } from "../kits/index.ts";
 
 export interface Placement {
   at: string;
@@ -186,7 +186,8 @@ export function resolvePlacement(g: Ground, pl: Placement): Placed {
 /** Which ground an element stands on: water for what floats or swims, land for troops, camps and fires. */
 export const GROUND_OF: Record<string, "water" | "land"> = {
   boat: "water", ship: "water", raft: "water", horse: "water",
-  "counter.foot": "land", "counter.horse": "land", "counter.column": "land", "counter.hero": "land", camp: "land", fire: "land", blaze: "land", elephant: "land",
+  "counter.foot": "land", "counter.horse": "land", "counter.column": "land", "counter.hero": "land", elephant: "land",
+  ...Object.fromEntries(GROUP_KITS.flatMap((k) => k.elements.map((e) => [e.id, "land" as const]))),
 };
 /** What is wrong with where things stand: a boat on land, a counter in the river, two things on one spot. */
 export function groundProblems(g: Ground, element: string, points: Pair[], doing: string[] = []): string[] {
@@ -312,7 +313,7 @@ export function placeBrief(root: string, brief: BriefLike): { beat: string; view
     // Two entries on one spot: closer than a counter's footprint at this camera. Smoke, flashes and fire mark a
     // place on purpose, so they may sit on what they mark.
     if (view) {
-      const solid = entries.filter((e) => !["fire", "blaze", "camp"].includes(e.element) && !KIT_ELEMENTS.some((k) => k.id === e.element));
+      const solid = entries.filter((e) => !KIT_ELEMENTS.some((k) => k.id === e.element));
       for (let i = 0; i < solid.length; i++)
         for (let j = i + 1; j < solid.length; j++) {
           const d = Math.min(...solid[i]!.points.flatMap((p) => solid[j]!.points.map((q) => Math.hypot(p[0] - q[0], p[1] - q[1]))));

@@ -9,9 +9,9 @@
 import * as T from "three";
 import style from "../../data/block-style.json" with { type: "json" };
 import { between, type BlockGround, CLOSE, type Footing, footing, held, raised, TILT, WOOD_STEP } from "../scene/block-ground.ts";
-import type { Camps, Part, Puff, Soil } from "../scene/block-camps.ts";
 import { type Block, H, type Plan, type Portrait, type Prop } from "../scene/blocks.ts";
-import { Banners } from "./banners.ts";
+import { Banners } from "../kits/banner/draw.ts";
+import type { Camps, Part, Puff, Soil } from "../kits/kit.ts";
 import { CITY_IDS, REALMS } from "../scene/settings.ts";
 import { type CityStand, MAP, type Realms } from "../scene/block-map.ts";
 import { CityModels, HOLES, holeUniforms } from "../kits/cities/draw.ts";

@@ -14,7 +14,7 @@ import { join } from "node:path";
 import { drawInChrome, type Site } from "../map/stills.ts";
 import style from "../../data/block-style.json" with { type: "json" };
 import { sceneSite } from "./command.ts";
-import { KITS } from "../kits/index.ts";
+import { groupKit, KITS } from "../kits/index.ts";
 import { ELEMENTS, type Element } from "./elements.ts";
 import { OWNERS, SIDES } from "./settings.ts";
 import { forward, type Projection } from "../map/projection.ts";
@@ -69,7 +69,7 @@ const realmProjection = (): Projection => JSON.parse(readFileSync(new URL(`../..
 const SIGN_AT = forward(realmProjection(), 12.4839, 41.8925).map(Math.round) as Pair;
 
 /** Which group kinds an element draws as, per side (the drawing code still keys on the old kinds). */
-const GROUPED = new Set(["counter.foot", "counter.horse", "counter.column", "counter.hero", "boat", "ship", "raft", "elephant", "horse", "camp", "fire", "blaze"]);
+const GROUPED = new Set(["counter.foot", "counter.horse", "counter.column", "counter.hero", "boat", "ship", "raft", "elephant", "horse"]);
 const sidesOf = (e: Element): string[] => (e.sides === "any" ? [...SIDES] : [...e.sides]);
 
 /** Twelve words a beat: about six seconds at the film's pace, so each cut holds still for its picture. */
@@ -120,9 +120,9 @@ export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills
   const rows: { label: string; size?: number; facings?: number[]; burns?: boolean }[] = [{ label: "" }];
   if (sizeP?.range) rows.push({ label: `size ${sizeP.range[0]}`, size: sizeP.range[0] }, { label: `size ${sizeP.range[1]}`, size: sizeP.range[1] });
   if (e.params.some((p) => p.name === "facing")) rows.push({ label: "facing 0 · 90 · 180 · 270", facings: [0, 90, 180, 270] });
-  if (e.id === "camp") rows.push({ label: "burning", burns: true });
+  if (groupKit(e.id)?.burns) rows.push({ label: "burning", burns: true });
   const rowY = (r: number) => 0.12 - (0.26 * r) / Math.max(1, rows.length - 1) - (rows.length === 1 ? 0.06 : 0);
-  if (GROUPED.has(e.id)) {
+  if (GROUPED.has(e.id) || groupKit(e.id)) {
     const count = e.count_means === "nothing" ? 3 : 1;
     rows.forEach((row, r) => {
       const cells = row.facings ? row.facings.map((f) => ({ side: sides[0]!, facing: f })) : sides.map((side) => ({ side, facing: 90 }));
@@ -168,7 +168,7 @@ export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills
   } else return null;
   // The row and column names, so the owner can say which cell a comment is about.
   for (const z of ZOOMS) {
-    if (GROUPED.has(e.id)) {
+    if (GROUPED.has(e.id) || groupKit(e.id)) {
       rows.forEach((row, r) => {
         const names = row.facings ? row.facings.map(String) : people ? people.map(([who]) => who) : sides;
         if (r === 0 || row.facings) names.forEach((n, i) => s.texts!.push({ text: n, from: z.id, to: `${z.id}.end`, kind: "label", on: at(col(i, names.length), rowY(r) - 0.045, z.km), without_fact: "canvas" }));

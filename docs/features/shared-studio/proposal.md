@@ -5,17 +5,16 @@ The setup is decided, the steps are the proposal the owner said yes to on 29 Dec
 | Step | What is done afterwards | State |
 |---|---|---|
 | **1. Settings instead of names** | No shared code names a side, person or city | Done, but for what waits for a later step (below) |
-| **2. One folder per effect** | Two series add effects without touching the same file | Begun: the contract and three effects ([README](README.md#the-collection-of-effects)) |
+| **2. One folder per effect** | Two series add effects without touching the same file | Done ([README](README.md#the-collection-of-effects)); troops stay with the renderer until another war needs them (step 5) |
 | **3. The folders** | `engine`, `kits` and `series/NAME`, moved in one pull request when no other is open. The guards of `content/checks/`, the size rule and the hooks go by folder names: they move, with their tests, in the same pull request | Open |
 | **4. The trial** | A one-minute map explainer, in a Claude project of its own | Open; its topic is the owner's choice |
 | **5. The next campaign** | Pieces, front lines and dates of another war | When the owner asks for it |
 
 ## Left of step 1, and when it is done
 
-Each of these needs a second series, or a move that a later step makes anyway. The last names stand in 6 files, 9 lines.
+Each of these needs a second series, or a move that a later step makes anyway. The last names stand in 6 files, 8 lines.
 
-- **Step 2 goes on with** fire, camps and banners. They wait until the marching column is merged, which changes the same code.
-- **With step 2:** the pieces and the element catalogue still know Gauls and Rome (the city models no longer name a city: their plans are in `data/city-plans.json`). They leave with the folders of the effects.
+- **With step 5:** the pieces of the troops and the element catalogue still know Gauls and Rome. They leave when another war brings its own.
 - **With step 3:** the settings are read from this repository's `data/`, not from the folder named by `HANNIBAL_ROOT`. Each series gets its own once it has a folder.
 - **With step 4:** years count before Christ only, in the events and on the map over time. The first explainer has years after Christ and shows what is needed.
 - **With step 5:** the campaign map colours the land of two sides. The settings say which two; a third needs a change in the drawing.

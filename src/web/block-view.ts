@@ -11,7 +11,8 @@ import { clearings, H, sideOf, type Plan, planAt, sizeAt } from "../scene/blocks
 import { between, borderBlocks, citiesOf, citySides, type CityStand, cityStates, landUnder, MAP, type Realms, type RealmsInput, realmsOf, stateOf, type Then, thenKey, townParts, townsBetween, townsOf, type TownStand } from "../scene/block-map.ts";
 import type { Projection } from "../geo/projection.ts";
 import type { Stage } from "./ground.ts";
-import { type LeaderStand, leaderWide } from "../scene/host.ts";
+import { type LeaderStand, leaderWide } from "../kits/banner/index.ts";
+import { burnAt } from "../kits/fire/index.ts";
 import type { Moment, Scene, View } from "../scene/model.ts";
 import { BlockRenderer } from "./blocks.ts";
 import { drawKits } from "../kits/draw.ts";
@@ -199,11 +200,10 @@ export class BlockView {
       cities = citiesOf(this.world?.stage.places ?? [], this.r.on, view, this.sides(m), m.cities);
       const input = this.world?.realms[m.realms?.campaign ?? CAMPAIGN];
       const states = input ? cityStates(input, m.realms?.then ?? { year: 218 }, m.realms?.from) : {};
-      const fires = m.marks.filter((q) => (q.element === "fire" || q.element === "blaze") && q.alpha > 0.02);
       const top = (s: string) => (style.sides as Record<string, { top: string }>)[s]!.top;
       for (const c of cities) {
         // A fire of the scene that stands in a city sets it alight, as it does a camp.
-        Object.assign(c, states[c.id], { burn: Math.max(0, ...fires.filter((f) => Math.hypot(f.x - c.x, f.y - c.y) < c.reach).map((f) => f.alpha)) });
+        Object.assign(c, states[c.id], { burn: burnAt(m.marks, c.x, c.y, c.reach) });
         cityScene(plan.camps, c, this.r.on, m.t, c.by ? top(c.by) : null);
       }
       towns = this.towns(m, view, cities);
