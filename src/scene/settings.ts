@@ -3,6 +3,7 @@
  * The rest of the code asks here and names no series itself; tests/series-names.test.ts watches that. Pure data, so the
  * pages and Node read the same.
  */
+import plans from "../../data/city-plans.json" with { type: "json" };
 import series from "../../data/series.json" with { type: "json" };
 
 /** Whose something can be: a side of the series, or `neutral`, which is nobody's. */
@@ -32,11 +33,25 @@ export interface City {
   id: string;
   /** 1: the largest, a realm's own city; 2 and 3: smaller. */
   rank: 1 | 2 | 3;
-  /** How far its walls reach from its middle, in units of its model (src/web/block-cities.ts). */
+  /** How far its walls reach from its middle, in units of its model (src/kits/cities/index.ts). */
   reach: number;
 }
 /** The cities with a model, by the stage's gazetteer names. Who holds one is what the story's events say (src/map/world.ts). */
 export const CITIES = series.cities as readonly City[];
+/** How a city lies and what stands in it, in units of its model; the fields are explained in data/city-plans.json. All invented. */
+export interface CityPlan {
+  seed: number;
+  red: number;
+  main: number[];
+  hills: number[][];
+  outline: number[][];
+  more?: number[][];
+  citadel?: number[][];
+  harbour?: boolean;
+  grid?: boolean;
+  flat?: boolean;
+}
+export const CITY_PLANS: Readonly<Record<string, CityPlan>> = plans.cities;
 /** The cities the map over time always names. */
 export const CAPITALS: readonly string[] = CITIES.filter((c) => c.rank === 1).map((c) => c.id);
 export const CITY_IDS: readonly string[] = CITIES.map((c) => c.id);

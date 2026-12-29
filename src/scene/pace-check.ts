@@ -28,8 +28,11 @@ export interface PaceSpan {
   top: number;
 }
 
-/** Every span in which a visible mark of a group moves faster than `PACE.max`, one per group and span. */
-export function paceSpans(s: Scene, step = STEP, max = PACE.max): PaceSpan[] {
+/** How fast a group may go: an army of men on the campaign map walks. */
+const mostOf = (s: Scene, group: string, m: Moment) => (m.troops === "men" && s.file.stage === "campaign" && s.file.groups.find((g) => g.id === group)?.men ? PACE.army : PACE.max);
+
+/** Every span in which a visible mark of a group moves faster than its most (`mostOf`), one per group and span. */
+export function paceSpans(s: Scene, step = STEP, max?: number): PaceSpan[] {
   const out: PaceSpan[] = [];
   const open = new Map<string, PaceSpan>();
   for (const [a, b] of shownSpans(s)) {
@@ -45,7 +48,7 @@ export function paceSpans(s: Scene, step = STEP, max = PACE.max): PaceSpan[] {
         if (!inPicture(m, k.x, k.y) && !inPicture(prev, p.x, p.y)) continue;
         // The mark's own move over the ground, at the camera of the moment: what the eye sees go across the land.
         const v = Math.hypot(k.x - p.x, k.y - p.y) / m.view.mpu / step;
-        if (v > max) fast.set(k.group, Math.max(fast.get(k.group) ?? 0, v));
+        if (v > (max ?? mostOf(s, k.group, m))) fast.set(k.group, Math.max(fast.get(k.group) ?? 0, v));
       }
       for (const [g, v] of fast) {
         const sp = open.get(g);
@@ -77,8 +80,8 @@ export function nearFights(s: Scene, step = 0.5): string[] {
 }
 
 /** The spans as sentences: which group, when, how fast, and in which beat; and what a battle promises but does not do in its time. */
-export function paceProblems(s: Scene, spans: PaceSpan[], max = PACE.max): string[] {
+export function paceProblems(s: Scene, spans: PaceSpan[]): string[] {
   const beatAt = (t: number) => s.beats.find((b) => t >= b.start && t < b.end)?.id ?? s.beats.at(-1)?.id;
   return [...battleProblems(s), ...crowded(s), ...spans.map((sp) =>
-    `group ${sp.group} moves too fast to follow, ${sp.from.toFixed(1)}–${sp.to.toFixed(1)} s (${beatAt(sp.from)}): up to ${Math.round(sp.top)} units a second on screen, at most ${max}. Give the move more seconds, or fade the group out and in where it arrives`)];
+    `group ${sp.group} moves too fast to follow, ${sp.from.toFixed(1)}–${sp.to.toFixed(1)} s (${beatAt(sp.from)}): up to ${Math.round(sp.top)} units a second on screen, at most ${mostOf(s, sp.group, momentOf(s, sp.from))}. Give the move more seconds, or fade the group out and in where it arrives`)];
 }

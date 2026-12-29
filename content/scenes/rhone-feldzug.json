@@ -93,8 +93,8 @@
       "men": [
         {
           "at": "umweg-insel",
-          "foot": 4000,
-          "assume": "How many men Hanno had is not handed down; one small band stands for them, and no number is shown."
+          "unknown": true,
+          "assume": "How many men Hanno had is not handed down; one band stands for them, and no number is shown."
         }
       ]
     },

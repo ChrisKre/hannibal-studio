@@ -3,7 +3,7 @@
  * one pull or one choice makes, so that undo takes it back whole. The agent writes the same operations. Pure, no DOM.
  */
 import { armyOf, type Halt, haltAfter, haltBefore, roomFor, type Way } from "../scene/army-hand.ts";
-import type { LeaderKey, OrderKey } from "../scene/host.ts";
+import { type LeaderKey, NORMAL, type OrderKey } from "../scene/host.ts";
 import type { Intent } from "../scene/intents.ts";
 import { beatTimeOf } from "../scene/keys.ts";
 import { type GroupKey, type Pair, type Scene, timeOf } from "../scene/model.ts";
@@ -108,5 +108,5 @@ function turnOps<T>(s: Scene, scene: string, list: string, all: Turn<T>[], t: nu
   if (here) return [{ op: "set", scene, target: here.target, field, value }];
   return [{ op: "key", scene, target: list, key: { at: beatTimeOf(t, s.beats), [field]: value } }];
 }
-export const orderOps = (s: Scene, scene: string, id: string, t: number, order: OrderKey["order"]): Op[] => turnOps(s, scene, `groups/${id}/orders`, ordersOf(s, id), t, "order", order, "loose");
+export const orderOps = (s: Scene, scene: string, id: string, t: number, order: OrderKey["order"]): Op[] => turnOps(s, scene, `groups/${id}/orders`, ordersOf(s, id), t, "order", order, NORMAL);
 export const showOps = (s: Scene, scene: string, id: string, t: number, show: LeaderKey["show"]): Op[] => turnOps(s, scene, `groups/${id}/leader/keys`, showsOf(s, id), t, "show", show, "large");

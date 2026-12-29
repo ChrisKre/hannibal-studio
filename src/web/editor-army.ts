@@ -4,7 +4,7 @@
  * yellow arrow to send them off from this second on. One pull is one step to undo.
  */
 import { armyAt, armyOf, arrival, type Body, bodyOf, type Halt, haltAfter, haltBefore, helped, lengthOf, newHelp, portrait, tooFast, type Way, waysOf } from "../scene/army-hand.ts";
-import { outline } from "../scene/host.ts";
+import { NORMAL, outline } from "../scene/host.ts";
 import type { Footing } from "../scene/block-ground.ts";
 import { menAt } from "../scene/counts.ts";
 import type { Deed } from "../scene/deeds.ts";
@@ -263,7 +263,7 @@ export function mountArmies(wrap: HTMLElement, hooks: ArmyHooks) {
     }
     const men = menAt(s, id, t).k;
     rows.push(["Männer", el("span", { title: "Eine Zahl ändert nur ein Fakt" }, `${countOf(men)}${men.facts?.length ? `. Belegt durch: ${men.facts.join(", ")}` : ". Angenommen"}`)]);
-    rows.push(["Ordnung", choice(id, ORDER, ordersOf(s, id), "loose", "Wie es geht und lagert", (v) => orderOps(s, hooks.name, id, t, v))]);
+    rows.push(["Ordnung", choice(id, ORDER, ordersOf(s, id), NORMAL, "Wie es geht und lagert", (v) => orderOps(s, hooks.name, id, t, v))]);
     if (g.leader) rows.push(["Feldherr", choice(id, SHOW, showsOf(s, id), "large", "Wie groß er bei seinem Heer steht", (v) => showOps(s, hooks.name, id, t, v))]);
     const words = !now
       ? "Jetzt ist das Heer nicht im Bild."

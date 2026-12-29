@@ -72,10 +72,10 @@ test("An army's halts and ways: from an intention and from a hand key, each with
 
 test("An army in the picture: its men with their commander, without those who left", () => {
   const f = structuredClone(file) as SceneFile;
-  f.groups[0]!.men!.push({ at: "eins +0.5", seconds: 0.5, foot: 10000, horse: 4000, assume: "invented", leave: [{ foot: 10000, to: [200000, 200000], stay: true, why: "invented" }] } as never);
-  const b = bodyOf(scene(f), "heer", 8, 1e6, flat)!;
+  f.groups[0]!.men!.push({ at: "eins +0.5", seconds: 0.5, foot: 10000, horse: 4000, assume: "invented", leave: [{ foot: 10000, to: [-250000, 100000], stay: true, why: "invented" }] } as never);
+  const b = bodyOf(scene(f), "heer", 11, 1e6, flat)!;
   assert.equal(b.leader?.person, "hannibal");
-  assert.deepEqual([b.men.length > 50, b.others.length > 20], [true, true]);
+  assert.deepEqual([b.men.length > 25, b.others.length > 15], [true, true]);
   assert.ok(b.men.every((p) => p[0] < 60000));
 });
 
@@ -114,7 +114,7 @@ test("A new march sends what sets off later from its end; it is taken out again 
   const end = arrival(s(), "heer", 0.5, [h.at, to], mpu)!;
   assert.ok(end > 2 && end <= 3 && !tooFast([h.at, to], end - 0.5, mpu));
   p.apply(sendOps(s(), "h", "heer", h, 0.5, end, to, "erfunden"));
-  near(mark(p.now(), 2.9), to);
+  near(mark(p.now(), 2.999), to);
   assert.deepEqual(p.now().intents!.find((x) => x.id === "hin")!.start, to);
   assert.equal(waysOf(s(), "heer").length, 3);
   const w = waysOf(s(), "heer")[0]!;
@@ -129,7 +129,7 @@ test("Room: what the placing rule does for an army is known before a change is w
   const coast: Footing = { ...flat, shore: (x) => Math.max(-12800, Math.min(12800, 60000 - x)) };
   const was = helped(scene(p.now()), "heer", coast);
   assert.deepEqual(was.map((q) => q.what), ["moved"], "its last halt lies in the sea");
-  p.apply(haltOps("h", haltsOf(scene(p.now()), "heer")[2]!, [60000, 0]));
+  p.apply(haltOps("h", haltsOf(scene(p.now()), "heer")[2]!, [30000, 0]));
   assert.deepEqual(newHelp(was, helped(scene(p.now()), "heer", coast)).map((q) => [q.what, q.t]), [["moved", 16]]);
   p.apply(haltOps("h", haltsOf(scene(p.now()), "heer")[2]!, [700000, 0]));
   assert.equal(newHelp(was, helped(scene(p.now()), "heer", coast))[0]!.what, "none");
@@ -160,8 +160,8 @@ test("Order and commander change from a second on; choosing what holds already t
   p.apply(showOps(s(), "h", "heer", 7, "small"));
   p.apply(showOps(s(), "h", "heer", 2, "hidden"));
   assert.deepEqual([army().orders!.map((k) => [k.at, k.order]), army().leader!.keys!.map((k) => [k.at, k.show])], [[["eins +5", "closed"]], [["eins +2", "hidden"], ["eins +7", "small"]]]);
-  assert.deepEqual(orderOps(s(), "h", "heer", 3, "loose"), []);
-  p.apply(orderOps(s(), "h", "heer", 5.02, "loose"));
+  assert.deepEqual(orderOps(s(), "h", "heer", 3, "column"), []);
+  p.apply(orderOps(s(), "h", "heer", 5.02, "column"));
   assert.deepEqual(army().orders, []);
   p.studio.apply([{ op: "key", scene: "h", target: "groups/heer/orders", key: { at: "eins +8", order: "closed" } }], "agent");
   assert.throws(() => p.studio.apply([{ op: "move", scene: "h", target: "intents/hin/via/0", by: [1, 1] }, { op: "key", scene: "h", target: "groups/heer/leader/keys", key: { at: "eins +2", show: "large" } }], "agent"), /locked by the owner/);
@@ -225,8 +225,17 @@ test("In Chrome: a click on a man takes the army; it, its way and its order are 
     // Up in the mountains nobody camps: where the men go instead is said before the question, and "Abbrechen" changes nothing.
     const before = JSON.stringify(now());
     const notices = () => p.value<string>("document.querySelector('#notices').innerText");
-    await pull({ x: at.x, y: at.y - 25 }, 0, -230);
-    await p.until("where the men go", async () => /lagern die Männer rund \d+ km neben dem Ort/.test(await notices()));
+    // Where the land gets tight depends on the size of the window: farther and farther up, until there is no room for all.
+    const beside = async () => /lagern die Männer rund \d+ km neben dem Ort/.test(await notices());
+    const asks = () => p.value<boolean>("[...document.querySelectorAll('#inspector button')].some((b) => b.textContent === 'Abbrechen')");
+    for (let up = 80; up <= 260; up += 12) {
+      await pull({ x: at.x, y: at.y - 25 }, 0, -up);
+      await p.until("an answer", async () => (await asks()) || /nichts geändert/.test(await notices()));
+      if (await beside()) break;
+      if (await asks()) await press("Abbrechen");
+      await p.until("the question gone", async () => !(await asks()));
+    }
+    assert.ok(await beside(), "where the men go");
     await press("Abbrechen");
     await p.until("the word gone", async () => !/lagern/.test(await notices()));
     assert.equal(JSON.stringify(now()), before);

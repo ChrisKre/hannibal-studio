@@ -52,7 +52,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 
 - **Shown as blocks, one stands for 1,000 men,** and every block is 0.5 % of the picture's width. Horse are longer blocks, elephants one block with tusks, fewer than 1,000 men one small piece with the number in words, an unknown number a plain slab. [27 Dec][27a] [27 Dec][27c]
 - **Who leads an army on the campaign map is a banner on a pole,** large while the story is about him: every commander has one, with a portrait or, until one is drawn, a letter. The sign on the pole and the shape of the cloth tell the side: an eagle and a square cloth with a fringe for Rome, a disc in a crescent and a cloth with three points for Carthage. Portraits are for Hannibal, both Scipios, Fabius, Marcellus and Hasdrubal. [28 Dec][28m] [29 Dec][29a] [29 Dec][29b]
-- **His men are small, one for 250.** They go in loose bands; a scene can ask for the closed column. The army told about is shown whole, the others small and quiet. [28 Dec][28m]
+- **His men are small, one for 500.** They march as one column, unit behind unit, at a calm pace, and arrive with him; a scene can ask for loose bands or a closed square. The army told about is shown whole, the others small and quiet. [28 Dec][28m], [29 Dec][29march], [22:18][29size]
 - **The map over time shows the commanders** at the place of the last event that has them there in person. [28 Dec][28n]
 - **Men stand beside them there only where a checked fact counts them**, one for 1,000, or for more where land is tight. [29 Dec][29m] [29 Dec][29x]
 - **Nobody stands where nobody can stand,** in trials too: no man, block or boat in the water without something that carries him, camped in high mountains, on a city, or in another unit he does not fight. The studio moves an army to the nearest good land, at most as far as its camp is wide, or refuses the picture; an exception is written down with its reason. [29 Dec][29x]
@@ -60,8 +60,9 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - A realm's colour is strongest at the border and fades inwards. The border is a row of small blocks: closed is firm, gaps are a reading, wide gaps are disputed. Allies are striped. [26 Dec][26c]
 - A city's size shows its historical importance and changes only when a fact says so. The story decides whether it is hidden, visible, named, lit or large, and can never change who holds it. [27 Dec][27a] [28 Dec][28a]
 - A city changes only through an event of the story that names its fact. [28 Dec][28a]
-- Cities sit in the land: large and tall, in the land's colours, with fields, farmsteads and roads around them, on ground in their holder's colour, with a small name. Eight have models of their own; a town that matters to an episode may get one of four general pieces. [28 Dec][28a]
-- All other towns are a few small houses on the ground of their holder's colour. Without a fact about the holder the ground is plain earth. [28 Dec][28j]
+- **Cities stand on their hill, in the land:** a rise of the same rock and grass as the map, walls that follow the coast, houses of one size, the holder's colour in the soil and on the chief roof; also a city that lay flat gets a low rise. Eight have plans of their own; a town that matters to an episode may get one of four general pieces. [29 Dec][29y] [28 Dec][28a]
+- **A city appears, lights up at night, is besieged and burns, and changes hands,** only when the story and a fact need it. [29 Dec][29y]
+- All other towns are a few small houses on the land itself, without a plate, the soil round them in their holder's colour. Without a fact about the holder the soil is plain earth. [29 Dec][29y] [28 Dec][28j]
 - A camp is a bank round its army. [28 Dec][28a]
 - The map shows roads, towns, ports, ships and a mine when the story needs them. What no fact backs is marked as invented. [26 Dec][26c]
 - The story lights the map: a spotlight, fog, and battle scars that stay. [26 Dec][26c]
@@ -164,12 +165,15 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 [29t]: decisions/2026-12.md#29-december-2026-1211-one-sign-per-sentence
 [29m]: decisions/2026-12.md#29-december-2026-1952-the-wide-moments-play-on-the-campaign-map
 [29z]: decisions/2026-12.md#29-december-2026-1909-the-medieval-book-is-the-standard
+[29y]: decisions/2026-12.md#29-december-2026-2121-cities-on-their-hill-in-the-land
 [29x]: decisions/2026-12.md#29-december-2026-1809-nobody-stands-where-nobody-can-stand
 [29v]: decisions/2026-12.md#29-december-2026-1734-what-a-speech-bubble-may-say
 [29u]: decisions/2026-12.md#29-december-2026-1726-carved-stone-and-the-medieval-book
 [29s]: decisions/2026-12.md#29-december-2026-1654-build-the-map-tools-in-a-look-that-can-be-switched
 [29m]: decisions/2026-12.md#29-december-2026-midday-men-beside-their-commander-on-the-map-over-time
 [28n]: decisions/2026-12.md#28-december-2026-2334-commanders-on-the-map-over-time
+[29size]: decisions/2026-12.md#29-december-2026-2218-one-man-stands-for-500
+[29march]: decisions/2026-12.md#29-december-2026-2018-armies-march-as-one-column
 [28m]: decisions/2026-12.md#28-december-2026-2319-the-commander-stands-on-the-map-his-men-are-small-and-go-loose
 [28l]: decisions/2026-12.md#28-december-2026-2131-how-single-men-move-and-which-look-does-what
 [28j]: decisions/2026-12.md#28-december-2026-1953-small-towns-as-a-few-houses

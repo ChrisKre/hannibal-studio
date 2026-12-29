@@ -3,7 +3,7 @@
  * lock it and give it back. Pure: it reads the scene file and makes operations (ops.ts); the page asks the questions.
  */
 import type { Lockable, SceneFile } from "../scene/model.ts";
-import { groupsOf, type Sign } from "../scene/signs.ts";
+import { groupsOf, type Sign } from "../kits/signs/index.ts";
 import { backing, STATING } from "./evidence.ts";
 import { getThing } from "./inspect.ts";
 import type { Op } from "./ops.ts";

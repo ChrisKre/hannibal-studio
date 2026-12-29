@@ -3,10 +3,12 @@
  * what is ink and not a thing: wakes, rings on the water, lead lines, the glow of fires, strikes, arrows, highlights, words.
  * Stills, the pages and the film call it the same way, through drawFrame (frame.ts).
  */
+import { Color } from "three";
 import style from "../../data/block-style.json" with { type: "json" };
 import { type BlockGround, held, TILT } from "../scene/block-ground.ts";
+import { cityScene } from "../kits/cities/index.ts";
 import { clearings, H, sideOf, type Plan, planAt, sizeAt } from "../scene/blocks.ts";
-import { between, borderBlocks, citiesOf, citySides, type CityStand, farmsteads, landUnder, MAP, type Realms, type RealmsInput, realmsOf, stateOf, type Then, thenKey, townParts, townsBetween, townsOf, type TownStand } from "../scene/block-map.ts";
+import { between, borderBlocks, citiesOf, citySides, type CityStand, cityStates, landUnder, MAP, type Realms, type RealmsInput, realmsOf, stateOf, type Then, thenKey, townParts, townsBetween, townsOf, type TownStand } from "../scene/block-map.ts";
 import type { Projection } from "../geo/projection.ts";
 import type { Stage } from "./ground.ts";
 import { type LeaderStand, leaderWide } from "../scene/host.ts";
@@ -14,10 +16,10 @@ import type { Moment, Scene, View } from "../scene/model.ts";
 import { BlockRenderer } from "./blocks.ts";
 import { drawKits } from "../kits/draw.ts";
 import { credit } from "./ground.ts";
-import { look, SIGN_FONTS } from "./sign-look.ts";
-import { drawSigns, type SignShown } from "./signs.ts";
+import { look, SIGN_FONTS } from "../kits/signs/look.ts";
+import { drawSigns, type SignShown } from "../kits/signs/draw.ts";
 import { CAMPAIGN } from "../scene/settings.ts";
-import { onGroup } from "../scene/signs.ts";
+import { onGroup } from "../kits/signs/index.ts";
 
 type Ctx = CanvasRenderingContext2D;
 
@@ -194,9 +196,19 @@ export class BlockView {
     let towns: TownStand[] = [];
     if (this.r.on.map) {
       cities = citiesOf(this.world?.stage.places ?? [], this.r.on, view, this.sides(m), m.cities);
-      plan.camps.parts.push(...cities.flatMap((c) => farmsteads(this.r.on, c)));
+      const input = this.world?.realms[m.realms?.campaign ?? CAMPAIGN];
+      const states = input ? cityStates(input, m.realms?.then ?? { year: 218 }, m.realms?.from) : {};
+      const fires = m.marks.filter((q) => (q.element === "fire" || q.element === "blaze") && q.alpha > 0.02);
+      const top = (s: string) => (style.sides as Record<string, { top: string }>)[s]!.top;
+      for (const c of cities) {
+        // A fire of the scene that stands in a city sets it alight, as it does a camp.
+        Object.assign(c, states[c.id], { burn: Math.max(0, ...fires.filter((f) => Math.hypot(f.x - c.x, f.y - c.y) < c.reach).map((f) => f.alpha)) });
+        cityScene(plan.camps, c, this.r.on, m.t, c.by ? top(c.by) : null);
+      }
       towns = this.towns(m, view, cities);
-      plan.camps.parts.push(...towns.flatMap((t) => townParts(this.r.on, t, (s) => (style.sides as Record<string, { top: string }>)[s]!.top)));
+      const earth = new Color(MAP.town.ground);
+      this.r.townGround(towns.map((t) => ({ x: t.x, y: t.y, r: 0.52 * t.wide, shown: t.shown, colour: t.side ? earth.clone().lerp(new Color(top(t.side)), t.tint) : earth })));
+      plan.camps.parts.push(...towns.flatMap((t) => townParts(this.r.on, t)));
       this.r.realms(realms, m.realms?.alpha);
       const up = m.realms?.alpha ?? 0;
       if (realms && up > 0.02) plan.blocks.push(...borderBlocks(realms, this.r.on, view, sideOf).map((b) => ({ ...b, H: b.H * up })));

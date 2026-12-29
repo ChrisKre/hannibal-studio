@@ -10,7 +10,8 @@ import { forward, type Projection } from "../geo/projection.ts";
 import { type BlockGround, distance, type Footing } from "./block-ground.ts";
 import type { Part } from "./block-camps.ts";
 import { type Block, H } from "./blocks.ts";
-import type { CityLook, View } from "./model.ts";
+import { cityMiddle } from "../kits/cities/index.ts";
+import type { CityLook, Pair, View } from "./model.ts";
 import { CITIES, REALMS } from "./settings.ts";
 
 export const MAP = style.campaign;
@@ -160,9 +161,10 @@ export interface CityStand {
   rank: number;
   /** Its number in the list, for what is scattered around it. */
   seed: number;
+  /** Where the gazetteer has it, and the middle of its model, which moves aside where the sea would cut the model off. */
+  spot: Pair;
   x: number;
   y: number;
-  z: number;
   /** How wide a city of the first size is drawn at its scale, and how far its own walls reach from its middle, in metres. */
   wide: number;
   reach: number;
@@ -170,9 +172,29 @@ export interface CityStand {
   shown: number;
   named: number;
   lit: number;
+  /** Who held it before, and how far the new holder's colour has come, 0 to 1; both absent while nothing changes. */
+  was?: string | null;
+  turn?: number;
+  /** How far siege lines stand round it, by the story's events, and whose they are; how much of it burns, by the scene's fires. */
+  siege?: number;
+  by?: string | null;
+  burn?: number;
 }
 /** Whose colour each city carries; null: a holder the block style has no colour for yet (docs/features/campaign-map/proposal.md). */
 export const citySides = (input: RealmsInput, s: State): Record<string, string | null> => Object.fromEntries(CITIES.map((c) => [c.id, input.file.sides[s.places[c.id]?.holder ?? ""] ?? null]));
+/** What the story's events say of each city, on its way from one moment to the next (`u` from 0 to 1): a new holder, a siege. */
+export function cityStates(input: RealmsInput, then: Then, from?: { then: Then; u: number }): Record<string, Pick<CityStand, "was" | "turn" | "siege" | "by">> {
+  const now = stateOf(input, then);
+  const was = from && from.u < 1 ? stateOf(input, from.then) : now;
+  const [a, b] = [citySides(input, was), citySides(input, now)];
+  const u = from?.u ?? 1;
+  return Object.fromEntries(CITIES.map(({ id }) => {
+    const [p, q] = [was.places[id], now.places[id]];
+    const siege = (p?.besieged ? 1 - u : 0) + (q?.besieged ? u : 0);
+    const by = input.file.sides[(q?.besieged ? q.by : p?.by) ?? ""] ?? null;
+    return [id, { ...(a[id] === b[id] ? {} : { was: a[id]!, turn: u }), ...(siege > 0 ? { siege, by } : {}) }];
+  }));
+}
 /** The cities the viewer sees in this view, largest share first: a city keeps its share of the picture. */
 export function citiesOf(places: readonly { id: string; label: string; x: number; y: number }[], on: Footing, v: View, sides: Record<string, string | null>, looks: Record<string, CityLook> = {}): CityStand[] {
   return CITIES.flatMap((c, seed) => {
@@ -180,7 +202,8 @@ export function citiesOf(places: readonly { id: string; label: string; x: number
     const [shown, named, lit, large] = looks[c.id] ?? [1, 1, 0, 0];
     if (!p || shown < 0.02) return [];
     const wide = v.mpu * 1280 * MAP.city_width * MAP.city_ranks[c.rank - 1]! * (1 + (MAP.city_large - 1) * large);
-    return [{ id: c.id, label: p.label, rank: c.rank, seed, x: p.x, y: p.y, z: on.height(p.x, p.y), wide, reach: (wide * c.reach) / CITY_WIDE, side: sides[c.id] ?? null, shown, named, lit }];
+    const { x, y } = cityMiddle({ id: c.id, rank: c.rank, spot: [p.x, p.y], wide }, on);
+    return [{ id: c.id, label: p.label, rank: c.rank, seed, spot: [p.x, p.y], x, y, wide, reach: (wide * c.reach) / CITY_WIDE, side: sides[c.id] ?? null, shown, named, lit }];
   });
 }
 
@@ -235,55 +258,24 @@ export function townsBetween(a: readonly TownStand[], b: readonly TownStand[], u
   ];
 }
 
-const mixed = (a: string, b: string, u: number) => "#" + [1, 3, 5].map((i) => Math.round(Number.parseInt(a.slice(i, i + 2), 16) * (1 - u) + Number.parseInt(b.slice(i, i + 2), 16) * u).toString(16).padStart(2, "0")).join("");
-/** A few houses on a low round ground in the holder's colour. Which houses stand where is invented, the same for a town each time. */
-export function townParts(on: Footing, t: TownStand, colourOf: (side: string) => string): Part[] {
+/** The houses of a small town, on the land itself; the ground under them is coloured by src/web/blocks.ts. Which stand where is invented, the same for a town each time. */
+export function townParts(on: Footing, t: TownStand): Part[] {
   const T = MAP.town;
   const seed = [...t.id].reduce((n, c) => (n * 31 + c.charCodeAt(0)) % 9973, 7);
   const m = (t.wide / 19) * t.shown;
   const up = m * T.tall;
   const out: Part[] = [];
-  const ground = t.side ? mixed(T.ground, colourOf(t.side), t.tint) : T.ground;
-  // Two five-sided plates, one turned against the other, make it round; they reach into the slope below.
-  for (const h of [0, Math.PI / 5]) out.push({ shape: "pole", x: t.x, y: t.y, z: t.z - 1.1 * up, h, L: 21 * m, H: 4 * up, W: 21 * m, colour: ground, shade: t.side ? 1.15 + 0.65 * t.tint : 1.15 });
-  const n = 5 + Math.floor(3 * H(1, seed));
-  for (let i = 0; i < n; i++) {
-    const a = (i / (n - 1)) * 2 * Math.PI + 0.7 * H(i, seed + 1);
-    const r = i ? 4.7 + 1.1 * H(i, seed + 2) : 0;
-    const [x, y] = [t.x + Math.cos(a) * r * m, t.y + Math.sin(a) * r * m];
-    const [L, W, high] = [3 + 0.9 * H(i, seed + 3), 2.2 + 0.5 * H(i, seed + 4), 2.2 + H(i, seed + 5) + (i ? 0 : 2)];
-    const h = a + 0.8 * H(i, seed + 6);
-    const foot = t.z + 0.9 * up;
-    out.push({ shape: "box", x, y, z: foot + (high / 2) * up, h, L: L * m, H: high * up, W: W * m, colour: T.wall, shade: 1.2 + 0.35 * H(i, seed + 7) });
-    out.push({ shape: "tent", x, y, z: foot + high * up, h, L: 1.15 * L * m, H: 1.6 * up, W: 1.25 * W * m, colour: T.roofs[H(i, seed + 8) < 0.65 ? 0 : 1]!, shade: 1.15 + 0.35 * H(i, seed + 9) });
-  }
-  return out;
-}
-
-/**
- * The farmsteads around a city: a few houses among its fields, which the ground itself is coloured with (src/web/blocks.ts).
- * All invented (docs/features/map-and-terrain/formats.md, "What no fact backs"). They thin out towards the water and on
- * slopes, so that none comes or goes at once while the camera moves.
- */
-export function farmsteads(on: Footing, c: CityStand): Part[] {
-  const out: Part[] = [];
-  const r = c.reach;
-  for (let i = 0; i < 9; i++) {
-    const a = ((i + 0.7 * H(i, c.seed + 60)) / 9) * 2 * Math.PI;
-    const d = (1.65 + 0.75 * H(i, c.seed + 61)) * r;
-    const [x, y] = [c.x + Math.cos(a) * d, c.y + Math.sin(a) * d];
-    const e = 0.25 * r;
-    const steep = Math.hypot(on.height(x + e, y) - on.height(x - e, y), on.height(x, y + e) - on.height(x, y - e)) / (2 * e);
-    const k = Math.min(1, Math.max(0, on.shore(x, y) / r - 0.15) / 0.15) * Math.min(1, Math.max(0, 0.5 - steep) / 0.2) * c.shown;
-    if (k < 0.05) continue;
-    const s = 0.2 * r * k * (0.85 + 0.4 * H(i, c.seed + 62));
-    for (const [u, v, l] of i % 3 ? [[0, 0, 1]] as const : [[0, 0, 1], [0.95, 0.5, 0.7]] as const) {
-      const [px, py] = [x + u * s, y + v * s];
-      const h = 1.4 * H(i, c.seed + 63);
-      const z = on.height(px, py);
-      out.push({ shape: "box", x: px, y: py, z: z + 0.2 * s * l, h, L: s * l, H: 0.8 * s * l, W: 0.7 * s * l, colour: "#7d705a", shade: 0.95 });
-      out.push({ shape: "tent", x: px, y: py, z: z + 0.6 * s * l, h, L: 1.12 * s * l, H: 0.42 * s * l, W: 0.86 * s * l, colour: "#6e4635", shade: 0.8 + 0.3 * H(i, c.seed + 64) });
-    }
+  for (let i = 0; i < 11; i++) {
+    const a = i * 2.4 + H(i, seed);
+    const r = 2.05 * Math.sqrt(i) * (0.9 + 0.3 * H(i, seed + 2));
+    const [x, y] = [t.x + Math.cos(a) * r * m * 1.1, t.y + Math.sin(a) * r * m];
+    // A house shrinks towards the water, so that none comes or goes at once while the camera moves; the first one always stands.
+    const w = i ? Math.min(1, Math.max(0, on.shore(x, y) / m - 1) / 0.6) : 1;
+    if (w < 0.05) continue;
+    const [L, W, high] = [(2.1 + 0.8 * H(i, seed + 3)) * w, (1.5 + 0.4 * H(i, seed + 4)) * w, (1.3 + 0.7 * H(i, seed + 5) + (i ? 0 : 1.4)) * w];
+    const [h, z] = [1.6 * H(i, seed + 6), on.height(x, y)];
+    out.push({ shape: "box", x, y, z: z + (high / 2 - 0.6) * up, h, L: L * m, H: (high + 1.2) * up, W: W * m, colour: T.wall, shade: 1.15 + 0.4 * H(i, seed + 7) });
+    out.push({ shape: "tent", x, y, z: z + high * up, h, L: 1.16 * L * m, H: 0.9 * w * up, W: 1.24 * W * m, colour: T.roofs[Math.floor(T.roofs.length * H(i, seed + 8))]!, shade: 1.1 + 0.5 * H(i, seed + 9) });
   }
   return out;
 }

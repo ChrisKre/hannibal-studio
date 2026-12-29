@@ -121,7 +121,7 @@ The owner's rule (7 December 2026): whatever the map shows that no fact backs is
 | Realms: how sure an edge is | Chosen per stretch of border (`edge`): firm (a closed row of border blocks) only where a fact names the line (the Ebro treaty); a reading has gaps, a dispute wide gaps | `edge` of each piece in `data/map/realms/hannibal.json` |
 | Realms: borders along rivers | Snapped to **today's** drawn river of the stage, so border and river agree; where the stage draws no river (small or dammed stretches) the line runs straight between its guide points | `follows: "river"` in `data/map/borders.json` |
 | Small towns: that they stood there, and who held them | The town: its row in [Roads, ports and towns](#roads-ports-and-towns-of-218-bc) or the event that names it. The holder: only where a fact says so, else plain earth. Each stands from the beginning of the story, also where the fact that names it is later | `towns` in `data/map/realms/hannibal.json` |
-| Small towns: number, place and shape of the houses, the round ground | **Invented** | `townParts` in `src/scene/block-map.ts` |
+| Small towns: number, place and shape of the houses, the coloured soil | **Invented** | `townParts` in `src/scene/block-map.ts` |
 | Realms: town lands (the Po colonies, Massalia) | **Invented** size: a round of 15 or 25 km stands for a town's land | `round` in `data/map/realms/hannibal.json` |
 | The lands that went over to Hannibal after Cannae (Capua's land, Samnium with the Hirpini, Lucania, Bruttium), and the two Numidian kingdoms | **A reading**: Livy (22.61) names peoples and no borders; Hoyos says only which kingdom lay east and which west. Towns inside that stayed with Rome are not shown | `why` of each area in `data/map/realms/hannibal.json` |
 | Realm borders of blocks, their number and height | Decoration of the block style | [renderer](../renderer/README.md#the-campaign-map) |
@@ -134,7 +134,8 @@ The owner's rule (7 December 2026): whatever the map shows that no fact backs is
 | The campaign stage's sea where the dataset has no tile | Taken as sea at height 0, as the dataset's readme says | [The campaign stage](#the-campaign-stage), `sea` in the stage file |
 | The crossing of the Rhône and Hanno's crossing | Reckoned by the studio from Polybius's distances; no source names a place | [The crossing stage](#the-crossing-stage), `marks` |
 | The ground's colours (meadow, rock, the tint by height) | Chosen. They claim nothing about what grew there | [Style guide](../../style.md), `data/block-style.json` |
-| Fields, farmsteads and roads close around a city | **Invented**, scattered by each city's number. The roads are no known roads | [campaign map](../campaign-map/README.md#cities) |
+| Cities: hill, walls, houses, temples, harbour, the posts of a siege | **Invented.** The city stands far larger than life, so its middle may lie inland of its true spot | `data/city-plans.json`, `src/kits/cities/index.ts` |
+| Fields and roads close around a city | **Invented**, scattered by each city's number. The roads are no known roads | [campaign map](../campaign-map/README.md#cities) |
 | Woods and groves | **Invented**, placed by noise. Open: [#145](https://github.com/ChrisKre/hannibal-studio/issues/145) | [renderer](../renderer/README.md#what-no-fact-backs) |
 | Ink edges, the grain of rock and grass, leaves, dark hollows, heights raised | Decoration; the heights are raised so that hills read ([style guide](../../style.md)) | [renderer](../renderer/README.md#what-no-fact-backs) |
 | The light: day, evening, golden hour, the sun in the west | Chosen mood. No fact gives an hour, except where a scene's night rests on one. Open: [#146](https://github.com/ChrisKre/hannibal-studio/issues/146) | `light` in `data/block-style.json` |

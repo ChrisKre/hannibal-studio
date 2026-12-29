@@ -99,6 +99,7 @@ An event may say what it changes about a place or an area of the campaign map (`
 ```json
 "changes": [
   { "place": "capua", "holder": "carthage", "facts": ["capua-treaty"] },
+  { "place": "saguntum", "besieged": true, "by": "carthage", "facts": ["FACT"] },
   { "area": "lucania", "holder": "carthage", "kind": "allied", "facts": ["livy-peoples-who-went-over"] }
 ]
 ```
@@ -107,6 +108,7 @@ An event may say what it changes about a place or an area of the campaign map (`
 |---|---|
 | Each change names one `place` (an entity) or one `area` (`data/map/realms/`), once per event, and says at least one of `holder`, `kind` (`ruled`, `allied`: the land of an ally) and `besieged`. What it leaves out stays; a new holder ends a siege | yes |
 | `holder` is a key of the realm file's `sides`, or a place that stands for itself (`syracuse`) | yes |
+| `by`: who besieges; only with `"besieged": true`, and another side than the holder. Without it the city has no ring | yes |
 | `facts`: the facts that say so. They exist | yes; whether they say it is the verifier's |
 | A change to what already was is a warning | yes |
 | `begins` on a place entity, or on an area, says how it stood before: `{ "holder", "kind", "facts" }`, or `assume` with the reason where no fact says it. An area without `begins` has no holder until an event gives it one | yes |

@@ -2,9 +2,11 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import type { Footing } from "../src/scene/block-ground.ts";
-import { citiesOf, farmsteads, MAP, type RealmsInput, townParts, townsBetween, townsOf } from "../src/scene/block-map.ts";
+import type { Camps } from "../src/scene/block-camps.ts";
+import { citiesOf, type CityStand, cityStates, MAP, type RealmsInput, townParts, townsBetween, townsOf } from "../src/scene/block-map.ts";
 import { momentOf, resolve, type SceneFile, type Script } from "../src/scene/model.ts";
-import { CITIES, CITY_IDS } from "../src/scene/settings.ts";
+import { cityLand, cityPieces, cityScene, growing, standsUp } from "../src/kits/cities/index.ts";
+import { CITIES, CITY_IDS, CITY_PLANS } from "../src/scene/settings.ts";
 
 const script: Script = { title: "Invented", beats: [
   { id: "eins", text: "Ein zwei drei vier fünf sechs.", see: "The map" },
@@ -43,14 +45,109 @@ test("Cities: a city without a model, an unknown word and an empty change are re
   assert.throws(() => scene([{ at: "zwei", show: { rome: "lit" } }, { at: "eins", show: { rome: "named" } }]), /before the change above/);
 });
 
-test("Cities: farmsteads stand outside the walls and on dry, level land, and go with their city", () => {
-  const rome = citiesOf(places, flat, view, {})[0]!;
-  const farms = farmsteads(flat, rome);
-  assert.ok(farms.length > 10);
-  assert.ok(farms.every((p) => Math.hypot(p.x - rome.x, p.y - rome.y) > 1.4 * rome.reach));
-  assert.equal(farmsteads({ ...flat, shore: () => 0 }, rome).length, 0);
-  assert.equal(farmsteads({ ...flat, height: (x) => x }, rome).length, 0);
-  assert.equal(farmsteads(flat, { ...rome, shown: 0 }).length, 0);
+/** Land west of a straight coast that runs north, with its hills. */
+const coast: Footing = { height: (x, y) => 300 + 200 * Math.sin(x / 9000) * Math.cos(y / 7000), shore: (x) => 20000 - x, map: true };
+const standAt = (id: string, on: Footing, mpu = 1000) => citiesOf([{ id, label: id, x: 0, y: 0 }], on, { ...view, mpu }, {})[0]!;
+
+test("Cities: every one has a plan, and stands on its spot where nothing is in the way", () => {
+  assert.deepEqual(Object.keys(CITY_PLANS).sort(), [...CITY_IDS].sort());
+  for (const id of CITY_IDS) {
+    const c = standAt(id, flat);
+    assert.deepEqual([c.x, c.y], [0, 0]);
+    const b = cityLand(c, flat);
+    // The land rises under it and is the stage's own again beyond it.
+    assert.ok(b.height(0, 0) > 100 + b.up, id);
+    assert.equal(b.height(30, 30), 100);
+    assert.equal(b.height(0, 0, 0), 100);
+  }
+});
+
+test("Cities: walls, houses and temples stand on land, houses inside the walls or clear of them", () => {
+  for (const id of CITY_IDS) for (const mpu of [600, 1000, 1900]) {
+    const c = standAt(id, coast, mpu);
+    const b = cityLand(c, coast);
+    const pieces = cityPieces(b);
+    assert.ok(pieces.length > 100, `${id}: ${pieces.length} pieces`);
+    const wet = pieces.filter((p) => p.level === undefined && coast.shore(b.x + p.x * b.k, 0) < 0);
+    assert.equal(wet.length, 0, `${id} at ${mpu}`);
+    assert.equal(pieces.filter((p) => p.shape === "roof" && p.own).length, 1);
+    for (const p of pieces.filter((q) => q.shape === "cone")) assert.ok(Math.abs(b.out(p.x, p.y) - 1.035) > 0.08, id);
+  }
+  assert.deepEqual(cityPieces(cityLand(standAt(CITY_IDS[0]!, coast), coast)), cityPieces(cityLand(standAt(CITY_IDS[0]!, { ...coast }), { ...coast })));
+});
+
+test("Cities: while the camera comes nearer nothing jumps", () => {
+  // A bay behind a narrow neck of land, which cuts a city in two at some sizes.
+  const bay: Footing = { ...coast, shore: (x, y) => Math.min(20000 - x, Math.hypot(x + 26000, y - 9000) - 11000) };
+  for (const id of CITY_IDS) {
+    let was: number[] | null = null;
+    for (let mpu = 1900; mpu > 300; mpu *= 0.99) {
+      const c = standAt(id, bay, mpu);
+      const b = cityLand(c, bay);
+      const now = [b.x / mpu, b.y / mpu, ...Array.from({ length: 48 }, (_, i) => (b.radius((i / 48) * 2 * Math.PI) * b.k) / mpu)];
+      // In units of a picture 1,280 wide.
+      if (was) assert.ok(now.every((v, i) => Math.abs(v - was![i]!) < 1.5), `${id} at ${mpu}`);
+      was = now;
+    }
+  }
+});
+
+test("Cities: one appears by rising land first, then from its middle to its walls", () => {
+  assert.deepEqual([growing(0), growing(1)], [{ rise: 0, built: 0 }, { rise: 1, built: 1 }]);
+  const half = growing(0.45);
+  assert.equal(half.rise, 1);
+  assert.ok(standsUp(0, half.built) > 0.9);
+  assert.equal(standsUp(0.9, half.built), 0);
+  assert.ok(Math.abs(standsUp(1.02, 1) - 1) < 1e-9);
+});
+
+const camps = (): Camps => ({ parts: [], soil: [], flames: [], smoke: [], glows: [] });
+test("Cities: siege lines stand round a city, on land; fire only where the scene has one", () => {
+  const c = standAt("capua", coast);
+  const drawn = (o: Partial<CityStand>, t = 1) => {
+    const out = camps();
+    cityScene(out, { ...c, ...o }, coast, t, "#ff0000");
+    return out;
+  };
+  const calm = drawn({});
+  assert.deepEqual([calm.parts.length, calm.flames.length], [0, 0]);
+  assert.ok(calm.smoke.length > 0);
+  const lines = drawn({ siege: 1 }).parts;
+  assert.ok(lines.length > 100);
+  assert.ok(lines.some((p) => p.colour === "#ff0000"));
+  const b = cityLand(c, coast);
+  for (const p of lines) {
+    assert.ok(coast.shore(p.x, p.y) > 0);
+    assert.ok(b.out((p.x - b.x) / b.k, (p.y - b.y) / b.k) > 1.2);
+  }
+  assert.ok(drawn({ siege: 0.5 }).parts.length < 0.6 * lines.length);
+  const fire = drawn({ burn: 1 });
+  assert.ok(fire.flames.length > 20);
+  assert.deepEqual(fire, drawn({ burn: 1 }));
+  assert.notDeepEqual(fire, drawn({ burn: 1 }, 2));
+});
+
+test("Cities: their holder, the change to a new one and a siege come from the story's events", () => {
+  const story = {
+    file: { campaign: "toy", sides: { rome: "rome", carthage: "carthage" }, areas: [] },
+    borders: { lines: [] },
+    world: {
+      places: { capua: { name: "Capua", begins: { holder: "rome", facts: ["f"] } } },
+      steps: [
+        { id: "over", facts: [], changes: [{ place: "capua", holder: "carthage", facts: ["f"] }] },
+        { id: "ringed", facts: [], changes: [{ place: "capua", besieged: true, by: "rome", facts: ["f"] }] },
+        { id: "falls", facts: [], changes: [{ place: "capua", holder: "rome", facts: ["f"] }] },
+      ],
+    },
+  } as unknown as RealmsInput;
+  const of = (after: string | null, from?: { then: { after: string | null }; u: number }) => cityStates(story, { after }, from).capua;
+  assert.deepEqual(of("over"), {});
+  assert.deepEqual(of("over", { then: { after: null }, u: 0.25 }), { was: "rome", turn: 0.25 });
+  assert.deepEqual(of("ringed"), { siege: 1, by: "rome" });
+  assert.deepEqual(of("ringed", { then: { after: "over" }, u: 0.25 }), { siege: 0.25, by: "rome" });
+  // The city falls: its lines go while the new holder's colour comes.
+  assert.deepEqual(of("falls", { then: { after: "ringed" }, u: 0.75 }), { was: "carthage", turn: 0.75, siege: 0.25, by: "rome" });
+  assert.deepEqual(of("falls"), {});
 });
 
 // Two towns 100 km apart, a third right beside the first; "beta" is founded by the second event.
@@ -79,7 +176,10 @@ test("Towns: a change of holder goes softly, and the houses are the same each ti
   const half = (u: number) => townsBetween(a, b, u).map((t) => [t.id, t.side, t.tint, t.shown]);
   assert.deepEqual(half(0.25), [["alpha", "rome", 0.5, 1], ["beta", null, 1, 0.25]]);
   assert.deepEqual(half(0.75), [["alpha", "carthage", 0.5, 1], ["beta", null, 1, 0.75]]);
-  const parts = townParts(flat, a[0]!, () => "#ff0000");
-  assert.ok(parts.length >= 12);
-  assert.deepEqual(parts, townParts(flat, a[0]!, () => "#ff0000"));
+  const parts = townParts(flat, a[0]!);
+  assert.equal(parts.length, 22);
+  assert.deepEqual(parts, townParts(flat, a[0]!));
+  // Beside the water only the houses on land are left.
+  const few = townParts({ ...flat, shore: (x) => a[0]!.x - x }, a[0]!);
+  assert.ok(few.length > 2 && few.length < 22);
 });

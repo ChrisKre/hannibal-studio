@@ -8,7 +8,9 @@ Made on 27 December 2026 from commit `592aabe`, in the cloud container.
 | Which areas hold follows the year | The same tests | ✔ |
 | One empire has one colour | `tests/block-style.test.ts` | ✔ |
 | Cities keep their share of the picture and carry the colour of who holds them that year | `tests/blocks.test.ts` | ✔ |
-| A scene hides, shows, names, lights and enlarges a city and cannot say who holds it; farmsteads keep off walls, water and slopes | `tests/cities.test.ts` (28 Dec) | ✔ |
+| A scene hides, shows, names, lights and enlarges a city and cannot say who holds it | `tests/cities.test.ts` (28 Dec) | ✔ |
+| Walls and houses keep off the water; a city grows, burns, is ringed and changes hands from the scene and the events | `tests/cities.test.ts` (29 Dec) | ✔ |
+| A siege names who besieges, never the holder | `tests/world.test.ts` (29 Dec) | ✔ |
 | One block is 1,000 men and 0.5 % of the picture; a number without a fact is refused | `tests/counts.test.ts` | ✔ |
 | Spotlight and a change of year run over their seconds | `tests/realm-motion.test.ts` | ✔ |
 | A realm that gains ground (`grows`) is drawn | The code refuses it: "blocks draw no grows yet" | ✘ not built |
@@ -16,6 +18,8 @@ Made on 27 December 2026 from commit `592aabe`, in the cloud container.
 40 of 40 tests passed in 17 seconds.
 
 **The pictures are older than this page.** The two from the studio are from 28 December (`npm run scene -- stills rhone-uebergang-karte 54 75`). Movement, life, light and the eight cities were drawn on 26 December with the kit in `scratch/blocks/campaign/`; they show what is decided, not what the studio draws. Clips: project files, `map-depth/campaign/` and `map-depth/cities/`; the private canvas is ["Campaign map in blocks"](https://claude.ai/artifact/8SZNAjYRCdiTvXPLcHMBtu).
+
+**The cities on their hills** (`eight-cities.jpg`, `cities-in-the-land.jpg`: above before, below after; `city-animations.jpg`) are drawn by the studio's renderer on 29 December, [made again like this](../../../../scratch/city-pictures/README.md). While the camera comes nearer in steps of 1.5 %, no wall of a city moves more than 1.8 pixels in a picture 1,920 wide, between 350 and 2,400 km (`zoom.ts` there).
 
 **Measured on 26 December with the kit:** 2 to 3 seconds a picture at 1280 × 720 without a graphics card, three running at once.
 
@@ -42,7 +46,9 @@ npm run map -- build campaign                       # about 7 minutes, needs the
 npm run map -- stills campaign --realms 218
 ```
 
-Make it again when `src/scene/block-map.ts`, `src/scene/counts.ts`, `src/web/block-cities.ts`, `src/map/realms.ts` or the files in `data/map/realms/` change.
+Make it again when `src/scene/block-map.ts`, `src/scene/counts.ts`, `src/kits/cities/draw.ts`, `src/map/realms.ts` or the files in `data/map/realms/` change.
+
+`column.jpg` (29 December, 1 figure = 500 men): `npm run scene -- stills rhone-uebergang-karte 121`, cropped. How the column goes: `node --test tests/host.test.ts`.
 
 `army-and-commander.jpg` (29 December, 1 figure = 250 men): `npm run scene -- stills rhone-uebergang-karte 92 104`, and second 105 with `"orders": [{ "at": "auf-dem-fluss", "order": "closed" }]` on the group `heer` of a copy; the last two pictures are a throw-away scene with made-up armies, seen from about 600 km. The cloths are `data/portraits/*-banner.webp`. That nobody jumps or stands in the sea: `node --test tests/host.test.ts` (4 seconds). On the real map the fastest men of the loose army go for a moment at about nine times its pace in shares of the picture (second 129, while the camera comes nearer at the Rhône); 6 of 408 men do.
 

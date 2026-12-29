@@ -9,6 +9,7 @@ import type { Bends } from "../scene/lead.ts";
 import type { Group } from "../scene/model.ts";
 import { GERMAN } from "../scene/settings.ts";
 import { KIT_NAMES } from "../kits/index.ts";
+export { SIGN } from "../kits/signs/elements.ts";
 
 /** One of it, and several. */
 const WHAT: Record<string, [string, string]> = {
@@ -43,7 +44,7 @@ export const DEED: Record<Deed["do"], string> = { stand: "halten", land: "landen
 /** How several units take the bends of their way (src/scene/lead.ts). */
 export const BEND: Record<Bends, string> = { wheel: "als Reihe schwenken", file: "hintereinander", front: "Front behalten", each: "jede für sich" };
 /** How an army goes and camps on the campaign map, and how large its commander stands there (src/scene/host.ts). */
-export const ORDER: Record<Order, string> = { loose: "lose Scharen", closed: "geschlossen" };
+export const ORDER: Record<Order, string> = { column: "in einer Kolonne", loose: "lose Scharen", closed: "geschlossen" };
 export const SHOW: Record<LeaderKey["show"], string> = { large: "groß", small: "klein", hidden: "nicht zu sehen" };
 /** An army's number in words. */
 export function countOf(k: Men): string {
@@ -60,8 +61,6 @@ export const MOODS: Record<string, string> = { danger: "Gefahr", relief: "Aufatm
 export const LIGHT: Record<string, string> = { day: "Tag", evening: "Abend", golden: "goldene Stunde", night: "Nacht" };
 /** How troops are drawn close up. */
 export const TROOP_LOOKS: Record<string, string> = { blocks: "Blöcke", mass: "lebende Masse", men: "echte Männer" };
-/** The signs of the campaign map (src/scene/signs.ts). */
-export const SIGN: Record<string, string> = { region: "Land", word: "Wort", intro: "Vorstellung", number: "Zahl", source: "Quelle", speech: "Sprechblase", thought: "Gedanke", question: "Frage", letter: "Brief", plan: "Geplanter Weg", race: "Vorsprung" };
 /** What a group is told to do (src/scene/intents.ts). */
 export const TOLD: Record<string, string> = { march: "Marsch", cross: "Übersetzen", attack: "Angriff", retreat: "Rückzug", hold: "Halt", camp: "Lagern" };
 export const placeName = words;

@@ -13,8 +13,8 @@ import type { Camps, Part, Puff, Soil } from "../scene/block-camps.ts";
 import { type Block, H, type Plan, type Portrait, type Prop } from "../scene/blocks.ts";
 import { Banners } from "./banners.ts";
 import { CITY_IDS, REALMS } from "../scene/settings.ts";
-import { CITY_WIDE, type CityStand, MAP, type Realms } from "../scene/block-map.ts";
-import { cityShape } from "./block-cities.ts";
+import { type CityStand, MAP, type Realms } from "../scene/block-map.ts";
+import { CityModels, HOLES, holeUniforms } from "../kits/cities/draw.ts";
 import type { Troops, View } from "../scene/model.ts";
 import { fbm, hash } from "./ground-shapes.ts";
 import { TRODDEN } from "../scene/dust.ts";
@@ -127,6 +127,8 @@ c=mix(A,c,smoothstep(-2.,3.,d+5.*(n1(w/2.)-.5)));}diffuseColor.rgb=c*1.55;}`;
 /** Cities whose land the ground colours: fields and roads around them, and the holder's colour at their walls (#521). tw: place,
  * reach, how far shown; tc: the holder's colour and the city's own number. Fields and roads are invented. */
 const TOWNS = CITY_IDS.length;
+/** Small towns whose ground the map colours. */
+const SMALL_TOWNS = 64;
 const SIDE_COLOURS: Record<string, { top: string }> = style.sides;
 /** The campaign map's ground, per pixel, in km. gt: km to the coast (R, 100 m a step, 128 is the edge), wood (G), km to the
  * nearest river line (B) and the river's size (A). rt: the realms (src/scene/block-map.ts). px: km of one layout unit. On a close view, under 460 km wide,
@@ -135,9 +137,9 @@ const MAP_FS = `uniform sampler2D rt;uniform float px,ra;uniform vec3 cC,cR;
 vec3 land(vec2 w,float wood){float n=fb(w/5.),b=fb(w/16.+3.),l=fb(w/50.+9.);vec3 c=mix(vec3(.112,.104,.056),vec3(.060,.070,.036),max(smoothstep(.36,.62,l),wood*.8));
 c*=.55+.5*n+.35*b;c*=.88+.24*n1(w*.9);return mix(c,vec3(.15,.12,.08),smoothstep(.52,.72,fb(w/33.+20.))*.6);}
 float stripes(vec2 k,float p){return step(.5,fract((k.x+k.y)/p));}
-uniform vec4 tw[${TOWNS}],tc[${TOWNS}];
+uniform vec4 tw[${TOWNS}],tc[${TOWNS}];uniform float tl[${TOWNS}];uniform vec4 tn[${SMALL_TOWNS}];uniform vec3 tk[${SMALL_TOWNS}];float inCity;
 float h2(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
-vec3 towns(vec3 c,vec2 w,float steep){for(int i=0;i<${TOWNS};i++){vec4 o=tw[i];if(o.w<.01)continue;vec2 q=(w-o.xy)/o.z;float R=length(q);if(R>3.)continue;
+vec3 towns(vec3 c,vec2 w,float steep){inCity=0.;for(int i=0;i<${TOWNS};i++){vec4 o=tw[i];if(o.w<.01)continue;vec2 q=(w-o.xy)/o.z;float R=length(q);if(R>3.)continue;
 float s=tc[i].a,n=fb(q*7.+s*9.),flat_=(1.-smoothstep(.10,.22,steep))*o.w;
 vec2 g=q*1.15+s*3.7+.35*vec2(fb(q*1.3+s),fb(q*1.3+s+5.)),b=floor(g);float t=1.57*h2(b+s);vec2 f=mat2(cos(t),sin(t),-sin(t),cos(t))*q*vec2(1.,1.)*mix(4.2,5.6,h2(b+3.)),id=floor(f*vec2(1.,1.7)),e=fract(f*vec2(1.,1.7));
 float p=h2(id+b*7.+s),k=h2(id*1.7+b+s+2.),in_=step(p,.72*(1.-smoothstep(1.5,2.75,R+.6*(n-.5))))*smoothstep(1.02,1.12,R)*smoothstep(0.,.07,min(min(e.x,1.-e.x),min(e.y,1.-e.y)));
@@ -145,7 +147,10 @@ vec3 F=k<.3?vec3(.150,.116,.052):k<.55?vec3(.082,.088,.036):k<.8?vec3(.058,.076,
 c=mix(c,F,in_*flat_*.8);
 for(int j=0;j<3;j++){float A=6.283*(float(j)+.75*h2(vec2(s*5.,float(j))))/3.+.30*sin(R*2.1+s*9.+float(j));float a=atan(q.y,q.x)-A;a=abs(atan(sin(a),cos(a)))*R;
 c=mix(c,vec3(.185,.150,.100)*(.75+.5*n),(1.-smoothstep(.022,.045,a+.02*(n-.5)))*(1.-smoothstep(2.,2.9,R))*o.w*.85);}
-float l=dot(c,vec3(.3,.59,.11));c=mix(c,tc[i].rgb*(.5+3.6*l),(1.-smoothstep(1.05,1.55,R+.45*(n-.5)))*o.w*.82);}return c;}`;
+float l=dot(c,vec3(.3,.59,.11));c=mix(c,tc[i].rgb*(.5+3.6*l),(1.-smoothstep(1.05,1.55,R+.45*(n-.5)))*o.w*.62);
+inCity=max(inCity,(1.-smoothstep(1.,1.2,R))*o.w);c=mix(c,vec3(.165,.128,.085)*(.6+.7*n),(1.-smoothstep(.72,1.,R+.2*(n-.5)))*o.w*.85);c+=vec3(.55,.27,.075)*tl[i]*(1.-smoothstep(.2,1.25,R))*(.4+.9*n);}
+for(int i=0;i<${SMALL_TOWNS};i++){vec4 o=tn[i];if(o.w<.01)break;vec2 q=(w-o.xy)/o.z;float R=length(q);if(R>1.5)continue;
+c=mix(c,tk[i]*(.5+3.6*dot(c,vec3(.3,.59,.11))),(1.-smoothstep(.62,1.12,R+.6*(fb(q*5.+o.xy)-.5)))*o.w*.86);}return c;}`;
 const MAP_MAIN = `{vec2 uv=(wp.xz-gb.xy)/gb.zw;vec4 G=texture2D(gt,uv);float d=(G.r*255.-128.)*.1;vec2 k=wp.xz/1000.;float gk=grain.x;vec2 w=k/gk;
 float n=fb(w/5.);if(grain.z>0.)n=mix(n,fb(k/grain.y/5.),grain.z);vec3 c=land(w,G.g);if(grain.z>0.)c=mix(c,land(k/grain.y,G.g),grain.z);
 float sl=1.-normalize(wn).y;c=mix(c,mix(vec3(.075,.070,.078),vec3(.19,.17,.145),n1(vec2(w.x/1.6+w.y/3.,wp.y/1000.))),smoothstep(.05,.16,sl+(n-.5)*.07));
@@ -154,7 +159,7 @@ vec4 rv=texture2D(rt,uv);float dd=max(rv.x,rv.y);bool second=rv.y>rv.x;float lum
 vec3 rl=second?cR*.74+.004:cC*1.3+vec3(.0,.008,.002);float q=log2(px),pf=13.*exp2(floor(q));float str=mix(1.,mix(stripes(k,pf),stripes(k,pf*2.),fract(q)),clamp(rv.z,0.,1.));
 float a=(second?.34:.415)+.5*exp(-max(dd,0.)/(16.*px));c=mix(c,rl*(.42+lum*3.6)*1.2,smoothstep(-.4*px,.4*px,dd)*a*ra*str);c=towns(c,wp.xz,sl);
 float rs=G.a,lim=mix(.27,.447,smoothstep(.47,1.25,px)),half_=(.5+1.3*rs)*px*(1.+2.6*(1.-smoothstep(.10,.36,px)))*smoothstep(lim-.03,lim,rs),e=G.b*25.5;
-if(half_>0.){c=mix(c,vec3(.004,.005,.007),(1.-smoothstep(half_+.3*px,half_+1.1*px,e))*.75);c=mix(c,vec3(.050,.135,.235),1.-smoothstep(half_-.3*px,half_+.3*px,e));}
+if(half_>0.&&inCity<.5){c=mix(c,vec3(.004,.005,.007),(1.-smoothstep(half_+.3*px,half_+1.1*px,e))*.75);c=mix(c,vec3(.050,.135,.235),1.-smoothstep(half_-.3*px,half_+.3*px,e));}
 vec2 wa=w/.55;vec3 A=mix(vec3(.022,.044,.070),vec3(.046,.088,.120),fb(vec2(wa.x/40.-tm*.03,wa.y/14.)));A+=vec3(.05,.08,.09)*.55*step(.76,n1(vec2(wa.x/7.-tm*.2,wa.y/1.2)))*step(.55,n1(wa/21.));
 A+=vec3(.07,.10,.11)*smoothstep(-min(9.*gk,12.),-1.,d)*(.6+.4*step(.5,fract(d/(2.4*gk)+n*.9)));c=mix(A,c,smoothstep(-.35,.35,d+(n-.5)*gk));diffuseColor.rgb=c*1.6;}`;
 
@@ -305,8 +310,9 @@ export class BlockRenderer {
   private readonly plates = new Map<string, T.Group>();
   /** Who leads an army on the campaign map; the page writes names round them. */
   readonly banners: Banners;
-  private readonly cityMat: T.Material;
-  private readonly cities = new Map<string, T.Mesh>();
+  private readonly cities: CityModels | null = null;
+  /** The campaign map's ground throws no shadow where a city's own land lies in its place. */
+  private readonly groundDepth: T.Material | null = null;
   private shownRealms: string | null = "";
   private sheets = new Map<string, T.DataTexture>();
   private passing: T.DataTexture | null = null;
@@ -382,20 +388,24 @@ export class BlockRenderer {
       gb: { value: new T.Vector4(g.west, -g.north, g.w * g.cell, g.h * g.cell) }, grain: { value: new T.Vector3(1, 2, 0) },
       cp: { value: Array.from({ length: CAMPS }, () => new T.Vector4()) },
       tw: { value: Array.from({ length: TOWNS }, () => new T.Vector4()) }, tc: { value: Array.from({ length: TOWNS }, () => new T.Vector4()) },
+      tl: { value: Array(TOWNS).fill(0) }, tn: { value: Array.from({ length: SMALL_TOWNS }, () => new T.Vector4()) }, tk: { value: Array.from({ length: SMALL_TOWNS }, () => new T.Color()) }, ...holeUniforms(TOWNS),
       tr: { value: null }, trb: { value: new T.Vector4(0, 0, 1, 1) }, tro: { value: 0 },
       rt: { value: null }, px: { value: 1 }, ra: { value: 0 }, cC: { value: new T.Color(SIDE_COLOURS[REALMS[0]]!.top) }, cR: { value: new T.Color(SIDE_COLOURS[REALMS[1]]!.top) },
     };
-    this.groundMat = two(new T.MeshLambertMaterial({ color: 0xffffff }), (q) => {
+    const holes = HOLES(TOWNS);
+    const ground = (whole: boolean) => two(new T.MeshLambertMaterial({ color: 0xffffff }), (q) => {
       Object.assign(q.uniforms, this.U);
       q.vertexShader = q.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 wp;varying vec3 wn;").replace("#include <begin_vertex>", "#include <begin_vertex>\nwp=position;wn=normal;");
       q.fragmentShader = q.fragmentShader
-        .replace("#include <common>", `#include <common>\nvarying vec3 wp;varying vec3 wn;uniform float tm,wide;uniform vec2 flow;uniform vec3 grain;uniform sampler2D gt;uniform vec4 gb;uniform sampler2D tr;uniform vec4 trb;uniform float tro;${NOISE}\n${GRAIN}\n${map ? MAP_FS : GROUND_FS}\n${SOIL_FS}`)
-        .replace("#include <map_fragment>", `${map ? MAP_MAIN : GROUND_MAIN + TRODDEN_MAIN}\ndiffuseColor.rgb=soil(diffuseColor.rgb,wp.xz);`)
+        .replace("#include <common>", `#include <common>\nvarying vec3 wp;varying vec3 wn;uniform float tm,wide;uniform vec2 flow;uniform vec3 grain;uniform sampler2D gt;uniform vec4 gb;uniform sampler2D tr;uniform vec4 trb;uniform float tro;${NOISE}\n${GRAIN}\n${map ? MAP_FS : GROUND_FS}\n${SOIL_FS}\n${whole ? "" : holes}`)
+        .replace("#include <map_fragment>", `${whole ? "" : "hole(wp.xz);"}${map ? MAP_MAIN : GROUND_MAIN + TRODDEN_MAIN}\ndiffuseColor.rgb=soil(diffuseColor.rgb,wp.xz);`)
         // Water has no grain. The land's rock begins where its colour does.
         .replace("#include <normal_fragment_maps>", map
           ? grained(800, [0.03, 0.14], FINISH.grain.campaign, "smoothstep(-.3,.7,(texture2D(gt,(wp.xz-gb.xy)/gb.zw).r*255.-128.)*.1)")
           : grained(2.5, rocky, FINISH.grain.close, "smoothstep(0.,8.,(texture2D(gt,(wp.xz-gb.xy)/gb.zw).r-128./255.)*1020.-wide)"));
     });
+    // Only the campaign map has cities, and so holes.
+    this.groundMat = ground(!map);
     const ix = new Uint16Array(SQUARE * SQUARE * 6);
     for (let j = 0, o = 0; j < SQUARE; j++) for (let i = 0; i < SQUARE; i++, o += 6) {
       const a = j * (SQUARE + 1) + i;
@@ -421,8 +431,20 @@ export class BlockRenderer {
     if (map) {
       this.realms(null);
       this.candidates();
+      const depth = (this.groundDepth = new T.MeshDepthMaterial({ depthPacking: T.RGBADepthPacking }));
+      depth.onBeforeCompile = (q) => {
+        Object.assign(q.uniforms, this.U);
+        q.vertexShader = q.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 wp;").replace("#include <begin_vertex>", "#include <begin_vertex>\nwp=position;");
+        q.fragmentShader = q.fragmentShader.replace("#include <common>", `#include <common>\nvarying vec3 wp;${holes}`).replace("#include <map_fragment>", "hole(wp.xz);");
+      };
+      // three.js tells programs apart by the text of the change alone, which is the same for every material of `two`.
+      const keyed = <M extends T.Material>(m: M, key: string): M => ((m.customProgramCacheKey = () => key), m);
+      this.cities = new CityModels({
+        scene: this.scene, on: this.on, U: this.U, noise: NOISE,
+        sheet: keyed(ground(true), "a city's land"),
+        toon: (more) => keyed(two(new T.MeshToonMaterial({ gradientMap: shade, color: new T.Color(1.12, 1.12, 1.12), side: T.DoubleSide }), more, false), "a city's pieces"),
+      });
     }
-    this.cityMat = two(new T.MeshToonMaterial({ vertexColors: true, gradientMap: shade, color: new T.Color(1.25, 1.25, 1.25), side: T.DoubleSide }));
 
     // One cube for every block; its top shows its part of the mark sheet, its sides the side's dark colour.
     const cube = new T.BoxGeometry(1, 1, 1);
@@ -617,6 +639,7 @@ export class BlockRenderer {
     geo.setAttribute("normal", new T.BufferAttribute(nor, 3));
     geo.setIndex(this.index);
     const mesh = new T.Mesh(geo, this.groundMat);
+    if (this.groundDepth) mesh.customDepthMaterial = this.groundDepth;
     mesh.receiveShadow = mesh.castShadow = true;
     mesh.frustumCulled = false;
     // Drawn in the order of their places. Without it they go in the order they were made, and a pixel on the seam of
@@ -788,29 +811,15 @@ export class BlockRenderer {
       o.scale.setScalar(q.side);
     }
   }
-  private showCities(list: CityStand[]): void {
-    for (const o of this.cities.values()) o.visible = false;
-    const [land, colour] = [this.U.tw!.value as T.Vector4[], this.U.tc!.value as T.Vector4[]];
-    for (const v of land) v.w = 0;
-    for (const c of list) {
-      const rgb = new T.Color(c.side ? (style.sides as Record<string, { top: string }>)[c.side]!.top : MAP.city_free);
-      land[c.seed]!.set(c.x, -c.y, c.reach * 1.12, c.shown);
-      colour[c.seed]!.set(rgb.r, rgb.g, rgb.b, c.seed / 8 + 0.07);
-      const key = `${c.id} ${c.side}`;
-      let o = this.cities.get(key);
-      if (!o) {
-        o = new T.Mesh(cityShape(c.id, c.side ? (style.sides as Record<string, { top: string }>)[c.side]!.top : MAP.city_free), this.cityMat);
-        o.castShadow = o.receiveShadow = true;
-        o.frustumCulled = false;
-        this.scene.add(o);
-        this.cities.set(key, o);
-      }
-      o.visible = true;
-      o.position.set(c.x, c.z * 0.8, -c.y);
-      // The largest models fill the width of their rank; the others are smaller models as well.
-      const k = (c.wide / CITY_WIDE) * (0.4 + 0.6 * c.shown);
-      o.scale.set(k, k * MAP.city_tall * c.shown, k);
-    }
+  /** The land the small towns stand on: place, reach, how far it shows, its colour. */
+  townGround(list: readonly { x: number; y: number; r: number; shown: number; colour: T.ColorRepresentation }[]): void {
+    if (list.length > SMALL_TOWNS) throw new Error(`more than ${SMALL_TOWNS} small towns on the map`);
+    const [at, colour] = [this.U.tn!.value as T.Vector4[], this.U.tk!.value as T.Color[]];
+    at.forEach((v, i) => {
+      const t = list[i];
+      if (t) colour[i]!.set(t.colour);
+      t ? v.set(t.x, -t.y, t.r, t.shown) : v.set(0, 0, 1, 0);
+    });
   }
   private candidates(): void {
     const g = this.g;
@@ -924,7 +933,7 @@ export class BlockRenderer {
     this.showGround(box, mpu);
     if (this.g.map) this.showMapWoods(p, o.cities ?? [], o.clear ?? [], box, wide);
     else this.showWoods(box, mpu);
-    this.showCities(o.cities ?? []);
+    this.cities?.draw(o.cities ?? [], dir, p.light.night, box);
 
     const sm = o.shadow ?? 3072;
     if (sun.shadow.mapSize.x !== sm) {

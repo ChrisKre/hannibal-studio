@@ -1,13 +1,14 @@
 /**
- * An army of small men on the campaign map (#417, decided 28 Dec 2026): one man for every 250, each with a way of his own.
+ * An army of small men on the campaign map (#417, decided 28 Dec 2026): one man for every 500, each with a way of his own.
  * He walks the way of his army with his own delay, from his place in the last halt to his place in the next, so nobody
- * jumps into a rank. `loose`: bands in three columns that spread in open land, riders ranging ahead and beside them.
+ * jumps into a rank. `column`, the normal way (#649): one line on the way, unit behind unit (column.ts). `loose`: bands in three columns that spread in open land, riders ranging ahead and beside them.
  * `closed`: one square that leaves rank by rank as one column and forms again. Everything follows from the scene file
  * and the second; how the men are drawn is src/web/troops.ts. Bands, their number and the riders' ways claim nothing
  * (docs/features/campaign-map/README.md, "The army and its commander").
  */
 import style from "../../data/block-style.json" with { type: "json" };
 import { type Footing, TILT } from "./block-ground.ts";
+import { ELEPHANT, type Kind, march, packOf, quarters } from "./column.ts";
 import { type Men, numbersOf } from "./counts.ts";
 import { around, ashore, atSea, type Fit, fit, FEWER, type Hinder, landBetween, type Room, roomAt, type Sight, type Try } from "./placing.ts";
 import { type BeatTime, type Change, ease, type Group, type Mark, type Pair, type Pos, type Scene, timeOf } from "./model.ts";
@@ -17,8 +18,10 @@ export interface OrderKey {
   at: string;
   order: Order;
 }
-export const ORDERS = ["loose", "closed"] as const;
+export const ORDERS = ["column", "loose", "closed"] as const;
 export type Order = (typeof ORDERS)[number];
+/** How an army goes and stands unless its scene says otherwise. */
+export const NORMAL: Order = "column";
 /** Who leads an army: his banner stands on the map at its head and goes with it. */
 export interface Leader {
   /** One of the people with a banner (data/block-style.json: `portraits.people`, and `banner.letters` for whom nobody has drawn yet). */
@@ -154,6 +157,8 @@ export function leaderAt(s: Scene, group: Group, n: Mark, t: number, wide: numbe
 export interface Walker {
   id: number;
   horse: boolean;
+  /** A pack animal, which counts for no man. */
+  pack?: true;
   x: number;
   y: number;
   h: number;
@@ -168,13 +173,17 @@ export interface Course {
   cuts: readonly number[];
 }
 
-type Kind = "f" | "h" | "e";
 /** A place in a halt, in shares of the picture's width from the army's middle; which band stands there. */
 interface Slot {
   kind: Kind;
   x: number;
   y: number;
   band: number;
+  /** In a camp of the order `column`: his place in the line and the corners of his way to it (column.ts). */
+  back?: number;
+  lane?: number;
+  turn?: Pair;
+  row?: Pair;
 }
 /** One way from halt to halt: the points passed, how far along each lies, and the army's own way at each step of time. */
 interface Leg {
@@ -189,6 +198,8 @@ interface Leg {
   v: number;
   /** The picture's width in metres halfway: how far its men go apart. */
   wide: number;
+  /** The same at its start and shortly after its end, where a camera that came nearer stands again. */
+  ends: Pair;
   /** How much of the full column it stretches into: a short move keeps its shape. */
   long: number;
 }
@@ -203,8 +214,9 @@ interface Gait {
   own: number;
 }
 interface Halt {
-  /** Where the army stands. */
+  /** Where the army stands, and the cities near it, which its men go round. */
   at: Pair;
+  cities: readonly { x: number; y: number; reach: number }[];
   /** From when on each arrangement is taken up, and over how long. */
   forms: { t: number; seconds: number; slots: Map<number, Slot> }[];
 }
@@ -214,7 +226,8 @@ interface Part {
   to: number;
   halts: Halt[];
   /** `dry`: how far each man may stand off the way of the army, share by share of it, so that a coast holds him. */
-  legs: { leg: Leg; gaits: Map<number, Gait>; narrow: (s: number) => number; dry: Map<number, number[]> }[];
+  /** `together`: a short move on which everybody keeps his place. */
+  legs: { together?: boolean; leg: Leg; gaits: Map<number, Gait>; narrow: (s: number) => number; dry: Map<number, number[]>; filed?: Filed }[];
 }
 interface Crowd {
   /** How many soldiers one man stands for. */
@@ -228,6 +241,7 @@ interface Crowd {
 }
 
 const manyOf = (k: Men, kind: Kind, per: number): number => {
+  if (kind === "p") return packOf(manyOf(k, "f", per) + manyOf(k, "h", per));
   if (kind === "e") return k.elephants ? 1 : 0;
   const n = (kind === "f" ? k.foot : k.horse) ?? 0;
   // Fewer than a thousand are a handful: its size says nothing.
@@ -345,10 +359,17 @@ export interface Asks {
   foot: number;
   horse: number;
   elephant?: boolean;
+  /** For a column: its pack animals, and the way it comes or goes, counter-clockwise from east. */
+  pack?: number;
+  h?: number;
 }
 const spread = (l: readonly { x: number; y: number }[]) => Math.max(0.03, Math.max(...l.map((q) => q.x)) - Math.min(...l.map((q) => q.x)));
+const lines = ({ foot, horse, pack = 0, elephant = false, h = 0 }: Asks, close: number, free: Room, reached: (p: Pair) => boolean): Slot[] | null =>
+  quarters(march(foot, horse, pack, elephant), h, close, free, reached)?.map((q) => ({ ...q, band: 0 })) ?? null;
 /** The open-land shape of an army, and how wide that is. */
-const shapeOf = ({ order, foot, horse, elephant = false }: Asks): Slot[] => {
+const shapeOf = (asks: Asks): Slot[] => {
+  const { order, foot, horse, elephant = false } = asks;
+  if (order === "column") return lines(asks, 1, () => true, () => true)!;
   const men = order === "closed" ? square(foot, horse, elephant) : camp(foot, horse)!;
   return elephant ? [...men, { kind: "e", x: 0, y: -0.014, band: -1 }] : men;
 };
@@ -368,6 +389,7 @@ export function settled(on: Footing, at: Pair, sights: readonly Sight[], asks: A
   const make = (close: number, free: Room, m: Pair): Slot[] | null => {
     if (!near(m)) return null;
     const reached = ([x, y]: Pair) => dry(m, [m[0] + x, m[1] + y]);
+    if (order === "column") return lines(asks, close, free, reached);
     let men: Slot[] | null;
     if (order === "closed") {
       men = square(foot, horse, elephant, close);
@@ -375,7 +397,9 @@ export function settled(on: Footing, at: Pair, sights: readonly Sight[], asks: A
     } else men = camp(foot, horse, close, free, reached);
     return men && elephant ? [...men, { kind: "e", x: 0, y: -0.014, band: -1 }] : men;
   };
-  const reach = spread(shapeOf(asks));
+  // A column's camp is long one way and narrow the other: it may go as far as it is long.
+  const shape = shapeOf(asks);
+  const reach = order === "column" ? Math.max(spread(shape), spread(shape.map((q) => ({ x: q.y, y: q.x })))) : spread(shape);
   return fit(make, room, (tries ?? around)(reach));
 }
 
@@ -477,9 +501,11 @@ function goneAt(l: Leg, w: number): number {
 
 /** The part of the picture's width a full column takes, for how long its last men need. */
 const REACH = 0.26;
+/** The same for a column of men on foot in one line; its first units are on the way before the banner. */
+const LINE = 0.14;
 
 /** The ways of an army between two cuts. Two of them become one while the last men of the first have not come in yet: then the column halts as it is. */
-function legsOf(c: Course, a: number, b: number, wideAt: (t: number) => number): Leg[] {
+function legsOf(c: Course, a: number, b: number, wideAt: (t: number) => number, line = false): Leg[] {
   const { step, at } = c;
   const d = (i: number) => Math.hypot(at[i + 1]![0] - at[i]![0], at[i + 1]![1] - at[i]![1]);
   const runs: [number, number][] = [];
@@ -505,13 +531,13 @@ function legsOf(c: Course, a: number, b: number, wideAt: (t: number) => number):
       const near = walks.slice(Math.max(0, k - 3), k + 4);
       clock.push(clock.at(-1)! + (step * near.reduce((a, b) => a + b, 0)) / near.length);
     });
-    return { wide, clock, t0: i * step, t1: j * step, p, s, gone, v: steps[Math.floor(0.7 * steps.length)]! / step, long: ease(gone.at(-1)! / (0.45 * wide)) };
+    return { wide, ends: [wideAt(i * step), wideAt(Math.min(b, j + Math.round(3 / step)) * step)], clock, t0: i * step, t1: j * step, p, s, gone, v: steps[Math.floor(0.7 * steps.length)]! / step, long: ease(gone.at(-1)! / (0.45 * wide)) };
   };
   const out: [number, number][] = [];
   for (const r of runs) {
     const last = out.at(-1);
     const l = last && make(last);
-    if (l && r[0] * step < l.t1 + (REACH * l.wide * l.long) / l.v + 0.5) last![1] = r[1];
+    if (l && r[0] * step < l.t1 + (line ? LINE * l.wide : REACH * l.wide * l.long) / l.v + 0.5) last![1] = r[1];
     else out.push([...r]);
   }
   return out.map(make);
@@ -520,6 +546,7 @@ function legsOf(c: Course, a: number, b: number, wideAt: (t: number) => number):
 /** How each man goes on a leg, from where he stands at its start. */
 function gaitsOf(order: Order, slots: Map<number, Slot>, h: number): Map<number, Gait> {
   const out = new Map<number, Gait>();
+  if (order === "column") return new Map([...slots].map(([id, q]) => [id, { back: q.back!, lane: q.lane!, col: 0, dx: 0, dy: 0, wave: 0, own: 0 }]));
   const still = { col: 0, dx: 0, dy: 0, wave: 0, own: 0 };
   const far = along(h);
   const men = [...slots].filter(([, q]) => q.kind !== "e").sort(([i, p], [j, q]) => far(q) - far(p) || i - j);
@@ -571,20 +598,28 @@ interface Host {
   moved: Moved[];
 }
 
-function crowdOf(s: Scene, group: string, place: (p: Pos) => Pair, per: number): Crowd {
-  const holds = numbersOf(s, group);
-  const many = Object.fromEntries((["f", "h", "e"] as const).map((k) => [k, Math.max(...holds.map((h) => manyOf(h.k, k, per)))])) as Record<Kind, number>;
-  const kindOf = (id: number): Kind => (id < many.f ? "f" : id < many.f + many.h ? "h" : "e");
-  const total = many.f + many.h + many.e;
+const totalOf = (many: Record<Kind, number>) => many.f + many.h + many.e + many.p;
+/** An army's numbers over time. What changes while it is out of the picture or put elsewhere is changed at once: nobody runs into a picture that has just begun. */
+function holdsOf(s: Scene, group: string, { at, cuts, step }: Course) {
+  const begins = (t: number) => {
+    return cuts.some((c) => Math.abs(c - t) < 0.05) || (t > 0 && !at[Math.ceil(t / step - 1e-6) - 1]);
+  };
+  return numbersOf(s, group).map((h) => (begins(h.t) ? { ...h, seconds: 0 } : h));
+}
+function crowdOf(s: Scene, course: Course, group: string, place: (p: Pos) => Pair, per: number): Crowd {
+  const holds = holdsOf(s, group, course);
+  const many = Object.fromEntries((["f", "h", "e", "p"] as const).map((k) => [k, Math.max(...holds.map((h) => manyOf(h.k, k, per)))])) as Record<Kind, number>;
+  const kindOf = (id: number): Kind => (id < many.f ? "f" : id < many.f + many.h ? "h" : id < many.f + many.h + many.e ? "e" : "p");
+  const total = totalOf(many);
   const spans = Array.from({ length: total }, () => [] as { from: number; until: number; to?: { at: Pair; stay: boolean; k: number } }[]);
-  for (const [kind, first] of [["f", 0], ["h", many.f], ["e", many.f + many.h]] as const) {
+  for (const [kind, first] of [["f", 0], ["h", many.f], ["e", many.f + many.h], ["p", many.f + many.h + many.e]] as const) {
     const now = holds.map((h) => manyOf(h.k, kind, per));
     for (let k = 0; k < now[0]!; k++) spans[first + k]!.push({ from: -Infinity, until: Infinity });
     for (let j = 1; j < holds.length; j++) {
       const [h, was, is] = [holds[j]!, now[j - 1]!, now[j]!];
       for (let k = was; k < is; k++) spans[first + k]!.push({ from: h.t + (0.6 * h.seconds * (k - was)) / (is - was), until: Infinity });
       let k = is;
-      for (const q of kind === "e" ? [] : (h.k.leave ?? [])) {
+      for (const q of kind === "e" || kind === "p" ? [] : (h.k.leave ?? [])) {
         const n = Math.min(was - k, Math.round(((kind === "f" ? q.foot : q.horse) ?? 0) / per));
         const at = place(q.to);
         for (let i = 0; i < n; i++, k++) Object.assign(spans[first + k]!.at(-1)!, { until: h.t + 0.4 * h.seconds * R(k, 31), to: { at, stay: !!q.stay, k: i } });
@@ -598,7 +633,7 @@ function crowdOf(s: Scene, group: string, place: (p: Pos) => Pair, per: number):
 
 const alive = (c: Crowd, t: number): number[] => {
   const out: number[] = [];
-  for (let id = 0; id < c.many.f + c.many.h + c.many.e; id++) {
+  for (let id = 0; id < totalOf(c.many); id++) {
     const q = c.since(id, t);
     if (q && q.until > t) out.push(id);
   }
@@ -608,16 +643,21 @@ const alive = (c: Crowd, t: number): number[] => {
 /** Gives men places in a halt: in the order in which they come, to the places farthest on first. */
 function settle(c: Crowd, order: Order, men: number[], h: number, find: (asks: Asks) => Fit<Slot> | null, tell: (f: Fit<Slot> | null) => void): Map<number, Slot> {
   const by = Map.groupBy(men, c.kindOf);
-  const [f, r, e] = [by.get("f") ?? [], by.get("h") ?? [], by.get("e") ?? []];
-  const asks = { order, foot: f.length, horse: r.length, elephant: e.length > 0 };
+  const [f, r, e, pack] = [by.get("f") ?? [], by.get("h") ?? [], by.get("e") ?? [], order === "column" ? (by.get("p") ?? []) : []];
+  const asks: Asks = { order, foot: f.length, horse: r.length, elephant: e.length > 0, pack: pack.length, h };
   const found = find(asks);
   tell(found);
   // Without room it stands as in open land: the check refuses the picture, and the page shows what is wrong.
   const free = found?.slots ?? shapeOf(asks);
   const far = along(h);
   const out = new Map<number, Slot>();
-  for (const [kind, list] of [["f", f], ["h", r]] as const) {
+  for (const [kind, list] of [["f", f], ["h", r], ["p", pack]] as const) {
     const mine = free.filter((q) => q.kind === kind);
+    // The camp of a column has its places in the order in which they fill.
+    if (order === "column") {
+      list.forEach((id, i) => out.set(id, mine[i]!));
+      continue;
+    }
     // A band stays together: its middle says when its turn comes.
     const mid = new Map([...Map.groupBy(mine, (q) => q.band)].map(([b, l]) => [b, l.reduce((n, q) => n + far(q), 0) / l.length]));
     mine.sort((p, q) => mid.get(q.band)! - mid.get(p.band)! || p.band - q.band || far(q) - far(p));
@@ -639,17 +679,24 @@ export interface Around {
   sights: (from: number, to: number) => Sight[];
   allowed: (from: number, to: number) => ReadonlySet<Hinder>;
 }
+/** The line of those who are left: each keeps his turn, and the gaps of the lost are closed. */
+function closeUp(c: Crowd, slots: Map<number, Slot>): Map<number, Slot> {
+  const by = Map.groupBy([...slots].sort(([a, p], [b, q]) => p.back! - q.back! || a - b), ([id]) => c.kindOf(id));
+  const many = (k: Kind) => by.get(k)?.length ?? 0;
+  const line = march(many("f"), many("h"), many("p"), many("e") > 0);
+  return new Map([...by].flatMap(([kind, list]) => line.filter((p) => p.kind === kind).map((p, i): [number, Slot] => [list[i]![0], { ...list[i]![1], back: p.back, lane: p.lane }])));
+}
 function partsOf(s: Scene, group: string, c: Course, crowd: Crowd, order: Order, round: Around, on: Footing, wideAt: (t: number) => number, moved: Moved[]): Part[] {
   const { step, at } = c;
   const out: Part[] = [];
-  const holds = numbersOf(s, group);
+  const holds = holdsOf(s, group, c);
   for (let i = 0; i < at.length; i++) {
     if (!at[i]) continue;
     let j = i;
     const cut = (k: number) => c.cuts.some((t) => t > k * step && t <= (k + 1) * step);
     while (at[j + 1] && !cut(j)) j++;
-    const [from, to] = [i ? (c.cuts.find((t) => t > (i - 1) * step && t <= i * step) ?? i * step) : -Infinity, c.cuts.find((t) => t > j * step && t <= (j + 1) * step) ?? (j + 1) * step];
-    const legs = legsOf(c, i, j, wideAt);
+    const [from, to] = [i ? (c.cuts.find((t) => t > (i - 1) * step && t <= i * step) ?? i * step) : -Infinity, c.cuts.find((t) => t > j * step && t <= (j + 1) * step) ?? (j === at.length - 1 ? Infinity : (j + 1) * step)];
+    const legs = legsOf(c, i, j, wideAt, order === "column");
     const part: Part = { from, to, halts: [], legs: [] };
     // Standing, it looks where it will go; first of all a mixed crowd, so that who falls first says nothing.
     let men = alive(crowd, Math.max(0, i * step)).sort((p, q) => R(p, 41) - R(q, 41));
@@ -671,14 +718,20 @@ function partsOf(s: Scene, group: string, c: Course, crowd: Crowd, order: Order,
       };
       // After a short move everyone takes the place he had, unless he has no room there.
       const old = k && legs[k - 1]!.long < 0.6 ? part.halts[k - 1]!.forms.at(-1)!.slots : null;
-      const same = old && men.every((id) => old.has(id) && room(old.get(id)!.x, old.get(id)!.y));
-      const halt: Halt = { at: spot, forms: [{ t: start, seconds: 0, slots: same ? new Map(men.map((id) => [id, old.get(id)!])) : settle(crowd, order, men, h, find, tell) }] };
+      const same = old && men.every((id) => (order !== "column" && crowd.kindOf(id) === "p") || (old.has(id) && room(old.get(id)!.x, old.get(id)!.y)));
+      if (k) part.legs[k - 1]!.together = !!same;
+      const halt: Halt = { at: spot, cities: sights.at(-1)?.cities ?? [], forms: [{ t: start, seconds: 0, slots: same ? new Map(men.filter((id) => old.has(id)).map((id) => [id, old.get(id)!])) : settle(crowd, order, men, h, find, tell) }] };
       // Where its number changes while it stands, the others close up.
       for (const q of holds) {
         const t = q.t + 0.4 * q.seconds;
         if (t <= Math.max(start, i * step) || t >= (next?.t0 ?? to)) continue;
         const [was, far] = [halt.forms.at(-1)!.slots, along(h)];
         const now = new Set(alive(crowd, q.t + q.seconds + 0.01));
+        // In a column's camp the places of the lost stay empty; the ranks close when it next sets off.
+        if (order === "column" && [...now].every((id) => was.has(id) || crowd.kindOf(id) === "e")) {
+          halt.forms.push({ t, seconds: 0, slots: new Map([...now].map((id) => [id, was.get(id) ?? { ...ELEPHANT, band: 0 }])) });
+          continue;
+        }
         const stay = [...was].filter(([id]) => now.has(id)).sort(([a, p], [b, r]) => far(r) - far(p) || a - b).map(([id]) => id);
         halt.forms.push({ t, seconds: Math.max(1.5, q.seconds), slots: settle(crowd, order, [...stay, ...[...now].filter((id) => !was.has(id))], h, find, tell) });
       }
@@ -687,7 +740,7 @@ function partsOf(s: Scene, group: string, c: Course, crowd: Crowd, order: Order,
       const slots = halt.forms.at(-1)!.slots;
       const wide = next.wide;
       // Who comes to the army on its way walks with the last.
-      const gaits = gaitsOf(order, slots, pointAt(next, 0).h);
+      const gaits = gaitsOf(order, order === "column" ? closeUp(crowd, slots) : slots, pointAt(next, 0).h);
       const end = alive(crowd, next.t1);
       for (const id of alive(crowd, next.t0 + 0.01).concat(end)) if (!gaits.has(id)) gaits.set(id, { back: REACH * R(id, 42), lane: (R(id, 43) - 0.5) * 4 * g, col: 0, dx: 0, dy: 0, wave: 0, own: 0 });
       // The columns stand far apart in open land and close at the narrow spots of the way: its start and end, and its sharpest bend.
@@ -716,11 +769,11 @@ function hostOf(s: Scene, group: Group, course: Course, wideAt: (t: number) => n
   if (!all) kept.set(s, (all = new Map()));
   let h = all.get(group.id);
   if (h?.on === on) return h;
-  // Only the orders it ever takes: where it never stands loose, a loose camp needs no room.
+  // Only the orders it ever takes: a camp it never makes needs no room.
   const first = group.orders?.[0];
-  const used = new Set<Order>([...(first && timeOf(first.at, s.beats) <= 0 ? [] : ["loose" as const]), ...(group.orders ?? []).map((k) => k.order)]);
+  const used = new Set<Order>([...(first && timeOf(first.at, s.beats) <= 0 ? [] : [NORMAL]), ...(group.orders ?? []).map((k) => k.order)]);
   const make = (per: number): Host => {
-    const crowd = crowdOf(s, group.id, place, per);
+    const crowd = crowdOf(s, course, group.id, place, per);
     const moved: Moved[] = [];
     const parts = Object.fromEntries([...used].map((o) => [o, partsOf(s, group.id, course, crowd, o, round, on, wideAt, moved)]));
     for (const o of ORDERS) parts[o] ??= parts[[...used][0]!]!;
@@ -793,6 +846,154 @@ function dryOf(p: Part, k: number, id: number, on: Footing): number[] {
   dry.set(id, out);
   return out;
 }
+/** A way from a camp or into one: corners as metres from the camp's middle and shares of the picture's width, and how far along each lies. */
+interface Lane {
+  p: { m: Pair; q: Pair }[];
+  s: number[];
+}
+const laneOf = (p: Lane["p"], wide: number): Lane => {
+  const at = p.map(({ m, q }): Pair => [m[0] + q[0] * wide, m[1] + q[1] * wide]);
+  const s = [0];
+  for (let i = 1; i < at.length; i++) s.push(s[i - 1]! + Math.hypot(at[i]![0] - at[i - 1]![0], at[i]![1] - at[i - 1]![1]));
+  return { p, s };
+};
+/** A way that would lead through a city gets a corner beside it, on the side it passes anyway. */
+const besideCities = (p: Lane["p"], halt: Halt, wide: number): Lane["p"] =>
+  p.flatMap((to, i) => {
+    if (!i) return [to];
+    const [a, b] = [p[i - 1]!, to].map(({ m, q }): Pair => [halt.at[0] + m[0] + q[0] * wide, halt.at[1] + m[1] + q[1] * wide]) as [Pair, Pair];
+    const [dx, dy] = [b[0] - a[0], b[1] - a[1]];
+    const long = Math.hypot(dx, dy);
+    const corners = halt.cities.flatMap((c) => {
+      const along = ((c.x - a[0]) * dx + (c.y - a[1]) * dy) / long;
+      const off = ((a[0] - c.x) * dy - (a[1] - c.y) * dx) / long;
+      if (!(along > 0 && along < long && Math.abs(off) < 1.3 * c.reach)) return [];
+      const side = (off < 0 ? -1.5 : 1.5) * c.reach;
+      return [{ along, m: [c.x + (side * dy) / long - halt.at[0], c.y - (side * dx) / long - halt.at[1]] as Pair, q: [0, 0] as Pair }];
+    });
+    return [...corners.sort((x, y) => x.along - y.along).map(({ m, q }) => ({ m, q })), to];
+  });
+const onLane = ({ p, s }: Lane, d: number, wide: number): Pair => {
+  let i = 1;
+  while (i < s.length - 1 && d > s[i]!) i++;
+  const u = clamp((d - s[i - 1]!) / Math.max(1e-9, s[i]! - s[i - 1]!));
+  const [a, b] = [p[i - 1]!, p[i]!];
+  return [mix(a.m[0], b.m[0], u) + mix(a.q[0], b.q[0], u) * wide, mix(a.m[1], b.m[1], u) + mix(a.q[1], b.q[1], u) * wide];
+};
+/** A column's leg by the man: his way from his place to the road and from the road to his next place, and where he leaves the road. */
+interface File {
+  out: Lane;
+  into: Lane;
+  off: number;
+}
+interface Filed {
+  /** The pace in full march, until when the banner keeps it, and how far behind the banner the line begins. */
+  v: number;
+  until: number;
+  lead: number;
+  /** How far along the way they come to the road. */
+  join: number;
+  men: Map<number, File>;
+}
+/** The slowest a column goes, in widths of the picture a second: about half a man's height. */
+const SLOW = 0.005;
+function filed(p: Part, k: number, step: number, on: Footing): Filed | null {
+  const l = p.legs[k]!;
+  if (l.together) return null;
+  if (l.filed) return l.filed;
+  const { leg, gaits } = l;
+  const [end, wide, [near, far]] = [leg.s.at(-1)!, leg.wide, leg.ends];
+  const [a, b] = [p.halts[k]!.forms.at(-1)!.slots, p.halts[k + 1]!.forms[0]!.slots];
+  const [p0, p1] = [p.halts[k]!, p.halts[k + 1]!];
+  const corners = (q: Slot): Lane["p"] => [q.turn!, q.row!, [0, 0] as Pair].map(([x, y]) => ({ m: [0, 0], q: [q.x + x, q.y + y] }));
+  /** The point of the road `d` metres along, in his file, seen from a halt. */
+  const road = (d: number, lane: number, from: Pair): Lane["p"][number] => {
+    const q = pointAt(leg, d);
+    return { m: [q.x - from[0], q.y - from[1]], q: [-Math.sin(q.h) * lane, Math.cos(q.h) * lane] };
+  };
+  // Out of the camp they go down its street, or straight to a point of the road farther on where that is the shorter way.
+  const leave = (id: number, m: Gait, join: number): Lane => {
+    const [from, gate] = [a.get(id), road(join, m.lane, p.halts[k]!.at)];
+    if (!from) return laneOf([gate, gate], near);
+    const [slot, row, street] = corners(from).reverse() as [Lane["p"][number], Lane["p"][number], Lane["p"][number]];
+    const way = (l: Lane["p"]) => laneOf(besideCities(l, p0, near), near);
+    if (!join) return way([slot, row, street, gate]);
+    // Where water lies between, they go by the gate after all.
+    const [x, y] = [row.q[0] * near, row.q[1] * near];
+    const dry = Array.from({ length: 13 }, (_, i) => i / 12).every((u) => on.shore(p.halts[k]!.at[0] + mix(x, gate.m[0], u), p.halts[k]!.at[1] + mix(y, gate.m[1], u)) > 0);
+    return way(dry ? [slot, row, gate] : [slot, row, road(0, m.lane, p.halts[k]!.at), road(join / 2, m.lane, p.halts[k]!.at), gate]);
+  };
+  const v = Math.max(leg.v, SLOW * wide);
+  let until = 0;
+  for (let w = 0; w < leg.clock.at(-1)!; w += step) if ((goneAt(leg, w + step) - goneAt(leg, w)) / step >= 0.85 * v) until = w + step;
+  // Nobody can be on the road before he has come to it from his place; where the halt is long enough they set off before the banner.
+  const early = v * Math.max(0, leg.t0 - (k ? p.legs[k - 1]!.leg.t1 + (LINE * wide) / v : Math.max(0, p.from)) - 0.7);
+  const line = [...gaits].filter(([, m]) => m.back > 0);
+  let [join, lead] = [0, Infinity];
+  for (let j = 0; j <= Math.min(0.2 * wide, 0.4 * end) && lead > 0; j += 0.02 * wide) {
+    const late = Math.max(0, ...line.map(([id, m]) => leave(id, m, j).s.at(-1)! - m.back * wide - j - early));
+    if (late < lead - 0.004 * wide) [join, lead] = [j, late];
+  }
+  const men = new Map<number, File>();
+  for (const [id, m] of gaits) {
+    const to = b.get(id) ?? a.get(id);
+    // He turns off the road where his row lies, so nobody walks to the gate and back again.
+    const off = Math.max(0.5 * end, end - (to ? Math.hypot(to.x + to.turn![0], to.y + to.turn![1]) * far : 0));
+    const turn = road(off, m.lane, p.halts[k + 1]!.at);
+    men.set(id, { out: leave(id, m, join), into: laneOf(to ? besideCities([turn, ...corners(to).slice(1)], p1, far) : [turn, turn], far), off });
+  }
+  return (l.filed = { v, until, join, lead, men });
+}
+/** Nobody walks over a city on his way out of a camp or into it: he goes round its walls. */
+function aroundCities([x, y]: Pair, cities: Halt["cities"]): Pair {
+  for (const c of cities) {
+    const [d, r] = [Math.hypot(x - c.x, y - c.y), 1.3 * c.reach];
+    if (d < r && d > 0) return [c.x + ((x - c.x) / d) * r, c.y + ((y - c.y) / d) * r];
+  }
+  return [x, y];
+}
+/** Where a man of a column is at a second, in stage metres. */
+function fileOf(p: Part, id: number, t: number, wide: number, step: number, on: Footing): Pair {
+  for (let k = p.legs.length - 1; k >= 0; k--) {
+    const { leg, gaits } = p.legs[k]!;
+    const w = clockAt(leg, t, step);
+    const f = filed(p, k, step, on);
+    const m = gaits.get(id);
+    if (!f || !m) {
+      if (w >= ((m?.back ?? 0.03) * leg.long * leg.wide) / leg.v) return spotOf(p, id, t, wide, step, on);
+      continue;
+    }
+    const { out, into, off } = f.men.get(id)!;
+    const first = out.s.at(-1)!;
+    // Those behind keep the pace of the march when the banner has halted, until they are in.
+    const head = w < 0 ? f.v * w : w <= f.until ? goneAt(leg, w) : goneAt(leg, f.until) + f.v * (w - f.until);
+    // What the first unit lost while the camp broke up, the line makes up again on the way; on a short one only a part, or it would run.
+    const end = leg.s.at(-1)!;
+    const d = head - m.back * leg.wide - f.lead + Math.min(f.lead, 0.3 * end) * ease(head / end) - f.join + first;
+    if (d <= 0) continue;
+    if (d < first) {
+      const [h, [x, y]] = [p.halts[k]!, onLane(out, d, wide)];
+      return aroundCities([h.at[0] + x, h.at[1] + y], h.cities);
+    }
+    const r = f.join + d - first;
+    if (r < off) {
+      const q = pointAt(leg, r);
+      return [q.x - Math.sin(q.h) * m.lane * wide, q.y + Math.cos(q.h) * m.lane * wide];
+    }
+    const h = p.halts[k + 1]!;
+    if (r - off < into.s.at(-1)!) {
+      const [x, y] = onLane(into, r - off, wide);
+      // Newcomers may have changed the camp since he turned off for it.
+      const [first, now, u] = [h.forms[0]!.slots.get(id), slotAt(h, id, t, wide), (r - off) / into.s.at(-1)!];
+      return aroundCities([h.at[0] + x + (first ? (now[0] - first.x * wide) * u : 0), h.at[1] + y + (first ? (now[1] - first.y * wide) * u : 0)], h.cities);
+    }
+    const [x, y] = slotAt(h, id, t, wide);
+    return [h.at[0] + x, h.at[1] + y];
+  }
+  const h = p.halts[0]!;
+  const [x, y] = slotAt(h, id, t, wide);
+  return [h.at[0] + x, h.at[1] + y];
+}
 /** Where a man is on the way of his army at a second, in stage metres. */
 function spotOf(p: Part, id: number, t: number, wide: number, step: number, on: Footing): Pair {
   const late = (k: number) => ((p.legs[k]!.gaits.get(id)?.back ?? 0.03) * p.legs[k]!.leg.long * p.legs[k]!.leg.wide) / p.legs[k]!.leg.v;
@@ -823,15 +1024,16 @@ function spotOf(p: Part, id: number, t: number, wide: number, step: number, on: 
   return [q.x + x, q.y + y];
 }
 
-/** How far each order holds at a second: 0 loose, 1 closed. */
-export function closedAt(s: Scene, group: Group, t: number): number {
-  let v = 0;
+/** How far each order holds at a second; together they are 1. */
+export function sharesAt(s: Scene, group: Group, t: number): Record<Order, number> {
+  const out = Object.fromEntries(ORDERS.map((o) => [o, o === NORMAL ? 1 : 0])) as Record<Order, number>;
   for (const k of group.orders ?? []) {
     const at = timeOf(k.at, s.beats);
     if (at > Math.max(0, t)) break;
-    v = mix(v, k.order === "closed" ? 1 : 0, at > 0 ? ease((t - at) / S.order_seconds) : 1);
+    const u = at > 0 ? ease((t - at) / S.order_seconds) : 1;
+    for (const o of ORDERS) out[o] = mix(out[o], k.order === o ? 1 : 0, u);
   }
-  return v;
+  return out;
 }
 
 /** What an army is asked with: its group, its way, the width of the picture over time and what stands around it. */
@@ -871,22 +1073,30 @@ export function walkers(s: Scene, n: Mark, t: number, wide: number, on: Footing,
   const exact = (id: number, T: number): Pair | null => {
     const one = (o: Order) => {
       const p = host.parts[o].findLast((q) => q.from <= T) ?? host.parts[o][0];
-      return p ? spotOf(p, id, T, wide, course.step, on) : null;
+      return p ? (o === "column" ? fileOf : spotOf)(p, id, T, wide, course.step, on) : null;
     };
-    const u = closedAt(s, group, T);
-    const [a, b] = [u < 1 ? one("loose") : null, u > 0 ? one("closed") : null];
-    const q = a && b ? ([mix(a[0], b[0], u), mix(a[1], b[1], u)] as Pair) : (a ?? b);
+    const shares = sharesAt(s, group, T);
+    let [q, sum]: [Pair | null, number] = [null, 0];
+    for (const o of ORDERS) {
+      const next = shares[o] > 0 ? one(o) : null;
+      if (!next) continue;
+      sum += shares[o];
+      q = q ? [mix(q[0], next[0], shares[o] / sum), mix(q[1], next[1], shares[o] / sum)] : next;
+    }
     return q && dry(q);
   };
-  const part = host.parts.loose.findLast((q) => q.from <= t) ?? host.parts.loose[0];
+  const part = host.parts.column.findLast((q) => q.from <= t) ?? host.parts.column[0];
   if (!part) return out;
   /** His places round a second, evenly spread over 1.2 s and never over a cut: there he is put elsewhere, he does not go there. */
-  const round = (id: number, T: number): Pair[] => [-0.6, -0.3, 0, 0.3, 0.6].map((d) => exact(id, Math.min(part.to - 1e-3, Math.max(part.from, T + d)))).filter((q) => q !== null);
+  const partAt = (T: number) => host.parts.column.findLast((q) => q.from <= T) ?? part;
+  const round = (id: number, T: number, { from, to } = partAt(T)): Pair[] => [-0.6, -0.3, 0, 0.3, 0.6].map((d) => exact(id, Math.min(to - 1e-3, Math.max(from, T + d)))).filter((q) => q !== null);
   /** The middle of them, so that nobody darts where a coast or a bend changes his way at once. */
   const middle = (l: readonly Pair[]): Pair | null => (l.length ? [l.reduce((n, q) => n + q[0], 0) / l.length, l.reduce((n, q) => n + q[1], 0) / l.length] : null);
   const where = (id: number, T: number): Pair | null => middle(round(id, T));
-  const pace = 0.03 * wide;
-  for (let id = 0; id < crowd.many.f + crowd.many.h + crowd.many.e; id++) {
+  // A column goes calmly: its men walk at a pace at which the bands of a loose army only drift.
+  const { column } = sharesAt(s, group, t);
+  const pace = mix(0.03, 0.008, column) * wide;
+  for (let id = 0; id < totalOf(crowd.many); id++) {
     const q = crowd.since(id, t);
     if (!q) continue;
     const kind = crowd.kindOf(id);
@@ -906,13 +1116,15 @@ export function walkers(s: Scene, n: Mark, t: number, wide: number, on: Footing,
       if (!p) continue;
       const [dx, dy] = inBand(q.to!.k, 40, Math.sqrt(40) * g * (kind === "h" ? 1.2 : 0.9), id);
       const to: Pair = [q.to!.at[0] + (dx + (kind === "h" ? 0.03 : 0)) * wide, q.to!.at[1] + dy * wide];
-      const long = Math.max(S.leave_seconds, Math.hypot(to[0] - p[0], to[1] - p[1]) / (0.06 * wide));
+      const long = Math.max(S.leave_seconds, Math.hypot(to[0] - p[0], to[1] - p[1]) / (0.012 * wide));
       at = (T) => {
         const u = ease((T - q.until) / long);
-        return dry([mix(p[0], to[0], u), mix(p[1], to[1], u)]);
+        return aroundCities(dry([mix(p[0], to[0], u), mix(p[1], to[1], u)]), partAt(q.until).halts.flatMap((h) => h.cities));
       };
       if (!q.to!.stay) shown *= 1 - ease((gone - 0.75 * long) / (0.25 * long));
     }
+    // Pack animals go in a column; the other orders do not show them.
+    if (kind === "p") shown *= column;
     if (shown * n.alpha < 0.02) continue;
     const near = at ? [at(t - 0.6), at(t), at(t + 0.6)].flatMap((q) => (q ? [q] : [])) : round(id, t);
     const mid = at ? at(t) : middle(near);
@@ -927,7 +1139,7 @@ export function walkers(s: Scene, n: Mark, t: number, wide: number, on: Footing,
       const way = v > 0 ? -Math.atan2(b[1] - a[1], b[0] - a[0]) : h;
       h += Math.atan2(Math.sin(way - h), Math.cos(way - h)) * go;
     }
-    out.push({ id, horse: kind === "h", x: p[0], y: p[1], h, go, low, shown: shown * n.alpha });
+    out.push({ id, horse: kind === "h" || kind === "p", ...(kind === "p" ? { pack: true as const } : {}), x: p[0], y: p[1], h, go, low, shown: shown * n.alpha });
     if (kind === "e") out.at(-1)!.id = -1;
   }
   return out;
