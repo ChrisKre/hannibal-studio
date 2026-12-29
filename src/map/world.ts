@@ -41,7 +41,18 @@ export interface Step {
   /** Who stood at the event's place in person, and the facts that say so. Absent: nobody has judged it yet. */
   there?: { who: string; from: string[] }[];
 }
+/** The men with a commander from one event to another (only at the first without `until`), and the facts that count them. */
+export interface Army {
+  who: string;
+  at: string;
+  until?: string;
+  foot?: number;
+  horse?: number;
+  facts: string[];
+}
 export interface World {
+  /** What data/map/armies.json says. */
+  armies?: Army[];
   /** Every event in story order. */
   steps: Step[];
   /** The places an entity says the beginning of, or an event changes or happens at. */
@@ -147,6 +158,32 @@ export function standsAt(world: World, i: number): Record<string, Seen> {
     const next = world.steps.findIndex((e, k) => k > i && !!e.place && e.there?.some((t) => t.who === who));
     return next >= 0 && !(year(s.index) - year(next) > SILENT_YEARS);
   }));
+}
+
+/** The army with each commander who stands on the map after event number `i`. */
+export function armiesAt(world: World, i: number): Record<string, Army> {
+  const n = (id: string) => world.steps.findIndex((e) => e.id === id);
+  const on = standsAt(world, i);
+  return Object.fromEntries((world.armies ?? []).filter((a) => on[a.who] && n(a.at) <= i && i <= n(a.until ?? a.at)).map((a) => [a.who, a]));
+}
+/** What is wrong with the armies: a number no checked fact gives, somebody who does not stand there, two numbers at once. */
+export function armyProblems(world: World, checked: (fact: string) => boolean): string[] {
+  const out: string[] = [];
+  const n = (id: string) => world.steps.findIndex((e) => e.id === id);
+  for (const [k, a] of (world.armies ?? []).entries()) {
+    const err = (text: string) => out.push(`${a.who} at "${a.at}": ${text}`);
+    const [from, to] = [n(a.at), n(a.until ?? a.at)];
+    if (from < 0 || to < from) {
+      err(`"at" and "until" are events of the story, in this order`);
+      continue;
+    }
+    if (![a.foot ?? 0, a.horse ?? 0].every((v) => Number.isInteger(v) && v >= 0) || !(a.foot || a.horse)) err('say "foot" or "horse" in whole numbers');
+    if (!a.facts?.length) err("name the facts that give the number");
+    for (const f of a.facts ?? []) if (!checked(f)) err(`"${f}" is not a fact the verifier found supported`);
+    if (!standsAt(world, from)[a.who]) err("does not stand on the map then");
+    if (world.armies!.some((b, j) => j > k && b.who === a.who && n(b.at) <= to && n(b.until ?? b.at) >= from)) err("has two numbers at once");
+  }
+  return out;
 }
 
 /** What is wrong with the changes the events make: things or holders nobody knows, no fact, two answers in one event, nothing new. */

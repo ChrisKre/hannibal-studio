@@ -1,0 +1,14 @@
+{
+  "about": "How many men stood with a commander on the map over time: from the event `at` to the event `until` (that one alone without it). Only numbers a checked fact gives for the whole force with him; the facts say whose numbers they are. Left out: numbers the sources dispute (Africa 204 BC), that are called hearsay (150,000 at Saguntum) or a guess, and armies whose commander has no spot on the map (Zama, Ilipa, the Ebro).",
+  "armies": [
+    {"who": "hannibal", "at": "rhone-crossing", "until": "rhone-forced-crossing", "foot": 50000, "horse": 9000, "facts": ["army-over-the-pyrenees"]},
+    {"who": "hannibal", "at": "rhone-hannibal-speaks", "until": "march-to-the-island", "foot": 38000, "horse": 8000, "facts": ["army-at-the-rhone"]},
+    {"who": "hannibal", "at": "taurini-chief-town-falls", "until": "hannibal-and-scipio-close-in", "foot": 20000, "horse": 6000, "facts": ["army-reaches-italy"]},
+    {"who": "hannibal", "at": "trebia-battle", "foot": 28000, "horse": 10000, "facts": ["trebia-punic-numbers"]},
+    {"who": "sempronius", "at": "trebia-battle", "foot": 36000, "horse": 4000, "facts": ["polybius-trebia-roman-numbers"]},
+    {"who": "hannibal", "at": "cannae-battle", "foot": 40000, "horse": 10000, "facts": ["punic-army-at-cannae"]},
+    {"who": "terentius-varro", "at": "cannae-battle", "foot": 80000, "horse": 6000, "facts": ["roman-army-at-cannae", "livy-varro-without-consulting"]},
+    {"who": "hannibal", "at": "tarentum-taken-by-night", "foot": 10000, "facts": ["polybius-hannibal-plays-ill"]},
+    {"who": "scipio-africanus", "at": "scipio-at-the-walls-of-new-carthage", "until": "new-carthage-falls", "foot": 25000, "horse": 2500, "facts": ["polybius-seven-days-to-new-carthage"]}
+  ]
+}

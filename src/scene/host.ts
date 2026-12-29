@@ -92,7 +92,7 @@ export interface LeaderStand {
   large: number;
   go: number;
 }
-const numberOf = (k: Men): string => {
+export const numberOf = (k: Pick<Men, "foot" | "horse">): string => {
   const n = (k.foot ?? 0) + (k.horse ?? 0);
   return n ? `${n.toLocaleString("de-DE")} Mann` : "";
 };
@@ -279,6 +279,40 @@ function ashore(slots: Slot[], free: Room): Slot[] {
     if (wet < best.wet) best = { dx, dy, wet };
   }
   return slots.map((q) => ({ ...q, x: q.x + best.dx, y: q.y + best.dy }));
+}
+
+/** An army on the map over time: its men and the spot it stands at, in stage metres. */
+export interface Standing {
+  foot?: number;
+  horse?: number;
+  at: readonly [number, number];
+  /** Where it stands if there is room: left (-1) or right (1) of its spot, as its commander's banner does beside another. */
+  side: -1 | 1;
+}
+/**
+ * The men of the armies on the map over time, one for `over_time` of them, army by army. Such a picture is up to thousands of
+ * kilometres wide, where a loose camp would cover half a country: each stands closed beside its spot, where most of it has land
+ * and no other army stands. On which side says nothing of who stood where.
+ */
+export function standing(armies: readonly Standing[], wide: number, on: Footing): { x: number; y: number; horse: boolean }[][] {
+  const taken: { x: number; y: number; w: number; h: number }[] = [];
+  return armies.map(({ foot = 0, horse = 0, at, side: own }) => {
+    const [f, h] = [foot, horse].map((n) => (n > 0 ? Math.max(1, Math.round(n / S.over_time)) : 0));
+    const slots = square(f!, h!, false);
+    const [xs, ys] = [slots.map((q) => q.x), slots.map((q) => q.y)];
+    const [w, tall] = [Math.max(...xs) - Math.min(...xs) + 2 * g, Math.max(...ys) - Math.min(...ys) + 2 * g];
+    const mid = (Math.max(...ys) + Math.min(...ys)) / 2;
+    let best = { x: 0, y: 0, bad: Infinity };
+    for (const dy of [0, -0.02, 0.02, -0.045, 0.045, -0.07]) for (const side of [-1, 1]) for (const out of [0.024, 0.05]) {
+      const [x, y] = [at[0] / wide + side * (out + w / 2), at[1] / wide + dy];
+      const wet = slots.filter((q) => on.shore((x + q.x) * wide, (y + q.y - mid) * wide) < 0.003 * wide).length / slots.length;
+      const hit = taken.some((t) => Math.abs(t.x - x) < (t.w + w) / 2 && Math.abs(t.y - y) < (t.h + tall) / 2);
+      const bad = (hit ? 10 : 0) + 4 * wet + (side === own ? 0 : 0.7) + 6 * Math.abs(dy) + 6 * (out - 0.024);
+      if (bad < best.bad) best = { x, y, bad };
+    }
+    taken.push({ x: best.x, y: best.y, w, h: tall });
+    return slots.map((q) => ({ x: (best.x + q.x) * wide, y: (best.y + q.y - mid) * wide, horse: q.kind === "h" })).filter((q) => on.shore(q.x, q.y) > 0);
+  });
 }
 
 const heading = (a: Pair, b: Pair) => Math.atan2(b[1] - a[1], b[0] - a[0]);

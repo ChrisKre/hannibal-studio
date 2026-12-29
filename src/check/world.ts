@@ -5,7 +5,7 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import type { RealmFile } from "../map/realms.ts";
-import { type Begins, type Change, changeProblems, type Step, type World } from "../map/world.ts";
+import { type Army, armyProblems, type Begins, type Change, changeProblems, type Step, type World } from "../map/world.ts";
 import type { Issue, Project } from "./content.ts";
 import { readSite } from "./context.ts";
 import { Index } from "./query.ts";
@@ -48,7 +48,8 @@ export function readWorld(root: string): World {
       ...(e.there !== undefined ? { there: e.there as Step["there"] } : {}),
     };
   });
-  return { steps, places, people };
+  const armies = join(root, "data", "map", "armies.json");
+  return { steps, places, people, ...(existsSync(armies) ? { armies: (JSON.parse(readFileSync(armies, "utf8")) as { armies: Army[] }).armies } : {}) };
 }
 
 /** What the map says that no fact does, or that contradicts itself: the changes of all events, and how places began. */
@@ -65,6 +66,8 @@ export function worldProblems(p: Project): Issue[] {
     if (!t.label) err("no label");
     if (t.after && !world.steps.some((e) => e.id === t.after)) err(`no event "${t.after}"`);
   }
+  const supported = (id: string) => isFact(id) && p.read<{ verdict: string }>("verdicts", id)?.verdict === "supported";
+  for (const text of armyProblems(world, supported)) out.push({ level: "error", where: "data/map/armies.json", text });
   for (const [id, x] of Object.entries(readSpots(p.root))) {
     const err = (text: string) => out.push({ level: "error", where: "data/map/spots.json", text: `"${id}": ${text}` });
     if (!world.places[id]) err("no place of that name in content/entities/");
@@ -87,7 +90,7 @@ export function worldProblems(p: Project): Issue[] {
 export function worldFacts(root: string): Record<string, { claim: string; supported: boolean }> {
   const w = readWorld(root);
   const p = new Index(root).p;
-  const ids = new Set([...w.steps.flatMap((e) => [...e.facts, ...(e.changes ?? []).flatMap((c) => c.facts), ...(e.there ?? []).flatMap((t) => t.from)]), ...Object.values(w.places).flatMap((x) => x.begins?.facts ?? [])]);
+  const ids = new Set([...(w.armies ?? []).flatMap((a) => a.facts), ...w.steps.flatMap((e) => [...e.facts, ...(e.changes ?? []).flatMap((c) => c.facts), ...(e.there ?? []).flatMap((t) => t.from)]), ...Object.values(w.places).flatMap((x) => x.begins?.facts ?? [])]);
   const dir = join(root, "data", "map", "realms");
   for (const f of existsSync(dir) ? readdirSync(dir).filter((x) => x.endsWith(".json")) : []) for (const a of (JSON.parse(readFileSync(join(dir, f), "utf8")) as RealmFile).areas) for (const x of a.begins?.facts ?? []) ids.add(x);
   return Object.fromEntries([...ids].flatMap((id) => {

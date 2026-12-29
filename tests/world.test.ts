@@ -9,7 +9,7 @@ import { fileURLToPath } from "node:url";
 import { readFileSync } from "node:fs";
 import { readSpots, readWorld } from "../src/check/world.ts";
 import type { RealmFile } from "../src/map/realms.ts";
-import { type Change, changeProblems, historyOf, introducedAt, looksAt, seenAt, standsAt, stateAfter, stateInYear, type World } from "../src/map/world.ts";
+import { armiesAt, armyProblems, type Change, changeProblems, historyOf, introducedAt, looksAt, seenAt, standsAt, stateAfter, stateInYear, type World } from "../src/map/world.ts";
 import { between, type Realms } from "../src/scene/block-map.ts";
 import { startStudio } from "../src/studio/serve.ts";
 import { noteLines, readNotes, writeNotes } from "../src/studio/notes.ts";
@@ -163,4 +163,14 @@ test("World: who is not seen again for years, or ever, leaves the map after his 
   const w: World = { places: {}, steps: [at("a", "218", "falls", "soon", "late"), at("b", null, "soon"), at("c", "215", "soon"), at("d", "214", "late")] };
   assert.deepEqual([0, 1, 2, 3].map((i) => Object.keys(standsAt(w, i)).sort()), [["falls", "late", "soon"], ["soon"], ["soon"], ["late"]]);
   assert.ok(seenAt(w, 3).falls, "the panel still knows him");
+});
+
+test("World: an army's number holds from its event to the one named, and only a checked fact may give it", () => {
+  const at = (id: string, ...who: string[]) => ({ ...step(id, "218", undefined, "town"), there: who.map((x) => ({ who: x, from: ["f"] })) });
+  const w: World = { places: {}, steps: [at("a", "one"), at("b", "one"), at("c", "one", "two")], armies: [{ who: "one", at: "a", until: "b", foot: 5000, facts: ["f"] }, { who: "two", at: "c", horse: 1000, facts: ["f"] }] };
+  assert.deepEqual([0, 1, 2].map((i) => Object.keys(armiesAt(w, i))), [["one"], ["one"], ["two"]]);
+  assert.deepEqual(armyProblems(w, (f) => f === "f"), []);
+  const bad: World = { ...w, armies: [{ who: "one", at: "a", until: "c", foot: 5000, facts: ["x"] }, { who: "one", at: "b", foot: 4000, facts: [] }, { who: "two", at: "a", foot: 0.5, facts: ["f"] }, { who: "one", at: "c", until: "a", foot: 1, facts: ["f"] }] };
+  const p = armyProblems(bad, (f) => f === "f").join("\n");
+  for (const want of [/"x" is not a fact/, /name the facts/, /two numbers at once/, /whole numbers/, /does not stand on the map/, /in this order/]) assert.match(p, want);
 });

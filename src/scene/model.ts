@@ -12,7 +12,7 @@ import style from "../../data/block-style.json" with { type: "json" };
 import { elementOf, SIDES, type Side } from "./elements.ts";
 import { type Battle, checkBattles, inBattle } from "./battle.ts";
 import { checkMen, type Men } from "./counts.ts";
-import { checkHosts, type Leader, type LeaderStand, type OrderKey } from "./host.ts";
+import { checkHosts, type Leader, type LeaderStand, type OrderKey, type Standing } from "./host.ts";
 import { compileIntents, type Intent } from "./intents.ts";
 import type { Then } from "./block-map.ts";
 
@@ -781,7 +781,7 @@ export interface Moment {
   /** How troops are drawn now. */
   troops: Troops;
   /** Commanders who stand on the campaign map without an army of a group: the map over time sets them. */
-  leaders?: Omit<LeaderStand, "z" | "side">[];
+  leaders?: (Omit<LeaderStand, "z" | "side"> & { men?: Standing })[];
 }
 
 export const UNITS_ACROSS = 1280;
