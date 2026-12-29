@@ -17,6 +17,9 @@
   ],
   "hook": "Tarentum is lost through a love affair",
   "status": "compared",
+  "disputed_by": [
+    "goldsworthy-fabius-former-mistress"
+  ],
   "compared": {
     "hash": "7c5984f852af1180994abc4519aaf054894ccb9bfdf8541d5f23beca5d18717d"
   }

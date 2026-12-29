@@ -8,6 +8,9 @@
   ],
   "hook": "The famous rebuke to Hannibal was probably never spoken",
   "status": "compared",
+  "disputed_by": [
+    "maharbal-know-how-to-conquer"
+  ],
   "compared": {
     "hash": "6e9bc7bff3d5ca7a0bb143e99ba129969c3c7fe4ce2d9660ef07fbc66c080080"
   }

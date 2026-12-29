@@ -1,8 +1,9 @@
 {
   "fact": "ebro-mouth-sea-battle",
-  "hash": "0ad9fadfa68f3af769b8f48c70dba8af90d9ce6c36bab1406aeb30cd07791c7f",
-  "verdict": "partly",
-  "reason": "Both writers give the ships (35 against 40), the quick flight, the beaching and 25 taken (Polybius 3.95-96; Livy 22.19.3-4, 22.19.11, Latin 22.20.2-3), but only Livy has the Carthaginians caught unawares (22.19.7); Polybius 3.96 says Hasdrubal was warned in good time by his look-outs, so the plain \"surprised\" goes beyond his account.",
+  "hash": "ab9600ce6783e582254c7f6ac7ebbaebfd470a58619eed74bd29f417b3fefe1c",
+  "verdict": "supported",
+  "reason": "Polybius 3.95 gives Gnaeus Scipio's thirty-five ships with the best men of his land forces, the forty Carthaginian ships and the mouth of the Iber; 3.96 gives the short struggle, the ships run ashore and twenty-five taken. Livy 22.19 [3]-[5], [11] agrees, and the Latin of 22.20 [2]-[3] has \"ad quinque et viginti naves e quadraginta cepere\" (about twenty-five) and supports the hook with \"una levi pugna toto eius orae mari potiti erant\".",
   "by": "fact-verifier",
-  "date": "2026-12-21"
+  "date": "2026-12-29",
+  "doubted": true
 }

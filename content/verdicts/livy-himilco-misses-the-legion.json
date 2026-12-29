@@ -1,8 +1,8 @@
 {
   "fact": "livy-himilco-misses-the-legion",
-  "hash": "f435d3750df2ed68263da919c486f6db083d8be88908b6408832cfebde02b89d",
-  "verdict": "partly",
-  "reason": "24.36 [5]-[6] supports the routes, the fleet and Pachynum, but \"easy\" prey (claim and hook) goes further: [5] says only that Himilco thought the legion would without doubt (\"haud dubie\") be his prey.",
+  "hash": "1c2c1d3ec0cac1b15bfb1ed04710fdc93d1ad07b5ba258f85e4b4b8a60a16019",
+  "verdict": "supported",
+  "reason": "24.36 [4]-[5]: the legion landed at Panormus was coming to Syracuse, and Himilco, 'praedae haud dubie sibi futuram ... ratus via decipitur'. [6]: he led by the inland route, while the legion went by the coast 'classe prosequente' and reached Appius Claudius, who had advanced to Pachynum to meet it. The hook says the same.",
   "by": "fact-verifier",
   "date": "2026-12-29",
   "doubted": true

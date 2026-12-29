@@ -11,6 +11,9 @@
   ],
   "hook": "The victories of Marcius may be made up, but his men hold on",
   "status": "compared",
+  "disputed_by": [
+    "livy-marcius-takes-two-camps"
+  ],
   "compared": {
     "hash": "536a8789a2dfa6c5363045eec1250b52b2ec80dbc07493c974414d87e0ccdcc1"
   }

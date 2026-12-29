@@ -30,6 +30,9 @@
   "when": "215 BC",
   "hook": "Horsemen of Hannibal ride over to Marcellus",
   "status": "compared",
+  "disputed_by": [
+    "hoyos-nola-victories-roman-tradition"
+  ],
   "compared": {
     "hash": "6be403c15e0af1f1dae5e1434555a9f21607cf28f275bbde6975ddf42c58f137"
   }

@@ -1,8 +1,8 @@
 {
   "event": "himilco-misses-the-legion",
-  "hash": "a61c04c932976d09a9c2e614cc372a71c77cf5aff5db89f9c961ecffa9969855",
+  "hash": "1115033db0af76b1539fc916ecc9eb5491eb143b07a58fd72cd5cadf794ef1a9",
   "verdict": "supported",
-  "reason": "24.36 [4]-[7] places the legion's march and Bomilcar's departure from Syracuse in Sicily; the year is marked guessed and nothing contradicts it.",
+  "reason": "24.36 [5]-[6]: the legion reached Appius Claudius by the coast while Himilco marched inland. [7]: Bomilcar put to sea and crossed to Africa with the fleet that [3] brings into the great harbour of Syracuse. [4] names Sicily as the theatre. The year 213 BC is marked guessed and the passage does not contradict it.",
   "by": "fact-verifier",
   "date": "2026-12-29"
 }
