@@ -63,7 +63,8 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - The story lights the map: a spotlight, fog, and battle scars that stay. [26 Dec][26c]
 - **The camera stands still on this map:** two or three fixed views an episode, and a dive only before a battle map. [29 Dec][29c]
 - **37 tools tell the story on this map,** a first set to be refined. Each sentence brings at most one new sign, which leaves with it; never more than three at once, a sidebar at most twice an episode. [29 Dec][29t]
-- **The tools are built step by step, first the signs made of words.** Their look can be switched, and it should feel like the time of the story. [29 Dec][29s]
+- **The tools are built step by step, first the signs made of words.** Their look can be switched, and it should feel like the time of the story. The owner's favourites are carved stone and the medieval book; which one a film uses is open. [29 Dec][29s] [29 Dec][29u]
+- **A speech bubble says only what a source reports.** [29 Dec][29v]
 - On the map the owner changes directly what the viewer sees of a city. Who holds a city or an area, and where a border runs, changes only through an event and its fact; he leaves a note for the agent. [28 Dec][28g]
 
 ## Battles
@@ -153,6 +154,8 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 [29b]: decisions/2026-12.md#29-december-2026-0846-each-side-has-its-own-banner
 [29c]: decisions/2026-12.md#29-december-2026-1427-the-camera-stands-still-on-the-campaign-map
 [29t]: decisions/2026-12.md#29-december-2026-1211-one-sign-per-sentence
+[29v]: decisions/2026-12.md#29-december-2026-1734-what-a-speech-bubble-may-say
+[29u]: decisions/2026-12.md#29-december-2026-1726-carved-stone-and-the-medieval-book
 [29s]: decisions/2026-12.md#29-december-2026-1654-build-the-map-tools-in-a-look-that-can-be-switched
 [29m]: decisions/2026-12.md#29-december-2026-midday-men-beside-their-commander-on-the-map-over-time
 [28n]: decisions/2026-12.md#28-december-2026-2334-commanders-on-the-map-over-time
