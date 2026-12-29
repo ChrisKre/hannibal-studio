@@ -192,6 +192,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
     const wide = 1280 * v.mpu;
     const [was, now] = [standing(moving ? moving.at : at), standing(at)];
     const out: Leaders = [];
+    const edges = [-1, 1].map((k) => v.x + (k * (UNITS / 2) * canvas.width * v.mpu) / canvas.height) as [number, number];
     /** An army stands on its commander's side, but not beyond the picture's edge. */
     const sideFor = (who: string, x: number): -1 | 1 => {
       const [off, most] = [(x - v.x) / v.mpu, ((UNITS / 2) * canvas.width) / canvas.height - 150];
@@ -199,7 +200,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
     };
     for (const who of Object.keys(COMMANDERS)) {
       const [a, b] = [was.get(who), now.get(who)];
-      const put = (s: { spot: [number, number]; city: boolean; men?: Army | undefined }, alpha: number, large: number) => void (alpha > 0.02 && out.push({ of: who, person: who, name: COMMANDERS[who]!.name, number: s.men ? numberOf(s.men) : "", ...(s.men ? { men: { ...s.men, at: s.spot, side: sideFor(who, s.spot[0]) } } : {}), x: s.spot[0], y: s.spot[1] + (s.city ? 24 * v.mpu * blocks.lean : 0), alpha, large, go: 0 }));
+      const put = (s: { spot: [number, number]; city: boolean; men?: Army | undefined }, alpha: number, large: number) => void (alpha > 0.02 && out.push({ of: who, person: who, name: COMMANDERS[who]!.name, number: s.men ? numberOf(s.men) : "", ...(s.men ? { men: { ...s.men, at: s.spot, side: sideFor(who, s.spot[0]), seen: edges } } : {}), x: s.spot[0], y: s.spot[1] + (s.city ? 24 * v.mpu * blocks.lean : 0), alpha, large, go: 0 }));
       if (a && b && a.spot[0] === b.spot[0] && a.spot[1] === b.spot[1] && a.men === b.men) put(b, 1, a.large + (b.large - a.large) * f);
       else {
         if (a) put(a, Math.max(0, 1 - 2 * f), a.large);

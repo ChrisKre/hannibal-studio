@@ -7,14 +7,17 @@ import { mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
-import { packGround, readGround, unpackGround } from "../src/map/ground-pack.ts";
+import { packFile, packGround, readGround, unpackGround } from "../src/map/ground-pack.ts";
 import { type Footing, MAP_FAR } from "../src/scene/block-ground.ts";
 import { marching } from "../src/scene/blocks.ts";
 import type { DrawnGround } from "../src/scene/ground-check.ts";
 import { settled, standing } from "../src/scene/host.ts";
 import { type Group, momentOf, type Pair, resolve, type SceneFile, type Script } from "../src/scene/model.ts";
 import { roomAt } from "../src/scene/placing.ts";
-import { faultsAt, movedProblems, standFaults, standProblems } from "../src/scene/stand-check.ts";
+import { faultsAt, flatFooting, movedProblems, standFaults, standProblems } from "../src/scene/stand-check.ts";
+import { readWorld } from "../src/check/world.ts";
+import { forward } from "../src/map/projection.ts";
+import { armiesAt, seenAt } from "../src/map/world.ts";
 import { known } from "../src/studio/german.ts";
 
 const far = (d: number) => Math.max(-MAP_FAR, Math.min(MAP_FAR, d));
@@ -88,7 +91,37 @@ test("Placing: on the map over time nobody is left out silently; two armies at o
     assert.equal(q.men.length, Math.round(foot / q.per) + Math.round(horse / q.per));
     assert.ok(q.men.every((m) => italy.shore(m.x, m.y) > 0));
   }
+  const seen = [-4e5, 90000] as const;
+  const [, cut] = standing(two.map((a) => ({ ...a, seen })), 1e6, ground(() => MAP_FAR));
+  assert.ok(cut!.men.length === 50 && cut!.men.every((m) => m.x < seen[1]), "the picture's edge does not cut an army that has room inside it");
   assert.match(standing(two, 2.5e6, ground(() => -9000))[0]!.why!, /no land beside it/);
+});
+
+test("Placing: on the real map over time every army with a number finds room, on land and whole, also at spots in the water", () => {
+  const root = new URL("..", import.meta.url).pathname;
+  const [files, world] = [unpackGround(readFileSync(packFile(root, "campaign"))), readWorld(root)];
+  const on = flatFooting(files);
+  const spot = (id: string): Pair | null => {
+    const [p, site] = [files.stage.places?.find((q) => q.id === id), world.places[id]?.at];
+    return p ? [p.x, p.y] : site ? forward(files.stage.projection!, ...site) : null;
+  };
+  let seen = 0;
+  for (const [i, e] of world.steps.entries()) {
+    const [now, where] = [armiesAt(world, i), seenAt(world, i)];
+    const list = Object.entries(now).flatMap(([who, a]) => {
+      const at = spot(where[who]!.place);
+      return at && world.armies!.some((q) => q.who === who && q.at === e.id) ? [{ foot: a.foot, horse: a.horse, at, side: who === "hannibal" ? 1 as const : -1 as const }] : [];
+    });
+    for (const wide of list.length ? [1.06e6, 2.4e6] : [])
+      for (const [k, q] of standing(list, wide, on).entries()) {
+        const { foot = 0, horse = 0 } = list[k]!;
+        assert.equal(q.why, undefined, `${e.id} at ${wide / 1000} km`);
+        assert.equal(q.men.length, Math.round(foot / q.per) + Math.round(horse / q.per), e.id);
+        assert.deepEqual(q.men.filter((m) => on.shore(m.x, m.y) <= 0), [], e.id);
+        seen++;
+      }
+  }
+  assert.ok(seen >= 16, `${seen} armies looked at`);
 });
 
 const STREAM = (x: number) => x > 0 && x < 2000;

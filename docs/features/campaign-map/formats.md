@@ -77,3 +77,18 @@ A style made of a material adds:
 **A mix** names other styles, by side or by kind of sign: `{ "name": "…", "what": "…", "by": { "rome": "NAME", "none": "NAME" } }` or `"by_sign": { "speech": "NAME", "none": "NAME" }`. `none` is for everything else and must be there. A mix may name another mix.
 
 What colours and letters cannot do is a new function: in `PAINTS` or `EDGES` of `src/web/sign-look.ts`, or a painter for the whole sign in `src/web/sign-sheets.ts`. It follows from the box, the pointer and a seed alone, and is painted once and then only moved. The colours of the sides are never part of a style. A new typeface goes into `src/web/fonts/` with its licence and into `signs.fonts`.
+
+## Where an army stands
+
+One rule for scenes, trials and the map over time (`src/scene/placing.ts`, used by `src/scene/host.ts`; decided in [decisions](../../decisions.md)). The army's spot is where the scene or the event puts it, and the banner stays there. All lengths go with the picture's width.
+
+1. **A man cannot stand** nearer to the water than 0.6 % of the picture's width (6.4 km at most), higher than 1,500 m in a halt, on a city's model, or among the men of another army that he does not fight.
+2. **The whole army moves** to the nearest place where every man can stand, at most as far as its camp is wide. A loose camp takes the shape of the land; it never crosses water.
+3. **On tight land** the men stand closer (88 %, then 76 % of the usual distance), then one man stands for 2, 4 or 8 times as many soldiers. On the map over time that measure is the same for all armies in the picture.
+4. **Else there is no room.** The check, stills and films refuse the scene and say so; the panel of the map over time says it too.
+
+![Cannae on the map over time, before and after this rule: 25 of Varro's 86 men were missing and Hannibal's stood beyond Capua; now all stand near Cannae, one man for 2,000](evidence/where-armies-stand.jpg)
+
+On the map over time an army also stays inside the picture where there is room.
+
+`settled` in `host.ts` answers for one army without drawing, in 1 to 50 ms, in the browser too. What a scene allows on purpose: `afloat` and `stands` ([scenes](../scenes/formats.md#scenes-contentscenesidjson)).

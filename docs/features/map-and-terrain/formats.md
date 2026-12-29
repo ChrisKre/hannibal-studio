@@ -7,7 +7,7 @@ How each stage's ground is made, and what in it is measured, derived, chosen or 
 | Command | Does |
 |---|---|
 | `npm run map -- fetch [--record]` | Downloads every input listed in `data/provenance.json` into `data/cache/dem` and checks its sha256. `--record` writes the hash of a new input; a changed file is refused |
-| `npm run map -- build [STAGE]` | Heights to relief, rivers and saddle in `data/cache/map/STAGE` (outside git); the record in `data/map/STAGE.build.json`. About 40 s for the Alps stage |
+| `npm run map -- build [STAGE]` | Heights to relief, rivers and saddle in `data/cache/map/STAGE` (outside git); the record in `data/map/STAGE.build.json` and [the small map](#the-small-map) in `data/map/STAGE.ground.br` (both in git). About 40 s for the Alps stage |
 | `npm run map -- route [STAGE]` | The routes chosen in `data/map/STAGE.routes.json`, each a least-cost path over the stage's heights, into `data/map/STAGE.route.ID.json` (in git). About 4 s |
 | `npm run map -- upriver STAGE KM…` | The places that many kilometres up the stage's largest river, measured along the drawn line from where it reaches the sea: for reckoning a place a source gives only as a distance ([the crossing stage](#the-crossing-stage)) |
 | `npm run map -- sites` | Writes `data/sites/ID.json` for each place in `data/map/sites.json` from the recorded copy of the Pleiades gazetteer's place table ([place names](#place-names)) |
@@ -23,6 +23,10 @@ How each stage's ground is made, and what in it is measured, derived, chosen or 
 6. **Drawing** (`src/web/`): three.js draws the heights as a surface, with rivers, woods and troops, in the browser ([renderer](../renderer/README.md)).
 
 Single-threaded, fixed order, no clock or randomness in any output. Two builds give the same hashes; two renders give the same PNG bytes (tested on invented data in `npm test`, and checked by hand on the real stage).
+
+## The small map
+
+`data/map/STAGE.ground.br` (`src/map/ground-pack.ts`, 40 to 220 kB) says of every cell of a stage whether it is sea, lake, river or higher than 1,500 m, with the river lines and the stage's named places. `map build` writes it, and a test compares its `from` with the sha256 of `relief.bin` in `STAGE.build.json`. With it the check of [who stands where](../scenes/formats.md#scenes-contentscenesidjson) gives the same answer on GitHub, where no stage is built. It exists for `campaign`, `rhone` and `rhone-crossing`; the Alps stage gets one with its next build.
 
 ## What is what
 

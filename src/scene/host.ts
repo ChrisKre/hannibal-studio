@@ -363,6 +363,8 @@ export interface Standing {
   at: readonly [number, number];
   /** Where it stands if there is room: left (-1) or right (1) of its spot, as its commander's banner does beside another. */
   side: -1 | 1;
+  /** The picture's west and east edge, in stage metres: the army stays between them where there is room. */
+  seen?: readonly [number, number];
 }
 /** The men of one army on the map over time; `per`: how many soldiers one stands for. No men and why, where it has no room. */
 export interface Stands {
@@ -378,17 +380,21 @@ export interface Stands {
 export function standing(armies: readonly Standing[], wide: number, on: Footing, cities: Sight["cities"] = []): Stands[] {
   let best: { out: Stands[]; cost: number } | null = null;
   // Fewer men stand nearer to their spot: a man stands for more soldiers where that brings the farthest army a good deal nearer.
-  for (const [k, times] of FEWER.entries()) {
+  // Who is placed first takes the nearer land, so both ways round are tried.
+  const turns = armies.length > 1 ? [false, true] : [false];
+  for (const [k, times] of FEWER.entries()) for (const back of turns) {
     const per = S.over_time * times;
     let far = 0;
     const others: Pair[] = [];
-    const out = armies.map(({ foot = 0, horse = 0, at, side }) => {
+    const out = (back ? armies.toReversed() : armies).map(({ foot = 0, horse = 0, at, side, seen }): Stands => {
       const [f, h] = [foot, horse].map((n) => (n > 0 ? Math.max(1, Math.round(n / per)) : 0)) as [number, number];
       const shape = square(f, h, false);
       const [w, mid] = [spread(shape) + 2 * g, (Math.max(...shape.map((q) => q.y)) + Math.min(...shape.map((q) => q.y))) / 2];
       const tries = (reach: number): Try[] =>
         [side, -side].flatMap((s) => Array.from({ length: 9 }, (_, i) => (i * reach) / 8).flatMap((out) => Array.from({ length: 11 }, (_, i) => ((i % 2 ? -1 : 1) * ((i + 1) >> 1) * reach) / 8).filter((dy) => Math.hypot(out, dy) <= reach).map((dy): Try => ({ dx: s * (0.024 + w / 2 + out), dy: dy - mid, cost: Math.hypot(out, dy) / reach + (s === side ? 0 : 0.15) })))).sort((a, b) => a.cost - b.cost);
-      const place = settled(on, [at[0], at[1]], [{ wide, cities, others }], { order: "closed", foot: f, horse: h }, undefined, tries);
+      const inside = (q: Try) => !seen || (at[0] + (q.dx - w / 2) * wide > seen[0] && at[0] + (q.dx + w / 2) * wide < seen[1]);
+      const find = (list: (reach: number) => Try[]) => settled(on, [at[0], at[1]], [{ wide, cities, others }], { order: "closed", foot: f, horse: h }, undefined, list);
+      const place = (seen && find((reach) => tries(reach).filter(inside))) || find(tries);
       if (!place) return { men: [], per, why: "no land beside it within the width of its camp" };
       const men = place.slots.map((q) => ({ x: at[0] + q.x * wide, y: at[1] + q.y * wide, horse: q.kind === "h" }));
       others.push(...men.map((m): Pair => [m.x, m.y]));
@@ -396,7 +402,7 @@ export function standing(armies: readonly Standing[], wide: number, on: Footing,
       return { men, per };
     });
     const cost = far + 0.03 * k + out.filter((q) => q.why).length;
-    if (!best || cost < best.cost) best = { out, cost };
+    if (!best || cost < best.cost) best = { out: back ? out.reverse() : out, cost };
   }
   return best!.out;
 }
