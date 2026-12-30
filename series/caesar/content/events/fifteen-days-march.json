@@ -1,0 +1,25 @@
+{
+  "title": "Fifteen days behind the Helvetii",
+  "facts": [
+    "five-hundred-riders-beat-four-thousand",
+    "fifteen-days-behind-them",
+    "roman-grain-runs-short"
+  ],
+  "who": [
+    "caesar",
+    "helvetii"
+  ],
+  "when": {
+    "date": {
+      "from": "58",
+      "to": "58",
+      "sure": "guessed"
+    },
+    "from": [
+      "meeting-day-at-the-rhone"
+    ]
+  },
+  "after": [
+    "divico-meets-caesar"
+  ]
+}

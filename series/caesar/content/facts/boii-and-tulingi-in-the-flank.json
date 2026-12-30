@@ -1,0 +1,31 @@
+{
+  "claim": "When the Helvetii had fallen back to a hill about a mile away and the Romans followed, the Boii and Tulingi, about fifteen thousand men by Caesar’s count, who closed the column, attacked the Romans in their open flank; the Helvetii on the hill pressed forward again, and the Romans fought on two fronts, the first two lines against the one and the third against the others",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-25",
+      "words": "mons suberat circiter mille passuum spatio"
+    },
+    {
+      "source": "caesar-gallic-latin-1-25",
+      "words": "Boi et Tulingi, qui hominum milibus circiter XV agmen hostium claudebant"
+    },
+    {
+      "source": "caesar-gallic-latin-1-25",
+      "words": "nostros ab latere aperto adgressi circumvenire"
+    },
+    {
+      "source": "caesar-gallic-latin-1-25",
+      "words": "rursus instare et proelium redintegrare coeperunt"
+    },
+    {
+      "source": "caesar-gallic-latin-1-25",
+      "words": "prima et secunda acies, ut victis ac submotis resisteret, tertia, ut venientes sustineret"
+    }
+  ],
+  "status": "compared",
+  "hook": "The victory is almost won when the rear of the column arrives",
+  "compared": {
+    "hash": "893a7c7523d1f56995d8d1ed5573c2a982e20e3ff152474d56f6fbc199e5cc36"
+  }
+}

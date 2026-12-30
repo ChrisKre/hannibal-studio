@@ -1,0 +1,31 @@
+{
+  "claim": "Caesar writes that three quarters of the Helvetii had crossed the Saône when he set out in the third watch of the night with three legions, fell on the quarter still on the near bank, weighed down and unsuspecting, and killed a great part of them; the rest fled and hid in the nearest woods",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-12",
+      "words": "tres iam partes copiarum Helvetios id flumen traduxisse, quartam vero partem citra flumen Ararim reliquam esse"
+    },
+    {
+      "source": "caesar-gallic-latin-1-12",
+      "words": "de tertia vigilia cum legionibus tribus e castris profectus"
+    },
+    {
+      "source": "caesar-gallic-latin-1-12",
+      "words": "Eos impeditos et inopinantes adgressus magnam partem eorum concidit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-12",
+      "words": "in proximas silvas abdiderunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "They have been crossing for twenty days. The last quarter does not get over",
+  "disputed_by": [
+    "plutarch-labienus-at-the-saone",
+    "appian-labienus-at-the-saone"
+  ],
+  "compared": {
+    "hash": "9fbd5d2fedbfa1ef22b5920a12a0d5a8d4afab9b3f1e0da5ae16f1f378de1bcc"
+  }
+}

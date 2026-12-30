@@ -1,0 +1,24 @@
+{
+  "title": "Dumnorix opens the way through the Sequani",
+  "facts": [
+    "dumnorix-opens-the-narrow-way"
+  ],
+  "who": [
+    "dumnorix",
+    "sequani",
+    "helvetii"
+  ],
+  "when": {
+    "date": {
+      "from": "58",
+      "to": "58",
+      "sure": "guessed"
+    },
+    "from": [
+      "meeting-day-at-the-rhone"
+    ]
+  },
+  "after": [
+    "rhone-crossing-fails"
+  ]
+}

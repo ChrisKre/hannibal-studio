@@ -1,0 +1,23 @@
+{
+  "claim": "The next day only two days were left until the army’s grain had to be handed out, and Bibracte, by far the largest and richest town of the Aedui, was no more than eighteen miles away; so Caesar turned away from the Helvetii and made for Bibracte",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-23",
+      "words": "omnino biduum supererat, cum exercitui frumentum metiri oporteret"
+    },
+    {
+      "source": "caesar-gallic-latin-1-23",
+      "words": "a Bibracte, oppido Haeduorum longe maximo et copiosissimo, non amplius milibus passuum XVIII aberat"
+    },
+    {
+      "source": "caesar-gallic-latin-1-23",
+      "words": "iter ab Helvetiis avertit ac Bibracte ire contendit"
+    }
+  ],
+  "status": "compared",
+  "hook": "He lets them go, for bread",
+  "compared": {
+    "hash": "a88c910a1689be65108f27dfd6640c37dcd6731e4492bb0799b58c262e0b92b9"
+  }
+}

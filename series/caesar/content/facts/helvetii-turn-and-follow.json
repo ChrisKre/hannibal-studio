@@ -1,0 +1,27 @@
+{
+  "claim": "Runaways belonging to Lucius Aemilius, who commanded a troop of Gallic horsemen, told the Helvetii; they changed their plan, turned round and began to attack the Roman rear. Caesar offers two reasons: they may have thought the Romans were leaving out of fear, or hoped to cut them off from their grain",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-23",
+      "words": "per fugitivos L. Aemilii, decurionis equitum Gallorum, hostibus nuntiatur"
+    },
+    {
+      "source": "caesar-gallic-latin-1-23",
+      "words": "seu quod timore perterritos Romanos discedere a se existimarent"
+    },
+    {
+      "source": "caesar-gallic-latin-1-23",
+      "words": "sive eo quod re frumentaria intercludi posse confiderent"
+    },
+    {
+      "source": "caesar-gallic-latin-1-23",
+      "words": "itinere converso nostros a novissimo agmine insequi ac lacessere coeperunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "The hunted turn round",
+  "compared": {
+    "hash": "5d55f7e2e358b02f4bec6e942d08b18f86ae2dd7c85f2f4ee1d0c50441dbcd17"
+  }
+}

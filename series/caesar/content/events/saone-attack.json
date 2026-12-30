@@ -1,0 +1,35 @@
+{
+  "title": "The attack at the Saône",
+  "facts": [
+    "saone-attack-on-the-last-quarter",
+    "plutarch-labienus-at-the-saone",
+    "appian-labienus-at-the-saone",
+    "tigurini-and-the-old-defeat",
+    "saone-bridged-in-a-day"
+  ],
+  "who": [
+    "caesar",
+    "labienus",
+    "tigurini"
+  ],
+  "where": {
+    "place": "saone",
+    "sure": "stated",
+    "from": [
+      "saone-attack-on-the-last-quarter"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "58",
+      "to": "58",
+      "sure": "guessed"
+    },
+    "from": [
+      "meeting-day-at-the-rhone"
+    ]
+  },
+  "after": [
+    "caesar-goes-after-them"
+  ]
+}

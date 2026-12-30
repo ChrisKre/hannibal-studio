@@ -1,0 +1,22 @@
+{
+  "claim": "Appian, too, says that Labienus, Caesar’s officer, defeated the Tigurini, falling on them unexpectedly by the river",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "appian-gallica-greek-1",
+      "words": "τοὺς μὲν οὖν Τιγυρίους ὑποστράτηγος αὐτοῦ Λαβιηνὸς ἐνίκησε"
+    },
+    {
+      "source": "appian-gallica-greek-15",
+      "words": "ἀδοκήτοις Τιγυρίοις περὶ τὸν ποταμὸν ἐπιπεσόντι"
+    }
+  ],
+  "status": "compared",
+  "hook": "A second writer gives the victory to the officer",
+  "disputed_by": [
+    "saone-attack-on-the-last-quarter"
+  ],
+  "compared": {
+    "hash": "d9e978ed38f945fe6387c80cdd8fa04d16c1952633a5354d5b3866153a70c017"
+  }
+}

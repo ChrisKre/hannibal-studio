@@ -1,0 +1,27 @@
+{
+  "claim": "Caesar names only two ways out for the Helvetii: a narrow, difficult one through the land of the Sequani between the Jura and the Rhône, where wagons could hardly pass one at a time, and a much easier one through the Roman province, across the Rhône, which can be forded in some places",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-6",
+      "words": "Erant omnino itinera duo"
+    },
+    {
+      "source": "caesar-gallic-latin-1-6",
+      "words": "unum per Sequanos, angustum et difficile, inter montem Iuram et flumen Rhodanum, vix qua singuli carri ducerentur"
+    },
+    {
+      "source": "caesar-gallic-latin-1-6",
+      "words": "alterum per provinciam nostram, multo facilius atque expeditius"
+    },
+    {
+      "source": "caesar-gallic-latin-1-6",
+      "words": "non nullis locis vado transitur"
+    }
+  ],
+  "status": "compared",
+  "hook": "One way is hard and one is easy, and the easy one runs through Rome’s land",
+  "compared": {
+    "hash": "f1c32859a6c429ada6b3e879d7a8f98063de7c079a4f5fa7ae34dd3ff1ce5620"
+  }
+}

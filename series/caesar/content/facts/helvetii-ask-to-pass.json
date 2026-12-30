@@ -1,0 +1,23 @@
+{
+  "claim": "The Helvetii sent their noblest men to Caesar to say they meant to pass through the province without doing any harm, because they had no other way, and to ask his permission",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-7",
+      "words": "legatos ad eum mittunt nobilissimos civitatis"
+    },
+    {
+      "source": "caesar-gallic-latin-1-7",
+      "words": "sine ullo maleficio iter per provinciam facere, propterea quod aliud iter haberent nullum"
+    },
+    {
+      "source": "caesar-gallic-latin-1-7",
+      "words": "rogare ut eius voluntate id sibi facere liceat"
+    }
+  ],
+  "status": "compared",
+  "hook": "They ask first",
+  "compared": {
+    "hash": "f35097d712e4c7d5fd2b9a68516c6a18375b7e5006fc0fc65b869be1f70228c4"
+  }
+}

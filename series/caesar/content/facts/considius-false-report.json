@@ -1,0 +1,27 @@
+{
+  "claim": "Caesar writes that Publius Considius, held to be very experienced in war and sent ahead with the scouts, galloped up and reported that the enemy held the hill; Caesar pulled back and drew up his line, while Labienus waited on the summit as ordered; only late in the day did scouts report that his own men held the hill, that the Helvetii had moved on, and that Considius in his fear had reported something he had not seen",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-21",
+      "words": "P. Considius, qui rei militaris peritissimus habebatur"
+    },
+    {
+      "source": "caesar-gallic-latin-1-22",
+      "words": "Considius equo admisso ad eum accurrit, dicit montem, quem a Labieno occupari voluerit, ab hostibus teneri"
+    },
+    {
+      "source": "caesar-gallic-latin-1-22",
+      "words": "Labienus, ut erat ei praeceptum a Caesare ne proelium committeret"
+    },
+    {
+      "source": "caesar-gallic-latin-1-22",
+      "words": "Multo denique die per exploratores Caesar cognovit et montem a suis teneri et Helvetios castra, movisse et Considium timore perterritum quod non vidisset pro viso sibi renuntiavisse"
+    }
+  ],
+  "status": "compared",
+  "hook": "One frightened man undoes the whole plan",
+  "compared": {
+    "hash": "c226fa204136a385501100dcf27c66b3629134aa262d64fe2329a68f87a28fb1"
+  }
+}

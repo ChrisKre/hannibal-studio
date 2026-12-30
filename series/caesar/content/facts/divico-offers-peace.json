@@ -1,0 +1,23 @@
+{
+  "claim": "Caesar writes that Divico, who had led the Helvetii in the war against Cassius, came as their envoy and said that if Rome made peace, they would go and stay wherever Caesar settled them, but if he went on with the war, he should remember Rome’s old defeat",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-13",
+      "words": "Divico princeps fuit, qui bello Cassiano dux Helvetiorum fuerat"
+    },
+    {
+      "source": "caesar-gallic-latin-1-13",
+      "words": "in eam partem ituros atque ibi futuros Helvetios ubi eos Caesar constituisset atque esse voluisset"
+    },
+    {
+      "source": "caesar-gallic-latin-1-13",
+      "words": "reminisceretur et veteris incommodi populi Romani"
+    }
+  ],
+  "status": "compared",
+  "hook": "The offer is on the table: tell us where to live",
+  "compared": {
+    "hash": "39f70e13043df09a3d81de186d8da108fb020a8098637320ec45929fc56609ef"
+  }
+}

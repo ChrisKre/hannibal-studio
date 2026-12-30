@@ -1,0 +1,23 @@
+{
+  "claim": "On the news Caesar hurried from Rome by the longest marches he could to Geneva and had the bridge there torn down; there was only one legion in all Further Gaul, and he ordered the province to raise as many soldiers as it could",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-7",
+      "words": "maturat ab urbe proficisci et quam maximis potest itineribus in Galliam ulteriorem contendit et ad Genavam pervenit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-7",
+      "words": "Provinciae toti quam maximum potest militum numerum imperat (erat omnino in Gallia ulteriore legio una)"
+    },
+    {
+      "source": "caesar-gallic-latin-1-7",
+      "words": "pontem, qui erat ad Genavam, iubet rescindi"
+    }
+  ],
+  "status": "compared",
+  "hook": "He has one legion, and he starts by destroying a bridge",
+  "compared": {
+    "hash": "32eccb003ff6228ac69ab571e77ea77aa65d22eff375019777de92a8183dcd37"
+  }
+}

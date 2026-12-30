@@ -1,0 +1,26 @@
+{
+  "claim": "Suetonius says Caesar chose the Gallic provinces above all others because they offered suitable material for triumphs",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "suetonius-julius-latin-22",
+      "words": "ex omni prouinciarum copia Gallias potissimum elegit"
+    },
+    {
+      "source": "suetonius-julius-latin-22",
+      "words": "idonea sit materia triumphorum"
+    },
+    {
+      "source": "suetonius-julius-rolfe-22",
+      "words": "furnish suitable material for triumphs"
+    }
+  ],
+  "status": "compared",
+  "hook": "A province picked for the victories it promises",
+  "disputed_by": [
+    "caesars-reason-to-stop-them"
+  ],
+  "compared": {
+    "hash": "600ca0ef1b552d990daf0722dad138e69b69507ca19d515cee8cbc0074af6d49"
+  }
+}

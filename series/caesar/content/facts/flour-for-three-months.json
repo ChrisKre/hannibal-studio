@@ -1,0 +1,15 @@
+{
+  "claim": "Each of the Helvetii was told to take ground meal for three months from home",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-5",
+      "words": "trium mensum molita cibaria sibi quemque domo efferre iubent"
+    }
+  ],
+  "status": "compared",
+  "hook": "From the first day the bread is running out",
+  "compared": {
+    "hash": "8eb598b968c700f7be43c22f1554de2d8e0169bba89dbcf48280156a2ebd3235"
+  }
+}

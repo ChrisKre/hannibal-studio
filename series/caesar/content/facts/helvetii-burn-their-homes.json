@@ -1,0 +1,19 @@
+{
+  "claim": "Caesar writes that the Helvetii set fire to all their towns, about twelve, their villages, about four hundred, and the remaining private houses, and burned all the grain they were not going to carry, so that with no hope of returning home they would be readier for every danger",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-5",
+      "words": "oppida sua omnia, numero ad duodecim, vicos ad quadringentos, reliqua privata aedificia incendunt"
+    },
+    {
+      "source": "caesar-gallic-latin-1-5",
+      "words": "frumentum omne, praeter quod secum portaturi erant, comburunt, ut domum reditionis spe sublata paratiores ad omnia pericula subeunda essent"
+    }
+  ],
+  "status": "compared",
+  "hook": "They burn their own way back",
+  "compared": {
+    "hash": "e83fe656d961befdac311fac4f7fa65b29a5b47f34597216874ed9056c047539"
+  }
+}

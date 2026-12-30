@@ -1,0 +1,26 @@
+{
+  "claim": "Plutarch gives the Helvetii and Tigurini as 300,000 in all, 190,000 of them fighting men, and says more than 100,000 survived the battle",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "plutarch-caesar-greek-18",
+      "words": "τριάκοντα μὲν αἱ πᾶσαι μυριάδες ὄντες, εἴκοσι δὲ αἱ μαχόμεναι μιᾶς δέουσαι"
+    },
+    {
+      "source": "plutarch-caesar-greek-18",
+      "words": "ὄντας ὑπὲρ δέκα μυριάδας"
+    },
+    {
+      "source": "plutarch-caesar-perrin-18",
+      "words": "three hundred thousand in all, of whom one hundred and ninety thousand were fighting men"
+    }
+  ],
+  "status": "compared",
+  "hook": "Plutarch has fewer people and twice as many fighters",
+  "disputed_by": [
+    "caesar-368000-on-the-lists"
+  ],
+  "compared": {
+    "hash": "27107cb30de59a23d437b40ac0deeb69c0b1774ac964e4dcc314574908bf45f8"
+  }
+}

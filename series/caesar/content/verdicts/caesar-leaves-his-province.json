@@ -1,0 +1,8 @@
+{
+  "fact": "caesar-leaves-his-province",
+  "hash": "c6977ec940bc287e93a08b5a5e60cfb327e38f1af6b28623ecbd0419af90cd85",
+  "verdict": "supported",
+  "reason": "1.10 [4]: he leads the army from the Allobroges to the Segusiavi; 'Hi sunt extra provinciam trans Rhodanum primi'.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

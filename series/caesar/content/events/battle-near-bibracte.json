@@ -1,0 +1,32 @@
+{
+  "title": "The battle near Bibracte",
+  "facts": [
+    "roman-line-on-the-slope",
+    "caesar-sends-the-horses-away",
+    "plutarch-the-horse-for-the-pursuit",
+    "javelins-pin-the-shields",
+    "boii-and-tulingi-in-the-flank",
+    "battle-until-deep-night",
+    "plutarch-women-and-children-at-the-wagons",
+    "caesar-on-the-night-of-the-wagons",
+    "survivors-march-through-the-night"
+  ],
+  "who": [
+    "caesar",
+    "helvetii",
+    "boii"
+  ],
+  "when": {
+    "date": {
+      "from": "58",
+      "to": "58",
+      "sure": "guessed"
+    },
+    "from": [
+      "meeting-day-at-the-rhone"
+    ]
+  },
+  "after": [
+    "caesar-turns-to-bibracte"
+  ]
+}

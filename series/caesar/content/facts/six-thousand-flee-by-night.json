@@ -1,0 +1,23 @@
+{
+  "claim": "Caesar writes that about six thousand people of the canton Verbigenus fled by night towards the Rhine; he had them brought back and treated them \"as enemies\", and does not say what that meant",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-27",
+      "words": "circiter hominum milia VI eius pagi qui Verbigenus appellatur"
+    },
+    {
+      "source": "caesar-gallic-latin-1-27",
+      "words": "ad Rhenum finesque Germanorum contenderunt"
+    },
+    {
+      "source": "caesar-gallic-latin-1-28",
+      "words": "reductos in hostium numero habuit"
+    }
+  ],
+  "status": "compared",
+  "hook": "A few words, and six thousand people behind them",
+  "compared": {
+    "hash": "d20e8461994eb9fdec251bcd25e4cdb20ebe7946c743954b97f53f2053ee0e7e"
+  }
+}

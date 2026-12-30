@@ -1,0 +1,23 @@
+{
+  "claim": "The grain in the fields was not yet ripe, Caesar could hardly use the grain he had brought up the Saône because the Helvetii had turned away from the river, and the Aedui put him off day after day with the grain they had promised",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-16",
+      "words": "frumenta in agris matura non erant"
+    },
+    {
+      "source": "caesar-gallic-latin-1-16",
+      "words": "flumine Arari navibus subvexerat propterea uti minus poterat quod iter ab Arari Helvetii averterant"
+    },
+    {
+      "source": "caesar-gallic-latin-1-16",
+      "words": "Diem ex die ducere Haedui"
+    }
+  ],
+  "status": "compared",
+  "hook": "The hunter is running out of bread",
+  "compared": {
+    "hash": "f25e28986f338ae90324820ba35c71c6326f6972300c199a81320578587452ae"
+  }
+}

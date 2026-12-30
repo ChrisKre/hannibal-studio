@@ -1,0 +1,31 @@
+{
+  "title": "The Helvetii surrender and are sent home",
+  "facts": [
+    "helvetii-surrender",
+    "six-thousand-flee-by-night",
+    "sent-home-to-rebuild",
+    "boii-stay-with-the-aedui",
+    "caesar-368000-on-the-lists",
+    "caesar-110000-went-home",
+    "plutarch-300000-helvetii",
+    "appian-200000-helvetii"
+  ],
+  "who": [
+    "helvetii",
+    "caesar",
+    "boii"
+  ],
+  "when": {
+    "date": {
+      "from": "58",
+      "to": "58",
+      "sure": "guessed"
+    },
+    "from": [
+      "meeting-day-at-the-rhone"
+    ]
+  },
+  "after": [
+    "battle-near-bibracte"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Orgetorix is tried and dies",
+  "facts": [
+    "orgetorix-dies-before-the-march"
+  ],
+  "who": [
+    "orgetorix",
+    "helvetii"
+  ],
+  "when": {
+    "date": {
+      "from": "61",
+      "to": "58",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "helvetii-decide-to-leave"
+  ]
+}

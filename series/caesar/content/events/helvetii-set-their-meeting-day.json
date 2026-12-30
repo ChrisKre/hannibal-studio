@@ -1,0 +1,23 @@
+{
+  "title": "The Helvetii set the day to meet at the Rhône",
+  "facts": [
+    "meeting-day-at-the-rhone",
+    "two-ways-out"
+  ],
+  "who": [
+    "helvetii"
+  ],
+  "when": {
+    "date": {
+      "from": "58",
+      "to": "58",
+      "sure": "guessed"
+    },
+    "from": [
+      "meeting-day-at-the-rhone"
+    ]
+  },
+  "after": [
+    "helvetii-burn-their-towns"
+  ]
+}

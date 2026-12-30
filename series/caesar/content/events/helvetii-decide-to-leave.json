@@ -1,0 +1,18 @@
+{
+  "title": "The Helvetii decide to leave their country",
+  "facts": [
+    "helvetii-shut-in",
+    "helvetii-prepare-two-years"
+  ],
+  "who": [
+    "helvetii",
+    "orgetorix"
+  ],
+  "when": {
+    "date": {
+      "from": "61",
+      "to": "60",
+      "sure": "guessed"
+    }
+  }
+}

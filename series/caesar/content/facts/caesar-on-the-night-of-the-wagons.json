@@ -1,0 +1,23 @@
+{
+  "claim": "In his chapter on the end of the battle Caesar names no women or children among the fighters or the dead at the wagons and gives no number of Roman dead; he writes only that his men could not follow for three days because of the soldiers’ wounds and the burial of the dead",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-26",
+      "words": "propter vulnera militum et propter sepulturam occisorum nostri"
+    },
+    {
+      "source": "caesar-gallic-latin-1-26",
+      "words": "eos sequi non potuissent"
+    },
+    {
+      "source": "caesar-gallic-latin-1-26",
+      "words": "Orgetorigis filia atque unus e filiis captus est"
+    }
+  ],
+  "status": "compared",
+  "hook": "What Caesar does not write about this night",
+  "compared": {
+    "hash": "3bf7f75db695ffba6a64d20248e23b86d9480fdaf3ba06631d3ca07305a34079"
+  }
+}
