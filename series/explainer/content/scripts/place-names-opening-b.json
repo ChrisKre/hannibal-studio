@@ -1,0 +1,67 @@
+{
+  "title": "Vorspann B: Der Mann mit dem anderen Namen",
+  "language": "de",
+  "beats": [
+    {
+      "id": "mann-brief",
+      "text": "Dieser Mann will, dass Namen verschwinden. Sein Brief ist geheim, und er trägt das Datum 14. Juni 1937.",
+      "see": "Typewriter keys in close-up; a hand puts a sheet into an envelope. Sound: keys like shots",
+      "facts": [
+        "letter-1937"
+      ]
+    },
+    {
+      "id": "mann-doerfer",
+      "text": "Er meint keine Menschen. Er meint Dörfer, Flüsse und Bäche mit wendischen Namen. Sie sollen weg, „nach und nach“.",
+      "see": "Village signs in fog, one after the other goes dark. Sound: a low tone",
+      "facts": [
+        "letter-1937"
+      ]
+    },
+    {
+      "id": "mann-listen",
+      "text": "Alle Landräte in Brandenburg sollen suchen, und ihre Listen sollen „erschöpfend“ sein.",
+      "see": "The same letter falls on desk after desk. Sound: stamps",
+      "facts": [
+        "letter-asks-for-lists"
+      ]
+    },
+    {
+      "id": "mann-stuertz",
+      "text": "Der Mann heißt Emil Stürtz, und er ist der Gauleiter der Provinz.",
+      "see": "The signature on the letter. No portrait: we have none we may show",
+      "facts": [
+        "letter-1937"
+      ]
+    },
+    {
+      "id": "mann-immer",
+      "text": "Aber hieß er schon immer so?",
+      "see": "The signature alone. Two seconds without speech",
+      "without_fact": "question"
+    },
+    {
+      "id": "mann-vormals",
+      "text": "In einem Personenlexikon steht hinter seinem Namen ein kleines Wort: vormals. Vormals Sturtzimil.",
+      "see": "A finger moves down a printed page and stops. Sound: a page turns, then silence",
+      "facts": [
+        "stuertz-sturtzimil"
+      ]
+    },
+    {
+      "id": "mann-spur",
+      "text": "Eine zweite Quelle haben wir dafür nicht gefunden. Aber wenn das stimmt, dann trug er selbst einmal einen anderen Namen, bevor er den Dörfern ihre Namen nehmen wollte.",
+      "see": "The two names over each other, then a village sign beside them",
+      "facts": [
+        "stuertz-sturtzimil",
+        "letter-1937"
+      ]
+    },
+    {
+      "id": "mann-frage",
+      "text": "Was ist an einem Namen so gefährlich?",
+      "see": "The sign alone. Three seconds without speech, then the title",
+      "without_fact": "question"
+    }
+  ]
+}
