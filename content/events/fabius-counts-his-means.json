@@ -1,0 +1,26 @@
+{
+  "title": "Fabius fights with what Rome has more of: food and men",
+  "facts": [
+    "polybius-fabius-uses-supplies-and-men"
+  ],
+  "who": [
+    "fabius",
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "fabius-takes-over-the-army"
+  ],
+  "before": [
+    "hannibal-in-the-falernian-plain"
+  ],
+  "topics": [
+    "strategy"
+  ]
+}

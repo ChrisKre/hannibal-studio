@@ -1,0 +1,8 @@
+{
+  "fact": "livy-minucius-learns-to-obey",
+  "hash": "4282c455b37c2123461113dab3e9c449d26560b84151b33977c082ceb661c4bf",
+  "verdict": "supported",
+  "reason": "Livy 22.29 [7]-[10] says it all: back in camp after Fabius's rescue, Minucius calls the soldiers together, ranks the three kinds of men (\"qui ipse consulat quid in rem sit\", loosely paraphrased in the claim as knowing what is needed), and says that since the first place is denied them they should hold the second, join camps with Fabius and obey while learning to command. The hook rests on \"parere prudenti\" in [9], with Fabius named in [10].",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}
