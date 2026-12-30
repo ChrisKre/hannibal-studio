@@ -1,8 +1,8 @@
 {
   "event": "caesar-at-geneva",
-  "hash": "fb816180d8acb81c5b000e697a79ec68bf2f999fb88e36897087589dc6cf98b8",
+  "hash": "5817356e3b312731e3ca99df4d6f317735fff4204bff31ad86676bded4066d46",
   "verdict": "supported",
-  "reason": "Caesar 1.7 says 'ad Genavam pervenit' and has him put the envoys off to the Ides of April; with the gathering set for 28 March 58 BC in 1.6, the reckoning falls in March to April.",
+  "reason": "Caesar 1.7 [1] has him arrive 'ad Genavam', and 1.7 [5] has him put the envoys off to gain time. The Helvetii were to gather on 28 March 58 (1.6 [3]); he came on news of their attempt and, already there, told the envoys to return by the Ides (13th) of April, so the reckoning falls within March to April.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

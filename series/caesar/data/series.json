@@ -26,12 +26,18 @@
     "boat": ["rome", "helvetii", "aedui", "neutral"]
   },
   "campaign": "caesar",
-  "cities": [],
+  "map_over_time": {
+    "stage": "gaul",
+    "year": 58,
+    "near": { "label": "Genf bis Bibracte", "x": 80000, "y": -50000, "mpu": 330 },
+    "about": "An interactive map of Gaul in Caesar's time. A slider moves through the events of the story; land and cities change as the events say, and commanders stand where a source has them. A click on a town, an area or a commander shows what is known and by which source. The owner can leave notes. Painted block style, German."
+  },
+  "cities": [{ "id": "rome", "rank": 1, "reach": 18 }],
   "german": {
     "sides": { "rome": "Römer", "helvetii": "Helvetier", "aedui": "Häduer" },
     "whose": { "caesar": "Caesars", "labienus": "des Labienus", "helvetii": "der Helvetier", "aedui": "der Häduer", "dumnorix": "des Dumnorix" },
     "people": { "caesar": "Caesar", "labienus": "Labienus", "orgetorix": "Orgetorix", "divico": "Divico", "dumnorix": "Dumnorix", "diviciacus": "Diviciacus" },
     "pieces": { "block.foot": "Fußvolk", "block.light": "Leichtes Fußvolk", "block.slingers": "Schleuderer", "block.horse": "Reiter", "block.legion": "Legionäre", "block.gauls": "Gallisches Fußvolk" },
-    "on_the_map": {}
+    "on_the_map": { "rome": "Rom", "geneva": "Genf", "caesar": "Caesar", "labienus": "Labienus", "considius": "Considius" }
   }
 }

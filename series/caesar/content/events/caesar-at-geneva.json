@@ -23,6 +23,15 @@
       "caesar-breaks-the-bridge-at-geneva"
     ]
   },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "caesar-breaks-the-bridge-at-geneva",
+        "helvetii-ask-to-pass"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "58-03",

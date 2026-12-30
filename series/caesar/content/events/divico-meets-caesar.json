@@ -10,6 +10,26 @@
     "divico",
     "caesar"
   ],
+  "where": {
+    "place": "saone-crossing",
+    "sure": "guessed"
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "divico-offers-peace",
+        "divico-gives-no-hostages"
+      ]
+    },
+    {
+      "who": "divico",
+      "from": [
+        "divico-offers-peace",
+        "divico-gives-no-hostages"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "58",

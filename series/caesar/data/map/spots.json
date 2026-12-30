@@ -1,0 +1,37 @@
+{
+  "about": "Spots for places that no gazetteer and no fact pins down, chosen by the studio so that the map over time can show who stood there (format: docs/features/map-and-terrain/formats.md). Each is a guess and the page says so; none of them backs a sentence. The same spots as on the close grounds of episode 1.",
+  "spots": {
+    "rhone-at-the-wall": {
+      "label": "Rhône zwischen Genf und dem Jura",
+      "at": [
+        6.0,
+        46.17
+      ],
+      "why": "Chosen: about the middle of the stretch Caesar's wall guarded, from Lake Geneva to the Jura (fact wall-from-the-lake-to-the-jura). At which fords the Helvetii tried, no source says."
+    },
+    "saone-crossing": {
+      "label": "Übergang über die Saône",
+      "at": [
+        4.7742,
+        45.9396
+      ],
+      "why": "No fact names the place. The studio chose a bend of the river some 20 km north of Lyon for the approved storyboard, because the picture needs a broad river with room on both banks. It is an example, not an identification."
+    },
+    "hill-of-the-lost-morning": {
+      "label": "Berg des verlorenen Morgens",
+      "at": [
+        4.1577,
+        46.7399
+      ],
+      "why": "Nobody knows where this hill was: no book in the library names it. An example, chosen for its shape for the approved storyboard. It lies some 5 km from the presumed battlefield only because the same ground was at hand; that says nothing about the march."
+    },
+    "battlefield-near-bibracte": {
+      "label": "Schlachtfeld bei Bibracte, vermutet",
+      "at": [
+        4.1024,
+        46.7103
+      ],
+      "why": "The owner chose the area, north-west of Toulon-sur-Arroux, as presumed (30 December 2026), after the notes of the Landmark edition; Goldsworthy says the battlefield cannot be located. The exact spot is the studio's reading of today's ground."
+    }
+  }
+}

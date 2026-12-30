@@ -101,5 +101,10 @@
         }
       ]
     }
+  ],
+  "towns": [
+    { "id": "geneva", "label": "Genava" },
+    { "id": "bibracte", "label": "Bibracte" },
+    { "id": "aquileia", "label": "Aquileia" }
   ]
 }

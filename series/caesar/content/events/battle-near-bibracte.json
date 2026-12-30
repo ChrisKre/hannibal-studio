@@ -24,6 +24,23 @@
     "helvetii",
     "boii"
   ],
+  "where": {
+    "place": "battlefield-near-bibracte",
+    "sure": "stated",
+    "from": [
+      "roman-line-on-the-slope",
+      "landmark-battlefield-near-toulon"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "roman-line-on-the-slope",
+        "caesar-sends-the-horses-away"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "58",
