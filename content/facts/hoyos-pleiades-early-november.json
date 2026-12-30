@@ -1,0 +1,15 @@
+{
+  "claim": "Hoyos also puts the setting of the Pleiades, and Hannibal's arrival on the plains of northern Italy, in early November",
+  "kind": "date",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c7.3"
+    }
+  ],
+  "hook": "Early November, by the stars",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "ba081c3e3139875638e3acb0ee8ff51a9f7d84996f7735428e75816b2aad987d"
+  }
+}

@@ -1,8 +1,8 @@
 {
   "event": "alps-night-at-the-white-rock",
-  "hash": "80526d5a226ca5cc6398f8f45667c2b125cf379babb580e717367757b61effc1",
+  "hash": "13b19f9743977d63693273753edd4e360048e8d4178f95c2663d07a2cd64ba6f",
   "verdict": "supported",
-  "reason": "The Greek of 3.53.5 puts Hannibal himself at the white rock overnight, and the summit reached on the ninth day, just after, makes this day 8.",
+  "reason": "Polybius 3.53.5 puts Hannibal himself at the λευκόπετρον for the night. Reckoning: town taken on day 1, rest on day 2 (3.52.1), fourth day of the renewed march is day 6 (3.52.2), two more days give day 8 (3.52.7-8), and the summit follows on the ninth day (3.53.9).",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-30"
 }

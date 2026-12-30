@@ -1,8 +1,8 @@
 {
   "event": "alps-summit-reached",
-  "hash": "3b1e6731e2200831111351e8b11b2d4e8c192174fb017b8e55136fb5237535f4",
+  "hash": "490c8847f5f89fcb393481c2a1e7cc2e5a50459f124e539eba04121612c7b68e",
   "verdict": "supported",
-  "reason": "Polybius 3.53.9 (Greek 'ἐναταῖος') and Livy 21.35.4 ('nono die in iugum Alpium perventum est') both state arrival at the summit on the ninth day.",
+  "reason": "Polybius 3.53.9 (ἐναταῖος δὲ διανύσας εἰς τὰς ὑπερβολὰς) and Livy 21.35.4 (nono die in iugum Alpium perventum est) both put the arrival at the top of the pass on a ninth day, so the place is stated and the unnamed pass claims no more than they say. Neither section says from which event the nine days are counted; Lazenby p45 prefers counting from the gorge battle, while Hoyos 2003 c8.6 counts from the start of the ascent. Day 9 is therefore one possible reading, is marked guessed, and is not ruled out by the passages.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

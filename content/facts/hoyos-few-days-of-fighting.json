@@ -1,0 +1,15 @@
+{
+  "claim": "Hoyos says that in the fifteen days from entering the mountains to reaching northern Italy the army fought seriously only on four or five, and that it gained plenty of supplies on the way",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c7.3"
+    }
+  ],
+  "hook": "Four or five days of hard fighting, not fifteen",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "d7e069930a8e8bb85b4c54411d71fa22d6da4b17e29f48333d600b8475b9498c"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "claim": "Lazenby thinks that Hannibal probably reached Italy in the first two weeks of November",
+  "kind": "date",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p48"
+    }
+  ],
+  "hook": "Probably the first half of November",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "84b12c5f0fc0eebbf4672d8d7d730939d3c6b079aaad879d4df6479f80f04c33"
+  }
+}

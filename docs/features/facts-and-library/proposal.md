@@ -5,7 +5,7 @@ Nothing here is decided. When a point is settled it goes into the [decisions](..
 | Question | Now | Who |
 |---|---|---|
 | Which writers count as the canon, and how is interpretation marked? | [Below](#a-canon-of-sources-and-room-for-marked-interpretation-46), eleven questions ([#46](https://github.com/ChrisKre/hannibal-studio/issues/46)) | The owner |
-| Three books wait for their gate: *Roman Warfare*, the Smith thesis, *Mastering the West* | Not read until then ([#84](https://github.com/ChrisKre/hannibal-studio/issues/84), [#85](https://github.com/ChrisKre/hannibal-studio/issues/85), [#87](https://github.com/ChrisKre/hannibal-studio/issues/87)) | The owner: ten pages each |
+| Three books wait for their gate: *Roman Warfare*, the Smith thesis, *Hannibal's War* | Not read by the routine until then; *Hannibal's War* only by hand where the owner asked for it ([#84](https://github.com/ChrisKre/hannibal-studio/issues/84), [#85](https://github.com/ChrisKre/hannibal-studio/issues/85), [#732](https://github.com/ChrisKre/hannibal-studio/issues/732)) | The owner: ten pages each |
 | When do Read and Verify run again? | Off since 20 December | The owner |
 | How often is the verifier wrong? | Unknown: the owner's sample has not been taken, no fact is signed. The command that draws it is not built ([#37](https://github.com/ChrisKre/hannibal-studio/issues/37)) | Harness, then the owner |
 | Topic labels on facts, from a fixed list | Decided on 6 December, not built ([#58](https://github.com/ChrisKre/hannibal-studio/issues/58)). Events carry free words meanwhile | Harness |

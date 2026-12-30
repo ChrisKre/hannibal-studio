@@ -1,0 +1,17 @@
+{
+  "claim": "Lazenby counts the nine days to the summit from the battle in the gorge, not from the start of the climb, and thinks that the march from the gorge to the top of the pass took several days",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p45"
+    }
+  ],
+  "hook": "Nine days, but counted from where?",
+  "status": "compared",
+  "disputed_by": [
+    "nine-days-up"
+  ],
+  "compared": {
+    "hash": "3f95d87644a01dc85cc0c3a5ba0d4ccb9b1155d40fd4ef5b4ffe755b3819cc58"
+  }
+}

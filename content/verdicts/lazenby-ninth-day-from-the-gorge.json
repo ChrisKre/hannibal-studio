@@ -1,0 +1,9 @@
+{
+  "fact": "lazenby-ninth-day-from-the-gorge",
+  "hash": "1f3baf03edfd908af9836a1d6b9e5c3d56c235900f6c8f5431b3dd630d186d3d",
+  "verdict": "supported",
+  "reason": "Page 45 takes the gorge battle as the natural starting point of the ninth day, on the rule that each count runs from the event told just before, which excludes the start of the climb. It also infers several days of marching between gorge and pass, and admits doubt about Polybius' meaning.",
+  "by": "fact-verifier",
+  "date": "2026-12-30",
+  "doubted": true
+}

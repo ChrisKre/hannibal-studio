@@ -1,0 +1,17 @@
+{
+  "claim": "Lazenby thinks Hannibal reached the Island, after the crossing of the Rhône, probably at the end of September",
+  "kind": "date",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p39"
+    }
+  ],
+  "hook": "Probably still September",
+  "status": "compared",
+  "disputed_by": [
+    "hoyos-rhone-mid-october"
+  ],
+  "compared": {
+    "hash": "bd59a3e0848d90c4d8843971987cfa733cb42d469482fcc0629278c59e6261f5"
+  }
+}
