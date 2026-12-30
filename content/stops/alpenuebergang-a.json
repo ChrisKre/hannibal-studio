@@ -1,0 +1,552 @@
+{
+  "format": 1,
+  "script": "alpenuebergang-a",
+  "stage": "campaign",
+  "after": "rhone-uebergang-d",
+  "covers": [
+    "insel-brueder",
+    "insel-lohn",
+    "weg-fuehrer",
+    "weg-fluss",
+    "weg-berge",
+    "gipfel-scipio"
+  ],
+  "rivers": [
+    {
+      "id": "rhone",
+      "name": "Rhône",
+      "through": [
+        4.68,
+        43.83
+      ]
+    },
+    {
+      "id": "isere",
+      "name": "Isère",
+      "through": [
+        5.0,
+        44.99
+      ]
+    },
+    {
+      "id": "po",
+      "name": "Po",
+      "through": [
+        9.2,
+        45.1
+      ]
+    },
+    {
+      "id": "arno",
+      "name": "Arno",
+      "through": [
+        10.9,
+        43.68
+      ],
+      "either": "No fact says on which side of the Arno he landed, and no sentence speaks of the river."
+    }
+  ],
+  "stops": [
+    {
+      "id": "heer-an-der-insel",
+      "army": "carthaginian-army",
+      "on": {
+        "card": "insel-brueder",
+        "cast": "heer"
+      },
+      "event": "march-to-the-island",
+      "place": {
+        "near": "the-island",
+        "east_km": 5,
+        "north_km": -6
+      },
+      "banks": [
+        {
+          "river": "rhone",
+          "bank": "left"
+        },
+        {
+          "river": "isere",
+          "bank": "left"
+        }
+      ],
+      "ground": "plain",
+      "doing": "halt",
+      "facts": [
+        "island-four-days"
+      ],
+      "assume": "Where the Island lay is disputed; the studio takes the land where the Isère meets the Rhône. The army halts below the point where the two rivers meet.",
+      "came": {
+        "how": "march",
+        "days": 1,
+        "facts": [
+          "island-four-days",
+          "march-away-from-the-sea"
+        ]
+      }
+    },
+    {
+      "id": "aelterer-steht",
+      "army": "the elder brother",
+      "on": {
+        "card": "insel-brueder",
+        "cast": "aelterer"
+      },
+      "event": "march-braneus-restored",
+      "place": {
+        "near": "the-island",
+        "east_km": 16,
+        "north_km": 13
+      },
+      "banks": [
+        {
+          "river": "isere",
+          "bank": "right"
+        }
+      ],
+      "ground": "hills",
+      "doing": "wait",
+      "facts": [
+        "polybius-elder-brother"
+      ],
+      "assume": "Where the Island lay is disputed; the studio takes the land where the Isère meets the Rhône. No source says where in it the brothers stood."
+    },
+    {
+      "id": "juengerer-steht",
+      "army": "the younger brother",
+      "on": {
+        "card": "insel-brueder",
+        "cast": "juengerer"
+      },
+      "event": "march-braneus-restored",
+      "place": {
+        "near": "the-island",
+        "east_km": 16,
+        "north_km": 27
+      },
+      "ground": "hills",
+      "doing": "wait",
+      "facts": [
+        "polybius-elder-brother"
+      ],
+      "assume": "Where the Island lay is disputed; the studio takes the land where the Isère meets the Rhône. No source says where in it the brothers stood."
+    },
+    {
+      "id": "heer-ausgeruestet",
+      "army": "carthaginian-army",
+      "on": {
+        "card": "insel-lohn",
+        "cast": "heer"
+      },
+      "event": "march-braneus-restored",
+      "place": {
+        "river": "isere",
+        "up_km": 36,
+        "off_km": 3
+      },
+      "banks": [
+        {
+          "river": "isere",
+          "bank": "right"
+        }
+      ],
+      "ground": "plain",
+      "doing": "march",
+      "facts": [
+        "polybius-elder-brother"
+      ],
+      "assume": "Where the Island lay is disputed; the studio takes the land where the Isère meets the Rhône. That he crossed the Isère into it is our reading.",
+      "came": {
+        "how": "march",
+        "facts": [
+          "polybius-elder-brother"
+        ],
+        "assume": "The way through the Island is chosen."
+      }
+    },
+    {
+      "id": "aelterer-folgt",
+      "army": "the elder brother",
+      "on": {
+        "card": "insel-lohn",
+        "cast": "aelterer"
+      },
+      "event": "march-braneus-restored",
+      "place": {
+        "river": "isere",
+        "up_km": 27,
+        "off_km": 3
+      },
+      "banks": [
+        {
+          "river": "isere",
+          "bank": "right"
+        }
+      ],
+      "ground": "plain",
+      "doing": "march",
+      "facts": [
+        "polybius-elder-brother"
+      ],
+      "assume": "Where the Island lay is disputed; the studio takes the land where the Isère meets the Rhône. He follows as the rearguard.",
+      "came": {
+        "how": "march",
+        "facts": [
+          "polybius-elder-brother"
+        ]
+      }
+    },
+    {
+      "id": "juengerer-vertrieben",
+      "army": "the younger brother",
+      "on": {
+        "card": "insel-lohn",
+        "cast": "juengerer"
+      },
+      "event": "march-braneus-restored",
+      "place": {
+        "near": "the-island",
+        "east_km": 20,
+        "north_km": 55
+      },
+      "ground": "plain",
+      "doing": "march",
+      "facts": [
+        "polybius-elder-brother"
+      ],
+      "assume": "No source says where the driven-out brother went.",
+      "came": {
+        "how": "march",
+        "facts": [
+          "polybius-elder-brother"
+        ],
+        "assume": "The way is chosen."
+      }
+    },
+    {
+      "id": "heer-vor-den-bergen",
+      "army": "carthaginian-army",
+      "on": {
+        "card": "weg-fuehrer",
+        "cast": "heer"
+      },
+      "event": "march-along-the-river",
+      "place": {
+        "river": "isere",
+        "up_km": 58,
+        "off_km": 3
+      },
+      "banks": [
+        {
+          "river": "isere",
+          "bank": "right"
+        }
+      ],
+      "ground": "hills",
+      "doing": "halt",
+      "facts": [
+        "river-not-named"
+      ],
+      "assume": "The river is taken to be the Isère, and the place on it is chosen: the last open land before the mountains.",
+      "came": {
+        "how": "march",
+        "facts": [
+          "river-not-named"
+        ]
+      }
+    },
+    {
+      "id": "heer-am-fuss",
+      "army": "carthaginian-army",
+      "on": {
+        "card": "weg-fluss",
+        "cast": "heer"
+      },
+      "event": "march-along-the-river",
+      "place": {
+        "near": "the-island",
+        "east_km": 91,
+        "north_km": 60
+      },
+      "ground": "plain",
+      "doing": "march",
+      "facts": [
+        "river-not-named"
+      ],
+      "assume": "Ten days along the Isère, taken as the river Polybius does not name; the foot of the mountains by this way.",
+      "came": {
+        "how": "march",
+        "days": 10,
+        "facts": [
+          "river-not-named"
+        ]
+      }
+    },
+    {
+      "id": "aelterer-begleitet",
+      "army": "the elder brother",
+      "on": {
+        "card": "weg-fluss",
+        "cast": "aelterer"
+      },
+      "event": "march-along-the-river",
+      "place": {
+        "near": "the-island",
+        "east_km": 86,
+        "north_km": 51
+      },
+      "ground": "valley",
+      "doing": "march",
+      "facts": [
+        "allobroges-wait-for-the-escort"
+      ],
+      "assume": "Behind the army, on the same way.",
+      "came": {
+        "how": "march",
+        "days": 10,
+        "facts": [
+          "allobroges-wait-for-the-escort"
+        ]
+      }
+    },
+    {
+      "id": "allobroger-halten-abstand",
+      "army": "allobroges",
+      "on": {
+        "card": "weg-fluss",
+        "cast": "allobroger"
+      },
+      "event": "march-along-the-river",
+      "place": {
+        "near": "the-island",
+        "east_km": 100,
+        "north_km": 54
+      },
+      "ground": "steep",
+      "doing": "watch",
+      "facts": [
+        "allobroges-wait-for-the-escort"
+      ],
+      "assume": "The facts say that they kept away, not where.",
+      "why": "They leave the army alone and watch it from the heights, out of reach of its horse."
+    },
+    {
+      "id": "heer-im-ersten-tal",
+      "army": "carthaginian-army",
+      "on": {
+        "card": "weg-berge",
+        "cast": "heer"
+      },
+      "event": "march-along-the-river",
+      "place": {
+        "near": "the-island",
+        "east_km": 105,
+        "north_km": 68
+      },
+      "ground": "valley",
+      "doing": "march",
+      "facts": [
+        "allobroges-wait-for-the-escort",
+        "allobroges-hold-the-road"
+      ],
+      "assume": "The first valley on the way the studio takes for the crossing, up the Arc.",
+      "came": {
+        "how": "march",
+        "facts": [
+          "allobroges-hold-the-road"
+        ]
+      }
+    },
+    {
+      "id": "aelterer-kehrt-um",
+      "army": "the elder brother",
+      "on": {
+        "card": "weg-berge",
+        "cast": "aelterer"
+      },
+      "event": "march-along-the-river",
+      "place": {
+        "near": "the-island",
+        "east_km": 76,
+        "north_km": 34
+      },
+      "ground": "valley",
+      "doing": "march",
+      "facts": [
+        "allobroges-wait-for-the-escort"
+      ],
+      "assume": "On his way home, back down the river.",
+      "came": {
+        "how": "march",
+        "facts": [
+          "allobroges-wait-for-the-escort"
+        ]
+      }
+    },
+    {
+      "id": "allobroger-sammeln-sich",
+      "army": "allobroges",
+      "on": {
+        "card": "weg-berge",
+        "cast": "allobroger"
+      },
+      "event": "alps-allobroges-hold-heights",
+      "place": {
+        "near": "the-island",
+        "east_km": 113,
+        "north_km": 61
+      },
+      "ground": "steep",
+      "doing": "guard",
+      "facts": [
+        "allobroges-hold-the-road",
+        "allobroges-wait-for-the-escort"
+      ],
+      "assume": "The strong positions are not named; these heights stand for them.",
+      "why": "They occupy strong positions above the road the army has to take.",
+      "came": {
+        "how": "march",
+        "facts": [
+          "allobroges-wait-for-the-escort"
+        ]
+      }
+    },
+    {
+      "id": "scipio-schiff",
+      "army": "publius-scipio",
+      "on": {
+        "card": "gipfel-scipio",
+        "cast": "schiff"
+      },
+      "event": "scipio-waits-in-the-po-valley",
+      "place": {
+        "near": "pisa",
+        "east_km": -22,
+        "north_km": -2
+      },
+      "ground": "water",
+      "doing": "aboard",
+      "facts": [
+        "scipio-waits-on-the-po"
+      ],
+      "assume": "Off the coast of Pisa.",
+      "came": {
+        "how": "voyage",
+        "facts": [
+          "scipio-waits-on-the-po"
+        ]
+      }
+    },
+    {
+      "id": "scipio-landet",
+      "army": "publius-scipio",
+      "on": {
+        "card": "gipfel-scipio",
+        "cast": "scipio"
+      },
+      "event": "scipio-waits-in-the-po-valley",
+      "place": {
+        "near": "pisa"
+      },
+      "ground": "plain",
+      "doing": "march",
+      "facts": [
+        "scipio-waits-on-the-po"
+      ],
+      "came": {
+        "how": "voyage",
+        "facts": [
+          "scipio-waits-on-the-po"
+        ]
+      }
+    },
+    {
+      "id": "legionen-warten",
+      "army": "romans",
+      "on": {
+        "card": "gipfel-scipio",
+        "cast": "legionen"
+      },
+      "event": "scipio-waits-in-the-po-valley",
+      "place": {
+        "near": "placentia",
+        "north_km": -14
+      },
+      "ground": "plain",
+      "doing": "wait",
+      "facts": [
+        "scipio-waits-on-the-po"
+      ],
+      "assume": "No source says where in the plain the legions stood."
+    },
+    {
+      "id": "scipio-in-der-ebene",
+      "army": "publius-scipio",
+      "on": {
+        "card": "gipfel-scipio",
+        "cast": "scipio"
+      },
+      "event": "scipio-waits-in-the-po-valley",
+      "place": {
+        "near": "placentia",
+        "north_km": -10
+      },
+      "banks": [
+        {
+          "river": "po",
+          "bank": "right"
+        }
+      ],
+      "ground": "plain",
+      "doing": "march",
+      "facts": [
+        "scipio-waits-on-the-po"
+      ],
+      "assume": "The place in the plain is chosen.",
+      "came": {
+        "how": "march",
+        "facts": [
+          "scipio-waits-on-the-po"
+        ]
+      }
+    },
+    {
+      "id": "scipio-lager",
+      "army": "publius-scipio",
+      "on": {
+        "card": "gipfel-scipio",
+        "cast": "lager-rom"
+      },
+      "event": "scipio-waits-in-the-po-valley",
+      "place": {
+        "near": "placentia",
+        "north_km": -10
+      },
+      "banks": [
+        {
+          "river": "po",
+          "bank": "right"
+        }
+      ],
+      "ground": "plain",
+      "doing": "camp",
+      "facts": [
+        "scipio-waits-on-the-po"
+      ],
+      "assume": "The place in the plain is chosen."
+    }
+  ],
+  "passing": [
+    {
+      "card": "weg-fuehrer",
+      "cast": "frueher",
+      "why": "Celtic armies of earlier years: they pass over the mountains and fade, and stand nowhere."
+    }
+  ],
+  "leaves": [
+    {
+      "army": "gnaeus-scipio",
+      "why": "He sails to Spain, and this film does not go there."
+    }
+  ]
+}

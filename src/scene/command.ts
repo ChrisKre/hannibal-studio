@@ -5,16 +5,19 @@
  *      `--signs studio|stone|book`           the signs in that style, whichever is in use (#616)
  *      `--size 1280x720`                     a picture size other than 1920x1080
  * `npm run scene -- times SCENE`             the beats and their times
+ * `npm run scene -- stops SCRIPT`            where every army stops, as a table and as maps into renders/stops
  */
 import style from "../../data/block-style.json" with { type: "json" };
 import { MEN, menProblems, menSpans } from "./men-check.ts";
 import { shownSpans } from "./shown.ts";
 import { drawnNow, drawnState, looksAt, spansText, writeDrawn } from "./drawn.ts";
 import { bankTable } from "./banks.ts";
+import { readStops, stopProblems, stopsContext } from "./stops.ts";
+import { stopsMaps, stopsTable } from "./stops-map.ts";
 import { checkGround, placementProblems } from "./stand-check.ts";
 import { STEP } from "./ground-check.ts";
 import { PACE, paceProblems, paceSpans } from "./pace-check.ts";
-import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { readStage } from "../map/ground-pack.ts";
 import { drawInChrome, type Site } from "../map/stills.ts";
@@ -154,6 +157,28 @@ export async function scene(root: string, args: string[]): Promise<number> {
       if (!lines.length) console.log("this scene says of nobody on which bank of a river he stands");
       return 0;
     }
+    if (sub === "stops" && name) {
+      // Where every army stops, on what ground and by what, and what the film before handed over (stops.ts): a table and the maps for the owner.
+      const f = readStops(root, name);
+      if (!f) throw new Error(`no stops content/stops/${name}.json`);
+      const fact = (id: string) => existsSync(join(root, "content", "facts", `${id}.json`));
+      const c = stopsContext(root, f.stage, { world: readWorld(root), fact, scene: (id) => loadScene(root, id) });
+      for (const l of stopsTable(f, c)) console.log(l);
+      const entity = (id: string) => {
+        const file = join(root, "content", "entities", `${id}.json`);
+        return existsSync(file) ? (JSON.parse(readFileSync(file, "utf8")) as { name: string }).name : id;
+      };
+      const out = join(root, "renders", "stops");
+      mkdirSync(out, { recursive: true });
+      for (const m of stopsMaps(f, c, entity)) {
+        writeFileSync(join(out, `${name}-${m.of}.svg`), m.svg);
+        console.log(`renders/stops/${name}-${m.of}.svg`);
+      }
+      const problems = stopProblems(f, c);
+      for (const p of problems) console.log(`! ${p}`);
+      console.log(problems.length ? `${problems.length} problems` : `${f.stops.length} stops, all in order`);
+      return problems.length ? 1 : 0;
+    }
     if (sub === "changed") {
       // Which finished scenes the code draws differently than when they were last looked at (drawn.ts).
       const dir = join(root, "data", "drawn");
@@ -207,7 +232,7 @@ export async function scene(root: string, args: string[]): Promise<number> {
     console.error((e as Error).message);
     return 1;
   }
-  console.error("Usage: scene times SCENE | scene ground SCENE | scene banks SCENE | scene pace SCENE | scene men SCENE [FROM TO] | scene changed [SCENE] | scene seen SCENE [--film] | scene stills SCENE [SECONDS…] [--light day|evening|golden] [--signs STYLE] [--size WxH]");
+  console.error("Usage: scene times SCENE | scene ground SCENE | scene banks SCENE | scene stops SCRIPT | scene pace SCENE | scene men SCENE [FROM TO] | scene changed [SCENE] | scene seen SCENE [--film] | scene stills SCENE [SECONDS…] [--light day|evening|golden] [--signs STYLE] [--size WxH]");
   return 1;
 }
 
