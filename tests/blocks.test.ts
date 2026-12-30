@@ -319,7 +319,7 @@ function project(): string {
   for (const d of ["src", "node_modules", "data/portraits"]) symlinkSync(join(ROOT, d), join(dir, d), "junction");
   const map = join(dir, "data", "cache", "map", "test");
   for (const d of [map, ...["content/scenes", "content/scripts", "data/map"].map((q) => join(dir, q))]) mkdirSync(d, { recursive: true });
-  for (const f of ["block-style.json", "battle-tempo.json", "series.json", "city-plans.json"]) copyFileSync(join(ROOT, "data", f), join(dir, "data", f));
+  for (const f of ["block-style.json", "battle-tempo.json", "series.json", "city-plans.json", "growth.json"]) copyFileSync(join(ROOT, "data", f), join(dir, "data", f));
   const { stage, relief, rivers } = inventedStage();
   writeFileSync(join(map, "stage.json"), JSON.stringify(stage));
   writeFileSync(join(map, "relief.bin"), relief);

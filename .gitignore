@@ -1,7 +1,7 @@
 node_modules/
 renders/
 # Raw downloads (elevation tiles, archives): large, and re-fetchable from data/provenance.json
-data/cache/
+**/data/cache/
 # Never: texts under copyright. They live in %HANNIBAL_LIBRARY%, outside the repository.
 library/private/
 .claude/settings.local.json

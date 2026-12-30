@@ -35,6 +35,7 @@ const HEIGHT_PX = 720;
 /** Elements the canvas cannot draw yet, and why. */
 export const NO_CANVAS: Record<string, string> = {
   ...Object.fromEntries(KITS.flatMap((k) => (k.undrawn && k.element ? [[k.element.id, `blocks draw no ${k.element.id} yet (${k.undrawn})`]] : []))),
+  growth: "it shows what a series' own data hold (data/growth.json): its picture is a still of that series",
   "realm.name": "the map writes no realm names: the cities carry theirs",
   "day-scroll": "the scroll is drawn from the scene's texts in a later slice",
 };

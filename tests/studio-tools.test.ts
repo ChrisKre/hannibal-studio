@@ -128,7 +128,7 @@ function builtProject(): string {
   // The drawing code, its library and the block style's numbers are the real ones.
   symlinkSync(join(ROOT, "src"), join(dir, "src"));
   symlinkSync(join(ROOT, "node_modules"), join(dir, "node_modules"));
-  for (const f of ["block-style.json", "battle-tempo.json", "series.json", "city-plans.json"]) symlinkSync(join(ROOT, "data", f), join(dir, "data", f));
+  for (const f of ["block-style.json", "battle-tempo.json", "series.json", "city-plans.json", "growth.json"]) symlinkSync(join(ROOT, "data", f), join(dir, "data", f));
   return dir;
 }
 

@@ -1,6 +1,7 @@
 /**
  * `npm run map -- fetch [--record] [--offline]`   inputs from data/provenance.json into data/cache/dem
  * `npm run map -- build [STAGE]`                   relief, rivers and saddle into data/cache/map/STAGE, record in data/map
+ * `npm run map -- growth STAGE`                     how the built-up land of a stage grew, from satellite data and the choices in data/map/STAGE.growth.json
  * `npm run map -- stills [STAGE [SHOT…]]`          the owner's stills, drawn by headless Chrome, into renders/map
  *      `--light day|evening|golden`                 in that light instead of evening
  *      `--realms YEAR`                              the campaign map with the realms of that year BC (data/map/realms/hannibal.json over data/map/borders.json)
@@ -51,6 +52,11 @@ export async function map(root: string, args: string[]): Promise<number> {
       for (const line of buildStage(root, names[0] ?? "alps")) console.log(line);
       return 0;
     }
+    if (sub === "growth" && names[0]) {
+      const { buildGrowth } = await import("./growth.ts");
+      for (const line of await buildGrowth(root, names[0])) console.log(line);
+      return 0;
+    }
     if (sub === "route") {
       const { buildRoutes } = await import("./route.ts");
       for (const line of buildRoutes(root, names[0] ?? "alps")) console.log(line);
@@ -74,6 +80,6 @@ export async function map(root: string, args: string[]): Promise<number> {
     console.error((e as Error).message);
     return 1;
   }
-  console.error("Usage: map fetch [--record] [--offline] | map build [STAGE] | map route [STAGE] | map upriver STAGE KM… | map sites | map stills [STAGE [SHOT…]] [--light day|evening|golden] [--realms YEAR]");
+  console.error("Usage: map fetch [--record] [--offline] | map build [STAGE] | map growth STAGE | map route [STAGE] | map upriver STAGE KM… | map sites | map stills [STAGE [SHOT…]] [--light day|evening|golden] [--realms YEAR]");
   return 1;
 }

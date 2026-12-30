@@ -1,11 +1,13 @@
 /** What the effects that stand on the ground put there, by their list (src/kits/index.ts). In Node and on the page. */
 import type { Mark } from "../scene/model.ts";
 import { isFire } from "./fire/index.ts";
+import { standGrowth } from "./growth/ground.ts";
 import { groupKit, KITS } from "./index.ts";
 import type { Camps, Ground, Site, Stand } from "./kit.ts";
 import { standSmoke } from "./smoke/ground.ts";
 
 const STAND: Record<string, Stand<any>> = {
+  growth: standGrowth,
   smoke: standSmoke,
 };
 

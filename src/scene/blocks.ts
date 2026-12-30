@@ -396,10 +396,13 @@ export function clearings(scene: Scene): Pair[] {
     if (!seen.has(k)) seen.add(k), out.push(p);
   };
   const wide = new Map(scene.file.groups.map((g) => [g.id, groupKit(g.element)?.clear]));
+  const open = new Map(scene.file.groups.map((g) => [g.id, groupKit(g.element)?.open]));
   for (const [key, L] of tracks(scene))
     for (const p of L.p) {
       if (!p) continue;
       add(p);
+      const o = open.get(key.slice(0, key.lastIndexOf("/"))) ?? 0;
+      for (let a = -o; a < o; a += 120) for (let b = -o; b < o; b += 120) if (Math.hypot(a, b) < o) add([p[0] + a, p[1] + b]);
       const r = wide.get(key.slice(0, key.lastIndexOf("/")));
       if (r) for (let i = 0; i < 8; i++) add([p[0] + r * Math.cos((i * Math.PI) / 4), p[1] + r * Math.sin((i * Math.PI) / 4)]);
     }

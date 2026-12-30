@@ -1,0 +1,92 @@
+{
+  "stage": {
+    "width": 2400,
+    "height": 1350,
+    "cell": 20,
+    "heights": {
+      "min": 201.5,
+      "max": 579.1
+    }
+  },
+  "config": "532effc0be9b197960c35df0db0a2e2cdcf2d464f3e3f63062d96593e20b76ec",
+  "inputs": {
+    "dem/N48_00_E008_00": "f674b08626841ee3e1edec7a2bd9dc9e0e12ff189b754113ac514f7ef6c3d546",
+    "wbm/N48_00_E008_00": "eaa78d1a49099870648b2e65dc399e0a0828885ef5111122d827009006ce4f6a",
+    "dem/N48_00_E009_00": "4330a081f09d12b8e3ad0660d6e4104f982f5994fc3898cb245d2d85327aaaa0",
+    "wbm/N48_00_E009_00": "eedeef2c996dede7e59d7580ff0f2882722c83819f64d50e9d9f98bacf758d94",
+    "dem/N47_00_E008_00": "4e2917429d65e049a4f1ddee2093f7fc50f11d22d0fd7cee85f5c8334186d7fe",
+    "wbm/N47_00_E008_00": "1328848b7f9312f17666b7be3f92c7f891c2383df94505cd062fc45548fdbd3c",
+    "dem/N47_00_E009_00": "ca0b7567f5e12b8c814500bcf434855fb2a1084248bb80d3c80a91169887817c",
+    "wbm/N47_00_E009_00": "398b92b0f471234fc0623018561d83a069001ca62203cb82246d58a2c1fa0609",
+    "dem/N47_00_E010_00": "81da8ebbaa01e294ebf5dac218c66db6ba9c6b6ebe6a45c19f112e339dddaa16",
+    "wbm/N47_00_E010_00": "a66626e6a96f52d54b6b606d5e17e900714859f1f3afcbf2e818c2d775605f27",
+    "dem/N48_00_E010_00": "385d439240bebb2e50b942d3390d09ad0b1569b2092c3a912888cd832f8489bb",
+    "wbm/N48_00_E010_00": "a1d6f3502259a4e580bb6d227b8db30fa948b8f7954b851196b76a3b048d9430"
+  },
+  "code": {
+    "build.ts": "c2e39f98477c79944cc3fcf220de4ea49cfc2750dc4af84d17d8d3154fd07aeb",
+    "hydrology.ts": "bc4bbdf39acfad87295be7027876a5d2f63c3a3ff0fff5fc93a0518c52eed2a6",
+    "projection.ts": "56c2b93c2b990a42efe38fe4b7792fac3eba9f96f2fbd7d6bcd444a26e693e89",
+    "tiff.ts": "af21d1d985f0b12da3f536409637622c5e46e5a1d47287b363693658043ab55e"
+  },
+  "outputs": {
+    "relief.bin": "bc57c1426ad46da07ef6145917e4f7f509957a391219be9f6daf1ae7286d451e",
+    "rivers.json": "7bbd8518c89e7e6200fba91aa697fd39ca60fd198fa13a9aa1e8b21ae8068037",
+    "stage.json": "b3f6a89fb7642c9a2558a438476aacabf41d2dd8157d4696eedc496da62812f0"
+  },
+  "lakes": {
+    "note": "Water body mask value 2 (lake), connected, at least 0.05 km². The heights hold their surface; no river is drawn across them.",
+    "list": [
+      {
+        "lon": 9.0981,
+        "lat": 48.7587,
+        "km2": 0.17,
+        "surface": 423
+      },
+      {
+        "lon": 9.2149,
+        "lat": 48.8344,
+        "km2": 0.15,
+        "surface": 215
+      },
+      {
+        "lon": 9.394,
+        "lat": 48.6891,
+        "km2": 0.09,
+        "surface": 255
+      },
+      {
+        "lon": 9.3579,
+        "lat": 48.6664,
+        "km2": 0.09,
+        "surface": 263
+      }
+    ]
+  },
+  "rivers": {
+    "km2Min": 600,
+    "lines": 4,
+    "vertices": 922,
+    "maskRiverPixelsOnStage": 7322,
+    "withinAbout100mOfADrawnRiver": 0.987
+  },
+  "measured": {
+    "milliseconds": {
+      "read inputs": 100,
+      "decode tiles": 1972,
+      "resample water grid": 693,
+      "flood, directions, upstream area": 486,
+      "local relief": 177,
+      "river lines": 30,
+      "resample stage": 1498,
+      "relief": 247,
+      "lakes": 23,
+      "saddle": 0,
+      "comparison with the mask": 10,
+      "hashes": 55,
+      "total": 11883
+    },
+    "waterCells": 1460800,
+    "stageCells": 3240000
+  }
+}
