@@ -29,7 +29,7 @@
 | 17 | [The drowned land](#17-the-drowned-land) | New series | L | Medium | New |
 | 18 | [Troops worked out man by man](#18-troops-worked-out-man-by-man) | Animation | M to L | Medium | **Picked** 30 Dec 2026, issue #835; other weapons and horse are explored further |
 | 19 | [Hannibal as an animated figure](#19-hannibal-as-an-animated-figure) | Animation | M | High | **Dropped** 30 Dec 2026 |
-| 20 | [Horse, arrows, spears, elephants](#20-horse-arrows-spears-elephants) | Animation | M to L | Medium | **Tested** 30 Dec 2026, waits for the owner |
+| 20 | [Horse, arrows, spears, elephants](#20-horse-arrows-spears-elephants) | Animation | M to L | Medium | **Picked** 30 Dec 2026: horse, javelins, elephants, issue #862; formations are explored further |
 
 ## Tested
 
@@ -98,6 +98,7 @@
 
 - **In one sentence:** the movement of idea 18 carries horses, elephants, long spears and everything that is thrown, each as a body with weight, and the order still says who holds, who breaks and who turns.
 - **Asked by the owner** on 30 December 2026 ([#841](https://github.com/ChrisKre/hannibal-studio/issues/841)): "horse against foot, what else? Different weapons: arrows, spears etc?"
+- **The owner's answer,** 30 December 2026: build horse, javelins and elephants ([#862](https://github.com/ChrisKre/hannibal-studio/issues/862)), and explore the formations of each army in the lab.
 - **Horse against foot.** Rider and horse are half a ton that cannot stop or turn at once. Before men who stand, the horse brakes, swerves or rears, and the rider throws and comes again; where men run, it rides in. Same charge, two orders: in the first the horses refused 48, 44 and 48 times in two charges (three versions), in the second 21 to 24 of 24 riders got in.
 - **Things that fly.** Each leaves a hand, falls as a stone falls and meets a shield, a man or the ground, where it stays. Of 48 to 52 javelins 38 to 45 struck shields. The number of dead stays the order's.
 - **Long spear against sword.** The swordsman waits outside the points, rushes in and is stopped (43 to 47 times) or gets past them (37 to 47 blows). From far away one hardly sees the difference; the weakest of the four.
@@ -109,6 +110,8 @@
 - **Guesses:** at how many metres a horse refuses, speed of arrows and stones, every aim, the length of the spear, the size of the elephants, how many javelins turn one.
 - **Not right yet:** Polybius says the light troops suffered much from the elephants; here most step aside. Horses still jerk in some bumps, 0.3 to 0.5 s per horse and minute. With no elephant turning, in two of three versions one pushed through a company of the second line. No horse or elephant is killed.
 - **The gaps that matter most next,** by what our scripts tell: (1) struck in flank and rear and squeezed, for Cannae, Trasimene and Zama; (2) horse against horse with riders who get off (`cannae-cavalry-fight-on-foot`), for the Ticinus and Cannae; (3) slope, river bank and water, for Trasimene, Baecula, the Trebia and the Rhône; (4) walls and ladders, with the siege film. Archers can wait, as [decided](../decisions.md#battles): three scripts rest on a fact that names them.
+- **Formations, asked by the owner on 30 December:** "Do we have to consider shield walls?", exact for each series. Yes. The trial gives an army only its rows, its room and its weapon; what the shields do and how men stand when attacked is missing. Read in Caesar, in translation, no facts yet: the Helvetii in close order as a phalanx and broken by javelins from above (Gallic War 1.24 and 1.25), the Germans the same "according to their custom" (1.52, fact `no-time-for-the-javelins`), a testudo by Gauls and Belgae (2.6), by the seventh legion (5.9) and before Alesia (7.85), Romans in a ring when surrounded (4.37, 5.33). For Hannibal the [list of armies and shields](../features/encounters/formats.md#shields-which-army-has-a-source) already says where no wall may be shown.
+- **How it could work, a proposal:** the engine knows a few building blocks (rows, room for each man, what the shields do, who thrusts, when the shape breaks), and each series has a sheet of its own that says which army forms what, in which years, with the passage. A formation without a passage is refused. Medieval and modern armies then need a new sheet; guns need new building blocks too.
 - **Mind:** fights are seen at least 4 km wide ([decisions](../decisions.md#battles)), so most of this shows only in the short close moments.
 - **Effort:** a guess: two or three pull requests for horse, one for javelins, since the [volleys](../features/encounters/formats.md#javelins-and-arrows) exist, two for elephants, after [#835](https://github.com/ChrisKre/hannibal-studio/issues/835). **Risk:** medium. **Licence:** our own code.
 
