@@ -10,7 +10,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - The focus is on battles and strategy. [7 Dec][7c]
 - An episode lasts 20 to 25 minutes. The Alps video is one 20-minute episode, from the Rhône to the plain of the Po. [7 Dec][7e] [27 Dec][27a]
 - The series has 30 episodes as a working draft, not as a final list. [7 Dec][7c] [7 Dec][7e]
-- The Caesar series tells the war in Gaul and the civil war, 58 to 44 BC, in two seasons of about 11 and 10 episodes. The first works on its own. [30 Dec][30d]
+- The Caesar series tells the war in Gaul and the civil war, 58 to 44 BC, in two seasons of 12 and 10 episodes ([outline](../series/caesar/knowledge/outline.md)). The first works on its own; titles may still change. [30 Dec][30d] [30 Dec][30f]
 - Each episode is its own story with its own shape, never the same shape twice in a row. It has a title card and ends on a cliffhanger, without a preview. [8 Dec][8g] [17 Dec][17a]
 - **The narrator is a storyteller, close to the people.** Fights get a thriller's pace, and once per episode the viewer is asked "Was tust du?". [29 Dec][29w] [5 Dec][5e]
 - Rival theories may appear when they make the story better, always said as theories. [15 Dec][15a]
@@ -22,6 +22,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Questionable is a fact with a rival, one that rests on a single modern book, one the verifier ever doubted, one read by text recognition, and an interpretation. [6 Dec][6g]
 - A modern historian's view is told as his reading. [6 Dec][6g]
 - Ancient writers are named aloud only where they disagree; all sources stand on the page of sources. [29 Dec][29w]
+- **Caesar series: Caesar is witness of his own war.** Places, marches and units are told plainly; motives, blame, praise and the numbers of enemies and dead always with his name. His silences are told, and later writers who agree are no proof. This goes before the rule above in that series. [30 Dec][30e]
 - Drafts may use facts that are not approved, and invented test content, marked everywhere. A published film may not. [6 Dec][6a] [6 Dec][6f]
 - Events stand above facts and carry who, where and when. An ancient place on today's map is a claim of its own, with how sure it is. [7 Dec][7a]
 - Facts are small files in git; the index for questions is rebuilt from them. [7 Dec][7a] [5 Dec][5a]
@@ -176,12 +177,14 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 [29u]: decisions/2026-12.md#29-december-2026-1726-carved-stone-and-the-medieval-book
 [29s]: decisions/2026-12.md#29-december-2026-1654-build-the-map-tools-in-a-look-that-can-be-switched
 [29m]: decisions/2026-12.md#29-december-2026-midday-men-beside-their-commander-on-the-map-over-time
+[30f]: decisions/2026-12.md#30-december-2026-1120-the-caesar-series-has-22-episodes
 [30d]: decisions/2026-12.md#30-december-2026-1103-the-caesar-series-tells-gaul-and-the-civil-war
 [30c]: decisions/2026-12.md#30-december-2026-1102-the-place-names-episode-is-told-with-road-signs-at-night
 [30b]: decisions/2026-12.md#30-december-2026-1029-the-data-series-chooses-its-look-per-video
 [30a]: decisions/2026-12.md#30-december-2026-0716-hannibals-folders-stay-where-they-are
 [30l]: decisions/2026-12.md#30-december-2026-1111-map-explainers-last-20-to-40-minutes
 [30n]: decisions/2026-12.md#30-december-2026-1051-the-first-map-explainer-is-about-place-names
+[30e]: decisions/2026-12.md#30-december-2026-1109-five-rules-for-caesar-as-witness-of-his-own-war
 [28n]: decisions/2026-12.md#28-december-2026-2334-commanders-on-the-map-over-time
 [29size]: decisions/2026-12.md#29-december-2026-2218-one-man-stands-for-500
 [29march]: decisions/2026-12.md#29-december-2026-2018-armies-march-as-one-column

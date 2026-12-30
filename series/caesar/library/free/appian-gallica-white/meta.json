@@ -1,0 +1,32 @@
+{
+  "author": "Appian",
+  "title": "Roman History: The Gallic History (fragments)",
+  "translator": "Horace White",
+  "edition": "The Foreign Wars, Macmillan, New York, 1899. Perseus Digital Library, canonical-greekLit tlg0551.tlg005.perseus-eng2",
+  "language": "en",
+  "licence": "Public domain: published 1899, Horace White died in 1916 (Wikidata), more than 70 years ago. Perseus encoding: CC BY-SA 4.0. Credit the Perseus Digital Library with a link to https://www.perseus.tufts.edu/ and to the GitHub source file.",
+  "url": "https://www.perseus.tufts.edu/",
+  "download": {
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/8375d5b7f542fd28790d05895c380d9c2620ca9d/data/tlg0551/tlg005/tlg0551.tlg005.perseus-eng2.xml",
+    "format": "perseus-tei",
+    "unit": "fragment",
+    "book": 0,
+    "chapters": [
+      1,
+      1
+    ],
+    "more": [
+      {
+        "book": 0,
+        "chapters": [
+          15,
+          21
+        ]
+      }
+    ],
+    "sha256": "0a441c0fd848ccb93c7b55550e0593e3a3b86a13c11aae798eeb3b840ca6a378"
+  },
+  "notes": [
+    "Only the fragments on Caesar's war: 1 (an outline, with sections 1-5) and 15-21. Passages are named by fragment number."
+  ]
+}

@@ -7,7 +7,7 @@ import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "nod
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { afterEach, test } from "node:test";
-import { lacusCurtius, perseusTei } from "../src/library/extract.ts";
+import { gutenbergDio, lacusCurtius, perseusTei } from "../src/library/extract.ts";
 import { cachePath, rebuild } from "../src/library/fetch.ts";
 
 const made: string[] = [];
@@ -62,6 +62,25 @@ test("Perseus TEI: book 0 reads a work without books, and is refused where the f
   assert.equal(c.get(2), "[5] Fictus sailed. [6] He landed.\n");
   assert.equal(c.get(3), "[7] Nothing else.\n");
   assert.equal(perseusTei(TEI, 0, 7, 8).size, 0);
+});
+
+test("Perseus TEI: letters, with the book in the number or above it, and fragments in Roman numerals", () => {
+  const div = (subtype: string, n: string, body: string): string => `<div type="textpart" subtype="${subtype}" n="${n}">${body}</div>`;
+  const joined = div("letter", "7_5", "<p>To Fictus.</p>") + div("letter", "2_5", "<p>Another book.</p>") + div("letter", "7_6", "<p>Again.</p>") + div("letter", "7_7a", "<p>A half.</p>");
+  const c = perseusTei(joined, 7, 5, 7, "letter");
+  assert.deepEqual([...c], [[5, "To Fictus.\n"], [6, "Again.\n"]]);
+  const nested = div("book", "2", div("letter", "5", "<p>Another book.</p>")) + div("book", "7", div("letter", "5", div("section", "1", "<p>Salve.</p>")));
+  assert.deepEqual([...perseusTei(nested, 7, 1, 9, "letter")], [[5, "[1] Salve.\n"]]);
+  const fragments = div("fragment", "IX", "<p>Nine.</p>") + div("fragment", "XVIII", "<p>Eighteen.</p>") + div("fragment", "XXI", "<p>More.</p>");
+  assert.deepEqual([...perseusTei(fragments, 0, 9, 18, "fragment")], [[9, "Nine.\n"], [18, "Eighteen.\n"]]);
+  assert.equal(perseusTei(fragments, 0, 9, 18).size, 0);
+});
+
+test("Gutenberg's Dio: chapters by book, without dates, footnote numbers and the contents before the next book", () => {
+  const txt = "(_BOOK 38, X_.)\r\n\r\n[B.C. 59 (_a.u._ 695)]\r\n\r\n[-1-] Fictus[29] went\r\nhome. [-2-]He _slept_.\r\n\r\nDIO'S ROMAN HISTORY\r\n\r\n39\r\n\r\nHow it goes on (chapters 1-2).\r\n\r\n(_BOOK 39, X_.)\r\n\r\n[-1-] He woke.\r\n\r\n*** END OF THE EBOOK";
+  assert.deepEqual([...gutenbergDio(txt, 38, 1, 9)], [[1, "Fictus went home.\n"], [2, "He slept.\n"]]);
+  assert.deepEqual([...gutenbergDio(txt, 39, 1, 9)], [[1, "He woke.\n"]]);
+  assert.equal(gutenbergDio(txt, 40, 1, 9).size, 0);
 });
 
 test("a free document is rebuilt from its recorded download, and a changed download is refused", async () => {
