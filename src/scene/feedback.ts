@@ -327,6 +327,10 @@ export async function storyboardCommand(root: string, args: string[], pageUrl: s
     console.log(lessons(root, arg));
     return 0;
   }
-  console.error("Usage: npm run storyboard -- round STORE.json | note BRIEF | ideas EPISODE | lessons BRIEF | series STORE.json");
+  if (what === "draw") {
+    const { drawStoryboard } = await import("./sketches.ts");
+    return drawStoryboard(root, args.slice(1));
+  }
+  console.error("Usage: npm run storyboard -- draw SCRIPT [BEAT…] [--version N] [--troops blocks|men] | round STORE.json | note BRIEF | ideas EPISODE | lessons BRIEF | series STORE.json");
   return 1;
 }

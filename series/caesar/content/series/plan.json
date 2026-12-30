@@ -1841,6 +1841,7 @@
       "what": "One returning sign on the map whenever a number is Caesar's own, first used for the 368,000 in episode 1, so that the viewer learns to read it",
       "episodes": [
         "die-auswanderer",
+        "der-freund-des-roemischen-volkes",
         "der-tag-an-der-sabis",
         "pharsalos"
       ],
@@ -1868,6 +1869,68 @@
         "der-wuerfel"
       ],
       "facts": [],
+      "state": "open"
+    },
+    {
+      "id": "mann-fuer-mann",
+      "what": "Every man, horse and runner moves for himself: the German riders with the men at their manes, and the break of the left wing. Ideas 18 and 20 of the lab",
+      "episodes": [
+        "der-freund-des-roemischen-volkes"
+      ],
+      "facts": [
+        "german-riders-with-runners",
+        "battle-against-ariovistus"
+      ],
+      "issue": 862,
+      "state": "open"
+    },
+    {
+      "id": "was-der-feldherr-sah",
+      "what": "The map lights only what the commander could see from where he stood: Caesar on the right wing does not see the left one give way. Idea 1 of the lab, picked for Hannibal's episode 7",
+      "episodes": [
+        "der-freund-des-roemischen-volkes"
+      ],
+      "facts": [
+        "battle-against-ariovistus"
+      ],
+      "issue": 803,
+      "state": "open"
+    },
+    {
+      "id": "ohne-schatten",
+      "what": "What is not certain casts no shadow, for the two tellings of Caesar and Cassius Dio. Idea 25 of the lab, picked for Hannibal's episode 11",
+      "episodes": [
+        "der-freund-des-roemischen-volkes"
+      ],
+      "facts": [
+        "dio-caesar-wanted-a-pretext",
+        "dio-ariovistus-forgets-the-women"
+      ],
+      "issue": 878,
+      "state": "open"
+    },
+    {
+      "id": "der-echte-mond",
+      "what": "The moon over the camps as it stood a few days before the new moon of 18 September 58 BC, after the real sky of idea 22 of the lab",
+      "episodes": [
+        "der-freund-des-roemischen-volkes"
+      ],
+      "facts": [
+        "landmark-new-moon-of-september-58"
+      ],
+      "issue": 851,
+      "state": "open"
+    },
+    {
+      "id": "phalanx-der-germanen",
+      "what": "The Germans close shield to shield, and single Romans leap on to the wall and tear shields away (Gallic War 1.52). Idea 32 of the lab, tried in #869, planned for the series in #890",
+      "episodes": [
+        "der-freund-des-roemischen-volkes"
+      ],
+      "facts": [
+        "no-time-for-the-javelins"
+      ],
+      "issue": 890,
       "state": "open"
     }
   ],

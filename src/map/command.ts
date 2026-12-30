@@ -52,6 +52,11 @@ export async function map(root: string, args: string[]): Promise<number> {
       for (const line of buildStage(root, names[0] ?? "alps")) console.log(line);
       return 0;
     }
+    if (sub === "land" && names[0]) {
+      const { buildLand } = await import("./land.ts");
+      for (const line of buildLand(root, names[0])) console.log(line);
+      return 0;
+    }
     if (sub === "growth" && names[0]) {
       const { buildGrowth } = await import("./growth.ts");
       for (const line of await buildGrowth(root, names[0])) console.log(line);
@@ -80,6 +85,6 @@ export async function map(root: string, args: string[]): Promise<number> {
     console.error((e as Error).message);
     return 1;
   }
-  console.error("Usage: map fetch [--record] [--offline] | map build [STAGE] | map growth STAGE | map route [STAGE] | map upriver STAGE KM… | map sites | map stills [STAGE [SHOT…]] [--light day|evening|golden] [--realms YEAR]");
+  console.error("Usage: map fetch [--record] [--offline] | map build [STAGE] | map land STAGE | map growth STAGE | map route [STAGE] | map upriver STAGE KM… | map sites | map stills [STAGE [SHOT…]] [--light day|evening|golden] [--realms YEAR]");
   return 1;
 }

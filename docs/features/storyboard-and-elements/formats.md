@@ -14,7 +14,7 @@ The visual brief, the storyboard of one script ([#113](https://github.com/ChrisK
 | `header` | `stages`, `theme`, `light`, `counters` (from the block style on: the units, their kinds and sides), `standards` (from the block style on: who is a portrait, who a round piece), `effects`, `needs` (what the ground lacks), `open` (looks still open in style.md) |
 | `beats[]` | Per beat: `made_from` (`beatHash` of the beat's text, `see`, facts and `without_fact`: the card says when the script moved on), `stage`, `still` (the scene's second drawn for the card), `camera` (`start`, `end`, `why`), `happens`, `layers`, `cast` (below; the old free-text `units` of versions 1 and 2 still reads), `cast_approved`, `time` (`light`, `hour`, `sure`: `fact` with `facts` or `assumed` with `why`), `effects`, `words` (on screen), `sound`, and `sources`: each element with its tag, `fact`, `reckoned` (worked out from facts, said on screen), `assumed` or `invented` (for the picture only), and its facts or why; `changed_in` (the version whose drawing last changed the card) and `kept` (the owner said keep it: later versions leave it alone unless its beat changes) |
 
-The episode page shows it as the **Storyboard** tab: the header, then a card per beat with its still, a tick and comments (`on: "board:BEAT"`, and `"board"` for the whole board). `npm run pages -- OUT` copies each card's still from `renders/scenes/SCENE/` to `OUT/stills/EPISODE/vVERSION/BEAT.png` when it has been drawn. A card without a scene takes a picture drawn with the kit, `renders/boards/BRIEF/vVERSION/BEAT.jpg` or `.png` (a second one is `BEAT-2`). Publish with `publish_files` in patch mode so the earlier versions' stills stay, because a card with `changed_in` equal to the version shows the previous version's still beside its own. `npm run check` refuses a decline without `why` and a `changed_in` that is not a version (`replyProblems`). Not built yet: the rest of the brief's check and the size rule's treatment of `content/briefs/` as big (#113).
+The episode page shows it as the **Storyboard** tab: the header, then a card per beat with its still, a tick and comments (`on: "board:BEAT"`, and `"board"` for the whole board). `npm run pages -- OUT` copies each card's still from `renders/scenes/SCENE/` to `OUT/stills/EPISODE/vVERSION/BEAT.png` when it has been drawn. A card without a finished scene takes a picture [drawn from a draft scene](README.md#how-a-cards-picture-is-drawn), `renders/boards/BRIEF/vVERSION/BEAT.jpg` or `.png` (a second one is `BEAT-2`). Publish with `publish_files` in patch mode so the earlier versions' stills stay, because a card with `changed_in` equal to the version shows the previous version's still beside its own. `npm run check` refuses a decline without `why` and a `changed_in` that is not a version (`replyProblems`). Not built yet: the rest of the brief's check and the size rule's treatment of `content/briefs/` as big (#113).
 
 ### Cast lists
 
@@ -33,6 +33,19 @@ A card's `cast` lists everything on screen in its beat, one entry per thing (#18
 | `facts`, or `tag` + `why` | What it rests on: facts, or `reckoned`, `assumed` or `invented` with the reason |
 
 `cast_approved` is `{ hash, at }`: the designer writes it from the owner's tick "Cast is right" on the card (`on: "cast:BEAT"` in the page's store), with `castHash` of the cast then. `npm run check` (`castProblems`) refuses elements, sides, verbs and params the catalogue does not have, a counter counted as more than one body, an entry with neither facts nor a tag and a reason, an unknown fact and a beat where nothing does anything; it warns at more than eight counters in a beat (the counter rule, a proposal), at parked elements and at a cast changed since it was approved.
+
+## Sketches: `content/sketches/ID.json`
+
+The pictures of a storyboard whose scenes are not built yet, in every series (`src/scene/sketches.ts`). **A sketch is an ordinary [scene file](../scenes/formats.md#scenes-contentscenesidjson),** drawn by the film's own renderer. A storyboard has one per map or view, as many as it needs; `script` says whose they are. They are committed with the brief, so that the board can be drawn again when the look changes.
+
+| What | Rule |
+|---|---|
+| **Which pictures** | One for each beat that an entry of `camera` names in `at`, at 70 % of the beat. Or, in place of that, `pictures`: a list of times as a scene writes them, `["BEAT", "BEAT +4", "BEAT.end -1"]`; the bare name is again 70 % of the beat |
+| **Two pictures of a beat** | The second, also from another sketch (sketches go by name), becomes `BEAT-2`; a third is refused |
+| **Drawing** | `npm run storyboard -- draw SCRIPT [BEAT…]`, for a series of its own with `--series NAME`: 1280 x 720, into `renders/boards/SCRIPT/vVERSION/BEAT.jpg`. The version is the brief's, or `--version N`. At the end it names the beats no sketch shows |
+| **Troops** | The look of [the series](../shared-studio/README.md#settings-of-a-series). `--troops blocks` or `men` tries the other one and leaves the files alone |
+| **Not refused** | Troops that stand where nobody can stand: a sketch places them roughly. The command prints it as a note, and the scene built later has to repair it. `npm run check` and `npm test` do not look at sketches |
+| **Not possible yet** | A walled town close up, with its walls, houses, rams, sheds and siege tower. Those pictures alone still come from `scratch/blocks/saguntum`, with the studio's small men, and go into the same folder by hand |
 
 ## Elements
 
