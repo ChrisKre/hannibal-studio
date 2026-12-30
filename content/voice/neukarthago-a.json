@@ -1,0 +1,211 @@
+{
+  "script": "neukarthago-a",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats neukarthago-a, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/neukarthago-a/ (outside git).",
+  "beats": [
+    {
+      "id": "lagune-warten",
+      "text": "Fünfhundert Römer stehen an einer Lagune. Sie haben Leitern dabei. Drüben am Tor stürmen ihre Kameraden schon die Mauer. Aber die Fünfhundert warten. Denn gleich soll das Wasser sinken.",
+      "spoken": "Fünfhundert Römer stehen an einer Lagune. Sie haben Leitern dabei. Drüben am Tor stürmen ihre Kameraden schon die Mauer. Aber die Fünfhundert warten. Denn gleich soll das Wasser sinken.",
+      "seconds": 9.319
+    },
+    {
+      "id": "titel",
+      "text": "Folge neunzehn: Neukarthago.",
+      "spoken": "Folge neunzehn: Neukarthago.",
+      "seconds": 1.96
+    },
+    {
+      "id": "winter-freund",
+      "text": "Den ganzen Winter kennt nur einer Scipios Plan. Laelius, sein Freund, seit sie Kinder waren. Er führt die Flotte.",
+      "spoken": "Den ganzen Winter kennt nur einer Scipios Plan. Laelius, sein Freund, seit sie Kinder waren. Er führt die Flotte.",
+      "seconds": 6.396
+    },
+    {
+      "id": "winter-ziel",
+      "text": "Das Ziel ist eine Stadt in Spanien, am Meer: Neukarthago. Von dort ist Hannibal losgezogen, als der Krieg anfing. Dort liegen Geld und Waffen der Karthager. Und dort sitzen die Geiseln, aus ganz Spanien. Drei Heere hat Karthago im Land. Aber jedes ist mindestens zehn Tagesmärsche weit weg.",
+      "spoken": "Das Ziel ist eine Stadt in Spanien, am Meer: Neukarthago. Von dort ist Hannibal losgezogen, als der Krieg anfing. Dort liegen Geld und Waffen der Karthager. Und dort sitzen die Geiseln, aus ganz Spanien. Drei Heere hat Karthago im Land. Aber jedes ist mindestens zehn Tagesmärsche weit weg.",
+      "seconds": 16.127
+    },
+    {
+      "id": "winter-tausend",
+      "text": "Wer passt auf das alles auf? Tausend Mann. Wer soll denn hier schon angreifen?",
+      "spoken": "Wer passt auf das alles auf? Tausend Mann. Wer soll denn hier schon angreifen?",
+      "seconds": 4.06
+    },
+    {
+      "id": "marsch-wohin",
+      "text": "Im Frühling zieht das Heer los, fünfundzwanzigtausend Mann zu Fuß. Wohin? Keine Ahnung. Das verrät ihnen niemand. Laelius fährt mit den Schiffen an der Küste entlang. Und auf einmal stehen sie vor den Mauern, und im selben Moment kommt die Flotte in den Hafen.",
+      "spoken": "Im Frühling zieht das Heer los, fünfundzwanzigtausend Mann zu Fuß. Wohin? Keine Ahnung. Das verrät ihnen niemand. Laelius fährt mit den Schiffen an der Küste entlang. Und auf einmal stehen sie vor den Mauern, und im selben Moment kommt die Flotte in den Hafen.",
+      "seconds": 13.292
+    },
+    {
+      "id": "marsch-sieben",
+      "text": "Sieben Tage haben sie gebraucht. Von wo aus, das sagt Polybius nicht. Livius sagt: vom Ebro. Der Historiker Adrian Goldsworthy wundert sich. Wer nördlich vom Ebro loszieht, für den sind sieben Tage sehr wenig.",
+      "spoken": "Sieben Tage haben sie gebraucht. Von wo aus, das sagt Polybius nicht. Livius sagt: vom Ebro. Der Historiker Adrian Goldsworthy wundert sich. Wer nördlich vom Ebro loszieht, für den sind sieben Tage sehr wenig.",
+      "seconds": 12.098
+    },
+    {
+      "id": "stadt-insel",
+      "text": "Sieh dir die Stadt an. Sie liegt auf einem Hügel, und fast rundherum ist Wasser. Auf zwei Seiten das Meer. Auf der dritten die Lagune. Nur ein schmaler Streifen Land führt zu ihr hin.",
+      "spoken": "Sieh dir die Stadt an. Sie liegt auf einem Hügel, und fast rundherum ist Wasser. Auf zwei Seiten das Meer. Auf der dritten die Lagune. Nur ein schmaler Streifen Land führt zu ihr hin.",
+      "seconds": 8.862
+    },
+    {
+      "id": "traum-krone",
+      "text": "Scipio ruft seine Leute zusammen. Wer zuerst oben auf der Mauer steht, bekommt eine Krone aus Gold. Und noch etwas, sagt er. Im Traum war der Gott des Meeres bei mir. Der Plan ist von ihm. Und wenn wir kämpfen, dann hilft er uns, und jeder wird es sehen.",
+      "spoken": "Scipio ruft seine Leute zusammen. Wer zuerst oben auf der Mauer steht, bekommt eine Krone aus Gold. Und noch etwas, sagt er. Im Traum war der Gott des Meeres bei mir. Der Plan ist von ihm. Und wenn wir kämpfen, dann hilft er uns, und jeder wird es sehen.",
+      "seconds": 13.71
+    },
+    {
+      "id": "traum-schon-wieder",
+      "text": "Schon wieder ein Traum! Den letzten hat er seiner Mutter erzählt, und den hat es nie gegeben, sagt Polybius. Und du weißt ja, wer ihm von dem Wasser erzählt hat. Ein paar Fischer.",
+      "spoken": "Schon wieder ein Traum! Den letzten hat er seiner Mutter erzählt, und den hat es nie gegeben, sagt Polybius. Und du weißt ja, wer ihm von dem Wasser erzählt hat. Ein paar Fischer.",
+      "seconds": 8.835
+    },
+    {
+      "id": "tor-ausfall",
+      "text": "Am nächsten Morgen blasen die Trompeten zum Angriff. Da geht das Tor auf, und zweitausend Männer rennen heraus! Es sind Leute aus der Stadt. Mit dem Krieg haben sie sonst nichts zu tun. Man hat ihnen gegeben, was an Waffen da war. Und sie kämpfen gut.",
+      "spoken": "Am nächsten Morgen blasen die Trompeten zum Angriff. Da geht das Tor auf, und zweitausend Männer rennen heraus! Es sind Leute aus der Stadt. Mit dem Krieg haben sie sonst nichts zu tun. Man hat ihnen gegeben, was an Waffen da war. Und sie kämpfen gut.",
+      "seconds": 12.228
+    },
+    {
+      "id": "tor-gedraenge",
+      "text": "Eine Zeit lang weiß keiner, wer gewinnt. Aber die Römer kämpfen gleich vor ihrem Lager, und von dort kommen immer neue Männer. Die Leute aus der Stadt drehen um und rennen zurück. Alle durch dieses eine Tor. Dort im Gedränge sterben mehr von ihnen als im Kampf.",
+      "spoken": "Eine Zeit lang weiß keiner, wer gewinnt. Aber die Römer kämpfen gleich vor ihrem Lager, und von dort kommen immer neue Männer. Die Leute aus der Stadt drehen um und rennen zurück. Alle durch dieses eine Tor. Dort im Gedränge sterben mehr von ihnen als im Kampf.",
+      "seconds": 12.49
+    },
+    {
+      "id": "leitern-hoch",
+      "text": "Jetzt die Leitern! Aber die Mauer ist furchtbar hoch. Und je länger eine Leiter ist, desto schwächer ist sie. Zu viele klettern zugleich, und das Holz bricht. Manchen wird schwindlig, so hoch ist es, und sie stürzen. Und von der Mauer fliegen Balken herunter.",
+      "spoken": "Jetzt die Leitern! Aber die Mauer ist furchtbar hoch. Und je länger eine Leiter ist, desto schwächer ist sie. Zu viele klettern zugleich, und das Holz bricht. Manchen wird schwindlig, so hoch ist es, und sie stürzen. Und von der Mauer fliegen Balken herunter.",
+      "seconds": 13.093
+    },
+    {
+      "id": "leitern-schilde",
+      "text": "Scipio läuft herum, wo gekämpft wird. Drei Männer halten große Schilde vor ihn. So sieht er, was los ist. Und alle sehen ihn.",
+      "spoken": "Scipio läuft herum, wo gekämpft wird. Drei Männer halten große Schilde vor ihn. So sieht er, was los ist. Und alle sehen ihn.",
+      "seconds": 7.679
+    },
+    {
+      "id": "leitern-ruf",
+      "text": "Aber keiner kommt hinüber. Die Männer sind am Ende. Scipio lässt zum Rückzug blasen. Drinnen jubeln sie. Geschafft!",
+      "spoken": "Aber keiner kommt hinüber. Die Männer sind am Ende. Scipio lässt zum Rückzug blasen. Drinnen jubeln sie. Geschafft!",
+      "seconds": 6.338
+    },
+    {
+      "id": "mago-du",
+      "text": "Stell dir vor, du bist jetzt der Kommandant da drinnen. Du heißt Mago. Nein, nicht der Mago, den du kennst, noch einer. Kaum bist du froh, da kommen die Römer wieder. Es sind frische Leute, und sie haben noch mehr Leitern. Deine Männer haben kaum noch etwas zum Werfen. An der Lagune steht niemand. Wozu auch? Da ist ja Wasser. Was tust du?",
+      "spoken": "Stell dir vor, du bist jetzt der Kommandant da drinnen. Du heißt Mago. Nein, nicht der Mago, den du kennst, noch einer. Kaum bist du froh, da kommen die Römer wieder. Es sind frische Leute, und sie haben noch mehr Leitern. Deine Männer haben kaum noch etwas zum Werfen. An der Lagune steht niemand. Wozu auch? Da ist ja Wasser. Was tust du?",
+      "seconds": 17.208
+    },
+    {
+      "id": "mago-tor",
+      "text": "Mago tut, was wohl jeder tun würde. Er schaut dorthin, wo gekämpft wird. Und genau das will Scipio. Denn drüben warten die Fünfhundert.",
+      "spoken": "Mago tut, was wohl jeder tun würde. Er schaut dorthin, wo gekämpft wird. Und genau das will Scipio. Denn drüben warten die Fünfhundert.",
+      "seconds": 7.396
+    },
+    {
+      "id": "ebbe-los",
+      "text": "Und jetzt sinkt das Wasser. Es strömt aus der Lagune hinaus ins Meer, so viel und mit solcher Kraft, dass man es kaum glauben kann. Hinein!, ruft Scipio den Fünfhundert zu. Habt keine Angst! Sie laufen los, durch den Sumpf, um die Wette.",
+      "spoken": "Und jetzt sinkt das Wasser. Es strömt aus der Lagune hinaus ins Meer, so viel und mit solcher Kraft, dass man es kaum glauben kann. Hinein!, ruft Scipio den Fünfhundert zu. Habt keine Angst! Sie laufen los, durch den Sumpf, um die Wette.",
+      "seconds": 12.761
+    },
+    {
+      "id": "ebbe-gott",
+      "text": "Die anderen sehen, wie ihre Kameraden mitten durch die Lagune laufen. Der Gott! Er hat es versprochen! Sie drängen sich dicht zusammen, rennen an das Tor und schlagen mit Äxten darauf ein.",
+      "spoken": "Die anderen sehen, wie ihre Kameraden mitten durch die Lagune laufen. Der Gott! Er hat es versprochen! Sie drängen sich dicht zusammen, rennen an das Tor und schlagen mit Äxten darauf ein.",
+      "seconds": 9.148
+    },
+    {
+      "id": "ebbe-wind",
+      "text": "Bei Livius hat auch der Wind geholfen. Manchen reicht das Wasser bis zum Bauch, anderen nur bis ans Knie. War es die Ebbe? War es der Wind? Kam es jeden Tag? Ganz klären wird man das wohl nie, sagt Goldsworthy.",
+      "spoken": "Bei Livius hat auch der Wind geholfen. Manchen reicht das Wasser bis zum Bauch, anderen nur bis ans Knie. War es die Ebbe? War es der Wind? Kam es jeden Tag? Ganz klären wird man das wohl nie, sagt Goldsworthy.",
+      "seconds": 10.732
+    },
+    {
+      "id": "mauer-leer",
+      "text": "Die Fünfhundert sind an der Mauer. Oben steht keiner. Sie stellen ihre Leitern auf. Sie klettern hinauf, und keiner hält sie auf.",
+      "spoken": "Die Fünfhundert sind an der Mauer. Oben steht keiner. Sie stellen ihre Leitern auf. Sie klettern hinauf, und keiner hält sie auf.",
+      "seconds": 6.727
+    },
+    {
+      "id": "mauer-ruecken",
+      "text": "Jetzt schnell zum Tor. Dort sehen alle nur den Kampf, und es ist so laut, dass sie nichts anderes hören. Bei Livius merken die Verteidiger es erst, als ihnen Geschosse in den Rücken fliegen. Von innen und von außen schlagen die Römer auf das Tor ein. Dann bricht es.",
+      "spoken": "Jetzt schnell zum Tor. Dort sehen alle nur den Kampf, und es ist so laut, dass sie nichts anderes hören. Bei Livius merken die Verteidiger es erst, als ihnen Geschosse in den Rücken fliegen. Von innen und von außen schlagen die Römer auf das Tor ein. Dann bricht es.",
+      "seconds": 13.213
+    },
+    {
+      "id": "befehl-hund",
+      "text": "Da gibt Scipio einen Befehl. Tötet jeden, der euch begegnet, und verschont keinen. So machen es die Römer, schreibt Polybius, wohl um Angst zu verbreiten. In solchen Städten sieht man danach sogar zerteilte Hunde.",
+      "spoken": "Da gibt Scipio einen Befehl. Tötet jeden, der euch begegnet, und verschont keinen. So machen es die Römer, schreibt Polybius, wohl um Angst zu verbreiten. In solchen Städten sieht man danach sogar zerteilte Hunde.",
+      "seconds": 11.272
+    },
+    {
+      "id": "befehl-ende",
+      "text": "Es sterben sehr viele Menschen. Selbst für die Antike war das grausam, sagt Goldsworthy. Erst als Mago die Burg übergibt, kommt das Signal. Aufhören.",
+      "spoken": "Es sterben sehr viele Menschen. Selbst für die Antike war das grausam, sagt Goldsworthy. Erst als Mago die Burg übergibt, kommt das Signal. Aufhören.",
+      "seconds": 8.124
+    },
+    {
+      "id": "krone-zwei",
+      "text": "Am nächsten Tag ruft Scipio seine Leute zusammen. Wer bekommt nun die Krone? Zwei Männer melden sich, einer vom Heer und einer von der Flotte. Ich war zuerst oben! Nein, ich! Soldaten und Seeleute gehen fast aufeinander los. Und Scipio? Er sagt: Ihr wart genau gleichzeitig oben. Und jeder bekommt eine.",
+      "spoken": "Am nächsten Tag ruft Scipio seine Leute zusammen. Wer bekommt nun die Krone? Zwei Männer melden sich, einer vom Heer und einer von der Flotte. Ich war zuerst oben! Nein, ich! Soldaten und Seeleute gehen fast aufeinander los. Und Scipio? Er sagt: Ihr wart genau gleichzeitig oben. Und jeder bekommt eine.",
+      "seconds": 16.103
+    },
+    {
+      "id": "geiseln-buerger",
+      "text": "Fast zehntausend Gefangene stehen vor ihm. Derselbe Mann, der befohlen hat, keinen zu verschonen, lässt die Bürger jetzt nach Hause gehen. Damit haben sie nicht gerechnet, und sie weinen vor Freude. Die Handwerker gehören jetzt Rom. Wenn ihr gut arbeitet, sagt Scipio, seid ihr nach dem Krieg frei.",
+      "spoken": "Fast zehntausend Gefangene stehen vor ihm. Derselbe Mann, der befohlen hat, keinen zu verschonen, lässt die Bürger jetzt nach Hause gehen. Damit haben sie nicht gerechnet, und sie weinen vor Freude. Die Handwerker gehören jetzt Rom. Wenn ihr gut arbeitet, sagt Scipio, seid ihr nach dem Krieg frei.",
+      "seconds": 14.555
+    },
+    {
+      "id": "geiseln-kinder",
+      "text": "Und die Geiseln? Erinnerst du dich an die Kinder in Sagunt? Hier in Neukarthago sind es mehr als dreihundert Geiseln, und wieder sind Kinder dabei. Scipio ruft sie zu sich, eins nach dem anderen, und streicht ihnen über den Kopf. Bald seht ihr eure Eltern wieder. Die Mädchen bekommen Ohrringe und Armbänder.",
+      "spoken": "Und die Geiseln? Erinnerst du dich an die Kinder in Sagunt? Hier in Neukarthago sind es mehr als dreihundert Geiseln, und wieder sind Kinder dabei. Scipio ruft sie zu sich, eins nach dem anderen, und streicht ihnen über den Kopf. Bald seht ihr eure Eltern wieder. Die Mädchen bekommen Ohrringe und Armbänder.",
+      "seconds": 15.304
+    },
+    {
+      "id": "geiseln-frau",
+      "text": "Eine alte Frau fällt vor ihm auf die Knie. Beschütze uns besser, als die Karthager es getan haben! Was fehlt euch denn?, fragt er. Sie schweigt. Er denkt, die Wächter haben ihnen zu wenig gegeben. Du verstehst mich falsch, sagt sie. Da begreift er. Er sieht die jungen Mädchen, und ihm kommen die Tränen. Ich passe auf sie auf, sagt er, wie auf meine Schwestern.",
+      "spoken": "Eine alte Frau fällt vor ihm auf die Knie. Beschütze uns besser, als die Karthager es getan haben! Was fehlt euch denn?, fragt er. Sie schweigt. Er denkt, die Wächter haben ihnen zu wenig gegeben. Du verstehst mich falsch, sagt sie. Da begreift er. Er sieht die jungen Mädchen, und ihm kommen die Tränen. Ich passe auf sie auf, sagt er, wie auf meine Schwestern.",
+      "seconds": 18.716
+    },
+    {
+      "id": "geiseln-braut",
+      "text": "Junge Römer bringen ihm eine Gefangene, ein sehr schönes Mädchen, als Geschenk. Bei Polybius gibt er sie ihrem Vater zurück. Bei Livius gibt er sie dem Mann zurück, mit dem sie verlobt ist, und dazu das Gold, das ihre Eltern für sie zahlen wollten. Er will nur eins dafür: Sei ein Freund von Rom. Ein paar Tage später ist der Mann wieder da. Mit tausendvierhundert Reitern.",
+      "spoken": "Junge Römer bringen ihm eine Gefangene, ein sehr schönes Mädchen, als Geschenk. Bei Polybius gibt er sie ihrem Vater zurück. Bei Livius gibt er sie dem Mann zurück, mit dem sie verlobt ist, und dazu das Gold, das ihre Eltern für sie zahlen wollten. Er will nur eins dafür: Sei ein Freund von Rom. Ein paar Tage später ist der Mann wieder da. Mit tausendvierhundert Reitern.",
+      "seconds": 17.98
+    },
+    {
+      "id": "brief-philipp",
+      "text": "War es nun der Gott, oder war es Scipio? Die Götter und das Glück, sagen die Geschichtsschreiber. Aber Scipio hat selbst einen Brief darüber geschrieben. Und darin steht: Ich habe es mir vorher genau überlegt.",
+      "spoken": "War es nun der Gott, oder war es Scipio? Die Götter und das Glück, sagen die Geschichtsschreiber. Aber Scipio hat selbst einen Brief darüber geschrieben. Und darin steht: Ich habe es mir vorher genau überlegt.",
+      "seconds": 9.671
+    },
+    {
+      "id": "nachricht-klein",
+      "text": "Karthagos Feldherren sagen erst einmal gar nichts. Dann sagen sie: Ach, eine einzige Stadt, an einem Tag weggeschnappt, fast wie gestohlen. Dabei wissen sie genau, was sie verloren haben.",
+      "spoken": "Karthagos Feldherren sagen erst einmal gar nichts. Dann sagen sie: Ach, eine einzige Stadt, an einem Tag weggeschnappt, fast wie gestohlen. Dabei wissen sie genau, was sie verloren haben.",
+      "seconds": 8.827
+    },
+    {
+      "id": "nachricht-rom",
+      "text": "Laelius fährt mit der guten Nachricht nach Rom. Und Rom kann sie brauchen. Denn in Italien murren die Verbündeten. Seit zehn Jahren geben wir Männer und Geld! Und dann stehen Gesandte vor den Konsuln, aus zwölf Städten, die Rom selbst gegründet hat. Wir haben keine Männer mehr, sagen sie. Und Geld auch nicht.",
+      "spoken": "Laelius fährt mit der guten Nachricht nach Rom. Und Rom kann sie brauchen. Denn in Italien murren die Verbündeten. Seit zehn Jahren geben wir Männer und Geld! Und dann stehen Gesandte vor den Konsuln, aus zwölf Städten, die Rom selbst gegründet hat. Wir haben keine Männer mehr, sagen sie. Und Geld auch nicht.",
+      "seconds": 15.281
+    },
+    {
+      "id": "nachricht-ende",
+      "text": "Zwölf Städte sagen Nein. Und die Senatoren bekommen Angst. Wenn das alle machen, dann ist Rom am Ende.",
+      "spoken": "Zwölf Städte sagen Nein. Und die Senatoren bekommen Angst. Wenn das alle machen, dann ist Rom am Ende.",
+      "seconds": 5.642
+    }
+  ]
+}

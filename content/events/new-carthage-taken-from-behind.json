@@ -1,0 +1,26 @@
+{
+  "title": "New Carthage is taken from behind",
+  "facts": [
+    "livy-new-carthage-taken-from-behind"
+  ],
+  "who": [
+    "scipio-africanus"
+  ],
+  "where": {
+    "place": "new-carthage",
+    "sure": "guessed"
+  },
+  "when": {
+    "date": {
+      "from": "209",
+      "to": "209",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "scipio-at-the-walls-of-new-carthage"
+  ],
+  "before": [
+    "scipio-and-the-captives-of-new-carthage"
+  ]
+}
