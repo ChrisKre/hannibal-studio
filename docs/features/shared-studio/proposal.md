@@ -6,7 +6,7 @@ The setup is decided, the steps are the proposal the owner said yes to on 29 Dec
 |---|---|---|
 | **1. Settings instead of names** | No shared code names a side, person or city | Done, but for what waits for a later step (below) |
 | **2. One folder per effect** | Two series add effects without touching the same file | Done ([README](README.md#the-collection-of-effects)); troops stay with the renderer until another war needs them (step 5) |
-| **3. The folders** | `engine`, `kits` and `series/NAME`, moved in one pull request when no other is open. The guards of `content/checks/`, the size rule and the hooks go by folder names: they move, with their tests, in the same pull request | New series have [their folder](README.md#the-folder-of-a-series). Open, and the owner's choice: whether Hannibal moves into one too, or stays where it is (recommended, since a move changes every path and guard and gives nothing new) |
+| **3. The folders** | Each new series has a folder of its own, with the same guards | Done ([README](README.md#the-folder-of-a-series)); Hannibal stays in the repository's own folders ([decision](../../decisions/2026-12.md#30-december-2026-0716-hannibals-folders-stay-where-they-are)) |
 | **4. The trial** | A one-minute map explainer, in a Claude project of its own | Open; its topic is the owner's choice |
 | **5. The next campaign** | Pieces, front lines and dates of another war | When the owner asks for it |
 
