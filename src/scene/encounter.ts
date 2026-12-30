@@ -6,7 +6,8 @@
  */
 import tempo from "../../data/battle-tempo.json" with { type: "json" };
 import { type Battle, type BattleStep, type BattleUnit, type Film, LENGTH, rides, type Runs, type Side, workOut } from "./battle.ts";
-import { H, pieceOf } from "./blocks.ts";
+import { H } from "./blocks.ts";
+import { pieceOf } from "./pieces.ts";
 import { type Pair, place, type Scene, timeOf } from "./model.ts";
 
 export interface Meet {
