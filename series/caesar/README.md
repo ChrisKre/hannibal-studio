@@ -1,0 +1,28 @@
+# Caesar: start page
+
+The war in Gaul and the civil war, 58 to 44 BC, in two seasons of 12 and 10 episodes: the [outline](knowledge/outline.md). Where a rule stands, a link leads to it.
+
+## Story
+
+1. **First: Caesar is witness of his own war.** Places, marches and units are told plainly; motives, blame, praise and the numbers of enemies and dead always with his name. The [five rules](../../docs/decisions/2026-12.md#30-december-2026-1109-five-rules-for-caesar-as-witness-of-his-own-war) win where they meet the blueprint.
+2. **Then the blueprint:** the ten rules of the [narrator above the field](../../docs/storytelling.md#the-narrator), the same as Hannibal's.
+
+The big question, the threads and the shapes in the outline are still proposals. Nothing may go into a script from the outline: it holds pointers, not facts.
+
+## Look
+
+The [block style](../../docs/style.md#the-block-style), shared with Hannibal. Draw with the kit in [scratch/blocks](../../scratch/blocks/README.md) and the numbers in `data/block-style.json`.
+
+## Units and map
+
+- Sizes, and how many men a block or a small man stands for: [campaign map](../../docs/features/campaign-map/README.md#size). Close up: [encounters](../../docs/features/encounters/README.md).
+- The stages `gaul` and `gaul-east`, and what is not on them: [the maps](knowledge/map.md).
+- Large natural lakes are water, unlike on Hannibal's maps. The battlefield near Bibracte is always called presumed.
+
+## Files
+
+`content/`, `data/`, `library/` and `knowledge/` in this folder. Add `--series caesar` to every command. Beat sheet, script, review and episode are JSON ([formats](../../docs/features/series-story/formats.md)). The books lie in this series' own project ([how](../../docs/lanes.md#several-projects)).
+
+## Not for this series
+
+Hannibal's [series brief](../../docs/series-brief.md) and series plan, his facts and his maps, and the storytelling and looks of the [map explainers](../explainer/README.md).

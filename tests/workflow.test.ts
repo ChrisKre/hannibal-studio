@@ -87,6 +87,18 @@ test("the docs check finds broken links and a command table out of step with pac
   assert.deepEqual(drift.map((i) => i.text).sort(), ["lists `npm run old`, which package.json does not have", "the command table lacks `npm run test` from package.json"]);
 });
 
+test("the docs check wants a start page for every series, with the same headings, and AGENTS.md leading to it", () => {
+  const page = "# Goats\n\n## Story\n\n## Look\n\n## Units and map\n\n## Files\n\n## Not for this series\n";
+  const good = { "AGENTS.md": "[g](series/goats/README.md) [s](series/sheep/README.md)", "data/series.json": '{"id":"sheep"}', "series/goats/README.md": page, "series/sheep/README.md": page };
+  const found = (files: Record<string, string>) => checkDocs(docs(files)).map((i) => i.text);
+  assert.deepEqual(found(good), []);
+  const { "series/sheep/README.md": _, ...missing } = good;
+  assert.match(found({ ...missing, "AGENTS.md": "[g](series/goats/README.md)" }).join(), /^the series has no start page/);
+  assert.deepEqual(found({ ...good, "series/sheep/README.md": page.replace("## Look\n", "") }), ["the start page lacks: Look"]);
+  assert.deepEqual(found({ ...good, "AGENTS.md": "[s](series/sheep/README.md)" }), ["does not lead to series/goats/README.md"]);
+  assert.deepEqual(found({ ...good, "series/goats/README.md": `${page}[gone](no.md)\n` }), ["links to no.md, which does not exist"]);
+});
+
 test("the docs check follows links to the section, as GitHub names it", () => {
   const plan = "# The plan\n\n## Films: `npm run film` (#15, #332)\n\n## Über den Fluss\n\n## Notes\n\n## Notes\n\n```\n## In code\n```\n";
   const ok = "# Top\n\n[a](docs/plan.md#films-npm-run-film-15-332) [b](docs/plan.md#über-den-fluss) [c](docs/plan.md#notes-1) [d](#top) [e][x]\n\n[x]: docs/plan.md#the-plan\n";

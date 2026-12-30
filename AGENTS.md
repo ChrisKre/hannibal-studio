@@ -1,8 +1,19 @@
-# Hannibal studio
+# Map video studio
 
-**Goal.** Animated map videos about the Second Punic War for a German-language YouTube channel, entertaining and true. The promise: every sentence can be traced to a source, or is openly marked as a guess. The channel is the product; the studio serves it.
+**Goal.** Animated map videos in German for YouTube, entertaining and true. The promise: every sentence can be traced to a source, or is openly marked as a guess. The videos are the product; the studio serves them.
 
-**Start here:** `npm run status` (where we are), [plan](docs/plan.md), [handover](docs/handover.md). [Decisions that hold](docs/decisions.md) are binding. How an episode is made, which routine does what and where the owner says yes: [workflow](docs/workflow.md). The files: [content/README.md](content/README.md).
+**First, find your series and open its start page.** It names the story blueprint, the look, the units, the files, and what does not belong there. Another series' blueprint, look and units never apply.
+
+| Series | Start page | In a command |
+|---|---|---|
+| Hannibal, the Second Punic War | [start page](series/hannibal/README.md) | nothing to add |
+| Caesar, Gaul and the civil war | [start page](series/caesar/README.md) | `--series caesar` |
+| Map explainers, such as the place names | [start page](series/explainer/README.md) | `--series explainer` |
+| Stuttgart, a trial of one minute | [start page](series/stuttgart/README.md) | `--series stuttgart` |
+
+The task or your project says which series it is; if neither does, ask. Work on the shared studio needs none.
+
+**Then:** `npm run status` (where we are), [plan](docs/plan.md), [handover](docs/handover.md). [Decisions that hold](docs/decisions.md) are binding. How an episode is made, which routine does what and where the owner says yes: [workflow](docs/workflow.md). The files: [content/README.md](content/README.md).
 
 ## Commands
 
@@ -50,6 +61,7 @@ Details in [lanes](docs/lanes.md).
 ## Writing docs
 
 - One folder per feature, `docs/features/NAME/`: `README.md` (only what is true now, in plain words), `formats.md` (exact formats), `proposal.md` (only what is open), `evidence/` (proof that it works, and how to make it again). The pattern is [voice and sound](docs/features/voice-and-sound/README.md).
+- What holds for one series stands on its start page or behind it, with the same headings on each (`npm run check` looks).
 - A rule stands in one place; other pages link to it. What is out is deleted: git keeps the history.
 
 ## Done
@@ -58,13 +70,15 @@ A change is done when `npm run check` and `npm test` pass. A step is done when i
 
 ## Read before
 
+The start page of the series comes first and says which of these pages do not apply.
+
 | Task | Read |
 |---|---|
-| Anything | [vision](docs/vision.md), [decisions](docs/decisions.md) (binding), [workflow](docs/workflow.md), [lanes](docs/lanes.md) |
+| Anything | The start page of your series; [vision](docs/vision.md), [decisions](docs/decisions.md) (binding), [workflow](docs/workflow.md), [lanes](docs/lanes.md) |
 | Research, facts, sources | The `research` skill; [evidence](docs/evidence.md) (binding), [facts and library](docs/features/facts-and-library/README.md) |
-| Scripts, beat sheets, the series | [series story](docs/features/series-story/README.md), [series brief](docs/series-brief.md), [storytelling](docs/storytelling.md) (binding); the episode's beat sheet (`content/beatsheets/`), approved by the owner before a script is written: [dramaturg](docs/design/roles/dramaturg.md), [screenwriter](docs/design/roles/script.md) |
+| Scripts, beat sheets | The blueprint your start page names, and [storytelling](docs/storytelling.md) (binding); the beat sheet, approved by the owner before a script is written: [dramaturg](docs/design/roles/dramaturg.md), [screenwriter](docs/design/roles/script.md) |
 | Episodes, statuses, the visual brief | [workflow](docs/workflow.md); [content formats](docs/features/series-story/formats.md#episodes-contentepisodesidjson); storyboards: [storyboard and elements](docs/features/storyboard-and-elements/README.md) |
-| Any picture, map, troops, mock-up | [style guide](docs/style.md): one look, the block style. Draw it with the kit in [scratch/blocks](scratch/blocks/README.md) and the numbers in `data/block-style.json`; never start your own |
+| Any picture, map, troops, mock-up | The look your start page names. For the block style: [style guide](docs/style.md), drawn with the kit in [scratch/blocks](scratch/blocks/README.md); never start your own |
 | How the code draws blocks, and what it cannot yet | [renderer](docs/features/renderer/README.md), [effects](docs/features/effects/README.md) |
 | Fights, how units move, meet, look in battle and stand on walls | [encounters](docs/features/encounters/README.md), exactly in its [formats](docs/features/encounters/formats.md) |
 | The campaign map, sieges, adventure scenes | [campaign map](docs/features/campaign-map/README.md), [sieges](docs/features/sieges/README.md), [adventure scenes](docs/features/adventure-scenes/README.md) |

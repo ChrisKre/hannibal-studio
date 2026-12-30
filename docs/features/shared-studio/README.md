@@ -57,6 +57,8 @@ The choices stand in `data/map/STAGE.growth.json`, the blocks in `data/growth.js
 
 **Hannibal lives in the repository's own folders** (`content/`, `data/`, `library/`). Every other series lives in `series/NAME/`, with the same folders inside. It exists as soon as `series/NAME/data/series.json` does.
 
+**Every series has a start page,** `series/NAME/README.md`, Hannibal too: its story blueprint, look, units, files, and what does not belong there. It links to the rules and does not repeat them. `npm run check` refuses a series without one, one that lacks a heading, and one that [AGENTS.md](../../../AGENTS.md) does not lead to.
+
 | What | Where it comes from |
 |---|---|
 | Facts, scripts, scenes, maps, built stages | Only from the series' own folder |

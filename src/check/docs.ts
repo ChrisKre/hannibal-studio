@@ -1,7 +1,7 @@
 /**
  * Docs and repo must agree, so that an agent with only a clone is not misled.
- * Checks what can be checked without judgement: links lead to files and sections that exist, and the command
- * table in docs/commands.md matches package.json. Old docs in docs/history/ describe a build that no longer exists and are skipped.
+ * Checks what can be checked without judgement: links lead to files and sections that exist, the command
+ * table in docs/commands.md matches package.json, and every series has a start page. Old docs in docs/history/ describe a build that no longer exists and are skipped.
  */
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { dirname, join, relative, sep } from "node:path";
@@ -9,7 +9,14 @@ import { headingAnchor, type Issue } from "./content.ts";
 
 const rel = (root: string, p: string) => relative(root, p).split(sep).join("/");
 
-/** Markdown files that describe the present: AGENTS.md, CLAUDE.md, docs/ without docs/history/, .claude/. */
+/** The folders in series/, by name. */
+const seriesFolders = (root: string): string[] =>
+  existsSync(join(root, "series")) ? readdirSync(join(root, "series"), { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name).sort() : [];
+
+/** The page an agent opens first in a series. */
+const startPage = (series: string): string => `series/${series}/README.md`;
+
+/** Markdown files that describe the present: AGENTS.md, CLAUDE.md, docs/ without docs/history/, .claude/, the start pages of the series. */
 export function liveDocs(root: string): string[] {
   const out: string[] = [];
   for (const f of ["AGENTS.md", "CLAUDE.md"]) if (existsSync(join(root, f))) out.push(join(root, f));
@@ -24,6 +31,7 @@ export function liveDocs(root: string): string[] {
   };
   walk(join(root, "docs"));
   walk(join(root, ".claude"));
+  for (const s of seriesFolders(root)) if (existsSync(join(root, startPage(s)))) out.push(join(root, startPage(s)));
   return out;
 }
 
@@ -81,4 +89,29 @@ export function checkCommands(root: string): Issue[] {
   return out;
 }
 
-export const checkDocs = (root: string): Issue[] => [...checkLinks(root), ...checkCommands(root)];
+/** What every start page answers, so that no series is worked on with another one's rules. */
+const START_PAGE = ["Story", "Look", "Units and map", "Files", "Not for this series"];
+
+/** Every series has a start page with these headings, and AGENTS.md leads to it. So has the series in the repository's own folders. */
+export function checkStartPages(root: string): Issue[] {
+  // Only for the whole repository: a series' own folder is checked as a root of its own too (src/cli/studio.ts).
+  if (!existsSync(join(root, "AGENTS.md"))) return [];
+  const settings = join(root, "data", "series.json");
+  const own = existsSync(settings) ? [(JSON.parse(readFileSync(settings, "utf8")) as { id: string }).id] : [];
+  const agents = readFileSync(join(root, "AGENTS.md"), "utf8");
+  const out: Issue[] = [];
+  for (const s of new Set([...own, ...seriesFolders(root)])) {
+    const where = startPage(s);
+    if (!existsSync(join(root, where))) {
+      out.push({ level: "error", where, text: `the series has no start page. It needs the headings: ${START_PAGE.join(", ")} (docs/features/shared-studio/README.md)` });
+      continue;
+    }
+    const has = [...noCode(readFileSync(join(root, where), "utf8")).matchAll(/^##[ \t]+(.+?)[ \t]*$/gm)].map((m) => m[1]);
+    const lacks = START_PAGE.filter((h) => !has.includes(h));
+    if (lacks.length) out.push({ level: "error", where, text: `the start page lacks: ${lacks.join(", ")}` });
+    if (!agents.includes(`](${where})`)) out.push({ level: "error", where: "AGENTS.md", text: `does not lead to ${where}` });
+  }
+  return out;
+}
+
+export const checkDocs = (root: string): Issue[] => [...checkLinks(root), ...checkCommands(root), ...checkStartPages(root)];

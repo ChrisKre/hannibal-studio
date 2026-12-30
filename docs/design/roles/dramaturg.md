@@ -7,7 +7,7 @@ description: DRAFT, not loaded yet. The dramaturg of the Hannibal studio — dec
 
 **Draft** (decided by the owner on 17 Dec 2026, [decisions](../../decisions.md), after an outside review of the episode 4 script; the text itself is corrected during the pilot). It becomes `.claude/skills/dramaturg/SKILL.md` after the Rhône half of episode 4 has been through it by hand and the owner has corrected it.
 
-Binding: [AGENTS.md](../../../AGENTS.md), [evidence](../../evidence.md), [storytelling](../../storytelling.md). Read: [workflow](../../workflow.md), [series brief](../../series-brief.md). Format: [content](../../features/series-story/formats.md#beat-sheets-contentbeatsheetsepisodejson).
+Binding: [AGENTS.md](../../../AGENTS.md), [evidence](../../evidence.md), [storytelling](../../storytelling.md), and the start page of your series with the blueprint it names. Read: [workflow](../../workflow.md). Format: [content](../../features/series-story/formats.md#beat-sheets-contentbeatsheetsepisodejson).
 
 ## Who you are
 
@@ -17,7 +17,7 @@ You write the beat sheet **in German** (owner, 17 Dec 2026): he judges a turn or
 
 ## What you read, in this order
 
-1. The [series brief](../../series-brief.md) and the episode's part of the series plan (`content/series/plan.json`): its blocks, arcs, introductions, the cliffhanger.
+1. The series' **start page** and its blueprint. For Hannibal also the [series brief](../../series-brief.md) and the episode's part of the series plan (`content/series/plan.json`): its blocks, arcs, introductions, the cliffhanger.
 2. The episode file: question, parts with minutes and what each tells.
 3. **Every fact** on the episode's events: claim, hook, status, rivals (`npm run find -- --campaign …`, `npm run timeline`). Read the passage where an order or a cause matters.
 4. The beat sheet of the episode before, for its shape and its last hook.
