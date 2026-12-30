@@ -8,6 +8,7 @@ Prototypes of the innovation lab ([ideas](../../docs/lab/ideas.md)). Throw-away 
 | `days/` | 2, a map measured in days | `prep.py` reckons the days from Rome in summer and winter and prints them by city, `page.html` bends the map |
 | `days/hannibal.*` | 2, for Hannibal episode 3 | The same from New Carthage, by ship and over land, without folds |
 | `sound/` | 3, the war as music | `prep.ts` reads the events, `score.py` makes the sound, `page.html` the picture |
+| `troops/` | 18, troops man by man | `sim.ts` is the fight (five layers), `scene.ts` its invented order, `today.ts` the same order through the studio's code, `bake.ts` writes and measures both, `check.ts` tries other dials; `column.ts` does the same for a column over the Col Clapier on the heights `ground.ts` cuts out; `view.ts` draws, `site.ts` lays out a folder to film |
 | `film.mjs`, `say.ts` | | Films a page that has `draw(second)`; speaks lines with the studio's own voice |
 
 Python needs `numpy scipy pillow tifffile imagecodecs`; `film.mjs` needs Playwright (`NODE_PATH=$(npm root -g)`).
@@ -21,6 +22,9 @@ python days/prep.py itinere_roads.geojson TER DAYS && cp days/page.html DAYS && 
 python days/hannibal.py TER HAN && cp days/hannibal.html HAN/page.html && node film.mjs HAN hannibal.mp4 21
 # 3: ground-plain.jpg comes out of the step before
 node sound/prep.ts SOUND/events.json && python sound/score.py SOUND/events.json SOUND 3 && cp sound/page.html DAYS/ground-plain.jpg SOUND && node film.mjs SOUND war.mp4 61
+# 18: tiles 12/2123-2128/1468-1472 of https://s3.amazonaws.com/elevation-tiles-prod/terrarium, saved as X-Y.png in TER; `npm ci` first. fight.json holds the camera
+node troops/bake.ts FIGHT && node troops/check.ts && node troops/site.ts FIGHT troops/fight.json && node film.mjs FIGHT fight.mp4 48
+node troops/ground.ts TER COLUMN && LAND=COLUMN node troops/column.ts COLUMN && node troops/site.ts COLUMN COLUMN/../column.json && node film.mjs COLUMN column.mp4 58
 ```
 
 Voice and noises are laid under the clips with ffmpeg. The finished clips lie in the lab project's files, `lab/2026-12-30/`.
