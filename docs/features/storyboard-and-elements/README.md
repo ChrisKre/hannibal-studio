@@ -62,8 +62,9 @@ A version with the owner's yes is not reopened: a later idea waits for the next 
 **With the film's own code, in every series that has the block style.** Then the board shows what the film will show: the same ground, light, banners, signs and men.
 
 1. The map: `npm run map -- fetch`, then `npm run map -- build STAGE`. A ground the studio lacks is defined and built as a stage of the series, not for the sketch alone.
-2. A sketch for each map or view, in the series' `content/sketches/`: an ordinary scene file with the camera, the groups and the signs ([format](formats.md#sketches-contentsketchesidjson)). It goes into the pull request with the brief, so that the board can be drawn again when the look changes. It names no look for its troops.
-3. `npm run storyboard -- draw SCRIPT [BEAT…]` draws a picture for each beat into `renders/boards/`, where the episode pages take it. Add `--series NAME` for a series of its own.
+2. Where every army stops on the wide maps, before any picture: `content/stops/SCRIPT.json` ([format](../scenes/formats.md#stops)). `npm run scene -- stops SCRIPT` draws the maps you see with the board; the check holds the pictures against them.
+3. A sketch for each map or view, in the series' `content/sketches/`: an ordinary scene file with the camera, the groups and the signs ([format](formats.md#sketches-contentsketchesidjson)). It goes into the pull request with the brief, so that the board can be drawn again when the look changes. It names no look for its troops.
+4. `npm run storyboard -- draw SCRIPT [BEAT…]` draws a picture for each beat into `renders/boards/`, where the episode pages take it. Add `--series NAME` for a series of its own.
 
 **The series decides between men and blocks,** not the scene: `troops` in [its settings](../shared-studio/README.md#settings-of-a-series). To try the other look, add `--troops blocks` or `men` to the command, or use the picker in the scene editor, which leaves the film as it is. What goes into a film or an approved board has the look of its series.
 
