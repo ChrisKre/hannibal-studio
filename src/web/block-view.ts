@@ -7,7 +7,7 @@ import { Color } from "three";
 import style from "../../data/block-style.json" with { type: "json" };
 import { type BlockGround, held, TILT } from "../scene/block-ground.ts";
 import { cityScene } from "../kits/cities/index.ts";
-import { clearings, H, sideOf, type Plan, planAt, sizeAt } from "../scene/blocks.ts";
+import { clearings, H, sideOf, signsOnMen, type Plan, planAt, sizeAt } from "../scene/blocks.ts";
 import { between, borderBlocks, citiesOf, citySides, type CityStand, cityStates, landUnder, MAP, type Realms, type RealmsInput, realmsOf, stateOf, type Then, thenKey, townParts, townsBetween, townsOf, type TownStand } from "../scene/block-map.ts";
 import type { Projection } from "../geo/projection.ts";
 import type { Stage } from "./ground.ts";
@@ -246,12 +246,21 @@ export class BlockView {
     this.over(ctx, m, u, this.signs ?? scene.file.sign_style);
     // A sign of a group with a commander stands beside his banner.
     const banners = heads.filter((h) => h.l.alpha > 0.3).map((h) => ({ of: h.l.of, x: h.box[0], y: h.box[1], w: h.box[2] - h.box[0], h: h.box[3] - h.box[1], top: h.top }));
-    this.signsShown = drawSigns(ctx, m.signs ?? [], u, (p) => this.px(p), ({ sign }) => banners.find((h) => h.of.startsWith(`${onGroup(sign.on)}/`)) ?? null, m.spot?.strength, (of, kind) => look(of, this.signs ?? scene.file.sign_style, undefined, kind), banners, () => ({ ink: this.whole(), shows: [[0, 0], [w, 0], [w, h], [0, h]].map(([a, b]) => {
+    const bannerOf = (group: string | null) => banners.find((h) => h.of.startsWith(`${group}/`));
+    const signs = m.signs?.length ? signsOnMen(scene, this.r.on, m, view, (g) => !!bannerOf(g)) : [];
+    this.signsShown = drawSigns(ctx, signs, u, (p) => this.px(p), ({ sign, men }) => bannerOf(onGroup(sign.on)) ?? (men ? this.around(men, u) : null), m.spot?.strength, (of, kind) => look(of, this.signs ?? scene.file.sign_style, undefined, kind), banners, () => ({ ink: this.whole(), shows: [[0, 0], [w, 0], [w, h], [0, h]].map(([a, b]) => {
       const [x, y] = this.ground(a!, b!);
       return [(x - this.g.west) / (this.g.w * this.g.cell), (this.g.north - y) / (this.g.h * this.g.cell)];
     }) }));
     ctx.restore();
     credit(ctx, u);
+  }
+
+  /** The box of men on the picture who stand between two corners of the ground, for a sign to keep clear of. */
+  private around([a, b]: readonly [readonly [number, number], readonly [number, number]], u: number): { x: number; y: number; w: number; h: number } {
+    const [low, high] = [this.px([a[0], a[1]]), this.px([b[0], b[1]])];
+    const man = style.campaign.men.tall * 1280 * u;
+    return { x: low[0] - man / 2, y: high[1] - man, w: high[0] - low[0] + man, h: low[1] - high[1] + 1.3 * man };
   }
 
   private sheet: HTMLCanvasElement | null = null;
