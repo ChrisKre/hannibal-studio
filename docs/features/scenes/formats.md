@@ -70,6 +70,45 @@ What is seen, second by second, for one script on one stage. `src/scene/model.ts
 
 `npm run scene -- stills SCENE T… --size 1280x720` draws smaller pictures, for the storyboard.
 
+## Stops
+
+**A trial, not yet a rule** ([#894](https://github.com/ChrisKre/hannibal-studio/issues/894), [what is open](proposal.md#where-every-army-stops)). `content/stops/SCRIPT.json` says where every army stops on the campaign map; `src/scene/stops.ts` reads and checks it. Only a script that has such a file is looked at. It works from the storyboard on, before a scene exists.
+
+```json
+{ "format": 1, "script": "alpenuebergang-a", "stage": "campaign", "after": "rhone-uebergang-d",
+  "covers": ["insel-brueder"],
+  "rivers": [{ "id": "rhone", "name": "Rhône", "through": [4.68, 43.83] }],
+  "stops": [{
+    "id": "heer-an-der-insel", "army": "carthaginian-army",
+    "on": { "card": "insel-brueder", "cast": "heer" }, "event": "march-to-the-island",
+    "place": { "near": "the-island", "east_km": 5, "north_km": -6 },
+    "banks": [{ "river": "rhone", "bank": "left" }],
+    "ground": "plain", "doing": "halt",
+    "facts": ["island-four-days"], "assume": "Where the Island lay is disputed …",
+    "came": { "how": "march", "days": 1, "facts": ["island-four-days"] } }] }
+```
+
+| Field | Meaning |
+|---|---|
+| `after` | The script of the film before. Its last stop of each army is where this film begins |
+| `covers` | The cards or beats that are looked at: everybody in them has a stop |
+| `rivers` | The large rivers near a stop, each with a place in or beside it as `[lon, lat]`; `either` says why the bank does not matter |
+| `army`, `part` | Whose stop it is: the scene's `for`, an entity, or a name the sources give. A `part` stands somewhere else, such as waiting ships; it is not handed over |
+| `on` | The card and the entry of its cast, or `{ "scene", "group", "at" }`: a second of a scene and its group |
+| `event` | The event of the story it belongs to, for the order in time |
+| `place` | `near` a named place, so many km east and north of it (below zero: west and south); or `{ "river", "up_km", "off_km" }`: so far up a river from the end of its drawn line, beside it on the bank named in `banks` |
+| `ground` | `water`, `plain`, `hills`, `valley`, `steep` or `high`, as [the map of the land](../map-and-terrain/formats.md#the-map-of-the-land) has it |
+| `doing` | `camp`, `halt`, `march`, `wait`, `guard`, `watch`, `fight` or `aboard` |
+| `facts`, `assume` | What it rests on, and what of it is a guess. A place from `data/map/spots.json` is always one |
+| `why` | Why it stands on steep slopes or in high mountains |
+| `came` | How it got there from its last stop: `how` is `march`, `voyage` or `time` (a jump in time), with `days` where they are known, and `facts` or `assume` |
+| `passing` | Who is on a card and never stands (`card`, `cast`, `why`) |
+| `leaves` | Armies of the film before that this one does not show, and why |
+
+**`npm run check` refuses:** a stop without place, ground, `doing`, or facts and guess; other ground than the map has; men in the water; steep slopes and high mountains without `why`; a large river within 12 km without its bank, or on the wrong one; an army more than 10 km from its last stop, in this film or the one before, without `came`; more than 50 km a day; an event before that of the last stop; an army of the film before that is neither here nor in `leaves`; an entry on a covered card without a stop; and a scene that draws the army more than 10 km from its stop.
+
+**What it cannot know:** whether a sensible place is the true one, and what a storyboard's picture shows, for that is drawn by hand from the words. So `npm run scene -- stops SCRIPT` prints the stops as a table and draws them on one map per army that is handed over (`renders/stops/`, `src/scene/stops-map.ts`), guesses marked, for the owner's eye.
+
 ## Battles, block by block
 
 `src/scene/battle.ts` works a battle out once from its first second, in fixed steps of 1/30 s: every block walks to its own place as a heavy body, strikes, gives way, falls and is replaced by the one behind it. The scene says **what** happens; how fast a block walks, turns, strikes and falls is in `data/battle-tempo.json` alone, counted in block lengths. The same file gives the same film.
