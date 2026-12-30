@@ -21,28 +21,11 @@ How work is split so that several threads and routines can run at once without g
 
 ## Roles
 
-Each craft is a skill of the one assistant; only independent checks are separate agents ([decisions](decisions.md)). A skill is written after its work has been done once by hand ([plan](plan.md)).
-
-| Lane | Craft | Skill or agent | When |
-|---|---|---|---|
-| Library | Digitisation: text extraction, text recognition, proofreading | No skill until one book is done by hand | Milestone 2 |
-| Research | Historian reading Greek and Latin | `research` skill | Exists |
-| Research, check | Independent fact checker | `fact-verifier` agent | Exists |
-| Script | German documentary writer (screenwriter) | `script` skill, [draft](design/roles/script.md) | After its pilot step |
-| Script | Dramaturg: the beat sheet before the script | `dramaturg` skill, [draft](design/roles/dramaturg.md) | After its pilot step |
-| Script, check | Script fact checker | `fact-checker` agent | Step 1.4 |
-| Script, check | A second reader for the telling | Drama check, [draft](design/roles/drama-check.md) ([#283](https://github.com/ChrisKre/hannibal-studio/issues/283)) | After the rewritten Rhône half |
-| Map | Cartographer, graphics developer (map designer): builds what a brief's `needs` ask | `map` skill, [draft](design/roles/map.md) | After its pilot step |
-| Scene | Motion designer (scene designer): the storyboard in versions, the scene, the draft film | `scene` skill, [draft](design/roles/scene.md); see [scenes](features/scenes/README.md) | After its pilot step |
-| Studio app | Front-end developer, interaction designer | `app` skill | Step 2 |
-| Export | Render engineer | Commands and tests | Step 1.7 |
-| Export, check | A first-time viewer | `film-review` skill, and a real person | After the first draft film |
-
-Taste (the look, the tone, the final wording) stays with the owner. How the roles hand over: [what starts each role](workflow.md#what-starts-each-role).
+Each craft is a page of instructions or a skill of the one assistant; only independent checks are separate agents ([decisions](decisions.md#working-together)). Who does what, and what starts each role: [workflow](workflow.md#who-is-who). The skills `research` and `scene-build` and the agents `fact-verifier` and `fact-checker` exist; the other crafts are drafts in [roles](design/roles/). Taste (the look, the tone, the final wording) stays with the owner.
 
 ## Workflow
 
-- **Issues** are of five kinds, each with a template: `story`, `bug`, `contradiction`, `chore`, `discussion`. Larger themes are `epic`s that link their stories. **Work starts on the owner's word** ([decisions](decisions.md), 27 Dec): when he says "do it" in a chat, the agent finds the issue or creates it, writes his words into it, and begins. Every issue carries its lane label and the milestone of its film. The label `ready` is retired: only the Build routine ever needed it, and that was never switched on.
+- **Issues** are of five kinds, each with a template: `story`, `bug`, `contradiction`, `chore`, `discussion`. Larger themes are `epic`s that link their stories. **Work starts on the owner's word** ([decisions](decisions.md), 27 Dec): when he says "do it" in a chat, the agent finds the issue or creates it, writes his words into it, and begins. Every issue carries its lane label and the milestone of its film.
 - **Open ideas are `discussion` issues.** An idea the owner has but has not defined yet (a new rule, a new role, a change to how facts are checked) gets an issue labelled `discussion` and its lane, mirrored in the `proposal.md` of its feature, like [that of the scenes](features/scenes/proposal.md), or in a page under `docs/design/` marked **open** while it has no feature. Work goes on meanwhile under the current rules: agents add findings to the page, but never decide the idea, build on it, or treat it as a rule. The owner decides; the pull request that writes the outcome into [decisions.md](decisions.md) closes the issue. A gate is approved for what exists, so an open idea never holds up a gate: approve it and link the discussion.
 - **Milestones** are videos ("1 Half minute", "2 Alps video", "3 Cannae"). The steps of [plan.md](plan.md) are stories, and hand-overs between lanes are **gates** (label `gate`, `needs-owner`). Work stops at its gate; other work goes on. A milestone closes when the owner approves the video.
 - **Pull requests** fill the template in `.github/pull_request_template.md` and **link their issue** (`Closes #N`, or `Part of #N` when the issue goes on). Reports and texts of a scheduled routine are the exception: their label `routine` says where they come from. CI refuses any other that names none (`src/check/names-issue.ts`). Threads and routines branch and open pull requests; they never push to `main` and never merge (the shell guard in `src/check/guard.ts` refuses both). Since 26 Dec 2026 GitHub protects `main` too, for everyone: changes only through a pull request whose `check` has passed, no force push, no deletion, no approval required, so that small ones can still merge themselves ([#378](https://github.com/ChrisKre/hannibal-studio/issues/378)).

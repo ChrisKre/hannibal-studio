@@ -16,7 +16,7 @@ The [block style](../../docs/style.md#the-block-style), and no other. Draw with 
 
 - Sizes, and how many men a block or a small man stands for: [campaign map](../../docs/features/campaign-map/README.md#size). Close up, in a fight or on a wall: [encounters](../../docs/features/encounters/README.md).
 - Colours: Carthage dark green, Rome red, the Gauls blue, Saguntum violet.
-- Lakes are drawn as level ground, never as water ([decisions](../../docs/decisions.md#ground-and-rivers)).
+- Which lakes are water: [decisions](../../docs/decisions.md#ground-and-rivers).
 
 ## Files
 
