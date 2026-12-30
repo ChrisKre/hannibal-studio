@@ -1,6 +1,6 @@
 {
   "script": "syphax-und-masinissa-a",
-  "hash": "e82fa23e875f13884da93480430401d45a1287c44131591224042f7fad8d21e1",
+  "hash": "4b14aecda21902fdaf1755c154e2a065d73474c73a7414f03b32143766651d13",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -170,28 +170,35 @@
       "n": 1,
       "text": "Karthago verbündete sich daraufhin mit dem König der Massylier.",
       "verdict": "supported",
-      "reason": "Livy 24.48 [13], 24.49 [2]-[4]"
+      "reason": "Livy 24.48 [13], 24.49 [3]-[4]"
     },
     {
       "beat": "reiche-junge",
       "n": 2,
-      "text": "Dessen Sohn war siebzehn Jahre alt und wollte den Krieg selbst führen, und der Vater gab nach.",
+      "text": "Dessen Sohn war nach Livius erst siebzehn Jahre alt.",
       "verdict": "supported",
-      "reason": "Livy 24.49 [1], [4]"
+      "reason": "Livy 24.49 [1]"
     },
     {
       "beat": "reiche-junge",
       "n": 3,
+      "text": "Er wollte den Krieg selbst führen, und der Vater war leicht zu überzeugen.",
+      "verdict": "supported",
+      "reason": "Livy 24.49 [3]-[4]"
+    },
+    {
+      "beat": "reiche-junge",
+      "n": 4,
       "text": "Es war Masinissa.",
       "verdict": "supported",
       "reason": "Livy 24.49 [1]"
     },
     {
       "beat": "reiche-junge",
-      "n": 4,
-      "text": "Zusammen mit den Karthagern schlug er Syphax so gründlich, dass der ältere König mit nur wenigen Reitern bis ans Ende Afrikas floh.",
+      "n": 5,
+      "text": "Zusammen mit den Karthagern schlug er Syphax so gründlich, dass dieser mit nur wenigen Reitern bis ans Ende Afrikas floh.",
       "verdict": "supported",
-      "reason": "Livy 24.49 [4]-[5]"
+      "reason": "Livy 24.49 [4]-[5], 'Ende Afrikas' read as a paraphrase"
     },
     {
       "beat": "reiche-spanien",
@@ -938,27 +945,34 @@
     {
       "beat": "lager-gespraech",
       "n": 1,
-      "text": "Als Masinissa ins Lager kommt, lobt Scipio ihn zuerst vor allen Offizieren, und dann nimmt er ihn beiseite.",
+      "text": "Als Masinissa ins Lager kommt, lobt Scipio ihn zuerst öffentlich, und dann nimmt er ihn beiseite.",
       "verdict": "supported",
-      "reason": "Livy 30.14 [3]-[4]"
+      "reason": "Livy 30.14 [3]-[4], Laelius is praised too, left out"
     },
     {
       "beat": "lager-gespraech",
       "n": 2,
-      "text": "Er spricht davon, dass einem jungen Mann die eigenen Leidenschaften gefährlicher werden können als der Feind.",
+      "text": "Bei Livius sagt er, dass Männern in ihrem Alter die Vergnügungen ringsum gefährlicher werden als bewaffnete Feinde.",
       "verdict": "supported",
-      "reason": "Livy 30.14 [6]"
+      "reason": "Livy 30.14 [6], 'ihrem Alter' read as the age of both"
     },
     {
       "beat": "lager-gespraech",
       "n": 3,
-      "text": "Syphax ist unter römischer Führung besiegt worden, und deshalb gehört alles, was sein war, dem römischen Volk.",
+      "text": "Masinissa ist zu dieser Zeit wohl schon siebenunddreißig.",
       "verdict": "supported",
-      "reason": "Livy 30.14 [8]-[9]"
+      "reason": "Hoyos 2015 c11.2: thirty-seven, said with 'wohl'"
     },
     {
       "beat": "lager-gespraech",
       "n": 4,
+      "text": "Syphax ist unter römischer Führung besiegt worden, und deshalb gehört alles, was sein war, dem römischen Volk.",
+      "verdict": "supported",
+      "reason": "Livy 30.14 [8]-[9], read as Scipio's speech continued"
+    },
+    {
+      "beat": "lager-gespraech",
+      "n": 5,
       "text": "Auch seine Frau.",
       "verdict": "supported",
       "reason": "Livy 30.14 [9]"

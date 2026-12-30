@@ -1,6 +1,6 @@
 {
   "script": "philipp-b",
-  "hash": "772a313ddba24f995126ed6fbe9b1bfe29e6c36af00b194692062d9effc95b44",
+  "hash": "01c1f1e88a6cc0578215d5a8d92192f7a891a807729dae78e96c3cb3bd409e46",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -184,7 +184,7 @@
       "n": 1,
       "text": "Aber was haben die beiden mit Rom vor?",
       "verdict": "supported",
-      "reason": "Question, claims nothing"
+      "reason": "A question, Livy 23.33 [9]-[12]"
     },
     {
       "beat": "eid-livius",
@@ -198,14 +198,21 @@
       "n": 3,
       "text": "Philipp kommt mit einer großen Flotte nach Italien, vielleicht mit zweihundert Schiffen, und hilft, Italien zu unterwerfen.",
       "verdict": "supported",
-      "reason": "Livy 23.33 [10]"
+      "reason": "Livy 23.33 [10], [12], read as continuing 'Bei Livius'"
     },
     {
       "beat": "eid-livius",
       "n": 4,
       "text": "Danach soll es in Griechenland weitergehen, mit einem Krieg für den König.",
       "verdict": "supported",
-      "reason": "Livy 23.33 [12]"
+      "reason": "Livy 23.33 [12], read as continuing Livy's version"
+    },
+    {
+      "beat": "eid-livius",
+      "n": 5,
+      "text": "Wahrscheinlich haben römische Geschichtsschreiber die Bedingungen so verschärft.",
+      "verdict": "supported",
+      "reason": "Hoyos 2015 c8.3, the sentence is more cautious than the passage"
     },
     {
       "beat": "eid-polybius",

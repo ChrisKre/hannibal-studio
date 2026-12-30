@@ -67,12 +67,13 @@
     },
     {
       "id": "reiche-junge",
-      "text": "Karthago verbündete sich daraufhin mit dem König der Massylier. Dessen Sohn war siebzehn Jahre alt und wollte den Krieg selbst führen, und der Vater gab nach. Es war Masinissa. Zusammen mit den Karthagern schlug er Syphax so gründlich, dass der ältere König mit nur wenigen Reitern bis ans Ende Afrikas floh.",
+      "text": "Karthago verbündete sich daraufhin mit dem König der Massylier. Dessen Sohn war nach Livius erst siebzehn Jahre alt. Er wollte den Krieg selbst führen, und der Vater war leicht zu überzeugen. Es war Masinissa. Zusammen mit den Karthagern schlug er Syphax so gründlich, dass dieser mit nur wenigen Reitern bis ans Ende Afrikas floh.",
       "see": "A boy of seventeen stands before his father's chair; a battle on the map; a small group of riders flees west to the ocean",
       "facts": [
         "livy-gala-sides-with-carthage",
         "livy-masinissa-beats-syphax"
-      ]
+      ],
+      "says_disputed": true
     },
     {
       "id": "reiche-spanien",
@@ -375,11 +376,13 @@
     },
     {
       "id": "lager-gespraech",
-      "text": "Als Masinissa ins Lager kommt, lobt Scipio ihn zuerst vor allen Offizieren, und dann nimmt er ihn beiseite. Er spricht davon, dass einem jungen Mann die eigenen Leidenschaften gefährlicher werden können als der Feind. Syphax ist unter römischer Führung besiegt worden, und deshalb gehört alles, was sein war, dem römischen Volk. Auch seine Frau.",
+      "text": "Als Masinissa ins Lager kommt, lobt Scipio ihn zuerst öffentlich, und dann nimmt er ihn beiseite. Bei Livius sagt er, dass Männern in ihrem Alter die Vergnügungen ringsum gefährlicher werden als bewaffnete Feinde. Masinissa ist zu dieser Zeit wohl schon siebenunddreißig. Syphax ist unter römischer Führung besiegt worden, und deshalb gehört alles, was sein war, dem römischen Volk. Auch seine Frau.",
       "see": "A cheer in front of the tent; then two men behind it, one talking, one looking at the ground",
       "facts": [
-        "livy-scipio-takes-sophoniba-from-masinissa"
-      ]
+        "livy-scipio-takes-sophoniba-from-masinissa",
+        "hoyos-masinissa-was-no-youth"
+      ],
+      "says_disputed": true
     },
     {
       "id": "lager-traenen",

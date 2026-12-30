@@ -72,11 +72,12 @@
     },
     {
       "id": "lage-heer",
-      "text": "In diesem Jahr macht er es umgekehrt. Zusammen mit Mago, dem jüngsten Bruder Hannibals, lässt er im ganzen Süden Soldaten ausheben und zieht alle Truppen zusammen. Bei Polybius sind es siebzigtausend Mann zu Fuß, viertausend Reiter und zweiunddreißig Elefanten, bei Livius immerhin fünfzigtausend zu Fuß. Karthago will die Römer damit endgültig aus Spanien vertreiben.",
+      "text": "In diesem Jahr macht er es umgekehrt. Zusammen mit Mago, dem jüngsten Bruder Hannibals, lässt er im ganzen Süden Soldaten ausheben und zieht alle Truppen zusammen. Bei Livius sind es fünfzigtausend Mann zu Fuß, und das ist wohl näher an der Wahrheit als die siebzigtausend bei Polybius. Dazu kommen mindestens viertausend Reiter und nach Polybius zweiunddreißig Elefanten. Karthago will die Römer damit endgültig aus Spanien vertreiben.",
       "see": "The small blocks come out of the towns and flow together into one great mass; elephants join at the edge",
       "facts": [
         "ilipa-numbers-disputed",
-        "hoyos-ilipa-subtler-than-hannibal"
+        "hoyos-ilipa-subtler-than-hannibal",
+        "hoyos-fewer-men-at-ilipa"
       ],
       "says_disputed": true
     },
@@ -254,13 +255,15 @@
     },
     {
       "id": "angriff-starr",
-      "text": "Die Karthager sehen dabei zu wie gebannt, und Hasdrubal unternimmt nichts. Das klingt nach einem Fehler, aber er hat kaum eine gute Wahl. Wenn er die Libyer den Legionen in die Seite schickt, bieten sie ihre eigene Seite den Spaniern, die langsam auf sie zukommen.",
+      "text": "Die Karthager sehen dabei zu wie gebannt, und Hasdrubal unternimmt nichts. Vielleicht verpasst er hier den Sieg, denn zwischen Scipios Flügeln und seiner Mitte reißen Lücken auf, und dort könnten seine Reiter und Elefanten hineinstoßen. Vielleicht hat er aber auch kaum eine gute Wahl. Wenn er die Libyer den Legionen in die Seite schickt, bieten sie ihre eigene Seite den Spaniern, die langsam auf sie zukommen.",
       "see": "Hasdrubal's banner behind his still centre; a dotted arrow to the wing, a second one hits its open side; both fade",
       "facts": [
         "goldsworthy-hasdrubal-had-no-good-answer",
         "goldsworthy-column-in-the-enemys-face",
-        "best-troops-at-ilipa-never-fight"
-      ]
+        "best-troops-at-ilipa-never-fight",
+        "hoyos-gap-at-ilipa-was-a-huge-risk"
+      ],
+      "says_disputed": true
     },
     {
       "id": "kampf-elefanten",

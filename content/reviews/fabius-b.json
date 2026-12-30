@@ -1,6 +1,6 @@
 {
   "script": "fabius-b",
-  "hash": "8bf2388c2d1df79fa7ea3f22c26758f456a693fa4e7d923d4290690bf8e86d31",
+  "hash": "8abac6ec497d6dfe2d81651904653d23a94eb17acf6f649938e86529e3ab58d8",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -163,21 +163,28 @@
       "n": 1,
       "text": "Seinen Libyern gibt er römische Waffen, die er von den Toten der Schlachten hat.",
       "verdict": "supported",
-      "reason": "Polybius 3.87 [3], 3.114 [1], Livy 22.46 [4]"
+      "reason": "Polybius 3.87, Livy 22.46 [4]"
     },
     {
       "beat": "meer-boten",
       "n": 2,
-      "text": "Und weil er zum ersten Mal in Italien am Meer steht, kann er nun Boten nach Karthago schicken.",
+      "text": "Vielleicht hat schon im Frühjahr ein Handelsschiff eine Nachricht von ihm mitgenommen.",
       "verdict": "supported",
-      "reason": "Polybius 3.87 [4], Goldsworthy p193"
+      "reason": "Hoyos 2015 c7.5, said with 'vielleicht'"
     },
     {
       "beat": "meer-boten",
       "n": 3,
+      "text": "Aber jetzt steht er zum ersten Mal in Italien am Meer und schickt Boten nach Karthago.",
+      "verdict": "supported",
+      "reason": "Polybius 3.87"
+    },
+    {
+      "beat": "meer-boten",
+      "n": 4,
       "text": "Dort jubelt man und verspricht Hilfe, doch bei ihm kommt davon nur wenig an.",
       "verdict": "supported",
-      "reason": "Polybius 3.87, Goldsworthy p193"
+      "reason": "Goldsworthy p193, Polybius 3.87"
     },
     {
       "beat": "plan-angebot",
@@ -779,14 +786,14 @@
       "n": 1,
       "text": "Minucius ruft seine Soldaten zusammen.",
       "verdict": "supported",
-      "reason": "Livy 22.29 [8]"
+      "reason": "Livy 22.29 [7]-[8]"
     },
     {
       "beat": "vater-gruss",
       "n": 2,
       "text": "Wer nicht selbst weiß, was zu tun ist, sagt er, der muss wenigstens auf guten Rat hören.",
       "verdict": "supported",
-      "reason": "Livy 22.29 [8]"
+      "reason": "Livy 22.29 [8]-[9], compressed"
     },
     {
       "beat": "vater-gruss",
@@ -798,9 +805,16 @@
     {
       "beat": "vater-gruss",
       "n": 4,
+      "text": "So erzählt es Livius, aber vielleicht ist die Szene zu schön, um wahr zu sein.",
+      "verdict": "supported",
+      "reason": "Livy 22.29-30, Hoyos 2015 c7.6, said with 'vielleicht'"
+    },
+    {
+      "beat": "vater-gruss",
+      "n": 5,
       "text": "Aus zwei Heeren wird wieder eines, und es gehorcht Fabius.",
       "verdict": "supported",
-      "reason": "Livy 22.30 [4], Polybius 3.105"
+      "reason": "Polybius 3.105, Livy 22.30 [4]"
     },
     {
       "beat": "ende-name",

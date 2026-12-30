@@ -487,12 +487,14 @@
     },
     {
       "id": "saege-ende",
-      "text": "Im Lager weiß niemand von dieser Abmachung. Die Männer sehen nur, dass ihre Anführer festgehalten werden, halten das für Verrat und greifen zu den Waffen. Daraufhin umstellt Hamilkar sie mit seinen Elefanten und dem ganzen Heer. Polybius zählt mehr als vierzigtausend Tote. Den Ort nennt man nach seiner Form die Säge.",
+      "text": "Im Lager weiß niemand von dieser Abmachung. Die Männer sehen nur, dass ihre Anführer festgehalten werden, halten das für Verrat und greifen zu den Waffen. Daraufhin umstellt Hamilkar sie mit seinen Elefanten und dem ganzen Heer. Polybius zählt mehr als vierzigtausend Tote, auch wenn diese Zahl vielleicht zu hoch ist. Den Ort nennt man nach seiner Form die Säge.",
       "see": "The trapped camp stirs; the ring of elephants closes; the jagged ridge like a saw against the sky",
       "facts": [
         "polybius-ten-men-at-the-saw",
-        "hoyos-the-saw-hardly-shines"
-      ]
+        "hoyos-the-saw-hardly-shines",
+        "hoyos-forty-thousand-at-the-saw"
+      ],
+      "says_disputed": true
     },
     {
       "id": "saege-sieg",

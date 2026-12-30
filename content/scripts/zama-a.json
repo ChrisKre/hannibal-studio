@@ -468,11 +468,13 @@
     },
     {
       "id": "danach-urteil",
-      "text": "Polybius macht ihm keinen Vorwurf, denn alles, was ein guter Feldherr tun kann, hat er getan. Manchmal kommt dem Tapferen der Zufall in die Quere, schreibt er, und manchmal trifft ein großer Mann auf einen noch größeren. So sei es Hannibal an diesem Tag gegangen.",
+      "text": "Polybius macht ihm keinen Vorwurf, denn alles, was ein guter Feldherr tun kann, hat er getan. Manchmal kommt dem Tapferen der Zufall in die Quere, schreibt er, und manchmal trifft ein großer Mann auf einen noch größeren. So sei es Hannibal an diesem Tag gegangen. Ein Historiker urteilt heute härter. Keine der Maßnahmen, die Polybius lobt, hat gewirkt, und so gut wie in seinen besten Jahren war Hannibal bei Zama nicht mehr.",
       "see": "The empty plain again; two sets of footprints in the middle where the generals stood; wind goes over them",
       "facts": [
-        "polybius-does-not-blame-hannibal"
-      ]
+        "polybius-does-not-blame-hannibal",
+        "hoyos-hannibal-static-at-zama"
+      ],
+      "says_disputed": true
     },
     {
       "id": "danach-vermina",

@@ -53,9 +53,9 @@
     },
     {
       "id": "lage-heer",
-      "text": "In diesem Jahr macht er es umgekehrt. Zusammen mit Mago, dem jüngsten Bruder Hannibals, lässt er im ganzen Süden Soldaten ausheben und zieht alle Truppen zusammen. Bei Polybius sind es siebzigtausend Mann zu Fuß, viertausend Reiter und zweiunddreißig Elefanten, bei Livius immerhin fünfzigtausend zu Fuß. Karthago will die Römer damit endgültig aus Spanien vertreiben.",
-      "spoken": "In diesem Jahr macht er es umgekehrt. Zusammen mit Mago, dem jüngsten Bruder Hannibals, lässt er im ganzen Süden Soldaten ausheben und zieht alle Truppen zusammen. Bei Polybius sind es siebzigtausend Mann zu Fuß, viertausend Reiter und zweiunddreißig Elefanten, bei Livius immerhin fünfzigtausend zu Fuß. Karthago will die Römer damit endgültig aus Spanien vertreiben.",
-      "seconds": 20.318
+      "text": "In diesem Jahr macht er es umgekehrt. Zusammen mit Mago, dem jüngsten Bruder Hannibals, lässt er im ganzen Süden Soldaten ausheben und zieht alle Truppen zusammen. Bei Livius sind es fünfzigtausend Mann zu Fuß, und das ist wohl näher an der Wahrheit als die siebzigtausend bei Polybius. Dazu kommen mindestens viertausend Reiter und nach Polybius zweiunddreißig Elefanten. Karthago will die Römer damit endgültig aus Spanien vertreiben.",
+      "spoken": "In diesem Jahr macht er es umgekehrt. Zusammen mit Mago, dem jüngsten Bruder Hannibals, lässt er im ganzen Süden Soldaten ausheben und zieht alle Truppen zusammen. Bei Livius sind es fünfzigtausend Mann zu Fuß, und das ist wohl näher an der Wahrheit als die siebzigtausend bei Polybius. Dazu kommen mindestens viertausend Reiter und nach Polybius zweiunddreißig Elefanten. Karthago will die Römer damit endgültig aus Spanien vertreiben.",
+      "seconds": 23.274
     },
     {
       "id": "lage-lager",
@@ -167,9 +167,9 @@
     },
     {
       "id": "angriff-starr",
-      "text": "Die Karthager sehen dabei zu wie gebannt, und Hasdrubal unternimmt nichts. Das klingt nach einem Fehler, aber er hat kaum eine gute Wahl. Wenn er die Libyer den Legionen in die Seite schickt, bieten sie ihre eigene Seite den Spaniern, die langsam auf sie zukommen.",
-      "spoken": "Die Karthager sehen dabei zu wie gebannt, und Hasdrubal unternimmt nichts. Das klingt nach einem Fehler, aber er hat kaum eine gute Wahl. Wenn er die Libyer den Legionen in die Seite schickt, bieten sie ihre eigene Seite den Spaniern, die langsam auf sie zukommen.",
-      "seconds": 12.335
+      "text": "Die Karthager sehen dabei zu wie gebannt, und Hasdrubal unternimmt nichts. Vielleicht verpasst er hier den Sieg, denn zwischen Scipios Flügeln und seiner Mitte reißen Lücken auf, und dort könnten seine Reiter und Elefanten hineinstoßen. Vielleicht hat er aber auch kaum eine gute Wahl. Wenn er die Libyer den Legionen in die Seite schickt, bieten sie ihre eigene Seite den Spaniern, die langsam auf sie zukommen.",
+      "spoken": "Die Karthager sehen dabei zu wie gebannt, und Hasdrubal unternimmt nichts. Vielleicht verpasst er hier den Sieg, denn zwischen Scipios Flügeln und seiner Mitte reißen Lücken auf, und dort könnten seine Reiter und Elefanten hineinstoßen. Vielleicht hat er aber auch kaum eine gute Wahl. Wenn er die Libyer den Legionen in die Seite schickt, bieten sie ihre eigene Seite den Spaniern, die langsam auf sie zukommen.",
+      "seconds": 18.703
     },
     {
       "id": "kampf-elefanten",
@@ -253,7 +253,7 @@
       "id": "syphax-essen",
       "text": "Syphax genießt es, dass die Feldherren der beiden mächtigsten Völker am selben Tag um seine Freundschaft bitten. Er lädt sie zum Essen ein, und so liegen Scipio und Hasdrubal, die sich eben noch bekriegt haben, nebeneinander auf demselben Polster.",
       "spoken": "Syphax genießt es, dass die Feldherren der beiden mächtigsten Völker am selben Tag um seine Freundschaft bitten. Er lädt sie zum Essen ein, und so liegen Scipio und Hasdrubal, die sich eben noch bekriegt haben, nebeneinander auf demselben Polster.",
-      "seconds": 12.791
+      "seconds": 12.779
     },
     {
       "id": "syphax-warnung",

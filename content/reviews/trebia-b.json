@@ -1,6 +1,6 @@
 {
   "script": "trebia-b",
-  "hash": "b60487a677aa09beade405471c58f87ad54546b8468e3749a1105c37dcf31848",
+  "hash": "6252710f4155c329bcd9c54bb05606f46d6208c4c22e12f713bc17186260bd58",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -884,12 +884,12 @@
       "n": 1,
       "text": "Den Kelten, bei denen er lebt, traut Hannibal allerdings selbst nicht.",
       "verdict": "supported",
-      "reason": "Polybius 3.78, Livy 22.1 [3]"
+      "reason": "Polybius 3.78, Livy 22.1 [2]-[4]"
     },
     {
       "beat": "winter-peruecken",
       "n": 2,
-      "text": "Er fürchtet, dass sie ihn umbringen wollen, und lässt sich Perücken machen, für junge Männer und für alte, dazu die passenden Kleider.",
+      "text": "Polybius erzählt, dass er Angst hat, ermordet zu werden, und sich deshalb Perücken machen lässt, für junge Männer und für alte, dazu die passenden Kleider.",
       "verdict": "supported",
       "reason": "Polybius 3.78"
     },
@@ -899,6 +899,13 @@
       "text": "So verkleidet er sich immer wieder neu, und selbst Vertraute erkennen ihn kaum noch.",
       "verdict": "supported",
       "reason": "Polybius 3.78"
+    },
+    {
+      "beat": "winter-peruecken",
+      "n": 4,
+      "text": "Wahrscheinlich ist das aber nur eine gute Geschichte.",
+      "verdict": "supported",
+      "reason": "Hoyos 2015 c7.5: fairly improbable, marked as a probability"
     },
     {
       "beat": "winter-unruhe",
@@ -926,14 +933,21 @@
       "n": 1,
       "text": "Von den siebenunddreißig Elefanten, mit denen Hannibal an der Rhone stand, lebt jetzt nur noch ein einziger.",
       "verdict": "supported",
-      "reason": "Polybius 3.42, 3.74, 3.79, Livy 22.2 [10]"
+      "reason": "Polybius 3.42 [11], 3.74, 3.79, Livy 22.2 [10]"
     },
     {
       "beat": "ende-elefanten",
       "n": 2,
       "text": "Bei Polybius sind die anderen nach der Schlacht erfroren, während Livius sieben von ihnen erst in einem Sturm auf dem Apennin sterben lässt.",
       "verdict": "supported",
-      "reason": "Polybius 3.74, Livy 21.58 [11]"
+      "reason": "Polybius 3.74, Livy 21.58 [3], [11], 'erfroren' read as death from the winter weather"
+    },
+    {
+      "beat": "ende-elefanten",
+      "n": 3,
+      "text": "Dieser Sturm ist aber vielleicht erst später erfunden worden.",
+      "verdict": "supported",
+      "reason": "Hoyos 2015 c7.5: seems a later invention, said with 'vielleicht'"
     },
     {
       "beat": "ende-wege",

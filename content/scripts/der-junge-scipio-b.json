@@ -83,11 +83,13 @@
     },
     {
       "id": "nero-nebel",
-      "text": "Dann liegt eines Morgens dichter Nebel über dem Tal. Hasdrubal lässt sich entschuldigen, weil ihm sein Glaube an diesem Tag ernste Geschäfte verbiete, und Nero hat noch immer keinen Verdacht. Im Nebel ziehen die Reiter und die Elefanten ab. Als die Sonne am Vormittag durchkommt, blicken die Römer auf ein leeres Lager.",
+      "text": "Dann liegt eines Morgens dichter Nebel über dem Tal. Hasdrubal lässt sich entschuldigen, weil ihm sein Glaube an diesem Tag ernste Geschäfte verbiete, und Nero hat noch immer keinen Verdacht. Im Nebel ziehen die Reiter und die Elefanten ab. Als die Sonne am Vormittag durchkommt, blicken die Römer auf ein leeres Lager. So erzählt es Livius, auch wenn vieles daran wohl erst später erfunden worden ist.",
       "see": "Fog fills the valley; elephants and horses file out like shadows; the sun rises on empty tents",
       "facts": [
-        "livy-hasdrubal-talks-his-way-out"
-      ]
+        "livy-hasdrubal-talks-his-way-out",
+        "hoyos-black-stones-smells-of-fiction"
+      ],
+      "says_disputed": true
     },
     {
       "id": "nero-folge",

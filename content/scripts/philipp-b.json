@@ -72,10 +72,11 @@
     },
     {
       "id": "eid-livius",
-      "text": "Aber was haben die beiden mit Rom vor? Bei Livius soll die Stadt am Ende Hannibal und Karthago gehören. Philipp kommt mit einer großen Flotte nach Italien, vielleicht mit zweihundert Schiffen, und hilft, Italien zu unterwerfen. Danach soll es in Griechenland weitergehen, mit einem Krieg für den König.",
+      "text": "Aber was haben die beiden mit Rom vor? Bei Livius soll die Stadt am Ende Hannibal und Karthago gehören. Philipp kommt mit einer großen Flotte nach Italien, vielleicht mit zweihundert Schiffen, und hilft, Italien zu unterwerfen. Danach soll es in Griechenland weitergehen, mit einem Krieg für den König. Wahrscheinlich haben römische Geschichtsschreiber die Bedingungen so verschärft.",
       "see": "Campaign map, drawn as a plan in light: two hundred ships cross the sea, Rome's red goes out, the ships turn back to Greece",
       "facts": [
-        "livy-philip-treaty-terms"
+        "livy-philip-treaty-terms",
+        "hoyos-livy-changes-the-treaty"
       ],
       "says_disputed": true
     },

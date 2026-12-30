@@ -53,9 +53,9 @@
     },
     {
       "id": "reiche-junge",
-      "text": "Karthago verbündete sich daraufhin mit dem König der Massylier. Dessen Sohn war siebzehn Jahre alt und wollte den Krieg selbst führen, und der Vater gab nach. Es war Masinissa. Zusammen mit den Karthagern schlug er Syphax so gründlich, dass der ältere König mit nur wenigen Reitern bis ans Ende Afrikas floh.",
-      "spoken": "Karthago verbündete sich daraufhin mit dem König der Massylier. Dessen Sohn war siebzehn Jahre alt und wollte den Krieg selbst führen, und der Vater gab nach. Es war Masinissa. Zusammen mit den Karthagern schlug er Syphax so gründlich, dass der ältere König mit nur wenigen Reitern bis ans Ende Afrikas floh.",
-      "seconds": 15.75
+      "text": "Karthago verbündete sich daraufhin mit dem König der Massylier. Dessen Sohn war nach Livius erst siebzehn Jahre alt. Er wollte den Krieg selbst führen, und der Vater war leicht zu überzeugen. Es war Masinissa. Zusammen mit den Karthagern schlug er Syphax so gründlich, dass dieser mit nur wenigen Reitern bis ans Ende Afrikas floh.",
+      "spoken": "Karthago verbündete sich daraufhin mit dem König der Massylier. Dessen Sohn war nach Livius erst siebzehn Jahre alt. Er wollte den Krieg selbst führen, und der Vater war leicht zu überzeugen. Es war Masinissa. Zusammen mit den Karthagern schlug er Syphax so gründlich, dass dieser mit nur wenigen Reitern bis ans Ende Afrikas floh.",
+      "seconds": 16.765
     },
     {
       "id": "reiche-spanien",
@@ -263,9 +263,9 @@
     },
     {
       "id": "lager-gespraech",
-      "text": "Als Masinissa ins Lager kommt, lobt Scipio ihn zuerst vor allen Offizieren, und dann nimmt er ihn beiseite. Er spricht davon, dass einem jungen Mann die eigenen Leidenschaften gefährlicher werden können als der Feind. Syphax ist unter römischer Führung besiegt worden, und deshalb gehört alles, was sein war, dem römischen Volk. Auch seine Frau.",
-      "spoken": "Als Masinissa ins Lager kommt, lobt Scipio ihn zuerst vor allen Offizieren, und dann nimmt er ihn beiseite. Er spricht davon, dass einem jungen Mann die eigenen Leidenschaften gefährlicher werden können als der Feind. Syphax ist unter römischer Führung besiegt worden, und deshalb gehört alles, was sein war, dem römischen Volk. Auch seine Frau.",
-      "seconds": 17.757
+      "text": "Als Masinissa ins Lager kommt, lobt Scipio ihn zuerst öffentlich, und dann nimmt er ihn beiseite. Bei Livius sagt er, dass Männern in ihrem Alter die Vergnügungen ringsum gefährlicher werden als bewaffnete Feinde. Masinissa ist zu dieser Zeit wohl schon siebenunddreißig. Syphax ist unter römischer Führung besiegt worden, und deshalb gehört alles, was sein war, dem römischen Volk. Auch seine Frau.",
+      "spoken": "Als Masinissa ins Lager kommt, lobt Scipio ihn zuerst öffentlich, und dann nimmt er ihn beiseite. Bei Livius sagt er, dass Männern in ihrem Alter die Vergnügungen ringsum gefährlicher werden als bewaffnete Feinde. Masinissa ist zu dieser Zeit wohl schon siebenunddreißig. Syphax ist unter römischer Führung besiegt worden, und deshalb gehört alles, was sein war, dem römischen Volk. Auch seine Frau.",
+      "seconds": 20.678
     },
     {
       "id": "lager-traenen",

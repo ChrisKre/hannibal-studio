@@ -1,6 +1,6 @@
 {
   "script": "der-junge-scipio-b",
-  "hash": "a7e82decd9781a0850b400d33f66f8d35afc10c3fc3cd69a3be52d20cafb8a48",
+  "hash": "bac57c8957d1fa5a9adeb91b48f4caf450baa6fc55e35346149ca1e2d8b0a085",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -212,7 +212,7 @@
       "n": 3,
       "text": "Im Nebel ziehen die Reiter und die Elefanten ab.",
       "verdict": "supported",
-      "reason": "Livy 26.17 [13]"
+      "reason": "Livy 26.17 [13]-[14]"
     },
     {
       "beat": "nero-nebel",
@@ -220,6 +220,13 @@
       "text": "Als die Sonne am Vormittag durchkommt, blicken die Römer auf ein leeres Lager.",
       "verdict": "supported",
       "reason": "Livy 26.17 [14]"
+    },
+    {
+      "beat": "nero-nebel",
+      "n": 5,
+      "text": "So erzählt es Livius, auch wenn vieles daran wohl erst später erfunden worden ist.",
+      "verdict": "supported",
+      "reason": "Livy 26.17, Hoyos 2015 c9.6 on the scent of later fiction"
     },
     {
       "beat": "nero-folge",

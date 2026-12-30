@@ -53,9 +53,9 @@
     },
     {
       "id": "meer-boten",
-      "text": "Seinen Libyern gibt er römische Waffen, die er von den Toten der Schlachten hat. Und weil er zum ersten Mal in Italien am Meer steht, kann er nun Boten nach Karthago schicken. Dort jubelt man und verspricht Hilfe, doch bei ihm kommt davon nur wenig an.",
-      "spoken": "Seinen Libyern gibt er römische Waffen, die er von den Toten der Schlachten hat. Und weil er zum ersten Mal in Italien am Meer steht, kann er nun Boten nach Karthago schicken. Dort jubelt man und verspricht Hilfe, doch bei ihm kommt davon nur wenig an.",
-      "seconds": 12.072
+      "text": "Seinen Libyern gibt er römische Waffen, die er von den Toten der Schlachten hat. Vielleicht hat schon im Frühjahr ein Handelsschiff eine Nachricht von ihm mitgenommen. Aber jetzt steht er zum ersten Mal in Italien am Meer und schickt Boten nach Karthago. Dort jubelt man und verspricht Hilfe, doch bei ihm kommt davon nur wenig an.",
+      "spoken": "Seinen Libyern gibt er römische Waffen, die er von den Toten der Schlachten hat. Vielleicht hat schon im Frühjahr ein Handelsschiff eine Nachricht von ihm mitgenommen. Aber jetzt steht er zum ersten Mal in Italien am Meer und schickt Boten nach Karthago. Dort jubelt man und verspricht Hilfe, doch bei ihm kommt davon nur wenig an.",
+      "seconds": 16.202
     },
     {
       "id": "plan-angebot",
@@ -221,9 +221,9 @@
     },
     {
       "id": "vater-gruss",
-      "text": "Minucius ruft seine Soldaten zusammen. Wer nicht selbst weiß, was zu tun ist, sagt er, der muss wenigstens auf guten Rat hören. Dann führt er sie hinüber in das Lager des Fabius und nennt ihn vor allen Vater. Aus zwei Heeren wird wieder eines, und es gehorcht Fabius.",
-      "spoken": "Minucius ruft seine Soldaten zusammen. Wer nicht selbst weiß, was zu tun ist, sagt er, der muss wenigstens auf guten Rat hören. Dann führt er sie hinüber in das Lager des Fabius und nennt ihn vor allen Vater. Aus zwei Heeren wird wieder eines, und es gehorcht Fabius.",
-      "seconds": 14.355
+      "text": "Minucius ruft seine Soldaten zusammen. Wer nicht selbst weiß, was zu tun ist, sagt er, der muss wenigstens auf guten Rat hören. Dann führt er sie hinüber in das Lager des Fabius und nennt ihn vor allen Vater. So erzählt es Livius, aber vielleicht ist die Szene zu schön, um wahr zu sein. Aus zwei Heeren wird wieder eines, und es gehorcht Fabius.",
+      "spoken": "Minucius ruft seine Soldaten zusammen. Wer nicht selbst weiß, was zu tun ist, sagt er, der muss wenigstens auf guten Rat hören. Dann führt er sie hinüber in das Lager des Fabius und nennt ihn vor allen Vater. So erzählt es Livius, aber vielleicht ist die Szene zu schön, um wahr zu sein. Aus zwei Heeren wird wieder eines, und es gehorcht Fabius.",
+      "seconds": 18.444
     },
     {
       "id": "ende-name",
