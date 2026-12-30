@@ -7,13 +7,13 @@ cd scratch/footage-cut
 python3 noises.py NOISES                                            # makes the six noises the studio's library lacks
 python3 opening-sound.py VOICE.wav NOISES OUT.wav                   # the sound of the new opening
 python3 opening-sound.py VOICE.wav NOISES OUT.wav --bed             # the same without the voice, to measure it
-python3 returns-sound.py NOISES PICTURES OUT                        # the four returns to Rüterberg, with their sound
+python3 returns-sound.py NOISES PICTURES OUT                        # the five returns to Rüterberg, with their sound
 python3 music-samples.py SCENES OUT                                 # five pieces of music under the rough cut, to choose by ear
 python3 cut.py RAW SCENE.mp4 OUT --sound                            # scene 11, old picture, with music and noises
 python3 cut.py RAW SCENE.mp4 OUT                                    # and a second film, with footage
 ```
 
-The pictures of the opening are drawn in [data-clips](../data-clips/README.md): `node opening-prep.ts`, then `SET=opening node render.ts`. The four returns: `SET=returns node render.ts`.
+The pictures of the opening are drawn in [data-clips](../data-clips/README.md): `node opening-prep.ts`, then `SET=opening node render.ts`. The five returns: `SET=returns node render.ts`.
 
 | File | Holds |
 |---|---|

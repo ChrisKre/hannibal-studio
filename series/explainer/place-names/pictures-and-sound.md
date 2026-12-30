@@ -15,12 +15,13 @@ The owner watched the [new opening](openings.md) on 30 December 2026 and decided
 
 ## Rüterberg comes back
 
-Four drawn pictures of one place, between the parts of the film, each with its own sound (`episode-1/footage-test/rueterberg-returns/` in the project files; drawn by `scratch/data-clips/returns.ts`). They run without speech or under it.
+Five drawn pictures of one place, between the parts of the film, each with its own sound (`episode-1/footage-test/rueterberg-returns/` in the project files; drawn by `scratch/data-clips/returns.ts`). They run without speech or under it.
 
 | Picture | Seconds | What happens |
 |---|---|---|
 | `schild-jahre` | 12 | The plate "Wendisch Wehningen" falls off its post, "Rüterberg" comes, snow and rust pass over it, 1938 to 1989 |
 | `zaun-1967` | 10 | At dusk the fence falls into place, field by field, and the last gap is a gate |
+| `grenze-jahre` | 25 | One view, four years: posts in 1945, low wire and a family that leaves in 1952, the high fence in 1967, heavier posts in 1988. For version 2 of the script; its years rest on that script's facts |
 | `kontrolle` | 9 | A torch, a card, a gate that opens just wide enough |
 | `morgen` | 9 | First light: the gate opens and somebody walks out |
 

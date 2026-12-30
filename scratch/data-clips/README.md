@@ -30,7 +30,7 @@ node board-prep.ts && SOUND=.cache/scene2.wav SET=scene2 node render.ts   # draw
 | `scene1.ts` to `scene12.ts` | The scenes of that storyboard, each one run on the spoken text |
 | `parts.ts` | What they share: road, signs, brushes, papers, figures, the flight down to the villages, the cut from one picture to the next |
 | `opening.ts`, `opening-prep.ts` | The new opening, 95 seconds of drawn full pictures; its sound is made in [footage-cut](../footage-cut/README.md) |
-| `returns.ts` | Four pictures of Rüterberg that come back through the film |
+| `returns.ts` | Five pictures of Rüterberg that come back through the film |
 | `voice.ts`, `spoken.ts` | `voice.ts` speaks a scene with the studio's own voice, the one place where these prototypes use the studio's code; `spoken.ts` says when a sentence or a word is spoken |
 | `reich-prep.ts` | Germany in the borders of 1937, from a map by NordNordWest (CC BY-SA 3.0), and strewn points that stand for a number of places |
 | `render.ts` | Chrome draws, ffmpeg encodes; the same clip rendered twice gave the same file |

@@ -1,6 +1,6 @@
 /**
- * Rüterberg comes back: four pictures of the same place, to set between the parts of the place names film. Drawn, like the opening, and with its tools.
- *   SET=returns node render.ts          the four clips
+ * Rüterberg comes back: five pictures of the same place, to set between the parts of the place names film. Drawn, like the opening, and with its tools.
+ *   SET=returns node render.ts          the five clips
  * None depends on a spoken text, so each can stand wherever the script needs it.
  */
 import { clamp, ease, H, mix, seg, W } from "./kit.ts";
@@ -65,5 +65,25 @@ function years(g: Ctx, t: number) {
   const n = t < 4 ? "1938" : String(Math.round(mix(1938, 1989, run))); year(g, n, t, 0.6); lens(g, t, 0.72);
 }
 
+// 5. One view, four years: the border closes in. Posts, then low wire and people who leave, then the high fence, then a heavier one.
+const YEARS: [number, string][] = [[0, "1945"], [6, "1952"], [13, "1967"], [19, "1988"]];
+function closingIn(g: Ctx, t: number) {
+  const n = YEARS.findLastIndex(([a]) => t >= a), since = t - YEARS[n][0], knock = (a: number) => (t > a ? 6 * Math.exp(-(t - a) * 9) * Math.sin((t - a) * 70) : 0), shake = [14.2, 14.9, 15.6, 16.3, 20.4, 21.1, 21.8, 22.5].reduce((q, a) => q + knock(a), 0);
+  const gone = (o: number) => (o < 0.34 ? 1 - seg(t, 9.2 + o * 6, 9.35 + o * 6) : 1), night_ = [0.25, 0.55, 0.8, 1][n];
+  cam(g, mix(0.88, 1.04, ease(t / 25)), 960, 540 + shake, () => {
+    sky(g, null, d3.interpolateRgb("#1f2c42", "#070b14")(night_), d3.interpolateRgb("#6d6f7c", "#1a2738")(night_)); trees(g, 640, 2, 130, "#0c131e"); village(g, 742, gone); fog(g, 500, t * 22, 0.8); ground(g, "#0d131b", "#1a222d");
+    // 1945: striped posts to the left, to the right and behind the houses.
+    for (let i = 0; i < 11; i++) { const back = i > 6, a = 1.2 + i * 0.32, k = seg(t, a, a + 0.25), x = back ? 420 + (i - 7) * 360 : i < 4 ? -120 + i * 170 : 1500 + (i - 4) * 210, y = back ? 700 : 830 + ((i * 37) % 50), h = back ? 62 : 176, w = back ? 7 : 16; if (!k) continue; g.save(); g.translate(x, y - 240 * (1 - k)); g.globalAlpha = clamp(k * 2) * (1 - 0.8 * seg(t, 13.4, 16)); for (let q = 0; q < 8; q++) { g.fillStyle = q % 2 ? "#b9c2cd" : "#39434f"; g.fillRect(-w / 2, -h + (q * h) / 8, w, h / 8 + 0.5); } g.restore(); }
+    // 1952: a low wire fence, and a cart that leaves with people beside it.
+    const low = seg(t, 6.8, 9) * (1 - seg(t, 14, 16.2)); if (low) { g.save(); g.globalAlpha = low; g.strokeStyle = "rgba(170,184,202,.8)"; g.lineWidth = 3; for (const s of [-1, 1]) { for (let i = 0; i < 9; i++) { g.fillStyle = "#4a5665"; g.fillRect(960 + s * (430 + i * 130) - 5, 700, 10, 162); } for (let r = 0; r < 4; r++) { g.beginPath(); g.moveTo(960 + s * 430, 722 + r * 34); g.lineTo(960 + s * 1700, 722 + r * 34); g.stroke(); } } g.restore(); }
+    const leave = clamp((t - 8.4) / 5); if (leave > 0 && leave < 1) { g.save(); g.globalAlpha = Math.min(1, leave * 6, (1 - leave) * 6); const z = mix(0.5, 1.5, leave), x = 960 + 60 * leave, y = mix(770, 1010, leave); g.translate(x, y); g.scale(z, z); g.fillStyle = "#04060a"; g.fillRect(-90, -120, 180, 56); g.fillRect(-70, -178, 62, 62); g.fillRect(-4, -160, 74, 42); g.fillRect(-46, -206, 34, 30); g.strokeStyle = "#04060a"; g.lineWidth = 9; for (const q of [-58, 58]) { g.beginPath(); g.arc(q, -38, 34, 0, 7); g.stroke(); } for (const [q, h, hat] of [[-150, 0.62, 1], [135, 0.6, 2], [185, 0.4, 0]]) person(g, q, 0, h, { step: t * 6 + q, hat }); g.restore(); }
+    // 1967: the high fence and its gate. 1988: heavier posts, a second rail, brighter lamps.
+    [14.2, 14.9, 15.6, 16.3].forEach((a, i) => { const k = seg(t, a - 0.35, a), side = i % 2 ? 1 : -1, r = 1 - Math.floor(i / 2), x0 = 960 + side * (LEAF + 22) + (side > 0 ? r * 620 : -(r + 1) * 620); if (!k) return; g.drawImage(field(), x0, FOOT - 660 - 760 * (1 - k * k)); if (t > a) wire(g, x0, x0 + 620 * seg(t, a, a + 0.5), 196); });
+    const up = seg(t, 16.5, 16.9); if (up) { gatePosts(g, up); if (t > 16.9) { const open = 1 - ease((t - 17) / 1.7); swing(g, 960 - LEAF, 1, open, 890); swing(g, 960 + LEAF, -1, open, 890); } }
+    [20.4, 21.1, 21.8, 22.5].forEach((a, i) => { const k = seg(t, a - 0.3, a), side = i % 2 ? 1 : -1, x0 = 960 + side * (LEAF + 34 + (1 - Math.floor(i / 2)) * 520); if (!k) return; for (let q = 0; q < 2; q++) { const x = x0 + side * q * 260, h = 900 * k; g.fillStyle = "#2c3744"; g.fillRect(x - 21, 900 - h, 42, h); g.fillStyle = "rgba(206,220,238,.45)"; g.fillRect(x - 21, 900 - h, 6, h); g.fillStyle = "#2c3744"; g.fillRect(Math.min(x, x + side * 260), 250, 260, 16 * k); g.fillRect(Math.min(x, x + side * 260), 560, 260, 16 * k); } glow(g, x0, 20, 620, "226,236,255", 0.5 * k); });
+    fog(g, 720, -t * 46 + 700, 0.9, 1.3);
+  }); write(g, YEARS[n][1], 96, 960, 96, { color: "#ffffff", weight: 600, alpha: seg(since, 0.2, 0.6) }); lens(g, t, 0.7);
+}
+
 const shotOf = (id: string, seconds: number, draw: (g: Ctx, t: number) => void): Clip => ({ id, seconds, make: () => (g, t) => { g.fillStyle = "#000"; g.fillRect(0, 0, W, H); draw(g, t); const v = Math.max(1 - seg(t, 0, 0.5), seg(t, seconds - 0.5, seconds - 0.04)); if (v) { g.fillStyle = `rgba(0,0,0,${v})`; g.fillRect(0, 0, W, H); } } });
-export const RETURNS: Clip[] = [shotOf("zaun-1967", 10, fenceComes), shotOf("kontrolle", 9, control), shotOf("morgen", 9, morning), shotOf("schild-jahre", 12, years)];
+export const RETURNS: Clip[] = [shotOf("zaun-1967", 10, fenceComes), shotOf("kontrolle", 9, control), shotOf("morgen", 9, morning), shotOf("schild-jahre", 12, years), shotOf("grenze-jahre", 25, closingIn)];
