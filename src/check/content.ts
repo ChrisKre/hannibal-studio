@@ -13,6 +13,7 @@ import { checkEpisodes } from "./episodes.ts";
 import { type Brief, castProblems, replyProblems } from "../scene/brief.ts";
 import { realmTrackProblems } from "../scene/realm-track.ts";
 import { readStage } from "../map/ground-pack.ts";
+import { filmBankProblems } from "../scene/banks.ts";
 import { placementProblems } from "../scene/stand-check.ts";
 import { nearFights, paceProblems, paceSpans } from "../scene/pace-check.ts";
 import { marchProblems } from "../scene/intents.ts";
@@ -630,6 +631,16 @@ export function checkProject(root: string, only?: string[]): Issue[] {
   }
   // Troops at a pace the eye can follow (the owner's feedback on film cut 1, 9 Dec 2026): needs no built stage.
   if (!wanted || wanted.some((w) => /^content\/(scenes|scripts)\//.test(w))) {
+    // Two scenes of one film say the same bank where it cuts from one to the other (src/scene/banks.ts).
+    const films = Map.groupBy(p.ids("scenes").flatMap((id) => {
+      try {
+        const s = loadScene(p.root, id);
+        return s.file.rivers?.length && s.file.on_screen?.length ? [{ id, s }] : [];
+      } catch {
+        return []; // Said below.
+      }
+    }), ({ s }) => s.file.script);
+    for (const [film, scenes] of films) for (const text of filmBankProblems(scenes)) out.push({ level: "error", where: `scripts/${film}`, text });
     for (const id of p.ids("scenes")) {
       try {
         const s = loadScene(p.root, id);

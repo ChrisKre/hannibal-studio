@@ -15,6 +15,7 @@ import { ease, type Kit, type Told } from "../kits/kit.ts";
 import { type Battle, checkBattles, inBattle } from "./battle.ts";
 import { checkMen, type Men } from "./counts.ts";
 import type { LeaderStand } from "../kits/banner/index.ts";
+import { type BankKey, checkBanks, type SceneRiver } from "./banks.ts";
 import { checkHosts, type Leader, type OrderKey, type Standing } from "./host.ts";
 import { compileIntents, type Intent } from "./intents.ts";
 import { CAMPAIGN, CITY_IDS, type Side, SIDES } from "./settings.ts";
@@ -140,6 +141,8 @@ export interface Group extends Lockable {
   afloat?: { from: string; to: string; why: string }[];
   /** Where else it stands on purpose: camped in high mountains, inside a city, among another army. Without it the ground check refuses the picture. */
   stands?: { from: string; to: string; in: (typeof STANDS)[number]; why: string }[];
+  /** On which bank of a river of the scene it stands, from when on (src/scene/banks.ts). */
+  banks?: BankKey[];
   /** For a ring of wagons: from when to when its wagons drive together; without it they stand. */
   gathers?: { from: string; to: string };
   /** Hand keys. A group its intents move needs none: keys here override the compiled motion only where they are set. */
@@ -326,6 +329,8 @@ export interface SceneFile extends Lockable, KitLists {
   camera: CameraKey[];
   moods?: MoodKey[];
   groups: Group[];
+  /** The rivers armies stand by: which bank each belongs on is said by its group (`banks`). */
+  rivers?: SceneRiver[];
   falls?: Fall[];
   snow?: { above_m: number; soft_m: number; around: Pos; radius_km: number; keys: SnowKey[]; facts: string[]; why: string };
   texts: Text[];
@@ -604,6 +609,7 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
   checkBattles(file.battles, file.groups, beats, (p) => place(route, p, named));
   checkMen(file.groups, beats, (p) => place(route, p, named));
   checkHosts(file.groups, beats);
+  checkBanks(file, beats);
   checkSigns(scene);
   for (const { list, x, told, kit } of kitEntries(scene)) {
     const [from, to] = kit.times.map((k) => told.at(x[k]));

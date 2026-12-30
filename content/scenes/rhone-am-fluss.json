@@ -57,6 +57,16 @@
       "width_km": 2.4
     }
   ],
+  "rivers": [
+    {
+      "id": "rhone",
+      "name": "Rhône",
+      "through": [
+        -7215,
+        -13695
+      ]
+    }
+  ],
   "groups": [
     {
       "id": "heer",
@@ -70,7 +80,18 @@
       ],
       "keys": [],
       "for": "carthaginian-army",
-      "note": "Hannibal's army on the west bank, three units for the one body the sources name."
+      "note": "Hannibal's army on the west bank, three units for the one body the sources name.",
+      "banks": [
+        {
+          "at": "fluss-boote",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "rhone-crossing-place",
+            "army-across-and-camped"
+          ]
+        }
+      ]
     },
     {
       "id": "heer-an-land",
@@ -83,7 +104,17 @@
       ],
       "keys": [],
       "for": "carthaginian-army",
-      "note": "The rest of the army as it steps off the boats: one unit in the battle am-ufer."
+      "note": "The rest of the army as it steps off the boats: one unit in the battle am-ufer.",
+      "banks": [
+        {
+          "at": "uebergang-lager",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "army-across-and-camped"
+          ]
+        }
+      ]
     },
     {
       "id": "vorn",
@@ -96,7 +127,34 @@
       ],
       "keys": [],
       "for": "carthaginians",
-      "note": "The armed men who go over first and step ashore in front of the Volcae."
+      "note": "The armed men who go over first and step ashore in front of the Volcae.",
+      "banks": [
+        {
+          "at": "fluss-boote",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "rhone-crossing-place",
+            "volcae-hold-the-far-bank"
+          ]
+        },
+        {
+          "at": "uebergang-rauch +10.8",
+          "river": "rhone",
+          "bank": "crossing",
+          "facts": [
+            "gauls-caught-from-behind"
+          ]
+        },
+        {
+          "at": "uebergang-kampf",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "gauls-caught-from-behind"
+          ]
+        }
+      ]
     },
     {
       "id": "hanno",
@@ -111,7 +169,26 @@
       ],
       "keys": [],
       "for": "hanno",
-      "note": "Hanno's part of the army. It leaves up the near bank and comes back on the far one, behind the Volcae; the roads are drawn, not handed down."
+      "note": "Hanno's part of the army. It leaves up the near bank and comes back on the far one, behind the Volcae; the roads are drawn, not handed down.",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "hanno-sent-on-the-third-night"
+          ]
+        },
+        {
+          "at": "uebergang-rauch",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "hanno-crosses-at-an-island",
+            "gauls-caught-from-behind"
+          ]
+        }
+      ]
     },
     {
       "id": "gallier",
@@ -125,7 +202,17 @@
       ],
       "keys": [],
       "for": "volcae",
-      "note": "The Volcae on the far bank, three units for one people."
+      "note": "The Volcae on the far bank, three units for one people.",
+      "banks": [
+        {
+          "at": "fluss-boote",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        }
+      ]
     },
     {
       "id": "lager",
@@ -138,7 +225,18 @@
       ],
       "keys": [],
       "for": "volcae",
-      "note": "That there was a camp is the fact's; where it stood is invented."
+      "note": "That there was a camp is the fact's; where it stood is invented.",
+      "banks": [
+        {
+          "at": "falle-volcae",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "volcae-hold-the-far-bank",
+            "gauls-caught-from-behind"
+          ]
+        }
+      ]
     },
     {
       "id": "lager-karthago",
@@ -151,7 +249,17 @@
       ],
       "keys": [],
       "for": "carthaginian-army",
-      "note": "Hannibal's camp by the river, on the far bank."
+      "note": "Hannibal's camp by the river, on the far bank.",
+      "banks": [
+        {
+          "at": "uebergang-lager",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "army-across-and-camped"
+          ]
+        }
+      ]
     },
     {
       "id": "feuer",
@@ -248,7 +356,25 @@
           "why": "On the rafts, then swimming and walking on the river bed (Polybius, Livy)."
         }
       ],
-      "note": "Thirty-seven elephants as four, two here and two that fall into the river: not a count."
+      "note": "Thirty-seven elephants as four, two here and two that fall into the river: not a count.",
+      "banks": [
+        {
+          "at": "fluss-boote",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "elephant-raft-of-earth"
+          ]
+        },
+        {
+          "at": "elefanten-floesse +5",
+          "river": "rhone",
+          "bank": "crossing",
+          "facts": [
+            "elephant-raft-of-earth"
+          ]
+        }
+      ]
     },
     {
       "id": "elefanten-zwei",
@@ -270,7 +396,25 @@
           "why": "On the rafts, then swimming and walking on the river bed (Polybius, Livy)."
         }
       ],
-      "note": "The two of the four that fall into the river."
+      "note": "The two of the four that fall into the river.",
+      "banks": [
+        {
+          "at": "fluss-boote",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "elephant-raft-of-earth"
+          ]
+        },
+        {
+          "at": "elefanten-floesse +5",
+          "river": "rhone",
+          "bank": "crossing",
+          "facts": [
+            "elephant-raft-of-earth"
+          ]
+        }
+      ]
     },
     {
       "id": "steg",
@@ -322,7 +466,17 @@
       ],
       "keys": [],
       "for": "carthaginian-cavalry",
-      "note": "The rearguard of horse with which Hannibal waits for the elephants. Where it stood is chosen."
+      "note": "The rearguard of horse with which Hannibal waits for the elephants. Where it stood is chosen.",
+      "banks": [
+        {
+          "at": "elefanten-floesse",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "cavalry-screen-toward-the-sea"
+          ]
+        }
+      ]
     }
   ],
   "intents": [

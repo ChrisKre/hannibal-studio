@@ -50,6 +50,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 ## The look
 
 - **Few long scenes, few cuts.** A cut only where the story changes its place, few maps, and the same place always from the same view. [29 Dec][29y]
+- **A scene says on which bank of a river each army stands,** by its facts or openly as a guess, and is refused where the picture differs. [30 Dec](decisions/2026-12-30-which-bank.md)
 - **Nobody walks on or through a river:** boats, rafts or swimming that is drawn. Troops move slowly. [29 Dec][29y]
 - **There is one look, the block style:** a dark, serious 3D ground seen from high above, without a tilted camera, finished with thin ink lines and soft depth. Rules and numbers: [style guide](style.md), `data/block-style.json`. [26 Dec][26b] [26 Dec][26h] [25 Dec][25b]
 - **The series of data-driven map explainers has no fixed look:** the video idea comes first, then its map, from the [six styles tried](design/map-styles.md) or a new one. The block style is Hannibal's. [30 Dec][30b]
