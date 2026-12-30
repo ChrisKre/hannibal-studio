@@ -116,7 +116,7 @@ Hard rules, besides AGENTS.md: write only `content/series/plan.json` (and issues
 
 ## Dramaturg: weekly
 
-Decided by the owner on 17 Dec 2026 ([decisions](decisions.md)). Switched on 22 Dec 2026: Saturdays 07:23 Berlin, after the Showrunner. It needs `HANNIBAL_LIBRARY`, which it sets like Read, to read a passage where an order or a cause matters. Role: [dramaturg](design/roles/dramaturg.md); format: [content](features/series-story/formats.md#beat-sheets-contentbeatsheetsepisodejson).
+Decided by the owner on 17 Dec 2026 ([decisions](decisions.md)). Switched on 22 Dec 2026: Saturdays 07:23 Berlin, after the Showrunner. It needs `HANNIBAL_LIBRARY`, which it sets like Read, to read a passage where an order or a cause matters. Role: [dramaturg](../.claude/skills/dramaturg/SKILL.md); format: [content](features/series-story/formats.md#beat-sheets-contentbeatsheetsepisodejson).
 
 1. Read [AGENTS.md](../AGENTS.md), [workflow](workflow.md), the [series brief](series-brief.md), [storytelling](storytelling.md) and the role.
 2. **Stop** if a pull request from an earlier Dramaturg run (`routine/story-*`) is still open.
@@ -132,7 +132,7 @@ Hard rules, besides AGENTS.md: write only `content/beatsheets/` and issues; one 
 
 ## Writer: when a beat sheet has no script (defined, not switched on)
 
-Proposed to the owner on 17 Dec 2026, not switched on: the script written by hand from the first sheet (episode 4, Rhône half, [#359](https://github.com/ChrisKre/hannibal-studio/issues/359)) is "ok, not perfect yet" (owner, 22 Dec), so it waits until that script is refined. Until then scripts are written in a thread. Planned as a step after the Dramaturg run: a sheet without a script written from it. Role: [screenwriter](design/roles/script.md).
+Proposed to the owner on 17 Dec 2026, not switched on: the script written by hand from the first sheet (episode 4, Rhône half, [#359](https://github.com/ChrisKre/hannibal-studio/issues/359)) is "ok, not perfect yet" (owner, 22 Dec), so it waits until that script is refined. Until then scripts are written in a thread. Planned as a step after the Dramaturg run: a sheet without a script written from it. Role: [screenwriter](../.claude/skills/screenwriter/SKILL.md).
 
 1. **Stop** if a Writer pull request is still open, or no sheet lacks its script.
 2. Write the script from the sheet; a fresh `fact-checker` agent, then the [drama check](design/roles/drama-check.md) by a fresh reader. One revision on their findings, then the `fact-checker` again. An unsupported sentence comes out.

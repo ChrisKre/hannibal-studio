@@ -21,7 +21,7 @@ How work is split so that several threads and routines can run at once without g
 
 ## Roles
 
-Each craft is a page of instructions or a skill of the one assistant; only independent checks are separate agents ([decisions](decisions.md#working-together)). Who does what, and what starts each role: [workflow](workflow.md#who-is-who). The skills `research` and `scene-build` and the agents `fact-verifier` and `fact-checker` exist; the other crafts are drafts in [roles](design/roles/). Taste (the look, the tone, the final wording) stays with the owner.
+Each craft is a page of instructions or a skill of the one assistant; only independent checks are separate agents ([decisions](decisions.md#working-together)). Who does what, and what starts each role: [workflow](workflow.md#who-is-who). The skills `research`, `dramaturg`, `screenwriter` and `scene-build` and the agents `fact-verifier` and `fact-checker` exist; the other crafts are drafts in [roles](design/roles/). Taste (the look, the tone, the final wording) stays with the owner.
 
 ## Workflow
 
@@ -35,7 +35,7 @@ Each craft is a page of instructions or a skill of the one assistant; only indep
 
 | Kind | Lives in | Written by |
 |---|---|---|
-| Decisions | One line in [decisions.md](decisions.md), in place of the line it replaces; the full section, with the issue link, at the top of the [log](decisions/2026-12.md) | The PR that closes the `decision` issue |
+| Decisions | One line in [decisions.md](decisions.md), in place of the line it replaces; the reason, with the issue link, in a [file of its own](decisions/2026-12-30-one-file-per-decision.md) | The PR that closes the `decision` issue |
 | Status of steps | [plan.md](plan.md), `npm run status` | See [Shared files](#shared-files) |
 | Lessons and surprises | Facts' hooks; `docs/findings/VIDEO.md` | The PR that learned them |
 | Resolved contradictions | Facts (rival or open question), with the issue link | The resolving PR |
@@ -49,7 +49,7 @@ Each series has a Claude project of its own on this repository ([shared studio](
 
 - **What every series must know stands in the repository**, never only in a chat or a project's memory.
 - **A series' books lie in its own project's folder.** There `HANNIBAL_LIBRARY` is `/mnt/project-files/library`, as for Hannibal, but with that series' books only. With `--series NAME` the same commands register and read them; their names stand in `series/NAME/library/private.json`, the reading order and the approved gates in `series/NAME/content/queue.json`.
-- **Before changing shared code** (engine, editor, effects), look at the open pull requests, whichever project they come from. Label your own `shared`.
+- **Before changing shared code** (engine, editor, effects), look at the open pull requests, whichever project they come from. CI labels a pull request `shared` when it changes `src/`, `.claude/`, `.github/`, `.githooks/`, `AGENTS.md`, `CLAUDE.md` or the packages. Set the label yourself when anything else in it concerns every series.
 - **To ask another project for something**, open an issue labelled `shared` that says which series needs what, and for which video.
 - **A new shared effect announces itself** in its pull request: what it shows, its settings, and a picture.
 - **A message from one project's main chat to another's** is an extra, for "a new effect is ready" or "the engine changes this week". It is information there: work starts on the owner's word, as always.
@@ -66,4 +66,4 @@ Each shared file has one writer, so parallel work does not collide.
 | `content/sources/` | The PR that adds a library document (`npm run sources`) | Merges `main` before opening a PR |
 | `content/verdicts/` | `npm run verdict` only | — |
 
-Two files have many writers. The [log of decisions](decisions/2026-12.md) gets its new sections at the top, so two open pull requests always touch the same lines. `.gitattributes` merges it with git's `union` driver, which keeps both sides. That works only for merges made with git, not for GitHub's "Update branch" button, so merge `main` locally. Read the new sections once after such a merge: a row that both sides edited comes out twice, and one copy must go. The short page, [decisions.md](decisions.md), merges like any other file: two pull requests that change the same line conflict on purpose, because only one of them can hold.
+[decisions.md](decisions.md) has many writers. Two pull requests that change the same line of it conflict on purpose, because only one of them can hold.
