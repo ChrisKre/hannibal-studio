@@ -1,0 +1,15 @@
+{
+  "claim": "The fence that replaced the earlier one around Rüterberg in 1988 is said to have cost about eleven million GDR marks",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "rueterberg-planet-wissen"
+    }
+  ],
+  "when": "1988",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "dfd2165fe413fb9ba3a0a30de61452a62cdddee07eab709e8a72da6b5c4b1d6f"
+  }
+}

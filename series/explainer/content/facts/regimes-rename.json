@@ -1,0 +1,15 @@
+{
+  "claim": "Lietz quotes Christian Graf von Krockow: the more violent and therefore the more short-lived a regime, the greater its urge to name and rename, as if names could first bring about the upheaval and then protect the regime from it",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "lietz-48",
+      "words": "je gewalttätiger und darum kurzlebiger ein Regime, desto größer sein Drang zum Taufen und Umtaufen, als könnten Namen den Umsturz erst bewirken und dann vor ihm schützen"
+    }
+  ],
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "ab06ca7ce373bf53acba9dd3d2933778673a628d61723c4dc711482e8c36d83c"
+  }
+}

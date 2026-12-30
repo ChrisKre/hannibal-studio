@@ -1,0 +1,15 @@
+{
+  "claim": "In 1988 the fence around Rüterberg was replaced by a new, more stable model, which the villagers felt to be a provocation. Hans Rasenberger, head of the village club, therefore applied to the authorities in East Berlin on 24 October 1989 for a meeting of the residents, and it was granted for 8 November 1989",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "rueterberg-planet-wissen"
+    }
+  ],
+  "when": "1988 to 24 October 1989",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "ec45d9ec273ed50b76f804cb6e6961d0226541d2b31dc1a4ebb945fb456f8513"
+  }
+}

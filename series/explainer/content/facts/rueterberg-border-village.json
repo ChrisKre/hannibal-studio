@@ -1,0 +1,15 @@
+{
+  "claim": "After the end of the Second World War in 1945 Rüterberg became a border village overnight, enclosed on three sides by the British zone. From 1952 the controls there became stricter: several families had to clear their houses and were resettled, and a border fence was built on the bank of the Elbe",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "rueterberg-planet-wissen"
+    }
+  ],
+  "when": "1945 to after 1952",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "20d9e7dc8c49f20f02ddad358c6fb7f64a6907403e167d53622b39ca3ba54884"
+  }
+}
