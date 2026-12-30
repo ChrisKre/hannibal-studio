@@ -55,6 +55,33 @@ The owner chose [that look](../../design/episode-1-look.md) the same day. The fi
 - **To dim signs, draw them fainter.** A dark cover over the land left bright slivers along the coast.
 - **Eight signs at the scale of the country need places set by hand:** Zeitz, Colditz and Chemnitz cover each other otherwise.
 
+### A whole scene on the spoken text
+
+The owner approved the [storyboard](../../../series/explainer/place-names/storyboard.md) on 30 December 2026 and asked for its scene 2 in motion first. It runs 2:17 minutes, with the studio's voice and no music. Code: `voice.ts` and `scene2.ts` in [scratch/data-clips](../../../scratch/data-clips/README.md). The owner approved it in motion the same day and asked for scene 8 next.
+
+![Frames of the scene](evidence/place-names-scene-2.jpg)
+
+- **Movements hang on words, not on seconds.** The voice is made sentence by sentence, and a movement starts when its word is spoken (placed by its position in the sentence, a good guess). A new reading moves the pictures with it.
+- **The voice is faster than planned.** The beat sheet counts 130 words a minute; the studio's voice speaks this scene at about 207. With pauses as in this scene, the whole script would run about 20 minutes, not 24, at the lower end of the 20 to 40 the owner wants. Reckoned from one scene.
+- **Silence is a tool.** Three seconds before "fünfundneunzig von hundert" let the scales tip before the number is said.
+- **Picture and words must not contradict each other.** The narrator says "Diese Kante haben wir nicht eingezeichnet", so the drawn line has to fade while he says it, and the edge stands by its lights alone.
+- **Start close, then pull back.** The lights go on round Chemnitz, where names can be read; the size of it shows when the view opens.
+- **One grain for one of a hundred places** makes a share something that can be poured.
+- **The inner German border** is put together from today's borders of the states (Natural Earth): close, not exact, and the picture says so.
+
+### A drawn scene: nine cases, one sign
+
+Scene 8, "Die Werkstatt der Namen", 2:27 minutes: nothing in it comes from a dataset but the map at its end. Code: `scene8.ts` in [scratch/data-clips](../../../scratch/data-clips/README.md). The owner has not judged it yet.
+
+![Frames of the scene](evidence/place-names-scene-8.jpg)
+
+- **One stage, many tricks.** Post, road and night stay; only what is done to the sign changes: rattled through, rusted, repainted, struck off, turned, unscrewed, pasted over, peeled. So nine cases read as one run, and each new one costs one drawing.
+- **A passing car is the cut.** Its light sweeps over the picture and leaves the next sign behind it. It suits the look and saves an empty picture between two cases.
+- **The colours carry the story without words**: yellow is the old name, white the ordered one, dark the one that is gone. A sign painted from yellow to white says who gave the name.
+- **What only looks real is named in the picture.** Rust, moss, sword and houses are invented, and a line under the picture says so. A name rests on one trace: a question mark stands beside it.
+- **A slower voice:** speed 0.7 instead of 0.8 gives about 167 words a minute instead of 207 while it speaks, and 127 with the pauses. At that pace the whole script would run about 25 minutes, reckoned from this scene.
+- **A date splits a sentence.** "1. April" was read as the end of one. `voice.ts` now writes such dates out.
+
 ## What the clips taught
 
 - **The turn from map to chart is the strongest moment**, because the viewer sees where each value comes from. It needs an outline of one country as one piece: islands first fold into the largest part.

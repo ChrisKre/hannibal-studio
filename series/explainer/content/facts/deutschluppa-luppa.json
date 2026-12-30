@@ -1,0 +1,15 @@
+{
+  "claim": "Wendischluppa was merged into neighbouring Deutschluppa in 1935, and its name was struck out in 1937. Because the name Deutschluppa suggested that there must also be a Luppa that was not German, it was shortened to Luppa in 1939",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "saxony-directory-renamings"
+    }
+  ],
+  "when": "1935 to 1939",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "a8ec45a74a8da3b0d201be8d5229a397ce0848e6046a7ddb9a455386e16bdc5c"
+  }
+}

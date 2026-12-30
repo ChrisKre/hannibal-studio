@@ -1,0 +1,20 @@
+{
+  "claim": "According to Lietz, political motives rarely show on the surface of the new names. They were meant to look entirely normal, as if they had always been there",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-60",
+      "words": "Selten werden politische Motive vordergründig im Namen sichtbar"
+    },
+    {
+      "source": "lietz-60",
+      "words": "Die neuen Namen sollten ja eben völlig normal wirken, sollten den Eindruck erwecken, als wären sie schon immer da gewesen"
+    }
+  ],
+  "when": "1936 to 1939",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "1726b9e8daa42478b9f02c6076bcc07c44d5ab6d5d3aab61601e56a689cc0759"
+  }
+}

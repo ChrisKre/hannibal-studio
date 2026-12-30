@@ -1,6 +1,6 @@
 # Beat Sheet: Warum heißt dein Ort so?
 
-**Version 3, 30. Dezember 2026. Von Chris freigegeben:** Version 2 mit dem Brief von 1937 am Anfang, danach drei Änderungen nach dem [Erzählmuster der Kartenfilme](https://claude.ai/artifact/4qS7EwHuH2vpzaK5yyH1pP). Written in German, as every beat sheet is ([dramaturg](../../../docs/design/roles/dramaturg.md)). It is a readable draft, not yet the studio's beat sheet file. Its 70 facts are in [content/facts](../content/facts), each compared with its passage and judged by the fact-verifier. Background and sources: [outline](outline.md).
+**Version 3, 30. Dezember 2026. Von Chris freigegeben:** Version 2 mit dem Brief von 1937 am Anfang, danach drei Änderungen nach dem [Erzählmuster der Kartenfilme](https://claude.ai/artifact/4qS7EwHuH2vpzaK5yyH1pP). Written in German, as every beat sheet is ([dramaturg](../../../docs/design/roles/dramaturg.md)). It is a readable draft, not yet the studio's beat sheet file. Its facts (70, and 8 more added with the [script](../content/scripts/place-names-a.json)) are in [content/facts](../content/facts), each compared with its passage and judged by the fact-verifier. Background and sources: [outline](outline.md).
 
 **Neu gegenüber Version 2:**
 

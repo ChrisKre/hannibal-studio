@@ -1,0 +1,15 @@
+{
+  "claim": "Even after the Wall was opened the controls in Rüterberg went on for several days: a citizen of the GDR could now travel to the West, but still could not get to Rüterberg",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "rueterberg-planet-wissen"
+    }
+  ],
+  "when": "November 1989",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "339292cc470384e6fd4bf0c3190c9fc1e39629a84aa6f894065478ae8c1e8c12"
+  }
+}

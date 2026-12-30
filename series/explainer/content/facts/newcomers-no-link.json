@@ -1,0 +1,16 @@
+{
+  "claim": "After the war refugees and expellees from the east changed the population of the Soviet zone, in part dramatically. They had no link to the handed-down place names",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-67",
+      "words": "änderte sich die Zusammensetzung der Bevölkerung in der SBZ durch den Zustrom von Flüchtlingen und Vertriebenen z.T. dramatisch, und die Neuankömmlinge aus dem Osten hatten keinerlei Verbindung zu den überlieferten Ortsnamen"
+    }
+  ],
+  "when": "after 1945",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "2385038a369f456921db76a23df2bb7752251b6f835b25ec5aa737c3bdeeb577"
+  }
+}
