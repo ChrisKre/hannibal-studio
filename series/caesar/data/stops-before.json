@@ -1,0 +1,7 @@
+{
+  "about": "The storyboards from before the rule of 30 December 2026 that every new and changed storyboard says where its armies stop (#894, docs/features/scenes/formats.md#stops). Each with a hash of what it said then of its cards on wide maps (boardHash in src/scene/stops.ts). While it is the same, `npm run check` asks for nothing; once a card there changes, the board needs its stops. Nothing is ever added here: a line only goes.",
+  "boards": {
+    "der-freund-des-roemischen-volkes-a": "c625129203e61df3",
+    "die-auswanderer-a": "0b8b436dc8544daf"
+  }
+}

@@ -10,7 +10,7 @@ import { landAt, landFile, landOf, LANDS, packLand, readLand, SQUARE, unpackLand
 import type { World } from "../src/map/world.ts";
 import type { Brief } from "../src/scene/brief.ts";
 import { type Pair, resolve, type SceneFile, type Script } from "../src/scene/model.ts";
-import { type Stop, stopFiles, stopProblems, type Stops, type StopsContext } from "../src/scene/stops.ts";
+import { boardHash, boardProblems, boardsBefore, type Drawing, isWide, type Stop, stopFiles, stopProblems, type Stops, type StopsContext } from "../src/scene/stops.ts";
 import { stopsMaps } from "../src/scene/stops-map.ts";
 import type { Rivers } from "../src/web/ground.ts";
 
@@ -24,7 +24,7 @@ const places = { town: { name: "Town", at: [20, 50] }, spot: { name: "Spot", at:
 const brief = { beats: [{ id: "a", cast: [{ id: "heer", element: "counter.column" }] }, { id: "b", cast: [{ id: "heer", element: "counter.column" }, { id: "rauch", element: "fire" }] }] } as unknown as Brief;
 const context = (more: Partial<StopsContext> = {}): StopsContext => ({ land: { from: "", west: 0, north: 100000, w: W, h: 100, kind }, rivers, world: { steps, places }, metres: ([x, y]) => [1000 * x, 1000 * y] as Pair, fact: (id) => id === "known", before: () => null, scene: () => { throw new Error("no scene"); }, brief: () => brief, ...more });
 const stop = (more: Partial<Stop> = {}): Stop => ({ id: "s1", army: "army", on: { card: "a", cast: "heer" }, event: "one", place: { near: "town" }, ground: "plain", doing: "camp", facts: ["known"], ...more });
-const file = (stops: Stop[], more: Partial<Stops> = {}): Stops => ({ format: 1, script: "x", stage: "toy", covers: stops.length > 1 ? ["a", "b"] : ["a"], rivers: [{ id: "r", name: "River", through: [50, 50] }], stops, ...more });
+const file = (stops: Stop[], more: Partial<Stops> = {}): Stops => ({ format: 1, script: "x", stage: "toy", covers: stops.length > 1 ? ["a", "b"] : ["a"], rivers: [{ id: "r", name: "River", through: [50, 50] }], stops, ...(more.after ? {} : { begins: "the first film" }), ...more });
 const said = (stops: Stop[], more: Partial<Stops> = {}, c: Partial<StopsContext> = {}) => stopProblems(file(stops, more), context(c));
 
 test("Stops: one that says where, on what ground, what the men do and what it rests on passes; without any of them it is refused", () => {
@@ -82,7 +82,48 @@ test("Stops: everybody on a card has a stop, or never stands", () => {
   const both = { covers: ["a", "b"] };
   assert.match(said([stop()], both).join(), /^card b: heer has no stop/);
   assert.deepEqual(said([stop()], { ...both, passing: [{ card: "b", cast: "heer", why: "rides by" }] }), []);
-  assert.match(said([stop({ on: { card: "a", cast: "nobody" } })]).join(), /the storyboard has no "nobody" on a card a/);
+  assert.match(said([stop({ on: { card: "a", cast: "nobody" } })]).join(), /the storyboard has no "nobody" on the card a/);
+});
+
+const words: Script = { title: "T", language: "de", beats: [{ id: "a", text: Array(40).fill("Wort").join(" "), see: "…", without_fact: "label" }, { id: "b", text: Array(40).fill("Wort").join(" "), see: "…", without_fact: "label" }] };
+const drawnAt = (x: number, y: number, who = "army") => resolve({ format: 1, title: "T", script: "t", stage: "toy", timing: { words_per_minute: 120, pause: 0, tail: 0, how: "…" }, places: {}, camera: [{ at: "a", look: [20000, 50000], width_km: 200 }], moods: [], texts: [], falls: [], flashes: [], arrows: [], troops: [], groups: [{ id: "h", element: "counter.foot", side: "carthage", for: who, count: 1, basis: "invented", keys: [{ at: "a", points: [[x, y]], alpha: 1 }] }] } as unknown as SceneFile, words);
+const sketch = (scene: ReturnType<typeof drawnAt>, here: Drawing["here"] = (p) => p): Partial<StopsContext> => ({ drawings: () => [{ name: "the sketch s", scene, here, at: (card) => scene.beats.filter((b) => b.id === card).map((b) => b.end - 1) }] });
+
+test("Stops: a storyboard's picture has the army at its stop or on the way there; elsewhere is refused, also on another map", () => {
+  assert.deepEqual(said([stop()], {}, sketch(drawnAt(20000, 50000))), []);
+  assert.match(said([stop()], {}, sketch(drawnAt(20000, 7000))).join(), /card a: the sketch s draws army \(h\) at 20000, 7000, 43 km from its stop and not on the way there/);
+  assert.deepEqual(said([stop()], {}, sketch(drawnAt(0, 0), ([x, y]) => [x + 20000, y + 50000])), []);
+  assert.match(said([stop()], {}, sketch(drawnAt(20000, 50000, "other"))).join(), /card a: the sketch s shows nobody who is army/);
+  const marched = [stop(), stop({ id: "s2", on: { card: "b", cast: "heer" }, place: { near: "town", north_km: 40 }, came: { how: "march", facts: ["known"] } })];
+  assert.deepEqual(said(marched, {}, sketch(drawnAt(20000, 50000))), [], "it still stands where it sets off");
+  assert.match(said(marched, {}, sketch(drawnAt(65000, 70000))).join(), /card b: .+ not on the way there/);
+});
+
+test("Stops: a card without a cast still says who stands there; a first film says why it takes nothing over", () => {
+  const bare = { brief: () => ({ beats: [{ id: "a" }] }) as unknown as Brief };
+  assert.deepEqual(said([stop({ on: { card: "a" } })], {}, bare), []);
+  assert.match(said([], { stops: [stop({ on: { card: "b" } })], covers: ["a"] }, bare).join(), /card a: has no stop/);
+  assert.match(said([stop()], { begins: undefined }).join(), /name in "after" the script of the film before/);
+});
+
+test("The rule: a new or changed storyboard needs stops on its wide cards; one from before the rule stays as it is until it changes", () => {
+  const wide = (s: string) => s === "map";
+  const board = (where: string) => ({ beats: [{ id: "a", stage: "map", cast: [{ id: "heer", element: "counter.foot", do: [], where }] }, { id: "b", stage: "close", cast: [{ id: "x", element: "counter.foot", do: [], where: "" }] }, { id: "c", stage: "map", cast: [{ id: "f", element: "fire", do: [], where: "" }] }] }) as unknown as Brief;
+  const old = board("north");
+  assert.match(boardProblems("x", old, null, {}, wide).join(), /^is new and does not say where its armies stand on the wide map \(1 of 1 cards: a\)\. Write content\/stops\/x\.json/);
+  assert.deepEqual(boardProblems("x", old, null, { x: boardHash(old, wide) }, wide), []);
+  assert.match(boardProblems("x", board("south"), null, { x: boardHash(old, wide) }, wide).join(), /^changed since the rule/);
+  assert.deepEqual(boardProblems("x", board("south"), file([stop()]), {}, wide), []);
+  assert.deepEqual(boardProblems("x", { beats: [old.beats[1]!] }, null, {}, wide), [], "no wide card, nothing to say");
+});
+
+test("The rule: every series has the land of its widest map, and the list of old storyboards names real ones", () => {
+  for (const [at, stage] of [[root, "campaign"], [join(root, "series", "caesar"), "gaul"]] as const) {
+    assert.ok(isWide(at, stage));
+    assert.ok(existsSync(landFile(at, stage)), `${stage} has its land`);
+    for (const id of Object.keys(boardsBefore(at))) assert.ok(existsSync(join(at, "content", "briefs", `${id}.json`)), id);
+  }
+  assert.equal(isWide(root, "rhone"), false);
 });
 
 test("Stops: a scene that draws the army elsewhere than the stop says is refused, and so is one it shows without a stop", () => {
@@ -132,5 +173,7 @@ test("Land: the campaign map in git was made from the stage its record names, an
   assert.equal(landAt(l, 74460, 428023), "plain");
   assert.equal(landAt(l, 225837, 472438), "high");
   assert.equal(landAt(l, 489663, 317450), "water");
+  const gaul = readLand(join(root, "series", "caesar"), "gaul")!;
+  assert.equal(gaul.from, (JSON.parse(readFileSync(join(root, "series", "caesar", "data", "map", "gaul.build.json"), "utf8")) as typeof record).outputs["relief.bin"]);
   for (const id of stopFiles(root)) assert.ok(existsSync(landFile(root, (JSON.parse(readFileSync(join(root, "content", "stops", `${id}.json`), "utf8")) as Stops).stage)));
 });
