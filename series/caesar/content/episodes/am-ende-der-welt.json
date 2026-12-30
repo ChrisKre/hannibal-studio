@@ -1,0 +1,30 @@
+{
+  "number": 6,
+  "title": "Am Ende der Welt",
+  "status": "outline",
+  "span": {
+    "from": "55",
+    "to": "54"
+  },
+  "question": "Was will Caesar in Britannien?",
+  "events": [],
+  "threads": [
+    "commius",
+    "pompeius-und-julia"
+  ],
+  "sets_up": [
+    {
+      "thread": "commius",
+      "events": []
+    },
+    {
+      "thread": "pompeius-und-julia",
+      "events": []
+    }
+  ],
+  "pays_off": [],
+  "gaps": [
+    "No facts yet. Main passages: Gallic War 4.20 to 4.38, 5.1 to 5.23; Plutarch, Caesar 11 and 23; Suetonius 7"
+  ],
+  "note": "Season 1, Gallien. Turning point: storms wreck his ships, both times. Main battle or decision: the landing; the crossing of the Thames; at the end a letter: his daughter Julia is dead. Shape, a first idea: fog. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet."
+}

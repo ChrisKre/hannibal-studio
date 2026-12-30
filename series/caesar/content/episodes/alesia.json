@@ -1,0 +1,45 @@
+{
+  "number": 11,
+  "title": "Alesia",
+  "status": "outline",
+  "span": {
+    "from": "52",
+    "to": "52"
+  },
+  "question": "Wer belagert hier wen?",
+  "events": [],
+  "threads": [
+    "wer-erzaehlt-das",
+    "labienus",
+    "decimus-brutus",
+    "commius"
+  ],
+  "sets_up": [
+    {
+      "thread": "labienus",
+      "events": []
+    },
+    {
+      "thread": "decimus-brutus",
+      "events": []
+    },
+    {
+      "thread": "commius",
+      "events": []
+    }
+  ],
+  "pays_off": [
+    {
+      "thread": "commius",
+      "events": [],
+      "recalls": [
+        "am-ende-der-welt"
+      ]
+    }
+  ],
+  "gaps": [
+    "No facts yet. Main passages: Gallic War 7.63 to 7.90; Plutarch, Caesar 27",
+    "Writers disagree: Vercingetorix is handed over (Gallic War 7.89), or he rides out in his best armour, circles Caesar and sits down at his feet (Plutarch, Caesar 27)"
+  ],
+  "note": "Season 1, Gallien. Turning point: the last day: 60,000 Gauls attack the weak camp under the northern hill; Labienus holds, Caesar comes, known by the colour of his cloak. Main battle or decision: siege of Alesia; Vercingetorix surrenders. Shape, a first idea: siege. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet."
+}

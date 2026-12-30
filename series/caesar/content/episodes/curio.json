@@ -1,0 +1,30 @@
+{
+  "number": 16,
+  "title": "Curio",
+  "status": "outline",
+  "span": {
+    "from": "49",
+    "to": "49"
+  },
+  "question": "Was geschieht, wenn Caesar nicht dabei ist?",
+  "events": [],
+  "threads": [
+    "wer-erzaehlt-das"
+  ],
+  "sets_up": [],
+  "pays_off": [
+    {
+      "thread": "wer-erzaehlt-das",
+      "events": [],
+      "recalls": [
+        "die-auswanderer"
+      ]
+    }
+  ],
+  "gaps": [
+    "No facts yet. Main passages: Civil War 2.23 to 2.44; Appian 2 (White's chapter 7); Suetonius 69",
+    "Writers disagree: Caesar says nothing of Placentia in his Civil War; Appian and Suetonius 69 tell of a mutiny there, put down hard",
+    "The thinnest episode: if one has to go from season 2, it folds into episode 15"
+  ],
+  "note": "Season 2, Bürgerkrieg. Turning point: Curio believes the deserters: King Juba is far away. Main battle or decision: Curio's army is destroyed at the Bagradas; at the end Caesar's own men mutiny at Placentia. Shape, a first idea: trap. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet."
+}

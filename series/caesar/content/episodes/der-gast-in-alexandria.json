@@ -1,0 +1,30 @@
+{
+  "number": 19,
+  "title": "Der Gast in Alexandria",
+  "status": "outline",
+  "span": {
+    "from": "48",
+    "to": "47"
+  },
+  "question": "Wie gerät der Sieger in die Falle?",
+  "events": [],
+  "threads": [
+    "pompeius-und-julia"
+  ],
+  "sets_up": [],
+  "pays_off": [
+    {
+      "thread": "pompeius-und-julia",
+      "events": [],
+      "recalls": [
+        "am-ende-der-welt",
+        "der-wuerfel"
+      ]
+    }
+  ],
+  "gaps": [
+    "No facts yet. Main passages: Civil War 3.102 to 3.112; Alexandrian War 1 to 33; Plutarch, Pompey 73 to 80, Caesar 48 and 49",
+    "Writers disagree: Caesar burned the ships and says no word about books (Civil War 3.111); in Plutarch, Caesar 49, the fire destroyed the great library"
+  ],
+  "note": "Season 2, Bürgerkrieg. Turning point: they show him Pompey's head; he stays, and takes Cleopatra's side. Main battle or decision: the fight for the harbour, where he has to swim for his life; the battle on the Nile. Shape, a first idea: trap. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet."
+}
