@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the Romans themselves began to write history in the late third century, largely because they saw how important their victories over Carthage were; the senators Fabius Pictor and Cincius Alimentus wrote theirs in Greek, and Cato wrote the first Latin prose history in the second century",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p23"
+    }
+  ],
+  "when": "late 3rd century BC",
+  "hook": "The wars with Carthage helped to make the Romans write their own history",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "dd87386f13e874dc84b02ef6f3fbd5c5b33f803f3beace73de3c4e2cb5755733"
+  }
+}

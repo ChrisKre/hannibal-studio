@@ -1,0 +1,18 @@
+{
+  "claim": "Goldsworthy retells the legend that Elissa, or Dido, fled from Tyre after her brother the king had killed her husband and founded Carthage in 814; the Libyans granted her as much land as an ox-hide could cover, and she cut it into thin strips to claim far more",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p26"
+    }
+  ],
+  "when": "814 BC in the legend",
+  "hook": "In legend Carthage begins with a trick",
+  "status": "compared",
+  "disputed_by": [
+    "goldsworthy-carthage-founding-undug"
+  ],
+  "compared": {
+    "hash": "828413f1e64110957e34587a75bc41e45d5d9ee73394141a421a48c409085875"
+  }
+}

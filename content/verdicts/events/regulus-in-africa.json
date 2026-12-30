@@ -1,8 +1,8 @@
 {
   "event": "regulus-in-africa",
-  "hash": "62466fbaa6e67d4ef9851f03143a345a46f6c6185079429c31eea36818ffa133",
+  "hash": "1e4234ffbc1943beb8de97e892366cc681548afb8f12e1762ed3a54481ed7160",
   "verdict": "supported",
-  "reason": "1.29 and 1.30 put the landing and campaign in Libya, 1.34 puts Regulus and Xanthippus in person at the final battle, and nothing contradicts the guessed 256-255 BC.",
+  "reason": "Polybius 1.29-30 puts the landing and Marcus's campaign in Libya, 1.32-34 puts Xanthippus there and has Regulus captured, and nothing contradicts the guessed date.",
   "by": "fact-verifier",
-  "date": "2026-12-29"
+  "date": "2026-12-30"
 }

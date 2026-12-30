@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy calls it a gross oversimplification to say that Carthage's armies were made up of mercenaries: some contingents came from allied kingdoms and tribes under their own leaders, and some of the Libyans may have been peasants conscripted from the great estates",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p33"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "Hannibal's side did not fight for pay alone",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "04b648a2cc48bfe0704e8b0397797ed572b1452ef92726a57707ce3acd6d6b3e"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Carthage directly controlled about half of modern Tunisia by 300, land mostly owned by its nobles and more fertile than today; it was significantly larger than the land of the Roman people itself at that time",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p29"
+    }
+  ],
+  "when": "300 BC",
+  "hook": "Carthage was a farming power too, not only a city of merchants",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "5a6fe7a8428f6f8ef16473acbc0cba131fd437b979b73d6d9ffa9584d27a64f7"
+  }
+}

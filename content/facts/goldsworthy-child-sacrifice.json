@@ -1,0 +1,19 @@
+{
+  "claim": "Goldsworthy says the Carthaginians killed and burned infants in honour of Ba'al Hammon and his consort, and that excavations of the cult site show the practice went on until 146, with an animal put in the child's place less and less often over the centuries",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p26"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p27"
+    }
+  ],
+  "when": "to 146 BC",
+  "hook": "The dark side of Carthage's religion lies in the ground",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "ddcace83db1d0ab9fc088786cbf3afb6f233506243a4134a57cb1a625e86c04b"
+  }
+}

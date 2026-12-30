@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says that posts around good harbours on the key stretches of coast, together with its fleet, gave Carthage control of all the major trade routes in the western Mediterranean; merchants of other nations paid it dues and tolls",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p28"
+    }
+  ],
+  "when": "before 264 BC",
+  "hook": "How Carthage grew rich: harbours, ships and tolls",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "5f4792d28a500127d28f13468ed3f2eaed95211f42d71c34ebba00a6be5f8925"
+  }
+}

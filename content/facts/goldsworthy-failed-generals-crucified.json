@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Carthage kept up its traditional harshness towards generals who failed in the First Punic War: several were crucified for incompetence, in several cases when they had lost the trust of the senior Carthaginian officers under them",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p35"
+    }
+  ],
+  "when": "264-241 BC",
+  "hook": "For a Carthaginian general, failure could mean the cross",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "0e4b590c4581510d204492ef49b25141ea488ad471592d678adec97495f74e5b"
+  }
+}

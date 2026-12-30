@@ -17,6 +17,14 @@
   "outside": {
     "polybius-travels-west": "About Polybius himself and how he gathered his knowledge, not about the war",
     "goldsworthy-hannibal-enigma": "About what the sources let us know of Hannibal's character, not about one event",
-    "goldsworthy-schlieffen": "About how Cannae was studied by modern generals, after the war"
+    "goldsworthy-schlieffen": "About how Cannae was studied by modern generals, after the war",
+    "goldsworthy-civilians-barely-recorded": "About all three wars as a whole, not about one event",
+    "goldsworthy-gulf-war-commander": "About how modern soldiers used Hannibal's campaigns, long after the war",
+    "goldsworthy-no-punic-account": "About the sources themselves, not about anything that happened in the war",
+    "goldsworthy-speeches-may-be-invented": "About how ancient historians wrote, not about anything that happened in the war",
+    "goldsworthy-polybius-kind-to-the-scipios": "About Polybius and his leanings, not about one event",
+    "goldsworthy-livy-misread-the-pikes": "About how Livy used Polybius, shown on a battle of another war",
+    "goldsworthy-first-roman-histories": "About the sources themselves, not about anything that happened in the war",
+    "goldsworthy-numbers-easily-corrupted": "About how numbers in the sources came down to us, not about one event"
   }
 }
