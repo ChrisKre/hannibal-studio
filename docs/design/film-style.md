@@ -36,8 +36,28 @@ The gate that shuts at eleven, the meeting with the sheet of paper, the map of t
 ![A guess: Bula](film-style/paper-guess.jpg)
 ![A name cut out](film-style/paper-cut.jpg)
 
+## Second round: calm paper, joined with dots
+
+The owner, 30 December 2026: he likes the paper world, "but in some scenes it looks to cluttered", and "I also like the world of dots. We need further exploration". So, as proposed, still open:
+
+- **One picture, one place for words.** The paper stays blank; only the fence, or only one yellow sign, or only the sheet of paper speaks. The first version had print on floor, wall, houses and fence at once, and its strips cut the words in half.
+- **A dot is always one real thing,** one place or one person: 89,330 places, 90 villagers. Up close the world is paper, from far away it is dots, and one shot can go from one to the other.
+
+| Join | Shows |
+|---|---|
+| One shot from the gate up to the country | The village becomes one of the dots; 20 seconds, with the film's voice |
+| Holes in a lit sheet | One person before the whole country |
+| Punched discs on a dark table | A map with real shadows |
+| Discs seen from above | The meeting as 90 dots |
+
+![Only the sign speaks](film-style/calm-sign.jpg)
+![Only the fence speaks](film-style/calm-fence.jpg)
+![Holes in the paper](film-style/dots-holes.jpg)
+![Punched paper](film-style/dots-discs.jpg)
+
 ## What we learned
 
+- **Flat shapes that lie in exactly the same plane turn black** where they overlap. Give each its own height.
 - **Print only true things on the paper.** The first try struck out names at random, which would have said that those places were renamed.
 - **The names on people and houses are from the list, not their own.** Whether the film has to say so is open.
 - **Cost, measured on the cloud machine (4 cores, no graphics card):** about 13 seconds for a picture of 960 × 540. At ten a second the whole film would take about two days at that size, and several times that at full size. Not tried: the owner's graphics card. The poster and the dots draw a second of film in well under a minute.
