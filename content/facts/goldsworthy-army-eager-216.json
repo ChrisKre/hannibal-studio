@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says that before the campaign of 216 morale was good among the people and the soldiers, who were eager for battle; many senators and their sons served as tribunes, in the cavalry or on the commanders' staffs, among them the former Master of Horse Minucius as a tribune; and the allied soldiers in particular were desperate to fight and avenge what Hannibal had done to the fields of Italy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p200"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Rome's allies want to fight, to avenge their ravaged fields",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e2b6f01fecc9f0c91534e7b9da88311e697ddd7707ea740e7a71e00412183113"
+  }
+}

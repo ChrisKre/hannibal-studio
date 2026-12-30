@@ -1,0 +1,25 @@
+{
+  "claim": "Livy says the consul Tiberius Sempronius Gracchus kept drilling his men near Liternum so that the recruits, most of them volunteer slaves, would get used to following the standards; and he ordered that nobody was to reproach another for his former lot, that the old soldier should let himself be set level with the recruit and the free man with the slave volunteer",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-35",
+      "words": "tirones—ea maxima pars volonum erant"
+    },
+    {
+      "source": "livy-latin-23-35",
+      "words": "ne qua exprobratio cuiquam veteris fortunae discordiam inter ordines sereret"
+    },
+    {
+      "source": "livy-latin-23-35",
+      "words": "vetus miles tironi, liber voloni sese exaequari sineret"
+    }
+  ],
+  "when": "215 BC",
+  "hook": "Free men and slave volunteers in one line, and nobody may reproach another for what he was",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "a66fc5e72eabf114f2bfc8f26a4ea2135af78e038b548bb6324563f6cd52fbc3"
+  }
+}

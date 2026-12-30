@@ -1,0 +1,16 @@
+{
+  "claim": "Hoyos says the text of the treaty with Philip, which Polybius quotes word for word with the oath that Hannibal, his Carthaginian councillors and his troops swore, is the one piece of writing by Hannibal that survives, at any rate in a Greek version",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c10.3"
+    }
+  ],
+  "when": "215 BC",
+  "hook": "The one piece of writing by Hannibal that survives, at least in Greek",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "8d89f07b206c971b5e5a3f095d42d35e2438ecd4d292278e2e87e3370ef544f9"
+  }
+}

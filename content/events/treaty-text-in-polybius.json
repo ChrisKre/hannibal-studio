@@ -1,0 +1,20 @@
+{
+  "title": "The text of Hannibal's treaty comes down to us through Polybius",
+  "facts": [
+    "hoyos-treaty-only-text-by-hannibal"
+  ],
+  "who": [
+    "hannibal",
+    "philip-v"
+  ],
+  "when": {
+    "date": {
+      "from": "215",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "xenophanes-passes-the-roman-lines"
+  ]
+}

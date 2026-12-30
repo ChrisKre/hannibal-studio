@@ -1,0 +1,27 @@
+{
+  "title": "The waiting before Cannae, in the camp and in Rome",
+  "facts": [
+    "polybius-soldiers-chafe-at-waiting",
+    "polybius-rome-prays-before-cannae"
+  ],
+  "who": [
+    "terentius-varro",
+    "aemilius-paullus"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-offers-battle-before-cannae"
+  ],
+  "before": [
+    "cannae-battle"
+  ],
+  "topics": [
+    "strategy"
+  ]
+}

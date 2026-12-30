@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy thinks Varro must have watched the early stages of Cannae with some satisfaction, as his infantry began to break through; only skirmishing Numidians faced him, and he had no reason to advance against them, since the legions could win the battle as long as he stayed in place and guarded their flank",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p211"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Varro may well be pleased: his infantry is starting to break through",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "62c54e3c06e1ab6ff9e4dbad957c8b61245134afba0e22dfe8185c23f52cb3a0"
+  }
+}

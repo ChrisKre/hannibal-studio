@@ -1,0 +1,28 @@
+{
+  "title": "Fabius leads his men out to save Minucius, and Minucius learns to obey",
+  "facts": [
+    "livy-fabius-comes-to-the-rescue",
+    "livy-minucius-learns-to-obey"
+  ],
+  "who": [
+    "fabius",
+    "minucius",
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "minucius-made-equal"
+  ],
+  "before": [
+    "fabius-praised-after-the-rescue"
+  ],
+  "topics": [
+    "strategy"
+  ]
+}

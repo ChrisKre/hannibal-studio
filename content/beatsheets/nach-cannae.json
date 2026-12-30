@@ -1,0 +1,405 @@
+{
+  "episode": "nach-cannae",
+  "version": 1,
+  "date": "2026-12-30",
+  "language": "de",
+  "covers": "Die ganze Folge 11 in elf Szenen. Entstanden zusammen mit dem ersten Skriptentwurf (nach-cannae-a), weil der Owner am 29. Dezember gebeten hat, die Folgen der Reihe nach zu schreiben und sie danach gemeinsam zu verfeinern.",
+  "archetype": "aftermath",
+  "why": "Die Schlacht ist gewonnen, und jetzt wartet Hannibal auf ein einziges Wort: Frieden. Jede Szene zeigt jemanden, der es sagen könnte und es nicht sagt.",
+  "stakes": "Ob Rom den Krieg nach seiner schlimmsten Niederlage überhaupt weiterführt.",
+  "viewer_knows": [
+    {
+      "what": "Hannibal sitzt in Cannae und feilscht, während Rom ihn schon vor den Mauern erwartet.",
+      "facts": [
+        "livy-varros-letter-from-canusium"
+      ],
+      "until": "rom"
+    },
+    {
+      "what": "Die Gesandten aus Makedonien wollen zu Hannibal. Der Prätor weiß es nicht.",
+      "facts": [
+        "livy-xenophanes-fools-the-praetor"
+      ]
+    },
+    {
+      "what": "NICHT sagen: was aus Capua und aus den Männern von Cannae wird.",
+      "facts": [
+        "goldsworthy-survivors-sent-to-sicily"
+      ]
+    }
+  ],
+  "arcs": [
+    "scipio-waechst",
+    "die-maenner-von-cannae",
+    "wie-man-feinde-begraebt",
+    "wer-die-seite-wechselt",
+    "karthago-zu-hause"
+  ],
+  "blocks": [
+    {
+      "id": "der-abend",
+      "place": "In Hannibals Lager, am Abend der Schlacht",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Alle raten Hannibal zur Ruhe",
+          "facts": [
+            "maharbal-know-how-to-conquer"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Maharbal will sofort nach Rom",
+          "facts": [
+            "maharbal-know-how-to-conquer"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "maharbal-know-how-to-conquer",
+          "goldsworthy-maharbal-scene-doubted",
+          "goldsworthy-march-on-rome-open"
+        ],
+        "how": "Erzählt als Livius' Szene, danach Goldsworthys Zweifel mit Namen. Den Streit über den Marsch auf Rom erzählt die Szene die-frage."
+      },
+      "hook": {
+        "what": "Warum marschiert Hannibal nicht nach Rom?",
+        "facts": [
+          "goldsworthy-march-on-rome-open"
+        ]
+      }
+    },
+    {
+      "id": "das-feld",
+      "place": "Auf dem Schlachtfeld",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die Sieger sehen, was sie getan haben",
+          "facts": [
+            "livy-field-the-next-day"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hannibal lässt begraben, vielleicht auch Paullus",
+          "facts": [
+            "livy-hannibal-buries-his-dead"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "livy-hannibal-buries-his-dead"
+        ],
+        "how": "Umstritten ist nur, wie viele Tote Hannibal hatte. Die Zahl steht in Folge 10, hier sagt das Skript keine."
+      },
+      "hook": {
+        "what": "Einige schreiben es, sicher ist es nicht",
+        "facts": [
+          "livy-hannibal-buries-his-dead"
+        ]
+      }
+    },
+    {
+      "id": "das-schwert",
+      "place": "In Canusium",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Junge Adlige wollen fliehen",
+          "facts": [
+            "livy-scipio-draws-his-sword"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Einer hält ihnen das Schwert über den Kopf",
+          "facts": [
+            "livy-scipio-draws-his-sword"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "son-saves-father"
+        ],
+        "how": "Das Skript sagt: soll er seinen Vater gerettet haben. Die andere Fassung steht in Folge 5."
+      },
+      "hook": {
+        "what": "Es ist Publius Scipio",
+        "facts": [
+          "livy-young-scipio-at-canusium"
+        ]
+      }
+    },
+    {
+      "id": "rom",
+      "place": "In Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Rom hält alles für verloren",
+          "facts": [
+            "livy-rome-believes-all-lost"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Fabius hat einen Plan",
+          "facts": [
+            "livy-fabius-calms-rome-after-cannae"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Rom trauert, opfert und rüstet wieder",
+          "facts": [
+            "livy-mourning-limited-to-thirty-days",
+            "livy-vestals-and-buried-alive",
+            "livy-slaves-armed-after-cannae"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Willst du für uns kämpfen?",
+        "facts": [
+          "livy-slaves-armed-after-cannae"
+        ]
+      }
+    },
+    {
+      "id": "der-preis",
+      "place": "Zwischen Hannibals Lager und dem Senat",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal wartet darauf, dass Rom um Frieden bittet",
+          "facts": [
+            "goldsworthy-carthalo-hints-at-peace"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Carthalo wird weggeschickt",
+          "facts": [
+            "livy-carthalo-turned-away"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Rom kauft nicht einmal die eigenen Leute frei",
+          "facts": [
+            "livy-senate-refuses-the-ransom"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hannibals Freude schlägt um",
+          "facts": [
+            "polybius-hannibal-struck-by-rome"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Sein Schrecken ist größer als vorher seine Freude",
+        "facts": [
+          "polybius-hannibal-struck-by-rome"
+        ]
+      }
+    },
+    {
+      "id": "die-frage",
+      "place": "Auf der Straße nach Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Fünf Tage reichen nicht",
+          "facts": [
+            "goldsworthy-rome-too-far-for-cavalry"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Drei Wochen hätten gereicht, sagt Hoyos",
+          "facts": [
+            "hoyos-army-to-rome-in-three-weeks",
+            "hoyos-blockade-would-have-worked"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "hoyos-blockade-would-have-worked",
+          "goldsworthy-march-on-rome-open"
+        ],
+        "how": "Beide Historiker mit Namen. Das Skript entscheidet nicht."
+      },
+      "hook": {
+        "what": "Darauf gibt es keine Antwort",
+        "facts": [
+          "goldsworthy-march-on-rome-open"
+        ]
+      }
+    },
+    {
+      "id": "die-heimkehr",
+      "place": "Vor den Toren Roms",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Dem geschlagenen Konsul danken sie",
+          "facts": [
+            "goldsworthy-varro-thanked"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Seine Soldaten müssen nach Sizilien",
+          "facts": [
+            "goldsworthy-survivors-sent-to-sicily"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Merk dir diese Männer",
+        "facts": [
+          "goldsworthy-survivors-sent-to-sicily"
+        ]
+      }
+    },
+    {
+      "id": "capua",
+      "place": "In Capua",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Capua geht zu Hannibal über",
+          "facts": [
+            "capua-treaty"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Ein junger Mann bringt ein Schwert zum Festmahl mit",
+          "facts": [
+            "livy-young-calavius-and-the-sword"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Und am nächsten Tag liegt ein Bürger in Ketten",
+          "facts": [
+            "livy-decius-magius-taken-away"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Da habt ihr eure Freiheit!",
+        "facts": [
+          "livy-decius-magius-taken-away"
+        ]
+      }
+    },
+    {
+      "id": "nola",
+      "place": "Vor den Mauern von Nola",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Der Süden fällt an Hannibal, Stück für Stück",
+          "facts": [
+            "goldsworthy-most-allies-stay"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "In Nola wartet Marcellus hinter drei Toren",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "livy-nola-losses-doubted",
+          "goldsworthy-most-allies-stay"
+        ],
+        "how": "Die Größe des Sieges bezweifelt schon Livius, und das Skript sagt es."
+      },
+      "hook": {
+        "what": "Gegen Hannibal nicht zu verlieren war schwer genug",
+        "facts": [
+          "livy-nola-losses-doubted"
+        ]
+      }
+    },
+    {
+      "id": "die-ringe",
+      "place": "Im Rat von Karthago",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Mago schüttet die Ringe aus",
+          "facts": [
+            "mago-pours-the-rings"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hanno stellt drei Fragen",
+          "facts": [
+            "livy-hanno-asks-mago"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Es ist noch derselbe Krieg",
+          "facts": [
+            "livy-hanno-asks-mago"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Eilig hat es damit keiner",
+        "facts": [
+          "livy-carthage-votes-reinforcements"
+        ]
+      }
+    },
+    {
+      "id": "der-koenig",
+      "place": "In Makedonien und in Apulien",
+      "chain": [
+        {
+          "link": "start",
+          "what": "König Philipp schickt Gesandte zu Hannibal",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Römer fangen sie ab",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Ihr Anführer lügt, und die Römer zeigen ihm den Weg",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Cliffhanger: Und genau da wollen sie hin",
+        "facts": [
+          "livy-xenophanes-fools-the-praetor"
+        ]
+      }
+    }
+  ]
+}

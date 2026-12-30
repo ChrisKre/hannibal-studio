@@ -1,0 +1,33 @@
+{
+  "claim": "Polybius says that after the marshes Hannibal camped, let his army recover and inquired about the enemy; he heard that Flaminius was a master at courting the crowd, had no gift for real warfare and was too sure of his cause, and reckoned that if he passed the Roman camp and laid waste the land beyond, the consul would not bear it, for fear of the people's mockery and out of anger, and would follow him anywhere, eager to win by himself before his colleague came; Polybius adds that a general must look for the weak place not in the enemy commander's body but in his mind",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-80",
+      "words": "τὸν δὲ Φλαμίνιον ὀχλοκόπον μὲν καὶ δημαγωγὸν εἶναι τέλειον, πρὸς ἀληθινῶν δὲ καὶ πολεμικῶν πραγμάτων χειρισμὸν οὐκ εὐφυῆ"
+    },
+    {
+      "source": "polybius-greek-3-80",
+      "words": "σπουδάζων διʼ αὑτοῦ ποιήσασθαι τὸ προτέρημα καὶ μὴ προσδέξασθαι τὴν παρουσίαν τοῦ τὴν ἴσην ἀρχὴν ἔχοντος"
+    },
+    {
+      "source": "polybius-greek-3-81",
+      "words": "σκοπεῖν οὐχ ὅπου τι τοῦ σώματος γυμνόν, ἀλλὰ ποῦ τῆς ψυχῆς εὐχείρωτόν τι παραφαίνεται τοῦ τῶν ἐναντίων ἡγεμόνος"
+    },
+    {
+      "source": "polybius-shuckburgh-3-80",
+      "words": "would spontaneously follow him wherever he went"
+    },
+    {
+      "source": "polybius-shuckburgh-3-81",
+      "words": "look out for the weak place, not in the body, but in the mind of the leader of the hostile force"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Look for the weak place in the enemy general's mind",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "a53208684b2c5324f1ebf044941f13588d077b3ba641674b72d9a2aa56f11448"
+  }
+}

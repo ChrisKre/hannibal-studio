@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy thinks it possible that some officers advised Flaminius to wait for his colleague, but more probable that this belongs to the tradition which put the whole blame for the disaster on the commander; any other Roman commander of the period would have responded as he did",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p185"
+    }
+  ],
+  "hook": "Perhaps nobody warned Flaminius at all",
+  "status": "compared",
+  "disputed_by": [
+    "livy-council-advises-waiting"
+  ],
+  "compared": {
+    "hash": "4e4e8166ce21d250484f12cf8de1591b31c35fa687983b66f0378caa663deae3"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "claim": "Livy says Minucius, back in his camp after the rescue, called his soldiers together and told them that the first man is he who himself knows what is needed, the second he who obeys good advice, and the last he who can neither give counsel nor obey another; since the first place was denied to them, they should take the second, join their camp with that of Fabius and obey him while they learned to command",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-22-29",
+      "words": "knows not how to obey another, is of the lowest order of mind"
+    },
+    {
+      "source": "livy-spillan-22-29",
+      "words": "while we are learning to command, let us prevail upon ourselves to submit to a man of prudence"
+    },
+    {
+      "source": "livy-latin-22-29",
+      "words": "qui nec ipse consulere nec alteri parere sciat, eum extremi ingenii esse"
+    },
+    {
+      "source": "livy-latin-22-29",
+      "words": "dum imperare discimus, parere prudenti in animum inducamus"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "In Livy, Minucius tells his own soldiers to obey the wiser man",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "ea0ed6e6ca9e0b4a71e66d56feabde291ae66ab3f44fea1fd94cc6883b8f30ac"
+  }
+}

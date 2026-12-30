@@ -1,0 +1,8 @@
+{
+  "fact": "polybius-chains-for-the-prisoners",
+  "hash": "9a1d02d3596a463fd17c44534c6818e86ace967ecac8f429ca01f9ef808ccac3",
+  "verdict": "supported",
+  "reason": "Polybius 3.82 [8] says every part: the confidence put into the crowds (τοῖς ὄχλοις), the followers there for booty (τῆς ὠφελείας χάριν), more numerous than those bearing arms, bringing ἁλύσεις καὶ πέδας and all such gear; the hook repeats this. The word 'unarmed' is Shuckburgh's, but the Greek carries the sense by setting these outside followers (τοὺς ἐκτὸς παρεπομένους) against τῶν τὰ ὅπλα φερόντων, those who bore arms.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

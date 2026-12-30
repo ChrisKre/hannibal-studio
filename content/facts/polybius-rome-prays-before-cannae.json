@@ -1,0 +1,25 @@
+{
+  "claim": "Polybius says that when news reached Rome that the armies lay facing each other and skirmished every day, the city was tense and full of fear after its earlier defeats; every oracle was in everyone's mouth, every temple and house was full of signs and wonders, and the city was filled with vows, sacrifices, supplications and prayers to the gods",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-112",
+      "words": "the city was in a state of high excitement and uneasiness"
+    },
+    {
+      "source": "polybius-shuckburgh-3-112",
+      "words": "every temple and house was full of prodigies and miracles"
+    },
+    {
+      "source": "polybius-greek-3-112",
+      "words": "ὀρθὴ καὶ περίφοβος ἦν ἡ πόλις"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "In Polybius, all Rome prays while the two armies face each other",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "809bec67b64a45164cd3c049a1e8afc54aa6f2e82f8ae09a0f91729eec975db9"
+  }
+}

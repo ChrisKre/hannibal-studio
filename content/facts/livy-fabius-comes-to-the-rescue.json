@@ -1,0 +1,29 @@
+{
+  "claim": "Livy says Fabius heard the cry of the frightened men and saw their line in disorder from afar, said there would be another time for reproaches and anger, and ordered the standards out beyond the rampart; his line appeared suddenly as if sent down from heaven, held his own men back from flight and the enemy from pressing on, and Hannibal had the retreat sounded, saying openly that he had beaten Minucius but had himself been beaten by Fabius",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-22-29",
+      "words": "another will be the time for reproaches and resentment"
+    },
+    {
+      "source": "livy-spillan-22-29",
+      "words": "as if sent down from heaven"
+    },
+    {
+      "source": "livy-latin-22-29",
+      "words": "palam ferente Hannibale ab se Minucium, se ab Fabio victum"
+    },
+    {
+      "source": "livy-latin-22-29",
+      "words": "aliud iurgandi suscensendique tempus erit"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "In Livy, Hannibal says: I have beaten Minucius, and Fabius has beaten me",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "423a1581c4ba9ed46d67088131a5b571fc610a91312c87f139b59945efb06a25"
+  }
+}
