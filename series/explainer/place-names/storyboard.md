@@ -1,6 +1,6 @@
 # Storyboard: Warum heißt dein Ort so?
 
-**Version 1, 30. Dezember 2026. Wartet auf Chris.** Was der Zuschauer in jeder Szene sieht, zum [Text](../content/scripts/place-names-a.json), den Chris am selben Tag freigegeben hat. 99 Einstellungen, etwa 24 Minuten Sprechtext. Geschrieben für den Stil [Ortsschild bei Nacht](../../../docs/design/episode-1-look.md), deshalb nicht im Format der Storyboards der Hannibal-Reihe. Im Studio ist dafür nichts gebaut.
+**Version 1, 30. Dezember 2026. Von Chris freigegeben**, mit dem Auftrag, zuerst Szene 2 in Bewegung zu versuchen. Was der Zuschauer in jeder Szene sieht, zum [Text](../content/scripts/place-names-a.json), den Chris am selben Tag freigegeben hat. 99 Einstellungen, etwa 24 Minuten Sprechtext. Geschrieben für den Stil [Ortsschild bei Nacht](../../../docs/design/episode-1-look.md), deshalb nicht im Format der Storyboards der Hannibal-Reihe. Im Studio ist dafür nichts gebaut.
 
 Die Standbilder sind mit den echten Ortsdaten gezeichnet: `SET=board node render.ts --at 0` in [scratch/data-clips](../../../scratch/data-clips/README.md).
 
@@ -58,9 +58,11 @@ Erst Staub, dann Licht, dann eine Kante, die niemand gezeichnet hat. Beide Endun
 | `licht-ddr`, `licht-viel-aelter` | Neben der leuchtenden Kante erscheint grau die alte innerdeutsche Grenze. Ein Kalender läuft rückwärts, an 1949 vorbei bis ins Mittelalter, und die graue Linie löst sich auf. | aus Daten |
 | `licht-haken` | Nur die Kante steht noch auf der schwarzen Karte. | aus Daten |
 
+**Ausprobiert:** Diese Szene gibt es als bewegten Probeclip, 2:17 Minuten, mit der Stimme des Studios. Gebaut mit [scene2.ts](../../../scratch/data-clips/scene2.ts), jede Bewegung hängt an einem gesprochenen Wort. Was wir dabei gelernt haben, steht in den [Datenanimationen](../../../docs/features/data-animations/proposal.md).
+
 **Fehlt noch:**
 
-- Der Verlauf der innerdeutschen Grenze in einer freien Quelle. Er liegt nahe am Rand des Lichts, deshalb muss er stimmen.
+- Der genaue Verlauf der innerdeutschen Grenze. Im Probeclip ist sie aus den heutigen Landesgrenzen zusammengesetzt (Natural Earth, gemeinfrei), das ist nah dran, aber nicht exakt. Das steht im Bild.
 - Die gezeichnete Kante ist erst einmal gerechnet. Sie braucht die zweite Rechnung.
 
 ## 3. Die Falschen (1:43)
@@ -168,9 +170,9 @@ Die Antwort auf die Frage. Dann gehen die Lichter aus, im Osten in Bahnen, bei u
 
 **Fehlt noch:**
 
-- Die Grenzen des Deutschen Reichs von 1937, Ostpreußen und Schlesien. Ohne sie gibt es diese Einstellung nicht.
+- Die Grenzen des Deutschen Reichs von 1937, Ostpreußen und Schlesien. Gefunden ist eine Karte von NordNordWest bei Wikimedia Commons (CC BY-SA 3.0, Namensnennung nötig, abgeleitete Karten unter derselben Lizenz). Ob wir das wollen, ist offen.
 - Welche Orte in Ostpreußen und Schlesien es waren, wissen wir nicht einzeln. Die Lichter dort stehen für die Zahl, nicht für echte Orte. Das muss im Bild stehen.
-- Die Liste der 146 Orte mit ihrer Lage. Für die Lausitz gibt es eine Spur mit 137 Orten bei Wikipedia, sie ist kein Beleg.
+- Die Liste der 146 Orte. Lietz verweist für die Einzelheiten auf sein Buch „Zum Umgang mit dem nationalsozialistischen Ortsnamen-Erbe in der SBZ/DDR“ (Aufsatz, Anmerkungen 1 und 13). Wir haben es nicht, eine Bibliothek müsste helfen. Für die Lausitz gibt es eine Spur mit 137 Orten bei Wikipedia, sie ist kein Beleg.
 
 ## 8. Die Werkstatt der Namen (2:24)
 
