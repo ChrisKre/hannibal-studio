@@ -1,0 +1,395 @@
+{
+  "title": "Ein König im Osten: zweite Fassung, nach den zehn Regeln",
+  "language": "de",
+  "beats": [
+    {
+      "id": "auftakt-zelt",
+      "text": "In einem römischen Lager in Apulien steht ein Fremder vor dem Prätor Valerius Laevinus. Er heißt Xenophanes, und römische Posten haben ihn mit seinen Begleitern aufgegriffen, als sie quer durch Italien nach Kampanien wollten. Er ist auf dem Weg zu Hannibal, denn sein König will sich mit ihm gegen Rom verbünden. Davon darf der Prätor nichts erfahren.",
+      "see": "A Roman tent; a man in Greek dress stands between two guards; an officer looks up from his table",
+      "facts": [
+        "livy-xenophanes-fools-the-praetor",
+        "livy-philip-waited-for-a-winner"
+      ]
+    },
+    {
+      "id": "auftakt-luege",
+      "text": "Doch Xenophanes bleibt ruhig. König Philipp habe ihn geschickt, sagt er, um Freundschaft mit dem römischen Volk zu schließen, und er habe Aufträge für die Konsuln und den Senat. Dem Prätor sind gerade die alten Verbündeten davongelaufen, und nun kommt der Gesandte eines so berühmten Königs und bietet ihm einen neuen an. Er freut sich so sehr, dass er ihm glaubt.",
+      "see": "The officer rises and holds out his hand; the guards step back",
+      "facts": [
+        "livy-xenophanes-fools-the-praetor"
+      ]
+    },
+    {
+      "id": "auftakt-weg",
+      "text": "Er behandelt die Feinde wie Gäste und gibt ihnen sogar Begleiter mit, die ihnen sorgfältig die Wege zeigen und erklären, welche Orte die Römer halten und welche der Feind. So kommt Xenophanes durch alle römischen Posten nach Kampanien, und von dort geht er auf dem kürzesten Weg in Hannibals Lager.",
+      "see": "Campaign map: a small group walks along a line between red marks, a Roman at its head; then it turns off to Hannibal's camp",
+      "facts": [
+        "livy-xenophanes-fools-the-praetor"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge zwölf: Ein König im Osten.",
+      "see": "The title over the sea between Italy and Macedonia",
+      "facts": [
+        "livy-philip-waited-for-a-winner"
+      ]
+    },
+    {
+      "id": "koenig-warten",
+      "text": "Dieser König ist Philipp von Makedonien, und nur das Ionische Meer trennt sein Reich von Italien. Als er hörte, dass Hannibal über die Alpen gekommen war, freute er sich über den Krieg zwischen Rom und Karthago. Er wusste aber nicht, wem er den Sieg wünschen sollte, weil noch offen war, wer von beiden stärker ist. Erst nach Hannibals drittem Sieg hat er sich entschieden.",
+      "see": "Campaign map: across the narrow sea Philip's banner; on the Italian side three battle marks light up one after another; at the third his banner turns west",
+      "facts": [
+        "livy-philip-waited-for-a-winner"
+      ]
+    },
+    {
+      "id": "koenig-ziel",
+      "text": "Philipp will Rom nicht vernichten. Ihm geht es vor allem um Illyrien, die Küste auf seiner Seite des Meeres, denn dort sitzen Verbündete der Römer, und er will die Römer von dort vertreiben. Solange sie in Italien um ihr Leben kämpfen, ist die Gelegenheit günstig.",
+      "see": "The eastern coast of the sea, a row of small towns in Roman red; Philip's colour stands behind the mountains",
+      "facts": [
+        "goldsworthy-philip-limited-war",
+        "polybius-philip-treaty-after-victory"
+      ]
+    },
+    {
+      "id": "koenig-hannibal",
+      "text": "Auch für Hannibal ist dieses Bündnis viel wert. Greift Philipp die Römer in Illyrien an, dann haben sie noch eine Front mehr, und das zu einer Zeit, in der sie ohnehin um ihr Überleben kämpfen. Nach Cannae glauben offenbar auch Könige nicht mehr an Rom.",
+      "see": "A second line of pressure on the map: from the east an arrow points at the Roman towns on the coast",
+      "facts": [
+        "goldsworthy-philip-limited-war",
+        "hoyos-philip-never-asked"
+      ]
+    },
+    {
+      "id": "eid-schwur",
+      "text": "Xenophanes und Hannibal beschwören das Bündnis, und die Karthager in Hannibals Heer schwören mit. Sie rufen Zeus an, Hera und Apollon, die Sonne, den Mond und die Erde, die Flüsse und die Häfen und alle Götter, die über Karthago und über Makedonien herrschen. Als Junge hat Hannibal geschworen, niemals ein Freund der Römer zu sein. Nun schwört er, wessen Freund er sein will.",
+      "see": "An altar in the camp, two groups facing each other, hands raised; behind it, faint, a boy at another altar",
+      "facts": [
+        "treaty-with-philip",
+        "oath-at-the-altar"
+      ]
+    },
+    {
+      "id": "eid-livius",
+      "text": "Aber was haben die beiden mit Rom vor? Bei Livius soll die Stadt am Ende Hannibal und Karthago gehören. Philipp kommt mit einer großen Flotte nach Italien, vielleicht mit zweihundert Schiffen, und hilft, Italien zu unterwerfen. Danach soll es in Griechenland weitergehen, mit einem Krieg für den König.",
+      "see": "Campaign map, drawn as a plan in light: two hundred ships cross the sea, Rome's red goes out, the ships turn back to Greece",
+      "facts": [
+        "livy-philip-treaty-terms"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "eid-polybius",
+      "text": "Polybius aber gibt den Text des Vertrages wieder, und darin steht etwas anderes. Dort kann Hannibal nach dem Sieg mit Rom Frieden schließen. Die Römer dürfen Philipp dann nicht angreifen und müssen eine Reihe von Orten auf seiner Seite des Meeres aufgeben. Und falls sie später doch wieder Krieg anfangen, helfen die beiden einander.",
+      "see": "The same map redrawn: Rome stays red, but smaller; the towns on the eastern coast change colour",
+      "facts": [
+        "polybius-philip-treaty-after-victory",
+        "treaty-with-philip",
+        "goldsworthy-philip-limited-war"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "eid-spur",
+      "text": "Wer so etwas unterschreibt, der rechnet damit, dass es Rom nach dem Krieg noch gibt und dass es noch kämpfen kann. Wahrscheinlich wollte Hannibal die Stadt also gar nicht zerstören, sondern klein halten, mit Verbündeten rings um sie herum.",
+      "see": "Rome small in the middle of Italy, a ring of other colours around it",
+      "facts": [
+        "hoyos-treaty-shows-rome-surviving",
+        "polybius-philip-treaty-after-victory"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "meer-abfahrt",
+      "text": "Noch gilt der Vertrag aber nicht ganz, denn der König muss ihn selbst bestätigen. Hannibal schickt deshalb drei eigene Gesandte mit. An der Küste beim Tempel der Juno liegt ein Schiff versteckt, und mit ihm fahren sie alle zusammen los. Als sie das offene Meer erreicht haben, werden sie von einer römischen Flotte entdeckt.",
+      "see": "A hidden bay below a temple; one ship slips out; far off, a row of sails turns",
+      "facts": [
+        "livy-philips-envoys-caught-at-sea"
+      ]
+    },
+    {
+      "id": "meer-jagd",
+      "text": "Schnelle römische Boote nehmen die Verfolgung auf. Zuerst versuchen Philipps Leute zu fliehen, doch als sie merken, dass die anderen schneller sind, ergeben sie sich. Man bringt sie zum Befehlshaber der Flotte, und der will wissen, wer sie sind, woher sie kommen und wohin sie wollen.",
+      "see": "Chase on open water: small fast boats close in on the single ship; it lowers its sail",
+      "facts": [
+        "livy-philips-envoys-caught-at-sea"
+      ]
+    },
+    {
+      "id": "meer-luege",
+      "text": "Xenophanes versucht es noch einmal mit der Lüge, die schon einmal geholfen hat. König Philipp habe ihn zu den Römern gesandt, und bis zum Prätor Laevinus sei er auch gekommen, nur durch Kampanien habe er es nicht geschafft, weil dort überall Feinde standen. Ein Teil davon ist sogar wahr.",
+      "see": "On the deck of the Roman ship: Xenophanes speaks calmly, his hands open",
+      "facts": [
+        "livy-philips-envoys-caught-at-sea",
+        "livy-xenophanes-fools-the-praetor"
+      ]
+    },
+    {
+      "id": "meer-kleider",
+      "text": "Aber diesmal stehen Hannibals Gesandte neben ihm. Ihre Kleidung und ihr Auftreten machen den Römer misstrauisch, und als er sie etwas fragt, verraten sie sich durch ihre Sprache. Nun nimmt man ihre Begleiter beiseite und jagt ihnen Angst ein. Und dann findet man einen Brief von Hannibal an Philipp und den Vertrag.",
+      "see": "The officer walks past Xenophanes and stops before the three men behind him; then a sealed roll is held up",
+      "facts": [
+        "livy-philips-envoys-caught-at-sea"
+      ]
+    },
+    {
+      "id": "meer-rom",
+      "text": "Alles soll so schnell wie möglich nach Rom. Fünf der schnellsten Schiffe bringen die Gefangenen um fast ganz Italien herum, und jeder Gesandte sitzt auf einem anderen, damit sie sich nicht absprechen können. Der König in Makedonien weiß von alledem nichts.",
+      "see": "Campaign map: five ships round the toe of Italy in a line; in the east Philip's banner, still",
+      "facts": [
+        "livy-philips-envoys-caught-at-sea",
+        "livy-gracchus-reads-the-letters",
+        "livy-philip-loses-a-summer"
+      ]
+    },
+    {
+      "id": "cumae-plan",
+      "text": "Währenddessen geht in Kampanien der Kampf um die Küste weiter. Hannibal lagert auf einem Berg über Capua. Eine Stadt am Meer hätte er sehr gern, aber Neapel hat er nicht bekommen. Seine neuen Verbündeten, die Capuaner, haben es auf die Küstenstadt Cumae abgesehen, die zu Rom hält. Überreden lässt sie sich nicht. Also denken sich die Capuaner eine Falle aus.",
+      "see": "Campaign map: Hannibal's camp on its hill above Capua; on the coast the small red town of Cumae",
+      "facts": [
+        "livy-gracchus-strikes-at-hamae"
+      ]
+    },
+    {
+      "id": "cumae-einladung",
+      "text": "In der Nähe von Cumae feiern die Capuaner ein Opferfest, zu dem ihr ganzer Rat zusammenkommt. Dazu laden sie den ganzen Rat der Stadt ein, um über eine gemeinsame Zukunft zu sprechen. Vor den Römern und den Karthagern müsse sich niemand fürchten, sagen sie, denn ihre eigenen Soldaten werden das Fest beschützen. In Wahrheit liegen vierzehntausend Bewaffnete in der Nähe versteckt.",
+      "see": "A sanctuary decked for a feast; behind a low hill, out of sight, rows of tents",
+      "facts": [
+        "livy-gracchus-strikes-at-hamae",
+        "livy-gracchus-trains-the-volunteers"
+      ]
+    },
+    {
+      "id": "cumae-verrat",
+      "text": "Die Ratsherren von Cumae ahnen die Falle, aber sie sagen nicht ab. So merken die Capuaner nicht, dass man sie durchschaut hat. Sie berichten alles dem römischen Konsul, der bei Liternum sein Lager hat. Er heißt Tiberius Sempronius Gracchus.",
+      "see": "Cumae's gate: friendly farewells to the envoys; at dusk a rider leaves by the other side",
+      "facts": [
+        "livy-gracchus-strikes-at-hamae",
+        "livy-gracchus-trains-the-volunteers"
+      ]
+    },
+    {
+      "id": "gracchus-sklaven",
+      "text": "Gracchus führt ein ungewöhnliches Heer. Viele seiner Soldaten sind Rekruten, und die meisten von ihnen waren vor kurzem noch Sklaven, die sich nach Cannae freiwillig gemeldet haben. Immer wieder lässt er sie üben, den Feldzeichen zu folgen und in der Schlacht ihren Platz zu finden. Und er verbietet allen, einem anderen seine Herkunft vorzuwerfen. Bald ist fast vergessen, wer von ihnen früher ein Sklave war und wer nicht.",
+      "see": "A drill field: lines of men in mixed old armour turn, stumble, turn again; then they turn as one",
+      "facts": [
+        "livy-gracchus-trains-the-volunteers",
+        "livy-slaves-armed-after-cannae"
+      ]
+    },
+    {
+      "id": "gracchus-nacht",
+      "text": "Das Fest wird in der Nacht gefeiert, und darauf baut Gracchus seinen Plan. Er zieht vorher nach Cumae, das nur drei Meilen vom Festplatz entfernt liegt, und stellt Wachen an die Tore, damit niemand etwas verraten kann. Am Nachmittag schickt er seine Soldaten schlafen, und als es dunkel ist, führt er sie schweigend hinaus.",
+      "see": "Night falls over Cumae; the gate opens without a light; a dark column flows out along the road",
+      "facts": [
+        "livy-gracchus-strikes-at-hamae"
+      ]
+    },
+    {
+      "id": "gracchus-angriff",
+      "text": "Um Mitternacht stehen sie vor dem Lager der Capuaner. Deren Anführer hat sich mehr um das Opfer und um seine Falle gekümmert als um Wall und Wachen. Durch alle Tore zugleich dringen die Römer ein. Manche Capuaner überraschen sie im Schlaf, andere kommen gerade ohne Waffen vom Fest zurück. Mehr als zweitausend sterben, und ihr Anführer ist unter ihnen.",
+      "see": "The camp from above, torches at the sanctuary beside it; at every gate at once a dark wedge pushes in",
+      "facts": [
+        "livy-gracchus-strikes-at-hamae"
+      ]
+    },
+    {
+      "id": "gracchus-zurueck",
+      "text": "Gracchus verliert keine hundert Mann. Er zieht sich sofort nach Cumae zurück, weil er Hannibal fürchtet, und er hat recht damit. Als Hannibal von dem Unglück hört, eilt er mit seinen Truppen herbei, denn er erwartet ein Heer von Rekruten und Sklaven, das übermütig die Beute zusammenträgt. Er findet nur noch die Toten.",
+      "see": "The dark column is already on its way back; from the hill another column races down; it stops in an empty camp",
+      "facts": [
+        "livy-gracchus-strikes-at-hamae"
+      ]
+    },
+    {
+      "id": "turm-hannibal",
+      "text": "Am nächsten Tag kommt er mit allem zurück, was man für eine Belagerung braucht. Wenn er schon Neapel nicht hat, dann will er wenigstens Cumae. Gracchus vertraut seinen neuen Soldaten noch nicht ganz, aber er lässt die Stadt nicht im Stich, die ihn um Schutz bittet. Hilfe bekommt er nicht. Der zweite Konsul ist Fabius, und er steht mit seinem Heer hinter dem Fluss Volturnus und wagt nicht, ihn zu überschreiten, weil die Vorzeichen schlecht sind.",
+      "see": "Cumae on its height, a ring of tents growing around it; far off, behind a river, a second Roman army, not moving",
+      "facts": [
+        "livy-gracchus-strikes-at-hamae",
+        "livy-cumae-burns-the-tower"
+      ]
+    },
+    {
+      "id": "turm-bau",
+      "text": "Hannibal lässt einen riesigen hölzernen Turm an die Stadt heranschieben. Gracchus antwortet mit einem eigenen Turm, und weil er ihn oben auf die hohe Mauer baut, überragt er den Turm der Angreifer. Von dort werfen die Verteidiger Steine und Speere, doch Hannibals Turm kommt trotzdem immer näher, bis er direkt an der Mauer steht.",
+      "see": "The wooden tower rolls up the slope; on the wall beams are raised against the sky, higher; stones and spears cross between them",
+      "facts": [
+        "livy-cumae-burns-the-tower"
+      ]
+    },
+    {
+      "id": "turm-feuer",
+      "text": "Jetzt schleudern die Römer auf einmal so viele brennende Fackeln hinüber, wie sie nur können, und der Turm brennt. Die Männer darin stürzen sich in ihrer Angst hinunter. Im selben Augenblick öffnen sich zwei Tore, und die Soldaten, die gestern noch Rekruten waren, treiben Hannibals Leute bis in ihr Lager zurück.",
+      "see": "A shower of torches from the higher tower; the lower one turns into a pillar of fire; two gates open at its foot",
+      "facts": [
+        "livy-cumae-burns-the-tower",
+        "livy-gracchus-trains-the-volunteers"
+      ]
+    },
+    {
+      "id": "turm-abzug",
+      "text": "Etwa tausenddreihundert Karthager fallen, denn mit einem Ausfall hatte keiner von ihnen gerechnet. Am Tag darauf stellt Hannibal sein Heer zur Schlacht auf und hofft, dass der Erfolg den Konsul leichtsinnig macht. Aber Gracchus bleibt hinter der Mauer. Da zieht Hannibal ab, und einen Hafen hat er immer noch nicht.",
+      "see": "Morning: Hannibal's line stands on the field, the gates stay shut; the line folds up and leaves",
+      "facts": [
+        "livy-cumae-burns-the-tower",
+        "livy-gracchus-strikes-at-hamae"
+      ]
+    },
+    {
+      "id": "brief-schiffe",
+      "text": "In diesen Tagen segeln fünf Schiffe an Cumae vorbei. Vom Ufer aus kann niemand erkennen, ob es Freunde sind oder Feinde, und Gracchus schickt ihnen eigene Schiffe entgegen. Es sind die fünf mit den gefangenen Gesandten. So hält auf einmal der Konsul, der eben erst Hannibal abgewehrt hat, dessen Brief an König Philipp in der Hand.",
+      "see": "From the wall of Cumae: five sails; boats go out to them; then the sealed roll in Gracchus' hands",
+      "facts": [
+        "livy-gracchus-reads-the-letters",
+        "livy-cumae-burns-the-tower"
+      ]
+    },
+    {
+      "id": "brief-senat",
+      "text": "Er liest alles, versiegelt es wieder und schickt es nach Rom. Im Senat ist die Sorge groß. Den Krieg gegen Karthago hält die Stadt schon kaum aus, und nun droht noch einer gegen Makedonien. Aber die Senatoren verlieren den Mut nicht. Sofort beraten sie, wie sie den Krieg zu Philipp tragen können, bevor er ihn nach Italien bringt.",
+      "see": "The Senate, a long silence; then hands point at the map: not at Italy's coast but across the sea",
+      "facts": [
+        "livy-gracchus-reads-the-letters",
+        "livy-rome-sends-a-fleet-against-philip"
+      ]
+    },
+    {
+      "id": "brief-flotte",
+      "text": "Im Herbst 215 vor Christus übernimmt Laevinus den Schutz der Küste, derselbe Mann, der den Gesandten so freundlich den Weg gezeigt hatte. Fünfundfünfzig Schiffe sollen die Küste bewachen und herausfinden, was der König vorhat. Bestätigt sich der Verdacht, dann soll er mit ihnen übersetzen und Philipp in seinem eigenen Reich festhalten.",
+      "see": "Campaign map: fifty-five small ships gather at Tarentum and spread along the narrow sea like a bolt",
+      "facts": [
+        "livy-rome-sends-a-fleet-against-philip",
+        "livy-gracchus-reads-the-letters",
+        "livy-xenophanes-fools-the-praetor",
+        "goldsworthy-philip-limited-war"
+      ]
+    },
+    {
+      "id": "brief-koenig",
+      "text": "Philipp erfährt von alledem erst, als eines der Schiffe auf der Fahrt entkommt und zu ihm zurückkehrt. Seine Gesandten sind in römischer Hand, und was sie mit Hannibal vereinbart haben, weiß er nicht. Er muss neue schicken. Diesmal kommen sie hin und auch wieder zurück, doch inzwischen ist der Sommer vorbei. So lange hat ein einziges gefangenes Schiff den Krieg im Osten aufgehalten.",
+      "see": "A lone ship reaches Macedonia; another sets out; over the map the fields turn from gold to brown",
+      "facts": [
+        "livy-philip-loses-a-summer"
+      ]
+    },
+    {
+      "id": "hilfe-mago",
+      "text": "Auch aus Karthago wartet Hannibal auf Hilfe. Dort steht sein Bruder Mago bereit, mit zwölftausend Mann zu Fuß, fünfzehnhundert Reitern, zwanzig Elefanten und sehr viel Silber. Sechzig Kriegsschiffe sollen ihn nach Italien bringen. Doch bevor er ablegt, kommt eine Nachricht aus Spanien. Dort steht es schlecht, und fast alle Völker laufen zu den Römern über.",
+      "see": "The harbour of Carthage: troops, horses, elephants on the quay; then a single small ship runs in from the west",
+      "facts": [
+        "livy-magos-army-sent-to-spain"
+      ]
+    },
+    {
+      "id": "hilfe-spanien",
+      "text": "Italien muss jetzt warten. Mago segelt mit seinem ganzen Heer nach Westen statt nach Norden. Hannibal bekommt nur ein einziges Mal größere Verstärkung aus der Heimat, wohl die viertausend Numidier und die vierzig Elefanten, die der Rat nach Cannae bewilligt hatte. Seine Lücken muss er wahrscheinlich vor allem mit Männern aus Italien füllen.",
+      "see": "Campaign map: the fleet leaves the harbour, its line bends to the west; Italy stays empty",
+      "facts": [
+        "livy-magos-army-sent-to-spain",
+        "hoyos-one-reinforcement",
+        "goldsworthy-bomilcar-in-214",
+        "mago-pours-the-rings",
+        "livy-carthage-votes-reinforcements"
+      ]
+    },
+    {
+      "id": "hilfe-samniten",
+      "text": "Seine neuen Verbündeten verlangen dafür Schutz. Von Nola aus verwüstet Marcellus das Land der Samniten so gründlich, dass sie Gesandte zu Hannibal schicken. Man könnte glauben, sagen sie, Marcellus habe bei Cannae gesiegt und nicht er. Ihre jungen Männer könnten die Heimat verteidigen, aber die dienen alle in Hannibals Heer.",
+      "see": "Burning villages in the hills; envoys with bare heads before Hannibal's tent",
+      "facts": [
+        "livy-samnites-complain-to-hannibal"
+      ]
+    },
+    {
+      "id": "hilfe-nola",
+      "text": "Hannibal zieht noch einmal vor Nola, und noch einmal kommt er nicht hinein, auch wenn umstritten ist, ob Marcellus ihn dabei wirklich geschlagen hat. Zwei Tage danach verlassen ihn zweihundertzweiundsiebzig Reiter aus Numidien und Spanien und gehen zu den Römern über.",
+      "see": "Nola's walls again; a small troop of riders leaves Hannibal's camp at a walk and does not turn back",
+      "facts": [
+        "livy-nola-second-year",
+        "hoyos-nola-victories-roman-tradition"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "fluss-angriff",
+      "text": "Im Jahr 214 schlägt Philipp endlich los. Er will die Römer aus Illyrien vertreiben, und dort halten Städte an der Küste zu ihnen. Mit hundertzwanzig kleinen Schiffen fährt er zuerst einen Fluss hinauf gegen Apollonia. Als das zu lange dauert, überfällt er bei Nacht das schwach befestigte Orikon und nimmt es ein. Laevinus fährt sofort mit seiner Flotte hinüber und holt die Stadt zurück.",
+      "see": "Campaign map, the eastern coast: many small boats push up a river; to the south a town changes colour and, as the red fleet arrives, changes back",
+      "facts": [
+        "livy-philip-flees-half-dressed",
+        "goldsworthy-livy-may-exaggerate-apollonia",
+        "goldsworthy-philip-limited-war"
+      ]
+    },
+    {
+      "id": "fluss-stadt",
+      "text": "Nun bitten auch die Belagerten in Apollonia um Hilfe. Zweitausend ausgewählte Männer setzt Laevinus an der Flussmündung an Land. Weit weg vom Fluss marschieren sie auf einem Weg, den Philipps Leute nicht bewachen, und in der Nacht gelangen sie in die Stadt, ohne dass ein einziger Feind es bemerkt.",
+      "see": "Night: a thin line leaves the river and makes a wide curve through the dark to the back gate of the town",
+      "facts": [
+        "livy-philip-flees-half-dressed"
+      ]
+    },
+    {
+      "id": "fluss-ruhe",
+      "text": "Einen Tag lang bleiben sie still. Ihr Befehlshaber mustert die jungen Männer und die Waffen der Stadt, und seine Späher sehen sich das Lager des Königs an. Philipp ahnt nicht, dass die Römer da sind.",
+      "see": "Daylight, quiet streets full of sitting soldiers; beyond the wall Philip's wide camp, its gate open",
+      "facts": [
+        "livy-philip-flees-half-dressed"
+      ]
+    },
+    {
+      "id": "fluss-lager",
+      "text": "In der nächsten Nacht verlassen sie lautlos die Stadt. Das Lager steht offen, und kaum jemand passt auf. Tausend Männer sind schon hinter dem Wall, bevor irgendjemand sie bemerkt, und hätten sie nicht angefangen zu töten, so heißt es, dann wären sie bis zum Zelt des Königs gekommen. Erst als am Tor die Ersten sterben, wacht das Lager auf.",
+      "see": "The camp asleep; a dark stream runs in at the gate and spreads between the tents; then the first torch flares",
+      "facts": [
+        "livy-philip-flees-half-dressed"
+      ]
+    },
+    {
+      "id": "fluss-koenig",
+      "text": "Dann bricht Panik aus. Niemand greift zur Waffe, und auch der König rennt so, wie er aus dem Schlaf gefahren ist, fast nackt durch die Nacht zum Fluss und zu seinen Schiffen. Hinter ihm drängt die Menge nach. Fast dreitausend seiner Männer werden getötet oder gefangen.",
+      "see": "A half-dressed man runs between the tents to the dark water; behind him the crowd",
+      "facts": [
+        "livy-philip-flees-half-dressed"
+      ]
+    },
+    {
+      "id": "fluss-feuer",
+      "text": "Auf den Schiffen ist er in Sicherheit, aber er kommt mit ihnen nicht mehr weg, denn Laevinus sperrt mit seiner Flotte die Mündung. Eine Schlacht traut Philipp sich nicht zu, weder auf dem Wasser noch an Land. Er lässt die Schiffe ans Ufer ziehen und verbrennen. Dann geht er mit einem Heer, das zum großen Teil keine Waffen mehr hat, zu Fuß nach Hause.",
+      "see": "The river mouth closed by a row of red ships; upstream a long line of fires on the bank; a column without spears walks into the mountains",
+      "facts": [
+        "livy-philip-burns-his-ships"
+      ]
+    },
+    {
+      "id": "fluss-bilanz",
+      "text": "Vielleicht war der römische Erfolg kleiner, als Livius ihn schildert, aber Philipps Angriff ist gescheitert. Laevinus bleibt mit seiner Flotte an der Küste. Hannibal hat den König nie um Hilfe gebeten, und so bleibt der große Vertrag ohne Folgen. Makedonien wird in späteren Jahren trotzdem teuer dafür bezahlen.",
+      "see": "Campaign map: the red fleet lies along the eastern coast; the planned route across the sea, drawn in light, goes out",
+      "facts": [
+        "goldsworthy-livy-may-exaggerate-apollonia",
+        "livy-philip-burns-his-ships",
+        "hoyos-philip-never-asked"
+      ]
+    },
+    {
+      "id": "hieron-treue",
+      "text": "Währenddessen ändert sich noch an einem anderen Ort alles für Rom. Auf Sizilien, in Syrakus, liegt König Hieron im Sterben. Er ist fast neunzig Jahre alt, und fünfzig Jahre lang hat er zu Rom gehalten. Nach der Niederlage am Trasimenischen See schickte er Getreide, Bogenschützen und eine goldene Siegesgöttin.",
+      "see": "Campaign map: from the eastern sea down to Sicily; a great harbour city; in a palace an old man in bed",
+      "facts": [
+        "livy-hiero-asks-for-loyalty",
+        "livy-hiero-sends-help-216"
+      ]
+    },
+    {
+      "id": "hieron-enkel",
+      "text": "Auf dem Sterbebett bittet er die Vormünder seines Enkels, dieses Bündnis nicht zu brechen. Dann stirbt er, und der neue König wird dem Volk gezeigt. Er ist ungefähr fünfzehn Jahre alt. Ein paar bestellte Leute jubeln, und alle anderen haben Angst, als hätten sie ihren Vater verloren. Er heißt Hieronymus. Schon bald schickt er Gesandte zu Hannibal, und mit ihnen kommen zwei Brüder zurück, die in Hannibals Heer gedient haben.",
+      "see": "A square full of silent people; a few cheer; on the steps a boy in new robes",
+      "facts": [
+        "livy-hiero-asks-for-loyalty",
+        "livy-hieronymus-joins-hannibal",
+        "polybius-hippocrates-and-epicydes"
+      ]
+    }
+  ]
+}
