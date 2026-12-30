@@ -27,7 +27,7 @@
 | 15 | [Germany in train minutes](#15-germany-in-train-minutes) | Datasets | M | Low | New, needs 2 |
 | 16 | [Can that be true?](#16-can-that-be-true) | New series | L | Medium | New, needs 1 |
 | 17 | [The drowned land](#17-the-drowned-land) | New series | L | Medium | New |
-| 18 | [Troops worked out man by man](#18-troops-worked-out-man-by-man) | Animation | M to L | Medium | **Tested** 30 Dec 2026, waits for the owner |
+| 18 | [Troops worked out man by man](#18-troops-worked-out-man-by-man) | Animation | M to L | Medium | **Picked** 30 Dec 2026, issue #835; other weapons and horse are explored further |
 | 19 | [Hannibal as an animated figure](#19-hannibal-as-an-animated-figure) | Animation | M | High | **Dropped** 30 Dec 2026 |
 
 ## Tested
@@ -73,6 +73,7 @@
 
 - **In one sentence:** each man has his own weight, feet, opponent and fear, and the scene's order still says who breaks, when, and how many fall.
 - **Asked by the owner** on 30 December 2026 ([#820](https://github.com/ChrisKre/hannibal-studio/issues/820)): troops clump, are too static, fight monotonously, break physical law and are hard to keep together, on the campaign map and in battle.
+- **The owner's answer,** 30 December 2026: build it ([#835](https://github.com/ChrisKre/hannibal-studio/issues/835)), and explore horse against foot and other weapons in the lab as well.
 - **The cause found:** a fight is worked out by squares of four men (`src/scene/battle.ts`), and the men are hung on them afterwards (`src/scene/men.ts`, `src/web/troops.ts`). So men have no room of their own, legs swing by a formula and not by the ground, and a blow meets nobody.
 - **How the trial works:** five layers, in fixed steps from one number, so the same order gives the same fight. The captain (waits for those behind, wheels no faster than the outer file walks), the man (aims at where his place will be, looks ahead, limited force), the feet (stay where they are put), the blows (a giver and a taker; one shared front line that bends), fear (runs from man to man from the second the order names).
 - **Measured,** 576 men, 48 seconds, the same order through both:
