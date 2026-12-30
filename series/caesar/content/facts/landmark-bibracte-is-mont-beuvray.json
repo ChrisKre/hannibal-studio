@@ -1,0 +1,14 @@
+{
+  "claim": "The notes of the Landmark edition identify Bibracte with today’s Mont-Beuvray, a high and well-fortified hill, and call it perhaps the capital of the Aedui",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p19"
+    }
+  ],
+  "status": "compared",
+  "hook": "The town that was to feed Caesar’s army stood on a high, well-fortified hill",
+  "compared": {
+    "hash": "9847573e700ed2a54eb7333bb292a06c45ae4169ff00ccd644af8881e6d95cdb"
+  }
+}

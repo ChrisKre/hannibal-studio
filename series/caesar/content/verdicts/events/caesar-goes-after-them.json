@@ -1,8 +1,8 @@
 {
   "event": "caesar-goes-after-them",
-  "hash": "6e86ed15cb71dcb5e1573fb00a34925c6746a2146c632fb7d727b57069e2a8f0",
+  "hash": "bfdb024c09a96979a84e0211ea23d06b586f69666e13930a45d15e76f221c972",
   "verdict": "supported",
-  "reason": "1.10 [3]-[4] gives Labienus left at the fortification, the five legions and the march out of the province across the Rhone; 1.11 [2]-[5] gives the Aedui asking for help and Caesar deciding not to wait. The year 58 is marked guessed and is not contradicted.",
+  "reason": "Caesar 1.10 has him leave Labienus in charge, bring five legions and march beyond the province; 1.11 has the Aedui ask for help. The guessed year 58 follows from the consuls in 1.6 and is not contradicted.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

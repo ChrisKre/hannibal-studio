@@ -1,0 +1,14 @@
+{
+  "claim": "The notes of the Landmark edition say that finds in the ground confirm the burning only in part: some places of the Helvetii, though only a few, can be shown to have been destroyed before they set out, and part of the rebuilding afterwards can be shown too",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p26"
+    }
+  ],
+  "status": "compared",
+  "hook": "The fires Caesar writes about have been traced only in a few places",
+  "compared": {
+    "hash": "e0ceab19feac365cc2133337eb493ec410db6d241bae3e4ccfb723d25a577e2e"
+  }
+}

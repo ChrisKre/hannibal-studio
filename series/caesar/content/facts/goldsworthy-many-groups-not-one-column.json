@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says the Helvetii should not be pictured as one ordered column but as many separate groups spread over the land, which bunched together only where the way grew narrow",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p214"
+    }
+  ],
+  "status": "compared",
+  "hook": "What a people on the move looks like: not a line on a map but a wide, loose stream",
+  "compared": {
+    "hash": "623ab061e6d2a7b2a1e8090302c73f5d9e19157d7ba6618df453b9aeb0a24ba2"
+  }
+}

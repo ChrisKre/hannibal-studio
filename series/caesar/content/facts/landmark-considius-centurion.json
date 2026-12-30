@@ -1,0 +1,17 @@
+{
+  "claim": "The notes of the Landmark edition take Publius Considius to have been presumably one of the highest-ranking centurions of Caesar’s army",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p19"
+    }
+  ],
+  "status": "compared",
+  "hook": "Caesar names the man but not his rank",
+  "disputed_by": [
+    "goldsworthy-considius-tribune-or-prefect"
+  ],
+  "compared": {
+    "hash": "f585d185fafd001277bc5e412cedd8f1f4ac6ea4940fac5ce28b7ef04fa71c38"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "goldsworthy-many-groups-not-one-column",
+  "hash": "67cae3638ce0fe14f7025efd5d7e22f3d28245eb063c4716d1f17269b6304b27",
+  "verdict": "supported",
+  "reason": "p214 rejects the picture of a single ordered column and describes separate groups spread over the land that closed up only at narrow places.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

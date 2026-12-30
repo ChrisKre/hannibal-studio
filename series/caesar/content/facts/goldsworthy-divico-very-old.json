@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy notes that Caesar names as head of the embassy the same Divico who had led the Helvetii in war in 107 BC, and that he must have been very old by then",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p214"
+    }
+  ],
+  "status": "compared",
+  "hook": "The man who once beat a Roman army stands before Caesar as an old man",
+  "compared": {
+    "hash": "d06c5b82e6de61e7e80d9cba834f90641ee894be2a7b7558800c6f7ec75e1fb6"
+  }
+}
