@@ -1,6 +1,6 @@
 {
   "script": "sagunt-b",
-  "hash": "f929bec733d7fa4ff030ad89bfaed6de600f67dc7c02a43dcb6112b36a55ab13",
+  "hash": "fcbfb873437e39fc748bd0812fba8e73930ef39ad18fa204c3e9328b77b6cba1",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -644,9 +644,16 @@
     {
       "beat": "rat-antwort",
       "n": 4,
-      "text": "Die Belagerung geht weiter.",
+      "text": "Ob es diesen Streit im Rat je gab, ist allerdings zweifelhaft.",
       "verdict": "supported",
-      "reason": "Livy 21.11 [3]-[6]"
+      "reason": "Lazenby p26: must be regarded with suspicion"
+    },
+    {
+      "beat": "rat-antwort",
+      "n": 5,
+      "text": "Die Belagerung jedenfalls geht weiter.",
+      "verdict": "supported",
+      "reason": "Livy 21.11 [3]-[12]"
     },
     {
       "beat": "kleiner-nacht",

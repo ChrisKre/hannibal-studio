@@ -1,6 +1,6 @@
 {
   "script": "cannae-b",
-  "hash": "83a40ddc9942061c3fd0e4f3067fda91e08a1e14429c9f4ee3d8f832c42b4031",
+  "hash": "92ff3c0c54ffef66dd176229d3433aecff7cabd61986ee6ad5535f8a662a303a",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -154,9 +154,9 @@
     {
       "beat": "streit-konsuln",
       "n": 1,
-      "text": "Geführt wird das römische Heer von zwei Konsuln, und sie sind sich nicht einig.",
+      "text": "Geführt wird das römische Heer von zwei Konsuln, und bei Polybius sind sie sich nicht einig.",
       "verdict": "supported",
-      "reason": "Polybius 3.110"
+      "reason": "Polybius 3.110, attributed to him"
     },
     {
       "beat": "streit-konsuln",
@@ -170,21 +170,28 @@
       "n": 3,
       "text": "Gaius Terentius Varro ist ein Aufsteiger.",
       "verdict": "supported",
-      "reason": "Goldsworthy p199 a new man"
+      "reason": "Goldsworthy p199"
     },
     {
       "beat": "streit-konsuln",
       "n": 4,
       "text": "Weil Paullus einflussreiche Nachkommen hat und Varro nicht, wird man später vor allem Varro die Schuld an diesem Feldzug geben.",
       "verdict": "supported",
-      "reason": "Goldsworthy p199 scapegoat"
+      "reason": "Goldsworthy p199, Lazenby p75"
     },
     {
       "beat": "streit-konsuln",
       "n": 5,
-      "text": "Dabei hat auch er gute Gründe.",
+      "text": "Vielleicht waren sich die beiden in Wahrheit sogar weitgehend einig.",
       "verdict": "supported",
-      "reason": "Goldsworthy p202"
+      "reason": "Lazenby p75 and p77, marked with 'vielleicht'"
+    },
+    {
+      "beat": "streit-konsuln",
+      "n": 6,
+      "text": "Und wer jetzt kämpfen will, der hat gute Gründe.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p202: food, danger of withdrawing, morale"
     },
     {
       "beat": "streit-paullus",

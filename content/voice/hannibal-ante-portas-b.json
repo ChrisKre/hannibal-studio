@@ -191,9 +191,9 @@
     },
     {
       "id": "rennen-hannibal",
-      "text": "Hannibal zieht, so erzählt es Livius, zur selben Zeit auf der Via Latina heran, und er lässt sich unterwegs Zeit zum Plündern, hier einen Tag und dort zwei. Am Fluss Liris haben die Leute von Fregellae die Brücke abgebrochen, um ihn aufzuhalten, und dafür verwüstet er ihr Land besonders schwer. Von hier kommt der Bote, der Rom in Schrecken versetzt.",
-      "spoken": "Hannibal zieht, so erzählt es Livius, zur selben Zeit auf der Via Latina heran, und er lässt sich unterwegs Zeit zum Plündern, hier einen Tag und dort zwei. Am Fluss Liris haben die Leute von Fregellae die Brücke abgebrochen, um ihn aufzuhalten, und dafür verwüstet er ihr Land besonders schwer. Von hier kommt der Bote, der Rom in Schrecken versetzt.",
-      "seconds": 17.077
+      "text": "Hannibal zieht, so erzählt es Livius, zur selben Zeit auf der Via Latina heran, und er lässt sich unterwegs Zeit zum Plündern, hier einen Tag und dort zwei. Am Fluss Liris haben die Leute von Fregellae die Brücke abgebrochen, um ihn aufzuhalten, und dafür verwüstet er ihr Land besonders schwer. Von hier kommt der Bote, der Rom in Schrecken versetzt. Wahrscheinlicher ist aber der Umweg durch das Land der Samniten, auf dem Hannibal sein Ziel viel länger verbergen konnte.",
+      "spoken": "Hannibal zieht, so erzählt es Livius, zur selben Zeit auf der Via Latina heran, und er lässt sich unterwegs Zeit zum Plündern, hier einen Tag und dort zwei. Am Fluss Liris haben die Leute von Fregellae die Brücke abgebrochen, um ihn aufzuhalten, und dafür verwüstet er ihr Land besonders schwer. Von hier kommt der Bote, der Rom in Schrecken versetzt. Wahrscheinlicher ist aber der Umweg durch das Land der Samniten, auf dem Hannibal sein Ziel viel länger verbergen konnte.",
+      "seconds": 22.765
     },
     {
       "id": "rom-wachen",
@@ -209,9 +209,9 @@
     },
     {
       "id": "rom-fulvius",
-      "text": "Doch jetzt zieht auch Fulvius ein. Er führt seine Soldaten quer durch Rom und schlägt auf der anderen Seite sein Lager auf, zwischen dem Esquilinischen und dem Collinischen Tor.",
-      "spoken": "Doch jetzt zieht auch Fulvius ein. Er führt seine Soldaten quer durch Rom und schlägt auf der anderen Seite sein Lager auf, zwischen dem Esquilinischen und dem Collinischen Tor.",
-      "seconds": 8.882
+      "text": "Doch jetzt zieht auch Fulvius ein, jedenfalls bei Livius, der ihn vielleicht mit einem Konsul verwechselt, der ebenfalls Fulvius heißt. Er führt seine Soldaten quer durch Rom und schlägt auf der anderen Seite sein Lager auf, zwischen dem Esquilinischen und dem Collinischen Tor.",
+      "spoken": "Doch jetzt zieht auch Fulvius ein, jedenfalls bei Livius, der ihn vielleicht mit einem Konsul verwechselt, der ebenfalls Fulvius heißt. Er führt seine Soldaten quer durch Rom und schlägt auf der anderen Seite sein Lager auf, zwischen dem Esquilinischen und dem Collinischen Tor.",
+      "seconds": 13.691
     },
     {
       "id": "tor-ritt",

@@ -133,12 +133,14 @@
     },
     {
       "id": "scipio-beschluss",
-      "text": "Der Senat ist verärgert, weil Scipio ihm mit dem Volk droht. Trotzdem findet sich ein Mittelweg. Scipio bekommt Sizilien und dreißig Kriegsschiffe, und wenn es dem Staat nützt, darf er nach Afrika übersetzen. Soldaten ausheben darf er nicht, sondern nur mitnehmen, wer freiwillig kommt.",
+      "text": "Der Senat ist verärgert, weil es heißt, dass Scipio sonst das Volk entscheiden lässt. Trotzdem findet sich ein Mittelweg. Scipio bekommt Sizilien und dreißig Kriegsschiffe, und wenn es dem Staat nützt, darf er nach Afrika übersetzen. Soldaten ausheben darf er nicht, sondern nur mitnehmen, wer freiwillig kommt. So erzählt es Livius, und vielleicht macht er den Senat dabei geiziger, als er war.",
       "see": "Hands go up, not all of them; a small stack of ships is pushed across the table; the place for soldiers stays empty",
       "facts": [
         "livy-scipio-gets-sicily-with-leave-to-cross",
-        "livy-etruscan-towns-equip-the-fleet"
-      ]
+        "livy-etruscan-towns-equip-the-fleet",
+        "lazenby-senate-not-so-grudging"
+      ],
+      "says_disputed": true
     },
     {
       "id": "flotte-holz",

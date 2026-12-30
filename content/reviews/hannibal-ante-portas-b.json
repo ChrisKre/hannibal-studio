@@ -1,6 +1,6 @@
 {
   "script": "hannibal-ante-portas-b",
-  "hash": "66b4f4472ec7774e2b2d7d87918eeec433968868a8d94c17b4d23f9a7158dc03",
+  "hash": "783d213375f5fff1f3bc4f0ec822c7f85a1a2403412873c83735438cb4f97fb3",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -723,21 +723,28 @@
       "n": 1,
       "text": "Hannibal zieht, so erzählt es Livius, zur selben Zeit auf der Via Latina heran, und er lässt sich unterwegs Zeit zum Plündern, hier einen Tag und dort zwei.",
       "verdict": "supported",
-      "reason": "supported in the second check, no objection"
+      "reason": "Livy 26.9 [2], [4]-[5]"
     },
     {
       "beat": "rennen-hannibal",
       "n": 2,
       "text": "Am Fluss Liris haben die Leute von Fregellae die Brücke abgebrochen, um ihn aufzuhalten, und dafür verwüstet er ihr Land besonders schwer.",
       "verdict": "supported",
-      "reason": "supported in the second check, no objection"
+      "reason": "Livy 26.9 [3], [11]"
     },
     {
       "beat": "rennen-hannibal",
       "n": 3,
       "text": "Von hier kommt der Bote, der Rom in Schrecken versetzt.",
       "verdict": "supported",
-      "reason": "supported in the second check, no objection"
+      "reason": "Livy 26.9 [6]"
+    },
+    {
+      "beat": "rennen-hannibal",
+      "n": 4,
+      "text": "Wahrscheinlicher ist aber der Umweg durch das Land der Samniten, auf dem Hannibal sein Ziel viel länger verbergen konnte.",
+      "verdict": "supported",
+      "reason": "Lazenby p121-122"
     },
     {
       "beat": "rom-wachen",
@@ -784,9 +791,9 @@
     {
       "beat": "rom-fulvius",
       "n": 1,
-      "text": "Doch jetzt zieht auch Fulvius ein.",
+      "text": "Doch jetzt zieht auch Fulvius ein, jedenfalls bei Livius, der ihn vielleicht mit einem Konsul verwechselt, der ebenfalls Fulvius heißt.",
       "verdict": "supported",
-      "reason": "Livy 26.10 [1]"
+      "reason": "Livy 26.10 [1], Lazenby p123"
     },
     {
       "beat": "rom-fulvius",

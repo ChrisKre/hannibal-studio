@@ -332,13 +332,15 @@
     },
     {
       "id": "folge-zahl",
-      "text": "Etwa fünfzehntausend Römer sind tot, darunter der Konsul, und bei Polybius sind noch mehr gefangen. Hannibal hat nach Polybius fünfzehnhundert Männer verloren und nach Livius zweitausendfünfhundert.",
+      "text": "Etwa fünfzehntausend Römer sind tot, darunter der Konsul. Polybius zählt sogar noch mehr Gefangene, doch das ist wohl zu hoch, denn Flaminius hatte wahrscheinlich nur etwa fünfundzwanzigtausend Mann. Hannibal hat nach Polybius fünfzehnhundert Männer verloren und nach Livius zweitausendfünfhundert.",
       "see": "The squares: a whole red field goes dark; on the green side only a few",
       "facts": [
         "livy-trasimene-losses",
         "trasimene-hannibal-losses",
         "polybius-six-thousand-surrender",
-        "trasimene-ambush"
+        "trasimene-ambush",
+        "lazenby-trasimene-prisoners-too-high",
+        "lazenby-flaminius-25000-men"
       ],
       "says_disputed": true
     },
