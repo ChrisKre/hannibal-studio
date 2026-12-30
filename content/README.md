@@ -33,6 +33,7 @@ One line per folder, in the order an episode is made ([workflow](../docs/workflo
 | Folder | What it is | Written by |
 |---|---|---|
 | `reviews/` | The fact-checker's judgement on each sentence | `npm run review` only |
+| `listening.json` | Per episode, the page where you hear its script | Whoever publishes that page |
 | `voice/` | The length of each spoken beat; `voice.json` is the chosen voice | `npm run voice` |
 | `pronunciation.json` | How names are said | Screenwriter |
 | `music/` | Music per part, with its takes | `npm run sound` |
