@@ -1,0 +1,319 @@
+{
+  "script": "zama-a",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats zama-a, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/zama-a/ (outside git).",
+  "beats": [
+    {
+      "id": "auftakt-stille",
+      "text": "Zwei Männer gehen zwischen zwei Heeren aufeinander zu. Ihre Reiter haben sie zurückgelassen, jeder hat nur einen Dolmetscher bei sich. Der eine ist Hannibal, der andere Scipio, und seit fast siebzehn Jahren führen ihre Städte Krieg. Dann stehen sie voreinander, und eine Weile sagt keiner ein Wort.",
+      "spoken": "Zwei Männer gehen zwischen zwei Heeren aufeinander zu. Ihre Reiter haben sie zurückgelassen, jeder hat nur einen Dolmetscher bei sich. Der eine ist Hannibal, der andere Scipio, und seit fast siebzehn Jahren führen ihre Städte Krieg. Dann stehen sie voreinander, und eine Weile sagt keiner ein Wort.",
+      "seconds": 14.524
+    },
+    {
+      "id": "auftakt-einsatz",
+      "text": "Hinter jedem von ihnen lagert ein Heer, und morgen kämpfen die einen um ihr Überleben und die anderen um die Herrschaft über die Welt. Hannibal bricht das Schweigen, denn er ist gekommen, um diese Schlacht zu verhindern.",
+      "spoken": "Hinter jedem von ihnen lagert ein Heer, und morgen kämpfen die einen um ihr Überleben und die anderen um die Herrschaft über die Welt. Hannibal bricht das Schweigen, denn er ist gekommen, um diese Schlacht zu verhindern.",
+      "seconds": 10.588
+    },
+    {
+      "id": "titel",
+      "text": "Folge achtundzwanzig: Zama.",
+      "spoken": "Folge achtundzwanzig: Zama.",
+      "seconds": 2.067
+    },
+    {
+      "id": "bruch-sturm",
+      "text": "Sieben oder acht Monate zuvor hatte noch eine Waffenruhe gegolten. Zweihundert römische Frachter waren mit Verpflegung für Scipios Heer unterwegs, als der Wind umschlug und sie auseinandertrieb. Die meisten strandeten an einer Insel vor Karthago, andere direkt gegenüber der Stadt, und die Mannschaften ließen sie im Stich.",
+      "spoken": "Sieben oder acht Monate zuvor hatte noch eine Waffenruhe gegolten. Zweihundert römische Frachter waren mit Verpflegung für Scipios Heer unterwegs, als der Wind umschlug und sie auseinandertrieb. Die meisten strandeten an einer Insel vor Karthago, andere direkt gegenüber der Stadt, und die Mannschaften ließen sie im Stich.",
+      "seconds": 16.04
+    },
+    {
+      "id": "bruch-volk",
+      "text": "In Karthago hungerte man, und dort draußen lagen Schiffe voller Lebensmittel. Die Menschen liefen auf dem Marktplatz zusammen und schrien vor dem Rathaus, dass man sich so eine Beute nicht entgehen lassen darf. Einige erinnerten an die Waffenruhe, aber am Ende fuhren fünfzig Schiffe hinaus und schleppten die Frachter in den Hafen.",
+      "spoken": "In Karthago hungerte man, und dort draußen lagen Schiffe voller Lebensmittel. Die Menschen liefen auf dem Marktplatz zusammen und schrien vor dem Rathaus, dass man sich so eine Beute nicht entgehen lassen darf. Einige erinnerten an die Waffenruhe, aber am Ende fuhren fünfzig Schiffe hinaus und schleppten die Frachter in den Hafen.",
+      "seconds": 15.947
+    },
+    {
+      "id": "bruch-gesandte",
+      "text": "Scipio schickt drei Gesandte, doch eine Antwort bekommen sie nicht. Auf dem Rückweg, das römische Lager ist schon zu sehen, greifen drei karthagische Kriegsschiffe das Schiff der Gesandten an. Die Römer rudern es mit voller Kraft auf den Strand, und die Gesandten kommen mit dem Leben davon.",
+      "spoken": "Scipio schickt drei Gesandte, doch eine Antwort bekommen sie nicht. Auf dem Rückweg, das römische Lager ist schon zu sehen, greifen drei karthagische Kriegsschiffe das Schiff der Gesandten an. Die Römer rudern es mit voller Kraft auf den Strand, und die Gesandten kommen mit dem Leben davon.",
+      "seconds": 14.25
+    },
+    {
+      "id": "bruch-hoffnung",
+      "text": "Einen Grund für diesen Mut gibt es. Die meisten Mächtigen der Stadt finden den Frieden zu hart, und vor allem haben sie wieder Hoffnung. Hannibal steht mit seinem Heer im Land, und sie glauben, dass sie mit ihm noch gewinnen können.",
+      "spoken": "Einen Grund für diesen Mut gibt es. Die meisten Mächtigen der Stadt finden den Frieden zu hart, und vor allem haben sie wieder Hoffnung. Hannibal steht mit seinem Heer im Land, und sie glauben, dass sie mit ihm noch gewinnen können.",
+      "seconds": 9.686
+    },
+    {
+      "id": "bruch-antwort",
+      "text": "Scipio bekommt eine Gelegenheit zur Rache geschenkt. Ausgerechnet jetzt kehren Karthagos eigene Gesandte aus Rom zurück, und ihr Schiff legt im römischen Hafen an. Sie rechnen mit dem Schlimmsten, doch Scipio lässt sie höflich nach Hause bringen, denn für ihn zählt nicht, was Karthago verdient hat, sondern was sich für Römer gehört.",
+      "spoken": "Scipio bekommt eine Gelegenheit zur Rache geschenkt. Ausgerechnet jetzt kehren Karthagos eigene Gesandte aus Rom zurück, und ihr Schiff legt im römischen Hafen an. Sie rechnen mit dem Schlimmsten, doch Scipio lässt sie höflich nach Hause bringen, denn für ihn zählt nicht, was Karthago verdient hat, sondern was sich für Römer gehört.",
+      "seconds": 16.013
+    },
+    {
+      "id": "bruch-staedte",
+      "text": "Mit Karthagos Land hat er keine Nachsicht, er zieht von Stadt zu Stadt, und auch wer sich ergeben will, wird nicht mehr verschont. Er nimmt jede mit Gewalt und verkauft die Einwohner in die Sklaverei. Vielleicht will er damit auch den Mann herauslocken, der bisher nur zusieht.",
+      "spoken": "Mit Karthagos Land hat er keine Nachsicht, er zieht von Stadt zu Stadt, und auch wer sich ergeben will, wird nicht mehr verschont. Er nimmt jede mit Gewalt und verkauft die Einwohner in die Sklaverei. Vielleicht will er damit auch den Mann herauslocken, der bisher nur zusieht.",
+      "seconds": 12.981
+    },
+    {
+      "id": "reiter-frage",
+      "text": "Hannibal wartet bei Hadrumetum, und ihm fehlen Reiter. Bei Cannae waren sie es, die den Römern in den Rücken fielen. Seine Pferde aber soll er in Italien getötet haben, und solange er keine neuen hat, ist er gegen Scipio im Nachteil.",
+      "spoken": "Hannibal wartet bei Hadrumetum, und ihm fehlen Reiter. Bei Cannae waren sie es, die den Römern in den Rücken fielen. Seine Pferde aber soll er in Italien getötet haben, und solange er keine neuen hat, ist er gegen Scipio im Nachteil.",
+      "seconds": 12.047
+    },
+    {
+      "id": "reiter-absage",
+      "text": "Sie flehen ihn an, endlich eine Schlacht zu schlagen, bevor ihr ganzes Land verwüstet ist, und er lässt ihnen ausrichten, dass sie sich um andere Dinge kümmern sollen. Den Zeitpunkt für den Kampf sucht er selbst aus.",
+      "spoken": "Sie flehen ihn an, endlich eine Schlacht zu schlagen, bevor ihr ganzes Land verwüstet ist, und er lässt ihnen ausrichten, dass sie sich um andere Dinge kümmern sollen. Den Zeitpunkt für den Kampf sucht er selbst aus.",
+      "seconds": 9.982
+    },
+    {
+      "id": "reiter-tychaeus",
+      "text": "Stattdessen wendet er sich an einen numidischen Fürsten namens Tychaeus, einen Freund des Syphax. Dessen Reiter gelten als die besten in Afrika. Wenn die Römer gewinnen, warnt er ihn, dann wird Masinissa keinen anderen Fürsten neben sich dulden, und dann ist auch Tychaeus in Lebensgefahr. Das wirkt, und Tychaeus kommt mit zweitausend Mann.",
+      "spoken": "Stattdessen wendet er sich an einen numidischen Fürsten namens Tychaeus, einen Freund des Syphax. Dessen Reiter gelten als die besten in Afrika. Wenn die Römer gewinnen, warnt er ihn, dann wird Masinissa keinen anderen Fürsten neben sich dulden, und dann ist auch Tychaeus in Lebensgefahr. Das wirkt, und Tychaeus kommt mit zweitausend Mann.",
+      "seconds": 17.386
+    },
+    {
+      "id": "reiter-luecke",
+      "text": "Und Scipio hat zur selben Zeit fast dieselbe Sorge. Masinissa ist nicht bei ihm, sondern unterwirft gerade das Reich des Syphax. Einen Boten nach dem anderen schickt Scipio zu ihm. Er steht tief im Land des Feindes und wartet auf seine Reiter.",
+      "spoken": "Und Scipio hat zur selben Zeit fast dieselbe Sorge. Masinissa ist nicht bei ihm, sondern unterwirft gerade das Reich des Syphax. Einen Boten nach dem anderen schickt Scipio zu ihm. Er steht tief im Land des Feindes und wartet auf seine Reiter.",
+      "seconds": 12.535
+    },
+    {
+      "id": "reiter-verpasst",
+      "text": "Wenn Hannibal in diesen Tagen angegriffen hätte, wäre eine Katastrophe für die Römer viel wahrscheinlicher gewesen. Doch er wartet noch, und im Herbst bricht er dann auf und lagert bei Zama, fünf Tagesmärsche von Karthago entfernt.",
+      "spoken": "Wenn Hannibal in diesen Tagen angegriffen hätte, wäre eine Katastrophe für die Römer viel wahrscheinlicher gewesen. Doch er wartet noch, und im Herbst bricht er dann auf und lagert bei Zama, fünf Tagesmärsche von Karthago entfernt.",
+      "seconds": 11.399
+    },
+    {
+      "id": "spaeher-fang",
+      "text": "Von dort schickt er Späher los, die herausfinden sollen, wo die Römer stehen und wie stark sie sind. Sie werden gefangen und vor Scipio geführt, und auf Spione wartet gewöhnlich eine Strafe.",
+      "spoken": "Von dort schickt er Späher los, die herausfinden sollen, wo die Römer stehen und wie stark sie sind. Sie werden gefangen und vor Scipio geführt, und auf Spione wartet gewöhnlich eine Strafe.",
+      "seconds": 9.993
+    },
+    {
+      "id": "spaeher-rundgang",
+      "text": "Scipio aber lässt einen Offizier kommen, der ihnen das ganze Lager zeigen soll. Danach fragt er sie, ob sie auch alles gesehen haben. Er gibt ihnen Proviant und eine Begleitung und schickt sie zu Hannibal zurück, dem sie nichts verschweigen sollen.",
+      "spoken": "Scipio aber lässt einen Offizier kommen, der ihnen das ganze Lager zeigen soll. Danach fragt er sie, ob sie auch alles gesehen haben. Er gibt ihnen Proviant und eine Begleitung und schickt sie zu Hannibal zurück, dem sie nichts verschweigen sollen.",
+      "seconds": 11.941
+    },
+    {
+      "id": "spaeher-trick",
+      "text": "Das sieht aus wie der Hochmut eines Mannes, der sich seiner Sache sicher ist, aber wahrscheinlich steckt mehr dahinter. Bei Polybius können die Späher noch keine numidischen Reiter gesehen haben. Erst kurz danach reitet Masinissa ins Lager, mit viertausend Reitern und sechstausend Mann zu Fuß.",
+      "spoken": "Das sieht aus wie der Hochmut eines Mannes, der sich seiner Sache sicher ist, aber wahrscheinlich steckt mehr dahinter. Bei Polybius können die Späher noch keine numidischen Reiter gesehen haben. Erst kurz danach reitet Masinissa ins Lager, mit viertausend Reitern und sechstausend Mann zu Fuß.",
+      "seconds": 14.753
+    },
+    {
+      "id": "spaeher-livius",
+      "text": "Livius erzählt es umgekehrt, denn bei ihm ist Masinissa gerade angekommen, und die Späher bringen genau diese schlechte Nachricht mit. In beiden Fassungen aber bittet Hannibal danach um ein Treffen. Bei Polybius tut er es, weil er den Mann sehen möchte, der so etwas wagt.",
+      "spoken": "Livius erzählt es umgekehrt, denn bei ihm ist Masinissa gerade angekommen, und die Späher bringen genau diese schlechte Nachricht mit. In beiden Fassungen aber bittet Hannibal danach um ein Treffen. Bei Polybius tut er es, weil er den Mann sehen möchte, der so etwas wagt.",
+      "seconds": 13.687
+    },
+    {
+      "id": "treffen-alter",
+      "text": "So stehen sie nun voreinander. Hannibal hat in Italien ein Auge verloren, und Scipio ist jünger als er, und als er zum ersten Mal gegen dieses Heer in den Kampf ritt, war er achtzehn. Damals soll er seinem verwundeten Vater das Leben gerettet haben.",
+      "spoken": "So stehen sie nun voreinander. Hannibal hat in Italien ein Auge verloren, und Scipio ist jünger als er, und als er zum ersten Mal gegen dieses Heer in den Kampf ritt, war er achtzehn. Damals soll er seinem verwundeten Vater das Leben gerettet haben.",
+      "seconds": 11.782
+    },
+    {
+      "id": "treffen-glueck",
+      "text": "Hannibal spricht vom Glück, denn er selbst, sagt er, ist der Hannibal, der nach Cannae fast ganz Italien besaß und vor den Mauern Roms überlegte, was er mit der Stadt machen soll. Und nun steht er in Afrika und verhandelt darüber, ob seine eigene Stadt weiterleben darf. Scipio ist jung, und ihn hat das Glück noch nie verlassen, und gerade das macht Hannibal Sorgen.",
+      "spoken": "Hannibal spricht vom Glück, denn er selbst, sagt er, ist der Hannibal, der nach Cannae fast ganz Italien besaß und vor den Mauern Roms überlegte, was er mit der Stadt machen soll. Und nun steht er in Afrika und verhandelt darüber, ob seine eigene Stadt weiterleben darf. Scipio ist jung, und ihn hat das Glück noch nie verlassen, und gerade das macht Hannibal Sorgen.",
+      "seconds": 18.21
+    },
+    {
+      "id": "treffen-angebot",
+      "text": "Dann macht er sein Angebot. Rom soll Sizilien, Sardinien, Spanien und alle Inseln zwischen Italien und Afrika behalten. Es ist alles, worum die beiden Städte je gekämpft haben, denn der Verlust von Sizilien und Sardinien hat schon seinen Vater gequält, und diesen Krieg hat Hannibal selbst begonnen.",
+      "spoken": "Dann macht er sein Angebot. Rom soll Sizilien, Sardinien, Spanien und alle Inseln zwischen Italien und Afrika behalten. Es ist alles, worum die beiden Städte je gekämpft haben, denn der Verlust von Sizilien und Sardinien hat schon seinen Vater gequält, und diesen Krieg hat Hannibal selbst begonnen.",
+      "seconds": 15.066
+    },
+    {
+      "id": "treffen-antwort",
+      "text": "Scipio antwortet, dass dieses Angebot nichts Neues enthält. Bevor die Römer in Afrika landeten, hätte man darüber reden können. Seitdem hat Karthago um Frieden gebeten, ihn bekommen und gebrochen, und dafür wird es nicht auch noch mit leichteren Bedingungen belohnt. Entweder liefern sie sich Rom aus, ohne jede Bedingung, oder sie müssen ihn schlagen.",
+      "spoken": "Scipio antwortet, dass dieses Angebot nichts Neues enthält. Bevor die Römer in Afrika landeten, hätte man darüber reden können. Seitdem hat Karthago um Frieden gebeten, ihn bekommen und gebrochen, und dafür wird es nicht auch noch mit leichteren Bedingungen belohnt. Entweder liefern sie sich Rom aus, ohne jede Bedingung, oder sie müssen ihn schlagen.",
+      "seconds": 17.829
+    },
+    {
+      "id": "treffen-preis",
+      "text": "Es ist gut möglich, dass Scipio den Frieden hier und ohne einen einzigen Toten hätte haben können. Was Karthago am Ende unterschreiben wird, enthält im Kern dasselbe Angebot. Doch er hat jetzt Masinissas Reiter, und er will die Entscheidung. Die beiden drehen sich um und gehen zurück, jeder zu seinem Heer.",
+      "spoken": "Es ist gut möglich, dass Scipio den Frieden hier und ohne einen einzigen Toten hätte haben können. Was Karthago am Ende unterschreiben wird, enthält im Kern dasselbe Angebot. Doch er hat jetzt Masinissas Reiter, und er will die Entscheidung. Die beiden drehen sich um und gehen zurück, jeder zu seinem Heer.",
+      "seconds": 15.056
+    },
+    {
+      "id": "plan-reihen",
+      "text": "Am nächsten Morgen bei Tagesanbruch führen beide ihre Männer hinaus. Hannibal steht vor einer Aufgabe, die er noch nie hatte. Der Gegner hat die besseren Reiter, also kann er ihn nicht umfassen wie bei Cannae. Er muss mitten hindurch, und dafür nimmt er sich zum ersten Mal ein Beispiel an den Römern. Er stellt sein Heer in drei Linien hintereinander auf.",
+      "spoken": "Am nächsten Morgen bei Tagesanbruch führen beide ihre Männer hinaus. Hannibal steht vor einer Aufgabe, die er noch nie hatte. Der Gegner hat die besseren Reiter, also kann er ihn nicht umfassen wie bei Cannae. Er muss mitten hindurch, und dafür nimmt er sich zum ersten Mal ein Beispiel an den Römern. Er stellt sein Heer in drei Linien hintereinander auf.",
+      "seconds": 17.272
+    },
+    {
+      "id": "plan-elefanten",
+      "text": "Ganz vorn stehen Elefanten, mehr als achtzig, und so viele hat er noch in keiner Schlacht gehabt. Sie sollen ein Loch in die Legionen reißen, durch das alle anderen folgen können.",
+      "spoken": "Ganz vorn stehen Elefanten, mehr als achtzig, und so viele hat er noch in keiner Schlacht gehabt. Sie sollen ein Loch in die Legionen reißen, durch das alle anderen folgen können.",
+      "seconds": 8.733
+    },
+    {
+      "id": "plan-linien",
+      "text": "Dahinter kommen zwölftausend Söldner, Ligurer, Kelten, Mauren und Schleuderer von den Balearen, wohl die Reste von Magos Heer. Die zweite Linie bilden Libyer und Bürger aus Karthago, die selten in einer Schlacht stehen. Diese beiden Linien sollen die Römer müde machen. Ungefähr zweihundert Meter dahinter wartet die dritte, und das sind die Männer aus Italien.",
+      "spoken": "Dahinter kommen zwölftausend Söldner, Ligurer, Kelten, Mauren und Schleuderer von den Balearen, wohl die Reste von Magos Heer. Die zweite Linie bilden Libyer und Bürger aus Karthago, die selten in einer Schlacht stehen. Diese beiden Linien sollen die Römer müde machen. Ungefähr zweihundert Meter dahinter wartet die dritte, und das sind die Männer aus Italien.",
+      "seconds": 19.365
+    },
+    {
+      "id": "plan-reden",
+      "text": "Es sind eigentlich drei Heere, und es war keine Zeit, eines daraus zu machen. Jedes Volk hört etwas anderes, die Kelten vom Hass auf Rom, die Ligurer von den fetten Äckern Italiens, die Karthager von ihren Frauen und Kindern. Zu seinen Veteranen geht Hannibal selbst.",
+      "spoken": "Es sind eigentlich drei Heere, und es war keine Zeit, eines daraus zu machen. Jedes Volk hört etwas anderes, die Kelten vom Hass auf Rom, die Ligurer von den fetten Äckern Italiens, die Karthager von ihren Frauen und Kindern. Zu seinen Veteranen geht Hannibal selbst.",
+      "seconds": 13.903
+    },
+    {
+      "id": "plan-veteranen",
+      "text": "Siebzehn Jahre sind sie zusammen, sagt er ihnen. Sie sollen an die Trebia denken, an Flaminius in Etrurien und an Cannae. Was dort drüben steht, sind die Söhne derer, die sie geschlagen haben, oder deren Reste. Und damit hat er sogar recht.",
+      "spoken": "Siebzehn Jahre sind sie zusammen, sagt er ihnen. Sie sollen an die Trebia denken, an Flaminius in Etrurien und an Cannae. Was dort drüben steht, sind die Söhne derer, die sie geschlagen haben, oder deren Reste. Und damit hat er sogar recht.",
+      "seconds": 12.256
+    },
+    {
+      "id": "plan-cannae",
+      "text": "Denn dort drüben stehen tatsächlich Männer von Cannae. Rom hatte sie nach der Niederlage zur Strafe nach Sizilien verbannt, und sie hatten darum gebeten, wieder kämpfen zu dürfen. Scipio hat sie mitgenommen, und nun können sie ihre Schande tilgen.",
+      "spoken": "Denn dort drüben stehen tatsächlich Männer von Cannae. Rom hatte sie nach der Niederlage zur Strafe nach Sizilien verbannt, und sie hatten darum gebeten, wieder kämpfen zu dürfen. Scipio hat sie mitgenommen, und nun können sie ihre Schande tilgen.",
+      "seconds": 11.453
+    },
+    {
+      "id": "plan-gassen",
+      "text": "Scipio schaut auf die Elefanten und ändert eine einzige Sache. Sonst stehen die Abteilungen der Römer versetzt wie die Felder eines Schachbretts, sodass die hinteren die Lücken der vorderen decken. Heute stellt er sie genau hintereinander, und quer durch sein ganzes Heer laufen nun gerade Gassen. Vorn füllt er sie mit leichten Truppen, vielleicht auch, damit der Feind sie nicht zu früh bemerkt.",
+      "spoken": "Scipio schaut auf die Elefanten und ändert eine einzige Sache. Sonst stehen die Abteilungen der Römer versetzt wie die Felder eines Schachbretts, sodass die hinteren die Lücken der vorderen decken. Heute stellt er sie genau hintereinander, und quer durch sein ganzes Heer laufen nun gerade Gassen. Vorn füllt er sie mit leichten Truppen, vielleicht auch, damit der Feind sie nicht zu früh bemerkt.",
+      "seconds": 18.109
+    },
+    {
+      "id": "plan-reiter",
+      "text": "Auf die Flügel stellt er seinen Trumpf, denn links steht Laelius mit den Reitern aus Italien und rechts Masinissa mit den Numidiern. Hannibals zweitausend Reiter des Tychaeus haben Landsleute gegenüber, die doppelt so viele sind.",
+      "spoken": "Auf die Flügel stellt er seinen Trumpf, denn links steht Laelius mit den Reitern aus Italien und rechts Masinissa mit den Numidiern. Hannibals zweitausend Reiter des Tychaeus haben Landsleute gegenüber, die doppelt so viele sind.",
+      "seconds": 11.324
+    },
+    {
+      "id": "zama-laerm",
+      "text": "Dann blasen auf beiden Seiten die Trompeten, und die Männer brüllen los. Es ist der Augenblick, für den Hannibal die Elefanten geholt hat, und schon geht er schief. Die meisten Tiere sind wohl erst vor Kurzem gefangen worden und kaum abgerichtet. Der Lärm macht ihnen Angst.",
+      "spoken": "Dann blasen auf beiden Seiten die Trompeten, und die Männer brüllen los. Es ist der Augenblick, für den Hannibal die Elefanten geholt hat, und schon geht er schief. Die meisten Tiere sind wohl erst vor Kurzem gefangen worden und kaum abgerichtet. Der Lärm macht ihnen Angst.",
+      "seconds": 12.999
+    },
+    {
+      "id": "zama-links",
+      "text": "Einige machen auf der Stelle kehrt und brechen in Hannibals eigene Numidier ein. Masinissa sieht es und reitet sofort hinterher, und schon ist der linke Flügel leer.",
+      "spoken": "Einige machen auf der Stelle kehrt und brechen in Hannibals eigene Numidier ein. Masinissa sieht es und reitet sofort hinterher, und schon ist der linke Flügel leer.",
+      "seconds": 8.26
+    },
+    {
+      "id": "zama-gassen",
+      "text": "Die übrigen rennen auf die Legionen zu. Die leichten Truppen werfen ihre Speere, und viele dieser Männer werden verletzt oder getötet. Dann laufen sie zurück oder springen zur Seite, und vor den Elefanten öffnen sich auf einmal breite Wege. Die meisten Tiere stürmen durch die Gassen, ohne die Linie zu zerreißen.",
+      "spoken": "Die übrigen rennen auf die Legionen zu. Die leichten Truppen werfen ihre Speere, und viele dieser Männer werden verletzt oder getötet. Dann laufen sie zurück oder springen zur Seite, und vor den Elefanten öffnen sich auf einmal breite Wege. Die meisten Tiere stürmen durch die Gassen, ohne die Linie zu zerreißen.",
+      "seconds": 15.174
+    },
+    {
+      "id": "zama-rechts",
+      "text": "Andere brechen nach der Seite aus, werden von Wurfspeeren empfangen und verschwinden vom Feld. Mitten in diesem Durcheinander greift Laelius an, und auch Hannibals rechter Flügel flieht. Die Schlacht hat kaum begonnen, und er hat weder Elefanten noch Reiter. Aber auch die Römer haben jetzt keine Reiter mehr.",
+      "spoken": "Andere brechen nach der Seite aus, werden von Wurfspeeren empfangen und verschwinden vom Feld. Mitten in diesem Durcheinander greift Laelius an, und auch Hannibals rechter Flügel flieht. Die Schlacht hat kaum begonnen, und er hat weder Elefanten noch Reiter. Aber auch die Römer haben jetzt keine Reiter mehr.",
+      "seconds": 15.021
+    },
+    {
+      "id": "zama-abwesend",
+      "text": "Denn Laelius und Masinissa jagen den Fliehenden nach, immer weiter vom Feld weg. Vielleicht hat Hannibal seine Reiter sogar dafür geopfert, das glauben manche, und andere halten es für Unsinn. So oder so hat er jetzt Zeit gewonnen. Noch ist der Sieg möglich, solange die Reiter fortbleiben.",
+      "spoken": "Denn Laelius und Masinissa jagen den Fliehenden nach, immer weiter vom Feld weg. Vielleicht hat Hannibal seine Reiter sogar dafür geopfert, das glauben manche, und andere halten es für Unsinn. So oder so hat er jetzt Zeit gewonnen. Noch ist der Sieg möglich, solange die Reiter fortbleiben.",
+      "seconds": 14.714
+    },
+    {
+      "id": "zama-soeldner",
+      "text": "Die Söldner kämpfen gut, denn sie sind schneller und verwegener als die Legionäre, und eine Zeit lang fügen sie ihnen viele Wunden zu. Doch die Römer rücken im geschlossenen Block nach, Reihe hinter Reihe. Die Söldner sehen sich nach der zweiten Linie um, die ihnen helfen müsste, aber die Karthager rühren sich nicht.",
+      "spoken": "Die Söldner kämpfen gut, denn sie sind schneller und verwegener als die Legionäre, und eine Zeit lang fügen sie ihnen viele Wunden zu. Doch die Römer rücken im geschlossenen Block nach, Reihe hinter Reihe. Die Söldner sehen sich nach der zweiten Linie um, die ihnen helfen müsste, aber die Karthager rühren sich nicht.",
+      "seconds": 15.86
+    },
+    {
+      "id": "zama-verrat",
+      "text": "Da halten sie sich für verraten, und als sie zurückweichen, schlagen sie auf die Karthager ein. Die Bürger aus der Stadt müssen auf einmal gegen zwei Feinde kämpfen, gegen die Römer und gegen ihre eigenen Leute. Und nun, wo es um ihr Leben geht, kämpfen sie so wild, dass sie sogar die vorderste römische Linie durcheinanderbringen.",
+      "spoken": "Da halten sie sich für verraten, und als sie zurückweichen, schlagen sie auf die Karthager ein. Die Bürger aus der Stadt müssen auf einmal gegen zwei Feinde kämpfen, gegen die Römer und gegen ihre eigenen Leute. Und nun, wo es um ihr Leben geht, kämpfen sie so wild, dass sie sogar die vorderste römische Linie durcheinanderbringen.",
+      "seconds": 15.804
+    },
+    {
+      "id": "zama-speere",
+      "text": "Es reicht nicht, denn die beiden ersten Linien lösen sich auf, und die Überlebenden laufen auf die Veteranen zu, um sich hinter ihnen zu retten. Hannibal lässt die Speere gegen die eigenen Leute senken, und die Flüchtenden müssen außen herum, auf die Flügel oder ins offene Land.",
+      "spoken": "Es reicht nicht, denn die beiden ersten Linien lösen sich auf, und die Überlebenden laufen auf die Veteranen zu, um sich hinter ihnen zu retten. Hannibal lässt die Speere gegen die eigenen Leute senken, und die Flüchtenden müssen außen herum, auf die Flügel oder ins offene Land.",
+      "seconds": 13.247
+    },
+    {
+      "id": "zama-boden",
+      "text": "Zwischen den beiden Heeren liegt jetzt ein Streifen Erde, über den man kaum gehen kann. Er ist glatt vom Blut, die Toten liegen in Haufen, und überall dazwischen Waffen. Dahinter stehen Hannibals beste Männer, ausgeruht und in Reih und Glied. Genau dafür hat er sie aufgehoben, denn die Römer haben schon zwei Linien hinter sich.",
+      "spoken": "Zwischen den beiden Heeren liegt jetzt ein Streifen Erde, über den man kaum gehen kann. Er ist glatt vom Blut, die Toten liegen in Haufen, und überall dazwischen Waffen. Dahinter stehen Hannibals beste Männer, ausgeruht und in Reih und Glied. Genau dafür hat er sie aufgehoben, denn die Römer haben schon zwei Linien hinter sich.",
+      "seconds": 16
+    },
+    {
+      "id": "zama-ordnung",
+      "text": "Doch mitten in der Schlacht lässt Scipio zum Halten blasen. Er ruft seine vordere Linie von der Verfolgung zurück, lässt die Verwundeten nach hinten tragen und führt die zweite und dritte Linie zwischen den Leichen hindurch nach vorn, links und rechts neben die erste. Aus drei Linien wird eine einzige.",
+      "spoken": "Doch mitten in der Schlacht lässt Scipio zum Halten blasen. Er ruft seine vordere Linie von der Verfolgung zurück, lässt die Verwundeten nach hinten tragen und führt die zweite und dritte Linie zwischen den Leichen hindurch nach vorn, links und rechts neben die erste. Aus drei Linien wird eine einzige.",
+      "seconds": 13.29
+    },
+    {
+      "id": "zama-warum",
+      "text": "Hannibal hätte jetzt vielleicht seine Veteranen nach den Seiten führen und den Römern in die Flanke fallen können. Dass er es nicht versucht, ist überraschend. Er lässt seine Männer stehen und wartet, bis der Feind bereit ist.",
+      "spoken": "Hannibal hätte jetzt vielleicht seine Veteranen nach den Seiten führen und den Römern in die Flanke fallen können. Dass er es nicht versucht, ist überraschend. Er lässt seine Männer stehen und wartet, bis der Feind bereit ist.",
+      "seconds": 10.571
+    },
+    {
+      "id": "zama-letzte",
+      "text": "Dann gehen sie aufeinander los. Auf der einen Seite stehen Sieger von Cannae, und auf der anderen sind Männer dabei, die dort besiegt wurden. Beide Heere sind ungefähr gleich groß, gleich bewaffnet und gleich entschlossen. Lange bewegt sich die Linie weder vor noch zurück. Die Männer fallen, wo sie stehen, und keiner macht einen Schritt nach hinten.",
+      "spoken": "Dann gehen sie aufeinander los. Auf der einen Seite stehen Sieger von Cannae, und auf der anderen sind Männer dabei, die dort besiegt wurden. Beide Heere sind ungefähr gleich groß, gleich bewaffnet und gleich entschlossen. Lange bewegt sich die Linie weder vor noch zurück. Die Männer fallen, wo sie stehen, und keiner macht einen Schritt nach hinten.",
+      "seconds": 16.771
+    },
+    {
+      "id": "zama-staub",
+      "text": "Irgendwo dort draußen reiten Laelius und Masinissa. An ihnen hängt jetzt alles, und genau im richtigen Augenblick kommen sie zurück.",
+      "spoken": "Irgendwo dort draußen reiten Laelius und Masinissa. An ihnen hängt jetzt alles, und genau im richtigen Augenblick kommen sie zurück.",
+      "seconds": 7.181
+    },
+    {
+      "id": "zama-ruecken",
+      "text": "Die Reiter fallen den Veteranen in den Rücken. Genau so hat es Hannibal bei Cannae gemacht, als seine Reiterei die Römer von hinten angriff. Und Männer, denen er das angetan hat, stehen jetzt auf der anderen Seite. Das Land ist flach, nirgends kann man sich retten, und die meisten sterben in ihren Reihen.",
+      "spoken": "Die Reiter fallen den Veteranen in den Rücken. Genau so hat es Hannibal bei Cannae gemacht, als seine Reiterei die Römer von hinten angriff. Und Männer, denen er das angetan hat, stehen jetzt auf der anderen Seite. Das Land ist flach, nirgends kann man sich retten, und die meisten sterben in ihren Reihen.",
+      "seconds": 14.954
+    },
+    {
+      "id": "zama-ende",
+      "text": "An diesem Tag fallen mehr als zwanzigtausend von Hannibals Männern, und fast ebenso viele werden gefangen. Rom hat etwas mehr als fünfzehnhundert Tote, und von den achtzig Elefanten nimmt man ihm noch elf ab.",
+      "spoken": "An diesem Tag fallen mehr als zwanzigtausend von Hannibals Männern, und fast ebenso viele werden gefangen. Rom hat etwas mehr als fünfzehnhundert Tote, und von den achtzig Elefanten nimmt man ihm noch elf ab.",
+      "seconds": 10.678
+    },
+    {
+      "id": "danach-ort",
+      "text": "Wo genau das geschah, hat bis heute niemand herausgefunden. Irgendwo westlich von Zama muss es gewesen sein.",
+      "spoken": "Wo genau das geschah, hat bis heute niemand herausgefunden. Irgendwo westlich von Zama muss es gewesen sein.",
+      "seconds": 5.29
+    },
+    {
+      "id": "danach-ritt",
+      "text": "Hannibal entkommt mit ein paar Reitern und hält erst wieder an, als er an der Küste in Hadrumetum ist. Zum ersten Mal hat er eine große Schlacht verloren, und es war die einzige, die er auf keinen Fall verlieren durfte.",
+      "spoken": "Hannibal entkommt mit ein paar Reitern und hält erst wieder an, als er an der Küste in Hadrumetum ist. Zum ersten Mal hat er eine große Schlacht verloren, und es war die einzige, die er auf keinen Fall verlieren durfte.",
+      "seconds": 10.392
+    },
+    {
+      "id": "danach-urteil",
+      "text": "Polybius macht ihm keinen Vorwurf, denn alles, was ein guter Feldherr tun kann, hat er getan. Manchmal kommt dem Tapferen der Zufall in die Quere, schreibt er, und manchmal trifft ein großer Mann auf einen noch größeren. So sei es Hannibal an diesem Tag gegangen.",
+      "spoken": "Polybius macht ihm keinen Vorwurf, denn alles, was ein guter Feldherr tun kann, hat er getan. Manchmal kommt dem Tapferen der Zufall in die Quere, schreibt er, und manchmal trifft ein großer Mann auf einen noch größeren. So sei es Hannibal an diesem Tag gegangen.",
+      "seconds": 13.343
+    },
+    {
+      "id": "danach-vermina",
+      "text": "Zu spät kommt noch Hilfe, denn Vermina, der Sohn des Syphax, führt nach der Schlacht ein Heer aus Numidien heran. Die Römer kreisen es ein, und fünfzehntausend Mann sterben.",
+      "spoken": "Zu spät kommt noch Hilfe, denn Vermina, der Sohn des Syphax, führt nach der Schlacht ein Heer aus Numidien heran. Die Römer kreisen es ein, und fünfzehntausend Mann sterben.",
+      "seconds": 9.286
+    },
+    {
+      "id": "danach-karthago",
+      "text": "Zwischen Scipio und Karthago steht nun niemand mehr. In Scipios Kriegsrat würden viele die Stadt am liebsten dem Erdboden gleichmachen. Und Hannibal bekommt eine Nachricht aus dieser Stadt, die er seit seiner Kindheit nicht betreten hat. Man ruft ihn hinein.",
+      "spoken": "Zwischen Scipio und Karthago steht nun niemand mehr. In Scipios Kriegsrat würden viele die Stadt am liebsten dem Erdboden gleichmachen. Und Hannibal bekommt eine Nachricht aus dieser Stadt, die er seit seiner Kindheit nicht betreten hat. Man ruft ihn hinein.",
+      "seconds": 13.363
+    }
+  ]
+}

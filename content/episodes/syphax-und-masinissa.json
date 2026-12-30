@@ -1,7 +1,8 @@
 {
   "number": 26,
   "title": "Die Könige Numidiens",
-  "status": "outline",
+  "status": "draft",
+  "script": "syphax-und-masinissa-a",
   "span": {
     "from": "203",
     "to": "203"
@@ -18,6 +19,22 @@
   ],
   "seen": {
     "outline": [
+      "livy-cirta-opens-its-gates",
+      "livy-masinissa-breaks-out-with-two-hundred",
+      "livy-masinissa-honoured-as-king",
+      "livy-masinissa-lives-by-robbery",
+      "livy-masinissa-marries-the-captive-queen",
+      "livy-masinissa-swims-for-his-life",
+      "livy-masinissa-wins-his-fathers-kingdom",
+      "livy-roman-foot-stops-the-numidian-horse",
+      "livy-scipio-takes-sophoniba-from-masinissa",
+      "livy-sophoniba-begs-masinissa",
+      "livy-sophoniba-drinks-the-poison",
+      "livy-syphax-blames-his-wife",
+      "livy-syphax-drills-a-raw-army",
+      "syphax-captured"
+    ],
+    "script": [
       "livy-cirta-opens-its-gates",
       "livy-masinissa-breaks-out-with-two-hundred",
       "livy-masinissa-honoured-as-king",

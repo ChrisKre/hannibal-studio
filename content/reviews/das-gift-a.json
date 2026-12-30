@@ -1,0 +1,1072 @@
+{
+  "script": "das-gift-a",
+  "hash": "1dc080889fe8323bb5e03c32e7c8197d17c09803ef640f54012de23af77ba276",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "auftakt-haus",
+      "n": 1,
+      "text": "Ein Landhaus in Bithynien, im Reich des Königs Prusias.",
+      "verdict": "supported",
+      "reason": "Hoyos c17.2, country house in Bithynia"
+    },
+    {
+      "beat": "auftakt-haus",
+      "n": 2,
+      "text": "Es hat sieben Ausgänge, einige davon sind versteckt, und der Mann, der sie anlegen ließ, ist vierundsechzig Jahre alt.",
+      "verdict": "supported",
+      "reason": "Livy 39.51 [5], age 64 Hoyos c17.2"
+    },
+    {
+      "beat": "auftakt-haus",
+      "n": 3,
+      "text": "An diesem Tag meldet man ihm, dass Soldaten des Königs im Vorhof stehen.",
+      "verdict": "supported",
+      "reason": "Livy 39.51 [6]"
+    },
+    {
+      "beat": "auftakt-haus",
+      "n": 4,
+      "text": "Er läuft nicht zum Tor, sondern geht zu der Hintertür, die am besten versteckt ist.",
+      "verdict": "supported",
+      "reason": "Livy 39.51 [6]-[7]"
+    },
+    {
+      "beat": "auftakt-tuer",
+      "n": 1,
+      "text": "Doch auch dort stehen Soldaten.",
+      "verdict": "supported",
+      "reason": "Livy 39.51 [8]"
+    },
+    {
+      "beat": "auftakt-tuer",
+      "n": 2,
+      "text": "Der Mann ist Hannibal, und seit der Schlacht bei Zama sind fast zwanzig Jahre vergangen.",
+      "verdict": "supported",
+      "reason": "Hoyos c14.5 (autumn 202), c17.2 (183/182)"
+    },
+    {
+      "beat": "auftakt-tuer",
+      "n": 3,
+      "text": "In dieser Zeit hat er in Karthago die Mächtigen herausgefordert, ist geflohen und hat Königen gedient.",
+      "verdict": "supported",
+      "reason": "Livy 33.47 [3], 33.48 [2], Hoyos c17.2"
+    },
+    {
+      "beat": "auftakt-tuer",
+      "n": 4,
+      "text": "Und eine Geschichte hat er erzählt, ohne die wir ihn nicht verstehen würden.",
+      "verdict": "supported",
+      "reason": "Livy 35.19 [3]"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge dreißig: Das Gift.",
+      "verdict": "supported",
+      "reason": "title only"
+    },
+    {
+      "beat": "amt-oliven",
+      "n": 1,
+      "text": "Achtzehn Jahre früher hat Karthago nur noch zehn Kriegsschiffe.",
+      "verdict": "supported",
+      "reason": "Polybius 15.18, ten triremes"
+    },
+    {
+      "beat": "amt-oliven",
+      "n": 2,
+      "text": "Zweihundert Talente Silber muss es jedes Jahr nach Rom schicken, und das fünfzig Jahre lang.",
+      "verdict": "supported",
+      "reason": "Polybius 15.18"
+    },
+    {
+      "beat": "amt-oliven",
+      "n": 3,
+      "text": "Einen Prozess wegen der Niederlage macht man Hannibal offenbar nicht.",
+      "verdict": "supported",
+      "reason": "Hoyos c15.2, not prosecuted"
+    },
+    {
+      "beat": "amt-oliven",
+      "n": 4,
+      "text": "Man erzählt sogar, dass er die letzten Soldaten Olivenbäume pflanzen ließ, damit sie im Frieden nicht auf dumme Gedanken kommen.",
+      "verdict": "supported",
+      "reason": "Hoyos c15.2, Aurelius Victor's story"
+    },
+    {
+      "beat": "amt-kassen",
+      "n": 1,
+      "text": "Nach ein paar Jahren fehlt das Geld für Rom.",
+      "verdict": "supported",
+      "reason": "Hoyos c15.5, Livy 33.46 [9]"
+    },
+    {
+      "beat": "amt-kassen",
+      "n": 2,
+      "text": "Die mächtigen Männer der Stadt schlagen vor, eine Steuer von allen Bürgern zu erheben.",
+      "verdict": "supported",
+      "reason": "Hoyos c15.5, levy on all citizens"
+    },
+    {
+      "beat": "amt-kassen",
+      "n": 3,
+      "text": "Da lässt sich Hannibal in eines der höchsten Ämter wählen, und er bestellt als Erstes den Beamten zu sich, der die Kasse verwaltet.",
+      "verdict": "supported",
+      "reason": "Livy 33.46 [3], Hoyos c15.5"
+    },
+    {
+      "beat": "amt-kassen",
+      "n": 4,
+      "text": "Der Mann kommt nicht.",
+      "verdict": "supported",
+      "reason": "Livy 33.46 [4]"
+    },
+    {
+      "beat": "amt-richter",
+      "n": 1,
+      "text": "Er glaubt, dass er sich das leisten kann.",
+      "verdict": "supported",
+      "reason": "Livy 33.46 [4]"
+    },
+    {
+      "beat": "amt-richter",
+      "n": 2,
+      "text": "Bald wird er in den Stand der Richter aufsteigen, und die Richter Karthagos behalten ihr Amt auf Lebenszeit.",
+      "verdict": "supported",
+      "reason": "Livy 33.46 [1], [4]"
+    },
+    {
+      "beat": "amt-richter",
+      "n": 3,
+      "text": "Ihnen gehören praktisch der Besitz, der Ruf und das Leben jedes Bürgers.",
+      "verdict": "supported",
+      "reason": "Livy 33.46 [2]"
+    },
+    {
+      "beat": "amt-richter",
+      "n": 4,
+      "text": "Wer einen von ihnen beleidigt, hat alle gegen sich.",
+      "verdict": "supported",
+      "reason": "Livy 33.46 [2]"
+    },
+    {
+      "beat": "amt-gesetz",
+      "n": 1,
+      "text": "Hannibal lässt den Beamten verhaften und stellt ihn vor das Volk.",
+      "verdict": "supported",
+      "reason": "Livy 33.46 [5]"
+    },
+    {
+      "beat": "amt-gesetz",
+      "n": 2,
+      "text": "Dann klagt er nicht nur ihn an, sondern gleich den ganzen Stand der Richter.",
+      "verdict": "supported",
+      "reason": "Livy 33.46 [5]"
+    },
+    {
+      "beat": "amt-gesetz",
+      "n": 3,
+      "text": "Als er merkt, wie gern ihm die einfachen Leute zuhören, schlägt er gleich ein Gesetz vor.",
+      "verdict": "supported",
+      "reason": "Livy 33.46 [6]"
+    },
+    {
+      "beat": "amt-gesetz",
+      "n": 4,
+      "text": "Richter werden von nun an jedes Jahr gewählt, und niemand darf es zweimal hintereinander sein.",
+      "verdict": "supported",
+      "reason": "Livy 33.46 [6]"
+    },
+    {
+      "beat": "amt-bilanz",
+      "n": 1,
+      "text": "Danach nimmt er sich die Bücher vor und lässt ausrechnen, was die Stadt an Steuern und Zöllen einnimmt, was sie braucht und was unterwegs verschwindet.",
+      "verdict": "supported",
+      "reason": "Livy 33.47 [1]"
+    },
+    {
+      "beat": "amt-bilanz",
+      "n": 2,
+      "text": "Das Ergebnis trägt er wieder dem Volk vor.",
+      "verdict": "supported",
+      "reason": "Livy 33.47 [2]"
+    },
+    {
+      "beat": "amt-bilanz",
+      "n": 3,
+      "text": "Wenn man nur eintreibt, was die Großen gestohlen haben, braucht niemand eine neue Steuer, und Rom bekommt trotzdem sein Geld.",
+      "verdict": "supported",
+      "reason": "Livy 33.47 [2]-[3], 33.46 [9]"
+    },
+    {
+      "beat": "amt-rechnung",
+      "n": 1,
+      "text": "Er behält recht, denn nur fünf Jahre später kann Karthago den Römern anbieten, die gesamte restliche Summe auf einmal zu bezahlen, achttausend Talente.",
+      "verdict": "supported",
+      "reason": "Hoyos c16.3, 8,000 talents, five years later"
+    },
+    {
+      "beat": "amt-rechnung",
+      "n": 2,
+      "text": "Daran hat er wohl seinen Anteil, doch da lebt er schon nicht mehr hier.",
+      "verdict": "supported",
+      "reason": "Hoyos c16.3, flight in 195 c16.1"
+    },
+    {
+      "beat": "amt-briefe",
+      "n": 1,
+      "text": "Denn die Männer, denen er das gestohlene Geld weggenommen hat, tun, als hätte er sie bestohlen.",
+      "verdict": "supported",
+      "reason": "Livy 33.47 [3]"
+    },
+    {
+      "beat": "amt-briefe",
+      "n": 2,
+      "text": "Sie schreiben an ihre Freunde in Rom, einen Brief nach dem anderen.",
+      "verdict": "supported",
+      "reason": "Livy 33.45 [6]"
+    },
+    {
+      "beat": "amt-briefe",
+      "n": 3,
+      "text": "Hannibal steht heimlich in Verbindung mit König Antiochos, behaupten sie, und plant mit ihm einen neuen Krieg.",
+      "verdict": "supported",
+      "reason": "Livy 33.45 [6], 33.47 [5]"
+    },
+    {
+      "beat": "amt-luege",
+      "n": 1,
+      "text": "Vermutlich ist das gelogen, denn als Hannibal später wirklich zu diesem König flieht, weiß er nicht einmal, in welcher Stadt der sich gerade aufhält.",
+      "verdict": "supported",
+      "reason": "Hoyos c15.5, claims surely lies"
+    },
+    {
+      "beat": "amt-luege",
+      "n": 2,
+      "text": "In Rom glauben es viele trotzdem gern.",
+      "verdict": "supported",
+      "reason": "Livy 33.45 [7], 33.47 [3]"
+    },
+    {
+      "beat": "amt-luege",
+      "n": 3,
+      "text": "Doch ausgerechnet der Mann, der ihn besiegt hat, stellt sich lange vor ihn, Scipio Africanus.",
+      "verdict": "supported",
+      "reason": "Livy 33.47 [4]-[5]"
+    },
+    {
+      "beat": "amt-scipio",
+      "n": 1,
+      "text": "Es ist unter der Würde Roms, sagt er, sich in den Streit der Parteien in Karthago einzumischen.",
+      "verdict": "supported",
+      "reason": "Livy 33.47 [4]-[5]"
+    },
+    {
+      "beat": "amt-scipio",
+      "n": 2,
+      "text": "Sie haben diesen Mann auf dem Schlachtfeld besiegt, und das muss genügen, denn sie sind nicht seine Ankläger vor Gericht.",
+      "verdict": "supported",
+      "reason": "Livy 33.47 [5]"
+    },
+    {
+      "beat": "amt-scipio",
+      "n": 3,
+      "text": "Eine Zeit lang kann er sie damit aufhalten, aber dann schickt der Senat doch drei Gesandte nach Afrika.",
+      "verdict": "supported",
+      "reason": "Livy 33.47 [5]-[6]"
+    },
+    {
+      "beat": "flucht-gesandte",
+      "n": 1,
+      "text": "Im Sommer des Jahres hundertfünfundneunzig treffen sie in Karthago ein.",
+      "verdict": "supported",
+      "reason": "Hoyos c15.5 (summer 195), c16.1"
+    },
+    {
+      "beat": "flucht-gesandte",
+      "n": 2,
+      "text": "Sie sollen den Streit mit Masinissa schlichten, sagen sie jedem, der fragt, und die meisten nehmen es ihnen ab.",
+      "verdict": "supported",
+      "reason": "Livy 33.47 [6]-[7]"
+    },
+    {
+      "beat": "flucht-gesandte",
+      "n": 3,
+      "text": "Hannibal aber durchschaut sie, und er hat alles vorbereitet.",
+      "verdict": "supported",
+      "reason": "Livy 33.47 [7]-[8]"
+    },
+    {
+      "beat": "flucht-tor",
+      "n": 1,
+      "text": "An diesem Tag zeigt er sich noch auf dem Marktplatz.",
+      "verdict": "supported",
+      "reason": "Livy 33.47 [8]"
+    },
+    {
+      "beat": "flucht-tor",
+      "n": 2,
+      "text": "Als es dunkel wird, geht er, wie er ist, mit zwei Begleitern zu einem der Stadttore.",
+      "verdict": "supported",
+      "reason": "Livy 33.47 [8]"
+    },
+    {
+      "beat": "flucht-tor",
+      "n": 3,
+      "text": "Die beiden ahnen nichts, aber draußen stehen schon Pferde bereit.",
+      "verdict": "supported",
+      "reason": "Livy 33.47 [8], 33.48 [1]"
+    },
+    {
+      "beat": "flucht-nacht",
+      "n": 1,
+      "text": "Die ganze Nacht reiten sie.",
+      "verdict": "supported",
+      "reason": "Livy 33.48 [1]"
+    },
+    {
+      "beat": "flucht-nacht",
+      "n": 2,
+      "text": "Am Morgen erreichen sie eine Burg am Meer, die ihm gehört, und davor liegt ein Schiff mit Rudermannschaft.",
+      "verdict": "supported",
+      "reason": "Livy 33.48 [1]"
+    },
+    {
+      "beat": "flucht-nacht",
+      "n": 3,
+      "text": "So verlässt Hannibal zum zweiten Mal in seinem Leben Afrika.",
+      "verdict": "supported",
+      "reason": "Livy 33.48 [2], Polybius 3.11"
+    },
+    {
+      "beat": "flucht-nacht",
+      "n": 4,
+      "text": "Livius schreibt, dass er dabei öfter über das Unglück seiner Heimat klagte als über sein eigenes.",
+      "verdict": "supported",
+      "reason": "Livy 33.48 [2]"
+    },
+    {
+      "beat": "flucht-insel",
+      "n": 1,
+      "text": "Am selben Tag legt er an der Insel Kerkina an, und dort wird es gefährlich.",
+      "verdict": "supported",
+      "reason": "Livy 33.48 [3]-[4]"
+    },
+    {
+      "beat": "flucht-insel",
+      "n": 2,
+      "text": "Im Hafen liegen mehrere phönizische Handelsschiffe, und die Leute laufen zusammen, um ihn zu begrüßen.",
+      "verdict": "supported",
+      "reason": "Livy 33.48 [3]"
+    },
+    {
+      "beat": "flucht-insel",
+      "n": 3,
+      "text": "Er sei als Gesandter nach Tyros unterwegs, lässt er ausrichten.",
+      "verdict": "supported",
+      "reason": "Livy 33.48 [3]"
+    },
+    {
+      "beat": "flucht-insel",
+      "n": 4,
+      "text": "Aber wenn eines dieser Schiffe in der Nacht nach Afrika ausläuft, erfährt man dort, wo er ist.",
+      "verdict": "supported",
+      "reason": "Livy 33.48 [4]"
+    },
+    {
+      "beat": "flucht-segel",
+      "n": 1,
+      "text": "Also lädt er alle zu einem Fest ein, die Kapitäne und die Kaufleute.",
+      "verdict": "supported",
+      "reason": "Livy 33.48 [4]"
+    },
+    {
+      "beat": "flucht-segel",
+      "n": 2,
+      "text": "Es ist Hochsommer, und die Tafel steht in der Sonne.",
+      "verdict": "supported",
+      "reason": "Livy 33.48 [4]-[5], shade, midsummer"
+    },
+    {
+      "beat": "flucht-segel",
+      "n": 3,
+      "text": "Man könnte doch, schlägt er vor, die Segel und die Rahen von den Schiffen holen und daraus ein Schattendach bauen, und die Leute tun es.",
+      "verdict": "supported",
+      "reason": "Livy 33.48 [4], [8]"
+    },
+    {
+      "beat": "flucht-wein",
+      "n": 1,
+      "text": "Sie trinken bis tief in die Nacht.",
+      "verdict": "supported",
+      "reason": "Livy 33.48 [6]"
+    },
+    {
+      "beat": "flucht-wein",
+      "n": 2,
+      "text": "In der Nacht fährt Hannibal davon, und die Schiffe, die ihn verraten könnten, haben keine Segel mehr.",
+      "verdict": "supported",
+      "reason": "Livy 33.48 [4], [7]-[8]"
+    },
+    {
+      "beat": "flucht-wein",
+      "n": 3,
+      "text": "Mit schweren Köpfen brauchen die Seeleute am nächsten Tag Stunden, bis alles wieder an seinem Platz hängt.",
+      "verdict": "supported",
+      "reason": "Livy 33.48 [8]"
+    },
+    {
+      "beat": "flucht-haus",
+      "n": 1,
+      "text": "In Karthago drängen sich inzwischen die Leute vor seiner Tür wie an jedem Tag.",
+      "verdict": "supported",
+      "reason": "Livy 33.48 [9]"
+    },
+    {
+      "beat": "flucht-haus",
+      "n": 2,
+      "text": "Dann spricht sich herum, dass er verschwunden ist.",
+      "verdict": "supported",
+      "reason": "Livy 33.48 [9]"
+    },
+    {
+      "beat": "flucht-haus",
+      "n": 3,
+      "text": "Die einen glauben, er sei geflohen, die anderen, die Römer hätten ihn umgebracht.",
+      "verdict": "supported",
+      "reason": "Livy 33.48 [11]"
+    },
+    {
+      "beat": "flucht-haus",
+      "n": 4,
+      "text": "Der Rat tut, was Rom hören will, er erklärt Hannibal zum Verbannten, zieht seinen Besitz ein und lässt sogar sein Haus abreißen.",
+      "verdict": "supported",
+      "reason": "Hoyos c16.5"
+    },
+    {
+      "beat": "koenig-tyros",
+      "n": 1,
+      "text": "In Tyros empfängt man ihn wie einen Sohn, der nach Hause kommt.",
+      "verdict": "supported",
+      "reason": "Livy 33.49 [5], figurative wording"
+    },
+    {
+      "beat": "koenig-tyros",
+      "n": 2,
+      "text": "Von hier waren einst die Menschen ausgezogen, die Karthago gründeten.",
+      "verdict": "supported",
+      "reason": "Livy 33.49 [5], Goldsworthy p26"
+    },
+    {
+      "beat": "koenig-tyros",
+      "n": 3,
+      "text": "Er reist weiter zu König Antiochos, verpasst ihn in Antiochia und holt ihn in Ephesos ein.",
+      "verdict": "supported",
+      "reason": "Livy 33.49 [6]-[7]"
+    },
+    {
+      "beat": "koenig-tyros",
+      "n": 4,
+      "text": "Der König überlegt noch, ob er einen Krieg gegen Rom wagen soll.",
+      "verdict": "supported",
+      "reason": "Livy 33.49 [7]"
+    },
+    {
+      "beat": "koenig-tyros",
+      "n": 5,
+      "text": "Nun steht der Mann vor ihm, der weiß, wie man das macht.",
+      "verdict": "supported",
+      "reason": "Livy 33.49 [2], [7], rhetorical wording"
+    },
+    {
+      "beat": "koenig-plan",
+      "n": 1,
+      "text": "Hannibals Rat ist immer derselbe.",
+      "verdict": "supported",
+      "reason": "Livy 34.60 [3]"
+    },
+    {
+      "beat": "koenig-plan",
+      "n": 2,
+      "text": "Man muss die Römer in Italien angreifen, denn solange sie die Kraft Italiens ungestört woanders einsetzen können, ist ihnen kein König der Welt gewachsen.",
+      "verdict": "supported",
+      "reason": "Livy 34.60 [3]-[4]"
+    },
+    {
+      "beat": "koenig-plan",
+      "n": 3,
+      "text": "Er verlangt hundert Kriegsschiffe und elftausend Mann, und damit will er zuerst nach Karthago fahren und die Stadt zum Krieg bewegen.",
+      "verdict": "supported",
+      "reason": "Livy 34.60 [5]"
+    },
+    {
+      "beat": "koenig-plan",
+      "n": 4,
+      "text": "Zögert sie, dann will er in Italien landen, während der König in Griechenland bereitsteht.",
+      "verdict": "supported",
+      "reason": "Livy 34.60 [5]-[6]"
+    },
+    {
+      "beat": "koenig-zweifel",
+      "n": 1,
+      "text": "Es ist der Plan seiner Jugend, nur viel kleiner.",
+      "verdict": "supported",
+      "reason": "Hoyos c17.2, Livy 34.60 [3], [5]"
+    },
+    {
+      "beat": "koenig-zweifel",
+      "n": 2,
+      "text": "Mit mehr als doppelt so vielen Männern war er einst nach Italien gekommen, und selbst das hatte nicht gereicht.",
+      "verdict": "supported",
+      "reason": "Hoyos c17.2, more than twice as many"
+    },
+    {
+      "beat": "koenig-zweifel",
+      "n": 3,
+      "text": "Italien hat inzwischen weder die Kraft noch die Lust, sich noch einmal zu erheben.",
+      "verdict": "supported",
+      "reason": "Hoyos c17.2, no condition or mood"
+    },
+    {
+      "beat": "koenig-zweifel",
+      "n": 4,
+      "text": "Wahrscheinlich hätte er mit diesem Heer nichts mehr ausgerichtet, und vielleicht ahnt der König das.",
+      "verdict": "supported",
+      "reason": "Hoyos c17.2, marked as a guess"
+    },
+    {
+      "beat": "koenig-ariston",
+      "n": 1,
+      "text": "Trotzdem schickt Hannibal einen Mann aus Tyros nach Karthago.",
+      "verdict": "supported",
+      "reason": "Livy 34.61 [2]"
+    },
+    {
+      "beat": "koenig-ariston",
+      "n": 2,
+      "text": "Einen Brief gibt er ihm nicht mit, nur Namen und geheime Zeichen.",
+      "verdict": "supported",
+      "reason": "Livy 34.61 [1], [3]"
+    },
+    {
+      "beat": "koenig-ariston",
+      "n": 3,
+      "text": "Aber auch seine Gegner merken bald, was der Fremde will.",
+      "verdict": "supported",
+      "reason": "Livy 34.61 [4]"
+    },
+    {
+      "beat": "koenig-ariston",
+      "n": 4,
+      "text": "Man verhört ihn und streitet darüber, was mit ihm geschehen soll.",
+      "verdict": "supported",
+      "reason": "Livy 34.61 [8]-[12]"
+    },
+    {
+      "beat": "koenig-ariston",
+      "n": 5,
+      "text": "Da hängt er am Abend eine Tafel über den Sitz der Beamten, und in der Nacht fährt er davon.",
+      "verdict": "supported",
+      "reason": "Livy 34.61 [14]"
+    },
+    {
+      "beat": "koenig-tafel",
+      "n": 1,
+      "text": "Er sei gar nicht zu einzelnen Leuten geschickt worden, steht darauf, sondern zum ganzen Rat.",
+      "verdict": "supported",
+      "reason": "Livy 34.61 [15]"
+    },
+    {
+      "beat": "koenig-tafel",
+      "n": 2,
+      "text": "Jetzt ist der ganze Rat verdächtig.",
+      "verdict": "supported",
+      "reason": "Livy 34.61 [15], 34.62 [2]"
+    },
+    {
+      "beat": "koenig-tafel",
+      "n": 3,
+      "text": "Karthago streitet, und Masinissa nutzt es sofort aus.",
+      "verdict": "supported",
+      "reason": "Livy 34.62 [1]-[2]"
+    },
+    {
+      "beat": "koenig-tafel",
+      "n": 4,
+      "text": "Er fällt in einen fruchtbaren Küstenstreifen ein, der Karthago gehört.",
+      "verdict": "supported",
+      "reason": "Livy 34.62 [2]-[4]"
+    },
+    {
+      "beat": "koenig-tafel",
+      "n": 5,
+      "text": "Rom schickt zwar Scipio, um zu schlichten, aber der lässt den Streit offen, und das passt den Römern gut.",
+      "verdict": "supported",
+      "reason": "Livy 34.62 [15]-[17]"
+    },
+    {
+      "beat": "koenig-ephesos",
+      "n": 1,
+      "text": "Bald wird Hannibal dem König von einem Schwur erzählen müssen.",
+      "verdict": "supported",
+      "reason": "Livy 35.19 [1]-[3]"
+    },
+    {
+      "beat": "koenig-ephesos",
+      "n": 2,
+      "text": "Der Anlass sind Gespräche in Ephesos.",
+      "verdict": "supported",
+      "reason": "Livy 35.14 [1]-[2], 35.19 [1]"
+    },
+    {
+      "beat": "koenig-ephesos",
+      "n": 3,
+      "text": "Ein römischer Gesandter besucht ihn dort auffallend oft, redet freundlich mit ihm und will ihm die Angst vor Rom nehmen.",
+      "verdict": "supported",
+      "reason": "Livy 35.14 [2]-[3]"
+    },
+    {
+      "beat": "koenig-ephesos",
+      "n": 4,
+      "text": "Es kommt nichts dabei heraus, außer dass der König seinem Gast nicht mehr traut.",
+      "verdict": "supported",
+      "reason": "Livy 35.14 [4]"
+    },
+    {
+      "beat": "koenig-groesste",
+      "n": 1,
+      "text": "Einer erzählt sogar, dass Scipio selbst dabei war und ihn gefragt hat, wer der größte Feldherr aller Zeiten sei.",
+      "verdict": "supported",
+      "reason": "Livy 35.14 [5]"
+    },
+    {
+      "beat": "koenig-groesste",
+      "n": 2,
+      "text": "Alexander, sagt Hannibal, und danach Pyrrhos, und an dritter Stelle ohne Zweifel er selbst.",
+      "verdict": "supported",
+      "reason": "Livy 35.14 [6]-[10]"
+    },
+    {
+      "beat": "koenig-groesste",
+      "n": 3,
+      "text": "Da lacht Scipio und fragt, was er denn sagen würde, wenn er ihn besiegt hätte.",
+      "verdict": "supported",
+      "reason": "Livy 35.14 [11]"
+    },
+    {
+      "beat": "koenig-groesste",
+      "n": 4,
+      "text": "Dann, antwortet Hannibal, stünde er noch vor Alexander.",
+      "verdict": "supported",
+      "reason": "Livy 35.14 [11]"
+    },
+    {
+      "beat": "koenig-groesste-zwei",
+      "n": 1,
+      "text": "Livius weiß das nur aus einem anderen Buch, und vermutlich ist es zu schön, um wahr zu sein.",
+      "verdict": "supported",
+      "reason": "Livy 35.14 [5], doubt marked as guess"
+    },
+    {
+      "beat": "koenig-groesste-zwei",
+      "n": 2,
+      "text": "Doch ein großes Lob steckt darin, denn diese Antwort stellt Scipio außerhalb jeder Reihe.",
+      "verdict": "supported",
+      "reason": "Livy 35.14 [12]"
+    },
+    {
+      "beat": "schwur-frage",
+      "n": 1,
+      "text": "Als der Kriegsrat tagt, ruft man Hannibal nicht dazu.",
+      "verdict": "supported",
+      "reason": "Livy 35.19 [1]"
+    },
+    {
+      "beat": "schwur-frage",
+      "n": 2,
+      "text": "Eine Zeit lang schweigt er, dann geht er zum König und fragt ihn, was er ihm vorwirft.",
+      "verdict": "supported",
+      "reason": "Livy 35.19 [2]-[3]"
+    },
+    {
+      "beat": "schwur-frage",
+      "n": 3,
+      "text": "Er hört es sich an, und dann erzählt er von einem Altar.",
+      "verdict": "supported",
+      "reason": "Livy 35.19 [3]"
+    },
+    {
+      "beat": "schwur-altar",
+      "n": 1,
+      "text": "Sein Vater hatte geopfert und war im Begriff, nach Spanien aufzubrechen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.11"
+    },
+    {
+      "beat": "schwur-altar",
+      "n": 2,
+      "text": "Er fragte den Jungen, ob er mitkommen wolle, führte ihn an den Altar und ließ ihn die Hand auf das Opfertier legen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.11"
+    },
+    {
+      "beat": "schwur-altar",
+      "n": 3,
+      "text": "Dort schwor Hannibal, niemals ein Freund der Römer zu sein.",
+      "verdict": "supported",
+      "reason": "Polybius 3.11, Livy 35.19 [3]"
+    },
+    {
+      "beat": "schwur-altar",
+      "n": 4,
+      "text": "Er war neun Jahre alt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.11"
+    },
+    {
+      "beat": "schwur-satz",
+      "n": 1,
+      "text": "Sechsunddreißig Jahre lang hat er deswegen Krieg geführt, sagt er dem König.",
+      "verdict": "supported",
+      "reason": "Livy 35.19 [4]"
+    },
+    {
+      "beat": "schwur-satz",
+      "n": 2,
+      "text": "Wegen dieses Schwurs hat man ihn im Frieden aus seiner Heimat gejagt, und wegen dieses Schwurs ist er hier.",
+      "verdict": "supported",
+      "reason": "Livy 35.19 [4]"
+    },
+    {
+      "beat": "schwur-satz",
+      "n": 3,
+      "text": "Er hasst die Römer, und sie hassen ihn.",
+      "verdict": "supported",
+      "reason": "Livy 35.19 [6]"
+    },
+    {
+      "beat": "schwur-satz",
+      "n": 4,
+      "text": "Wenn Antiochos also an Krieg denkt, dann soll er ihn zu seinen besten Freunden zählen.",
+      "verdict": "supported",
+      "reason": "Livy 35.19 [6]"
+    },
+    {
+      "beat": "schwur-satz",
+      "n": 5,
+      "text": "Will er Frieden, dann soll er einen anderen fragen.",
+      "verdict": "supported",
+      "reason": "Livy 35.19 [6]"
+    },
+    {
+      "beat": "schwur-zweifel",
+      "n": 1,
+      "text": "Der König glaubt ihm.",
+      "verdict": "supported",
+      "reason": "Livy 35.19 [7]"
+    },
+    {
+      "beat": "schwur-zweifel",
+      "n": 2,
+      "text": "Ob wir es dürfen, ist schwerer zu sagen, denn wir kennen die Geschichte nur von ihm selbst, und er war damals ein Verbannter, der dringend einen Freund brauchte.",
+      "verdict": "supported",
+      "reason": "Livy 35.19 [3]-[4], Polybius 3.11"
+    },
+    {
+      "beat": "schwur-zweifel",
+      "n": 3,
+      "text": "Aber sein ganzes Leben sieht so aus, als hätte er diesen Schwur geleistet.",
+      "verdict": "supported",
+      "reason": "Livy 35.19 [4], worded as an impression"
+    },
+    {
+      "beat": "osten-rat",
+      "n": 1,
+      "text": "Der Krieg kommt, und der König führt ihn auf seine Weise.",
+      "verdict": "supported",
+      "reason": "Hoyos c17.1, Livy 36.7"
+    },
+    {
+      "beat": "osten-rat",
+      "n": 2,
+      "text": "Er landet in Griechenland und fragt Hannibal erst, als er schon mittendrin ist.",
+      "verdict": "supported",
+      "reason": "Hoyos c17.1, Livy 36.7 [1]-[2]"
+    },
+    {
+      "beat": "osten-rat",
+      "n": 3,
+      "text": "Man muss Philipp von Makedonien gewinnen, sagt der, oder ihn wenigstens zu Hause beschäftigen.",
+      "verdict": "supported",
+      "reason": "Livy 36.7 [3], [13]-[14]"
+    },
+    {
+      "beat": "osten-rat",
+      "n": 4,
+      "text": "Hätte man auf ihn gehört, dann würden die Römer jetzt erfahren, dass Hannibal in Italien steht.",
+      "verdict": "supported",
+      "reason": "Livy 36.7 [16]"
+    },
+    {
+      "beat": "osten-rat",
+      "n": 5,
+      "text": "Alle finden die Rede großartig, und nichts davon geschieht.",
+      "verdict": "supported",
+      "reason": "Hoyos c17.1, last paragraph"
+    },
+    {
+      "beat": "osten-pracht",
+      "n": 1,
+      "text": "Eine Anekdote, die wohl erst später entstanden ist, erzählt, wie der König ihm sein prächtig geschmücktes Heer zeigt.",
+      "verdict": "supported",
+      "reason": "Hoyos c17.1, probably ben trovato"
+    },
+    {
+      "beat": "osten-pracht",
+      "n": 2,
+      "text": "Ob das wohl genug sei für die Römer, fragt er stolz.",
+      "verdict": "supported",
+      "reason": "Hoyos c17.1"
+    },
+    {
+      "beat": "osten-pracht",
+      "n": 3,
+      "text": "Es wird ihnen reichen, sagt Hannibal, auch wenn sie noch so gierig sind.",
+      "verdict": "supported",
+      "reason": "Hoyos c17.1"
+    },
+    {
+      "beat": "osten-side",
+      "n": 1,
+      "text": "Schließlich gibt man dem größten Feldherrn seiner Zeit eine Flotte.",
+      "verdict": "supported",
+      "reason": "Hoyos c17.2, Livy 37.23 [7]"
+    },
+    {
+      "beat": "osten-side",
+      "n": 2,
+      "text": "Vor Side trifft er auf die Schiffe von Rhodos, deren Mannschaften auf dem Meer geübter sind.",
+      "verdict": "supported",
+      "reason": "Livy 37.23 [4]-[7], 37.24 [1]"
+    },
+    {
+      "beat": "osten-side",
+      "n": 3,
+      "text": "Hannibal bedrängt ihren Anführer hart, doch auf dem anderen Flügel verlieren die Leute des Königs, die Sieger eilen herbei, und er muss fliehen.",
+      "verdict": "supported",
+      "reason": "Livy 37.24 [4]-[5]"
+    },
+    {
+      "beat": "osten-flucht",
+      "n": 1,
+      "text": "Als der König Frieden schließt, verlangen die Römer, dass er ihnen Hannibal ausliefert.",
+      "verdict": "supported",
+      "reason": "Hoyos c17.2, peace terms of 189"
+    },
+    {
+      "beat": "osten-flucht",
+      "n": 2,
+      "text": "Der muss sich eine neue Zuflucht suchen und taucht, so heißt es, auf Kreta auf, wo die Leute gefährlich neugierig auf sein Vermögen sind.",
+      "verdict": "supported",
+      "reason": "Hoyos c17.2, Gortyn in Crete"
+    },
+    {
+      "beat": "osten-flucht",
+      "n": 3,
+      "text": "Deshalb gibt er schwere Krüge mit Gold und Silber in einen Tempel.",
+      "verdict": "supported",
+      "reason": "Hoyos c17.2, temple of Artemis"
+    },
+    {
+      "beat": "osten-krug",
+      "n": 1,
+      "text": "Erst als er abgereist ist, greifen die Kreter hinein.",
+      "verdict": "supported",
+      "reason": "Hoyos c17.2"
+    },
+    {
+      "beat": "osten-krug",
+      "n": 2,
+      "text": "Unter einer dünnen Schicht Kostbarkeiten liegt Blei.",
+      "verdict": "supported",
+      "reason": "Hoyos c17.2"
+    },
+    {
+      "beat": "osten-krug",
+      "n": 3,
+      "text": "Auch diese Geschichte kann erfunden sein, sie passt aber zu dem Mann, der einst Ochsen mit brennenden Hörnern auf einen Bergrücken treiben ließ.",
+      "verdict": "supported",
+      "reason": "Hoyos c17.2 (if true), Polybius 3.93"
+    },
+    {
+      "beat": "osten-schlangen",
+      "n": 1,
+      "text": "Sein letzter Gastgeber ist Prusias, der König von Bithynien.",
+      "verdict": "supported",
+      "reason": "Hoyos c17.2"
+    },
+    {
+      "beat": "osten-schlangen",
+      "n": 2,
+      "text": "Der führt einen kleinen Krieg gegen König Eumenes von Pergamon und lässt Hannibal noch einmal eine Flotte führen.",
+      "verdict": "supported",
+      "reason": "Hoyos c17.2, brief war with Eumenes"
+    },
+    {
+      "beat": "osten-schlangen",
+      "n": 3,
+      "text": "Diesmal gewinnt er, denn er lässt Tonkrüge auf die feindlichen Decks schleudern, und als sie zerbrechen, kriechen Giftschlangen heraus.",
+      "verdict": "supported",
+      "reason": "Hoyos c17.2, snakes in clay pots"
+    },
+    {
+      "beat": "ende-gesandter",
+      "n": 1,
+      "text": "Im Winter kommt ein römischer Gesandter an den Hof des Prusias, und er heißt Flamininus.",
+      "verdict": "supported",
+      "reason": "Livy 39.51 [1], Hoyos c17.2 (183/182)"
+    },
+    {
+      "beat": "ende-gesandter",
+      "n": 2,
+      "text": "Vielleicht wirft er dem König vor, dass er den schlimmsten Feind Roms bei sich wohnen lässt.",
+      "verdict": "supported",
+      "reason": "Livy 39.51 [2]"
+    },
+    {
+      "beat": "ende-gesandter",
+      "n": 3,
+      "text": "Vielleicht hat Prusias auch von selbst die Idee, wie er den Römern einen Gefallen tun kann, das lässt Livius offen.",
+      "verdict": "supported",
+      "reason": "Livy 39.51 [3]"
+    },
+    {
+      "beat": "ende-ausgaenge",
+      "n": 1,
+      "text": "Hannibal hat mit so etwas gerechnet, denn Königen traut er wenig, und diesen einen kennt er.",
+      "verdict": "supported",
+      "reason": "Livy 39.51 [3]-[4]"
+    },
+    {
+      "beat": "ende-ausgaenge",
+      "n": 2,
+      "text": "Deshalb hat er die sieben Gänge angelegt.",
+      "verdict": "supported",
+      "reason": "Livy 39.51 [5]"
+    },
+    {
+      "beat": "ende-ausgaenge",
+      "n": 3,
+      "text": "Aber vor einem König bleibt in seinem eigenen Land nicht viel verborgen, und als die Soldaten kommen, stehen sie an jedem einzelnen.",
+      "verdict": "supported",
+      "reason": "Livy 39.51 [5]-[8]"
+    },
+    {
+      "beat": "ende-gift",
+      "n": 1,
+      "text": "Er geht zurück in das Haus und lässt sich das Gift bringen, das er seit Langem bereithält.",
+      "verdict": "supported",
+      "reason": "Livy 39.51 [7]-[8], going back is implied"
+    },
+    {
+      "beat": "ende-gift",
+      "n": 2,
+      "text": "Bei Livius hat er noch etwas zu sagen.",
+      "verdict": "supported",
+      "reason": "Livy 39.51 [8]-[11]"
+    },
+    {
+      "beat": "ende-gift",
+      "n": 3,
+      "text": "Befreien wir die Römer von ihrer langen Sorge, wenn sie schon nicht warten können, bis ein alter Mann von selbst stirbt.",
+      "verdict": "supported",
+      "reason": "Livy 39.51 [8]"
+    },
+    {
+      "beat": "ende-rom",
+      "n": 1,
+      "text": "Die Väter dieser Römer, sagt er, haben sogar ihren Feind Pyrrhos vor einem Giftmord gewarnt, obwohl er mit einem Heer in Italien stand.",
+      "verdict": "supported",
+      "reason": "Livy 39.51 [10]"
+    },
+    {
+      "beat": "ende-rom",
+      "n": 2,
+      "text": "Ihre Söhne aber schicken einen Gesandten, der einen Gastgeber zum Mord an seinem Gast überreden soll.",
+      "verdict": "supported",
+      "reason": "Livy 39.51 [11]"
+    },
+    {
+      "beat": "ende-rom",
+      "n": 3,
+      "text": "Dann verflucht er Prusias und trinkt.",
+      "verdict": "supported",
+      "reason": "Livy 39.51 [11]-[12]"
+    },
+    {
+      "beat": "ende-scipio",
+      "n": 1,
+      "text": "Auch Scipio ist nicht zu Hause gestorben.",
+      "verdict": "supported",
+      "reason": "Livy 39.52 [8]"
+    },
+    {
+      "beat": "ende-scipio",
+      "n": 2,
+      "text": "In Rom hatte man ihn angeklagt, worauf er fortging und wollte nicht einmal dort begraben werden.",
+      "verdict": "supported",
+      "reason": "Livy 39.52 [9]"
+    },
+    {
+      "beat": "ende-scipio",
+      "n": 3,
+      "text": "Manche schreiben, er sei im selben Jahr gestorben wie Hannibal, doch Livius rechnet nach und widerspricht.",
+      "verdict": "supported",
+      "reason": "Livy 39.50 [10], 39.52 [1]-[6]"
+    },
+    {
+      "beat": "ende-grab",
+      "n": 1,
+      "text": "Hannibal begrub man in der Nähe seines Hauses.",
+      "verdict": "supported",
+      "reason": "Hoyos c17.2, entombed nearby"
+    },
+    {
+      "beat": "ende-grab",
+      "n": 2,
+      "text": "Viel später ließ ein römischer Kaiser das Grab in weißem Marmor erneuern.",
+      "verdict": "supported",
+      "reason": "Hoyos c17.2, white marble"
+    },
+    {
+      "beat": "ende-grab",
+      "n": 3,
+      "text": "Es war Septimius Severus, und er kam aus Afrika wie Hannibal.",
+      "verdict": "supported",
+      "reason": "Hoyos c17.2, Severus from Lepcis Magna"
+    },
+    {
+      "beat": "ende-frage",
+      "n": 1,
+      "text": "Karthago hat ihn verbannt und sein Haus abgerissen, und Rom hat sich noch vor dem alten Mann gefürchtet.",
+      "verdict": "supported",
+      "reason": "Hoyos c16.5, Livy 39.51 [8]"
+    },
+    {
+      "beat": "ende-frage",
+      "n": 2,
+      "text": "Er hatte geschworen, niemals ein Freund der Römer zu sein.",
+      "verdict": "supported",
+      "reason": "Livy 35.19 [3], Polybius 3.11"
+    },
+    {
+      "beat": "ende-frage",
+      "n": 3,
+      "text": "Diesen Schwur hat er gehalten.",
+      "verdict": "supported",
+      "reason": "Livy 35.19 [4], [6], 39.51 [3]"
+    }
+  ]
+}

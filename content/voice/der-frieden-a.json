@@ -1,0 +1,241 @@
+{
+  "script": "der-frieden-a",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats der-frieden-a, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/der-frieden-a/ (outside git).",
+  "beats": [
+    {
+      "id": "auftakt-feuer",
+      "text": "Auf dem offenen Meer vor Karthago brennen Schiffe. Einige Schriftsteller nennen fünfhundert, und es ist die Flotte der Stadt selbst. Die Menschen sehen das Feuer und trauern, als stünde Karthago in Flammen.",
+      "spoken": "Auf dem offenen Meer vor Karthago brennen Schiffe. Einige Schriftsteller nennen fünfhundert, und es ist die Flotte der Stadt selbst. Die Menschen sehen das Feuer und trauern, als stünde Karthago in Flammen.",
+      "seconds": 10.484
+    },
+    {
+      "id": "auftakt-einer",
+      "text": "Kein Sturm hat das getan und keine Seeschlacht. Die Karthager haben ihre Schiffe selbst übergeben, und einer ihrer eigenen Leute hat ihnen dazu geraten. Er steht wohl auch irgendwo dort oben in der Menge. Es ist Hannibal, und er hat diesen Frieden durchgesetzt.",
+      "spoken": "Kein Sturm hat das getan und keine Seeschlacht. Die Karthager haben ihre Schiffe selbst übergeben, und einer ihrer eigenen Leute hat ihnen dazu geraten. Er steht wohl auch irgendwo dort oben in der Menge. Es ist Hannibal, und er hat diesen Frieden durchgesetzt.",
+      "seconds": 12.732
+    },
+    {
+      "id": "titel",
+      "text": "Folge neunundzwanzig: Der Preis.",
+      "spoken": "Folge neunundzwanzig: Der Preis.",
+      "seconds": 2.136
+    },
+    {
+      "id": "angst-hafen",
+      "text": "Begonnen hat es kurz nach der Schlacht bei Zama. Scipio lässt seine Legionen über Land auf Karthago marschieren und fährt selbst mit der Flotte vor den Hafen. Hannibals Heer ist geschlagen, mehr als zwanzigtausend Mann sind tot, und nur wenige sind entkommen.",
+      "spoken": "Begonnen hat es kurz nach der Schlacht bei Zama. Scipio lässt seine Legionen über Land auf Karthago marschieren und fährt selbst mit der Flotte vor den Hafen. Hannibals Heer ist geschlagen, mehr als zwanzigtausend Mann sind tot, und nur wenige sind entkommen.",
+      "seconds": 12.696
+    },
+    {
+      "id": "angst-oelzweige",
+      "text": "Da kommt den Römern ein einzelnes Schiff entgegen, geschmückt mit Wollbinden und Ölzweigen, den Zeichen der Bittenden. An Bord sind zehn der ersten Männer Karthagos, und Hannibal selbst hat geraten, sie zu schicken. Sie strecken Scipio die Zweige entgegen und flehen ihn an, und er sagt ihnen nur, dass sie nach Tunes kommen sollen.",
+      "spoken": "Da kommt den Römern ein einzelnes Schiff entgegen, geschmückt mit Wollbinden und Ölzweigen, den Zeichen der Bittenden. An Bord sind zehn der ersten Männer Karthagos, und Hannibal selbst hat geraten, sie zu schicken. Sie strecken Scipio die Zweige entgegen und flehen ihn an, und er sagt ihnen nur, dass sie nach Tunes kommen sollen.",
+      "seconds": 16.438
+    },
+    {
+      "id": "angst-kriegsrat",
+      "text": "In Scipios Kriegsrat ist der Zorn groß, denn diese Stadt hat die Waffenruhe gebrochen. Dort wird ernsthaft darüber beraten, ob man Karthago zerstören soll.",
+      "spoken": "In Scipios Kriegsrat ist der Zorn groß, denn diese Stadt hat die Waffenruhe gebrochen. Dort wird ernsthaft darüber beraten, ob man Karthago zerstören soll.",
+      "seconds": 8.239
+    },
+    {
+      "id": "angst-mauern",
+      "text": "Zwei Dinge retten die Stadt. Das eine sind ihre Mauern, an denen schon andere Feinde gescheitert sind und die auch Scipio lange aufhalten würden. Das andere ist, dass Scipio die Zeit fehlt. Er muss fürchten, dass ein Nachfolger aus Rom kommt und den Ruhm für einen Krieg erntet, den er gewonnen hat.",
+      "spoken": "Zwei Dinge retten die Stadt. Das eine sind ihre Mauern, an denen schon andere Feinde gescheitert sind und die auch Scipio lange aufhalten würden. Das andere ist, dass Scipio die Zeit fehlt. Er muss fürchten, dass ein Nachfolger aus Rom kommt und den Ruhm für einen Krieg erntet, den er gewonnen hat.",
+      "seconds": 14.848
+    },
+    {
+      "id": "angst-dritter",
+      "text": "Und vielleicht gibt es noch einen dritten Grund. Hannibal ist in der Stadt, und wer Karthago belagert, der bekommt es mit dem Mann zu tun, der aus seinen letzten Bürgern noch ein Heer machen könnte. Scipio entscheidet sich für den Frieden.",
+      "spoken": "Und vielleicht gibt es noch einen dritten Grund. Hannibal ist in der Stadt, und wer Karthago belagert, der bekommt es mit dem Mann zu tun, der aus seinen letzten Bürgern noch ein Heer machen könnte. Scipio entscheidet sich für den Frieden.",
+      "seconds": 10.176
+    },
+    {
+      "id": "preis-frei",
+      "text": "Dreißig Gesandte hören sich seine Bedingungen an, und er beginnt mit dem, was die Stadt behalten darf. Karthago behält seine Gesetze und das Land in Afrika, das ihm vor dem Krieg gehörte. Kein römischer Soldat wird in der Stadt stehen, aber dann nennt Scipio den Preis.",
+      "spoken": "Dreißig Gesandte hören sich seine Bedingungen an, und er beginnt mit dem, was die Stadt behalten darf. Karthago behält seine Gesetze und das Land in Afrika, das ihm vor dem Krieg gehörte. Kein römischer Soldat wird in der Stadt stehen, aber dann nennt Scipio den Preis.",
+      "seconds": 13.388
+    },
+    {
+      "id": "preis-schiffe",
+      "text": "Karthago gibt alle Kriegsschiffe bis auf zehn ab. Als man das letzte Mal über Frieden sprach, hatte Scipio der Stadt noch zwanzig lassen wollen.",
+      "spoken": "Karthago gibt alle Kriegsschiffe bis auf zehn ab. Als man das letzte Mal über Frieden sprach, hatte Scipio der Stadt noch zwanzig lassen wollen.",
+      "seconds": 7.244
+    },
+    {
+      "id": "preis-elefanten",
+      "text": "Dazu kommen alle Elefanten, und neue dürfen sie nicht mehr abrichten. Mit siebenunddreißig dieser Tiere stand Hannibal einst am Ufer der Rhone, und nichts machte ihm beim Übergang so viel Mühe wie sie. Später starben fast alle in Regen und Schnee. Bei Zama hatte er mehr als achtzig, und einige rannten durch die Gassen einfach an den Römern vorbei. Nun muss Karthago auch die letzten abgeben.",
+      "spoken": "Dazu kommen alle Elefanten, und neue dürfen sie nicht mehr abrichten. Mit siebenunddreißig dieser Tiere stand Hannibal einst am Ufer der Rhone, und nichts machte ihm beim Übergang so viel Mühe wie sie. Später starben fast alle in Regen und Schnee. Bei Zama hatte er mehr als achtzig, und einige rannten durch die Gassen einfach an den Römern vorbei. Nun muss Karthago auch die letzten abgeben.",
+      "seconds": 19.831
+    },
+    {
+      "id": "preis-geld",
+      "text": "Zehntausend Talente Silber sind in fünfzig Jahren zu zahlen, und das ist gut dreimal so viel, wie Karthago nach dem ersten Krieg schuldete. Hundert junge Männer muss es als Geiseln stellen, und keiner davon darf jünger als vierzehn sein. Ein Kind, das in diesem Jahr geboren wird, ist fünfzig, wenn die letzte Rate bezahlt ist.",
+      "spoken": "Zehntausend Talente Silber sind in fünfzig Jahren zu zahlen, und das ist gut dreimal so viel, wie Karthago nach dem ersten Krieg schuldete. Hundert junge Männer muss es als Geiseln stellen, und keiner davon darf jünger als vierzehn sein. Ein Kind, das in diesem Jahr geboren wird, ist fünfzig, wenn die letzte Rate bezahlt ist.",
+      "seconds": 17.407
+    },
+    {
+      "id": "preis-krieg",
+      "text": "Dann geht es um künftige Kriege. Außerhalb Afrikas darf Karthago nie wieder einen führen, und in Afrika nur, wenn Rom es erlaubt. Selbst vor der eigenen Haustür entscheidet also Rom, ob die Stadt kämpfen darf.",
+      "spoken": "Dann geht es um künftige Kriege. Außerhalb Afrikas darf Karthago nie wieder einen führen, und in Afrika nur, wenn Rom es erlaubt. Selbst vor der eigenen Haustür entscheidet also Rom, ob die Stadt kämpfen darf.",
+      "seconds": 11.339
+    },
+    {
+      "id": "preis-masinissa",
+      "text": "Gleich nebenan regiert Masinissa. Karthago soll ihm alles zurückgeben, was ihm oder seinen Vorfahren je gehört hat, Häuser, Land und Städte innerhalb von Grenzen, die man noch festlegen wird. Was das genau ist, darüber wird man noch Jahre später streiten.",
+      "spoken": "Gleich nebenan regiert Masinissa. Karthago soll ihm alles zurückgeben, was ihm oder seinen Vorfahren je gehört hat, Häuser, Land und Städte innerhalb von Grenzen, die man noch festlegen wird. Was das genau ist, darüber wird man noch Jahre später streiten.",
+      "seconds": 13.27
+    },
+    {
+      "id": "rat-gisgo",
+      "text": "Als die Gesandten diese Bedingungen nach Hause bringen, steht ein Mann auf und spricht dagegen. Bei Livius hört ihm eine Menge zu, die keine Ruhe gibt und für den Krieg doch nicht taugt. Weit kommt er nicht.",
+      "spoken": "Als die Gesandten diese Bedingungen nach Hause bringen, steht ein Mann auf und spricht dagegen. Bei Livius hört ihm eine Menge zu, die keine Ruhe gibt und für den Krieg doch nicht taugt. Weit kommt er nicht.",
+      "seconds": 10.332
+    },
+    {
+      "id": "rat-griff",
+      "text": "Hannibal packt ihn und zerrt ihn mit eigenen Händen herunter. Da beginnt das Murren, denn so etwas ist man in einer freien Stadt nicht gewohnt.",
+      "spoken": "Hannibal packt ihn und zerrt ihn mit eigenen Händen herunter. Da beginnt das Murren, denn so etwas ist man in einer freien Stadt nicht gewohnt.",
+      "seconds": 7.012
+    },
+    {
+      "id": "rat-entschuldigung",
+      "text": "Hannibal entschuldigt sich. Mit neun Jahren, erklärt er bei Livius, hat er die Stadt verlassen, und erst nach sechsunddreißig Jahren ist er zurückgekommen. Den Krieg hat er gelernt, aber wie man sich unter Bürgern benimmt, das müssen sie ihm erst beibringen.",
+      "spoken": "Hannibal entschuldigt sich. Mit neun Jahren, erklärt er bei Livius, hat er die Stadt verlassen, und erst nach sechsunddreißig Jahren ist er zurückgekommen. Den Krieg hat er gelernt, aber wie man sich unter Bürgern benimmt, das müssen sie ihm erst beibringen.",
+      "seconds": 12.366
+    },
+    {
+      "id": "rat-rede",
+      "text": "Danach redet er für den Frieden, und er redet lange. Vor ein paar Tagen, sagt er bei Polybius, hätte niemand in diesem Saal gewagt, auf solche Bedingungen zu hoffen. Wer noch bei Verstand ist, soll den Göttern dafür danken und beten, dass Rom es sich nicht anders überlegt. Und sie stimmen zu.",
+      "spoken": "Danach redet er für den Frieden, und er redet lange. Vor ein paar Tagen, sagt er bei Polybius, hätte niemand in diesem Saal gewagt, auf solche Bedingungen zu hoffen. Wer noch bei Verstand ist, soll den Göttern dafür danken und beten, dass Rom es sich nicht anders überlegt. Und sie stimmen zu.",
+      "seconds": 14.312
+    },
+    {
+      "id": "rat-hamilkar",
+      "text": "Vor vierzig Jahren hat schon einmal ein Karthager einen Krieg gegen Rom beenden müssen, der verloren war. Es war Hannibals Vater. Hamilkar schloss den Frieden, und danach quälte ihn der Verlust von Sizilien und Sardinien. Nun ist es der Sohn, der zum Frieden rät.",
+      "spoken": "Vor vierzig Jahren hat schon einmal ein Karthager einen Krieg gegen Rom beenden müssen, der verloren war. Es war Hannibals Vater. Hamilkar schloss den Frieden, und danach quälte ihn der Verlust von Sizilien und Sardinien. Nun ist es der Sohn, der zum Frieden rät.",
+      "seconds": 13.816
+    },
+    {
+      "id": "rom-konsul",
+      "text": "Jetzt fehlt noch Rom. Dort brennt der neue Konsul Gnaeus Lentulus darauf, nach Afrika zu gehen. Entweder gewinnt er dort einen leichten Sieg oder er unterschreibt einen berühmten Frieden, und beides wäre ihm recht. Solange er den Auftrag nicht bekommt, lässt er über nichts anderes beraten.",
+      "spoken": "Jetzt fehlt noch Rom. Dort brennt der neue Konsul Gnaeus Lentulus darauf, nach Afrika zu gehen. Entweder gewinnt er dort einen leichten Sieg oder er unterschreibt einen berühmten Frieden, und beides wäre ihm recht. Solange er den Auftrag nicht bekommt, lässt er über nichts anderes beraten.",
+      "seconds": 14.909
+    },
+    {
+      "id": "rom-gesandte",
+      "text": "Nach Rom kommen auch die Gesandten Karthagos, und es sind die angesehensten Männer der Stadt. Einer von ihnen ist Hasdrubal Haedus, ein Gegner von Hannibals Partei, und er schiebt die Schuld am Krieg auf die Gier von wenigen. Hätte man auf ihn und auf Hanno gehört, sagt er, dann würde Karthago heute Frieden gewähren und nicht darum bitten.",
+      "spoken": "Nach Rom kommen auch die Gesandten Karthagos, und es sind die angesehensten Männer der Stadt. Einer von ihnen ist Hasdrubal Haedus, ein Gegner von Hannibals Partei, und er schiebt die Schuld am Krieg auf die Gier von wenigen. Hätte man auf ihn und auf Hanno gehört, sagt er, dann würde Karthago heute Frieden gewähren und nicht darum bitten.",
+      "seconds": 16.662
+    },
+    {
+      "id": "rom-goetter",
+      "text": "Viele Senatoren sind gerührt, einer aber springt auf und ruft, bei welchen Göttern sie diesen Vertrag denn beschwören wollen, nachdem sie die Götter des letzten betrogen haben. Hasdrubal antwortet, bei denselben, denn die haben ja gezeigt, wie hart sie Vertragsbrüche bestrafen. So erzählt man es sich jedenfalls in Rom.",
+      "spoken": "Viele Senatoren sind gerührt, einer aber springt auf und ruft, bei welchen Göttern sie diesen Vertrag denn beschwören wollen, nachdem sie die Götter des letzten betrogen haben. Hasdrubal antwortet, bei denselben, denn die haben ja gezeigt, wie hart sie Vertragsbrüche bestrafen. So erzählt man es sich jedenfalls in Rom.",
+      "seconds": 16.265
+    },
+    {
+      "id": "rom-volk",
+      "text": "Lentulus legt trotzdem Einspruch ein, und da fragt man das Volk, und alle Stimmbezirke Roms sind für den Frieden. Scipio soll ihn schließen, und Scipio soll das Heer nach Hause bringen. Der Krieg ist in seinem siebzehnten Jahr, und nun soll er enden.",
+      "spoken": "Lentulus legt trotzdem Einspruch ein, und da fragt man das Volk, und alle Stimmbezirke Roms sind für den Frieden. Scipio soll ihn schließen, und Scipio soll das Heer nach Hause bringen. Der Krieg ist in seinem siebzehnten Jahr, und nun soll er enden.",
+      "seconds": 12.254
+    },
+    {
+      "id": "vollzug-uebergabe",
+      "text": "Dann kommt der Tag, an dem Karthago bezahlt. Die Tore gehen auf, und heraus kommen viertausend römische Gefangene. Einer davon ist ein Senator, und er wird Scipio für den Rest seines Lebens als den Mann verehren, der ihn befreit hat, und in seinem Triumphzug mit der Mütze der freigelassenen Sklaven hinter ihm hergehen.",
+      "spoken": "Dann kommt der Tag, an dem Karthago bezahlt. Die Tore gehen auf, und heraus kommen viertausend römische Gefangene. Einer davon ist ein Senator, und er wird Scipio für den Rest seines Lebens als den Mann verehren, der ihn befreit hat, und in seinem Triumphzug mit der Mütze der freigelassenen Sklaven hinter ihm hergehen.",
+      "seconds": 14.057
+    },
+    {
+      "id": "vollzug-ueberlaeufer",
+      "text": "Nicht alle freuen sich über das offene Tor. Karthago muss auch die Überläufer ausliefern, Männer, die in all den Jahren die Seite gewechselt haben. Die aus den latinischen Städten werden enthauptet, und die Römer unter ihnen nagelt Scipio ans Kreuz.",
+      "spoken": "Nicht alle freuen sich über das offene Tor. Karthago muss auch die Überläufer ausliefern, Männer, die in all den Jahren die Seite gewechselt haben. Die aus den latinischen Städten werden enthauptet, und die Römer unter ihnen nagelt Scipio ans Kreuz.",
+      "seconds": 11.625
+    },
+    {
+      "id": "vollzug-flotte",
+      "text": "Und dann bringt man die Schiffe hinaus aufs Meer, und auf Scipios Befehl werden sie verbrannt. Mit diesem Feuer endet Karthagos Macht zur See.",
+      "spoken": "Und dann bringt man die Schiffe hinaus aufs Meer, und auf Scipios Befehl werden sie verbrannt. Mit diesem Feuer endet Karthagos Macht zur See.",
+      "seconds": 7.463
+    },
+    {
+      "id": "vollzug-hanno",
+      "text": "Als das alles anfing, hatte der alte Hanno im Rat gewarnt, die Trümmer von Sagunt würden eines Tages auf ihre eigenen Köpfe fallen. Damals hat ihm fast niemand recht gegeben.",
+      "spoken": "Als das alles anfing, hatte der alte Hanno im Rat gewarnt, die Trümmer von Sagunt würden eines Tages auf ihre eigenen Köpfe fallen. Damals hat ihm fast niemand recht gegeben.",
+      "seconds": 8.667
+    },
+    {
+      "id": "lachen-rat",
+      "text": "Bald darauf wird das erste Geld fällig, doch die Kassen sind nach dem langen Krieg leer. Also muss es von den Bürgern kommen, und im Rat wird geklagt und geweint. Mitten darin sitzt Hannibal, und er lacht. Hasdrubal Haedus fährt ihn an, dass ausgerechnet er über ihre Tränen lacht, dem sie das alles verdanken.",
+      "spoken": "Bald darauf wird das erste Geld fällig, doch die Kassen sind nach dem langen Krieg leer. Also muss es von den Bürgern kommen, und im Rat wird geklagt und geweint. Mitten darin sitzt Hannibal, und er lacht. Hasdrubal Haedus fährt ihn an, dass ausgerechnet er über ihre Tränen lacht, dem sie das alles verdanken.",
+      "seconds": 15.015
+    },
+    {
+      "id": "lachen-antwort",
+      "text": "Wenn man in sein Herz sehen könnte, antwortet er, dann sähe man dort einen Menschen, der vor Kummer fast den Verstand verliert. Weinen hätten sie sollen, als man ihnen die Waffen nahm und die Schiffe verbrannte. Erst jetzt, wo jeder in den eigenen Beutel greifen muss, weinen sie, als trügen sie Karthago zu Grabe.",
+      "spoken": "Wenn man in sein Herz sehen könnte, antwortet er, dann sähe man dort einen Menschen, der vor Kummer fast den Verstand verliert. Weinen hätten sie sollen, als man ihnen die Waffen nahm und die Schiffe verbrannte. Erst jetzt, wo jeder in den eigenen Beutel greifen muss, weinen sie, als trügen sie Karthago zu Grabe.",
+      "seconds": 14.76
+    },
+    {
+      "id": "lachen-zweifel",
+      "text": "Livius gibt das als Erzählung weiter, und wahrscheinlich hat sie jemand erfunden. Das erste Geld wurde wohl erst zwei Jahre später bezahlt. Aber um das Geld wird es in Karthago noch Streit geben, denn einige der ersten Männer stehlen es aus der Staatskasse, und den Bürgern droht eine schwere Steuer.",
+      "spoken": "Livius gibt das als Erzählung weiter, und wahrscheinlich hat sie jemand erfunden. Das erste Geld wurde wohl erst zwei Jahre später bezahlt. Aber um das Geld wird es in Karthago noch Streit geben, denn einige der ersten Männer stehlen es aus der Staatskasse, und den Bürgern droht eine schwere Steuer.",
+      "seconds": 13.898
+    },
+    {
+      "id": "gewinner-masinissa",
+      "text": "In Afrika hat das größte Los ein anderer gezogen. Vor versammeltem Heer übergibt Scipio Masinissa das Reich seines Vaters und dazu Cirta und weiteres Land, das Syphax gehört hat. Einst lag dieser Mann mit einer Wunde in einer Höhle, und man hielt ihn für tot.",
+      "spoken": "In Afrika hat das größte Los ein anderer gezogen. Vor versammeltem Heer übergibt Scipio Masinissa das Reich seines Vaters und dazu Cirta und weiteres Land, das Syphax gehört hat. Einst lag dieser Mann mit einer Wunde in einer Höhle, und man hielt ihn für tot.",
+      "seconds": 13.661
+    },
+    {
+      "id": "gewinner-heimweg",
+      "text": "Dann fährt Scipio nach Hause, auf Sizilien geht er an Land und zieht durch ein Italien, das sich über den Frieden genauso freut wie über den Sieg. Aus den Städten kommen sie ihm entgegen, und an den Straßen stehen die Bauern. In diesem Land hat es eine ganze Jugend lang keinen Sommer ohne fremde Heere gegeben.",
+      "spoken": "Dann fährt Scipio nach Hause, auf Sizilien geht er an Land und zieht durch ein Italien, das sich über den Frieden genauso freut wie über den Sieg. Aus den Städten kommen sie ihm entgegen, und an den Straßen stehen die Bauern. In diesem Land hat es eine ganze Jugend lang keinen Sommer ohne fremde Heere gegeben.",
+      "seconds": 14.893
+    },
+    {
+      "id": "gewinner-triumph",
+      "text": "In Rom feiern sie ihm einen Triumph, wie ihn noch niemand gesehen hat. Hundertdreiundzwanzigtausend Pfund Silber trägt man in die Schatzkammer, und jeder seiner Soldaten bekommt vierhundert Kupfermünzen. Auch verbannte Männer von Cannae hatte er mit nach Afrika genommen. Nach Italien sollten sie nicht zurück, solange dort ein Feind stand, und nun steht dort keiner mehr.",
+      "spoken": "In Rom feiern sie ihm einen Triumph, wie ihn noch niemand gesehen hat. Hundertdreiundzwanzigtausend Pfund Silber trägt man in die Schatzkammer, und jeder seiner Soldaten bekommt vierhundert Kupfermünzen. Auch verbannte Männer von Cannae hatte er mit nach Afrika genommen. Nach Italien sollten sie nicht zurück, solange dort ein Feind stand, und nun steht dort keiner mehr.",
+      "seconds": 18.068
+    },
+    {
+      "id": "gewinner-syphax",
+      "text": "Einen berühmten Gefangenen sucht die Menge vergeblich, denn König Syphax, so schreibt Livius, ist kurz vorher in Tibur gestorben. Nach Polybius dagegen hat man ihn im Triumphzug mitgeführt.",
+      "spoken": "Einen berühmten Gefangenen sucht die Menge vergeblich, denn König Syphax, so schreibt Livius, ist kurz vorher in Tibur gestorben. Nach Polybius dagegen hat man ihn im Triumphzug mitgeführt.",
+      "seconds": 10.191
+    },
+    {
+      "id": "gewinner-name",
+      "text": "Scipio bekommt einen neuen Namen, und ob ihn zuerst die Soldaten gerufen haben, das Volk oder ein paar schmeichelnde Freunde, das hat schon Livius nicht mehr herausgefunden. Er heißt jetzt Africanus, und kein römischer Feldherr vor ihm hat den Namen eines Volkes getragen, das er besiegt hat.",
+      "spoken": "Scipio bekommt einen neuen Namen, und ob ihn zuerst die Soldaten gerufen haben, das Volk oder ein paar schmeichelnde Freunde, das hat schon Livius nicht mehr herausgefunden. Er heißt jetzt Africanus, und kein römischer Feldherr vor ihm hat den Namen eines Volkes getragen, das er besiegt hat.",
+      "seconds": 13.94
+    },
+    {
+      "id": "gewinner-rechnung",
+      "text": "Rom hat für diesen Frieden mit ganzen Heeren bezahlt, und der nächste Krieg zeichnet sich schon ab. Im Osten sitzt König Philipp von Makedonien, der nach Cannae auf Hannibals Sieg gewettet hat. Rom hat ihm bereits ausrichten lassen, dass er seinen Krieg haben kann, wenn er so weitermacht.",
+      "spoken": "Rom hat für diesen Frieden mit ganzen Heeren bezahlt, und der nächste Krieg zeichnet sich schon ab. Im Osten sitzt König Philipp von Makedonien, der nach Cannae auf Hannibals Sieg gewettet hat. Rom hat ihm bereits ausrichten lassen, dass er seinen Krieg haben kann, wenn er so weitermacht.",
+      "seconds": 13.604
+    },
+    {
+      "id": "ende-lebt",
+      "text": "Einer ist übrig geblieben. In den Verträgen steht nichts über ihn, und niemand hat ihn ausgeliefert. Hannibal lebt in Karthago, ein Mann von mehr als fünfundvierzig Jahren, der den Krieg gelernt hat, in einer Stadt, die ohne Roms Erlaubnis keinen mehr führen darf.",
+      "spoken": "Einer ist übrig geblieben. In den Verträgen steht nichts über ihn, und niemand hat ihn ausgeliefert. Hannibal lebt in Karthago, ein Mann von mehr als fünfundvierzig Jahren, der den Krieg gelernt hat, in einer Stadt, die ohne Roms Erlaubnis keinen mehr führen darf.",
+      "seconds": 13.031
+    },
+    {
+      "id": "ende-briefe",
+      "text": "Feinde hat er auch hier. Unter ihnen sind Männer, die das Geld der Stadt für sich behalten. Eines Tages wird er ihnen in die Bücher schauen. Und dann werden sie Briefe schreiben, an gute Freunde in Rom.",
+      "spoken": "Feinde hat er auch hier. Unter ihnen sind Männer, die das Geld der Stadt für sich behalten. Eines Tages wird er ihnen in die Bücher schauen. Und dann werden sie Briefe schreiben, an gute Freunde in Rom.",
+      "seconds": 9.439
+    }
+  ]
+}

@@ -1,0 +1,578 @@
+{
+  "title": "Ilipa: nach den zehn Regeln",
+  "language": "de",
+  "beats": [
+    {
+      "id": "auftakt-essen",
+      "text": "Im Süden Spaniens stehen sich zwei Heere gegenüber, und in einem davon wird noch vor Sonnenaufgang gegessen. Der Feldherr hat es so befohlen. Auch die Pferde sind schon gefüttert und gesattelt, und die Männer ahnen, dass es heute ernst wird.",
+      "see": "Dark plain between two hills; on one hill hundreds of small fires go on, horses stand saddled; the other hill is dark",
+      "facts": [
+        "ilipa-fought-on-an-empty-stomach",
+        "scipio-turns-his-line-inside-out"
+      ]
+    },
+    {
+      "id": "auftakt-hunger",
+      "text": "Auf der anderen Seite der Ebene liegt das größere Heer, und dort hat noch niemand gefrühstückt. Bis zum Mittag wird sich das rächen. Und das Frühstück ist nur die eine Hälfte des Plans. Von der anderen wissen nicht einmal die eigenen Soldaten.",
+      "see": "First grey light on the second camp; behind its rampart the backs of elephants; sleeping tents",
+      "facts": [
+        "ilipa-fought-on-an-empty-stomach",
+        "scipio-turns-his-line-inside-out",
+        "ilipa-numbers-disputed",
+        "goldsworthy-half-of-scipios-army-spanish"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge dreiundzwanzig: Ilipa.",
+      "see": "The title over the plain; both hills now in light",
+      "facts": [
+        "ilipa-flight"
+      ]
+    },
+    {
+      "id": "lage-italien",
+      "text": "Im Jahr 206 vor Christus dauert der Krieg schon länger als ein Jahrzehnt. Hannibals Bruder Hasdrubal ist mit einem Heer nach Italien gezogen und dort in der Schlacht gefallen. Seitdem hält Hannibal nur noch Bruttium, den äußersten Winkel im Süden. Von zu Hause bekommt er nichts, denn in Karthago sorgt man sich vor allem um Spanien.",
+      "see": "Campaign map, still: Italy with one dark corner in the toe; the sea between it and Africa stays empty; the light moves west to Spain",
+      "facts": [
+        "livy-hannibal-left-with-bruttium",
+        "hasdrubal-dies-fighting",
+        "livy-carthage-driven-from-spain"
+      ]
+    },
+    {
+      "id": "lage-spanien",
+      "text": "Diese Sorge ist berechtigt, denn die ganze Küste am Mittelmeer und fast der ganze Osten des Landes gehören inzwischen Rom. Den Karthagern bleibt vor allem der Süden am Ozean, rund um die Stadt Gades.",
+      "see": "Spain: the east in red as far as the mountains; Carthage's colour pushed down to the south-west, Gades lit on its island",
+      "facts": [
+        "livy-spain-divided-207"
+      ]
+    },
+    {
+      "id": "lage-scipio",
+      "text": "Verantwortlich dafür ist Publius Scipio, der noch keine dreißig Jahre alt ist. Sein Vater und sein Onkel sind in diesem Land gefallen, und als er ihren Platz übernahm, war Karthago überall im Vorteil. Seitdem hat er Neukarthago erobert und bei Baecula gesiegt. Eine Schlacht, die den ganzen Krieg in Spanien beendet, fehlt ihm noch.",
+      "see": "Scipio's banner at Tarraco; two small faded marks where his father and uncle fell; New Carthage and Baecula flash up red",
+      "facts": [
+        "scipio-chosen-for-spain",
+        "scipio-brothers-killed",
+        "goldsworthy-spain-turned-in-four-campaigns",
+        "new-carthage-stormed",
+        "baecula-hasdrubal-escapes"
+      ]
+    },
+    {
+      "id": "lage-gisgo",
+      "text": "Sein Gegner heißt ebenfalls Hasdrubal, ist aber der Sohn eines gewissen Gisgo. Außer Hannibals Familie hat Karthago keinen berühmteren Feldherrn. Im Jahr zuvor ist er jeder Schlacht ausgewichen und hat seine Männer auf die Städte des Südens verteilt, damit die Mauern sie schützen und sie die Mauern. Scipio hätte eine Stadt nach der anderen belagern müssen, und dafür war ihm die Zeit zu schade.",
+      "see": "Hasdrubal son of Gisgo's banner; his block splits into many small ones that vanish behind town walls; Scipio's column stops and turns back",
+      "facts": [
+        "livy-hasdrubal-hides-his-army-in-towns",
+        "ilipa-numbers-disputed",
+        "livy-spain-divided-207"
+      ]
+    },
+    {
+      "id": "lage-heer",
+      "text": "In diesem Jahr macht er es umgekehrt. Zusammen mit Mago, dem jüngsten Bruder Hannibals, lässt er im ganzen Süden Soldaten ausheben und zieht alle Truppen zusammen. Bei Polybius sind es siebzigtausend Mann zu Fuß, viertausend Reiter und zweiunddreißig Elefanten, bei Livius immerhin fünfzigtausend zu Fuß. Karthago will die Römer damit endgültig aus Spanien vertreiben.",
+      "see": "The small blocks come out of the towns and flow together into one great mass; elephants join at the edge",
+      "facts": [
+        "ilipa-numbers-disputed",
+        "hoyos-ilipa-subtler-than-hannibal"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "lage-lager",
+      "text": "Hasdrubal schlägt sein Lager bei Ilipa auf, vielleicht in der Gegend des heutigen Sevilla, denn der genaue Ort ist umstritten. Er liegt auf einer Anhöhe, die leicht zu verteidigen ist, und davor breitet sich eine offene Ebene aus. Das ist eine Einladung, denn wer hier lagert, der will kämpfen.",
+      "see": "Block map: a camp on rising ground, mountains behind, an empty level plain before it",
+      "facts": [
+        "goldsworthy-ilipa-near-seville",
+        "goldsworthy-half-of-scipios-army-spanish",
+        "ilipa-numbers-disputed",
+        "hoyos-ilipa-subtler-than-hannibal"
+      ]
+    },
+    {
+      "id": "zweifel-zahl",
+      "text": "Scipio nimmt die Einladung an, aber er hat ein Problem. Sein Heer zählt höchstens fünfundvierzigtausend Mann zu Fuß und dreitausend Reiter, und nur etwas mehr als die Hälfte davon sind Römer und Italiker. Alle anderen stammen von spanischen Völkern, und viele von ihnen sind gerade erst angeworben worden.",
+      "see": "Scipio's strength in squares: a little over half solid red, the rest in many different colours",
+      "facts": [
+        "goldsworthy-half-of-scipios-army-spanish",
+        "scipio-does-not-trust-his-spaniards"
+      ]
+    },
+    {
+      "id": "zweifel-vater",
+      "text": "Mit solchen Verbündeten hat seine Familie schon einmal alles verloren. Als sein Vater und sein Onkel in Spanien kämpften, ließen die Einheimischen sie im Stich, und beide kamen dabei um. Scipio braucht diese Männer, denn ohne sie ist sein Heer zu klein. Aber er darf sich nicht darauf verlassen, dass sie standhalten.",
+      "see": "The many-coloured half fades out and in; behind it the two old marks of the fallen Scipios",
+      "facts": [
+        "scipio-does-not-trust-his-spaniards",
+        "scipio-brothers-killed"
+      ]
+    },
+    {
+      "id": "zweifel-loesung",
+      "text": "Also fasst er einen Entschluss. Die Spanier sollen dem Feind zeigen, wie groß sein Heer ist. Gewinnen will er die Schlacht mit seinen eigenen Legionen.",
+      "see": "Scipio's banner alone in front of the two halves of his army; the red half brightens",
+      "facts": [
+        "scipio-does-not-trust-his-spaniards"
+      ]
+    },
+    {
+      "id": "ankunft-angriff",
+      "text": "Als die Römer ankommen und ihr Lager bauen, hält Mago das für seine Gelegenheit. Männer mit Spaten in der Hand sind leichte Beute. Er reitet mit seinen Reitern los, und neben ihm reiten die Numidier unter dem jungen Fürsten Masinissa, auf den sich Karthagos Reiterei vor allem stützt.",
+      "see": "Romans digging a rampart; from the far hill two swarms of horsemen pour onto the plain",
+      "facts": [
+        "horsemen-behind-the-hill-at-ilipa",
+        "livy-masinissa-meets-scipio"
+      ]
+    },
+    {
+      "id": "ankunft-huegel",
+      "text": "Doch Scipio hat damit gerechnet. Als die Angreifer schon fast am Wall sind, bricht hinter einem Hügel eine ebenso große Schar römischer Reiter hervor. Nach einem harten Kampf fliehen die Karthager in ihr Lager zurück. Hasdrubals Heer ist noch immer das größere, aber die Zuversicht ist jetzt auf der anderen Seite der Ebene.",
+      "see": "The view swings behind the hill: rows of still horsemen; they break out into the flank of the attack; riders stream back",
+      "facts": [
+        "horsemen-behind-the-hill-at-ilipa",
+        "ilipa-numbers-disputed"
+      ]
+    },
+    {
+      "id": "reihe-abends",
+      "text": "Darauf beginnt ein seltsames Spiel. An mehreren Tagen hintereinander führt Hasdrubal sein Heer aus dem Lager und stellt es auf, meistens erst spät am Tag. Scipio kommt noch etwas später heraus, dann stehen sich beide Heere gegenüber, und wenn die Sonne untergeht, führt erst der eine und dann der andere seine Männer wieder zurück.",
+      "see": "The plain in time lapse: two lines come out, stand, their shadows grow long, they go back in; again; again",
+      "facts": [
+        "scipio-turns-his-line-inside-out",
+        "ilipa-fought-on-an-empty-stomach"
+      ]
+    },
+    {
+      "id": "reihe-ordnung",
+      "text": "Die Aufstellung ist dabei immer die gleiche. In der Mitte hat Hasdrubal seine besten Leute, die Libyer aus Afrika, und auf beiden Flügeln stehen seine Spanier mit den Elefanten davor, die von Weitem aussehen wie Festungstürme. Auch Scipio hat seine Besten in der Mitte und seine spanischen Verbündeten außen.",
+      "see": "From above, two lines like a mirror: strong blocks in both centres, lighter ones at both ends, elephants like towers",
+      "facts": [
+        "scipio-turns-his-line-inside-out",
+        "best-troops-at-ilipa-never-fight",
+        "ilipa-fought-on-an-empty-stomach"
+      ]
+    },
+    {
+      "id": "reihe-gewohnheit",
+      "text": "So rechnet in beiden Lagern bald jeder damit, dass auch gekämpft wird, wie man hier jeden Tag steht. In der Mitte treffen dann Römer und Karthager aufeinander, um die es in diesem Krieg eigentlich geht. Hasdrubals Libyer dort sind erfahren, und insgesamt ist er in der Überzahl.",
+      "see": "Men at both camps' fires draw the same picture in the sand: strong against strong, in the middle",
+      "facts": [
+        "scipio-turns-his-line-inside-out",
+        "ilipa-fought-on-an-empty-stomach",
+        "best-troops-at-ilipa-never-fight",
+        "ilipa-numbers-disputed",
+        "goldsworthy-half-of-scipios-army-spanish"
+      ]
+    },
+    {
+      "id": "reihe-befehl",
+      "text": "Als Scipio merkt, dass alle fest daran glauben, ändert er seine Aufstellung von Grund auf. Der Befehl geht durch das Lager, bei Livius schon am Abend davor. Männer und Pferde sollen gegessen haben, bevor es losgeht.",
+      "see": "Night; an orderly goes from tent to tent; behind him the fires flare up",
+      "facts": [
+        "scipio-turns-his-line-inside-out",
+        "ilipa-fought-on-an-empty-stomach"
+      ]
+    },
+    {
+      "id": "morgen-reiter",
+      "text": "Beim ersten Licht schickt er seine ganze Reiterei und alle Leichtbewaffneten direkt vor das feindliche Lager. Er selbst folgt mit dem Fußvolk, während die Sonne über den Horizont steigt. Hasdrubal wird vom Geschrei geweckt oder zumindest aufgeschreckt, stürzt aus seinem Zelt und sieht die ganze Ebene voller Feinde.",
+      "see": "Sunrise: horsemen race along the rampart; behind them, small and glittering, the standards of the legions",
+      "facts": [
+        "scipio-turns-his-line-inside-out",
+        "ilipa-fought-on-an-empty-stomach"
+      ]
+    },
+    {
+      "id": "morgen-hast",
+      "text": "Zum Nachdenken bleibt ihm kaum Zeit. Er wirft den Römern seine Reiter entgegen und lässt das Fußvolk antreten, ohne dass jemand gegessen hat. Alles muss schnell gehen, und jeder nimmt den Platz ein, den er schon kennt, die Libyer in der Mitte und die Spanier außen.",
+      "see": "Men run out through the gate, buckling straps; the line forms as on every other day",
+      "facts": [
+        "ilipa-fought-on-an-empty-stomach",
+        "scipio-turns-his-line-inside-out"
+      ]
+    },
+    {
+      "id": "morgen-tausch",
+      "text": "Als die Reihen stehen, erkennt Hasdrubal, was sich drüben verändert hat. In Scipios Mitte sind heute die Spanier, und die Legionen stehen auf den Flügeln.",
+      "see": "From above, the mirror is broken: the Roman line has its strong blocks at both ends",
+      "facts": [
+        "scipio-turns-his-line-inside-out",
+        "goldsworthy-column-in-the-enemys-face"
+      ]
+    },
+    {
+      "id": "morgen-folge",
+      "text": "Seine besten Männer haben damit Gegner vor sich, auf die es gar nicht ankommt, und seine schwächsten stehen den Legionen gegenüber. Doch um seine Befehle noch zu ändern, ist es zu spät.",
+      "see": "Lines link the blocks that face each other: legions against light Iberian foot, Libyans against Scipio's allies",
+      "facts": [
+        "scipio-turns-his-line-inside-out",
+        "best-troops-at-ilipa-never-fight",
+        "goldsworthy-column-in-the-enemys-face",
+        "goldsworthy-hasdrubal-had-no-good-answer"
+      ]
+    },
+    {
+      "id": "morgen-warten",
+      "text": "Er rechnet nun wohl jeden Augenblick mit dem Angriff, doch Scipio greift nicht an. Zwischen den Linien kämpfen die Reiter und die Leichtbewaffneten, ohne dass eine Seite gewinnt, und die beiden großen Heere sehen zu. Vielleicht vergehen so Stunden, die Sonne steigt, es wird heiß, und Scipio zieht den Tag mit Absicht in die Länge.",
+      "see": "Two still lines, a dusty skirmish between them; the shadows under the men shrink towards noon",
+      "facts": [
+        "ilipa-fought-on-an-empty-stomach",
+        "scipio-turns-his-line-inside-out",
+        "goldsworthy-column-in-the-enemys-face"
+      ]
+    },
+    {
+      "id": "angriff-los",
+      "text": "Erst nach langem Warten gibt er das Zeichen. Die Reiter und Leichtbewaffneten ziehen sich durch die Lücken seiner Linie zurück und sammeln sich hinter den beiden Flügeln. Dann rückt das ganze Heer vor, aber die Spanier in der Mitte haben den Befehl, langsam zu gehen.",
+      "see": "The skirmishers vanish through gaps in the line and split to both ends; the whole front starts to move, the centre slower",
+      "facts": [
+        "ilipa-fought-on-an-empty-stomach",
+        "best-troops-at-ilipa-never-fight",
+        "goldsworthy-column-in-the-enemys-face",
+        "scipio-turns-his-line-inside-out"
+      ]
+    },
+    {
+      "id": "angriff-saeulen",
+      "text": "Was nun folgt, hat so nah vor einem Feind noch niemand gewagt. Die Legionen auf dem rechten Flügel drehen sich nach rechts, die auf dem linken nach links, und aus den breiten Linien werden schmale Säulen. Dann schwenken die Spitzen dieser Säulen herum und marschieren geradewegs auf die Karthager zu.",
+      "see": "From above: both wings turn outward, fold into columns, and the heads of the columns bend towards the enemy",
+      "facts": [
+        "goldsworthy-column-in-the-enemys-face",
+        "scipio-turns-his-line-inside-out"
+      ]
+    },
+    {
+      "id": "angriff-tempo",
+      "text": "Eine schmale Säule kommt viel schneller voran als eine lange Linie, die ständig auf ihre Ordnung achten muss. Während Scipios Mitte noch langsam herangeht, sind die Flügel schon weit voraus. Kurz vor dem Feind schwenken sie noch einmal, ziehen sich auseinander und stehen wieder als breite Schlachtreihe da. Reiter und Leichtbewaffnete reichen sogar noch um die Enden von Hasdrubals Linie herum.",
+      "see": "The columns shoot ahead of the slow centre, then unfold like two doors, reaching past the ends of the enemy line",
+      "facts": [
+        "goldsworthy-column-in-the-enemys-face",
+        "best-troops-at-ilipa-never-fight"
+      ]
+    },
+    {
+      "id": "angriff-starr",
+      "text": "Die Karthager sehen dabei zu wie gebannt, und Hasdrubal unternimmt nichts. Das klingt nach einem Fehler, aber er hat kaum eine gute Wahl. Wenn er die Libyer den Legionen in die Seite schickt, bieten sie ihre eigene Seite den Spaniern, die langsam auf sie zukommen.",
+      "see": "Hasdrubal's banner behind his still centre; a dotted arrow to the wing, a second one hits its open side; both fade",
+      "facts": [
+        "goldsworthy-hasdrubal-had-no-good-answer",
+        "goldsworthy-column-in-the-enemys-face",
+        "best-troops-at-ilipa-never-fight"
+      ]
+    },
+    {
+      "id": "kampf-elefanten",
+      "text": "Auf beiden Flügeln schlagen die Römer nun gleichzeitig zu. Die Leichtbewaffneten und Reiter, die um die Enden herumkommen, überschütten die Elefanten mit Speeren. Die verwundeten Tiere laufen kreuz und quer durcheinander und töten Freund und Feind.",
+      "see": "Javelins; the towers begin to sway; elephants break in every direction, through both lines",
+      "facts": [
+        "best-troops-at-ilipa-never-fight",
+        "goldsworthy-hasdrubal-had-no-good-answer",
+        "ilipa-fought-on-an-empty-stomach"
+      ]
+    },
+    {
+      "id": "kampf-fluegel",
+      "text": "Hasdrubals Spanier halten trotzdem stand. Vorn drängen die Legionen, von der Seite kommen Reiter und Speerwerfer, und doch kämpfen sie eine Zeit lang tapfer. Für sie geht es ums Überleben.",
+      "see": "The wing close up: Iberian shields against Roman shields; pressure from two sides; the line bends and does not break",
+      "facts": [
+        "best-troops-at-ilipa-never-fight",
+        "goldsworthy-hasdrubal-had-no-good-answer"
+      ]
+    },
+    {
+      "id": "kampf-libyer",
+      "text": "Mitten in dieser Schlacht stehen Hasdrubals beste Soldaten, die Libyer, und tun nichts. Den Flügeln können sie nicht helfen, weil vor ihnen Scipios Spanier warten. Und die kommen lange nicht nah genug heran, um gegen sie zu kämpfen. So hält ausgerechnet der Teil des Heeres, dem Scipio nicht traut, den stärksten Teil des Feindes fest.",
+      "see": "The centre: strong blocks standing in full order, looking left and right; opposite them the allies, always just out of reach",
+      "facts": [
+        "best-troops-at-ilipa-never-fight",
+        "scipio-does-not-trust-his-spaniards",
+        "goldsworthy-hasdrubal-had-no-good-answer"
+      ]
+    },
+    {
+      "id": "kampf-hunger",
+      "text": "Jetzt rächt sich der leere Magen. In der Mittagshitze stehen die Männer Hasdrubals seit dem Morgen unter Waffen, ohne Essen und mit wachsendem Durst. Manche stützen sich auf ihre Schilde. Die Römer dagegen sind satt, und auf den Flügeln kämpfen ihre besten Männer gegen Hasdrubals schwächere.",
+      "see": "Midday glare: men leaning on their shields; then the red wings, still in step",
+      "facts": [
+        "ilipa-fought-on-an-empty-stomach",
+        "best-troops-at-ilipa-never-fight"
+      ]
+    },
+    {
+      "id": "kampf-flucht",
+      "text": "Langsam weicht Hasdrubals Heer zurück, Schritt für Schritt und noch immer geordnet. Er selbst ruft seinen Männern zu, dass hinter ihnen die Hügel sicher sind, wenn sie nur nicht laufen. Doch als die Römer noch stärker nachdrängen, reißen die Reihen auf, und alle rennen.",
+      "see": "The whole line slides back towards the mountain foot, straight at first; then it frays and dissolves",
+      "facts": [
+        "ilipa-fought-on-an-empty-stomach",
+        "ilipa-flight",
+        "goldsworthy-hasdrubal-had-no-good-answer"
+      ]
+    },
+    {
+      "id": "kampf-regen",
+      "text": "Die Römer folgen ihnen bis an den Wall, und beinahe fällt auch das Lager noch am selben Tag. Da bricht ein Unwetter los, so plötzlich und so heftig, dass die Sieger selbst nur mit Mühe zurückkommen. Das Heer Hasdrubals ist geschlagen, aber es ist noch da.",
+      "see": "Red at the rampart; a wall of rain sweeps over the hill and wipes the picture grey",
+      "facts": [
+        "ilipa-flight",
+        "ilipa-fought-on-an-empty-stomach"
+      ]
+    },
+    {
+      "id": "flucht-nacht",
+      "text": "Erschöpft schleppen seine Männer in der Nacht Steine heran, um den Wall zu erhöhen, weil sie am Morgen den Sturm erwarten. Doch die Gefahr kommt von innen. Ein Fürst der Turdetaner läuft mit einer großen Schar zu den Römern über, und zwei befestigte Städte werden ihnen von den Kommandanten samt der Besatzung übergeben. Bevor noch mehr abfallen, bricht Hasdrubal in der folgenden Nacht heimlich auf.",
+      "see": "Rain, torches, men with stones; then a gap in the camp where a whole block has left; lights go out one by one",
+      "facts": [
+        "ilipa-fought-on-an-empty-stomach"
+      ]
+    },
+    {
+      "id": "flucht-fluss",
+      "text": "Scipio schickt die Reiter voraus, die das fliehende Heer immer wieder von hinten und von der Seite angreifen, bis die Legionen es einholen. Dann ist es kein Kampf mehr. Mit etwa sechstausend Mann, die kaum noch Waffen haben, rettet sich Hasdrubal auf einen steilen Berg, auf dem es nichts zu essen gibt.",
+      "see": "A long column harried by riders; the legions close in; the picture stops before the slaughter; a bare hill with a small ring of men",
+      "facts": [
+        "livy-hasdrubal-deserts-his-army"
+      ]
+    },
+    {
+      "id": "flucht-schiff",
+      "text": "Von dort lässt er seine Männer in der Nacht im Stich, erreicht ein Schiff und entkommt nach Gades. Auch Mago ist geflohen, und das große Heer löst sich auf. Wie viele Männer gefallen sind, ist nicht überliefert.",
+      "see": "One small figure goes down to the shore; a ship; on the hill the fires burn on without a commander",
+      "facts": [
+        "livy-hasdrubal-deserts-his-army",
+        "goldsworthy-no-dead-counted-at-ilipa",
+        "livy-carthage-driven-from-spain",
+        "goldsworthy-idle-soldiers-mutiny"
+      ]
+    },
+    {
+      "id": "flucht-cannae",
+      "text": "Zehn Jahre zuvor hat Hannibal bei Cannae ein Heer besiegt, dessen Stärke in der Mitte lag. Bei Ilipa stand Karthagos Stärke in der Mitte. Ein Historiker unserer Zeit hält Scipios Plan für raffinierter als alles, was Hannibal je versucht hat, und spätestens jetzt weiß der wohl, dass Rom einen Feldherrn hat, der ihm gewachsen ist.",
+      "see": "Two small battle pictures side by side: the crescent of Cannae, the opening doors of Ilipa; then far off, in Bruttium, Hannibal's banner",
+      "facts": [
+        "goldsworthy-ilipa-is-no-cannae",
+        "hoyos-ilipa-subtler-than-hannibal",
+        "goldsworthy-why-so-deep",
+        "goldsworthy-cannae-2-august",
+        "livy-hannibal-left-with-bruttium"
+      ]
+    },
+    {
+      "id": "syphax-plan",
+      "text": "Während alle Scipio für die Eroberung Spaniens feiern, denkt er schon weiter. Er will nach Afrika und den Krieg vor Karthago selbst beenden. Dafür braucht er dort einen Verbündeten, und der mächtigste König im Land ist Syphax, der Herr über den Westen Numidiens.",
+      "see": "Campaign map: Spain in red; Scipio's gaze goes over the strait to Africa; a crown lights up in western Numidia",
+      "facts": [
+        "livy-enemies-on-one-couch",
+        "hoyos-syphax-gets-sophoniba",
+        "livy-hasdrubal-sees-africa-in-danger"
+      ]
+    },
+    {
+      "id": "syphax-hafen",
+      "text": "Syphax will nur mit dem Feldherrn persönlich verhandeln. Das ist gefährlich, denn er steht noch auf der Seite Karthagos, doch Scipio fährt mit nur zwei Schiffen hinüber. Als er sich dem Hafen des Königs nähert, liegt dort schon jemand vor Anker. Es ist Hasdrubal, auf der Flucht aus Spanien, mit sieben Kriegsschiffen.",
+      "see": "Two red ships approach a small harbour; seven masts of the other colour are already in it",
+      "facts": [
+        "livy-enemies-on-one-couch"
+      ]
+    },
+    {
+      "id": "syphax-wind",
+      "text": "Auf offener See wäre Scipio verloren, und schon springen die Karthager zu den Waffen und wollen auslaufen. Aber ein Wind vom Meer schiebt die beiden römischen Schiffe in den Hafen, bevor die Karthager ihre Anker lichten können. Dort gilt der Schutz des Königs, und niemand wagt mehr, etwas zu tun.",
+      "see": "Anchors half up, men running; a gust fills two sails; the red ships glide in between the seven",
+      "facts": [
+        "livy-enemies-on-one-couch"
+      ]
+    },
+    {
+      "id": "syphax-essen",
+      "text": "Syphax genießt es, dass die Feldherren der beiden mächtigsten Völker am selben Tag um seine Freundschaft bitten. Er lädt sie zum Essen ein, und so liegen Scipio und Hasdrubal, die sich eben noch bekriegt haben, nebeneinander auf demselben Polster.",
+      "see": "A king's table; two men on one couch, the red cloak and the other; between them a bowl",
+      "facts": [
+        "livy-enemies-on-one-couch"
+      ]
+    },
+    {
+      "id": "syphax-warnung",
+      "text": "Scipio unterhält sich dabei so gewinnend, dass sogar sein Feind beeindruckt ist. Aber Hasdrubal versteht auch, was dieser Besuch bedeutet. Karthago solle nicht mehr fragen, wie es Spanien verloren hat, sagt er, sondern wie es Afrika behalten kann.",
+      "see": "Hasdrubal looks not at the man beside him but at the door, beyond which the coast of Africa runs east to Carthage",
+      "facts": [
+        "livy-enemies-on-one-couch",
+        "livy-hasdrubal-sees-africa-in-danger"
+      ]
+    },
+    {
+      "id": "syphax-tochter",
+      "text": "Scipio segelt mit einem Bündnis zurück nach Spanien und glaubt wohl, einen König gewonnen zu haben. Doch Hasdrubal hat eine Tochter.",
+      "see": "The two ships leave; at the edge of the hall, half in shadow, a young woman's outline",
+      "facts": [
+        "livy-enemies-on-one-couch",
+        "hoyos-syphax-gets-sophoniba"
+      ]
+    },
+    {
+      "id": "krank-rache",
+      "text": "Zurück in Spanien rechnet Scipio mit der Stadt Iliturgi ab. Nach der Niederlage seines Vaters hatten sich Überlebende dorthin gerettet, und die Einwohner hatten sie verraten und getötet. Seine Soldaten bringen nun alle um, die sie finden, auch Frauen und kleine Kinder, und reißen die Häuser nieder, bis von der Stadt nichts mehr übrig ist.",
+      "see": "A hill town, smoke over it; the outline of its walls is taken away stone by stone until the hill is bare",
+      "facts": [
+        "livy-iliturgi-wiped-out"
+      ]
+    },
+    {
+      "id": "krank-geruecht",
+      "text": "Dann wird er plötzlich schwer krank, und mit jedem, der davon erzählt, wird es schlimmer, bis es im ganzen Land heißt, Scipio sei tot. Nun zeigt sich, dass Spanien nicht Rom gehorcht, sondern vor allem ihm.",
+      "see": "A closed tent; from it rings run out over the map of Spain, and with each ring the lights grow redder",
+      "facts": [
+        "livy-rumour-shakes-spain",
+        "goldsworthy-spain-turned-in-four-campaigns",
+        "goldsworthy-idle-soldiers-mutiny",
+        "livy-mutiny-at-sucro"
+      ]
+    },
+    {
+      "id": "krank-fuersten",
+      "text": "Mandonius und Indibilis, zwei Brüder und mächtige Fürsten, hatten gehofft, nach der Vertreibung der Karthager selbst über Spanien zu herrschen. Jetzt sehen sie ihre Gelegenheit und plündern das Land der römischen Verbündeten.",
+      "see": "North of the Ebro two banners turn away from the red ones; smoke over the fields",
+      "facts": [
+        "livy-rumour-shakes-spain",
+        "livy-scipio-wants-no-hostages"
+      ]
+    },
+    {
+      "id": "krank-sucro",
+      "text": "Schlimmer ist, was in seinem eigenen Heer geschieht. Bei Sucro stehen achttausend römische Soldaten, einige davon schon seit mehr als zehn Jahren in Spanien. Wenn der Krieg gewonnen ist, fragen sie, warum schickt man sie nicht nach Hause, und wo bleibt ihr Sold? Sie jagen ihre Offiziere fort und machen zwei einfache Soldaten zu Feldherren.",
+      "see": "A Roman camp; officers are pushed out of the gate; two plain soldiers with rods and axes carried before them",
+      "facts": [
+        "livy-mutiny-at-sucro",
+        "goldsworthy-idle-soldiers-mutiny"
+      ]
+    },
+    {
+      "id": "meuterei-falle",
+      "text": "Scipio ist aber nicht tot, und er erholt sich. Zum ersten Mal steht er vor einem Aufstand der eigenen Leute, und er fürchtet, dass die Soldaten zu weit gehen oder er selbst zu hart straft. Also verspricht er ihnen den Sold und lässt sie nach Neukarthago kommen, um ihn abzuholen.",
+      "see": "The tent opens; a thin man steps out; letters go to Sucro; the eight thousand set off along the coast",
+      "facts": [
+        "livy-mutiny-ended-with-swords-on-shields",
+        "livy-mutiny-at-sucro"
+      ]
+    },
+    {
+      "id": "meuterei-abend",
+      "text": "Kurz vor der Stadt hören sie, dass Scipios übriges Heer am nächsten Morgen gegen Mandonius und Indibilis ausrücken wird. Das freut sie, denn dann ist der Feldherr allein und in ihrer Hand. Am Abend werden sie freundlich empfangen, und ihre fünfunddreißig Anführer sind bei freundlichen Gastgebern zum Wein eingeladen. In der Nacht liegen sie alle in Ketten.",
+      "see": "New Carthage at dusk, open gates, friendly torches; thirty-five doors close one by one; the lamps go out",
+      "facts": [
+        "livy-mutiny-ended-with-swords-on-shields"
+      ]
+    },
+    {
+      "id": "meuterei-morgen",
+      "text": "Am Morgen strömt die Menge auf den Markt, um dem Feldherrn Angst zu machen. Doch das Heer ist nur bis an das Tor marschiert und umgekehrt, und nun stellt es sich bewaffnet hinter den unbewaffneten Männern auf. Vor ihnen sitzt Scipio, und er sieht nicht krank aus.",
+      "see": "The square fills with men without weapons; behind them, quietly, rows of shields close every street",
+      "facts": [
+        "livy-mutiny-ended-with-swords-on-shields"
+      ]
+    },
+    {
+      "id": "meuterei-urteil",
+      "text": "Er wisse nicht einmal, wie er sie nennen solle, sagt er ihnen, Bürger, Soldaten oder Feinde. Als er fertig ist, schlagen die Bewaffneten mit den Schwertern an ihre Schilde. Die fünfunddreißig werden vor aller Augen ausgepeitscht und enthauptet, und niemand gibt einen Laut von sich. Danach schwört jeder der anderen einen neuen Eid und bekommt seinen Sold bis zur letzten Münze.",
+      "see": "Swords beat on shields; the crowd bows its heads; then a table, a list, one man after another with raised hand and open purse",
+      "facts": [
+        "livy-mutiny-ended-with-swords-on-shields",
+        "livy-what-shall-i-call-you"
+      ]
+    },
+    {
+      "id": "meuterei-gnade",
+      "text": "Danach zieht er gegen Mandonius und Indibilis und schlägt sie. Als sie um Gnade bitten, verlangt er weder ihre Waffen noch Geiseln, sondern nur Geld für den Sold seiner Männer. Wenn sie noch einmal abfallen, sagt er, wird er nicht unschuldige Geiseln bestrafen, sondern sie selbst.",
+      "see": "A narrow valley, a short fight; Mandonius on his knees; Scipio points at the sword at the prince's side and leaves it there",
+      "facts": [
+        "livy-cattle-as-bait",
+        "livy-scipio-wants-no-hostages"
+      ]
+    },
+    {
+      "id": "gades-pferde",
+      "text": "Währenddessen sitzt Mago mit dem letzten Rest der karthagischen Macht auf der Insel Gades fest. Bei ihm ist Masinissa mit seinen Numidiern. Eines Tages klagt der junge Fürst, dass seine Pferde auf der engen Insel zugrunde gehen, und bittet, mit ihnen auf dem Festland plündern zu dürfen. Mago erlaubt es.",
+      "see": "Gades: a narrow island full of horses; a bridge of boats; the riders cross to the mainland and scatter",
+      "facts": [
+        "livy-masinissa-meets-scipio",
+        "livy-carthage-driven-from-spain"
+      ]
+    },
+    {
+      "id": "gades-treffen",
+      "text": "Die Pferde sind nur ein Vorwand. Irgendwo auf dem Festland trifft Masinissa heimlich den Mann, gegen den er bei Ilipa gekämpft hat. Er dankt Scipio dafür, dass der ihm nach der Schlacht von Baecula den gefangenen Neffen zurückgeschickt hat, und bietet ihm seine Hilfe an. Wenn Rom diesen Feldherrn nach Afrika schickt, sagt er, dann hat Karthago nicht mehr lange zu leben.",
+      "see": "Night, a few men on each side; the prince takes off his helmet; two right hands",
+      "facts": [
+        "livy-masinissa-meets-scipio",
+        "horsemen-behind-the-hill-at-ilipa",
+        "livy-massiva-sent-home"
+      ]
+    },
+    {
+      "id": "gades-zurueck",
+      "text": "Warum er die Seite wechselt, war damals nicht leicht zu erkennen. Vorläufig soll es auch niemand merken, denn Masinissa plündert zum Schein noch ein paar Felder und kehrt zu Mago zurück.",
+      "see": "The riders come back over the boats with a little booty; Mago waves them in",
+      "facts": [
+        "livy-masinissa-meets-scipio",
+        "livy-masinissa-talks-in-secret"
+      ]
+    },
+    {
+      "id": "gades-befehl",
+      "text": "Mago hat Spanien inzwischen aufgegeben. Aus Karthago kommt der Befehl, mit der Flotte nach Italien zu fahren, dort Gallier und Ligurer anzuwerben und seinem Bruder Hannibal zu helfen. Um das zu bezahlen, plündert er in Gades die Stadtkasse und sogar die Tempel und nimmt auch den Bürgern ihr Gold und Silber ab.",
+      "see": "Ships are loaded in Gades; temple doors stand open; sacks and bowls go aboard under the eyes of the townspeople",
+      "facts": [
+        "livy-mago-robs-the-temples-of-gades"
+      ]
+    },
+    {
+      "id": "gades-mauer",
+      "text": "Unterwegs versucht er noch, Neukarthago im Handstreich zu nehmen, nachts und an derselben Stelle der Mauer, über die einst Scipio in die Stadt kam. Aber die Römer sind gewarnt und warten schon hinter dem Tor. Viele seiner Männer ertrinken, als sie im Dunkeln zu den Schiffen zurückschwimmen.",
+      "see": "Night: figures with ladders under the wall by the lagoon; the gate flies open; torches; black water",
+      "facts": [
+        "livy-mago-fails-at-new-carthage"
+      ]
+    },
+    {
+      "id": "gades-kreuz",
+      "text": "Als er nach Gades zurückkehrt, ist auch dieses Tor geschlossen. Mago lockt die obersten Beamten der Stadt zu einem Gespräch heraus und lässt sie auspeitschen und kreuzigen. Dann segelt er davon, und kaum ist er fort, ergibt sich Gades den Römern.",
+      "see": "The closed gate of Gades; three men come out to talk; the camera stays on the gate; the sails leave; the town turns red",
+      "facts": [
+        "livy-mago-crucifies-magistrates",
+        "livy-carthage-driven-from-spain"
+      ]
+    },
+    {
+      "id": "ende-spanien",
+      "text": "Mit Hannibals Vater hat die Herrschaft seiner Familie in Spanien begonnen, von hier ist Hannibal selbst nach Italien aufgebrochen. Jetzt, im vierzehnten Jahr des Krieges, gehört den Karthagern dort nichts mehr.",
+      "see": "Campaign map: the last spot of Carthage's colour in Spain goes out; the old route from New Carthage to the Alps glows once and fades",
+      "facts": [
+        "livy-carthage-driven-from-spain",
+        "hoyos-ilipa-subtler-than-hannibal",
+        "hoyos-ilipa-subtler-than-hannibal",
+        "army-at-the-ebro"
+      ]
+    },
+    {
+      "id": "ende-rom",
+      "text": "Scipio kommt nach Rom zurück, und sein Ruhm eilt ihm voraus. Einen Triumphzug bekommt er nicht, weil er noch nie ein hohes Amt hatte. Aber zur Wahl der Konsuln strömen mehr Menschen als zu jeder anderen in diesem Krieg. Sie wollen ihn auch sehen, und sie wählen ihn, obwohl er noch so jung ist.",
+      "see": "Rome: crowds before a house, crowds on the Capitol, white smoke from a great sacrifice; hands go up",
+      "facts": [
+        "livy-crowds-come-to-see-scipio",
+        "goldsworthy-no-triumph-for-scipio"
+      ]
+    },
+    {
+      "id": "ende-afrika",
+      "text": "Das Volk erwartet, dass er den Krieg nach Afrika trägt und dort beendet. Doch noch steht Hannibal in Italien, und im Senat sitzt ein alter Mann, der ihn einst am Sieg gehindert hat. Fabius, der Zauderer, hält Scipios Plan für überstürzt und gefährlich.",
+      "see": "The Senate house; a young man in the middle; from the front bench an old one rises slowly on his stick",
+      "facts": [
+        "livy-crowds-come-to-see-scipio",
+        "livy-hannibal-left-with-bruttium",
+        "livy-fabius-against-the-africa-plan",
+        "livy-fabius-kept-hannibal-from-winning"
+      ]
+    }
+  ]
+}

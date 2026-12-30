@@ -1,0 +1,408 @@
+{
+  "episode": "syphax-und-masinissa",
+  "version": 1,
+  "date": "2026-12-30",
+  "language": "de",
+  "covers": "Die ganze Folge 26 in zehn Szenen, gebaut nach den zehn Regeln des Erzählers. Entstanden zusammen mit dem Skript syphax-und-masinissa-a.",
+  "archetype": "duel",
+  "why": "Zwei Könige nehmen einander abwechselnd alles weg. Der Zuschauer sieht erst den Jäger, dann den Gejagten, und am Ende sind die Rollen vertauscht.",
+  "stakes": "Wer Numidien hat, hat die Reiter. Und wer die Reiter hat, gewinnt die letzte Schlacht dieses Krieges.",
+  "viewer_knows": [
+    {
+      "what": "Masinissa lebt. Syphax und Karthago halten ihn für tot.",
+      "facts": [
+        "livy-masinissa-swims-for-his-life",
+        "cavalry-returns-at-zama"
+      ],
+      "until": "der-raeuber"
+    },
+    {
+      "what": "Masinissas Reiter werden in der letzten Schlacht gebraucht.",
+      "facts": [
+        "livy-masinissa-swims-for-his-life",
+        "cavalry-returns-at-zama"
+      ],
+      "until": "das-gift"
+    }
+  ],
+  "arcs": [
+    "zwei-koenige-in-numidien"
+  ],
+  "blocks": [
+    {
+      "id": "der-fluss",
+      "place": "Eine Ebene in Afrika",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Fünf Reiter fliehen, und ein Fluss versperrt ihnen den Weg",
+          "facts": [
+            "livy-masinissa-swims-for-his-life"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Sie springen hinein, und man hält Masinissa für tot",
+          "facts": [
+            "livy-masinissa-swims-for-his-life"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Er zieht sich am anderen Ufer an Land",
+          "facts": [
+            "livy-masinissa-swims-for-his-life",
+            "cavalry-returns-at-zama"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Auf seine Reiter wird es ankommen",
+        "facts": [
+          "livy-masinissa-swims-for-his-life",
+          "cavalry-returns-at-zama"
+        ]
+      }
+    },
+    {
+      "id": "zwei-koenige",
+      "place": "Numidien und Spanien",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Rom schickt Syphax einen Ausbilder",
+          "facts": [
+            "livy-statorius-trains-numidian-foot",
+            "livy-syphax-asks-for-a-drillmaster",
+            "livy-syphax-drills-a-raw-army"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Karthago verbündet sich mit den Massyliern",
+          "facts": [
+            "livy-gala-sides-with-carthage",
+            "livy-masinissa-beats-syphax"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Der siebzehnjährige Masinissa schlägt Syphax",
+          "facts": [
+            "livy-gala-sides-with-carthage",
+            "livy-masinissa-beats-syphax"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Er hat Scipios Vater gehetzt und dem Sohn die Hand gegeben",
+        "facts": [
+          "livy-masinissa-hunts-publius",
+          "livy-masinissa-meets-scipio"
+        ]
+      }
+    },
+    {
+      "id": "das-erbe",
+      "place": "Im Land der Massylier",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Sein Vater stirbt, ein Rivale nimmt den Thron",
+          "facts": [
+            "livy-masinissa-wins-his-fathers-kingdom"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Masinissa holt ihn sich mit wenigen Männern zurück",
+          "facts": [
+            "livy-masinissa-wins-his-fathers-kingdom"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hasdrubal warnt Syphax vor dieser Flamme",
+          "facts": [
+            "livy-masinissa-lives-by-robbery"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Masinissa verliert alles und flieht auf einen Berg",
+        "facts": [
+          "livy-masinissa-lives-by-robbery",
+          "hoyos-syphax-takes-all-numidia"
+        ]
+      }
+    },
+    {
+      "id": "der-raeuber",
+      "place": "Berge, Höhle, Küste",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Aus dem König wird ein Räuber",
+          "facts": [
+            "livy-masinissa-lives-by-robbery"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Karthago beschwert sich, und Syphax schickt einen Offizier",
+          "facts": [
+            "livy-masinissa-lives-by-robbery",
+            "livy-masinissa-swims-for-his-life"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Der Totgeglaubte kommt zurück",
+          "facts": [
+            "livy-masinissa-swims-for-his-life"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Syphax greift von zwei Seiten an",
+          "facts": [
+            "livy-masinissa-breaks-out-with-two-hundred"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Mit sechzig Mann wartet er auf die Römer",
+        "facts": [
+          "livy-masinissa-breaks-out-with-two-hundred",
+          "livy-masinissa-urges-haste"
+        ]
+      }
+    },
+    {
+      "id": "die-braut",
+      "place": "Am Hof des Syphax",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Rom und Karthago werben um Syphax",
+          "facts": [
+            "livy-enemies-on-one-couch"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hasdrubal gibt ihm seine Tochter",
+          "facts": [
+            "livy-syphax-marries-hasdrubals-daughter",
+            "hoyos-syphax-gets-sophoniba",
+            "syphax-stays-for-his-wife"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Nun steht Syphax gegen Rom und hat schon zweimal verloren",
+          "facts": [
+            "livy-syphax-drills-a-raw-army",
+            "celtiberians-die-where-they-stand",
+            "livy-roman-foot-stops-the-numidian-horse"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Masinissas Volk nimmt seinen König wieder auf",
+        "facts": [
+          "livy-syphax-drills-a-raw-army",
+          "celtiberians-die-where-they-stand"
+        ]
+      }
+    },
+    {
+      "id": "die-schlacht",
+      "place": "Numidien",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Syphax ordnet ein neues Heer nach römischer Art",
+          "facts": [
+            "livy-syphax-drills-a-raw-army",
+            "livy-syphax-asks-for-a-drillmaster",
+            "livy-statorius-trains-numidian-foot"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Fast alle darin sind Anfänger",
+          "facts": [
+            "livy-syphax-drills-a-raw-army",
+            "livy-roman-foot-stops-the-numidian-horse"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Trotzdem drückt seine Menge die Römer zurück",
+          "facts": [
+            "livy-roman-foot-stops-the-numidian-horse",
+            "livy-syphax-drills-a-raw-army"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Fußvolk tritt in die Lücken, und der Ansturm steht",
+          "facts": [
+            "livy-roman-foot-stops-the-numidian-horse"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Syphax stürzt und wird gefangen",
+        "facts": [
+          "syphax-captured"
+        ]
+      }
+    },
+    {
+      "id": "cirta",
+      "place": "Cirta",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Masinissa zeigt der Stadt ihren König in Ketten",
+          "facts": [
+            "livy-cirta-opens-its-gates",
+            "hoyos-towns-of-syphax"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Das Tor geht auf",
+          "facts": [
+            "livy-cirta-opens-its-gates"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Sophoniba bittet, dass kein Römer über sie bestimmt",
+          "facts": [
+            "livy-sophoniba-begs-masinissa"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er verspricht es und heiratet sie",
+          "facts": [
+            "livy-sophoniba-begs-masinissa",
+            "livy-masinissa-marries-the-captive-queen",
+            "livy-scipio-takes-sophoniba-from-masinissa"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Laelius ist wütend, und Scipio soll entscheiden",
+        "facts": [
+          "livy-masinissa-marries-the-captive-queen"
+        ]
+      }
+    },
+    {
+      "id": "der-gefangene",
+      "place": "In Scipios Lager",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Scipio fragt Syphax, warum er das Bündnis brach",
+          "facts": [
+            "livy-syphax-blames-his-wife",
+            "livy-enemies-on-one-couch"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Syphax gibt Sophoniba die Schuld",
+          "facts": [
+            "livy-syphax-blames-his-wife",
+            "livy-masinissa-marries-the-captive-queen"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Und sie ist jetzt mit Masinissa verheiratet",
+        "facts": [
+          "livy-syphax-blames-his-wife",
+          "livy-scipio-takes-sophoniba-from-masinissa"
+        ]
+      }
+    },
+    {
+      "id": "das-gift",
+      "place": "In Scipios und Masinissas Zelt",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Scipio fordert Sophoniba für Rom",
+          "facts": [
+            "livy-scipio-takes-sophoniba-from-masinissa"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Masinissa hat ihr ein Versprechen gegeben",
+          "facts": [
+            "livy-scipio-takes-sophoniba-from-masinissa",
+            "livy-sophoniba-drinks-the-poison"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er schickt ihr Gift, und sie trinkt",
+          "facts": [
+            "livy-sophoniba-drinks-the-poison"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Scipio macht ihn zum König",
+          "facts": [
+            "livy-masinissa-honoured-as-king"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Auf ganz Numidien darf er hoffen",
+        "facts": [
+          "livy-masinissa-honoured-as-king"
+        ]
+      }
+    },
+    {
+      "id": "die-aeltesten",
+      "place": "In Scipios Lager",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Dreißig Älteste bitten um Frieden und beschuldigen Hannibal",
+          "facts": [
+            "livy-carthages-elders-throw-themselves-down",
+            "livy-scipios-peace-terms-of-203",
+            "livy-carthage-plays-for-time"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Sie wollen nur Zeit gewinnen",
+          "facts": [
+            "livy-carthage-plays-for-time",
+            "livy-carthages-elders-throw-themselves-down",
+            "carthage-recalls-hannibal-after-the-great-plains"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Sie warten auf den Mann, dem sie die Schuld geben",
+        "facts": [
+          "livy-carthage-plays-for-time",
+          "livy-carthages-elders-throw-themselves-down"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "episode": "der-frieden",
+  "version": 1,
+  "date": "2026-12-30",
+  "language": "de",
+  "covers": "Die ganze Folge 29 in neun Szenen, gebaut nach den zehn Regeln des Erzählers. Entstanden zusammen mit dem Skript der-frieden-a.",
+  "archetype": "aftermath",
+  "why": "Der Zuschauer sieht die Schiffe brennen und fragt sich, warum ausgerechnet Hannibal dazu geraten hat.",
+  "stakes": "Karthago kann alles verlieren, auch die Stadt selbst. Jeder Preis wird daran gemessen.",
+  "viewer_knows": [
+    {
+      "what": "Hannibal hat den Frieden durchgesetzt. Warum, erfährt man erst im Rat.",
+      "facts": [
+        "livy-carthages-fleet-burns",
+        "hannibal-pulls-a-speaker-down"
+      ],
+      "until": "der-rat"
+    }
+  ],
+  "arcs": [
+    "37-elefanten",
+    "vom-schwur-zum-gift",
+    "zwei-koenige-in-numidien"
+  ],
+  "blocks": [
+    {
+      "id": "das-feuer",
+      "place": "Vor Karthago",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Karthagos Flotte brennt auf dem Meer",
+          "facts": [
+            "livy-carthages-fleet-burns",
+            "hoyos-why-the-peace-was-not-worse"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Kein Feind hat sie besiegt, sie wurde übergeben",
+          "facts": [
+            "livy-carthages-fleet-burns",
+            "hannibal-pulls-a-speaker-down",
+            "hoyos-why-the-peace-was-not-worse"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Hannibal hat dazu geraten",
+        "facts": [
+          "livy-carthages-fleet-burns",
+          "hannibal-pulls-a-speaker-down"
+        ]
+      }
+    },
+    {
+      "id": "die-angst",
+      "place": "Vor dem Hafen und in Tunes",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Scipio fährt vor den Hafen",
+          "facts": [
+            "livy-ship-with-olive-branches",
+            "zama-losses",
+            "hannibal-escapes-to-adrumetum"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Zehn Männer mit Ölzweigen flehen ihn an",
+          "facts": [
+            "livy-ship-with-olive-branches"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Im Kriegsrat will man die Stadt zerstören",
+          "facts": [
+            "livy-why-carthage-is-spared",
+            "carthage-attacks-scipios-envoys"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Mauern, Zeit und vielleicht Hannibal sprechen dagegen",
+          "facts": [
+            "hoyos-why-the-peace-was-not-worse",
+            "livy-why-carthage-is-spared"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Scipio entscheidet sich für den Frieden. Zu welchem Preis?",
+        "facts": [
+          "hoyos-why-the-peace-was-not-worse",
+          "livy-why-carthage-is-spared"
+        ]
+      }
+    },
+    {
+      "id": "der-preis",
+      "place": "In Tunes",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Karthago behält Land und Gesetze",
+          "facts": [
+            "polybius-carthage-keeps-its-laws",
+            "peace-terms-201",
+            "hoyos-why-the-peace-was-not-worse"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Schiffe und Elefanten muss es abgeben",
+          "facts": [
+            "peace-terms-201",
+            "elephants-thirty-seven",
+            "elephants-die-after-trebia"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Fünfzig Jahre lang wird es zahlen",
+          "facts": [
+            "peace-terms-201",
+            "polybius-carthage-keeps-its-laws",
+            "polybius-rome-makes-the-peace-harder"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Ohne Rom darf es keinen Krieg mehr führen",
+          "facts": [
+            "peace-terms-201"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "elephants-die-after-trebia"
+        ],
+        "how": "Gesagt wird, dass fast alle Elefanten starben. Wann genau und wie viele übrig blieben, bleibt offen."
+      },
+      "hook": {
+        "what": "Und nebenan regiert Masinissa",
+        "facts": [
+          "polybius-masinissas-claim-in-the-peace",
+          "peace-terms-201"
+        ]
+      }
+    },
+    {
+      "id": "der-rat",
+      "place": "Im Rat von Karthago",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ein Mann spricht gegen den Frieden",
+          "facts": [
+            "hannibal-pulls-a-speaker-down"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hannibal zerrt ihn herunter",
+          "facts": [
+            "hannibal-pulls-a-speaker-down"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er entschuldigt sich und redet für den Frieden",
+          "facts": [
+            "hannibal-pulls-a-speaker-down"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Wie sein Vater muss er einen verlorenen Krieg beenden",
+        "facts": [
+          "polybius-hamilcar-has-to-make-peace",
+          "oath-at-the-altar"
+        ]
+      }
+    },
+    {
+      "id": "rom-entscheidet",
+      "place": "Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ein Konsul will den Ruhm für sich",
+          "facts": [
+            "livy-a-consul-wants-the-glory"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Karthagos Gesandte geben wenigen Männern die Schuld",
+          "facts": [
+            "livy-by-the-same-gods",
+            "livy-hanno-warns-carthage"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Das Volk will den Frieden und Scipio",
+          "facts": [
+            "livy-a-consul-wants-the-glory",
+            "livy-war-ends-in-its-seventeenth-year",
+            "cannae-dead-livy"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "cannae-dead-livy"
+        ],
+        "how": "Hier wird keine Zahl der Toten genannt."
+      },
+      "hook": {
+        "what": "Der Krieg soll enden",
+        "facts": [
+          "livy-a-consul-wants-the-glory",
+          "livy-war-ends-in-its-seventeenth-year"
+        ]
+      }
+    },
+    {
+      "id": "die-uebergabe",
+      "place": "Vor den Toren Karthagos",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Viertausend Gefangene kommen frei",
+          "facts": [
+            "livy-fate-of-the-deserters",
+            "livy-the-name-africanus",
+            "livy-the-name-africanus"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Überläufer sterben",
+          "facts": [
+            "livy-fate-of-the-deserters"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Flotte brennt, und Karthagos Seemacht ist zu Ende",
+          "facts": [
+            "livy-carthages-fleet-burns",
+            "hoyos-why-the-peace-was-not-worse"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Der alte Hanno hatte gewarnt",
+        "facts": [
+          "livy-hanno-warns-carthage",
+          "livy-carthages-fleet-burns"
+        ]
+      }
+    },
+    {
+      "id": "das-lachen",
+      "place": "Im Rat von Karthago",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Das erste Geld wird fällig, und alle weinen",
+          "facts": [
+            "livy-hannibal-laughs"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hannibal lacht, und er sagt warum",
+          "facts": [
+            "livy-hannibal-laughs"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "livy-hannibal-laughs",
+          "hoyos-the-laugh-is-probably-invented"
+        ],
+        "how": "Die Szene wird erzählt, und gleich danach steht, dass sie wahrscheinlich erfunden ist und das erste Geld erst später fällig war."
+      },
+      "hook": {
+        "what": "Um das Geld wird es noch Streit geben",
+        "facts": [
+          "hoyos-the-laugh-is-probably-invented",
+          "livy-hannibal-laughs"
+        ]
+      }
+    },
+    {
+      "id": "die-gewinner",
+      "place": "Cirta, Italien, Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Masinissa bekommt sein Reich",
+          "facts": [
+            "livy-masinissa-gets-cirta",
+            "polybius-masinissas-claim-in-the-peace",
+            "livy-masinissa-swims-for-his-life"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Scipio zieht im Triumph ein und heißt Africanus",
+          "facts": [
+            "livy-scipios-road-to-rome",
+            "livy-men-of-cannae-go-to-africa",
+            "livy-cannae-men-ask-to-fight"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Der nächste Krieg zeichnet sich schon ab",
+          "facts": [
+            "livy-philip-waited-for-a-winner",
+            "macedonians-at-zama-disputed",
+            "hannibal-offers-what-the-war-was-about"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "macedonians-at-zama-disputed"
+        ],
+        "how": "Gesagt wird nur, dass Rom Philipp gedroht hat. Ob Makedonen bei Zama kämpften, wird nicht behauptet."
+      },
+      "hook": {
+        "what": "König Philipp kann seinen Krieg haben",
+        "facts": [
+          "livy-philip-waited-for-a-winner",
+          "macedonians-at-zama-disputed"
+        ]
+      }
+    },
+    {
+      "id": "der-uebrige",
+      "place": "Karthago",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal ist übrig geblieben",
+          "facts": [
+            "peace-terms-201",
+            "hannibal-pulls-a-speaker-down",
+            "livy-hannibals-enemies-write-to-rome"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Er hat auch hier Feinde",
+          "facts": [
+            "livy-hannibals-enemies-write-to-rome",
+            "livy-hannibal-finds-the-stolen-money"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Eines Tages werden sie Briefe nach Rom schreiben",
+        "facts": [
+          "livy-hannibals-enemies-write-to-rome",
+          "livy-hannibal-finds-the-stolen-money"
+        ]
+      }
+    }
+  ]
+}

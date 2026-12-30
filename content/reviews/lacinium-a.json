@@ -1,0 +1,1142 @@
+{
+  "script": "lacinium-a",
+  "hash": "0368d9b878489bc54b8137d36cc3eda1bee1b94ebfcbe5e7022aad47968b6d98",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "auftakt-kap",
+      "n": 1,
+      "text": "Im Süden Italiens steht ein Tempel der Juno, und in diesem Sommer lagert in seiner Nähe ein Heer.",
+      "verdict": "supported",
+      "reason": "Livy 28.46 [14]-[16]"
+    },
+    {
+      "beat": "auftakt-kap",
+      "n": 2,
+      "text": "Sein Feldherr lässt dort einen Altar errichten, und auf den Altar kommt eine gewaltige Inschrift, einmal auf Punisch und einmal auf Griechisch.",
+      "verdict": "supported",
+      "reason": "Livy 28.46 [16]"
+    },
+    {
+      "beat": "auftakt-zahlen",
+      "n": 1,
+      "text": "Der Mann, der sie schreiben lässt, ist Hannibal.",
+      "verdict": "supported",
+      "reason": "Livy 28.46 [16]"
+    },
+    {
+      "beat": "auftakt-zahlen",
+      "n": 2,
+      "text": "Er erzählt darin seine eigenen Taten, und das in großen Worten.",
+      "verdict": "supported",
+      "reason": "Livy 28.46 [16]"
+    },
+    {
+      "beat": "auftakt-zahlen",
+      "n": 3,
+      "text": "Doch einem späteren Leser fallen vor allem die Zahlen auf.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33 [17]-[18], 3.56 [4]"
+    },
+    {
+      "beat": "auftakt-zahlen",
+      "n": 4,
+      "text": "Eine davon verrät, wie viele Männer ihm nach dem Marsch über die Alpen noch geblieben sind.",
+      "verdict": "supported",
+      "reason": "Polybius 3.56 [4]"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge vierundzwanzig: Hannibals eigener Bericht.",
+      "verdict": "supported",
+      "reason": "title only"
+    },
+    {
+      "beat": "lage-winkel",
+      "n": 1,
+      "text": "Der Krieg geht in sein vierzehntes Jahr.",
+      "verdict": "supported",
+      "reason": "Livy 28.39 [2], 28.16 [14]"
+    },
+    {
+      "beat": "lage-winkel",
+      "n": 2,
+      "text": "Hannibals Bruder Hasdrubal ist in Italien mit seinem ganzen Heer untergegangen.",
+      "verdict": "supported",
+      "reason": "Livy 28.12 [6], Polybius 11.1 and 11.2"
+    },
+    {
+      "beat": "lage-winkel",
+      "n": 3,
+      "text": "Danach hat Hannibal fast alles aufgegeben, was er in Italien gewonnen hatte.",
+      "verdict": "supported",
+      "reason": "Livy 28.12 [6]"
+    },
+    {
+      "beat": "lage-winkel",
+      "n": 4,
+      "text": "Er hält nur noch Bruttium, die Spitze des Stiefels, und dort reicht das Getreide kaum für seine Männer.",
+      "verdict": "supported",
+      "reason": "Livy 28.12 [6]-[7]"
+    },
+    {
+      "beat": "lage-heer",
+      "n": 1,
+      "text": "Aus Karthago kommt nichts, und Hannibals Soldaten stammen aus vielen Völkern und haben weder Sprache noch Götter noch Gesetze gemeinsam, und oft fehlen ihnen Sold und Brot.",
+      "verdict": "supported",
+      "reason": "Livy 28.12 [3]-[5], [9]"
+    },
+    {
+      "beat": "lage-heer",
+      "n": 2,
+      "text": "Trotzdem hat es in all den Jahren unter ihm keine einzige Meuterei gegeben.",
+      "verdict": "supported",
+      "reason": "Livy 28.12 [3]-[6]"
+    },
+    {
+      "beat": "lage-heer",
+      "n": 3,
+      "text": "Selbst der Römer Livius fragt sich, ob Hannibal im Unglück nicht noch mehr zu bewundern ist als im Glück.",
+      "verdict": "supported",
+      "reason": "Livy 28.12 [2]"
+    },
+    {
+      "beat": "lage-furcht",
+      "n": 1,
+      "text": "Auch die Römer wissen, wen sie vor sich haben.",
+      "verdict": "supported",
+      "reason": "Livy 28.12 [1]"
+    },
+    {
+      "beat": "lage-furcht",
+      "n": 2,
+      "text": "Um ihn herum bricht alles zusammen, aber solange er stillhält, reizen sie ihn nicht.",
+      "verdict": "supported",
+      "reason": "Livy 28.12 [1]"
+    },
+    {
+      "beat": "lage-furcht",
+      "n": 3,
+      "text": "Er sitzt in einem Winkel Italiens, und noch immer traut sich niemand, ihn dort herauszuholen.",
+      "verdict": "supported",
+      "reason": "Livy 28.12 [1], [6]"
+    },
+    {
+      "beat": "senat-sagunt",
+      "n": 1,
+      "text": "In Rom empfängt der Senat währenddessen Gäste aus Spanien.",
+      "verdict": "supported",
+      "reason": "Livy 28.39 [1]"
+    },
+    {
+      "beat": "senat-sagunt",
+      "n": 2,
+      "text": "Es sind zehn Gesandte aus Sagunt, der Stadt, um die dieser Krieg begonnen hat.",
+      "verdict": "supported",
+      "reason": "Livy 28.39 [13], 24.42 [9]"
+    },
+    {
+      "beat": "senat-sagunt",
+      "n": 3,
+      "text": "Rom hat sie ihren Bewohnern zurückgegeben und im ganzen Land nach denen suchen lassen, die in die Sklaverei verkauft worden waren.",
+      "verdict": "supported",
+      "reason": "Livy 24.42 [10], 28.39 [5]"
+    },
+    {
+      "beat": "senat-sagunt",
+      "n": 4,
+      "text": "Nun bringen die Überlebenden eine goldene Krone zum Dank.",
+      "verdict": "supported",
+      "reason": "Livy 28.39 [13]-[15]"
+    },
+    {
+      "beat": "senat-scipio",
+      "n": 1,
+      "text": "Hereingeführt hat sie der neue Konsul.",
+      "verdict": "supported",
+      "reason": "Livy 28.39 [1], [9]"
+    },
+    {
+      "beat": "senat-scipio",
+      "n": 2,
+      "text": "Publius Scipio hat die Karthager aus Spanien vertrieben, und er sagt offen, dass er nicht nur zum Konsul gewählt worden ist, um den Krieg zu führen, sondern um ihn zu beenden.",
+      "verdict": "supported",
+      "reason": "Livy 28.16 [14], 28.40 [1]"
+    },
+    {
+      "beat": "senat-scipio",
+      "n": 3,
+      "text": "Dafür will er mit einem Heer nach Afrika.",
+      "verdict": "supported",
+      "reason": "Livy 28.40 [2]"
+    },
+    {
+      "beat": "senat-scipio",
+      "n": 4,
+      "text": "Wenn der Senat dagegen ist, droht er, wird er eben das Volk fragen.",
+      "verdict": "supported",
+      "reason": "Livy 28.40 [2]"
+    },
+    {
+      "beat": "senat-fabius",
+      "n": 1,
+      "text": "Den führenden Männern im Senat gefällt das nicht, und die anderen murren nur.",
+      "verdict": "supported",
+      "reason": "Livy 28.40 [2]"
+    },
+    {
+      "beat": "senat-fabius",
+      "n": 2,
+      "text": "Dann bekommt Quintus Fabius Maximus das Wort.",
+      "verdict": "supported",
+      "reason": "Livy 28.40 [3]"
+    },
+    {
+      "beat": "senat-fabius",
+      "n": 3,
+      "text": "Nach schweren Niederlagen hat er einst jede Schlacht gegen Hannibal verweigert.",
+      "verdict": "supported",
+      "reason": "Polybius 3.89"
+    },
+    {
+      "beat": "senat-fabius",
+      "n": 4,
+      "text": "Er sei des Lebens müde, sagt er, und beneide niemanden mehr um Ruhm.",
+      "verdict": "supported",
+      "reason": "Livy 28.40 [8]-[9], [12]-[13]"
+    },
+    {
+      "beat": "senat-fabius",
+      "n": 5,
+      "text": "Er habe Hannibal am Sieg gehindert, damit andere ihn jetzt besiegen können.",
+      "verdict": "supported",
+      "reason": "Livy 28.40 [14]"
+    },
+    {
+      "beat": "fabius-italien",
+      "n": 1,
+      "text": "Dann zerlegt er den Plan, Punkt für Punkt.",
+      "verdict": "supported",
+      "reason": "Livy 28.41, transition"
+    },
+    {
+      "beat": "fabius-italien",
+      "n": 2,
+      "text": "Zuerst muss man das eigene Land verteidigen und danach das fremde angreifen, und in Italien muss Frieden sein, bevor in Afrika Krieg ist.",
+      "verdict": "supported",
+      "reason": "Livy 28.41 [9]"
+    },
+    {
+      "beat": "fabius-italien",
+      "n": 3,
+      "text": "In der Staatskasse ist nicht genug Geld für zwei Heere in zwei Ländern.",
+      "verdict": "supported",
+      "reason": "Livy 28.41 [11]"
+    },
+    {
+      "beat": "fabius-italien",
+      "n": 4,
+      "text": "Und wer soll Rom retten, wenn Hannibal noch einmal siegt und vor die Stadt zieht, während der beste Feldherr auf der anderen Seite des Meeres steht?",
+      "verdict": "supported",
+      "reason": "Livy 28.41 [13], Hoyos c13.3"
+    },
+    {
+      "beat": "fabius-afrika",
+      "n": 1,
+      "text": "In Afrika, sagt Fabius, gibt es keinen Hafen, der eine römische Flotte aufnimmt, und keinen König, der auf Roms Seite steht.",
+      "verdict": "supported",
+      "reason": "Livy 28.42 [6]"
+    },
+    {
+      "beat": "fabius-afrika",
+      "n": 2,
+      "text": "Auf Syphax und Masinissa soll sich Scipio nicht verlassen.",
+      "verdict": "supported",
+      "reason": "Livy 28.42 [7]-[9]"
+    },
+    {
+      "beat": "fabius-afrika",
+      "n": 3,
+      "text": "Die beiden Fürsten der Numidier streiten miteinander, solange kein fremdes Heer in der Nähe ist.",
+      "verdict": "supported",
+      "reason": "Livy 28.42 [10]"
+    },
+    {
+      "beat": "fabius-afrika",
+      "n": 4,
+      "text": "Sehen sie aber römische Waffen, dann halten sie zusammen wie Nachbarn, die einen Brand löschen.",
+      "verdict": "supported",
+      "reason": "Livy 28.42 [10]"
+    },
+    {
+      "beat": "fabius-vater",
+      "n": 1,
+      "text": "Am Ende trifft er ihn dort, wo es wehtut.",
+      "verdict": "supported",
+      "reason": "Livy 28.42 [20]-[21], rhetorical transition"
+    },
+    {
+      "beat": "fabius-vater",
+      "n": 2,
+      "text": "Auch Scipios Vater und Onkel haben sich in einem fremden Land auf fremde Verbündete verlassen, und beide sind innerhalb von dreißig Tagen gefallen.",
+      "verdict": "supported",
+      "reason": "Livy 28.41 [14], 28.42 [8]"
+    },
+    {
+      "beat": "fabius-vater",
+      "n": 3,
+      "text": "Der Vater hat Spanien damals sogar verlassen, um Italien gegen Hannibal zu verteidigen.",
+      "verdict": "supported",
+      "reason": "Livy 28.42 [20]"
+    },
+    {
+      "beat": "fabius-vater",
+      "n": 4,
+      "text": "Der Sohn will Italien verlassen, solange Hannibal noch da ist.",
+      "verdict": "supported",
+      "reason": "Livy 28.42 [20]"
+    },
+    {
+      "beat": "scipio-antwort",
+      "n": 1,
+      "text": "Für Scipio aber hat Hannibal selbst gezeigt, wie man es macht.",
+      "verdict": "supported",
+      "reason": "Livy 28.44 [1]-[4]"
+    },
+    {
+      "beat": "scipio-antwort",
+      "n": 2,
+      "text": "Wer den Krieg ins Land des Gegners trägt, der findet dort Schwächen, die man von Weitem nicht sieht.",
+      "verdict": "supported",
+      "reason": "Livy 28.44 [3], [8]"
+    },
+    {
+      "beat": "scipio-antwort",
+      "n": 3,
+      "text": "Nach Cannae sind viele Völker Italiens von Rom abgefallen.",
+      "verdict": "supported",
+      "reason": "Livy 28.44 [4]"
+    },
+    {
+      "beat": "scipio-antwort",
+      "n": 4,
+      "text": "Wie sollen dann erst die Untertanen Karthagos treu bleiben, die unter harten Herren leben?",
+      "verdict": "supported",
+      "reason": "Livy 28.44 [4]"
+    },
+    {
+      "beat": "scipio-ziel",
+      "n": 1,
+      "text": "Vor allem will er Hannibal gar nicht entkommen.",
+      "verdict": "supported",
+      "reason": "Livy 28.44 [9]"
+    },
+    {
+      "beat": "scipio-ziel",
+      "n": 2,
+      "text": "Er will ihn haben, aber an einem anderen Ort.",
+      "verdict": "supported",
+      "reason": "Livy 28.44 [9]"
+    },
+    {
+      "beat": "scipio-ziel",
+      "n": 3,
+      "text": "Lieber zieht er Hannibal hinter sich her, sagt er, als sich von ihm in Italien festhalten zu lassen.",
+      "verdict": "supported",
+      "reason": "Livy 28.44 [9]"
+    },
+    {
+      "beat": "scipio-ziel",
+      "n": 4,
+      "text": "Dann muss Hannibal in seinem eigenen Land kämpfen, und der Preis ist Karthago und nicht ein paar halb verfallene Festungen in Bruttium.",
+      "verdict": "supported",
+      "reason": "Livy 28.44 [9]"
+    },
+    {
+      "beat": "scipio-beschluss",
+      "n": 1,
+      "text": "Der Senat ist verärgert, weil Scipio ihm mit dem Volk droht.",
+      "verdict": "supported",
+      "reason": "Livy 28.45 [1]-[4]"
+    },
+    {
+      "beat": "scipio-beschluss",
+      "n": 2,
+      "text": "Trotzdem findet sich ein Mittelweg.",
+      "verdict": "supported",
+      "reason": "Livy 28.45 [8]"
+    },
+    {
+      "beat": "scipio-beschluss",
+      "n": 3,
+      "text": "Scipio bekommt Sizilien und dreißig Kriegsschiffe, und wenn es dem Staat nützt, darf er nach Afrika übersetzen.",
+      "verdict": "supported",
+      "reason": "Livy 28.45 [8]"
+    },
+    {
+      "beat": "scipio-beschluss",
+      "n": 4,
+      "text": "Soldaten ausheben darf er nicht, sondern nur mitnehmen, wer freiwillig kommt.",
+      "verdict": "supported",
+      "reason": "Livy 28.45 [13]"
+    },
+    {
+      "beat": "flotte-holz",
+      "n": 1,
+      "text": "Zu den dreißig Schiffen lässt Scipio noch einmal so viele bauen.",
+      "verdict": "supported",
+      "reason": "Livy 28.45 [21]"
+    },
+    {
+      "beat": "flotte-holz",
+      "n": 2,
+      "text": "Er hat versprochen, dass die neue Flotte den Staat nichts kostet, und so kommt die Hilfe von den Verbündeten.",
+      "verdict": "supported",
+      "reason": "Livy 28.45 [14]"
+    },
+    {
+      "beat": "flotte-holz",
+      "n": 3,
+      "text": "Die Städte Etruriens schicken, was sie haben, Eisen, Segeltuch, Getreide, Schilde und Helme.",
+      "verdict": "supported",
+      "reason": "Livy 28.45 [14]-[17]"
+    },
+    {
+      "beat": "flotte-holz",
+      "n": 4,
+      "text": "Schon am fünfundvierzigsten Tag, nachdem das Holz aus den Wäldern gekommen ist, schwimmen die Schiffe.",
+      "verdict": "supported",
+      "reason": "Livy 28.45 [21]"
+    },
+    {
+      "beat": "flotte-verbannte",
+      "n": 1,
+      "text": "Mit ungefähr siebentausend Freiwilligen fährt er nach Sizilien.",
+      "verdict": "supported",
+      "reason": "Livy 28.46 [1]"
+    },
+    {
+      "beat": "flotte-verbannte",
+      "n": 2,
+      "text": "Dort wartet schon ein Heer, und darin stehen die Überlebenden von Cannae, die man zur Strafe auf die Insel verbannt hat.",
+      "verdict": "supported",
+      "reason": "Livy 29.24 [11]-[13], 25.6 [17], Goldsworthy p218"
+    },
+    {
+      "beat": "flotte-verbannte",
+      "n": 3,
+      "text": "Seit mehr als zehn Jahren stehen sie unter Waffen, und kaum jemand in Roms Heeren hat so viel Erfahrung.",
+      "verdict": "supported",
+      "reason": "Livy 29.24 [12], Goldsworthy p288"
+    },
+    {
+      "beat": "flotte-pferde",
+      "n": 1,
+      "text": "Scipio braucht auch Reiter, und sie sollen den Staat nichts kosten.",
+      "verdict": "supported",
+      "reason": "Livy 29.1 [3], [10]"
+    },
+    {
+      "beat": "flotte-pferde",
+      "n": 2,
+      "text": "Deshalb befiehlt er dreihundert jungen Männern aus den reichsten Familien Siziliens, sich mit Pferd und Waffen zu melden.",
+      "verdict": "supported",
+      "reason": "Livy 29.1 [3]"
+    },
+    {
+      "beat": "flotte-pferde",
+      "n": 3,
+      "text": "Als sie dastehen, fragt er freundlich, ob jemand lieber zu Hause bleiben möchte, und einer traut sich und sagt ja.",
+      "verdict": "supported",
+      "reason": "Livy 29.1 [5]-[7]"
+    },
+    {
+      "beat": "flotte-tausch",
+      "n": 1,
+      "text": "Er darf gehen, wenn er seine Ausrüstung einem Römer überlässt und ihn ausbildet.",
+      "verdict": "supported",
+      "reason": "Livy 29.1 [8], [10]"
+    },
+    {
+      "beat": "flotte-tausch",
+      "n": 2,
+      "text": "Der Mann, der sie bekommt, steht schon bereit.",
+      "verdict": "supported",
+      "reason": "Livy 29.1 [2], [9]"
+    },
+    {
+      "beat": "flotte-tausch",
+      "n": 3,
+      "text": "Da wollen plötzlich alle anderen auch, und Scipio hat dreihundert ausgerüstete Reiter, die den Staat nichts gekostet haben.",
+      "verdict": "supported",
+      "reason": "Livy 29.1 [9]-[10]"
+    },
+    {
+      "beat": "flotte-syrakus",
+      "n": 1,
+      "text": "Aus den Legionen sucht er sich die Männer heraus, die am längsten gedient haben, und am liebsten nimmt er die, die unter Marcellus vor Syrakus gelegen haben.",
+      "verdict": "supported",
+      "reason": "Livy 29.1 [12]"
+    },
+    {
+      "beat": "flotte-syrakus",
+      "n": 2,
+      "text": "In der langen Belagerung haben sie gelernt, wie man Städte stürmt.",
+      "verdict": "supported",
+      "reason": "Livy 29.1 [13]"
+    },
+    {
+      "beat": "flotte-syrakus",
+      "n": 3,
+      "text": "Scipio denkt schon an Karthago.",
+      "verdict": "supported",
+      "reason": "Livy 29.1 [13]"
+    },
+    {
+      "beat": "flotte-syrakus",
+      "n": 4,
+      "text": "Aber bis alles bereit ist, vergeht fast ein Jahr, und in dieser Zeit könnte der alte Fabius noch recht behalten.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p288 (about a year), Livy 28.41 [13]"
+    },
+    {
+      "beat": "mago-genua",
+      "n": 1,
+      "text": "Noch im selben Sommer sieht es ganz danach aus.",
+      "verdict": "supported",
+      "reason": "Livy 28.46 [7] and [12]"
+    },
+    {
+      "beat": "mago-genua",
+      "n": 2,
+      "text": "Mago, Hannibals letzter Bruder, hat auf einer Insel vor Spanien überwintert und taucht nun mit einer Flotte vor Norditalien auf.",
+      "verdict": "supported",
+      "reason": "Livy 28.46 [7], Hoyos c13.1"
+    },
+    {
+      "beat": "mago-genua",
+      "n": 3,
+      "text": "Er hat vierzehntausend Mann an Bord, und weil an dieser Küste keine Truppen stehen, nimmt er Genua im ersten Anlauf.",
+      "verdict": "supported",
+      "reason": "Livy 28.46 [7]-[8]"
+    },
+    {
+      "beat": "mago-furcht",
+      "n": 1,
+      "text": "Im Senat hat man das schon einmal erlebt.",
+      "verdict": "supported",
+      "reason": "Livy 28.46 [12]"
+    },
+    {
+      "beat": "mago-furcht",
+      "n": 2,
+      "text": "Vor zwei Jahren kam Hasdrubal aus dem Norden, und in Rom brach Panik aus.",
+      "verdict": "supported",
+      "reason": "Livy 28.46 [12], Goldsworthy p239"
+    },
+    {
+      "beat": "mago-furcht",
+      "n": 3,
+      "text": "Jetzt steht wieder ein Bruder Hannibals dort, jeden Tag laufen ihm Gallier zu, und es scheint derselbe Krieg zu sein, nur mit einem anderen Feldherrn.",
+      "verdict": "supported",
+      "reason": "Livy 28.46 [11]-[12]"
+    },
+    {
+      "beat": "mago-furcht",
+      "n": 4,
+      "text": "Eilig werden Truppen nach Norden verlegt.",
+      "verdict": "supported",
+      "reason": "Livy 28.46 [12]-[13]"
+    },
+    {
+      "beat": "mago-weit",
+      "n": 1,
+      "text": "Doch Mago ist am falschen Ende des Landes.",
+      "verdict": "supported",
+      "reason": "Hoyos c13.1, opposite end of Italy"
+    },
+    {
+      "beat": "mago-weit",
+      "n": 2,
+      "text": "Zwischen ihm und Hannibal liegen neunhundert Kilometer und mehrere römische Heere.",
+      "verdict": "supported",
+      "reason": "Hoyos c13.1, Livy 29.5 [5]"
+    },
+    {
+      "beat": "mago-weit",
+      "n": 3,
+      "text": "Wäre er in Bruttium gelandet, dann hätte schon ein Teil seiner Männer Hannibal mehr geholfen als das ganze Heer in Ligurien.",
+      "verdict": "supported",
+      "reason": "Hoyos c13.1, just some of his troops"
+    },
+    {
+      "beat": "mago-weit",
+      "n": 4,
+      "text": "Wahrscheinlich sollte er dort landen, wo ihn niemand erwartet.",
+      "verdict": "supported",
+      "reason": "Hoyos c13.1, totally unexpected, marked as guess"
+    },
+    {
+      "beat": "mago-gallier",
+      "n": 1,
+      "text": "Auch die Gallier sind vorsichtig geworden.",
+      "verdict": "supported",
+      "reason": "Livy 29.5 [6]"
+    },
+    {
+      "beat": "mago-gallier",
+      "n": 2,
+      "text": "Sie würden ihm gern helfen, sagen sie, aber ein römisches Heer steht in ihrem Land und ein zweites gleich nebenan in Etrurien.",
+      "verdict": "supported",
+      "reason": "Livy 29.5 [6]"
+    },
+    {
+      "beat": "mago-gallier",
+      "n": 3,
+      "text": "So muss Mago seine Soldaten heimlich anwerben.",
+      "verdict": "supported",
+      "reason": "Livy 29.5 [8]"
+    },
+    {
+      "beat": "laelius-hippo",
+      "n": 1,
+      "text": "Währenddessen schickt Scipio einen Teil der Flotte voraus.",
+      "verdict": "supported",
+      "reason": "Livy 29.3 [7], 29.4 [3]"
+    },
+    {
+      "beat": "laelius-hippo",
+      "n": 2,
+      "text": "Sein Offizier Laelius landet nachts an der Küste Afrikas und plündert ein Land, in dem niemand mit Krieg gerechnet hat.",
+      "verdict": "supported",
+      "reason": "Livy 29.3 [7]-[8]"
+    },
+    {
+      "beat": "laelius-hippo",
+      "n": 3,
+      "text": "Boten rennen nach Karthago und melden, Scipio selbst sei da, mit der römischen Flotte.",
+      "verdict": "supported",
+      "reason": "Livy 29.3 [8]"
+    },
+    {
+      "beat": "laelius-karthago",
+      "n": 1,
+      "text": "In der Stadt bricht Panik aus.",
+      "verdict": "supported",
+      "reason": "Livy 29.3 [8]-[9]"
+    },
+    {
+      "beat": "laelius-karthago",
+      "n": 2,
+      "text": "Einst stand Karthagos Heer vor den Mauern Roms, und jetzt droht der eigenen Stadt die Belagerung.",
+      "verdict": "supported",
+      "reason": "Livy 29.3 [10]-[11]"
+    },
+    {
+      "beat": "laelius-karthago",
+      "n": 3,
+      "text": "Hastig heben die Karthager Truppen aus, schaffen Getreide in die Stadt und rüsten Schiffe, bis die Nachricht kommt, dass es nur Laelius ist und nur ein Überfall.",
+      "verdict": "supported",
+      "reason": "Livy 29.4 [2]-[3]"
+    },
+    {
+      "beat": "laelius-karthago",
+      "n": 4,
+      "text": "Von einem Vorschlag, um Frieden zu bitten, ist nichts überliefert.",
+      "verdict": "supported",
+      "reason": "Hoyos c13.2 (no peace overture recorded)"
+    },
+    {
+      "beat": "laelius-masinissa",
+      "n": 1,
+      "text": "Zu Laelius kommt ein Mann mit ein paar Reitern.",
+      "verdict": "supported",
+      "reason": "Livy 29.4 [7]"
+    },
+    {
+      "beat": "laelius-masinissa",
+      "n": 2,
+      "text": "Es ist Masinissa, der Scipio in Spanien seine Hilfe versprochen hat.",
+      "verdict": "supported",
+      "reason": "Livy 28.35 [9]-[11]"
+    },
+    {
+      "beat": "laelius-masinissa",
+      "n": 3,
+      "text": "Inzwischen hat man ihn aus seinem eigenen Reich vertrieben, und er ist ungeduldig.",
+      "verdict": "supported",
+      "reason": "Livy 29.4 [8]-[9]"
+    },
+    {
+      "beat": "laelius-masinissa",
+      "n": 4,
+      "text": "Warum Scipio so lange braucht, will er wissen.",
+      "verdict": "supported",
+      "reason": "Livy 29.4 [8]"
+    },
+    {
+      "beat": "laelius-masinissa",
+      "n": 5,
+      "text": "Jetzt ist Karthago erschüttert, und jetzt hat Syphax noch mit seinen Nachbarn zu tun.",
+      "verdict": "supported",
+      "reason": "Livy 29.4 [8]"
+    },
+    {
+      "beat": "laelius-masinissa",
+      "n": 6,
+      "text": "Wenn man dem König Zeit lässt, wird er den Römern nicht treu bleiben.",
+      "verdict": "supported",
+      "reason": "Livy 29.4 [8]"
+    },
+    {
+      "beat": "laelius-brueder",
+      "n": 1,
+      "text": "Karthago nutzt die Zeit, so gut es kann.",
+      "verdict": "supported",
+      "reason": "Livy 29.4 [2]-[6]"
+    },
+    {
+      "beat": "laelius-brueder",
+      "n": 2,
+      "text": "Scipio soll in Italien so viel zu tun bekommen, dass er zu Hause bleibt.",
+      "verdict": "supported",
+      "reason": "Livy 29.4 [5]"
+    },
+    {
+      "beat": "laelius-brueder",
+      "n": 3,
+      "text": "Also schickt es Mago noch fünfundzwanzig Kriegsschiffe, mehr als sechstausend Mann und sieben Elefanten, damit er auf Rom marschiert und zu seinem Bruder stößt.",
+      "verdict": "supported",
+      "reason": "Livy 29.4 [5]-[6]"
+    },
+    {
+      "beat": "laelius-brueder",
+      "n": 4,
+      "text": "Und König Philipp von Makedonien verspricht es viel Geld, wenn er endlich nach Italien oder Sizilien kommt.",
+      "verdict": "supported",
+      "reason": "Livy 29.4 [4]"
+    },
+    {
+      "beat": "laelius-philipp",
+      "n": 1,
+      "text": "Doch Philipp kommt nicht.",
+      "verdict": "supported",
+      "reason": "Livy 29.12 [13]-[16]"
+    },
+    {
+      "beat": "laelius-philipp",
+      "n": 2,
+      "text": "Er schließt in diesem Jahr Frieden mit Rom, und die Römer stimmen gern zu, weil sie vor dem Feldzug in Afrika alle anderen Kriege loswerden wollen.",
+      "verdict": "supported",
+      "reason": "Livy 29.12 [13]-[16]"
+    },
+    {
+      "beat": "laelius-philipp",
+      "n": 3,
+      "text": "Damit fällt ein Verbündeter weg, der Hannibal ohnehin schon seit Jahren nichts mehr genützt hat.",
+      "verdict": "supported",
+      "reason": "Hoyos c11.1"
+    },
+    {
+      "beat": "locri-handwerker",
+      "n": 1,
+      "text": "Dann verschafft ein Zufall Scipio eine Gelegenheit.",
+      "verdict": "supported",
+      "reason": "Livy 29.6 [1]-[2]"
+    },
+    {
+      "beat": "locri-handwerker",
+      "n": 2,
+      "text": "An der Küste von Bruttium liegt Locri, eine Stadt, die zu Hannibal hält und zwei Burgen hat.",
+      "verdict": "supported",
+      "reason": "Livy 29.6 [1]-[2], [5], [14]"
+    },
+    {
+      "beat": "locri-handwerker",
+      "n": 3,
+      "text": "Römische Plünderer nehmen vor ihren Mauern ein paar Handwerker gefangen, die in einer dieser Burgen für die Karthager arbeiten.",
+      "verdict": "supported",
+      "reason": "Livy 29.6 [3]-[4]"
+    },
+    {
+      "beat": "locri-handwerker",
+      "n": 4,
+      "text": "Wenn man sie freikauft, sagen die Gefangenen, können sie die Burg öffnen.",
+      "verdict": "supported",
+      "reason": "Livy 29.6 [6]"
+    },
+    {
+      "beat": "locri-leitern",
+      "n": 1,
+      "text": "Scipio greift zu, dreitausend Mann rücken aus Regium heran, und um Mitternacht lassen die Handwerker von oben Leitern herunter.",
+      "verdict": "supported",
+      "reason": "Livy 29.6 [9]-[11]"
+    },
+    {
+      "beat": "locri-leitern",
+      "n": 2,
+      "text": "Als die Wachen aufwachen, sind die Römer schon in der Burg.",
+      "verdict": "supported",
+      "reason": "Livy 29.6 [11]-[13]"
+    },
+    {
+      "beat": "locri-leitern",
+      "n": 3,
+      "text": "Die Karthager flüchten in die andere, und nun sitzt auf jedem der beiden Hügel ein Feind, und dazwischen liegt die Stadt.",
+      "verdict": "supported",
+      "reason": "Livy 29.6 [14]-[15]"
+    },
+    {
+      "beat": "locri-hannibal",
+      "n": 1,
+      "text": "Hannibal rückt selbst heran und lässt der Burg ausrichten, dass sie bei Tagesanbruch angreifen soll, während er von der anderen Seite die Stadt stürmt.",
+      "verdict": "supported",
+      "reason": "Livy 29.7 [3]"
+    },
+    {
+      "beat": "locri-hannibal",
+      "n": 2,
+      "text": "Doch als es hell wird, fehlen ihm die Leitern.",
+      "verdict": "supported",
+      "reason": "Livy 29.7 [3]-[4]"
+    },
+    {
+      "beat": "locri-hannibal",
+      "n": 3,
+      "text": "Also reitet er mit einigen Numidiern an der Mauer entlang, um eine schwache Stelle zu suchen.",
+      "verdict": "supported",
+      "reason": "Livy 29.7 [5]"
+    },
+    {
+      "beat": "locri-bolzen",
+      "n": 1,
+      "text": "Plötzlich bricht der Mann neben ihm zusammen, getroffen vom Geschoss einer Wurfmaschine.",
+      "verdict": "supported",
+      "reason": "Livy 29.7 [6]"
+    },
+    {
+      "beat": "locri-bolzen",
+      "n": 2,
+      "text": "Hätte es Hannibal getroffen, wäre der Krieg womöglich vorbei gewesen.",
+      "verdict": "supported",
+      "reason": "Marked as a guess (womöglich), Livy 29.7 [6]"
+    },
+    {
+      "beat": "locri-bolzen",
+      "n": 3,
+      "text": "Er lässt zum Rückzug blasen und baut sein Lager außerhalb der Schussweite auf.",
+      "verdict": "supported",
+      "reason": "Livy 29.7 [6]"
+    },
+    {
+      "beat": "locri-schiffe",
+      "n": 1,
+      "text": "Hannibal weiß noch nicht, wer unterwegs ist.",
+      "verdict": "supported",
+      "reason": "Livy 29.7 [8]-[9]"
+    },
+    {
+      "beat": "locri-schiffe",
+      "n": 2,
+      "text": "In Messina hat Scipio gehört, dass sein Gegner auf Locri marschiert.",
+      "verdict": "supported",
+      "reason": "Livy 29.7 [1]-[2]"
+    },
+    {
+      "beat": "locri-schiffe",
+      "n": 3,
+      "text": "Der Konsul wartet nur ab, bis die Strömung in der Meerenge dreht, und kommt noch am selben Tag mit der Flotte nach Locri.",
+      "verdict": "supported",
+      "reason": "Livy 29.7 [2], [7]"
+    },
+    {
+      "beat": "locri-schiffe",
+      "n": 4,
+      "text": "Vor Sonnenuntergang sind seine Männer in der Stadt, und Hannibal erfährt es nicht.",
+      "verdict": "supported",
+      "reason": "Livy 29.7 [7]-[9]"
+    },
+    {
+      "beat": "locri-tor",
+      "n": 1,
+      "text": "Am nächsten Morgen sind die Leitern fertig, und Hannibal führt sein Heer gegen die Mauer.",
+      "verdict": "supported",
+      "reason": "Livy 29.7 [8]"
+    },
+    {
+      "beat": "locri-tor",
+      "n": 2,
+      "text": "Da geht das Tor auf, und die Römer stürmen ihm entgegen.",
+      "verdict": "supported",
+      "reason": "Livy 29.7 [8]"
+    },
+    {
+      "beat": "locri-tor",
+      "n": 3,
+      "text": "Drinnen steht der Konsul selbst, und Hannibal weiß es noch immer nicht.",
+      "verdict": "supported",
+      "reason": "Livy 29.7 [7]-[9]"
+    },
+    {
+      "beat": "locri-nacht",
+      "n": 1,
+      "text": "Etwa zweihundert Karthager fallen, die übrigen führt Hannibal ins Lager zurück.",
+      "verdict": "supported",
+      "reason": "Livy 29.7 [9]"
+    },
+    {
+      "beat": "locri-nacht",
+      "n": 2,
+      "text": "Als er hört, dass der Konsul selbst in der Stadt ist, bricht er in der Nacht auf.",
+      "verdict": "supported",
+      "reason": "Livy 29.7 [9]"
+    },
+    {
+      "beat": "locri-nacht",
+      "n": 3,
+      "text": "Er ist wahrscheinlich in der Überzahl, und Scipio hat nur ein paar tausend Mann bei sich.",
+      "verdict": "supported",
+      "reason": "Hoyos c13.3, surely outnumbered"
+    },
+    {
+      "beat": "locri-nacht",
+      "n": 4,
+      "text": "Nie wieder ist sein gefährlichster Gegner so schwach in seiner Reichweite.",
+      "verdict": "supported",
+      "reason": "Hoyos c13.3, no further opportunity"
+    },
+    {
+      "beat": "locri-nacht",
+      "n": 5,
+      "text": "Hannibal lässt ihn stehen.",
+      "verdict": "supported",
+      "reason": "Livy 29.7 [9], Hoyos c13.3"
+    },
+    {
+      "beat": "locri-pleminius",
+      "n": 1,
+      "text": "Auch für Scipio nimmt die Sache kein gutes Ende.",
+      "verdict": "supported",
+      "reason": "Livy 29.9 [12], 29.19 [3]-[6]"
+    },
+    {
+      "beat": "locri-pleminius",
+      "n": 2,
+      "text": "Er kehrt nach Sizilien zurück und überlässt die Stadt einem Offizier namens Pleminius.",
+      "verdict": "supported",
+      "reason": "Livy 29.8 [5]"
+    },
+    {
+      "beat": "locri-pleminius",
+      "n": 3,
+      "text": "Der plündert mit seinen Leuten schlimmer als die Karthager zuvor und vergreift sich sogar am Schatz eines uralten Heiligtums.",
+      "verdict": "supported",
+      "reason": "Livy 29.8 [7]-[9]"
+    },
+    {
+      "beat": "locri-pleminius",
+      "n": 4,
+      "text": "Weil Scipio ihn trotzdem im Amt lässt, hat Fabius bald eine neue Waffe gegen ihn.",
+      "verdict": "supported",
+      "reason": "Livy 29.9 [8], 29.19 [2]-[6]"
+    },
+    {
+      "beat": "lacinium-seuche",
+      "n": 1,
+      "text": "Für Hannibal wird dieser Sommer bitter.",
+      "verdict": "supported",
+      "reason": "Livy 28.46 [15]"
+    },
+    {
+      "beat": "lacinium-seuche",
+      "n": 2,
+      "text": "In Bruttium bricht eine Seuche aus, die Römer und Karthager trifft, und seine Männer leiden dazu noch Hunger.",
+      "verdict": "supported",
+      "reason": "Livy 28.46 [15]"
+    },
+    {
+      "beat": "lacinium-seuche",
+      "n": 3,
+      "text": "Etwa achtzig karthagische Frachtschiffe werden vor Sardinien abgefangen, und nach einem Bericht hatten sie Getreide für ihn an Bord.",
+      "verdict": "supported",
+      "reason": "Livy 28.46 [14]"
+    },
+    {
+      "beat": "lacinium-seuche",
+      "n": 4,
+      "text": "Ein anderer sagt, es sei nur Beute gewesen.",
+      "verdict": "supported",
+      "reason": "Livy 28.46 [14]"
+    },
+    {
+      "beat": "lacinium-altar",
+      "n": 1,
+      "text": "So verbringt er die Monate bei dem Tempel am Kap Lacinium, und dort lässt er aufschreiben, was er getan hat.",
+      "verdict": "supported",
+      "reason": "Livy 28.46 [16]"
+    },
+    {
+      "beat": "lacinium-altar",
+      "n": 2,
+      "text": "Er wählt zwei Sprachen, Punisch und Griechisch.",
+      "verdict": "supported",
+      "reason": "Livy 28.46 [16]"
+    },
+    {
+      "beat": "lacinium-altar",
+      "n": 3,
+      "text": "Vermutlich schreibt er für Menschen, die er nie sehen wird.",
+      "verdict": "supported",
+      "reason": "Marked as a guess (vermutlich)"
+    },
+    {
+      "beat": "lacinium-polybius",
+      "n": 1,
+      "text": "Einer von ihnen ist Polybius.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33 [18]"
+    },
+    {
+      "beat": "lacinium-polybius",
+      "n": 2,
+      "text": "Der Grieche schreibt die Geschichte dieses Krieges und findet am Kap eine Bronzetafel, die Hannibal hat beschriften lassen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33 [18]"
+    },
+    {
+      "beat": "lacinium-polybius",
+      "n": 3,
+      "text": "Darauf steht genau, welche Truppen er einst in Spanien und Afrika zurückgelassen hat, bis zum letzten Reiter und bis zum letzten Elefanten, einundzwanzig an der Zahl.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33 [9]-[16]"
+    },
+    {
+      "beat": "lacinium-glauben",
+      "n": 1,
+      "text": "So genaue Zahlen wirken fast verdächtig, wie bei jemandem, der etwas vortäuschen will, und Polybius weiß das.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33 [17]"
+    },
+    {
+      "beat": "lacinium-glauben",
+      "n": 2,
+      "text": "Er hält die Tafel trotzdem für völlig zuverlässig, weil sie von dem Mann selbst stammt, der diese Truppen befehligt hat.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33 [18]"
+    },
+    {
+      "beat": "lacinium-glauben",
+      "n": 3,
+      "text": "Deshalb übernimmt er die Zahlen, und deshalb kennen wir sie noch heute.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33 [18]"
+    },
+    {
+      "beat": "lacinium-alpen",
+      "n": 1,
+      "text": "Auch die wichtigste Zahl steht dort.",
+      "verdict": "supported",
+      "reason": "Polybius 3.56 [4]"
+    },
+    {
+      "beat": "lacinium-alpen",
+      "n": 2,
+      "text": "Als Hannibal von den Alpen herunterkam, hatte er noch zwölftausend Libyer, achttausend Iberer und höchstens sechstausend Reiter.",
+      "verdict": "supported",
+      "reason": "Polybius 3.56 [4]"
+    },
+    {
+      "beat": "lacinium-alpen",
+      "n": 3,
+      "text": "An der Rhône waren es vorher noch ungefähr sechsundvierzigtausend Mann gewesen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.60 [5]"
+    },
+    {
+      "beat": "lacinium-alpen",
+      "n": 4,
+      "text": "Fast die Hälfte war in den Bergen geblieben, und er hat das Ergebnis selbst in Metall geschrieben.",
+      "verdict": "supported",
+      "reason": "Polybius 3.60 [5], 3.33 [18]"
+    },
+    {
+      "beat": "lacinium-schwur",
+      "n": 1,
+      "text": "Noch etwas wissen wir nur von ihm selbst.",
+      "verdict": "supported",
+      "reason": "Polybius 3.11"
+    },
+    {
+      "beat": "lacinium-schwur",
+      "n": 2,
+      "text": "Als Junge, so wird er Jahre später einem König erzählen, der ihm nicht mehr traut, habe er an einem Altar geschworen, niemals ein Freund der Römer zu sein.",
+      "verdict": "supported",
+      "reason": "Polybius 3.11"
+    },
+    {
+      "beat": "lacinium-schwur",
+      "n": 3,
+      "text": "Zahlen kann man nachrechnen, aber ob es den Schwur wirklich gab, weiß nur er.",
+      "verdict": "supported",
+      "reason": "Polybius 3.11, 3.33 [17]-[18]"
+    },
+    {
+      "beat": "ende-stein",
+      "n": 1,
+      "text": "In Rom sucht man währenddessen Hilfe bei den Göttern.",
+      "verdict": "supported",
+      "reason": "Livy 29.10 [4]"
+    },
+    {
+      "beat": "ende-stein",
+      "n": 2,
+      "text": "In den heiligen Büchern findet man einen Spruch, nach dem ein Feind aus Italien vertrieben werden kann, wenn die große Mutter der Götter aus Asien nach Rom kommt.",
+      "verdict": "supported",
+      "reason": "Livy 29.10 [4]-[5], 29.11 [7]"
+    },
+    {
+      "beat": "ende-stein",
+      "n": 3,
+      "text": "Gesandte holen ihren heiligen Stein bei einem König im Osten, und die Frauen Roms reichen ihn von Hand zu Hand durch die Stadt.",
+      "verdict": "supported",
+      "reason": "Livy 29.11 [3]-[7], 29.14 [11]-[14]"
+    },
+    {
+      "beat": "ende-stein",
+      "n": 4,
+      "text": "Viele hoffen, dass der Krieg bald zu Ende geht.",
+      "verdict": "supported",
+      "reason": "Livy 29.14 [1]"
+    },
+    {
+      "beat": "ende-afrika",
+      "n": 1,
+      "text": "In Italien aber hält Hannibal noch immer Bruttium, im Norden sammelt Mago seine Truppen, und Scipio hat auf Sizilien ein Heer aus Freiwilligen und Verbannten.",
+      "verdict": "supported",
+      "reason": "Livy 28.12 [6]-[7], 28.46 [11], 29.1 [1], Goldsworthy p218"
+    },
+    {
+      "beat": "ende-afrika",
+      "n": 2,
+      "text": "Damit will er in ein Land fahren, in dem es nach den Worten des Fabius keinen Hafen für ihn gibt.",
+      "verdict": "supported",
+      "reason": "Livy 28.42 [6]"
+    },
+    {
+      "beat": "ende-afrika",
+      "n": 3,
+      "text": "Einen mächtigen Freund glaubt er dort zu haben, den König Syphax.",
+      "verdict": "supported",
+      "reason": "Livy 28.17 [10], 28.18 [12], 29.23 [2]"
+    },
+    {
+      "beat": "ende-afrika",
+      "n": 4,
+      "text": "Und Syphax heiratet gerade die Tochter des Karthagers Hasdrubal.",
+      "verdict": "supported",
+      "reason": "Livy 29.23 [3]-[4]"
+    }
+  ]
+}

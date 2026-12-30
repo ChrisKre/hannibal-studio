@@ -1,0 +1,307 @@
+{
+  "script": "syphax-und-masinissa-a",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats syphax-und-masinissa-a, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/syphax-und-masinissa-a/ (outside git).",
+  "beats": [
+    {
+      "id": "auftakt-flucht",
+      "text": "Fünf Reiter jagen über eine Ebene in Afrika, und die Verfolger sind schon dicht bei ihnen. Einer der fünf ist verwundet. Es ist ein König ohne Reich, und von seinen Männern sind ihm nur diese vier geblieben. Dann versperrt ihnen ein breiter Fluss den Weg.",
+      "spoken": "Fünf Reiter jagen über eine Ebene in Afrika, und die Verfolger sind schon dicht bei ihnen. Einer der fünf ist verwundet. Es ist ein König ohne Reich, und von seinen Männern sind ihm nur diese vier geblieben. Dann versperrt ihnen ein breiter Fluss den Weg.",
+      "seconds": 12.762
+    },
+    {
+      "id": "auftakt-fluss",
+      "text": "Sie treiben die Pferde ins Wasser, ohne zu zögern. Die Strömung reißt sie schräg flussabwärts, und vor den Augen der Verfolger gehen zwei von ihnen im Strudel unter. Die anderen sieht niemand mehr auftauchen. Also kehrt der Feind um und meldet seinem König, dass Masinissa tot ist.",
+      "spoken": "Sie treiben die Pferde ins Wasser, ohne zu zögern. Die Strömung reißt sie schräg flussabwärts, und vor den Augen der Verfolger gehen zwei von ihnen im Strudel unter. Die anderen sieht niemand mehr auftauchen. Also kehrt der Feind um und meldet seinem König, dass Masinissa tot ist.",
+      "seconds": 14.37
+    },
+    {
+      "id": "auftakt-jubel",
+      "text": "In Karthago hört man die Nachricht mit Freude, und bald kennt sie ganz Afrika. Doch zwischen den Büschen am anderen Ufer zieht sich ein Mann an Land, der noch gebraucht wird. In der letzten Schlacht dieses Krieges wird es auf seine Reiter ankommen.",
+      "spoken": "In Karthago hört man die Nachricht mit Freude, und bald kennt sie ganz Afrika. Doch zwischen den Büschen am anderen Ufer zieht sich ein Mann an Land, der noch gebraucht wird. In der letzten Schlacht dieses Krieges wird es auf seine Reiter ankommen.",
+      "seconds": 11.522
+    },
+    {
+      "id": "titel",
+      "text": "Folge sechsundzwanzig: Die Könige Numidiens.",
+      "spoken": "Folge sechsundzwanzig: Die Könige Numidiens.",
+      "seconds": 2.728
+    },
+    {
+      "id": "reiche-karte",
+      "text": "Wer dieser Mann ist, versteht man erst, wenn man einige Jahre zurückgeht. In Numidien regieren damals zwei Könige. Im Westen herrscht Syphax über das größere Reich, mit Menschen und Pferden im Überfluss. Im Osten leben die Massylier, das Volk, aus dem Masinissa kommt.",
+      "spoken": "Wer dieser Mann ist, versteht man erst, wenn man einige Jahre zurückgeht. In Numidien regieren damals zwei Könige. Im Westen herrscht Syphax über das größere Reich, mit Menschen und Pferden im Überfluss. Im Osten leben die Massylier, das Volk, aus dem Masinissa kommt.",
+      "seconds": 14.857
+    },
+    {
+      "id": "reiche-syphax",
+      "text": "Syphax hatte sich mit Karthago verfeindet, und die beiden Scipionen, die damals in Spanien kämpften, schickten ihm drei Offiziere. Im Gespräch mit ihnen merkte der König, wie wenig er vom Krieg zu Fuß verstand. Sein Land war voll von Männern, aber sobald sie vom Pferd stiegen, waren sie nur noch ein Haufen. Also bat er, dass einer der Römer bei ihm blieb.",
+      "spoken": "Syphax hatte sich mit Karthago verfeindet, und die beiden Scipionen, die damals in Spanien kämpften, schickten ihm drei Offiziere. Im Gespräch mit ihnen merkte der König, wie wenig er vom Krieg zu Fuß verstand. Sein Land war voll von Männern, aber sobald sie vom Pferd stiegen, waren sie nur noch ein Haufen. Also bat er, dass einer der Römer bei ihm blieb.",
+      "seconds": 17.672
+    },
+    {
+      "id": "reiche-drill",
+      "text": "Der Mann hieß Quintus Statorius, und er brachte den jungen Numidiern bei, ihren Feldzeichen zu folgen und in der Reihe zu bleiben. Bald darauf besiegte Syphax die Karthager in offener Schlacht. Rom hatte sich einen starken Freund gemacht, und es wird diese Reihen wiedersehen.",
+      "spoken": "Der Mann hieß Quintus Statorius, und er brachte den jungen Numidiern bei, ihren Feldzeichen zu folgen und in der Reihe zu bleiben. Bald darauf besiegte Syphax die Karthager in offener Schlacht. Rom hatte sich einen starken Freund gemacht, und es wird diese Reihen wiedersehen.",
+      "seconds": 13.292
+    },
+    {
+      "id": "reiche-junge",
+      "text": "Karthago verbündete sich daraufhin mit dem König der Massylier. Dessen Sohn war siebzehn Jahre alt und wollte den Krieg selbst führen, und der Vater gab nach. Es war Masinissa. Zusammen mit den Karthagern schlug er Syphax so gründlich, dass der ältere König mit nur wenigen Reitern bis ans Ende Afrikas floh.",
+      "spoken": "Karthago verbündete sich daraufhin mit dem König der Massylier. Dessen Sohn war siebzehn Jahre alt und wollte den Krieg selbst führen, und der Vater gab nach. Es war Masinissa. Zusammen mit den Karthagern schlug er Syphax so gründlich, dass der ältere König mit nur wenigen Reitern bis ans Ende Afrikas floh.",
+      "seconds": 15.75
+    },
+    {
+      "id": "reiche-spanien",
+      "text": "Auch in Spanien kämpfte Masinissa für Karthago. Tag und Nacht hetzten seine Reiter das Heer des Publius Scipio, bis die Römer sich kaum noch aus dem Lager wagten. Der alte Scipio kam aus diesem Feldzug nicht zurück. Und genau diesem Reiterführer hat sein Sohn später heimlich die Hand gegeben.",
+      "spoken": "Auch in Spanien kämpfte Masinissa für Karthago. Tag und Nacht hetzten seine Reiter das Heer des Publius Scipio, bis die Römer sich kaum noch aus dem Lager wagten. Der alte Scipio kam aus diesem Feldzug nicht zurück. Und genau diesem Reiterführer hat sein Sohn später heimlich die Hand gegeben.",
+      "seconds": 15.323
+    },
+    {
+      "id": "erbe-tod",
+      "text": "Zu Hause hatte Masinissa inzwischen alles verloren. Während er in Spanien für Karthago kämpfte, starb sein Vater. Der Thron ging an einen alten Onkel, dann an dessen Sohn, und dann riss ein Rivale der Familie die Macht an sich und machte einen Jungen zum König.",
+      "spoken": "Zu Hause hatte Masinissa inzwischen alles verloren. Während er in Spanien für Karthago kämpfte, starb sein Vater. Der Thron ging an einen alten Onkel, dann an dessen Sohn, und dann riss ein Rivale der Familie die Macht an sich und machte einen Jungen zum König.",
+      "seconds": 12.356
+    },
+    {
+      "id": "erbe-heimweg",
+      "text": "Masinissa setzt nach Mauretanien über und bittet den König dort so lange, bis der ihm viertausend Mann leiht, allerdings nur als Begleitung bis zur Grenze. Dort sammeln sich ungefähr fünfhundert Numidier um ihn. Es sind weniger, als er gehofft hat, und die Geliehenen muss er nach Hause schicken.",
+      "spoken": "Masinissa setzt nach Mauretanien über und bittet den König dort so lange, bis der ihm viertausend Mann leiht, allerdings nur als Begleitung bis zur Grenze. Dort sammeln sich ungefähr fünfhundert Numidier um ihn. Es sind weniger, als er gehofft hat, und die Geliehenen muss er nach Hause schicken.",
+      "seconds": 14.43
+    },
+    {
+      "id": "erbe-sieg",
+      "text": "Er greift trotzdem an. Schon nach dem ersten kleinen Erfolg strömen ihm die alten Soldaten seines Vaters zu, und mit ihnen besiegt er ein deutlich größeres Heer. Dem Rivalen verzeiht er, seinen jungen Verwandten holt er an den Hof zurück. Nun ist Masinissa König der Massylier.",
+      "spoken": "Er greift trotzdem an. Schon nach dem ersten kleinen Erfolg strömen ihm die alten Soldaten seines Vaters zu, und mit ihnen besiegt er ein deutlich größeres Heer. Dem Rivalen verzeiht er, seinen jungen Verwandten holt er an den Hof zurück. Nun ist Masinissa König der Massylier.",
+      "seconds": 13.551
+    },
+    {
+      "id": "erbe-warnung",
+      "text": "Syphax hätte das vielleicht hingenommen, denn ihm war es ziemlich gleich, wer im Nachbarreich regierte. Aber an seinem Hof sitzt gerade der Karthager Hasdrubal, der Masinissa aus Spanien kennt. Diese Flamme, warnt er, muss man ersticken, solange sie klein ist.",
+      "spoken": "Syphax hätte das vielleicht hingenommen, denn ihm war es ziemlich gleich, wer im Nachbarreich regierte. Aber an seinem Hof sitzt gerade der Karthager Hasdrubal, der Masinissa aus Spanien kennt. Diese Flamme, warnt er, muss man ersticken, solange sie klein ist.",
+      "seconds": 12.504
+    },
+    {
+      "id": "erbe-niederlage",
+      "text": "Also marschiert Syphax, und diesmal ist er der Stärkere. Schon im ersten Kampf wird Masinissa geschlagen, und mit ein paar Reitern entkommt er auf einen Berg. Einige Familien folgen ihm mit ihren Zelten und Herden, aber sein übriges Volk unterwirft sich dem Sieger.",
+      "spoken": "Also marschiert Syphax, und diesmal ist er der Stärkere. Schon im ersten Kampf wird Masinissa geschlagen, und mit ein paar Reitern entkommt er auf einen Berg. Einige Familien folgen ihm mit ihren Zelten und Herden, aber sein übriges Volk unterwirft sich dem Sieger.",
+      "seconds": 12.645
+    },
+    {
+      "id": "raeuber-berg",
+      "text": "Aus dem König wird ein Räuber. Der Berg hat Wasser und Gras, und für Menschen, die von Milch und Fleisch leben, ist das genug. Erst nachts und dann ganz offen gehen seine Leute auf Raubzug, am liebsten bei den Karthagern, denn dort gibt es mehr zu holen.",
+      "spoken": "Aus dem König wird ein Räuber. Der Berg hat Wasser und Gras, und für Menschen, die von Milch und Fleisch leben, ist das genug. Erst nachts und dann ganz offen gehen seine Leute auf Raubzug, am liebsten bei den Karthagern, denn dort gibt es mehr zu holen.",
+      "seconds": 12.611
+    },
+    {
+      "id": "raeuber-kueste",
+      "text": "Bald sind sie so frech, dass sie ihre Beute an der Küste an Händler verkaufen, die eigens dafür mit Schiffen kommen. Karthago verliert dabei mehr Menschen als in manchem richtigen Krieg und beschwert sich bei Syphax. Doch der findet es unter der Würde eines Königs, einem Räuber durch die Berge nachzulaufen, und schickt nur einen seiner Offiziere.",
+      "spoken": "Bald sind sie so frech, dass sie ihre Beute an der Küste an Händler verkaufen, die eigens dafür mit Schiffen kommen. Karthago verliert dabei mehr Menschen als in manchem richtigen Krieg und beschwert sich bei Syphax. Doch der findet es unter der Würde eines Königs, einem Räuber durch die Berge nachzulaufen, und schickt nur einen seiner Offiziere.",
+      "seconds": 16.232
+    },
+    {
+      "id": "raeuber-tal",
+      "text": "Der Mann versteht sein Handwerk. Er überrascht die Räuber, treibt sie auf den Gipfel und sperrt sie in ein enges Tal, dessen beide Ausgänge er besetzt. Masinissa findet einen gewundenen Bergpfad, den seine Verfolger nicht kennen, und kommt mit fünfzig Reitern heraus. Doch in der Ebene holt man ihn ein, nur vier Männer bleiben ihm, und vor ihnen liegt der Fluss.",
+      "spoken": "Der Mann versteht sein Handwerk. Er überrascht die Räuber, treibt sie auf den Gipfel und sperrt sie in ein enges Tal, dessen beide Ausgänge er besetzt. Masinissa findet einen gewundenen Bergpfad, den seine Verfolger nicht kennen, und kommt mit fünfzig Reitern heraus. Doch in der Ebene holt man ihn ein, nur vier Männer bleiben ihm, und vor ihnen liegt der Fluss.",
+      "seconds": 17.65
+    },
+    {
+      "id": "raeuber-hoehle",
+      "text": "Tagelang liegt der Totgeglaubte in einer Höhle und legt Kräuter auf seine Wunde, während seine zwei letzten Begleiter für ihn stehlen gehen. Sobald er wieder reiten kann, macht er sich auf den Weg zurück. Mit nicht mehr als vierzig Mann erscheint er unter seinem Volk und sagt, wer er ist.",
+      "spoken": "Tagelang liegt der Totgeglaubte in einer Höhle und legt Kräuter auf seine Wunde, während seine zwei letzten Begleiter für ihn stehlen gehen. Sobald er wieder reiten kann, macht er sich auf den Weg zurück. Mit nicht mehr als vierzig Mann erscheint er unter seinem Volk und sagt, wer er ist.",
+      "seconds": 13.745
+    },
+    {
+      "id": "raeuber-rueckkehr",
+      "text": "Die Leute hatten ihn für tot gehalten, und nun steht er vor ihnen. Innerhalb weniger Tage hat er sechstausend Mann zu Fuß und viertausend zu Pferd. Er holt sich sein Reich zurück, plündert auch noch beim Nachbarn und stellt sich dann an einem günstigen Platz in den Bergen auf.",
+      "spoken": "Die Leute hatten ihn für tot gehalten, und nun steht er vor ihnen. Innerhalb weniger Tage hat er sechstausend Mann zu Fuß und viertausend zu Pferd. Er holt sich sein Reich zurück, plündert auch noch beim Nachbarn und stellt sich dann an einem günstigen Platz in den Bergen auf.",
+      "seconds": 13.406
+    },
+    {
+      "id": "raeuber-vermina",
+      "text": "Diesmal kommt der König selbst und greift von vorn an, den Hang hinauf. In der Nacht hat er aber seinen Sohn mit einem zweiten Heer losgeschickt, und der fällt den Massyliern nun in den Rücken. Masinissa ist eingeschlossen, und sein Heer geht unter. Er sammelt zweihundert Reiter um sich, teilt sie in drei Gruppen, nennt ihnen einen Treffpunkt und lässt sie losreiten.",
+      "spoken": "Diesmal kommt der König selbst und greift von vorn an, den Hang hinauf. In der Nacht hat er aber seinen Sohn mit einem zweiten Heer losgeschickt, und der fällt den Massyliern nun in den Rücken. Masinissa ist eingeschlossen, und sein Heer geht unter. Er sammelt zweihundert Reiter um sich, teilt sie in drei Gruppen, nennt ihnen einen Treffpunkt und lässt sie losreiten.",
+      "seconds": 17.495
+    },
+    {
+      "id": "raeuber-syrte",
+      "text": "Nur seine Gruppe kommt durch. Der Sohn des Königs bleibt ihm auf den Fersen, doch Masinissa wechselt so lange den Weg, bis der Verfolger aufgibt. Mit sechzig Mann erreicht er die Küste an der Kleinen Syrte, und dort bleibt er, bis die Römer nach Afrika kommen.",
+      "spoken": "Nur seine Gruppe kommt durch. Der Sohn des Königs bleibt ihm auf den Fersen, doch Masinissa wechselt so lange den Weg, bis der Verfolger aufgibt. Mit sechzig Mann erreicht er die Küste an der Kleinen Syrte, und dort bleibt er, bis die Römer nach Afrika kommen.",
+      "seconds": 12.468
+    },
+    {
+      "id": "ehe-tafel",
+      "text": "Inzwischen warben Rom und Karthago um Syphax. Scipio und Hasdrubal hatten am selben Tag an seinem Tisch gelegen, und am Ende schloss der König ein Bündnis mit Scipio.",
+      "spoken": "Inzwischen warben Rom und Karthago um Syphax. Scipio und Hasdrubal hatten am selben Tag an seinem Tisch gelegen, und am Ende schloss der König ein Bündnis mit Scipio.",
+      "seconds": 9.185
+    },
+    {
+      "id": "ehe-sophoniba",
+      "text": "Aber Hasdrubal hatte etwas, das Scipio nicht bieten konnte. Er gab Syphax seine Tochter Sophoniba zur Frau und beeilte sich mit der Hochzeit, solange der König verliebt war. Vermutlich hat Syphax auch gerechnet und Karthago in Afrika für die bessere Wette gehalten, und seitdem kämpft er gegen Rom.",
+      "spoken": "Aber Hasdrubal hatte etwas, das Scipio nicht bieten konnte. Er gab Syphax seine Tochter Sophoniba zur Frau und beeilte sich mit der Hochzeit, solange der König verliebt war. Vermutlich hat Syphax auch gerechnet und Karthago in Afrika für die bessere Wette gehalten, und seitdem kämpft er gegen Rom.",
+      "seconds": 15.791
+    },
+    {
+      "id": "ehe-jetzt",
+      "text": "Nun hat Syphax erst sein Lager im Feuer und dann auch noch eine Schlacht verloren. Er ist nach Hause geflohen, und nach ungefähr fünfzehn Tagen sind Laelius und Masinissa in Numidien angekommen. Die Massylier nehmen ihren König mit offenen Armen auf, und die Besatzungen des Syphax müssen abziehen.",
+      "spoken": "Nun hat Syphax erst sein Lager im Feuer und dann auch noch eine Schlacht verloren. Er ist nach Hause geflohen, und nach ungefähr fünfzehn Tagen sind Laelius und Masinissa in Numidien angekommen. Die Massylier nehmen ihren König mit offenen Armen auf, und die Besatzungen des Syphax müssen abziehen.",
+      "seconds": 15.547
+    },
+    {
+      "id": "schlacht-heer",
+      "text": "Syphax könnte jetzt in seinem alten Reich bleiben und abwarten. Doch seine Frau und sein Schwiegervater drängen ihn, und Menschen und Pferde hat er genug. Er verteilt Waffen an alle, die kämpfen können, und ordnet sie so, wie er es einst von den Römern gelernt hat.",
+      "spoken": "Syphax könnte jetzt in seinem alten Reich bleiben und abwarten. Doch seine Frau und sein Schwiegervater drängen ihn, und Menschen und Pferde hat er genug. Er verteilt Waffen an alle, die kämpfen können, und ordnet sie so, wie er es einst von den Römern gelernt hat.",
+      "seconds": 13.577
+    },
+    {
+      "id": "schlacht-schwaeche",
+      "text": "Das Heer ist so groß wie das vorige, aber fast alle darin sind Anfänger. Hinter den Reitern von Laelius und Masinissa rücken schon die Legionen an. Allerdings müssen diese Reiter erst einmal so lange durchhalten.",
+      "spoken": "Das Heer ist so groß wie das vorige, aber fast alle darin sind Anfänger. Hinter den Reitern von Laelius und Masinissa rücken schon die Legionen an. Allerdings müssen diese Reiter erst einmal so lange durchhalten.",
+      "seconds": 10.881
+    },
+    {
+      "id": "schlacht-beginn",
+      "text": "Es fängt klein an. Ein paar Reiter wagen sich vor, um den Gegner auszuspähen, und werden mit Speeren vertrieben. Beide Seiten schicken Hilfe, die Verlierer kommen aus Zorn zurück und die Sieger aus Zuversicht. Am Ende kämpft die ganze Reiterei auf beiden Seiten.",
+      "spoken": "Es fängt klein an. Ein paar Reiter wagen sich vor, um den Gegner auszuspähen, und werden mit Speeren vertrieben. Beide Seiten schicken Hilfe, die Verlierer kommen aus Zorn zurück und die Sieger aus Zuversicht. Am Ende kämpft die ganze Reiterei auf beiden Seiten.",
+      "seconds": 13.811
+    },
+    {
+      "id": "schlacht-druck",
+      "text": "Und zuerst sieht es so aus, als würde die Menge entscheiden. Welle auf Welle schickt Syphax nach vorn, so viele Reiter, dass man sie kaum noch aufhalten kann.",
+      "spoken": "Und zuerst sieht es so aus, als würde die Menge entscheiden. Welle auf Welle schickt Syphax nach vorn, so viele Reiter, dass man sie kaum noch aufhalten kann.",
+      "seconds": 7.974
+    },
+    {
+      "id": "schlacht-luecken",
+      "text": "Da öffnen sich zwischen den Reitern Lücken, und in den Lücken steht plötzlich römisches Fußvolk. So etwas haben die Numidier noch nicht erlebt, und ihr Ansturm wird langsamer, stockt und steht.",
+      "spoken": "Da öffnen sich zwischen den Reitern Lücken, und in den Lücken steht plötzlich römisches Fußvolk. So etwas haben die Numidier noch nicht erlebt, und ihr Ansturm wird langsamer, stockt und steht.",
+      "seconds": 9.22
+    },
+    {
+      "id": "schlacht-flucht",
+      "text": "Jetzt fassen auch die Reiter der Römer wieder Mut und greifen an. Hinter ihnen tauchen die Feldzeichen der Legionen auf, und das genügt. Die Männer des Syphax denken an ihre früheren Niederlagen, oder sie erschrecken vor dem, was sie sehen, und sie warten den Angriff nicht ab.",
+      "spoken": "Jetzt fassen auch die Reiter der Römer wieder Mut und greifen an. Hinter ihnen tauchen die Feldzeichen der Legionen auf, und das genügt. Die Männer des Syphax denken an ihre früheren Niederlagen, oder sie erschrecken vor dem, was sie sehen, und sie warten den Angriff nicht ab.",
+      "seconds": 13.006
+    },
+    {
+      "id": "schlacht-fang",
+      "text": "Syphax reitet nach vorn, dicht an den Feind heran. Er hofft, dass seine Leute sich schämen, wenn sie ihren König in Gefahr sehen. Doch sein Pferd wird schwer verwundet und wirft ihn ab, und er wird überwältigt. Man schleppt ihn lebend vor Laelius, und niemanden freut dieser Anblick mehr als Masinissa.",
+      "spoken": "Syphax reitet nach vorn, dicht an den Feind heran. Er hofft, dass seine Leute sich schämen, wenn sie ihren König in Gefahr sehen. Doch sein Pferd wird schwer verwundet und wirft ihn ab, und er wird überwältigt. Man schleppt ihn lebend vor Laelius, und niemanden freut dieser Anblick mehr als Masinissa.",
+      "seconds": 14.145
+    },
+    {
+      "id": "cirta-bitte",
+      "text": "Nach langer Zeit hat Masinissa das Reich seiner Väter zurück. Man könnte jetzt feiern, und Masinissa sagt selbst, dass er nichts lieber täte, als in Ruhe durch sein wiedergewonnenes Land zu reiten. Aber auch wer Glück hat, sagt er, darf keine Zeit verlieren. Er bittet Laelius um die Reiter und um den Gefangenen.",
+      "spoken": "Nach langer Zeit hat Masinissa das Reich seiner Väter zurück. Man könnte jetzt feiern, und Masinissa sagt selbst, dass er nichts lieber täte, als in Ruhe durch sein wiedergewonnenes Land zu reiten. Aber auch wer Glück hat, sagt er, darf keine Zeit verlieren. Er bittet Laelius um die Reiter und um den Gefangenen.",
+      "seconds": 15.514
+    },
+    {
+      "id": "cirta-mauer",
+      "text": "Die Hauptstadt des Syphax heißt Cirta, und als Masinissa davor erscheint, wissen die führenden Männer noch nicht, was mit ihrem König geschehen ist. Er ruft die angesehensten Bürger heraus, er redet ihnen zu und er droht, und nichts davon hilft. Dann lässt er ihnen ihren König zeigen, in Ketten.",
+      "spoken": "Die Hauptstadt des Syphax heißt Cirta, und als Masinissa davor erscheint, wissen die führenden Männer noch nicht, was mit ihrem König geschehen ist. Er ruft die angesehensten Bürger heraus, er redet ihnen zu und er droht, und nichts davon hilft. Dann lässt er ihnen ihren König zeigen, in Ketten.",
+      "seconds": 14.066
+    },
+    {
+      "id": "cirta-tor",
+      "text": "Auf den Mauern beginnt ein Weinen. Die einen laufen von ihren Posten weg, die anderen überlegen, wie sie sich mit dem Sieger gut stellen können, und das Tor geht auf. Masinissa lässt die Ausgänge besetzen, damit niemand entkommt, und er selbst reitet im Galopp zum Palast.",
+      "spoken": "Auf den Mauern beginnt ein Weinen. Die einen laufen von ihren Posten weg, die anderen überlegen, wie sie sich mit dem Sieger gut stellen können, und das Tor geht auf. Masinissa lässt die Ausgänge besetzen, damit niemand entkommt, und er selbst reitet im Galopp zum Palast.",
+      "seconds": 12.898
+    },
+    {
+      "id": "cirta-schwelle",
+      "text": "Am Eingang kommt ihm Sophoniba entgegen. Sie sieht mehrere bewaffnete Männer und erkennt an Waffen und Kleidung, welcher von ihnen der König ist. Vor ihm fällt sie auf die Knie, eine junge und sehr schöne Frau.",
+      "spoken": "Am Eingang kommt ihm Sophoniba entgegen. Sie sieht mehrere bewaffnete Männer und erkennt an Waffen und Kleidung, welcher von ihnen der König ist. Vor ihm fällt sie auf die Knie, eine junge und sehr schöne Frau.",
+      "seconds": 11.154
+    },
+    {
+      "id": "cirta-bitten",
+      "text": "Bei Livius sagt sie, dass die Götter ihn zum Herrn über ihr Leben gemacht haben und dass sie sich einem Mann aus Numidien lieber anvertraut als einem Fremden. Nur eines soll er ihr versprechen: Kein Römer darf über sie bestimmen. Und wenn es keinen anderen Weg gibt, dann soll er sie töten.",
+      "spoken": "Bei Livius sagt sie, dass die Götter ihn zum Herrn über ihr Leben gemacht haben und dass sie sich einem Mann aus Numidien lieber anvertraut als einem Fremden. Nur eines soll er ihr versprechen: Kein Römer darf über sie bestimmen. Und wenn es keinen anderen Weg gibt, dann soll er sie töten.",
+      "seconds": 13.144
+    },
+    {
+      "id": "cirta-hand",
+      "text": "Masinissa gibt ihr die Hand darauf. Erst danach denkt er darüber nach, wie er das halten soll, denn Laelius ist schon auf dem Weg hierher, und für die Römer ist sie eine Gefangene. Er findet nur einen Ausweg, und noch am selben Tag heiratet er sie.",
+      "spoken": "Masinissa gibt ihr die Hand darauf. Erst danach denkt er darüber nach, wie er das halten soll, denn Laelius ist schon auf dem Weg hierher, und für die Römer ist sie eine Gefangene. Er findet nur einen Ausweg, und noch am selben Tag heiratet er sie.",
+      "seconds": 11.11
+    },
+    {
+      "id": "cirta-laelius",
+      "text": "Als Laelius eintrifft, ist die Hochzeit vorbei, und er ist so verärgert, dass er die Braut sofort zu den anderen Gefangenen stecken will. Masinissa bittet ihn, die Entscheidung Scipio zu überlassen. Laelius lässt sich darauf ein und schickt Syphax voraus ins Lager.",
+      "spoken": "Als Laelius eintrifft, ist die Hochzeit vorbei, und er ist so verärgert, dass er die Braut sofort zu den anderen Gefangenen stecken will. Masinissa bittet ihn, die Entscheidung Scipio zu überlassen. Laelius lässt sich darauf ein und schickt Syphax voraus ins Lager.",
+      "seconds": 13.821
+    },
+    {
+      "id": "lager-ketten",
+      "text": "Im Lager laufen die Soldaten zusammen, als wäre es ein Triumphzug. Vorn geht Syphax in Ketten, hinter ihm die Vornehmen seines Volkes. Für diesen Mann, erzählen sie einander, ist Scipio mit zwei Schiffen nach Afrika gefahren, denn zwei Großmächte haben um ihn geworben.",
+      "spoken": "Im Lager laufen die Soldaten zusammen, als wäre es ein Triumphzug. Vorn geht Syphax in Ketten, hinter ihm die Vornehmen seines Volkes. Für diesen Mann, erzählen sie einander, ist Scipio mit zwei Schiffen nach Afrika gefahren, denn zwei Großmächte haben um ihn geworben.",
+      "seconds": 13.111
+    },
+    {
+      "id": "lager-frage",
+      "text": "Auch Scipio hat nicht vergessen, dass er an seinem Tisch gesessen hat. Er fragt ihn, warum er das Bündnis gebrochen hat. Syphax gibt zu, dass es Wahnsinn war, aber der Wahnsinn hat nicht mit dem Krieg begonnen, sagt er. Er begann an dem Tag, an dem eine Karthagerin in sein Haus kam.",
+      "spoken": "Auch Scipio hat nicht vergessen, dass er an seinem Tisch gesessen hat. Er fragt ihn, warum er das Bündnis gebrochen hat. Syphax gibt zu, dass es Wahnsinn war, aber der Wahnsinn hat nicht mit dem Krieg begonnen, sagt er. Er begann an dem Tag, an dem eine Karthagerin in sein Haus kam.",
+      "seconds": 14.168
+    },
+    {
+      "id": "lager-gift",
+      "text": "Mit den Fackeln dieser Hochzeit hat auch sein Palast zu brennen begonnen, so lässt Livius ihn reden, und sie selbst hat ihm die Waffen gegen seinen Gast angelegt. Nur einen Trost hat er noch, denn dieselbe Frau sitzt jetzt im Haus seines schlimmsten Feindes. Und Masinissa, sagt er, ist nicht klüger als er, sondern nur jünger.",
+      "spoken": "Mit den Fackeln dieser Hochzeit hat auch sein Palast zu brennen begonnen, so lässt Livius ihn reden, und sie selbst hat ihm die Waffen gegen seinen Gast angelegt. Nur einen Trost hat er noch, denn dieselbe Frau sitzt jetzt im Haus seines schlimmsten Feindes. Und Masinissa, sagt er, ist nicht klüger als er, sondern nur jünger.",
+      "seconds": 14.53
+    },
+    {
+      "id": "lager-sorge",
+      "text": "Man kann das für die Eifersucht eines Besiegten halten, aber Scipio nimmt es ernst. Diese Frau, so heißt es, hat den Römern schon einen König abspenstig gemacht, und nun ist sie mit dem nächsten verheiratet.",
+      "spoken": "Man kann das für die Eifersucht eines Besiegten halten, aber Scipio nimmt es ernst. Diese Frau, so heißt es, hat den Römern schon einen König abspenstig gemacht, und nun ist sie mit dem nächsten verheiratet.",
+      "seconds": 9.876
+    },
+    {
+      "id": "lager-gespraech",
+      "text": "Als Masinissa ins Lager kommt, lobt Scipio ihn zuerst vor allen Offizieren, und dann nimmt er ihn beiseite. Er spricht davon, dass einem jungen Mann die eigenen Leidenschaften gefährlicher werden können als der Feind. Syphax ist unter römischer Führung besiegt worden, und deshalb gehört alles, was sein war, dem römischen Volk. Auch seine Frau.",
+      "spoken": "Als Masinissa ins Lager kommt, lobt Scipio ihn zuerst vor allen Offizieren, und dann nimmt er ihn beiseite. Er spricht davon, dass einem jungen Mann die eigenen Leidenschaften gefährlicher werden können als der Feind. Syphax ist unter römischer Führung besiegt worden, und deshalb gehört alles, was sein war, dem römischen Volk. Auch seine Frau.",
+      "seconds": 17.757
+    },
+    {
+      "id": "lager-traenen",
+      "text": "Masinissa wird rot, und dann kommen ihm die Tränen. Er wird gehorchen, sagt er, und er bittet nur darum, dass man an sein Versprechen denkt, soweit das möglich ist. Danach geht er in sein Zelt und schickt alle hinaus, und wer draußen steht, hört ihn lange stöhnen.",
+      "spoken": "Masinissa wird rot, und dann kommen ihm die Tränen. Er wird gehorchen, sagt er, und er bittet nur darum, dass man an sein Versprechen denkt, soweit das möglich ist. Danach geht er in sein Zelt und schickt alle hinaus, und wer draußen steht, hört ihn lange stöhnen.",
+      "seconds": 13.043
+    },
+    {
+      "id": "lager-becher",
+      "text": "Könige haben in dieser Zeit für den Notfall Gift bei sich. Schließlich ruft Masinissa den Diener, der es verwahrt, und lässt einen Becher mischen. Sophoniba soll wissen, dass er sein erstes Versprechen gern gehalten hätte, das eines Ehemanns. Nun hält er das zweite, denn sie wird den Römern nicht lebend in die Hände fallen.",
+      "spoken": "Könige haben in dieser Zeit für den Notfall Gift bei sich. Schließlich ruft Masinissa den Diener, der es verwahrt, und lässt einen Becher mischen. Sophoniba soll wissen, dass er sein erstes Versprechen gern gehalten hätte, das eines Ehemanns. Nun hält er das zweite, denn sie wird den Römern nicht lebend in die Hände fallen.",
+      "seconds": 15.48
+    },
+    {
+      "id": "lager-tod",
+      "text": "Sie nimmt den Becher aus der Hand des Dieners. Dieses Hochzeitsgeschenk nimmt sie an, sagt sie bei Livius, wenn ihr Mann ihr kein besseres geben kann. Er soll aber wissen, dass sie leichter gestorben wäre, hätte sie nicht noch so kurz vorher geheiratet. Dann trinkt sie den Becher aus, ohne ein Zeichen von Furcht.",
+      "spoken": "Sie nimmt den Becher aus der Hand des Dieners. Dieses Hochzeitsgeschenk nimmt sie an, sagt sie bei Livius, wenn ihr Mann ihr kein besseres geben kann. Er soll aber wissen, dass sie leichter gestorben wäre, hätte sie nicht noch so kurz vorher geheiratet. Dann trinkt sie den Becher aus, ohne ein Zeichen von Furcht.",
+      "seconds": 14.603
+    },
+    {
+      "id": "lager-preis",
+      "text": "Scipio erschrickt, als er davon hört, denn er weiß nicht, was Masinissa jetzt noch anstellen könnte. Er tröstet ihn und tadelt ihn ein wenig. Am nächsten Tag nennt er ihn vor dem ganzen Heer zum ersten Mal einen König und gibt ihm einen goldenen Kelch, ein Zepter aus Elfenbein und das Gewand, das in Rom ein Feldherr beim Triumph trägt. Von nun an darf Masinissa auf ganz Numidien hoffen.",
+      "spoken": "Scipio erschrickt, als er davon hört, denn er weiß nicht, was Masinissa jetzt noch anstellen könnte. Er tröstet ihn und tadelt ihn ein wenig. Am nächsten Tag nennt er ihn vor dem ganzen Heer zum ersten Mal einen König und gibt ihm einen goldenen Kelch, ein Zepter aus Elfenbein und das Gewand, das in Rom ein Feldherr beim Triumph trägt. Von nun an darf Masinissa auf ganz Numidien hoffen.",
+      "seconds": 17.692
+    },
+    {
+      "id": "ende-aelteste",
+      "text": "Nun kommen dreißig Männer aus dem engsten Rat Karthagos in Scipios Lager, werfen sich vor ihm auf den Boden und schieben die Schuld auf Hannibal und seine Anhänger. Scipio nennt seine Bedingungen, und obwohl sie hart sind, nehmen die Karthager jede einzelne davon an.",
+      "spoken": "Nun kommen dreißig Männer aus dem engsten Rat Karthagos in Scipios Lager, werfen sich vor ihm auf den Boden und schieben die Schuld auf Hannibal und seine Anhänger. Scipio nennt seine Bedingungen, und obwohl sie hart sind, nehmen die Karthager jede einzelne davon an.",
+      "seconds": 13.456
+    },
+    {
+      "id": "ende-zeit",
+      "text": "Doch sie sagen nur ja, weil sie Zeit brauchen, denn andere Gesandte sind längst unterwegs nach Italien. Dort steht der Mann, auf den sie noch hoffen. Es ist derselbe, dem sie hier gerade die Schuld gegeben haben.",
+      "spoken": "Doch sie sagen nur ja, weil sie Zeit brauchen, denn andere Gesandte sind längst unterwegs nach Italien. Dort steht der Mann, auf den sie noch hoffen. Es ist derselbe, dem sie hier gerade die Schuld gegeben haben.",
+      "seconds": 10.429
+    }
+  ]
+}

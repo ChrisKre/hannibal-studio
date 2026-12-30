@@ -1,0 +1,460 @@
+{
+  "title": "Zwei Lager in einer Nacht: nach den zehn Regeln",
+  "language": "de",
+  "beats": [
+    {
+      "id": "auftakt-becher",
+      "text": "In einem Winterlager in Afrika haben einige Männer noch spät in der Nacht getrunken. Plötzlich wird es draußen hell, und sie laufen hinaus, den Becher noch in der Hand, und sehen, dass die Hütten am Rand des Lagers brennen. Sie halten es für ein Unglück.",
+      "see": "Night, reed huts close together; men around a jug; an orange light on their faces; one runs out with the cup at his mouth",
+      "facts": [
+        "numidians-think-the-fire-an-accident",
+        "numidian-huts-outside-the-ditch",
+        "carthaginian-winter-huts"
+      ]
+    },
+    {
+      "id": "auftakt-frieden",
+      "text": "An einen Angriff denkt hier niemand, denn Gesandte sind hin und her gegangen, und der Friede war schon zum Greifen nah. Doch einige der Diener, die mit den Gesandten kamen, waren keine Diener.",
+      "see": "The same lanes by day, some time before: envoys in fine cloaks; behind them ragged servants who look at the gates and count",
+      "facts": [
+        "numidians-think-the-fire-an-accident",
+        "scipio-pretends-to-want-peace",
+        "centurions-dressed-as-slaves",
+        "scipio-ends-the-talks-with-a-trick"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge fünfundzwanzig: Zwei Lager in einer Nacht.",
+      "see": "The title over the dark coast; two groups of lights, about two kilometres apart",
+      "facts": [
+        "camps-set-on-fire",
+        "numidian-huts-outside-the-ditch"
+      ]
+    },
+    {
+      "id": "sizilien-klage",
+      "text": "Im Jahr zuvor sitzt Publius Scipio noch auf Sizilien und bereitet den Angriff auf Karthago vor. Zwei Dinge hat er sich erkämpft, die Erlaubnis zur Überfahrt und ein Heer. Beides könnte er jetzt verlieren. In Rom werfen sich Gesandte vor den Konsuln auf den Boden, in Lumpen und mit Ölzweigen in der Hand. Sie kommen aus Locri in Süditalien, und Scipios Offizier hat ihre Stadt schlimmer ausgeplündert als die Karthager.",
+      "see": "Campaign map: Scipio's banner in Sicily; a thin line from Locri to Rome; ten men in rags on the pavement",
+      "facts": [
+        "livy-scipio-gets-sicily-with-leave-to-cross",
+        "livy-fabius-wants-scipio-recalled",
+        "livy-pleminius-worse-than-the-enemy",
+        "goldsworthy-scipios-army-estimated"
+      ]
+    },
+    {
+      "id": "sizilien-fabius",
+      "text": "Der alte Fabius war von Anfang an gegen diesen Feldzug. Jetzt verlangt er, dass man Scipio zurückruft und ihm das Kommando nimmt. Man erzählt sich auch, dass der Feldherr in Syrakus in griechischem Mantel und Sandalen spazieren geht und Bücher liest, statt an Karthago zu denken.",
+      "see": "Fabius on his feet; behind him the gossip as a small picture: a man in sandals under a colonnade with a scroll",
+      "facts": [
+        "livy-fabius-wants-scipio-recalled",
+        "livy-fabius-against-the-africa-plan"
+      ]
+    },
+    {
+      "id": "sizilien-parade",
+      "text": "Eine Kommission reist nach Sizilien. Scipio verteidigt sich nicht mit Worten, sondern lässt sein Heer vor ihr Manöver ausführen und die Flotte im Hafen eine Seeschlacht spielen. Dann führt er sie durch seine Waffenkammern und Kornspeicher. Am Ende fordern ihn die Männer auf, so bald wie möglich überzusetzen.",
+      "see": "Syracuse: columns wheel, ships ram in play, doors open on grain to the ceiling; the stern envoys begin to nod",
+      "facts": [
+        "livy-scipio-answers-with-a-parade"
+      ]
+    },
+    {
+      "id": "sizilien-braut",
+      "text": "Zur gleichen Zeit braut sich in Afrika etwas zusammen. Scipios Hoffnung dort ist Syphax, der König, bei dem er einst zu Abend gegessen und ein Bündnis geschlossen hat. Doch damals lag noch jemand mit am Tisch. Hasdrubal, der Sohn des Gisgo, hat dem König seine Tochter Sophoniba zur Frau gegeben, und Syphax ist hingerissen von ihr.",
+      "see": "The couch at the king's table; the red cloak fades; in its place a young woman sits down beside the king",
+      "facts": [
+        "livy-enemies-on-one-couch",
+        "livy-syphax-marries-hasdrubals-daughter",
+        "goldsworthy-camp-numbers-unlikely"
+      ]
+    },
+    {
+      "id": "sizilien-warnung",
+      "text": "Weil Hasdrubal weiß, wie schnell der König seine Meinung ändert, lässt er ihn gleich Gesandte nach Sizilien schicken, solange die Liebe frisch ist. Scipio soll nicht auf alte Versprechen bauen, richten sie aus. Wenn er mit einem Heer nach Afrika kommt, muss Syphax für das Land kämpfen, in dem er geboren ist, und für das Land seiner Frau.",
+      "see": "The king dictates; Sophoniba's hand on his arm, her father behind the curtain; the envoys go to sea",
+      "facts": [
+        "livy-syphax-marries-hasdrubals-daughter"
+      ]
+    },
+    {
+      "id": "sizilien-luege",
+      "text": "Damit ist der wichtigste Verbündete weg, bevor der Feldzug begonnen hat. Noch weiß es das Heer nicht, aber die Boten des Königs sind in Syrakus gesehen worden. Scipio schickt sie eilig fort und tritt vor seine Männer. Auch Syphax, erzählt er ihnen, will nur wissen, warum sie noch immer nicht in Afrika sind.",
+      "see": "Scipio before the ranks, the folded letter behind his back; cheering",
+      "facts": [
+        "livy-scipio-lies-to-his-army",
+        "livy-syphax-marries-hasdrubals-daughter"
+      ]
+    },
+    {
+      "id": "ueberfahrt-cannae",
+      "text": "In Lilybaeum auf Sizilien sammelt er sein Heer. Sein Kern sind die Legionen von Cannae, die seit ihrer Niederlage verbannt sind und nicht nach Hause dürfen. Scipio weiß, dass sie nicht aus Feigheit verloren haben. Er mustert Mann für Mann, und nur wer zu alt oder zu schwach ist, bleibt zurück.",
+      "see": "The harbour at Lilybaeum; grey-haired men in line; Scipio goes along the ranks, stops, nods",
+      "facts": [
+        "livy-men-of-cannae-go-to-africa",
+        "goldsworthy-survivors-sent-to-sicily",
+        "goldsworthy-scipios-army-estimated",
+        "son-saves-father"
+      ]
+    },
+    {
+      "id": "ueberfahrt-zahl",
+      "text": "Wie viele es am Ende sind, weiß niemand genau. Livius findet Zahlen zwischen zwölftausend und fünfunddreißigtausend und will sich nicht entscheiden. Wahrscheinlich sind es zwischen fünfundzwanzigtausend und dreißigtausend, und Reiter hat er nur wenige, weil sich Pferde so schlecht über das Meer bringen lassen.",
+      "see": "Squares are laid out on the quay, some solid, some only outlined; a few horses are led up a ramp",
+      "facts": [
+        "livy-size-of-the-africa-army-unknown",
+        "goldsworthy-scipios-army-estimated"
+      ]
+    },
+    {
+      "id": "ueberfahrt-licht",
+      "text": "Vierhundert Frachtschiffe legen ab, und nur vierzig Kriegsschiffe schützen sie. Nachts trägt jedes Kriegsschiff ein Licht und jeder Frachter zwei, und auf dem Schiff des Feldherrn brennen drei.",
+      "see": "Night sea from above: a moving swarm of small lights; one with three in the front; at the edges the single lights of the escorts",
+      "facts": [
+        "livy-lights-of-the-fleet-at-night",
+        "livy-size-of-the-africa-army-unknown",
+        "livy-utica-holds-out"
+      ]
+    },
+    {
+      "id": "ueberfahrt-nebel",
+      "text": "Dann kommt Nebel auf, so dicht, dass die Schiffe einander beinahe rammen. Am Morgen reißt er auf, der Steuermann sieht schon das Land, dann verschwindet alles wieder. Die ganze Flotte wirft Anker und wartet.",
+      "see": "The lights blur one by one into grey; a strip of coast, then nothing; anchors go down",
+      "facts": [
+        "livy-crossing-in-fog-disputed",
+        "scipio-sights-africa",
+        "livy-lands-at-the-fair-cape"
+      ]
+    },
+    {
+      "id": "ueberfahrt-kap",
+      "text": "Erst am nächsten Tag vertreibt der Wind den Nebel, und Afrika liegt vor ihnen. Scipio fragt nach dem Namen des nächsten Kaps. Man nennt es das Kap des Schönen, und er sagt, dass ihm dieses Vorzeichen gefällt. Dort landet er, und keine karthagische Flotte hat ihn aufgehalten.",
+      "see": "The curtain lifts: a bright headland; the whole fleet turns towards it",
+      "facts": [
+        "livy-lands-at-the-fair-cape",
+        "livy-crossing-in-fog-disputed",
+        "hoyos-why-hannibal-stays-in-italy"
+      ]
+    },
+    {
+      "id": "afrika-strassen",
+      "text": "Auf dem Land fliehen die Menschen. Männer, Frauen und Kinder füllen die Straßen und treiben ihr Vieh vor sich her, als würde ganz Afrika verlassen. Karthago schließt die Tore und besetzt die Mauern. Seit fast fünfzig Jahren hat man hier kein römisches Heer mehr gesehen, nur Schiffe, die plündern und wieder verschwinden.",
+      "see": "Roads full of carts and cattle, all towards Carthage; the gates swing shut; men with torches along the wall",
+      "facts": [
+        "livy-africa-takes-to-the-roads"
+      ]
+    },
+    {
+      "id": "afrika-masinissa",
+      "text": "Bald nach der Landung kommt Masinissa zu Scipio. Er war der beste Reiterführer Karthagos, bis er heimlich die Seite wechselte. Inzwischen hat Syphax ihm sein Königreich weggenommen und beherrscht ganz Numidien. Er bringt wahrscheinlich nur zweihundert Reiter mit, denn er ist selbst ein Mann auf der Flucht.",
+      "see": "A small cloud of dust on the shore road; two hundred riders on lean horses; Scipio walks to meet them",
+      "facts": [
+        "livy-masinissa-joins-with-few-horsemen",
+        "hoyos-syphax-takes-all-numidia",
+        "livy-masinissa-meets-scipio"
+      ]
+    },
+    {
+      "id": "afrika-salaeca",
+      "text": "Aber auch wenige Numidier können viel ausrichten, wenn der Richtige sie führt. Viertausend karthagische Reiter sitzen in einer Stadt in der Nähe. Masinissa reitet bis vor das Tor, lässt sich angreifen und weicht zurück, Schritt für Schritt, bis zu den Hügeln, hinter denen Scipio mit der römischen Reiterei wartet. Der Feldherr des Feindes und tausend seiner Männer kommen nicht mehr zurück.",
+      "see": "The gate of Salaeca; a small swarm teases a large one out and draws it to the hills; the red horsemen come round both sides",
+      "facts": [
+        "livy-trap-at-salaeca",
+        "livy-masinissa-joins-with-few-horsemen"
+      ]
+    },
+    {
+      "id": "afrika-utica",
+      "text": "Für den weiteren Krieg will Scipio einen festen Stützpunkt haben, und dafür hat er sich Utica ausgesucht. Vierzig Tage lang greift er die Stadt von Land und vom Meer an, mit allen Maschinen, die er hat. Utica hält stand, und dann kommen Hasdrubal und Syphax mit ihren Heeren.",
+      "see": "Utica ringed from both sides; towers and rams crumble at the wall; two great dust clouds rise in the south",
+      "facts": [
+        "livy-utica-holds-out"
+      ]
+    },
+    {
+      "id": "afrika-kap",
+      "text": "Scipio muss abziehen und baut sein Winterlager auf einer schmalen Landzunge im Meer. Hinter ihm liegt Wasser, vor ihm stehen zwei feindliche Heere, und im Winter wird kaum ein Schiff ihm Verstärkung bringen. Bei Polybius sind es zusammen mehr als neunzigtausend Mann. So viele hätte man wohl nicht den ganzen Winter ernähren können, aber in der Überzahl sind sie wahrscheinlich deutlich.",
+      "see": "Block map: a narrow spit with one red camp; before its neck two large camps, about two kilometres apart",
+      "facts": [
+        "livy-utica-holds-out",
+        "goldsworthy-camp-numbers-unlikely",
+        "numidian-huts-outside-the-ditch",
+        "hoyos-why-hannibal-stays-in-italy"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "afrika-hannibal",
+      "text": "Währenddessen sitzt Hannibal in Italien, kämpft bei Kroton gegen einen Konsul und kommt nicht vom Fleck. Warum er nicht nach Hause fährt, ist schwer zu verstehen, vielleicht will Hasdrubal in Afrika das Kommando für sich selbst haben.",
+      "see": "Campaign map: far north in Bruttium the dark banner pushes against a red one and falls back to Croton; the sea to Africa lies open",
+      "facts": [
+        "livy-two-battles-near-croton",
+        "hoyos-why-hannibal-stays-in-italy"
+      ]
+    },
+    {
+      "id": "winter-angebot",
+      "text": "Im Winter belagert Scipio weiter Utica. Da macht Syphax einen Vorschlag. Die Karthager sollen Italien verlassen und die Römer Afrika, und was dazwischen liegt, behält jeder so, wie er es jetzt hat. Spanien wäre dann römisch, und der Krieg vorbei.",
+      "see": "The king between two tents; on the map Hannibal's banner sails south, Scipio's north; Spain stays red",
+      "facts": [
+        "scipio-pretends-to-want-peace",
+        "hoyos-syphax-terms-status-quo",
+        "goldsworthy-camp-numbers-unlikely"
+      ]
+    },
+    {
+      "id": "winter-hoffnung",
+      "text": "Scipio lehnt ab, aber er lässt das Gespräch nicht abreißen, weil er hofft, dass Syphax seiner Frau irgendwann überdrüssig wird und zu ihm zurückkehrt. Denn eine offene Schlacht will er bei so vielen Gegnern lieber vermeiden. Also gehen seine Boten weiter in den Lagern ein und aus.",
+      "see": "Messengers cross the ground between the camps again and again; each time the tracks in the sand get deeper",
+      "facts": [
+        "scipio-pretends-to-want-peace",
+        "centurions-dressed-as-slaves",
+        "goldsworthy-camp-numbers-unlikely"
+      ]
+    },
+    {
+      "id": "winter-huetten",
+      "text": "Eines Tages erzählen ihm seine Boten, wie die Feinde wohnen. Die Karthager haben sich Hütten aus Holz und Zweigen gebaut, ohne ein bisschen Erde darauf. Die Numidier schlafen unter Schilf und Laub, und viele liegen sogar außerhalb des Grabens.",
+      "see": "The messenger talks; as he does, the camp builds itself: huts of planks, then reeds, then leaves, spilling over the ditch",
+      "facts": [
+        "carthaginian-winter-huts",
+        "numidian-huts-outside-the-ditch",
+        "centurions-dressed-as-slaves"
+      ]
+    },
+    {
+      "id": "winter-diener",
+      "text": "Da ändert Scipio seinen Ton und lässt Syphax andeuten, dass man sich vielleicht doch einig werden könnte. Der König ist begeistert, und nun kommen die Gesandten öfter und bleiben manchmal mehrere Tage. Jedes Mal sind ein paar schmutzige Diener dabei, um die sich niemand kümmert, während die Herren verhandeln.",
+      "see": "Envoys and king at a table; outside the ragged servants stroll along the lanes in different directions",
+      "facts": [
+        "scipio-pretends-to-want-peace",
+        "centurions-dressed-as-slaves"
+      ]
+    },
+    {
+      "id": "winter-spaeher",
+      "text": "In Wirklichkeit sind es erfahrene Offiziere. Sie merken sich, wo die Eingänge sind, wo die Wachen stehen und wann sie abgelöst werden, und jedes Mal kommen andere mit, damit möglichst viele das Lager kennen. Am Ende weiß Scipio über die beiden Lager wahrscheinlich mehr als mancher, der darin schläft.",
+      "see": "The servants' walks draw lines on the ground; line by line a complete plan of both camps appears",
+      "facts": [
+        "centurions-dressed-as-slaves",
+        "carthaginian-winter-huts"
+      ]
+    },
+    {
+      "id": "winter-falle",
+      "text": "Dann lässt er Syphax fragen, ob auch Karthago einverstanden ist, und seine Gesandten sollen erst zurückkehren, wenn sie eine Antwort haben. Jetzt glaubt der König, dass es ernst ist. Seine neu angekommenen Truppen lagern inzwischen vor dem Graben. Hasdrubal stimmt zu, und voller Freude schickt Syphax die Nachricht zu Scipio.",
+      "see": "A yes goes from Carthage's camp to the king's, from the king's to Scipio; guards lean their spears against the wall",
+      "facts": [
+        "scipio-ends-the-talks-with-a-trick",
+        "scipio-pretends-to-want-peace",
+        "centurions-dressed-as-slaves"
+      ]
+    },
+    {
+      "id": "winter-rat",
+      "text": "Scipio antwortet, dass er selbst diesen Frieden sehr gern hätte. Leider sei sein Kriegsrat dagegen. Damit sind die Verhandlungen für Scipio beendet, und niemand soll ihm vorwerfen können, er habe einen Waffenstillstand gebrochen. Ob das nach den Regeln seiner Zeit genügt hat, ist fraglich. Die Männer in den Hütten ahnen jedenfalls nichts.",
+      "see": "The letter: one hand offers, the other takes back; in the camps the evening fires are lit as always",
+      "facts": [
+        "scipio-ends-the-talks-with-a-trick",
+        "goldsworthy-deception-legally-doubtful",
+        "numidians-think-the-fire-an-accident"
+      ]
+    },
+    {
+      "id": "nacht-tarnung",
+      "text": "Auch seine eigenen Soldaten wissen nicht, was er vorhat. Er lässt Schiffe mit Belagerungsmaschinen ins Wasser ziehen und den Hügel über Utica besetzen, und er kündigt einen Angriff auf die Stadt an. In Wahrheit sollen die Männer auf dem Hügel nur verhindern, dass die Besatzung sein schwach bewachtes Lager überfällt.",
+      "see": "Utica by day: engines on ships, a rampart on the hill, everyone looks at the town; the camps in the south lie quiet",
+      "facts": [
+        "utica-as-a-cover",
+        "goldsworthy-camp-numbers-unlikely"
+      ]
+    },
+    {
+      "id": "nacht-marsch",
+      "text": "Um die Mittagszeit ruft er seine Offiziere zusammen und sagt es ihnen. Als am Abend wie immer die Trompeten blasen, legt sich niemand schlafen. Die Legionen marschieren aus dem Tor. Bis zum Feind sind es etwa zwölf Kilometer, und Masinissa, der das Land kennt, hat geholfen, den Weg zu finden.",
+      "see": "Trumpets at dusk; files leave the camp without torches; a long dark line over the plain, two groups of lights ahead",
+      "facts": [
+        "goldsworthy-camp-numbers-unlikely",
+        "camps-set-on-fire",
+        "numidians-think-the-fire-an-accident"
+      ]
+    },
+    {
+      "id": "nacht-teilung",
+      "text": "Lange vor Sonnenaufgang sind sie da, und Scipio teilt das Heer. Laelius und Masinissa sollen das Lager des Syphax angreifen, er selbst übernimmt das andere, in dem Hasdrubal liegt. Aber er wartet noch, bis das erste Lager brennt.",
+      "see": "The dark line splits; one half circles the reed camp, the other stops in a hollow before the wooden one and lies down",
+      "facts": [
+        "numidians-think-the-fire-an-accident",
+        "carthaginians-stand-and-watch-the-fire",
+        "camps-set-on-fire"
+      ]
+    },
+    {
+      "id": "nacht-schilf",
+      "text": "Die ersten Fackeln fliegen in die Hütten am Rand. Das Schilf brennt sofort, und weil alles so eng steht, springt das Feuer von einer Reihe zur nächsten und ist nicht mehr aufzuhalten. Die Männer kommen aus dem Bett oder vom Trinken, sie haben keine Waffen dabei, und keiner von ihnen denkt an einen Feind, nicht einmal der König.",
+      "see": "A torch, a row of huts, then the whole edge of the camp; seen from above the fire eats inward; figures run without shields",
+      "facts": [
+        "numidians-think-the-fire-an-accident",
+        "numidian-huts-outside-the-ditch",
+        "camps-set-on-fire"
+      ]
+    },
+    {
+      "id": "nacht-ausgang",
+      "text": "An den Ausgängen drängen sie sich, viele werden niedergetreten, viele verbrennen. Und wer es hinaus schafft, kommt genau dort an, wo Masinissa steht. Er hat sich überlegt, welche Wege sie nehmen würden. Sie sterben, ohne zu begreifen, was ihnen geschieht.",
+      "see": "The lanes out of the camp; at the end of each a still line of horsemen against the glow",
+      "facts": [
+        "numidians-think-the-fire-an-accident"
+      ]
+    },
+    {
+      "id": "nacht-zuschauer",
+      "text": "Zwei Kilometer weiter sehen die Karthager den roten Himmel. Auch sie glauben an einen Unfall, und einige rennen los, um ihren Freunden löschen zu helfen. Alle anderen laufen vor das Tor, so wie sie sind, ohne Waffen, und starren in die Flammen. Durch die Dunkelheit rückt Scipio mit der Hälfte seiner Römer langsam heran.",
+      "see": "The gate of the wooden camp; a crowd with firelit faces, all looking one way; the camera turns slowly to the darkness beside them",
+      "facts": [
+        "carthaginians-stand-and-watch-the-fire",
+        "carthaginian-winter-huts",
+        "numidians-think-the-fire-an-accident"
+      ]
+    },
+    {
+      "id": "nacht-schlag",
+      "text": "Auf diesen Augenblick hat er gewartet. Seine Männer fallen über die Zuschauer her, stürmen das Lager und werfen ihre Fackeln hinein. Auch Holz und Zweige brennen, und das Feuer breitet sich rasch aus. Die Gassen sind voll von Pferden, Lasttieren und Menschen, und niemand kann mehr eine Abwehr ordnen.",
+      "see": "The dark rises up with shields; the crowd breaks back through the gate; the second fire, then two fires in one picture",
+      "facts": [
+        "carthaginians-stand-and-watch-the-fire",
+        "livy-losses-in-the-burning-camps",
+        "carthaginian-winter-huts"
+      ]
+    },
+    {
+      "id": "nacht-hasdrubal",
+      "text": "Hasdrubal begreift, was geschieht, denn wenn zwei Lager in derselben Nacht brennen, ist das kein Unglück. Er versucht gar nicht mehr, etwas zu retten, und flieht mit ein paar Reitern. Auch Syphax entkommt, aber beide Lager und beide Heere sind vernichtet.",
+      "see": "One figure among the panic stands still and looks from one fire to the other; then he turns his horse",
+      "facts": [
+        "carthaginians-stand-and-watch-the-fire",
+        "livy-losses-in-the-burning-camps",
+        "goldsworthy-camp-numbers-unlikely"
+      ]
+    },
+    {
+      "id": "nacht-zahl",
+      "text": "Vierzigtausend Tote zählt Livius, und auch wenn das übertrieben sein sollte, gibt es das Heer nicht mehr. Für Polybius ist diese Nacht die glänzendste und kühnste Tat, die Scipio je gelungen ist. Er schreibt aber auch, dass man sich ihr Grauen nicht vorstellen kann und dass es alles übertraf, was bis dahin überliefert war.",
+      "see": "Dawn over two black fields, thin smoke, the plan of the lanes still visible in the ash",
+      "facts": [
+        "livy-losses-in-the-burning-camps",
+        "polybius-most-daring-deed-of-scipio",
+        "goldsworthy-camp-numbers-unlikely"
+      ]
+    },
+    {
+      "id": "nacht-preis",
+      "text": "Ob Scipio den Frieden, den Syphax ihm anbot, hätte annehmen sollen, darüber kann man streiten. Vielleicht hat er den Ruhm gewollt, diesen Krieg nicht nur zu beenden, sondern zu gewinnen.",
+      "see": "The unsigned treaty on a table; ash blows over it",
+      "facts": [
+        "hoyos-why-scipio-broke-off-the-talks",
+        "hoyos-syphax-terms-status-quo"
+      ]
+    },
+    {
+      "id": "ebenen-rat",
+      "text": "In Karthago rechnet man damit, dass Scipio nun vor der Stadt erscheint. Im Rat wollen die einen Hannibal zurückholen und die anderen um Frieden bitten. Doch beide verlieren die Abstimmung. Karthago stellt ein neues Heer auf und bittet Syphax, im Krieg zu bleiben.",
+      "see": "Carthage's council, three groups on their feet; one hand after another goes to the third",
+      "facts": [
+        "carthage-chooses-to-fight-on",
+        "goldsworthy-camp-numbers-unlikely"
+      ]
+    },
+    {
+      "id": "ebenen-frau",
+      "text": "Syphax ist eigentlich schon auf dem Heimweg. Da fleht ihn seine Frau unter Tränen an, ihren Vater und ihre Heimat nicht im Stich zu lassen, und er bleibt. Außerdem sind viertausend Keltiberer aus Spanien gelandet, angeworbene Söldner. In Karthago macht das Gerücht zehntausend daraus, die niemand aufhalten kann, und plötzlich wollen wieder alle kämpfen.",
+      "see": "The king's column stops on the road west; Sophoniba at his stirrup; from the coast a small foreign troop marches up, its shadow three times as long",
+      "facts": [
+        "syphax-stays-for-his-wife",
+        "polybius-rumour-makes-ten-thousand-celtiberians",
+        "carthage-chooses-to-fight-on"
+      ]
+    },
+    {
+      "id": "ebenen-marsch",
+      "text": "In dreißig Tagen steht ein neues Heer von mindestens dreißigtausend Mann auf den Großen Ebenen. Scipio erfährt davon, lässt vor Utica nur einen Teil seiner Leute zurück und ist am fünften Tag da.",
+      "see": "Campaign map: a new block forms inland; Scipio's light column leaves Utica, five day marks along the road",
+      "facts": [
+        "great-plains-wings-break-at-once",
+        "syphax-stays-for-his-wife",
+        "polybius-rumour-makes-ten-thousand-celtiberians"
+      ]
+    },
+    {
+      "id": "ebenen-fluegel",
+      "text": "Schon beim ersten Angriff brechen beide Flügel der Karthager zusammen, der eine unter den Reitern aus Italien, der andere unter Masinissa. Nach Polybius sind sie schon zu oft geschlagen worden, nach Livius haben sie zu wenig Übung. Nur in der Mitte bleiben die viertausend Keltiberer stehen, obwohl sie jetzt allein sind.",
+      "see": "Both wings of the line blow away like chaff; the small dark centre remains",
+      "facts": [
+        "great-plains-wings-break-at-once",
+        "celtiberians-die-where-they-stand",
+        "carthage-chooses-to-fight-on"
+      ]
+    },
+    {
+      "id": "ebenen-keltiberer",
+      "text": "Sie haben keine Wahl, denn sie kennen das Land nicht und wissen nicht, wohin sie fliehen sollen. Gnade können sie auch nicht erwarten, weil Scipio ihrem Volk in Spanien nie etwas getan hat und sie trotzdem gegen ihn gekommen sind. Er schickt seine hinteren Reihen links und rechts um sie herum. Sie sterben fast alle auf der Stelle, und während die Römer mit ihnen beschäftigt sind, entkommen Hasdrubal und Syphax noch einmal.",
+      "see": "From above: the rear Roman lines turn into columns, march out and close round the block; behind it two small groups ride away in different directions",
+      "facts": [
+        "celtiberians-die-where-they-stand",
+        "goldsworthy-lines-wheel-out-at-the-great-plains",
+        "great-plains-wings-break-at-once"
+      ]
+    },
+    {
+      "id": "tunis-staedte",
+      "text": "Nun gibt es in Afrika kein Heer mehr, das Scipio aufhalten könnte. Eine Stadt nach der anderen kommt in seine Hand, die einen ergeben sich aus Furcht, und die anderen nimmt er mit Gewalt. Karthagos Untertanen sind ohnehin bereit, die Seite zu wechseln, denn der lange Krieg in Spanien hat sie viel Geld gekostet. Scipio zieht bis nach Tunes, und von hier kann er Karthago sehen, und Karthago sieht ihn.",
+      "see": "Town after town changes colour along the road; then the camp above the lagoon, and across the water the white walls of Carthage",
+      "facts": [
+        "polybius-libyan-towns-ripe-for-change",
+        "scipio-camps-in-sight-of-carthage",
+        "celtiberians-die-where-they-stand"
+      ]
+    },
+    {
+      "id": "tunis-beschluss",
+      "text": "Im Rat der Stadt werden jetzt alle Vorschläge auf einmal angenommen. Man rüstet sich für eine Belagerung, man denkt über Friedensbedingungen nach, und man schickt die Flotte gegen Scipios Schiffe vor Utica. Und ohne Zeit zu verlieren, segeln Gesandte nach Italien, denn sie sollen Hannibal nach Hause holen.",
+      "see": "The council doors open; men hurry off in four directions; one group goes straight down the steps to a waiting ship",
+      "facts": [
+        "carthage-recalls-hannibal-after-the-great-plains",
+        "scipio-camps-in-sight-of-carthage"
+      ]
+    },
+    {
+      "id": "tunis-flotte",
+      "text": "Während Scipio noch sein Lager baut, sieht er die karthagische Flotte auslaufen. Seine Schiffe vor Utica sind mit Belagerungsmaschinen beladen und können nicht kämpfen. Er eilt zurück, lässt die Frachter in drei oder vier Reihen vor die Kriegsschiffe legen und mit Masten und Tauen zu einer Mauer zusammenbinden.",
+      "see": "From the ramparts at Tunes: sails leaving Carthage; the camp breaks up; at Utica ships are lashed side by side, planks laid across",
+      "facts": [
+        "scipio-chains-his-ships-together",
+        "scipio-camps-in-sight-of-carthage",
+        "livy-sixty-transports-towed-to-carthage"
+      ]
+    },
+    {
+      "id": "tunis-zeit",
+      "text": "Dass ihm die Zeit dazu reicht, verdankt er den Karthagern. Sie fahren so langsam, dass sie erst am nächsten Tag angreifen. Mit eisernen Haken reißen sie schließlich etwa sechzig Frachter aus der Mauer und schleppen sie nach Hause. In der Stadt jubelt man darüber, als wäre es ein großer Sieg, denn es ist seit Langem der erste.",
+      "see": "Hooks bite, ropes snap, a string of transports is towed off; on the walls of Carthage people wave",
+      "facts": [
+        "livy-sixty-transports-towed-to-carthage",
+        "scipio-chains-his-ships-together"
+      ]
+    },
+    {
+      "id": "tunis-ende",
+      "text": "Syphax ist entkommen und hat noch immer sein ganzes Reich. Laelius und Masinissa sind ihm schon auf den Fersen. Für Laelius ist es ein Befehl. Masinissa aber hat an diesen König einst sein eigenes Reich verloren, und an der Seite des Syphax steht Sophoniba.",
+      "see": "Campaign map: the king's banner flees west; two banners after it; at the end of the road a city on a rock with one lit window",
+      "facts": [
+        "celtiberians-die-where-they-stand",
+        "polybius-libyan-towns-ripe-for-change",
+        "hoyos-syphax-takes-all-numidia",
+        "syphax-stays-for-his-wife",
+        "great-plains-wings-break-at-once"
+      ]
+    }
+  ]
+}

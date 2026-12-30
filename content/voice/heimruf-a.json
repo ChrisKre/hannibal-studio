@@ -1,0 +1,271 @@
+{
+  "script": "heimruf-a",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats heimruf-a, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/heimruf-a/ (outside git).",
+  "beats": [
+    {
+      "id": "auftakt-boten",
+      "text": "An der Südspitze Italiens stehen Gesandte aus Karthago vor Hannibal und richten ihm einen Befehl aus. Er knirscht mit den Zähnen, er stöhnt, und beinahe kommen ihm die Tränen. So erzählt man es sich später, und Livius schreibt es auf. Die Männer haben ihm gesagt, dass er nach Hause kommen soll.",
+      "spoken": "An der Südspitze Italiens stehen Gesandte aus Karthago vor Hannibal und richten ihm einen Befehl aus. Er knirscht mit den Zähnen, er stöhnt, und beinahe kommen ihm die Tränen. So erzählt man es sich später, und Livius schreibt es auf. Die Männer haben ihm gesagt, dass er nach Hause kommen soll.",
+      "seconds": 15.259
+    },
+    {
+      "id": "auftakt-frage",
+      "text": "Kein römisches Heer hat ihn aus diesem Land vertreiben können, und nun soll ihn ein Beschluss seiner eigenen Stadt hinausbringen. Doch in derselben Stadt hat man gerade um Frieden gebeten und ihm die Schuld an diesem Krieg gegeben. So sind zwei Dinge zugleich unterwegs, der Friede und Hannibal.",
+      "spoken": "Kein römisches Heer hat ihn aus diesem Land vertreiben können, und nun soll ihn ein Beschluss seiner eigenen Stadt hinausbringen. Doch in derselben Stadt hat man gerade um Frieden gebeten und ihm die Schuld an diesem Krieg gegeben. So sind zwei Dinge zugleich unterwegs, der Friede und Hannibal.",
+      "seconds": 15.012
+    },
+    {
+      "id": "titel",
+      "text": "Folge siebenundzwanzig: Heimruf.",
+      "spoken": "Folge siebenundzwanzig: Heimruf.",
+      "seconds": 1.93
+    },
+    {
+      "id": "uhren-knie",
+      "text": "In Afrika liegen dreißig der angesehensten Männer Karthagos in Scipios Zelt auf dem Boden. Man hat ihnen den König Syphax genommen, dem sie beinahe mehr zutrauten als den eigenen Heeren, und seither wagt in der Stadt niemand mehr vom Krieg zu reden. Sie leugnen die Schuld nicht, aber angefangen, sagen sie, haben Hannibal und seine Anhänger.",
+      "spoken": "In Afrika liegen dreißig der angesehensten Männer Karthagos in Scipios Zelt auf dem Boden. Man hat ihnen den König Syphax genommen, dem sie beinahe mehr zutrauten als den eigenen Heeren, und seither wagt in der Stadt niemand mehr vom Krieg zu reden. Sie leugnen die Schuld nicht, aber angefangen, sagen sie, haben Hannibal und seine Anhänger.",
+      "seconds": 17.012
+    },
+    {
+      "id": "uhren-bedingungen",
+      "text": "Scipio sagt ihnen, dass er wegen des Sieges gekommen ist und nicht wegen eines Vertrags. Aber er nennt seinen Preis, und Karthago soll alle Gefangenen und Überläufer herausgeben und seine Heere aus Italien und Gallien abziehen. Es soll auf Spanien und die Inseln verzichten und bis auf zwanzig alle Kriegsschiffe abliefern. Dazu kommen große Mengen Getreide und eine große Summe Geld.",
+      "spoken": "Scipio sagt ihnen, dass er wegen des Sieges gekommen ist und nicht wegen eines Vertrags. Aber er nennt seinen Preis, und Karthago soll alle Gefangenen und Überläufer herausgeben und seine Heere aus Italien und Gallien abziehen. Es soll auf Spanien und die Inseln verzichten und bis auf zwanzig alle Kriegsschiffe abliefern. Dazu kommen große Mengen Getreide und eine große Summe Geld.",
+      "seconds": 21.142
+    },
+    {
+      "id": "uhren-spiel",
+      "text": "Drei Tage haben sie Zeit, um darüber nachzudenken, und sie nehmen alles an. Bei Livius ist das nur ein Spiel, denn sie wollen Zeit gewinnen, bis Hannibal mit seinem Heer in Afrika steht. Vielleicht wollten manche den Frieden auch wirklich, denn schon bevor Hannibal nach Spanien ging, hatte er Gegner im Rat.",
+      "spoken": "Drei Tage haben sie Zeit, um darüber nachzudenken, und sie nehmen alles an. Bei Livius ist das nur ein Spiel, denn sie wollen Zeit gewinnen, bis Hannibal mit seinem Heer in Afrika steht. Vielleicht wollten manche den Frieden auch wirklich, denn schon bevor Hannibal nach Spanien ging, hatte er Gegner im Rat.",
+      "seconds": 14.671
+    },
+    {
+      "id": "uhren-lauf",
+      "text": "Damit laufen zwei Uhren. Karthagos Gesandte reisen nach Rom, wo der Senat und das Volk dem Vertrag zustimmen müssen. Und seit dem Frühsommer sind andere Gesandte mit dem Befehl zur Heimkehr unterwegs, die einen zu Hannibal und die anderen zu seinem Bruder. Denn Hannibal ist nicht der Letzte seiner Familie in Italien.",
+      "spoken": "Damit laufen zwei Uhren. Karthagos Gesandte reisen nach Rom, wo der Senat und das Volk dem Vertrag zustimmen müssen. Und seit dem Frühsommer sind andere Gesandte mit dem Befehl zur Heimkehr unterwegs, die einen zu Hannibal und die anderen zu seinem Bruder. Denn Hannibal ist nicht der Letzte seiner Familie in Italien.",
+      "seconds": 15.956
+    },
+    {
+      "id": "mago-lage",
+      "text": "Ganz im Norden, im Land der Insubrer, steht Hannibals Bruder Mago. Bei Cannae hat er mit Hannibal in der Mitte gekämpft, und danach schüttete er in Karthago die goldenen Ringe der toten Römer auf den Boden. Seine Verstärkung hat er nun beisammen, und es sind auch wieder Elefanten dabei.",
+      "spoken": "Ganz im Norden, im Land der Insubrer, steht Hannibals Bruder Mago. Bei Cannae hat er mit Hannibal in der Mitte gekämpft, und danach schüttete er in Karthago die goldenen Ringe der toten Römer auf den Boden. Seine Verstärkung hat er nun beisammen, und es sind auch wieder Elefanten dabei.",
+      "seconds": 13.86
+    },
+    {
+      "id": "mago-gegner",
+      "text": "Sein Auftrag war, sich mit Hannibal zu vereinigen. Doch ihm gegenüber stehen vier Legionen unter zwei Feldherren, und lange kommt keine Seite voran.",
+      "spoken": "Sein Auftrag war, sich mit Hannibal zu vereinigen. Doch ihm gegenüber stehen vier Legionen unter zwei Feldherren, und lange kommt keine Seite voran.",
+      "seconds": 8.256
+    },
+    {
+      "id": "mago-reiter",
+      "text": "Die römischen Befehlshaber fürchten, dass der Feind mit jeder Stunde mutiger wird. Einer von ihnen holt die Reiter aller vier Legionen zusammen und lässt sie auf einmal losstürmen. Doch Mago hat seine Elefanten bereitgehalten, und kaum setzen sich die Pferde in Bewegung, schickt er sie ihnen entgegen.",
+      "spoken": "Die römischen Befehlshaber fürchten, dass der Feind mit jeder Stunde mutiger wird. Einer von ihnen holt die Reiter aller vier Legionen zusammen und lässt sie auf einmal losstürmen. Doch Mago hat seine Elefanten bereitgehalten, und kaum setzen sich die Pferde in Bewegung, schickt er sie ihnen entgegen.",
+      "seconds": 15.568
+    },
+    {
+      "id": "mago-elefanten",
+      "text": "Die Tiere trompeten, und schon ihr Anblick und ihr Geruch machen die Pferde scheu. Sie tragen ihre Reiter davon, und die Numidier überschütten sie mit Speeren. Auch das römische Fußvolk leidet, und eine der Legionen verliert so viele Leute, dass sie fast nur noch aus Scham stehen bleibt.",
+      "spoken": "Die Tiere trompeten, und schon ihr Anblick und ihr Geruch machen die Pferde scheu. Sie tragen ihre Reiter davon, und die Numidier überschütten sie mit Speeren. Auch das römische Fußvolk leidet, und eine der Legionen verliert so viele Leute, dass sie fast nur noch aus Scham stehen bleibt.",
+      "seconds": 13.628
+    },
+    {
+      "id": "mago-speere",
+      "text": "Die Römer schieben eine frische Legion hinein, Mago seine Gallier, und die Gallier halten nicht. Nun werfen die Männer der elften Legion ihre Speere auf die dicht gedrängten Elefanten, und kaum einer geht daneben. Vier Tiere stürzen, und die übrigen machen kehrt und trampeln durch die eigenen Reihen.",
+      "spoken": "Die Römer schieben eine frische Legion hinein, Mago seine Gallier, und die Gallier halten nicht. Nun werfen die Männer der elften Legion ihre Speere auf die dicht gedrängten Elefanten, und kaum einer geht daneben. Vier Tiere stürzen, und die übrigen machen kehrt und trampeln durch die eigenen Reihen.",
+      "seconds": 14.829
+    },
+    {
+      "id": "mago-fall",
+      "text": "Selbst jetzt laufen Magos Männer nicht davon. Schritt für Schritt gehen sie zurück, ohne ihre Ordnung zu verlieren, solange sie ihn vorn kämpfen sehen. Dann trifft ihn eine Waffe durch den Oberschenkel. Er fällt, man trägt ihn halb tot vom Feld, und im selben Augenblick flieht das ganze Heer.",
+      "spoken": "Selbst jetzt laufen Magos Männer nicht davon. Schritt für Schritt gehen sie zurück, ohne ihre Ordnung zu verlieren, solange sie ihn vorn kämpfen sehen. Dann trifft ihn eine Waffe durch den Oberschenkel. Er fällt, man trägt ihn halb tot vom Feld, und im selben Augenblick flieht das ganze Heer.",
+      "seconds": 14.175
+    },
+    {
+      "id": "mago-befehl",
+      "text": "In der folgenden Nacht bringen sie ihn fort, so schnell es seine Wunde erlaubt, bis an die ligurische Küste. Dort warten die Gesandten, und er soll sofort nach Afrika kommen, sein Bruder hat denselben Befehl erhalten. Mago lässt das Heer auf die Schiffe gehen und hofft wohl auch, dass ihm die See weniger Schmerzen macht als der Weg.",
+      "spoken": "In der folgenden Nacht bringen sie ihn fort, so schnell es seine Wunde erlaubt, bis an die ligurische Küste. Dort warten die Gesandten, und er soll sofort nach Afrika kommen, sein Bruder hat denselben Befehl erhalten. Mago lässt das Heer auf die Schiffe gehen und hofft wohl auch, dass ihm die See weniger Schmerzen macht als der Weg.",
+      "seconds": 15.534
+    },
+    {
+      "id": "mago-tod",
+      "text": "Kurz hinter Sardinien stirbt er an seiner Wunde. Den Kopf seines Bruders Hasdrubal haben die Römer einst vor Hannibals Lager geworfen, und nun ist auch Mago tot. Hannibal weiß vermutlich noch nichts davon.",
+      "spoken": "Kurz hinter Sardinien stirbt er an seiner Wunde. Den Kopf seines Bruders Hasdrubal haben die Römer einst vor Hannibals Lager geworfen, und nun ist auch Mago tot. Hannibal weiß vermutlich noch nichts davon.",
+      "seconds": 10.601
+    },
+    {
+      "id": "bruttium-lage",
+      "text": "Im Süden ist Hannibal das Land zu klein geworden. Von allem, was er nach Cannae in Italien gewonnen hatte, bleiben ihm nur noch wenige Städte in einem Winkel von Bruttium. Eine nach der anderen läuft zum Konsul über, weil sie den Krieg der Karthager von Tag zu Tag schwächer werden sieht. Die übrigen halten eher aus Furcht zu ihm als aus Treue.",
+      "spoken": "Im Süden ist Hannibal das Land zu klein geworden. Von allem, was er nach Cannae in Italien gewonnen hatte, bleiben ihm nur noch wenige Städte in einem Winkel von Bruttium. Eine nach der anderen läuft zum Konsul über, weil sie den Krieg der Karthager von Tag zu Tag schwächer werden sieht. Die übrigen halten eher aus Furcht zu ihm als aus Treue.",
+      "seconds": 16.692
+    },
+    {
+      "id": "bruttium-schlacht",
+      "text": "Vielleicht hat er sich hier noch ein letztes Mal gewehrt. Einer der römischen Geschichtsschreiber erzählt von einer Schlacht bei Kroton mit fünftausend Toten. Livius glaubt ihm nicht recht, denn entweder ist ein so großer Sieg schamlos erfunden, meint er, oder die anderen haben ihn vergessen aufzuschreiben.",
+      "spoken": "Vielleicht hat er sich hier noch ein letztes Mal gewehrt. Einer der römischen Geschichtsschreiber erzählt von einer Schlacht bei Kroton mit fünftausend Toten. Livius glaubt ihm nicht recht, denn entweder ist ein so großer Sieg schamlos erfunden, meint er, oder die anderen haben ihn vergessen aufzuschreiben.",
+      "seconds": 14.552
+    },
+    {
+      "id": "bruttium-heer",
+      "text": "Sein Heer aber hält noch immer zusammen. Es kommt aus vielen Völkern, oft fehlten ihm Geld und Brot, und doch hat man nie von einer Meuterei gehört. In Rom fürchtet man sich davor, diesem Heer noch einmal zu begegnen.",
+      "spoken": "Sein Heer aber hält noch immer zusammen. Es kommt aus vielen Völkern, oft fehlten ihm Geld und Brot, und doch hat man nie von einer Meuterei gehört. In Rom fürchtet man sich davor, diesem Heer noch einmal zu begegnen.",
+      "seconds": 11.142
+    },
+    {
+      "id": "bruttium-worte",
+      "text": "Und dann stehen die Gesandten vor ihm. Livius hat ihm die Antwort in den Mund gelegt. Jahrelang, sagt er, haben sie ihm weder Männer noch Geld geschickt, um ihn auf diese Weise nach Hause zu zerren, und jetzt rufen sie ihn wenigstens offen. Nicht das römische Volk, das er so oft geschlagen hat, habe Hannibal besiegt, sondern der Neid im Senat von Karthago.",
+      "spoken": "Und dann stehen die Gesandten vor ihm. Livius hat ihm die Antwort in den Mund gelegt. Jahrelang, sagt er, haben sie ihm weder Männer noch Geld geschickt, um ihn auf diese Weise nach Hause zu zerren, und jetzt rufen sie ihn wenigstens offen. Nicht das römische Volk, das er so oft geschlagen hat, habe Hannibal besiegt, sondern der Neid im Senat von Karthago.",
+      "seconds": 16.636
+    },
+    {
+      "id": "bruttium-hanno",
+      "text": "Dabei fällt auch ein Name aus Karthago, Hanno. Der alte Gegner seiner Familie hatte einst gewarnt, dass aus einem kleinen Feuer ein großer Brand werden kann, und damit den jungen Hannibal gemeint. Bei Livius sagt Hannibal nun, dass Hanno sein Haus zerstört hat und dafür ganz Karthago als Trümmerhaufen brauchte.",
+      "spoken": "Dabei fällt auch ein Name aus Karthago, Hanno. Der alte Gegner seiner Familie hatte einst gewarnt, dass aus einem kleinen Feuer ein großer Brand werden kann, und damit den jungen Hannibal gemeint. Bei Livius sagt Hannibal nun, dass Hanno sein Haus zerstört hat und dafür ganz Karthago als Trümmerhaufen brauchte.",
+      "seconds": 15.658
+    },
+    {
+      "id": "bruttium-recht",
+      "text": "So einfach ist es nicht gewesen, denn Karthago hatte Heere geschickt, nur gingen sie nach Spanien und Sardinien, und fast nichts davon kam bei ihm an. Und dass er in Italien blieb, als Scipio in Afrika landete, hatte wohl eher mit der Politik zu Hause zu tun als mit dem Krieg. Jetzt aber gehorcht er, so bitter es ihm wird.",
+      "spoken": "So einfach ist es nicht gewesen, denn Karthago hatte Heere geschickt, nur gingen sie nach Spanien und Sardinien, und fast nichts davon kam bei ihm an. Und dass er in Italien blieb, als Scipio in Afrika landete, hatte wohl eher mit der Politik zu Hause zu tun als mit dem Krieg. Jetzt aber gehorcht er, so bitter es ihm wird.",
+      "seconds": 15.16
+    },
+    {
+      "id": "abzug-schiffe",
+      "text": "Doch wie bringt man ein Heer über das Meer, wenn der Feind ringsum lagert? Die Konsuln sind ausdrücklich angewiesen, ihn nicht fortzulassen. Bei Livius hat er die Schiffe schon bauen lassen, weil er den Befehl kommen sah. Wahrscheinlicher ist, dass die meisten aus Karthago kamen, denn eine ganze Flotte hätten die Römer am Strand kaum übersehen.",
+      "spoken": "Doch wie bringt man ein Heer über das Meer, wenn der Feind ringsum lagert? Die Konsuln sind ausdrücklich angewiesen, ihn nicht fortzulassen. Bei Livius hat er die Schiffe schon bauen lassen, weil er den Befehl kommen sah. Wahrscheinlicher ist, dass die meisten aus Karthago kamen, denn eine ganze Flotte hätten die Römer am Strand kaum übersehen.",
+      "seconds": 16.562
+    },
+    {
+      "id": "abzug-warten",
+      "text": "Deshalb vergeht der Sommer. Vom Befehl bis zur Abfahrt dauert es wohl etwa vier Monate, und vielleicht wartet man in dieser Zeit auch noch auf Nachricht vom Frieden.",
+      "spoken": "Deshalb vergeht der Sommer. Vom Befehl bis zur Abfahrt dauert es wohl etwa vier Monate, und vielleicht wartet man in dieser Zeit auch noch auf Nachricht vom Frieden.",
+      "seconds": 8.568
+    },
+    {
+      "id": "abzug-auswahl",
+      "text": "Nicht alle nimmt er mit. Hannibal sucht die kräftigsten Männer aus. Wer ihm nichts nützt, kommt in die letzten Städte, die ihm geblieben sind, angeblich als Besatzung. Auch die Pferde müssen sterben, dreitausend sollen es gewesen sein, denn auf den Schiffen ist kein Raum für sie.",
+      "spoken": "Nicht alle nimmt er mit. Hannibal sucht die kräftigsten Männer aus. Wer ihm nichts nützt, kommt in die letzten Städte, die ihm geblieben sind, angeblich als Besatzung. Auch die Pferde müssen sterben, dreitausend sollen es gewesen sein, denn auf den Schiffen ist kein Raum für sie.",
+      "seconds": 13.692
+    },
+    {
+      "id": "abzug-reiter",
+      "text": "Das wird ihm noch fehlen. Mit Reitern hat er bei Cannae gewonnen, und er wird ohne sie in Afrika ankommen, wo Masinissa auf Scipios Seite steht.",
+      "spoken": "Das wird ihm noch fehlen. Mit Reitern hat er bei Cannae gewonnen, und er wird ohne sie in Afrika ankommen, wo Masinissa auf Scipios Seite steht.",
+      "seconds": 6.825
+    },
+    {
+      "id": "abzug-tempel",
+      "text": "In Bruttium steht der Tempel der Juno Lacinia, den bis zu diesem Tag noch niemand entweiht hat. Dort hat Hannibal selbst den Altar mit der Liste seiner Taten aufgestellt. Nun sollen sich dort Italiker versteckt haben, die nicht mit nach Afrika wollten. Livius schreibt, dass man sie im Tempel selbst umgebracht hat.",
+      "spoken": "In Bruttium steht der Tempel der Juno Lacinia, den bis zu diesem Tag noch niemand entweiht hat. Dort hat Hannibal selbst den Altar mit der Liste seiner Taten aufgestellt. Nun sollen sich dort Italiker versteckt haben, die nicht mit nach Afrika wollten. Livius schreibt, dass man sie im Tempel selbst umgebracht hat.",
+      "seconds": 15.716
+    },
+    {
+      "id": "abzug-zweifel",
+      "text": "Vieles spricht dagegen, denn vielleicht ist aus den getöteten Pferden mit der Zeit ein Massaker an Menschen geworden, vielleicht gab es auch eine kleine Meuterei. Die übrigen Männer aus Italien, die mit ihm gehen, werden jedenfalls in seiner letzten Schlacht länger zu ihm stehen als alle anderen.",
+      "spoken": "Vieles spricht dagegen, denn vielleicht ist aus den getöteten Pferden mit der Zeit ein Massaker an Menschen geworden, vielleicht gab es auch eine kleine Meuterei. Die übrigen Männer aus Italien, die mit ihm gehen, werden jedenfalls in seiner letzten Schlacht länger zu ihm stehen als alle anderen.",
+      "seconds": 12.905
+    },
+    {
+      "id": "abzug-blick",
+      "text": "Im Herbst legen die Schiffe ab. Kaum je hat ein Verbannter seine Heimat so traurig verlassen wie Hannibal das Land seiner Feinde, so erzählt man sich. Immer wieder schaut er zurück zur Küste, und er verflucht sich dafür, dass er seine Soldaten nicht damals, gleich nach Cannae, nach Rom geführt hat.",
+      "spoken": "Im Herbst legen die Schiffe ab. Kaum je hat ein Verbannter seine Heimat so traurig verlassen wie Hannibal das Land seiner Feinde, so erzählt man sich. Immer wieder schaut er zurück zur Küste, und er verflucht sich dafür, dass er seine Soldaten nicht damals, gleich nach Cannae, nach Rom geführt hat.",
+      "seconds": 13.403
+    },
+    {
+      "id": "abzug-maharbal",
+      "text": "Genau das hatte ihm sein Reiterführer Maharbal gleich nach der Schlacht vorgeworfen. Er verstehe zu siegen, aber nicht, den Sieg zu nutzen. Ob diese Worte je gefallen sind, ist zweifelhaft. Aber jetzt könnte Hannibal sie vor dieser Küste selbst gesprochen haben.",
+      "spoken": "Genau das hatte ihm sein Reiterführer Maharbal gleich nach der Schlacht vorgeworfen. Er verstehe zu siegen, aber nicht, den Sieg zu nutzen. Ob diese Worte je gefallen sind, ist zweifelhaft. Aber jetzt könnte Hannibal sie vor dieser Küste selbst gesprochen haben.",
+      "seconds": 13.479
+    },
+    {
+      "id": "rom-vater",
+      "text": "Nach Rom kommt in dieser Zeit ein Konsul mit zwei befreiten Gefangenen. Der eine ist sein Vater, und der andere wurde mit ihm zusammen gefangen. Fast sechzehn Jahre haben sie bei den Galliern als Sklaven gelebt. Der Sohn hat sie befreit und führt sie nun links und rechts neben sich nach Hause.",
+      "spoken": "Nach Rom kommt in dieser Zeit ein Konsul mit zwei befreiten Gefangenen. Der eine ist sein Vater, und der andere wurde mit ihm zusammen gefangen. Fast sechzehn Jahre haben sie bei den Galliern als Sklaven gelebt. Der Sohn hat sie befreit und führt sie nun links und rechts neben sich nach Hause.",
+      "seconds": 14.721
+    },
+    {
+      "id": "rom-vergessen",
+      "text": "So lange dauert dieser Krieg schon. Als endlich die Nachricht eintrifft, dass beide Brüder Italien verlassen haben, freut man sich und erschrickt zugleich. Die Konsuln hätten sie aufhalten sollen, und nun hängt alles an einem Heer und an einem Feldherrn.",
+      "spoken": "So lange dauert dieser Krieg schon. Als endlich die Nachricht eintrifft, dass beide Brüder Italien verlassen haben, freut man sich und erschrickt zugleich. Die Konsuln hätten sie aufhalten sollen, und nun hängt alles an einem Heer und an einem Feldherrn.",
+      "seconds": 12.448
+    },
+    {
+      "id": "rom-dank",
+      "text": "Im Senat stehen einige Alte auf und erinnern daran, wie man die Hände zum Himmel gehoben und gefragt hat, ob man den Tag noch erleben wird, an dem Italien frei von Feinden ist. Jetzt ist der Tag da, und niemand denkt daran, den Göttern zu danken. Daraufhin beschließen sie fünf Tage lang Dankfeste in allen Tempeln.",
+      "spoken": "Im Senat stehen einige Alte auf und erinnern daran, wie man die Hände zum Himmel gehoben und gefragt hat, ob man den Tag noch erleben wird, an dem Italien frei von Feinden ist. Jetzt ist der Tag da, und niemand denkt daran, den Göttern zu danken. Daraufhin beschließen sie fünf Tage lang Dankfeste in allen Tempeln.",
+      "seconds": 15.121
+    },
+    {
+      "id": "rom-gesandte",
+      "text": "Auch Karthagos Gesandte erreichen Italien. Man lässt sie nicht in die Stadt, sie müssen vor den Mauern warten und werden in einem Tempel angehört. Auch hier schieben sie alles auf Hannibal, denn ohne Erlaubnis habe er den Ebro und die Alpen überschritten, und eigentlich, sagen sie bei Livius, gelte zwischen beiden Städten noch immer der alte Friede.",
+      "spoken": "Auch Karthagos Gesandte erreichen Italien. Man lässt sie nicht in die Stadt, sie müssen vor den Mauern warten und werden in einem Tempel angehört. Auch hier schieben sie alles auf Hannibal, denn ohne Erlaubnis habe er den Ebro und die Alpen überschritten, und eigentlich, sagen sie bei Livius, gelte zwischen beiden Städten noch immer der alte Friede.",
+      "seconds": 15.978
+    },
+    {
+      "id": "rom-alt",
+      "text": "Einige alte Senatoren haben diesen Frieden noch selbst miterlebt, damals nach dem ersten Krieg, und fragen nach. Die Gesandten geben zu, dass sie zu jung sind, um sich daran zu erinnern. Da ruft der ganze Saal durcheinander, denn man hat Leute geschickt, die einen Vertrag erneuern sollen, den sie gar nicht kennen.",
+      "spoken": "Einige alte Senatoren haben diesen Frieden noch selbst miterlebt, damals nach dem ersten Krieg, und fragen nach. Die Gesandten geben zu, dass sie zu jung sind, um sich daran zu erinnern. Da ruft der ganze Saal durcheinander, denn man hat Leute geschickt, die einen Vertrag erneuern sollen, den sie gar nicht kennen.",
+      "seconds": 14.271
+    },
+    {
+      "id": "rom-ergebnis",
+      "text": "Nach Livius schickt man sie fast ohne Antwort wieder fort. Nach Polybius dagegen nehmen Senat und Volk Scipios Bedingungen an, und ein Stück Papyrus eines anderen griechischen Schreibers sagt dasselbe. So wird es wohl gewesen sein, Rom hat zugestimmt, und der Friede ist auf dem Rückweg nach Afrika.",
+      "spoken": "Nach Livius schickt man sie fast ohne Antwort wieder fort. Nach Polybius dagegen nehmen Senat und Volk Scipios Bedingungen an, und ein Stück Papyrus eines anderen griechischen Schreibers sagt dasselbe. So wird es wohl gewesen sein, Rom hat zugestimmt, und der Friede ist auf dem Rückweg nach Afrika.",
+      "seconds": 16.26
+    },
+    {
+      "id": "rom-fabius",
+      "text": "Einer erlebt den Ausgang nicht mehr, denn noch in diesem Jahr stirbt Fabius Maximus in hohem Alter. Er hatte Hannibal nicht besiegt, aber er hatte dafür gesorgt, dass der nicht siegt. Man hat ihn dafür verspottet, doch bei Livius steht über ihn der Satz, dass ein einziger Mann durch sein Zögern den Staat gerettet hat.",
+      "spoken": "Einer erlebt den Ausgang nicht mehr, denn noch in diesem Jahr stirbt Fabius Maximus in hohem Alter. Er hatte Hannibal nicht besiegt, aber er hatte dafür gesorgt, dass der nicht siegt. Man hat ihn dafür verspottet, doch bei Livius steht über ihn der Satz, dass ein einziger Mann durch sein Zögern den Staat gerettet hat.",
+      "seconds": 14.265
+    },
+    {
+      "id": "rom-warnung",
+      "text": "Er hat auch eine Warnung hinterlassen. Immer wieder hat er gesagt, dass Hannibal im eigenen Land ein schwererer Gegner sein wird als in der Fremde. Nun reden sie in Rom davon, denn Syphax war ein König ohne geübte Soldaten, sagen sie, und Hasdrubal, der andere Feldherr dort, konnte vor allem gut fliehen. Aber Hannibal ist im Feldlager seines Vaters groß geworden.",
+      "spoken": "Er hat auch eine Warnung hinterlassen. Immer wieder hat er gesagt, dass Hannibal im eigenen Land ein schwererer Gegner sein wird als in der Fremde. Nun reden sie in Rom davon, denn Syphax war ein König ohne geübte Soldaten, sagen sie, und Hasdrubal, der andere Feldherr dort, konnte vor allem gut fliehen. Aber Hannibal ist im Feldlager seines Vaters groß geworden.",
+      "seconds": 18.629
+    },
+    {
+      "id": "rom-maenner",
+      "text": "Und sie zählen auf, wer mit ihm fährt. Männer, die eigenhändig römische Prätoren und Konsuln getötet haben. Männer, die über römische Mauern gestiegen und durch römische Lager gegangen sind. So viele Rutenbündel, wie Hannibal den gefallenen Feldherren abgenommen hat, sagt man, besitzen alle Beamten in Rom zusammen nicht.",
+      "spoken": "Und sie zählen auf, wer mit ihm fährt. Männer, die eigenhändig römische Prätoren und Konsuln getötet haben. Männer, die über römische Mauern gestiegen und durch römische Lager gegangen sind. So viele Rutenbündel, wie Hannibal den gefallenen Feldherren abgenommen hat, sagt man, besitzen alle Beamten in Rom zusammen nicht.",
+      "seconds": 16.884
+    },
+    {
+      "id": "landung-karthago",
+      "text": "Auch in Karthago schwanken die Menschen zwischen Hoffnung und Furcht. Denken sie an Hannibal und an alles, was er geschafft hat, dann bereuen sie, dass sie um Frieden gebeten haben. Denken sie aber an die beiden verlorenen Schlachten und an den gefangenen König, dann graut ihnen vor Scipio, als hätte ihn das Schicksal geschickt, um sie zu vernichten.",
+      "spoken": "Auch in Karthago schwanken die Menschen zwischen Hoffnung und Furcht. Denken sie an Hannibal und an alles, was er geschafft hat, dann bereuen sie, dass sie um Frieden gebeten haben. Denken sie aber an die beiden verlorenen Schlachten und an den gefangenen König, dann graut ihnen vor Scipio, als hätte ihn das Schicksal geschickt, um sie zu vernichten.",
+      "seconds": 16.193
+    },
+    {
+      "id": "landung-kueste",
+      "text": "Hannibal ist jetzt fast da. Als neunjähriger Junge ist er von hier weggefahren, und vorher hatte er am Altar geschworen, niemals ein Freund der Römer zu sein. Nach mehr als dreißig Jahren liegt die Küste Afrikas wieder vor ihm, und er schickt einen Matrosen auf den Mast. Der Mann soll ihm sagen, welches Land er sieht.",
+      "spoken": "Hannibal ist jetzt fast da. Als neunjähriger Junge ist er von hier weggefahren, und vorher hatte er am Altar geschworen, niemals ein Freund der Römer zu sein. Nach mehr als dreißig Jahren liegt die Küste Afrikas wieder vor ihm, und er schickt einen Matrosen auf den Mast. Der Mann soll ihm sagen, welches Land er sieht.",
+      "seconds": 16.455
+    },
+    {
+      "id": "landung-grab",
+      "text": "Der Bug zeigt genau auf ein zerstörtes Grab, ruft der Matrose herunter. Hannibal hält das für ein böses Zeichen und lässt daran vorbeisteuern, bis die Schiffe bei Leptis an Land gehen. Dort betritt er mit seinem Heer wieder afrikanischen Boden.",
+      "spoken": "Der Bug zeigt genau auf ein zerstörtes Grab, ruft der Matrose herunter. Hannibal hält das für ein böses Zeichen und lässt daran vorbeisteuern, bis die Schiffe bei Leptis an Land gehen. Dort betritt er mit seinem Heer wieder afrikanischen Boden.",
+      "seconds": 12.018
+    },
+    {
+      "id": "landung-wettlauf",
+      "text": "Der Friede ist geschlossen oder so gut wie geschlossen, und Hannibal ist trotzdem da. Beide Uhren sind fast in derselben Stunde abgelaufen. In Karthago fragt man sich, warum man alles hergeben soll, solange noch ein ganzes Heer da ist, das aus Italien kommt.",
+      "spoken": "Der Friede ist geschlossen oder so gut wie geschlossen, und Hannibal ist trotzdem da. Beide Uhren sind fast in derselben Stunde abgelaufen. In Karthago fragt man sich, warum man alles hergeben soll, solange noch ein ganzes Heer da ist, das aus Italien kommt.",
+      "seconds": 13.197
+    },
+    {
+      "id": "landung-ende",
+      "text": "Jetzt sind beide in Afrika, Hannibal und Scipio. Der eine hat bei Cannae ein römisches Heer eingeschlossen und vernichtet. Der andere ist schon als ganz junger Mann gegen ihn geritten. Und kurz zuvor hat der Wind zweihundert römische Frachtschiffe auseinandergetrieben, und einige davon lagen verlassen vor den Augen der Karthager, die nur zuzugreifen brauchten.",
+      "spoken": "Jetzt sind beide in Afrika, Hannibal und Scipio. Der eine hat bei Cannae ein römisches Heer eingeschlossen und vernichtet. Der andere ist schon als ganz junger Mann gegen ihn geritten. Und kurz zuvor hat der Wind zweihundert römische Frachtschiffe auseinandergetrieben, und einige davon lagen verlassen vor den Augen der Karthager, die nur zuzugreifen brauchten.",
+      "seconds": 17.755
+    }
+  ]
+}

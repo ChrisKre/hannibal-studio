@@ -1,0 +1,412 @@
+{
+  "episode": "heimruf",
+  "version": 1,
+  "date": "2026-12-30",
+  "language": "de",
+  "covers": "Die ganze Folge 27 in acht Szenen, gebaut nach den zehn Regeln des Erzählers. Entstanden zusammen mit dem Skript heimruf-a.",
+  "archetype": "countdown",
+  "why": "Zwei Uhren laufen gegeneinander, der Friede und Hannibals Heimfahrt. Der Zuschauer weiß, dass Karthago beides zugleich will.",
+  "stakes": "Kommt der Friede zuerst, ist der Krieg vorbei. Kommt Hannibal zuerst, geht er weiter.",
+  "clock": {
+    "what": "Der Friede ist unterwegs nach Rom und zurück, Hannibal ist unterwegs nach Afrika. Wer zuerst ankommt, entscheidet.",
+    "facts": [
+      "treaty-of-203-approved-or-refused",
+      "livy-carthage-plays-for-time",
+      "mago-dies-at-sea"
+    ]
+  },
+  "viewer_knows": [
+    {
+      "what": "Karthago bittet um Frieden und ruft zugleich Hannibal.",
+      "facts": [
+        "livy-carthage-plays-for-time",
+        "livy-hanno-against-the-young-hannibal"
+      ],
+      "until": "die-landung"
+    },
+    {
+      "what": "Mago ist tot. Hannibal weiß es vermutlich nicht.",
+      "facts": [
+        "mago-dies-at-sea",
+        "hasdrubal-head-thrown"
+      ],
+      "until": "die-abfahrt"
+    }
+  ],
+  "arcs": [
+    "der-mann-der-wartete",
+    "hannibals-brueder",
+    "karthago-zu-hause"
+  ],
+  "blocks": [
+    {
+      "id": "der-befehl",
+      "place": "An der Südspitze Italiens",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal bekommt den Befehl zur Heimkehr und knirscht mit den Zähnen",
+          "facts": [
+            "hannibal-recalled",
+            "livy-hannibal-blames-carthages-senate",
+            "carthage-recalls-hannibal-after-the-great-plains"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Dieselbe Stadt bittet um Frieden und gibt ihm die Schuld",
+          "facts": [
+            "livy-carthages-elders-throw-themselves-down",
+            "livy-carthage-plays-for-time",
+            "carthage-recalls-hannibal-after-the-great-plains"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Der Friede und Hannibal sind zugleich unterwegs",
+        "facts": [
+          "livy-carthages-elders-throw-themselves-down",
+          "livy-carthage-plays-for-time"
+        ]
+      }
+    },
+    {
+      "id": "zwei-uhren",
+      "place": "In Scipios Lager",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Dreißig Älteste liegen vor Scipio auf dem Boden",
+          "facts": [
+            "livy-carthages-elders-throw-themselves-down",
+            "syphax-captured"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er nennt harte Bedingungen, und sie nehmen an",
+          "facts": [
+            "livy-scipios-peace-terms-of-203",
+            "livy-carthages-elders-throw-themselves-down"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Bei Livius wollen sie nur Zeit gewinnen",
+          "facts": [
+            "livy-carthage-plays-for-time",
+            "livy-hanno-against-the-young-hannibal",
+            "livy-scipios-peace-terms-of-203"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "livy-hanno-against-the-young-hannibal",
+          "treaty-of-203-approved-or-refused"
+        ],
+        "how": "Dass Karthago nur Zeit gewinnen will, wird Livius zugeschrieben. Der Zweifel folgt mit \"vielleicht\". Ob Rom dem Vertrag zustimmte, kommt erst im Block \"rom\"."
+      },
+      "hook": {
+        "what": "Zwei Uhren laufen",
+        "facts": [
+          "treaty-of-203-approved-or-refused",
+          "livy-carthage-plays-for-time"
+        ]
+      }
+    },
+    {
+      "id": "mago",
+      "place": "Im Land der Insubrer",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Mago hält vier Legionen auf",
+          "facts": [
+            "livy-mago-falls-from-the-line",
+            "livy-carthage-reinforces-mago"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Seine Elefanten zerstreuen die römischen Reiter",
+          "facts": [
+            "livy-mago-falls-from-the-line"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Speere treiben sie zurück, und Mago wird getroffen",
+          "facts": [
+            "livy-mago-falls-from-the-line"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er schifft sich ein und stirbt auf See",
+          "facts": [
+            "mago-dies-at-sea",
+            "hasdrubal-head-thrown"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Hannibal ist der letzte der Brüder und weiß es wohl nicht",
+        "facts": [
+          "mago-dies-at-sea",
+          "hasdrubal-head-thrown"
+        ]
+      }
+    },
+    {
+      "id": "die-antwort",
+      "place": "Bruttium",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Eine Stadt nach der anderen fällt ab",
+          "facts": [
+            "livy-last-towns-in-bruttium",
+            "livy-hannibal-left-with-bruttium"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Sein Heer hält zusammen",
+          "facts": [
+            "livy-no-mutiny-under-hannibal",
+            "livy-fabius-warned-of-hannibal-at-home",
+            "livy-plague-and-hunger-in-bruttium"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hannibal gibt dem Senat von Karthago die Schuld",
+          "facts": [
+            "livy-hannibal-blames-carthages-senate",
+            "hannibal-recalled"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "So einfach ist es nicht gewesen",
+          "facts": [
+            "hoyos-why-hannibal-stays-in-italy",
+            "livy-hannibal-blames-carthages-senate",
+            "hoyos-transports-came-from-carthage"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "livy-last-towns-in-bruttium"
+        ],
+        "how": "Gesagt wird nur, dass eine Stadt nach der anderen überläuft. Die eine Stadt, die nach Livius erstürmt wurde, wird nicht erwähnt."
+      },
+      "hook": {
+        "what": "Er gehorcht, so bitter es ist",
+        "facts": [
+          "hoyos-why-hannibal-stays-in-italy",
+          "livy-hannibal-blames-carthages-senate"
+        ]
+      }
+    },
+    {
+      "id": "die-abfahrt",
+      "place": "An der Küste von Bruttium",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Er braucht Schiffe, und die Konsuln sollen ihn festhalten",
+          "facts": [
+            "hoyos-transports-came-from-carthage",
+            "livy-rome-forgets-to-give-thanks"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Nur die Kräftigsten kommen mit, die Pferde sterben",
+          "facts": [
+            "livy-last-towns-in-bruttium",
+            "hoyos-transports-came-from-carthage",
+            "hoyos-temple-massacre-doubtful"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Ohne Reiter kommt er nach Afrika, wo Masinissa wartet",
+          "facts": [
+            "hoyos-temple-massacre-doubtful",
+            "hasdrubal-turns-on-the-rear",
+            "livy-masinissa-honoured-as-king"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er schaut zurück und verflucht sich",
+          "facts": [
+            "livy-hannibal-looks-back-at-italy",
+            "hoyos-transports-came-from-carthage"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "livy-last-towns-in-bruttium",
+          "hoyos-temple-massacre-doubtful",
+          "maharbal-know-how-to-conquer",
+          "goldsworthy-maharbal-scene-doubted"
+        ],
+        "how": "Das Töten im Tempel wird Livius zugeschrieben, gleich danach stehen die Gegengründe. Bei Maharbals Satz steht, dass zweifelhaft ist, ob er je gefallen ist."
+      },
+      "hook": {
+        "what": "Maharbals Vorwurf nach Cannae kommt zurück",
+        "facts": [
+          "maharbal-know-how-to-conquer",
+          "goldsworthy-maharbal-scene-doubted"
+        ]
+      }
+    },
+    {
+      "id": "rom",
+      "place": "Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Rom erfährt, dass beide Brüder fort sind",
+          "facts": [
+            "livy-rome-forgets-to-give-thanks",
+            "livy-prisoner-of-sixteen-years-comes-home",
+            "livy-fabius-warned-of-hannibal-at-home"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Freude ist voller Angst",
+          "facts": [
+            "livy-rome-forgets-to-give-thanks",
+            "livy-prisoner-of-sixteen-years-comes-home",
+            "livy-fabius-warned-of-hannibal-at-home"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Karthagos Gesandte reden von einem alten Frieden",
+          "facts": [
+            "livy-young-envoys-know-no-old-treaty",
+            "livy-rome-forgets-to-give-thanks"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Rom stimmt wohl zu",
+          "facts": [
+            "treaty-of-203-approved-or-refused",
+            "hoyos-senate-did-approve-the-peace"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "treaty-of-203-approved-or-refused",
+          "hoyos-senate-did-approve-the-peace"
+        ],
+        "how": "Livius und Polybius werden beide genannt, weil sie sich widersprechen. Danach steht mit \"wohl\", dass Rom zugestimmt hat, und warum."
+      },
+      "hook": {
+        "what": "Fabius' Warnung: Zu Hause wird Hannibal schwerer zu schlagen sein",
+        "facts": [
+          "livy-fabius-warned-of-hannibal-at-home"
+        ]
+      }
+    },
+    {
+      "id": "die-landung",
+      "place": "Vor der Küste Afrikas",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Karthago schwankt zwischen Hoffnung und Furcht",
+          "facts": [
+            "livy-fabius-warned-of-hannibal-at-home"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Hannibal sieht nach mehr als dreißig Jahren seine Heimat",
+          "facts": [
+            "oath-at-the-altar",
+            "livy-hannibal-avoids-a-ruined-tomb",
+            "polybius-hamilcar-crosses-with-his-son"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Der Bug zeigt auf ein zerstörtes Grab",
+          "facts": [
+            "livy-hannibal-avoids-a-ruined-tomb"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er landet bei Leptis",
+          "facts": [
+            "livy-hannibal-avoids-a-ruined-tomb"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "polybius-hamilcar-crosses-with-his-son",
+          "treaty-of-203-approved-or-refused",
+          "hoyos-senate-did-approve-the-peace"
+        ],
+        "how": "Der Friede ist \"geschlossen oder so gut wie geschlossen\". Hannibals Abschied als Neunjähriger folgt Polybius und Hannibals eigener Angabe."
+      },
+      "hook": {
+        "what": "Warum noch Frieden, wenn Hannibal da ist?",
+        "facts": [
+          "treaty-of-203-approved-or-refused",
+          "hoyos-senate-did-approve-the-peace"
+        ]
+      }
+    },
+    {
+      "id": "der-wind",
+      "place": "Vor Karthago",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal und Scipio sind beide in Afrika",
+          "facts": [
+            "livy-hannibal-avoids-a-ruined-tomb",
+            "livy-storm-drives-grain-ships-to-carthage",
+            "son-saves-father"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Der Wind treibt zweihundert römische Frachter auseinander",
+          "facts": [
+            "livy-hannibal-avoids-a-ruined-tomb",
+            "livy-storm-drives-grain-ships-to-carthage",
+            "son-saves-father"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "son-saves-father"
+        ],
+        "how": "Gesagt wird nur, dass Scipio als junger Mann gegen Hannibal ritt. Die Rettung des Vaters steht erst in Folge 28, mit \"soll\"."
+      },
+      "hook": {
+        "what": "Sie liegen verlassen vor den Augen der Karthager",
+        "facts": [
+          "livy-hannibal-avoids-a-ruined-tomb",
+          "livy-storm-drives-grain-ships-to-carthage"
+        ]
+      }
+    }
+  ]
+}

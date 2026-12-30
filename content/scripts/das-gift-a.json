@@ -1,0 +1,403 @@
+{
+  "title": "Das Gift: nach den zehn Regeln",
+  "language": "de",
+  "beats": [
+    {
+      "id": "auftakt-haus",
+      "text": "Ein Landhaus in Bithynien, im Reich des Königs Prusias. Es hat sieben Ausgänge, einige davon sind versteckt, und der Mann, der sie anlegen ließ, ist vierundsechzig Jahre alt. An diesem Tag meldet man ihm, dass Soldaten des Königs im Vorhof stehen. Er läuft nicht zum Tor, sondern geht zu der Hintertür, die am besten versteckt ist.",
+      "see": "A white country house between cypresses, evening; the walls turn transparent and seven narrow passages glow; soldiers' boots in the porch; an old man walks the other way",
+      "facts": [
+        "livy-seven-ways-out",
+        "hoyos-hannibal-dies-at-sixty-four"
+      ]
+    },
+    {
+      "id": "auftakt-tuer",
+      "text": "Doch auch dort stehen Soldaten. Der Mann ist Hannibal, und seit der Schlacht bei Zama sind fast zwanzig Jahre vergangen. In dieser Zeit hat er in Karthago die Mächtigen herausgefordert, ist geflohen und hat Königen gedient. Und eine Geschichte hat er erzählt, ohne die wir ihn nicht verstehen würden.",
+      "see": "He opens a plank door by a hand's breadth; spear points outside; he closes it again without a sound",
+      "facts": [
+        "livy-seven-ways-out",
+        "hoyos-hannibal-dies-at-sixty-four",
+        "livy-hannibal-tells-the-king-of-his-oath",
+        "livy-hannibal-flees-carthage",
+        "hoyos-lead-in-the-gold-jars",
+        "hoyos-zama-in-autumn-202"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge dreißig: Das Gift.",
+      "see": "The title over the closed door; the light under it is broken by shadows of feet",
+      "facts": [
+        "livy-seven-ways-out"
+      ]
+    },
+    {
+      "id": "amt-oliven",
+      "text": "Achtzehn Jahre früher hat Karthago nur noch zehn Kriegsschiffe. Zweihundert Talente Silber muss es jedes Jahr nach Rom schicken, und das fünfzig Jahre lang. Einen Prozess wegen der Niederlage macht man Hannibal offenbar nicht. Man erzählt sogar, dass er die letzten Soldaten Olivenbäume pflanzen ließ, damit sie im Frieden nicht auf dumme Gedanken kommen.",
+      "see": "Bare brown hills behind the city; men in worn tunics dig hole after hole in long rows; a man with one blind eye walks along with a sapling in his hand",
+      "facts": [
+        "hoyos-olive-trees-after-the-war",
+        "peace-terms-201"
+      ]
+    },
+    {
+      "id": "amt-kassen",
+      "text": "Nach ein paar Jahren fehlt das Geld für Rom. Die mächtigen Männer der Stadt schlagen vor, eine Steuer von allen Bürgern zu erheben. Da lässt sich Hannibal in eines der höchsten Ämter wählen, und er bestellt als Erstes den Beamten zu sich, der die Kasse verwaltet. Der Mann kommt nicht.",
+      "see": "A treasury with empty shelves; a crier in the street, people stop and count coins in their hands; an office, an empty chair, a messenger shrugs",
+      "facts": [
+        "livy-hannibal-breaks-the-judges",
+        "livy-hannibal-finds-the-stolen-money",
+        "hoyos-hannibal-in-office-in-196"
+      ]
+    },
+    {
+      "id": "amt-richter",
+      "text": "Er glaubt, dass er sich das leisten kann. Bald wird er in den Stand der Richter aufsteigen, und die Richter Karthagos behalten ihr Amt auf Lebenszeit. Ihnen gehören praktisch der Besitz, der Ruf und das Leben jedes Bürgers. Wer einen von ihnen beleidigt, hat alle gegen sich.",
+      "see": "A colonnade; a row of old men in stone seats, faces in shadow; a citizen before them grows smaller and smaller",
+      "facts": [
+        "livy-hannibal-breaks-the-judges"
+      ]
+    },
+    {
+      "id": "amt-gesetz",
+      "text": "Hannibal lässt den Beamten verhaften und stellt ihn vor das Volk. Dann klagt er nicht nur ihn an, sondern gleich den ganzen Stand der Richter. Als er merkt, wie gern ihm die einfachen Leute zuhören, schlägt er gleich ein Gesetz vor. Richter werden von nun an jedes Jahr gewählt, und niemand darf es zweimal hintereinander sein.",
+      "see": "The square full to the roofs; he speaks from the steps, the official between two guards; hands rise like a field of grain; the stone seats empty one after another",
+      "facts": [
+        "livy-hannibal-breaks-the-judges"
+      ]
+    },
+    {
+      "id": "amt-bilanz",
+      "text": "Danach nimmt er sich die Bücher vor und lässt ausrechnen, was die Stadt an Steuern und Zöllen einnimmt, was sie braucht und was unterwegs verschwindet. Das Ergebnis trägt er wieder dem Volk vor. Wenn man nur eintreibt, was die Großen gestohlen haben, braucht niemand eine neue Steuer, und Rom bekommt trotzdem sein Geld.",
+      "see": "Rolls of papyrus on a long table; pebbles pushed into heaps; one heap slides quietly over the table edge into a rich man's sleeve and is put back",
+      "facts": [
+        "livy-hannibal-finds-the-stolen-money"
+      ]
+    },
+    {
+      "id": "amt-rechnung",
+      "text": "Er behält recht, denn nur fünf Jahre später kann Karthago den Römern anbieten, die gesamte restliche Summe auf einmal zu bezahlen, achttausend Talente. Daran hat er wohl seinen Anteil, doch da lebt er schon nicht mehr hier.",
+      "see": "The harbour busy again with round merchant ships; sacks of silver on a scale; a house on the hill with its shutters closed",
+      "facts": [
+        "hoyos-carthage-offers-to-pay-at-once",
+        "livy-hannibal-finds-the-stolen-money",
+        "hoyos-hannibal-in-office-in-196"
+      ]
+    },
+    {
+      "id": "amt-briefe",
+      "text": "Denn die Männer, denen er das gestohlene Geld weggenommen hat, tun, als hätte er sie bestohlen. Sie schreiben an ihre Freunde in Rom, einen Brief nach dem anderen. Hannibal steht heimlich in Verbindung mit König Antiochos, behaupten sie, und plant mit ihm einen neuen Krieg.",
+      "see": "Three desks at night in three rich houses; the same sentence is written three times; a ship with a sealed bag heads north",
+      "facts": [
+        "livy-hannibals-enemies-write-to-rome",
+        "livy-hannibal-finds-the-stolen-money"
+      ]
+    },
+    {
+      "id": "amt-luege",
+      "text": "Vermutlich ist das gelogen, denn als Hannibal später wirklich zu diesem König flieht, weiß er nicht einmal, in welcher Stadt der sich gerade aufhält. In Rom glauben es viele trotzdem gern. Doch ausgerechnet der Mann, der ihn besiegt hat, stellt sich lange vor ihn, Scipio Africanus.",
+      "see": "Senators bend over a letter and nod; at the end of the bench one man has not picked it up",
+      "facts": [
+        "hoyos-no-plot-with-antiochus",
+        "livy-hannibals-enemies-write-to-rome",
+        "livy-scipio-speaks-for-hannibal"
+      ]
+    },
+    {
+      "id": "amt-scipio",
+      "text": "Es ist unter der Würde Roms, sagt er, sich in den Streit der Parteien in Karthago einzumischen. Sie haben diesen Mann auf dem Schlachtfeld besiegt, und das muss genügen, denn sie sind nicht seine Ankläger vor Gericht. Eine Zeit lang kann er sie damit aufhalten, aber dann schickt der Senat doch drei Gesandte nach Afrika.",
+      "see": "Scipio stands and speaks to the benches; for a moment the plain of Zama and two small figures behind him; a vote; three men in travelling cloaks",
+      "facts": [
+        "livy-scipio-speaks-for-hannibal"
+      ]
+    },
+    {
+      "id": "flucht-gesandte",
+      "text": "Im Sommer des Jahres hundertfünfundneunzig treffen sie in Karthago ein. Sie sollen den Streit mit Masinissa schlichten, sagen sie jedem, der fragt, und die meisten nehmen es ihnen ab. Hannibal aber durchschaut sie, und er hat alles vorbereitet.",
+      "see": "Three Romans walk up from the harbour, smiling, greeted by the richest men; from a colonnade one man watches the greeting",
+      "facts": [
+        "livy-hannibal-flees-carthage",
+        "hoyos-hannibal-in-office-in-196",
+        "livy-scipio-speaks-for-hannibal"
+      ]
+    },
+    {
+      "id": "flucht-tor",
+      "text": "An diesem Tag zeigt er sich noch auf dem Marktplatz. Als es dunkel wird, geht er, wie er ist, mit zwei Begleitern zu einem der Stadttore. Die beiden ahnen nichts, aber draußen stehen schon Pferde bereit.",
+      "see": "The square in daylight, he in the middle of it; dusk; three men stroll toward a gate; outside, under a tree, saddled horses and a boy holding them",
+      "facts": [
+        "livy-hannibal-flees-carthage"
+      ]
+    },
+    {
+      "id": "flucht-nacht",
+      "text": "Die ganze Nacht reiten sie. Am Morgen erreichen sie eine Burg am Meer, die ihm gehört, und davor liegt ein Schiff mit Rudermannschaft. So verlässt Hannibal zum zweiten Mal in seinem Leben Afrika. Livius schreibt, dass er dabei öfter über das Unglück seiner Heimat klagte als über sein eigenes.",
+      "see": "Campaign map by night: three sparks run down the coast; dawn, a tower by the water, oars go out; a man looks back at a flat shore",
+      "facts": [
+        "livy-hannibal-flees-carthage",
+        "livy-hannibal-borrows-the-sails",
+        "oath-at-the-altar"
+      ]
+    },
+    {
+      "id": "flucht-insel",
+      "text": "Am selben Tag legt er an der Insel Kerkina an, und dort wird es gefährlich. Im Hafen liegen mehrere phönizische Handelsschiffe, und die Leute laufen zusammen, um ihn zu begrüßen. Er sei als Gesandter nach Tyros unterwegs, lässt er ausrichten. Aber wenn eines dieser Schiffe in der Nacht nach Afrika ausläuft, erfährt man dort, wo er ist.",
+      "see": "A small harbour crammed with round ships; people run to the quay and point; he raises a hand, smiles, and counts masts",
+      "facts": [
+        "livy-hannibal-borrows-the-sails"
+      ]
+    },
+    {
+      "id": "flucht-segel",
+      "text": "Also lädt er alle zu einem Fest ein, die Kapitäne und die Kaufleute. Es ist Hochsommer, und die Tafel steht in der Sonne. Man könnte doch, schlägt er vor, die Segel und die Rahen von den Schiffen holen und daraus ein Schattendach bauen, und die Leute tun es.",
+      "see": "A beach set with long tables; sailors carry yards and sailcloth ashore; a great white tent of sails goes up, and behind it the ships stand bare",
+      "facts": [
+        "livy-hannibal-borrows-the-sails"
+      ]
+    },
+    {
+      "id": "flucht-wein",
+      "text": "Sie trinken bis tief in die Nacht. In der Nacht fährt Hannibal davon, und die Schiffe, die ihn verraten könnten, haben keine Segel mehr. Mit schweren Köpfen brauchen die Seeleute am nächsten Tag Stunden, bis alles wieder an seinem Platz hängt.",
+      "see": "Snoring men under the sail roof; one ship slides out between naked masts under the moon; morning, men tangle in ropes",
+      "facts": [
+        "livy-hannibal-borrows-the-sails",
+        "oath-at-the-altar"
+      ]
+    },
+    {
+      "id": "flucht-haus",
+      "text": "In Karthago drängen sich inzwischen die Leute vor seiner Tür wie an jedem Tag. Dann spricht sich herum, dass er verschwunden ist. Die einen glauben, er sei geflohen, die anderen, die Römer hätten ihn umgebracht. Der Rat tut, was Rom hören will, er erklärt Hannibal zum Verbannten, zieht seinen Besitz ein und lässt sogar sein Haus abreißen.",
+      "see": "A crowd before a closed door; a rumour runs through the square; then men with crowbars on the roof, dust, an empty plot between two houses",
+      "facts": [
+        "livy-carthage-misses-hannibal",
+        "hoyos-carthage-tears-down-his-house"
+      ]
+    },
+    {
+      "id": "koenig-tyros",
+      "text": "In Tyros empfängt man ihn wie einen Sohn, der nach Hause kommt. Von hier waren einst die Menschen ausgezogen, die Karthago gründeten. Er reist weiter zu König Antiochos, verpasst ihn in Antiochia und holt ihn in Ephesos ein. Der König überlegt noch, ob er einen Krieg gegen Rom wagen soll. Nun steht der Mann vor ihm, der weiß, wie man das macht.",
+      "see": "Campaign map: a ship eastward across the whole sea to Tyre, white city on an island; on to Antioch, a road, Ephesus; a king on a throne leans forward",
+      "facts": [
+        "livy-hannibal-reaches-antiochus",
+        "goldsworthy-dido-and-the-ox-hide"
+      ]
+    },
+    {
+      "id": "koenig-plan",
+      "text": "Hannibals Rat ist immer derselbe. Man muss die Römer in Italien angreifen, denn solange sie die Kraft Italiens ungestört woanders einsetzen können, ist ihnen kein König der Welt gewachsen. Er verlangt hundert Kriegsschiffe und elftausend Mann, und damit will er zuerst nach Karthago fahren und die Stadt zum Krieg bewegen. Zögert sie, dann will er in Italien landen, während der König in Griechenland bereitsteht.",
+      "see": "He moves pieces over a table map: one arrow by way of Africa to the toe of Italy, one great block to Greece; the courtiers look at each other",
+      "facts": [
+        "livy-hannibals-plan-for-antiochus"
+      ]
+    },
+    {
+      "id": "koenig-zweifel",
+      "text": "Es ist der Plan seiner Jugend, nur viel kleiner. Mit mehr als doppelt so vielen Männern war er einst nach Italien gekommen, und selbst das hatte nicht gereicht. Italien hat inzwischen weder die Kraft noch die Lust, sich noch einmal zu erheben. Wahrscheinlich hätte er mit diesem Heer nichts mehr ausgerichtet, und vielleicht ahnt der König das.",
+      "see": "The table map becomes the real Alps, a column in the snow, then shrinks back to eleven small wooden blocks",
+      "facts": [
+        "hoyos-plan-for-italy-hopeless",
+        "livy-hannibals-plan-for-antiochus"
+      ]
+    },
+    {
+      "id": "koenig-ariston",
+      "text": "Trotzdem schickt Hannibal einen Mann aus Tyros nach Karthago. Einen Brief gibt er ihm nicht mit, nur Namen und geheime Zeichen. Aber auch seine Gegner merken bald, was der Fremde will. Man verhört ihn und streitet darüber, was mit ihm geschehen soll. Da hängt er am Abend eine Tafel über den Sitz der Beamten, und in der Nacht fährt er davon.",
+      "see": "A stranger in taverns, a ring shown under a table; a hearing with shouting; night, a man on a ladder hangs up a tablet and runs to the harbour",
+      "facts": [
+        "livy-aristos-notice"
+      ]
+    },
+    {
+      "id": "koenig-tafel",
+      "text": "Er sei gar nicht zu einzelnen Leuten geschickt worden, steht darauf, sondern zum ganzen Rat. Jetzt ist der ganze Rat verdächtig. Karthago streitet, und Masinissa nutzt es sofort aus. Er fällt in einen fruchtbaren Küstenstreifen ein, der Karthago gehört. Rom schickt zwar Scipio, um zu schlichten, aber der lässt den Streit offen, und das passt den Römern gut.",
+      "see": "Morning: officials read the tablet, look at each other sideways; on the map Numidian riders seep over the dotted border to the coast; Scipio on a hill between two parties turns his horse away",
+      "facts": [
+        "livy-aristos-notice",
+        "livy-masinissa-takes-the-emporia"
+      ]
+    },
+    {
+      "id": "koenig-ephesos",
+      "text": "Bald wird Hannibal dem König von einem Schwur erzählen müssen. Der Anlass sind Gespräche in Ephesos. Ein römischer Gesandter besucht ihn dort auffallend oft, redet freundlich mit ihm und will ihm die Angst vor Rom nehmen. Es kommt nichts dabei heraus, außer dass der König seinem Gast nicht mehr traut.",
+      "see": "A colonnade at Ephesus; a Roman and an old soldier walk up and down in friendly talk; from an upper window a curtain moves",
+      "facts": [
+        "livy-talks-with-villius",
+        "livy-hannibal-tells-the-king-of-his-oath"
+      ]
+    },
+    {
+      "id": "koenig-groesste",
+      "text": "Einer erzählt sogar, dass Scipio selbst dabei war und ihn gefragt hat, wer der größte Feldherr aller Zeiten sei. Alexander, sagt Hannibal, und danach Pyrrhos, und an dritter Stelle ohne Zweifel er selbst. Da lacht Scipio und fragt, was er denn sagen würde, wenn er ihn besiegt hätte. Dann, antwortet Hannibal, stünde er noch vor Alexander.",
+      "see": "Two men on a bench by the harbour, no interpreters now; one counts on three fingers; the other throws back his head and laughs",
+      "facts": [
+        "livy-hannibal-names-the-greatest-generals"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "koenig-groesste-zwei",
+      "text": "Livius weiß das nur aus einem anderen Buch, und vermutlich ist es zu schön, um wahr zu sein. Doch ein großes Lob steckt darin, denn diese Antwort stellt Scipio außerhalb jeder Reihe.",
+      "see": "The bench is empty; two cups stand on it; the sea light moves over the wall",
+      "facts": [
+        "livy-hannibal-names-the-greatest-generals"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "schwur-frage",
+      "text": "Als der Kriegsrat tagt, ruft man Hannibal nicht dazu. Eine Zeit lang schweigt er, dann geht er zum König und fragt ihn, was er ihm vorwirft. Er hört es sich an, und dann erzählt er von einem Altar.",
+      "see": "A door closes on a council; he stands outside; later the same door from inside: he walks the length of the hall to the throne",
+      "facts": [
+        "livy-hannibal-tells-the-king-of-his-oath"
+      ]
+    },
+    {
+      "id": "schwur-altar",
+      "text": "Sein Vater hatte geopfert und war im Begriff, nach Spanien aufzubrechen. Er fragte den Jungen, ob er mitkommen wolle, führte ihn an den Altar und ließ ihn die Hand auf das Opfertier legen. Dort schwor Hannibal, niemals ein Freund der Römer zu sein. Er war neun Jahre alt.",
+      "see": "The altar of the first episode, the same picture: smoke, a tall man, a small hand on warm hide",
+      "facts": [
+        "oath-at-the-altar",
+        "livy-hannibal-tells-the-king-of-his-oath"
+      ]
+    },
+    {
+      "id": "schwur-satz",
+      "text": "Sechsunddreißig Jahre lang hat er deswegen Krieg geführt, sagt er dem König. Wegen dieses Schwurs hat man ihn im Frieden aus seiner Heimat gejagt, und wegen dieses Schwurs ist er hier. Er hasst die Römer, und sie hassen ihn. Wenn Antiochos also an Krieg denkt, dann soll er ihn zu seinen besten Freunden zählen. Will er Frieden, dann soll er einen anderen fragen.",
+      "see": "The old man's hand lies on the arm of the throne as if on the animal; the king looks at the hand, then at him, and nods slowly",
+      "facts": [
+        "livy-hannibal-tells-the-king-of-his-oath"
+      ]
+    },
+    {
+      "id": "schwur-zweifel",
+      "text": "Der König glaubt ihm. Ob wir es dürfen, ist schwerer zu sagen, denn wir kennen die Geschichte nur von ihm selbst, und er war damals ein Verbannter, der dringend einen Freund brauchte. Aber sein ganzes Leben sieht so aus, als hätte er diesen Schwur geleistet.",
+      "see": "The hall in Ephesus and the altar overlap; the boy looks up, straight at the old man; the smoke covers both",
+      "facts": [
+        "livy-hannibal-tells-the-king-of-his-oath",
+        "oath-at-the-altar"
+      ]
+    },
+    {
+      "id": "osten-rat",
+      "text": "Der Krieg kommt, und der König führt ihn auf seine Weise. Er landet in Griechenland und fragt Hannibal erst, als er schon mittendrin ist. Man muss Philipp von Makedonien gewinnen, sagt der, oder ihn wenigstens zu Hause beschäftigen. Hätte man auf ihn gehört, dann würden die Römer jetzt erfahren, dass Hannibal in Italien steht. Alle finden die Rede großartig, und nichts davon geschieht.",
+      "see": "A winter council in Greece; he points past everybody at the west; heads nod, cups are filled, the map is rolled up",
+      "facts": [
+        "livy-win-philip-hannibal-advises",
+        "hoyos-the-joke-about-the-rich-army"
+      ]
+    },
+    {
+      "id": "osten-pracht",
+      "text": "Eine Anekdote, die wohl erst später entstanden ist, erzählt, wie der König ihm sein prächtig geschmücktes Heer zeigt. Ob das wohl genug sei für die Römer, fragt er stolz. Es wird ihnen reichen, sagt Hannibal, auch wenn sie noch so gierig sind.",
+      "see": "A parade of glittering horsemen; the king spreads his arms; the old soldier looks not at the men but at the gold on the bridles",
+      "facts": [
+        "hoyos-the-joke-about-the-rich-army"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "osten-side",
+      "text": "Schließlich gibt man dem größten Feldherrn seiner Zeit eine Flotte. Vor Side trifft er auf die Schiffe von Rhodos, deren Mannschaften auf dem Meer geübter sind. Hannibal bedrängt ihren Anführer hart, doch auf dem anderen Flügel verlieren die Leute des Königs, die Sieger eilen herbei, und er muss fliehen.",
+      "see": "A bright bay; two lines of galleys; on the seaward side one ship is almost surrounded; then sails swing round from the shore side and he turns away",
+      "facts": [
+        "livy-hannibal-loses-at-sea",
+        "hoyos-lead-in-the-gold-jars"
+      ]
+    },
+    {
+      "id": "osten-flucht",
+      "text": "Als der König Frieden schließt, verlangen die Römer, dass er ihnen Hannibal ausliefert. Der muss sich eine neue Zuflucht suchen und taucht, so heißt es, auf Kreta auf, wo die Leute gefährlich neugierig auf sein Vermögen sind. Deshalb gibt er schwere Krüge mit Gold und Silber in einen Tempel.",
+      "see": "A clause on a tablet, a name; the camera finds a small ship already leaving; a Cretan temple; men carry jars, gold glints at the brim, half the town watches",
+      "facts": [
+        "hoyos-lead-in-the-gold-jars",
+        "hoyos-plan-for-italy-hopeless"
+      ]
+    },
+    {
+      "id": "osten-krug",
+      "text": "Erst als er abgereist ist, greifen die Kreter hinein. Unter einer dünnen Schicht Kostbarkeiten liegt Blei. Auch diese Geschichte kann erfunden sein, sie passt aber zu dem Mann, der einst Ochsen mit brennenden Hörnern auf einen Bergrücken treiben ließ.",
+      "see": "A hand digs through gold coins into grey lumps; far away on the sea a sail; for a second a hillside at night full of moving fires",
+      "facts": [
+        "hoyos-lead-in-the-gold-jars",
+        "oxen-with-torches"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "osten-schlangen",
+      "text": "Sein letzter Gastgeber ist Prusias, der König von Bithynien. Der führt einen kleinen Krieg gegen König Eumenes von Pergamon und lässt Hannibal noch einmal eine Flotte führen. Diesmal gewinnt er, denn er lässt Tonkrüge auf die feindlichen Decks schleudern, und als sie zerbrechen, kriechen Giftschlangen heraus.",
+      "see": "Clay pots arc through the air and burst on planks; laughter on the enemy ship; then something moves between the shards and men climb the rails",
+      "facts": [
+        "hoyos-snakes-in-clay-pots"
+      ]
+    },
+    {
+      "id": "ende-gesandter",
+      "text": "Im Winter kommt ein römischer Gesandter an den Hof des Prusias, und er heißt Flamininus. Vielleicht wirft er dem König vor, dass er den schlimmsten Feind Roms bei sich wohnen lässt. Vielleicht hat Prusias auch von selbst die Idee, wie er den Römern einen Gefallen tun kann, das lässt Livius offen.",
+      "see": "A hall in the north, snow in the doorway; a Roman warms his hands; a king smiles too much; between them on the table a name nobody says",
+      "facts": [
+        "livy-whose-idea-was-hannibals-death",
+        "hoyos-hannibal-dies-at-sixty-four",
+        "livy-hannibals-last-words"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "ende-ausgaenge",
+      "text": "Hannibal hat mit so etwas gerechnet, denn Königen traut er wenig, und diesen einen kennt er. Deshalb hat er die sieben Gänge angelegt. Aber vor einem König bleibt in seinem eigenen Land nicht viel verborgen, und als die Soldaten kommen, stehen sie an jedem einzelnen.",
+      "see": "The seven passages from the opening; at the end of each, one after another, a torch is lit",
+      "facts": [
+        "livy-seven-ways-out",
+        "livy-whose-idea-was-hannibals-death"
+      ]
+    },
+    {
+      "id": "ende-gift",
+      "text": "Er geht zurück in das Haus und lässt sich das Gift bringen, das er seit Langem bereithält. Bei Livius hat er noch etwas zu sagen. Befreien wir die Römer von ihrer langen Sorge, wenn sie schon nicht warten können, bis ein alter Mann von selbst stirbt.",
+      "see": "He sits down at a plain table; a small flask is set before him; outside the window the cypresses and helmets between them",
+      "facts": [
+        "hannibal-takes-poison",
+        "livy-hannibals-last-words"
+      ]
+    },
+    {
+      "id": "ende-rom",
+      "text": "Die Väter dieser Römer, sagt er, haben sogar ihren Feind Pyrrhos vor einem Giftmord gewarnt, obwohl er mit einem Heer in Italien stand. Ihre Söhne aber schicken einen Gesandten, der einen Gastgeber zum Mord an seinem Gast überreden soll. Dann verflucht er Prusias und trinkt.",
+      "see": "The cup in his hand; over it, faint, an old Roman camp and a letter handed to a king; the cup is set down empty; the soldiers in the porch look up",
+      "facts": [
+        "livy-hannibals-last-words"
+      ]
+    },
+    {
+      "id": "ende-scipio",
+      "text": "Auch Scipio ist nicht zu Hause gestorben. In Rom hatte man ihn angeklagt, worauf er fortging und wollte nicht einmal dort begraben werden. Manche schreiben, er sei im selben Jahr gestorben wie Hannibal, doch Livius rechnet nach und widerspricht.",
+      "see": "Two graves, one by the sea in Italy, one on a hill in the north; the same evening light moves from one to the other",
+      "facts": [
+        "livy-hannibal-and-scipio-same-year-disputed",
+        "livy-hannibals-last-words"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "ende-grab",
+      "text": "Hannibal begrub man in der Nähe seines Hauses. Viel später ließ ein römischer Kaiser das Grab in weißem Marmor erneuern. Es war Septimius Severus, und er kam aus Afrika wie Hannibal.",
+      "see": "A mound with grass; masons lay white blocks; an emperor with a curly beard stands before it, alone; the camera rises and flies south-west across the whole sea",
+      "facts": [
+        "hoyos-hannibal-dies-at-sixty-four",
+        "oath-at-the-altar"
+      ]
+    },
+    {
+      "id": "ende-frage",
+      "text": "Karthago hat ihn verbannt und sein Haus abgerissen, und Rom hat sich noch vor dem alten Mann gefürchtet. Er hatte geschworen, niemals ein Freund der Römer zu sein. Diesen Schwur hat er gehalten.",
+      "see": "The empty plot in Carthage; grass between the stones; then the altar once more, the fire burnt down, nobody there, a little smoke",
+      "facts": [
+        "hoyos-carthage-tears-down-his-house",
+        "livy-hannibal-tells-the-king-of-his-oath",
+        "oath-at-the-altar",
+        "livy-hannibals-last-words"
+      ]
+    }
+  ]
+}

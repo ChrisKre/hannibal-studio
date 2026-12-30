@@ -1,0 +1,379 @@
+{
+  "script": "ilipa-a",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats ilipa-a, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/ilipa-a/ (outside git).",
+  "beats": [
+    {
+      "id": "auftakt-essen",
+      "text": "Im Süden Spaniens stehen sich zwei Heere gegenüber, und in einem davon wird noch vor Sonnenaufgang gegessen. Der Feldherr hat es so befohlen. Auch die Pferde sind schon gefüttert und gesattelt, und die Männer ahnen, dass es heute ernst wird.",
+      "spoken": "Im Süden Spaniens stehen sich zwei Heere gegenüber, und in einem davon wird noch vor Sonnenaufgang gegessen. Der Feldherr hat es so befohlen. Auch die Pferde sind schon gefüttert und gesattelt, und die Männer ahnen, dass es heute ernst wird.",
+      "seconds": 11.99
+    },
+    {
+      "id": "auftakt-hunger",
+      "text": "Auf der anderen Seite der Ebene liegt das größere Heer, und dort hat noch niemand gefrühstückt. Bis zum Mittag wird sich das rächen. Und das Frühstück ist nur die eine Hälfte des Plans. Von der anderen wissen nicht einmal die eigenen Soldaten.",
+      "spoken": "Auf der anderen Seite der Ebene liegt das größere Heer, und dort hat noch niemand gefrühstückt. Bis zum Mittag wird sich das rächen. Und das Frühstück ist nur die eine Hälfte des Plans. Von der anderen wissen nicht einmal die eigenen Soldaten.",
+      "seconds": 12.064
+    },
+    {
+      "id": "titel",
+      "text": "Folge dreiundzwanzig: Ilipa.",
+      "spoken": "Folge dreiundzwanzig: Ilipa.",
+      "seconds": 2.078
+    },
+    {
+      "id": "lage-italien",
+      "text": "Im Jahr 206 vor Christus dauert der Krieg schon länger als ein Jahrzehnt. Hannibals Bruder Hasdrubal ist mit einem Heer nach Italien gezogen und dort in der Schlacht gefallen. Seitdem hält Hannibal nur noch Bruttium, den äußersten Winkel im Süden. Von zu Hause bekommt er nichts, denn in Karthago sorgt man sich vor allem um Spanien.",
+      "spoken": "Im Jahr 206 vor Christus dauert der Krieg schon länger als ein Jahrzehnt. Hannibals Bruder Hasdrubal ist mit einem Heer nach Italien gezogen und dort in der Schlacht gefallen. Seitdem hält Hannibal nur noch Bruttium, den äußersten Winkel im Süden. Von zu Hause bekommt er nichts, denn in Karthago sorgt man sich vor allem um Spanien.",
+      "seconds": 17.131
+    },
+    {
+      "id": "lage-spanien",
+      "text": "Diese Sorge ist berechtigt, denn die ganze Küste am Mittelmeer und fast der ganze Osten des Landes gehören inzwischen Rom. Den Karthagern bleibt vor allem der Süden am Ozean, rund um die Stadt Gades.",
+      "spoken": "Diese Sorge ist berechtigt, denn die ganze Küste am Mittelmeer und fast der ganze Osten des Landes gehören inzwischen Rom. Den Karthagern bleibt vor allem der Süden am Ozean, rund um die Stadt Gades.",
+      "seconds": 9.929
+    },
+    {
+      "id": "lage-scipio",
+      "text": "Verantwortlich dafür ist Publius Scipio, der noch keine dreißig Jahre alt ist. Sein Vater und sein Onkel sind in diesem Land gefallen, und als er ihren Platz übernahm, war Karthago überall im Vorteil. Seitdem hat er Neukarthago erobert und bei Baecula gesiegt. Eine Schlacht, die den ganzen Krieg in Spanien beendet, fehlt ihm noch.",
+      "spoken": "Verantwortlich dafür ist Publius Scipio, der noch keine dreißig Jahre alt ist. Sein Vater und sein Onkel sind in diesem Land gefallen, und als er ihren Platz übernahm, war Karthago überall im Vorteil. Seitdem hat er Neukarthago erobert und bei Baecula gesiegt. Eine Schlacht, die den ganzen Krieg in Spanien beendet, fehlt ihm noch.",
+      "seconds": 17.932
+    },
+    {
+      "id": "lage-gisgo",
+      "text": "Sein Gegner heißt ebenfalls Hasdrubal, ist aber der Sohn eines gewissen Gisgo. Außer Hannibals Familie hat Karthago keinen berühmteren Feldherrn. Im Jahr zuvor ist er jeder Schlacht ausgewichen und hat seine Männer auf die Städte des Südens verteilt, damit die Mauern sie schützen und sie die Mauern. Scipio hätte eine Stadt nach der anderen belagern müssen, und dafür war ihm die Zeit zu schade.",
+      "spoken": "Sein Gegner heißt ebenfalls Hasdrubal, ist aber der Sohn eines gewissen Gisgo. Außer Hannibals Familie hat Karthago keinen berühmteren Feldherrn. Im Jahr zuvor ist er jeder Schlacht ausgewichen und hat seine Männer auf die Städte des Südens verteilt, damit die Mauern sie schützen und sie die Mauern. Scipio hätte eine Stadt nach der anderen belagern müssen, und dafür war ihm die Zeit zu schade.",
+      "seconds": 19.714
+    },
+    {
+      "id": "lage-heer",
+      "text": "In diesem Jahr macht er es umgekehrt. Zusammen mit Mago, dem jüngsten Bruder Hannibals, lässt er im ganzen Süden Soldaten ausheben und zieht alle Truppen zusammen. Bei Polybius sind es siebzigtausend Mann zu Fuß, viertausend Reiter und zweiunddreißig Elefanten, bei Livius immerhin fünfzigtausend zu Fuß. Karthago will die Römer damit endgültig aus Spanien vertreiben.",
+      "spoken": "In diesem Jahr macht er es umgekehrt. Zusammen mit Mago, dem jüngsten Bruder Hannibals, lässt er im ganzen Süden Soldaten ausheben und zieht alle Truppen zusammen. Bei Polybius sind es siebzigtausend Mann zu Fuß, viertausend Reiter und zweiunddreißig Elefanten, bei Livius immerhin fünfzigtausend zu Fuß. Karthago will die Römer damit endgültig aus Spanien vertreiben.",
+      "seconds": 20.318
+    },
+    {
+      "id": "lage-lager",
+      "text": "Hasdrubal schlägt sein Lager bei Ilipa auf, vielleicht in der Gegend des heutigen Sevilla, denn der genaue Ort ist umstritten. Er liegt auf einer Anhöhe, die leicht zu verteidigen ist, und davor breitet sich eine offene Ebene aus. Das ist eine Einladung, denn wer hier lagert, der will kämpfen.",
+      "spoken": "Hasdrubal schlägt sein Lager bei Ilipa auf, vielleicht in der Gegend des heutigen Sevilla, denn der genaue Ort ist umstritten. Er liegt auf einer Anhöhe, die leicht zu verteidigen ist, und davor breitet sich eine offene Ebene aus. Das ist eine Einladung, denn wer hier lagert, der will kämpfen.",
+      "seconds": 13.886
+    },
+    {
+      "id": "zweifel-zahl",
+      "text": "Scipio nimmt die Einladung an, aber er hat ein Problem. Sein Heer zählt höchstens fünfundvierzigtausend Mann zu Fuß und dreitausend Reiter, und nur etwas mehr als die Hälfte davon sind Römer und Italiker. Alle anderen stammen von spanischen Völkern, und viele von ihnen sind gerade erst angeworben worden.",
+      "spoken": "Scipio nimmt die Einladung an, aber er hat ein Problem. Sein Heer zählt höchstens fünfundvierzigtausend Mann zu Fuß und dreitausend Reiter, und nur etwas mehr als die Hälfte davon sind Römer und Italiker. Alle anderen stammen von spanischen Völkern, und viele von ihnen sind gerade erst angeworben worden.",
+      "seconds": 15.704
+    },
+    {
+      "id": "zweifel-vater",
+      "text": "Mit solchen Verbündeten hat seine Familie schon einmal alles verloren. Als sein Vater und sein Onkel in Spanien kämpften, ließen die Einheimischen sie im Stich, und beide kamen dabei um. Scipio braucht diese Männer, denn ohne sie ist sein Heer zu klein. Aber er darf sich nicht darauf verlassen, dass sie standhalten.",
+      "spoken": "Mit solchen Verbündeten hat seine Familie schon einmal alles verloren. Als sein Vater und sein Onkel in Spanien kämpften, ließen die Einheimischen sie im Stich, und beide kamen dabei um. Scipio braucht diese Männer, denn ohne sie ist sein Heer zu klein. Aber er darf sich nicht darauf verlassen, dass sie standhalten.",
+      "seconds": 15.341
+    },
+    {
+      "id": "zweifel-loesung",
+      "text": "Also fasst er einen Entschluss. Die Spanier sollen dem Feind zeigen, wie groß sein Heer ist. Gewinnen will er die Schlacht mit seinen eigenen Legionen.",
+      "spoken": "Also fasst er einen Entschluss. Die Spanier sollen dem Feind zeigen, wie groß sein Heer ist. Gewinnen will er die Schlacht mit seinen eigenen Legionen.",
+      "seconds": 7.361
+    },
+    {
+      "id": "ankunft-angriff",
+      "text": "Als die Römer ankommen und ihr Lager bauen, hält Mago das für seine Gelegenheit. Männer mit Spaten in der Hand sind leichte Beute. Er reitet mit seinen Reitern los, und neben ihm reiten die Numidier unter dem jungen Fürsten Masinissa, auf den sich Karthagos Reiterei vor allem stützt.",
+      "spoken": "Als die Römer ankommen und ihr Lager bauen, hält Mago das für seine Gelegenheit. Männer mit Spaten in der Hand sind leichte Beute. Er reitet mit seinen Reitern los, und neben ihm reiten die Numidier unter dem jungen Fürsten Masinissa, auf den sich Karthagos Reiterei vor allem stützt.",
+      "seconds": 13.46
+    },
+    {
+      "id": "ankunft-huegel",
+      "text": "Doch Scipio hat damit gerechnet. Als die Angreifer schon fast am Wall sind, bricht hinter einem Hügel eine ebenso große Schar römischer Reiter hervor. Nach einem harten Kampf fliehen die Karthager in ihr Lager zurück. Hasdrubals Heer ist noch immer das größere, aber die Zuversicht ist jetzt auf der anderen Seite der Ebene.",
+      "spoken": "Doch Scipio hat damit gerechnet. Als die Angreifer schon fast am Wall sind, bricht hinter einem Hügel eine ebenso große Schar römischer Reiter hervor. Nach einem harten Kampf fliehen die Karthager in ihr Lager zurück. Hasdrubals Heer ist noch immer das größere, aber die Zuversicht ist jetzt auf der anderen Seite der Ebene.",
+      "seconds": 15.871
+    },
+    {
+      "id": "reihe-abends",
+      "text": "Darauf beginnt ein seltsames Spiel. An mehreren Tagen hintereinander führt Hasdrubal sein Heer aus dem Lager und stellt es auf, meistens erst spät am Tag. Scipio kommt noch etwas später heraus, dann stehen sich beide Heere gegenüber, und wenn die Sonne untergeht, führt erst der eine und dann der andere seine Männer wieder zurück.",
+      "spoken": "Darauf beginnt ein seltsames Spiel. An mehreren Tagen hintereinander führt Hasdrubal sein Heer aus dem Lager und stellt es auf, meistens erst spät am Tag. Scipio kommt noch etwas später heraus, dann stehen sich beide Heere gegenüber, und wenn die Sonne untergeht, führt erst der eine und dann der andere seine Männer wieder zurück.",
+      "seconds": 14.914
+    },
+    {
+      "id": "reihe-ordnung",
+      "text": "Die Aufstellung ist dabei immer die gleiche. In der Mitte hat Hasdrubal seine besten Leute, die Libyer aus Afrika, und auf beiden Flügeln stehen seine Spanier mit den Elefanten davor, die von Weitem aussehen wie Festungstürme. Auch Scipio hat seine Besten in der Mitte und seine spanischen Verbündeten außen.",
+      "spoken": "Die Aufstellung ist dabei immer die gleiche. In der Mitte hat Hasdrubal seine besten Leute, die Libyer aus Afrika, und auf beiden Flügeln stehen seine Spanier mit den Elefanten davor, die von Weitem aussehen wie Festungstürme. Auch Scipio hat seine Besten in der Mitte und seine spanischen Verbündeten außen.",
+      "seconds": 15.215
+    },
+    {
+      "id": "reihe-gewohnheit",
+      "text": "So rechnet in beiden Lagern bald jeder damit, dass auch gekämpft wird, wie man hier jeden Tag steht. In der Mitte treffen dann Römer und Karthager aufeinander, um die es in diesem Krieg eigentlich geht. Hasdrubals Libyer dort sind erfahren, und insgesamt ist er in der Überzahl.",
+      "spoken": "So rechnet in beiden Lagern bald jeder damit, dass auch gekämpft wird, wie man hier jeden Tag steht. In der Mitte treffen dann Römer und Karthager aufeinander, um die es in diesem Krieg eigentlich geht. Hasdrubals Libyer dort sind erfahren, und insgesamt ist er in der Überzahl.",
+      "seconds": 13.837
+    },
+    {
+      "id": "reihe-befehl",
+      "text": "Als Scipio merkt, dass alle fest daran glauben, ändert er seine Aufstellung von Grund auf. Der Befehl geht durch das Lager, bei Livius schon am Abend davor. Männer und Pferde sollen gegessen haben, bevor es losgeht.",
+      "spoken": "Als Scipio merkt, dass alle fest daran glauben, ändert er seine Aufstellung von Grund auf. Der Befehl geht durch das Lager, bei Livius schon am Abend davor. Männer und Pferde sollen gegessen haben, bevor es losgeht.",
+      "seconds": 11.744
+    },
+    {
+      "id": "morgen-reiter",
+      "text": "Beim ersten Licht schickt er seine ganze Reiterei und alle Leichtbewaffneten direkt vor das feindliche Lager. Er selbst folgt mit dem Fußvolk, während die Sonne über den Horizont steigt. Hasdrubal wird vom Geschrei geweckt oder zumindest aufgeschreckt, stürzt aus seinem Zelt und sieht die ganze Ebene voller Feinde.",
+      "spoken": "Beim ersten Licht schickt er seine ganze Reiterei und alle Leichtbewaffneten direkt vor das feindliche Lager. Er selbst folgt mit dem Fußvolk, während die Sonne über den Horizont steigt. Hasdrubal wird vom Geschrei geweckt oder zumindest aufgeschreckt, stürzt aus seinem Zelt und sieht die ganze Ebene voller Feinde.",
+      "seconds": 15.814
+    },
+    {
+      "id": "morgen-hast",
+      "text": "Zum Nachdenken bleibt ihm kaum Zeit. Er wirft den Römern seine Reiter entgegen und lässt das Fußvolk antreten, ohne dass jemand gegessen hat. Alles muss schnell gehen, und jeder nimmt den Platz ein, den er schon kennt, die Libyer in der Mitte und die Spanier außen.",
+      "spoken": "Zum Nachdenken bleibt ihm kaum Zeit. Er wirft den Römern seine Reiter entgegen und lässt das Fußvolk antreten, ohne dass jemand gegessen hat. Alles muss schnell gehen, und jeder nimmt den Platz ein, den er schon kennt, die Libyer in der Mitte und die Spanier außen.",
+      "seconds": 13.464
+    },
+    {
+      "id": "morgen-tausch",
+      "text": "Als die Reihen stehen, erkennt Hasdrubal, was sich drüben verändert hat. In Scipios Mitte sind heute die Spanier, und die Legionen stehen auf den Flügeln.",
+      "spoken": "Als die Reihen stehen, erkennt Hasdrubal, was sich drüben verändert hat. In Scipios Mitte sind heute die Spanier, und die Legionen stehen auf den Flügeln.",
+      "seconds": 7.637
+    },
+    {
+      "id": "morgen-folge",
+      "text": "Seine besten Männer haben damit Gegner vor sich, auf die es gar nicht ankommt, und seine schwächsten stehen den Legionen gegenüber. Doch um seine Befehle noch zu ändern, ist es zu spät.",
+      "spoken": "Seine besten Männer haben damit Gegner vor sich, auf die es gar nicht ankommt, und seine schwächsten stehen den Legionen gegenüber. Doch um seine Befehle noch zu ändern, ist es zu spät.",
+      "seconds": 8.692
+    },
+    {
+      "id": "morgen-warten",
+      "text": "Er rechnet nun wohl jeden Augenblick mit dem Angriff, doch Scipio greift nicht an. Zwischen den Linien kämpfen die Reiter und die Leichtbewaffneten, ohne dass eine Seite gewinnt, und die beiden großen Heere sehen zu. Vielleicht vergehen so Stunden, die Sonne steigt, es wird heiß, und Scipio zieht den Tag mit Absicht in die Länge.",
+      "spoken": "Er rechnet nun wohl jeden Augenblick mit dem Angriff, doch Scipio greift nicht an. Zwischen den Linien kämpfen die Reiter und die Leichtbewaffneten, ohne dass eine Seite gewinnt, und die beiden großen Heere sehen zu. Vielleicht vergehen so Stunden, die Sonne steigt, es wird heiß, und Scipio zieht den Tag mit Absicht in die Länge.",
+      "seconds": 15.203
+    },
+    {
+      "id": "angriff-los",
+      "text": "Erst nach langem Warten gibt er das Zeichen. Die Reiter und Leichtbewaffneten ziehen sich durch die Lücken seiner Linie zurück und sammeln sich hinter den beiden Flügeln. Dann rückt das ganze Heer vor, aber die Spanier in der Mitte haben den Befehl, langsam zu gehen.",
+      "spoken": "Erst nach langem Warten gibt er das Zeichen. Die Reiter und Leichtbewaffneten ziehen sich durch die Lücken seiner Linie zurück und sammeln sich hinter den beiden Flügeln. Dann rückt das ganze Heer vor, aber die Spanier in der Mitte haben den Befehl, langsam zu gehen.",
+      "seconds": 12.391
+    },
+    {
+      "id": "angriff-saeulen",
+      "text": "Was nun folgt, hat so nah vor einem Feind noch niemand gewagt. Die Legionen auf dem rechten Flügel drehen sich nach rechts, die auf dem linken nach links, und aus den breiten Linien werden schmale Säulen. Dann schwenken die Spitzen dieser Säulen herum und marschieren geradewegs auf die Karthager zu.",
+      "spoken": "Was nun folgt, hat so nah vor einem Feind noch niemand gewagt. Die Legionen auf dem rechten Flügel drehen sich nach rechts, die auf dem linken nach links, und aus den breiten Linien werden schmale Säulen. Dann schwenken die Spitzen dieser Säulen herum und marschieren geradewegs auf die Karthager zu.",
+      "seconds": 14.696
+    },
+    {
+      "id": "angriff-tempo",
+      "text": "Eine schmale Säule kommt viel schneller voran als eine lange Linie, die ständig auf ihre Ordnung achten muss. Während Scipios Mitte noch langsam herangeht, sind die Flügel schon weit voraus. Kurz vor dem Feind schwenken sie noch einmal, ziehen sich auseinander und stehen wieder als breite Schlachtreihe da. Reiter und Leichtbewaffnete reichen sogar noch um die Enden von Hasdrubals Linie herum.",
+      "spoken": "Eine schmale Säule kommt viel schneller voran als eine lange Linie, die ständig auf ihre Ordnung achten muss. Während Scipios Mitte noch langsam herangeht, sind die Flügel schon weit voraus. Kurz vor dem Feind schwenken sie noch einmal, ziehen sich auseinander und stehen wieder als breite Schlachtreihe da. Reiter und Leichtbewaffnete reichen sogar noch um die Enden von Hasdrubals Linie herum.",
+      "seconds": 19.111
+    },
+    {
+      "id": "angriff-starr",
+      "text": "Die Karthager sehen dabei zu wie gebannt, und Hasdrubal unternimmt nichts. Das klingt nach einem Fehler, aber er hat kaum eine gute Wahl. Wenn er die Libyer den Legionen in die Seite schickt, bieten sie ihre eigene Seite den Spaniern, die langsam auf sie zukommen.",
+      "spoken": "Die Karthager sehen dabei zu wie gebannt, und Hasdrubal unternimmt nichts. Das klingt nach einem Fehler, aber er hat kaum eine gute Wahl. Wenn er die Libyer den Legionen in die Seite schickt, bieten sie ihre eigene Seite den Spaniern, die langsam auf sie zukommen.",
+      "seconds": 12.335
+    },
+    {
+      "id": "kampf-elefanten",
+      "text": "Auf beiden Flügeln schlagen die Römer nun gleichzeitig zu. Die Leichtbewaffneten und Reiter, die um die Enden herumkommen, überschütten die Elefanten mit Speeren. Die verwundeten Tiere laufen kreuz und quer durcheinander und töten Freund und Feind.",
+      "spoken": "Auf beiden Flügeln schlagen die Römer nun gleichzeitig zu. Die Leichtbewaffneten und Reiter, die um die Enden herumkommen, überschütten die Elefanten mit Speeren. Die verwundeten Tiere laufen kreuz und quer durcheinander und töten Freund und Feind.",
+      "seconds": 13.179
+    },
+    {
+      "id": "kampf-fluegel",
+      "text": "Hasdrubals Spanier halten trotzdem stand. Vorn drängen die Legionen, von der Seite kommen Reiter und Speerwerfer, und doch kämpfen sie eine Zeit lang tapfer. Für sie geht es ums Überleben.",
+      "spoken": "Hasdrubals Spanier halten trotzdem stand. Vorn drängen die Legionen, von der Seite kommen Reiter und Speerwerfer, und doch kämpfen sie eine Zeit lang tapfer. Für sie geht es ums Überleben.",
+      "seconds": 9.619
+    },
+    {
+      "id": "kampf-libyer",
+      "text": "Mitten in dieser Schlacht stehen Hasdrubals beste Soldaten, die Libyer, und tun nichts. Den Flügeln können sie nicht helfen, weil vor ihnen Scipios Spanier warten. Und die kommen lange nicht nah genug heran, um gegen sie zu kämpfen. So hält ausgerechnet der Teil des Heeres, dem Scipio nicht traut, den stärksten Teil des Feindes fest.",
+      "spoken": "Mitten in dieser Schlacht stehen Hasdrubals beste Soldaten, die Libyer, und tun nichts. Den Flügeln können sie nicht helfen, weil vor ihnen Scipios Spanier warten. Und die kommen lange nicht nah genug heran, um gegen sie zu kämpfen. So hält ausgerechnet der Teil des Heeres, dem Scipio nicht traut, den stärksten Teil des Feindes fest.",
+      "seconds": 16.491
+    },
+    {
+      "id": "kampf-hunger",
+      "text": "Jetzt rächt sich der leere Magen. In der Mittagshitze stehen die Männer Hasdrubals seit dem Morgen unter Waffen, ohne Essen und mit wachsendem Durst. Manche stützen sich auf ihre Schilde. Die Römer dagegen sind satt, und auf den Flügeln kämpfen ihre besten Männer gegen Hasdrubals schwächere.",
+      "spoken": "Jetzt rächt sich der leere Magen. In der Mittagshitze stehen die Männer Hasdrubals seit dem Morgen unter Waffen, ohne Essen und mit wachsendem Durst. Manche stützen sich auf ihre Schilde. Die Römer dagegen sind satt, und auf den Flügeln kämpfen ihre besten Männer gegen Hasdrubals schwächere.",
+      "seconds": 13.882
+    },
+    {
+      "id": "kampf-flucht",
+      "text": "Langsam weicht Hasdrubals Heer zurück, Schritt für Schritt und noch immer geordnet. Er selbst ruft seinen Männern zu, dass hinter ihnen die Hügel sicher sind, wenn sie nur nicht laufen. Doch als die Römer noch stärker nachdrängen, reißen die Reihen auf, und alle rennen.",
+      "spoken": "Langsam weicht Hasdrubals Heer zurück, Schritt für Schritt und noch immer geordnet. Er selbst ruft seinen Männern zu, dass hinter ihnen die Hügel sicher sind, wenn sie nur nicht laufen. Doch als die Römer noch stärker nachdrängen, reißen die Reihen auf, und alle rennen.",
+      "seconds": 12.213
+    },
+    {
+      "id": "kampf-regen",
+      "text": "Die Römer folgen ihnen bis an den Wall, und beinahe fällt auch das Lager noch am selben Tag. Da bricht ein Unwetter los, so plötzlich und so heftig, dass die Sieger selbst nur mit Mühe zurückkommen. Das Heer Hasdrubals ist geschlagen, aber es ist noch da.",
+      "spoken": "Die Römer folgen ihnen bis an den Wall, und beinahe fällt auch das Lager noch am selben Tag. Da bricht ein Unwetter los, so plötzlich und so heftig, dass die Sieger selbst nur mit Mühe zurückkommen. Das Heer Hasdrubals ist geschlagen, aber es ist noch da.",
+      "seconds": 12.736
+    },
+    {
+      "id": "flucht-nacht",
+      "text": "Erschöpft schleppen seine Männer in der Nacht Steine heran, um den Wall zu erhöhen, weil sie am Morgen den Sturm erwarten. Doch die Gefahr kommt von innen. Ein Fürst der Turdetaner läuft mit einer großen Schar zu den Römern über, und zwei befestigte Städte werden ihnen von den Kommandanten samt der Besatzung übergeben. Bevor noch mehr abfallen, bricht Hasdrubal in der folgenden Nacht heimlich auf.",
+      "spoken": "Erschöpft schleppen seine Männer in der Nacht Steine heran, um den Wall zu erhöhen, weil sie am Morgen den Sturm erwarten. Doch die Gefahr kommt von innen. Ein Fürst der Turdetaner läuft mit einer großen Schar zu den Römern über, und zwei befestigte Städte werden ihnen von den Kommandanten samt der Besatzung übergeben. Bevor noch mehr abfallen, bricht Hasdrubal in der folgenden Nacht heimlich auf.",
+      "seconds": 18.512
+    },
+    {
+      "id": "flucht-fluss",
+      "text": "Scipio schickt die Reiter voraus, die das fliehende Heer immer wieder von hinten und von der Seite angreifen, bis die Legionen es einholen. Dann ist es kein Kampf mehr. Mit etwa sechstausend Mann, die kaum noch Waffen haben, rettet sich Hasdrubal auf einen steilen Berg, auf dem es nichts zu essen gibt.",
+      "spoken": "Scipio schickt die Reiter voraus, die das fliehende Heer immer wieder von hinten und von der Seite angreifen, bis die Legionen es einholen. Dann ist es kein Kampf mehr. Mit etwa sechstausend Mann, die kaum noch Waffen haben, rettet sich Hasdrubal auf einen steilen Berg, auf dem es nichts zu essen gibt.",
+      "seconds": 14.738
+    },
+    {
+      "id": "flucht-schiff",
+      "text": "Von dort lässt er seine Männer in der Nacht im Stich, erreicht ein Schiff und entkommt nach Gades. Auch Mago ist geflohen, und das große Heer löst sich auf. Wie viele Männer gefallen sind, ist nicht überliefert.",
+      "spoken": "Von dort lässt er seine Männer in der Nacht im Stich, erreicht ein Schiff und entkommt nach Gades. Auch Mago ist geflohen, und das große Heer löst sich auf. Wie viele Männer gefallen sind, ist nicht überliefert.",
+      "seconds": 10.35
+    },
+    {
+      "id": "flucht-cannae",
+      "text": "Zehn Jahre zuvor hat Hannibal bei Cannae ein Heer besiegt, dessen Stärke in der Mitte lag. Bei Ilipa stand Karthagos Stärke in der Mitte. Ein Historiker unserer Zeit hält Scipios Plan für raffinierter als alles, was Hannibal je versucht hat, und spätestens jetzt weiß der wohl, dass Rom einen Feldherrn hat, der ihm gewachsen ist.",
+      "spoken": "Zehn Jahre zuvor hat Hannibal bei Cannae ein Heer besiegt, dessen Stärke in der Mitte lag. Bei Ilipa stand Karthagos Stärke in der Mitte. Ein Historiker unserer Zeit hält Scipios Plan für raffinierter als alles, was Hannibal je versucht hat, und spätestens jetzt weiß der wohl, dass Rom einen Feldherrn hat, der ihm gewachsen ist.",
+      "seconds": 15.443
+    },
+    {
+      "id": "syphax-plan",
+      "text": "Während alle Scipio für die Eroberung Spaniens feiern, denkt er schon weiter. Er will nach Afrika und den Krieg vor Karthago selbst beenden. Dafür braucht er dort einen Verbündeten, und der mächtigste König im Land ist Syphax, der Herr über den Westen Numidiens.",
+      "spoken": "Während alle Scipio für die Eroberung Spaniens feiern, denkt er schon weiter. Er will nach Afrika und den Krieg vor Karthago selbst beenden. Dafür braucht er dort einen Verbündeten, und der mächtigste König im Land ist Syphax, der Herr über den Westen Numidiens.",
+      "seconds": 13.212
+    },
+    {
+      "id": "syphax-hafen",
+      "text": "Syphax will nur mit dem Feldherrn persönlich verhandeln. Das ist gefährlich, denn er steht noch auf der Seite Karthagos, doch Scipio fährt mit nur zwei Schiffen hinüber. Als er sich dem Hafen des Königs nähert, liegt dort schon jemand vor Anker. Es ist Hasdrubal, auf der Flucht aus Spanien, mit sieben Kriegsschiffen.",
+      "spoken": "Syphax will nur mit dem Feldherrn persönlich verhandeln. Das ist gefährlich, denn er steht noch auf der Seite Karthagos, doch Scipio fährt mit nur zwei Schiffen hinüber. Als er sich dem Hafen des Königs nähert, liegt dort schon jemand vor Anker. Es ist Hasdrubal, auf der Flucht aus Spanien, mit sieben Kriegsschiffen.",
+      "seconds": 15.019
+    },
+    {
+      "id": "syphax-wind",
+      "text": "Auf offener See wäre Scipio verloren, und schon springen die Karthager zu den Waffen und wollen auslaufen. Aber ein Wind vom Meer schiebt die beiden römischen Schiffe in den Hafen, bevor die Karthager ihre Anker lichten können. Dort gilt der Schutz des Königs, und niemand wagt mehr, etwas zu tun.",
+      "spoken": "Auf offener See wäre Scipio verloren, und schon springen die Karthager zu den Waffen und wollen auslaufen. Aber ein Wind vom Meer schiebt die beiden römischen Schiffe in den Hafen, bevor die Karthager ihre Anker lichten können. Dort gilt der Schutz des Königs, und niemand wagt mehr, etwas zu tun.",
+      "seconds": 14.585
+    },
+    {
+      "id": "syphax-essen",
+      "text": "Syphax genießt es, dass die Feldherren der beiden mächtigsten Völker am selben Tag um seine Freundschaft bitten. Er lädt sie zum Essen ein, und so liegen Scipio und Hasdrubal, die sich eben noch bekriegt haben, nebeneinander auf demselben Polster.",
+      "spoken": "Syphax genießt es, dass die Feldherren der beiden mächtigsten Völker am selben Tag um seine Freundschaft bitten. Er lädt sie zum Essen ein, und so liegen Scipio und Hasdrubal, die sich eben noch bekriegt haben, nebeneinander auf demselben Polster.",
+      "seconds": 12.791
+    },
+    {
+      "id": "syphax-warnung",
+      "text": "Scipio unterhält sich dabei so gewinnend, dass sogar sein Feind beeindruckt ist. Aber Hasdrubal versteht auch, was dieser Besuch bedeutet. Karthago solle nicht mehr fragen, wie es Spanien verloren hat, sagt er, sondern wie es Afrika behalten kann.",
+      "spoken": "Scipio unterhält sich dabei so gewinnend, dass sogar sein Feind beeindruckt ist. Aber Hasdrubal versteht auch, was dieser Besuch bedeutet. Karthago solle nicht mehr fragen, wie es Spanien verloren hat, sagt er, sondern wie es Afrika behalten kann.",
+      "seconds": 13.274
+    },
+    {
+      "id": "syphax-tochter",
+      "text": "Scipio segelt mit einem Bündnis zurück nach Spanien und glaubt wohl, einen König gewonnen zu haben. Doch Hasdrubal hat eine Tochter.",
+      "spoken": "Scipio segelt mit einem Bündnis zurück nach Spanien und glaubt wohl, einen König gewonnen zu haben. Doch Hasdrubal hat eine Tochter.",
+      "seconds": 6.687
+    },
+    {
+      "id": "krank-rache",
+      "text": "Zurück in Spanien rechnet Scipio mit der Stadt Iliturgi ab. Nach der Niederlage seines Vaters hatten sich Überlebende dorthin gerettet, und die Einwohner hatten sie verraten und getötet. Seine Soldaten bringen nun alle um, die sie finden, auch Frauen und kleine Kinder, und reißen die Häuser nieder, bis von der Stadt nichts mehr übrig ist.",
+      "spoken": "Zurück in Spanien rechnet Scipio mit der Stadt Iliturgi ab. Nach der Niederlage seines Vaters hatten sich Überlebende dorthin gerettet, und die Einwohner hatten sie verraten und getötet. Seine Soldaten bringen nun alle um, die sie finden, auch Frauen und kleine Kinder, und reißen die Häuser nieder, bis von der Stadt nichts mehr übrig ist.",
+      "seconds": 16.404
+    },
+    {
+      "id": "krank-geruecht",
+      "text": "Dann wird er plötzlich schwer krank, und mit jedem, der davon erzählt, wird es schlimmer, bis es im ganzen Land heißt, Scipio sei tot. Nun zeigt sich, dass Spanien nicht Rom gehorcht, sondern vor allem ihm.",
+      "spoken": "Dann wird er plötzlich schwer krank, und mit jedem, der davon erzählt, wird es schlimmer, bis es im ganzen Land heißt, Scipio sei tot. Nun zeigt sich, dass Spanien nicht Rom gehorcht, sondern vor allem ihm.",
+      "seconds": 9.829
+    },
+    {
+      "id": "krank-fuersten",
+      "text": "Mandonius und Indibilis, zwei Brüder und mächtige Fürsten, hatten gehofft, nach der Vertreibung der Karthager selbst über Spanien zu herrschen. Jetzt sehen sie ihre Gelegenheit und plündern das Land der römischen Verbündeten.",
+      "spoken": "Mandonius und Indibilis, zwei Brüder und mächtige Fürsten, hatten gehofft, nach der Vertreibung der Karthager selbst über Spanien zu herrschen. Jetzt sehen sie ihre Gelegenheit und plündern das Land der römischen Verbündeten.",
+      "seconds": 11.809
+    },
+    {
+      "id": "krank-sucro",
+      "text": "Schlimmer ist, was in seinem eigenen Heer geschieht. Bei Sucro stehen achttausend römische Soldaten, einige davon schon seit mehr als zehn Jahren in Spanien. Wenn der Krieg gewonnen ist, fragen sie, warum schickt man sie nicht nach Hause, und wo bleibt ihr Sold? Sie jagen ihre Offiziere fort und machen zwei einfache Soldaten zu Feldherren.",
+      "spoken": "Schlimmer ist, was in seinem eigenen Heer geschieht. Bei Sucro stehen achttausend römische Soldaten, einige davon schon seit mehr als zehn Jahren in Spanien. Wenn der Krieg gewonnen ist, fragen sie, warum schickt man sie nicht nach Hause, und wo bleibt ihr Sold? Sie jagen ihre Offiziere fort und machen zwei einfache Soldaten zu Feldherren.",
+      "seconds": 17.326
+    },
+    {
+      "id": "meuterei-falle",
+      "text": "Scipio ist aber nicht tot, und er erholt sich. Zum ersten Mal steht er vor einem Aufstand der eigenen Leute, und er fürchtet, dass die Soldaten zu weit gehen oder er selbst zu hart straft. Also verspricht er ihnen den Sold und lässt sie nach Neukarthago kommen, um ihn abzuholen.",
+      "spoken": "Scipio ist aber nicht tot, und er erholt sich. Zum ersten Mal steht er vor einem Aufstand der eigenen Leute, und er fürchtet, dass die Soldaten zu weit gehen oder er selbst zu hart straft. Also verspricht er ihnen den Sold und lässt sie nach Neukarthago kommen, um ihn abzuholen.",
+      "seconds": 13.404
+    },
+    {
+      "id": "meuterei-abend",
+      "text": "Kurz vor der Stadt hören sie, dass Scipios übriges Heer am nächsten Morgen gegen Mandonius und Indibilis ausrücken wird. Das freut sie, denn dann ist der Feldherr allein und in ihrer Hand. Am Abend werden sie freundlich empfangen, und ihre fünfunddreißig Anführer sind bei freundlichen Gastgebern zum Wein eingeladen. In der Nacht liegen sie alle in Ketten.",
+      "spoken": "Kurz vor der Stadt hören sie, dass Scipios übriges Heer am nächsten Morgen gegen Mandonius und Indibilis ausrücken wird. Das freut sie, denn dann ist der Feldherr allein und in ihrer Hand. Am Abend werden sie freundlich empfangen, und ihre fünfunddreißig Anführer sind bei freundlichen Gastgebern zum Wein eingeladen. In der Nacht liegen sie alle in Ketten.",
+      "seconds": 17.474
+    },
+    {
+      "id": "meuterei-morgen",
+      "text": "Am Morgen strömt die Menge auf den Markt, um dem Feldherrn Angst zu machen. Doch das Heer ist nur bis an das Tor marschiert und umgekehrt, und nun stellt es sich bewaffnet hinter den unbewaffneten Männern auf. Vor ihnen sitzt Scipio, und er sieht nicht krank aus.",
+      "spoken": "Am Morgen strömt die Menge auf den Markt, um dem Feldherrn Angst zu machen. Doch das Heer ist nur bis an das Tor marschiert und umgekehrt, und nun stellt es sich bewaffnet hinter den unbewaffneten Männern auf. Vor ihnen sitzt Scipio, und er sieht nicht krank aus.",
+      "seconds": 12.501
+    },
+    {
+      "id": "meuterei-urteil",
+      "text": "Er wisse nicht einmal, wie er sie nennen solle, sagt er ihnen, Bürger, Soldaten oder Feinde. Als er fertig ist, schlagen die Bewaffneten mit den Schwertern an ihre Schilde. Die fünfunddreißig werden vor aller Augen ausgepeitscht und enthauptet, und niemand gibt einen Laut von sich. Danach schwört jeder der anderen einen neuen Eid und bekommt seinen Sold bis zur letzten Münze.",
+      "spoken": "Er wisse nicht einmal, wie er sie nennen solle, sagt er ihnen, Bürger, Soldaten oder Feinde. Als er fertig ist, schlagen die Bewaffneten mit den Schwertern an ihre Schilde. Die fünfunddreißig werden vor aller Augen ausgepeitscht und enthauptet, und niemand gibt einen Laut von sich. Danach schwört jeder der anderen einen neuen Eid und bekommt seinen Sold bis zur letzten Münze.",
+      "seconds": 18.902
+    },
+    {
+      "id": "meuterei-gnade",
+      "text": "Danach zieht er gegen Mandonius und Indibilis und schlägt sie. Als sie um Gnade bitten, verlangt er weder ihre Waffen noch Geiseln, sondern nur Geld für den Sold seiner Männer. Wenn sie noch einmal abfallen, sagt er, wird er nicht unschuldige Geiseln bestrafen, sondern sie selbst.",
+      "spoken": "Danach zieht er gegen Mandonius und Indibilis und schlägt sie. Als sie um Gnade bitten, verlangt er weder ihre Waffen noch Geiseln, sondern nur Geld für den Sold seiner Männer. Wenn sie noch einmal abfallen, sagt er, wird er nicht unschuldige Geiseln bestrafen, sondern sie selbst.",
+      "seconds": 13.938
+    },
+    {
+      "id": "gades-pferde",
+      "text": "Währenddessen sitzt Mago mit dem letzten Rest der karthagischen Macht auf der Insel Gades fest. Bei ihm ist Masinissa mit seinen Numidiern. Eines Tages klagt der junge Fürst, dass seine Pferde auf der engen Insel zugrunde gehen, und bittet, mit ihnen auf dem Festland plündern zu dürfen. Mago erlaubt es.",
+      "spoken": "Währenddessen sitzt Mago mit dem letzten Rest der karthagischen Macht auf der Insel Gades fest. Bei ihm ist Masinissa mit seinen Numidiern. Eines Tages klagt der junge Fürst, dass seine Pferde auf der engen Insel zugrunde gehen, und bittet, mit ihnen auf dem Festland plündern zu dürfen. Mago erlaubt es.",
+      "seconds": 15.261
+    },
+    {
+      "id": "gades-treffen",
+      "text": "Die Pferde sind nur ein Vorwand. Irgendwo auf dem Festland trifft Masinissa heimlich den Mann, gegen den er bei Ilipa gekämpft hat. Er dankt Scipio dafür, dass der ihm nach der Schlacht von Baecula den gefangenen Neffen zurückgeschickt hat, und bietet ihm seine Hilfe an. Wenn Rom diesen Feldherrn nach Afrika schickt, sagt er, dann hat Karthago nicht mehr lange zu leben.",
+      "spoken": "Die Pferde sind nur ein Vorwand. Irgendwo auf dem Festland trifft Masinissa heimlich den Mann, gegen den er bei Ilipa gekämpft hat. Er dankt Scipio dafür, dass der ihm nach der Schlacht von Baecula den gefangenen Neffen zurückgeschickt hat, und bietet ihm seine Hilfe an. Wenn Rom diesen Feldherrn nach Afrika schickt, sagt er, dann hat Karthago nicht mehr lange zu leben.",
+      "seconds": 17.295
+    },
+    {
+      "id": "gades-zurueck",
+      "text": "Warum er die Seite wechselt, war damals nicht leicht zu erkennen. Vorläufig soll es auch niemand merken, denn Masinissa plündert zum Schein noch ein paar Felder und kehrt zu Mago zurück.",
+      "spoken": "Warum er die Seite wechselt, war damals nicht leicht zu erkennen. Vorläufig soll es auch niemand merken, denn Masinissa plündert zum Schein noch ein paar Felder und kehrt zu Mago zurück.",
+      "seconds": 8.288
+    },
+    {
+      "id": "gades-befehl",
+      "text": "Mago hat Spanien inzwischen aufgegeben. Aus Karthago kommt der Befehl, mit der Flotte nach Italien zu fahren, dort Gallier und Ligurer anzuwerben und seinem Bruder Hannibal zu helfen. Um das zu bezahlen, plündert er in Gades die Stadtkasse und sogar die Tempel und nimmt auch den Bürgern ihr Gold und Silber ab.",
+      "spoken": "Mago hat Spanien inzwischen aufgegeben. Aus Karthago kommt der Befehl, mit der Flotte nach Italien zu fahren, dort Gallier und Ligurer anzuwerben und seinem Bruder Hannibal zu helfen. Um das zu bezahlen, plündert er in Gades die Stadtkasse und sogar die Tempel und nimmt auch den Bürgern ihr Gold und Silber ab.",
+      "seconds": 15.452
+    },
+    {
+      "id": "gades-mauer",
+      "text": "Unterwegs versucht er noch, Neukarthago im Handstreich zu nehmen, nachts und an derselben Stelle der Mauer, über die einst Scipio in die Stadt kam. Aber die Römer sind gewarnt und warten schon hinter dem Tor. Viele seiner Männer ertrinken, als sie im Dunkeln zu den Schiffen zurückschwimmen.",
+      "spoken": "Unterwegs versucht er noch, Neukarthago im Handstreich zu nehmen, nachts und an derselben Stelle der Mauer, über die einst Scipio in die Stadt kam. Aber die Römer sind gewarnt und warten schon hinter dem Tor. Viele seiner Männer ertrinken, als sie im Dunkeln zu den Schiffen zurückschwimmen.",
+      "seconds": 13.781
+    },
+    {
+      "id": "gades-kreuz",
+      "text": "Als er nach Gades zurückkehrt, ist auch dieses Tor geschlossen. Mago lockt die obersten Beamten der Stadt zu einem Gespräch heraus und lässt sie auspeitschen und kreuzigen. Dann segelt er davon, und kaum ist er fort, ergibt sich Gades den Römern.",
+      "spoken": "Als er nach Gades zurückkehrt, ist auch dieses Tor geschlossen. Mago lockt die obersten Beamten der Stadt zu einem Gespräch heraus und lässt sie auspeitschen und kreuzigen. Dann segelt er davon, und kaum ist er fort, ergibt sich Gades den Römern.",
+      "seconds": 12.466
+    },
+    {
+      "id": "ende-spanien",
+      "text": "Mit Hannibals Vater hat die Herrschaft seiner Familie in Spanien begonnen, von hier ist Hannibal selbst nach Italien aufgebrochen. Jetzt, im vierzehnten Jahr des Krieges, gehört den Karthagern dort nichts mehr.",
+      "spoken": "Mit Hannibals Vater hat die Herrschaft seiner Familie in Spanien begonnen, von hier ist Hannibal selbst nach Italien aufgebrochen. Jetzt, im vierzehnten Jahr des Krieges, gehört den Karthagern dort nichts mehr.",
+      "seconds": 9.671
+    },
+    {
+      "id": "ende-rom",
+      "text": "Scipio kommt nach Rom zurück, und sein Ruhm eilt ihm voraus. Einen Triumphzug bekommt er nicht, weil er noch nie ein hohes Amt hatte. Aber zur Wahl der Konsuln strömen mehr Menschen als zu jeder anderen in diesem Krieg. Sie wollen ihn auch sehen, und sie wählen ihn, obwohl er noch so jung ist.",
+      "spoken": "Scipio kommt nach Rom zurück, und sein Ruhm eilt ihm voraus. Einen Triumphzug bekommt er nicht, weil er noch nie ein hohes Amt hatte. Aber zur Wahl der Konsuln strömen mehr Menschen als zu jeder anderen in diesem Krieg. Sie wollen ihn auch sehen, und sie wählen ihn, obwohl er noch so jung ist.",
+      "seconds": 13.804
+    },
+    {
+      "id": "ende-afrika",
+      "text": "Das Volk erwartet, dass er den Krieg nach Afrika trägt und dort beendet. Doch noch steht Hannibal in Italien, und im Senat sitzt ein alter Mann, der ihn einst am Sieg gehindert hat. Fabius, der Zauderer, hält Scipios Plan für überstürzt und gefährlich.",
+      "spoken": "Das Volk erwartet, dass er den Krieg nach Afrika trägt und dort beendet. Doch noch steht Hannibal in Italien, und im Senat sitzt ein alter Mann, der ihn einst am Sieg gehindert hat. Fabius, der Zauderer, hält Scipios Plan für überstürzt und gefährlich.",
+      "seconds": 13.412
+    }
+  ]
+}

@@ -1,0 +1,496 @@
+{
+  "title": "Zama: nach den zehn Regeln",
+  "language": "de",
+  "beats": [
+    {
+      "id": "auftakt-stille",
+      "text": "Zwei Männer gehen zwischen zwei Heeren aufeinander zu. Ihre Reiter haben sie zurückgelassen, jeder hat nur einen Dolmetscher bei sich. Der eine ist Hannibal, der andere Scipio, und seit fast siebzehn Jahren führen ihre Städte Krieg. Dann stehen sie voreinander, und eine Weile sagt keiner ein Wort.",
+      "see": "A bare plain seen from above, two groups of horsemen far apart; four small figures walk to the middle and stop, a few paces between them",
+      "facts": [
+        "generals-silent-before-each-other",
+        "generals-meet",
+        "polybius-seventeen-years-together"
+      ]
+    },
+    {
+      "id": "auftakt-einsatz",
+      "text": "Hinter jedem von ihnen lagert ein Heer, und morgen kämpfen die einen um ihr Überleben und die anderen um die Herrschaft über die Welt. Hannibal bricht das Schweigen, denn er ist gekommen, um diese Schlacht zu verhindern.",
+      "see": "The camera climbs: two camps on two hills, smoke from the fires; it comes down again as the older man begins to speak",
+      "facts": [
+        "generals-silent-before-each-other",
+        "generals-meet",
+        "hannibal-offers-what-the-war-was-about",
+        "polybius-lanes-for-the-elephants"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge achtundzwanzig: Zama.",
+      "see": "The title over the plain between the two camps",
+      "facts": [
+        "generals-meet",
+        "hannibal-camps-near-zama"
+      ]
+    },
+    {
+      "id": "bruch-sturm",
+      "text": "Sieben oder acht Monate zuvor hatte noch eine Waffenruhe gegolten. Zweihundert römische Frachter waren mit Verpflegung für Scipios Heer unterwegs, als der Wind umschlug und sie auseinandertrieb. Die meisten strandeten an einer Insel vor Karthago, andere direkt gegenüber der Stadt, und die Mannschaften ließen sie im Stich.",
+      "see": "Fat transports scatter in a south-west gale; at first light they lie on a beach, sails torn, in full view of the walls of a huge city",
+      "facts": [
+        "livy-storm-drives-grain-ships-to-carthage",
+        "hoyos-zama-in-autumn-202"
+      ]
+    },
+    {
+      "id": "bruch-volk",
+      "text": "In Karthago hungerte man, und dort draußen lagen Schiffe voller Lebensmittel. Die Menschen liefen auf dem Marktplatz zusammen und schrien vor dem Rathaus, dass man sich so eine Beute nicht entgehen lassen darf. Einige erinnerten an die Waffenruhe, aber am Ende fuhren fünfzig Schiffe hinaus und schleppten die Frachter in den Hafen.",
+      "see": "A crowd in front of a council house, arms pointing to the sea; one old man holds up a treaty tablet; warships tow transports into the harbour",
+      "facts": [
+        "livy-storm-drives-grain-ships-to-carthage",
+        "hoyos-zama-in-autumn-202"
+      ]
+    },
+    {
+      "id": "bruch-gesandte",
+      "text": "Scipio schickt drei Gesandte, doch eine Antwort bekommen sie nicht. Auf dem Rückweg, das römische Lager ist schon zu sehen, greifen drei karthagische Kriegsschiffe das Schiff der Gesandten an. Die Römer rudern es mit voller Kraft auf den Strand, und die Gesandten kommen mit dem Leben davon.",
+      "see": "A single quinquereme rows along a coast; three smaller warships dart out from behind a cape; oars whip, the bow drives up onto the sand",
+      "facts": [
+        "carthage-attacks-scipios-envoys",
+        "polybius-carthage-trusts-in-hannibal-again"
+      ]
+    },
+    {
+      "id": "bruch-hoffnung",
+      "text": "Einen Grund für diesen Mut gibt es. Die meisten Mächtigen der Stadt finden den Frieden zu hart, und vor allem haben sie wieder Hoffnung. Hannibal steht mit seinem Heer im Land, und sie glauben, dass sie mit ihm noch gewinnen können.",
+      "see": "Council benches; a finger on the map slides from Carthage south along the coast to a camp at Adrumetum",
+      "facts": [
+        "polybius-carthage-trusts-in-hannibal-again",
+        "carthage-attacks-scipios-envoys"
+      ]
+    },
+    {
+      "id": "bruch-antwort",
+      "text": "Scipio bekommt eine Gelegenheit zur Rache geschenkt. Ausgerechnet jetzt kehren Karthagos eigene Gesandte aus Rom zurück, und ihr Schiff legt im römischen Hafen an. Sie rechnen mit dem Schlimmsten, doch Scipio lässt sie höflich nach Hause bringen, denn für ihn zählt nicht, was Karthago verdient hat, sondern was sich für Römer gehört.",
+      "see": "Frightened men in long robes on a Roman quay; soldiers step aside; an officer hands them back into their boat",
+      "facts": [
+        "polybius-scipio-sends-the-envoys-home"
+      ]
+    },
+    {
+      "id": "bruch-staedte",
+      "text": "Mit Karthagos Land hat er keine Nachsicht, er zieht von Stadt zu Stadt, und auch wer sich ergeben will, wird nicht mehr verschont. Er nimmt jede mit Gewalt und verkauft die Einwohner in die Sklaverei. Vielleicht will er damit auch den Mann herauslocken, der bisher nur zusieht.",
+      "see": "Campaign map: the fertile valley inland of Carthage; one town after another goes dark; columns of people in ropes on the road",
+      "facts": [
+        "polybius-scipio-takes-no-more-surrenders",
+        "polybius-hannibal-will-choose-the-time",
+        "hoyos-zama-in-autumn-202"
+      ]
+    },
+    {
+      "id": "reiter-frage",
+      "text": "Hannibal wartet bei Hadrumetum, und ihm fehlen Reiter. Bei Cannae waren sie es, die den Römern in den Rücken fielen. Seine Pferde aber soll er in Italien getötet haben, und solange er keine neuen hat, ist er gegen Scipio im Nachteil.",
+      "see": "Hannibal's camp by the sea; recruits drill; at the horse lines most posts stand empty; messengers from the city wait at his tent",
+      "facts": [
+        "polybius-tychaeus-joins-hannibal",
+        "polybius-hannibal-will-choose-the-time",
+        "hasdrubal-turns-on-the-rear",
+        "hoyos-temple-massacre-doubtful"
+      ]
+    },
+    {
+      "id": "reiter-absage",
+      "text": "Sie flehen ihn an, endlich eine Schlacht zu schlagen, bevor ihr ganzes Land verwüstet ist, und er lässt ihnen ausrichten, dass sie sich um andere Dinge kümmern sollen. Den Zeitpunkt für den Kampf sucht er selbst aus.",
+      "see": "The messengers bow and talk; he signs something without looking up; they ride back past a burning farm",
+      "facts": [
+        "polybius-hannibal-will-choose-the-time"
+      ]
+    },
+    {
+      "id": "reiter-tychaeus",
+      "text": "Stattdessen wendet er sich an einen numidischen Fürsten namens Tychaeus, einen Freund des Syphax. Dessen Reiter gelten als die besten in Afrika. Wenn die Römer gewinnen, warnt er ihn, dann wird Masinissa keinen anderen Fürsten neben sich dulden, und dann ist auch Tychaeus in Lebensgefahr. Das wirkt, und Tychaeus kommt mit zweitausend Mann.",
+      "see": "A letter crosses the map to the south-west; a chief reads, looks at his sons; two thousand horsemen ride toward the coast",
+      "facts": [
+        "polybius-tychaeus-joins-hannibal"
+      ]
+    },
+    {
+      "id": "reiter-luecke",
+      "text": "Und Scipio hat zur selben Zeit fast dieselbe Sorge. Masinissa ist nicht bei ihm, sondern unterwirft gerade das Reich des Syphax. Einen Boten nach dem anderen schickt Scipio zu ihm. Er steht tief im Land des Feindes und wartet auf seine Reiter.",
+      "see": "Campaign map: the Roman camp inland, alone; dotted lines of messengers run west; far away the banner of Masinissa still moves the wrong way",
+      "facts": [
+        "polybius-scipio-takes-no-more-surrenders",
+        "masinissa-arrival-disputed",
+        "hoyos-hannibal-waited-too-long"
+      ]
+    },
+    {
+      "id": "reiter-verpasst",
+      "text": "Wenn Hannibal in diesen Tagen angegriffen hätte, wäre eine Katastrophe für die Römer viel wahrscheinlicher gewesen. Doch er wartet noch, und im Herbst bricht er dann auf und lagert bei Zama, fünf Tagesmärsche von Karthago entfernt.",
+      "see": "The map without the messenger lines, as each side sees it: large blank areas; then Hannibal's banner starts to move west",
+      "facts": [
+        "hoyos-hannibal-waited-too-long",
+        "hannibal-camps-near-zama",
+        "hoyos-zama-in-autumn-202",
+        "polybius-hannibal-will-choose-the-time"
+      ]
+    },
+    {
+      "id": "spaeher-fang",
+      "text": "Von dort schickt er Späher los, die herausfinden sollen, wo die Römer stehen und wie stark sie sind. Sie werden gefangen und vor Scipio geführt, und auf Spione wartet gewöhnlich eine Strafe.",
+      "see": "Night; three men in dark cloaks in the grass; a hand on a shoulder; torches; they kneel before a table with a map",
+      "facts": [
+        "spies-shown-round-scipios-camp",
+        "spies-shown-round-scipios-camp"
+      ]
+    },
+    {
+      "id": "spaeher-rundgang",
+      "text": "Scipio aber lässt einen Offizier kommen, der ihnen das ganze Lager zeigen soll. Danach fragt er sie, ob sie auch alles gesehen haben. Er gibt ihnen Proviant und eine Begleitung und schickt sie zu Hannibal zurück, dem sie nichts verschweigen sollen.",
+      "see": "The spies walk down the camp street beside an officer who points left and right; tents, mules, a small horse line; a packed lunch and an open gate",
+      "facts": [
+        "spies-shown-round-scipios-camp"
+      ]
+    },
+    {
+      "id": "spaeher-trick",
+      "text": "Das sieht aus wie der Hochmut eines Mannes, der sich seiner Sache sicher ist, aber wahrscheinlich steckt mehr dahinter. Bei Polybius können die Späher noch keine numidischen Reiter gesehen haben. Erst kurz danach reitet Masinissa ins Lager, mit viertausend Reitern und sechstausend Mann zu Fuß.",
+      "see": "The spies report to Hannibal and hold up few fingers for the horse; cut: dust in the west; an endless line of riders enters the Roman gate",
+      "facts": [
+        "spies-tour-perhaps-a-trick",
+        "masinissa-arrival-disputed",
+        "spies-shown-round-scipios-camp"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "spaeher-livius",
+      "text": "Livius erzählt es umgekehrt, denn bei ihm ist Masinissa gerade angekommen, und die Späher bringen genau diese schlechte Nachricht mit. In beiden Fassungen aber bittet Hannibal danach um ein Treffen. Bei Polybius tut er es, weil er den Mann sehen möchte, der so etwas wagt.",
+      "see": "The same scene again, with riders already at the lines; Hannibal listens, waves the others out, and sends for a herald",
+      "facts": [
+        "masinissa-arrival-disputed",
+        "spies-shown-round-scipios-camp",
+        "hannibal-asks-to-parley"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "treffen-alter",
+      "text": "So stehen sie nun voreinander. Hannibal hat in Italien ein Auge verloren, und Scipio ist jünger als er, und als er zum ersten Mal gegen dieses Heer in den Kampf ritt, war er achtzehn. Damals soll er seinem verwundeten Vater das Leben gerettet haben.",
+      "see": "The two faces, one scarred and grey at the temples, one smooth; between them for a moment a riverbank, a boy on a horse, a fallen consul",
+      "facts": [
+        "son-saves-father",
+        "generals-silent-before-each-other",
+        "hannibal-loses-an-eye",
+        "livy-scipio-old-enough"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "treffen-glueck",
+      "text": "Hannibal spricht vom Glück, denn er selbst, sagt er, ist der Hannibal, der nach Cannae fast ganz Italien besaß und vor den Mauern Roms überlegte, was er mit der Stadt machen soll. Und nun steht er in Afrika und verhandelt darüber, ob seine eigene Stadt weiterleben darf. Scipio ist jung, und ihn hat das Glück noch nie verlassen, und gerade das macht Hannibal Sorgen.",
+      "see": "As he speaks, the plain shows his memories: smoke at Cannae, the walls of Rome in the evening; then again only grass and one listener",
+      "facts": [
+        "hannibal-offers-what-the-war-was-about",
+        "hannibal-offers-what-the-war-was-about"
+      ]
+    },
+    {
+      "id": "treffen-angebot",
+      "text": "Dann macht er sein Angebot. Rom soll Sizilien, Sardinien, Spanien und alle Inseln zwischen Italien und Afrika behalten. Es ist alles, worum die beiden Städte je gekämpft haben, denn der Verlust von Sizilien und Sardinien hat schon seinen Vater gequält, und diesen Krieg hat Hannibal selbst begonnen.",
+      "see": "On the map the islands and Spain are pushed one by one across the board to the Roman side; an altar flame flickers over Sardinia",
+      "facts": [
+        "hannibal-offers-what-the-war-was-about",
+        "livy-hamilcar-galled-by-sicily-and-sardinia",
+        "livy-saguntum-taken"
+      ]
+    },
+    {
+      "id": "treffen-antwort",
+      "text": "Scipio antwortet, dass dieses Angebot nichts Neues enthält. Bevor die Römer in Afrika landeten, hätte man darüber reden können. Seitdem hat Karthago um Frieden gebeten, ihn bekommen und gebrochen, und dafür wird es nicht auch noch mit leichteren Bedingungen belohnt. Entweder liefern sie sich Rom aus, ohne jede Bedingung, oder sie müssen ihn schlagen.",
+      "see": "Scipio shakes his head; behind him the towed grain ships and the envoys' beached vessel; he points once to the ground between them",
+      "facts": [
+        "polybius-scipio-submit-or-win"
+      ]
+    },
+    {
+      "id": "treffen-preis",
+      "text": "Es ist gut möglich, dass Scipio den Frieden hier und ohne einen einzigen Toten hätte haben können. Was Karthago am Ende unterschreiben wird, enthält im Kern dasselbe Angebot. Doch er hat jetzt Masinissas Reiter, und er will die Entscheidung. Die beiden drehen sich um und gehen zurück, jeder zu seinem Heer.",
+      "see": "The two figures walk apart, their shadows long; in each camp heads turn, waiting for a sign",
+      "facts": [
+        "hoyos-peace-without-the-battle",
+        "polybius-scipio-submit-or-win",
+        "generals-meet",
+        "masinissa-arrival-disputed"
+      ]
+    },
+    {
+      "id": "plan-reihen",
+      "text": "Am nächsten Morgen bei Tagesanbruch führen beide ihre Männer hinaus. Hannibal steht vor einer Aufgabe, die er noch nie hatte. Der Gegner hat die besseren Reiter, also kann er ihn nicht umfassen wie bei Cannae. Er muss mitten hindurch, und dafür nimmt er sich zum ersten Mal ein Beispiel an den Römern. Er stellt sein Heer in drei Linien hintereinander auf.",
+      "see": "Dawn; two armies pour out; a ghost of the encirclement at Cannae appears over the field and dissolves; three long lines form one behind the other",
+      "facts": [
+        "goldsworthy-hannibal-fights-the-roman-way",
+        "goldsworthy-size-of-the-armies-at-zama",
+        "polybius-lanes-for-the-elephants"
+      ]
+    },
+    {
+      "id": "plan-elefanten",
+      "text": "Ganz vorn stehen Elefanten, mehr als achtzig, und so viele hat er noch in keiner Schlacht gehabt. Sie sollen ein Loch in die Legionen reißen, durch das alle anderen folgen können.",
+      "see": "A grey wall of animals from edge to edge; behind them a tiny flashback of thirty-seven on a snowy pass",
+      "facts": [
+        "polybius-hannibals-order-at-zama",
+        "elephants-thirty-seven",
+        "goldsworthy-hannibal-fights-the-roman-way",
+        "livy-booty-of-zama",
+        "elephants-kept-them-off"
+      ]
+    },
+    {
+      "id": "plan-linien",
+      "text": "Dahinter kommen zwölftausend Söldner, Ligurer, Kelten, Mauren und Schleuderer von den Balearen, wohl die Reste von Magos Heer. Die zweite Linie bilden Libyer und Bürger aus Karthago, die selten in einer Schlacht stehen. Diese beiden Linien sollen die Römer müde machen. Ungefähr zweihundert Meter dahinter wartet die dritte, und das sind die Männer aus Italien.",
+      "see": "The camera glides back over the lines: torn cloaks and long swords, then new shields and nervous faces, then a wide gap, then still ranks in Roman armour",
+      "facts": [
+        "polybius-hannibals-order-at-zama",
+        "goldsworthy-three-armies-in-one",
+        "goldsworthy-size-of-the-armies-at-zama",
+        "polybius-does-not-blame-hannibal",
+        "goldsworthy-size-of-the-armies-at-zama"
+      ]
+    },
+    {
+      "id": "plan-reden",
+      "text": "Es sind eigentlich drei Heere, und es war keine Zeit, eines daraus zu machen. Jedes Volk hört etwas anderes, die Kelten vom Hass auf Rom, die Ligurer von den fetten Äckern Italiens, die Karthager von ihren Frauen und Kindern. Zu seinen Veteranen geht Hannibal selbst.",
+      "see": "Interpreters shout along the front; hands describe fields, a city, children; behind, one man walks alone along silent ranks",
+      "facts": [
+        "goldsworthy-three-armies-in-one",
+        "livy-each-people-its-own-reason",
+        "polybius-seventeen-years-together"
+      ]
+    },
+    {
+      "id": "plan-veteranen",
+      "text": "Siebzehn Jahre sind sie zusammen, sagt er ihnen. Sie sollen an die Trebia denken, an Flaminius in Etrurien und an Cannae. Was dort drüben steht, sind die Söhne derer, die sie geschlagen haben, oder deren Reste. Und damit hat er sogar recht.",
+      "see": "Weathered faces; over each a flicker: a freezing river, a lake in fog, a dusty plain; he points across to the Roman line",
+      "facts": [
+        "polybius-seventeen-years-together",
+        "polybius-seventeen-years-together",
+        "livy-men-of-cannae-go-to-africa"
+      ]
+    },
+    {
+      "id": "plan-cannae",
+      "text": "Denn dort drüben stehen tatsächlich Männer von Cannae. Rom hatte sie nach der Niederlage zur Strafe nach Sizilien verbannt, und sie hatten darum gebeten, wieder kämpfen zu dürfen. Scipio hat sie mitgenommen, und nun können sie ihre Schande tilgen.",
+      "see": "The Roman line; old soldiers in the rear ranks, grey as the men opposite; one pulls his helmet strap tight; the camera cuts from face to face across the field",
+      "facts": [
+        "livy-men-of-cannae-go-to-africa",
+        "livy-cannae-men-ask-to-fight"
+      ]
+    },
+    {
+      "id": "plan-gassen",
+      "text": "Scipio schaut auf die Elefanten und ändert eine einzige Sache. Sonst stehen die Abteilungen der Römer versetzt wie die Felder eines Schachbretts, sodass die hinteren die Lücken der vorderen decken. Heute stellt er sie genau hintereinander, und quer durch sein ganzes Heer laufen nun gerade Gassen. Vorn füllt er sie mit leichten Truppen, vielleicht auch, damit der Feind sie nicht zu früh bemerkt.",
+      "see": "From above: the chequerboard of maniples slides sideways until the gaps line up; light men run into the mouths of the lanes and close them like curtains",
+      "facts": [
+        "polybius-lanes-for-the-elephants",
+        "goldsworthy-size-of-the-armies-at-zama"
+      ]
+    },
+    {
+      "id": "plan-reiter",
+      "text": "Auf die Flügel stellt er seinen Trumpf, denn links steht Laelius mit den Reitern aus Italien und rechts Masinissa mit den Numidiern. Hannibals zweitausend Reiter des Tychaeus haben Landsleute gegenüber, die doppelt so viele sind.",
+      "see": "The two wings light up; on the right, riders without bridles face riders without bridles",
+      "facts": [
+        "polybius-lanes-for-the-elephants",
+        "polybius-tychaeus-joins-hannibal",
+        "masinissa-arrival-disputed",
+        "polybius-hannibals-order-at-zama"
+      ]
+    },
+    {
+      "id": "zama-laerm",
+      "text": "Dann blasen auf beiden Seiten die Trompeten, und die Männer brüllen los. Es ist der Augenblick, für den Hannibal die Elefanten geholt hat, und schon geht er schief. Die meisten Tiere sind wohl erst vor Kurzem gefangen worden und kaum abgerichtet. Der Lärm macht ihnen Angst.",
+      "see": "Horns lift, mouths open; along the grey wall ears spread, trunks go up; a few animals start before any signal",
+      "facts": [
+        "goldsworthy-elephants-charged-too-early",
+        "zama-elephants-turn",
+        "polybius-elephants-run-down-the-lanes"
+      ]
+    },
+    {
+      "id": "zama-links",
+      "text": "Einige machen auf der Stelle kehrt und brechen in Hannibals eigene Numidier ein. Masinissa sieht es und reitet sofort hinterher, und schon ist der linke Flügel leer.",
+      "see": "Elephants swing round and plough through their own horsemen; Masinissa's arm goes down; his riders pour into the gap",
+      "facts": [
+        "zama-elephants-turn",
+        "polybius-hannibal-loses-his-cavalry",
+        "polybius-tychaeus-joins-hannibal"
+      ]
+    },
+    {
+      "id": "zama-gassen",
+      "text": "Die übrigen rennen auf die Legionen zu. Die leichten Truppen werfen ihre Speere, und viele dieser Männer werden verletzt oder getötet. Dann laufen sie zurück oder springen zur Seite, und vor den Elefanten öffnen sich auf einmal breite Wege. Die meisten Tiere stürmen durch die Gassen, ohne die Linie zu zerreißen.",
+      "see": "The light troops scatter, the curtains open; the great bodies funnel into the lanes between walls of shields, spears from both sides, and run out into empty land behind",
+      "facts": [
+        "polybius-elephants-run-down-the-lanes",
+        "polybius-lanes-for-the-elephants",
+        "goldsworthy-elephants-charged-too-early"
+      ]
+    },
+    {
+      "id": "zama-rechts",
+      "text": "Andere brechen nach der Seite aus, werden von Wurfspeeren empfangen und verschwinden vom Feld. Mitten in diesem Durcheinander greift Laelius an, und auch Hannibals rechter Flügel flieht. Die Schlacht hat kaum begonnen, und er hat weder Elefanten noch Reiter. Aber auch die Römer haben jetzt keine Reiter mehr.",
+      "see": "Both wings empty; two clouds of dust race away over the horizon, hunters and hunted; the infantry stands alone on a suddenly quiet field",
+      "facts": [
+        "polybius-elephants-run-down-the-lanes",
+        "polybius-hannibal-loses-his-cavalry"
+      ]
+    },
+    {
+      "id": "zama-abwesend",
+      "text": "Denn Laelius und Masinissa jagen den Fliehenden nach, immer weiter vom Feld weg. Vielleicht hat Hannibal seine Reiter sogar dafür geopfert, das glauben manche, und andere halten es für Unsinn. So oder so hat er jetzt Zeit gewonnen. Noch ist der Sieg möglich, solange die Reiter fortbleiben.",
+      "see": "The camera follows the dust clouds until they are specks, turns back; an hourglass feeling: the sun, the still third line, the two fronts closing",
+      "facts": [
+        "cavalry-sacrificed-on-purpose-disputed",
+        "polybius-hannibal-loses-his-cavalry"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "zama-soeldner",
+      "text": "Die Söldner kämpfen gut, denn sie sind schneller und verwegener als die Legionäre, und eine Zeit lang fügen sie ihnen viele Wunden zu. Doch die Römer rücken im geschlossenen Block nach, Reihe hinter Reihe. Die Söldner sehen sich nach der zweiten Linie um, die ihnen helfen müsste, aber die Karthager rühren sich nicht.",
+      "see": "Long swords against big shields; a Gaul glances over his shoulder; behind him a neat line of citizens stands and stares",
+      "facts": [
+        "polybius-mercenaries-turn-on-carthaginians"
+      ]
+    },
+    {
+      "id": "zama-verrat",
+      "text": "Da halten sie sich für verraten, und als sie zurückweichen, schlagen sie auf die Karthager ein. Die Bürger aus der Stadt müssen auf einmal gegen zwei Feinde kämpfen, gegen die Römer und gegen ihre eigenen Leute. Und nun, wo es um ihr Leben geht, kämpfen sie so wild, dass sie sogar die vorderste römische Linie durcheinanderbringen.",
+      "see": "Two waves crash into each other from the same side; citizens in new armour stab at men in torn cloaks, then at Roman shields; the Roman front ripples",
+      "facts": [
+        "polybius-mercenaries-turn-on-carthaginians",
+        "polybius-mercenaries-turn-on-carthaginians"
+      ]
+    },
+    {
+      "id": "zama-speere",
+      "text": "Es reicht nicht, denn die beiden ersten Linien lösen sich auf, und die Überlebenden laufen auf die Veteranen zu, um sich hinter ihnen zu retten. Hannibal lässt die Speere gegen die eigenen Leute senken, und die Flüchtenden müssen außen herum, auf die Flügel oder ins offene Land.",
+      "see": "A crowd of bleeding men runs at the still line; a command; spear points come down in one movement; the crowd splits left and right",
+      "facts": [
+        "polybius-spears-against-their-own",
+        "polybius-mercenaries-turn-on-carthaginians"
+      ]
+    },
+    {
+      "id": "zama-boden",
+      "text": "Zwischen den beiden Heeren liegt jetzt ein Streifen Erde, über den man kaum gehen kann. Er ist glatt vom Blut, die Toten liegen in Haufen, und überall dazwischen Waffen. Dahinter stehen Hannibals beste Männer, ausgeruht und in Reih und Glied. Genau dafür hat er sie aufgehoben, denn die Römer haben schon zwei Linien hinter sich.",
+      "see": "A slow pass along the strip of dead; on the far side the third line, clean and motionless; on this side Romans running in small groups after fugitives",
+      "facts": [
+        "polybius-scipio-reforms-in-the-battle",
+        "polybius-hannibals-order-at-zama",
+        "polybius-does-not-blame-hannibal"
+      ]
+    },
+    {
+      "id": "zama-ordnung",
+      "text": "Doch mitten in der Schlacht lässt Scipio zum Halten blasen. Er ruft seine vordere Linie von der Verfolgung zurück, lässt die Verwundeten nach hinten tragen und führt die zweite und dritte Linie zwischen den Leichen hindurch nach vorn, links und rechts neben die erste. Aus drei Linien wird eine einzige.",
+      "see": "A bugle; scattered men trot back and dress their ranks; from behind, two columns pick their way through the dead and unfold on both sides into one long line",
+      "facts": [
+        "polybius-scipio-reforms-in-the-battle"
+      ]
+    },
+    {
+      "id": "zama-warum",
+      "text": "Hannibal hätte jetzt vielleicht seine Veteranen nach den Seiten führen und den Römern in die Flanke fallen können. Dass er es nicht versucht, ist überraschend. Er lässt seine Männer stehen und wartet, bis der Feind bereit ist.",
+      "see": "Two thin arrows sketch themselves out to the Roman flanks and fade; the third line has not moved",
+      "facts": [
+        "hoyos-a-chance-hannibal-missed",
+        "polybius-hannibals-order-at-zama"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "zama-letzte",
+      "text": "Dann gehen sie aufeinander los. Auf der einen Seite stehen Sieger von Cannae, und auf der anderen sind Männer dabei, die dort besiegt wurden. Beide Heere sind ungefähr gleich groß, gleich bewaffnet und gleich entschlossen. Lange bewegt sich die Linie weder vor noch zurück. Die Männer fallen, wo sie stehen, und keiner macht einen Schritt nach hinten.",
+      "see": "Two identical lines of Roman shields lock; close: grey beards on both sides; from above the seam between them hardly moves while it darkens",
+      "facts": [
+        "cavalry-returns-at-zama",
+        "livy-men-of-cannae-go-to-africa",
+        "goldsworthy-hannibal-fights-the-roman-way",
+        "goldsworthy-hannibal-fights-the-roman-way"
+      ]
+    },
+    {
+      "id": "zama-staub",
+      "text": "Irgendwo dort draußen reiten Laelius und Masinissa. An ihnen hängt jetzt alles, und genau im richtigen Augenblick kommen sie zurück.",
+      "see": "The fight from Hannibal's rear; the noise drops away; on the flat horizon a brown smear grows from two sides",
+      "facts": [
+        "cavalry-returns-at-zama",
+        "polybius-hannibal-loses-his-cavalry"
+      ]
+    },
+    {
+      "id": "zama-ruecken",
+      "text": "Die Reiter fallen den Veteranen in den Rücken. Genau so hat es Hannibal bei Cannae gemacht, als seine Reiterei die Römer von hinten angriff. Und Männer, denen er das angetan hat, stehen jetzt auf der anderen Seite. Das Land ist flach, nirgends kann man sich retten, und die meisten sterben in ihren Reihen.",
+      "see": "The picture of Cannae from above, the ring closing, laid for two seconds over Zama; then the ring closes here, with the colours exchanged",
+      "facts": [
+        "cavalry-returns-at-zama",
+        "hasdrubal-turns-on-the-rear",
+        "livy-men-of-cannae-go-to-africa"
+      ]
+    },
+    {
+      "id": "zama-ende",
+      "text": "An diesem Tag fallen mehr als zwanzigtausend von Hannibals Männern, und fast ebenso viele werden gefangen. Rom hat etwas mehr als fünfzehnhundert Tote, und von den achtzig Elefanten nimmt man ihm noch elf ab.",
+      "see": "Dusk over the plain; standards are piled in a heap; eleven elephants on ropes walk through the Roman camp",
+      "facts": [
+        "zama-losses",
+        "livy-booty-of-zama"
+      ]
+    },
+    {
+      "id": "danach-ort",
+      "text": "Wo genau das geschah, hat bis heute niemand herausgefunden. Irgendwo westlich von Zama muss es gewesen sein.",
+      "see": "The camera climbs from the plain; hills, more hills, all alike; the campaign map returns without a mark",
+      "facts": [
+        "goldsworthy-zama-battlefield-not-found",
+        "polybius-lanes-for-the-elephants"
+      ]
+    },
+    {
+      "id": "danach-ritt",
+      "text": "Hannibal entkommt mit ein paar Reitern und hält erst wieder an, als er an der Küste in Hadrumetum ist. Zum ersten Mal hat er eine große Schlacht verloren, und es war die einzige, die er auf keinen Fall verlieren durfte.",
+      "see": "A handful of horses through the night, one rider ahead of the others; behind them a red glow; dawn over a small harbour town",
+      "facts": [
+        "hannibal-escapes-to-adrumetum",
+        "polybius-does-not-blame-hannibal"
+      ]
+    },
+    {
+      "id": "danach-urteil",
+      "text": "Polybius macht ihm keinen Vorwurf, denn alles, was ein guter Feldherr tun kann, hat er getan. Manchmal kommt dem Tapferen der Zufall in die Quere, schreibt er, und manchmal trifft ein großer Mann auf einen noch größeren. So sei es Hannibal an diesem Tag gegangen.",
+      "see": "The empty plain again; two sets of footprints in the middle where the generals stood; wind goes over them",
+      "facts": [
+        "polybius-does-not-blame-hannibal"
+      ]
+    },
+    {
+      "id": "danach-vermina",
+      "text": "Zu spät kommt noch Hilfe, denn Vermina, der Sohn des Syphax, führt nach der Schlacht ein Heer aus Numidien heran. Die Römer kreisen es ein, und fünfzehntausend Mann sterben.",
+      "see": "Winter light; a column of horsemen comes over the hills too late; Roman cavalry closes in from every side",
+      "facts": [
+        "livy-vermina-comes-too-late"
+      ]
+    },
+    {
+      "id": "danach-karthago",
+      "text": "Zwischen Scipio und Karthago steht nun niemand mehr. In Scipios Kriegsrat würden viele die Stadt am liebsten dem Erdboden gleichmachen. Und Hannibal bekommt eine Nachricht aus dieser Stadt, die er seit seiner Kindheit nicht betreten hat. Man ruft ihn hinein.",
+      "see": "Roman officers around a model of the city, one hand flat above it; cut: a gate of Carthage opens; a man on a tired horse looks up at the walls",
+      "facts": [
+        "livy-why-carthage-is-spared",
+        "hannibal-escapes-to-adrumetum",
+        "cavalry-returns-at-zama"
+      ]
+    }
+  ]
+}

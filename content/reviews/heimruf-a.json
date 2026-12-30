@@ -1,0 +1,974 @@
+{
+  "script": "heimruf-a",
+  "hash": "4d055c93d7ee1600095db62ade582c7f663103a6a313f863913489af32f721cc",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "auftakt-boten",
+      "n": 1,
+      "text": "An der Südspitze Italiens stehen Gesandte aus Karthago vor Hannibal und richten ihm einen Befehl aus.",
+      "verdict": "supported",
+      "reason": "Livy 30.20 [1], [5] (Bruttium)"
+    },
+    {
+      "beat": "auftakt-boten",
+      "n": 2,
+      "text": "Er knirscht mit den Zähnen, er stöhnt, und beinahe kommen ihm die Tränen.",
+      "verdict": "supported",
+      "reason": "Livy 30.20 [1]"
+    },
+    {
+      "beat": "auftakt-boten",
+      "n": 3,
+      "text": "So erzählt man es sich später, und Livius schreibt es auf.",
+      "verdict": "supported",
+      "reason": "Livy 30.20 [1] (dicitur)"
+    },
+    {
+      "beat": "auftakt-boten",
+      "n": 4,
+      "text": "Die Männer haben ihm gesagt, dass er nach Hause kommen soll.",
+      "verdict": "supported",
+      "reason": "Livy 30.20 [2]"
+    },
+    {
+      "beat": "auftakt-frage",
+      "n": 1,
+      "text": "Kein römisches Heer hat ihn aus diesem Land vertreiben können, und nun soll ihn ein Beschluss seiner eigenen Stadt hinausbringen.",
+      "verdict": "supported",
+      "reason": "Livy 30.20 [3], Polybius 14.9"
+    },
+    {
+      "beat": "auftakt-frage",
+      "n": 2,
+      "text": "Doch in derselben Stadt hat man gerade um Frieden gebeten und ihm die Schuld an diesem Krieg gegeben.",
+      "verdict": "supported",
+      "reason": "Livy 30.16 [3]-[5]"
+    },
+    {
+      "beat": "auftakt-frage",
+      "n": 3,
+      "text": "So sind zwei Dinge zugleich unterwegs, der Friede und Hannibal.",
+      "verdict": "supported",
+      "reason": "Livy 30.16 [14]-[15], Polybius 14.10"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge siebenundzwanzig: Heimruf.",
+      "verdict": "supported",
+      "reason": "title only"
+    },
+    {
+      "beat": "uhren-knie",
+      "n": 1,
+      "text": "In Afrika liegen dreißig der angesehensten Männer Karthagos in Scipios Zelt auf dem Boden.",
+      "verdict": "supported",
+      "reason": "Livy 30.16 [3]-[4]"
+    },
+    {
+      "beat": "uhren-knie",
+      "n": 2,
+      "text": "Man hat ihnen den König Syphax genommen, dem sie beinahe mehr zutrauten als den eigenen Heeren, und seither wagt in der Stadt niemand mehr vom Krieg zu reden.",
+      "verdict": "supported",
+      "reason": "Livy 30.16 [2]-[3]"
+    },
+    {
+      "beat": "uhren-knie",
+      "n": 3,
+      "text": "Sie leugnen die Schuld nicht, aber angefangen, sagen sie, haben Hannibal und seine Anhänger.",
+      "verdict": "supported",
+      "reason": "Livy 30.16 [5]"
+    },
+    {
+      "beat": "uhren-bedingungen",
+      "n": 1,
+      "text": "Scipio sagt ihnen, dass er wegen des Sieges gekommen ist und nicht wegen eines Vertrags.",
+      "verdict": "supported",
+      "reason": "Livy 30.16 [8]"
+    },
+    {
+      "beat": "uhren-bedingungen",
+      "n": 2,
+      "text": "Aber er nennt seinen Preis, und Karthago soll alle Gefangenen und Überläufer herausgeben und seine Heere aus Italien und Gallien abziehen.",
+      "verdict": "supported",
+      "reason": "Livy 30.16 [9]-[10]"
+    },
+    {
+      "beat": "uhren-bedingungen",
+      "n": 3,
+      "text": "Es soll auf Spanien und die Inseln verzichten und bis auf zwanzig alle Kriegsschiffe abliefern.",
+      "verdict": "supported",
+      "reason": "Livy 30.16 [10]-[11]"
+    },
+    {
+      "beat": "uhren-bedingungen",
+      "n": 4,
+      "text": "Dazu kommen große Mengen Getreide und eine große Summe Geld.",
+      "verdict": "supported",
+      "reason": "Livy 30.16 [11]-[12]"
+    },
+    {
+      "beat": "uhren-spiel",
+      "n": 1,
+      "text": "Drei Tage haben sie Zeit, um darüber nachzudenken, und sie nehmen alles an.",
+      "verdict": "supported",
+      "reason": "Livy 30.16 [13]-[14]"
+    },
+    {
+      "beat": "uhren-spiel",
+      "n": 2,
+      "text": "Bei Livius ist das nur ein Spiel, denn sie wollen Zeit gewinnen, bis Hannibal mit seinem Heer in Afrika steht.",
+      "verdict": "supported",
+      "reason": "Livy 30.16 [14]"
+    },
+    {
+      "beat": "uhren-spiel",
+      "n": 3,
+      "text": "Vielleicht wollten manche den Frieden auch wirklich, denn schon bevor Hannibal nach Spanien ging, hatte er Gegner im Rat.",
+      "verdict": "supported",
+      "reason": "Marked guess, Livy 21.3 [3]-[6], 21.4 [1]"
+    },
+    {
+      "beat": "uhren-lauf",
+      "n": 1,
+      "text": "Damit laufen zwei Uhren.",
+      "verdict": "supported",
+      "reason": "Transition, Livy 30.16 [14]-[15]"
+    },
+    {
+      "beat": "uhren-lauf",
+      "n": 2,
+      "text": "Karthagos Gesandte reisen nach Rom, wo der Senat und das Volk dem Vertrag zustimmen müssen.",
+      "verdict": "supported",
+      "reason": "Livy 30.16 [13]-[15], Hoyos c14.4"
+    },
+    {
+      "beat": "uhren-lauf",
+      "n": 3,
+      "text": "Und seit dem Frühsommer sind andere Gesandte mit dem Befehl zur Heimkehr unterwegs, die einen zu Hannibal und die anderen zu seinem Bruder.",
+      "verdict": "supported",
+      "reason": "Hoyos c14.4, Livy 30.19 [2]-[3]"
+    },
+    {
+      "beat": "uhren-lauf",
+      "n": 4,
+      "text": "Denn Hannibal ist nicht der Letzte seiner Familie in Italien.",
+      "verdict": "supported",
+      "reason": "Livy 30.19 [2]-[3]"
+    },
+    {
+      "beat": "mago-lage",
+      "n": 1,
+      "text": "Ganz im Norden, im Land der Insubrer, steht Hannibals Bruder Mago.",
+      "verdict": "supported",
+      "reason": "Livy 30.18 [1]"
+    },
+    {
+      "beat": "mago-lage",
+      "n": 2,
+      "text": "Bei Cannae hat er mit Hannibal in der Mitte gekämpft, und danach schüttete er in Karthago die goldenen Ringe der toten Römer auf den Boden.",
+      "verdict": "supported",
+      "reason": "Livy 22.46 [7], 23.12 [1]-[5]"
+    },
+    {
+      "beat": "mago-lage",
+      "n": 3,
+      "text": "Seine Verstärkung hat er nun beisammen, und es sind auch wieder Elefanten dabei.",
+      "verdict": "supported",
+      "reason": "Livy 29.4 [6], 28.46 [11], 30.18 [6]"
+    },
+    {
+      "beat": "mago-gegner",
+      "n": 1,
+      "text": "Sein Auftrag war, sich mit Hannibal zu vereinigen.",
+      "verdict": "supported",
+      "reason": "Livy 29.4 [6]"
+    },
+    {
+      "beat": "mago-gegner",
+      "n": 2,
+      "text": "Doch ihm gegenüber stehen vier Legionen unter zwei Feldherren, und lange kommt keine Seite voran.",
+      "verdict": "supported",
+      "reason": "Livy 30.18 [1]-[4]"
+    },
+    {
+      "beat": "mago-reiter",
+      "n": 1,
+      "text": "Die römischen Befehlshaber fürchten, dass der Feind mit jeder Stunde mutiger wird.",
+      "verdict": "supported",
+      "reason": "Livy 30.18 [3]-[5]"
+    },
+    {
+      "beat": "mago-reiter",
+      "n": 2,
+      "text": "Einer von ihnen holt die Reiter aller vier Legionen zusammen und lässt sie auf einmal losstürmen.",
+      "verdict": "supported",
+      "reason": "Livy 30.18 [4]-[5]"
+    },
+    {
+      "beat": "mago-reiter",
+      "n": 3,
+      "text": "Doch Mago hat seine Elefanten bereitgehalten, und kaum setzen sich die Pferde in Bewegung, schickt er sie ihnen entgegen.",
+      "verdict": "supported",
+      "reason": "Livy 30.18 [6]"
+    },
+    {
+      "beat": "mago-elefanten",
+      "n": 1,
+      "text": "Die Tiere trompeten, und schon ihr Anblick und ihr Geruch machen die Pferde scheu.",
+      "verdict": "supported",
+      "reason": "Livy 30.18 [7]"
+    },
+    {
+      "beat": "mago-elefanten",
+      "n": 2,
+      "text": "Sie tragen ihre Reiter davon, und die Numidier überschütten sie mit Speeren.",
+      "verdict": "supported",
+      "reason": "Livy 30.18 [7]"
+    },
+    {
+      "beat": "mago-elefanten",
+      "n": 3,
+      "text": "Auch das römische Fußvolk leidet, und eine der Legionen verliert so viele Leute, dass sie fast nur noch aus Scham stehen bleibt.",
+      "verdict": "supported",
+      "reason": "Livy 30.18 [8]"
+    },
+    {
+      "beat": "mago-speere",
+      "n": 1,
+      "text": "Die Römer schieben eine frische Legion hinein, Mago seine Gallier, und die Gallier halten nicht.",
+      "verdict": "supported",
+      "reason": "Livy 30.18 [9]-[10]"
+    },
+    {
+      "beat": "mago-speere",
+      "n": 2,
+      "text": "Nun werfen die Männer der elften Legion ihre Speere auf die dicht gedrängten Elefanten, und kaum einer geht daneben.",
+      "verdict": "supported",
+      "reason": "Livy 30.18 [10]-[11]"
+    },
+    {
+      "beat": "mago-speere",
+      "n": 3,
+      "text": "Vier Tiere stürzen, und die übrigen machen kehrt und trampeln durch die eigenen Reihen.",
+      "verdict": "supported",
+      "reason": "Livy 30.18 [11]"
+    },
+    {
+      "beat": "mago-fall",
+      "n": 1,
+      "text": "Selbst jetzt laufen Magos Männer nicht davon.",
+      "verdict": "supported",
+      "reason": "Livy 30.18 [12]"
+    },
+    {
+      "beat": "mago-fall",
+      "n": 2,
+      "text": "Schritt für Schritt gehen sie zurück, ohne ihre Ordnung zu verlieren, solange sie ihn vorn kämpfen sehen.",
+      "verdict": "supported",
+      "reason": "Livy 30.18 [12]"
+    },
+    {
+      "beat": "mago-fall",
+      "n": 3,
+      "text": "Dann trifft ihn eine Waffe durch den Oberschenkel.",
+      "verdict": "supported",
+      "reason": "Livy 30.18 [13]"
+    },
+    {
+      "beat": "mago-fall",
+      "n": 4,
+      "text": "Er fällt, man trägt ihn halb tot vom Feld, und im selben Augenblick flieht das ganze Heer.",
+      "verdict": "supported",
+      "reason": "Livy 30.18 [13]"
+    },
+    {
+      "beat": "mago-befehl",
+      "n": 1,
+      "text": "In der folgenden Nacht bringen sie ihn fort, so schnell es seine Wunde erlaubt, bis an die ligurische Küste.",
+      "verdict": "supported",
+      "reason": "Livy 30.19 [1]"
+    },
+    {
+      "beat": "mago-befehl",
+      "n": 2,
+      "text": "Dort warten die Gesandten, und er soll sofort nach Afrika kommen, sein Bruder hat denselben Befehl erhalten.",
+      "verdict": "supported",
+      "reason": "Livy 30.19 [2]-[3]"
+    },
+    {
+      "beat": "mago-befehl",
+      "n": 3,
+      "text": "Mago lässt das Heer auf die Schiffe gehen und hofft wohl auch, dass ihm die See weniger Schmerzen macht als der Weg.",
+      "verdict": "supported",
+      "reason": "Livy 30.19 [5]"
+    },
+    {
+      "beat": "mago-tod",
+      "n": 1,
+      "text": "Kurz hinter Sardinien stirbt er an seiner Wunde.",
+      "verdict": "supported",
+      "reason": "Livy 30.19 [5]"
+    },
+    {
+      "beat": "mago-tod",
+      "n": 2,
+      "text": "Den Kopf seines Bruders Hasdrubal haben die Römer einst vor Hannibals Lager geworfen, und nun ist auch Mago tot.",
+      "verdict": "supported",
+      "reason": "Livy 27.51 [11], 30.19 [5]"
+    },
+    {
+      "beat": "mago-tod",
+      "n": 3,
+      "text": "Hannibal weiß vermutlich noch nichts davon.",
+      "verdict": "supported",
+      "reason": "Marked guess, claims no fact"
+    },
+    {
+      "beat": "bruttium-lage",
+      "n": 1,
+      "text": "Im Süden ist Hannibal das Land zu klein geworden.",
+      "verdict": "supported",
+      "reason": "Livy 28.12 [6]-[7]"
+    },
+    {
+      "beat": "bruttium-lage",
+      "n": 2,
+      "text": "Von allem, was er nach Cannae in Italien gewonnen hatte, bleiben ihm nur noch wenige Städte in einem Winkel von Bruttium.",
+      "verdict": "supported",
+      "reason": "Livy 28.12 [6], 30.20 [5]"
+    },
+    {
+      "beat": "bruttium-lage",
+      "n": 3,
+      "text": "Eine nach der anderen läuft zum Konsul über, weil sie den Krieg der Karthager von Tag zu Tag schwächer werden sieht.",
+      "verdict": "supported",
+      "reason": "Livy 30.19 [10]"
+    },
+    {
+      "beat": "bruttium-lage",
+      "n": 4,
+      "text": "Die übrigen halten eher aus Furcht zu ihm als aus Treue.",
+      "verdict": "supported",
+      "reason": "Livy 30.20 [5]"
+    },
+    {
+      "beat": "bruttium-schlacht",
+      "n": 1,
+      "text": "Vielleicht hat er sich hier noch ein letztes Mal gewehrt.",
+      "verdict": "supported",
+      "reason": "marked guess, Livy 30.19 [11]"
+    },
+    {
+      "beat": "bruttium-schlacht",
+      "n": 2,
+      "text": "Einer der römischen Geschichtsschreiber erzählt von einer Schlacht bei Kroton mit fünftausend Toten.",
+      "verdict": "supported",
+      "reason": "Livy 30.19 [11]"
+    },
+    {
+      "beat": "bruttium-schlacht",
+      "n": 3,
+      "text": "Livius glaubt ihm nicht recht, denn entweder ist ein so großer Sieg schamlos erfunden, meint er, oder die anderen haben ihn vergessen aufzuschreiben.",
+      "verdict": "supported",
+      "reason": "Livy 30.19 [11]"
+    },
+    {
+      "beat": "bruttium-heer",
+      "n": 1,
+      "text": "Sein Heer aber hält noch immer zusammen.",
+      "verdict": "supported",
+      "reason": "Livy 28.12 [3]-[6], 30.28 [1]"
+    },
+    {
+      "beat": "bruttium-heer",
+      "n": 2,
+      "text": "Es kommt aus vielen Völkern, oft fehlten ihm Geld und Brot, und doch hat man nie von einer Meuterei gehört.",
+      "verdict": "supported",
+      "reason": "Livy 28.12 [3]-[5]"
+    },
+    {
+      "beat": "bruttium-heer",
+      "n": 3,
+      "text": "In Rom fürchtet man sich davor, diesem Heer noch einmal zu begegnen.",
+      "verdict": "supported",
+      "reason": "Livy 30.28 [1]-[8]"
+    },
+    {
+      "beat": "bruttium-worte",
+      "n": 1,
+      "text": "Und dann stehen die Gesandten vor ihm.",
+      "verdict": "supported",
+      "reason": "Livy 30.20 [1]-[2]"
+    },
+    {
+      "beat": "bruttium-worte",
+      "n": 2,
+      "text": "Livius hat ihm die Antwort in den Mund gelegt.",
+      "verdict": "supported",
+      "reason": "Livy 30.20 [2]-[4]"
+    },
+    {
+      "beat": "bruttium-worte",
+      "n": 3,
+      "text": "Jahrelang, sagt er, haben sie ihm weder Männer noch Geld geschickt, um ihn auf diese Weise nach Hause zu zerren, und jetzt rufen sie ihn wenigstens offen.",
+      "verdict": "supported",
+      "reason": "Livy 30.20 [2]"
+    },
+    {
+      "beat": "bruttium-worte",
+      "n": 4,
+      "text": "Nicht das römische Volk, das er so oft geschlagen hat, habe Hannibal besiegt, sondern der Neid im Senat von Karthago.",
+      "verdict": "supported",
+      "reason": "Livy 30.20 [3]"
+    },
+    {
+      "beat": "bruttium-hanno",
+      "n": 1,
+      "text": "Dabei fällt auch ein Name aus Karthago, Hanno.",
+      "verdict": "supported",
+      "reason": "Livy 30.20 [4]"
+    },
+    {
+      "beat": "bruttium-hanno",
+      "n": 2,
+      "text": "Der alte Gegner seiner Familie hatte einst gewarnt, dass aus einem kleinen Feuer ein großer Brand werden kann, und damit den jungen Hannibal gemeint.",
+      "verdict": "supported",
+      "reason": "Livy 21.3 [3]-[6]"
+    },
+    {
+      "beat": "bruttium-hanno",
+      "n": 3,
+      "text": "Bei Livius sagt Hannibal nun, dass Hanno sein Haus zerstört hat und dafür ganz Karthago als Trümmerhaufen brauchte.",
+      "verdict": "supported",
+      "reason": "Livy 30.20 [4]"
+    },
+    {
+      "beat": "bruttium-recht",
+      "n": 1,
+      "text": "So einfach ist es nicht gewesen, denn Karthago hatte Heere geschickt, nur gingen sie nach Spanien und Sardinien, und fast nichts davon kam bei ihm an.",
+      "verdict": "supported",
+      "reason": "Hoyos c10.4"
+    },
+    {
+      "beat": "bruttium-recht",
+      "n": 2,
+      "text": "Und dass er in Italien blieb, als Scipio in Afrika landete, hatte wohl eher mit der Politik zu Hause zu tun als mit dem Krieg.",
+      "verdict": "supported",
+      "reason": "Hoyos c13.3"
+    },
+    {
+      "beat": "bruttium-recht",
+      "n": 3,
+      "text": "Jetzt aber gehorcht er, so bitter es ihm wird.",
+      "verdict": "supported",
+      "reason": "Livy 30.20 [1], [5]-[9]"
+    },
+    {
+      "beat": "abzug-schiffe",
+      "n": 1,
+      "text": "Doch wie bringt man ein Heer über das Meer, wenn der Feind ringsum lagert?",
+      "verdict": "supported",
+      "reason": "Hoyos c14.4, Roman armies around him"
+    },
+    {
+      "beat": "abzug-schiffe",
+      "n": 2,
+      "text": "Die Konsuln sind ausdrücklich angewiesen, ihn nicht fortzulassen.",
+      "verdict": "supported",
+      "reason": "Livy 30.21 [1], Hoyos c14.4"
+    },
+    {
+      "beat": "abzug-schiffe",
+      "n": 3,
+      "text": "Bei Livius hat er die Schiffe schon bauen lassen, weil er den Befehl kommen sah.",
+      "verdict": "supported",
+      "reason": "Livy 30.20 [5]"
+    },
+    {
+      "beat": "abzug-schiffe",
+      "n": 4,
+      "text": "Wahrscheinlicher ist, dass die meisten aus Karthago kamen, denn eine ganze Flotte hätten die Römer am Strand kaum übersehen.",
+      "verdict": "supported",
+      "reason": "Hoyos c14.4, likelier most from Carthage"
+    },
+    {
+      "beat": "abzug-warten",
+      "n": 1,
+      "text": "Deshalb vergeht der Sommer.",
+      "verdict": "supported",
+      "reason": "Hoyos c14.4"
+    },
+    {
+      "beat": "abzug-warten",
+      "n": 2,
+      "text": "Vom Befehl bis zur Abfahrt dauert es wohl etwa vier Monate, und vielleicht wartet man in dieser Zeit auch noch auf Nachricht vom Frieden.",
+      "verdict": "supported",
+      "reason": "Hoyos c14.4, marked as guess"
+    },
+    {
+      "beat": "abzug-auswahl",
+      "n": 1,
+      "text": "Nicht alle nimmt er mit.",
+      "verdict": "supported",
+      "reason": "Livy 30.20 [5]"
+    },
+    {
+      "beat": "abzug-auswahl",
+      "n": 2,
+      "text": "Hannibal sucht die kräftigsten Männer aus.",
+      "verdict": "supported",
+      "reason": "Livy 30.20 [5]"
+    },
+    {
+      "beat": "abzug-auswahl",
+      "n": 3,
+      "text": "Wer ihm nichts nützt, kommt in die letzten Städte, die ihm geblieben sind, angeblich als Besatzung.",
+      "verdict": "supported",
+      "reason": "Livy 30.20 [5]"
+    },
+    {
+      "beat": "abzug-auswahl",
+      "n": 4,
+      "text": "Auch die Pferde müssen sterben, dreitausend sollen es gewesen sein, denn auf den Schiffen ist kein Raum für sie.",
+      "verdict": "supported",
+      "reason": "Hoyos c14.4"
+    },
+    {
+      "beat": "abzug-reiter",
+      "n": 1,
+      "text": "Das wird ihm noch fehlen.",
+      "verdict": "supported",
+      "reason": "Hoyos c14.4, had to seek fresh cavalry"
+    },
+    {
+      "beat": "abzug-reiter",
+      "n": 2,
+      "text": "Mit Reitern hat er bei Cannae gewonnen, und er wird ohne sie in Afrika ankommen, wo Masinissa auf Scipios Seite steht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.116, Hoyos c14.4, Livy 30.15 [11]-[14]"
+    },
+    {
+      "beat": "abzug-tempel",
+      "n": 1,
+      "text": "In Bruttium steht der Tempel der Juno Lacinia, den bis zu diesem Tag noch niemand entweiht hat.",
+      "verdict": "supported",
+      "reason": "Livy 30.20 [6], 28.46 [16]"
+    },
+    {
+      "beat": "abzug-tempel",
+      "n": 2,
+      "text": "Dort hat Hannibal selbst den Altar mit der Liste seiner Taten aufgestellt.",
+      "verdict": "supported",
+      "reason": "Livy 28.46 [16]"
+    },
+    {
+      "beat": "abzug-tempel",
+      "n": 3,
+      "text": "Nun sollen sich dort Italiker versteckt haben, die nicht mit nach Afrika wollten.",
+      "verdict": "supported",
+      "reason": "Livy 30.20 [6]"
+    },
+    {
+      "beat": "abzug-tempel",
+      "n": 4,
+      "text": "Livius schreibt, dass man sie im Tempel selbst umgebracht hat.",
+      "verdict": "supported",
+      "reason": "Livy 30.20 [6]"
+    },
+    {
+      "beat": "abzug-zweifel",
+      "n": 1,
+      "text": "Vieles spricht dagegen, denn vielleicht ist aus den getöteten Pferden mit der Zeit ein Massaker an Menschen geworden, vielleicht gab es auch eine kleine Meuterei.",
+      "verdict": "supported",
+      "reason": "Hoyos c14.4, animals slaughtered, perhaps small mutiny"
+    },
+    {
+      "beat": "abzug-zweifel",
+      "n": 2,
+      "text": "Die übrigen Männer aus Italien, die mit ihm gehen, werden jedenfalls in seiner letzten Schlacht länger zu ihm stehen als alle anderen.",
+      "verdict": "supported",
+      "reason": "Hoyos c14.4, most solidly loyal at Zama"
+    },
+    {
+      "beat": "abzug-blick",
+      "n": 1,
+      "text": "Im Herbst legen die Schiffe ab.",
+      "verdict": "supported",
+      "reason": "Hoyos c14.4, late September or early October"
+    },
+    {
+      "beat": "abzug-blick",
+      "n": 2,
+      "text": "Kaum je hat ein Verbannter seine Heimat so traurig verlassen wie Hannibal das Land seiner Feinde, so erzählt man sich.",
+      "verdict": "supported",
+      "reason": "Livy 30.20 [7]"
+    },
+    {
+      "beat": "abzug-blick",
+      "n": 3,
+      "text": "Immer wieder schaut er zurück zur Küste, und er verflucht sich dafür, dass er seine Soldaten nicht damals, gleich nach Cannae, nach Rom geführt hat.",
+      "verdict": "supported",
+      "reason": "Livy 30.20 [7]-[8]"
+    },
+    {
+      "beat": "abzug-maharbal",
+      "n": 1,
+      "text": "Genau das hatte ihm sein Reiterführer Maharbal gleich nach der Schlacht vorgeworfen.",
+      "verdict": "supported",
+      "reason": "Livy 22.51 [2]-[4]"
+    },
+    {
+      "beat": "abzug-maharbal",
+      "n": 2,
+      "text": "Er verstehe zu siegen, aber nicht, den Sieg zu nutzen.",
+      "verdict": "supported",
+      "reason": "Livy 22.51 [4]"
+    },
+    {
+      "beat": "abzug-maharbal",
+      "n": 3,
+      "text": "Ob diese Worte je gefallen sind, ist zweifelhaft.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p215"
+    },
+    {
+      "beat": "abzug-maharbal",
+      "n": 4,
+      "text": "Aber jetzt könnte Hannibal sie vor dieser Küste selbst gesprochen haben.",
+      "verdict": "supported",
+      "reason": "Marked guess, Livy 30.20 [7]-[8]"
+    },
+    {
+      "beat": "rom-vater",
+      "n": 1,
+      "text": "Nach Rom kommt in dieser Zeit ein Konsul mit zwei befreiten Gefangenen.",
+      "verdict": "supported",
+      "reason": "Livy 30.19 [7]-[8]"
+    },
+    {
+      "beat": "rom-vater",
+      "n": 2,
+      "text": "Der eine ist sein Vater, und der andere wurde mit ihm zusammen gefangen.",
+      "verdict": "supported",
+      "reason": "Livy 30.19 [7]-[8]"
+    },
+    {
+      "beat": "rom-vater",
+      "n": 3,
+      "text": "Fast sechzehn Jahre haben sie bei den Galliern als Sklaven gelebt.",
+      "verdict": "supported",
+      "reason": "Livy 30.19 [7]"
+    },
+    {
+      "beat": "rom-vater",
+      "n": 4,
+      "text": "Der Sohn hat sie befreit und führt sie nun links und rechts neben sich nach Hause.",
+      "verdict": "supported",
+      "reason": "Livy 30.19 [7]-[8]"
+    },
+    {
+      "beat": "rom-vergessen",
+      "n": 1,
+      "text": "So lange dauert dieser Krieg schon.",
+      "verdict": "supported",
+      "reason": "Livy 30.19 [7], 30.28 [1]"
+    },
+    {
+      "beat": "rom-vergessen",
+      "n": 2,
+      "text": "Als endlich die Nachricht eintrifft, dass beide Brüder Italien verlassen haben, freut man sich und erschrickt zugleich.",
+      "verdict": "supported",
+      "reason": "Livy 30.21 [1]-[2]"
+    },
+    {
+      "beat": "rom-vergessen",
+      "n": 3,
+      "text": "Die Konsuln hätten sie aufhalten sollen, und nun hängt alles an einem Heer und an einem Feldherrn.",
+      "verdict": "supported",
+      "reason": "Livy 30.21 [1]-[2]"
+    },
+    {
+      "beat": "rom-dank",
+      "n": 1,
+      "text": "Im Senat stehen einige Alte auf und erinnern daran, wie man die Hände zum Himmel gehoben und gefragt hat, ob man den Tag noch erleben wird, an dem Italien frei von Feinden ist.",
+      "verdict": "supported",
+      "reason": "Livy 30.21 [6]-[8]"
+    },
+    {
+      "beat": "rom-dank",
+      "n": 2,
+      "text": "Jetzt ist der Tag da, und niemand denkt daran, den Göttern zu danken.",
+      "verdict": "supported",
+      "reason": "Livy 30.21 [9]"
+    },
+    {
+      "beat": "rom-dank",
+      "n": 3,
+      "text": "Daraufhin beschließen sie fünf Tage lang Dankfeste in allen Tempeln.",
+      "verdict": "supported",
+      "reason": "Livy 30.21 [9], quinque dies"
+    },
+    {
+      "beat": "rom-gesandte",
+      "n": 1,
+      "text": "Auch Karthagos Gesandte erreichen Italien.",
+      "verdict": "supported",
+      "reason": "Livy 30.21 [10]"
+    },
+    {
+      "beat": "rom-gesandte",
+      "n": 2,
+      "text": "Man lässt sie nicht in die Stadt, sie müssen vor den Mauern warten und werden in einem Tempel angehört.",
+      "verdict": "supported",
+      "reason": "Livy 30.21 [11]"
+    },
+    {
+      "beat": "rom-gesandte",
+      "n": 3,
+      "text": "Auch hier schieben sie alles auf Hannibal, denn ohne Erlaubnis habe er den Ebro und die Alpen überschritten, und eigentlich, sagen sie bei Livius, gelte zwischen beiden Städten noch immer der alte Friede.",
+      "verdict": "supported",
+      "reason": "Livy 30.22 [1]-[4]"
+    },
+    {
+      "beat": "rom-alt",
+      "n": 1,
+      "text": "Einige alte Senatoren haben diesen Frieden noch selbst miterlebt, damals nach dem ersten Krieg, und fragen nach.",
+      "verdict": "supported",
+      "reason": "Livy 30.22 [5], seniores qui foederibus interfuerant"
+    },
+    {
+      "beat": "rom-alt",
+      "n": 2,
+      "text": "Die Gesandten geben zu, dass sie zu jung sind, um sich daran zu erinnern.",
+      "verdict": "supported",
+      "reason": "Livy 30.22 [5]"
+    },
+    {
+      "beat": "rom-alt",
+      "n": 3,
+      "text": "Da ruft der ganze Saal durcheinander, denn man hat Leute geschickt, die einen Vertrag erneuern sollen, den sie gar nicht kennen.",
+      "verdict": "supported",
+      "reason": "Livy 30.22 [6]"
+    },
+    {
+      "beat": "rom-ergebnis",
+      "n": 1,
+      "text": "Nach Livius schickt man sie fast ohne Antwort wieder fort.",
+      "verdict": "supported",
+      "reason": "Livy 30.23 [8]"
+    },
+    {
+      "beat": "rom-ergebnis",
+      "n": 2,
+      "text": "Nach Polybius dagegen nehmen Senat und Volk Scipios Bedingungen an, und ein Stück Papyrus eines anderen griechischen Schreibers sagt dasselbe.",
+      "verdict": "supported",
+      "reason": "Polybius 15.1, Hoyos c14.3"
+    },
+    {
+      "beat": "rom-ergebnis",
+      "n": 3,
+      "text": "So wird es wohl gewesen sein, Rom hat zugestimmt, und der Friede ist auf dem Rückweg nach Afrika.",
+      "verdict": "supported",
+      "reason": "Hoyos c14.3, Polybius 15.1"
+    },
+    {
+      "beat": "rom-fabius",
+      "n": 1,
+      "text": "Einer erlebt den Ausgang nicht mehr, denn noch in diesem Jahr stirbt Fabius Maximus in hohem Alter.",
+      "verdict": "supported",
+      "reason": "Livy 30.26 [7]"
+    },
+    {
+      "beat": "rom-fabius",
+      "n": 2,
+      "text": "Er hatte Hannibal nicht besiegt, aber er hatte dafür gesorgt, dass der nicht siegt.",
+      "verdict": "supported",
+      "reason": "Livy 28.40 [14], 30.26 [9]"
+    },
+    {
+      "beat": "rom-fabius",
+      "n": 3,
+      "text": "Man hat ihn dafür verspottet, doch bei Livius steht über ihn der Satz, dass ein einziger Mann durch sein Zögern den Staat gerettet hat.",
+      "verdict": "supported",
+      "reason": "Livy 22.12 [12], 30.26 [9]"
+    },
+    {
+      "beat": "rom-warnung",
+      "n": 1,
+      "text": "Er hat auch eine Warnung hinterlassen.",
+      "verdict": "supported",
+      "reason": "Livy 30.28 [2]"
+    },
+    {
+      "beat": "rom-warnung",
+      "n": 2,
+      "text": "Immer wieder hat er gesagt, dass Hannibal im eigenen Land ein schwererer Gegner sein wird als in der Fremde.",
+      "verdict": "supported",
+      "reason": "Livy 30.28 [2]"
+    },
+    {
+      "beat": "rom-warnung",
+      "n": 3,
+      "text": "Nun reden sie in Rom davon, denn Syphax war ein König ohne geübte Soldaten, sagen sie, und Hasdrubal, der andere Feldherr dort, konnte vor allem gut fliehen.",
+      "verdict": "supported",
+      "reason": "Livy 30.28 [3]"
+    },
+    {
+      "beat": "rom-warnung",
+      "n": 4,
+      "text": "Aber Hannibal ist im Feldlager seines Vaters groß geworden.",
+      "verdict": "supported",
+      "reason": "Livy 30.28 [4]"
+    },
+    {
+      "beat": "rom-maenner",
+      "n": 1,
+      "text": "Und sie zählen auf, wer mit ihm fährt.",
+      "verdict": "supported",
+      "reason": "Livy 30.28 [5]-[6]"
+    },
+    {
+      "beat": "rom-maenner",
+      "n": 2,
+      "text": "Männer, die eigenhändig römische Prätoren und Konsuln getötet haben.",
+      "verdict": "supported",
+      "reason": "Livy 30.28 [6]"
+    },
+    {
+      "beat": "rom-maenner",
+      "n": 3,
+      "text": "Männer, die über römische Mauern gestiegen und durch römische Lager gegangen sind.",
+      "verdict": "supported",
+      "reason": "Livy 30.28 [6], mural crowns, captured camps"
+    },
+    {
+      "beat": "rom-maenner",
+      "n": 4,
+      "text": "So viele Rutenbündel, wie Hannibal den gefallenen Feldherren abgenommen hat, sagt man, besitzen alle Beamten in Rom zusammen nicht.",
+      "verdict": "supported",
+      "reason": "Livy 30.28 [7]"
+    },
+    {
+      "beat": "landung-karthago",
+      "n": 1,
+      "text": "Auch in Karthago schwanken die Menschen zwischen Hoffnung und Furcht.",
+      "verdict": "supported",
+      "reason": "Livy 30.28 [10]-[11]"
+    },
+    {
+      "beat": "landung-karthago",
+      "n": 2,
+      "text": "Denken sie an Hannibal und an alles, was er geschafft hat, dann bereuen sie, dass sie um Frieden gebeten haben.",
+      "verdict": "supported",
+      "reason": "Livy 30.28 [10]"
+    },
+    {
+      "beat": "landung-karthago",
+      "n": 3,
+      "text": "Denken sie aber an die beiden verlorenen Schlachten und an den gefangenen König, dann graut ihnen vor Scipio, als hätte ihn das Schicksal geschickt, um sie zu vernichten.",
+      "verdict": "supported",
+      "reason": "Livy 30.28 [11]"
+    },
+    {
+      "beat": "landung-kueste",
+      "n": 1,
+      "text": "Hannibal ist jetzt fast da.",
+      "verdict": "supported",
+      "reason": "Livy 30.25 [11]"
+    },
+    {
+      "beat": "landung-kueste",
+      "n": 2,
+      "text": "Als neunjähriger Junge ist er von hier weggefahren, und vorher hatte er am Altar geschworen, niemals ein Freund der Römer zu sein.",
+      "verdict": "supported",
+      "reason": "Polybius 3.11, 2.1, Livy 30.37 [9]"
+    },
+    {
+      "beat": "landung-kueste",
+      "n": 3,
+      "text": "Nach mehr als dreißig Jahren liegt die Küste Afrikas wieder vor ihm, und er schickt einen Matrosen auf den Mast.",
+      "verdict": "supported",
+      "reason": "Livy 30.25 [11], 30.37 [9], Polybius 15.19"
+    },
+    {
+      "beat": "landung-kueste",
+      "n": 4,
+      "text": "Der Mann soll ihm sagen, welches Land er sieht.",
+      "verdict": "supported",
+      "reason": "Livy 30.25 [11]"
+    },
+    {
+      "beat": "landung-grab",
+      "n": 1,
+      "text": "Der Bug zeigt genau auf ein zerstörtes Grab, ruft der Matrose herunter.",
+      "verdict": "supported",
+      "reason": "Livy 30.25 [12]"
+    },
+    {
+      "beat": "landung-grab",
+      "n": 2,
+      "text": "Hannibal hält das für ein böses Zeichen und lässt daran vorbeisteuern, bis die Schiffe bei Leptis an Land gehen.",
+      "verdict": "supported",
+      "reason": "Livy 30.25 [12]"
+    },
+    {
+      "beat": "landung-grab",
+      "n": 3,
+      "text": "Dort betritt er mit seinem Heer wieder afrikanischen Boden.",
+      "verdict": "supported",
+      "reason": "Livy 30.25 [12]"
+    },
+    {
+      "beat": "landung-wettlauf",
+      "n": 1,
+      "text": "Der Friede ist geschlossen oder so gut wie geschlossen, und Hannibal ist trotzdem da.",
+      "verdict": "supported",
+      "reason": "Polybius 15.1, Hoyos c14.3, Livy 30.25 [12]"
+    },
+    {
+      "beat": "landung-wettlauf",
+      "n": 2,
+      "text": "Beide Uhren sind fast in derselben Stunde abgelaufen.",
+      "verdict": "supported",
+      "reason": "Livy 30.25 [9]-[12], Polybius 15.1"
+    },
+    {
+      "beat": "landung-wettlauf",
+      "n": 3,
+      "text": "In Karthago fragt man sich, warum man alles hergeben soll, solange noch ein ganzes Heer da ist, das aus Italien kommt.",
+      "verdict": "supported",
+      "reason": "Polybius 15.2, Livy 30.28 [10]"
+    },
+    {
+      "beat": "landung-ende",
+      "n": 1,
+      "text": "Jetzt sind beide in Afrika, Hannibal und Scipio.",
+      "verdict": "supported",
+      "reason": "Livy 30.25 [10]-[12]"
+    },
+    {
+      "beat": "landung-ende",
+      "n": 2,
+      "text": "Der eine hat bei Cannae ein römisches Heer eingeschlossen und vernichtet.",
+      "verdict": "supported",
+      "reason": "Polybius 3.116, encirclement and killing"
+    },
+    {
+      "beat": "landung-ende",
+      "n": 3,
+      "text": "Der andere ist schon als ganz junger Mann gegen ihn geritten.",
+      "verdict": "supported",
+      "reason": "Polybius 10.3, cavalry engagement at eighteen"
+    },
+    {
+      "beat": "landung-ende",
+      "n": 4,
+      "text": "Und kurz zuvor hat der Wind zweihundert römische Frachtschiffe auseinandergetrieben, und einige davon lagen verlassen vor den Augen der Karthager, die nur zuzugreifen brauchten.",
+      "verdict": "supported",
+      "reason": "Livy 30.24 [6]-[12]"
+    }
+  ]
+}
