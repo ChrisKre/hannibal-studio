@@ -84,7 +84,7 @@
     },
     {
       "id": "falle-boote",
-      "text": "Vier Tagesmärsche vom Meer entfernt bereitet Hannibal den Übergang vor. Er kauft den Anwohnern ihre Boote ab, und sie helfen gern beim Bau von neuen, weil sie das riesige Heer so schnell wie möglich wieder loswerden wollen. Nach zwei Tagen liegen am Ufer unzählige Fahrzeuge bereit.",
+      "text": "Knapp vier Tagesmärsche vom Meer entfernt bereitet Hannibal den Übergang vor. Er kauft den Anwohnern ihre Boote ab, und sie helfen gern beim Bau von neuen, weil sie das riesige Heer so schnell wie möglich wieder loswerden wollen. Nach zwei Tagen liegen am Ufer unzählige Fahrzeuge bereit.",
       "see": "Men hollow out trunks on the bank, boats pile up",
       "facts": [
         "rhone-crossing-place",
@@ -144,7 +144,7 @@
     },
     {
       "id": "uebergang-boote",
-      "text": "Die großen Boote fahren weiter oben und brechen die Strömung, damit die leichten Einbäume unterhalb sicherer hinüberkommen. Viele Pferde schwimmen an Leinen hinterher, andere stehen gesattelt an Bord, damit ihre Reiter sie nach der Landung sofort gebrauchen können. Als die Volcae das sehen, strömen sie ungeordnet aus ihrem Lager ans Wasser. Vom einen Ufer feuern Hannibals Männer ihre Ruderer an, und vom anderen schallen ihnen die Kriegslieder der Volcae entgegen.",
+      "text": "Die großen Boote fahren weiter oben und brechen die Strömung, damit die leichten Einbäume unterhalb sicherer hinüberkommen. Viele Pferde schwimmen an Leinen hinterher, andere stehen gesattelt an Bord, damit ihre Reiter sie nach der Landung sofort gebrauchen können. Schon als die Volcae die Vorbereitungen sahen, sind sie ungeordnet aus ihrem Lager ans Wasser geströmt. Vom einen Ufer feuern Hannibals Männer ihre Ruderer an, und vom anderen schallen ihnen die Kriegslieder der Volcae entgegen.",
       "see": "Big boats upstream, canoes below them, horses swim behind",
       "facts": [
         "boats-break-the-current",
@@ -168,7 +168,16 @@
       "facts": [
         "gauls-caught-from-behind",
         "shouting-on-both-banks"
-      ]
+      ],
+      "pace": {
+        "seconds": 58,
+        "sentences": [
+          0.4,
+          9,
+          27,
+          38
+        ]
+      }
     },
     {
       "id": "uebergang-flucht",
@@ -201,7 +210,7 @@
     },
     {
       "id": "entscheidung-gesandte",
-      "text": "Während sie unterwegs sind, ruft er das Heer zusammen. Die Soldaten fürchten die Römer, aber noch mehr fürchten sie den langen Marsch über die Alpen, von dem man sich Schreckliches erzählt. Nun lässt Hannibal Häuptlinge aus der Ebene des Po zu ihnen sprechen. Sie versprechen, mit gegen Rom zu kämpfen und das Heer auf einem kurzen und sicheren Weg nach Italien zu führen, und dass sie selbst gekommen sind, macht den Männern Mut.",
+      "text": "Während sie unterwegs sind, ruft er das Heer zusammen. Die Soldaten fürchten die Römer, aber noch mehr fürchten sie den langen Marsch über die Alpen, von dem man sich Schreckliches erzählt. Nun lässt Hannibal, so erzählt es Polybios, Häuptlinge aus der Ebene des Po zu ihnen sprechen. Sie versprechen, mit gegen Rom zu kämpfen und das Heer auf einem kurzen und sicheren Weg nach Italien zu führen, und dass sie selbst gekommen sind, macht den Männern Mut.",
       "see": "The envoys speak before the army",
       "facts": [
         "magalus-and-the-boii",
@@ -212,7 +221,7 @@
     },
     {
       "id": "entscheidung-gefecht",
-      "text": "Kaum ist die Versammlung vorbei, kommen die Numidier zurück, und sie sind auf der Flucht. Nicht weit vom Lager sind sie auf Scipios Reiter gestoßen, und in einem erbitterten Gefecht haben sie mehr als zweihundert Mann verloren. Auch auf der Seite der Römer sind hundertvierzig gefallen, doch die übrigen verfolgen die Numidier bis vor das Lager. Dann reiten sie zurück und melden Scipio, was er kaum glauben wollte.",
+      "text": "Kaum ist die Versammlung vorbei, kommen die Numidier zurück, und sie sind auf der Flucht. Nicht weit vom Lager sind sie auf Scipios Reiter gestoßen, und in einem erbitterten Gefecht haben sie mehr als zweihundert Mann verloren. Auch auf der Seite der Römer sind etwa hundertvierzig gefallen, doch die übrigen verfolgen die Numidier bis vor das Lager. Dann reiten sie zurück und melden Scipio, was er kaum glauben wollte.",
       "see": "The riders clash; the Numidians flee to the camp",
       "facts": [
         "first-skirmish-at-the-rhone",
@@ -253,7 +262,7 @@
     },
     {
       "id": "entscheidung-abzug",
-      "text": "Am Tag nach der Versammlung stellt er bei Sonnenaufgang seine gesamte Reiterei zum Meer hin auf, und hinter diesem Schild marschiert das Fußvolk ab, den Fluss hinauf. Der gerade Weg zu den Alpen ist das nicht, aber je weiter Hannibal sich vom Meer entfernt, desto unwahrscheinlicher wird es, dass er den Römern begegnet. Er selbst bleibt noch zurück, weil die Elefanten noch immer nicht am anderen Ufer sind.",
+      "text": "Am Tag nach der Versammlung stellt er bei Sonnenaufgang seine gesamte Reiterei zum Meer hin auf, und hinter diesem Schild marschiert das Fußvolk ab, den Fluss hinauf. Der gerade Weg zu den Alpen ist das nicht, aber Hannibal rechnet damit, dass er den Römern umso weniger begegnet, je weiter er sich vom Meer entfernt. Er selbst bleibt noch zurück, weil die Elefanten noch immer nicht am anderen Ufer sind.",
       "see": "At sunrise the horse forms a screen towards the sea, the foot marches off north",
       "facts": [
         "cavalry-screen-toward-the-sea",

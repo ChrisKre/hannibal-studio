@@ -1,7 +1,7 @@
 {
   "format": 1,
   "title": "Am Fluss, nah: Falle und Übergang",
-  "script": "rhone-uebergang-c",
+  "script": "rhone-uebergang-d",
   "stage": "rhone-crossing",
   "status": "draft",
   "timing": {
@@ -9,7 +9,7 @@
     "pause": 0.6,
     "tail": 1.5,
     "voice": true,
-    "how": "Each beat lasts its speech (content/voice/rhone-uebergang-c.json) plus a pause of 0.6 s; the fight keeps the length its `pace` in the script gives."
+    "how": "Each beat lasts its speech (content/voice/rhone-uebergang-d.json) plus a pause of 0.6 s; the fight keeps the length its `pace` in the script gives."
   },
   "places": {
     "crossing": {
@@ -244,7 +244,7 @@
       "afloat": [
         {
           "from": "elefanten-floesse +8",
-          "to": "elefanten-wasser +32",
+          "to": "elefanten-wasser +24",
           "why": "On the rafts, then swimming and walking on the river bed (Polybius, Livy)."
         }
       ],
@@ -266,7 +266,7 @@
       "afloat": [
         {
           "from": "elefanten-floesse +8",
-          "to": "elefanten-wasser +32",
+          "to": "elefanten-wasser +24",
           "why": "On the rafts, then swimming and walking on the river bed (Polybius, Livy)."
         }
       ],
@@ -477,7 +477,7 @@
       "id": "boote-1-ueberfahrt",
       "do": "cross",
       "group": "boote-1",
-      "from": "uebergang-rauch +5.0",
+      "from": "uebergang-boote +0.5",
       "to": "uebergang-geschrei +2.0",
       "via": [
         {
@@ -785,7 +785,7 @@
       "id": "boote-2-ueberfahrt",
       "do": "cross",
       "group": "boote-2",
-      "from": "uebergang-rauch +5.25",
+      "from": "uebergang-boote +0.75",
       "to": "uebergang-geschrei +2.3",
       "via": [
         {
@@ -1093,7 +1093,7 @@
       "id": "boote-3-ueberfahrt",
       "do": "cross",
       "group": "boote-3",
-      "from": "uebergang-rauch +5.5",
+      "from": "uebergang-boote +1.0",
       "to": "uebergang-geschrei +2.6",
       "via": [
         {
@@ -1278,7 +1278,7 @@
       "id": "grosse-boote-fahren",
       "do": "cross",
       "group": "grosse-boote",
-      "from": "uebergang-rauch +4.5",
+      "from": "uebergang-boote",
       "to": "uebergang-geschrei +1.5",
       "via": [
         {
@@ -1339,7 +1339,7 @@
       "id": "pferde-im-wasser",
       "do": "hold",
       "group": "pferde",
-      "from": "uebergang-rauch +5.5",
+      "from": "uebergang-boote +1.5",
       "at": {
         "points": [
           [
@@ -1367,7 +1367,7 @@
       "id": "pferde-schwimmen",
       "do": "cross",
       "group": "pferde",
-      "from": "uebergang-rauch +6",
+      "from": "uebergang-boote +2",
       "to": "uebergang-geschrei +3",
       "via": [
         {
@@ -2183,8 +2183,8 @@
       "id": "floesse-ziehen",
       "do": "cross",
       "group": "floesse",
-      "from": "elefanten-floesse +28.7",
-      "to": "elefanten-wasser +13",
+      "from": "elefanten-floesse +23.0",
+      "to": "elefanten-wasser +9.6",
       "via": [
         {
           "points": [
@@ -2280,8 +2280,8 @@
       "id": "schlepper-ziehen",
       "do": "cross",
       "group": "schlepper",
-      "from": "elefanten-floesse +28.7",
-      "to": "elefanten-wasser +13",
+      "from": "elefanten-floesse +23.0",
+      "to": "elefanten-wasser +9.6",
       "via": [
         {
           "points": [
@@ -2337,7 +2337,7 @@
         "elephant-raft-of-earth"
       ],
       "vanish": {
-        "at": "elefanten-wasser +13.5",
+        "at": "elefanten-wasser +10",
         "seconds": 2
       }
     },
@@ -2366,7 +2366,7 @@
       "do": "cross",
       "group": "elefanten",
       "from": "elefanten-floesse +5",
-      "to": "elefanten-floesse +28.7",
+      "to": "elefanten-floesse +23.0",
       "via": [
         {
           "points": [
@@ -2448,7 +2448,7 @@
       "do": "cross",
       "group": "elefanten-zwei",
       "from": "elefanten-floesse +5",
-      "to": "elefanten-floesse +28.7",
+      "to": "elefanten-floesse +23.0",
       "via": [
         {
           "points": [
@@ -2509,8 +2509,8 @@
       "id": "elefanten-fahren",
       "do": "cross",
       "group": "elefanten",
-      "from": "elefanten-floesse +28.8",
-      "to": "elefanten-wasser +13",
+      "from": "elefanten-floesse +23.1",
+      "to": "elefanten-wasser +9.6",
       "via": [
         {
           "points": [
@@ -2559,8 +2559,8 @@
       "id": "elefanten-an-land",
       "do": "cross",
       "group": "elefanten",
-      "from": "elefanten-wasser +14.5",
-      "to": "elefanten-wasser +25",
+      "from": "elefanten-wasser +10.7",
+      "to": "elefanten-wasser +19",
       "via": [
         {
           "points": [
@@ -2597,8 +2597,8 @@
       "id": "zwei-fahren",
       "do": "cross",
       "group": "elefanten-zwei",
-      "from": "elefanten-floesse +28.8",
-      "to": "elefanten-wasser +6",
+      "from": "elefanten-floesse +23.1",
+      "to": "elefanten-wasser +4.4",
       "via": [
         {
           "points": [
@@ -2635,8 +2635,8 @@
       "id": "zwei-im-wasser",
       "do": "cross",
       "group": "elefanten-zwei",
-      "from": "elefanten-wasser +6.1",
-      "to": "elefanten-wasser +31",
+      "from": "elefanten-wasser +4.5",
+      "to": "elefanten-wasser +23.5",
       "via": [
         {
           "points": [
@@ -2744,7 +2744,7 @@
       "id": "nachhut-folgt",
       "do": "march",
       "group": "nachhut",
-      "from": "elefanten-wasser +25",
+      "from": "elefanten-wasser +14.8",
       "to": "elefanten-wasser.end",
       "start": {
         "points": [
@@ -2836,7 +2836,7 @@
       "do": "march",
       "group": "gallier",
       "from": "falle-boote +3",
-      "to": "falle-frage +2",
+      "to": "falle-volcae +6",
       "start": {
         "points": [
           [
@@ -2918,7 +2918,7 @@
       "id": "volcae-ans-wasser",
       "do": "march",
       "group": "gallier",
-      "from": "uebergang-boote +0.5",
+      "from": "uebergang-boote +18.5",
       "to": "uebergang-geschrei",
       "via": [
         {
@@ -2956,7 +2956,7 @@
       "id": "lager-steht",
       "do": "camp",
       "group": "lager",
-      "from": "falle-frage",
+      "from": "falle-volcae +8",
       "at": [
         -4700,
         -12700
@@ -3012,8 +3012,8 @@
       "id": "vorn-steigt-ein",
       "do": "march",
       "group": "vorn",
-      "from": "uebergang-rauch +1.5",
-      "to": "uebergang-rauch +6.8",
+      "from": "uebergang-rauch +10.8",
+      "to": "uebergang-rauch.end -0.2",
       "via": [
         {
           "points": [
@@ -3033,8 +3033,8 @@
         }
       ],
       "vanish": {
-        "at": "uebergang-rauch +3.5",
-        "seconds": 2.5
+        "at": "uebergang-rauch.end -2.4",
+        "seconds": 2
       },
       "facts": [
         "smoke-signal"
@@ -3386,28 +3386,14 @@
     {
       "text": "Hannibals Heer",
       "kind": "label",
-      "from": "fluss-elefanten +10.3",
-      "to": "fluss-elefanten.end",
+      "from": "fluss-lage +0.3",
+      "to": "fluss-lage +6.1",
       "on": [
         -7869,
         -12438
       ],
       "facts": [
         "rhone-crossing-place"
-      ]
-    },
-    {
-      "text": "Polybios · Livius",
-      "kind": "caption",
-      "from": "elefanten-wasser +10.2",
-      "to": "elefanten-wasser +30.6",
-      "screen": [
-        0.5,
-        0.88
-      ],
-      "facts": [
-        "elephants-overboard-polybius",
-        "elephants-overboard-livy"
       ]
     },
     {
@@ -3484,10 +3470,10 @@
   ],
   "smoke": [
     {
-      "at": "uebergang-rauch +0.8",
+      "at": "uebergang-rauch +8.8",
       "on": [
-        -3950,
-        -12150
+        -4150,
+        -13250
       ],
       "seconds": 14,
       "facts": [

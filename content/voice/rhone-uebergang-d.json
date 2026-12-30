@@ -3,197 +3,197 @@
   "voice": "thorsten-high",
   "stage": "draft",
   "settings": {
-    "speed": 0.8,
+    "speed": 0.62,
     "noise": 0.000001,
     "noise_w": 0.000001
   },
-  "how": "Made by npm run voice -- beats rhone-uebergang-d, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/rhone-uebergang-d/ (outside git).",
+  "how": "Made by npm run voice -- beats rhone-uebergang-d --speed 0.62, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/rhone-uebergang-d/ (outside git).",
   "beats": [
     {
       "id": "fluss-boote",
-      "text": "Quer durch die Strömung der Rhône kämpft sich eine Flotte aus Booten und ausgehöhlten Baumstämmen. Drüben hat sich fast das ganze Volk der Volcae in Waffen versammelt, um die Landung zu verhindern. Die Krieger singen und schwingen ihre Schilde über den Köpfen, und sie sind überzeugt, dass sie dieses Ufer leicht halten werden. Was sich in ihrem Rücken nähert, ahnen sie nicht.",
-      "spoken": "Quer durch die Strömung der Rhône kämpft sich eine Flotte aus Booten und ausgehöhlten Baumstämmen. Drüben hat sich fast das ganze Volk der Volcae in Waffen versammelt, um die Landung zu verhindern. Die Krieger singen und schwingen ihre Schilde über den Köpfen, und sie sind überzeugt, dass sie dieses Ufer leicht halten werden. Was sich in ihrem Rücken nähert, ahnen sie nicht.",
-      "seconds": 17.829
+      "text": "Quer durch die Strömung der Rhône kämpft sich eine Flotte aus Booten und ausgehöhlten Baumstämmen. Drüben halten die Volcae das Ufer in Waffen besetzt, um die Landung zu verhindern. Die Krieger singen, schwingen ihre Schilde über den Köpfen und fordern die Männer in den Booten zum Kampf heraus. Was sich in ihrem Rücken nähert, ahnen sie nicht.",
+      "spoken": "Quer durch die Strömung der Rhône kämpft sich eine Flotte aus Booten und ausgehöhlten Baumstämmen. Drüben halten die Volcae das Ufer in Waffen besetzt, um die Landung zu verhindern. Die Krieger singen, schwingen ihre Schilde über den Köpfen und fordern die Männer in den Booten zum Kampf heraus. Was sich in ihrem Rücken nähert, ahnen sie nicht.",
+      "seconds": 21.55
     },
     {
       "id": "fluss-lage",
       "text": "Der Feldherr, der hier hinüberwill, heißt Hannibal, und sein Ziel ist Italien. Vier Tagesmärsche weiter südlich, wo der Fluss ins Meer mündet, ist ein römisches Heer an Land gegangen. Und selbst wenn der Übergang gelingt, liegen vor ihm noch die Alpen.",
       "spoken": "Der Feldherr, der hier hinüberwill, heißt Hannibal, und sein Ziel ist Italien. Vier Tagesmärsche weiter südlich, wo der Fluss ins Meer mündet, ist ein römisches Heer an Land gegangen. Und selbst wenn der Übergang gelingt, liegen vor ihm noch die Alpen.",
-      "seconds": 12.624
+      "seconds": 15.652
     },
     {
       "id": "titel",
       "text": "Folge vier: Über Rhône und Alpen.",
       "spoken": "Folge vier: Über Rhône und Alpen.",
-      "seconds": 2.275
+      "seconds": 2.777
     },
     {
       "id": "plan-hannibal",
       "text": "Rom hat Karthago den Krieg erklärt, nachdem Hannibal in Spanien die Stadt Sagunt erobert hatte, die mit Rom verbündet war. Die Römer hatten erwartet, in Spanien zu kämpfen, doch Hannibal will den Krieg nach Italien tragen. Dort, in der Ebene des Po, leben keltische Völker, die Rom seit dem letzten Krieg feindlich gesinnt sind, und auf sie als Verbündete stützt er seinen Plan. Gegen Frühling bringen ihm Boten ihre Antwort: Die Kelten warten auf ihn, und der Weg über die Alpen ist mühsam, aber nicht unmöglich.",
       "spoken": "Rom hat Karthago den Krieg erklärt, nachdem Hannibal in Spanien die Stadt Sagunt erobert hatte, die mit Rom verbündet war. Die Römer hatten erwartet, in Spanien zu kämpfen, doch Hannibal will den Krieg nach Italien tragen. Dort, in der Ebene des Po, leben keltische Völker, die Rom seit dem letzten Krieg feindlich gesinnt sind, und auf sie als Verbündete stützt er seinen Plan. Gegen Frühling bringen ihm Boten ihre Antwort: Die Kelten warten auf ihn, und der Weg über die Alpen ist mühsam, aber nicht unmöglich.",
-      "seconds": 25.12
+      "seconds": 31.96
     },
     {
       "id": "plan-rom",
-      "text": "Auch Rom will angreifen, und zwar an zwei Orten zugleich. Der Konsul Tiberius Sempronius Longus soll nach Afrika fahren und Karthago selbst bedrohen, während der zweite Konsul, Publius Cornelius Scipio, mit sechzig Schiffen nach Spanien fahren soll. Aber noch bevor die beiden in See stechen, erheben sich die Kelten am Po, weil sie auf das Kommen der Karthager vertrauen. Truppen, die für Scipio bestimmt waren, müssen jetzt gegen sie marschieren, und er muss neue ausheben. Hannibals Plan wirkt also schon, bevor er Italien überhaupt erreicht hat.",
-      "spoken": "Auch Rom will angreifen, und zwar an zwei Orten zugleich. Der Konsul Tiberius Sempronius Longus soll nach Afrika fahren und Karthago selbst bedrohen, während der zweite Konsul, Publius Cornelius Scipio, mit sechzig Schiffen nach Spanien fahren soll. Aber noch bevor die beiden in See stechen, erheben sich die Kelten am Po, weil sie auf das Kommen der Karthager vertrauen. Truppen, die für Scipio bestimmt waren, müssen jetzt gegen sie marschieren, und er muss neue ausheben. Hannibals Plan wirkt also schon, bevor er Italien überhaupt erreicht hat.",
-      "seconds": 27.462
+      "text": "Auch Rom will angreifen, und zwar an zwei Orten zugleich. Der Konsul Tiberius Sempronius Longus soll nach Afrika fahren und Karthago selbst bedrohen, während der zweite Konsul, Publius Cornelius Scipio, mit sechzig Schiffen nach Spanien fahren soll. Aber noch bevor die beiden in See stechen, erheben sich die Kelten am Po, weil sie auf das Kommen der Karthager vertrauen. Truppen, die für Scipio bestimmt waren, müssen jetzt gegen sie marschieren, und er muss neue ausheben. Noch bevor Hannibal Italien erreicht hat, muss Rom dort also schon kämpfen.",
+      "spoken": "Auch Rom will angreifen, und zwar an zwei Orten zugleich. Der Konsul Tiberius Sempronius Longus soll nach Afrika fahren und Karthago selbst bedrohen, während der zweite Konsul, Publius Cornelius Scipio, mit sechzig Schiffen nach Spanien fahren soll. Aber noch bevor die beiden in See stechen, erheben sich die Kelten am Po, weil sie auf das Kommen der Karthager vertrauen. Truppen, die für Scipio bestimmt waren, müssen jetzt gegen sie marschieren, und er muss neue ausheben. Noch bevor Hannibal Italien erreicht hat, muss Rom dort also schon kämpfen.",
+      "seconds": 33.844
     },
     {
       "id": "marsch-heer",
       "text": "Mit rund hunderttausend Mann überschreitet Hannibal den Ebro und unterwirft unter schweren Verlusten das Land bis zu den Pyrenäen. Einen Teil des Heeres lässt er dort zurück, einen anderen schickt er nach Hause, und mit neunundfünfzigtausend Mann zieht er ohne schweres Gepäck über das Gebirge. In Gallien fürchtet er den Aufenthalt mehr als den Krieg. Darum beschenkt er die Häuptlinge am Fuß der Pyrenäen und verspricht ihnen, das Schwert erst in Italien zu ziehen, wenn sie ihn durch ihr Land lassen. Wo Geschenke nicht reichen, setzt er Gewalt ein, und so steht er viel früher an der Rhône, als Scipio es für möglich hält.",
       "spoken": "Mit rund hunderttausend Mann überschreitet Hannibal den Ebro und unterwirft unter schweren Verlusten das Land bis zu den Pyrenäen. Einen Teil des Heeres lässt er dort zurück, einen anderen schickt er nach Hause, und mit neunundfünfzigtausend Mann zieht er ohne schweres Gepäck über das Gebirge. In Gallien fürchtet er den Aufenthalt mehr als den Krieg. Darum beschenkt er die Häuptlinge am Fuß der Pyrenäen und verspricht ihnen, das Schwert erst in Italien zu ziehen, wenn sie ihn durch ihr Land lassen. Wo Geschenke nicht reichen, setzt er Gewalt ein, und so steht er viel früher an der Rhône, als Scipio es für möglich hält.",
-      "seconds": 30.11
+      "seconds": 38.22
     },
     {
       "id": "marsch-scipio",
       "text": "Scipio geht inzwischen mit seiner Flotte bei Massalia, dem heutigen Marseille, an der Mündung der Rhône vor Anker. Er hat gehört, dass Hannibal schon die Pyrenäen überquert, doch er hält ihn noch für weit entfernt, weil der Weg schwierig ist und so viele keltische Völker dazwischen leben. Das ist vernünftig gedacht, und trotzdem ist es falsch. Als ihm gemeldet wird, dass der Feind schon da ist, mag er es kaum glauben. Seine Männer müssen sich noch von der Seefahrt erholen, also schickt er dreihundert seiner besten Reiter aus, um Gewissheit zu bekommen.",
       "spoken": "Scipio geht inzwischen mit seiner Flotte bei Massalia, dem heutigen Marseille, an der Mündung der Rhône vor Anker. Er hat gehört, dass Hannibal schon die Pyrenäen überquert, doch er hält ihn noch für weit entfernt, weil der Weg schwierig ist und so viele keltische Völker dazwischen leben. Das ist vernünftig gedacht, und trotzdem ist es falsch. Als ihm gemeldet wird, dass der Feind schon da ist, mag er es kaum glauben. Seine Männer müssen sich noch von der Seefahrt erholen, also schickt er dreihundert seiner besten Reiter aus, um Gewissheit zu bekommen.",
-      "seconds": 26.14
+      "seconds": 32.692
     },
     {
       "id": "falle-boote",
-      "text": "Vier Tagesmärsche vom Meer entfernt bereitet Hannibal den Übergang vor. Er kauft den Anwohnern ihre Boote ab, und sie helfen gern beim Bau von neuen, weil sie das riesige Heer so schnell wie möglich wieder loswerden wollen. Nach zwei Tagen liegen am Ufer unzählige Fahrzeuge bereit.",
-      "spoken": "Vier Tagesmärsche vom Meer entfernt bereitet Hannibal den Übergang vor. Er kauft den Anwohnern ihre Boote ab, und sie helfen gern beim Bau von neuen, weil sie das riesige Heer so schnell wie möglich wieder loswerden wollen. Nach zwei Tagen liegen am Ufer unzählige Fahrzeuge bereit.",
-      "seconds": 14.509
+      "text": "Knapp vier Tagesmärsche vom Meer entfernt bereitet Hannibal den Übergang vor. Er kauft den Anwohnern ihre Boote ab, und sie helfen gern beim Bau von neuen, weil sie das riesige Heer so schnell wie möglich wieder loswerden wollen. Nach zwei Tagen liegen am Ufer unzählige Fahrzeuge bereit.",
+      "spoken": "Knapp vier Tagesmärsche vom Meer entfernt bereitet Hannibal den Übergang vor. Er kauft den Anwohnern ihre Boote ab, und sie helfen gern beim Bau von neuen, weil sie das riesige Heer so schnell wie möglich wieder loswerden wollen. Nach zwei Tagen liegen am Ufer unzählige Fahrzeuge bereit.",
+      "seconds": 18.231
     },
     {
       "id": "falle-volcae",
       "text": "Doch die Volcae haben fast ihr ganzes Volk auf die andere Seite gebracht, damit der Fluss sie schützt wie eine Mauer, und ihre Reiter und Krieger halten dort das Ufer besetzt. Gegen so viele Feinde lässt sich der Übergang nicht erzwingen, das sieht Hannibal ein. Er kann aber auch nicht bleiben, wo er ist, weil er dann fürchten muss, von allen Seiten angegriffen zu werden.",
       "spoken": "Doch die Volcae haben fast ihr ganzes Volk auf die andere Seite gebracht, damit der Fluss sie schützt wie eine Mauer, und ihre Reiter und Krieger halten dort das Ufer besetzt. Gegen so viele Feinde lässt sich der Übergang nicht erzwingen, das sieht Hannibal ein. Er kann aber auch nicht bleiben, wo er ist, weil er dann fürchten muss, von allen Seiten angegriffen zu werden.",
-      "seconds": 17.672
+      "seconds": 21.787
     },
     {
       "id": "falle-hanno",
       "text": "Darum teilt Hannibal sein Heer. In der dritten Nacht schickt er Hanno, den Sohn des Bomilkar, mit einem Teil der Truppen den Fluss hinauf, geführt von Männern aus der Gegend. Weit oberhalb soll Hanno heimlich übersetzen, auf der anderen Seite zurückkommen und den Volcae in den Rücken fallen, während Hannibal sie von vorn angreift. Damit das gelingt, müssen beide zur rechten Zeit angreifen.",
       "spoken": "Darum teilt Hannibal sein Heer. In der dritten Nacht schickt er Hanno, den Sohn des Bomilkar, mit einem Teil der Truppen den Fluss hinauf, geführt von Männern aus der Gegend. Weit oberhalb soll Hanno heimlich übersetzen, auf der anderen Seite zurückkommen und den Volcae in den Rücken fallen, während Hannibal sie von vorn angreift. Damit das gelingt, müssen beide zur rechten Zeit angreifen.",
-      "seconds": 18.756
+      "seconds": 23.701
     },
     {
       "id": "umweg-insel",
       "text": "Hanno marschiert fast vierzig Kilometer am Ufer entlang, bis eine kleine Insel den Strom teilt und das Wasser flacher wird. Dort fällen seine Männer Bäume und binden Flöße, während die Spanier ihre Kleider in Schläuche stopfen, die Schilde darauflegen und hinüberschwimmen. Hanno lässt die erschöpften Männer einen Tag lang ausruhen, doch er achtet darauf, den richtigen Zeitpunkt nicht zu verpassen.",
       "spoken": "Hanno marschiert fast vierzig Kilometer am Ufer entlang, bis eine kleine Insel den Strom teilt und das Wasser flacher wird. Dort fällen seine Männer Bäume und binden Flöße, während die Spanier ihre Kleider in Schläuche stopfen, die Schilde darauflegen und hinüberschwimmen. Hanno lässt die erschöpften Männer einen Tag lang ausruhen, doch er achtet darauf, den richtigen Zeitpunkt nicht zu verpassen.",
-      "seconds": 19.031
+      "seconds": 24.448
     },
     {
       "id": "umweg-geteilt",
       "text": "Währenddessen wartet Hannibal unten am Fluss auf ein Rauchzeichen. Sein Heer steht nun auf zwei Seiten des Stroms, und Scipio hat dreihundert Reiter ausgeschickt, die ihn finden sollen.",
       "spoken": "Währenddessen wartet Hannibal unten am Fluss auf ein Rauchzeichen. Sein Heer steht nun auf zwei Seiten des Stroms, und Scipio hat dreihundert Reiter ausgeschickt, die ihn finden sollen.",
-      "seconds": 10.032
+      "seconds": 12.51
     },
     {
       "id": "uebergang-rauch",
       "text": "In der fünften Nacht, noch vor Tagesanbruch, marschiert Hanno am anderen Ufer flussabwärts, auf die Volcae zu. Dann steigt drüben Rauch auf, und Hannibal befiehlt seinen Männern, in die Boote zu gehen.",
       "spoken": "In der fünften Nacht, noch vor Tagesanbruch, marschiert Hanno am anderen Ufer flussabwärts, auf die Volcae zu. Dann steigt drüben Rauch auf, und Hannibal befiehlt seinen Männern, in die Boote zu gehen.",
-      "seconds": 10.322
+      "seconds": 13.033
     },
     {
       "id": "uebergang-boote",
-      "text": "Die großen Boote fahren weiter oben und brechen die Strömung, damit die leichten Einbäume unterhalb sicherer hinüberkommen. Viele Pferde schwimmen an Leinen hinterher, andere stehen gesattelt an Bord, damit ihre Reiter sie nach der Landung sofort gebrauchen können. Als die Volcae das sehen, strömen sie ungeordnet aus ihrem Lager ans Wasser. Vom einen Ufer feuern Hannibals Männer ihre Ruderer an, und vom anderen schallen ihnen die Kriegslieder der Volcae entgegen.",
-      "spoken": "Die großen Boote fahren weiter oben und brechen die Strömung, damit die leichten Einbäume unterhalb sicherer hinüberkommen. Viele Pferde schwimmen an Leinen hinterher, andere stehen gesattelt an Bord, damit ihre Reiter sie nach der Landung sofort gebrauchen können. Als die Volcae das sehen, strömen sie ungeordnet aus ihrem Lager ans Wasser. Vom einen Ufer feuern Hannibals Männer ihre Ruderer an, und vom anderen schallen ihnen die Kriegslieder der Volcae entgegen.",
-      "seconds": 23.557
+      "text": "Die großen Boote fahren weiter oben und brechen die Strömung, damit die leichten Einbäume unterhalb sicherer hinüberkommen. Viele Pferde schwimmen an Leinen hinterher, andere stehen gesattelt an Bord, damit ihre Reiter sie nach der Landung sofort gebrauchen können. Schon als die Volcae die Vorbereitungen sahen, sind sie ungeordnet aus ihrem Lager ans Wasser geströmt. Vom einen Ufer feuern Hannibals Männer ihre Ruderer an, und vom anderen schallen ihnen die Kriegslieder der Volcae entgegen.",
+      "spoken": "Die großen Boote fahren weiter oben und brechen die Strömung, damit die leichten Einbäume unterhalb sicherer hinüberkommen. Viele Pferde schwimmen an Leinen hinterher, andere stehen gesattelt an Bord, damit ihre Reiter sie nach der Landung sofort gebrauchen können. Schon als die Volcae die Vorbereitungen sahen, sind sie ungeordnet aus ihrem Lager ans Wasser geströmt. Vom einen Ufer feuern Hannibals Männer ihre Ruderer an, und vom anderen schallen ihnen die Kriegslieder der Volcae entgegen.",
+      "seconds": 31.843
     },
     {
       "id": "uebergang-geschrei",
       "text": "Doch dann bricht hinter den Volcae Geschrei los. Ihr Lager brennt.",
       "spoken": "Doch dann bricht hinter den Volcae Geschrei los. Ihr Lager brennt.",
-      "seconds": 3.541
+      "seconds": 4.574
     },
     {
       "id": "uebergang-kampf",
       "text": "Hanno hat das verlassene Lager genommen, und der größere Teil seiner Männer rückt schon auf das Ufer zu. Einige der Volcae laufen zurück, um ihre Zelte zu retten, andere stellen sich zum Kampf, und so ist ihre Abwehr zerrissen, als Hannibals erste Männer aus den Booten steigen. Jetzt haben die Volcae einen Gegner vor sich und einen im Rücken. Sie versuchen, nach beiden Seiten durchzubrechen, doch sie werden zurückgeworfen.",
       "spoken": "Hanno hat das verlassene Lager genommen, und der größere Teil seiner Männer rückt schon auf das Ufer zu. Einige der Volcae laufen zurück, um ihre Zelte zu retten, andere stellen sich zum Kampf, und so ist ihre Abwehr zerrissen, als Hannibals erste Männer aus den Booten steigen. Jetzt haben die Volcae einen Gegner vor sich und einen im Rücken. Sie versuchen, nach beiden Seiten durchzubrechen, doch sie werden zurückgeworfen.",
-      "seconds": 19.314
+      "seconds": 23.98
     },
     {
       "id": "uebergang-flucht",
       "text": "Schließlich brechen sie dort durch, wo der Weg noch am ehesten frei scheint, und fliehen in ihre Dörfer. Der Fluss hat sie nicht geschützt, weil Hannibal ihre Mauer umgangen hat.",
       "spoken": "Schließlich brechen sie dort durch, wo der Weg noch am ehesten frei scheint, und fliehen in ihre Dörfer. Der Fluss hat sie nicht geschützt, weil Hannibal ihre Mauer umgangen hat.",
-      "seconds": 8.39
+      "seconds": 10.647
     },
     {
       "id": "uebergang-lager",
       "text": "Hannibal holt sein Heer herüber und lagert in dieser Nacht am Fluss. Doch das Schwierigste steht ihm hier noch bevor, denn seine siebenunddreißig Elefanten warten noch auf der anderen Seite.",
       "spoken": "Hannibal holt sein Heer herüber und lagert in dieser Nacht am Fluss. Doch das Schwierigste steht ihm hier noch bevor, denn seine siebenunddreißig Elefanten warten noch auf der anderen Seite.",
-      "seconds": 8.935
+      "seconds": 11.418
     },
     {
       "id": "entscheidung-numidier",
       "text": "Am nächsten Tag hört Hannibal, dass an der Mündung der Rhône eine römische Flotte ankert. Er schickt fünfhundert numidische Reiter los, die herausfinden sollen, wo die Römer stehen und wie viele es sind.",
       "spoken": "Am nächsten Tag hört Hannibal, dass an der Mündung der Rhône eine römische Flotte ankert. Er schickt fünfhundert numidische Reiter los, die herausfinden sollen, wo die Römer stehen und wie viele es sind.",
-      "seconds": 10.53
+      "seconds": 13.039
     },
     {
       "id": "entscheidung-gesandte",
-      "text": "Während sie unterwegs sind, ruft er das Heer zusammen. Die Soldaten fürchten die Römer, aber noch mehr fürchten sie den langen Marsch über die Alpen, von dem man sich Schreckliches erzählt. Nun lässt Hannibal Häuptlinge aus der Ebene des Po zu ihnen sprechen. Sie versprechen, mit gegen Rom zu kämpfen und das Heer auf einem kurzen und sicheren Weg nach Italien zu führen, und dass sie selbst gekommen sind, macht den Männern Mut.",
-      "spoken": "Während sie unterwegs sind, ruft er das Heer zusammen. Die Soldaten fürchten die Römer, aber noch mehr fürchten sie den langen Marsch über die Alpen, von dem man sich Schreckliches erzählt. Nun lässt Hannibal Häuptlinge aus der Ebene des Po zu ihnen sprechen. Sie versprechen, mit gegen Rom zu kämpfen und das Heer auf einem kurzen und sicheren Weg nach Italien zu führen, und dass sie selbst gekommen sind, macht den Männern Mut.",
-      "seconds": 18.763
+      "text": "Während sie unterwegs sind, ruft er das Heer zusammen. Die Soldaten fürchten die Römer, aber noch mehr fürchten sie den langen Marsch über die Alpen, von dem man sich Schreckliches erzählt. Nun lässt Hannibal, so erzählt es Polybios, Häuptlinge aus der Ebene des Po zu ihnen sprechen. Sie versprechen, mit gegen Rom zu kämpfen und das Heer auf einem kurzen und sicheren Weg nach Italien zu führen, und dass sie selbst gekommen sind, macht den Männern Mut.",
+      "spoken": "Während sie unterwegs sind, ruft er das Heer zusammen. Die Soldaten fürchten die Römer, aber noch mehr fürchten sie den langen Marsch über die Alpen, von dem man sich Schreckliches erzählt. Nun lässt Hannibal, so erzählt es Polybios, Häuptlinge aus der Ebene des Po zu ihnen sprechen. Sie versprechen, mit gegen Rom zu kämpfen und das Heer auf einem kurzen und sicheren Weg nach Italien zu führen, und dass sie selbst gekommen sind, macht den Männern Mut.",
+      "seconds": 24.928
     },
     {
       "id": "entscheidung-gefecht",
-      "text": "Kaum ist die Versammlung vorbei, kommen die Numidier zurück, und sie sind auf der Flucht. Nicht weit vom Lager sind sie auf Scipios Reiter gestoßen, und in einem erbitterten Gefecht haben sie mehr als zweihundert Mann verloren. Auch auf der Seite der Römer sind hundertvierzig gefallen, doch die übrigen verfolgen die Numidier bis vor das Lager. Dann reiten sie zurück und melden Scipio, was er kaum glauben wollte.",
-      "spoken": "Kaum ist die Versammlung vorbei, kommen die Numidier zurück, und sie sind auf der Flucht. Nicht weit vom Lager sind sie auf Scipios Reiter gestoßen, und in einem erbitterten Gefecht haben sie mehr als zweihundert Mann verloren. Auch auf der Seite der Römer sind hundertvierzig gefallen, doch die übrigen verfolgen die Numidier bis vor das Lager. Dann reiten sie zurück und melden Scipio, was er kaum glauben wollte.",
-      "seconds": 20.205
+      "text": "Kaum ist die Versammlung vorbei, kommen die Numidier zurück, und sie sind auf der Flucht. Nicht weit vom Lager sind sie auf Scipios Reiter gestoßen, und in einem erbitterten Gefecht haben sie mehr als zweihundert Mann verloren. Auch auf der Seite der Römer sind etwa hundertvierzig gefallen, doch die übrigen verfolgen die Numidier bis vor das Lager. Dann reiten sie zurück und melden Scipio, was er kaum glauben wollte.",
+      "spoken": "Kaum ist die Versammlung vorbei, kommen die Numidier zurück, und sie sind auf der Flucht. Nicht weit vom Lager sind sie auf Scipios Reiter gestoßen, und in einem erbitterten Gefecht haben sie mehr als zweihundert Mann verloren. Auch auf der Seite der Römer sind etwa hundertvierzig gefallen, doch die übrigen verfolgen die Numidier bis vor das Lager. Dann reiten sie zurück und melden Scipio, was er kaum glauben wollte.",
+      "seconds": 25.661
     },
     {
       "id": "entscheidung-scipio",
       "text": "Scipio zögert nicht. Er lässt das Gepäck auf die Schiffe bringen und marschiert mit seinem ganzen Heer den Fluss hinauf, weil er die Schlacht mit Hannibal sucht.",
       "spoken": "Scipio zögert nicht. Er lässt das Gepäck auf die Schiffe bringen und marschiert mit seinem ganzen Heer den Fluss hinauf, weil er die Schlacht mit Hannibal sucht.",
-      "seconds": 7.216
+      "seconds": 8.788
     },
     {
       "id": "entscheidung-wahl",
       "text": "Hannibal dagegen schwankt, ob er weiterziehen oder das erste römische Heer angreifen soll, das ihm in den Weg gekommen ist.",
       "spoken": "Hannibal dagegen schwankt, ob er weiterziehen oder das erste römische Heer angreifen soll, das ihm in den Weg gekommen ist.",
-      "seconds": 6.362
+      "seconds": 7.688
     },
     {
       "id": "entscheidung-sieg",
       "text": "Ein Sieg würde ihn vermutlich von seinem Verfolger befreien, bevor er mit dem ganzen Heer ins Gebirge muss.",
       "spoken": "Ein Sieg würde ihn vermutlich von seinem Verfolger befreien, bevor er mit dem ganzen Heer ins Gebirge muss.",
-      "seconds": 5.468
+      "seconds": 6.573
     },
     {
       "id": "entscheidung-rat",
-      "text": "Doch die Gesandten vom Po raten ihm ab: Er soll seine Kräfte schonen und zuerst Italien angreifen, denn jeder Mann, den er hier verliert, würde ihm dort fehlen. Hannibal hört auf sie.",
-      "spoken": "Doch die Gesandten vom Po raten ihm ab: Er soll seine Kräfte schonen und zuerst Italien angreifen, denn jeder Mann, den er hier verliert, würde ihm dort fehlen. Hannibal hört auf sie.",
-      "seconds": 8.657
+      "text": "Doch die Gesandten vom Po raten ihm, die Schlacht zu meiden und Italien mit einem Heer anzugreifen, das noch nirgends geschwächt ist. Hannibal hört auf sie.",
+      "spoken": "Doch die Gesandten vom Po raten ihm, die Schlacht zu meiden und Italien mit einem Heer anzugreifen, das noch nirgends geschwächt ist. Hannibal hört auf sie.",
+      "seconds": 9.495
     },
     {
       "id": "entscheidung-abzug",
-      "text": "Am Tag nach der Versammlung stellt er bei Sonnenaufgang seine gesamte Reiterei zum Meer hin auf, und hinter diesem Schild marschiert das Fußvolk ab, den Fluss hinauf. Der gerade Weg zu den Alpen ist das nicht, aber je weiter Hannibal sich vom Meer entfernt, desto unwahrscheinlicher wird es, dass er den Römern begegnet. Er selbst bleibt noch zurück, weil die Elefanten noch immer nicht am anderen Ufer sind.",
-      "spoken": "Am Tag nach der Versammlung stellt er bei Sonnenaufgang seine gesamte Reiterei zum Meer hin auf, und hinter diesem Schild marschiert das Fußvolk ab, den Fluss hinauf. Der gerade Weg zu den Alpen ist das nicht, aber je weiter Hannibal sich vom Meer entfernt, desto unwahrscheinlicher wird es, dass er den Römern begegnet. Er selbst bleibt noch zurück, weil die Elefanten noch immer nicht am anderen Ufer sind.",
-      "seconds": 17.735
+      "text": "Am Tag nach der Versammlung stellt er bei Sonnenaufgang seine gesamte Reiterei zum Meer hin auf, und hinter diesem Schild marschiert das Fußvolk ab, den Fluss hinauf. Der gerade Weg zu den Alpen ist das nicht, aber Hannibal rechnet damit, dass er den Römern umso weniger begegnet, je weiter er sich vom Meer entfernt. Er selbst bleibt noch zurück, weil die Elefanten noch immer nicht am anderen Ufer sind.",
+      "spoken": "Am Tag nach der Versammlung stellt er bei Sonnenaufgang seine gesamte Reiterei zum Meer hin auf, und hinter diesem Schild marschiert das Fußvolk ab, den Fluss hinauf. Der gerade Weg zu den Alpen ist das nicht, aber Hannibal rechnet damit, dass er den Römern umso weniger begegnet, je weiter er sich vom Meer entfernt. Er selbst bleibt noch zurück, weil die Elefanten noch immer nicht am anderen Ufer sind.",
+      "seconds": 21.338
     },
     {
       "id": "elefanten-floesse",
       "text": "Bis ans Wasser gehorchen die Tiere ihren Treibern, doch hinein wagen sie sich nicht. Deshalb lässt Hannibal Flöße aneinanderbinden, bis sie zweihundert Fuß weit in den Strom ragen, und mit Erde bedecken, damit sie aussehen wie der Weg an Land. Die Weibchen gehen voran, und die anderen folgen ihnen. Dann werden die Seile durchtrennt, und Boote ziehen die äußersten Flöße mit den Elefanten hinaus auf den Fluss.",
       "spoken": "Bis ans Wasser gehorchen die Tiere ihren Treibern, doch hinein wagen sie sich nicht. Deshalb lässt Hannibal Flöße aneinanderbinden, bis sie zweihundert Fuß weit in den Strom ragen, und mit Erde bedecken, damit sie aussehen wie der Weg an Land. Die Weibchen gehen voran, und die anderen folgen ihnen. Dann werden die Seile durchtrennt, und Boote ziehen die äußersten Flöße mit den Elefanten hinaus auf den Fluss.",
-      "seconds": 20.316
+      "seconds": 25.638
     },
     {
       "id": "elefanten-wasser",
       "text": "Kaum haben die Flöße sich gelöst, geraten die Tiere in Angst und drängen durcheinander, und einige stürzen in den Strom. Doch auch sie kommen hinüber, den Rüssel hoch über dem Wasser. Nun hält Hannibal hier nichts mehr, und mit Elefanten und Reitern folgt er seinem Fußvolk, weg vom Meer.",
       "spoken": "Kaum haben die Flöße sich gelöst, geraten die Tiere in Angst und drängen durcheinander, und einige stürzen in den Strom. Doch auch sie kommen hinüber, den Rüssel hoch über dem Wasser. Nun hält Hannibal hier nichts mehr, und mit Elefanten und Reitern folgt er seinem Fußvolk, weg vom Meer.",
-      "seconds": 14.191
+      "seconds": 17.482
     },
     {
       "id": "zu-spaet-scipio",
       "text": "Etwa drei Tage nach dem Abmarsch erreicht Scipio die Stelle, bereit zur Schlacht, und findet ein leeres Lager. Er ist erstaunt, denn er war überzeugt, dass die Karthager diesen Weg nach Italien niemals wagen würden, weil dort so viele unberechenbare Völker leben.",
       "spoken": "Etwa drei Tage nach dem Abmarsch erreicht Scipio die Stelle, bereit zur Schlacht, und findet ein leeres Lager. Er ist erstaunt, denn er war überzeugt, dass die Karthager diesen Weg nach Italien niemals wagen würden, weil dort so viele unberechenbare Völker leben.",
-      "seconds": 12.938
+      "seconds": 15.977
     },
     {
       "id": "zu-spaet-brueder",
       "text": "Also kehrt er zu seinen Schiffen zurück und teilt seine Kräfte. Sein Bruder Gnaeus fährt mit den meisten Truppen weiter nach Spanien, um dort den Krieg zu führen, während Scipio selbst mit wenigen Männern nach Italien zurücksegelt. Dort will er Hannibal am Fuß der Alpen zuvorkommen, mit dem Heer, das in der Ebene des Po steht.",
       "spoken": "Also kehrt er zu seinen Schiffen zurück und teilt seine Kräfte. Sein Bruder Gnaeus fährt mit den meisten Truppen weiter nach Spanien, um dort den Krieg zu führen, während Scipio selbst mit wenigen Männern nach Italien zurücksegelt. Dort will er Hannibal am Fuß der Alpen zuvorkommen, mit dem Heer, das in der Ebene des Po steht.",
-      "seconds": 15.25
+      "seconds": 18.27
     },
     {
       "id": "zu-spaet-alpen",
       "text": "Hannibal hat die Rhône hinter sich und ist der Schlacht ausgewichen, die Scipio wollte. Mit achtunddreißigtausend Mann zu Fuß und mehr als achttausend Reitern zieht er den Fluss hinauf, zu den Kelten, auf die sein Plan sich stützt. Aber zwischen ihm und ihnen liegen die Alpen, und dort wird er fast die Hälfte dieses Heeres verlieren.",
       "spoken": "Hannibal hat die Rhône hinter sich und ist der Schlacht ausgewichen, die Scipio wollte. Mit achtunddreißigtausend Mann zu Fuß und mehr als achttausend Reitern zieht er den Fluss hinauf, zu den Kelten, auf die sein Plan sich stützt. Aber zwischen ihm und ihnen liegen die Alpen, und dort wird er fast die Hälfte dieses Heeres verlieren.",
-      "seconds": 16.005
+      "seconds": 19.813
     }
   ]
 }
