@@ -1,6 +1,6 @@
 /**
  * A scene's picture in the block style (#435): the ground and what stands on it from WebGL (blocks.ts), and over it, flat,
- * what is ink and not a thing: wakes, rings on the water, lead lines, the glow of fires, strikes, arrows, highlights, words.
+ * what is ink and not a thing: wakes, rings on the water, lead lines, strikes, arrows, highlights, words.
  * Stills, the pages and the film call it the same way, through drawFrame (frame.ts).
  */
 import { Color } from "three";

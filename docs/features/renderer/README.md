@@ -83,7 +83,7 @@ Border blocks stand at fixed places. When the camera comes nearer, a new one gro
 | **The drawing plan**: a list of every block, boat, raft and fire with its place, size, side and mark. From the scene, the second and the ground alone | `src/scene/blocks.ts` | without a browser |
 | **The picture**: WebGL2 through three.js 0.170.0, one file for each part ([below](#who-draws-what)) | `src/web/blocks.ts` | in headless Chrome: the same second, the same bytes |
 | **The finish**, [ink plus depth](../../style.md#ink-plus-depth): soft light, a grain on rock and grass that only turns the light, leaves on the trees; then two passes over the picture: darker hollows at half size, and thin ink with the colour mood. Numbers under `finish` in `data/block-style.json` | `src/web/block-finish.ts`; light and grain in `block-material.ts`, `block-land.ts`, `block-woods.ts` | with the picture |
-| **The flat layer**: wakes, rings, lines, the glow of fires, strikes, arrows, names, captions | `src/web/block-view.ts`, `src/kits/` | with the picture |
+| **The flat layer**: wakes, rings, lines, strikes, arrows, names, captions | `src/web/block-view.ts`, `src/kits/` | with the picture |
 
 ### Who draws what
 
