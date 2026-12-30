@@ -1,8 +1,8 @@
 {
   "event": "the-lost-morning",
-  "hash": "0cb0c416a0ddbcfbff080e964a481c2369bbdc0c03f3d2d51b514308e5a03eb2",
+  "hash": "eaefad411d832a381d16074766fd09d5dd1e6347913a1ca8b07a7427bfb89953",
   "verdict": "supported",
-  "reason": "1.21 [2]-[4] sends Labienus up the height and Considius ahead with the scouts; 1.22 [1]-[4] says Labienus held the summit, Considius wrongly reported it in enemy hands, and the Helvetii moved off. The year 58 is marked guessed and is not contradicted.",
+  "reason": "Caesar 1.21-1.22 has Labienus hold the summit, Considius report wrongly that the enemy held it, Caesar draw back and the Helvetii move on. The guessed year 58 fits the consular date in 1.6 and is not contradicted.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

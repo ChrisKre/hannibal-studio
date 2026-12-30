@@ -14,8 +14,9 @@ node places.ts && node names-prep.ts      # the 89,330 German places, for episod
 SET=names node render.ts                  # its six movements, plain
 SET=night node render.ts                  # five of them as road signs at night
 node board-prep.ts && SET=board node render.ts --at 0   # the 27 stills of the place names storyboard
-node voice.ts licht-alle-orte licht-haken && node board-prep.ts && SOUND=.cache/voice.wav SET=scene2 node render.ts   # scene 2 of that film with its voice (about 5 minutes)
-SPEED=0.7 node voice.ts werkstatt-auswahl werkstatt-haken scene8 && node board-prep.ts && SOUND=.cache/scene8.wav SET=scene8 node render.ts   # scene 8, with a slower voice
+node reich-prep.ts                        # the borders of 1937 for scene 7; its head says which map to save first
+SPEED=0.7 node voice.ts licht-alle-orte licht-haken scene2      # speaks a scene, from its first beat to its last, into .cache/
+node board-prep.ts && SOUND=.cache/scene2.wav SET=scene2 node render.ts   # draws it with its voice; the same up to scene12
 ```
 
 | File | Holds |
@@ -26,9 +27,10 @@ SPEED=0.7 node voice.ts werkstatt-auswahl werkstatt-haken scene8 && node board-p
 | `places.ts`, `names-prep.ts`, `names.ts` | Episode 1, the place names: the places, the sums and the line, the six movements |
 | `names-night.ts` | Five of them in the look the owner chose, [road signs at night](../../docs/design/episode-1-look.md) |
 | `board.ts`, `board-prep.ts` | The stills of the [storyboard](../../series/explainer/place-names/storyboard.md) in the same look, and the borders of the states they need |
-| `scene2.ts`, `voice.ts` | Scene 2 of that storyboard as one run on the spoken text. `voice.ts` speaks it with the studio's own voice, the one place where these prototypes use the studio's code |
-| `scene8.ts` | Scene 8, the same way: nine drawn cases on one sign |
-| `spoken.ts` | When a sentence or a word is spoken, for both scenes |
+| `scene1.ts` to `scene12.ts` | The scenes of that storyboard, each one run on the spoken text |
+| `parts.ts` | What they share: road, signs, brushes, papers, figures, the flight down to the villages, the cut from one picture to the next |
+| `voice.ts`, `spoken.ts` | `voice.ts` speaks a scene with the studio's own voice, the one place where these prototypes use the studio's code; `spoken.ts` says when a sentence or a word is spoken |
+| `reich-prep.ts` | Germany in the borders of 1937, from a map by NordNordWest (CC BY-SA 3.0), and strewn points that stand for a number of places |
 | `render.ts` | Chrome draws, ffmpeg encodes; the same clip rendered twice gave the same file |
 
 The clips, the data and the packages are not in git.

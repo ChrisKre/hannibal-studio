@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says Caesar had no authority to raise the two new legions, since only the Senate was supposed to order that, and that he therefore had to find the money for them himself",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p212"
+    }
+  ],
+  "status": "compared",
+  "hook": "Two of the six legions in this war exist because Caesar did not ask",
+  "compared": {
+    "hash": "78f4b1f51e11ea095fea5bb3dee144947c212d3ebda9c74fef7c769068df8122"
+  }
+}

@@ -6,7 +6,7 @@
  */
 import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
-import { join, relative, sep } from "node:path";
+import { basename, dirname, join, relative, resolve, sep } from "node:path";
 import { checkContext } from "./context.ts";
 import { checkDocs } from "./docs.ts";
 import { checkEpisodes } from "./episodes.ts";
@@ -345,10 +345,12 @@ export const headingAnchor = (h: string): string =>
     .replace(/[^\p{L}\p{N}\s_-]/gu, "")
     .replace(/\s/g, "-");
 
-/** The anchors of the headings in docs/decisions.md and in the full log, docs/decisions/. */
+/** The anchors of the headings in docs/decisions.md and in the full log, docs/decisions/. A series in series/NAME/ shares the repository's. */
 function decisionAnchors(p: Project): Set<string> {
-  const log = join(p.root, "docs", "decisions");
-  const files = [join(p.root, "docs", "decisions.md"), ...(existsSync(log) ? readdirSync(log).map((f) => join(log, f)) : [])];
+  const root = resolve(p.root);
+  const docs = basename(dirname(root)) === "series" ? join(root, "..", "..", "docs") : join(root, "docs");
+  const log = join(docs, "decisions");
+  const files = [join(docs, "decisions.md"), ...(existsSync(log) ? readdirSync(log).map((f) => join(log, f)) : [])];
   const text = files.filter((f) => f.endsWith(".md") && existsSync(f)).map((f) => readFileSync(f, "utf8"));
   return new Set(text.flatMap((t) => [...t.matchAll(/^#{1,6}\s+(.+)$/gm)].map((m) => headingAnchor(m[1]))));
 }

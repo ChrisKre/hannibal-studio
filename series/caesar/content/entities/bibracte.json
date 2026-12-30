@@ -3,5 +3,8 @@
   "name": "Bibracte",
   "names": {
     "caesar": "Bibracte"
-  }
+  },
+  "facts": [
+    "landmark-bibracte-is-mont-beuvray"
+  ]
 }

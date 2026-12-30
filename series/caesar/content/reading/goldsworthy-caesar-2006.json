@@ -1,0 +1,175 @@
+{
+  "document": "goldsworthy-caesar-2006",
+  "passages": {
+    "p212": {
+      "date": "2026-12-30",
+      "hash": "c45f1eb5bb9da6e0b503cf1616dc0ba7cbc2b533bf0945a5b94beae904059ce2",
+      "facts": [
+        "goldsworthy-new-legions-without-the-senate"
+      ],
+      "covered": [
+        "caesars-reason-to-stop-them",
+        "caesar-brings-five-legions"
+      ],
+      "note": "Endnote 12 (called on p213): Caesar 1.10-11, Cicero, De provinciis consularibus 28, Suetonius, Caesar 24"
+    },
+    "p213": {
+      "date": "2026-12-30",
+      "hash": "0f396f2c17f1cc6bd736507569aff37f3f9eafcf01c88f65d4f85d5e9f1163f2",
+      "facts": [],
+      "covered": [
+        "caesar-brings-five-legions",
+        "caesar-leaves-his-province",
+        "aedui-call-for-help"
+      ],
+      "note": "Endnotes 12 and 13 (called on p214): Caesar 1.11, 16"
+    },
+    "p214": {
+      "date": "2026-12-30",
+      "hash": "70b24dd6692ce36ed6222f55190ac07162b1103a66d7d7d7e20ab13baad78a78",
+      "facts": [
+        "goldsworthy-divico-very-old",
+        "goldsworthy-many-groups-not-one-column"
+      ],
+      "covered": [
+        "saone-attack-on-the-last-quarter",
+        "tigurini-and-the-old-defeat",
+        "saone-bridged-in-a-day"
+      ],
+      "note": "Endnotes 13-15: Caesar 1.11-13, 16"
+    },
+    "p215": {
+      "date": "2026-12-30",
+      "hash": "b3c25958f116c6a9a984995ae7c2407b3d8162a57585b41fe7b56f44a473dff7",
+      "facts": [],
+      "covered": [
+        "divico-offers-peace",
+        "divico-gives-no-hostages",
+        "five-hundred-riders-beat-four-thousand",
+        "fifteen-days-behind-them",
+        "roman-grain-runs-short"
+      ],
+      "note": "Endnotes 15-17: Caesar 1.13-16"
+    },
+    "p216": {
+      "date": "2026-12-30",
+      "hash": "3b5bd9d48e38ccb4aff02cb7beda095399b2804a4236a8d93a5e084c3018b247",
+      "facts": [],
+      "covered": [
+        "dumnorix-holds-back-the-grain"
+      ],
+      "note": "Endnotes 17 and 18: Caesar 1.15-20. The coins with Dumnorix' name are not written as a fact yet"
+    },
+    "p217": {
+      "date": "2026-12-30",
+      "hash": "9161dfff5465cd93ef47a4587cba2417b4a9bcd41fb9221622b474e9a74235f8",
+      "facts": [],
+      "covered": [
+        "caesar-spares-dumnorix",
+        "labienus-takes-the-hill"
+      ],
+      "note": "Endnote 18: Caesar 1.16-20. Compares the plan with Marius at Aquae Sextiae"
+    },
+    "p218": {
+      "date": "2026-12-30",
+      "hash": "5db97f2c52cedb7a34131cb47633c7ea375b330e8100dce434947306c3e4e3cc",
+      "facts": [
+        "goldsworthy-considius-tribune-or-prefect",
+        "goldsworthy-lost-morning-could-have-been-a-disaster",
+        "goldsworthy-new-legions-with-caesar-that-morning"
+      ],
+      "covered": [
+        "labienus-takes-the-hill",
+        "considius-false-report"
+      ],
+      "note": "Endnotes 19 and 20: Arrian, Alexander 3.10.1-4; Caesar 1.21-22"
+    },
+    "p219": {
+      "date": "2026-12-30",
+      "hash": "df87e863fd4017a14d9411be18aa2084070b8f4df37bd48cab30031e40c24b40",
+      "facts": [
+        "goldsworthy-caesar-shares-the-blame",
+        "goldsworthy-lost-morning-could-have-been-a-disaster",
+        "goldsworthy-new-legions-not-yet-trusted"
+      ],
+      "covered": [
+        "two-days-of-bread-left",
+        "helvetii-turn-and-follow",
+        "roman-line-on-the-slope"
+      ],
+      "note": "Endnote 21: Caesar 1.23"
+    },
+    "p220": {
+      "date": "2026-12-30",
+      "hash": "8ec3eea028c5badafcd4c806fabbcf5a327c5c4dd073322e6f78e864cc9578bd",
+      "facts": [
+        "goldsworthy-battlefield-not-located",
+        "goldsworthy-new-legions-not-yet-trusted",
+        "goldsworthy-horses-sent-away-only-once"
+      ],
+      "covered": [
+        "roman-line-on-the-slope",
+        "caesar-sends-the-horses-away"
+      ],
+      "note": "Endnote 22 (called on p221): Sallust, Catiline 59; Plutarch, Crassus 11.6"
+    },
+    "p221": {
+      "date": "2026-12-30",
+      "hash": "4658adf25767c45be0ff5c2c0f897f98aaf23696b96489cd35bb30bb23fa6ddb",
+      "facts": [
+        "goldsworthy-horses-sent-away-only-once"
+      ],
+      "covered": [
+        "javelins-pin-the-shields"
+      ],
+      "note": "Endnotes 22 and 23: Caesar 1.24-26"
+    },
+    "p222": {
+      "date": "2026-12-30",
+      "hash": "1498612520c85ce837d91b6db1f03f5df167611f440974f95837246134d1cd60",
+      "facts": [
+        "goldsworthy-new-legions-only-watched",
+        "goldsworthy-flank-attack-a-coincidence",
+        "historians-roman-losses-heavy"
+      ],
+      "covered": [
+        "boii-and-tulingi-in-the-flank",
+        "battle-until-deep-night",
+        "survivors-march-through-the-night"
+      ],
+      "note": "Endnote 23: Caesar 1.24-26"
+    },
+    "p223": {
+      "date": "2026-12-30",
+      "hash": "fe2056bd0268e418e19fdb0f52fa009cf3e02bc88de48d756923713686388a85",
+      "facts": [
+        "goldsworthy-helvetian-numbers-uncertain"
+      ],
+      "covered": [
+        "helvetii-surrender",
+        "six-thousand-flee-by-night",
+        "sent-home-to-rebuild",
+        "boii-stay-with-the-aedui",
+        "caesar-368000-on-the-lists",
+        "caesar-110000-went-home"
+      ],
+      "note": "Endnote 24: Caesar 1.26-29"
+    },
+    "p224": {
+      "date": "2026-12-30",
+      "hash": "315575e3027fdca34706ccf1ce78bc2d0fc13bcda844373c353bea9cd8d89deb",
+      "facts": [],
+      "covered": [
+        "gauls-warn-of-ariovistus"
+      ],
+      "note": "Endnote 25: Caesar 1.30-33"
+    },
+    "p547": {
+      "date": "2026-12-30",
+      "hash": "5b4a3b40f59915a5cd68808b6cbff4fa827eafa1e2d204baa8140ccefff59a09",
+      "facts": [],
+      "covered": [],
+      "note": "Endnotes to chapter 10, up to 31; read with the pages they belong to"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy thinks Caesar placed the newly raised Eleventh and Twelfth legions behind the line, to guard the packs and the baggage, because he was still reluctant to trust such inexperienced soldiers",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p219"
+    },
+    {
+      "source": "goldsworthy-caesar-2006-p220"
+    }
+  ],
+  "status": "compared",
+  "hook": "Two whole legions stand on the hill, and their general does not yet rely on them",
+  "compared": {
+    "hash": "019606ff0860126b9c7deef0caea3fc411a095f025ee95bd96c2c71431fa4ce1"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says the Eleventh and Twelfth legions do not seem to have been brought into the fight and appear only to have watched it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p222"
+    }
+  ],
+  "status": "compared",
+  "hook": "The battle was hard fought, and two legions seem to have only looked on",
+  "compared": {
+    "hash": "aa81cf5a4c862178febdbd6aaa83741051e487b953e5dc6965d126724a68dca9"
+  }
+}
