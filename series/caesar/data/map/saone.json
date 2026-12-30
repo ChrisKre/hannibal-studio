@@ -1,0 +1,86 @@
+{
+  "about": "A stretch of the Saône, close: the ground of view 6 of episode 1. WHERE THE HELVETII CROSSED IS NOT KNOWN: no fact names the place, and the storyboard says so in the picture. Every number here is a choice, not a measurement; the build records what came out in saone.build.json.",
+  "projection": {
+    "kind": "transverse mercator, WGS 84",
+    "lon0": 4.76,
+    "lat0": 45.95,
+    "k0": 1,
+    "why": "Conformal, centred on the stage: the scale error is under 0.001 %."
+  },
+  "stage": {
+    "west": -9600,
+    "east": 9600,
+    "south": -5400,
+    "north": 5400,
+    "cell": 10,
+    "why": "19.2 by 10.8 km, 16:9: one place, seen 7 km wide, with room for the woods the Tigurini flee into and the legions' way to it. The cell of 10 m is finer than the measured heights (30 m): it keeps banks and slopes smooth close up and adds no detail."
+  },
+  "water": {
+    "west": -60000,
+    "east": 198000,
+    "south": -12000,
+    "north": 222000,
+    "cell": 60,
+    "riverKm2": 3000,
+    "plain": {
+      "radius": 1200,
+      "relief": 60,
+      "km2": 3000
+    },
+    "tiles": [
+      "N45_00_E003_00",
+      "N45_00_E004_00",
+      "N45_00_E005_00",
+      "N45_00_E006_00",
+      "N45_00_E007_00",
+      "N46_00_E003_00",
+      "N46_00_E004_00",
+      "N46_00_E005_00",
+      "N46_00_E006_00",
+      "N46_00_E007_00",
+      "N47_00_E003_00",
+      "N47_00_E004_00",
+      "N47_00_E005_00",
+      "N47_00_E006_00",
+      "N47_00_E007_00"
+    ],
+    "thin": 1,
+    "why": "Computed at 60 m over 15 tiles; the head of the Saône beyond 48 N is left out. Only the Saône itself is drawn (3,000 km²): on this flat land the heights cannot tell where smaller streams ran, and would draw a false second arm. The banks are the water body mask's: today's river, dammed and straightened."
+  },
+  "lakes": [],
+  "lakesWhy": "No lake here belongs to the story: what the mask calls lakes are ponds and pits under one square kilometre. They are level ground.",
+  "tiles": [
+    "N45_00_E004_00",
+    "N46_00_E004_00"
+  ],
+  "marks": [
+    {
+      "id": "saone-crossing",
+      "label": "Übergang: Stelle nicht überliefert",
+      "lon": 4.7742,
+      "lat": 45.9396,
+      "grade": "chosen",
+      "why": "No fact names the place. The studio chose a bend of the river some 20 km north of Lyon for the approved storyboard, because the picture needs a broad river with room on both banks. It is an example, not an identification."
+    }
+  ],
+  "shots": {
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 16000
+    },
+    "crossing": {
+      "x": 900,
+      "y": -1200,
+      "width": 7000
+    }
+  },
+  "relief": {
+    "azimuth": 315,
+    "altitude": 45,
+    "flat": 160,
+    "top": 700,
+    "fine": true,
+    "why": "Light from the north-west, as on the other stages. top is above the highest ground of the stage. fine: keeps what a whole byte would round away, or the gentle slopes the troops stand on come in steps."
+  }
+}

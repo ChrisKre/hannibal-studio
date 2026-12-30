@@ -10,7 +10,7 @@ import { afterEach, test } from "node:test";
 import { chromePath } from "../src/map/stills.ts";
 import type { Projection } from "../src/geo/projection.ts";
 import { borderBlocks, citiesOf, landUnder, MAP, realmsOf } from "../src/scene/block-map.ts";
-import { blockGround, distance, type Footing, footing, heights, held, TILT } from "../src/scene/block-ground.ts";
+import { blockGround, distance, type Footing, footing, heights, held, isOpen, TILT } from "../src/scene/block-ground.ts";
 import { type Block, clearings, notInBlocks, planAt, sizeAt } from "../src/scene/blocks.ts";
 import { sceneStills } from "../src/scene/command.ts";
 import { resolve, type Scene, type SceneFile, type Script } from "../src/scene/model.ts";
@@ -313,6 +313,27 @@ test("Campaign map: a stage that says so has its lakes at their own height, larg
   const wood = (g: typeof a, x: number, y: number) => g.wood[Math.floor((14400 - y) / cell / 4) * Math.ceil(w / 4) + Math.floor((x + 24000) / cell / 4)]!;
   for (let y = 12000; y > -8000; y -= 480) assert.equal(wood(b, 10000, y), 0, "a tree on the river");
   assert.ok(b.wood.some((v) => v > 0));
+});
+
+test("Close ground: a stage that says so is raised less and keeps places open; without it nothing changes", () => {
+  const [w, h, cell] = [400, 240, 20];
+  const plain: Stage = { box: { west: -4000, east: 4000, south: -2400, north: 2400, cell }, width: w, height: h, relief: { flat: 160, top: 1800 }, saddle: null };
+  const relief = new Uint8Array(w * h * 4);
+  const up = Math.round(Math.sqrt(600 / 1800) * 255);
+  for (let i = 0; i < w * h; i++) relief.set([160, up, 0, 255], 4 * i);
+  const none: Rivers = { km2Min: 100, lines: [] };
+  const a = blockGround(plain, relief, none);
+  assert.equal(a.open, undefined);
+  // Where a wood stands without it: the open place is laid there.
+  const ww = Math.ceil(w / 4);
+  const full = a.wood.findIndex((v) => v >= 1);
+  assert.ok(full >= 0, "the invented ground has a wood");
+  const [x, y] = [-4000 + ((full % ww) + 0.5) * 4 * cell, 2400 - (Math.floor(full / ww) + 0.5) * 4 * cell];
+  const b = blockGround({ ...plain, drawn: { heights: 0.5, open: [{ x, y, r: 400 }] } }, relief, none);
+  assert.ok(Math.abs(footing(b).height(0, 0) - footing(a).height(0, 0) / 2) < 1, "half as high");
+  assert.ok(isOpen(b, x, y) && !isOpen(b, x + 600, y) && !isOpen(a, x, y));
+  assert.equal(b.wood[full], 0);
+  for (let i = 0; i < a.wood.length; i++) if (!isOpen(b, -4000 + ((i % ww) + 0.5) * 4 * cell, 2400 - (Math.floor(i / ww) + 0.5) * 4 * cell)) assert.equal(b.wood[i], a.wood[i], "elsewhere the woods stay");
 });
 
 function hasChrome(): boolean {

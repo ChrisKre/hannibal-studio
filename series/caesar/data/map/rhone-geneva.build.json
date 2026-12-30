@@ -1,0 +1,94 @@
+{
+  "stage": {
+    "width": 4480,
+    "height": 2520,
+    "cell": 10,
+    "heights": {
+      "min": 328,
+      "max": 1713.5
+    }
+  },
+  "config": "40fd0350cf0d2679d27c1c747ba485acd09da743057fc0c65d2f70d0b8ab8535",
+  "inputs": {
+    "dem/N45_00_E005_00": "4eeb2dca54ba63c0e0e25407df5d1f128dbcaa5cb315bae63b00d78921061dcf",
+    "wbm/N45_00_E005_00": "e3d5ca6335a1470faa6cabab89cc215e481e9edc44d5fdbd812ffd93f8c79062",
+    "dem/N45_00_E006_00": "c33ccb8ac9641eaeefe65585f8ae715bba023ed350ceeea4d198712ddab44bce",
+    "wbm/N45_00_E006_00": "c76a5df65b7595aa11a06ebae2c836e8b98b7b3aede942c58659945b6c505bf3",
+    "dem/N46_00_E005_00": "8fac93eb4ebc73a060e0fc93ff83d1344d5a795c87da74b5beddce7df2fd4816",
+    "wbm/N46_00_E005_00": "27c284dbc658ee46c21abb970aa24c02f7d9937b3d521ebfd78b4ac58b3a6ec6",
+    "dem/N46_00_E006_00": "43372378d9fdbcba2d8acd6a2b58c8a0d19ba7d2d49e16297bc48d9365f26493",
+    "wbm/N46_00_E006_00": "5d25a24d235d2041dc583b69eada19e10cc52acf9112377632638aecc95513e0",
+    "site/geneva": "2c8d617e750d6aff5e41a57f9ed62df2a5a0761170abe6aa0ab30b50a4095b18",
+    "dem/N45_00_E007_00": "638c155dd9a5f0b7ee818146def740093da33cee4606071b2bbf7ce3fa00ab95",
+    "wbm/N45_00_E007_00": "e397b4bba57725a096f3c2b131d8af299c01707c41873a00f317ee07dee08daa",
+    "dem/N45_00_E008_00": "02fac5d646f443f4f288a3d59b4cb995300e1c4fcbe4b5c1c6078a165a3d9ad4",
+    "wbm/N45_00_E008_00": "caf3d7744d49cba0bf532a71911145b6d5507788737cba327377b8cc50b3eee2",
+    "dem/N46_00_E007_00": "426e3d1492d94e4f23d444843f852ff5be675da5c4c14e661b5642006864047d",
+    "wbm/N46_00_E007_00": "cb5939186994bd308f86e6903acd916afb94074684b0b1ffaf9957698be75032",
+    "dem/N46_00_E008_00": "47769664394ee1ff3b51f5c1b43a3441d7f7bce8d086d0ed2f3a892b895fae3e",
+    "wbm/N46_00_E008_00": "c79ac2a9932e5c1161c2014b8d36c033ec822ee1c1df802d632b0734a5174574"
+  },
+  "code": {
+    "build.ts": "291884fc956fc28783c4f9f4ce3a53941ace745a324d5fa1356d4cbae8adad42",
+    "hydrology.ts": "bc4bbdf39acfad87295be7027876a5d2f63c3a3ff0fff5fc93a0518c52eed2a6",
+    "projection.ts": "56c2b93c2b990a42efe38fe4b7792fac3eba9f96f2fbd7d6bcd444a26e693e89",
+    "tiff.ts": "af21d1d985f0b12da3f536409637622c5e46e5a1d47287b363693658043ab55e"
+  },
+  "outputs": {
+    "relief.bin": "36469d0f71c8a9fbe4ec6923027430cba02c6f19dbc9c589c3623e225b9e24e6",
+    "rivers.json": "3c1159b6d15b241831caea2c452f10ad1990f850f955af79e54c972ab39276c0",
+    "stage.json": "fd926dc582104747c90f103f68f7f91e0d6c7e67cb1c871584e235d930281077"
+  },
+  "lakes": {
+    "note": "Water body mask value 2 (lake), connected, at least 0.05 km². The heights hold their surface; no river is drawn across them. `water`: drawn as a lake; every other one is level ground.",
+    "list": [
+      {
+        "lon": 6.1779,
+        "lat": 46.2498,
+        "km2": 24.63,
+        "surface": 368,
+        "water": "Genfersee"
+      },
+      {
+        "lon": 5.9467,
+        "lat": 46.1305,
+        "km2": 0.05,
+        "surface": 331
+      }
+    ]
+  },
+  "rivers": {
+    "km2Min": 1000,
+    "lines": 3,
+    "vertices": 920,
+    "maskRiverPixelsOnStage": 72333,
+    "withinAbout100mOfADrawnRiver": 0.891
+  },
+  "measured": {
+    "milliseconds": {
+      "read inputs": 357,
+      "decode tiles": 6106,
+      "resample water grid": 1961,
+      "flood, directions, upstream area": 1373,
+      "local relief": 359,
+      "river lines": 59,
+      "resample stage": 6833,
+      "relief": 1303,
+      "lakes": 197,
+      "saddle": 0,
+      "comparison with the mask": 58,
+      "hashes": 326,
+      "total": 31971
+    },
+    "waterCells": 2530000,
+    "stageCells": 11289600
+  },
+  "places": [
+    {
+      "id": "geneva",
+      "label": "Genava",
+      "grade": "gazetteer",
+      "from": "pleiades 177528"
+    }
+  ]
+}
