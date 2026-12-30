@@ -1,0 +1,15 @@
+{
+  "claim": "Hoyos says Hannibal's approach to the walls of Rome in 211 left the Romans a lasting memory of danger and alarm, and the proverbial cry 'Hannibal at the gates!'",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c11.2"
+    }
+  ],
+  "when": "211 BC",
+  "hook": "The cry 'Hannibal at the gates!' becomes a proverb",
+  "status": "compared",
+  "compared": {
+    "hash": "64e85d03a0690d37525dc37d78532fe28948c7b93f0ec242ddf7a4c73c51d4d2"
+  }
+}

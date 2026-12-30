@@ -1,0 +1,22 @@
+{
+  "title": "Before Capua, Hannibal decides to make for Rome",
+  "facts": [
+    "livy-hannibal-admits-the-missed-chance"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "211",
+      "to": "211",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-attacks-the-siege-lines"
+  ],
+  "before": [
+    "hannibal-leaves-capua-for-rome"
+  ]
+}
