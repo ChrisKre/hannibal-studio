@@ -1,0 +1,8 @@
+{
+  "fact": "built-land-1975-2020",
+  "hash": "388757f71830ce1382a3199a1ece8b441ba2a354d0db78ba75461dbdb1ab919f",
+  "verdict": "supported",
+  "reason": "Section [3] gives 40.5 for 1975 and 52.0 for 2020, and [4] gives 28 percent, which the arithmetic confirms (11.5 / 40.5). Sections [1] and [2] support the rectangle, the surface covered by buildings and the satellite origin.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

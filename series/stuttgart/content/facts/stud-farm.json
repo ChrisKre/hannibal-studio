@@ -1,0 +1,15 @@
+{
+  "claim": "Duke Liudolf of Swabia is supposed to have laid out a horse stud farm around 950, which gave the settlement that grew there its name",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "stadtgeschichte"
+    }
+  ],
+  "when": "about 950",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "dd843ffdab975e68e3dd581c20500dbf3c9e421c137e6cc57016dc3bd60a1843"
+  }
+}

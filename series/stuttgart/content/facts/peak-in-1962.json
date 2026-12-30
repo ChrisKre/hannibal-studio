@@ -1,0 +1,15 @@
+{
+  "claim": "Stuttgart reached its highest population in 1962, about 640,000; afterwards, as more people had cars, it lost inhabitants to the surrounding places",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "dreizler-2006"
+    }
+  ],
+  "when": "1962",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "69ff95d969e469a56f2770cb71179774bfc80af88113226785ca4d75b330fa82"
+  }
+}

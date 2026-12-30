@@ -1,0 +1,9 @@
+Built-up surface in and around Stuttgart, summed from GHS-BUILT-S R2023A.
+
+[1] What was summed: every cell of the data set between longitude 9.04 and 9.32 east and latitude 48.69 and 48.87 north. This is a rectangle about the size of the city's reach. It is not the city's boundary: parts of neighbouring places lie inside it. Each cell says how many square metres in it are covered by buildings.
+
+[2] Files: https://jrc-ghsl.s3.eu-central-1.amazonaws.com/ghs-built-s/r2023a/4326/3asec/YEAR/GHS_BUILT_S_EYEAR_GLOBE_R2023A_4326_3ss_V1_0.tif, one for each year. The data set derives them from satellite pictures. Its later years, 2025 and 2030, are projections and were not used.
+
+[3] Built-up surface in square kilometres: 1975: 40.5. 1980: 41.9. 1985: 43.2. 1990: 44.6. 1995: 46.1. 2000: 47.6. 2005: 48.7. 2010: 49.8. 2015: 51.0. 2020: 52.0.
+
+[4] From 1975 to 2020 the surface grew by 11.5 square kilometres, 28 percent.

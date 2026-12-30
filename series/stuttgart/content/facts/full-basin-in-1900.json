@@ -1,0 +1,15 @@
+{
+  "claim": "By 1900 people moving in with industry had brought the population to over 176,000; the basin could not provide the land that was needed, so the slopes around it and some places nearby changed strongly too",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "dreizler-2006"
+    }
+  ],
+  "when": "1852-1900",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "430c0f8e8b03e51900a029b53baa0a2c43bf140abf3048e405f50896552dc90b"
+  }
+}

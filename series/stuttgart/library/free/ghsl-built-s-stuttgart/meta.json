@@ -1,0 +1,9 @@
+{
+  "author": "European Commission, Joint Research Centre (Pesaresi, Politis)",
+  "title": "GHS-BUILT-S R2023A, built-up surface from satellite pictures, measured around Stuttgart",
+  "translator": "none (a measurement of the data set, written down by an assistant)",
+  "edition": "R2023A, WGS84, 3 arc seconds, every five years 1975 to 2020; read 30 December 2026",
+  "licence": "CC BY 4.0: name the European Commission, Joint Research Centre, as the source, and say that it was changed",
+  "url": "https://registry.opendata.aws/ghs-built-s/",
+  "language": "en"
+}

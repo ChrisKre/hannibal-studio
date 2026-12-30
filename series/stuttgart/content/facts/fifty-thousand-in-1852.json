@@ -1,0 +1,15 @@
+{
+  "claim": "In 1852 about 50,000 people lived in what is today the city's area; the settled land of Stuttgart itself, the capital, lay mostly in today's central district, and the outer districts of today were relatively small communities of their own",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "dreizler-2006"
+    }
+  ],
+  "when": "1852",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "97a5702b2c85ca3049da6d4fb5dcd99cbce41843008b692d387da758873e0e17"
+  }
+}

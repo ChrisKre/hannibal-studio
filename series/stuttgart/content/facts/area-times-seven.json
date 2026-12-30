@@ -1,0 +1,15 @@
+{
+  "claim": "By taking in its neighbours, the last of them by force in the Nazi years, the city's area grew from just under 3,000 hectares to over 21,000",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "stadtgeschichte"
+    }
+  ],
+  "when": "1905-1942",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "2abb2e60a421ff76cde7b0988b905d466af683deb0e58cd53821f38c80ffd697"
+  }
+}

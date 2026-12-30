@@ -1,0 +1,24 @@
+{
+  "claim": "Measured from satellite pictures, the surface covered by buildings in a rectangle in and around Stuttgart grew from 40.5 square kilometres in 1975 to 52.0 in 2020, by 28 percent",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "ghsl-measured",
+      "words": "From 1975 to 2020 the surface grew by 11.5 square kilometres, 28 percent"
+    },
+    {
+      "source": "ghsl-measured",
+      "words": "1975: 40.5"
+    },
+    {
+      "source": "ghsl-measured",
+      "words": "2020: 52.0"
+    }
+  ],
+  "when": "1975-2020",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "98b741c6a98e46b4603b3e49ceba1ee65fd72b3744ec76c8cef405c2082c6efc"
+  }
+}
