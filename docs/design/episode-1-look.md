@@ -1,6 +1,6 @@
 # The look of the first episode: place names
 
-**Open, not decided.** Four looks for the episode on places ending in -ow and -itz ([ideas, number 30](../../series/explainer/knowledge/ideas.md)), each drawn twice from the real data: the whole country, and about 110 km across round Lüchow in the Wendland, where both kinds of names meet. Prototypes outside the engine; the owner picks.
+**Decided on 30 December 2026: road signs at night** ([decisions](../decisions.md#the-look)). Four looks for the episode on places ending in -ow and -itz ([ideas, number 30](../../series/explainer/knowledge/ideas.md)), each drawn twice from the real data: the whole country, and about 110 km across round Lüchow in the Wendland, where both kinds of names meet. Prototypes outside the engine.
 
 **Data:** the 89,330 German places of [Overture Maps, release 2026-12-16](https://docs.overturemaps.org/guides/divisions), ODbL, © OpenStreetMap contributors; outline and rivers from Natural Earth. 3,071 end in -ow or -itz, 95.3 % of them east of 11° east, against 48.2 % of all places: the same as the count in the list of ideas. That the endings are Slavic is not said in any picture; its sources are still being looked for.
 
@@ -16,9 +16,20 @@
 ![Two-colour print](episode-1-look/zweifarbdruck.jpg)
 ![Cut paper](episode-1-look/papierschnitt.jpg)
 
-## Recommendation
+## The chosen look
 
-**Ortsschild bei Nacht for the whole film.** The coloured endings of the Wortkarte can be taken into it for the moment when -ow and -itz are told apart. A trial clip of 15 seconds exists: a light sweeps the dark country, the signs answer, then the view goes down to the Wendland.
+**Ortsschild bei Nacht for the whole film.** A trial clip of 15 seconds exists: a light sweeps the dark country, the signs answer, then the view goes down to the Wendland.
+
+| Part | How |
+|---|---|
+| Ground | `#07090d`, land `#11161e`, its edge `#2c3746`, rivers `#24435e` |
+| All places | Faint dots, blue-grey |
+| -ow and -itz | Yellow signs `#ffce00` with a soft glow; the name in black once it can be read |
+| -itz, where it is told apart | Orange `#ff7a1a`. Tried beside white and green: white is mixed up with the western points, green looks like a third thing |
+| -ingen and -heim | Pale dots `#cfe3ff` |
+| Lettering | Barlow Semi Condensed; the title is a place sign itself |
+
+![-ow in yellow, -itz in orange](episode-1-look/zwei-farben.jpg)
 
 ## What we learned
 
