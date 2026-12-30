@@ -1,0 +1,109 @@
+{
+  "about": "The presumed plain of the three camps and of the battle against Ariovistus, close: views 10 and 11 of episode 2. THE PLACE IS DISPUTED: the notes of the Landmark edition prefer the area of Belfort (fact landmark-ariovistus-near-belfort), others Alsace. Which spot in that area it was, nobody knows. Every number here is a choice, not a measurement; the build records what came out in ariovistus-camps.build.json.",
+  "projection": {
+    "kind": "transverse mercator, WGS 84",
+    "lon0": 6.985,
+    "lat0": 47.685,
+    "k0": 1,
+    "why": "Conformal, centred on the stage: the scale error is under 0.001 %."
+  },
+  "stage": {
+    "west": -9600,
+    "east": 9600,
+    "south": -5400,
+    "north": 5400,
+    "cell": 10,
+    "why": "19.2 by 10.8 km, for pictures of 4.2 to 8.5 km: two camps two miles apart and a third between them and the hills. The cell of 10 m is finer than the measured heights (30 m): it keeps banks and slopes smooth close up and adds no detail."
+  },
+  "water": {
+    "west": -60000,
+    "east": 60000,
+    "south": -25020,
+    "north": 30000,
+    "cell": 60,
+    "riverKm2": 1500,
+    "plain": {
+      "radius": 1200,
+      "relief": 60,
+      "km2": 1500
+    },
+    "tiles": [
+      "N47_00_E006_00",
+      "N47_00_E007_00"
+    ],
+    "thin": 1,
+    "why": "No river is drawn: Caesar names none here, and brooks would come out some 30 m wide across the field."
+  },
+  "lakes": [],
+  "lakesWhy": "No lake here belongs to the story: what the mask calls lakes are ponds and pits. They are level ground.",
+  "tiles": [
+    "N47_00_E006_00",
+    "N47_00_E007_00"
+  ],
+  "drawn": {
+    "open": [
+      {
+        "x": -100,
+        "y": -150,
+        "r": 1000
+      },
+      {
+        "x": 1000,
+        "y": -300,
+        "r": 900
+      },
+      {
+        "x": 2300,
+        "y": -400,
+        "r": 900
+      },
+      {
+        "x": -1200,
+        "y": 100,
+        "r": 700
+      },
+      {
+        "x": -100,
+        "y": 900,
+        "r": 700
+      }
+    ],
+    "why": "The invented woods would hide the lines and the camps. No source says what grew there. heights: raised 1.2 times life, not three times: Caesar names no slope in this battle, and the edges of today's woods in the measured heights look like cliffs.",
+    "heights": 0.4
+  },
+  "marks": [
+    {
+      "id": "battle-against-ariovistus",
+      "label": "Schlachtfeld, vermutet",
+      "lon": 6.984,
+      "lat": 47.683,
+      "grade": "chosen",
+      "why": "The area follows the notes of the Landmark edition; the spot is the studio's reading of today's ground."
+    }
+  ],
+  "shots": {
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 15000
+    },
+    "camps": {
+      "x": 900,
+      "y": 300,
+      "width": 8500
+    },
+    "battle": {
+      "x": -100,
+      "y": -120,
+      "width": 4200
+    }
+  },
+  "relief": {
+    "azimuth": 315,
+    "altitude": 45,
+    "flat": 160,
+    "top": 1300,
+    "fine": true,
+    "why": "Light from the north-west, as on the other stages. top is above the highest ground of the stage. fine: keeps what a whole byte would round away."
+  }
+}

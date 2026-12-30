@@ -1,0 +1,94 @@
+{
+  "about": "Example ground for the talk of Caesar and Ariovistus, close: view 9 of episode 2. NOBODY KNOWS WHERE THIS MOUND WAS: Caesar only names a large earth mound in a wide plain. This is a real low hill in the plain east of Belfort that fits the story, and every picture has to say that it is an example. Every number here is a choice, not a measurement; the build records what came out in talk-hill.build.json.",
+  "projection": {
+    "kind": "transverse mercator, WGS 84",
+    "lon0": 7.107,
+    "lat0": 47.69,
+    "k0": 1,
+    "why": "Conformal, centred on the stage: the scale error is under 0.001 %."
+  },
+  "stage": {
+    "west": -8000,
+    "east": 8000,
+    "south": -4500,
+    "north": 4500,
+    "cell": 10,
+    "why": "16 by 9 km, for pictures of 4 km: one low hill with open ground on both sides. The cell of 10 m is finer than the measured heights (30 m): it keeps banks and slopes smooth close up and adds no detail."
+  },
+  "water": {
+    "west": -60000,
+    "east": 60000,
+    "south": -25020,
+    "north": 30000,
+    "cell": 60,
+    "riverKm2": 1500,
+    "plain": {
+      "radius": 1200,
+      "relief": 60,
+      "km2": 1500
+    },
+    "tiles": [
+      "N47_00_E006_00",
+      "N47_00_E007_00"
+    ],
+    "thin": 1,
+    "why": "No river is drawn: Caesar names none here."
+  },
+  "lakes": [],
+  "lakesWhy": "No lake here belongs to the story: what the mask calls lakes are ponds and pits. They are level ground.",
+  "tiles": [
+    "N47_00_E006_00",
+    "N47_00_E007_00"
+  ],
+  "drawn": {
+    "heights": 0.75,
+    "open": [
+      {
+        "x": 0,
+        "y": 0,
+        "r": 900
+      },
+      {
+        "x": -1100,
+        "y": 0,
+        "r": 800
+      },
+      {
+        "x": 1100,
+        "y": 0,
+        "r": 800
+      }
+    ],
+    "why": "Caesar speaks of a wide plain; the hill and both lines of horsemen must be seen. heights: raised 2.25 times life, not three times, or the edges of today's woods in the measured heights look like cliffs."
+  },
+  "marks": [
+    {
+      "id": "talk-hill",
+      "label": "Beispielgelände: Wo dieser Hügel lag, ist nicht bekannt",
+      "lon": 7.107,
+      "lat": 47.69,
+      "grade": "chosen",
+      "why": "Chosen for its shape; it says nothing about where the armies stood."
+    }
+  ],
+  "shots": {
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 13000
+    },
+    "hill": {
+      "x": 0,
+      "y": 0,
+      "width": 4000
+    }
+  },
+  "relief": {
+    "azimuth": 315,
+    "altitude": 45,
+    "flat": 160,
+    "top": 700,
+    "fine": true,
+    "why": "Light from the north-west, as on the other stages. top is above the highest ground of the stage. fine: keeps what a whole byte would round away."
+  }
+}

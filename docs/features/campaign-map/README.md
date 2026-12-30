@@ -259,6 +259,10 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 
 ![Speech from the top of the pole, to the right over the flag and to the left](evidence/ribbon-pole.jpg)
 
+**A sign of a unit without a commander points at its men** where the picture draws them, and never covers them. They stand up to 8 km beside the unit's place in the scene file; where a commander leads, that place belongs to his banner.
+
+![Signs before, beside the men, and now, on them](evidence/signs-on-men.jpg)
+
 **Date, place and caption** stand on a strip of the same parchment, which hardly moves: a date runs out to the right, a caption opens from its middle. Dates keep the letters of the names on the map.
 
 ![A date and a caption, before on a dark plate and now on a strip of parchment](evidence/strip.jpg)

@@ -10,7 +10,7 @@
 import { momentOf } from "../scene/model.ts";
 import type { Card } from "../scene/cards.ts";
 import { type BlockView, dropBlocks } from "./block-view.ts";
-import { drawCard, loadCard } from "./cards.ts";
+import { drawCard, dropCard, loadCard } from "./cards.ts";
 import { drawFrame } from "./frame.ts";
 import { UNITS } from "./ground.ts";
 import { loadScene, lookOf } from "./scene-load.ts";
@@ -44,12 +44,13 @@ async function main(): Promise<void> {
   const ctx = canvas.getContext("2d", { willReadFrequently: true })!;
   const scale = Math.min(W, H) / UNITS;
   let shown: string | null = null;
-  let held: { key: string; draw: (t: number) => void } | null = null;
+  let held: { key: string; draw: (t: number) => void; drop?: () => void } | null = null;
   for (;;) {
     const job = (await (await fetch(`/job?worker=${worker}`)).json()) as Job;
     if ("done" in job) break;
     const key = job.scene ? `scene:${job.scene}` : `card:${JSON.stringify(job.card)}`;
     if (held?.key !== key) {
+      held?.drop?.();
       held = null;
       // Several scenes may share a stage: it is kept until a job needs another one.
       const stage = job.card?.stage ?? (await (await fetch(`/content/scenes/${job.scene}.json`)).json() as { stage: string }).stage;
@@ -63,7 +64,7 @@ async function main(): Promise<void> {
       } else {
         const card = await loadCard(job.card!, look);
         blocks = card.assets.blocks;
-        held = { key, draw: (t) => drawCard(ctx, card, t, W, H) };
+        held = { key, draw: (t) => drawCard(ctx, card, t, W, H), drop: () => dropCard(card) };
       }
       await fetch("/drawer", { method: "POST", body: blocks.drawer });
     }

@@ -120,3 +120,18 @@ export const CITY_IDS: readonly string[] = CITIES.map((c) => c.id);
 export const GERMAN = series.german as Record<"sides" | "whose" | "people" | "pieces" | "on_the_map", Record<string, string>>;
 /** The series' name on the intro, the end screen and the studio's page. */
 export const TITLE: string = series.title;
+/** A view of the map: its middle in stage metres and the picture's width. */
+export interface CardView {
+  look: readonly number[];
+  width_km: number;
+}
+/** The series' cards (src/scene/cards.ts): whose shield and spears they carry, the stage and year of the map behind them, the view every card begins with, and where a title opens whose episode names no place. */
+export interface CardSettings {
+  side: Side;
+  stage: string;
+  year: number;
+  wide: CardView;
+  near: CardView;
+}
+/** None: the series has no cards. */
+export const CARDS = (series as { cards?: CardSettings }).cards;

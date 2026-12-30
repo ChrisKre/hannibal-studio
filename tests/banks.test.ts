@@ -45,6 +45,14 @@ test("Banks: a river broken into pieces is one river, a side river another; left
   assert.equal(sideOf(course, [700, 30000]).bank, null, "beyond its mouth there is no bank");
 });
 
+test("Banks: a side river that ends beside a lake is not taken for the river above the lake", () => {
+  // As at Geneva: the Rhône comes through the lake (0, then 1), the Arve (2) flows into it just below and is nearly as large.
+  const lake = { lines: [line([[0, 9000], [0, 6000]], 8000), line([[-600, 4000], [-9000, 0]], 8000), line([[20000, -6000], [9000, -3000], [-2000, 3500]], 9000)] } as unknown as Rivers;
+  const { lines, course } = linesOf(lake).of([0, 8000])!;
+  assert.deepEqual([...lines].sort(), [0, 1]);
+  assert.deepEqual(course[0], [0, 9000]);
+});
+
 test("Banks: an army on the bank its scene names passes; on the other it is refused, in the owner's language too", () => {
   assert.deepEqual(said(scene([unit([-700, 0], { banks: [left] })])), []);
   const [wrong] = said(scene([unit([700, 0], { banks: [left] })]));

@@ -1,8 +1,8 @@
 /**
  * The shared collection of effects: one line for each, in the order they are drawn, a later one over an earlier one.
  * A new effect is a new folder, a line here and a line in draw.ts or ground.ts; nothing else of the engine changes for it.
- * The signs (signs/), the cities (cities/), the commanders' banners (banner/), the trail (trail/) and the wake (wake/) live here
- * too, but are no `Kit`: the engine calls them by name. The signs are checked and drawn together, the cities stand in the land
+ * The signs (signs/), the cities (cities/), the commanders' banners (banner/), the trail (trail/), the wake (wake/) and the cards' book (book/)
+ * live here too, but are no `Kit`: the engine calls them by name. The signs are checked and drawn together, the cities stand in the land
  * and cut a hole into it, a banner belongs to its army, the trail and the wake come by themselves with whoever goes.
  */
 import type { Element } from "../scene/elements.ts";

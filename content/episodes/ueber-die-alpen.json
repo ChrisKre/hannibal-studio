@@ -2,6 +2,7 @@
   "number": 4,
   "title": "Über Rhône und Alpen",
   "status": "draft",
+  "opens": { "look": [90000, 330000], "width_km": 480 },
   "span": {
     "from": "218",
     "to": "218"

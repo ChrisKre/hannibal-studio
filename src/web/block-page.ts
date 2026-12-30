@@ -7,6 +7,7 @@
  * and grow with the land when the camera does.
  */
 import * as T from "three";
+import { SKIN } from "../kits/book/shader.ts";
 import { POINTS } from "../kits/pages/index.ts";
 import { AIR, ALONE } from "./block-material.ts";
 
@@ -43,13 +44,13 @@ float reach(vec2 p){float s=1e6;for(int i=0;i<pageMany;i++){vec2 a=pageAt[i],b=p
 float k=pageOn.w;return s/(pageOn.z*(.35+.65*k))+(1.-k)*.9;}
 vec3 pageOver(vec3 o,vec2 q){
 float u=size.y/720.;vec2 p=(q-pageOn.xy)*pageScale;float s=reach(p);if(s>1.5)return o;
-vec3 lum=vec3(.3,.59,.11),inkc=vec3(.10,.05,.022);float dim=1.-.30*pageDark;vec2 n=p+pageSeed;
+vec3 lum=vec3(.3,.59,.11),inkc=${SKIN.ink};float dim=1.-.30*pageDark;vec2 n=p+pageSeed;
 float e=s+(fb(n/46.)-.5)*.62+(fb(n/9.)-.5)*.12,land=smoothstep(.93,.97,ink(q));if(e>1.12)return o;
 float g=smoothstep(.14,.38,length(vec2(tone(q+vec2(2.*u,0.))-tone(q-vec2(2.*u,0.)),tone(q+vec2(0.,2.*u))-tone(q-vec2(0.,2.*u))))*1.7);
 float a0=tone(q),a1=.25*(tone(q+vec2(11.,5.)*u)+tone(q+vec2(-11.,-5.)*u)+tone(q+vec2(5.,-11.)*u)+tone(q+vec2(-5.,11.)*u));
 float k=max(strokes(clamp(a0*.62+.32+(a0-a1)*1.5,0.,1.),n,1./pageScale)*.62,g*.85);
-vec3 skin=mix(vec3(.55,.41,.24),vec3(.91,.80,.58),smoothstep(.22,.70,fb(n/95.+3.)))*(.90+.18*fb(n/2.6));
-skin=mix(skin,inkc,k*.80*(1.-smoothstep(.72,.95,e)));skin*=mix(vec3(1.),vec3(.16,.09,.05),smoothstep(.74,.985,e));
+vec3 skin=mix(${SKIN.dark},${SKIN.light},smoothstep(.22,.70,fb(n/95.+3.)))*(.90+.18*fb(n/2.6));
+skin=mix(skin,inkc,k*.80*(1.-smoothstep(.72,.95,e)));skin*=mix(vec3(1.),${SKIN.burnt},smoothstep(.74,.985,e));
 o*=1.-.45*(1.-smoothstep(1.,1.10,e))*land;o=mix(o,skin*dim,(1.-smoothstep(.975,1.,e))*land);
 float on=1.-smoothstep(.80,.97,e);if(on<=0.)return o;
 float m=gm(q);vec2 w=vec2(max(1.,floor(lw*1.05+.5)));

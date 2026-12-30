@@ -1,0 +1,72 @@
+{
+  "stage": {
+    "width": 1600,
+    "height": 900,
+    "cell": 10,
+    "heights": {
+      "min": 266.1,
+      "max": 440.2
+    }
+  },
+  "config": "cb8b9c29b911432d94f6488ab05464014ee457306e14bd33797afb3895d7e185",
+  "inputs": {
+    "dem/N47_00_E006_00": "e5bdbe746e733909f0644d69a94d5d8434fa388a3766e05400bec6a1820b8717",
+    "wbm/N47_00_E006_00": "55bbfe1ac37d8620bd3bff33853f6b917a494375f59a5a7d3a8b0d1fd8ce927d",
+    "dem/N47_00_E007_00": "5012dc32581b4aebbe71dec6f22507a2944b5e6b7f8fa301b0876f947976298b",
+    "wbm/N47_00_E007_00": "54018af44f9d66fe3992245f207374ce75035ff56cb7b923a09986d4a9aee0cc"
+  },
+  "code": {
+    "build.ts": "291884fc956fc28783c4f9f4ce3a53941ace745a324d5fa1356d4cbae8adad42",
+    "hydrology.ts": "bc4bbdf39acfad87295be7027876a5d2f63c3a3ff0fff5fc93a0518c52eed2a6",
+    "projection.ts": "56c2b93c2b990a42efe38fe4b7792fac3eba9f96f2fbd7d6bcd444a26e693e89",
+    "tiff.ts": "af21d1d985f0b12da3f536409637622c5e46e5a1d47287b363693658043ab55e"
+  },
+  "outputs": {
+    "relief.bin": "db9975103e222f218bd0428577138588abe34606f9adc94f30425847ecec6574",
+    "rivers.json": "78db8fc7d956c1343d344acc7ebb7205d010e4b64136cbad0d2274f978db9d61",
+    "stage.json": "db972a0f308df621bb66959cccb51e1a00ee5dbfefc73cf5f85e400b9b0133e3"
+  },
+  "lakes": {
+    "note": "Water body mask value 2 (lake), connected, at least 0.05 km². The heights hold their surface; no river is drawn across them. `water`: drawn as a lake; every other one is level ground.",
+    "list": [
+      {
+        "lon": 7.1833,
+        "lat": 47.7255,
+        "km2": 0.2,
+        "surface": 281
+      },
+      {
+        "lon": 7.1666,
+        "lat": 47.6581,
+        "km2": 0.06,
+        "surface": 281
+      }
+    ]
+  },
+  "rivers": {
+    "km2Min": 1500,
+    "lines": 0,
+    "vertices": 0,
+    "maskRiverPixelsOnStage": 0,
+    "withinAbout100mOfADrawnRiver": null
+  },
+  "measured": {
+    "milliseconds": {
+      "read inputs": 122,
+      "decode tiles": 2129,
+      "resample water grid": 867,
+      "flood, directions, upstream area": 591,
+      "local relief": 187,
+      "river lines": 18,
+      "resample stage": 681,
+      "relief": 134,
+      "lakes": 15,
+      "saddle": 0,
+      "comparison with the mask": 5,
+      "hashes": 23,
+      "total": 7182
+    },
+    "waterCells": 1834000,
+    "stageCells": 1440000
+  }
+}

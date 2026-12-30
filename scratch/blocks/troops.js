@@ -20,14 +20,14 @@ c*=.86+.28*n1(w*1.3);diffuseColor.rgb=c*1.55;}`);
 });
 E.scene.add(groundMesh(m, ht, land));
 const put = blockMesh(E.scene, 3000);
-const TREES = [];
+export const TREES = [];
 for (let i = 0; i < 900; i++) {
   const [x, y] = [mix(-620, 620, H(i, 1)), mix(-400, 400, H(i, 2))];
   if (Math.abs(x) < 285 && Math.abs(y) < 135) continue; // room for the units
   if (i > 170 && Math.sin(x / 90 + 1) * Math.sin(y / 70) + 0.5 * Math.sin(x / 37) * Math.sin(y / 31 + 1) < 0.12) continue; // woods, and single trees between
   TREES.push({ x, y, z: ht(x, y) - 1, s: 17 + 10 * H(i, 3), h: i, k: 0.7 + 0.5 * H(i, 4) });
 }
-const woods = [0, 1, 2, 3].map((k) => inst(E.scene, treeGeo(k), TREES.filter((_, i) => (i & 3) === k), leaves(toon())));
+export const woods = [0, 1, 2, 3].map((k) => inst(E.scene, treeGeo(k), TREES.filter((_, i) => (i & 3) === k), leaves(toon())));
 
 // ---------- the portrait square and the round pieces
 const P = style.pieces["block.commander"].portrait;
