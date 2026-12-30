@@ -8,17 +8,15 @@ import * as T from "three";
 import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
 import style from "../../data/block-style.json" with { type: "json" };
 import type { Footing } from "../scene/block-ground.ts";
-import { type Act, type Block, H } from "../scene/blocks.ts";
+import { type Act, type Block, H, MEN_TALL } from "../scene/blocks.ts";
 import { manAt, noise, smooth } from "../scene/men.ts";
-import { lookOfSide } from "../scene/settings.ts";
+import { COLOURS, lookOfSide, menLight } from "../scene/settings.ts";
 import { paint } from "./block-shapes.ts";
 
 type Many = (g: T.BufferGeometry, n: number) => T.InstancedMesh;
 /** At most so many small pieces of a kind, bodies of a kind and horses in one picture. */
 const MAX = { pieces: 24000, men: 5000, horses: 2000, elephants: 60 };
-/** How tall a man stands against the ground he has: far more than in life, or nobody would see him. */
-const MEN_TALL = 1.65;
-const C = style.sides as unknown as Record<string, { top: string; side: string; mark: string }>;
+const C = COLOURS;
 const TAU = Math.PI * 2;
 
 const SKIN = "#8f6846", BRONZE = "#7d6236", IRON = "#9aa0a2", WOOD = "#7a5836", LEATHER = "#4a3524", HORSE = "#4a3021", HIDE = "#5d6063";
@@ -43,12 +41,32 @@ function man(gaul: boolean, bare: boolean) {
     left: leg(-0.085), right: leg(0.085),
     // The shield leans back a little, so that it shows from above; a drawing choice.
     shield: paint((gaul ? new T.CylinderGeometry(0.2, 0.2, 0.045, 14).scale(1.6, 1, 1) : new T.CylinderGeometry(0.25, 0.25, 0.045, 16)).rotateZ(-Math.PI / 2 + 0.6), W),
+    // The second colour of a people that has one: a broad bar over the shield, a belt round the shirt.
+    bars: mergeGeometries([0].map((z) => at(gaul ? new T.BoxGeometry(0.6, 0.03, 0.15) : new T.BoxGeometry(0.46, 0.03, 0.15), 0, 0, z, W, [0, 0, -Math.PI / 2 + 0.6]).translate(0.026, 0.018, 0)))!,
+    bands: mergeGeometries([[0.18, 0.52]].map(([r, y]) => at(new T.CylinderGeometry(r!, r!, 0.1, 10).scale(0.8, 1, 1.16), 0, y!, 0, W)))!,
     rim: mergeGeometries([at(gaul ? new T.BoxGeometry(0.4, 0.05, 0.04) : new T.SphereGeometry(0.05, 8, 6), 0, 0, 0, W, [0, 0, -Math.PI / 2 + 0.6]).translate(0.03, 0.02, 0)])!,
     arm: gaul
       ? mergeGeometries([at(new T.BoxGeometry(0.46, 0.02, 0.055), 0.28, 0, 0, "#8f9698"), at(new T.BoxGeometry(0.05, 0.05, 0.16), 0.05, 0, 0, BRONZE)])!
       : mergeGeometries([at(new T.CylinderGeometry(0.016, 0.02, 1.35, 5), 0.2, 0, 0, WOOD, [0, 0, -Math.PI / 2]), at(new T.ConeGeometry(0.04, 0.17, 5), 0.95, 0, 0, "#d5d9da", [0, 0, -Math.PI / 2])])!,
   };
 }
+/** One of a people on the move, one unit tall, looking along x: a man with a bundle, or a woman or child in a long dress. Hair, dress and bundle are invented. */
+function folk(long: boolean) {
+  const W = "#ffffff";
+  const leg = (z: number) => mergeGeometries([at(new T.CylinderGeometry(0.062, 0.045, 0.44, 7), 0, -0.22, z, "#6a5a46"), at(new T.BoxGeometry(0.17, 0.06, 0.09), 0.035, -0.43, z, LEATHER)])!;
+  return {
+    body: mergeGeometries([
+      at(new T.SphereGeometry(0.1, 10, 8), 0, 0.89, 0, SKIN), at(new T.SphereGeometry(0.115, 10, 7, 0, TAU, 0, 1.75), -0.025, 0.905, 0, long ? "#7d4a22" : "#5a3a20"),
+      ...(long ? [at(new T.CylinderGeometry(0.035, 0.05, 0.34, 6), -0.12, 0.75, 0, "#7d4a22", [0, 0, -0.15])] : [at(new T.SphereGeometry(0.15, 8, 6).scale(0.8, 1, 1.25), -0.2, 0.66, 0, "#8b7348")]),
+    ])!,
+    cloth: long
+      ? mergeGeometries([at(new T.CylinderGeometry(0.13, 0.27, 0.66, 11).scale(0.9, 1, 1), 0, 0.37, 0, W), at(new T.SphereGeometry(0.17, 10, 6).scale(0.85, 0.6, 1.15), 0, 0.73, 0, W)])!
+      : mergeGeometries([at(new T.CylinderGeometry(0.17, 0.19, 0.42, 10).scale(0.75, 1, 1.08), 0, 0.56, 0, W), at(new T.SphereGeometry(0.19, 10, 6).scale(0.8, 0.45, 1.2), 0, 0.77, 0, W)])!,
+    left: leg(-0.085), right: leg(0.085),
+  };
+}
+/** Undyed and plain wool; about half the people wear their side's colour instead. */
+const WOOL = ["#b8a071", "#94764f", "#aaa38c", "#86553c"];
 /** A horse one unit tall, looking along x. */
 function horse() {
   return {
@@ -104,6 +122,7 @@ export class TroopFigures {
       return;
     }
     for (const [p, gaul, bare] of [["f", false, false], ["g", true, true], ["r", true, false]] as const) for (const [k, g] of Object.entries(man(gaul, bare))) add(`${p}.${k}`, g, MAX.men);
+    for (const [p, long] of [["p", false], ["w", true]] as const) for (const [k, g] of Object.entries(folk(long))) add(`${p}.${k}`, g, MAX.men);
     for (const [k, g] of Object.entries(horse())) add(`h.${k}`, g, MAX.horses);
     for (const [k, g] of Object.entries(elephant())) add(`e.${k}`, g, 4 * MAX.elephants);
   }
@@ -144,6 +163,13 @@ export class TroopFigures {
       this.put("piece", this.M, c.top, 1.5); this.put("foot", this.M, c.top, 1.2);
       return;
     }
+    if (act.tall) {
+      const s = act.tall * act.shown;
+      this.M.compose(this.P.set(q.x, on.height(q.x, q.y) + (act.up ?? 0) + 0.08 * s * act.go * Math.max(0, Math.sin(7 * t + 6 * H(id, 7))), -q.y), this.Q.identity(), this.S.set(0.5 * s, 0.72 * s, 0.5 * s));
+      this.put("piece", this.M, act.folk && H(id, 21) > 0.5 ? WOOL[Math.floor(4 * H(id, 22))]! : c.top, 1.2);
+      this.put("foot", this.M, c.top, 0.9);
+      return;
+    }
     const { go: way, war } = act, front = q.front ?? 1, step = (q.L * 1.17) / N;
     for (let a = 0; a < N; a++) for (let b = 0; b < N; b++) {
       const k = id * 16 + a * N + b;
@@ -165,13 +191,13 @@ export class TroopFigures {
       const light = (0.95 + 0.5 * H(k, 1) + 0.28 * Math.max(0, wave)) * (1 - 0.72 * low);
       // The first pieces of the front row are light, like foam on a wave: they say where it looks and whose it is.
       const foam = a === N - 1 && front > 0.5 && low < 0.3;
-      this.put("piece", this.M, foam ? c.mark : c.top, foam ? 0.95 : 1.35 * light);
+      this.put("piece", this.M, foam ? c.mark : c.stripe && b === 1 ? c.stripe : c.top, foam ? 0.95 : 1.35 * light);
       this.put("foot", this.M, c.top, 0.9 * light);
     }
   }
   /** An elephant and its driver. Its legs on one side follow each other, as an elephant's do. */
   private elephant(q: Block, act: Act): void {
-    const c = C[q.side]!, tall = q.L * 1.05, light = (style.men_light as unknown as Record<string, number>)[q.side] ?? 1;
+    const c = C[q.side]!, tall = q.L * 1.05, light = menLight(q.side);
     const s = (act.walked / (tall * 0.5) + H(act.unit, 8) * 2) * Math.PI;
     const sway = (q.roll ?? 0) + 0.03 * Math.sin(s) * act.go;
     this.M.compose(this.P.set(q.x, q.z - q.H / 2 + 0.012 * tall * Math.abs(Math.cos(s)) * act.go, -q.y), this.Q.setFromEuler(this.E.set(sway, -q.h, q.pitch ?? 0)), this.S.setScalar(tall * act.shown));
@@ -194,7 +220,7 @@ export class TroopFigures {
     const tall = act.tall ?? (boat ? q.L * 1.35 : rides ? q.L * 0.72 : step * MEN_TALL);
     // The small men of the campaign map are lighter, or they are lost on land of their own colour.
     // Dark green is lost on grass at any distance.
-    const light = (act.tall ? style.campaign.men.light : 1) * ((style.men_light as unknown as Record<string, number>)[q.side] ?? 1);
+    const light = (act.tall && on.map ? style.campaign.men.light : 1) * (menLight(q.side));
     const { go, war, walked, lunge, flee } = act;
     for (let a = 0; a < N; a++) for (let b = 0; b < N; b++) {
       const k = id * 4 + a * 2 + b;
@@ -218,7 +244,7 @@ export class TroopFigures {
       const bob = Math.abs(Math.cos(rides ? s / 2 : s)) * (0.035 + 0.03 * fast) * go * tall;
       const side = H(k, 9) < 0.5 ? -1 : 1;
       const lean = (rides ? 0.3 : 1) * (-0.1 * go - 0.2 * flee) - 0.22 * cut + (rides ? Math.sin(s / 2) * (0.03 + 0.1 * fast) * go : 0);
-      const z = boat || alone ? q.z - q.H / 2 : on.height(x, y);
+      const z = boat || alone ? q.z - q.H / 2 : on.height(x, y) + (act.up ?? 0);
       const T0 = tall * (0.94 + 0.12 * H(k, 10));
       // He falls to a side, as one piece, and lies in the grass.
       this.M.compose(this.P.set(x, z + bob + low * 0.1 * T0, -y), this.Q.setFromEuler(this.E.set(low * side * 1.5, -h, lean * (1 - low))), this.S.setScalar(T0 * act.shown));
@@ -233,13 +259,23 @@ export class TroopFigures {
         seat = this.joint(base, -0.04, 0.42, 0, 0).clone();
       }
       if (alone) continue;
+      if (act.folk) {
+        const p = act.folk === "man" ? "p" : "w";
+        this.put(`${p}.body`, seat, null, dark);
+        // His side's colour a little paler than a soldier's: a people, not an army.
+        this.put(`${p}.cloth`, seat, H(k, 21) > 0.5 ? WOOL[Math.floor(4 * H(k, 22))]! : c.stripe && H(k, 23) > 0.6 ? c.stripe : c.top, (H(k, 21) > 0.5 ? 1 : 1.9) * dark);
+        for (const [leg, turn] of [["left", swing], ["right", -swing]] as const) this.put(`${p}.${leg}`, this.joint(seat, 0, 0.45, 0, turn), null, dark);
+        continue;
+      }
       this.put(`${kind}.body`, seat, null, 1.0 * dark);
+      if (c.stripe) this.put(`${kind}.bands`, seat, c.stripe, 2.1 * dark);
       this.put(`${kind}.cloth`, seat, c.top, 1.75 * dark);
       this.put(`${kind}.left`, this.joint(seat, 0, 0.45, 0, rides ? 0.5 : swing), null, dark);
       this.put(`${kind}.right`, this.joint(seat, 0, 0.45, 0, rides ? 0.5 : -swing), null, dark);
       // Marching: shield at the side, spear up. At blows: shield before him, spear levelled.
       const sh2 = this.joint(seat, 0.1 + 0.12 * war, 0.6, -0.2 + 0.1 * war, 0, 0.5 * (1 - war)).clone();
       this.put(`${kind}.shield`, sh2, c.top, 2.1 * dark);
+      if (c.stripe) this.put(`${kind}.bars`, sh2, c.stripe, 2.3 * dark);
       this.put(`${kind}.rim`, sh2, c.mark, 0.7 * dark);
       const up = kind !== "f" ? -1.1 + war * front * (2 - 1.3 * cut + 0.35 * noise(t * 0.8, k + 2)) : 1.35 - 1.2 * war * (a === 0 && !front ? 0.35 : 1) + 0.06 * noise(t, k);
       this.put(`${kind}.arm`, this.joint(seat, 0.08 + 0.34 * cut, kind !== "f" ? 0.72 : 0.7, 0.2, up), null, 1.2 * dark);

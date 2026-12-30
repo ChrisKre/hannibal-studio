@@ -19,7 +19,7 @@ const DIR = join(import.meta.dirname, "..", "src", "kits");
 const told = { at: (w: string) => Number(w), place: (p: unknown) => p as [number, number], marks: (g: string): [number, number][] => [[g.length, 0]] };
 /** Folders the engine calls by name, and those of what a scene places as a group. */
 const BY_NAME = ["signs", "cities", "banner", "trail", "wake"];
-const GROUPS = ["camp", "fire", "paddock"];
+const GROUPS = ["camp", "fire", "paddock", "trek", "wagon-ring"];
 /** One entry of each, from second 1; whoever adds an effect adds its entry here. */
 const ENTRY: Record<string, object> = {
   growth: { from: "1", to: "9", data: "example", on: [0, 0], years: [{ at: "1", year: 1 }, { at: "2", seconds: 2, year: 1960 }], assume: "test" },
@@ -71,11 +71,11 @@ test("Collection: the editor names every effect, finds the one a problem means, 
 
 test("Collection: what is placed as a group stands on the ground, has a German name and a place in the catalogue, and burns where it can", () => {
   assert.equal(GROUP_KITS.length, GROUPS.length);
-  const count = (c: Camps) => Object.values(c).reduce((n, l) => n + l.length, 0);
+  const count = (c: Camps) => Object.values(c).reduce((n: number, l) => n + l.length, 0);
   const mark = (element: string, x = 0) => ({ group: "g", index: 0, element, side: "neutral", x, y: 0, alpha: 1 }) as unknown as Mark;
   const draw = (n: Mark, marks: Mark[]) => {
     const out: Camps = { parts: [], soil: [], flames: [], smoke: [], glows: [] };
-    const site: Site = { H, t: 3, mpu: 4, size: 1, map: false, height: () => 0, id: 1, side: Object.keys(style.sides)[0]!, marks };
+    const site: Site = { H, t: 3, mpu: 4, size: 1, map: false, height: () => 0, man: 40, way: { back: (s: number) => ({ x: -s, y: 0, h: 0 }), go: 1 }, id: 1, side: Object.keys(style.sides)[0]!, marks };
     assert.ok(standGroup(out, n, site));
     return out;
   };

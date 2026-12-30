@@ -5,7 +5,7 @@
  * invented (docs/features/map-and-terrain/formats.md).
  */
 import style from "../../../data/block-style.json" with { type: "json" };
-import { lookOfSide, mayOwn } from "../../scene/settings.ts";
+import { COLOURS, lookOfSide, mayOwn } from "../../scene/settings.ts";
 import { burnAt, column, flames } from "../fire/index.ts";
 import { type Camps, COUNTER_SIZE, type Ground, type GroupKit, type Part, type Site } from "../kit.ts";
 
@@ -113,7 +113,7 @@ export const camp: GroupKit = {
   clear: 150,
   burns: reach,
   stand(out, n, on) {
-    const colours = style.sides[on.side as keyof typeof style.sides];
+    const colours = COLOURS[on.side]!;
     pitch(out, on.H, on.height, on.t, { x: n.x, y: n.y, k: (style.close.camp * (on.mpu * on.size) * n.alpha) / CAMP_WIDE, side: n.side, colours, burn: burnAt(on.marks, n.x, n.y, reach(on)), id: on.id });
   },
 };

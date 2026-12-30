@@ -5,11 +5,12 @@
 import style from "../../../data/block-style.json" with { type: "json" };
 import type { Footing } from "../../scene/block-ground.ts";
 import type { Pair } from "../../scene/model.ts";
+import { LEADERS } from "../../scene/settings.ts";
 import { ease } from "../kit.ts";
 
 const L = style.campaign.men.leader;
-/** Everyone who can lead an army on the campaign map. */
-export const COMMANDERS: Record<string, { name: string; side: string }> = { ...style.portraits.people, ...style.banner.letters };
+/** Everyone who can lead an army on the campaign map: the series' own leaders, or those of data/block-style.json. */
+export const COMMANDERS: Record<string, { name: string; side: string }> = LEADERS ?? { ...style.portraits.people, ...style.banner.letters };
 /** A banner's half width at its bar and its height to the top of the sign on its pole, in widths of its cloth. */
 export const BANNER = { half: 0.65, tall: 2.55 };
 
