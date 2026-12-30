@@ -1,0 +1,535 @@
+{
+  "title": "Die Auswanderer",
+  "language": "de",
+  "beats": [
+    {
+      "id": "feuer-haeuser",
+      "text": "Zwischen dem Rhein und dem Genfer See brennen etwa zwölf Städte und rund vierhundert Dörfer, und die Bewohner haben das Feuer selbst gelegt. Die Helvetier schneiden sich den Rückweg ab, damit, so erklärt es Caesar, alle eher bereit sind, jede Gefahr auf sich zu nehmen.",
+      "see": "Towns and villages burn one after another between the Rhine and Lake Geneva; people and loaded wagons leave and do not turn back",
+      "facts": [
+        "helvetii-burn-their-homes",
+        "helvetii-shut-in"
+      ]
+    },
+    {
+      "id": "feuer-mehl",
+      "text": "Jeder soll gemahlenes Mehl für drei Monate mitnehmen. Am achtundzwanzigsten März des Jahres achtundfünfzig vor Christus wollen sie sich alle am Ufer der Rhone sammeln. Auf der anderen Seite herrscht Rom.",
+      "see": "Sacks of flour are loaded, a bread sign shows three months; the columns run together at the Rhône, and the Roman province lights up beyond it",
+      "facts": [
+        "flour-for-three-months",
+        "meeting-day-at-the-rhone",
+        "two-ways-out"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Caesar. Folge eins: Die Auswanderer.",
+      "see": "The title card of the series and the episode",
+      "without_fact": "label"
+    },
+    {
+      "id": "bruecke-grund",
+      "text": "Die Helvetier fliehen nicht, sie folgen einem Plan. Ihr Land ist eingeschlossen vom Rhein, vom Jura, vom Genfer See und von der Rhone, und für ein so großes und kriegerisches Volk halten sie es für zu eng. Deshalb haben sie zwei Jahre Vorbereitung angesetzt, um Zugtiere und Wagen zu kaufen und so viel Getreide zu säen wie möglich.",
+      "see": "The land of the Helvetii closes in between river, mountains and lake; fields are sown, wagons and draught animals gather",
+      "facts": [
+        "helvetii-shut-in",
+        "helvetii-prepare-two-years"
+      ]
+    },
+    {
+      "id": "bruecke-weg",
+      "text": "Hinaus führen nur zwei Wege. Der eine zwängt sich zwischen dem Jura und der Rhone hindurch und ist so schmal, dass selbst einzelne Wagen kaum vorankommen. Der andere ist viel leichter, weil man die Rhone an einigen Stellen durchwaten kann, doch er führt durch eine römische Provinz.",
+      "see": "Two routes draw themselves on the map: a thin one between mountain and river, a broad one across the Rhône",
+      "facts": [
+        "two-ways-out"
+      ]
+    },
+    {
+      "id": "bruecke-caesar",
+      "text": "Als Caesar davon erfährt, bricht er in Rom sofort auf und eilt nach Genf, wo eine Brücke zu den Helvetiern hinüberführt. Er lässt sie abreißen. Doch in der ganzen Provinz steht nur eine einzige Legion, und deshalb lässt er dort so viele Soldaten ausheben wie nur möglich.",
+      "see": "Caesar's marker races from Rome to Geneva; the bridge comes down; one small legion stands at the river while new men start walking",
+      "facts": [
+        "caesar-breaks-the-bridge-at-geneva",
+        "two-ways-out"
+      ]
+    },
+    {
+      "id": "bruecke-bitte",
+      "text": "Währenddessen schicken die Helvetier ihre vornehmsten Männer zu ihm. Sie wollen nur hindurchziehen, erklären sie, und niemandem schaden, und weil ihnen kein anderer Weg bleibe, bitten sie ihn um seine Erlaubnis.",
+      "see": "A small group of envoys comes to Caesar and stops before him",
+      "facts": [
+        "helvetii-ask-to-pass"
+      ]
+    },
+    {
+      "id": "bruecke-nein",
+      "text": "Caesar will sie nicht durchlassen, weil er, wie er schreibt, einem so feindlichen Volk keinen friedlichen Durchzug zutraut. Aber seine neuen Soldaten sind noch nicht beisammen, und deshalb verbirgt er sein Nein. Er verlangt Bedenkzeit, bestellt die Gesandten für den dreizehnten April wieder zu sich und macht ihnen wohl sogar ein wenig Hoffnung.",
+      "see": "The envoys go back; a calendar sign shows 13 April; far behind Caesar the new men are still on the road",
+      "facts": [
+        "caesar-plays-for-time",
+        "dio-caesar-raises-hopes"
+      ]
+    },
+    {
+      "id": "bruecke-wall",
+      "text": "Während die Helvetier auf dem einen Ufer der Rhone auf seine Antwort warten, wächst auf dem anderen ein Wall, sechzehn Fuß hoch, also fast fünf Meter, und dazu ein Graben. Die Sperre reicht vom Genfer See bis zum Jura, rund achtundzwanzig Kilometer weit, und wird mit Wachen und kleinen Festungen gesichert.",
+      "see": "The wall and ditch grow piece by piece from the lake to the Jura; guard posts and small forts appear along it; the people wait across the river",
+      "facts": [
+        "wall-from-the-lake-to-the-jura",
+        "caesar-plays-for-time"
+      ]
+    },
+    {
+      "id": "bruecke-zeit",
+      "text": "Jeder Tag, den Caesar gewinnt, macht ihn stärker, denn zu seiner einen Legion stoßen nun die Soldaten aus der Provinz. Bei den Helvetiern dagegen zehrt das Warten vermutlich schon an dem Mehl, das nur drei Monate reichen soll.",
+      "see": "New soldiers join the line at the wall; across the river cooking fires burn and the bread sign loses its first days",
+      "facts": [
+        "caesar-plays-for-time",
+        "wall-from-the-lake-to-the-jura",
+        "flour-for-three-months"
+      ]
+    },
+    {
+      "id": "bruecke-antwort",
+      "text": "Als die Gesandten am dreizehnten April wiederkommen, erfahren sie, was für Caesar längst feststand: Niemand darf durch die Provinz ziehen.",
+      "see": "The envoys return, find the wall behind Caesar, and turn away",
+      "facts": [
+        "helvetii-fail-at-the-rhone",
+        "caesar-plays-for-time"
+      ]
+    },
+    {
+      "id": "bruecke-nacht",
+      "text": "Die Helvetier versuchen es trotzdem. Einige binden Boote zusammen und bauen mehrere Flöße, andere waten an den flachsten Stellen in den Fluss, manchmal bei Tag und öfter in der Nacht. Doch am Wall laufen die Soldaten zusammen und schleudern ihnen Geschosse entgegen. Schließlich geben die Helvetier auf.",
+      "see": "Rafts and wading men come over the dark river; soldiers run together on the wall, missiles fly, the rafts turn back",
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ]
+    },
+    {
+      "id": "bruecke-schmal",
+      "text": "Damit bleibt ihnen nur noch der schmale Weg am Jura. Über ihm ragt ein hoher Berg auf, von dem aus eine Handvoll Männer jeden Zug aufhalten könnte, und gegen den Willen der Sequaner kommt dort niemand hindurch.",
+      "see": "The broad route goes out; the thin one between Jura and Rhône stays, with a few armed men above it",
+      "facts": [
+        "two-ways-out",
+        "dumnorix-opens-the-narrow-way"
+      ]
+    },
+    {
+      "id": "grenze-dumnorix",
+      "text": "Da hilft den Helvetiern ein Mann namens Dumnorix. Er gehört zu den Häduern, hat aber eine Helvetierin zur Frau, und weil er König werden will, möchte er sich möglichst viele Völker verpflichten. Er handelt aus, dass die Sequaner den Zug nicht aufhalten und die Helvetier unterwegs keinen Schaden anrichten sollen.",
+      "see": "Dumnorix goes between the two peoples; the narrow way opens",
+      "facts": [
+        "dumnorix-opens-the-narrow-way"
+      ]
+    },
+    {
+      "id": "grenze-legionen",
+      "text": "Von nun an führt ihr Weg nicht mehr durch die römische Provinz. Trotzdem holt Caesar jetzt sein großes Heer. Er übergibt den Wall seinem Offizier Titus Labienus und eilt nach Italien, wo er zwei neue Legionen aushebt und drei weitere aus dem Winterlager holt. Mit allen fünf nimmt er den kürzesten Weg über die Alpen, obwohl er sich dort gegen Bergvölker durchkämpfen muss.",
+      "see": "The wagons roll in single file past the end of the wall; Labienus stays; five legions gather in northern Italy and push over the Alps through fighters on the heights",
+      "facts": [
+        "dumnorix-opens-the-narrow-way",
+        "two-ways-out",
+        "caesar-brings-five-legions"
+      ]
+    },
+    {
+      "id": "grenze-warum",
+      "text": "Seinen Grund nennt er selbst: Die Helvetier wollen in ein Gebiet nicht weit von der Provinz ziehen, und ein kriegerisches Volk, das Rom feindlich gesinnt ist, wäre dort ein gefährlicher Nachbar. Außerdem rufen ihn die Häduer zu Hilfe, die Freunde Roms, weil die Helvetier, so klagen sie, ihre Felder verwüsten.",
+      "see": "The planned way of the Helvetii reaches to the west beside the province; in Aeduan land fields burn and messengers run to Caesar",
+      "facts": [
+        "caesars-reason-to-stop-them",
+        "aedui-call-for-help"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "grenze-triumph",
+      "text": "Doch Caesar hat in Gallien auch selbst viel zu gewinnen. Als er einst nach Spanien aufbrechen sollte, ließen ihn seine Gläubiger nicht fort, bis der reiche Crassus für ihn bürgte. Und Gallien, so berichtet Sueton, hat er sich ausgesucht, weil es dort Triumphe zu holen gab. Bei Cassius Dio dagegen ist in Gallien alles ruhig, und der Krieg kommt von selbst.",
+      "see": "Caesar's way out of Rome is blocked by a ring of creditors until one man steps in; then Caesar picks Gaul on the map, and in the quiet land one spot begins to glow",
+      "facts": [
+        "caesar-in-debt-before-spain",
+        "suetonius-gaul-for-triumphs",
+        "dio-gaul-was-quiet"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "grenze-rhone",
+      "text": "Was immer ihn treibt, er führt sein Heer über die Rhone. Hier endet seine Provinz.",
+      "see": "The legions cross the Rhône and step over the lit border of the province",
+      "facts": [
+        "caesar-leaves-his-province"
+      ]
+    },
+    {
+      "id": "fluss-saone",
+      "text": "Unterdessen kämpfen die Helvetier mit einem anderen Fluss, der Saône, die so langsam fließt, dass das Auge nicht erkennt, in welche Richtung. Zwanzig Tage lang quälen sie sich auf Flößen und zusammengebundenen Kähnen hinüber, und als Caesars Späher sie finden, stehen drei Viertel des Volkes schon auf dem anderen Ufer.",
+      "see": "Rafts and tied boats go back and forth; most of the wagons stand on the far bank, the last part still on the near one",
+      "facts": [
+        "saone-attack-on-the-last-quarter",
+        "saone-bridged-in-a-day"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "fluss-ueberfall",
+      "text": "Das letzte Viertel ist damit allein, denn von drüben kann ihm niemand mehr helfen. Nach Mitternacht bricht Caesar mit drei Legionen auf und überfällt Menschen, die weder kampfbereit sind noch mit einem Angriff rechnen. Einen großen Teil von ihnen lässt er niedermachen, die übrigen fliehen und verstecken sich in den nächsten Wäldern.",
+      "see": "Three legions leave their camp in the dark; they fall on the people at the bank; the rest run for the woods while the others stand helpless across the water",
+      "facts": [
+        "saone-attack-on-the-last-quarter",
+        "saone-bridged-in-a-day",
+        "divico-offers-peace"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "fluss-rache",
+      "text": "Es sind die Tiguriner. Dieser Teil der Helvetier hat einst einen römischen Konsul getötet und sein Heer unter das Joch geschickt, und in derselben Schlacht fiel auch der Großvater von Caesars Schwiegervater. Caesar schreibt deshalb, er habe hier nicht nur Rom gerächt, sondern auch seine Familie.",
+      "see": "The old battle stands up for a moment: the consul falls, Roman soldiers bend under the yoke; then the picture drops back to the bank of the Saône",
+      "facts": [
+        "tigurini-and-the-old-defeat"
+      ]
+    },
+    {
+      "id": "fluss-labienus",
+      "text": "Bei Plutarch und Appian aber hat diesen Sieg ein anderer errungen, nämlich Labienus, der Offizier vom Wall. Caesar selbst erwähnt ihn an dieser Stelle mit keinem Wort.",
+      "see": "The banner at the head of the attack changes: it is no longer Caesar's but Labienus's",
+      "facts": [
+        "plutarch-labienus-at-the-saone",
+        "appian-labienus-at-the-saone",
+        "saone-attack-on-the-last-quarter",
+        "caesar-brings-five-legions"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "fluss-bruecke",
+      "text": "Um den Rest des Volkes einzuholen, lässt Caesar eine Brücke schlagen und bringt sein Heer, wie er schreibt, an einem einzigen Tag über den Fluss. Die Helvetier, die dafür zwanzig Tage gebraucht haben, sind erschrocken und schicken ihm Gesandte. An ihrer Spitze steht Divico, der sie schon im Krieg gegen jenen Konsul angeführt hat und inzwischen wohl ein alter Mann ist.",
+      "see": "A bridge grows across the Saône and the army marches over; from the column of wagons a small group with an old man at its head comes back towards it",
+      "facts": [
+        "saone-bridged-in-a-day",
+        "divico-offers-peace",
+        "tigurini-and-the-old-defeat"
+      ]
+    },
+    {
+      "id": "fluss-angebot",
+      "text": "Sein Angebot reicht weit: Wenn Rom Frieden schließt, dann ziehen die Helvetier dorthin, wo Caesar sie haben will, und bleiben dort. Setzt er den Krieg aber fort, dann soll er daran denken, wie es Rom damals ergangen ist.",
+      "see": "Divico stands before Caesar; on the map an empty patch of land lights up and the wagons turn towards it, then it goes dark again and warriors stand in line behind him",
+      "facts": [
+        "divico-offers-peace",
+        "tigurini-and-the-old-defeat"
+      ]
+    },
+    {
+      "id": "fluss-geiseln",
+      "text": "Caesar ist zum Frieden bereit, wenn die Helvetier den angerichteten Schaden wiedergutmachen und ihm Geiseln stellen, damit er sich auf ihr Versprechen verlassen kann. Daran scheitert der Frieden. Die Helvetier hätten von ihren Vorfahren gelernt, Geiseln zu nehmen und nicht zu geben, antwortet Divico, und das könne Rom bezeugen. Dann geht er, und als die Helvetier am nächsten Tag aufbrechen, folgt ihnen Caesar.",
+      "see": "Caesar's side holds out the demand for hostages; Divico turns and walks back; the long column of wagons starts moving, and the Roman column behind it",
+      "facts": [
+        "divico-gives-no-hostages",
+        "fifteen-days-behind-them"
+      ]
+    },
+    {
+      "id": "brot-abstand",
+      "text": "Wie gefährlich dieser Gegner ist, zeigt sich sofort: Als Caesars Reiter, rund viertausend Mann, ihm zu hitzig nachsetzen, werden sie nach seinen Angaben von nur fünfhundert Reitern zurückgeworfen. Von da an hält Caesar seine Männer vom Kampf zurück. Etwa fünfzehn Tage lang ziehen die beiden Heere hintereinander her, und nie liegen mehr als fünf oder sechs römische Meilen zwischen ihnen, also höchstens neun Kilometer.",
+      "see": "A mass of Roman riders chases the wagons and is thrown back by a few; then two columns crawl over the land with the same gap between them",
+      "facts": [
+        "fifteen-days-behind-them",
+        "five-hundred-riders-beat-four-thousand"
+      ]
+    },
+    {
+      "id": "brot-schiffe",
+      "text": "Doch im römischen Lager wird das Getreide knapp. Auf den Feldern ist es noch nicht reif, weil es in diesem Land lange kalt bleibt. Zwar kommt ein Vorrat auf Schiffen die Saône herauf, aber die Helvetier haben sich vom Fluss abgewandt, und Caesar will sie nicht ziehen lassen.",
+      "see": "Green fields along the way; the grain ships stay behind on the Saône as both columns bend away from the river",
+      "facts": [
+        "roman-grain-runs-short"
+      ]
+    },
+    {
+      "id": "brot-morgen",
+      "text": "Also ist er auf die Häduer angewiesen, die ihm Getreide versprochen haben und ihn Tag für Tag vertrösten. Dahinter steckt, so erfährt Caesar, auch Dumnorix, der den Helvetiern den Weg am Jura geöffnet hat und jetzt die Reiter der Häduer in Caesars eigenem Heer befehligt. Bestraft wird er nicht, denn sein Bruder Diviciacus ist Caesars Freund und bittet für ihn.",
+      "see": "An empty road from the Aedui to the Roman camp, days tick by on the bread sign; a line runs from the missing grain to Dumnorix among the Aeduan riders in Caesar's own army",
+      "facts": [
+        "roman-grain-runs-short",
+        "dumnorix-holds-back-the-grain",
+        "dumnorix-opens-the-narrow-way",
+        "caesar-spares-dumnorix"
+      ]
+    },
+    {
+      "id": "brot-berg",
+      "text": "Da melden die Späher, dass die Helvetier acht Meilen entfernt am Fuß eines Berges lagern, der sich leicht besteigen lässt. Caesar sieht die Gelegenheit, sie von allen Seiten zugleich anzugreifen.",
+      "see": "The camp of the Helvetii lies below a mountain; a path to the empty top lights up behind it",
+      "facts": [
+        "labienus-takes-the-hill",
+        "considius-false-report"
+      ]
+    },
+    {
+      "id": "berg-plan",
+      "text": "Nach Mitternacht steigt Labienus mit zwei Legionen und Führern, die den Weg kennen, auf den Gipfel. Er hat den Befehl, erst anzugreifen, wenn er Caesars Truppen nahe am feindlichen Lager sieht, damit der Schlag von allen Seiten im selben Augenblick fällt. Caesar selbst folgt den Helvetiern noch vor Tagesanbruch auf dem Weg, den sie genommen haben, und schickt Publius Considius voraus, der als besonders erfahrener Soldat gilt.",
+      "see": "Two legions climb the dark mountain; later Caesar's column moves along the road with a few riders ahead of it; the camp fires below keep burning",
+      "facts": [
+        "labienus-takes-the-hill",
+        "considius-false-report"
+      ]
+    },
+    {
+      "id": "berg-licht",
+      "text": "Im ersten Licht des Morgens ist die Falle fast geschlossen. Labienus steht auf dem Gipfel, Caesar ist höchstens noch anderthalb Meilen vom Lager entfernt, und die Helvetier haben weder den einen noch den anderen bemerkt.",
+      "see": "First light: legions on the summit, legions on the road, the camp quiet between them",
+      "facts": [
+        "labienus-takes-the-hill",
+        "considius-false-report"
+      ]
+    },
+    {
+      "id": "berg-considius",
+      "text": "Da kommt Considius im Galopp zurück. Der Berg sei in der Hand des Feindes, meldet er, denn er habe dort gallische Waffen und Abzeichen erkannt. Caesar greift nicht an. Er weicht auf den nächsten Hügel aus und stellt sein Heer zur Schlacht auf, während Labienus oben wie befohlen auf ihn wartet. Und unten brechen die Helvetier ihr Lager ab und ziehen davon.",
+      "see": "Considius gallops back; Caesar's army turns to a hill and forms up; Labienus's men stand still on the summit while the wagons roll away below",
+      "facts": [
+        "considius-false-report"
+      ]
+    },
+    {
+      "id": "berg-wahrheit",
+      "text": "Erst spät am Tag erfährt Caesar, dass auf dem Gipfel die eigenen Leute standen. Considius habe aus Angst gemeldet, was er gar nicht gesehen hatte, schreibt Caesar, und so trägt in seinem Buch ein anderer die Schuld an diesem Morgen.",
+      "see": "The standards on the summit turn out to be Roman; the place where the camp stood is empty",
+      "facts": [
+        "considius-false-report"
+      ]
+    },
+    {
+      "id": "berg-brot",
+      "text": "Die Gelegenheit ist vorbei, und in zwei Tagen muss das Heer neues Getreide bekommen.",
+      "see": "The bread sign falls to two days",
+      "facts": [
+        "two-days-of-bread-left"
+      ]
+    },
+    {
+      "id": "wende-wahl",
+      "text": "Damit steht Caesar vor einer Entscheidung, bei der er in jedem Fall etwas verliert. Folgt er den Helvetiern weiter, dann haben seine Legionen bald nichts mehr zu essen. Dreht er ab, dann gibt er den Feind auf, dem er seit etwa fünfzehn Tagen folgt und den er nicht ziehen lassen wollte. Doch nur achtzehn Meilen entfernt liegt Bibracte, die größte und reichste Stadt der Häduer. Caesar entscheidet sich für das Brot.",
+      "see": "A fork on the map: the wagons ahead on one road, the town of Bibracte at the end of the other; the Roman column stands still, then swings towards the town",
+      "facts": [
+        "two-days-of-bread-left",
+        "fifteen-days-behind-them",
+        "roman-grain-runs-short"
+      ]
+    },
+    {
+      "id": "wende-verrat",
+      "text": "Entlaufene bringen die Nachricht zu den Helvetiern, und nun haben sie die Wahl. Auch sie ändern ihren Plan. Caesar nennt dafür zwei mögliche Gründe: Entweder halten sie seinen Abzug für Angst, zumal er am Tag zuvor nicht gekämpft hat, obwohl die Höhen schon besetzt waren. Oder sie hoffen, sein Heer vom Getreide abzuschneiden. Sie kehren um.",
+      "see": "A few runaways reach the column of wagons; its head stops and turns round",
+      "facts": [
+        "helvetii-turn-and-follow"
+      ]
+    },
+    {
+      "id": "wende-einsatz",
+      "text": "Für beide Seiten steht nun wohl alles auf dem Spiel. Caesar steht außerhalb seiner Provinz, sein Getreide geht zur Neige, und zwei seiner sechs Legionen sind gerade erst ausgehoben. Die Helvetier haben ihre Häuser verbrannt, und bei ihren Wagen sind auch ihre Frauen und Kinder.",
+      "see": "The two armies on the map: behind the Romans the empty road to Bibracte, behind the Helvetii the wagons with their families and, far off, the burned land",
+      "facts": [
+        "caesar-leaves-his-province",
+        "two-days-of-bread-left",
+        "roman-line-on-the-slope",
+        "helvetii-burn-their-homes",
+        "plutarch-women-and-children-at-the-wagons"
+      ]
+    },
+    {
+      "id": "wende-jaeger",
+      "text": "Bis eben war Caesar der Jäger, doch jetzt fallen die Helvetier über seine Nachhut her, und hinter ihnen rollen ihre Wagen heran.",
+      "see": "Warriors strike the tail of the Roman column; behind them all the wagons come on",
+      "facts": [
+        "helvetii-turn-and-follow",
+        "fifteen-days-behind-them",
+        "roman-line-on-the-slope"
+      ]
+    },
+    {
+      "id": "wende-plan-caesar",
+      "text": "Um den Angriff aufzuhalten, schickt Caesar seine Reiter vor und führt die Legionen auf den nächsten Hügel. Die vier erfahrenen stellt er auf halber Höhe in drei Linien auf, wo ihnen wohl der Hang helfen soll, weil sie ihre Speere von oben werfen können. Den beiden neuen Legionen traut er vermutlich noch nicht viel zu. Sie stehen mit den Hilfstruppen oben auf dem Kamm und sichern das Gepäck.",
+      "see": "Riders go out against the enemy; four legions form three lines on the slope, two more and the auxiliaries fill the ridge above them around the baggage",
+      "facts": [
+        "roman-line-on-the-slope",
+        "javelins-pin-the-shields"
+      ]
+    },
+    {
+      "id": "wende-plan-helvetier",
+      "text": "Währenddessen fahren die Helvetier ihre Wagen an einem Ort zusammen. Sie haben Grund, sich etwas zuzutrauen, denn erst vor gut zwei Wochen haben fünfhundert ihrer Reiter viertausend von Caesars Reitern zurückgeworfen. Ihr Plan ist es wohl, die römische Linie mit der Wucht einer dichten Masse zu durchbrechen. Sie werfen Caesars Reiterei zurück, schließen sich eng zusammen und rücken geradewegs auf seine erste Linie zu.",
+      "see": "The wagons gather in one place; the Roman riders are pushed off; a tight block of warriors climbs the slope",
+      "facts": [
+        "roman-line-on-the-slope",
+        "five-hundred-riders-beat-four-thousand",
+        "fifteen-days-behind-them"
+      ]
+    },
+    {
+      "id": "wende-pferd",
+      "text": "Da lässt Caesar sein eigenes Pferd wegführen und dann die Pferde aller anderen, damit, wie er schreibt, die Gefahr für alle gleich ist und niemand auf Flucht hofft.",
+      "see": "Caesar's horse is led away over the ridge, then all the others; Caesar stands on foot among his men",
+      "facts": [
+        "caesar-sends-the-horses-away"
+      ]
+    },
+    {
+      "id": "hang-speere",
+      "text": "Von oben werfen die Legionen ihre Speere, und die dichte Schlachtreihe wird den Helvetiern zum Verhängnis. Oft durchschlägt ein einziger Speer mehrere Schilde und heftet sie aneinander, und weil sich das Eisen dabei verbiegt, lässt es sich nicht mehr herausziehen. Mit einem solchen Schild am linken Arm kann niemand richtig kämpfen. Viele schütteln ihn lange vergeblich, bis sie den Schild lieber fallen lassen und ohne Schutz weiterkämpfen.",
+      "see": "A volley comes down the slope; shields stick together in pairs; men shake their arms and drop them",
+      "facts": [
+        "javelins-pin-the-shields"
+      ]
+    },
+    {
+      "id": "hang-schwerter",
+      "text": "Die Reihe zerbricht. Mit gezogenen Schwertern stürmen die Römer hinein, und doch dauert es lange, bis die Helvetier, von ihren Wunden erschöpft, zurückweichen. Etwa eine Meile entfernt liegt eine Anhöhe, und dorthin ziehen sie sich zurück, während die Römer ihren Hang verlassen und nachrücken. Der Sieg scheint zum Greifen nah.",
+      "see": "The block breaks apart, the Romans run into the gaps with swords; the warriors fall back to a second hill, the Romans leave their slope and follow",
+      "facts": [
+        "javelins-pin-the-shields",
+        "boii-and-tulingi-in-the-flank"
+      ]
+    },
+    {
+      "id": "hang-flanke",
+      "text": "Doch erst jetzt erreicht das Ende des helvetischen Zuges das Schlachtfeld. Es sind die Boier und die Tulinger, nach Caesars Zählung etwa fünfzehntausend Mann, die den Zug nach hinten gesichert haben. Sie halten nicht an. Direkt aus dem Marsch heraus greifen sie die Römer an der ungeschützten Seite an und beginnen, sie zu umfassen.",
+      "see": "A fresh mass of men comes up the road, runs straight into the side of the Roman line and begins to curl round it",
+      "facts": [
+        "boii-and-tulingi-in-the-flank"
+      ]
+    },
+    {
+      "id": "hang-zwei",
+      "text": "Als die Helvetier das von ihrer Anhöhe aus sehen, gehen auch sie wieder zum Angriff über. Die Legionen, die ihren Hang verlassen haben und nachgerückt sind, werden nun von vorn und von der Seite zugleich bedrängt. Wenden sich alle gegen die neuen Angreifer, dann haben sie vermutlich bald die Helvetier im Rücken. Doch Caesars Heer steht in drei Linien. Die ersten beiden halten vorn die Helvetier auf, die schon geschlagen schienen, während die dritte sich zur Seite wendet und die Boier und Tulinger abfängt.",
+      "see": "The warriors come off the second hill; the Roman lines split, two against the hill and the third turned to the side",
+      "facts": [
+        "boii-and-tulingi-in-the-flank"
+      ]
+    },
+    {
+      "id": "hang-abend",
+      "text": "So wird aus einer Schlacht ein Kampf an zwei Fronten, lang und erbittert. Vom Mittag bis zum Abend dauert er, und Caesar zollt seinen Gegnern Respekt: In dieser ganzen Zeit, schreibt er, habe niemand einen von ihnen fliehen sehen. Was die beiden neuen Legionen oben auf dem Kamm in diesen Stunden tun, erwähnt er nicht.",
+      "see": "The light goes down over two fights at once; nobody gives way",
+      "facts": [
+        "battle-until-deep-night",
+        "roman-line-on-the-slope",
+        "boii-and-tulingi-in-the-flank"
+      ]
+    },
+    {
+      "id": "hang-weichen",
+      "text": "Schließlich können die Helvetier und ihre Verbündeten dem Druck der Legionen nicht mehr standhalten. Die einen ziehen sich wieder auf die Anhöhe zurück, die anderen zu den Wagen.",
+      "see": "The two masses drift apart, one up the hill, the other back to the wagons",
+      "facts": [
+        "battle-until-deep-night"
+      ]
+    },
+    {
+      "id": "wagen-wall",
+      "text": "Diese Wagen haben sie den Römern wie einen Wall in den Weg gestellt. Bis tief in die Nacht wird hier gekämpft, denn die Verteidiger werfen ihre Geschosse von oben herab und schleudern Speere zwischen den Wagen und Rädern hindurch. So verwunden sie noch manchen Römer. Erst nach langem Kampf erobern Caesars Männer das Lager und die Wagen. Unter den Gefangenen sind eine Tochter und ein Sohn des Orgetorix, der die Helvetier einst zum Auszug überredet hat und noch vor dem Aufbruch gestorben ist.",
+      "see": "The wagons stand as a rampart in the dark; missiles come from above and spears from between the wheels; at last Romans climb over, and two captives are led away",
+      "facts": [
+        "battle-until-deep-night",
+        "orgetorix-dies-before-the-march",
+        "helvetii-shut-in",
+        "helvetii-prepare-two-years"
+      ]
+    },
+    {
+      "id": "wagen-familien",
+      "text": "Bei Plutarch kämpfen hier nicht nur die Männer, sondern auch ihre Frauen und Kinder, die sich bis in den Tod wehren und mit ihnen niedergemacht werden.",
+      "see": "Smaller figures stand between the men on the wagons; one light after another goes out",
+      "facts": [
+        "plutarch-women-and-children-at-the-wagons"
+      ]
+    },
+    {
+      "id": "wagen-schweigen",
+      "text": "Caesar schreibt davon kein Wort. Er sagt auch nicht, wie viele seiner eigenen Männer gefallen sind. Was ihn dieser Sieg gekostet hat, lässt sich aber ahnen, denn drei Tage lang kann sein Heer den Besiegten nicht folgen, weil es Verwundete versorgen und Tote begraben muss.",
+      "see": "Morning over the broken wagons; the Romans dig graves and do not move on",
+      "facts": [
+        "caesar-on-the-night-of-the-wagons"
+      ]
+    },
+    {
+      "id": "wagen-ueberlebende",
+      "text": "Etwa hundertdreißigtausend Menschen haben nach seinen Angaben überlebt, und sie gehen die ganze Nacht hindurch, ohne anzuhalten.",
+      "see": "A long line of people without wagons walks through the dark, away from the battlefield",
+      "facts": [
+        "survivors-march-through-the-night"
+      ]
+    },
+    {
+      "id": "liste-ergeben",
+      "text": "Ohne Getreide kommen sie nicht weit. Als ihnen alles fehlt, werfen sich ihre Gesandten Caesar zu Füßen und bitten um Frieden. Er verlangt ihre Waffen und eben jene Geiseln, die Divico ihm verweigert hat. Diesmal bekommt er sie.",
+      "see": "Envoys kneel before Caesar; weapons pile up and hostages walk over to him",
+      "facts": [
+        "helvetii-surrender",
+        "divico-gives-no-hostages",
+        "sent-home-to-rebuild"
+      ]
+    },
+    {
+      "id": "liste-namen",
+      "text": "Im Lager der Helvetier finden die Römer Listen, auf denen Name für Name steht, wer aufgebrochen ist. Dreihundertachtundsechzigtausend Menschen waren es nach Caesar, während Plutarch dreihunderttausend nennt und Appian nur etwa zweihunderttausend. Bei der Heimkehr zählt man hundertzehntausend.",
+      "see": "Tablets covered with names lie in the camp; a crowd stands on the map and shrinks twice as the numbers fall; then a small part of it walks home",
+      "facts": [
+        "caesar-368000-on-the-lists",
+        "plutarch-300000-helvetii",
+        "appian-200000-helvetii",
+        "caesar-110000-went-home"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "liste-fehlen",
+      "text": "Nicht alle, die fehlen, sind tot, denn die Boier dürfen auf Bitten der Häduer in deren Land bleiben. Etwa sechstausend andere fliehen bei Nacht in Richtung Rhein, doch Caesar lässt sie zurückbringen und behandelt sie, wie er schreibt, als Feinde. Was das bedeutet, schreibt er nicht.",
+      "see": "The Boii settle among the Aedui; a group runs towards the Rhine at night, is brought back, and vanishes from the map",
+      "facts": [
+        "boii-stay-with-the-aedui",
+        "six-thousand-flee-by-night"
+      ]
+    },
+    {
+      "id": "liste-aufbau",
+      "text": "Die Helvetier schickt er zurück in das Land, das sie verlassen haben, und dort sollen sie wieder aufbauen, was sie selbst angezündet haben. Leer bleiben darf es nicht, denn sonst, so fürchtet Caesar, kommen die Germanen über den Rhein und werden zu Nachbarn der römischen Provinz.",
+      "see": "The people stand before the black ruins of the opening; the first beam goes up; across the Rhine new figures look over",
+      "facts": [
+        "sent-home-to-rebuild",
+        "helvetii-burn-their-homes"
+      ]
+    },
+    {
+      "id": "liste-warum",
+      "text": "Warum dieser Krieg geführt wurde, bleibt umstritten. Caesar sagt, er habe eine Gefahr von der Provinz abgewendet, nach Sueton suchte er Triumphe, und nach Cassius Dio kam der Krieg von selbst. Von der Gefahr aber erzählt der Sieger selbst, und schon der Römer Asinius Pollio fand, dass Caesar es in seinen Büchern mit der Wahrheit nicht genau genug nahm.",
+      "see": "Caesar's book lies open over the map of the campaign; three signs for danger, triumph and chance stand beside it",
+      "facts": [
+        "caesars-reason-to-stop-them",
+        "suetonius-gaul-for-triumphs",
+        "dio-gaul-was-quiet",
+        "pollio-doubts-caesars-book"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "liste-ariovist",
+      "text": "Nach dem Sieg gratulieren ihm Anführer aus fast ganz Gallien, und bald darauf bitten dieselben Männer ihn heimlich um Hilfe. Ariovist, ein König der Germanen, hat den Sequanern schon ein Drittel ihres Landes genommen und verlangt jetzt das nächste. Wenn Caesar nicht eingreift, sagen sie, dann müssen alle Gallier ihre Heimat verlassen, so wie es die Helvetier getan haben.",
+      "see": "Leaders gather around Caesar; a third of the Sequani's land darkens under a new marker, then the next third begins to; columns of wagons appear all over Gaul",
+      "facts": [
+        "gauls-warn-of-ariovistus"
+      ]
+    },
+    {
+      "id": "liste-freund",
+      "text": "Doch diesen König hat der Senat in Rom zum Freund erklärt, und zwar in dem Jahr, in dem Caesar selbst Konsul war.",
+      "see": "The marker of Ariovistus turns, and a Roman sign of friendship hangs on it",
+      "facts": [
+        "ariovistus-friend-under-caesar"
+      ]
+    }
+  ]
+}
