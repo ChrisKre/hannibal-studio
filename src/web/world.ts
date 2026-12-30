@@ -220,14 +220,18 @@ export async function main(store: Store = serverStore()): Promise<void> {
       q.y -= Math.max(0, tall(q.large) - room) * v.mpu * blocks.lean;
     }
     // Nor does the edge at the side cut it.
-    const half = (q: Leaders[number]) => ((UNITS / 2) * canvas.width) / canvas.height - 640 * blocks.bannerWide(q) - 24;
-    const near = new Set(out.filter((q) => Math.abs(q.x - v.x) / v.mpu < half(q) + 1280 * blocks.bannerWide(q)));
+    const side = ((UNITS / 2) * canvas.width) / canvas.height - 24;
+    const span = (q: Leaders[number]) => blocks.bannerSpan(q);
+    /** The room for its pole, in layout units from the picture's middle. */
+    const least = (q: Leaders[number]) => 1280 * span(q).left - side;
+    const most = (q: Leaders[number]) => Math.max(least(q), side - 1280 * span(q).right);
+    const near = new Set(out.filter((q) => Math.abs(q.x - v.x) / v.mpu < side + 640 * (span(q).left + span(q).right)));
     const edge = (q: Leaders[number]) => {
-      if (near.has(q)) q.x = v.x + Math.min(half(q), Math.max(-half(q), (q.x - v.x) / v.mpu)) * v.mpu;
+      if (near.has(q)) q.x = v.x + Math.min(most(q), Math.max(least(q), (q.x - v.x) / v.mpu)) * v.mpu;
     };
     const home = new Map(out.map((q) => [q, q.x]));
     // Several at one place by the edge have to share what room there is.
-    for (const q of out) if (near.has(q) && Math.abs(home.get(q)! - v.x) / v.mpu > half(q) && out.some((o) => o.person !== q.person && home.get(o) === home.get(q))) q.large = 0;
+    for (const q of out) if (near.has(q) && ((home.get(q)! - v.x) / v.mpu > most(q) || (home.get(q)! - v.x) / v.mpu < least(q)) && out.some((o) => o.person !== q.person && home.get(o) === home.get(q))) q.large = 0;
     /** Banners that would cover each other step aside. Rome stands to the left where two share a place. */
     const settle = (list: Leaders): Leaders => {
       for (const q of list) q.x = home.get(q)!;
@@ -235,7 +239,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
       row.forEach(edge);
       for (let n = 0; n < 24; n++, row.forEach(edge)) for (const [i, a] of row.entries()) for (const b of row.slice(i + 1)) {
         if (a.person === b.person) continue;
-        const need = 0.5 * (blocks.bannerWide(a) + blocks.bannerWide(b)) * wide;
+        const need = (span(a).right + span(b).left) * wide;
         const [dx, dy] = [b.x - a.x, Math.abs(b.y - a.y)];
         if (dx >= need || dy > BANNER.tall * leaderWide(Math.max(a.large, b.large)) * wide * blocks.lean) continue;
         a.x -= (need - dx) / 2;
@@ -246,7 +250,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
     const row = settle(out);
     // Who is not part of the event and would be pushed off to another place waits until the picture is nearer; the panel names him.
     const here = new Set(steps[at]?.there?.map((t) => t.who));
-    const lost = row.filter((q) => !here.has(q.person) && Math.abs(q.x - home.get(q)!) > blocks.bannerWide(q) * wide);
+    const lost = row.filter((q) => !here.has(q.person) && Math.abs(q.x - home.get(q)!) > (span(q).left + span(q).right) * wide);
     return lost.length ? settle(row.filter((q) => !lost.includes(q))) : row;
   }
 
@@ -577,7 +581,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
   function pickAt(x: number, y: number): typeof chosen {
     const u = Math.min(canvas.width, canvas.height) / UNITS;
     // The nearest of the banners under the pointer: they stand in front of everything.
-    const face = blocks.headsShown.filter((q) => q.l.alpha > 0.5 && Math.abs(x - q.x) < 0.42 * q.w && y < q.y && y > q.y - q.h).sort((a, b) => b.y - a.y)[0];
+    const face = blocks.headsShown.filter((q) => q.l.alpha > 0.5 && x > q.box[0] && x < q.box[2] && y < q.box[3] && y > q.box[1]).sort((a, b) => b.box[3] - a.box[3])[0];
     if (face) return { on: `people/${face.l.person}` };
     const near = (stage.places ?? []).filter((p) => (looksShown[p.id]?.[0] ?? 0) > 0.5).map((p) => ({ id: p.id, d: Math.hypot(blocks.px([p.x, p.y])[0] - x, blocks.px([p.x, p.y])[1] - y) })).sort((a, b) => a.d - b.d)[0];
     if (near && near.d < 32 * u) return { on: `places/${near.id}` };

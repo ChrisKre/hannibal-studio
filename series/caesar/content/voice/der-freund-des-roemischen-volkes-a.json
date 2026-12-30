@@ -1,0 +1,493 @@
+{
+  "script": "der-freund-des-roemischen-volkes-a",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats der-freund-des-roemischen-volkes-a, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/der-freund-des-roemischen-volkes-a/ (outside git).",
+  "beats": [
+    {
+      "id": "testament-siegel",
+      "text": "Überall im römischen Lager bei Vesontio versiegeln Soldaten ihr Testament. Dabei hat dieses Heer eben erst die Helvetier besiegt.",
+      "spoken": "Überall im römischen Lager bei Wesonzio versiegeln Soldaten ihr Testament. Dabei hat dieses Heer eben erst die Helvetier besiegt.",
+      "seconds": 7.326
+    },
+    {
+      "id": "testament-angst",
+      "text": "Gallier und Händler haben ihnen von den Germanen erzählt, von riesigen Körpern und unglaublichem Mut. Oft hätten die Erzähler selbst nicht einmal ihren Blick ertragen.",
+      "spoken": "Gallier und Händler haben ihnen von den Germanen erzählt, von riesigen Körpern und unglaublichem Mut. Oft hätten die Erzähler selbst nicht einmal ihren Blick ertragen.",
+      "seconds": 8.252
+    },
+    {
+      "id": "testament-gehorsam",
+      "text": "Einige warnen Caesar sogar: Wenn er den Aufbruch befiehlt, werden ihm die Soldaten nicht gehorchen.",
+      "spoken": "Einige warnen Zäsar sogar: Wenn er den Aufbruch befiehlt, werden ihm die Soldaten nicht gehorchen.",
+      "seconds": 4.418
+    },
+    {
+      "id": "titel",
+      "text": "Caesar. Folge zwei: Der Freund des römischen Volkes.",
+      "spoken": "Zäsar. Folge zwei: Der Freund des römischen Volkes.",
+      "seconds": 3.611
+    },
+    {
+      "id": "koenig-traenen",
+      "text": "Angefangen hat es mit einem geheimen Gespräch. Nach dem Sieg über die Helvetier kommen Anführer aus fast ganz Gallien, um Caesar zu gratulieren, und bald darauf werfen sie sich ihm weinend zu Füßen. Was sie zu sagen haben, darf niemand erfahren, denn sonst, so fürchten sie, erwartet sie die Folter.",
+      "spoken": "Angefangen hat es mit einem geheimen Gespräch. Nach dem Sieg über die Helvetier kommen Anführer aus fast ganz Gallien, um Zäsar zu gratulieren, und bald darauf werfen sie sich ihm weinend zu Füßen. Was sie zu sagen haben, darf niemand erfahren, denn sonst, so fürchten sie, erwartet sie die Folter.",
+      "seconds": 14.753
+    },
+    {
+      "id": "koenig-soeldner",
+      "text": "Für alle spricht Diviciacus, ein Häduer. So gibt Caesar seine Geschichte wieder: Viele Jahre lang haben die Häduer mit den Arvernern um die Macht in Gallien gekämpft. Dann holten sich die Arverner und die Sequaner Hilfe von jenseits des Rheins, nämlich Germanen, die für Geld kämpfen. Zuerst kamen etwa fünfzehntausend. Inzwischen sollen es hundertzwanzigtausend sein.",
+      "spoken": "Für alle spricht Diwiziakus, ein Häduer. So gibt Zäsar seine Geschichte wieder: Viele Jahre lang haben die Häduer mit den Arvernern um die Macht in Gallien gekämpft. Dann holten sich die Arverner und die Sequaner Hilfe von jenseits des Rheins, nämlich Germanen, die für Geld kämpfen. Zuerst kamen etwa fünfzehntausend. Inzwischen sollen es hundertzwanzigtausend sein.",
+      "seconds": 18.959
+    },
+    {
+      "id": "koenig-drittel",
+      "text": "Die Häduer wurden besiegt und mussten Geiseln stellen. Aber den Sequanern, die gesiegt haben, geht es jetzt noch schlechter. Denn Ariovist, der König der Germanen, hat sich in ihrem Land niedergelassen. Ein Drittel davon hat er schon genommen, und jetzt sollen sie ein zweites Drittel räumen.",
+      "spoken": "Die Häduer wurden besiegt und mussten Geiseln stellen. Aber den Sequanern, die gesiegt haben, geht es jetzt noch schlechter. Denn Ariowist, der König der Germanen, hat sich in ihrem Land niedergelassen. Ein Drittel davon hat er schon genommen, und jetzt sollen sie ein zweites Drittel räumen.",
+      "seconds": 13.717
+    },
+    {
+      "id": "koenig-schweigen",
+      "text": "Alle flehen laut um Hilfe. Nur die Sequaner bleiben stumm und schauen zu Boden. Caesar fragt sie nach dem Grund, mehrmals, und bekommt keine Antwort. Schließlich antwortet Diviciacus für sie: Ariovist hat alle ihre Städte in der Hand, und deshalb wagen sie nicht einmal im Geheimen zu klagen.",
+      "spoken": "Alle flehen laut um Hilfe. Nur die Sequaner bleiben stumm und schauen zu Boden. Zäsar fragt sie nach dem Grund, mehrmals, und bekommt keine Antwort. Schließlich antwortet Diwiziakus für sie: Ariowist hat alle ihre Städte in der Hand, und deshalb wagen sie nicht einmal im Geheimen zu klagen.",
+      "seconds": 14.03
+    },
+    {
+      "id": "koenig-bruder",
+      "text": "Caesar verspricht den Galliern, sich darum zu kümmern. Rom hat die Häduer oft Brüder genannt, und dass sie jetzt den Germanen dienen müssen, hält er für eine Schande.",
+      "spoken": "Zäsar verspricht den Galliern, sich darum zu kümmern. Rom hat die Häduer oft Brüder genannt, und dass sie jetzt den Germanen dienen müssen, hält er für eine Schande.",
+      "seconds": 7.444
+    },
+    {
+      "id": "koenig-italien",
+      "text": "Aber er sieht auch Rom selbst in Gefahr. Wenn die Germanen erst ganz Gallien haben, schreibt er, dann ziehen sie weiter in die römische Provinz und von dort nach Italien, so wie einst die Kimbern und Teutonen.",
+      "spoken": "Aber er sieht auch Rom selbst in Gefahr. Wenn die Germanen erst ganz Gallien haben, schreibt er, dann ziehen sie weiter in die römische Provinz und von dort nach Italien, so wie einst die Kimbern und Teutonen.",
+      "seconds": 9.676
+    },
+    {
+      "id": "koenig-freund",
+      "text": "Nur ist dieser König ein Freund Roms. Der Senat selbst hat ihm diesen Titel gegeben, und zwar in dem Jahr, in dem Caesar Konsul war.",
+      "spoken": "Nur ist dieser König ein Freund Roms. Der Senat selbst hat ihm diesen Titel gegeben, und zwar in dem Jahr, in dem Zäsar Konsul war.",
+      "seconds": 6.42
+    },
+    {
+      "id": "koenig-einladung",
+      "text": "Also schickt Caesar Gesandte zu ihm. Er will über Dinge reden, die für beide wichtig sind, und Ariovist soll dafür einen Ort nennen, der in der Mitte zwischen ihnen liegt.",
+      "spoken": "Also schickt Zäsar Gesandte zu ihm. Er will über Dinge reden, die für beide wichtig sind, und Ariowist soll dafür einen Ort nennen, der in der Mitte zwischen ihnen liegt.",
+      "seconds": 7.723
+    },
+    {
+      "id": "antwort-nein",
+      "text": "Doch Ariovist kommt nicht. Wenn er etwas von Caesar gewollt hätte, wäre er zu ihm gegangen, lässt er ausrichten, und wenn Caesar etwas von ihm wolle, dann solle Caesar kommen. Und was hat Caesar überhaupt in diesem Teil Galliens zu suchen? Den hat schließlich Ariovist im Krieg erobert.",
+      "spoken": "Doch Ariowist kommt nicht. Wenn er etwas von Zäsar gewollt hätte, wäre er zu ihm gegangen, lässt er ausrichten, und wenn Zäsar etwas von ihm wolle, dann solle Zäsar kommen. Und was hat Zäsar überhaupt in diesem Teil Galliens zu suchen? Den hat schließlich Ariowist im Krieg erobert.",
+      "seconds": 13.676
+    },
+    {
+      "id": "antwort-forderungen",
+      "text": "Darauf stellt Caesar Forderungen. Ariovist soll keine weiteren Germanen über den Rhein holen, den Häduern ihre Geiseln zurückgeben und weder gegen sie noch gegen ihre Verbündeten Krieg führen. Sonst, droht Caesar, werde er das Unrecht an den Häduern nicht hinnehmen.",
+      "spoken": "Darauf stellt Zäsar Forderungen. Ariowist soll keine weiteren Germanen über den Rhein holen, den Häduern ihre Geiseln zurückgeben und weder gegen sie noch gegen ihre Verbündeten Krieg führen. Sonst, droht Zäsar, werde er das Unrecht an den Häduern nicht hinnehmen.",
+      "seconds": 13.32
+    },
+    {
+      "id": "antwort-recht",
+      "text": "Aber Ariovist antwortet mit dem, was Rom selbst tut. Im Krieg herrschen die Sieger über die Besiegten, wie es ihnen gefällt. Er schreibe den Römern ja auch nicht vor, wie sie ihr Recht gebrauchen.",
+      "spoken": "Aber Ariowist antwortet mit dem, was Rom selbst tut. Im Krieg herrschen die Sieger über die Besiegten, wie es ihnen gefällt. Er schreibe den Römern ja auch nicht vor, wie sie ihr Recht gebrauchen.",
+      "seconds": 9.683
+    },
+    {
+      "id": "antwort-drohung",
+      "text": "Dann droht auch er. Niemand habe je gegen ihn gekämpft, ohne unterzugehen. Caesar könne kommen, wann er wolle, und dann werde er sehen, was die Germanen können, die vierzehn Jahre lang kein Dach über dem Kopf hatten.",
+      "spoken": "Dann droht auch er. Niemand habe je gegen ihn gekämpft, ohne unterzugehen. Zäsar könne kommen, wann er wolle, und dann werde er sehen, was die Germanen können, die vierzehn Jahre lang kein Dach über dem Kopf hatten.",
+      "seconds": 10.358
+    },
+    {
+      "id": "antwort-vorwand",
+      "text": "Caesar schreibt, er habe eine Gefahr für Rom gesehen. Der Geschichtsschreiber Cassius Dio erzählt es anders. Bei ihm will Caesar den Krieg, weil der ihm Ruhm und Macht bringt. Die Forderungen sollen Ariovist gar nicht einschüchtern, sondern wütend machen, damit Caesar einen Vorwand hat.",
+      "spoken": "Zäsar schreibt, er habe eine Gefahr für Rom gesehen. Der Geschichtsschreiber Cassius Dio erzählt es anders. Bei ihm will Zäsar den Krieg, weil der ihm Ruhm und Macht bringt. Die Forderungen sollen Ariowist gar nicht einschüchtern, sondern wütend machen, damit Zäsar einen Vorwand hat.",
+      "seconds": 15.047
+    },
+    {
+      "id": "antwort-sueben",
+      "text": "Zusammen mit der Antwort erreichen Caesar zwei schlechte Nachrichten. Die Haruden, die gerade erst nach Gallien gekommen sind, verwüsten das Land der Häduer. Und am Ufer des Rheins stehen hundert Gaue der Sueben und versuchen, herüberzukommen.",
+      "spoken": "Zusammen mit der Antwort erreichen Zäsar zwei schlechte Nachrichten. Die Haruden, die gerade erst nach Gallien gekommen sind, verwüsten das Land der Häduer. Und am Ufer des Rheins stehen hundert Gaue der Sueben und versuchen, herüberzukommen.",
+      "seconds": 12.387
+    },
+    {
+      "id": "antwort-eile",
+      "text": "Wenn sie sich mit Ariovist vereinigen, fürchtet Caesar, dann ist er noch schwerer aufzuhalten. Deshalb besorgt er so schnell wie möglich Getreide und eilt ihm entgegen.",
+      "spoken": "Wenn sie sich mit Ariowist vereinigen, fürchtet Zäsar, dann ist er noch schwerer aufzuhalten. Deshalb besorgt er so schnell wie möglich Getreide und eilt ihm entgegen.",
+      "seconds": 9.009
+    },
+    {
+      "id": "antwort-rennen",
+      "text": "Nach drei Tagen erfährt er, dass auch Ariovist unterwegs ist, und zwar nach Vesontio, in die größte Stadt der Sequaner. Dort lagert alles, was man für einen Krieg braucht. Der Doubs fließt fast ganz um die Stadt herum, wie mit dem Zirkel gezogen, und die einzige Lücke füllt ein hoher Berg.",
+      "spoken": "Nach drei Tagen erfährt er, dass auch Ariowist unterwegs ist, und zwar nach Wesonzio, in die größte Stadt der Sequaner. Dort lagert alles, was man für einen Krieg braucht. Der Duh fließt fast ganz um die Stadt herum, wie mit dem Zirkel gezogen, und die einzige Lücke füllt ein hoher Berg.",
+      "seconds": 14.819
+    },
+    {
+      "id": "antwort-vesontio",
+      "text": "Also marschiert Caesar bei Tag und bei Nacht. Er ist zuerst da.",
+      "spoken": "Also marschiert Zäsar bei Tag und bei Nacht. Er ist zuerst da.",
+      "seconds": 3.332
+    },
+    {
+      "id": "antwort-fragen",
+      "text": "Die Stadt ist gewonnen. Doch das Heer bleibt ein paar Tage, um sich mit Getreide zu versorgen, und die Männer fangen an, Fragen zu stellen.",
+      "spoken": "Die Stadt ist gewonnen. Doch das Heer bleibt ein paar Tage, um sich mit Getreide zu versorgen, und die Männer fangen an, Fragen zu stellen.",
+      "seconds": 6.311
+    },
+    {
+      "id": "rede-offiziere",
+      "text": "Was sie über die Germanen hören, versetzt bald das ganze Heer in Angst. Angefangen hat es, schreibt Caesar, bei den Offizieren, die ihm aus Freundschaft aus Rom gefolgt sind und wenig Erfahrung im Krieg haben.",
+      "spoken": "Was sie über die Germanen hören, versetzt bald das ganze Heer in Angst. Angefangen hat es, schreibt Zäsar, bei den Offizieren, die ihm aus Freundschaft aus Rom gefolgt sind und wenig Erfahrung im Krieg haben.",
+      "seconds": 10.67
+    },
+    {
+      "id": "rede-zelte",
+      "text": "Die einen bitten um Urlaub, jeder mit einem anderen Grund. Die anderen bleiben, weil sie sich schämen, doch sie verstecken sich in ihren Zelten, und manchmal können sie die Tränen nicht zurückhalten. Nach und nach werden sogar die erfahrenen Soldaten und Zenturionen unsicher.",
+      "spoken": "Die einen bitten um Urlaub, jeder mit einem anderen Grund. Die anderen bleiben, weil sie sich schämen, doch sie verstecken sich in ihren Zelten, und manchmal können sie die Tränen nicht zurückhalten. Nach und nach werden sogar die erfahrenen Soldaten und Zenturionen unsicher.",
+      "seconds": 12.679
+    },
+    {
+      "id": "rede-ausreden",
+      "text": "Wer nicht als ängstlich gelten will, hat eine Erklärung. Den Feind fürchte er nicht, sagt er, nur die engen Wege, die großen Wälder und dass das Getreide nicht rechtzeitig nachkommt.",
+      "spoken": "Wer nicht als ängstlich gelten will, hat eine Erklärung. Den Feind fürchte er nicht, sagt er, nur die engen Wege, die großen Wälder und dass das Getreide nicht rechtzeitig nachkommt.",
+      "seconds": 8.489
+    },
+    {
+      "id": "rede-ehrgeiz",
+      "text": "Bei Cassius Dio aber geht es nicht nur um Angst. Dieser Krieg gehe sie nichts an, sagen die Soldaten dort, niemand habe ihn beschlossen, und geführt werde er nur für Caesars Ehrgeiz. Wenn er nicht umkehrt, drohen sie, dann lassen sie ihn im Stich.",
+      "spoken": "Bei Cassius Dio aber geht es nicht nur um Angst. Dieser Krieg gehe sie nichts an, sagen die Soldaten dort, niemand habe ihn beschlossen, und geführt werde er nur für Zäsars Ehrgeiz. Wenn er nicht umkehrt, drohen sie, dann lassen sie ihn im Stich.",
+      "seconds": 11.844
+    },
+    {
+      "id": "rede-einsatz",
+      "text": "Folgen sie ihm jetzt nicht, dann hat Caesar diesen Krieg wohl verloren, bevor er Ariovist überhaupt gesehen hat. Dann schützt vermutlich niemand mehr die Häduer und die Sequaner. Und jeder Tag, der hier vergeht, hilft wahrscheinlich den Sueben am Rhein.",
+      "spoken": "Folgen sie ihm jetzt nicht, dann hat Zäsar diesen Krieg wohl verloren, bevor er Ariowist überhaupt gesehen hat. Dann schützt vermutlich niemand mehr die Häduer und die Sequaner. Und jeder Tag, der hier vergeht, hilft wahrscheinlich den Sueben am Rhein.",
+      "seconds": 12.145
+    },
+    {
+      "id": "rede-rat",
+      "text": "Also ruft er die Zenturionen aller Ränge zusammen und schimpft. Wohin er sie führe und wozu, das hätten sie nicht zu fragen. Und wovor haben sie eigentlich Angst? Schon Marius hat die Kimbern und Teutonen geschlagen. Ariovists Germanen aber sind oft von den Helvetiern besiegt worden, und selbst die Helvetier waren diesem Heer nicht gewachsen.",
+      "spoken": "Also ruft er die Zenturionen aller Ränge zusammen und schimpft. Wohin er sie führe und wozu, das hätten sie nicht zu fragen. Und wovor haben sie eigentlich Angst? Schon Marius hat die Kimbern und Teutonen geschlagen. Ariowists Germanen aber sind oft von den Helvetiern besiegt worden, und selbst die Helvetier waren diesem Heer nicht gewachsen.",
+      "seconds": 16.972
+    },
+    {
+      "id": "rede-antworten",
+      "text": "Dann nimmt er ihnen Ausrede für Ausrede. Das Getreide? Das ist seine Sorge, und auf den Feldern ist es schon reif. Der Weg? Über den können sie bald selbst urteilen.",
+      "spoken": "Dann nimmt er ihnen Ausrede für Ausrede. Das Getreide? Das ist seine Sorge, und auf den Feldern ist es schon reif. Der Weg? Über den können sie bald selbst urteilen.",
+      "seconds": 8.931
+    },
+    {
+      "id": "rede-glueck",
+      "text": "Und dass die Soldaten nicht gehorchen sollen, beunruhigt ihn nicht, behauptet er. So etwas geschehe nur Feldherren, die das Glück verlassen hat oder die der Habgier überführt sind. Dass er ein ehrlicher Mann ist, zeige aber sein ganzes Leben, und dass er Glück hat, habe man im Krieg gegen die Helvetier gesehen.",
+      "spoken": "Und dass die Soldaten nicht gehorchen sollen, beunruhigt ihn nicht, behauptet er. So etwas geschehe nur Feldherren, die das Glück verlassen hat oder die der Habgier überführt sind. Dass er ein ehrlicher Mann ist, zeige aber sein ganzes Leben, und dass er Glück hat, habe man im Krieg gegen die Helvetier gesehen.",
+      "seconds": 14.252
+    },
+    {
+      "id": "rede-zehnte",
+      "text": "Eigentlich wollte er mit dem Aufbruch noch warten. Jetzt aber zieht er schon in der nächsten Nacht los, um zu sehen, was bei seinen Männern stärker ist, das Pflichtgefühl oder die Angst. Und wenn ihm sonst niemand folgt, dann geht er mit der Zehnten Legion allein. An ihr zweifelt er nicht.",
+      "spoken": "Eigentlich wollte er mit dem Aufbruch noch warten. Jetzt aber zieht er schon in der nächsten Nacht los, um zu sehen, was bei seinen Männern stärker ist, das Pflichtgefühl oder die Angst. Und wenn ihm sonst niemand folgt, dann geht er mit der Zehnten Legion allein. An ihr zweifelt er nicht.",
+      "seconds": 14.069
+    },
+    {
+      "id": "rede-dank",
+      "text": "Da schlägt die Stimmung um. Die Zehnte Legion dankt ihm als Erste. Danach lassen sich auch die anderen Legionen entschuldigen: Sie hätten nie gezweifelt und nie Angst gehabt.",
+      "spoken": "Da schlägt die Stimmung um. Die Zehnte Legion dankt ihm als Erste. Danach lassen sich auch die anderen Legionen entschuldigen: Sie hätten nie gezweifelt und nie Angst gehabt.",
+      "seconds": 8.596
+    },
+    {
+      "id": "rede-plutarch",
+      "text": "Bei Plutarch klingt Caesar noch härter. Dort sagt er vor allem den jungen Vornehmen, die auf ein gutes Leben und auf Geld gehofft haben, sie sollen nach Hause gehen, wenn sie so weich sind.",
+      "spoken": "Bei Plutarch klingt Zäsar noch härter. Dort sagt er vor allem den jungen Vornehmen, die auf ein gutes Leben und auf Geld gehofft haben, sie sollen nach Hause gehen, wenn sie so weich sind.",
+      "seconds": 8.889
+    },
+    {
+      "id": "rede-umweg",
+      "text": "Noch vor Tagesanbruch bricht er auf, und seine Legionen folgen ihm. Doch er führt sie auf einen Umweg von mehr als fünfzig Meilen, also mehr als siebzig Kilometern, damit es durch offenes Land geht. Ganz unrecht hatten seine Männer mit den engen Wegen wohl nicht.",
+      "spoken": "Noch vor Tagesanbruch bricht er auf, und seine Legionen folgen ihm. Doch er führt sie auf einen Umweg von mehr als fünfzig Meilen, also mehr als siebzig Kilometern, damit es durch offenes Land geht. Ganz unrecht hatten seine Männer mit den engen Wegen wohl nicht.",
+      "seconds": 12.54
+    },
+    {
+      "id": "rede-spaeher",
+      "text": "Vermutlich ziehen sie in die Gegend des heutigen Belfort. Am siebten Tag melden die Späher: Ariovists Truppen sind noch vierundzwanzig Meilen entfernt, etwa fünfunddreißig Kilometer.",
+      "spoken": "Vermutlich ziehen sie in die Gegend des heutigen Belfor. Am siebten Tag melden die Späher: Ariowists Truppen sind noch vierundzwanzig Meilen entfernt, etwa fünfunddreißig Kilometer.",
+      "seconds": 9.474
+    },
+    {
+      "id": "huegel-angebot",
+      "text": "Jetzt, da Caesar so nahe ist, will Ariovist auf einmal doch reden. Aber er stellt eine Bedingung: Beide sollen nur mit Reitern kommen, ohne einen einzigen Fußsoldaten, denn er fürchte eine Falle.",
+      "spoken": "Jetzt, da Zäsar so nahe ist, will Ariowist auf einmal doch reden. Aber er stellt eine Bedingung: Beide sollen nur mit Reitern kommen, ohne einen einzigen Fußsoldaten, denn er fürchte eine Falle.",
+      "seconds": 9.582
+    },
+    {
+      "id": "huegel-pferde",
+      "text": "Doch Caesars Reiter sind Gallier, und denen wagt er sein Leben nicht anzuvertrauen. Das Gespräch absagen will er auch nicht. Also lässt er die Gallier absteigen und setzt Soldaten der Zehnten Legion auf ihre Pferde. Einer von ihnen scherzt, Caesar tue mehr, als er versprochen habe: Zur Leibwache wollte er sie machen, und jetzt erhebt er sie in den Ritterstand.",
+      "spoken": "Doch Zäsars Reiter sind Gallier, und denen wagt er sein Leben nicht anzuvertrauen. Das Gespräch absagen will er auch nicht. Also lässt er die Gallier absteigen und setzt Soldaten der Zehnten Legion auf ihre Pferde. Einer von ihnen scherzt, Zäsar tue mehr, als er versprochen habe: Zur Leibwache wollte er sie machen, und jetzt erhebt er sie in den Ritterstand.",
+      "seconds": 16.834
+    },
+    {
+      "id": "huegel-zehn",
+      "text": "In einer weiten Ebene erhebt sich ein großer Erdhügel, etwa gleich weit von beiden Lagern entfernt. Zweihundert Schritt davor bleiben die Reiter beider Seiten stehen. Von dort reiten Caesar und Ariovist weiter, jeder mit zehn Mann, und auf dem Hügel bleiben alle im Sattel.",
+      "spoken": "In einer weiten Ebene erhebt sich ein großer Erdhügel, etwa gleich weit von beiden Lagern entfernt. Zweihundert Schritt davor bleiben die Reiter beider Seiten stehen. Von dort reiten Zäsar und Ariowist weiter, jeder mit zehn Mann, und auf dem Hügel bleiben alle im Sattel.",
+      "seconds": 14.82
+    },
+    {
+      "id": "huegel-caesar",
+      "text": "Caesar erinnert ihn daran, was er Rom verdankt. König und Freund habe ihn der Senat genannt, und solche Ehren bekämen nur wenige. Dann stellt er noch einmal die Forderungen, die schon seine Gesandten überbracht haben.",
+      "spoken": "Zäsar erinnert ihn daran, was er Rom verdankt. König und Freund habe ihn der Senat genannt, und solche Ehren bekämen nur wenige. Dann stellt er noch einmal die Forderungen, die schon seine Gesandten überbracht haben.",
+      "seconds": 10.359
+    },
+    {
+      "id": "huegel-provinz",
+      "text": "Ariovist aber dreht den Vorwurf um: Er sei nicht von selbst über den Rhein gekommen, sagt er, die Gallier hätten ihn gerufen. Nie zuvor habe ein römisches Heer die Grenzen der Provinz überschritten. Was also will Caesar hier? Dieses Gallien sei seine Provinz, so wie das andere die der Römer.",
+      "spoken": "Ariowist aber dreht den Vorwurf um: Er sei nicht von selbst über den Rhein gekommen, sagt er, die Gallier hätten ihn gerufen. Nie zuvor habe ein römisches Heer die Grenzen der Provinz überschritten. Was also will Zäsar hier? Dieses Gallien sei seine Provinz, so wie das andere die der Römer.",
+      "seconds": 14.186
+    },
+    {
+      "id": "huegel-recht",
+      "text": "Nach den Regeln der Zeit hatte er damit wohl nicht einmal unrecht.",
+      "spoken": "Nach den Regeln der Zeit hatte er damit wohl nicht einmal unrecht.",
+      "seconds": 3.437
+    },
+    {
+      "id": "huegel-mord",
+      "text": "Und dann wird er noch deutlicher. Wenn Caesar nicht abzieht, behandelt er ihn als Feind. Und wenn Ariovist Caesar tötet, dann tut er damit vielen vornehmen Männern in Rom einen Gefallen. Das wisse er von diesen Männern selbst, durch ihre Boten. So steht es in Caesars eigenem Buch.",
+      "spoken": "Und dann wird er noch deutlicher. Wenn Zäsar nicht abzieht, behandelt er ihn als Feind. Und wenn Ariowist Zäsar tötet, dann tut er damit vielen vornehmen Männern in Rom einen Gefallen. Das wisse er von diesen Männern selbst, durch ihre Boten. So steht es in Zäsars eigenem Buch.",
+      "seconds": 14.184
+    },
+    {
+      "id": "huegel-handel",
+      "text": "Doch er macht ihm auch ein Angebot. Wenn Caesar geht und ihm Gallien überlässt, dann belohnt er ihn reich und führt für ihn jeden Krieg, den er will.",
+      "spoken": "Doch er macht ihm auch ein Angebot. Wenn Zäsar geht und ihm Gallien überlässt, dann belohnt er ihn reich und führt für ihn jeden Krieg, den er will.",
+      "seconds": 7.292
+    },
+    {
+      "id": "huegel-steine",
+      "text": "Noch während sie verhandeln, kommt eine Meldung: Ariovists Reiter rücken näher an den Hügel heran und werfen Steine und Speere auf die Römer.",
+      "spoken": "Noch während sie verhandeln, kommt eine Meldung: Ariowists Reiter rücken näher an den Hügel heran und werfen Steine und Speere auf die Römer.",
+      "seconds": 7.176
+    },
+    {
+      "id": "huegel-wurf",
+      "text": "Caesar bricht das Gespräch ab und reitet zu seinen Leuten zurück. Kein einziger Speer darf zurückfliegen, befiehlt er. Vor dem Kampf sei ihm nicht bange gewesen, schreibt er, aber niemand sollte sagen können, er habe den Feind bei einem Gespräch in eine Falle gelockt.",
+      "spoken": "Zäsar bricht das Gespräch ab und reitet zu seinen Leuten zurück. Kein einziger Speer darf zurückfliegen, befiehlt er. Vor dem Kampf sei ihm nicht bange gewesen, schreibt er, aber niemand sollte sagen können, er habe den Feind bei einem Gespräch in eine Falle gelockt.",
+      "seconds": 13.105
+    },
+    {
+      "id": "huegel-boten",
+      "text": "Zwei Tage später will Ariovist noch einmal reden. Diesmal geht Caesar nicht selbst. Er schickt den jungen Procillus, der Gallisch spricht wie Ariovist. Mit ihm geht Metius, ein Gastfreund des Königs.",
+      "spoken": "Zwei Tage später will Ariowist noch einmal reden. Diesmal geht Zäsar nicht selbst. Er schickt den jungen Prozillus, der Gallisch spricht wie Ariowist. Mit ihm geht Mezius, ein Gastfreund des Königs.",
+      "seconds": 10.418
+    },
+    {
+      "id": "huegel-ketten",
+      "text": "Als Ariovist die beiden in seinem Lager sieht, schreit er vor dem ganzen Heer, was sie bei ihm wollen und ob sie etwa spionieren. Sie versuchen zu antworten, doch er lässt sie nicht zu Wort kommen. Er legt sie in Ketten.",
+      "spoken": "Als Ariowist die beiden in seinem Lager sieht, schreit er vor dem ganzen Heer, was sie bei ihm wollen und ob sie etwa spionieren. Sie versuchen zu antworten, doch er lässt sie nicht zu Wort kommen. Er legt sie in Ketten.",
+      "seconds": 10.742
+    },
+    {
+      "id": "getreide-vorbei",
+      "text": "Noch am selben Tag rückt Ariovist vor. Am Tag darauf zieht er mit seinem Heer an Caesars Lager vorbei und schlägt zwei Meilen dahinter sein eigenes auf. Damit steht er zwischen den Römern und dem Getreide, das ihnen die Sequaner und die Häduer schicken sollen.",
+      "spoken": "Noch am selben Tag rückt Ariowist vor. Am Tag darauf zieht er mit seinem Heer an Zäsars Lager vorbei und schlägt zwei Meilen dahinter sein eigenes auf. Damit steht er zwischen den Römern und dem Getreide, das ihnen die Sequaner und die Häduer schicken sollen.",
+      "seconds": 13.109
+    },
+    {
+      "id": "getreide-hunger",
+      "text": "Schlagen muss er Caesar so vielleicht gar nicht. Er kann wohl einfach warten, bis das römische Heer hungert.",
+      "spoken": "Schlagen muss er Zäsar so vielleicht gar nicht. Er kann wohl einfach warten, bis das römische Heer hungert.",
+      "seconds": 4.865
+    },
+    {
+      "id": "getreide-fuenf",
+      "text": "Caesar lässt sein Heer vor dem Lager antreten, damit Ariovist kämpfen kann, wenn er will. Fünf Tage hintereinander stehen die Legionen dort in Schlachtordnung, doch Ariovist hält sein Heer die ganze Zeit im Lager.",
+      "spoken": "Zäsar lässt sein Heer vor dem Lager antreten, damit Ariowist kämpfen kann, wenn er will. Fünf Tage hintereinander stehen die Legionen dort in Schlachtordnung, doch Ariowist hält sein Heer die ganze Zeit im Lager.",
+      "seconds": 11.029
+    },
+    {
+      "id": "getreide-reiter",
+      "text": "Nur seine Reiter kämpfen, und zwar jeden Tag. Sechstausend sind es nach Caesars Zählung, und jeder hat sich einen schnellen und tapferen Mann zu Fuß ausgesucht, der ihn im Kampf beschützt. Fällt ein Reiter verwundet vom Pferd, stellen sich diese Männer um ihn. Und wenn es schnell gehen muss, halten sie sich an den Mähnen fest und laufen mit den Pferden mit.",
+      "spoken": "Nur seine Reiter kämpfen, und zwar jeden Tag. Sechstausend sind es nach Zäsars Zählung, und jeder hat sich einen schnellen und tapferen Mann zu Fuß ausgesucht, der ihn im Kampf beschützt. Fällt ein Reiter verwundet vom Pferd, stellen sich diese Männer um ihn. Und wenn es schnell gehen muss, halten sie sich an den Mähnen fest und laufen mit den Pferden mit.",
+      "seconds": 17.331
+    },
+    {
+      "id": "getreide-plan",
+      "text": "Der Weg für das Getreide aber bleibt versperrt. Deshalb will Caesar ihn wieder freimachen, und zwar mit einem zweiten Lager auf der anderen Seite der Germanen, nur etwa sechshundert Schritt von ihnen entfernt. In drei Linien marschiert sein Heer dorthin.",
+      "spoken": "Der Weg für das Getreide aber bleibt versperrt. Deshalb will Zäsar ihn wieder freimachen, und zwar mit einem zweiten Lager auf der anderen Seite der Germanen, nur etwa sechshundert Schritt von ihnen entfernt. In drei Linien marschiert sein Heer dorthin.",
+      "seconds": 11.926
+    },
+    {
+      "id": "getreide-bau",
+      "text": "Die ersten beiden Linien bleiben unter Waffen, die dritte beginnt zu graben. Etwa sechzehntausend Mann schickt Ariovist nach Caesars Zählung dagegen los, dazu alle seine Reiter. Sie sollen die Römer erschrecken und den Bau verhindern.",
+      "spoken": "Die ersten beiden Linien bleiben unter Waffen, die dritte beginnt zu graben. Etwa sechzehntausend Mann schickt Ariowist nach Zäsars Zählung dagegen los, dazu alle seine Reiter. Sie sollen die Römer erschrecken und den Bau verhindern.",
+      "seconds": 12.092
+    },
+    {
+      "id": "getreide-steht",
+      "text": "Doch die beiden Linien wehren die Angreifer ab, während die dritte weitergräbt. Schließlich steht das kleine Lager. Zwei Legionen bleiben darin, die übrigen vier führt Caesar in das große zurück.",
+      "spoken": "Doch die beiden Linien wehren die Angreifer ab, während die dritte weitergräbt. Schließlich steht das kleine Lager. Zwei Legionen bleiben darin, die übrigen vier führt Zäsar in das große zurück.",
+      "seconds": 9.519
+    },
+    {
+      "id": "getreide-mittag",
+      "text": "Aber seine Schlacht bekommt Caesar noch immer nicht. Am nächsten Tag lässt er das Heer aus beiden Lagern ausrücken, doch wieder kommt niemand heraus, und gegen Mittag führt er seine Männer zurück.",
+      "spoken": "Aber seine Schlacht bekommt Zäsar noch immer nicht. Am nächsten Tag lässt er das Heer aus beiden Lagern ausrücken, doch wieder kommt niemand heraus, und gegen Mittag führt er seine Männer zurück.",
+      "seconds": 8.706
+    },
+    {
+      "id": "getreide-angriff",
+      "text": "Erst jetzt schickt Ariovist einen Teil seines Heeres los, gegen das kleine Lager. Bis zum Abend wird auf beiden Seiten erbittert gekämpft, und viele werden verwundet. Als die Sonne untergeht, zieht er seine Truppen wieder ab.",
+      "spoken": "Erst jetzt schickt Ariowist einen Teil seines Heeres los, gegen das kleine Lager. Bis zum Abend wird auf beiden Seiten erbittert gekämpft, und viele werden verwundet. Als die Sonne untergeht, zieht er seine Truppen wieder ab.",
+      "seconds": 10.931
+    },
+    {
+      "id": "getreide-raetsel",
+      "text": "Ariovists Männer können also kämpfen. Warum nimmt er dann die große Schlacht nicht an?",
+      "spoken": "Ariowists Männer können also kämpfen. Warum nimmt er dann die große Schlacht nicht an?",
+      "seconds": 4.493
+    },
+    {
+      "id": "neumond-lose",
+      "text": "Die Antwort bekommt Caesar von seinen Gefangenen. Bei den Germanen, erfährt er, werfen die Frauen das Los und sagen danach, ob man kämpfen soll oder nicht. Und diesmal haben sie verkündet: Vor dem Neumond können die Germanen nicht siegen. Es ist vermutlich September, und bis zum Neumond sind es wohl nur noch wenige Tage.",
+      "spoken": "Die Antwort bekommt Zäsar von seinen Gefangenen. Bei den Germanen, erfährt er, werfen die Frauen das Los und sagen danach, ob man kämpfen soll oder nicht. Und diesmal haben sie verkündet: Vor dem Neumond können die Germanen nicht siegen. Es ist vermutlich September, und bis zum Neumond sind es wohl nur noch wenige Tage.",
+      "seconds": 16.061
+    },
+    {
+      "id": "neumond-spiegel",
+      "text": "In Vesontio hatte Caesars Heer Angst vor diesem Gegner. Jetzt ist es Ariovists Heer, das zurückgehalten wird, durch einen Spruch der Frauen.",
+      "spoken": "In Wesonzio hatte Zäsars Heer Angst vor diesem Gegner. Jetzt ist es Ariowists Heer, das zurückgehalten wird, durch einen Spruch der Frauen.",
+      "seconds": 7.312
+    },
+    {
+      "id": "neumond-plan",
+      "text": "Caesar will nicht warten, bis ihre Zeit kommt. Plutarch erklärt seinen Plan so: Es ist besser, jetzt zu kämpfen, solange ihnen der Mut fehlt.",
+      "spoken": "Zäsar will nicht warten, bis ihre Zeit kommt. Plutarch erklärt seinen Plan so: Es ist besser, jetzt zu kämpfen, solange ihnen der Mut fehlt.",
+      "seconds": 7.037
+    },
+    {
+      "id": "neumond-hilfstruppen",
+      "text": "Am nächsten Tag stellt er alle Hilfstruppen vor dem kleinen Lager auf, wo der Feind sie sehen kann. Sie sollen Eindruck machen, denn im Vergleich zu den Germanen hat er, wie er schreibt, nur wenige Legionäre. Er selbst führt das Heer in drei Linien bis an das Lager der Germanen.",
+      "spoken": "Am nächsten Tag stellt er alle Hilfstruppen vor dem kleinen Lager auf, wo der Feind sie sehen kann. Sie sollen Eindruck machen, denn im Vergleich zu den Germanen hat er, wie er schreibt, nur wenige Legionäre. Er selbst führt das Heer in drei Linien bis an das Lager der Germanen.",
+      "seconds": 14.041
+    },
+    {
+      "id": "neumond-wagen",
+      "text": "Jetzt müssen die Germanen heraus, schreibt Caesar. Stamm neben Stamm stellen sie sich auf, und auch Sueben und Haruden sind dabei. Mit Wagen und Karren schließen sie ihr ganzes Heer ein, damit niemand auf Flucht hoffen kann.",
+      "spoken": "Jetzt müssen die Germanen heraus, schreibt Zäsar. Stamm neben Stamm stellen sie sich auf, und auch Sueben und Haruden sind dabei. Mit Wagen und Karren schließen sie ihr ganzes Heer ein, damit niemand auf Flucht hoffen kann.",
+      "seconds": 11.361
+    },
+    {
+      "id": "neumond-dio",
+      "text": "Bei Cassius Dio dagegen zwingt Ariovist niemand. Am Abend zuvor hat er dort beinahe den römischen Wall erobert, und seitdem gibt er nicht mehr viel auf den Spruch der Frauen.",
+      "spoken": "Bei Cassius Dio dagegen zwingt Ariowist niemand. Am Abend zuvor hat er dort beinahe den römischen Wall erobert, und seitdem gibt er nicht mehr viel auf den Spruch der Frauen.",
+      "seconds": 8.741
+    },
+    {
+      "id": "neumond-frauen",
+      "text": "Auf den Wagen stehen jetzt die Frauen. Sie strecken die Hände aus und flehen die Männer unter Tränen an, sie nicht in die Sklaverei der Römer zu geben.",
+      "spoken": "Auf den Wagen stehen jetzt die Frauen. Sie strecken die Hände aus und flehen die Männer unter Tränen an, sie nicht in die Sklaverei der Römer zu geben.",
+      "seconds": 6.905
+    },
+    {
+      "id": "schlacht-rechts",
+      "text": "Caesar gibt jeder Legion einen hohen Offizier, damit jeder Mann einen Zeugen für seine Tapferkeit hat. Er selbst beginnt die Schlacht auf dem rechten Flügel, weil ihm der Feind dort am schwächsten scheint.",
+      "spoken": "Zäsar gibt jeder Legion einen hohen Offizier, damit jeder Mann einen Zeugen für seine Tapferkeit hat. Er selbst beginnt die Schlacht auf dem rechten Flügel, weil ihm der Feind dort am schwächsten scheint.",
+      "seconds": 9.622
+    },
+    {
+      "id": "schlacht-speere",
+      "text": "Auf das Zeichen stürmen die Römer los. Aber auch die Germanen rennen, so plötzlich und so schnell, dass zum Werfen kein Platz mehr bleibt. Gegen die Helvetier haben die Speere noch die Schilde durchbohrt und aneinandergeheftet. Jetzt lassen die Soldaten sie fallen und greifen zum Schwert.",
+      "spoken": "Auf das Zeichen stürmen die Römer los. Aber auch die Germanen rennen, so plötzlich und so schnell, dass zum Werfen kein Platz mehr bleibt. Gegen die Helvetier haben die Speere noch die Schilde durchbohrt und aneinandergeheftet. Jetzt lassen die Soldaten sie fallen und greifen zum Schwert.",
+      "seconds": 14.279
+    },
+    {
+      "id": "schlacht-schilde",
+      "text": "Die Germanen schließen sich schnell zu einer dichten Masse zusammen und halten den Schwertern stand. Da springen etliche Römer auf diese Wand aus Schilden hinauf. Sie reißen die Schilde mit den Händen weg und stechen von oben zu.",
+      "spoken": "Die Germanen schließen sich schnell zu einer dichten Masse zusammen und halten den Schwertern stand. Da springen etliche Römer auf diese Wand aus Schilden hinauf. Sie reißen die Schilde mit den Händen weg und stechen von oben zu.",
+      "seconds": 10.948
+    },
+    {
+      "id": "schlacht-links",
+      "text": "So wird der linke Flügel der Germanen geschlagen und flieht. Doch am anderen Ende der Schlacht steht es umgekehrt, denn dort sind die Germanen in der Überzahl und setzen den Römern schwer zu.",
+      "spoken": "So wird der linke Flügel der Germanen geschlagen und flieht. Doch am anderen Ende der Schlacht steht es umgekehrt, denn dort sind die Germanen in der Überzahl und setzen den Römern schwer zu.",
+      "seconds": 9.516
+    },
+    {
+      "id": "schlacht-gefahr",
+      "text": "Wenn die römische Linie hier bricht, dann hilft wohl auch der Sieg auf der anderen Seite nicht mehr.",
+      "spoken": "Wenn die römische Linie hier bricht, dann hilft wohl auch der Sieg auf der anderen Seite nicht mehr.",
+      "seconds": 4.289
+    },
+    {
+      "id": "schlacht-crassus",
+      "text": "Caesar kämpft auf dem anderen Flügel. Doch der junge Publius Crassus, der die Reiter führt, steckt nicht mitten im Kampf, und er sieht, was hier geschieht. Er schickt den bedrängten Männern die dritte Linie zu Hilfe. Nicht Caesar gibt diesen Befehl, und Caesar schreibt es selbst.",
+      "spoken": "Zäsar kämpft auf dem anderen Flügel. Doch der junge Publius Crassus, der die Reiter führt, steckt nicht mitten im Kampf, und er sieht, was hier geschieht. Er schickt den bedrängten Männern die dritte Linie zu Hilfe. Nicht Zäsar gibt diesen Befehl, und Zäsar schreibt es selbst.",
+      "seconds": 13.465
+    },
+    {
+      "id": "schlacht-flucht",
+      "text": "Der Kampf beginnt von Neuem, und dann wendet sich das ganze Heer der Germanen zur Flucht. Erst am Rhein bleiben sie stehen.",
+      "spoken": "Der Kampf beginnt von Neuem, und dann wendet sich das ganze Heer der Germanen zur Flucht. Erst am Rhein bleiben sie stehen.",
+      "seconds": 5.747
+    },
+    {
+      "id": "rhein-kahn",
+      "text": "Einige versuchen, hinüberzuschwimmen. Ariovist findet einen kleinen Kahn, der am Ufer angebunden ist, und entkommt. Die übrigen, schreibt Caesar, haben seine Reiter eingeholt und getötet.",
+      "spoken": "Einige versuchen, hinüberzuschwimmen. Ariowist findet einen kleinen Kahn, der am Ufer angebunden ist, und entkommt. Die übrigen, schreibt Zäsar, haben seine Reiter eingeholt und getötet.",
+      "seconds": 10.422
+    },
+    {
+      "id": "rhein-frauen",
+      "text": "Auch Ariovists Familie schafft es nicht über den Fluss. Seine beiden Frauen sterben auf der Flucht, und von seinen zwei Töchtern wird eine getötet, die andere gefangen.",
+      "spoken": "Auch Ariowists Familie schafft es nicht über den Fluss. Seine beiden Frauen sterben auf der Flucht, und von seinen zwei Töchtern wird eine getötet, die andere gefangen.",
+      "seconds": 8.555
+    },
+    {
+      "id": "rhein-procillus",
+      "text": "Bei der Verfolgung stößt Caesar selbst auf einen Mann, den seine Bewacher in drei Ketten mitschleppen. Es ist Procillus. Dreimal haben sie vor seinen Augen das Los befragt, ob sie ihn sofort verbrennen oder für später aufheben sollen, und jedes Mal hat das Los ihn gerettet. Über dieses Wiedersehen, schreibt Caesar, habe er sich nicht weniger gefreut als über den Sieg.",
+      "spoken": "Bei der Verfolgung stößt Zäsar selbst auf einen Mann, den seine Bewacher in drei Ketten mitschleppen. Es ist Prozillus. Dreimal haben sie vor seinen Augen das Los befragt, ob sie ihn sofort verbrennen oder für später aufheben sollen, und jedes Mal hat das Los ihn gerettet. Über dieses Wiedersehen, schreibt Zäsar, habe er sich nicht weniger gefreut als über den Sieg.",
+      "seconds": 18.016
+    },
+    {
+      "id": "rhein-tote",
+      "text": "Wie viele Germanen gestorben sind, schreibt er nicht. Plutarch nennt achtzigtausend, doch auch er gibt nur weiter, was man erzählt.",
+      "spoken": "Wie viele Germanen gestorben sind, schreibt er nicht. Plutarch nennt achtzigtausend, doch auch er gibt nur weiter, was man erzählt.",
+      "seconds": 6.615
+    },
+    {
+      "id": "rhein-sueben",
+      "text": "Und am Rhein stehen noch die Sueben, die herüberwollten.",
+      "spoken": "Und am Rhein stehen noch die Sueben, die herüberwollten.",
+      "seconds": 2.763
+    },
+    {
+      "id": "winter-umkehr",
+      "text": "Doch als die Sueben von der Schlacht hören, kehren auch sie um.",
+      "spoken": "Doch als die Sueben von der Schlacht hören, kehren auch sie um.",
+      "seconds": 2.99
+    },
+    {
+      "id": "winter-sequaner",
+      "text": "In einem einzigen Sommer hat Caesar zwei große Kriege beendet. Aber sein Heer geht nicht zurück in die Provinz. Es überwintert bei den Sequanern, unter dem Kommando von Labienus. Bisher stand Ariovists Heer in ihrem Land, und jetzt steht dort das römische.",
+      "spoken": "In einem einzigen Sommer hat Zäsar zwei große Kriege beendet. Aber sein Heer geht nicht zurück in die Provinz. Es überwintert bei den Sequanern, unter dem Kommando von Labienus. Bisher stand Ariowists Heer in ihrem Land, und jetzt steht dort das römische.",
+      "seconds": 12.602
+    },
+    {
+      "id": "winter-frage",
+      "text": "War es also Roms Krieg oder Caesars? Er selbst schreibt von einer Gefahr für Rom. Doch bei Cassius Dio hatten schon seine eigenen Soldaten eine andere Antwort.",
+      "spoken": "War es also Roms Krieg oder Zäsars? Er selbst schreibt von einer Gefahr für Rom. Doch bei Cassius Dio hatten schon seine eigenen Soldaten eine andere Antwort.",
+      "seconds": 8.334
+    },
+    {
+      "id": "winter-belger",
+      "text": "Noch im selben Winter kommen Gerüchte und Briefe von Labienus. Die Belger verbünden sich gegen Rom und tauschen Geiseln aus, denn sie fürchten, dass dieses Heer als Nächstes zu ihnen kommt.",
+      "spoken": "Noch im selben Winter kommen Gerüchte und Briefe von Labienus. Die Belger verbünden sich gegen Rom und tauschen Geiseln aus, denn sie fürchten, dass dieses Heer als Nächstes zu ihnen kommt.",
+      "seconds": 9.691
+    }
+  ]
+}

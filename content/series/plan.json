@@ -5566,6 +5566,63 @@
       ],
       "state": "open",
       "issue": 851
+    },
+    {
+      "id": "long-shadow-of-young-scipio",
+      "what": "An entrance only for the young Scipio: the shadow of a commander grows from a nameless rider before the voice says his name (sohn-ritt, sohn-name). The sign, shared with no-shadow-for-the-doubted: a shadow stands for what is certain, and what is doubted loses it. So his long shadow fades at sohn-sklave, where the script says that the rescuer may have been a slave; the fading is our choice, which Chris can change. The storyboard is approved: this is for its next version, which comes before its scenes are built. Chris on 30 Dec 2026, after the clip: build it, only for him",
+      "episodes": [
+        "ticinus"
+      ],
+      "facts": [
+        "son-saves-father",
+        "livy-coelius-ligurian-slave",
+        "scipio-chosen-for-spain"
+      ],
+      "state": "open",
+      "issue": 875
+    },
+    {
+      "id": "no-shadow-for-the-doubted",
+      "what": "What is not certain casts no shadow: Maharbal's talk, probably made up, and the march on Rome that never happened (auftakt-maharbal to marsch-dagegen). The sign, shared with long-shadow-of-young-scipio: a shadow stands for what is certain, and what is doubted loses it. It is a sign for these moments, not yet a rule for every picture. Goes with stimmt-das. Chris on 30 Dec 2026, after the clip: he likes the idea, but the animation is not good yet, so take the thought, not the picture",
+      "episodes": [
+        "nach-cannae"
+      ],
+      "facts": [
+        "maharbal-know-how-to-conquer",
+        "goldsworthy-maharbal-scene-doubted",
+        "goldsworthy-march-on-rome-open"
+      ],
+      "state": "open",
+      "issue": 878
+    },
+    {
+      "id": "war-runs-backwards",
+      "what": "The seven years the viewer has watched run back to the Rhône and start again from Spain, so that both wars are seen to happen at the same time (rhone-heer). The year the brothers fell is disputed, 212 or 211. Chris on 30 Dec 2026, after the clip: he likes the idea, but the animation is not good yet, so take the thought, not the picture",
+      "episodes": [
+        "die-scipionen-fallen"
+      ],
+      "facts": [
+        "gnaeus-sent-to-iberia",
+        "goldsworthy-spain-decision",
+        "scipio-brothers-killed"
+      ],
+      "state": "open",
+      "issue": 879
+    },
+    {
+      "id": "witnesses-put-out",
+      "what": "The events of the war go dark on the map when Livy and then Polybius are taken away, so that the viewer feels what Hannibal's own tablet was worth (lacinium-altar to lacinium-schwur). The numbers count our own collection, and the film says so. Chris on 30 Dec 2026, after the clip: he likes the idea, but the animation is not good yet, so take the thought, not the picture",
+      "episodes": [
+        "lacinium"
+      ],
+      "facts": [
+        "lacinium-bronze-tablet",
+        "lacinium-altar-livy",
+        "army-reaches-italy",
+        "hoyos-treaty-only-text-by-hannibal"
+      ],
+      "state": "open",
+      "issue": 877
     }
   ],
   "research": [

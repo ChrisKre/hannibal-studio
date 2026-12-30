@@ -1223,7 +1223,7 @@ export function walkers(s: Scene, n: Mark, t: number, wide: number, on: Footing,
 export function outline(men: readonly Walker[], leader: LeaderStand | null): { x: [number, number]; y: [number, number] } | null {
   const pts: Pair[] = men.filter((m) => m.shown > 0.3 && !m.low).map((m) => [m.x, m.y]);
   // The banner stands upright: on the slanted picture it covers the ground north of its foot.
-  if (leader) pts.push([leader.x - BANNER.half * leader.side, leader.y], [leader.x + BANNER.half * leader.side, leader.y + (BANNER.tall / Math.sin(TILT)) * leader.side]);
+  if (leader) pts.push([leader.x - BANNER.left * leader.side, leader.y], [leader.x + BANNER.right * leader.side, leader.y + (BANNER.tall / Math.sin(TILT)) * leader.side]);
   if (!pts.length) return null;
   const [xs, ys] = [pts.map((p) => p[0]), pts.map((p) => p[1])];
   return { x: [Math.min(...xs), Math.max(...xs)], y: [Math.min(...ys), Math.max(...ys)] };

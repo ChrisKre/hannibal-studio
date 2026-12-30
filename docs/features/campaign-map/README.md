@@ -15,7 +15,7 @@
 One order of size: capital, large city, army, town, village, tree. Each is clearly smaller than the one before.
 
 - **Rome and Carthage are about 5 % of the picture's width,** other cities less, by their historical importance, and all are drawn half as tall again as true to scale, so that the high camera sees their walls. A city keeps its share of the picture while the camera moves, and may grow by a third for a moment when the narrator speaks about it.
-- **A small man of an army is 0.85 % tall and stands for 500 men,** the cloth of its commander's banner 5.8 % wide, or 3.4 % beside others ([below](#the-army-and-its-commander)).
+- **A small man of an army is 0.85 % tall and stands for 500 men,** the cloth of its commander's banner 5.8 % high and twice as long, or 3.4 % beside others ([below](#the-army-and-its-commander)).
 - **Shown as blocks, one block of an army is 0.5 % and stands for 1,000 men** ([how it counts](../encounters/formats.md#how-many-blocks)).
 - The numbers stand in `data/block-style.json`, `campaign`.
 
@@ -44,7 +44,7 @@ At sea the same holds: a few ships, a dashed wake behind them. The wake comes by
 
 ![Hannibal's army as one column on the way to the Rhône, right behind his banner; the small group in the south is Hanno's, who stays](evidence/column.jpg)
 
-![Hannibal's army before the column: loose bands at the Ebro, on the march, and closed; below, made up to show the banners: Scipio beside him, and two commanders without a face](evidence/army-and-commander.jpg)
+![Hannibal's army before the column: loose bands at the Ebro, on the march, and closed; below, made up: Scipio beside him, and two commanders without a face. The banners in both pictures are the ones before 30 December](evidence/army-and-commander.jpg)
 
 **The commander is a banner on a pole**, with his portrait, his name and the number of his men. His men are small, one for 500 ([#417](https://github.com/ChrisKre/hannibal-studio/issues/417)).
 
@@ -62,9 +62,13 @@ At sea the same holds: a few ships, a dashed wake behind them. The wake comes by
 
 **What is a guess:** the banner, its signs and the face on it: no fact describes any of them; the bands, how many there are, and the riders' ways. That an army spread out has a base: Livy lets Hannibal's cross the Ebro in three columns (`livy-three-columns`), and it lived largely by foraging, Goldsworthy argues (`goldsworthy-no-long-halts`). The evidence lens says so.
 
-**The banner** is a cloth on a pole: the commander's portrait on the side's colour, and over its upper edge a plate with the name and the number of men. **The side shows in the shape too:** Rome has an eagle on the pole and a square cloth with a fringe, Carthage a disc in a crescent and a cloth with three points. It stands on the land at the head of the army and faces the camera. Its lower edge waves a little while the army stands, more while it marches, and then the pole sways a little; the portrait keeps its shape. It casts no shadow, which would lie over a whole coast. Beside others it is small, with a plate larger for its cloth, so that the name can still be read.
+**The banner** is a long cloth flown from the side of a pole: beside the pole the commander's portrait in a gold ring, then the sign of his side in gold thread, and under the cloth a strip of parchment with the name and the number of men. **The side shows in the shape too:** Rome has an eagle on the pole and a straight end with a fringe, Carthage a disc in a crescent and three points. Gauls and Germans in Caesar's series have a boar and two points. It stands on the land at the head of the army and faces the camera. It casts no shadow, which would lie over a whole coast. Beside others it is small, with a strip larger for its cloth, so that the name can still be read.
 
-**Every commander has one.** Hannibal, Publius Scipio and the younger Scipio show a face; someone nobody has drawn yet shows the first letter of the name. A new one is an entry in `data/block-style.json`, `banner.letters` (with `from`, a face) or `portraits.people`, and one run of `python3 scratch/blocks/portrait.py PERSON`. The code: `src/scene/host.ts` (who is where), `src/web/troops.ts` (the men), `src/kits/banner/draw.ts` (the banner).
+**It moves in one wind,** from west to east as the smoke drifts, in gusts of about four seconds; storm and rain make it blow harder. The free end waves, the portrait stays calm. Going west the cloth is drawn tight, going east it slackens. When the army sets off the cloth stays back and the pole leans; when it halts both swing on and come to rest. The cloth is never stretched. At night the banner is darker. The wind is a guess too.
+
+![The banner by day and at night: a face, a letter, large and small, and those of Caesar's series](evidence/banner.jpg)
+
+**Every commander has one.** Hannibal, Publius Scipio and the younger Scipio show a face; someone nobody has drawn yet shows the first letter of the name, which the studio draws itself. A new one is an entry in `data/block-style.json`, `banner.letters` (with `from`, a face) or `portraits.people`, and for a face one run of `python3 scratch/blocks/portrait.py PERSON`. The code: `src/scene/host.ts` (who is where), `src/web/troops.ts` (the men), `src/kits/banner/` (the banner: `cloth.ts` how the cloth lies, `draw.ts` the picture), `src/kits/wind.ts` (the wind).
 
 ## Cities
 
@@ -247,7 +251,9 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 
 ![The Rhône film's signs, before in the medieval book and now on the ribbon](evidence/ribbon.jpg)
 
-**The ribbon** unrolls from the banner, folds back for each further line and carries the source small on its last fold. It moves in the wind, from west to east, and is blown away when its sentence ends. It needs about a second and a half to be read out in full, so a sign of less than three seconds is too short for it. The wind and the way it folds are invented.
+**The ribbon** leaves the top of the pole and runs over the flag, or to the left where the scene wants it there; where the picture has no room above, it stands beside the flag. It unrolls, folds back for each further line and carries the source small on its last fold. It moves in the wind, from west to east, and is blown away when its sentence ends. It needs about a second and a half to be read out in full, so a sign of less than three seconds is too short for it. The wind and the way it folds are invented.
+
+![Speech from the top of the pole, to the right over the flag and to the left](evidence/ribbon-pole.jpg)
 
 **Date, place and caption** stand on a strip of the same parchment, which hardly moves: a date runs out to the right, a caption opens from its middle. Dates keep the letters of the names on the map.
 
