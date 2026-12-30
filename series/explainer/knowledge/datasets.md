@@ -1,6 +1,6 @@
 # Datasets
 
-18 datasets, all opened on 30 December 2026. **A dataset marked NOT CLEAR or "not stated" must not reach a published film** before its terms are found.
+19 datasets, all opened on 30 December 2026. **A dataset marked NOT CLEAR or "not stated" must not reach a published film** before its terms are found.
 
 | Id | What | Licence | Years | Area | Holds | Watch out |
 |---|---|---|---|---|---|---|
@@ -22,3 +22,4 @@
 | `ourairports` | [OurAirports](https://github.com/davidmegginson/ourairports-data) | Public domain | Today | World, 4,335 airports with scheduled flights | Position, height, scheduled or not | Volunteers; still lists Ukrainian airports as without flights because of the war |
 | `natural-earth` | [Natural Earth](https://github.com/nvkelso/natural-earth-vector) | Public domain | Today | World | Borders, 7,342 cities, time zones | Time zones are out of date for Turkey and others |
 | `gapminder` | [Systema Globalis, Gapminder](https://github.com/open-numbers/ddf--gapminder--systema_globalis) | CC BY 4.0 | 1950 to 2100 | Countries | Life expectancy, median age | Its population forecast is OLD: do not use it |
+| `wikidata` | [Wikidata](https://query.wikidata.org) | CC0 | Today | World | Town partnerships and much else | Volunteers; large questions time out, so ask country by country |

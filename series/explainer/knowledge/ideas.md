@@ -1,6 +1,6 @@
 # Ideas
 
-40 ideas whose point was found in the opened data, 6 that failed, 8 not checked yet. State of 30 December 2026.
+41 ideas whose point was found in the opened data, 6 that failed, 7 not checked yet. State of 30 December 2026.
 
 **What "checked" means here:** an assistant opened the dataset and worked the number out once. Nobody has worked it out a second time, and none of it is a fact in the sense of [evidence](../../../docs/evidence.md) yet. Reasons are guesses unless a source is named.
 
@@ -50,6 +50,7 @@ Datasets by their id: [datasets.md](datasets.md).
 | 38 | Earthquakes draw the volcanoes | Nature | quakes, volcanoes | high |
 | 39 | Bolivia plays with the thin air | Sport | football | medium |
 | 40 | In Kashgar noon is at three | Time | natural-earth | high |
+| 41 | Former enemies became twins | History | wikidata | medium |
 
 ## The ideas
 
@@ -333,12 +334,19 @@ Datasets by their id: [datasets.md](datasets.md).
 - **Map:** Sun and clock run over the map and drift apart.
 - **Sure:** high. **Could be wrong:** Worked out from longitude only; many people there use a local time of their own (from memory).
 
+### 41. Former enemies became twins
+
+- **Point:** Wikidata lists 1,434 town partnerships between Germany and France, 501 with Poland and 384 with the United Kingdom.
+- **Data:** wikidata. Germany, 30 December 2026.
+- **Map:** Threads tie the two countries together until the border disappears under them.
+- **Sure:** medium. **Could be wrong:** Counts what volunteers entered, about 1,300 German places. Only these three countries were compared. A shorter list of cities only gave the opposite result.
+
 ## Did not hold
 
 Kept so that nobody proposes them again.
 
 - **Nigeria will have 730 million people.** The copy at Gapminder is an old forecast. Take the current UN figures.
-- **Germany and France have the most twin towns.** The open list holds cities only: 70 German-French pairs and 344 German-Polish. It is incomplete.
+- **Six thousand years of the largest cities.** The open collection Stadestér (zenodo.org/records/17172245) counts places twice and puts 10.8 million people in Montevideo in 2000. The older Yale list on Figshare was not opened.
 - **Home advantage in football is dying.** Not in this data: 63 % of the points in the 1970s, 62 % in the 2020s.
 - **Switzerland has the most railway stations.** An artefact of the list, which counts bus stops.
 - **Germany is the land of castles.** The list takes only castles with an article and a photo.
@@ -351,8 +359,7 @@ The data was not opened.
 - Where Germans move to and from, by district (Destatis).
 - New Year's Eve as the dirtiest hour of the year (Umweltbundesamt, OpenAQ).
 - Turnout and election results since 1953 by district (GERDA; free, but stored where I cannot download it).
-- Cities over 6,000 years (Yale, figshare).
-- Street names: who is honoured where (OpenStreetMap).
+- Street names: who is honoured where (OpenStreetMap; its query server did not answer).
 - Delays of trains (Deutsche Bahn).
 - Migrating storks (Movebank).
 - Life expectancy by district (RKI, BBSR).
