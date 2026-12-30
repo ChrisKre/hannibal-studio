@@ -6,7 +6,7 @@
 import { H } from "./blocks.ts";
 
 /** Where a block was some seconds ago. */
-export type Then = (ago: number) => { x: number; y: number; h: number };
+export type Then = (ago: number) => { x: number; y: number; h: number; /** Metres gone until then. */ walked?: number };
 /** What the fight knows of a block of men. */
 export interface Drill {
   /** Seconds since it fell and since it broke; below 0 while it stands. */
@@ -28,8 +28,10 @@ export interface Man {
   low: number;
   /** 1 ahead, -1 a step back, still facing the foe. */
   gait: 1 | -1;
-  /** How fast he goes, in block lengths a second. */
+  /** How fast he goes, in block lengths a second, how much his legs go for it (0 to 1), and the metres he has gone. */
   pace: number;
+  go: number;
+  walked: number;
 }
 
 const clamp = (v: number) => Math.max(0, Math.min(1, v));
@@ -41,6 +43,8 @@ export const noise = (v: number, k: number) => {
   return 2 * (H(i, k) * (1 - f) + H(i + 1, k) * f) - 1;
 };
 const wrap = (a: number) => Math.atan2(Math.sin(a), Math.cos(a));
+/** Over so many seconds a man's pace and his way are taken: a push from beside turns nobody. */
+const PACE = 1;
 /** So long the men of one block take to fall, one after the other. */
 const FALL = 1.5;
 
@@ -48,17 +52,22 @@ const FALL = 1.5;
 export function manAt(then: Then, d: Drill, k: number, u: number, v: number, first: boolean, t: number): Man {
   // Who flees sets off when he sees the others run: he follows the way of his block, some a little later than others.
   const late = H(k, 3) * 0.5 * (1 - 0.6 * d.war) + H(k, 16) * 2.2 * smooth(d.fled / 5);
-  const [q, was] = [then(late), then(late + 0.7)];
-  const [gx, gy] = [(q.x - was.x) / 0.7, (q.y - was.y) / 0.7];
+  const [now, then0, was] = [then(0), then(late), then(late + PACE)];
+  // In rank nobody falls so far behind that he stands in the next one.
+  const [bx, by] = [then0.x - now.x, then0.y - now.y];
+  const most = d.step * (0.3 + 3 * smooth((d.fled - 0.5) / 3));
+  const held = most * Math.tanh(Math.hypot(bx, by) / most) / (Math.hypot(bx, by) || 1);
+  const q = { ...then0, x: now.x + bx * held, y: now.y + by * held };
+  const [gx, gy] = [(then0.x - was.x) / PACE, (then0.y - was.y) / PACE];
   const pace = Math.hypot(gx, gy) / d.L;
   // Where he goes, seen from where his block looks.
   const turn = pace > 0.12 ? wrap(Math.atan2(-gy, gx) - q.h) : 0;
   const back = Math.abs(turn) > 1.9;
-  const calm = d.fled > 0 ? 0 : 1 - d.war;
+  const calm = 1 - d.war;
   // To the side he turns towards his way; backwards he keeps his eyes on the foe.
   // While his block turns on its place he only follows it.
   const still = 1 - smooth(Math.abs(wrap(q.h - was.h)) / 0.7);
-  const look = d.fled > 0 ? 0 : still * turn * 0.8 * smooth((pace - 0.12) * 3) * smooth((1.9 - Math.abs(turn)) / 0.6) * (0.1 + 0.9 * calm);
+  const look = (1 - smooth(d.fled / 0.8)) * still * turn * 0.8 * smooth((pace - 0.12) * 3) * smooth((1.9 - Math.abs(turn)) / 1.5) * (0.1 + 0.9 * calm);
   const low = d.dead > 0 ? smooth((d.dead - FALL * H(k, 4)) / 0.7) : 0;
   // In front one man is ahead now, then the next; whoever is behind him closes up.
   const reach = d.war * (1 - low) * (1 - smooth(pace * 2)) * d.front * (first ? 0.5 + 0.6 * noise(t * 0.45 + 7 * H(k, 15), k) : 0.25);
@@ -66,5 +75,5 @@ export function manAt(then: Then, d: Drill, k: number, u: number, v: number, fir
   const wide = d.fled > 0 ? 1.5 * smooth(d.fled / 6) * (H(k, 17) - 0.5) * 2 : 0;
   const [a, b] = [u + reach * d.step, v + wide * d.step];
   const [c, s] = [Math.cos(q.h), Math.sin(q.h)];
-  return { x: q.x + a * c - b * s, y: q.y - a * s - b * c, h: q.h + look, low, gait: back && d.fled <= 0 ? -1 : 1, pace };
+  return { x: q.x + a * c - b * s, y: q.y - a * s - b * c, h: q.h + look, low, gait: back && d.fled <= 0 ? -1 : 1, pace, go: low < 1 ? smooth((pace - 0.05) / 0.2) : 0, walked: q.walked ?? 0 };
 }

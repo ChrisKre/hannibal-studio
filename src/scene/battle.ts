@@ -232,6 +232,11 @@ interface Man {
   y: number;
   vx: number;
   vy: number;
+  /** Where it was a frame ago, and its true pace in block lengths a second. */
+  wasX: number;
+  wasY: number;
+  pace: number;
+  lunge: number;
   /** Heading, clockwise from east in radians. */
   h: number;
   born: number;
@@ -406,6 +411,8 @@ function part(s: Square, z: Square): boolean {
   return true;
 }
 
+/** How fast blocks part at most that stand in one another, in block lengths a second. */
+const PUSHED = 1.2;
 const COLUMN_FILES = 2;
 /** Everything a battle carries from one frame to the next. */
 interface State {
@@ -534,7 +541,7 @@ export function workOut(s: Scene, b: Battle, stop = Infinity, runs: Runs = []): 
   const units = new Map<string, Unit>();
   const each = (ids: string[]) => ids.map((id) => units.get(id)!);
   const add = (u: Unit, file: number, at: Pair, h: number, born: number): Man => {
-    const m: Man = { id: men.length, u, file, of: `${u.group}/${[...units.values()].filter((q) => q.group === u.group).indexOf(u)}`, x: at[0], y: at[1], vx: 0, vy: 0, h, born, died: Infinity, flees: Infinity, way: null, leg: 0, walked: 0, next: 0, hit: -99, front: 0 };
+    const m: Man = { id: men.length, u, file, of: `${u.group}/${[...units.values()].filter((q) => q.group === u.group).indexOf(u)}`, x: at[0], y: at[1], vx: 0, vy: 0, wasX: at[0], wasY: at[1], pace: 0, lunge: 0, h, born, died: Infinity, flees: Infinity, way: null, leg: 0, walked: 0, next: 0, hit: -99, front: 0 };
     men.push(m);
     return m;
   };
@@ -1051,10 +1058,10 @@ export function workOut(s: Scene, b: Battle, stop = Infinity, runs: Runs = []): 
           const ease = 1 - Math.exp(-dt * 3.2);
           m.vx += ((e > 0.01 ? (ex / e) * want : 0) - m.vx) * ease;
           m.vy += ((e > 0.01 ? (ey / e) * want : 0) - m.vy) * ease;
+          [m.wasX, m.wasY] = [m.x, m.y];
           m.x += m.vx * dt;
           m.y += m.vy * dt;
           const v = Math.hypot(m.vx, m.vy);
-          m.walked += v * dt;
           // He looks where he goes only on a longer way; a step back into line he takes facing the foe.
           if ((e > (free ? 3 : 1.2) * L && v > 0.3 * L && !(u.met < Infinity && u.on)) || t >= m.flees) hd = headingTo(m.vx, m.vy);
           // Struck from the side or behind, a unit in line turns to its foe in quarter turns only: square to square, the rows stay.
@@ -1072,6 +1079,7 @@ export function workOut(s: Scene, b: Battle, stop = Infinity, runs: Runs = []): 
     if (!free) roomInCircles(up, widest, L);
     else {
       const all = up.map(squareOf);
+      const stood = up.map((m): Pair => [m.x, m.y]);
       // Once nobody stands in anybody, another round would change nothing.
       for (let round = 0, moved = true; round < 8 && moved; round++) {
         moved = false;
@@ -1080,8 +1088,20 @@ export function workOut(s: Scene, b: Battle, stop = Infinity, runs: Runs = []): 
           for (let j = i + 1; j < all.length && all[j]!.m.x - p.m.x < reach; j++) if (Math.abs(all[j]!.m.y - p.m.y) < reach && part(p, all[j]!)) moved = true;
         }
       }
+      // Nobody is thrown aside: who comes to stand in another, stepping out of a boat or running through a line, parts from him at a run.
+      up.forEach((m, i) => {
+        const [dx, dy] = [m.x - stood[i]![0], m.y - stood[i]![1]];
+        const most = (PUSHED * L * dt) / Math.max(1e-9, Math.hypot(dx, dy));
+        if (most < 1) (m.x = stood[i]![0] + dx * most), (m.y = stood[i]![1] + dy * most);
+      });
     }
     if (walls.length) keepOut(up);
+    // Metres gone and pace are what he really went, once the others have left him no more room.
+    for (const m of up) {
+      const gone = Math.hypot(m.x - m.wasX, m.y - m.wasY);
+      m.walked += gone;
+      m.pace += (gone / dt / L - m.pace) * 0.2;
+    }
     // Blows: whoever has a foe before him strikes, each at his own slow beat; the one struck is shaken.
     for (const m of up) {
       if (t < m.next || t >= m.flees) continue;
@@ -1100,9 +1120,11 @@ export function workOut(s: Scene, b: Battle, stop = Infinity, runs: Runs = []): 
       const a = t - m.hit;
       const { out, back } = tempo.strike;
       m.front += (((m.u.trail || m.u.files[m.file]?.[0] === m) && t < m.flees ? 1 : 0) - m.front) * (k ? 0.06 : 1);
-      const lunge = a < 0 ? 0 : a < out ? Math.sin((a / out) * (Math.PI / 2)) ** 2 : a < out + back ? Math.cos(((a - out) / back) * (Math.PI / 2)) ** 2 : 0;
+      const strikes = a < 0 ? 0 : a < out ? Math.sin((a / out) * (Math.PI / 2)) ** 2 : a < out + back ? Math.cos(((a - out) / back) * (Math.PI / 2)) ** 2 : 0;
+      // The one whose blow fells his man has struck already when it is seen: his arm still goes out in time.
+      const lunge = (m.lunge += Math.min(strikes - m.lunge, 0.2));
       const gone = Math.min(1, Math.max(0, (t - m.flees - tempo.gone.after) / tempo.gone.seconds));
-      x.set([m.x, m.y, m.h, m.walked, lunge, Math.min(1, (t - m.born) / 0.5) * (1 - gone), Math.min(1, Math.max(0, (t - m.died) / tempoOf(m.u).fall.seconds)), Math.hypot(m.vx, m.vy) / L, m.front], m.id * N);
+      x.set([m.x, m.y, m.h, m.walked, lunge, Math.min(1, (t - m.born) / 0.5) * (1 - gone), Math.min(1, Math.max(0, (t - m.died) / tempoOf(m.u).fall.seconds)), m.died < Infinity ? 0 : m.pace, m.front], m.id * N);
     }
     frames.push(x);
   }
@@ -1175,13 +1197,13 @@ export interface Fighter {
 /** How near a foe must be to be fought: in full up to the first, not at all from the second, in block lengths. */
 const NEAR = [3, 6] as const;
 /** Where a block was at a second; before its time, where it came in. */
-function placeAt(film: Film, id: number, t: number): { x: number; y: number; h: number } {
+function placeAt(film: Film, id: number, t: number): { x: number; y: number; h: number; walked: number } {
   const e = Math.min(film.frames.length - 1, Math.max(0, (t - film.from) * FPS, Math.ceil((film.men[id]!.born - film.from) * FPS)));
   const j = Math.min(film.frames.length - 2, Math.floor(e));
   const [c, d] = [film.frames[j]!, film.frames[j + 1]!];
   const k = id * N < c.length ? c : d;
   const at = (n: number) => k[id * N + n]! + (d[id * N + n]! - k[id * N + n]!) * (e - j);
-  return { x: at(0), y: at(1), h: at(2) };
+  return { x: at(0), y: at(1), h: at(2), walked: at(3) };
 }
 export function fighters(s: Scene, t: number): Fighter[] {
   const out: Fighter[] = [];
@@ -1238,7 +1260,7 @@ export function middles(s: Scene, battle: number, t: number): Pair[] {
 const TRAIL = [0.18, 0.36, 0.54];
 /** The battles of a scene as the renderer's blocks. For a living mass each block also says where it was a moment ago, for single men it can be asked. */
 export function battleBlocks(s: Scene, on: Footing, t: number, troops: Troops = "blocks"): Block[] {
-  const now = blocksAt(s, on, t);
+  const now = blocksAt(s, on, t, troops);
   if (!now.length) return now;
   if (troops === "men") {
     const films = battleFilms(s);
@@ -1251,7 +1273,9 @@ export function battleBlocks(s: Scene, on: Footing, t: number, troops: Troops = 
 }
 /** A number that stands for a name, the same every time. */
 const numberOf = (id: string) => [...id].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 9973, 7);
-function blocksAt(s: Scene, on: Footing, t: number): Block[] {
+/** Seconds after which who landed has long gone ashore. */
+const ABOARD = 10;
+function blocksAt(s: Scene, on: Footing, t: number, troops: Troops = "blocks"): Block[] {
   if (!s.file.battles.length) return [];
   const [K, L] = [tempo.unit_m, LENGTH];
   return fighters(s, t).map((q) => {
@@ -1262,15 +1286,17 @@ function blocksAt(s: Scene, on: Footing, t: number): Block[] {
     const y = inRow(on, x, q.y - Math.sin(q.h) * reach, L);
     // It steps as far as it goes, one step a block's length; who stands, stands, and only shifts his weight.
     const step = (q.walked / q.unit.L + H(q.id, 4)) * Math.PI;
-    const go = Math.min(1, q.speed / 0.35);
+    const go = Math.min(1, Math.max(0, (q.speed - 0.04) / 0.31));
     // It falls: tips away from the blow, faster and faster, and lies flat and dark where it fell.
     const down = q.fallen * q.fallen;
     const size = K * q.shown * (1 + 0.12 * down);
     const tall = p.block[2]! * (q.unit.piece === "block.gauls" ? gaulish(q.id) : 1) * K * q.shown * (1 - 0.8 * down);
     const { up, foot: deep } = level(on, x, y, L);
     const foot = deep * (1 - down);
+    // Out of a boat he is seen from the bank on. Who is still in the water long after is seen there, and the check names him.
+    const seen = q.since < ABOARD + 2 ? (px: number, py: number) => Math.max(gentle(on.shore(px, py) / (0.3 * L)), gentle((q.since - ABOARD) / 2)) : undefined;
     return {
-      of: q.of, x, y, h: q.h,
+      of: q.of, x, y, h: q.h, ...(seen ? { there: troops === "men" ? 1 : seen(x, y) } : {}),
       z: on.height(x, y) + (tall - foot) / 2 + Math.abs(Math.sin(step)) * 2.6 * K * go * (1 - q.fallen),
       pitch: 0.05 * Math.sin(step) * go + 0.03 * Math.sin(t * 0.9 + 6 * H(q.id, 5)) * (1 - go) + 0.2 * q.lunge * (1 - q.fallen) - (horse ? 0 : 0.5) * Math.sin(Math.PI * Math.min(1, down * 1.05)),
       // Horse goes over on its side, to the left or the right.
@@ -1281,7 +1307,7 @@ function blocksAt(s: Scene, on: Footing, t: number): Block[] {
       act: {
         kind: horse ? "rider" : "man", id: q.id, rank: Math.floor(q.id / 5) % 5, unit: numberOf(q.unit.id), shown: q.shown, walked: q.walked, go,
         war: q.war, flee: t >= q.unit.broke ? 1 : 0,
-        lunge: q.lunge * (1 - q.fallen), pace: q.speed, dead: q.dead, fled: q.fled,
+        lunge: q.lunge * (1 - q.fallen), pace: q.speed, dead: q.dead, fled: q.fled, ...(seen && troops === "men" ? { seen } : {}),
       },
       ...(p.loose ? {} : { front: q.front }),
     };

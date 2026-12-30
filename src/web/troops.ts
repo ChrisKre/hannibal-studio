@@ -8,8 +8,9 @@ import * as T from "three";
 import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
 import style from "../../data/block-style.json" with { type: "json" };
 import type { Footing } from "../scene/block-ground.ts";
-import { type Act, type Block, H, MEN_TALL } from "../scene/blocks.ts";
-import { manAt, noise, smooth } from "../scene/men.ts";
+import { type Act, type Block, H } from "../scene/blocks.ts";
+import { type Figure, figures } from "../scene/figures.ts";
+import { noise, smooth } from "../scene/men.ts";
 import { COLOURS, lookOfSide, menLight } from "../scene/settings.ts";
 import { paint } from "./block-shapes.ts";
 
@@ -111,6 +112,8 @@ export class TroopFigures {
   private readonly Q = new T.Quaternion();
   private readonly E = new T.Euler(0, 0, 0, "YXZ");
   private readonly K = new T.Color();
+  /** How much of what is put next can be seen (block-material.ts `fades`). */
+  private there = 1;
   constructor(look: "mass" | "men", many: Many) {
     this.look = look;
     const add = (k: string, g: T.BufferGeometry, n: number) => {
@@ -135,6 +138,7 @@ export class TroopFigures {
     if (i >= o.instanceMatrix.count) throw new Error(`too many troops for the look "${this.look}": at most ${o.instanceMatrix.count} of a kind in one picture`);
     o.setMatrixAt(i, m);
     o.setColorAt(i, (c ? this.K.set(c) : this.K.setRGB(1, 1, 1)).multiplyScalar(light));
+    (o.geometry.attributes.there!.array as Float32Array)[i] = this.there;
     this.n[k] = i + 1;
   }
   /** What a joint does to what hangs on it: moved to it, turned about it. */
@@ -145,14 +149,13 @@ export class TroopFigures {
   draw(list: readonly Block[], on: Footing, t: number): Block[] {
     for (const k of Object.keys(this.m)) this.n[k] = 0;
     const rest: Block[] = [];
-    for (const q of list) {
-      if (!q.act || !C[q.side]) rest.push(q);
-      else if (this.look === "mass") this.mass(q, q.act, on, t);
-      else this.men(q, q.act, on, t);
-    }
+    const mine: Block[] = [];
+    for (const q of list) (q.act && C[q.side] ? mine : rest).push(q);
+    if (this.look === "mass") for (const q of mine) (this.there = q.there ?? 1), this.mass(q, q.act!, on, t);
+    else for (const f of figures(mine, t)) this.figure(f, on, t);
     for (const [k, o] of Object.entries(this.m)) {
       o.count = this.n[k]!;
-      o.instanceMatrix.needsUpdate = o.instanceColor!.needsUpdate = true;
+      o.instanceMatrix.needsUpdate = o.instanceColor!.needsUpdate = o.geometry.attributes.there!.needsUpdate = true;
     }
     return rest;
   }
@@ -164,7 +167,8 @@ export class TroopFigures {
       return;
     }
     if (act.tall) {
-      const s = act.tall * act.shown;
+      const s = act.tall;
+      this.there *= act.shown;
       this.M.compose(this.P.set(q.x, on.height(q.x, q.y) + (act.up ?? 0) + 0.08 * s * act.go * Math.max(0, Math.sin(7 * t + 6 * H(id, 7))), -q.y), this.Q.identity(), this.S.set(0.5 * s, 0.72 * s, 0.5 * s));
       this.put("piece", this.M, act.folk && H(id, 21) > 0.5 ? WOOL[Math.floor(4 * H(id, 22))]! : c.top, 1.2);
       this.put("foot", this.M, c.top, 0.9);
@@ -196,89 +200,71 @@ export class TroopFigures {
     }
   }
   /** An elephant and its driver. Its legs on one side follow each other, as an elephant's do. */
-  private elephant(q: Block, act: Act): void {
-    const c = C[q.side]!, tall = q.L * 1.05, light = menLight(q.side);
-    const s = (act.walked / (tall * 0.5) + H(act.unit, 8) * 2) * Math.PI;
-    const sway = (q.roll ?? 0) + 0.03 * Math.sin(s) * act.go;
-    this.M.compose(this.P.set(q.x, q.z - q.H / 2 + 0.012 * tall * Math.abs(Math.cos(s)) * act.go, -q.y), this.Q.setFromEuler(this.E.set(sway, -q.h, q.pitch ?? 0)), this.S.setScalar(tall * act.shown));
+  private elephant({ q, act, tall, step, go }: Figure): void {
+    const c = C[q.side]!, light = menLight(q.side);
+    const s = step * Math.PI;
+    const sway = (q.roll ?? 0) + 0.03 * Math.sin(s) * go;
+    this.M.compose(this.P.set(q.x, q.z - q.H / 2 + 0.012 * tall * Math.abs(Math.cos(s)) * go, -q.y), this.Q.setFromEuler(this.E.set(sway, -q.h, q.pitch ?? 0)), this.S.setScalar(tall));
     const base = this.M.clone();
     this.put("e.body", base, null, 1.05);
     this.put("e.cloth", base, c.top, 1.5 * light);
-    for (const [x, z, ph] of [[0.24, 0.15, 0], [-0.3, 0.15, 0.9], [0.24, -0.15, Math.PI], [-0.3, -0.15, Math.PI + 0.9]] as const) this.put("e.left", this.joint(base, x, 0.5, z, Math.sin(s + ph) * 0.4 * act.go), null, 1);
+    for (const [x, z, ph] of [[0.24, 0.15, 0], [-0.3, 0.15, 0.9], [0.24, -0.15, Math.PI], [-0.3, -0.15, Math.PI + 0.9]] as const) this.put("e.left", this.joint(base, x, 0.5, z, Math.sin(s + ph) * 0.4 * go), null, 1);
     const kind = ({ swordsman: "g", legionary: "r", spearman: "f" })[lookOfSide(q.side).men];
     const seat = this.joint(base, 0.24, 0.72, 0, 0).scale(this.S.setScalar(0.5)).clone();
     this.put(`${kind}.body`, seat, null, 1);
     this.put(`${kind}.cloth`, seat, c.top, 1.75 * light);
   }
-  private men(q: Block, act: Act, on: Footing, t: number): void {
-    if (act.kind === "elephant") return this.elephant(q, act);
-    const c = C[q.side]!, id = act.id, front = q.front ?? 1;
+  /** One of the men, riders, horses and elephants of figures.ts. */
+  private figure(f: Figure, on: Footing, t: number): void {
+    const { q, act, k, x, y, h, low, cut, fast, go, gait, tall: T0 } = f;
+    this.there = f.there;
+    if (act.kind === "elephant") return this.elephant(f);
+    const c = C[q.side]!, front = q.front ?? 1, { war, flee } = act;
     const boat = act.kind === "crew", alone = act.kind === "horse", rides = act.kind === "rider" || alone;
     const kind = ({ swordsman: "g", legionary: "r", spearman: "f" })[lookOfSide(q.side).men];
-    const N = rides || boat || act.tall ? 1 : 2;
-    const step = (rides ? q.L * 1.05 : q.L * 1.17) / N;
-    const tall = act.tall ?? (boat ? q.L * 1.35 : rides ? q.L * 0.72 : step * MEN_TALL);
     // The small men of the campaign map are lighter, or they are lost on land of their own colour.
     // Dark green is lost on grass at any distance.
-    const light = (act.tall && on.map ? style.campaign.men.light : 1) * (menLight(q.side));
-    const { go, war, walked, lunge, flee } = act;
-    for (let a = 0; a < N; a++) for (let b = 0; b < N; b++) {
-      const k = id * 4 + a * 2 + b;
-      const u = (a - (N - 1) / 2 + (H(k, 5) - 0.5) * (N > 1 ? 0.36 : 0)) * step, v = (b - (N - 1) / 2 + (H(k, 6) - 0.5) * (N > 1 ? 0.36 : 0)) * step;
-      const first = a === N - 1 ? 1 : 0.35;
-      // In a battle each man goes, falls and flees for himself; a man on a map stands where his block does.
-      const own = N > 1 && act.then ? manAt(act.then, { dead: act.dead ?? -1, fled: act.fled ?? -1, war, front, L: q.L, step }, k, u, v, a === N - 1, t) : null;
-      const low = own?.low ?? smooth((q.fallen ?? 0) * 1.8 - H(k, 4) * 0.8);
-      // Each strikes in his own time; the one the fight picked strikes hardest.
-      const beat = t * (0.85 + 0.4 * H(k, 11)) + 9 * H(k, 12);
-      const cut = war * (1 - low) * Math.max(lunge * first, front * first * Math.max(0, Math.sin(beat * TAU * 0.55)) ** 6);
-      const h = (own?.h ?? q.h) + (H(k, 7) - 0.5) * (0.22 + 0.5 * war * (1 - go)) + 0.12 * noise(t * 0.5, k);
-      const [ch, sh] = [Math.cos(q.h), Math.sin(q.h)];
-      const [x0, y0] = own ? [own.x, own.y] : [q.x + u * ch - v * sh, q.y - u * sh - v * ch];
-      const [x, y] = [x0 + cut * 0.22 * step * ch, y0 - cut * 0.22 * step * sh];
-      const s = (walked / (tall * 0.42) + H(k, 8) * 2) * Math.PI;
-      // Stepping back, the legs go the other way, in shorter steps.
-      const swing = Math.sin(s * (own?.gait ?? 1)) * 0.62 * go * (own?.gait === -1 ? 0.6 : 1);
-      // A horse nods at a walk; at a gallop it rocks, and its legs reach further.
-      const fast = rides ? smooth(((act.pace ?? 0) - 1.1) / 0.5) : 0;
-      const bob = Math.abs(Math.cos(rides ? s / 2 : s)) * (0.035 + 0.03 * fast) * go * tall;
-      const side = H(k, 9) < 0.5 ? -1 : 1;
-      const lean = (rides ? 0.3 : 1) * (-0.1 * go - 0.2 * flee) - 0.22 * cut + (rides ? Math.sin(s / 2) * (0.03 + 0.1 * fast) * go : 0);
-      const z = boat || alone ? q.z - q.H / 2 : on.height(x, y) + (act.up ?? 0);
-      const T0 = tall * (0.94 + 0.12 * H(k, 10));
-      // He falls to a side, as one piece, and lies in the grass.
-      this.M.compose(this.P.set(x, z + bob + low * 0.1 * T0, -y), this.Q.setFromEuler(this.E.set(low * side * 1.5, -h, lean * (1 - low))), this.S.setScalar(T0 * act.shown));
-      const dark = light * (1 - 0.6 * low) * (0.9 + 0.25 * H(k, 13));
-      const base = this.M.clone();
-      let seat = base;
-      if (rides) {
-        const g = this.joint(base, 0, 0, 0, 0).clone();
-        this.put("h.blanket", g, c.top, 1.7 * dark);
-        this.put("h.body", g, null, dark * (0.8 + 0.9 * H(k, 14)));
-        for (const [px, ph] of [[0.28, 0], [-0.3, 2.2]] as const) this.put("h.left", this.joint(g, px, 0.6, 0, Math.sin(s / 2 + ph * (1 - 0.35 * fast)) * (0.7 + 0.35 * fast) * go), null, dark);
-        seat = this.joint(base, -0.04, 0.42, 0, 0).clone();
-      }
-      if (alone) continue;
-      if (act.folk) {
-        const p = act.folk === "man" ? "p" : "w";
-        this.put(`${p}.body`, seat, null, dark);
-        // His side's colour a little paler than a soldier's: a people, not an army.
-        this.put(`${p}.cloth`, seat, H(k, 21) > 0.5 ? WOOL[Math.floor(4 * H(k, 22))]! : c.stripe && H(k, 23) > 0.6 ? c.stripe : c.top, (H(k, 21) > 0.5 ? 1 : 1.9) * dark);
-        for (const [leg, turn] of [["left", swing], ["right", -swing]] as const) this.put(`${p}.${leg}`, this.joint(seat, 0, 0.45, 0, turn), null, dark);
-        continue;
-      }
-      this.put(`${kind}.body`, seat, null, 1.0 * dark);
-      if (c.stripe) this.put(`${kind}.bands`, seat, c.stripe, 2.1 * dark);
-      this.put(`${kind}.cloth`, seat, c.top, 1.75 * dark);
-      this.put(`${kind}.left`, this.joint(seat, 0, 0.45, 0, rides ? 0.5 : swing), null, dark);
-      this.put(`${kind}.right`, this.joint(seat, 0, 0.45, 0, rides ? 0.5 : -swing), null, dark);
-      // Marching: shield at the side, spear up. At blows: shield before him, spear levelled.
-      const sh2 = this.joint(seat, 0.1 + 0.12 * war, 0.6, -0.2 + 0.1 * war, 0, 0.5 * (1 - war)).clone();
-      this.put(`${kind}.shield`, sh2, c.top, 2.1 * dark);
-      if (c.stripe) this.put(`${kind}.bars`, sh2, c.stripe, 2.3 * dark);
-      this.put(`${kind}.rim`, sh2, c.mark, 0.7 * dark);
-      const up = kind !== "f" ? -1.1 + war * front * (2 - 1.3 * cut + 0.35 * noise(t * 0.8, k + 2)) : 1.35 - 1.2 * war * (a === 0 && !front ? 0.35 : 1) + 0.06 * noise(t, k);
-      this.put(`${kind}.arm`, this.joint(seat, 0.08 + 0.34 * cut, kind !== "f" ? 0.72 : 0.7, 0.2, up), null, 1.2 * dark);
+    const light = (act.tall && on.map ? style.campaign.men.light : 1) * menLight(q.side);
+    const s = f.step * Math.PI;
+    // Stepping back, the legs go the other way.
+    const swing = Math.sin(s * gait) * 0.62 * go;
+    // A horse nods at a walk; at a gallop it rocks, and its legs reach further.
+    const bob = Math.abs(Math.cos(rides ? s / 2 : s)) * (0.035 + 0.03 * fast) * go * T0;
+    const side = H(k, 9) < 0.5 ? -1 : 1;
+    const lean = (rides ? 0.3 : 1) * (-0.1 * go - 0.2 * flee) - 0.22 * cut + (rides ? Math.sin(s / 2) * (0.03 + 0.1 * fast) * go : 0);
+    const z = boat || alone ? q.z - q.H / 2 : on.height(x, y) + (act.up ?? 0);
+    // He falls to a side, as one piece, and lies in the grass.
+    this.M.compose(this.P.set(x, z + bob + low * 0.1 * T0, -y), this.Q.setFromEuler(this.E.set(low * side * 1.5, -h, lean * (1 - low))), this.S.setScalar(T0));
+    const dark = light * (1 - 0.6 * low) * (0.9 + 0.25 * H(k, 13));
+    const base = this.M.clone();
+    let seat = base;
+    if (rides) {
+      const g = this.joint(base, 0, 0, 0, 0).clone();
+      this.put("h.blanket", g, c.top, 1.7 * dark);
+      this.put("h.body", g, null, dark * (0.8 + 0.9 * H(k, 14)));
+      for (const [px, ph] of [[0.28, 0], [-0.3, 2.2]] as const) this.put("h.left", this.joint(g, px, 0.6, 0, Math.sin(s / 2 + ph * (1 - 0.35 * fast)) * (0.7 + 0.35 * fast) * go), null, dark);
+      seat = this.joint(base, -0.04, 0.42, 0, 0).clone();
     }
+    if (alone) return;
+    if (act.folk) {
+      const p = act.folk === "man" ? "p" : "w";
+      this.put(`${p}.body`, seat, null, dark);
+      // His side's colour a little paler than a soldier's: a people, not an army.
+      this.put(`${p}.cloth`, seat, H(k, 21) > 0.5 ? WOOL[Math.floor(4 * H(k, 22))]! : c.stripe && H(k, 23) > 0.6 ? c.stripe : c.top, (H(k, 21) > 0.5 ? 1 : 1.9) * dark);
+      for (const [leg, turn] of [["left", swing], ["right", -swing]] as const) this.put(`${p}.${leg}`, this.joint(seat, 0, 0.45, 0, turn), null, dark);
+      return;
+    }
+    this.put(`${kind}.body`, seat, null, 1.0 * dark);
+    if (c.stripe) this.put(`${kind}.bands`, seat, c.stripe, 2.1 * dark);
+    this.put(`${kind}.cloth`, seat, c.top, 1.75 * dark);
+    this.put(`${kind}.left`, this.joint(seat, 0, 0.45, 0, rides ? 0.5 : swing), null, dark);
+    this.put(`${kind}.right`, this.joint(seat, 0, 0.45, 0, rides ? 0.5 : -swing), null, dark);
+    // Marching: shield at the side, spear up. At blows: shield before him, spear levelled.
+    const sh2 = this.joint(seat, 0.1 + 0.12 * war, 0.6, -0.2 + 0.1 * war, 0, 0.5 * (1 - war)).clone();
+    this.put(`${kind}.shield`, sh2, c.top, 2.1 * dark);
+    if (c.stripe) this.put(`${kind}.bars`, sh2, c.stripe, 2.3 * dark);
+    this.put(`${kind}.rim`, sh2, c.mark, 0.7 * dark);
+    const up = kind !== "f" ? -1.1 + war * front * (2 - 1.3 * cut + 0.35 * noise(t * 0.8, k + 2)) : 1.35 - 1.2 * war * (f.row === 0 && !front ? 0.35 : 1) + 0.06 * noise(t, k);
+    this.put(`${kind}.arm`, this.joint(seat, 0.08 + 0.34 * cut, kind !== "f" ? 0.72 : 0.7, 0.2, up), null, 1.2 * dark);
   }
 }

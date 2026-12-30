@@ -70,8 +70,19 @@ export const shade = (() => {
   return t;
 })();
 
-/** So many of one shape, none shown yet. */
-export function many(scene: T.Scene, geo: T.BufferGeometry, mat: T.Material, n: number): T.InstancedMesh {
+/**
+ * What comes or goes is seen a little at a time, in its place and at its own size: of a thing that is half there every
+ * second pixel is drawn, evenly spread, and the finer picture they are taken from makes one even veil of them.
+ */
+export const fades = (q: Shader) => {
+  q.vertexShader = q.vertexShader.replace("#include <common>", "#include <common>\nattribute float there;varying float seen;").replace("#include <begin_vertex>", "#include <begin_vertex>\nseen=there;");
+  q.fragmentShader = q.fragmentShader
+    .replace("#include <common>", "#include <common>\nvarying float seen;float half2(vec2 a){a=floor(a);return fract(a.x/2.+a.y*a.y*.75);}")
+    .replace("#include <clipping_planes_fragment>", "#include <clipping_planes_fragment>\nif(seen<.999&&half2(.5*gl_FragCoord.xy)*.25+half2(gl_FragCoord.xy)+.03125>=seen)discard;");
+};
+
+/** So many of one shape, none shown yet. `fading`: each has a share of itself to be seen (`fades`), its shadow too. */
+export function many(scene: T.Scene, geo: T.BufferGeometry, mat: T.Material, n: number, fading = false): T.InstancedMesh {
   const o = new T.InstancedMesh(geo, mat, n);
   o.castShadow = o.receiveShadow = true;
   o.frustumCulled = false;
@@ -79,6 +90,12 @@ export function many(scene: T.Scene, geo: T.BufferGeometry, mat: T.Material, n: 
   // three.js sorts what it draws by this sphere and reckons it once, from the things in the first picture. A fixed one
   // keeps the order, and with it the pixels where two trees meet, the same whatever was drawn before.
   o.boundingSphere = new T.Sphere();
+  if (fading) {
+    geo.setAttribute("there", new T.InstancedBufferAttribute(new Float32Array(n).fill(1), 1));
+    const depth = new T.MeshDepthMaterial({ depthPacking: T.RGBADepthPacking });
+    depth.onBeforeCompile = fades;
+    o.customDepthMaterial = depth;
+  }
   scene.add(o);
   return o;
 }
