@@ -1,0 +1,15 @@
+{
+  "claim": "Bluno was made Blunau, after the German ending -aue: with a minimal change the name was subtly made German",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "saxony-directory-renamings"
+    }
+  ],
+  "when": "1936 to 1939",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e2a32590d395dee0724fd6d4f31d88032de9e0eff898998d437f88a5dfe014ec"
+  }
+}

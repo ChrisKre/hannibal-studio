@@ -1,0 +1,16 @@
+{
+  "claim": "The men who came with olive branches told Hannibal that they knew of the capture of the town and the destruction of those who had tried to wrong him, and that this was why they had come: they wanted neither to do nor to suffer harm",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-52",
+      "words": "they told him that they knew all about the capture of the city and the destruction of those who had attempted to do him wrong, and assured him that for this reason they were come to him, as they neither wished to inflict nor to suffer any injury"
+    }
+  ],
+  "hook": "They point to the town's fate and speak of peace, and they are planning an attack",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "3383c7f16b90476b54ee013ca61c16328644cf8c68d772489aaffc7baa8c8cb9"
+  }
+}

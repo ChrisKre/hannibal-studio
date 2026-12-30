@@ -1,0 +1,24 @@
+{
+  "claim": "Sommer warned in his letter of 8 March 1939 that if names were changed again and again, later generations would face an old map of the German Reich without any understanding, with no memories tied to it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-55",
+      "words": "Bemerkenswert ist die generelle Haltung des Regierungspräsidenten in der Ortsnamenfrage, wie sie aus einem Schreiben an den Oberpräsidenten in Magdeburg vom 8.3.1939 ablesbar ist"
+    },
+    {
+      "source": "lietz-56",
+      "words": "Nachfolgende Generationen würden dann z.B. einer alten Karte des Deutschen Reiches völlig verständnislos gegenüberstehen"
+    },
+    {
+      "source": "lietz-56",
+      "words": "an welches sich keine Erinnerungen knüpfen"
+    }
+  ],
+  "when": "8 March 1939",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "61786c184233c79ec2f1fd59cad4d51839a108cb7656132686a2dc56917a237a"
+  }
+}

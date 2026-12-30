@@ -1,0 +1,15 @@
+{
+  "claim": "Hoyos counts the elephant corps among the forces Hannibal reviewed in northern Italy after the crossing, beside 20,000 foot and 6,000 horse, but gives no number of elephants",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c8.6"
+    }
+  ],
+  "hook": "The elephants came through; how many, no number says",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "4a924ff2e3f410722db72e2ab9c2bc9d5dac076debc39f26d934ea624c04ce9f"
+  }
+}

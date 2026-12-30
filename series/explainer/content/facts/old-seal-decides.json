@@ -1,0 +1,20 @@
+{
+  "claim": "In Brandenburg after 1945, whether a place got its old name back sometimes depended on purely practical things, such as whether the old seal still existed",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-67",
+      "words": "hing zuweilen auch von rein praktisch-organisatorischen Faktoren ab (Vorhandensein des alten Siegels u.Ä.)"
+    },
+    {
+      "source": "lietz-67",
+      "words": "kamen solche dem Zufall überlassenen Faktoren in Brandenburg besonders zum Tragen"
+    }
+  ],
+  "when": "after 1945",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "d5c2291ea297d84ff313eee3bc76e2e1288346fe9a34e3b9946adf195ef5b69f"
+  }
+}

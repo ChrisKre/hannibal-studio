@@ -1,8 +1,8 @@
 {
   "event": "alps-ambush-on-the-path",
-  "hash": "18bebd4cb2e4bfc356aac79ff8ac0618e937f08bec411c7b7aa8ec48a7f98fff",
+  "hash": "f5260fdb7e422ebe3bb58e2a7e932a59dea4a2539346f9cba3c5019c3643f998",
   "verdict": "supported",
-  "reason": "Polybius 3.51 gives the attack and Hannibal's charge there; the count works: attack day 1, rest day 2, new danger day 6, gorge day 8, summit day 9.",
+  "reason": "Polybius 3.51.2-9 gives the attack on the narrow path and Hannibal himself charging there. Counting back from the summit on day 9 (3.53.9): gorge day 8, envoys day 6 as the fourth day after setting out again on day 3, rest on day 2, so fight and town fall on day 1.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-30"
 }

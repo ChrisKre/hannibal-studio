@@ -7,7 +7,7 @@ import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "nod
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { afterEach, test } from "node:test";
-import { gutenbergDio, lacusCurtius, perseusTei } from "../src/library/extract.ts";
+import { articlePages, gutenbergDio, gutenbergNumbered, lacusCurtius, perseusTei } from "../src/library/extract.ts";
 import { cachePath, rebuild } from "../src/library/fetch.ts";
 
 const made: string[] = [];
@@ -81,6 +81,18 @@ test("Gutenberg's Dio: chapters by book, without dates, footnote numbers and the
   assert.deepEqual([...gutenbergDio(txt, 38, 1, 9)], [[1, "Fictus went home.\n"], [2, "He slept.\n"]]);
   assert.deepEqual([...gutenbergDio(txt, 39, 1, 9)], [[1, "He woke.\n"]]);
   assert.equal(gutenbergDio(txt, 40, 1, 9).size, 0);
+});
+
+test("a numbered Gutenberg book: one passage per number in order, without the printer and Gutenberg's words", () => {
+  const txt = "*** START OF\r\n\r\n1. Fictus _went_\r\nhome in\r\n7. The rest.\r\n\r\n   *   *   *\r\n\r\n2. He slept: see\r\n1. above.\r\n\r\n[Illustration]\r\n\r\nCAMBRIDGE: PRINTED BY NOBODY\r\n\r\n3. No.\r\n";
+  assert.deepEqual([...gutenbergNumbered(txt, 1, 9)], [[1, "Fictus went home in 7. The rest.\n"], [2, "He slept: see 1. above.\n"]]);
+});
+
+test("a PDF article: printed pages, only the body's type, words across a note number kept in order", () => {
+  const w = (str: string, size: number) => ({ str, size, x0: 0, x1: 1, y: 1 });
+  const page = (...lines: ReturnType<typeof w>[][]) => ({ width: 1, height: 1, lines: lines.map((words) => ({ text: "", words })) });
+  const pages = [page([w("Head 151", 9)], [w("Fictus went", 10.3), w("3", 6), w("home and", 10.3)], [w("slept.", 10.3)], [w("3 A note.", 7.5)]), page([w("Next.", 10.3)])];
+  assert.deepEqual([...articlePages(pages, 151, 10.3, 151, 151)], [[151, "Fictus went home and slept.\n"]]);
 });
 
 test("a free document is rebuilt from its recorded download, and a changed download is refused", async () => {

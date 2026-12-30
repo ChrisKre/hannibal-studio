@@ -4,6 +4,7 @@
  *
  * A passage is one chapter, with its sections marked "[1]", "[2]" …, so a fact can say exactly where its words stand.
  */
+import type { Layout } from "./pdf.ts";
 
 const ENTITIES: Record<string, string> = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", shy: "", mdash: "—", ndash: "–", rsquo: "’", lsquo: "‘", rdquo: "”", ldquo: "“", hellip: "…" };
 
@@ -163,6 +164,35 @@ export function gutenbergDio(txt: string, book: number, from: number, to: number
       .replace(/\[(?:\d+|B\.C\.[^\]]*|_sic_)\]/g, "")
       .replace(/_/g, "");
     out.set(n, tidy(words));
+  }
+  return out;
+}
+
+/** A plain Gutenberg book in numbered paragraphs ("71. On questions of this sort …", Torr): each number is one passage. */
+export function gutenbergNumbered(txt: string, from: number, to: number): Chapters {
+  const out: Chapters = new Map();
+  const text = txt.replace(/\r\n/g, "\n").replace(/^\[Illustration[^\]]*\]$/gm, "");
+  const end = text.search(/^[A-Z ]+: PRINTED BY |^Transcriber.s note|^\*\*\* END OF/m); // the printer's line, then Gutenberg's own words
+  const body = end < 0 ? text : text.slice(0, end);
+  // Numbers come in order, so "35. If the tributary" at a line's start inside a paragraph opens nothing.
+  let next = 1;
+  const marks = [...body.matchAll(/^(\d+)\. /gm)].filter((m) => Number(m[1]) === next && ++next);
+  for (const [i, m] of marks.entries()) {
+    const n = Number(m[1]);
+    if (n < from || n > to) continue;
+    out.set(n, tidy(body.slice(m.index! + m[0].length, marks[i + 1]?.index ?? body.length).replace(/^\s*(?:\*\s+)+\*\s*$/gm, "").replace(/_/g, "")));
+  }
+  return out;
+}
+
+/** The body of a born-digital article, one passage per printed page: running heads, notes and note numbers are set smaller and drop out. */
+export function articlePages(pages: Layout[], first: number, size: number, from: number, to: number): Chapters {
+  const out: Chapters = new Map();
+  for (const [i, page] of pages.entries()) {
+    const n = first + i;
+    if (n < from || n > to) continue;
+    const lines = page.lines.map((l) => l.words.filter((w) => Math.abs(w.size - size) < 0.2).map((w) => w.str).join(" "));
+    out.set(n, tidy(lines.filter((l) => l.trim()).join("\n")));
   }
   return out;
 }

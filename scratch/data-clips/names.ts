@@ -10,7 +10,7 @@ export const places = DATA.places as Place[];
 const SRC = "Orte: Overture Maps, OpenStreetMap-Mitwirkende (ODbL), 16. Dezember 2026";
 
 // EPSG:3035, 1.16 pixels a kilometre, Germany's left edge at 1040 and its top at 38.
-const proj = d3.geoAzimuthalEqualArea().rotate([-10, -52]).scale(6371 * 1.16).translate([0, 0]).precision(0.1);
+export const proj = d3.geoAzimuthalEqualArea().rotate([-10, -52]).scale(6371 * 1.16).translate([0, 0]).precision(0.1);
 { const b = d3.geoPath(proj).bounds({ type: "Feature", geometry: DATA.germany }); proj.translate([1040 - b[0][0], 38 - b[0][1]]); }
 export const shape = new Path2D(d3.geoPath(proj)({ type: "Feature", geometry: DATA.germany }));
 export const at = places.map((p) => proj([p[1], p[2]]) as P);

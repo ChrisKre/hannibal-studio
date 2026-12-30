@@ -4,6 +4,9 @@
  *   node render.ts 2 5                   only these
  *   SET=names node render.ts             the clips of names.ts, for the place names episode
  *   SET=night node render.ts             the same movements as road signs at night
+ *   SET=board node render.ts --at 0      the stills of the storyboard
+ *   SET=scene2 node render.ts            scene 2 of the place names film; SOUND=FILE.wav lays its voice under it
+ *   SET=scene8 node render.ts            scene 8, the same way
  *   node render.ts 2 --at 0,4.5,7        single frames as jpg, to look at (OUT=FOLDER/ puts either elsewhere)
  */
 import { spawn } from "node:child_process";
@@ -16,6 +19,9 @@ const SETS: Record<string, { code: string[]; data: string; list: string }> = {
   clips: { code: ["clips.ts"], data: "data.json", list: "CLIPS" },
   names: { code: ["names.ts"], data: "names.json", list: "CLIPS" },
   night: { code: ["names.ts", "names-night.ts"], data: "names.json", list: "NIGHT" },
+  board: { code: ["names.ts", "names-night.ts", "board.ts"], data: "board.json", list: "BOARD" },
+  scene2: { code: ["names.ts", "names-night.ts", "spoken.ts", "scene2.ts"], data: "scene2.json", list: "SCENE2" },
+  scene8: { code: ["names.ts", "names-night.ts", "spoken.ts", "scene8.ts"], data: "scene8-data.json", list: "SCENE8" },
 };
 const SET = SETS[process.env.SET ?? "clips"];
 const args = process.argv.slice(2), at = args.indexOf("--at");
@@ -48,11 +54,15 @@ if (stills) {
   for (const c of wanted) for (const t of stills) writeFileSync(`${OUT}${c.id}-${t}s.jpg`, await shot(first, c.i, t, "image/jpeg"));
 } else {
   await Promise.all(wanted.map(async (c) => {
-    const p = await open();
-    const ff = spawn("ffmpeg", ["-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", String(FPS), "-c:v", "mjpeg", "-i", "-", "-c:v", "libx264", "-threads", "2", "-preset", "slow", "-crf", "18", "-pix_fmt", "yuv420p", "-movflags", "+faststart", `${OUT}${c.id}.mp4`], { stdio: ["pipe", "inherit", "inherit"] });
+    // One clip alone is drawn on several pages at once, its frames handed on in order.
+    const pages = await Promise.all(Array.from({ length: wanted.length > 1 ? 1 : 4 }, open)), frames = Math.floor(c.seconds * FPS), sound = process.env.SOUND;
+    const ff = spawn("ffmpeg", ["-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", String(FPS), "-c:v", "mjpeg", "-i", "-", ...(sound ? ["-i", sound, "-af", "loudnorm=I=-16:TP=-1.5", "-ar", "48000", "-c:a", "aac", "-b:a", "160k"] : []), "-c:v", "libx264", "-threads", wanted.length > 1 ? "2" : "4", "-preset", wanted.length > 1 ? "slow" : "medium", "-crf", wanted.length > 1 ? "18" : "21", "-pix_fmt", "yuv420p", "-movflags", "+faststart", `${OUT}${c.id}.mp4`], { stdio: ["pipe", "inherit", "inherit"] });
     const done = new Promise<void>((ok, no) => ff.on("close", (code) => (code ? no(new Error(`ffmpeg ${code}`)) : ok())));
-    for (let f = 0; f < c.seconds * FPS; f++) if (!ff.stdin.write(await shot(p, c.i, f / FPS, "image/jpeg"))) await new Promise((r) => ff.stdin.once("drain", r));
-    ff.stdin.end(); await done; await p.close();
+    const drawn: Promise<Buffer>[] = [];
+    const draw = (f: number) => { if (f < frames) (drawn[f] = (drawn[f - pages.length] ?? Promise.resolve()).then(() => shot(pages[f % pages.length], c.i, f / FPS, "image/jpeg"))).catch(() => {}); };
+    for (let f = 0; f < pages.length * 2; f++) draw(f);
+    for (let f = 0; f < frames; f++) { const b = await drawn[f]; draw(f + pages.length * 2); delete drawn[f - pages.length]; if (!ff.stdin.write(b)) await new Promise((r) => ff.stdin.once("drain", r)); }
+    ff.stdin.end(); await done; for (const p of pages) await p.close();
     console.log(c.id);
   }));
 }

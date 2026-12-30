@@ -1,8 +1,8 @@
 {
   "event": "alps-town-captured",
-  "hash": "0cd57bf11a1b723d0b112e4167f292e48285373099ce5f4680fdf0e87009daa8",
+  "hash": "c641033e8e01be4ed1b4f25fa4d4ccb88ac02ea2d18a3864be9eb27ad1a5246c",
   "verdict": "supported",
-  "reason": "Polybius 3.51.10-11 has Hannibal attack and seize the nearly empty town straight after the fight with the Allobroges, so the same day 1 holds.",
+  "reason": "Polybius 3.51.10-11 has Hannibal himself attack and seize the town from which the enemy had issued, straight after the fight on the path. Counting back from the summit on the ninth day (3.53.9) through 3.52.1-8 gives day 1.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-30"
 }

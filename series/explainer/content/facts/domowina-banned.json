@@ -1,0 +1,16 @@
+{
+  "claim": "In March 1937 the Domowina was banned. The Sorbian language was banished from public life, and the words \"Wenden\" and \"wendisch\" were to vanish completely from usage",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-51",
+      "words": "Die Domowina wurde im März 1937 verboten, die sorbische Sprache wurde aus der Öffentlichkeit verbannt, die Begriffe „Wenden“ und „wendisch“ sollten vollständig aus dem Sprachgebrauch verschwinden"
+    }
+  ],
+  "when": "March 1937",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "063b0ec7ad944846549e97fd310fa2afebdb296430b5a90b70a4e4a5c97e749c"
+  }
+}

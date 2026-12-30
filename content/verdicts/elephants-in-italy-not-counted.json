@@ -1,0 +1,8 @@
+{
+  "fact": "elephants-in-italy-not-counted",
+  "hash": "47040b97a086e3188e2af80736d8ffa47cf4dbbb87fe8d509aa3768d59206401",
+  "verdict": "supported",
+  "reason": "Polybius 3.56.4 numbers only the foot and the horse that came into the plain of the Po and does not mention elephants; 3.42 gives him thirty-seven at the crossing of the Rhône.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}
