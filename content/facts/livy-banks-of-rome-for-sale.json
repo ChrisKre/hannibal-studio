@@ -12,5 +12,8 @@
   "status": "compared",
   "compared": {
     "hash": "570eb140a505ae035710aa367b75dba6f51e6bf148ce08dcef0d781a91f5c174"
-  }
+  },
+  "disputed_by": [
+    "hoyos-sold-field-a-good-story"
+  ]
 }

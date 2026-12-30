@@ -1,8 +1,8 @@
 {
   "event": "hannibal-at-the-gates",
-  "hash": "f5148da62c54f5509c78513aab1ab67dbd343021d2197fe117bafe10b7415ed3",
+  "hash": "7d67c8b7850b7871e48eb1843b4547b052ae4b5382e6d28c4ba0d2237cdaf071",
   "verdict": "supported",
-  "reason": "Polybius 9.6 has Hannibal encamped close to Rome and Livy 26.10 has him riding up to view its walls; the guessed 211 fits Hoyos c11.2.",
+  "reason": "Polybius 9.6 and Livy 26.10-11 put Hannibal himself in camp close to Rome and riding near its walls, and the guessed year 211 agrees with Hoyos 2003 c11.2 and Hoyos 2015 c8.8.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-30"
 }

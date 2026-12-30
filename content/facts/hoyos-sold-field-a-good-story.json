@@ -1,0 +1,18 @@
+{
+  "claim": "Hoyos calls the stories that Hannibal, camped near Rome, heard that the ground under his army had just been sold at a normal price, and answered by putting the bankers' shops round the Forum up for sale, engaging even if not true",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c8.8"
+    }
+  ],
+  "hook": "A good story from the gates of Rome, true or not",
+  "status": "compared",
+  "disputed_by": [
+    "livy-banks-of-rome-for-sale",
+    "rome-hail-and-the-sold-field"
+  ],
+  "compared": {
+    "hash": "dedcb69a023460fdbdf5d57de2e97d36d7b9a5aacde63daf6b85c6a583f83037"
+  }
+}

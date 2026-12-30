@@ -15,5 +15,8 @@
   "hook": "Livy tells of a hailstorm and of the field under Hannibal's camp sold at full price",
   "compared": {
     "hash": "164e977effcd6c35749fc3ddaffc03965e3b27528bdcd89268d2dca16283a11b"
-  }
+  },
+  "disputed_by": [
+    "hoyos-sold-field-a-good-story"
+  ]
 }

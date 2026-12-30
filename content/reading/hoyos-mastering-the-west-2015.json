@@ -135,7 +135,8 @@
       "date": "2026-12-30",
       "hash": "e6c60d44c2b6fbfb4e8d956ddfde511f79bee0efc0821ec1cf1d0535e99939ec",
       "facts": [
-        "hoyos-capua-not-treated-like-thebes"
+        "hoyos-capua-not-treated-like-thebes",
+        "hoyos-sold-field-a-good-story"
       ],
       "covered": [],
       "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
@@ -473,6 +474,7 @@
       "hash": "c4a2714a84cf549ff94d4a3c8962753f8a8fb695dac0f6eef0da5aeda2bbfdf8",
       "facts": [
         "hoyos-cohorts-at-ilipa",
+        "hoyos-fewer-men-at-ilipa",
         "hoyos-gap-at-ilipa-was-a-huge-risk"
       ],
       "covered": [],
