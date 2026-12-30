@@ -9,9 +9,25 @@ Checked on 27 December 2026 from commit `f55e8af`, in the cloud container (4 cor
 | Every card's words stay clear of YouTube's boxes | The same test, as reckoned from the layout | ✔ today; not tried in YouTube Studio |
 | Every sentence of the Rhône half has its sources | `npm run package` on episode 4: 44 beats, 249 quotations from free texts, no draft banner | ✔ for the first script, `rhone-uebergang` (deleted 29 Dec 2026) |
 | Words of the owner's books stay out | `tests/packaging.test.ts` with an invented book; today's page was compared with the real books, and none of its sentences had to be left out | ✔ today |
+| One command gives film, sound, subtitles, chapters and description on one clock | `tests/master.test.ts`: a whole review cut of an invented episode; the real Rhône half without its picture ([below](#the-rhône-half-through-the-one-command)) | ✔ 30 Dec 2026; the real picture not drawn |
+| No upload file while something is missing | The same test: refused with the list, nothing drawn | ✔ 30 Dec 2026 |
 | 20 minutes in 4K overnight | See below | **✘** |
 
 **What this does not show:** a finished film. The only longer one is a minute of the Rhône half in 4K with sound, from 15 and 16 December, in the old look. The thumbnails and the cards were not drawn today. The public page was not opened, because this container may not reach it.
+
+## The Rhône half through the one command
+
+`npm run master -- ueber-die-alpen --no-picture` on 30 December 2026, cloud container, about two minutes. The voice was made anew there with `npm run voice`. The picture was not drawn: the campaign map's heights are too large a download for the container.
+
+| | Result |
+|---|---|
+| Length | 11:25, with intro, 6 chapter cards and end screen |
+| Sound with the cards in it | −14.06 LUFS, nothing left to fix |
+| Chapters | 7, the shortest 47 s |
+| Subtitles | 178, none over another, no line over 42 characters |
+| Missing before the upload | 8 kinds of things, among them two draft scenes, the owner's signatures, the final voice |
+
+**Found on the way.** A chapter card with the next part's music was silent twice, because that track begins softly: now the last part's music plays on. The mix took the longest pauses in a beat for the ends of its sentences, but the voice sometimes pauses longer at a comma: one subtitle stood for 0.12 s. Now a pause must also lie where the sentence's letters put it.
 
 ## What a 4K minute costs
 
@@ -48,6 +64,8 @@ The pixel that is left lies on bare ground; probably the ground's own drawing, n
 
 ```
 node --test tests/film.test.ts tests/packaging.test.ts                   # 1 minute, 14 tests
+node --test tests/master.test.ts                                         # 1 minute, 7 tests
+npm run voice -- beats rhone-uebergang-d --speed 0.62 && npm run master -- ueber-die-alpen --no-picture   # 15 minutes, nearly all of it the voice
 HANNIBAL_LIBRARY=… npm run package -- ueber-die-alpen OUT --no-thumbnails   # seconds
 npm run film -- rhone-uebergang-d --from 118 --to 120 --size 1920x1080        # 2 minutes, needs the built stages
 node scratch/card-probe/probe.ts --frames 60 --runs 21 --passes 1           # 10 minutes with a graphics card

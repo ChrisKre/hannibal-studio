@@ -4,7 +4,7 @@
  *
  * A card is a short scene of its own on the campaign stage: the same renderer as the scenes draws the map under it
  * (src/web/cards.ts), with a camera move, a light and the realms of a year, and the card's words on top. Its clock
- * starts at 0. The master command (#327) places cards between the scenes' shots like any shot.
+ * starts at 0. `npm run master` (src/film/timeline.ts) places cards between the scenes' shots like any shot.
  *
  * Cards claim nothing: the map under them is the series' map, the realms show what their own facts say (as in every
  * scene), and the words are the episode's own title, number and part titles.
