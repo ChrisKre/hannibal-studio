@@ -106,6 +106,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - In close pictures the front row of a unit carries its sign, in a marching column every block. [28 Dec][28i]
 - A position is raised ground: troops stand on ramparts and walls as on a hill. An unbroken wall is stormed only with ladders, a ram or a tower that a source names. [28 Dec][28a]
 - Shields and weapons show only in the front rank and only close up. A formation needs a source for that army: tight lines at the Rhône and Cannae, a tight group with shields in front at the gate of New Carthage in 209 BC. [27 Dec][27c] [28 Dec][28d]
+- **Each series has its own sheet of formations,** with the passage for each; what the sheet does not name is not shown. Shields overhead may be shown in the Caesar series, not at New Carthage. [30 Dec](decisions/2026-12-30-formations-per-series.md)
 - Archers and other kinds of troops stay out until a video needs them and a source is found. [26 Dec][26b]
 - A siege looks like the picture of Saguntum: a walled city on its real hill, units on the walls, a wall that breaks open, six siege pieces. [26 Dec][26b]
 - Camps close up: an uneven palisade for Carthage and the Gauls, a square with ditch and streets for Rome. [26 Dec][26h]
