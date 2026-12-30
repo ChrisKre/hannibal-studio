@@ -1,0 +1,19 @@
+{
+  "claim": "Caesar invited the neighbouring peoples to plunder the Eburones; he writes that he would rather risk Gallic lives in the woods than legionaries, and that the race and name of this people were to be wiped out for their deed",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-6-34",
+      "words": "omnes ad se vocat spe praedae ad diripiendos Eburones, ut potius in silvis Gallorum vita quam legionarius miles periclitetur"
+    },
+    {
+      "source": "caesar-gallic-latin-6-34",
+      "words": "pro tali facinore stirps ac nomen civitatis tollatur"
+    }
+  ],
+  "status": "compared",
+  "hook": "He says openly that this people shall disappear",
+  "compared": {
+    "hash": "0ffe5ec829f8b686390351a920a48b854fb6dd681fc5eab52f0508ceb05e6dc0"
+  }
+}

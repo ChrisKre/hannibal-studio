@@ -1,0 +1,17 @@
+{
+  "claim": "The Landmark edition says that several places in and near Alsace have been proposed for the camps of Caesar and Ariovistus, and prefers the area round today’s Belfort",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p39"
+    },
+    {
+      "source": "landmark-caesar-2017-p45"
+    }
+  ],
+  "status": "compared",
+  "hook": "Caesar gives no name for the place; the modern notes look for it near Belfort",
+  "compared": {
+    "hash": "02f1fe152b374461eee2a933c6d37ef4796191641e2a659728dfcd9aa962dea1"
+  }
+}

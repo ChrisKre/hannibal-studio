@@ -1,0 +1,27 @@
+{
+  "claim": "In the winter in which Pompey and Marcus Crassus became consuls, the Usipetes and Tencteri, driven from their fields by the Suebi, crossed the Rhine near the sea with a great crowd of people",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-4-1",
+      "words": "qui fuit annus Cn. Pompeio, M. Crasso consulibus, Usipetes Germani et item Tencteri magna"
+    },
+    {
+      "source": "caesar-gallic-latin-4-1",
+      "words": "flumen Rhenum transierunt, non longe a mari"
+    },
+    {
+      "source": "caesar-gallic-latin-4-1",
+      "words": "ab Suebis complures annos exagitati bello premebantur"
+    },
+    {
+      "source": "caesar-gallic-latin-4-4",
+      "words": "agris expulsi et multis locis Germaniae triennium vagati ad Rhenum pervenerunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "Those who frighten Gaul are themselves on the run",
+  "compared": {
+    "hash": "4758cfa0d2644fbbad67e8e29ee457cacf025e0b55ccf5f7cd7e61d02b6195a6"
+  }
+}

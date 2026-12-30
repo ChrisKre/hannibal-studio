@@ -128,6 +128,17 @@
         [
           1.0,
           43.75
+        ]
+      ],
+      "why": "Round Tolosa, which Caesar counts to the province (1.10, 3.20). How far its land reached, no source here says: our own line."
+    },
+    {
+      "id": "tolosa-west",
+      "follows": "line",
+      "points": [
+        [
+          1.0,
+          43.75
         ],
         [
           0.85,
@@ -138,7 +149,7 @@
           42.8
         ]
       ],
-      "why": "Round Tolosa, which Caesar counts to the province (1.10, 3.20). How far its land reached, no source here says: our own line."
+      "why": "West of Tolosa, towards Aquitania. Round Tolosa, which Caesar counts to the province (1.10, 3.20). How far its land reached, no source here says: our own line."
     },
     {
       "id": "pyrenees",
@@ -209,6 +220,825 @@
         ]
       ],
       "why": "The western Alps. Caesar comes from the peoples of the heights, who fight him, down to the Vocontii in the province (1.10); so the heights lay outside. Where exactly is our own line."
+    },
+    {
+      "id": "jura",
+      "follows": "ridge",
+      "points": [
+        [
+          6.144,
+          46.202
+        ],
+        [
+          6.6,
+          46.7
+        ],
+        [
+          7.0,
+          47.1
+        ],
+        [
+          7.59,
+          47.56
+        ]
+      ],
+      "why": "The Jura, which shuts the Helvetii in on one side and parts them from the Sequani (Caesar 1.2, 1.6)."
+    },
+    {
+      "id": "rhine-helvetii",
+      "follows": "river",
+      "points": [
+        [
+          7.59,
+          47.56
+        ],
+        [
+          8.0,
+          47.55
+        ],
+        [
+          8.6,
+          47.6
+        ],
+        [
+          9.2,
+          47.66
+        ]
+      ],
+      "why": "The Rhine, the edge of the Helvetii towards the Germans (Caesar 1.2)."
+    },
+    {
+      "id": "alps-helvetii",
+      "follows": "ridge",
+      "points": [
+        [
+          9.2,
+          47.66
+        ],
+        [
+          9.3,
+          47.2
+        ],
+        [
+          8.8,
+          46.8
+        ],
+        [
+          8.0,
+          46.55
+        ],
+        [
+          7.2,
+          46.4
+        ],
+        [
+          6.8,
+          46.39
+        ]
+      ],
+      "why": "No source draws this border: our own line, along the northern Alps."
+    },
+    {
+      "id": "saone-lower",
+      "follows": "river",
+      "points": [
+        [
+          4.85,
+          45.75
+        ],
+        [
+          4.84,
+          46.3
+        ],
+        [
+          4.86,
+          46.78
+        ],
+        [
+          5.2,
+          47.1
+        ]
+      ],
+      "why": "The Saône between the Sequani and the Aedui (Caesar 1.12 lets it run through the lands of both). A reading."
+    },
+    {
+      "id": "saone-upper",
+      "follows": "river",
+      "points": [
+        [
+          5.2,
+          47.1
+        ],
+        [
+          5.39,
+          47.19
+        ],
+        [
+          5.59,
+          47.45
+        ],
+        [
+          5.95,
+          47.75
+        ]
+      ],
+      "why": "No source draws this border: our own line, up the Saône."
+    },
+    {
+      "id": "sequani-north",
+      "follows": "line",
+      "points": [
+        [
+          5.95,
+          47.75
+        ],
+        [
+          6.6,
+          47.85
+        ],
+        [
+          7.59,
+          47.56
+        ]
+      ],
+      "why": "No source draws this border: our own line, through the gap between Vosges and Jura."
+    },
+    {
+      "id": "aedui-lingones",
+      "follows": "line",
+      "points": [
+        [
+          5.2,
+          47.1
+        ],
+        [
+          4.7,
+          47.4
+        ],
+        [
+          4.1,
+          47.5
+        ],
+        [
+          3.6,
+          47.5
+        ]
+      ],
+      "why": "No source draws this border: our own line, between the Aedui and the Lingones."
+    },
+    {
+      "id": "aedui-senones",
+      "follows": "line",
+      "points": [
+        [
+          3.6,
+          47.5
+        ],
+        [
+          3.3,
+          47.5
+        ],
+        [
+          2.92,
+          47.41
+        ]
+      ],
+      "why": "No source draws this border: our own line, between the Aedui and the Senones."
+    },
+    {
+      "id": "loire-bituriges",
+      "follows": "river",
+      "points": [
+        [
+          2.92,
+          47.41
+        ],
+        [
+          3.0,
+          47.17
+        ],
+        [
+          3.08,
+          46.96
+        ]
+      ],
+      "why": "The Loire, which divides the Bituriges from the Aedui (Caesar 7.5)."
+    },
+    {
+      "id": "loire-aedui",
+      "follows": "river",
+      "points": [
+        [
+          3.08,
+          46.96
+        ],
+        [
+          3.16,
+          46.98
+        ],
+        [
+          3.46,
+          46.83
+        ],
+        [
+          3.98,
+          46.48
+        ],
+        [
+          4.07,
+          46.04
+        ],
+        [
+          4.2,
+          45.7
+        ]
+      ],
+      "why": "No source draws this border: our own line, up the Loire, between the Aedui and the Arverni."
+    },
+    {
+      "id": "arverni-east",
+      "follows": "line",
+      "points": [
+        [
+          4.2,
+          45.7
+        ],
+        [
+          4.4,
+          45.35
+        ],
+        [
+          4.86,
+          44.95
+        ]
+      ],
+      "why": "No source draws this border: our own line, with the Segusiavi, clients of the Aedui (Caesar 7.75), on the side of the Aedui."
+    },
+    {
+      "id": "arverni-bituriges",
+      "follows": "line",
+      "points": [
+        [
+          3.08,
+          46.96
+        ],
+        [
+          2.7,
+          46.5
+        ],
+        [
+          2.0,
+          46.2
+        ]
+      ],
+      "why": "No source draws this border: our own line, between the Arverni and the Bituriges."
+    },
+    {
+      "id": "arverni-west",
+      "follows": "line",
+      "points": [
+        [
+          2.0,
+          46.2
+        ],
+        [
+          2.0,
+          45.3
+        ],
+        [
+          1.1,
+          44.9
+        ],
+        [
+          0.9,
+          44.3
+        ],
+        [
+          1.0,
+          43.75
+        ]
+      ],
+      "why": "No source draws this border: our own line, west of the Arverni and their clients, the Cadurci among them (Caesar 7.75)."
+    },
+    {
+      "id": "senones-east",
+      "follows": "line",
+      "points": [
+        [
+          3.6,
+          47.5
+        ],
+        [
+          4.0,
+          48.0
+        ],
+        [
+          3.8,
+          48.6
+        ],
+        [
+          3.4,
+          49.04
+        ]
+      ],
+      "why": "No source draws this border: our own line, east of the Senones."
+    },
+    {
+      "id": "marne",
+      "follows": "river",
+      "points": [
+        [
+          3.4,
+          49.04
+        ],
+        [
+          2.88,
+          48.95
+        ],
+        [
+          2.42,
+          48.82
+        ]
+      ],
+      "why": "The Marne, which divides the Gauls from the Belgae (Caesar 1.1)."
+    },
+    {
+      "id": "seine-paris",
+      "follows": "river",
+      "points": [
+        [
+          2.42,
+          48.82
+        ],
+        [
+          2.3,
+          48.88
+        ],
+        [
+          2.1,
+          48.95
+        ],
+        [
+          1.48,
+          49.09
+        ]
+      ],
+      "why": "The Seine, which divides the Gauls from the Belgae (Caesar 1.1)."
+    },
+    {
+      "id": "seine-mouth",
+      "follows": "river",
+      "points": [
+        [
+          1.48,
+          49.09
+        ],
+        [
+          1.1,
+          49.42
+        ],
+        [
+          0.7,
+          49.45
+        ],
+        [
+          0.2,
+          49.44
+        ]
+      ],
+      "why": "The Seine, which divides the Gauls from the Belgae (Caesar 1.1)."
+    },
+    {
+      "id": "carnutes-west",
+      "follows": "line",
+      "points": [
+        [
+          1.48,
+          49.09
+        ],
+        [
+          1.0,
+          48.5
+        ],
+        [
+          0.85,
+          47.9
+        ],
+        [
+          0.69,
+          47.4
+        ]
+      ],
+      "why": "No source draws this border: our own line, west of the Carnutes."
+    },
+    {
+      "id": "bituriges-west",
+      "follows": "line",
+      "points": [
+        [
+          0.69,
+          47.4
+        ],
+        [
+          1.1,
+          46.8
+        ],
+        [
+          2.0,
+          46.2
+        ]
+      ],
+      "why": "No source draws this border: our own line, west of the Bituriges."
+    },
+    {
+      "id": "loire-lower",
+      "follows": "river",
+      "points": [
+        [
+          0.69,
+          47.4
+        ],
+        [
+          0.2,
+          47.25
+        ],
+        [
+          -0.55,
+          47.42
+        ],
+        [
+          -1.55,
+          47.21
+        ],
+        [
+          -2.15,
+          47.27
+        ]
+      ],
+      "why": "No source draws this border: our own line, down the Loire. The Andes and Turoni lived on both banks."
+    },
+    {
+      "id": "garonne",
+      "follows": "river",
+      "points": [
+        [
+          -1.1,
+          45.6
+        ],
+        [
+          -0.55,
+          44.85
+        ],
+        [
+          0.1,
+          44.55
+        ],
+        [
+          0.62,
+          44.2
+        ],
+        [
+          1.0,
+          43.75
+        ]
+      ],
+      "why": "The Garonne, which divides the Gauls from the Aquitani (Caesar 1.1)."
+    },
+    {
+      "id": "pyrenees-west",
+      "follows": "ridge",
+      "points": [
+        [
+          -1.79,
+          43.37
+        ],
+        [
+          -1.2,
+          43.0
+        ],
+        [
+          -0.5,
+          42.8
+        ],
+        [
+          0.3,
+          42.7
+        ],
+        [
+          0.95,
+          42.8
+        ]
+      ],
+      "why": "The Pyrenees, to which Aquitania reaches (Caesar 1.1)."
+    },
+    {
+      "id": "remi-south",
+      "follows": "line",
+      "points": [
+        [
+          3.4,
+          49.04
+        ],
+        [
+          4.2,
+          48.9
+        ],
+        [
+          5.1,
+          48.85
+        ]
+      ],
+      "why": "No source draws this border: our own line, south of the Remi."
+    },
+    {
+      "id": "remi-east",
+      "follows": "line",
+      "points": [
+        [
+          5.1,
+          48.85
+        ],
+        [
+          5.2,
+          49.2
+        ],
+        [
+          5.2,
+          49.5
+        ]
+      ],
+      "why": "No source draws this border: our own line, east of the Remi."
+    },
+    {
+      "id": "remi-treveri",
+      "follows": "line",
+      "points": [
+        [
+          5.2,
+          49.5
+        ],
+        [
+          4.9,
+          49.8
+        ],
+        [
+          4.3,
+          49.95
+        ]
+      ],
+      "why": "No source draws this border: our own line, between the Remi and the Treveri."
+    },
+    {
+      "id": "remi-west",
+      "follows": "line",
+      "points": [
+        [
+          4.3,
+          49.95
+        ],
+        [
+          3.8,
+          49.75
+        ],
+        [
+          3.5,
+          49.4
+        ],
+        [
+          3.4,
+          49.04
+        ]
+      ],
+      "why": "No source draws this border: our own line, between the Remi and the Suessiones."
+    },
+    {
+      "id": "belgae-morini",
+      "follows": "line",
+      "points": [
+        [
+          1.55,
+          50.4
+        ],
+        [
+          2.3,
+          50.5
+        ],
+        [
+          3.0,
+          50.4
+        ]
+      ],
+      "why": "No source draws this border: our own line, between the Ambiani and Atrebates and the Morini."
+    },
+    {
+      "id": "belgae-nervii",
+      "follows": "line",
+      "points": [
+        [
+          3.0,
+          50.4
+        ],
+        [
+          3.4,
+          50.05
+        ],
+        [
+          4.3,
+          49.95
+        ]
+      ],
+      "why": "No source draws this border: our own line, between the Ambiani and their neighbours and the Nervii, whose land began behind theirs (Caesar 2.15)."
+    },
+    {
+      "id": "morini-menapii",
+      "follows": "line",
+      "points": [
+        [
+          2.9,
+          51.25
+        ],
+        [
+          2.8,
+          50.9
+        ],
+        [
+          3.0,
+          50.4
+        ]
+      ],
+      "why": "No source draws this border: our own line, between the Morini and the Menapii."
+    },
+    {
+      "id": "menapii-nervii",
+      "follows": "line",
+      "points": [
+        [
+          4.5,
+          51.05
+        ],
+        [
+          3.8,
+          50.85
+        ],
+        [
+          3.0,
+          50.4
+        ]
+      ],
+      "why": "No source draws this border: our own line, between the Menapii and the Nervii."
+    },
+    {
+      "id": "menapii-eburones",
+      "follows": "line",
+      "points": [
+        [
+          6.4,
+          51.6
+        ],
+        [
+          5.6,
+          51.3
+        ],
+        [
+          4.5,
+          51.05
+        ]
+      ],
+      "why": "No source draws this border: our own line, between the Menapii and the Eburones."
+    },
+    {
+      "id": "nervii-east",
+      "follows": "line",
+      "points": [
+        [
+          4.5,
+          51.05
+        ],
+        [
+          5.0,
+          50.75
+        ],
+        [
+          5.1,
+          50.3
+        ],
+        [
+          4.3,
+          49.95
+        ]
+      ],
+      "why": "No source draws this border: our own line, east of the Nervii, with the Atuatuci on their side."
+    },
+    {
+      "id": "rhine-menapii",
+      "follows": "river",
+      "points": [
+        [
+          4.0,
+          52.0
+        ],
+        [
+          5.0,
+          51.95
+        ],
+        [
+          5.9,
+          51.88
+        ],
+        [
+          6.4,
+          51.6
+        ]
+      ],
+      "why": "The lower Rhine, to which the Belgae reach (Caesar 1.1). The Menapii also had land beyond it (Caesar 4.4)."
+    },
+    {
+      "id": "rhine-eburones",
+      "follows": "river",
+      "points": [
+        [
+          6.4,
+          51.6
+        ],
+        [
+          6.75,
+          51.25
+        ],
+        [
+          6.96,
+          50.94
+        ],
+        [
+          7.23,
+          50.58
+        ]
+      ],
+      "why": "The Rhine beside the Eburones, most of whom lived between Meuse and Rhine (Caesar 5.24)."
+    },
+    {
+      "id": "eburones-treveri",
+      "follows": "line",
+      "points": [
+        [
+          7.23,
+          50.58
+        ],
+        [
+          6.3,
+          50.35
+        ],
+        [
+          5.2,
+          50.05
+        ],
+        [
+          4.3,
+          49.95
+        ]
+      ],
+      "why": "No source draws this border: our own line, through the Eifel and the Ardennes."
+    },
+    {
+      "id": "rhine-treveri",
+      "follows": "river",
+      "points": [
+        [
+          7.23,
+          50.58
+        ],
+        [
+          7.6,
+          50.36
+        ],
+        [
+          7.9,
+          49.97
+        ]
+      ],
+      "why": "The Rhine, which the land of the Treveri touches (Caesar 5.3)."
+    },
+    {
+      "id": "treveri-south",
+      "follows": "line",
+      "points": [
+        [
+          7.9,
+          49.97
+        ],
+        [
+          7.2,
+          49.5
+        ],
+        [
+          6.3,
+          49.35
+        ],
+        [
+          5.2,
+          49.5
+        ]
+      ],
+      "why": "No source draws this border: our own line, south of the Treveri."
     }
   ]
 }

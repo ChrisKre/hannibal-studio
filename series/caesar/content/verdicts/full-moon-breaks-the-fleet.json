@@ -1,0 +1,8 @@
+{
+  "fact": "full-moon-breaks-the-fleet",
+  "hash": "7ed4219efedc4575add895271b7172f74f36d704bc268c5d534b0c084c6ac09d",
+  "verdict": "supported",
+  "reason": "4.29.1-4 moon, tide, storm, no other ships; 4.31.3 twelve lost.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

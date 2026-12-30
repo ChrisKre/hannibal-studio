@@ -1,0 +1,27 @@
+{
+  "claim": "At Vesontio, Caesar writes, Gauls and traders told his men of the huge bodies and the courage of the Germans, and such fear took hold of the whole army that wills were sealed all over the camp; it began, he says, with the officers who had followed him from Rome out of friendship",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-39",
+      "words": "ingenti magnitudine corporum Germanos"
+    },
+    {
+      "source": "caesar-gallic-latin-1-39",
+      "words": "tantus subito timor omnem exercitum occupavit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-39",
+      "words": "Hic primum ortus est a tribunis militum, praefectis, reliquisque qui ex urbe amicitiae causa Caesarem secuti"
+    },
+    {
+      "source": "caesar-gallic-latin-1-39",
+      "words": "Vulgo totis castris testamenta obsignabantur"
+    }
+  ],
+  "status": "compared",
+  "hook": "Before the battle an army writes its last will",
+  "compared": {
+    "hash": "784a7489512fad21d700a677dfcfc03a588f402a8ea02b5dd26b132f8a1ed873"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "claim": "Vercingetorix broke down the bridges of the Allier and marched along on the other bank; Caesar hid in the woods with two legions, let the rest march on as if nobody were missing, and rebuilt a bridge on the piles that still stood",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-34",
+      "words": "omnibus interruptis eius fluminis pontibus ab altera fluminis parte iter facere coepit"
+    },
+    {
+      "source": "caesar-gallic-latin-7-35",
+      "words": "cum duabus legionibus in occulto restitit"
+    },
+    {
+      "source": "caesar-gallic-latin-7-35",
+      "words": "uti numerus legionum constare videretur"
+    },
+    {
+      "source": "caesar-gallic-latin-7-35",
+      "words": "isdem sublicis, quarum pars inferior integra remanebat, pontem reficere coepit"
+    }
+  ],
+  "status": "compared",
+  "hook": "The army that marches past is not the whole army",
+  "compared": {
+    "hash": "2e62b28fa41a1ca6779b6b54166a92328af4024de6693a3e9b33c9b3fa9d9967"
+  }
+}

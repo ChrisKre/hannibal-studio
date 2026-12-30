@@ -1,0 +1,8 @@
+{
+  "fact": "aquitania-gives-hostages",
+  "hash": "6a9e133512f3eacfd4b2a4c74fbc28ebd6562b111ccdef00c9412f73ed49dc73",
+  "verdict": "supported",
+  "reason": "8.46 [1]-[2]: never visited before, two legions, end of summer, all sent hostages.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

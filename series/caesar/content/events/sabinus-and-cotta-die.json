@@ -1,0 +1,54 @@
+{
+  "title": "Ambiorix destroys the legion of Sabinus and Cotta near Atuatuca",
+  "facts": [
+    "ambiorix-offers-safe-passage",
+    "sabinus-and-cotta-quarrel",
+    "ambush-in-the-valley",
+    "the-last-night-in-the-camp",
+    "goldsworthy-atuatuca-place-unknown"
+  ],
+  "who": [
+    "ambiorix",
+    "sabinus",
+    "cotta",
+    "eburones"
+  ],
+  "where": {
+    "place": "atuatuca",
+    "sure": "guessed",
+    "from": [
+      "ambush-in-the-valley",
+      "goldsworthy-atuatuca-place-unknown"
+    ]
+  },
+  "there": [
+    {
+      "who": "ambiorix",
+      "from": [
+        "ambush-in-the-valley"
+      ]
+    },
+    {
+      "who": "sabinus",
+      "from": [
+        "ambush-in-the-valley"
+      ]
+    },
+    {
+      "who": "cotta",
+      "from": [
+        "ambush-in-the-valley"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "54",
+      "to": "54",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "tasgetius-murdered"
+  ]
+}

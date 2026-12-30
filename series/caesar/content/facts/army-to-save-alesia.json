@@ -1,0 +1,23 @@
+{
+  "claim": "Caesar counts 8,000 riders and about 250,000 foot soldiers in the army that came to save Alesia; it was led by Commius, the Aeduans Viridomarus and Eporedorix, and Vercassivellaunus, a cousin of Vercingetorix",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-76",
+      "words": "equitum VIII milibus et peditum circiter CCL"
+    },
+    {
+      "source": "caesar-gallic-latin-7-76",
+      "words": "Commio Atrebati, Viridomaro et Eporedorigi Aeduis, Vercassivellauno Arverno, consobrino Vercingetorigis, summa imperi traditur"
+    },
+    {
+      "source": "caesar-gallic-latin-7-76",
+      "words": "in Britannia Caesar"
+    }
+  ],
+  "status": "compared",
+  "hook": "Commius, once Caesar’s man for Britain, now leads against him",
+  "compared": {
+    "hash": "01671093539fde2c00e60f7f046d96e627c7e961d32169d9fb95fcf070864792"
+  }
+}

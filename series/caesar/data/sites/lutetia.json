@@ -1,0 +1,14 @@
+{
+  "name": "Lutetia",
+  "point": [
+    2.34617,
+    48.85441
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "109126",
+    "url": "https://pleiades.stoa.org/places/109126",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

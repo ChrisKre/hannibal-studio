@@ -1,0 +1,20 @@
+{
+  "title": "The Usipetes and Tencteri cross the Rhine",
+  "facts": [
+    "usipetes-and-tencteri-cross-the-rhine"
+  ],
+  "who": [
+    "usipetes",
+    "tencteri"
+  ],
+  "when": {
+    "date": {
+      "from": "56",
+      "to": "55",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "morini-escape"
+  ]
+}

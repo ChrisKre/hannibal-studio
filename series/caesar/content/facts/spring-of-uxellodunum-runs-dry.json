@@ -1,0 +1,31 @@
+{
+  "claim": "At Uxellodunum Caesar fought for a spring below the wall: from a tower of ten storeys his men shot at everyone who fetched water, while others dug tunnels to the source; when it suddenly ran dry, the people took it for the will of the gods and surrendered",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-8-41",
+      "words": "turris decem tabulatorum"
+    },
+    {
+      "source": "caesar-gallic-latin-8-41",
+      "words": "cuniculos tectos ab vineis agunt ad caput fontis"
+    },
+    {
+      "source": "caesar-gallic-latin-8-43",
+      "words": "cuniculis venae fontis intercisae sunt atque aversae"
+    },
+    {
+      "source": "caesar-gallic-latin-8-43",
+      "words": "non hominum consilio, sed deorum voluntate factum putarent"
+    },
+    {
+      "source": "caesar-gallic-latin-8-43",
+      "words": "tradiderunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "The water fails, and they think of the gods",
+  "compared": {
+    "hash": "52080c2ace9f9c908699b1a36536c9b260aa62a9f569a71b4ab3ca42f53fb1b0"
+  }
+}

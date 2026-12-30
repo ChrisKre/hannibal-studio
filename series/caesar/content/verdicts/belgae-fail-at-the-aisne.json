@@ -1,0 +1,8 @@
+{
+  "fact": "belgae-fail-at-the-aisne",
+  "hash": "c32fa5709349e96a4f4f796c86b4976332c7d59bff0370fc7b00237e879839ce",
+  "verdict": "supported",
+  "reason": "2.5 [4]-[5] gives the camp, 2.9 the marsh, the waiting and the fords, 2.10 [1]-[3] the repulse with many killed.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

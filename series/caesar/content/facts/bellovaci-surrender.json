@@ -1,0 +1,39 @@
+{
+  "claim": "At Bratuspantium the Bellovaci surrendered: old men came out with outstretched hands, women and children begged from the wall; Diviciacus spoke for them, and Caesar spared them but demanded 600 hostages and all their weapons",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-2-13",
+      "words": "in oppidum Bratuspantium"
+    },
+    {
+      "source": "caesar-gallic-latin-2-13",
+      "words": "maiores natu ex oppido egressi manus ad Caesarem tendere"
+    },
+    {
+      "source": "caesar-gallic-latin-2-13",
+      "words": "pueri mulieresque ex muro passis manibus suo more pacem ab Romanis petierunt"
+    },
+    {
+      "source": "caesar-gallic-latin-2-14",
+      "words": "Pro his Diviciacus"
+    },
+    {
+      "source": "caesar-gallic-latin-2-15",
+      "words": "DC obsides poposcit"
+    },
+    {
+      "source": "caesar-gallic-latin-2-15",
+      "words": "His traditis omnibusque armis ex oppido conlatis"
+    },
+    {
+      "source": "caesar-gallic-latin-2-4",
+      "words": "pollicitos ex eo numero electa milia LX"
+    }
+  ],
+  "status": "compared",
+  "hook": "The people that had promised the most men gives in without a siege",
+  "compared": {
+    "hash": "4a556288c72545cc00a100389cf8461a29cced62f0f33284487d8dcab966b3e6"
+  }
+}

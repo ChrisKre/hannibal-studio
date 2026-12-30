@@ -1,0 +1,21 @@
+{
+  "title": "Dumnorix is killed on Caesar’s order",
+  "facts": [
+    "dumnorix-dies-a-free-man"
+  ],
+  "who": [
+    "dumnorix",
+    "caesar"
+  ],
+  "when": {
+    "date": {
+      "from": "54",
+      "to": "54",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "morini-submit",
+    "cato-accuses-caesar"
+  ]
+}

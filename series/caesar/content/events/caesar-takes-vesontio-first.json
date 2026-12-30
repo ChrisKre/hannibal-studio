@@ -1,0 +1,36 @@
+{
+  "title": "Caesar reaches Vesontio before Ariovistus",
+  "facts": [
+    "caesar-takes-vesontio"
+  ],
+  "who": [
+    "caesar",
+    "ariovistus",
+    "sequani"
+  ],
+  "where": {
+    "place": "vesontio",
+    "sure": "stated",
+    "from": [
+      "caesar-takes-vesontio"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "caesar-takes-vesontio"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "58",
+      "to": "58",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "gauls-come-to-caesar"
+  ]
+}

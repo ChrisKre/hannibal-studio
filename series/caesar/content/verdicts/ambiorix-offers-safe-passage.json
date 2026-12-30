@@ -1,0 +1,8 @@
+{
+  "fact": "ambiorix-offers-safe-passage",
+  "hash": "0d60c6cee15fc55862ebd9ad568071a31a69a09ff56627b3c9b5a6ae12c60569",
+  "verdict": "supported",
+  "reason": "5.26 failed attack; 5.27 common rising that day, Germans, sworn safe passage; 5.24 commanders.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

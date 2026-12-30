@@ -1,0 +1,8 @@
+{
+  "event": "aquitania-submits",
+  "hash": "e72380dc327cb2936c61930710ebfac4aa267e256b9a1c1bbcc7899575568b04",
+  "verdict": "supported",
+  "reason": "8.46.1-2 gives people and event; guessed year 51 is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

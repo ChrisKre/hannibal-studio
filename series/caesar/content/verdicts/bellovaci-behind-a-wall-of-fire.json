@@ -1,0 +1,8 @@
+{
+  "fact": "bellovaci-behind-a-wall-of-fire",
+  "hash": "a162cf290749be8e3e53eb5fd844c901c51d79b0b76933ed6e68f11076e16cd0",
+  "verdict": "supported",
+  "reason": "8.15.5-6 gives bundles, dusk and fire; 8.16.2-3 riders' fear and no loss.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

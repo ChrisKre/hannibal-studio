@@ -1,0 +1,31 @@
+{
+  "claim": "Lucterius moved towards Narbo in the Roman province; Caesar came there first, posted garrisons, and then had his men shovel a way through six feet of snow over the Cevennes into the land of the Arverni, who had thought themselves safe behind the mountains",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-7",
+      "words": "in provinciam Narbonem versus eruptionem facere contendit"
+    },
+    {
+      "source": "caesar-gallic-latin-7-7",
+      "words": "timentes confirmat, praesidia"
+    },
+    {
+      "source": "caesar-gallic-latin-7-8",
+      "words": "discussa nive sex in altitudinem pedum atque ita viis patefactis"
+    },
+    {
+      "source": "caesar-gallic-latin-7-8",
+      "words": "ad fines Arvernorum pervenit"
+    },
+    {
+      "source": "caesar-gallic-latin-7-8",
+      "words": "se Cevenna ut muro munitos existimabant"
+    }
+  ],
+  "status": "compared",
+  "hook": "He comes over the mountains in the worst season",
+  "compared": {
+    "hash": "bdd81547a3e91d50f5b1f0d6b04f42939cbdb03b17227a98a6316fd8d671dde4"
+  }
+}

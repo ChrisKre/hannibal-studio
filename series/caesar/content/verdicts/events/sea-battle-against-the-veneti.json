@@ -1,0 +1,8 @@
+{
+  "event": "sea-battle-against-the-veneti",
+  "hash": "1b789d2af3a148a8245c5c284b0dbc61520fc1ab88bbf3d6af907e740c276e49",
+  "verdict": "supported",
+  "reason": "3.14.3 and 3.14.8 put Brutus and Caesar there; year guessed, uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

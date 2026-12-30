@@ -1,0 +1,27 @@
+{
+  "claim": "When Caesar came to the towns of Cisalpine Gaul after the war, gates and roads were decorated, everyone came to meet him with their children, and tables stood in squares and temples, as if his triumph had already begun",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-8-51",
+      "words": "Exceptus est Caesaris adventus ab omnibus municipiis et coloniis incredibili honore atque amore"
+    },
+    {
+      "source": "caesar-gallic-latin-8-51",
+      "words": "Cum liberis omnis multitudo obviam procedebat"
+    },
+    {
+      "source": "caesar-gallic-latin-8-51",
+      "words": "tricliniis stratis fora templaque occupabantur"
+    },
+    {
+      "source": "caesar-gallic-latin-8-52",
+      "words": "Galliae togatae"
+    }
+  ],
+  "status": "compared",
+  "hook": "The feast comes before the triumph",
+  "compared": {
+    "hash": "392867a2d2344bac4f8279f2e2fea98a8e62a6a3a5ae9ac1ce47094bbb386637"
+  }
+}

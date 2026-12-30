@@ -1,0 +1,8 @@
+{
+  "event": "menapii-submit",
+  "hash": "fa65998237ad3fd376e7add9524ee55293c0b89377adf2b6ca7a93f93516299f",
+  "verdict": "supported",
+  "reason": "6.6.1-3 tells it; year guessed, uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

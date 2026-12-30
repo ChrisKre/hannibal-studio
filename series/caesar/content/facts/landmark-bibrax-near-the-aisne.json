@@ -1,0 +1,17 @@
+{
+  "claim": "The Landmark edition finds it plausible that Bibrax stood on a height today called Vieux-Laon, some twelve kilometres north of the crossing of the Aisne; Goldsworthy, too, thinks Vieux-Laon probable",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p55"
+    },
+    {
+      "source": "goldsworthy-caesar-2006-p240"
+    }
+  ],
+  "status": "compared",
+  "hook": "A hill in northern France for a name in Caesar",
+  "compared": {
+    "hash": "b1f49709fbb37848faad5547a7f1fcb0e774e1a32d863ff8faf65fe915c3b8d1"
+  }
+}

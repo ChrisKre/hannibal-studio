@@ -1,0 +1,22 @@
+{
+  "claim": "The Veneti gave themselves up; Caesar had their whole council killed and the rest sold as slaves",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-3-16",
+      "words": "Itaque se suaque omnia Caesari dediderunt"
+    },
+    {
+      "source": "caesar-gallic-latin-3-16",
+      "words": "omni senatu necato reliquos sub corona vendidit"
+    }
+  ],
+  "status": "compared",
+  "hook": "Surrender does not save them this time",
+  "disputed_by": [
+    "goldsworthy-not-all-veneti-sold"
+  ],
+  "compared": {
+    "hash": "3545d52057cb1631db9d567fef156c564ee190b56c6527d97cc5a1313fc6bcbe"
+  }
+}

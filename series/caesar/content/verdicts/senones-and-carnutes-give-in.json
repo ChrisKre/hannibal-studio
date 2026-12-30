@@ -1,0 +1,8 @@
+{
+  "fact": "senones-and-carnutes-give-in",
+  "hash": "7274590084f2c995c8c8d537a9d299351d7e52475c9576671716f2c72531badc",
+  "verdict": "supported",
+  "reason": "6.4.1-5 says every part.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

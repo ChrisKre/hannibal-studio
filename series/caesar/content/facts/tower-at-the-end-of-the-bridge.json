@@ -1,0 +1,23 @@
+{
+  "claim": "This time Caesar tore down only the last 200 feet of the bridge, on the far side, and left a tower of four storeys and twelve cohorts to guard what remained",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-6-29",
+      "words": "ne omnino metum reditus sui barbaris tolleret"
+    },
+    {
+      "source": "caesar-gallic-latin-6-29",
+      "words": "in longitudinem pedum ducentorum rescindit"
+    },
+    {
+      "source": "caesar-gallic-latin-6-29",
+      "words": "turrim tabulatorum quattuor constituit praesidiumque cohortium duodecim"
+    }
+  ],
+  "status": "compared",
+  "hook": "He wants them to go on fearing his return",
+  "compared": {
+    "hash": "581accaa99c0694b1bce6c1dcd13b0098989608f1c59dd8315c6c7b1d6c6260c"
+  }
+}

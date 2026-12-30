@@ -1,0 +1,22 @@
+{
+  "title": "The Gallic cavalry is beaten",
+  "facts": [
+    "germans-break-the-gallic-cavalry"
+  ],
+  "who": [
+    "caesar",
+    "vercingetorix"
+  ],
+  "when": {
+    "date": {
+      "from": "52",
+      "to": "52",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "council-at-bibracte",
+    "wading-the-loire",
+    "battle-of-lutetia"
+  ]
+}

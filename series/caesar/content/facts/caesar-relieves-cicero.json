@@ -1,0 +1,31 @@
+{
+  "claim": "Caesar came with hardly 7,000 men; he gives the besiegers about 60,000, lured them across a valley with a very small camp and gates blocked only for show, beat them, and found that not one man in ten of Cicero’s legion was unwounded",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-5-49",
+      "words": "Hae erant armata circiter milia LX"
+    },
+    {
+      "source": "caesar-gallic-latin-5-49",
+      "words": "vix hominum milium septem"
+    },
+    {
+      "source": "caesar-gallic-latin-5-49",
+      "words": "ut in summam contemptionem hostibus veniat"
+    },
+    {
+      "source": "caesar-gallic-latin-5-51",
+      "words": "omnibus portis eruptione facta"
+    },
+    {
+      "source": "caesar-gallic-latin-5-52",
+      "words": "non decimum quemque esse reliquum militem sine vulnere"
+    }
+  ],
+  "status": "compared",
+  "hook": "He makes his camp small so that they will despise it",
+  "compared": {
+    "hash": "03eedce3f6969253e0d03866665ccbdbf280080ac56ab8ba5b50a6c188d382eb"
+  }
+}

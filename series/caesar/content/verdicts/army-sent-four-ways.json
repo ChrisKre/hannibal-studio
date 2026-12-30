@@ -1,0 +1,8 @@
+{
+  "fact": "army-sent-four-ways",
+  "hash": "a2ebbe75a897878ffecbab57bf0c358ac02fd740757339e3d71553c550cc0d93",
+  "verdict": "supported",
+  "reason": "3.11.1-5 names each commander, force and target, and Caesar's own march.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

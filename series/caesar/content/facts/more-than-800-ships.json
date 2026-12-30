@@ -1,0 +1,27 @@
+{
+  "claim": "Caesar crossed to Britain again, with five legions and 2,000 riders; more than 800 ships were seen at once, and the Britons who had gathered at the shore withdrew",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-5-8",
+      "words": "Labieno in continente cum tribus legionibus et equitum milibus duobus relicto"
+    },
+    {
+      "source": "caesar-gallic-latin-5-8",
+      "words": "ipse cum quinque legionibus et pari numero equitum"
+    },
+    {
+      "source": "caesar-gallic-latin-5-8",
+      "words": "neque in eo loco hostis est visus"
+    },
+    {
+      "source": "caesar-gallic-latin-5-8",
+      "words": "amplius octingentae uno erant visae tempore"
+    }
+  ],
+  "status": "compared",
+  "hook": "This time nobody stands on the beach",
+  "compared": {
+    "hash": "33ab2cec36a831a3bb47adad9cac3c204d4bd718064e729f9c5c2830aeee3fb0"
+  }
+}

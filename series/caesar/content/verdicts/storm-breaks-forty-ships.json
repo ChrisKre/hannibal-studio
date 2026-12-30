@@ -1,0 +1,8 @@
+{
+  "fact": "storm-breaks-forty-ships",
+  "hash": "d5d545162dacb932678b0faf11de31b3b8728c914684fe075d6be9bc6f2831f6",
+  "verdict": "supported",
+  "reason": "5.9.1 anchor; 5.10.2 storm; 5.11.2-6 forty lost, beaching, ten days.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

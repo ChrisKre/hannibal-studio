@@ -1,0 +1,42 @@
+{
+  "title": "Labienus wins near Lutetia",
+  "facts": [
+    "labienus-wins-at-lutetia"
+  ],
+  "who": [
+    "labienus",
+    "camulogenus",
+    "parisii"
+  ],
+  "where": {
+    "place": "lutetia",
+    "sure": "guessed",
+    "from": [
+      "labienus-wins-at-lutetia"
+    ]
+  },
+  "there": [
+    {
+      "who": "labienus",
+      "from": [
+        "labienus-wins-at-lutetia"
+      ]
+    },
+    {
+      "who": "camulogenus",
+      "from": [
+        "labienus-wins-at-lutetia"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "52",
+      "to": "52",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "aedui-leave-rome"
+  ]
+}

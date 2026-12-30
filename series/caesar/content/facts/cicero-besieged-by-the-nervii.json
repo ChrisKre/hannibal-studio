@@ -1,0 +1,31 @@
+{
+  "claim": "Ambiorix drew the Aduatuci and Nervii into the war, and they surrounded the winter camp of Quintus Cicero before he had heard of the disaster; his men built about 120 towers in one night, and he himself, though ill, did not rest even at night",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-5-39",
+      "words": "nondum ad eum fama de Tituri morte perlata"
+    },
+    {
+      "source": "caesar-gallic-latin-5-38",
+      "words": "in Aduatucos"
+    },
+    {
+      "source": "caesar-gallic-latin-5-38",
+      "words": "in Nervios pervenit"
+    },
+    {
+      "source": "caesar-gallic-latin-5-40",
+      "words": "turres admodum CXX excitantur incredibili celeritate"
+    },
+    {
+      "source": "caesar-gallic-latin-5-40",
+      "words": "ne nocturnum quidem sibi tempus ad quietem relinquebat"
+    }
+  ],
+  "status": "compared",
+  "hook": "He does not yet know that Sabinus is dead",
+  "compared": {
+    "hash": "4a4d795f50f3b21fd197103a7dbd2bd9ec843620ee5af374a25c0efc558db971"
+  }
+}

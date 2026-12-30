@@ -1,10 +1,705 @@
 {
-  "about": "Realms of the Caesar series (format and rules: docs/features/map-and-terrain/formats.md, src/map/realms.ts). So far only the Roman province beyond the Alps, for the beats feuer-mehl and grenze-rhone of Die Auswanderer. Northern Italy, Italy and Roman Spain were Roman too and are not coloured yet.",
+  "about": "Realms of the Caesar series (format and rules: docs/features/map-and-terrain/formats.md, src/map/realms.ts): the Roman province beyond the Alps and the peoples of Gaul, grouped as the story moves them. Blue is every people that is free or in revolt, never one realm; \"ruled\" for Rome means that a people surrendered or gave hostages, \"allied\" that it stood by Rome as a friend. No ancient writer draws a border between the peoples: only the Garonne, Marne, Seine, Rhône and one stretch of the Loire are named. The Lingones, Leuci and Mediomatrici stay without colour, because no fact says yet how they stood. Northern Italy, Italy and Roman Spain were Roman too and are not coloured yet.",
   "campaign": "caesar",
   "sides": {
-    "rome": "rome"
+    "rome": "rome",
+    "gauls": "gauls"
   },
   "areas": [
+    {
+      "id": "helvetii",
+      "name": "Land der Helvetier",
+      "begins": {
+        "holder": "gauls",
+        "kind": "ruled",
+        "facts": [
+          "helvetii-shut-in"
+        ]
+      },
+      "why": "Caesar shuts the Helvetii in between the Rhine, the Jura, Lake Geneva and the Rhône (1.2). How far they reached into the Alps nobody says.",
+      "open": "Wie weit die Helvetier in die Alpen und zum Bodensee reichten. Nach Alesia sagt nur Goldsworthy, dass fast alle Völker aufgaben; die Helvetier nennt er nicht.",
+      "outline": [
+        {
+          "line": "jura",
+          "edge": "approximate"
+        },
+        {
+          "line": "rhine-helvetii",
+          "edge": "approximate"
+        },
+        {
+          "line": "alps-helvetii",
+          "edge": "approximate"
+        },
+        {
+          "sea": [
+            [
+              6.8,
+              46.39
+            ],
+            [
+              6.7,
+              46.45
+            ],
+            [
+              6.5,
+              46.45
+            ],
+            [
+              6.33,
+              46.4
+            ],
+            [
+              6.24,
+              46.32
+            ],
+            [
+              6.19,
+              46.25
+            ],
+            [
+              6.144,
+              46.202
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sequani",
+      "name": "Land der Sequaner",
+      "begins": {
+        "holder": "gauls",
+        "kind": "ruled",
+        "facts": [
+          "rivers-divide-gaul"
+        ]
+      },
+      "why": "The Sequani lived between Saône and Jura; Vesontio was their largest town.",
+      "open": "Das Drittel, das Ariovist ihnen genommen hatte, zeigt die Karte nicht.",
+      "outline": [
+        {
+          "line": "saone-lower",
+          "edge": "approximate"
+        },
+        {
+          "line": "saone-upper",
+          "edge": "approximate"
+        },
+        {
+          "line": "sequani-north",
+          "edge": "approximate"
+        },
+        {
+          "line": "jura",
+          "reverse": true,
+          "edge": "approximate"
+        },
+        {
+          "line": "rhone-geneva",
+          "edge": "firm"
+        },
+        {
+          "line": "rhone-lyon",
+          "edge": "approximate"
+        }
+      ]
+    },
+    {
+      "id": "aedui",
+      "name": "Land der Häduer",
+      "begins": {
+        "holder": "rome",
+        "kind": "allied",
+        "facts": [
+          "aedui-called-brothers"
+        ]
+      },
+      "why": "The Aedui with their clients between Loire and Saône; the Loire parts them from the Bituriges (7.5).",
+      "open": "Wo ihr Land im Norden und Süden endete.",
+      "outline": [
+        {
+          "line": "saone-lower",
+          "edge": "approximate"
+        },
+        {
+          "line": "aedui-lingones",
+          "edge": "approximate"
+        },
+        {
+          "line": "aedui-senones",
+          "edge": "approximate"
+        },
+        {
+          "line": "loire-bituriges",
+          "edge": "firm"
+        },
+        {
+          "line": "loire-aedui",
+          "edge": "approximate"
+        },
+        {
+          "line": "arverni-east",
+          "edge": "approximate"
+        },
+        {
+          "line": "rhone-vienne",
+          "reverse": true,
+          "edge": "approximate"
+        }
+      ]
+    },
+    {
+      "id": "arverni",
+      "name": "Land der Arverner und ihrer Nachbarn",
+      "begins": {
+        "holder": "gauls",
+        "kind": "ruled",
+        "facts": [
+          "rivers-divide-gaul"
+        ]
+      },
+      "why": "The Arverni and the peoples Caesar counts to them in 7.75 (Cadurci, Gabali, Vellavii), with the free Ruteni.",
+      "open": "Uxellodunum hielt sich hier noch 51 v. Chr. Welches Volk wann aufgab, sagt Caesar nicht einzeln.",
+      "outline": [
+        {
+          "line": "loire-aedui",
+          "reverse": true,
+          "edge": "approximate"
+        },
+        {
+          "line": "arverni-bituriges",
+          "edge": "approximate"
+        },
+        {
+          "line": "arverni-west",
+          "edge": "approximate"
+        },
+        {
+          "line": "tolosa",
+          "reverse": true,
+          "edge": "approximate"
+        },
+        {
+          "line": "cevennes",
+          "reverse": true,
+          "edge": "approximate"
+        },
+        {
+          "line": "arverni-east",
+          "reverse": true,
+          "edge": "approximate"
+        }
+      ]
+    },
+    {
+      "id": "centre",
+      "name": "Land der Bituriger, Karnuten, Senonen und Parisier",
+      "begins": {
+        "holder": "gauls",
+        "kind": "ruled",
+        "facts": [
+          "rivers-divide-gaul"
+        ]
+      },
+      "why": "The peoples between Loire, Marne and Seine, one area because the story moves them almost together. The Parisii also lived north of the Seine.",
+      "open": "Die vier Völker kamen und gingen nicht genau zugleich: Die Bituriger gaben im Winter 52/51 auf, die Karnuten erst danach.",
+      "outline": [
+        {
+          "line": "aedui-senones",
+          "reverse": true,
+          "edge": "approximate"
+        },
+        {
+          "line": "senones-east",
+          "edge": "approximate"
+        },
+        {
+          "line": "marne",
+          "edge": "firm"
+        },
+        {
+          "line": "seine-paris",
+          "edge": "firm"
+        },
+        {
+          "line": "carnutes-west",
+          "edge": "approximate"
+        },
+        {
+          "line": "bituriges-west",
+          "edge": "approximate"
+        },
+        {
+          "line": "arverni-bituriges",
+          "reverse": true,
+          "edge": "approximate"
+        },
+        {
+          "line": "loire-bituriges",
+          "reverse": true,
+          "edge": "firm"
+        }
+      ]
+    },
+    {
+      "id": "aremorica",
+      "name": "Land der Völker am Atlantik",
+      "begins": {
+        "holder": "gauls",
+        "kind": "ruled",
+        "facts": [
+          "rivers-divide-gaul"
+        ]
+      },
+      "why": "The peoples Publius Crassus reported as subdued (2.34) and those between them and the Carnutes.",
+      "open": "Ob das Binnenland 57 v. Chr. wirklich römisch war. Die Landmark-Ausgabe nennt die Meldung verfrüht.",
+      "outline": [
+        {
+          "line": "seine-mouth",
+          "edge": "firm"
+        },
+        {
+          "sea": [
+            [
+              0.2,
+              49.44
+            ],
+            [
+              -0.2,
+              49.75
+            ],
+            [
+              -1.2,
+              50.0
+            ],
+            [
+              -2.4,
+              49.6
+            ],
+            [
+              -3.6,
+              49.3
+            ],
+            [
+              -5.6,
+              48.9
+            ],
+            [
+              -5.6,
+              47.6
+            ],
+            [
+              -3.4,
+              47.0
+            ],
+            [
+              -2.15,
+              47.27
+            ]
+          ]
+        },
+        {
+          "line": "loire-lower",
+          "reverse": true,
+          "edge": "approximate"
+        },
+        {
+          "line": "carnutes-west",
+          "reverse": true,
+          "edge": "approximate"
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "name": "Land der Piktonen, Santonen und Lemovicer",
+      "begins": {
+        "holder": "gauls",
+        "kind": "ruled",
+        "facts": [
+          "rivers-divide-gaul"
+        ]
+      },
+      "why": "The peoples between Loire and Garonne.",
+      "open": "Kein Faktum sagt, wie diese Völker vor 52 v. Chr. zu Rom standen. Die Karte zeigt sie darum bis zum Sieg über Dumnacus frei.",
+      "outline": [
+        {
+          "line": "loire-lower",
+          "edge": "approximate"
+        },
+        {
+          "sea": [
+            [
+              -2.15,
+              47.27
+            ],
+            [
+              -2.6,
+              46.6
+            ],
+            [
+              -1.8,
+              45.7
+            ],
+            [
+              -1.1,
+              45.6
+            ]
+          ]
+        },
+        {
+          "line": "garonne",
+          "edge": "firm"
+        },
+        {
+          "line": "arverni-west",
+          "reverse": true,
+          "edge": "approximate"
+        },
+        {
+          "line": "bituriges-west",
+          "reverse": true,
+          "edge": "approximate"
+        }
+      ]
+    },
+    {
+      "id": "aquitania",
+      "name": "Aquitanien",
+      "begins": {
+        "holder": "gauls",
+        "kind": "ruled",
+        "facts": [
+          "rivers-divide-gaul"
+        ]
+      },
+      "why": "Aquitania reaches from the Garonne to the Pyrenees and the Ocean (Caesar 1.1).",
+      "open": "Einige entfernte Völker schickten 56 v. Chr. keine Geiseln.",
+      "outline": [
+        {
+          "line": "garonne",
+          "reverse": true,
+          "edge": "firm"
+        },
+        {
+          "sea": [
+            [
+              -1.1,
+              45.6
+            ],
+            [
+              -1.6,
+              45.0
+            ],
+            [
+              -1.9,
+              44.0
+            ],
+            [
+              -1.79,
+              43.37
+            ]
+          ]
+        },
+        {
+          "line": "pyrenees-west",
+          "edge": "approximate"
+        },
+        {
+          "line": "tolosa-west",
+          "reverse": true,
+          "edge": "approximate"
+        }
+      ]
+    },
+    {
+      "id": "remi",
+      "name": "Land der Remer",
+      "begins": {
+        "holder": "gauls",
+        "kind": "ruled",
+        "facts": [
+          "rivers-divide-gaul"
+        ]
+      },
+      "why": "The Remi round Durocortorum, today Reims.",
+      "open": "Die Grenzen sind allein aus der Lage der Nachbarn gelesen.",
+      "outline": [
+        {
+          "line": "remi-south",
+          "edge": "approximate"
+        },
+        {
+          "line": "remi-east",
+          "edge": "approximate"
+        },
+        {
+          "line": "remi-treveri",
+          "edge": "approximate"
+        },
+        {
+          "line": "remi-west",
+          "edge": "approximate"
+        }
+      ]
+    },
+    {
+      "id": "belgae",
+      "name": "Land der Bellovaker, Suessionen und Ambianer",
+      "begins": {
+        "holder": "gauls",
+        "kind": "ruled",
+        "facts": [
+          "rivers-divide-gaul"
+        ]
+      },
+      "why": "The Belgae north of the Seine and Marne whom Caesar reached in 57 BC, with the Atrebates.",
+      "open": "Wie die Kaleten und Veliokasser an der unteren Seine zu Rom standen.",
+      "outline": [
+        {
+          "sea": [
+            [
+              0.2,
+              49.44
+            ],
+            [
+              0.0,
+              49.8
+            ],
+            [
+              0.9,
+              50.15
+            ],
+            [
+              1.35,
+              50.35
+            ],
+            [
+              1.55,
+              50.4
+            ]
+          ]
+        },
+        {
+          "line": "belgae-morini",
+          "edge": "approximate"
+        },
+        {
+          "line": "belgae-nervii",
+          "edge": "approximate"
+        },
+        {
+          "line": "remi-west",
+          "edge": "approximate"
+        },
+        {
+          "line": "marne",
+          "edge": "firm"
+        },
+        {
+          "line": "seine-paris",
+          "edge": "firm"
+        },
+        {
+          "line": "seine-mouth",
+          "edge": "firm"
+        }
+      ]
+    },
+    {
+      "id": "nervii",
+      "name": "Land der Nervier und Atuatuker",
+      "begins": {
+        "holder": "gauls",
+        "kind": "ruled",
+        "facts": [
+          "rivers-divide-gaul"
+        ]
+      },
+      "why": "The Nervii beyond the Ambiani, with the Atuatuci beside them.",
+      "open": "Die Stadt der Atuatuker ist nicht sicher gefunden, die Grenzen sind frei gezogen.",
+      "outline": [
+        {
+          "line": "belgae-nervii",
+          "edge": "approximate"
+        },
+        {
+          "line": "nervii-east",
+          "reverse": true,
+          "edge": "disputed"
+        },
+        {
+          "line": "menapii-nervii",
+          "edge": "disputed"
+        }
+      ]
+    },
+    {
+      "id": "morini",
+      "name": "Land der Moriner",
+      "begins": {
+        "holder": "gauls",
+        "kind": "ruled",
+        "facts": [
+          "rivers-divide-gaul"
+        ]
+      },
+      "why": "The Morini on the Channel, where the crossing to Britain is shortest.",
+      "open": "Einige Gaue schickten schon im Sommer 55 v. Chr. Boten, andere nicht.",
+      "outline": [
+        {
+          "line": "belgae-morini",
+          "edge": "approximate"
+        },
+        {
+          "line": "morini-menapii",
+          "reverse": true,
+          "edge": "disputed"
+        },
+        {
+          "sea": [
+            [
+              2.9,
+              51.25
+            ],
+            [
+              2.4,
+              51.3
+            ],
+            [
+              1.6,
+              51.1
+            ],
+            [
+              1.3,
+              50.7
+            ],
+            [
+              1.55,
+              50.4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "menapii",
+      "name": "Land der Menapier",
+      "begins": {
+        "holder": "gauls",
+        "kind": "ruled",
+        "facts": [
+          "rivers-divide-gaul"
+        ]
+      },
+      "why": "The Menapii in the swamps towards the mouth of the Rhine.",
+      "open": "Die Küste sah damals anders aus als heute.",
+      "outline": [
+        {
+          "line": "rhine-menapii",
+          "edge": "approximate"
+        },
+        {
+          "line": "menapii-eburones",
+          "edge": "disputed"
+        },
+        {
+          "line": "menapii-nervii",
+          "edge": "disputed"
+        },
+        {
+          "line": "morini-menapii",
+          "reverse": true,
+          "edge": "disputed"
+        },
+        {
+          "sea": [
+            [
+              2.9,
+              51.25
+            ],
+            [
+              3.2,
+              51.7
+            ],
+            [
+              3.7,
+              52.0
+            ],
+            [
+              4.0,
+              52.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eburones",
+      "name": "Land der Eburonen",
+      "begins": {
+        "holder": "gauls",
+        "kind": "ruled",
+        "facts": [
+          "rivers-divide-gaul"
+        ]
+      },
+      "why": "Most of the Eburones lived between the Meuse and the Rhine (Caesar 5.24).",
+      "open": "Ob die Eburonen vor 54 v. Chr. unterworfen waren: Caesar hatte dort ein Winterlager.",
+      "outline": [
+        {
+          "line": "rhine-eburones",
+          "edge": "approximate"
+        },
+        {
+          "line": "eburones-treveri",
+          "edge": "disputed"
+        },
+        {
+          "line": "nervii-east",
+          "reverse": true,
+          "edge": "disputed"
+        },
+        {
+          "line": "menapii-eburones",
+          "reverse": true,
+          "edge": "disputed"
+        }
+      ]
+    },
+    {
+      "id": "treveri",
+      "name": "Land der Treverer",
+      "begins": {
+        "holder": "gauls",
+        "kind": "ruled",
+        "facts": [
+          "rivers-divide-gaul"
+        ]
+      },
+      "why": "The Treveri on the Moselle, as far as the Rhine (Caesar 5.3).",
+      "open": "Zum Rat von ganz Gallien kamen sie 52 v. Chr. nicht. Noch 51 v. Chr. kämpfte Labienus dort.",
+      "outline": [
+        {
+          "line": "rhine-treveri",
+          "edge": "approximate"
+        },
+        {
+          "line": "treveri-south",
+          "edge": "disputed"
+        },
+        {
+          "line": "remi-treveri",
+          "edge": "approximate"
+        },
+        {
+          "line": "eburones-treveri",
+          "reverse": true,
+          "edge": "disputed"
+        }
+      ]
+    },
     {
       "id": "province",
       "name": "Römische Provinz",
@@ -37,6 +732,10 @@
         },
         {
           "line": "tolosa",
+          "edge": "approximate"
+        },
+        {
+          "line": "tolosa-west",
           "edge": "approximate"
         },
         {
@@ -103,8 +802,77 @@
     }
   ],
   "towns": [
-    { "id": "geneva", "label": "Genava" },
-    { "id": "bibracte", "label": "Bibracte" },
-    { "id": "aquileia", "label": "Aquileia" }
+    {
+      "id": "geneva",
+      "label": "Genava"
+    },
+    {
+      "id": "bibracte",
+      "label": "Bibracte"
+    },
+    {
+      "id": "aquileia",
+      "label": "Aquileia"
+    },
+    {
+      "id": "alesia",
+      "label": "Alesia"
+    },
+    {
+      "id": "gergovia",
+      "label": "Gergovia"
+    },
+    {
+      "id": "avaricum",
+      "label": "Avaricum"
+    },
+    {
+      "id": "cenabum",
+      "label": "Cenabum"
+    },
+    {
+      "id": "vesontio",
+      "label": "Vesontio"
+    },
+    {
+      "id": "lutetia",
+      "label": "Lutetia"
+    },
+    {
+      "id": "samarobriva",
+      "label": "Samarobriva"
+    },
+    {
+      "id": "durocortorum",
+      "label": "Durocortorum"
+    },
+    {
+      "id": "uxellodunum",
+      "label": "Uxellodunum"
+    },
+    {
+      "id": "agedincum",
+      "label": "Agedincum"
+    },
+    {
+      "id": "nemetocenna",
+      "label": "Nemetocenna"
+    },
+    {
+      "id": "noviodunum-of-the-aedui",
+      "label": "Noviodunum"
+    },
+    {
+      "id": "octodurus",
+      "label": "Octodurus"
+    },
+    {
+      "id": "sotium",
+      "label": "Sotium"
+    },
+    {
+      "id": "luca",
+      "label": "Luca"
+    }
   ]
 }

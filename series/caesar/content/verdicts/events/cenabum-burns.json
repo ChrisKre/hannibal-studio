@@ -1,0 +1,8 @@
+{
+  "event": "cenabum-burns",
+  "hash": "d803ce9a6f0e7112f989c82a5b9c43801f42c2258e976d3f890f7dc06d0eaeae",
+  "verdict": "supported",
+  "reason": "7.11.3-9 puts Caesar at Cenabum, burning it; year guessed.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

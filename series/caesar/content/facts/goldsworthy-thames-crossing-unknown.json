@@ -1,0 +1,14 @@
+{
+  "claim": "Where Caesar crossed the Thames is not known; Goldsworthy thinks it was probably somewhere in what is now the middle of London",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p290"
+    }
+  ],
+  "status": "compared",
+  "hook": "Perhaps in the middle of today’s city",
+  "compared": {
+    "hash": "3224bd7a45fce6f447e902881824c27fcfec7aaadfe9f11ce361e62e13aa2c0e"
+  }
+}

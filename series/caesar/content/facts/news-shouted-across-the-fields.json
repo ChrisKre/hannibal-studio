@@ -1,0 +1,19 @@
+{
+  "claim": "The Gauls shouted great news from field to field; what happened at Cenabum at sunrise was known among the Arverni, about 160 miles away, before the first watch of the night was over",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-3",
+      "words": "clamore per agros regionesque significant"
+    },
+    {
+      "source": "caesar-gallic-latin-7-3",
+      "words": "quae Cenabi oriente sole gesta essent, ante primam confectam vigiliam in finibus Arvernorum audita sunt, quod spatium est milium passuum circiter centum LX"
+    }
+  ],
+  "status": "compared",
+  "hook": "Shouting carries the news 160 miles in a day",
+  "compared": {
+    "hash": "22bc2dc412341280ab5ff8e0161d211a747b67efc84bcabeeaf6ddd9a00ab241"
+  }
+}

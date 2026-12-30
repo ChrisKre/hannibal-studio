@@ -1,0 +1,23 @@
+{
+  "claim": "The Britons gave the command to Cassivellaunus, whose land lay beyond the Thames; he had been at war with the other peoples, but the coming of the Romans made them put him at their head",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-5-11",
+      "words": "summa imperi bellique administrandi communi consilio permissa Cassivellauno"
+    },
+    {
+      "source": "caesar-gallic-latin-5-11",
+      "words": "flumen dividit, quod appellatur Tamesis"
+    },
+    {
+      "source": "caesar-gallic-latin-5-11",
+      "words": "cum reliquis civitatibus continentia bella intercesserant"
+    }
+  ],
+  "status": "compared",
+  "hook": "The Romans make allies out of his enemies",
+  "compared": {
+    "hash": "21c5e33a0a334f59ec54c99eb533a872ef9c6acdcab73a39cc63cb130764df25"
+  }
+}

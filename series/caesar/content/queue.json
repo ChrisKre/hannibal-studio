@@ -5,6 +5,8 @@
     {"tier": "now", "document": "goldsworthy-caesar-2006", "passages": "p212-p224", "campaign": "gaul", "video": "Episode 1", "why": "From the Jura to the return of the Helvetii: the lost morning and the battle near Bibracte"},
     {"tier": "now", "document": "goldsworthy-caesar-2006", "passages": ["p547", "p548"], "campaign": "gaul", "video": "Episode 1", "why": "The endnotes of that chapter"},
     {"tier": "next", "document": "landmark-caesar-2017", "passages": "p3-p17", "campaign": "gaul", "video": "Episode 1", "why": "Caesar 1.1-1.19 with its notes"},
-    {"tier": "next", "document": "goldsworthy-caesar-2006", "passages": "p205-p211", "campaign": "gaul", "video": "Episode 1", "why": "The start of the campaign, up to the Rhône"}
+    {"tier": "next", "document": "goldsworthy-caesar-2006", "passages": "p205-p211", "campaign": "gaul", "video": "Episode 1", "why": "The start of the campaign, up to the Rhône"},
+    {"tier": "next", "document": "goldsworthy-caesar-2006", "passages": "p225-p346", "campaign": "gaul", "video": "Season 1", "why": "The war in Gaul from Ariovistus to Alesia, for the campaign map (#806)"},
+    {"tier": "next", "document": "goldsworthy-caesar-2006", "passages": "p348-p356", "campaign": "gaul", "video": "Season 1", "why": "The last risings and the balance of the war, for the campaign map (#806)"}
   ]
 }

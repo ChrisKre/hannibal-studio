@@ -1,0 +1,8 @@
+{
+  "event": "mandubii-starve",
+  "hash": "911cab1c392e441ad89d7549b77d30ecbd12603cf51b18596641191af978e417",
+  "verdict": "supported",
+  "reason": "7.77.1 names Alesia; 7.78.3-5 Mandubii at the lines, Caesar refusing.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

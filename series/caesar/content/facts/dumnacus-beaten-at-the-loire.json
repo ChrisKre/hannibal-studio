@@ -1,0 +1,27 @@
+{
+  "claim": "Dumnacus, leader of the Andes, besieged Lemonum of the Pictones; when Fabius came he fled towards a bridge over the Loire, was caught, and lost more than 12,000 men, as Hirtius counts",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-8-26",
+      "words": "ad oppidum Lemonum contendit"
+    },
+    {
+      "source": "caesar-gallic-latin-8-26",
+      "words": "Dumnaco, duce Andium"
+    },
+    {
+      "source": "caesar-gallic-latin-8-27",
+      "words": "flumine Ligeri, quod erat ponte propter magnitudinem transeundum"
+    },
+    {
+      "source": "caesar-gallic-latin-8-29",
+      "words": "amplius milibus XII"
+    }
+  ],
+  "status": "compared",
+  "hook": "The riders catch him on the march",
+  "compared": {
+    "hash": "5980484870932ce047155fd2beb2806099726033f9a0307da831cf78fdfdb55f"
+  }
+}

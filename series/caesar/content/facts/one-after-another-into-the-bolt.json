@@ -1,0 +1,27 @@
+{
+  "claim": "A Gaul stood before the gate of Avaricum and threw lumps of tallow and pitch into the fire until a bolt killed him; the next man stepped over him and went on, then a third and a fourth, and Caesar says that he saw it himself",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-25",
+      "words": "accidit inspectantibus nobis quod dignum memoria visum praetereundum non existimavimus"
+    },
+    {
+      "source": "caesar-gallic-latin-7-25",
+      "words": "per manus sebi ac picis traditas glebas in ignem"
+    },
+    {
+      "source": "caesar-gallic-latin-7-25",
+      "words": "scorpione ab latere dextro traiectus"
+    },
+    {
+      "source": "caesar-gallic-latin-7-25",
+      "words": "alteri successit tertius et tertio quartus"
+    }
+  ],
+  "status": "compared",
+  "hook": "Caesar thinks it worth remembering",
+  "compared": {
+    "hash": "0669697312976381973471e44b4dab61c3a26b239c3ba6dc179851dfa6d89199"
+  }
+}

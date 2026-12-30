@@ -1,0 +1,19 @@
+{
+  "claim": "In Caesar’s account Ariovistus answered that this part of Gaul was his province, as the other was Rome’s, and that no Roman army had ever before left the province of Gaul",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-44",
+      "words": "Provinciam suam hanc esse Galliam, sicut illam nostram"
+    },
+    {
+      "source": "caesar-gallic-latin-1-44",
+      "words": "Numquam ante hoc tempus exercitum populi Romani Galliae provinciae finibus egressum"
+    }
+  ],
+  "status": "compared",
+  "hook": "The king of the Germans speaks of his province as a Roman would",
+  "compared": {
+    "hash": "35a7835297b989ae2c247f42d7378497ca7fdddd6f82ef26acbd96289fda7d8d"
+  }
+}

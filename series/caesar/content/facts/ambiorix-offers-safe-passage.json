@@ -1,0 +1,31 @@
+{
+  "claim": "Ambiorix of the Eburones attacked the winter camp of Sabinus and Cotta without success; then he told their men that all Gaul was rising that day and Germans were coming, and swore to let them pass safely to the next camp",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-5-26",
+      "words": "hostes suos ab oppugnatione reduxerunt"
+    },
+    {
+      "source": "caesar-gallic-latin-5-27",
+      "words": "omnibus hibernis Caesaris oppugnandis hunc esse dictum diem"
+    },
+    {
+      "source": "caesar-gallic-latin-5-27",
+      "words": "Magnam manum Germanorum conductam Rhenum transisse"
+    },
+    {
+      "source": "caesar-gallic-latin-5-27",
+      "words": "iureiurando confirmare tutum iter per fines daturum"
+    },
+    {
+      "source": "caesar-gallic-latin-5-24",
+      "words": "Quintum Titurium Sabinum et Lucium Aurunculeium Cottam"
+    }
+  ],
+  "status": "compared",
+  "hook": "What he cannot take by force he tries with an oath",
+  "compared": {
+    "hash": "5bc7c714e698a86270b1317cb9bb47b910a4d7909357460c9c3b333fdc72b136"
+  }
+}

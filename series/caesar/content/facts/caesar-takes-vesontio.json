@@ -1,0 +1,23 @@
+{
+  "claim": "Caesar marched by night and day to Vesontio, the largest town of the Sequani, took it before Ariovistus could and put a garrison in it; the river Doubs ran almost all the way round the town",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-38",
+      "words": "quod est oppidum maximum Sequanorum"
+    },
+    {
+      "source": "caesar-gallic-latin-1-38",
+      "words": "magnis nocturnis diurnisque itineribus contendit occupatoque oppido ibi praesidium conlocat"
+    },
+    {
+      "source": "caesar-gallic-latin-1-38",
+      "words": "ut circino circumductum paene totum oppidum cingit"
+    }
+  ],
+  "status": "compared",
+  "hook": "A race for a town that is a fortress by nature",
+  "compared": {
+    "hash": "9941f0afee08e0c8ab5404c666419e827671755a905365075d898510cc24ae12"
+  }
+}

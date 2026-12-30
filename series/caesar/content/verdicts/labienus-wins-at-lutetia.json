@@ -1,0 +1,8 @@
+{
+  "fact": "labienus-wins-at-lutetia",
+  "hash": "61d03b0821d10645ea0a118e7ac16c6fc6af23355b74dc3a6363f77140dfd237",
+  "verdict": "supported",
+  "reason": "7.57 [3], 7.58 [6], 7.60 [2]-[4], 7.62 [1]-[8] give every part.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

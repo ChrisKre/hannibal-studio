@@ -1,0 +1,31 @@
+{
+  "claim": "Caesar and Ariovistus met on a mound in a wide plain, about equally far from both camps, each on horseback with ten men; the talk broke off when Ariovistus’s riders came closer and threw stones and spears at the Romans",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-43",
+      "words": "Planities erat magna et in ea tumulus terrenus satis grandis"
+    },
+    {
+      "source": "caesar-gallic-latin-1-43",
+      "words": "aequum fere spatium a castris Ariovisti et Caesaris aberat"
+    },
+    {
+      "source": "caesar-gallic-latin-1-43",
+      "words": "ex equis ut conloquerentur et praeter se denos ad conloquium adducerent"
+    },
+    {
+      "source": "caesar-gallic-latin-1-46",
+      "words": "equites Ariovisti propius tumulum accedere et ad nostros adequitare, lapides telaque in nostros coicere"
+    },
+    {
+      "source": "caesar-gallic-latin-1-46",
+      "words": "Caesar loquendi finem fecit"
+    }
+  ],
+  "status": "compared",
+  "hook": "A talk between two armies, and it ends with stones and spears",
+  "compared": {
+    "hash": "d8ae8548fa4ac62e5c5ce40bebf25ebd5a130ecb1cb63878facf052502b6eeab"
+  }
+}

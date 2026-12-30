@@ -1,0 +1,8 @@
+{
+  "event": "cavalry-battle-before-alesia",
+  "hash": "943b2ac4804693a56ba12ec655a21bc3b914b513de9f9893cbf5f2276e9bcc6f",
+  "verdict": "supported",
+  "reason": "7.67 [1]-[6] and 7.68 [1] tell the defeat; year is marked guessed.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Avaricum/Biturigae",
+  "point": [
+    2.39787,
+    47.08254
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "138207",
+    "url": "https://pleiades.stoa.org/places/138207",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

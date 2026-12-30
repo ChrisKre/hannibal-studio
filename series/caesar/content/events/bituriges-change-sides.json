@@ -1,0 +1,22 @@
+{
+  "title": "The Bituriges join the revolt",
+  "facts": [
+    "bituriges-join-the-revolt"
+  ],
+  "who": [
+    "vercingetorix",
+    "bituriges",
+    "aedui",
+    "arverni"
+  ],
+  "when": {
+    "date": {
+      "from": "52",
+      "to": "52",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "vercingetorix-rises"
+  ]
+}

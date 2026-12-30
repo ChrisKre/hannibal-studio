@@ -1,0 +1,20 @@
+<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#111;width:1920px;height:1080px;overflow:hidden;font-family:Georgia,serif}.l{position:absolute;left:28px;color:#fff;font-size:34px;text-shadow:0 2px 8px #000,0 0 3px #000}#bar{position:absolute;top:537px;height:6px;width:1920px;background:#e9dcb8}</style>
+<script type="importmap">{"imports":{"three":"./three/three.module.js","three/addons/":"./three/jsm/"}}</script>
+<div class="l" id="a" style="top:20px">Today</div><div class="l" id="b" style="top:564px">New trial</div><div id="bar"></div>
+<script type="module">
+import * as T from "three"; import { Army, stage, look } from "./view.js";
+const cfg = await (await fetch("cfg.json")).json(), P = 22, N = cfg.sides.length;
+const bins = await Promise.all(cfg.bins.map(async (f) => new Float32Array(await (await fetch(f)).arrayBuffer())));
+const { r, s, sun } = stage(1920, 1080, undefined, cfg.land && { ...cfg.land, z: new Float32Array(await (await fetch("land.bin")).arrayBuffer()) }, cfg.far); r.setPixelRatio(cfg.px ?? 1); document.body.prepend(r.domElement);
+const two = bins.length === 2, H = two ? 540 : 1080, armies = bins.map(() => new Army(cfg.sides, cfg.fine)); armies.forEach((a) => s.add(a.group));
+const cam = new T.PerspectiveCamera(22, 1920 / H, 1, 2000);
+if (!two) { document.getElementById("bar").remove(); document.getElementById("b").remove(); } document.getElementById("a").textContent = cfg.labels[0]; if (two) document.getElementById("b").textContent = cfg.labels[1];
+const mix = (t) => { const k = cfg.cam; let i = k.findLastIndex((q) => q[0] <= t); if (i < 0) i = 0; const a = k[i], b = k[i + 1] ?? a, u = b === a ? 0 : (t - a[0]) / (b[0] - a[0]), e = u * u * (3 - 2 * u); return a.map((v, j) => v + (b[j] - v) * e); };
+r.autoClear = false;
+window.draw = (t) => {
+  const T0 = t * (cfg.rate ?? 1) + (cfg.from ?? 0), k = Math.min(bins[0].length / (N * P) - 1, Math.round(T0 * 30)), [, x, y, w, tilt, turn, z = 0] = mix(t);
+  look(cam, x, y, w, tilt, turn, z); { const f = (cfg.far ?? 45) / 45; sun.position.set(x - 32 * f, z + 45 * f, -y + 21 * f); sun.target.position.set(x, z, -y); } r.setScissorTest(true);
+  bins.forEach((b, i) => { armies.forEach((a, j) => (a.group.visible = i === j)); armies[i].draw(b, k * N * P); r.setViewport(0, two ? (1 - i) * 540 : 0, 1920, H); r.setScissor(0, two ? (1 - i) * 540 : 0, 1920, H); r.clear(); r.render(s, cam); });
+};
+window.draw(0); window.ready = true;
+</script>

@@ -1,0 +1,37 @@
+{
+  "title": "Panic at Vesontio, and Caesar’s speech",
+  "facts": [
+    "panic-at-vesontio",
+    "dio-a-war-for-his-ambition",
+    "caesar-will-go-with-the-tenth"
+  ],
+  "who": [
+    "caesar"
+  ],
+  "where": {
+    "place": "vesontio",
+    "sure": "stated",
+    "from": [
+      "panic-at-vesontio"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "panic-at-vesontio",
+        "caesar-will-go-with-the-tenth"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "58",
+      "to": "58",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "caesar-takes-vesontio-first"
+  ]
+}

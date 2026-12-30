@@ -1,0 +1,31 @@
+{
+  "claim": "Litaviccus was leading 10,000 Aeduan soldiers to Caesar; some 30 miles from Gergovia he told them in tears that the Romans had murdered their nobles, but Caesar marched 25 miles to meet them and let the men who were called dead ride up to them",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-37",
+      "words": "Litaviccus decem illis milibus, quae Caesari ad bellum mitterentur, praeficeretur"
+    },
+    {
+      "source": "caesar-gallic-latin-7-38",
+      "words": "milia passuum circiter XXX ab Gergovia abesset, convocatis subito militibus lacrimans"
+    },
+    {
+      "source": "caesar-gallic-latin-7-38",
+      "words": "indicta causa interfecti sunt"
+    },
+    {
+      "source": "caesar-gallic-latin-7-40",
+      "words": "progressus milia passuum XXV agmen Aeduorum conspicatus"
+    },
+    {
+      "source": "caesar-gallic-latin-7-40",
+      "words": "quos illi interfectos existimabant, inter equites versari suosque appellare iubet"
+    }
+  ],
+  "status": "compared",
+  "hook": "The dead ride up and greet their friends",
+  "compared": {
+    "hash": "d888cf984b527858be3d777a7e75a0fc3aef52a37efc558d11c44c859c6e8478"
+  }
+}

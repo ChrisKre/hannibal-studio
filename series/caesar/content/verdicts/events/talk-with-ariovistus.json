@@ -1,0 +1,8 @@
+{
+  "event": "talk-with-ariovistus",
+  "hash": "f2d0e3e413a7fa7f08b2027bd41181a3091caed60fcf30285128b4f3cf8265c7",
+  "verdict": "supported",
+  "reason": "1.43 [1]-[4] puts both men on the mound in the plain; the guessed date fits before the new moon on p46.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

@@ -1,0 +1,31 @@
+{
+  "title": "The peoples of the Atlantic coast submit to Crassus",
+  "facts": [
+    "crassus-takes-the-atlantic-coast",
+    "landmark-coast-claimed-too-early"
+  ],
+  "who": [
+    "publius-crassus",
+    "veneti"
+  ],
+  "when": {
+    "date": {
+      "from": "57",
+      "to": "57",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "battle-on-the-sabis"
+  ],
+  "changes": [
+    {
+      "area": "aremorica",
+      "holder": "rome",
+      "kind": "ruled",
+      "facts": [
+        "crassus-takes-the-atlantic-coast"
+      ]
+    }
+  ]
+}

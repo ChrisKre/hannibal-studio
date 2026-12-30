@@ -1,0 +1,19 @@
+{
+  "claim": "After two wars in one summer Caesar put his army into winter quarters among the Sequani, somewhat early in the year, left Labienus in command and went to Gaul south of the Alps to hold court",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-54",
+      "words": "una aestate duobus maximis bellis confectis maturius paulo quam tempus anni postulabat in hiberna in Sequanos exercitum deduxit; hibernis Labienum praeposuit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-54",
+      "words": "ipse in citeriorem Galliam ad conventus agendos profectus est"
+    }
+  ],
+  "status": "compared",
+  "hook": "The war is won, and the army stays",
+  "compared": {
+    "hash": "ccf33954d4335984cbdf9df80d82a0f17c0732d44a57604a88559ba8f3b1b1c2"
+  }
+}

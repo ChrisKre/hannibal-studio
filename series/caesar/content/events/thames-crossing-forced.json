@@ -1,0 +1,38 @@
+{
+  "title": "The legions wade through the Thames",
+  "facts": [
+    "cassivellaunus-leads-the-britons",
+    "through-the-thames-up-to-the-neck",
+    "goldsworthy-thames-crossing-unknown"
+  ],
+  "who": [
+    "caesar",
+    "cassivellaunus",
+    "britons"
+  ],
+  "where": {
+    "place": "thames-crossing",
+    "sure": "stated",
+    "from": [
+      "through-the-thames-up-to-the-neck"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "through-the-thames-up-to-the-neck"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "54",
+      "to": "54",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "second-landing-in-britain"
+  ]
+}

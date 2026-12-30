@@ -1,0 +1,26 @@
+{
+  "claim": "In Plutarch Vercingetorix takes his finest arms, decorates his horse, rides out of the gate and once around the seated Caesar, jumps down, throws off his armour and sits down silently at his feet",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "plutarch-caesar-greek-27",
+      "words": "Οὐεργεντόριξ ἀναλαβὼν τῶν ὅπλων τὰ κάλλιστα καὶ κοσμήσας τὸν ἵππον ἐξιππάσατο διὰ τῶν πυλῶν καὶ κύκλῳ περὶ τὸν Καίσαρα καθεζόμενον ἐλάσας"
+    },
+    {
+      "source": "plutarch-caesar-greek-27",
+      "words": "αὐτὸς δὲ καθίσας ὑπὸ πόδας τοῦ Καίσαρος ἡσυχίαν ἦγεν"
+    },
+    {
+      "source": "goldsworthy-caesar-2006-p342"
+    }
+  ],
+  "status": "compared",
+  "hook": "The famous scene stands in Plutarch, not in Caesar",
+  "disputed_by": [
+    "vercingetorix-is-handed-over",
+    "dio-vercingetorix-kneels"
+  ],
+  "compared": {
+    "hash": "8837f0d4d1e11bee8b1e8fffc6b5eedda864026bbe244bb26e53c8fedd42b423"
+  }
+}

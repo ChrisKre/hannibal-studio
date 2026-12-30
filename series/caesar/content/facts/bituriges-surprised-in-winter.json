@@ -1,0 +1,27 @@
+{
+  "claim": "Caesar left Bibracte the day before the first of January and surprised the Bituriges in the fields; he had forbidden burning, so that no smoke would give him away, and promised his soldiers 200 sesterces each for the march in the cold",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-8-2",
+      "words": "pridie Kal. Ianuarias ab oppido Bibracte proficiscitur"
+    },
+    {
+      "source": "caesar-gallic-latin-8-2",
+      "words": "in copiosissimos agros Biturigum inducit"
+    },
+    {
+      "source": "caesar-gallic-latin-8-3",
+      "words": "quod incendiis aedificiorum intellegi consuevit, Caesaris erat interdicto sublatum"
+    },
+    {
+      "source": "caesar-gallic-latin-8-4",
+      "words": "ducenos sestertios"
+    }
+  ],
+  "status": "compared",
+  "hook": "No smoke, or they will know",
+  "compared": {
+    "hash": "88ffa826d4ad2a5f1e7cbb27c63b5df5f98eb761ff3dc579a4f90fbbfe87d177"
+  }
+}

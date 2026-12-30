@@ -1,0 +1,23 @@
+{
+  "claim": "In the winter Caesar heard rumours, and read in letters from Labienus, that all the Belgae were banding together against Rome and giving each other hostages; one reason he names is their fear that, once all Gaul was pacified, his army would be led against them",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-2-1",
+      "words": "crebri ad eum rumores adferebantur litterisque item Labieni certior fiebat omnes Belgas"
+    },
+    {
+      "source": "caesar-gallic-latin-2-1",
+      "words": "contra populum Romanum coniurare obsidesque inter se dare"
+    },
+    {
+      "source": "caesar-gallic-latin-2-1",
+      "words": "vererentur ne, omni pacata Gallia, ad eos exercitus noster adduceretur"
+    }
+  ],
+  "status": "compared",
+  "hook": "The next peoples fear that their turn is coming",
+  "compared": {
+    "hash": "7b9efdbd452ba2682b2ee6c891be97597f8421a42d0870d5f547695710f6ce2c"
+  }
+}

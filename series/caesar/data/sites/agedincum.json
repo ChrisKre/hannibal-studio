@@ -1,0 +1,14 @@
+{
+  "name": "Agedincum",
+  "point": [
+    3.28559,
+    48.19789
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "108729",
+    "url": "https://pleiades.stoa.org/places/108729",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

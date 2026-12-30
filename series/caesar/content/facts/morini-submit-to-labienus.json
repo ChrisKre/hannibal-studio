@@ -1,0 +1,31 @@
+{
+  "claim": "The Morini surrounded some 300 Roman soldiers who had been put ashore from their ships on the way back from Britain; the next day Labienus marched against them, their swamps had dried out, and almost all of them came into his power",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-4-37",
+      "words": "milites circiter CCC"
+    },
+    {
+      "source": "caesar-gallic-latin-4-37",
+      "words": "Morini"
+    },
+    {
+      "source": "caesar-gallic-latin-4-38",
+      "words": "T. Labienum legatum"
+    },
+    {
+      "source": "caesar-gallic-latin-4-38",
+      "words": "propter siccitates paludum quo se reciperent non haberent"
+    },
+    {
+      "source": "caesar-gallic-latin-4-38",
+      "words": "omnes fere in potestatem Labieni venerunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "Last year the swamps saved them, this year they are dry",
+  "compared": {
+    "hash": "8addc854a694ba5f309974cb09bc1cc5cad69f8652e70a8ca5e193b09208555d"
+  }
+}

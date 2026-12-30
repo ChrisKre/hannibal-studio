@@ -1,0 +1,18 @@
+{
+  "claim": "The Landmark edition says that the town of the Atuatuci has not been identified for certain; it must have stood in or north of the Ardennes, on or near the Sambre or the Meuse",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p74"
+    },
+    {
+      "source": "caesar-gallic-latin-2-33",
+      "words": "capitum numerus ad eum relatus est milium LIII"
+    }
+  ],
+  "status": "compared",
+  "hook": "53,000 people sold, and nobody knows from where",
+  "compared": {
+    "hash": "49d5cb777a8524170c4953367b44ea5a7fdc2825f8fab659858153af3f4ff531"
+  }
+}

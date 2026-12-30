@@ -1,0 +1,26 @@
+{
+  "claim": "Caesar puts the enemy at 430,000 people and says that his own men came back without a single death; many of the Germans were killed, and the rest threw themselves into the river and died there",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-4-15",
+      "words": "reliqui se in flumen praecipitaverunt atque ibi timore, lassitudine, vi fluminis oppressi perierunt"
+    },
+    {
+      "source": "caesar-gallic-latin-4-15",
+      "words": "Nostri ad unum omnes incolumes, perpaucis vulneratis"
+    },
+    {
+      "source": "caesar-gallic-latin-4-15",
+      "words": "cum hostium numerus capitum CCCCXXX milium fuisset"
+    }
+  ],
+  "status": "compared",
+  "hook": "Of the enemy he counts 430,000, of his own dead not one",
+  "disputed_by": [
+    "landmark-430000-vastly-exaggerated"
+  ],
+  "compared": {
+    "hash": "eaf6465ae8b4a7e863bf384f81d62377711e70c68b6947751602298b3a5ef43e"
+  }
+}

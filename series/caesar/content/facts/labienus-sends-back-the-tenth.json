@@ -1,0 +1,19 @@
+{
+  "claim": "Labienus, who had taken the enemy’s camp across the river, saw from above how things stood in Caesar’s camp and sent the Tenth Legion back to help; Caesar says its arrival changed everything",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-2-26",
+      "words": "T. Labienus castris hostium potitus et ex loco superiore quae res in nostris castris gererentur conspicatus X. legionem subsidio nostris misit"
+    },
+    {
+      "source": "caesar-gallic-latin-2-27",
+      "words": "Horum adventu tanta rerum commutatio est facta"
+    }
+  ],
+  "status": "compared",
+  "hook": "The rescue comes from the officer on the other hill",
+  "compared": {
+    "hash": "4662db237ad00ea431ab6bd35574345cb2caa2bf173f61b05165e6291cd19468"
+  }
+}

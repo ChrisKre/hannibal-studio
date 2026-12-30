@@ -1,0 +1,94 @@
+{
+  "title": "Caesar wins back the Aedui and stays at Bibracte",
+  "facts": [
+    "prisoners-after-alesia",
+    "goldsworthy-most-peoples-give-in"
+  ],
+  "who": [
+    "caesar",
+    "aedui",
+    "arverni"
+  ],
+  "where": {
+    "place": "bibracte",
+    "sure": "stated",
+    "from": [
+      "prisoners-after-alesia"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "prisoners-after-alesia"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "52",
+      "to": "52",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "vercingetorix-surrenders"
+  ],
+  "changes": [
+    {
+      "area": "aedui",
+      "holder": "rome",
+      "kind": "allied",
+      "facts": [
+        "prisoners-after-alesia"
+      ]
+    },
+    {
+      "area": "arverni",
+      "holder": "rome",
+      "kind": "ruled",
+      "facts": [
+        "prisoners-after-alesia"
+      ]
+    },
+    {
+      "area": "sequani",
+      "holder": "rome",
+      "kind": "ruled",
+      "facts": [
+        "goldsworthy-most-peoples-give-in"
+      ]
+    },
+    {
+      "area": "helvetii",
+      "holder": "rome",
+      "kind": "ruled",
+      "facts": [
+        "goldsworthy-most-peoples-give-in"
+      ]
+    },
+    {
+      "area": "nervii",
+      "holder": "rome",
+      "kind": "ruled",
+      "facts": [
+        "goldsworthy-most-peoples-give-in"
+      ]
+    },
+    {
+      "area": "morini",
+      "holder": "rome",
+      "kind": "ruled",
+      "facts": [
+        "goldsworthy-most-peoples-give-in"
+      ]
+    },
+    {
+      "place": "bibracte",
+      "holder": "rome",
+      "facts": [
+        "prisoners-after-alesia"
+      ]
+    }
+  ]
+}

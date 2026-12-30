@@ -1,0 +1,20 @@
+{
+  "title": "The Carnutes kill their king Tasgetius",
+  "facts": [
+    "tasgetius-is-killed"
+  ],
+  "who": [
+    "tasgetius",
+    "carnutes"
+  ],
+  "when": {
+    "date": {
+      "from": "54",
+      "to": "54",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "council-at-samarobriva"
+  ]
+}

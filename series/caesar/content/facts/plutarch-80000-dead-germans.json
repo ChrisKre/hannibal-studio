@@ -1,0 +1,19 @@
+{
+  "claim": "Plutarch says that 80,000 of Ariovistus’s men were said to have died; Caesar himself gives no number here",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "plutarch-caesar-greek-19",
+      "words": "ἀριθμὸν δὲ νεκρῶν μυριάδας ὀκτὼ γενέσθαι λέγουσι"
+    },
+    {
+      "source": "caesar-gallic-latin-1-53",
+      "words": "reliquos omnes consecuti equites nostri interfecerunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "This time the number is missing in Caesar",
+  "compared": {
+    "hash": "dc53f185c7fe3077c83b2a413bea4eab7db677d9ede6c6d3e7b254f575ec7906"
+  }
+}

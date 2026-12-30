@@ -1,0 +1,23 @@
+{
+  "claim": "Many peoples, among them all that touch the Ocean, gave Vercingetorix the command; he demanded hostages and soldiers from them, and Caesar writes that he forced waverers with fire, torture and mutilation",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-4",
+      "words": "reliquosque omnes qui Oceanum attingunt adiungit: omnium consensu ad eum defertur imperium"
+    },
+    {
+      "source": "caesar-gallic-latin-7-4",
+      "words": "omnibus his civitatibus obsides imperat, certum numerum militum ad se celeriter adduci iubet"
+    },
+    {
+      "source": "caesar-gallic-latin-7-4",
+      "words": "igni atque omnibus tormentis necat"
+    }
+  ],
+  "status": "compared",
+  "hook": "According to Caesar, fear holds the alliance together too",
+  "compared": {
+    "hash": "f4eebb753b8c2f0f6f20c90d0f346e2e4b50eaf50326622a211236f3ad180c22"
+  }
+}

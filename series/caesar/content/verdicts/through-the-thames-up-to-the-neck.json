@@ -1,0 +1,8 @@
+{
+  "fact": "through-the-thames-up-to-the-neck",
+  "hash": "c023e3040e34aea55dc3454ac61e8a0fe6152e4ad375ee3793335204db8ab9d7",
+  "verdict": "supported",
+  "reason": "5.18.1-5 says every part.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

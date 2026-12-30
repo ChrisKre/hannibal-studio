@@ -1,0 +1,17 @@
+{
+  "claim": "The Landmark edition holds the number of dead Usipetes and Tencteri to be far too high, but the killing itself to be one of the worst acts of the whole war",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p117"
+    }
+  ],
+  "status": "compared",
+  "hook": "The number is wrong, the horror is not",
+  "disputed_by": [
+    "caesar-430000-germans"
+  ],
+  "compared": {
+    "hash": "e372732d39c2695e31acb5bd9dafa00d95c4f3e79dcfec6e7b25d6cf7ffa64ee"
+  }
+}

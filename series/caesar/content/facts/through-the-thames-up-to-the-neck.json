@@ -1,0 +1,27 @@
+{
+  "claim": "Caesar led the army to the Thames, whose far bank was set with sharp stakes, some of them under the water; the legions went through with only their heads above the surface, and the defenders fled",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-5-18",
+      "words": "ad flumen Tamesim in fines Cassivellauni exercitum duxit"
+    },
+    {
+      "source": "caesar-gallic-latin-5-18",
+      "words": "acutis sudibus praefixis munita"
+    },
+    {
+      "source": "caesar-gallic-latin-5-18",
+      "words": "cum capite solo ex aqua exstarent"
+    },
+    {
+      "source": "caesar-gallic-latin-5-18",
+      "words": "ripasque dimitterent ac se fugae mandarent"
+    }
+  ],
+  "status": "compared",
+  "hook": "The river has stakes in it, and they go in all the same",
+  "compared": {
+    "hash": "8cb789fc4b382c0d0ae26a14b7f6b25cc1c7c55352bdb9749549cee794bc8958"
+  }
+}

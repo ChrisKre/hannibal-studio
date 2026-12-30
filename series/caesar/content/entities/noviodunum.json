@@ -1,0 +1,10 @@
+{
+  "kind": "place",
+  "name": "Noviodunum of the Suessiones",
+  "names": {
+    "caesar": "Noviodunum"
+  },
+  "facts": [
+    "landmark-noviodunum-near-soissons"
+  ]
+}

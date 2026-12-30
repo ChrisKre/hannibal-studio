@@ -1,0 +1,19 @@
+{
+  "claim": "The sea battle was fought in sight of Caesar and the whole army, which held the hills and heights above the sea",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-3-14",
+      "words": "in conspectu Caesaris atque omnis exercitus res gerebatur"
+    },
+    {
+      "source": "caesar-gallic-latin-3-14",
+      "words": "omnes enim colles ac loca superiora"
+    }
+  ],
+  "status": "compared",
+  "hook": "The commander can only watch",
+  "compared": {
+    "hash": "c435bc9be9686bb69ad031f254ce5e908ea193df26b3449b727cbf91982972a2"
+  }
+}

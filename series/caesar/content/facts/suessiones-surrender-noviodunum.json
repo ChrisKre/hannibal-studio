@@ -1,0 +1,27 @@
+{
+  "claim": "Caesar’s first rush at Noviodunum, a town of the Suessiones, failed at its wide ditch and high wall; when his siege works moved up, the Suessiones surrendered, and he took hostages, two sons of King Galba among them, and all the weapons in the town",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-2-12",
+      "words": "ad oppidum Noviodunum contendit"
+    },
+    {
+      "source": "caesar-gallic-latin-2-12",
+      "words": "propter latitudinem fossae murique altitudinem paucis defendentibus expugnare non potuit"
+    },
+    {
+      "source": "caesar-gallic-latin-2-12",
+      "words": "quae neque viderant ante Galli neque audierant"
+    },
+    {
+      "source": "caesar-gallic-latin-2-13",
+      "words": "ipsius Galbae regis duobus filiis armisque omnibus ex oppido traditis, in deditionem Suessiones accipit"
+    }
+  ],
+  "status": "compared",
+  "hook": "Works of war never seen before in Gaul, Caesar says, open the gate",
+  "compared": {
+    "hash": "0ddea8eba6dbd6ba47a128c9e5c46d25104aebd3a38effc8a81228001b84ca30"
+  }
+}

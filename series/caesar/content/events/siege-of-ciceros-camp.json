@@ -1,0 +1,48 @@
+{
+  "title": "The Nervii besiege Quintus Cicero",
+  "facts": [
+    "cicero-besieged-by-the-nervii",
+    "slave-carries-the-letter",
+    "greek-letter-on-a-spear"
+  ],
+  "who": [
+    "quintus-cicero",
+    "nervii",
+    "atuatuci"
+  ],
+  "where": {
+    "place": "camp-of-quintus-cicero",
+    "sure": "stated",
+    "from": [
+      "cicero-besieged-by-the-nervii"
+    ]
+  },
+  "there": [
+    {
+      "who": "quintus-cicero",
+      "from": [
+        "cicero-besieged-by-the-nervii"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "54",
+      "to": "54",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "sabinus-and-cotta-die"
+  ],
+  "changes": [
+    {
+      "area": "nervii",
+      "holder": "gauls",
+      "kind": "ruled",
+      "facts": [
+        "cicero-besieged-by-the-nervii"
+      ]
+    }
+  ]
+}

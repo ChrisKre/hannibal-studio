@@ -27,7 +27,8 @@
 | 15 | [Germany in train minutes](#15-germany-in-train-minutes) | Datasets | M | Low | New, needs 2 |
 | 16 | [Can that be true?](#16-can-that-be-true) | New series | L | Medium | New, needs 1 |
 | 17 | [The drowned land](#17-the-drowned-land) | New series | L | Medium | New |
-| 18 | [Hannibal as an animated figure](#18-hannibal-as-an-animated-figure) | Animation | M | Medium | Tested, **on hold** since 30 Dec 2026 |
+| 18 | [Troops worked out man by man](#18-troops-worked-out-man-by-man) | Animation | M to L | Medium | **Tested** 30 Dec 2026, waits for the owner |
+| 19 | [Hannibal as an animated figure](#19-hannibal-as-an-animated-figure) | Animation | M | High | **Dropped** 30 Dec 2026 |
 
 ## Tested
 
@@ -66,13 +67,28 @@
 - **Still a guess:** that a large army with horses and elephants would sail as fast as Scipio's sixty ships; the day of loading; where Hannibal would have landed (Genoa here). The two maps compare sailing without a fight with a march full of fights: without them the model needs about two months at 20 km a day. The crossing of the Rhone and the pass are disputed.
 - **Repaired:** no coast folds over itself any more. The price: some places are drawn up to a day too far out in the first map, and Pisa a week in the second.
 
-### 18. Hannibal as an animated figure
+### 18. Troops worked out man by man
 
-On hold by the owner's word, 30 December 2026. Not to be taken up before he asks.
+![Above today's fight, below the trial, the same order](evidence/troops.jpg)
 
-- **In one sentence:** close shots of Hannibal as in a serious anime, for the moments when he weighs what to do.
-- **Everything else:** the [animation workshop](animation.md), with three films and the honest limits; the first, a 3D figure, the owner turned down.
-- **Reuse:** measured heights, the adventure scenes. **Effort:** M for one scene of 10 to 30 seconds. **Risk:** medium: only a face from the front is shown so far.
+- **In one sentence:** each man has his own weight, feet, opponent and fear, and the scene's order still says who breaks, when, and how many fall.
+- **Asked by the owner** on 30 December 2026 ([#820](https://github.com/ChrisKre/hannibal-studio/issues/820)): troops clump, are too static, fight monotonously, break physical law and are hard to keep together, on the campaign map and in battle.
+- **The cause found:** a fight is worked out by squares of four men (`src/scene/battle.ts`), and the men are hung on them afterwards (`src/scene/men.ts`, `src/web/troops.ts`). So men have no room of their own, legs swing by a formula and not by the ground, and a blow meets nobody.
+- **How the trial works:** five layers, in fixed steps from one number, so the same order gives the same fight. The captain (waits for those behind, wheels no faster than the outer file walks), the man (aims at where his place will be, looks ahead, limited force), the feet (stay where they are put), the blows (a giver and a taker; one shared front line that bends), fear (runs from man to man from the second the order names).
+- **Measured,** 576 men, 48 seconds, the same order through both:
+
+| | `main` | With the repair [#831](https://github.com/ChrisKre/hannibal-studio/pull/831), open | Trial |
+|---|---|---|---|
+| Pairs standing in one another, mean and worst | 16.4, 38 | 0.7, 4 | 0, 0 |
+| The standing foot slides, per metre | 84 cm | 55 cm | 2.6 cm |
+| Seconds of speeding up harder than legs can (8 m/s²), per man and minute | 0.98 | 1.35 | 0.05 |
+
+- **On the campaign map,** over the Col Clapier on measured heights: 6.2 pairs in one another (worst 34) against none, the foot slides 54 cm against 1 cm; with #831 it is 6.2 pairs and 52 cm. How many walk abreast follows from the slope, so the army stretches at a steep place and takes longer.
+- **The order holds:** in seven settings (three versions, drill, fury and pauses at their ends) the same units broke and the same number fell in the line. Men killed in the flight come on top and must be tied to the order.
+- **Unproven:** horse in a fight, elephants, landings, ramparts, fights on slopes, the real film picture. How wide the path was, and marching in step, are guesses. How far the lines stepped apart to rest is disputed: [Sabin](https://www.Gwern.net/doc/history/2000-sabin.pdf) for long stand-offs, [Devereaux](https://acoup.blog/2025/12/18/intermission-battle-pulses/) against; it is a dial.
+- **Rests on:** [looking ahead by the time to a collision](https://arxiv.org/pdf/1412.1082), [keeping units together in games](https://gamedeveloper.com/programming/implementing-coordinated-movement).
+- **Touches a decision:** "Where the unit stands and how many blocks fall stays" ([battles](../decisions.md#battles)) would come from the order, no longer from the squares. The repairs of [#800](https://github.com/ChrisKre/hannibal-studio/issues/800) are the quick gain and come first.
+- **Effort:** a guess: M for fights of foot, M for columns, more for each other kind of troops. **Risk:** medium. **Licence:** our own code; heights Terrain Tiles, free with credits.
 
 ## New
 
@@ -102,7 +118,7 @@ On hold by the owner's word, 30 December 2026. Not to be taken up before he asks
 - **In one sentence:** Hannibal shows his men the plain of the Po from the pass; we work out from which passes it can be seen.
 - **Why:** a famous scene, tested in front of the viewer.
 - **Reuse:** the code of idea 1, heights, the facts `goldsworthy-view-uncertain` and `livy-hannibal-looks-back-at-italy`.
-- **Effort:** S. **Risk:** medium: scholars use this argument already, so read them first. **First reckoning:** from near the Col Clapier the plain can be seen ([found on the way](animation.md#where-it-could-serve)); the other passes are not reckoned.
+- **Effort:** S. **Risk:** medium: scholars use this argument already, so read them first. **First reckoning** (one quick look at 30 m, not checked again): in clear air the plain, more than 25 km away, can be seen from standing height at points 160 to 380 m from the saddle of the Col Clapier. Hoyos says no pass an army could use has such a view (fact `hoyos-no-pass-shows-the-plain`). The other passes are not reckoned.
 
 ### 8. Draw only what is expensive once
 
@@ -182,3 +198,17 @@ Dropped by the owner on 30 December 2026, after the clip. No reason given.
 - **Unproven:** whether it is good to listen to. An agent made it and measured it, and cannot hear it. 266 of the 384 events have no place yet and only tick.
 - **Effort:** S. **Risk:** high: it may be a toy. **Licence:** every tone is made by our code.
 
+### 19. Hannibal as an animated figure
+
+Dropped by the owner on 30 December 2026, after the films: "This animation is not good. I think we won't follow this approach." He had asked how close scripts and data come to Disney or a real anime (issue [#817](https://github.com/ChrisKre/hannibal-studio/issues/817)). This says nothing about the [adventure scenes](../features/adventure-scenes/README.md), which are made another way.
+
+![First try, a 3D figure](evidence/animation-anime.jpg)
+![Second try, drawn line by line](evidence/animation-drawn.jpg)
+
+- **In one sentence:** figures drawn and moved by code alone, without a picture tool, a video model or a bought model.
+- **What was made:** a 3D figure with ink lines (the owner: "awful"), a close shot of a face drawn line by line, and a sculpted head that sneezes, in the manner of a feature film.
+- **What the test showed:** code manages a face from the front, light, weather and hair in the wind. It does not manage walking, fighting, hands or turning; every new angle or person is hours of work.
+- **The owner's doubts, never answered:** do the characters stay the same, is it a style break, and would such a scene add something to the whole video?
+- **For the next prototype:** first show what it adds to a real scene of a film, and judge it at full size beside the target.
+- **Not tried:** Google's video model; the account had no credit. **Cost:** nothing was spent.
+- **The code** is deleted; it stands in git at commit `7ea0fd29`, under `scratch/lab/animation/`.

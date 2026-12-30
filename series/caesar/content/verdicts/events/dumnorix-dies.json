@@ -1,0 +1,8 @@
+{
+  "event": "dumnorix-dies",
+  "hash": "e4b656c3b9d3f1515983dfaa351af555fe9f361acf9bb52cc1c166295cf3f4b9",
+  "verdict": "supported",
+  "reason": "5.7.6-9 tells order and killing; year guessed, uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

@@ -1,0 +1,58 @@
+{
+  "title": "The battle on the Sabis",
+  "facts": [
+    "nervii-break-out-of-the-wood",
+    "caesar-takes-a-shield",
+    "labienus-sends-back-the-tenth",
+    "nervii-say-500-are-left",
+    "goldsworthy-nervii-losses-too-high",
+    "landmark-sabis-is-the-sambre",
+    "nervii-surrender"
+  ],
+  "who": [
+    "caesar",
+    "labienus",
+    "nervii"
+  ],
+  "where": {
+    "place": "sabis-battlefield",
+    "sure": "stated",
+    "from": [
+      "nervii-break-out-of-the-wood"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "caesar-takes-a-shield"
+      ]
+    },
+    {
+      "who": "labienus",
+      "from": [
+        "labienus-sends-back-the-tenth"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "57",
+      "to": "57",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "ambiani-give-in"
+  ],
+  "changes": [
+    {
+      "area": "nervii",
+      "holder": "rome",
+      "kind": "ruled",
+      "facts": [
+        "nervii-surrender"
+      ]
+    }
+  ]
+}
