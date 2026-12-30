@@ -1,8 +1,12 @@
 # Beat Sheet: Warum heißt dein Ort so?
 
-**Version 2, 30. Dezember 2026. Von Chris freigegeben, mit dem Brief von 1937 am Anfang.** Danach nur an die geprüften Fakten angepasst. Written in German, as every beat sheet is ([dramaturg](../../../docs/design/roles/dramaturg.md)). It is a readable draft, not yet the studio's beat sheet file. Its 70 facts are in [content/facts](../content/facts), each compared with its passage and judged by the fact-verifier. Background and sources: [outline](outline.md).
+**Version 3, 30. Dezember 2026. Von Chris freigegeben:** Version 2 mit dem Brief von 1937 am Anfang, danach drei Änderungen nach dem [Erzählmuster der Kartenfilme](https://claude.ai/artifact/4qS7EwHuH2vpzaK5yyH1pP). Written in German, as every beat sheet is ([dramaturg](../../../docs/design/roles/dramaturg.md)). It is a readable draft, not yet the studio's beat sheet file. Its 70 facts are in [content/facts](../content/facts), each compared with its passage and judged by the fact-verifier. Background and sources: [outline](outline.md).
 
-**Neu gegenüber Version 1:** 26 statt 9 Minuten, weil die Filme der Reihe 20 bis 40 Minuten lang sein sollen. Dazu gekommen sind die Szenen 5, 8, 9, 10 und 11.
+**Neu gegenüber Version 2:**
+
+1. **Der Gegenspieler heißt von Anfang an Emil Stürtz.** So trifft die Pointe mit Sturtzimil in Szene 8.
+2. **Eine Frage trägt den Film:** „Was ist an zwei Buchstaben so gefährlich?“ Sie steht in Szene 1, kommt nach den Szenen 3 und 5 wieder, und Szene 7 beantwortet sie.
+3. **Szene 6 zeigt drei Endungen statt fünf.** -leben und -fehn fallen weg. Die Zeit bekommen die Szenen 2 und 3. Der Film bleibt 26 Minuten lang.
 
 ## Trägt die Idee 20 Minuten?
 
@@ -12,30 +16,33 @@
 
 ## Der Film
 
-- **Form:** Spurensuche. Zwei Buchstaben, und jede Antwort öffnet die nächste Frage.
+- **Form:** Spurensuche. Der Erzähler sucht mit dem Zuschauer.
+- **Die eine Frage:** Was ist an zwei Buchstaben so gefährlich?
 - **Was auf dem Spiel steht:** ob die Namen bleiben. Sie sind in vielen Orten das Letzte, was man von einer verschwundenen Sprache noch sieht.
-- **Was der Zuschauer früher weiß:** dass 1937 jemand diese Namen loswerden will. Warum, versteht er erst in Szene 7.
+- **Was der Zuschauer früher weiß:** dass 1937 ein Mann namens Stürtz diese Namen loswerden will. Warum, versteht er erst in Szene 7.
 - **Bild:** Ortsschilder bei Nacht, dein gewählter Stil. Bewegungen aus der [Testseite](https://claude.ai/artifact/KAtrgbXT9ReqgCV3deAmnG): 1, 2, 3, 5 und 6, noch nicht von dir gewählt.
 
 ## Die Beats
 
 Verbindung: **aber** heißt Hindernis, **also** heißt Folge, **dann** heißt nur danach. Belegt durch: **Z** gezählt, **L** Lietz 2004, **W** Wenzel 2015 und 2019, **A** Nationalatlas 2023, **N** Seiten von Bundesregierung und planet wissen, **S** das Historische Ortsverzeichnis von Sachsen (Iwanski), **K** Kalesse 2006 über Nowawes, alle im Original gelesen. **Offen** heißt ohne Beleg.
 
-### Teil 1: Die Kante (9 Minuten)
+### Teil 1: Die Kante (10:45 Minuten)
 
 | | Was passiert | Was man sieht | Beleg |
 |---|---|---|---|
-| **1. Die Meldung** (1:30) | 1937 sollen in Brandenburg wendische Ortsnamen nach und nach verschwinden. Es soll geheim bleiben | Dunkles Land. Ein Schild nach dem anderen flackert | L, S. 51 bis 53 |
+| **1. Die Meldung** (1:30) | 14. Juni 1937. Emil Stürtz, Gauleiter und Oberpräsident in Brandenburg, schreibt einen geheimen Brief: Die wendischen Ortsnamen sollen nach und nach verschwinden | Sein Name auf dem Brief. Dann dunkles Land, ein Schild nach dem anderen flackert | L, S. 51 bis 53 |
 | | **Also** müssen die Landräte Listen schreiben | Der Kreis Osthavelland wird hell | L, S. 51 und 52 |
-| | **Aber** aus Osthavelland kommt die Antwort: Die Namen enden auf „ow“, sie sind wohl slawisch, eine Änderung sei nicht nötig | Bötzow, Karpzow und Kartzow leuchten. Sie stehen in seinem Brief vom 10. August 1937. Als vierten druckt Lietz „Zeestrow“, wohl Zeestow, das bleibt **offen** | L, S. 54 und 74 |
-| | *Haken:* Was ist an zwei Buchstaben so gefährlich? | Nur „-ow“ bleibt stehen | Frage |
-| **2. Das Licht geht an** (2:00) | Heute: 89.330 Orte in Deutschland | Alle als Staub | Z |
+| | **Aber** der Landrat von Osthavelland antwortet: Die Namen enden auf „ow“, sie sind wohl slawisch, eine Änderung sei nicht nötig | Bötzow, Karpzow und Kartzow leuchten. Sie stehen in seinem Brief vom 10. August 1937. Als vierten druckt Lietz „Zeestrow“, wohl Zeestow, das bleibt **offen** | L, S. 54 und 74 |
+| | ***Die Frage:*** Was ist an zwei Buchstaben so gefährlich? | Nur „-ow“ bleibt stehen | Frage |
+| **2. Das Licht geht an** (3:00) | Heute: 89.330 Orte in Deutschland, von der Großstadt bis zum Weiler | Alle als Staub | Z |
 | | **Dann** leuchten alle auf, die auf -ow oder -itz enden, gut 3.000 | Schilder gehen in Gruppen an | Z, zweimal |
-| | **Aber** sie hören auf, mitten im Land. 95 % liegen östlich des 11. Längengrads | Die Kante zieht sich selbst | Z, zweimal; die gezeichnete Kante nur einmal |
+| | **Aber** sie hören auf, mitten im Land. Niemand hat eine Grenze eingezeichnet, und man sieht trotzdem eine | Die Kante zieht sich selbst | Z, zweimal; die gezeichnete Kante nur einmal |
+| | **Aber** vielleicht gibt es im Osten einfach mehr Orte? **Also** die Probe am 11. Längengrad: Östlich liegt knapp die Hälfte aller Orte, aber von den -ow und -itz sind es 95 von 100 | Ein Strich. Erst wiegen alle Orte, dann nur die leuchtenden | Z, zweimal |
 | | *Haken:* Wer hat hier eine Grenze gezogen? | Die Kante steht allein da | Frage |
-| **3. Die Falschen** (1:30) | **Aber** im Westen leuchten auch welche: Ihlow in Ostfriesland, Titz, Bitz, Schlitz | Sie melden sich mit Namen | Z |
-| | **Also** reicht die Endung allein nicht. Ihlow soll vom Eibenwald kommen. Zwei andere Ihlow liegen in Brandenburg | Ein Ihlow geht aus, zwei bleiben an | Z; Bedeutung **offen** |
-| | *Haken:* Und die übrigen dreitausend? | Zurück auf das ganze Land | Frage |
+| **3. Die Falschen** (2:15) | **Aber** im Westen leuchten auch welche, 144. Einige liegen gleich neben dem Strich | Sie blinken auf | Z |
+| | Andere stehen weit draußen, ganz für sich: Ihlow in Ostfriesland, Titz, Bitz, Schlitz. Haben wir uns geirrt? | Sie melden sich mit Namen | Z |
+| | Ihlow gibt es dreimal, zwei liegen in Brandenburg. Dieselben Buchstaben können einen anderen Grund haben. **Also** ist eine Endung kein Beweis, sondern eine Spur | Das Ihlow im Westen wird blass, zwei bleiben hell | Z; woher das westliche Ihlow seinen Namen hat, ist **offen** und wird nicht behauptet |
+| | ***Die Frage kehrt wieder:*** Dreitausend Spuren auf einer Seite, und 1937 will Stürtz solche Namen in seiner Provinz tilgen. Was ist an zwei Buchstaben so gefährlich? | Zurück auf das ganze Land. Stürtz’ Name leuchtet kurz auf | L, S. 51; Frage |
 | **4. Was die Buchstaben sagen** (2:15) | -itz geht oft auf „die Leute des …“ zurück, -ow oft auf einen Besitzer | Zwei Schilder drehen sich um, dahinter der alte Name | W 2015, S. 398, und W 2019, S. 328, für das altsorbische Gebiet; für den Norden **offen** |
 | | **Aber** schon ein Name wird zum Rätsel. Bobritz bei Eilenburg: ein Platz mit Bibern? Oder die Leute von einem Mann, der Bobr hieß? | Ein Schild mit zwei Rückseiten | W, S. 397. Umstritten, Wenzel neigt zu den Leuten des Bobr |
 | | Und -itz sitzt meist im Süden, -ow im Norden. Manches -au im Osten lautete früher auf -ow. In Sachsen stehen heute 208 -au gegen 44 -ow. Ob das auch für Zwickau gilt, ist **offen** | -itz wird orange, Zwickau und Glauchau glimmen blass | Z, zweimal; A; für Zwickau und als Grund für das Nord-Süd-Bild **offen** |
@@ -43,17 +50,16 @@ Verbindung: **aber** heißt Hindernis, **also** heißt Folge, **dann** heißt nu
 | **5. Der Saum** (1:45) | In der zweiten Hälfte des ersten Jahrtausends wandern Slawen ein. Seit etwa dem 8. Jahrhundert liegt an Elbe und Saale eine Sprachgrenze | Beide Flüsse leuchten auf und folgen der Kante streckenweise | W, S. 406; A |
 | | **Aber** sie ist keine Mauer. Dörfer beider Sprachen liegen nebeneinander | Nah am Wendland: helle und dunkle Orte gemischt | A; Z |
 | | **Dann** kommt im 10. Jahrhundert die deutsche Herrschaft, belegt für die Gegend um Eilenburg. Über Jahrhunderte verschwindet die Sprache fast ganz | Die Stimmen werden leiser, die Schilder nicht | W, S. 410; A |
-| | *Haken:* Hat denn nur der Osten solche Spuren? | Der Westen ist noch dunkel | Frage |
+| | ***Die Frage kehrt wieder,*** jetzt schärfer: Die Sprache ist fast weg, nur die Namen sind noch da. Was kann an ihnen 1937 noch gefährlich sein? | Der Brief liegt wieder im Bild | L, S. 51; Frage |
+| | *Haken:* Und hat denn nur der Osten solche Spuren? | Der Westen ist noch dunkel | Frage |
 
-### Teil 2: Das ganze Land ist beschriftet (4 Minuten)
+### Teil 2: Das ganze Land ist beschriftet (2:15 Minuten)
 
 | | Was passiert | Was man sieht | Beleg |
 |---|---|---|---|
-| **6. Schicht für Schicht** (4:00) | Seit etwa dem 4. Jahrhundert: -ingen im Südwesten, in Bayern -ing | Der Süden geht an, 95 % der -ing liegen in Bayern | A; Z einmal |
-| | **Dann** -leben: fruchtbarer Boden um Magdeburg und in Thüringen | Ein heller Fleck mitten im Land | A; Z einmal |
+| **6. Schicht für Schicht** (2:15) | Seit etwa dem 4. Jahrhundert: -ingen im Südwesten, in Bayern -ing | Der Süden geht an, 95 % der -ing liegen in Bayern | A; Z einmal |
 | | **Dann** wird Wald gerodet: -rode, -rath, -rade. Dasselbe Wort, drei Gegenden | Drei Gruppen in einer Farbe | A; Z einmal |
 | | Oben im Norden -by, dänisch für Hof oder kleines Dorf | 74 Schilder, fast alle in Schleswig-Holstein | A; Z einmal |
-| | Und zuletzt -fehn, wo Moor trockengelegt wurde. Die meisten sind erst aus dem 19. Jahrhundert | 38 Schilder, alle in Niedersachsen | A; Z einmal |
 | | **Aber** Vorsicht: Früher las man die Endungen als Stämme, -ingen für Alemannen, -heim für Franken. Das lehnt die Forschung heute ab | Die Stammesnamen erscheinen und verblassen | A |
 | | *Haken:* Ein Land aus lauter Schichten. Was, wenn jemand nur eine davon behalten will? | Alle Farben zugleich, dann wird es dunkler | Frage |
 
@@ -61,7 +67,7 @@ Verbindung: **aber** heißt Hindernis, **also** heißt Folge, **dann** heißt nu
 
 | | Was passiert | Was man sieht | Beleg |
 |---|---|---|---|
-| **7. Die Schilder gehen aus** (2:15) | **Jetzt** versteht man den Brief vom Anfang: Die Namen passen nicht zum Bild vom „urgermanischen Boden“ | Die Grenzen des Reichs von 1937 erscheinen | L, S. 47 |
+| **7. Die Schilder gehen aus** (2:15) | ***Die Antwort:*** Der Osten soll „urgermanischer Boden“ sein. Zwei Buchstaben auf einem Ortsschild sagen, dass vorher andere da waren | Der Brief von Stürtz, dann die Grenzen des Reichs von 1937 | L, S. 47; S. Dass die Namen deshalb „gefährlich“ sind, ist unsere Deutung |
 | | **Also** werden Tausende geändert, etwa 3.000 in Ostpreußen, etwa 1.800 Orte in Schlesien | Im Osten geht das Licht aus | L, S. 48 |
 | | **Aber** im Gebiet der späteren DDR sind es nur 146 | Wenige Schilder erlöschen | L, S. 49. Für das heutige Sachsen nennt S rund 100, L 79 in etwas anderen Grenzen; beide Zahlen werden genannt oder keine |
 | | *Haken:* Wie tauft man ein Dorf um? | Nah an ein einzelnes Schild | Frage |
@@ -69,7 +75,7 @@ Verbindung: **aber** heißt Hindernis, **also** heißt Folge, **dann** heißt nu
 | | Byhleguhre wird Geroburg, nach dem Markgrafen, der die Wenden besiegte. Nach dem Krieg heißt es wieder Byhleguhre, ohne dass es je amtlich beschlossen wurde | Ein Schild, das den Sieger trägt | L, S. 59 und 62 |
 | | Nowawes, tschechisch für neues Dorf, wird Babelsberg | Ein Schild wird überklebt | L, S. 59; K, S. 67 |
 | | **Aber** Babelsberg ist selbst slawisch und heißt so viel wie Biberberg | Hinter dem neuen Namen steht wieder ein alter | L, S. 59 |
-| | Und der Gauleiter, der in Brandenburg am eifrigsten umbenennt, Emil Stürtz? Er soll selbst einmal Sturtzimil geheißen haben | Ein Name auf einem Aktendeckel wird kürzer | L, S. 51, nach Klee 2003. Nur diese Quelle, wird so gesagt |
+| | Und Emil Stürtz, der den Brief schrieb, einer der eifrigsten Umbenenner? Er soll selbst einmal Sturtzimil geheißen haben | Der Name vom Brief aus Szene 1 wird wieder länger | L, S. 51, nach Klee 2003. Nur diese Quelle, wird so gesagt |
 | | *Haken:* Hat denn niemand Nein gesagt? | Thüringen bleibt hell | Frage |
 | **9. Die stillen Bremser** (2:00) | In Thüringen wird kein Name geändert. Ein Archivdirektor und ein Landrat verhindern es mit Gutachten und Berichten | Ein ganzes Land bleibt an | L, S. 49 und 55 |
 | | Bei Delitzsch werden Güntheritz und Rackwitz am 1. April 1939 zu Güntersmark. Nach Protest ist der Name am 10. Mai wieder weg | Zwei Schilder gehen aus und wieder an | L, S. 55, 60 und 75 |
@@ -96,7 +102,7 @@ Verbindung: **aber** heißt Hindernis, **also** heißt Folge, **dann** heißt nu
 
 ## Warum diese Reihenfolge
 
-- **Der Brief am Anfang** gibt der Karte sofort eine Gefahr. Der Film beginnt mit Menschen und nicht mit Statistik.
+- **Der Brief am Anfang** gibt der Karte sofort eine Gefahr. Der Film beginnt mit zwei Männern, die sich widersprechen, und nicht mit Statistik.
 - **Die Ausnahmen kommen vor der Erklärung.** So glaubt man der Karte, weil sie ihre Fehler selbst zeigt.
 - **Die anderen Endungen stehen in der Mitte,** nicht am Ende. Sie holen den Westen und Süden dazu und zeigen, was 1937 verloren gehen soll: ein Land aus Schichten.
 - **Der Biber kommt zweimal:** in Szene 4 als Rätsel, in Szene 8 als Pointe.
