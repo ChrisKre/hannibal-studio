@@ -8,7 +8,7 @@ The owner wanted the block style revisited: "I want to revisit the block style. 
 | **Each kind of troops has an outline of its own** | Horse, elephants and foot can be told apart without reading the sign |
 | **A pale slope at the front of the front row shows which way a unit looks** | Before, only the sign hinted at it |
 
-What stays: the colours of the sides, the signs and what they mean, the front row that carries them, one position for each block. The campaign map keeps its small blocks, each for 1,000 men. Films with small men are not touched: their units and fights are worked out as before.
+What stays: the colours of the sides, the signs and what they mean, the front row that carries them, one position for each block. The campaign map keeps its small blocks, each for 1,000 men. Films with small men are not touched: their units and fights are worked out as before. Small men stay the default for Hannibal and Caesar; the owner on this: "We only explore for now" (31 December).
 
 Ours, not the owner's: the exact sizes, that heavy horse grew beside foot and elephants beside horse, that a legion shows its sign on every block while it stands, and how light a fallen block is.
 
