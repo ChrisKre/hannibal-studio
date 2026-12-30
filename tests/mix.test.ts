@@ -95,6 +95,10 @@ test("Speech: a beat splits into its sentences at its longest pauses; mid-word s
   assert.equal(midWord(active, 0.35), true, "inside the first word");
   assert.equal(midWord(active, 0.53), false, "in the gap between two words");
   assert.equal(midWord(active, ends[0]! + 0.15), false, "between two sentences");
+  // A pause at a comma longer than the one at the full stop: the letters say which of the two ends the sentence.
+  const comma = join32(sine(1, -12, 200), new Float32Array(R * 0.3), sine(3, -12, 200), new Float32Array(R * 0.2), sine(4, -12, 200));
+  assert.ok(Math.abs(splitSentences(speaking(comma, R), 0, 8.5, 2)[0]![1] - 1) < 0.03, "the longest pause alone");
+  assert.ok(Math.abs(splitSentences(speaking(comma, R), 0, 8.5, 2, [40, 40])[0]![1] - 4.3) < 0.03, "with the letters");
   // Asked for more sentences than there are pauses: as many as the pauses allow.
   assert.equal(splitSentences(speaking(sine(1, -12, 200), R), 0, 1, 3).length, 1);
 });

@@ -54,7 +54,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - **There is one look, the block style:** a dark, serious 3D ground seen from high above, without a tilted camera, finished with thin ink lines and soft depth. Rules and numbers: [style guide](style.md), `data/block-style.json`. [26 Dec][26b] [26 Dec][26h] [25 Dec][25b]
 - **The series of data-driven map explainers has no fixed look:** the video idea comes first, then its map, from the [six styles tried](design/map-styles.md) or a new one. The block style is Hannibal's. [30 Dec][30b]
 - **The episode on place names is told with road signs at night:** a dark country in which each place in -ow or -itz glows as a yellow place sign. [30 Dec][30c]
-- Every picture is drawn with the kit in `scratch/blocks/`. Pages about looks that are out are deleted; the one exception is the page of old elements, which nobody takes as a model. [26 Dec][26e] [27 Dec][27a]
+- Every picture is drawn with the kit in `scratch/blocks/`. Pages about looks that are out are deleted, the page of old elements too. [26 Dec][26e] [30 Dec](decisions/2026-12-30-everything-legacy-goes.md)
 - **One empire has one colour everywhere:** Carthage dark green, Rome red, Saguntum violet. [8 Dec][8j] [26 Dec][26b]
 - A block means troops, a round piece means one person, a portrait square means a main character. Hannibal rides with eight small guards, four on wide maps; the guard is a guess and marked as one. There are no standards, but for the commander's banner on the campaign map. [26 Dec][26b] [27 Dec][27b] [29 Dec][29a]
 - The light follows the hour that the story names; without a source for the hour it is marked as a guess. [7 Dec][7f]
@@ -168,7 +168,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Small pull requests merge themselves when the check passes, big ones wait for the owner, and nobody pushes to `main`, which GitHub protects. [6 Dec][6a] [26 Dec][26f]
 - The repository is public and is the source of truth. [26 Dec][26f] [6 Dec][6a]
 - One assistant with skills; only independent checks are separate agents. A skill is written after its work was done once by hand. [5 Dec][5a] [7 Dec][7g]
-- **The scheduled runs take their instructions from [one page](routines.md#every-run);** the tasks themselves only point there. They cover every series, as far as its books can be reached, and run in the Hannibal project, where the books are. [30 Dec](decisions/2026-12-30-routines-from-one-page.md)
+- **The scheduled runs take their instructions from [one page](routines.md#every-run);** the tasks themselves only point there. They cover every series, as far as its books can be reached, and only Read and Verify run in the Hannibal project, where the books are. [30 Dec](decisions/2026-12-30-routines-from-one-page.md)
 - Product owner is off until the owner says otherwise. Showrunner and Dramaturg run on Saturdays. [26 Dec][26f] [22 Dec][22a]
 - Each feature gets one folder in `docs/features/`: what is true, the formats, what is open, and the evidence. [27 Dec][27d]
 - The owner has about 8 hours a week. His time goes to taste and truth. [5 Dec][5c] [15 Dec][15c]

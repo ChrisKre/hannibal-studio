@@ -17,7 +17,7 @@ const STAND: Record<string, Stand<any>> = {
 
 /** Adds everything of theirs that stands at this second, in the collection's order. */
 export function standKits(out: Camps, effects: Record<string, unknown[]>, ground: Omit<Ground, "i">): void {
-  for (const { list } of KITS) if (STAND[list]) (effects[list] ?? []).forEach((now, i) => STAND[list]!(out, now, { ...ground, i }));
+  for (const { list } of KITS) if (STAND[list]) (effects[list] ?? []).forEach((now, i, all) => STAND[list]!(out, now, { ...ground, i, all }));
 }
 
 /** Adds a group's mark that is no troops, where its element is in the collection; says whether it is. */

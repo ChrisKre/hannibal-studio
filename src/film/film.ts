@@ -2,7 +2,7 @@
  * `npm run film -- SCRIPT [--from S] [--to S] [--size 3840x2160] [--fps 30] [--workers N] [--chunk FRAMES] [--out FILE]`
  *      the film of a script: its scenes cut by their `on_screen` spans (src/film/cut.ts), every frame drawn in headless
  *      Chrome (GPU off) and sent out as a Blob of raw pixels, encoded chunk by chunk with fixed encoder threads, joined
- *      into one mp4 in renders/films/. Silent: voice and music come with the release master (#327).
+ *      into one mp4 in renders/films/. Silent: `npm run master` (src/film/master.ts) adds the cards, the voice and the music.
  *      `--card` draws with the machine's graphics card, many times faster (docs/decisions.md, 28 Dec 2026). Now and then
  *      a pixel then differs by one step of 255, so the same film may get another checksum.
  * `npm run film -- cards EPISODE [CARD…] [same options]`
@@ -230,6 +230,19 @@ export function scriptCut(root: string, script: string): { ids: string[]; scenes
   return { ids: mine.map((x) => x.id), scenes: mine.map((x) => x.s.file), shots, seconds };
 }
 
+/** Refuses frames that cannot be drawn: a stage that is not built, somebody standing where nobody can. */
+export function canDraw(root: string, ids: string[], scenes: SceneFile[], chunks: Chunk[], fps: number): void {
+  const used = new Set(chunks.map((c) => c.scene));
+  for (const s of new Set(scenes.filter((_, i) => used.has(ids[i]!)).map((x) => x.stage))) needsStage(root, s);
+  for (const id of used) {
+    const spans = chunks.filter((c) => c.scene === id).map((c) => [c.first / fps, (c.first + c.count) / fps] as const);
+    needsRoom(root, id, loadScene(root, id), spans.flatMap(([a, b]) => Array.from({ length: Math.max(1, Math.ceil(b - a)) }, (_, i) => a + i)));
+  }
+}
+export function needsStage(root: string, s: string): void {
+  if (!existsSync(join(root, "data", "cache", "map", s, "stage.json"))) throw new Error(`stage ${s} is not built. Run: npm run map -- build ${s}`);
+}
+
 /** The machine a render ran on, for the report. */
 export function machine(): Record<string, string | number> {
   let chrome = "";
@@ -247,7 +260,8 @@ export function machine(): Record<string, string | number> {
   return { cpu: cpus()[0]?.model ?? "unknown", cores: cpus().length, memory_gb: Math.round(totalmem() / 2 ** 30), chrome, ffmpeg, node: process.version, platform: process.platform };
 }
 
-const option = (rest: string[], name: string): string | undefined => {
+/** Takes `--name VALUE` out of the arguments. */
+export const option = (rest: string[], name: string): string | undefined => {
   const i = rest.indexOf(name);
   if (i < 0) return undefined;
   const v = rest[i + 1];
@@ -292,7 +306,7 @@ export async function film(root: string, args: string[]): Promise<number> {
       const ep = read(episode);
       const cards = cardsOf(ep, nextEpisode(ep, all), { takes: only.length > 0 }).filter((c) => !only.length || only.includes(c.id));
       if (!cards.length) throw new Error(`no card ${only.join(", ")}; the cards are: ${cardsOf(ep, null, { takes: true }).map((c) => c.id).join(", ")}`);
-      if (!existsSync(join(root, "data", "cache", "map", cards[0]!.stage, "stage.json"))) throw new Error(`stage ${cards[0]!.stage} is not built. Run: npm run map -- build ${cards[0]!.stage}`);
+      needsStage(root, cards[0]!.stage);
       for (const c of cards) {
         const n = frameCount(c.seconds, fps);
         const jobs: Job[] = [];
@@ -307,13 +321,8 @@ export async function film(root: string, args: string[]): Promise<number> {
     const first = from === undefined ? 0 : Math.round(Number(from) * fps);
     const last = to === undefined ? frameCount(seconds, fps) : Math.min(frameCount(seconds, fps), Math.round(Number(to) * fps));
     const chunks: Chunk[] = chunksOf(shots, fps, chunk, first, last);
-    const used = new Set(chunks.map((c) => c.scene));
-    for (const s of new Set(scenes.filter((_, i) => used.has(ids[i]!)).map((x) => x.stage))) if (!existsSync(join(root, "data", "cache", "map", s, "stage.json"))) throw new Error(`stage ${s} is not built. Run: npm run map -- build ${s}`);
-    for (const id of used) {
-      const spans = chunks.filter((c) => c.scene === id).map((c) => [c.first / fps, (c.first + c.count) / fps] as const);
-      needsRoom(root, id, loadScene(root, id), spans.flatMap(([a, b]) => Array.from({ length: Math.max(1, Math.ceil(b - a)) }, (_, i) => a + i)));
-    }
-    // A film made of draft scenes says so on every frame (#15); the release check (#327) adds the facts.
+    canDraw(root, ids, scenes, chunks, fps);
+    // A film made of draft scenes says so on every frame (#15); `npm run master -- EPISODE --upload` checks the rest.
     o.mark = scenes.some((s) => s.status === "draft") ? "DRAFT" : undefined;
     const tag = from !== undefined || to !== undefined ? `-${(first / fps).toFixed(1)}-${(last / fps).toFixed(1)}` : "";
     const out = outArg ? join(root, outArg) : join(outDir, `${sub}${tag}-${o.h}p.mp4`);

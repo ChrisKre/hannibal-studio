@@ -138,7 +138,10 @@ HANNIBAL_ROOT=/tmp/javelins node scratch/javelins/stills.ts OUT [NAME…]
 |---|---|---|
 | [volley-slope.jpg](volley-slope.jpg) | `hang`, second 4.8 | The Roman volley in the air |
 | [volley-three.jpg](volley-three.jpg) | `hang`, second 6; `wagen`, second 10; `rhone`, second 8 | It strikes the closed line; javelins from the wagons by night; from the rampart onto boats |
+| [volley-shields.jpg](volley-shields.jpg) | `schilde`, seconds 7, 9, 12 and 18, cut out and twice as large | Shields nailed together, the first thrown away, all lying before the line, the fight over them |
 
 **Pictures without a volley did not change.** Seventeen stills drawn with the code before and after are the same to the byte: five of Hannibal's scene `rhone-am-fluss` (seconds 20, 60, 100, 140, 170), eight of `scratch/people-and-wagons` and four of `scratch/rampart`.
 
-**What it costs:** the plan of a picture with 110 javelins in a battle of 8 units takes about 22 ms instead of 13 while the camera moves (Node, this machine, without the drawing).
+**Nor did they with pinned shields** ([#823](https://github.com/ChrisKre/hannibal-studio/issues/823)). Twenty-five stills with the code before and after are the same to the byte: five of Hannibal's scene `rhone-am-fluss` (the same seconds), eighteen of `scratch/people-and-wagons`, and `hang` and `nah` above, whose volleys pin nothing.
+
+**What it costs:** the plan of a picture with 110 javelins in a battle of 8 units takes about 22 ms instead of 13 while the camera moves (Node, this machine, without the drawing). With 130 that pin shields it takes about 30 ms, also long after they lie there.

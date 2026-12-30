@@ -204,11 +204,36 @@ export function speaking(voice: Float32Array, rate: number): Uint8Array {
 /** The sentences of a text: split after . ! ? and before the next word. */
 export const sentencesOf = (text: string) => text.split(/(?<=[.!?…])\s+(?=\S)/).map((s) => s.trim()).filter(Boolean);
 
+/** How many seconds from its reckoned place a pause may lie for each second it is long. */
+const PAUSE_WEIGHT = 5;
+/** Without a pause within about this many seconds, a sentence ends at its reckoned place. */
+const NO_PAUSE = 1;
+/** The pauses, in order, that fit best as the ends of sentences this many letters long: near their reckoned place, and long. */
+function likeliest(gaps: { from: number; to: number }[], letters: number[], first: number, last: number): { from: number; to: number }[] {
+  const all = letters.reduce((n, x) => n + x, 0);
+  // In seconds; the reckoned places stand among the pauses, as pauses of no length.
+  let sum = 0;
+  const places = letters.slice(0, -1).map((n) => Math.round(first + ((last - first) * (sum += n)) / all));
+  gaps = [...gaps, ...places.map((p) => ({ from: p, to: p }))].sort((x, y) => x.from - y.from);
+  // best[g]: the cheapest choice for the sentences so far whose last pause is gaps[g].
+  let best: { cost: number; cuts: { from: number; to: number }[] }[] = [];
+  for (const [k, at] of places.entries()) {
+    let before = k ? { cost: Infinity, cuts: [] as typeof gaps } : { cost: 0, cuts: [] as typeof gaps };
+    best = gaps.map((g, i) => {
+      if (k && i && best[i - 1]!.cost < before.cost) before = best[i - 1]!;
+      return { cost: before.cost + (g.to > g.from ? (Math.abs((g.from + g.to) / 2 - at) - PAUSE_WEIGHT * (g.to - g.from)) * FRAME : NO_PAUSE + Math.abs(g.from - at) * FRAME), cuts: [...before.cuts, g] };
+    });
+  }
+  return best.length ? best.reduce((x, y) => (y.cost < x.cost ? y : x)).cuts : [];
+}
+
 /**
  * A clip of speech split into its sentences: the `count - 1` longest pauses inside it (at least 80 ms) are where one
  * sentence ends and the next begins. Each sentence runs from its first spoken frame to its last; seconds of the stem.
+ * With the sentences' `letters` a pause also has to lie where their share of the letters puts it: a pause at a comma can
+ * be longer than the one at a full stop.
  */
-export function splitSentences(active: Uint8Array, start: number, end: number, count: number): [number, number][] {
+export function splitSentences(active: Uint8Array, start: number, end: number, count: number, letters?: number[]): [number, number][] {
   const a = Math.max(0, Math.floor(start / FRAME)), z = Math.min(active.length, Math.ceil(end / FRAME));
   const gaps: { from: number; to: number }[] = [];
   let first = -1, last = -1;
@@ -219,7 +244,7 @@ export function splitSentences(active: Uint8Array, start: number, end: number, c
     last = f;
   }
   if (first < 0) return [];
-  const cuts = gaps.sort((x, y) => (y.to - y.from) - (x.to - x.from) || x.from - y.from).slice(0, Math.max(0, count - 1)).sort((x, y) => x.from - y.from);
+  const cuts = letters?.length === count ? likeliest(gaps, letters, first, last) : gaps.sort((x, y) => (y.to - y.from) - (x.to - x.from) || x.from - y.from).slice(0, Math.max(0, count - 1)).sort((x, y) => x.from - y.from);
   const out: [number, number][] = [];
   let from = first;
   for (const g of cuts) {

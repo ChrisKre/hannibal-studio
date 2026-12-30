@@ -604,15 +604,19 @@ function fighting(scene: Scene, on: Footing, t: number, troops: Troops): Block[]
   return list;
 }
 
+/** Which man of the picture it is: `k` counts him within his unit (men.ts). */
+export const soldierId = (q: Block, k: number): string => `${q.of} ${q.act!.unit} ${k}`;
 /** Where the men of these blocks stand, in every look of the troops. */
 export function soldiersOf(blocks: readonly Block[], on: Footing, t: number): Soldier[] {
   return figures(blocks, t).flatMap((f) => {
     const { q, act } = f;
     // Women, children and men with bundles neither throw nor are thrown at; a portrait's guard and a sail do nothing.
     if (act.folk || act.kind === "horse" || act.shown < 0.5) return [];
-    const { kind, unit, id, up = 0, fled = -1 } = act;
-    if (kind === "elephant") return [{ id: `${q.of} ${unit} ${id}`, x: q.x, y: q.y, z: q.z - q.H / 2, tall: q.H, low: 0, flees: false }];
-    return [{ id: `${q.of} ${unit} ${f.k}`, x: f.x, y: f.y, z: kind === "crew" ? q.z - q.H / 2 : on.height(f.x, f.y) + up, tall: sizeOfMen(q).tall, low: f.low, flees: fled > 0 }];
+    const { kind, id, up = 0, fled = -1 } = act;
+    if (kind === "elephant") return [{ id: soldierId(q, id), x: q.x, y: q.y, z: q.z - q.H / 2, tall: q.H, low: 0, flees: false, h: q.h, side: q.side }];
+    // A rider holds it a horse's back higher; who sits in a boat keeps his.
+    const arm = kind === "man" ? { arm: 0.6 } : kind === "rider" ? { arm: 1.02 } : {};
+    return [{ id: soldierId(q, f.k), x: f.x, y: f.y, z: kind === "crew" ? q.z - q.H / 2 : on.height(f.x, f.y) + up, tall: sizeOfMen(q).tall, low: f.low, flees: fled > 0, h: f.h, side: q.side, ...arm }];
   });
 }
 /** Men worked out for other seconds than the picture's, by scene and ground: a volley asks for the same few again and again. */
@@ -636,6 +640,16 @@ function soldiersAt(scene: Scene, bare: Footing, group: string, t: number, v: Vi
     all.set(key, (men = soldiersOf(blocks.filter(own), on, T)));
   }
   return men;
+}
+
+/** What the scene's own camera sees at a second, kept: a volley asks for each of its javelins. */
+const cameras = new WeakMap<Scene, Map<number, View>>();
+function cameraAt(scene: Scene, t: number): View {
+  let all = cameras.get(scene);
+  if (!all) cameras.set(scene, (all = new Map()));
+  let v = all.get(t);
+  if (!v) all.set(t, (v = momentOf(scene, Math.min(scene.seconds, Math.max(0, t))).view));
+  return v;
 }
 
 /**
@@ -968,7 +982,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
   const b = style.campaign.count.share * 1280 * mpu;
   blocks.push(...counted.map((q): Block => ({ ...q, z: q.z - q.H / 2 + (pale.size[1]! * b) / 2, L: q.L + (pale.size[0]! - 1) * b, W: q.W + (pale.size[0]! - 1) * b, H: pale.size[1]! * b, side: "trodden", mark: "none", part: [0, 0, 1, 1] })));
   if (what !== "marks") blocks.push(...fighting(scene, on, t, m.troops));
-  standKits(camps, m.effects, { H, t, mpu, size: sizeAt(mpu), unit: CLOSE.unit, height: on.height, shore: on.shore, soldiers: (group, T) => soldiersAt(scene, bare, group, T, v) });
+  standKits(camps, m.effects, { H, t, mpu, size: sizeAt(mpu), unit: CLOSE.unit, height: on.height, shore: on.shore, soldiers: (group, T) => soldiersAt(scene, bare, group, T, v), chosen: (group, T) => soldiersAt(scene, bare, group, T, cameraAt(scene, T)) });
   for (const q of horses) {
     // A swimming horse is led by a line from the nearest canoe (docs/features/storyboard-and-elements/formats.md, element "horse").
     const b = canoes.sort((i, j) => Math.hypot(i.x - q.x, i.y - q.y) - Math.hypot(j.x - q.x, j.y - q.y))[0];

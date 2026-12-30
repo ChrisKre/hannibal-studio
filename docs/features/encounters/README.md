@@ -40,7 +40,7 @@ A skirmish of 15 to 20 seconds has only closing in, a short holding and breaking
 
 ![Caesar's rampart at the Rhône grows, then keeps only parts of it: a test](evidence/rampart-rhone.jpg)
 
-**Javelins and arrows fly.** They leave the men who throw, from a unit, a rampart or a ring of wagons, and stay stuck in shields and ground ([how](formats.md#javelins-and-arrows)).
+**Javelins and arrows fly.** They leave the men who throw, from a unit, a rampart or a ring of wagons, and stay stuck in shields and ground. They can nail two shields together, which the men then throw away ([how](formats.md#javelins-and-arrows)).
 
 ![Three tests: down the slope, from the wagons by night, from the rampart onto boats](evidence/volley-three.jpg)
 

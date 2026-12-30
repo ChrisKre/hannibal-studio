@@ -31,7 +31,7 @@
 - **Every comment is picked up,** wherever it stands, and the page shows what became of it.
 - **Each new version of a storyboard answers each comment:** done, or declined with the reason.
 - **No words of your books are on the page,** and no passage texts, only claims and where they come from.
-- **Pictures of old elements exist only there.** They are never removed or overwritten.
+- **What is out goes.** Pictures of old storyboards and old looks are taken off the page: it may hold 256 MiB in all.
 
 ## A page for each series
 

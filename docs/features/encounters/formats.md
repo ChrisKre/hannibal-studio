@@ -216,7 +216,7 @@ Scene list `ramparts`, on close ground only ([#788](https://github.com/ChrisKre/
 
 Scene list `volleys`, on close ground only ([#804](https://github.com/ChrisKre/hannibal-studio/issues/804)):
 
-`{ at, shooters, target | on, weapon?, count?, over?, seconds?, stuck?, facts | assume }`
+`{ at, shooters, target | on, weapon?, count?, over?, seconds?, stuck?, pins?, holds?, facts | assume }`
 
 | Field | What it says | Unless said |
 |---|---|---|
@@ -227,14 +227,19 @@ Scene list `volleys`, on close ground only ([#804](https://github.com/ChrisKre/h
 | `count` | How many are drawn, at most 150. It counts nobody | 50, arrows 40 |
 | `over` | Seconds over which they leave: a short one is a volley, a long one goes on and on | 1.2 |
 | `seconds`, `stuck` | Seconds in the air, and stuck | 1.7 and 6 |
+| `pins` | Of the shields struck, the share (0 to 1) that a javelin nails to the next man's | 0: none |
+| `holds` | About how many seconds the men shake such a shield before they throw it away | 3 |
 
 - **Who throws:** the men nearest to the foe, one after another, each at someone near before him. About six in ten strike a shield and stay in it wherever its man goes; the others stick in the ground, or are gone in the water.
 - **Nobody falls by a volley.** Who falls says the battle (`losses`, or a step `lose`).
-- **Refused:** neither or both of target and place, a group that throws at itself, neither facts nor `assume`, a campaign map. Nothing checks how far the bodies stand apart; good pictures had 200 to 600 m.
-- **Invented:** how many there are, how far they fly, whom they strike. They are drawn longer and stouter than in life, or nobody would see them.
-- **Not built:** shields pinned to each other, shields thrown away.
+- **Pinned shields** ([#823](https://github.com/ChrisKre/hannibal-studio/issues/823)): one javelin goes through the shields of two men side by side. They hang together, the men tear at them and throw them down before their feet, the javelin still in them. There they lie to the end of the scene, wherever the men go, and the men fight on without. Nobody loses his shield twice, also not to another volley. Where nobody stands beside a man, he loses his alone.
+- **For every series:** each shield has the shape and colours of its side (`men` and `colours` in [`data/series.json`](../shared-studio/README.md#settings-of-a-series)). Foot, riders and the armed men of a ring of wagons can lose theirs; who sits in a boat keeps his. In the looks `blocks` and `mass`, where no man carries a shield, they show once they are thrown away; before that the blocks hide most of them.
+- **Refused:** `pins` with arrows or onto a place, neither or both of target and place, a group that throws at itself, neither facts nor `assume`, a campaign map. Nothing checks how far the bodies stand apart; good pictures had 200 to 600 m.
+- **Invented:** how many there are, how far they fly, whom they strike, how many shields are pinned and where they fall. Javelins are drawn longer and stouter than in life, and pinned shields a third larger than on the arm, or nobody would see them.
 
 ![Javelins fly down the slope into the closed line: a test](evidence/volley-slope.jpg)
+
+![Pinned, thrown away, lying before the line, fought over: a test](evidence/volley-shields.jpg)
 
 ### What the sources give for structures
 

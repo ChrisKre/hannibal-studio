@@ -21,9 +21,13 @@ import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { scriptCut } from "../film/film.ts";
+import { type Gap, later } from "../film/timeline.ts";
 import { loadScene } from "../scene/command.ts";
 import type { Scene } from "../scene/model.ts";
 import { type Clip, planOf, type SoundPlan, type Track, TRACKS } from "./plan.ts";
+import { readSounds } from "./catalogue.ts";
+import { FADE } from "./music.ts";
+import { REACH } from "./words.ts";
 import { readWav, renderStems, type Stems, wav } from "./render.ts";
 import {
   clippedRuns, clipping, db, FRAME, gainOf, kEnergy, loudness, midWord, sentencesOf, silences, speaking, spokenLoudness,
@@ -166,9 +170,34 @@ function lower(x: Float32Array, rate: number, from: number, to: number, decibels
   }
 }
 
-/** The script's scenes cut into one set of stems on the film's clock, from `from` to `to` seconds. */
-export function filmStems(root: string, script: string, from = 0, to?: number, take?: string): { stems: Stems; clips: FilmClip[]; scenes: MixReport["scenes"]; placeholders: Track[]; from: number; to: number } {
+/** A sound this close before a card, in seconds, belongs to what follows the card: it was moved out of a word into that pause. */
+const LEAD = 0.7;
+/**
+ * A scene's plan with the film's cards put into its clock (src/film/timeline.ts): under a card there is music, the next
+ * part's or, where the card `carries`, still the last part's; ambience runs through; voice and single sounds wait until the card is over.
+ */
+export function withGaps(plan: SoundPlan, gaps: readonly Gap[], ambience: ReadonlySet<string>): SoundPlan {
+  if (!gaps.length) return plan;
+  const total = plan.seconds + gaps.reduce((s, g) => s + g.seconds, 0);
+  const clips = plan.clips.map((c): Clip => {
+    if (c.track === "music") {
+      // Two tracks cross over FADE seconds around a part's start, so that second decides for both; it may have been moved out of a word.
+      const music = (part: number) => later(gaps.filter((g) => !g.carries), part - REACH) + later(gaps.filter((g) => g.carries), part + REACH);
+      return { ...c, start: c.start && c.start + music(c.start + FADE / 2), end: c.end >= plan.seconds - 1e-6 ? total : c.end + music(c.end - FADE / 2) };
+    }
+    const start = c.start + later(gaps, c.track === "sound" ? c.start + LEAD : c.start, true);
+    return { ...c, start, end: c.cue && ambience.has(c.cue.sound) ? Math.max(start + c.end - c.start, c.end + later(gaps, c.end)) : start + c.end - c.start };
+  });
+  return { ...plan, seconds: total, clips };
+}
+
+/** The script's scenes cut into one set of stems on the film's clock, from `from` to `to` seconds; `gaps`: the film's cards. */
+export function filmStems(root: string, script: string, from = 0, to?: number, take?: string, gaps: readonly Gap[] = []): { stems: Stems; clips: FilmClip[]; scenes: MixReport["scenes"]; placeholders: Track[]; from: number; to: number } {
   const cut = scriptCut(root, script);
+  // A card belongs to the shot that follows it, so that shot's music is heard under it; the end screen to the last shot.
+  cut.shots = cut.shots.map((s) => ({ ...s, from: s.from + later(gaps, s.from), to: s.to + later(gaps, s.to, s.to >= cut.seconds - 1e-6) }));
+  cut.seconds += later(gaps, cut.seconds, true);
+  const ambience = new Set(readSounds(root).filter((x) => x.kind === "ambience").map((x) => x.id));
   const end = Math.min(cut.seconds, to ?? cut.seconds);
   if (!(end > from)) throw new Error(`nothing to mix from ${from} s to ${end} s`);
   const shots = cut.shots.filter((s) => s.to > from && s.from < end);
@@ -180,7 +209,7 @@ export function filmStems(root: string, script: string, from = 0, to?: number, t
   for (const [k, shot] of shots.entries()) {
     if (!rendered.has(shot.scene)) {
       const scene = loadScene(root, shot.scene);
-      const plan = { ...planOf(root, shot.scene, scene, take), rate: MIX_RATE };
+      const plan = { ...withGaps(planOf(root, shot.scene, scene, take), gaps, ambience), rate: MIX_RATE };
       // Only the clips heard while the scene is on screen (a second's margin for the cuts and the ducking ramps).
       const mine = shots.filter((s) => s.scene === shot.scene).map((s) => [Math.max(from, s.from) - 1, Math.min(end, s.to) + 1]);
       const heard = { ...plan, clips: plan.clips.filter((c) => mine.some(([a, z]) => c.end > a! && c.start < z!)) };
@@ -217,8 +246,8 @@ const sum = (stems: Stems, only: readonly Track[] = TRACKS) => {
 };
 
 /** The script's mix, measured, with what code can fix fixed and the rest found. */
-export function mix(root: string, script: string, opts: { from?: number; to?: number; take?: string } = {}): Mix {
-  const { stems, clips, scenes, placeholders, from, to } = filmStems(root, script, opts.from ?? 0, opts.to, opts.take);
+export function mix(root: string, script: string, opts: { from?: number; to?: number; take?: string; gaps?: readonly Gap[] } = {}): Mix {
+  const { stems, clips, scenes, placeholders, from, to } = filmStems(root, script, opts.from ?? 0, opts.to, opts.take, opts.gaps);
   const rate = MIX_RATE;
   const fixed: string[] = [];
   const findings: Finding[] = [];
@@ -231,7 +260,7 @@ export function mix(root: string, script: string, opts: { from?: number; to?: nu
   const voiceClips = clips.filter((c) => c.track === "voice");
   const spans = voiceClips.flatMap((c) => {
     const texts = sentencesOf(c.text ?? "");
-    const parts = splitSentences(active, Math.max(0, c.start), Math.min(to - from, c.end), Math.max(1, texts.length));
+    const parts = splitSentences(active, Math.max(0, c.start), Math.min(to - from, c.end), Math.max(1, texts.length), texts.map((x) => x.length));
     if (!parts.length) findings.push({ kind: "no-voice", at: r2(c.start + from), what: `beat ${c.id}: no speech heard in its clip`, fix: "make the beat's voice again (npm run voice -- beats SCRIPT)" });
     return parts.map(([a, z], i) => ({ beat: c.id, index: i + 1, text: texts.length === parts.length ? texts[i]! : `(${i + 1} of ${parts.length})`, from: a, to: z }));
   });
