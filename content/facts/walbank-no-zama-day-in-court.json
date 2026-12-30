@@ -1,0 +1,14 @@
+{
+  "claim": "Walbank calls it improbable that Scipio's trial happened to fall on the anniversary of Zama and that he led the whole court up to the Capitol",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p244"
+    }
+  ],
+  "hook": "Was Scipio tried on the anniversary of Zama?",
+  "status": "compared",
+  "compared": {
+    "hash": "0d285093a13c73a742b9dcf4157afa26e7371168998ae4b21e2fc81ebb0a47b6"
+  }
+}

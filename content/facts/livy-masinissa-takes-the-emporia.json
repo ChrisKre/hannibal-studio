@@ -23,5 +23,8 @@
   "status": "compared",
   "compared": {
     "hash": "d858cdf419725832446d4776f2ea8bafcbc273ed30a958a7ac432378738bfe59"
-  }
+  },
+  "disputed_by": [
+    "walbank-emporia-quarrel-dated-too-early"
+  ]
 }

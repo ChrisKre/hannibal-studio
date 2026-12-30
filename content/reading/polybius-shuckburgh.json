@@ -2012,6 +2012,34 @@
         "utica-and-hippo-reduced"
       ],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.13": {
+      "date": "2026-12-30",
+      "hash": "619f4b7382735a4eaf81a130de58d6a25520dba2d8e9d3c31453d9b70cf55729",
+      "facts": [
+        "polybius-nobody-betrayed-hannibal"
+      ],
+      "covered": [],
+      "note": "Read for episode 30 (#552)."
+    },
+    "23.14": {
+      "date": "2026-12-30",
+      "hash": "acd78519d1789b440d753082b2daeb0b6a559c6746eda049c090178d5d087ccb",
+      "facts": [
+        "polybius-scipio-accused-before-the-people",
+        "polybius-scipio-tears-up-the-accounts"
+      ],
+      "covered": [],
+      "note": "Read for episode 30 (#552)."
+    },
+    "32.2": {
+      "date": "2026-12-30",
+      "hash": "c4eebebbefb6f8f5c34257e3bab9d1bf4b2bb5b4476de1f32971d412ae3a7387",
+      "facts": [
+        "polybius-masinissa-gets-the-emporia"
+      ],
+      "covered": [],
+      "note": "Read for episode 30 (#552)."
     }
   }
 }
