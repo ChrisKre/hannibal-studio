@@ -11,7 +11,10 @@
       "answers": []
     }
   ],
-  "approved": null,
+  "approved": {
+    "version": 1,
+    "at": "2026-12-30T22:59:08Z"
+  },
   "ideas": [
     {
       "id": "what-the-general-could-see",
