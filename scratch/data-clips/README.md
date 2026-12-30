@@ -11,7 +11,8 @@ node render.ts 2 5            # only these
 node render.ts 2 --at 0,4.5   # single frames, to look at
 
 node places.ts && node names-prep.ts      # the 89,330 German places, for episode 1
-SET=names node render.ts                  # its six movements
+SET=names node render.ts                  # its six movements, plain
+SET=night node render.ts                  # five of them as road signs at night
 ```
 
 | File | Holds |
@@ -20,6 +21,7 @@ SET=names node render.ts                  # its six movements
 | `kit.ts` | The look, the map, text, time, and the turning of a country into a bar or a circle |
 | `clips.ts` | The twelve clips. Each is drawn from its second alone, so any frame can be drawn by itself |
 | `places.ts`, `names-prep.ts`, `names.ts` | Episode 1, the place names: the places, the sums and the line, the six movements |
+| `names-night.ts` | Five of them in the look the owner chose, [road signs at night](../../docs/design/episode-1-look.md) |
 | `render.ts` | Chrome draws, ffmpeg encodes; the same clip rendered twice gave the same file |
 
 The clips, the data and the packages are not in git.

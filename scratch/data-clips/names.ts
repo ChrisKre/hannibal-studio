@@ -5,21 +5,21 @@ declare const d3: any;
 declare const DATA: any;
 type Place = [name: string, lon: number, lat: number, size: number, kind: number];
 
-const S = DATA.show, OW = C.orange, ITZ = "#8a4fd0", WEST = C.blue, DUST = "#b9bec6", GROUND = "#eceef1";
-const places = DATA.places as Place[];
+export const S = DATA.show, OW = C.orange, ITZ = "#8a4fd0", WEST = C.blue, DUST = "#b9bec6", GROUND = "#eceef1";
+export const places = DATA.places as Place[];
 const SRC = "Orte: Overture Maps, OpenStreetMap-Mitwirkende (ODbL), 16. Dezember 2026";
 
 // EPSG:3035, 1.16 pixels a kilometre, Germany's left edge at 1040 and its top at 38.
 const proj = d3.geoAzimuthalEqualArea().rotate([-10, -52]).scale(6371 * 1.16).translate([0, 0]).precision(0.1);
 { const b = d3.geoPath(proj).bounds({ type: "Feature", geometry: DATA.germany }); proj.translate([1040 - b[0][0], 38 - b[0][1]]); }
-const shape = new Path2D(d3.geoPath(proj)({ type: "Feature", geometry: DATA.germany }));
-const at = places.map((p) => proj([p[1], p[2]]) as P);
+export const shape = new Path2D(d3.geoPath(proj)({ type: "Feature", geometry: DATA.germany }));
+export const at = places.map((p) => proj([p[1], p[2]]) as P);
 /** A number from 0 to 1 for each place, always the same, so that points light up in no telling order. */
-const luck = places.map((_, i) => { const x = Math.sin((i + 1) * 12.9898) * 43758.5453; return x - Math.floor(x); });
-const idx = (f: (p: Place) => boolean) => places.flatMap((p, i) => (f(p) ? [i] : []));
-const ow = idx((p) => p[4] === 1), itz = idx((p) => p[4] === 2), both = [...ow, ...itz], west = idx((p) => p[4] === 3);
-const border = (DATA.line as P[]).map((p) => proj(p) as P);
-const rivers = new Path2D(d3.geoPath(proj)({ type: "GeometryCollection", geometries: DATA.rivers.map((r: any) => r.geometry) }));
+export const luck = places.map((_, i) => { const x = Math.sin((i + 1) * 12.9898) * 43758.5453; return x - Math.floor(x); });
+export const idx = (f: (p: Place) => boolean) => places.flatMap((p, i) => (f(p) ? [i] : []));
+export const ow = idx((p) => p[4] === 1), itz = idx((p) => p[4] === 2), both = [...ow, ...itz], west = idx((p) => p[4] === 3);
+export const border = (DATA.line as P[]).map((p) => proj(p) as P);
+export const rivers = new Path2D(d3.geoPath(proj)({ type: "GeometryCollection", geometries: DATA.rivers.map((r: any) => r.geometry) }));
 
 let dustLayer: HTMLCanvasElement | undefined;
 function dust(g: Ctx, alpha: number) {
