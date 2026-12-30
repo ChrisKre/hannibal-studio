@@ -126,10 +126,12 @@ c=mix(A,c,smoothstep(-2.,3.,d+5.*(n1(w/2.)-.5)));}diffuseColor.rgb=c*1.55;}`;
 
 /** Cities whose land the ground colours: fields and roads around them, and the holder's colour at their walls (#521). tw: place,
  * reach, how far shown; tc: the holder's colour and the city's own number. Fields and roads are invented. */
-const TOWNS = CITY_IDS.length;
+const TOWNS = Math.max(1, CITY_IDS.length);
 /** Small towns whose ground the map colours. */
 const SMALL_TOWNS = 64;
 const SIDE_COLOURS: Record<string, { top: string }> = style.sides;
+/** The colour of one of the two realms; a series without realms never shows it. */
+const realmColour = (i: 0 | 1) => new T.Color(SIDE_COLOURS[REALMS[i]]?.top ?? "#808080");
 /** The campaign map's ground, per pixel, in km. gt: km to the coast (R, 100 m a step, 128 is the edge), wood (G), km to the
  * nearest river line (B) and the river's size (A). rt: the realms (src/scene/block-map.ts). px: km of one layout unit. */
 const MAP_FS = `uniform sampler2D rt;uniform float px,ra;uniform vec3 cC,cR;
@@ -389,7 +391,7 @@ export class BlockRenderer {
       tw: { value: Array.from({ length: TOWNS }, () => new T.Vector4()) }, tc: { value: Array.from({ length: TOWNS }, () => new T.Vector4()) },
       tl: { value: Array(TOWNS).fill(0) }, tn: { value: Array.from({ length: SMALL_TOWNS }, () => new T.Vector4()) }, tk: { value: Array.from({ length: SMALL_TOWNS }, () => new T.Color()) }, ...holeUniforms(TOWNS),
       tr: { value: null }, trb: { value: new T.Vector4(0, 0, 1, 1) }, tro: { value: 0 },
-      rt: { value: null }, px: { value: 1 }, ra: { value: 0 }, cC: { value: new T.Color(SIDE_COLOURS[REALMS[0]]!.top) }, cR: { value: new T.Color(SIDE_COLOURS[REALMS[1]]!.top) },
+      rt: { value: null }, px: { value: 1 }, ra: { value: 0 }, cC: { value: realmColour(0) }, cR: { value: realmColour(1) },
     };
     const holes = HOLES(TOWNS);
     const ground = (whole: boolean) => two(new T.MeshLambertMaterial({ color: 0xffffff }), (q) => {

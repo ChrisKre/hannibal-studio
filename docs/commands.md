@@ -4,6 +4,8 @@ Every `npm run` command and what it does. The few an agent needs every day are i
 
 Node 22.18 or later runs the TypeScript directly. `npm ci` installs the packages for reading books (`pdfjs-dist`; `tesseract.js` with its English model for text recognition) and for the voice (`sherpa-onnx-node`) and for drawing blocks (`three`); every command but `library add`, `library pages`, `voice` and `studio` runs without them. Stills and films need Google Chrome (or `CHROME` set to its path).
 
+Every command works on Hannibal. With `--series NAME` it works on [another series](features/shared-studio/README.md#the-folder-of-a-series).
+
 | Command | Does |
 |---|---|
 | `npm run check [-- FILE…]` | The evidence rules, for all content or the given files |

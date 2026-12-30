@@ -225,7 +225,7 @@ export function buildRoutes(root: string, stage: string): string[] {
       choices: sha(choicesText),
       config: sha(cfgText),
       inputs,
-      code: { "route.ts": sha(readFileSync(join(root, "src", "map", "route.ts"))), "build.ts": sha(readFileSync(join(root, "src", "map", "build.ts"))) },
+      code: { "route.ts": sha(readFileSync(join(import.meta.dirname, "route.ts"))), "build.ts": sha(readFileSync(join(import.meta.dirname, "build.ts"))) },
       ...line,
     };
     const file = join(root, "data", "map", `${stage}.route.${r.id}.json`);

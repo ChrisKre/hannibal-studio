@@ -5,12 +5,12 @@
  *   node src/cli/studio.ts status          current step, open questions, what is not yet checked
  *   node src/cli/studio.ts sign FACT       the owner marks a fact as checked (needs a terminal)
  */
+import { REPO, ROOT, seriesIn } from "./series.ts";
 import { soundCommand } from "../sound/command.ts";
 import { spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
-import { dirname, join, resolve } from "node:path";
+import { dirname, join } from "node:path";
 import { createInterface } from "node:readline/promises";
-import { fileURLToPath } from "node:url";
 import { beatSources, checkFact, checkProject, copiedFromPrivate, type Fact, type Issue, privateLibrary, Project, type Review, type Script, scriptHash, sentences, type Source, VERDICTS } from "../check/content.ts";
 import { missingIssue, type PullRequest } from "../check/names-issue.ts";
 import { type ChangedFile, classify, type ReadFile } from "../check/size.ts";
@@ -38,7 +38,6 @@ import { episodeEventFacts, factsWithoutEvent, readUnlinked, staleness, staleTex
 import { openSeriesComments, readSeriesPlan, SERIES_PLAN, type SeriesPlan } from "../check/series.ts";
 import { readBeatSheet, sheetState, type BeatSheet } from "../check/beatsheet.ts";
 
-const ROOT = process.env.HANNIBAL_ROOT ? resolve(process.env.HANNIBAL_ROOT) : resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 
 function report(issues: Issue[]): number {
   for (const i of issues) console.log(`${i.level === "error" ? "error  " : "warning"} ${i.where}: ${i.text}`);
@@ -611,9 +610,24 @@ function size(args: string[]): number {
   return 0;
 }
 
+/** `check`: the whole project and then every series with a folder of its own, or only the files named, each by its series' settings. */
+function check(files: string[]): number {
+  const names = ROOT === REPO ? seriesIn(REPO) : [];
+  const inside = (f: string, n: string) => f.startsWith(`series/${n}/`);
+  const own = files.filter((f) => !names.some((n) => inside(f, n)));
+  let code = !files.length || own.length ? report(checkProject(ROOT, own.length ? own : undefined)) : 0;
+  for (const n of names) {
+    const theirs = files.filter((f) => inside(f, n)).map((f) => f.slice(`series/${n}/`.length));
+    if (files.length && !theirs.length) continue;
+    console.log(`\nSeries ${n}:`);
+    code = Math.max(code, spawnSync(process.execPath, [process.argv[1]!, "check", ...theirs], { env: { ...process.env, HANNIBAL_ROOT: join(REPO, "series", n) }, stdio: "inherit" }).status ?? 1);
+  }
+  return code;
+}
+
 const [cmd, ...rest] = process.argv.slice(2);
 const code =
-  cmd === "check" ? report(checkProject(ROOT, rest.length ? rest : undefined))
+  cmd === "check" ? check(rest)
   : cmd === "status" ? status()
   : cmd === "queue" ? queue(rest)
   : cmd === "sign" ? await sign(rest[0])

@@ -3,8 +3,19 @@
  * The rest of the code asks here and names no series itself; tests/series-names.test.ts watches that. Pure data, so the
  * pages and Node read the same.
  */
-import plans from "../../data/city-plans.json" with { type: "json" };
-import series from "../../data/series.json" with { type: "json" };
+import sharedPlans from "../../data/city-plans.json" with { type: "json" };
+import sharedSeries from "../../data/series.json" with { type: "json" };
+
+/** A settings file of the series a command works on (src/cli/series.ts), or this repository's own. The server gives a page the right one already. */
+function own<T>(file: string, shared: T): T {
+  const root = typeof process === "undefined" ? undefined : process.env?.HANNIBAL_ROOT;
+  if (!root) return shared;
+  const { existsSync, readFileSync } = process.getBuiltinModule("node:fs");
+  const f = process.getBuiltinModule("node:path").resolve(root, "data", file);
+  return existsSync(f) ? (JSON.parse(readFileSync(f, "utf8")) as T) : shared;
+}
+const plans = own("city-plans.json", sharedPlans);
+const series = own("series.json", sharedSeries);
 
 /** Whose something can be: a side of the series, or `neutral`, which is nobody's. */
 export type Side = string;

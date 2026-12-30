@@ -45,7 +45,7 @@ jobs:
     env:
       GROUP: ${{ matrix.group }}
       FILES: ${{ matrix.files }}
-      APART: content docs library scratch .claude .githooks AGENTS.md CLAUDE.md
+      APART: content series docs library scratch .claude .githooks AGENTS.md CLAUDE.md
     steps:
       - uses: actions/checkout@v4
       - name: What this group is tested on
