@@ -2,6 +2,7 @@
 import { clamp, ease, mix } from "./common.js";
 import * as linien from "./styles/linien.js";
 import * as papier from "./styles/papier.js";
+import * as schild from "./styles/ep1-schild.js";
 
 const span = (t, a, b) => ease((t - a) / (b - a));
 
@@ -35,6 +36,16 @@ export const CLIPS = {
       ctx.fillText(k ? String(papier.STEPS[k]).replace(".", ",") : "unter 42", 90, 560); ctx.letterSpacing = "0px";
       ctx.fillStyle = "#f6ecd2"; ctx.font = "400 34px Fraunces"; ctx.fillText(k ? "Jahre alt und älter im Schnitt" : "Jahre alt im Schnitt", 98, 624);
       ctx.globalAlpha = 1;
+    },
+  },
+  // A light sweeps over the dark country from west to east; the signs throw it back and stay lit. Then down to the Wendland.
+  "ep1-schild": {
+    seconds: 15,
+    frame(ctx, d, t) {
+      const beam = -60 + ((t - 0.6) / 4.6) * (d.w + 200);
+      const light = (x, y) => { const q = beam - x - y * 0.12; return q < 0 ? 0 : 0.8 + 0.2 * clamp(1 - q / 120); };
+      const go = ease((t - 7.6) / 5);
+      schild.draw(ctx, d, 1, undefined, { t: go, light, title: ease((t - 5) / 0.6), words: ease((t - 5.6) / 0.8) * (go > 0 && go < 1 ? clamp(Math.abs(go - 0.5) * 5 - 1) : 1) });
     },
   },
 };

@@ -1,0 +1,19 @@
+{
+  "author": "Suetonius",
+  "title": "Divus Julius",
+  "translator": "none (Latin text)",
+  "edition": "ed. Maximilian Ihm, Teubner, Leipzig, 1908. Perseus Digital Library, canonical-latinLit phi1348.abo011.perseus-lat2",
+  "language": "la",
+  "licence": "Latin text of 1908: public domain. Perseus encoding: CC BY-SA 4.0. Credit the Perseus Digital Library with a link to https://www.perseus.tufts.edu/ and to the GitHub source file.",
+  "url": "https://www.perseus.tufts.edu/",
+  "download": {
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1348/abo011/phi1348.abo011.perseus-lat2.xml",
+    "format": "perseus-tei",
+    "book": 0,
+    "chapters": [
+      1,
+      89
+    ],
+    "sha256": "1c5bed719c5f27248406c44f031dafeec2f936aa5bbefec1ad665b2bd9eccb54"
+  }
+}

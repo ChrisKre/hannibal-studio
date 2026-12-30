@@ -1,6 +1,7 @@
 /**
  * Stills and clips of the map styles.
  * node shot.ts GRID_DIR OUT_DIR STYLE [STYLE…]            a still of each, 3840 x 2160 (SCALE=1 for 1920 x 1080)
+ *   The looks of the first episode (ep1-…) have a second view at town scale: STYLE@ort.
  * node shot.ts GRID_DIR OUT_DIR --clip STYLE              a clip of clips.js, 1920 x 1080, 30 pictures a second (FROM, TO: seconds; EVERY: only each nth picture, as JPG)
  */
 import { spawn } from "node:child_process";
@@ -11,7 +12,7 @@ import { join, normalize } from "node:path";
 
 const here = import.meta.dirname, [grid, out, ...args] = process.argv.slice(2) as [string, string, ...string[]];
 const { chromium } = createRequire(import.meta.url)("playwright");
-const FONTS: [string, string, number[]][] = [["Archivo Black", "archivo-black", [400]], ["Space Grotesk", "space-grotesk", [300, 400, 500, 700]], ["Fraunces", "fraunces", [400, 600, 900]], ["Inter Tight", "inter-tight", [400, 500, 700, 900]], ["Bricolage Grotesque", "bricolage-grotesque", [400, 600, 700, 800]]];
+const FONTS: [string, string, number[]][] = [["Archivo Black", "archivo-black", [400]], ["Space Grotesk", "space-grotesk", [300, 400, 500, 700]], ["Fraunces", "fraunces", [400, 600, 900]], ["Inter Tight", "inter-tight", [400, 500, 700, 900]], ["Bricolage Grotesque", "bricolage-grotesque", [400, 600, 700, 800]], ["Barlow Semi Condensed", "barlow-semi-condensed", [500, 600, 700]]];
 const css = FONTS.flatMap(([n, f, ws]) => ws.map((w) => `@font-face{font-family:"${n}";font-weight:${w};src:url(/node_modules/@fontsource/${f}/files/${f}-latin-${w}-normal.woff2)}`)).join("");
 const loads = JSON.stringify(FONTS.flatMap(([n, , ws]) => ws.map((w) => `${w} 20px "${n}"`)));
 const page = `<!doctype html><meta charset="utf-8"><style>${css}</style><script type="module">
@@ -19,7 +20,7 @@ import { load } from "/common.js"; await Promise.all(${loads}.map((f) => documen
 const d = await load(), C = {};
 const blob = async (c, type, q) => new Uint8Array(await (await c.convertToBlob({ type, quality: q })).arrayBuffer());
 const b64 = (u) => { let s = ""; for (let i = 0; i < u.length; i += 32768) s += String.fromCharCode(...u.subarray(i, i + 32768)); return btoa(s); };
-window.still = async (style, S) => { const m = await import("/styles/" + style + ".js"), c = new OffscreenCanvas(1920 * S, 1080 * S), x = c.getContext("2d"); x.scale(S, S); m.draw(x, d, S); return b64(await blob(c, "image/png")); };
+window.still = async (style, S) => { const [f, view] = style.split("@"), m = await import("/styles/" + f + ".js"), c = new OffscreenCanvas(1920 * S, 1080 * S), x = c.getContext("2d"); x.scale(S, S); m.draw(x, d, S, view); return b64(await blob(c, "image/png")); };
 window.frame = async (style, t, type) => { const m = (await import("/clips.js")).CLIPS[style], c = (C.c ??= new OffscreenCanvas(1920, 1080)), x = (C.x ??= c.getContext("2d")); x.reset(); m.frame(x, d, t); return b64(await blob(c, type, 0.93)); };
 window.seconds = async (style) => (await import("/clips.js")).CLIPS[style].seconds;
 window.ok = 1;</script>`;

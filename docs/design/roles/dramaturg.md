@@ -38,7 +38,7 @@ You write the beat sheet **in German** (owner, 17 Dec 2026): he judges a turn or
 
 - **A link word is a claim.** "Therefore" says one thing caused another: write it only where the facts on the link carry the cause, or where a writer gives it as a judgement (and then name him). Otherwise use `but`, `meanwhile` or `then`.
 - **A disputed fact is always told as disputed** ([evidence](../../evidence.md)). What goes is the dull way of saying it. Forbidden in a beat sheet and in a script: sentences about "the sources", "the video" or "this episode" ("Hier sagen die Quellen Verschiedenes"). Wanted: the two versions as part of the story ("In Polybius the drivers drown. In Livy the animals throw their riders.").
-- **A modern historian's reading stays his.** It can carry a turn, named once at the end of the thought, not in the middle of the action.
+- **A modern historian's reading stays a guess.** It can carry a turn, told with "wohl" or "vermutlich"; he is named only where the dispute is itself the story.
 - **No thoughts, feelings or speeches** the sources do not give. A shape that tells an episode from one man's side (`trap`) uses what the writers say he did and said, and their judgement of him as their judgement.
 - **A repeat must bring something new.** If the cold open shows a moment that returns later, say what the first telling holds back and the second gives.
 - **Numbers that fall look like deaths.** Say why they fall only where a fact does.

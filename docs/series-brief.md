@@ -18,7 +18,7 @@
 1. **Opens with a danger or a decision**, not with the map of everything: an army at a river, a consul on the way, winter closing in. *Proposal, from [storytelling](storytelling.md).*
 2. **Puts the viewer in the commander's place**: what he knew, what he could see, which choices he had, and why he took the one he did, as far as the sources say. Where they do not, it says "wahrscheinlich" or "niemand weiß". *Proposal.*
 3. **Shows strategy on the map**: distances, days, rivers, passes, supplies, numbers as pictures ("jeder dritte Mann"). The map explains what words cannot. *Proposal.*
-4. **Gives the battle its time**: the ground, the line-ups, the plan, the turn, the cost. A battle episode spends about half its minutes on the battle itself. *Proposal.*
+4. **Gives the battle its time**: the ground, the line-ups, the plan, the turn, the cost. A battle episode spends close to half its minutes on both plans and the fight. *Proposal, from the [model](storytelling.md#the-narrator).*
 5. **Ends on what it changed**, and hands over to the next episode through a thread. *Proposal.*
 
 ## Who carries the story
@@ -39,9 +39,9 @@
 
 ## Voice
 
-**Owner (29 Dec):** the narrator is a [storyteller](storytelling.md#the-storyteller), close to the people. It replaces nothing below but sharpens it.
+**Owner (30 Dec):** scripts are told after the model of the channel HistoryMarche, by a calm [narrator who sees the whole field](storytelling.md#the-narrator). It replaces the storyteller of 29 December and fits the voice sample below, whose sentences average 24 words.
 
-**Owner (9 Dec), after the first pilot film:** the tone of the calm draft was wrong; the series must be exciting, with Hannibal as hero and antagonist. *Proposal, following that:* dramatic is the default: Hannibal's problem first, the danger named, his move, the cost, a hook at the end of each beat; explaining only where the map has to make a strategy clear ([tones](storytelling.md#tones)). The excitement comes from the stakes and the pace, never from adjectives or feelings the sources do not give. Short spoken sentences, no modern slang, no "epic". Humour only where the sources are absurd by themselves.
+**Owner (9 Dec), after the first pilot film:** the tone of the calm draft was wrong; the series must be exciting, with Hannibal as hero and antagonist. *Proposal, following that:* dramatic is the default: Hannibal's problem first, the danger named, his move, the cost, a hook at the end of each beat; explaining only where the map has to make a strategy clear ([tones](storytelling.md#tones)). The excitement comes from the stakes and the pace, never from adjectives or feelings the sources do not give. No modern slang, no "epic". Humour only where the sources are absurd by themselves.
 
 **The owner's voice sample** (7 Dec 2026, his own words, in English): the best guide to the voice ([storytelling](storytelling.md#tones)). Scripts are written in **German** (owner, 7 Dec); the sample guides the style, not the language. Its facts are not checked here: the scripts still rest on facts.
 

@@ -1,0 +1,19 @@
+{
+  "author": "Plutarch",
+  "title": "Life of Caesar",
+  "translator": "Bernadotte Perrin",
+  "edition": "Plutarch's Lives, Loeb Classical Library, vol. VII, 1919. Perseus Digital Library, canonical-greekLit tlg0007.tlg048.perseus-eng2",
+  "language": "en",
+  "licence": "Public domain: published 1919, Bernadotte Perrin died in 1920 (Database of Classical Scholars, Rutgers), more than 70 years ago. Perseus encoding: CC BY-SA 4.0. Credit the Perseus Digital Library with a link to https://www.perseus.tufts.edu/ and to the GitHub source file.",
+  "url": "https://www.perseus.tufts.edu/",
+  "download": {
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/8375d5b7f542fd28790d05895c380d9c2620ca9d/data/tlg0007/tlg048/tlg0007.tlg048.perseus-eng2.xml",
+    "format": "perseus-tei",
+    "book": 0,
+    "chapters": [
+      1,
+      69
+    ],
+    "sha256": "ade6b170cd3a261b425d4963ce982f2e82e428e6fe2d14d1c324691d9bbb18c2"
+  }
+}

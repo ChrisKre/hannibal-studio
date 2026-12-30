@@ -5,15 +5,17 @@
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
-import { type Chapters, lacusCurtius, perseusTei } from "./extract.ts";
+import { type Chapters, type Unit, gutenbergDio, lacusCurtius, perseusTei } from "./extract.ts";
 
 export interface Download {
   url: string;
   sha256?: string;
-  format: "lacuscurtius" | "perseus-tei";
+  format: "lacuscurtius" | "perseus-tei" | "gutenberg-dio";
   /** The book of `chapters`; 0 for a work without books (Appian's Iberica), whose passages are named by chapter alone. */
   book: number;
   chapters: [number, number];
+  /** Perseus only: what `chapters` counts where the work has no chapters: `letter` (Cicero) or `fragment` (Appian's Gallic History). */
+  unit?: Unit;
   /** More stretches of the same download, each a book and a range of its chapters (#107: Polybius 3, 7–11, 14–15). */
   more?: { book: number; chapters: [number, number] }[];
 }
@@ -36,7 +38,8 @@ export const cachePath = (root: string, url: string): string => join(root, "data
 
 export function extract(d: Download, body: string, book = d.book, chapters = d.chapters): Chapters {
   const [from, to] = chapters;
-  return d.format === "lacuscurtius" ? lacusCurtius(body, from, to) : perseusTei(body, book, from, to);
+  if (d.format === "gutenberg-dio") return gutenbergDio(body, book, from, to);
+  return d.format === "lacuscurtius" ? lacusCurtius(body, from, to) : perseusTei(body, book, from, to, d.unit);
 }
 
 /** A passage is named book.chapter, or chapter alone in a work without books (book 0). */
@@ -63,7 +66,7 @@ export async function rebuild(root: string, doc: string, opts: { offline?: boole
   const hash = sha256(bytes);
   if (d.sha256 && d.sha256 !== hash)
     throw new Error(`${doc}: the download has changed since it was recorded (sha256 ${hash}, expected ${d.sha256}). Compare the two before accepting it.`);
-  if (d.more?.length && d.format !== "perseus-tei") throw new Error(`${doc}: "more" works only for perseus-tei downloads, where one file holds every book`);
+  if (d.more?.length && d.format === "lacuscurtius") throw new Error(`${doc}: "more" works only where one file holds every book, not for lacuscurtius pages`);
   const text = bytes.toString("utf8");
   const passages = new Map<string, string>();
   for (const { book, chapters: [from, to] } of stretches(d)) {

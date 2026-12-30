@@ -1,0 +1,74 @@
+{
+  "author": "Julius Caesar; book 8 Aulus Hirtius",
+  "title": "Gallic War, books 1-8",
+  "translator": "W. A. McDevitte and W. S. Bohn",
+  "edition": "Caesar's Commentaries, Harper's New Classical Library, Harper and Brothers, New York, 1870-1872. Perseus Digital Library, canonical-latinLit phi0448.phi001.perseus-eng2",
+  "language": "en",
+  "licence": "Public domain in the US: published 1870-1872. EU: the translators' death years were not found; the edition is more than 150 years old, so 70 years after their deaths have almost certainly passed. Perseus encoding: CC BY-SA 4.0. Credit the Perseus Digital Library with a link to https://www.perseus.tufts.edu/ and to the GitHub source file.",
+  "url": "https://www.perseus.tufts.edu/",
+  "download": {
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0448/phi001/phi0448.phi001.perseus-eng2.xml",
+    "format": "perseus-tei",
+    "book": 1,
+    "chapters": [
+      1,
+      54
+    ],
+    "more": [
+      {
+        "book": 2,
+        "chapters": [
+          1,
+          35
+        ]
+      },
+      {
+        "book": 3,
+        "chapters": [
+          1,
+          29
+        ]
+      },
+      {
+        "book": 4,
+        "chapters": [
+          1,
+          38
+        ]
+      },
+      {
+        "book": 5,
+        "chapters": [
+          1,
+          58
+        ]
+      },
+      {
+        "book": 6,
+        "chapters": [
+          1,
+          44
+        ]
+      },
+      {
+        "book": 7,
+        "chapters": [
+          1,
+          90
+        ]
+      },
+      {
+        "book": 8,
+        "chapters": [
+          0,
+          55
+        ]
+      }
+    ],
+    "sha256": "fa4aa7c8892d986e6a12660c39ff2906d7295a7fee915fc2e23cf54d65b52d7c"
+  },
+  "notes": [
+    "Book 8 is by Aulus Hirtius, Caesar's officer, not by Caesar. Name him when a passage 8.x is cited. 8.0 is his letter to Balbus about finishing Caesar's work.",
+    "An old, free translation: check every weighty word against the Latin."
+  ]
+}

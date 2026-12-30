@@ -20,7 +20,7 @@ Its answers are a report in the script's pull request. They are not a gate: a "n
 | 6 | Is every disagreement told as part of the story? | A sentence about "the sources" or "the video" |
 | 7 | Is anything told twice without something new the second time? | The cold open returns word for word |
 | 8 | Does the part end on its hook? | It ends on a summary or an outcome |
-| 9 | Is it written for the ear? | A sentence over about 25 words; a writer's name in the middle of an action; two new names in one sentence |
+| 9 | Is it written for the ear? | A sentence over about 30 words; a row of sentences of six words or fewer; a writer's name in the middle of an action; two new names in one sentence |
 
 ## What it must not reward
 
