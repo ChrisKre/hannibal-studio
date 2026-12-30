@@ -32,6 +32,7 @@ test("A clear sky is no weather; only a storm has lightning", () => {
   const seconds = Array.from({ length: 6000 }, (_, i) => i / 100);
   assert.ok(seconds.some((t) => at("storm", t).flash > 0.8));
   assert.ok(seconds.every((t) => at("rain", t).flash === 0));
+  assert.deepEqual(at("clouds", 7.7), { ...airOf([], 7.7), cloud: 1 }, "a grey sky lets nothing fall");
 });
 
 test("Lightning strikes at most twice in any second", () => {

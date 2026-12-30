@@ -157,7 +157,7 @@ Decided: a theme has a **ladder of four lights**, and a scene's time track picks
 | Night | Moonlight: dark, but every side stays readable. Water is dark. **Fire is the only warm light** and lights the land, men and smoke round it. Where a fact gives night |
 | Burning (evening with fire, sieges) | Proposal |
 
-**Weather** lies over any hour: rain, storm, snow, mist ([how](features/effects/README.md#weather)). It names its fact, like the hour.
+**Weather** lies over any hour: a grey sky, rain, storm, snow, mist ([how](features/effects/README.md#weather)). It names its fact, like the hour.
 
 **The sides keep their colours in every light:** men, border blocks and cities stand in whiter light than the land, because a yellow sun turns blue grey.
 

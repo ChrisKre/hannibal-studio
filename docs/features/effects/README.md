@@ -44,6 +44,7 @@ Each entry of `weather` is one kind over the whole picture, with its strength an
 
 | Kind | What changes |
 |---|---|
+| `clouds` | A dull sky without sun: soft shadows, grey light, nothing falls |
 | `rain` | The sky closes, the shadows go soft; drops, rings where they strike; wet, darker ground with puddles |
 | `storm` | Rain, and lightning: at most one stroke in five seconds, with one weaker echo |
 | `snow` | Flakes; with `lies` the ground and the trees whiten, in drifts first. Troops stay in their colours |
