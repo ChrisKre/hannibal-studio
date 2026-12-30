@@ -29,6 +29,11 @@
 | 17 | [The drowned land](#17-the-drowned-land) | New series | L | Medium | New |
 | 18 | [Troops worked out man by man](#18-troops-worked-out-man-by-man) | Animation | M to L | Medium | **Picked** 30 Dec 2026, issue #835; other weapons and horse are explored further |
 | 19 | [Hannibal as an animated figure](#19-hannibal-as-an-animated-figure) | Animation | M | High | **Dropped** 30 Dec 2026 |
+| 20 to 25 | [Round 2](round-2.md) and [round 3](round-3.md), three ideas each | | | | Tested, shown to the owner |
+| 26 | [The shadows of Cannae at Zama](#26-the-shadows-of-cannae-at-zama) | Storytelling | M | High | New |
+| 27 | [Seven years at one gate](#27-seven-years-at-one-gate) | Storytelling | M | Medium | New |
+| 28 | [The men of Cannae carry a sign](#28-the-men-of-cannae-carry-a-sign) | Storytelling | S | Low | New |
+| 29 | [Weigh the bad silver](#29-weigh-the-bad-silver) | Storytelling | S | Low | New |
 
 ## Tested
 
@@ -180,6 +185,28 @@
 - **In one sentence:** the North Sea runs dry, people live there, and it fills again: from Doggerland to the lost town of Rungholt.
 - **Why:** a country nobody has seen, off the German coast. **Reuse:** the terrain engine, peoples on the move, night and fog.
 - **Data:** seabed heights and [submerged landscapes of EMODnet](https://emodnet.ec.europa.eu/en/submerged-landscapes-european-seas). **Effort:** L. **Risk:** medium: the ground itself rose and sank, so lowering today's sea is wrong. **Unproven:** the licence (the page names none), and a reconstruction we may use. Television has told Doggerland; the new part would be the moving map.
+
+### 26. The shadows of Cannae at Zama
+
+- **In one sentence:** when the horsemen come back at Zama, the long shadows on the ground move as the armies moved at Cannae, with the sides exchanged.
+- **Serves:** episode 28, where the plan has the callback "horsemen strike from behind, as at Cannae". The viewer would feel it before he is told.
+- **Effort:** M, after the Cannae film, whose fight it takes. **Risk:** high: it may only confuse, and it breaks the rule of the [shadow idea of round 3](round-3.md#what-is-not-certain-casts-no-shadow), that a shadow means "this happened here". Only one of the two can be built.
+
+### 27. Seven years at one gate
+
+- **In one sentence:** one fixed view of Capua from 217 to 211 BC, from the inside: who comes in through the gate, who holds the wall, and who is left at the end.
+- **Serves:** episode 17, which punishes the city; the viewer would have lived there first. **Reuse:** twelve events of ours happen at Capua, more than at any other town that changes sides (Tarentum has four, Locri three).
+- **Effort:** M. **Risk:** medium: episodes 11, 14 and 16 tell parts of it already.
+
+### 28. The men of Cannae carry a sign
+
+- **In one sentence:** the survivors whom Rome banishes stay a shade paler than all other Romans, from episode 11 on, until they may go home in episode 29.
+- **Serves:** the arc `die-maenner-von-cannae` over six episodes, the longest callback of the series. **Effort:** S: a second shade for one unit. **Risk:** low. **Unproven:** whether anyone notices it over months between two films.
+
+### 29. Weigh the bad silver
+
+- **In one sentence:** Carthage's payment of 199 BC lies on a scale, and a quarter of it is base metal.
+- **Serves:** episode 29 or 30, which so far do not tell it: it shows why Hannibal later looks into the books. **Rests on:** `hoyos-bad-silver-in-199`: fifty of two hundred talents, one modern book. **Effort:** S. **Risk:** low.
 
 ## Dropped
 

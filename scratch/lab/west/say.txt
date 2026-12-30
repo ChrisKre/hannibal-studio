@@ -1,0 +1,22 @@
+What say.ts speaks in the clips of round 3: SECOND|SENTENCE.
+
+witness, 46 s
+0.8|Jedes Licht ist ein Ereignis dieses Krieges, und zu jedem gibt es einen, der es uns erzählt.
+7.6|Nehmen wir Livius weg, einen Römer, der fast zweihundert Jahre später schreibt.
+16|Nehmen wir auch Polybius weg, den Griechen.
+21.6|Dann wird es dunkel.
+25.2|Von Hannibal selbst bleiben ein Vertrag und ein paar Zahlen, die er an diesem Kap in Bronze schreiben ließ.
+31.6|Auch sie kennen wir nur, weil Polybius sie abgeschrieben hat.
+37.8|Und es bleibt ein Grabstein. Darauf steht in etruskischer Schrift ein Name.
+
+rewind, 47 s
+0.8|In Spanien fallen beide Brüder Scipio. Um zu verstehen, wie sie dorthin gekommen sind, müssen wir sieben Jahre zurück.
+8.2|Zurück vor Capua und Cannae, über die Alpen und bis an die Rhone.
+17|Hier trennen sich ihre Wege. Publius fährt nach Italien zurück, und sein Heer geht mit seinem Bruder nach Spanien.
+24|Und jetzt dieselben sieben Jahre noch einmal, von der anderen Seite.
+
+shadow, 34.4 s
+0.9|In fünf Tagen, sagt Maharbal, kannst du als Sieger auf dem Kapitol speisen.
+6.8|Das Gespräch ist wahrscheinlich erfunden.
+13.2|Das ganze Heer hätte in drei Wochen vor Rom sein können.
+26|Aber es ist nie losmarschiert.
