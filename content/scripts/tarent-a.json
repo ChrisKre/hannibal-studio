@@ -1,0 +1,385 @@
+{
+  "title": "Tarent bei Nacht: erste Fassung",
+  "language": "de",
+  "beats": [
+    {
+      "id": "wildschwein-pfiff",
+      "text": "Es ist Nacht. Ein Mann steht vor einer Stadtmauer und pfeift. Drinnen kommt der Wächter herunter und schließt die kleine Tür auf. Er kennt das schon. Das ist nur Philemenus, der Jäger.",
+      "see": "Black wall, one lamp behind a slit; a whistle, steps on a stair, a bolt slides back",
+      "facts": [
+        "polybius-boar-at-the-gate",
+        "polybius-philemenus-the-hunter",
+        "polybius-hannibal-plays-ill"
+      ]
+    },
+    {
+      "id": "wildschwein-trage",
+      "text": "Diesmal bringt er ein Wildschwein, auf einer Trage. Der Wächter schaut es an und befühlt es. An seinen Anteil denkt er. An die tausend Männer draußen in der Nacht denkt er nicht.",
+      "see": "Close: a hand in the bristles; the small door is still open; the view slides past his shoulder into the dark, and the dark has eyes",
+      "facts": [
+        "polybius-boar-at-the-gate",
+        "polybius-philemenus-the-hunter",
+        "polybius-hannibal-plays-ill"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge vierzehn: Tarent bei Nacht.",
+      "see": "The title in the light of one small fire among tombstones",
+      "facts": [
+        "polybius-fires-among-the-tombs",
+        "polybius-livius-goes-to-bed-drunk"
+      ]
+    },
+    {
+      "id": "versprechen-fuenf",
+      "text": "Wir gehen noch einmal zurück. Erinnerst du dich an die fünf jungen Männer aus Tarent? Hannibal hatte sie gefangen und freundlich nach Hause geschickt. Nun kommen sie zu ihm und bieten ihm ihre Stadt an. Sobald man dort deine Fahnen sieht, sagen sie, ergibt sie sich.",
+      "see": "Two years earlier: the lake in the crater, five men in good cloaks; one points south",
+      "facts": [
+        "livy-five-young-tarentines"
+      ]
+    },
+    {
+      "id": "versprechen-hafen",
+      "text": "In Italien geht es jetzt vor allem um Städte. Diese hier will Hannibal unbedingt haben. Tarent ist reich, und es hat einen Hafen, der nach Makedonien zeigt. Falls König Philipp nach Italien kommt, dann wohl hierher.",
+      "see": "The map: southern Italy, a harbour like a half-closed hand; a dotted line over the sea to Philip's crown",
+      "facts": [
+        "livy-tarentum-a-port-for-philip",
+        "goldsworthy-war-of-towns"
+      ]
+    },
+    {
+      "id": "versprechen-fahnen",
+      "text": "Also marschiert er hin. Auf dem Land von Tarent dürfen seine Männer nichts anrühren. Bald sieht man sein Heer von der Mauer aus. Und nichts passiert.",
+      "see": "The column walks past full orchards, hands stay off; then the banners in the wind before a silent wall",
+      "facts": [
+        "livy-hannibal-spares-the-land-of-tarentum"
+      ]
+    },
+    {
+      "id": "versprechen-leer",
+      "text": "Drei Tage vorher ist nämlich ein römischer Offizier angekommen. Jetzt stehen Wachen an allen Toren, bei Tag und bei Nacht. Hannibal wartet ein paar Tage. Kein Besuch, kein Bote, kein Brief. Da zieht er wieder ab.",
+      "see": "Helmets on the wall, evenly spaced; the sun goes over the camp three times; the tents come down",
+      "facts": [
+        "livy-hannibal-spares-the-land-of-tarentum"
+      ]
+    },
+    {
+      "id": "koepfe-angebot",
+      "text": "Bei der Stadt Benevent steht Gracchus vor seinen Soldaten. Das ist der Mann, der in Cumae den höheren Turm gebaut hat. Viele seiner Männer sind Sklaven. Sie kämpfen für Rom, aber frei sind sie immer noch nicht. Morgen ist Schlacht, sagt er. Wer mir den Kopf eines Feindes bringt, der ist auf der Stelle frei.",
+      "see": "Evening, thousands of faces; Gracchus on a platform of turf; nobody breathes, then the roar",
+      "facts": [
+        "livy-freedom-for-a-head",
+        "livy-cumae-burns-the-tower"
+      ]
+    },
+    {
+      "id": "koepfe-hand",
+      "text": "Am nächsten Tag kämpfen sie vier Stunden, und keiner gewinnt. Schuld sind die Köpfe. Wer einen Feind getötet hat, bleibt stehen und schneidet, mitten im Gedränge. Danach hält er einen Kopf in der Hand, und kein Schwert mehr.",
+      "see": "No blood in close-up: silhouettes against dust; right hands that hold something round, swords stick in the ground",
+      "facts": [
+        "livy-heads-stall-the-battle"
+      ]
+    },
+    {
+      "id": "koepfe-weg",
+      "text": "Weg mit den Köpfen!, lässt Gracchus befehlen. Und später sagt er ihnen: Wenn wir sie heute nicht schlagen, wird hier keiner frei. Da brüllen sie los und rennen. Über achtzehntausend Mann sind gegen sie angetreten. Nicht einmal zweitausend entkommen.",
+      "see": "Something heavy falls into the grass, again and again; hands close around hilts; the red line leaps forward",
+      "facts": [
+        "livy-heads-stall-the-battle",
+        "livy-hanno-loses-his-army-at-beneventum"
+      ]
+    },
+    {
+      "id": "koepfe-schwur",
+      "text": "Gracchus macht sie alle frei. Auch die viertausend, die sich gedrückt haben. Aber die müssen ihm etwas schwören. Solange sie Soldaten sind, essen und trinken sie nur noch im Stehen.",
+      "see": "A hill with four thousand men who look at their feet; one hand goes up, then all",
+      "facts": [
+        "livy-slow-fighters-eat-standing"
+      ]
+    },
+    {
+      "id": "koepfe-fest",
+      "text": "In Benevent stehen die Tische vor den Häusern, und die ganze Stadt feiert mit ihnen. Die Befreiten tragen Filzkappen oder weiße Wolle um den Kopf. Die einen liegen beim Essen. Die anderen stehen.",
+      "see": "Lamps along a street, laughing, white wool; the view follows a row of diners lying down, and then a row of men on their feet, chewing",
+      "facts": [
+        "livy-feast-of-the-freed",
+        "livy-slow-fighters-eat-standing"
+      ]
+    },
+    {
+      "id": "vater-pferd",
+      "text": "In Rom sind zwei neue Konsuln im Amt. Der eine ist der Sohn des alten Fabius. Im Lager geht er seinem Vater entgegen, und der kommt geritten. Vor dem Konsul gehen zwölf Männer mit Rutenbündeln. An elf von ihnen reitet der Alte vorbei, und keiner traut sich, etwas zu sagen. Der zwölfte ruft: Runter vom Pferd! Der Konsul hat es ihm befohlen. Da springt der alte Mann herunter und sagt: Ich wollte nur wissen, mein Sohn, ob du auch weißt, dass du Konsul bist.",
+      "see": "A white-haired man on a horse, very straight; eleven lictors look at the ground, the twelfth swallows and shouts; two old feet land in the dust, and the corner of a mouth twitches",
+      "facts": [
+        "livy-fabius-dismounts-for-his-son"
+      ]
+    },
+    {
+      "id": "geiseln-flucht",
+      "text": "Zurück zu Tarent. In Rom sitzen Geiseln aus dieser Stadt, und besonders streng bewacht man sie nicht. Ein Landsmann besticht zwei Aufseher und führt sie im Dunkeln hinaus. Am Morgen weiß es ganz Rom. Bei Tarracina holt man sie ein. Zurück in Rom werden sie ausgepeitscht und von einem Felsen gestürzt.",
+      "see": "Dusk, a door, figures with covered heads; a road, torches from behind; then a rock against a white sky, empty",
+      "facts": [
+        "livy-tarentine-hostages-killed"
+      ]
+    },
+    {
+      "id": "geiseln-dreizehn",
+      "text": "In Tarent haben die Toten Verwandte und Freunde. Ungefähr dreizehn junge Männer verschwören sich. Einer von ihnen ist Philemenus, der Jäger.",
+      "see": "A room with closed shutters; thirteen hands on one table; behind Philemenus a boar spear leans on the wall",
+      "facts": [
+        "livy-tarentine-hostages-killed",
+        "polybius-conspirators-seized-at-the-camp"
+      ]
+    },
+    {
+      "id": "jaeger-lager",
+      "text": "Nachts schleichen sie zu Hannibals Lager. Die anderen verstecken sich im Wald, nur Philemenus geht weiter, mit einem, der Nikon heißt. Die Wachen packen sie. Wer seid ihr? Das verraten die beiden nicht. Wir wollen den Feldherrn sprechen, sagen sie.",
+      "see": "Moon between trunks, whispering stops; two men walk upright into the light of a watch fire; hands grab them",
+      "facts": [
+        "polybius-conspirators-seized-at-the-camp"
+      ]
+    },
+    {
+      "id": "jaeger-rinder",
+      "text": "Hannibal hört ihnen zu, und er denkt gleich an den Heimweg. Nehmt die ersten Rinder mit, die ihr seht, sagt er. Keiner wird euch etwas tun. So kommen sie mit fetter Beute nach Hause. In Tarent glaubt man ihnen, und viele wollen es ihnen nachmachen.",
+      "see": "Dawn: cattle with bells, herdsmen who look the other way; then roast meat and cheering in the town",
+      "facts": [
+        "polybius-cattle-raid-by-agreement"
+      ]
+    },
+    {
+      "id": "jaeger-vertrag",
+      "text": "Beim nächsten Treffen machen sie einen Vertrag. Tarent wird frei und zahlt nichts an Karthago. Die Häuser der Römer darf Hannibal plündern.",
+      "see": "Two right hands over a camp table; on a wax tablet a plan of the town, some houses have a cross",
+      "facts": [
+        "tarentum-terms-with-hannibal"
+      ]
+    },
+    {
+      "id": "jaeger-spiel",
+      "text": "Philemenus geht jagen, meistens nachts. Alle wissen ja, wie verrückt er danach ist. Er bringt immer etwas mit, für den römischen Kommandanten und für die Männer am Tor. Manches davon hat Hannibal ihm gegeben. Bald muss er nur noch pfeifen, und die kleine Tür geht auf.",
+      "see": "Quick and light: hare, deer, birds change hands at the small door; each time the guard opens faster; at the end only a whistle",
+      "facts": [
+        "polybius-philemenus-the-hunter"
+      ]
+    },
+    {
+      "id": "jaeger-krank",
+      "text": "Auch Hannibal spielt etwas vor. Er lässt verbreiten, dass er krank ist. Sonst fragen sich die Römer noch, warum er so lange an einem Ort bleibt.",
+      "see": "A dark tent, a doctor shakes his head; he leaves, and Hannibal sits up and bends over a map",
+      "facts": [
+        "polybius-hannibal-plays-ill"
+      ]
+    },
+    {
+      "id": "nacht-fest",
+      "text": "Dann kommt der Tag. Der römische Kommandant von Tarent feiert mit seinen Freunden, und schon früh fangen sie an zu trinken. Gegen Abend kommt eine Meldung: Numidische Reiter sind da draußen! Er schickt die Hälfte seiner Reiter los. Mehr nicht.",
+      "see": "Garlands, cups, the light turns orange; a messenger with dust on his face; a hand waves him away and reaches for the wine",
+      "facts": [
+        "polybius-livius-goes-to-bed-drunk",
+        "polybius-philemenus-the-hunter"
+      ]
+    },
+    {
+      "id": "nacht-achtzig",
+      "text": "Nur achtzig Numidier sind es, und das soll aussehen wie ein kleiner Raubzug. Hinter ihnen kommt Hannibal, mit ungefähr zehntausend Mann.",
+      "see": "The map at dusk: eighty dots spread out; behind them, in a gorge, a long dark column lies flat and waits",
+      "facts": [
+        "polybius-hannibal-plays-ill"
+      ]
+    },
+    {
+      "id": "nacht-heimweg",
+      "text": "Nach dem Fest geht der Kommandant nach Hause. Da kommen ihm ein paar junge Leute entgegen und tun so, als hätten sie auch gefeiert. Sie lachen mit ihm und begleiten ihn bis zur Tür. Er geht ins Bett, betrunken und bestens gelaunt. Vor seinem Haus stehen jetzt Verschwörer und passen auf.",
+      "see": "Swaying lamps, arms around shoulders; the door closes; in one second every face in the street is sober",
+      "facts": [
+        "polybius-livius-goes-to-bed-drunk"
+      ]
+    },
+    {
+      "id": "nacht-graeber",
+      "text": "Im Osten von Tarent liegen die Gräber innerhalb der Mauer. Ein Orakel hat das so geraten: Wohnt bei der Mehrheit. Und die Mehrheit, dachten die Tarentiner, das sind die Toten.",
+      "see": "Tombstones in moonlight right up to the city wall, more of them than houses; between the stones somebody breathes",
+      "facts": [
+        "polybius-fires-among-the-tombs"
+      ]
+    },
+    {
+      "id": "nacht-feuer",
+      "text": "Zwischen den Gräbern warten Nikon und seine Freunde. Draußen vor der Mauer leuchtet ein Feuer auf. Das ist Hannibal. Sie zünden auch eins an. Dann wird es draußen wieder dunkel. Das ist das Zeichen. Sie rennen zum Tor, töten die Wachen und brechen die Riegel auf. Hannibal marschiert hinein, ohne auch nur einmal stehen zu bleiben.",
+      "see": "Two small lights in the dark, one outside, one inside; one goes out; running feet, a bolt splinters; the gate swings open in front of a man who simply walks on",
+      "facts": [
+        "polybius-fires-among-the-tombs"
+      ]
+    },
+    {
+      "id": "nacht-du",
+      "text": "Ein Stück weiter, am nächsten Tor. Stell dir vor, dort hast du heute Nacht Wache. Da pfeift jemand. Mach schnell auf, ruft Philemenus, wir haben ein Wildschwein, und das ist schwer! Er hat dir noch jedes Mal etwas abgegeben. Machst du auf?",
+      "see": "From the guard's eyes: a dark stair, a lamp, a small door; a hand on the bolt",
+      "facts": [
+        "polybius-boar-at-the-gate",
+        "polybius-philemenus-the-hunter"
+      ]
+    },
+    {
+      "id": "nacht-wildschwein",
+      "text": "Der Wächter macht auf. Vier Männer kommen mit dem Tier herein. Er fasst in die Borsten, und da schlagen sie zu. Dreißig Libyer schlüpfen durch die kleine Tür. Kurz darauf ist auch das große Tor offen.",
+      "see": "The hand in the bristles again; the lamp falls and goes out; feet in the dark; then the beam of the great gate lifts",
+      "facts": [
+        "polybius-boar-at-the-gate"
+      ]
+    },
+    {
+      "id": "nacht-trompeten",
+      "text": "Vom Theater her blasen römische Trompeten Alarm. Die Soldaten greifen zu den Waffen und laufen in kleinen Gruppen zur Burg. So haben sie es gelernt. Aber die Bläser gehören zu Philemenus. Und in den Straßen warten Hannibals Männer. Sehr viele Römer sterben in dieser Nacht.",
+      "see": "Bronze in moonlight on the empty rows of the theatre; doors fly open, men with half-closed armour; at the next corner a wall of shields",
+      "facts": [
+        "polybius-roman-bugles-in-the-theatre"
+      ]
+    },
+    {
+      "id": "nacht-boot",
+      "text": "Und der Kommandant? Der ist zu betrunken, um noch etwas zu tun, und das weiß er auch. Er rennt mit seinen Dienern zum Hafen, steigt in ein Boot und rettet sich in die Burg.",
+      "see": "Bare feet on wet stones, a boat rocks; he looks back at the torches, a garland still on his head",
+      "facts": [
+        "polybius-livius-escapes-by-boat"
+      ]
+    },
+    {
+      "id": "morgen-strassen",
+      "text": "Als es hell wird, bleiben die Tarentiner in ihren Häusern. Den Lärm haben sie gehört. Das waren sicher die Römer selbst, denken sie. Dann sehen sie, wer da auf der Straße liegt. Es sind tote Römer. Und die Männer, die sie ausplündern, sind Gallier.",
+      "see": "Shutters open a finger wide; a quiet street, a man with a long moustache pulls a helmet off a body",
+      "facts": [
+        "polybius-roman-bugles-in-the-theatre"
+      ]
+    },
+    {
+      "id": "morgen-namen",
+      "text": "Hannibal ruft die Tarentiner auf den Marktplatz, und er ist freundlich. Geht nach Hause, sagt er. Schreibt auf eure Tür, dass hier ein Tarentiner wohnt. Wer aber das Haus eines Römers damit schützen will, der stirbt. Dann schickt er seine Männer los. Jedes Haus, an dem nichts steht, dürfen sie plündern.",
+      "see": "Chalk on wood, everywhere, in a hurry; a street of written doors; then one door without a word, and boots stop",
+      "facts": [
+        "hannibal-takes-tarentum",
+        "polybius-names-on-the-doors"
+      ]
+    },
+    {
+      "id": "burg-hafen",
+      "text": "Tarent gehört Hannibal. Nur eins fehlt ihm noch, die Burg. Sie steht vorn an der Einfahrt zum Hafen, und darin sitzen jetzt die Römer. In welchem Jahr war das? Darüber waren sich schon die alten Schriftsteller nicht einig.",
+      "see": "The map turns green over the town, only the tip of the land stays red; then close: a wall, a moat, sea on both sides",
+      "facts": [
+        "livy-tarentum-year-disputed",
+        "livy-besiegers-nearer-to-hunger",
+        "hannibal-takes-tarentum"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "burg-maschinen",
+      "text": "Hannibal will die Burg stürmen. Seine Maschinen sind fertig. Da bekommen die Römer Verstärkung übers Meer. In der Nacht kommen sie heraus und zerstören jede einzelne.",
+      "see": "Tall engines in a row at sunset; at night one small flame, then a row of flames; Hannibal watches, his face lit",
+      "facts": [
+        "polybius-siege-engines-destroyed-by-night"
+      ]
+    },
+    {
+      "id": "burg-frage",
+      "text": "Wer belagert hier eigentlich wen? Zur Burg kommen Schiffe mit Nachschub. Zur Stadt kommt keins mehr durch. Wir brauchen das Meer, sagt Hannibal. Aber unsere Schiffe liegen hinten im Hafen, sagen die Tarentiner, und an der Einfahrt sitzen die Römer. Wie sollen die da jemals herauskommen?",
+      "see": "Sacks swing up into the citadel; in the town empty market stalls; ships rot at their ropes in the inner harbour",
+      "facts": [
+        "livy-besiegers-nearer-to-hunger",
+        "polybius-ships-on-wheels"
+      ]
+    },
+    {
+      "id": "burg-raeder",
+      "text": "Sie kommen heraus, sagt Hannibal. Dann eben über Land. Vom Hafen führt eine breite Straße durch die Stadt bis ans offene Meer. Schnell werden Wagen gebaut. Menschen und Tiere ziehen. Und eine ganze Flotte rollt durch Tarent.",
+      "see": "Men and oxen in ropes; between house fronts a ship's prow with painted eyes glides past the windows, children run beside it",
+      "facts": [
+        "polybius-ships-on-wheels",
+        "livy-besiegers-nearer-to-hunger"
+      ]
+    },
+    {
+      "id": "burg-winter",
+      "text": "Ein paar Tage später liegen die Schiffe vor der Burg. Trotzdem bekommt Hannibal sie nicht. Er hat jetzt den Hafen, in den Philipp kommen könnte. Nur sitzt der Feind an der Einfahrt.",
+      "see": "The whole picture from above: town green, ships in a half ring, and in the middle one red tip that does not go out",
+      "facts": [
+        "livy-besiegers-nearer-to-hunger",
+        "livy-tarentum-a-port-for-philip",
+        "livy-capua-ringed-by-three-armies"
+      ]
+    },
+    {
+      "id": "gracchus-flavus",
+      "text": "Und Gracchus, der Mann mit den Sklaven? Der hat in Lukanien einen Gastfreund. Er heißt Flavus. Alle hier wollen zurück zu Rom, erzählt ihm Flavus. Aber sie wollen es von dir selbst hören. Komm mit! Gracchus nimmt nur wenige Reiter mit. Flavus führt ihn in ein Tal zwischen Wald und Bergen, und dort wartet der Feind.",
+      "see": "Two riders side by side, one of them talks and smiles; the valley gets narrower; between the trees metal glints",
+      "facts": [
+        "livy-gracchus-ambushed-in-lucania"
+      ]
+    },
+    {
+      "id": "gracchus-tod",
+      "text": "Gracchus springt vom Pferd. Einen Schild hat er nicht dabei. Er wickelt sich den Mantel um den linken Arm und geht auf sie los. So stirbt er. Vielleicht.",
+      "see": "The red cloak winds around an arm, once, twice; a man runs uphill; cut to leaves",
+      "facts": [
+        "livy-gracchus-ambushed-in-lucania"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "gracchus-fluss",
+      "text": "Denn andere erzählen es ganz anders. Er wollte bei Benevent im Fluss baden. Dort haben sie ihn überrascht, nackt und ohne Waffen, und er hat sich mit Steinen gewehrt. Der Historiker Livius kennt beide Geschichten, und noch eine dritte. Was stimmt, das weiß er nicht.",
+      "see": "The same man, now in shallow water; willows; a stone in each hand; the two pictures stand side by side",
+      "facts": [
+        "livy-gracchus-killed-while-washing"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "gracchus-feuer",
+      "text": "Auch vom Begräbnis erzählt man Verschiedenes. Verbreiteter ist diese Geschichte: Hannibal baut dem toten Feind einen Scheiterhaufen, direkt vor seinem Lager. Sein Heer zieht in Waffen daran vorbei, und die Spanier tanzen. Er selbst erweist ihm jede Ehre.",
+      "see": "Night, a great fire; soldiers of many peoples walk past; dancers leap as shadows; Hannibal stands still",
+      "facts": [
+        "livy-hannibal-buries-gracchus"
+      ]
+    },
+    {
+      "id": "gracchus-kappen",
+      "text": "Und seine Soldaten, die früher Sklaven waren? Solange er gelebt hat, haben sie treu gedient. Jetzt gehen sie einfach, als wären sie entlassen. Rom muss sie suchen lassen.",
+      "see": "Standards stuck in the ground, no one beside them; on a road men with felt caps, alone and in pairs, walk away",
+      "facts": [
+        "livy-freed-slaves-go-home",
+        "livy-slow-fighters-eat-standing"
+      ]
+    },
+    {
+      "id": "capua-ring",
+      "text": "Und Capua? Dort graben drei römische Heere einen Ring um die Stadt. Boten laufen zu Hannibal: Hilf uns, sonst sind wir verloren! Die Konsuln werden mir nicht standhalten, sagt er. Mit dieser Hoffnung kehren sie um. Und sie kommen gerade noch hinein.",
+      "see": "From above: three camps, a line of earth that grows around a town from three sides; two runners slip through the last gap",
+      "facts": [
+        "livy-capua-ringed-by-three-armies"
+      ]
+    },
+    {
+      "id": "spanien-brueder",
+      "text": "In Spanien treffen sich zwei Brüder, Publius und Gnaeus Scipio. Der eine ist der Vater, der andere der Onkel von dem jungen Scipio, den du von Cannae kennst. Bisher haben sie hier Hannibals Bruder Hasdrubal aufgehalten, damit er nicht nach Italien zieht. Jetzt wollen sie mehr. Sie wollen den Krieg in Spanien beenden.",
+      "see": "A tent, one lamp, two grey heads that look alike; pebbles for armies on a table",
+      "facts": [
+        "livy-scipios-divide-their-army",
+        "gnaeus-sent-to-iberia",
+        "goldsworthy-scipios-name-in-spain",
+        "livy-scipio-draws-his-sword",
+        "livy-three-generals-confer"
+      ]
+    },
+    {
+      "id": "spanien-teilen",
+      "text": "Drei feindliche Heere stehen gegen sie. Und sie teilen ihr eigenes. Zwei Drittel gehen mit Publius, ein Drittel bleibt bei Gnaeus. Und mit ihm bleiben zwanzigtausend Keltiberer. Die sind erst seit diesem Winter dabei. Und auf die verlassen sich die beiden Brüder.",
+      "see": "One hand pushes the pebbles apart; outside, foreign soldiers around a fire look up and fall silent; the brothers part at a river",
+      "facts": [
+        "livy-scipios-divide-their-army"
+      ]
+    }
+  ]
+}

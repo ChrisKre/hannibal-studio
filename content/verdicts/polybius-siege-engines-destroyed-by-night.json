@@ -1,0 +1,8 @@
+{
+  "fact": "polybius-siege-engines-destroyed-by-night",
+  "hash": "abb9e5b5205120750999ba18cb6b759efc39c485f4e18d7d4c2180959a99efa6",
+  "verdict": "supported",
+  "reason": "8.36: engines complete, reinforcement by sea from Metapontium, sally by night that destroyed all engines, storm abandoned",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

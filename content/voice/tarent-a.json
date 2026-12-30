@@ -1,0 +1,277 @@
+{
+  "script": "tarent-a",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats tarent-a, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/tarent-a/ (outside git).",
+  "beats": [
+    {
+      "id": "wildschwein-pfiff",
+      "text": "Es ist Nacht. Ein Mann steht vor einer Stadtmauer und pfeift. Drinnen kommt der Wächter herunter und schließt die kleine Tür auf. Er kennt das schon. Das ist nur Philemenus, der Jäger.",
+      "spoken": "Es ist Nacht. Ein Mann steht vor einer Stadtmauer und pfeift. Drinnen kommt der Wächter herunter und schließt die kleine Tür auf. Er kennt das schon. Das ist nur Philemenus, der Jäger.",
+      "seconds": 9.643
+    },
+    {
+      "id": "wildschwein-trage",
+      "text": "Diesmal bringt er ein Wildschwein, auf einer Trage. Der Wächter schaut es an und befühlt es. An seinen Anteil denkt er. An die tausend Männer draußen in der Nacht denkt er nicht.",
+      "spoken": "Diesmal bringt er ein Wildschwein, auf einer Trage. Der Wächter schaut es an und befühlt es. An seinen Anteil denkt er. An die tausend Männer draußen in der Nacht denkt er nicht.",
+      "seconds": 9.079
+    },
+    {
+      "id": "titel",
+      "text": "Folge vierzehn: Tarent bei Nacht.",
+      "spoken": "Folge vierzehn: Tarent bei Nacht.",
+      "seconds": 2.071
+    },
+    {
+      "id": "versprechen-fuenf",
+      "text": "Wir gehen noch einmal zurück. Erinnerst du dich an die fünf jungen Männer aus Tarent? Hannibal hatte sie gefangen und freundlich nach Hause geschickt. Nun kommen sie zu ihm und bieten ihm ihre Stadt an. Sobald man dort deine Fahnen sieht, sagen sie, ergibt sie sich.",
+      "spoken": "Wir gehen noch einmal zurück. Erinnerst du dich an die fünf jungen Männer aus Tarent? Hannibal hatte sie gefangen und freundlich nach Hause geschickt. Nun kommen sie zu ihm und bieten ihm ihre Stadt an. Sobald man dort deine Fahnen sieht, sagen sie, ergibt sie sich.",
+      "seconds": 12.832
+    },
+    {
+      "id": "versprechen-hafen",
+      "text": "In Italien geht es jetzt vor allem um Städte. Diese hier will Hannibal unbedingt haben. Tarent ist reich, und es hat einen Hafen, der nach Makedonien zeigt. Falls König Philipp nach Italien kommt, dann wohl hierher.",
+      "spoken": "In Italien geht es jetzt vor allem um Städte. Diese hier will Hannibal unbedingt haben. Tarent ist reich, und es hat einen Hafen, der nach Makedonien zeigt. Falls König Philipp nach Italien kommt, dann wohl hierher.",
+      "seconds": 10.847
+    },
+    {
+      "id": "versprechen-fahnen",
+      "text": "Also marschiert er hin. Auf dem Land von Tarent dürfen seine Männer nichts anrühren. Bald sieht man sein Heer von der Mauer aus. Und nichts passiert.",
+      "spoken": "Also marschiert er hin. Auf dem Land von Tarent dürfen seine Männer nichts anrühren. Bald sieht man sein Heer von der Mauer aus. Und nichts passiert.",
+      "seconds": 6.71
+    },
+    {
+      "id": "versprechen-leer",
+      "text": "Drei Tage vorher ist nämlich ein römischer Offizier angekommen. Jetzt stehen Wachen an allen Toren, bei Tag und bei Nacht. Hannibal wartet ein paar Tage. Kein Besuch, kein Bote, kein Brief. Da zieht er wieder ab.",
+      "spoken": "Drei Tage vorher ist nämlich ein römischer Offizier angekommen. Jetzt stehen Wachen an allen Toren, bei Tag und bei Nacht. Hannibal wartet ein paar Tage. Kein Besuch, kein Bote, kein Brief. Da zieht er wieder ab.",
+      "seconds": 11.047
+    },
+    {
+      "id": "koepfe-angebot",
+      "text": "Im selben Jahr steht Gracchus bei der Stadt Benevent vor seinen Soldaten. Das ist der Mann, der in Cumae den höheren Turm gebaut hat. Viele seiner Männer sind Sklaven. Sie kämpfen für Rom, aber frei sind sie immer noch nicht. Morgen ist Schlacht, sagt er. Wer mir den Kopf eines Feindes bringt, der ist auf der Stelle frei.",
+      "spoken": "Im selben Jahr steht Gracchus bei der Stadt Benevent vor seinen Soldaten. Das ist der Mann, der in Cumae den höheren Turm gebaut hat. Viele seiner Männer sind Sklaven. Sie kämpfen für Rom, aber frei sind sie immer noch nicht. Morgen ist Schlacht, sagt er. Wer mir den Kopf eines Feindes bringt, der ist auf der Stelle frei.",
+      "seconds": 15.8
+    },
+    {
+      "id": "koepfe-hand",
+      "text": "Am nächsten Tag kämpfen sie vier Stunden, und keiner gewinnt. Schuld sind die Köpfe. Wer einen Feind getötet hat, bleibt stehen und schneidet, mitten im Gedränge. Danach hält er einen Kopf in der Hand, und kein Schwert mehr.",
+      "spoken": "Am nächsten Tag kämpfen sie vier Stunden, und keiner gewinnt. Schuld sind die Köpfe. Wer einen Feind getötet hat, bleibt stehen und schneidet, mitten im Gedränge. Danach hält er einen Kopf in der Hand, und kein Schwert mehr.",
+      "seconds": 10.68
+    },
+    {
+      "id": "koepfe-weg",
+      "text": "Weg mit den Köpfen!, lässt Gracchus befehlen. Und später sagt er ihnen: Wenn wir sie heute nicht schlagen, wird hier keiner frei. Da brüllen sie los und rennen. Über achtzehntausend Mann sind gegen sie angetreten. Nicht einmal zweitausend entkommen.",
+      "spoken": "Weg mit den Köpfen!, lässt Gracchus befehlen. Und später sagt er ihnen: Wenn wir sie heute nicht schlagen, wird hier keiner frei. Da brüllen sie los und rennen. Über achtzehntausend Mann sind gegen sie angetreten. Nicht einmal zweitausend entkommen.",
+      "seconds": 12.779
+    },
+    {
+      "id": "koepfe-schwur",
+      "text": "Gracchus macht sie alle frei. Auch die viertausend, die sich gedrückt haben. Aber die müssen ihm etwas schwören. Solange sie Soldaten sind, essen und trinken sie nur noch im Stehen.",
+      "spoken": "Gracchus macht sie alle frei. Auch die viertausend, die sich gedrückt haben. Aber die müssen ihm etwas schwören. Solange sie Soldaten sind, essen und trinken sie nur noch im Stehen.",
+      "seconds": 8.811
+    },
+    {
+      "id": "koepfe-fest",
+      "text": "In Benevent stehen die Tische vor den Häusern, und die ganze Stadt feiert mit ihnen. Die Befreiten tragen Filzkappen oder weiße Wolle um den Kopf. Die einen liegen beim Essen. Die anderen stehen.",
+      "spoken": "In Benevent stehen die Tische vor den Häusern, und die ganze Stadt feiert mit ihnen. Die Befreiten tragen Filzkappen oder weiße Wolle um den Kopf. Die einen liegen beim Essen. Die anderen stehen.",
+      "seconds": 9.61
+    },
+    {
+      "id": "vater-pferd",
+      "text": "Rom wählt zwei neue Konsuln. Der eine ist der Sohn des alten Fabius. Im Lager geht er seinem Vater entgegen, und der kommt geritten. Vor dem Konsul gehen zwölf Männer mit Rutenbündeln. An elf von ihnen reitet der Alte vorbei, und keiner traut sich, etwas zu sagen. Der zwölfte ruft: Runter vom Pferd! Der Konsul hat es ihm befohlen. Da springt der alte Mann herunter und sagt: Ich wollte nur wissen, mein Sohn, ob du auch weißt, dass du Konsul bist.",
+      "spoken": "Rom wählt zwei neue Konsuln. Der eine ist der Sohn des alten Fabius. Im Lager geht er seinem Vater entgegen, und der kommt geritten. Vor dem Konsul gehen zwölf Männer mit Rutenbündeln. An elf von ihnen reitet der Alte vorbei, und keiner traut sich, etwas zu sagen. Der zwölfte ruft: Runter vom Pferd! Der Konsul hat es ihm befohlen. Da springt der alte Mann herunter und sagt: Ich wollte nur wissen, mein Sohn, ob du auch weißt, dass du Konsul bist.",
+      "seconds": 23.827
+    },
+    {
+      "id": "geiseln-flucht",
+      "text": "Zurück zu Tarent. In Rom sitzen Geiseln aus dieser Stadt, und besonders streng bewacht man sie nicht. Ein Landsmann besticht zwei Aufseher und führt sie im Dunkeln hinaus. Am Morgen weiß es ganz Rom. Bei Tarracina holt man sie ein. Zurück in Rom werden sie ausgepeitscht und von einem Felsen gestürzt.",
+      "spoken": "Zurück zu Tarent. In Rom sitzen Geiseln aus dieser Stadt, und besonders streng bewacht man sie nicht. Ein Landsmann besticht zwei Aufseher und führt sie im Dunkeln hinaus. Am Morgen weiß es ganz Rom. Bei Tarracina holt man sie ein. Zurück in Rom werden sie ausgepeitscht und von einem Felsen gestürzt.",
+      "seconds": 15.901
+    },
+    {
+      "id": "geiseln-dreizehn",
+      "text": "In Tarent haben die Toten Verwandte und Freunde. Ungefähr dreizehn junge Männer verschwören sich. Einer von ihnen ist Philemenus, der Jäger.",
+      "spoken": "In Tarent haben die Toten Verwandte und Freunde. Ungefähr dreizehn junge Männer verschwören sich. Einer von ihnen ist Philemenus, der Jäger.",
+      "seconds": 7.535
+    },
+    {
+      "id": "jaeger-lager",
+      "text": "Nachts schleichen sie zu Hannibals Lager. Die anderen verstecken sich im Wald, nur Philemenus geht weiter, mit einem, der Nikon heißt. Die Wachen packen sie. Wer seid ihr? Das verraten die beiden nicht. Wir wollen den Feldherrn sprechen, sagen sie.",
+      "spoken": "Nachts schleichen sie zu Hannibals Lager. Die anderen verstecken sich im Wald, nur Philemenus geht weiter, mit einem, der Nikon heißt. Die Wachen packen sie. Wer seid ihr? Das verraten die beiden nicht. Wir wollen den Feldherrn sprechen, sagen sie.",
+      "seconds": 12.16
+    },
+    {
+      "id": "jaeger-rinder",
+      "text": "Hannibal hört ihnen zu, und er denkt gleich an den Heimweg. Nehmt die ersten Rinder mit, die ihr seht, sagt er. Keiner wird euch etwas tun. So kommen sie mit fetter Beute nach Hause. In Tarent glaubt man ihnen, und manche wollen es ihnen gleich nachmachen.",
+      "spoken": "Hannibal hört ihnen zu, und er denkt gleich an den Heimweg. Nehmt die ersten Rinder mit, die ihr seht, sagt er. Keiner wird euch etwas tun. So kommen sie mit fetter Beute nach Hause. In Tarent glaubt man ihnen, und manche wollen es ihnen gleich nachmachen.",
+      "seconds": 12.212
+    },
+    {
+      "id": "jaeger-vertrag",
+      "text": "Beim nächsten Treffen machen sie einen Vertrag. Tarent wird frei und zahlt nichts an Karthago. Die Häuser der Römer darf Hannibal plündern.",
+      "spoken": "Beim nächsten Treffen machen sie einen Vertrag. Tarent wird frei und zahlt nichts an Karthago. Die Häuser der Römer darf Hannibal plündern.",
+      "seconds": 6.827
+    },
+    {
+      "id": "jaeger-spiel",
+      "text": "Philemenus geht jagen, meistens nachts. Alle wissen ja, wie verrückt er danach ist. Er bringt immer etwas mit, für den römischen Kommandanten und für die Männer am Tor. Manches davon hat Hannibal ihm gegeben. Bald muss er nur noch pfeifen, und die kleine Tür geht auf.",
+      "spoken": "Philemenus geht jagen, meistens nachts. Alle wissen ja, wie verrückt er danach ist. Er bringt immer etwas mit, für den römischen Kommandanten und für die Männer am Tor. Manches davon hat Hannibal ihm gegeben. Bald muss er nur noch pfeifen, und die kleine Tür geht auf.",
+      "seconds": 13.301
+    },
+    {
+      "id": "jaeger-krank",
+      "text": "Auch Hannibal spielt etwas vor. Er lässt verbreiten, dass er krank ist. Sonst fragen sich die Römer noch, warum er so lange an einem Ort bleibt.",
+      "spoken": "Auch Hannibal spielt etwas vor. Er lässt verbreiten, dass er krank ist. Sonst fragen sich die Römer noch, warum er so lange an einem Ort bleibt.",
+      "seconds": 7.148
+    },
+    {
+      "id": "nacht-fest",
+      "text": "Dann kommt der Tag. Der römische Kommandant von Tarent feiert mit seinen Freunden, und schon früh fangen sie an zu trinken. Gegen Abend kommt eine Meldung: Numidische Reiter sind da draußen! Er schickt die Hälfte seiner Reiter los. Mehr nicht.",
+      "spoken": "Dann kommt der Tag. Der römische Kommandant von Tarent feiert mit seinen Freunden, und schon früh fangen sie an zu trinken. Gegen Abend kommt eine Meldung: Numidische Reiter sind da draußen! Er schickt die Hälfte seiner Reiter los. Mehr nicht.",
+      "seconds": 11.873
+    },
+    {
+      "id": "nacht-achtzig",
+      "text": "Nur achtzig Numidier sind es, und das soll aussehen wie ein kleiner Raubzug. Hinter ihnen kommt Hannibal, mit ungefähr zehntausend Mann.",
+      "spoken": "Nur achtzig Numidier sind es, und das soll aussehen wie ein kleiner Raubzug. Hinter ihnen kommt Hannibal, mit ungefähr zehntausend Mann.",
+      "seconds": 6.994
+    },
+    {
+      "id": "nacht-heimweg",
+      "text": "Nach dem Fest geht der Kommandant nach Hause. Da kommen ihm ein paar junge Leute entgegen und tun so, als hätten sie auch gefeiert. Sie lachen mit ihm und begleiten ihn bis zur Tür. Er geht ins Bett, betrunken und bestens gelaunt. Vor seinem Haus stehen jetzt Verschwörer und passen auf.",
+      "spoken": "Nach dem Fest geht der Kommandant nach Hause. Da kommen ihm ein paar junge Leute entgegen und tun so, als hätten sie auch gefeiert. Sie lachen mit ihm und begleiten ihn bis zur Tür. Er geht ins Bett, betrunken und bestens gelaunt. Vor seinem Haus stehen jetzt Verschwörer und passen auf.",
+      "seconds": 14.718
+    },
+    {
+      "id": "nacht-graeber",
+      "text": "Im Osten von Tarent liegen die Gräber innerhalb der Mauer. Ein Orakel hat das so geraten: Wohnt bei der Mehrheit. Und die Mehrheit, dachten die Tarentiner, das sind die Toten.",
+      "spoken": "Im Osten von Tarent liegen die Gräber innerhalb der Mauer. Ein Orakel hat das so geraten: Wohnt bei der Mehrheit. Und die Mehrheit, dachten die Tarentiner, das sind die Toten.",
+      "seconds": 8.483
+    },
+    {
+      "id": "nacht-feuer",
+      "text": "Zwischen den Gräbern warten Nikon und seine Freunde. Draußen vor der Mauer leuchtet ein Feuer auf. Das ist Hannibal. Sie zünden auch eins an. Dann wird es draußen wieder dunkel. Das ist das Zeichen. Sie rennen zum Tor, töten die Wachen und brechen die Riegel auf. Hannibal marschiert hinein, ohne auch nur einmal stehen zu bleiben.",
+      "spoken": "Zwischen den Gräbern warten Nikon und seine Freunde. Draußen vor der Mauer leuchtet ein Feuer auf. Das ist Hannibal. Sie zünden auch eins an. Dann wird es draußen wieder dunkel. Das ist das Zeichen. Sie rennen zum Tor, töten die Wachen und brechen die Riegel auf. Hannibal marschiert hinein, ohne auch nur einmal stehen zu bleiben.",
+      "seconds": 17.215
+    },
+    {
+      "id": "nacht-du",
+      "text": "Ein Stück weiter, am nächsten Tor. Stell dir vor, dort hast du heute Nacht Wache. Da pfeift jemand. Mach schnell auf, ruft Philemenus, wir haben ein Wildschwein, und das ist schwer! Er hat dir noch jedes Mal etwas abgegeben. Machst du auf?",
+      "spoken": "Ein Stück weiter, am nächsten Tor. Stell dir vor, dort hast du heute Nacht Wache. Da pfeift jemand. Mach schnell auf, ruft Philemenus, wir haben ein Wildschwein, und das ist schwer! Er hat dir noch jedes Mal etwas abgegeben. Machst du auf?",
+      "seconds": 11.322
+    },
+    {
+      "id": "nacht-wildschwein",
+      "text": "Der Wächter macht auf. Vier Männer kommen mit dem Tier herein. Er fasst in die Borsten, und da schlagen sie zu. Dreißig Libyer schlüpfen durch die kleine Tür. Kurz darauf ist auch das große Tor offen.",
+      "spoken": "Der Wächter macht auf. Vier Männer kommen mit dem Tier herein. Er fasst in die Borsten, und da schlagen sie zu. Dreißig Libyer schlüpfen durch die kleine Tür. Kurz darauf ist auch das große Tor offen.",
+      "seconds": 10.326
+    },
+    {
+      "id": "nacht-trompeten",
+      "text": "Vom Theater her blasen römische Trompeten Alarm. Die Soldaten greifen zu den Waffen und laufen in kleinen Gruppen zur Burg. So haben sie es gelernt. Aber die Bläser gehören zu Philemenus. Und in den Straßen warten Hannibals Männer. Sehr viele Römer sterben in dieser Nacht.",
+      "spoken": "Vom Theater her blasen römische Trompeten Alarm. Die Soldaten greifen zu den Waffen und laufen in kleinen Gruppen zur Burg. So haben sie es gelernt. Aber die Bläser gehören zu Philemenus. Und in den Straßen warten Hannibals Männer. Sehr viele Römer sterben in dieser Nacht.",
+      "seconds": 14.09
+    },
+    {
+      "id": "nacht-boot",
+      "text": "Und der Kommandant? Der ist zu betrunken, um noch etwas zu tun, und das weiß er auch. Er rennt mit seinen Dienern zum Hafen, steigt in ein Boot und rettet sich in die Burg.",
+      "spoken": "Und der Kommandant? Der ist zu betrunken, um noch etwas zu tun, und das weiß er auch. Er rennt mit seinen Dienern zum Hafen, steigt in ein Boot und rettet sich in die Burg.",
+      "seconds": 8.3
+    },
+    {
+      "id": "morgen-strassen",
+      "text": "Als es hell wird, bleiben die Tarentiner in ihren Häusern. Den Lärm haben sie gehört. Das waren sicher die Römer selbst, denken sie. Dann sehen sie, wer da auf der Straße liegt. Es sind tote Römer. Und die Männer, die sie ausplündern, sind Gallier.",
+      "spoken": "Als es hell wird, bleiben die Tarentiner in ihren Häusern. Den Lärm haben sie gehört. Das waren sicher die Römer selbst, denken sie. Dann sehen sie, wer da auf der Straße liegt. Es sind tote Römer. Und die Männer, die sie ausplündern, sind Gallier.",
+      "seconds": 12.923
+    },
+    {
+      "id": "morgen-namen",
+      "text": "Hannibal ruft die Tarentiner auf den Marktplatz, und er ist freundlich. Geht nach Hause, sagt er. Schreibt auf eure Tür, dass hier ein Tarentiner wohnt. Wer aber das Haus eines Römers damit schützen will, der stirbt. Dann schickt er seine Männer los. Jedes Haus, an dem nichts steht, dürfen sie plündern.",
+      "spoken": "Hannibal ruft die Tarentiner auf den Marktplatz, und er ist freundlich. Geht nach Hause, sagt er. Schreibt auf eure Tür, dass hier ein Tarentiner wohnt. Wer aber das Haus eines Römers damit schützen will, der stirbt. Dann schickt er seine Männer los. Jedes Haus, an dem nichts steht, dürfen sie plündern.",
+      "seconds": 15.548
+    },
+    {
+      "id": "burg-hafen",
+      "text": "Tarent gehört Hannibal. Nur eins fehlt ihm noch, die Burg. Sie steht vorn an der Einfahrt zum Hafen, und darin sitzen jetzt die Römer. In welchem Jahr war das? Darüber waren sich schon die alten Schriftsteller nicht einig.",
+      "spoken": "Tarent gehört Hannibal. Nur eins fehlt ihm noch, die Burg. Sie steht vorn an der Einfahrt zum Hafen, und darin sitzen jetzt die Römer. In welchem Jahr war das? Darüber waren sich schon die alten Schriftsteller nicht einig.",
+      "seconds": 10.755
+    },
+    {
+      "id": "burg-maschinen",
+      "text": "Hannibal will die Burg stürmen. Seine Maschinen sind fertig. Da bekommen die Römer Verstärkung übers Meer. In der Nacht kommen sie heraus und zerstören jede einzelne.",
+      "spoken": "Hannibal will die Burg stürmen. Seine Maschinen sind fertig. Da bekommen die Römer Verstärkung übers Meer. In der Nacht kommen sie heraus und zerstören jede einzelne.",
+      "seconds": 8.684
+    },
+    {
+      "id": "burg-frage",
+      "text": "Wer belagert hier eigentlich wen? Zur Burg kommen Schiffe mit Nachschub. Zur Stadt kommt keins mehr durch. Wir brauchen das Meer, sagt Hannibal. Aber unsere Schiffe liegen hinten im Hafen, sagen die Tarentiner, und an der Einfahrt sitzen die Römer. Wie sollen die da jemals herauskommen?",
+      "spoken": "Wer belagert hier eigentlich wen? Zur Burg kommen Schiffe mit Nachschub. Zur Stadt kommt keins mehr durch. Wir brauchen das Meer, sagt Hannibal. Aber unsere Schiffe liegen hinten im Hafen, sagen die Tarentiner, und an der Einfahrt sitzen die Römer. Wie sollen die da jemals herauskommen?",
+      "seconds": 14.403
+    },
+    {
+      "id": "burg-raeder",
+      "text": "Sie kommen heraus, sagt Hannibal. Dann eben über Land. Vom Hafen führt eine breite Straße durch die Stadt bis ans offene Meer. Schnell werden Wagen gebaut. Menschen und Tiere ziehen. Und eine ganze Flotte rollt durch Tarent.",
+      "spoken": "Sie kommen heraus, sagt Hannibal. Dann eben über Land. Vom Hafen führt eine breite Straße durch die Stadt bis ans offene Meer. Schnell werden Wagen gebaut. Menschen und Tiere ziehen. Und eine ganze Flotte rollt durch Tarent.",
+      "seconds": 12.005
+    },
+    {
+      "id": "burg-winter",
+      "text": "Ein paar Tage später liegen die Schiffe vor der Burg. Trotzdem bekommt Hannibal sie nicht. Er hat jetzt den Hafen, in den Philipp kommen könnte. Nur sitzt der Feind an der Einfahrt.",
+      "spoken": "Ein paar Tage später liegen die Schiffe vor der Burg. Trotzdem bekommt Hannibal sie nicht. Er hat jetzt den Hafen, in den Philipp kommen könnte. Nur sitzt der Feind an der Einfahrt.",
+      "seconds": 8.313
+    },
+    {
+      "id": "gracchus-flavus",
+      "text": "Und Gracchus, der Mann mit den Sklaven? Der hat in Lukanien einen Gastfreund. Er heißt Flavus. Alle hier wollen zurück zu Rom, erzählt ihm Flavus. Aber sie wollen es von dir selbst hören. Komm mit! Gracchus nimmt nur wenige Reiter mit. Flavus führt ihn in ein Tal zwischen Wald und Bergen, und dort wartet der Feind.",
+      "spoken": "Und Gracchus, der Mann mit den Sklaven? Der hat in Lukanien einen Gastfreund. Er heißt Flavus. Alle hier wollen zurück zu Rom, erzählt ihm Flavus. Aber sie wollen es von dir selbst hören. Komm mit! Gracchus nimmt nur wenige Reiter mit. Flavus führt ihn in ein Tal zwischen Wald und Bergen, und dort wartet der Feind.",
+      "seconds": 16.428
+    },
+    {
+      "id": "gracchus-tod",
+      "text": "Gracchus springt vom Pferd. Einen Schild hat er nicht dabei. Er wickelt sich den Mantel um den linken Arm und geht auf sie los. So stirbt er. Vielleicht.",
+      "spoken": "Gracchus springt vom Pferd. Einen Schild hat er nicht dabei. Er wickelt sich den Mantel um den linken Arm und geht auf sie los. So stirbt er. Vielleicht.",
+      "seconds": 7.946
+    },
+    {
+      "id": "gracchus-fluss",
+      "text": "Denn andere erzählen es ganz anders. Er wollte bei Benevent im Fluss baden. Dort haben sie ihn überrascht, nackt und ohne Waffen, und er hat sich mit Steinen gewehrt. Der Historiker Livius kennt beide Geschichten, und noch eine dritte. Was stimmt, das weiß er nicht.",
+      "spoken": "Denn andere erzählen es ganz anders. Er wollte bei Benevent im Fluss baden. Dort haben sie ihn überrascht, nackt und ohne Waffen, und er hat sich mit Steinen gewehrt. Der Historiker Livius kennt beide Geschichten, und noch eine dritte. Was stimmt, das weiß er nicht.",
+      "seconds": 13.478
+    },
+    {
+      "id": "gracchus-feuer",
+      "text": "Auch vom Begräbnis erzählt man Verschiedenes. Verbreiteter ist diese Geschichte: Hannibal baut dem toten Feind einen Scheiterhaufen, direkt vor seinem Lager. Sein Heer zieht in Waffen daran vorbei, und die Spanier tanzen. Er selbst erweist ihm jede Ehre.",
+      "spoken": "Auch vom Begräbnis erzählt man Verschiedenes. Verbreiteter ist diese Geschichte: Hannibal baut dem toten Feind einen Scheiterhaufen, direkt vor seinem Lager. Sein Heer zieht in Waffen daran vorbei, und die Spanier tanzen. Er selbst erweist ihm jede Ehre.",
+      "seconds": 13.016
+    },
+    {
+      "id": "gracchus-kappen",
+      "text": "Und seine Soldaten, die früher Sklaven waren? Solange er gelebt hat, haben sie treu gedient. Jetzt gehen sie einfach, als wären sie entlassen. Rom muss sie suchen lassen.",
+      "spoken": "Und seine Soldaten, die früher Sklaven waren? Solange er gelebt hat, haben sie treu gedient. Jetzt gehen sie einfach, als wären sie entlassen. Rom muss sie suchen lassen.",
+      "seconds": 8.593
+    },
+    {
+      "id": "capua-ring",
+      "text": "Und Capua? Dort graben drei römische Heere einen Ring um die Stadt. Boten laufen zu Hannibal: Hilf uns, sonst sind wir verloren! Die Konsuln werden mir nicht standhalten, sagt er. Mit dieser Hoffnung kehren sie um. Und sie kommen gerade noch hinein.",
+      "spoken": "Und Capua? Dort graben drei römische Heere einen Ring um die Stadt. Boten laufen zu Hannibal: Hilf uns, sonst sind wir verloren! Die Konsuln werden mir nicht standhalten, sagt er. Mit dieser Hoffnung kehren sie um. Und sie kommen gerade noch hinein.",
+      "seconds": 13.006
+    },
+    {
+      "id": "spanien-brueder",
+      "text": "In Spanien treffen sich zwei Brüder, Publius und Gnaeus Scipio. Der eine ist der Vater, der andere der Onkel von dem jungen Scipio, den du von Cannae kennst. Bisher haben sie hier Hannibals Bruder Hasdrubal aufgehalten, damit er nicht nach Italien zieht. Jetzt wollen sie mehr. Sie wollen den Krieg in Spanien beenden.",
+      "spoken": "In Spanien treffen sich zwei Brüder, Publius und Gnaeus Scipio. Der eine ist der Vater, der andere der Onkel von dem jungen Scipio, den du von Cannae kennst. Bisher haben sie hier Hannibals Bruder Hasdrubal aufgehalten, damit er nicht nach Italien zieht. Jetzt wollen sie mehr. Sie wollen den Krieg in Spanien beenden.",
+      "seconds": 16.359
+    },
+    {
+      "id": "spanien-teilen",
+      "text": "Drei feindliche Heere stehen gegen sie. Und sie teilen ihr eigenes. Zwei Drittel gehen mit Publius, ein Drittel bleibt bei Gnaeus. Und mit ihm bleiben zwanzigtausend Keltiberer. Die sind erst seit diesem Winter dabei. Und auf die verlassen sich die beiden Brüder.",
+      "spoken": "Drei feindliche Heere stehen gegen sie. Und sie teilen ihr eigenes. Zwei Drittel gehen mit Publius, ein Drittel bleibt bei Gnaeus. Und mit ihm bleiben zwanzigtausend Keltiberer. Die sind erst seit diesem Winter dabei. Und auf die verlassen sich die beiden Brüder.",
+      "seconds": 13.232
+    }
+  ]
+}
