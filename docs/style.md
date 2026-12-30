@@ -1,6 +1,6 @@
 # Style guide
 
-How the videos look, so that twenty minutes of film look like one hand and nobody has to guess. There is **one look, the block style** (owner, 26 December 2026, [decisions](decisions.md)). The studio draws every scene in it ([renderer](features/renderer/README.md)). The looks before it are deleted ([#458](https://github.com/ChrisKre/hannibal-studio/issues/458)).
+How the videos look, so that twenty minutes of film look like one hand and nobody has to guess. **This page is for every series whose start page names the block style**; the map explainers choose a look per film ([their start page](../series/explainer/README.md)). Here there is **one look, the block style** (owner, 26 December 2026, [decisions](decisions.md)). The studio draws every scene in it ([renderer](features/renderer/README.md)). The looks before it are deleted ([#458](https://github.com/ChrisKre/hannibal-studio/issues/458)).
 
 Each row says where it stands:
 

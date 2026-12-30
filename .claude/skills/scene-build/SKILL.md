@@ -13,7 +13,7 @@ Change scenes **only through the studio tools**: `npm run studio -- op BATCH.jso
 
 ## Which look
 
-The film's look is the [block style](../../../docs/style.md#the-block-style) (decided 26 Dec 2026). The tools below draw it ([what is built](../../../docs/features/renderer/README.md)); a still says so when a scene shows something blocks cannot draw yet. Build with what the catalogue has, one group per body the sources name. Not yet in the tools, so do not write them into a scene: the kind of troops, front width, form line, give way, break, hide, circle, throw. When a beat needs one, note it in the brief's `needs`.
+The look is the one your series' start page names ([AGENTS.md](../../../AGENTS.md)). This skill builds only what the studio's tools draw, and that is the [block style](../../../docs/style.md#the-block-style) (decided 26 Dec 2026). The tools below draw it ([what is built](../../../docs/features/renderer/README.md)); a still says so when a scene shows something blocks cannot draw yet. Build with what the catalogue has, one group per body the sources name. Not yet in the tools, so do not write them into a scene: the kind of troops, front width, form line, give way, break, hide, circle, throw. When a beat needs one, note it in the brief's `needs`.
 
 ## 1. Read
 
