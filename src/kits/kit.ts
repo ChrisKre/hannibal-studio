@@ -120,6 +120,8 @@ export interface Folk {
   /** How much he walks and how much he fights, 0 to 1. */
   go: number;
   war: number;
+  /** Metres he has gone for himself, by which he steps; without it he steps with his group. */
+  walked?: number;
 }
 /** A shield that is on nobody's arm: carried off its place, falling, or on the ground. The renderer draws it as those of its side look, in every look of the troops. */
 export interface Shield {

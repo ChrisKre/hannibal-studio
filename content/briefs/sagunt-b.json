@@ -1,0 +1,4821 @@
+{
+  "format": 1,
+  "script": "sagunt-b",
+  "episode": "sagunt",
+  "version": 1,
+  "fidelity": "board",
+  "changes": [
+    {
+      "version": 1,
+      "what": "First storyboard of episode 2: eleven scenes, ten cuts, three maps and one drawn picture. The town is drawn with the accepted siege kit; the pictures are sketches.",
+      "answers": []
+    }
+  ],
+  "approved": {
+    "version": 1,
+    "at": "2026-12-30T20:39:30Z"
+  },
+  "header": {
+    "stages": [
+      {
+        "stage": "saguntum",
+        "beats": "Scene 1, auftakt-speer to auftakt-stadt",
+        "why": "The opening: a man falls before a wall, and the town behind it."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 2, titel to tajo-feldherr",
+        "why": "A year earlier: Hannibal keeps clear of Saguntum."
+      },
+      {
+        "stage": "tagus",
+        "beats": "Scene 3, tajo-ueberfall to tajo-fluss",
+        "why": "The battle at the river, from the ambush to the flight."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 4, tajo-ergebnis to plan-hannibal",
+        "why": "Eleven beats of moves between Spain, Rome and Carthage in one still picture."
+      },
+      {
+        "stage": "saguntum",
+        "beats": "Scene 5, mauer-stadt to bresche-sieg",
+        "why": "The assault, from the burning fields to the breach that holds."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 6, rat-zweifel to rat-antwort",
+        "why": "What the others say meanwhile."
+      },
+      {
+        "stage": "saguntum",
+        "beats": "Scene 7, kleiner-nacht to kleiner-stadt",
+        "why": "The town grows smaller."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 8, kleiner-rom to kleiner-chance",
+        "why": "Why Rome does not come."
+      },
+      {
+        "stage": "saguntum",
+        "beats": "Scene 9, kleiner-maharbal to feuer-bilanz",
+        "why": "The end, from the last hope to the ruin."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 10, toga-beute to toga-gesandte",
+        "why": "What the fall means for all three cities."
+      },
+      {
+        "stage": "drawn",
+        "beats": "Scene 11, toga-falte to toga-falte",
+        "why": "Peace or war, in one fold of cloth."
+      }
+    ],
+    "theme": "Block style, signs in the medieval book. The town and its siege look as accepted on 26 December 2026.",
+    "light": "The low sun. Given by a source: the night at the ford, the night at the breach, Alkon's night. Everything else is assumed and marked on its card.",
+    "counters": "Small men everywhere in the film; the sketches at the walls still show blocks, because the siege kit has no men. Saguntum is violet.",
+    "standards": "Hannibal leads the episode: his portrait close up, his banner on the wide map. In the opening he stays unnamed for one beat.",
+    "effects": "Two fights that decide something: the river (45 to 60 seconds) and the breach (60 to 90 seconds). Nothing of the killing at the end is shown.",
+    "needs": [
+      "The siege in the studio: a walled town, manned walls, sheds, rams, the siege tower, throwers, a wall and towers that fall, new walls that grow, burning houses",
+      "A new piece of ground at the Tagus (built for the sketches, not yet in the studio) and the hill of Saguntum as a stage",
+      "Fights in the water; men carried away by a river",
+      "Burning javelins close up",
+      "Single persons close up: Alkon, Alorcus",
+      "A letter or portrait for Maharbal",
+      "Ships in Saguntum's violet; a colour for the Iberian peoples",
+      "A plan, a possibility or a doubted tale shown paler than what happens; coins",
+      "A drawn council hall"
+    ],
+    "open": [
+      "The place of the battle at the Tagus is not known; ours is a guess",
+      "The outline of the town, the citadel, the breach, the market and the council are invented",
+      "The river battle is 13 km wide; the siege views are narrower than 4 km because the town is only about 1 km long",
+      "Fixed views: two of the wide map, one of the river, two of the town"
+    ]
+  },
+  "beats": [
+    {
+      "id": "auftakt-speer",
+      "made_from": "7f88722badab",
+      "stage": "saguntum",
+      "camera": {
+        "start": "Scene 1. The walls of Saguntum, 880 m wide, opening once to the whole town, 1,800 m",
+        "end": "The same: the camera stands still",
+        "why": "The opening shows the place of the whole episode; it is the first picture the viewer sees"
+      },
+      "happens": "At the foot of a high wall. Rams swing under their sheds, spears rain down. One small group walks too close. A single spear hits; the group closes over the man, and the crowd behind it breaks apart.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Too close to the wall, left of the rams",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        },
+        {
+          "id": "angreifer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "fight",
+            "rout"
+          ],
+          "where": "Before the wall",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        },
+        {
+          "id": "verteidiger",
+          "element": "counter.foot",
+          "side": "saguntum",
+          "do": [
+            "fight"
+          ],
+          "where": "On the wall",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        },
+        {
+          "id": "rammen",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "fight"
+          ],
+          "where": "Under sheds at the wall",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "His name is not shown: no sign, no portrait before the next card",
+        "Cannot be drawn yet: a walled city that breaks, manned walls, rams, sheds (the look is decided, the studio cannot draw it)"
+      ],
+      "words": [],
+      "sound": "Wood on stone, shouting, then one hit",
+      "sources": [
+        {
+          "element": "hannibal: Too close to the wall, left of the rams",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        },
+        {
+          "element": "angreifer: Before the wall",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        },
+        {
+          "element": "verteidiger: On the wall",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        },
+        {
+          "element": "rammen: Under sheds at the wall",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        },
+        {
+          "element": "Outline of the wall, citadel, houses, the place of the breach",
+          "tag": "invented",
+          "why": "Accepted with the look of the siege on 26 December; the sources name none of them"
+        },
+        {
+          "element": "The troops are drawn as blocks",
+          "tag": "invented",
+          "why": "The sketch kit has no small men; in the film they are small men, as everywhere"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "auftakt-stadt",
+      "made_from": "a32e10134519",
+      "stage": "saguntum",
+      "camera": {
+        "start": "Scene 1. The walls of Saguntum, 880 m wide, opening once to the whole town, 1,800 m",
+        "end": "Rises to the whole town, 1,800 m wide, and stands still",
+        "why": "One move: from the man to the town that stops him"
+      },
+      "happens": "The camera rises once, until the whole town lies there on its hill, with green camps all round it. The name Hannibal appears on the fallen man's group. Nothing comes from the sea.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Before the wall",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        },
+        {
+          "id": "ring",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "All round the town",
+          "facts": [
+            "livy-150000-at-saguntum"
+          ]
+        },
+        {
+          "id": "stadt",
+          "element": "counter.foot",
+          "side": "saguntum",
+          "do": [],
+          "where": "On the walls",
+          "facts": [
+            "livy-saguntum-grows-smaller"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: the whole walled town close up"
+      ],
+      "words": [
+        "Card for a new person: 'Hannibal'",
+        "City name: 'Sagunt'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Before the wall",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        },
+        {
+          "element": "ring: All round the town",
+          "tag": "fact",
+          "facts": [
+            "livy-150000-at-saguntum"
+          ]
+        },
+        {
+          "element": "stadt: On the walls",
+          "tag": "fact",
+          "facts": [
+            "livy-saguntum-grows-smaller"
+          ]
+        },
+        {
+          "element": "Outline of the wall, citadel, houses, the place of the breach",
+          "tag": "invented",
+          "why": "Accepted with the look of the siege on 26 December; the sources name none of them"
+        },
+        {
+          "element": "The troops are drawn as blocks",
+          "tag": "invented",
+          "why": "The sketch kit has no small men; in the film they are small men, as everywhere"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "titel",
+      "made_from": "bd237b2a0bb8",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. View A, 900 km wide: Spain",
+        "end": "The same: the camera stands still",
+        "why": "The first wide view of the episode; only Spain"
+      },
+      "happens": "The coast of Spain, dark. The title stands on it, then the light comes up.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "titel",
+          "element": "sign.question",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the coast",
+          "tag": "assumed",
+          "why": "The episode's title, no claim"
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "no hour",
+        "sure": "assumed",
+        "why": "A title, not a moment."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Title: 'Folge 2: Sagunt'"
+      ],
+      "sources": [
+        {
+          "element": "titel: Over the coast",
+          "tag": "assumed",
+          "why": "The episode's title, no claim"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "tajo-feldherr",
+      "made_from": "ea1346a5636f",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. View A, 900 km wide: Spain",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Hannibal's banner leaves New Carthage. It comes close to the violet town on the coast, keeps its distance and turns inland, to the north-west. Two towns there turn green.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "From New Carthage past Saguntum to the Vaccaei",
+          "facts": [
+            "polybius-hannibal-spared-saguntum-at-first",
+            "livy-hermandica-and-arbocala"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Behind the banner",
+          "facts": [
+            "livy-hermandica-and-arbocala"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: towns that change hands"
+      ],
+      "words": [
+        "Date plate: 'Sommer 220 v. Chr.'",
+        "City name: 'Sagunt'",
+        "Name of the people: 'Vakkäer'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: From New Carthage past Saguntum to the Vaccaei",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibal-spared-saguntum-at-first",
+            "livy-hermandica-and-arbocala"
+          ]
+        },
+        {
+          "element": "heer: Behind the banner",
+          "tag": "fact",
+          "facts": [
+            "livy-hermandica-and-arbocala"
+          ]
+        },
+        {
+          "element": "That his way leads past Saguntum in sight",
+          "tag": "invented",
+          "why": "The script says he keeps clear of it; the way itself is not known"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "tajo-ueberfall",
+      "made_from": "176ce5d82eb0",
+      "stage": "tagus",
+      "camera": {
+        "start": "Scene 3. A bend of the Tagus, 13 km wide",
+        "end": "The same: the camera stands still",
+        "why": "Down to the river: the whole battle in one picture, 13 km wide"
+      },
+      "happens": "A long green column with its carts moves down the north bank of a river. On the heights blue bands appear, one beside the other, and come down on it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "At the head of the column",
+          "facts": [
+            "polybius-battle-on-the-tagus"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Along the north bank",
+          "facts": [
+            "polybius-battle-on-the-tagus"
+          ]
+        },
+        {
+          "id": "beute",
+          "element": "trek",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "At its end",
+          "facts": [
+            "livy-hermandica-and-arbocala"
+          ]
+        },
+        {
+          "id": "karpetaner",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "appear",
+            "move"
+          ],
+          "where": "On the heights in the north",
+          "facts": [
+            "polybius-battle-on-the-tagus"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Label: 'Tajo'",
+        "Label: 'Mehr als 100.000'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: At the head of the column",
+          "tag": "fact",
+          "facts": [
+            "polybius-battle-on-the-tagus"
+          ]
+        },
+        {
+          "element": "heer: Along the north bank",
+          "tag": "fact",
+          "facts": [
+            "polybius-battle-on-the-tagus"
+          ]
+        },
+        {
+          "element": "beute: At its end",
+          "tag": "fact",
+          "facts": [
+            "livy-hermandica-and-arbocala"
+          ]
+        },
+        {
+          "element": "karpetaner: On the heights in the north",
+          "tag": "fact",
+          "facts": [
+            "polybius-battle-on-the-tagus"
+          ]
+        },
+        {
+          "element": "The place",
+          "tag": "invented",
+          "why": "Polybius and Livy say only: at the Tagus. Our bend lies upstream of Aranjuez"
+        },
+        {
+          "element": "The Carpetani in the blue of the Gauls",
+          "tag": "assumed",
+          "why": "The Iberian peoples have no colour of their own yet"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "tajo-ausweg",
+      "made_from": "5f5abff12d12",
+      "stage": "tagus",
+      "camera": {
+        "start": "Scene 3. A bend of the Tagus, 13 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Night. On the enemy's side the fires burn down. In the green camp they go on burning, but nobody is there: a dark file wades through a ford and gathers on the other side, well away from the bank.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "On the north bank",
+          "facts": [
+            "livy-hermandica-and-arbocala"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "In both camps",
+          "tag": "invented",
+          "why": "Fires are ours"
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Through the ford to the south bank",
+          "facts": [
+            "livy-hermandica-and-arbocala"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "On the south bank, waits for the last",
+          "facts": [
+            "livy-hermandica-and-arbocala"
+          ]
+        },
+        {
+          "id": "karpetaner",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [],
+          "where": "On the heights, asleep",
+          "facts": [
+            "livy-hermandica-and-arbocala"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "livy-hermandica-and-arbocala"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "They wade: one of the few places where men may walk through water, because the source says ford"
+      ],
+      "words": [
+        "Label: 'Furt'"
+      ],
+      "sound": "Water, no voices",
+      "sources": [
+        {
+          "element": "lager: On the north bank",
+          "tag": "fact",
+          "facts": [
+            "livy-hermandica-and-arbocala"
+          ]
+        },
+        {
+          "element": "feuer: In both camps",
+          "tag": "invented",
+          "why": "Fires are ours"
+        },
+        {
+          "element": "heer: Through the ford to the south bank",
+          "tag": "fact",
+          "facts": [
+            "livy-hermandica-and-arbocala"
+          ]
+        },
+        {
+          "element": "hannibal: On the south bank, waits for the last",
+          "tag": "fact",
+          "facts": [
+            "livy-hermandica-and-arbocala"
+          ]
+        },
+        {
+          "element": "karpetaner: On the heights, asleep",
+          "tag": "fact",
+          "facts": [
+            "livy-hermandica-and-arbocala"
+          ]
+        },
+        {
+          "element": "The place",
+          "tag": "invented",
+          "why": "Polybius and Livy say only: at the Tagus. Our bend lies upstream of Aranjuez"
+        },
+        {
+          "element": "That the camp's fires are left burning",
+          "tag": "invented",
+          "why": "A picture for 'when it had grown quiet'"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "tajo-irrtum",
+      "made_from": "e302125779da",
+      "stage": "tagus",
+      "camera": {
+        "start": "Scene 3. A bend of the Tagus, 13 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Morning. An empty camp, an empty strip of bank, and behind it a few green blocks. Along the whole river the blue crowd runs down into the water, everyone where he stands.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "karpetaner",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "Down to the water on a front of 8 km",
+          "facts": [
+            "livy-hermandica-and-arbocala"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "Far back on the south bank",
+          "facts": [
+            "livy-hermandica-and-arbocala"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [],
+          "where": "At both ends of it",
+          "facts": [
+            "polybius-battle-on-the-tagus"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Behind his line",
+          "facts": [
+            "livy-hermandica-and-arbocala"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "Livy has the crossing at night; the morning after it is our reading."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [],
+      "sound": "Shouting, splashing",
+      "sources": [
+        {
+          "element": "karpetaner: Down to the water on a front of 8 km",
+          "tag": "fact",
+          "facts": [
+            "livy-hermandica-and-arbocala"
+          ]
+        },
+        {
+          "element": "heer: Far back on the south bank",
+          "tag": "fact",
+          "facts": [
+            "livy-hermandica-and-arbocala"
+          ]
+        },
+        {
+          "element": "reiter: At both ends of it",
+          "tag": "fact",
+          "facts": [
+            "polybius-battle-on-the-tagus"
+          ]
+        },
+        {
+          "element": "hannibal: Behind his line",
+          "tag": "fact",
+          "facts": [
+            "livy-hermandica-and-arbocala"
+          ]
+        },
+        {
+          "element": "The place",
+          "tag": "invented",
+          "why": "Polybius and Livy say only: at the Tagus. Our bend lies upstream of Aranjuez"
+        },
+        {
+          "element": "The Carpetani in the blue of the Gauls",
+          "tag": "assumed",
+          "why": "The Iberian peoples have no colour of their own yet"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "tajo-fluss",
+      "made_from": "30f3e4564a0c",
+      "stage": "tagus",
+      "camera": {
+        "start": "Scene 3. A bend of the Tagus, 13 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "In midstream horsemen cut into the crowd, and the current takes those who lose their footing. Grey shapes walk up and down the south bank, wherever somebody climbs out. Then the green line goes back through the ford, and the blue mass breaks and runs for the hills.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "In the middle of the river",
+          "facts": [
+            "polybius-battle-on-the-tagus"
+          ]
+        },
+        {
+          "id": "elefanten",
+          "element": "elephant",
+          "side": "carthage",
+          "count": 5,
+          "do": [
+            "move"
+          ],
+          "where": "Up and down the south bank",
+          "facts": [
+            "polybius-battle-on-the-tagus"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Back through the river at the end",
+          "facts": [
+            "polybius-battle-on-the-tagus"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "With the line",
+          "facts": [
+            "livy-hermandica-and-arbocala"
+          ]
+        },
+        {
+          "id": "karpetaner",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "fight",
+            "die",
+            "rout"
+          ],
+          "where": "In the water and on the north bank",
+          "facts": [
+            "polybius-battle-on-the-tagus"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "the same day",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The battle of the episode's first half: 45 to 60 seconds, longer than its words",
+        "Cannot be drawn yet: fights in the water",
+        "Cannot be drawn yet: men carried away by a river"
+      ],
+      "words": [
+        "Label: '40 Elefanten'"
+      ],
+      "sound": "Horses in water, elephants",
+      "sources": [
+        {
+          "element": "reiter: In the middle of the river",
+          "tag": "fact",
+          "facts": [
+            "polybius-battle-on-the-tagus"
+          ]
+        },
+        {
+          "element": "elefanten: Up and down the south bank",
+          "tag": "fact",
+          "facts": [
+            "polybius-battle-on-the-tagus"
+          ]
+        },
+        {
+          "element": "heer: Back through the river at the end",
+          "tag": "fact",
+          "facts": [
+            "polybius-battle-on-the-tagus"
+          ]
+        },
+        {
+          "element": "hannibal: With the line",
+          "tag": "fact",
+          "facts": [
+            "livy-hermandica-and-arbocala"
+          ]
+        },
+        {
+          "element": "karpetaner: In the water and on the north bank",
+          "tag": "fact",
+          "facts": [
+            "polybius-battle-on-the-tagus"
+          ]
+        },
+        {
+          "element": "The place",
+          "tag": "invented",
+          "why": "Polybius and Livy say only: at the Tagus. Our bend lies upstream of Aranjuez"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "tajo-ergebnis",
+      "made_from": "921a1f1694d6",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. View B, 2,000 km wide: from Spain to Illyria",
+        "end": "The same: the camera stands still",
+        "why": "One wide view for everything between the towns; the camera never moves here"
+      },
+      "happens": "South of the Ebro everything is green. One violet point is left on the coast, and the light stays on it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Inland, on the way home",
+          "facts": [
+            "polybius-hannibal-spared-saguntum-at-first"
+          ]
+        },
+        {
+          "id": "spanien",
+          "element": "realm.plate",
+          "side": "carthage",
+          "do": [
+            "grow"
+          ],
+          "where": "South of the Ebro",
+          "facts": [
+            "livy-all-south-of-ebro-punic"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: land that spreads behind an army"
+      ],
+      "words": [
+        "Name: 'Ebro'",
+        "City name, large: 'Sagunt'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Inland, on the way home",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibal-spared-saguntum-at-first"
+          ]
+        },
+        {
+          "element": "spanien: South of the Ebro",
+          "tag": "fact",
+          "facts": [
+            "livy-all-south-of-ebro-punic"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "boten-angst",
+      "made_from": "1f6231d47e6b",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. View B, 2,000 km wide: from Spain to Illyria",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Small ships leave the violet town for Rome, one after the other, always with the same words. In Rome nothing moves.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "boten",
+          "element": "ship",
+          "side": "rome",
+          "count": 3,
+          "do": [
+            "move"
+          ],
+          "where": "From Saguntum past Corsica to Rome",
+          "facts": [
+            "polybius-saguntum-keeps-sending-envoys"
+          ]
+        },
+        {
+          "id": "warnung",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At Rome",
+          "facts": [
+            "polybius-saguntum-keeps-sending-envoys"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: ships in Saguntum's violet"
+      ],
+      "words": [
+        "Speech bubble: 'Karthago wird zu stark!' Boten aus Sagunt, nach Polybios 3.15"
+      ],
+      "sources": [
+        {
+          "element": "boten: From Saguntum past Corsica to Rome",
+          "tag": "fact",
+          "facts": [
+            "polybius-saguntum-keeps-sending-envoys"
+          ]
+        },
+        {
+          "element": "warnung: At Rome",
+          "tag": "fact",
+          "facts": [
+            "polybius-saguntum-keeps-sending-envoys"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "boten-gesandte",
+      "made_from": "cc7ca0d59023",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. View B, 2,000 km wide: from Spain to Illyria",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "A Roman ship lands at New Carthage before Hannibal does. When his banner comes in, the two demands stand there; the Ebro and Saguntum light up, one with each.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "rom",
+          "element": "ship",
+          "side": "rome",
+          "count": 1,
+          "do": [
+            "land"
+          ],
+          "where": "At New Carthage",
+          "facts": [
+            "polybius-saguntum-keeps-sending-envoys"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Comes into New Carthage",
+          "facts": [
+            "polybius-saguntum-keeps-sending-envoys"
+          ]
+        },
+        {
+          "id": "forderung",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the ship",
+          "facts": [
+            "polybius-saguntum-keeps-sending-envoys"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The river glows along its course, then the town"
+      ],
+      "words": [
+        "Date plate: 'Winter 220 / 219'",
+        "Speech bubble: 'Nicht über den Ebro! Und Finger weg von Sagunt!' Roms Gesandte, nach Polybios 3.15"
+      ],
+      "sources": [
+        {
+          "element": "rom: At New Carthage",
+          "tag": "fact",
+          "facts": [
+            "polybius-saguntum-keeps-sending-envoys"
+          ]
+        },
+        {
+          "element": "hannibal: Comes into New Carthage",
+          "tag": "fact",
+          "facts": [
+            "polybius-saguntum-keeps-sending-envoys"
+          ]
+        },
+        {
+          "element": "forderung: Beside the ship",
+          "tag": "fact",
+          "facts": [
+            "polybius-saguntum-keeps-sending-envoys"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "boten-karte",
+      "made_from": "b1945ca9444d",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. View B, 2,000 km wide: from Spain to Illyria",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The Ebro glows, Saguntum glows far below it, green all round. A card with two lines: what one writer says of the treaty, and what the other says.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "vertrag",
+          "element": "sign.source",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the sea",
+          "facts": [
+            "ebro-treaty-polybius"
+          ]
+        },
+        {
+          "id": "ebro",
+          "element": "sign.region",
+          "do": [
+            "appear"
+          ],
+          "where": "At the river",
+          "facts": [
+            "goldsworthy-saguntum-far-south-of-the-ebro"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Name: 'Ebro'",
+        "Card with source: 'Polybios: Von Sagunt steht dort nichts. Livius: Sagunt bleibt frei.' Polybios 2.13, Livius 21.2"
+      ],
+      "sources": [
+        {
+          "element": "vertrag: Over the sea",
+          "tag": "fact",
+          "facts": [
+            "ebro-treaty-polybius"
+          ]
+        },
+        {
+          "element": "ebro: At the river",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-saguntum-far-south-of-the-ebro"
+          ]
+        },
+        {
+          "element": "Livy's version",
+          "tag": "fact",
+          "facts": [
+            "livy-ebro-treaty-saguntum-free"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "boten-vorwurf",
+      "made_from": "453e098f2286",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. View B, 2,000 km wide: from Spain to Illyria",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The light goes to Saguntum: a small red group stands between two violet ones, and one of the two goes out. Back to Hannibal's banner, which grows large. He answers.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "In New Carthage",
+          "facts": [
+            "polybius-saguntum-keeps-sending-envoys"
+          ]
+        },
+        {
+          "id": "antwort",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside him",
+          "facts": [
+            "polybius-saguntum-keeps-sending-envoys"
+          ]
+        },
+        {
+          "id": "richter",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "In Saguntum",
+          "facts": [
+            "hoyos-romans-execute-saguntines"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Speech bubble: 'Wir haben Menschen, denen Unrecht geschieht, immer beschützt!' Hannibal, nach Polybios 3.15"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: In New Carthage",
+          "tag": "fact",
+          "facts": [
+            "polybius-saguntum-keeps-sending-envoys"
+          ]
+        },
+        {
+          "element": "antwort: Beside him",
+          "tag": "fact",
+          "facts": [
+            "polybius-saguntum-keeps-sending-envoys"
+          ]
+        },
+        {
+          "element": "richter: In Saguntum",
+          "tag": "fact",
+          "facts": [
+            "hoyos-romans-execute-saguntines"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "boten-sorge",
+      "made_from": "dd1355ecb6f7",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. View B, 2,000 km wide: from Spain to Illyria",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Sicily lights up red, then Sardinia, one after the other. Then the violet town in Spain, and there the red does not come. A thought hangs over Hannibal.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "inseln",
+          "element": "realm.plate",
+          "side": "rome",
+          "do": [
+            "appear"
+          ],
+          "where": "Sicily, then Sardinia",
+          "facts": [
+            "rome-holds-sicily-but-hieros-part",
+            "sardinia-given-up"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "In New Carthage",
+          "facts": [
+            "hoyos-hannibal-hears-a-trap"
+          ]
+        },
+        {
+          "id": "sorge",
+          "element": "sign.thought",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over him",
+          "facts": [
+            "hoyos-hannibal-hears-a-trap"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Thought cloud: 'Erst Sizilien, dann Sardinien. Und jetzt Spanien?' Vermutung nach Hoyos",
+        "Label: 'Sizilien'",
+        "Label: 'Sardinien'"
+      ],
+      "sources": [
+        {
+          "element": "inseln: Sicily, then Sardinia",
+          "tag": "fact",
+          "facts": [
+            "rome-holds-sicily-but-hieros-part",
+            "sardinia-given-up"
+          ]
+        },
+        {
+          "element": "hannibal: In New Carthage",
+          "tag": "fact",
+          "facts": [
+            "hoyos-hannibal-hears-a-trap"
+          ]
+        },
+        {
+          "element": "sorge: Over him",
+          "tag": "fact",
+          "facts": [
+            "hoyos-hannibal-hears-a-trap"
+          ]
+        },
+        {
+          "element": "That he thought so",
+          "tag": "assumed",
+          "why": "The script says 'perhaps'; the sign names it a guess, too"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "boten-abfahrt",
+      "made_from": "158be13752a4",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. View B, 2,000 km wide: from Spain to Illyria",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Two ships leave New Carthage for the same harbour, a red one and a green one. They reach Carthage almost together.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "rom",
+          "element": "ship",
+          "side": "rome",
+          "count": 1,
+          "do": [
+            "move",
+            "land"
+          ],
+          "where": "From New Carthage to Carthage",
+          "facts": [
+            "polybius-saguntum-keeps-sending-envoys"
+          ]
+        },
+        {
+          "id": "kart",
+          "element": "ship",
+          "side": "carthage",
+          "count": 1,
+          "do": [
+            "move",
+            "land"
+          ],
+          "where": "The same way, a little behind",
+          "facts": [
+            "polybius-saguntum-keeps-sending-envoys"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "rom: From New Carthage to Carthage",
+          "tag": "fact",
+          "facts": [
+            "polybius-saguntum-keeps-sending-envoys"
+          ]
+        },
+        {
+          "element": "kart: The same way, a little behind",
+          "tag": "fact",
+          "facts": [
+            "polybius-saguntum-keeps-sending-envoys"
+          ]
+        },
+        {
+          "element": "That they sail together",
+          "tag": "invented",
+          "why": "The sources give both messages, not their order"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "plan-rom",
+      "made_from": "9e6200e75728",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. View B, 2,000 km wide: from Spain to Illyria",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "A dashed line grows from Rome to Saguntum, the war as they imagine it. Then the red ships at Rome turn the other way, across the Adriatic.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "plan",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Rome to Saguntum",
+          "facts": [
+            "polybius-rome-looks-to-illyria"
+          ]
+        },
+        {
+          "id": "flotte",
+          "element": "ship",
+          "side": "rome",
+          "count": 3,
+          "do": [
+            "move"
+          ],
+          "where": "From the Italian coast to Illyria",
+          "facts": [
+            "polybius-rome-looks-to-illyria"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Label on the plan: 'Krieg in Spanien'",
+        "Name of the land: 'Illyrien'"
+      ],
+      "sources": [
+        {
+          "element": "plan: From Rome to Saguntum",
+          "tag": "fact",
+          "facts": [
+            "polybius-rome-looks-to-illyria"
+          ]
+        },
+        {
+          "element": "flotte: From the Italian coast to Illyria",
+          "tag": "fact",
+          "facts": [
+            "polybius-rome-looks-to-illyria"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "plan-zeit",
+      "made_from": "1d432bffec45",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. View B, 2,000 km wide: from Spain to Illyria",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Both ends of the map at once: red ships cross the Adriatic to the east, Hannibal's column goes straight north along the Spanish coast. He is there first.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "flotte",
+          "element": "ship",
+          "side": "rome",
+          "count": 3,
+          "do": [
+            "move",
+            "land"
+          ],
+          "where": "On the Illyrian coast",
+          "facts": [
+            "polybius-rome-looks-to-illyria"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "From New Carthage to Saguntum",
+          "facts": [
+            "saguntum-besieged"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Behind him",
+          "facts": [
+            "saguntum-besieged"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Date plate: 'Frühsommer 219 v. Chr.'"
+      ],
+      "sound": "Steps against oars",
+      "sources": [
+        {
+          "element": "flotte: On the Illyrian coast",
+          "tag": "fact",
+          "facts": [
+            "polybius-rome-looks-to-illyria"
+          ]
+        },
+        {
+          "element": "hannibal: From New Carthage to Saguntum",
+          "tag": "fact",
+          "facts": [
+            "saguntum-besieged"
+          ]
+        },
+        {
+          "element": "heer: Behind him",
+          "tag": "fact",
+          "facts": [
+            "saguntum-besieged"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "plan-hannibal",
+      "made_from": "1cd9c0976e53",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. View B, 2,000 km wide: from Spain to Illyria",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The banner stands before the violet town. Three lines go out from it: to the peoples of Spain, to Carthage, and one that ends in the fog in the north. The dashed Roman line goes out.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Before Saguntum",
+          "facts": [
+            "polybius-hannibals-reasons-for-saguntum"
+          ]
+        },
+        {
+          "id": "linien",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "To the inland, to Carthage, to the north",
+          "facts": [
+            "polybius-hannibals-reasons-for-saguntum"
+          ]
+        },
+        {
+          "id": "gedanke",
+          "element": "sign.thought",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside him",
+          "facts": [
+            "polybius-hannibals-reasons-for-saguntum"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Fog over the north (the studio can draw it)"
+      ],
+      "words": [
+        "Thought cloud: 'Kein Feind im Rücken.' Hannibal, nach Polybios 3.17"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Before Saguntum",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibals-reasons-for-saguntum"
+          ]
+        },
+        {
+          "element": "linien: To the inland, to Carthage, to the north",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibals-reasons-for-saguntum"
+          ]
+        },
+        {
+          "element": "gedanke: Beside him",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibals-reasons-for-saguntum"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "mauer-stadt",
+      "made_from": "ddec170352a6",
+      "stage": "saguntum",
+      "camera": {
+        "start": "Scene 5. The whole town, 1,800 m wide, then down once to the walls, 880 m",
+        "end": "Goes down once to the south-west corner, 880 m wide, and stands still",
+        "why": "Down to the town; from here to the lost breach nothing is cut"
+      },
+      "happens": "The town on its long hill, fields at its foot. The fields begin to burn. Three green columns come from three sides and stop before the wall.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "On the plain in the south",
+          "facts": [
+            "goldsworthy-storm-not-starve"
+          ]
+        },
+        {
+          "id": "saeulen",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From south, west and north",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        },
+        {
+          "id": "felder",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "In the fields",
+          "facts": [
+            "polybius-saguntum-place-and-soil"
+          ]
+        },
+        {
+          "id": "wache",
+          "element": "counter.foot",
+          "side": "saguntum",
+          "do": [],
+          "where": "On the walls",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: fields that are laid waste"
+      ],
+      "words": [
+        "City name: 'Sagunt'",
+        "Label: 'Zum Meer'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: On the plain in the south",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-storm-not-starve"
+          ]
+        },
+        {
+          "element": "saeulen: From south, west and north",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        },
+        {
+          "element": "felder: In the fields",
+          "tag": "fact",
+          "facts": [
+            "polybius-saguntum-place-and-soil"
+          ]
+        },
+        {
+          "element": "wache: On the walls",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        },
+        {
+          "element": "Outline of the wall, citadel, houses, the place of the breach",
+          "tag": "invented",
+          "why": "Accepted with the look of the siege on 26 December; the sources name none of them"
+        },
+        {
+          "element": "The troops are drawn as blocks",
+          "tag": "invented",
+          "why": "The sketch kit has no small men; in the film they are small men, as everywhere"
+        },
+        {
+          "element": "About seven stades from the sea",
+          "tag": "fact",
+          "facts": [
+            "polybius-saguntum-place-and-soil"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "mauer-ecke",
+      "made_from": "244219465188",
+      "stage": "saguntum",
+      "camera": {
+        "start": "Scene 5. The whole town, 1,800 m wide, then down once to the walls, 880 m",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The corner of the wall: flat ground before it, but here the wall is highest, and one tower stands above everything. Sheds roll up, slowly. On top the young men step into their places.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "rammen",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "On the flat ground, three rams under sheds",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        },
+        {
+          "id": "turm",
+          "element": "counter.foot",
+          "side": "saguntum",
+          "do": [
+            "appear"
+          ],
+          "where": "On the great tower and the wall",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: rams and sheds"
+      ],
+      "words": [
+        "Label: 'Der höchste Turm'"
+      ],
+      "sources": [
+        {
+          "element": "rammen: On the flat ground, three rams under sheds",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        },
+        {
+          "element": "turm: On the great tower and the wall",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        },
+        {
+          "element": "Outline of the wall, citadel, houses, the place of the breach",
+          "tag": "invented",
+          "why": "Accepted with the look of the siege on 26 December; the sources name none of them"
+        },
+        {
+          "element": "The troops are drawn as blocks",
+          "tag": "invented",
+          "why": "The sketch kit has no small men; in the film they are small men, as everywhere"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "mauer-ausfall",
+      "made_from": "6860d335e880",
+      "stage": "saguntum",
+      "camera": {
+        "start": "Scene 5. The whole town, 1,800 m wide, then down once to the walls, 880 m",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Spears fall so thick that the sheds stop. Small gates open, violet bands rush out among the sheds and are gone again. Hannibal's portrait stands among his men at the works.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "saguntiner",
+          "element": "counter.foot",
+          "side": "saguntum",
+          "do": [
+            "fight",
+            "move"
+          ],
+          "where": "Out of the wall and back",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        },
+        {
+          "id": "posten",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "fight"
+          ],
+          "where": "Among the sheds",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "At the sheds",
+          "facts": [
+            "polybius-hannibal-digs-with-his-men"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Two raids, 15 seconds together",
+        "Cannot be drawn yet: volleys at a wall",
+        "Cannot be drawn yet: gates that open"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "saguntiner: Out of the wall and back",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        },
+        {
+          "element": "posten: Among the sheds",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        },
+        {
+          "element": "hannibal: At the sheds",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibal-digs-with-his-men"
+          ]
+        },
+        {
+          "element": "Outline of the wall, citadel, houses, the place of the breach",
+          "tag": "invented",
+          "why": "Accepted with the look of the siege on 26 December; the sources name none of them"
+        },
+        {
+          "element": "The troops are drawn as blocks",
+          "tag": "invented",
+          "why": "The sketch kit has no small men; in the film they are small men, as everywhere"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "mauer-pause",
+      "made_from": "f84488cfdd6a",
+      "stage": "saguntum",
+      "camera": {
+        "start": "Scene 5. The whole town, 1,800 m wide, then down once to the walls, 880 m",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The picture of the opening again: the spear, the fall, the panic. Then it is quiet. No spear flies. Shed after shed is set up, until three covered ways lead to the wall.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "wache",
+          "element": "counter.foot",
+          "side": "saguntum",
+          "do": [],
+          "where": "On the walls",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        },
+        {
+          "id": "arbeiter",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Between camp and sheds",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "In the camp",
+          "tag": "invented",
+          "why": "Cooking fires, ours"
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "Several days pass; the low light stands for them."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: works that grow"
+      ],
+      "words": [
+        "Label: 'Einige Tage ohne Angriff'"
+      ],
+      "sound": "Hammering only",
+      "sources": [
+        {
+          "element": "wache: On the walls",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        },
+        {
+          "element": "arbeiter: Between camp and sheds",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        },
+        {
+          "element": "feuer: In the camp",
+          "tag": "invented",
+          "why": "Cooking fires, ours"
+        },
+        {
+          "element": "Outline of the wall, citadel, houses, the place of the breach",
+          "tag": "invented",
+          "why": "Accepted with the look of the siege on 26 December; the sources name none of them"
+        },
+        {
+          "element": "The troops are drawn as blocks",
+          "tag": "invented",
+          "why": "The sketch kit has no small men; in the film they are small men, as everywhere"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "bresche-tuerme",
+      "made_from": "dbe26c942580",
+      "stage": "saguntum",
+      "camera": {
+        "start": "Scene 5. The whole town, 1,800 m wide, then down once to the walls, 880 m",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The rams work all at once. One tower leans, then the next, then the third, and the wall between them goes down in dust. Behind the dust the green crowd starts to run.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "sturm",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "fight",
+            "move"
+          ],
+          "where": "At the rams, then towards the gap",
+          "facts": [
+            "livy-three-towers-fall"
+          ]
+        },
+        {
+          "id": "wache",
+          "element": "counter.foot",
+          "side": "saguntum",
+          "do": [
+            "die"
+          ],
+          "where": "On the falling wall",
+          "facts": [
+            "livy-three-towers-fall"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "The fall takes 6 to 8 seconds; nothing else moves meanwhile",
+        "Cannot be drawn yet: a wall and towers that fall"
+      ],
+      "words": [],
+      "sound": "Cracking, then the fall",
+      "sources": [
+        {
+          "element": "sturm: At the rams, then towards the gap",
+          "tag": "fact",
+          "facts": [
+            "livy-three-towers-fall"
+          ]
+        },
+        {
+          "element": "wache: On the falling wall",
+          "tag": "fact",
+          "facts": [
+            "livy-three-towers-fall"
+          ]
+        },
+        {
+          "element": "Outline of the wall, citadel, houses, the place of the breach",
+          "tag": "invented",
+          "why": "Accepted with the look of the siege on 26 December; the sources name none of them"
+        },
+        {
+          "element": "The troops are drawn as blocks",
+          "tag": "invented",
+          "why": "The sketch kit has no small men; in the film they are small men, as everywhere"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "bresche-reihe",
+      "made_from": "f4536396f59b",
+      "stage": "saguntum",
+      "camera": {
+        "start": "Scene 5. The whole town, 1,800 m wide, then down once to the walls, 880 m",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The dust settles. Between the rubble and the houses stands a closed violet line, from wall to wall.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "reihe",
+          "element": "counter.foot",
+          "side": "saguntum",
+          "do": [
+            "appear"
+          ],
+          "where": "Between the rubble and the first houses",
+          "facts": [
+            "livy-three-towers-fall"
+          ]
+        },
+        {
+          "id": "sturm",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "On the rubble, slower and slower",
+          "facts": [
+            "livy-three-towers-fall"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Two seconds of silence when the line appears"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "reihe: Between the rubble and the first houses",
+          "tag": "fact",
+          "facts": [
+            "livy-three-towers-fall"
+          ]
+        },
+        {
+          "element": "sturm: On the rubble, slower and slower",
+          "tag": "fact",
+          "facts": [
+            "livy-three-towers-fall"
+          ]
+        },
+        {
+          "element": "Outline of the wall, citadel, houses, the place of the breach",
+          "tag": "invented",
+          "why": "Accepted with the look of the siege on 26 December; the sources name none of them"
+        },
+        {
+          "element": "The troops are drawn as blocks",
+          "tag": "invented",
+          "why": "The sketch kit has no small men; in the film they are small men, as everywhere"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "bresche-feuer",
+      "made_from": "ab071a0684bf",
+      "stage": "saguntum",
+      "camera": {
+        "start": "Scene 5. The whole town, 1,800 m wide, then down once to the walls, 880 m",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The lines meet on the rubble. From behind the violet line burning spears fly in slow arcs. Where one sticks, a shield is thrown away, and the next one finds a man.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "reihe",
+          "element": "counter.foot",
+          "side": "saguntum",
+          "do": [
+            "fight"
+          ],
+          "where": "On the inner edge of the rubble",
+          "facts": [
+            "livy-falarica"
+          ]
+        },
+        {
+          "id": "sturm",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "fight",
+            "die"
+          ],
+          "where": "On the rubble",
+          "facts": [
+            "livy-falarica"
+          ]
+        },
+        {
+          "id": "speere",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "From the line into the attackers",
+          "facts": [
+            "livy-falarica"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: the burning javelin close up",
+        "Cannot be drawn yet: shields that are thrown away because of fire (the rule exists for javelins)"
+      ],
+      "words": [
+        "Label: 'Brandspeere'"
+      ],
+      "sources": [
+        {
+          "element": "reihe: On the inner edge of the rubble",
+          "tag": "fact",
+          "facts": [
+            "livy-falarica"
+          ]
+        },
+        {
+          "element": "sturm: On the rubble",
+          "tag": "fact",
+          "facts": [
+            "livy-falarica"
+          ]
+        },
+        {
+          "element": "speere: From the line into the attackers",
+          "tag": "fact",
+          "facts": [
+            "livy-falarica"
+          ]
+        },
+        {
+          "element": "Outline of the wall, citadel, houses, the place of the breach",
+          "tag": "invented",
+          "why": "Accepted with the look of the siege on 26 December; the sources name none of them"
+        },
+        {
+          "element": "The troops are drawn as blocks",
+          "tag": "invented",
+          "why": "The sketch kit has no small men; in the film they are small men, as everywhere"
+        },
+        {
+          "element": "Iron head of three feet, tow and pitch",
+          "tag": "fact",
+          "facts": [
+            "livy-falarica"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "bresche-sieg",
+      "made_from": "1a03daa6dff2",
+      "stage": "saguntum",
+      "camera": {
+        "start": "Scene 5. The whole town, 1,800 m wide, then down once to the walls, 880 m",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "For a long time nothing moves either way. Then one shout, and the violet line goes forward: over the rubble, down the slope, past the sheds. The green runs for its camp.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "reihe",
+          "element": "counter.foot",
+          "side": "saguntum",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Over the rubble and down",
+          "facts": [
+            "livy-saguntines-drive-them-back"
+          ]
+        },
+        {
+          "id": "sturm",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "rout"
+          ],
+          "where": "Back to the camp",
+          "facts": [
+            "livy-saguntines-drive-them-back"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Behind them",
+          "facts": [
+            "livy-saguntines-drive-them-back"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "The fight at the breach, from the fall to the flight: 60 to 90 seconds"
+      ],
+      "words": [],
+      "sound": "The shout, then running",
+      "sources": [
+        {
+          "element": "reihe: Over the rubble and down",
+          "tag": "fact",
+          "facts": [
+            "livy-saguntines-drive-them-back"
+          ]
+        },
+        {
+          "element": "sturm: Back to the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-saguntines-drive-them-back"
+          ]
+        },
+        {
+          "element": "hannibal: Behind them",
+          "tag": "fact",
+          "facts": [
+            "livy-saguntines-drive-them-back"
+          ]
+        },
+        {
+          "element": "Outline of the wall, citadel, houses, the place of the breach",
+          "tag": "invented",
+          "why": "Accepted with the look of the siege on 26 December; the sources name none of them"
+        },
+        {
+          "element": "The troops are drawn as blocks",
+          "tag": "invented",
+          "why": "The sketch kit has no small men; in the film they are small men, as everywhere"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rat-zweifel",
+      "made_from": "58e0bce1dacd",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 6. View B, as in scene 4",
+        "end": "The same: the camera stands still",
+        "why": "Out of the siege for three beats: what do the others do?"
+      },
+      "happens": "A Roman ship lies off the coast near Saguntum. A card says what may be true about it. The ship grows pale and is gone; the shore is empty.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiff",
+          "element": "ship",
+          "side": "rome",
+          "count": 1,
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Off Saguntum",
+          "facts": [
+            "livy-hannibal-turns-envoys-away"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Before the town",
+          "facts": [
+            "livy-hannibal-turns-envoys-away"
+          ]
+        },
+        {
+          "id": "karte",
+          "element": "sign.source",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the sea",
+          "facts": [
+            "hoyos-embassy-moved-into-the-siege"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a tale shown paler than what happens"
+      ],
+      "words": [
+        "Card with source: 'Diese Landung hat es wohl nie gegeben.' Livius 21.9, dagegen Polybios 3.15 und Hoyos"
+      ],
+      "sources": [
+        {
+          "element": "schiff: Off Saguntum",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-turns-envoys-away"
+          ]
+        },
+        {
+          "element": "hannibal: Before the town",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-turns-envoys-away"
+          ]
+        },
+        {
+          "element": "karte: Over the sea",
+          "tag": "fact",
+          "facts": [
+            "hoyos-embassy-moved-into-the-siege"
+          ]
+        },
+        {
+          "element": "Two versions",
+          "tag": "fact",
+          "facts": [
+            "roman-envoys-before-or-in-the-siege",
+            "goldsworthy-second-embassy-rejected"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rat-hanno",
+      "made_from": "1a0db51e744f",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 6. View B, as in scene 4",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Carthage grows large. One voice speaks from it, and while it speaks, dust rises at far Saguntum.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hanno",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At Carthage",
+          "facts": [
+            "livy-hanno-warns-carthage"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Before Saguntum",
+          "facts": [
+            "livy-hanno-warns-carthage"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a scene in a council hall, if this is ever to be drawn"
+      ],
+      "words": [
+        "Speech bubble: 'Die Trümmer von Sagunt werden uns auf den Kopf fallen!' Hanno, nach Livius 21.10"
+      ],
+      "sources": [
+        {
+          "element": "hanno: At Carthage",
+          "tag": "fact",
+          "facts": [
+            "livy-hanno-warns-carthage"
+          ]
+        },
+        {
+          "element": "hannibal: Before Saguntum",
+          "tag": "fact",
+          "facts": [
+            "livy-hanno-warns-carthage"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rat-antwort",
+      "made_from": "48e8644524d7",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 6. View B, as in scene 4",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Silence at Carthage. Then the answer of all the others. A small green ship leaves the harbour for Spain, and at Saguntum everything goes on.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "rat",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At Carthage",
+          "facts": [
+            "livy-hanno-warns-carthage"
+          ]
+        },
+        {
+          "id": "bote",
+          "element": "ship",
+          "side": "carthage",
+          "count": 1,
+          "do": [
+            "move"
+          ],
+          "where": "From Carthage westwards",
+          "facts": [
+            "livy-hanno-warns-carthage"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Before Saguntum",
+          "facts": [
+            "livy-hanno-warns-carthage"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Speech bubble: 'Nicht Hannibal hat angefangen. Sagunt war es!' Der Rat, nach Livius 21.11"
+      ],
+      "sources": [
+        {
+          "element": "rat: At Carthage",
+          "tag": "fact",
+          "facts": [
+            "livy-hanno-warns-carthage"
+          ]
+        },
+        {
+          "element": "bote: From Carthage westwards",
+          "tag": "fact",
+          "facts": [
+            "livy-hanno-warns-carthage"
+          ]
+        },
+        {
+          "element": "hannibal: Before Saguntum",
+          "tag": "fact",
+          "facts": [
+            "livy-hanno-warns-carthage"
+          ]
+        },
+        {
+          "element": "Whether the debate took place is doubted; the voice says so",
+          "tag": "fact",
+          "facts": [
+            "lazenby-hannos-speech-suspect"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "kleiner-nacht",
+      "made_from": "7876b7adc6b3",
+      "stage": "saguntum",
+      "camera": {
+        "start": "Scene 7. The walls, 880 m wide, as in scene 5",
+        "end": "The same: the camera stands still",
+        "why": "Back to the same picture; what has been built and broken is still there"
+      },
+      "happens": "Night. Torches in the breach, violet men pass stones from hand to hand. Below, at the green camp, a crowd stands round one man; when he has spoken, it stirs.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "maurer",
+          "element": "counter.foot",
+          "side": "saguntum",
+          "do": [
+            "move"
+          ],
+          "where": "In the breach",
+          "facts": [
+            "livy-tower-and-pickaxes"
+          ]
+        },
+        {
+          "id": "fackeln",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "In the breach and in the camp",
+          "facts": [
+            "livy-tower-and-pickaxes"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Before the camp",
+          "facts": [
+            "livy-tower-and-pickaxes"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Round him",
+          "facts": [
+            "livy-tower-and-pickaxes"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "livy-tower-and-pickaxes"
+        ]
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [],
+      "sound": "Stones, low voices",
+      "sources": [
+        {
+          "element": "maurer: In the breach",
+          "tag": "fact",
+          "facts": [
+            "livy-tower-and-pickaxes"
+          ]
+        },
+        {
+          "element": "fackeln: In the breach and in the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-tower-and-pickaxes"
+          ]
+        },
+        {
+          "element": "hannibal: Before the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-tower-and-pickaxes"
+          ]
+        },
+        {
+          "element": "heer: Round him",
+          "tag": "fact",
+          "facts": [
+            "livy-tower-and-pickaxes"
+          ]
+        },
+        {
+          "element": "Outline of the wall, citadel, houses, the place of the breach",
+          "tag": "invented",
+          "why": "Accepted with the look of the siege on 26 December; the sources name none of them"
+        },
+        {
+          "element": "The troops are drawn as blocks",
+          "tag": "invented",
+          "why": "The sketch kit has no small men; in the film they are small men, as everywhere"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "kleiner-turm",
+      "made_from": "78f107e6e054",
+      "stage": "saguntum",
+      "camera": {
+        "start": "Scene 7. The walls, 880 m wide, as in scene 5",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "A wooden tower on wheels comes up to the wall and is higher than all of it. Shots from its storeys sweep the wall empty. At its foot small men dig, and stone after stone slides out.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "turmmannschaft",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "On the tower and behind it",
+          "facts": [
+            "livy-tower-and-pickaxes"
+          ]
+        },
+        {
+          "id": "hacken",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "fight"
+          ],
+          "where": "At the foot of the wall",
+          "facts": [
+            "livy-tower-and-pickaxes"
+          ]
+        },
+        {
+          "id": "wache",
+          "element": "counter.foot",
+          "side": "saguntum",
+          "do": [
+            "fight",
+            "rout"
+          ],
+          "where": "On the wall",
+          "facts": [
+            "livy-tower-and-pickaxes"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: the siege tower with its throwers",
+        "Cannot be drawn yet: a wall that is dug out from below"
+      ],
+      "words": [
+        "Label: '500 Afrikaner mit Spitzhacken'"
+      ],
+      "sound": "Wheels, catapults, picks",
+      "sources": [
+        {
+          "element": "turmmannschaft: On the tower and behind it",
+          "tag": "fact",
+          "facts": [
+            "livy-tower-and-pickaxes"
+          ]
+        },
+        {
+          "element": "hacken: At the foot of the wall",
+          "tag": "fact",
+          "facts": [
+            "livy-tower-and-pickaxes"
+          ]
+        },
+        {
+          "element": "wache: On the wall",
+          "tag": "fact",
+          "facts": [
+            "livy-tower-and-pickaxes"
+          ]
+        },
+        {
+          "element": "Outline of the wall, citadel, houses, the place of the breach",
+          "tag": "invented",
+          "why": "Accepted with the look of the siege on 26 December; the sources name none of them"
+        },
+        {
+          "element": "The troops are drawn as blocks",
+          "tag": "invented",
+          "why": "The sketch kit has no small men; in the film they are small men, as everywhere"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "kleiner-festung",
+      "made_from": "6e4f20d4e624",
+      "stage": "saguntum",
+      "camera": {
+        "start": "Scene 7. The walls, 880 m wide, as in scene 5",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The wall is open on a wide stretch. Green goes in and climbs a rise inside the town; a ring of palisades grows there. Further in, a new wall shoots up, with violet men on it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "eingedrungen",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Onto the rise inside the wall",
+          "facts": [
+            "livy-saguntum-grows-smaller"
+          ]
+        },
+        {
+          "id": "festung",
+          "element": "rampart",
+          "side": "carthage",
+          "do": [
+            "grow"
+          ],
+          "where": "Round the rise",
+          "facts": [
+            "livy-saguntum-grows-smaller"
+          ]
+        },
+        {
+          "id": "neue-mauer",
+          "element": "rampart",
+          "side": "saguntum",
+          "do": [
+            "grow"
+          ],
+          "where": "From the north wall to the citadel",
+          "facts": [
+            "livy-saguntum-grows-smaller"
+          ]
+        },
+        {
+          "id": "verteidiger",
+          "element": "counter.foot",
+          "side": "saguntum",
+          "do": [
+            "move"
+          ],
+          "where": "Behind the new wall",
+          "facts": [
+            "livy-saguntum-grows-smaller"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: walls that grow in a town"
+      ],
+      "words": [
+        "Label: 'Festung'",
+        "Label: 'Neue Mauer'"
+      ],
+      "sources": [
+        {
+          "element": "eingedrungen: Onto the rise inside the wall",
+          "tag": "fact",
+          "facts": [
+            "livy-saguntum-grows-smaller"
+          ]
+        },
+        {
+          "element": "festung: Round the rise",
+          "tag": "fact",
+          "facts": [
+            "livy-saguntum-grows-smaller"
+          ]
+        },
+        {
+          "element": "neue-mauer: From the north wall to the citadel",
+          "tag": "fact",
+          "facts": [
+            "livy-saguntum-grows-smaller"
+          ]
+        },
+        {
+          "element": "verteidiger: Behind the new wall",
+          "tag": "fact",
+          "facts": [
+            "livy-saguntum-grows-smaller"
+          ]
+        },
+        {
+          "element": "Outline of the wall, citadel, houses, the place of the breach",
+          "tag": "invented",
+          "why": "Accepted with the look of the siege on 26 December; the sources name none of them"
+        },
+        {
+          "element": "The troops are drawn as blocks",
+          "tag": "invented",
+          "why": "The sketch kit has no small men; in the film they are small men, as everywhere"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "kleiner-stadt",
+      "made_from": "6ea9e78da3cf",
+      "stage": "saguntum",
+      "camera": {
+        "start": "Scene 7. The walls, 880 m wide, as in scene 5",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The green moves up to the new wall, and a second one rises behind it. Each time the lit part of the town is smaller. At the end only the citadel and a few streets are left.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "eingedrungen",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From street to street",
+          "facts": [
+            "livy-saguntum-grows-smaller"
+          ]
+        },
+        {
+          "id": "neue-mauer",
+          "element": "rampart",
+          "side": "saguntum",
+          "do": [
+            "grow"
+          ],
+          "where": "Further east each time",
+          "facts": [
+            "livy-saguntum-grows-smaller"
+          ]
+        },
+        {
+          "id": "verteidiger",
+          "element": "counter.foot",
+          "side": "saguntum",
+          "do": [
+            "move"
+          ],
+          "where": "Behind it",
+          "facts": [
+            "livy-saguntum-grows-smaller"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The light narrows with the town"
+      ],
+      "words": [
+        "Label: 'Noch eine Mauer'"
+      ],
+      "sources": [
+        {
+          "element": "eingedrungen: From street to street",
+          "tag": "fact",
+          "facts": [
+            "livy-saguntum-grows-smaller"
+          ]
+        },
+        {
+          "element": "neue-mauer: Further east each time",
+          "tag": "fact",
+          "facts": [
+            "livy-saguntum-grows-smaller"
+          ]
+        },
+        {
+          "element": "verteidiger: Behind it",
+          "tag": "fact",
+          "facts": [
+            "livy-saguntum-grows-smaller"
+          ]
+        },
+        {
+          "element": "Outline of the wall, citadel, houses, the place of the breach",
+          "tag": "invented",
+          "why": "Accepted with the look of the siege on 26 December; the sources name none of them"
+        },
+        {
+          "element": "The troops are drawn as blocks",
+          "tag": "invented",
+          "why": "The sketch kit has no small men; in the film they are small men, as everywhere"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "kleiner-rom",
+      "made_from": "caa41052e7cb",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 8. View B, as in scene 4",
+        "end": "The same: the camera stands still",
+        "why": "Out of the siege for two beats: why nobody comes"
+      },
+      "happens": "A messenger's ship reaches Rome. The city lights up, but the fleet lies on the wrong side of the Adriatic.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "bote",
+          "element": "ship",
+          "side": "rome",
+          "count": 1,
+          "do": [
+            "land"
+          ],
+          "where": "At Rome",
+          "facts": [
+            "goldsworthy-why-rome-was-slow"
+          ]
+        },
+        {
+          "id": "flotte",
+          "element": "ship",
+          "side": "rome",
+          "count": 3,
+          "do": [],
+          "where": "On the Illyrian coast",
+          "facts": [
+            "polybius-rome-looks-to-illyria"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Label: 'Beide Konsuln in Illyrien'"
+      ],
+      "sources": [
+        {
+          "element": "bote: At Rome",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-why-rome-was-slow"
+          ]
+        },
+        {
+          "element": "flotte: On the Illyrian coast",
+          "tag": "fact",
+          "facts": [
+            "polybius-rome-looks-to-illyria"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "kleiner-chance",
+      "made_from": "8ec6b4a5bbf2",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 8. View B, as in scene 4",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Hannibal's banner stands before the one town as if tied to it. Dashed lines grow from Italy towards his back, stop halfway and go out.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Before Saguntum",
+          "facts": [
+            "hoyos-rome-missed-a-chance"
+          ]
+        },
+        {
+          "id": "moeglich",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Rome towards Spain",
+          "facts": [
+            "hoyos-rome-missed-a-chance"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a possibility shown paler than what happens"
+      ],
+      "words": [
+        "Label on the plan: 'Jetzt angreifen?'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Before Saguntum",
+          "tag": "fact",
+          "facts": [
+            "hoyos-rome-missed-a-chance"
+          ]
+        },
+        {
+          "element": "moeglich: From Rome towards Spain",
+          "tag": "fact",
+          "facts": [
+            "hoyos-rome-missed-a-chance"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "kleiner-maharbal",
+      "made_from": "e56bad80c7f8",
+      "stage": "saguntum",
+      "camera": {
+        "start": "Scene 9. The walls, 880 m wide, as in scene 7",
+        "end": "The same: the camera stands still",
+        "why": "From here to the end one picture; it opens once at the last beat"
+      },
+      "happens": "Hannibal's portrait rides out of the picture with the horse. On the last walls the violet men stand up straight. Then three rams start at once at another place, and a piece of the wall comes down.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move",
+            "fade"
+          ],
+          "where": "Leaves to the west",
+          "facts": [
+            "livy-hannibal-leaves-maharbal"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fade"
+          ],
+          "where": "With him",
+          "facts": [
+            "livy-hannibal-leaves-maharbal"
+          ]
+        },
+        {
+          "id": "maharbal",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "At the south wall, below the citadel",
+          "facts": [
+            "livy-hannibal-leaves-maharbal"
+          ]
+        },
+        {
+          "id": "verteidiger",
+          "element": "counter.foot",
+          "side": "saguntum",
+          "do": [],
+          "where": "On the citadel",
+          "facts": [
+            "livy-hannibal-leaves-maharbal"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a portrait or a letter for Maharbal"
+      ],
+      "words": [
+        "Card for a new person: 'Maharbal'",
+        "Label: 'Hannibal'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Leaves to the west",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-leaves-maharbal"
+          ]
+        },
+        {
+          "element": "reiter: With him",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-leaves-maharbal"
+          ]
+        },
+        {
+          "element": "maharbal: At the south wall, below the citadel",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-leaves-maharbal"
+          ]
+        },
+        {
+          "element": "verteidiger: On the citadel",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-leaves-maharbal"
+          ]
+        },
+        {
+          "element": "Outline of the wall, citadel, houses, the place of the breach",
+          "tag": "invented",
+          "why": "Accepted with the look of the siege on 26 December; the sources name none of them"
+        },
+        {
+          "element": "The troops are drawn as blocks",
+          "tag": "invented",
+          "why": "The sketch kit has no small men; in the film they are small men, as everywhere"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "angebot-burg",
+      "made_from": "c6e2c19d5f80",
+      "stage": "saguntum",
+      "camera": {
+        "start": "Scene 9. The walls, 880 m wide, as in scene 7",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Green stands in the western half of the citadel, violet in the eastern half, hardly a street between them. Both sides stop. Two small figures become visible.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "oben",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "fight"
+          ],
+          "where": "In the west of the citadel",
+          "facts": [
+            "livy-alorcus-brings-terms"
+          ]
+        },
+        {
+          "id": "verteidiger",
+          "element": "counter.foot",
+          "side": "saguntum",
+          "do": [
+            "fight"
+          ],
+          "where": "In its east",
+          "facts": [
+            "livy-alorcus-brings-terms"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "In the camp below",
+          "facts": [
+            "livy-alorcus-brings-terms"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Label: 'Die Burg'"
+      ],
+      "sources": [
+        {
+          "element": "oben: In the west of the citadel",
+          "tag": "fact",
+          "facts": [
+            "livy-alorcus-brings-terms"
+          ]
+        },
+        {
+          "element": "verteidiger: In its east",
+          "tag": "fact",
+          "facts": [
+            "livy-alorcus-brings-terms"
+          ]
+        },
+        {
+          "element": "hannibal: In the camp below",
+          "tag": "fact",
+          "facts": [
+            "livy-alorcus-brings-terms"
+          ]
+        },
+        {
+          "element": "Outline of the wall, citadel, houses, the place of the breach",
+          "tag": "invented",
+          "why": "Accepted with the look of the siege on 26 December; the sources name none of them"
+        },
+        {
+          "element": "The troops are drawn as blocks",
+          "tag": "invented",
+          "why": "The sketch kit has no small men; in the film they are small men, as everywhere"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "angebot-alkon",
+      "made_from": "0dacf46389c6",
+      "stage": "saguntum",
+      "camera": {
+        "start": "Scene 9. The walls, 880 m wide, as in scene 7",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Night. A single violet figure slips down through the breach to Hannibal's tent and kneels. In the first grey it is still there and does not go back.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "alkon",
+          "element": "counter.foot",
+          "side": "saguntum",
+          "do": [
+            "move"
+          ],
+          "where": "From the citadel to the camp",
+          "facts": [
+            "livy-alorcus-brings-terms"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Before his tent",
+          "facts": [
+            "livy-alorcus-brings-terms"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "Camp fires",
+          "tag": "invented",
+          "why": "Ours"
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "livy-alorcus-brings-terms"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: single persons close up"
+      ],
+      "words": [
+        "Card for a new person: 'Alkon'"
+      ],
+      "sources": [
+        {
+          "element": "alkon: From the citadel to the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-alorcus-brings-terms"
+          ]
+        },
+        {
+          "element": "hannibal: Before his tent",
+          "tag": "fact",
+          "facts": [
+            "livy-alorcus-brings-terms"
+          ]
+        },
+        {
+          "element": "feuer: Camp fires",
+          "tag": "invented",
+          "why": "Ours"
+        },
+        {
+          "element": "Outline of the wall, citadel, houses, the place of the breach",
+          "tag": "invented",
+          "why": "Accepted with the look of the siege on 26 December; the sources name none of them"
+        },
+        {
+          "element": "The troops are drawn as blocks",
+          "tag": "invented",
+          "why": "The sketch kit has no small men; in the film they are small men, as everywhere"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "angebot-alorcus",
+      "made_from": "6de0b9983fd7",
+      "stage": "saguntum",
+      "camera": {
+        "start": "Scene 9. The walls, 880 m wide, as in scene 7",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Day. A single green figure walks up to the violet guards, lays something down and goes in alone. Everybody on both sides stands still.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "alorcus",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From the west half into the east half of the citadel",
+          "facts": [
+            "livy-alorcus-brings-terms"
+          ]
+        },
+        {
+          "id": "waechter",
+          "element": "counter.foot",
+          "side": "saguntum",
+          "do": [],
+          "where": "At the barrier",
+          "facts": [
+            "livy-alorcus-brings-terms"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: single persons close up"
+      ],
+      "words": [
+        "Card for a new person: 'Alorcus'"
+      ],
+      "sound": "Steps of one man",
+      "sources": [
+        {
+          "element": "alorcus: From the west half into the east half of the citadel",
+          "tag": "fact",
+          "facts": [
+            "livy-alorcus-brings-terms"
+          ]
+        },
+        {
+          "element": "waechter: At the barrier",
+          "tag": "fact",
+          "facts": [
+            "livy-alorcus-brings-terms"
+          ]
+        },
+        {
+          "element": "Outline of the wall, citadel, houses, the place of the breach",
+          "tag": "invented",
+          "why": "Accepted with the look of the siege on 26 December; the sources name none of them"
+        },
+        {
+          "element": "The troops are drawn as blocks",
+          "tag": "invented",
+          "why": "The sketch kit has no small men; in the film they are small men, as everywhere"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "angebot-bedingungen",
+      "made_from": "d9259ae203fb",
+      "stage": "saguntum",
+      "camera": {
+        "start": "Scene 9. The walls, 880 m wide, as in scene 7",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "He speaks. The three terms stand beside him, one after the other.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "alorcus",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "In the citadel",
+          "facts": [
+            "livy-alorcus-brings-terms"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside him",
+          "facts": [
+            "livy-alorcus-brings-terms"
+          ]
+        },
+        {
+          "id": "zuhoerer",
+          "element": "counter.foot",
+          "side": "saguntum",
+          "do": [],
+          "where": "Round him",
+          "facts": [
+            "livy-alorcus-brings-terms"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Speech bubble: 'Alles Gold und Silber. Keine Waffen. Zwei Gewänder.' Alorcus, nach Livius 21.13"
+      ],
+      "sources": [
+        {
+          "element": "alorcus: In the citadel",
+          "tag": "fact",
+          "facts": [
+            "livy-alorcus-brings-terms"
+          ]
+        },
+        {
+          "element": "worte: Beside him",
+          "tag": "fact",
+          "facts": [
+            "livy-alorcus-brings-terms"
+          ]
+        },
+        {
+          "element": "zuhoerer: Round him",
+          "tag": "fact",
+          "facts": [
+            "livy-alorcus-brings-terms"
+          ]
+        },
+        {
+          "element": "Outline of the wall, citadel, houses, the place of the breach",
+          "tag": "invented",
+          "why": "Accepted with the look of the siege on 26 December; the sources name none of them"
+        },
+        {
+          "element": "The troops are drawn as blocks",
+          "tag": "invented",
+          "why": "The sketch kit has no small men; in the film they are small men, as everywhere"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "angebot-wahl",
+      "made_from": "0b24d84fc2b7",
+      "stage": "saguntum",
+      "camera": {
+        "start": "Scene 9. The walls, 880 m wide, as in scene 7",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "From all streets that are left people come and stand round the council, more and more, close together. Nobody speaks.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "volk",
+          "element": "counter.foot",
+          "side": "saguntum",
+          "do": [
+            "move"
+          ],
+          "where": "To the council, in the east of the town",
+          "facts": [
+            "livy-alorcus-brings-terms"
+          ]
+        },
+        {
+          "id": "alorcus",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "In the middle",
+          "facts": [
+            "livy-alorcus-brings-terms"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Two seconds without a voice"
+      ],
+      "words": [
+        "Label: 'Der Rat'"
+      ],
+      "sources": [
+        {
+          "element": "volk: To the council, in the east of the town",
+          "tag": "fact",
+          "facts": [
+            "livy-alorcus-brings-terms"
+          ]
+        },
+        {
+          "element": "alorcus: In the middle",
+          "tag": "fact",
+          "facts": [
+            "livy-alorcus-brings-terms"
+          ]
+        },
+        {
+          "element": "Outline of the wall, citadel, houses, the place of the breach",
+          "tag": "invented",
+          "why": "Accepted with the look of the siege on 26 December; the sources name none of them"
+        },
+        {
+          "element": "The troops are drawn as blocks",
+          "tag": "invented",
+          "why": "The sketch kit has no small men; in the film they are small men, as everywhere"
+        },
+        {
+          "element": "Where the council met",
+          "tag": "invented",
+          "why": "No source says"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "feuer-gold",
+      "made_from": "1e0e4f11d27c",
+      "stage": "saguntum",
+      "camera": {
+        "start": "Scene 9. The walls, 880 m wide, as in scene 7",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The ring opens; a group leaves it. On the market a fire begins and grows, and the glow lies on all the roofs. The picture stays on the smoke above them.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "fuehrer",
+          "element": "counter.foot",
+          "side": "saguntum",
+          "do": [
+            "move",
+            "fade"
+          ],
+          "where": "From the council to the market",
+          "facts": [
+            "livy-gold-into-the-fire"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "On the market",
+          "facts": [
+            "livy-gold-into-the-fire"
+          ]
+        },
+        {
+          "id": "volk",
+          "element": "counter.foot",
+          "side": "saguntum",
+          "do": [],
+          "where": "Stands back",
+          "facts": [
+            "livy-gold-into-the-fire"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "The deaths are only told; the picture shows smoke"
+      ],
+      "words": [
+        "Label: 'Marktplatz'"
+      ],
+      "sound": "Fire, nothing else",
+      "sources": [
+        {
+          "element": "fuehrer: From the council to the market",
+          "tag": "fact",
+          "facts": [
+            "livy-gold-into-the-fire"
+          ]
+        },
+        {
+          "element": "feuer: On the market",
+          "tag": "fact",
+          "facts": [
+            "livy-gold-into-the-fire"
+          ]
+        },
+        {
+          "element": "volk: Stands back",
+          "tag": "fact",
+          "facts": [
+            "livy-gold-into-the-fire"
+          ]
+        },
+        {
+          "element": "Outline of the wall, citadel, houses, the place of the breach",
+          "tag": "invented",
+          "why": "Accepted with the look of the siege on 26 December; the sources name none of them"
+        },
+        {
+          "element": "The troops are drawn as blocks",
+          "tag": "invented",
+          "why": "The sketch kit has no small men; in the film they are small men, as everywhere"
+        },
+        {
+          "element": "Where the market lay",
+          "tag": "invented",
+          "why": "No source says"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "feuer-turm",
+      "made_from": "b2157f228ff3",
+      "stage": "saguntum",
+      "camera": {
+        "start": "Scene 9. The walls, 880 m wide, as in scene 7",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Smoke over the town. At the edge of the citadel a tower goes down, and nobody stands near it. A small green band looks through the gap; then everything green moves at once.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "trupp",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Through the new gap",
+          "facts": [
+            "livy-saguntum-taken"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From all sides behind it",
+          "facts": [
+            "livy-saguntum-taken"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "On the market",
+          "facts": [
+            "livy-gold-into-the-fire"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Before the town",
+          "facts": [
+            "livy-saguntum-taken"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a tower that falls"
+      ],
+      "words": [],
+      "sound": "One crack",
+      "sources": [
+        {
+          "element": "trupp: Through the new gap",
+          "tag": "fact",
+          "facts": [
+            "livy-saguntum-taken"
+          ]
+        },
+        {
+          "element": "heer: From all sides behind it",
+          "tag": "fact",
+          "facts": [
+            "livy-saguntum-taken"
+          ]
+        },
+        {
+          "element": "feuer: On the market",
+          "tag": "fact",
+          "facts": [
+            "livy-gold-into-the-fire"
+          ]
+        },
+        {
+          "element": "hannibal: Before the town",
+          "tag": "fact",
+          "facts": [
+            "livy-saguntum-taken"
+          ]
+        },
+        {
+          "element": "Outline of the wall, citadel, houses, the place of the breach",
+          "tag": "invented",
+          "why": "Accepted with the look of the siege on 26 December; the sources name none of them"
+        },
+        {
+          "element": "The troops are drawn as blocks",
+          "tag": "invented",
+          "why": "The sketch kit has no small men; in the film they are small men, as everywhere"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "feuer-ende",
+      "made_from": "543fd41c245a",
+      "stage": "saguntum",
+      "camera": {
+        "start": "Scene 9. The walls, 880 m wide, as in scene 7",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "From above, no killing shown: the last violet lights in the streets go out, one after another. Single roofs burn.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Through all the streets",
+          "facts": [
+            "livy-saguntum-taken"
+          ]
+        },
+        {
+          "id": "haeuser",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "Single houses",
+          "facts": [
+            "livy-saguntum-taken"
+          ]
+        },
+        {
+          "id": "letzte",
+          "element": "counter.foot",
+          "side": "saguntum",
+          "do": [
+            "fight",
+            "fade"
+          ],
+          "where": "In a few streets",
+          "facts": [
+            "livy-saguntum-taken"
+          ]
+        }
+      ],
+      "time": {
+        "light": "burning",
+        "hour": "nightfall",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "The camera does not go closer"
+      ],
+      "words": [],
+      "sound": "Fades until only the fire is left",
+      "sources": [
+        {
+          "element": "heer: Through all the streets",
+          "tag": "fact",
+          "facts": [
+            "livy-saguntum-taken"
+          ]
+        },
+        {
+          "element": "haeuser: Single houses",
+          "tag": "fact",
+          "facts": [
+            "livy-saguntum-taken"
+          ]
+        },
+        {
+          "element": "letzte: In a few streets",
+          "tag": "fact",
+          "facts": [
+            "livy-saguntum-taken"
+          ]
+        },
+        {
+          "element": "Outline of the wall, citadel, houses, the place of the breach",
+          "tag": "invented",
+          "why": "Accepted with the look of the siege on 26 December; the sources name none of them"
+        },
+        {
+          "element": "The troops are drawn as blocks",
+          "tag": "invented",
+          "why": "The sketch kit has no small men; in the film they are small men, as everywhere"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "feuer-bilanz",
+      "made_from": "f8063725aa6d",
+      "stage": "saguntum",
+      "camera": {
+        "start": "Scene 9. The walls, 880 m wide, as in scene 7",
+        "end": "Rises to the whole town, 1,800 m wide, and stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The camera rises once. The ruin on its hill smokes, the coast is empty, no ship. A long violet file walks out of the breach into the camp.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "gefangene",
+          "element": "counter.foot",
+          "side": "saguntum",
+          "do": [
+            "move"
+          ],
+          "where": "From the breach to the camp",
+          "facts": [
+            "livy-saguntum-taken"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "At the camp",
+          "facts": [
+            "polybius-saguntum-booty"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Before the camp",
+          "facts": [
+            "livy-saguntum-taken"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a town that lies in ruins"
+      ],
+      "words": [
+        "Date plate: 'Im achten Monat'"
+      ],
+      "sources": [
+        {
+          "element": "gefangene: From the breach to the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-saguntum-taken"
+          ]
+        },
+        {
+          "element": "heer: At the camp",
+          "tag": "fact",
+          "facts": [
+            "polybius-saguntum-booty"
+          ]
+        },
+        {
+          "element": "hannibal: Before the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-saguntum-taken"
+          ]
+        },
+        {
+          "element": "Outline of the wall, citadel, houses, the place of the breach",
+          "tag": "invented",
+          "why": "Accepted with the look of the siege on 26 December; the sources name none of them"
+        },
+        {
+          "element": "The troops are drawn as blocks",
+          "tag": "invented",
+          "why": "The sketch kit has no small men; in the film they are small men, as everywhere"
+        },
+        {
+          "element": "Eighth month",
+          "tag": "fact",
+          "facts": [
+            "saguntum-taken-eighth-month"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "toga-beute",
+      "made_from": "6ff0d33c4c48",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 10. View B, as in scene 4",
+        "end": "The same: the camera stands still",
+        "why": "The wide view for the last time"
+      },
+      "happens": "Three ways lead out of Saguntum: one to the camp, one by ship to Carthage, one to Hannibal's banner. The last is the heaviest, and it stays there.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "beute",
+          "element": "ship",
+          "side": "carthage",
+          "count": 2,
+          "do": [
+            "move",
+            "land"
+          ],
+          "where": "From Saguntum to Carthage",
+          "facts": [
+            "polybius-saguntum-booty"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "South of Saguntum",
+          "facts": [
+            "polybius-saguntum-booty"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: coins"
+      ],
+      "words": [
+        "Label: 'Beute für Karthago'"
+      ],
+      "sources": [
+        {
+          "element": "beute: From Saguntum to Carthage",
+          "tag": "fact",
+          "facts": [
+            "polybius-saguntum-booty"
+          ]
+        },
+        {
+          "element": "hannibal: South of Saguntum",
+          "tag": "fact",
+          "facts": [
+            "polybius-saguntum-booty"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "toga-scham",
+      "made_from": "57bffc9df641",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 10. View B, as in scene 4",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The news reaches Rome. The light over the city sinks. The dashed line to Saguntum, the war as they had planned it, goes out from its far end. One ship is made ready.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "gesandte",
+          "element": "ship",
+          "side": "rome",
+          "count": 1,
+          "do": [
+            "appear"
+          ],
+          "where": "At Rome",
+          "facts": [
+            "livy-five-old-envoys"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a line on the map that goes out again"
+      ],
+      "words": [
+        "Label: 'Zu spät'"
+      ],
+      "sources": [
+        {
+          "element": "gesandte: At Rome",
+          "tag": "fact",
+          "facts": [
+            "livy-five-old-envoys"
+          ]
+        },
+        {
+          "element": "The war they had planned in Spain",
+          "tag": "fact",
+          "facts": [
+            "polybius-rome-looks-to-illyria"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "toga-gesandte",
+      "made_from": "5af8a200fb42",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 10. View B, as in scene 4",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The red ship sails past Sardinia and Sicily to Carthage. Its one question stands over the sea. The harbour of Carthage opens.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "gesandte",
+          "element": "ship",
+          "side": "rome",
+          "count": 1,
+          "do": [
+            "move",
+            "land"
+          ],
+          "where": "From Rome to Carthage",
+          "facts": [
+            "livy-five-old-envoys"
+          ]
+        },
+        {
+          "id": "frage",
+          "element": "sign.question",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the sea",
+          "facts": [
+            "livy-five-old-envoys"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Big question: 'Wollte das Hannibal? Oder Karthago?'"
+      ],
+      "sources": [
+        {
+          "element": "gesandte: From Rome to Carthage",
+          "tag": "fact",
+          "facts": [
+            "livy-five-old-envoys"
+          ]
+        },
+        {
+          "element": "frage: Over the sea",
+          "tag": "fact",
+          "facts": [
+            "livy-five-old-envoys"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "toga-falte",
+      "made_from": "5aff62172c75",
+      "stage": "drawn",
+      "camera": {
+        "start": "Scene 11. A drawn scene: the council hall of Carthage",
+        "end": "The same: the camera stands still",
+        "why": "The only drawn place of the episode, and its last picture; episode 3 can begin with it"
+      },
+      "happens": "The council hall of Carthage, full benches, five men in white before them. The oldest takes hold of a fold of his toga. Every eye is on that hand. The picture stands, and the episode ends.",
+      "layers": [
+        "drawn picture"
+      ],
+      "units": [
+        "Five Romans in togas, the oldest in front",
+        "The council of Carthage on its benches"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: indoors",
+        "Three seconds without a voice on the hand",
+        "Cannot be drawn yet: drawn scenes: the studio has no scene type for them yet"
+      ],
+      "words": [],
+      "sound": "Murmur that breaks off",
+      "sources": [
+        {
+          "element": "The fold of the toga",
+          "tag": "fact",
+          "facts": [
+            "toga-peace-or-war"
+          ]
+        },
+        {
+          "element": "Hall, benches, looks of everybody",
+          "tag": "invented",
+          "why": "No source describes them"
+        }
+      ],
+      "changed_in": 1
+    }
+  ]
+}

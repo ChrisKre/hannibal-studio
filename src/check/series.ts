@@ -46,7 +46,7 @@ export interface SeriesPlan {
   arcs?: { id: string; title?: string; thread?: string; tells?: string; steps?: { episode: string; what?: string; facts?: string[]; gap?: string }[] }[];
   introductions?: { id: string; entity?: string; name?: string; episode: string; keep?: boolean; facts?: string[]; gap?: string }[];
   episodes?: Record<string, { blocks?: Block[] }>;
-  ideas?: { id: string; what?: string; episodes?: string[]; facts?: string[]; events?: string[]; state?: string }[];
+  ideas?: { id: string; what?: string; episodes?: string[]; facts?: string[]; events?: string[]; state?: string; issue?: number }[];
   research?: { id: string; ask?: string; for?: string[]; passage?: string }[];
   replies?: { comment: string; state: string; why?: string; changed_in?: string }[];
 }

@@ -116,7 +116,7 @@ One colour per empire, on troops, realms and names alike. The canvas "Blocks in 
 | Gauls | `#2a5876` | `#132a3a` | `#d9dcc8` |
 | Rome | `#8f2a22` | `#45130f` | `#ecd9b4` |
 | Saguntum | `#5d3f74`, violet (decided 26 Dec 2026) | `#2c1d3a` | `#eadfc4` |
-| Rebels | `#a8641c`, ochre: the mercenaries and Libyans of 241 to 238 BC (proposed with the storyboard of episode 1, not decided) | `#4f2c0c` | `#f0dfb6` |
+| Rebels | `#a8641c`, ochre: the mercenaries and Libyans of 241 to 238 BC (decided with the storyboard of episode 1, 30 Dec 2026) | `#4f2c0c` | `#f0dfb6` |
 
 Captions in the trial stand on a dark plate (`rgba(8, 8, 13, 0.78)`) with a bronze line on top (`#8a6a3a`) and light text (`#e6d6ac`): a proposal, instead of the parchment sheets.
 
@@ -171,10 +171,10 @@ The numbers are in `data/block-style.json`, under `lights` and `air`, once for a
 
 | Use | Typeface | Size | Standing |
 |---|---|---|---|
-| Names, dates, region names | Cinzel 700, capitals | Date scroll 17, labels 14, region names 30 at half strength | Typeface decided; sizes proposals |
+| Names, dates, region names | Cinzel 700, capitals | Date 19 on a strip of parchment, labels 14, region names 30 at half strength | Typeface decided; sizes proposals |
 | Card headings | Cinzel 700, letter-spaced | 12 | Proposal |
 | Card text | Alegreya 700 and italic | 16 | Proposal |
-| Captions | Alegreya Sans 500 | 19 | Proposal |
+| Captions | Fondamento, dark ink on a strip of parchment | 23 | Follows the [ribbon](decisions/2026-12-30-speech-on-a-ribbon.md); a film with another sign style keeps the dark plate and Alegreya Sans |
 
 Labels on the map are cream (`#fbf6e8`) with a dark soft shadow.
 
