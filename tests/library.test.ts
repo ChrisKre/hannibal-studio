@@ -64,6 +64,18 @@ test("Perseus TEI: book 0 reads a work without books, and is refused where the f
   assert.equal(perseusTei(TEI, 0, 7, 8).size, 0);
 });
 
+test("Perseus TEI: letters, with the book in the number or above it, and fragments in Roman numerals", () => {
+  const div = (subtype: string, n: string, body: string): string => `<div type="textpart" subtype="${subtype}" n="${n}">${body}</div>`;
+  const joined = div("letter", "7_5", "<p>To Fictus.</p>") + div("letter", "2_5", "<p>Another book.</p>") + div("letter", "7_6", "<p>Again.</p>") + div("letter", "7_7a", "<p>A half.</p>");
+  const c = perseusTei(joined, 7, 5, 7, "letter");
+  assert.deepEqual([...c], [[5, "To Fictus.\n"], [6, "Again.\n"]]);
+  const nested = div("book", "2", div("letter", "5", "<p>Another book.</p>")) + div("book", "7", div("letter", "5", div("section", "1", "<p>Salve.</p>")));
+  assert.deepEqual([...perseusTei(nested, 7, 1, 9, "letter")], [[5, "[1] Salve.\n"]]);
+  const fragments = div("fragment", "IX", "<p>Nine.</p>") + div("fragment", "XVIII", "<p>Eighteen.</p>") + div("fragment", "XXI", "<p>More.</p>");
+  assert.deepEqual([...perseusTei(fragments, 0, 9, 18, "fragment")], [[9, "Nine.\n"], [18, "Eighteen.\n"]]);
+  assert.equal(perseusTei(fragments, 0, 9, 18).size, 0);
+});
+
 test("a free document is rebuilt from its recorded download, and a changed download is refused", async () => {
   const root = mkdtempSync(join(tmpdir(), "hannibal-lib-"));
   made.push(root);

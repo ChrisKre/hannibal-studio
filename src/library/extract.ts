@@ -92,20 +92,38 @@ function withoutNotes(xml: string): string {
   return xml;
 }
 
+/** The letter's number in `7_5` when the book is 7; NaN for another book or any other form. */
+const joinedNumber = (n: string | undefined, book: number): number => {
+  const m = /^(\d+)_(\d+)$/.exec(n ?? "");
+  return m && Number(m[1]) === book ? Number(m[2]) : NaN;
+};
+
+const NUMERALS: Record<string, number> = { I: 1, V: 5, X: 10, L: 50, C: 100 };
+const fromRoman = (s: string | undefined): number =>
+  /^[IVXLC]+$/.test(s ?? "") ? [...s!].reduce((sum, c, i, all) => sum + (NUMERALS[c]! < (NUMERALS[all[i + 1] ?? ""] ?? 0) ? -NUMERALS[c]! : NUMERALS[c]!), 0) : NaN;
+
 /**
  * Perseus TEI (github.com/PerseusDL): `<div type="textpart" subtype="book|chapter|section" n="…">`, attributes in any order.
  * Book 0 is a work without books (Appian's Iberica: chapters and sections only); it is refused where the file has books.
+ *
+ * `unit` says what stands in place of the chapter: a `letter` (Cicero, where some files write book and letter in one
+ * number, `n="7_5"`) or a `fragment` (Appian's Gallic History, numbered in Roman numerals). A letter whose number has a
+ * letter or a second number behind it (`4_8a`) is not read: it needs a name of its own first.
  */
-export function perseusTei(xml: string, book: number, from: number, to: number): Chapters {
+export type Unit = "chapter" | "letter" | "fragment";
+
+export function perseusTei(xml: string, book: number, from: number, to: number, unit: Unit = "chapter"): Chapters {
   const out: Chapters = new Map();
   const divs = [...xml.matchAll(/<div\b[^>]*>/g)].map((m) => ({ a: attrs(m[0]), at: m.index!, end: m.index! + m[0].length }));
   const hasBooks = divs.some((d) => d.a.subtype === "book");
-  const b = book === 0 ? (hasBooks ? undefined : { at: 0 }) : divs.find((d) => d.a.subtype === "book" && d.a.n === String(book));
+  // Book and letter in one number: every letter of the file is a candidate, and its number names the book.
+  const joined = unit === "letter" && !hasBooks && book > 0;
+  const b = joined ? { at: -1 } : book === 0 ? (hasBooks ? undefined : { at: -1 }) : divs.find((d) => d.a.subtype === "book" && d.a.n === String(book));
   if (!b) return out;
-  const bookEnd = book === 0 ? xml.length : (divs.find((d) => d.at > b.at && d.a.subtype === "book")?.at ?? xml.length);
-  const chapters = divs.filter((d) => d.a.subtype === "chapter" && d.at > b.at && d.at < bookEnd);
+  const bookEnd = joined || book === 0 ? xml.length : (divs.find((d) => d.at > b.at && d.a.subtype === "book")?.at ?? xml.length);
+  const chapters = divs.filter((d) => d.a.subtype === unit && d.at > b.at && d.at < bookEnd);
   for (const [i, c] of chapters.entries()) {
-    const n = Number(c.a.n);
+    const n = joined ? joinedNumber(c.a.n, book) : unit === "fragment" ? fromRoman(c.a.n) : Number(c.a.n);
     if (!(n >= from && n <= to)) continue;
     let body = withoutNotes(xml.slice(c.end, chapters[i + 1]?.at ?? bookEnd))
       .replace(/<head\b[\s\S]*?<\/head>/g, ""); // chapter titles added by editors
