@@ -1,7 +1,8 @@
 {
   "number": 21,
   "title": "Kein König",
-  "status": "outline",
+  "status": "draft",
+  "script": "baecula-b",
   "span": {
     "from": "208",
     "to": "208"
@@ -27,6 +28,27 @@
   ],
   "seen": {
     "outline": [
+      "baecula-hasdrubal-escapes",
+      "goldsworthy-baecula-near-bailen",
+      "goldsworthy-baecula-perhaps-exaggerated",
+      "goldsworthy-did-hasdrubal-want-this-battle",
+      "goldsworthy-italy-planned-before-baecula",
+      "hoyos-barcids-need-an-ally-at-home",
+      "hoyos-hasdrubals-march-a-last-effort",
+      "hoyos-three-armies-could-have-stopped-scipio",
+      "livy-king-is-unbearable-in-rome",
+      "livy-massiva-sent-home",
+      "livy-spanish-leaders-leave-hasdrubal",
+      "livy-stones-on-the-slope-of-baecula",
+      "livy-three-generals-confer",
+      "polybius-baecula-from-both-sides",
+      "polybius-edeco-comes-to-scipio",
+      "polybius-hasdrubal-plans-for-defeat",
+      "polybius-power-lost-by-tyranny",
+      "polybius-scipio-lets-hasdrubal-go",
+      "scipio-called-king"
+    ],
+    "script": [
       "baecula-hasdrubal-escapes",
       "goldsworthy-baecula-near-bailen",
       "goldsworthy-baecula-perhaps-exaggerated",

@@ -1,0 +1,283 @@
+{
+  "script": "hasdrubal-b",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats hasdrubal-b, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/hasdrubal-b/ (outside git).",
+  "beats": [
+    {
+      "id": "auftakt-signal",
+      "text": "Bei der Stadt Sena lässt Hasdrubal, der Bruder Hannibals, zwei römische Lager beobachten. Seine Späher sollen nachsehen, ob ein Wall größer geworden ist, und zählen, wie oft die Trompete ihr Signal gibt. Kein Lager ist gewachsen. Aber in dem des Prätors erklingt das Signal einmal und in dem des Konsuls zweimal.",
+      "spoken": "Bei der Stadt Sena lässt Hasdrubal, der Bruder Hannibals, zwei römische Lager beobachten. Seine Späher sollen nachsehen, ob ein Wall größer geworden ist, und zählen, wie oft die Trompete ihr Signal gibt. Kein Lager ist gewachsen. Aber in dem des Prätors erklingt das Signal einmal und in dem des Konsuls zweimal.",
+      "seconds": 17.071
+    },
+    {
+      "id": "auftakt-konsul",
+      "text": "Hasdrubal kennt die Römer lange genug, um zu wissen, was das heißt. Dort sind jetzt zwei Konsuln. Der zweite müsste am anderen Ende Italiens stehen und Hannibal bewachen, und wenn er stattdessen hier ist, dann muss seinem Bruder etwas Schlimmes zugestoßen sein.",
+      "spoken": "Hasdrubal kennt die Römer lange genug, um zu wissen, was das heißt. Dort sind jetzt zwei Konsuln. Der zweite müsste am anderen Ende Italiens stehen und Hannibal bewachen, und wenn er stattdessen hier ist, dann muss seinem Bruder etwas Schlimmes zugestoßen sein.",
+      "seconds": 12.637
+    },
+    {
+      "id": "titel",
+      "text": "Folge zweiundzwanzig: Der zweite Bruder.",
+      "spoken": "Folge zweiundzwanzig: Der zweite Bruder.",
+      "seconds": 2.461
+    },
+    {
+      "id": "lage-warnung",
+      "text": "Begonnen hat es einige Monate früher, mit einer Warnung aus Massilia. Hasdrubal ist in Gallien, melden die Gesandten, und weil er viel Gold für Söldner mitbringt, geraten die Gallier in Aufregung. Nur der Winter hält ihn noch auf. Im Frühjahr 207 vor Christus will er über die Alpen nach Italien.",
+      "spoken": "Begonnen hat es einige Monate früher, mit einer Warnung aus Massilia. Hasdrubal ist in Gallien, melden die Gesandten, und weil er viel Gold für Söldner mitbringt, geraten die Gallier in Aufregung. Nur der Winter hält ihn noch auf. Im Frühjahr 207 vor Christus will er über die Alpen nach Italien.",
+      "seconds": 16.129
+    },
+    {
+      "id": "lage-hasdrubal",
+      "text": "Es ist der Mann, der Scipio bei Baecula entkommen ist. Hannibal hatte seinen Bruder einst in Spanien zurückgelassen, und dort war er noch, als bei Cannae ein anderer Mann namens Hasdrubal die Reiter geführt hat. Jetzt kommt der Bruder selbst.",
+      "spoken": "Es ist der Mann, der Scipio bei Baecula entkommen ist. Hannibal hatte seinen Bruder einst in Spanien zurückgelassen, und dort war er noch, als bei Cannae ein anderer Mann namens Hasdrubal die Reiter geführt hat. Jetzt kommt der Bruder selbst.",
+      "seconds": 11.193
+    },
+    {
+      "id": "lage-angst",
+      "text": "In Rom bricht Panik aus. Seit zehn Jahren steht Hannibal unbesiegt im Land, zwölf Kolonien haben ihre Hilfe verweigert, und erst im Vorjahr hat man zwei Konsuln begraben. Wenn sich nun die beiden Brüder vereinigen, droht ein neues Cannae, und niemand weiß, ob die Stadt das noch einmal übersteht.",
+      "spoken": "In Rom bricht Panik aus. Seit zehn Jahren steht Hannibal unbesiegt im Land, zwölf Kolonien haben ihre Hilfe verweigert, und erst im Vorjahr hat man zwei Konsuln begraben. Wenn sich nun die beiden Brüder vereinigen, droht ein neues Cannae, und niemand weiß, ob die Stadt das noch einmal übersteht.",
+      "seconds": 15.282
+    },
+    {
+      "id": "lage-plan",
+      "text": "Deshalb schickt der Senat die beiden neuen Konsuln an die beiden Enden Italiens. Der eine soll im Süden Hannibal festhalten, damit er seinem Bruder nicht entgegenziehen kann, der andere soll Hasdrubal abfangen, sobald er von den Alpen herunterkommt.",
+      "spoken": "Deshalb schickt der Senat die beiden neuen Konsuln an die beiden Enden Italiens. Der eine soll im Süden Hannibal festhalten, damit er seinem Bruder nicht entgegenziehen kann, der andere soll Hasdrubal abfangen, sobald er von den Alpen herunterkommt.",
+      "seconds": 11.946
+    },
+    {
+      "id": "konsuln-livius",
+      "text": "Einer von ihnen ist Gaius Claudius Nero, ein tüchtiger Mann, nur vielen zu hitzig. Darum sucht der Senat ihm einen besonnenen Kollegen und kommt auf Marcus Livius. Den hatte das Volk nach seinem ersten Konsulat verurteilt, und er war darüber so verbittert, dass er jahrelang auf dem Land blieb. Als man ihn in die Stadt zurückholte, trug er alte Kleider, langes Haar und einen langen Bart.",
+      "spoken": "Einer von ihnen ist Gaius Claudius Nero, ein tüchtiger Mann, nur vielen zu hitzig. Darum sucht der Senat ihm einen besonnenen Kollegen und kommt auf Marcus Livius. Den hatte das Volk nach seinem ersten Konsulat verurteilt, und er war darüber so verbittert, dass er jahrelang auf dem Land blieb. Als man ihn in die Stadt zurückholte, trug er alte Kleider, langes Haar und einen langen Bart.",
+      "seconds": 19.584
+    },
+    {
+      "id": "konsuln-weigerung",
+      "text": "Livius will nicht. Wenn sie ihn für einen guten Mann halten, sagt er, dann hätten sie ihn nicht verurteilen dürfen, und wenn er schuldig war, dann dürften sie ihm kein zweites Konsulat anvertrauen. Sie wählen ihn trotzdem.",
+      "spoken": "Livius will nicht. Wenn sie ihn für einen guten Mann halten, sagt er, dann hätten sie ihn nicht verurteilen dürfen, und wenn er schuldig war, dann dürften sie ihm kein zweites Konsulat anvertrauen. Sie wählen ihn trotzdem.",
+      "seconds": 10.755
+    },
+    {
+      "id": "konsuln-feinde",
+      "text": "Dazu kommt, dass er und Nero verfeindet sind. Livius findet, sie bräuchten sich nicht zu versöhnen, weil jeder sich mehr anstrengt, wenn er fürchten muss, dass der andere auf seine Kosten groß wird. Erst der alte Fabius und der Senat bringen sie dazu, ihren Streit zu begraben. Als Fabius ihn dann mahnt, nicht zu kämpfen, bevor er den Feind kennt, soll Livius geantwortet haben, er greife an, sobald er ihn sieht. Entweder gewinne er Ruhm oder die Freude, dass seine Mitbürger besiegt werden.",
+      "spoken": "Dazu kommt, dass er und Nero verfeindet sind. Livius findet, sie bräuchten sich nicht zu versöhnen, weil jeder sich mehr anstrengt, wenn er fürchten muss, dass der andere auf seine Kosten groß wird. Erst der alte Fabius und der Senat bringen sie dazu, ihren Streit zu begraben. Als Fabius ihn dann mahnt, nicht zu kämpfen, bevor er den Feind kennt, soll Livius geantwortet haben, er greife an, sobald er ihn sieht. Entweder gewinne er Ruhm oder die Freude, dass seine Mitbürger besiegt werden.",
+      "seconds": 24.234
+    },
+    {
+      "id": "alpen-hasdrubal",
+      "text": "Hasdrubal kommt schneller über die Alpen, als irgendjemand erwartet hat. Als Hannibal hier durchzog, fürchteten die Bergvölker noch um ihre Festungen und ihr Vieh. Inzwischen haben sie begriffen, dass dieser Krieg zwei fernen Mächten gehört und ihre Täler nur der Weg dorthin sind. Sie nehmen Hasdrubal freundlich auf, und manche ziehen sogar mit ihm. Vielleicht hilft auch sein Gold.",
+      "spoken": "Hasdrubal kommt schneller über die Alpen, als irgendjemand erwartet hat. Als Hannibal hier durchzog, fürchteten die Bergvölker noch um ihre Festungen und ihr Vieh. Inzwischen haben sie begriffen, dass dieser Krieg zwei fernen Mächten gehört und ihre Täler nur der Weg dorthin sind. Sie nehmen Hasdrubal freundlich auf, und manche ziehen sogar mit ihm. Vielleicht hilft auch sein Gold.",
+      "seconds": 18.803
+    },
+    {
+      "id": "alpen-hannibal",
+      "text": "Hannibal ahnt davon nichts. Er weiß zwar, dass sein Bruder in diesem Sommer kommt, aber er selbst hat für den Weg über Rhône und Alpen fünf Monate gebraucht, und deshalb bricht er langsamer aus seinem Winterlager auf.",
+      "spoken": "Hannibal ahnt davon nichts. Er weiß zwar, dass sein Bruder in diesem Sommer kommt, aber er selbst hat für den Weg über Rhône und Alpen fünf Monate gebraucht, und deshalb bricht er langsamer aus seinem Winterlager auf.",
+      "seconds": 10.278
+    },
+    {
+      "id": "alpen-placentia",
+      "text": "Dann verliert Hasdrubal die Zeit wieder, die er gewonnen hat. In der Ebene liegt Placentia, eine berühmte Kolonie der Römer, und er glaubt, dass ihr Fall alle anderen in Schrecken versetzen würde. Er belagert sie vergeblich. Auch Hannibal hat es jetzt nicht mehr eilig. Er weiß, wie lange eine Belagerung dauert, und an genau dieser Stadt ist er einst selbst gescheitert.",
+      "spoken": "Dann verliert Hasdrubal die Zeit wieder, die er gewonnen hat. In der Ebene liegt Placentia, eine berühmte Kolonie der Römer, und er glaubt, dass ihr Fall alle anderen in Schrecken versetzen würde. Er belagert sie vergeblich. Auch Hannibal hat es jetzt nicht mehr eilig. Er weiß, wie lange eine Belagerung dauert, und an genau dieser Stadt ist er einst selbst gescheitert.",
+      "seconds": 18.291
+    },
+    {
+      "id": "sued-grumentum",
+      "text": "Als Hannibal schließlich nach Lukanien zieht, stellt Nero sich ihm bei Grumentum in den Weg. Er benutzt eine List, die auch von Hannibal sein könnte. In der Nacht schickt er einige Kohorten hinter die kahlen Hügel, wo niemand einen Hinterhalt vermutet, und mitten in der Schlacht fallen sie Hannibals Männern in die Flanke. Mehr als achttausend von ihnen sollen gefallen sein.",
+      "spoken": "Als Hannibal schließlich nach Lukanien zieht, stellt Nero sich ihm bei Grumentum in den Weg. Er benutzt eine List, die auch von Hannibal sein könnte. In der Nacht schickt er einige Kohorten hinter die kahlen Hügel, wo niemand einen Hinterhalt vermutet, und mitten in der Schlacht fallen sie Hannibals Männern in die Flanke. Mehr als achttausend von ihnen sollen gefallen sein.",
+      "seconds": 17.231
+    },
+    {
+      "id": "sued-kreise",
+      "text": "Hannibal schleicht sich davon, während in seinem Lager die Feuer brennen und ein paar Numidier sich auf dem Wall zeigen, als wäre es noch voll. Doch Nero bleibt ihm auf der Spur. Hannibal zieht durch den Süden Italiens hin und her, ohne sich von ihm lösen zu können, und bei Canusium macht er halt. Eine Nachricht von seinem Bruder hat ihn nicht erreicht.",
+      "spoken": "Hannibal schleicht sich davon, während in seinem Lager die Feuer brennen und ein paar Numidier sich auf dem Wall zeigen, als wäre es noch voll. Doch Nero bleibt ihm auf der Spur. Hannibal zieht durch den Süden Italiens hin und her, ohne sich von ihm lösen zu können, und bei Canusium macht er halt. Eine Nachricht von seinem Bruder hat ihn nicht erreicht.",
+      "seconds": 16.577
+    },
+    {
+      "id": "brief-reiter",
+      "text": "Dabei ist eine unterwegs. Hasdrubal hat die Belagerung aufgegeben und sechs Reiter mit einem Brief losgeschickt, vier Gallier und zwei Numidier. Mitten durch die Feinde reiten sie fast durch ganz Italien. Doch Hannibal bleibt nicht an einem Ort. Auf der Suche nach ihm verirren sie sich, und bei Tarent laufen sie Römern in die Arme, die auf den Feldern Futter holen.",
+      "spoken": "Dabei ist eine unterwegs. Hasdrubal hat die Belagerung aufgegeben und sechs Reiter mit einem Brief losgeschickt, vier Gallier und zwei Numidier. Mitten durch die Feinde reiten sie fast durch ganz Italien. Doch Hannibal bleibt nicht an einem Ort. Auf der Suche nach ihm verirren sie sich, und bei Tarent laufen sie Römern in die Arme, die auf den Feldern Futter holen.",
+      "seconds": 17.998
+    },
+    {
+      "id": "brief-nero",
+      "text": "Unter Androhung der Folter geben sie zu, dass sie einen Brief für Hannibal haben. Mit unversehrtem Siegel wird er zu Nero gebracht. In Umbrien will Hasdrubal seinen Bruder treffen, und durch Umbrien führt eine Straße nach Rom.",
+      "spoken": "Unter Androhung der Folter geben sie zu, dass sie einen Brief für Hannibal haben. Mit unversehrtem Siegel wird er zu Nero gebracht. In Umbrien will Hasdrubal seinen Bruder treffen, und durch Umbrien führt eine Straße nach Rom.",
+      "seconds": 10.859
+    },
+    {
+      "id": "nero-entschluss",
+      "text": "Nero weiß nun etwas, das Hannibal nicht weiß. Seine Aufgabe ist es, im Süden zu bleiben, denn der Senat hat jedem Konsul seinen Feind zugeteilt. Aber er findet, dass dies nicht die Zeit ist, sich an solche Grenzen zu halten. Er will heimlich nach Norden marschieren, ausgerechnet zu Livius, und mit ihm zusammen Hasdrubal schlagen.",
+      "spoken": "Nero weiß nun etwas, das Hannibal nicht weiß. Seine Aufgabe ist es, im Süden zu bleiben, denn der Senat hat jedem Konsul seinen Feind zugeteilt. Aber er findet, dass dies nicht die Zeit ist, sich an solche Grenzen zu halten. Er will heimlich nach Norden marschieren, ausgerechnet zu Livius, und mit ihm zusammen Hasdrubal schlagen.",
+      "seconds": 16.472
+    },
+    {
+      "id": "nero-wagnis",
+      "text": "Alles hängt daran, dass Hannibal nichts merkt. Sonst kann er mit seinem ganzen Heer hinter Nero herziehen oder das Lager überfallen, das ohne Feldherrn und ohne seine besten Männer zurückbleibt.",
+      "spoken": "Alles hängt daran, dass Hannibal nichts merkt. Sonst kann er mit seinem ganzen Heer hinter Nero herziehen oder das Lager überfallen, das ohne Feldherrn und ohne seine besten Männer zurückbleibt.",
+      "seconds": 9.776
+    },
+    {
+      "id": "nero-aufbruch",
+      "text": "Sechstausend Fußsoldaten und tausend Reiter sucht er aus. Er sagt ihnen, sie würden eine Stadt in Lukanien überfallen, und in der Nacht marschieren sie los. Dann biegt er nach Picenum ab, in Richtung Norden. Erst als der Feind weit genug hinter ihnen liegt, verrät er seinen Soldaten, wohin es wirklich geht.",
+      "spoken": "Sechstausend Fußsoldaten und tausend Reiter sucht er aus. Er sagt ihnen, sie würden eine Stadt in Lukanien überfallen, und in der Nacht marschieren sie los. Dann biegt er nach Picenum ab, in Richtung Norden. Erst als der Feind weit genug hinter ihnen liegt, verrät er seinen Soldaten, wohin es wirklich geht.",
+      "seconds": 15.759
+    },
+    {
+      "id": "nero-strasse",
+      "text": "Vor ihnen liegen ungefähr vierhundert Kilometer. Boten sind vorausgeritten, damit an der Straße überall Essen bereitsteht und Wagen für alle, die nicht mehr können. Die Männer tragen fast nichts bei sich außer ihren Waffen. Überall stehen Menschen von den Feldern am Weg, beten für sie und bieten ihnen an, was sie haben. Sie nehmen nur, was sie brauchen, und marschieren bei Tag und bei Nacht.",
+      "spoken": "Vor ihnen liegen ungefähr vierhundert Kilometer. Boten sind vorausgeritten, damit an der Straße überall Essen bereitsteht und Wagen für alle, die nicht mehr können. Die Männer tragen fast nichts bei sich außer ihren Waffen. Überall stehen Menschen von den Feldern am Weg, beten für sie und bieten ihnen an, was sie haben. Sie nehmen nur, was sie brauchen, und marschieren bei Tag und bei Nacht.",
+      "seconds": 19.766
+    },
+    {
+      "id": "nero-rom",
+      "text": "In Rom weiß man nicht, ob man diesen Konsul loben oder tadeln soll. Früher war nur ein Hannibal in Italien, sagen die Leute, und jetzt sind es beinahe zwei. Und gegen den zweiten zieht nun ausgerechnet Nero, den Hasdrubal in Spanien mit falschen Friedensgesprächen hereingelegt hat wie ein Kind.",
+      "spoken": "In Rom weiß man nicht, ob man diesen Konsul loben oder tadeln soll. Früher war nur ein Hannibal in Italien, sagen die Leute, und jetzt sind es beinahe zwei. Und gegen den zweiten zieht nun ausgerechnet Nero, den Hasdrubal in Spanien mit falschen Friedensgesprächen hereingelegt hat wie ein Kind.",
+      "seconds": 14.398
+    },
+    {
+      "id": "lager-nacht",
+      "text": "Hasdrubals Lager liegt nur fünfhundert Schritte neben dem des Livius. Deshalb wartet Nero hinter den Bergen, bis es dunkel ist, und führt seine Leute dann lautlos hinein. Jeder kommt im Zelt eines Mannes unter, der denselben Rang hat wie er. So braucht niemand ein neues Zelt aufzustellen, und von außen sieht alles aus wie vorher.",
+      "spoken": "Hasdrubals Lager liegt nur fünfhundert Schritte neben dem des Livius. Deshalb wartet Nero hinter den Bergen, bis es dunkel ist, und führt seine Leute dann lautlos hinein. Jeder kommt im Zelt eines Mannes unter, der denselben Rang hat wie er. So braucht niemand ein neues Zelt aufzustellen, und von außen sieht alles aus wie vorher.",
+      "seconds": 17.587
+    },
+    {
+      "id": "lager-rat",
+      "text": "Am nächsten Tag wollen viele im Kriegsrat die Schlacht verschieben, bis Neros müde Männer sich erholt haben. Nero beschwört sie, das nicht zu tun. Sein Plan sei sicher gewesen, weil er schnell war, und erst durch Zögern werde er leichtsinnig. Noch schläft Hannibal, und noch weiß Hasdrubal nicht, gegen wie viele er kämpft. Er setzt sich durch, und die Römer rücken sofort zur Schlacht aus.",
+      "spoken": "Am nächsten Tag wollen viele im Kriegsrat die Schlacht verschieben, bis Neros müde Männer sich erholt haben. Nero beschwört sie, das nicht zu tun. Sein Plan sei sicher gewesen, weil er schnell war, und erst durch Zögern werde er leichtsinnig. Noch schläft Hannibal, und noch weiß Hasdrubal nicht, gegen wie viele er kämpft. Er setzt sich durch, und die Römer rücken sofort zur Schlacht aus.",
+      "seconds": 18.787
+    },
+    {
+      "id": "lager-schilde",
+      "text": "Auch Hasdrubals Heer steht schon vor dem Lager. Er selbst reitet ein Stück voraus, und da fallen ihm alte Schilde auf, die er vorher nicht gesehen hat, und Pferde, die auffallend mager sind. Er lässt zum Rückzug blasen und schickt seine Späher aus, und mit ihnen kommt die Nachricht von den zwei Signalen.",
+      "spoken": "Auch Hasdrubals Heer steht schon vor dem Lager. Er selbst reitet ein Stück voraus, und da fallen ihm alte Schilde auf, die er vorher nicht gesehen hat, und Pferde, die auffallend mager sind. Er lässt zum Rückzug blasen und schickt seine Späher aus, und mit ihnen kommt die Nachricht von den zwei Signalen.",
+      "seconds": 14.632
+    },
+    {
+      "id": "lager-irrtum",
+      "text": "Aber wie der zweite Konsul von Hannibal fortgekommen ist, kann er sich nicht erklären. Dass Hannibal sich so hat täuschen lassen, kommt ihm nicht in den Sinn. Manchmal fürchtet er, dass sein Brief abgefangen wurde. Aber eher glaubt er, dass sein Bruder schwer geschlagen ist, und er fürchtet, dass er selbst zu spät gekommen ist. In der ersten Nachtwache lässt er die Feuer löschen und zieht sich leise zurück.",
+      "spoken": "Aber wie der zweite Konsul von Hannibal fortgekommen ist, kann er sich nicht erklären. Dass Hannibal sich so hat täuschen lassen, kommt ihm nicht in den Sinn. Manchmal fürchtet er, dass sein Brief abgefangen wurde. Aber eher glaubt er, dass sein Bruder schwer geschlagen ist, und er fürchtet, dass er selbst zu spät gekommen ist. In der ersten Nachtwache lässt er die Feuer löschen und zieht sich leise zurück.",
+      "seconds": 19.741
+    },
+    {
+      "id": "fluss-nacht",
+      "text": "Er will an den Fluss Metaurus und hinüber. Doch in der Dunkelheit fehlen ihm plötzlich die Führer. Bei Livius sind sie davongelaufen, vielleicht hat sich das Heer aber auch einfach verirrt. Die Männer ziehen kreuz und quer über die Felder, und manche legen sich todmüde irgendwo hin und schlafen ein.",
+      "spoken": "Er will an den Fluss Metaurus und hinüber. Doch in der Dunkelheit fehlen ihm plötzlich die Führer. Bei Livius sind sie davongelaufen, vielleicht hat sich das Heer aber auch einfach verirrt. Die Männer ziehen kreuz und quer über die Felder, und manche legen sich todmüde irgendwo hin und schlafen ein.",
+      "seconds": 15.086
+    },
+    {
+      "id": "fluss-ufer",
+      "text": "Hasdrubal führt sie am Ufer entlang und hofft, bei Tageslicht einen Übergang zu finden. Aber der Fluss macht eine Biegung nach der anderen, und je weiter sie sich vom Meer entfernen, desto höher werden die Ufer. Eine Furt findet er nicht. Und mit jeder Stunde, die er sucht, kommen die Römer näher.",
+      "spoken": "Hasdrubal führt sie am Ufer entlang und hofft, bei Tageslicht einen Übergang zu finden. Aber der Fluss macht eine Biegung nach der anderen, und je weiter sie sich vom Meer entfernen, desto höher werden die Ufer. Eine Furt findet er nicht. Und mit jeder Stunde, die er sucht, kommen die Römer näher.",
+      "seconds": 14.688
+    },
+    {
+      "id": "schlacht-stellung",
+      "text": "Es ist wohl der zweiundzwanzigste Juni. Zuerst holt ihn Nero mit den Reitern ein, dann kommen die Leichtbewaffneten. Hasdrubal will auf einem Hügel über dem Fluss ein Lager bauen, doch da ist auch Livius mit dem ganzen Fußvolk da, fertig aufgestellt zum Kampf. Die Römer sind vermutlich deutlich in der Überzahl.",
+      "spoken": "Es ist wohl der zweiundzwanzigste Juni. Zuerst holt ihn Nero mit den Reitern ein, dann kommen die Leichtbewaffneten. Hasdrubal will auf einem Hügel über dem Fluss ein Lager bauen, doch da ist auch Livius mit dem ganzen Fußvolk da, fertig aufgestellt zum Kampf. Die Römer sind vermutlich deutlich in der Überzahl.",
+      "seconds": 15.252
+    },
+    {
+      "id": "schlacht-plan",
+      "text": "Hasdrubal muss kämpfen, und er macht das Beste daraus. Auf den linken Flügel stellt er die Gallier, denen er wenig zutraut, und zwischen ihnen und dem Feind liegt ein Hügel. Die Elefanten kommen nach vorn. Mit den Spaniern, seinen altgedienten Soldaten, will er den linken Flügel der Römer angreifen, und er ist entschlossen, an diesem Tag zu siegen oder zu sterben.",
+      "spoken": "Hasdrubal muss kämpfen, und er macht das Beste daraus. Auf den linken Flügel stellt er die Gallier, denen er wenig zutraut, und zwischen ihnen und dem Feind liegt ein Hügel. Die Elefanten kommen nach vorn. Mit den Spaniern, seinen altgedienten Soldaten, will er den linken Flügel der Römer angreifen, und er ist entschlossen, an diesem Tag zu siegen oder zu sterben.",
+      "seconds": 18.168
+    },
+    {
+      "id": "schlacht-elefanten",
+      "text": "Dort stößt er auf Livius, und auf beiden Seiten wird furchtbar gestorben. Zuerst bringen die Elefanten die vordersten Römer durcheinander. Aber als der Kampf heftiger wird und das Geschrei zunimmt, sind sie nicht mehr zu lenken und irren zwischen den Linien umher, wie Schiffe ohne Steuer.",
+      "spoken": "Dort stößt er auf Livius, und auf beiden Seiten wird furchtbar gestorben. Zuerst bringen die Elefanten die vordersten Römer durcheinander. Aber als der Kampf heftiger wird und das Geschrei zunimmt, sind sie nicht mehr zu lenken und irren zwischen den Linien umher, wie Schiffe ohne Steuer.",
+      "seconds": 14.102
+    },
+    {
+      "id": "schlacht-meissel",
+      "text": "Ihre Führer haben für diesen Fall einen Meißel und einen Hammer dabei. Wenn ein Tier auf die eigenen Leute losgeht, schlagen sie ihm den Meißel zwischen den Ohren in den Nacken. So sollen an diesem Tag mehr Elefanten durch ihre eigenen Führer gestorben sein als durch den Feind.",
+      "spoken": "Ihre Führer haben für diesen Fall einen Meißel und einen Hammer dabei. Wenn ein Tier auf die eigenen Leute losgeht, schlagen sie ihm den Meißel zwischen den Ohren in den Nacken. So sollen an diesem Tag mehr Elefanten durch ihre eigenen Führer gestorben sein als durch den Feind.",
+      "seconds": 13.602
+    },
+    {
+      "id": "schlacht-nero",
+      "text": "Nero steht währenddessen am rechten Ende der römischen Linie, und bei ihm geschieht nichts. Der Hügel vor den Galliern ist nicht zu nehmen. Wozu sind wir dann so weit und so schnell marschiert, ruft er seinen Männern zu.",
+      "spoken": "Nero steht währenddessen am rechten Ende der römischen Linie, und bei ihm geschieht nichts. Der Hügel vor den Galliern ist nicht zu nehmen. Wozu sind wir dann so weit und so schnell marschiert, ruft er seinen Männern zu.",
+      "seconds": 9.834
+    },
+    {
+      "id": "schlacht-marsch",
+      "text": "Dann tut er noch einmal, was niemand von ihm erwartet, und verlässt seinen Platz. Er nimmt mehrere Kohorten vom rechten Flügel, führt sie hinter dem ganzen römischen Heer vorbei und taucht am anderen Ende der Schlacht wieder auf, direkt neben Hasdrubals Spaniern. Kaum haben sie ihn an ihrer Seite bemerkt, da kämpft er schon in ihrem Rücken.",
+      "spoken": "Dann tut er noch einmal, was niemand von ihm erwartet, und verlässt seinen Platz. Er nimmt mehrere Kohorten vom rechten Flügel, führt sie hinter dem ganzen römischen Heer vorbei und taucht am anderen Ende der Schlacht wieder auf, direkt neben Hasdrubals Spaniern. Kaum haben sie ihn an ihrer Seite bemerkt, da kämpft er schon in ihrem Rücken.",
+      "seconds": 16.051
+    },
+    {
+      "id": "schlacht-ende",
+      "text": "Bis dahin war offen, wer gewinnt. Jetzt werden die Spanier von vorn, von der Seite und von hinten angegriffen, und die meisten von ihnen fallen dort, wo sie stehen. Bei den Galliern gibt es kaum noch Widerstand. Viele sind in der Nacht zurückgeblieben, und die übrigen sind so erschöpft, dass sie kaum ihre Waffen tragen können.",
+      "spoken": "Bis dahin war offen, wer gewinnt. Jetzt werden die Spanier von vorn, von der Seite und von hinten angegriffen, und die meisten von ihnen fallen dort, wo sie stehen. Bei den Galliern gibt es kaum noch Widerstand. Viele sind in der Nacht zurückgeblieben, und die übrigen sind so erschöpft, dass sie kaum ihre Waffen tragen können.",
+      "seconds": 15.805
+    },
+    {
+      "id": "tod-hasdrubal",
+      "text": "Solange es noch Hoffnung gab, hat Hasdrubal seine Müden angetrieben und die Fliehenden zurückgeholt. Als alles verloren ist, will er sein Heer nicht überleben. Er gibt seinem Pferd die Sporen, reitet mitten in eine römische Kohorte und fällt im Kampf. Einer anderen Überlieferung nach hat er sich selbst getötet.",
+      "spoken": "Solange es noch Hoffnung gab, hat Hasdrubal seine Müden angetrieben und die Fliehenden zurückgeholt. Als alles verloren ist, will er sein Heer nicht überleben. Er gibt seinem Pferd die Sporen, reitet mitten in eine römische Kohorte und fällt im Kampf. Einer anderen Überlieferung nach hat er sich selbst getötet.",
+      "seconds": 14.878
+    },
+    {
+      "id": "tod-zahlen",
+      "text": "Livius zählt sechsundfünfzigtausend tote Feinde und nennt den Tag eine Vergeltung für Cannae. Glaubhafter sind die Zahlen des Polybius, mindestens zehntausend Tote auf der einen Seite und zweitausend auf der anderen. Als man dem Konsul Livius am nächsten Tag meldet, dass Reste des Heeres führerlos abziehen und leicht zu vernichten wären, lässt er sie gehen. Einige sollen übrig bleiben, um von dieser Niederlage zu erzählen.",
+      "spoken": "Livius zählt sechsundfünfzigtausend tote Feinde und nennt den Tag eine Vergeltung für Cannae. Glaubhafter sind die Zahlen des Polybius, mindestens zehntausend Tote auf der einen Seite und zweitausend auf der anderen. Als man dem Konsul Livius am nächsten Tag meldet, dass Reste des Heeres führerlos abziehen und leicht zu vernichten wären, lässt er sie gehen. Einige sollen übrig bleiben, um von dieser Niederlage zu erzählen.",
+      "seconds": 22.744
+    },
+    {
+      "id": "rom-warten",
+      "text": "In Rom ist seit Neros Aufbruch Tag für Tag kein Senator aus dem Rathaus gegangen, und das Volk steht von Sonnenaufgang bis Sonnenuntergang auf dem Forum. Als die Nachricht vom Sieg kommt, können die Menschen sie zuerst nicht glauben.",
+      "spoken": "In Rom ist seit Neros Aufbruch Tag für Tag kein Senator aus dem Rathaus gegangen, und das Volk steht von Sonnenaufgang bis Sonnenuntergang auf dem Forum. Als die Nachricht vom Sieg kommt, können die Menschen sie zuerst nicht glauben.",
+      "seconds": 11.497
+    },
+    {
+      "id": "rom-frieden",
+      "text": "Dann laufen sie den Gesandten des Heeres bis zur Milvischen Brücke entgegen. Und von diesem Tag an trauen sie sich wieder, zu kaufen und zu verkaufen, Geld zu verleihen und Schulden zu bezahlen, als wäre schon Frieden.",
+      "spoken": "Dann laufen sie den Gesandten des Heeres bis zur Milvischen Brücke entgegen. Und von diesem Tag an trauen sie sich wieder, zu kaufen und zu verkaufen, Geld zu verleihen und Schulden zu bezahlen, als wäre schon Frieden.",
+      "seconds": 10.606
+    },
+    {
+      "id": "kopf-rueckweg",
+      "text": "Nero ist da schon wieder unterwegs. Noch in der Nacht nach der Schlacht kehrt er um, und am sechsten Tag soll er in seinem Lager im Süden gewesen sein, was für eine so weite Strecke kaum zu glauben ist. Hannibal hat nicht bemerkt, dass er nach Norden marschiert war.",
+      "spoken": "Nero ist da schon wieder unterwegs. Noch in der Nacht nach der Schlacht kehrt er um, und am sechsten Tag soll er in seinem Lager im Süden gewesen sein, was für eine so weite Strecke kaum zu glauben ist. Hannibal hat nicht bemerkt, dass er nach Norden marschiert war.",
+      "seconds": 11.537
+    },
+    {
+      "id": "kopf-wurf",
+      "text": "Er erfährt es auf andere Weise. Die Römer werfen etwas vor seine Vorposten. Es ist der Kopf seines Bruders.",
+      "spoken": "Er erfährt es auf andere Weise. Die Römer werfen etwas vor seine Vorposten. Es ist der Kopf seines Bruders.",
+      "seconds": 5.782
+    },
+    {
+      "id": "kopf-schicksal",
+      "text": "Nero hat ihn sorgfältig aufbewahrt und mitgebracht. Hannibal dagegen hat Paullus nach Cannae und Marcellus im Jahr zuvor ehrenvoll begraben lassen. Zwei gefangene Afrikaner, die Nero freilässt, müssen ihm berichten, wie alles gekommen ist. Er erkenne das Schicksal Karthagos, soll Hannibal gesagt haben.",
+      "spoken": "Nero hat ihn sorgfältig aufbewahrt und mitgebracht. Hannibal dagegen hat Paullus nach Cannae und Marcellus im Jahr zuvor ehrenvoll begraben lassen. Zwei gefangene Afrikaner, die Nero freilässt, müssen ihm berichten, wie alles gekommen ist. Er erkenne das Schicksal Karthagos, soll Hannibal gesagt haben.",
+      "seconds": 16.454
+    },
+    {
+      "id": "ende-triumph",
+      "text": "In Rom feiern die beiden Konsuln, die einmal Feinde waren, zusammen einen einzigen Triumph. Livius fährt im Wagen, und Nero reitet ohne seine Soldaten, weil sie noch immer Hannibal bewachen. Aber die Leute auf der Straße reden vor allem von Nero.",
+      "spoken": "In Rom feiern die beiden Konsuln, die einmal Feinde waren, zusammen einen einzigen Triumph. Livius fährt im Wagen, und Nero reitet ohne seine Soldaten, weil sie noch immer Hannibal bewachen. Aber die Leute auf der Straße reden vor allem von Nero.",
+      "seconds": 12.858
+    },
+    {
+      "id": "ende-bruttium",
+      "text": "Hannibal kann den Krieg in Italien nicht mehr gewinnen. Er zieht alle seine Truppen bei den Bruttiern zusammen, im letzten Winkel des Landes, und nimmt die Einwohner von Metapont mit. Die Römer folgen ihm, aber eine Schlacht suchen auch sie nicht.",
+      "spoken": "Hannibal kann den Krieg in Italien nicht mehr gewinnen. Er zieht alle seine Truppen bei den Bruttiern zusammen, im letzten Winkel des Landes, und nimmt die Einwohner von Metapont mit. Die Römer folgen ihm, aber eine Schlacht suchen auch sie nicht.",
+      "seconds": 11.834
+    },
+    {
+      "id": "ende-spanien",
+      "text": "In Spanien aber ist noch nichts entschieden. Dort sammelt gegen Scipio der andere Hasdrubal, der Sohn Gisgos, ein Heer von mehr als fünfzigtausend Mann, und diesmal weicht er der Schlacht nicht mehr aus.",
+      "spoken": "In Spanien aber ist noch nichts entschieden. Dort sammelt gegen Scipio der andere Hasdrubal, der Sohn Gisgos, ein Heer von mehr als fünfzigtausend Mann, und diesmal weicht er der Schlacht nicht mehr aus.",
+      "seconds": 9.269
+    }
+  ]
+}

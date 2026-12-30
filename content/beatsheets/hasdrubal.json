@@ -1,0 +1,480 @@
+{
+  "episode": "hasdrubal",
+  "version": 2,
+  "date": "2026-12-30",
+  "language": "de",
+  "covers": "Die ganze Folge 22 in elf Szenen. Entstanden zusammen mit dem Skript hasdrubal-b, gebaut nach den zehn Regeln des Erzählers.",
+  "archetype": "countdown",
+  "why": "Zwei Brüder ziehen aufeinander zu, und keiner von ihnen weiß, wo der andere ist. Der Zuschauer sieht von Anfang an, dass Nero nicht dort ist, wo er sein müsste, und dass Hannibal es noch nicht gemerkt hat.",
+  "stakes": "Wenn die Brüder sich vereinigen, droht Rom ein neues Cannae.",
+  "clock": {
+    "what": "Neros Marsch: Er muss schlagen und zurück sein, bevor Hannibal etwas merkt",
+    "facts": [
+      "livy-rome-waits-to-judge-nero",
+      "livy-nero-refuses-to-rest"
+    ]
+  },
+  "viewer_knows": [
+    {
+      "what": "Der zweite Konsul ist im Norden, und Hannibal weiß es nicht",
+      "facts": [
+        "livy-one-trumpet-too-many",
+        "livy-enemies-made-to-work-together"
+      ]
+    },
+    {
+      "what": "Hasdrubals Brief ist bei den Römern",
+      "facts": [
+        "livy-six-riders-with-a-letter",
+        "livy-nero-leaves-his-province",
+        "goldsworthy-meeting-place-unknown"
+      ],
+      "until": "der-kopf"
+    }
+  ],
+  "arcs": [
+    "37-elefanten",
+    "hannibals-brueder",
+    "wie-man-feinde-begraebt",
+    "nero-und-hasdrubal"
+  ],
+  "blocks": [
+    {
+      "id": "zwei-signale",
+      "place": "Vor den römischen Lagern bei Sena",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Kein Lager ist gewachsen",
+          "facts": [
+            "livy-one-trumpet-too-many",
+            "livy-camp-that-does-not-grow"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Eine Trompete ruft zweimal",
+          "facts": [
+            "livy-one-trumpet-too-many",
+            "livy-camp-that-does-not-grow"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Was ist mit Hannibal geschehen?",
+        "facts": [
+          "livy-one-trumpet-too-many",
+          "livy-enemies-made-to-work-together"
+        ]
+      }
+    },
+    {
+      "id": "die-warnung",
+      "place": "Massilia und Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hasdrubal wirbt in Gallien Soldaten",
+          "facts": [
+            "livy-massilia-warns-of-hasdrubal",
+            "goldsworthy-panic-of-207"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "In Rom bricht Panik aus",
+          "facts": [
+            "goldsworthy-panic-of-207",
+            "livy-glory-or-revenge",
+            "livy-twelve-colonies-refuse"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Zwei Konsuln sollen die Brüder getrennt halten",
+          "facts": [
+            "livy-enemies-made-to-work-together",
+            "livy-sea-colonies-must-serve"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Wer sind diese Konsuln?",
+        "facts": [
+          "livy-salinator-does-not-want-to-be-consul"
+        ]
+      }
+    },
+    {
+      "id": "zwei-feinde",
+      "place": "Im Senat",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Livius ist verbittert und will nicht",
+          "facts": [
+            "livy-salinator-does-not-want-to-be-consul"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Er und Nero hassen sich",
+          "facts": [
+            "livy-enemies-made-to-work-together",
+            "livy-glory-or-revenge"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Fabius und der Senat versöhnen sie",
+          "facts": [
+            "livy-enemies-made-to-work-together",
+            "livy-glory-or-revenge"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Ruhm, oder Freude an der Niederlage",
+        "facts": [
+          "livy-enemies-made-to-work-together",
+          "livy-glory-or-revenge"
+        ]
+      }
+    },
+    {
+      "id": "die-alpen",
+      "place": "Alpen und Placentia",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hasdrubal kommt schneller als erwartet über die Alpen",
+          "facts": [
+            "hasdrubal-crosses-the-alps",
+            "goldsworthy-gold-may-have-eased-the-way"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Hannibal rechnet noch nicht mit ihm",
+          "facts": [
+            "hasdrubal-crosses-the-alps"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Vor Placentia verliert Hasdrubal die gewonnene Zeit",
+          "facts": [
+            "hasdrubal-crosses-the-alps",
+            "livy-hasdrubal-besieges-placentia"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Hannibal bricht auf",
+        "facts": [
+          "livy-nero-uses-hannibals-trick"
+        ]
+      }
+    },
+    {
+      "id": "der-brief",
+      "place": "Im Süden Italiens",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Nero hängt sich an Hannibal",
+          "facts": [
+            "livy-numidians-at-the-empty-camp",
+            "livy-nero-uses-hannibals-trick",
+            "hoyos-hannibal-goes-in-circles"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Sechs Reiter bringen einen Brief durch ganz Italien",
+          "facts": [
+            "livy-six-riders-with-a-letter",
+            "hoyos-hannibal-goes-in-circles"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Sie finden Hannibal nicht, sondern Römer",
+          "facts": [
+            "livy-six-riders-with-a-letter",
+            "hoyos-hannibal-goes-in-circles"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Der Brief liegt bei Nero",
+        "facts": [
+          "livy-six-riders-with-a-letter",
+          "livy-nero-leaves-his-province"
+        ]
+      }
+    },
+    {
+      "id": "der-marsch",
+      "place": "Von Canusium nach Norden",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Nero verlässt heimlich seinen Platz",
+          "facts": [
+            "livy-nero-leaves-his-province",
+            "livy-enemies-made-to-work-together"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Siebentausend Mann marschieren Tag und Nacht",
+          "facts": [
+            "livy-nero-leaves-his-province",
+            "livy-crowds-line-neros-road"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Rom weiß nicht, ob es ihn loben soll",
+          "facts": [
+            "livy-rome-waits-to-judge-nero",
+            "livy-hasdrubal-more-than-hannibal"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Merkt Hannibal etwas?",
+        "facts": [
+          "livy-rome-waits-to-judge-nero",
+          "livy-nero-refuses-to-rest"
+        ]
+      }
+    },
+    {
+      "id": "das-volle-lager",
+      "place": "Bei Sena",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Nero schleicht sich in Livius' Lager",
+          "facts": [
+            "livy-camp-that-does-not-grow"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er drängt auf sofortige Schlacht",
+          "facts": [
+            "livy-nero-refuses-to-rest"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hasdrubal erkennt alte Schilde und magere Pferde",
+          "facts": [
+            "livy-one-trumpet-too-many"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er zieht in der Nacht ab",
+          "facts": [
+            "livy-one-trumpet-too-many",
+            "livy-hasdrubal-lost-at-the-river"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "goldsworthy-guides-perhaps-just-lost",
+          "livy-hasdrubal-lost-at-the-river"
+        ],
+        "how": "Der Satz sagt, wessen Fassung er erzählt, oder steht mit \"wohl\" oder \"vielleicht\" da."
+      },
+      "hook": {
+        "what": "Er muss über einen Fluss",
+        "facts": [
+          "livy-hasdrubal-lost-at-the-river",
+          "goldsworthy-guides-perhaps-just-lost"
+        ]
+      }
+    },
+    {
+      "id": "der-fluss",
+      "place": "Am Metaurus",
+      "chain": [
+        {
+          "link": "start",
+          "what": "In der Nacht fehlen die Führer",
+          "facts": [
+            "livy-hasdrubal-lost-at-the-river",
+            "goldsworthy-guides-perhaps-just-lost"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Am Ufer findet sich keine Furt",
+          "facts": [
+            "livy-hasdrubal-lost-at-the-river"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Römer holen ihn ein",
+          "facts": [
+            "nero-marches-around-the-battle",
+            "hoyos-battle-of-22-june",
+            "goldsworthy-guides-perhaps-just-lost"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "goldsworthy-guides-perhaps-just-lost",
+          "hasdrubal-dies-fighting",
+          "livy-hasdrubal-lost-at-the-river"
+        ],
+        "how": "Weggelaufen oder verirrt: beides steht in einem Satz."
+      },
+      "hook": {
+        "what": "Er will siegen oder sterben",
+        "facts": [
+          "nero-marches-around-the-battle",
+          "hasdrubal-dies-fighting"
+        ]
+      }
+    },
+    {
+      "id": "die-schlacht",
+      "place": "Auf dem Hügel über dem Fluss",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Spanier und Elefanten treffen auf Livius",
+          "facts": [
+            "nero-marches-around-the-battle",
+            "metaurus-elephants-harm-both-sides"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Nero steht vor einem Hügel und kann nichts tun",
+          "facts": [
+            "nero-marches-around-the-battle"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er führt seine Männer hinter dem ganzen Heer herum",
+          "facts": [
+            "nero-marches-around-the-battle"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hasdrubal reitet in den Tod",
+          "facts": [
+            "hasdrubal-dies-fighting",
+            "livy-chisel-and-mallet",
+            "polybius-hasdrubal-thought-of-defeat"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "goldsworthy-ten-thousand-more-likely",
+          "hasdrubal-dies-fighting",
+          "metaurus-dead-disputed"
+        ],
+        "how": "Beide Zahlen stehen mit Namen da, und das andere Ende bekommt einen Satz."
+      },
+      "hook": {
+        "what": "Zehntausend oder sechsundfünfzigtausend Tote?",
+        "facts": [
+          "metaurus-dead-disputed",
+          "goldsworthy-ten-thousand-more-likely"
+        ]
+      }
+    },
+    {
+      "id": "der-kopf",
+      "place": "Rom und Hannibals Lager",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Rom kann den Sieg nicht glauben",
+          "facts": [
+            "rome-cannot-believe-the-metaurus"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Nero ist schon auf dem Rückweg",
+          "facts": [
+            "livy-nero-back-in-six-days",
+            "hoyos-neros-fifteen-days-too-short",
+            "hoyos-hannibal-goes-in-circles"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hannibal erfährt es durch den Kopf seines Bruders",
+          "facts": [
+            "hasdrubal-head-thrown"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "hoyos-neros-fifteen-days-too-short",
+          "livy-nero-back-in-six-days"
+        ],
+        "how": "Die sechs Tage stehen mit ihrem Zweifel da."
+      },
+      "hook": {
+        "what": "Er sieht das Schicksal Karthagos",
+        "facts": [
+          "hasdrubal-head-thrown",
+          "livy-hannibal-sees-carthages-fortune"
+        ]
+      }
+    },
+    {
+      "id": "zwei-konsuln",
+      "place": "Rom, dann Spanien",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Zwei frühere Feinde feiern einen Triumph",
+          "facts": [
+            "livy-nero-rides-behind-the-chariot",
+            "livy-enemies-made-to-work-together"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Hannibal zieht sich in den letzten Winkel zurück",
+          "facts": [
+            "livy-metapontines-moved-to-bruttium",
+            "hasdrubal-head-thrown",
+            "hoyos-buried-enemies-and-a-thrown-head"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "In Spanien ist noch nichts entschieden",
+          "facts": [
+            "goldsworthy-baecula-perhaps-exaggerated"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Dort wächst ein neues Heer gegen Scipio",
+        "facts": [
+          "goldsworthy-baecula-perhaps-exaggerated"
+        ]
+      }
+    }
+  ]
+}

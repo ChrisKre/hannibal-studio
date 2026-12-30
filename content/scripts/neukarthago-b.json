@@ -1,0 +1,339 @@
+{
+  "title": "Neukarthago: zweite Fassung, nach den zehn Regeln",
+  "language": "de",
+  "beats": [
+    {
+      "id": "auftakt-ufer",
+      "text": "Am Rand einer Lagune an der spanischen Küste stehen fünfhundert Römer mit Leitern und warten. Auf der anderen Seite des Wassers steigt die Mauer der Stadt auf, in der das meiste Geld der Karthager in Spanien liegt. Von der Landseite dringt der Lärm einer Schlacht herüber, die für die Angreifer bisher schlecht verläuft.",
+      "see": "Late light on a grey lagoon; five hundred men with ladders stand in the reeds and look at the water",
+      "facts": [
+        "new-carthage-lagoon-party",
+        "polybius-why-new-carthage",
+        "new-carthage-second-assault"
+      ]
+    },
+    {
+      "id": "auftakt-wasser",
+      "text": "Niemand auf der Mauer achtet auf diese Männer, denn vor ihnen liegt Wasser, und durch Wasser kann man keine Stadt stürmen. Aber Scipio, der sie hier aufgestellt hat, weiß, worauf sie warten.",
+      "see": "The defenders' backs on the other wall; on this side no helmet, no spear, only water",
+      "facts": [
+        "new-carthage-lagoon-party",
+        "polybius-fishermen-know-the-lagoon",
+        "new-carthage-second-assault"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge neunzehn: Neukarthago.",
+      "see": "The title over the lagoon and the wall",
+      "facts": [
+        "new-carthage-stormed"
+      ]
+    },
+    {
+      "id": "marsch-geheim",
+      "text": "Im Frühjahr 209 vor Christus führt der junge Scipio sein Heer über den Ebro nach Süden. Fünfundzwanzigtausend Mann zu Fuß und zweitausendfünfhundert Reiter folgen ihm, und keiner von ihnen weiß, wohin. Einige raten ihm, das nächste der drei karthagischen Heere anzugreifen, solange sie weit voneinander entfernt sind. Er lehnt ab, weil ein Angriff auf eines von ihnen die anderen herbeirufen könnte.",
+      "see": "Campaign map, still: a red column crosses the Ebro and goes south along the coast; beside it ships",
+      "facts": [
+        "polybius-seven-days-to-new-carthage",
+        "polybius-only-laelius-knows",
+        "polybius-three-armies-ten-days-away",
+        "hoyos-nobody-watches-the-ebro",
+        "goldsworthy-seven-days-too-short"
+      ]
+    },
+    {
+      "id": "marsch-einsatz",
+      "text": "Was er selbst vorhat, ist nicht weniger kühn. Er hat fast alles bei sich, was Rom in Spanien an Soldaten besitzt, und im Norden bleiben nur dreitausend Mann zu Fuß und dreihundert Reiter zurück. Sein Vater und sein Onkel sind in diesem Land geschlagen worden und gefallen. Und noch immer hat der Feind drei Heere in Spanien.",
+      "see": "The three dark blocks far away in the west; a thin red line, all alone, runs further and further south",
+      "facts": [
+        "polybius-three-armies-ten-days-away",
+        "goldsworthy-scipios-army-in-spain",
+        "polybius-seven-days-to-new-carthage",
+        "scipio-brothers-killed"
+      ]
+    },
+    {
+      "id": "marsch-laelius",
+      "text": "Allein Laelius kennt das Ziel. Er fährt mit der Flotte an der Küste entlang und muss die Schiffe so führen, dass sie im selben Augenblick ankommen wie das Heer. Sie sind auch die Rückversicherung. Wenn der Angriff scheitert, kann Scipio seine Männer über das Meer retten.",
+      "see": "The fleet beats along the coast; one man at the rail counts the days on his fingers",
+      "facts": [
+        "polybius-only-laelius-knows",
+        "polybius-seven-days-to-new-carthage",
+        "polybius-why-new-carthage"
+      ]
+    },
+    {
+      "id": "marsch-tage",
+      "text": "Am siebten Tag stehen Heer und Flotte vor Neukarthago. Für den Weg vom Ebro sind sieben Tage kaum zu schaffen, und vielleicht hat er länger gedauert. Sicher ist, dass die Römer unerwartet auftauchen und dass keines der drei Heere in der Nähe ist.",
+      "see": "Seven suns pass over the marching column; on the last the sea opens and a town on a hill stands in it",
+      "facts": [
+        "polybius-seven-days-to-new-carthage",
+        "goldsworthy-seven-days-too-short",
+        "polybius-three-armies-ten-days-away"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "stadt-lage",
+      "text": "Die Stadt liegt auf einem Hügel, der wie eine Halbinsel ins Wasser ragt. Im Osten und im Süden umgibt sie das Meer, im Westen und zum Teil auch im Norden die Lagune. Mit dem Festland ist sie nur durch einen Streifen Land verbunden, der ungefähr dreihundertsiebzig Meter breit ist. Wer trockenen Fußes an die Stadt heran will, muss über diesen Streifen.",
+      "see": "The town turns slowly: sea on two sides, the lagoon on the third, one narrow neck of land",
+      "facts": [
+        "polybius-seven-days-to-new-carthage",
+        "new-carthage-stormed"
+      ]
+    },
+    {
+      "id": "stadt-schatz",
+      "text": "Für die Karthager ist sie Burg, Schatzkammer und Waffenlager zugleich. Hier liegt das Geld, mit dem sie ihre Söldner bezahlen. Von Afrika kommt man auf dem Meer bequem hierher. Und hier leben die Geiseln aus den vornehmen Familien Spaniens, und wer sie in der Hand hat, dem werden nach Scipios Rechnung auch ihre Völker gehorchen.",
+      "see": "Cellars and sheds under the citadel: silver, spears, coils of rope; in an upper room children at a window",
+      "facts": [
+        "polybius-why-new-carthage",
+        "livy-one-city-all-spain"
+      ]
+    },
+    {
+      "id": "stadt-mago",
+      "text": "Ein Offizier namens Mago befehligt die Stadt, und er hat nur tausend Soldaten. Die Hälfte seiner Leute lässt er in der Burg, die übrigen stellt er auf den Hügel im Osten. Dazu bewaffnet er zweitausend kräftige Bürger mit allem, was er in der Stadt findet, und schickt sie an das Tor zum Festland. Die anderen Einwohner, Handwerker und Fischer, sollen auf der Mauer helfen, so gut sie können.",
+      "see": "A commander on the citadel counts: five hundred here, five hundred there, craftsmen handed old spears",
+      "facts": [
+        "new-carthage-ladder-party",
+        "polybius-why-new-carthage"
+      ]
+    },
+    {
+      "id": "stadt-hoffnung",
+      "text": "Aber die Mauern sind hoch, und je länger eine Belagerung dauert, desto eher kann Hilfe kommen.",
+      "see": "Riders leave by a side gate; three dotted lines run towards the far armies",
+      "facts": [
+        "polybius-three-armies-ten-days-away",
+        "hoyos-nobody-watches-the-ebro",
+        "livy-ladders-too-short"
+      ]
+    },
+    {
+      "id": "rede-spanien",
+      "text": "Vor dem Sturm erfahren endlich auch die Soldaten, wozu sie hier sind. Ihr werdet die Mauern einer einzigen Stadt angreifen, sagt Scipio, aber in dieser einen Stadt erobert ihr ganz Spanien. Wer zuerst oben auf der Mauer steht, dem verspricht er eine Krone aus Gold.",
+      "see": "Torches in the Roman camp; the young general before his men, the dark town behind him",
+      "facts": [
+        "livy-one-city-all-spain",
+        "polybius-poseidon-in-a-dream"
+      ]
+    },
+    {
+      "id": "rede-traum",
+      "text": "Dann sagt er noch etwas. Der Meeresgott sei ihm im Schlaf erschienen und habe ihm diesen Plan eingegeben, und wenn es so weit ist, werde er ihnen helfen, und zwar so, dass alle es sehen. Vielleicht glaubt er selbst an seinen Traum. Seine Soldaten sind nach dieser Rede jedenfalls voller Eifer.",
+      "see": "A dream picture: a huge figure of water rises behind the wall of the town; then only the camp and the faces",
+      "facts": [
+        "polybius-poseidon-in-a-dream",
+        "goldsworthy-did-scipio-believe-in-his-dreams",
+        "polybius-fishermen-know-the-lagoon"
+      ]
+    },
+    {
+      "id": "ausfall-morgen",
+      "text": "Am nächsten Morgen umstellt Laelius die Stadt vom Meer her mit Schiffen voller Wurfgeschosse. Auf dem Landstreifen stehen zweitausend der stärksten Römer mit den Leiterträgern bereit. Doch als die Trompeten zum Angriff blasen, geht das Tor von innen auf, und Magos bewaffnete Bürger stürmen heraus.",
+      "see": "Morning: ships in a half ring round the town, two thousand men with ladders on the neck of land, trumpets",
+      "facts": [
+        "new-carthage-ladder-party",
+        "new-carthage-sortie"
+      ]
+    },
+    {
+      "id": "ausfall-falle",
+      "text": "Mago hofft, die Römer zu überraschen und in Panik zu versetzen. Scipio aber hat damit gerechnet und seine Männer absichtlich dicht am eigenen Lager stehen lassen. So müssen die Bürger weit herauskommen, und durch das eine Tor kommen sie nur langsam nach. Die Römer dagegen haben ihre Verstärkung direkt hinter sich.",
+      "see": "The townsmen run a long way out to the Roman line; behind it fresh ranks come out of the camp",
+      "facts": [
+        "new-carthage-sortie"
+      ]
+    },
+    {
+      "id": "ausfall-tor",
+      "text": "Eine Zeit lang hält sich der Kampf die Waage, weil auf beiden Seiten die Besten stehen. Dann drückt die Masse der Römer die Bürger zurück, und sie fliehen alle auf einmal zu dem einen Tor. Im Gedränge werden mehr von ihnen zu Tode getreten, als im Kampf gefallen sind. Der Schreck ist so groß, dass sogar die Wachen von der Mauer weglaufen, und die Römer stellen ihre Leitern auf, ohne dass jemand sie stört.",
+      "see": "The line bends, breaks, and pours back into a gate too narrow for it; ladders go up against the wall",
+      "facts": [
+        "new-carthage-sortie"
+      ]
+    },
+    {
+      "id": "leitern-schilde",
+      "text": "Scipio ist überall zu sehen. Drei Männer mit großen Schilden begleiten ihn und decken ihn zur Mauer hin, damit er an der ganzen Front entlanggehen kann. So sieht er selbst, wo Hilfe gebraucht wird, und seine Soldaten sehen, dass er ihnen zusieht.",
+      "see": "Three great shields move along the foot of the wall; between them the young general, pointing",
+      "facts": [
+        "scipio-behind-three-shields"
+      ]
+    },
+    {
+      "id": "leitern-hoehe",
+      "text": "Doch die Mauern sind höher, als die Leitern vertragen. Die kurzen reichen nicht hinauf, die langen brechen unter dem Gewicht der vielen Männer. Manchen wird in der Höhe schwindlig, und sie stürzen hinunter. Von den Zinnen werfen die Verteidiger Balken, die gleich eine ganze Reihe von Männern mitreißen. Für jeden, der fällt, steigt sofort der nächste auf.",
+      "see": "Ladders bow under climbing men; one snaps; beams roll from the battlements and sweep another clean",
+      "facts": [
+        "new-carthage-ladders-break",
+        "livy-ladders-too-short"
+      ]
+    },
+    {
+      "id": "leitern-rueckzug",
+      "text": "Als die Männer nicht mehr können, lässt Scipio zum Rückzug blasen. In der Stadt atmen sie auf. Mit Leitern, das wissen sie jetzt, ist ihre Mauer nicht zu nehmen, und für alles andere brauchen die Römer Zeit, in der eines der Heere eintreffen kann.",
+      "see": "A trumpet; the red blocks draw back; on the wall people embrace",
+      "facts": [
+        "new-carthage-ladders-break",
+        "livy-ladders-too-short",
+        "new-carthage-second-assault"
+      ]
+    },
+    {
+      "id": "zweiter-ansturm",
+      "text": "Aber sie haben sich zu früh gefreut. Scipio schickt ausgeruhte Truppen gegen das Tor und die Landseite und gibt ihnen noch mehr Leitern mit als zuvor, bis fast die ganze Mauer voller Männer ist. In der Stadt gehen die Wurfgeschosse aus, und die vielen Toten nehmen den Verteidigern den Mut. Trotzdem halten sie noch stand.",
+      "see": "Fresh Roman ranks run up with twice as many ladders; the defenders throw their last spears",
+      "facts": [
+        "new-carthage-second-assault",
+        "new-carthage-lagoon-party"
+      ]
+    },
+    {
+      "id": "zweiter-zweck",
+      "text": "Für Scipio kostet dieser zweite Angriff viele Leben, und er nimmt es in Kauf. Er lenkt damit alle Augen auf die Landseite. Auf der anderen Seite, wo die Mauer an der Lagune entlangläuft, steht inzwischen kein einziger Wächter mehr.",
+      "see": "From above: all the small dark figures run to the land side; the wall along the lagoon empties",
+      "facts": [
+        "goldsworthy-attack-on-the-walls-as-a-lure",
+        "new-carthage-lagoon-party"
+      ]
+    },
+    {
+      "id": "ebbe-beginn",
+      "text": "Jetzt ist die Stunde gekommen, die er kennt und seine Soldaten nicht. Während auf den Leitern am heftigsten gekämpft wird, weicht das Wasser von den Rändern der Lagune zurück. Es strömt mit solcher Gewalt durch den Kanal ins Meer hinaus, dass alle, die nicht damit gerechnet haben, ihren Augen nicht trauen.",
+      "see": "The water trembles, draws threads round the reeds, and begins to run out towards the sea",
+      "facts": [
+        "new-carthage-lagoon-party"
+      ]
+    },
+    {
+      "id": "ebbe-lauf",
+      "text": "Er gibt den fünfhundert Männern am Ufer Führer mit, und dann schickt er sie hinein. Sie laufen um die Wette durch den Sumpf. Drüben sieht das ganze Heer, wie das Meer seinen Leuten Platz macht, und alle denken an den Gott, der ihnen seine Hilfe versprochen hat. Mit neuem Mut rennen sie Schild an Schild an das Tor und schlagen mit Äxten auf die Bohlen ein.",
+      "see": "Five hundred men splash through knee-deep water behind guides; the army on land stops and stares",
+      "facts": [
+        "new-carthage-lagoon-party",
+        "polybius-poseidon-in-a-dream"
+      ]
+    },
+    {
+      "id": "ebbe-wind",
+      "text": "Bei Polybius weicht das Wasser dort gewöhnlich gegen Abend. Bei Livius ist es Mittag, und ein scharfer Nordwind hilft der Ebbe nach, bis das Wasser an manchen Stellen nur noch knapp über die Knie reicht. Bei Appian packt Scipio sogar selbst die erste Leiter, und seine Schildträger müssen ihn festhalten. Ob nun Wind oder Ebbe das Wasser vertrieben hat, wird sich wohl nie ganz klären lassen.",
+      "see": "The same lagoon at noon, a sharp wind presses the water out; a general reaches for a ladder himself",
+      "facts": [
+        "livy-lagoon-north-wind",
+        "appian-scipio-takes-a-ladder",
+        "goldsworthy-lagoon-never-settled",
+        "new-carthage-lagoon-party",
+        "polybius-fishermen-know-the-lagoon"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "mauer-leer",
+      "text": "Die fünfhundert Männer erreichen die Mauer, stellen ihre Leitern an und steigen hinauf. Niemand hält sie auf. Von dort laufen sie, so schnell sie können, zu dem Tor, an dem gekämpft wird, und auch jetzt bemerkt sie keiner, weil alle nur nach vorn sehen. Erst als den Verteidigern Speere in den Rücken fliegen, begreifen sie, dass der Feind schon in der Stadt ist.",
+      "see": "Hands on the top of the wall; an empty walkway; one after another they climb over",
+      "facts": [
+        "new-carthage-lagoon-party",
+        "livy-new-carthage-taken-from-behind"
+      ]
+    },
+    {
+      "id": "mauer-tor",
+      "text": "Die Römer schlagen von innen auf die Riegel ein, ihre Kameraden von außen auf die Türen, und das Tor gibt nach. Zur selben Zeit kommen auch auf der Landseite die ersten über die Mauer. Die Stadt ist verloren.",
+      "see": "Axes from outside, axes from inside; the gate bursts; a red column marches to the market place",
+      "facts": [
+        "new-carthage-gate-hacked",
+        "livy-new-carthage-taken-from-behind",
+        "new-carthage-stormed"
+      ]
+    },
+    {
+      "id": "sieg-toeten",
+      "text": "Scipio lässt die meisten seiner Soldaten auf die Einwohner los. Nach römischem Brauch sollen sie jeden töten, dem sie begegnen, und noch nichts plündern. Wahrscheinlich soll das Schrecken verbreiten. Selbst für diese Zeit sind die Römer dabei besonders grausam, und dass sie vorher unter der Mauer gelitten haben, erklärt es zum Teil, aber es entschuldigt nichts.",
+      "see": "The streets from above, doors, dust; then only the noise, the picture stays on an empty square",
+      "facts": [
+        "new-carthage-stormed",
+        "goldsworthy-sack-brutal-even-then"
+      ]
+    },
+    {
+      "id": "sieg-burg",
+      "text": "Er selbst zieht mit tausend Mann zur Burg. Mago denkt zuerst an Widerstand. Als er aber sieht, dass die ganze Stadt in der Hand des Feindes ist, bittet er um sein Leben und übergibt die Burg. Jetzt erst kommt das Signal, mit dem Töten aufzuhören.",
+      "see": "A thousand men in good order climb to the citadel; Mago at the gate with open hands; a trumpet over the town",
+      "facts": [
+        "new-carthage-stormed"
+      ]
+    },
+    {
+      "id": "sieg-krone",
+      "text": "Am nächsten Tag soll die Krone für den Ersten auf der Mauer vergeben werden, und zwei Männer melden sich, ein Zenturio und ein Mann von der Flotte. Soldaten und Matrosen stehen sich so erbittert gegenüber, dass sie beinahe aufeinander losgehen. Da beendet Scipio den Streit. Er wisse sicher, sagt er, dass beide im selben Augenblick oben gewesen sind, und jeder bekommt eine Krone.",
+      "see": "Soldiers and sailors shout at each other over one crown; the general holds up a second one",
+      "facts": [
+        "livy-quarrel-over-the-wall-crown"
+      ]
+    },
+    {
+      "id": "gefangene-handwerker",
+      "text": "Dann entscheidet er über ungefähr zehntausend Gefangene, und er tut etwas, womit sie nach diesem Tag kaum rechnen konnten. Die Bürger und ihre Familien lässt er nach Hause gehen. Zweitausend Handwerker werden Sklaven des römischen Staates, doch wenn sie gute Arbeit leisten, sollen sie nach dem Sieg über Karthago frei sein. Die einen sind ihm dankbar, und die anderen haben einen Grund, für Roms Sieg zu arbeiten.",
+      "see": "Families walk back to their houses; two thousand craftsmen give their names at a table",
+      "facts": [
+        "polybius-craftsmen-promised-freedom"
+      ]
+    },
+    {
+      "id": "gefangene-kinder",
+      "text": "Danach ruft er die Geiseln, mehr als dreihundert Menschen, darunter auch Kinder. Die Kinder holt er einzeln zu sich, streicht ihnen über den Kopf und sagt, dass sie keine Angst haben müssen, weil sie bald ihre Eltern wiedersehen. Mädchen schenkt er Ohrringe und Armbänder, jungen Männern Dolche und Schwerter. Und die anderen sollen nach Hause schreiben, dass Rom sie freilässt, wenn ihre Familien auf seine Seite kommen.",
+      "see": "He bends to a small child; ear-rings and bracelets on a cloth, a boy with a sword too long for him",
+      "facts": [
+        "polybius-hostages-get-gifts"
+      ]
+    },
+    {
+      "id": "gefangene-frau",
+      "text": "Eine ältere Frau fällt vor ihm auf die Knie. Sie ist die Frau des Mandonius, dessen Bruder ein König der Ilergeten ist, und sie bittet ihn, besser für die Frauen zu sorgen, als die Karthager es getan haben. Scipio denkt, dass ihnen etwas zu essen fehlt. Du verstehst mich nicht, sagt sie. Da sieht er die jungen Frauen an und begreift, wovor sie sich fürchten, und ihm kommen die Tränen. Er werde sie beschützen, verspricht er, wie seine eigenen Schwestern und Töchter.",
+      "see": "An old woman kneels before the young general; behind her young women with lowered eyes",
+      "facts": [
+        "polybius-wife-of-mandonius"
+      ]
+    },
+    {
+      "id": "gefangene-braut",
+      "text": "Als seine Leute ihm ein besonders schönes Mädchen bringen, gibt er es bei Polybius einfach dem Vater zurück. Livius erzählt mehr. Bei ihm ist sie mit Allucius verlobt, einem Fürsten der Keltiberer, und Scipio lässt ihn holen und gibt ihm seine Braut unberührt wieder. Das Gold, mit dem ihre Eltern sie freikaufen wollen, schenkt er dem Paar zur Hochzeit. Dafür verlangt er nur, dass Allucius ein Freund Roms wird, und nach wenigen Tagen kehrt dieser mit vierzehnhundert Reitern zurück.",
+      "see": "A young Celtiberian prince at the gate, gold at his feet pushed back to him; then a long line of riders",
+      "facts": [
+        "livy-allucius-gets-his-bride",
+        "polybius-girl-given-to-her-father"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "folge-karthago",
+      "text": "Karthagos Feldherren verschweigen den Verlust, solange es geht. Dann reden sie ihn klein. Eine einzige Stadt sei an einem einzigen Tag beinahe gestohlen worden, von einem überheblichen jungen Mann, der bald an das Schicksal seiner Familie denken werde. Aber sie wissen selbst sehr gut, wie viel Kraft ihnen seit diesem Tag fehlt.",
+      "see": "The three far armies; messengers run; three commanders wave their hands as if at a fly",
+      "facts": [
+        "livy-generals-play-down-the-loss",
+        "polybius-why-new-carthage"
+      ]
+    },
+    {
+      "id": "folge-spanien",
+      "text": "Verloren haben sie den größten Teil ihres Geldes und ihrer Waffen, dazu ihre Geiseln und einen Hafen, wie es in Spanien kaum einen zweiten gibt. Damit hat Scipio sie auf einen Schlag aus dem Osten Spaniens vertrieben, und immer mehr spanische Völker und Fürsten gehen zu ihm über.",
+      "see": "On the map the coast turns red from the Ebro to New Carthage; envoys walk towards it from inland",
+      "facts": [
+        "hoyos-nobody-watches-the-ebro",
+        "polybius-hostages-get-gifts",
+        "polybius-why-new-carthage"
+      ]
+    },
+    {
+      "id": "folge-rom",
+      "text": "In Rom aber bekommen die Konsuln etwas zu hören, das sie erschreckt. Dreißig Kolonien hat Rom in Italien, und seit fast zehn Jahren schicken sie Männer und Geld für den Krieg gegen Hannibal. Jetzt erklären zwölf von ihnen den Konsuln ins Gesicht, dass sie nichts mehr geben können. Und Rom muss fürchten, dass andere ihnen folgen.",
+      "see": "The map glides to Italy: twelve towns round Rome, one after the other, turn grey",
+      "facts": [
+        "livy-twelve-colonies-refuse"
+      ]
+    }
+  ]
+}
