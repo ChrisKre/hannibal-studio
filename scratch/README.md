@@ -6,5 +6,7 @@ Throw-away code of workshops: measurements and prototypes, kept only so that the
 - `tempo/`, `drills/`: the fights and units of workshop A ([design page](../docs/features/encounters/README.md)).
 - `cities/`: who holds a city at each episode, tested for workshop B ([what it showed](../docs/features/campaign-map/evidence/README.md#who-holds-a-city-tested-over-the-series)).
 - `block-trial/`: the trial of one 3D renderer on the close Rhône crossing ([design page](../docs/features/renderer/evidence/README.md)); the close ground of the kit.
+- `data-clips/`: twelve ways to show data on a map, for the new series of map explainers ([what is open](../docs/features/data-animations/proposal.md)).
 - `map-styles/`: six looks for the data series, on the census of 2022 ([what they showed](../docs/design/map-styles.md)).
+
 The measurements of the editor workshop (`editor-perf/`) were removed on 26 December 2026; they are in git at `fefc4a6`.
