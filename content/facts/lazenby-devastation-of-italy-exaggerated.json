@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby thinks the effects of Hannibal's war on Italian farming have been much exaggerated: after 217 the war hardly touched Roman land at all, except briefly in 211, and Campania certainly recovered",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p245"
+    }
+  ],
+  "hook": "Did Hannibal ruin Italy's farms?",
+  "status": "compared",
+  "compared": {
+    "hash": "26358cc47bd1234aa49a7574a8d5bbe2503749297eb128b4ab731e30b708a0d0"
+  }
+}

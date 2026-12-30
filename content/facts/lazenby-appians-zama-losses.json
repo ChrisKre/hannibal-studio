@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby thinks Appian's losses for Zama may be nearer the truth than Polybius's: 2,500 Roman dead and rather more of Masinissa's men, against 25,000 Carthaginian dead and 8,500 prisoners",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p225"
+    }
+  ],
+  "hook": "How dear was the victory at Zama?",
+  "status": "compared",
+  "compared": {
+    "hash": "ca037b36b787ee15bbecf565441126d8f102f4d24219cb363a8a08c870c350da"
+  }
+}

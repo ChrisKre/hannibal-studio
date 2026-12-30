@@ -1,0 +1,14 @@
+{
+  "claim": "Some of Livy's sources said that five hundred ships of all kinds were burned at sea after the peace; Lazenby says that if this is anything like the truth, it shows how much more the Carthaginian fleet could have done in the war",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p231"
+    }
+  ],
+  "hook": "Where had all these ships been during the war?",
+  "status": "compared",
+  "compared": {
+    "hash": "978009893a8064dc27f317d03ef95ae71cd614ba1dca671bdb6459963c86694d"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "fact": "lazenby-burned-fleet-shows-what-was-possible",
+  "hash": "bf8ff0062d1abd8f298849f57ba1446a8be54692a67aa6add8d78aafe9457f47",
+  "verdict": "supported",
+  "reason": "p231 reports the figure of 500 ships of all types from some of Livy's sources, burned at sea after the peace, and draws the same conditional conclusion about the fleet.",
+  "by": "fact-verifier",
+  "date": "2026-12-30",
+  "doubted": true
+}

@@ -1,0 +1,17 @@
+{
+  "claim": "Livy calls the man whom Hannibal dragged from the platform Gisgo; Lazenby plays with the thought that he may have been the same Gisgo who was troubled at Cannae by the number of the Romans",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p229"
+    },
+    {
+      "source": "lazenby-hannibals-war-1998-p230"
+    }
+  ],
+  "hook": "Is it the Gisgo from Cannae?",
+  "status": "compared",
+  "compared": {
+    "hash": "7fe5db609cb3d69f3b3f61e4d16fadc4ea735d2bdaba0dd05b0c5d40c8e457c8"
+  }
+}

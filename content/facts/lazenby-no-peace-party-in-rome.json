@@ -1,0 +1,17 @@
+{
+  "claim": "Lazenby finds it striking that nothing that can be called a peace party appears in Rome, even in the darkest hours after Cannae; on this, he says, Hannibal's hopes foundered, because he probably wanted a victory in which Rome would accept his terms",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p237"
+    },
+    {
+      "source": "lazenby-hannibals-war-1998-p238"
+    }
+  ],
+  "hook": "Nobody in Rome speaks for peace",
+  "status": "compared",
+  "compared": {
+    "hash": "68b0dc75cd8b18643eba2cfa7a15b5bc4efba368bef35155c1b4ae1fb3217451"
+  }
+}
