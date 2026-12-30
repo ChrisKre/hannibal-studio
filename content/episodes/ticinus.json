@@ -2,7 +2,7 @@
   "number": 5,
   "title": "Der erste Kampf in Italien",
   "status": "draft",
-  "script": "ticinus-a",
+  "script": "ticinus-b",
   "span": {
     "from": "218-11",
     "to": "218-12"
