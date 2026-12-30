@@ -9,7 +9,6 @@ import type { Plan } from "../scene/blocks.ts";
 import { treeShape } from "./block-shapes.ts";
 import { clamp, many, NOISE, shade, type Shader, two } from "./block-material.ts";
 import { fbm, hash } from "./ground-shapes.ts";
-import { DIR } from "./target.ts";
 
 /** Leaves: a tree's crowns catch the light in small tufts. */
 const leaves = (nz: T.Texture) => (q: Shader) => {
@@ -58,44 +57,6 @@ export class Woods {
     this.shown = "";
   }
 
-  /** Prototype: big old trees, slim ones by the water, small ones between. */
-  private size(S: T.Vector3, k: number, r: number, d: number): T.Vector3 {
-    const h = hash(k, r, 84);
-    if (d < 260 && hash(k, r, 90) > 0.72) return S.set(0.62, 1.75, 0.62).multiplyScalar(CLOSE.tree * (0.8 + 0.3 * h));
-    return S.setScalar((0.5 + 0.95 * h * h + 0.25 * hash(k, r, 91)) * CLOSE.tree);
-  }
-  private tint(k: number, r: number, x: number, y: number, s: number): [number, number, number] {
-    const z = fbm(x / 20, y / 20, 22, 177), q = hash(k, r, 92);
-    const c = q > 0.95 ? [1.6, 1.15, 0.66] : z + 0.25 * (q - 0.5) > 0.54 ? [1.16, 1.08, 0.80] : z + 0.25 * (q - 0.5) < 0.44 ? [0.72, 0.98, 0.86] : [0.98, 1.06, 0.84];
-    const l = (0.78 + 0.62 * (s - 0.6) / 0.6);
-    return c.map((v, i) => v * l * (DIR === 3 ? 1.9 : DIR === 2 ? [0.86, 0.9, 1.05][i]! : 1.08)) as [number, number, number];
-  }
-  /** Prototype: bushes at the edge of woods, along the banks and in loose groups in the open; the same shapes, small. */
-  private scrub(i: number, j: number, m: number[][], c: number[][]): void {
-    const gap = 21, g = this.g;
-    const M = new T.Matrix4(), P = new T.Vector3(), Q = new T.Quaternion(), S = new T.Vector3(), Y = new T.Vector3(0, 1, 0);
-    for (let r = Math.ceil((j * KM) / gap); r * gap < (j + 1) * KM; r++) for (let k = Math.ceil((i * KM) / gap); k * gap < (i + 1) * KM; k++) {
-      const x = (k + (hash(k, r, 101) - 0.5) * 0.95) * gap, y = (r + (hash(k, r, 102) - 0.5) * 0.95) * gap;
-      if (x < g.west || y > g.north || x > g.west + g.w * g.cell || y < g.north - g.h * g.cell) continue;
-      const d = this.on.shore(x, y);
-      if (d < 16) continue;
-      const near = fbm(x / 20, y / 20, 34, 171), loose = fbm(x / 20, y / 20, 9, 173);
-      const p = (DIR === 3 ? 0.45 : 1) * ((near > 0.55 ? 0.45 : near > 0.51 ? 0.2 : 0) + (d < 85 ? 0.2 * (loose > 0.5 ? 2 : 0.15) : 0) + (loose > 0.64 ? 0.5 : loose > 0.6 ? 0.15 : 0.004));
-      if (hash(k, r, 103) > p || this.near(x, y, 1)) continue;
-      const o = Math.floor(hash(k, r, 85) * 4) & 3, z = (0.13 + 0.27 * hash(k, r, 104) ** 2) * CLOSE.tree * 1.1;
-      M.compose(P.set(x, this.on.height(x, y) - 1, -y), Q.setFromAxisAngle(Y, hash(k, r, 86) * 6.28), S.set(z, z * 0.8, z));
-      m[o]!.push(...M.elements);
-      const [a, b, e] = this.tint(k, r, x, y, 0.6 + 0.6 * hash(k, r, 87)), q = 0.95;
-      c[o]!.push(a * q * 1.1, b * q, e * q);
-    }
-  }
-  /** Whether a clearing lies within so many steps of 60 m. */
-  private near(x: number, y: number, n: number): boolean {
-    const [i, j] = [Math.round(x / 60), Math.round(y / 60)];
-    for (let b = -n; b <= n; b++) for (let a = -n; a <= n; a++) if (this.clear.has(`${i + a},${j + b}`)) return true;
-    return false;
-  }
-
   // ---------- the woods in view: the film's invented forest, and small groves so that the close plain is not bare
   private wood(i: number, j: number): Wood {
     const key = `${i},${j}`;
@@ -121,13 +82,11 @@ export class Woods {
         if (!grove && between(g.wood, ww, wh, g.west, g.north, WOOD_STEP * g.cell, x, y) < 0.5) continue;
         if (this.cleared(x, y) || isOpen(g, x, y)) continue;
         const o = Math.floor(hash(k, r, 85) * 4) & 3;
-        M.compose(P.set(x, this.on.height(x, y) - 2, -y), Q.setFromAxisAngle(Y, hash(k, r, 86) * 6.28), DIR ? this.size(S, k, r, d) : S.setScalar((0.7 + 0.7 * hash(k, r, 84)) * CLOSE.tree));
+        M.compose(P.set(x, this.on.height(x, y) - 2, -y), Q.setFromAxisAngle(Y, hash(k, r, 86) * 6.28), S.setScalar((0.7 + 0.7 * hash(k, r, 84)) * CLOSE.tree));
         m[o]!.push(...M.elements);
         const s = 0.6 + 0.6 * hash(k, r, 87);
-        if (DIR) c[o]!.push(...this.tint(k, r, x, y, s));
-        else c[o]!.push(s, s, s);
+        c[o]!.push(s, s, s);
       }
-    if (DIR) this.scrub(i, j, m, c);
     q = { m: m.map((a) => new Float32Array(a)), c: c.map((a) => new Float32Array(a)) };
     this.trees.set(key, q);
     return q;

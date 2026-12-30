@@ -4,7 +4,6 @@
  * Stills, the pages and the film call it the same way, through drawFrame (frame.ts).
  */
 import { Color } from "three";
-import { DIR } from "./target.ts";
 import style from "../../data/block-style.json" with { type: "json" };
 import { type BlockGround, held, TILT } from "../scene/block-ground.ts";
 import { cityScene } from "../kits/cities/index.ts";
@@ -460,7 +459,7 @@ export class BlockView {
       x.stroke();
     }
     // What a fire lights round it; its flames are in the picture itself.
-    if (!DIR) for (const f of p.camps.glows) {
+    for (const f of p.camps.glows) {
       const [X, Y] = this.r.px(f.x, f.y, f.z);
       const r = (f.r / p.view.mpu) * u;
       const flicker = 0.85 + 0.15 * Math.sin(t * 3.1 + f.id * 1.7) * Math.sin(t * 1.9 + f.id * 0.9);

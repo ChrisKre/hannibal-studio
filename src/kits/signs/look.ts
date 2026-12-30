@@ -5,7 +5,6 @@
  * (sheets.ts: stone, book). Every paint follows from its box, the unit
  * and a seed alone, so the same film comes out the same.
  */
-import { DIR } from "../../web/target.ts";
 import style from "../../../data/block-style.json" with { type: "json" };
 import { type Material, type Painter, PAINTERS } from "./sheets.ts";
 
@@ -78,11 +77,6 @@ export interface Look {
  * all others. A mix may name another mix.
  */
 type Style = Look | { what: string; name: string; by: Record<string, string> } | { what: string; name: string; by_sign: Record<string, string> };
-if (DIR) {
-  const b = (style.signs.styles as any).book;
-  b.lettering.title = { font: "Almendra", weight: 700, size: 1.2, spacing: 0.01 };
-  for (const k of ["panel", "paper", "bubble"]) b.surfaces[k].title = "#2a180d";
-}
 const signs = style.signs as unknown as { style: string; fonts: Record<string, { file: string; weight: string }>; styles: Record<string, Style> };
 /** The styles by id, for a picker. */
 export const SIGN_STYLES: Record<string, string> = Object.fromEntries(Object.entries(signs.styles).map(([id, l]) => [id, l.name]));

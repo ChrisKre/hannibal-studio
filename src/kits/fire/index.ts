@@ -2,7 +2,6 @@
  * Fire and its smoke (#223), elements a scene places as a group: where every puff is at a second, worked out from the second
  * alone. A fire that stands in a camp or a city sets that alight and is not drawn by itself.
  */
-import { DIR } from "../../web/target.ts";
 import style from "../../../data/block-style.json" with { type: "json" };
 import type { Mark } from "../../scene/model.ts";
 import { type Camps, type Ground, type GroupKit, PROP_SIZE, type Puff } from "../kit.ts";
@@ -12,24 +11,12 @@ const clamp = (u: number) => Math.max(0, Math.min(1, u));
 
 /** A fire of radius r: puffs that rise and shrink towards the middle, and its glow. */
 export function flames(out: Camps, H: Ground["H"], t: number, x: number, y: number, z: number, r: number, id: number, alpha: number): void {
-  const F = DIR ? 1.7 : 1, N = DIR ? 16 : 9;
-  for (let i = 0; i < N; i++) {
+  for (let i = 0; i < 9; i++) {
     const u = (t * FIRE.flames_a_second + H(i, id)) % 1;
     const a = H(i, id + 1) * 6.283;
-    out.flames.push({ x: x + Math.cos(a) * r * (1 - u), y: y + Math.sin(a) * r * 0.7 * (1 - u), z: z + u * r * 2.4, s: F * r * (0.6 * (1 - u) + 0.04), id: i + id * 9, alpha });
+    out.flames.push({ x: x + Math.cos(a) * r * (1 - u), y: y + Math.sin(a) * r * 0.7 * (1 - u), z: z + u * r * 2.4, s: r * (0.6 * (1 - u) + 0.04), id: i + id * 9, alpha });
   }
   out.glows.push({ x, y, z: z + r, r: r * FIRE.glow, id, alpha });
-}
-
-/** Prototype: one tall column that swells, leans with the wind and thins at its end. */
-function tower(out: Puff[], H: Ground["H"], t: number, x: number, y: number, z: number, r: number, tall: number, id: number, alpha: number, age: number): void {
-  const life = 26, n = 26, high = tall * 2.7;
-  for (let i = 0; i < n; i++) {
-    const u = ((age === Infinity ? t : age) / life + (age === Infinity ? (i + 0.6 * H(i, id + 5)) / n : 1 - i / n)) % 1;
-    if (u * life > age) continue;
-    const a = H(i, id + 6) * 6.283, off = r * (0.15 + 2.4 * u) * H(i, id + 7);
-    out.push({ x: x + high * (0.16 * u + 0.62 * u * u) + Math.cos(a) * off, y: y + high * 0.16 * u * u + Math.sin(a) * off, z: z + high * u * (1 - 0.25 * u), s: r * (0.42 + 2.7 * u ** 0.8) * (0.7 + 0.6 * H(i, id + 8)), id: i + id * n, alpha: alpha * (DIR === 3 ? 0.8 : 0.62) * clamp((1 - u) * 1.5) * clamp(6 * u - 0.55) });
-  }
 }
 
 /**
@@ -37,7 +24,6 @@ function tower(out: Puff[], H: Ground["H"], t: number, x: number, y: number, z: 
  * column has always stood there.
  */
 export function column(out: Puff[], H: Ground["H"], t: number, x: number, y: number, z: number, r: number, tall: number, id: number, alpha: number, age = Infinity): void {
-  if (DIR) return tower(out, H, t, x, y, z, r, tall, id, alpha, age);
   const life = 1 / FIRE.smoke_a_second;
   const n = 13;
   for (let i = 0; i < n; i++) {

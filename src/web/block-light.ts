@@ -6,16 +6,9 @@ import * as T from "three";
 import style from "../../data/block-style.json" with { type: "json" };
 import type { Plan } from "../scene/blocks.ts";
 import { mix } from "./block-material.ts";
-import { DIR } from "./target.ts";
 
 type Rung = { dir: number[]; sun: number[]; sky: number[]; earth: number[]; tint: number[]; lift: number };
 const LIGHTS = style.lights as Record<string, Rung>;
-const TARGET: (Rung | null)[] = [null,
-  { dir: [-0.66, 0.56, 0.36], sun: [6.6, 5.6, 4.3], sky: [1.0, 1.2, 1.6], earth: [0.42, 0.4, 0.34], tint: [1, 1, 1], lift: 1 },
-  { dir: [-0.86, 0.33, 0.24], sun: [9.0, 6.3, 3.5], sky: [0.72, 0.92, 1.45], earth: [0.3, 0.25, 0.33], tint: [1, 1, 1], lift: 1 },
-  { dir: [-0.62, 0.62, 0.4], sun: [4.6, 4.3, 3.8], sky: [1.9, 1.9, 2.0], earth: [0.8, 0.75, 0.7], tint: [1, 1, 1], lift: 1 },
-];
-if (DIR) LIGHTS.day = TARGET[DIR]!;
 
 /** What the others need of the hour. */
 export interface Hour {
