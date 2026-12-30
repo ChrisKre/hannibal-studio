@@ -148,6 +148,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 
 ## The studio's code
 
+- **A change to the shared code is finished when the finished scenes it touches have been drawn and looked at again.** A record of what each one draws names them. [30 Dec](decisions/2026-12-30-finished-scenes-seen-again.md)
 - **One repository for several series:** a shared engine, editor and collection of effects, and a folder per new series (`series/NAME/`); Hannibal stays in the repository's own folders. Each series has a Claude project of its own. Being tried, step by step. [29 Dec][29r] [30 Dec][30a]
 - **A map explainer aims at 20 to 40 minutes.** [30 Dec][30l]
 - **The first map explainer** is about German place names, starting with -ow and -itz. [30 Dec][30n]
