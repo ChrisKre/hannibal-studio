@@ -9,7 +9,7 @@ import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { afterEach, test } from "node:test";
 import { fileURLToPath } from "node:url";
-import { checkProject, Project, type Fact } from "../src/check/content.ts";
+import { checkProject, Project, type Fact, scriptHash } from "../src/check/content.ts";
 import { refuseCommand, refuseEdit } from "../src/check/guard.ts";
 
 const REPO = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -353,8 +353,48 @@ test("without the private library, a compared fact from a registered book is rep
   put("content/checks/a.json", { fact: "a", hash: "made where the library is", date: "2026-12-06" });
   assert.deepEqual(errors(root), []);
   const w = warnings(root).join("\n");
-  assert.match(w, /facts\/a: comparable only where the private library is \(HANNIBAL_LIBRARY\): modern-p12\. Not checked here/);
+  assert.match(w, /facts: 1 not judged here: they rest on the owner's books, and the private library is missing \(HANNIBAL_LIBRARY\)/);
   assert.doesNotMatch(w, /lapsed|"modern" is not in the library/);
+});
+
+test("a missing library is never blamed on the work: verdicts and reviews are not judged here (#377)", () => {
+  const { root, put, lib, f } = privateFact();
+  const second = { ...f, claim: "Another invented claim" };
+  const env = (HANNIBAL_LIBRARY: string) => ({ HANNIBAL_ROOT: root, HANNIBAL_LIBRARY });
+  const status = (library: string) => run(["src/cli/studio.ts", "status"], env(library)).stdout;
+  const script = { title: "S", beats: [{ id: "one", text: "Ein Satz.", see: "Someone walks.", facts: ["a"] }] };
+  put("content/scripts/s.json", script);
+  process.env.HANNIBAL_LIBRARY = lib;
+  try {
+    const p = new Project(root);
+    put("content/verdicts/a.json", { fact: "a", hash: p.verdictHash(p.read<Fact>("facts", "a")!, "a"), verdict: "supported", reason: "Invented.", by: "fact-verifier", date: "2026-12-30" });
+    put("content/reviews/s.json", { script: "s", hash: scriptHash(p, script), by: "fact-checker", date: "2026-12-30", sentences: [{ beat: "one", n: 1, text: "Ein Satz.", verdict: "supported", reason: "Invented." }] });
+  } finally {
+    delete process.env.HANNIBAL_LIBRARY;
+  }
+  const here = status(lib);
+  assert.ok(here.startsWith(`Private library: found, ${lib}\n`), here);
+  assert.match(here, /Facts: 1, verified: 1/);
+  assert.match(here, /s: reviewed, 1 sentences supported/);
+  const away = status("");
+  assert.match(away, /^Private library: missing \(HANNIBAL_LIBRARY is not set\)/);
+  assert.match(away, /judged by the verifier, not judged here \(library missing\): 1 \(a\)/);
+  assert.match(away, /s: reviewed, not judged here \(library missing\)/);
+  assert.doesNotMatch(away, /not yet verified|lapsed/);
+  assert.doesNotMatch(warnings(root).join("\n"), /rests on|lapsed/);
+  const packed = run(["src/cli/studio.ts", "packet", "--unverified"], env(""));
+  assert.notEqual(packed.status, 0);
+  assert.match(packed.stderr, /The private library is missing \(HANNIBAL_LIBRARY\): 1 of 1 facts/);
+  assert.match(run(["src/cli/studio.ts", "script-packet", "s"], env("")).stderr, /The private library is missing/);
+  // Strict where it matters: a doubt on record, and a fact nobody has judged, still warn without the library.
+  put("content/verdicts/a.json", { ...new Project(root).read("verdicts", "a")!, verdict: "partly" });
+  assert.match(warnings(root).join("\n"), /rests on "a", which the verifier has not found supported yet/);
+  put("content/facts/b.json", { ...second, compared: { hash: "x" } });
+  assert.match(status(""), /compared, not yet verified: 1 \(b\)/);
+  // And with the library a change still lapses both.
+  writeFileSync(join(lib, "modern", "p12.txt"), "Other words.");
+  assert.match(status(lib), /compared, not yet verified: 2/);
+  assert.match(status(lib), /s: review has lapsed/);
 });
 
 test("with the private library, the same fact gets the full check", () => {
@@ -362,7 +402,7 @@ test("with the private library, the same fact gets the full check", () => {
   process.env.HANNIBAL_LIBRARY = lib;
   try {
     assert.deepEqual(errors(root), []);
-    assert.doesNotMatch(warnings(root).join("\n"), /comparable only/);
+    assert.doesNotMatch(warnings(root).join("\n"), /not judged here/);
     // A changed page lapses it, as for any fact.
     writeFileSync(join(lib, "modern", "p12.txt"), "Other words.");
     assert.match(errors(root).join("\n"), /compared has lapsed/);
@@ -457,5 +497,5 @@ test("a fact from the owner's book is compared against words kept in the private
   }
   // Where the library is not, nothing changes: a warning.
   assert.deepEqual(errors(root), []);
-  assert.match(warnings(root).join("\n"), /comparable only where the private library is/);
+  assert.match(warnings(root).join("\n"), /1 not judged here/);
 });
