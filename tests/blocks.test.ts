@@ -381,7 +381,7 @@ function project(): string {
   const f = file([group("a", "counter.foot", "carthage", stand(0, 0)), group("b", "boat", "carthage", stand(1000, 200))]);
   writeFileSync(join(dir, "content", "scenes", "s.json"), JSON.stringify(f));
   writeFileSync(join(dir, "content", "scenes", "portraet.json"), JSON.stringify(file([group("h", "counter.hero", "carthage", stand(0, 0), { for: "hannibal" })])));
-  writeFileSync(join(dir, "content", "scenes", "schnee.json"), JSON.stringify({ ...file([group("a", "counter.foot", "carthage", stand(0, 0)), group("z", "counter.foot", "gauls", stand(500, 0))]), snow: { above_m: 100, soft_m: 50, around: [0, 0], radius_km: 5, keys: [{ at: "eins", strength: 1 }], facts: ["x"], why: "test" } }));
+  writeFileSync(join(dir, "content", "scenes", "schnee.json"), JSON.stringify({ ...file([group("a", "counter.foot", "carthage", stand(0, 0)), group("z", "counter.foot", "gauls", stand(500, 0))]), rivers: [{ id: "r", name: "River", through: [1000, 0], either: "The test is about the snow." }], snow: { above_m: 100, soft_m: 50, around: [0, 0], radius_km: 5, keys: [{ at: "eins", strength: 1 }], facts: ["x"], why: "test" } }));
   return dir;
 }
 
