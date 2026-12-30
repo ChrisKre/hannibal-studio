@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby can hardly believe Livy's story that an election was held for the command in Spain, at which Scipio offered himself when no one else seemed ready to go, since the Romans just did not do things like that; he thinks it more likely that the Senate had already decided to put forward Scipio's name",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p133"
+    }
+  ],
+  "hook": "Did nobody else want to go to Spain?",
+  "status": "compared",
+  "compared": {
+    "hash": "4529cf558d23371afc19ad4b41150312656e956e7d73d1eec42bd14f6b60a263"
+  }
+}

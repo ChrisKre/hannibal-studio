@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby finds it difficult to see how Scipio could have kept Hasdrubal from marching to Italy, since the whole line of the Pyrenees could not be held; the Carthaginians, he thinks, could probably have sent an army at any time in the ten years before, if they had taken a roundabout route",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p143"
+    }
+  ],
+  "hook": "Could Scipio have stopped him?",
+  "status": "compared",
+  "compared": {
+    "hash": "a003e7cd02dcf5302b3b68a607985f38bb06121399016431314884a5fdf1c8c8"
+  }
+}

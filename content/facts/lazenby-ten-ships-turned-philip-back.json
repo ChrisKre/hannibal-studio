@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby tells how a rumour of Roman warships at Rhegium was enough to send Philip hurrying back to Macedonia when he was already close to Apollonia; it turned out later that the squadron had only ten ships",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p159"
+    }
+  ],
+  "hook": "A king runs away from ten ships he has never seen",
+  "status": "compared",
+  "compared": {
+    "hash": "ff9d7998822385831394829ff83aa8109a856de96d7b454f4cd6859638e2db80"
+  }
+}

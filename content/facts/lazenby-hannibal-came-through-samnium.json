@@ -1,0 +1,20 @@
+{
+  "claim": "Lazenby thinks it likely that Hannibal marched on Rome by the roundabout route that Coelius gives, and not along the Via Latina: it agrees with Polybius, who has him come through Samnium, and it hid his goal until he was almost in sight of the city",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p121"
+    },
+    {
+      "source": "lazenby-hannibals-war-1998-p122"
+    }
+  ],
+  "hook": "By which road did Hannibal come to Rome?",
+  "status": "compared",
+  "disputed_by": [
+    "livy-routes-to-rome-disagree"
+  ],
+  "compared": {
+    "hash": "0ee56c0cbc774443e43f28a22dcb97ce3ee4cdda03afe767d45214ec95d6fda4"
+  }
+}

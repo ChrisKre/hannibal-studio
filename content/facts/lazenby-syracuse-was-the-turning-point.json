@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby says that in many ways the fall of Syracuse was the turning point of the war",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p115"
+    }
+  ],
+  "hook": "Was the war decided in Sicily?",
+  "status": "compared",
+  "compared": {
+    "hash": "80cedd0796447bfc2a46126922da912e716dbb735fe1ea78329705daf9cfbfeb"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "claim": "Lazenby thinks Scipio's columns at Ilipa served speed, since a column moves faster than a line and he wanted to strike before his unreliable Spanish allies met the Africans; or they were meant to keep Hasdrubal from sending his Africans at the weak centre",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p149"
+    },
+    {
+      "source": "lazenby-hannibals-war-1998-p150"
+    }
+  ],
+  "hook": "Why did Scipio march at the enemy in columns?",
+  "status": "compared",
+  "compared": {
+    "hash": "89a3a34f819f8049391a62dd2fdd88e6eb66467c366c43a1cbf28a2163a64bcb"
+  }
+}

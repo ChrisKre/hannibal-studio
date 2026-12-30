@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby says it was little short of a lie when Scipio let the Carthaginians believe that he himself was satisfied with the terms, and that this puts Roman complaints about Punic faith in a new light",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p207"
+    }
+  ],
+  "hook": "Who is the breaker of faith here?",
+  "status": "compared",
+  "compared": {
+    "hash": "7cebc20703b4089d28cbb79f9e69d97bb22dd4f81de779ac839f486e465d5169"
+  }
+}

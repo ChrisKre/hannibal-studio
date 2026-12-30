@@ -1,0 +1,9 @@
+{
+  "fact": "lazenby-marcellus-victory-doubtful",
+  "hash": "dd79faa45f84aa42694300845b49edf4dafef22d61b142c9b96dffb366831a84",
+  "verdict": "supported",
+  "reason": "p175 calls the victory doubtful if Livy's report of criticism for two defeats is right, and its extent probably exaggerated because the many wounded prevented pursuit.",
+  "by": "fact-verifier",
+  "date": "2026-12-30",
+  "doubted": true
+}

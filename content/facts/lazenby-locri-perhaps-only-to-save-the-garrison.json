@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby thinks that at Locri Hannibal's sole concern may have been to get his garrison out safely, because by then men mattered far more to him than hostile towns; seen like this, the affair was a small success for the Carthaginians",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p199"
+    }
+  ],
+  "hook": "Did Hannibal really run away from Scipio at Locri?",
+  "status": "compared",
+  "compared": {
+    "hash": "9e0de492cce425a2426098e3a948cd8a4da127a756b4c5af2f9df4fdb107dd72"
+  }
+}

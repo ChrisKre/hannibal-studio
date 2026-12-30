@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby calls the reinforcements that Carthage's ships brought to Mago in the north a striking illustration of how much more the Carthaginian navy could have done for Hannibal, who was much nearer",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p196"
+    }
+  ],
+  "hook": "The help reaches Mago, not Hannibal",
+  "status": "compared",
+  "compared": {
+    "hash": "e97af491ac3b1fb4d2506acc800aa116dcf126bb85aa1da2419f1d6e08c47de6"
+  }
+}

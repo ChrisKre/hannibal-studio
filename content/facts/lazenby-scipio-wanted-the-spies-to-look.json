@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby thinks the story of the spies whom Scipio showed round his camp could be true: if he expected Masinissa soon, he may have been glad for them to see that there were no Numidians there yet",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p219"
+    }
+  ],
+  "hook": "What were the spies meant to see?",
+  "status": "compared",
+  "compared": {
+    "hash": "dffcc546f3247e34c4f22d67b9f9d528bd9d2c5fb63ee2dc00857f071d437733"
+  }
+}

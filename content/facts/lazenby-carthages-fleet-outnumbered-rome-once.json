@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby calls the meeting of the fleets off Sicily perhaps the supreme moment of the war: for the first time the Carthaginian fleet outnumbered the Roman; had Bomilcar fought and won, there was every chance of raising the siege of Syracuse if the victory was at all decisive",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p118"
+    }
+  ],
+  "hook": "For once Carthage has more ships than Rome",
+  "status": "compared",
+  "compared": {
+    "hash": "26b7c27be681cafde116b528292d3314c5b978ce70e3d05079851dd0dd862ebf"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "claim": "Lazenby says that Hasdrubal used much the same tactics against the Scipios at the Ebro as his brother at Cannae, but that his Spaniards in the centre could not hold the Roman thrust, so that the Romans could turn outwards and push the jaws of the trap apart",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p128"
+    }
+  ],
+  "hook": "The plan of Cannae, and this time it fails",
+  "status": "compared",
+  "disputed_by": [
+    "goldsworthy-hibera-not-cannae"
+  ],
+  "compared": {
+    "hash": "44998112e03ac50488e73c22252a7c6bdf3ce5e6bcd718d8a08d1d34f3d9d854"
+  }
+}

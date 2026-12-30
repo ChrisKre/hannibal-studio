@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby finds the names that Livy gives the chief mutineers in Scipio's army, Albius and Atrius, suspicious: they mean White and Black",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p153"
+    }
+  ],
+  "hook": "Mister White and Mister Black",
+  "status": "compared",
+  "compared": {
+    "hash": "bebeb1fad08401319764222c9aaf1404b9c173b99ecbaafacb95e0d5c95b5cb9"
+  }
+}

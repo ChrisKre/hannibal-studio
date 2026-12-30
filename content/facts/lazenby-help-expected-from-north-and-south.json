@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby says that Hannibal may have been expecting reinforcements from both north and south; but after Hasdrubal's defeat at the Ebro, Mago's force was sent to Spain and not to Italy, and Bomilcar did not bring anything like as many men",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p98"
+    }
+  ],
+  "hook": "Was Hannibal waiting for help from two sides?",
+  "status": "compared",
+  "compared": {
+    "hash": "974a316ecabebb5f778ca7e8ef516b3e4e048673fbbed8f49c6121aaf69d7e25"
+  }
+}

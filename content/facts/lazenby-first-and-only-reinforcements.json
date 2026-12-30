@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby says the troops and elephants that Hanno brought up from Bruttium were the first and only reinforcements to reach Hannibal from outside Italy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p96"
+    }
+  ],
+  "hook": "Help from outside reaches Hannibal only once",
+  "status": "compared",
+  "compared": {
+    "hash": "33f81c28735f5f527d9abaed43a0af3ffa40d7a1b33ada7853c6cba88c2fae05"
+  }
+}

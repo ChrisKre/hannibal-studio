@@ -10,5 +10,8 @@
   "status": "compared",
   "compared": {
     "hash": "9cd08d67e88e3b301500d3a330800f754007db0f5dedeada3e411d24c2f27543"
-  }
+  },
+  "disputed_by": [
+    "lazenby-hasdrubal-at-the-ebro-like-cannae"
+  ]
 }
