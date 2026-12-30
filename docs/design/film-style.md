@@ -55,12 +55,25 @@ The owner, 30 December 2026: he likes the paper world, "but in some scenes it lo
 ![Holes in the paper](film-style/dots-holes.jpg)
 ![Punched paper](film-style/dots-discs.jpg)
 
+## Third round: the same world at night
+
+The owner, 30 December 2026, on the bright map of dots: "The look is so bright. Not visually pleasing". So, as proposed, still open:
+
+- **Dark blue paper, and light only where the story is.** Warm windows up close, one small light per place from far away. Amber marks the names on -ow and -itz; other places stay pale blue.
+- **A light is brighter when the place is bigger** (city, town, village, everything smaller, as the place data sorts them), so the map has depth without a second colour.
+- **Dense areas glow, they do not turn into a blot.** The lights are added up and then compressed; flat discs ran together.
+- Also tried on the map: warm brown, green ink, charcoal. Blue is recommended because amber stands out most against it.
+
+![The country at night](film-style/night-map.jpg)
+![The gate at night](film-style/night-gate.jpg)
+
 ## What we learned
 
 - **Flat shapes that lie in exactly the same plane turn black** where they overlap. Give each its own height.
 - **Print only true things on the paper.** The first try struck out names at random, which would have said that those places were renamed.
 - **The names on people and houses are from the list, not their own.** Whether the film has to say so is open.
 - **Cost, measured on the cloud machine (4 cores, no graphics card):** about 13 seconds for a picture of 960 × 540. At ten a second the whole film would take about two days at that size, and several times that at full size. Not tried: the owner's graphics card. The poster and the dots draw a second of film in well under a minute.
+- **Blender draws only the dark paper, the lights are added after.** So the lights are sharp at 1920 × 1080 over a paper picture of half that size, and a new colour costs no new drawing. About 10 seconds for a paper picture, 3 for the lights.
 - **Not tried:** real photos in the paper world, walking figures, and more than 25 seconds in a row.
 
 The pictures and the three clips are in the project's files, folder `episode-1/film-style`.
