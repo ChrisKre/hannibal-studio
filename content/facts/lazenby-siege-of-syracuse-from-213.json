@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby holds it almost certain that Marcellus did not attack Syracuse until the spring of 213, although in Livy the siege seems to begin right after the election of Hippocrates and Epicydes",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p105"
+    }
+  ],
+  "hook": "When did the siege of Syracuse begin?",
+  "status": "compared",
+  "compared": {
+    "hash": "6992f106e779981f4fba90976ef5dfa7984aaa4b5716972ed244e99e9474ea0b"
+  }
+}

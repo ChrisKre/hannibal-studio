@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby says the triumph of the two consuls after the Metaurus was the first that any general was allowed for a victory in this war",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p191"
+    }
+  ],
+  "hook": "The first triumph of the war",
+  "status": "compared",
+  "compared": {
+    "hash": "9a87c303bf1ca5c476d279ad5b1cd1117e919914ca392f0996f4cb0964cabbf3"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby reports from Livy that it was the first time in Roman history that both consuls had been killed in war, when by the end of the year the second one, too, had died of his wounds",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p180"
+    }
+  ],
+  "hook": "Both consuls dead, for the first time",
+  "status": "compared",
+  "compared": {
+    "hash": "69a393e61d3feff719057ee942a4090cca33ded9ca470628b02b1296dbcbd72e"
+  }
+}

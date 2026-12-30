@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby calls it very dubious that Fulvius played the chief part in the defence of Rome, as Livy has it: both consuls outranked him, and Livy or his source may have confused him with the consul Gnaeus Fulvius; but he thinks it possible that Fulvius was summoned to Rome",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p123"
+    }
+  ],
+  "hook": "Which Fulvius defended Rome?",
+  "status": "compared",
+  "compared": {
+    "hash": "26402653d983ce6b29b41dfd776efe43b9eb36efb98d5c113b771df7618e389b"
+  }
+}

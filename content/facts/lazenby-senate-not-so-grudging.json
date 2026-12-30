@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby thinks that Livy's account of the Senate's grudging support for Scipio, who was not allowed to levy troops, was designed to make Scipio more popular and may well be untrue or exaggerated; there were probably already many troops in Sicily",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p195"
+    }
+  ],
+  "hook": "Did the Senate really leave Scipio without soldiers?",
+  "status": "compared",
+  "compared": {
+    "hash": "f9f887f13ab0e80865a34409c2c1de7fb3dcfbc1952a679d998990666e819caf"
+  }
+}

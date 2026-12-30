@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby thinks that in all probability Hannibal never intended to attack the city of Rome itself in 211, and that he laid waste the land only to draw the Roman army away from Capua",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p122"
+    }
+  ],
+  "hook": "Did Hannibal want Rome at all?",
+  "status": "compared",
+  "compared": {
+    "hash": "fbb184767c1f5b6648dccb1dd5fc87862455f9bdd925c243514891bc55645b37"
+  }
+}

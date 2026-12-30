@@ -771,6 +771,938 @@
       "facts": [],
       "covered": [],
       "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p95": {
+      "date": "2026-12-30",
+      "hash": "cbef4261641f526cee98825abe4cf848ec84bfe84450e598ca80b8375ef4bedb",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p96": {
+      "date": "2026-12-30",
+      "hash": "24b439d736d859e277a53adefceb56d6c90eb26775bf449db3af0c14de6c93f7",
+      "facts": [
+        "lazenby-first-and-only-reinforcements"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p97": {
+      "date": "2026-12-30",
+      "hash": "0059bbe5cee49e43eb7038d7f51ad7265a75b18bbf9649bde5888aaf1ba5c7d8",
+      "facts": [
+        "lazenby-livys-treaty-less-reliable"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p98": {
+      "date": "2026-12-30",
+      "hash": "8344b1a50895ff818b569bf4606b1443a5b88d85f5752dff6c3bf9c5e2f597f7",
+      "facts": [
+        "lazenby-help-expected-from-north-and-south"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p99": {
+      "date": "2026-12-30",
+      "hash": "c69873ac7ba6314f26c311810b01fbd22a5c859306055b72f937f087f7242779",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p100": {
+      "date": "2026-12-30",
+      "hash": "2cef072bc4b5f34d0d33b69b2268ecec012a00899f98e2a293c287d86e4075c8",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p101": {
+      "date": "2026-12-30",
+      "hash": "abd59cab89a3083b45492da4159f1c66e17180d74241747be536e58f4a2e92f8",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p102": {
+      "date": "2026-12-30",
+      "hash": "72f6126fc3abc1f0b326d63fadab13e4aba0308afc6a182e2bfba2f26d10f26b",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p103": {
+      "date": "2026-12-30",
+      "hash": "8899da69c29a20eef3d71462774bca70d5caff4dbeacda0752465ee1fc9f40a8",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p104": {
+      "date": "2026-12-30",
+      "hash": "be4b225e88c480819ebc584a25a1e177aff1c6097fd90cd67fab9e9217c5afe0",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p105": {
+      "date": "2026-12-30",
+      "hash": "e99649e384db712854ab359f2c270104cb8ac57e0a74ee255684fc88acf21db1",
+      "facts": [
+        "lazenby-siege-of-syracuse-from-213"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p106": {
+      "date": "2026-12-30",
+      "hash": "78f437e374c0e74c254122ce6920b52ab8b77196f329ef879ac7c54f0b18d76d",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p107": {
+      "date": "2026-12-30",
+      "hash": "b6013d6effc6e44d2f26872ec2fc54319e077aed00c24b0d2cafffeac9f366c4",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p108": {
+      "date": "2026-12-30",
+      "hash": "c72aeff02312068432649332eebf3ec3ea649097dd9bdf61a46ee087b1bdcc1b",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p109": {
+      "date": "2026-12-30",
+      "hash": "0d4acc8668e271796ee16e3ab4a16d024d1df160aaa44a562c50698272765244",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p110": {
+      "date": "2026-12-30",
+      "hash": "e05663dc042319da250c3e0244a404606d47fd484c6c98c765aa76c8850bab9f",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p111": {
+      "date": "2026-12-30",
+      "hash": "733b3e59ab145bbf1502cd349a3872e8d908f02f55a9dab659033142e32da787",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p112": {
+      "date": "2026-12-30",
+      "hash": "3a1af9c98af2cdd2e6e7bc653cb594f70a01cbd7ccd9e3dedca53316ec870774",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p113": {
+      "date": "2026-12-30",
+      "hash": "69e428d5e918db89bd1d3003251d1f9b1fc382b7bf3a72cb623e5f097966d05e",
+      "facts": [
+        "lazenby-two-deaths-of-gracchus-hide-a-defeat"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p114": {
+      "date": "2026-12-30",
+      "hash": "ba269e6f759c705aefc5249976a0e95df72a3358a6a42d76d6689df9570fcd14",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p115": {
+      "date": "2026-12-30",
+      "hash": "b7ff561e3ed6c161411a565430c958b70e7d89944413f6ed68dff78421b8d0a0",
+      "facts": [
+        "lazenby-syracuse-was-the-turning-point"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p116": {
+      "date": "2026-12-30",
+      "hash": "264ec4beb88beafdab667d57dff3d3e1256440aa379d6660131c7ae5013f9838",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p117": {
+      "date": "2026-12-30",
+      "hash": "2af0592dbe1e2ca942a4b80371db4fe2cff5217cd1e55e33c86b5004e03a0eb9",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p118": {
+      "date": "2026-12-30",
+      "hash": "0573ada706a3fab60870f1862bb2961409eebfd8e7ef196b3dba73a97a388bb9",
+      "facts": [
+        "lazenby-carthages-fleet-outnumbered-rome-once"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p119": {
+      "date": "2026-12-30",
+      "hash": "a230d8384a799cb781b3848ae8454e8eec2569dd73916641791162224342bf96",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p120": {
+      "date": "2026-12-30",
+      "hash": "24060773ddbd3b8da46fd00fa28d391b0cf004bfb3cda5a2701ed78b9fda2fbd",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p121": {
+      "date": "2026-12-30",
+      "hash": "f98f85df4bfdeaa4141276958a63fd7e8d843a940b2979803a2091f5d8d10914",
+      "facts": [
+        "lazenby-hannibal-came-through-samnium"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p122": {
+      "date": "2026-12-30",
+      "hash": "0a3558e890703945ee0f2669761c4b26a252d40ec2df25d1a1e4275dc3f6c875",
+      "facts": [
+        "lazenby-hannibal-came-through-samnium",
+        "lazenby-hannibal-never-meant-to-take-rome"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p123": {
+      "date": "2026-12-30",
+      "hash": "4f6838ea467cc7ee20a6c6e5bd09336077b8400ce5e64137ddb910777a77d053",
+      "facts": [
+        "lazenby-fulvius-in-rome-dubious"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p124": {
+      "date": "2026-12-30",
+      "hash": "47f7e61c3da3e613726207b61b645b898fd9d6c1165c21815143041db24e3ef8",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p125": {
+      "date": "2026-12-30",
+      "hash": "038da0c23be10758712477d2ee484cf516a123ef804c319dfb6dc6e3c7f805a8",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p126": {
+      "date": "2026-12-30",
+      "hash": "3142e22a9000d74b8185a2722ee485e1816528d6817b9796705d74a54b1059f4",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p127": {
+      "date": "2026-12-30",
+      "hash": "38a4f812fbfc3157a7d9de2071864a4fbf082a6f429d223eb40dba2c8102518c",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p128": {
+      "date": "2026-12-30",
+      "hash": "494d649c96e862bcfb18db845a9538d1256321122631832486f145ebbb8786cb",
+      "facts": [
+        "lazenby-hasdrubal-at-the-ebro-like-cannae"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p129": {
+      "date": "2026-12-30",
+      "hash": "33176e675c287dc73e42f3cfc50ec12fec68cddf30b2b31721af87790abfbb21",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p130": {
+      "date": "2026-12-30",
+      "hash": "a29a861cab8213a6ad002e8bc19b45c60b736f1ddcf327e8e7d01a827148712d",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p131": {
+      "date": "2026-12-30",
+      "hash": "fb24b2ecf1653578427881b3232c8ac47e6c93d1d22733e7e2bea94897009abd",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p132": {
+      "date": "2026-12-30",
+      "hash": "4a5e6b64a79ef346640f86e75614223111130496876732ee868b16ff91873412",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p133": {
+      "date": "2026-12-30",
+      "hash": "3cdd2fb4d242c5b7d36252bac40fcfacbbb51548a4562c73fb141f2cce0d7358",
+      "facts": [
+        "lazenby-romans-did-not-do-things-like-that"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p134": {
+      "date": "2026-12-30",
+      "hash": "29c97977fde085f9522b947688f289c9c5e13455b599918b252737dbebe290c5",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p135": {
+      "date": "2026-12-30",
+      "hash": "7113abd790b47770065c0a9618698b5a574bd54753ed6429f731764ddc4091c1",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p136": {
+      "date": "2026-12-30",
+      "hash": "3d85f730e50e7f15d11ce3bc8d3de8c9b77c16ba9dfbf98b96a6215256430fe9",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p137": {
+      "date": "2026-12-30",
+      "hash": "9612b2b73b29234ccb37e4cb0b518c3f5cdba4f2eb2e665d9f4a560860f41e65",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p138": {
+      "date": "2026-12-30",
+      "hash": "40a4873ff2500bc87207c584c3de1939110ad12197c4ed2e8c1a0149af767434",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p139": {
+      "date": "2026-12-30",
+      "hash": "4301b1d419698e128f73d3e2f6b2f2db7b2f36f9defec0a50f93845f5484e500",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p140": {
+      "date": "2026-12-30",
+      "hash": "9b41dbe6b742d1b39f39263abcd354e59ca4ec1a9faf42856f5e34d8fea8e43b",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p141": {
+      "date": "2026-12-30",
+      "hash": "8851500c3e1681ab22070f294418ba680a8100db0baa8aa0ca4b4244eb8f8432",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p142": {
+      "date": "2026-12-30",
+      "hash": "dedfe2d11a8b0fc7ca5c2deace984f3e45131e53b0e7767d73a57264cc3ddb64",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p143": {
+      "date": "2026-12-30",
+      "hash": "f733ced36f5dc4f7998a370e64e1937517a8e66b27dce2aceb74bea6278134cc",
+      "facts": [
+        "lazenby-hasdrubal-could-not-be-stopped"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p144": {
+      "date": "2026-12-30",
+      "hash": "6635b57590b228a2b249b09a2ed6ad7d6c964d11e75e089495972bb09834d7a6",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p145": {
+      "date": "2026-12-30",
+      "hash": "4fc3883ef1f9d941bdc93376662989c31c34bed60997964612670451e9a3622b",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p146": {
+      "date": "2026-12-30",
+      "hash": "5b3fffc6df08cdfe8a2c879002c2f02c7176fc56f44c16aba92c033c1e07caf1",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p147": {
+      "date": "2026-12-30",
+      "hash": "9162c698c7e189457f0a9f149ad2fcdf3689608da534b8d000dc99878657fed5",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p148": {
+      "date": "2026-12-30",
+      "hash": "91db1c2620c4a33715c354cee18a7ada705499d57173a2ff806adaaa68c75a82",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p149": {
+      "date": "2026-12-30",
+      "hash": "1489497d634ac770b8efc8485d60b7bb2a657107fbba4e6038b92e2875576870",
+      "facts": [
+        "lazenby-columns-at-ilipa-for-speed-or-to-deter"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p150": {
+      "date": "2026-12-30",
+      "hash": "552ee1188059f671da5df309712658937180f615d1223a5a1a714e0d446813bc",
+      "facts": [
+        "lazenby-columns-at-ilipa-for-speed-or-to-deter"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p151": {
+      "date": "2026-12-30",
+      "hash": "ece271de9cf2ef8822784a57deb2d43d100f90b504e9e29bbcd2abe2f94b3560",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p152": {
+      "date": "2026-12-30",
+      "hash": "a4a3879382153335d3d81f4ace70fc65e4c03692abaa714e88fdbdda6f11e0e1",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p153": {
+      "date": "2026-12-30",
+      "hash": "391a509703be0c02efcd4c31ca3d5cb54b884333f26486a1cb813bc3cbed568e",
+      "facts": [
+        "lazenby-ringleaders-names-look-invented"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p154": {
+      "date": "2026-12-30",
+      "hash": "ad40afe6b38c4d228a723dce7c4a7b4153c488ba8d5c871bf839838db42ebcdc",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p155": {
+      "date": "2026-12-30",
+      "hash": "18f2ceaa137cb1b735a862d1fb740eb02d6d33d441c04cffe775107699356143",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p156": {
+      "date": "2026-12-30",
+      "hash": "a3c10fa56fed69ddec8b8157d72d9fdfd6032898a6ad8ed863dc58c887ec1555",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p157": {
+      "date": "2026-12-30",
+      "hash": "8297ad6cc5af2885d21ac2aad6e42e2864730effcba77b0df302a85da610c533",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p158": {
+      "date": "2026-12-30",
+      "hash": "66b64fb70d032ffd949d48ba396d14ffbd4ee5bda9335736c38b68de6991a015",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p159": {
+      "date": "2026-12-30",
+      "hash": "acecc7e92a1b9e16f2041faa467d241c6bf46c63a41bbf30d3278512ad67a2cf",
+      "facts": [
+        "lazenby-ten-ships-turned-philip-back"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p160": {
+      "date": "2026-12-30",
+      "hash": "e7568facd136640180cb1ad4eaaaae2957d56c5799efa72d9175238af4c2f724",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p161": {
+      "date": "2026-12-30",
+      "hash": "a3843e21a5724c772dd5023645eab4b3db7de645ef76817112ad63662ffa327c",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p162": {
+      "date": "2026-12-30",
+      "hash": "94f20ff72fd6bed363480bfaf316b8007cfd820e402a22d543fca7646a110d09",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p163": {
+      "date": "2026-12-30",
+      "hash": "8480cc0793cd53f4f57f735c64816c81edbe3a075a1b3b6397a3216ccc1e4221",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p164": {
+      "date": "2026-12-30",
+      "hash": "20ccfc9db3dcf730b663f01001e31dc099dff48c4353af123fb6f020f20248be",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p165": {
+      "date": "2026-12-30",
+      "hash": "d1e56977498aed8572f89a25f4d7057303d70b7141dca8709fc4a001b73dfdd6",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p166": {
+      "date": "2026-12-30",
+      "hash": "e4d7dca6d0ba988fe1e898b39d81181140b52806ecaff15732f67ff981a55982",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p167": {
+      "date": "2026-12-30",
+      "hash": "07c4c9ce63bbea50f97859fbcc635dd1109c4b79246aa8f79035b322318af840",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p168": {
+      "date": "2026-12-30",
+      "hash": "439931af159c4b04d2e09bbb3ca881a74a6c304b193fe276dc467a52c00fc473",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p169": {
+      "date": "2026-12-30",
+      "hash": "ae32235773d72223bac5e187ecf7da9cd251c3c13a528b547001359716e7ec7c",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p170": {
+      "date": "2026-12-30",
+      "hash": "638a896d2967e3ade1d63f4a61c53cbab8e73e65cd48208b919a721f3980e9ce",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p171": {
+      "date": "2026-12-30",
+      "hash": "e8578f38db1110999f0aa6455671ba6d6333dab1e6203f5b2d5e707d0c5f53f9",
+      "facts": [
+        "lazenby-numistro-perhaps-hannibals-win"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p172": {
+      "date": "2026-12-30",
+      "hash": "72630d8885b0fb4e1e957d90979840c90cd6de39ef35c7d796d9494a7744f09b",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p173": {
+      "date": "2026-12-30",
+      "hash": "a45633575bfd2b73c72aa86fb8dd247d1f113d8a87d6dffbb1dc4cbdbf972252",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p174": {
+      "date": "2026-12-30",
+      "hash": "f09f16858180620205897ac099e31814b6a6fd51d4c4f262a75239296df30a97",
+      "facts": [
+        "lazenby-refusing-colonies-lay-far-from-the-war"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p175": {
+      "date": "2026-12-30",
+      "hash": "ea7c30ff355458fd14cccbb304e86697923aa921a2e736ccf51e3a069d3eb544",
+      "facts": [
+        "lazenby-marcellus-victory-doubtful"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p176": {
+      "date": "2026-12-30",
+      "hash": "c287a23034fb05794666ebf91872bcd128c8f835e44396996d8bc7de9fd24138",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p177": {
+      "date": "2026-12-30",
+      "hash": "cee98e14fef141600b94e8e22a825ec25898623173019141bcc9ccedc1ecc473",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p178": {
+      "date": "2026-12-30",
+      "hash": "c1404a637919596cc7dc0f4922ef54d8e9954c854f00351c9996322430a7990d",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p179": {
+      "date": "2026-12-30",
+      "hash": "c651caceafc1f05e88c055d3505a67fdf289323c5e89d1f6ebbf95a0ae55a8b7",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p180": {
+      "date": "2026-12-30",
+      "hash": "314b5ccd2f7934879e8553054e6cb7de1c7d98309b6451970ac62bc14ac5535f",
+      "facts": [
+        "lazenby-both-consuls-dead-for-the-first-time"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p181": {
+      "date": "2026-12-30",
+      "hash": "3cd0746dd4e95a3b3b8515e65f0107dd736f0d6cbc3d2196ee52525936612749",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p182": {
+      "date": "2026-12-30",
+      "hash": "3cabf2e9df34d5d60cbffc119d05c52e83fc03903df8b82b2877c65cd8921321",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p183": {
+      "date": "2026-12-30",
+      "hash": "e201bd584dfeba903e6ccecd38fa78c2481f8193a0dbd7f5d2df60f04855cd4d",
+      "facts": [
+        "lazenby-letter-perhaps-a-ruse"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p184": {
+      "date": "2026-12-30",
+      "hash": "d0f4b6df6a5e8fe9931b5a252ca8b52e4db33c5dad134b426aa143cc885ce19e",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p185": {
+      "date": "2026-12-30",
+      "hash": "288234437f4bb0b55dab5c7c9d8f23ebdd222c027c89a8ae390ded6786bc452f",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p186": {
+      "date": "2026-12-30",
+      "hash": "1960abee8e3bc4e6c4cc8740e95c0477890a1582098f974e81f2003c4bcb980f",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p187": {
+      "date": "2026-12-30",
+      "hash": "991dbb29516e69a225eb5007abb25a10eab67401d5e354c93cc4c43fc285e9ef",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p188": {
+      "date": "2026-12-30",
+      "hash": "af4cc345b5506046ec3c6b6ac3b512cb36658843c51d67d0d1403bc44f6ec4c3",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p189": {
+      "date": "2026-12-30",
+      "hash": "f108dae97bf7c390e258efc22b5ca8826d59c4d5ed61e8e296ab24ff58bbc3bd",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p190": {
+      "date": "2026-12-30",
+      "hash": "0d7f9a31af6a9ba5763b729fe00bf63267fffe0e430ebb26a9124e8e73ccf8a6",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p191": {
+      "date": "2026-12-30",
+      "hash": "c5eb4201e3f3daadda2f5a55f279fd98cc1f05f0b21854105f12846c50501b42",
+      "facts": [
+        "lazenby-first-triumph-of-the-war"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p192": {
+      "date": "2026-12-30",
+      "hash": "8aa4ce7af60a8f4c61d9a8c5dc36509833561154c37e5f04166ef1f9b049a818",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p193": {
+      "date": "2026-12-30",
+      "hash": "fe129f70879cc46ba541d8cc6fc0ae629adc398a0c22d560665a10736cf75a8a",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p194": {
+      "date": "2026-12-30",
+      "hash": "e29de88c02f9b23919dc11c55f2d7a84d6b8ba7f29cdf04eb7e957118f886e6d",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p195": {
+      "date": "2026-12-30",
+      "hash": "65e5af1d3af74bfe7e063afa91e9c5aeb9d9d32780aa053df8d49f271f6a944a",
+      "facts": [
+        "lazenby-senate-not-so-grudging"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p196": {
+      "date": "2026-12-30",
+      "hash": "fb69979e6d06a18b897bfe2e023bb2755ded1e101a53b0bea5ee181d8d7308e1",
+      "facts": [
+        "lazenby-help-for-mago-shows-what-was-possible"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p197": {
+      "date": "2026-12-30",
+      "hash": "0a9b7a827bd255fb7604001a478a2d0155604040b1b2b55b6d87173ac59fca99",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p198": {
+      "date": "2026-12-30",
+      "hash": "a33050a169b27d22b493f06c261a8d41ddf9bd0ed0beefd75301ad7e63a4cb56",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p199": {
+      "date": "2026-12-30",
+      "hash": "4a879e9a5b5a6fab914617ee9287b844f6839466c2b47c5e5055c4c9718b1cd0",
+      "facts": [
+        "lazenby-locri-perhaps-only-to-save-the-garrison"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p200": {
+      "date": "2026-12-30",
+      "hash": "b2e59f164e37a0b3662b8cf043000da68258d17b882185e1ca6005f9d9ab990c",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p201": {
+      "date": "2026-12-30",
+      "hash": "bd85db91e5c2a64250f82301c73121eee55eb415c843bca016219650d65a383e",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p202": {
+      "date": "2026-12-30",
+      "hash": "8297ac0ca5973e377cd4a04e298ea2a6d954fcf747843c353c6a609171132c1d",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p203": {
+      "date": "2026-12-30",
+      "hash": "f14a0fa976812c2ee6015d0daed34eb27f615456d07d9641f7610a814a58b160",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p204": {
+      "date": "2026-12-30",
+      "hash": "59b6262f91eb7f54d71adedd72573a52dd878216d11c810a0f8b21f49521d19d",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p205": {
+      "date": "2026-12-30",
+      "hash": "8ba5484ee903c0b5ccd5898bd9f151d9e532678f0d6a5ab9d55c7288e606ec43",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p206": {
+      "date": "2026-12-30",
+      "hash": "5f0af6f5eeadccd876ebddfe6878e15e01648958e0ebf9acb96a15052ee8bc43",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p207": {
+      "date": "2026-12-30",
+      "hash": "3000d69841c7e77cf141820e085593a7a6a9f6b3ba273cb3a58b7eae1ad4a9ec",
+      "facts": [
+        "lazenby-scipios-barefaced-lie"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p208": {
+      "date": "2026-12-30",
+      "hash": "e1932eea5a3b504c1e3465255e2f2282bdd51159c790aeef1bc0c5d4c672b8ce",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p209": {
+      "date": "2026-12-30",
+      "hash": "3da0d99554a3ba4e0aaf16e6912b6956362c0af20b0b67efab39a14c0f4bc5dc",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p210": {
+      "date": "2026-12-30",
+      "hash": "c0e2cc5ef9dd52f3d71767a67e4c8c72fff9cbb54012fde21084d43531f36c8a",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p211": {
+      "date": "2026-12-30",
+      "hash": "fddd39cfc6f728cf8b3dcc729902932f199270235e27be9ecf99525bdd43fd57",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p212": {
+      "date": "2026-12-30",
+      "hash": "968583f91eab39099a795ec35e6d2c6a8e8672d25ee43e2ef00dbf07bd8e964c",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p213": {
+      "date": "2026-12-30",
+      "hash": "383408214b7f6d179df053fa486b8749db21470fb9bea8c4c7356560f2a87981",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p214": {
+      "date": "2026-12-30",
+      "hash": "9b45dd58b496773e3db821bb3c1548358314c97df10a2c53adba117b9305d0dc",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p215": {
+      "date": "2026-12-30",
+      "hash": "de5f7109f238c85d364414b1aa431e88b28088cba54d2c9b7335e2911ff89458",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p216": {
+      "date": "2026-12-30",
+      "hash": "19e03ec8b22256c8ec30c8b85c9ae9eb2f84b768fa810fb1a3a007e0b5c18525",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p217": {
+      "date": "2026-12-30",
+      "hash": "ae39e5c0a8a207f5707b5d7123d329f2e7e6cab38d7a565ba712f86822ac87f2",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p218": {
+      "date": "2026-12-30",
+      "hash": "7db354e4719626d80a4376731df0edd3d1aea37dd5d3ada216dfe9102595e150",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
+    },
+    "p219": {
+      "date": "2026-12-30",
+      "hash": "f6faea6f3d4e57efaf44f2986f2dda142cea93d8f764ede67b4f898da2421585",
+      "facts": [
+        "lazenby-scipio-wanted-the-spies-to-look"
+      ],
+      "covered": [],
+      "note": "Read whole for the lists of changes per episode (#552)."
     }
   }
 }

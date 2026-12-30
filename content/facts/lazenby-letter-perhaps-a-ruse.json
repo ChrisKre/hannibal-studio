@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby mentions the possibility that Hasdrubal's letter to Hannibal was meant to mislead the Romans",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p183"
+    }
+  ],
+  "hook": "Was the letter meant to be caught?",
+  "status": "compared",
+  "compared": {
+    "hash": "60bae9d142b787cdb12f76a5b4121f1be2d82c80c4099d67a026f96cbea8a6de"
+  }
+}

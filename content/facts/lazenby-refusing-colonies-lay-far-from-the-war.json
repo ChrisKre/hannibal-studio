@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby points out that the twelve colonies that refused men included many of the inner ring, remote from the fighting, while all the remoter ones stayed loyal, among them Placentia and Cremona, cut off since 218; perhaps those in the firing line had more heart for the struggle, or kept their men at home for their own defence",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p174"
+    }
+  ],
+  "hook": "Many of those who refuse live far from the war",
+  "status": "compared",
+  "compared": {
+    "hash": "beaa769b7f0856e1bf4b579a6c75318917490a0963cdb87414718738d5d2d80d"
+  }
+}

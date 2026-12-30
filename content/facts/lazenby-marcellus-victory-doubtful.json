@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby doubts that Marcellus really beat Hannibal near Canusium in the end: if Livy reports correctly, Marcellus was criticized at the end of the year for two defeats; the success is at least probably exaggerated, since he had too many wounded to follow",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p175"
+    }
+  ],
+  "hook": "A victory, or two defeats?",
+  "status": "compared",
+  "compared": {
+    "hash": "973e75d4de2d3ce287c560213832c5530a3ae5e0860831c04c5ba59061f61dfb"
+  }
+}

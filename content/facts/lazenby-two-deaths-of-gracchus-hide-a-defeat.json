@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby suspects that the two different stories of how Gracchus died perhaps hide a defeat, because the slave soldiers who had served him so faithfully scattered afterwards",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p113"
+    }
+  ],
+  "hook": "Two stories of one death, and perhaps a defeat behind them",
+  "status": "compared",
+  "compared": {
+    "hash": "d5dff5ae9118488316b87c78f02e5b5012efcba7785363e7cf7ad4691ef0be36"
+  }
+}

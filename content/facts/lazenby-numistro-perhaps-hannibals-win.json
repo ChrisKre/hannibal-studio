@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby notes that Livy gives no losses for the battle at Numistro and that Frontinus credits Hannibal with the victory there; perhaps Hannibal's main concern was to shake Marcellus off",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p171"
+    }
+  ],
+  "hook": "Who won at Numistro?",
+  "status": "compared",
+  "compared": {
+    "hash": "29813e1d091e1f83632af21494e3884fee1bdaee44b0aa5439c8ac73157cf30e"
+  }
+}

@@ -24,5 +24,8 @@
   "status": "compared",
   "compared": {
     "hash": "c4ecbceacff8ea669eee95dcf3026a596f250eef5015d4d90fd37175005a7e27"
-  }
+  },
+  "disputed_by": [
+    "lazenby-hannibal-came-through-samnium"
+  ]
 }

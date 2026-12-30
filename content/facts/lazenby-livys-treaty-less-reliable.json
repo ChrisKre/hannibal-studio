@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby prefers Polybius's version of the treaty with Philip, a rather vague alliance, to Livy's, in which Philip promises to come to Italy with the largest fleet he can raise; both sides must have known that Philip could do little for Hannibal as long as the Roman navy was so strong",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p97"
+    }
+  ],
+  "hook": "Did Philip ever promise to come to Italy?",
+  "status": "compared",
+  "compared": {
+    "hash": "68297129b9ea522c9d57616aaf624ad7a5ba61d230fe6cef76b785013a9b34af"
+  }
+}

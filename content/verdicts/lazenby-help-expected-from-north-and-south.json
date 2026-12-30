@@ -1,0 +1,9 @@
+{
+  "fact": "lazenby-help-expected-from-north-and-south",
+  "hash": "b2c894f8faa5ac0b00c01f212e0878c2cefee24829bd6164b78d98590e7a2faf",
+  "verdict": "supported",
+  "reason": "p98 gives the possible expectation from both directions, Mago's diversion to Spain after the Ebro defeat, and Bomilcar's much smaller force.",
+  "by": "fact-verifier",
+  "date": "2026-12-30",
+  "doubted": true
+}
