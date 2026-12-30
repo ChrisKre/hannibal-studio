@@ -1,12 +1,12 @@
-# Round 2 of the lab: rain, a star, one light for each man
+# Round 2 of the lab: rain, a star, the ring at Cannae
 
-**Open.** Shown to the owner on 30 December 2026, not answered yet. Nothing here is decided, and no page may build on it. The list of all ideas is [ideas](ideas.md); these three move there with the owner's answers, once the open pull request that changes it (#833) is in.
+**Open.** Nothing here is built, and no page may build on it. The list of all ideas is [ideas](ideas.md), numbers 20 to 22. The owner's answers of 30 December 2026 stand in the last column.
 
-| Idea | Serves | Effort (guess) | Recommended |
+| Idea | Serves | Effort (guess) | The owner's answer |
 |---|---|---|---|
-| [The rain before the battle](#the-rain-before-the-battle) | Episode `trebia`, beats `plan-nacht` and `morgen-lockt` | M | Build it |
-| [The star that dates the pass](#the-star-that-dates-the-pass) | `alpenuebergang-a`, beat `gipfel-schnee` | S to M | Explore further |
-| [One light for each man](#one-light-for-each-man) | Episode `cannae`, between `ende-kreis` and `preis-rom` | S | Build it with the Cannae film |
+| [The rain before the battle](#the-rain-before-the-battle) | Episode `trebia`, beats `plan-nacht` and `morgen-lockt` | M | "I really like the rain idea": [#842](https://github.com/ChrisKre/hannibal-studio/issues/842) |
+| [The star that dates the pass](#the-star-that-dates-the-pass) | `alpenuebergang-a`, beat `gipfel-schnee` | S to M | Not as a scene of its own, but as an easter egg or short scene: [#851](https://github.com/ChrisKre/hannibal-studio/issues/851) |
+| [The ring at Cannae](#the-ring-at-cannae) | Episode `cannae`, beat `ende-kreis` | M | The lights were "not bad. But we need to make it cooler and more fitting": this is the second version |
 
 ## The rain before the battle
 
@@ -31,14 +31,16 @@
 - **Against a rule:** it looks up from the ground, not down from high above.
 - **Licence:** the stars are the [HYG database](https://github.com/astronexus/HYG-Database), CC BY-SA 4.0. For a film another catalogue without share-alike should replace it.
 
-## One light for each man
+## The ring at Cannae
 
-![Lights go out from the edge](evidence/men.jpg)
+![One man, the ring, the last man, the field](evidence/ring.jpg)
 
-- **In one sentence:** 48,200 lights, one for each of Livy's dead on the Roman side, go out from the edge inwards, first at the real pace.
-- **What holds:** the number (`cannae-dead-livy`; Polybius has about 70,000), the circle that shrinks from outside (`romans-circle-shrinks`), hours of killing as Goldsworthy's view (`goldsworthy-hours-of-killing`).
-- **Unproven:** six hours, one man to a square metre. Not all of them fell in the circle. It is a symbol, and a film must say so.
-- **New?** Partly. [The Fallen of World War II](https://openculture.com/2015/06/the-staggering-human-cost-of-world-war-ii-visualized-in-a-creative-new-animated-documentary.html) made the dead countable, and a film on the true size of Cannae exists. I found none at the real pace.
+- **In one sentence:** all 48,200 of Livy's dead stand there as men with shadows of their own; the ring closes, the sun sinks, and the light that began on one man ends on him.
+- **Why it changed:** the first version was [48,200 lights in the dark](evidence/men.jpg). It was a symbol laid beside the battle. This one is the battle's own picture: the script's line for `ende-kreis` asks for the ring from above, smaller each time the light changes, with growing shadows.
+- **What holds:** the number (`cannae-dead-livy`; Polybius has about 70,000, `cannae-dead-polybius`), the circle that shrinks as the outer ranks fall (`romans-circle-shrinks`), hours of killing as Goldsworthy's view (`goldsworthy-hours-of-killing`). The sun is reckoned for the place and 2 August 216 BC, itself Goldsworthy's date (`goldsworthy-cannae-2-august`): 68° high at noon, 3° at seven.
+- **Unproven:** six hours and a start at half past twelve; from both follow the two dead in a second. One man to a square metre. All die in the ring here, though some fell in flight. The last man is a symbol. The ground is invented, the side of the river is disputed (`goldsworthy-right-bank`), so the clip names no direction. The men around the ring are 17,000, which is not a claim about Hannibal's strength; his horse is left out.
+- **New?** Partly. [The Fallen of World War II](https://openculture.com/2015/06/the-staggering-human-cost-of-world-war-ii-visualized-in-a-creative-new-animated-documentary.html) made the dead countable, and a film on the true size of Cannae exists. I found none at the real pace, or with every man in the light of that day.
+- **Effort:** M, a guess: the studio's own men would have to stand 48,200 strong with long shadows. The clip has its own small renderer, and a film should not take it over.
 - **Licence:** all made by our code.
 
 ## How to make the clips again
@@ -49,7 +51,8 @@ Python needs `numpy scipy pillow tifffile imagecodecs numba`. TILES holds Copern
 cd scratch/lab
 python rain/flow.py TILES flow.npz && python noise.py rain VOICE.wav rain.wav && python rain/clip.py flow.npz rain.wav rain.mp4
 python stars/when.py TILES HYG && python stars/ground.py TILES land.npz && python noise.py stars VOICE.wav stars.wav && python stars/clip.py land.npz HYG stars.wav stars.mp4
-python noise.py men VOICE.wav men.wav && python men/clip.py men.wav men.mp4
+python noise.py men VOICE.wav men.wav && python men/clip.py men.wav men.mp4      # the first version
+python noise.py ring VOICE.wav ring.wav && python ring/clip.py ring.wav ring.mp4
 ```
 
 The tiles: rain N44 and N45 with E008 to E010; stars N44 E006 and E007, N45 E005 to E007. The finished clips lie in the lab project's files, `lab/2026-12-30/round-2/`.
