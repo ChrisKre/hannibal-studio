@@ -1,0 +1,1177 @@
+{
+  "script": "philipp-b",
+  "hash": "772a313ddba24f995126ed6fbe9b1bfe29e6c36af00b194692062d9effc95b44",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "auftakt-zelt",
+      "n": 1,
+      "text": "In einem römischen Lager in Apulien steht ein Fremder vor dem Prätor Valerius Laevinus.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [5]"
+    },
+    {
+      "beat": "auftakt-zelt",
+      "n": 2,
+      "text": "Er heißt Xenophanes, und römische Posten haben ihn mit seinen Begleitern aufgegriffen, als sie quer durch Italien nach Kampanien wollten.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [5]"
+    },
+    {
+      "beat": "auftakt-zelt",
+      "n": 3,
+      "text": "Er ist auf dem Weg zu Hannibal, denn sein König will sich mit ihm gegen Rom verbünden.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [4], [9]-[10]"
+    },
+    {
+      "beat": "auftakt-zelt",
+      "n": 4,
+      "text": "Davon darf der Prätor nichts erfahren.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [6]-[7], his lie"
+    },
+    {
+      "beat": "auftakt-luege",
+      "n": 1,
+      "text": "Doch Xenophanes bleibt ruhig.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [6]"
+    },
+    {
+      "beat": "auftakt-luege",
+      "n": 2,
+      "text": "König Philipp habe ihn geschickt, sagt er, um Freundschaft mit dem römischen Volk zu schließen, und er habe Aufträge für die Konsuln und den Senat.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [6]"
+    },
+    {
+      "beat": "auftakt-luege",
+      "n": 3,
+      "text": "Dem Prätor sind gerade die alten Verbündeten davongelaufen, und nun kommt der Gesandte eines so berühmten Königs und bietet ihm einen neuen an.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [7]"
+    },
+    {
+      "beat": "auftakt-luege",
+      "n": 4,
+      "text": "Er freut sich so sehr, dass er ihm glaubt.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [7]"
+    },
+    {
+      "beat": "auftakt-weg",
+      "n": 1,
+      "text": "Er behandelt die Feinde wie Gäste und gibt ihnen sogar Begleiter mit, die ihnen sorgfältig die Wege zeigen und erklären, welche Orte die Römer halten und welche der Feind.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [7]-[8]"
+    },
+    {
+      "beat": "auftakt-weg",
+      "n": 2,
+      "text": "So kommt Xenophanes durch alle römischen Posten nach Kampanien, und von dort geht er auf dem kürzesten Weg in Hannibals Lager.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [9]"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge zwölf: Ein König im Osten.",
+      "verdict": "supported",
+      "reason": "Title, Livy 23.33 [2]"
+    },
+    {
+      "beat": "koenig-warten",
+      "n": 1,
+      "text": "Dieser König ist Philipp von Makedonien, und nur das Ionische Meer trennt sein Reich von Italien.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [2]"
+    },
+    {
+      "beat": "koenig-warten",
+      "n": 2,
+      "text": "Als er hörte, dass Hannibal über die Alpen gekommen war, freute er sich über den Krieg zwischen Rom und Karthago.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [3]"
+    },
+    {
+      "beat": "koenig-warten",
+      "n": 3,
+      "text": "Er wusste aber nicht, wem er den Sieg wünschen sollte, weil noch offen war, wer von beiden stärker ist.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [3]"
+    },
+    {
+      "beat": "koenig-warten",
+      "n": 4,
+      "text": "Erst nach Hannibals drittem Sieg hat er sich entschieden.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [4]"
+    },
+    {
+      "beat": "koenig-ziel",
+      "n": 1,
+      "text": "Philipp will Rom nicht vernichten.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p256, limited war"
+    },
+    {
+      "beat": "koenig-ziel",
+      "n": 2,
+      "text": "Ihm geht es vor allem um Illyrien, die Küste auf seiner Seite des Meeres, denn dort sitzen Verbündete der Römer, und er will die Römer von dort vertreiben.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p256, Illyria and allies"
+    },
+    {
+      "beat": "koenig-ziel",
+      "n": 3,
+      "text": "Solange sie in Italien um ihr Leben kämpfen, ist die Gelegenheit günstig.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p256, Rome's vulnerability"
+    },
+    {
+      "beat": "koenig-hannibal",
+      "n": 1,
+      "text": "Auch für Hannibal ist dieses Bündnis viel wert.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p256, Hoyos c10.3"
+    },
+    {
+      "beat": "koenig-hannibal",
+      "n": 2,
+      "text": "Greift Philipp die Römer in Illyrien an, dann haben sie noch eine Front mehr, und das zu einer Zeit, in der sie ohnehin um ihr Überleben kämpfen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p256, another front"
+    },
+    {
+      "beat": "koenig-hannibal",
+      "n": 3,
+      "text": "Nach Cannae glauben offenbar auch Könige nicht mehr an Rom.",
+      "verdict": "supported",
+      "reason": "Hoyos c10.3, impression after Cannae"
+    },
+    {
+      "beat": "eid-schwur",
+      "n": 1,
+      "text": "Xenophanes und Hannibal beschwören das Bündnis, und die Karthager in Hannibals Heer schwören mit.",
+      "verdict": "supported",
+      "reason": "Polybius 7.9"
+    },
+    {
+      "beat": "eid-schwur",
+      "n": 2,
+      "text": "Sie rufen Zeus an, Hera und Apollon, die Sonne, den Mond und die Erde, die Flüsse und die Häfen und alle Götter, die über Karthago und über Makedonien herrschen.",
+      "verdict": "supported",
+      "reason": "Polybius 7.9"
+    },
+    {
+      "beat": "eid-schwur",
+      "n": 3,
+      "text": "Als Junge hat Hannibal geschworen, niemals ein Freund der Römer zu sein.",
+      "verdict": "supported",
+      "reason": "Polybius 3.11"
+    },
+    {
+      "beat": "eid-schwur",
+      "n": 4,
+      "text": "Nun schwört er, wessen Freund er sein will.",
+      "verdict": "supported",
+      "reason": "Polybius 7.9"
+    },
+    {
+      "beat": "eid-livius",
+      "n": 1,
+      "text": "Aber was haben die beiden mit Rom vor?",
+      "verdict": "supported",
+      "reason": "Question, claims nothing"
+    },
+    {
+      "beat": "eid-livius",
+      "n": 2,
+      "text": "Bei Livius soll die Stadt am Ende Hannibal und Karthago gehören.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [11]"
+    },
+    {
+      "beat": "eid-livius",
+      "n": 3,
+      "text": "Philipp kommt mit einer großen Flotte nach Italien, vielleicht mit zweihundert Schiffen, und hilft, Italien zu unterwerfen.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [10]"
+    },
+    {
+      "beat": "eid-livius",
+      "n": 4,
+      "text": "Danach soll es in Griechenland weitergehen, mit einem Krieg für den König.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [12]"
+    },
+    {
+      "beat": "eid-polybius",
+      "n": 1,
+      "text": "Polybius aber gibt den Text des Vertrages wieder, und darin steht etwas anderes.",
+      "verdict": "supported",
+      "reason": "Polybius 7.9, treaty text"
+    },
+    {
+      "beat": "eid-polybius",
+      "n": 2,
+      "text": "Dort kann Hannibal nach dem Sieg mit Rom Frieden schließen.",
+      "verdict": "supported",
+      "reason": "Polybius 7.9, clause 6"
+    },
+    {
+      "beat": "eid-polybius",
+      "n": 3,
+      "text": "Die Römer dürfen Philipp dann nicht angreifen und müssen eine Reihe von Orten auf seiner Seite des Meeres aufgeben.",
+      "verdict": "supported",
+      "reason": "Polybius 7.9 clause 6, Goldsworthy p256"
+    },
+    {
+      "beat": "eid-polybius",
+      "n": 4,
+      "text": "Und falls sie später doch wieder Krieg anfangen, helfen die beiden einander.",
+      "verdict": "supported",
+      "reason": "Polybius 7.9, clause 7"
+    },
+    {
+      "beat": "eid-spur",
+      "n": 1,
+      "text": "Wer so etwas unterschreibt, der rechnet damit, dass es Rom nach dem Krieg noch gibt und dass es noch kämpfen kann.",
+      "verdict": "supported",
+      "reason": "Hoyos c10.3, Polybius 7.9 (6)-(7)"
+    },
+    {
+      "beat": "eid-spur",
+      "n": 2,
+      "text": "Wahrscheinlich wollte Hannibal die Stadt also gar nicht zerstören, sondern klein halten, mit Verbündeten rings um sie herum.",
+      "verdict": "supported",
+      "reason": "Hoyos c10.3, marked as guess"
+    },
+    {
+      "beat": "meer-abfahrt",
+      "n": 1,
+      "text": "Noch gilt der Vertrag aber nicht ganz, denn der König muss ihn selbst bestätigen.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [2]"
+    },
+    {
+      "beat": "meer-abfahrt",
+      "n": 2,
+      "text": "Hannibal schickt deshalb drei eigene Gesandte mit.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [2]"
+    },
+    {
+      "beat": "meer-abfahrt",
+      "n": 3,
+      "text": "An der Küste beim Tempel der Juno liegt ein Schiff versteckt, und mit ihm fahren sie alle zusammen los.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [2]-[3]"
+    },
+    {
+      "beat": "meer-abfahrt",
+      "n": 4,
+      "text": "Als sie das offene Meer erreicht haben, werden sie von einer römischen Flotte entdeckt.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [3]"
+    },
+    {
+      "beat": "meer-jagd",
+      "n": 1,
+      "text": "Schnelle römische Boote nehmen die Verfolgung auf.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [4]"
+    },
+    {
+      "beat": "meer-jagd",
+      "n": 2,
+      "text": "Zuerst versuchen Philipps Leute zu fliehen, doch als sie merken, dass die anderen schneller sind, ergeben sie sich.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [4]"
+    },
+    {
+      "beat": "meer-jagd",
+      "n": 3,
+      "text": "Man bringt sie zum Befehlshaber der Flotte, und der will wissen, wer sie sind, woher sie kommen und wohin sie wollen.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [4]"
+    },
+    {
+      "beat": "meer-luege",
+      "n": 1,
+      "text": "Xenophanes versucht es noch einmal mit der Lüge, die schon einmal geholfen hat.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [5]"
+    },
+    {
+      "beat": "meer-luege",
+      "n": 2,
+      "text": "König Philipp habe ihn zu den Römern gesandt, und bis zum Prätor Laevinus sei er auch gekommen, nur durch Kampanien habe er es nicht geschafft, weil dort überall Feinde standen.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [5]"
+    },
+    {
+      "beat": "meer-luege",
+      "n": 3,
+      "text": "Ein Teil davon ist sogar wahr.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [5]-[8]"
+    },
+    {
+      "beat": "meer-kleider",
+      "n": 1,
+      "text": "Aber diesmal stehen Hannibals Gesandte neben ihm.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [2], [6]"
+    },
+    {
+      "beat": "meer-kleider",
+      "n": 2,
+      "text": "Ihre Kleidung und ihr Auftreten machen den Römer misstrauisch, und als er sie etwas fragt, verraten sie sich durch ihre Sprache.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [6]"
+    },
+    {
+      "beat": "meer-kleider",
+      "n": 3,
+      "text": "Nun nimmt man ihre Begleiter beiseite und jagt ihnen Angst ein.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [7]"
+    },
+    {
+      "beat": "meer-kleider",
+      "n": 4,
+      "text": "Und dann findet man einen Brief von Hannibal an Philipp und den Vertrag.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [7]"
+    },
+    {
+      "beat": "meer-rom",
+      "n": 1,
+      "text": "Alles soll so schnell wie möglich nach Rom.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [8]"
+    },
+    {
+      "beat": "meer-rom",
+      "n": 2,
+      "text": "Fünf der schnellsten Schiffe bringen die Gefangenen um fast ganz Italien herum, und jeder Gesandte sitzt auf einem anderen, damit sie sich nicht absprechen können.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [9], 23.38 [1]"
+    },
+    {
+      "beat": "meer-rom",
+      "n": 3,
+      "text": "Der König in Makedonien weiß von alledem nichts.",
+      "verdict": "supported",
+      "reason": "Livy 23.39 [1]-[2]"
+    },
+    {
+      "beat": "cumae-plan",
+      "n": 1,
+      "text": "Währenddessen geht in Kampanien der Kampf um die Küste weiter.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [2], 23.36 [6]"
+    },
+    {
+      "beat": "cumae-plan",
+      "n": 2,
+      "text": "Hannibal lagert auf einem Berg über Capua.",
+      "verdict": "supported",
+      "reason": "Livy 23.36 [1]"
+    },
+    {
+      "beat": "cumae-plan",
+      "n": 3,
+      "text": "Eine Stadt am Meer hätte er sehr gern, aber Neapel hat er nicht bekommen.",
+      "verdict": "supported",
+      "reason": "Livy 23.36 [6]"
+    },
+    {
+      "beat": "cumae-plan",
+      "n": 4,
+      "text": "Seine neuen Verbündeten, die Capuaner, haben es auf die Küstenstadt Cumae abgesehen, die zu Rom hält.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [2], 23.36 [4], [8]"
+    },
+    {
+      "beat": "cumae-plan",
+      "n": 5,
+      "text": "Überreden lässt sie sich nicht.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [2]"
+    },
+    {
+      "beat": "cumae-plan",
+      "n": 6,
+      "text": "Also denken sich die Capuaner eine Falle aus.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [2]-[4]"
+    },
+    {
+      "beat": "cumae-einladung",
+      "n": 1,
+      "text": "In der Nähe von Cumae feiern die Capuaner ein Opferfest, zu dem ihr ganzer Rat zusammenkommt.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [3], [12]"
+    },
+    {
+      "beat": "cumae-einladung",
+      "n": 2,
+      "text": "Dazu laden sie den ganzen Rat der Stadt ein, um über eine gemeinsame Zukunft zu sprechen.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [3]"
+    },
+    {
+      "beat": "cumae-einladung",
+      "n": 3,
+      "text": "Vor den Römern und den Karthagern müsse sich niemand fürchten, sagen sie, denn ihre eigenen Soldaten werden das Fest beschützen.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [4]"
+    },
+    {
+      "beat": "cumae-einladung",
+      "n": 4,
+      "text": "In Wahrheit liegen vierzehntausend Bewaffnete in der Nähe versteckt.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [13]"
+    },
+    {
+      "beat": "cumae-verrat",
+      "n": 1,
+      "text": "Die Ratsherren von Cumae ahnen die Falle, aber sie sagen nicht ab.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [4]"
+    },
+    {
+      "beat": "cumae-verrat",
+      "n": 2,
+      "text": "So merken die Capuaner nicht, dass man sie durchschaut hat.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [4]"
+    },
+    {
+      "beat": "cumae-verrat",
+      "n": 3,
+      "text": "Sie berichten alles dem römischen Konsul, der bei Liternum sein Lager hat.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [5], [10]-[11]"
+    },
+    {
+      "beat": "cumae-verrat",
+      "n": 4,
+      "text": "Er heißt Tiberius Sempronius Gracchus.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [5], [10]"
+    },
+    {
+      "beat": "gracchus-sklaven",
+      "n": 1,
+      "text": "Gracchus führt ein ungewöhnliches Heer.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [6]-[9]"
+    },
+    {
+      "beat": "gracchus-sklaven",
+      "n": 2,
+      "text": "Viele seiner Soldaten sind Rekruten, und die meisten von ihnen waren vor kurzem noch Sklaven, die sich nach Cannae freiwillig gemeldet haben.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [6], 22.57 [11]"
+    },
+    {
+      "beat": "gracchus-sklaven",
+      "n": 3,
+      "text": "Immer wieder lässt er sie üben, den Feldzeichen zu folgen und in der Schlacht ihren Platz zu finden.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [6]"
+    },
+    {
+      "beat": "gracchus-sklaven",
+      "n": 4,
+      "text": "Und er verbietet allen, einem anderen seine Herkunft vorzuwerfen.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [7]"
+    },
+    {
+      "beat": "gracchus-sklaven",
+      "n": 5,
+      "text": "Bald ist fast vergessen, wer von ihnen früher ein Sklave war und wer nicht.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [9]"
+    },
+    {
+      "beat": "gracchus-nacht",
+      "n": 1,
+      "text": "Das Fest wird in der Nacht gefeiert, und darauf baut Gracchus seinen Plan.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [15]-[16]"
+    },
+    {
+      "beat": "gracchus-nacht",
+      "n": 2,
+      "text": "Er zieht vorher nach Cumae, das nur drei Meilen vom Festplatz entfernt liegt, und stellt Wachen an die Tore, damit niemand etwas verraten kann.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [12], [16]"
+    },
+    {
+      "beat": "gracchus-nacht",
+      "n": 3,
+      "text": "Am Nachmittag schickt er seine Soldaten schlafen, und als es dunkel ist, führt er sie schweigend hinaus.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [16]-[18]"
+    },
+    {
+      "beat": "gracchus-angriff",
+      "n": 1,
+      "text": "Um Mitternacht stehen sie vor dem Lager der Capuaner.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [18]"
+    },
+    {
+      "beat": "gracchus-angriff",
+      "n": 2,
+      "text": "Deren Anführer hat sich mehr um das Opfer und um seine Falle gekümmert als um Wall und Wachen.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [14]"
+    },
+    {
+      "beat": "gracchus-angriff",
+      "n": 3,
+      "text": "Durch alle Tore zugleich dringen die Römer ein.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [18]"
+    },
+    {
+      "beat": "gracchus-angriff",
+      "n": 4,
+      "text": "Manche Capuaner überraschen sie im Schlaf, andere kommen gerade ohne Waffen vom Fest zurück.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [18]"
+    },
+    {
+      "beat": "gracchus-angriff",
+      "n": 5,
+      "text": "Mehr als zweitausend sterben, und ihr Anführer ist unter ihnen.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [19]"
+    },
+    {
+      "beat": "gracchus-zurueck",
+      "n": 1,
+      "text": "Gracchus verliert keine hundert Mann.",
+      "verdict": "supported",
+      "reason": "Livy 23.36 [1]"
+    },
+    {
+      "beat": "gracchus-zurueck",
+      "n": 2,
+      "text": "Er zieht sich sofort nach Cumae zurück, weil er Hannibal fürchtet, und er hat recht damit.",
+      "verdict": "supported",
+      "reason": "Livy 23.36 [1]-[2]"
+    },
+    {
+      "beat": "gracchus-zurueck",
+      "n": 3,
+      "text": "Als Hannibal von dem Unglück hört, eilt er mit seinen Truppen herbei, denn er erwartet ein Heer von Rekruten und Sklaven, das übermütig die Beute zusammenträgt.",
+      "verdict": "supported",
+      "reason": "Livy 23.36 [2]-[3]"
+    },
+    {
+      "beat": "gracchus-zurueck",
+      "n": 4,
+      "text": "Er findet nur noch die Toten.",
+      "verdict": "supported",
+      "reason": "Livy 23.36 [4]"
+    },
+    {
+      "beat": "turm-hannibal",
+      "n": 1,
+      "text": "Am nächsten Tag kommt er mit allem zurück, was man für eine Belagerung braucht.",
+      "verdict": "supported",
+      "reason": "Livy 23.36 [7]"
+    },
+    {
+      "beat": "turm-hannibal",
+      "n": 2,
+      "text": "Wenn er schon Neapel nicht hat, dann will er wenigstens Cumae.",
+      "verdict": "supported",
+      "reason": "Livy 23.36 [6]"
+    },
+    {
+      "beat": "turm-hannibal",
+      "n": 3,
+      "text": "Gracchus vertraut seinen neuen Soldaten noch nicht ganz, aber er lässt die Stadt nicht im Stich, die ihn um Schutz bittet.",
+      "verdict": "supported",
+      "reason": "Livy 23.36 [2], [8]"
+    },
+    {
+      "beat": "turm-hannibal",
+      "n": 4,
+      "text": "Hilfe bekommt er nicht.",
+      "verdict": "supported",
+      "reason": "Livy 23.36 [9], 23.37 [1]"
+    },
+    {
+      "beat": "turm-hannibal",
+      "n": 5,
+      "text": "Der zweite Konsul ist Fabius, und er steht mit seinem Heer hinter dem Fluss Volturnus und wagt nicht, ihn zu überschreiten, weil die Vorzeichen schlecht sind.",
+      "verdict": "supported",
+      "reason": "Livy 23.36 [9]-[10]"
+    },
+    {
+      "beat": "turm-bau",
+      "n": 1,
+      "text": "Hannibal lässt einen riesigen hölzernen Turm an die Stadt heranschieben.",
+      "verdict": "supported",
+      "reason": "Livy 23.37 [2]"
+    },
+    {
+      "beat": "turm-bau",
+      "n": 2,
+      "text": "Gracchus antwortet mit einem eigenen Turm, und weil er ihn oben auf die hohe Mauer baut, überragt er den Turm der Angreifer.",
+      "verdict": "supported",
+      "reason": "Livy 23.37 [2]"
+    },
+    {
+      "beat": "turm-bau",
+      "n": 3,
+      "text": "Von dort werfen die Verteidiger Steine und Speere, doch Hannibals Turm kommt trotzdem immer näher, bis er direkt an der Mauer steht.",
+      "verdict": "supported",
+      "reason": "Livy 23.37 [3]-[4]"
+    },
+    {
+      "beat": "turm-feuer",
+      "n": 1,
+      "text": "Jetzt schleudern die Römer auf einmal so viele brennende Fackeln hinüber, wie sie nur können, und der Turm brennt.",
+      "verdict": "supported",
+      "reason": "Livy 23.37 [4]-[5]"
+    },
+    {
+      "beat": "turm-feuer",
+      "n": 2,
+      "text": "Die Männer darin stürzen sich in ihrer Angst hinunter.",
+      "verdict": "supported",
+      "reason": "Livy 23.37 [5]"
+    },
+    {
+      "beat": "turm-feuer",
+      "n": 3,
+      "text": "Im selben Augenblick öffnen sich zwei Tore, und die Soldaten, die gestern noch Rekruten waren, treiben Hannibals Leute bis in ihr Lager zurück.",
+      "verdict": "supported",
+      "reason": "Livy 23.37 [5], 23.35 [6]"
+    },
+    {
+      "beat": "turm-abzug",
+      "n": 1,
+      "text": "Etwa tausenddreihundert Karthager fallen, denn mit einem Ausfall hatte keiner von ihnen gerechnet.",
+      "verdict": "supported",
+      "reason": "Livy 23.37 [6]"
+    },
+    {
+      "beat": "turm-abzug",
+      "n": 2,
+      "text": "Am Tag darauf stellt Hannibal sein Heer zur Schlacht auf und hofft, dass der Erfolg den Konsul leichtsinnig macht.",
+      "verdict": "supported",
+      "reason": "Livy 23.37 [8]-[9]"
+    },
+    {
+      "beat": "turm-abzug",
+      "n": 3,
+      "text": "Aber Gracchus bleibt hinter der Mauer.",
+      "verdict": "supported",
+      "reason": "Livy 23.37 [9]"
+    },
+    {
+      "beat": "turm-abzug",
+      "n": 4,
+      "text": "Da zieht Hannibal ab, und einen Hafen hat er immer noch nicht.",
+      "verdict": "supported",
+      "reason": "Livy 23.37 [9], 23.36 [6]"
+    },
+    {
+      "beat": "brief-schiffe",
+      "n": 1,
+      "text": "In diesen Tagen segeln fünf Schiffe an Cumae vorbei.",
+      "verdict": "supported",
+      "reason": "Livy 23.38 [1]-[2], 23.37 [10]"
+    },
+    {
+      "beat": "brief-schiffe",
+      "n": 2,
+      "text": "Vom Ufer aus kann niemand erkennen, ob es Freunde sind oder Feinde, und Gracchus schickt ihnen eigene Schiffe entgegen.",
+      "verdict": "supported",
+      "reason": "Livy 23.38 [2]"
+    },
+    {
+      "beat": "brief-schiffe",
+      "n": 3,
+      "text": "Es sind die fünf mit den gefangenen Gesandten.",
+      "verdict": "supported",
+      "reason": "Livy 23.38 [1], [3]"
+    },
+    {
+      "beat": "brief-schiffe",
+      "n": 4,
+      "text": "So hält auf einmal der Konsul, der eben erst Hannibal abgewehrt hat, dessen Brief an König Philipp in der Hand.",
+      "verdict": "supported",
+      "reason": "Livy 23.38 [3]-[4], 23.37 [5]"
+    },
+    {
+      "beat": "brief-senat",
+      "n": 1,
+      "text": "Er liest alles, versiegelt es wieder und schickt es nach Rom.",
+      "verdict": "supported",
+      "reason": "Livy 23.38 [4]"
+    },
+    {
+      "beat": "brief-senat",
+      "n": 2,
+      "text": "Im Senat ist die Sorge groß.",
+      "verdict": "supported",
+      "reason": "Livy 23.38 [5]"
+    },
+    {
+      "beat": "brief-senat",
+      "n": 3,
+      "text": "Den Krieg gegen Karthago hält die Stadt schon kaum aus, und nun droht noch einer gegen Makedonien.",
+      "verdict": "supported",
+      "reason": "Livy 23.38 [5]"
+    },
+    {
+      "beat": "brief-senat",
+      "n": 4,
+      "text": "Aber die Senatoren verlieren den Mut nicht.",
+      "verdict": "supported",
+      "reason": "Livy 23.38 [6]"
+    },
+    {
+      "beat": "brief-senat",
+      "n": 5,
+      "text": "Sofort beraten sie, wie sie den Krieg zu Philipp tragen können, bevor er ihn nach Italien bringt.",
+      "verdict": "supported",
+      "reason": "Livy 23.38 [6]"
+    },
+    {
+      "beat": "brief-flotte",
+      "n": 1,
+      "text": "Im Herbst 215 vor Christus übernimmt Laevinus den Schutz der Küste, derselbe Mann, der den Gesandten so freundlich den Weg gezeigt hatte.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p256, Livy 23.33 [7]-[8]"
+    },
+    {
+      "beat": "brief-flotte",
+      "n": 2,
+      "text": "Fünfundfünfzig Schiffe sollen die Küste bewachen und herausfinden, was der König vorhat.",
+      "verdict": "supported",
+      "reason": "Livy 23.38 [9]"
+    },
+    {
+      "beat": "brief-flotte",
+      "n": 3,
+      "text": "Bestätigt sich der Verdacht, dann soll er mit ihnen übersetzen und Philipp in seinem eigenen Reich festhalten.",
+      "verdict": "supported",
+      "reason": "Livy 23.38 [10]-[11]"
+    },
+    {
+      "beat": "brief-koenig",
+      "n": 1,
+      "text": "Philipp erfährt von alledem erst, als eines der Schiffe auf der Fahrt entkommt und zu ihm zurückkehrt.",
+      "verdict": "supported",
+      "reason": "Livy 23.39 [1]"
+    },
+    {
+      "beat": "brief-koenig",
+      "n": 2,
+      "text": "Seine Gesandten sind in römischer Hand, und was sie mit Hannibal vereinbart haben, weiß er nicht.",
+      "verdict": "supported",
+      "reason": "Livy 23.39 [1]-[2]"
+    },
+    {
+      "beat": "brief-koenig",
+      "n": 3,
+      "text": "Er muss neue schicken.",
+      "verdict": "supported",
+      "reason": "Livy 23.39 [2]"
+    },
+    {
+      "beat": "brief-koenig",
+      "n": 4,
+      "text": "Diesmal kommen sie hin und auch wieder zurück, doch inzwischen ist der Sommer vorbei.",
+      "verdict": "supported",
+      "reason": "Livy 23.39 [3]-[4]"
+    },
+    {
+      "beat": "brief-koenig",
+      "n": 5,
+      "text": "So lange hat ein einziges gefangenes Schiff den Krieg im Osten aufgehalten.",
+      "verdict": "supported",
+      "reason": "Livy 23.39 [4]"
+    },
+    {
+      "beat": "hilfe-mago",
+      "n": 1,
+      "text": "Auch aus Karthago wartet Hannibal auf Hilfe.",
+      "verdict": "supported",
+      "reason": "Livy 23.32 [5]"
+    },
+    {
+      "beat": "hilfe-mago",
+      "n": 2,
+      "text": "Dort steht sein Bruder Mago bereit, mit zwölftausend Mann zu Fuß, fünfzehnhundert Reitern, zwanzig Elefanten und sehr viel Silber.",
+      "verdict": "supported",
+      "reason": "Livy 23.32 [5]"
+    },
+    {
+      "beat": "hilfe-mago",
+      "n": 3,
+      "text": "Sechzig Kriegsschiffe sollen ihn nach Italien bringen.",
+      "verdict": "supported",
+      "reason": "Livy 23.32 [5]"
+    },
+    {
+      "beat": "hilfe-mago",
+      "n": 4,
+      "text": "Doch bevor er ablegt, kommt eine Nachricht aus Spanien.",
+      "verdict": "supported",
+      "reason": "Livy 23.32 [5]-[6]"
+    },
+    {
+      "beat": "hilfe-mago",
+      "n": 5,
+      "text": "Dort steht es schlecht, und fast alle Völker laufen zu den Römern über.",
+      "verdict": "supported",
+      "reason": "Livy 23.32 [6]"
+    },
+    {
+      "beat": "hilfe-spanien",
+      "n": 1,
+      "text": "Italien muss jetzt warten.",
+      "verdict": "supported",
+      "reason": "Livy 23.32 [7], [11]"
+    },
+    {
+      "beat": "hilfe-spanien",
+      "n": 2,
+      "text": "Mago segelt mit seinem ganzen Heer nach Westen statt nach Norden.",
+      "verdict": "supported",
+      "reason": "Livy 23.32 [11]"
+    },
+    {
+      "beat": "hilfe-spanien",
+      "n": 3,
+      "text": "Hannibal bekommt nur ein einziges Mal größere Verstärkung aus der Heimat, wohl die viertausend Numidier und die vierzig Elefanten, die der Rat nach Cannae bewilligt hatte.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p226, Hoyos c10.4, Livy 23.13"
+    },
+    {
+      "beat": "hilfe-spanien",
+      "n": 4,
+      "text": "Seine Lücken muss er wahrscheinlich vor allem mit Männern aus Italien füllen.",
+      "verdict": "supported",
+      "reason": "Hoyos c10.4"
+    },
+    {
+      "beat": "hilfe-samniten",
+      "n": 1,
+      "text": "Seine neuen Verbündeten verlangen dafür Schutz.",
+      "verdict": "supported",
+      "reason": "Livy 23.42 [11], [13]"
+    },
+    {
+      "beat": "hilfe-samniten",
+      "n": 2,
+      "text": "Von Nola aus verwüstet Marcellus das Land der Samniten so gründlich, dass sie Gesandte zu Hannibal schicken.",
+      "verdict": "supported",
+      "reason": "Livy 23.41 [13]-[14], 23.42 [1]"
+    },
+    {
+      "beat": "hilfe-samniten",
+      "n": 3,
+      "text": "Man könnte glauben, sagen sie, Marcellus habe bei Cannae gesiegt und nicht er.",
+      "verdict": "supported",
+      "reason": "Livy 23.42 [5]"
+    },
+    {
+      "beat": "hilfe-samniten",
+      "n": 4,
+      "text": "Ihre jungen Männer könnten die Heimat verteidigen, aber die dienen alle in Hannibals Heer.",
+      "verdict": "supported",
+      "reason": "Livy 23.42 [11]"
+    },
+    {
+      "beat": "hilfe-nola",
+      "n": 1,
+      "text": "Hannibal zieht noch einmal vor Nola, und noch einmal kommt er nicht hinein, auch wenn umstritten ist, ob Marcellus ihn dabei wirklich geschlagen hat.",
+      "verdict": "supported",
+      "reason": "Livy 23.45-46, Hoyos c11.1"
+    },
+    {
+      "beat": "hilfe-nola",
+      "n": 2,
+      "text": "Zwei Tage danach verlassen ihn zweihundertzweiundsiebzig Reiter aus Numidien und Spanien und gehen zu den Römern über.",
+      "verdict": "supported",
+      "reason": "Livy 23.46 [6], counted inclusively"
+    },
+    {
+      "beat": "fluss-angriff",
+      "n": 1,
+      "text": "Im Jahr 214 schlägt Philipp endlich los.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [1], Goldsworthy p256"
+    },
+    {
+      "beat": "fluss-angriff",
+      "n": 2,
+      "text": "Er will die Römer aus Illyrien vertreiben, und dort halten Städte an der Küste zu ihnen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p256, Livy 24.40 [4]"
+    },
+    {
+      "beat": "fluss-angriff",
+      "n": 3,
+      "text": "Mit hundertzwanzig kleinen Schiffen fährt er zuerst einen Fluss hinauf gegen Apollonia.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [2]"
+    },
+    {
+      "beat": "fluss-angriff",
+      "n": 4,
+      "text": "Als das zu lange dauert, überfällt er bei Nacht das schwach befestigte Orikon und nimmt es ein.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [3]"
+    },
+    {
+      "beat": "fluss-angriff",
+      "n": 5,
+      "text": "Laevinus fährt sofort mit seiner Flotte hinüber und holt die Stadt zurück.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [5]-[6]"
+    },
+    {
+      "beat": "fluss-stadt",
+      "n": 1,
+      "text": "Nun bitten auch die Belagerten in Apollonia um Hilfe.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [7]"
+    },
+    {
+      "beat": "fluss-stadt",
+      "n": 2,
+      "text": "Zweitausend ausgewählte Männer setzt Laevinus an der Flussmündung an Land.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [8]-[9]"
+    },
+    {
+      "beat": "fluss-stadt",
+      "n": 3,
+      "text": "Weit weg vom Fluss marschieren sie auf einem Weg, den Philipps Leute nicht bewachen, und in der Nacht gelangen sie in die Stadt, ohne dass ein einziger Feind es bemerkt.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [9]"
+    },
+    {
+      "beat": "fluss-ruhe",
+      "n": 1,
+      "text": "Einen Tag lang bleiben sie still.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [10]"
+    },
+    {
+      "beat": "fluss-ruhe",
+      "n": 2,
+      "text": "Ihr Befehlshaber mustert die jungen Männer und die Waffen der Stadt, und seine Späher sehen sich das Lager des Königs an.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [10]"
+    },
+    {
+      "beat": "fluss-ruhe",
+      "n": 3,
+      "text": "Philipp ahnt nicht, dass die Römer da sind.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [9]-[11]"
+    },
+    {
+      "beat": "fluss-lager",
+      "n": 1,
+      "text": "In der nächsten Nacht verlassen sie lautlos die Stadt.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [10]-[11]"
+    },
+    {
+      "beat": "fluss-lager",
+      "n": 2,
+      "text": "Das Lager steht offen, und kaum jemand passt auf.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [11]"
+    },
+    {
+      "beat": "fluss-lager",
+      "n": 3,
+      "text": "Tausend Männer sind schon hinter dem Wall, bevor irgendjemand sie bemerkt, und hätten sie nicht angefangen zu töten, so heißt es, dann wären sie bis zum Zelt des Königs gekommen.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [11]"
+    },
+    {
+      "beat": "fluss-lager",
+      "n": 4,
+      "text": "Erst als am Tor die Ersten sterben, wacht das Lager auf.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [12]"
+    },
+    {
+      "beat": "fluss-koenig",
+      "n": 1,
+      "text": "Dann bricht Panik aus.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [12]"
+    },
+    {
+      "beat": "fluss-koenig",
+      "n": 2,
+      "text": "Niemand greift zur Waffe, und auch der König rennt so, wie er aus dem Schlaf gefahren ist, fast nackt durch die Nacht zum Fluss und zu seinen Schiffen.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [12]-[13]"
+    },
+    {
+      "beat": "fluss-koenig",
+      "n": 3,
+      "text": "Hinter ihm drängt die Menge nach.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [13]"
+    },
+    {
+      "beat": "fluss-koenig",
+      "n": 4,
+      "text": "Fast dreitausend seiner Männer werden getötet oder gefangen.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [14]"
+    },
+    {
+      "beat": "fluss-feuer",
+      "n": 1,
+      "text": "Auf den Schiffen ist er in Sicherheit, aber er kommt mit ihnen nicht mehr weg, denn Laevinus sperrt mit seiner Flotte die Mündung.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [13], [16]"
+    },
+    {
+      "beat": "fluss-feuer",
+      "n": 2,
+      "text": "Eine Schlacht traut Philipp sich nicht zu, weder auf dem Wasser noch an Land.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [17]"
+    },
+    {
+      "beat": "fluss-feuer",
+      "n": 3,
+      "text": "Er lässt die Schiffe ans Ufer ziehen und verbrennen.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [17]"
+    },
+    {
+      "beat": "fluss-feuer",
+      "n": 4,
+      "text": "Dann geht er mit einem Heer, das zum großen Teil keine Waffen mehr hat, zu Fuß nach Hause.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [17]"
+    },
+    {
+      "beat": "fluss-bilanz",
+      "n": 1,
+      "text": "Vielleicht war der römische Erfolg kleiner, als Livius ihn schildert, aber Philipps Angriff ist gescheitert.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p257"
+    },
+    {
+      "beat": "fluss-bilanz",
+      "n": 2,
+      "text": "Laevinus bleibt mit seiner Flotte an der Küste.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [17], Goldsworthy p257"
+    },
+    {
+      "beat": "fluss-bilanz",
+      "n": 3,
+      "text": "Hannibal hat den König nie um Hilfe gebeten, und so bleibt der große Vertrag ohne Folgen.",
+      "verdict": "supported",
+      "reason": "Hoyos c10.3"
+    },
+    {
+      "beat": "fluss-bilanz",
+      "n": 4,
+      "text": "Makedonien wird in späteren Jahren trotzdem teuer dafür bezahlen.",
+      "verdict": "supported",
+      "reason": "Hoyos c10.3"
+    },
+    {
+      "beat": "hieron-treue",
+      "n": 1,
+      "text": "Währenddessen ändert sich noch an einem anderen Ort alles für Rom.",
+      "verdict": "supported",
+      "reason": "Livy 24.4 [1]"
+    },
+    {
+      "beat": "hieron-treue",
+      "n": 2,
+      "text": "Auf Sizilien, in Syrakus, liegt König Hieron im Sterben.",
+      "verdict": "supported",
+      "reason": "Livy 24.4 [4]-[5]"
+    },
+    {
+      "beat": "hieron-treue",
+      "n": 3,
+      "text": "Er ist fast neunzig Jahre alt, und fünfzig Jahre lang hat er zu Rom gehalten.",
+      "verdict": "supported",
+      "reason": "Livy 24.4 [4]-[5]"
+    },
+    {
+      "beat": "hieron-treue",
+      "n": 4,
+      "text": "Nach der Niederlage am Trasimenischen See schickte er Getreide, Bogenschützen und eine goldene Siegesgöttin.",
+      "verdict": "supported",
+      "reason": "Livy 22.37 [2], [5]-[8]"
+    },
+    {
+      "beat": "hieron-enkel",
+      "n": 1,
+      "text": "Auf dem Sterbebett bittet er die Vormünder seines Enkels, dieses Bündnis nicht zu brechen.",
+      "verdict": "supported",
+      "reason": "Livy 24.4 [5]"
+    },
+    {
+      "beat": "hieron-enkel",
+      "n": 2,
+      "text": "Dann stirbt er, und der neue König wird dem Volk gezeigt.",
+      "verdict": "supported",
+      "reason": "Livy 24.4 [6]"
+    },
+    {
+      "beat": "hieron-enkel",
+      "n": 3,
+      "text": "Er ist ungefähr fünfzehn Jahre alt.",
+      "verdict": "supported",
+      "reason": "Livy 24.4 [6]"
+    },
+    {
+      "beat": "hieron-enkel",
+      "n": 4,
+      "text": "Ein paar bestellte Leute jubeln, und alle anderen haben Angst, als hätten sie ihren Vater verloren.",
+      "verdict": "supported",
+      "reason": "Livy 24.4 [6]-[7]"
+    },
+    {
+      "beat": "hieron-enkel",
+      "n": 5,
+      "text": "Er heißt Hieronymus.",
+      "verdict": "supported",
+      "reason": "Livy 24.4 [1]"
+    },
+    {
+      "beat": "hieron-enkel",
+      "n": 6,
+      "text": "Schon bald schickt er Gesandte zu Hannibal, und mit ihnen kommen zwei Brüder zurück, die in Hannibals Heer gedient haben.",
+      "verdict": "supported",
+      "reason": "Polybius 7.2, Livy 24.6 [2]"
+    }
+  ]
+}
