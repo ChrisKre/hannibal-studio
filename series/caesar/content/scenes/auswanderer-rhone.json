@@ -104,12 +104,6 @@
       "assume": "No source gives an hour."
     }
   ],
-  "troops": [
-    {
-      "at": "bruecke-bitte",
-      "look": "men"
-    }
-  ],
   "rivers": [
     {
       "id": "rhone",
