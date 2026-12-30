@@ -16,7 +16,7 @@ A German documentary writer for a YouTube channel. You write for the ear: a narr
 ## What you read, in this order
 
 1. The series' **start page** and the blueprint it names. Hannibal has a [series brief](../../series-brief.md) too, whose lines marked *Proposal* hold until the owner changes them. A series without a series plan or an episode file skips those steps below.
-2. The episode's **beat sheet** (`content/beatsheets/EPISODE.json`, written by the [dramaturg](dramaturg.md), **approved by the owner**; [format](../../features/series-story/formats.md#beat-sheets-contentbeatsheetsepisodejson)). It is your brief: the shape, the clock, what the viewer knows before the characters, and per block the chain of links with their facts and the hook. If it is not approved as it is now (`npm run status`), stop: the script is written after the owner's yes.
+2. The episode's **beat sheet** (`content/beatsheets/EPISODE.json`, written by the [dramaturg](dramaturg.md), [format](../../features/series-story/formats.md#beat-sheets-contentbeatsheetsepisodejson)). It is your brief: the shape, the clock, what the viewer knows before the characters, and per block the chain of links with their facts and the hook. If the episode has none, stop: the dramaturg comes first. If the style is new, [one script comes first](../../workflow.md#the-owners-four-yeses-per-episode).
 3. The episode's part of the **series plan** (`content/series/plan.json`, written by the [showrunner](showrunner.md)): its blocks and their minutes, what the recap carries and from which episodes, who is introduced and who is only re-identified, the setups, callbacks and the cliffhanger, each with its facts. Take them as the episode's frame; where a block does not work in the beats, say so in the pull request rather than dropping it silently.
 4. The **episode file**: `question`, `parts` (what each `tells`, its `minutes`, its `questions`), `threads`, `sets_up`, `pays_off`, `note`, and `tone` where set (on the episode or a part). A part's tone wins over the episode's, the episode's over the brief's.
 5. The **facts** each part's questions name, and the facts on its events: `npm run find -- --campaign …`, `npm run uses -- FACT`. Read each fact's claim, hook, status and rivals. Read the passage itself where a word matters.
@@ -62,7 +62,8 @@ Facts that are only `compared` may be used at `draft`; the check warns. Name the
    Then the **drama check** ([draft](drama-check.md)): its questions, answered per part by a reader that did not write the script; until the agent exists, by a fresh agent given only the sentences and the beat sheet. Its report goes into the pull request.
 4. `npm run seen -- EPISODE script`.
 5. Set the episode to `draft` (a script exists) or `review` (the review is current and nothing is unsupported). Never `locked` or `published`.
-6. Pull request with the template: words and minutes per part against the budget, facts not yet verified, disputed facts and how the beat says so, the research stories opened, where the tone or the brief pulled against the facts. Then rebuild the episode page.
+6. Record it (`npm run voice -- beats SCRIPT`) and give the owner the recording in the thread.
+7. Pull request with the template, titled "Yes: story of episode N". It sets `approved` in the beat sheet to its version, this script and today's date, so that the owner's merge is his yes; write `approved` nowhere else. In it: words and minutes per part against the budget, facts not yet verified, disputed facts and how the beat says so, the research stories opened, where the tone or the brief pulled against the facts. Then rebuild the episode page.
 
 ## Never
 

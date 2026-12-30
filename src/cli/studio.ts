@@ -36,7 +36,7 @@ import { voice } from "../voice/command.ts";
 import { planText, proposals } from "../check/proposals.ts";
 import { episodeEventFacts, factsWithoutEvent, readUnlinked, staleness, staleText } from "../check/outline.ts";
 import { openSeriesComments, readSeriesPlan, SERIES_PLAN, type SeriesPlan } from "../check/series.ts";
-import { readBeatSheet, sheetState, type BeatSheet } from "../check/beatsheet.ts";
+import { readBeatSheet, storyState, type BeatSheet } from "../check/beatsheet.ts";
 
 
 function report(issues: Issue[]): number {
@@ -127,8 +127,8 @@ function status(): number {
       const e = p.read<Episode>("episodes", id)!;
       const n = `Episode ${e.number} (${e.title})`;
       const sheet = sheetOf(id);
-      const state = sheetState(sheet);
-      if (state === "waiting" || state === "changed") waiting.push(`${n}: the story, beat sheet version ${sheet!.version} (content/beatsheets/${id}.json)`);
+      const state = storyState(sheet, e.script);
+      if (state === "waiting" || state === "changed") waiting.push(`${n}: the story, ${e.script ? `script ${e.script} with ` : ""}beat sheet version ${sheet!.version}`);
       const brief = typeof e.brief === "string" ? p.read<{ version?: number; approved?: { version: number } | null }>("briefs", e.brief) : undefined;
       if (brief && brief.approved?.version !== brief.version) waiting.push(`${n}: the storyboard, version ${brief.version ?? "?"} (Episode pages, Storyboard tab)`);
       const { next, needs } = episodeNeeds(p, e);
@@ -144,8 +144,8 @@ function status(): number {
       const open = comments.get(id) ?? 0;
       console.log(`       series plan: ${plan?.episodes?.[id]?.blocks?.length ? "yes" : "none"}${open ? `; ${open} series comment${open === 1 ? "" : "s"} of the owner open` : ""}`);
       const sheet = sheetOf(id);
-      const state = sheetState(sheet);
-      if (sheet) console.log(`       beat sheet: version ${sheet.version}, ${state === "approved" ? "approved" : state === "changed" ? `changed since you approved version ${sheet.approved!.version}` : "waits for the owner's yes"}`);
+      const state = storyState(sheet, e.script);
+      if (sheet) console.log(`       story: beat sheet version ${sheet.version}, ${state === "approved" ? "approved" : state === "changed" ? `changed since you said yes to version ${sheet.approved!.version}` : state === "planned" ? "no script yet" : `its script ${e.script} waits for the owner's yes`}`);
       for (const st of staleness(p, e)) console.log(`       stale: ${staleText(st)}`);
     }
   }

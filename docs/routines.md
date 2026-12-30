@@ -77,7 +77,7 @@ New facts never rewrite the story silently: this run turns every episode that ne
 2. `npm run proposals`. If it lists nothing, stop without a pull request.
 3. For each episode it lists, by kind:
    - **outline**: read each new fact and its passage (`npm run find`, `npm run uses`). Update `events` (add an event that the episode now tells, or that `proposals` lists as told by no episode, where the episode's span holds it) and `gaps` (take off or narrow a gap the facts now fill; add one the facts open). Nothing else in the file: a split, a merge, a new question, title, order or part is written in the pull request as a suggestion for the owner, not into the file. Then `npm run seen -- ID outline`.
-   - **script** (`draft` or `review`): write no beat. How an episode is told is decided in its beat sheet, which the owner has approved ([workflow](workflow.md)); a sentence added at night would go round his yes. Say in the pull request which new facts touch which block of the sheet (or, without a sheet, which part), what each would change (a stronger link, a new turn, a claim that no longer holds), and leave the script's `seen` as it is: the Dramaturg run takes it from there. A script sentence that a new fact contradicts is named first, as a `lane:script` issue.
+   - **script** (`draft` or `review`): write no beat. How an episode is told is decided in its beat sheet, which the owner has said yes to or will ([workflow](workflow.md)); a sentence added at night would go round his yes. Say in the pull request which new facts touch which block of the sheet (or, without a sheet, which part), what each would change (a stronger link, a new turn, a claim that no longer holds), and leave the script's `seen` as it is: the Dramaturg run takes it from there. A script sentence that a new fact contradicts is named first, as a `lane:script` issue.
    - **correction** (`locked`, `published`): change nothing. Open one issue per episode labelled `needs-owner` with the correction warnings, unless one is open.
    - Check each change against the [series brief](series-brief.md) and the channel's focus on battles and strategy; say in the pull request where one pulls against it.
 4. **At most two pull requests a night**, from `main`: `routine/propose-DATE` with the changes that may merge themselves (outline-only, loose episodes), and `routine/propose-owner-DATE` with everything that waits for the owner (firm episodes). Never mix them, so the first is not held up by the second. Each lists every episode it touches and what changed, with the facts behind it.
@@ -119,22 +119,22 @@ Hard rules, besides AGENTS.md: write only `content/series/plan.json` (and issues
 Decided by the owner on 17 Dec 2026 ([decisions](decisions.md)). Switched on 22 Dec 2026: Saturdays 07:23 Berlin, after the Showrunner. It needs `HANNIBAL_LIBRARY`, which it sets like Read, to read a passage where an order or a cause matters. Role: [dramaturg](design/roles/dramaturg.md); format: [content](features/series-story/formats.md#beat-sheets-contentbeatsheetsepisodejson).
 
 1. Read [AGENTS.md](../AGENTS.md), [workflow](workflow.md), the [series brief](series-brief.md), [storytelling](storytelling.md) and the role.
-2. **Stop** if a Story pull request (a title starting "Yes: story") is still open: the owner gets one at a time.
+2. **Stop** if a pull request from an earlier Dramaturg run (`routine/story-*`) is still open.
 3. Pick **one** piece of work, in this order:
    - the owner's open comments on a beat sheet: a new version that answers them;
    - an approved sheet that new facts touch (the Propose pull requests of the week name them): a new version, only if a fact makes a link stronger, wrong or newly possible, and never for an episode that is `locked` or `published`;
    - the first episode by number, from the one in production (`content/production.json`) to **two after it**, that has a series plan and no sheet for all of its parts.
    If there is nothing, stop without a pull request.
 4. Write the sheet, in German, as the role says. A fact it needs and does not find becomes a `lane:research` story, and the sheet does without it.
-5. `npm run check` and `npm test` must pass. Branch `routine/story-EPISODE-vN`; a pull request titled "Yes: story of episode N, beat sheet version V", labelled `routine` and `owner-review`, whose body holds **the whole sheet as readable text** (shape, stakes, clock, each block's chain and hook), what changed since the last version, and what does not fit the parts' minutes. The pull request sets `approved` to this version, so that merging it is the owner's yes. Never write `approved` anywhere else, and never merge.
+5. `npm run check` and `npm test` must pass. Branch `routine/story-EPISODE-vN`; a pull request titled "Beat sheet of episode N, version V", labelled `routine`, whose body holds **the whole sheet as readable text** (shape, stakes, clock, each block's chain and hook), what changed since the last version, and what does not fit the parts' minutes. Never write `approved` and never merge: the sheet merges itself, and the owner's yes comes with the script ([workflow](workflow.md#the-owners-four-yeses-per-episode)). A sheet he has said yes to waits for him.
 
 Hard rules, besides AGENTS.md: write only `content/beatsheets/` and issues; one sheet per run.
 
-## Writer: when a story is approved (defined, not switched on)
+## Writer: when a beat sheet has no script (defined, not switched on)
 
-Proposed to the owner on 17 Dec 2026, not switched on: the script written by hand from the first sheet (episode 4, Rhône half, [#359](https://github.com/ChrisKre/hannibal-studio/issues/359)) is "ok, not perfect yet" (owner, 22 Dec), so it waits until that script is refined. Until then scripts are written in a thread. Planned as a step after the Dramaturg run: an approved sheet without a script written from it. Role: [screenwriter](design/roles/script.md).
+Proposed to the owner on 17 Dec 2026, not switched on: the script written by hand from the first sheet (episode 4, Rhône half, [#359](https://github.com/ChrisKre/hannibal-studio/issues/359)) is "ok, not perfect yet" (owner, 22 Dec), so it waits until that script is refined. Until then scripts are written in a thread. Planned as a step after the Dramaturg run: a sheet without a script written from it. Role: [screenwriter](design/roles/script.md).
 
-1. **Stop** if a Writer pull request is still open, or no approved sheet lacks its script.
+1. **Stop** if a Writer pull request is still open, or no sheet lacks its script.
 2. Write the script from the sheet; a fresh `fact-checker` agent, then the [drama check](design/roles/drama-check.md) by a fresh reader. One revision on their findings, then the `fact-checker` again. An unsupported sentence comes out.
 3. A pull request labelled `routine` and `owner-review`: the text as it is spoken, words per part against the minutes, both reports, what was changed because of them.
 

@@ -38,12 +38,12 @@ The showrunner's plan for the series as one story ([#232](https://github.com/Chr
 
 ## Beat sheets: `content/beatsheets/EPISODE.json`
 
-How one episode is told, decided before its script is written (owner, 17 Dec 2026, [decisions](../../decisions.md); [role](../../design/roles/dramaturg.md); the owner's first yes, [workflow](../../workflow.md)). One file per episode, named as the episode; **the dramaturg is its one writer**. It holds no spoken sentence and no claim of its own: every link names the facts it rests on.
+How one episode is told, decided before its script is written (owner, 17 Dec 2026, [decisions](../../decisions.md); [role](../../design/roles/dramaturg.md); the owner says yes to it together with its script, [workflow](../../workflow.md#the-owners-four-yeses-per-episode)). One file per episode, named as the episode; **the dramaturg is its one writer**. It holds no spoken sentence and no claim of its own: every link names the facts it rests on.
 
 ```json
 {
   "episode": "ueber-die-alpen", "version": 1, "date": "2026-12-17", "language": "de", "covers": "…",
-  "approved": { "version": 1, "at": "2026-12-18" },
+  "approved": { "version": 1, "script": "rhone-a", "at": "2026-12-30" },
   "archetype": "countdown", "why": "…", "stakes": "…",
   "clock": { "what": "…", "facts": ["scipio-lands-at-massalia"] },
   "viewer_knows": [{ "what": "…", "facts": ["scipio-thinks-hannibal-far"], "until": "rom-ist-da" }],
@@ -67,16 +67,16 @@ How one episode is told, decided before its script is written (owner, 17 Dec 202
 - **`viewer_knows`**: what the viewer is shown before the people in the story know it, and the block where that ends.
 - **`disputed`**: how a disagreement between sources is told in the block. A disputed fact is always told as disputed ([evidence](../../evidence.md)); `how` says in which form.
 - **`hook`**: what the block ends on: the next danger, or an open question.
-- **`version`** rises with every change the owner has seen. **`approved`** is set only in the pull request the owner merges ("Yes: story of episode N"); it names the version he said yes to. The size rule makes every change in `content/beatsheets/` big.
+- **`version`** rises with every change the owner has seen. **`approved`** is set only in the pull request the owner merges ("Yes: story of episode N"); it names the version he said yes to and the `script` he heard with it. Without `script` the yes is from before 30 December 2026 and holds for the sheet. The size rule makes a sheet that has a yes, or gets one, big; any other merges itself.
 - A block's `id` is stable: the owner's comments attach to it. The title card has no block.
 
 **`npm run check` judges it** (`src/check/beatsheet.ts`):
 
 | Error | Warning |
 |---|---|
-| The file's episode does not exist, or the file names another; an archetype or link not in the list; a part, fact or arc that does not exist; a link without `what`, or with neither `facts` nor `without_fact`; a second `start` in a block; a block id used twice; `viewer_knows` until a block that is not there; `approved` naming a version that does not exist | A block with no `but` and no `therefore` (a protocol); a block without a hook; a disputed fact in a block whose `disputed` does not name it and say how; a `countdown` without a clock; the same archetype as the episode before; an episode with a script whose sheet is not approved as it is now |
+| The file's episode does not exist, or the file names another; an archetype or link not in the list; a part, fact or arc that does not exist; a link without `what`, or with neither `facts` nor `without_fact`; a second `start` in a block; a block id used twice; `viewer_knows` until a block that is not there; `approved` naming a version that does not exist | A block with no `but` and no `therefore` (a protocol); a block without a hook; a disputed fact in a block whose `disputed` does not name it and say how; a `countdown` without a clock; the same archetype as the episode before; a story the owner said yes to whose sheet has a new version, or whose episode names another script |
 
-`npm run status` lists under "Waiting for your yes" every sheet that is new or changed since the owner's yes.
+`npm run status` lists under "Waiting for your yes" every script whose story has no yes yet, or changed since.
 
 ## Scripts: `content/scripts/ID.json`
 

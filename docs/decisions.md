@@ -33,6 +33,8 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 ## From a book to a film
 
 - **The owner says yes four times per episode: Story, Storyboard, Film, Release.** A yes is always the merge of a pull request whose title starts with "Yes:". A comment is never a yes. The steps: [workflow](workflow.md). [17 Dec][17a]
+- **The Story is one yes for the beat sheet and the script together, after he has heard the script.** A beat sheet alone does not wait for him. [30 Dec][30yes]
+- **A new style starts with one script;** no second one is written in it before he has said yes to the first. [30 Dec][30yes]
 - A beat sheet comes before the script. The dramaturg writes it, the screenwriter turns it into German. The showrunner looks after the whole series and writes no beats. [17 Dec][17a] [8 Dec][8g]
 - New facts never change a story silently. Only an outline's events and gaps may change without the owner, and the episode in production and the next three are firm. [7 Dec][7c] [17 Dec][17b]
 - An episode's status is `outline`, `draft`, `review`, `locked` or `published`. `review` comes with the owner's yes to the Film; the last two are his. [7 Dec][7b] [26 Dec][26f]
@@ -226,6 +228,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 [25b]: decisions/2026-12.md#25-december-2026-the-map-is-seen-from-high-above
 [25a]: decisions/2026-12.md#25-december-2026-what-the-scene-editor-is-for
 [22a]: decisions/2026-12.md#22-december-2026-the-script-from-the-beat-sheet-is-good-enough-to-go-on
+[30yes]: decisions/2026-12.md#30-december-2026-1627-one-yes-for-beat-sheet-and-script
 [17b]: decisions/2026-12.md#17-december-2026-the-routines-follow-the-new-steps
 [17a]: decisions/2026-12.md#17-december-2026-a-beat-sheet-before-the-script-and-four-yeses-per-episode
 [16a]: decisions/2026-12.md#16-december-2026-the-intro-sting
