@@ -1,0 +1,14 @@
+{
+  "claim": "Walbank says Polybius put the deaths of Philopoemen, Hannibal and Scipio side by side to raise the glory of the Greek general Philopoemen to a level with the two others",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p239"
+    }
+  ],
+  "hook": "Why does Polybius let three great generals die together?",
+  "status": "compared",
+  "compared": {
+    "hash": "0469c839bc85c05e1b1b50d81800f9fbcf87a73eb870d3fe0019c885dd85beac"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius says Masinissa took the open country of the rich coast called Emporia, but could not take its towns; both sides sent embassy after embassy to Rome, and the Senate always decided against Carthage, not because of the right but because it served Rome, so that Carthage lost the towns and the land and had to pay five hundred talents besides",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-32-2",
+      "words": "the district which they call Emporia"
+    },
+    {
+      "source": "polybius-shuckburgh-32-2",
+      "words": "He quickly possessed himself of the open part of the country"
+    },
+    {
+      "source": "polybius-shuckburgh-32-2",
+      "words": "he was unable to get possession of the towns"
+    },
+    {
+      "source": "polybius-shuckburgh-32-2",
+      "words": "it always happened that the Carthaginians got the worst of it in the judgment of the Romans, not on the merits of the case, but because the judges were convinced that such a decision was in their interests"
+    },
+    {
+      "source": "polybius-shuckburgh-32-2",
+      "words": "they not only lost the cities and territory, but had to pay besides five hundred talents"
+    }
+  ],
+  "hook": "Rome judges, and Carthage always loses",
+  "status": "compared",
+  "compared": {
+    "hash": "32b7962cee87d67ba6e6a04b1cadb12b12d69cb1c6c87e57202c01ff1dbe64d3"
+  }
+}

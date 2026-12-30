@@ -11,7 +11,7 @@ import { pageText, stripBrowser } from "../src/library/ocr.ts";
 import { cleanPage, quality, runningHeads, writePages } from "../src/library/pages.ts";
 import { type BookInfo, register } from "../src/library/register.ts";
 import { splitFigures } from "../src/library/figures.ts";
-import type { Layout } from "../src/library/pdf.ts";
+import { joinWords, type Layout, type Line } from "../src/library/pdf.ts";
 import { makePdf, makeScanPdf, type Placed } from "./pdf-maker.ts";
 
 const made: string[] = [];
@@ -202,6 +202,22 @@ test("a plan's labels, its caption and a table's cells leave the passage for fig
 test("a page with no text column to measure keeps all its lines", () => {
   const page: Layout = { width: 595, height: 842, lines: ["Fictia", "Nemo"].map((t, i) => ({ text: `${t}\n`, words: [{ str: t, x0: 100 + i * 50, x1: 130 + i * 50, y: 500 - i * 30, size: 6 }] })) };
   assert.deepEqual(splitFigures(page), { text: "Fictia\nNemo\n", figure: "" });
+});
+
+test("a text layer that ends a line after every word gets its lines back; other pages stay as they are", () => {
+  // Every word its own line, baselines a little off as in a scan; a label far below stands alone.
+  const word = (str: string, x: number, y: number): Line => ({ text: `${str}\n`, words: [{ str, x0: x, x1: x + 5 * str.length, y, size: 10 }] });
+  const lines: Line[] = [];
+  for (let r = 0; r < 10; r++) [["Nemo", 50], ["crossed", 75], ["the", 115], ["ford", 135]].forEach(([w, x], i) => lines.push(word(w as string, x as number, 700 - 12 * r + (i % 2))));
+  lines.push(word("Fictia", 50, 400));
+  const joined = joinWords(lines);
+  assert.deepEqual(joined.map((l) => l.text), [...Array(10).fill("Nemo crossed the ford\n"), "Fictia\n"]);
+  assert.equal(joined[0].words.length, 4);
+  // A page of whole lines, and a map with a few labels, come back untouched.
+  const whole = Array.from({ length: 50 }, (_, r): Line => ({ text: "Nemo crossed the ford\n", words: [{ str: "Nemo crossed the ford", x0: 50, x1: 200, y: 700 - 12 * r, size: 10 }] }));
+  assert.equal(joinWords(whole), whole);
+  const labels = [word("Nemo", 50, 700), word("Fictia", 90, 700)];
+  assert.equal(joinWords(labels), labels);
 });
 
 test("a year before BC or a day before its month is not a note number, nor the end of a thousand", () => {

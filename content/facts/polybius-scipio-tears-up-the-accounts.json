@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says that when someone in the Senate asked for an account of the money from King Antiochus, Scipio had his brother bring the book, tore it up before everybody and asked how they could want to know about three thousand talents and not by whose doing fifteen thousand came into the treasury",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-23-14",
+      "words": "he bade his brother bring it"
+    },
+    {
+      "source": "polybius-shuckburgh-23-14",
+      "words": "tearing it to pieces in the sight of everybody"
+    },
+    {
+      "source": "polybius-shuckburgh-23-14",
+      "words": "How they could ask for the items of the expenditure of these three thousand talents, and yet no longer ask for an account of how and by whose agency the fifteen thousand talents which they received from Antiochus came into the treasury"
+    }
+  ],
+  "hook": "Scipio tears up his account book before the Senate",
+  "status": "compared",
+  "compared": {
+    "hash": "2326346852100b6a6ce9e8dec7c8af0d6fe9793cbd7f4a9d6ae18b17cc11dc34"
+  }
+}

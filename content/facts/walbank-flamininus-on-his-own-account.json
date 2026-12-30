@@ -1,0 +1,14 @@
+{
+  "claim": "Walbank says that Livy takes Hannibal's destruction for the main purpose of Flamininus's embassy to Prusias, but that Plutarch and Appian think Flamininus brought it about on his own account and give the embassy another purpose",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p189"
+    }
+  ],
+  "hook": "Did Rome send Flamininus for Hannibal, or was it his own idea?",
+  "status": "compared",
+  "compared": {
+    "hash": "3b7966f2c2dd4400fee6a6b77e1c8597ff96e37f80416d2332c36d0dd7190d30"
+  }
+}

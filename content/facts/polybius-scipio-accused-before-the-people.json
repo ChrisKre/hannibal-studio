@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says that when someone brought Scipio to trial before the people and accused him bitterly, Scipio only answered that it did not become the Roman people to listen to charges against the man to whom his accusers owed it that they could speak at all; the people went away and left the accuser alone",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-23-14",
+      "words": "produced many bitter accusations against him, he came forward and said nothing but that It ill-became the Roman people to listen to accusations against P. Cornelius Scipio, to whom his accusers owed it that they had the power of speech at all"
+    },
+    {
+      "source": "polybius-shuckburgh-23-14",
+      "words": "At this the populace dispersed, and quitting the assembly, left the accuser alone"
+    }
+  ],
+  "hook": "Rome's victor stands accused, and answers in one sentence",
+  "status": "compared",
+  "compared": {
+    "hash": "d151a3d755dfa0f709703ab21c9ecf623cd0c7a07b36717c49fd3c94a9461a9a"
+  }
+}

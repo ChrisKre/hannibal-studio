@@ -2,7 +2,8 @@
   "readable": {
     "goldsworthy-punic-wars-2000": "#26",
     "hoyos-hannibals-dynasty-2003": "#86",
-    "hoyos-mastering-the-west-2015": "#87"
+    "hoyos-mastering-the-west-2015": "#87",
+    "walbank-polybius-3-1979": "#552"
   },
   "entries": [
     {
@@ -685,6 +686,14 @@
       "campaign": "hannibal",
       "video": "Episodes 28-30",
       "why": "Zama, the peace and Hannibal after it"
+    },
+    {
+      "tier": "background",
+      "document": "walbank-polybius-3-1979",
+      "passages": "p758-p788",
+      "campaign": "hannibal",
+      "video": "Episodes 1-29",
+      "why": "Walbank's additions to his notes on Polybius 1-16: newer views on the oath, the Ebro treaty, Saguntum, the Alps, Cannae and Zama. The owner approved the book on 30 Dec 2026"
     }
   ]
 }

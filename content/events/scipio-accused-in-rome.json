@@ -1,0 +1,23 @@
+{
+  "title": "Scipio is accused in Rome and leaves the city",
+  "facts": [
+    "polybius-scipio-tears-up-the-accounts",
+    "walbank-what-the-scipio-accounts-were-about",
+    "polybius-scipio-accused-before-the-people",
+    "walbank-scipio-left-rome-after-the-trial",
+    "walbank-no-zama-day-in-court"
+  ],
+  "who": [
+    "scipio-africanus"
+  ],
+  "when": {
+    "date": {
+      "from": "187",
+      "to": "183",
+      "sure": "guessed"
+    }
+  },
+  "before": [
+    "hannibal-dies"
+  ]
+}
