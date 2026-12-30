@@ -144,6 +144,13 @@
           ]
         }
       ],
+      "disputed": {
+        "facts": [
+          "polybius-rome-fears-a-bridge-to-italy",
+          "hoyos-neither-side-wanted-the-first-war"
+        ],
+        "how": "Warum Rom nach Messana ging: erst Polybius mit der Furcht vor der Brücke, dann in einem Satz Hoyos mit der Hoffnung auf Beute."
+      },
       "hook": {
         "what": "Unbesiegt geht er. Aber seinen Soldaten schuldet Karthago den Sold",
         "facts": [
@@ -436,9 +443,11 @@
           "hamilcars-death-disputed",
           "hoyos-hamilcar-drowns-saving-his-sons",
           "livy-hamilcar-would-have-gone-to-italy",
-          "hoyos-no-barcid-war-plan"
+          "hoyos-no-barcid-war-plan",
+          "polybius-hamilcar-dies-fighting",
+          "polybius-hamilcar-crosses-with-his-son"
         ],
-        "how": "Der Tod wird erst ganz erzählt, wie Diodor ihn hat, dann in einem Satz, wie Polybius ihn hat. Beim Kriegsplan steht Livius gegen Hoyos."
+        "how": "Der Tod wird erst ganz erzählt, wie Diodor ihn hat, dann in einem Satz, wie Polybius ihn hat. Beim Kriegsplan steht Livius gegen Hoyos. Ob Hannibal schon als Kind mitkam oder erst später, stellt der Block \"die-linie\" gegenüber."
       },
       "hook": {
         "what": "Der Junge hat keinen Vater mehr. Was wird aus seinem Schwur?",
@@ -492,7 +501,8 @@
       "disputed": {
         "facts": [
           "ebro-treaty-polybius",
-          "hoyos-hamilcar-drowns-saving-his-sons"
+          "hoyos-hamilcar-drowns-saving-his-sons",
+          "livy-hanno-against-the-young-hannibal"
         ],
         "how": "Wo Hannibal war: Bei Diodor flieht er mit in Spanien, bei Livius sitzt er noch in Karthago; der Erzähler sagt den Wechsel offen. Beim Vertrag: Nur der Teil, in dem Polybius und Livius sich einig sind: der Ebro als Grenze. Ob der Vertrag Sagunt schützt, ist das Rätsel von Folge 2."
       },
@@ -547,6 +557,13 @@
           ]
         }
       ],
+      "disputed": {
+        "facts": [
+          "hasdrubals-murder-told-two-ways",
+          "livy-hasdrubal-murdered"
+        ],
+        "how": "Ein Satz für jeden: Livius erzählt den Mord vor aller Augen, Polybius nachts im eigenen Haus."
+      },
       "hook": {
         "what": "Cliffhanger: Der Junge vom Altar steht vor der Stadt, die Rom beschützt. Wird Rom kommen?",
         "without_fact": "question"

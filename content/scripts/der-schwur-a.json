@@ -42,15 +42,17 @@
     },
     {
       "id": "berg-bruecke",
-      "text": "Angefangen hat dieser Krieg lange vor ihm, mit einer Stadt in Not. Sie heißt Messana und liegt auf Sizilien, und sie ruft gleich zwei Mächte um Hilfe: Karthago und Rom. Karthago herrscht schon über Libyen, über Teile Spaniens und fast ganz Sizilien. In Rom sehen sie das und erschrecken. Wer Messana hat, der hat eine Brücke nach Italien. Also schickt Rom ein Heer hinüber. Es soll einer einzigen Stadt helfen. Daraus werden vierundzwanzig Jahre Krieg.",
+      "text": "Angefangen hat dieser Krieg lange vor ihm, mit einer Stadt in Not. Sie heißt Messana und liegt auf Sizilien, und sie ruft gleich zwei Mächte um Hilfe: Karthago und Rom. Karthago herrscht schon über Libyen, über Teile Spaniens und über fast das ganze übrige Sizilien. In Rom sehen sie das und erschrecken. Wer Messana hat, der hat eine Brücke nach Italien. So erklärt es Polybius. Der Historiker Dexter Hoyos glaubt eher, dass Rom sich gegen das starke Syrakus stellen wollte und auf leichte Beute hoffte. Jedenfalls schickt es ein Heer hinüber. Es soll einer einzigen Stadt helfen. Daraus werden vierundzwanzig Jahre Krieg.",
       "see": "Carthage's lands light up round the western sea; a call goes out from Messana to both cities; a Roman army crosses the strait",
       "facts": [
         "polybius-mamertines-call-for-two-helpers",
         "polybius-rome-fears-a-bridge-to-italy",
         "polybius-people-vote-for-messana",
         "polybius-seven-hundred-ships-lost",
-        "polybius-hamilcar-on-the-mountain"
-      ]
+        "polybius-hamilcar-on-the-mountain",
+        "hoyos-neither-side-wanted-the-first-war"
+      ],
+      "says_disputed": true
     },
     {
       "id": "berg-schiffe",
@@ -403,7 +405,8 @@
         "livy-hasdrubal-murdered",
         "army-elects-hannibal",
         "livy-hanno-against-the-young-hannibal"
-      ]
+      ],
+      "says_disputed": true
     },
     {
       "id": "feldherr-stadt",

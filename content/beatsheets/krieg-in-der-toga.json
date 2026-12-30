@@ -72,6 +72,12 @@
           ]
         }
       ],
+      "disputed": {
+        "facts": [
+          "livy-five-old-envoys"
+        ],
+        "how": "Umstritten ist nur, wer die Gesandten anführte. Das Skript sagt \"fünf ältere Männer\" und nennt keinen Namen."
+      },
       "hook": {
         "what": "Wir nehmen ihn an! Der Krieg ist da, aber noch weiß keiner, wo",
         "facts": [

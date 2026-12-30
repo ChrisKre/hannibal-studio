@@ -284,7 +284,8 @@
         "goldsworthy-why-rome-was-slow",
         "hoyos-senate-deadlocked",
         "hoyos-rome-missed-a-chance"
-      ]
+      ],
+      "says_disputed": true
     },
     {
       "id": "kleiner-maharbal",

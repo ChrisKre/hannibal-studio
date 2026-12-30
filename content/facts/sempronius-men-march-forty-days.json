@@ -1,0 +1,25 @@
+{
+  "claim": "Polybius says the other consul had his legionaries swear to appear at Ariminum by a fixed day; they had marched for forty days without a break from Lilybaeum, he joined Scipio at the Trebia, camped beside him and prepared for battle",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-61",
+      "words": "administer an oath to the men of the legions that they would all appear at a fixed day at Ariminum by bedtime"
+    },
+    {
+      "source": "polybius-shuckburgh-3-68",
+      "words": "forty days’ continuous march between Ariminum and Lilybaeum"
+    },
+    {
+      "source": "polybius-shuckburgh-3-68",
+      "words": "he went on with all preparations for a battle"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Forty days on foot from Lilybaeum to Ariminum",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "25a7fde41102907fa116daead9b8bfa6ce8a34b2b05b3c986d7fd775c8451deb"
+  }
+}

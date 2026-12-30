@@ -1,0 +1,253 @@
+{
+  "script": "ticinus-a",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats ticinus-a, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/ticinus-a/ (outside git).",
+  "beats": [
+    {
+      "id": "staub-junge",
+      "text": "Ein junger Mann ist zum ersten Mal im Krieg. Achtzehn Jahre ist er alt. Vor ihm kämpfen Reiter gegen Reiter, und mittendrin steckt sein Vater. Der Vater ist schwer verwundet. Zwei oder drei Mann sind noch bei ihm, und ringsum nur Feinde.",
+      "spoken": "Ein junger Mann ist zum ersten Mal im Krieg. Achtzehn Jahre ist er alt. Vor ihm kämpfen Reiter gegen Reiter, und mittendrin steckt sein Vater. Der Vater ist schwer verwundet. Zwei oder drei Mann sind noch bei ihm, und ringsum nur Feinde.",
+      "seconds": 12.474
+    },
+    {
+      "id": "staub-befehl",
+      "text": "Wir holen ihn da raus, ruft der Junge seinen Reitern zu. Es sind ausgesuchte Leute. Der Vater hat sie ihm mitgegeben, zu seinem Schutz. Aber sie sehen, wie viele Feinde da vorne sind. Und keiner reitet los.",
+      "spoken": "Wir holen ihn da raus, ruft der Junge seinen Reitern zu. Es sind ausgesuchte Leute. Der Vater hat sie ihm mitgegeben, zu seinem Schutz. Aber sie sehen, wie viele Feinde da vorne sind. Und keiner reitet los.",
+      "seconds": 10.635
+    },
+    {
+      "id": "titel",
+      "text": "Folge fünf: Der erste Kampf in Italien.",
+      "spoken": "Folge fünf: Der erste Kampf in Italien.",
+      "seconds": 2.599
+    },
+    {
+      "id": "tiere-lager",
+      "text": "Was ist da passiert? Fangen wir am Fuß der Alpen an. Hannibal hat sein Heer über die Berge gebracht. Aber was da unten ankommt, sieht fast aus wie wilde Tiere. Die Männer haben gehungert, sie sind völlig erschöpft, und viele haben sich selbst schon aufgegeben. Hannibal lässt sie erst einmal ausruhen, sie und die Pferde.",
+      "spoken": "Was ist da passiert? Fangen wir am Fuß der Alpen an. Hannibal hat sein Heer über die Berge gebracht. Aber was da unten ankommt, sieht fast aus wie wilde Tiere. Die Männer haben gehungert, sie sind völlig erschöpft, und viele haben sich selbst schon aufgegeben. Hannibal lässt sie erst einmal ausruhen, sie und die Pferde.",
+      "seconds": 15.649
+    },
+    {
+      "id": "tiere-zahl",
+      "text": "Zähl noch einmal mit. Durch die Pyrenäen hat er fünfzigtausend Mann zu Fuß geführt. Jetzt sind es zwanzigtausend, dazu sechstausend Reiter. Manche Schreiber nennen später viel größere Zahlen. Aber diese hier hat Hannibal selbst in eine Säule schreiben lassen.",
+      "spoken": "Zähl noch einmal mit. Durch die Pyrenäen hat er fünfzigtausend Mann zu Fuß geführt. Jetzt sind es zwanzigtausend, dazu sechstausend Reiter. Manche Schreiber nennen später viel größere Zahlen. Aber diese hier hat Hannibal selbst in eine Säule schreiben lassen.",
+      "seconds": 13.802
+    },
+    {
+      "id": "tiere-tauriner",
+      "text": "Mit so wenigen Männern braucht er Freunde. Und er braucht etwas zu essen. Am Fuß der Berge leben die Tauriner. Er bietet ihnen ein Bündnis an, aber sie trauen ihm nicht. Sie sagen Nein. Drei Tage belagert er ihre wichtigste Stadt, dann nimmt er sie ein. Wer gegen ihn war, wird getötet. Und alle Nachbarn ringsum ergeben sich ihm vor Angst.",
+      "spoken": "Mit so wenigen Männern braucht er Freunde. Und er braucht etwas zu essen. Am Fuß der Berge leben die Tauriner. Er bietet ihnen ein Bündnis an, aber sie trauen ihm nicht. Sie sagen Nein. Drei Tage belagert er ihre wichtigste Stadt, dann nimmt er sie ein. Wer gegen ihn war, wird getötet. Und alle Nachbarn ringsum ergeben sich ihm vor Angst.",
+      "seconds": 17.717
+    },
+    {
+      "id": "tiere-kelten",
+      "text": "Weiter hinten in der Ebene leben Kelten, die sich ihm anschließen wollen. Das hatten sie von Anfang an vor. Nur kommen sie nicht durch. Zwischen ihnen und Hannibal steht schon ein römisches Heer.",
+      "spoken": "Weiter hinten in der Ebene leben Kelten, die sich ihm anschließen wollen. Das hatten sie von Anfang an vor. Nur kommen sie nicht durch. Zwischen ihnen und Hannibal steht schon ein römisches Heer.",
+      "seconds": 9.222
+    },
+    {
+      "id": "staunen-hannibal",
+      "text": "Es ist das Heer von Publius Scipio. Aber den Konsul hat Hannibal doch gerade erst an der Rhone zurückgelassen! Er glaubt es nicht. Von Massilia nach Italien ist es weit, und die Fahrt ist schwer. Doch die Meldungen hören nicht auf. Scipio hat den Po schon überquert, und er ist ganz in der Nähe.",
+      "spoken": "Es ist das Heer von Publius Scipio. Aber den Konsul hat Hannibal doch gerade erst an der Rhone zurückgelassen! Er glaubt es nicht. Von Massilia nach Italien ist es weit, und die Fahrt ist schwer. Doch die Meldungen hören nicht auf. Scipio hat den Po schon überquert, und er ist ganz in der Nähe.",
+      "seconds": 14.091
+    },
+    {
+      "id": "staunen-scipio",
+      "text": "Scipio staunt genauso. Er hat geglaubt, dass Hannibal umkommt, wenn er sich in die Alpen wagt. Und jetzt ist der Mann nicht nur am Leben. Er belagert schon Städte in Italien.",
+      "spoken": "Scipio staunt genauso. Er hat geglaubt, dass Hannibal umkommt, wenn er sich in die Alpen wagt. Und jetzt ist der Mann nicht nur am Leben. Er belagert schon Städte in Italien.",
+      "seconds": 8.882
+    },
+    {
+      "id": "staunen-rom",
+      "text": "In Rom erschrecken sie. Einen Konsul haben sie nach Spanien geschickt und den anderen nach Sizilien. Von dort aus sollte er Afrika angreifen. Und nun ist der Krieg hier. In aller Eile rufen sie den zweiten Konsul zurück. Aber der steht mit seinem Heer auf Sizilien, jenseits des Meeres. Bis er kommt, muss Scipio allein zurechtkommen.",
+      "spoken": "In Rom erschrecken sie. Einen Konsul haben sie nach Spanien geschickt und den anderen nach Sizilien. Von dort aus sollte er Afrika angreifen. Und nun ist der Krieg hier. In aller Eile rufen sie den zweiten Konsul zurück. Aber der steht mit seinem Heer auf Sizilien, jenseits des Meeres. Bis er kommt, muss Scipio allein zurechtkommen.",
+      "seconds": 17.319
+    },
+    {
+      "id": "ketten-ring",
+      "text": "Die beiden Heere sind jetzt nah beieinander. Hannibal ruft seine Männer zusammen, aber er redet nicht. Er lässt junge Gefangene in die Mitte führen, in schweren Ketten. Sie wollten ihn in den Alpen aufhalten. Er hat sie hungern und schlagen lassen, mit Absicht, für diesen Auftritt. Vor ihnen liegen prächtige Waffen, und daneben stehen Pferde.",
+      "spoken": "Die beiden Heere sind jetzt nah beieinander. Hannibal ruft seine Männer zusammen, aber er redet nicht. Er lässt junge Gefangene in die Mitte führen, in schweren Ketten. Sie wollten ihn in den Alpen aufhalten. Er hat sie hungern und schlagen lassen, mit Absicht, für diesen Auftritt. Vor ihnen liegen prächtige Waffen, und daneben stehen Pferde.",
+      "seconds": 17.246
+    },
+    {
+      "id": "ketten-frage",
+      "text": "Dann fragt er sie, wer von ihnen kämpfen will. Mann gegen Mann, bis einer tot ist. Dem Sieger gehören ein Pferd und die Waffen. Der Verlierer ist sein Elend los. Und jetzt stell dir vor, du stehst da in Ketten. Was tust du?",
+      "spoken": "Dann fragt er sie, wer von ihnen kämpfen will. Mann gegen Mann, bis einer tot ist. Dem Sieger gehören ein Pferd und die Waffen. Der Verlierer ist sein Elend los. Und jetzt stell dir vor, du stehst da in Ketten. Was tust du?",
+      "seconds": 11.854
+    },
+    {
+      "id": "ketten-los",
+      "text": "Alle wollen kämpfen. Das Los muss entscheiden, und jeder betet, dass es ihn trifft. Die Ausgelosten jubeln. Den anderen ist alles andere als zum Jubeln. Und als es vorbei ist, preisen die Gefangenen den Sieger glücklich. Und den Toten genauso.",
+      "spoken": "Alle wollen kämpfen. Das Los muss entscheiden, und jeder betet, dass es ihn trifft. Die Ausgelosten jubeln. Den anderen ist alles andere als zum Jubeln. Und als es vorbei ist, preisen die Gefangenen den Sieger glücklich. Und den Toten genauso.",
+      "seconds": 13.423
+    },
+    {
+      "id": "ketten-rede",
+      "text": "Jetzt redet Hannibal. Was ihr gesehen habt, das seid ihr. Denkt an den langen Weg hierher, an die Feinde dazwischen und an die großen Flüsse. Keiner von euch kommt nach Hause, wenn er davonläuft. Ihr könnt siegen. Ihr könnt sterben. Oder ihr fallt den Römern lebend in die Hände.",
+      "spoken": "Jetzt redet Hannibal. Was ihr gesehen habt, das seid ihr. Denkt an den langen Weg hierher, an die Feinde dazwischen und an die großen Flüsse. Keiner von euch kommt nach Hause, wenn er davonläuft. Ihr könnt siegen. Ihr könnt sterben. Oder ihr fallt den Römern lebend in die Hände.",
+      "seconds": 13.332
+    },
+    {
+      "id": "lamm-lohn",
+      "text": "Und wer siegt, bekommt Land, wo immer er es haben will, in Italien, in Afrika oder in Spanien. Oder Silber, wenn ihm das lieber ist. Und die Sklaven, die mit ihren Herren gekommen sind, sollen frei sein.",
+      "spoken": "Und wer siegt, bekommt Land, wo immer er es haben will, in Italien, in Afrika oder in Spanien. Oder Silber, wenn ihm das lieber ist. Und die Sklaven, die mit ihren Herren gekommen sind, sollen frei sein.",
+      "seconds": 11.47
+    },
+    {
+      "id": "lamm-schwur",
+      "text": "Als Junge hat er am Altar geschworen, niemals ein Freund der Römer zu sein. Heute schwört er seinen eigenen Soldaten. In der linken Hand hält er ein Lamm und in der rechten einen Stein. Wenn ich mein Wort breche, sagt er, dann sollen die Götter mich erschlagen, so wie ich dieses Lamm. Und er schlägt zu.",
+      "spoken": "Als Junge hat er am Altar geschworen, niemals ein Freund der Römer zu sein. Heute schwört er seinen eigenen Soldaten. In der linken Hand hält er ein Lamm und in der rechten einen Stein. Wenn ich mein Wort breche, sagt er, dann sollen die Götter mich erschlagen, so wie ich dieses Lamm. Und er schlägt zu.",
+      "seconds": 15.087
+    },
+    {
+      "id": "schatten-rede",
+      "text": "Hannibal macht seinen Männern Mut. Scipio macht seinen Männern den Gegner klein. Sie kennen ihn noch nicht, denn sein eigenes Heer kämpft in Spanien. Ihr wollt wissen, gegen wen es geht?, sagt er. Das sind keine Männer, das sind die Schatten von Männern. Verhungert und erfroren, von den Felsen zerschlagen, mit zerbrochenen Waffen und lahmen Pferden. Eines fürchte ich am meisten. Am Ende heißt es noch, die Alpen hätten Hannibal besiegt.",
+      "spoken": "Hannibal macht seinen Männern Mut. Scipio macht seinen Männern den Gegner klein. Sie kennen ihn noch nicht, denn sein eigenes Heer kämpft in Spanien. Ihr wollt wissen, gegen wen es geht?, sagt er. Das sind keine Männer, das sind die Schatten von Männern. Verhungert und erfroren, von den Felsen zerschlagen, mit zerbrochenen Waffen und lahmen Pferden. Eines fürchte ich am meisten. Am Ende heißt es noch, die Alpen hätten Hannibal besiegt.",
+      "seconds": 22.369
+    },
+    {
+      "id": "schatten-wolf",
+      "text": "Doch seinen Männern ist nicht wohl. Ein Wolf ist ins Lager gekommen, hat jeden zerfleischt, der ihm in den Weg kam, und ist unverletzt entwischt. Und in dem Baum über dem Zelt des Feldherrn hängt auf einmal ein Bienenschwarm. Scipio lässt die Götter besänftigen. Dann reitet er los.",
+      "spoken": "Doch seinen Männern ist nicht wohl. Ein Wolf ist ins Lager gekommen, hat jeden zerfleischt, der ihm in den Weg kam, und ist unverletzt entwischt. Und in dem Baum über dem Zelt des Feldherrn hängt auf einmal ein Bienenschwarm. Scipio lässt die Götter besänftigen. Dann reitet er los.",
+      "seconds": 14.025
+    },
+    {
+      "id": "treffen-staub",
+      "text": "Er will sich Hannibals Heer nur aus der Nähe ansehen. Darum nimmt er bloß die Reiter mit und die leichten Speerwerfer. Aber Hannibal hat am selben Tag dieselbe Idee. Auch er ist mit seinen Reitern unterwegs. Zuerst sieht keiner den anderen. Dann sehen sie den Staub.",
+      "spoken": "Er will sich Hannibals Heer nur aus der Nähe ansehen. Darum nimmt er bloß die Reiter mit und die leichten Speerwerfer. Aber Hannibal hat am selben Tag dieselbe Idee. Auch er ist mit seinen Reitern unterwegs. Zuerst sieht keiner den anderen. Dann sehen sie den Staub.",
+      "seconds": 13.188
+    },
+    {
+      "id": "treffen-reihen",
+      "text": "Beide stellen sich sofort zum Kampf auf. Scipio schickt die Speerwerfer nach vorn und mit ihnen seine gallischen Reiter, und die übrigen Reiter kommen dahinter. Hannibal stellt die Reiter mit Zaumzeug in die Mitte. Und an beide Flügel stellt er die Numider.",
+      "spoken": "Beide stellen sich sofort zum Kampf auf. Scipio schickt die Speerwerfer nach vorn und mit ihnen seine gallischen Reiter, und die übrigen Reiter kommen dahinter. Hannibal stellt die Reiter mit Zaumzeug in die Mitte. Und an beide Flügel stellt er die Numider.",
+      "seconds": 12.742
+    },
+    {
+      "id": "treffen-stoss",
+      "text": "Sie haben es alle so eilig, dass die Speerwerfer keinen einzigen Speer loswerden. Von vorne rasen die Pferde heran, und sie haben Angst, unter die Hufe zu kommen. Also rennen sie, zwischen den eigenen Reitern hindurch, nach hinten. Und dann prallen die Reiter aufeinander.",
+      "spoken": "Sie haben es alle so eilig, dass die Speerwerfer keinen einzigen Speer loswerden. Von vorne rasen die Pferde heran, und sie haben Angst, unter die Hufe zu kommen. Also rennen sie, zwischen den eigenen Reitern hindurch, nach hinten. Und dann prallen die Reiter aufeinander.",
+      "seconds": 13.208
+    },
+    {
+      "id": "treffen-gemenge",
+      "text": "Lange gewinnt keiner. Viele kämpfen längst zu Fuß weiter, zwischen den Pferden. Die Römer verlieren viele Männer, aber die Karthager verlieren sogar mehr. Und wo sind eigentlich die Numider?",
+      "spoken": "Lange gewinnt keiner. Viele kämpfen längst zu Fuß weiter, zwischen den Pferden. Die Römer verlieren viele Männer, aber die Karthager verlieren sogar mehr. Und wo sind eigentlich die Numider?",
+      "seconds": 9.046
+    },
+    {
+      "id": "treffen-ruecken",
+      "text": "Sie sind außen herumgeritten. Jetzt sind sie hinter den Römern. Zuerst reiten sie die Speerwerfer nieder. Dann fallen sie den römischen Reitern in den Rücken. Die Front bricht, und die meisten fliehen in alle Richtungen, so erzählt es Polybius. Ein Teil der Reiter drängt sich eng um den Konsul. Und der Konsul ist verwundet.",
+      "spoken": "Sie sind außen herumgeritten. Jetzt sind sie hinter den Römern. Zuerst reiten sie die Speerwerfer nieder. Dann fallen sie den römischen Reitern in den Rücken. Die Front bricht, und die meisten fliehen in alle Richtungen, so erzählt es Polybius. Ein Teil der Reiter drängt sich eng um den Konsul. Und der Konsul ist verwundet.",
+      "seconds": 16.364
+    },
+    {
+      "id": "sohn-ritt",
+      "text": "Und hier steht der Junge vom Anfang, und seine Leute rühren sich nicht. Da reitet er los. Allein, mitten hinein in die Feinde. Jetzt müssen die anderen mit. Die Feinde erschrecken und weichen auseinander. Und der Vater lebt.",
+      "spoken": "Und hier steht der Junge vom Anfang, und seine Leute rühren sich nicht. Da reitet er los. Allein, mitten hinein in die Feinde. Jetzt müssen die anderen mit. Die Feinde erschrecken und weichen auseinander. Und der Vater lebt.",
+      "seconds": 11.194
+    },
+    {
+      "id": "sohn-name",
+      "text": "Vor dem ganzen Heer nennt der Konsul seinen Sohn seinen Retter. Der Junge heißt Publius Cornelius Scipio, genau wie sein Vater. Merk dir diesen Sohn. In ein paar Jahren gibt Rom ihm den Krieg in Spanien.",
+      "spoken": "Vor dem ganzen Heer nennt der Konsul seinen Sohn seinen Retter. Der Junge heißt Publius Cornelius Scipio, genau wie sein Vater. Merk dir diesen Sohn. In ein paar Jahren gibt Rom ihm den Krieg in Spanien.",
+      "seconds": 10.218
+    },
+    {
+      "id": "sohn-sklave",
+      "text": "Aber war er es wirklich? Polybius hat die Geschichte von Laelius, dem Freund des Sohnes seit Kindertagen. Ein anderer Schreiber, Coelius, erzählt es anders. Bei ihm rettet ein Sklave den Konsul, ein Ligurer. Livius kennt beide Geschichten, und er sagt offen, dass ihm der Sohn lieber wäre. Wie der Sklave hieß, sagt er nicht.",
+      "spoken": "Aber war er es wirklich? Polybius hat die Geschichte von Laelius, dem Freund des Sohnes seit Kindertagen. Ein anderer Schreiber, Coelius, erzählt es anders. Bei ihm rettet ein Sklave den Konsul, ein Ligurer. Livius kennt beide Geschichten, und er sagt offen, dass ihm der Sohn lieber wäre. Wie der Sklave hieß, sagt er nicht.",
+      "seconds": 17.697
+    },
+    {
+      "id": "bruecke-leise",
+      "text": "Der Konsul hat an diesem Tag am Ticinus etwas gelernt. Auf offenem Feld sind Hannibals Reiter stärker. Also packen die Römer noch in der Nacht leise zusammen und eilen zurück über den Po. Als Hannibal sicher weiß, dass sie weg sind, sind sie schon in Placentia.",
+      "spoken": "Der Konsul hat an diesem Tag am Ticinus etwas gelernt. Auf offenem Feld sind Hannibals Reiter stärker. Also packen die Römer noch in der Nacht leise zusammen und eilen zurück über den Po. Als Hannibal sicher weiß, dass sie weg sind, sind sie schon in Placentia.",
+      "seconds": 13.703
+    },
+    {
+      "id": "bruecke-sechshundert",
+      "text": "An einer Brücke holt er die Letzten ein, etwa sechshundert Mann. Die nimmt er gefangen. Aber hinüber kann er nicht mehr. Am Po, sagt Livius, da treiben ihm die Flöße der Brücke vor der Nase davon. Polybius nennt schon den Fluss davor, und dort sind die meisten Balken herausgerissen.",
+      "spoken": "An einer Brücke holt er die Letzten ein, etwa sechshundert Mann. Die nimmt er gefangen. Aber hinüber kann er nicht mehr. Am Po, sagt Livius, da treiben ihm die Flöße der Brücke vor der Nase davon. Polybius nennt schon den Fluss davor, und dort sind die meisten Balken herausgerissen.",
+      "seconds": 14.334
+    },
+    {
+      "id": "bruecke-elefanten",
+      "text": "Zwei Tage lang sucht er am Po nach einer Stelle für eine eigene Brücke. Dann baut er sie aus Booten, und das Heer geht hinüber. Coelius lässt lieber die Elefanten in den Strom steigen, in einer Reihe, um das Wasser zu bremsen. Wer den Po kennt, sagt Livius, der glaubt das kaum.",
+      "spoken": "Zwei Tage lang sucht er am Po nach einer Stelle für eine eigene Brücke. Dann baut er sie aus Booten, und das Heer geht hinüber. Coelius lässt lieber die Elefanten in den Strom steigen, in einer Reihe, um das Wasser zu bremsen. Wer den Po kennt, sagt Livius, der glaubt das kaum.",
+      "seconds": 14.019
+    },
+    {
+      "id": "bruecke-kelten",
+      "text": "Und jetzt kommen sie. Kaum ist der Reiterkampf gewonnen, da eilen aus der ganzen Gegend die Kelten zu Hannibal. Sie bringen Essen und Krieger. Sie wollten schon lange zu ihm. Ein einziger Sieg hat gereicht.",
+      "spoken": "Und jetzt kommen sie. Kaum ist der Reiterkampf gewonnen, da eilen aus der ganzen Gegend die Kelten zu Hannibal. Sie bringen Essen und Krieger. Sie wollten schon lange zu ihm. Ein einziger Sieg hat gereicht.",
+      "seconds": 10.279
+    },
+    {
+      "id": "nacht-placentia",
+      "text": "Scipio lagert bei Placentia, der neuen römischen Stadt am Po, und seine Wunde macht ihm zu schaffen. Hannibal stellt sein Heer vor ihm auf, sodass es jeder sehen kann. Aus dem römischen Lager kommt keiner heraus. Bei den Römern dienen auch Kelten. Und die glauben jetzt eher an Hannibal.",
+      "spoken": "Scipio lagert bei Placentia, der neuen römischen Stadt am Po, und seine Wunde macht ihm zu schaffen. Hannibal stellt sein Heer vor ihm auf, sodass es jeder sehen kann. Aus dem römischen Lager kommt keiner heraus. Bei den Römern dienen auch Kelten. Und die glauben jetzt eher an Hannibal.",
+      "seconds": 14.847
+    },
+    {
+      "id": "nacht-mord",
+      "text": "Am Abend legt sich das Lager schlafen. Nur diese Kelten warten in ihren Zelten, mehr als die halbe Nacht lang. Dann greifen sie zu den Waffen und fallen über die Römer her, die ihnen am nächsten lagern. Den Toten schneiden sie die Köpfe ab. Über zweitausend Kelten gehen so hinüber zu Hannibal.",
+      "spoken": "Am Abend legt sich das Lager schlafen. Nur diese Kelten warten in ihren Zelten, mehr als die halbe Nacht lang. Dann greifen sie zu den Waffen und fallen über die Römer her, die ihnen am nächsten lagern. Den Toten schneiden sie die Köpfe ab. Über zweitausend Kelten gehen so hinüber zu Hannibal.",
+      "seconds": 15.211
+    },
+    {
+      "id": "nacht-heim",
+      "text": "Hannibal nimmt sie freundlich auf, verspricht ihnen Geschenke und schickt sie nach Hause. Dort sollen sie erzählen, was sie getan haben. Denn nach diesem Verrat, das weiß er, können auch ihre Völker nicht mehr anders. Jetzt müssen sie zu ihm halten.",
+      "spoken": "Hannibal nimmt sie freundlich auf, verspricht ihnen Geschenke und schickt sie nach Hause. Dort sollen sie erzählen, was sie getan haben. Denn nach diesem Verrat, das weiß er, können auch ihre Völker nicht mehr anders. Jetzt müssen sie zu ihm halten.",
+      "seconds": 11.904
+    },
+    {
+      "id": "nacht-boier",
+      "text": "Und dann kommen die Boier. Sie bringen drei Gefangene mit, und die kennst du schon. Es sind die drei Herren aus Rom, die das Land verteilen sollten und in die Falle gegangen sind. Die Boier wollen sie Hannibal übergeben. Aber er gibt sie ihnen zurück. Tauscht sie gegen eure Geiseln, sagt er. Das wolltet ihr doch von Anfang an. Und sie schwören einander Freundschaft.",
+      "spoken": "Und dann kommen die Boier. Sie bringen drei Gefangene mit, und die kennst du schon. Es sind die drei Herren aus Rom, die das Land verteilen sollten und in die Falle gegangen sind. Die Boier wollen sie Hannibal übergeben. Aber er gibt sie ihnen zurück. Tauscht sie gegen eure Geiseln, sagt er. Das wolltet ihr doch von Anfang an. Und sie schwören einander Freundschaft.",
+      "seconds": 18.082
+    },
+    {
+      "id": "trebia-aufbruch",
+      "text": "Scipio ist sicher, dass jetzt alle Gallier überlaufen. Also noch eine Nacht und noch ein stiller Aufbruch. Seine Wunde quält ihn bei jedem Schritt auf dem Weg. Er will über die Trebia, in die Hügel, wo Reiter es schwer haben.",
+      "spoken": "Scipio ist sicher, dass jetzt alle Gallier überlaufen. Also noch eine Nacht und noch ein stiller Aufbruch. Seine Wunde quält ihn bei jedem Schritt auf dem Weg. Er will über die Trebia, in die Hügel, wo Reiter es schwer haben.",
+      "seconds": 10.903
+    },
+    {
+      "id": "trebia-lager",
+      "text": "Diesmal merkt Hannibal es. Er schickt sofort die Numider hinterher. Auf dem flachen Land könnten sie die Römer noch erwischen. Aber da ist das verlassene Lager. Bei Livius suchen sie dort nach Beute. Bei Polybius zünden sie es an. So oder so verlieren sie Zeit. Und als sie endlich weiterreiten, sind die meisten Römer schon über dem Fluss.",
+      "spoken": "Diesmal merkt Hannibal es. Er schickt sofort die Numider hinterher. Auf dem flachen Land könnten sie die Römer noch erwischen. Aber da ist das verlassene Lager. Bei Livius suchen sie dort nach Beute. Bei Polybius zünden sie es an. So oder so verlieren sie Zeit. Und als sie endlich weiterreiten, sind die meisten Römer schon über dem Fluss.",
+      "seconds": 17.682
+    },
+    {
+      "id": "trebia-gold",
+      "text": "Scipio ist ihm entwischt. Und mit jedem Tag wird es für Hannibal schwerer, sein Heer satt zu bekommen, so steht es bei Livius. Aber in Clastidium liegt römisches Getreide. Er muss die Stadt nicht einmal stürmen. Ihr Kommandant heißt Dasius, und der kostet vierhundert Goldstücke. Kein hoher Preis, spottet Livius. Den gefangenen Soldaten tut Hannibal nichts. Es soll sich herumsprechen, dass er milde ist.",
+      "spoken": "Scipio ist ihm entwischt. Und mit jedem Tag wird es für Hannibal schwerer, sein Heer satt zu bekommen, so steht es bei Livius. Aber in Clastidium liegt römisches Getreide. Er muss die Stadt nicht einmal stürmen. Ihr Kommandant heißt Dasius, und der kostet vierhundert Goldstücke. Kein hoher Preis, spottet Livius. Den gefangenen Soldaten tut Hannibal nichts. Es soll sich herumsprechen, dass er milde ist.",
+      "seconds": 21.621
+    },
+    {
+      "id": "ende-ausreden",
+      "text": "In Rom hören sie von dem Reiterkampf, und schon haben sie Erklärungen. Der Konsul war leichtsinnig. Die Kelten haben uns verraten. Und unser Fußvolk ist doch noch heil. Eine Niederlage? Das war doch keine Niederlage.",
+      "spoken": "In Rom hören sie von dem Reiterkampf, und schon haben sie Erklärungen. Der Konsul war leichtsinnig. Die Kelten haben uns verraten. Und unser Fußvolk ist doch noch heil. Eine Niederlage? Das war doch keine Niederlage.",
+      "seconds": 10.873
+    },
+    {
+      "id": "ende-marsch",
+      "text": "Und dann zieht der zweite Konsul mit seinen Soldaten durch die Stadt. Vierzig Tage dauert ihr Marsch hinauf in den Norden. Die müssen dort bloß auftauchen, denken die Leute, und die Sache ist entschieden.",
+      "spoken": "Und dann zieht der zweite Konsul mit seinen Soldaten durch die Stadt. Vierzig Tage dauert ihr Marsch hinauf in den Norden. Die müssen dort bloß auftauchen, denken die Leute, und die Sache ist entschieden.",
+      "seconds": 10.012
+    },
+    {
+      "id": "ende-ebene",
+      "text": "An der Trebia schlagen sie ihr Lager neben dem von Scipio auf. Scipio ist noch verwundet. Der zweite Konsul aber bereitet die Schlacht vor. Zwei Konsuln, zwei Heere gegen Hannibal. Doch Hannibal ist schon draußen auf der Ebene. Er sieht sich genau den Boden an, auf dem sie kämpfen sollen.",
+      "spoken": "An der Trebia schlagen sie ihr Lager neben dem von Scipio auf. Scipio ist noch verwundet. Der zweite Konsul aber bereitet die Schlacht vor. Zwei Konsuln, zwei Heere gegen Hannibal. Doch Hannibal ist schon draußen auf der Ebene. Er sieht sich genau den Boden an, auf dem sie kämpfen sollen.",
+      "seconds": 15.045
+    }
+  ]
+}
