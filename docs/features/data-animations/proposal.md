@@ -84,7 +84,7 @@ Scene 8, "Die Werkstatt der Namen", 2:27 minutes: nothing in it comes from a dat
 
 ### The whole film as a rough cut
 
-All twelve scenes of the [storyboard](../../../series/explainer/place-names/storyboard.md), drawn outside the engine on the spoken text, 24 minutes, no music and no sounds. Code: `parts.ts` and `scene1.ts` to `scene12.ts` in [scratch/data-clips](../../../scratch/data-clips/README.md). The owner has not judged it yet.
+All twelve scenes of the [storyboard](../../../series/explainer/place-names/storyboard.md), drawn outside the engine on the spoken text, 24 minutes, no music and no sounds. Code: `parts.ts` and `scene1.ts` to `scene12.ts` in [scratch/data-clips](../../../scratch/data-clips/README.md). The owner's first word (30 December 2026, on the scenes, before the whole cut was shown): it may be boring, "more like a presentation than an intriguing video"; footage could carry the feeling that facts cannot. Whether and how footage comes in is open and is tried on one scene first.
 
 ![One frame from every scene](evidence/place-names-rough-cut.jpg)
 
@@ -93,6 +93,7 @@ All twelve scenes of the [storyboard](../../../series/explainer/place-names/stor
 - **A number needs a body.** 146 against 4,700 is seen at once as two fields of small signs, and "95 of 100" as a row that fills up.
 - **Lamps that stand for a number are not places.** East Prussia and Silesia show as many lamps as names were lost, strewn evenly, and the picture says so.
 - **Real names on drawn maps can mislead.** Where a drawing strikes out names, the line under it says that the choice is invented.
+- **It stands still too often.** In 38 places the picture does not move for five seconds or more, together 4 of 24 minutes, and at each of the eleven scene joins nobody speaks for about five seconds. Measured with ffmpeg's `freezedetect` (noise 0.0008, 5 frames a second). Measure this before the owner sees a cut.
 
 **Stand-ins in this cut:** the borders of 1937 (map by NordNordWest, CC BY-SA 3.0; whether we want its licence is open), the 146 renamed places as rows and not at their spots (the list is missing), the fence of Rüterberg as an oval, the -au names not counted. The edge and the endings of scene 6 are counted once only.
 
