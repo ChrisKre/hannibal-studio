@@ -1,0 +1,423 @@
+{
+  "title": "Schild und Schwert: zweite Fassung, nach den zehn Regeln",
+  "language": "de",
+  "beats": [
+    {
+      "id": "auftakt-tor",
+      "text": "In der letzten Nachtwache steht eine Kolonne vor dem Tor der Stadt Salapia. Die Männer an der Spitze tragen römische Waffen, sie rufen auf Lateinisch nach den Wachen und verlangen, dass man ihnen öffnet, weil der Konsul da sei. Ein Brief im Namen des Marcellus hat sie angekündigt.",
+      "see": "Night, a town gate with a lowered iron grid; in front of it a column in Roman armour, torches held up to the wall",
+      "facts": [
+        "livy-letter-with-a-dead-mans-ring"
+      ]
+    },
+    {
+      "id": "auftakt-ring",
+      "text": "Aber Marcellus ist tot. Seinen Ring hat Hannibal, und Hannibal steht mit seinem Heer hinter dieser Kolonne in der Dunkelheit.",
+      "see": "A hand with a signet ring; the camera climbs from it to Hannibal's face in the dark",
+      "facts": [
+        "livy-letter-with-a-dead-mans-ring"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge zwanzig: Schild und Schwert.",
+      "see": "The title over the gate and the grid",
+      "facts": [
+        "livy-letter-with-a-dead-mans-ring"
+      ]
+    },
+    {
+      "id": "lage-zwoelf",
+      "text": "Ein Jahr zuvor, im Jahr 209 vor Christus, glauben viele Senatoren in Rom, dass es mit ihrer Herrschaft zu Ende geht. Zwölf ihrer dreißig Kolonien haben erklärt, dass sie weder Soldaten noch Geld mehr haben, und nun fürchtet man, dass alle anderen es genauso machen werden.",
+      "see": "Campaign map, still: thirty red lights over Italy, twelve of them go out; the picture steps back one year",
+      "facts": [
+        "livy-twelve-colonies-refuse",
+        "goldsworthy-colonies-tired-not-disloyal"
+      ]
+    },
+    {
+      "id": "lage-achtzehn",
+      "text": "Die Konsuln lassen die Gesandten der übrigen achtzehn rufen. Für sie alle antwortet Marcus Sextilius, ein Mann aus der Stadt Fregellae. Ihre Soldaten stehen bereit, sagt er, und wenn Rom mehr braucht, dann bekommt es mehr. Der Senat dankt ihnen mit den höchsten Ehren. Die zwölf anderen straft er mit Schweigen, und niemand darf sie auch nur erwähnen.",
+      "see": "One man stands up in the hall; behind him eighteen lights on the map grow brighter",
+      "facts": [
+        "livy-eighteen-colonies-stand"
+      ]
+    },
+    {
+      "id": "lage-gold",
+      "text": "Schon vorher haben die Senatoren ihr eigenes Gold und Silber hergegeben, damit die Flotte Ruderer bekommt. Jetzt holt man sogar das Gold hervor, das für den äußersten Notfall zurückgelegt war. Rom wird diesen Krieg wohl gewinnen, wenn es lange genug durchhält, aber es spürt jedes Jahr, das er dauert.",
+      "see": "Rings and cups on a clerk's table; then a heavy door opens on bars of gold",
+      "facts": [
+        "livy-senators-give-up-their-gold",
+        "livy-eighteen-colonies-stand",
+        "goldsworthy-colonies-tired-not-disloyal"
+      ]
+    },
+    {
+      "id": "hannibal-not",
+      "text": "Auch Hannibal verliert. Seit dem Fall von Capua, das er nicht schützen konnte, wenden sich viele Völker Italiens von ihm ab, und er kann nicht überall Soldaten hinstellen. In Salapia hat einer der führenden Männer die Stadt den Römern in die Hände gespielt, und mit ihr fünfhundert Numidier, die tapfersten Reiter im ganzen Heer. Sie kämpften, bis nur noch höchstens fünfzig von ihnen lebten. Seitdem ist Hannibal seinen Feinden auch zu Pferd nicht mehr überlegen.",
+      "see": "Hannibal's towns in the south, dark lights far apart; in one of them a small troop of horsemen is swallowed up",
+      "facts": [
+        "livy-hannibal-plunders-what-he-cannot-hold",
+        "livy-salapia-betrayed-to-marcellus"
+      ]
+    },
+    {
+      "id": "hannibal-herdonea",
+      "text": "Gefährlich blieb er trotzdem. Bei Herdonea überraschte er den Prokonsul Gnaeus Fulvius, schickte ihm während der Schlacht die Reiter in den Rücken, und der Römer starb mit elf seiner Militärtribunen. Aber auch Herdonea wollte heimlich zu Rom zurück. Weil Hannibal wusste, dass ihm die Stadt nicht treu bleiben würde, sobald er abzog, ließ er alle Einwohner wegführen und brannte die leeren Häuser nieder.",
+      "see": "A Roman line is struck from behind by riders; later a long file of people leaves a town, and the town burns",
+      "facts": [
+        "livy-second-herdonea",
+        "livy-herdonea-revolts-and-is-burnt"
+      ]
+    },
+    {
+      "id": "hannibal-patt",
+      "text": "So ist dieser Krieg zum Stillstand gekommen. Die Römer können Hannibal vielleicht nicht vernichten, doch er kann auch sie nicht mehr bedrohen und nicht einmal alle Verbündeten schützen, die ihm geblieben sind.",
+      "see": "The two colours on the map push against each other and neither moves",
+      "facts": [
+        "hoyos-stalemate-of-211"
+      ]
+    },
+    {
+      "id": "plan-fabius",
+      "text": "Einer der Konsuln dieses Jahres ist Fabius, der Mann, der Hannibal einst die offene Schlacht verweigert hat. Jetzt will er Tarent zurückholen. Er sagt sich, dass Hannibal ohnehin von überall verdrängt ist, und wenn man ihm auch noch diese Stadt nimmt, dann hat er keinen festen Platz mehr und keinen Grund, in Italien zu bleiben.",
+      "see": "An old man's finger on the map: Tarentum, at the inner edge of the heel of Italy",
+      "facts": [
+        "livy-marcellus-beaten-near-canusium",
+        "fabius-refuses-battle"
+      ]
+    },
+    {
+      "id": "plan-ablenkung",
+      "text": "Dafür muss Hannibal beschäftigt sein. Fabius bittet deshalb die beiden anderen Feldherren, Fulvius und Marcellus, so hart wie möglich gegen ihn zu kämpfen, solange er selbst Tarent belagert. Und ganz im Süden lässt er achttausend Mann los, von denen die meisten bisher vom Raub gelebt haben. Sie sollen das Land der Bruttier verwüsten und dann die Stadt Caulonia angreifen.",
+      "see": "Three red arrows leave Rome: two towards Hannibal's banner, one towards the sea; far in the south a wild band sets out",
+      "facts": [
+        "livy-marcellus-beaten-near-canusium",
+        "goldsworthy-two-armies-keep-hannibal-busy"
+      ]
+    },
+    {
+      "id": "plan-marcellus",
+      "text": "Bei Marcellus rennt er damit offene Türen ein. Nach Cannae, so sagt er es selbst, war er es, der den siegesstolzen Hannibal wieder klein gemacht hat, und er ist überzeugt, dass es kein anderer römischer Feldherr so gut mit ihm aufnehmen kann.",
+      "see": "A second Roman, already in armour, looks not at Tarentum but at Hannibal's banner",
+      "facts": [
+        "livy-marcellus-beaten-near-canusium",
+        "livy-marcellus-stays-on-hannibals-heels"
+      ]
+    },
+    {
+      "id": "plan-syrakus",
+      "text": "Dass er überhaupt gegen Hannibal kämpft, liegt an Syrakus. Er hatte die Stadt erobert, und wie die Besiegten klagten, hatte er ihnen sogar die Bilder ihrer Götter genommen. Als ihm das Los wieder Sizilien geben wollte, zogen Sizilier in Trauerkleidern von Senator zu Senator und klagten, dann solle ihre Insel lieber im Feuer des Ätna untergehen. Daraufhin tauschte Marcellus mit seinem Kollegen und bekam den Krieg gegen Hannibal.",
+      "see": "Envoys in mourning clothes at the doors of Roman houses; behind them Syracuse with empty temple niches",
+      "facts": [
+        "livy-sicilians-dread-marcellus",
+        "livy-syracusans-kneel-before-marcellus"
+      ]
+    },
+    {
+      "id": "canusium-verfolgung",
+      "text": "Sobald auf den Feldern genug Futter steht, zieht Marcellus nach Canusium, wo Hannibal gerade versucht, die Einwohner auf seine Seite zu ziehen. Hannibal weicht aus, weil das Land hier so offen ist, dass man nirgends einen Hinterhalt legen kann. Er sucht Wald und Hügel. Doch Marcellus folgt ihm auf dem Fuß, schlägt sein Lager neben dem des Feindes auf und stellt sofort seine Legionen zur Schlacht bereit.",
+      "see": "Open yellow plain without a tree; the dark column moves off, the red one is always one camp behind",
+      "facts": [
+        "livy-marcellus-beaten-near-canusium"
+      ]
+    },
+    {
+      "id": "canusium-erster",
+      "text": "Auf einer Ebene holt er ihn ein. Hannibals Männer bauen noch an ihrem Lager, als die Römer von allen Seiten auf sie losgehen, und so muss er kämpfen, obwohl er diese Schlacht vermeiden wollte. Als es dunkel wird, hat keiner gewonnen.",
+      "see": "Men with spades drop them and take up shields; the light goes, the two lines part",
+      "facts": [
+        "livy-marcellus-beaten-near-canusium"
+      ]
+    },
+    {
+      "id": "canusium-zweiter",
+      "text": "Bei Sonnenaufgang stehen die Römer schon wieder da. Dieser Mann, sagt Hannibal zu seinen Soldaten, lässt uns nicht marschieren, kein Lager aufschlagen und nicht einmal Atem holen. Nach mehr als zwei Stunden weicht ein Teil der Römer zurück, und Marcellus schickt eine frische Legion nach vorn. Doch während die einen noch zurückgehen, rücken die anderen nur zögernd nach, und dabei gerät das ganze Heer in Unordnung. Dann läuft es davon. Ungefähr zweitausendsiebenhundert Römer und Verbündete sterben.",
+      "see": "Sunrise, the same red line stands there again; in the middle of the fight a fresh block moves up into a retreating one, and both dissolve",
+      "facts": [
+        "livy-marcellus-beaten-near-canusium"
+      ]
+    },
+    {
+      "id": "canusium-rede",
+      "text": "Im Lager hält Marcellus eine Rede, die den Männern mehr wehtut als die Niederlage. Er sehe hier dieselben Körper und dieselben Waffen, sagt er, aber mit römischen Soldaten habe er nicht das Gefühl zu sprechen. Wer sein Feldzeichen verloren hat, bekommt Gerste, und die Zenturionen dieser Einheiten müssen ohne Gürtel und mit gezogenem Schwert dastehen. Am nächsten Tag, befiehlt er, treten alle wieder an.",
+      "see": "Torchlight; thousands of lowered heads; barley runs into bowls; centurions stand without belts, sword in hand",
+      "facts": [
+        "livy-barley-for-the-beaten"
+      ]
+    },
+    {
+      "id": "canusium-satz",
+      "text": "Mit diesem Feind, sagt Hannibal, als er davon hört, haben wir einen vor uns, der weder das Glück noch das Unglück ertragen kann. Wenn er gesiegt hat, setzt er den Besiegten nach, und wenn er besiegt ist, fängt er mit den Siegern von vorne an.",
+      "see": "Hannibal at the opening of his tent; behind the plain the red line forms up a third time",
+      "facts": [
+        "livy-elephants-turn-near-canusium"
+      ]
+    },
+    {
+      "id": "canusium-dritter",
+      "text": "Der dritte Kampf ist noch härter. Als er lange nicht entschieden ist, lässt Hannibal die Elefanten nach vorn führen, und sie zertrampeln die Römer in den ersten Reihen oder jagen sie auseinander. Da reißt der Militärtribun Gaius Decimius Flavus ein Feldzeichen an sich, führt seine Leute genau dorthin, wo die Tiere am schlimmsten wüten, und lässt sie ihre Speere werfen. Aus dieser Nähe ist es nicht schwer zu treffen. Die verwundeten Elefanten drehen um und rennen in Hannibals eigene Reihen, und hinter ihnen dringen die Römer ein.",
+      "see": "Elephants break into the front ranks; one man with a standard runs against the stream; the grey backs turn round",
+      "facts": [
+        "livy-elephants-turn-near-canusium"
+      ]
+    },
+    {
+      "id": "canusium-bilanz",
+      "text": "Achttausend Feinde sollen gefallen sein, und dreitausend Römer und Verbündete. Doch hinter manchem kleinen Sieg, den Livius aus diesen Jahren meldet, steckt vermutlich eine Niederlage. In der Nacht zieht Hannibal ab. Marcellus will ihm folgen, aber er kann nicht, weil er zu viele Verwundete hat.",
+      "see": "A field by night, rows of wounded; far off the dark column marches away unhindered",
+      "facts": [
+        "livy-elephants-turn-near-canusium",
+        "goldsworthy-livy-may-hide-defeats"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "sued-hirpiner",
+      "text": "Währenddessen ergeben sich die Hirpiner und die Lukaner dem Konsul Fulvius und liefern ihm die Besatzungen aus, die Hannibal in ihre Städte gelegt hatte. Fulvius belässt es bei einem Tadel. Das hat Wirkung, denn wer sieht, dass Rom die Heimkehrer schont und nur die mit Gewalt eroberten Städte hart bestraft, der kommt eher von selbst zurück.",
+      "see": "Village elders bow their heads and wait; the consul only raises a finger; on the map a whole region changes colour",
+      "facts": [
+        "livy-hirpini-and-lucanians-surrender",
+        "goldsworthy-mild-terms-bring-towns-back"
+      ]
+    },
+    {
+      "id": "sued-caulonia",
+      "text": "Hannibal zieht nun zu den Bruttiern, wo Caulonia belagert wird. Als er kommt, flüchten die Belagerer auf eine Anhöhe. Doch dass er dort unten ist, gehört zum Plan der Römer. Währenddessen steht Fabius vor Tarent.",
+      "see": "Hannibal's banner hurries down into the toe of Italy; behind his back a red block slides along the coast to Tarentum",
+      "facts": [
+        "tarentum-retaken",
+        "hoyos-three-armies-could-have-stopped-scipio"
+      ]
+    },
+    {
+      "id": "tarent-lage",
+      "text": "Er lagert direkt an der Hafeneinfahrt und lässt Schiffe mit Leitern und Kriegsmaschinen beladen, um die Mauern vom Meer aus anzugreifen. Die karthagische Flotte ist weit weg, bei Korkyra. Und in der Burg von Tarent halten noch immer Römer aus, die von dort mithelfen können.",
+      "see": "The harbour mouth of Tarentum: ships loaded with towers and ladders; the citadel still red, the town dark",
+      "facts": [
+        "tarentum-retaken",
+        "livy-ship-fight-near-tarentum"
+      ]
+    },
+    {
+      "id": "tarent-liebe",
+      "text": "Aber die Stadt fällt nicht durch Maschinen. Hannibal hat eine Truppe Bruttier in Tarent gelassen, und ihr Kommandant ist leidenschaftlich in eine Frau verliebt. Der Bruder dieser Frau dient im Heer des Fabius.",
+      "see": "An officer on the wall looks down into a street, where a woman looks up; the camera goes from her to a Roman tent",
+      "facts": [
+        "livy-a-love-affair-opens-tarentum",
+        "tarentum-retaken"
+      ]
+    },
+    {
+      "id": "tarent-bruder",
+      "text": "Er erfährt durch einen Brief seiner Schwester davon und geht mit Erlaubnis des Konsuls in die Stadt, als wäre er übergelaufen. Dort gewinnt er das Vertrauen des Offiziers, und mit Hilfe der Schwester bringt er ihn dazu, seinen Teil der Mauer zu verraten. In einer anderen Fassung war sie früher sogar die Geliebte von Fabius selbst.",
+      "see": "A man walks through the enemy gate with empty hands; three cups on a table; the officer looks only at her",
+      "facts": [
+        "livy-a-love-affair-opens-tarentum",
+        "tarentum-retaken",
+        "goldsworthy-fabius-former-mistress"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "tarent-nacht",
+      "text": "In der verabredeten Nacht geht Fabius um den Hafen herum und versteckt sich mit seinen Männern im Osten der Stadt. Dann blasen in der Burg, am Hafen und auf den Schiffen zugleich die Trompeten, und überall dort, wo am wenigsten Gefahr droht, wird mit Absicht am lautesten geschrien. Bei Fabius bleibt es still.",
+      "see": "The town from above by night: noise and torches on three sides; on the fourth, in the dark, a silent block of men",
+      "facts": [
+        "tarentum-retaken"
+      ]
+    },
+    {
+      "id": "tarent-mauer",
+      "text": "Democrates, der hier das Kommando hat, hört aus der übrigen Stadt ein Geschrei, als wäre sie schon erobert, und führt seine Leute zur Burg hinüber. Darauf hat Fabius gewartet. Als auch auf der Mauer keine Stimme mehr zu hören ist, lässt er die Leitern zu der Stelle tragen, an der die Bruttier Wache halten, und die Bruttier helfen den Römern hinauf. Bei Tagesanbruch stehen sie auf dem Marktplatz.",
+      "see": "A garrison runs away from the quiet side towards the noise; ladders come out of the dark, hands reach down from the wall",
+      "facts": [
+        "tarentum-retaken"
+      ]
+    },
+    {
+      "id": "tarent-philemenus",
+      "text": "Die Tarentiner werfen ihre Speere und fliehen. Mit der Stadt gehen auch die Männer unter, die sie einst an Hannibal verraten haben. Nico fällt im Kampf, und Philemenus reitet in vollem Galopp davon. Kurz danach läuft sein Pferd allein durch die Straßen, doch seine Leiche wird nie gefunden.",
+      "see": "A riderless horse trots through an empty street and stops at a well",
+      "facts": [
+        "tarentum-retaken",
+        "livy-ship-fight-near-tarentum"
+      ]
+    },
+    {
+      "id": "tarent-toeten",
+      "text": "Die Römer töten Karthager und Tarentiner, bewaffnet oder nicht. Sie töten auch viele Bruttier, vielleicht aus Versehen, vielleicht aus altem Hass, und vielleicht, damit es aussieht, als wäre Tarent im Kampf erobert worden und nicht durch Verrat. Dreißigtausend Sklaven sollen sie dort erbeutet haben.",
+      "see": "The square by day, silent; a line of people roped together walks out of the picture",
+      "facts": [
+        "tarentum-retaken"
+      ]
+    },
+    {
+      "id": "tarent-goetter",
+      "text": "Als ein Schreiber fragt, was mit den riesigen Götterbildern geschehen soll, die wie Kämpfer dastehen, denkt mancher wohl an Syrakus, wo Marcellus nach der Klage der Besiegten den Tempeln alles genommen hat. Fabius lässt die Statuen stehen. Die Tarentiner, sagt er, sollen ihre zornigen Götter behalten.",
+      "see": "Bronze giants with weapons; a small clerk with a list; Fabius looks up at them and turns away",
+      "facts": [
+        "tarentum-retaken",
+        "livy-syracusans-kneel-before-marcellus"
+      ]
+    },
+    {
+      "id": "tarent-hannibal",
+      "text": "Hannibal ist Tag und Nacht marschiert, um die Stadt zu retten, und kommt trotzdem zu spät. Auch die Römer haben ihren Hannibal, sagt er, als er es erfährt. Durch dieselbe List, mit der wir Tarent gewonnen haben, haben wir es wieder verloren.",
+      "see": "A dusty column stops on the road; Hannibal looks towards a town he cannot see yet",
+      "facts": [
+        "livy-the-romans-have-their-hannibal",
+        "tarentum-retaken"
+      ]
+    },
+    {
+      "id": "metapont-brief",
+      "text": "Ein paar Tage später zieht er sich nach Metapont zurück und versucht es mit einer neuen List. Zwei Männer aus dieser Stadt bringen Fabius einen Brief ihrer führenden Leute. Sie wollen ihm Metapont ausliefern und die karthagische Besatzung dazu, wenn er ihnen dafür verzeiht. Fabius hält das Angebot für echt und nennt den Tag, an dem er kommen wird.",
+      "see": "Two messengers hand over a letter; the old man reads it twice and names a day",
+      "facts": [
+        "tarentum-retaken",
+        "livy-birds-save-fabius"
+      ]
+    },
+    {
+      "id": "metapont-voegel",
+      "text": "Hannibal legt sich nicht weit von Metapont in den Hinterhalt. Doch bevor Fabius aufbricht, befragt er die Vögel, und mehr als einmal ist ihr Zeichen schlecht. Auch der Opferschauer warnt ihn vor einer Falle. Vielleicht ist es auch nur seine alte Vorsicht, jedenfalls bleibt er in Tarent. Als die beiden Männer wiederkommen, um ihn zu drängen, lässt er sie festnehmen, und sie gestehen alles.",
+      "see": "A road at dusk with spearheads in the bushes; far away an old man with his head back watches the birds",
+      "facts": [
+        "tarentum-retaken",
+        "livy-birds-save-fabius",
+        "goldsworthy-livy-may-hide-defeats"
+      ]
+    },
+    {
+      "id": "anklage-tribun",
+      "text": "In Rom hat Fabius nun den Ruhm. Marcellus dagegen soll sein Kommando verlieren, denn der Volkstribun Publicius Bibulus wirft ihm vor, dass sein Heer zweimal geschlagen wurde und den Sommer in Venusia unter Dächern verbringt. Hannibal sei schon das zehnte Jahr in Italien, sagt er, und habe hier länger gelebt als in Karthago.",
+      "see": "A crowd in a circus; a man on a platform counts on his fingers",
+      "facts": [
+        "livy-marcellus-accused-and-elected"
+      ]
+    },
+    {
+      "id": "anklage-wahl",
+      "text": "Marcellus kommt selbst nach Rom und zählt auf, was er alles getan hat. Danach ist von der Anklage nichts mehr übrig, und schon am nächsten Tag wählen ihn die Römer zum Konsul.",
+      "see": "The accused speaks calmly; behind him his battles pass like shadows; then hands go up",
+      "facts": [
+        "livy-marcellus-accused-and-elected"
+      ]
+    },
+    {
+      "id": "huegel-lage",
+      "text": "Im Jahr 208 stehen beide Konsuln gemeinsam gegen Hannibal, Marcellus und sein Kollege Crispinus. Zwei Heeren zugleich fühlt Hannibal sich nicht gewachsen, und deshalb sucht er einen Ort für einen Hinterhalt. Marcellus dagegen brennt so sehr auf die Schlacht, dass ihm die Lager nie nah genug beieinander sind.",
+      "see": "Two red camps and one dark one; between them a wooded hill, and no banner on it",
+      "facts": [
+        "livy-marcellus-rides-to-the-wooded-hill",
+        "goldsworthy-mild-terms-bring-towns-back"
+      ]
+    },
+    {
+      "id": "huegel-wald",
+      "text": "Zwischen ihnen liegt ein bewaldeter Hügel, den noch niemand besetzt hat. Wie er auf der Seite des Feindes aussieht, wissen die Römer nicht. Die Soldaten murren, man müsse ihn nehmen, bevor Hannibal es tut, weil sie ihn sonst im Nacken haben. Da schlägt Marcellus seinem Kollegen vor, mit ein paar Reitern selbst nachzusehen.",
+      "see": "From the Roman gate: the hill, dark green, no bird above it",
+      "facts": [
+        "livy-marcellus-rides-to-the-wooded-hill"
+      ]
+    },
+    {
+      "id": "huegel-ritt",
+      "text": "So verlassen beide Konsuln Roms das Lager mit nur zweihundertzwanzig Reitern. Vierzig davon kommen aus Fregellae, aus der Stadt, deren Gesandter für die achtzehn Kolonien gesprochen hat. Die anderen sind Etrusker. Auch der Sohn des Marcellus reitet mit.",
+      "see": "A small troop trots over open ground towards the trees",
+      "facts": [
+        "livy-marcellus-rides-to-the-wooded-hill",
+        "livy-eighteen-colonies-stand"
+      ]
+    },
+    {
+      "id": "huegel-falle",
+      "text": "Hannibal hat diesen Hügel nicht vergessen, er hielt ihn nur für einen Hinterhalt geeigneter als für ein Lager. In der Nacht hat er Numidier mitten im Wald versteckt, und am Tag darf sich keiner von ihnen rühren. Sie warten auf ein paar Soldaten, die sich beim Holzholen zu weit vorwagen. Jetzt reiten zwei Konsuln auf sie zu.",
+      "see": "Between the leaves an eye, a horse's nostril held shut by a hand; below, the troop comes nearer",
+      "facts": [
+        "livy-marcellus-rides-to-the-wooded-hill"
+      ]
+    },
+    {
+      "id": "huegel-kampf",
+      "text": "Ein Späher gibt das Zeichen. Zuerst schneiden sie den Römern den Rückweg ab, und dann brechen sie von allen Seiten hervor. Die Etrusker fliehen, aber die Männer aus Fregellae kämpfen weiter, bis beide Konsuln verwundet sind. Marcellus gleitet sterbend vom Pferd, von einer Lanze durchbohrt. Crispinus, den zwei Speere getroffen haben, entkommt mit den wenigen, die noch leben, und mit dem verwundeten Sohn.",
+      "see": "A raised hand; riders behind the troop, then in front, then everywhere; a small ring gets smaller; a man slides from his horse",
+      "facts": [
+        "livy-marcellus-rides-to-the-wooded-hill"
+      ]
+    },
+    {
+      "id": "huegel-urteil",
+      "text": "Marcellus war über sechzig Jahre alt und galt als umsichtiger Feldherr. Bei Polybius lauerten die Numidier dort nur zufällig, eigentlich auf einfache Soldaten, und er nennt den Ritt eine Unvorsichtigkeit, die eines Feldherrn nicht würdig ist. Über diesen Tag gibt es so viele Geschichten, dass schon Livius sie nicht alle erzählen wollte.",
+      "see": "The hill in the evening, three shadows of the same ride, one behind the other",
+      "facts": [
+        "marcellus-killed",
+        "livy-marcellus-rides-to-the-wooded-hill",
+        "livy-many-stories-of-marcellus-death"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "ring-grab",
+      "text": "Hannibal verlegt sein Lager auf den Hügel, findet den Toten und lässt ihn begraben. Den Ring behält er. Es ist der Siegelring des Konsuls, und mit ihm kann er Briefe schreiben, als wäre er Marcellus.",
+      "see": "A fresh grave on the hill; Hannibal opens his hand, in it lies a ring",
+      "facts": [
+        "livy-letter-with-a-dead-mans-ring"
+      ]
+    },
+    {
+      "id": "ring-crispinus",
+      "text": "Genau das fürchtet Crispinus. Er hat sich in der nächsten Nacht verwundet in die Berge zurückgezogen, und von dort schickt er Boten in die Städte der Umgebung. Marcellus ist tot, lässt er ausrichten, der Feind hat seinen Ring, und niemand soll einem Brief glauben, der seinen Namen trägt.",
+      "see": "A camp high in the mountains; a wounded man dictates; riders leave in every direction",
+      "facts": [
+        "livy-letter-with-a-dead-mans-ring"
+      ]
+    },
+    {
+      "id": "ring-brief",
+      "text": "Sein Bote kommt kurz vor Hannibals Brief in Salapia an. Darin steht, dass Marcellus in der folgenden Nacht eintreffen wird und dass die Besatzung sich bereithalten soll. Die Leute von Salapia ahnen, wofür Hannibal sich rächen will, denn bei ihnen hat er seine fünfhundert Reiter verloren. Sie schicken den Überbringer wieder fort, damit er nichts mitbekommt, und besetzen die Mauern und das Tor.",
+      "see": "Two riders on two roads to the same town, one a little ahead",
+      "facts": [
+        "livy-letter-with-a-dead-mans-ring",
+        "livy-salapia-betrayed-to-marcellus"
+      ]
+    },
+    {
+      "id": "ring-tor",
+      "text": "So stehen in der letzten Nachtwache die Männer mit den römischen Waffen vor dem Tor und rufen nach den Wachen. Es sind Überläufer. Die Wachen tun, als wären sie gerade erst aufgewacht, laufen durcheinander und mühen sich mit dem Fallgitter ab. Mit Hebeln und Seilen heben sie es nur so weit, dass man aufrecht hindurchgehen kann. Ungefähr sechshundert Mann drängen hinein. Dann lassen sie das Seil los.",
+      "see": "The first scene again, now from inside: guards who yawn too loudly, the grid creaks upward, a hand on a rope",
+      "facts": [
+        "livy-letter-with-a-dead-mans-ring"
+      ]
+    },
+    {
+      "id": "ring-falle",
+      "text": "Mit lautem Krachen stürzt das Gitter herunter. Die Überläufer haben ihre Waffen noch über der Schulter hängen, weil sie sich unter Freunden glaubten, und werden von den Leuten der Stadt angegriffen. Auf Hannibals Soldaten draußen fliegen Steine und Speere von den Mauern. Diesmal ist er es, der in seiner eigenen List gefangen ist, und er zieht ab.",
+      "see": "The grid crashes down; inside men with shields still on their backs; outside Hannibal, the ring on his finger",
+      "facts": [
+        "livy-letter-with-a-dead-mans-ring"
+      ]
+    },
+    {
+      "id": "ende-bilanz",
+      "text": "Rom hat an einem Tag einen Konsul verloren, und auch der andere wird an seinen Wunden sterben. Gewonnen hat Hannibal damit wenig. Die beiden Konsuln hatten eine Schlacht gewollt, die er gut hätte gewinnen können, und nun achtet Crispinus darauf, nicht mehr zu kämpfen.",
+      "see": "Two red banners in the south, one falls, the other draws back into the mountains; Hannibal's stands alone on an empty plain",
+      "facts": [
+        "hoyos-hannibal-defeats-himself-at-salapia",
+        "goldsworthy-mild-terms-bring-towns-back"
+      ]
+    },
+    {
+      "id": "ende-bruder",
+      "text": "Im Süden Italiens kann Hannibal jetzt nur noch verteidigen, was er hat. Seine letzte Hoffnung ist ein zweites Heer, und das soll ihm sein Bruder Hasdrubal aus Spanien bringen. Doch auch Hasdrubal sind die mächtigsten Verbündeten davongelaufen.",
+      "see": "The map glides west over the sea to Spain: a dark camp, and the tents at its edge disappear one after another",
+      "facts": [
+        "hoyos-hannibal-defeats-himself-at-salapia",
+        "livy-spanish-leaders-leave-hasdrubal",
+        "hasdrubal-21-elephants"
+      ]
+    }
+  ]
+}

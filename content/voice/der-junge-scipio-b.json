@@ -1,0 +1,199 @@
+{
+  "script": "der-junge-scipio-b",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats der-junge-scipio-b, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/der-junge-scipio-b/ (outside git).",
+  "beats": [
+    {
+      "id": "auftakt-stille",
+      "text": "Auf dem Marsfeld vor Rom hat das Volk soeben einen Feldherrn gewählt, und zwar einstimmig, bis auf den letzten Mann. Nach einer solchen Wahl müsste gejubelt werden. Stattdessen wird es plötzlich still, weil den Leuten erst jetzt klar wird, was sie getan haben.",
+      "spoken": "Auf dem Marsfeld vor Rom hat das Volk soeben einen Feldherrn gewählt, und zwar einstimmig, bis auf den letzten Mann. Nach einer solchen Wahl müsste gejubelt werden. Stattdessen wird es plötzlich still, weil den Leuten erst jetzt klar wird, was sie getan haben.",
+      "seconds": 12.212
+    },
+    {
+      "id": "auftakt-graeber",
+      "text": "Der Mann, dem sie den Krieg in Spanien anvertraut haben, ist ungefähr vierundzwanzig Jahre alt. Und dort, wohin sie ihn schicken, liegen die Gräber seines Vaters und seines Onkels.",
+      "spoken": "Der Mann, dem sie den Krieg in Spanien anvertraut haben, ist ungefähr vierundzwanzig Jahre alt. Und dort, wohin sie ihn schicken, liegen die Gräber seines Vaters und seines Onkels.",
+      "seconds": 8.985
+    },
+    {
+      "id": "titel",
+      "text": "Folge achtzehn: Der junge Scipio.",
+      "spoken": "Folge achtzehn: Der junge Scipio.",
+      "seconds": 2.229
+    },
+    {
+      "id": "spanien-wert",
+      "text": "Jahrelang war Spanien das einzige Land, aus dem in Rom gute Nachrichten kamen. Dort führten zwei Brüder den Krieg, Publius und Gnaeus Scipio, und sie taten es mit wenig Geld und wenigen Männern. Trotzdem banden sie einen großen Teil von Karthagos Kräften, und sie verhinderten, dass ein zweites Heer aus Spanien nach Italien zog.",
+      "spoken": "Jahrelang war Spanien das einzige Land, aus dem in Rom gute Nachrichten kamen. Dort führten zwei Brüder den Krieg, Publius und Gnaeus Scipio, und sie taten es mit wenig Geld und wenigen Männern. Trotzdem banden sie einen großen Teil von Karthagos Kräften, und sie verhinderten, dass ein zweites Heer aus Spanien nach Italien zog.",
+      "seconds": 16.747
+    },
+    {
+      "id": "spanien-verlust",
+      "text": "Wohl im Jahr 211 vor Christus haben Karthagos Heere beide vernichtet. Publius fiel zuerst, von einer Lanze durchbohrt, und neunundzwanzig Tage später war auch Gnaeus tot. Viele Verbündete verließen die Römer daraufhin. Was die Brüder in Jahren gewonnen hatten, war in weniger als einem Monat fast ganz verloren.",
+      "spoken": "Wohl im Jahr 211 vor Christus haben Karthagos Heere beide vernichtet. Publius fiel zuerst, von einer Lanze durchbohrt, und neunundzwanzig Tage später war auch Gnaeus tot. Viele Verbündete verließen die Römer daraufhin. Was die Brüder in Jahren gewonnen hatten, war in weniger als einem Monat fast ganz verloren.",
+      "seconds": 16.93
+    },
+    {
+      "id": "spanien-marcius",
+      "text": "Die Überlebenden sammelten sich nördlich des Ebro. Weil sie keinen Feldherrn mehr hatten, wählten die Soldaten sich selbst einen, einen jungen Mann namens Marcius, der den Krieg bei Gnaeus gelernt hatte. Mit ihm haben sie dieses kleine Stück Land gehalten. Von dort aus könnte Rom noch einmal anfangen.",
+      "spoken": "Die Überlebenden sammelten sich nördlich des Ebro. Weil sie keinen Feldherrn mehr hatten, wählten die Soldaten sich selbst einen, einen jungen Mann namens Marcius, der den Krieg bei Gnaeus gelernt hatte. Mit ihm haben sie dieses kleine Stück Land gehalten. Von dort aus könnte Rom noch einmal anfangen.",
+      "seconds": 14.597
+    },
+    {
+      "id": "nero-pass",
+      "text": "Zuerst schickt der Senat Gaius Claudius Nero, einen der Belagerer von Capua, mit zwölftausend Mann zu Fuß und elfhundert Reitern. Nero übernimmt das Heer am Ebro, zieht dem Feind sofort entgegen, und schon bald sitzt sein Gegner in einem Tal in der Falle. Es ist Hasdrubal, der Bruder Hannibals. Nero hat den Ausgang des Passes besetzt, und Hasdrubal kommt nicht mehr heraus.",
+      "spoken": "Zuerst schickt der Senat Gaius Claudius Nero, einen der Belagerer von Capua, mit zwölftausend Mann zu Fuß und elfhundert Reitern. Nero übernimmt das Heer am Ebro, zieht dem Feind sofort entgegen, und schon bald sitzt sein Gegner in einem Tal in der Falle. Es ist Hasdrubal, der Bruder Hannibals. Nero hat den Ausgang des Passes besetzt, und Hasdrubal kommt nicht mehr heraus.",
+      "seconds": 19.43
+    },
+    {
+      "id": "nero-angebot",
+      "text": "Hasdrubal lässt ihm ein Angebot machen, das zu gut klingt. Wenn Nero ihn ziehen lässt, will er mit seinem ganzen Heer Spanien verlassen. Nero ist begeistert und stimmt zu, am nächsten Tag über die Einzelheiten zu sprechen, über die Übergabe der Burgen und den Abzug der Besatzungen.",
+      "spoken": "Hasdrubal lässt ihm ein Angebot machen, das zu gut klingt. Wenn Nero ihn ziehen lässt, will er mit seinem ganzen Heer Spanien verlassen. Nero ist begeistert und stimmt zu, am nächsten Tag über die Einzelheiten zu sprechen, über die Übergabe der Burgen und den Abzug der Besatzungen.",
+      "seconds": 13.924
+    },
+    {
+      "id": "nero-naechte",
+      "text": "Noch in derselben Nacht verlassen die ersten Soldaten das Tal auf schmalen Pfaden, und zwar nur wenige, damit es niemand hört. Am Tag redet und schreibt Hasdrubal mit Absicht über lauter Nebensachen, damit man am nächsten Tag weitermachen muss. So gewinnt er einen Tag nach dem anderen und eine Nacht nach der anderen, bis fast sein ganzes Fußvolk draußen ist.",
+      "spoken": "Noch in derselben Nacht verlassen die ersten Soldaten das Tal auf schmalen Pfaden, und zwar nur wenige, damit es niemand hört. Am Tag redet und schreibt Hasdrubal mit Absicht über lauter Nebensachen, damit man am nächsten Tag weitermachen muss. So gewinnt er einen Tag nach dem anderen und eine Nacht nach der anderen, bis fast sein ganzes Fußvolk draußen ist.",
+      "seconds": 17.594
+    },
+    {
+      "id": "nero-nebel",
+      "text": "Dann liegt eines Morgens dichter Nebel über dem Tal. Hasdrubal lässt sich entschuldigen, weil ihm sein Glaube an diesem Tag ernste Geschäfte verbiete, und Nero hat noch immer keinen Verdacht. Im Nebel ziehen die Reiter und die Elefanten ab. Als die Sonne am Vormittag durchkommt, blicken die Römer auf ein leeres Lager.",
+      "spoken": "Dann liegt eines Morgens dichter Nebel über dem Tal. Hasdrubal lässt sich entschuldigen, weil ihm sein Glaube an diesem Tag ernste Geschäfte verbiete, und Nero hat noch immer keinen Verdacht. Im Nebel ziehen die Reiter und die Elefanten ab. Als die Sonne am Vormittag durchkommt, blicken die Römer auf ein leeres Lager.",
+      "seconds": 15.553
+    },
+    {
+      "id": "nero-folge",
+      "text": "Nero jagt ihm nach, aber Hasdrubal lässt sich auf keine Schlacht mehr ein. In Spanien geht es unterdessen weder vor noch zurück, und kein einziges Volk, das von Rom abgefallen ist, kehrt zurück. Der Senat will nun mehr Truppen schicken und einen neuen Feldherrn. Zwei sind dort innerhalb von dreißig Tagen gefallen, und der nächste soll mit besonderer Sorgfalt ausgesucht werden.",
+      "spoken": "Nero jagt ihm nach, aber Hasdrubal lässt sich auf keine Schlacht mehr ein. In Spanien geht es unterdessen weder vor noch zurück, und kein einziges Volk, das von Rom abgefallen ist, kehrt zurück. Der Senat will nun mehr Truppen schicken und einen neuen Feldherrn. Zwei sind dort innerhalb von dreißig Tagen gefallen, und der nächste soll mit besonderer Sorgfalt ausgesucht werden.",
+      "seconds": 18.742
+    },
+    {
+      "id": "wahl-niemand",
+      "text": "Weil man sich auf keinen Namen einigen kann, soll das Volk entscheiden. Man wartet auf Bewerber, aber niemand meldet sich. Am Tag der Wahl blickt die Menge auf ihre berühmtesten Männer, die einander nur ansehen, und das Murren wird lauter. Die Lage sei wohl so verzweifelt, dass keiner mehr nach Spanien gehen wolle.",
+      "spoken": "Weil man sich auf keinen Namen einigen kann, soll das Volk entscheiden. Man wartet auf Bewerber, aber niemand meldet sich. Am Tag der Wahl blickt die Menge auf ihre berühmtesten Männer, die einander nur ansehen, und das Murren wird lauter. Die Lage sei wohl so verzweifelt, dass keiner mehr nach Spanien gehen wolle.",
+      "seconds": 14.829
+    },
+    {
+      "id": "wahl-huegel",
+      "text": "Da tritt ein junger Mann vor und stellt sich auf eine Anhöhe, wo ihn alle sehen können. Es ist Publius Cornelius Scipio, der Sohn des gefallenen Publius. Alle Blicke richten sich auf ihn, die Menge ruft ihm Glück und Erfolg zu, und dann stimmt ein Mann nach dem anderen für ihn. Erst nach der Wahl kommt die Stille.",
+      "spoken": "Da tritt ein junger Mann vor und stellt sich auf eine Anhöhe, wo ihn alle sehen können. Es ist Publius Cornelius Scipio, der Sohn des gefallenen Publius. Alle Blicke richten sich auf ihn, die Menge ruft ihm Glück und Erfolg zu, und dann stimmt ein Mann nach dem anderen für ihn. Erst nach der Wahl kommt die Stille.",
+      "seconds": 15.252
+    },
+    {
+      "id": "wahl-gruende",
+      "text": "Sie fragen sich, ob ihre Zuneigung stärker war als ihr Verstand. Am meisten stört sie sein Alter. Und manche fürchten, dass auf seiner Familie ein Unglück liegt. Ein solches Kommando hatte vor ihm nur bekommen, wer schon ein hohes Amt hinter sich hatte.",
+      "spoken": "Sie fragen sich, ob ihre Zuneigung stärker war als ihr Verstand. Am meisten stört sie sein Alter. Und manche fürchten, dass auf seiner Familie ein Unglück liegt. Ein solches Kommando hatte vor ihm nur bekommen, wer schon ein hohes Amt hinter sich hatte.",
+      "seconds": 12.066
+    },
+    {
+      "id": "jugend-ticinus",
+      "text": "Einen Krieg hat er allerdings schon gesehen, und zwar von Anfang an. Er war wohl achtzehn, als Hannibal nach Italien kam und in einem Reiterkampf seinen Vater einkreiste. Der Vater war schwer verwundet, und die Leibwache des Sohnes traute sich nicht heran. Da soll der Junge ganz allein mitten unter die Feinde geritten sein, bis seine Männer ihm folgen mussten. Der Geschichtsschreiber Coelius gibt den Ruhm dagegen einem Sklaven aus Ligurien.",
+      "spoken": "Einen Krieg hat er allerdings schon gesehen, und zwar von Anfang an. Er war wohl achtzehn, als Hannibal nach Italien kam und in einem Reiterkampf seinen Vater einkreiste. Der Vater war schwer verwundet, und die Leibwache des Sohnes traute sich nicht heran. Da soll der Junge ganz allein mitten unter die Feinde geritten sein, bis seine Männer ihm folgen mussten. Der Geschichtsschreiber Coelius gibt den Ruhm dagegen einem Sklaven aus Ligurien.",
+      "seconds": 20.614
+    },
+    {
+      "id": "jugend-schwert",
+      "text": "Auch die Schlacht von Cannae überlebte er. Kurz danach hörte er, dass einige junge Adlige Rom verloren gaben und mit dem Schiff zu irgendeinem König fliehen wollten. Die anderen wollten darüber beraten. Scipio sagte, jetzt müsse man handeln, ging mit ein paar Männern in das Haus der Verschwörer und hielt ihnen das gezogene Schwert über die Köpfe. Jeder musste schwören, Rom niemals zu verlassen.",
+      "spoken": "Auch die Schlacht von Cannae überlebte er. Kurz danach hörte er, dass einige junge Adlige Rom verloren gaben und mit dem Schiff zu irgendeinem König fliehen wollten. Die anderen wollten darüber beraten. Scipio sagte, jetzt müsse man handeln, ging mit ein paar Männern in das Haus der Verschwörer und hielt ihnen das gezogene Schwert über die Köpfe. Jeder musste schwören, Rom niemals zu verlassen.",
+      "seconds": 19.858
+    },
+    {
+      "id": "jugend-amt",
+      "text": "Auch auf ein Amt hat er nicht gewartet, bis er an der Reihe war. Als er sich um die Stelle eines Ädils bewarb, wollten ihn die Volkstribunen nicht zulassen, weil er zu jung war. Wenn alle Bürger mich wählen wollen, antwortete er, dann bin ich alt genug. So erzählt es Livius. Bei Polybius hat er seiner Mutter vorher von einem Traum berichtet, in dem er gewählt nach Hause kam.",
+      "spoken": "Auch auf ein Amt hat er nicht gewartet, bis er an der Reihe war. Als er sich um die Stelle eines Ädils bewarb, wollten ihn die Volkstribunen nicht zulassen, weil er zu jung war. Wenn alle Bürger mich wählen wollen, antwortete er, dann bin ich alt genug. So erzählt es Livius. Bei Polybius hat er seiner Mutter vorher von einem Traum berichtet, in dem er gewählt nach Hause kam.",
+      "seconds": 18.09
+    },
+    {
+      "id": "goetter-kapitol",
+      "text": "Überhaupt erzählt man sich viel über diesen Mann. Seit er erwachsen ist, beginnt er kein Geschäft, ohne vorher auf das Kapitol zu gehen und lange im Tempel zu sitzen, meistens allein. Manche glauben deshalb, dass er von einem Gott abstammt. Es heißt sogar, im Schlafzimmer seiner Mutter habe man oft eine riesige Schlange gesehen.",
+      "spoken": "Überhaupt erzählt man sich viel über diesen Mann. Seit er erwachsen ist, beginnt er kein Geschäft, ohne vorher auf das Kapitol zu gehen und lange im Tempel zu sitzen, meistens allein. Manche glauben deshalb, dass er von einem Gott abstammt. Es heißt sogar, im Schlafzimmer seiner Mutter habe man oft eine riesige Schlange gesehen.",
+      "seconds": 15.662
+    },
+    {
+      "id": "goetter-rechnung",
+      "text": "Scipio bestätigt solche Geschichten nicht, aber er bestreitet sie auch nicht. Wahrscheinlich weiß er genau, was sie ihm nützen. Soldaten gehen mutiger in die Gefahr, wenn sie glauben, dass ein Gott hinter dem Plan steht, und so lässt er sie in diesem Glauben. Für Polybius beruhen seine Pläne auf Berechnung.",
+      "spoken": "Scipio bestätigt solche Geschichten nicht, aber er bestreitet sie auch nicht. Wahrscheinlich weiß er genau, was sie ihm nützen. Soldaten gehen mutiger in die Gefahr, wenn sie glauben, dass ein Gott hinter dem Plan steht, und so lässt er sie in diesem Glauben. Für Polybius beruhen seine Pläne auf Berechnung.",
+      "seconds": 14.47
+    },
+    {
+      "id": "goetter-rede",
+      "text": "Jetzt sieht er, wie sich die Stimmung auf dem Marsfeld dreht. Er ruft die Menge noch einmal zusammen und spricht über sein Alter, über das Kommando und über den Krieg, der vor ihm liegt. Er redet so stolz und so sicher, dass die Begeisterung zurückkehrt. Am Ende hoffen sie mehr, als ein Mensch eigentlich versprechen kann.",
+      "spoken": "Jetzt sieht er, wie sich die Stimmung auf dem Marsfeld dreht. Er ruft die Menge noch einmal zusammen und spricht über sein Alter, über das Kommando und über den Krieg, der vor ihm liegt. Er redet so stolz und so sicher, dass die Begeisterung zurückkehrt. Am Ende hoffen sie mehr, als ein Mensch eigentlich versprechen kann.",
+      "seconds": 15.134
+    },
+    {
+      "id": "goetter-name",
+      "text": "Vielleicht hatte der Senat sich ohnehin längst für ihn entschieden, und die Wahl sollte das nur noch bestätigen. Einen guten Grund für gerade diesen Mann gab es jedenfalls. Die Völker Spaniens folgen eher einzelnen Anführern als fremden Staaten. Manche waren seinem Vater und seinem Onkel gefolgt, und der Name Scipio könnte sie zurückholen.",
+      "spoken": "Vielleicht hatte der Senat sich ohnehin längst für ihn entschieden, und die Wahl sollte das nur noch bestätigen. Einen guten Grund für gerade diesen Mann gab es jedenfalls. Die Völker Spaniens folgen eher einzelnen Anführern als fremden Staaten. Manche waren seinem Vater und seinem Onkel gefolgt, und der Name Scipio könnte sie zurückholen.",
+      "seconds": 16.858
+    },
+    {
+      "id": "landung-heer",
+      "text": "Mit zehntausend Mann zu Fuß und tausend Reitern segelt Scipio die Küste entlang nach Spanien. In Emporiae geht er an Land, und von dort marschiert er weiter nach Tarraco, wohin ihm schon Gesandte aus der ganzen Provinz entgegenkommen. Zusammen mit den Männern, die Spanien gehalten haben, hat er nun achtundzwanzigtausend Fußsoldaten und dreitausend Reiter.",
+      "spoken": "Mit zehntausend Mann zu Fuß und tausend Reitern segelt Scipio die Küste entlang nach Spanien. In Emporiae geht er an Land, und von dort marschiert er weiter nach Tarraco, wohin ihm schon Gesandte aus der ganzen Provinz entgegenkommen. Zusammen mit den Männern, die Spanien gehalten haben, hat er nun achtundzwanzigtausend Fußsoldaten und dreitausend Reiter.",
+      "seconds": 18.111
+    },
+    {
+      "id": "landung-marcius",
+      "text": "Er besucht die Soldaten in ihren Winterlagern und lobt sie, weil sie nach zwei solchen Niederlagen nicht aufgegeben haben. Marcius, den sie selbst gewählt haben, behält er bei sich und ehrt ihn. Offenbar hat Scipio keine Angst davor, dass ein anderer ihm Ruhm wegnimmt.",
+      "spoken": "Er besucht die Soldaten in ihren Winterlagern und lobt sie, weil sie nach zwei solchen Niederlagen nicht aufgegeben haben. Marcius, den sie selbst gewählt haben, behält er bei sich und ehrt ihn. Offenbar hat Scipio keine Angst davor, dass ein anderer ihm Ruhm wegnimmt.",
+      "seconds": 13.638
+    },
+    {
+      "id": "landung-uebermacht",
+      "text": "Doch sein Heer ist kaum so stark wie jedes einzelne der drei Heere, die Karthago in Spanien stehen hat. Eines führt Hasdrubal, Hannibals Bruder, eines der andere Bruder, Mago, und das dritte ein anderer Hasdrubal, der Sohn Gisgos. Gegen alle drei zugleich zu kämpfen, wäre zu gefährlich.",
+      "spoken": "Doch sein Heer ist kaum so stark wie jedes einzelne der drei Heere, die Karthago in Spanien stehen hat. Eines führt Hasdrubal, Hannibals Bruder, eines der andere Bruder, Mago, und das dritte ein anderer Hasdrubal, der Sohn Gisgos. Gegen alle drei zugleich zu kämpfen, wäre zu gefährlich.",
+      "seconds": 14.65
+    },
+    {
+      "id": "plan-ursache",
+      "text": "Aber er hat Fragen gestellt, schon in Rom und jetzt erst recht. Er wollte wissen, warum sein Vater geschlagen wurde, und er hat zwei Gründe gefunden. Die keltiberischen Verbündeten haben die Römer verraten, und die Brüder hatten ihr Heer geteilt. An der Kraft des Feindes lag es also nicht, und deshalb teilt er die allgemeine Angst vor den Karthagern nicht.",
+      "spoken": "Aber er hat Fragen gestellt, schon in Rom und jetzt erst recht. Er wollte wissen, warum sein Vater geschlagen wurde, und er hat zwei Gründe gefunden. Die keltiberischen Verbündeten haben die Römer verraten, und die Brüder hatten ihr Heer geteilt. An der Kraft des Feindes lag es also nicht, und deshalb teilt er die allgemeine Angst vor den Karthagern nicht.",
+      "seconds": 16.47
+    },
+    {
+      "id": "plan-streit",
+      "text": "Und jetzt macht der Feind denselben Fehler. Seit ihrem Sieg streiten sich die drei Feldherren, und jeder ist in eine andere Ecke des Landes gezogen. Dabei behandeln sie die Völker, die ihnen gehorchen, schlecht.",
+      "spoken": "Und jetzt macht der Feind denselben Fehler. Seit ihrem Sieg streiten sich die drei Feldherren, und jeder ist in eine andere Ecke des Landes gezogen. Dabei behandeln sie die Völker, die ihnen gehorchen, schlecht.",
+      "seconds": 10.22
+    },
+    {
+      "id": "plan-wahl",
+      "text": "Es liegt nahe, einen von ihnen anzugreifen, bevor die anderen ihm helfen können. Doch Scipio sieht darin eine Falle. Wenn der Angegriffene zurückweicht und die anderen herankommen, ist er eingekreist, und dann trifft ihn dasselbe Unglück wie seinen Vater und seinen Onkel. Also greift er keinen von ihnen an.",
+      "spoken": "Es liegt nahe, einen von ihnen anzugreifen, bevor die anderen ihm helfen können. Doch Scipio sieht darin eine Falle. Wenn der Angegriffene zurückweicht und die anderen herankommen, ist er eingekreist, und dann trifft ihn dasselbe Unglück wie seinen Vater und seinen Onkel. Also greift er keinen von ihnen an.",
+      "seconds": 15.372
+    },
+    {
+      "id": "plan-stadt",
+      "text": "Er hat nämlich gehört, dass alle drei Heere mindestens zehn Tagesmärsche von einem Ort entfernt sind, der ihnen wichtiger sein müsste als jeder andere. Neukarthago ist ihre Stadt am Meer, mit einem Hafen für eine ganze Flotte. Dort liegt der größte Teil ihres Geldes und ihrer Waffen, und dort halten sie die Geiseln aus ganz Spanien fest, damit deren Familien gehorchen.",
+      "spoken": "Er hat nämlich gehört, dass alle drei Heere mindestens zehn Tagesmärsche von einem Ort entfernt sind, der ihnen wichtiger sein müsste als jeder andere. Neukarthago ist ihre Stadt am Meer, mit einem Hafen für eine ganze Flotte. Dort liegt der größte Teil ihres Geldes und ihrer Waffen, und dort halten sie die Geiseln aus ganz Spanien fest, damit deren Familien gehorchen.",
+      "seconds": 17.885
+    },
+    {
+      "id": "plan-tausend",
+      "text": "Bewacht wird das alles von nur ungefähr tausend Soldaten. Weil fast das ganze Land Karthago gehört, kommt niemand auf den Gedanken, dass jemand diese Stadt angreifen könnte. Nicht einmal den Ebro lassen die drei Feldherren beobachten, obwohl sie wissen müssten, dass ein neuer Römer mit frischen Truppen angekommen ist. Vielleicht halten sie ihn für zu jung, um gefährlich zu sein.",
+      "spoken": "Bewacht wird das alles von nur ungefähr tausend Soldaten. Weil fast das ganze Land Karthago gehört, kommt niemand auf den Gedanken, dass jemand diese Stadt angreifen könnte. Nicht einmal den Ebro lassen die drei Feldherren beobachten, obwohl sie wissen müssten, dass ein neuer Römer mit frischen Truppen angekommen ist. Vielleicht halten sie ihn für zu jung, um gefährlich zu sein.",
+      "seconds": 18.713
+    },
+    {
+      "id": "plan-fischer",
+      "text": "Die Stadt liegt zwischen dem Meer und einer Lagune, und nur ein schmaler Streifen verbindet sie mit dem Festland. Im Winter befragt Scipio Leute, die sie kennen, und darunter sind Fischer. Von ihnen erfährt er, dass die Lagune flach ist. An den meisten Stellen kann man hindurchwaten, und gegen Abend zieht sich das Wasser gewöhnlich noch weiter zurück.",
+      "spoken": "Die Stadt liegt zwischen dem Meer und einer Lagune, und nur ein schmaler Streifen verbindet sie mit dem Festland. Im Winter befragt Scipio Leute, die sie kennen, und darunter sind Fischer. Von ihnen erfährt er, dass die Lagune flach ist. An den meisten Stellen kann man hindurchwaten, und gegen Abend zieht sich das Wasser gewöhnlich noch weiter zurück.",
+      "seconds": 16.436
+    },
+    {
+      "id": "plan-laelius",
+      "text": "Davon erfährt niemand etwas außer Gaius Laelius, der die Flotte führt und seit seiner Jugend bei Scipio ist. Sonst sagt er keinem, wohin es geht. Drei feindliche Heere stehen mindestens zehn Tagesmärsche von der Stadt entfernt, und er muss schneller sein als sie.",
+      "spoken": "Davon erfährt niemand etwas außer Gaius Laelius, der die Flotte führt und seit seiner Jugend bei Scipio ist. Sonst sagt er keinem, wohin es geht. Drei feindliche Heere stehen mindestens zehn Tagesmärsche von der Stadt entfernt, und er muss schneller sein als sie.",
+      "seconds": 13.198
+    }
+  ]
+}

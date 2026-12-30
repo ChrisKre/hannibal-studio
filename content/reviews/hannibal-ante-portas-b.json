@@ -1,0 +1,1212 @@
+{
+  "script": "hannibal-ante-portas-b",
+  "hash": "740473622fc6cc4eda1ce22dabbb1214eeeb1c482bd3dbb6608f6e3c05d2abf4",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "auftakt-bote",
+      "n": 1,
+      "text": "Ein Bote aus der Stadt Fregellae ist einen Tag und eine Nacht ohne Pause unterwegs gewesen, und was er nach Rom bringt, versetzt die ganze Stadt in Schrecken.",
+      "verdict": "supported",
+      "reason": "Livy 26.9 [6]"
+    },
+    {
+      "beat": "auftakt-bote",
+      "n": 2,
+      "text": "Hannibal kommt.",
+      "verdict": "supported",
+      "reason": "Livy 26.9 [5]-[6], Polybius 9.6"
+    },
+    {
+      "beat": "auftakt-bote",
+      "n": 3,
+      "text": "Die Menschen laufen durch die Straßen, und zu dem, was sie gehört haben, erfinden sie noch etwas dazu.",
+      "verdict": "supported",
+      "reason": "Livy 26.9 [6]"
+    },
+    {
+      "beat": "auftakt-frauen",
+      "n": 1,
+      "text": "Die Männer besetzen die Mauern.",
+      "verdict": "supported",
+      "reason": "Polybius 9.6"
+    },
+    {
+      "beat": "auftakt-frauen",
+      "n": 2,
+      "text": "Die Frauen eilen zu den Tempeln, fegen mit ihrem offenen Haar die Altäre und bitten die Götter auf den Knien, sie und ihre Kinder vor dem Feind zu retten.",
+      "verdict": "supported",
+      "reason": "Livy 26.9 [7]-[8]"
+    },
+    {
+      "beat": "auftakt-verdacht",
+      "n": 1,
+      "text": "In der Stadt haben sie einen schlimmen Verdacht.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "auftakt-verdacht",
+      "n": 2,
+      "text": "So nah würde Hannibal sich nicht heranwagen, wenn die römischen Heere vor Capua nicht vernichtet wären.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "auftakt-verdacht",
+      "n": 3,
+      "text": "Doch diese Heere sind nicht vernichtet.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "auftakt-verdacht",
+      "n": 4,
+      "text": "Capua wird noch immer belagert, und genau deshalb kommt er.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge sechzehn: Hannibal vor den Toren.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "lage-jahr",
+      "n": 1,
+      "text": "Im Jahr 211 vor Christus, fünf Jahre nach dem Sieg von Cannae, muss Hannibal sich zwischen zwei Orten entscheiden.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "lage-jahr",
+      "n": 2,
+      "text": "Tarent im Süden Italiens gehört ihm, aber in der Burg der Stadt sitzen noch immer Römer.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "lage-jahr",
+      "n": 3,
+      "text": "Und Capua, das nach Cannae zu ihm übergegangen ist, wird von den Römern belagert.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "lage-wahl",
+      "n": 1,
+      "text": "Er will beides, die Burg und Capua, und er entscheidet sich für Capua.",
+      "verdict": "supported",
+      "reason": "Livy 26.5 [1]-[2]"
+    },
+    {
+      "beat": "lage-wahl",
+      "n": 2,
+      "text": "Denn auf diese Stadt sehen jetzt alle, seine Verbündeten ebenso wie seine Feinde.",
+      "verdict": "supported",
+      "reason": "Livy 26.5 [2]"
+    },
+    {
+      "beat": "lage-wahl",
+      "n": 3,
+      "text": "An ihr werden sie ablesen, wie es einer Stadt ergeht, die Rom verlassen hat.",
+      "verdict": "supported",
+      "reason": "Livy 26.5 [2]"
+    },
+    {
+      "beat": "lage-ring",
+      "n": 1,
+      "text": "Vor Capua liegen drei römische Heere mit zusammen sechs Legionen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "lage-ring",
+      "n": 2,
+      "text": "Sie haben einen doppelten Graben und einen doppelten Wall um die Stadt gezogen, damit niemand hinaus- und niemand hineinkommt.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "lage-ring",
+      "n": 3,
+      "text": "Ihr Getreide wird auf dem Fluss Volturnus herangebracht, den sie mit befestigten Posten sichern.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "lage-ring",
+      "n": 4,
+      "text": "So können sie lange an einem Ort bleiben, und statt die Stadt zu stürmen, schneiden sie sie von allem ab.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "lage-hunger",
+      "n": 1,
+      "text": "In der Stadt ist er längst angekommen.",
+      "verdict": "supported",
+      "reason": "Livy 25.13 [1], 26.4 [1]"
+    },
+    {
+      "beat": "lage-hunger",
+      "n": 2,
+      "text": "Die Römer haben die Leute von Capua daran gehindert, ihre Felder zu bestellen, und jetzt halten die Sklaven und die einfachen Menschen die Not nicht mehr aus.",
+      "verdict": "supported",
+      "reason": "Livy 25.13 [1], 26.4 [1]"
+    },
+    {
+      "beat": "lage-hunger",
+      "n": 3,
+      "text": "Durch die Wachen kommt kaum noch jemand.",
+      "verdict": "supported",
+      "reason": "Livy 26.4 [1]"
+    },
+    {
+      "beat": "lage-hunger",
+      "n": 4,
+      "text": "Nur ein Numidier schafft es, nachts mitten durch das römische Lager zu gehen, mit einem Brief für Hannibal.",
+      "verdict": "supported",
+      "reason": "Livy 26.4 [1]-[2]"
+    },
+    {
+      "beat": "angriff-tal",
+      "n": 1,
+      "text": "Hannibal lässt einen großen Teil seines Trosses und alle schwer Bewaffneten im Land der Bruttier zurück, damit er schnell vorankommt.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "angriff-tal",
+      "n": 2,
+      "text": "Mit ausgesuchten Fußsoldaten und Reitern eilt er nach Kampanien, und dreiunddreißig Elefanten halten mit ihm Schritt.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "angriff-tal",
+      "n": 3,
+      "text": "In einem verborgenen Tal hinter dem Berg Tifata, der über Capua aufragt, schlägt er sein Lager auf.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "angriff-tal",
+      "n": 4,
+      "text": "Von dort lässt er der Stadt sagen, wann er angreifen wird, damit sie zur selben Zeit aus allen Toren hervorbricht.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "angriff-wall",
+      "n": 1,
+      "text": "Die Römer kommen ihm nicht entgegen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "angriff-wall",
+      "n": 2,
+      "text": "Sie fürchten seine Reiter, die sie in den früheren Schlachten besiegt haben, und sie wissen, dass Pferde ihnen hinter einem Wall nichts anhaben können.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "angriff-wall",
+      "n": 3,
+      "text": "Eine offene Schlacht bekommt Hannibal also nicht.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "angriff-zwei",
+      "n": 1,
+      "text": "Der Angriff kommt von zwei Seiten zugleich.",
+      "verdict": "supported",
+      "reason": "Livy 26.5 [5]-[6]"
+    },
+    {
+      "beat": "angriff-zwei",
+      "n": 2,
+      "text": "Von außen stürmt Hannibal heran, und aus der Stadt brechen die Männer von Capua hervor, gemeinsam mit der karthagischen Besatzung.",
+      "verdict": "supported",
+      "reason": "Livy 26.5 [6]"
+    },
+    {
+      "beat": "angriff-zwei",
+      "n": 3,
+      "text": "Die Römer teilen ihre Truppen auf, damit keine Stelle ohne Schutz bleibt.",
+      "verdict": "supported",
+      "reason": "Livy 26.5 [7]"
+    },
+    {
+      "beat": "angriff-zwei",
+      "n": 4,
+      "text": "Appius Claudius steht gegen Capua, Quintus Fulvius gegen Hannibal.",
+      "verdict": "supported",
+      "reason": "Livy 26.5 [8]"
+    },
+    {
+      "beat": "angriff-bronze",
+      "n": 1,
+      "text": "Auf der Mauer von Capua steht, wer nicht kämpfen kann.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "angriff-bronze",
+      "n": 2,
+      "text": "Sie schlagen auf Bronze, wie man es sonst in stillen Nächten tut, wenn sich der Mond verfinstert, und ihr Lärm ist so gewaltig, dass er selbst die Kämpfenden ablenkt.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "angriff-legion",
+      "n": 1,
+      "text": "Appius hält die Männer aus Capua ohne große Mühe vom Wall fern.",
+      "verdict": "supported",
+      "reason": "Livy 26.5 [10]"
+    },
+    {
+      "beat": "angriff-legion",
+      "n": 2,
+      "text": "Auf der anderen Seite aber wird es gefährlich, weil dort die sechste Legion zurückweicht.",
+      "verdict": "supported",
+      "reason": "Livy 26.5 [10]-[11]"
+    },
+    {
+      "beat": "angriff-legion",
+      "n": 3,
+      "text": "Durch die Lücke dringt eine Kohorte Spanier mit drei Elefanten bis an den Wall.",
+      "verdict": "supported",
+      "reason": "Livy 26.5 [11]"
+    },
+    {
+      "beat": "angriff-legion",
+      "n": 4,
+      "text": "Entweder brechen sie jetzt in das Lager ein, oder die Römer schneiden sie von ihren eigenen Leuten ab.",
+      "verdict": "supported",
+      "reason": "Livy 26.5 [11]"
+    },
+    {
+      "beat": "angriff-navius",
+      "n": 1,
+      "text": "Fulvius schickt seine besten Zenturionen gegen sie.",
+      "verdict": "supported",
+      "reason": "Livy 26.5 [12], best read as foremost"
+    },
+    {
+      "beat": "angriff-navius",
+      "n": 2,
+      "text": "Einer von ihnen heißt Navius, ein Mann von riesigem Wuchs.",
+      "verdict": "supported",
+      "reason": "Livy 26.5 [12], [16]"
+    },
+    {
+      "beat": "angriff-navius",
+      "n": 3,
+      "text": "Er nimmt dem Fahnenträger das Feldzeichen ab und droht, es mitten unter die Feinde zu werfen, wenn seine Soldaten ihm nicht folgen.",
+      "verdict": "supported",
+      "reason": "Livy 26.5 [15]"
+    },
+    {
+      "beat": "angriff-navius",
+      "n": 4,
+      "text": "Von allen Seiten fliegen Speere auf ihn, doch weder die Geschosse noch die Menge der Feinde können ihn aufhalten.",
+      "verdict": "supported",
+      "reason": "Livy 26.5 [17]"
+    },
+    {
+      "beat": "angriff-elefanten",
+      "n": 1,
+      "text": "Die Elefanten sterben oben auf dem Wall.",
+      "verdict": "supported",
+      "reason": "Livy 26.6 [1]"
+    },
+    {
+      "beat": "angriff-elefanten",
+      "n": 2,
+      "text": "Ihre Körper füllen den Graben, und die Feinde können über sie hinweggehen wie über eine Brücke.",
+      "verdict": "supported",
+      "reason": "Livy 26.6 [2]"
+    },
+    {
+      "beat": "angriff-elefanten",
+      "n": 3,
+      "text": "Auf den toten Tieren beginnt ein furchtbares Gemetzel, und als Hannibal sieht, dass seine Spanier fallen und das Lager trotzdem hält, bricht er den Angriff ab.",
+      "verdict": "supported",
+      "reason": "Livy 26.6 [2], [6]"
+    },
+    {
+      "beat": "angriff-ende",
+      "n": 1,
+      "text": "Auch die Männer aus Capua sind inzwischen bis an ihr Tor zurückgedrängt.",
+      "verdict": "supported",
+      "reason": "Livy 26.6 [3]"
+    },
+    {
+      "beat": "angriff-ende",
+      "n": 2,
+      "text": "Dort trifft ein Speer Appius Claudius unter der linken Schulter in die Brust, und der Vorstoß der Römer endet.",
+      "verdict": "supported",
+      "reason": "Livy 26.6 [5]"
+    },
+    {
+      "beat": "angriff-ende",
+      "n": 3,
+      "text": "Fulvius könnte Hannibal nun verfolgen, aber er ruft seine Legionen zurück.",
+      "verdict": "supported",
+      "reason": "Livy 26.6 [7]"
+    },
+    {
+      "beat": "angriff-ende",
+      "n": 4,
+      "text": "Ihm genügt es, dass Capua und Hannibal jetzt beide wissen, wie wenig er für diese Stadt tun kann.",
+      "verdict": "supported",
+      "reason": "Livy 26.6 [7]"
+    },
+    {
+      "beat": "angriff-andere",
+      "n": 1,
+      "text": "Andere erzählen diesen Kampf eher als Schrecken denn als Schlacht.",
+      "verdict": "supported",
+      "reason": "Livy 26.6 [9]"
+    },
+    {
+      "beat": "angriff-andere",
+      "n": 2,
+      "text": "Bei ihnen brechen Numidier und Spanier überraschend in das Lager ein, und die Elefanten trampeln die Zelte nieder.",
+      "verdict": "supported",
+      "reason": "Livy 26.6 [9]-[10]"
+    },
+    {
+      "beat": "angriff-andere",
+      "n": 3,
+      "text": "Männer, die Hannibal geschickt hat, rufen auf Lateinisch, das Lager sei verloren, und die Konsuln hätten die Flucht in die Berge befohlen.",
+      "verdict": "supported",
+      "reason": "Livy 26.6 [11]"
+    },
+    {
+      "beat": "angriff-andere",
+      "n": 4,
+      "text": "Doch die List wird schnell durchschaut.",
+      "verdict": "supported",
+      "reason": "Livy 26.6 [12]"
+    },
+    {
+      "beat": "angriff-andere",
+      "n": 5,
+      "text": "In beiden Erzählungen bleibt der Ring geschlossen.",
+      "verdict": "supported",
+      "reason": "Livy 26.6 [6], [12]-[13]"
+    },
+    {
+      "beat": "not-futter",
+      "n": 1,
+      "text": "Jetzt wird für Hannibal ausgerechnet das zur Last, was ihn stark macht.",
+      "verdict": "supported",
+      "reason": "Polybius 9.4"
+    },
+    {
+      "beat": "not-futter",
+      "n": 2,
+      "text": "Seine Pferde brauchen Futter, aber die Römer haben ringsum alle Weiden vernichtet.",
+      "verdict": "supported",
+      "reason": "Polybius 9.4"
+    },
+    {
+      "beat": "not-futter",
+      "n": 3,
+      "text": "Mit den Reitern kann er nicht bleiben, und ohne sie wagt er es nicht, noch einmal ein befestigtes Lager anzugreifen.",
+      "verdict": "supported",
+      "reason": "Polybius 9.4"
+    },
+    {
+      "beat": "not-futter",
+      "n": 4,
+      "text": "Außerdem fürchtet er die neuen Konsuln, die heranrücken und ihm den Nachschub abschneiden könnten.",
+      "verdict": "supported",
+      "reason": "Polybius 9.4"
+    },
+    {
+      "beat": "not-gehen",
+      "n": 1,
+      "text": "Doch einfach abziehen kann er auch nicht.",
+      "verdict": "supported",
+      "reason": "Polybius 9.5, Livy 26.7 [6]"
+    },
+    {
+      "beat": "not-gehen",
+      "n": 2,
+      "text": "Er fürchtet, dass Capua sich für aufgegeben hält, sobald er fort ist, und sich den Römern sofort ergibt.",
+      "verdict": "supported",
+      "reason": "Polybius 9.5, Livy 26.7 [6]"
+    },
+    {
+      "beat": "idee-rom",
+      "n": 1,
+      "text": "Also gibt er den offenen Angriff auf und fasst einen anderen Plan.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "idee-rom",
+      "n": 2,
+      "text": "Er wird auf Rom marschieren.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "idee-rechnung",
+      "n": 1,
+      "text": "Wenn er plötzlich vor der Stadt steht, gelingt ihm im ersten Schrecken vielleicht sogar etwas gegen Rom selbst.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "idee-rechnung",
+      "n": 2,
+      "text": "Gelingt es nicht, dann müssen die Feldherren vor Capua ihrer Heimat zu Hilfe eilen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "idee-rechnung",
+      "n": 3,
+      "text": "Ziehen sie alle ab, ist Capua frei.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "idee-rechnung",
+      "n": 4,
+      "text": "Teilen sie ihr Heer, dann werden beide Hälften schwächer, und er kann sie einzeln schlagen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "idee-rechnung",
+      "n": 5,
+      "text": "Ob Capua frei wird, hängt also daran, dass sie sich bewegen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "idee-cannae",
+      "n": 1,
+      "text": "Nach Rom hat er schon immer gewollt.",
+      "verdict": "supported",
+      "reason": "Livy 26.7 [3]"
+    },
+    {
+      "beat": "idee-cannae",
+      "n": 2,
+      "text": "Nach der Schlacht von Cannae hat ihn sein Reiterführer Maharbal gedrängt, sofort loszureiten, und Hannibal hat sich Zeit zum Nachdenken genommen.",
+      "verdict": "supported",
+      "reason": "Livy 22.51 [2]-[3]"
+    },
+    {
+      "beat": "idee-cannae",
+      "n": 3,
+      "text": "Viele murren, dass er damals die Gelegenheit verpasst hat, und er selbst streitet es nicht ab.",
+      "verdict": "supported",
+      "reason": "Livy 26.7 [3]"
+    },
+    {
+      "beat": "idee-cannae",
+      "n": 4,
+      "text": "Jetzt holt er den Marsch nach, fünf Jahre später und mit römischen Heeren in ganz Italien.",
+      "verdict": "supported",
+      "reason": "Hoyos c11.2, Livy 26.8 [2]"
+    },
+    {
+      "beat": "abzug-brief",
+      "n": 1,
+      "text": "Zuerst muss Capua davon erfahren.",
+      "verdict": "supported",
+      "reason": "Polybius 9.5"
+    },
+    {
+      "beat": "abzug-brief",
+      "n": 2,
+      "text": "Einer von Hannibals Afrikanern läuft zum Schein zu den Römern über und schleicht sich aus ihrem Lager in die Stadt.",
+      "verdict": "supported",
+      "reason": "Livy 26.7 [6], Polybius 9.5"
+    },
+    {
+      "beat": "abzug-brief",
+      "n": 3,
+      "text": "Der Brief, den er bei sich trägt, erklärt den Plan und bittet die Belagerten um Geduld.",
+      "verdict": "supported",
+      "reason": "Livy 26.7 [7]-[8], Polybius 9.5"
+    },
+    {
+      "beat": "abzug-brief",
+      "n": 4,
+      "text": "Nur ein paar Tage noch, dann werde der Ring sich auflösen.",
+      "verdict": "supported",
+      "reason": "Livy 26.7 [8]"
+    },
+    {
+      "beat": "abzug-nacht",
+      "n": 1,
+      "text": "Auf dem Volturnus lässt Hannibal so viele Boote sammeln, dass das ganze Heer in einer einzigen Nacht übersetzen kann, und seine Männer bereiten Essen für zehn Tage vor.",
+      "verdict": "supported",
+      "reason": "Livy 26.7 [9]-[10]"
+    },
+    {
+      "beat": "abzug-nacht",
+      "n": 2,
+      "text": "Am Ende des fünften Tages nach seiner Ankunft nehmen sie wie gewohnt ihr Abendessen ein.",
+      "verdict": "supported",
+      "reason": "Polybius 9.5"
+    },
+    {
+      "beat": "abzug-nacht",
+      "n": 3,
+      "text": "Die Wachfeuer lassen sie brennen.",
+      "verdict": "supported",
+      "reason": "Polybius 9.5"
+    },
+    {
+      "beat": "abzug-nacht",
+      "n": 4,
+      "text": "Als es hell wird, ist das Heer auf der anderen Seite des Flusses, und das Lager ist leer.",
+      "verdict": "supported",
+      "reason": "Livy 26.7 [10], Polybius 9.5"
+    },
+    {
+      "beat": "weg-zwei",
+      "n": 1,
+      "text": "Bei Polybius ahnt in Rom niemand etwas.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "weg-zwei",
+      "n": 2,
+      "text": "Hannibal zieht in großer Eile durch das Land der Samniten, und während die Stadt noch an nichts anderes denkt als an Capua, ist er schon fast vor ihren Mauern.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "weg-zwei",
+      "n": 3,
+      "text": "Bei Livius dagegen haben Überläufer den Plan verraten, bevor er überhaupt aufgebrochen ist, und Fulvius hat den Senat gewarnt.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "senat-asina",
+      "n": 1,
+      "text": "Der Senat tritt in höchster Eile zusammen, und der erste Vorschlag ist genau der, auf den Hannibal hofft.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "senat-asina",
+      "n": 2,
+      "text": "Publius Cornelius Asina will alle Feldherren und alle Heere aus ganz Italien zurückholen, um die Stadt zu schützen, ohne Rücksicht auf Capua.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "senat-fabius",
+      "n": 1,
+      "text": "Fabius widerspricht.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "senat-fabius",
+      "n": 2,
+      "text": "Es ist derselbe Fabius, der Hannibal schon früher die Schlacht verweigert hat.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "senat-fabius",
+      "n": 3,
+      "text": "Nach dem Sieg von Cannae, sagt er, hat Hannibal es nicht gewagt, vor die Stadt zu ziehen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "senat-fabius",
+      "n": 4,
+      "text": "Nun hat man ihn sogar vor Capua zurückgeschlagen, und da soll er hoffen, Rom zu erobern.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "senat-fabius",
+      "n": 5,
+      "text": "Er kommt nicht, um Rom zu belagern, er kommt, um Capua zu befreien.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "senat-fabius",
+      "n": 6,
+      "text": "Und es wäre eine Schande, sich von seinen Drohungen dort wegtreiben zu lassen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "senat-beschluss",
+      "n": 1,
+      "text": "Am Ende setzt sich ein Mittelweg durch.",
+      "verdict": "supported",
+      "reason": "Livy 26.8 [6]"
+    },
+    {
+      "beat": "senat-beschluss",
+      "n": 2,
+      "text": "Der Senat überlässt die Entscheidung den Feldherren vor Capua, weil nur sie wissen, wie viele Männer der Ring braucht.",
+      "verdict": "supported",
+      "reason": "Livy 26.8 [6]-[8]"
+    },
+    {
+      "beat": "senat-beschluss",
+      "n": 3,
+      "text": "Wenn einer von ihnen mit einem Teil des Heeres kommen kann, ohne dass die Belagerung darunter leidet, dann soll er kommen.",
+      "verdict": "supported",
+      "reason": "Livy 26.8 [7]-[8]"
+    },
+    {
+      "beat": "rennen-fulvius",
+      "n": 1,
+      "text": "Weil Appius noch an seiner Wunde leidet, übernimmt Fulvius den Marsch.",
+      "verdict": "supported",
+      "reason": "Livy 26.8 [8]-[9]"
+    },
+    {
+      "beat": "rennen-fulvius",
+      "n": 2,
+      "text": "Aus allen drei Heeren wählt er ungefähr fünfzehntausend Fußsoldaten und tausend Reiter aus.",
+      "verdict": "supported",
+      "reason": "Livy 26.8 [9]"
+    },
+    {
+      "beat": "rennen-fulvius",
+      "n": 3,
+      "text": "Schon am Volturnus sitzt er fest, weil Hannibal die Boote verbrannt hat und weil es kaum Holz gibt, aus dem man Flöße bauen könnte.",
+      "verdict": "supported",
+      "reason": "Livy 26.9 [4]"
+    },
+    {
+      "beat": "rennen-strasse",
+      "n": 1,
+      "text": "Doch danach ist sein Weg frei.",
+      "verdict": "supported",
+      "reason": "Livy 26.9 [5]"
+    },
+    {
+      "beat": "rennen-strasse",
+      "n": 2,
+      "text": "Er hat den Städten an der Via Appia Boten vorausgeschickt, und so steht an der Straße überall Essen für seine Soldaten bereit.",
+      "verdict": "supported",
+      "reason": "Livy 26.8 [10]-[11], 26.9 [5]"
+    },
+    {
+      "beat": "rennen-strasse",
+      "n": 3,
+      "text": "Sie treiben einander zur Eile an, weil sie wissen, dass sie ihre Heimat verteidigen werden.",
+      "verdict": "supported",
+      "reason": "Livy 26.9 [5]"
+    },
+    {
+      "beat": "rennen-hannibal",
+      "n": 1,
+      "text": "Hannibal zieht, so erzählt es Livius, zur selben Zeit auf der Via Latina heran, und er lässt sich unterwegs Zeit zum Plündern, hier einen Tag und dort zwei.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rennen-hannibal",
+      "n": 2,
+      "text": "Am Fluss Liris haben die Leute von Fregellae die Brücke abgebrochen, um ihn aufzuhalten, und dafür verwüstet er ihr Land besonders schwer.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rennen-hannibal",
+      "n": 3,
+      "text": "Von hier kommt der Bote, der Rom in Schrecken versetzt.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rom-wachen",
+      "n": 1,
+      "text": "In Rom steht nun auf der Burg, auf dem Kapitol und rings auf den Mauern eine Wache.",
+      "verdict": "supported",
+      "reason": "Livy 26.9 [9]"
+    },
+    {
+      "beat": "rom-wachen",
+      "n": 2,
+      "text": "Der Senat hält sich auf dem Forum bereit, falls die Beamten seinen Rat brauchen.",
+      "verdict": "supported",
+      "reason": "Livy 26.9 [9]"
+    },
+    {
+      "beat": "rom-wachen",
+      "n": 3,
+      "text": "Mitten in diese Unruhe kommt die Nachricht, dass Fulvius mit einem Heer aus Capua unterwegs ist.",
+      "verdict": "supported",
+      "reason": "Livy 26.9 [10]"
+    },
+    {
+      "beat": "rom-lager",
+      "n": 1,
+      "text": "Hannibal rückt unterdessen immer näher.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rom-lager",
+      "n": 2,
+      "text": "Seine Numidier reiten voraus, und unter den Fliehenden töten oder fangen sie Menschen jeden Alters.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rom-lager",
+      "n": 3,
+      "text": "Bei Livius lagert er zuerst acht Meilen vor Rom und dann am Fluss Anio, nur noch drei Meilen von der Stadt entfernt.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rom-fulvius",
+      "n": 1,
+      "text": "Doch jetzt zieht auch Fulvius ein.",
+      "verdict": "supported",
+      "reason": "Livy 26.10 [1]"
+    },
+    {
+      "beat": "rom-fulvius",
+      "n": 2,
+      "text": "Er führt seine Soldaten quer durch Rom und schlägt auf der anderen Seite sein Lager auf, zwischen dem Esquilinischen und dem Collinischen Tor.",
+      "verdict": "supported",
+      "reason": "Livy 26.10 [1]"
+    },
+    {
+      "beat": "tor-ritt",
+      "n": 1,
+      "text": "Auf eben dieses Collinische Tor reitet Hannibal zu, mit zweitausend Reitern.",
+      "verdict": "supported",
+      "reason": "Livy, Latin 26.10 [3]"
+    },
+    {
+      "beat": "tor-ritt",
+      "n": 2,
+      "text": "So dicht er kann, reitet er an der Mauer entlang, bis zum Tempel des Herkules, und betrachtet in aller Ruhe die Stadt.",
+      "verdict": "supported",
+      "reason": "Livy 26.10 [3]-[4]"
+    },
+    {
+      "beat": "tor-ritt",
+      "n": 3,
+      "text": "So nah war er ihr noch nie, und er wird sie nie wieder sehen.",
+      "verdict": "supported",
+      "reason": "Polybius 9.6, Hoyos c11.2"
+    },
+    {
+      "beat": "tor-reiter",
+      "n": 1,
+      "text": "Fulvius findet es unerträglich, dass der Feind sich das so gemächlich erlaubt, und schickt seine Reiter hinaus.",
+      "verdict": "supported",
+      "reason": "Livy 26.10 [4]"
+    },
+    {
+      "beat": "tor-reiter",
+      "n": 2,
+      "text": "Die Konsuln wollen ihm helfen.",
+      "verdict": "supported",
+      "reason": "Livy 26.10 [5]"
+    },
+    {
+      "beat": "tor-reiter",
+      "n": 3,
+      "text": "In der Stadt haben sie zwölfhundert Numidier, die zu den Römern übergelaufen sind, und für einen Kampf zwischen Gärten, Gräbern und Hohlwegen gibt es keine besseren Leute.",
+      "verdict": "supported",
+      "reason": "Livy 26.10 [5]-[6]"
+    },
+    {
+      "beat": "tor-reiter",
+      "n": 4,
+      "text": "Nur stehen sie auf dem Aventin, und ihr Weg führt mitten durch Rom.",
+      "verdict": "supported",
+      "reason": "Livy 26.10 [5]"
+    },
+    {
+      "beat": "tor-steine",
+      "n": 1,
+      "text": "Vom Kapitol aus sehen einige, wie numidische Reiter den Hügel herunterkommen, und sie schreien, der Aventin sei gefallen.",
+      "verdict": "supported",
+      "reason": "Livy 26.10 [6]"
+    },
+    {
+      "beat": "tor-steine",
+      "n": 2,
+      "text": "In Panik flüchten die Menschen in ihre Häuser und auf die Dächer, und von dort werfen sie Steine und Speere auf ihre eigenen Leute.",
+      "verdict": "supported",
+      "reason": "Livy 26.10 [7]"
+    },
+    {
+      "beat": "tor-steine",
+      "n": 3,
+      "text": "Niemand kann den Irrtum aufklären, weil die Straßen voller Bauern und Vieh sind, die vor Hannibal in die Stadt geflohen sind.",
+      "verdict": "supported",
+      "reason": "Livy 26.10 [8]"
+    },
+    {
+      "beat": "tor-steine",
+      "n": 4,
+      "text": "Draußen vor der Mauer siegen die römischen Reiter trotzdem.",
+      "verdict": "supported",
+      "reason": "Livy 26.10 [9]"
+    },
+    {
+      "beat": "schlacht-hagel",
+      "n": 1,
+      "text": "Am nächsten Tag geht Hannibal über den Anio und stellt sein ganzes Heer auf.",
+      "verdict": "supported",
+      "reason": "Livy 26.11 [1]"
+    },
+    {
+      "beat": "schlacht-hagel",
+      "n": 2,
+      "text": "Auch Fulvius und die Konsuln weichen nicht aus, und wer diese Schlacht gewinnt, dem fällt Rom zu.",
+      "verdict": "supported",
+      "reason": "Livy 26.11 [1]-[2]"
+    },
+    {
+      "beat": "schlacht-hagel",
+      "n": 3,
+      "text": "Da bricht ein Unwetter los, Regen und Hagel, so heftig, dass die Männer kaum noch ihre Waffen halten können, und beide Heere kehren in ihre Lager zurück.",
+      "verdict": "supported",
+      "reason": "Livy 26.11 [2]"
+    },
+    {
+      "beat": "schlacht-hagel",
+      "n": 4,
+      "text": "Am Tag darauf stehen sie wieder dort, und wieder treibt ein Unwetter sie auseinander.",
+      "verdict": "supported",
+      "reason": "Livy 26.11 [3]"
+    },
+    {
+      "beat": "schlacht-hagel",
+      "n": 5,
+      "text": "Kaum sind sie in den Lagern, wird der Himmel klar und still.",
+      "verdict": "supported",
+      "reason": "Livy 26.11 [3]"
+    },
+    {
+      "beat": "schlacht-satz",
+      "n": 1,
+      "text": "Die Karthager sehen darin ein Zeichen der Götter.",
+      "verdict": "supported",
+      "reason": "Livy 26.11 [4]"
+    },
+    {
+      "beat": "schlacht-satz",
+      "n": 2,
+      "text": "Und Hannibal soll gesagt haben, einmal fehle ihm der Wille, Rom zu erobern, und einmal das Glück.",
+      "verdict": "supported",
+      "reason": "Livy 26.11 [4]"
+    },
+    {
+      "beat": "schlacht-zufall",
+      "n": 1,
+      "text": "Bei Polybius rettet kein Unwetter die Stadt und auch kein Heer aus Capua, sondern ein Zufall.",
+      "verdict": "supported",
+      "reason": "Polybius 9.6"
+    },
+    {
+      "beat": "schlacht-zufall",
+      "n": 2,
+      "text": "Hannibal will Rom am nächsten Tag angreifen, und seine Männer machen sich Hoffnung auf den Sieg.",
+      "verdict": "supported",
+      "reason": "Polybius 9.6"
+    },
+    {
+      "beat": "schlacht-zufall",
+      "n": 3,
+      "text": "Aber genau für diesen Tag haben die Konsuln ein neu ausgehobenes Heer in die Stadt bestellt, und für ein zweites werden gerade die Männer gemustert.",
+      "verdict": "supported",
+      "reason": "Polybius 9.6"
+    },
+    {
+      "beat": "schlacht-zufall",
+      "n": 4,
+      "text": "Sie führen alle zusammen vor die Mauer.",
+      "verdict": "supported",
+      "reason": "Polybius 9.6"
+    },
+    {
+      "beat": "schlacht-zufall",
+      "n": 5,
+      "text": "Als die Karthager diese geordneten Reihen sehen, geben sie den Angriff auf und plündern stattdessen das Land.",
+      "verdict": "supported",
+      "reason": "Polybius 9.6"
+    },
+    {
+      "beat": "schlacht-spanien",
+      "n": 1,
+      "text": "Dann nehmen zwei Nachrichten Hannibal noch mehr von seiner Hoffnung.",
+      "verdict": "supported",
+      "reason": "Livy 26.11 [5]"
+    },
+    {
+      "beat": "schlacht-spanien",
+      "n": 2,
+      "text": "Während er mit einem Heer vor den Mauern liegt, sind römische Soldaten abmarschiert, und zwar nicht gegen ihn.",
+      "verdict": "supported",
+      "reason": "Livy 26.11 [5]"
+    },
+    {
+      "beat": "schlacht-spanien",
+      "n": 3,
+      "text": "Sie gehen als Verstärkung nach Spanien.",
+      "verdict": "supported",
+      "reason": "Livy 26.11 [5]"
+    },
+    {
+      "beat": "schlacht-feld",
+      "n": 1,
+      "text": "Die andere Nachricht ist kleiner, aber sie macht ihn wütend.",
+      "verdict": "supported",
+      "reason": "Livy 26.11 [5]-[7]"
+    },
+    {
+      "beat": "schlacht-feld",
+      "n": 2,
+      "text": "In Rom hat jemand das Feld gekauft, auf dem er gerade lagert, und der Preis ist seinetwegen nicht gesunken.",
+      "verdict": "supported",
+      "reason": "Livy 26.11 [6]-[7]"
+    },
+    {
+      "beat": "schlacht-feld",
+      "n": 3,
+      "text": "Da ruft Hannibal einen Herold und lässt die Läden der Geldwechsler am römischen Forum zum Verkauf ausrufen.",
+      "verdict": "supported",
+      "reason": "Livy 26.11 [7]"
+    },
+    {
+      "beat": "rueck-gruende",
+      "n": 1,
+      "text": "Vor Tagesanbruch bricht er sein Lager ab.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rueck-gruende",
+      "n": 2,
+      "text": "Beute hat er mehr als genug, und dass er Rom erobern könnte, glaubt er nicht mehr.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rueck-gruende",
+      "n": 3,
+      "text": "Und nach seiner Rechnung ist jetzt die Zeit gekommen, auf die er gewartet hat.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rueck-gruende",
+      "n": 4,
+      "text": "Appius muss inzwischen wissen, dass Rom in Gefahr ist.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rueck-gruende",
+      "n": 5,
+      "text": "Also zieht er wohl schon heran, mit dem ganzen Heer oder doch mit dem größten Teil.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rueck-fluss",
+      "n": 1,
+      "text": "Über den Anio führt keine Brücke mehr, weil die Römer sie abgebrochen haben.",
+      "verdict": "supported",
+      "reason": "Polybius 9.7"
+    },
+    {
+      "beat": "rueck-fluss",
+      "n": 2,
+      "text": "Hannibals Heer muss durch eine Furt, und dabei greifen sie es an.",
+      "verdict": "supported",
+      "reason": "Polybius 9.7"
+    },
+    {
+      "beat": "rueck-fluss",
+      "n": 3,
+      "text": "Sie nehmen ihm den größten Teil der Beute wieder ab und töten ungefähr dreihundert Mann.",
+      "verdict": "supported",
+      "reason": "Polybius 9.7"
+    },
+    {
+      "beat": "rueck-fluss",
+      "n": 4,
+      "text": "Dann folgen sie ihm über die Hügel, weil sie glauben, dass er in Angst davonläuft.",
+      "verdict": "supported",
+      "reason": "Polybius 9.7"
+    },
+    {
+      "beat": "rueck-irrtum",
+      "n": 1,
+      "text": "Er läuft nicht davon.",
+      "verdict": "supported",
+      "reason": "Polybius 9.7"
+    },
+    {
+      "beat": "rueck-irrtum",
+      "n": 2,
+      "text": "Er eilt einem Heer entgegen, das gar nicht unterwegs ist.",
+      "verdict": "supported",
+      "reason": "Polybius 9.7"
+    },
+    {
+      "beat": "rueck-ring",
+      "n": 1,
+      "text": "Am Ende des fünften Tages erfährt er, dass Appius die Belagerung nie aufgegeben hat.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rueck-ring",
+      "n": 2,
+      "text": "Die Römer haben ihre Stadt geschützt und Capua trotzdem nicht losgelassen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rueck-ring",
+      "n": 3,
+      "text": "Ob Capua frei wird, hing daran, dass sie sich bewegen, und der Ring steht noch immer.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rueck-nacht",
+      "n": 1,
+      "text": "Hannibal bleibt stehen und lässt seine Verfolger herankommen.",
+      "verdict": "supported",
+      "reason": "Polybius 9.7"
+    },
+    {
+      "beat": "rueck-nacht",
+      "n": 2,
+      "text": "Noch vor Tagesanbruch überfällt er ihr Lager, tötet viele und jagt die anderen hinaus.",
+      "verdict": "supported",
+      "reason": "Polybius 9.7"
+    },
+    {
+      "beat": "rueck-nacht",
+      "n": 3,
+      "text": "Erst als es hell wird und sie auf einem steilen Hügel in fester Stellung stehen, lässt er von ihnen ab.",
+      "verdict": "supported",
+      "reason": "Polybius 9.7"
+    },
+    {
+      "beat": "ende-regium",
+      "n": 1,
+      "text": "Nach Capua kehrt er nicht zurück.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ende-regium",
+      "n": 2,
+      "text": "Er zieht durch ganz Süditalien und taucht so unerwartet vor der Stadt Regium auf, dass er sie um ein Haar erobert.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ende-regium",
+      "n": 3,
+      "text": "Doch auch dort bleibt ihm nur, wen er draußen auf dem Land gefangen nimmt.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ende-sprichwort",
+      "n": 1,
+      "text": "Für den Marsch auf Rom war es wohl fünf oder sechs Jahre zu spät.",
+      "verdict": "supported",
+      "reason": "Hoyos c11.2"
+    },
+    {
+      "beat": "ende-sprichwort",
+      "n": 2,
+      "text": "Aber den Schrecken vergessen die Römer nie, und ein Ruf aus diesen Tagen wird bei ihnen zum Sprichwort: Hannibal vor den Toren.",
+      "verdict": "supported",
+      "reason": "Hoyos c11.2"
+    },
+    {
+      "beat": "ende-capua",
+      "n": 1,
+      "text": "In Capua sehen sie zuerst, dass Fulvius zurück ist.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ende-capua",
+      "n": 2,
+      "text": "Dann wundern sie sich, dass Hannibal nicht zurückkommt, und schließlich hören sie aus Gesprächen, dass er sie aufgegeben hat.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ende-capua",
+      "n": 3,
+      "text": "Die Offiziere seiner eigenen Besatzung schreiben ihm einen zornigen Brief.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ende-capua",
+      "n": 4,
+      "text": "Die Römer, heißt es darin, sind treuere Feinde, als die Karthager Freunde sind.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ende-gnade",
+      "n": 1,
+      "text": "Währenddessen machen die Römer ein Angebot.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ende-gnade",
+      "n": 2,
+      "text": "Wer bis zu einem bestimmten Tag herüberkommt, dem soll nichts geschehen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ende-gnade",
+      "n": 3,
+      "text": "Aber niemand kommt.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ende-gnade",
+      "n": 4,
+      "text": "Die Leute von Capua haben sich zu viel zuschulden kommen lassen, um noch an Gnade zu glauben, und der Ring um ihre Stadt ist so fest wie zuvor.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    }
+  ]
+}

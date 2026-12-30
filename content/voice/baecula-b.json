@@ -1,0 +1,181 @@
+{
+  "script": "baecula-b",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats baecula-b, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/baecula-b/ (outside git).",
+  "beats": [
+    {
+      "id": "auftakt-ruf",
+      "text": "In einem eroberten Lager in Spanien drängt sich eine große Menge um einen jungen Römer. Viele dieser Männer waren am Tag zuvor noch seine Feinde, und jetzt rufen sie ihm alle dasselbe Wort zu. Sie nennen ihn König.",
+      "spoken": "In einem eroberten Lager in Spanien drängt sich eine große Menge um einen jungen Römer. Viele dieser Männer waren am Tag zuvor noch seine Feinde, und jetzt rufen sie ihm alle dasselbe Wort zu. Sie nennen ihn König.",
+      "seconds": 11.168
+    },
+    {
+      "id": "auftakt-stille",
+      "text": "Scipio lässt seinen Herold für Ruhe sorgen, denn in Rom ist dieses Wort unerträglich. Und während er hier gefeiert wird, ist der Feldherr, den er geschlagen hat, mit seinem Geld und seinen Elefanten entkommen.",
+      "spoken": "Scipio lässt seinen Herold für Ruhe sorgen, denn in Rom ist dieses Wort unerträglich. Und während er hier gefeiert wird, ist der Feldherr, den er geschlagen hat, mit seinem Geld und seinen Elefanten entkommen.",
+      "seconds": 10.088
+    },
+    {
+      "id": "titel",
+      "text": "Folge einundzwanzig: Kein König.",
+      "spoken": "Folge einundzwanzig: Kein König.",
+      "seconds": 2.103
+    },
+    {
+      "id": "lage-tyrannen",
+      "text": "Im Frühjahr 208 vor Christus sieht Hasdrubal, Hannibals Bruder, wie ihm Spanien davonläuft. Seit die Karthager die beiden Scipionen besiegt haben, glauben sie, dass ihnen das Land ohnehin gehört, und behandeln seine Völker wie Tyrannen. So haben sie sich aus Verbündeten Feinde gemacht.",
+      "spoken": "Im Frühjahr 208 vor Christus sieht Hasdrubal, Hannibals Bruder, wie ihm Spanien davonläuft. Seit die Karthager die beiden Scipionen besiegt haben, glauben sie, dass ihnen das Land ohnehin gehört, und behandeln seine Völker wie Tyrannen. So haben sie sich aus Verbündeten Feinde gemacht.",
+      "seconds": 15.825
+    },
+    {
+      "id": "lage-edeco",
+      "text": "Scipio macht es umgekehrt. Den Winter über gewinnt er in Tarraco die Spanier für sich, indem er ihnen ihre Geiseln zurückgibt. Edeco, der Fürst der Edetaner, dessen Frau und Kinder unter ihnen sind, kommt als Erster, damit es aussieht wie ein freier Entschluss, und er bekommt seine Familie und Roms Freundschaft. Danach schließen sich auch alle anderen Völker nördlich des Ebro den Römern an.",
+      "spoken": "Scipio macht es umgekehrt. Den Winter über gewinnt er in Tarraco die Spanier für sich, indem er ihnen ihre Geiseln zurückgibt. Edeco, der Fürst der Edetaner, dessen Frau und Kinder unter ihnen sind, kommt als Erster, damit es aussieht wie ein freier Entschluss, und er bekommt seine Familie und Roms Freundschaft. Danach schließen sich auch alle anderen Völker nördlich des Ebro den Römern an.",
+      "seconds": 20.268
+    },
+    {
+      "id": "lage-indibilis",
+      "text": "Dann verliert Hasdrubal die beiden mächtigsten Fürsten des Landes. Indibilis und Mandonius galten als Karthagos treueste Freunde, aber Hasdrubal hatte so getan, als misstraute er ihnen, und viel Geld von ihnen verlangt, dazu ihre Frauen und Töchter als Geiseln. Eine davon war die Frau, die in Neukarthago vor Scipio auf die Knie gefallen ist. In der Nacht ziehen die beiden mit allen ihren Leuten aus seinem Lager auf die Hügel, und die meisten anderen Spanier folgen ihrem Beispiel.",
+      "spoken": "Dann verliert Hasdrubal die beiden mächtigsten Fürsten des Landes. Indibilis und Mandonius galten als Karthagos treueste Freunde, aber Hasdrubal hatte so getan, als misstraute er ihnen, und viel Geld von ihnen verlangt, dazu ihre Frauen und Töchter als Geiseln. Eine davon war die Frau, die in Neukarthago vor Scipio auf die Knie gefallen ist. In der Nacht ziehen die beiden mit allen ihren Leuten aus seinem Lager auf die Hügel, und die meisten anderen Spanier folgen ihrem Beispiel.",
+      "seconds": 23.981
+    },
+    {
+      "id": "plan-hasdrubal",
+      "text": "Hasdrubal rechnet sich aus, wohin das führt. Sein Feind wird immer stärker und er selbst immer schwächer, und wenn er nichts wagt, geht es so weiter. Deshalb will er so bald wie möglich kämpfen. Wenn er siegt, kann er in Ruhe überlegen, was als Nächstes kommt. Wenn er verliert, will er mit den Überlebenden nach Gallien ziehen, dort Männer anwerben und nach Italien gehen, um das Schicksal seines Bruders zu teilen.",
+      "spoken": "Hasdrubal rechnet sich aus, wohin das führt. Sein Feind wird immer stärker und er selbst immer schwächer, und wenn er nichts wagt, geht es so weiter. Deshalb will er so bald wie möglich kämpfen. Wenn er siegt, kann er in Ruhe überlegen, was als Nächstes kommt. Wenn er verliert, will er mit den Überlebenden nach Gallien ziehen, dort Männer anwerben und nach Italien gehen, um das Schicksal seines Bruders zu teilen.",
+      "seconds": 19.614
+    },
+    {
+      "id": "plan-italien",
+      "text": "So stellt es Polybius dar. Wahrscheinlich aber stand der Marsch nach Italien für ihn längst fest. Geplant war er schon vor Jahren, und damals sollte er einen siegreichen Hannibal noch stärker machen. Jetzt geht es darum, ihm in einer letzten Anstrengung zu helfen.",
+      "spoken": "So stellt es Polybius dar. Wahrscheinlich aber stand der Marsch nach Italien für ihn längst fest. Geplant war er schon vor Jahren, und damals sollte er einen siegreichen Hannibal noch stärker machen. Jetzt geht es darum, ihm in einer letzten Anstrengung zu helfen.",
+      "seconds": 12.385
+    },
+    {
+      "id": "plan-scipio",
+      "text": "Auch Scipio will die Schlacht, und zwar schnell. Er kämpft lieber gegen einen einzigen Feldherrn als gegen alle drei zugleich. Weil vor der ganzen Küste Spaniens keine karthagische Flotte mehr zu sehen ist, lässt er seine Schiffe an Land ziehen und steckt die Mannschaften in sein Heer. Waffen hat er genug, seit ihm Neukarthago mit seinen Handwerkern gehört, und seine Soldaten hat er dort hart üben lassen.",
+      "spoken": "Auch Scipio will die Schlacht, und zwar schnell. Er kämpft lieber gegen einen einzigen Feldherrn als gegen alle drei zugleich. Weil vor der ganzen Küste Spaniens keine karthagische Flotte mehr zu sehen ist, lässt er seine Schiffe an Land ziehen und steckt die Mannschaften in sein Heer. Waffen hat er genug, seit ihm Neukarthago mit seinen Handwerkern gehört, und seine Soldaten hat er dort hart üben lassen.",
+      "seconds": 19.305
+    },
+    {
+      "id": "marsch-indibilis",
+      "text": "Auf dem Marsch zu Hasdrubal kommen ihm Indibilis und Mandonius entgegen. Indibilis prahlt nicht damit, dass er die Seite gewechselt hat, er entschuldigt es eher. Er wisse, dass ein Überläufer den alten Freunden verhasst und den neuen verdächtig ist. Aber nur mit dem Körper sei er zuletzt bei den Karthagern gewesen, mit dem Herzen schon lange nicht mehr.",
+      "spoken": "Auf dem Marsch zu Hasdrubal kommen ihm Indibilis und Mandonius entgegen. Indibilis prahlt nicht damit, dass er die Seite gewechselt hat, er entschuldigt es eher. Er wisse, dass ein Überläufer den alten Freunden verhasst und den neuen verdächtig ist. Aber nur mit dem Körper sei er zuletzt bei den Karthagern gewesen, mit dem Herzen schon lange nicht mehr.",
+      "seconds": 16.821
+    },
+    {
+      "id": "marsch-familien",
+      "text": "Dann fällt er vor Scipio nieder und nennt ihn König. Scipio geht darüber hinweg. Er lässt ihre Frauen und Kinder holen, und die Männer weinen vor Freude. Am nächsten Tag schließen sie einen Vertrag, und bald lagern die Krieger der beiden Fürsten neben den Römern.",
+      "spoken": "Dann fällt er vor Scipio nieder und nennt ihn König. Scipio geht darüber hinweg. Er lässt ihre Frauen und Kinder holen, und die Männer weinen vor Freude. Am nächsten Tag schließen sie einen Vertrag, und bald lagern die Krieger der beiden Fürsten neben den Römern.",
+      "seconds": 13.259
+    },
+    {
+      "id": "berg-lage",
+      "text": "Hasdrubal liegt bei Baecula, in der Nähe der Silberminen. Als die Römer kommen, führt er das Heer auf einen Hügel. Hinter ihm schützt ihn ein Fluss, und vorne fällt der Hang steil ab. Darunter liegt noch eine zweite Ebene, deren Rand genauso schwer zu ersteigen ist. Eine solche Stellung greift kein Feldherr gern an.",
+      "spoken": "Hasdrubal liegt bei Baecula, in der Nähe der Silberminen. Als die Römer kommen, führt er das Heer auf einen Hügel. Hinter ihm schützt ihn ein Fluss, und vorne fällt der Hang steil ab. Darunter liegt noch eine zweite Ebene, deren Rand genauso schwer zu ersteigen ist. Eine solche Stellung greift kein Feldherr gern an.",
+      "seconds": 15.467
+    },
+    {
+      "id": "berg-warten",
+      "text": "Zwei Tage lang wartet Scipio unten im Tal. Doch je länger er zögert, desto eher können Mago und der andere Hasdrubal eintreffen, der Sohn Gisgos, und dann ist er von Feinden umringt. Vielleicht setzt der Hasdrubal auf dem Hügel genau darauf. Also entschließt sich Scipio zum Angriff.",
+      "spoken": "Zwei Tage lang wartet Scipio unten im Tal. Doch je länger er zögert, desto eher können Mago und der andere Hasdrubal eintreffen, der Sohn Gisgos, und dann ist er von Feinden umringt. Vielleicht setzt der Hasdrubal auf dem Hügel genau darauf. Also entschließt sich Scipio zum Angriff.",
+      "seconds": 14.422
+    },
+    {
+      "id": "berg-rede",
+      "text": "Dass der Feind sich auf Hügel flüchtet, sagt er seinen Männern, zeigt nur, dass er den Felsen mehr vertraut als seinem Mut und seinen Waffen. Die Mauern von Neukarthago waren höher, und dort sind sie auch hinaufgekommen.",
+      "spoken": "Dass der Feind sich auf Hügel flüchtet, sagt er seinen Männern, zeigt nur, dass er den Felsen mehr vertraut als seinem Mut und seinen Waffen. Die Mauern von Neukarthago waren höher, und dort sind sie auch hinaufgekommen.",
+      "seconds": 9.564
+    },
+    {
+      "id": "sturm-hang",
+      "text": "Zuerst schickt er nur die Leichtbewaffneten und ausgesuchte Fußsoldaten den Hang hinauf, geradewegs auf die Vorposten zu. Von oben fliegt ihnen alles entgegen, was sich werfen lässt. Die Römer heben die Steine auf, die hier überall herumliegen, und werfen zurück, und sogar die Trossknechte klettern zwischen den Soldaten mit. Sie werden fast begraben unter Speeren und Steinen, aber sie kommen hinauf. Und sobald sie festen Boden unter den Füßen haben, halten die leichten Truppen des Feindes ihnen nicht mehr stand.",
+      "spoken": "Zuerst schickt er nur die Leichtbewaffneten und ausgesuchte Fußsoldaten den Hang hinauf, geradewegs auf die Vorposten zu. Von oben fliegt ihnen alles entgegen, was sich werfen lässt. Die Römer heben die Steine auf, die hier überall herumliegen, und werfen zurück, und sogar die Trossknechte klettern zwischen den Soldaten mit. Sie werden fast begraben unter Speeren und Steinen, aber sie kommen hinauf. Und sobald sie festen Boden unter den Füßen haben, halten die leichten Truppen des Feindes ihnen nicht mehr stand.",
+      "seconds": 24.543
+    },
+    {
+      "id": "sturm-oben",
+      "text": "Hasdrubal hat bis dahin ruhig zugesehen, weil er sicher war, dass sich niemand ernsthaft an diesen Hügel wagt. Erst als seine Männer in Bedrängnis geraten, führt er das Heer aus dem Lager, um es oben an der Kante aufzustellen.",
+      "spoken": "Hasdrubal hat bis dahin ruhig zugesehen, weil er sicher war, dass sich niemand ernsthaft an diesen Hügel wagt. Erst als seine Männer in Bedrängnis geraten, führt er das Heer aus dem Lager, um es oben an der Kante aufzustellen.",
+      "seconds": 10.606
+    },
+    {
+      "id": "sturm-seiten",
+      "text": "Scipio hat den größten Teil seines Heeres zurückgehalten und in zwei Hälften geteilt. Mit der einen steigt er selbst um den Hügel herum und greift von der einen Seite an, und Laelius kommt mit der anderen Hälfte von der gegenüberliegenden Seite. Als sie oben ankommen, sind bei Polybius die Flügel des Feindes noch gar nicht besetzt, weil Hasdrubal sein Heer zu spät herausgeführt hat.",
+      "spoken": "Scipio hat den größten Teil seines Heeres zurückgehalten und in zwei Hälften geteilt. Mit der einen steigt er selbst um den Hügel herum und greift von der einen Seite an, und Laelius kommt mit der anderen Hälfte von der gegenüberliegenden Seite. Als sie oben ankommen, sind bei Polybius die Flügel des Feindes noch gar nicht besetzt, weil Hasdrubal sein Heer zu spät herausgeführt hat.",
+      "seconds": 18.488
+    },
+    {
+      "id": "sturm-ende",
+      "text": "Sie versuchen noch, sich nach beiden Seiten umzudrehen, während von überall Geschrei kommt. Dann weichen sie zurück, und jetzt gelangen auch die Römer in der Mitte ganz hinauf. Ungefähr achttausend Feinde sollen gefallen sein, und zwölftausend geraten in Gefangenschaft.",
+      "spoken": "Sie versuchen noch, sich nach beiden Seiten umzudrehen, während von überall Geschrei kommt. Dann weichen sie zurück, und jetzt gelangen auch die Römer in der Mitte ganz hinauf. Ungefähr achttausend Feinde sollen gefallen sein, und zwölftausend geraten in Gefangenschaft.",
+      "seconds": 13.345
+    },
+    {
+      "id": "sturm-entkommen",
+      "text": "Hasdrubal ist nicht unter ihnen. Sein Geld und seine Elefanten hat er in Sicherheit gebracht, bei Livius sogar schon vor der Schlacht. Er sammelt von den Fliehenden, wen er kann, und zieht zum Tajo und weiter auf die Pyrenäen zu. Vielleicht wollte er hier nie bis zum Ende kämpfen. Und vielleicht haben die Freunde der Scipionen den Sieg später auch größer gemacht, als er war.",
+      "spoken": "Hasdrubal ist nicht unter ihnen. Sein Geld und seine Elefanten hat er in Sicherheit gebracht, bei Livius sogar schon vor der Schlacht. Er sammelt von den Fliehenden, wen er kann, und zieht zum Tajo und weiter auf die Pyrenäen zu. Vielleicht wollte er hier nie bis zum Ende kämpfen. Und vielleicht haben die Freunde der Scipionen den Sieg später auch größer gemacht, als er war.",
+      "seconds": 18.439
+    },
+    {
+      "id": "koenig-ruf",
+      "text": "Die gefangenen Spanier dürfen ohne Lösegeld nach Hause gehen. Zusammen mit denen, die sich schon früher ergeben haben, rufen sie Scipio das Wort zu, das er von Edeco und Indibilis schon einmal gehört und übergangen hat.",
+      "spoken": "Die gefangenen Spanier dürfen ohne Lösegeld nach Hause gehen. Zusammen mit denen, die sich schon früher ergeben haben, rufen sie Scipio das Wort zu, das er von Edeco und Indibilis schon einmal gehört und übergangen hat.",
+      "seconds": 11.151
+    },
+    {
+      "id": "koenig-antwort",
+      "text": "Diesmal muss er antworten. Der größte Titel, sagt er, ist für ihn Imperator, denn so haben ihn seine Soldaten genannt. Der Name König gelte anderswo viel, in Rom aber sei er nicht zu ertragen. Bei Livius bittet er sie, es still für sich zu denken, wenn sie in ihm den Geist eines Königs sehen, und das Wort nicht auszusprechen.",
+      "spoken": "Diesmal muss er antworten. Der größte Titel, sagt er, ist für ihn Imperator, denn so haben ihn seine Soldaten genannt. Der Name König gelte anderswo viel, in Rom aber sei er nicht zu ertragen. Bei Livius bittet er sie, es still für sich zu denken, wenn sie in ihm den Geist eines Königs sehen, und das Wort nicht auszusprechen.",
+      "seconds": 15.755
+    },
+    {
+      "id": "koenig-macht",
+      "text": "Mit der römischen Ordnung verträgt sich ein König nicht, und deshalb liegt ihm so viel daran, dass dieser Titel verschwindet. Folgen sollen sie ihm trotzdem. Indibilis ist nun vertraglich verpflichtet, den römischen Feldherren zu folgen, und in dieser Gegend unterwerfen sich alle Spanier, die bis dahin zu Karthago gehalten haben.",
+      "spoken": "Mit der römischen Ordnung verträgt sich ein König nicht, und deshalb liegt ihm so viel daran, dass dieser Titel verschwindet. Folgen sollen sie ihm trotzdem. Indibilis ist nun vertraglich verpflichtet, den römischen Feldherren zu folgen, und in dieser Gegend unterwerfen sich alle Spanier, die bis dahin zu Karthago gehalten haben.",
+      "seconds": 15.912
+    },
+    {
+      "id": "junge-massiva",
+      "text": "Die Afrikaner unter den Gefangenen sollen verkauft werden. Dabei fällt ein schöner Junge auf, der aus einer königlichen Familie stammt. Er heißt Massiva und ist der Neffe Masinissas, der mit seinen numidischen Reitern für Karthago kämpft. Der Onkel hatte ihm die Schlacht verboten, weil er noch zu jung war. Da nahm er heimlich Waffen und ein Pferd, und als das Pferd stürzte, wurde er gefangen.",
+      "spoken": "Die Afrikaner unter den Gefangenen sollen verkauft werden. Dabei fällt ein schöner Junge auf, der aus einer königlichen Familie stammt. Er heißt Massiva und ist der Neffe Masinissas, der mit seinen numidischen Reitern für Karthago kämpft. Der Onkel hatte ihm die Schlacht verboten, weil er noch zu jung war. Da nahm er heimlich Waffen und ein Pferd, und als das Pferd stürzte, wurde er gefangen.",
+      "seconds": 20.028
+    },
+    {
+      "id": "junge-heimkehr",
+      "text": "Scipio fragt ihn, ob er zu Masinissa zurückwill, und der Junge weint vor Freude. Er bekommt einen goldenen Ring, einen spanischen Mantel und ein Pferd mit Zaumzeug, und Reiter begleiten ihn auf den Weg. Masinissa ist noch immer Roms Feind, aber für diesen Jungen wird er Scipio eines Tages danken.",
+      "spoken": "Scipio fragt ihn, ob er zu Masinissa zurückwill, und der Junge weint vor Freude. Er bekommt einen goldenen Ring, einen spanischen Mantel und ein Pferd mit Zaumzeug, und Reiter begleiten ihn auf den Weg. Masinissa ist noch immer Roms Feind, aber für diesen Jungen wird er Scipio eines Tages danken.",
+      "seconds": 15.012
+    },
+    {
+      "id": "rat-verfolgen",
+      "text": "Dann geht es um Hasdrubal. Einige raten, ihm sofort nachzusetzen. Scipio hält das für zu gefährlich, weil sich Mago und der andere Hasdrubal mit ihm vereinigen könnten, und schickt nur eine Truppe zu den Pässen der Pyrenäen, die nach ihm Ausschau halten soll. Er selbst nutzt den Rest des Sommers, um weitere Völker Spaniens auf seine Seite zu ziehen.",
+      "spoken": "Dann geht es um Hasdrubal. Einige raten, ihm sofort nachzusetzen. Scipio hält das für zu gefährlich, weil sich Mago und der andere Hasdrubal mit ihm vereinigen könnten, und schickt nur eine Truppe zu den Pässen der Pyrenäen, die nach ihm Ausschau halten soll. Er selbst nutzt den Rest des Sommers, um weitere Völker Spaniens auf seine Seite zu ziehen.",
+      "seconds": 16.426
+    },
+    {
+      "id": "rat-drei",
+      "text": "Wenige Tage nach der Schlacht treffen die beiden anderen Feldherren tatsächlich bei Hasdrubal ein. Um ihm zu helfen, ist es zu spät. Hätten die drei von Anfang an zusammengearbeitet, dann hätten sie gegen Scipio wohl viel mehr erreicht.",
+      "spoken": "Wenige Tage nach der Schlacht treffen die beiden anderen Feldherren tatsächlich bei Hasdrubal ein. Um ihm zu helfen, ist es zu spät. Hätten die drei von Anfang an zusammengearbeitet, dann hätten sie gegen Scipio wohl viel mehr erreicht.",
+      "seconds": 11.706
+    },
+    {
+      "id": "rat-plan",
+      "text": "Nun beraten sie, was noch zu retten ist. Scipio hat die Menschen durch seine Großzügigkeit so für sich eingenommen, dass Hasdrubal und Mago glauben, ihre spanischen Soldaten würden immer weiter überlaufen, solange sie in seiner Nähe sind. Mago soll deshalb auf den Balearen neue Söldner anwerben, und der Sohn Gisgos soll sich weit in den Westen zurückziehen und keine Schlacht annehmen. Hasdrubal aber soll mit seinen Spaniern nach Italien, wo sich dieser Krieg entscheidet. Auch der Rat von Karthago hat das so beschlossen.",
+      "spoken": "Nun beraten sie, was noch zu retten ist. Scipio hat die Menschen durch seine Großzügigkeit so für sich eingenommen, dass Hasdrubal und Mago glauben, ihre spanischen Soldaten würden immer weiter überlaufen, solange sie in seiner Nähe sind. Mago soll deshalb auf den Balearen neue Söldner anwerben, und der Sohn Gisgos soll sich weit in den Westen zurückziehen und keine Schlacht annehmen. Hasdrubal aber soll mit seinen Spaniern nach Italien, wo sich dieser Krieg entscheidet. Auch der Rat von Karthago hat das so beschlossen.",
+      "seconds": 25.657
+    },
+    {
+      "id": "ende-hasdrubal",
+      "text": "Scipio hat einen großen Teil Spaniens gewonnen, und er hat einen Feind ziehen lassen. Er verlässt sich darauf, dass die Legionen in Italien mit Hasdrubal fertigwerden. Irrt er sich, dann stehen dort bald zwei Brüder, und Rom muss gegen beide zugleich kämpfen.",
+      "spoken": "Scipio hat einen großen Teil Spaniens gewonnen, und er hat einen Feind ziehen lassen. Er verlässt sich darauf, dass die Legionen in Italien mit Hasdrubal fertigwerden. Irrt er sich, dann stehen dort bald zwei Brüder, und Rom muss gegen beide zugleich kämpfen.",
+      "seconds": 12.765
+    }
+  ]
+}

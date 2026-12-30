@@ -1,29 +1,25 @@
 {
   "episode": "der-junge-scipio",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-30",
   "language": "de",
-  "covers": "Die ganze Folge 18 in neun Szenen. Entstanden zusammen mit dem ersten Skriptentwurf (der-junge-scipio-a), weil der Owner am 29. Dezember gebeten hat, die Folgen der Reihe nach zu schreiben und sie danach gemeinsam zu verfeinern.",
+  "covers": "Die ganze Folge 18 in sieben Szenen. Entstanden zusammen mit dem Skript der-junge-scipio-b, gebaut nach den zehn Regeln des Erzählers.",
   "archetype": "origin",
-  "why": "Hier wird aus einem Sohn ein Feldherr. Die Folge fragt bei jeder Geschichte über ihn: Ist er mutig, ist er fromm, oder rechnet er?",
-  "stakes": "Ob Rom den Krieg in Spanien einem Mann gibt, der noch nie ein Heer geführt hat.",
+  "why": "Hier wird aus einem Sohn ein Feldherr. Bei jeder Geschichte über ihn bleibt offen, ob er fromm ist oder rechnet.",
+  "stakes": "Spanien, das Karthago nach dem Tod der beiden Scipionen fast ganz zurückhat.",
   "viewer_knows": [
     {
-      "what": "Den Traum hat es nie gegeben. Seine Mutter erfährt es nicht.",
-      "facts": [
-        "polybius-scipio-elected-with-his-brother"
-      ]
-    },
-    {
-      "what": "Hasdrubal schickt jede Nacht Soldaten hinaus, während Nero am Tag verhandelt.",
+      "what": "Hasdrubal schickt jede Nacht Soldaten hinaus, während Nero am Tag verhandelt",
       "facts": [
         "livy-hasdrubal-talks-his-way-out"
       ]
     },
     {
-      "what": "NICHT sagen: dass der Plan Neukarthago heißt.",
+      "what": "NICHT sagen: wie die Stadt heißt, die Scipio angreifen will",
       "facts": [
-        "polybius-only-laelius-knows"
+        "polybius-why-new-carthage",
+        "polybius-three-armies-ten-days-away",
+        "livy-one-city-all-spain"
       ]
     }
   ],
@@ -35,272 +31,251 @@
   "blocks": [
     {
       "id": "die-stille",
-      "place": "Auf dem Marsfeld in Rom",
+      "place": "Auf dem Marsfeld",
       "chain": [
         {
           "link": "start",
-          "what": "Ein ganzes Volk hat einen Mann gewählt",
+          "what": "Das Volk wählt einen Feldherrn, einstimmig",
           "facts": [
-            "scipio-chosen-for-spain"
+            "scipio-chosen-for-spain",
+            "livy-rome-worries-about-its-choice"
           ]
         },
         {
           "link": "but",
-          "what": "Danach wird es still",
+          "what": "Danach jubelt niemand",
           "facts": [
+            "scipio-chosen-for-spain",
             "livy-rome-worries-about-its-choice"
           ]
         }
       ],
       "hook": {
-        "what": "Was haben wir da getan?",
+        "what": "Er soll dorthin, wo sein Vater und sein Onkel begraben sind",
         "facts": [
+          "scipio-chosen-for-spain",
           "livy-rome-worries-about-its-choice"
         ]
       }
     },
     {
-      "id": "die-wahl",
-      "place": "Auf dem Marsfeld, kurz vorher",
+      "id": "das-verlorene-land",
+      "place": "Spanien",
       "chain": [
         {
           "link": "start",
-          "what": "Keiner will nach Spanien",
+          "what": "Zwei Scipionen halten Karthago jahrelang auf",
           "facts": [
-            "livy-nobody-dares-take-spain"
+            "goldsworthy-why-spain-mattered",
+            "scipio-brothers-killed"
           ]
         },
         {
           "link": "but",
-          "what": "Dann steigt einer hinauf",
+          "what": "Beide fallen kurz nacheinander",
           "facts": [
-            "scipio-chosen-for-spain"
-          ]
-        }
-      ],
-      "hook": {
-        "what": "Er heißt wie sein toter Vater",
-        "facts": [
-          "scipio-brothers-killed"
-        ]
-      }
-    },
-    {
-      "id": "der-mut",
-      "place": "Am Po und nach Cannae",
-      "chain": [
-        {
-          "link": "start",
-          "what": "Mit achtzehn reitet er allein unter die Feinde",
-          "facts": [
-            "son-saves-father"
+            "scipio-brothers-killed",
+            "goldsworthy-why-spain-mattered",
+            "scholars-scipios-fell-in-211"
           ]
         },
         {
           "link": "therefore",
-          "what": "Nach Cannae folgen ihm die anderen",
+          "what": "Die Überlebenden wählen sich selbst einen Anführer",
           "facts": [
-            "livy-scipio-draws-his-sword"
+            "livy-soldiers-elect-marcius",
+            "scholars-doubt-marcius-victories"
           ]
         }
       ],
       "disputed": {
         "facts": [
-          "son-saves-father"
+          "hasdrubal-21-elephants",
+          "scholars-doubt-marcius-victories"
         ],
-        "how": "Folge 5 erzählt, dass es auch ein Sklave gewesen sein kann. Hier heißt es nur: So hat es sein Freund Laelius erzählt."
+        "how": "Der Satz sagt, wessen Fassung er erzählt, oder steht mit \"wohl\" oder \"vielleicht\" da."
       },
       "hook": {
-        "what": "Aber ist er schon ein Feldherr?",
+        "what": "Rom muss jemanden schicken",
         "facts": [
-          "goldsworthy-scipio-command-without-precedent"
-        ]
-      }
-    },
-    {
-      "id": "der-traum",
-      "place": "Bei der Mutter und auf dem Forum",
-      "chain": [
-        {
-          "link": "start",
-          "what": "Er ist zu jung für das Amt",
-          "facts": [
-            "livy-scipio-old-enough"
-          ]
-        },
-        {
-          "link": "but",
-          "what": "Er erzählt seiner Mutter einen Traum",
-          "facts": [
-            "polybius-scipio-elected-with-his-brother"
-          ]
-        },
-        {
-          "link": "therefore",
-          "what": "Der Traum geht in Erfüllung",
-          "facts": [
-            "polybius-scipio-elected-with-his-brother"
-          ]
-        },
-        {
-          "link": "but",
-          "what": "Es hat ihn nie gegeben",
-          "facts": [
-            "polybius-scipio-elected-with-his-brother"
-          ]
-        }
-      ],
-      "disputed": {
-        "facts": [
-          "livy-scipio-old-enough",
-          "polybius-scipio-elected-with-his-brother"
-        ],
-        "how": "Beide Fassungen werden mit Namen erzählt, erst Livius, dann Polybius."
-      },
-      "hook": {
-        "what": "Den Traum hat es nie gegeben",
-        "facts": [
-          "polybius-scipio-elected-with-his-brother"
-        ]
-      }
-    },
-    {
-      "id": "der-tempel",
-      "place": "Auf dem Kapitol",
-      "chain": [
-        {
-          "link": "start",
-          "what": "Er sitzt jeden Tag allein im Tempel",
-          "facts": [
-            "livy-scipio-alone-on-the-capitol"
-          ]
-        },
-        {
-          "link": "therefore",
-          "what": "Die Leute erzählen Wunder über ihn",
-          "facts": [
-            "livy-scipio-and-the-snake"
-          ]
-        },
-        {
-          "link": "but",
-          "what": "Polybius sagt, er rechnet",
-          "facts": [
-            "polybius-scipio-calculates"
-          ]
-        }
-      ],
-      "hook": {
-        "what": "Glaubt er selbst daran?",
-        "facts": [
-          "polybius-scipio-calculates"
-        ]
-      }
-    },
-    {
-      "id": "die-stimme",
-      "place": "Wieder auf dem Marsfeld",
-      "chain": [
-        {
-          "link": "start",
-          "what": "Du stehst unten und musst wählen",
-          "facts": [
-            "scipio-chosen-for-spain"
-          ]
-        },
-        {
-          "link": "therefore",
-          "what": "Alle wählen ihn",
-          "facts": [
-            "scipio-chosen-for-spain"
-          ]
-        },
-        {
-          "link": "but",
-          "what": "Sie bekommen Angst",
-          "facts": [
-            "livy-rome-worries-about-its-choice"
-          ]
-        },
-        {
-          "link": "therefore",
-          "what": "Er redet, und sie jubeln wieder",
-          "facts": [
-            "livy-scipio-alone-on-the-capitol"
-          ]
-        }
-      ],
-      "hook": {
-        "what": "Warum also er?",
-        "facts": [
-          "goldsworthy-scipio-election-strange",
-          "goldsworthy-scipios-name-in-spain"
+          "livy-hasdrubal-talks-his-way-out",
+          "hasdrubal-21-elephants"
         ]
       }
     },
     {
       "id": "die-schlucht",
-      "place": "In einer Schlucht in Spanien",
+      "place": "In einem Tal in Spanien",
       "chain": [
         {
-          "link": "meanwhile",
-          "what": "Nero hat Hasdrubal in der Falle",
+          "link": "start",
+          "what": "Nero hat Hasdrubal eingeschlossen",
           "facts": [
-            "livy-hasdrubal-talks-his-way-out"
+            "livy-hasdrubal-talks-his-way-out",
+            "hasdrubal-21-elephants"
           ]
         },
         {
           "link": "but",
-          "what": "Er lässt mit sich reden",
+          "what": "Hasdrubal verhandelt und schickt jede Nacht Soldaten hinaus",
           "facts": [
             "livy-hasdrubal-talks-his-way-out"
           ]
         },
         {
           "link": "therefore",
-          "what": "Nach dem Nebel ist das Lager leer",
+          "what": "Im Nebel verschwindet er ganz",
           "facts": [
             "livy-hasdrubal-talks-his-way-out"
           ]
         }
       ],
-      "hook": {
-        "what": "Merk dir die beiden, Nero und Hasdrubal",
+      "disputed": {
         "facts": [
-          "livy-hasdrubal-talks-his-way-out"
+          "hasdrubal-21-elephants"
+        ],
+        "how": "Der Satz sagt, wessen Fassung er erzählt, oder steht mit \"wohl\" oder \"vielleicht\" da."
+      },
+      "hook": {
+        "what": "Rom braucht einen neuen Feldherrn",
+        "facts": [
+          "livy-hasdrubal-talks-his-way-out",
+          "livy-nobody-dares-take-spain"
         ]
       }
     },
     {
-      "id": "die-ankunft",
-      "place": "An der Küste Spaniens",
+      "id": "die-wahl",
+      "place": "Rom, am Tag der Wahl",
       "chain": [
         {
           "link": "start",
-          "what": "Scipio landet mit elftausend Mann",
+          "what": "Niemand bewirbt sich",
           "facts": [
-            "livy-scipio-lands-at-emporiae"
+            "scipio-chosen-for-spain",
+            "livy-nobody-dares-take-spain"
           ]
         },
         {
           "link": "but",
-          "what": "Dort gibt es schon einen Helden, Marcius",
+          "what": "Ein Vierundzwanzigjähriger stellt sich auf den Hügel",
           "facts": [
-            "livy-scipio-honours-marcius"
+            "scipio-chosen-for-spain"
           ]
         },
         {
           "link": "therefore",
-          "what": "Er ehrt ihn vor allen",
+          "what": "Sie wählen ihn und erschrecken über sich selbst",
           "facts": [
-            "livy-scipio-honours-marcius"
+            "livy-rome-worries-about-its-choice",
+            "scipio-chosen-for-spain",
+            "goldsworthy-scipio-command-without-precedent"
           ]
         }
       ],
-      "hook": {
-        "what": "Drei Heere warten auf ihn",
+      "disputed": {
         "facts": [
-          "goldsworthy-scipios-army-in-spain"
+          "livy-coelius-ligurian-slave",
+          "son-saves-father"
+        ],
+        "how": "Der Satz sagt, wessen Fassung er erzählt, oder steht mit \"wohl\" oder \"vielleicht\" da."
+      },
+      "hook": {
+        "what": "Wer ist dieser junge Mann?",
+        "facts": [
+          "son-saves-father",
+          "livy-coelius-ligurian-slave"
+        ]
+      }
+    },
+    {
+      "id": "der-sohn",
+      "place": "Ticinus, Canusium, Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Er soll seinem Vater das Leben gerettet haben",
+          "facts": [
+            "son-saves-father",
+            "livy-coelius-ligurian-slave"
+          ]
+        },
+        {
+          "link": "then",
+          "what": "Nach Cannae zwingt er junge Adlige zu einem Schwur",
+          "facts": [
+            "livy-scipio-draws-his-sword",
+            "goldsworthy-scipio-command-without-precedent"
+          ]
+        },
+        {
+          "link": "then",
+          "what": "Er bekommt ein Amt, für das er zu jung ist",
+          "facts": [
+            "livy-scipio-old-enough",
+            "polybius-scipio-elected-with-his-brother"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Vielleicht rechnet er dabei kühl",
+          "facts": [
+            "livy-scipio-and-the-snake",
+            "polybius-scipio-calculates",
+            "polybius-scipio-elected-with-his-brother"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "livy-coelius-ligurian-slave",
+          "livy-scipio-old-enough",
+          "polybius-scipio-elected-with-his-brother",
+          "son-saves-father"
+        ],
+        "how": "Widersprüche stehen als \"soll\" oder \"vielleicht\" im Satz."
+      },
+      "hook": {
+        "what": "Eine Rede dreht die Stimmung",
+        "facts": [
+          "livy-scipio-alone-on-the-capitol",
+          "livy-rome-worries-about-its-choice"
+        ]
+      }
+    },
+    {
+      "id": "die-landung",
+      "place": "Spanien",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Scipio übernimmt ein geschlagenes Heer und ehrt Marcius",
+          "facts": [
+            "livy-scipio-honours-marcius",
+            "livy-soldiers-elect-marcius",
+            "scholars-doubt-marcius-victories"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Drei feindliche Heere stehen gegen ihn",
+          "facts": [
+            "goldsworthy-scipios-army-in-spain",
+            "polybius-three-armies-ten-days-away",
+            "hoyos-victors-quarrel-in-spain"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "scholars-doubt-marcius-victories"
+        ],
+        "how": "Der Satz sagt, wessen Fassung er erzählt, oder steht mit \"wohl\" oder \"vielleicht\" da."
+      },
+      "hook": {
+        "what": "Er hat eine Idee, die keiner kennt",
+        "facts": [
+          "polybius-three-armies-ten-days-away"
         ]
       }
     },
@@ -310,30 +285,49 @@
       "chain": [
         {
           "link": "start",
-          "what": "Jedes der drei Heere ist so stark wie seins",
+          "what": "Die drei Feldherren sind zerstritten und weit voneinander entfernt",
           "facts": [
-            "goldsworthy-scipios-army-in-spain"
+            "polybius-three-armies-ten-days-away",
+            "scholars-doubt-marcius-victories"
           ]
         },
         {
-          "link": "therefore",
-          "what": "Er greift keines von ihnen an",
+          "link": "but",
+          "what": "Einen von ihnen anzugreifen wäre eine Falle",
           "facts": [
             "polybius-three-armies-ten-days-away"
           ]
         },
         {
-          "link": "but",
-          "what": "Er verrät seinen Plan nur einem",
+          "link": "therefore",
+          "what": "Er sucht sich die Stadt aus, die alle vergessen haben",
           "facts": [
-            "polybius-only-laelius-knows"
+            "polybius-why-new-carthage",
+            "polybius-three-armies-ten-days-away",
+            "livy-one-city-all-spain"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Fischer verraten ihm, dass man durch die Lagune gehen kann",
+          "facts": [
+            "polybius-fishermen-know-the-lagoon",
+            "polybius-seven-days-to-new-carthage"
           ]
         }
       ],
-      "hook": {
-        "what": "Cliffhanger: Eine Lagune, durch die man gehen kann. Wozu?",
+      "disputed": {
         "facts": [
-          "polybius-only-laelius-knows"
+          "polybius-seven-days-to-new-carthage",
+          "scholars-doubt-marcius-victories"
+        ],
+        "how": "Der Satz sagt, wessen Fassung er erzählt, oder steht mit \"wohl\" oder \"vielleicht\" da."
+      },
+      "hook": {
+        "what": "Er muss schneller sein als drei Heere",
+        "facts": [
+          "polybius-only-laelius-knows",
+          "polybius-fishermen-know-the-lagoon"
         ]
       }
     }

@@ -1,0 +1,301 @@
+{
+  "script": "fabius-und-marcellus-b",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats fabius-und-marcellus-b, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/fabius-und-marcellus-b/ (outside git).",
+  "beats": [
+    {
+      "id": "auftakt-tor",
+      "text": "In der letzten Nachtwache steht eine Kolonne vor dem Tor der Stadt Salapia. Die Männer an der Spitze tragen römische Waffen, sie rufen auf Lateinisch nach den Wachen und verlangen, dass man ihnen öffnet, weil der Konsul da sei. Ein Brief im Namen des Marcellus hat sie angekündigt.",
+      "spoken": "In der letzten Nachtwache steht eine Kolonne vor dem Tor der Stadt Salapia. Die Männer an der Spitze tragen römische Waffen, sie rufen auf Lateinisch nach den Wachen und verlangen, dass man ihnen öffnet, weil der Konsul da sei. Ein Brief im Namen des Marcellus hat sie angekündigt.",
+      "seconds": 13.618
+    },
+    {
+      "id": "auftakt-ring",
+      "text": "Aber Marcellus ist tot. Seinen Ring hat Hannibal, und Hannibal steht mit seinem Heer hinter dieser Kolonne in der Dunkelheit.",
+      "spoken": "Aber Marcellus ist tot. Seinen Ring hat Hannibal, und Hannibal steht mit seinem Heer hinter dieser Kolonne in der Dunkelheit.",
+      "seconds": 5.744
+    },
+    {
+      "id": "titel",
+      "text": "Folge zwanzig: Schild und Schwert.",
+      "spoken": "Folge zwanzig: Schild und Schwert.",
+      "seconds": 2.096
+    },
+    {
+      "id": "lage-zwoelf",
+      "text": "Ein Jahr zuvor, im Jahr 209 vor Christus, glauben viele Senatoren in Rom, dass es mit ihrer Herrschaft zu Ende geht. Zwölf ihrer dreißig Kolonien haben erklärt, dass sie weder Soldaten noch Geld mehr haben, und nun fürchtet man, dass alle anderen es genauso machen werden.",
+      "spoken": "Ein Jahr zuvor, im Jahr 209 vor Christus, glauben viele Senatoren in Rom, dass es mit ihrer Herrschaft zu Ende geht. Zwölf ihrer dreißig Kolonien haben erklärt, dass sie weder Soldaten noch Geld mehr haben, und nun fürchtet man, dass alle anderen es genauso machen werden.",
+      "seconds": 13.676
+    },
+    {
+      "id": "lage-achtzehn",
+      "text": "Die Konsuln lassen die Gesandten der übrigen achtzehn rufen. Für sie alle antwortet Marcus Sextilius, ein Mann aus der Stadt Fregellae. Ihre Soldaten stehen bereit, sagt er, und wenn Rom mehr braucht, dann bekommt es mehr. Der Senat dankt ihnen mit den höchsten Ehren. Die zwölf anderen straft er mit Schweigen, und niemand darf sie auch nur erwähnen.",
+      "spoken": "Die Konsuln lassen die Gesandten der übrigen achtzehn rufen. Für sie alle antwortet Marcus Sextilius, ein Mann aus der Stadt Fregellae. Ihre Soldaten stehen bereit, sagt er, und wenn Rom mehr braucht, dann bekommt es mehr. Der Senat dankt ihnen mit den höchsten Ehren. Die zwölf anderen straft er mit Schweigen, und niemand darf sie auch nur erwähnen.",
+      "seconds": 18.217
+    },
+    {
+      "id": "lage-gold",
+      "text": "Schon vorher haben die Senatoren ihr eigenes Gold und Silber hergegeben, damit die Flotte Ruderer bekommt. Jetzt holt man sogar das Gold hervor, das für den äußersten Notfall zurückgelegt war. Rom wird diesen Krieg wohl gewinnen, wenn es lange genug durchhält, aber es spürt jedes Jahr, das er dauert.",
+      "spoken": "Schon vorher haben die Senatoren ihr eigenes Gold und Silber hergegeben, damit die Flotte Ruderer bekommt. Jetzt holt man sogar das Gold hervor, das für den äußersten Notfall zurückgelegt war. Rom wird diesen Krieg wohl gewinnen, wenn es lange genug durchhält, aber es spürt jedes Jahr, das er dauert.",
+      "seconds": 14.749
+    },
+    {
+      "id": "hannibal-not",
+      "text": "Auch Hannibal verliert. Seit dem Fall von Capua, das er nicht schützen konnte, wenden sich viele Völker Italiens von ihm ab, und er kann nicht überall Soldaten hinstellen. In Salapia hat einer der führenden Männer die Stadt den Römern in die Hände gespielt, und mit ihr fünfhundert Numidier, die tapfersten Reiter im ganzen Heer. Sie kämpften, bis nur noch höchstens fünfzig von ihnen lebten. Seitdem ist Hannibal seinen Feinden auch zu Pferd nicht mehr überlegen.",
+      "spoken": "Auch Hannibal verliert. Seit dem Fall von Capua, das er nicht schützen konnte, wenden sich viele Völker Italiens von ihm ab, und er kann nicht überall Soldaten hinstellen. In Salapia hat einer der führenden Männer die Stadt den Römern in die Hände gespielt, und mit ihr fünfhundert Numidier, die tapfersten Reiter im ganzen Heer. Sie kämpften, bis nur noch höchstens fünfzig von ihnen lebten. Seitdem ist Hannibal seinen Feinden auch zu Pferd nicht mehr überlegen.",
+      "seconds": 21.731
+    },
+    {
+      "id": "hannibal-herdonea",
+      "text": "Gefährlich blieb er trotzdem. Bei Herdonea überraschte er den Prokonsul Gnaeus Fulvius, schickte ihm während der Schlacht die Reiter in den Rücken, und der Römer starb mit elf seiner Militärtribunen. Aber auch Herdonea wollte heimlich zu Rom zurück. Weil Hannibal wusste, dass ihm die Stadt nicht treu bleiben würde, sobald er abzog, ließ er alle Einwohner wegführen und brannte die leeren Häuser nieder.",
+      "spoken": "Gefährlich blieb er trotzdem. Bei Herdonea überraschte er den Prokonsul Gnaeus Fulvius, schickte ihm während der Schlacht die Reiter in den Rücken, und der Römer starb mit elf seiner Militärtribunen. Aber auch Herdonea wollte heimlich zu Rom zurück. Weil Hannibal wusste, dass ihm die Stadt nicht treu bleiben würde, sobald er abzog, ließ er alle Einwohner wegführen und brannte die leeren Häuser nieder.",
+      "seconds": 19.135
+    },
+    {
+      "id": "hannibal-patt",
+      "text": "So ist dieser Krieg zum Stillstand gekommen. Die Römer können Hannibal vielleicht nicht vernichten, doch er kann auch sie nicht mehr bedrohen und nicht einmal alle Verbündeten schützen, die ihm geblieben sind.",
+      "spoken": "So ist dieser Krieg zum Stillstand gekommen. Die Römer können Hannibal vielleicht nicht vernichten, doch er kann auch sie nicht mehr bedrohen und nicht einmal alle Verbündeten schützen, die ihm geblieben sind.",
+      "seconds": 8.764
+    },
+    {
+      "id": "plan-fabius",
+      "text": "Einer der Konsuln dieses Jahres ist Fabius, der Mann, der Hannibal einst die offene Schlacht verweigert hat. Jetzt will er Tarent zurückholen. Er sagt sich, dass Hannibal ohnehin von überall verdrängt ist, und wenn man ihm auch noch diese Stadt nimmt, dann hat er keinen festen Platz mehr und keinen Grund, in Italien zu bleiben.",
+      "spoken": "Einer der Konsuln dieses Jahres ist Fabius, der Mann, der Hannibal einst die offene Schlacht verweigert hat. Jetzt will er Tarent zurückholen. Er sagt sich, dass Hannibal ohnehin von überall verdrängt ist, und wenn man ihm auch noch diese Stadt nimmt, dann hat er keinen festen Platz mehr und keinen Grund, in Italien zu bleiben.",
+      "seconds": 15.551
+    },
+    {
+      "id": "plan-ablenkung",
+      "text": "Dafür muss Hannibal beschäftigt sein. Fabius bittet deshalb die beiden anderen Feldherren, Fulvius und Marcellus, so hart wie möglich gegen ihn zu kämpfen, solange er selbst Tarent belagert. Und ganz im Süden lässt er achttausend Mann los, von denen die meisten bisher vom Raub gelebt haben. Sie sollen das Land der Bruttier verwüsten und dann die Stadt Caulonia angreifen.",
+      "spoken": "Dafür muss Hannibal beschäftigt sein. Fabius bittet deshalb die beiden anderen Feldherren, Fulvius und Marcellus, so hart wie möglich gegen ihn zu kämpfen, solange er selbst Tarent belagert. Und ganz im Süden lässt er achttausend Mann los, von denen die meisten bisher vom Raub gelebt haben. Sie sollen das Land der Bruttier verwüsten und dann die Stadt Caulonia angreifen.",
+      "seconds": 19.423
+    },
+    {
+      "id": "plan-marcellus",
+      "text": "Bei Marcellus rennt er damit offene Türen ein. Nach Cannae, so sagt er es selbst, war er es, der den siegesstolzen Hannibal wieder klein gemacht hat, und er ist überzeugt, dass es kein anderer römischer Feldherr so gut mit ihm aufnehmen kann.",
+      "spoken": "Bei Marcellus rennt er damit offene Türen ein. Nach Cannae, so sagt er es selbst, war er es, der den siegesstolzen Hannibal wieder klein gemacht hat, und er ist überzeugt, dass es kein anderer römischer Feldherr so gut mit ihm aufnehmen kann.",
+      "seconds": 10.69
+    },
+    {
+      "id": "plan-syrakus",
+      "text": "Dass er überhaupt gegen Hannibal kämpft, liegt an Syrakus. Er hatte die Stadt erobert, und wie die Besiegten klagten, hatte er ihnen sogar die Bilder ihrer Götter genommen. Als ihm das Los wieder Sizilien geben wollte, zogen Sizilier in Trauerkleidern von Senator zu Senator und klagten, dann solle ihre Insel lieber im Feuer des Ätna untergehen. Daraufhin tauschte Marcellus mit seinem Kollegen und bekam den Krieg gegen Hannibal.",
+      "spoken": "Dass er überhaupt gegen Hannibal kämpft, liegt an Syrakus. Er hatte die Stadt erobert, und wie die Besiegten klagten, hatte er ihnen sogar die Bilder ihrer Götter genommen. Als ihm das Los wieder Sizilien geben wollte, zogen Sizilier in Trauerkleidern von Senator zu Senator und klagten, dann solle ihre Insel lieber im Feuer des Ätna untergehen. Daraufhin tauschte Marcellus mit seinem Kollegen und bekam den Krieg gegen Hannibal.",
+      "seconds": 21.574
+    },
+    {
+      "id": "canusium-verfolgung",
+      "text": "Sobald auf den Feldern genug Futter steht, zieht Marcellus nach Canusium, wo Hannibal gerade versucht, die Einwohner auf seine Seite zu ziehen. Hannibal weicht aus, weil das Land hier so offen ist, dass man nirgends einen Hinterhalt legen kann. Er sucht Wald und Hügel. Doch Marcellus folgt ihm auf dem Fuß, schlägt sein Lager neben dem des Feindes auf und stellt sofort seine Legionen zur Schlacht bereit.",
+      "spoken": "Sobald auf den Feldern genug Futter steht, zieht Marcellus nach Canusium, wo Hannibal gerade versucht, die Einwohner auf seine Seite zu ziehen. Hannibal weicht aus, weil das Land hier so offen ist, dass man nirgends einen Hinterhalt legen kann. Er sucht Wald und Hügel. Doch Marcellus folgt ihm auf dem Fuß, schlägt sein Lager neben dem des Feindes auf und stellt sofort seine Legionen zur Schlacht bereit.",
+      "seconds": 20.04
+    },
+    {
+      "id": "canusium-erster",
+      "text": "Auf einer Ebene holt er ihn ein. Hannibals Männer bauen noch an ihrem Lager, als die Römer von allen Seiten auf sie losgehen, und so muss er kämpfen, obwohl er diese Schlacht vermeiden wollte. Als es dunkel wird, hat keiner gewonnen.",
+      "spoken": "Auf einer Ebene holt er ihn ein. Hannibals Männer bauen noch an ihrem Lager, als die Römer von allen Seiten auf sie losgehen, und so muss er kämpfen, obwohl er diese Schlacht vermeiden wollte. Als es dunkel wird, hat keiner gewonnen.",
+      "seconds": 12.154
+    },
+    {
+      "id": "canusium-zweiter",
+      "text": "Bei Sonnenaufgang stehen die Römer schon wieder da. Dieser Mann, sagt Hannibal zu seinen Soldaten, lässt uns nicht marschieren, kein Lager aufschlagen und nicht einmal Atem holen. Nach mehr als zwei Stunden weicht ein Teil der Römer zurück, und Marcellus schickt eine frische Legion nach vorn. Doch während die einen noch zurückgehen, rücken die anderen nur zögernd nach, und dabei gerät das ganze Heer in Unordnung. Dann läuft es davon. Ungefähr zweitausendsiebenhundert Römer und Verbündete sterben.",
+      "spoken": "Bei Sonnenaufgang stehen die Römer schon wieder da. Dieser Mann, sagt Hannibal zu seinen Soldaten, lässt uns nicht marschieren, kein Lager aufschlagen und nicht einmal Atem holen. Nach mehr als zwei Stunden weicht ein Teil der Römer zurück, und Marcellus schickt eine frische Legion nach vorn. Doch während die einen noch zurückgehen, rücken die anderen nur zögernd nach, und dabei gerät das ganze Heer in Unordnung. Dann läuft es davon. Ungefähr zweitausendsiebenhundert Römer und Verbündete sterben.",
+      "seconds": 24.284
+    },
+    {
+      "id": "canusium-rede",
+      "text": "Im Lager hält Marcellus eine Rede, die den Männern mehr wehtut als die Niederlage. Er sehe hier dieselben Körper und dieselben Waffen, sagt er, aber mit römischen Soldaten habe er nicht das Gefühl zu sprechen. Wer sein Feldzeichen verloren hat, bekommt Gerste, und die Zenturionen dieser Einheiten müssen ohne Gürtel und mit gezogenem Schwert dastehen. Am nächsten Tag, befiehlt er, treten alle wieder an.",
+      "spoken": "Im Lager hält Marcellus eine Rede, die den Männern mehr wehtut als die Niederlage. Er sehe hier dieselben Körper und dieselben Waffen, sagt er, aber mit römischen Soldaten habe er nicht das Gefühl zu sprechen. Wer sein Feldzeichen verloren hat, bekommt Gerste, und die Zenturionen dieser Einheiten müssen ohne Gürtel und mit gezogenem Schwert dastehen. Am nächsten Tag, befiehlt er, treten alle wieder an.",
+      "seconds": 20.91
+    },
+    {
+      "id": "canusium-satz",
+      "text": "Mit diesem Feind, sagt Hannibal, als er davon hört, haben wir einen vor uns, der weder das Glück noch das Unglück ertragen kann. Wenn er gesiegt hat, setzt er den Besiegten nach, und wenn er besiegt ist, fängt er mit den Siegern von vorne an.",
+      "spoken": "Mit diesem Feind, sagt Hannibal, als er davon hört, haben wir einen vor uns, der weder das Glück noch das Unglück ertragen kann. Wenn er gesiegt hat, setzt er den Besiegten nach, und wenn er besiegt ist, fängt er mit den Siegern von vorne an.",
+      "seconds": 11.049
+    },
+    {
+      "id": "canusium-dritter",
+      "text": "Der dritte Kampf ist noch härter. Als er lange nicht entschieden ist, lässt Hannibal die Elefanten nach vorn führen, und sie zertrampeln die Römer in den ersten Reihen oder jagen sie auseinander. Da reißt der Militärtribun Gaius Decimius Flavus ein Feldzeichen an sich, führt seine Leute genau dorthin, wo die Tiere am schlimmsten wüten, und lässt sie ihre Speere werfen. Aus dieser Nähe ist es nicht schwer zu treffen. Die verwundeten Elefanten drehen um und rennen in Hannibals eigene Reihen, und hinter ihnen dringen die Römer ein.",
+      "spoken": "Der dritte Kampf ist noch härter. Als er lange nicht entschieden ist, lässt Hannibal die Elefanten nach vorn führen, und sie zertrampeln die Römer in den ersten Reihen oder jagen sie auseinander. Da reißt der Militärtribun Gaius Decimius Flavus ein Feldzeichen an sich, führt seine Leute genau dorthin, wo die Tiere am schlimmsten wüten, und lässt sie ihre Speere werfen. Aus dieser Nähe ist es nicht schwer zu treffen. Die verwundeten Elefanten drehen um und rennen in Hannibals eigene Reihen, und hinter ihnen dringen die Römer ein.",
+      "seconds": 24.627
+    },
+    {
+      "id": "canusium-bilanz",
+      "text": "Achttausend Feinde sollen gefallen sein, und dreitausend Römer und Verbündete. Doch hinter manchem kleinen Sieg, den Livius aus diesen Jahren meldet, steckt vermutlich eine Niederlage. In der Nacht zieht Hannibal ab. Marcellus will ihm folgen, aber er kann nicht, weil er zu viele Verwundete hat.",
+      "spoken": "Achttausend Feinde sollen gefallen sein, und dreitausend Römer und Verbündete. Doch hinter manchem kleinen Sieg, den Livius aus diesen Jahren meldet, steckt vermutlich eine Niederlage. In der Nacht zieht Hannibal ab. Marcellus will ihm folgen, aber er kann nicht, weil er zu viele Verwundete hat.",
+      "seconds": 15.108
+    },
+    {
+      "id": "sued-hirpiner",
+      "text": "Währenddessen ergeben sich die Hirpiner und die Lukaner dem Konsul Fulvius und liefern ihm die Besatzungen aus, die Hannibal in ihre Städte gelegt hatte. Fulvius belässt es bei einem Tadel. Das hat Wirkung, denn wer sieht, dass Rom die Heimkehrer schont und nur die mit Gewalt eroberten Städte hart bestraft, der kommt eher von selbst zurück.",
+      "spoken": "Währenddessen ergeben sich die Hirpiner und die Lukaner dem Konsul Fulvius und liefern ihm die Besatzungen aus, die Hannibal in ihre Städte gelegt hatte. Fulvius belässt es bei einem Tadel. Das hat Wirkung, denn wer sieht, dass Rom die Heimkehrer schont und nur die mit Gewalt eroberten Städte hart bestraft, der kommt eher von selbst zurück.",
+      "seconds": 16.898
+    },
+    {
+      "id": "sued-caulonia",
+      "text": "Hannibal zieht nun zu den Bruttiern, wo Caulonia belagert wird. Als er kommt, flüchten die Belagerer auf eine Anhöhe. Doch dass er dort unten ist, gehört zum Plan der Römer. Währenddessen steht Fabius vor Tarent.",
+      "spoken": "Hannibal zieht nun zu den Bruttiern, wo Caulonia belagert wird. Als er kommt, flüchten die Belagerer auf eine Anhöhe. Doch dass er dort unten ist, gehört zum Plan der Römer. Währenddessen steht Fabius vor Tarent.",
+      "seconds": 11.013
+    },
+    {
+      "id": "tarent-lage",
+      "text": "Er lagert direkt an der Hafeneinfahrt und lässt Schiffe mit Leitern und Kriegsmaschinen beladen, um die Mauern vom Meer aus anzugreifen. Die karthagische Flotte ist weit weg, bei Korkyra. Und in der Burg von Tarent halten noch immer Römer aus, die von dort mithelfen können.",
+      "spoken": "Er lagert direkt an der Hafeneinfahrt und lässt Schiffe mit Leitern und Kriegsmaschinen beladen, um die Mauern vom Meer aus anzugreifen. Die karthagische Flotte ist weit weg, bei Korkyra. Und in der Burg von Tarent halten noch immer Römer aus, die von dort mithelfen können.",
+      "seconds": 14.14
+    },
+    {
+      "id": "tarent-liebe",
+      "text": "Aber die Stadt fällt nicht durch Maschinen. Hannibal hat eine Truppe Bruttier in Tarent gelassen, und ihr Kommandant ist leidenschaftlich in eine Frau verliebt. Der Bruder dieser Frau dient im Heer des Fabius.",
+      "spoken": "Aber die Stadt fällt nicht durch Maschinen. Hannibal hat eine Truppe Bruttier in Tarent gelassen, und ihr Kommandant ist leidenschaftlich in eine Frau verliebt. Der Bruder dieser Frau dient im Heer des Fabius.",
+      "seconds": 9.818
+    },
+    {
+      "id": "tarent-bruder",
+      "text": "Er erfährt durch einen Brief seiner Schwester davon und geht mit Erlaubnis des Konsuls in die Stadt, als wäre er übergelaufen. Dort gewinnt er das Vertrauen des Offiziers, und mit Hilfe der Schwester bringt er ihn dazu, seinen Teil der Mauer zu verraten. In einer anderen Fassung war sie früher sogar die Geliebte von Fabius selbst.",
+      "spoken": "Er erfährt durch einen Brief seiner Schwester davon und geht mit Erlaubnis des Konsuls in die Stadt, als wäre er übergelaufen. Dort gewinnt er das Vertrauen des Offiziers, und mit Hilfe der Schwester bringt er ihn dazu, seinen Teil der Mauer zu verraten. In einer anderen Fassung war sie früher sogar die Geliebte von Fabius selbst.",
+      "seconds": 16.617
+    },
+    {
+      "id": "tarent-nacht",
+      "text": "In der verabredeten Nacht geht Fabius um den Hafen herum und versteckt sich mit seinen Männern im Osten der Stadt. Dann blasen in der Burg, am Hafen und auf den Schiffen zugleich die Trompeten, und überall dort, wo am wenigsten Gefahr droht, wird mit Absicht am lautesten geschrien. Bei Fabius bleibt es still.",
+      "spoken": "In der verabredeten Nacht geht Fabius um den Hafen herum und versteckt sich mit seinen Männern im Osten der Stadt. Dann blasen in der Burg, am Hafen und auf den Schiffen zugleich die Trompeten, und überall dort, wo am wenigsten Gefahr droht, wird mit Absicht am lautesten geschrien. Bei Fabius bleibt es still.",
+      "seconds": 15.597
+    },
+    {
+      "id": "tarent-mauer",
+      "text": "Democrates, der hier das Kommando hat, hört aus der übrigen Stadt ein Geschrei, als wäre sie schon erobert, und führt seine Leute zur Burg hinüber. Darauf hat Fabius gewartet. Als auch auf der Mauer keine Stimme mehr zu hören ist, lässt er die Leitern zu der Stelle tragen, an der die Bruttier Wache halten, und die Bruttier helfen den Römern hinauf. Bei Tagesanbruch stehen sie auf dem Marktplatz.",
+      "spoken": "Democrates, der hier das Kommando hat, hört aus der übrigen Stadt ein Geschrei, als wäre sie schon erobert, und führt seine Leute zur Burg hinüber. Darauf hat Fabius gewartet. Als auch auf der Mauer keine Stimme mehr zu hören ist, lässt er die Leitern zu der Stelle tragen, an der die Bruttier Wache halten, und die Bruttier helfen den Römern hinauf. Bei Tagesanbruch stehen sie auf dem Marktplatz.",
+      "seconds": 18.677
+    },
+    {
+      "id": "tarent-philemenus",
+      "text": "Die Tarentiner werfen ihre Speere und fliehen. Mit der Stadt gehen auch die Männer unter, die sie einst an Hannibal verraten haben. Nico fällt im Kampf, und Philemenus reitet in vollem Galopp davon. Kurz danach läuft sein Pferd allein durch die Straßen, doch seine Leiche wird nie gefunden.",
+      "spoken": "Die Tarentiner werfen ihre Speere und fliehen. Mit der Stadt gehen auch die Männer unter, die sie einst an Hannibal verraten haben. Nico fällt im Kampf, und Philemenus reitet in vollem Galopp davon. Kurz danach läuft sein Pferd allein durch die Straßen, doch seine Leiche wird nie gefunden.",
+      "seconds": 14.429
+    },
+    {
+      "id": "tarent-toeten",
+      "text": "Die Römer töten Karthager und Tarentiner, bewaffnet oder nicht. Sie töten auch viele Bruttier, vielleicht aus Versehen, vielleicht aus altem Hass, und vielleicht, damit es aussieht, als wäre Tarent im Kampf erobert worden und nicht durch Verrat. Dreißigtausend Sklaven sollen sie dort erbeutet haben.",
+      "spoken": "Die Römer töten Karthager und Tarentiner, bewaffnet oder nicht. Sie töten auch viele Bruttier, vielleicht aus Versehen, vielleicht aus altem Hass, und vielleicht, damit es aussieht, als wäre Tarent im Kampf erobert worden und nicht durch Verrat. Dreißigtausend Sklaven sollen sie dort erbeutet haben.",
+      "seconds": 14.932
+    },
+    {
+      "id": "tarent-goetter",
+      "text": "Als ein Schreiber fragt, was mit den riesigen Götterbildern geschehen soll, die wie Kämpfer dastehen, denkt mancher wohl an Syrakus, wo Marcellus nach der Klage der Besiegten den Tempeln alles genommen hat. Fabius lässt die Statuen stehen. Die Tarentiner, sagt er, sollen ihre zornigen Götter behalten.",
+      "spoken": "Als ein Schreiber fragt, was mit den riesigen Götterbildern geschehen soll, die wie Kämpfer dastehen, denkt mancher wohl an Syrakus, wo Marcellus nach der Klage der Besiegten den Tempeln alles genommen hat. Fabius lässt die Statuen stehen. Die Tarentiner, sagt er, sollen ihre zornigen Götter behalten.",
+      "seconds": 15.15
+    },
+    {
+      "id": "tarent-hannibal",
+      "text": "Hannibal ist Tag und Nacht marschiert, um die Stadt zu retten, und kommt trotzdem zu spät. Auch die Römer haben ihren Hannibal, sagt er, als er es erfährt. Durch dieselbe List, mit der wir Tarent gewonnen haben, haben wir es wieder verloren.",
+      "spoken": "Hannibal ist Tag und Nacht marschiert, um die Stadt zu retten, und kommt trotzdem zu spät. Auch die Römer haben ihren Hannibal, sagt er, als er es erfährt. Durch dieselbe List, mit der wir Tarent gewonnen haben, haben wir es wieder verloren.",
+      "seconds": 11.773
+    },
+    {
+      "id": "metapont-brief",
+      "text": "Ein paar Tage später zieht er sich nach Metapont zurück und versucht es mit einer neuen List. Zwei Männer aus dieser Stadt bringen Fabius einen Brief ihrer führenden Leute. Sie wollen ihm Metapont ausliefern und die karthagische Besatzung dazu, wenn er ihnen dafür verzeiht. Fabius hält das Angebot für echt und nennt den Tag, an dem er kommen wird.",
+      "spoken": "Ein paar Tage später zieht er sich nach Metapont zurück und versucht es mit einer neuen List. Zwei Männer aus dieser Stadt bringen Fabius einen Brief ihrer führenden Leute. Sie wollen ihm Metapont ausliefern und die karthagische Besatzung dazu, wenn er ihnen dafür verzeiht. Fabius hält das Angebot für echt und nennt den Tag, an dem er kommen wird.",
+      "seconds": 18.011
+    },
+    {
+      "id": "metapont-voegel",
+      "text": "Hannibal legt sich nicht weit von Metapont in den Hinterhalt. Doch bevor Fabius aufbricht, befragt er die Vögel, und mehr als einmal ist ihr Zeichen schlecht. Auch der Opferschauer warnt ihn vor einer Falle. Vielleicht ist es auch nur seine alte Vorsicht, jedenfalls bleibt er in Tarent. Als die beiden Männer wiederkommen, um ihn zu drängen, lässt er sie festnehmen, und sie gestehen alles.",
+      "spoken": "Hannibal legt sich nicht weit von Metapont in den Hinterhalt. Doch bevor Fabius aufbricht, befragt er die Vögel, und mehr als einmal ist ihr Zeichen schlecht. Auch der Opferschauer warnt ihn vor einer Falle. Vielleicht ist es auch nur seine alte Vorsicht, jedenfalls bleibt er in Tarent. Als die beiden Männer wiederkommen, um ihn zu drängen, lässt er sie festnehmen, und sie gestehen alles.",
+      "seconds": 19.041
+    },
+    {
+      "id": "anklage-tribun",
+      "text": "In Rom hat Fabius nun den Ruhm. Marcellus dagegen soll sein Kommando verlieren, denn der Volkstribun Publicius Bibulus wirft ihm vor, dass sein Heer zweimal geschlagen wurde und den Sommer in Venusia unter Dächern verbringt. Hannibal sei schon das zehnte Jahr in Italien, sagt er, und habe hier länger gelebt als in Karthago.",
+      "spoken": "In Rom hat Fabius nun den Ruhm. Marcellus dagegen soll sein Kommando verlieren, denn der Volkstribun Publicius Bibulus wirft ihm vor, dass sein Heer zweimal geschlagen wurde und den Sommer in Venusia unter Dächern verbringt. Hannibal sei schon das zehnte Jahr in Italien, sagt er, und habe hier länger gelebt als in Karthago.",
+      "seconds": 16.871
+    },
+    {
+      "id": "anklage-wahl",
+      "text": "Marcellus kommt selbst nach Rom und zählt auf, was er alles getan hat. Danach ist von der Anklage nichts mehr übrig, und schon am nächsten Tag wählen ihn die Römer zum Konsul.",
+      "spoken": "Marcellus kommt selbst nach Rom und zählt auf, was er alles getan hat. Danach ist von der Anklage nichts mehr übrig, und schon am nächsten Tag wählen ihn die Römer zum Konsul.",
+      "seconds": 8.773
+    },
+    {
+      "id": "huegel-lage",
+      "text": "Im Jahr 208 stehen beide Konsuln gemeinsam gegen Hannibal, Marcellus und sein Kollege Crispinus. Zwei Heeren zugleich fühlt Hannibal sich nicht gewachsen, und deshalb sucht er einen Ort für einen Hinterhalt. Marcellus dagegen brennt so sehr auf die Schlacht, dass ihm die Lager nie nah genug beieinander sind.",
+      "spoken": "Im Jahr 208 stehen beide Konsuln gemeinsam gegen Hannibal, Marcellus und sein Kollege Crispinus. Zwei Heeren zugleich fühlt Hannibal sich nicht gewachsen, und deshalb sucht er einen Ort für einen Hinterhalt. Marcellus dagegen brennt so sehr auf die Schlacht, dass ihm die Lager nie nah genug beieinander sind.",
+      "seconds": 16.364
+    },
+    {
+      "id": "huegel-wald",
+      "text": "Zwischen ihnen liegt ein bewaldeter Hügel, den noch niemand besetzt hat. Wie er auf der Seite des Feindes aussieht, wissen die Römer nicht. Die Soldaten murren, man müsse ihn nehmen, bevor Hannibal es tut, weil sie ihn sonst im Nacken haben. Da schlägt Marcellus seinem Kollegen vor, mit ein paar Reitern selbst nachzusehen.",
+      "spoken": "Zwischen ihnen liegt ein bewaldeter Hügel, den noch niemand besetzt hat. Wie er auf der Seite des Feindes aussieht, wissen die Römer nicht. Die Soldaten murren, man müsse ihn nehmen, bevor Hannibal es tut, weil sie ihn sonst im Nacken haben. Da schlägt Marcellus seinem Kollegen vor, mit ein paar Reitern selbst nachzusehen.",
+      "seconds": 15.225
+    },
+    {
+      "id": "huegel-ritt",
+      "text": "So verlassen beide Konsuln Roms das Lager mit nur zweihundertzwanzig Reitern. Vierzig davon kommen aus Fregellae, aus der Stadt, deren Gesandter für die achtzehn Kolonien gesprochen hat. Die anderen sind Etrusker. Auch der Sohn des Marcellus reitet mit.",
+      "spoken": "So verlassen beide Konsuln Roms das Lager mit nur zweihundertzwanzig Reitern. Vierzig davon kommen aus Fregellae, aus der Stadt, deren Gesandter für die achtzehn Kolonien gesprochen hat. Die anderen sind Etrusker. Auch der Sohn des Marcellus reitet mit.",
+      "seconds": 13.431
+    },
+    {
+      "id": "huegel-falle",
+      "text": "Hannibal hat diesen Hügel nicht vergessen, er hielt ihn nur für einen Hinterhalt geeigneter als für ein Lager. In der Nacht hat er Numidier mitten im Wald versteckt, und am Tag darf sich keiner von ihnen rühren. Sie warten auf ein paar Soldaten, die sich beim Holzholen zu weit vorwagen. Jetzt reiten zwei Konsuln auf sie zu.",
+      "spoken": "Hannibal hat diesen Hügel nicht vergessen, er hielt ihn nur für einen Hinterhalt geeigneter als für ein Lager. In der Nacht hat er Numidier mitten im Wald versteckt, und am Tag darf sich keiner von ihnen rühren. Sie warten auf ein paar Soldaten, die sich beim Holzholen zu weit vorwagen. Jetzt reiten zwei Konsuln auf sie zu.",
+      "seconds": 14.974
+    },
+    {
+      "id": "huegel-kampf",
+      "text": "Ein Späher gibt das Zeichen. Zuerst schneiden sie den Römern den Rückweg ab, und dann brechen sie von allen Seiten hervor. Die Etrusker fliehen, aber die Männer aus Fregellae kämpfen weiter, bis beide Konsuln verwundet sind. Marcellus gleitet sterbend vom Pferd, von einer Lanze durchbohrt. Crispinus, den zwei Speere getroffen haben, entkommt mit den wenigen, die noch leben, und mit dem verwundeten Sohn.",
+      "spoken": "Ein Späher gibt das Zeichen. Zuerst schneiden sie den Römern den Rückweg ab, und dann brechen sie von allen Seiten hervor. Die Etrusker fliehen, aber die Männer aus Fregellae kämpfen weiter, bis beide Konsuln verwundet sind. Marcellus gleitet sterbend vom Pferd, von einer Lanze durchbohrt. Crispinus, den zwei Speere getroffen haben, entkommt mit den wenigen, die noch leben, und mit dem verwundeten Sohn.",
+      "seconds": 20.096
+    },
+    {
+      "id": "huegel-urteil",
+      "text": "Marcellus war über sechzig Jahre alt und galt als umsichtiger Feldherr. Bei Polybius lauerten die Numidier dort nur zufällig, eigentlich auf einfache Soldaten, und er nennt den Ritt eine Unvorsichtigkeit, die eines Feldherrn nicht würdig ist. Über diesen Tag gibt es so viele Geschichten, dass schon Livius sie nicht alle erzählen wollte.",
+      "spoken": "Marcellus war über sechzig Jahre alt und galt als umsichtiger Feldherr. Bei Polybius lauerten die Numidier dort nur zufällig, eigentlich auf einfache Soldaten, und er nennt den Ritt eine Unvorsichtigkeit, die eines Feldherrn nicht würdig ist. Über diesen Tag gibt es so viele Geschichten, dass schon Livius sie nicht alle erzählen wollte.",
+      "seconds": 16.007
+    },
+    {
+      "id": "ring-grab",
+      "text": "Hannibal verlegt sein Lager auf den Hügel, findet den Toten und lässt ihn begraben. Den Ring behält er. Es ist der Siegelring des Konsuls, und mit ihm kann er Briefe schreiben, als wäre er Marcellus.",
+      "spoken": "Hannibal verlegt sein Lager auf den Hügel, findet den Toten und lässt ihn begraben. Den Ring behält er. Es ist der Siegelring des Konsuls, und mit ihm kann er Briefe schreiben, als wäre er Marcellus.",
+      "seconds": 10.431
+    },
+    {
+      "id": "ring-crispinus",
+      "text": "Genau das fürchtet Crispinus. Er hat sich in der nächsten Nacht verwundet in die Berge zurückgezogen, und von dort schickt er Boten in die Städte der Umgebung. Marcellus ist tot, lässt er ausrichten, der Feind hat seinen Ring, und niemand soll einem Brief glauben, der seinen Namen trägt.",
+      "spoken": "Genau das fürchtet Crispinus. Er hat sich in der nächsten Nacht verwundet in die Berge zurückgezogen, und von dort schickt er Boten in die Städte der Umgebung. Marcellus ist tot, lässt er ausrichten, der Feind hat seinen Ring, und niemand soll einem Brief glauben, der seinen Namen trägt.",
+      "seconds": 12.864
+    },
+    {
+      "id": "ring-brief",
+      "text": "Sein Bote kommt kurz vor Hannibals Brief in Salapia an. Darin steht, dass Marcellus in der folgenden Nacht eintreffen wird und dass die Besatzung sich bereithalten soll. Die Leute von Salapia ahnen, wofür Hannibal sich rächen will, denn bei ihnen hat er seine fünfhundert Reiter verloren. Sie schicken den Überbringer wieder fort, damit er nichts mitbekommt, und besetzen die Mauern und das Tor.",
+      "spoken": "Sein Bote kommt kurz vor Hannibals Brief in Salapia an. Darin steht, dass Marcellus in der folgenden Nacht eintreffen wird und dass die Besatzung sich bereithalten soll. Die Leute von Salapia ahnen, wofür Hannibal sich rächen will, denn bei ihnen hat er seine fünfhundert Reiter verloren. Sie schicken den Überbringer wieder fort, damit er nichts mitbekommt, und besetzen die Mauern und das Tor.",
+      "seconds": 19.994
+    },
+    {
+      "id": "ring-tor",
+      "text": "So stehen in der letzten Nachtwache die Männer mit den römischen Waffen vor dem Tor und rufen nach den Wachen. Es sind Überläufer. Die Wachen tun, als wären sie gerade erst aufgewacht, laufen durcheinander und mühen sich mit dem Fallgitter ab. Mit Hebeln und Seilen heben sie es nur so weit, dass man aufrecht hindurchgehen kann. Ungefähr sechshundert Mann drängen hinein. Dann lassen sie das Seil los.",
+      "spoken": "So stehen in der letzten Nachtwache die Männer mit den römischen Waffen vor dem Tor und rufen nach den Wachen. Es sind Überläufer. Die Wachen tun, als wären sie gerade erst aufgewacht, laufen durcheinander und mühen sich mit dem Fallgitter ab. Mit Hebeln und Seilen heben sie es nur so weit, dass man aufrecht hindurchgehen kann. Ungefähr sechshundert Mann drängen hinein. Dann lassen sie das Seil los.",
+      "seconds": 19.833
+    },
+    {
+      "id": "ring-falle",
+      "text": "Mit lautem Krachen stürzt das Gitter herunter. Die Überläufer haben ihre Waffen noch über der Schulter hängen, weil sie sich unter Freunden glaubten, und werden von den Leuten der Stadt angegriffen. Auf Hannibals Soldaten draußen fliegen Steine und Speere von den Mauern. Diesmal ist er es, der in seiner eigenen List gefangen ist, und er zieht ab.",
+      "spoken": "Mit lautem Krachen stürzt das Gitter herunter. Die Überläufer haben ihre Waffen noch über der Schulter hängen, weil sie sich unter Freunden glaubten, und werden von den Leuten der Stadt angegriffen. Auf Hannibals Soldaten draußen fliegen Steine und Speere von den Mauern. Diesmal ist er es, der in seiner eigenen List gefangen ist, und er zieht ab.",
+      "seconds": 16.482
+    },
+    {
+      "id": "ende-bilanz",
+      "text": "Rom hat an einem Tag einen Konsul verloren, und auch der andere wird an seinen Wunden sterben. Gewonnen hat Hannibal damit wenig. Die beiden Konsuln hatten eine Schlacht gewollt, die er gut hätte gewinnen können, und nun achtet Crispinus darauf, nicht mehr zu kämpfen.",
+      "spoken": "Rom hat an einem Tag einen Konsul verloren, und auch der andere wird an seinen Wunden sterben. Gewonnen hat Hannibal damit wenig. Die beiden Konsuln hatten eine Schlacht gewollt, die er gut hätte gewinnen können, und nun achtet Crispinus darauf, nicht mehr zu kämpfen.",
+      "seconds": 13.113
+    },
+    {
+      "id": "ende-bruder",
+      "text": "Im Süden Italiens kann Hannibal jetzt nur noch verteidigen, was er hat. Seine letzte Hoffnung ist ein zweites Heer, und das soll ihm sein Bruder Hasdrubal aus Spanien bringen. Doch auch Hasdrubal sind die mächtigsten Verbündeten davongelaufen.",
+      "spoken": "Im Süden Italiens kann Hannibal jetzt nur noch verteidigen, was er hat. Seine letzte Hoffnung ist ein zweites Heer, und das soll ihm sein Bruder Hasdrubal aus Spanien bringen. Doch auch Hasdrubal sind die mächtigsten Verbündeten davongelaufen.",
+      "seconds": 12.11
+    }
+  ]
+}
