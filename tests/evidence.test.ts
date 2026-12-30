@@ -130,7 +130,20 @@ test("a script rests on facts, shows something, and says when a fact is disputed
   assert.deepEqual(errors(root), []);
   assert.match(warnings(root).join("\n"), /rests on "a", which is from memory, not compared/);
   script([{ id: "one", text: "Er zieht über den Fluss.", see: "The flock crosses the river", facts: ["a"] }]);
-  assert.match(warnings(root).join("\n"), /uses the disputed fact "a" without saying so/);
+  assert.match(warnings(root).join("\n"), /scripts\/s: uses 1 disputed fact without saying so: one \(a\)/);
+  // The beat tells nothing of the disputed part: a reason settles it, for this fact only, and only while there is a dispute.
+  const beat = (dispute_not_told: unknown) => script([{ id: "one", text: "Er zieht über den Fluss.", see: "The flock crosses the river", facts: ["a", "b"], dispute_not_told }]);
+  beat({ a: "The beat gives no number." });
+  assert.deepEqual(errors(root), []);
+  assert.match(warnings(root).join("\n"), /uses 1 disputed fact without saying so: one \(b\)/);
+  beat({ a: "The beat gives no number.", b: "The same." });
+  assert.doesNotMatch(warnings(root).join("\n"), /without saying so/);
+  beat({ a: " " });
+  assert.match(errors(root).join("\n"), /gives no reason for "a"/);
+  beat({ ghost: "x" });
+  assert.match(errors(root).join("\n"), /names "ghost", which is not a disputed fact of this beat/);
+  beat("no");
+  assert.match(errors(root).join("\n"), /"dispute_not_told" must be/);
   script([{ id: "one", text: "…", see: "", facts: ["ghost"] }, { id: "two", text: "…", see: "x" }]);
   const e = errors(root).join("\n");
   assert.match(e, /one: needs "see"/);
@@ -149,12 +162,12 @@ test("the owner's ruling between rival facts silences the script warning for the
   assert.deepEqual(errors(root), []);
   assert.doesNotMatch(warnings(root).join("\n"), /disputed fact/);
   script(["b"]);
-  assert.match(warnings(root).join("\n"), /uses the disputed fact "b" without saying so/, "the overruled side still warns");
+  assert.match(warnings(root).join("\n"), /without saying so: \S+ \(b\)\./, "the overruled side still warns");
   // A third rival the ruling does not name still warns on the ruling side.
   put("content/facts/a.json", fact({ disputed_by: ["b", "c"], ruling }));
   put("content/facts/c.json", fact({ disputed_by: ["a"] }));
   script(["a"]);
-  assert.match(warnings(root).join("\n"), /uses the disputed fact "a" without saying so/);
+  assert.match(warnings(root).join("\n"), /without saying so: \S+ \(a\)\./);
 });
 
 test("a series in series/NAME/ finds the owner's ruling in the repository's decisions (#722)", () => {
