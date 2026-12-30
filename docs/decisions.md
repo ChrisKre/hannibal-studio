@@ -168,7 +168,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Small pull requests merge themselves when the check passes, big ones wait for the owner, and nobody pushes to `main`, which GitHub protects. [6 Dec][6a] [26 Dec][26f]
 - The repository is public and is the source of truth. [26 Dec][26f] [6 Dec][6a]
 - One assistant with skills; only independent checks are separate agents. A skill is written after its work was done once by hand. [5 Dec][5a] [7 Dec][7g]
-- **The scheduled runs take their instructions from [one page](routines.md#every-run);** the tasks themselves only point there. They cover every series, as far as its books can be reached, and run in the Hannibal project, where the books are. [30 Dec](decisions/2026-12-30-routines-from-one-page.md)
+- **The scheduled runs take their instructions from [one page](routines.md#every-run);** the tasks themselves only point there. They cover every series, as far as its books can be reached, and only Read and Verify run in the Hannibal project, where the books are. [30 Dec](decisions/2026-12-30-routines-from-one-page.md)
 - Product owner is off until the owner says otherwise. Showrunner and Dramaturg run on Saturdays. [26 Dec][26f] [22 Dec][22a]
 - Each feature gets one folder in `docs/features/`: what is true, the formats, what is open, and the evidence. [27 Dec][27d]
 - The owner has about 8 hours a week. His time goes to taste and truth. [5 Dec][5c] [15 Dec][15c]
