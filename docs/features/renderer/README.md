@@ -44,7 +44,7 @@ Close up a scene can draw its troops in three ways ([#551](https://github.com/Ch
 
 The fight is worked out once and is the same in every look: the plan says what each block's men do (`act` of a `Block`), `src/web/troops.ts` draws them. In a scene that names one of the two new looks, fights also raise dust and tread the ground bare (`src/scene/dust.ts`). In the look `men` an elephant is a small animal with its driver and a cloth in the side's colour (what the cloth looked like no source says; the owner has not judged it yet); in the other two looks elephants are blocks with tusks. A ship's sail and a portrait's guard stay blocks in every look. A campaign map shows blocks or, where a scene asks for `men`, the [small men of an army](../campaign-map/README.md#the-army-and-its-commander), never a mass.
 
-**A steady picture.** Men and the mass are a few pixels wide and flickered while the camera moved in, because each pixel was finished at one point. In these two looks a pixel is finished at 4 or 9 points, and small pictures are drawn up to three times finer (`fineness` in `src/web/blocks.ts`). Blocks keep one point. It costs time ([numbers](evidence/README.md#three-looks-for-troops)); the editor without a graphics card leaves it out.
+**A steady picture.** Men and the mass are a few pixels wide and flickered while the camera moved in, because each pixel was finished at one point. In these two looks a pixel is finished at 4 or 9 points, and small pictures are drawn up to three times finer (`fineness` in `src/web/block-finish.ts`). Blocks keep one point. It costs time ([numbers](evidence/README.md#three-looks-for-troops)); the editor without a graphics card leaves it out.
 
 **Moving without jumps** (#505 to #508). A unit's heading is what it wants over the two seconds before and after (`WHEEL` in `src/scene/blocks.ts`), so it wheels and never spins. A cut in a scene file puts the whole unit at its new place. A column forms over about six seconds, rank after rank. Where units meet, their blocks make room for each other (`makeRoom`); two units that a scene places right on top of one another still touch (#509). `scratch/glitch/find.ts SCENE` goes through a scene and lists every jump, spin, float and overlap.
 
@@ -81,9 +81,27 @@ Border blocks stand at fixed places. When the camera comes nearer, a new one gro
 | What happens at a second | `src/scene/model.ts`, as before | as before |
 | **The ground**, from the stage's built files: heights without the steps of their one byte, metres to the water, woods. A worker does it once when a stage is opened, about 3 s; nothing has to be built again | `src/scene/block-ground.ts` | without a browser |
 | **The drawing plan**: a list of every block, boat, raft and fire with its place, size, side and mark. From the scene, the second and the ground alone | `src/scene/blocks.ts` | without a browser |
-| **The picture**: WebGL2 through three.js 0.170.0, shapes and marks in `block-shapes.ts` | `src/web/blocks.ts` | in headless Chrome: the same second, the same bytes |
-| **The finish**, [ink plus depth](../../style.md#ink-plus-depth): soft light, a grain on rock and grass that only turns the light, leaves on the trees; then two passes over the picture: darker hollows at half size, and thin ink with the colour mood. Numbers under `finish` in `data/block-style.json` | `src/web/blocks.ts` | with the picture |
+| **The picture**: WebGL2 through three.js 0.170.0, one file for each part ([below](#who-draws-what)) | `src/web/blocks.ts` | in headless Chrome: the same second, the same bytes |
+| **The finish**, [ink plus depth](../../style.md#ink-plus-depth): soft light, a grain on rock and grass that only turns the light, leaves on the trees; then two passes over the picture: darker hollows at half size, and thin ink with the colour mood. Numbers under `finish` in `data/block-style.json` | `src/web/block-finish.ts`; light and grain in `block-material.ts`, `block-land.ts`, `block-woods.ts` | with the picture |
 | **The flat layer**: wakes, rings, lines, the glow of fires, strikes, arrows, names, captions | `src/web/block-view.ts`, `src/kits/` | with the picture |
+
+### Who draws what
+
+One part of the picture, one file in `src/web/`, so that work on the land and work on the troops do not meet ([#773](https://github.com/ChrisKre/hannibal-studio/issues/773)).
+
+| File | What it draws |
+|---|---|
+| `blocks.ts` | The troops: blocks, boats, portraits, banners. Also the camera, and the order in which one picture comes together |
+| `troops.ts` | The looks `mass` and `men` |
+| `block-land.ts` | Land and water, and what is coloured on them: realms, the ground of towns, trails, trodden ground, the soil of camps |
+| `block-woods.ts` | Trees, close up and on the campaign map |
+| `block-effects.ts` | The pieces of camps, wagons and small towns; flames, smoke, dust |
+| `block-light.ts` | Sun, sky and shadows by the hour |
+| `block-finish.ts` | Hollows, ink and the colour mood over the finished picture |
+| `block-material.ts` | What all of them draw with: noise, soft light, the ink's normals. A change here changes everything |
+| `block-shapes.ts` | Shapes and marks |
+
+The order in which `blocks.ts` makes them is part of the picture: three.js draws in the order in which materials were made.
 
 Colours, light, the camera's angle and every size come from `data/block-style.json`. The ground lies in squares that are made when they come into view, coarser on wide pictures; trees grow out of the ground between 29 and 19 km of picture width, so that a zoom shows no jump.
 
