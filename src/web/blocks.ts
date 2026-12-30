@@ -14,7 +14,6 @@ import style from "../../data/block-style.json" with { type: "json" };
 import { type BlockGround, type Footing, footing, held, TILT } from "../scene/block-ground.ts";
 import type { Block, Plan, Portrait, Prop } from "../scene/blocks.ts";
 import { Banners } from "../kits/banner/draw.ts";
-import { Flown, type Look } from "../kits/banner/flown.ts";
 import { raisedOn } from "../kits/rampart/ground.ts";
 import type { CityStand, Realms } from "../scene/block-map.ts";
 import type { CityModels } from "../kits/cities/draw.ts";
@@ -75,7 +74,7 @@ export class BlockRenderer {
   private readonly faces = new Map<string, Promise<T.Texture>>();
   private readonly plates = new Map<string, T.Group>();
   /** Who leads an army on the campaign map; the page writes names round them. */
-  readonly banners: Banners | Flown;
+  readonly banners: Banners;
   private readonly cities: CityModels | null = null;
   private readonly cam = new T.OrthographicCamera(-1, 1, 1, -1, 10, 1);
   readonly drawer: string;
@@ -89,12 +88,7 @@ export class BlockRenderer {
     const gl = this.R.getContext() as WebGL2RenderingContext;
     this.card = !drawsOnProcessor(gl);
     this.drawer = drawerOf(gl);
-    const paints = {
-      toon: (color: string) => two(new T.MeshToonMaterial({ color, gradientMap: shade })),
-      flat: (map: T.Texture) => two(new T.MeshBasicMaterial({ map, side: T.DoubleSide, alphaTest: 0.5 })),
-      painted: (map?: T.Texture) => two(new T.MeshBasicMaterial({ ...(map ? { map } : {}), vertexColors: true, side: T.DoubleSide, alphaTest: 0.5 })),
-    };
-    this.banners = style.banner.look === "today" ? new Banners(this.scene, paints) : new Flown(this.scene, paints, style.banner.look as Look);
+    this.banners = new Banners(this.scene, (map?: T.Texture) => two(new T.MeshBasicMaterial({ ...(map ? { map } : {}), vertexColors: true, side: T.DoubleSide, alphaTest: 0.5 })));
     this.R.shadowMap.enabled = true;
     this.R.shadowMap.type = T.PCFShadowMap;
     this.R.shadowMap.autoUpdate = false;
@@ -285,7 +279,7 @@ export class BlockRenderer {
     this.effects.draw(p.camps, hour, this.light.fires(p.camps.glows, p.t, hour.night));
     this.land.soil(p.camps.soil);
     this.showPortraits(p.portraits);
-    this.banners.draw(p.leaders, p.t, p.air.wind);
+    this.banners.draw(p.leaders, p.t, p.air.wind, hour.night);
     this.R.setSize(w, h, false);
     this.R.setRenderTarget(rt);
     this.R.render(this.scene, cam);

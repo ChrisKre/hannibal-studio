@@ -60,7 +60,7 @@ Make it again when `src/scene/block-map.ts`, `src/scene/counts.ts`, `src/kits/ci
 
 `column.jpg` (29 December, 1 figure = 500 men): `npm run scene -- stills rhone-uebergang-karte 121`, cropped. How the column goes: `node --test tests/host.test.ts`.
 
-`army-and-commander.jpg` (29 December, 1 figure = 250 men): `npm run scene -- stills rhone-uebergang-karte 92 104`, and second 105 with `"orders": [{ "at": "auf-dem-fluss", "order": "closed" }]` on the group `heer` of a copy; the last two pictures are a throw-away scene with made-up armies, seen from about 600 km. The cloths are `data/portraits/*-banner.webp`. That nobody jumps or stands in the sea: `node --test tests/host.test.ts` (4 seconds). On the real map the fastest men of the loose army go for a moment at about nine times its pace in shares of the picture (second 129, while the camera comes nearer at the Rhône); 6 of 408 men do.
+`army-and-commander.jpg` (29 December, 1 figure = 250 men): `npm run scene -- stills rhone-uebergang-karte 92 104`, and second 105 with `"orders": [{ "at": "auf-dem-fluss", "order": "closed" }]` on the group `heer` of a copy; the last two pictures are a throw-away scene with made-up armies, seen from about 600 km. The banners are the ones before 30 December. That nobody jumps or stands in the sea: `node --test tests/host.test.ts` (4 seconds). On the real map the fastest men of the loose army go for a moment at about nine times its pace in shares of the picture (second 129, while the camera comes nearer at the Rhône); 6 of 408 men do.
 
 `toolkit.jpg` (29 December): nine sketches from the workshop page, drawn over stills of the campaign stage. The page's code is in the project files, `campaign-map-toolkit/workshop-29-dec/`; the studio does not use it. The three ways over the Alps in it are invented lines, not researched routes.
 
@@ -73,5 +73,7 @@ Make it again when `src/scene/block-map.ts`, `src/scene/counts.ts`, `src/kits/ci
 `more-sign-styles.jpg` (29 December): the same scene and seconds, one row a look: `bronze`, `papyrus`, `wax`, `floor`, `sides`, `lava`, `codex`, `night`.
 
 `where-armies-stand.jpg` (29 December): `npm run studio`, then `/?map=cannae-battle` in a window of 1720 by 1000, once before and once after the placing rule ([#631](https://github.com/ChrisKre/hannibal-studio/issues/631)). The rule itself: `node --test tests/placing.test.ts` (3 seconds).
+
+`banner.jpg` (30 December, [#773](https://github.com/ChrisKre/hannibal-studio/issues/773)): the side-flown standard. The last picture is `npm run scene -- stills rhone-feldzug 250`; the first three are throw-away scenes with made-up armies on the campaign stage, by day, at night and with Caesar's sides (`HANNIBAL_ROOT` on a folder with that series' `data/series.json`). How far the cloth lags and that it keeps its length: `node --test tests/host.test.ts`.
 
 `rhone-three-fixes.jpg` (30 December, [#773](https://github.com/ChrisKre/hannibal-studio/issues/773)): before and after, from `npm run scene -- stills rhone-am-fluss 556` and `npm run scene -- stills rhone-feldzug 73 162`: no trodden ground on the water, the letter's label beside Hannibal's banner, the Rhône without gaps.
