@@ -1,0 +1,8 @@
+{
+  "fact": "livy-mountains-up-close",
+  "hash": "8225dab402904c961444f53291699e1f2ed15427bf3b8cc70aac9d9777c4d044",
+  "verdict": "supported",
+  "reason": "Livy 21.32 [7] gives every part: 'ex propinquo visa montium altitudo nivesque caelo prope immixtae, tecta informia imposita rupibus, pecora iumentaque torrida frigore, homines intonsi et inculti ... terrorem renovarunt'. The hook rests on 'fama prius ... praecepta res erat' in the same section.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

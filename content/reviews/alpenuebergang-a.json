@@ -1,0 +1,736 @@
+{
+  "script": "alpenuebergang-a",
+  "hash": "cea8130cb78d3893023c8dfb48c74e52077139c7d4fe202de9895f0680232e29",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "insel-brueder",
+      "n": 1,
+      "text": "Nach vier Tagesmärschen erreicht Hannibal ein fruchtbares, dicht besiedeltes Land zwischen zwei Flüssen, das die Insel genannt wird.",
+      "verdict": "supported",
+      "reason": "Polybius 3.49 [5]-[6]: four days from the crossing to the Island, between the Rhone and the Isaras"
+    },
+    {
+      "beat": "insel-brueder",
+      "n": 2,
+      "text": "Dort stehen sich zwei Brüder mit ihren Heeren gegenüber, weil jeder von ihnen herrschen will.",
+      "verdict": "supported",
+      "reason": "Polybius 3.49 [8]: two brothers encamped against each other"
+    },
+    {
+      "beat": "insel-brueder",
+      "n": 3,
+      "text": "Der ältere bittet Hannibal um Hilfe, und Hannibal sieht, wie viel ihm dieser Streit gerade jetzt nützen kann.",
+      "verdict": "supported",
+      "reason": "Polybius 3.49 [9]: the elder calls for help, the use in the present situation was plain"
+    },
+    {
+      "beat": "insel-lohn",
+      "n": 1,
+      "text": "Er hilft dem älteren, den jüngeren zu vertreiben, und der Sieger zeigt sich dankbar.",
+      "verdict": "supported",
+      "reason": "Polybius 3.49 [9]-[10]"
+    },
+    {
+      "beat": "insel-lohn",
+      "n": 2,
+      "text": "Das Heer bekommt reichlich Vorräte und neue Waffen für die alten, und die meisten Männer erhalten Kleidung und Stiefel, die ihnen in den Bergen noch sehr helfen werden.",
+      "verdict": "supported",
+      "reason": "Polybius 3.49 [11]-[12]: corn, weapons exchanged, most given clothing and footwear"
+    },
+    {
+      "beat": "insel-lohn",
+      "n": 3,
+      "text": "Vor ihnen liegt jetzt das Land der Allobroger, eines gallischen Volkes, und die Karthager fürchten diesen Weg.",
+      "verdict": "supported",
+      "reason": "Polybius 3.49 [13]: apprehensive about the Gauls called Allobroges, slightly milder in the Greek than 'fürchten'"
+    },
+    {
+      "beat": "insel-lohn",
+      "n": 4,
+      "text": "Deshalb begleitet der Sieger sie mit seinem eigenen Heer und deckt ihnen den Rücken.",
+      "verdict": "supported",
+      "reason": "Polybius 3.49 [13]: he covered the rear with his own force"
+    },
+    {
+      "beat": "weg-fuehrer",
+      "n": 1,
+      "text": "Manche Schriftsteller der Antike behaupten, ein Gott oder ein Held habe Hannibal den Weg über die Alpen gezeigt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.47 [6]-[9], 3.48 [7]"
+    },
+    {
+      "beat": "weg-fuehrer",
+      "n": 2,
+      "text": "Polybios nennt das falsch, und er ist selbst durch die Alpen gereist und hat Männer befragt, die in jener Zeit dabei waren.",
+      "verdict": "supported",
+      "reason": "Polybius 3.47 [6], 3.48 [5], [12]"
+    },
+    {
+      "beat": "weg-fuehrer",
+      "n": 3,
+      "text": "Hannibal hat Führer aus der Gegend, und keltische Heere sind schon vor ihm über diese Berge gezogen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.48 [11] and [6]"
+    },
+    {
+      "beat": "weg-fuehrer",
+      "n": 4,
+      "text": "Der Weg ist also möglich, aber jede Verzögerung bedeutet schlechteres Wetter auf den Pässen.",
+      "verdict": "supported",
+      "reason": "Follows from Polybius 3.48 [6], Goldsworthy p163 on the worse weather"
+    },
+    {
+      "beat": "weg-fluss",
+      "n": 1,
+      "text": "Zehn Tage lang marschiert das Heer am Fluss entlang.",
+      "verdict": "supported",
+      "reason": "Polybius 3.50 [1]: ten days, eight hundred stades along the river"
+    },
+    {
+      "beat": "weg-fluss",
+      "n": 2,
+      "text": "Solange es durch flaches Land geht, lassen die Häuptlinge der Allobroger es in Ruhe, weil sie seine Reiterei fürchten und auch die Krieger, die es begleiten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.50 [2]: they feared the cavalry and the escort"
+    },
+    {
+      "beat": "weg-berge",
+      "n": 1,
+      "text": "Dann beginnt der Aufstieg, und die Begleiter kehren um.",
+      "verdict": "supported",
+      "reason": "Polybius 3.50 [1], [3]"
+    },
+    {
+      "beat": "weg-berge",
+      "n": 2,
+      "text": "Livius erzählt, wie der Anblick der Berge den Männern neue Angst macht: Gipfel, deren Schnee fast in den Himmel übergeht, elende Hütten auf den Felsen und Menschen mit wilden Haaren.",
+      "verdict": "supported",
+      "reason": "Livy 21.32 [7], 'elende' renders informia freely"
+    },
+    {
+      "beat": "weg-berge",
+      "n": 3,
+      "text": "Und jetzt sind die Krieger fort, vor denen sich die Häuptlinge der Allobroger gefürchtet haben.",
+      "verdict": "supported",
+      "reason": "Polybius 3.50 [2]-[3]"
+    },
+    {
+      "beat": "erste-plan",
+      "n": 1,
+      "text": "Die Häuptlinge sammeln ihre Männer und besetzen die Stellen, an denen Hannibal vorbeimuss.",
+      "verdict": "supported",
+      "reason": "Polybius 3.50 [3]"
+    },
+    {
+      "beat": "erste-plan",
+      "n": 2,
+      "text": "Bleibt ihr Plan geheim, so ist sein ganzes Heer verloren.",
+      "verdict": "supported",
+      "reason": "Polybius 3.50 [4], Livy 21.32 [8] is milder but does not contradict"
+    },
+    {
+      "beat": "erste-plan",
+      "n": 3,
+      "text": "Doch Hannibal erfährt davon, lässt haltmachen und schickt gallische Führer voraus, die herausfinden sollen, was der Feind vorhat.",
+      "verdict": "supported",
+      "reason": "Polybius 3.50 [5]-[6], Livy 21.32 [8]"
+    },
+    {
+      "beat": "erste-luecke",
+      "n": 1,
+      "text": "Die Führer finden die Lücke.",
+      "verdict": "supported",
+      "reason": "Polybius 3.50 [6]-[7], Livy 21.32 [10]"
+    },
+    {
+      "beat": "erste-luecke",
+      "n": 2,
+      "text": "Nur bei Tag bewachen die Allobroger den Weg, und nachts ziehen sie ab, nach Polybios in eine Stadt in der Nähe.",
+      "verdict": "supported",
+      "reason": "Polybius 3.50 [7], Livy sends each man home, the town is attributed to Polybius"
+    },
+    {
+      "beat": "erste-luecke",
+      "n": 3,
+      "text": "Also rückt Hannibal bei Tag ganz offen vor, als wollte er den Durchgang erzwingen, und schlägt sein Lager nicht weit vom Feind auf.",
+      "verdict": "supported",
+      "reason": "Livy 21.32 [10], Polybius 3.50 [8]"
+    },
+    {
+      "beat": "erste-nacht",
+      "n": 1,
+      "text": "In der Nacht brennen in seinem Lager die Feuer, und der größte Teil des Heeres bleibt dort.",
+      "verdict": "supported",
+      "reason": "Polybius 3.50 [9], Livy 21.32 [12]"
+    },
+    {
+      "beat": "erste-nacht",
+      "n": 2,
+      "text": "Hannibal selbst steigt mit seinen besten Männern, die nur leichte Waffen tragen, durch die Engstelle und besetzt die leeren Posten der Allobroger.",
+      "verdict": "supported",
+      "reason": "Livy 21.32 [12]-[13], Polybius 3.50 [9]"
+    },
+    {
+      "beat": "erste-morgen",
+      "n": 1,
+      "text": "Am Morgen sehen die Allobroger, was geschehen ist, und zuerst geben sie ihren Angriff auf.",
+      "verdict": "supported",
+      "reason": "Polybius 3.51 [1]"
+    },
+    {
+      "beat": "erste-morgen",
+      "n": 2,
+      "text": "Doch unten auf dem Pfad schiebt sich der lange Zug aus Lasttieren und Reitern nur langsam und mühsam voran, und dieser Anblick verlockt sie, ihn doch noch zu überfallen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.51 [2], 'unten' read as seen from the heights"
+    },
+    {
+      "beat": "erste-pfad",
+      "n": 1,
+      "text": "Sie greifen an.",
+      "verdict": "supported",
+      "reason": "Polybius 3.51 [3]"
+    },
+    {
+      "beat": "erste-pfad",
+      "n": 2,
+      "text": "Der Pfad ist schmal, und daneben geht es steil hinab.",
+      "verdict": "supported",
+      "reason": "Polybius 3.51 [4]"
+    },
+    {
+      "beat": "erste-pfad",
+      "n": 3,
+      "text": "Verwundete Pferde geraten in Panik, rennen in die Lasttiere hinein oder stoßen alles beiseite, was ihnen im Weg steht, und viele Tiere stürzen mitsamt ihrer Last in die Tiefe.",
+      "verdict": "supported",
+      "reason": "Polybius 3.51 [4]-[5]"
+    },
+    {
+      "beat": "erste-pfad",
+      "n": 4,
+      "text": "Der größere Schaden kommt hier nicht vom Feind, sondern vom Gelände.",
+      "verdict": "supported",
+      "reason": "Polybius 3.51 [3]"
+    },
+    {
+      "beat": "erste-zoegern",
+      "n": 1,
+      "text": "Hannibal steht oben und muss sich entscheiden.",
+      "verdict": "supported",
+      "reason": "Livy 21.33 [8]-[9], Polybius 3.51 [6]"
+    },
+    {
+      "beat": "erste-zoegern",
+      "n": 2,
+      "text": "Livius erzählt, dass er seine Männer zuerst zurückhält, weil ein Angriff das Durcheinander auf dem Pfad noch vergrößern würde.",
+      "verdict": "supported",
+      "reason": "Livy 21.33 [8]"
+    },
+    {
+      "beat": "erste-zoegern",
+      "n": 3,
+      "text": "Aber wenn das Heer seinen Tross verliert, sind auch die Männer verloren, die diesen Kampf überleben.",
+      "verdict": "supported",
+      "reason": "Polybius 3.51 [6], as Hannibal's own reasoning"
+    },
+    {
+      "beat": "erste-sturm",
+      "n": 1,
+      "text": "Er stürmt hinunter.",
+      "verdict": "supported",
+      "reason": "Polybius 3.51 [6]-[7]"
+    },
+    {
+      "beat": "erste-sieg",
+      "n": 1,
+      "text": "Weil er von oben kommt, erleiden die Allobroger schwere Verluste.",
+      "verdict": "supported",
+      "reason": "Polybius 3.51 [7]"
+    },
+    {
+      "beat": "erste-sieg",
+      "n": 2,
+      "text": "Aber er selbst verliert ebenso viele Männer, denn der Kampf macht das Gedränge auf dem Pfad noch schlimmer.",
+      "verdict": "supported",
+      "reason": "Polybius 3.51 [7]-[8]"
+    },
+    {
+      "beat": "erste-sieg",
+      "n": 3,
+      "text": "Die meisten Angreifer fallen, die übrigen fliehen, und erst dann kommt der Rest des Zuges langsam und mit großer Mühe über die gefährliche Stelle.",
+      "verdict": "supported",
+      "reason": "Polybius 3.51 [9]"
+    },
+    {
+      "beat": "erste-stadt",
+      "n": 1,
+      "text": "Hannibal sammelt so viele Männer, wie er kann, und erobert die Stadt, aus der die Angreifer gekommen sind.",
+      "verdict": "supported",
+      "reason": "Polybius 3.51 [10]-[11]"
+    },
+    {
+      "beat": "erste-stadt",
+      "n": 2,
+      "text": "Sie ist fast leer.",
+      "verdict": "supported",
+      "reason": "Polybius 3.51 [11]: nearly deserted"
+    },
+    {
+      "beat": "erste-stadt",
+      "n": 3,
+      "text": "Er findet dort Männer und Tiere wieder, die ihm der Feind abgenommen hatte, dazu Korn und Vieh für zwei oder drei Tage.",
+      "verdict": "supported",
+      "reason": "Polybius 3.51 [12]"
+    },
+    {
+      "beat": "erste-stadt",
+      "n": 4,
+      "text": "Und er erreicht noch mehr: Die Völker am weiteren Weg haben jetzt Angst, sich mit ihm anzulegen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.51 [13]"
+    },
+    {
+      "beat": "zweite-zweige",
+      "n": 1,
+      "text": "Nach einem Ruhetag zieht das Heer weiter, und einige Tage lang geschieht nichts.",
+      "verdict": "supported",
+      "reason": "Polybius 3.52 [1]-[2], 'geschieht nichts' read as no incident"
+    },
+    {
+      "beat": "zweite-zweige",
+      "n": 2,
+      "text": "Dann kommen Hannibal Menschen entgegen, die Zweige und Kränze tragen, das Zeichen der Freundschaft.",
+      "verdict": "supported",
+      "reason": "Polybius 3.52 [3]"
+    },
+    {
+      "beat": "zweite-zweige",
+      "n": 3,
+      "text": "Sie sagen, dass sie vom Schicksal der Stadt wissen und weder Unrecht tun noch Unrecht leiden wollen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.52 [5]"
+    },
+    {
+      "beat": "zweite-zweige",
+      "n": 4,
+      "text": "Zum Beweis versprechen sie Geiseln.",
+      "verdict": "supported",
+      "reason": "Polybius 3.52 [5], 'zum Beweis' read as the function of hostages"
+    },
+    {
+      "beat": "zweite-abwaegen",
+      "n": 1,
+      "text": "Hannibal zögert lange, denn er glaubt ihnen nicht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.52 [6]"
+    },
+    {
+      "beat": "zweite-abwaegen",
+      "n": 2,
+      "text": "Weist er sie ab, so hat er sicher neue Feinde, und nimmt er an, so überlegen sie sich einen Angriff vielleicht zweimal.",
+      "verdict": "supported",
+      "reason": "Polybius 3.52 [6]"
+    },
+    {
+      "beat": "zweite-abwaegen",
+      "n": 3,
+      "text": "Also tut er, als nähme er ihre Freundschaft an.",
+      "verdict": "supported",
+      "reason": "Polybius 3.52 [6]"
+    },
+    {
+      "beat": "zweite-abwaegen",
+      "n": 4,
+      "text": "Aber dann bringen sie die Geiseln wirklich, dazu Vieh im Überfluss, und schließlich vertraut er ihnen so weit, dass sie ihn durch das nächste schwere Gelände führen dürfen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.52 [7]"
+    },
+    {
+      "beat": "zweite-ordnung",
+      "n": 1,
+      "text": "Ganz verlässt er sich trotzdem nicht auf sie.",
+      "verdict": "supported",
+      "reason": "Polybius 3.53 [1], Livy 21.34 [4]"
+    },
+    {
+      "beat": "zweite-ordnung",
+      "n": 2,
+      "text": "Er ordnet den Zug so, dass er einem Angriff standhalten kann: Die Reiter gehen vorn, und dahinter kommt die Masse des Fußvolks.",
+      "verdict": "supported",
+      "reason": "Polybius 3.53 [1]-[2], Livy 21.34 [4]-[5], pack-train and elephants left out, nothing contrary said"
+    },
+    {
+      "beat": "zweite-schlucht",
+      "n": 1,
+      "text": "Zwei Tage später zieht das Heer durch eine steile, schwer begehbare Schlucht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.52 [7]-[8]"
+    },
+    {
+      "beat": "zweite-schlucht",
+      "n": 2,
+      "text": "Da rollen von den Hängen Felsen herab, und Krieger fallen dem Zug in den Rücken.",
+      "verdict": "supported",
+      "reason": "Polybius 3.53 [4], 3.52 [8], 3.53 [1]-[2]"
+    },
+    {
+      "beat": "zweite-schlucht",
+      "n": 3,
+      "text": "Es sind dieselben Menschen, die mit den Zweigen gekommen waren.",
+      "verdict": "supported",
+      "reason": "Polybius 3.52 [8], [3]"
+    },
+    {
+      "beat": "zweite-kampf",
+      "n": 1,
+      "text": "Doch dort hinten steht die schwere Infanterie, und sie fängt den Stoß auf.",
+      "verdict": "supported",
+      "reason": "Polybius 3.53 [1]-[2]"
+    },
+    {
+      "beat": "zweite-kampf",
+      "n": 2,
+      "text": "Hätte Hannibal den Zug nicht so geordnet, wäre in dieser Schlucht sein ganzes Heer untergegangen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.53 [1], 3.52 [8]"
+    },
+    {
+      "beat": "zweite-kampf",
+      "n": 3,
+      "text": "Trotzdem sterben sehr viele Männer, Pferde und Lasttiere, weil die Angreifer oben an den Hängen mitziehen, Felsen hinabrollen und mit Steinen werfen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.53 [3]-[4]"
+    },
+    {
+      "beat": "zweite-nacht",
+      "n": 1,
+      "text": "Am Abend ist das Heer in zwei Teile gerissen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.53 [5]"
+    },
+    {
+      "beat": "zweite-nacht",
+      "n": 2,
+      "text": "Hannibal verbringt die Nacht mit der Hälfte seiner Männer an einem weißen Felsen, der ihnen Schutz gibt, getrennt von den Pferden und vom Tross.",
+      "verdict": "supported",
+      "reason": "Polybius 3.53 [5], the Greek has a white rock"
+    },
+    {
+      "beat": "zweite-nacht",
+      "n": 3,
+      "text": "Von dort deckt er die anderen, die sich die ganze Nacht hindurch mühsam aus der Schlucht herausarbeiten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.53 [5]"
+    },
+    {
+      "beat": "zweite-morgen",
+      "n": 1,
+      "text": "Am nächsten Tag sind die Angreifer fort.",
+      "verdict": "supported",
+      "reason": "Polybius 3.53 [6], Lazenby p44"
+    },
+    {
+      "beat": "zweite-morgen",
+      "n": 2,
+      "text": "Ein Historiker vermutet, dass sie vor allem auf Beute aus waren und dass ihnen der Preis dafür zu hoch wurde.",
+      "verdict": "supported",
+      "reason": "Lazenby p44, marked as one historian's view"
+    },
+    {
+      "beat": "zweite-elefanten",
+      "n": 1,
+      "text": "Hannibal vereinigt sein Heer wieder und führt es weiter hinauf.",
+      "verdict": "supported",
+      "reason": "Polybius 3.53 [6], Livy 21.35 [1]"
+    },
+    {
+      "beat": "zweite-elefanten",
+      "n": 2,
+      "text": "Kleine Trupps überfallen noch immer die Spitze oder das Ende des Zuges und rauben einzelne Lasttiere.",
+      "verdict": "supported",
+      "reason": "Polybius 3.53 [6]-[7], Livy 21.35 [2]"
+    },
+    {
+      "beat": "zweite-elefanten",
+      "n": 3,
+      "text": "Nur an die Elefanten wagt sich niemand heran, weil der fremde Anblick dieser Tiere den Feinden Angst macht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.53 [8], Livy 21.35 [3]"
+    },
+    {
+      "beat": "gipfel-lager",
+      "n": 1,
+      "text": "Am neunten Tag des Aufstiegs erreicht Hannibal die Passhöhe.",
+      "verdict": "supported",
+      "reason": "Polybius 3.53 [9], Livy 21.35 [4]: ninth day"
+    },
+    {
+      "beat": "gipfel-lager",
+      "n": 2,
+      "text": "Zwei Tage lässt er dort lagern, damit die Überlebenden sich ausruhen und die Nachzügler aufholen können.",
+      "verdict": "supported",
+      "reason": "Polybius 3.53 [9], Livy 21.35 [5]"
+    },
+    {
+      "beat": "gipfel-lager",
+      "n": 3,
+      "text": "Auch viele Pferde, die in Panik davongelaufen waren, finden ins Lager zurück, weil sie der Spur des Heeres gefolgt sind.",
+      "verdict": "supported",
+      "reason": "Polybius 3.53 [10]"
+    },
+    {
+      "beat": "gipfel-schnee",
+      "n": 1,
+      "text": "Es ist wohl Anfang November, und auf den Höhen sammelt sich schon der Schnee.",
+      "verdict": "supported",
+      "reason": "Lazenby p33, 'wohl' marks the dating as uncertain, Polybius 3.54 [1]"
+    },
+    {
+      "beat": "gipfel-schnee",
+      "n": 2,
+      "text": "Die Männer sind mutlos, weil sie so viel gelitten haben und noch mehr Leid erwarten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.54 [1]"
+    },
+    {
+      "beat": "gipfel-blick",
+      "n": 1,
+      "text": "Deshalb ruft Hannibal sie zusammen und zeigt ihnen Italien.",
+      "verdict": "supported",
+      "reason": "Polybius 3.54 [1]-[2]"
+    },
+    {
+      "beat": "gipfel-blick",
+      "n": 2,
+      "text": "Dort unten liegt die Ebene des Po, und die Gallier, die darin leben, sind ihre Freunde.",
+      "verdict": "supported",
+      "reason": "Polybius 3.54 [3]"
+    },
+    {
+      "beat": "gipfel-blick",
+      "n": 3,
+      "text": "Er zeigt ihnen sogar, in welcher Richtung Rom liegt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.54 [3]"
+    },
+    {
+      "beat": "gipfel-pass",
+      "n": 1,
+      "text": "Polybios erzählt das von der Passhöhe, Livius erst von einem Felsvorsprung auf dem weiteren Marsch.",
+      "verdict": "supported",
+      "reason": "Polybius 3.54 [1]-[4], Livy 21.35 [7]-[8]"
+    },
+    {
+      "beat": "gipfel-pass",
+      "n": 2,
+      "text": "Um den Pass selbst wird bis heute gestritten, und ein Historiker meint sogar, dass man von keinem Pass, den ein Heer benutzen kann, die Ebene des Po sieht.",
+      "verdict": "supported",
+      "reason": "Hoyos 2003 c8.6 and 2015 c7.3, given as one historian's opinion"
+    },
+    {
+      "beat": "gipfel-scipio",
+      "n": 1,
+      "text": "Etwa zur selben Zeit landet Scipio mit wenigen Männern in Italien.",
+      "verdict": "supported",
+      "reason": "Polybius 3.56 [5], tied to the arrival in the plain, which 'etwa' covers"
+    },
+    {
+      "beat": "gipfel-scipio",
+      "n": 2,
+      "text": "Er übernimmt die Legionen, die gegen die Kelten im Norden kämpfen, und schlägt in der Ebene des Po sein Lager auf, weil er Hannibal unbedingt zur Schlacht stellen will.",
+      "verdict": "supported",
+      "reason": "Polybius 3.56 [6], 'Kelten' is a general description of the Boii"
+    },
+    {
+      "beat": "abstieg-schnee",
+      "n": 1,
+      "text": "Hannibal bricht auf, und der Abstieg beginnt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.54 [4]"
+    },
+    {
+      "beat": "abstieg-schnee",
+      "n": 2,
+      "text": "Feinde trifft er kaum noch, und trotzdem verliert er hier fast so viele Männer wie auf dem Weg hinauf.",
+      "verdict": "supported",
+      "reason": "Polybius 3.54 [4]"
+    },
+    {
+      "beat": "abstieg-schnee",
+      "n": 3,
+      "text": "Der Pfad ist schmal und steil, der Schnee verdeckt den Boden, und wer danebentritt oder stolpert, stürzt in den Abgrund.",
+      "verdict": "supported",
+      "reason": "Polybius 3.54 [5]"
+    },
+    {
+      "beat": "abstieg-ende",
+      "n": 1,
+      "text": "Dann bleibt der Zug stehen.",
+      "verdict": "supported",
+      "reason": "Livy 21.36 [2]-[3]"
+    },
+    {
+      "beat": "abstieg-ende",
+      "n": 2,
+      "text": "Der Weg ist weg.",
+      "verdict": "supported",
+      "reason": "Livy 21.36 [2]-[3], Polybius 3.54 [7], read as a dramatic short form"
+    },
+    {
+      "beat": "abstieg-umweg",
+      "n": 1,
+      "text": "Erdrutsche haben den Hang auf fast dreihundert Metern weggerissen, und für Elefanten und Lasttiere gibt es kein Durchkommen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.54 [7], converted to metres in Hoyos 2015 c7.3"
+    },
+    {
+      "beat": "abstieg-umweg",
+      "n": 2,
+      "text": "Hannibal versucht, die Stelle zu umgehen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.54 [8], Livy 21.36 [4]"
+    },
+    {
+      "beat": "abstieg-umweg",
+      "n": 3,
+      "text": "Doch unter dem frischen Schnee liegt alter, der hart gefroren ist, und darauf rutschen die Männer den steilen Hang hinab.",
+      "verdict": "supported",
+      "reason": "Polybius 3.55 [1]-[4]"
+    },
+    {
+      "beat": "abstieg-umweg",
+      "n": 4,
+      "text": "Die Tiere brechen durch die harte Schicht und stecken mit ihren Lasten darin fest wie eingefroren.",
+      "verdict": "supported",
+      "reason": "Polybius 3.55 [5]"
+    },
+    {
+      "beat": "abstieg-bau",
+      "n": 1,
+      "text": "Also gibt er den Umweg auf.",
+      "verdict": "supported",
+      "reason": "Polybius 3.55 [1], [6]"
+    },
+    {
+      "beat": "abstieg-bau",
+      "n": 2,
+      "text": "Auf dem Grat lässt er den Schnee wegräumen und ein Lager aufschlagen, und dann bauen seine Soldaten den Weg am Abhang wieder auf.",
+      "verdict": "supported",
+      "reason": "Polybius 3.55 [6]"
+    },
+    {
+      "beat": "abstieg-bau",
+      "n": 3,
+      "text": "Nach einem Tag ist er breit genug für Pferde und Lasttiere, und Hannibal schickt sie weiter unten auf die Weide, wo kein Schnee mehr liegt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.55 [7], [9]"
+    },
+    {
+      "beat": "abstieg-essig",
+      "n": 1,
+      "text": "Livius erzählt, dass die Männer dabei einen Felsen mit einem großen Feuer erhitzten und Essig darübergossen, bis er mürbe wurde.",
+      "verdict": "supported",
+      "reason": "Livy 21.37 [2]"
+    },
+    {
+      "beat": "abstieg-essig",
+      "n": 2,
+      "text": "Polybios erwähnt davon nichts, und Historiker streiten noch heute, ob man die Geschichte glauben soll.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p166, Hoyos 2015 c7.3, Lazenby p47 disagree with each other"
+    },
+    {
+      "beat": "abstieg-elefanten",
+      "n": 1,
+      "text": "Für die Elefanten ist der neue Weg noch zu schmal.",
+      "verdict": "supported",
+      "reason": "Polybius 3.55 [7]-[8]"
+    },
+    {
+      "beat": "abstieg-elefanten",
+      "n": 2,
+      "text": "Deshalb arbeiten die Numidier in Schichten weiter, während die Tiere hungern, denn so weit oben wächst nichts, was sie fressen könnten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.55 [8]-[9]"
+    },
+    {
+      "beat": "abstieg-elefanten",
+      "n": 3,
+      "text": "Nach drei Tagen sind auch die Elefanten hinüber, in elendem Zustand.",
+      "verdict": "supported",
+      "reason": "Polybius 3.55 [8]"
+    },
+    {
+      "beat": "ebene-tage",
+      "n": 1,
+      "text": "Noch einmal drei Tage, dann erreicht Hannibal die Ebene.",
+      "verdict": "supported",
+      "reason": "Polybius 3.56 [1], Livy 21.37 [6]"
+    },
+    {
+      "beat": "ebene-tage",
+      "n": 2,
+      "text": "Seit dem Aufbruch in Spanien sind fünf Monate vergangen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.56 [3], Livy 21.38 [1]"
+    },
+    {
+      "beat": "ebene-tage",
+      "n": 3,
+      "text": "Für die Alpen nennt Polybios fünfzehn Tage, doch manche Historiker rechnen eher mit drei bis vier Wochen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.56 [3], Goldsworthy p166, Lazenby p48"
+    },
+    {
+      "beat": "ebene-elefanten",
+      "n": 1,
+      "text": "Wie viele Elefanten angekommen sind, sagt Polybios nicht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.56 [4] lists foot and horse only"
+    },
+    {
+      "beat": "ebene-elefanten",
+      "n": 2,
+      "text": "Ein Historiker glaubt, dass es alle siebenunddreißig waren.",
+      "verdict": "supported",
+      "reason": "Hoyos 2015 c7.4"
+    },
+    {
+      "beat": "ebene-zahl",
+      "n": 1,
+      "text": "An der Rhône hatte er achtunddreißigtausend Mann zu Fuß und mehr als achttausend Reiter.",
+      "verdict": "supported",
+      "reason": "Polybius 3.60 [5]"
+    },
+    {
+      "beat": "ebene-zahl",
+      "n": 2,
+      "text": "Jetzt sind es zwanzigtausend und höchstens sechstausend, und diese Zahl hat er später selbst in eine Inschrift setzen lassen, auch wenn andere in der Antike viel höhere nannten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.56 [4], Livy 21.38 [2]-[3] for the higher figures"
+    },
+    {
+      "beat": "ebene-zahl",
+      "n": 3,
+      "text": "Nicht alle, die fehlen, sind tot, denn viele Soldaten sind vermutlich davongelaufen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p167, Hoyos 2015 c7.4, marked as presumed"
+    },
+    {
+      "beat": "ebene-ende",
+      "n": 1,
+      "text": "Hannibal ist in Italien, und die Kelten, auf die er gezählt hat, sind nah.",
+      "verdict": "supported",
+      "reason": "Polybius 3.56 [3], 3.34 [4]-[5], 3.60 [11]"
+    },
+    {
+      "beat": "ebene-ende",
+      "n": 2,
+      "text": "Aber sein Heer ist am Ende seiner Kräfte, und in derselben Ebene wartet Scipio, der ihn an der Rhône verpasst hat, auf die Schlacht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.60 [3]-[6], 3.56 [6], 3.49 [1], Livy 21.32 [1]-[2]"
+    }
+  ]
+}

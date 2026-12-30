@@ -1,0 +1,22 @@
+{
+  "claim": "Livy says that the near view of the Alps renewed the soldiers' terror: the high mountains, snow almost mixed with the sky, shapeless huts on the cliffs, cattle stiff with cold, and shaggy, unkempt people",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-foster-21-32",
+      "words": "the near view of the lofty mountains, with their snows almost merging in the sky; the shapeless hovels perched on crags; the frost-bitten flocks and beasts of burden; the shaggy, unkempt men"
+    },
+    {
+      "source": "livy-latin-21-32",
+      "words": "terrorem renovarunt"
+    }
+  ],
+  "hook": "They had heard of the mountains; now they see them",
+  "status": "compared",
+  "disputed_by": [
+    "hoyos-high-alps-still-days-away"
+  ],
+  "compared": {
+    "hash": "c5f3ea57d06445a063449c687ac50fa1df180a2bfba15fcd11eb0309c9a53324"
+  }
+}
