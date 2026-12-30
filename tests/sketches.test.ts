@@ -51,6 +51,18 @@ test("Troops: the series says how they look, a scene's own line wins, and nothin
   assert.equal(showsAlive([{ at: "0", look: "blocks" }]), false);
 });
 
+test("Troops: the check names a scene that shows them otherwise than its series", () => {
+  const dir = inventedProject(made);
+  rmSync(join(dir, "content", "scenes", "broken.json"));
+  const write = (troops?: unknown) => writeFileSync(join(dir, "content", "scenes", "s.json"), JSON.stringify({ ...sceneFile, troops }));
+  const run = () => inSeries(dir, `const { checkProject } = await import("./src/check/content.ts"); for (const i of checkProject(${JSON.stringify(dir)}, ["content/scenes/s.json"])) console.log(i.level, i.where, i.text);`);
+  write([{ at: 0, look: "blocks" }]);
+  const r = run();
+  assert.match(r.stdout, /warning scenes\/s .*blocks.*series.*men/, r.stderr);
+  write([{ at: 0, look: "men" }]);
+  assert.doesNotMatch(run().stdout, /its series/);
+});
+
 test("Storyboard draw: sketches of the script into the board's folder, without a place in content/scenes", { skip: !hasChrome() && "Chrome is not here" }, () => {
   const dir = inventedProject(made);
   const draw = (...args: string[]) => spawnSync(process.execPath, [join(REPO, "src/cli/studio.ts"), "storyboard", "draw", ...args], { encoding: "utf8", env: { ...process.env, HANNIBAL_ROOT: dir } });

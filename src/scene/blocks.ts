@@ -15,6 +15,7 @@ import { manning, raisedOn, rampartPlaces } from "../kits/rampart/ground.ts";
 import { courseOf, type RampartNow } from "../kits/rampart/index.ts";
 import type { Camps, Soldier } from "../kits/kit.ts";
 import { clearOf, type Trod, trailGround } from "../kits/trail/index.ts";
+import { onGroup, type SignNow } from "../kits/signs/index.ts";
 import { type Dash, wakeOf } from "../kits/wake/index.ts";
 import { type Air, airOf, type WeatherNow } from "../kits/weather/index.ts";
 import { CLOSE, type Footing, MAP_CELL, TILT } from "./block-ground.ts";
@@ -631,6 +632,40 @@ function soldiersAt(scene: Scene, bare: Footing, group: string, t: number, v: Vi
     all.set(key, (men = soldiersOf(blocks.filter(own), on, T)));
   }
   return men;
+}
+
+/** Where a group's men stand as the picture draws them: from the south-west corner to the north-east one. Null for whoever stands on his mark itself. */
+export function groupStand(scene: Scene, bare: Footing, group: string, t: number, v: View): [Pair, Pair] | null {
+  if (!bare.map || !scene.file.groups.find((g) => g.id === group)?.men) return null;
+  const m = momentOf(scene, t);
+  // Also while they fade in, or a sign that comes with them would jump.
+  const marks = m.marks.filter((q) => q.group === group).map((q) => ({ ...q, alpha: 1 }));
+  const men = planAt(scene, bare, t, v, { ...m, marks, leaders: [] }, "marks").blocks.filter((q) => q.of.startsWith(`${group}/`) && q.side !== "trodden" && (q.act?.shown ?? 1) > 0.5 && !q.fallen);
+  if (!men.length) return null;
+  const [x, y] = [men.map((q) => q.x), men.map((q) => q.y)];
+  return [[Math.min(...x), Math.min(...y)], [Math.max(...x), Math.max(...y)]];
+}
+const came = new WeakMap<Scene, Map<string, Pair | null>>();
+/**
+ * The signs of a second, those of a group on its men as drawn (#905): on the campaign map they leave the group's own place free for a
+ * commander's banner, so a pin there points beside them. `led`: groups whose banner is in the picture; their signs hang on it.
+ */
+export function signsOnMen(scene: Scene, bare: Footing, m: Moment, v: View, led: (group: string) => boolean): SignNow[] {
+  return m.signs.map((n) => {
+    const group = onGroup(n.sign.on);
+    const men = group !== null && !led(group) ? groupStand(scene, bare, group, m.t, v) : null;
+    if (!men) return n;
+    const middle = ([a, b]: [Pair, Pair]): Pair => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+    let all = came.get(scene);
+    if (!all) came.set(scene, (all = new Map()));
+    let first = all.get(n.sign.id);
+    if (first === undefined) {
+      const t = timeOf(n.sign.from, scene.beats);
+      const then = groupStand(scene, bare, group!, t, cameraAt(scene, t));
+      all.set(n.sign.id, (first = then && middle(then)));
+    }
+    return { ...n, at: middle(men), first: first ?? middle(men), men };
+  });
 }
 
 /** What the scene's own camera sees at a second, kept: a volley asks for each of its javelins. */
