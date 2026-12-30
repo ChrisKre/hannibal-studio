@@ -1,0 +1,315 @@
+{
+  "title": "Über Rhône und Alpen: die Rhône, sechste Fassung: die Pläne beider Seiten",
+  "language": "de",
+  "beats": [
+    {
+      "id": "fluss-boote",
+      "text": "Quer durch die Strömung der Rhône kämpft sich eine Flotte aus Booten und ausgehöhlten Baumstämmen. Drüben halten die Volcae das Ufer in Waffen besetzt, um die Landung zu verhindern. Die Krieger singen, schwingen ihre Schilde über den Köpfen und fordern die Männer in den Booten zum Kampf heraus. Was sich in ihrem Rücken nähert, ahnen sie nicht.",
+      "see": "Boats fight across the current, warriors sing on the far bank",
+      "facts": [
+        "boats-break-the-current",
+        "shouting-on-both-banks",
+        "dugout-canoes",
+        "volcae-hold-the-far-bank",
+        "gauls-caught-from-behind",
+        "army-over-the-pyrenees",
+        "messengers-to-the-celts"
+      ]
+    },
+    {
+      "id": "fluss-lage",
+      "text": "Der Feldherr, der hier hinüberwill, heißt Hannibal, und sein Ziel ist Italien. Vier Tagesmärsche weiter südlich, wo der Fluss ins Meer mündet, ist ein römisches Heer an Land gegangen. Und selbst wenn der Übergang gelingt, liegen vor ihm noch die Alpen.",
+      "see": "Elephants wait on the near bank behind the boats",
+      "facts": [
+        "rhone-crossing-place",
+        "scipio-lands-at-massalia",
+        "fifteen-days-over-the-alps",
+        "march-away-from-the-sea"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge vier: Über Rhône und Alpen.",
+      "see": "The title over the campaign map",
+      "without_fact": "label"
+    },
+    {
+      "id": "plan-hannibal",
+      "text": "Rom hat Karthago den Krieg erklärt, nachdem Hannibal in Spanien die Stadt Sagunt erobert hatte, die mit Rom verbündet war. Die Römer hatten erwartet, in Spanien zu kämpfen, doch Hannibal will den Krieg nach Italien tragen. Dort, in der Ebene des Po, leben keltische Völker, die Rom seit dem letzten Krieg feindlich gesinnt sind, und auf sie als Verbündete stützt er seinen Plan. Gegen Frühling bringen ihm Boten ihre Antwort: Die Kelten warten auf ihn, und der Weg über die Alpen ist mühsam, aber nicht unmöglich.",
+      "see": "From Spain a planned way draws itself over the Alps to the plain of the Po",
+      "facts": [
+        "toga-peace-or-war",
+        "saguntum-taken-eighth-month",
+        "livy-rome-hears-of-saguntum",
+        "polybius-hannibals-reasons-for-saguntum",
+        "messengers-to-the-celts",
+        "pass-hard-not-impossible"
+      ]
+    },
+    {
+      "id": "plan-rom",
+      "text": "Auch Rom will angreifen, und zwar an zwei Orten zugleich. Der Konsul Tiberius Sempronius Longus soll nach Afrika fahren und Karthago selbst bedrohen, während der zweite Konsul, Publius Cornelius Scipio, mit sechzig Schiffen nach Spanien fahren soll. Aber noch bevor die beiden in See stechen, erheben sich die Kelten am Po, weil sie auf das Kommen der Karthager vertrauen. Truppen, die für Scipio bestimmt waren, müssen jetzt gegen sie marschieren, und er muss neue ausheben. Noch bevor Hannibal Italien erreicht hat, muss Rom dort also schon kämpfen.",
+      "see": "Two Roman fleets set out, one towards Africa, one towards Spain; the Celts rise on the Po",
+      "facts": [
+        "sempronius-sent-against-carthage",
+        "boii-revolt-polybius",
+        "scipios-legions-sent-to-the-rescue",
+        "scipio-consul",
+        "scipio-lands-at-massalia"
+      ]
+    },
+    {
+      "id": "marsch-heer",
+      "text": "Mit rund hunderttausend Mann überschreitet Hannibal den Ebro und unterwirft unter schweren Verlusten das Land bis zu den Pyrenäen. Einen Teil des Heeres lässt er dort zurück, einen anderen schickt er nach Hause, und mit neunundfünfzigtausend Mann zieht er ohne schweres Gepäck über das Gebirge. In Gallien fürchtet er den Aufenthalt mehr als den Krieg. Darum beschenkt er die Häuptlinge am Fuß der Pyrenäen und verspricht ihnen, das Schwert erst in Italien zu ziehen, wenn sie ihn durch ihr Land lassen. Wo Geschenke nicht reichen, setzt er Gewalt ein, und so steht er viel früher an der Rhône, als Scipio es für möglich hält.",
+      "see": "The army marches over the Ebro and the Pyrenees and grows smaller",
+      "facts": [
+        "army-at-the-ebro",
+        "polybius-four-tribes",
+        "polybius-sent-home-by-design",
+        "army-over-the-pyrenees",
+        "baggage-left-with-hanno",
+        "livy-gifts-open-the-way-at-ruscino",
+        "scipio-thinks-hannibal-far"
+      ]
+    },
+    {
+      "id": "marsch-scipio",
+      "text": "Scipio geht inzwischen mit seiner Flotte bei Massalia, dem heutigen Marseille, an der Mündung der Rhône vor Anker. Er hat gehört, dass Hannibal schon die Pyrenäen überquert, doch er hält ihn noch für weit entfernt, weil der Weg schwierig ist und so viele keltische Völker dazwischen leben. Das ist vernünftig gedacht, und trotzdem ist es falsch. Als ihm gemeldet wird, dass der Feind schon da ist, mag er es kaum glauben. Seine Männer müssen sich noch von der Seefahrt erholen, also schickt er dreihundert seiner besten Reiter aus, um Gewissheit zu bekommen.",
+      "see": "Sixty ships anchor at the river mouth; three hundred horsemen ride north",
+      "facts": [
+        "scipio-lands-at-massalia",
+        "scipio-consul",
+        "scipio-thinks-hannibal-far"
+      ]
+    },
+    {
+      "id": "falle-boote",
+      "text": "Vier Tagesmärsche vom Meer entfernt bereitet Hannibal den Übergang vor. Er kauft den Anwohnern ihre Boote ab, und sie helfen gern beim Bau von neuen, weil sie das riesige Heer so schnell wie möglich wieder loswerden wollen. Nach zwei Tagen liegen am Ufer unzählige Fahrzeuge bereit.",
+      "see": "Men hollow out trunks on the bank, boats pile up",
+      "facts": [
+        "rhone-crossing-place",
+        "dugout-canoes"
+      ]
+    },
+    {
+      "id": "falle-volcae",
+      "text": "Doch die Volcae haben fast ihr ganzes Volk auf die andere Seite gebracht, damit der Fluss sie schützt wie eine Mauer, und ihre Reiter und Krieger halten dort das Ufer besetzt. Gegen so viele Feinde lässt sich der Übergang nicht erzwingen, das sieht Hannibal ein. Er kann aber auch nicht bleiben, wo er ist, weil er dann fürchten muss, von allen Seiten angegriffen zu werden.",
+      "see": "The Volcae fill the far bank",
+      "facts": [
+        "volcae-hold-the-far-bank",
+        "livy-hanno-orders",
+        "hanno-sent-on-the-third-night",
+        "scipio-thinks-hannibal-far"
+      ]
+    },
+    {
+      "id": "falle-hanno",
+      "text": "Darum teilt Hannibal sein Heer. In der dritten Nacht schickt er Hanno, den Sohn des Bomilkar, mit einem Teil der Truppen den Fluss hinauf, geführt von Männern aus der Gegend. Weit oberhalb soll Hanno heimlich übersetzen, auf der anderen Seite zurückkommen und den Volcae in den Rücken fallen, während Hannibal sie von vorn angreift. Damit das gelingt, müssen beide zur rechten Zeit angreifen.",
+      "see": "At night a column leaves the camp and goes up the river",
+      "facts": [
+        "hanno-sent-on-the-third-night",
+        "livy-hanno-orders",
+        "smoke-signal"
+      ]
+    },
+    {
+      "id": "umweg-insel",
+      "text": "Hanno marschiert fast vierzig Kilometer am Ufer entlang, bis eine kleine Insel den Strom teilt und das Wasser flacher wird. Dort fällen seine Männer Bäume und binden Flöße, während die Spanier ihre Kleider in Schläuche stopfen, die Schilde darauflegen und hinüberschwimmen. Hanno lässt die erschöpften Männer einen Tag lang ausruhen, doch er achtet darauf, den richtigen Zeitpunkt nicht zu verpassen.",
+      "see": "Rafts and swimmers cross at the island",
+      "facts": [
+        "hanno-crosses-at-an-island",
+        "livy-hanno-orders",
+        "hanno-sent-on-the-third-night"
+      ]
+    },
+    {
+      "id": "umweg-geteilt",
+      "text": "Währenddessen wartet Hannibal unten am Fluss auf ein Rauchzeichen. Sein Heer steht nun auf zwei Seiten des Stroms, und Scipio hat dreihundert Reiter ausgeschickt, die ihn finden sollen.",
+      "see": "Hannibal waits below, Scipio's horsemen come up the river",
+      "facts": [
+        "livy-hanno-orders",
+        "hanno-crosses-at-an-island",
+        "smoke-signal",
+        "scipio-thinks-hannibal-far"
+      ]
+    },
+    {
+      "id": "uebergang-rauch",
+      "text": "In der fünften Nacht, noch vor Tagesanbruch, marschiert Hanno am anderen Ufer flussabwärts, auf die Volcae zu. Dann steigt drüben Rauch auf, und Hannibal befiehlt seinen Männern, in die Boote zu gehen.",
+      "see": "Smoke rises beyond the river, the men go to the boats",
+      "facts": [
+        "crossing-on-the-fifth-night",
+        "smoke-signal"
+      ]
+    },
+    {
+      "id": "uebergang-boote",
+      "text": "Die großen Boote fahren weiter oben und brechen die Strömung, damit die leichten Einbäume unterhalb sicherer hinüberkommen. Viele Pferde schwimmen an Leinen hinterher, andere stehen gesattelt an Bord, damit ihre Reiter sie nach der Landung sofort gebrauchen können. Als die Volcae das sehen, strömen sie ungeordnet aus ihrem Lager ans Wasser. Vom einen Ufer feuern Hannibals Männer ihre Ruderer an, und vom anderen schallen ihnen die Kriegslieder der Volcae entgegen.",
+      "see": "Big boats upstream, canoes below them, horses swim behind",
+      "facts": [
+        "boats-break-the-current",
+        "shouting-on-both-banks",
+        "crossing-on-the-fifth-night",
+        "volcae-hold-the-far-bank"
+      ]
+    },
+    {
+      "id": "uebergang-geschrei",
+      "text": "Doch dann bricht hinter den Volcae Geschrei los. Ihr Lager brennt.",
+      "see": "Smoke and fire behind the Volcae",
+      "facts": [
+        "gauls-caught-from-behind"
+      ]
+    },
+    {
+      "id": "uebergang-kampf",
+      "text": "Hanno hat das verlassene Lager genommen, und der größere Teil seiner Männer rückt schon auf das Ufer zu. Einige der Volcae laufen zurück, um ihre Zelte zu retten, andere stellen sich zum Kampf, und so ist ihre Abwehr zerrissen, als Hannibals erste Männer aus den Booten steigen. Jetzt haben die Volcae einen Gegner vor sich und einen im Rücken. Sie versuchen, nach beiden Seiten durchzubrechen, doch sie werden zurückgeworfen.",
+      "see": "The two attacks close on the Volcae",
+      "facts": [
+        "gauls-caught-from-behind",
+        "shouting-on-both-banks"
+      ]
+    },
+    {
+      "id": "uebergang-flucht",
+      "text": "Schließlich brechen sie dort durch, wo der Weg noch am ehesten frei scheint, und fliehen in ihre Dörfer. Der Fluss hat sie nicht geschützt, weil Hannibal ihre Mauer umgangen hat.",
+      "see": "The Volcae break through a gap and run",
+      "facts": [
+        "gauls-caught-from-behind",
+        "volcae-hold-the-far-bank",
+        "livy-hanno-orders"
+      ]
+    },
+    {
+      "id": "uebergang-lager",
+      "text": "Hannibal holt sein Heer herüber und lagert in dieser Nacht am Fluss. Doch das Schwierigste steht ihm hier noch bevor, denn seine siebenunddreißig Elefanten warten noch auf der anderen Seite.",
+      "see": "The rest of the army crosses and camps; the elephants stand on the other side",
+      "facts": [
+        "army-across-and-camped",
+        "elephants-thirty-seven",
+        "first-skirmish-at-the-rhone"
+      ]
+    },
+    {
+      "id": "entscheidung-numidier",
+      "text": "Am nächsten Tag hört Hannibal, dass an der Mündung der Rhône eine römische Flotte ankert. Er schickt fünfhundert numidische Reiter los, die herausfinden sollen, wo die Römer stehen und wie viele es sind.",
+      "see": "Five hundred horsemen ride south",
+      "facts": [
+        "army-across-and-camped",
+        "first-skirmish-at-the-rhone"
+      ]
+    },
+    {
+      "id": "entscheidung-gesandte",
+      "text": "Während sie unterwegs sind, ruft er das Heer zusammen. Die Soldaten fürchten die Römer, aber noch mehr fürchten sie den langen Marsch über die Alpen, von dem man sich Schreckliches erzählt. Nun lässt Hannibal Häuptlinge aus der Ebene des Po zu ihnen sprechen. Sie versprechen, mit gegen Rom zu kämpfen und das Heer auf einem kurzen und sicheren Weg nach Italien zu führen, und dass sie selbst gekommen sind, macht den Männern Mut.",
+      "see": "The envoys speak before the army",
+      "facts": [
+        "magalus-and-the-boii",
+        "celts-speak-to-the-army",
+        "soldiers-fear-the-alps",
+        "army-across-and-camped"
+      ]
+    },
+    {
+      "id": "entscheidung-gefecht",
+      "text": "Kaum ist die Versammlung vorbei, kommen die Numidier zurück, und sie sind auf der Flucht. Nicht weit vom Lager sind sie auf Scipios Reiter gestoßen, und in einem erbitterten Gefecht haben sie mehr als zweihundert Mann verloren. Auch auf der Seite der Römer sind hundertvierzig gefallen, doch die übrigen verfolgen die Numidier bis vor das Lager. Dann reiten sie zurück und melden Scipio, was er kaum glauben wollte.",
+      "see": "The riders clash; the Numidians flee to the camp",
+      "facts": [
+        "first-skirmish-at-the-rhone",
+        "scipio-marches-to-fight",
+        "scipio-thinks-hannibal-far"
+      ]
+    },
+    {
+      "id": "entscheidung-scipio",
+      "text": "Scipio zögert nicht. Er lässt das Gepäck auf die Schiffe bringen und marschiert mit seinem ganzen Heer den Fluss hinauf, weil er die Schlacht mit Hannibal sucht.",
+      "see": "Baggage goes to the ships, the Roman army marches up the river",
+      "facts": [
+        "scipio-marches-to-fight"
+      ]
+    },
+    {
+      "id": "entscheidung-wahl",
+      "text": "Hannibal dagegen schwankt, ob er weiterziehen oder das erste römische Heer angreifen soll, das ihm in den Weg gekommen ist.",
+      "see": "Two ways lie before Hannibal: south to the Romans, north to the Alps",
+      "facts": [
+        "boii-urge-no-battle"
+      ]
+    },
+    {
+      "id": "entscheidung-sieg",
+      "text": "Ein Sieg würde ihn vermutlich von seinem Verfolger befreien, bevor er mit dem ganzen Heer ins Gebirge muss.",
+      "see": "Hannibal looks south, where the Romans come from",
+      "without_fact": "guess"
+    },
+    {
+      "id": "entscheidung-rat",
+      "text": "Doch die Gesandten vom Po raten ihm, die Schlacht zu meiden und Italien mit einem Heer anzugreifen, das noch nirgends geschwächt ist. Hannibal hört auf sie.",
+      "see": "The envoys stand before Hannibal; the way north lights up",
+      "facts": [
+        "boii-urge-no-battle",
+        "magalus-and-the-boii"
+      ]
+    },
+    {
+      "id": "entscheidung-abzug",
+      "text": "Am Tag nach der Versammlung stellt er bei Sonnenaufgang seine gesamte Reiterei zum Meer hin auf, und hinter diesem Schild marschiert das Fußvolk ab, den Fluss hinauf. Der gerade Weg zu den Alpen ist das nicht, aber je weiter Hannibal sich vom Meer entfernt, desto unwahrscheinlicher wird es, dass er den Römern begegnet. Er selbst bleibt noch zurück, weil die Elefanten noch immer nicht am anderen Ufer sind.",
+      "see": "At sunrise the horse forms a screen towards the sea, the foot marches off north",
+      "facts": [
+        "cavalry-screen-toward-the-sea",
+        "march-away-from-the-sea"
+      ]
+    },
+    {
+      "id": "elefanten-floesse",
+      "text": "Bis ans Wasser gehorchen die Tiere ihren Treibern, doch hinein wagen sie sich nicht. Deshalb lässt Hannibal Flöße aneinanderbinden, bis sie zweihundert Fuß weit in den Strom ragen, und mit Erde bedecken, damit sie aussehen wie der Weg an Land. Die Weibchen gehen voran, und die anderen folgen ihnen. Dann werden die Seile durchtrennt, und Boote ziehen die äußersten Flöße mit den Elefanten hinaus auf den Fluss.",
+      "see": "Elephants walk out on rafts covered with earth",
+      "facts": [
+        "elephant-raft-of-earth",
+        "elephants-obey-to-the-water",
+        "elephants-stand-still-on-the-raft"
+      ]
+    },
+    {
+      "id": "elefanten-wasser",
+      "text": "Kaum haben die Flöße sich gelöst, geraten die Tiere in Angst und drängen durcheinander, und einige stürzen in den Strom. Doch auch sie kommen hinüber, den Rüssel hoch über dem Wasser. Nun hält Hannibal hier nichts mehr, und mit Elefanten und Reitern folgt er seinem Fußvolk, weg vom Meer.",
+      "see": "Elephants crowd on the rafts, some fall in and wade ashore",
+      "facts": [
+        "elephant-raft-of-earth",
+        "elephants-stand-still-on-the-raft",
+        "elephants-overboard-polybius",
+        "cavalry-screen-toward-the-sea"
+      ]
+    },
+    {
+      "id": "zu-spaet-scipio",
+      "text": "Etwa drei Tage nach dem Abmarsch erreicht Scipio die Stelle, bereit zur Schlacht, und findet ein leeres Lager. Er ist erstaunt, denn er war überzeugt, dass die Karthager diesen Weg nach Italien niemals wagen würden, weil dort so viele unberechenbare Völker leben.",
+      "see": "Scipio's army stands in an empty camp",
+      "facts": [
+        "scipio-three-days-late"
+      ]
+    },
+    {
+      "id": "zu-spaet-brueder",
+      "text": "Also kehrt er zu seinen Schiffen zurück und teilt seine Kräfte. Sein Bruder Gnaeus fährt mit den meisten Truppen weiter nach Spanien, um dort den Krieg zu führen, während Scipio selbst mit wenigen Männern nach Italien zurücksegelt. Dort will er Hannibal am Fuß der Alpen zuvorkommen, mit dem Heer, das in der Ebene des Po steht.",
+      "see": "One fleet goes west to Spain, one east to Italy",
+      "facts": [
+        "gnaeus-sent-to-iberia",
+        "livy-scipio-to-genua",
+        "scipio-three-days-late"
+      ]
+    },
+    {
+      "id": "zu-spaet-alpen",
+      "text": "Hannibal hat die Rhône hinter sich und ist der Schlacht ausgewichen, die Scipio wollte. Mit achtunddreißigtausend Mann zu Fuß und mehr als achttausend Reitern zieht er den Fluss hinauf, zu den Kelten, auf die sein Plan sich stützt. Aber zwischen ihm und ihnen liegen die Alpen, und dort wird er fast die Hälfte dieses Heeres verlieren.",
+      "see": "Hannibal's army goes up the river towards the mountains",
+      "facts": [
+        "army-at-the-rhone",
+        "messengers-to-the-celts",
+        "scipio-marches-to-fight",
+        "march-away-from-the-sea",
+        "boii-urge-no-battle"
+      ]
+    }
+  ]
+}

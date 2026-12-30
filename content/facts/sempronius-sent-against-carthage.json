@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says that when the consuls set out, Tiberius Sempronius was sent to Libya with 160 quinqueremes, and that he gathered forces at Lilybaeum on such a scale as if he meant to besiege Carthage itself as soon as he landed",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-41",
+      "words": "Τεβέριος δὲ Σεμπρώνιος εἰς Λιβύην ἑκατὸν ἑξήκοντα σκάφεσι πεντηρικοῖς"
+    },
+    {
+      "source": "polybius-greek-3-41",
+      "words": "ὡς εὐθέως ἐκ κατάπλου πολιορκήσων αὐτὴν τὴν Καρχηδόνα"
+    },
+    {
+      "source": "polybius-greek-3-40",
+      "words": "Τεβέριον δὲ Σεμπρώνιον εἰς Λιβύην"
+    },
+    {
+      "source": "polybius-shuckburgh-3-41",
+      "words": "as though with the view of at once blockading Carthage itself"
+    }
+  ],
+  "status": "compared",
+  "hook": "Rome too means to attack: one consul is sent to Spain, the other to Libya",
+  "compared": {
+    "hash": "a6fc0463c0b6823e1074409a9ff71737179467ce364e48ca2bf218dd6855c662"
+  }
+}
