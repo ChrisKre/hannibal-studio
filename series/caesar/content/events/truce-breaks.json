@@ -1,0 +1,22 @@
+{
+  "title": "The truce with the Germans breaks",
+  "facts": [
+    "800-riders-beat-5000",
+    "german-leaders-held-in-the-camp"
+  ],
+  "who": [
+    "caesar",
+    "usipetes",
+    "tencteri"
+  ],
+  "when": {
+    "date": {
+      "from": "55",
+      "to": "55",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "usipetes-cross-the-rhine"
+  ]
+}

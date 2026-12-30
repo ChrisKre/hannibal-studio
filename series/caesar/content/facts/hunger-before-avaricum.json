@@ -1,0 +1,19 @@
+{
+  "claim": "Before Avaricum the soldiers had no grain for several days and lived on cattle driven in from distant villages; when Caesar offered to give up the siege, according to him all begged him not to",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-17",
+      "words": "complures dies frumento milites caruerint et pecore ex longinquioribus vicis adacto extremam famem sustentarent"
+    },
+    {
+      "source": "caesar-gallic-latin-7-17",
+      "words": "se dimissurum oppugnationem diceret, universi ab eo, ne id faceret, petebant"
+    }
+  ],
+  "status": "compared",
+  "hook": "The besiegers are the ones who starve",
+  "compared": {
+    "hash": "c8c32babb4d130a0dad3a35abc197aa0b30723e9e13229c73529f85fda17aa7c"
+  }
+}

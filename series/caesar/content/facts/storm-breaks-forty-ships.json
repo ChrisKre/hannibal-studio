@@ -1,0 +1,35 @@
+{
+  "claim": "A storm destroyed about forty of the ships that lay at anchor off the British coast; Caesar had all the others drawn up on land and enclosed with the camp by one rampart, which took about ten days of work by day and night",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-5-11",
+      "words": "amissis circiter XL navibus"
+    },
+    {
+      "source": "caesar-gallic-latin-5-11",
+      "words": "omnes naves subduci et cum castris una munitione coniungi"
+    },
+    {
+      "source": "caesar-gallic-latin-5-11",
+      "words": "circiter dies X consumit ne nocturnis quidem temporibus ad laborem militum intermissis"
+    },
+    {
+      "source": "caesar-gallic-latin-5-9",
+      "words": "deligatas ad ancoram relinquebat"
+    },
+    {
+      "source": "caesar-gallic-latin-4-31",
+      "words": "XII navibus amissis"
+    },
+    {
+      "source": "caesar-gallic-latin-5-10",
+      "words": "maxima coorta tempestate"
+    }
+  ],
+  "status": "compared",
+  "hook": "Every ship has to go on land",
+  "compared": {
+    "hash": "48a273ad8ebe3ed566f25fbbe9b681b9257b16688651a843282085210012e762"
+  }
+}

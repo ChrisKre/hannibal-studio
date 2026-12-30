@@ -1,0 +1,8 @@
+{
+  "fact": "italian-towns-cheer-caesar",
+  "hash": "31ed3d9ab9fe3abcec32bf38b2ba0abd8d9e9b6bece921489742f790de8adbae",
+  "verdict": "supported",
+  "reason": "8.51.1-3 gives decoration, crowds with children, tables, anticipated triumph; 8.52.1 names Gallia togata.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

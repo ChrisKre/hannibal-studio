@@ -1,0 +1,23 @@
+{
+  "claim": "The Loire was swollen with melted snow; Caesar’s riders found a ford and stood in line to break the current, and the legions waded across with only arms and shoulders above the water",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-55",
+      "words": "Liger ex nivibus creverat"
+    },
+    {
+      "source": "caesar-gallic-latin-7-56",
+      "words": "ut brachia modo atque humeri ad sustinenda arma liberi ab aqua esse possent, disposito equitatu qui vim fluminis refringeret"
+    },
+    {
+      "source": "caesar-gallic-latin-7-56",
+      "words": "incolumem exercitum traduxit"
+    }
+  ],
+  "status": "compared",
+  "hook": "Up to the shoulders in snow water",
+  "compared": {
+    "hash": "1f9f923906d71ee6d6e6758b0f25e5450b04cee06319c11437af470f52056928"
+  }
+}

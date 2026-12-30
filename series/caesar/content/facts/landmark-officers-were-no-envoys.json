@@ -1,0 +1,18 @@
+{
+  "claim": "Caesar justifies his punishment of the Veneti with the rights of envoys, but the Landmark edition objects that the men they held were officers sent for supplies, not envoys",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p95"
+    },
+    {
+      "source": "caesar-gallic-latin-3-16",
+      "words": "quo diligentius in reliquum tempus a barbaris ius legatorum conservaretur"
+    }
+  ],
+  "status": "compared",
+  "hook": "Were they envoys at all?",
+  "compared": {
+    "hash": "bbce98e475e6d750251333ab418f42bdbc6c55505bd89505bf0062db68eebaf1"
+  }
+}

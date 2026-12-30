@@ -1,0 +1,8 @@
+{
+  "fact": "caesar-loses-two-legions",
+  "hash": "e2c47eb6ee12dd2ce373569bb255da94a8b5c4d3d72b3d240d35442d43863929",
+  "verdict": "supported",
+  "reason": "8.54.1-3 decree and both legions; 8.55.1 handed to Pompey, kept in Italy.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

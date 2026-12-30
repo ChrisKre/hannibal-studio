@@ -1,0 +1,27 @@
+{
+  "claim": "Some of the messengers were caught and tortured to death in sight of the camp; then the slave of a Nervian named Vertico got through, a Gaul among Gauls, with Cicero’s letter bound to his javelin",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-5-45",
+      "words": "in conspectu nostrorum militum cum cruciatu necabatur"
+    },
+    {
+      "source": "caesar-gallic-latin-5-45",
+      "words": "Vertico"
+    },
+    {
+      "source": "caesar-gallic-latin-5-45",
+      "words": "Hic servo spe libertatis"
+    },
+    {
+      "source": "caesar-gallic-latin-5-45",
+      "words": "in iaculo illigatas effert et Gallus inter Gallos"
+    }
+  ],
+  "status": "compared",
+  "hook": "Where others are caught, a slave gets through",
+  "compared": {
+    "hash": "9bd6464382c3a8399c906c344977a5f44332d3b996022639e80840ed96b3c142"
+  }
+}

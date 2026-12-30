@@ -1,0 +1,26 @@
+{
+  "claim": "Plutarch tells that Pompey, Crassus and many of the great men of Rome came to Caesar at Luca, more than two hundred senators among them, and that they agreed: Pompey and Crassus were to become consuls, Caesar was to get money and another five years of command",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "plutarch-caesar-greek-21",
+      "words": "συνῆλθον πρὸς αὐτὸν εἰς Λοῦκαν"
+    },
+    {
+      "source": "plutarch-caesar-greek-21",
+      "words": "συγκλητικοὺς δὲ πλείονας ἢ διακοσίους"
+    },
+    {
+      "source": "plutarch-caesar-greek-21",
+      "words": "πενταετίαν ἄλλην ἐπιμετρηθῆναι τῆς στρατηγίας"
+    }
+  ],
+  "status": "compared",
+  "hook": "The command in Gaul grows by five years",
+  "disputed_by": [
+    "goldsworthy-crassus-perhaps-not-at-luca"
+  ],
+  "compared": {
+    "hash": "4a68dfccc35c3f73df3c7bd2b52ce35b91ce766b5cf29af1db443d87b4e55df5"
+  }
+}

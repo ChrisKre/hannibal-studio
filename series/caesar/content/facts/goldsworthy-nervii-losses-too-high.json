@@ -1,0 +1,20 @@
+{
+  "claim": "Goldsworthy judges the losses reported for the Nervii to be much too high and says that Caesar’s own later book disproves them; the notes of the Landmark edition agree that they must be exaggerated",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p250"
+    },
+    {
+      "source": "landmark-caesar-2017-p74"
+    }
+  ],
+  "status": "compared",
+  "hook": "The people said to be wiped out soon has an army again",
+  "disputed_by": [
+    "nervii-say-500-are-left"
+  ],
+  "compared": {
+    "hash": "8823f407101ef9a2d68667b57a4ecb88f059527da6410619e8831b9bd16e9d20"
+  }
+}

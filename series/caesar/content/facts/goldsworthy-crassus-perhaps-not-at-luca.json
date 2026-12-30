@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy thinks the story of the meeting grew with time: Crassus first came to Caesar at Ravenna, Pompey later to Luca, and it is not certain that Crassus was at Luca too",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p261"
+    }
+  ],
+  "status": "compared",
+  "hook": "The famous meeting of three may have been two meetings of two",
+  "disputed_by": [
+    "luca-five-more-years"
+  ],
+  "compared": {
+    "hash": "1915a59d2a53279c4853e4a04ba4b68aaa9256dd42fea18e8e655c36df437407"
+  }
+}

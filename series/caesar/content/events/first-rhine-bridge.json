@@ -1,0 +1,37 @@
+{
+  "title": "Caesar crosses the Rhine on a bridge",
+  "facts": [
+    "rhine-bridge-in-ten-days",
+    "eighteen-days-beyond-the-rhine",
+    "landmark-bridge-near-neuwied"
+  ],
+  "who": [
+    "caesar",
+    "sugambri"
+  ],
+  "where": {
+    "place": "rhine-bridge",
+    "sure": "stated",
+    "from": [
+      "rhine-bridge-in-ten-days"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "rhine-bridge-in-ten-days"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "55",
+      "to": "55",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "massacre-of-the-usipetes"
+  ]
+}

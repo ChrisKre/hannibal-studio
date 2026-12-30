@@ -1,0 +1,8 @@
+{
+  "event": "cassivellaunus-loses-his-stronghold",
+  "hash": "b42adb9778492e44bd79f6fb74c011cc9c4e2aa183fc86b3759e06526ecf6474",
+  "verdict": "supported",
+  "reason": "5.21 Caesar marches there and attacks; Cassivellaunus not placed there; guessed 54 uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

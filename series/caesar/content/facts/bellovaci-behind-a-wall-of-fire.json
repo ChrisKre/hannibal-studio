@@ -1,0 +1,35 @@
+{
+  "claim": "The Bellovaci passed bundles of straw and brushwood from hand to hand to the front of their line and lit them all at once at dusk; behind the flames they got away without a loss, because the Roman riders feared a trap in the smoke",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-8-15",
+      "words": "Fasces"
+    },
+    {
+      "source": "caesar-gallic-latin-8-15",
+      "words": "per manus stramentorum ac virgultorum"
+    },
+    {
+      "source": "caesar-gallic-latin-8-15",
+      "words": "uno tempore incenderunt"
+    },
+    {
+      "source": "caesar-gallic-latin-8-15",
+      "words": "Ita continens flamma copias omnes repente a conspectu texit Romanorum"
+    },
+    {
+      "source": "caesar-gallic-latin-8-16",
+      "words": "insidias veriti"
+    },
+    {
+      "source": "caesar-gallic-latin-8-16",
+      "words": "sine ullo detrimento"
+    }
+  ],
+  "status": "compared",
+  "hook": "They disappear behind their own fire",
+  "compared": {
+    "hash": "444d5bc163bf3bd12d279ae46afa1e3c35fe8721ea10fb0524876f627f12265e"
+  }
+}

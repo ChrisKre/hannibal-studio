@@ -1,0 +1,38 @@
+{
+  "title": "The first landing in Britain",
+  "facts": [
+    "two-legions-sail-to-britain",
+    "eagle-bearer-of-the-tenth",
+    "landmark-landing-near-walmer-and-deal",
+    "landmark-portus-itius-is-boulogne"
+  ],
+  "who": [
+    "caesar",
+    "britons"
+  ],
+  "where": {
+    "place": "landing-in-britain",
+    "sure": "stated",
+    "from": [
+      "eagle-bearer-of-the-tenth"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "eagle-bearer-of-the-tenth"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "55-08",
+      "to": "55-08",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "first-rhine-bridge"
+  ]
+}

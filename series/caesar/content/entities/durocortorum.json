@@ -1,0 +1,10 @@
+{
+  "kind": "place",
+  "name": "Durocortorum",
+  "names": {
+    "caesar": "Durocortorum Remorum"
+  },
+  "facts": [
+    "goldsworthy-durocortorum-is-reims"
+  ]
+}

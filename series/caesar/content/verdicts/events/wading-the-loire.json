@@ -1,0 +1,8 @@
+{
+  "event": "wading-the-loire",
+  "hash": "9b09a67bb8c92c81138c7d22e353e4d9b0ed3d0042bd19a83c13f9622054f4f1",
+  "verdict": "supported",
+  "reason": "7.56.3-5 tells the crossing under Caesar; guessed year is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

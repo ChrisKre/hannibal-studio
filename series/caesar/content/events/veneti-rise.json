@@ -1,0 +1,33 @@
+{
+  "title": "The Veneti hold Roman officers and the coast rises",
+  "facts": [
+    "veneti-hold-the-officers",
+    "ships-built-on-the-loire",
+    "landmark-officers-were-no-envoys"
+  ],
+  "who": [
+    "veneti",
+    "publius-crassus"
+  ],
+  "when": {
+    "date": {
+      "from": "56",
+      "to": "56",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "atlantic-coast-submits",
+    "fight-at-octodurus"
+  ],
+  "changes": [
+    {
+      "area": "aremorica",
+      "holder": "gauls",
+      "kind": "ruled",
+      "facts": [
+        "veneti-hold-the-officers"
+      ]
+    }
+  ]
+}

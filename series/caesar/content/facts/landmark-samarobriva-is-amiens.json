@@ -1,0 +1,14 @@
+{
+  "claim": "Samarobriva, where Caesar held the council of the Gauls, is today’s Amiens",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p146"
+    }
+  ],
+  "status": "compared",
+  "hook": "The council of the Gauls met where a French city stands",
+  "compared": {
+    "hash": "2d04ce6a45858965a89f6bf7f5ddf904781f5474771431296360073f19999024"
+  }
+}

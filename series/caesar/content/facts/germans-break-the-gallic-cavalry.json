@@ -1,0 +1,31 @@
+{
+  "claim": "The Gallic riders swore not to go home before they had ridden twice through the Roman column; they attacked it from three sides, but Caesar’s Germans drove them from a ridge, all the rest fled, and Vercingetorix marched off to Alesia",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-66",
+      "words": "qui non bis per agmen hostium perequitasset"
+    },
+    {
+      "source": "caesar-gallic-latin-7-67",
+      "words": "in tres partes distributo equitatu"
+    },
+    {
+      "source": "caesar-gallic-latin-7-67",
+      "words": "Germani ab dextro latere summum iugum nacti hostes loco depellunt"
+    },
+    {
+      "source": "caesar-gallic-latin-7-67",
+      "words": "se fugae mandant"
+    },
+    {
+      "source": "caesar-gallic-latin-7-68",
+      "words": "protinusque Alesiam, quod est oppidum Mandubiorum, iter facere coepit"
+    }
+  ],
+  "status": "compared",
+  "hook": "Those who swore to ride through twice flee",
+  "compared": {
+    "hash": "9b497a2e70cadd3e8d1761fa7638584aaf0241173cc22344694b7cd3fea8ab84"
+  }
+}

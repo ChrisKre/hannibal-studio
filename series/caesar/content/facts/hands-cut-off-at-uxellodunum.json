@@ -1,0 +1,19 @@
+{
+  "claim": "Caesar had the hands of all who had carried arms at Uxellodunum cut off and let them live, so that everyone could see the punishment; Hirtius adds that his mildness was already known to all",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-8-44",
+      "words": "cum suam lenitatem cognitam omnibus sciret"
+    },
+    {
+      "source": "caesar-gallic-latin-8-44",
+      "words": "omnibus qui arma tulerant manus praecidit vitamque concessit, quo testatior esset poena improborum"
+    }
+  ],
+  "status": "compared",
+  "hook": "They are to live so that they can be seen",
+  "compared": {
+    "hash": "323da7746942acb62979b5930bb233296fdf147309cf7e1c4db8bd5d737d319b"
+  }
+}

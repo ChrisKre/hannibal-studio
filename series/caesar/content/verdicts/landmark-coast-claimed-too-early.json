@@ -1,0 +1,8 @@
+{
+  "fact": "landmark-coast-claimed-too-early",
+  "hash": "641fa67ed9e845f33581df19cd9a039a38ea5b2b9a98349fc680758533def723",
+  "verdict": "supported",
+  "reason": "Landmark p78 notes 2.34d and 2.35a judge both claims premature.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

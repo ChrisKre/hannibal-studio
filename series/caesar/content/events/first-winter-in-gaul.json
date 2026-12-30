@@ -1,0 +1,54 @@
+{
+  "title": "The army winters among the Sequani under Labienus",
+  "facts": [
+    "winter-among-the-sequani",
+    "landmark-winter-camp-near-vesontio"
+  ],
+  "who": [
+    "labienus",
+    "caesar",
+    "sequani"
+  ],
+  "where": {
+    "place": "vesontio",
+    "sure": "guessed",
+    "from": [
+      "winter-among-the-sequani",
+      "landmark-winter-camp-near-vesontio"
+    ]
+  },
+  "there": [
+    {
+      "who": "labienus",
+      "from": [
+        "winter-among-the-sequani"
+      ]
+    },
+    {
+      "who": "caesar",
+      "from": [
+        "winter-among-the-sequani"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "58-09",
+      "to": "57-03",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "battle-with-ariovistus"
+  ],
+  "changes": [
+    {
+      "area": "sequani",
+      "holder": "rome",
+      "kind": "allied",
+      "facts": [
+        "winter-among-the-sequani"
+      ]
+    }
+  ]
+}

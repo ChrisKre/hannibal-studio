@@ -1,0 +1,31 @@
+{
+  "claim": "At Noviodunum on the Loire, where Caesar kept the hostages of Gaul, grain, money and baggage, the Aedui killed the guards and the traders, took the hostages to Bibracte and burned the town",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-55",
+      "words": "Noviodunum erat oppidum Aeduorum ad ripas Ligeris"
+    },
+    {
+      "source": "caesar-gallic-latin-7-55",
+      "words": "Caesar omnes obsides Galliae, frumentum, pecuniam publicam"
+    },
+    {
+      "source": "caesar-gallic-latin-7-55",
+      "words": "interfectis Novioduni custodibus quique eo negotiandi causa convenerant"
+    },
+    {
+      "source": "caesar-gallic-latin-7-55",
+      "words": "obsides civitatum Bibracte ad magistratum deducendos curaverunt"
+    },
+    {
+      "source": "caesar-gallic-latin-7-55",
+      "words": "ne cui esset usui Romanis, incenderunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "The hostages are now in the hands of the Aedui",
+  "compared": {
+    "hash": "eabdc3172c35e951dba08de25d4fb0b986a4996a696a7a1db2b7b16a435672f0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "claim": "Cotta wanted to hold the camp until help came, Sabinus wanted to march; they argued until midnight, Cotta gave way, and at dawn the column left, very long and heavy with baggage",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-5-28",
+      "words": "neque ex hibernis iniussu Caesaris discedendum existimabant"
+    },
+    {
+      "source": "caesar-gallic-latin-5-31",
+      "words": "Res disputatione ad mediam noctem perducitur"
+    },
+    {
+      "source": "caesar-gallic-latin-5-31",
+      "words": "Tandem dat Cotta permotus manus: superat sententia Sabini"
+    },
+    {
+      "source": "caesar-gallic-latin-5-31",
+      "words": "longissimo agmine maximisque impedimentis"
+    }
+  ],
+  "status": "compared",
+  "hook": "At midnight the one who wants to stay gives in",
+  "compared": {
+    "hash": "0f19b8f7cce4b81bbdd9d4d1111bc0b47b8832519d992222b54a03b5be13cac5"
+  }
+}

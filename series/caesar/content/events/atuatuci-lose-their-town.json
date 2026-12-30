@@ -1,0 +1,36 @@
+{
+  "title": "The town of the Atuatuci falls",
+  "facts": [
+    "atuatuci-sold-into-slavery",
+    "landmark-atuatuci-town-unknown"
+  ],
+  "who": [
+    "caesar",
+    "atuatuci"
+  ],
+  "where": {
+    "place": "atuatuci-town",
+    "sure": "stated",
+    "from": [
+      "atuatuci-sold-into-slavery"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "atuatuci-sold-into-slavery"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "57",
+      "to": "57",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "battle-on-the-sabis"
+  ]
+}

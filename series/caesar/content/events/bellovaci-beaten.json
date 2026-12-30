@@ -1,0 +1,34 @@
+{
+  "title": "The Bellovaci give in after the death of Correus",
+  "facts": [
+    "bellovaci-behind-a-wall-of-fire",
+    "correus-will-not-give-in",
+    "labienus-tries-to-have-commius-killed"
+  ],
+  "who": [
+    "caesar",
+    "correus",
+    "bellovaci",
+    "commius"
+  ],
+  "when": {
+    "date": {
+      "from": "51",
+      "to": "51",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "winter-raids"
+  ],
+  "changes": [
+    {
+      "area": "belgae",
+      "holder": "rome",
+      "kind": "ruled",
+      "facts": [
+        "correus-will-not-give-in"
+      ]
+    }
+  ]
+}

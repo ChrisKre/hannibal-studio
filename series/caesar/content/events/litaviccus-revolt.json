@@ -1,0 +1,21 @@
+{
+  "title": "Litaviccus turns his men against Rome",
+  "facts": [
+    "litaviccus-lies-to-his-men"
+  ],
+  "who": [
+    "litaviccus",
+    "caesar",
+    "aedui"
+  ],
+  "when": {
+    "date": {
+      "from": "52",
+      "to": "52",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "crossing-the-allier"
+  ]
+}

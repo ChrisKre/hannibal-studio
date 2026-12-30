@@ -1,0 +1,31 @@
+{
+  "claim": "Since he could not catch Ambiorix, Caesar had his land laid waste once more, people, houses and cattle, so that the survivors would hate him too much to let him return",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-8-24",
+      "words": "Ipse ad vastandos depopulandosque fines Ambiorigis proficiscitur"
+    },
+    {
+      "source": "caesar-gallic-latin-8-24",
+      "words": "ut odio suorum Ambiorix"
+    },
+    {
+      "source": "caesar-gallic-latin-8-24",
+      "words": "nullum reditum propter tantas calamitates haberet in civitatem"
+    },
+    {
+      "source": "caesar-gallic-latin-6-43",
+      "words": "Omnes vici atque omnia aedificia quae quisque conspexerat incendebantur"
+    },
+    {
+      "source": "caesar-gallic-latin-5-24",
+      "words": "in Eburones"
+    }
+  ],
+  "status": "compared",
+  "hook": "His own people shall drive him away",
+  "compared": {
+    "hash": "4789b48c235b2583dc4a43b17618bc7c4c91826ffc93f2b5b91651b4fb0aaf43"
+  }
+}

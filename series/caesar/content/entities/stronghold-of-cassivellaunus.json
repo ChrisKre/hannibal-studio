@@ -1,0 +1,10 @@
+{
+  "kind": "place",
+  "name": "the stronghold of Cassivellaunus",
+  "names": {
+    "caesar": "oppidum Cassivellauni"
+  },
+  "facts": [
+    "landmark-stronghold-at-wheathampstead"
+  ]
+}

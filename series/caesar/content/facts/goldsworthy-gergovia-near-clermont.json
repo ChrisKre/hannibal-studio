@@ -1,0 +1,14 @@
+{
+  "claim": "Gergovia, the main town of the Arverni, probably lay a few miles from today’s Clermont",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p319"
+    }
+  ],
+  "status": "compared",
+  "hook": "The hill of Gergovia is probably known",
+  "compared": {
+    "hash": "4d45c00316c0e3b7106e9eaea0c9c630d0ec174657198aa4608e39542e8f4b55"
+  }
+}

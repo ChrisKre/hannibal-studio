@@ -1,0 +1,39 @@
+{
+  "title": "All Gaul confirms Vercingetorix at Bibracte",
+  "facts": [
+    "all-gaul-votes-at-bibracte"
+  ],
+  "who": [
+    "vercingetorix",
+    "aedui",
+    "remi",
+    "lingones",
+    "treveri"
+  ],
+  "where": {
+    "place": "bibracte",
+    "sure": "stated",
+    "from": [
+      "all-gaul-votes-at-bibracte"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "52",
+      "to": "52",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "aedui-leave-rome"
+  ],
+  "changes": [
+    {
+      "place": "bibracte",
+      "holder": "gauls",
+      "facts": [
+        "all-gaul-votes-at-bibracte"
+      ]
+    }
+  ]
+}

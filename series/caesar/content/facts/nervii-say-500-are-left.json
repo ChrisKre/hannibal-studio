@@ -1,0 +1,18 @@
+{
+  "claim": "Caesar writes that the old men of the Nervii told him that of 600 senators three were left, and of 60,000 men hardly 500 who could bear arms",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-2-28",
+      "words": "ex DC ad tres senatores, ex hominum milibus LX vix ad D, qui arma ferre possent, sese redactos esse dixerunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "A people counts its dead before the victor",
+  "disputed_by": [
+    "goldsworthy-nervii-losses-too-high"
+  ],
+  "compared": {
+    "hash": "c1da07fa6fa3156bef3b813a14d3166445565e8ee541c6c8eedce68bfc20db5e"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "claim": "The Britons came to the camp in great numbers and were beaten in front of it; Caesar demanded twice as many hostages as before, sailed back just after midnight because the equinox was near, and only two British peoples ever sent the hostages",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-4-36",
+      "words": "numerum obsidum quem ante imperaverat duplicavit"
+    },
+    {
+      "source": "caesar-gallic-latin-4-36",
+      "words": "propinqua die aequinoctii"
+    },
+    {
+      "source": "caesar-gallic-latin-4-36",
+      "words": "paulo post mediam noctem naves solvit"
+    },
+    {
+      "source": "caesar-gallic-latin-4-35",
+      "words": "terga verterunt"
+    },
+    {
+      "source": "caesar-gallic-latin-4-38",
+      "words": "duae omnino civitates ex Britannia obsides miserunt, reliquae neglexerunt"
+    },
+    {
+      "source": "caesar-gallic-latin-4-34",
+      "words": "magna multitudine peditatus equitatusque coacta ad castra venerunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "Only two of the peoples keep their word",
+  "compared": {
+    "hash": "ae85db667daefd344d12a5a4599ecf713bfd0284c06297fc25564cba8256fcc9"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "claim": "The Landmark edition keeps to the traditional view that the Sabis is the Sambre, though this has been seriously questioned; Goldsworthy thinks the battlefield probably lay within a few miles of Maubeuge",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p63"
+    },
+    {
+      "source": "goldsworthy-caesar-2006-p244"
+    }
+  ],
+  "status": "compared",
+  "hook": "Even the river of this battle is argued over",
+  "compared": {
+    "hash": "d58ef5f3c91122c555eb6fa3113128ad0e92d973028eb8332df9ae414408001a"
+  }
+}

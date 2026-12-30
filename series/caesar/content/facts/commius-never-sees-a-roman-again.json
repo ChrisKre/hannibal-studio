@@ -1,0 +1,23 @@
+{
+  "claim": "Commius turned on Volusenus, who was hunting him, and drove a lance through his thigh; then he offered Antonius hostages and obedience and asked for one thing only, never to have to come before a Roman, and Antonius granted it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-8-48",
+      "words": "lanceaque infesta magnis viribus medium femur traicit Voluseni"
+    },
+    {
+      "source": "caesar-gallic-latin-8-48",
+      "words": "ne in conspectum veniat cuiusquam Romani"
+    },
+    {
+      "source": "caesar-gallic-latin-8-48",
+      "words": "veniam petenti dedit, obsides accepit"
+    }
+  ],
+  "status": "compared",
+  "hook": "He pays back the wound",
+  "compared": {
+    "hash": "bf7ba3d23c1008ef29a1c5768b8cb801f4635a17e78093219d44e676bef42057"
+  }
+}

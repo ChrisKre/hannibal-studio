@@ -1,0 +1,15 @@
+{
+  "claim": "Caesar divided his army: Labienus was to lead four legions against the Senones and Parisii, he himself led six along the Allier towards Gergovia in the land of the Arverni",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-34",
+      "words": "quattuor legiones in Senones Parisiosque Labieno ducendas dedit, sex ipse in Arvernos ad oppidum Gergoviam secundum flumen Elaver duxit"
+    }
+  ],
+  "status": "compared",
+  "hook": "Two wars at the same time",
+  "compared": {
+    "hash": "d3dbfa7fa3b9ae67a84075ba688ede569fbe243826ce97809524207ce8f0f431"
+  }
+}

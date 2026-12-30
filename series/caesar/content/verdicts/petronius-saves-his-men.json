@@ -1,0 +1,8 @@
+{
+  "fact": "petronius-saves-his-men",
+  "hash": "6740f773db0c7082a44db1cdd936f58096c43317f0020b720271aae6ce6f515c",
+  "verdict": "supported",
+  "reason": "7.50.4-6 gives wounds, gate, lone attack, thirst for glory and death.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

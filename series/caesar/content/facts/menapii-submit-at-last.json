@@ -1,0 +1,23 @@
+{
+  "claim": "The Menapii were the only people of Gaul who had never sent envoys to Caesar; now he came at them in three columns over quickly built bridges and burned farms and villages until they asked for peace",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-6-5",
+      "words": "qui uni ex Gallia de pace ad Caesarem legatos numquam miserant"
+    },
+    {
+      "source": "caesar-gallic-latin-6-6",
+      "words": "celeriterque effectis pontibus adit tripertito, aedificia vicosque incendit"
+    },
+    {
+      "source": "caesar-gallic-latin-6-6",
+      "words": "Menapii legatos ad eum pacis petendae causa mittunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "The last who never spoke with him send envoys",
+  "compared": {
+    "hash": "cb6420053b175add5b142f4b80131595688366e8840171d48ee90ef16f78f210"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "caesar-and-ariovistus-on-the-mound",
+  "hash": "6272e43222cafddadfcad281a436ddfc368c61b6a470024da80a7bdc9a3430a1",
+  "verdict": "supported",
+  "reason": "1.43 [1]-[3] gives plain, mound, distance, horseback and ten men; 1.46 [1]-[2] the stones, spears and the end of the talk.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

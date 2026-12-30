@@ -1,0 +1,32 @@
+{
+  "title": "Caesar overruns the Nervii in winter",
+  "facts": [
+    "three-new-legions",
+    "nervii-raided-in-winter"
+  ],
+  "who": [
+    "caesar",
+    "nervii"
+  ],
+  "when": {
+    "date": {
+      "from": "53",
+      "to": "53",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "indutiomarus-dies",
+    "caesar-stays-the-winter"
+  ],
+  "changes": [
+    {
+      "area": "nervii",
+      "holder": "rome",
+      "kind": "ruled",
+      "facts": [
+        "nervii-raided-in-winter"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "attack-on-gergovia-fails",
+  "hash": "bf564363e66229506ee9eed67c73e3b4570d8c3a479ea093527e3abebe9c1675",
+  "verdict": "supported",
+  "reason": "7.47.1-3 gives signal and advance; 7.51 the 46 centurions and nearly 700 men.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

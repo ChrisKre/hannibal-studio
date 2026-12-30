@@ -1,0 +1,19 @@
+{
+  "claim": "After Caesar’s letters about this year the Senate voted a festival of thanks of twenty days",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-4-38",
+      "words": "ex litteris Caesaris dierum XX supplicatio a senatu decreta est"
+    },
+    {
+      "source": "caesar-gallic-latin-2-35",
+      "words": "dierum XV supplicatio"
+    }
+  ],
+  "status": "compared",
+  "hook": "Five days more than for the victory over the Belgae",
+  "compared": {
+    "hash": "f38835ad276c0ad6c8882bc49c77a42a39748e4b960ef74841e0ee70d45170eb"
+  }
+}

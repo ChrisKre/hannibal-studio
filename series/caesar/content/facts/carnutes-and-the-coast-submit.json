@@ -1,0 +1,23 @@
+{
+  "claim": "The Carnutes, often beaten, had never spoken of peace; now they gave Fabius hostages, and the peoples on the Ocean called Aremorican followed them at once",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-8-31",
+      "words": "qui saepe vexati numquam pacis fecerant mentionem, datis obsidibus veniunt in deditionem"
+    },
+    {
+      "source": "caesar-gallic-latin-8-31",
+      "words": "quae Armoricae appellantur"
+    },
+    {
+      "source": "caesar-gallic-latin-8-31",
+      "words": "imperata sine mora faciunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "When the Carnutes give in, the coast gives in",
+  "compared": {
+    "hash": "f04fd3ac9e47ca295e2b583c1d0c8c626dd3eada37a35fab0fab425cec449ea4"
+  }
+}

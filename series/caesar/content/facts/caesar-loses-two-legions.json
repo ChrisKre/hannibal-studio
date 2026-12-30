@@ -1,0 +1,19 @@
+{
+  "claim": "The Senate wanted one legion from Pompey and one from Caesar for a war against the Parthians; Pompey gave the one he had lent to Caesar, so Caesar lost two, and in Italy he learned that both had been handed to Pompey and kept there",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-8-54",
+      "words": "ut ad bellum Parthicum legio una a Cn. Pompeio, altera a C. Caesare mitteretur; neque obscure duae legiones uni detrahuntur"
+    },
+    {
+      "source": "caesar-gallic-latin-8-55",
+      "words": "Cn. Pompeio traditas atque in Italia retentas esse"
+    }
+  ],
+  "status": "compared",
+  "hook": "Two legions taken from one man",
+  "compared": {
+    "hash": "0095354699867293f0b4514046a908c1d6e094886c588fab661b4911a72db8c0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "claim": "Caesar reached Cenabum in two days; when its people tried to flee over the Loire bridge at night, he let two legions in, took almost all of them, gave the town to the soldiers to plunder and burned it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-11",
+      "words": "Huc biduo pervenit"
+    },
+    {
+      "source": "caesar-gallic-latin-7-11",
+      "words": "Cenabenses paulo ante mediam noctem silentio ex oppido egressi flumen transire coeperunt"
+    },
+    {
+      "source": "caesar-gallic-latin-7-11",
+      "words": "pontis atque itinerum angustiae multitudinis fugam intercluserant"
+    },
+    {
+      "source": "caesar-gallic-latin-7-11",
+      "words": "Oppidum diripit atque incendit"
+    }
+  ],
+  "status": "compared",
+  "hook": "The bridge is too narrow for a whole town",
+  "compared": {
+    "hash": "ab3f22a46ff561e6690649e70bf3101e570478c34f6b185bffc36334ec59c17d"
+  }
+}

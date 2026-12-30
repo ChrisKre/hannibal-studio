@@ -85,7 +85,8 @@ test("Sides of a series: the settings of Caesar's give its peoples colours, a st
   const style = JSON.parse(readFileSync(join(ROOT, "data", "block-style.json"), "utf8"));
   assert.deepEqual(ask().colours, style.sides);
   const c = ask(join(ROOT, "series", "caesar"));
-  assert.deepEqual(c.sides, ["rome", "helvetii", "aedui"]);
+  assert.deepEqual(c.sides, ["rome", "helvetii", "aedui", "gauls", "germans"]);
+  assert.notEqual(c.colours.germans.top, c.colours.gauls.top);
   assert.deepEqual([c.colours.helvetii.top, c.colours.helvetii.stripe, c.colours.aedui.top, c.colours.aedui.stripe], [style.sides.gauls.top, undefined, style.sides.gauls.top, style.sides.rome.top]);
   for (const [who, l] of Object.entries<{ side: string }>(c.leaders)) {
     assert.ok(c.sides.includes(l.side), who);

@@ -1,0 +1,43 @@
+{
+  "claim": "In Aquitania young Publius Crassus beat the Sotiates, who ambushed his march, and attacked their town with sheds and towers; they dug tunnels against him, then gave up, and their leader Adiatunnus was still beaten back when he tried to break out with six hundred sworn followers",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-3-20",
+      "words": "in Sotiatium fines exercitum introduxit"
+    },
+    {
+      "source": "caesar-gallic-latin-3-20",
+      "words": "in convalle in insidiis"
+    },
+    {
+      "source": "caesar-gallic-latin-3-21",
+      "words": "adulescentulo duce"
+    },
+    {
+      "source": "caesar-gallic-latin-3-21",
+      "words": "vineas turresque egit"
+    },
+    {
+      "source": "caesar-gallic-latin-3-21",
+      "words": "cuniculis ad aggerem vineasque actis"
+    },
+    {
+      "source": "caesar-gallic-latin-3-21",
+      "words": "seque in deditionem ut recipiat petunt"
+    },
+    {
+      "source": "caesar-gallic-latin-3-22",
+      "words": "Adiatunnus, qui summam imperii tenebat, cum DC devotis"
+    },
+    {
+      "source": "caesar-gallic-latin-3-22",
+      "words": "repulsus in oppidum"
+    }
+  ],
+  "status": "compared",
+  "hook": "Miners against siege towers",
+  "compared": {
+    "hash": "63c1188499796bc38fd754fc654a0ad6b8961fba0446b8d00d63ea4cf3129cab"
+  }
+}

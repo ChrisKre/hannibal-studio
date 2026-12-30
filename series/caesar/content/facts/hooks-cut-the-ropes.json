@@ -1,0 +1,31 @@
+{
+  "claim": "Some 220 ships of the Veneti came out against the Roman fleet; ramming did them no harm, but with sharp hooks on long poles the Romans caught the ropes of the yards and rowed until they tore, so that the sails came down",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-3-14",
+      "words": "circiter CCXX naves eorum paratissimae"
+    },
+    {
+      "source": "caesar-gallic-latin-3-14",
+      "words": "Rostro enim noceri non posse cognoverant"
+    },
+    {
+      "source": "caesar-gallic-latin-3-14",
+      "words": "falces praeacutae insertae adfixaeque longuriis"
+    },
+    {
+      "source": "caesar-gallic-latin-3-14",
+      "words": "navigio remis incitato praerumpebantur"
+    },
+    {
+      "source": "caesar-gallic-latin-3-14",
+      "words": "antemnae necessario concidebant"
+    }
+  ],
+  "status": "compared",
+  "hook": "A ship that lives by its sail is beaten with a blade on a pole",
+  "compared": {
+    "hash": "d38ec36636e8e3311c12397a9397953a53ed63a6c47e8d42da77edc98a2105c2"
+  }
+}

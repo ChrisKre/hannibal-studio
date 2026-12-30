@@ -1,0 +1,10 @@
+{
+  "kind": "place",
+  "name": "Vesontio",
+  "names": {
+    "caesar": "Vesontio"
+  },
+  "facts": [
+    "caesar-takes-vesontio"
+  ]
+}

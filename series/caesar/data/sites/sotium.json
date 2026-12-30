@@ -1,0 +1,14 @@
+{
+  "name": "Sotium/Scittio",
+  "point": [
+    0.14025,
+    44.04229
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "246662",
+    "url": "https://pleiades.stoa.org/places/246662",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

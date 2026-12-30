@@ -1,0 +1,27 @@
+{
+  "claim": "The Senones, led by Acco, were not yet inside their towns when the Romans came; they asked for pardon through the Aedui and gave a hundred hostages, and the Carnutes gave in through the Remi",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-6-4",
+      "words": "Acco, qui princeps eius consili fuerat, iubet in oppida multitudinem convenire"
+    },
+    {
+      "source": "caesar-gallic-latin-6-4",
+      "words": "adesse Romanos nuntiatur"
+    },
+    {
+      "source": "caesar-gallic-latin-6-4",
+      "words": "Obsidibus imperatis centum"
+    },
+    {
+      "source": "caesar-gallic-latin-6-4",
+      "words": "Eodem Carnutes legatos obsidesque mittunt usi deprecatoribus Remis"
+    }
+  ],
+  "status": "compared",
+  "hook": "They do not get behind their walls in time",
+  "compared": {
+    "hash": "47f9cf43b429a31c5de9f737a1c54056697987dae0eb265fb956b14d243515fd"
+  }
+}

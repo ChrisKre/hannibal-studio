@@ -1,0 +1,14 @@
+{
+  "name": "Luca",
+  "point": [
+    10.50703,
+    43.84184
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "403234",
+    "url": "https://pleiades.stoa.org/places/403234",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

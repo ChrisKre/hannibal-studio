@@ -1,0 +1,8 @@
+{
+  "fact": "news-shouted-across-the-fields",
+  "hash": "9196aca09495990f276ab9133e58f6a0cba9bb2dc18c4e1560f46dbd7d6a1323",
+  "verdict": "supported",
+  "reason": "7.3.2-3 gives shouting, sunrise, first watch and about 160 miles.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

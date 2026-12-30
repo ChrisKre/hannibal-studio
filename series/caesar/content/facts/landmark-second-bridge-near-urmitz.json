@@ -1,0 +1,14 @@
+{
+  "claim": "The second bridge is placed between Weissenthurm and Urmitz, a few kilometres closer to Koblenz than the first, according to the Landmark edition",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p180"
+    }
+  ],
+  "status": "compared",
+  "hook": "The second bridge stood close to the first",
+  "compared": {
+    "hash": "81a8d6944d893216dd1ef00cd8e97a472304a042153617917e971f3a9e91f5cb"
+  }
+}

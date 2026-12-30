@@ -1,0 +1,8 @@
+{
+  "event": "lucterius-in-uxellodunum",
+  "hash": "c552972ad541d16cf2a0ef5e36627d3da5f8d673ed67e1745e9e27a529287fa6",
+  "verdict": "supported",
+  "reason": "8.32.2 and 8.34.2 put both in the town; p291 supports site and year.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

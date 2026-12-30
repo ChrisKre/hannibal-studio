@@ -1,0 +1,53 @@
+{
+  "title": "Vercingetorix surrenders",
+  "facts": [
+    "vercingetorix-is-handed-over",
+    "plutarch-vercingetorix-rides-out",
+    "dio-vercingetorix-kneels"
+  ],
+  "who": [
+    "vercingetorix",
+    "caesar"
+  ],
+  "where": {
+    "place": "alesia",
+    "sure": "stated",
+    "from": [
+      "vercingetorix-is-handed-over",
+      "alesia-on-mont-auxois"
+    ]
+  },
+  "there": [
+    {
+      "who": "vercingetorix",
+      "from": [
+        "vercingetorix-is-handed-over"
+      ]
+    },
+    {
+      "who": "caesar",
+      "from": [
+        "vercingetorix-is-handed-over"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "52",
+      "to": "52",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "last-battle-of-alesia"
+  ],
+  "changes": [
+    {
+      "place": "alesia",
+      "holder": "rome",
+      "facts": [
+        "vercingetorix-is-handed-over"
+      ]
+    }
+  ]
+}

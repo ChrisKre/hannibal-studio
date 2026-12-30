@@ -1,0 +1,8 @@
+{
+  "event": "panic-in-the-camp",
+  "hash": "4b92a6b05043755d1494ca82af2b39d0ff254ddc70d6e3d404ad65a8e1c8d24d",
+  "verdict": "supported",
+  "reason": "1.39 [1] puts Caesar and the panic at Vesontio, 1.40 the speech; the guessed year is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

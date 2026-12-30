@@ -1,0 +1,39 @@
+{
+  "title": "The massacre of the Usipetes and Tencteri",
+  "facts": [
+    "caesar-hunts-women-and-children",
+    "caesar-430000-germans",
+    "landmark-430000-vastly-exaggerated",
+    "landmark-massacre-near-the-moselle"
+  ],
+  "who": [
+    "caesar",
+    "usipetes",
+    "tencteri"
+  ],
+  "where": {
+    "place": "camp-of-the-usipetes",
+    "sure": "stated",
+    "from": [
+      "caesar-hunts-women-and-children"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "caesar-hunts-women-and-children"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "55",
+      "to": "55",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "truce-breaks"
+  ]
+}

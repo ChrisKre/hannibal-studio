@@ -1,0 +1,23 @@
+{
+  "claim": "Caesar’s answer was written in Greek letters so that the enemy could not read it, and was thrown into the camp on a spear; it stuck in a tower and was not noticed until the third day",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-5-48",
+      "words": "Graecis conscriptam litteris mittit"
+    },
+    {
+      "source": "caesar-gallic-latin-5-48",
+      "words": "tragulam mittit"
+    },
+    {
+      "source": "caesar-gallic-latin-5-48",
+      "words": "ad turrim adhaesit neque ab nostris biduo animadversa tertio die"
+    }
+  ],
+  "status": "compared",
+  "hook": "Help is announced, and nobody looks up",
+  "compared": {
+    "hash": "086caf3b72b649ac6c2e120de63c407bb14a1d0d7f63b3a4c2023d750a3f9145"
+  }
+}

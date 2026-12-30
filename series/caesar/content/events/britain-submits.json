@@ -1,0 +1,20 @@
+{
+  "title": "Peace in Britain, and back to Gaul",
+  "facts": [
+    "britain-promises-tribute"
+  ],
+  "who": [
+    "caesar",
+    "cassivellaunus"
+  ],
+  "when": {
+    "date": {
+      "from": "54",
+      "to": "54",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "cassivellaunus-loses-his-stronghold"
+  ]
+}

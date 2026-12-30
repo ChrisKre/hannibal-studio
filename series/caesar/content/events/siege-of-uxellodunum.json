@@ -1,0 +1,46 @@
+{
+  "title": "Uxellodunum falls when its spring runs dry",
+  "facts": [
+    "spring-of-uxellodunum-runs-dry",
+    "hands-cut-off-at-uxellodunum",
+    "landmark-uxellodunum-puy-dissolud"
+  ],
+  "who": [
+    "caesar"
+  ],
+  "where": {
+    "place": "uxellodunum",
+    "sure": "guessed",
+    "from": [
+      "spring-of-uxellodunum-runs-dry",
+      "landmark-uxellodunum-puy-dissolud"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "spring-of-uxellodunum-runs-dry"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "51",
+      "to": "51",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "lucterius-in-uxellodunum"
+  ],
+  "changes": [
+    {
+      "place": "uxellodunum",
+      "holder": "rome",
+      "facts": [
+        "spring-of-uxellodunum-runs-dry"
+      ]
+    }
+  ]
+}

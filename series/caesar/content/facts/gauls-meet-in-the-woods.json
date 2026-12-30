@@ -1,0 +1,23 @@
+{
+  "claim": "In the winter the leaders of Gaul met in woods and remote places and complained of the death of Acco: the same could happen to them; rumour said that unrest in Rome would keep Caesar away",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-1",
+      "words": "Indictis inter se principes Galliae conciliis silvestribus ac remotis locis queruntur de Acconis morte"
+    },
+    {
+      "source": "caesar-gallic-latin-7-1",
+      "words": "posse hunc casum ad ipsos recidere demonstrant"
+    },
+    {
+      "source": "caesar-gallic-latin-7-1",
+      "words": "retineri urbano motu Caesarem"
+    }
+  ],
+  "status": "compared",
+  "hook": "They think he cannot come back",
+  "compared": {
+    "hash": "ee56878ce6a2463f6e31ceda26d55b83da9efdd009d40508be220cb888a5aa77"
+  }
+}

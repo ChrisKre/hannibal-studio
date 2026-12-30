@@ -1,0 +1,67 @@
+{
+  "title": "Gaul raises an army for Alesia",
+  "facts": [
+    "peoples-asked-for-men"
+  ],
+  "who": [
+    "aedui",
+    "arverni",
+    "sequani",
+    "helvetii",
+    "ambiani",
+    "nervii",
+    "morini"
+  ],
+  "when": {
+    "date": {
+      "from": "52",
+      "to": "52",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "alesia-shut-in"
+  ],
+  "changes": [
+    {
+      "area": "sequani",
+      "holder": "gauls",
+      "kind": "ruled",
+      "facts": [
+        "peoples-asked-for-men"
+      ]
+    },
+    {
+      "area": "helvetii",
+      "holder": "gauls",
+      "kind": "ruled",
+      "facts": [
+        "peoples-asked-for-men"
+      ]
+    },
+    {
+      "area": "belgae",
+      "holder": "gauls",
+      "kind": "ruled",
+      "facts": [
+        "peoples-asked-for-men"
+      ]
+    },
+    {
+      "area": "nervii",
+      "holder": "gauls",
+      "kind": "ruled",
+      "facts": [
+        "peoples-asked-for-men"
+      ]
+    },
+    {
+      "area": "morini",
+      "holder": "gauls",
+      "kind": "ruled",
+      "facts": [
+        "peoples-asked-for-men"
+      ]
+    }
+  ]
+}

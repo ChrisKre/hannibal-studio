@@ -1,0 +1,30 @@
+{
+  "title": "The Menapii submit",
+  "facts": [
+    "menapii-submit-at-last"
+  ],
+  "who": [
+    "caesar",
+    "menapii"
+  ],
+  "when": {
+    "date": {
+      "from": "53",
+      "to": "53",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "council-at-lutetia"
+  ],
+  "changes": [
+    {
+      "area": "menapii",
+      "holder": "rome",
+      "kind": "ruled",
+      "facts": [
+        "menapii-submit-at-last"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "germans-break-the-gallic-cavalry",
+  "hash": "cf294cd4d7b0a11d69098b0c03dd461fc6f9155ad28967196285a915fffb3926",
+  "verdict": "supported",
+  "reason": "7.66 [7], 7.67 [1]-[6], 7.68 [1]: oath, three-sided attack, ridge, flight, Alesia.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

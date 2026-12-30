@@ -1,0 +1,31 @@
+{
+  "claim": "At Gergovia Caesar had the retreat sounded, but most legions did not hear the trumpet or did not want to stop and ran on to the wall; they were thrown down the hill, and by his own count he lost 46 centurions and almost 700 men",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-47",
+      "words": "Caesar receptui cani iussit"
+    },
+    {
+      "source": "caesar-gallic-latin-7-47",
+      "words": "reliquarum legionum milites non exaudito sono tubae"
+    },
+    {
+      "source": "caesar-gallic-latin-7-47",
+      "words": "neque finem prius sequendi fecerunt quam muro oppidi portisque appropinquarunt"
+    },
+    {
+      "source": "caesar-gallic-latin-7-51",
+      "words": "XLVI centurionibus amissis deiecti sunt loco"
+    },
+    {
+      "source": "caesar-gallic-latin-7-51",
+      "words": "milites sunt paulo minus septingenti desiderati"
+    }
+  ],
+  "status": "compared",
+  "hook": "The signal to stop does not reach them",
+  "compared": {
+    "hash": "4d1b1dd9b6806e9c7516ac866c1af20e93be5d3802cb537cad935b1017137462"
+  }
+}

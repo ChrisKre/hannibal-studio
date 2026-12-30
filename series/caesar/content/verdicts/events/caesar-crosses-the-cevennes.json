@@ -1,0 +1,8 @@
+{
+  "event": "caesar-crosses-the-cevennes",
+  "hash": "295e94bfcf157a9e756db0f1d9a4917a2bbfc32e201963ec4f043d4655076c4a",
+  "verdict": "supported",
+  "reason": "7.8 [2] gives snow and crossing; 7.9 [1] Brutus's command; guessed year uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

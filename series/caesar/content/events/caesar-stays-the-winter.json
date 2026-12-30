@@ -1,0 +1,34 @@
+{
+  "title": "Caesar stays in Gaul for the winter",
+  "facts": [
+    "caesar-winters-in-gaul"
+  ],
+  "who": [
+    "caesar"
+  ],
+  "where": {
+    "place": "samarobriva",
+    "sure": "stated",
+    "from": [
+      "caesar-winters-in-gaul"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "caesar-winters-in-gaul"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "54",
+      "to": "53",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "caesar-saves-cicero"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "claim": "Caesar stayed with the army for the whole winter, with three legions around Samarobriva, because almost all the peoples of Gaul were talking of war",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-5-53",
+      "words": "cum tribus legionibus circum Samarobrivam trinis hibernis hiemare constituit"
+    },
+    {
+      "source": "caesar-gallic-latin-5-53",
+      "words": "totam hiemem ipse ad exercitum manere decrevit"
+    },
+    {
+      "source": "caesar-gallic-latin-5-53",
+      "words": "omnes fere Galliae civitates de bello consultabant"
+    }
+  ],
+  "status": "compared",
+  "hook": "This time he does not leave his army",
+  "compared": {
+    "hash": "ba591c7cbd7f198a31e7b084f3af6e884c297e5aae18cc2be6be9fe283105c10"
+  }
+}
