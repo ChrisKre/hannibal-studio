@@ -1,18 +1,17 @@
 {
   "episode": "trebia",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-30",
   "language": "de",
-  "covers": "Die ganze Folge 6 in zehn Szenen. Entstanden zusammen mit dem ersten Skriptentwurf (trebia-a), weil der Owner am 29. Dezember gebeten hat, die Folgen der Reihe nach zu schreiben und sie danach gemeinsam zu verfeinern.",
+  "covers": "Die ganze Folge 6 in elf Szenen, neu gebaut nach den zehn Regeln des Erzählers. Entstanden zusammen mit dem Skript trebia-b.",
   "archetype": "trap",
   "why": "Wir wissen von der ersten Sekunde an, dass die Römer im Wasser stehen werden. Spannend ist, wie Hannibal sie Schritt für Schritt dorthin bringt: ein kleiner Sieg, ein ehrgeiziger Konsul, ein Bach auf einer kahlen Ebene.",
   "stakes": "Beide Konsuln und beide Heere stehen an einem Ort. Verliert Rom hier, gehen die Kelten der Ebene zu Hannibal über.",
   "viewer_knows": [
     {
-      "what": "Die Römer waten frierend und hungrig durch den Fluss, und drüben wartet Hannibal am Feuer.",
+      "what": "Die Römer waten hungrig und frierend durch den Fluss. Das sehen wir zuerst, bevor wir wissen, wer sie dorthin gebracht hat.",
       "facts": [
-        "trebia-mid-winter",
-        "carthaginians-warm-and-fed"
+        "trebia-mid-winter"
       ],
       "until": "der-morgen"
     },
@@ -21,7 +20,7 @@
       "facts": [
         "mago-hidden-by-the-stream"
       ],
-      "until": "die-zange"
+      "until": "die-schlacht"
     },
     {
       "what": "NICHT sagen: dass Hannibal auf dem letzten Elefanten durch die Sümpfe reitet und ein Auge verliert. Das gehört Folge 7.",
@@ -36,121 +35,126 @@
   "blocks": [
     {
       "id": "der-fluss",
-      "place": "In der Trebia, mitten im Winter",
+      "place": "An der Trebia, an einem Wintermorgen",
       "chain": [
         {
           "link": "start",
-          "what": "Du watest hungrig durch eiskaltes Wasser",
+          "what": "Ein römisches Heer watet hungrig durch eiskaltes Wasser",
           "facts": [
-            "trebia-mid-winter"
+            "trebia-mid-winter",
+            "numidians-lure-the-romans-out",
+            "polybius-trebia-roman-numbers"
           ]
         },
         {
           "link": "but",
-          "what": "Drüben wärmen sich Hannibals Männer am Feuer",
+          "what": "Hannibal steht satt und gewärmt auf der anderen Seite",
           "facts": [
-            "carthaginians-warm-and-fed"
+            "mago-hidden-by-the-stream",
+            "carthaginians-warm-and-fed",
+            "trebia-mid-winter"
           ]
         }
       ],
       "hook": {
-        "what": "Sie warten, bis ihr durch den Fluss seid",
+        "what": "Es scheint keinen Platz für einen Hinterhalt zu geben",
         "facts": [
+          "mago-hidden-by-the-stream",
           "carthaginians-warm-and-fed"
         ]
       }
     },
     {
-      "id": "der-zweite-konsul",
-      "place": "An der Trebia, vor der Schlacht",
+      "id": "zwei-konsuln",
+      "place": "Im römischen Lager an der Trebia",
       "chain": [
         {
           "link": "start",
-          "what": "Scipio ist verwundet und hat sich hinter die Trebia zurückgezogen",
+          "what": "Scipio liegt verwundet, und Sempronius bestimmt fast allein",
           "facts": [
-            "scipio-wounded-at-the-padus",
-            "scipio-moves-to-the-trebia"
-          ]
-        },
-        {
-          "link": "therefore",
-          "what": "Sempronius kommt ihm mit dem zweiten Heer zu Hilfe",
-          "facts": [
-            "sempronius-recalled",
-            "sempronius-joins-scipio"
-          ]
-        }
-      ],
-      "disputed": {
-        "facts": [
-          "polybius-sempronius-forty-days",
-          "livy-sempronius-by-sea"
-        ],
-        "how": "Ein Satz für jeden: Polybius lässt die Soldaten marschieren, Livius setzt sie auf Schiffe."
-      },
-      "hook": {
-        "what": "Beide Konsuln stehen an der Trebia, und Hannibal steht vor ihnen",
-        "facts": [
-          "sempronius-joins-scipio"
-        ]
-      }
-    },
-    {
-      "id": "die-beute",
-      "place": "Zwischen Trebia und Po",
-      "chain": [
-        {
-          "link": "start",
-          "what": "Hannibal lässt das Land der Kelten plündern, die es mit beiden halten",
-          "facts": [
-            "gauls-by-the-trebia-raided"
-          ]
-        },
-        {
-          "link": "therefore",
-          "what": "Sempronius schickt seine Reiter, und sie siegen",
-          "facts": [
-            "gauls-by-the-trebia-raided"
+            "sempronius-joins-scipio",
+            "ticinus-cavalry-battle",
+            "scipio-wounded-at-the-padus"
           ]
         },
         {
           "link": "but",
-          "what": "Hannibal nimmt die Schlacht nicht an",
+          "what": "Für beide Seiten geht es hier um alles",
           "facts": [
-            "hannibal-holds-his-men-back"
+            "scipio-advises-against-battle",
+            "hannibal-wants-battle-at-the-trebia"
           ]
         }
       ],
       "hook": {
-        "what": "Die Römer reiten heim und fühlen sich als Sieger",
+        "what": "Auch Hannibal darf nicht stillstehen",
         "facts": [
-          "sempronius-wants-the-glory"
+          "scipio-advises-against-battle",
+          "hannibal-wants-battle-at-the-trebia"
+        ]
+      }
+    },
+    {
+      "id": "der-kleine-sieg",
+      "place": "Zwischen Trebia und Po",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal lässt das Land der Kelten plündern",
+          "facts": [
+            "gauls-by-the-trebia-raided"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Sempronius schickt seine Reiter über den Fluss",
+          "facts": [
+            "gauls-by-the-trebia-raided",
+            "scipio-advises-against-battle"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hannibal bricht das Gefecht ab, weil er keine Schlacht ohne Plan will",
+          "facts": [
+            "hannibal-holds-his-men-back",
+            "gauls-by-the-trebia-raided"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Die Römer fühlen sich als Sieger",
+        "facts": [
+          "hannibal-holds-his-men-back",
+          "gauls-by-the-trebia-raided"
         ]
       }
     },
     {
       "id": "das-krankenbett",
-      "place": "Im Zelt des verwundeten Scipio",
+      "place": "In Scipios Zelt",
       "chain": [
         {
-          "link": "start",
-          "what": "Sempronius will die große Schlacht",
+          "link": "therefore",
+          "what": "Sempronius will sofort die große Schlacht",
           "facts": [
-            "sempronius-wants-the-glory"
+            "sempronius-wants-the-glory",
+            "scipio-advises-against-battle"
           ]
         },
         {
           "link": "but",
-          "what": "Scipio rät ihm zu warten",
+          "what": "Scipio rät zu warten",
           "facts": [
             "scipio-advises-against-battle"
           ]
         },
         {
           "link": "but",
-          "what": "Sempronius will den Ruhm für sich allein",
+          "what": "Auch Sempronius hat gute Gründe, und dazu kommt der Ehrgeiz",
           "facts": [
-            "sempronius-wants-the-glory"
+            "goldsworthy-sempronius-reasonable",
+            "goldsworthy-trebia-odds"
           ]
         }
       ],
@@ -159,43 +163,43 @@
           "scipio-advises-against-battle",
           "goldsworthy-scipio-advice-doubted"
         ],
-        "how": "Erst die Szene, dann Goldsworthys Zweifel mit seinem Namen: Polybius stand der Familie nahe."
+        "how": "Erst die Szene, dann der Zweifel: Polybius stand der Familie Scipio nahe."
       },
       "hook": {
-        "what": "Kaum ein anderer Konsul hätte anders gehandelt",
+        "what": "Wenn er jetzt siegt, gehört der Ruhm ihm allein",
         "facts": [
-          "goldsworthy-sempronius-reasonable"
+          "sempronius-wants-the-glory"
         ]
       }
     },
     {
       "id": "der-bach",
-      "place": "Auf der kahlen Ebene",
+      "place": "In Hannibals Lager und auf der Ebene",
       "chain": [
         {
-          "link": "start",
-          "what": "Hannibal will die Schlacht aus denselben Gründen, aus denen Scipio sie nicht will",
+          "link": "meanwhile",
+          "what": "Hannibal will die Schlacht genauso dringend",
           "facts": [
             "hannibal-wants-battle-at-the-trebia"
           ]
         },
         {
-          "link": "but",
-          "what": "Auf der Ebene steht kein Baum, hinter dem man sich verstecken könnte",
+          "link": "therefore",
+          "what": "Er sucht einen Ort, an dem keiner eine Falle erwartet",
           "facts": [
             "mago-hidden-by-the-stream"
           ]
         },
         {
           "link": "therefore",
-          "what": "Er legt Mago mit zweitausend Mann in einen überwachsenen Bach",
+          "what": "Mago verschwindet mit zweitausend Mann im Bachbett",
           "facts": [
             "mago-hidden-by-the-stream"
           ]
         }
       ],
       "hook": {
-        "what": "Die Helme liegen unter den Schilden, und der Fluss steigt",
+        "what": "Es regnet, und die Trebia steigt",
         "facts": [
           "mago-hidden-by-the-stream",
           "trebia-mid-winter"
@@ -204,59 +208,56 @@
     },
     {
       "id": "der-morgen",
-      "place": "Vor dem römischen Lager, dann im Fluss",
+      "place": "An beiden Ufern der Trebia",
       "chain": [
         {
           "link": "start",
-          "what": "Numider werfen ihre Speere auf die Wachen",
+          "what": "Numider holen die Römer vor dem Essen aus dem Lager",
           "facts": [
-            "numidians-lure-the-romans-out"
+            "numidians-lure-the-romans-out",
+            "mago-hidden-by-the-stream"
           ]
         },
         {
           "link": "therefore",
-          "what": "Sempronius schickt das ganze Heer hinaus, ohne Frühstück",
+          "what": "Das ganze Heer folgt ihnen durch den Fluss",
           "facts": [
-            "numidians-lure-the-romans-out"
-          ]
-        },
-        {
-          "link": "therefore",
-          "what": "Die Römer stehen im Wasser, das wir vom Anfang kennen",
-          "facts": [
+            "numidians-lure-the-romans-out",
             "trebia-mid-winter"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Hannibals Männer essen und wärmen sich",
+          "facts": [
+            "carthaginians-warm-and-fed"
           ]
         }
       ],
       "hook": {
-        "what": "Jetzt liegt der Fluss in ihrem Rücken",
+        "what": "Die Römer haben den Fluss im Rücken",
         "facts": [
-          "trebia-mid-winter"
+          "polybius-battle-on-the-tagus",
+          "carthaginians-warm-and-fed"
         ]
       }
     },
     {
-      "id": "die-zange",
+      "id": "die-schlacht",
       "place": "Auf der Ebene westlich der Trebia",
       "chain": [
         {
           "link": "start",
-          "what": "Zu Fuß sind die Römer stärker, zu Pferd ist es Hannibal",
+          "what": "Die Römer ziehen an dem Bach vorbei und merken nichts",
           "facts": [
-            "polybius-trebia-roman-numbers",
-            "trebia-punic-numbers"
+            "trebia-mid-winter",
+            "goldsworthy-trebia-odds",
+            "livy-velites-turn-the-elephants"
           ]
         },
         {
           "link": "therefore",
-          "what": "Seine Reiter fegen die Flügel leer",
-          "facts": [
-            "trebia-wings-break"
-          ]
-        },
-        {
-          "link": "but",
-          "what": "Die Mitte der Römer hält stand",
+          "what": "Hannibals Reiter jagen die römischen Reiter davon",
           "facts": [
             "trebia-wings-break",
             "livy-velites-turn-the-elephants"
@@ -264,9 +265,20 @@
         },
         {
           "link": "but",
-          "what": "Hinter ihnen kommt Mago aus dem Bach",
+          "what": "Die Mitte hält stand, bis Mago hinter ihr auftaucht",
           "facts": [
-            "trebia-wings-break"
+            "trebia-wings-break",
+            "mago-hidden-by-the-stream",
+            "livy-velites-turn-the-elephants"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Flügel brechen, zehntausend schlagen sich durch",
+          "facts": [
+            "trebia-rout",
+            "trebia-wings-break",
+            "livy-velites-turn-the-elephants"
           ]
         }
       ],
@@ -275,45 +287,42 @@
           "polybius-trebia-roman-numbers",
           "livy-trebia-roman-numbers"
         ],
-        "how": "Polybius' Zahl zuerst, dann in einem Satz, dass Livius mehr zählt."
+        "how": "Die Zahl des Polybius zuerst, dann, dass Livius etwas mehr zählt."
       },
       "hook": {
-        "what": "Mago fällt über die letzten Reihen her",
+        "what": "Die meisten anderen sterben am Ufer",
         "facts": [
-          "trebia-wings-break"
+          "trebia-rout",
+          "livy-velites-turn-the-elephants"
         ]
       }
     },
     {
-      "id": "das-ufer",
-      "place": "Am Ufer der Trebia, dann in den Lagern",
+      "id": "die-nacht",
+      "place": "Auf der Ebene und am Fluss",
       "chain": [
         {
           "link": "start",
-          "what": "Die Flügel fliehen zum Fluss",
+          "what": "Die Kälte tötet Männer, Pferde und Elefanten",
           "facts": [
-            "trebia-wings-break"
+            "trebia-rout",
+            "elephants-die-after-trebia"
           ]
         },
         {
           "link": "meanwhile",
-          "what": "Zehntausend schlagen sich vorne durch",
+          "what": "Scipio bringt den Rest leise über den Fluss",
           "facts": [
-            "trebia-rout"
-          ]
-        },
-        {
-          "link": "but",
-          "what": "Die Sieger sind zu durchgefroren, um sich zu freuen",
-          "facts": [
+            "livy-romans-to-placentia-and-cremona",
             "livy-velites-turn-the-elephants"
           ]
         }
       ],
       "hook": {
-        "what": "Die Karthager hören die Flöße nicht, oder sie tun nur so",
+        "what": "Das römische Heer ist geschlagen, aber nicht ganz verloren",
         "facts": [
-          "livy-romans-to-placentia-and-cremona"
+          "livy-romans-to-placentia-and-cremona",
+          "livy-velites-turn-the-elephants"
         ]
       }
     },
@@ -323,14 +332,14 @@
       "chain": [
         {
           "link": "start",
-          "what": "Sempronius schreibt, der Sturm habe ihm den Sieg genommen",
+          "what": "Sempronius schiebt die Niederlage auf den Sturm",
           "facts": [
             "sempronius-blames-the-storm"
           ]
         },
         {
           "link": "but",
-          "what": "Rom erfährt die Wahrheit",
+          "what": "Rom erfährt die Wahrheit und bekommt Angst",
           "facts": [
             "sempronius-blames-the-storm",
             "livy-terror-at-rome-after-the-trebia"
@@ -338,48 +347,72 @@
         },
         {
           "link": "therefore",
-          "what": "Rom rüstet",
+          "what": "Rom rüstet und wählt Servilius und Flaminius",
           "facts": [
-            "sempronius-blames-the-storm"
+            "sempronius-blames-the-storm",
+            "livy-terror-at-rome-after-the-trebia"
           ]
         }
       ],
       "hook": {
-        "what": "Zwei neue Konsuln",
+        "what": "Zwei neue Konsuln gehen auf zwei Wegen in den Krieg",
         "facts": [
+          "sempronius-blames-the-storm",
           "livy-terror-at-rome-after-the-trebia"
         ]
       }
     },
     {
-      "id": "der-letzte-elefant",
-      "place": "Im Winterlager bei den Kelten",
+      "id": "der-winter",
+      "place": "Bei den Kelten",
       "chain": [
         {
-          "link": "start",
-          "what": "Hannibal lässt die Verbündeten Roms ohne Lösegeld nach Hause",
+          "link": "meanwhile",
+          "what": "Hannibal schickt Roms Verbündete frei nach Hause",
           "facts": [
             "allies-freed-in-winter-quarters"
           ]
         },
         {
           "link": "but",
-          "what": "Er selbst traut den Kelten nicht und verkleidet sich",
+          "what": "Seinen eigenen Verbündeten traut er nicht",
           "facts": [
             "hannibal-disguises"
           ]
         },
         {
-          "link": "but",
-          "what": "Von seinen Elefanten ist nur einer übrig",
+          "link": "therefore",
+          "what": "Er muss die Kelten bald ins Feindesland führen",
           "facts": [
-            "elephants-die-after-trebia"
+            "hannibal-disguises"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Die Kelten wollen Beute",
+        "facts": [
+          "hannibal-disguises"
+        ]
+      }
+    },
+    {
+      "id": "der-weg",
+      "place": "Vor dem Apennin",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Von siebenunddreißig Elefanten lebt noch einer",
+          "facts": [
+            "elephants-thirty-seven",
+            "elephants-die-after-trebia",
+            "livy-elephants-after-the-trebia"
           ]
         },
         {
           "link": "therefore",
-          "what": "Er sucht den kurzen Weg, auf dem ihn keiner erwartet",
+          "what": "Im Frühling sucht Hannibal einen Weg, auf dem ihn keiner erwartet",
           "facts": [
+            "hannibal-takes-the-marsh-road",
             "hannibal-disguises"
           ]
         }
@@ -389,14 +422,13 @@
           "elephants-die-after-trebia",
           "livy-elephants-after-the-trebia"
         ],
-        "how": "Bei Polybius sterben sie nach der Schlacht, bei Livius sieben noch im Sturm auf dem Apennin. Beide werden genannt."
+        "how": "Beide Fassungen werden mit Namen genannt."
       },
       "hook": {
-        "what": "Cliffhanger: Ein Elefant bleibt, und der Weg führt durch die Sümpfe",
+        "what": "Der Weg führt durch die Sümpfe",
         "facts": [
-          "elephants-thirty-seven",
-          "elephants-die-after-trebia",
-          "hannibal-disguises"
+          "hannibal-disguises",
+          "hannibal-takes-the-marsh-road"
         ]
       }
     }

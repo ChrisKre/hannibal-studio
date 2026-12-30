@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "title": "Auf der Feldzugskarte: Schwur, Marsch, Umweg, Entscheidung, zu spät",
-  "script": "rhone-uebergang-c",
+  "title": "Auf der Feldzugskarte: die beiden Pläne, Marsch, Umweg, Entscheidung, zu spät",
+  "script": "rhone-uebergang-d",
   "stage": "campaign",
   "status": "draft",
   "timing": {
@@ -9,7 +9,7 @@
     "pause": 0.6,
     "tail": 1.5,
     "voice": true,
-    "how": "Each beat lasts its speech (content/voice/rhone-uebergang-c.json) plus a pause of 0.6 s; the fight keeps the length its `pace` in the script gives."
+    "how": "Each beat lasts its speech (content/voice/rhone-uebergang-d.json) plus a pause of 0.6 s; the fight keeps the length its `pace` in the script gives."
   },
   "places": {
     "crossing": {
@@ -88,7 +88,7 @@
       "count": 1,
       "basis": "source",
       "facts": [
-        "army-elects-hannibal",
+        "saguntum-taken-eighth-month",
         "army-at-the-ebro",
         "army-over-the-pyrenees",
         "rhone-crossing-place",
@@ -103,12 +103,12 @@
         "number": false,
         "keys": [
           {
-            "at": "schwur-krieg",
-            "seconds": 1,
+            "at": "plan-hannibal",
+            "seconds": 0,
             "show": "large"
           },
           {
-            "at": "schwur-krieg +16.9",
+            "at": "plan-rom",
             "seconds": 1,
             "show": "small"
           },
@@ -118,7 +118,7 @@
             "show": "large"
           },
           {
-            "at": "marsch-heer +9.8",
+            "at": "marsch-heer +22.9",
             "seconds": 1,
             "show": "small"
           },
@@ -128,7 +128,7 @@
             "show": "small"
           },
           {
-            "at": "entscheidung-abzug +8.3",
+            "at": "entscheidung-wahl",
             "seconds": 1,
             "show": "large"
           },
@@ -141,10 +141,10 @@
       },
       "men": [
         {
-          "at": "schwur-krieg",
+          "at": "plan-hannibal",
           "unknown": true,
           "facts": [
-            "army-elects-hannibal"
+            "saguntum-taken-eighth-month"
           ]
         },
         {
@@ -157,7 +157,7 @@
           ]
         },
         {
-          "at": "marsch-heer +8.3",
+          "at": "marsch-heer +10.2",
           "seconds": 3,
           "foot": 50000,
           "horse": 9000,
@@ -199,7 +199,7 @@
           "assume": "Polybius gives the number for the march on from the crossing; before it, the whole army on the near bank is drawn with it too."
         },
         {
-          "at": "entscheidung-abzug +25.5",
+          "at": "entscheidung-abzug +6.3",
           "seconds": 2,
           "foot": 0,
           "horse": 8000,
@@ -291,7 +291,7 @@
             "show": "large"
           },
           {
-            "at": "marsch-scipio +13.2",
+            "at": "marsch-scipio +26.7",
             "seconds": 1,
             "show": "small"
           },
@@ -301,7 +301,7 @@
             "show": "hidden"
           },
           {
-            "at": "entscheidung-abzug",
+            "at": "entscheidung-scipio",
             "seconds": 1,
             "show": "small"
           }
@@ -406,38 +406,49 @@
       ]
     },
     {
-      "id": "gesandter",
+      "id": "kelten",
       "element": "counter.foot",
-      "side": "rome",
+      "side": "gauls",
       "count": 1,
       "basis": "source",
       "facts": [
-        "toga-peace-or-war"
+        "messengers-to-the-celts",
+        "boii-revolt-polybius"
       ],
       "keys": [],
-      "for": "roman-envoys",
-      "note": "The Roman envoy before the council at Carthage.",
+      "for": "boii",
+      "note": "The Celts of the plain of the Po as one band. Where it stands in the plain is chosen.",
       "men": [
         {
-          "at": "schwur-krieg",
-          "few": true,
+          "at": "plan-hannibal",
+          "unknown": true,
           "facts": [
-            "toga-peace-or-war"
+            "messengers-to-the-celts"
           ]
         }
       ]
     },
     {
-      "id": "flamme",
-      "element": "fire",
-      "side": "neutral",
+      "id": "legionen",
+      "element": "counter.foot",
+      "side": "rome",
       "count": 1,
       "basis": "source",
       "facts": [
-        "oath-at-the-altar"
+        "scipios-legions-sent-to-the-rescue"
       ],
       "keys": [],
-      "note": "The sacrifice at which the boy Hannibal swore. Where it was the sources do not say; drawn in the land of Carthage, outside the city."
+      "for": "romans",
+      "note": "The troops meant for Scipio, sent against the Celts. Their road is chosen.",
+      "men": [
+        {
+          "at": "plan-rom",
+          "unknown": true,
+          "facts": [
+            "scipios-legions-sent-to-the-rescue"
+          ]
+        }
+      ]
     },
     {
       "id": "floesse",
@@ -507,41 +518,21 @@
   ],
   "intents": [
     {
-      "id": "heer-gewaehlt",
+      "id": "heer-bei-sagunt",
       "do": "hold",
       "group": "heer",
-      "from": "schwur-krieg",
+      "from": "plan-hannibal",
       "at": [
-        -440000,
-        -210000
+        -470000,
+        -150000
       ],
-      "fade": 1.5
-    },
-    {
-      "id": "nach-sagunt",
-      "do": "march",
-      "group": "heer",
-      "from": "schwur-krieg +4.9",
-      "to": "schwur-krieg +13.8",
-      "start": [
-        -440000,
-        -210000
-      ],
-      "via": [
-        [
-          -470000,
-          -150000
-        ]
-      ],
-      "facts": [
-        "saguntum-taken-eighth-month"
-      ]
+      "fade": 0
     },
     {
       "id": "zum-ebro",
       "do": "march",
       "group": "heer",
-      "from": "schwur-krieg +23.3",
+      "from": "plan-rom +1",
       "to": "marsch-heer -1.5",
       "start": [
         -470000,
@@ -563,6 +554,56 @@
       ],
       "facts": [
         "army-at-the-ebro"
+      ]
+    },
+    {
+      "id": "kelten-am-po",
+      "do": "hold",
+      "group": "kelten",
+      "from": "plan-hannibal +17.5",
+      "at": [
+        455000,
+        405000
+      ],
+      "fade": 1.5,
+      "facts": [
+        "messengers-to-the-celts"
+      ],
+      "vanish": {
+        "at": "marsch-scipio",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "legionen-los",
+      "do": "march",
+      "group": "legionen",
+      "from": "plan-rom +27.6",
+      "to": "marsch-heer +14",
+      "start": [
+        655000,
+        205000
+      ],
+      "via": [
+        [
+          630000,
+          250000
+        ],
+        [
+          590000,
+          300000
+        ],
+        [
+          545000,
+          350000
+        ]
+      ],
+      "vanish": {
+        "at": "marsch-scipio",
+        "seconds": 0
+      },
+      "facts": [
+        "scipios-legions-sent-to-the-rescue"
       ]
     },
     {
@@ -624,48 +665,6 @@
       "facts": [
         "army-over-the-pyrenees",
         "rhone-crossing-place"
-      ]
-    },
-    {
-      "id": "flamme-brennt",
-      "do": "hold",
-      "group": "flamme",
-      "from": "schwur-altar +1",
-      "at": [
-        455000,
-        -480000
-      ],
-      "fade": 1.5,
-      "vanish": {
-        "at": "schwur-krieg +1",
-        "seconds": 1.5
-      },
-      "facts": [
-        "oath-at-the-altar"
-      ]
-    },
-    {
-      "id": "gesandter-kommt",
-      "do": "march",
-      "group": "gesandter",
-      "from": "schwur-krieg +22.5",
-      "to": "schwur-krieg +31.0",
-      "start": [
-        512000,
-        -531000
-      ],
-      "via": [
-        [
-          530000,
-          -510000
-        ]
-      ],
-      "vanish": {
-        "at": "marsch-heer",
-        "seconds": 1
-      },
-      "facts": [
-        "toga-peace-or-war"
       ]
     },
     {
@@ -746,7 +745,7 @@
       "id": "scipio-landet",
       "do": "hold",
       "group": "scipio",
-      "from": "marsch-scipio +7.3",
+      "from": "marsch-scipio +8.0",
       "at": [
         70000,
         271000
@@ -764,7 +763,7 @@
       "id": "reiter-los",
       "do": "march",
       "group": "reiter",
-      "from": "marsch-scipio +19.3",
+      "from": "marsch-scipio +36.9",
       "to": "marsch-scipio.end -0.1",
       "start": [
         66000,
@@ -945,7 +944,7 @@
       "do": "march",
       "group": "numidier",
       "from": "entscheidung-numidier +0.3",
-      "to": "entscheidung-gesandte +14.6",
+      "to": "entscheidung-gesandte +22.6",
       "start": [
         62500,
         295500
@@ -968,8 +967,8 @@
       "id": "numidier-zurueck",
       "do": "march",
       "group": "numidier",
-      "from": "entscheidung-gefecht +4.0",
-      "to": "entscheidung-abzug -0.3",
+      "from": "entscheidung-gefecht +7.0",
+      "to": "entscheidung-scipio -0.3",
       "start": [
         61000,
         288500
@@ -985,7 +984,7 @@
         ]
       ],
       "vanish": {
-        "at": "entscheidung-abzug +1",
+        "at": "entscheidung-scipio +1",
         "seconds": 1.5
       },
       "facts": [
@@ -997,7 +996,7 @@
       "do": "march",
       "group": "reiter",
       "from": "entscheidung-numidier +0.3",
-      "to": "entscheidung-gesandte +14.6",
+      "to": "entscheidung-gesandte +22.6",
       "start": [
         63500,
         277000
@@ -1016,8 +1015,8 @@
       "id": "reiter-hinterher",
       "do": "march",
       "group": "reiter",
-      "from": "entscheidung-gefecht +7.9",
-      "to": "entscheidung-abzug +4",
+      "from": "entscheidung-gefecht +22.6",
+      "to": "entscheidung-gefecht.end -3",
       "start": [
         61500,
         284000
@@ -1036,8 +1035,8 @@
       "id": "reiter-zurueck",
       "do": "march",
       "group": "reiter",
-      "from": "entscheidung-abzug +4.3",
-      "to": "entscheidung-abzug +11",
+      "from": "entscheidung-gefecht.end -2.7",
+      "to": "entscheidung-scipio +4",
       "start": [
         61500,
         291000
@@ -1049,7 +1048,7 @@
         ]
       ],
       "vanish": {
-        "at": "entscheidung-abzug +10",
+        "at": "entscheidung-scipio +4",
         "seconds": 1
       },
       "facts": [
@@ -1070,7 +1069,7 @@
         "magalus-and-the-boii"
       ],
       "vanish": {
-        "at": "entscheidung-abzug +19.7",
+        "at": "entscheidung-abzug +2",
         "seconds": 1.5
       }
     },
@@ -1113,7 +1112,7 @@
       "id": "scipio-kommt",
       "do": "march",
       "group": "scipio",
-      "from": "entscheidung-abzug +1.5",
+      "from": "entscheidung-scipio +5.3",
       "to": "entscheidung-abzug.end",
       "start": [
         70000,
@@ -1122,15 +1121,15 @@
       "via": [
         [
           63000,
-          274000
+          273500
         ],
         [
-          61500,
-          279500
+          60000,
+          278500
         ],
         [
-          58500,
-          285500
+          57500,
+          284500
         ]
       ],
       "facts": [
@@ -1164,7 +1163,7 @@
       "do": "march",
       "group": "scipio",
       "from": "zu-spaet-scipio +0.1",
-      "to": "zu-spaet-scipio +3.4",
+      "to": "zu-spaet-scipio +6.3",
       "start": [
         71000,
         298000
@@ -1183,8 +1182,8 @@
       "id": "scipio-zurueck",
       "do": "march",
       "group": "scipio",
-      "from": "zu-spaet-scipio +14.1",
-      "to": "zu-spaet-scipio +25.3",
+      "from": "zu-spaet-brueder +0.3",
+      "to": "zu-spaet-brueder +13.9",
       "start": [
         68000,
         304000
@@ -1200,7 +1199,7 @@
         ]
       ],
       "vanish": {
-        "at": "zu-spaet-scipio +25.5",
+        "at": "zu-spaet-brueder +14.0",
         "seconds": 1.5
       },
       "facts": [
@@ -1231,7 +1230,7 @@
       "facing": 280,
       "fade": 0,
       "vanish": {
-        "at": "zu-spaet-scipio +20.5",
+        "at": "zu-spaet-brueder +6.6",
         "seconds": 1
       }
     },
@@ -1239,7 +1238,7 @@
       "id": "gnaeus-segelt",
       "do": "march",
       "group": "schiffe-west",
-      "from": "zu-spaet-scipio +20.5",
+      "from": "zu-spaet-brueder +6.6",
       "to": "zu-spaet-alpen +8",
       "start": {
         "points": [
@@ -1275,7 +1274,7 @@
       "id": "publius-segelt",
       "do": "march",
       "group": "schiffe-ost",
-      "from": "zu-spaet-scipio +24.0",
+      "from": "zu-spaet-brueder +12.7",
       "to": "zu-spaet-alpen.end",
       "start": {
         "points": [
@@ -1346,24 +1345,198 @@
   ],
   "signs": [
     {
-      "id": "schwur",
-      "sign": "speech",
-      "from": "schwur-altar +14.4",
-      "to": "schwur-altar +20.5",
-      "words": "Roms Freund? Niemals!",
+      "id": "rom-irrt",
+      "sign": "thought",
+      "from": "plan-hannibal +9.7",
+      "to": "plan-hannibal +13.6",
+      "words": "Krieg? In Spanien.",
       "on": {
-        "group": "flamme"
+        "place": "rome"
       },
-      "source": "Hannibal, neun Jahre alt",
+      "source": "Rom",
       "facts": [
-        "oath-at-the-altar"
+        "polybius-hannibals-reasons-for-saguntum"
+      ],
+      "of": "rome"
+    },
+    {
+      "id": "nach-italien",
+      "sign": "plan",
+      "from": "plan-hannibal +14.0",
+      "to": "plan-hannibal +29.5",
+      "words": "Nach Italien",
+      "way": [
+        [
+          -440000,
+          -60000
+        ],
+        [
+          -229116,
+          16837
+        ],
+        [
+          -100000,
+          165000
+        ],
+        [
+          -32065,
+          281062
+        ],
+        [
+          86000,
+          420000
+        ],
+        [
+          250000,
+          440000
+        ],
+        [
+          400000,
+          410000
+        ]
+      ],
+      "of": "carthage",
+      "facts": [
+        "messengers-to-the-celts"
+      ],
+      "assume": "Polybius gives the goal and that the way led through the land between and over the Alps; the line is chosen."
+    },
+    {
+      "id": "kelten-antwort",
+      "sign": "letter",
+      "from": "plan-hannibal +29.9",
+      "to": "plan-hannibal.end",
+      "words": "Wir warten auf dich.",
+      "way": [
+        [
+          430000,
+          390000
+        ],
+        [
+          180000,
+          300000
+        ],
+        [
+          -90000,
+          130000
+        ],
+        [
+          -300000,
+          -20000
+        ],
+        [
+          -440000,
+          -120000
+        ]
+      ],
+      "of": "gauls",
+      "facts": [
+        "pass-hard-not-impossible"
+      ],
+      "assume": "Polybius says messengers brought the answer; that it was written, and the way, are chosen."
+    },
+    {
+      "id": "nach-afrika",
+      "sign": "plan",
+      "from": "plan-rom +4.9",
+      "to": "plan-rom +11.0",
+      "words": "Sempronius gegen Karthago",
+      "way": [
+        [
+          640000,
+          30000
+        ],
+        [
+          690000,
+          -120000
+        ],
+        [
+          660000,
+          -300000
+        ],
+        [
+          585000,
+          -425000
+        ]
+      ],
+      "of": "rome",
+      "facts": [
+        "sempronius-sent-against-carthage"
+      ],
+      "assume": "The goal is Polybius's; the line over the sea is chosen."
+    },
+    {
+      "id": "nach-spanien",
+      "sign": "plan",
+      "from": "plan-rom +11.2",
+      "to": "plan-rom +18.4",
+      "words": "Scipio nach Spanien",
+      "way": [
+        [
+          600000,
+          70000
+        ],
+        [
+          470000,
+          240000
+        ],
+        [
+          270000,
+          230000
+        ],
+        [
+          60000,
+          215000
+        ],
+        [
+          -130000,
+          130000
+        ],
+        [
+          -215000,
+          20000
+        ]
+      ],
+      "of": "rome",
+      "facts": [
+        "scipio-consul",
+        "scipio-lands-at-massalia"
+      ],
+      "assume": "The goal is the sources'; the line along the coast is chosen."
+    },
+    {
+      "id": "aufstand",
+      "sign": "word",
+      "from": "plan-rom +21.7",
+      "to": "plan-rom +27.3",
+      "words": "Aufstand",
+      "on": {
+        "group": "kelten"
+      },
+      "beside": "right",
+      "facts": [
+        "boii-revolt-polybius"
+      ]
+    },
+    {
+      "id": "durchlassen",
+      "sign": "speech",
+      "from": "marsch-heer +27.4",
+      "to": "marsch-heer +39.1",
+      "words": "Mein Schwert ziehe ich erst in Italien.",
+      "on": {
+        "group": "heer"
+      },
+      "source": "Hannibal, bei Livius",
+      "facts": [
+        "livy-gifts-open-the-way-at-ruscino"
       ]
     },
     {
       "id": "scipio",
       "sign": "intro",
-      "from": "marsch-scipio +4.5",
-      "to": "marsch-scipio +9.1",
+      "from": "marsch-scipio +0.6",
+      "to": "marsch-scipio +8.6",
       "words": "Publius Cornelius Scipio",
       "screen": [
         0.8,
@@ -1391,8 +1564,8 @@
     {
       "id": "irrtum",
       "sign": "thought",
-      "from": "marsch-scipio +9.4",
-      "to": "marsch-scipio +13.8",
+      "from": "marsch-scipio +13.4",
+      "to": "marsch-scipio +22.1",
       "words": "Hannibal? Der ist noch weit.",
       "on": {
         "group": "scipio"
@@ -1406,8 +1579,8 @@
     {
       "id": "meldung",
       "sign": "letter",
-      "from": "marsch-scipio +13.3",
-      "to": "marsch-scipio +18.3",
+      "from": "marsch-scipio +26.8",
+      "to": "marsch-scipio +32.3",
       "words": "Er ist schon da!",
       "way": [
         [
@@ -1437,8 +1610,8 @@
     {
       "id": "dreihundert",
       "sign": "word",
-      "from": "marsch-scipio +20.1",
-      "to": "marsch-scipio +25.6",
+      "from": "marsch-scipio +37.5",
+      "to": "marsch-scipio.end -0.2",
       "words": "300 Reiter",
       "on": {
         "group": "reiter"
@@ -1465,8 +1638,8 @@
     {
       "id": "scipios-reiter",
       "sign": "word",
-      "from": "umweg-geteilt +8.2",
-      "to": "umweg-geteilt +12.8",
+      "from": "umweg-geteilt +8.4",
+      "to": "umweg-geteilt.end",
       "words": "Scipios Reiter",
       "on": {
         "group": "reiter"
@@ -1479,7 +1652,7 @@
     {
       "id": "numidier",
       "sign": "word",
-      "from": "entscheidung-numidier +3.8",
+      "from": "entscheidung-numidier +7.0",
       "to": "entscheidung-numidier.end +1",
       "words": "500 Numidier",
       "on": {
@@ -1493,37 +1666,24 @@
     {
       "id": "kurz-und-sicher",
       "sign": "speech",
-      "from": "entscheidung-gesandte +7.8",
-      "to": "entscheidung-gesandte +13.1",
+      "from": "entscheidung-gesandte +22.6",
+      "to": "entscheidung-gesandte.end",
       "words": "Der Weg ist kurz und sicher.",
       "on": {
         "group": "gesandte"
       },
       "source": "Die Gesandten, bei Polybios",
+      "beside": "right",
       "facts": [
         "celts-speak-to-the-army"
       ]
     },
     {
-      "id": "nur-berge",
-      "sign": "speech",
-      "from": "entscheidung-gesandte +24.3",
-      "to": "entscheidung-gesandte +29.8",
-      "words": "Die Alpen? Nur hohe Berge!",
-      "on": {
-        "group": "heer"
-      },
-      "source": "Hannibal, bei Livius",
-      "facts": [
-        "livy-speech-at-the-rhone"
-      ]
-    },
-    {
       "id": "verluste",
       "sign": "number",
-      "from": "entscheidung-gefecht +9.2",
-      "to": "entscheidung-gefecht +13.4",
-      "words": "und mehr Numidier kommen nicht zurück",
+      "from": "entscheidung-gefecht +14.1",
+      "to": "entscheidung-gefecht +18.1",
+      "words": "und mehr Numidier sind gefallen",
       "number": 200,
       "screen": [
         0.24,
@@ -1534,14 +1694,29 @@
       ]
     },
     {
-      "id": "erst-italien",
-      "sign": "word",
-      "from": "entscheidung-abzug +17.2",
-      "to": "entscheidung-abzug +21.3",
-      "words": "Keine Schlacht",
-      "note": "Nicht vor Italien",
+      "id": "schlacht",
+      "sign": "thought",
+      "from": "entscheidung-wahl +2.5",
+      "to": "entscheidung-rat -0.1",
+      "words": "Erst die Schlacht?",
       "on": {
         "group": "heer"
+      },
+      "source": "Hannibal",
+      "facts": [
+        "boii-urge-no-battle"
+      ],
+      "beside": "left",
+      "of": "carthage"
+    },
+    {
+      "id": "erst-italien",
+      "sign": "word",
+      "from": "entscheidung-rat +0.3",
+      "to": "entscheidung-rat.end",
+      "words": "Erst Italien",
+      "on": {
+        "group": "gesandte"
       },
       "beside": "right",
       "facts": [
@@ -1551,8 +1726,8 @@
     {
       "id": "vorsprung",
       "sign": "race",
-      "from": "zu-spaet-scipio +5.8",
-      "to": "zu-spaet-scipio +10.5",
+      "from": "zu-spaet-scipio +0.6",
+      "to": "zu-spaet-scipio +9.7",
       "words": "Tage Vorsprung",
       "between": [
         "scipio",
@@ -1568,8 +1743,8 @@
     {
       "id": "gnaeus",
       "sign": "word",
-      "from": "zu-spaet-scipio +20.8",
-      "to": "zu-spaet-scipio +24.5",
+      "from": "zu-spaet-brueder +6.9",
+      "to": "zu-spaet-brueder +13.1",
       "words": "Gnaeus",
       "note": "Nach Spanien",
       "on": {
@@ -1583,8 +1758,8 @@
     {
       "id": "publius",
       "sign": "word",
-      "from": "zu-spaet-scipio +25.2",
-      "to": "zu-spaet-scipio.end +0.4",
+      "from": "zu-spaet-brueder +13.7",
+      "to": "zu-spaet-brueder +19.3",
       "words": "Publius",
       "note": "Zurück nach Italien",
       "on": {
@@ -1593,17 +1768,6 @@
       "beside": "above",
       "facts": [
         "gnaeus-sent-to-iberia"
-      ]
-    },
-    {
-      "id": "die-frage",
-      "sign": "question",
-      "from": "zu-spaet-alpen +11.3",
-      "to": "zu-spaet-alpen.end +2.1",
-      "words": "Halten ihn die Alpen auf?",
-      "screen": [
-        0.5,
-        0.72
       ]
     }
   ],
@@ -1620,42 +1784,10 @@
       "without_fact": "label"
     },
     {
-      "text": "8 Monate Belagerung",
-      "kind": "label",
-      "from": "schwur-krieg +9.0",
-      "to": "schwur-krieg +16.3",
-      "on": {
-        "place": "saguntum",
-        "shift": [
-          230000,
-          10000
-        ]
-      },
-      "facts": [
-        "saguntum-taken-eighth-month"
-      ]
-    },
-    {
-      "text": "Frieden oder Krieg?",
-      "kind": "label",
-      "from": "schwur-krieg +31.0",
-      "to": "schwur-krieg +45.0",
-      "on": {
-        "place": "carthage",
-        "shift": [
-          0,
-          170000
-        ]
-      },
-      "facts": [
-        "toga-peace-or-war"
-      ]
-    },
-    {
       "text": "90.000 zu Fuß · 12.000 Reiter",
       "kind": "label",
-      "from": "marsch-heer +2.0",
-      "to": "marsch-heer +5.9",
+      "from": "marsch-heer +0.3",
+      "to": "marsch-heer +9.9",
       "on": [
         -40000,
         -240000
@@ -1667,14 +1799,27 @@
     {
       "text": "50.000 zu Fuß · 9.000 Reiter",
       "kind": "label",
-      "from": "marsch-heer +9.8",
-      "to": "marsch-heer +19.8",
+      "from": "marsch-heer +17.1",
+      "to": "marsch-heer +27.2",
       "on": [
         60000,
         -20000
       ],
       "facts": [
         "army-over-the-pyrenees"
+      ]
+    },
+    {
+      "text": "38.000 zu Fuß · 8.000 Reiter",
+      "kind": "label",
+      "from": "zu-spaet-alpen +7.3",
+      "to": "zu-spaet-alpen +18.0",
+      "on": [
+        95000,
+        385000
+      ],
+      "facts": [
+        "army-at-the-rhone"
       ]
     }
   ],
@@ -1691,22 +1836,15 @@
       "show": {
         "*": "hidden",
         "rome": "named",
-        "carthage": "named"
-      }
-    },
-    {
-      "at": "schwur-krieg +5.5",
-      "seconds": 1.5,
-      "show": {
+        "carthage": "named",
         "saguntum": "large"
       }
     },
     {
-      "at": "schwur-krieg +23.3",
+      "at": "plan-hannibal +9.7",
       "seconds": 1.5,
       "show": {
-        "saguntum": "visible",
-        "carthage": "named"
+        "saguntum": "visible"
       }
     },
     {
@@ -1741,7 +1879,7 @@
   ],
   "flashes": [
     {
-      "at": "schwur-krieg +12.9",
+      "at": "plan-hannibal +6.4",
       "on": {
         "place": "saguntum"
       },
@@ -1751,7 +1889,7 @@
       ]
     },
     {
-      "at": "entscheidung-gefecht +4.0",
+      "at": "entscheidung-gefecht +7.0",
       "on": [
         61800,
         286200
@@ -1777,7 +1915,7 @@
       "assume": "No hour: day claims nothing here."
     },
     {
-      "at": "entscheidung-abzug +18.8",
+      "at": "entscheidung-abzug +1.5",
       "seconds": 3,
       "light": "golden",
       "hour": "Sonnenaufgang",
@@ -1795,14 +1933,8 @@
   ],
   "sounds": [
     {
-      "sound": "fire-crackle",
-      "at": "schwur-altar +1",
-      "until": "schwur-altar.end",
-      "gain": -26
-    },
-    {
       "sound": "impact-low",
-      "at": "schwur-krieg +12.9",
+      "at": "plan-hannibal +6.4",
       "gain": -14
     },
     {
@@ -1822,7 +1954,7 @@
     {
       "from": "titel",
       "to": "falle-boote",
-      "why": "Scenes 2 and 3: the oath, Saguntum, the war and the march to the Rhône in one picture; then the lower Rhône, where Scipio lands."
+      "why": "Scenes 2 and 3: both war plans and the march to the Rhône in one picture; then the lower Rhône, where Scipio lands."
     },
     {
       "from": "umweg-insel",
