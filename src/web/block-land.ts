@@ -9,7 +9,7 @@ import * as T from "three";
 import { CityModels, HOLES, holeUniforms } from "../kits/cities/draw.ts";
 import type { Soil } from "../kits/kit.ts";
 import { TRAIL_GLSL } from "../kits/trail/ground.ts";
-import { between, type BlockGround, CLOSE, type Footing, raised, WOOD_STEP } from "../scene/block-ground.ts";
+import { between, type BlockGround, CLOSE, type Footing, raised, RIVER, WOOD_STEP } from "../scene/block-ground.ts";
 import type { Realms } from "../scene/block-map.ts";
 import type { Plan } from "../scene/blocks.ts";
 import { CITY_IDS, COLOURS, REALMS } from "../scene/settings.ts";
@@ -80,7 +80,7 @@ c=mix(c,vec3(.52,.56,.62),smoothstep(19.,24.,wp.y/1000.+4.*(n-.5)));c=mix(vec3(.
 vec4 rv=texture2D(rt,uv);float dd=max(rv.x,rv.y);bool second=rv.y>rv.x;float lum=dot(c,vec3(.3,.59,.11));
 vec3 rl=second?cR*.74+.004:cC*1.3+vec3(.0,.008,.002);float q=log2(px),pf=13.*exp2(floor(q));float str=mix(1.,mix(stripes(k,pf),stripes(k,pf*2.),fract(q)),clamp(rv.z,0.,1.));
 float a=(second?.34:.415)+.5*exp(-max(dd,0.)/(16.*px));c=mix(c,rl*(.42+lum*3.6)*1.2,smoothstep(-.4*px,.4*px,dd)*a*ra*str);${TRAIL_GLSL}c=towns(c,wp.xz,sl);
-float rs=G.a,lim=mix(.27,.447,smoothstep(.47,1.25,px)),half_=(.5+1.3*rs)*px*(1.+2.6*(1.-smoothstep(.10,.36,px)))*smoothstep(lim-.03,lim,rs),e=G.b*25.5;
+float rs=G.a,lim=mix(${F(RIVER.least[0])},${F(RIVER.least[1])},smoothstep(${F(RIVER.wide[0])},${F(RIVER.wide[1])},px)),half_=(${F(RIVER.half[0])}+${F(RIVER.half[1])}*rs)*px*(1.+${F(RIVER.wider)}*(1.-smoothstep(${F(RIVER.near[0])},${F(RIVER.near[1])},px)))*smoothstep(lim-.03,lim,rs),e=G.b*25.5;
 if(half_>0.&&inCity<.5){c=mix(c,vec3(.004,.005,.007),(1.-smoothstep(half_+.3*px,half_+1.1*px,e))*.75);c=mix(c,vec3(.050,.135,.235),1.-smoothstep(half_-.3*px,half_+.3*px,e));}
 vec2 wa=w/.55;vec3 A=mix(vec3(.022,.044,.070),vec3(.046,.088,.120),fb(vec2(wa.x/40.-tm*.03,wa.y/14.)));A+=vec3(.05,.08,.09)*.55*step(.76,n1(vec2(wa.x/7.-tm*.2,wa.y/1.2)))*step(.55,n1(wa/21.));
 A+=vec3(.07,.10,.11)*smoothstep(-min(9.*gk,12.),-1.,d)*(.6+.4*step(.5,fract(d/(2.4*gk)+n*.9)));c=mix(A,c,smoothstep(-.35,.35,d+(n-.5)*gk));diffuseColor.rgb=c*1.6;}`;

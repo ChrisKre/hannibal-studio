@@ -1,6 +1,6 @@
 /**
  * Where an army can stand on the campaign map (#631, decided 29 Dec 2026), one rule for scenes, trials and the map over
- * time. Nobody stands in the water, camps in high mountains, stands on a city or in another army. Where its own place does
+ * time. Nobody stands in the water or in a river, camps in high mountains, stands on a city or in another army, and a camp lies on one bank. Where its own place does
  * not work, an army moves to the nearest that does, at most as far as its camp is wide; on tight land its men stand closer
  * first, and then each stands for more soldiers. If that is not enough nobody guesses: the caller says that there is no
  * room, and the check refuses the picture. All lengths are shares of the picture's width, because the men are too.
@@ -9,7 +9,7 @@ import { type Footing, MAP_FAR } from "./block-ground.ts";
 import type { Pair } from "./model.ts";
 
 /** What can keep an army from a place. */
-export const HINDERS = ["water", "mountains", "city", "others"] as const;
+export const HINDERS = ["water", "river", "mountains", "city", "others"] as const;
 export type Hinder = (typeof HINDERS)[number];
 /** Whether a man can stand at a place, in shares of the picture's width from the army's spot. */
 export type Room = (x: number, y: number) => boolean;
@@ -39,6 +39,7 @@ export function roomAt(on: Footing, at: Pair, sights: readonly Sight[], allowed:
     each.every(({ wide, d, near, cities }) => {
       const [x, y] = [at[0] + px * wide, at[1] + py * wide];
       if (!allowed.has("water") && on.shore(x, y) < ashore(wide)) return false;
+      if (!allowed.has("water") && !allowed.has("river") && (on.river?.(x, y, wide) ?? Infinity) < 0.004 * wide) return false;
       if (!allowed.has("mountains") && on.high?.(x, y)) return false;
       if (cities.some((c) => Math.hypot(x - c.x, y - c.y) < c.reach + 0.003 * wide)) return false;
       if (near.size) for (let i = -1; i <= 1; i++) for (let j = -1; j <= 1; j++) if (near.has(`${Math.floor(x / d) + i},${Math.floor(y / d) + j}`)) return false;
@@ -52,6 +53,20 @@ export function landBetween(on: Footing, at: Pair, sights: readonly Sight[], a: 
     for (let i = 0; i <= n; i++) if (on.shore(at[0] + (a[0] + ((b[0] - a[0]) * i) / n) * wide, at[1] + (a[1] + ((b[1] - a[1]) * i) / n) * wide) <= 0) return false;
     return true;
   });
+}
+
+/** Whether two places, in stage metres, lie on the same bank: no river this picture draws runs between them, and none of them lies in one. */
+export function sameBank(on: Footing, wide: number, a: Pair, b: Pair): boolean {
+  if (!on.river) return true;
+  const long = Math.hypot(b[0] - a[0], b[1] - a[1]);
+  // As far as the next river is away nothing can lie between. Where none is near the ground knows no distance.
+  for (let d = 0; ; ) {
+    const u = long ? Math.min(1, d / long) : 1;
+    const free = on.river(a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u, wide);
+    if (free <= 0) return false;
+    if (u >= 1) return true;
+    d += free === Infinity ? 250 : Math.max(100, 0.7 * free);
+  }
 }
 
 /** How close men may stand, as a share of their usual distance: closed ranks touch at the last. */

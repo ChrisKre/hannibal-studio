@@ -1,0 +1,23 @@
+{
+  "claim": "Caesar asked Ariovistus to name a place for a talk halfway between them; Ariovistus answered that if he had needed anything from Caesar he would have come to him, and that if Caesar wanted something, Caesar should come to him; he also wondered what business Caesar or the Roman people had in his Gaul, which he had conquered in war",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-34",
+      "words": "aliquem locum medium utrisque conloquio deligeret"
+    },
+    {
+      "source": "caesar-gallic-latin-1-34",
+      "words": "si quid ipsi a Caesare opus esset, sese ad eum venturum fuisse; si quid ille se velit, illum ad se venire oportere"
+    },
+    {
+      "source": "caesar-gallic-latin-1-34",
+      "words": "quid in sua Gallia, quam bello vicisset, aut Caesari aut omnino populo Romano negotii esset"
+    }
+  ],
+  "status": "compared",
+  "hook": "An invitation, and a king who does not come when he is called",
+  "compared": {
+    "hash": "c82469f011f13ed4316c5f48548226d331aa3c712b9b546fbfa3be8bc41586f4"
+  }
+}

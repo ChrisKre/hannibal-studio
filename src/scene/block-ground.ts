@@ -48,6 +48,12 @@ export const MAP_FAR = 12800;
 /** Stages with larger cells than this are campaign maps. */
 export const MAP_CELL = 100;
 export const WOOD_STEP = 4;
+/**
+ * How a river is drawn on the campaign map, by its size (root of the land above it in 100,000 km²): half its bed in layout
+ * units, and from which size on it is drawn at all, on a near picture and on a wide one (km a unit). On a near picture it is
+ * drawn wider: there the story is told along it, and an army keeps to its bank (`NEAR`: up to 460 km across).
+ */
+export const RIVER = { half: [0.5, 1.3], wider: 2.6, near: [0.1, 0.36], least: [0.27, 0.447], wide: [0.47, 1.25] } as const;
 /** Above this many metres an army on the campaign map marches, but does not camp unless its scene says so (#631). */
 export const HIGH = 1500;
 
@@ -159,7 +165,7 @@ export function blockGround(stage: Stage, relief: Uint8Array, rivers: Rivers): B
     sea[i] = relief[4 * i + 2]! & 4 ? 1 : 0;
   }
   const shore = shoreOf(stage, relief, rivers);
-  const g: BlockGround = { west: stage.box.west, north: stage.box.north, w, h, cell, z, shore, raise: raiseOf(z, cell) * (map ? 1 : (stage.drawn?.heights ?? 1)), ...(map && stage.drawn ? { drawn: stage.drawn } : {}), ...(!map && stage.drawn?.open ? { open: stage.drawn.open } : {}), wood: new Float32Array(0), ...(map ? { map: riverField(stage, joinedRivers(rivers, (x, y) => (relief[4 * (Math.floor((stage.box.north - y) / cell) * w + Math.floor((x - stage.box.west) / cell)) + 2]! & 5) !== 0)) } : {}) };
+  const g: BlockGround = { west: stage.box.west, north: stage.box.north, w, h, cell, z, shore, raise: raiseOf(z, cell) * (map ? 1 : (stage.drawn?.heights ?? 1)), ...(map && stage.drawn ? { drawn: stage.drawn } : {}), ...(!map && stage.drawn?.open ? { open: stage.drawn.open } : {}), wood: new Float32Array(0), ...(map ? { map: drawnRivers(stage, relief, rivers) } : {}) };
   const T = woodland(g, lake, sea);
   const [ww, wh] = [Math.ceil(w / WOOD_STEP), Math.ceil(h / WOOD_STEP)];
   g.wood = new Float32Array(ww * wh);
@@ -211,6 +217,9 @@ export function joinedRivers(rivers: Rivers, wet: (x: number, y: number) => bool
   return { ...rivers, lines };
 }
 
+/** The rivers of a campaign map as it draws them, from a stage's files. */
+export const drawnRivers = (stage: Stage, relief: Uint8Array, rivers: Rivers): NonNullable<BlockGround["map"]> =>
+  riverField(stage, joinedRivers(rivers, (x, y) => (relief[4 * (Math.floor((stage.box.north - y) / stage.box.cell) * stage.width + Math.floor((x - stage.box.west) / stage.box.cell)) + 2]! & 5) !== 0));
 /** Every river line as a field: how far the nearest one is and how large. Where two meet, the larger one's bed wins. */
 function riverField(stage: Stage, rivers: Rivers): NonNullable<BlockGround["map"]> {
   const [w, h, { cell, west, north }] = [stage.width, stage.height, stage.box];
@@ -228,17 +237,27 @@ function riverField(stage: Stage, rivers: Rivers): NonNullable<BlockGround["map"
       const len = dx * dx + dy * dy || 1;
       const [i0, i1] = [Math.min(ax, bx), Math.max(ax, bx)].map((x) => Math.floor((x - west) / cell)) as [number, number];
       const [j0, j1] = [Math.max(ay, by), Math.min(ay, by)].map((y) => Math.floor((north - y) / cell)) as [number, number];
-      for (let j = Math.max(0, j0 - reach); j <= Math.min(h - 1, j1 + reach); j++)
-        for (let i = Math.max(0, i0 - reach); i <= Math.min(w - 1, i1 + reach); i++) {
-          const [x, y] = [west + (i + 0.5) * cell, north - (j + 0.5) * cell];
-          const u = clamp(((x - ax) * dx + (y - ay) * dy) / len);
-          const d = Math.hypot(x - ax - u * dx, y - ay - u * dy);
+      const wide = 5000 * s;
+      const [iFrom, iTo, jTo] = [Math.max(0, i0 - reach), Math.min(w - 1, i1 + reach), Math.min(h - 1, j1 + reach)];
+      for (let j = Math.max(0, j0 - reach); j <= jTo; j++) {
+        const y = north - (j + 0.5) * cell;
+        for (let i = iFrom; i <= iTo; i++) {
+          const x = west + (i + 0.5) * cell;
+          const t = ((x - ax) * dx + (y - ay) * dy) / len;
+          const u = t < 0 ? 0 : t > 1 ? 1 : t;
+          const ex = x - ax - u * dx;
+          const ey = y - ay - u * dy;
           const o = j * w + i;
-          if (d - 5000 * s >= best[o]!) continue;
-          best[o] = d - 5000 * s;
+          // Most cells already have a nearer river: ruled out without the root, which is most of the work on a large stage.
+          const most = best[o]! + wide;
+          if (most <= 0 || ex * ex + ey * ey > most * most * 1.000001) continue;
+          const d = Math.hypot(ex, ey);
+          if (d - wide >= best[o]!) continue;
+          best[o] = d - wide;
           river[o] = d;
           size[o] = s;
         }
+      }
     }
   return { river, size };
 }
@@ -296,15 +315,31 @@ export interface Footing {
   map?: boolean;
   /** What stands on it raises this ground (src/kits/rampart/); here the land as it lies. */
   bare?: Footing;
+  /**
+   * Metres to the bed of the nearest river as a picture so wide draws it, 0 or less in it; Infinity where no river is near, or
+   * where the picture is so wide that a river is a mere thread and a camp covers whole valleys.
+   */
+  river?(x: number, y: number, wide: number): number;
   /** The land lies above HIGH metres. */
   high?(x: number, y: number): boolean;
 }
+/** The river of a campaign map as a Footing asks for it. */
+export const riverOf = (g: Pick<BlockGround, "west" | "north" | "w" | "h" | "cell">, map: NonNullable<BlockGround["map"]>): NonNullable<Footing["river"]> => (x, y, wide) => {
+  const px = wide / 1280 / 1000;
+  if (px >= RIVER.near[1]) return Infinity;
+  const size = cellAt(g, map.size, x, y);
+  if (size < RIVER.least[0]) return Infinity;
+  const u = clamp((px - RIVER.near[0]) / (RIVER.near[1] - RIVER.near[0]));
+  const half = (RIVER.half[0] + RIVER.half[1] * size) * px * (1 + RIVER.wider * (1 - u * u * (3 - 2 * u))) * 1000;
+  // The line is known by cells: no bed is narrower than one.
+  return between(map.river, g.w, g.h, g.west, g.north, g.cell, x, y) - Math.max(half, 0.6 * g.cell);
+};
 /** The value of the cell a place lies in. */
 export const cellAt = (g: Pick<BlockGround, "west" | "north" | "w" | "h" | "cell">, a: ArrayLike<number>, x: number, y: number): number =>
   a[Math.max(0, Math.min(g.h - 1, Math.floor((g.north - y) / g.cell))) * g.w + Math.max(0, Math.min(g.w - 1, Math.floor((x - g.west) / g.cell)))]!;
 export const footing = (g: BlockGround): Footing => {
   const shore = (x: number, y: number) => between(g.shore, g.w, g.h, g.west, g.north, g.cell, x, y);
-  return { shore, map: !!g.map, high: (x, y) => cellAt(g, g.z, x, y) > HIGH, height: (x, y) => raised(between(g.z, g.w, g.h, g.west, g.north, g.cell, x, y), shore(x, y), !!g.map, g.raise, g.drawn) };
+  return { shore, map: !!g.map, ...(g.map ? { river: riverOf(g, g.map) } : {}), high: (x, y) => cellAt(g, g.z, x, y) > HIGH, height: (x, y) => raised(between(g.z, g.w, g.h, g.west, g.north, g.cell, x, y), shore(x, y), !!g.map, g.raise, g.drawn) };
 };
 
 /** The view moved as far as it takes to keep the stage's edge out of the picture; the slanted camera sees further north and

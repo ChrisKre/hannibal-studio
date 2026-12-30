@@ -44,7 +44,7 @@ export function dustAt(s: Scene, on: Footing, t: number): Dust[] {
       const horse = act.kind === "rider";
       const id = act.id * 97 + k;
       const much = (horse ? 1.6 : 0.42) * act.go + 0.3 * act.war * (b.front ?? 0);
-      if ((b.fallen ?? 0) > 0.5 || H(id, 31) > much * 0.55) continue;
+      if ((b.fallen ?? 0) > 0.5 || on.shore(b.x, b.y) < BANK || H(id, 31) > much * 0.55) continue;
       const age = (t - k / RATE - H(id, 32) * 0.5) / LIFE;
       if (age <= 0 || age >= 1) continue;
       // It rises behind the block, grows, thins out and drifts east with the wind, like the smoke.

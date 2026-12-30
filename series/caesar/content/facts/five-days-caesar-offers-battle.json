@@ -1,0 +1,19 @@
+{
+  "claim": "For five days in a row Caesar drew up his army in front of his camp and offered battle; Ariovistus kept his army in camp all that time and fought only with his cavalry, every day",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-48",
+      "words": "dies continuos V Caesar pro castris suas copias produxit et aciem instructam habuit, ut, si vellet Ariovistus proelio contendere, ei potestas non deesset"
+    },
+    {
+      "source": "caesar-gallic-latin-1-48",
+      "words": "Ariovistus his omnibus diebus exercitum castris continuit, equestri proelio cotidie contendit"
+    }
+  ],
+  "status": "compared",
+  "hook": "Five days in a row he offers battle, and the enemy stays in camp",
+  "compared": {
+    "hash": "1b8d936d0f2c68474ed4293a2bf902e1dbd1fd1ef46970153eaf99de0c90c63a"
+  }
+}

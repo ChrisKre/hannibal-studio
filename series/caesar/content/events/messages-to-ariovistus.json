@@ -1,0 +1,29 @@
+{
+  "title": "Caesar and Ariovistus exchange messages",
+  "facts": [
+    "aedui-called-brothers",
+    "caesar-fears-the-germans-in-italy",
+    "dio-caesar-wanted-a-pretext",
+    "ariovistus-will-not-come",
+    "caesars-demands-to-ariovistus",
+    "ariovistus-right-of-the-victor",
+    "new-germans-at-the-rhine"
+  ],
+  "who": [
+    "caesar",
+    "ariovistus",
+    "aedui",
+    "treveri",
+    "suebi"
+  ],
+  "when": {
+    "date": {
+      "from": "58",
+      "to": "58",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "gauls-come-to-caesar"
+  ]
+}

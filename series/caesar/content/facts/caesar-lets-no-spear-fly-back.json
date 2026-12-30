@@ -1,0 +1,23 @@
+{
+  "claim": "When Ariovistus’s riders threw stones and spears, Caesar broke off the talk and forbade his men to throw anything back; he writes that nobody should be able to say the enemy had been trapped by him during a parley, against his word",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-46",
+      "words": "lapides telaque in nostros coicere"
+    },
+    {
+      "source": "caesar-gallic-latin-1-46",
+      "words": "Caesar loquendi finem fecit seque ad suos recepit suisque imperavit ne quod omnino telum in hostes reicerent"
+    },
+    {
+      "source": "caesar-gallic-latin-1-46",
+      "words": "dici posset eos ab se per fidem in conloquio circumventos"
+    }
+  ],
+  "status": "compared",
+  "hook": "He could have fought and chose not to",
+  "compared": {
+    "hash": "04e6d3b9034b43a94134afa701f37ec951d0351e2aafb40ad380698e2ecc2e13"
+  }
+}

@@ -46,6 +46,7 @@ A script that plays on two maps has a scene for each, and the film cuts between 
 | Read the scene at a second | `npm run scene -- times SCENE` | `src/scene/model.ts`, `intents.ts` | [Scenes](formats.md#scenes-contentscenesidjson) |
 | Work out a battle | by itself, when the scene loads | `src/scene/battle.ts`, `data/battle-tempo.json` | [Battles](formats.md#battles-block-by-block) |
 | Check ground and pace | `npm run scene -- ground SCENE`, `pace SCENE` | `src/scene/ground-check.ts`, `pace-check.ts` | [Scenes](formats.md#scenes-contentscenesidjson) |
+| Check every single man | `npm run scene -- men SCENE` | `src/scene/men-check.ts` | [Scenes](formats.md#scenes-contentscenesidjson) |
 | Draw single pictures | `npm run scene -- stills SCENE 12 40` | `src/web/` | |
 
 How units meet, look and count: [encounters](../encounters/README.md).

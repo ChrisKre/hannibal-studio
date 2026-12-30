@@ -20,11 +20,14 @@ import { CLOSE, type Footing, MAP_CELL } from "./block-ground.ts";
 import { inRow, level } from "./block-rows.ts";
 import { army, lengthOf, menAt, type Pose, staying } from "./counts.ts";
 import { citiesOf, type CityStand } from "./block-map.ts";
-import { menOf, sizeOfMen } from "./men.ts";
+import { figures } from "./figures.ts";
+import { sizeOfMen } from "./men.ts";
 import { type Around, leaderAt, type Marching, movedOf, standing, trodOf, type Walker, walkers } from "./host.ts";
 import { type Hinder, HINDERS } from "./placing.ts";
 import { type Group, type Mark, type Moment, momentOf, type Pair, place, type Scene, type SceneFile, timeOf, type View, type Troops } from "./model.ts";
 import { COLOURS, lookOfSide, OTHERS } from "./settings.ts";
+import { shownSpans } from "./shown.ts";
+import { onTheirWay, takeOver, type TakeOver } from "./take-over.ts";
 
 /** A number between 0 and 1 that follows from its place in the list alone. */
 export const H = (i: number, j = 0): number => {
@@ -46,6 +49,8 @@ interface Stand {
   h: number;
   roll?: number;
   pitch?: number;
+  /** How much of it is seen while it comes or goes, 0 to 1 (1 unless said); its place and its size stay the same. */
+  there?: number;
   /** The ground's own upright, for what tilts with the slope: east, up, south. */
   up?: [number, number, number];
 }
@@ -94,10 +99,12 @@ export interface Act {
   pace?: number;
   dead?: number;
   fled?: number;
-  then?: (ago: number) => { x: number; y: number; h: number };
+  then?: (ago: number) => { x: number; y: number; h: number; walked?: number };
   /** Nobody's soldier: a man, a woman or a child of a people on the move, and how many metres he stands above the ground. */
   folk?: "man" | "woman" | "child";
   up?: number;
+  /** How much of a man is seen at a place: who steps off a boat is seen from the bank on. */
+  seen?: (x: number, y: number) => number;
   /** One man of an army on the campaign map (host.ts): how tall he stands, in metres; then the block is he alone. */
   tall?: number;
 }
@@ -190,6 +197,10 @@ interface Track {
   cuts: { t: number; from: Pair; to: Pair }[];
   /** The headings worked out so far, one a step (`headingOf`). */
   heads: Map<number, number>;
+  /** Seconds at which the picture begins anew while it stands: whoever was still on his way has come in (`anew`). */
+  anew?: number[];
+  /** Metres it had gone at each step, without its cuts (`gone`). */
+  gone?: number[];
 }
 type Tracks = Map<string, Track>;
 const STEP = 0.25;
@@ -262,6 +273,22 @@ function was(track: Track | undefined, t: number, now: Pair, until: number): Pai
     else [a, u] = [cut.to, s < 1 ? (u - s) / (1 - s) : 1];
   }
   return [a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u];
+}
+/** How many metres a mark at `now` has gone since the scene began: its feet, hooves and legs step by it, never by the clock. */
+function gone(track: Track | undefined, t: number, now: Pair): number {
+  if (!track) return 0;
+  const far = (a: Pair | null | undefined, b: Pair | null | undefined) => (a && b ? Math.hypot(a[0] - b[0], a[1] - b[1]) : 0);
+  const i = Math.floor(t / STEP);
+  const jumps = (from: number, to: number) => track.cuts.find((c) => c.t > from && c.t <= to);
+  if (!track.gone) {
+    track.gone = [0];
+    for (let k = 1; k < track.p.length; k++) {
+      const c = jumps((k - 1) * STEP, k * STEP);
+      track.gone.push(track.gone[k - 1]! + (c ? far(track.p[k - 1], c.from) + far(c.to, track.p[k]) : far(track.p[k - 1], track.p[k])));
+    }
+  }
+  const c = jumps(i * STEP, t);
+  return track.gone[Math.min(i, track.gone.length - 1)]! + (c ? far(track.p[i], c.from) + far(c.to, now) : far(track.p[i], now));
 }
 /** The way behind a mark, from where it stands back to `length` metres, at most `most` seconds long; it ends at a cut, or at a halt of `halt` seconds. */
 function behind(track: Track | undefined, t: number, now: Pair, length: number, halt = Infinity, most = 60): Pair[] {
@@ -488,30 +515,111 @@ export function marching(scene: Scene, g: Group, n: Mark, t: number, wide: numbe
 }
 /** Where the studio had to move an army or draw it with fewer men to find it room, and where it found none. */
 export const movedArmy = (scene: Scene, g: Group, n: Mark, wide: number, on: Footing) => movedOf(scene, on, wayOf(scene, g, n, wide, on));
+/** The seconds at which the camera jumps or the scene comes on screen. */
+const begins = (scene: Scene): number[] => [...new Set([...shownSpans(scene).map(([a]) => a), ...scene.file.camera.slice(1).filter((k) => k.seconds === 0).map((k) => timeOf(k.at, scene.beats))])];
+/**
+ * The seconds at which a new picture begins while a mark stands: the camera jumps, or the scene comes on screen. What the
+ * eye did not see is over by then, so nobody runs after his army into the new picture.
+ */
+function anew(scene: Scene, track: Track): number[] {
+  if (track.anew) return track.anew;
+  return (track.anew = begins(scene).filter((t) => {
+    const i = Math.floor(t / STEP);
+    const [a, b] = [track.p[i], track.p[i + 1]];
+    return a && b && Math.hypot(a[0] - b[0], a[1] - b[1]) < 0.01 * 1280 * Math.max(track.was[i]!.mpu, track.was[i + 1]!.mpu) && track.cuts.every((c) => Math.abs(c.t - t) > STEP);
+  }));
+}
+/** Whether between two seconds the picture began anew for a mark: the camera jumped, the scene came on, or it was put elsewhere at once. */
+export function beganAnew(scene: Scene, of: string, from: number, to: number): boolean {
+  const within = (t: number) => t > from && t <= to;
+  return (tracks(scene).get(of)?.cuts ?? []).some((c) => within(c.t)) || begins(scene).some(within);
+}
 function wayOf(scene: Scene, group: Group, n: Mark, wide: number, on: Footing): Marching {
   const track = tracks(scene).get(keyOf(n))!;
   return {
     group,
-    course: { step: STEP, at: track.p, cuts: track.cuts.map((c) => c.t) },
+    course: { step: STEP, at: track.p, cuts: [...track.cuts.map((c) => c.t), ...anew(scene, track)].sort((a, b) => a - b) },
     wideAt: (T) => 1280 * (track.was[Math.min(track.was.length - 1, Math.max(0, Math.round(T / STEP)))]?.mpu ?? wide / 1280),
     place: (p) => place(scene.route, p, scene.named),
     round: around(scene, group, on),
   };
 }
 
+const landed = new WeakMap<Scene, Map<string, Pair[]>>();
+/** Where the boats of each mark lie still while men of a battle step out of them. */
+function landings(scene: Scene, all: Tracks): Map<string, Pair[]> {
+  const known = landed.get(scene);
+  if (known) return known;
+  const out = new Map<string, Pair[]>();
+  for (const step of scene.file.battles.flatMap((b) => b.steps)) {
+    if (step.do !== "land") continue;
+    for (const [key, { p }] of all) {
+      if (!step.from.includes(key.slice(0, key.lastIndexOf("/")))) continue;
+      let i = Math.ceil(timeOf(step.at, scene.beats) / STEP);
+      while (p[i] && p[i + 1] && Math.hypot(p[i + 1]![0] - p[i]![0], p[i + 1]![1] - p[i]![1]) > 0.1) i++;
+      if (p[i]) (out.get(key) ?? out.set(key, []).get(key)!).push(p[i]!);
+    }
+  }
+  landed.set(scene, out);
+  return out;
+}
+/** How far and where a boat of length `s` goes on towards the land until its end is on the bank; nowhere if none lies within reach. */
+function ashoreFrom(on: Footing, [x, y]: Pair, s: number): Pair {
+  const out: Pair = [0, 0];
+  const e = 0.2 * s;
+  for (let i = 0; i < 6; i++) {
+    const [px, py] = [x + out[0], y + out[1]];
+    const d = -on.shore(px, py) - 0.42 * s;
+    if (d <= 0) break;
+    const [gx, gy] = [on.shore(px + e, py) - on.shore(px - e, py), on.shore(px, py + e) - on.shore(px, py - e)];
+    const l = Math.hypot(gx, gy);
+    if (l < 1e-6) break;
+    (out[0] += (gx / l) * d), (out[1] += (gy / l) * d);
+  }
+  const near = smooth((1.9 * s - Math.hypot(...out)) / (0.5 * s));
+  return [out[0] * near, out[1] * near];
+}
+
+const taken = new WeakMap<Scene, { on: Footing; of: Map<string, TakeOver> }>();
+/** The blocks of the battles as they are seen: a unit that was there before its battle begins from where it stood (take-over.ts). */
+function fighting(scene: Scene, on: Footing, t: number, troops: Troops): Block[] {
+  let list = battleBlocks(scene, on, t, troops);
+  if (!list.length || on.map) return list;
+  let kept = taken.get(scene);
+  if (kept?.on !== on) taken.set(scene, (kept = { on, of: new Map() }));
+  for (const b of scene.file.battles) {
+    const from = timeOf(b.from, scene.beats);
+    if (t < from || from <= 0) continue;
+    const mine = new Set(b.units.map((u) => u.group));
+    const its = (q: Block) => mine.has(q.of.slice(0, q.of.lastIndexOf("/")));
+    const key = `${b.id}/${troops}`;
+    let take = kept.of.get(key);
+    if (!take) {
+      const m = momentOf(scene, from - 1e-3);
+      // What flies from man to man asks for this very list: it is left out here.
+      const before = planAt(scene, on, from - 1e-3, undefined, { ...m, effects: { ...m.effects, volleys: [] } }, "troops");
+      kept.of.set(key, (take = takeOver(from, before.blocks.filter(its), battleBlocks(scene, on, from, troops).filter(its))));
+    }
+    const own = onTheirWay(take, list.filter(its), t, on);
+    let i = 0;
+    list = list.map((q) => (its(q) ? own[i++]! : q));
+  }
+  return list;
+}
+
 /** Which man of the picture it is: `k` counts him within his unit (men.ts). */
 export const soldierId = (q: Block, k: number): string => `${q.of} ${q.act!.unit} ${k}`;
 /** Where the men of these blocks stand, in every look of the troops. */
 export function soldiersOf(blocks: readonly Block[], on: Footing, t: number): Soldier[] {
-  return blocks.flatMap((q) => {
+  return figures(blocks, t).flatMap((f) => {
+    const { q, act } = f;
     // Women, children and men with bundles neither throw nor are thrown at; a portrait's guard and a sail do nothing.
-    if (!q.act || q.act.folk || q.act.kind === "horse" || q.act.shown < 0.5) return [];
-    const { kind, id, up = 0, fled = -1 } = q.act;
+    if (act.folk || act.kind === "horse" || act.shown < 0.5) return [];
+    const { kind, id, up = 0, fled = -1 } = act;
     if (kind === "elephant") return [{ id: soldierId(q, id), x: q.x, y: q.y, z: q.z - q.H / 2, tall: q.H, low: 0, flees: false, h: q.h, side: q.side }];
-    const { tall } = sizeOfMen(q);
     // A rider holds it a horse's back higher; who sits in a boat keeps his.
     const arm = kind === "man" ? { arm: 0.6 } : kind === "rider" ? { arm: 1.02 } : {};
-    return menOf(q, t).map((n) => ({ id: soldierId(q, n.k), x: n.x, y: n.y, z: kind === "crew" ? q.z - q.H / 2 : on.height(n.x, n.y) + up, tall, low: n.low, flees: fled > 0, h: n.h, side: q.side, ...arm }));
+    return [{ id: soldierId(q, f.k), x: f.x, y: f.y, z: kind === "crew" ? q.z - q.H / 2 : on.height(f.x, f.y) + up, tall: sizeOfMen(q).tall, low: f.low, flees: fled > 0, h: f.h, side: q.side, ...arm }];
   });
 }
 /** Men worked out for other seconds than the picture's, by scene and ground: a volley asks for the same few again and again. */
@@ -531,7 +639,7 @@ function soldiersAt(scene: Scene, bare: Footing, group: string, t: number, v: Vi
     const m = momentOf(scene, T);
     const on = raisedOn(bare, m.effects.ramparts as RampartNow[], CLOSE.unit * v.mpu * sizeAt(v.mpu));
     const own = (q: Block) => q.of.startsWith(`${group}/`);
-    const blocks = fights ? battleBlocks(scene, on, T, "men") : planAt(scene, bare, T, v, { ...m, marks: m.marks.filter((q) => q.group === group), leaders: [], effects: { ...m.effects, volleys: [] } }, true).blocks;
+    const blocks = fights ? fighting(scene, on, T, "men") : planAt(scene, bare, T, v, { ...m, marks: m.marks.filter((q) => q.group === group), leaders: [], effects: { ...m.effects, volleys: [] } }, "marks").blocks;
     all.set(key, (men = soldiersOf(blocks.filter(own), on, T)));
   }
   return men;
@@ -547,8 +655,11 @@ function cameraAt(scene: Scene, t: number): View {
   return v;
 }
 
-/** One second of the scene. `view` is the scene's camera unless the editor's free view replaces it. `bodies`: only the blocks its marks stand for, without battles and dust. */
-export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: Moment = momentOf(scene, t), bodies = false): Plan {
+/**
+ * One second of the scene. `view` is the scene's camera unless the editor's free view replaces it. `what`: all of it, only its
+ * `troops`, without dust and trodden earth, or only the blocks its `marks` stand for, without battles either.
+ */
+export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: Moment = momentOf(scene, t), what: "all" | "troops" | "marks" = "all"): Plan {
   const all = tracks(scene);
   const v = view ?? m.view;
   const mpu = v.mpu;
@@ -575,11 +686,13 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
     return [a / l, (2 * d) / l, b / l];
   };
   let of = "";
+  const seen = (alpha: number) => (alpha < 1 ? { there: alpha } : {});
   const block = (s: Stand, size: readonly number[], side: string, mark: MarkSign, part: Block["part"] = [0, 0, 1, 1]) => blocks.push({ ...s, of, L: size[0]!, W: size[1]!, H: size[2]!, side: sideOf(side), mark, part });
-  /** What the block pushed last does. Without a battle nobody counts its steps: it walks at a steady beat. */
+  /** Metres the mark now being drawn has gone. */
+  let walked = 0;
+  /** What the block pushed last does. */
   const acts = (kind: Act["kind"], id: number, unit: number, rest: Partial<Act> = {}) => {
-    const b = blocks[blocks.length - 1]!;
-    b.act = { kind, id, rank: 0, unit, shown: 1, walked: 0.9 * b.L * t, go: 0, war: 0, flee: 0, lunge: 0, ...rest };
+    blocks[blocks.length - 1]!.act = { kind, id, rank: 0, unit, shown: 1, walked, go: 0, war: 0, flee: 0, lunge: 0, ...rest };
   };
 
   /** How tall a man of this group is: as in the battle whose wall it is, else as the picture shows its units. */
@@ -597,11 +710,11 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
     return { ...more, way: { back: (s: number) => along(way, s, h), go: clamp(speed / (0.5 * man)) } };
   };
   /** A unit standing in its square, or stretched into two files along the way it came (`column` 0 to 1). */
-  const unit = (n: Mark, id: number, h: number, speed: number, column: number, way: Pair[]) => {
+  const unit = (n: Mark, id: number, h: number, speed: number, column: number, way: Pair[], columnWas = column) => {
     const name = pieceOf(n.element, n.side);
     const p = PIECES[name]!;
     // On the campaign map the army on the march is the arrow: three files of larger blocks, or it is lost on the land.
-    const k0 = CLOSE.unit * u0 * n.alpha * (n.size ?? 1) * (on.map ? 1 + (style.campaign.column.larger - 1) * column : 1);
+    const k0 = CLOSE.unit * u0 * (n.size ?? 1) * (on.map ? 1 + (style.campaign.column.larger - 1) * column : 1);
     const files = on.map ? style.campaign.column.files : 2;
     const track = all.get(keyOf(n));
     const wild = Math.max(0.55 + Math.min(0.45, speed / 60), n.engage ?? 0);
@@ -625,9 +738,16 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
     // Come up to a rampart, it draws out along it: each file becomes two or three, so that nobody passes another.
     const wall = on.map ? null : manning(bare, ramparts, CLOSE.unit * u0, n.x, n.y);
     const order = columnOrder(p.ranks, p.files, files);
+    // While the column forms or closes up a block goes less or farther than its unit: its men step by their own way.
+    const walks = (dx: number, row: number, far: number) => {
+      const ahead = (c: number) => ((1 - c) * dx - c * row * p.gap[0]!) * k0;
+      const own = Math.abs(speed + (ahead(column) - ahead(columnWas)) / 0.25);
+      return { walked: far + ahead(column), go: Math.min(1, own / size[0]! / 0.35) };
+    };
     for (let r = 0; r < p.ranks; r++) {
       // Ranks follow the front rank a moment later, so a unit flows instead of sliding like a stamp.
-      const at = was(track, t - 0.18 * r * p.ranks / 5, [n.x, n.y], t);
+      const later = (0.18 * r * p.ranks) / 5;
+      const at = was(track, t - later, [n.x, n.y], t);
       for (let f = 0; f < p.files; f++) {
         const k = r * p.files + f;
         const loose = (p.loose ?? 0.25) * (1 + 6 * crack);
@@ -666,8 +786,8 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
         // Close up every block carries the sign, so that it cannot scramble; the campaign map keeps one over the army.
         const part: Block["part"] = p.each || !on.map ? [0, 0, 1, 1] : [(p.ranks - 1 - r) / p.ranks, f / p.files, 1 / p.ranks, 1 / p.files];
         // On the campaign map a unit covers whole mountains: it stays nearly level; only a column follows the land.
-        block({ x, y, z: 0, h: hd, pitch: 0.09 * Math.cos(w) * wild }, [size[0]!, size[1]!, tall], n.side, p.mark as MarkSign, part);
-        if (!on.map) acts(n.element === "counter.horse" ? "rider" : "man", k, id, { rank: r, go: Math.min(1, speed / size[0]! / 0.35), war: n.engage ?? 0 });
+        block({ x, y, z: 0, h: hd, pitch: 0.09 * Math.cos(w) * wild, ...seen(n.alpha) }, [size[0]!, size[1]!, tall], n.side, p.mark as MarkSign, part);
+        if (!on.map) acts(n.element === "counter.horse" ? "rider" : "man", k, id, { rank: r, ...walks(dx, order[k]![0], gone(track, Math.max(0, t - later), at)), war: n.engage ?? 0 });
         const b = blocks[blocks.length - 1]!;
         if (!on.map && !p.each) b.front = r === 0 ? 1 : Math.max(column, wall?.spread ?? 0);
         // Its height follows once every block has found its place.
@@ -686,39 +806,45 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
 
   for (const n of m.marks) {
     if (n.alpha <= 0.02) continue;
-    const a = n.alpha;
+    const [a, there] = [n.alpha, seen(n.alpha)];
     of = keyOf(n);
     const track = all.get(keyOf(n));
     const h = ((n.facing - 90) * Math.PI) / 180;
     const id = n.index + n.group.length * 7;
     const old = was(track, t - 0.25, [n.x, n.y], t);
     const speed = Math.hypot(n.x - old[0], n.y - old[1]) / 0.25;
+    walked = gone(track, t, [n.x, n.y]);
     const z = on.height(n.x, n.y);
     const bob = Math.sin(t * 2.1 + id * 1.7);
     const [cx, cy] = [Math.cos(h), -Math.sin(h)];
     if (n.element === "boat") {
       const big = (n.size ?? 1) > 1.2;
-      const s = (big ? CLOSE.large_boat : CLOSE.boat) * u0 * a;
-      const roll = { roll: 0.05 * Math.sin(t * 2.4 + id), pitch: 0.035 * bob };
-      props.push({ kind: "canoe", x: n.x, y: n.y, z: z - 0.02 * s + 0.01 * s * bob, h, s, ...roll });
+      const s = (big ? CLOSE.large_boat : CLOSE.boat) * u0;
+      const roll = { roll: 0.05 * Math.sin(t * 2.4 + id), pitch: 0.035 * bob, ...there };
+      // Boats that men step out of lie at the bank, wherever in the shallows their mark stands.
+      const bank = landings(scene, all).get(of)?.reduce<Pair | null>((p, q) => (p && Math.hypot(p[0] - n.x, p[1] - n.y) < Math.hypot(q[0] - n.x, q[1] - n.y) ? p : q), null);
+      const rest = bank ? 1 - smooth(Math.hypot(bank[0] - n.x, bank[1] - n.y) / (2 * s)) : 0;
+      const [rx, ry] = rest > 0 ? ashoreFrom(on, bank!, s) : [0, 0];
+      const [bx, by] = [n.x + rest * rx, n.y + rest * ry];
+      props.push({ kind: "canoe", x: bx, y: by, z: z - 0.02 * s + 0.01 * s * bob, h, s, ...roll });
       const seats: Pair[] = big ? [[-0.27, 0.09], [-0.27, -0.09], [-0.05, 0.11], [-0.05, -0.11], [0.17, 0.09], [0.17, -0.09]] : [[-0.2, 0], [0.12, 0]];
       const b = (big ? 0.155 : 0.23) * s;
       seats.forEach(([p, q], i) => {
-        block({ x: n.x + p * s * cx + q * s * cy, y: n.y + p * s * cy - q * s * cx, z: z + 0.135 * s + b * 0.45 + 0.012 * s * Math.max(0, Math.sin(t * 3.2 + i * 0.9 + id)), h, ...roll }, [b, b, b * 0.9], n.side, "none");
+        block({ x: bx + p * s * cx + q * s * cy, y: by + p * s * cy - q * s * cx, z: z + 0.135 * s + b * 0.45 + 0.012 * s * Math.max(0, Math.sin(t * 3.2 + i * 0.9 + id)), h, ...roll }, [b, b, b * 0.9], n.side, "none");
         acts("crew", i, id);
       });
-      if (!big) canoes.push({ x: n.x, y: n.y, z, h, s, alpha: a });
-      flat.wakes.push({ x: n.x, y: n.y, z, h, s, raft: false, id, alpha: a });
+      if (!big) canoes.push({ x: bx, y: by, z, h, s, alpha: a });
+      flat.wakes.push({ x: bx, y: by, z, h, s, raft: false, id, alpha: a });
     } else if (n.element === "raft") {
-      const s = CLOSE.raft * u0 * a;
-      props.push({ kind: "raft", x: n.x, y: n.y, z: z + 0.005 * s * bob, h, s, roll: 0.02 * bob });
+      const s = CLOSE.raft * u0;
+      props.push({ kind: "raft", x: n.x, y: n.y, z: z + 0.005 * s * bob, h, s, roll: 0.02 * bob, ...there });
       flat.wakes.push({ x: n.x, y: n.y, z, h, s, raft: true, id, alpha: a });
     } else if (n.element === "ship") {
-      const s = CLOSE.ship * u0 * a * (n.size ?? 1);
-      const roll = { roll: 0.05 * bob, pitch: 0.03 * Math.sin(t * 1.7 + id) };
+      const s = CLOSE.ship * u0 * (n.size ?? 1);
+      const roll = { roll: 0.05 * bob, pitch: 0.03 * Math.sin(t * 1.7 + id), ...there };
       props.push({ kind: "ship", x: n.x, y: n.y, z: z + 0.01 * s * bob, h, s, ...roll });
       // Whose ship it is: the stripe on its sail and the men on deck. Their number says nothing.
-      block({ x: n.x + SAIL.at * s * cx, y: n.y + SAIL.at * s * cy, z: z + (SAIL.up + 0.01 * bob) * s, h, roll: roll.roll, pitch: SAIL.lean + roll.pitch }, [0.05 * s, 0.18 * s, 0.47 * s], n.side, "none");
+      block({ x: n.x + SAIL.at * s * cx, y: n.y + SAIL.at * s * cy, z: z + (SAIL.up + 0.01 * bob) * s, h, roll: roll.roll, pitch: SAIL.lean + roll.pitch, ...there }, [0.05 * s, 0.18 * s, 0.47 * s], n.side, "none");
       for (const [i, q] of [-0.3, -0.16, 0.26].entries()) {
         block({ x: n.x + q * s * cx, y: n.y + q * s * cy, z: z + 0.23 * s, h, ...roll }, [0.1 * s, 0.14 * s, 0.1 * s], n.side, "none");
         acts("crew", i, id);
@@ -727,23 +853,37 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
       if (on.map) flat.dashes.push(...wakeOf((T) => (T === t ? [n.x, n.y] : was(track, T, [n.x, n.y], t)), t, 0.55 * s, 1280 * mpu, a));
     } else if (n.element === "elephant") {
       const e = PIECES["block.elephants"]!.block;
-      const k = (u0 * a * CLOSE.elephant) / e[0]!;
-      const raft = rafts.some((q) => Math.hypot(q.x - n.x, q.y - n.y) < 26 * u0);
-      const swims = !raft && on.shore(n.x, n.y) < 0;
+      const k = (u0 * CLOSE.elephant) / e[0]!;
+      const off = (q: Mark) => Math.hypot(q.x - n.x, q.y - n.y);
+      const under = rafts.reduce<Mark | null>((p, q) => (off(q) < 32 * u0 && (!p || off(q) < off(p)) ? q : p), null);
+      /** How much of it stands on a raft: it steps up and down, it is not lifted at once. */
+      const raft = under ? 1 - smooth((off(under) / u0 - 22) / 10) : 0;
+      // On a raft under way it stands still in its place and goes with it, until it leaves it.
+      let [carried, px, py] = [false, n.x, n.y];
+      if (under) {
+        const [now, then] = [under, was(all.get(keyOf(under)), t - 0.25, [under.x, under.y], t)];
+        const floats = smooth(Math.hypot(now.x - then[0], now.y - then[1]) / 0.25 / u0);
+        const d = off(under);
+        const keep = 1 - floats * (1 - smooth((d / u0 - 8) / 14));
+        carried = keep < 0.5;
+        [px, py] = [under.x + (n.x - under.x) * keep, under.y + (n.y - under.y) * keep];
+      }
+      const swims = raft < 0.5 && on.shore(px, py) < 0;
       const sway = swims ? 0.05 * bob : 0.07 * Math.sin(t * 2.1 + id) * Math.min(1, speed / 8 + 0.25);
-      const mid = z + (raft ? 0.13 * CLOSE.raft * u0 : swims ? (1.2 * bob - 12) * k : 0) + (e[2]! / 2) * k;
-      block({ x: n.x, y: n.y, z: mid, h, roll: sway, pitch: 0.03 * bob }, e.map((q) => q * k), n.side, "tusk");
-      if (m.troops === "men") acts("elephant", 0, id, { go: Math.min(1, speed / 6), walked: 0.55 * e[0]! * k * t });
+      const deep = smooth(-on.shore(px, py) / (10 * u0));
+      const mid = z + raft * 0.13 * CLOSE.raft * u0 + (1 - raft) * deep * (1.2 * bob - 12) * k + (e[2]! / 2) * k;
+      block({ x: px, y: py, z: mid, h, roll: sway, pitch: 0.03 * bob, ...there }, e.map((q) => q * k), n.side, "tusk");
+      if (m.troops === "men") acts("elephant", 0, id, { go: raft > 0.5 && carried ? 0 : Math.min(1, speed / 6) });
       else for (const q of [-6, 6]) {
         const [f, g] = [20 * k, q * k];
-        props.push({ kind: "tusk", x: n.x + f * cx + g * cy, y: n.y + f * cy - g * cx, z: mid - 4 * k, h, s: k, roll: sway });
+        props.push({ kind: "tusk", x: px + f * cx + g * cy, y: py + f * cy - g * cx, z: mid - 4 * k, h, s: k, roll: sway, ...there });
       }
-      if (swims) flat.rings.push({ x: n.x, y: n.y, z, r: 20 * k, id, alpha: a });
+      if (swims) flat.rings.push({ x: px, y: py, z, r: 20 * k, id, alpha: a });
     } else if (n.element === "horse") {
       const e = PIECES["block.horse"]!.block;
-      const k = (u0 * a * CLOSE.swimming_horse) / e[0]!;
-      block({ x: n.x, y: n.y, z: z + (bob - 3.4) * k, h, pitch: 0.1 * Math.sin(t * 2.8 + id) }, e.map((q) => q * k), n.side, "slash");
-      acts("horse", 0, id, { go: 0.5 });
+      const k = (u0 * CLOSE.swimming_horse) / e[0]!;
+      block({ x: n.x, y: n.y, z: z + (bob - 3.4) * k, h, pitch: 0.1 * Math.sin(t * 2.8 + id), ...there }, e.map((q) => q * k), n.side, "slash");
+      acts("horse", 0, id, on.shore(n.x, n.y) < 0 ? { go: 0.5, walked: 0.35 * e[0]! * k * t } : { go: Math.min(1, speed / 6) });
       flat.rings.push({ x: n.x, y: n.y, z, r: 15 * k, id, alpha: a });
       horses.push({ x: n.x, y: n.y, z, alpha: a });
     } else if (n.element === "counter.hero") {
@@ -774,7 +914,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
         const tall = man * { armed: 1, man: 0.97, woman: 0.9, child: 0.62 }[q.kind];
         const [L, high] = [0.42 * tall, 0.78 * tall];
         block({ x: q.x, y: q.y, z: on.height(q.x, q.y) + q.up + high / 2 + 0.06 * tall * q.go * Math.max(0, Math.sin(7 * t + 6 * H(q.id, id))), h: q.h }, [L * q.shown, L * q.shown, high * q.shown], n.side, "none");
-        acts("man", q.id, id, { tall, up: q.up, shown: q.shown, go: q.go, war: q.war, walked: 0.9 * tall * t, ...(q.kind === "armed" ? {} : { folk: q.kind }) });
+        acts("man", q.id, id, { tall, up: q.up, shown: q.shown, go: q.go, war: q.war, ...(q.kind === "armed" ? {} : { folk: q.kind }) });
       }
     } else {
       /** The army on the march is a column; it draws out and closes up again over some seconds, never at once. */
@@ -801,16 +941,15 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
           for (const w of list) {
             if (w.id < 0) {
               const e = PIECES["block.elephants"]!.block;
-              const k = (style.campaign.count.share * 2.3 * wide * w.shown) / e[0]!;
+              const k = (style.campaign.count.share * 2.3 * wide) / e[0]!;
               const mid = on.height(w.x, w.y) + (e[2]! / 2) * k;
               block({ x: w.x, y: w.y, z: mid, h: w.h }, e.map((q) => q * k), n.side, "tusk");
-              acts("elephant", 0, id, { shown: w.shown, go: w.go, walked: 0.55 * e[0]! * k * t });
+              acts("elephant", 0, id, { shown: w.shown, go: w.go, walked: w.walked });
               continue;
             }
             const L = c.gap * wide;
             block({ x: w.x, y: w.y, z: on.height(w.x, w.y) + tall / 2, h: w.h }, [L, L, tall], n.side, w.horse ? "slash" : "none");
-            // At his size steps in true to his speed would be a blur: he walks at a steady beat.
-            acts(w.pack ? "horse" : w.horse ? "rider" : "man", w.id, id, { shown: w.shown, go: w.go, walked: tall * t, tall: w.horse ? 1.25 * tall : tall });
+            acts(w.pack ? "horse" : w.horse ? "rider" : "man", w.id, id, { shown: w.shown, go: w.go, walked: w.walked, tall: w.horse ? 1.25 * tall : tall });
             if (w.low) blocks[blocks.length - 1]!.fallen = w.low;
           }
           // Woods keep clear of some of them; of all of them would cost a second a picture.
@@ -833,7 +972,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
       const long = (on.map ? style.campaign.column.larger : 1) * (Math.ceil((p.ranks * p.files) / 2) + 1) * p.gap[0]! * CLOSE.unit * u0;
       const way = behind(track, t, [n.x, n.y], Math.max(long, 40 * mpu), FORM.moved + FORM.over + 1);
       const hd = headingOf(track, t, on, h);
-      unit(n, id, hd, speed, columnAt(t, [n.x, n.y]), way);
+      unit(n, id, hd, speed, columnAt(t, [n.x, n.y]), way, columnAt(t - 0.25, old));
     }
   }
   // The wake lies under the ships that follow in it; it is ink over the picture, so it is left out there.
@@ -846,7 +985,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
   const pale = style.campaign.trodden;
   const b = style.campaign.count.share * 1280 * mpu;
   blocks.push(...counted.map((q): Block => ({ ...q, z: q.z - q.H / 2 + (pale.size[1]! * b) / 2, L: q.L + (pale.size[0]! - 1) * b, W: q.W + (pale.size[0]! - 1) * b, H: pale.size[1]! * b, side: "trodden", mark: "none", part: [0, 0, 1, 1] })));
-  if (!bodies) blocks.push(...battleBlocks(scene, on, t, m.troops));
+  if (what !== "marks") blocks.push(...fighting(scene, on, t, m.troops));
   standKits(camps, m.effects, { H, t, mpu, size: sizeAt(mpu), unit: CLOSE.unit, height: on.height, shore: on.shore, soldiers: (group, T) => soldiersAt(scene, bare, group, T, v), chosen: (group, T) => soldiersAt(scene, bare, group, T, cameraAt(scene, T)) });
   for (const q of horses) {
     // A swimming horse is led by a line from the nearest canoe (docs/features/storyboard-and-elements/formats.md, element "horse").
@@ -857,7 +996,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
   }
   const night = Math.min(1, Math.max(0, ...m.moods.filter((q) => q.mood === "night").map((q) => q.strength)));
   // Dust and trodden ground belong to a scene that shows its troops alive, also in the seconds it draws them as blocks.
-  const alive = !on.map && !bodies && (m.troops !== "blocks" || scene.file.troops.some((k) => k.look !== "blocks"));
+  const alive = !on.map && what === "all" && (m.troops !== "blocks" || scene.file.troops.some((k) => k.look !== "blocks"));
   for (const l of on.map ? m.leaders ?? [] : []) {
     const side = leaderWide(l.large) * 1280 * mpu;
     leaders.push({ ...l, z: bannerFoot(on, l.x, l.y, side), side });

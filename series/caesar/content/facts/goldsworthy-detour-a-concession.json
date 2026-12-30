@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy thinks the detour through open country may show that Caesar found a little of his men’s criticism justified after all",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p227"
+    }
+  ],
+  "status": "compared",
+  "hook": "After the speech Caesar changes his route",
+  "compared": {
+    "hash": "f3e0b7c3bfbdc19a1cf0ecc24a72046d89a81d2517dd0b76dd161f66e51a6a49"
+  }
+}
