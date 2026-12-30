@@ -20,6 +20,7 @@ import { nearFights, paceProblems, paceSpans } from "../scene/pace-check.ts";
 import { marchProblems } from "../scene/intents.ts";
 import { loadScene } from "../scene/command.ts";
 import { place, type Pos, type SceneFile, timeOf } from "../scene/model.ts";
+import { TROOP_LOOK } from "../scene/settings.ts";
 import { releaseProblems } from "../scene/release.ts";
 import { soundProblems } from "../sound/catalogue.ts";
 import { noteFileProblems } from "../studio/notes.ts";
@@ -624,6 +625,12 @@ export function checkProject(root: string, only?: string[]): Issue[] {
   if (!wanted || wanted.some((w) => /^content\/notes\//.test(w))) out.push(...noteFileProblems(p.root));
   // Hand edits keep their evidence (#254): a locked thing says what backs it.
   if (!wanted || wanted.some((w) => /^content\/scenes\//.test(w))) each<SceneFile>("scenes", (id, f) => handEditProblems(f).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));
+  // The series says how its troops look (#899); a scene that says otherwise is a trial, and must not slip into a film.
+  if (!wanted || wanted.some((w) => /^(content\/scenes\/|data\/series\.json)/.test(w)))
+    each<SceneFile>("scenes", (id, f) => {
+      const other = [...new Set((f.troops ?? []).map((k) => k.look).filter((l) => l !== TROOP_LOOK))];
+      return other.length ? [{ level: "warning", where: `scenes/${id}`, text: `shows its troops as ${other.join(", ")}, its series as ${TROOP_LOOK} ("troops" in data/series.json): take the line out before it goes into a film` }] : [];
+    });
   // The signs of one film are in one style (#616).
   if (!wanted || wanted.some((w) => /^content\/scenes\//.test(w))) {
     const styles = new Map<string, Map<string, string>>();

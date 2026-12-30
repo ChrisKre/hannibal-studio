@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Hannibal live</title>
+<meta name="claude:search" content="A live view of Hannibal's army crossing the Alps in real time over eighteen days, on measured terrain. It shows where the army is at this minute, with day and night, camp fires, snow and a time line. A prototype for a slow-television live stream.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Titel;src:url(Almendra-Bold.ttf)}@font-face{font-family:Hand;src:url(Fondamento.ttf)}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#07090d;color:#f3e5c4;font:17px/1.4 Hand,Georgia,serif;overflow:hidden;color-scheme:dark}
+canvas{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+.card{position:fixed;background:linear-gradient(#f3e5c4,#ddcba2);color:#26170d;padding:14px 22px;box-shadow:0 5px 18px #000a;outline:2px solid #963c26;outline-offset:-6px;max-width:min(440px,calc(100vw - 32px))}
+.card b{font:700 29px/1.1 Titel,Georgia,serif;display:block}.card p{margin:4px 0 0}.card small{color:#6b4a28;font-size:15px}
+#now{left:16px;top:16px}#next{right:16px;top:16px;text-align:right;max-width:300px}
+#live{display:inline-block;width:11px;height:11px;border-radius:50%;background:#c22d16;margin-right:9px;vertical-align:3px;animation:p 2s infinite}@keyframes p{50%{opacity:.25}}
+#bar{position:fixed;left:0;right:0;bottom:0;padding:30px 20px 14px;background:linear-gradient(#0000,#05070bdd)}
+#line{position:relative}input{width:100%;height:32px;margin:0;accent-color:#d6a440;display:block}
+#ticks{position:relative;height:22px;font-size:14px;color:#d9c79c}#ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+#row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}button{font:17px Hand,serif;color:#f3e5c4;background:#1b1712;border:1px solid #7d6234;min-height:40px;padding:4px 16px;cursor:pointer}button[aria-pressed=true]{background:#d6a440;color:#201305}
+#row small{margin-left:auto;font:13px/1.3 system-ui;color:#cfc4a8;max-width:560px}
+#wait{position:fixed;inset:0;display:grid;place-items:center;font-size:22px;background:#07090d;transition:opacity 1s;pointer-events:none}
+@media(max-width:760px){#next,#row small{display:none}.card b{font-size:23px}#now{right:16px}#ticks span:nth-child(even){display:none}}
+</style></head><body><canvas id="c"></canvas>
+<div class="card" id="now"><b><i id="live"></i><span id="day"></span></b><p id="what"></p><small id="src"></small></div>
+<div class="card" id="next"><small id="in"></small><p id="then"></p></div>
+<div id="bar"><div id="line"><input id="t" type="range" min="0" max="18" step="0.0005" aria-label="Zeit"><div id="ticks"></div></div>
+<div id="row"><button id="jetzt" aria-pressed="true">Jetzt</button><button id="s60" aria-pressed="false">1 Minute je Sekunde</button><button id="s3600" aria-pressed="false">1 Stunde je Sekunde</button><button id="cut">Andere Kamera</button>
+<small>Prototyp. Weg über den Col Clapier und Verteilung der Tage: unsere Annahme. Polybios nennt 15 Tage, seine Etappen ergeben 18. Ein Block steht für 20 Mann, die 37 Elefanten stehen einzeln da. Gelände: Terrain Tiles.</small></div></div>
+<div id="wait">Das Gelände wird geladen …</div>
+<script type="module">
+import * as T from 'https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.min.js';
+const $=i=>document.getElementById(i),mix=(a,b,u)=>a+(b-a)*u,cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),sm=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)};
+const hash=n=>{const x=Math.sin(n*127.1+11.7)*43758.5453;return x-Math.floor(x)};
+/* What happens: day (1 = the first), the sentence, where it stands */
+const E=[[1,'Der Weg hinauf beginnt. Auf den Höhen warten die Allobroger.','Polybios 3,50'],[2.25,'Das Heer lagert. Späher melden, dass die Feinde nachts ihre Posten verlassen.','Polybios 3,50'],[2.8,'Im Lager brennen die Feuer. Hannibal steigt mit ausgewählten Männern zu den leeren Posten hinauf.','Polybios 3,50'],[3.3,'Auf dem schmalen Pfad greifen die Allobroger an. Pferde und Lasttiere stürzen ab.','Polybios 3,51'],[3.66,'Hannibal nimmt die Stadt, aus der die Angreifer kamen.','Polybios 3,51'],[4.0,'Ein Tag Ruhe an der eroberten Stadt.','Polybios 3,52'],[5.25,'Der Zug steigt weiter, und niemand greift an.','Polybios 3,52'],[6.4,'Fremde kommen mit Zweigen und Kränzen und bieten Freundschaft an. Hannibal traut ihnen nicht.','Polybios 3,52'],[7,'Die neuen Freunde führen das Heer. Es ist der letzte ruhige Tag vor dem Überfall.','Polybios 3,52'],[8.35,'Überfall in der Schlucht. Von den Hängen rollen Felsen auf den Zug.','Polybios 3,53'],[8.72,'Die Nacht am weißen Felsen. Hannibal ist von seinen Reitern und Lasttieren abgeschnitten.','Polybios 3,53'],[9.3,'Das Heer ist wieder vereint und steigt zur Passhöhe.','Polybios 3,53'],[9.72,'Die Passhöhe. Zwei Tage Rast, und Nachzügler holen auf.','Polybios 3,53'],[11.4,'Auf den Höhen sammelt sich Schnee. Hannibal zeigt seinen Männern Italien.','Polybios 3,54'],[12.27,'Der Abstieg beginnt. Unter dem neuen Schnee liegt der alte.','Polybios 3,54 und 55'],[12.5,'Der Weg ist weg. Ein Erdrutsch hat den Hang mitgerissen.','Polybios 3,54'],[13.27,'Die Soldaten bauen den Pfad neu. An einem Tag wird er breit genug für Pferde und Lasttiere.','Polybios 3,55'],[14,'Für die Elefanten ist der Pfad noch zu schmal. Die Numider arbeiten in Schichten weiter.','Polybios 3,55'],[16.27,'Auch die Elefanten sind hinüber. Drei Tage noch bis zur Ebene.','Polybios 3,55 und 56'],[18.66,'Italien. 20.000 Mann zu Fuß und höchstens 6.000 Reiter sind übrig.','Polybios 3,56']];
+const TICK=[[1,'Aufbruch'],[3.3,'Erster Kampf'],[6.4,'Die Zweige'],[8.4,'Überfall'],[9.7,'Passhöhe'],[12.5,'Weg weg'],[16.3,'Elefanten frei'],[18.6,'Italien']];
+$('ticks').innerHTML=TICK.map(([d,n])=>`<span style="left:${cl((d-1)/18*100,3,97)}%">${n}</span>`).join('');
+/* the clock: 24 December 2026 at midnight was the first day; after 18 days it begins again */
+const EPOCH=new Date(2026,11,24).getTime(),real=()=>((Date.now()-EPOCH)/864e5%18+18)%18+1;
+let day=real(),mode='jetzt',hold=null;const FIX=new URLSearchParams(location.search).get('t');if(FIX){day=+FIX;mode='halt'}
+const W=await (await fetch('way.json')).json(),bmp=await createImageBitmap(await (await fetch('height.png')).blob(),{colorSpaceConversion:'none',premultiplyAlpha:'none'});
+const {cell:C,nx:NX,ny:NY,way,at}=W,Hh=new Float32Array(NX*NY);
+{const o=new OffscreenCanvas(NX,NY),x=o.getContext('2d',{willReadFrequently:true});x.drawImage(bmp,0,0);const d=x.getImageData(0,0,NX,NY).data;for(let i=0;i<NX*NY;i++)Hh[i]=(d[i*4]*256+d[i*4+1])/8}
+const hAt=(x,z)=>{let a=cl(x/C+NX/2-.5,0,NX-1.01),b=cl(z/C+NY/2-.5,0,NY-1.01),i=a|0,j=b|0,u=a-i,v=b-j,k=j*NX+i;return mix(mix(Hh[k],Hh[k+1],u),mix(Hh[k+NX],Hh[k+NX+1],u),v)};
+const half=new Uint16Array(NX*NY),nor=new Uint8Array(NX*NY*4);
+for(let j=0;j<NY;j++)for(let i=0;i<NX;i++){const k=j*NX+i;half[k]=T.DataUtils.toHalfFloat(Hh[k]/1000);const gx=(Hh[j*NX+Math.min(i+1,NX-1)]-Hh[j*NX+Math.max(i-1,0)])/(2*C),gz=(Hh[Math.min(j+1,NY-1)*NX+i]-Hh[Math.max(j-1,0)*NX+i])/(2*C),q=1/Math.hypot(gx,gz,1);nor[k*4]=(-gx*q*.5+.5)*255;nor[k*4+1]=(-gz*q*.5+.5)*255;nor[k*4+2]=q*255;nor[k*4+3]=255}
+const tex=(d,f,t,m)=>{const x=new T.DataTexture(d,NX,NY,f,t);x.magFilter=T.LinearFilter;x.minFilter=m?T.LinearMipmapLinearFilter:T.LinearFilter;x.generateMipmaps=!!m;x.needsUpdate=true;return x};
+const tH=tex(half,T.RedFormat,T.HalfFloatType),tN=tex(nor,T.RGBAFormat,T.UnsignedByteType,true);
+const R=new T.WebGLRenderer({canvas:$('c'),antialias:true,preserveDrawingBuffer:!!FIX});R.outputColorSpace=T.LinearSRGBColorSpace;tN.anisotropy=8;
+const S=new T.Scene(),cam=new T.PerspectiveCamera(32,1,20,140000);
+const U={tH:{value:tH},tN:{value:tN},size:{value:new T.Vector2(NX*C,NY*C)},sun:{value:new T.Vector3(0,1,0)},sunC:{value:new T.Color()},amb:{value:new T.Color()},skyC:{value:new T.Color()},hor:{value:new T.Color()},snow:{value:2350},fire:{value:Array.from({length:24},()=>new T.Vector4(0,0,0,0))},time:{value:0},mist:{value:0},ctr:{value:new T.Vector3()}};
+const COMMON=`uniform sampler2D tH,tN;uniform vec2 size;uniform vec3 sun,sunC,amb,skyC,hor;uniform float snow,time,mist;uniform vec4 fire[24];
+float H(vec2 p){return texture2D(tH,p/size+.5).r*1000.;}
+float h1(vec2 p){p=fract(p*vec2(.1031,.1030));p+=dot(p,p.yx+33.33);return fract((p.x+p.y)*p.x);}
+float ns(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h1(i),h1(i+vec2(1,0)),f.x),mix(h1(i+vec2(0,1)),h1(i+vec2(1,1)),f.x),f.y);}
+float fb(vec2 p){return ns(p)*.5+ns(p*2.03+7.)*.27+ns(p*4.1+3.)*.15+ns(p*8.3+1.)*.08;}
+float shade(vec3 p){if(sun.y<.0)return 0.;float s=1.,t=70.;for(int i=0;i<22;i++){vec3 q=p+sun*t;float d=q.y-H(q.xz);s=min(s,.5+14.*d/t);if(s<0.)return 0.;t*=1.24;if(q.y>4100.)break;}return smoothstep(0.,1.,s);}
+vec3 fires(vec3 p,vec3 n){vec3 c=vec3(0);for(int i=0;i<24;i++){vec3 d=fire[i].xyz+vec3(0,14,0)-p;float r=length(d);c+=fire[i].w*max(dot(n,d/r)*.6+.4,0.)/(1.+r*r/520.);}return c*vec3(1.5,.52,.12);}
+vec3 air(vec3 c,vec3 p){float d=distance(p,cameraPosition);vec3 v=(p-cameraPosition)/d;float a=1.-exp(-d*.000017);float g=mist*exp(-max(p.y-900.,0.)/420.)*(1.-exp(-d*.00010));vec3 h=mix(skyC,hor,.45+.55*pow(max(dot(v,sun),0.),3.));return mix(c,h,clamp(a+g*(1.-a),0.,1.));}
+vec3 tone(vec3 c){c=1.-exp(-c*1.75);c=pow(c,vec3(1./2.05));float g=dot(c,vec3(.3,.6,.1));c=mix(vec3(g),c,1.22);c=c*c*(3.-2.*c)*.45+c*.55;vec2 u=gl_FragCoord.xy/VIEW-.5;return c*(1.-.75*dot(u,u));}`;
+/* ground */
+const N=900,gp=new Float32Array(N*N*3),gi=[];for(let j=0;j<N;j++)for(let i=0;i<N;i++){const f=u=>Math.sign(u)*(Math.abs(u)*3500+Math.abs(u)**4*52000);gp.set([f(i/(N-1)*2-1),0,f(j/(N-1)*2-1)],(j*N+i)*3)}
+for(let j=0;j<N-1;j++)for(let i=0;i<N-1;i++){const a=j*N+i;gi.push(a,a+N,a+1,a+1,a+N,a+N+1)}
+const gg=new T.BufferGeometry();gg.setAttribute('position',new T.BufferAttribute(gp,3));gg.setIndex(gi);
+const VIEW={value:new T.Vector2()};U.VIEW=VIEW;const FR=c=>'uniform vec2 VIEW;'+COMMON+c;
+const ground=new T.Mesh(gg,new T.ShaderMaterial({uniforms:U,vertexShader:`uniform sampler2D tH;uniform vec2 size;uniform vec3 ctr;varying vec3 p;void main(){p=position+vec3(ctr.x,0,ctr.z);vec2 q=clamp(p.xz,-size*.499,size*.499);p.xz=q;p.y=texture2D(tH,q/size+.5).r*1000.;gl_Position=projectionMatrix*viewMatrix*vec4(p,1.);}`,
+fragmentShader:FR(`varying vec3 p;void main(){vec3 t=texture2D(tN,p.xz/size+.5).xyz;vec3 n=normalize(vec3((t.x-.5)*2.,max(t.z,.05),(t.y-.5)*2.));float near=1.-smoothstep(1500.,9000.,distance(p,cameraPosition));
+float a=fb(p.xz/95.),b=fb(p.xz/420.+9.),c=fb(p.xz/16.);vec2 e=vec2(9,0);float st=1.-n.y;float k=(.10+.9*smoothstep(.08,.4,st))*(.35+.65*near);
+vec3 m=normalize(n+k*1.15*vec3(fb(p.xz/60.+.12)-fb((p.xz+e.xy)/60.+.12),0,fb(p.xz/60.+.12)-fb((p.xz+e.yx)/60.+.12))*6.);
+vec3 grass=mix(vec3(.080,.095,.036),vec3(.165,.128,.062),b)*(.7+.6*a);vec3 high=mix(vec3(.17,.145,.085),vec3(.23,.20,.14),a);grass=mix(grass,high,smoothstep(1500.,2100.,p.y+b*300.));
+float wd=smoothstep(.42,.52,b+.12*smoothstep(.02,.18,st))*(1.-smoothstep(1850.,2080.,p.y+a*160.))*smoothstep(-.02,.03,.52-st);grass=mix(grass,vec3(.030,.048,.022)*(.6+.8*c),wd*.92);
+vec3 rock=mix(vec3(.13,.12,.115),vec3(.29,.27,.25),fb(vec2(p.y/22.+a*3.,(p.x+p.z)/170.)))*(.75+.5*c);
+vec3 col=mix(grass,rock,smoothstep(.17,.36,st+(a-.5)*.14+smoothstep(2000.,3000.,p.y)*.12));
+float s=smoothstep(-90.,110.,p.y-snow+(b-.5)*520.+(a-.5)*160.)*smoothstep(.62,.30,st+(c-.5)*.16);col=mix(col,vec3(.72,.77,.86),s);
+float sh=shade(p+n*8.),l=max(dot(m,sun),0.)*sh;float ao=.55+.45*smoothstep(-160.,160.,p.y-textureLod(tH,p.xz/size+.5,0.).r*0.-(H(p.xz+vec2(700,0))+H(p.xz-vec2(700,0))+H(p.xz+vec2(0,700))+H(p.xz-vec2(0,700)))*.25);
+vec3 o=col*(l*sunC*3.1+amb*ao*(.45+.55*m.y)+fires(p,m));gl_FragColor=vec4(tone(air(o,p)),1.);}`)}));ground.frustumCulled=false;S.add(ground);
+/* sky */
+const sky=new T.Mesh(new T.SphereGeometry(100000,32,20),new T.ShaderMaterial({uniforms:U,side:T.BackSide,depthWrite:false,vertexShader:`varying vec3 d;void main(){d=normalize(position);vec4 q=projectionMatrix*mat4(mat3(viewMatrix))*vec4(position,1.);gl_Position=q.xyww;}`,fragmentShader:FR(`varying vec3 d;void main(){vec3 v=normalize(d);float g=max(dot(v,sun),0.);vec3 c=mix(mix(skyC,hor,.45+.55*pow(g,3.)),skyC*.62,smoothstep(0.,.45,v.y));c+=sunC*(pow(g,900.)*6.+pow(g,24.)*.16);
+float night=smoothstep(.02,-.12,sun.y);vec2 q=vec2(atan(v.x,v.z)*260.,v.y*300.);float r=h1(floor(q));vec2 f=fract(q)-.5;c+=night*step(.982,r)*smoothstep(.22,.0,length(f))*(r-.98)*42.*smoothstep(.02,.25,v.y);gl_FragColor=vec4(tone(c),1.);}`)}));sky.frustumCulled=false;sky.renderOrder=-1;S.add(sky);
+/* everything that stands on the ground: one simple lit material */
+const obj=(geo,n,edge)=>{const m=new T.InstancedMesh(geo,new T.ShaderMaterial({uniforms:U,vertexShader:`attribute vec3 tint;uniform vec3 ctr;varying vec3 n,p,c,o;void main(){o=(instanceMatrix*vec4(0,0,0,1)).xyz;p=(instanceMatrix*vec4(position,1.)).xyz;${edge?'p=mix(o,p,1.-smoothstep(1150.,1750.,distance(o.xz,ctr.xz)));':''}n=normalize(mat3(instanceMatrix)*normal);c=tint*(.55+.45*smoothstep(0.,9.,position.y));gl_Position=projectionMatrix*viewMatrix*vec4(p,1.);}`,fragmentShader:FR(`varying vec3 n,p,c,o;void main(){vec3 m=normalize(n);float sh=shade(vec3(o.x,H(o.xz)+12.,o.z));gl_FragColor=vec4(tone(air(c*(max(dot(m,sun),0.)*sh*sunC*3.1+amb*(.6+.4*m.y)+fires(p,m)*1.2),p)),1.);}`)}),n);m.frustumCulled=false;geo.setAttribute('tint',new T.InstancedBufferAttribute(new Float32Array(n*3),3));S.add(m);return m};
+const box=(w,h,d,x=0,y=0,z=0)=>new T.BoxGeometry(w,h,d).translate(x,y+h/2,z).toNonIndexed();
+const join=a=>{const g=new T.BufferGeometry();for(const k of['position','normal'])g.setAttribute(k,new T.BufferAttribute(Float32Array.from(a.flatMap(b=>[...b.attributes[k].array])),3));return g};
+const NM=2300,NEL=37,NT=420,NTR=26000;
+const men=obj(join([box(6,6.5,4.5),box(2.8,2.6,2.8,0,6.5)]),NM),ele=obj(join([box(8,8,14,0,5),box(5.6,6.4,5,0,7,8.6),box(1.7,8,1.7,0,1.4,11.6),box(2.2,5,2.2,-2.6,0,-5),box(2.2,5,2.2,2.6,0,-5),box(2.2,5,2.2,-2.6,0,5),box(2.2,5,2.2,2.6,0,5),box(1,2.4,3.4,2.2,6,12),box(1,2.4,3.4,-2.2,6,12),box(5,4.4,5,0,13,-1)]),NEL),
+tents=obj(new T.ConeGeometry(8,8,4,1).translate(0,4,0).toNonIndexed(),NT),trees=obj(join([[6.4,11,2],[4.9,10,8],[3.2,9,14]].map(([r,h,y])=>new T.ConeGeometry(r,h,6,1,true).translate(0,y+h/2,0).toNonIndexed())),NTR,true);
+const tint=(m,i,r,g,b)=>m.geometry.attributes.tint.setXYZ(i,r,g,b);
+for(let i=0;i<NM;i++){const k=hash(i),pack=i%23<5&&i>900;pack?tint(men,i,.20+.05*k,.13,.075):i%3==1?tint(men,i,.36,.29,.17):tint(men,i,.085+.04*k,.20+.05*k,.075)}
+for(let i=0;i<NEL;i++)tint(ele,i,.15,.138,.128);for(let i=0;i<NT;i++){const k=hash(i+5)*.1;tint(tents,i,.27+k,.215+k,.135+k)}for(let i=0;i<NTR;i++){const k=hash(i*3.3);hash(i*9.1)<.07?tint(trees,i,.17+.05*k,.105,.022):tint(trees,i,.022+.022*k,.042+.026*k,.018)}
+/* where the head of the army stands: day by day, in km of the way */
+const L=at.pass_/1000,SU=at.susa/1000,PL=at.plain/1000,b0=.16;
+const CAMP=[0,.10,.10,b0+.05,b0+.05,.38,.55,.70,.88,1,1,1].map(u=>u*L);CAMP.push(L+(SU-L)*.30,L+(SU-L)*.30,L+(SU-L)*.30,L+(SU-L)*.30,SU+2,SU+(PL-SU)*.55,PL-1);   /* CAMP[d] = evening of day d */
+const LEN=8.4,on=s=>{s=cl(s*1000/W.step,0,way.length-1.001);const i=s|0,u=s-i,a=way[i],b=way[i+1];return[mix(a[0],b[0],u),-mix(a[1],b[1],u),Math.atan2(b[0]-a[0],-(b[1]-a[1]))]};
+function campSpot(d){const k=CAMP[d];let best=null;for(let q=-4;q<=4;q++){const p=on(k+q*.12),e=p[2]+Math.PI/2;for(const o of[-260,-130,0,130,260]){const x=p[0]+Math.sin(e)*o,z=p[1]+Math.cos(e)*o;let s=0;for(const[a,b]of[[160,0],[-160,0],[0,160],[0,-160]])s=Math.max(s,Math.abs(hAt(x+a,z+b)-hAt(x,z)));s+=Math.abs(o)*.03;if(!best||s<best[0])best=[s,x,z]}}return best}
+const SPOT=CAMP.map((_,d)=>campSpot(d)),disc=(i,n,r)=>{const a=i*2.39996,q=r*Math.sqrt((i+.5)/n);return[Math.cos(a)*q,Math.sin(a)*q]};
+const blob=(i,n,r)=>{const a=i*2.39996+hash(i)*1.3,q=r*Math.sqrt((i+.5)/n)*(.82+.3*Math.sin(a*2+1)*.5+.25*hash(i+9));return[Math.cos(a)*q,Math.sin(a)*q*.8]};
+function place(off,d){                       /* off: km behind the head. returns x, z, heading, 1 = in camp */
+  const D=cl(Math.floor(d),1,18),h=d-D,a=CAMP[D-1],b=CAMP[D];if(b-a<.05)return[...on(b),1,D];
+  const t0=.28,t1=.69,v=(b-a+LEN)/(t1-t0),s=v*(h-t0)-off;if(s<=0)return[...on(a),1,D-1];if(s>=b-a)return[...on(b),1,D];return[...on(a+s),0,D]}
+const M4=new T.Matrix4(),Q=new T.Quaternion(),UP=new T.Vector3(0,1,0),V=new T.Vector3(),SC=new T.Vector3();
+const put=(m,i,x,z,a,s=1,sy=s)=>{Q.setFromAxisAngle(UP,a);M4.compose(V.set(x,hAt(x,z)-.6,z),Q,SC.set(s,sy,s));m.setMatrixAt(i,M4)};
+let campDay=-1;
+function army(d){
+  let D1=Math.floor(cl(d,1,18.999)),shown=(d-D1)<.5?D1-1:D1;
+  for(let i=0;i<NM+NEL;i++){const el=i>=NM,j=el?i-NM:i,row=el?760+j*.55:Math.floor(i/3)+(i>1500?18:0),off=el?LEN*.44+j*.036:row*LEN/790,p=place(off,d);let x,z,a=p[2];
+    if(p[3]){const[u,w]=el?[(j%8)*30-105,300+(j>>3)*30]:i%5<3?[0,0]:blob(i,NM,330);x=SPOT[p[4]][1]+u;z=SPOT[p[4]][2]+w;a=hash(i)*6.28}
+    else{const o=el?(hash(j)-.5)*6:((i%3)-1)*9+(hash(i+3)-.5)*4;x=p[0]+Math.cos(a)*o;z=p[1]-Math.sin(a)*o;}
+    el?put(ele,j,x,z,a):put(men,i,x,z,a,p[3]?(i%5<3?.001:.8):1,p[3]?(i%5<3?.001:.8):1+.05*Math.sin(d*86400*4+i))}
+  men.instanceMatrix.needsUpdate=ele.instanceMatrix.needsUpdate=true;
+  if(shown!==campDay){campDay=shown;const c=SPOT[shown];for(let i=0;i<NT;i++){const[u,w]=blob(i,NT,340);put(tents,i,c[1]+u,c[2]+w,hash(i)*3)}tents.instanceMatrix.needsUpdate=true;for(let i=0;i<24;i++){const[u,w]=blob(i*7+3,170,330);fires[i]=[c[1]+u+12,c[2]+w+9]}}
+}
+const fires=[];
+/* woods near the point of interest, the same mask as on the ground */
+let tc=[1e9,0],cap=NTR,ratio=1.5;const frac=x=>x-Math.floor(x),h1=(x,y)=>{x=frac(x*.1031);y=frac(y*.1030);const q=x*(y+33.33)+y*(x+33.33);x+=q;y+=q;return frac((x+y)*x)},ns=(x,y)=>{const i=Math.floor(x),j=Math.floor(y);let u=x-i,v=y-j;u=u*u*(3-2*u);v=v*v*(3-2*v);return mix(mix(h1(i,j),h1(i+1,j),u),mix(h1(i,j+1),h1(i+1,j+1),u),v)},fb=(x,y)=>ns(x,y)*.5+ns(x*2.03+7,y*2.03+7)*.27+ns(x*4.1+3,y*4.1+3)*.15+ns(x*8.3+1,y*8.3+1)*.08;
+function woods(x0,z0){if(Math.hypot(x0-tc[0],z0-tc[1])<(mode==='s3600'?1100:500))return;tc=[x0,z0];let n=0;const g=17,r=165;x0=Math.round(x0/g);z0=Math.round(z0/g);
+  const near=way.filter(w=>Math.hypot(w[0]-x0*g,-w[1]-z0*g)<3500);
+  for(let q=0;q<=r&&n<NTR;q++)for(let i=-q;i<=q;i++)for(let j=-q;j<=q;j+=(Math.abs(i)==q?1:2*q||1)){if(n>=NTR)break;const a=x0+i,b=z0+j,k=hash(a*7.13+b*91.7),x=(a+hash(a+b*3.1))*g,z=(b+hash(a*2.7+b))*g,y=hAt(x,z);if(y>2020)continue;const s=Math.hypot(hAt(x+40,z)-y,hAt(x,z+40)-y)/40,st=1-1/Math.hypot(1,s);if(st>.46||fb(x/420+9,z/420+9)+.12*sm(.02,.18,st)<.455+.08*k)continue;
+    if(near.some(w=>Math.abs(w[0]-x)<55&&Math.abs(-w[1]-z)<55)||SPOT.some(c=>Math.hypot(c[1]-x,c[2]-z)<360))continue;put(trees,n++,x,z,k*6,.62+.5*k,.5+.6*hash(k*99))}
+  trees.count=Math.min(n,cap);trees.instanceMatrix.needsUpdate=true}
+/* flames and falling snow */
+const fl=new T.Points(new T.BufferGeometry().setAttribute('position',new T.BufferAttribute(new Float32Array(72),3)),new T.ShaderMaterial({uniforms:{...U,k:{value:0}},transparent:true,depthWrite:false,blending:T.AdditiveBlending,vertexShader:`uniform vec2 VIEW;void main(){vec4 q=viewMatrix*vec4(position,1.);gl_Position=projectionMatrix*q;gl_PointSize=VIEW.y*110./-q.z;}`,fragmentShader:`uniform float k;void main(){float r=length(gl_PointCoord-.5)*2.;gl_FragColor=vec4(vec3(1.,.55,.18)*(exp(-r*r*70.)*1.6+exp(-r*4.5)*.45)*(1.-r)*k,1.);}`}));fl.frustumCulled=false;S.add(fl);
+const NS=5000,sp=new Float32Array(NS*3).map((_,i)=>hash(i*1.7));const sn=new T.Points(new T.BufferGeometry().setAttribute('position',new T.BufferAttribute(sp,3)),new T.ShaderMaterial({uniforms:{...U,k:{value:0},cp:{value:new T.Vector3()}},transparent:true,depthWrite:false,vertexShader:`uniform float time;uniform vec3 cp;uniform vec2 VIEW;varying float f;void main(){vec3 b=vec3(700.);vec3 q=mod(position*b+vec3(time*9.,-time*22.,time*5.)-cp,b)-b*.5;vec4 v=viewMatrix*vec4(cp+q,1.);gl_Position=projectionMatrix*v;f=smoothstep(700.,60.,-v.z)*step(4.,-v.z);gl_PointSize=clamp(VIEW.y*1.5/-v.z,1.2,7.);}`,fragmentShader:`uniform float k;uniform vec3 amb,sunC;varying float f;void main(){float r=length(gl_PointCoord-.5)*2.;gl_FragColor=vec4((amb*2.2+sunC*.5),k*f*(1.-r)*.75);}`}));sn.frustumCulled=false;S.add(sn);
+/* light: the Sun over 45° north in early November (15.5° south of the equator), sun time */
+const MOON=new T.Vector3(-.45,.62,.5).normalize(),col=(a,b,u)=>a.map((x,i)=>mix(x,b[i],u));
+function light(d){const h=(d%1-.5)*2*Math.PI,la=45.2*Math.PI/180,de=-15.5*Math.PI/180,y=Math.sin(la)*Math.sin(de)+Math.cos(la)*Math.cos(de)*Math.cos(h),x=-Math.cos(de)*Math.sin(h),nN=Math.cos(la)*Math.sin(de)-Math.sin(la)*Math.cos(de)*Math.cos(h),dy=sm(-.10,.10,y),lo=1-sm(.02,.34,y),nt=1-sm(-.16,.02,y);
+  if(y>-.09){U.sun.value.set(x,Math.max(y,.012),-nN).normalize();U.sunC.value.setRGB(...col([1,.90,.76],[1,.50,.22],lo).map(c=>c*dy))}else{U.sun.value.copy(MOON);U.sunC.value.setRGB(...[.12,.17,.27].map(c=>c*sm(.09,.2,-y)))}
+  U.amb.value.setRGB(...col(col([.26,.36,.58],[.23,.27,.44],lo),[.060,.084,.150],nt));U.skyC.value.setRGB(...col(col([.24,.39,.62],[.22,.25,.38],lo),[.010,.016,.034],nt));U.hor.value.setRGB(...col(col([.60,.68,.78],[.95,.46,.20],lo*.95),[.022,.032,.060],nt));
+  U.mist.value=.75*Math.exp(-((((d%1)-.31)/.075)**2))+.045+.13*nt;return{y,nt,dark:1-sm(-.12,.10,y)}}
+/* cameras: 0 the head, 1 the elephants, 2 the length of the column, 3 from high above */
+let shot=0,az=0,pit=0,zoom=1,t0=performance.now(),last=t0,ucut=0;const G=new URLSearchParams(location.search).get('k');if(G)shot=+G;
+const SH=[[.35,1300,.24,2.55],[LEN*.44+.4,560,.26,-2.3],[2.6,3000,.30,2.3],[3.2,7600,.56,.4]];
+const tgt=new T.Vector3();let fresh=true;
+function aim(d,now){const[s,dist,p,a]=SH[shot],q=place(s,d),c=q[3]?SPOT[q[4]]:null,x=c?c[1]:q[0],z=c?c[2]:q[1];V.set(x,hAt(x,z)+20,z);if(fresh||V.distanceTo(tgt)>1500){tgt.copy(V);fresh=false}else tgt.lerp(V,.06);
+  const D=dist*zoom*(innerWidth<innerHeight?1.5:1),A=(c?.6*shot:q[2])+a+az+Math.sin(now/52000)*.35,P=cl(p+pit,.06,1.4);cam.position.set(tgt.x+Math.sin(A)*Math.cos(P)*D,tgt.y+Math.sin(P)*D,tgt.z+Math.cos(A)*Math.cos(P)*D);
+  let m=0;for(let u=.15;u<=1;u+=.05){const px=mix(tgt.x,cam.position.x,u),pz=mix(tgt.z,cam.position.z,u),py=mix(tgt.y,cam.position.y,u);m=Math.max(m,(hAt(px,pz)+60-py)/u)}cam.position.y+=Math.max(m,0);cam.lookAt(tgt.x,tgt.y+D*.10,tgt.z)}
+const fmt=d=>{const m=Math.floor((d%1)*1440+1e-6);return String(m/60|0).padStart(2,'0')+':'+String(m%60).padStart(2,'0')};
+let said='';function words(d){const i=E.findLastIndex(e=>e[0]<=d),e=E[Math.max(i,0)],n=E[i+1]||[19,'Alles beginnt von vorn.'];$('day').textContent=`Tag ${Math.floor(d)} von 18, ${fmt(d)} Uhr`;if(said!==e[1]){said=e[1];$('what').textContent=e[1];$('src').textContent=e[2]}
+  const h=(n[0]-d)*24;$('in').textContent=h>=36?`In ${Math.round(h/24)} Tagen`:h>=1?`In ${Math.floor(h)} Std. ${Math.floor(h%1*60)} Min.`:`In ${Math.max(1,Math.ceil(h*60))} Minuten`;$('then').textContent=n[1];if(document.activeElement!==$('t')||mode!=='halt')$('t').value=d-1;$('live').style.background=mode==='jetzt'?'#c22d16':'#8a7a5a'}
+function size(){const w=innerWidth,h=innerHeight,r=Math.min(devicePixelRatio||1,ratio);R.setPixelRatio(r);R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();VIEW.value.set(w*r,h*r)}addEventListener('resize',size);size();
+/* a slow graphics card gets fewer dots and fewer trees */
+let slow=0,cnt=0;const ease=ms=>{slow+=ms;if(++cnt<50)return;const m=slow/cnt;slow=cnt=0;if(m>42&&ratio>.55){ratio=Math.max(.5,Math.min(ratio,devicePixelRatio||1)*.7);cap=Math.max(7000,cap*.6);trees.count=Math.min(trees.count,cap);size()}};
+function draw(now){const dt=Math.min(.2,(now-last)/1000);last=now;if(mode==='jetzt')day=real();else if(mode==='s60')day+=dt*60/86400;else if(mode==='s3600')day+=dt/24;if(day>=19)day-=18;
+  const l=light(day);U.time.value=(now/1000)%1e4;U.snow.value=2380-330*sm(11.3,12.2,day);army(day);aim(day,now);woods(tgt.x,tgt.z);U.ctr.value.set(tgt.x,0,tgt.z);
+  const f=fl.geometry.attributes.position;for(let i=0;i<24;i++){const[x,z]=fires[i],y=hAt(x,z),k=.8+.2*Math.sin(now/90+i*7)+.12*Math.sin(now/37+i*3);U.fire.value[i].set(x,y,z,l.dark*k*2.2);f.setXYZ(i,x,y+7,z)}f.needsUpdate=true;fl.material.uniforms.k.value=l.dark;
+  const w=Math.max(sm(9.6,9.9,day)*(1-sm(10.4,10.7,day))*.5,sm(11.2,11.5,day)*(1-sm(12.6,12.9,day)));sn.visible=w>0;sn.material.uniforms.k.value=w;sn.material.uniforms.cp.value.copy(cam.position);
+  words(day);R.render(S,cam)}
+const setMode=m=>{mode=m;for(const b of['jetzt','s60','s3600'])$(b).setAttribute('aria-pressed',b===m)};if(FIX)setMode('halt');
+for(const b of['jetzt','s60','s3600'])$(b).onclick=()=>{setMode(b);if(b==='jetzt')fresh=true};
+$('t').oninput=e=>{setMode('halt');day=1+Math.min(17.999,+e.target.value);fresh=true};
+const cut=()=>{shot=(shot+1)%4;az=pit=0;zoom=1;fresh=true;ucut=performance.now()};$('cut').onclick=cut;setInterval(()=>{if(mode==='jetzt'&&performance.now()-ucut>90000)cut()},45000);
+let dr=null;const cv=$('c');cv.onpointerdown=e=>{dr=[e.clientX,e.clientY];cv.setPointerCapture(e.pointerId);ucut=performance.now()};cv.onpointermove=e=>{if(!dr)return;az-=(e.clientX-dr[0])*.005;pit=cl(pit+(e.clientY-dr[1])*.003,-.5,1);dr=[e.clientX,e.clientY];ucut=performance.now()};cv.onpointerup=()=>dr=null;cv.onwheel=e=>{e.preventDefault();zoom=cl(zoom*Math.exp(e.deltaY*.0012),.3,5);ucut=performance.now()};
+window.at=(d,k,ms)=>{mode='film';if(k!==shot){shot=k;fresh=true}day=d;last=ms;draw(ms)};window.ready=true;$('wait').style.opacity=0;
+if(!FIX){const loop=n=>{const d=n-last;if(d<400)ease(d);draw(n);requestAnimationFrame(loop)};requestAnimationFrame(loop)}
+</script></body></html>

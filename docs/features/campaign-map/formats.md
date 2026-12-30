@@ -21,7 +21,7 @@ The signs of [the toolkit](README.md#the-toolkit) in a scene file, and how their
 | `sign` | One of the twelve below |
 | `from`, `to` | Times of the script, as everywhere in a scene |
 | `words` | What stands there, in German |
-| `on` | What it hangs on: a place, as for a text, or `{ "group": ID }`. With a group it goes along; if a commander leads the group, it stands beside his banner |
+| `on` | What it hangs on: a place, as for a text, or `{ "group": ID }`. With a group it goes along: beside its commander's banner while that is in the picture, else beside its men as they are drawn |
 | `screen` | Instead of `on`: a spot in the picture, `[0, 0]` top left to `[1, 1]` bottom right |
 | `way` | Only `letter` and `plan`, instead of `on` and `screen`: two or more places, first to last. A curve runs through all of them |
 | `between` | Only `race`, instead of `on`: two groups, first the one behind, then the one ahead |
