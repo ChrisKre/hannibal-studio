@@ -4,7 +4,7 @@ How a video is told. These are guidelines, to be corrected after each video.
 
 ## What keeps viewers watching
 
-- Open with a question or a danger, not with a map of everything.
+- Open with a danger or a decision, not with a map of everything.
 - Show one new thing at a time, and let something change every few seconds.
 - Move the camera for a reason: to follow, to reveal, to compare. On the campaign map it [stands still](features/campaign-map/README.md#the-camera-stands-still).
 - Give numbers a picture. "One man in three" says more than a figure.
@@ -13,7 +13,7 @@ How a video is told. These are guidelines, to be corrected after each video.
 
 ## Beat sheet first
 
-Before any sentence, decide how the episode is told ([workflow](workflow.md), [dramaturg](design/roles/dramaturg.md); owner, 17 Dec 2026). A script written straight from facts is a protocol: this happened, and then this.
+Before any sentence, decide how the episode is told ([workflow](workflow.md), [dramaturg](../.claude/skills/dramaturg/SKILL.md); owner, 17 Dec 2026). A script written straight from facts is a protocol: this happened, and then this.
 
 - **Each thing follows from the last with "but" or "therefore".** A row of "and then" is a list.
 - **Keep the clock audible.** When two sides act at once, cut between them; do not tell one after the other.
@@ -69,7 +69,7 @@ How a battle episode spends its words, after their film on [Cannae](https://www.
 
 What we do not take over: invented scenes, thoughts and feelings no source gives, sentences of theirs.
 
-**The vivid detail is in the passage.** Read the whole passage before writing: a fact's claim leaves the best out. **Ancient writers are named only where two of them disagree**, or where the dispute is itself the story. **The map signs** stay short, and a speech bubble holds only what a source reports.
+**The vivid detail is in the passage.** Read the whole passage before writing: a fact's claim leaves the best out. **Ancient writers are named only where two of them disagree.** **The map signs** stay short, and a speech bubble holds only what a source reports.
 
 ## Tones
 

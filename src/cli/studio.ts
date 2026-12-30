@@ -12,6 +12,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import { dirname, join } from "node:path";
 import { createInterface } from "node:readline/promises";
 import { beatSources, checkFact, checkProject, copiedFromPrivate, type Fact, type Issue, privateLibrary, Project, type Review, reviewState, type Script, scriptHash, sentences, type Source, VERDICTS } from "../check/content.ts";
+import { blueprintsOf } from "../check/docs.ts";
 import { missingIssue, type PullRequest } from "../check/names-issue.ts";
 import { type ChangedFile, classify, type ReadFile } from "../check/size.ts";
 import { rebuild } from "../library/fetch.ts";
@@ -23,7 +24,7 @@ import { coverage, nextToRead, readQueue } from "../check/reading.ts";
 import { type Entity, type Event, eventCopiedFromPrivate, eventHash, eventNotJudgedHere, eventSources, eventVerdictOf } from "../check/context.ts";
 import { find, timeline, uses } from "../check/query.ts";
 import { type Episode, episodeNeeds } from "../check/episodes.ts";
-import { PAGE_URL, writePages } from "../app/pages.ts";
+import { PAGE_URL, pagesSeries, writePages } from "../app/pages.ts";
 import { packageCommand } from "../app/packaging.ts";
 import { storyboardCommand } from "../scene/feedback.ts";
 import { seriesCommand } from "../app/series.ts";
@@ -61,6 +62,10 @@ function section(file: string, heading: string): string | undefined {
 function status(): number {
   const lib = privateLibrary();
   console.log(lib && existsSync(lib) ? `Private library: found, ${lib}` : `Private library: missing${lib ? `, HANNIBAL_LIBRARY names ${lib}` : " (HANNIBAL_LIBRARY is not set)"}. What rests on the owner's books is not judged here`);
+  // The way in: what an agent of this series reads first.
+  const own = join(ROOT, "data", "series.json");
+  const id = existsSync(own) ? (JSON.parse(readFileSync(own, "utf8")) as { id: string }).id : undefined;
+  if (id) console.log(`Series: ${id}. Start page: series/${id}/README.md. Told after: ${blueprintsOf(REPO, id).map((b) => b.page).join(", ") || "(its start page names no blueprint)"}`);
   const plan = join(ROOT, "docs", "plan.md");
   const step = existsSync(plan) ? readFileSync(plan, "utf8").match(/^\*\*Current step:\*\*\s*(.+)$/m)?.[1] : undefined;
   console.log(`Current step: ${step ?? "(docs/plan.md names none)"}`);
@@ -664,7 +669,7 @@ const code =
   : cmd === "sounds" ? await soundsCommand(ROOT, rest)
   : cmd === "package" ? await packageCommand(ROOT, rest)
   : cmd === "elements" ? (rest[0] === "canvas" ? await drawCanvases(ROOT, rest.slice(1)) : elementsCommand(rest))
-  : cmd === "storyboard" ? (rest[0] === "series" ? seriesCommand(ROOT, rest.slice(1), PAGE_URL) : await storyboardCommand(ROOT, rest, PAGE_URL))
+  : cmd === "storyboard" ? (rest[0] === "series" ? seriesCommand(ROOT, rest.slice(1), pagesSeries(ROOT).page ?? PAGE_URL) : await storyboardCommand(ROOT, rest, pagesSeries(ROOT).page ?? PAGE_URL))
   : cmd === "map" ? await map(ROOT, rest)
   : cmd === "scene" ? await scene(ROOT, rest)
   : cmd === "voice" ? await voice(ROOT, rest)

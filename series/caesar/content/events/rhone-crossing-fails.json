@@ -9,12 +9,21 @@
     "caesar"
   ],
   "where": {
-    "place": "rhone",
+    "place": "rhone-at-the-wall",
     "sure": "stated",
     "from": [
-      "helvetii-fail-at-the-rhone"
+      "helvetii-fail-at-the-rhone",
+      "wall-from-the-lake-to-the-jura"
     ]
   },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "helvetii-fail-at-the-rhone"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "58-04",

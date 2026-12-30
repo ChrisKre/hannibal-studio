@@ -1,0 +1,26 @@
+{
+  "number": 15,
+  "title": "Ilerda",
+  "status": "outline",
+  "span": {
+    "from": "49",
+    "to": "49"
+  },
+  "question": "Kann man ein Heer besiegen, ohne zu kämpfen?",
+  "events": [],
+  "threads": [
+    "decimus-brutus",
+    "die-gnade"
+  ],
+  "sets_up": [
+    {
+      "thread": "decimus-brutus",
+      "events": []
+    }
+  ],
+  "pays_off": [],
+  "gaps": [
+    "No facts yet. Main passages: Civil War 1.34 to 2.22"
+  ],
+  "note": "Season 2, Bürgerkrieg. Turning point: a flood cuts Caesar off; he builds boats as he saw them in Britain, and the hunter becomes the hunted. Main battle or decision: the surrender of the army in Spain; meanwhile the siege of Massilia. Shape, a first idea: siege. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet."
+}

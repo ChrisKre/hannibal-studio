@@ -32,7 +32,7 @@ An effect is a folder in `src/kits/`. The engine knows none by name: the scene f
 
 **To add one:** make the folder, add its line to both lists, and an example entry to `tests/kits.test.ts`. So two series that add effects at the same time meet in those lines only. Troops belong to the renderer.
 
-In it so far: `growth` (`growth`: [built-up land that rises year by year](#a-city-that-grows)), `strike` (scene list `flashes`), `arrow` (`arrows`), `highlight` (`highlights`), `smoke` (`smoke`), `fog` (`fog`), `weather` (`weather`; it lies over the whole picture, so the renderer draws it with the light), `volley` (`volleys`; its scenes are refused until the block look draws it, #435).
+In it so far: `growth` (`growth`: [built-up land that rises year by year](#a-city-that-grows)), `rampart` (`ramparts`: [a bank troops can man](../encounters/formats.md#a-rampart-in-a-scene)), `strike` (scene list `flashes`), `arrow` (`arrows`), `highlight` (`highlights`), `smoke` (`smoke`), `fog` (`fog`), `weather` (`weather`; it lies over the whole picture, so the renderer draws it with the light), `volley` (`volleys`: [javelins and arrows](../encounters/formats.md#javelins-and-arrows)).
 
 **What a scene places as a group** (scene list `groups`) but is no troops has a contract of its own, `GroupKit` in `kit.ts`: its entries in the catalogue, its German names, how far trees keep clear, whether it can burn, and what it puts on the ground. To add one, make the folder and add it to `GROUP_KITS` in `index.ts`. In it so far: `paddock` (a fenced meadow with horses), `camp`, `fire` (`fire`, `blaze` with smoke), `trek` (`trek`: [a people on the move](#a-people-on-the-move) with ox wagons; `people`: the same without wagons) and `wagon-ring` (its wagons as a rampart). A fire inside a camp or a city sets that alight.
 
@@ -69,6 +69,13 @@ The choices stand in `data/map/STAGE.growth.json`, the blocks in `data/growth.js
 
 **Every series has a start page,** `series/NAME/README.md`, Hannibal too: its story blueprint, look, units, files, and what does not belong there. It links to the rules and does not repeat them. `npm run check` refuses a series without one, one that lacks a heading, and one that [AGENTS.md](../../../AGENTS.md) does not lead to.
 
+**Mixed-up series are caught** by `npm run check`:
+
+- "Story" on the start page links to exactly one blueprint, a `storytelling.md` that says "N to M words a sentence". `npm run status` prints it.
+- A script whose sentences are on average nearer to another blueprint gives a warning. Scripts under 60 sentences are left out.
+- A page of one series that leads into another's folder gives a warning; the start page there and the blueprints may be linked.
+- A group in a scene of a side the series does not have (`sides` below) is refused.
+
 | What | Where it comes from |
 |---|---|
 | Facts, scripts, scenes, maps, built stages | Only from the series' own folder |
@@ -88,12 +95,14 @@ The same rules hold in every folder: the owner's checks, releases, verdicts and 
 | Field | What it says |
 |---|---|
 | `id`, `title` | The series, and its name on the intro, the end screen and the studio's page |
+| `pages`, `nightly` | The address of the series' [episode pages](../episode-pages/README.md#a-page-for-each-series), and `true` when a routine picks up their comments at night. Hannibal's are in the code |
 | `sides` | Whose things can be, in the order pictures and lists show them. `neutral` belongs to the engine and is nobody's. For each side: `foot`, its foot soldiers as blocks (a piece of `data/block-style.json`); `men`, how they look close up (`spearman`, `legionary`, `swordsman`); `camp` (`palisade`, `square`); `sign`, on its commanders' poles (`crescent`, `eagle`, `boar`); `colours`, for a side the block style does not know: `{ "of": SIDE, "stripe"?: SIDE, "light"?: N }`, the colours of one side there, another's top colour as a stripe on every block, shield and cloth, and how much lighter its men are drawn |
 | `leaders` | Who can lead an army on the campaign map: `{ ID: { "name", "side", "letter" } }`. With it the series has these leaders and no others. `python3 scratch/blocks/portrait.py --series NAME` paints their cloths |
 | `others_look_like` | The side whose colours a side without its own takes |
 | `realms` | The two sides whose land the campaign map colours; empty for none |
 | `may_own` | Which sides an element may belong to, where not every side may have it |
 | `campaign` | The realm file a scene means when it names none |
+| `map_over_time` | The [map over time](../campaign-map/README.md#the-map-over-time): its `stage`, the `year` its picture begins with, the closer view of its button (`near`: `label`, `x`, `y` in stage metres, `mpu` metres a unit), and what the exported page says about itself to search (`about`). Without it the series has no such page |
 | `german` | What the editor and the map over time say instead of ids: sides, people, whose a unit is, troops, places |
 | `cities` | The cities with a model, their rank (1: always named on the map over time) and how far their walls reach |
 

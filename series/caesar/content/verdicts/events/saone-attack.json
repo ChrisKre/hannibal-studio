@@ -1,8 +1,8 @@
 {
   "event": "saone-attack",
-  "hash": "6b9bba88bc29f061646d1acff4e6ad3fc3cb2beed21de7f7735c8ba96e0e7a76",
+  "hash": "7c5b806cde55081238d7854250883b0d0a9289d6025872955f7619b44e6ee5d1",
   "verdict": "supported",
-  "reason": "Caesar 1.12 places the attack on the Tigurini at the Arar, and Plutarch 18 and Appian 15 name Labienus as its leader; nothing contradicts the guessed year 58.",
+  "reason": "Caesar 1.12 [1]-[4] gives the attack on the Tigurini at the Arar and has Caesar himself march there; Plutarch 18 [2] and Appian 1 and 15 put Labienus there as the one who beat them. The writers disagree: Plutarch says it was not Caesar himself, and Appian 15 sends Caesar against the Helvetii instead, but each person listed is placed there by the passages cited for him; the guessed year 58 is not contradicted.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

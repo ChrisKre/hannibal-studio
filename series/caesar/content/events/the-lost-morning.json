@@ -16,6 +16,22 @@
     "considius",
     "helvetii"
   ],
+  "where": {
+    "place": "hill-of-the-lost-morning",
+    "sure": "stated",
+    "from": [
+      "labienus-takes-the-hill"
+    ]
+  },
+  "there": [
+    {
+      "who": "labienus",
+      "from": [
+        "labienus-takes-the-hill",
+        "considius-false-report"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "58",

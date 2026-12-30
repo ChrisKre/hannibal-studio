@@ -5,14 +5,12 @@ import { drawHighlight } from "./highlight/draw.ts";
 import { KITS } from "./index.ts";
 import type { Draw, Pen } from "./kit.ts";
 import { drawStrike } from "./strike/draw.ts";
-import { drawVolley } from "./volley/draw.ts";
 
 const DRAW: Record<string, Draw<any>> = {
   fog: drawFog,
   flashes: drawStrike,
   arrows: drawArrow,
   highlights: drawHighlight,
-  volleys: drawVolley,
 };
 
 /** Every effect that shows, in the collection's order; each starts with a canvas as the engine left it. */

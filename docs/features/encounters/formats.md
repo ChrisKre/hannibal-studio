@@ -153,7 +153,7 @@ These are readings; the research goes through the usual steps before a film uses
 
 ## Positions
 
-*Decided on 28 December; heights and the narrow way are built, rampart and wall are not.* **A position is raised ground:** a piece of land that the scene adds, with a top one can stand on. Units use it with the movements that exist.
+*Decided on 28 December; heights, the narrow way and the rampart are built; the wall, and storming either, are not.* **A position is raised ground:** a piece of land that the scene adds, with a top one can stand on. Units use it with the movements that exist.
 
 | Position | Needed by (episodes) | How it is made |
 |---|---|---|
@@ -184,6 +184,53 @@ These are readings; the research goes through the usual steps before a film uses
 ![Wide map: an army in the open, two in camp](evidence/camps-wide.jpg)
 
 **Order of building:** rampart and wall as pieces of land, in the scene file and the check; the ground of Saguntum from free height data; a section of wall that falls at a second of the scene; ladder, ram, tower and throwers one by one.
+
+### A rampart in a scene
+
+Scene list `ramparts`, on close ground only ([#788](https://github.com/ChrisKre/hannibal-studio/issues/788)):
+
+`{ side, points, from, to, grow?, gaps?, forts?, size?, facts | assume }`
+
+| Field | What it says |
+|---|---|
+| `points` | Two places or more: the line of its crest, corners rounded. **The ditch lies to the right** of whoever goes along it |
+| `side` | Whose it is. Only the roofs of its forts have the side's colour |
+| `grow` | Seconds it takes to rise from the first place to the last; without it, it stands at once |
+| `gaps` | `[{ from, to, at?, seconds?, trace? }]`, `from` and `to` as shares of the length, 0 to 1. Without `at` the stretch is open from the start (a gate); with it the bank sinks away there within `seconds` (2). `trace`: a thin dashed line stays |
+| `forts` | Where small forts stand on it, as shares of the length |
+| `size` | How large its section is, 1 unless said |
+
+- **Troops need no word for it.** A unit of foot or horse whose place comes near the crest draws out along it in two ranks; it closes up again when it leaves. Put its place on the line, clear of forts and gaps: nothing checks that. A fire, a person or a train stands on it too.
+- **It leaves water free:** where its line crosses a river there is no bank.
+- **Its section keeps its size on the picture,** as units do, while a battle keeps its metres. So a battle on a rampart fits it only at the width where both agree; nobody has drawn one yet.
+- **Refused:** a line without a fact or `assume`, fewer than two places, a gap outside 0 to 1, more time to grow than it stands, a campaign map.
+- **Invented:** its section, its stakes, how forts look and, unless a fact says so, where it runs.
+
+![Soldiers come up from behind and spread along it: a test](evidence/rampart-climb.jpg)
+
+### Javelins and arrows
+
+Scene list `volleys`, on close ground only ([#804](https://github.com/ChrisKre/hannibal-studio/issues/804)):
+
+`{ at, shooters, target | on, weapon?, count?, over?, seconds?, stuck?, facts | assume }`
+
+| Field | What it says | Unless said |
+|---|---|---|
+| `at` | When arms go up. The first javelin leaves 0.8 seconds later, the first arrow at once | It must be there |
+| `shooters` | The group that throws: a unit, one that mans a rampart, the armed men of a `wagon-ring`, a boat. In a battle its blocks throw | It must be there |
+| `target`, or `on` | The group it is meant for, or a place | One of them must be there |
+| `weapon` | `javelin`, `pilum` (the Romans' with its long iron, which bends when it strikes, so that the shaft hangs down) or `arrow` | `arrow` |
+| `count` | How many are drawn, at most 150. It counts nobody | 50, arrows 40 |
+| `over` | Seconds over which they leave: a short one is a volley, a long one goes on and on | 1.2 |
+| `seconds`, `stuck` | Seconds in the air, and stuck | 1.7 and 6 |
+
+- **Who throws:** the men nearest to the foe, one after another, each at someone near before him. About six in ten strike a shield and stay in it wherever its man goes; the others stick in the ground, or are gone in the water.
+- **Nobody falls by a volley.** Who falls says the battle (`losses`, or a step `lose`).
+- **Refused:** neither or both of target and place, a group that throws at itself, neither facts nor `assume`, a campaign map. Nothing checks how far the bodies stand apart; good pictures had 200 to 600 m.
+- **Invented:** how many there are, how far they fly, whom they strike. They are drawn longer and stouter than in life, or nobody would see them.
+- **Not built:** shields pinned to each other, shields thrown away.
+
+![Javelins fly down the slope into the closed line: a test](evidence/volley-slope.jpg)
 
 ### What the sources give for structures
 

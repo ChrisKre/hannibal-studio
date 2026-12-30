@@ -1,0 +1,26 @@
+{
+  "number": 5,
+  "title": "Die Brücke über den Rhein",
+  "status": "outline",
+  "span": {
+    "from": "55",
+    "to": "55"
+  },
+  "question": "Wann ist ein Sieg ein Verbrechen?",
+  "events": [],
+  "threads": [
+    "wer-erzaehlt-das"
+  ],
+  "sets_up": [
+    {
+      "thread": "wer-erzaehlt-das",
+      "events": []
+    }
+  ],
+  "pays_off": [],
+  "gaps": [
+    "No facts yet. Main passages: Gallic War 4.1 to 4.19; Plutarch, Caesar 2, 22 and 23, Cato 51",
+    "Writers disagree: the Germans broke the truce first (Gallic War 4.11 to 4.13), or Caesar did (Cato in Plutarch, Caesar 22 and Cato 51; see Suetonius 24)"
+  ],
+  "note": "Season 1, Gallien. Turning point: the Germans' leaders come to talk; Caesar holds them and attacks their camp, with the families in it. Main battle or decision: the attack on the camp; the bridge in ten days; in Rome, Cato wants Caesar handed over to the Germans. Shape, a first idea: political-thriller. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet."
+}

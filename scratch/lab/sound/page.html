@@ -1,0 +1,34 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:C;src:url(fonts/Cinzel.ttf);font-weight:400 900}@font-face{font-family:A;src:url(fonts/AlegreyaSans-Medium.ttf)}
+body{margin:0;background:#07090d}canvas{position:absolute;left:0;top:0}</style><canvas id=o width=1920 height=1080></canvas><script>
+const W=1920,H=1080,ease=t=>{t=Math.max(0,Math.min(1,t));return t*t*(3-2*t)},rad=Math.PI/180,L0=12.4853*rad,P0=41.8925*rad;
+const X0=-1500,Y1=560,S=1920/2560; // the picture: 2560 km wide
+const fwd=([lo,la])=>{lo*=rad;la*=rad;const c=Math.acos(Math.min(1,Math.sin(P0)*Math.sin(la)+Math.cos(P0)*Math.cos(la)*Math.cos(lo-L0))),k=(c<1e-9?1:c/Math.sin(c))*6371;
+ return[(k*Math.cos(la)*Math.sin(lo-L0)-X0)*S,(Y1-k*(Math.cos(P0)*Math.sin(la)-Math.sin(P0)*Math.cos(la)*Math.cos(lo-L0)))*S]};
+const COL={battle:'#fff1d6',turn:'#58c47c',siege:'#ff9d4a',ship:'#7cc4ec',rome:'#ffd678',other:'#cfd8e2',unplaced:'#7f8a99'},SIDE={rome:'#d2473a',carthage:'#4fbf74'};
+let d,base,ev;const go=(async()=>{d=await(await fetch('score.json')).json();const im=new Image;im.src='ground-plain.jpg';await im.decode();await Promise.all(['700 40px C','40px A'].map(f=>document.fonts.load(f)));
+ base=new OffscreenCanvas(W,H);const g=base.getContext('2d');g.imageSmoothingQuality='high';g.filter='brightness(.5) saturate(.55)';g.drawImage(im,(X0+2350)/1.25,(1950-Y1)/1.25,2560/1.25,1440/1.25,0,0,W,H);g.filter='none';
+ const v=g.createRadialGradient(960,470,300,960,540,1150);v.addColorStop(0,'rgba(5,7,12,0)');v.addColorStop(1,'rgba(5,7,12,.85)');g.fillStyle=v;g.fillRect(0,0,W,H);const b=g.createLinearGradient(0,820,0,1080);b.addColorStop(0,'rgba(5,7,12,0)');b.addColorStop(.45,'rgba(5,7,12,.92)');g.fillStyle=b;g.fillRect(0,820,W,260);
+ ev=d.score.map(e=>({...e,p:e.place&&fwd(e.place),turns:e.turns.map(x=>({...x,p:fwd(x.at)}))}))})();
+window.draw=async t=>{await go;const g=o.getContext('2d');g.globalAlpha=1;g.globalCompositeOperation='source-over';g.drawImage(base,0,0);
+ const text=(s,x,y,f,c='#f0e6d0',a=1,al='left')=>{if(a<=0)return;g.globalAlpha=Math.min(1,a);g.font=f;g.textAlign=al;g.fillStyle=c;g.shadowColor='#000';g.shadowBlur=10;g.fillText(s,x,y);g.shadowBlur=0;g.globalAlpha=1};
+ const hold={},when={};for(const c of d.cities)hold[c.id]=c.holder;for(const e of ev)if(e.at<=t)for(const x of e.turns){hold[x.place]=x.holder;when[x.place]=e.at}
+ const spots=Object.fromEntries(d.cities.map(c=>[c.id,fwd(c.at)]));for(const e of ev)for(const x of e.turns)spots[x.place]??=x.p;
+ g.globalCompositeOperation='lighter';
+ for(const e of ev){if(!e.p||e.at>t)continue;const a=t-e.at,big=e.kind==='battle'?2.1:e.kind==='turn'||e.kind==='siege'?1.4:1,c=e.kind==='turn'?SIDE[e.turns[0].holder]??COL.turn:COL[e.kind],[x,y]=e.p;
+  const glow=(r,al)=>{const q=g.createRadialGradient(x,y,0,x,y,r);q.addColorStop(0,c);q.addColorStop(1,'rgba(0,0,0,0)');g.globalAlpha=al;g.fillStyle=q;g.beginPath();g.arc(x,y,r,0,7);g.fill()};
+  glow(16*big,.20);if(a<1.6){glow(75*big*(.5+a*.6),.9*Math.exp(-a*3));for(const k of[0,.16]){const r=(a-k)*150*big;if(r>0){g.globalAlpha=.8*Math.exp(-(a-k)*2.6);g.strokeStyle=c;g.lineWidth=3;g.beginPath();g.arc(x,y,r,0,7);g.stroke()}}}}
+ g.globalCompositeOperation='source-over';g.globalAlpha=1;
+ for(const[k,h]of Object.entries(hold)){const[x,y]=spots[k],a=t-(when[k]??-9),r=7+7*Math.exp(-Math.max(0,a)*2.2)*(a<3);g.fillStyle=SIDE[h]??'#9aa4b2';g.strokeStyle='#07090d';g.lineWidth=2.5;g.beginPath();g.arc(x,y,r,0,7);g.fill();g.stroke()}
+ const A=130,B=1790,span=d.per*d.years.length,X=q=>A+(q-d.lead)/span*(B-A);
+ g.fillStyle='#2b3442';g.fillRect(A,1000,B-A,2);d.years.forEach((y,i)=>text(String(y),X(d.lead+i*d.per)+4,1030,'21px A','#8d97a6',t>=d.lead+i*d.per?1:.4));
+ for(const e of ev){if(e.at>t)continue;const h={battle:62,turn:46,siege:40,rome:32,ship:32,other:24,unplaced:10}[e.kind],a=Math.exp(-(t-e.at)*3);g.globalAlpha=.55+.45*a;g.fillStyle=e.kind==='turn'?SIDE[e.turns[0].holder]??COL.turn:COL[e.kind];g.fillRect(X(e.at)-1.5,1000-h-14*a,3,h+14*a)}
+ g.globalAlpha=1;if(t>d.lead&&t<d.lead+span){g.fillStyle='#fff';g.fillRect(X(t),930,2,74)}
+ const i=Math.max(0,Math.min(d.years.length-1,Math.floor((t-d.lead)/d.per))),last=ev.findLast(e=>e.at<=t&&(e.kind==='battle'||e.kind==='turn'||e.kind==='siege'));
+ text('Der Krieg als Musik',80,108,'700 54px C','#f0e6d0');text(`${d.years[i]} v. Chr.`,80,196,'700 74px C','#ffd678',ease((t-1.2)/.8));
+ const n=ev.filter(e=>e.at<=t).length;text(`${n} Ereignisse`,80,242,'32px A','#cfd8e2',ease((t-1.2)/.8));
+ const key=[['Schlacht: Trommel',COL.battle],['Stadt fällt an Karthago: tiefe Glocke',SIDE.carthage],['Stadt fällt an Rom: helle Glocke',SIDE.rome],['Belagerung: Amboss',COL.siege],['Rom: helle Saiten',COL.rome],['Ort unbekannt: leiser Schlag',COL.unplaced]];
+ key.forEach(([s,c],k)=>{g.fillStyle=c;g.beginPath();g.arc(1480,84+k*36,7,0,7);g.fill();text(s,1500,92+k*36,'26px A','#d8d2c4')});
+ text('Jeder Ton ist ein Ereignis aus unserer Faktensammlung. Gezählt ist, wovon die Quellen erzählen, nicht, wie heftig ein Jahr war. Höhen: Terrain Tiles (Mapzen). Orte: Pleiades, CC BY 3.0',W/2,1066,'19px A','#a59f92',1,'center');
+ const e=(t-(d.duration-1.5))/1.5;if(e>0){g.globalAlpha=Math.min(1,e);g.fillStyle='#000';g.fillRect(0,0,W,H);g.globalAlpha=1}return 1}
+</script>

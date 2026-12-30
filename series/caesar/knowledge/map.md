@@ -30,10 +30,21 @@ The two wide stages are campaign maps to the drawing (cells above 100 m). The ch
 - **Woods are invented**, as on every map. On `battlefield` the field between the two hills is kept open, so that the hills and the lines are seen.
 - **On the close grounds** only the Rhône, the Arve, the Saône and the Arroux are drawn, with today's banks; at Verbois the Rhône is wide because of today's dam. The Jura on `rhone-geneva` is raised 1.6 times life, the other close grounds three times.
 
+## The map over time
+
+![Divico before Caesar at the Saône, 58 BC](evidence/map-over-time.jpg)
+
+**The same page as Hannibal's** ([what it does](../../../docs/features/campaign-map/README.md#the-map-over-time)), on `gaul`: `npm run studio -- --series caesar`, then `/?map`; as a [private page](https://claude.ai/artifact/TTA9KrbPSFMLd6kDmMeBYx).
+
+- **It holds episode 1:** 21 events, 61 to 58 BC. An event joins the slider when research has written it with its facts; the outline's other episodes are not on it.
+- **Six events have a place,** so only there do banners stand: Geneva, the wall on the Rhône, the Saône (twice), the lost morning, the battle. Four of these spots are the studio's choice, with the reason in `data/map/spots.json`, and the page says "Stelle ungefähr".
+- **No land changes hands yet,** because no event of episode 1 says so. The only coloured land is the province.
+- **Episodes 13 to 22 need a map of their own:** Greece, Egypt and Africa lie outside `gaul`.
+
 ## What is not on them
 
 - **The lands of the peoples** (Helvetii, Sequani, Aedui and others), and the other Roman land: northern Italy, Italy and Spain stay without colour, though they were Roman too.
-- **Caesar's wall on the Rhône**, the bridge at Geneva and brooks. No ground of its own has the surrender (view 14, place unknown): the flat west of `lost-hill`, its shot `surrender`, can serve as an example.
+- **Caesar's wall on the Rhône** is no part of the map: a scene draws it as a [rampart](../../../docs/features/encounters/formats.md#a-rampart-in-a-scene). Also missing: the bridge at Geneva and brooks. No ground of its own has the surrender (view 14, place unknown): the flat west of `lost-hill`, its shot `surrender`, can serve as an example.
 - **Views under 150 km** on `gaul-east` are a little soft, and the ground of the closest pictures (4 km) is smooth: gullies need finer heights ([#410](https://github.com/ChrisKre/hannibal-studio/issues/410)).
 
 ## To build them again

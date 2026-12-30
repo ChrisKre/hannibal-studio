@@ -1,0 +1,32 @@
+{
+  "number": 12,
+  "title": "Die Hände von Uxellodunum",
+  "status": "outline",
+  "span": {
+    "from": "51",
+    "to": "50"
+  },
+  "question": "Wann ist ein Krieg zu Ende?",
+  "events": [],
+  "threads": [
+    "labienus",
+    "commius",
+    "pompeius-und-julia"
+  ],
+  "sets_up": [],
+  "pays_off": [
+    {
+      "thread": "commius",
+      "events": [],
+      "recalls": [
+        "am-ende-der-welt",
+        "alesia"
+      ]
+    }
+  ],
+  "gaps": [
+    "No facts yet. Main passages: Gallic War 8 (by Hirtius); Plutarch, Caesar 28 and 29",
+    "Where Uxellodunum lay is argued about: a fact is needed before any map"
+  ],
+  "note": "Season 1, Gallien. Turning point: the spring runs dry, and the town takes it for the will of the gods. Main battle or decision: Caesar has the hands of the fighters cut off; then Rome takes two legions from him. Shape, a first idea: aftermath. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet."
+}

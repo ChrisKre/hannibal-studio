@@ -89,8 +89,8 @@ Picking one of several offers is a choice: a music take, a title, a thumbnail, a
 | 1 | Read the books | Library lane; the nightly Read run | Passages in the private library; `content/sources/`, `content/reading/` | Code: hashes, page numbers | Once per book |
 | 2 | Facts | Researcher (`research` skill) | `content/facts/`, `content/events/`, `content/entities/` | `fact-verifier` agent, into `content/verdicts/` | Release only |
 | 3 | Series outline and plan | Showrunner; the nightly Propose run | `content/episodes/` (span, question, parts), `content/series/plan.json` | Code | Shown with the Story |
-| 4 | **Beat sheet** | Dramaturg ([role](design/roles/dramaturg.md)) | `content/beatsheets/EPISODE.json` | Code: every link names facts | — |
-| 5 | Script | Screenwriter ([role](design/roles/script.md)) | `content/scripts/` | `fact-checker` agent, into `content/reviews/`; the drama check ([draft](design/roles/drama-check.md)) | **1 Story**, with 4 |
+| 4 | **Beat sheet** | Dramaturg ([skill](../.claude/skills/dramaturg/SKILL.md)) | `content/beatsheets/EPISODE.json` | Code: every link names facts | — |
+| 5 | Script | Screenwriter ([skill](../.claude/skills/screenwriter/SKILL.md)) | `content/scripts/` | `fact-checker` agent, into `content/reviews/`; the drama check ([draft](design/roles/drama-check.md)) | **1 Story**, with 4 |
 | 6 | Storyboard | Scene designer, asking the map designer | `content/briefs/` | Code: every element names its facts | **2 Storyboard** |
 | 7 | Scene, voice, sound, music | Scene designer; Export | `content/scenes/`, `content/voice/`, `content/music/`, `content/takes/` | Code: ground, pace, loudness | — |
 | 8 | Draft film | Export | `renders/` (not in git) | A first-time viewer | **3 Film** |
@@ -121,7 +121,7 @@ An episode whose film is being made changes only for a real mistake.
 
 ## What starts each role
 
-Decided on 7 December: a role's work is read from the files, not from an extra status. No command lists it yet, so today each step starts in a thread or on a Saturday. The working instructions of the crafts are drafts in [roles](design/roles/); each becomes a skill after its step has been done by hand and corrected.
+Decided on 7 December: a role's work is read from the files, not from an extra status. No command lists it yet, so today each step starts in a thread or on a Saturday. The dramaturg and the screenwriter are skills; the other crafts are drafts in [roles](design/roles/), each a skill after its step has been done by hand and corrected.
 
 | Role | Starts when | Hands over |
 |---|---|---|

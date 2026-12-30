@@ -22,7 +22,8 @@ Tests run on 28 December 2026 with commit `4c455d4`, in the cloud container.
 | A fight seen from nearer than 4 km is named | `tests/pace.test.ts` | ✔ |
 | One block is 1,000 men on the campaign map; a number without a fact is refused | `tests/counts.test.ts` | ✔ |
 | Rows stay straight on uneven ground | `tests/rows.test.ts` | ✔ |
-| Troops stand on ramparts and walls | Pictures from a throw-away copy only | ✘ not built |
+| A unit walks up to a rampart without a jump, stands on it in two ranks and looks outwards; the bank grows, opens and leaves water free; one without a fact or a guess is refused | `tests/rampart.test.ts` | ✔ |
+| Troops stand on walls of stone; a rampart or a wall is stormed | Pictures from a throw-away copy only | ✘ not built |
 | The ratio of a battle fits the facts | No check | ✘ not built |
 
 ![Before and after, on a hill and in a narrow way](rows.jpg)
@@ -104,3 +105,40 @@ Make it again when `src/scene/battle.ts`, `men.ts`, `counts.ts`, `block-rows.ts`
 - Working out all ten encounters took about 6 seconds on this machine, once per change. A single fight of 600 blocks, about the size of Cannae, takes 5 seconds for a minute of film.
 
 **To make it again:** the trial code and the clip are in the project files, `battle/encounters-code/` (with a README) and `battle/encounters-trial.mp4`.
+
+## Caesar's rampart at the Rhône
+
+Test pictures of 30 December 2026, on the stage `rhone-geneva`. They belong to no episode: where the bank runs, its gaps, its forts and where anyone stands are guesses.
+
+```sh
+npm run map -- build rhone-geneva --series caesar
+HANNIBAL_ROOT=/tmp/rampart node scratch/rampart/stills.ts OUT [NAME…]
+```
+
+| Picture | Scene in `scratch/rampart/stills.ts` | What it shows |
+|---|---|---|
+| [rampart-rhone.jpg](rampart-rhone.jpg) | `waechst`, seconds 13 and 30 | It grows from the lake to the Jura; then three stretches are a thin line only |
+| [rampart-climb.jpg](rampart-climb.jpg) | `kommen`, seconds 9 and 13 | Units come up from behind and spread along it |
+| [rampart-night.jpg](rampart-night.jpg) | `nacht`, second 12 | Boats on the river, the bank manned, fires on it; no javelins |
+
+![The night on the river](rampart-night.jpg)
+
+**Pictures without a rampart did not change.** Eleven stills drawn with the code before and after are the same to the byte: blocks, men and mass close up, two camps with fire and smoke at night, elephants, horse, a column, a people on the move, a ring of wagons that is fought for, and armies with banners on a map. The first five have Hannibal's settings; all stand on the storyboard's example ground, because no stage of Hannibal's was built here.
+
+## Javelins and arrows
+
+Test pictures of 30 December 2026, on the stages `battlefield` and `rhone-geneva`. They belong to no episode: how many units there are, where they stand and who falls are guesses.
+
+```sh
+npm run map -- build battlefield --series caesar
+HANNIBAL_ROOT=/tmp/javelins node scratch/javelins/stills.ts OUT [NAME…]
+```
+
+| Picture | Scene in `scratch/javelins/stills.ts` | What it shows |
+|---|---|---|
+| [volley-slope.jpg](volley-slope.jpg) | `hang`, second 4.8 | The Roman volley in the air |
+| [volley-three.jpg](volley-three.jpg) | `hang`, second 6; `wagen`, second 10; `rhone`, second 8 | It strikes the closed line; javelins from the wagons by night; from the rampart onto boats |
+
+**Pictures without a volley did not change.** Seventeen stills drawn with the code before and after are the same to the byte: five of Hannibal's scene `rhone-am-fluss` (seconds 20, 60, 100, 140, 170), eight of `scratch/people-and-wagons` and four of `scratch/rampart`.
+
+**What it costs:** the plan of a picture with 110 javelins in a battle of 8 units takes about 22 ms instead of 13 while the camera moves (Node, this machine, without the drawing).

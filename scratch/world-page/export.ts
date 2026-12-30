@@ -2,7 +2,7 @@
  * The map over time (src/web/world.ts, #553) as a folder of plain files, so that the owner can open it as a private page
  * without a checkout. The code is the studio's own with its types stripped; the notes go into the page's store.
  *
- *   node scratch/world-page/export.ts DIR     (needs `npm run map -- build campaign`)
+ *   node scratch/world-page/export.ts DIR [--series NAME]     (needs the series' stage: `npm run map -- build STAGE`)
  *
  * Publish DIR's files as an artifact that may use `db`, readable for viewers and writable for the owner alone.
  */
@@ -10,13 +10,19 @@ import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { stripTypeScriptTypes } from "node:module";
 import { dirname, join, relative } from "node:path";
 import { constants, gzipSync } from "node:zlib";
+// First, because the settings are read as soon as they are imported.
+import { REPO, ROOT as root } from "../../src/cli/series.ts";
+import { COMMANDERS } from "../../src/kits/banner/index.ts";
+import { SIGN_FONTS } from "../../src/kits/signs/look.ts";
 import { sceneSite } from "../../src/scene/command.ts";
+import { CAMPAIGN, MAP_OVER_TIME } from "../../src/scene/settings.ts";
 
-const root = join(import.meta.dirname, "..", "..");
+if (!MAP_OVER_TIME) throw new Error("data/series.json names no map_over_time");
+const { stage, about } = MAP_OVER_TIME;
 const out = process.argv[2];
-if (!out) throw new Error("export.ts DIR");
+if (!out) throw new Error("export.ts DIR [--series NAME]");
 const site = sceneSite(root, "");
-site.dirs.studio = join(root, "src", "studio");
+site.dirs.studio = join(REPO, "src", "studio");
 const DIRS = Object.keys(site.dirs).join("|");
 const put = (path: string, data: string | Buffer) => {
   mkdirSync(dirname(join(out, path)), { recursive: true });
@@ -47,25 +53,28 @@ function take(path: string): void {
     code = code.replace(asked, () => 'fetch(`${base}/relief.json`).then((r) => r.json()).then(([b]) => new Response(new Blob([Uint8Array.from(atob(b), (c) => c.charCodeAt(0))]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer())');
   }
   code = code.replaceAll("url(/web/", "url(${ROOT}web/").replace(new RegExp(`(["\`])/((?:${DIRS})/|world\\.json|facts\\.json)`, "g"), "ROOT + $1$2").replace(/(ROOT \+ "web\/[\w-]+)\.ts"/g, '$1.js"');
-  put(path.replace(/\.ts$/, ".js"), code === plain ? code : `const ROOT = new URL("..", import.meta.url).href;\n${code}`);
+  put(path.replace(/\.ts$/, ".js"), code === plain ? code : `const ROOT = new URL("${"../".repeat(path.split("/").length - 1)}", import.meta.url).href;\n${code}`);
 }
 take("web/world.ts");
 take("web/block-worker.ts");
 take("three/build/three.module.js");
-for (const f of ["Cinzel.ttf", "AlegreyaSans-Medium.ttf", "Cinzel-OFL.txt", "AlegreyaSans-OFL.txt"]) take(`web/fonts/${f}`);
-for (const f of ["data/realms/hannibal.json", "data/borders.json", "stages/campaign/stage.json", "stages/campaign/rivers.json"]) take(f);
-for (const f of readdirSync(site.dirs.portraits!).filter((x) => x.endsWith("-banner.webp"))) take(`portraits/${f}`);
+// Every font the page loads before it draws, each with its licence.
+const fonts = [...new Set(["Cinzel.ttf", "AlegreyaSans-Medium.ttf", "AlegreyaSans-Bold.ttf", "AlegreyaSans-ExtraBold.ttf", ...Object.values(SIGN_FONTS).map((f) => f.file)])];
+const licences = readdirSync(site.dirs.web! + "/fonts").filter((f) => f.endsWith("-OFL.txt") && fonts.some((x) => x.startsWith(f.slice(0, -"-OFL.txt".length))));
+for (const f of [...fonts, ...licences]) take(`web/fonts/${f}`);
+for (const f of [`data/realms/${CAMPAIGN}.json`, "data/borders.json", `stages/${stage}/stage.json`, `stages/${stage}/rivers.json`]) take(f);
+for (const f of readdirSync(site.dirs.portraits!).filter((x) => x.endsWith("-banner.webp") && x.slice(0, -"-banner.webp".length) in COMMANDERS)) take(`portraits/${f}`);
 for (const [path, make] of Object.entries(site.made!)) put(path.slice(1), JSON.stringify(make()));
 
 // The heights: the first byte of four is the old look's shading, which nothing here reads.
-const relief = readFileSync(from("stages/campaign/relief.bin"));
+const relief = readFileSync(from(`stages/${stage}/relief.bin`));
 for (let i = 0; i < relief.length; i += 4) relief[i] = 0;
 // Packed, and as text in a JSON file: the page's host serves no other binary data.
-put("stages/campaign/relief.json", JSON.stringify([gzipSync(relief, { level: 9, strategy: constants.Z_FILTERED }).toString("base64")]));
+put(`stages/${stage}/relief.json`, JSON.stringify([gzipSync(relief, { level: 9, strategy: constants.Z_FILTERED }).toString("base64")]));
 
 put("index.html", `<!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><title>Karte im Lauf des Krieges</title>
-<meta name="claude:search" content="An interactive map of the western Mediterranean during the Second Punic War. A slider moves through the events of the story; realms change colour and cities appear. A click on a city or area shows who holds it, since when and by which source. The owner can choose what is visible and leave notes. Painted block style, German.">
+<meta name="claude:search" content="${about}">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>html,body{margin:0;background:#1c140f;color:#eadcc0;font:16px system-ui,sans-serif}</style>
 <script type="importmap">{"imports":{"three":"./three/build/three.module.js","three/addons/":"./three/examples/jsm/"}}</script></head><body>

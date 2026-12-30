@@ -1,0 +1,33 @@
+{
+  "number": 21,
+  "title": "Triumph",
+  "status": "outline",
+  "span": {
+    "from": "46",
+    "to": "45"
+  },
+  "question": "Wie feiert man einen Sieg über die eigenen Leute?",
+  "events": [],
+  "threads": [
+    "labienus"
+  ],
+  "sets_up": [],
+  "pays_off": [
+    {
+      "thread": "labienus",
+      "events": [],
+      "recalls": [
+        "die-auswanderer",
+        "der-tag-an-der-sabis",
+        "alesia",
+        "sechzig-tage"
+      ]
+    }
+  ],
+  "gaps": [
+    "No facts yet. Main passages: Suetonius 37; Plutarch, Caesar 55 and 56; Appian 2 (White's chapter 15)",
+    "The Spanish War (Munda) is not read yet",
+    "That Vercingetorix was killed after the Gallic triumph belongs here, but no passage read so far says it"
+  ],
+  "note": "Season 2, Bürgerkrieg. Turning point: at Munda his line wavers, and he runs to the front himself. Main battle or decision: four triumphs; battle of Munda, where Labienus dies; a fifth triumph that hurts Rome. Shape, a first idea: aftermath. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet."
+}

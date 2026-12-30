@@ -2,6 +2,7 @@
   "about": "What belongs to the Caesar series alone (docs/features/shared-studio/README.md). `colours` of a side: `of` says whose colours of data/block-style.json it takes, `stripe` whose colour runs through them in stripes. The Aedui are Gauls too, so they keep the blue and get Rome's red in stripes: the look of the storyboard of Die Auswanderer. No source gives any people a colour. `leaders`: who can lead an army on the map, whose side they are on and the letter on their cloth (python3 scratch/blocks/portrait.py --series caesar paints it).",
   "id": "caesar",
   "title": "Caesar",
+  "pages": "https://claude.ai/artifact/BXRDJu4yThH4QgKJgv7yXu",
   "sides": [
     { "id": "rome", "foot": "block.legion", "men": "legionary", "camp": "square", "sign": "eagle" },
     { "id": "helvetii", "foot": "block.gauls", "men": "swordsman", "camp": "palisade", "sign": "boar", "colours": { "of": "gauls" } },
@@ -26,12 +27,18 @@
     "boat": ["rome", "helvetii", "aedui", "neutral"]
   },
   "campaign": "caesar",
-  "cities": [],
+  "map_over_time": {
+    "stage": "gaul",
+    "year": 58,
+    "near": { "label": "Genf bis Bibracte", "x": 80000, "y": -50000, "mpu": 330 },
+    "about": "An interactive map of Gaul in Caesar's time. A slider moves through the events of the story; land and cities change as the events say, and commanders stand where a source has them. A click on a town, an area or a commander shows what is known and by which source. The owner can leave notes. Painted block style, German."
+  },
+  "cities": [{ "id": "rome", "rank": 1, "reach": 18 }],
   "german": {
     "sides": { "rome": "Römer", "helvetii": "Helvetier", "aedui": "Häduer" },
     "whose": { "caesar": "Caesars", "labienus": "des Labienus", "helvetii": "der Helvetier", "aedui": "der Häduer", "dumnorix": "des Dumnorix" },
     "people": { "caesar": "Caesar", "labienus": "Labienus", "orgetorix": "Orgetorix", "divico": "Divico", "dumnorix": "Dumnorix", "diviciacus": "Diviciacus" },
     "pieces": { "block.foot": "Fußvolk", "block.light": "Leichtes Fußvolk", "block.slingers": "Schleuderer", "block.horse": "Reiter", "block.legion": "Legionäre", "block.gauls": "Gallisches Fußvolk" },
-    "on_the_map": {}
+    "on_the_map": { "rome": "Rom", "geneva": "Genf", "caesar": "Caesar", "labienus": "Labienus", "considius": "Considius" }
   }
 }

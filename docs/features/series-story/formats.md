@@ -38,7 +38,7 @@ The showrunner's plan for the series as one story ([#232](https://github.com/Chr
 
 ## Beat sheets: `content/beatsheets/EPISODE.json`
 
-How one episode is told, decided before its script is written (owner, 17 Dec 2026, [decisions](../../decisions.md); [role](../../design/roles/dramaturg.md); the owner says yes to it together with its script, [workflow](../../workflow.md#the-owners-four-yeses-per-episode)). One file per episode, named as the episode; **the dramaturg is its one writer**. It holds no spoken sentence and no claim of its own: every link names the facts it rests on.
+How one episode is told, decided before its script is written (owner, 17 Dec 2026, [decisions](../../decisions.md); [role](../../../.claude/skills/dramaturg/SKILL.md); the owner says yes to it together with its script, [workflow](../../workflow.md#the-owners-four-yeses-per-episode)). One file per episode, named as the episode; **the dramaturg is its one writer**. It holds no spoken sentence and no claim of its own: every link names the facts it rests on.
 
 ```json
 {

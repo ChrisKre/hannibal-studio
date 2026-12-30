@@ -14,7 +14,7 @@ import { type Then } from "../scene/block-map.ts";
 import { BANNER, COMMANDERS, leaderWide } from "../kits/banner/index.ts";
 import { numberOf } from "../scene/host.ts";
 import { CITY_SHOWS, type CityLook, type Moment, momentOf, type View } from "../scene/model.ts";
-import { CAMPAIGN, CAPITALS, CITIES, COLOURS, GERMAN, REALMS } from "../scene/settings.ts";
+import { CAMPAIGN, CAPITALS, CITIES, COLOURS, GERMAN, MAP_OVER_TIME, REALMS } from "../scene/settings.ts";
 import type { Note, Notebook, NoteStep } from "../studio/note-format.ts";
 import { drawFrame } from "./frame.ts";
 import { zoomed } from "./free-view.ts";
@@ -103,25 +103,29 @@ const STATES: Record<Note["state"], string> = { draft: "Entwurf", sent: "geschic
 const [CROSSING, STEP, HOLD] = [900, 900, 2400];
 
 export async function main(store: Store = serverStore()): Promise<void> {
+  if (!MAP_OVER_TIME) throw new Error("data/series.json names no map_over_time: this series has no map over time");
+  const { stage: ground, year, near: closer } = MAP_OVER_TIME;
   document.head.append(el("style", {}, CSS));
   document.title = "Karte im Lauf des Krieges";
   const canvas = el("canvas");
   const wait = el("div", { id: "wait" }, "Die Karte wird geladen …");
   const nowBox = el("div", { id: "now" });
   const pins = el("div");
-  const map = el("div", { id: "map" }, canvas, pins, nowBox, el("div", { id: "tools" }, button("Ganze Karte", () => ((view = whole()), draw())), button("+", () => near(-400), { "aria-label": "Näher heran" }), button("−", () => near(400), { "aria-label": "Weiter weg" }), button("Italien", () => ((view = { x: 1000000, y: -80000, mpu: 830 }), draw()))), wait);
+  const map = el("div", { id: "map" }, canvas, pins, nowBox, el("div", { id: "tools" }, button("Ganze Karte", () => ((view = whole()), draw())), button("+", () => near(-400), { "aria-label": "Näher heran" }), button("−", () => near(400), { "aria-label": "Weiter weg" }), button(closer.label, () => ((view = { x: closer.x, y: closer.y, mpu: closer.mpu }), draw()))), wait);
   const ticks = el("div", { id: "ticks" });
   const slide = el("input", { id: "slide", type: "range", min: "-1", step: "1", "aria-label": "Zeit" });
   const count = el("output");
   const playing = button("Abspielen", () => (timer ? stop() : play()), { class: "main" });
   const side = el("aside", { id: "side" });
-  const time = el("div", { id: "time" }, ticks, slide, el("div", { id: "play" }, button("◀◀ Änderung", () => jump(-1), { title: "Zur vorigen Änderung auf der Karte" }), button("◀", () => go(at - 1), { "aria-label": "Ein Ereignis zurück" }), playing, button("▶", () => go(at + 1), { "aria-label": "Ein Ereignis weiter" }), button("Änderung ▶▶", () => jump(1), { title: "Zur nächsten Änderung auf der Karte" }), count));
+  const before = button("◀◀ Änderung", () => jump(-1), { title: "Zur vorigen Änderung auf der Karte" });
+  const after = button("Änderung ▶▶", () => jump(1), { title: "Zur nächsten Änderung auf der Karte" });
+  const time = el("div", { id: "time" }, ticks, slide, el("div", { id: "play" }, before, button("◀", () => go(at - 1), { "aria-label": "Ein Ereignis zurück" }), playing, button("▶", () => go(at + 1), { "aria-label": "Ein Ereignis weiter" }), after, count));
   document.body.append(el("div", { id: "pane" }, map), side, time);
   // Nothing answers before the map is there.
   map.inert = time.inert = true;
 
   const shot = { x: 0, y: 0, width: 2400000 };
-  const { file, script } = quiet("campaign", "karte", shot, 218);
+  const { file, script } = quiet(ground, "karte", shot, year);
   const [{ scene, assets }, world, realms, facts, begun] = await Promise.all([
     loadSceneFile(file, script, null, { light: "day" }, { still: 1 }),
     json<World>("/world.json"),
@@ -515,7 +519,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
       const was = book.notes.find((n) => n.id === writing.id);
       const saved = new Date().toISOString();
       const spot = chosen?.spot ?? (chosen?.on.startsWith("places/") ? spotOf(chosen.on.slice(7)) : null);
-      void step({ put: { id: was?.id ?? `n${Date.now().toString(36)}`, on: chosen?.on ?? "map", when: was?.when ?? steps[at]?.id ?? "beginn", ...(spot ? { spot: { stage: "campaign", at: [Math.round(spot[0]), Math.round(spot[1])] } } : {}), text: area.value.trim(), state: "draft", saved } }, "Gespeichert als Entwurf.");
+      void step({ put: { id: was?.id ?? `n${Date.now().toString(36)}`, on: chosen?.on ?? "map", when: was?.when ?? steps[at]?.id ?? "beginn", ...(spot ? { spot: { stage: ground, at: [Math.round(spot[0]), Math.round(spot[1])] } } : {}), text: area.value.trim(), state: "draft", saved } }, "Gespeichert als Entwurf.");
     }, { class: "main" });
     const ready = () => (save.disabled = !area.value.trim());
     area.addEventListener("input", () => ((writing.text = area.value), ready()));
@@ -550,6 +554,9 @@ export async function main(store: Store = serverStore()): Promise<void> {
     const s = steps[at];
     slide.value = String(at);
     slide.setAttribute("aria-valuetext", s ? `${when(s)}: ${s.title}` : "Vor dem ersten Ereignis");
+    // Back leads to the beginning at last; forward to nothing where no later event changes the map.
+    before.disabled = at < 0;
+    after.disabled = !news.some((n, i) => n && i > at);
     count.textContent = `Ereignis ${at + 1} von ${steps.length}`;
     nowBox.replaceChildren(el("b", {}, when(s)), s?.title ?? "Die Karte, bevor die Geschichte beginnt");
     const thing = chosen && chosen.on !== "map";

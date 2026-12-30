@@ -1,8 +1,8 @@
 {
   "event": "battle-near-bibracte",
-  "hash": "a0c947a800419b185fdc58874a86af0bdd39219498a81cf245fb2b55c942d58f",
+  "hash": "27f14fbb8bd1ccb00b8afa61dd245ed730e0402bebe25a239e541d874dc899eb",
   "verdict": "supported",
-  "reason": "Caesar 1.24-1.26 has Caesar fight the Helvetii and the Boii; Landmark p20 places the battle near Bibracte and dates it to 58. The guessed year fits the consuls named in 1.6, and nothing contradicts it.",
+  "reason": "Caesar 1.24 [1]-[4] gives the hill and the Helvetian attack, 1.25 [6] the Boii joining in, and Landmark p20 places the fight near Bibracte. 1.24 [2] and 1.25 [1] put Caesar there in person; the year 58, marked guessed, follows the consuls of 1.6 [3] and nothing contradicts it.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

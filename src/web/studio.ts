@@ -3,7 +3,7 @@
  * shows that scene in the editor's view (src/web/editor.ts, grown out of the preview page): play, the time slider, the
  * beats, pan and zoom, stills drawn by headless Chrome, and the session (#248).
  */
-import { TITLE } from "../scene/settings.ts";
+import { MAP_OVER_TIME, TITLE } from "../scene/settings.ts";
 import { german } from "../studio/german.ts";
 import { el, minutes } from "./dom.ts";
 
@@ -76,7 +76,7 @@ async function list(): Promise<void> {
       "main",
       {},
       el("h1", {}, `${TITLE} studio · Szenen`),
-      el("p", {}, el("a", { href: "/?map" }, "Kampagnenkarte im Lauf des Krieges")),
+      MAP_OVER_TIME ? el("p", {}, el("a", { href: "/?map" }, "Kampagnenkarte im Lauf des Krieges")) : "",
       el("div", { class: "sub" }, `${scenes.length} Szenen in content/scenes/, ${scenes.filter((s) => !s.problem).length} bereit`),
       ...films,
     ),

@@ -14,8 +14,6 @@ import type { Lockable, Mark, Pair, Pos } from "../scene/model.ts";
 export interface Told {
   at(when: string): number;
   place(p: Pos): Pair;
-  /** Where the marks of a group stand at a second. */
-  marks(group: string, t: number): Pair[];
 }
 
 /** One effect. `Entry` is what stands in the scene file, `Now` what there is to draw at one second. */
@@ -39,8 +37,6 @@ export interface Kit<Entry extends Lockable = any, Now = any> {
   whole?: boolean;
   /** Part of a fight: the timeline lists it with the fights, not with the signs. */
   of_a_fight?: boolean;
-  /** The renderer cannot draw it yet: the issue that says so. A scene with an entry is refused until then. */
-  undrawn?: string;
   /** Every group an entry names; each must be known. */
   groups?(x: Entry): string[];
   /** Refuses an entry with an error that says what to change. Its times and places are read by the engine already. */
@@ -135,6 +131,21 @@ export interface Camps {
   folk?: Folk[];
 }
 
+/** One man where he stands at a second, for an effect that leaves troops or meets them. */
+export interface Soldier {
+  /** The same man at every second. */
+  id: string;
+  x: number;
+  y: number;
+  /** The ground or the deck under his feet, and how tall he is, in metres. */
+  z: number;
+  tall: number;
+  /** How far he has fallen, 0 to 1. */
+  low: number;
+  /** He runs from the fight. */
+  flees: boolean;
+}
+
 /** Where an effect stands: `H` gives the same number for the same block, `mpu` metres per layout unit, `i` its place in the list. */
 export interface Ground {
   H: (i: number, j?: number) => number;
@@ -142,6 +153,13 @@ export interface Ground {
   mpu: number;
   height(x: number, y: number): number;
   i: number;
+  /** How much smaller things are on wide pictures, and how many layout units one of the troops' own units is. */
+  size?: number;
+  unit?: number;
+  /** Metres to the water's edge, less than 0 on the water. */
+  shore?(x: number, y: number): number;
+  /** The men of a group at any second, in the size of this picture; those of a people on the move and its wagons without women and children. */
+  soldiers?(group: string, t: number): Soldier[];
 }
 /** What an effect puts on the ground at one second: pieces, soil, flames, smoke and glow, which the renderer lights and hides behind hills. */
 export type Stand<Now> = (out: Camps, now: Now, ground: Ground) => void;
@@ -156,8 +174,6 @@ export interface Site extends Omit<Ground, "i"> {
   marks: readonly Mark[];
   /** How tall a man stands in this picture, in metres of the ground. */
   man: number;
-  /** Metres to the water's edge, less than 0 on the water. */
-  shore?(x: number, y: number): number;
   /** For what `moves`: the place and heading so many metres back along the way it came, and how much it goes, 0 to 1. */
   way?: { back(s: number): { x: number; y: number; h: number }; go: number };
   /** How far it has come together, 0 to 1 (the group's `gathers`). */

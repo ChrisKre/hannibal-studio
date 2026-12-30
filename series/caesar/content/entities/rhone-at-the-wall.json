@@ -1,0 +1,10 @@
+{
+  "kind": "place",
+  "name": "the Rhône between Lake Geneva and the Jura",
+  "names": {
+    "caesar": "a lacu Lemanno, qui in flumen Rhodanum influit, ad montem Iuram"
+  },
+  "facts": [
+    "wall-from-the-lake-to-the-jura"
+  ]
+}

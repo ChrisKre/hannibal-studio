@@ -132,7 +132,7 @@ Each important city has a plan that tells it apart: the round harbour of Carthag
 
 ![Varro, Paullus and Hannibal at Cannae with their men](evidence/armies-over-time.jpg)
 
-Without a checkout: `node scratch/world-page/export.ts DIR` writes the same page as plain files.
+Without a checkout: `node scratch/world-page/export.ts DIR` writes the same page as plain files; `--series NAME` does it for another series, which names its stage and views in its [settings](../shared-studio/README.md#settings-of-a-series).
 
 ## The camera stands still
 

@@ -14,6 +14,7 @@ import { type Growing, growth } from "./growth/index.ts";
 import { type Highlight, highlight } from "./highlight/index.ts";
 import type { GroupKit, Kit } from "./kit.ts";
 import { paddock } from "./paddock/index.ts";
+import { type Rampart, rampart } from "./rampart/index.ts";
 import { type Smoke, smoke } from "./smoke/index.ts";
 import { type Flash, strike } from "./strike/index.ts";
 import { trek } from "./trek/index.ts";
@@ -21,7 +22,7 @@ import { type Volley, volley } from "./volley/index.ts";
 import { type Weather, weather } from "./weather/index.ts";
 import { wagonRing } from "./wagon-ring/index.ts";
 
-export const KITS: readonly Kit[] = [growth, smoke, fog, strike, arrow, highlight, volley, weather];
+export const KITS: readonly Kit[] = [growth, rampart, smoke, fog, strike, arrow, highlight, volley, weather];
 /** What a scene places as a group and is no troops: one line for each folder. */
 export const GROUP_KITS: readonly GroupKit[] = [camp, fire, paddock, trek, wagonRing];
 /** The one an element belongs to. */
@@ -29,6 +30,7 @@ export const groupKit = (element: string | undefined): GroupKit | undefined => G
 /** Their lists in a scene file. */
 export interface KitLists {
   growth?: Growing[];
+  ramparts?: Rampart[];
   smoke?: Smoke[];
   fog?: Fog[];
   flashes?: Flash[];

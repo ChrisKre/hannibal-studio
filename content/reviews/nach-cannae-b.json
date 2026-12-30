@@ -1,6 +1,6 @@
 {
   "script": "nach-cannae-b",
-  "hash": "5b6bf4643670368561ef6dd00e1007d6b51975c41de12ad69052ba69a07c7dba",
+  "hash": "46f6c1ed864db70275d4b79b7ceb7f269facaaf153566e52d64426539e1efe86",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -241,6 +241,27 @@
       "text": "Tausende aber blieben in den Zelten und ergeben sich jetzt, und das wird man ihnen in Rom nicht vergessen.",
       "verdict": "supported",
       "reason": "Livy 22.60 [22]-[27], 22.61 [1]-[3]"
+    },
+    {
+      "beat": "feld-paullus",
+      "n": 1,
+      "text": "Dann lässt Hannibal seine eigenen Toten begraben.",
+      "verdict": "supported",
+      "reason": "Livy 22.52 says he ordered the bodies of his own men gathered for burial, and Goldsworthy p214 places this after the camps were taken"
+    },
+    {
+      "beat": "feld-paullus",
+      "n": 2,
+      "text": "Die Römer bleiben liegen, wo sie gefallen sind.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p214 says the rest of the Romans were left where they fell"
+    },
+    {
+      "beat": "feld-paullus",
+      "n": 3,
+      "text": "Nur nach dem Konsul Paullus soll er suchen lassen, damit auch er ein ehrenvolles Begräbnis bekommt.",
+      "verdict": "supported",
+      "reason": "Livy 22.52 reports from some authors that the consul was searched for and buried, which \"soll\" reflects, and Hoyos c12.5 says he was buried with honour"
     },
     {
       "beat": "canusium-stadt",

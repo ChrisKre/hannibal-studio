@@ -709,7 +709,7 @@ const FADE = 0.5;
 
 /** Every entry of the shared collection's effects in a scene, with its place in its list and what the scene tells it. */
 export function kitEntries(s: Scene): { kit: Kit; list: string; i: number; x: any; told: Told }[] {
-  const told: Told = { at: (w) => timeOf(w, s.beats), place: (p) => place(s.route, p, s.named), marks: (id, t) => groupAt(s, s.file.groups.find((g) => g.id === id)!, t).map((m) => [m.x, m.y]) };
+  const told: Told = { at: (w) => timeOf(w, s.beats), place: (p) => place(s.route, p, s.named) };
   return KITS.flatMap((kit) => ((s.file as unknown as Record<string, unknown[]>)[kit.list] ?? []).map((x, i) => ({ kit, list: kit.list, i, x, told })));
 }
 

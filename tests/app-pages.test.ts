@@ -8,7 +8,7 @@ import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { afterEach, test } from "node:test";
 import { type Fact, Project, type Script, scriptHash } from "../src/check/content.ts";
-import { pagesData, writePages } from "../src/app/pages.ts";
+import { boardsOf, pagesData, pagesSeries, writePages } from "../src/app/pages.ts";
 
 const made: string[] = [];
 afterEach(() => {
@@ -60,6 +60,29 @@ function project() {
   return { root, p, put };
 }
 
+test("a listening page: its link, both scripts it reads, and a mark when it reads an older script", () => {
+  const t = project();
+  t.put("content/scripts/s-two.json", { title: "T2", language: "de", beats: [{ id: "c1", text: "Er kommt an.", see: "A lake", facts: ["sheep-800"] }] });
+  const url = "https://claude.ai/artifact/invented";
+  t.put("content/listening.json", { two: { url, scripts: ["s", "s-two"] } });
+  const at = (id: string) => pagesData(new Project(t.root), "2026-12-07T00:00:00Z").episodes.find((e) => e.id === id)!;
+  const two = at("two");
+  assert.deepEqual(two.listen, { url, old: false });
+  assert.deepEqual([two.script!.id, ...two.more.map((x) => x.id)], ["s", "s-two"]);
+  assert.equal(two.counts.beats, 2);
+  assert.ok(two.facts.includes("sheep-800"));
+  assert.ok(two.links.some((l) => l.url === url));
+  assert.equal(at("one").listen, undefined);
+  t.put("content/listening.json", { two: { url, scripts: ["s-before", "s-two"] } });
+  assert.deepEqual(at("two").listen, { url, old: true });
+  assert.deepEqual(at("two").more, []);
+});
+
+test("every episode of the series has a listening page that reads its script of today", () => {
+  const d = pagesData(new Project(join(import.meta.dirname, "..")), "2026-12-30T00:00:00Z", []);
+  assert.deepEqual(d.episodes.filter((e) => e.script && (!e.listen || e.listen.old)).map((e) => e.id), []);
+});
+
 test("an outline episode: parts, counts, open questions, setups paid off or not, links", () => {
   const t = project();
   const d = pagesData(t.p, "2026-12-07T00:00:00Z");
@@ -109,4 +132,31 @@ test("the data carries no passage text and no quoted words; pages writes the pag
   const json = readFileSync(join(out, "data", "pages.json"), "utf8");
   for (const w of ["salt lake at dawn", "Some say it was eight hundred"]) assert.ok(!json.includes(w), w);
   assert.equal(JSON.parse(json).episodes.length, 2);
+});
+
+test("a series with a folder of its own: its own page, links into its folder, the shared look named once", () => {
+  const repo = join(import.meta.dirname, "..");
+  assert.deepEqual(pagesSeries(repo).folder, "");
+  assert.equal(pagesSeries(repo).nightly, true);
+  const own = pagesSeries(join(repo, "series", "stuttgart"));
+  assert.equal(own.folder, "series/stuttgart/");
+  assert.equal(own.nightly, false, "no run picks its comments up unless its settings say so");
+  assert.notEqual(own.page, pagesSeries(repo).page, "never the page of another series");
+  const d = pagesData(new Project(join(repo, "series", "stuttgart")), "x", []);
+  assert.equal(d.elements, null);
+  assert.match(d.shared_elements!, /#elements$/);
+  for (const e of d.episodes) assert.match(e.links[0]!.url, /\/series\/stuttgart\/content\/episodes\//);
+  assert.equal(pagesData(project().p, "x").shared_elements, undefined);
+});
+
+test("a storyboard without a scene shows its drawn pictures", () => {
+  const t = project();
+  t.put("content/briefs/s.json", { script: "s", episode: "two", version: 2, beats: [{ id: "b1", sources: [] }, { id: "b2", sources: [] }] });
+  t.put("renders/boards/s/v1/b2.jpg", "old");
+  t.put("renders/boards/s/v2/b1.jpg", "one");
+  t.put("renders/boards/s/v2/b1-2.png", "two");
+  const [b1, b2] = boardsOf(t.root, "two")[0]!.beats;
+  assert.equal(b1!.still_file, "stills/two/v2/b1.jpg");
+  assert.equal(b1!.also_file, "stills/two/v2/b1-2.png");
+  assert.equal(b2!.still_file, null, "never the picture of another version");
 });

@@ -1,8 +1,8 @@
 {
   "event": "rhone-crossing-fails",
-  "hash": "daf005e276b47a3b936a44c97b6fa9e71610dc5d3de7f0cab6d890611405947b",
+  "hash": "0b0ef402c54e76bc063ab786f9933add9c65d4ded05d14250a9a4480d4351504",
   "verdict": "supported",
-  "reason": "Caesar 1.8 places the failed attempts at the Rhône after the refusal on the appointed day, the Ides of April (1.7), which fits the guessed April to May.",
+  "reason": "Caesar 1.8 [1] gives the line from Lake Geneva to the Jura and 1.8 [4] the failed attempts, which follow the refusal on the Ides of April (1.7 [5]), so the guessed April to May holds. 1.8 [1]-[3] has Caesar with his legion at the works and refusing the returning envoys himself; the repulse in [4] names only soldiers, but nothing puts him elsewhere.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

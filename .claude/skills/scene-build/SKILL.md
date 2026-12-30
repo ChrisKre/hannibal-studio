@@ -1,6 +1,6 @@
 ---
 name: scene-build
-description: Build a whole scene of the Hannibal studio from its storyboard (the brief), through the studio tools, and make it ready before the owner sees it: groups, places, intentions, keys, camera, words, light, checked for ground, pace and colour. Also the later pass over a scene the owner adjusted, which keeps his locked hand. Use when a brief is approved and its scene is due, or the owner asks for a draft scene, or a scene needs another pass.
+description: Build a whole scene, for any series of this studio, from its storyboard (the brief), through the studio tools, and make it ready before the owner sees it, with groups, places, intentions, keys, camera, words, light, checked for ground, pace and colour. Also the later pass over a scene the owner adjusted, which keeps his locked hand. Use when a brief is approved and its scene is due, or the owner asks for a draft scene, or a scene needs another pass.
 ---
 
 # Scene build: from the brief to a scene the owner only adjusts

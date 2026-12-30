@@ -10,8 +10,8 @@
 
 ## What you see
 
-1. **The overview.** All 30 episodes with status, length, open questions and facts still to approve.
-2. **A page per episode.** The script sentence by sentence, coloured by the fact-checker's verdict, each with its facts, or the outline while there is no script.
+1. **The overview.** All 30 episodes with a link to listen, status, length, open questions and facts still to approve.
+2. **A page per episode.** The script sentence by sentence, coloured by the fact-checker's verdict, each with its facts, or the outline while there is no script. On top the link to the page that reads it aloud.
 3. **The storyboard.** A card per beat with its picture, what happens, what it rests on, and the sound under "Listen".
 4. **The series plan, the visual elements, the sounds**, each on its own page. A separate page keeps the elements of the old look, as a record only.
 
@@ -33,13 +33,19 @@
 - **No words of your books are on the page,** and no passage texts, only claims and where they come from.
 - **Pictures of old elements exist only there.** They are never removed or overwritten.
 
+## A page for each series
+
+**Each series has a page of its own,** built by the same code: add `--series NAME`. Caesar's is [here](https://claude.ai/artifact/BXRDJu4yThH4QgKJgv7yXu). Its address and whether a routine reads its comments at night stand in the [settings of the series](../shared-studio/README.md#settings-of-a-series). Without a routine, comments wait until you say "sent", and the page says so. The visual elements are shared, so every page links to the one list.
+
 ## How it is made
 
 | Step | Command | Code | Format |
 |---|---|---|---|
-| Build the pages | `npm run pages -- OUT` | `src/app/pages.ts`, `src/app/episode-page.html` | [What it shows](formats.md#episode-pages) |
+| Build the pages | `npm run pages -- OUT [--series NAME]` | `src/app/pages.ts`, `src/app/episode-page.html` | [What it shows](formats.md#episode-pages) |
 | Turn a round into issues | `npm run storyboard -- round STORE.json` | `src/scene/feedback.ts` | [Storyboard feedback](formats.md#storyboard-feedback) |
 | Pick up everything else | The Read routine, step 7 | | [Routines](../../routines.md#read-daily) |
+
+**A new listening page, or a new script id:** change the episode's line in `content/listening.json` ([format](formats.md#listening-pages-contentlisteningjson)) in the same pull request, then build and publish the pages again.
 
 ## Other features
 

@@ -14,6 +14,7 @@ import style from "../../data/block-style.json" with { type: "json" };
 import { type BlockGround, type Footing, footing, held, TILT } from "../scene/block-ground.ts";
 import type { Block, Plan, Portrait, Prop } from "../scene/blocks.ts";
 import { Banners } from "../kits/banner/draw.ts";
+import { raisedOn } from "../kits/rampart/ground.ts";
 import type { CityStand, Realms } from "../scene/block-map.ts";
 import type { CityModels } from "../kits/cities/draw.ts";
 import type { Troops, View } from "../scene/model.ts";
@@ -143,7 +144,7 @@ export class BlockRenderer {
     }
     let rest = p.blocks;
     for (const [look, f] of this.figures) {
-      if (look === p.troops) rest = f.draw(p.blocks, this.on, p.t);
+      if (look === p.troops) rest = f.draw(p.blocks, p.raised ? raisedOn(this.on, p.raised.list, p.raised.u) : this.on, p.t);
       else f.clear();
     }
     return rest;

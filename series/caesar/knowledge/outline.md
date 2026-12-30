@@ -118,4 +118,4 @@ Gallic War = BG, Civil War = BC, both by Caesar; BG 8 is by his officer Hirtius.
 - **Fullest:** episode 20. If it bursts, Zela moves to the end of 19.
 - **Causes.** "Helps set off the great revolt" (8 to 9) is Caesar's own account (BG 7.1); a script says it as his.
 
-Shapes are those of the [dramaturg](../../../docs/design/roles/dramaturg.md), never the same twice in a row. They are a first idea; the beat sheet decides.
+Shapes are those of the [dramaturg](../../../.claude/skills/dramaturg/SKILL.md), never the same twice in a row. They are a first idea; the beat sheet decides.
