@@ -1,8 +1,8 @@
 {
   "event": "ilipa-battle",
-  "hash": "cf32ca6a5b91584c57c4c27b654c2999774d660e3ad6432c9bdadb4f507f782a",
+  "hash": "30a839803fb794a498d8b0034af4978c3e1da7c2cde2ccc92d4d468f66e8889a",
   "verdict": "supported",
-  "reason": "Polybius 11.20 places the camps near Ilipa and 11.22 has Scipio leading in person; Livy 28.16 has Carthage driven from Spain, and the guessed 206 matches Hoyos c10.2.",
+  "reason": "Polybius 11.20 places the camps near Ilipa, Polybius 11.22 and Livy 28.14 show Scipio commanding there in person, Livy 28.16 credits him with expelling Carthage from Spain, and the guessed year 206 agrees with Goldsworthy p279 and Hoyos 2003 c13.1; Livy 28.12 names the town Silpia, which Hoyos 2015 c10.2 treats as a corrupt form of the name.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

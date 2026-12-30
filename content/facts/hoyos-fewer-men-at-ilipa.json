@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos finds Livy's figures for Hasdrubal's army at Ilipa, 50,000 on foot and 4,500 horse, more plausible than Polybius's 70,000 on foot and 4,000 horse, which he thinks were probably inflated in Polybius's source to make Scipio's victory shine",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c10.2"
+    }
+  ],
+  "hook": "How big was the army Scipio beat at Ilipa?",
+  "status": "compared",
+  "compared": {
+    "hash": "33cb526ae8d303713fc661c44ed56154fb93859eec584403286e5b8f32adc947"
+  }
+}
