@@ -77,6 +77,19 @@ test("Realms: a line keeps its ends when smoothed, and a river line follows the 
   assert.ok(withRiver[0]!.stretches[0]!.points.length > 50);
 });
 
+test("Realms: a whole stage's rivers are joined once, not for every border line", () => {
+  // As many pieces and points as Gaul has: joined anew for each of 16 lines, the map page stood still for a minute.
+  const rivers = { lines: Array.from({ length: 600 }, (_, k) => ({ points: Array.from({ length: 130 }, (_, i): Xy => [k * 2000 + 300 * Math.sin(i / 9), i * 1000]) })) };
+  const guide = (k: number): Xy[] => [[k * 2000, 0], [k * 2000, 60000], [k * 2000, 120000]];
+  const first = snapToRiver(guide(3), rivers)!;
+  let read = 0;
+  const lines = rivers.lines;
+  Object.defineProperty(rivers, "lines", { get: () => (read++, lines) });
+  for (let k = 0; k < 16; k++) assert.ok(snapToRiver(guide(k), rivers)!.length > 100);
+  assert.deepEqual(snapToRiver(guide(3), rivers), first);
+  assert.equal(read, 0, "the rivers are not gone through again");
+});
+
 test("Realms: a realm file names lines, sides, kinds and edges that exist", () => {
   const bad = structuredClone(toy);
   bad.areas.push({ ...bad.areas[0]!, outline: [{ line: "nowhere", edge: "firm" }] });

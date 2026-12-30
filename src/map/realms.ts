@@ -106,13 +106,21 @@ export function smoothLine(pts: Xy[], rounds = 3): Xy[] {
   return q;
 }
 
-/**
- * The drawn river between the points nearest to a border line's two ends, when both lie within `maxM` of a drawn
- * river; otherwise null. The stage's rivers come in pieces between confluences, so the pieces are joined where an end
- * lies within `joinM` of another piece, and the way is the shortest along them. It runs from the line's first point
- * to its last, which stay as they are so that an outline still closes where the next piece begins.
- */
-export function snapToRiver(line: Xy[], rivers: RiverLines, maxM = 15000, joinM = 10000): Xy[] | null {
+interface RiverWays {
+  pts: Xy[];
+  /** From each point to the next ones along the rivers, and how far. */
+  adj: [number, number][][];
+}
+/** The ways along a stage's rivers are the same for every line and every moment, and take long to join: worked out once. */
+const waysOf = new WeakMap<RiverLines, Map<number, RiverWays>>();
+function riverWays(rivers: RiverLines, joinM: number): RiverWays {
+  let kept = waysOf.get(rivers);
+  if (!kept) waysOf.set(rivers, (kept = new Map()));
+  let w = kept.get(joinM);
+  if (!w) kept.set(joinM, (w = joinRivers(rivers, joinM)));
+  return w;
+}
+function joinRivers(rivers: RiverLines, joinM: number): RiverWays {
   const pts: Xy[] = [];
   const adj: [number, number][][] = [];
   const add = (a: number, b: number) => {
@@ -130,7 +138,6 @@ export function snapToRiver(line: Xy[], rivers: RiverLines, maxM = 15000, joinM 
     for (let i = first + 1; i < pts.length; i++) add(i - 1, i);
     if (pts.length > first) ends.push(first, pts.length - 1);
   }
-  if (!pts.length) return null;
   // Join each piece's ends to the nearest point of any other piece close by: the confluences.
   const pieceOf = new Int32Array(pts.length);
   {
@@ -142,15 +149,37 @@ export function snapToRiver(line: Xy[], rivers: RiverLines, maxM = 15000, joinM 
       k++;
     }
   }
+  // Plain numbers side by side: a stage has some 1,000 ends and 80,000 points, and every pair is looked at.
+  const [xs, ys] = [Float64Array.from(pts, (p) => p[0]), Float64Array.from(pts, (p) => p[1])];
   for (const e of ends) {
-    let [best, bd] = [-1, joinM];
-    for (let i = 0; i < pts.length; i++) {
-      if (pieceOf[i] === pieceOf[e]) continue;
-      const d = Math.hypot(pts[i]![0] - pts[e]![0], pts[i]![1] - pts[e]![1]);
-      if (d < bd) [best, bd] = [i, d];
+    let best = -1;
+    let bd = joinM;
+    const [x, y, own] = [xs[e]!, ys[e]!, pieceOf[e]!];
+    for (let i = 0; i < xs.length; i++) {
+      const dx = xs[i]! - x;
+      const dy = ys[i]! - y;
+      // Most points are far off: ruled out without the root.
+      if (dx >= bd || -dx >= bd || dy >= bd || -dy >= bd || pieceOf[i] === own) continue;
+      const d = Math.hypot(dx, dy);
+      if (d < bd) {
+        best = i;
+        bd = d;
+      }
     }
     if (best >= 0) add(e, best);
   }
+  return { pts, adj };
+}
+
+/**
+ * The drawn river between the points nearest to a border line's two ends, when both lie within `maxM` of a drawn
+ * river; otherwise null. The stage's rivers come in pieces between confluences, so the pieces are joined where an end
+ * lies within `joinM` of another piece, and the way is the shortest along them. It runs from the line's first point
+ * to its last, which stay as they are so that an outline still closes where the next piece begins.
+ */
+export function snapToRiver(line: Xy[], rivers: RiverLines, maxM = 15000, joinM = 10000): Xy[] | null {
+  const { pts, adj } = riverWays(rivers, joinM);
+  if (!pts.length) return null;
   const nearest = (p: Xy) => {
     let [k, d] = [-1, Infinity];
     pts.forEach((q, i) => {
