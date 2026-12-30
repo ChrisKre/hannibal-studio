@@ -1,0 +1,43 @@
+{
+  "number": 13,
+  "title": "Der Würfel",
+  "status": "outline",
+  "span": {
+    "from": "50",
+    "to": "49-01"
+  },
+  "question": "Warum fängt jemand einen Bürgerkrieg an?",
+  "events": [],
+  "threads": [
+    "wer-erzaehlt-das",
+    "pompeius-und-julia"
+  ],
+  "sets_up": [
+    {
+      "thread": "pompeius-und-julia",
+      "events": []
+    }
+  ],
+  "pays_off": [
+    {
+      "thread": "pompeius-und-julia",
+      "events": [],
+      "recalls": [
+        "die-herren-des-meeres",
+        "am-ende-der-welt"
+      ]
+    },
+    {
+      "thread": "wer-erzaehlt-das",
+      "events": [],
+      "recalls": [
+        "die-bruecke-ueber-den-rhein"
+      ]
+    }
+  ],
+  "gaps": [
+    "No facts yet. Main passages: Civil War 1.1 to 1.8; Plutarch, Caesar 28 to 32; Suetonius 20 and 26 to 33",
+    "Writers disagree: in his Civil War Caesar is simply in Ariminum and never names the Rubicon (1.8); the pause at the river and the die are in Plutarch, Caesar 32 and Suetonius 31 to 32"
+  ],
+  "note": "Season 2, Bürgerkrieg. Turning point: the tribunes who spoke for him flee from Rome. Main battle or decision: the decision at the Rubicon. Shape, a first idea: political-thriller. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet."
+}

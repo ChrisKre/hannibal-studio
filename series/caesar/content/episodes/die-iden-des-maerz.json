@@ -1,0 +1,48 @@
+{
+  "number": 22,
+  "title": "Die Iden des März",
+  "status": "outline",
+  "span": {
+    "from": "45",
+    "to": "44"
+  },
+  "question": "Wer tötet einen Mann, der allen verziehen hat?",
+  "events": [],
+  "threads": [
+    "wer-erzaehlt-das",
+    "decimus-brutus",
+    "die-gnade"
+  ],
+  "sets_up": [],
+  "pays_off": [
+    {
+      "thread": "decimus-brutus",
+      "events": [],
+      "recalls": [
+        "die-herren-des-meeres",
+        "alesia",
+        "ilerda"
+      ]
+    },
+    {
+      "thread": "die-gnade",
+      "events": [],
+      "recalls": [
+        "sechzig-tage",
+        "pharsalos"
+      ]
+    },
+    {
+      "thread": "wer-erzaehlt-das",
+      "events": [],
+      "recalls": [
+        "die-auswanderer"
+      ]
+    }
+  ],
+  "gaps": [
+    "No facts yet. Main passages: Plutarch, Caesar 57 to 69, Brutus; Suetonius 75 to 82; Appian 2 (White's chapters 16 to 20)",
+    "Writers disagree on who kept Antony outside: Decimus Brutus (Plutarch, Caesar 66) or Trebonius (Plutarch, Brutus 17; Appian 2, White's chapter 16)"
+  ],
+  "note": "Season 2, Bürgerkrieg. Turning point: Caesar means to stay at home; Decimus Brutus talks him into coming. Main battle or decision: the murder on 15 March 44; Rome does not get its republic back. Shape, a first idea: political-thriller. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet."
+}

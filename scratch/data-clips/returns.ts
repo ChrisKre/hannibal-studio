@@ -11,8 +11,8 @@ import { plate } from "./parts.ts";
 declare const d3: any;
 
 const FOOT = 862, year = (g: Ctx, s: string, t: number, a: number) => write(g, s, 96, 960, 96, { color: "#ffffff", weight: 600, alpha: seg(t, a, a + 0.4) });
-const ground = (g: Ctx, base: string, way: string) => { g.fillStyle = base; g.fillRect(-900, 752, W + 1800, 900); g.fillStyle = way; g.beginPath(); g.moveTo(930, 752); g.lineTo(1010, 752); g.lineTo(1900, 1500); g.lineTo(60, 1500); g.fill(); };
-const gatePosts = (g: Ctx, rise = 1) => { for (const x of [960 - LEAF - 24, 960 + LEAF]) { const h = 730 * rise; g.fillStyle = "#1c2531"; g.fillRect(x, 900 - h, 24, h); g.fillStyle = "rgba(190,206,226,.4)"; g.fillRect(x, 900 - h, 4, h); } };
+export const ground = (g: Ctx, base: string, way: string) => { g.fillStyle = base; g.fillRect(-900, 752, W + 1800, 900); g.fillStyle = way; g.beginPath(); g.moveTo(930, 752); g.lineTo(1010, 752); g.lineTo(1900, 1500); g.lineTo(60, 1500); g.fill(); };
+export const gatePosts = (g: Ctx, rise = 1) => { for (const x of [960 - LEAF - 24, 960 + LEAF]) { const h = 730 * rise; g.fillStyle = "#1c2531"; g.fillRect(x, 900 - h, 24, h); g.fillStyle = "rgba(190,206,226,.4)"; g.fillRect(x, 900 - h, 4, h); } };
 
 // 1. The fence comes. Post by post, field by field, until the way out is a gate.
 const DROPS = [1.4, 2.4, 3.3, 4.1];
@@ -28,7 +28,7 @@ function fenceComes(g: Ctx, t: number) {
 }
 
 // 2. The control: a person before the gate, a torch, a card, a leaf that opens just wide enough.
-function control(g: Ctx, t: number) {
+export function control(g: Ctx, t: number) {
   const walk = clamp(t / 2.6), out = seg(t, 5.4, 7.6), open = 0.42 * seg(t, 4.6, 5.4) * (1 - seg(t, 7.7, 8.25));
   cam(g, mix(1.08, 1.24, ease(t / 9)), 960, 600, () => {
     sky(g, [1360, 150]); trees(g, 640, 2, 130, "#0c131e"); village(g, 742, (o) => (o > 0.4 ? 1 : 0)); fog(g, 480, t * 22, 0.9); ground(g, "#0d131b", "#141c27");
@@ -67,7 +67,7 @@ function years(g: Ctx, t: number) {
 
 // 5. One view, four years: the border closes in. Posts, then low wire and people who leave, then the high fence, then a heavier one.
 const YEARS: [number, string][] = [[0, "1945"], [6, "1952"], [13, "1967"], [19, "1988"]];
-function closingIn(g: Ctx, t: number) {
+export function closingIn(g: Ctx, t: number) {
   const n = YEARS.findLastIndex(([a]) => t >= a), since = t - YEARS[n][0], knock = (a: number) => (t > a ? 6 * Math.exp(-(t - a) * 9) * Math.sin((t - a) * 70) : 0), shake = [14.2, 14.9, 15.6, 16.3, 20.4, 21.1, 21.8, 22.5].reduce((q, a) => q + knock(a), 0);
   const gone = (o: number) => (o < 0.34 ? 1 - seg(t, 9.2 + o * 6, 9.35 + o * 6) : 1), night_ = [0.25, 0.55, 0.8, 1][n];
   cam(g, mix(0.88, 1.04, ease(t / 25)), 960, 540 + shake, () => {

@@ -1,0 +1,32 @@
+{
+  "number": 3,
+  "title": "Der Tag an der Sabis",
+  "status": "outline",
+  "span": {
+    "from": "57",
+    "to": "57"
+  },
+  "question": "Was tut ein Feldherr, wenn für Befehle keine Zeit bleibt?",
+  "events": [],
+  "threads": [
+    "labienus",
+    "die-zehnte"
+  ],
+  "sets_up": [
+    {
+      "thread": "labienus",
+      "events": []
+    },
+    {
+      "thread": "die-zehnte",
+      "events": []
+    }
+  ],
+  "pays_off": [],
+  "gaps": [
+    "No facts yet. Main passages: Gallic War 2",
+    "Writers disagree: of 60,000 Nervii hardly 500 could still fight (Gallic War 2.28), yet three years later they besiege a legion (5.38 to 5.42)",
+    "Which river the Sabis was is argued about: a fact is needed before any map"
+  ],
+  "note": "Season 1, Gallien. Turning point: the Nervii break out of the wood while the Romans build their camp; Caesar takes a soldier's shield and goes to the front, Labienus sends the Tenth back. Main battle or decision: battle at the Sabis. Shape, a first idea: fog. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet."
+}

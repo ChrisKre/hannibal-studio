@@ -1,0 +1,37 @@
+{
+  "number": 18,
+  "title": "Pharsalos",
+  "status": "outline",
+  "span": {
+    "from": "48",
+    "to": "48"
+  },
+  "question": "Wie schlägt man ein doppelt so großes Heer?",
+  "events": [],
+  "threads": [
+    "wer-erzaehlt-das",
+    "pompeius-und-julia",
+    "die-gnade"
+  ],
+  "sets_up": [
+    {
+      "thread": "die-gnade",
+      "events": []
+    }
+  ],
+  "pays_off": [
+    {
+      "thread": "pompeius-und-julia",
+      "events": [],
+      "recalls": [
+        "der-wuerfel"
+      ]
+    }
+  ],
+  "gaps": [
+    "No facts yet. Main passages: Civil War 3.75 to 3.99; Plutarch, Caesar 40 to 46",
+    "Writers disagree: about 15,000 of Pompey's men dead (Civil War 3.99), or not more than 6,000 soldiers (Asinius Pollio in Plutarch, Caesar 46)",
+    "\"Doppelt so groß\" rests on Caesar's own count, 22,000 against 45,000 (Civil War 3.88 and 3.89): if research cannot support it, the question changes"
+  ],
+  "note": "Season 2, Bürgerkrieg. Turning point: Caesar sees the mass of cavalry and forms a fourth line of six cohorts. Main battle or decision: battle of Pharsalus; he spares Brutus. Shape, a first idea: countdown. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet."
+}

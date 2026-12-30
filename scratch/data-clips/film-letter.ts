@@ -1,0 +1,112 @@
+/** The letter of 1937 and what came of it, told in pictures that fill the frame; then the tracks in the snow. All drawn, no photo is shown as one. */
+import { clamp, ease, H, mix, seg, W } from "./kit.ts";
+import type { Ctx, P } from "./kit.ts";
+import type { Shot } from "./film.ts";
+import { FACE, sheet, write } from "./names-night.ts";
+import { off, on, span, spoken } from "./spoken.ts";
+import { blend, INK, plate, stamp, TYPE, wide } from "./parts.ts";
+import { all, DIM, envelope, grime, lampOver, sheetPaper, strike, wood } from "./film-kit.ts";
+import { BLACK, cam, fog, glow, lens, old_, person, rnd, sky, trees, village } from "./opening.ts";
+declare const d3: any;
+
+export const LETTER: Shot[] = (() => {
+
+  // The machine: roller, paper, and one arm that comes up with each letter.
+  const DATE = "den 14. Juni 1937", STEP = 0.27;
+  function machine(g: Ctx, t: number) {
+    const s = t - 95, n = Math.floor(clamp((s - 0.35) / (STEP * DATE.length)) * DATE.length), ph = clamp(((s - 0.35) / STEP) % 1), up = n < DATE.length && s > 0.35 ? Math.sin(Math.PI * clamp(ph * 1.5)) : 0; all(g, "#0a0705"); lampOver(g, 1400, 60, 1300, 0.55);
+    cam(g, mix(1.0, 1.2, s / 5.6), mix(900, 1060, s / 5.6), mix(560, 500, s / 5.6) + up * 1.5, () => {
+      const cw = 45, px = 1010 - n * cw; g.save(); g.shadowColor = "#000"; g.shadowBlur = 50; g.drawImage(sheetPaper(), 0, 0, 1500, 700, px - 260, -200, 1700, 760); g.restore(); g.save(); g.translate(px, 0); strike(g, DATE, 0, 420, 75, n); g.restore();
+      const r = g.createLinearGradient(0, 520, 0, 720); r.addColorStop(0, "#07090b"); r.addColorStop(0.25, "#39404a"); r.addColorStop(0.5, "#14181d"); r.addColorStop(1, "#050607"); g.fillStyle = r; g.fillRect(-400, 520, 2700, 190); g.fillStyle = "#8f98a4"; g.fillRect(-400, 512, 2700, 9); g.fillStyle = "#2a2f36"; for (let i = 0; i < 46; i++) g.fillRect(-300 + i * 60, 521, 3, i % 5 ? 14 : 26);
+      g.fillStyle = "#c6ccd3"; for (const x of [-60, 60]) g.fillRect(1010 + x - 5, 340, 10, 190); g.fillStyle = "#171b20"; g.beginPath(); g.arc(960, 1330, 640, Math.PI, 0); g.fill();
+      // The arms lie in a fan; one of them stands up and hits.
+      for (let i = 0; i < 31; i++) { const a = Math.PI + 0.35 + (i / 30) * 2.44; g.strokeStyle = i % 2 ? "#5b636d" : "#79828e"; g.lineWidth = 8; g.beginPath(); g.moveTo(960 + Math.cos(a) * 300, 1330 + Math.sin(a) * 300); g.lineTo(960 + Math.cos(a) * 585, 1330 + Math.sin(a) * 585); g.stroke(); g.fillStyle = "#aeb7c2"; g.save(); g.translate(960 + Math.cos(a) * 596, 1330 + Math.sin(a) * 596); g.rotate(a + Math.PI / 2); g.fillRect(-11, -20, 22, 32); g.restore(); }
+      if (up > 0.02) { const k = up, bx = 960 + (rnd(n) - 0.5) * 420, tx = mix(bx, 1028, k), ty = mix(800, 424, k); g.strokeStyle = "#cfd6de"; g.lineWidth = 11; g.beginPath(); g.moveTo(mix(bx, 985, 0.5), 1050); g.quadraticCurveTo(bx, 850, tx, ty + 20); g.stroke(); g.fillStyle = "#e6ebf0"; g.fillRect(tx - 24, ty - 42, 48, 64); }
+      for (let r_ = 0; r_ < 2; r_++) for (let i = 0; i < 12; i++) { const hit = up > 0.3 && i === (n * 5) % 12 && r_ === n % 2, x = 330 + i * 116 + r_ * 50, y = 985 + r_ * 96 + (hit ? 18 : 0); g.fillStyle = "#050505"; g.beginPath(); g.ellipse(x, y + 9, 47, 34, 0, 0, 7); g.fill(); g.fillStyle = "#d9d2c0"; g.beginPath(); g.ellipse(x, y, 45, 31, 0, 0, 7); g.fill(); g.fillStyle = "#14130f"; g.beginPath(); g.ellipse(x, y, 38, 25, 0, 0, 7); g.fill(); g.fillStyle = "#d9d2c0"; g.font = `600 32px ${FACE}`; g.textAlign = "center"; g.fillText("QWERTZUIOPASDFGHJKLYXCVB"[i + r_ * 12], x, y + 11); }
+    }); lens(g, t, 0.85);
+  }
+  const slide = spoken("brief-stuertz", 2, "geheimen");
+  function closing(g: Ctx, t: number) { const s = t - 100.6, hit = seg(t, slide - 0.12, slide + 0.02), shake = t > slide ? 9 * Math.exp(-(t - slide) * 9) * Math.sin((t - slide) * 70) : 0, k = seg(t, 100.8, 102.0), shut = t > slide - 0.55; wood(g); cam(g, mix(1.05, 1.32, ease(s / 4.6)), 960, 560 + shake, () => { lampOver(g, 700, 300, 1100, 0.55); envelope(g, 960, 620, 1.25, -0.05, shut ? { secret: hit } : { open: 1 - seg(t, slide - 1.0, slide - 0.6), letter: 1 - k }); }); lens(g, t, 0.9); }
+  /** The man at his desk, against the window. We have no picture of him, so there is no face. */
+  function office(g: Ctx, t: number) {
+    const s = t - on("brief-stuertz", 3); all(g, "#07080a"); cam(g, mix(1.0, 1.14, ease(s / 5.4)), mix(900, 1010, ease(s / 5.4)), 540, () => {
+      for (const x of [560, 1060, 1560]) { const w = g.createLinearGradient(0, 60, 0, 700); w.addColorStop(0, "#8fa3ba"); w.addColorStop(1, "#45566a"); g.fillStyle = w; g.fillRect(x - 170, 60, 340, 640); glow(g, x, 340, 460, "150,176,206", 0.22); g.fillStyle = "#0a0c10"; g.fillRect(x - 7, 60, 14, 640); for (const y of [220, 420]) g.fillRect(x - 170, y, 340, 12); }
+      g.save(); g.globalCompositeOperation = "lighter"; for (const x of [560, 1060, 1560]) { const b = g.createLinearGradient(0, 700, 0, 1200); b.addColorStop(0, "rgba(130,156,188,.16)"); b.addColorStop(1, "rgba(130,156,188,0)"); g.fillStyle = b; g.beginPath(); g.moveTo(x - 170, 700); g.lineTo(x + 170, 700); g.lineTo(x + 20, 1300); g.lineTo(x - 620, 1300); g.fill(); } g.restore();
+      g.fillStyle = "#040506"; person(g, 1080, 1130, 2.1); g.fillRect(560, 850, 1120, 330); g.fillStyle = "rgba(150,176,206,.35)"; g.fillRect(560, 848, 1120, 4); g.fillStyle = "#040506"; g.fillRect(700, 806, 150, 44); g.fillRect(1430, 700, 12, 150); g.beginPath(); g.moveTo(1350, 730); g.lineTo(1390, 670); g.lineTo(1490, 670); g.lineTo(1530, 730); g.fill(); lampOver(g, 1440, 770, 330, 0.55);
+      g.save(); g.translate(980, 846); g.rotate(-0.02 + 0.02 * Math.sin(s * 5)); g.fillStyle = "#d8ccb0"; g.fillRect(-90, -8, 180, 9); g.restore();
+    }); fog(g, 620, t * 20, 0.5); lens(g, t, 0.75); write(g, "Emil Stürtz", 96, 910, 62, { color: "#ffffff", weight: 600, alpha: span(t, spoken("brief-stuertz", 3, "Emil"), 110, 0.4, 0.4) }); write(g, "Gauleiter der Provinz Brandenburg", 96, 976, 36, { alpha: span(t, spoken("brief-stuertz", 3, "Gauleiter"), 110, 0.4, 0.4) });
+  }
+  // The words of the letter. Only what is quoted can be read; the rest is lines, because we do not show it.
+  const Q1 = spoken("brief-verschwinden", 1, "nationalpolitischen"), Q2 = spoken("brief-verschwinden", 1, "nach");
+  function quoted(g: Ctx, t: number) {
+    const s = t - Q1 + 0.4, a = seg(t, Q1 - 0.1, Q1 + 0.5), b = seg(t, Q2 - 0.1, Q2 + 0.4), k = ease(seg(t, Q2 - 1.1, Q2 + 0.3)), gone = seg(t, off("brief-verschwinden") - 0.5, off("brief-verschwinden") + 0.6); all(g, "#0a0705"); cam(g, mix(1.05, 1.28, ease(clamp(s / 7))), mix(840, 1010, k) + s * 6, mix(420, 650, k), () => { g.save(); g.translate(960, 560); g.rotate(-0.025); g.drawImage(sheetPaper(), -1000, -800, 2000, 1700); g.fillStyle = "rgba(60,50,34,.30)"; for (let r = 0; r < 14; r++) if (r !== 5 && r !== 9) g.fillRect(-820, -640 + r * 92, 1500 - 420 * rnd(r, 8), 13);
+      for (const [x, y, w, v] of [[-560, -218, 1130, a], [-420, 150, 1130, b]] as number[][]) if (v) { g.save(); g.globalAlpha = 0.9 * v; g.fillStyle = "#ffd84f"; g.globalCompositeOperation = "multiply"; g.fillRect(x - 20, y - 66, (w + 30) * v, 92); g.restore(); }
+      g.save(); g.globalAlpha = 0.35 + 0.65 * a; strike(g, "nationalpolitischen Gründen", -550, -218 + 4, 68, 99, { bold: true }); g.restore(); g.save(); g.globalAlpha = (0.35 + 0.65 * b) * (1 - 0.85 * gone); strike(g, "nach und nach verschwinden", -410, 154, 70, 99, { bold: true }); g.restore(); g.restore(); });
+    const d = g.createRadialGradient(960, 540, 200, 960, 540, 1100); d.addColorStop(0, "rgba(8,5,2,0)"); d.addColorStop(1, "rgba(8,5,2,.94)"); g.fillStyle = d; g.fillRect(0, 0, W, H); lampOver(g, 900, 300, 900, 0.14); lens(g, t, 0.7);
+  }
+  /** Villages, a river and a brook in fog. One light after the other goes. */
+  const RIV = on("brief-verschwinden", 2) - 0.2, VI = spoken("brief-verschwinden", 3, "Dörfer");
+  function river(g: Ctx, t: number) {
+    const s = t - RIV; sky(g, [420, 170], "#070b14", "#22344a"); cam(g, mix(1.0, 1.16, ease(s / 6)), mix(900, 1010, s / 6), 540, () => { trees(g, 520, 4, 70, "#101a27"); g.save(); g.translate(300, 0); village(g, 600, (o) => 1 - 0.9 * seg(t, VI + 0.4 + o * 2.4, VI + 0.6 + o * 2.4), "#0b111a", 0.72); g.restore();
+      const w = g.createLinearGradient(0, 600, 0, 1080); w.addColorStop(0, "#2c435c"); w.addColorStop(1, "#070c13"); g.fillStyle = "#0a0f16"; g.fillRect(-200, 600, 2400, 700); g.fillStyle = w; g.beginPath(); g.moveTo(420, 630); g.bezierCurveTo(900, 660, 1500, 670, 1280, 760); g.bezierCurveTo(1060, 850, 380, 880, 260, 1200); g.lineTo(1900, 1200); g.bezierCurveTo(1500, 960, 1900, 800, 1640, 700); g.bezierCurveTo(1500, 640, 900, 640, 560, 622); g.fill();
+      g.save(); g.globalCompositeOperation = "lighter"; for (let i = 0; i < 60; i++) { const q = i / 60, y = 640 + q * q * 440, x = 1100 + 320 * Math.sin(q * 3.4) - q * 260, f = 0.4 + 0.6 * rnd(i, Math.floor(t * 6)); g.fillStyle = `rgba(170,200,232,${0.13 * f})`; g.fillRect(x - 60 - q * 160, y, (120 + q * 360) * f, 2 + q * 2); } g.restore(); });
+    fog(g, 460, s * 80, 1.1, 1.1); fog(g, 640, -s * 120 + 500, 1.0, 1.5); fog(g, 560 - 60 * seg(s, 2, 6), s * 60 + 900, 1.3 * seg(s, 2.5, 5.5), 1.8); lens(g, t, 0.75);
+  }
+  // The sign of the opening once more: only one word shines in it.
+  const WEN = on("brief-wendisch") - 0.3, SCH = spoken("brief-wendisch", 2, "Schild");
+  function wendisch(g: Ctx, t: number) {
+    const s = t - WEN, back = ease(seg(t, on("brief-wendisch", 2) - 0.5, SCH + 0.6)), z = mix(2.05, 1.02, back), w = 1560; all(g, BLACK); trees(g, 960, 13, 200, "#0a0f17"); fog(g, 640, s * 60, 0.8, 1.2);
+    cam(g, z + s * 0.012, mix(640, 960, back), 520, () => { g.save(); g.translate(960, 500); g.rotate(0.008 * Math.sin(s * 1.4)); g.fillStyle = "#232b35"; g.fillRect(-16, 170, 32, 900); plate(g, "", 0, 0, w, 238, { ...old_, plate: d3.interpolateRgb("#151207", "#8a6f0c")(0.25 + 0.4 * back) });
+      g.textBaseline = "alphabetic"; g.textAlign = "left"; g.font = `600 166px ${FACE}`; const full = g.measureText("Wendisch Wehningen").width, x = -full / 2, v = 0.82 + 0.18 * Math.sin(t * 3.1); g.fillStyle = "rgba(20,19,12,.85)"; g.fillText("Wendisch Wehningen", x, 56); g.save(); g.shadowColor = "#ffe9a0"; g.shadowBlur = 54 * v; g.fillStyle = `rgba(255,249,220,${seg(s, 0.1, 0.9)})`; g.fillText("Wendisch", x, 56); g.fillText("Wendisch", x, 56); g.restore(); g.save(); g.beginPath(); g.roundRect(-w / 2, -184, w, 368, 50); g.clip(); grime(g, w, 368); g.restore(); g.restore(); });
+    glow(g, mix(900, 600, back), 500, 700, "255,214,110", 0.24); lens(g, t, 0.85);
+  }
+  // The same envelope on one desk after the other, each with its lamp.
+  const DESK = on("brief-listen") - 0.2, DROP = 0.62;
+  function desks(g: Ctx, t: number) {
+    const s = t - DESK, x = s * 620 - 200; all(g, "#050608"); for (let i = 0; i < 9; i++) { const cx = 560 + i * 760 - x, at_ = 0.45 + i * DROP * 1.1, k = clamp((s - at_ + 0.28) / 0.28), lit = seg(s, at_ - 0.02, at_ + 0.12), hit = s > at_ ? 8 * Math.exp(-(s - at_) * 9) * Math.sin((s - at_) * 60) : 0; if (cx < -700 || cx > W + 700) continue;
+      g.save(); g.translate(cx, hit); glow(g, 190, 420, 620, "255,204,132", 0.62 * lit); g.save(); g.globalCompositeOperation = "lighter"; const c = g.createLinearGradient(0, 400, 0, 820); c.addColorStop(0, `rgba(255,214,146,${0.34 * lit})`); c.addColorStop(1, "rgba(255,214,146,0)"); g.fillStyle = c; g.beginPath(); g.moveTo(130, 400); g.lineTo(250, 400); g.lineTo(480, 820); g.lineTo(-300, 820); g.fill(); g.restore();
+      const top = g.createLinearGradient(0, 760, 0, 900); top.addColorStop(0, d3.interpolateRgb("#0c0a08", "#5b3b22")(lit)); top.addColorStop(1, "#0a0705"); g.fillStyle = top; g.beginPath(); g.moveTo(-300, 780); g.lineTo(330, 780); g.lineTo(370, 880); g.lineTo(-350, 880); g.fill(); g.fillStyle = "#080605"; g.fillRect(-350, 880, 720, 400); g.fillStyle = "#040404"; g.fillRect(272, 400, 12, 390); g.beginPath(); g.moveTo(120, 410); g.lineTo(160, 340); g.lineTo(300, 340); g.lineTo(300, 410); g.fill(); g.fillStyle = lit ? "#ffe2a6" : "#121212"; g.fillRect(126, 408, 170, 7);
+      g.fillStyle = "#050505"; person(g, -190, 1040, 1.5, { hat: i % 3 === 1 ? 1 : 0 }); if (k > 0) { g.save(); g.translate(30, mix(-200, 822, k * k)); g.scale(1, 0.42); envelope(g, 0, 0, 0.5, mix(-0.7, 0.05 + 0.12 * (rnd(i) - 0.5), k), { secret: 1 }); g.restore(); } g.restore(); }
+    lens(g, t, 0.8);
+  }
+  /** The list grows: line under line, a pen that writes. What stands on it cannot be read. */
+  const LIST = on("brief-listen", 2) - 0.25;
+  function listing(g: Ctx, t: number) { const s = t - LIST, k = clamp(s / 2.9); wood(g); cam(g, mix(1.24, 1.0, ease(k)), 960, mix(330, 640, ease(k)), () => { lampOver(g, 760, 420, 1000, 0.5); g.save(); g.translate(960, 700); g.rotate(0.03); g.shadowColor = "#000"; g.shadowBlur = 60; g.drawImage(sheetPaper(), -620, -640, 1240, 1500); g.shadowBlur = 0; g.fillStyle = INK; g.font = `700 74px ${TYPE}`; g.textAlign = "center"; g.fillText("Verzeichnis", 0, -500); const n = k * 26, i0 = Math.floor(n); let px = 0, py = 0; for (let i = 0; i <= i0 && i < 26; i++) { const q = i < i0 ? 1 : n - i, y = -400 + i * 46, w = 250 + 200 * rnd(i, 3); g.strokeStyle = "rgba(34,38,60,.85)"; g.lineWidth = 5; g.beginPath(); for (let e = 0; e <= w * q; e += 7) g[e ? "lineTo" : "moveTo"](-500 + e, y + Math.sin(e * 0.21 + i) * 9 * Math.sin(e * 0.053 + i * 2)); g.stroke(); px = -500 + w * q; py = y; if (i < i0) { g.fillStyle = "rgba(34,38,60,.5)"; g.fillRect(180, y - 5, 260, 8); } }
+      g.save(); g.translate(px, py); g.rotate(0.6); g.fillStyle = "#c9a13a"; g.beginPath(); g.moveTo(0, 0); g.lineTo(-13, -56); g.lineTo(13, -56); g.fill(); g.fillStyle = "#0c0d10"; g.fillRect(-15, -400, 30, 346); g.restore(); g.restore(); }); lens(g, t, 0.88); }
+  // Down a road at night: three signs, each found by the light when its name is spoken.
+  const ROADS = ["Bötzow", "Karpzow", "Kartzow"].map((n) => ({ n, a: spoken("brief-antwort", 2, n) })), DRV = on("brief-antwort") - 0.3, OWS = spoken("brief-antwort", 3, "w");
+  function threeSigns(g: Ctx, t: number) {
+    const s = t - DRV; sky(g, null, "#04060a", "#111b28"); trees(g, 640, 13, 120, "#070b11"); g.fillStyle = "#080b10"; g.fillRect(0, 640, W, H); const run = s * 5; for (let i = 0; i < 24; i++) { const d = ((i * 3 - run) % 72 + 72) % 72 + 0.9, y = 640 + 560 / d, y2 = 640 + 560 / (d + 1); if (y2 > H) continue; g.fillStyle = `rgba(236,232,218,${0.7 * clamp(5 / d)})`; g.beginPath(); g.moveTo(960 - 24 / d, y); g.lineTo(960 + 24 / d, y); g.lineTo(960 + 24 / (d + 1), y2); g.lineTo(960 - 24 / (d + 1), y2); g.fill(); }
+    glow(g, 960, H + 60, 900, "255,236,196", 0.22, 0.6); for (let i = 0; i < 12; i++) { const d = ((i * 6 - run) % 72 + 72) % 72 + 1.2, side = i % 2 ? 1 : -1, x = 960 + (side * 1500) / d, y = 640 + 520 / d; if (Math.abs(x - 960) > 1500) continue; g.fillStyle = "#0e141c"; g.beginPath(); g.moveTo(x - 60 / d, y); g.lineTo(x - 38 / d, -40); g.lineTo(x + 38 / d, -40); g.lineTo(x + 60 / d, y); g.fill(); g.fillStyle = `rgba(255,236,200,${0.16 * clamp(5 / d)})`; g.fillRect(side > 0 ? x - 44 / d : x + 14 / d, 0, 30 / d, y); }
+    [2, 1, 0].forEach((i) => { const o = ROADS[i], d = Math.max(0.0, o.a - t) * 2.1 + 1.45, past = t - o.a, z = past < 0 ? 1.45 / d : 1 + past * past * (i < 2 ? 5 : 0) + past * 0.04, side = i % 2 ? -1 : 1, x = 960 + side * 400 * (past < 0 ? z : 1 + past * past * (i < 2 ? 14 : 0)), y = 640 - 180 * z, b = clamp(0.12 + z * 0.95); if (z < 0.05 || Math.abs(x - 960) > 2400) return; if (i === 2 && t > on("brief-antwort", 3) - 0.35) return; g.save(); g.translate(x, y); g.scale(z, z); g.fillStyle = "#28303a"; g.fillRect(-9, 60, 18, 700); plate(g, o.n, 0, 0, wide(o.n, 130) + 130, 130, blend(DIM, old_, b)); g.restore(); glow(g, x, y, 380 * z + 40, "255,206,60", 0.3 * b); });
+    fog(g, 480, s * 90, 0.8, 1.2); lens(g, t, 0.8);
+  }
+  /** Three signs, one above the other: the last two letters light up and the rest sinks. */
+  function endings(g: Ctx, t: number) {
+    const s = t - on("brief-antwort", 3) + 0.35, k = seg(t, OWS - 0.9, OWS), slav = seg(t, spoken("brief-antwort", 3, "slawisch") - 0.2, spoken("brief-antwort", 3, "slawisch") + 0.4); all(g, BLACK); trees(g, 1000, 3, 180, "#0a0f17"); fog(g, 620, s * 50, 0.8, 1.3); cam(g, mix(1, 1.18, ease(s / 4.7)), 1000, 520, () => ROADS.forEach((o, i) => { const size = 190, y = 230 + i * 300, w = 1010, x = 960; plate(g, "", x, y, w, size, blend(DIM, old_, 0.8 - 0.75 * k)); g.font = `600 ${size}px ${FACE}`; g.textBaseline = "alphabetic"; g.textAlign = "left"; const right = x + w / 2 - 70, e = g.measureText("ow").width, st = g.measureText(o.n.slice(0, -2)).width; g.fillStyle = `rgba(20,19,12,${1 - 0.45 * k})`; g.fillText(o.n.slice(0, -2), right - e - st, y + size * 0.34); if (k) { g.save(); g.globalAlpha = k; g.shadowColor = "#ffce00"; g.shadowBlur = 40 + 26 * slav; g.fillStyle = "#ffce00"; g.beginPath(); g.roundRect(right - e - 5, y - 78, e + 28, 184, 16); g.fill(); g.restore(); } g.fillStyle = "#14130c"; g.fillText("ow", right - e, y + size * 0.34); })); lens(g, t, 0.75);
+  }
+  // The answer: one sentence, struck letter by letter, and then nothing.
+  const ANS = ["Ich halte aber eine Änderung", "nicht für notwendig."], A0 = spoken("brief-antwort", 4, "Ich") - 0.1, A1 = off("brief-antwort", 4) - 0.1;
+  function answer(g: Ctx, t: number) {
+    const s = t - on("brief-antwort", 4) + 0.25, n = Math.floor(clamp((t - A0) / (A1 - A0)) * (ANS[0].length + ANS[1].length)); all(g, "#0a0705"); cam(g, mix(1.0, 1.17, ease(s / 6.6)), 960, 540, () => { g.save(); g.translate(960, 540); g.rotate(0.012); g.drawImage(sheetPaper(), -1050, -800, 2100, 1800); g.fillStyle = "rgba(60,50,34,.28)"; for (const [y, w] of [[-330, 1400], [-240, 1280], [240, 900], [330, 1330]]) g.fillRect(-720, y, w, 13); strike(g, ANS[0], -700, -60, 84, n, { bold: true }); strike(g, ANS[1], -700, 80, 84, n - ANS[0].length, { bold: true }); g.restore(); });
+    const d = g.createRadialGradient(960, 520, 260, 960, 520, 1120); d.addColorStop(0, "rgba(8,5,2,0)"); d.addColorStop(1, "rgba(8,5,2,.95)"); g.fillStyle = d; g.fillRect(0, 0, W, H); lampOver(g, 960, 400, 900, 0.16); lens(g, t, 0.7);
+  }
+  /** Bötzow at night: the name goes dark, two letters stay. The camera goes into them. */
+  const ASK = on("brief-frage") - 0.3;
+  function twoLetters(g: Ctx, t: number) {
+    const s = t - ASK, k = seg(t, on("brief-frage") + 0.2, on("brief-frage") + 1.3), into = ease(seg(t, on("brief-frage", 2) - 0.6, on("spur-karte") - 1.2)); all(g, BLACK); trees(g, 960, 21, 220, "#0a0f17"); fog(g, 620, s * 60, 0.9, 1.3); g.font = `600 270px ${FACE}`; const full = g.measureText("Bötzow").width, x = 960 - full / 2, stem = g.measureText("Bötz").width, e = full - stem; cam(g, mix(1.0 + s * 0.02, 2.5, into), mix(960, x + stem + e / 2, into), mix(540, 500, into), () => { g.fillStyle = "#232b35"; g.fillRect(944, 660, 32, 700); plate(g, "", 960, 500, full + 260, 270, blend(DIM, old_, 0.85 - 0.8 * k)); g.textAlign = "left"; g.textBaseline = "alphabetic"; g.font = `600 270px ${FACE}`; g.fillStyle = `rgba(20,19,12,${1 - 0.5 * k})`; g.fillText("Bötz", x, 592); if (k) { g.save(); g.globalAlpha = k; g.shadowColor = "#ffce00"; g.shadowBlur = 60; g.fillStyle = "#ffce00"; g.beginPath(); g.roundRect(x + stem - 6, 392, e + 40, 256, 22); g.fill(); g.restore(); } g.fillStyle = "#14130c"; g.fillText("ow", x + stem, 592); }); glow(g, 1200, 500, 600, "255,206,60", 0.16 * k); lens(g, t, 0.8);
+  }
+  // Tracks in the snow. One print says little; a trail says where somebody went.
+  const SN = on("spur-merken") - 0.5, MANY = on("spur-merken", 2), WHO = on("spur-haken") - 0.3;
+  const print = (g: Ctx, x: number, y: number, s: number, side: number, turn: number, a = 1, flat = 0.55) => { g.save(); g.translate(x, y); g.rotate(turn); g.scale(s * side, s * flat); g.globalAlpha *= a; g.fillStyle = "#26374c"; g.beginPath(); g.ellipse(0, -34, 25, 43, 0.06, 0, 7); g.fill(); g.beginPath(); g.ellipse(-3, 44, 19, 25, 0, 0, 7); g.fill(); g.strokeStyle = "rgba(216,230,246,.5)"; g.lineWidth = 4; g.beginPath(); g.ellipse(2, -32, 27, 45, 0.06, -1.2, 1.6); g.stroke(); g.fillStyle = "rgba(10,18,30,.5)"; for (let i = 0; i < 4; i++) g.fillRect(-18, -62 + i * 18, 36, 6); g.restore(); };
+  function snowy(g: Ctx, t: number) {
+    const s = t - SN, up = ease(seg(t, MANY - 0.4, MANY + 3.6)), far = ease(seg(t, WHO - 0.6, WHO + 3)), hz = mix(-500, 330, up) + 30 * far; const f = g.createLinearGradient(0, Math.max(0, hz), 0, H); f.addColorStop(0, "#1d2b3c"); f.addColorStop(1, "#6f87a2"); sky(g, null, "#04070c", "#0f1926"); if (hz > 0) trees(g, hz + 16, 8, 150, "#060a10"); g.fillStyle = f; g.fillRect(0, hz, W, H + 600);
+    for (let i = 0; i < 260; i++) { const d = 1 + 9 * rnd(i, 3), y = hz + 1250 / d; if (y > H + 20 || y < hz) continue; g.fillStyle = `rgba(226,238,250,${0.18 * rnd(i, 1)})`; g.fillRect(rnd(i) * W, y, 3 + 10 / d, 2); }
+    // The prints stand on the ground plane: the first is the one we saw from above.
+    const lead = seg(t, MANY, MANY + 3.4) * 44; for (let i = 44; i >= 0; i--) { if (i > lead && i > 0) continue; const d = mix(1, 1 + i * 0.42, Math.max(up, i ? 0.0001 : 1)), y = i === 0 && up < 1 ? mix(600, hz + 640, up) : hz + 640 / d, x = 960 + (i % 2 ? 1 : -1) * 74 / d + 330 * Math.sin(i * 0.11) * (1 - 1 / d) * 0.9; if (i && up < 0.02) continue; print(g, x, y, mix(3.6, 1.5, up) / d, i % 2 ? 1 : -1, mix(-0.22, 0.05, up), (i ? seg(lead, i, i + 1) : 1) * clamp(6 / d) * (1 - 0.35 * far), mix(1, 0.55, up)); }
+    const dark = g.createLinearGradient(0, hz - 60, 0, hz + 420); dark.addColorStop(0, "rgba(3,5,9,1)"); dark.addColorStop(1, "rgba(3,5,9,0)"); g.save(); g.globalAlpha = far; g.fillStyle = dark; g.fillRect(0, 0, W, H); g.fillStyle = "#030509"; g.fillRect(0, 0, W, Math.max(0, hz - 58)); g.restore();
+    for (let i = 0; i < 90; i++) { const v = 40 + 90 * rnd(i, 2), y = (rnd(i) * 1300 + s * v) % 1200 - 60, x = (rnd(i, 1) * 2100 + 40 * Math.sin(s * 0.7 + i) + s * 30) % 2000 - 40, r = 1 + 3.4 * rnd(i, 4) ** 2; g.fillStyle = `rgba(236,244,252,${0.2 + 0.4 * rnd(i, 5)})`; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); } fog(g, hz - 120, s * 40, 0.7 * up); lens(g, t, 0.7);
+  }
+  void (0 as unknown as P);
+  return [[95, machine], [100.6, closing], [on("brief-stuertz", 3) - 0.2, office], [on("brief-verschwinden") - 0.25, quoted], [RIV, river], [WEN, wendisch], [DESK, desks], [LIST, listing], [DRV, threeSigns], [on("brief-antwort", 3) - 0.35, endings], [on("brief-antwort", 4) - 0.25, answer], [ASK, twoLetters], [SN, snowy]];
+})();

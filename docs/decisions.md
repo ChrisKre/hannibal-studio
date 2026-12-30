@@ -44,6 +44,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - All the owner's comments on the pages are picked up, wherever he leaves them. [8 Dec][8c]
 - **The agent makes the whole scene first; the owner corrects it and may add single things.** What he changed by hand is locked. [15 Dec][15a] [25 Dec][25a]
 - **The Rhône half of episode 4 is `rhone-uebergang-d`,** nine long scenes on two maps, told by the narrator; the older versions are deleted. [30 Dec][30film] [30 Dec][30rhone]
+- **The Alps half of episode 4 is `alpenuebergang-a`,** 10:43 long. Both halves become one script when the scenes of the Alps are built. [30 Dec][30alps]
 
 ## The look
 
@@ -201,6 +202,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 [30n]: decisions/2026-12.md#30-december-2026-1051-the-first-map-explainer-is-about-place-names
 [30e]: decisions/2026-12.md#30-december-2026-1109-five-rules-for-caesar-as-witness-of-his-own-war
 [28n]: decisions/2026-12.md#28-december-2026-2334-commanders-on-the-map-over-time
+[30alps]: decisions/2026-12.md#30-december-2026-1802-the-alps-half-is-good
 [30rhone]: decisions/2026-12.md#30-december-2026-1322-the-new-rhone-script-is-good
 [30film]: decisions/2026-12.md#30-december-2026-1009-the-nine-scene-film-is-good
 [29size]: decisions/2026-12.md#29-december-2026-2218-one-man-stands-for-500

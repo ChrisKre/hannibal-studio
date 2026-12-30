@@ -2,7 +2,27 @@
 
 The owner watched the [new opening](openings.md) on 30 December 2026 and decided: the whole film is rebuilt like it. Music and noises everywhere, full pictures instead of a text column beside a map, real photos where the film names a person or place; the maps stay, they carry the proof ([#757](https://github.com/ChrisKre/hannibal-studio/issues/757)). Why the rough cut felt like a presentation: [footage and sound](../knowledge/footage-and-sound.md).
 
-**Order:** version 2 of the script first, then its scenes. This page holds what does not depend on the exact words. **Open:** the choice of music, and which photos may be used.
+**State:** the scenes are drawn on version 2 of the script (`content/scripts/place-names-b.json` in this series), which the owner approved on 30 December 2026: 21:49 minutes with the pauses. The film is in the project files, `episode-1/film/`. **Open:** the owner has not judged the music or the whole film; the photos are missing, so drawn pictures stand in their places.
+
+## The film
+
+Drawn in ten parts on the spoken words, so that one part can be made again alone ([how](../../../scratch/data-clips/README.md)). Its sound is written cue by cue on the same words ([how](../../../scratch/footage-cut/README.md)).
+
+| Second | Part | Drawn in |
+|---|---|---|
+| 0 | The opening: the night in Rüterberg | `opening.ts` |
+| 95 | The secret letter, then the map of -ow and -itz, then the track in the snow | `film-letter.ts`, `film-maps.ts` |
+| 261 | What a name says: Böhlitz, the beaver, two villages in one valley | `film-names.ts` |
+| 441 | The attack on the names | `film-names.ts`, `film-maps.ts` |
+| 563 | How a village loses its name; who said no | `film-council.ts` |
+| 873 | After the war: what comes back, and who renames now | `film-after.ts` |
+| 1025 | The fence | `film-after.ts`, `returns.ts` |
+| 1099 | The finale: the sheet of paper, the vote, the gate | `film-end.ts` |
+| 1196 | The ending, with the only daybreak of the film | `film-end.ts` |
+
+**Places kept for a real picture:** the refugees of 1945, Grotewohl in 1953, the soldiers' sign at the fence, Rasenberger with the flag (May 1990), the open border (November 1989), the town sign of the Dorfrepublik, the car with the Chemnitz sticker, the signs of today. In the code they are marked "Marked place".
+
+**The papers in the film are no facsimiles.** The form, the sheet of the meeting and the letters are drawn; on them stand only words the narrator says or the script quotes.
 
 ## How a scene is built
 
@@ -40,7 +60,7 @@ All by Kevin MacLeod, CC BY 4.0: free in a published film, with a credit in the 
 | Names are taken away, people lose a home | Lost Time | Low strings alone |
 | Gate open, a name stays | Immersed | Piano, the first calm of the film |
 
-One piece per part, not per scene. It stops before each big turn, so the silence is heard.
+A piece stays with its meaning, wherever it returns. It stops before each big turn, so the silence is heard. Dark Times and The Descent lie under the orders. The credit stands in the last picture of the film too.
 
 ## Noises
 

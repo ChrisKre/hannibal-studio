@@ -19,10 +19,17 @@ The [block style](../../docs/style.md#the-block-style), shared with Hannibal. Dr
 - The six stages, two wide and four close, and what is not on them: [the maps](knowledge/map.md).
 - Which lakes are water: [decisions](../../docs/decisions.md#ground-and-rivers). The battlefield near Bibracte is always called presumed.
 
+## Episode pages and series plan
+
+The [episode guide](https://claude.ai/artifact/BXRDJu4yThH4QgKJgv7yXu) (private to the owner) shows every episode, the storyboard and the [series plan](content/series/plan.json), and takes comments. How it works: [episode pages](../../docs/features/episode-pages/README.md).
+
+- The plan is a first draft by hand. Only what it says of episode 1 rests on facts; every later entry names the passage it still needs.
+- **No routine runs for this series.** Comments are picked up when the owner says "sent" in the Caesar project.
+
 ## Files
 
 `content/`, `data/`, `library/` and `knowledge/` in this folder. Add `--series caesar` to every command. Beat sheet, script, review and episode are JSON ([formats](../../docs/features/series-story/formats.md)). The books lie in this series' own project ([how](../../docs/lanes.md#several-projects)).
 
 ## Not for this series
 
-Hannibal's [series brief](../../docs/series-brief.md) and series plan, his facts and his maps, and the storytelling and looks of the [map explainers](../explainer/README.md).
+Hannibal's [series brief](../../docs/series-brief.md) and his series plan, his facts and his maps, and the storytelling and looks of the [map explainers](../explainer/README.md).
