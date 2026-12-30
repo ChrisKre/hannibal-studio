@@ -226,7 +226,7 @@ export async function startStudio(root: string, opts: StudioServerOptions = {}):
     res.setHeader("Content-Type", "application/json");
     res.end(JSON.stringify(value));
   };
-  const site = sceneSite(root, "/web/studio.ts", opts.code ?? root);
+  const site = sceneSite(root, "/web/studio.ts", opts.code);
   // The editor's pure modules (inspect.ts …) run in the page too.
   site.dirs.studio = join(opts.code ?? root, "src", "studio");
   const grounds = new Map<string, DrawnGround>();

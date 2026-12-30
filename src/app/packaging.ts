@@ -398,7 +398,7 @@ code{color:#f0c95e}
 `;
 }
 
-export const fontPath = (root: string) => join(root, "src", "web", "fonts", "Cinzel.ttf");
+const FONT = join(import.meta.dirname, "..", "web", "fonts", "Cinzel.ttf");
 
 // ── The command ──────────────────────────────────────────────────────────────────────────────────────────────────
 
@@ -452,7 +452,7 @@ export async function packageCommand(root: string, args: string[]): Promise<numb
     if (!written) throw new Error(`no still of ${t.scene} at ${t.at} s`);
     const still = join(stills, t.id, written.split(" ")[0]!);
     const page = join(stills, t.id, "thumbnail.html");
-    writeFileSync(page, thumbnailHtml(t, pathToFileURL(still).href, pathToFileURL(fontPath(root)).href));
+    writeFileSync(page, thumbnailHtml(t, pathToFileURL(still).href, pathToFileURL(FONT).href));
     const profile = mkdtempSync(join(tmpdir(), "studio-thumb-"));
     const file = join(out, thumbFile(t.id));
     const r = spawnSync(chromePath(), [...CHROME_FLAGS, `--user-data-dir=${profile}`, "--allow-file-access-from-files", "--virtual-time-budget=5000", `--window-size=${THUMB_SIZE.w},${THUMB_SIZE.h}`, `--screenshot=${file}`, pathToFileURL(page).href], { stdio: "ignore", timeout: 120000 });

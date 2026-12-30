@@ -539,7 +539,7 @@ export function buildStage(root: string, name: string): string[] {
   for (const [file, data] of Object.entries(built.outputs)) writeFileSync(join(out, file), data);
   const file = built.outputs as { "relief.bin": Uint8Array; "rivers.json": string; "stage.json": string };
   writeFileSync(packFile(root, name), packGround(JSON.parse(file["stage.json"]), file["relief.bin"], JSON.parse(file["rivers.json"]), sha(file["relief.bin"])));
-  const code = Object.fromEntries(codeFiles.map((f) => [f, sha(readFileSync(join(root, "src", "map", f)))]));
+  const code = Object.fromEntries(codeFiles.map((f) => [f, sha(readFileSync(join(import.meta.dirname, f)))]));
   const measured = built.record.measured as { milliseconds: Record<string, number> };
   measured.milliseconds = { "read inputs": Math.round(t1 - t0), "decode tiles": Math.round(t2 - t1), ...measured.milliseconds, total: Math.round(performance.now() - t0) };
   const record = { stage: name, config: sha(cfgText), inputs, code, ...built.record };

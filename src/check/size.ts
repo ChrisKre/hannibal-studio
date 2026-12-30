@@ -6,8 +6,11 @@
  *
  * One exception reads the files themselves (decided by the owner on 7 December 2026, #121; built in #124): a change to an
  * episode that is at `outline` in both versions, is not firm, and touches only `events`, `gaps` and `seen` is small.
+ * Another series' files (series/NAME/) follow the same rules, but for this exception: their episodes always wait.
  * "Firm" is the episode in production (`content/production.json`) and the next three by number, judged on the base.
  */
+
+import { inSeries } from "./guard.ts";
 
 /** One changed file, as GitHub's "list pull request files" gives it. */
 export interface ChangedFile {
@@ -117,14 +120,14 @@ export function classify(files: ChangedFile[], read?: ReadFile): Size {
     const outlineOnly = !!read && EPISODE.test(f.filename) && !f.previous_filename && notOutlineOnly(f, read) === undefined;
     for (const path of [f.filename, f.previous_filename].filter((x): x is string => !!x)) {
       if (outlineOnly && path === f.filename) continue;
-      for (const [re, why] of BIG_PATHS) if (re.test(path)) reasons.add(`${path}: ${why}${read && EPISODE.test(path) ? ` (${notOutlineOnly(f, read)})` : ""}`);
+      for (const [re, why] of BIG_PATHS) if (re.test(inSeries(path))) reasons.add(`${path}: ${why}${read && EPISODE.test(path) ? ` (${notOutlineOnly(f, read)})` : ""}`);
     }
-    if (/^content\/facts\//.test(f.filename)) {
+    if (/^content\/facts\//.test(inSeries(f.filename))) {
       facts++;
       if (f.status === "removed") reasons.add(`${f.filename}: a fact is withdrawn`);
       else if (read && rulingChanged(f, read)) reasons.add(`${f.filename}: a ruling between rival facts is the owner's`);
     }
-    if (!/^(content|library)\//.test(f.filename)) codeLines += f.additions + f.deletions;
+    if (!/^(content|library)\//.test(inSeries(f.filename))) codeLines += f.additions + f.deletions;
   }
   if (codeLines > MAX_CODE_LINES) reasons.add(`${codeLines} changed lines outside content/ and library/ (more than ${MAX_CODE_LINES}): split it`);
   if (facts > MAX_FACTS) reasons.add(`${facts} facts changed (more than ${MAX_FACTS}): split it`);
