@@ -52,6 +52,7 @@
 - **Unproven:** whether anyone watches it on a young channel. A trial of one day would tell.
 - **New?** [The Great War](https://en.wikipedia.org/wiki/The_Great_War_(YouTube_channel)) told a war week by week a hundred years later. I found no army that marches in real time; that is a search, not proof.
 - **Licence:** heights Terrain Tiles, free with credits; three.js, MIT.
+- **Not in the finished look:** the troops are blocks as stand-ins, in a page of its own. A finished version has to be drawn with the film's own code, with small men ([style guide](../style.md)).
 
 ## How to make them again
 
