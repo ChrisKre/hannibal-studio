@@ -1,6 +1,6 @@
 {
   "script": "lacinium-a",
-  "hash": "5f95123c50967a9b6bca89bce0e1697cbc7e2939eb4f3061e6e6d9959625f2fa",
+  "hash": "b9d737bb364e59fe6121481d7041faea616301b7ae8359c1d287a557b87058bf",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -891,35 +891,42 @@
       "n": 1,
       "text": "Etwa zweihundert Karthager fallen, die übrigen führt Hannibal ins Lager zurück.",
       "verdict": "supported",
-      "reason": "Livy 29.7 [9]"
+      "reason": "Livy 29.7.9 says about two hundred were killed and Hannibal took the rest back into camp"
     },
     {
       "beat": "locri-nacht",
       "n": 2,
       "text": "Als er hört, dass der Konsul selbst in der Stadt ist, bricht er in der Nacht auf.",
       "verdict": "supported",
-      "reason": "Livy 29.7 [9]"
+      "reason": "Livy 29.7.9 says that when he perceived the consul was there he withdrew and broke camp at night, although Livy puts that discovery before the return to camp and Lazenby p199 treats the motive as Livy's claim"
     },
     {
       "beat": "locri-nacht",
       "n": 3,
       "text": "Er ist wahrscheinlich in der Überzahl, und Scipio hat nur ein paar tausend Mann bei sich.",
       "verdict": "supported",
-      "reason": "Hoyos c13.3, surely outnumbered"
+      "reason": "Hoyos c13.3 says Scipio with a few thousand Roman troops was surely outnumbered, and \"wahrscheinlich\" is more cautious"
     },
     {
       "beat": "locri-nacht",
       "n": 4,
       "text": "Nie wieder ist sein gefährlichster Gegner so schwach in seiner Reichweite.",
       "verdict": "supported",
-      "reason": "Hoyos c13.3, no further opportunity"
+      "reason": "Hoyos c13.3 says destroying Scipio there would have prevented Zama and that no further opportunity offered itself, and calls him the enemy's foremost general"
     },
     {
       "beat": "locri-nacht",
       "n": 5,
       "text": "Hannibal lässt ihn stehen.",
       "verdict": "supported",
-      "reason": "Livy 29.7 [9], Hoyos c13.3"
+      "reason": "Livy 29.7.9 and Hoyos c13.3 both have Hannibal withdraw without fighting Scipio further"
+    },
+    {
+      "beat": "locri-nacht",
+      "n": 6,
+      "text": "Vielleicht wollte er nur noch seine Besatzung heil herausholen, denn Männer braucht er inzwischen dringender als feindliche Städte.",
+      "verdict": "supported",
+      "reason": "Lazenby p199 says his sole concern was possibly the safety of the garrison because men must have been far more important to him than hostile towns, and \"vielleicht\" marks the guess"
     },
     {
       "beat": "locri-pleminius",

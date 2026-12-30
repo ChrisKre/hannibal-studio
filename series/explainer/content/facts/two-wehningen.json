@@ -1,0 +1,24 @@
+{
+  "claim": "A few kilometres from Wendisch Wehningen lay a place called Junker Wehningen. It kept its name in the Nazi period and lost the addition Junker by a law of the parliament in Schwerin of 21 March 1947, because a village of new farmers was not to be reminded of the former rule of the Junkers",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-68",
+      "words": "Der einige wenige Kilometer weiter im preußischen Amt Neuhaus liegende Ort Junker Wehningen behielt seinen Namen bei"
+    },
+    {
+      "source": "lietz-68",
+      "words": "Durch ein Gesetz des Schweriner Landtags vom 21.3.1947 wurde der Zusatz Junker aus dem Namen gestrichen"
+    },
+    {
+      "source": "lietz-68",
+      "words": "an die frühere Junkerherrschaft erinnert zu werden"
+    }
+  ],
+  "when": "until 21 March 1947",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "a35ca73a4c9a4b3808111ee572a13c4408c11330afeb28206c1d0af84ac0dc61"
+  }
+}

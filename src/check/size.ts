@@ -11,7 +11,7 @@
  * "Firm" is the episode in production (`content/production.json`) and the next three by number, judged on the base.
  */
 
-import { inSeries } from "./guard.ts";
+import { inSeries, lockedObjects } from "./guard.ts";
 
 /** One changed file, as GitHub's "list pull request files" gives it. */
 export interface ChangedFile {
@@ -36,7 +36,7 @@ const BIG_PATHS: [RegExp, string][] = [
   [/^\.github\//, "CI, templates or workflows"],
   [/^src\/check\//, "the checks and guards"],
   [/^package(-lock)?\.json$/, "commands or dependencies"],
-  [/^content\/(scripts|scenes|checks)\//, "what viewers hear and see, or the owner's checks"],
+  [/^content\/(scripts|scenes|checks|releases)\//, "what viewers hear and see, or the owner's checks and releases"],
   [/^content\/beatsheets\//, "how an episode is told: the owner said yes to it, or this is his yes"],
   [/^content\/episodes\//, "an episode's status: locked and published are the owner's"],
   [/^content\/production\.json$/, "which episode is in production: the owner's"],
@@ -109,6 +109,14 @@ export function rulingChanged(f: ChangedFile, read: ReadFile): boolean {
   return before === "unreadable" || after === "unreadable" || (before || "null") !== (after || "null");
 }
 
+/** The objects the owner locked on the base that the pull request changes, unlocks or removes. The editing hook does not run in every thread. */
+export function lockedChanged(f: ChangedFile, read: ReadFile): string[] {
+  const base = json(read(f.previous_filename ?? f.filename, "base"));
+  const was = lockedObjects(base);
+  const now = lockedObjects(json(read(f.filename, "head")));
+  return [...was].filter(([key, value]) => now.get(key) !== value).map(([key]) => key);
+}
+
 const SHEET = /^content\/beatsheets\/[^/]+\.json$/;
 
 /** Whether a beat sheet, written or changed in place, carries no yes of the owner before or after (#762): it waits for its script. */
@@ -134,6 +142,8 @@ export function classify(files: ChangedFile[], read?: ReadFile): Size {
       if ((outlineOnly || planOnly) && path === f.filename) continue;
       for (const [re, why] of BIG_PATHS) if (re.test(inSeries(path))) reasons.add(`${path}: ${why}${read && EPISODE.test(path) ? ` (${notOutlineOnly(f, read)})` : ""}`);
     }
+    if (read && /^content\/.*\.json$/.test(inSeries(f.previous_filename ?? f.filename)))
+      for (const key of lockedChanged(f, read)) reasons.add(`${f.filename}: changes or removes the locked object ${key}, which is the owner's`);
     if (/^content\/facts\//.test(inSeries(f.filename))) {
       facts++;
       if (f.status === "removed") reasons.add(`${f.filename}: a fact is withdrawn`);

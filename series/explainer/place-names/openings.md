@@ -1,8 +1,8 @@
 # Three openings for the place names film
 
-**Open, the owner decides** after watching A as a clip. Texts: `place-names-opening-a`, `-b` and `-c` in [content/scripts](../content/scripts).
+**The owner chose A** on 30 December 2026, after watching it as a clip, for the whole film. [Script version 2](../content/scripts/place-names-b.json) is built around it. Texts: `place-names-opening-a`, `-b` and `-c` in [content/scripts](../content/scripts).
 
-**The recommendation is A, the night in Rüterberg.** The first rough cut opens with a letter from 1937. It gives information but no person to worry about, and the owner found it boring from the beginning (30 December 2026). These three replace it only if the owner says so; the approved script stays as it is until then. All three are spoken by the studio voice, silences included.
+**The recommendation is A, the night in Rüterberg.** The first rough cut opens with a letter from 1937. It gives information but no person to worry about, and the owner found it boring from the beginning (30 December 2026). All three are spoken by the studio voice, silences included.
 
 | | Person and moment | What the viewer must know | For | Against |
 |---|---|---|---|---|

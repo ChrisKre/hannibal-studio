@@ -190,13 +190,15 @@
     },
     {
       "id": "friede-abzug",
-      "text": "Nach vierundzwanzig Jahren ist der Krieg vorbei. Hamilkar, der sich weiter für unbesiegt hält, führt seine Männer vom Eryx herunter und legt das Kommando nieder. Zurück bleiben ein Heer, das auf seinen Sold wartet, und eine Stadt, die kaum noch Geld hat.",
+      "text": "Nach mehr als zwanzig Jahren ist der Krieg vorbei. Auf dem Meer war es wohl der größte der ganzen Antike. Hamilkar, der sich weiter für unbesiegt hält, führt seine Männer vom Eryx herunter und legt das Kommando nieder. Vermutlich ist das der Preis dafür, dass ihn seine Gegner in Karthago nicht vor Gericht stellen. Zurück bleiben ein Heer, das auf seinen Sold wartet, und eine Stadt, die kaum noch Geld hat.",
       "see": "The column comes down the mountain; the banner is handed over; the men stay behind on the shore",
       "facts": [
         "polybius-seven-hundred-ships-lost",
         "polybius-gesco-ships-them-in-parts",
         "polybius-three-causes",
-        "hoyos-carthage-runs-out-of-money"
+        "hoyos-carthage-runs-out-of-money",
+        "hoyos-hamilcar-resigned-to-avoid-trial",
+        "lazenby-greatest-naval-war"
       ]
     },
     {

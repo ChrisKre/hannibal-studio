@@ -65,12 +65,13 @@
     },
     {
       "id": "meer-rast",
-      "text": "Hannibal aber zieht nicht nach Rom. Er marschiert an die Adria, in ein reiches Land, und lässt sein Heer ausruhen. Der Winter und die Sümpfe haben Männer und Pferde krank gemacht, und so werden die Pferde dort in altem Wein gebadet, bis ihre Haut wieder heilt.",
+      "text": "Hannibal aber zieht nicht nach Rom. Er marschiert an die Adria, und unterwegs lässt er alle erwachsenen Männer töten, denen sein Heer begegnet. Römer sind wohl nur wenige darunter. Dann erreicht er ein reiches Land und lässt sein Heer ausruhen. Der Winter und die Sümpfe haben Männer und Pferde krank gemacht, und so werden die Pferde dort in altem Wein gebadet, bis ihre Haut wieder heilt.",
       "see": "The green column turns away from Rome, over the mountains, to a bright coast; horses in a red pool",
       "facts": [
         "adriatic-after-ten-days",
         "hunger-mange",
-        "horses-bathed-in-old-wine"
+        "horses-bathed-in-old-wine",
+        "hoyos-hannibal-has-grown-men-killed"
       ]
     },
     {
@@ -355,12 +356,13 @@
     },
     {
       "id": "ende-name",
-      "text": "Jetzt lobt ganz Rom den Mann, den Minucius einen Feigling genannt hat. Sein Beiname ist Cunctator, der Zauderer. Aber gerade sein Zaudern hat Rom die Zeit verschafft, sich von zwei Niederlagen zu erholen.",
+      "text": "Jetzt lobt ganz Rom den Mann, den Minucius einen Feigling genannt hat. Sein Beiname ist Cunctator, der Zauderer. Als er das Kommando übernahm, hätte Rom den ganzen Krieg beinahe an einem einzigen Vormittag verlieren können. Gerade sein Zaudern hat Rom die Zeit verschafft, sich von zwei Niederlagen zu erholen.",
       "see": "The same Forum, the same faces, now with raised hands; behind them on the fields new red blocks grow",
       "facts": [
         "livy-hannibal-respects-fabius",
         "goldsworthy-cunctator",
-        "livy-minucius-calls-fabius-slow"
+        "livy-minucius-calls-fabius-slow",
+        "lazenby-fabius-gave-breathing-space"
       ]
     },
     {

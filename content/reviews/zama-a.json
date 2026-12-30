@@ -1,6 +1,6 @@
 {
   "script": "zama-a",
-  "hash": "794451ed1d89c1358ec45839a9f6feb46dbe67fe297ebbd70a6b654676530c22",
+  "hash": "b6048d3c3bbc930e237d43cf8696d6a6ef4607bb76131a88fea765d03e5a80e4",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -1090,18 +1090,39 @@
       "reason": "Hoyos 2015 c11.4"
     },
     {
+      "beat": "danach-soldaten",
+      "n": 1,
+      "text": "Vielleicht hat an diesem Tag auch gar nicht der bessere Feldherr gewonnen, sondern das bessere Heer.",
+      "verdict": "supported",
+      "reason": "Marked with \"vielleicht\", Lazenby p226 says Zama does not prove Scipio the better general and that he won by the organization and fighting qualities of his troops, not by tactics"
+    },
+    {
+      "beat": "danach-soldaten",
+      "n": 2,
+      "text": "Scipio hatte die besseren Soldaten und viel mehr Reiter, während ein Drittel von Hannibals Fußvolk eilig zusammengeholt war.",
+      "verdict": "supported",
+      "reason": "Lazenby p226 gives the better troops and the hastily raised third of Hannibal's infantry, and p221 the substantial superiority in cavalry of 6100 to 4000"
+    },
+    {
       "beat": "danach-vermina",
       "n": 1,
       "text": "Zu spät kommt noch Hilfe, denn Vermina, der Sohn des Syphax, führt nach der Schlacht ein Heer aus Numidien heran.",
       "verdict": "supported",
-      "reason": "Livy 30.36 [7]"
+      "reason": "Livy 30.36.7-8 and Lazenby p227 have Vermina son of Syphax coming to Carthage's aid after the battle with a Numidian column, and \"aus Numidien\" is read from \"agmen Numidarum\" since the starting place is not named"
     },
     {
       "beat": "danach-vermina",
       "n": 2,
       "text": "Die Römer kreisen es ein, und fünfzehntausend Mann sterben.",
       "verdict": "supported",
-      "reason": "Livy 30.36 [8]"
+      "reason": "Livy 30.36.8 says they were surrounded with escape cut off on every side and fifteen thousand were killed"
+    },
+    {
+      "beat": "danach-vermina",
+      "n": 3,
+      "text": "Es ist die letzte Schlacht dieses Krieges, nach dem römischen Kalender am zwölften Dezember.",
+      "verdict": "supported",
+      "reason": "Lazenby p227 calls it the last battle of the Second Punic War and dates it to 12 December by the Roman calendar"
     },
     {
       "beat": "danach-karthago",

@@ -36,4 +36,4 @@ The visual brief of a script, the cast of each beat, and the catalogue of everyt
 
 ## Locked objects
 
-Any object in `content/` with `"locked": true` belongs to the owner. The editing hook refuses to change or remove it, matching it by its `id`.
+Any object in `content/` with `"locked": true` belongs to the owner. The editing hook refuses to change or remove it, matching it by its `id`. Where the hook does not run, the size rule names the object and the pull request waits for the owner.

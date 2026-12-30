@@ -63,11 +63,13 @@
     },
     {
       "id": "marsch-dagegen",
-      "text": "Es spricht aber auch vieles dagegen. Rom hat immer noch genug Männer, um eine Mauer zu verteidigen. Für eine lange Belagerung müsste Hannibal sein Heer an einem einzigen Ort ernähren, während römische Truppen der Stadt zu Hilfe kommen. Außerdem will er den Römern die Verbündeten nehmen, und viele Städte, die schon schwanken, liegen hier im Süden.",
+      "text": "Es spricht aber auch vieles dagegen. Rom hat immer noch genug Männer, um eine Mauer zu verteidigen, und drei Wochen Zeit, um sich darauf vorzubereiten. Für eine lange Belagerung müsste Hannibal sein Heer an einem einzigen Ort ernähren, während römische Truppen der Stadt zu Hilfe kommen. Außerdem will er den Römern die Verbündeten nehmen, und viele Städte, die schon schwanken, liegen hier im Süden. Vielleicht hätten sich diese Schwierigkeiten trotzdem überwinden lassen. Bald marschiert das Heer ja wieder, und einige Belagerungsmaschinen hätte man bauen können.",
       "see": "The same ring around Rome, now with red banners closing in from outside; far in the south, small towns begin to flicker",
       "facts": [
         "goldsworthy-march-on-rome-open",
-        "goldsworthy-rome-too-far-for-cavalry"
+        "goldsworthy-rome-too-far-for-cavalry",
+        "hoyos-each-excuse-has-an-answer",
+        "lazenby-rome-had-three-weeks"
       ],
       "says_disputed": true
     },

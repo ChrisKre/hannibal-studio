@@ -1,6 +1,6 @@
 {
   "script": "krieg-in-der-toga-b",
-  "hash": "6cef76bd3955d6388a207dd47664482dfec162aab9a8f18153260a803c6245e9",
+  "hash": "17dc4853f05a185cd9422e2dbe47870f6335ad390fc694ac157424352167aebe",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -245,23 +245,37 @@
     {
       "beat": "plan-weg",
       "n": 1,
-      "text": "Also will er nach Italien, und zwar über Land.",
+      "text": "Also will er nach Italien.",
       "verdict": "supported",
-      "reason": "Livy 21.21 [10]"
+      "reason": "Livy 21.21.10 has him making for Italy, and Polybius 3.34.5 has him wanting to fight the war there"
     },
     {
       "beat": "plan-weg",
       "n": 2,
-      "text": "Auf diesem Weg liegen der Ebro, die Pyrenäen, das ganze südliche Gallien und zuletzt die Alpen.",
+      "text": "Am einfachsten wäre das mit Schiffen, denn es ginge schneller und würde viele Männer retten.",
       "verdict": "supported",
-      "reason": "Livy 21.21 [10], Polybius 3.34, 3.40, 3.41"
+      "reason": "Lazenby p30 says the sea was the easiest way, would have avoided the losses of the march and was speedier"
     },
     {
       "beat": "plan-weg",
       "n": 3,
+      "text": "Vermutlich fürchtet er aber die römische Flotte, und so wählt er den Weg über Land.",
+      "verdict": "supported",
+      "reason": "Lazenby p30 says seapower probably entered into his thinking and Livy 21.21.10 gives the land route. The page as quoted does not spell out fear of the Roman fleet, but \"vermutlich\" marks that reading as a guess"
+    },
+    {
+      "beat": "plan-weg",
+      "n": 4,
+      "text": "Auf diesem Weg liegen der Ebro, die Pyrenäen, das ganze südliche Gallien und zuletzt die Alpen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40.1-2 names the Ebro and the Pyrenees, 3.41.7 the march through the Celts to the Rhone, and Livy 21.21.10 and 21.32.6 Gaul and the Alps"
+    },
+    {
+      "beat": "plan-weg",
+      "n": 5,
       "text": "So will jede der beiden Seiten den Krieg ins Land der anderen tragen.",
       "verdict": "supported",
-      "reason": "Livy 21.17 [6], 21.21 [10], Polybius 3.41"
+      "reason": "Livy 21.17.6 and Polybius 3.41.2-3 have Sempronius sent against Africa and Carthage, while Livy 21.21.10 and Polybius 3.34.5 have Hannibal taking the war to Italy"
     },
     {
       "beat": "winter-boten",

@@ -1,6 +1,6 @@
 {
   "script": "baecula-b",
-  "hash": "fa4d2ef57eab485250a924ae0d46c913a95ceb9968cdf1ab560186ed03caaedc",
+  "hash": "66fdaca1e5543a88d6872d2d488cbc2e220b0da8a6e1bc96be82b98b743a8b9c",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -597,28 +597,35 @@
       "n": 1,
       "text": "Dann geht es um Hasdrubal.",
       "verdict": "supported",
-      "reason": "Livy 27.20 [1]"
+      "reason": "Livy 27.20 [1] opens the council of war with the question of pursuing Hasdrubal"
     },
     {
       "beat": "rat-verfolgen",
       "n": 2,
       "text": "Einige raten, ihm sofort nachzusetzen.",
       "verdict": "supported",
-      "reason": "Livy 27.20 [1]"
+      "reason": "Livy 27.20 [1] says some advised pursuing Hasdrubal at once (\"auctoribus quibusdam ut confestim\")"
     },
     {
       "beat": "rat-verfolgen",
       "n": 3,
-      "text": "Scipio hält das für zu gefährlich, weil sich Mago und der andere Hasdrubal mit ihm vereinigen könnten, und schickt nur eine Truppe zu den Pässen der Pyrenäen, die nach ihm Ausschau halten soll.",
+      "text": "Scipio hält das für zu gefährlich, weil sich Mago und der andere Hasdrubal mit ihm vereinigen könnten, und schickt nur eine Truppe zu den Pyrenäen.",
       "verdict": "supported",
-      "reason": "Livy 27.20 [2], Polybius 10.39 and 10.40 (lookout)"
+      "reason": "Livy 27.20 [2] says he thought it risky in case Mago and the other Hasdrubal joined forces with him, and sent only a detachment to the Pyrenees"
     },
     {
       "beat": "rat-verfolgen",
       "n": 4,
+      "text": "Ganz aufhalten könnte er ihn wohl ohnehin nicht, denn ein so langes Gebirge lässt sich nicht überall bewachen.",
+      "verdict": "supported",
+      "reason": "Lazenby p143 says it is difficult to see how Scipio could have prevented it and that holding the whole line of the Pyrenees was impossible, and \"wohl\" keeps it a judgement"
+    },
+    {
+      "beat": "rat-verfolgen",
+      "n": 5,
       "text": "Er selbst nutzt den Rest des Sommers, um weitere Völker Spaniens auf seine Seite zu ziehen.",
       "verdict": "supported",
-      "reason": "Livy 27.20 [2]"
+      "reason": "Livy 27.20 [2] says he spent the rest of the summer receiving the peoples of Spain into allegiance"
     },
     {
       "beat": "rat-drei",

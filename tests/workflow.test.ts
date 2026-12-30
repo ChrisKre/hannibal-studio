@@ -23,7 +23,7 @@ test("small: tests, one lane's code, routine fact fixes, non-binding docs", () =
 });
 
 test("big: binding rules, guards, CI, scripts, scenes, the approved look", () => {
-  for (const f of ["AGENTS.md", "CLAUDE.md", "docs/decisions.md", "docs/decisions/2026-12.md", "docs/evidence.md", ".claude/hooks/hook.ts", ".claude/agents/x.md", ".githooks/pre-commit", ".github/workflows/check.yml", "src/check/size.ts", "package.json", "content/scripts/alps.json", "content/scenes/alps.json", "src/map/style.ts"]) {
+  for (const f of ["AGENTS.md", "CLAUDE.md", "docs/decisions.md", "docs/decisions/2026-12.md", "docs/evidence.md", ".claude/hooks/hook.ts", ".claude/agents/x.md", ".githooks/pre-commit", ".github/workflows/check.yml", "src/check/size.ts", "package.json", "content/scripts/alps.json", "content/scenes/alps.json", "content/releases/horse.json", "series/caesar/content/releases/horse.json", "src/map/style.ts"]) {
     assert.equal(classify([file(f)]).size, "big", f);
   }
 });
@@ -41,6 +41,21 @@ test("big: a ruling between rival facts added, changed or removed; small: a fact
   assert.equal(size(undefined, { claim: "x", ruling }).size, "big");
   assert.equal(size({ claim: "x", ruling }, { claim: "y", ruling }).size, "small");
   assert.equal(size(undefined, { claim: "x" }).size, "small");
+});
+
+test("big: an object the owner locked changes, is unlocked or goes, and the reason names it (#379)", () => {
+  const key = (at: number, locked = true) => ({ id: "key-1", at, ...(locked ? { locked: true } : {}) });
+  const reasons = (base: object | undefined, head: object | undefined, over: Partial<ChangedFile> = {}) => {
+    const v = { base, head };
+    return classify([file("content/briefs/s.json", over)], (_path, side) => (v[side] ? JSON.stringify(v[side]) : undefined)).reasons;
+  };
+  const named = ["content/briefs/s.json: changes or removes the locked object id:key-1, which is the owner's"];
+  assert.deepEqual(reasons({ keys: [key(1)] }, { keys: [key(2)] }), named);
+  assert.deepEqual(reasons({ keys: [key(1)] }, { keys: [key(1, false)] }), named);
+  assert.deepEqual(reasons({ keys: [key(1)] }, { keys: [] }), named);
+  assert.deepEqual(reasons({ keys: [key(1)] }, undefined, { status: "removed" }), named);
+  assert.deepEqual(reasons({ keys: [key(1)] }, { keys: [key(1), { id: "new" }] }), []);
+  assert.deepEqual(reasons({ keys: [key(1, false)] }, { keys: [key(1)] }), [], "the owner's new lock is no change to a locked object");
 });
 
 test("big: a fact withdrawn, a file renamed out of a guarded place, too many lines or facts", () => {

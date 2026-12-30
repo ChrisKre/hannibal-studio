@@ -9,16 +9,18 @@ export interface Stage {
   saddle: { x: number; y: number; height: number } | null;
   /** Views for the map's stills: centre in stage metres, the picture's width in metres. */
   shots?: Record<string, { x: number; y: number; width: number }>;
-  /** How a campaign map draws this stage otherwise than Hannibal's (data/map/STAGE.json `drawn`). */
+  /** How this stage is drawn otherwise than Hannibal's (data/map/STAGE.json `drawn`); `heights` counts everywhere, `open` on close ground, the rest on a campaign map. */
   drawn?: {
     /** How many times larger than they are its rivers count: from which picture on one shows, and how wide. */
     rivers?: number;
-    /** How high its land stands, as a share of Hannibal's campaign map. */
+    /** How high its land stands, as a share of what Hannibal's campaign map, or his close ground, raises it. */
     heights?: number;
     /** Its lakes lie at their own height, not at the sea's. */
     lakes?: boolean;
     /** Its invented woods: km from one clump to the next, and how high the noise must stand for one (more is less wood). They keep off the rivers. */
     woods?: { size: number; from: number };
+    /** Close ground: open country, without the invented woods, round these places (stage metres; `r` about how far). */
+    open?: { x: number; y: number; r: number }[];
   };
   /** Places marked without a source naming them (data/map/STAGE.json `marks`): reckoned or chosen, never firm. */
   marks?: { id: string; label: string; grade: "reckoned" | "chosen"; x: number; y: number }[];

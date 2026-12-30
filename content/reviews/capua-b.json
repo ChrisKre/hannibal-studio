@@ -1,6 +1,6 @@
 {
   "script": "capua-b",
-  "hash": "d99f7e5903e6ceaafa037b7d6713abfae69a5f71cbe5579ad6ecae5c339eee01",
+  "hash": "418960595327874436914632f858f5c694e154fb012597ef442415b292d6aea7",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -892,6 +892,27 @@
       "text": "Beide bekommen ihren Besitz und ihre Freiheit zurück.",
       "verdict": "supported",
       "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "urteil-larth",
+      "n": 1,
+      "text": "An Hannibals Seite hat in Capua auch ein Etrusker gestanden, Felsnas Larth aus Tarquinia.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.6 names the Etruscan Felsnas Larth from Tarquinii, who stayed at Capua and fought alongside Hannibal"
+    },
+    {
+      "beat": "urteil-larth",
+      "n": 2,
+      "text": "Er wird hundertsechs Jahre alt.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.6 says he died aged 106"
+    },
+    {
+      "beat": "urteil-larth",
+      "n": 3,
+      "text": "Seine Grabinschrift gibt es noch heute, und sie erzählt, dass er in Capua war und mit Hannibal gekämpft hat.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.6 says his epitaph survives and commemorates that he stayed at Capua and fought alongside Hannibal and his people"
     },
     {
       "beat": "folge-hannibal",

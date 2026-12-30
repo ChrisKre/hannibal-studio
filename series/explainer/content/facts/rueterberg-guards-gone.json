@@ -1,0 +1,15 @@
+{
+  "claim": "After several more days of controls the guards at Rüterberg were withdrawn on the quiet, and at some point the guarded gate had disappeared too",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "rueterberg-planet-wissen"
+    }
+  ],
+  "when": "after 9 November 1989",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "3c3b301668228bc2a3bd7030054ad9e21ee66aa11de214d0cc2ef1a8dac55a97"
+  }
+}

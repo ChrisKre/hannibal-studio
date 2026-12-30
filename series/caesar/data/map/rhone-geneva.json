@@ -1,0 +1,103 @@
+{
+  "about": "The Rhône from Lake Geneva to the Jura, close: the ground of view 3 of episode 1 (the envoys, Caesar's wall, the nights on the river, the narrow way under the Jura). Every number here is a choice, not a measurement; the build records what came out in rhone-geneva.build.json.",
+  "projection": {
+    "kind": "transverse mercator, WGS 84",
+    "lon0": 6.03,
+    "lat0": 46.17,
+    "k0": 1,
+    "why": "Conformal, centred on the stage: the scale error is under 0.001 %."
+  },
+  "stage": {
+    "west": -22400,
+    "east": 22400,
+    "south": -12600,
+    "north": 12600,
+    "cell": 10,
+    "why": "44.8 by 25.2 km, 16:9: Caesar's wall ran from Lake Geneva to the Jura (fact wall-from-the-lake-to-the-jura), so both lie on it, with the storyboard's widest picture (26 km) well inside the edges the camera cannot show. The cell of 10 m is finer than the measured heights (30 m): it keeps banks and slopes smooth close up and adds no detail."
+  },
+  "water": {
+    "west": -60000,
+    "east": 216000,
+    "south": -60000,
+    "north": 72000,
+    "cell": 120,
+    "riverKm2": 1000,
+    "plain": {
+      "radius": 1200,
+      "relief": 60,
+      "km2": 1000
+    },
+    "tiles": [
+      "N45_00_E005_00",
+      "N45_00_E006_00",
+      "N45_00_E007_00",
+      "N45_00_E008_00",
+      "N46_00_E005_00",
+      "N46_00_E006_00",
+      "N46_00_E007_00",
+      "N46_00_E008_00"
+    ],
+    "thin": 3,
+    "why": "Computed at 120 m over the 16 tiles that hold the land above Geneva, so the Rhône and the Arve arrive whole. Only these two are drawn (1,000 km²): smaller streams would begin in the middle of the picture. The banks are the water body mask's: today's river, with the wide water behind the dam of Verbois."
+  },
+  "lakes": [
+    {
+      "name": "Genfersee",
+      "lon": 6.19,
+      "lat": 46.24
+    }
+  ],
+  "lakesWhy": "Lake Geneva, where the wall began; with today's shore. Nothing else is water.",
+  "drawn": {
+    "heights": 0.53,
+    "why": "Close ground is raised three times life. Here the Jura, some 1,300 m above the river, then hides the narrow way at its foot and lays it in shadow. 0.53 raises it 1.6 times, as the Alps are on close ground, and gives it their light."
+  },
+  "tiles": [
+    "N45_00_E005_00",
+    "N45_00_E006_00",
+    "N46_00_E005_00",
+    "N46_00_E006_00"
+  ],
+  "places": [
+    {
+      "site": "geneva",
+      "entity": "geneva",
+      "label": "Genava"
+    }
+  ],
+  "shots": {
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 40000
+    },
+    "wall": {
+      "x": -300,
+      "y": 900,
+      "width": 26000
+    },
+    "bridge": {
+      "x": 7000,
+      "y": 3300,
+      "width": 12000
+    },
+    "night": {
+      "x": -2000,
+      "y": 200,
+      "width": 8000
+    },
+    "narrow": {
+      "x": -9500,
+      "y": -3500,
+      "width": 13000
+    }
+  },
+  "relief": {
+    "azimuth": 315,
+    "altitude": 45,
+    "flat": 160,
+    "top": 1800,
+    "fine": true,
+    "why": "Light from the north-west, as on the other stages. top is above the highest ground of the stage (about 1,714 m). fine: keeps what a whole byte would round away, or the gentle slopes the troops stand on come in steps."
+  }
+}

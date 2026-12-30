@@ -1,0 +1,85 @@
+{
+  "about": "Example ground for the hill of the lost morning, close: view 8 of episode 1. NOBODY KNOWS WHERE THIS HILL WAS: no book in the library names it. This is a real hill that fits the story, and every picture has to say that it is an example. Every number here is a choice, not a measurement; the build records what came out in lost-hill.build.json.",
+  "projection": {
+    "kind": "transverse mercator, WGS 84",
+    "lon0": 4.14,
+    "lat0": 46.732,
+    "k0": 1,
+    "why": "Conformal, centred on the stage: the scale error is under 0.001 %."
+  },
+  "stage": {
+    "west": -8000,
+    "east": 8000,
+    "south": -4500,
+    "north": 4500,
+    "cell": 10,
+    "why": "16 by 9 km, for pictures of 4 to 7.6 km: a hill that rises some 240 m above a wide valley floor, with a way up from behind, room for a camp at its foot, and a lower hill for Caesar's line (facts labienus-takes-the-hill, considius-false-report). The cell of 10 m is finer than the measured heights (30 m): it keeps banks and slopes smooth close up and adds no detail."
+  },
+  "water": {
+    "west": -30000,
+    "east": 60000,
+    "south": -15000,
+    "north": 72000,
+    "cell": 60,
+    "riverKm2": 500,
+    "plain": {
+      "radius": 600,
+      "relief": 30,
+      "km2": 500
+    },
+    "tiles": [
+      "N46_00_E003_00",
+      "N46_00_E004_00",
+      "N47_00_E003_00",
+      "N47_00_E004_00"
+    ],
+    "thin": 1,
+    "why": "As on battlefield: only the Arroux is drawn. Caesar names no river here; it is part of the example."
+  },
+  "lakes": [],
+  "lakesWhy": "No lake here belongs to the story: what the mask calls lakes are ponds and pits under one square kilometre. They are level ground.",
+  "tiles": [
+    "N46_00_E003_00",
+    "N46_00_E004_00"
+  ],
+  "marks": [
+    {
+      "id": "lost-hill",
+      "label": "Beispielgelände: Wo dieser Berg lag, ist nicht bekannt",
+      "lon": 4.1577,
+      "lat": 46.7399,
+      "grade": "chosen",
+      "why": "An example, chosen for its shape for the approved storyboard. It lies some 5 km from the presumed battlefield only because the same ground was at hand; that says nothing about the march."
+    }
+  ],
+  "shots": {
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 13000
+    },
+    "hill": {
+      "x": 300,
+      "y": 0,
+      "width": 7600
+    },
+    "sacks": {
+      "x": -300,
+      "y": 800,
+      "width": 5000
+    },
+    "surrender": {
+      "x": -3000,
+      "y": -1500,
+      "width": 4000
+    }
+  },
+  "relief": {
+    "azimuth": 315,
+    "altitude": 45,
+    "flat": 160,
+    "top": 700,
+    "fine": true,
+    "why": "Light from the north-west, as on the other stages. top is above the highest ground of the stage (about 532 m). fine: keeps what a whole byte would round away, or the gentle slopes the troops stand on come in steps."
+  }
+}

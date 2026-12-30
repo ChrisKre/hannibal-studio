@@ -77,20 +77,23 @@
     },
     {
       "id": "konsul-heere",
-      "text": "Rom hat zwei Heere, die ihn aufhalten sollen. Flaminius lagert vor den Mauern von Arretium, und der andere Konsul, Gnaeus Servilius, steht auf der anderen Seite des Gebirges bei Ariminum. Flaminius allein hat deutlich weniger Soldaten als Hannibal. Für die Römer kommt es also darauf an, dass die beiden Heere zusammenfinden, bevor es zur Schlacht kommt.",
+      "text": "Rom hat zwei Heere, die ihn aufhalten sollen. Flaminius lagert vor den Mauern von Arretium, und der andere Konsul, Gnaeus Servilius, steht auf der anderen Seite des Gebirges bei Ariminum. Flaminius allein hat deutlich weniger Soldaten als Hannibal. Für die Römer kommt es also darauf an, dass die beiden Heere zusammenfinden, bevor es zur Schlacht kommt. Vermutlich haben die beiden Konsuln das auch gemeinsam so geplant. An einem von ihnen muss Hannibal vorbei, und dabei könnte er zwischen beide geraten.",
       "see": "Italy cut by the mountains: a red block to the left, a red block to the right, the green one coming down the left side",
       "facts": [
         "allies-freed-in-winter-quarters",
         "livy-hannibal-provokes-flaminius",
-        "goldsworthy-council-warning-doubted"
+        "goldsworthy-council-warning-doubted",
+        "hoyos-consuls-of-217-worked-together",
+        "lazenby-flaminius-thought-hannibal-in-the-trap"
       ]
     },
     {
       "id": "konsul-rom",
-      "text": "In Rom sind viele Senatoren wütend auf Flaminius. Ein Konsul muss dort zuerst Gelübde ablegen und die Götter befragen, bevor er in den Krieg zieht, und Flaminius ist ohne all das abgereist. Zwei Konsuln habe man gewählt, sagen sie, aber man habe nur einen.",
+      "text": "In Rom sind viele Senatoren wütend auf Flaminius. Ein Konsul muss dort zuerst Gelübde ablegen und die Götter befragen, bevor er in den Krieg zieht, und Flaminius ist ohne all das abgereist. Zwei Konsuln habe man gewählt, sagen sie, aber man habe nur einen. Ganz allein steht Flaminius trotzdem wohl nicht. Er hat vermutlich mächtige Freunde im Senat, auch wenn sich später vielleicht keiner mehr daran erinnern will.",
       "see": "The Capitol: one consul at the altar, beside him an empty place",
       "facts": [
-        "livy-flaminius-without-auspices"
+        "livy-flaminius-without-auspices",
+        "lazenby-flaminius-had-backing"
       ]
     },
     {
@@ -137,6 +140,14 @@
       ]
     },
     {
+      "id": "plan-flotte",
+      "text": "Vielleicht hat Hannibal noch einen zweiten Plan. Siebzig karthagische Schiffe fahren in diesem Jahr an die Küste bei Pisa, weil sie ihn dort zu treffen hoffen. Möglich, dass er Rom vom Land und vom Meer aus zugleich angreifen wollte. Doch zuerst muss er an den römischen Heeren vorbei.",
+      "see": "The coast west of the mountains; seventy small ships in green come up from Sardinia and wait off an empty beach at Pisa; far inland the green arrow, still behind the two red blocks",
+      "facts": [
+        "hoyos-pisae-fleet-meant-a-joint-strike"
+      ]
+    },
+    {
       "id": "rauch-zug",
       "text": "Mitten durch Etrurien zieht nun Hannibals Heer, plündert das Land und brennt es nieder. Der Konsul soll es sehen. In allen Richtungen steigt Rauch auf.",
       "see": "Column after column of smoke, from Arretium to the horizon; on the wall a single figure",
@@ -159,11 +170,12 @@
     },
     {
       "id": "rauch-grund",
-      "text": "Flaminius tut jedenfalls nur, was wohl jeder römische Feldherr dieser Zeit getan hätte. Vor seinen Augen brennt das Land von Roms Verbündeten, und niemand stellt sich Hannibal in den Weg. Wenn wir hier sitzen bleiben, spottet Flaminius, dann kann er ja ungestört bis vor die Mauern von Rom ziehen.",
+      "text": "Flaminius tut jedenfalls nur, was wohl jeder römische Feldherr dieser Zeit getan hätte. Vor seinen Augen brennt das Land von Roms Verbündeten, und niemand stellt sich Hannibal in den Weg. Wenn wir hier sitzen bleiben, spottet Flaminius, dann kann er ja ungestört bis vor die Mauern von Rom ziehen. Vielleicht glaubt er sogar, dass es Hannibal ist, der in eine Falle läuft. Acht Jahre zuvor haben zwei römische Heere die Gallier zwischen sich genommen, und jetzt stehen wieder zwei bereit.",
       "see": "Refugees with carts on the road to the camp; Flaminius points past them at the smoke",
       "facts": [
         "goldsworthy-council-warning-doubted",
-        "livy-council-advises-waiting"
+        "livy-council-advises-waiting",
+        "lazenby-flaminius-thought-hannibal-in-the-trap"
       ]
     },
     {

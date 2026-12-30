@@ -1,0 +1,15 @@
+{
+  "claim": "Emil Stürtz was reported missing on 21 April 1945 and declared dead on 24 August 1957",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "klee-613"
+    }
+  ],
+  "when": "21 April 1945 and 24 August 1957",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "43394479768e30b9938a67b4d3fd7cedd93f40d227a2ac6d565a7374e32e75ac"
+  }
+}
