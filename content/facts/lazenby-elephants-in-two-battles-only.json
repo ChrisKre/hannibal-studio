@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby says the Trebia was the only major battle apart from Zama in which Hannibal used elephants",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p58"
+    }
+  ],
+  "hook": "In how many great battles did Hannibal's elephants fight?",
+  "status": "compared",
+  "compared": {
+    "hash": "0132582e72d338d169813a78aba12a1c2d802cb65c7911fc866b84939d894fa2"
+  }
+}

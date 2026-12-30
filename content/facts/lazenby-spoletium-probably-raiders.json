@@ -1,0 +1,17 @@
+{
+  "claim": "Lazenby would probably reject Livy's attack on Spoletium, because the detour hardly fits Polybius's ten days to the sea; possibly only some raiders were beaten off there, and Roman tradition made a repulse of Hannibal out of it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p66"
+    }
+  ],
+  "hook": "Did one small town really turn Hannibal away?",
+  "status": "compared",
+  "disputed_by": [
+    "livy-repulsed-at-spoletium"
+  ],
+  "compared": {
+    "hash": "ab12516597086f664df17c4223c5141f6d9d900de379e930ec277c5c2d2d10fc"
+  }
+}

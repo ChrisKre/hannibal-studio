@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby says Hannibal's failure to take towns had nothing to do with the lack of a siege train, since he could build what he needed on the spot; but sieges were long and would have cost him his freedom of movement",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p87"
+    }
+  ],
+  "hook": "Why did Hannibal take so few towns by storm?",
+  "status": "compared",
+  "compared": {
+    "hash": "656fc229b1a8e7375069c14b90537339fca131ae2a4dddd7dc9a8adeeb0f19e9"
+  }
+}

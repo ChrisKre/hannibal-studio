@@ -1,0 +1,17 @@
+{
+  "claim": "Lazenby finds it difficult to believe Livy's first attempt on the Apennines in bad weather and the drawn battle near Placentia after it, since Polybius is silent; Livy was probably misled by two accounts of the one real crossing",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p60"
+    }
+  ],
+  "hook": "Did Hannibal cross the Apennines once or try twice?",
+  "status": "compared",
+  "disputed_by": [
+    "livy-storm-on-the-apennines"
+  ],
+  "compared": {
+    "hash": "18d5f477a453a7fe2a27125f0b7d908ac4fe02237545f27c0b6e09777d5949f2"
+  }
+}

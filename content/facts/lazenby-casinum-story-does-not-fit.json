@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby calls Livy's story of the guide who heard Casilinum instead of Casinum splendid, but says something is wrong with it: the places named on the way lie in quite different directions",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p69"
+    }
+  ],
+  "hook": "A good story, but the map does not agree",
+  "status": "compared",
+  "compared": {
+    "hash": "4cfd48d7de0b962bb057aa1ed9498ae8446f0976d6bd3c128cce6db1f9e55cf5"
+  }
+}

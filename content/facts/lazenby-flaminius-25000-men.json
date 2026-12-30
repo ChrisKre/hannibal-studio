@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby says that by the losses and survivors Livy gives after Fabius Pictor, Flaminius had only some 25,000 men at Lake Trasimene, and that many more would hardly fit into the ground there",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p61"
+    }
+  ],
+  "hook": "How many men did Flaminius have at the lake?",
+  "status": "compared",
+  "compared": {
+    "hash": "40ad693ac666d7a368c300b6af6d8a7f1e556ce95605c5085980b52cc8ad671a"
+  }
+}

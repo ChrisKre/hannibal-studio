@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby says the easiest way for Hannibal to bring an army to Italy would have been by sea, which would have spared him the losses of the march and been faster",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p30"
+    }
+  ],
+  "hook": "Why did Hannibal not take ships?",
+  "status": "compared",
+  "compared": {
+    "hash": "93e91365b51c1f6dfa47b0e8377742d0e0a2591c1c702846bc71cda38680a22e"
+  }
+}

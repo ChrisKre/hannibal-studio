@@ -22,7 +22,9 @@
   "when": "217 BC",
   "hook": "In Livy, one stubborn colony shows Hannibal what Rome would cost",
   "status": "compared",
-  "disputed_by": [],
+  "disputed_by": [
+    "lazenby-spoletium-probably-raiders"
+  ],
   "compared": {
     "hash": "d2fd1eeb842ecd5432ab4a72fb9b81eed4d9618a9fcbc38f267a912dd43a0902"
   }
