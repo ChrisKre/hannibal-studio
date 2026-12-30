@@ -11,7 +11,7 @@ import { planAt } from "../src/scene/blocks.ts";
 import { resolve, type Scene, type SceneFile, type Script } from "../src/scene/model.ts";
 
 const flat: Footing = { height: () => 0, shore: () => 5000 };
-const SIZES: Record<string, [number, number]> = { foot: [25, 5], legion: [36, 6], gauls: [25, 5], horse: [12, 4], numidians: [12, 4], elephants: [4, 2] };
+const SIZES: Record<string, [number, number]> = { foot: [9, 3], legion: [9, 3], gauls: [9, 3], horse: [6, 3], numidians: [6, 3], elephants: [4, 2] };
 /** A unit: across and ahead of the battle's middle in block lengths, and where it looks. */
 const unit = (id: string, group: string, kind: string, across: number, ahead: number, facing: number) => ({ id, group, piece: `block.${kind}`, blocks: SIZES[kind]![0], files: SIZES[kind]![1], at: [across * LENGTH, ahead * LENGTH] as [number, number], facing });
 const load = (seconds: number, battle: Partial<Battle>, look = "blocks", from = "k"): Scene => {

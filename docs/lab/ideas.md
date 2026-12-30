@@ -42,6 +42,11 @@
 | 30 | [The war runs backwards](round-3.md#the-war-runs-backwards) | Storytelling | S to M | Low | **Picked** 30 Dec 2026 for Hannibal episode 15, issue #879 |
 | 31 | [The long shadow: an entrance for a new person](#31-the-long-shadow) | Storytelling | M | Low | **Picked** 30 Dec 2026 for Hannibal episode 5, only for Scipio, issue #875 |
 | 32 | [Formations for each army and age](#32-formations-for-each-army-and-age) | Animation | M | Low | **Picked** 30 Dec 2026, with the tortoise for Caesar, issue #890 |
+| 33 | [The shadow comes back](round-4.md#the-shadow-comes-back) | Storytelling, maps | M | Low | **Tested** 30 Dec 2026, waits for the owner |
+| 34 | [The king who was never at home](round-4.md#the-king-who-was-never-at-home) | New series, datasets | L, the first film M | Medium | **Tested** 30 Dec 2026, waits for the owner |
+| 35 | [Hannibal live](round-4.md#hannibal-live) | New format | M | High | **Tested** 30 Dec 2026, waits for the owner |
+| 36 | [Fly the camera yourself](#36-fly-the-camera-yourself) | Tools | M | Medium | New |
+| 37 | [The water comes](#37-the-water-comes) | New series | L | Medium | New |
 
 ## Tested
 
@@ -272,6 +277,18 @@
 
 - **In one sentence:** Carthage's payment of 199 BC lies on a scale, and a quarter of it is base metal.
 - **Serves:** episode 29 or 30, which so far do not tell it: it shows why Hannibal later looks into the books. **Rests on:** `hoyos-bad-silver-in-199`: fifty of two hundred talents, one modern book. **Effort:** S. **Risk:** low.
+
+### 36. Fly the camera yourself
+
+- **In one sentence:** the owner flies through a scene with the keys or a game pad, as with a drone, and his flight becomes the camera of the scene, smoothed and written as keys.
+- **From outside our world:** film makers walk through drawn worlds with a camera in their hands. **Why the owner would care:** a flight by hand feels alive, and keys set one by one do not.
+- **Reuse:** the scene editor and its takes. **Effort:** M. **Risk:** medium: the decided view does not tilt, so it fits the explainers and new series better than the war map. **Unproven:** whether the editor shows a scene fast enough to fly in.
+
+### 37. The water comes
+
+- **In one sentence:** great floods of history run as real water over the measured ground, from the first rain to the high-water mark that is still on the wall.
+- **Why:** the viewer sees his own street go under. **Reuse:** the terrain and the rain of idea 21. **Effort:** L. **Risk:** medium.
+- **Unproven:** everything. No source was read; the flood of 1342 on the Main, from memory, would be a first case. The riverbeds of that time are not in today's heights.
 
 ## Dropped
 

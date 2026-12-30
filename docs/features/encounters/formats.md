@@ -117,6 +117,8 @@ Holds for a scene whose `troops` are `blocks` from its first second to its last 
 
 ![An invented fight on the real ground at the Rhône](evidence/weight.jpg)
 
+How to make it again: `node scratch/blocks/moves/studio.ts DIR`, then the film command it names. It writes invented scenes for a fight, an encirclement, elephants and Numidians.
+
 ## Single men
 
 Holds for the look `men` (`src/scene/men.ts`); how a scene names its look: [renderer](../renderer/README.md). **The fight is worked out by blocks, whatever the look.** Each man then follows the way of his own block, with a delay of his own.

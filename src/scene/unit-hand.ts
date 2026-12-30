@@ -5,9 +5,9 @@
  */
 import tempo from "../../data/battle-tempo.json" with { type: "json" };
 import { type Battle, battleFilms, type BattleStep, type BattleUnit, type Film, fighters, LENGTH, spacing, tempoOf } from "./battle.ts";
-import { pieceOf } from "./blocks.ts";
+import { madeFor, pieceOf } from "./pieces.ts";
 import type { Deed } from "./deeds.ts";
-import { type Pair, place, type Scene, timeOf } from "./model.ts";
+import { type Pair, place, type Scene, showsAlive, timeOf } from "./model.ts";
 
 /** Turns places of the stage into a battle's own (metres right and ahead of its middle), and back. */
 export function frameOf(s: Scene, b: Battle) {
@@ -36,7 +36,7 @@ export function unitOf(b: Battle, id: string): BattleUnit | undefined {
 export function pieceOfUnit(s: Scene, b: Battle, id: string): string {
   const u = unitOf(b, id)!;
   const g = s.file.groups.find((q) => q.id === u.group)!;
-  return u.piece ?? pieceOf(g.element!, g.side!);
+  return madeFor(u.piece ?? pieceOf(g.element!, g.side!), showsAlive(s.file.troops));
 }
 
 /** A unit in its place: the middle of its front, which way it looks, and its shape. */

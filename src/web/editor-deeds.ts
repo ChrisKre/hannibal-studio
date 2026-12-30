@@ -9,6 +9,7 @@ import { breaksAt, meetingsOf } from "../scene/foe-hand.ts";
 import type { Bends } from "../scene/lead.ts";
 import { type Scene, timeOf } from "../scene/model.ts";
 import { type March, marchOf, passes, pieceOfUnit, type Ref, type Source, sourceOf, standing, unitOf } from "../scene/unit-hand.ts";
+import { kindOfPiece } from "../scene/pieces.ts";
 import { BEND, DEED, PIECE } from "../studio/names.ts";
 import type { Op } from "../studio/ops.ts";
 import { aloneOps, endOps, giveOps, removeOps, shiftOps, splitWay, timeOps, unitField, versionOps } from "../studio/unit-ops.ts";
@@ -159,7 +160,7 @@ export function mountDeeds(hooks: DeedHooks) {
       less.toggleAttribute("disabled", u.files < 2);
       more.toggleAttribute("disabled", u.files >= u.blocks);
       rows.push(["Front", el("span", { title: "Gilt für das ganze Gefecht" }, less, ` ${u.files} breit, ${Math.ceil(u.blocks / u.files)} tief `, more)]);
-      rows.push(["Truppen", pick(pieceOfUnit(scene, b, id), PIECE, "Als was sie gezeichnet werden, im ganzen Gefecht", (v) => void hooks.act(unitField(hooks.name, battle, id, "piece", v), `Truppen: ${PIECE[v]}`))]);
+      rows.push(["Truppen", pick(kindOfPiece(pieceOfUnit(scene, b, id)), PIECE, "Als was sie gezeichnet werden, im ganzen Gefecht", (v) => void hooks.act(unitField(hooks.name, battle, id, "piece", v), `Truppen: ${PIECE[v]}`))]);
     }
     if (d) {
       const s = sourceOf(scene, battle, id, d);

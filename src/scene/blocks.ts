@@ -17,6 +17,7 @@ import { manning, raisedOn, rampartPlaces } from "../kits/rampart/ground.ts";
 import { courseOf, type RampartNow } from "../kits/rampart/index.ts";
 import type { Camps, Soldier } from "../kits/kit.ts";
 import { clearOf, type Trod, trailGround } from "../kits/trail/index.ts";
+import { onGroup, type SignNow } from "../kits/signs/index.ts";
 import { type Dash, wakeOf } from "../kits/wake/index.ts";
 import { type Air, airOf, type WeatherNow } from "../kits/weather/index.ts";
 import { CLOSE, type Footing, MAP_CELL, TILT } from "./block-ground.ts";
@@ -28,7 +29,8 @@ import { sizeOfMen } from "./men.ts";
 import { type Around, leaderAt, type Marching, movedOf, standing, trodOf, type Walker, walkers } from "./host.ts";
 import { type Hinder, HINDERS } from "./placing.ts";
 import { type Group, type Mark, type Moment, momentOf, type Pair, place, type Scene, type SceneFile, showsAlive, timeOf, type View, type Troops } from "./model.ts";
-import { COLOURS, lookOfSide, OTHERS } from "./settings.ts";
+import { kindOfPiece, madeFor, pieceOf, PIECES } from "./pieces.ts";
+import { COLOURS, OTHERS } from "./settings.ts";
 import { shownSpans } from "./shown.ts";
 import { onTheirWay, takeOver, type TakeOver } from "./take-over.ts";
 
@@ -458,20 +460,6 @@ export function clearings(scene: Scene): Pair[] {
   return out;
 }
 
-interface Piece {
-  files: number;
-  ranks: number;
-  gap: number[];
-  block: number[];
-  mark: string;
-  each?: boolean;
-  loose?: number;
-  groups_of?: number;
-}
-const PIECES = style.pieces as unknown as Record<string, Piece>;
-/** The kind of unit a counter of the catalogue is drawn as. Which kind of horse is not said by a scene file yet. */
-export const pieceOf = (element: string, side: string): string =>
-  element === "counter.horse" ? "block.horse" : lookOfSide(side).foot;
 /** Sides the block style has no colour for stand in another's (none on the close stages today). */
 export const sideOf = (side: string) => (side in COLOURS ? side : OTHERS);
 
@@ -648,6 +636,40 @@ function soldiersAt(scene: Scene, bare: Footing, group: string, t: number, v: Vi
   return men;
 }
 
+/** Where a group's men stand as the picture draws them: from the south-west corner to the north-east one. Null for whoever stands on his mark itself. */
+export function groupStand(scene: Scene, bare: Footing, group: string, t: number, v: View): [Pair, Pair] | null {
+  if (!bare.map || !scene.file.groups.find((g) => g.id === group)?.men) return null;
+  const m = momentOf(scene, t);
+  // Also while they fade in, or a sign that comes with them would jump.
+  const marks = m.marks.filter((q) => q.group === group).map((q) => ({ ...q, alpha: 1 }));
+  const men = planAt(scene, bare, t, v, { ...m, marks, leaders: [] }, "marks").blocks.filter((q) => q.of.startsWith(`${group}/`) && q.side !== "trodden" && (q.act?.shown ?? 1) > 0.5 && !q.fallen);
+  if (!men.length) return null;
+  const [x, y] = [men.map((q) => q.x), men.map((q) => q.y)];
+  return [[Math.min(...x), Math.min(...y)], [Math.max(...x), Math.max(...y)]];
+}
+const came = new WeakMap<Scene, Map<string, Pair | null>>();
+/**
+ * The signs of a second, those of a group on its men as drawn (#905): on the campaign map they leave the group's own place free for a
+ * commander's banner, so a pin there points beside them. `led`: groups whose banner is in the picture; their signs hang on it.
+ */
+export function signsOnMen(scene: Scene, bare: Footing, m: Moment, v: View, led: (group: string) => boolean): SignNow[] {
+  return m.signs.map((n) => {
+    const group = onGroup(n.sign.on);
+    const men = group !== null && !led(group) ? groupStand(scene, bare, group, m.t, v) : null;
+    if (!men) return n;
+    const middle = ([a, b]: [Pair, Pair]): Pair => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+    let all = came.get(scene);
+    if (!all) came.set(scene, (all = new Map()));
+    let first = all.get(n.sign.id);
+    if (first === undefined) {
+      const t = timeOf(n.sign.from, scene.beats);
+      const then = groupStand(scene, bare, group!, t, cameraAt(scene, t));
+      all.set(n.sign.id, (first = then && middle(then)));
+    }
+    return { ...n, at: middle(men), first: first ?? middle(men), men };
+  });
+}
+
 /** What the scene's own camera sees at a second, kept: a volley asks for each of its javelins. */
 const cameras = new WeakMap<Scene, Map<number, View>>();
 function cameraAt(scene: Scene, t: number): View {
@@ -712,9 +734,11 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
     const way = behind(track, t, [n.x, n.y], 1280 * mpu, Infinity, Infinity);
     return { ...more, way: { back: (s: number) => along(way, s, h), go: clamp(speed / (0.5 * man)) } };
   };
+  /** The kind of unit a mark is and its make: the campaign map counts with blocks and keeps its own. */
+  const made = (n: Mark) => madeFor(pieceOf(n.element, n.side), !!on.map || showsAlive(scene.file.troops));
   /** A unit standing in its square, or stretched into two files along the way it came (`column` 0 to 1). */
   const unit = (n: Mark, id: number, h: number, speed: number, column: number, way: Pair[], columnWas = column) => {
-    const name = pieceOf(n.element, n.side);
+    const name = made(n);
     const p = PIECES[name]!;
     // On the campaign map the army on the march is the arrow: three files of larger blocks, or it is lost on the land.
     // With weight a unit is as large on its way as in its fight, or it would swell when that begins.
@@ -795,7 +819,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
         const step = heavy ? stride(name, gone(track, Math.max(0, t - later), at), speed, size[0]!, r, f, k) : null;
         if (step) (x += Math.cos(hd) * step.ahead), (y -= Math.sin(hd) * step.ahead);
         const hop = step ? step.up : Math.max(0, Math.sin(w)) * 4.2 * wild * k0;
-        const tall = name === "block.gauls" ? size[2]! * gaulish(k) : size[2]!;
+        const tall = kindOfPiece(name) === "block.gauls" ? size[2]! * gaulish(k) : size[2]!;
         // Close up every block carries the sign, so that it cannot scramble; the campaign map keeps one over the army.
         const part: Block["part"] = p.each || !on.map ? [0, 0, 1, 1] : [(p.ranks - 1 - r) / p.ranks, f / p.files, 1 / p.ranks, 1 / p.files];
         // On the campaign map a unit covers whole mountains: it stays nearly level; only a column follows the land.
@@ -981,7 +1005,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
         props.push(...all.props);
         continue;
       }
-      const p = PIECES[pieceOf(n.element, n.side)]!;
+      const p = PIECES[made(n)]!;
       const long = (on.map ? style.campaign.column.larger : 1) * (Math.ceil((p.ranks * p.files) / 2) + 1) * p.gap[0]! * CLOSE.unit * u0;
       const way = behind(track, t, [n.x, n.y], Math.max(long, 40 * mpu), FORM.moved + FORM.over + 1);
       const hd = headingOf(track, t, on, h);

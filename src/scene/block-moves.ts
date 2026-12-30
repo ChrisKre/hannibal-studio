@@ -9,6 +9,7 @@
  */
 import tempo from "../../data/battle-tempo.json" with { type: "json" };
 import { type BattleStep, type Film, type Man, part, squareOf } from "./battle.ts";
+import { kindOfPiece } from "./pieces.ts";
 import { dir, right, wrap } from "./lead.ts";
 import { type Pair, type SceneFile, showsAlive } from "./model.ts";
 
@@ -40,8 +41,8 @@ export const KINDS: Record<string, Kind> = {
   "block.numidians": { step: 1.4, up: 0.24, lag: 0.31, mass: 1.4 },
   "block.elephants": { step: 0.7, up: 0.08, lag: 0.5, mass: 14 },
 };
-export const kindOf = (piece: string): Kind => KINDS[piece] ?? FOOT;
-const rides = (piece: string) => piece === "block.horse" || piece === "block.numidians";
+export const kindOf = (piece: string): Kind => KINDS[kindOfPiece(piece)] ?? FOOT;
+const rides = (piece: string) => ["block.horse", "block.numidians"].includes(kindOfPiece(piece));
 
 /** How a block is off its place while it goes: metres ahead and up, and how it leans (up at the front, down on its right: above 0). */
 export interface Stride { ahead: number; up: number; pitch: number; roll: number }
@@ -50,6 +51,7 @@ const FAST = 1.8;
 /** One stride: lifted, brought forward, set down, a rest. The next rank follows a moment later, so a wave runs through the unit. `walked` and `L` in metres, `speed` in metres a second. */
 export function stride(piece: string, walked: number, speed: number, L: number, rank: number, file: number, id: number): Stride {
   const k = kindOf(piece);
+  piece = kindOfPiece(piece);
   const step = k.step * L;
   const go = clamp(speed / (0.35 * L)) * clamp(2 - speed / step / FAST);
   const own = piece === "block.legion" ? 0.5 * ((rank + file) % 2) : k.lag ? rank * k.lag + (piece === "block.horse" ? 0.09 * file : 0) : H(id, 8);
@@ -162,7 +164,7 @@ function weigh(film: Film, second: (w: string) => number): Weight {
     for (const q of touched) {
       if (!just(q.t)) continue;
       const mine = (units.get(q.unit) ?? []).filter(there);
-      const hard = mine[0]?.u.piece === "block.horse" ? 1.7 : mine[0]?.u.piece === "block.elephants" ? 1.5 : 1.05;
+      const hard = kindOfPiece(mine[0]?.u.piece ?? "") === "block.horse" ? 1.7 : kindOfPiece(mine[0]?.u.piece ?? "") === "block.elephants" ? 1.5 : 1.05;
       for (const m of mine) {
         const way = dir(f[m.id * N + 2]!);
         const [foe, far] = near(m, (o) => o.u.id === q.foe);
@@ -194,11 +196,11 @@ function weigh(film: Film, second: (w: string) => number): Weight {
       }
       struck[m.id] = strikes;
       // An elephant's tread is felt all round.
-      if (m.u.piece === "block.elephants" && there(m) && k && f[m.id * N + 7]! > 0.3) {
+      if (kindOfPiece(m.u.piece) === "block.elephants" && there(m) && k && f[m.id * N + 7]! > 0.3) {
         const beat = (w: number) => Math.floor(w / (kindOf(m.u.piece).step * m.u.L) - H(m.id, 8));
         if (beat(f[m.id * N + 3]!) !== beat(frames[k - 1]![m.id * N + 3] ?? 0))
           for (const q of men) {
-            if (!there(q) || q.u.piece === "block.elephants") continue;
+            if (!there(q) || kindOfPiece(q.u.piece) === "block.elephants") continue;
             const far = Math.hypot(f[q.id * N]! - f[m.id * N]!, f[q.id * N + 1]! - f[m.id * N + 1]!) / L;
             if (far < 5) jolt(q, t + far / 28, 0.45 * (1 - far / 6.5), [0.3 * from(m, q)[0], 0.3 * from(m, q)[1]], 0);
           }
@@ -244,7 +246,7 @@ function weigh(film: Film, second: (w: string) => number): Weight {
       const runs = ease(t - m.flees);
       const hop = (g(3) / (0.8 * m.u.L) + H(m.id, 4)) * Math.PI;
       const lean = (rides(m.u.piece) ? 0 : war * (0.24 * gives * 0.88 ** m.row - 0.2 * Math.max(0.2, press) * 0.9 ** m.row)) - 0.22 * g(4) - 0.16 * runs;
-      const tip = 0.16 * Math.sin(hop) * runs * clamp(g(7)) + (m.u.piece === "block.numidians" && war ? 0.16 : 0);
+      const tip = 0.16 * Math.sin(hop) * runs * clamp(g(7)) + (kindOfPiece(m.u.piece) === "block.numidians" && war ? 0.16 : 0);
       for (let i = 0; i < 2; i++) {
         const spring = (at: number, v: number, to: number, k: number, c: number): Pair => ((v += (-k * (at - to) - c * v) * dt), [at + v * dt, v]);
         [b.ox, b.vx] = spring(b.ox, b.vx, 0, 40, 9);
@@ -322,7 +324,7 @@ export function poseAt(film: Film, second: (w: string) => number, m: Man, t: num
     return p + (q - p) * (e - j);
   };
   const [x, y] = [at(0), at(1)];
-  if (t >= m.died) return { ...falling(size, t - m.died, w.falls.get(m.id) ?? Math.PI, rides(m.u.piece) || m.u.piece === "block.elephants"), x, y };
+  if (t >= m.died) return { ...falling(size, t - m.died, w.falls.get(m.id) ?? Math.PI, rides(m.u.piece) || kindOfPiece(m.u.piece) === "block.elephants"), x, y };
   const go = stride(m.u.piece, now.walked, now.speed * tempo.unit_m * 14.4, m.u.L, m.row, m.col, m.id);
   const [pitch, roll] = [at(3) + go.pitch, at(4) + go.roll];
   return { x, y, ahead: 0, side: 0, up: leaning(size, pitch, roll) + go.up + at(2), pitch, roll, size: [...size] };

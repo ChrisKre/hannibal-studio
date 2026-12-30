@@ -24,8 +24,8 @@ for (let x = -40000; x <= 40000; x += 1000)
     if (steep < best) [best, spot] = [steep, [x, y]];
   }
 console.log("level ground", spot, `${best.toFixed(0)} m up and down`);
-/** Blocks and files of each kind as today's pieces have them. */
-const SIZES: Record<string, [number, number]> = { foot: [25, 5], gauls: [25, 5], legion: [36, 6], horse: [12, 4], numidians: [12, 4], elephants: [4, 2] };
+/** Blocks and files of each kind, as the large pieces of data/block-style.json have them. */
+const SIZES: Record<string, [number, number]> = { foot: [9, 3], gauls: [9, 3], legion: [9, 3], horse: [6, 3], numidians: [6, 3], elephants: [4, 2] };
 const unit = (id: string, group: string, kind: string, across: number, ahead: number, facing: number) => ({ id, group, piece: `block.${kind}`, blocks: SIZES[kind]![0], files: SIZES[kind]![1], at: [Math.round(across * LENGTH), Math.round(ahead * LENGTH)], facing });
 const scene = (id: string, seconds: number, battle: object, width = 4, look = [0, 0]) => {
   const at = [spot[0]! + look[0]!, spot[1]! + look[1]!];
@@ -44,7 +44,7 @@ scene("weight-fight", 40, {
 scene("weight-ring", 32, {
   units: [unit("r", "red", "legion", 0, 3, 180), unit("f", "gaul", "gauls", 0, -9, 0), unit("l", "green", "foot", -14, 6, 90), unit("s", "green", "foot", 14, 6, 270), unit("b", "green", "horse", 13, 20, 180)],
   meet: [{ units: ["f"], on: ["r"], contact: "k +11" }, { units: ["l"], on: ["r"], from: "right", contact: "k +13" }, { units: ["s"], on: ["r"], from: "left", contact: "k +13.5" }, { units: ["b"], on: ["r"], from: "rear", contact: "k +18", stays: true }],
-  losses: { r: 14 },
+  losses: { r: 4 },
 }, 4, [150, 0]);
 scene("weight-elephants", 26, { units: [unit("a", "green", "elephants", 0, -8, 0), unit("r", "red", "legion", 0, 2, 180)], steps: [{ at: "k +1", units: ["a"], do: "march", to: [[0, Math.round(20 * LENGTH)]] }] });
 scene("weight-numidians", 22, { units: [unit("a", "green", "numidians", 0, -13, 0), unit("r", "red", "legion", 0, 2, 180)], meet: [{ units: ["a"], on: ["r"], contact: "k +9", stays: true }] });
