@@ -61,8 +61,12 @@ test("Troops: a campaign map draws blocks or men, never a mass, and says so", ()
 
 test("Troops: the look changes the drawing only: every block stands, falls and strikes the same", () => {
   const bare = (b: Block) => ({ ...b, act: undefined, trail: undefined });
+  // Small men in the first instant: the scene then keeps the small blocks in every look. A scene of blocks alone has
+  // fewer, larger ones (tests/blocks.test.ts tests that).
+  const as = (look: "blocks" | "mass" | "men") => load([{ at: "eins", look: "men" }, { at: "eins +0.2", look }]);
   for (const t of seconds) {
-    const [a, b, c] = [undefined, "mass", "men"].map((look) => planAt(load(look ? [{ at: "eins", look: look as "men" }] : undefined), plain, t)) as [ReturnType<typeof planAt>, ReturnType<typeof planAt>, ReturnType<typeof planAt>];
+    assert.equal(momentOf(as("blocks"), t).troops, "blocks");
+    const [a, b, c] = [planAt(as("blocks"), plain, t), planAt(as("mass"), plain, t), planAt(as("men"), plain, t)];
     assert.deepEqual(b.blocks.map(bare), a.blocks.map(bare));
     assert.deepEqual(c.blocks.map(bare), a.blocks.map(bare));
     assert.ok(b.blocks.some((q) => q.trail) && !c.blocks.some((q) => q.trail));
