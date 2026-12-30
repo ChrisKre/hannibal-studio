@@ -1,0 +1,1632 @@
+{
+  "script": "der-schwur-b",
+  "hash": "87b8eae5346198b9213a426a062b03df831dd53e65edae22f5aa829c92cfe201",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "auftakt-gast",
+      "n": 1,
+      "text": "Am Hof des Königs Antiochos lebt ein Verbannter, der sechsunddreißig Jahre lang gegen Rom gekämpft hat.",
+      "verdict": "supported",
+      "reason": "Livy 35.19 [4], Pol. 3.11: thirty-six years in arms, exile at the court"
+    },
+    {
+      "beat": "auftakt-gast",
+      "n": 2,
+      "text": "Der König will selbst Krieg gegen Rom führen, und dieser Mann könnte ihm dabei helfen.",
+      "verdict": "supported",
+      "reason": "Pol. 3.11 eager for war with Rome, Livy 35.19 [6]"
+    },
+    {
+      "beat": "auftakt-gast",
+      "n": 3,
+      "text": "Doch Antiochos vertraut ihm nicht mehr.",
+      "verdict": "supported",
+      "reason": "Pol. 3.11, Livy 35.19 [1]"
+    },
+    {
+      "beat": "auftakt-verdacht",
+      "n": 1,
+      "text": "Daran sind römische Gesandte schuld.",
+      "verdict": "supported",
+      "reason": "Pol. 3.11"
+    },
+    {
+      "beat": "auftakt-verdacht",
+      "n": 2,
+      "text": "Sie haben den Verbannten auffällig freundlich behandelt, damit der König ihn für einen Freund der Römer hält, und der Plan ist aufgegangen.",
+      "verdict": "supported",
+      "reason": "Pol. 3.11 paid great court to bring him into suspicion, entirely succeeded"
+    },
+    {
+      "beat": "auftakt-verdacht",
+      "n": 3,
+      "text": "Der Mann verteidigt sich lange und ohne Erfolg, bis er von einem Tag aus seiner Kindheit erzählt.",
+      "verdict": "supported",
+      "reason": "Pol. 3.11 at great length, without success, until the childhood story"
+    },
+    {
+      "beat": "auftakt-schwur",
+      "n": 1,
+      "text": "Er war neun Jahre alt, als sein Vater ihn an einen Altar führte und seine Hand auf das Opfertier legen ließ.",
+      "verdict": "supported",
+      "reason": "Pol. 3.11"
+    },
+    {
+      "beat": "auftakt-schwur",
+      "n": 2,
+      "text": "Dort musste er schwören, niemals ein Freund der Römer zu sein.",
+      "verdict": "supported",
+      "reason": "Pol. 3.11"
+    },
+    {
+      "beat": "auftakt-schwur",
+      "n": 3,
+      "text": "Der Mann, der das erzählt, heißt Hannibal.",
+      "verdict": "supported",
+      "reason": "Pol. 3.11"
+    },
+    {
+      "beat": "auftakt-vater",
+      "n": 1,
+      "text": "Warum ein Vater so etwas von seinem Kind verlangt, versteht man erst, wenn man einen Krieg kennt, der lange vor Hannibals eigenem begann.",
+      "verdict": "supported",
+      "reason": "framing, Pol. 3.9 and 3.10 trace the later war to Hamilcar's anger after Sicily"
+    },
+    {
+      "beat": "auftakt-vater",
+      "n": 2,
+      "text": "Der Vater hat darin keine Schlacht verloren, und trotzdem musste er um Frieden bitten.",
+      "verdict": "supported",
+      "reason": "Hoyos c1.5 never defeated at sea or on land, Pol. 1.62 sues for peace"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge eins: Der Schwur.",
+      "verdict": "supported",
+      "reason": "Pol. 3.11 the oath, otherwise a label"
+    },
+    {
+      "beat": "meer-kampf",
+      "n": 1,
+      "text": "Im Jahr 247 vor Christus kämpfen zwei Mächte schon seit siebzehn Jahren um Sizilien.",
+      "verdict": "supported",
+      "reason": "Pol. 1.56 and Hoyos c1.1: 247 is the eighteenth year"
+    },
+    {
+      "beat": "meer-kampf",
+      "n": 2,
+      "text": "Karthago liegt auf einer Halbinsel an der Küste Nordafrikas, Rom auf der anderen Seite des Meeres in Italien.",
+      "verdict": "supported",
+      "reason": "Pol. 1.73 peninsula, Pol. 1.10 Italy"
+    },
+    {
+      "beat": "meer-kampf",
+      "n": 3,
+      "text": "Die Insel liegt zwischen ihnen, und die Römer fürchten wohl, dass sie für Karthago zu einer Brücke nach Italien werden könnte.",
+      "verdict": "supported",
+      "reason": "Pol. 1.10 like a bridge into Italy, wohl marks the use for 247"
+    },
+    {
+      "beat": "meer-rom",
+      "n": 1,
+      "text": "Beide sind erschöpft.",
+      "verdict": "supported",
+      "reason": "Pol. 1.59"
+    },
+    {
+      "beat": "meer-rom",
+      "n": 2,
+      "text": "Rom hat auf dem Meer eine Flotte nach der anderen verloren, und einmal ließ ein einziger Sturm von dreihundertvierundsechzig Schiffen nur achtzig übrig.",
+      "verdict": "supported",
+      "reason": "Pol. 1.37 364 ships, 80 left, Hoyos c1.2 repeated losses"
+    },
+    {
+      "beat": "meer-rom",
+      "n": 3,
+      "text": "Bei der letzten Zählung gab es fünfzigtausend römische Bürger weniger als vor dem Krieg, und neue Flotten schickt Rom fürs Erste nicht mehr aus.",
+      "verdict": "supported",
+      "reason": "Hoyos c1.2 census of 247, Pol. 1.59 sea abandoned"
+    },
+    {
+      "beat": "meer-karthago",
+      "n": 1,
+      "text": "Damit gehört das Meer den Karthagern, aber sie nutzen den Vorteil kaum, wahrscheinlich weil ihnen das Geld fehlt.",
+      "verdict": "supported",
+      "reason": "Hoyos c1.2 probable reason lack of funds"
+    },
+    {
+      "beat": "meer-karthago",
+      "n": 2,
+      "text": "Der größte Teil ihrer Flotte liegt unbenutzt im Hafen, und auf Sizilien haben sogar schon Soldaten gemeutert, die auf ihren Sold warteten.",
+      "verdict": "supported",
+      "reason": "Hoyos c1.2 fleet mothballed, Carthalo's troops mutinied for pay"
+    },
+    {
+      "beat": "berg-hamilkar",
+      "n": 1,
+      "text": "In dieser Lage bekommt Hannibals Vater das Kommando auf Sizilien.",
+      "verdict": "supported",
+      "reason": "Pol. 1.56, Hoyos c1.1, Pol. 2.1"
+    },
+    {
+      "beat": "berg-hamilkar",
+      "n": 2,
+      "text": "Er heißt Hamilkar, und sein Beiname Barkas bedeutet wahrscheinlich Blitz.",
+      "verdict": "supported",
+      "reason": "Hoyos c1.3 most likely the Punic word for lightning"
+    },
+    {
+      "beat": "berg-hamilkar",
+      "n": 3,
+      "text": "Mitten im Gebiet des Feindes besetzt er einen Berg und verschanzt sich dort.",
+      "verdict": "supported",
+      "reason": "Pol. 1.56 in the very midst of the enemy, entrenched himself on the mountain"
+    },
+    {
+      "beat": "berg-hercte",
+      "n": 1,
+      "text": "Seine Wände sind steil, oben gibt es Weiden und guten Boden, und hinauf führen nur drei schwierige Wege.",
+      "verdict": "supported",
+      "reason": "Pol. 1.56 sheer, pasture, soil suitable for agriculture, three difficult ways"
+    },
+    {
+      "beat": "berg-hercte",
+      "n": 2,
+      "text": "Am Fuß liegt ein Hafen, aus dem Hamilkar bis nach Cumae segelt und die Küste Italiens plündert.",
+      "verdict": "supported",
+      "reason": "Pol. 1.56 harbour, raids as far as Cumae"
+    },
+    {
+      "beat": "berg-hercte",
+      "n": 3,
+      "text": "Die Römer schlagen ihr Lager nur etwa neunhundert Meter entfernt auf, doch in fast drei Jahren voller Gefechte werden sie ihn nicht los.",
+      "verdict": "supported",
+      "reason": "Pol. 1.56 about five stades, skirmishes for nearly three years"
+    },
+    {
+      "beat": "berg-eryx",
+      "n": 1,
+      "text": "Dann wagt Hamilkar noch mehr.",
+      "verdict": "supported",
+      "reason": "Pol. 1.58 bold stroke, struggle of greater danger"
+    },
+    {
+      "beat": "berg-eryx",
+      "n": 2,
+      "text": "Am Berg Eryx halten die Römer den Gipfel und den Fuß, und er besetzt die Stadt, die genau dazwischen liegt.",
+      "verdict": "supported",
+      "reason": "Pol. 1.58"
+    },
+    {
+      "beat": "berg-eryx",
+      "n": 3,
+      "text": "Zwei Jahre lang kämpfen dort beide Heere weiter wie zwei Hähne, die zu schwach zum Fliegen sind und trotzdem nicht aufgeben.",
+      "verdict": "supported",
+      "reason": "Pol. 1.58 another two years, game-cocks too weak to use their wings"
+    },
+    {
+      "beat": "berg-strasse",
+      "n": 1,
+      "text": "An Land können die Römer ihn also nicht besiegen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.58 drawn combat, 1.59"
+    },
+    {
+      "beat": "berg-strasse",
+      "n": 2,
+      "text": "Doch alles, was seine Männer essen, kommt über das Meer und dann über eine einzige Straße den Berg hinauf.",
+      "verdict": "supported",
+      "reason": "Pol. 1.58 only one point and one road"
+    },
+    {
+      "beat": "berg-strasse",
+      "n": 3,
+      "text": "Wer die Schiffe aufhält, besiegt auch den Berg.",
+      "verdict": "supported",
+      "reason": "Pol. 1.59 cutting off the supplies by sea ended the war"
+    },
+    {
+      "beat": "flotte-buerger",
+      "n": 1,
+      "text": "In Rom begreifen sie, dass sie noch einmal aufs Meer müssen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.59"
+    },
+    {
+      "beat": "flotte-buerger",
+      "n": 2,
+      "text": "Die Staatskasse ist leer, und deshalb bezahlen die führenden Bürger die Flotte selbst, jeder ein ganzes Schiff oder zu zweit und zu dritt eines.",
+      "verdict": "supported",
+      "reason": "Pol. 1.59 singly or by two or three"
+    },
+    {
+      "beat": "flotte-buerger",
+      "n": 3,
+      "text": "Ihr Geld bekommen sie nur zurück, wenn das Unternehmen gelingt.",
+      "verdict": "supported",
+      "reason": "Pol. 1.59 repaid if successful"
+    },
+    {
+      "beat": "flotte-buerger",
+      "n": 4,
+      "text": "So entstehen in kurzer Zeit zweihundert Kriegsschiffe.",
+      "verdict": "supported",
+      "reason": "Pol. 1.59 two hundred quickly prepared"
+    },
+    {
+      "beat": "flotte-lutatius",
+      "n": 1,
+      "text": "Gaius Lutatius, der diese Flotte führt, taucht damit überraschend vor Sizilien auf und besetzt die Häfen im Westen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.59 surprise, harbour near Drepana, roadsteads near Lilybaeum"
+    },
+    {
+      "beat": "flotte-lutatius",
+      "n": 2,
+      "text": "Er weiß, dass nur ein Sieg auf dem Meer den Krieg beendet, und lässt seine Ruderer jeden Tag üben.",
+      "verdict": "supported",
+      "reason": "Pol. 1.59 victory at sea alone decides, daily drill"
+    },
+    {
+      "beat": "flotte-lutatius",
+      "n": 3,
+      "text": "Verliert er, dann ist auch das Geld der Bürger verloren, und die leere Staatskasse kann keine neue Flotte bezahlen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.59 repaid only if successful, treasury empty"
+    },
+    {
+      "beat": "flotte-plan",
+      "n": 1,
+      "text": "In Karthago hat niemand mehr mit einer römischen Flotte gerechnet, und die eigene ist vernachlässigt.",
+      "verdict": "supported",
+      "reason": "Pol. 1.60 wholly unexpected, 1.61 neglected navy"
+    },
+    {
+      "beat": "flotte-plan",
+      "n": 2,
+      "text": "Eilig werden die Schiffe mit Getreide beladen und mit ungeübten Ruderern losgeschickt.",
+      "verdict": "supported",
+      "reason": "Pol. 1.60 at once, loaded with corn, 1.61 untrained rowers"
+    },
+    {
+      "beat": "flotte-plan",
+      "n": 3,
+      "text": "Trotzdem könnte ihr Plan gelingen.",
+      "verdict": "supported",
+      "reason": "assessment carried by Lutatius' reckoning in Pol. 1.60"
+    },
+    {
+      "beat": "flotte-plan",
+      "n": 4,
+      "text": "Die Flotte soll sich am Feind vorbei zum Eryx schleichen, das Getreide ausladen und dann Hamilkar mit seinen besten Soldaten an Bord nehmen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.60 the plan"
+    },
+    {
+      "beat": "flotte-wetter",
+      "n": 1,
+      "text": "Lutatius erfährt, dass sie kommen, und durchschaut den Plan.",
+      "verdict": "supported",
+      "reason": "Pol. 1.60"
+    },
+    {
+      "beat": "flotte-wetter",
+      "n": 2,
+      "text": "Doch als er sie am Morgen abfangen will, weht ein kräftiger Wind, der die Karthager vorantreibt und seinen eigenen Schiffen entgegensteht.",
+      "verdict": "supported",
+      "reason": "Pol. 1.60 strong breeze on the enemy's stern"
+    },
+    {
+      "beat": "flotte-wetter",
+      "n": 3,
+      "text": "Die See ist rau, und er zögert.",
+      "verdict": "supported",
+      "reason": "Pol. 1.60 rough sea, could not make up his mind for a while"
+    },
+    {
+      "beat": "flotte-wahl",
+      "n": 1,
+      "text": "Wartet er auf ruhiges Wetter, dann laden die Karthager am Eryx ihr Getreide aus, und er trifft danach auf leichte Schiffe mit Karthagos besten Soldaten und vor allem mit Hamilkar.",
+      "verdict": "supported",
+      "reason": "Pol. 1.60 lightened ships, picked men, above all Hamilcar"
+    },
+    {
+      "beat": "flotte-wahl",
+      "n": 2,
+      "text": "Greift er sofort an, muss er gegen Wind und Wellen rudern, doch die Schiffe vor ihm sind überladen und voller Anfänger.",
+      "verdict": "supported",
+      "reason": "Pol. 1.60 wind against him, ships heavily laden, 1.61 raw recruits"
+    },
+    {
+      "beat": "flotte-wahl",
+      "n": 3,
+      "text": "Als der Feind alle Segel setzt, fährt er los.",
+      "verdict": "supported",
+      "reason": "Pol. 1.60 saw the enemy crowding sail and put to sea"
+    },
+    {
+      "beat": "flotte-schlacht",
+      "n": 1,
+      "text": "Jetzt zahlt sich aus, dass seine Männer jeden Tag geübt haben.",
+      "verdict": "supported",
+      "reason": "Pol. 1.59 daily drill, 1.60 and 1.61 its effect"
+    },
+    {
+      "beat": "flotte-schlacht",
+      "n": 2,
+      "text": "Sie kommen trotz der Wellen voran und versperren den Karthagern in einer langen Reihe den Weg.",
+      "verdict": "supported",
+      "reason": "Pol. 1.60 single line, 1.61 intercepting the passage"
+    },
+    {
+      "beat": "flotte-schlacht",
+      "n": 3,
+      "text": "Die lassen ihre Masten herunter und kämpfen, doch ihre Schiffe sind viel zu schwer beladen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.61 lowered masts, heavily laden"
+    },
+    {
+      "beat": "flotte-schlacht",
+      "n": 4,
+      "text": "Fünfzig werden versenkt und siebzig erobert, bevor der Wind dreht und der Rest entkommt.",
+      "verdict": "supported",
+      "reason": "Pol. 1.61 fifty sunk, seventy taken, wind veered"
+    },
+    {
+      "beat": "friede-hamilkar",
+      "n": 1,
+      "text": "Damit hat auch Hamilkar verloren, ohne besiegt worden zu sein.",
+      "verdict": "supported",
+      "reason": "Hoyos c1.5 never defeated, war lost"
+    },
+    {
+      "beat": "friede-hamilkar",
+      "n": 2,
+      "text": "Karthago kann ihm nichts mehr schicken und überlässt ihm die Entscheidung.",
+      "verdict": "supported",
+      "reason": "Pol. 1.62"
+    },
+    {
+      "beat": "friede-hamilkar",
+      "n": 3,
+      "text": "Er hat jedes Wagnis versucht, und weil er für seine Männer keine Rettung mehr sieht, bittet er um Frieden.",
+      "verdict": "supported",
+      "reason": "Pol. 1.62"
+    },
+    {
+      "beat": "friede-waffen",
+      "n": 1,
+      "text": "Auch Lutatius will den Krieg beenden, weil Rom keine Kraft mehr hat.",
+      "verdict": "supported",
+      "reason": "Pol. 1.62 Rome's resources at the lowest ebb"
+    },
+    {
+      "beat": "friede-waffen",
+      "n": 2,
+      "text": "Er verlangt, dass Hamilkars Soldaten ihre Waffen abgeben.",
+      "verdict": "supported",
+      "reason": "Hoyos c1.5"
+    },
+    {
+      "beat": "friede-waffen",
+      "n": 3,
+      "text": "Hamilkar weigert sich, denn er schließe Frieden und ergebe sich nicht, und Lutatius besteht nicht darauf.",
+      "verdict": "supported",
+      "reason": "Hoyos c1.5"
+    },
+    {
+      "beat": "friede-preis",
+      "n": 1,
+      "text": "Karthago muss Sizilien räumen und zweitausendzweihundert Talente Silber zahlen, verteilt auf zwanzig Jahre.",
+      "verdict": "supported",
+      "reason": "Pol. 1.62"
+    },
+    {
+      "beat": "friede-preis",
+      "n": 2,
+      "text": "Doch das römische Volk lehnt diesen Vertrag ab und schickt zehn Männer, die ihn härter machen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.63 people refused, ten commissioners, increased severity"
+    },
+    {
+      "beat": "friede-preis",
+      "n": 3,
+      "text": "Jetzt sind es tausend Talente mehr, die in der halben Zeit bezahlt werden müssen, und dazu verliert Karthago alle Inseln zwischen Sizilien und Italien.",
+      "verdict": "supported",
+      "reason": "Pol. 1.63"
+    },
+    {
+      "beat": "friede-abzug",
+      "n": 1,
+      "text": "Nach vierundzwanzig Jahren ist der Krieg vorbei.",
+      "verdict": "supported",
+      "reason": "Pol. 1.63 twenty-four years"
+    },
+    {
+      "beat": "friede-abzug",
+      "n": 2,
+      "text": "Hamilkar, der sich weiter für unbesiegt hält, führt seine Männer vom Eryx herunter und legt das Kommando nieder.",
+      "verdict": "supported",
+      "reason": "Pol. 3.9 regarded himself as unconquered, 1.66"
+    },
+    {
+      "beat": "friede-abzug",
+      "n": 3,
+      "text": "Zurück bleiben ein Heer, das auf seinen Sold wartet, und eine Stadt, die kaum noch Geld hat.",
+      "verdict": "supported",
+      "reason": "Pol. 1.66 pay still due, finances at a low ebb"
+    },
+    {
+      "beat": "sold-gesko",
+      "n": 1,
+      "text": "Diese Soldaten sind Söldner aus vielen Völkern, die meisten von ihnen Libyer.",
+      "verdict": "supported",
+      "reason": "Pol. 1.67 peoples, main body Libyans"
+    },
+    {
+      "beat": "sold-gesko",
+      "n": 2,
+      "text": "Ein Offizier namens Gesko soll sie nach Afrika bringen, und weil er ahnt, was ein ganzes unbezahltes Heer vor der Stadt anrichten könnte, schickt er sie in einzelnen Gruppen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.66 foreseeing, detachments"
+    },
+    {
+      "beat": "sold-gesko",
+      "n": 3,
+      "text": "Jede soll ihr Geld bekommen und abreisen, bevor die nächste landet.",
+      "verdict": "supported",
+      "reason": "Pol. 1.66"
+    },
+    {
+      "beat": "sold-stadt",
+      "n": 1,
+      "text": "Das ist klug, aber die Regierung macht das Gegenteil.",
+      "verdict": "supported",
+      "reason": "Pol. 1.66 very prudently, kept massed"
+    },
+    {
+      "beat": "sold-stadt",
+      "n": 2,
+      "text": "Sie behält alle in der Stadt, weil sie sparen will und glaubt, dass sich ein versammeltes Heer schon zu weniger Sold überreden lässt.",
+      "verdict": "supported",
+      "reason": "Pol. 1.66"
+    },
+    {
+      "beat": "sold-stadt",
+      "n": 3,
+      "text": "Als es Tag und Nacht zu Übergriffen kommt, werden die Söldner in eine andere Stadt geschickt, nach Sicca.",
+      "verdict": "supported",
+      "reason": "Pol. 1.66 lawlessness by night and day, Sicca"
+    },
+    {
+      "beat": "sold-stadt",
+      "n": 4,
+      "text": "Ihr Gepäck müssen sie gegen ihren Willen mitnehmen, und mit ihm ziehen auch ihre Frauen und Kinder fort.",
+      "verdict": "supported",
+      "reason": "Pol. 1.66 baggage against their will, 1.68 children and wives"
+    },
+    {
+      "beat": "sold-rechnung",
+      "n": 1,
+      "text": "In Sicca haben sie nichts zu tun, und so fangen einige an zu rechnen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.66"
+    },
+    {
+      "beat": "sold-rechnung",
+      "n": 2,
+      "text": "Sie kommen auf ein Vielfaches des Soldes, den man ihnen wirklich schuldet, und dazu fällt ihnen alles ein, was ihnen vor den Schlachten versprochen wurde.",
+      "verdict": "supported",
+      "reason": "Pol. 1.66 many times more than due, promises in danger"
+    },
+    {
+      "beat": "sold-rechnung",
+      "n": 3,
+      "text": "Und dann bittet ein Feldherr aus Karthago sie, auf einen Teil ihres Geldes zu verzichten.",
+      "verdict": "supported",
+      "reason": "Pol. 1.67 abatement of the pay due"
+    },
+    {
+      "beat": "sold-sprachen",
+      "n": 1,
+      "text": "Weil er ihre vielen Sprachen nicht spricht, muss er alles über ihre Offiziere ausrichten lassen, und die verstehen ihn manchmal falsch oder übersetzen absichtlich falsch.",
+      "verdict": "supported",
+      "reason": "Pol. 1.67 spoke through officers, error or malice"
+    },
+    {
+      "beat": "sold-sprachen",
+      "n": 2,
+      "text": "So wird aus der Bitte ein Aufruhr, und mehr als zwanzigtausend Männer marschieren auf Karthago zu.",
+      "verdict": "supported",
+      "reason": "Pol. 1.67 over twenty thousand"
+    },
+    {
+      "beat": "sold-sprachen",
+      "n": 3,
+      "text": "Bei Tunes, nur etwa zwanzig Kilometer vor der Stadt, schlagen sie ihr Lager auf.",
+      "verdict": "supported",
+      "reason": "Pol. 1.67 Tunes, about 120 stades"
+    },
+    {
+      "beat": "sold-geiseln",
+      "n": 1,
+      "text": "Jetzt erkennt die Regierung ihren Fehler, denn mit den Frauen und Kindern hat sie auch mögliche Geiseln aus der Hand gegeben.",
+      "verdict": "supported",
+      "reason": "Pol. 1.68 saw their folly, might have retained them as hostages"
+    },
+    {
+      "beat": "sold-geiseln",
+      "n": 2,
+      "text": "Also gibt sie nach.",
+      "verdict": "supported",
+      "reason": "Pol. 1.68 went every length to pacify them"
+    },
+    {
+      "beat": "sold-geiseln",
+      "n": 3,
+      "text": "Doch jedes Mal, wenn sie eine Forderung erfüllt, fällt den Söldnern eine neue ein.",
+      "verdict": "supported",
+      "reason": "Pol. 1.68 always some new demand"
+    },
+    {
+      "beat": "sold-richter",
+      "n": 1,
+      "text": "Schließlich einigen sich beide Seiten auf einen Schlichter.",
+      "verdict": "supported",
+      "reason": "Pol. 1.68 arbitration"
+    },
+    {
+      "beat": "sold-richter",
+      "n": 2,
+      "text": "Hamilkar kommt nicht in Frage, weil die Söldner glauben, dass er sein Kommando freiwillig abgegeben und sie im Stich gelassen hat.",
+      "verdict": "supported",
+      "reason": "Pol. 1.68 believed to have resigned voluntarily, blamed for their position"
+    },
+    {
+      "beat": "sold-richter",
+      "n": 3,
+      "text": "Sie wollen Gesko, dem sie vertrauen, und er kommt mit dem Geld nach Tunes und zahlt ein Volk nach dem anderen aus.",
+      "verdict": "supported",
+      "reason": "Pol. 1.68 friendly to Gesco, 1.69 paid each nationality"
+    },
+    {
+      "beat": "sold-zwei",
+      "n": 1,
+      "text": "Damit könnte der Streit zu Ende sein, doch zwei Männer müssen genau das fürchten.",
+      "verdict": "supported",
+      "reason": "Pol. 1.69"
+    },
+    {
+      "beat": "sold-zwei",
+      "n": 2,
+      "text": "Spendius ist aus der römischen Sklaverei entlaufen, und wenn sein Herr ihn zurückbekommt, erwartet ihn ein qualvoller Tod.",
+      "verdict": "supported",
+      "reason": "Pol. 1.69 runaway Roman slave, death with torture"
+    },
+    {
+      "beat": "sold-zwei",
+      "n": 3,
+      "text": "Mathos, ein Libyer, gehört zu den Anstiftern des Aufruhrs.",
+      "verdict": "supported",
+      "reason": "Pol. 1.69 one of the most active agitators"
+    },
+    {
+      "beat": "sold-zwei",
+      "n": 4,
+      "text": "Er warnt seine Landsleute, dass Karthago sich an ihnen rächen wird, sobald die Fremden nach Hause gefahren sind.",
+      "verdict": "supported",
+      "reason": "Pol. 1.69"
+    },
+    {
+      "beat": "sold-wirf",
+      "n": 1,
+      "text": "Von nun an kommt in den Versammlungen außer den beiden niemand mehr zu Wort.",
+      "verdict": "supported",
+      "reason": "Pol. 1.69 no one else could get a hearing"
+    },
+    {
+      "beat": "sold-wirf",
+      "n": 2,
+      "text": "Wer es versucht, wird gesteinigt, und so lernt dieses Heer ohne gemeinsame Sprache das einzige Wort, das alle verstehen: Wirf!",
+      "verdict": "supported",
+      "reason": "Pol. 1.69 stoned, throw the only common word"
+    },
+    {
+      "beat": "sold-satz",
+      "n": 1,
+      "text": "Gesko redet trotzdem weiter mit ihnen, weil er weiß, dass Karthago verloren sein könnte, wenn der Streit zum Krieg wird.",
+      "verdict": "supported",
+      "reason": "Pol. 1.70 danger of total destruction, he persisted"
+    },
+    {
+      "beat": "sold-satz",
+      "n": 2,
+      "text": "Doch als die Libyer frech ihren Sold verlangen, will er sie zurechtweisen und sagt, sie sollen ihn sich von ihrem Feldherrn Mathos holen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.70 meant to rebuke them, ask your general Mathos"
+    },
+    {
+      "beat": "sold-satz",
+      "n": 3,
+      "text": "Da plündern sie die Kasse und legen Gesko und seine Begleiter in Ketten.",
+      "verdict": "supported",
+      "reason": "Pol. 1.70 raid on the money, manacled"
+    },
+    {
+      "beat": "sold-libyen",
+      "n": 1,
+      "text": "Mathos ruft die Städte Libyens zum Aufstand auf, und fast alle folgen ihm sofort.",
+      "verdict": "supported",
+      "reason": "Pol. 1.70 nearly all the cities, 1.72"
+    },
+    {
+      "beat": "sold-libyen",
+      "n": 2,
+      "text": "Karthago hatte ihnen im Krieg die halbe Ernte weggenommen und viele ins Gefängnis geworfen, die nicht zahlen konnten.",
+      "verdict": "supported",
+      "reason": "Pol. 1.72 half the produce, prison for non-payment"
+    },
+    {
+      "beat": "sold-libyen",
+      "n": 3,
+      "text": "Nun geben sogar die Frauen ihren Schmuck her, um das Heer zu bezahlen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.72 women gave their ornaments"
+    },
+    {
+      "beat": "sold-libyen",
+      "n": 4,
+      "text": "Aus dem Streit um den Sold ist ein Aufstand des ganzen Landes geworden.",
+      "verdict": "supported",
+      "reason": "Pol. 1.70 and 1.72, with the fast alle of sentence 1"
+    },
+    {
+      "beat": "sold-lage",
+      "n": 1,
+      "text": "Bis zu siebzigtausend Libyer schließen sich Mathos an.",
+      "verdict": "supported",
+      "reason": "Pol. 1.73 as many as seventy thousand"
+    },
+    {
+      "beat": "sold-lage",
+      "n": 2,
+      "text": "Er hält Tunes, und seine Leute belagern Utica und Hippo, die beiden Städte, die nicht mitmachen wollen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.73 Tunes and both sieges, 1.70"
+    },
+    {
+      "beat": "sold-lage",
+      "n": 3,
+      "text": "Damit ist Karthago vom Hinterland abgeschnitten.",
+      "verdict": "supported",
+      "reason": "Pol. 1.73 cut off from the open country"
+    },
+    {
+      "beat": "fluss-hanno",
+      "n": 1,
+      "text": "Wie gefährlich dieses Heer ist, erlebt ein karthagischer Feldherr vor Utica.",
+      "verdict": "supported",
+      "reason": "Pol. 1.74"
+    },
+    {
+      "beat": "fluss-hanno",
+      "n": 2,
+      "text": "Er treibt die Aufständischen mit hundert Elefanten aus ihrem Lager und hält den Krieg für gewonnen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.74 as many as a hundred elephants"
+    },
+    {
+      "beat": "fluss-hanno",
+      "n": 3,
+      "text": "Doch sie haben unter Hamilkar gelernt, zurückzuweichen und noch am selben Tag wiederzukommen, und so überfallen sie sein Lager und erbeuten das ganze Gepäck.",
+      "verdict": "supported",
+      "reason": "Pol. 1.74 trained in Barcas' tactics, took the camp and the baggage"
+    },
+    {
+      "beat": "fluss-auftrag",
+      "n": 1,
+      "text": "Darauf übergibt Karthago das Kommando an Hamilkar, von dem sie das gelernt haben.",
+      "verdict": "supported",
+      "reason": "Pol. 1.75, 1.74"
+    },
+    {
+      "beat": "fluss-auftrag",
+      "n": 2,
+      "text": "Er bekommt siebzig Elefanten und nur zehntausend Soldaten, und bevor er irgendjemandem helfen kann, muss er überhaupt erst aus der abgeschnittenen Stadt herauskommen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.75 seventy elephants, ten thousand men, way out blocked"
+    },
+    {
+      "beat": "fluss-sperre",
+      "n": 1,
+      "text": "Vor Karthago liegt eine Hügelkette, und auf ihren Pässen stehen die Wachen des Mathos.",
+      "verdict": "supported",
+      "reason": "Pol. 1.75 hills, passes, guards"
+    },
+    {
+      "beat": "fluss-sperre",
+      "n": 2,
+      "text": "Außerdem versperrt ein Fluss den Weg, der Makaras, dessen Strömung fast überall zu stark ist.",
+      "verdict": "supported",
+      "reason": "Pol. 1.75 Macaras for the most part impassable"
+    },
+    {
+      "beat": "fluss-sperre",
+      "n": 3,
+      "text": "Es gibt nur eine Brücke, und dort haben die Aufständischen eigens eine Stadt gebaut.",
+      "verdict": "supported",
+      "reason": "Pol. 1.75 one bridge, a town built on it"
+    },
+    {
+      "beat": "fluss-wind",
+      "n": 1,
+      "text": "Hamilkar sucht lange nach einem Ausweg, und dann fällt ihm an der Mündung des Flusses etwas auf.",
+      "verdict": "supported",
+      "reason": "Pol. 1.75 at length hit upon, river mouth"
+    },
+    {
+      "beat": "fluss-wind",
+      "n": 2,
+      "text": "Wenn der Wind aus einer bestimmten Richtung weht, verschlammt sie, und man kann hindurchgehen wie durch einen Sumpf.",
+      "verdict": "supported",
+      "reason": "Pol. 1.75 silted up in certain winds, like a marsh"
+    },
+    {
+      "beat": "fluss-wind",
+      "n": 3,
+      "text": "Er lässt das Heer marschbereit machen, ohne jemandem den Grund zu verraten, und wartet auf den Wind.",
+      "verdict": "supported",
+      "reason": "Pol. 1.75 ready, no one told"
+    },
+    {
+      "beat": "fluss-nacht",
+      "n": 1,
+      "text": "Als der Wind richtig steht, bricht er in der Nacht auf.",
+      "verdict": "supported",
+      "reason": "Pol. 1.75"
+    },
+    {
+      "beat": "fluss-nacht",
+      "n": 2,
+      "text": "Am Morgen ist das ganze Heer auf der anderen Seite, und die Feinde sind ebenso überrascht wie die Bewohner von Utica.",
+      "verdict": "supported",
+      "reason": "Pol. 1.75 surprise of Utica and the enemy"
+    },
+    {
+      "beat": "fluss-zange",
+      "n": 1,
+      "text": "Hamilkar marschiert sofort auf die Brücke zu.",
+      "verdict": "supported",
+      "reason": "Pol. 1.75 straight against the bridge"
+    },
+    {
+      "beat": "fluss-zange",
+      "n": 2,
+      "text": "Von dort rücken ihm zehntausend Mann entgegen, während von Utica her mehr als fünfzehntausend kommen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.76 ten thousand and more than fifteen thousand"
+    },
+    {
+      "beat": "fluss-zange",
+      "n": 3,
+      "text": "Sie sind weit in der Überzahl, glauben ihn in der Falle und greifen voller Ungeduld an.",
+      "verdict": "supported",
+      "reason": "Pol. 1.76 in a trap, precipitation of the attack"
+    },
+    {
+      "beat": "fluss-kehrt",
+      "n": 1,
+      "text": "Vorn in Hamilkars Zug gehen die Elefanten, dahinter Reiter und leichte Truppen und am Ende das schwere Fußvolk.",
+      "verdict": "supported",
+      "reason": "Pol. 1.76"
+    },
+    {
+      "beat": "fluss-kehrt",
+      "n": 2,
+      "text": "Plötzlich macht die Spitze kehrt und läuft zurück.",
+      "verdict": "supported",
+      "reason": "Pol. 1.76 front turns and retires with all speed"
+    },
+    {
+      "beat": "fluss-kehrt",
+      "n": 3,
+      "text": "Die Angreifer halten das für eine Flucht, lösen ihre Reihen auf und rennen hinterher.",
+      "verdict": "supported",
+      "reason": "Pol. 1.76 imagined a retreat, broke ranks"
+    },
+    {
+      "beat": "fluss-linie",
+      "n": 1,
+      "text": "Aber es ist keine Flucht.",
+      "verdict": "supported",
+      "reason": "Pol. 1.76 only imagined a retreat"
+    },
+    {
+      "beat": "fluss-linie",
+      "n": 2,
+      "text": "Während die Spitze zurückläuft, stellt Hamilkar hinten das schwere Fußvolk zu einer Schlachtlinie auf, und seine Reiter wenden und nehmen neben ihr Platz.",
+      "verdict": "supported",
+      "reason": "Pol. 1.76 rear divisions in line, cavalry wheeled"
+    },
+    {
+      "beat": "fluss-linie",
+      "n": 3,
+      "text": "Die Verfolger laufen auf eine geschlossene Front zu, erschrecken und drehen um, und manche stoßen mit ihren eigenen Leuten zusammen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.76 panic, some ran foul of their own"
+    },
+    {
+      "beat": "fluss-linie",
+      "n": 4,
+      "text": "Dann setzen Reiter und Elefanten ihnen nach.",
+      "verdict": "supported",
+      "reason": "Pol. 1.76 cavalry and elephants charged"
+    },
+    {
+      "beat": "fluss-ergebnis",
+      "n": 1,
+      "text": "Etwa sechstausend Aufständische sterben, zweitausend werden gefangen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.76 as many as six thousand, about two thousand"
+    },
+    {
+      "beat": "fluss-ergebnis",
+      "n": 2,
+      "text": "Die Brücke gehört Hamilkar, Utica ist frei, und in Karthago fassen sie wieder etwas Mut.",
+      "verdict": "supported",
+      "reason": "Pol. 1.76, 1.75 siege of Utica raised"
+    },
+    {
+      "beat": "fluss-ergebnis",
+      "n": 3,
+      "text": "Doch entschieden ist nichts, denn auch der Feind lernt dazu.",
+      "verdict": "supported",
+      "reason": "Pol. 1.76 and 1.77"
+    },
+    {
+      "beat": "gnade-berge",
+      "n": 1,
+      "text": "Mathos rät seinen Leuten, die Ebenen von nun an zu meiden.",
+      "verdict": "supported",
+      "reason": "Pol. 1.77 counsel to avoid the plains"
+    },
+    {
+      "beat": "gnade-berge",
+      "n": 2,
+      "text": "Sie bleiben auf den Hängen, folgen Hamilkars Heer und warten auf eine Gelegenheit.",
+      "verdict": "supported",
+      "reason": "Pol. 1.77 parallel on the slopes"
+    },
+    {
+      "beat": "gnade-berge",
+      "n": 3,
+      "text": "Sie kommt, als er in einer Ebene lagert, die ringsum von Bergen umgeben ist.",
+      "verdict": "supported",
+      "reason": "Pol. 1.77 plain surrounded by mountains"
+    },
+    {
+      "beat": "gnade-berge",
+      "n": 4,
+      "text": "Plötzlich steht vor ihm ein Heer, hinter ihm ein zweites und an seiner Seite ein drittes.",
+      "verdict": "supported",
+      "reason": "Pol. 1.77 front, rear, flank"
+    },
+    {
+      "beat": "gnade-naravas",
+      "n": 1,
+      "text": "Es scheint keinen Ausweg zu geben.",
+      "verdict": "supported",
+      "reason": "Pol. 1.77 seemed impossible to escape"
+    },
+    {
+      "beat": "gnade-naravas",
+      "n": 2,
+      "text": "Da reitet ein vornehmer junger Numider namens Naravas an das Lager und winkt, doch Hamilkar traut ihm nicht.",
+      "verdict": "supported",
+      "reason": "Pol. 1.78 high rank, waving, incredulity"
+    },
+    {
+      "beat": "gnade-naravas",
+      "n": 3,
+      "text": "Also lässt Naravas Pferd und Speere bei seinen Leuten und kommt ohne Waffen herein, weil er Hamilkar bewundert und an seiner Seite kämpfen will.",
+      "verdict": "supported",
+      "reason": "Pol. 1.78 unarmed, admiration"
+    },
+    {
+      "beat": "gnade-schlacht",
+      "n": 1,
+      "text": "Hamilkar ist davon so beeindruckt, dass er ihm schwört, ihm seine Tochter zur Frau zu geben, wenn er Karthago treu bleibt.",
+      "verdict": "supported",
+      "reason": "Pol. 1.78 oath and daughter"
+    },
+    {
+      "beat": "gnade-schlacht",
+      "n": 2,
+      "text": "Eben noch war er eingeschlossen, jetzt hat er zweitausend Reiter mehr und bietet selbst die Schlacht an.",
+      "verdict": "supported",
+      "reason": "Pol. 1.77 surrounded, 1.78 two thousand, offered battle"
+    },
+    {
+      "beat": "gnade-schlacht",
+      "n": 3,
+      "text": "Er siegt, und viertausend Gefangene warten auf sein Urteil.",
+      "verdict": "supported",
+      "reason": "Pol. 1.78 victory, four thousand prisoners"
+    },
+    {
+      "beat": "gnade-freiheit",
+      "n": 1,
+      "text": "Hamilkar lässt sie wählen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.78"
+    },
+    {
+      "beat": "gnade-freiheit",
+      "n": 2,
+      "text": "Wer möchte, kann in seinem Heer dienen, und alle anderen dürfen gehen, wohin sie wollen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.78 enlist or go"
+    },
+    {
+      "beat": "gnade-freiheit",
+      "n": 3,
+      "text": "Wer danach aber noch einmal gegen Karthago kämpft, hat keine Gnade mehr zu erwarten.",
+      "verdict": "supported",
+      "reason": "Pol. 1.78 no mercy"
+    },
+    {
+      "beat": "gnade-angst",
+      "n": 1,
+      "text": "Diese Milde macht den Anführern der Aufständischen Angst.",
+      "verdict": "supported",
+      "reason": "Pol. 1.79 alarmed"
+    },
+    {
+      "beat": "gnade-angst",
+      "n": 2,
+      "text": "Wenn man einfach gehen darf, laufen ihnen vielleicht bald die meisten davon.",
+      "verdict": "supported",
+      "reason": "Pol. 1.79 main body of the mercenaries, vielleicht marks the fear"
+    },
+    {
+      "beat": "gnade-angst",
+      "n": 3,
+      "text": "Also suchen sie nach einer Tat, die so furchtbar ist, dass der Hass auf Karthago nicht mehr aufhört.",
+      "verdict": "supported",
+      "reason": "Pol. 1.79 new act of infamy, 1.80 implacable hatred"
+    },
+    {
+      "beat": "gnade-briefe",
+      "n": 1,
+      "text": "Sie rufen eine Versammlung ein und lassen Boten mit Briefen auftreten, in denen angeblich Freunde vor Verrätern warnen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.79 two couriers with despatches"
+    },
+    {
+      "beat": "gnade-briefe",
+      "n": 2,
+      "text": "Jemand im Lager wolle Gesko und die anderen Gefangenen befreien.",
+      "verdict": "supported",
+      "reason": "Pol. 1.79 secret negotiation for the release"
+    },
+    {
+      "beat": "gnade-briefe",
+      "n": 3,
+      "text": "Der Gallier Autaritus fordert ihren Tod, und weil er Karthagos Sprache spricht, verstehen ihn die meisten.",
+      "verdict": "supported",
+      "reason": "Pol. 1.80 torture and death, spoke Phoenician"
+    },
+    {
+      "beat": "gnade-wort",
+      "n": 1,
+      "text": "Trotzdem treten viele vor, um Gesko wenigstens die Folter zu ersparen, denn er ist gut zu ihnen gewesen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.80 many came forward for Gesco"
+    },
+    {
+      "beat": "gnade-wort",
+      "n": 2,
+      "text": "Aber jeder redet in seiner eigenen Sprache, und keiner versteht sie.",
+      "verdict": "supported",
+      "reason": "Pol. 1.80 not a word understood"
+    },
+    {
+      "beat": "gnade-wort",
+      "n": 3,
+      "text": "Dann ruft einer das Wort, das alle kennen, und sie werden gesteinigt.",
+      "verdict": "supported",
+      "reason": "Pol. 1.80 Throw, 1.69"
+    },
+    {
+      "beat": "gnade-graben",
+      "n": 1,
+      "text": "Gesko und etwa siebenhundert andere werden vor das Lager geführt.",
+      "verdict": "supported",
+      "reason": "Pol. 1.80 about seven hundred"
+    },
+    {
+      "beat": "gnade-graben",
+      "n": 2,
+      "text": "Man hackt ihnen die Hände ab und wirft sie lebend in einen Graben.",
+      "verdict": "supported",
+      "reason": "Pol. 1.80"
+    },
+    {
+      "beat": "gnade-graben",
+      "n": 3,
+      "text": "Von da an töten die Aufständischen jeden Karthager, den sie fangen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.81 resolution carried out"
+    },
+    {
+      "beat": "gnade-graben",
+      "n": 4,
+      "text": "Auch Hamilkars Milde ist zu Ende, und er lässt seine Gefangenen von Elefanten zertreten.",
+      "verdict": "supported",
+      "reason": "Pol. 1.82 trampled by elephants"
+    },
+    {
+      "beat": "saege-tief",
+      "n": 1,
+      "text": "Für Karthago wird es noch schlimmer.",
+      "verdict": "supported",
+      "reason": "Pol. 1.82 lowest ebb"
+    },
+    {
+      "beat": "saege-tief",
+      "n": 2,
+      "text": "Ein Sturm vernichtet den Nachschub, der über das Meer kommen sollte, und Utica und Hippo, bis dahin die letzten treuen Städte, laufen plötzlich zum Feind über.",
+      "verdict": "supported",
+      "reason": "Pol. 1.82 storm, Hippo and Utica"
+    },
+    {
+      "beat": "saege-tief",
+      "n": 3,
+      "text": "Währenddessen haben auch die Söldner auf Sardinien gemeutert und die Insel an sich gerissen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.79, 1.82 Sardinia"
+    },
+    {
+      "beat": "saege-tief",
+      "n": 4,
+      "text": "Mathos und Spendius fühlen sich nun stark genug, Karthago selbst anzugreifen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.82 emboldened to attempt Carthage"
+    },
+    {
+      "beat": "saege-hilfe",
+      "n": 1,
+      "text": "Hilfe kommt ausgerechnet vom alten Gegner.",
+      "verdict": "supported",
+      "reason": "Pol. 1.83"
+    },
+    {
+      "beat": "saege-hilfe",
+      "n": 2,
+      "text": "Rom erlaubt seinen Händlern, Karthago zu beliefern, und verbietet ihnen den Handel mit den Aufständischen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.83"
+    },
+    {
+      "beat": "saege-hilfe",
+      "n": 3,
+      "text": "Als die Meuterer auf Sardinien die Römer auf ihre Insel rufen, lehnen die ab, weil sie sich an den Vertrag halten.",
+      "verdict": "supported",
+      "reason": "Pol. 1.83 invitation from Sardinia declined, treaty"
+    },
+    {
+      "beat": "saege-hunger",
+      "n": 1,
+      "text": "Hamilkar rettet die Stadt, indem er mit Naravas die Vorräte der Belagerer abfängt, bis sie selbst hungern und abziehen müssen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.82 supplies intercepted, 1.84 siege raised"
+    },
+    {
+      "beat": "saege-hunger",
+      "n": 2,
+      "text": "Danach geht er gegen ihr Heer vor wie ein guter Spieler auf dem Brett.",
+      "verdict": "supported",
+      "reason": "Pol. 1.84 like a good draught-player"
+    },
+    {
+      "beat": "saege-hunger",
+      "n": 3,
+      "text": "Er trennt einzelne Gruppen ab, lockt andere in Hinterhalte und taucht auf, wo niemand ihn erwartet.",
+      "verdict": "supported",
+      "reason": "Pol. 1.84 isolating, ambushes"
+    },
+    {
+      "beat": "saege-falle",
+      "n": 1,
+      "text": "Schließlich kann er das Heer des Spendius in einem ungünstigen Gelände einschließen und mit Graben und Palisade umgeben.",
+      "verdict": "supported",
+      "reason": "Pol. 1.84 unfavourable ground, trench and stockade, 1.85"
+    },
+    {
+      "beat": "saege-falle",
+      "n": 2,
+      "text": "Weil die Männer auf Hilfe aus Tunes hoffen, halten sie aus.",
+      "verdict": "supported",
+      "reason": "Pol. 1.84 hoped for relief from Tunes"
+    },
+    {
+      "beat": "saege-falle",
+      "n": 3,
+      "text": "Als die Vorräte zu Ende gehen, essen sie erst ihre Gefangenen und dann ihre Sklaven, doch aus Tunes kommt niemand.",
+      "verdict": "supported",
+      "reason": "Pol. 1.84, 1.85 captives, then slaves"
+    },
+    {
+      "beat": "saege-zehn",
+      "n": 1,
+      "text": "Da gehen zehn Männer zu Hamilkar, um zu verhandeln, unter ihnen Spendius und Autaritus.",
+      "verdict": "supported",
+      "reason": "Pol. 1.85 ten ambassadors"
+    },
+    {
+      "beat": "saege-zehn",
+      "n": 2,
+      "text": "Sie werden sich einig, dass die Karthager sich zehn Männer aussuchen dürfen und alle anderen gehen können, jeder mit einem Hemd am Leib.",
+      "verdict": "supported",
+      "reason": "Pol. 1.85 any ten men, one tunic apiece"
+    },
+    {
+      "beat": "saege-zehn",
+      "n": 3,
+      "text": "Kaum ist das beschlossen, sagt Hamilkar, dass er sie zehn nimmt.",
+      "verdict": "supported",
+      "reason": "Pol. 1.85 no sooner agreed"
+    },
+    {
+      "beat": "saege-ende",
+      "n": 1,
+      "text": "Im Lager weiß niemand von dieser Abmachung.",
+      "verdict": "supported",
+      "reason": "Pol. 1.85 not knowing the terms"
+    },
+    {
+      "beat": "saege-ende",
+      "n": 2,
+      "text": "Die Männer sehen nur, dass ihre Anführer festgehalten werden, halten das für Verrat und greifen zu den Waffen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.85 perfidy, seized their arms"
+    },
+    {
+      "beat": "saege-ende",
+      "n": 3,
+      "text": "Daraufhin umstellt Hamilkar sie mit seinen Elefanten und dem ganzen Heer.",
+      "verdict": "supported",
+      "reason": "Pol. 1.85 elephants and entire force"
+    },
+    {
+      "beat": "saege-ende",
+      "n": 4,
+      "text": "Polybius zählt mehr als vierzigtausend Tote.",
+      "verdict": "supported",
+      "reason": "Pol. 1.85 more than forty thousand"
+    },
+    {
+      "beat": "saege-ende",
+      "n": 5,
+      "text": "Den Ort nennt man nach seiner Form die Säge.",
+      "verdict": "supported",
+      "reason": "Pol. 1.85 named from its shape"
+    },
+    {
+      "beat": "saege-sieg",
+      "n": 1,
+      "text": "Zuletzt wird auch Mathos in einer großen Schlacht besiegt und gefangen.",
+      "verdict": "supported",
+      "reason": "Pol. 1.87"
+    },
+    {
+      "beat": "saege-sieg",
+      "n": 2,
+      "text": "Nach drei Jahren und etwa vier Monaten ist der Aufstand zu Ende, und Karthago, das eben noch belagert war, beherrscht Libyen wieder.",
+      "verdict": "supported",
+      "reason": "Pol. 1.88 three years and about four months, rule regained"
+    },
+    {
+      "beat": "saege-sieg",
+      "n": 3,
+      "text": "Nur Sardinien fehlt noch.",
+      "verdict": "supported",
+      "reason": "Pol. 1.79"
+    },
+    {
+      "beat": "raub-rom",
+      "n": 1,
+      "text": "Dort haben die Einheimischen die Meuterer inzwischen vertrieben.",
+      "verdict": "supported",
+      "reason": "Pol. 1.79 driven out by the natives"
+    },
+    {
+      "beat": "raub-rom",
+      "n": 2,
+      "text": "Die sind nach Italien geflohen und bitten die Römer noch einmal um Hilfe, und diesmal wollen die Römer die Insel haben.",
+      "verdict": "supported",
+      "reason": "Pol. 1.88 [8] called in by the mercenaries"
+    },
+    {
+      "beat": "raub-rom",
+      "n": 3,
+      "text": "Als Karthago protestiert und sich rüstet, um sie zurückzuholen, stimmt Rom für den Krieg.",
+      "verdict": "supported",
+      "reason": "Pol. 1.88 [8]-[10]"
+    },
+    {
+      "beat": "raub-rom",
+      "n": 4,
+      "text": "Es behauptet, diese Rüstung richte sich nicht gegen Sardinien, sondern gegen Rom.",
+      "verdict": "supported",
+      "reason": "Pol. 1.88 [10]"
+    },
+    {
+      "beat": "raub-opfer",
+      "n": 1,
+      "text": "Die Stadt ist gerade erst dem Untergang entkommen und kann sich keinen Krieg gegen Rom leisten.",
+      "verdict": "supported",
+      "reason": "Pol. 1.88 [11]"
+    },
+    {
+      "beat": "raub-opfer",
+      "n": 2,
+      "text": "Also gibt sie Sardinien auf und zahlt noch zwölfhundert Talente dazu.",
+      "verdict": "supported",
+      "reason": "Pol. 1.88 [12], 3.10, 3.27"
+    },
+    {
+      "beat": "raub-opfer",
+      "n": 3,
+      "text": "Für Polybius ist das der wichtigste Grund für den nächsten großen Krieg.",
+      "verdict": "supported",
+      "reason": "Pol. 3.10 the second and most important cause"
+    },
+    {
+      "beat": "raub-vater",
+      "n": 1,
+      "text": "Hamilkar hat Karthago gerettet, und nun verliert es ohne Kampf eine weitere Insel.",
+      "verdict": "supported",
+      "reason": "Pol. 3.10, 1.88"
+    },
+    {
+      "beat": "raub-vater",
+      "n": 2,
+      "text": "Sizilien hat man in seinen Augen zu früh aufgegeben und Sardinien durch Betrug verloren.",
+      "verdict": "supported",
+      "reason": "Livy 21.1 [5]"
+    },
+    {
+      "beat": "raub-vater",
+      "n": 3,
+      "text": "Wenn Karthago den Römern je wieder gegenübertreten soll, muss es an einem anderen Ort stark werden.",
+      "verdict": "supported",
+      "reason": "Pol. 3.10 Iberia as a base, read as his reasoning"
+    },
+    {
+      "beat": "raub-vater",
+      "n": 4,
+      "text": "Dieser Ort ist Spanien.",
+      "verdict": "supported",
+      "reason": "Pol. 3.10, 2.1"
+    },
+    {
+      "beat": "schwur-opfer",
+      "n": 1,
+      "text": "Bevor er mit seinem Heer aufbricht, opfert er dem obersten Gott.",
+      "verdict": "supported",
+      "reason": "Pol. 3.11 sacrifice to Zeus"
+    },
+    {
+      "beat": "schwur-opfer",
+      "n": 2,
+      "text": "Sein neunjähriger Sohn steht neben dem Altar und sieht zu.",
+      "verdict": "supported",
+      "reason": "Pol. 3.11 nine years old, near the altar"
+    },
+    {
+      "beat": "schwur-opfer",
+      "n": 3,
+      "text": "Als das Opfer vollzogen ist, schickt Hamilkar alle anderen ein Stück zurück und ruft den Jungen zu sich.",
+      "verdict": "supported",
+      "reason": "Pol. 3.11"
+    },
+    {
+      "beat": "schwur-hand",
+      "n": 1,
+      "text": "Er fragt ihn freundlich, ob er mit nach Spanien möchte, und Hannibal ist begeistert und bettelt darum.",
+      "verdict": "supported",
+      "reason": "Pol. 3.11 asked affectionately"
+    },
+    {
+      "beat": "schwur-hand",
+      "n": 2,
+      "text": "Da nimmt ihn sein Vater an der rechten Hand und führt ihn zum Altar.",
+      "verdict": "supported",
+      "reason": "Pol. 3.11 by the right hand"
+    },
+    {
+      "beat": "schwur-hand",
+      "n": 3,
+      "text": "Dort legt der Junge die Hand auf das Opfertier und schwört, niemals ein Freund der Römer zu sein.",
+      "verdict": "supported",
+      "reason": "Pol. 3.11"
+    },
+    {
+      "beat": "schwur-zeuge",
+      "n": 1,
+      "text": "Die anderen standen abseits, und so haben vielleicht nur zwei Menschen diesen Schwur gehört.",
+      "verdict": "supported",
+      "reason": "Pol. 3.11 others stand back, vielleicht"
+    },
+    {
+      "beat": "schwur-zeuge",
+      "n": 2,
+      "text": "Der eine ist lange tot, als der andere davon erzählt, und er erzählt es einem König, der ihm nicht mehr vertraut.",
+      "verdict": "supported",
+      "reason": "Pol. 3.11, Livy 35.19, Pol. 2.1"
+    },
+    {
+      "beat": "schwur-zeuge",
+      "n": 3,
+      "text": "Ob die Geschichte wahr ist, wissen wir nicht.",
+      "verdict": "supported",
+      "reason": "open doubt, Livy 21.1 [4] a story"
+    },
+    {
+      "beat": "schwur-zeuge",
+      "n": 4,
+      "text": "Antiochos glaubt sie.",
+      "verdict": "supported",
+      "reason": "Pol. 3.12, Livy 35.19 [7]"
+    },
+    {
+      "beat": "spanien-reich",
+      "n": 1,
+      "text": "In Spanien arbeitet Hamilkar fast neun Jahre lang an der neuen Macht Karthagos.",
+      "verdict": "supported",
+      "reason": "Pol. 2.1 [7] nearly nine years, Livy 21.2"
+    },
+    {
+      "beat": "spanien-reich",
+      "n": 2,
+      "text": "Viele Völker der Iberer unterwirft er im Krieg, andere gewinnt er mit Verhandlungen.",
+      "verdict": "supported",
+      "reason": "Pol. 2.1 [7] war and persuasion"
+    },
+    {
+      "beat": "spanien-reich",
+      "n": 3,
+      "text": "Ob er damit wirklich einen Angriff auf Italien vorbereitet, wie der Römer Livius glaubt, ist nicht sicher, denn eine Flotte dafür baut er nicht.",
+      "verdict": "supported",
+      "reason": "Livy 21.2 [2], Hoyos c5.4 no fleet"
+    },
+    {
+      "beat": "spanien-falle",
+      "n": 1,
+      "text": "Im Winter belagert er eine Stadt und hat den größten Teil seines Heeres schon ins Winterlager geschickt.",
+      "verdict": "supported",
+      "reason": "Hoyos c5.7 after Diodorus"
+    },
+    {
+      "beat": "spanien-falle",
+      "n": 2,
+      "text": "Da kommt ein iberischer König mit seinen Truppen, gibt sich als Freund aus und greift dann an.",
+      "verdict": "supported",
+      "reason": "Hoyos c5.7 king of the Orissi, feigned friendship"
+    },
+    {
+      "beat": "spanien-falle",
+      "n": 3,
+      "text": "Hamilkars Männer fliehen, und bei ihm ist sein Sohn Hannibal, der jetzt etwa achtzehn ist.",
+      "verdict": "supported",
+      "reason": "Hoyos c5.7, Pol. 2.1 nine plus nearly nine years"
+    },
+    {
+      "beat": "spanien-fluss",
+      "n": 1,
+      "text": "Hamilkar schickt Hannibal und dessen Bruder auf einer anderen Straße fort und lockt die Verfolger hinter sich her.",
+      "verdict": "supported",
+      "reason": "Hoyos c5.7"
+    },
+    {
+      "beat": "spanien-fluss",
+      "n": 2,
+      "text": "Als sie ihn fast eingeholt haben, treibt er sein Pferd in einen breiten Fluss, der Hochwasser führt, und kommt darin um.",
+      "verdict": "supported",
+      "reason": "Hoyos c5.7 broad flooding river"
+    },
+    {
+      "beat": "spanien-fluss",
+      "n": 3,
+      "text": "Seine Söhne sind gerettet.",
+      "verdict": "supported",
+      "reason": "Hoyos c5.7 the sons escaped"
+    },
+    {
+      "beat": "spanien-polybius",
+      "n": 1,
+      "text": "So erzählt es der Grieche Diodor, während Hamilkar bei Polybius mitten in einer Schlacht fällt, tollkühn bis zum Schluss.",
+      "verdict": "supported",
+      "reason": "Hoyos c5.7, Pol. 2.1 [8]"
+    },
+    {
+      "beat": "spanien-polybius",
+      "n": 2,
+      "text": "Karthago hat den Mann verloren, der es gerettet hat, und Hannibal ist wohl noch zu jung, um ihm nachzufolgen.",
+      "verdict": "supported",
+      "reason": "Pol. 3.10, wohl, cf. Livy 21.3 [2]"
+    },
+    {
+      "beat": "ebro-schwager",
+      "n": 1,
+      "text": "Das Kommando bekommt Hamilkars Schwiegersohn Hasdrubal, und der gewinnt mit Freundschaften mehr als mit Waffen.",
+      "verdict": "supported",
+      "reason": "Pol. 2.1, Livy 21.2 [5]"
+    },
+    {
+      "beat": "ebro-schwager",
+      "n": 2,
+      "text": "Immer mehr Häuptlinge schließen sich ihm an.",
+      "verdict": "supported",
+      "reason": "Livy 21.2 [5]"
+    },
+    {
+      "beat": "ebro-schwager",
+      "n": 3,
+      "text": "An der Küste gründet er Neukarthago, eine Stadt mit einem sicheren Hafen und mit Silber in den Bergen der Umgebung.",
+      "verdict": "supported",
+      "reason": "Hoyos c6.4 safe harbour, silver in the hills"
+    },
+    {
+      "beat": "ebro-vertrag",
+      "n": 1,
+      "text": "Rom merkt spät, wie stark der besiegte Gegner wieder geworden ist.",
+      "verdict": "supported",
+      "reason": "Pol. 2.13 [3]-[4]"
+    },
+    {
+      "beat": "ebro-vertrag",
+      "n": 2,
+      "text": "Weil es fast täglich mit einem Angriff der Kelten rechnet, wagt es nicht, sich auch noch mit Karthago anzulegen.",
+      "verdict": "supported",
+      "reason": "Pol. 2.13 [5]"
+    },
+    {
+      "beat": "ebro-vertrag",
+      "n": 3,
+      "text": "Also schließt es mit Hasdrubal einen Vertrag, nach dem kein karthagisches Heer den Fluss Ebro überschreiten darf.",
+      "verdict": "supported",
+      "reason": "Pol. 2.13 [7], 3.27"
+    },
+    {
+      "beat": "ebro-hanno",
+      "n": 1,
+      "text": "Als Hasdrubal auch den jungen Hannibal beim Heer haben will, wird darüber im Rat von Karthago gestritten.",
+      "verdict": "supported",
+      "reason": "Livy 21.3 [2]"
+    },
+    {
+      "beat": "ebro-hanno",
+      "n": 2,
+      "text": "Bei Livius lebt der nämlich zu Hause und nicht in Spanien.",
+      "verdict": "supported",
+      "reason": "Livy 21.3 [2], [6], 21.4 [1]"
+    },
+    {
+      "beat": "ebro-hanno",
+      "n": 3,
+      "text": "Hanno, der Anführer der Gegenpartei, will ihn dort behalten, damit aus diesem kleinen Feuer nicht eines Tages ein gewaltiger Brand wird.",
+      "verdict": "supported",
+      "reason": "Livy 21.3 [3], [6]"
+    },
+    {
+      "beat": "ebro-hanno",
+      "n": 4,
+      "text": "Doch die Mehrheit stimmt gegen ihn, und Hannibal fährt nach Spanien.",
+      "verdict": "supported",
+      "reason": "Livy 21.4 [1]"
+    },
+    {
+      "beat": "wahl-soldat",
+      "n": 1,
+      "text": "Dort glauben die alten Soldaten, ihren Hamilkar wiederzusehen, so sehr gleicht ihm der Sohn.",
+      "verdict": "supported",
+      "reason": "Livy 21.4 [2]"
+    },
+    {
+      "beat": "wahl-soldat",
+      "n": 2,
+      "text": "Hannibal schläft oft in seinem Mantel auf dem Boden zwischen den Wachen, geht als Erster in den Kampf und kommt als Letzter zurück.",
+      "verdict": "supported",
+      "reason": "Livy 21.4 [7]-[8]"
+    },
+    {
+      "beat": "wahl-soldat",
+      "n": 3,
+      "text": "Unter keinem anderen kämpfen die Männer so zuversichtlich.",
+      "verdict": "supported",
+      "reason": "Livy 21.4 [4]"
+    },
+    {
+      "beat": "wahl-mord",
+      "n": 1,
+      "text": "Im Jahr 221 wird Hasdrubal ermordet, weil ein Mann Rache an ihm nehmen will.",
+      "verdict": "supported",
+      "reason": "Hoyos c6.7, Pol. 2.36, Livy 21.2 [6]"
+    },
+    {
+      "beat": "wahl-mord",
+      "n": 2,
+      "text": "In Karthago warten sie ab, was das Heer in Spanien will.",
+      "verdict": "supported",
+      "reason": "Pol. 3.13 waited to ascertain the feelings of the army"
+    },
+    {
+      "beat": "wahl-mord",
+      "n": 3,
+      "text": "Es wählt Hannibal, und das Volk bestätigt ihn einstimmig als Feldherrn.",
+      "verdict": "supported",
+      "reason": "Pol. 3.13"
+    },
+    {
+      "beat": "wahl-sagunt",
+      "n": 1,
+      "text": "Der neue Feldherr wirft einen Gegner nach dem anderen nieder, bis südlich des Ebro nur noch eine Stadt übrig ist.",
+      "verdict": "supported",
+      "reason": "Livy 21.5 [3]-[17], Pol. 3.14"
+    },
+    {
+      "beat": "wahl-sagunt",
+      "n": 2,
+      "text": "Sagunt liegt auf Karthagos Seite des Flusses und steht trotzdem unter dem Schutz Roms.",
+      "verdict": "supported",
+      "reason": "Livy 21.5 [17], Pol. 3.30, 3.15"
+    },
+    {
+      "beat": "wahl-sagunt",
+      "n": 3,
+      "text": "Bei Livius hat Hannibal es vom ersten Tag an auf sie abgesehen.",
+      "verdict": "supported",
+      "reason": "Livy 21.5 [1]-[2]"
+    },
+    {
+      "beat": "wahl-sagunt",
+      "n": 4,
+      "text": "Bei Polybius meidet er sie zunächst, weil sein Vater ihm geraten hat, den Römern keinen Vorwand zu liefern, solange der Rest des Landes nicht sicher ist.",
+      "verdict": "supported",
+      "reason": "Pol. 3.14"
+    },
+    {
+      "beat": "wahl-marsch",
+      "n": 1,
+      "text": "Jetzt wagt es außer Sagunt niemand mehr, sich ihm entgegenzustellen.",
+      "verdict": "supported",
+      "reason": "Pol. 3.14"
+    },
+    {
+      "beat": "wahl-marsch",
+      "n": 2,
+      "text": "Hannibal zieht von Neukarthago geradewegs vor die Stadt und schlägt unter den Mauern sein Lager auf.",
+      "verdict": "supported",
+      "reason": "Pol. 3.17"
+    },
+    {
+      "beat": "wahl-marsch",
+      "n": 3,
+      "text": "Sein Vater musste Rom um Frieden bitten, und Karthago hat Sardinien hergegeben, um einen neuen Krieg zu vermeiden.",
+      "verdict": "supported",
+      "reason": "Pol. 1.62, 1.88 [12]"
+    },
+    {
+      "beat": "wahl-marsch",
+      "n": 4,
+      "text": "Wenn der Sohn diese Stadt angreift, kommt dieser Krieg.",
+      "verdict": "supported",
+      "reason": "Livy 21.5 [3] Roman arms set in motion"
+    }
+  ]
+}

@@ -7,7 +7,7 @@
     "to": "221"
   },
   "question": "Warum schwört ein Neunjähriger, nie Roms Freund zu sein, und woher wissen wir das?",
-  "script": "der-schwur-a",
+  "script": "der-schwur-b",
   "events": [
     "rome-helps-messana",
     "rome-builds-a-fleet",
@@ -74,6 +74,7 @@
       "carthage-masters-libya-again",
       "ebro-treaty-polybius",
       "goldsworthy-ebro-no-great-restriction",
+      "goldsworthy-regulus-legend",
       "hamilcar-made-iberians-subjects",
       "hamilcars-death-disputed",
       "hasdrubals-murder-told-two-ways",
@@ -175,6 +176,7 @@
       "carthage-masters-libya-again",
       "ebro-treaty-polybius",
       "goldsworthy-ebro-no-great-restriction",
+      "goldsworthy-regulus-legend",
       "hamilcar-made-iberians-subjects",
       "hamilcars-death-disputed",
       "hasdrubals-murder-told-two-ways",
