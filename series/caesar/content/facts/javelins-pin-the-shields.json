@@ -1,0 +1,23 @@
+{
+  "claim": "The Roman javelins, thrown from above, often pierced several shields at one blow and pinned them together; the iron bent, the Gauls could not pull it out, and many threw their shields away and fought unprotected",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-25",
+      "words": "Milites e loco superiore pilis missis facile hostium phalangem perfregerunt"
+    },
+    {
+      "source": "caesar-gallic-latin-1-25",
+      "words": "pluribus eorum scutis uno ictu pilorum transfixis et conligatis, cum ferrum se inflexisset, neque evellere"
+    },
+    {
+      "source": "caesar-gallic-latin-1-25",
+      "words": "praeoptarent scutum manu emittere et nudo corpore pugnare"
+    }
+  ],
+  "status": "compared",
+  "hook": "A weapon that takes away the shield",
+  "compared": {
+    "hash": "377e87d36e5e4a25d449b4e3db09ab16e09901cbbf13ee9423eb40d66987ccf0"
+  }
+}

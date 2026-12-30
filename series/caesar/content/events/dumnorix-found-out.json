@@ -1,0 +1,25 @@
+{
+  "title": "Caesar finds out Dumnorix and spares him",
+  "facts": [
+    "dumnorix-holds-back-the-grain",
+    "caesar-spares-dumnorix"
+  ],
+  "who": [
+    "caesar",
+    "dumnorix",
+    "diviciacus"
+  ],
+  "when": {
+    "date": {
+      "from": "58",
+      "to": "58",
+      "sure": "guessed"
+    },
+    "from": [
+      "meeting-day-at-the-rhone"
+    ]
+  },
+  "after": [
+    "divico-meets-caesar"
+  ]
+}

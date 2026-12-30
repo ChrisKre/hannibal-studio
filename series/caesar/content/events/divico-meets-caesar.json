@@ -1,0 +1,24 @@
+{
+  "title": "Divico speaks with Caesar",
+  "facts": [
+    "divico-offers-peace",
+    "divico-gives-no-hostages"
+  ],
+  "who": [
+    "divico",
+    "caesar"
+  ],
+  "when": {
+    "date": {
+      "from": "58",
+      "to": "58",
+      "sure": "guessed"
+    },
+    "from": [
+      "meeting-day-at-the-rhone"
+    ]
+  },
+  "after": [
+    "saone-attack"
+  ]
+}

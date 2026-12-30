@@ -1,0 +1,28 @@
+{
+  "title": "Caesar fetches five legions and leaves his province",
+  "facts": [
+    "caesars-reason-to-stop-them",
+    "dio-gaul-was-quiet",
+    "caesar-brings-five-legions",
+    "caesar-leaves-his-province",
+    "aedui-call-for-help"
+  ],
+  "who": [
+    "caesar",
+    "labienus",
+    "aedui"
+  ],
+  "when": {
+    "date": {
+      "from": "58",
+      "to": "58",
+      "sure": "guessed"
+    },
+    "from": [
+      "meeting-day-at-the-rhone"
+    ]
+  },
+  "after": [
+    "rhone-crossing-fails"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "The Helvetii burn their towns",
+  "facts": [
+    "helvetii-burn-their-homes",
+    "flour-for-three-months",
+    "neighbours-join-the-helvetii"
+  ],
+  "who": [
+    "helvetii",
+    "boii"
+  ],
+  "when": {
+    "date": {
+      "from": "58",
+      "to": "58",
+      "sure": "guessed"
+    },
+    "from": [
+      "meeting-day-at-the-rhone"
+    ]
+  },
+  "after": [
+    "orgetorix-dies"
+  ]
+}

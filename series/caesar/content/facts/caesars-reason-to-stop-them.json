@@ -1,0 +1,23 @@
+{
+  "claim": "Caesar writes that the Helvetii wanted to go through the land of the Sequani and the Aedui to the Santones, and that he saw great danger for the province in having warlike enemies of Rome as neighbours in open, very fertile country",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-10",
+      "words": "per agrum Sequanorum et Haeduorum iter in Santonum fines facere"
+    },
+    {
+      "source": "caesar-gallic-latin-1-10",
+      "words": "magno cum periculo provinciae futurum ut homines bellicosos, populi Romani inimicos, locis patentibus maximeque frumentariis finitimos haberet"
+    }
+  ],
+  "status": "compared",
+  "hook": "Now they no longer want to go through Roman land. He stops them all the same, and gives his reason",
+  "disputed_by": [
+    "dio-gaul-was-quiet",
+    "suetonius-gaul-for-triumphs"
+  ],
+  "compared": {
+    "hash": "bf3ea5c1a6caf48a68a8a212e2eaa115aa11238b7224473cc418038703ec2825"
+  }
+}

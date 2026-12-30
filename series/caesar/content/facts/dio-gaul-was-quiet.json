@@ -1,0 +1,30 @@
+{
+  "claim": "Cassius Dio says Caesar found nothing hostile in Gaul, everything was perfectly quiet, but that it did not stay at peace: a war came to him of itself, then another, so that he could do what he most desired, wage war everywhere and win",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "dio-foster-38-31",
+      "words": "Caesar found no hostility in Gaul: everything was absolutely quiet"
+    },
+    {
+      "source": "dio-greek-38-31",
+      "words": "Καῖσαρ δὲ εὗρε μὲν οὐδὲν ἐν τῇ Γαλατίᾳ πολέμιον, ἀλλὰ ἀκριβῶς πάντα ἡσύχαζεν"
+    },
+    {
+      "source": "dio-greek-38-31",
+      "words": "αὐτομάτου τὸ πρῶτον πολέμου τινὸς αὐτῷ συμβάντος ἕτερος συνηνέχθη"
+    },
+    {
+      "source": "dio-greek-38-31",
+      "words": "ὅπερ ἐς τὰ μάλιστα ἐπεθύμει, πάντα"
+    }
+  ],
+  "status": "compared",
+  "hook": "Dio does not say Caesar started this war: it came by itself, and it was what he wanted",
+  "disputed_by": [
+    "caesars-reason-to-stop-them"
+  ],
+  "compared": {
+    "hash": "2e2a234e7495e22a315e861e042825555ec801ca35de15fd72edf329275c75d5"
+  }
+}

@@ -1,0 +1,657 @@
+{
+  "episode": "die-auswanderer",
+  "version": 1,
+  "date": "2026-12-30",
+  "language": "de",
+  "covers": "Die ganze Folge 1 in dreizehn Blöcken und einem Vorspann, etwa 20 Minuten.",
+  "archetype": "countdown",
+  "why": "Bei beiden zählt das Brot die Tage. Die Helvetier nehmen Mehl für drei Monate mit, Caesars Heer hat am Ende noch für zwei Tage Getreide. Deshalb muss er abdrehen, und in diesem Moment dreht sich um, wer wen jagt.",
+  "stakes": "Für die Helvetier alles: Sie haben ihre Häuser verbrannt und können nicht zurück. Für Caesar der erste Krieg in Gallien, außerhalb seiner Provinz.",
+  "clock": {
+    "what": "Das Brot: drei Monate Mehl bei den Helvetiern, zwei Tage Getreide bei den Römern",
+    "facts": [
+      "flour-for-three-months",
+      "roman-grain-runs-short",
+      "two-days-of-bread-left"
+    ]
+  },
+  "viewer_knows": [
+    {
+      "what": "Caesar hat schon entschieden, Nein zu sagen. Die Helvetier warten auf seine Antwort.",
+      "facts": [
+        "caesar-plays-for-time",
+        "wall-from-the-lake-to-the-jura"
+      ],
+      "until": "die-mauer"
+    },
+    {
+      "what": "Labienus steht auf dem Gipfel. Caesar hört das Gegenteil.",
+      "facts": [
+        "labienus-takes-the-hill",
+        "considius-false-report"
+      ],
+      "until": "der-berg"
+    },
+    {
+      "what": "NICHT sagen: dass Labienus später zu Pompeius übergeht und dass Dumnorix auf Caesars Befehl stirbt. Das gehört späteren Folgen.",
+      "facts": [
+        "caesar-spares-dumnorix"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "id": "das-feuer",
+      "part": "das-feuer",
+      "place": "Im Land der Helvetier, zwischen Rhein und Genfer See",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ein Volk zündet seine eigenen Häuser an, zwölf Städte und vierhundert Dörfer",
+          "facts": [
+            "helvetii-burn-their-homes"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Niemand soll zurückkönnen, so erklärt es Caesar",
+          "facts": [
+            "helvetii-burn-their-homes"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Mehl nimmt jeder nur für drei Monate mit. Ab jetzt läuft die Zeit",
+          "facts": [
+            "flour-for-three-months"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Alle haben eine Verabredung: am 28. März, am Ufer der Rhone. Und drüben fängt Rom an",
+        "facts": [
+          "meeting-day-at-the-rhone",
+          "two-ways-out"
+        ]
+      }
+    },
+    {
+      "id": "die-bruecke",
+      "part": "die-bruecke",
+      "place": "In Genf, an der Rhone",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Der leichte Weg führt durch römisches Land, über die Rhone",
+          "facts": [
+            "two-ways-out"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Caesar jagt von Rom nach Genf und lässt die Brücke abreißen",
+          "facts": [
+            "caesar-breaks-the-bridge-at-geneva"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Helvetier bitten: Lasst uns durch, wir tun niemandem etwas",
+          "facts": [
+            "helvetii-ask-to-pass"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Caesar will nicht. Er hat aber nur eine Legion",
+          "facts": [
+            "caesar-plays-for-time",
+            "caesar-breaks-the-bridge-at-geneva"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er sagt, er denke darüber nach. Kommt am 13. April wieder",
+          "facts": [
+            "caesar-plays-for-time"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Bei Cassius Dio macht er ihnen sogar Hoffnung. Und während sie warten, lässt er graben",
+        "facts": [
+          "dio-caesar-raises-hopes",
+          "wall-from-the-lake-to-the-jura"
+        ]
+      }
+    },
+    {
+      "id": "die-mauer",
+      "part": "die-mauer",
+      "place": "Auf der römischen Seite der Rhone, vom Genfer See bis zum Jura",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Auf der einen Seite wartet ein ganzes Volk auf Antwort",
+          "facts": [
+            "caesar-plays-for-time",
+            "helvetii-ask-to-pass"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Auf der anderen wachsen Wall und Graben, fast fünf Meter hoch, neunzehn römische Meilen weit",
+          "facts": [
+            "wall-from-the-lake-to-the-jura"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Am 13. April kommen die Boten wieder, und Caesar sagt Nein",
+          "facts": [
+            "helvetii-fail-at-the-rhone",
+            "caesar-plays-for-time"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Sie versuchen es mit Flößen und durch die Furten, meistens nachts",
+          "facts": [
+            "helvetii-fail-at-the-rhone"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Es kommt keiner durch, und sie geben auf",
+          "facts": [
+            "helvetii-fail-at-the-rhone"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Es bleibt ein einziger Weg. Er ist so schmal, dass kaum ein Wagen durchpasst, und er gehört anderen",
+        "facts": [
+          "two-ways-out"
+        ]
+      }
+    },
+    {
+      "id": "die-grenze",
+      "part": "die-grenze",
+      "place": "Vom Jura über die Alpen bis hinter die Rhone",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Der Häduer Dumnorix hat eine Helvetierin zur Frau und öffnet ihnen den schmalen Weg",
+          "facts": [
+            "dumnorix-opens-the-narrow-way"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Jetzt müssen sie nicht mehr durch Caesars Provinz",
+          "facts": [
+            "dumnorix-opens-the-narrow-way",
+            "two-ways-out"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Caesar holt trotzdem fünf Legionen über die Alpen. Labienus hält solange die Mauer",
+          "facts": [
+            "caesar-brings-five-legions"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Caesars Grund: Solche Nachbarn seien eine Gefahr für die Provinz, und Roms Freunde rufen um Hilfe",
+          "facts": [
+            "caesars-reason-to-stop-them",
+            "aedui-call-for-help"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Rückblende: ein Mann, den seine Gläubiger nicht abreisen lassen. Und Gallien, das er sich ausgesucht hat, weil es Triumphe verspricht, sagt Sueton",
+          "facts": [
+            "caesar-in-debt-before-spain",
+            "suetonius-gaul-for-triumphs"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "caesars-reason-to-stop-them",
+          "dio-gaul-was-quiet",
+          "suetonius-gaul-for-triumphs"
+        ],
+        "how": "Als Rätsel mit drei Antworten. Caesar: Gefahr für die Provinz. Sueton: Er suchte Triumphe. Dio: In Gallien war alles ruhig, der Krieg kam von selbst, und Caesar wünschte sich nichts mehr. Es wird nicht entschieden, die Frage kommt am Ende der Folge zurück."
+      },
+      "hook": {
+        "what": "Er führt sein Heer über die Rhone und schreibt selbst: Hier endet die Provinz",
+        "facts": [
+          "caesar-leaves-his-province"
+        ]
+      }
+    },
+    {
+      "id": "der-fluss",
+      "part": "der-fluss",
+      "place": "An der Saône, in der Nacht",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Seit zwanzig Tagen setzen sie über, auf Flößen. Drei Viertel sind drüben",
+          "facts": [
+            "saone-bridged-in-a-day",
+            "saone-attack-on-the-last-quarter"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Das letzte Viertel steht noch am Ufer, mit allem Gepäck",
+          "facts": [
+            "saone-attack-on-the-last-quarter"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "In der Nacht brechen drei Legionen auf und überfallen sie. Wer kann, flieht in den Wald",
+          "facts": [
+            "saone-attack-on-the-last-quarter"
+          ]
+        },
+        {
+          "link": "then",
+          "what": "Es sind die Tiguriner. Zur Zeit der Väter haben sie einen römischen Konsul getötet, und in derselben Schlacht den Großvater von Caesars Schwiegervater",
+          "facts": [
+            "tigurini-and-the-old-defeat"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "saone-attack-on-the-last-quarter",
+          "plutarch-labienus-at-the-saone",
+          "appian-labienus-at-the-saone"
+        ],
+        "how": "Zweite Erzählung. Erst der Überfall, wie Caesar ihn sich zuschreibt. Dann dasselbe Bild noch einmal, und an der Spitze steht Labienus: So erzählen es Plutarch und Appian. Neu ist beim zweiten Mal, dass der Zuschauer Labienus kennenlernt und merkt, wer hier das Buch schreibt."
+      },
+      "hook": {
+        "what": "Caesar baut eine Brücke und ist an einem Tag drüben. Jetzt schicken sie den Mann, der Rom schon einmal besiegt hat",
+        "facts": [
+          "saone-bridged-in-a-day",
+          "divico-offers-peace"
+        ]
+      }
+    },
+    {
+      "id": "der-alte-mann",
+      "part": "der-alte-mann",
+      "place": "Bei Caesars Heer, jenseits der Saône",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Divico hat die Helvetier im alten Krieg geführt. Er bietet Frieden: Sag uns, wo wir leben sollen",
+          "facts": [
+            "divico-offers-peace"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Und er erinnert Caesar daran, wie es Rom im alten Krieg erging",
+          "facts": [
+            "divico-offers-peace",
+            "tigurini-and-the-old-defeat"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Caesar verlangt Geiseln",
+          "facts": [
+            "divico-gives-no-hostages"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Divico: Wir nehmen Geiseln, wir geben keine. Er geht",
+          "facts": [
+            "divico-gives-no-hostages"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Ab morgen ziehen beide Heere los, eines hinter dem anderen",
+        "facts": [
+          "fifteen-days-behind-them"
+        ]
+      }
+    },
+    {
+      "id": "das-brot",
+      "part": "das-brot",
+      "place": "Auf dem Marsch durch das Land der Häduer",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Fünfzehn Tage lang, nie mehr als sechs Meilen Abstand. Caesar greift nicht an",
+          "facts": [
+            "fifteen-days-behind-them"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Sein Getreide liegt auf Schiffen, und die Helvetier ziehen vom Fluss weg",
+          "facts": [
+            "roman-grain-runs-short"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er braucht das Korn der Häduer. Es kommt nicht. Morgen, sagen sie, morgen",
+          "facts": [
+            "roman-grain-runs-short"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Einer hält es zurück und verrät dem Feind, was im Lager geplant wird, erfährt Caesar. Es ist Dumnorix, und er führt Reiter in Caesars Heer",
+          "facts": [
+            "dumnorix-holds-back-the-grain",
+            "five-hundred-riders-beat-four-thousand"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Sein Bruder Diviciacus weint und bittet für ihn. Caesar verzeiht und lässt ihn bewachen",
+          "facts": [
+            "caesar-spares-dumnorix"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Dann lagern die Helvetier am Fuß eines Berges, acht Meilen entfernt. Wer oben steht, hat sie in der Falle",
+        "facts": [
+          "labienus-takes-the-hill"
+        ]
+      }
+    },
+    {
+      "id": "der-berg",
+      "part": "der-berg",
+      "place": "Am Berg über dem Lager der Helvetier, vor Sonnenaufgang",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Labienus steigt in der Nacht mit zwei Legionen auf den Gipfel. Caesar kommt von vorn",
+          "facts": [
+            "labienus-takes-the-hill"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Im ersten Licht ist die Falle zu, und im Lager hat es keiner gemerkt",
+          "facts": [
+            "labienus-takes-the-hill"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Considius kommt im Galopp: Oben stehen Gallier!",
+          "facts": [
+            "considius-false-report"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Caesar weicht zurück. Labienus wartet oben, wie befohlen, auf ein Heer, das nicht kommt",
+          "facts": [
+            "considius-false-report"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Unten bricht das Lager auf und zieht davon",
+          "facts": [
+            "considius-false-report"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Es waren die eigenen Leute. Und das Brot reicht noch zwei Tage",
+        "facts": [
+          "considius-false-report",
+          "two-days-of-bread-left"
+        ]
+      }
+    },
+    {
+      "id": "die-wende",
+      "part": "die-wende",
+      "place": "Achtzehn Meilen vor Bibracte",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Was tust du? Weiter hinterher mit Brot für zwei Tage, oder abdrehen und sie laufen lassen?",
+          "facts": [
+            "two-days-of-bread-left"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Caesar dreht ab nach Bibracte, in die reichste Stadt der Häduer",
+          "facts": [
+            "two-days-of-bread-left"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Entlaufene verraten es. Die Helvetier könnten jetzt gehen, aber sie drehen um",
+          "facts": [
+            "helvetii-turn-and-follow"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Fünfzehn Tage lang war Caesar der Jäger. Jetzt kommt das ganze Volk mit allen Wagen auf ihn zu",
+        "facts": [
+          "helvetii-turn-and-follow",
+          "roman-line-on-the-slope"
+        ]
+      }
+    },
+    {
+      "id": "der-hang",
+      "part": "der-hang",
+      "place": "Auf einem Hügel bei Bibracte, ab Mittag",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Vier erfahrene Legionen am Hang, die zwei neuen ganz oben",
+          "facts": [
+            "roman-line-on-the-slope"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Caesar schickt sein Pferd weg, dann alle anderen. Hier reitet keiner davon",
+          "facts": [
+            "caesar-sends-the-horses-away",
+            "plutarch-the-horse-for-the-pursuit"
+          ]
+        },
+        {
+          "link": "then",
+          "what": "Die Speere nageln die Schilde aneinander. Viele Gallier werfen sie weg und kämpfen ohne Schutz",
+          "facts": [
+            "javelins-pin-the-shields"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Helvetier weichen auf den nächsten Hügel, und die Römer gehen nach",
+          "facts": [
+            "boii-and-tulingi-in-the-flank",
+            "battle-until-deep-night"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Da kommt das Ende des Zuges an, fünfzehntausend Mann nach Caesars Zählung, und fällt ihnen in die Seite",
+          "facts": [
+            "boii-and-tulingi-in-the-flank"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Römer kämpfen nach zwei Seiten zugleich",
+          "facts": [
+            "boii-and-tulingi-in-the-flank"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Es wird Abend, und Caesar schreibt: Keiner hat einen Feind von hinten gesehen",
+        "facts": [
+          "battle-until-deep-night"
+        ]
+      }
+    },
+    {
+      "id": "die-wagen",
+      "part": "die-wagen",
+      "place": "An der Wagenburg, in der Nacht",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die letzte Stellung ist ein Wall aus Wagen. Speere kommen zwischen den Rädern hervor",
+          "facts": [
+            "battle-until-deep-night"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "In diesen Wagen sind sie mit allem losgezogen, was sie hatten. Bei Plutarch kämpfen hier auch Frauen und Kinder, und sie sterben mit",
+          "facts": [
+            "plutarch-women-and-children-at-the-wagons",
+            "helvetii-shut-in"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Caesar schreibt an dieser Stelle davon kein Wort",
+          "facts": [
+            "caesar-on-the-night-of-the-wagons"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Er nennt auch keine Zahl der eigenen Toten. Nur, dass sein Heer drei Tage nicht weiterkann",
+          "facts": [
+            "caesar-on-the-night-of-the-wagons"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Hundertdreißigtausend leben noch, schreibt er. Sie gehen die ganze Nacht hindurch",
+        "facts": [
+          "survivors-march-through-the-night"
+        ]
+      }
+    },
+    {
+      "id": "die-liste",
+      "part": "die-liste",
+      "place": "Im eroberten Lager, dann im verbrannten Land",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ohne Brot kommen sie nicht weit. Sie werfen sich Caesar vor die Füße, und er verlangt wieder Geiseln",
+          "facts": [
+            "helvetii-surrender",
+            "divico-gives-no-hostages"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Im Lager liegen Listen in griechischer Schrift, Name für Name. Caesar nennt 368.000 Menschen, die losgezogen sind",
+          "facts": [
+            "caesar-368000-on-the-lists"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Nach Hause kommen 110.000",
+          "facts": [
+            "caesar-110000-went-home"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Nicht alle, die fehlen, sind tot: Die Boier bleiben bei den Häduern. Sechstausend fliehen, und Caesar behandelt sie „als Feinde“. Was das heißt, schreibt er nicht",
+          "facts": [
+            "boii-stay-with-the-aedui",
+            "six-thousand-flee-by-night"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die anderen müssen wieder aufbauen, was sie selbst verbrannt haben",
+          "facts": [
+            "sent-home-to-rebuild"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "caesar-368000-on-the-lists",
+          "plutarch-300000-helvetii",
+          "appian-200000-helvetii",
+          "caesars-reason-to-stop-them"
+        ],
+        "how": "Die Zahl als Bild: Caesars 368.000 zuerst, dann schrumpft die Menge auf Plutarchs 300.000 und Appians 200.000, jeder einmal genannt. Der Haken greift die Frage aus „Die Grenze“ wieder auf, ohne sie zu entscheiden."
+      },
+      "hook": {
+        "what": "Und warum das alles? Den einen Grund hat der Sieger selbst aufgeschrieben. Schon ein Römer, Asinius Pollio, traute diesem Buch nicht ganz",
+        "facts": [
+          "pollio-doubts-caesars-book",
+          "caesars-reason-to-stop-them"
+        ]
+      }
+    },
+    {
+      "id": "der-naechste",
+      "part": "der-naechste",
+      "place": "In Caesars Lager",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die Anführer Galliens kommen, um zu gratulieren",
+          "facts": [
+            "gauls-warn-of-ariovistus"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Dann liegen sie weinend vor ihm. Ein König der Germanen sitzt in ihrem Land: Ariovist",
+          "facts": [
+            "gauls-warn-of-ariovistus"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hilft Caesar nicht, sagt Diviciacus, dann müssen alle Gallier auswandern wie die Helvetier",
+          "facts": [
+            "gauls-warn-of-ariovistus"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Nur hat Rom diesen König zum Freund erklärt. In dem Jahr, als Caesar Konsul war",
+        "facts": [
+          "ariovistus-friend-under-caesar"
+        ]
+      }
+    }
+  ]
+}

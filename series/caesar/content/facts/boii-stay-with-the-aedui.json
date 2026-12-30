@@ -1,0 +1,15 @@
+{
+  "claim": "At the request of the Aedui Caesar let the Boii settle in Aeduan land",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-28",
+      "words": "Boios petentibus Haeduis, quod egregia virtute erant cogniti, ut in finibus suis conlocarent, concessit"
+    }
+  ],
+  "status": "compared",
+  "hook": "Not everybody who is missing at home is dead",
+  "compared": {
+    "hash": "6f019e1c8272132837af4ef778d7b9e6ccb99a7bc059e8ce70258681610b34d4"
+  }
+}

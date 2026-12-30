@@ -1,0 +1,19 @@
+{
+  "claim": "Plutarch tells that a horse was brought to Caesar before the battle and that he said he would use it for the pursuit after the victory, but now they should go against the enemy, and attacked on foot",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "plutarch-caesar-greek-18",
+      "words": "ὡς ἵππος αὐτῷ προσήχθη, τούτῳ μὲν, ἔφη, νικήσας χρήσομαι πρός τὴν δίωξιν, νῦν δὲ ἴωμεν ἐπὶ τοὺς πολεμίους, καὶ πεζὸς ὁρμήσας ἐνέβαλε"
+    },
+    {
+      "source": "plutarch-caesar-perrin-18",
+      "words": "This horse, said he, I will use for the pursuit after my victory"
+    }
+  ],
+  "status": "compared",
+  "hook": "In Plutarch the same moment comes with a line of its own",
+  "compared": {
+    "hash": "f337843dd0cc9fc466748dc7051a0c5d7ea4e5fb3b34251ff76b6d2c5e673571"
+  }
+}

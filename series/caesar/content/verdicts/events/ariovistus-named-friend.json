@@ -1,0 +1,8 @@
+{
+  "event": "ariovistus-named-friend",
+  "hash": "e6524fa7e775909fbb3c1b6541f422fca75c2dd4551dda2445145ab82f1bc69b",
+  "verdict": "supported",
+  "reason": "1.35 [2] puts the senate's titles in Caesar's own consulship. The year 59 is marked as guessed and nothing in the passage contradicts it.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

@@ -1,0 +1,31 @@
+{
+  "claim": "Caesar writes that Orgetorix was accused of plotting to make himself king, came to his trial with about ten thousand of his household, escaped pleading his case, and died while the magistrates were gathering men against him; the Helvetii suspected he had killed himself",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-3",
+      "words": "ipse suae civitatis imperium obtenturus esset"
+    },
+    {
+      "source": "caesar-gallic-latin-1-4",
+      "words": "Orgetorix ad iudicium omnem suam familiam, ad hominum milia decem, undique coegit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-4",
+      "words": "per eos ne causam diceret se eripuit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-4",
+      "words": "Orgetorix mortuus est"
+    },
+    {
+      "source": "caesar-gallic-latin-1-4",
+      "words": "neque abest suspicio, ut Helvetii arbitrantur, quin ipse sibi mortem consciverit"
+    }
+  ],
+  "status": "compared",
+  "hook": "The man who planned the journey does not live to see it",
+  "compared": {
+    "hash": "1a77a0626fe440f1df02bf1848627851695db5465d1a96e5a4429dd571deeeef"
+  }
+}

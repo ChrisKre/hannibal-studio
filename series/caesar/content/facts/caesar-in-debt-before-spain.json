@@ -1,0 +1,27 @@
+{
+  "claim": "Plutarch says that when Caesar was to go to Spain as governor after his praetorship, his creditors would not let him leave, until Crassus, the richest of the Romans, stood surety for 830 talents",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "plutarch-caesar-greek-11",
+      "words": "περὶ τοὺς δανειστάς ἐνοχλοῦντας ἐξιόντι"
+    },
+    {
+      "source": "plutarch-caesar-greek-11",
+      "words": "διεγγυήσαντος ὀκτακοσίων καὶ τριάκοντα ταλάντων"
+    },
+    {
+      "source": "plutarch-caesar-perrin-11",
+      "words": "Crassus, the richest of the Romans"
+    },
+    {
+      "source": "plutarch-caesar-perrin-11",
+      "words": "creditors, who obstructed his departure"
+    }
+  ],
+  "status": "compared",
+  "hook": "Before he conquers anything, he cannot even get past his creditors",
+  "compared": {
+    "hash": "9227f13620903174f59da5587e836ba4a88aa8df2af9c61368d86c8dfbbdcfb7"
+  }
+}

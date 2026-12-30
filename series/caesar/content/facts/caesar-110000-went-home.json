@@ -1,0 +1,15 @@
+{
+  "claim": "Caesar writes that he had those who returned home counted, and that they were 110,000",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-29",
+      "words": "Eorum qui domum redierunt censu habito, ut Caesar imperaverat, repertus est numerus milium C et X"
+    }
+  ],
+  "status": "compared",
+  "hook": "He gives both numbers and does not do the sum",
+  "compared": {
+    "hash": "ab55777854a7969599daeed9002a6cc4249b1ed42bfca542efbfebeecd463d15"
+  }
+}

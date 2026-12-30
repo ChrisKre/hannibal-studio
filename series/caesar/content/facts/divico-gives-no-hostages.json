@@ -1,0 +1,23 @@
+{
+  "claim": "Caesar writes that he demanded hostages and amends for the damage as the price of peace, and that Divico answered that the Helvetii had learned from their ancestors to take hostages, not to give them, and that the Roman people was witness to that; then he left",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-14",
+      "words": "si obsides ab iis sibi dentur"
+    },
+    {
+      "source": "caesar-gallic-latin-1-14",
+      "words": "sese cum iis pacem esse facturum"
+    },
+    {
+      "source": "caesar-gallic-latin-1-14",
+      "words": "uti obsides accipere, non dare, consuerint; eius rei populum Romanum esse testem. Hoc responso dato discessit"
+    }
+  ],
+  "status": "compared",
+  "hook": "Peace fails on one word: hostages",
+  "compared": {
+    "hash": "452e89f18a59af2d162a4013e8127e656b0529bbbaebf89c792650609ae1b0fe"
+  }
+}

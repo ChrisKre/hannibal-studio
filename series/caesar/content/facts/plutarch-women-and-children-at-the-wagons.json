@@ -1,0 +1,23 @@
+{
+  "claim": "Plutarch says that at the wagons not only the men fought: their children and women also defended themselves to the death and were cut to pieces with them, and the battle ended only around midnight",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "plutarch-caesar-greek-18",
+      "words": "παῖδες αὑτῶν καὶ γυναῖκες ἀμυνόμενοι μέχρι θανάτου συγκατεκόπησαν"
+    },
+    {
+      "source": "plutarch-caesar-greek-18",
+      "words": "τὴν μάχην μόλις εἰς μέσας νύκτας τελευτῆσαι"
+    },
+    {
+      "source": "plutarch-caesar-perrin-18",
+      "words": "their wives and children defended themselves to the death and were cut to pieces with the men"
+    }
+  ],
+  "status": "compared",
+  "hook": "At the wagons, whole families fight",
+  "compared": {
+    "hash": "c52a2ddaf80fa39680613ab9ca7d513b9095866cfaae48d5b51760de839d6009"
+  }
+}

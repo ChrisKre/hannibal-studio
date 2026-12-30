@@ -1,0 +1,27 @@
+{
+  "claim": "The Helvetii camped at the foot of a hill eight miles from Caesar’s camp; in the third watch of the night he sent Labienus with two legions to its top, and himself marched on the enemy in the fourth watch; at first light Labienus held the summit, Caesar was no more than a mile and a half from the camp, and, as he later learned from prisoners, the Helvetii had noticed neither of them",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-21",
+      "words": "hostes sub monte consedisse milia passuum ab ipsius castris octo"
+    },
+    {
+      "source": "caesar-gallic-latin-1-21",
+      "words": "De tertia vigilia T. Labienum, legatum pro praetore, cum duabus legionibus"
+    },
+    {
+      "source": "caesar-gallic-latin-1-21",
+      "words": "Ipse de quarta vigilia"
+    },
+    {
+      "source": "caesar-gallic-latin-1-22",
+      "words": "cum summus mons a [Lucio] Labieno teneretur, ipse ab hostium castris non longius mille et quingentis passibus abesset neque, ut postea ex captivis comperit, aut ipsius adventus aut Labieni cognitus esset"
+    }
+  ],
+  "status": "compared",
+  "hook": "The trap is closed and nobody in the camp has noticed",
+  "compared": {
+    "hash": "4a9b32613da0dcff4d4f444ad103469a285c37398c6de30c7ba154f429e9aef4"
+  }
+}

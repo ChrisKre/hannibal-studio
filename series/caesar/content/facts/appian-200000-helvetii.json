@@ -1,0 +1,18 @@
+{
+  "claim": "Appian gives the Helvetii and Tigurini as about 200,000",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "appian-gallica-greek-1",
+      "words": "Ἑλουητίους καὶ Τιγυρίους ἀμφὶ τὰς εἴκοσι μυριάδας ὄντας ἐνίκησεν"
+    }
+  ],
+  "status": "compared",
+  "hook": "A third number for the same people",
+  "disputed_by": [
+    "caesar-368000-on-the-lists"
+  ],
+  "compared": {
+    "hash": "3f6f938cec1031f875d3e1abb47412ef82a13c79c5dc53a46426e7d300010181"
+  }
+}

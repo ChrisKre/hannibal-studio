@@ -1,0 +1,8 @@
+{
+  "event": "saone-attack",
+  "hash": "367912d931bf38c222da24f800b00655618d2f97f02f1e4c14aaad5b856f47e9",
+  "verdict": "supported",
+  "reason": "1.12 [1]-[4] puts the attack on the Tigurini at the river Arar, led by Caesar; Plutarch 18 [2] and Appian 1 and 15 give it to Labienus instead, and the event names both men without deciding. The year 58 is marked guessed and is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

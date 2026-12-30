@@ -1,0 +1,23 @@
+{
+  "claim": "The Aeduan Dumnorix, who was married to a daughter of Orgetorix, got the Sequani to let the Helvetii through their land and arranged an exchange of hostages: the Sequani were not to stop them, the Helvetii were to pass without doing harm",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-9",
+      "words": "ex ea civitate Orgetorigis filiam in matrimonium duxerat"
+    },
+    {
+      "source": "caesar-gallic-latin-1-9",
+      "words": "a Sequanis impetrat ut per fines suos Helvetios ire patiantur, obsidesque uti inter sese dent perficit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-9",
+      "words": "ut sine maleficio et iniuria transeant"
+    }
+  ],
+  "status": "compared",
+  "hook": "The dead man’s son-in-law opens the second way",
+  "compared": {
+    "hash": "b4833b32865a19e7bf2509b54b369e17c5689cee266b8a641a910cbd13a72af3"
+  }
+}

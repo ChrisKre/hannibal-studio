@@ -1,0 +1,19 @@
+{
+  "claim": "Suetonius reports that Asinius Pollio thought Caesar’s war memoirs were written with little care and little regard for the truth, because Caesar too readily believed what others said they had done, and told his own deeds wrongly, on purpose or because he had forgotten",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "suetonius-julius-latin-56",
+      "words": "Pollio Asinius parum diligenter parumque integra ueritate compositos putat"
+    },
+    {
+      "source": "suetonius-julius-latin-56",
+      "words": "uel consulto uel etiam memoria lapsus perperam ediderit"
+    }
+  ],
+  "status": "compared",
+  "hook": "A Roman already asked how far to trust this book",
+  "compared": {
+    "hash": "11e70b6a173cd068fc6d4470e19af4215aa4e8e5ed78b066c62933697b922c77"
+  }
+}

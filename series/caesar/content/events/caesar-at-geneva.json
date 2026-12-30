@@ -1,0 +1,32 @@
+{
+  "title": "Caesar comes to Geneva and plays for time",
+  "facts": [
+    "caesar-breaks-the-bridge-at-geneva",
+    "helvetii-ask-to-pass",
+    "caesar-plays-for-time",
+    "dio-caesar-raises-hopes",
+    "wall-from-the-lake-to-the-jura"
+  ],
+  "who": [
+    "caesar",
+    "helvetii"
+  ],
+  "where": {
+    "place": "geneva",
+    "sure": "stated",
+    "from": [
+      "caesar-breaks-the-bridge-at-geneva"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "58-03",
+      "to": "58-04",
+      "sure": "reckoned"
+    },
+    "from": [
+      "meeting-day-at-the-rhone",
+      "caesar-plays-for-time"
+    ]
+  }
+}

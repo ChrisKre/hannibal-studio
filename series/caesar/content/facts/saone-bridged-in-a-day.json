@@ -1,0 +1,19 @@
+{
+  "claim": "Caesar had a bridge built over the Saône and led his army across; he writes that the Helvetii were alarmed because he had done in one day what had cost them twenty days of the greatest trouble",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-13",
+      "words": "pontem in Arari faciendum curat atque ita exercitum traducit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-13",
+      "words": "id quod ipsi diebus XX aegerrime confecerant, ut flumen transirent, illum uno die fecisse"
+    }
+  ],
+  "status": "compared",
+  "hook": "Twenty days against one",
+  "compared": {
+    "hash": "935619ebffa7fed552eeffef9cb439373fbf483cd288c208c9d3c63c62c793a2"
+  }
+}
