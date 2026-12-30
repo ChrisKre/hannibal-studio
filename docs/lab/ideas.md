@@ -1,0 +1,163 @@
+# Ideas of the innovation lab
+
+**Open.** Nothing here is decided, and no page may build on it. The lab looks for what this studio could do that nobody on YouTube does yet; the owner says "build it", "explore further" or "drop it". A picked idea becomes an issue for the project that owns the area. How new rounds would run: [weekly run](weekly-run.md).
+
+**Before adding one:** search this page, [decisions](../decisions.md), the [ideas of the map explainers](../../series/explainer/knowledge/ideas.md) and the open lists of [effects](../features/effects/proposal.md) and [data animations](../features/data-animations/proposal.md). No idea comes twice.
+
+**Effort** is a guess: S up to about a day of agent work, M a few days, L a film or a series of its own. **State:** new, tested, picked, dropped (with the reason).
+
+## At a glance
+
+| No. | Idea | Field | Effort | Risk | State |
+|---|---|---|---|---|---|
+| 1 | [What the general could see](#1-what-the-general-could-see) | Storytelling, maps | M | Low | **Tested** 30 Dec 2026, waits for the owner |
+| 2 | [A map measured in days](#2-a-map-measured-in-days) | Maps | M, a film L | Medium | **Tested** 30 Dec 2026, waits for the owner |
+| 3 | [The war as music](#3-the-war-as-music) | Sound | S | High | **Tested** 30 Dec 2026, waits for the owner |
+| 4 | [The news arrives late](#4-the-news-arrives-late) | Storytelling | M | Medium | New |
+| 5 | [Solve the pass yourself](#5-solve-the-pass-yourself) | Storytelling | M | Medium | New |
+| 6 | [Bet before you know](#6-bet-before-you-know) | Storytelling | S | Low | New |
+| 7 | [Can you see Italy from up there?](#7-can-you-see-italy-from-up-there) | Maps | S | Medium | New |
+| 8 | [Draw only what is expensive once](#8-draw-only-what-is-expensive-once) | Technology | M | Low | New |
+| 9 | [A blind test of new German voices](#9-a-blind-test-of-new-german-voices) | Technology | S | Low | New |
+| 10 | [One film, a second language](#10-one-film-a-second-language) | Technology | M | Medium | New, touches a decision |
+| 11 | [The boredom button](#11-the-boredom-button) | Tools | S | Low | New |
+| 12 | [Point and say it](#12-point-and-say-it) | Tools | M | Medium | New |
+| 13 | [The sea drawn by its ships](#13-the-sea-drawn-by-its-ships) | Datasets | M | Medium | New |
+| 14 | [Are you driving on a Roman road?](#14-are-you-driving-on-a-roman-road) | Datasets | M | Medium | New |
+| 15 | [Germany in train minutes](#15-germany-in-train-minutes) | Datasets | M | Low | New, needs 2 |
+| 16 | [Can that be true?](#16-can-that-be-true) | New series | L | Medium | New, needs 1 |
+| 17 | [The drowned land](#17-the-drowned-land) | New series | L | Medium | New |
+
+## Tested
+
+### 1. What the general could see
+
+![A clear morning, and the mist](evidence/sight.jpg)
+
+- **In one sentence:** the map lights only the ground a commander could see from where he stood, worked out from the measured heights, and moves with him.
+- **Why a viewer would care:** he sits in the trap with Flaminius and sees what Flaminius does not.
+- **Reuse:** measured heights, the block look, the facts on Lake Trasimene, the effect `fog` (placed by hand today).
+- **What the test showed:** I expected the hills to hide the army. They do not. Of the slopes 400 to 1,500 m from the assumed road, 98 % had been in sight once by the time the column was in the plain; counting only what lies within 1.5 km of the eye, still 95 %. So by this reckoning the mist, or the crest further back, hid the army. Polybius and Livy both report the mist, and Livy says it lay thicker on the plain than on the hills (fact `livy-mist-thicker-on-plain`).
+- **It touches a sentence of ours:** episode 7 says the men stood "verborgen hinter den Hügeln". That may still be right, further back; nobody should change it on this test alone.
+- **Unproven:** the place of the battle is not known (`goldsworthy-trasimene-site-unknown`); road and positions are assumed; today's ground at 30 m, today's lake, no woods. With 3 m of invented roughness in the ground about a fifth of the slopes within 2 km is never seen, so small folds matter.
+- **New?** Historians did this for [Gettysburg](https://www.smithsonianmag.com/history/A-Cutting-Edge-Second-Look-at-the-Battle-of-Gettysburg-1-180947921/) on an interactive map. I found no film that tells a battle this way; that is a search, not proof.
+- **Effort:** M: a sight-line step in the map tools, an effect in the collection, a stage for the lake. **Risk:** low. **Licence:** Copernicus GLO-30, free with its credit.
+
+### 2. A map measured in days
+
+![In kilometres, in days in summer, in days in winter](evidence/days.jpg)
+
+- **In one sentence:** the map bends until distance means travel time, and when winter closes the sea, Africa drifts away.
+- **Why a viewer would care:** a known map turns strange before his eyes, and he feels why the sea held the empire together.
+- **Reuse:** the reckoned routes, the terrain, the map explainers' way of telling.
+- **What the test showed:** it works in motion. In this reckoning Carthage lies 7 days from Rome in summer, nearer than Milan (10), and over 130 in winter by land round the sea. Still pictures need the movement before them to be understood.
+- **What went wrong:** the first version tore the coasts into splinters. The days are now smoothed over about 25 km for the drawing. Places behind others can still fold over each other, as Spain does.
+- **Unproven:** the speeds. 30 km a day on foot is the figure of [ORBIS](https://www.ancientportsantiques.com/wp-content/uploads/Documents/ETUDESarchivees/MedNavigationRoutes/ORBIS-Scheidel2012.pdf); 120 km a day by ship, 1.5 days to find one and the cost of slopes are assumed. **A sea without any ship in winter is disputed:** [Beresford](https://bmcr.brynmawr.edu/?p=30716) argues that ships sailed then too. A film must say so. The roads are those of the Empire, not of Hannibal's time.
+- **New?** Maps by travel time exist, as studies and web pages, ORBIS among them. I found none in a film on real terrain that changes with the season.
+- **Effort:** M as an effect, L as a film. **Risk:** medium: truth hangs on the speeds. **Licence:** roads [Itiner-e](https://zenodo.org/records/17122148), CC BY 4.0; heights Terrain Tiles, free with credits.
+
+### 3. The war as music
+
+![216 BC and 204 BC](evidence/war.jpg)
+
+- **In one sentence:** every event of our collection from 218 to 201 BC sounds once, in story order: 384 events in one minute.
+- **Why a viewer would care:** he hears Cannae and the cities falling away before anyone explains it. An opening, a trailer or a short.
+- **Reuse:** events, places and who holds which city, straight from the database. No one else has that.
+- **Rules:** the event chooses the instrument, north and south the height of the tone, west and east the side, and the more cities Carthage holds the darker the chord underneath.
+- **What the test showed:** the year of Cannae stands out with 70 events. But **it is partly the sources that sound, not the war:** a year is dense when Livy tells much of it and we have read it. The clip says so.
+- **Unproven:** whether it is good to listen to. An agent made it and measured it, and cannot hear it. 266 of the 384 events have no place yet and only tick.
+- **Effort:** S. **Risk:** high: it may be a toy. **Licence:** every tone is made by our code.
+
+## New
+
+### 4. The news arrives late
+
+- **In one sentence:** each side's map shows only what its messengers have already brought, so Rome still celebrates while the battle is lost.
+- **Why:** the viewer knows more than Rome does. The game [Radio Commander](https://store.steampowered.com/app/871530/Radio_Commander/) builds its whole tension on this.
+- **Reuse:** dated events, routes, the map over time. One fact already gives a delay: the news of Trasimene was three days old in Rome (`centenius-news-three-days`).
+- **Effort:** M. **Risk:** medium. **Unproven:** for how many events a source gives the day the news came.
+
+### 5. Solve the pass yourself
+
+- **In one sentence:** the viewer gets the clues of Polybius one by one, and passes go dark on the map until one or two are left.
+- **Why:** a riddle that people have argued over for centuries, solved like a case in the game [Return of the Obra Dinn](https://en.wikipedia.org/wiki/Return_of_the_Obra_Dinn).
+- **Reuse:** the facts on the Alps, the reckoned routes. **Effort:** M. **Risk:** medium: the clues do not settle it, and the film must stand by that.
+- **Unproven:** whether the other passes can be reckoned as fairly as Col Clapier.
+
+### 6. Bet before you know
+
+- **In one sentence:** before an answer the film asks for a guess, leaves five seconds, then shows it.
+- **Why:** in one [study with 85 students](https://www.bps.org.uk/research-digest/heres-simple-way-boost-your-learning-videos-prequestion) questions before a video helped people remember, also what was not asked. It says nothing about YouTube.
+- **Reuse:** the map explainers. The war series asks almost no questions ([narrator](../storytelling.md#the-narrator)), so it stays out there.
+- **Effort:** S. **Risk:** low. **Unproven:** whether viewers stay through the pause.
+
+### 7. Can you see Italy from up there?
+
+- **In one sentence:** Hannibal shows his men the plain of the Po from the pass; we work out from which passes it can be seen.
+- **Why:** a famous scene, tested in front of the viewer.
+- **Reuse:** the code of idea 1, heights, the facts `goldsworthy-view-uncertain` and `livy-hannibal-looks-back-at-italy`.
+- **Effort:** S. **Risk:** medium: scholars use this argument already, so read them first. **Unproven:** everything; not reckoned yet.
+
+### 8. Draw only what is expensive once
+
+- **In one sentence:** measure what one frame costs, and bake soft shadows, glow and still ground instead of drawing them again for each frame.
+- **Why the owner would care:** a 20-minute film in 4K takes about 15 hours in the cloud ([handover](../handover.md#machine)).
+- **Found:** another studio reports that [soft effects took about 85 % of its frame time](https://dev.to/rana_usman_b8d647bf22c687/the-glow-costs-more-than-the-words-cutting-cloud-video-render-time-by-51x-13l8). For the still ground there is a story already ([#432](https://github.com/ChrisKre/hannibal-studio/issues/432)); new is the measurement and the rest.
+- **Effort:** M. **Risk:** low. **Unproven:** what costs the time here.
+
+### 9. A blind test of new German voices
+
+- **In one sentence:** the same three sentences by Thorsten and by newer free voices, without names, and the owner picks by ear.
+- **Why:** the voice is in every second of every film. [Pocket TTS](https://www.kxdevelopers.com/blogs/best-open-source-text-to-speech-voice-models-2026) is reported to speak German with terms that allow earning money; it runs on our own machine.
+- **Effort:** S. **Risk:** low. **Unproven:** its German, and the licence of each voice. Services such as [Gemini TTS](https://aistudio.google.com/docs/models/gemini-3.8-flash-tts) would get our script: only with the owner's yes.
+
+### 10. One film, a second language
+
+- **In one sentence:** scenes hang on the beats of the script, so the same film could carry an English sound track.
+- **Why:** YouTube has [opened several sound tracks](https://x.com/YouTubeInsider/status/2131511276639801555) to creators with advanced features.
+- **Effort:** M. **Risk:** medium: every sentence needs checking again, and words in the picture stay German. **Touches a decision:** the videos are in German.
+- **Unproven:** whether an English voice fits into the German lengths.
+
+### 11. The boredom button
+
+- **In one sentence:** a private page plays a rough cut, and a few friends press a key whenever they are bored; the result is a curve over the beats.
+- **Why the owner would care:** the first reaction of real people, before a film is finished. Tools that [predict viewers with AI](https://www.itechguides.com/ai-virality-scores-for-youtube/) are no substitute.
+- **Reuse:** the episode pages. **Effort:** S. **Risk:** low. **Unproven:** whether five people are enough to see anything.
+
+### 12. Point and say it
+
+- **In one sentence:** in the editor the owner holds a key, points at the picture and says what is wrong; it becomes a note with place, second and words.
+- **Reuse:** the editor's notes to the agent. **Effort:** M. **Risk:** medium: it needs German speech recognition on his own PC. **Unproven:** whether that is good enough with ancient names.
+
+### 13. The sea drawn by its ships
+
+- **In one sentence:** an empty black page; from 1750 on, day by day, only the positions in old ships' logs appear, until winds and continents show.
+- **Data:** [CLIWOC](https://historicalclimatology.com/cliwoc.html), logs of European ships of about 1750 to 1850. **Why:** the map draws itself, and behind each dot stood a person with a sextant.
+- **Effort:** M. **Risk:** medium: such maps exist as pictures, and the logs are [a chance selection](https://dmoul.github.io/age-of-sailing/notes.html). **Unproven:** the licence of the data.
+
+### 14. Are you driving on a Roman road?
+
+- **In one sentence:** lay the Roman roads over today's, and find the stretches where German drivers still follow them.
+- **Data:** Itiner-e (CC BY 4.0) and OpenStreetMap (ODbL). **Why:** the film ends at the viewer's own way to work.
+- **Effort:** M. **Risk:** medium: only 1,040 of its 14,769 pieces are marked certain, and near is not the same as on top. **Unproven:** how much is left after that filter.
+
+### 15. Germany in train minutes
+
+- **In one sentence:** idea 2 for today: the country shrinks along the fast lines, and some towns drift out to sea.
+- **Data:** the timetable of all of Germany (DELFI, page not read yet). **Effort:** M. **Risk:** low. **Unproven:** terms of the data, and whether it says more than people already feel.
+
+### 16. Can that be true?
+
+- **In one sentence:** a series of short films, each testing one famous claim of an ancient writer against ground, distance and numbers.
+- **Why:** a question in the title, an answer in five minutes, and we can lose: "we do not know" is allowed. First cases: the hidden army at Trasimene (1), the view of Italy (7), how long the column of Caesar's 368,000 Helvetii would be.
+- **Reuse:** facts, terrain, block look, checks: all of it. **Effort:** L, one film S to M. **Risk:** medium. **Unproven:** whether ten good cases exist; three are named.
+
+### 17. The drowned land
+
+- **In one sentence:** the North Sea runs dry, people live there, and it fills again: from Doggerland to the lost town of Rungholt.
+- **Why:** a country nobody has seen, off the German coast. **Reuse:** the terrain engine, peoples on the move, night and fog.
+- **Data:** seabed heights and [submerged landscapes of EMODnet](https://emodnet.ec.europa.eu/en/submerged-landscapes-european-seas). **Effort:** L. **Risk:** medium: the ground itself rose and sank, so lowering today's sea is wrong. **Unproven:** the licence (the page names none), and a reconstruction we may use. Television has told Doggerland; the new part would be the moving map.
+
+## Dropped
+
+None yet. What the owner drops stays here with his reason, so that it does not come back.
