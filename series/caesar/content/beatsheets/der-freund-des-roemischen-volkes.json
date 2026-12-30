@@ -3,6 +3,11 @@
   "version": 1,
   "date": "2026-12-30",
   "language": "de",
+  "approved": {
+    "version": 1,
+    "script": "der-freund-des-roemischen-volkes-a",
+    "at": "2026-12-30"
+  },
   "covers": "Die ganze Folge 2 in zehn Blöcken, etwa 20 Minuten (Schätzung je Block: 0,5 / 2,5 / 2,25 / 3,5 / 3 / 2,75 / 1,75 / 2,25 / 1 / 0,75). Drei Wendepunkte bekommen die meiste Zeit: die Rede in Vesontio, das Gespräch auf dem Hügel und der Befehl des jungen Crassus.",
   "archetype": "duel",
   "why": "Zwei Männer streiten um dasselbe Land, und beide sind Sieger: Caesar über die Helvetier, Ariovist über die Gallier. Beide führen ein Heer, das nicht einfach kämpft, wenn sie es wollen: Caesars Männer fürchten die Germanen, und Ariovists Männer sollen nach dem Spruch ihrer Frauen vor dem Neumond nicht kämpfen. Caesar bringt sein Heer mit einer Rede in Bewegung, und als er vom Neumond hört, greift er an.",

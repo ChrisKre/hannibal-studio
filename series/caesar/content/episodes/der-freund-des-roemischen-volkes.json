@@ -1,26 +1,376 @@
 {
   "number": 2,
   "title": "Der Freund des römischen Volkes",
-  "status": "outline",
+  "status": "draft",
+  "script": "der-freund-des-roemischen-volkes-a",
   "span": {
     "from": "58",
     "to": "58"
   },
   "question": "Wie führt man ein Heer, das nicht kämpfen will?",
-  "events": [],
+  "events": [
+    "gauls-come-to-caesar",
+    "ariovistus-named-friend",
+    "messages-to-ariovistus",
+    "caesar-takes-vesontio-first",
+    "panic-in-the-camp",
+    "march-to-ariovistus",
+    "talk-with-ariovistus",
+    "two-camps-on-the-grain-road",
+    "battle-with-ariovistus",
+    "first-winter-in-gaul"
+  ],
   "threads": [
     "die-zehnte"
   ],
   "sets_up": [
     {
       "thread": "die-zehnte",
-      "events": []
+      "events": [
+        "panic-in-the-camp"
+      ]
     }
   ],
   "pays_off": [],
-  "gaps": [
-    "No facts yet. Main passages: Gallic War 1.30 to 1.54; Plutarch, Caesar 19",
-    "Where the battle against Ariovistus was fought is argued about: a fact is needed before any map"
+  "parts": [
+    {
+      "id": "das-testament",
+      "title": "Das Testament",
+      "minutes": 0.5,
+      "tells": "Ein Heer, das eben erst die Helvetier besiegt hat, versiegelt seine Testamente. Gallier und Händler haben von den Germanen erzählt. Einige warnen Caesar: Die Soldaten werden ihm nicht gehorchen.",
+      "events": [],
+      "questions": [
+        {
+          "ask": "Warum fürchtet sich ein siegreiches Heer?",
+          "facts": [
+            "panic-at-vesontio",
+            "helvetii-surrender",
+            "excuses-at-vesontio"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vorspann",
+      "title": "Vorspann",
+      "minutes": 0.25,
+      "tells": "Titelkarte der Reihe und der Folge",
+      "events": [],
+      "questions": []
+    },
+    {
+      "id": "der-koenig",
+      "title": "Der König",
+      "minutes": 2.5,
+      "tells": "Gallische Anführer bitten Caesar heimlich um Hilfe. Die Sequaner haben Germanen gegen Bezahlung geholt, und deren König Ariovist ist geblieben. Caesar sieht eine Gefahr für Rom. Aber dieser König ist ein Freund Roms, seit Caesars eigenem Konsulat.",
+      "events": [
+        "gauls-come-to-caesar",
+        "ariovistus-named-friend"
+      ],
+      "questions": [
+        {
+          "ask": "Wer ist Ariovist, und warum fürchten ihn alle?",
+          "facts": [
+            "gauls-warn-of-ariovistus",
+            "germans-called-in-for-pay",
+            "sequani-dare-not-speak",
+            "aedui-called-brothers",
+            "caesar-fears-the-germans-in-italy",
+            "ariovistus-friend-under-caesar",
+            "ariovistus-will-not-come"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "die-antwort",
+      "title": "Die Antwort",
+      "minutes": 2.25,
+      "tells": "Ariovist kommt nicht, und er beruft sich auf das Recht des Siegers. Bei Cassius Dio sucht Caesar nur einen Vorwand. Die Sueben stehen am Rhein. Caesar gewinnt das Rennen um Vesontio.",
+      "events": [
+        "messages-to-ariovistus",
+        "caesar-takes-vesontio-first"
+      ],
+      "questions": [
+        {
+          "ask": "Wer will diesen Krieg?",
+          "facts": [
+            "ariovistus-will-not-come",
+            "caesars-demands-to-ariovistus",
+            "ariovistus-right-of-the-victor",
+            "caesar-fears-the-germans-in-italy",
+            "dio-caesar-wanted-a-pretext",
+            "new-germans-at-the-rhine",
+            "caesar-takes-vesontio",
+            "panic-at-vesontio"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "die-rede",
+      "title": "Die Rede",
+      "minutes": 3.5,
+      "tells": "Die Angst beginnt bei den Offizieren. Bei Dio fragen die Soldaten auch, ob das überhaupt ihr Krieg ist. Caesar nimmt ihnen Ausrede für Ausrede und will notfalls mit der Zehnten Legion allein gehen. Alle folgen ihm, auf einem Umweg durch offenes Land.",
+      "events": [
+        "panic-in-the-camp",
+        "march-to-ariovistus"
+      ],
+      "questions": [
+        {
+          "ask": "Wie bringt Caesar sein Heer dazu, ihm zu folgen?",
+          "facts": [
+            "panic-at-vesontio",
+            "excuses-at-vesontio",
+            "dio-a-war-for-his-ambition",
+            "caesar-scolds-the-centurions",
+            "caesar-will-go-with-the-tenth",
+            "other-legions-ask-pardon",
+            "plutarch-caesar-sends-the-cowards-home",
+            "detour-through-open-country",
+            "goldsworthy-detour-a-concession",
+            "landmark-ariovistus-near-belfort"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "der-huegel",
+      "title": "Der Hügel",
+      "minutes": 3,
+      "tells": "Zwei Männer zu Pferd auf einem Erdhügel. Ariovist nennt Gallien seine Provinz und sagt, mit Caesars Tod täte er vielen Vornehmen in Rom einen Gefallen. Steine fliegen. Zwei Tage später legt er Caesars Gesandte in Ketten.",
+      "events": [
+        "talk-with-ariovistus"
+      ],
+      "questions": [
+        {
+          "ask": "Warum scheitert das Gespräch?",
+          "facts": [
+            "tenth-legion-on-horseback",
+            "caesar-and-ariovistus-on-the-mound",
+            "ariovistus-calls-it-his-gaul",
+            "landmark-ariovistus-arguments-justified",
+            "ariovistus-and-caesars-enemies-in-rome",
+            "caesar-lets-no-spear-fly-back",
+            "envoys-in-chains"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "das-getreide",
+      "title": "Das Getreide",
+      "minutes": 2.75,
+      "tells": "Ariovist stellt sich auf Caesars Getreideweg, nimmt aber fünf Tage lang keine Schlacht an. Caesar baut unter Angriffen ein zweites Lager. Dann greift Ariovist das kleine Lager an, bis zum Abend.",
+      "events": [
+        "two-camps-on-the-grain-road"
+      ],
+      "questions": [
+        {
+          "ask": "Warum nimmt Ariovist die Schlacht nicht an?",
+          "facts": [
+            "ariovistus-cuts-off-the-grain",
+            "five-days-caesar-offers-battle",
+            "german-riders-with-runners",
+            "small-camp-built-under-attack",
+            "attack-on-the-small-camp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "der-neumond",
+      "title": "Der Neumond",
+      "minutes": 1.75,
+      "tells": "Die Frauen der Germanen haben das Los befragt: kein Sieg vor dem Neumond. Also greift Caesar jetzt an. Bei ihm müssen die Germanen heraus, bei Dio kommt Ariovist von selbst.",
+      "events": [
+        "battle-with-ariovistus"
+      ],
+      "questions": [
+        {
+          "ask": "Muss Ariovist kämpfen, oder will er es?",
+          "facts": [
+            "women-say-wait-for-the-new-moon",
+            "landmark-new-moon-of-september-58",
+            "panic-at-vesontio",
+            "plutarch-caesar-will-not-wait-for-the-moon",
+            "auxiliaries-for-show",
+            "germans-forced-out-of-their-camp",
+            "dio-ariovistus-forgets-the-women"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "die-schlacht",
+      "title": "Die Schlacht",
+      "minutes": 2.25,
+      "tells": "Für die Speere bleibt kein Platz. Rechts siegt Caesar, links geben die Römer fast nach. Der junge Publius Crassus schickt die dritte Linie, und die Germanen fliehen.",
+      "events": [
+        "battle-with-ariovistus"
+      ],
+      "questions": [
+        {
+          "ask": "Wer entscheidet die Schlacht?",
+          "facts": [
+            "battle-against-ariovistus",
+            "no-time-for-the-javelins",
+            "javelins-pin-the-shields"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "der-rhein",
+      "title": "Der Rhein",
+      "minutes": 1,
+      "tells": "Ariovist entkommt in einem Kahn, seine Familie nicht. Caesar findet Procillus, über den dreimal das Los geworfen wurde.",
+      "events": [
+        "battle-with-ariovistus"
+      ],
+      "questions": [
+        {
+          "ask": "Was wird aus Ariovist und aus Procillus?",
+          "facts": [
+            "ariovistus-escapes-in-a-boat",
+            "procillus-and-the-three-lots",
+            "plutarch-80000-dead-germans",
+            "suebi-turn-back",
+            "new-germans-at-the-rhine"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "das-winterlager",
+      "title": "Das Winterlager",
+      "minutes": 0.75,
+      "tells": "Die Sueben kehren um. Das römische Heer bleibt im Land der Sequaner. Offen bleibt, ob es Roms Krieg war oder Caesars. Im Winter verbünden sich die Belger.",
+      "events": [
+        "first-winter-in-gaul"
+      ],
+      "questions": [
+        {
+          "ask": "War es Roms Krieg oder Caesars?",
+          "facts": [
+            "suebi-turn-back",
+            "winter-among-the-sequani",
+            "gauls-warn-of-ariovistus",
+            "dio-a-war-for-his-ambition",
+            "caesar-fears-the-germans-in-italy",
+            "belgae-band-together"
+          ]
+        }
+      ]
+    }
   ],
-  "note": "Season 1, Gallien. Turning point: panic at Vesontio; Caesar says he will march with the Tenth alone if he must. Main battle or decision: battle against Ariovistus. Shape, a first idea: duel. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet."
+  "gaps": [
+    "Where the battle was fought is argued about (Alsace or near Belfort); the script says \"vermutlich\". A place has to be chosen before any map",
+    "How far the Germans fled to the Rhine: 50 Roman miles in the Latin text used here, but editions differ; the script names no distance",
+    "That Publius Crassus is a son of the Crassus who stood surety for Caesar in episode 1: no fact yet, so the script does not say it"
+  ],
+  "seen": {
+    "script": [
+      "aedui-called-brothers",
+      "ariovistus-and-caesars-enemies-in-rome",
+      "ariovistus-calls-it-his-gaul",
+      "ariovistus-cuts-off-the-grain",
+      "ariovistus-escapes-in-a-boat",
+      "ariovistus-friend-under-caesar",
+      "ariovistus-right-of-the-victor",
+      "ariovistus-will-not-come",
+      "attack-on-the-small-camp",
+      "auxiliaries-for-show",
+      "battle-against-ariovistus",
+      "caesar-and-ariovistus-on-the-mound",
+      "caesar-fears-the-germans-in-italy",
+      "caesar-lets-no-spear-fly-back",
+      "caesar-scolds-the-centurions",
+      "caesar-takes-vesontio",
+      "caesar-will-go-with-the-tenth",
+      "caesars-demands-to-ariovistus",
+      "detour-through-open-country",
+      "dio-a-war-for-his-ambition",
+      "dio-ariovistus-forgets-the-women",
+      "dio-caesar-wanted-a-pretext",
+      "envoys-in-chains",
+      "excuses-at-vesontio",
+      "five-days-caesar-offers-battle",
+      "gauls-warn-of-ariovistus",
+      "german-riders-with-runners",
+      "germans-called-in-for-pay",
+      "germans-forced-out-of-their-camp",
+      "goldsworthy-detour-a-concession",
+      "landmark-ariovistus-arguments-justified",
+      "landmark-ariovistus-near-belfort",
+      "landmark-new-moon-of-september-58",
+      "landmark-winter-camp-near-vesontio",
+      "meeting-day-at-the-rhone",
+      "new-germans-at-the-rhine",
+      "no-time-for-the-javelins",
+      "other-legions-ask-pardon",
+      "panic-at-vesontio",
+      "plutarch-80000-dead-germans",
+      "plutarch-caesar-sends-the-cowards-home",
+      "plutarch-caesar-will-not-wait-for-the-moon",
+      "procillus-and-the-three-lots",
+      "sequani-dare-not-speak",
+      "small-camp-built-under-attack",
+      "suebi-turn-back",
+      "tenth-legion-on-horseback",
+      "winter-among-the-sequani",
+      "women-say-wait-for-the-new-moon"
+    ],
+    "outline": [
+      "aedui-called-brothers",
+      "ariovistus-and-caesars-enemies-in-rome",
+      "ariovistus-calls-it-his-gaul",
+      "ariovistus-cuts-off-the-grain",
+      "ariovistus-escapes-in-a-boat",
+      "ariovistus-friend-under-caesar",
+      "ariovistus-right-of-the-victor",
+      "ariovistus-will-not-come",
+      "attack-on-the-small-camp",
+      "auxiliaries-for-show",
+      "battle-against-ariovistus",
+      "caesar-and-ariovistus-on-the-mound",
+      "caesar-fears-the-germans-in-italy",
+      "caesar-lets-no-spear-fly-back",
+      "caesar-scolds-the-centurions",
+      "caesar-takes-vesontio",
+      "caesar-will-go-with-the-tenth",
+      "caesars-demands-to-ariovistus",
+      "detour-through-open-country",
+      "dio-a-war-for-his-ambition",
+      "dio-ariovistus-forgets-the-women",
+      "dio-caesar-wanted-a-pretext",
+      "envoys-in-chains",
+      "excuses-at-vesontio",
+      "five-days-caesar-offers-battle",
+      "gauls-warn-of-ariovistus",
+      "german-riders-with-runners",
+      "germans-called-in-for-pay",
+      "germans-forced-out-of-their-camp",
+      "goldsworthy-detour-a-concession",
+      "landmark-ariovistus-arguments-justified",
+      "landmark-ariovistus-near-belfort",
+      "landmark-new-moon-of-september-58",
+      "landmark-winter-camp-near-vesontio",
+      "meeting-day-at-the-rhone",
+      "new-germans-at-the-rhine",
+      "no-time-for-the-javelins",
+      "other-legions-ask-pardon",
+      "panic-at-vesontio",
+      "plutarch-80000-dead-germans",
+      "plutarch-caesar-sends-the-cowards-home",
+      "plutarch-caesar-will-not-wait-for-the-moon",
+      "procillus-and-the-three-lots",
+      "sequani-dare-not-speak",
+      "small-camp-built-under-attack",
+      "suebi-turn-back",
+      "tenth-legion-on-horseback",
+      "winter-among-the-sequani",
+      "women-say-wait-for-the-new-moon"
+    ]
+  }
 }
