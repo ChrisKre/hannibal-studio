@@ -1,0 +1,48 @@
+{
+  "title": "Ariovistus cuts off the grain, and Caesar builds a second camp",
+  "facts": [
+    "envoys-in-chains",
+    "ariovistus-cuts-off-the-grain",
+    "german-riders-with-runners",
+    "five-days-caesar-offers-battle",
+    "small-camp-built-under-attack",
+    "attack-on-the-small-camp"
+  ],
+  "who": [
+    "caesar",
+    "ariovistus"
+  ],
+  "where": {
+    "place": "ariovistus-battlefield",
+    "sure": "guessed"
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "ariovistus-cuts-off-the-grain",
+        "five-days-caesar-offers-battle"
+      ]
+    },
+    {
+      "who": "ariovistus",
+      "from": [
+        "envoys-in-chains",
+        "ariovistus-cuts-off-the-grain"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "58-08",
+      "to": "58-09",
+      "sure": "guessed"
+    },
+    "from": [
+      "landmark-new-moon-of-september-58"
+    ]
+  },
+  "after": [
+    "talk-with-ariovistus"
+  ]
+}

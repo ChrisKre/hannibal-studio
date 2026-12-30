@@ -1,0 +1,19 @@
+{
+  "claim": "In Caesar’s own account Ariovistus told him that by killing him he would please many nobles and leading men in Rome, and that he knew this from their own messengers; but if Caesar went away and left him Gaul, he would reward him richly and fight any war he wanted for him",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-44",
+      "words": "Quod si eum interfecerit, multis sese nobilibus principibusque populi Romani gratum esse facturum (id se ab ipsis per eorum nuntios compertum habere)"
+    },
+    {
+      "source": "caesar-gallic-latin-1-44",
+      "words": "Quod si decessisset et liberam possessionem Galliae sibi tradidisset, magno se illum praemio remuneraturum et quaecumque bella geri vellet sine ullo eius labore et periculo confecturum"
+    }
+  ],
+  "status": "compared",
+  "hook": "The enemy says who in Rome would like to see Caesar dead",
+  "compared": {
+    "hash": "de2778d80f43f3c2e0f27b2e002b6d4ff48a92e71a96718ed962d198408c8a90"
+  }
+}

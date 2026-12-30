@@ -1,0 +1,19 @@
+{
+  "claim": "On the day of the battle Caesar placed all his auxiliaries in front of the smaller camp in sight of the enemy, for show, because he had fewer legionaries than the enemy had men; he himself went with the army in three lines right up to the German camp",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-51",
+      "words": "alarios omnes in conspectu hostium pro castris minoribus constituit, quod minus multitudine militum legionariorum pro hostium numero valebat, ut ad speciem alariis uteretur"
+    },
+    {
+      "source": "caesar-gallic-latin-1-51",
+      "words": "ipse triplici instructa acie usque ad castra hostium accessit"
+    }
+  ],
+  "status": "compared",
+  "hook": "He lets the enemy count men who are there for show",
+  "compared": {
+    "hash": "4c546edff03ce8a87554988e754581e77221f11a05ea8221b1a193126f160bde"
+  }
+}

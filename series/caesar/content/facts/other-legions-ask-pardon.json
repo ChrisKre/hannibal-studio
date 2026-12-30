@@ -1,0 +1,23 @@
+{
+  "claim": "After the speech, Caesar writes, the Tenth Legion was the first to thank him, through its tribunes; then the other legions had their tribunes and senior centurions make their excuses: they had never doubted nor been afraid",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-41",
+      "words": "princepsque X. legio per tribunos militum ei gratias egit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-41",
+      "words": "reliquae legiones cum tribunis militum et primorum ordinum centurionibus egerunt uti Caesari satis facerent"
+    },
+    {
+      "source": "caesar-gallic-latin-1-41",
+      "words": "se neque umquam dubitasse neque timuisse"
+    }
+  ],
+  "status": "compared",
+  "hook": "Suddenly nobody was ever afraid",
+  "compared": {
+    "hash": "a1e1da51cf0e8eeab6609be379a514e9fe57a4763b486910ee2931eeac439a63"
+  }
+}

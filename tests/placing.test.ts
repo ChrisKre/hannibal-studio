@@ -9,11 +9,11 @@ import { join } from "node:path";
 import { test } from "node:test";
 import { packFile, packGround, readGround, unpackGround } from "../src/map/ground-pack.ts";
 import { type Footing, MAP_FAR } from "../src/scene/block-ground.ts";
-import { marching } from "../src/scene/blocks.ts";
+import { marching, planAt } from "../src/scene/blocks.ts";
 import type { DrawnGround } from "../src/scene/ground-check.ts";
 import { settled, standing } from "../src/scene/host.ts";
 import { type Group, momentOf, type Pair, resolve, type SceneFile, type Script } from "../src/scene/model.ts";
-import { roomAt } from "../src/scene/placing.ts";
+import { roomAt, sameBank } from "../src/scene/placing.ts";
 import { faultsAt, flatFooting, movedProblems, placementProblems, standFaults, standProblems } from "../src/scene/stand-check.ts";
 import { readWorld } from "../src/check/world.ts";
 import { forward } from "../src/map/projection.ts";
@@ -34,6 +34,8 @@ const men = (s: ReturnType<typeof scene>, on: Footing, id = "h", t = 2) => {
   const m = momentOf(s, t);
   return marching(s, s.file.groups.find((g) => g.id === id)!, m.marks.find((k) => k.group === id)!, t, 1280 * m.view.mpu, on).filter((q) => !q.pack);
 };
+
+type Shown = ReturnType<typeof men>;
 
 test("Placing: an army whose place slipped into the sea stands on the land beside it, all of it, not farther than a camp is wide", () => {
   for (const order of ["column", "loose", "closed"] as const) {
@@ -61,6 +63,63 @@ test("Placing: on tight land men stand closer, then each stands for more soldier
   const none = movedProblems(scene(1000, [army("h", [0, 0])]), ground(() => -5000));
   assert.match(none.problems.join(), /^group h: no room for the army at 0\.0 s within the width of its camp/);
   assert.match(known(none.problems[0]!)!, /kein Platz für das Heer/);
+});
+
+/** A river from north to south at x = 0, its bed 1,500 m to each side; on a wide picture it is a mere thread. */
+const banks = (bed = 1500): Footing => ({ ...ground(() => MAP_FAR), river: (x, _y, wide) => (wide > 460000 ? Infinity : Math.abs(x) - bed) });
+
+test("Placing: a camp beside a river keeps out of it and on the bank of its place, whatever its order", () => {
+  for (const order of ["column", "loose", "closed"] as const)
+    for (const side of [-1, 1]) {
+      const s = scene(205, [army("h", [side * 4000, 0], { orders: [{ at: "a", order }] })]);
+      const before = men(s, ground(() => MAP_FAR));
+      assert.ok(before.some((q) => q.x * side < 1500), `${order}: without the rule some would stand in it`);
+      const list = men(scene(205, [army("h", [side * 4000, 0], { orders: [{ at: "a", order }] })]), banks());
+      assert.equal(list.length, 92);
+      assert.deepEqual(list.filter((q) => q.x * side < 1500), [], order);
+    }
+  // Seen from far away a camp covers whole valleys: there a river is no border.
+  assert.ok(men(scene(1000, [army("h", [4000, 0])]), banks()).some((q) => q.x < 0));
+});
+
+test("Placing: after a short move towards a river the camp stands beside its place as it was, and on the slow way its men look where they go", () => {
+  // From the north to the river's bank, slowly, in sixteen seconds.
+  const s = scene(205, [army("h", [-10500, 12000], { keys: [{ at: "a", line: [[-10500, 12000], [-10500, 12000]], alpha: 1 }, { at: "a +1", until: "a +17", line: [[-7000, 1000], [-7000, 1000]] }], men: [{ at: "a", unknown: true, assume: "test" }] } as unknown as Partial<Group>)]);
+  const [before, way, next, after] = [0.1, 9, 9.5, 19.9].map((t) => men(s, banks(), "h", t)) as [Shown, Shown, Shown, Shown];
+  assert.deepEqual(after.filter((q) => q.x > -1500), []);
+  const from = (l: Shown) => l.map((q) => [Math.round((q.x - l[0]!.x) / 100), Math.round((q.y - l[0]!.y) / 100)]);
+  assert.deepEqual(from(after), from(before), "the same camp, moved as a whole");
+  way.forEach((q, i) => {
+    const goes = Math.atan2(q.y - next[i]!.y, next[i]!.x - q.x);
+    const off = (Math.abs(Math.atan2(Math.sin(q.h - goes), Math.cos(q.h - goes))) * 180) / Math.PI;
+    assert.ok(off < 12, `man ${q.id} looks ${Math.round(off)} degrees beside his way`);
+  });
+});
+
+test("Placing: men in a river or on its other bank are refused, but not on the march or where the scene says why", () => {
+  const at = (more: Partial<Group> = {}) => {
+    const s = scene(205, [army("h", [4000, 0], more)]);
+    const m = momentOf(s, 2);
+    // The men as an older rule placed them, looked at with the river there.
+    return { s, found: faultsAt(s, { drawn: drawn(() => false), on: banks() }, 2, m, planAt(s, ground(() => MAP_FAR), 2, undefined, m)) };
+  };
+  const { s, found } = at();
+  assert.deepEqual(found.map((f) => f.what), ["river"]);
+  const [said] = standProblems(s, found.map((f) => ({ ...f, from: 0, to: 4 })));
+  assert.match(said!, /^group h: up to \d+ of \d+ stand in a river or on its other bank at/);
+  assert.match(known(said!)!, /im Fluss oder auf dem anderen Ufer/);
+  assert.deepEqual(at({ stands: [{ from: "a", to: "a.end", in: "river", why: "half of them are over" }] }).found, []);
+});
+
+test("Placing: the river of a stage is as wide for the men as it is drawn, and none on a wide picture", () => {
+  const files = readGround(join(import.meta.dirname, ".."), "campaign")!;
+  const on = flatFooting(files);
+  // The Rhône between its two bends, and land 12 km west of it.
+  assert.ok(on.river!(54000, 315000, 205000) <= 0);
+  assert.ok(on.river!(42000, 325000, 205000) > 3000);
+  assert.equal(on.river!(54000, 315000, 1000000), Infinity);
+  assert.equal(sameBank(on, 205000, [42000, 325000], [75000, 325000]), false);
+  assert.equal(sameBank(on, 205000, [42000, 325000], [30000, 325000]), true);
 });
 
 test("Placing: nobody camps in high mountains, on a city or in another army, unless the scene says so with its reason", () => {

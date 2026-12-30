@@ -1,25 +1,25 @@
 /**
  * Nobody stands where nobody can stand (#631, decided 29 Dec 2026): what a scene draws is looked at man by man, block by block
  * and boat by boat, not only the middle of each unit (that is ground-check.ts). Refused is who stands in the water and is not
- * carried, camps in high mountains, stands on a city, or stands in another unit without fighting it; and an army for which the
+ * carried, stands in a river or on both its banks, camps in high mountains, stands on a city, or stands in another unit without fighting it; and an army for which the
  * one placing rule (placing.ts) finds no room. What a scene wants all the same it says itself, with its reason: `afloat` for the
  * water, `stands` for the rest. The ground comes from the stage as it is built or from its small map in git, with the same
  * answer: heights are left out of it, but for what is high mountain.
  */
 import { helped } from "./army-hand.ts";
 import { readGround, type StageGround } from "../map/ground-pack.ts";
-import { raised, between, cellAt, CLOSE, type Footing, HIGH, MAP_CELL, shoreOf } from "./block-ground.ts";
+import { raised, between, cellAt, CLOSE, drawnRivers, type Footing, HIGH, MAP_CELL, riverOf, shoreOf } from "./block-ground.ts";
 import { type Block, meets, mayStand, type Plan, planAt, sizeAt, standingCities } from "./blocks.ts";
 import { drawnGround, type DrawnGround, groundFrom, groundProblems, groundSpans, waterAt } from "./ground-check.ts";
 import { type Group, type Mark, type Moment, momentOf, type Pair, type Scene, timeOf } from "./model.ts";
-import { atSea } from "./placing.ts";
+import { atSea, sameBank } from "./placing.ts";
 import { shownSpans } from "./shown.ts";
 
-export const FAULTS = ["water", "mountains", "city", "others"] as const;
+export const FAULTS = ["water", "river", "mountains", "city", "others"] as const;
 /** How often the men are looked at, seconds. */
 export const LOOK = 0.5;
 /** Seconds it may last before it is a fault: a man who steps out of a boat, who goes past a wall, who slows down on a pass. */
-const PASSING: Record<(typeof FAULTS)[number], number> = { water: 1, mountains: 3, city: 2, others: 1 };
+const PASSING: Record<(typeof FAULTS)[number], number> = { water: 1, river: 1, mountains: 3, city: 2, others: 1 };
 
 /** The ground as this check sees it. */
 export interface CheckGround {
@@ -33,7 +33,7 @@ export function flatFooting({ stage, relief, rivers, high }: StageGround): Footi
   const g = { west: stage.box.west, north: stage.box.north, w: stage.width, h: stage.height, cell: stage.box.cell };
   const at = (x: number, y: number) => between(shore, g.w, g.h, g.west, g.north, g.cell, x, y);
   const up = (x: number, y: number) => cellAt(g, high, x, y) === 1;
-  return { map, shore: at, high: up, height: (x, y) => raised(up(x, y) ? 1.2 * HIGH : 0, at(x, y), map, undefined, map ? stage.drawn : undefined) };
+  return { map, ...(map ? { river: riverOf(g, drawnRivers(stage, relief, rivers)) } : {}), shore: at, high: up, height: (x, y) => raised(up(x, y) ? 1.2 * HIGH : 0, at(x, y), map, undefined, map ? stage.drawn : undefined) };
 }
 const known = new Map<string, CheckGround>();
 /** The ground of a stage, read once. */
@@ -130,7 +130,10 @@ export function faultsAt(s: Scene, { drawn, on }: CheckGround, t: number, m: Mom
     if (!carried || only) add("water", of, "", list.filter((b) => (on.map ? on.shore(b.x, b.y) < 0 : inWater(b)) && !(only && aboard(b))), list.length);
     if (on.map) {
       const n = marks.get(of)!;
-      // On the march it crosses them.
+      // On the march it crosses rivers and mountains. Where it stands, all of it stands on the bank its place lies on.
+      const wide = 1280 * mpu;
+      const inBed = (on.river?.(n.x, n.y, wide) ?? 1) <= 0;
+      if (!moving(s, n, t) && !carried && !mayStand(s, g, "river", t)) add("river", of, "", list.filter((b) => (b.act?.go ?? 0) < 0.2 && ((on.river?.(b.x, b.y, wide) ?? 1) <= 0 || (!inBed && !sameBank(on, wide, [n.x, n.y], [b.x, b.y])))), list.length);
       if (!moving(s, n, t) && !mayStand(s, g, "mountains", t)) add("mountains", of, "", list.filter((b) => (b.act?.go ?? 0) < 0.2 && on.high?.(b.x, b.y)), list.length);
       if (!mayStand(s, g, "city", t)) for (const c of cities) add("city", of, c.id, list.filter((b) => Math.hypot(b.x - c.x, b.y - c.y) < c.reach), list.length);
     }
@@ -195,6 +198,7 @@ export function standProblems(s: Scene, faults: readonly Fault[]): string[] {
     const when = `${list.slice(0, 6).map((x) => `${x.from.toFixed(1)}–${x.to.toFixed(1)} s (${beatAt(x.from)})`).join(", ")}${list.length > 6 ? `, and ${list.length - 6} more` : ""}`;
     const many = `up to ${f.most} of ${f.of}`;
     if (f.what === "water") return `group ${f.group}: ${many} stand in the water at ${when}; first at ${f.at.join(", ")}. Say \`afloat\` with why if they are carried, or \`how\` on the crossing`;
+    if (f.what === "river") return `group ${f.group}: ${many} stand in a river or on its other bank at ${when}; first at ${f.at.join(", ")}. Move its place, or say \`stands\` with why if the army is just crossing`;
     if (f.what === "mountains") return `group ${f.group}: ${many} camp in high mountains at ${when}; first at ${f.at.join(", ")}. Say \`stands\` with why if the story has them there`;
     if (f.what === "city") return `group ${f.group}: ${many} stand on the city ${f.with} at ${when}; first at ${f.at.join(", ")}. Say \`stands\` with why if they are inside`;
     return `group ${f.group}: ${many} stand in group ${groupOf(f.with)} at ${when}; first at ${f.at.join(", ")}. Move one of them, or say \`stands\` with why`;
@@ -209,7 +213,7 @@ export function movedProblems(s: Scene, on: Footing): { problems: string[]; note
   for (const g of s.file.groups) {
     for (const q of helped(s, g.id, on, shown)) {
       const when = `at ${q.t.toFixed(1)} s`;
-      if (q.what === "none") problems.push(`group ${g.id}: no room for the army ${when} within the width of its camp: water, mountains, a city or another army is in the way. Move its place, or say \`afloat\` or \`stands\` with why`);
+      if (q.what === "none") problems.push(`group ${g.id}: no room for the army ${when} within the width of its camp: water, a river, mountains, a city or another army is in the way. Move its place, or say \`afloat\` or \`stands\` with why`);
       else notes.push(`group ${g.id}: ${q.what === "moved" ? `the men stand ${Math.round(q.km)} km beside their place` : q.what === "closer" ? "the men stand closer together" : `one man stands for ${q.per} soldiers`} ${when}, for want of room`);
     }
   }

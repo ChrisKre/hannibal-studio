@@ -1,0 +1,625 @@
+{
+  "episode": "der-freund-des-roemischen-volkes",
+  "version": 1,
+  "date": "2026-12-30",
+  "language": "de",
+  "covers": "Die ganze Folge 2 in zehn Blöcken, etwa 20 Minuten (Schätzung je Block: 0,5 / 2,5 / 2,25 / 3,5 / 3 / 2,75 / 1,75 / 2,25 / 1 / 0,75). Drei Wendepunkte bekommen die meiste Zeit: die Rede in Vesontio, das Gespräch auf dem Hügel und der Befehl des jungen Crassus.",
+  "archetype": "duel",
+  "why": "Zwei Männer streiten um dasselbe Land, und beide sind Sieger: Caesar über die Helvetier, Ariovist über die Gallier. Beide führen ein Heer, das nicht einfach kämpft, wenn sie es wollen: Caesars Männer fürchten die Germanen, und Ariovists Männer sollen nach dem Spruch ihrer Frauen vor dem Neumond nicht kämpfen. Caesar bringt sein Heer mit einer Rede in Bewegung, und als er vom Neumond hört, greift er an.",
+  "stakes": "Für die Sequaner und die Häduer ihr Land, ihre Städte und ihre Geiseln. Für Caesar ein Heer von sechs Legionen, außerhalb seiner Provinz, das ihm vielleicht nicht folgt. Für Ariovist alles, was er in Gallien erobert hat.",
+  "clock": {
+    "what": "Zuerst die Sueben: Am Rhein stehen hundert Gaue und wollen herüber, bevor Caesar bei Ariovist ist. Dann das Getreide, das Ariovist abschneidet. Zuletzt der Neumond, vor dem die Germanen nicht siegen dürfen",
+    "facts": [
+      "new-germans-at-the-rhine",
+      "ariovistus-cuts-off-the-grain",
+      "women-say-wait-for-the-new-moon"
+    ]
+  },
+  "viewer_knows": [
+    {
+      "what": "Ariovist ist ein Freund Roms, ernannt in Caesars eigenem Konsulat. Das weiß der Zuschauer aus Folge 1, und es liegt über jeder Forderung, die Caesar stellt.",
+      "facts": [
+        "ariovistus-friend-under-caesar"
+      ],
+      "until": "der-huegel"
+    },
+    {
+      "what": "ZURÜCKHALTEN bis zu den Gefangenen: warum Ariovist fünf Tage lang keine Schlacht annimmt. Bis dahin ist es ein Rätsel, für Caesar wie für den Zuschauer.",
+      "facts": [
+        "five-days-caesar-offers-battle",
+        "women-say-wait-for-the-new-moon"
+      ],
+      "until": "der-neumond"
+    },
+    {
+      "what": "ZURÜCKHALTEN bis nach der Flucht: dass Procillus lebt. Als er in Ketten gelegt wird, bleibt offen, was aus ihm wird.",
+      "facts": [
+        "envoys-in-chains",
+        "procillus-and-the-three-lots"
+      ],
+      "until": "der-rhein"
+    },
+    {
+      "what": "NICHT sagen: dass die Zehnte an der Sabis und in Britannien wieder den Ausschlag gibt. Das gehört späteren Folgen.",
+      "facts": [
+        "labienus-sends-back-the-tenth",
+        "eagle-bearer-of-the-tenth"
+      ]
+    }
+  ],
+  "arcs": [
+    "wer-erzaehlt-das"
+  ],
+  "blocks": [
+    {
+      "id": "das-testament",
+      "place": "In Vesontio, im römischen Lager",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ein Heer, das gerade die Helvetier besiegt hat, macht sein Testament. Im ganzen Lager werden sie versiegelt",
+          "facts": [
+            "panic-at-vesontio",
+            "helvetii-surrender"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Was sie so erschreckt, sind Erzählungen von Galliern und Händlern: riesige Körper, unglaublicher Mut",
+          "facts": [
+            "panic-at-vesontio"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Einige melden Caesar sogar: Wenn er den Aufbruch befiehlt, werden die Soldaten nicht gehorchen",
+        "facts": [
+          "excuses-at-vesontio"
+        ]
+      }
+    },
+    {
+      "id": "der-koenig",
+      "place": "Bei Caesar, nach dem Sieg über die Helvetier; dann das Land der Sequaner am Rhein",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Wie es dazu kam: Gallische Anführer bitten Caesar heimlich und unter Tränen um Hilfe. Für sie spricht der Häduer Diviciacus",
+          "facts": [
+            "gauls-warn-of-ariovistus"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Seine Geschichte: Die Arverner und die Sequaner haben Germanen gegen die Häduer angeworben. Fünfzehntausend kamen zuerst, jetzt sind es, so gibt Caesar ihn wieder, hundertzwanzigtausend",
+          "facts": [
+            "germans-called-in-for-pay"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Der Helfer ist geblieben: Ihr König Ariovist hat den Sequanern ein Drittel ihres Landes genommen",
+          "facts": [
+            "gauls-warn-of-ariovistus"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Das Bild dazu: Nur die Sequaner bitten nicht. Sie schauen zu Boden und schweigen, weil Ariovist ihre Städte in der Hand hat",
+          "facts": [
+            "sequani-dare-not-speak"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Caesar nimmt die Sache in die Hand. Seine Gründe, mit seinem Namen: Rom nennt die Häduer Brüder, und halten die Germanen erst ganz Gallien, dann ziehen sie weiter nach Italien, wie einst die Kimbern und Teutonen",
+          "facts": [
+            "aedui-called-brothers",
+            "caesar-fears-the-germans-in-italy"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Dieser König ist ein Freund Roms, und den Titel bekam er in dem Jahr, in dem Caesar Konsul war",
+          "facts": [
+            "ariovistus-friend-under-caesar"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "caesar-fears-the-germans-in-italy",
+          "dio-caesar-wanted-a-pretext"
+        ],
+        "how": "Hier nur Caesars Gründe, mit seinem Namen. Der Widerspruch bei Dio kommt im nächsten Block, wenn die Forderungen gestellt sind."
+      },
+      "hook": {
+        "what": "Also lädt Caesar ihn zu einem Gespräch ein, auf halbem Weg zwischen beiden",
+        "facts": [
+          "ariovistus-will-not-come"
+        ]
+      }
+    },
+    {
+      "id": "die-antwort",
+      "place": "Boten zwischen Caesar und Ariovist; der Rhein; dann der Marsch nach Vesontio",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ariovist kommt nicht: Wenn Caesar etwas von ihm will, soll Caesar zu ihm kommen. Und was hat Rom in seinem Gallien zu suchen, das er im Krieg gewonnen hat?",
+          "facts": [
+            "ariovistus-will-not-come"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Caesar stellt Forderungen: keine Germanen mehr über den Rhein, die Geiseln der Häduer zurück, kein Krieg gegen sie",
+          "facts": [
+            "caesars-demands-to-ariovistus"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Ariovist beruft sich auf das Recht des Siegers, so wie Rom es selbst tut. Und er droht: Seine Männer hatten vierzehn Jahre lang kein Dach über dem Kopf",
+          "facts": [
+            "ariovistus-right-of-the-victor"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Wer will hier den Krieg? Caesar schreibt von der Gefahr für Rom. Bei Cassius Dio sind die Forderungen dazu da, ihn wütend zu machen, damit Caesar einen Vorwand hat",
+          "facts": [
+            "dio-caesar-wanted-a-pretext",
+            "caesar-fears-the-germans-in-italy"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Zur gleichen Zeit wie die Antwort kommen zwei Hilferufe: Die Haruden plündern bei den Häduern, und am Rhein stehen hundert Gaue der Sueben und wollen herüber",
+          "facts": [
+            "new-germans-at-the-rhine"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Caesar eilt los, bevor sie sich mit Ariovist vereinigen. Dann das Wettrennen um Vesontio, die größte Stadt der Sequaner, in einer Schleife des Doubs. Er marschiert Tag und Nacht und ist zuerst da",
+          "facts": [
+            "new-germans-at-the-rhine",
+            "caesar-takes-vesontio"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "caesar-fears-the-germans-in-italy",
+          "dio-caesar-wanted-a-pretext"
+        ],
+        "how": "Als offene Frage mit zwei Antworten, mitten im Wortwechsel: Bei Caesar treibt ihn die Gefahr, bei Dio sucht er den Vorwand. Nicht entschieden. In Vesontio sagen die eigenen Männer dann etwas Ähnliches wie Dio, und am Ende der Folge steht die Frage noch einmal da."
+      },
+      "hook": {
+        "what": "Die Stadt ist gewonnen. Doch in den wenigen Tagen Pause fangen die Männer an, Fragen zu stellen",
+        "facts": [
+          "panic-at-vesontio"
+        ]
+      }
+    },
+    {
+      "id": "die-rede",
+      "place": "In Vesontio, im Lager und im Kriegsrat",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Zurück im Lager der Testamente. Jetzt erfährt man, bei wem es anfing, jedenfalls schreibt es Caesar so: bei den Offizieren, die ihm aus Freundschaft aus Rom gefolgt sind",
+          "facts": [
+            "panic-at-vesontio"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die einen bitten um Urlaub, die anderen bleiben aus Scham und weinen im Zelt. Wer nicht feige wirken will, fürchtet nur die engen Wege, die Wälder, das fehlende Getreide",
+          "facts": [
+            "excuses-at-vesontio"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Bei Dio geht es nicht nur um Angst: Dieser Krieg sei nicht beschlossen, er gehe sie nichts an, er diene allein Caesars Ehrgeiz. In Caesars Buch bleibt davon nur, dass sie nicht zu fragen haben, wohin es geht und wozu",
+          "facts": [
+            "dio-a-war-for-his-ambition",
+            "caesar-scolds-the-centurions"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Was auf dem Spiel steht: Folgen sie ihm nicht, dann steht Caesar vor den Augen der Gallier, die er schützen will, ohne Heer da",
+          "facts": [
+            "excuses-at-vesontio"
+          ],
+          "without_fact": "guess"
+        },
+        {
+          "link": "therefore",
+          "what": "Er ruft die Zenturionen aller Ränge zusammen und schimpft. Dann nimmt er ihnen Ausrede für Ausrede: Marius hat die Kimbern und Teutonen geschlagen, das Getreide ist seine Sorge",
+          "facts": [
+            "caesar-scolds-the-centurions"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "DER WENDEPUNKT: Schon in der nächsten Nacht bricht er auf. Und wenn niemand folgt, dann geht er allein mit der Zehnten Legion",
+          "facts": [
+            "caesar-will-go-with-the-tenth"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Zehnte dankt ihm als erste. Da wollen die anderen Legionen nie Angst gehabt haben",
+          "facts": [
+            "other-legions-ask-pardon"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Bei Plutarch ist er härter: Wer so weich ist, soll nach Hause gehen",
+          "facts": [
+            "plutarch-caesar-sends-the-cowards-home"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Vor Tagesanbruch marschieren alle sechs Legionen, aber auf einem Umweg von mehr als fünfzig Meilen, durch offenes Land. Ganz unrecht hatten seine Männer mit den engen Wegen wohl nicht. Am siebten Tag melden Späher Ariovist, vierundzwanzig Meilen entfernt",
+        "facts": [
+          "detour-through-open-country",
+          "goldsworthy-detour-a-concession",
+          "small-camp-built-under-attack",
+          "ariovistus-cuts-off-the-grain"
+        ]
+      }
+    },
+    {
+      "id": "der-huegel",
+      "place": "Auf einem Erdhügel in einer weiten Ebene, etwa gleich weit von beiden Lagern",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Jetzt will Ariovist reden, aber nur, wenn beide allein mit Reitern kommen",
+          "facts": [
+            "tenth-legion-on-horseback"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Caesars Reiter sind Gallier, und denen vertraut er sein Leben nicht an",
+          "facts": [
+            "tenth-legion-on-horseback"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er setzt Männer der Zehnten auf ihre Pferde. Einer scherzt: Als Leibwache wollte er uns, jetzt macht er uns zu Rittern",
+          "facts": [
+            "tenth-legion-on-horseback"
+          ]
+        },
+        {
+          "link": "then",
+          "what": "Zwei Männer zu Pferd, jeder mit zehn Begleitern. Caesar wiederholt seine Forderungen und erinnert Ariovist daran, wem er seinen Titel verdankt",
+          "facts": [
+            "caesar-and-ariovistus-on-the-mound",
+            "caesars-demands-to-ariovistus",
+            "ariovistus-friend-under-caesar"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Ariovists Seite, ernst genommen: Dies ist seine Provinz, so wie die andere Roms Provinz ist, und nie zuvor hat ein römisches Heer die seine verlassen. Nach den Regeln der Zeit hatte er wohl gute Gründe",
+          "facts": [
+            "ariovistus-calls-it-his-gaul",
+            "landmark-ariovistus-arguments-justified"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "DER WENDEPUNKT: Ariovist sagt, wenn er Caesar tötet, tut er vielen vornehmen Männern in Rom einen Gefallen. Er wisse es von ihnen selbst. Und dann ein Angebot: Geh, lass mir Gallien, und ich führe jeden Krieg für dich",
+          "facts": [
+            "ariovistus-and-caesars-enemies-in-rome"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Unten kommen Ariovists Reiter näher und werfen Steine und Speere",
+          "facts": [
+            "caesar-and-ariovistus-on-the-mound",
+            "caesar-lets-no-spear-fly-back"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Caesar bricht ab und verbietet jeden Wurf zurück. Niemand soll sagen können, er habe sein Wort gebrochen, schreibt er",
+          "facts": [
+            "caesar-lets-no-spear-fly-back"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Ariovist will noch einmal reden. Caesar schickt ihm den jungen Procillus, der Gallisch spricht, und Metius, einen Gastfreund des Königs. Ariovist lässt beide als Spione in Ketten legen",
+        "facts": [
+          "envoys-in-chains"
+        ]
+      }
+    },
+    {
+      "id": "das-getreide",
+      "place": "Zwischen den Lagern, vermutlich im Elsass oder bei Belfort",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ariovists Plan: Er zieht mit seinem Heer an Caesars Lager vorbei und lagert zwei Meilen dahinter, auf dem Weg, auf dem das Getreide kommt",
+          "facts": [
+            "ariovistus-cuts-off-the-grain"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Caesar braucht jetzt die Schlacht. Fünf Tage hintereinander stellt er sein Heer vor dem Lager auf",
+          "facts": [
+            "five-days-caesar-offers-battle"
+          ],
+          "without_fact": "guess"
+        },
+        {
+          "link": "but",
+          "what": "Ariovist bleibt im Lager. Nur seine Reiter kämpfen, jeden Tag, und neben jedem Pferd läuft ein Mann zu Fuß, die Hand in der Mähne",
+          "facts": [
+            "five-days-caesar-offers-battle",
+            "german-riders-with-runners"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Caesars Plan: ein zweites, kleines Lager jenseits der Germanen, damit der Weg wieder frei wird",
+          "facts": [
+            "small-camp-built-under-attack",
+            "ariovistus-cuts-off-the-grain"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Sechzehntausend Mann und alle Reiter sollen den Bau verhindern",
+          "facts": [
+            "small-camp-built-under-attack"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Zwei Linien halten sie ab, die dritte gräbt. Das Lager steht",
+          "facts": [
+            "small-camp-built-under-attack"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Am nächsten Tag bietet Caesar wieder die Schlacht an, wieder vergeblich. Kaum sind die Legionen mittags zurück, greift Ariovist das kleine Lager an, bis zum Abend",
+          "facts": [
+            "attack-on-the-small-camp"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Er kann also kämpfen. Warum nimmt er dann die Schlacht nicht an?",
+        "facts": [
+          "five-days-caesar-offers-battle",
+          "attack-on-the-small-camp"
+        ]
+      }
+    },
+    {
+      "id": "der-neumond",
+      "place": "Im römischen Lager; am nächsten Tag vor dem Lager der Germanen",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Gefangene geben die Antwort: Die Frauen der Germanen haben die Lose befragt. Vor dem Neumond dürfen sie nicht siegen",
+          "facts": [
+            "women-say-wait-for-the-new-moon"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Caesars Plan, wie Plutarch ihn erklärt: angreifen, solange ihnen der Mut fehlt, und nicht auf ihren Augenblick warten",
+          "facts": [
+            "plutarch-caesar-will-not-wait-for-the-moon"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Am nächsten Tag stellt er die Hilfstruppen gut sichtbar vor das kleine Lager, damit sein Heer größer aussieht, und führt die Legionen in drei Linien bis an das Lager der Germanen",
+          "facts": [
+            "auxiliaries-for-show"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Ariovists Aufstellung: Jetzt müssen sie heraus, schreibt Caesar. Stamm neben Stamm, sieben Völker, und ringsum die Wagen, damit niemand auf Flucht hofft",
+          "facts": [
+            "germans-forced-out-of-their-camp"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Bei Dio zwingt ihn niemand: Nach dem Erfolg vom Vortag gibt Ariovist nicht mehr viel auf die Frauen und kommt von selbst",
+          "facts": [
+            "dio-ariovistus-forgets-the-women"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "germans-forced-out-of-their-camp",
+          "dio-ariovistus-forgets-the-women"
+        ],
+        "how": "Zwei Erklärungen für denselben Schritt aus dem Lager, je ein Satz: Bei Caesar muss Ariovist kämpfen, bei Dio will er es. Danach geht es ohne Urteil in die Schlacht."
+      },
+      "hook": {
+        "what": "Auf den Wagen stehen die Frauen und flehen die Männer an, sie nicht in die Sklaverei der Römer zu geben",
+        "facts": [
+          "germans-forced-out-of-their-camp"
+        ]
+      }
+    },
+    {
+      "id": "die-schlacht",
+      "place": "Vor dem Lager der Germanen, wohl im September",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Caesar beginnt auf dem rechten Flügel, wo der Feind ihm am schwächsten scheint",
+          "facts": [
+            "battle-against-ariovistus"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Beide Seiten rennen so schnell los, dass für die Speere kein Platz mehr ist. Die Waffe, die bei den Helvetiern die Reihe zerbrach, fällt zu Boden",
+          "facts": [
+            "no-time-for-the-javelins",
+            "javelins-pin-the-shields"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Schwerter gegen eine Wand aus Schilden. Einige Römer springen hinauf, reißen die Schilde weg und stechen von oben",
+          "facts": [
+            "no-time-for-the-javelins"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Der rechte Flügel: Vor Caesar bricht die linke Seite der Germanen",
+          "facts": [
+            "battle-against-ariovistus"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Der linke Flügel: Dort drücken die Germanen mit ihrer Menge die Römer hart. Caesar kämpft am anderen Ende",
+          "facts": [
+            "battle-against-ariovistus"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "DER WENDEPUNKT: Nicht Caesar rettet die Schlacht. Der junge Publius Crassus, der die Reiter führt, sieht es und schickt die dritte Linie. So steht es in Caesars eigenem Buch",
+          "facts": [
+            "battle-against-ariovistus"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Linie hält, und das ganze Heer der Germanen flieht",
+          "facts": [
+            "battle-against-ariovistus"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Sie laufen bis an den Rhein",
+        "facts": [
+          "battle-against-ariovistus"
+        ]
+      }
+    },
+    {
+      "id": "der-rhein",
+      "place": "Auf der Flucht und am Ufer des Rheins",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ariovist findet einen kleinen Kahn und entkommt",
+          "facts": [
+            "ariovistus-escapes-in-a-boat"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Seine beiden Frauen sterben auf der Flucht, von den zwei Töchtern eine. Die andere wird gefangen",
+          "facts": [
+            "ariovistus-escapes-in-a-boat"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Caesar trifft bei der Verfolgung selbst auf Procillus, in drei Ketten. Dreimal haben sie über ihm das Los geworfen, ob er gleich verbrannt wird. Das freut ihn, schreibt er, so sehr wie der Sieg",
+          "facts": [
+            "procillus-and-the-three-lots"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Wie viele tot sind, sagt er diesmal nicht. Plutarch hat von achtzigtausend gehört",
+          "facts": [
+            "plutarch-80000-dead-germans"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Und drüben am Rhein stehen noch die Sueben",
+        "facts": [
+          "new-germans-at-the-rhine"
+        ]
+      }
+    },
+    {
+      "id": "das-winterlager",
+      "place": "Am Rhein, dann im Land der Sequaner",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Auf die Nachricht von der Schlacht kehren die Sueben um",
+          "facts": [
+            "suebi-turn-back"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Zwei Kriege in einem Sommer. Ariovist ist über den Rhein geflohen, und die Sueben ziehen ab",
+          "facts": [
+            "winter-among-the-sequani",
+            "suebi-turn-back",
+            "ariovistus-escapes-in-a-boat"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Das Heer geht nicht zurück in die Provinz. Es überwintert unter Labienus bei den Sequanern, auf dem Land, um das es ging",
+          "facts": [
+            "winter-among-the-sequani",
+            "gauls-warn-of-ariovistus"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Frage aus Vesontio bleibt: War es Roms Krieg oder Caesars?",
+          "facts": [
+            "dio-a-war-for-his-ambition",
+            "caesar-fears-the-germans-in-italy",
+            "dio-caesar-wanted-a-pretext"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "caesar-fears-the-germans-in-italy",
+          "dio-caesar-wanted-a-pretext"
+        ],
+        "how": "Die Frage aus „Die Antwort“ kommt in einem Satz zurück, ohne Urteil."
+      },
+      "hook": {
+        "what": "Im Norden schließen sich die Belger zusammen. Sie fürchten, dass dieses Heer als Nächstes zu ihnen kommt",
+        "facts": [
+          "belgae-band-together"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "claim": "Caesar demanded that Ariovistus bring no more people over the Rhine into Gaul, give back the hostages of the Aedui and make no war on the Aedui or their allies; otherwise, he said, he would not overlook the wrongs done to the Aedui",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-35",
+      "words": "ne quam multitudinem hominum amplius trans Rhenum in Galliam traduceret"
+    },
+    {
+      "source": "caesar-gallic-latin-1-35",
+      "words": "obsides quos haberet ab Haeduis redderet"
+    },
+    {
+      "source": "caesar-gallic-latin-1-35",
+      "words": "neve his sociisque eorum bellum inferret"
+    },
+    {
+      "source": "caesar-gallic-latin-1-35",
+      "words": "se Haeduorum iniurias non neglecturum"
+    }
+  ],
+  "status": "compared",
+  "hook": "Three demands, and a threat behind them",
+  "compared": {
+    "hash": "6f11df57f92c784e3a231b9db0360cc56b5276591b876736ad82e4b2f766c264"
+  }
+}

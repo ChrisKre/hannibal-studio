@@ -1,0 +1,23 @@
+{
+  "claim": "During the pursuit Caesar himself came upon Procillus, whom his guards were dragging along in three chains, and writes that this gave him no less joy than the victory; Procillus told him that the lots had been cast over him three times, whether he should be burned at once or kept for later, and that the lots had saved him",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-53",
+      "words": "cum a custodibus in fuga trinis catenis vinctus traheretur, in ipsum Caesarem hostes equitatu insequentem incidit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-53",
+      "words": "Quae quidem res Caesari non minorem quam ipsa victoria voluptatem attulit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-53",
+      "words": "ter sortibus consultum dicebat, utrum igni statim necaretur an in aliud tempus reservaretur: sortium beneficio se esse incolumem"
+    }
+  ],
+  "status": "compared",
+  "hook": "Three times the lots decide whether he burns",
+  "compared": {
+    "hash": "71cf3aa8f18b7f853008d56c0164407dc360f0ba7a06c5b49b7ef7bbbfa40a7b"
+  }
+}

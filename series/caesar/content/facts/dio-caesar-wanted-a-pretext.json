@@ -1,0 +1,26 @@
+{
+  "claim": "Cassius Dio says that Caesar, for the glory of a war and the power it would bring, cared nothing that Ariovistus had been enrolled among Rome’s friends and allies in his own consulship, except that he wanted the other to give him the pretext; he made his demands not to frighten him but to enrage him and so to gain a great and fair-seeming pretext for war",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "dio-greek-38-34",
+      "words": "πρὸς δὲ δὴ τὴν ἐκ τοῦ πολέμου δόξαν καὶ τὴν ἀπʼ αὐτῆς ἰσχὺν οὐδὲν τούτων ἐφρόντισε"
+    },
+    {
+      "source": "dio-greek-38-34",
+      "words": "ὑπʼ αὐτοῦ τοῦ Καίσαρος ὑπατεύοντος ἐσεγέγραπτο"
+    },
+    {
+      "source": "dio-greek-38-34",
+      "words": "οὐχ ὅτι καὶ καταπλήξειν αὐτόν, ἀλλʼ ὅτι ἐξοργιεῖν κἀκ τούτου πρόφασιν τοῦ πολέμου καὶ μεγάλην καὶ εὐπρεπῆ λήψεσθαι ἤλπισεν"
+    }
+  ],
+  "status": "compared",
+  "hook": "In Dio the demands are meant to enrage",
+  "disputed_by": [
+    "caesar-fears-the-germans-in-italy"
+  ],
+  "compared": {
+    "hash": "a115c3b72bdd156a9a01e409f5ae5eab19ec7ddeca867d85902d0f6e74a617aa"
+  }
+}

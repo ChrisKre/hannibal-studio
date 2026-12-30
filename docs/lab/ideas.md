@@ -28,7 +28,8 @@
 | 16 | [Can that be true?](#16-can-that-be-true) | New series | L | Medium | New, needs 1 |
 | 17 | [The drowned land](#17-the-drowned-land) | New series | L | Medium | New |
 | 18 | [Troops worked out man by man](#18-troops-worked-out-man-by-man) | Animation | M to L | Medium | **Picked** 30 Dec 2026, issue #835; other weapons and horse are explored further |
-| 19 | [Horse, arrows, spears, elephants](#19-horse-arrows-spears-elephants) | Animation | M to L | Medium | **Tested** 30 Dec 2026, waits for the owner |
+| 19 | [Hannibal as an animated figure](#19-hannibal-as-an-animated-figure) | Animation | M | High | **Dropped** 30 Dec 2026 |
+| 20 | [Horse, arrows, spears, elephants](#20-horse-arrows-spears-elephants) | Animation | M to L | Medium | **Tested** 30 Dec 2026, waits for the owner |
 
 ## Tested
 
@@ -91,7 +92,7 @@
 - **Touches a decision:** "Where the unit stands and how many blocks fall stays" ([battles](../decisions.md#battles)) would come from the order, no longer from the squares. The repairs of [#800](https://github.com/ChrisKre/hannibal-studio/issues/800) are the quick gain and come first.
 - **Effort:** a guess: M for fights of foot, M for columns, more for each other kind of troops. **Risk:** medium. **Licence:** our own code; heights Terrain Tiles, free with credits.
 
-### 19. Horse, arrows, spears, elephants
+### 20. Horse, arrows, spears, elephants
 
 ![Horse against a line that holds and one that opens](evidence/arms.jpg)
 
@@ -139,7 +140,7 @@
 - **In one sentence:** Hannibal shows his men the plain of the Po from the pass; we work out from which passes it can be seen.
 - **Why:** a famous scene, tested in front of the viewer.
 - **Reuse:** the code of idea 1, heights, the facts `goldsworthy-view-uncertain` and `livy-hannibal-looks-back-at-italy`.
-- **Effort:** S. **Risk:** medium: scholars use this argument already, so read them first. **Unproven:** everything; not reckoned yet.
+- **Effort:** S. **Risk:** medium: scholars use this argument already, so read them first. **First reckoning** (one quick look at 30 m, not checked again): in clear air the plain, more than 25 km away, can be seen from standing height at points 160 to 380 m from the saddle of the Col Clapier. Hoyos says no pass an army could use has such a view (fact `hoyos-no-pass-shows-the-plain`). The other passes are not reckoned.
 
 ### 8. Draw only what is expensive once
 
@@ -219,3 +220,17 @@ Dropped by the owner on 30 December 2026, after the clip. No reason given.
 - **Unproven:** whether it is good to listen to. An agent made it and measured it, and cannot hear it. 266 of the 384 events have no place yet and only tick.
 - **Effort:** S. **Risk:** high: it may be a toy. **Licence:** every tone is made by our code.
 
+### 19. Hannibal as an animated figure
+
+Dropped by the owner on 30 December 2026, after the films: "This animation is not good. I think we won't follow this approach." He had asked how close scripts and data come to Disney or a real anime (issue [#817](https://github.com/ChrisKre/hannibal-studio/issues/817)). This says nothing about the [adventure scenes](../features/adventure-scenes/README.md), which are made another way.
+
+![First try, a 3D figure](evidence/animation-anime.jpg)
+![Second try, drawn line by line](evidence/animation-drawn.jpg)
+
+- **In one sentence:** figures drawn and moved by code alone, without a picture tool, a video model or a bought model.
+- **What was made:** a 3D figure with ink lines (the owner: "awful"), a close shot of a face drawn line by line, and a sculpted head that sneezes, in the manner of a feature film.
+- **What the test showed:** code manages a face from the front, light, weather and hair in the wind. It does not manage walking, fighting, hands or turning; every new angle or person is hours of work.
+- **The owner's doubts, never answered:** do the characters stay the same, is it a style break, and would such a scene add something to the whole video?
+- **For the next prototype:** first show what it adds to a real scene of a film, and judge it at full size beside the target.
+- **Not tried:** Google's video model; the account had no credit. **Cost:** nothing was spent.
+- **The code** is deleted; it stands in git at commit `7ea0fd29`, under `scratch/lab/animation/`.
