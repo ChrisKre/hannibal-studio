@@ -253,12 +253,13 @@
     },
     {
       "id": "winter-rat",
-      "text": "Scipio antwortet, dass er selbst diesen Frieden sehr gern hätte. Leider sei sein Kriegsrat dagegen. Damit sind die Verhandlungen für Scipio beendet, und niemand soll ihm vorwerfen können, er habe einen Waffenstillstand gebrochen. Ob das nach den Regeln seiner Zeit genügt hat, ist fraglich. Die Männer in den Hütten ahnen jedenfalls nichts.",
+      "text": "Scipio antwortet, dass er selbst diesen Frieden sehr gern hätte. Leider sei sein Kriegsrat dagegen. Das ist beinahe schon eine Lüge, dabei klagt man doch in Rom so gern über die Wortbrüche der Karthager. Damit sind die Verhandlungen für Scipio beendet, und niemand soll ihm vorwerfen können, er habe einen Waffenstillstand gebrochen. Ob das nach den Regeln seiner Zeit genügt hat, ist fraglich. Die Männer in den Hütten ahnen jedenfalls nichts.",
       "see": "The letter: one hand offers, the other takes back; in the camps the evening fires are lit as always",
       "facts": [
         "scipio-ends-the-talks-with-a-trick",
         "goldsworthy-deception-legally-doubtful",
-        "numidians-think-the-fire-an-accident"
+        "numidians-think-the-fire-an-accident",
+        "lazenby-scipios-barefaced-lie"
       ]
     },
     {

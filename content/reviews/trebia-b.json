@@ -1,6 +1,6 @@
 {
   "script": "trebia-b",
-  "hash": "6252710f4155c329bcd9c54bb05606f46d6208c4c22e12f713bc17186260bd58",
+  "hash": "ccf16e530907e47575ebf8542ccdc0622d8806b8270bb44c803424de40de180e",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -254,28 +254,35 @@
       "n": 1,
       "text": "Doch auch Sempronius hat gute Gründe.",
       "verdict": "supported",
-      "reason": "Goldsworthy p176"
+      "reason": "Goldsworthy p176 calls the Roman willingness to seek a battle entirely reasonable"
     },
     {
       "beat": "rat-gruende",
       "n": 2,
       "text": "Er hat mehr Soldaten als Hannibal, und er verteidigt das eigene Land, also sieht es nach Schwäche aus, wenn er der Schlacht ausweicht.",
       "verdict": "supported",
-      "reason": "Goldsworthy p176, p179"
+      "reason": "Goldsworthy p176 gives the numerical superiority, the defence of their own territory and refusing battle as an admission of weakness"
     },
     {
       "beat": "rat-gruende",
       "n": 3,
       "text": "Beide Heere könnten auch kaum den ganzen Winter so weit im Norden zusammenbleiben.",
       "verdict": "supported",
-      "reason": "Goldsworthy p176"
+      "reason": "Goldsworthy p176 says it would be difficult to keep both consular armies concentrated in such an advanced position through the winter, where \"beide Heere\" is read as the two consular armies and \"so weit im Norden\" as the advanced position in Cisalpine Gaul (Hoyos c7.4)"
     },
     {
       "beat": "rat-gruende",
       "n": 4,
       "text": "Und ein Sieg würde Hannibal seine neuen Verbündeten viel schneller nehmen als ein ruhiger Winter.",
       "verdict": "supported",
-      "reason": "Goldsworthy p176"
+      "reason": "Goldsworthy p176 says a decisive defeat would make his new allies defect far more quickly than a winter of inactivity"
+    },
+    {
+      "beat": "rat-gruende",
+      "n": 5,
+      "text": "Vermutlich wollen außer Scipio ohnehin alle Römer diese eine große Schlacht.",
+      "verdict": "supported",
+      "reason": "Hoyos c7.4 says that whether or not Scipio had doubts all other Romans were looking for a grand victorious battle, and \"vermutlich\" is more cautious than the source"
     },
     {
       "beat": "rat-ruhm",
@@ -933,21 +940,28 @@
       "n": 1,
       "text": "Von den siebenunddreißig Elefanten, mit denen Hannibal an der Rhone stand, lebt jetzt nur noch ein einziger.",
       "verdict": "supported",
-      "reason": "Polybius 3.42 [11], 3.74, 3.79, Livy 22.2 [10]"
+      "reason": "Polybius 3.42 [11] gives thirty-seven at the Rhone, and Polybius 3.74 and 3.79 and Livy 22.2 [10] leave a single survivor"
     },
     {
       "beat": "ende-elefanten",
       "n": 2,
       "text": "Bei Polybius sind die anderen nach der Schlacht erfroren, während Livius sieben von ihnen erst in einem Sturm auf dem Apennin sterben lässt.",
       "verdict": "supported",
-      "reason": "Polybius 3.74, Livy 21.58 [3], [11], 'erfroren' read as death from the winter weather"
+      "reason": "Polybius 3.74 has all but one die from the rain, snow and cold after the battle, and Livy 21.58 [11] has seven survivors of the Trebia die in the Apennine storm"
     },
     {
       "beat": "ende-elefanten",
       "n": 3,
       "text": "Dieser Sturm ist aber vielleicht erst später erfunden worden.",
       "verdict": "supported",
-      "reason": "Hoyos 2015 c7.5: seems a later invention, said with 'vielleicht'"
+      "reason": "Hoyos c7.5 says the attempted Apennine crossing in storm and snow seems a later invention, and \"vielleicht\" keeps it a guess"
+    },
+    {
+      "beat": "ende-elefanten",
+      "n": 4,
+      "text": "In nur zwei von Hannibals großen Schlachten haben überhaupt Elefanten gekämpft, hier an der Trebia und später bei Zama.",
+      "verdict": "supported",
+      "reason": "Lazenby p58 calls the Trebia the only major battle apart from Zama in which Hannibal used elephants"
     },
     {
       "beat": "ende-wege",

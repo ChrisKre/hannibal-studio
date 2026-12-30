@@ -43,12 +43,13 @@
     },
     {
       "id": "amt-kassen",
-      "text": "Nach ein paar Jahren fehlt das Geld für Rom. Die mächtigen Männer der Stadt schlagen vor, eine Steuer von allen Bürgern zu erheben. Da lässt sich Hannibal in eines der höchsten Ämter wählen, und er bestellt als Erstes den Beamten zu sich, der die Kasse verwaltet. Der Mann kommt nicht.",
+      "text": "Schon im Jahr 199 ist ein Viertel des Silbers für Rom mit schlechtem Metall vermischt, und die verlegenen Gesandten müssen sich dort Geld leihen. Ein paar Jahre später fehlt das Geld erneut. Die mächtigen Männer der Stadt schlagen vor, eine Steuer von allen Bürgern zu erheben. Da lässt sich Hannibal in eines der höchsten Ämter wählen, und er bestellt als Erstes den Beamten zu sich, der die Kasse verwaltet. Der Mann kommt nicht.",
       "see": "A treasury with empty shelves; a crier in the street, people stop and count coins in their hands; an office, an empty chair, a messenger shrugs",
       "facts": [
         "livy-hannibal-breaks-the-judges",
         "livy-hannibal-finds-the-stolen-money",
-        "hoyos-hannibal-in-office-in-196"
+        "hoyos-hannibal-in-office-in-196",
+        "hoyos-bad-silver-in-199"
       ]
     },
     {
@@ -77,12 +78,13 @@
     },
     {
       "id": "amt-rechnung",
-      "text": "Er behält recht, denn nur fünf Jahre später kann Karthago den Römern anbieten, die gesamte restliche Summe auf einmal zu bezahlen, achttausend Talente. Daran hat er wohl seinen Anteil, doch da lebt er schon nicht mehr hier.",
+      "text": "Er behält recht, denn nur fünf Jahre später kann Karthago den Römern anbieten, die gesamte restliche Summe auf einmal zu bezahlen, achttausend Talente. Rom lehnt ab, denn solange Karthago jedes Jahr zahlt, sieht jeder, wer den Krieg gewonnen hat. An dem vielen Geld hat Hannibal wohl seinen Anteil, doch da lebt er schon nicht mehr hier.",
       "see": "The harbour busy again with round merchant ships; sacks of silver on a scale; a house on the hill with its shutters closed",
       "facts": [
         "hoyos-carthage-offers-to-pay-at-once",
         "livy-hannibal-finds-the-stolen-money",
-        "hoyos-hannibal-in-office-in-196"
+        "hoyos-hannibal-in-office-in-196",
+        "hoyos-rome-refuses-the-whole-sum"
       ]
     },
     {
@@ -301,11 +303,12 @@
     },
     {
       "id": "osten-side",
-      "text": "Schließlich gibt man dem größten Feldherrn seiner Zeit eine Flotte. Vor Side trifft er auf die Schiffe von Rhodos, deren Mannschaften auf dem Meer geübter sind. Hannibal bedrängt ihren Anführer hart, doch auf dem anderen Flügel verlieren die Leute des Königs, die Sieger eilen herbei, und er muss fliehen.",
+      "text": "Schließlich gibt man dem größten Feldherrn seiner Zeit eine Flotte. Vor Side trifft er auf die Schiffe von Rhodos. Seine eigenen sind größer, aber die Mannschaften aus Rhodos sind auf dem Meer geübter. Hannibal bedrängt ihren Anführer hart, doch auf dem anderen Flügel verlieren die Leute des Königs, die Sieger eilen herbei, und er muss fliehen.",
       "see": "A bright bay; two lines of galleys; on the seaward side one ship is almost surrounded; then sails swing round from the shore side and he turns away",
       "facts": [
         "livy-hannibal-loses-at-sea",
-        "hoyos-lead-in-the-gold-jars"
+        "hoyos-lead-in-the-gold-jars",
+        "walbank-hannibal-had-more-ships-at-side"
       ]
     },
     {
@@ -328,6 +331,14 @@
       "says_disputed": true
     },
     {
+      "id": "osten-schrift",
+      "text": "Einmal kämpft Hannibal sogar mit der Feder. Er schreibt auf, was ein römischer Konsul in Asien getan hat, wahrscheinlich um die Leute von Rhodos gegen Rom aufzubringen.",
+      "see": "A lamp, a scroll, Hannibal's hand writing; the scroll is rolled up and goes on board a small ship that sails for Rhodes",
+      "facts": [
+        "walbank-hannibal-writes-against-a-consul"
+      ]
+    },
+    {
       "id": "osten-schlangen",
       "text": "Sein letzter Gastgeber ist Prusias, der König von Bithynien. Der führt einen kleinen Krieg gegen König Eumenes von Pergamon und lässt Hannibal noch einmal eine Flotte führen. Diesmal gewinnt er, denn er lässt Tonkrüge auf die feindlichen Decks schleudern, und als sie zerbrechen, kriechen Giftschlangen heraus.",
       "see": "Clay pots arc through the air and burst on planks; laughter on the enemy ship; then something moves between the shards and men climb the rails",
@@ -337,12 +348,13 @@
     },
     {
       "id": "ende-gesandter",
-      "text": "Im Winter kommt ein römischer Gesandter an den Hof des Prusias, und er heißt Flamininus. Vielleicht wirft er dem König vor, dass er den schlimmsten Feind Roms bei sich wohnen lässt. Vielleicht hat Prusias auch von selbst die Idee, wie er den Römern einen Gefallen tun kann, das lässt Livius offen.",
+      "text": "Im Winter kommt ein römischer Gesandter an den Hof des Prusias, und er heißt Flamininus. Vielleicht wirft er dem König vor, dass er den schlimmsten Feind Roms bei sich wohnen lässt. Vielleicht hat Prusias auch von selbst die Idee, wie er den Römern einen Gefallen tun kann, das lässt Livius offen. Bei zwei anderen Schriftstellern ist der Gesandte wegen etwas anderem gekommen und betreibt Hannibals Tod auf eigene Faust.",
       "see": "A hall in the north, snow in the doorway; a Roman warms his hands; a king smiles too much; between them on the table a name nobody says",
       "facts": [
         "livy-whose-idea-was-hannibals-death",
         "hoyos-hannibal-dies-at-sixty-four",
-        "livy-hannibals-last-words"
+        "livy-hannibals-last-words",
+        "walbank-flamininus-on-his-own-account"
       ],
       "says_disputed": true
     },
@@ -373,13 +385,24 @@
       ]
     },
     {
+      "id": "ende-buch",
+      "text": "Auch Scipio lässt man zu Hause nicht in Ruhe. Im Senat verlangt jemand eine Abrechnung über das Geld, das König Antiochos gezahlt hat. Scipio lässt seinen Bruder das Rechnungsbuch holen und zerreißt es vor aller Augen. Nach dreitausend Talenten fragt ihr, sagt er, aber nicht danach, durch wen fünfzehntausend in eure Schatzkammer gekommen sind.",
+      "see": "The Senate in Rome; Scipio, grey now, holds a long scroll in both hands and tears it across; the pieces fall on the floor between the benches",
+      "facts": [
+        "polybius-scipio-tears-up-the-accounts",
+        "walbank-what-the-scipio-accounts-were-about"
+      ]
+    },
+    {
       "id": "ende-scipio",
-      "text": "Auch Scipio ist nicht zu Hause gestorben. Weil man ihn in Rom angeklagt hatte, war er fortgegangen, und er wollte nicht einmal dort begraben werden. Manche schreiben, er sei im selben Jahr gestorben wie Hannibal. Livius widerspricht, doch vielleicht lagen zwischen den beiden wirklich nur ein paar Monate.",
+      "text": "Man klagt ihn auch vor dem Volk an. Es gehört sich nicht für euch, antwortet er, Vorwürfe gegen einen Mann zu hören, dem seine Ankläger verdanken, dass sie überhaupt reden können. Bei Polybius gehen die Leute danach einfach nach Hause, aber gewonnen hat er damit wohl nicht. Er verlässt Rom, und er will nicht einmal dort begraben werden. Manche schreiben, er sei im selben Jahr gestorben wie Hannibal. Livius widerspricht, doch vielleicht lagen zwischen den beiden wirklich nur ein paar Monate.",
       "see": "Two graves, one by the sea in Italy, one on a hill in the north; the same evening light moves from one to the other",
       "facts": [
         "livy-hannibal-and-scipio-same-year-disputed",
         "livy-hannibals-last-words",
-        "walbank-scipio-and-hannibal-died-months-apart"
+        "walbank-scipio-and-hannibal-died-months-apart",
+        "polybius-scipio-accused-before-the-people",
+        "walbank-scipio-left-rome-after-the-trial"
       ],
       "says_disputed": true
     },
@@ -390,6 +413,14 @@
       "facts": [
         "hoyos-hannibal-dies-at-sixty-four",
         "oath-at-the-altar"
+      ]
+    },
+    {
+      "id": "ende-viertel",
+      "text": "In Karthago entstand in diesen Jahren ein neues Viertel mit Läden und Wohnungen. Vielleicht konnte die Stadt es bauen, weil Hannibal ihre Kassen in Ordnung gebracht hatte. Später wurde es zerstört, aber unter römischem Schutt blieb es erhalten, und heute nennt man es das Hannibal-Viertel.",
+      "see": "The slope of the Byrsa hill: new houses and shops rise side by side; rubble pours over them; today, the same walls stand open under the sky",
+      "facts": [
+        "hoyos-hannibal-quarter"
       ]
     },
     {

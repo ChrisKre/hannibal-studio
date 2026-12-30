@@ -479,11 +479,22 @@
       "says_disputed": true
     },
     {
+      "id": "danach-soldaten",
+      "text": "Vielleicht hat an diesem Tag auch gar nicht der bessere Feldherr gewonnen, sondern das bessere Heer. Scipio hatte die besseren Soldaten und viel mehr Reiter, während ein Drittel von Hannibals Fußvolk eilig zusammengeholt war.",
+      "see": "The two armies once more as rows of blocks; Scipio's horsemen on both wings far more than Hannibal's; a third of Hannibal's foot turns pale",
+      "facts": [
+        "lazenby-zama-won-by-the-men",
+        "lazenby-army-sizes-at-zama"
+      ],
+      "says_disputed": true
+    },
+    {
       "id": "danach-vermina",
-      "text": "Zu spät kommt noch Hilfe, denn Vermina, der Sohn des Syphax, führt nach der Schlacht ein Heer aus Numidien heran. Die Römer kreisen es ein, und fünfzehntausend Mann sterben.",
+      "text": "Zu spät kommt noch Hilfe, denn Vermina, der Sohn des Syphax, führt nach der Schlacht ein Heer aus Numidien heran. Die Römer kreisen es ein, und fünfzehntausend Mann sterben. Es ist die letzte Schlacht dieses Krieges, nach dem römischen Kalender am zwölften Dezember.",
       "see": "Winter light; a column of horsemen comes over the hills too late; Roman cavalry closes in from every side",
       "facts": [
-        "livy-vermina-comes-too-late"
+        "livy-vermina-comes-too-late",
+        "lazenby-last-battle-of-the-war"
       ]
     },
     {

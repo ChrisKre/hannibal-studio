@@ -20,6 +20,7 @@
     "hannibal-advises-antiochus-in-greece",
     "hannibal-beaten-off-side",
     "hannibal-wanders",
+    "scipio-accused-in-rome",
     "hannibal-dies"
   ],
   "threads": [
@@ -48,6 +49,7 @@
       "hoyos-no-plot-with-antiochus",
       "hoyos-olive-trees-after-the-war",
       "hoyos-plan-for-italy-hopeless",
+      "hoyos-rome-refuses-the-whole-sum",
       "hoyos-snakes-in-clay-pots",
       "hoyos-the-joke-about-the-rich-army",
       "livy-aristos-notice",
@@ -69,7 +71,19 @@
       "livy-seven-ways-out",
       "livy-talks-with-villius",
       "livy-whose-idea-was-hannibals-death",
-      "livy-win-philip-hannibal-advises"
+      "livy-win-philip-hannibal-advises",
+      "polybius-nobody-betrayed-hannibal",
+      "polybius-scipio-accused-before-the-people",
+      "polybius-scipio-tears-up-the-accounts",
+      "walbank-flamininus-on-his-own-account",
+      "walbank-hannibal-had-more-ships-at-side",
+      "walbank-hannibal-writes-against-a-consul",
+      "walbank-no-zama-day-in-court",
+      "walbank-scipio-and-hannibal-died-months-apart",
+      "walbank-scipio-left-rome-after-the-trial",
+      "walbank-three-years-for-hannibals-death",
+      "walbank-what-the-scipio-accounts-were-about",
+      "walbank-why-polybius-joins-the-three-deaths"
     ],
     "script": [
       "hannibal-takes-poison",
@@ -81,6 +95,7 @@
       "hoyos-no-plot-with-antiochus",
       "hoyos-olive-trees-after-the-war",
       "hoyos-plan-for-italy-hopeless",
+      "hoyos-rome-refuses-the-whole-sum",
       "hoyos-snakes-in-clay-pots",
       "hoyos-the-joke-about-the-rich-army",
       "livy-aristos-notice",
@@ -102,7 +117,19 @@
       "livy-seven-ways-out",
       "livy-talks-with-villius",
       "livy-whose-idea-was-hannibals-death",
-      "livy-win-philip-hannibal-advises"
+      "livy-win-philip-hannibal-advises",
+      "polybius-nobody-betrayed-hannibal",
+      "polybius-scipio-accused-before-the-people",
+      "polybius-scipio-tears-up-the-accounts",
+      "walbank-flamininus-on-his-own-account",
+      "walbank-hannibal-had-more-ships-at-side",
+      "walbank-hannibal-writes-against-a-consul",
+      "walbank-no-zama-day-in-court",
+      "walbank-scipio-and-hannibal-died-months-apart",
+      "walbank-scipio-left-rome-after-the-trial",
+      "walbank-three-years-for-hannibals-death",
+      "walbank-what-the-scipio-accounts-were-about",
+      "walbank-why-polybius-joins-the-three-deaths"
     ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "script": "nach-cannae-b",
-  "hash": "512bd7e6b570df9fbfd7c1f285a658987e8bfafc831e32299f0fb5ceb5425c8e",
+  "hash": "5b6bf4643670368561ef6dd00e1007d6b51975c41de12ad69052ba69a07c7dba",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -128,28 +128,42 @@
       "n": 1,
       "text": "Es spricht aber auch vieles dagegen.",
       "verdict": "supported",
-      "reason": "Goldsworthy p215 and p216 list the counterarguments"
+      "reason": "Goldsworthy p215-216 and Lazenby p85 list several arguments against the march"
     },
     {
       "beat": "marsch-dagegen",
       "n": 2,
-      "text": "Rom hat immer noch genug Männer, um eine Mauer zu verteidigen.",
+      "text": "Rom hat immer noch genug Männer, um eine Mauer zu verteidigen, und drei Wochen Zeit, um sich darauf vorzubereiten.",
       "verdict": "supported",
-      "reason": "Goldsworthy p216, forces sufficient for fortifications"
+      "reason": "Goldsworthy p216 says the forces were strong enough to defend fortifications and Lazenby p85 gives three weeks as ample time to organize the defence (Hoyos c7.7 rates the defenders lower, but the beat presents this as the case against and sentences 5 and 6 give the other side)"
     },
     {
       "beat": "marsch-dagegen",
       "n": 3,
       "text": "Für eine lange Belagerung müsste Hannibal sein Heer an einem einzigen Ort ernähren, während römische Truppen der Stadt zu Hilfe kommen.",
       "verdict": "supported",
-      "reason": "Goldsworthy p216, supply problem and relief armies"
+      "reason": "Goldsworthy p216 says a long siege would make it difficult to feed the army and mean fighting off relief attempts by Rome's still numerous armies"
     },
     {
       "beat": "marsch-dagegen",
       "n": 4,
       "text": "Außerdem will er den Römern die Verbündeten nehmen, und viele Städte, die schon schwanken, liegen hier im Süden.",
       "verdict": "supported",
-      "reason": "Goldsworthy p216, strategy of detaching southern allies"
+      "reason": "Goldsworthy p216 gives the strategy of making the allies defect and says many communities in the south were disaffected and would soon join him"
+    },
+    {
+      "beat": "marsch-dagegen",
+      "n": 5,
+      "text": "Vielleicht hätten sich diese Schwierigkeiten trotzdem überwinden lassen.",
+      "verdict": "supported",
+      "reason": "Hoyos c7.7 says none of these supposed obstacles was insurmountable, and \"vielleicht\" marks it as a judgement"
+    },
+    {
+      "beat": "marsch-dagegen",
+      "n": 6,
+      "text": "Bald marschiert das Heer ja wieder, und einige Belagerungsmaschinen hätte man bauen können.",
+      "verdict": "supported",
+      "reason": "Hoyos c7.7 says the army was on the march again after a few days' rest and that some siege engines could have been made"
     },
     {
       "beat": "marsch-frieden",

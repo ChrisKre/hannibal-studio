@@ -439,13 +439,14 @@
     },
     {
       "id": "toga-scham",
-      "text": "In Rom löst die Nachricht Trauer, Zorn und Scham aus, weil man den Verbündeten nicht geholfen hat, und dazu eine Angst, als stünde der Feind schon vor den Toren. Den Krieg von Sagunt aus zu führen, ist nun nicht mehr möglich. Rom schickt noch einmal Gesandte, diesmal nur nach Karthago und mit einer einzigen Frage.",
+      "text": "In Rom löst die Nachricht Trauer und Zorn aus. Dazu kommt Scham, weil man den Verbündeten nicht geholfen hat, und eine Angst, als stünde der Feind schon vor den Toren. Vielleicht hatte Rom mit seinen Drohungen nur geblufft. Früher war es damit durchgekommen, aber Hannibal hat sich nicht abschrecken lassen. Den Krieg von Sagunt aus zu führen, ist nun nicht mehr möglich. Rom schickt noch einmal Gesandte, diesmal nur nach Karthago und mit einer einzigen Frage.",
       "see": "The senate house, men on their feet; on the map the dotted line from Rome to Saguntum goes out",
       "facts": [
         "livy-rome-hears-of-saguntum",
         "polybius-rome-looks-to-illyria",
         "polybius-saguntum-keeps-sending-envoys",
-        "livy-five-old-envoys"
+        "livy-five-old-envoys",
+        "lazenby-rome-was-bluffing"
       ]
     },
     {

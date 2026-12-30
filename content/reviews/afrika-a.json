@@ -1,6 +1,6 @@
 {
   "script": "afrika-a",
-  "hash": "0972d89e598404ece823e9aebb6f5ff1ba3389192f1fe2fcbf3bb7c467e08f5d",
+  "hash": "23cfd9b990762ef3ebf1a5940b3c6c2351c4c41f8b4fd13769ef6a6cb1626565",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -611,35 +611,42 @@
       "n": 1,
       "text": "Scipio antwortet, dass er selbst diesen Frieden sehr gern hätte.",
       "verdict": "supported",
-      "reason": "Polybius 14.2"
+      "reason": "Polybius 14.2 has Scipio say he was quite satisfied and anxious for the peace, and Lazenby p207 says he personally approved and was eager for it"
     },
     {
       "beat": "winter-rat",
       "n": 2,
       "text": "Leider sei sein Kriegsrat dagegen.",
       "verdict": "supported",
-      "reason": "Polybius 14.2"
+      "reason": "Polybius 14.2 says the members of his council differed from him"
     },
     {
       "beat": "winter-rat",
       "n": 3,
-      "text": "Damit sind die Verhandlungen für Scipio beendet, und niemand soll ihm vorwerfen können, er habe einen Waffenstillstand gebrochen.",
+      "text": "Das ist beinahe schon eine Lüge, dabei klagt man doch in Rom so gern über die Wortbrüche der Karthager.",
       "verdict": "supported",
-      "reason": "Polybius 14.2"
+      "reason": "Lazenby p207 calls it little short of a barefaced lie and says it puts a new complexion on Roman criticisms of Punic faith"
     },
     {
       "beat": "winter-rat",
       "n": 4,
-      "text": "Ob das nach den Regeln seiner Zeit genügt hat, ist fraglich.",
+      "text": "Damit sind die Verhandlungen für Scipio beendet, und niemand soll ihm vorwerfen können, er habe einen Waffenstillstand gebrochen.",
       "verdict": "supported",
-      "reason": "Goldsworthy p294"
+      "reason": "Polybius 14.2 says he sent the message to avoid the appearance of a breach of truce and to be free to act without blame, and Goldsworthy p294 reports the view that the two sides thereby remained at war"
     },
     {
       "beat": "winter-rat",
       "n": 5,
+      "text": "Ob das nach den Regeln seiner Zeit genügt hat, ist fraglich.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p294 says this was legally questionable by the standards of the day"
+    },
+    {
+      "beat": "winter-rat",
+      "n": 6,
       "text": "Die Männer in den Hütten ahnen jedenfalls nichts.",
       "verdict": "supported",
-      "reason": "Polybius 14.4"
+      "reason": "Polybius 14.4 says not a single Numidian suspected the true state of the case when the huts burned, and Lazenby p207 says they were far from suspecting Scipio's true intentions, so \"nichts\" holds for the planned attack although Lazenby adds that they knew the talks had broken down"
     },
     {
       "beat": "nacht-tarnung",

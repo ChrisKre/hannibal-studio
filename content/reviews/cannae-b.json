@@ -1,6 +1,6 @@
 {
   "script": "cannae-b",
-  "hash": "92ff3c0c54ffef66dd176229d3433aecff7cabd61986ee6ad5535f8a662a303a",
+  "hash": "8a9a5097d76a2def19d81353c9a9cec69b2f93186243ef00be719713bc759bc9",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -859,6 +859,34 @@
       "reason": "Polybius 3.114 and Livy 22.46"
     },
     {
+      "beat": "feld-gisgo",
+      "n": 1,
+      "text": "Auf Hannibals Seite, so wird erzählt, blickt ein Offizier namens Gisgo unruhig auf das riesige Heer der Römer.",
+      "verdict": "supported",
+      "reason": "Hoyos appendix has Gisco as an officer friend anxiously surveying the huge Roman army at Cannae, and \"so wird erzählt\" marks it as an anecdote"
+    },
+    {
+      "beat": "feld-gisgo",
+      "n": 2,
+      "text": "Eines hast du übersehen, sagt Hannibal zu ihm.",
+      "verdict": "supported",
+      "reason": "Hoyos appendix quotes \"You haven't noticed\" and c7.7 says there was one thing his friend had not noticed"
+    },
+    {
+      "beat": "feld-gisgo",
+      "n": 3,
+      "text": "So viele Männer stehen dort drüben, und kein Einziger von ihnen heißt Gisgo.",
+      "verdict": "supported",
+      "reason": "Hoyos c7.7 quotes \"Although they are so many, not one of them is named Gisco\""
+    },
+    {
+      "beat": "feld-gisgo",
+      "n": 4,
+      "text": "Da müssen alle lachen.",
+      "verdict": "supported",
+      "reason": "Hoyos c7.7 says the joke cheered everyone up, and laughing is read here as a vivid wording for that although the word itself is not in the passage"
+    },
+    {
       "beat": "fluss-beginn",
       "n": 1,
       "text": "Zuerst kämpfen die Leichtbewaffneten zwischen den Linien.",
@@ -1143,35 +1171,42 @@
       "n": 1,
       "text": "Jetzt zahlen die Römer den Preis für ihre dichte Aufstellung.",
       "verdict": "supported",
-      "reason": "Goldsworthy p205 and p211"
+      "reason": "Goldsworthy p205 names loss of flexibility as the price of the deep and close formation, and p211 shows the Romans unable to face the new threat"
     },
     {
       "beat": "falle-preis",
       "n": 2,
       "text": "Eine neue Schlachtreihe bringen sie nicht mehr zustande, also wenden sich die Männer einzeln oder in kleinen Gruppen gegen die Angreifer.",
       "verdict": "supported",
-      "reason": "Goldsworthy p211 and Polybius 3.115"
+      "reason": "Goldsworthy p211 says no one could assemble a coherent fighting line and the men turned as individuals and small groups, and Polybius 3.115 says no longer in line but singly or in maniples"
     },
     {
       "beat": "falle-preis",
       "n": 3,
-      "text": "Der Vormarsch bleibt stehen.",
+      "text": "Vermutlich trifft es hier an den Seiten gerade die Rekruten, weil die erfahrensten Soldaten in der Mitte stehen.",
       "verdict": "supported",
-      "reason": "Goldsworthy p211"
+      "reason": "Lazenby p80 puts the most seasoned troops probably in the centre and the new levies on either flank, and \"vermutlich\" keeps it a guess"
     },
     {
       "beat": "falle-preis",
       "n": 4,
-      "text": "Die Kelten und Iberer, die eben noch geflohen sind, sammeln sich und kehren in den Kampf zurück.",
+      "text": "Der Vormarsch bleibt stehen.",
       "verdict": "supported",
-      "reason": "Goldsworthy p211"
+      "reason": "Goldsworthy p211 says all forward movement in the Roman centre ceased"
     },
     {
       "beat": "falle-preis",
       "n": 5,
+      "text": "Die Kelten und Iberer, die eben noch geflohen sind, sammeln sich und kehren in den Kampf zurück.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p211 says the Gauls and Spanish who had broken began to rally and return to the fight"
+    },
+    {
+      "beat": "falle-preis",
+      "n": 6,
       "text": "Vorn, rechts und links steht nun der Feind.",
       "verdict": "supported",
-      "reason": "Goldsworthy p211 and Polybius 3.115"
+      "reason": "Goldsworthy p211 has the Africans on both sides and the rallied Gauls and Spanish returning in front, and Polybius 3.115 has the Romans caught between two lines of Libyans"
     },
     {
       "beat": "ring-varro",

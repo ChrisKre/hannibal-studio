@@ -97,7 +97,7 @@
       "id": "afrika-strassen",
       "text": "Auf dem Land fliehen die Menschen. Männer, Frauen und Kinder füllen die Straßen und treiben ihr Vieh vor sich her, als würde ganz Afrika verlassen. Karthago schließt die Tore und besetzt die Mauern. Seit fast fünfzig Jahren hat man hier kein römisches Heer mehr gesehen, nur Schiffe, die plündern und wieder verschwinden.",
       "spoken": "Auf dem Land fliehen die Menschen. Männer, Frauen und Kinder füllen die Straßen und treiben ihr Vieh vor sich her, als würde ganz Afrika verlassen. Karthago schließt die Tore und besetzt die Mauern. Seit fast fünfzig Jahren hat man hier kein römisches Heer mehr gesehen, nur Schiffe, die plündern und wieder verschwinden.",
-      "seconds": 16.469
+      "seconds": 16.481
     },
     {
       "id": "afrika-masinissa",
@@ -167,9 +167,9 @@
     },
     {
       "id": "winter-rat",
-      "text": "Scipio antwortet, dass er selbst diesen Frieden sehr gern hätte. Leider sei sein Kriegsrat dagegen. Damit sind die Verhandlungen für Scipio beendet, und niemand soll ihm vorwerfen können, er habe einen Waffenstillstand gebrochen. Ob das nach den Regeln seiner Zeit genügt hat, ist fraglich. Die Männer in den Hütten ahnen jedenfalls nichts.",
-      "spoken": "Scipio antwortet, dass er selbst diesen Frieden sehr gern hätte. Leider sei sein Kriegsrat dagegen. Damit sind die Verhandlungen für Scipio beendet, und niemand soll ihm vorwerfen können, er habe einen Waffenstillstand gebrochen. Ob das nach den Regeln seiner Zeit genügt hat, ist fraglich. Die Männer in den Hütten ahnen jedenfalls nichts.",
-      "seconds": 16.533
+      "text": "Scipio antwortet, dass er selbst diesen Frieden sehr gern hätte. Leider sei sein Kriegsrat dagegen. Das ist beinahe schon eine Lüge, dabei klagt man doch in Rom so gern über die Wortbrüche der Karthager. Damit sind die Verhandlungen für Scipio beendet, und niemand soll ihm vorwerfen können, er habe einen Waffenstillstand gebrochen. Ob das nach den Regeln seiner Zeit genügt hat, ist fraglich. Die Männer in den Hütten ahnen jedenfalls nichts.",
+      "spoken": "Scipio antwortet, dass er selbst diesen Frieden sehr gern hätte. Leider sei sein Kriegsrat dagegen. Das ist beinahe schon eine Lüge, dabei klagt man doch in Rom so gern über die Wortbrüche der Karthager. Damit sind die Verhandlungen für Scipio beendet, und niemand soll ihm vorwerfen können, er habe einen Waffenstillstand gebrochen. Ob das nach den Regeln seiner Zeit genügt hat, ist fraglich. Die Männer in den Hütten ahnen jedenfalls nichts.",
+      "seconds": 20.906
     },
     {
       "id": "nacht-tarnung",

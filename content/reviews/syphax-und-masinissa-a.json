@@ -1,6 +1,6 @@
 {
   "script": "syphax-und-masinissa-a",
-  "hash": "4b14aecda21902fdaf1755c154e2a065d73474c73a7414f03b32143766651d13",
+  "hash": "bc318996a5140b9deb25edb4935348ec7b1d4865c3d63cb28612e1b71bef0e70",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -1001,30 +1001,51 @@
     {
       "beat": "lager-becher",
       "n": 1,
-      "text": "Könige haben in dieser Zeit für den Notfall Gift bei sich.",
+      "text": "Vielleicht geht es dabei weniger um Liebe als um Politik.",
       "verdict": "supported",
-      "reason": "Livy 30.15 [4]"
+      "reason": "Hoyos 2015 c11.2 says the reality was more ruthless than the love story and gives political reasons, and the sentence is hedged with \"Vielleicht\""
     },
     {
       "beat": "lager-becher",
       "n": 2,
-      "text": "Schließlich ruft Masinissa den Diener, der es verwahrt, und lässt einen Becher mischen.",
+      "text": "Scipio will keinen Verbündeten, der in eine führende Familie Karthagos einheiratet.",
       "verdict": "supported",
-      "reason": "Livy 30.15 [4]-[5]"
+      "reason": "Hoyos 2015 c11.2 says Masinissa marrying into a leading family at Carthage was a risk Scipio would not run"
     },
     {
       "beat": "lager-becher",
       "n": 3,
-      "text": "Sophoniba soll wissen, dass er sein erstes Versprechen gern gehalten hätte, das eines Ehemanns.",
+      "text": "Und für Masinissa wäre es eine Demütigung, wenn man seine Frau nach Italien wegführt.",
       "verdict": "supported",
-      "reason": "Livy 30.15 [5]"
+      "reason": "Hoyos 2015 c11.2 calls it a grave humiliation if his wife were taken off to captivity in Italy"
     },
     {
       "beat": "lager-becher",
       "n": 4,
+      "text": "Könige haben in dieser Zeit für den Notfall Gift bei sich.",
+      "verdict": "supported",
+      "reason": "Livy 30.15 [4] says the poison was kept by royal custom (\"regio more\") against the uncertainties of fortune"
+    },
+    {
+      "beat": "lager-becher",
+      "n": 5,
+      "text": "Schließlich ruft Masinissa den Diener, der es verwahrt, und lässt einen Becher mischen.",
+      "verdict": "supported",
+      "reason": "Livy 30.15 [4] says he calls the trusted slave in whose custody the poison was and orders it taken to her mixed in a cup"
+    },
+    {
+      "beat": "lager-becher",
+      "n": 6,
+      "text": "Sophoniba soll wissen, dass er sein erstes Versprechen gern gehalten hätte, das eines Ehemanns.",
+      "verdict": "supported",
+      "reason": "Livy 30.15 [5] says he would gladly have kept the first promise, the one a husband owed his wife"
+    },
+    {
+      "beat": "lager-becher",
+      "n": 7,
       "text": "Nun hält er das zweite, denn sie wird den Römern nicht lebend in die Hände fallen.",
       "verdict": "supported",
-      "reason": "Livy 30.15 [5]"
+      "reason": "Livy 30.15 [5] says he keeps the second promise, that she shall not come alive into the power of the Romans"
     },
     {
       "beat": "lager-tod",

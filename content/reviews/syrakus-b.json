@@ -1,6 +1,6 @@
 {
   "script": "syrakus-b",
-  "hash": "6ba04e0c97f7b1b4488c9f764bb652b9987e0109b7e487153101732ecac8f353",
+  "hash": "981184549ee3a6d0230a6475bd90e82f3d0a2ee27cb977dc08553d7d30472ed8",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -1080,42 +1080,56 @@
       "n": 1,
       "text": "Nun hängt alles an der Flotte.",
       "verdict": "supported",
-      "reason": "Livy 25.27 [2], [5], [13]"
+      "reason": "Lazenby p118 calls it perhaps the supreme moment of the war, and Livy 25.27 [13] has Epicydes lose all hope when the fleet leaves"
     },
     {
       "beat": "flotte-wendet",
       "n": 2,
       "text": "Karthago schickt hundertdreißig Kriegsschiffe und siebenhundert Frachter, die stärkste Flotte, die es in diesem Krieg aussendet.",
       "verdict": "supported",
-      "reason": "Livy 25.27 [4], Hoyos c11.2"
+      "reason": "Livy 25.27 [4] gives 130 warships and 700 transports, and Hoyos c11.2 calls it the most powerful fleet Carthage sent out during the war"
     },
     {
       "beat": "flotte-wendet",
       "n": 3,
-      "text": "Marcellus hat weniger Schiffe und fährt ihr trotzdem entgegen.",
+      "text": "Zum ersten Mal in diesem Krieg ist sie größer als die römische Flotte, die ihr gegenübersteht.",
       "verdict": "supported",
-      "reason": "Livy 25.27 [9]"
+      "reason": "Lazenby p118 says that for the first time the Carthaginian fleet actually outnumbered the Roman, and Livy 25.27 [8]-[9] confirms the larger number"
     },
     {
       "beat": "flotte-wendet",
       "n": 4,
-      "text": "Mehrere Tage liegen sich beide am Kap Pachynos gegenüber und warten darauf, dass der Wind nachlässt.",
+      "text": "Siegt sie deutlich, dann ist Syrakus wahrscheinlich gerettet.",
       "verdict": "supported",
-      "reason": "Livy 25.27 [10]-[11]"
+      "reason": "Lazenby p118 says a victory at all decisive would have given every chance of raising the siege, which \"wahrscheinlich\" renders"
     },
     {
       "beat": "flotte-wendet",
       "n": 5,
-      "text": "Als die Römer endlich auf ihn zuhalten, dreht der Admiral Bomilkar ab und segelt nach Tarent.",
+      "text": "Marcellus fährt ihr trotzdem entgegen.",
       "verdict": "supported",
-      "reason": "Livy 25.27 [12]"
+      "reason": "Livy 25.27 [9]-[10] says Marcellus decided to bar his way although outnumbered, and the fleets then stand off Pachynus"
     },
     {
       "beat": "flotte-wendet",
       "n": 6,
+      "text": "Mehrere Tage liegen sich beide am Kap Pachynos gegenüber und warten darauf, dass der Wind nachlässt.",
+      "verdict": "supported",
+      "reason": "Livy 25.27 [10]-[11] has the hostile fleets stand off Pachynus waiting for calm while the east wind had raged for several days (the days are strictly said of the wind, and the length of the standoff follows from that)"
+    },
+    {
+      "beat": "flotte-wendet",
+      "n": 7,
+      "text": "Als die Römer endlich auf ihn zuhalten, dreht der Admiral Bomilkar ab und segelt nach Tarent.",
+      "verdict": "supported",
+      "reason": "Livy 25.27 [12] says that on seeing the Roman ships bear down on him Bomilcar made for the open sea, sailed past Sicily and went to Tarentum"
+    },
+    {
+      "beat": "flotte-wendet",
+      "n": 8,
       "text": "Warum er das getan hat, weiß niemand.",
       "verdict": "supported",
-      "reason": "Livy 25.27 [12]"
+      "reason": "Livy 25.27 [12] says it is uncertain what suddenly frightened him, and Lazenby p118 likewise leaves his reasons open"
     },
     {
       "beat": "ende-tor",

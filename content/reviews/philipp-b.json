@@ -1,6 +1,6 @@
 {
   "script": "philipp-b",
-  "hash": "01c1f1e88a6cc0578215d5a8d92192f7a891a807729dae78e96c3cb3bd409e46",
+  "hash": "cf6e16d7c343b6209e0a0832f61eec62dc4589f4709bf8161b1e2927ccda34cb",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -129,6 +129,34 @@
       "text": "Solange sie in Italien um ihr Leben kämpfen, ist die Gelegenheit günstig.",
       "verdict": "supported",
       "reason": "Goldsworthy p256, Rome's vulnerability"
+    },
+    {
+      "beat": "koenig-umkehr",
+      "n": 1,
+      "text": "Der römischen Flotte ist er bisher allerdings ausgewichen.",
+      "verdict": "supported",
+      "reason": "Lazenby p159 says he turned back at the rumour of Roman ships and that no direct conflict resulted"
+    },
+    {
+      "beat": "koenig-umkehr",
+      "n": 2,
+      "text": "Schon einmal war er mit seinen Schiffen unterwegs und hatte Apollonia fast erreicht.",
+      "verdict": "supported",
+      "reason": "Lazenby p159 has him approaching the mouth of the Aous, which flowed past Apollonia, on the 216 expedition. Travel by ship is implied by the river mouth and the return to Kephallenia"
+    },
+    {
+      "beat": "koenig-umkehr",
+      "n": 3,
+      "text": "Da hörte er ein Gerücht über römische Kriegsschiffe und kehrte eilig um.",
+      "verdict": "supported",
+      "reason": "Lazenby p159 says he heard a rumour of Roman quinqueremes on their way to Illyria and went scuttling back"
+    },
+    {
+      "beat": "koenig-umkehr",
+      "n": 4,
+      "text": "Später stellte sich heraus, dass es nur zehn waren.",
+      "verdict": "supported",
+      "reason": "Lazenby p159 says it subsequently transpired that the squadron was only ten warships"
     },
     {
       "beat": "koenig-hannibal",
@@ -1087,28 +1115,42 @@
       "n": 1,
       "text": "Vielleicht war der römische Erfolg kleiner, als Livius ihn schildert, aber Philipps Angriff ist gescheitert.",
       "verdict": "supported",
-      "reason": "Goldsworthy p257"
+      "reason": "Goldsworthy p257 says Livy may exaggerate the scale of the Roman success but Philip's offensive had been repulsed"
     },
     {
       "beat": "fluss-bilanz",
       "n": 2,
       "text": "Laevinus bleibt mit seiner Flotte an der Küste.",
       "verdict": "supported",
-      "reason": "Livy 24.40 [17], Goldsworthy p257"
+      "reason": "Livy 24.40.17 has the fleet wintering at Oricum with Laevinus, and Goldsworthy p257 has him staying there for the next year"
     },
     {
       "beat": "fluss-bilanz",
       "n": 3,
-      "text": "Hannibal hat den König nie um Hilfe gebeten, und so bleibt der große Vertrag ohne Folgen.",
+      "text": "Hannibal hat den König nie um Hilfe gebeten.",
       "verdict": "supported",
-      "reason": "Hoyos c10.3"
+      "reason": "Hoyos 2003 c10.3 says Philip was never asked for help"
     },
     {
       "beat": "fluss-bilanz",
       "n": 4,
+      "text": "Ein Heer unter einem so ehrgeizigen König hätte er in Italien wohl auch nicht gern gesehen.",
+      "verdict": "supported",
+      "reason": "Hoyos 2015 c8.3 says it is not highly likely that he would have welcomed a Macedonian army, least of all under an assertive young king"
+    },
+    {
+      "beat": "fluss-bilanz",
+      "n": 5,
+      "text": "So hat der große Vertrag keinem von beiden etwas gebracht.",
+      "verdict": "supported",
+      "reason": "Hoyos 2015 c8.3 says the practical benefit to either signatory was nil"
+    },
+    {
+      "beat": "fluss-bilanz",
+      "n": 6,
       "text": "Makedonien wird in späteren Jahren trotzdem teuer dafür bezahlen.",
       "verdict": "supported",
-      "reason": "Hoyos c10.3"
+      "reason": "Hoyos 2003 c10.3 says Macedon was to pay heavily in a later age for this flirtation"
     },
     {
       "beat": "hieron-treue",

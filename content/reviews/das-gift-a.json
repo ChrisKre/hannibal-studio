@@ -1,6 +1,6 @@
 {
   "script": "das-gift-a",
-  "hash": "b86fa387dc5780711e9beab103c64323c3db51670de55b9c4ef4ddff5a97d405",
+  "hash": "68d5c761fadf43179b8c686380b61d8cfbbc486d2fadede78b7a281a082c598c",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -98,30 +98,37 @@
     {
       "beat": "amt-kassen",
       "n": 1,
-      "text": "Nach ein paar Jahren fehlt das Geld für Rom.",
+      "text": "Schon im Jahr 199 ist ein Viertel des Silbers für Rom mit schlechtem Metall vermischt, und die verlegenen Gesandten müssen sich dort Geld leihen.",
       "verdict": "supported",
-      "reason": "Hoyos c15.5, Livy 33.46 [9]"
+      "reason": "Hoyos 2015 c12.4 says that in 199 fifty of the 200 talents were adulterated with base metal and the embarrassed envoys had to borrow from Roman moneylenders"
     },
     {
       "beat": "amt-kassen",
       "n": 2,
-      "text": "Die mächtigen Männer der Stadt schlagen vor, eine Steuer von allen Bürgern zu erheben.",
+      "text": "Ein paar Jahre später fehlt das Geld erneut.",
       "verdict": "supported",
-      "reason": "Hoyos c15.5, levy on all citizens"
+      "reason": "Hoyos 2003 c15.5 (by 197 hard to raise the funds) and Livy 33.46 [9] say the money for the payment was lacking again"
     },
     {
       "beat": "amt-kassen",
       "n": 3,
-      "text": "Da lässt sich Hannibal in eines der höchsten Ämter wählen, und er bestellt als Erstes den Beamten zu sich, der die Kasse verwaltet.",
+      "text": "Die mächtigen Männer der Stadt schlagen vor, eine Steuer von allen Bürgern zu erheben.",
       "verdict": "supported",
-      "reason": "Livy 33.46 [3], Hoyos c15.5"
+      "reason": "Hoyos 2003 c15.5 says the authorities could only think of a levy on all citizens, and Livy 33.46 [9] has the threatened heavy tax"
     },
     {
       "beat": "amt-kassen",
       "n": 4,
+      "text": "Da lässt sich Hannibal in eines der höchsten Ämter wählen, und er bestellt als Erstes den Beamten zu sich, der die Kasse verwaltet.",
+      "verdict": "supported",
+      "reason": "Livy 33.46 [3] has him elected praetor and summoning the quaestor, and Hoyos c15.5 calls it the highest civil office and the clash his first move, while \"der die Kasse verwaltet\" is only a gloss on the word quaestor"
+    },
+    {
+      "beat": "amt-kassen",
+      "n": 5,
       "text": "Der Mann kommt nicht.",
       "verdict": "supported",
-      "reason": "Livy 33.46 [4]"
+      "reason": "Livy 33.46 [4] says the quaestor disregarded the summons"
     },
     {
       "beat": "amt-richter",
@@ -205,14 +212,21 @@
       "n": 1,
       "text": "Er behält recht, denn nur fünf Jahre später kann Karthago den Römern anbieten, die gesamte restliche Summe auf einmal zu bezahlen, achttausend Talente.",
       "verdict": "supported",
-      "reason": "Hoyos c16.3, 8,000 talents, five years later"
+      "reason": "Livy 33.47 [2] says he proved his assertion true, and Hoyos 2003 c16.3 gives the offer five years later of the entire remaining 8,000 talents in one lump sum (Hoyos 2015 c12.4 counts four years)"
     },
     {
       "beat": "amt-rechnung",
       "n": 2,
-      "text": "Daran hat er wohl seinen Anteil, doch da lebt er schon nicht mehr hier.",
+      "text": "Rom lehnt ab, denn solange Karthago jedes Jahr zahlt, sieht jeder, wer den Krieg gewonnen hat.",
       "verdict": "supported",
-      "reason": "Hoyos c16.3, flight in 195 c16.1"
+      "reason": "Hoyos 2015 c12.4 says Rome refused for political reasons because the yearly indemnity emphasised who had won the war"
+    },
+    {
+      "beat": "amt-rechnung",
+      "n": 3,
+      "text": "An dem vielen Geld hat Hannibal wohl seinen Anteil, doch da lebt er schon nicht mehr hier.",
+      "verdict": "supported",
+      "reason": "Hoyos 2003 c16.3 links the surplus to his reforms, the sentence hedges with \"wohl\", and c16.1 puts his flight in 195, before the offer of 191"
     },
     {
       "beat": "amt-briefe",
@@ -849,21 +863,28 @@
       "n": 1,
       "text": "Schließlich gibt man dem größten Feldherrn seiner Zeit eine Flotte.",
       "verdict": "supported",
-      "reason": "Hoyos c17.2, Livy 37.23 [7]"
+      "reason": "Hoyos 2003 c17.2 says the king gave the greatest general of the age a role as naval commodore with a small fleet"
     },
     {
       "beat": "osten-side",
       "n": 2,
-      "text": "Vor Side trifft er auf die Schiffe von Rhodos, deren Mannschaften auf dem Meer geübter sind.",
+      "text": "Vor Side trifft er auf die Schiffe von Rhodos.",
       "verdict": "supported",
-      "reason": "Livy 37.23 [4]-[7], 37.24 [1]"
+      "reason": "Livy 37.23 and Hoyos c17.2 place the battle with the Rhodians off Side"
     },
     {
       "beat": "osten-side",
       "n": 3,
+      "text": "Seine eigenen sind größer, aber die Mannschaften aus Rhodos sind auf dem Meer geübter.",
+      "verdict": "supported",
+      "reason": "Livy 37.23 [5] gives the king's fleet the larger ships, and 37.24 [1] and [3] give the Rhodians the more expert men and a much smaller ship that sinks a seven-banked one"
+    },
+    {
+      "beat": "osten-side",
+      "n": 4,
       "text": "Hannibal bedrängt ihren Anführer hart, doch auf dem anderen Flügel verlieren die Leute des Königs, die Sieger eilen herbei, und er muss fliehen.",
       "verdict": "supported",
-      "reason": "Livy 37.24 [4]-[5]"
+      "reason": "Livy 37.24 [4]-[5] says Hannibal pressed hard on Eudamus, the king's other wing gave way, the victors came to help and Hannibal fled"
     },
     {
       "beat": "osten-flucht",
@@ -908,6 +929,20 @@
       "reason": "Hoyos c17.2 (if true), Polybius 3.93"
     },
     {
+      "beat": "osten-schrift",
+      "n": 1,
+      "text": "Einmal kämpft Hannibal sogar mit der Feder.",
+      "verdict": "supported",
+      "reason": "Walbank p140 calls his work on Manlius Vulso probably a political brochure against Rome, so fighting with the pen is a fair image"
+    },
+    {
+      "beat": "osten-schrift",
+      "n": 2,
+      "text": "Er schreibt auf, was ein römischer Konsul in Asien getan hat, wahrscheinlich um die Leute von Rhodos gegen Rom aufzubringen.",
+      "verdict": "supported",
+      "reason": "Walbank p140 names a work on the deeds of the consul Cn. Manlius Vulso in Asia, probably intended to win Rhodian support against Rome"
+    },
+    {
       "beat": "osten-schlangen",
       "n": 1,
       "text": "Sein letzter Gastgeber ist Prusias, der König von Bithynien.",
@@ -933,21 +968,28 @@
       "n": 1,
       "text": "Im Winter kommt ein römischer Gesandter an den Hof des Prusias, und er heißt Flamininus.",
       "verdict": "supported",
-      "reason": "Livy 39.51 [1], Hoyos c17.2 (183/182)"
+      "reason": "Livy 39.51 [1] has Flamininus come as ambassador to Prusias, and Hoyos 2003 c17.2 dates the arrival late in 183 or at the start of 182, which I read as winter although the word itself is not used"
     },
     {
       "beat": "ende-gesandter",
       "n": 2,
       "text": "Vielleicht wirft er dem König vor, dass er den schlimmsten Feind Roms bei sich wohnen lässt.",
       "verdict": "supported",
-      "reason": "Livy 39.51 [2]"
+      "reason": "Livy 39.51 [2] gives the reproach about sheltering Rome's most inveterate enemy as one of two possibilities"
     },
     {
       "beat": "ende-gesandter",
       "n": 3,
       "text": "Vielleicht hat Prusias auch von selbst die Idee, wie er den Römern einen Gefallen tun kann, das lässt Livius offen.",
       "verdict": "supported",
-      "reason": "Livy 39.51 [3]"
+      "reason": "Livy 39.51 [3] gives as the other possibility that Prusias himself conceived the design to gratify Flamininus and the Romans"
+    },
+    {
+      "beat": "ende-gesandter",
+      "n": 4,
+      "text": "Bei zwei anderen Schriftstellern ist der Gesandte wegen etwas anderem gekommen und betreibt Hannibals Tod auf eigene Faust.",
+      "verdict": "supported",
+      "reason": "Walbank p189 says Plutarch and Appian give the embassy a different purpose and think Flamininus brought the death about on his own account"
     },
     {
       "beat": "ende-ausgaenge",
@@ -1013,32 +1055,74 @@
       "reason": "Livy 39.51 [11]-[12]"
     },
     {
+      "beat": "ende-buch",
+      "n": 1,
+      "text": "Auch Scipio lässt man zu Hause nicht in Ruhe.",
+      "verdict": "supported",
+      "reason": "Polybius 23.14 reports the attempt to bring him to trial and the demand for accounts"
+    },
+    {
+      "beat": "ende-buch",
+      "n": 2,
+      "text": "Im Senat verlangt jemand eine Abrechnung über das Geld, das König Antiochos gezahlt hat.",
+      "verdict": "supported",
+      "reason": "Polybius 23.14 says some one in the Senate demanded an account of the money received from Antiochus"
+    },
+    {
+      "beat": "ende-buch",
+      "n": 3,
+      "text": "Scipio lässt seinen Bruder das Rechnungsbuch holen und zerreißt es vor aller Augen.",
+      "verdict": "supported",
+      "reason": "Polybius 23.14 says he bade his brother bring the ledger and tore it to pieces in the sight of everybody"
+    },
+    {
+      "beat": "ende-buch",
+      "n": 4,
+      "text": "Nach dreitausend Talenten fragt ihr, sagt er, aber nicht danach, durch wen fünfzehntausend in eure Schatzkammer gekommen sind.",
+      "verdict": "supported",
+      "reason": "Polybius 23.14 has him ask how they can inquire about the three thousand talents and not by whose agency the fifteen thousand came into the treasury"
+    },
+    {
       "beat": "ende-scipio",
       "n": 1,
-      "text": "Auch Scipio ist nicht zu Hause gestorben.",
+      "text": "Man klagt ihn auch vor dem Volk an.",
       "verdict": "supported",
-      "reason": "Livy 39.52 [8]-[9]"
+      "reason": "Polybius 23.14 says someone brought him to trial before the people"
     },
     {
       "beat": "ende-scipio",
       "n": 2,
-      "text": "Weil man ihn in Rom angeklagt hatte, war er fortgegangen, und er wollte nicht einmal dort begraben werden.",
+      "text": "Es gehört sich nicht für euch, antwortet er, Vorwürfe gegen einen Mann zu hören, dem seine Ankläger verdanken, dass sie überhaupt reden können.",
       "verdict": "supported",
-      "reason": "Livy 39.52 [9], [3]-[6]"
+      "reason": "Polybius 23.14 gives this answer, that his accusers owe him the power of speech at all"
     },
     {
       "beat": "ende-scipio",
       "n": 3,
-      "text": "Manche schreiben, er sei im selben Jahr gestorben wie Hannibal.",
+      "text": "Bei Polybius gehen die Leute danach einfach nach Hause, aber gewonnen hat er damit wohl nicht.",
       "verdict": "supported",
-      "reason": "Livy 39.50 [10], 39.52 [1]"
+      "reason": "Polybius 23.14 says the populace dispersed and left the accuser alone, and Walbank p244 says the result was less favourable to Scipio than the anecdote suggests"
     },
     {
       "beat": "ende-scipio",
       "n": 4,
+      "text": "Er verlässt Rom, und er will nicht einmal dort begraben werden.",
+      "verdict": "supported",
+      "reason": "Walbank p244 says he withdrew to Liternum, and Livy 39.52 [9] says he sentenced himself and also his body after death to voluntary exile"
+    },
+    {
+      "beat": "ende-scipio",
+      "n": 5,
+      "text": "Manche schreiben, er sei im selben Jahr gestorben wie Hannibal.",
+      "verdict": "supported",
+      "reason": "Livy 39.50 [10] and 39.52 [1] report writers, among them Polybius and Rutilius, who put both deaths in the same year"
+    },
+    {
+      "beat": "ende-scipio",
+      "n": 6,
       "text": "Livius widerspricht, doch vielleicht lagen zwischen den beiden wirklich nur ein paar Monate.",
       "verdict": "supported",
-      "reason": "Livy 39.52 [1], [6], Walbank p239, marked with 'vielleicht'"
+      "reason": "Livy 39.52 [1]-[6] disagrees, and Walbank p239 and p244 put Scipio's death probably in summer 183 and Hannibal's late in 183 or early in 182, which fits the hedged \"vielleicht\""
     },
     {
       "beat": "ende-grab",
@@ -1060,6 +1144,27 @@
       "text": "Es war Septimius Severus, und er kam aus Afrika wie Hannibal.",
       "verdict": "supported",
       "reason": "Hoyos c17.2, Severus from Lepcis Magna"
+    },
+    {
+      "beat": "ende-viertel",
+      "n": 1,
+      "text": "In Karthago entstand in diesen Jahren ein neues Viertel mit Läden und Wohnungen.",
+      "verdict": "supported",
+      "reason": "Hoyos 2015 c12.4 has a new residential and business quarter early in the century with ground-floor shops and upper-level apartments"
+    },
+    {
+      "beat": "ende-viertel",
+      "n": 2,
+      "text": "Vielleicht konnte die Stadt es bauen, weil Hannibal ihre Kassen in Ordnung gebracht hatte.",
+      "verdict": "supported",
+      "reason": "Hoyos 2015 c12.4 says perhaps thanks to Hannibal's reforms, and c12.4 also describes his review of the finances"
+    },
+    {
+      "beat": "ende-viertel",
+      "n": 3,
+      "text": "Später wurde es zerstört, aber unter römischem Schutt blieb es erhalten, und heute nennt man es das Hannibal-Viertel.",
+      "verdict": "supported",
+      "reason": "Hoyos 2015 c12.4 says it was destroyed in 146, survived under rubble from later Roman building and is nicknamed the Hannibal quarter today"
     },
     {
       "beat": "ende-frage",

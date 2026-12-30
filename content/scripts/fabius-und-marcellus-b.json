@@ -28,11 +28,12 @@
     },
     {
       "id": "lage-zwoelf",
-      "text": "Ein Jahr zuvor, im Jahr 209 vor Christus, glauben viele Senatoren in Rom, dass es mit ihrer Herrschaft zu Ende geht. Zwölf ihrer dreißig Kolonien haben erklärt, dass sie weder Soldaten noch Geld mehr haben, und nun fürchtet man, dass alle anderen es genauso machen werden.",
+      "text": "Ein Jahr zuvor, im Jahr 209 vor Christus, glauben viele Senatoren in Rom, dass es mit ihrer Herrschaft zu Ende geht. Zwölf ihrer dreißig Kolonien haben erklärt, dass sie weder Soldaten noch Geld mehr haben, und nun fürchtet man, dass alle anderen es genauso machen werden. Dabei liegen viele von den zwölf nahe bei Rom, weit weg von den Kämpfen. Was werden erst die sagen, die näher am Krieg sind?",
       "see": "Campaign map, still: thirty red lights over Italy, twelve of them go out; the picture steps back one year",
       "facts": [
         "livy-twelve-colonies-refuse",
-        "goldsworthy-colonies-tired-not-disloyal"
+        "goldsworthy-colonies-tired-not-disloyal",
+        "lazenby-refusing-colonies-lay-far-from-the-war"
       ]
     },
     {
@@ -247,10 +248,11 @@
     },
     {
       "id": "tarent-toeten",
-      "text": "Die Römer töten Karthager und Tarentiner, bewaffnet oder nicht. Sie töten auch viele Bruttier, vielleicht aus Versehen, vielleicht aus altem Hass, und vielleicht, damit es aussieht, als wäre Tarent im Kampf erobert worden und nicht durch Verrat. Dreißigtausend Sklaven sollen sie dort erbeutet haben.",
+      "text": "Die Römer töten Karthager und Tarentiner, bewaffnet oder nicht. Auch Karthalo stirbt, der Befehlshaber der Besatzung. Seine Familie war mit der des Fabius befreundet, und er wollte sich gerade zu ihm retten. Sie töten auch viele Bruttier, vielleicht aus Versehen, vielleicht aus altem Hass, und vielleicht, damit es aussieht, als wäre Tarent im Kampf erobert worden und nicht durch Verrat. Dreißigtausend Sklaven sollen sie dort erbeutet haben.",
       "see": "The square by day, silent; a line of people roped together walks out of the picture",
       "facts": [
-        "tarentum-retaken"
+        "tarentum-retaken",
+        "hoyos-carthalo-dies-on-the-way-to-his-friend"
       ]
     },
     {
@@ -402,11 +404,12 @@
     },
     {
       "id": "ende-bilanz",
-      "text": "Rom hat an einem Tag einen Konsul verloren, und auch der andere wird an seinen Wunden sterben. Gewonnen hat Hannibal damit wenig. Die beiden Konsuln hatten eine Schlacht gewollt, die er gut hätte gewinnen können, und nun achtet Crispinus darauf, nicht mehr zu kämpfen.",
+      "text": "Rom hat an einem Tag einen Konsul verloren, und auch der andere wird an seinen Wunden sterben. Dass beide Konsuln im Krieg umkommen, hat es in Rom noch nie gegeben. Gewonnen hat Hannibal damit wenig. Die beiden Konsuln hatten eine Schlacht gewollt, die er gut hätte gewinnen können, und nun achtet Crispinus darauf, nicht mehr zu kämpfen.",
       "see": "Two red banners in the south, one falls, the other draws back into the mountains; Hannibal's stands alone on an empty plain",
       "facts": [
         "hoyos-hannibal-defeats-himself-at-salapia",
-        "goldsworthy-mild-terms-bring-towns-back"
+        "goldsworthy-mild-terms-bring-towns-back",
+        "lazenby-both-consuls-dead-for-the-first-time"
       ]
     },
     {

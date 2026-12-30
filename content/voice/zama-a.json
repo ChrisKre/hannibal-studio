@@ -304,10 +304,16 @@
       "seconds": 21.509
     },
     {
+      "id": "danach-soldaten",
+      "text": "Vielleicht hat an diesem Tag auch gar nicht der bessere Feldherr gewonnen, sondern das bessere Heer. Scipio hatte die besseren Soldaten und viel mehr Reiter, während ein Drittel von Hannibals Fußvolk eilig zusammengeholt war.",
+      "spoken": "Vielleicht hat an diesem Tag auch gar nicht der bessere Feldherr gewonnen, sondern das bessere Heer. Scipio hatte die besseren Soldaten und viel mehr Reiter, während ein Drittel von Hannibals Fußvolk eilig zusammengeholt war.",
+      "seconds": 10.554
+    },
+    {
       "id": "danach-vermina",
-      "text": "Zu spät kommt noch Hilfe, denn Vermina, der Sohn des Syphax, führt nach der Schlacht ein Heer aus Numidien heran. Die Römer kreisen es ein, und fünfzehntausend Mann sterben.",
-      "spoken": "Zu spät kommt noch Hilfe, denn Vermina, der Sohn des Syphax, führt nach der Schlacht ein Heer aus Numidien heran. Die Römer kreisen es ein, und fünfzehntausend Mann sterben.",
-      "seconds": 9.286
+      "text": "Zu spät kommt noch Hilfe, denn Vermina, der Sohn des Syphax, führt nach der Schlacht ein Heer aus Numidien heran. Die Römer kreisen es ein, und fünfzehntausend Mann sterben. Es ist die letzte Schlacht dieses Krieges, nach dem römischen Kalender am zwölften Dezember.",
+      "spoken": "Zu spät kommt noch Hilfe, denn Vermina, der Sohn des Syphax, führt nach der Schlacht ein Heer aus Numidien heran. Die Römer kreisen es ein, und fünfzehntausend Mann sterben. Es ist die letzte Schlacht dieses Krieges, nach dem römischen Kalender am zwölften Dezember.",
+      "seconds": 14.01
     },
     {
       "id": "danach-karthago",

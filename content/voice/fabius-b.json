@@ -47,9 +47,9 @@
     },
     {
       "id": "meer-rast",
-      "text": "Hannibal aber zieht nicht nach Rom. Er marschiert an die Adria, in ein reiches Land, und lässt sein Heer ausruhen. Der Winter und die Sümpfe haben Männer und Pferde krank gemacht, und so werden die Pferde dort in altem Wein gebadet, bis ihre Haut wieder heilt.",
-      "spoken": "Hannibal aber zieht nicht nach Rom. Er marschiert an die Adria, in ein reiches Land, und lässt sein Heer ausruhen. Der Winter und die Sümpfe haben Männer und Pferde krank gemacht, und so werden die Pferde dort in altem Wein gebadet, bis ihre Haut wieder heilt.",
-      "seconds": 12.988
+      "text": "Hannibal aber zieht nicht nach Rom. Er marschiert an die Adria, und unterwegs lässt er alle erwachsenen Männer töten, denen sein Heer begegnet. Römer sind wohl nur wenige darunter. Dann erreicht er ein reiches Land und lässt sein Heer ausruhen. Der Winter und die Sümpfe haben Männer und Pferde krank gemacht, und so werden die Pferde dort in altem Wein gebadet, bis ihre Haut wieder heilt.",
+      "spoken": "Hannibal aber zieht nicht nach Rom. Er marschiert an die Adria, und unterwegs lässt er alle erwachsenen Männer töten, denen sein Heer begegnet. Römer sind wohl nur wenige darunter. Dann erreicht er ein reiches Land und lässt sein Heer ausruhen. Der Winter und die Sümpfe haben Männer und Pferde krank gemacht, und so werden die Pferde dort in altem Wein gebadet, bis ihre Haut wieder heilt.",
+      "seconds": 19.618
     },
     {
       "id": "meer-boten",
@@ -227,9 +227,9 @@
     },
     {
       "id": "ende-name",
-      "text": "Jetzt lobt ganz Rom den Mann, den Minucius einen Feigling genannt hat. Sein Beiname ist Cunctator, der Zauderer. Aber gerade sein Zaudern hat Rom die Zeit verschafft, sich von zwei Niederlagen zu erholen.",
-      "spoken": "Jetzt lobt ganz Rom den Mann, den Minucius einen Feigling genannt hat. Sein Beiname ist Cunctator, der Zauderer. Aber gerade sein Zaudern hat Rom die Zeit verschafft, sich von zwei Niederlagen zu erholen.",
-      "seconds": 10.401
+      "text": "Jetzt lobt ganz Rom den Mann, den Minucius einen Feigling genannt hat. Sein Beiname ist Cunctator, der Zauderer. Als er das Kommando übernahm, hätte Rom den ganzen Krieg beinahe an einem einzigen Vormittag verlieren können. Gerade sein Zaudern hat Rom die Zeit verschafft, sich von zwei Niederlagen zu erholen.",
+      "spoken": "Jetzt lobt ganz Rom den Mann, den Minucius einen Feigling genannt hat. Sein Beiname ist Cunctator, der Zauderer. Als er das Kommando übernahm, hätte Rom den ganzen Krieg beinahe an einem einzigen Vormittag verlieren können. Gerade sein Zaudern hat Rom die Zeit verschafft, sich von zwei Niederlagen zu erholen.",
+      "seconds": 15.488
     },
     {
       "id": "ende-hunger",
