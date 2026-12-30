@@ -1,0 +1,8 @@
+{
+  "fact": "places-counted",
+  "hash": "fcaace565c6abf3546728b9f965fdca0cc0c160716596737739674b30156007f",
+  "verdict": "supported",
+  "reason": "The heading of the counts names Overture Maps, release 2026-12-16; [1] gives 89,330 entries for Germany: cities, towns, villages and hamlets.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

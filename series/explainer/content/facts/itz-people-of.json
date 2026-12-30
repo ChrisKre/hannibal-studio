@@ -1,0 +1,20 @@
+{
+  "claim": "In the Old Sorbian language area, place names with the suffixes -ici and -ovici belong to the oldest layers of Slavic place names. Wenzel reads such a name as \"the people of\" a person: *Bulici as the people of a man called Bula",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "wenzel-geographie-328",
+      "words": "Zu den ältesten Strata der slawischen OrtsN gehören im altsorb. Sprachraum die patronymischen OrtsN mit den Suffixen -ici und -ovici"
+    },
+    {
+      "source": "wenzel-quezici-398",
+      "words": "*Bulici ‘Leute des Bula’"
+    }
+  ],
+  "when": "the time of the Slavic settlement",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "88035d45430ecb0c9b2f3268df276706bdb6fa228e8a65e7b9a73236df433c38"
+  }
+}

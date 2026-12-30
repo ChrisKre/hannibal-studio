@@ -1,0 +1,8 @@
+{
+  "fact": "itz-south-ow-north",
+  "hash": "9f3a863b0905e1a7840758992f296e0b3598bec025c0443138d073b534e45ce5",
+  "verdict": "supported",
+  "reason": "Counts [4]: 91 percent of -ow lie north of 52 degrees latitude, 69 percent of -itz south of it.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

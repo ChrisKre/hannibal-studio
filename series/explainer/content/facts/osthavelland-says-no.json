@@ -1,0 +1,20 @@
+{
+  "claim": "On 10 August 1937 the Landrat of the district of Osthavelland wrote to the Regierungspräsident in Potsdam that the names he listed end in \"ow\" and are therefore presumably of Slavic origin, but that he did not consider a change necessary",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-54",
+      "words": "Es ist daher anzunehmen, dass diese Namen slawischen Ursprungs sind. Ich halte aber eine Änderung nicht für notwendig"
+    },
+    {
+      "source": "lietz-74",
+      "words": "Aus einem Schreiben des Landrates des Kreises Osthavelland an den Regierungspräsidenten in Potsdam vom 10.8.1937"
+    }
+  ],
+  "when": "10 August 1937",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "9c9b3c8ddd3f986d24fde5a8aeaf15211ce9077561e4e2cf8e5db908f7ccfa4f"
+  }
+}

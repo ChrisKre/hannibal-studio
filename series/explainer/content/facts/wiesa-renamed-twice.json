@@ -1,0 +1,15 @@
+{
+  "claim": "The Prussian village of Wiesa was renamed twice: for two years it was called Rabental, and from 1938 to 1947 Altwiese. Three villages named Wiesa in the state of Saxony kept their name",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "saxony-directory-renamings"
+    }
+  ],
+  "when": "1936-1947",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "13337af164d03e0d8f6389441cc1f8ac3414cf10e0e26ee02970b434be24aa93"
+  }
+}

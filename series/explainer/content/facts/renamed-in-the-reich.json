@@ -1,0 +1,24 @@
+{
+  "claim": "Thousands of place names in the eastern lands and provinces of the German Reich were changed in the Nazi period: in East Prussia nearly 3,000 communities and parts of them were affected, in Silesia about 2,700 names of places and fields, about 1,800 of them names of places",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "lietz-48",
+      "words": "Tausende Ortsnamen zum Opfer"
+    },
+    {
+      "source": "lietz-48",
+      "words": "ca. 2.700 Orts- und Flurnamen (davon ca. 1.800 Namen von Ortschaften) geändert"
+    },
+    {
+      "source": "lietz-48",
+      "words": "In Ostpreußen waren an die 3.000 Gemeinden und Ortsteile von der Aktion betroffen"
+    }
+  ],
+  "when": "the Nazi period",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "6b4ee9f6b4f822187ae3f1bb506f3de1936d2503902966261d2f19c1e37bbee7"
+  }
+}

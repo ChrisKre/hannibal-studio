@@ -1,0 +1,20 @@
+{
+  "claim": "In 1937 the village of Dobristroh in the district of Calau was renamed Freienhufen. In autumn Hirschfeld, Hirschgrube, Freidorf, Freiheide, Braunheide, Braunfelde and Freihufen had been under discussion",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-57",
+      "words": "anlässlich der Umbenennung der Gemeinde Dobristroh (Kr. Calau; 1937: Freienhufen)"
+    },
+    {
+      "source": "lietz-57",
+      "words": "im Herbst 1937 mehrere „neudeutsche“ Namen in der Diskussion: Hirschfeld, Hirschgrube, Freidorf, Freiheide, Braunheide, Braunfelde, Freihufen"
+    }
+  ],
+  "when": "autumn 1937",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "2f860abe90e04324311d6f836e8e4c7043ecd76f0fcc8acb5e2ae2495e5f99fa"
+  }
+}

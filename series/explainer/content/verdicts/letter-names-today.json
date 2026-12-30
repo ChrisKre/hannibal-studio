@@ -1,0 +1,8 @@
+{
+  "fact": "letter-names-today",
+  "hash": "dbe5ef78c8510659292b4bb42ca415e5eb565541ace9561172dfddd56922e80a",
+  "verdict": "supported",
+  "reason": "ortsnamen-gezaehlt [12] lists Bötzow, Kartzow, Zeestow and Buchow-Karpzow in Brandenburg and says no entry is named Karpzow alone; the list is the release of 2026-12-16.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

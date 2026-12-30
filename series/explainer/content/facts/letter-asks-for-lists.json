@@ -1,0 +1,20 @@
+{
+  "claim": "Stürtz's letter of 14 June 1937 was passed on to all Landräte and Oberbürgermeister. It asked them to find out which such names still existed in their district and to put them down in an exhaustive list",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-51",
+      "words": "an alle Landräte und Oberbürgermeister weitergeleitet wurde"
+    },
+    {
+      "source": "lietz-52",
+      "words": "festzustellen, welche Bezeichnungen dieser Art in Ihrem Bezirk noch bestehen und diese in einem erschöpfenden Verzeichnis niederzulegen"
+    }
+  ],
+  "when": "14 June 1937",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "aa718121521913edc9342b32d417d879f4c6e5f8ff51a67192d798dead03c0b4"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "letter-asks-for-lists",
+  "hash": "8b2d1c01e42055a472bfff480f12c8531432d27755b9524a38c9d0d22c9138d2",
+  "verdict": "supported",
+  "reason": "p51 [3] says it was passed on to \"alle Landräte und Oberbürgermeister\"; p52 [1] asks them to establish which such names still exist in their district and to set them down \"in einem erschöpfenden Verzeichnis\".",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

@@ -1,0 +1,15 @@
+{
+  "claim": "The name Nowawes, in use since 1752, comes from Czech Nova Ves, new village: the place was a colony for Bohemian settlers",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "kalesse-nowawes-67"
+    }
+  ],
+  "when": "since 1752",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "5b09a208e87bde262b56cfd92d7a707b265c5a3a31faa7a22d07137e0b0bdba0"
+  }
+}

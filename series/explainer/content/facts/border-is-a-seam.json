@@ -1,0 +1,15 @@
+{
+  "claim": "The Elbe-Saale line was not a sharp line but a seam in which Sorbian and Frankish settlements existed side by side",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "atlas-ortsnamen-2"
+    }
+  ],
+  "when": "from about the 8th century",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "4526d1318ea200bd1f457f40a02707f65ffaeb96b2a493fdb652101a69249017"
+  }
+}

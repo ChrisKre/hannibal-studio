@@ -1,0 +1,15 @@
+{
+  "claim": "The Wehrmacht had doubts about the renamings because of the use of its maps, but these doubts were set aside",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "saxony-directory-renamings"
+    }
+  ],
+  "when": "the Nazi period",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "c96230e80b6f7c66d77b2a3720de6cc1736412460aa1ffd1a8499959e8ab3e9c"
+  }
+}

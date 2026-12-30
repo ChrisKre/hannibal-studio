@@ -1,0 +1,15 @@
+{
+  "claim": "Over the centuries the Slavic language disappeared almost completely in Germany. Only in the two Lusatias, in Saxony and Brandenburg, have the Sorbs kept their West Slavic languages",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "atlas-ortsnamen-2"
+    }
+  ],
+  "when": "over centuries",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e0f0458b6a9688c8b360011e4d77954507d18c247d7af6eca0076b23500908f7"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "claim": "At a meeting on 8 November 1989, 90 people of Rüterberg declared their village a \"village republic\", because they no longer wanted to be told what to do. The next day the border was opened in Berlin",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "rueterberg-planet-wissen"
+    }
+  ],
+  "when": "8 November 1989",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "b0e9ba3e20d60b57d03a7aa213427d5cd8b0ae7c1a0d751cff3fc4b99ae4c944"
+  }
+}
