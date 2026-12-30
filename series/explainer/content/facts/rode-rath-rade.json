@@ -1,0 +1,15 @@
+{
+  "claim": "From about the 8th century forests were cleared on a large scale all over Central Europe. Names of one word family point to it, and the form differs by region: -rode north of central Hesse, -rath in the Rhineland, -rade in northern Germany",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "atlas-ortsnamen-8"
+    }
+  ],
+  "when": "from about the 8th century",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "0b6e1b5e97cafcecc3417677d3e74e9d6dc82cee6d284061165eee103ea24af9"
+  }
+}

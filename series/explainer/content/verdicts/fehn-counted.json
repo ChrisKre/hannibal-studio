@@ -1,0 +1,8 @@
+{
+  "fact": "fehn-counted",
+  "hash": "c9802c2d1b0d4ffc01ff92faf869bb4286de389c0ae6d3232079391b6e57e35b",
+  "verdict": "supported",
+  "reason": "Section [9]: \"-fehn: 38, all in Lower Saxony.\"",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

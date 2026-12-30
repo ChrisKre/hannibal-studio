@@ -1,0 +1,20 @@
+{
+  "claim": "On 1 May 1950 Adlig Dubrau in the district of Cottbus became Dubrau: additions such as \"Adlig\", noble, now gave offence",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-67",
+      "words": "Anstoß erregten nun nicht mehr Namensbestandteile wie Wendisch, sondern Zusätze wie Adlig oder Fürstlich. Aus Adlig Dubrau (Kr. Cottbus)"
+    },
+    {
+      "source": "lietz-68",
+      "words": "wurde am 1.5.1950 Dubrau"
+    }
+  ],
+  "when": "1 May 1950",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "33014a6613868f6bc57ac7af3e17dea7ca9207c75b494712f7082d786b39e9c2"
+  }
+}

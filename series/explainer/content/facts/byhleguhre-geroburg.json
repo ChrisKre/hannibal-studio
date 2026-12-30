@@ -1,0 +1,16 @@
+{
+  "claim": "Byhleguhre was renamed Geroburg in the Nazi period, after Margrave Gero, who according to Lietz smashed the league of the Wends in 940",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-59",
+      "words": "Byhleguhre/Geroburg (nach Markgraf Gero, der im Jahre 940 den Bund der Wenden zerschlug)"
+    }
+  ],
+  "when": "the Nazi period",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "77c543f71004b5e6f2ed14ec19bc79275296f396909e682287c632c8e7b052ea"
+  }
+}

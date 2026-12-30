@@ -1,0 +1,15 @@
+{
+  "claim": "There are more than 30 places named Naundorf in Saxony, and not one of them was renamed, while even a single estate named Jüdenhain lost its name",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "saxony-directory-renamings"
+    }
+  ],
+  "when": "the Nazi period",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "088880bb3d1e0da394cc5edb7d92ee54842301aa9a69e3d2a812fccd837268e5"
+  }
+}

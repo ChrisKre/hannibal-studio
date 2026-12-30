@@ -1,0 +1,16 @@
+{
+  "claim": "According to Lietz, writing in 2004, not a single application was made after 1989 to take back a renaming ordered in the 1930s",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-60",
+      "words": "Nach 1989 gab es keinen einzigen Antrag auf Rücknahme von in den dreißiger Jahren angeordneten Umbenennungen"
+    }
+  ],
+  "when": "1989 to 2004",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "33ff63e0f9bf686f4d712ae0a8ecb4121f5ec0c920952051846f81e148b05bb9"
+  }
+}

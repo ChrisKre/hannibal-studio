@@ -1,0 +1,8 @@
+{
+  "fact": "slavic-migration",
+  "hash": "d23486a7de52b459736a2b65d52936d294718a561bb19ce9dd0d6a98bc3c8abd",
+  "verdict": "supported",
+  "reason": "Section [1] of p406 says it directly: \"während der slawischen Migration in der zweiten Hälfte des 1. Jahrtausends n.Chr.\"",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

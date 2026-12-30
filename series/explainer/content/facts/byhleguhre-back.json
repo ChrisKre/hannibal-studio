@@ -1,0 +1,20 @@
+{
+  "claim": "Byhleguhre got its old name back in fact, but there is no official decision of the responsible Potsdam authorities about it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-62",
+      "words": "(dazu gehören u.a. Byhleguhre, Byhlen, Goyatz, Trebatsch) gibt es entsprechende amtliche Beschlüsse"
+    },
+    {
+      "source": "lietz-62",
+      "words": "haben lediglich De-facto-Charakter"
+    }
+  ],
+  "when": "after 1945",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "82d5a6860cf0e6dad2ff39136374f7dfd2418cca8a85dbd6e32f9373eb7b13d2"
+  }
+}

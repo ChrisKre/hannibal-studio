@@ -1,0 +1,20 @@
+{
+  "claim": "In that list 3,071 places have a name that ends in -ow or -itz: 1,285 in -ow and 1,786 in -itz. A name can end in these letters for another reason",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "ortsnamen-gezaehlt",
+      "words": "-ow: 1,285. -itz: 1,786. Together 3,071"
+    },
+    {
+      "source": "ortsnamen-gezaehlt",
+      "words": "A name can end in these letters for another reason"
+    }
+  ],
+  "when": "today",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e1b11c2cfbb98af711ca058e7c9f091e777990fe6f60cbbd31af095e419094e3"
+  }
+}

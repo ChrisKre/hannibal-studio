@@ -1,0 +1,15 @@
+{
+  "claim": "On 10 May 1953 Otto Grotewohl, prime minister of the GDR, renamed Chemnitz Karl-Marx-Stadt",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "chemnitz-bundesregierung"
+    }
+  ],
+  "when": "10 May 1953",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "867ede89000f0ddab74df8b4250af522fca28a09622419b289b73b8c158814d2"
+  }
+}

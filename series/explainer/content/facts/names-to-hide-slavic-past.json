@@ -1,0 +1,15 @@
+{
+  "claim": "According to the place name directory of Saxony, the new names were meant to erase Slavic place names and to construct an unbroken German settlement of the Saxon area",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "saxony-directory-renamings"
+    }
+  ],
+  "when": "the Nazi period",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "c9755c65a1a38882c9ae5563d587e3b40349fe301e509f30b33364c84603be01"
+  }
+}

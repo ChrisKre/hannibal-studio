@@ -1,0 +1,8 @@
+{
+  "fact": "babelsberg-is-slavic",
+  "hash": "049b8535e8e1eaea68644645a2ffde3cd0329b6f1ebff35dd438d998fc0a0581",
+  "verdict": "supported",
+  "reason": "Section [3] says the name Babelsberg is \"durchaus auch slawischer Herkunft\" and means \"so viel wie 'Biberberg'\", and gives 1938 for its transfer to Nowawes.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

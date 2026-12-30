@@ -1,0 +1,15 @@
+{
+  "claim": "According to the Leibniz-Institut für Länderkunde, place names in -ow and -itz fill one clearly bounded, closed area, apart from a few stray, false names. It reaches from East Holstein over the Wendland, the Altmark and eastern Thuringia to the Upper Palatinate",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "atlas-ortsnamen-2"
+    }
+  ],
+  "when": "today",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "4394c3c990dbba60311436d871047d750b97941eeee5d7bce22ccf704ee21deb"
+  }
+}

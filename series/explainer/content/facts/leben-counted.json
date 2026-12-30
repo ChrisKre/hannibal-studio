@@ -1,0 +1,16 @@
+{
+  "claim": "Of 253 listed places ending in -leben, 125 lie in Saxony-Anhalt and 83 in Thuringia, 82 percent together",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "ortsnamen-gezaehlt",
+      "words": "-leben: 253, of them 125 in Saxony-Anhalt and 83 in Thuringia, 82 percent together"
+    }
+  ],
+  "when": "today",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "147cc277985f8ad680754a45eebf33c99f3c825a6bc7eba635e4569e54e63e1d"
+  }
+}

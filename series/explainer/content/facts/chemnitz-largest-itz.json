@@ -1,0 +1,16 @@
+{
+  "claim": "Chemnitz is the most populous of the listed German places whose name ends in -itz",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "ortsnamen-gezaehlt",
+      "words": "The most populous place whose name ends in -itz is Chemnitz"
+    }
+  ],
+  "when": "today",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "b94587a0e0435b4e83c74059ebf5aa90a5d3e4afb69e3cc14a56e413f1c0d63f"
+  }
+}

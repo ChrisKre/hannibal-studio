@@ -1,0 +1,16 @@
+{
+  "claim": "The list has three places named Ihlow: one in Lower Saxony and two in Brandenburg",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "ortsnamen-gezaehlt",
+      "words": "Places named Ihlow: three. One in Lower Saxony (7.41 east, 53.40 north), two in Brandenburg"
+    }
+  ],
+  "when": "today",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "5c6234ad556e385d57281deda4ac4c7794dc56490b3c55c4661d93d70b91d071"
+  }
+}
