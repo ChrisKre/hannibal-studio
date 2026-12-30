@@ -42,6 +42,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - New facts never change a story silently. Only an outline's events and gaps may change without the owner, and the episode in production and the next three are firm. [7 Dec][7c] [17 Dec][17b]
 - An episode's status is `outline`, `draft`, `review`, `locked` or `published`. `review` comes with the owner's yes to the Film; the last two are his. [7 Dec][7b] [26 Dec][26f]
 - A storyboard starts from a list of what each beat shows and comes in versions. The owner comments card by card, and each new version answers every comment. [8 Dec][8d] [7 Dec][7g] [8 Dec][8b]
+- **Every storyboard uses each open idea for its episode, or says why not,** in every series. [30 Dec](decisions/2026-12-30-storyboards-answer-ideas.md)
 - All the owner's comments on the pages are picked up, wherever he leaves them. [8 Dec][8c]
 - **The agent makes the whole scene first; the owner corrects it and may add single things.** What he changed by hand is locked. [15 Dec][15a] [25 Dec][25a]
 - **The Rhône half of episode 4 is `rhone-uebergang-d`,** nine long scenes on two maps, told by the narrator; the older versions are deleted. [30 Dec][30film] [30 Dec][30rhone]
@@ -50,6 +51,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 ## The look
 
 - **Few long scenes, few cuts.** A cut only where the story changes its place, few maps, and the same place always from the same view. [29 Dec][29y]
+- **A scene says on which bank of a river each army stands,** by its facts or openly as a guess, and is refused where the picture differs. [30 Dec](decisions/2026-12-30-which-bank.md)
 - **Nobody walks on or through a river:** boats, rafts or swimming that is drawn. Troops move slowly. [29 Dec][29y]
 - **There is one look, the block style:** a dark, serious 3D ground seen from high above, without a tilted camera, finished with thin ink lines and soft depth. Rules and numbers: [style guide](style.md), `data/block-style.json`. [26 Dec][26b] [26 Dec][26h] [25 Dec][25b]
 - **The series of data-driven map explainers has no fixed look:** the video idea comes first, then its map, from the [six styles tried](design/map-styles.md) or a new one. The block style is Hannibal's. [30 Dec][30b]
@@ -84,7 +86,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - **The camera stands still on this map:** two or three fixed views an episode, and a dive only before a battle map. [29 Dec][29c]
 - **What happens between armies in the land plays on this map,** not on a separate, closer one; close stages are for the places where men meet. [29 Dec][29wide]
 - **37 tools tell the story on this map,** a first set to be refined. Each sentence brings at most one new sign, which leaves with it; never more than three at once, a sidebar at most twice an episode. [29 Dec][29t]
-- **The tools are built step by step, first the signs made of words.** Their look can be switched, and it should feel like the time of the story. **The medieval book is the standard;** every other look can be kept for a single film. [29 Dec][29s] [29 Dec][29u] [29 Dec][29z]
+- **The tools are built step by step, first the signs made of words.** Their look can be switched, and it should feel like the time of the story. **The standard is the ribbon of a medieval book:** what is said runs out of its speaker on parchment, what is only thought stands on a dark veil; every other look can be kept for a single film. [30 Dec](decisions/2026-12-30-speech-on-a-ribbon.md) [29 Dec][29s] [29 Dec][29u] [29 Dec][29z]
 - **A speech bubble says only what a source reports.** [29 Dec][29v]
 - On the map the owner changes directly what the viewer sees of a city. Who holds a city or an area, and where a border runs, changes only through an event and its fact; he leaves a note for the agent. [28 Dec][28g]
 

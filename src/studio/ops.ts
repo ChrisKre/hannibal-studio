@@ -244,9 +244,9 @@ export function shiftTime(when: string, by: number): string {
 }
 
 /** The lists whose entries are keys in time order, by path in words (`*` any group). */
-const KEYED = [/^camera$/, /^time$/, /^realms$/, /^cities$/, /^troops$/, /^moods$/, /^route\/keys$/, /^snow\/keys$/, /^groups\/\d+\/(keys|orders|leader\/keys)$/];
-/** The lists a group may leave out until it needs them: an army's marching order, how large its leader stands, when it is over water. */
-const GROUP_LISTS = /^(groups\/[\w-]+)\/(?:(leader)\/)?(orders|keys|afloat)$/;
+const KEYED = [/^camera$/, /^time$/, /^realms$/, /^cities$/, /^troops$/, /^moods$/, /^route\/keys$/, /^snow\/keys$/, /^groups\/\d+\/(keys|orders|banks|leader\/keys)$/];
+/** The lists a group may leave out until it needs them: an army's marching order, how large its leader stands, when it is over water, on which bank of a river it stands. */
+const GROUP_LISTS = /^(groups\/[\w-]+)\/(?:(leader)\/)?(orders|keys|afloat|banks)$/;
 function madeForGroup(f: SceneFile, target: string): void {
   const m = GROUP_LISTS.exec(target);
   if (!m || (m[3] === "keys") !== !!m[2]) return;

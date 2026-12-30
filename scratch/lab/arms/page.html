@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#111;width:1920px;height:1080px;overflow:hidden;font-family:Georgia,serif}.l{position:absolute;left:28px;color:#fff;font-size:34px;text-shadow:0 2px 8px #000,0 0 3px #000}#bar{position:absolute;top:537px;height:6px;width:1920px;background:#e9dcb8}</style>
+<script type="importmap">{"imports":{"three":"./three/three.module.js","three/addons/":"./three/jsm/"}}</script><div id="bar"></div><div class="l" id="a" style="top:20px"></div><div class="l" id="b" style="top:564px"></div>
+<script type="module">
+import * as T from "three"; import { stage, look } from "./view.js"; import { World } from "./world.js"; import { Picture } from "./draw.js"; import * as S from "./scenes.js"; import { FILMS } from "./films.js";
+const F = FILMS[(await (await fetch("cfg.json")).json()).film], $ = (i) => document.getElementById(i), { r, s, sun } = stage(1920, 1080, undefined, undefined, F.far ?? 40); document.body.prepend(r.domElement); r.setPixelRatio(F.px ?? 1); r.autoClear = false;
+const two = F.shots[0].worlds.length === 2, H = two ? 540 : 1080, cam = new T.PerspectiveCamera(22, 1920 / H, 1, 2000); if (!two) $("bar").remove();
+let on = null, sets = [];
+const open = (i) => { sets.forEach((q) => { s.remove(q.p.group); q.p.group.children.forEach((c) => c.geometry.dispose()); }); on = i; sets = F.shots[i].worlds.map(([o, seed]) => { const w = new World(o, seed); return { w, p: new Picture(w) }; }); sets.forEach((q) => s.add(q.p.group)); };
+const mix = (k, t) => { let i = k.findLastIndex((q) => q[0] <= t); if (i < 0) i = 0; const a = k[i], b = k[i + 1] ?? a, u = b === a ? 0 : (t - a[0]) / (b[0] - a[0]), e = u * u * (3 - 2 * u); return a.map((v, j) => v + (b[j] - v) * e); };
+window.draw = (t) => {
+  let i = 0, t0 = 0; while (i < F.shots.length - 1 && t >= t0 + F.shots[i].secs) t0 += F.shots[i++].secs; const shot = F.shots[i], q = t - t0 + (shot.from ?? 0);
+  if (on !== i || sets[0].w.t > q + 0.02) open(i); for (const { w } of sets) while (w.t < q - 1e-6) w.step();
+  $("a").textContent = shot.labels[0]; $("b").textContent = shot.labels[1] ?? "";
+  const f = (F.far ?? 40) / 45; r.setScissorTest(true);
+  sets.forEach(({ w, p }, j) => { sets.forEach((a, k) => (a.p.group.visible = j === k)); p.draw(w); const [, x, y, wide, tilt, turn] = mix(j && shot.cam2 || shot.cam, q); look(cam, x, y, wide, tilt, turn); sun.position.set(x - 32 * f, 45 * f, -y + 21 * f); sun.target.position.set(x, 0, -y); const y0 = two ? (1 - j) * 540 : 0; r.setViewport(0, y0, 1920, H); r.setScissor(0, y0, 1920, H); r.clear(); r.render(s, cam); });
+};
+window.ready = true;
+</script>
