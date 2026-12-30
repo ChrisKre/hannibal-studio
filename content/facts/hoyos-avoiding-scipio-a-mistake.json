@@ -1,0 +1,15 @@
+{
+  "claim": "Hoyos thinks that avoiding Scipio at the Rhône may have been a mistake: with 46,000 seasoned men Hannibal would hardly have lost to a consul with half as many, and a victory would have opened the easier way along the coast",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c7.3"
+    }
+  ],
+  "hook": "Did he need the Alps at all?",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e69b1b61d7e90cf8e545739a802e15e329acd00cf48cfe9a3658bae427c044c3"
+  }
+}

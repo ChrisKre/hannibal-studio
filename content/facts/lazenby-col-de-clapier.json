@@ -1,0 +1,19 @@
+{
+  "claim": "Lazenby thinks the Col de Clapier meets every condition for Hannibal's pass: it is 2,482 metres high, a spur below the top has a view of the plains of Italy, and close below the summit there is room for an army to camp",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p46"
+    }
+  ],
+  "hook": "High, with a view and room for a camp",
+  "status": "compared",
+  "disputed_by": [
+    "torr-traversette",
+    "hoyos-montgenevre-or-larche",
+    "hoyos-no-pass-shows-the-plain"
+  ],
+  "compared": {
+    "hash": "da31959212176c89d89220c01b7a225055033be67da100d6d0f9a8a843e794f4"
+  }
+}

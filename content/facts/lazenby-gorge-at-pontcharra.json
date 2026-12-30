@@ -1,0 +1,17 @@
+{
+  "claim": "Lazenby thinks it possible that the ambush in the gorge happened between Pontcharra and La Rochette, after the guides had persuaded Hannibal to leave the Isère for what looked like a short cut",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p44"
+    }
+  ],
+  "hook": "Perhaps the trap began with a short cut",
+  "status": "compared",
+  "disputed_by": [
+    "hoyos-tricorii-in-the-gorge"
+  ],
+  "compared": {
+    "hash": "82fc2925c6ef47ea121a2bba32beef6f5ba5df61aaac391369ed77bb5370fced"
+  }
+}

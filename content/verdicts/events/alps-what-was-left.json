@@ -1,8 +1,8 @@
 {
   "event": "alps-what-was-left",
-  "hash": "d36910ff5ed04eadcd2a949740331c48a2cb68389acc3f9de845b09ae913229a",
+  "hash": "b280e9bf19bf26ffed1e8f9617b1ea19b71dfdff7e274efcec55e14694493777",
   "verdict": "supported",
-  "reason": "Polybius 3.56 [3]-[4] gives fifteen days for the Alps, the descent into the plain of the Po and the surviving numbers; Livy 21.38 [1] also has fifteen days. Day 15 is marked as guessed and fits; Hoyos c8.6 reads Polybius as placing the count itself somewhat later, among the Insubres, but Polybius 3.60 [1] treats the figure as the force Hannibal had on entering Italy.",
+  "reason": "Polybius 3.56.3-4 gives fifteen days for the Alps and the surviving 12,000 African and 8,000 Iberian foot and at most 6,000 horse as Hannibal descended into the plain of the Po. Day 15 is marked as guessed and fits this and Livy 21.38.1; Hoyos 2003 c8.6 puts the formal count some days later, but Polybius ties the numbers to the descent.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

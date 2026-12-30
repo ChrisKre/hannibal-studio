@@ -22,5 +22,8 @@
   "status": "compared",
   "compared": {
     "hash": "e69dfd57f52e61cca83551533d2503a4fd9c424afc6e51676b8cb85a8514bd70"
-  }
+  },
+  "disputed_by": [
+    "lazenby-ninth-day-from-the-gorge"
+  ]
 }

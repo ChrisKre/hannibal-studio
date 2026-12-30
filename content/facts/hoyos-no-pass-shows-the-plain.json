@@ -1,0 +1,19 @@
+{
+  "claim": "Hoyos says that no pass an army could use has a view of the plains of northern Italy, and that no route down seems to have a viewing place big enough for 26,000 men; at best, he thinks, Hannibal showed the view to his officers and had them pass it on",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c7.3"
+    }
+  ],
+  "hook": "Perhaps only the officers saw Italy",
+  "status": "compared",
+  "disputed_by": [
+    "view-of-italy",
+    "torr-traversette",
+    "lazenby-col-de-clapier"
+  ],
+  "compared": {
+    "hash": "d82d232ee2ffca28b026655729b224a23c6d825da6bfce4a08758fb8fc61f3b9"
+  }
+}

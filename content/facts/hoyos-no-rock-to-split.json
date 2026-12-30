@@ -1,0 +1,18 @@
+{
+  "claim": "Hoyos rejects Livy's story of the rock split with fire and vinegar: it needs many large trees, while Livy himself and Polybius say the place had none, and the landslide had taken the path away, so there was no place for a huge rock",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c7.3"
+    }
+  ],
+  "hook": "A great fire where no tree grows",
+  "status": "compared",
+  "disputed_by": [
+    "livy-fire-and-vinegar",
+    "lazenby-vinegar-doubted-without-need"
+  ],
+  "compared": {
+    "hash": "527bef80eac6a59783e71e26d6d62f4711c343d43177a37e8b565e3238d745b2"
+  }
+}

@@ -22,7 +22,10 @@
   "hook": "One scholar looks for the pass by its view",
   "status": "compared",
   "disputed_by": [
-    "perrin-clapier-view-and-camp"
+    "perrin-clapier-view-and-camp",
+    "lazenby-col-de-clapier",
+    "hoyos-montgenevre-or-larche",
+    "hoyos-no-pass-shows-the-plain"
   ],
   "compared": {
     "hash": "d912256d5181aa5de482a031154d019ec304c7180585fd6d7b8de179e390cafd"

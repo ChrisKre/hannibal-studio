@@ -26,5 +26,8 @@
   "status": "compared",
   "compared": {
     "hash": "c8f4b9eaebb6c4e0c7a8d70fcfdfa71a93443193ff35a534de4c0c57d54c244c"
-  }
+  },
+  "disputed_by": [
+    "lazenby-snow-from-the-same-autumn"
+  ]
 }
