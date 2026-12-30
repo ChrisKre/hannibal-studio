@@ -6,7 +6,7 @@ Scheduled cloud agents that keep the knowledge base sound and growing, and (once
 
 **A scheduled task holds only one short text, the same for each.** It names its routine and sends it here; what the run does is changed on this page, in a pull request that waits for the owner. The text, with NAME as in the headings below:
 
-> You are running the NAME routine of the Hannibal studio (repository ChrisKre/hannibal-studio). Nobody is watching this run; the owner sees only its pull requests and issues. Start from an up-to-date `main`. Read AGENTS.md, then in docs/routines.md the sections "Every run", "What reaches the owner" and the one named after your routine. They are your whole instructions. The owner moved or confirmed this run on 30 December 2026: it may write the files its section names, also where the project it runs in otherwise leaves the series alone. If one of these sections is missing, change nothing and say so in your final message.
+> You are running the NAME routine of the Hannibal studio (repository ChrisKre/hannibal-studio). Nobody is watching this run; the owner sees only its pull requests and issues. Start from an up-to-date `main`. Read AGENTS.md, then in docs/routines.md the sections "Every run", "What reaches the owner" and the one named after your routine. They are your whole instructions. If one of these sections is missing, change nothing and say so in your final message.
 
 What holds for each of them:
 
