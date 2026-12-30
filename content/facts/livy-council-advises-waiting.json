@@ -22,7 +22,9 @@
   "when": "217 BC",
   "hook": "Every officer said wait; the consul marched",
   "status": "compared",
-  "disputed_by": [],
+  "disputed_by": [
+    "goldsworthy-council-warning-doubted"
+  ],
   "compared": {
     "hash": "ba1fe1a6c46b8026e942bfe46a1fa5db628464579ae416059b4a718dc3f689b9"
   }

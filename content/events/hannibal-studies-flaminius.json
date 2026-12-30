@@ -1,0 +1,26 @@
+{
+  "title": "Hannibal inquires about the man he has to beat",
+  "facts": [
+    "polybius-hannibal-studies-flaminius"
+  ],
+  "who": [
+    "hannibal",
+    "flaminius"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "through-the-marshes"
+  ],
+  "before": [
+    "hannibal-ravages-etruria"
+  ],
+  "topics": [
+    "strategy"
+  ]
+}

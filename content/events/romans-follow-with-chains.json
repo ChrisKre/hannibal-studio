@@ -1,0 +1,24 @@
+{
+  "title": "The Roman army sets out, with a crowd of booty hunters behind it",
+  "facts": [
+    "polybius-chains-for-the-prisoners",
+    "goldsworthy-council-warning-doubted"
+  ],
+  "who": [
+    "flaminius",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-ravages-etruria"
+  ],
+  "before": [
+    "trasimene-battle"
+  ]
+}
