@@ -2,12 +2,17 @@
   "format": 1,
   "script": "alpenuebergang-a",
   "episode": "ueber-die-alpen",
-  "version": 1,
+  "version": 2,
   "fidelity": "board",
   "changes": [
     {
       "version": 1,
       "what": "First storyboard of the Alps half: seven scenes, six cuts, two maps. The pictures are sketches on the real ground; snow in them was added for the sketch only.",
+      "answers": []
+    },
+    {
+      "version": 2,
+      "what": "Scene 1 and Scipio's landing stand where the list of stops says (content/stops/alpenuebergang-a.json, #894): Hannibal halts below the point where the two rivers meet, goes through the Island on the right bank of the Isère and reaches the foot of the mountains farther north than before; the brothers, the Allobroges and Scipio's legions have their places from the same list. Every other card keeps its content; all pictures are drawn again in the newest look. In the sketches of scene 1 the army is drawn smaller than its number. Two open ideas are answered: the strength column at ebene-zahl, and the sky of 218 BC for about 4 seconds at the end of gipfel-schnee (#851), without any words.",
       "answers": []
     }
   ],
@@ -100,7 +105,7 @@
           "do": [
             "move"
           ],
-          "where": "From the Rhône up to the point of the triangle",
+          "where": "Below the point where the Isère meets the Rhône, left bank of both; he comes up from the south",
           "facts": [
             "island-four-days"
           ]
@@ -110,7 +115,7 @@
           "element": "counter.foot",
           "side": "gauls",
           "do": [],
-          "where": "In the triangle, the southern band",
+          "where": "In the triangle, on the hills north of the Isère",
           "facts": [
             "polybius-elder-brother"
           ]
@@ -122,7 +127,7 @@
           "do": [
             "move"
           ],
-          "where": "In the triangle, comes down from the north",
+          "where": "In the triangle, farther north",
           "facts": [
             "polybius-elder-brother"
           ]
@@ -144,21 +149,21 @@
       ],
       "sources": [
         {
-          "element": "heer: From the Rhône up to the point of the triangle",
+          "element": "heer: Below the point where the Isère meets the Rhône, left bank of both; he comes up from the south",
           "tag": "fact",
           "facts": [
             "island-four-days"
           ]
         },
         {
-          "element": "aelterer: In the triangle, the southern band",
+          "element": "aelterer: In the triangle, on the hills north of the Isère",
           "tag": "fact",
           "facts": [
             "polybius-elder-brother"
           ]
         },
         {
-          "element": "juengerer: In the triangle, comes down from the north",
+          "element": "juengerer: In the triangle, farther north",
           "tag": "fact",
           "facts": [
             "polybius-elder-brother"
@@ -168,9 +173,14 @@
           "element": "The Island where the Isère meets the Rhône",
           "tag": "assumed",
           "why": "Its place is disputed (goldsworthy-island-contested); the studio's spot follows one proposal."
+        },
+        {
+          "element": "The exact places, from the list of stops",
+          "tag": "assumed",
+          "why": "content/stops/alpenuebergang-a.json gives a fact for each stop and says what is a guess"
         }
       ],
-      "changed_in": 1
+      "changed_in": 2
     },
     {
       "id": "insel-lohn",
@@ -198,7 +208,7 @@
           "do": [
             "move"
           ],
-          "where": "From the triangle towards the mountains",
+          "where": "Through the triangle, on the right bank of the Isère, 36 km up the river",
           "facts": [
             "polybius-elder-brother"
           ]
@@ -210,7 +220,7 @@
           "do": [
             "move"
           ],
-          "where": "Behind the last men of the column",
+          "where": "Behind the last men of the column, on the same bank",
           "facts": [
             "polybius-elder-brother"
           ]
@@ -243,14 +253,14 @@
       ],
       "sources": [
         {
-          "element": "heer: From the triangle towards the mountains",
+          "element": "heer: Through the triangle, on the right bank of the Isère, 36 km up the river",
           "tag": "fact",
           "facts": [
             "polybius-elder-brother"
           ]
         },
         {
-          "element": "aelterer: Behind the last men of the column",
+          "element": "aelterer: Behind the last men of the column, on the same bank",
           "tag": "fact",
           "facts": [
             "polybius-elder-brother"
@@ -267,9 +277,14 @@
           "element": "The younger brother's way out",
           "tag": "invented",
           "why": "No source says where he went"
+        },
+        {
+          "element": "The exact places, from the list of stops",
+          "tag": "assumed",
+          "why": "content/stops/alpenuebergang-a.json gives a fact for each stop and says what is a guess"
         }
       ],
-      "changed_in": 1
+      "changed_in": 2
     },
     {
       "id": "weg-fuehrer",
@@ -295,7 +310,7 @@
           "element": "counter.column",
           "side": "carthage",
           "do": [],
-          "where": "Before the first mountains",
+          "where": "On the right bank of the Isère, 58 km up the river, the last open land before the mountains",
           "facts": [
             "polybius-no-divine-guide"
           ]
@@ -328,7 +343,7 @@
       ],
       "sources": [
         {
-          "element": "heer: Before the first mountains",
+          "element": "heer: On the right bank of the Isère, 58 km up the river, the last open land before the mountains",
           "tag": "fact",
           "facts": [
             "polybius-no-divine-guide"
@@ -345,9 +360,14 @@
           "element": "The ways of the earlier Celtic armies",
           "tag": "invented",
           "why": "Polybius says that they crossed, not where"
+        },
+        {
+          "element": "The exact places, from the list of stops",
+          "tag": "assumed",
+          "why": "content/stops/alpenuebergang-a.json gives a fact for each stop and says what is a guess"
         }
       ],
-      "changed_in": 1
+      "changed_in": 2
     },
     {
       "id": "weg-fluss",
@@ -375,7 +395,7 @@
           "do": [
             "move"
           ],
-          "where": "Along the river, up to the foot of the mountains",
+          "where": "Up the Isère to the foot of the mountains",
           "facts": [
             "river-not-named"
           ]
@@ -387,7 +407,7 @@
           "do": [
             "move"
           ],
-          "where": "Behind the column",
+          "where": "Behind the column, in the same valley",
           "facts": [
             "allobroges-wait-for-the-escort"
           ]
@@ -397,7 +417,7 @@
           "element": "counter.foot",
           "side": "gauls",
           "do": [],
-          "where": "On the heights beside the way",
+          "where": "On the steep slopes east of the way, out of reach of the horse",
           "facts": [
             "allobroges-wait-for-the-escort"
           ]
@@ -418,21 +438,21 @@
       ],
       "sources": [
         {
-          "element": "heer: Along the river, up to the foot of the mountains",
+          "element": "heer: Up the Isère to the foot of the mountains",
           "tag": "fact",
           "facts": [
             "river-not-named"
           ]
         },
         {
-          "element": "aelterer: Behind the column",
+          "element": "aelterer: Behind the column, in the same valley",
           "tag": "fact",
           "facts": [
             "allobroges-wait-for-the-escort"
           ]
         },
         {
-          "element": "allobroger: On the heights beside the way",
+          "element": "allobroger: On the steep slopes east of the way, out of reach of the horse",
           "tag": "fact",
           "facts": [
             "allobroges-wait-for-the-escort"
@@ -442,9 +462,14 @@
           "element": "The river is the Isère",
           "tag": "assumed",
           "why": "Polybius does not name it (river-not-named); the script does not either, so no name stands on the map."
+        },
+        {
+          "element": "The exact places, from the list of stops",
+          "tag": "assumed",
+          "why": "content/stops/alpenuebergang-a.json gives a fact for each stop and says what is a guess"
         }
       ],
-      "changed_in": 1
+      "changed_in": 2
     },
     {
       "id": "weg-berge",
@@ -472,7 +497,7 @@
           "do": [
             "move"
           ],
-          "where": "Into the first valley",
+          "where": "Into the first valley, up the Arc",
           "facts": [
             "allobroges-wait-for-the-escort"
           ]
@@ -495,7 +520,7 @@
           "element": "counter.foot",
           "side": "gauls",
           "do": [],
-          "where": "On the heights ahead",
+          "where": "On the steep slopes above the road ahead",
           "facts": [
             "allobroges-wait-for-the-escort"
           ]
@@ -516,7 +541,7 @@
       "sound": "Wind",
       "sources": [
         {
-          "element": "heer: Into the first valley",
+          "element": "heer: Into the first valley, up the Arc",
           "tag": "fact",
           "facts": [
             "allobroges-wait-for-the-escort"
@@ -530,7 +555,7 @@
           ]
         },
         {
-          "element": "allobroger: On the heights ahead",
+          "element": "allobroger: On the steep slopes above the road ahead",
           "tag": "fact",
           "facts": [
             "allobroges-wait-for-the-escort"
@@ -542,9 +567,14 @@
           "facts": [
             "livy-mountains-up-close"
           ]
+        },
+        {
+          "element": "The exact places, from the list of stops",
+          "tag": "assumed",
+          "why": "content/stops/alpenuebergang-a.json gives a fact for each stop and says what is a guess"
         }
       ],
-      "changed_in": 1
+      "changed_in": 2
     },
     {
       "id": "erste-plan",
@@ -2447,7 +2477,7 @@
         "end": "The same: the camera stands still",
         "why": "One place, one view, no cut inside the scene"
       },
-      "happens": "The light goes. The snow line comes down the slopes towards the camp, where a few fires burn.",
+      "happens": "The light goes. The snow line comes down the slopes towards the camp, where a few fires burn. In the last 4 seconds the clouds open once and we look up from the camp: the real sky of 218 BC over the black ridge, the Pleiades low above it. Nobody explains it, and no date and no name stands there.",
       "layers": [
         "ground",
         "rivers",
@@ -2486,7 +2516,8 @@
       },
       "effects": [
         "Weather: snowfall on the heights, wind",
-        "Cannot be drawn yet: snow that grows downwards"
+        "Cannot be drawn yet: snow that grows downwards",
+        "Cannot be drawn yet: the sky of 218 BC over the ridge, looked at from the ground (#851). Its picture is from the lab"
       ],
       "words": [
         "Date plate: 'Anfang November?'"
@@ -2524,9 +2555,22 @@
           "facts": [
             "lazenby-summit-early-november"
           ]
+        },
+        {
+          "element": "The sky: the stars reckoned for 218 BC over this skyline",
+          "tag": "reckoned",
+          "facts": [
+            "pleiades-setting"
+          ],
+          "why": "It proves neither the day nor the pass, so nothing on screen claims one"
+        },
+        {
+          "element": "The gap in the clouds and the look upwards",
+          "tag": "invented",
+          "why": "A small extra for attentive eyes; no source describes the sky that night"
         }
       ],
-      "changed_in": 1
+      "changed_in": 2
     },
     {
       "id": "gipfel-blick",
@@ -2754,7 +2798,7 @@
           "do": [
             "land"
           ],
-          "where": "On the coast near Pisa",
+          "where": "Off the coast of Pisa",
           "facts": [
             "scipio-waits-on-the-po"
           ]
@@ -2766,7 +2810,7 @@
           "do": [
             "move"
           ],
-          "where": "From Pisa through Etruria to the plain of the Po",
+          "where": "From Pisa through Etruria to the right bank of the Po, south of Placentia",
           "facts": [
             "scipio-waits-on-the-po"
           ]
@@ -2778,7 +2822,7 @@
           "do": [
             "move"
           ],
-          "where": "In the plain, join him",
+          "where": "In the plain south of Placentia, join him",
           "facts": [
             "scipio-waits-on-the-po"
           ]
@@ -2790,7 +2834,7 @@
           "do": [
             "appear"
           ],
-          "where": "In the plain of the Po",
+          "where": "In the plain south of Placentia, on the right bank of the Po",
           "facts": [
             "scipio-waits-on-the-po"
           ]
@@ -2811,28 +2855,28 @@
       "sound": "Waves, very short",
       "sources": [
         {
-          "element": "schiff: On the coast near Pisa",
+          "element": "schiff: Off the coast of Pisa",
           "tag": "fact",
           "facts": [
             "scipio-waits-on-the-po"
           ]
         },
         {
-          "element": "scipio: From Pisa through Etruria to the plain of the Po",
+          "element": "scipio: From Pisa through Etruria to the right bank of the Po, south of Placentia",
           "tag": "fact",
           "facts": [
             "scipio-waits-on-the-po"
           ]
         },
         {
-          "element": "legionen: In the plain, join him",
+          "element": "legionen: In the plain south of Placentia, join him",
           "tag": "fact",
           "facts": [
             "scipio-waits-on-the-po"
           ]
         },
         {
-          "element": "lager-rom: In the plain of the Po",
+          "element": "lager-rom: In the plain south of Placentia, on the right bank of the Po",
           "tag": "fact",
           "facts": [
             "scipio-waits-on-the-po"
@@ -2842,9 +2886,14 @@
           "element": "His exact way and the place of the camp",
           "tag": "invented",
           "why": "Polybius names Pisa, Etruria and the plain of the Po"
+        },
+        {
+          "element": "The exact places, from the list of stops",
+          "tag": "assumed",
+          "why": "content/stops/alpenuebergang-a.json gives a fact for each stop and says what is a guess"
         }
       ],
-      "changed_in": 1
+      "changed_in": 2
     },
     {
       "id": "abstieg-schnee",
@@ -3483,7 +3532,7 @@
         "end": "The same: the camera stands still",
         "why": "One place, one view, no cut inside the scene"
       },
-      "happens": "Two lines, one under the other: what he had at the Rhône, what he has now. Beside the army the missing men stand for a moment as empty outlines, then they fade.",
+      "happens": "Two lines, one under the other: what he had at the Rhône, what he has now. Beside the army the missing men stand for a moment as empty outlines, then they fade. The strength column beside Hannibal's banner, known from episode 3, sinks with the numbers.",
       "layers": [
         "ground",
         "rivers",
@@ -3534,7 +3583,8 @@
       },
       "effects": [
         "Weather: clear. The white peaks belong to the look of the campaign map and claim no weather",
-        "Cannot be drawn yet: the missing men as outlines (the tool 'field of losses', not built)"
+        "Cannot be drawn yet: the missing men as outlines (the tool 'field of losses', not built)",
+        "Cannot be drawn yet: a strength column beside a banner that shrinks (begun in episode 3)"
       ],
       "words": [
         "'An der Rhône: 38.000 zu Fuß · 8.000 Reiter'",
@@ -3578,7 +3628,7 @@
           ]
         }
       ],
-      "changed_in": 1
+      "changed_in": 2
     },
     {
       "id": "ebene-ende",
@@ -3674,6 +3724,22 @@
         }
       ],
       "changed_in": 1
+    }
+  ],
+  "ideas": [
+    {
+      "id": "strength-squares-across-episodes",
+      "state": "used",
+      "beats": [
+        "ebene-zahl"
+      ]
+    },
+    {
+      "id": "star-over-the-pass",
+      "state": "used",
+      "beats": [
+        "gipfel-schnee"
+      ]
     }
   ]
 }

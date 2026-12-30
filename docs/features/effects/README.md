@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **State** | Eleven effects are built and a scene file can call them |
+| **State** | Twelve effects are built and a scene file can call them |
 | **Still open** | [proposal.md](proposal.md): what a picture may show beyond its fact, and a list of wishes |
 | **Decided in** | [style guide](../../style.md#ink-plus-depth) (how fire, smoke and camps look) |
 
@@ -20,6 +20,7 @@ An effect follows from its second and a few numbers (where, when, how strong) al
 | Smoke signal | `smoke` | A column that keeps its height on the picture and thins at the end |
 | Strike | `flashes` | A burst of light and a ring that widens |
 | Javelins and arrows | `volleys` | They leave the men who throw, fly in an arc and stay stuck in shields and ground; with `pins` they nail shields together, which the men throw away ([format](../encounters/formats.md#javelins-and-arrows)) |
+| Making camp (a trial) | `halts` | Men leave their ranks, dig, fetch wood, raise tents, rest by fires and fall in again; ditch and palisade stay ([format](../encounters/formats.md#an-army-makes-camp)) |
 | Fight | `fights` | Two units close up and push; the losing one is driven back and loosens |
 | Movement | `arrows` | An arched arrow that grows |
 | Highlight | `highlights` | A warm glow runs along a line, such as a river |

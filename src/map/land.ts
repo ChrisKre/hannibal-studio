@@ -98,7 +98,7 @@ export function buildLand(root: string, name: string): string[] {
   const dir = join(root, "data", "cache", "map", name);
   if (!existsSync(join(dir, "stage.json"))) throw new Error(`stage ${name} is not built. Run: npm run map -- build ${name}`);
   const s = JSON.parse(readFileSync(join(dir, "stage.json"), "utf8")) as Stage;
-  if (s.box.cell > SQUARE || !s.relief) throw new Error(`stage ${name}: needs heights and cells of at most ${SQUARE} m`);
+  if (SQUARE % s.box.cell || !s.relief) throw new Error(`stage ${name}: needs heights, and cells that fill a square of ${SQUARE} m. Take the widest map of the series`);
   const relief = readFileSync(join(dir, "relief.bin"));
   const l = landOf({ west: s.box.west, north: s.box.north, w: s.width, h: s.height, cell: s.box.cell }, heights(relief, s.width, s.height, s.relief.top, s.relief.fine), (i) => (relief[4 * i + 2]! & 5) !== 0, createHash("sha256").update(relief).digest("hex"));
   const file = packLand(l);

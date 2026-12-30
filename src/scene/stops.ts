@@ -1,19 +1,22 @@
 /**
- * Where every army stops (#894, a trial for the handover from the Rhône film to the Alps half). `content/stops/SCRIPT.json`
+ * Where every army stops (#894, the rule for every new and changed storyboard since 30 Dec 2026). `content/stops/SCRIPT.json`
  * says of each stop on the campaign map where it is, what ground lies there, what the men do and what it rests on, and this
  * file holds it against the map, the scene or storyboard it belongs to, and the film before. It works from the storyboard on,
- * before anything is drawn. Only a script with such a file is looked at. The format: docs/features/scenes/formats.md#stops.
+ * before anything is drawn, and once there are sketches or scenes it holds those against it too. The format: docs/features/scenes/formats.md#stops.
  */
+import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { type Land, LANDS, type LandMap, landAt, readLand } from "../map/land.ts";
-import { forward, type Projection } from "../map/projection.ts";
+import { forward, inverse, type Projection } from "../map/projection.ts";
 import { readGround } from "../map/ground-pack.ts";
 import type { World } from "../map/world.ts";
 import type { Rivers } from "../web/ground.ts";
 import { type Course, linesOf, sideOf } from "./banks.ts";
 import type { Brief } from "./brief.ts";
+import { MAP_CELL } from "./block-ground.ts";
 import { momentOf, type Pair, type Scene, timeOf } from "./model.ts";
+import { picturesOf } from "./pictures.ts";
 import { shownSpans } from "./shown.ts";
 
 export const DOING = ["camp", "halt", "march", "wait", "guard", "watch", "fight", "aboard"] as const;
@@ -39,8 +42,8 @@ export interface Stop extends Based {
   army: string;
   /** A part that stands somewhere else, such as the waiting ships: it is followed by itself and not handed over. */
   part?: string;
-  /** The second of a scene, or the card of the storyboard; the group or the entry of its cast. */
-  on: { scene: string; group: string; at: string } | { card: string; cast: string };
+  /** The second of a scene, or the card of the storyboard; the group or the entry of its cast, where the card has a cast. */
+  on: { scene: string; group: string; at: string } | { card: string; cast?: string };
   /** The event of the story it belongs to: its place in time. */
   event: string;
   place: StopPlace;
@@ -56,15 +59,18 @@ export interface Stop extends Based {
 export interface Stops {
   format: 1;
   script: string;
+  /** The widest map of the script; stops told on its other wide maps lie on it too. */
   stage: string;
   /** The script of the film before, whose last stops this one takes over. */
   after?: string;
+  /** Without `after`: why nothing is taken over. */
+  begins?: string;
   /** The beats or cards looked at: everybody in them has a stop. */
   covers: string[];
   rivers: { id: string; name: string; through: [number, number]; either?: string }[];
   stops: Stop[];
   /** Who is in a picture but never stands in it, such as an army of old that only passes, and why. */
-  passing?: { card: string; cast: string; why: string }[];
+  passing?: { card: string; cast?: string; why: string }[];
   /** Armies of the film before that this one does not show, and why. */
   leaves?: { army: string; why: string }[];
 }
@@ -78,6 +84,15 @@ export interface StopsContext {
   before: (script: string) => Stops | null;
   scene: (id: string) => Scene;
   brief: (script: string) => Brief | null;
+  /** What is drawn of a script on wide maps: its scenes, else its sketches, each with its places turned into metres of this stage. */
+  drawings?: (script: string) => Drawing[];
+}
+export interface Drawing {
+  name: string;
+  scene: Scene;
+  /** The seconds looked at for a card. */
+  at: (card: string) => number[];
+  here: (p: Pair) => Pair;
 }
 export interface StopAt {
   stop: Stop;
@@ -205,14 +220,17 @@ export function stopProblems(f: Stops, c: StopsContext): string[] {
   }
   // No silent moves: from stop to stop, and from the film before.
   const before = f.after ? c.before(f.after) : null;
+  if (!f.after && !f.begins?.trim()) out.push('name in "after" the script of the film before, or say in "begins" why nothing is taken over');
   if (f.after && !before) out.push(`the film before, ${f.after}, has no stops: content/stops/${f.after}.json`);
   const handed = before ? lastStops(stopsAt(before, c)) : new Map<string, StopAt>();
   const last = new Map<string, { stop: Stop; at: Pair; from: string }>([...handed].map(([k, v]) => [k, { stop: v.stop, at: v.at, from: `the film before (${f.after}, ${v.stop.id})` }]));
+  const from = new Map<Stop, Pair>();
   for (const s of f.stops) {
     const p = placed.get(s);
     if (!p) continue;
     const was = last.get(armyKey(s));
     last.set(armyKey(s), { stop: s, at: p, from: `stop ${s.id}` });
+    from.set(s, was?.at ?? p);
     if (!was) continue;
     const d = far(was.at, p);
     if (d > SAME_PLACE && !s.came) out.push(`stop ${s.id}: ${armyKey(s)} stands ${km(d)} from where ${was.from} left it. Name the march, the voyage or the jump in time in "came", or let it stand there`);
@@ -229,7 +247,9 @@ export function stopProblems(f: Stops, c: StopsContext): string[] {
     if (!on) out.push(`${at}: say in "on" which card or which second of a scene it is`);
     else if ("card" in on) {
       if (!f.covers.includes(on.card)) out.push(`${at}: the card ${on.card} is not in "covers"`);
-      if (!brief?.beats.find((b) => b.id === on.card)?.cast?.some((e) => e.id === on.cast)) out.push(`${at}: the storyboard has no "${on.cast}" on a card ${on.card}`);
+      const card = brief?.beats.find((b) => b.id === on.card);
+      if (!card) out.push(`${at}: the storyboard has no card ${on.card}`);
+      else if (on.cast || card.cast?.length ? !card.cast?.some((e) => e.id === on.cast) : false) out.push(`${at}: the storyboard has no "${on.cast ?? "?"}" on the card ${on.card}`);
     } else {
       try {
         if (!scenes.has(on.scene)) scenes.set(on.scene, c.scene(on.scene));
@@ -249,7 +269,13 @@ export function stopProblems(f: Stops, c: StopsContext): string[] {
       }
     }
   }
-  for (const b of brief ? brief.beats.filter((q) => f.covers.includes(q.id)) : []) for (const e of b.cast ?? []) if (TROOPS.test(e.element) && !f.stops.some((s) => s.on && "card" in s.on && s.on.card === b.id && s.on.cast === e.id) && !f.passing?.some((q) => q.card === b.id && q.cast === e.id && q.why?.trim())) out.push(`card ${b.id}: ${e.id} has no stop. Give it one, or say in "passing" why it never stands`);
+  const passes = (card: string, cast?: string) => f.passing?.some((q) => q.card === card && q.cast === cast && q.why?.trim());
+  for (const b of brief ? brief.beats.filter((q) => f.covers.includes(q.id)) : []) {
+    const here = f.stops.filter((s) => s.on && "card" in s.on && s.on.card === b.id);
+    if (!b.cast?.length) {
+      if (!here.length && !passes(b.id)) out.push(`card ${b.id}: has no stop. Give each army on it one, or say in "passing" why nobody stands there`);
+    } else for (const e of b.cast) if (TROOPS.test(e.element) && !here.some((s) => "card" in s.on && s.on.cast === e.id) && !passes(b.id, e.id)) out.push(`card ${b.id}: ${e.id} has no stop. Give it one, or say in "passing" why it never stands`);
+  }
   if (brief) for (const id of f.covers) if (!brief.beats.some((b) => b.id === id)) out.push(`"covers" names a card "${id}" the storyboard does not have`);
   for (const [name, sc] of scenes) for (const id of f.covers) {
     const beat = sc.beats.find((b) => b.id === id);
@@ -265,7 +291,64 @@ export function stopProblems(f: Stops, c: StopsContext): string[] {
       if (TROOPS.test(of.element ?? "") && !has) out.push(`scene ${name}, beat ${id}: ${g} is in the picture at its end and has no stop`);
     }
   }
+  if (brief) out.push(...drawnProblems(f, c, placed, from));
   return out;
+}
+
+/** How far to a way from one place to another. */
+function offWay(p: Pair, a: Pair, b: Pair): number {
+  const [dx, dy] = [b[0] - a[0], b[1] - a[1]];
+  const u = Math.min(1, Math.max(0, ((p[0] - a[0]) * dx + (p[1] - a[1]) * dy) / (dx * dx + dy * dy || 1)));
+  return far(p, [a[0] + u * dx, a[1] + u * dy]);
+}
+/** The pictures of the cards against their stops: an army stands at its stop of this card, or is on the way there from the last one. */
+function drawnProblems(f: Stops, c: StopsContext, placed: ReadonlyMap<Stop, Pair>, from: ReadonlyMap<Stop, Pair>): string[] {
+  const out: string[] = [];
+  const drawings = c.drawings?.(f.script) ?? [];
+  for (const card of f.covers) {
+    const looks = drawings.flatMap((d) => d.at(card).map((t) => ({ d, marks: momentOf(d.scene, t).marks.filter((n) => n.alpha > 0.3) })));
+    if (!looks.length) continue;
+    const stops = f.stops.filter((s) => s.on && "card" in s.on && s.on.card === card && placed.has(s));
+    for (const army of new Set(stops.map((s) => s.army))) {
+      const mine = stops.filter((s) => s.army === army);
+      let shown = false;
+      for (const { d, marks } of looks) for (const g of d.scene.file.groups.filter((q) => q.for === army)) {
+        const m = marks.filter((n) => n.group === g.id);
+        if (!m.length) continue;
+        shown = true;
+        const mid = d.here([m.reduce((a, n) => a + n.x, 0) / m.length, m.reduce((a, n) => a + n.y, 0) / m.length]);
+        // The road bends round what lies between two stops, so a long way has more room than a short one.
+        const off = Math.min(...mine.map((s) => offWay(mid, from.get(s)!, placed.get(s)!) - far(from.get(s)!, placed.get(s)!) / 4));
+        if (off > SAME_PLACE) out.push(`card ${card}: ${d.name} draws ${army} (${g.id}) at ${mid.map(Math.round).join(", ")}, ${km(Math.min(...mine.map((s) => far(mid, placed.get(s)!))))} from its stop and not on the way there`);
+      }
+      if (!shown) out.push(`card ${card}: ${[...new Set(looks.map((l) => l.d.name))].join(", ")} shows nobody who is ${army}. Say it in the group's "for", or draw it`);
+    }
+  }
+  return [...new Set(out)];
+}
+
+/** Whether a stage is a wide map: cells above 100 m, as for the counted armies. */
+export function isWide(root: string, stage: string): boolean {
+  const file = join(root, "data", "map", `${stage}.json`);
+  if (!existsSync(file)) return false;
+  const s = JSON.parse(readFileSync(file, "utf8")) as { stage?: { cell?: number } };
+  return (s.stage?.cell ?? 0) > MAP_CELL;
+}
+/** What of a storyboard decides where its armies stand on wide maps. When it changes, the board needs its stops. */
+export const boardHash = (b: Pick<Brief, "beats">, wide: (stage: string) => boolean): string => createHash("sha256").update(JSON.stringify(b.beats.filter((x) => wide(x.stage)).map((x) => [x.id, x.stage, x.cast?.length ? x.cast : x.happens]))).digest("hex").slice(0, 16);
+/** The storyboards from before the rule, each with its hash then: `data/stops-before.json`. */
+export const boardsBefore = (root: string): Record<string, string> => {
+  const file = join(root, "data", "stops-before.json");
+  return existsSync(file) ? (JSON.parse(readFileSync(file, "utf8")) as { boards: Record<string, string> }).boards : {};
+};
+/** The rule: a new or changed storyboard has a stop for every wide card, before the owner sees it. */
+export function boardProblems(id: string, b: Pick<Brief, "beats">, f: Stops | null, before: Record<string, string>, wide: (stage: string) => boolean): string[] {
+  const cards = b.beats.filter((x) => wide(x.stage) && (!x.cast || x.cast.some((e) => TROOPS.test(e.element)))).map((x) => x.id);
+  if (!cards.length || before[id] === boardHash(b, wide)) return [];
+  const without = cards.filter((x) => !f?.covers.includes(x));
+  if (!without.length) return [];
+  const why = before[id] ? "changed since the rule of the stops" : "is new";
+  return [`${why} and does not say where its armies stand on the wide map (${without.length} of ${cards.length} cards: ${without.slice(0, 5).join(", ")}${without.length > 5 ? " …" : ""}). Write content/stops/${id}.json (docs/features/scenes/formats.md#stops)`];
 }
 
 export const stopsDir = (root: string) => join(root, "content", "stops");
@@ -275,14 +358,37 @@ export const readStops = (root: string, script: string): Stops | null => {
 };
 export const stopFiles = (root: string): string[] => (existsSync(stopsDir(root)) ? readdirSync(stopsDir(root)).filter((x) => x.endsWith(".json")).map((x) => x.slice(0, -5)).sort() : []);
 /** What the check needs of the repository for the stage of this file. */
-export function stopsContext(root: string, stage: string, more: { world: World; fact: (id: string) => boolean; scene: (id: string) => Scene }): StopsContext {
+export function stopsContext(root: string, stage: string, more: { world: World; fact: (id: string) => boolean; scene: (id: string, folder?: "scenes" | "sketches") => Scene }): StopsContext {
   const ground = readGround(root, stage);
   const land = readLand(root, stage);
   if (!ground || !land) throw new Error(`the stage ${stage} has no small map of its land. Run: npm run map -- build ${stage}, then npm run map -- land ${stage}`);
-  const projection = (JSON.parse(readFileSync(join(root, "data", "map", `${stage}.json`), "utf8")) as { projection: Projection }).projection;
+  const projectionOf = (name: string) => (JSON.parse(readFileSync(join(root, "data", "map", `${name}.json`), "utf8")) as { projection: Projection }).projection;
+  const projection = projectionOf(stage);
   const brief = (id: string): Brief | null => {
     const file = join(root, "content", "briefs", `${id}.json`);
     return existsSync(file) ? (JSON.parse(readFileSync(file, "utf8")) as Brief) : null;
   };
-  return { ...more, land, rivers: ground.rivers, metres: ([lon, lat]) => forward(projection, lon, lat), before: (id) => readStops(root, id), brief };
+  const drawings = (script: string): Drawing[] => {
+    const all = (folder: "scenes" | "sketches") => {
+      const dir = join(root, "content", folder);
+      return (existsSync(dir) ? readdirSync(dir).filter((x) => x.endsWith(".json")).sort() : []).flatMap((x): Drawing[] => {
+        const file = JSON.parse(readFileSync(join(dir, x), "utf8")) as { script?: string; stage: string };
+        if (file.script !== script || !isWide(root, file.stage)) return [];
+        const name = x.slice(0, -5);
+        const scene = more.scene(name, folder);
+        const p = projectionOf(file.stage);
+        const here = file.stage === stage ? (q: Pair) => q : (q: Pair): Pair => forward(projection, ...inverse(p, ...q));
+        const at = (card: string) => {
+          const b = scene.beats.find((q) => q.id === card);
+          if (folder === "sketches") return picturesOf(name, scene).filter((q) => q.beat === card).map((q) => q.t);
+          return b && shownSpans(scene).some(([from, to]) => b.end - 0.1 >= from && b.end - 0.1 <= to) ? [b.end - 0.1] : [];
+        };
+        return [{ name: `the ${folder === "scenes" ? "scene" : "sketch"} ${name}`, scene, at, here }];
+      });
+    };
+    // A card that a scene shows is no longer held against its sketch.
+    const scenes = all("scenes");
+    return [...scenes, ...all("sketches").map((d) => ({ ...d, at: (card: string) => (scenes.some((q) => q.at(card).length) ? [] : d.at(card)) }))];
+  };
+  return { ...more, drawings, land, rivers: ground.rivers, metres: ([lon, lat]) => forward(projection, lon, lat), before: (id) => readStops(root, id), brief };
 }
