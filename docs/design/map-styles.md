@@ -1,6 +1,6 @@
 # Map styles for the data series
 
-**Open, not decided.** Six looks for the new series of map explainers, tried as prototypes outside the engine. All show the same place and the same data, so that only the look differs. The owner picks; nothing here is a rule yet, and the block style of Hannibal is not touched.
+**Decided on 30 December 2026** ([decisions](../decisions.md#the-look)): the video idea comes first, then its map. All six looks below stay as a palette, and a video may get a new one. They are prototypes outside the engine. All show the same place and the same data, so that only the look differs. The block style of Hannibal is not touched.
 
 ## The test
 
@@ -26,9 +26,9 @@
 ![Coloured sand](map-styles/farbiger-sand.jpg)
 ![Map of numbers](map-styles/zahlenkarte.jpg)
 
-## Recommendation
+## Choosing one for a video
 
-**Cut paper as the main look, lines of light as the second** for moments where two values matter or the view should fly. Both exist as clips of 13 and 11 seconds.
+The table above says what each is good for. Cut paper and lines of light exist as clips of 13 and 11 seconds; they were the recommendation for a fixed look, which the owner did not want.
 
 ## What we learned
 
