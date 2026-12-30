@@ -458,20 +458,6 @@ export class BlockView {
       x.quadraticCurveTo((a[0] + d[0]) / 2, (a[1] + d[1]) / 2 + 5 * fine, ...d);
       x.stroke();
     }
-    // What a fire lights round it; its flames are in the picture itself.
-    for (const f of p.camps.glows) {
-      const [X, Y] = this.r.px(f.x, f.y, f.z);
-      const r = (f.r / p.view.mpu) * u;
-      const flicker = 0.85 + 0.15 * Math.sin(t * 3.1 + f.id * 1.7) * Math.sin(t * 1.9 + f.id * 0.9);
-      const g = x.createRadialGradient(X, Y, 0, X, Y, r);
-      g.addColorStop(0, `rgba(255, 140, 50, ${(0.2 * flicker * f.alpha).toFixed(4)})`);
-      g.addColorStop(1, "rgba(255, 90, 20, 0)");
-      x.save();
-      x.globalCompositeOperation = "lighter";
-      x.fillStyle = g;
-      x.fillRect(X - r, Y - r, 2 * r, 2 * r);
-      x.restore();
-    }
   }
 
   /** Effects and words. */

@@ -97,6 +97,12 @@ float n=fb(q/5.+7.);c=mix(c,vec3(.150,.099,.051)*(.62+.7*n),smoothstep(-1.5,1.5,
 /** Ground that fights have trodden bare. */
 const TRODDEN_MAIN = "\nif(tro>.5){vec2 k=(wp.xz-trb.xy)/trb.zw;if(k.x>0.&&k.x<1.&&k.y>0.&&k.y<1.){float q=texture2D(tr,k).r;q=smoothstep(.06,.95,q*(.55+.9*fb(wp.xz/26.))+.12*(q>0.?n1(wp.xz/7.)-.5:0.));diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.150,.105,.062)*(.6+.8*fb(wp.xz/14.+3.)),.78*q);}}";
 
+/** What the hour and the weather do to the ground: water is dark at night, wet land is darker and stands in puddles, snow lies. wet: rain, night. */
+const WEATHERED = (shore: string, unit: string) => `{float dry=smoothstep(-2.,3.,${shore});vec3 c=diffuseColor.rgb;vec2 k=wp.xz/(${unit}*grain.x);
+float gl=smoothstep(.16,.42,dot(c,vec3(.3,.59,.11)));c=mix(mix(c,mix(vec3(dot(c,vec3(.3,.59,.11))),c,.62)*mix(.42,1.2,gl),wet.y),c,dry);c*=mix(1.,.62,wet.x*dry);
+float up=normalize(wn).y,pud=smoothstep(.60,.74,fb(k/7.+61.)+.16*(fb(k/2.)-.5))*smoothstep(.93,.985,up)*dry*wet.x;c=mix(c,vec3(.11,.13,.155),pud*.5);
+float sn=airSnow(wp.xz,up,${unit}*grain.x*1.6)*dry;c=mix(c,vec3(.41,.46,.55)*(.82+.36*fb(k/4.+9.)),sn*.94);diffuseColor.rgb=c;}`;
+
 /** Cells along one side of a square of ground. */
 const SQUARE = 100;
 /** Squares kept at most; those longest out of view go first. */
@@ -174,7 +180,7 @@ export class Land {
       cp: { value: Array.from({ length: CAMPS }, () => new T.Vector4()) },
       tw: { value: Array.from({ length: TOWNS }, () => new T.Vector4()) }, tc: { value: Array.from({ length: TOWNS }, () => new T.Vector4()) },
       tl: { value: Array(TOWNS).fill(0) }, tn: { value: Array.from({ length: SMALL_TOWNS }, () => new T.Vector4()) }, tk: { value: Array.from({ length: SMALL_TOWNS }, () => new T.Color()) }, ...holeUniforms(TOWNS),
-      tr: { value: null }, trb: { value: new T.Vector4(0, 0, 1, 1) }, tro: { value: 0 },
+      tr: { value: null }, trb: { value: new T.Vector4(0, 0, 1, 1) }, tro: { value: 0 }, wet: { value: new T.Vector2() },
       rt: { value: null }, px: { value: 1 }, ra: { value: 0 }, cC: { value: realmColour(0) }, cR: { value: realmColour(1) },
     };
     const holes = HOLES(TOWNS);
@@ -182,8 +188,8 @@ export class Land {
       Object.assign(q.uniforms, this.U);
       q.vertexShader = q.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 wp;varying vec3 wn;").replace("#include <begin_vertex>", "#include <begin_vertex>\nwp=position;wn=normal;");
       q.fragmentShader = q.fragmentShader
-        .replace("#include <common>", `#include <common>\nvarying vec3 wp;varying vec3 wn;uniform float tm,wide;uniform vec2 flow;uniform vec3 grain;uniform sampler2D gt;uniform vec4 gb;uniform sampler2D tr;uniform vec4 trb;uniform float tro;${NOISE}\n${GRAIN}\n${map ? MAP_FS : GROUND_FS}\n${SOIL_FS}\n${whole ? "" : holes}`)
-        .replace("#include <map_fragment>", `${whole ? "" : "hole(wp.xz);"}${map ? mapMain(g.drawn?.heights) : GROUND_MAIN + TRODDEN_MAIN}\ndiffuseColor.rgb=soil(diffuseColor.rgb,wp.xz);`)
+        .replace("#include <common>", `#include <common>\nvarying vec3 wp;varying vec3 wn;uniform float tm,wide;uniform vec2 flow;uniform vec3 grain;uniform sampler2D gt;uniform vec4 gb;uniform sampler2D tr;uniform vec4 trb;uniform float tro;uniform vec2 wet;${NOISE}\n${GRAIN}\n${map ? MAP_FS : GROUND_FS}\n${SOIL_FS}\n${whole ? "" : holes}`)
+        .replace("#include <map_fragment>", `${whole ? "" : "hole(wp.xz);"}${map ? mapMain(g.drawn?.heights) : GROUND_MAIN + TRODDEN_MAIN}\ndiffuseColor.rgb=soil(diffuseColor.rgb,wp.xz);${map ? WEATHERED("(texture2D(gt,(wp.xz-gb.xy)/gb.zw).r*255.-128.)*.1", "800.") : WEATHERED("(texture2D(gt,(wp.xz-gb.xy)/gb.zw).r-128./255.)*1020.-wide", "5.")}`)
         // Water has no grain. The land's rock begins where its colour does.
         .replace("#include <normal_fragment_maps>", map
           ? grained(800, [0.03, 0.14], FINISH.grain.campaign, "smoothstep(-.3,.7,(texture2D(gt,(wp.xz-gb.xy)/gb.zw).r*255.-128.)*.1)")
@@ -232,6 +238,16 @@ export class Land {
     let top = 0;
     for (let j = j0; j <= j1; j++) for (let i = i0; i <= i1; i++) top = Math.max(top, l.z[j * l.w + i]!);
     return Math.max(0, top * this.g.raise - y0);
+  }
+
+  /** The lowest land in a box: mist lies there. */
+  lowest(box: number[]): number {
+    const l = this.levels.find((q) => q.cell >= (this.g.map ? 16000 : 160)) ?? this.levels.at(-1)!;
+    const [i0, i1] = [box[0]!, box[2]!].map((x) => Math.max(0, Math.min(l.w - 1, Math.floor((x - this.g.west) / l.cell)))) as [number, number];
+    const [j0, j1] = [box[3]!, box[1]!].map((y) => Math.max(0, Math.min(l.h - 1, Math.floor((this.g.north - y) / l.cell)))) as [number, number];
+    let low = Infinity;
+    for (let j = j0; j <= j1; j++) for (let i = i0; i <= i1; i++) low = Math.min(low, raised(l.z[j * l.w + i]!, l.shore[j * l.w + i]!, !!this.g.map, this.g.raise, this.g.drawn));
+    return low;
   }
 
   // ---------- the ground in view
@@ -298,8 +314,9 @@ export class Land {
       }
   }
 
-  /** The second and the size of the picture, for the water and the grain. */
-  look(t: number, mpu: number): void {
+  /** The second and the size of the picture, for the water and the grain; how wet and how dark it is. */
+  look(t: number, mpu: number, rain: number, night: number): void {
+    this.U.wet!.value.set(rain, night);
     this.U.tm!.value = t;
     // Rivers keep a readable width on wide pictures; the land's grain grows with the picture, two sizes mixed.
     this.U.wide!.value = Math.max(0, 2.2 * mpu - 14);

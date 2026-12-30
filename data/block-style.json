@@ -9,11 +9,20 @@
   },
   "men_light": { "about": "how much lighter than its blocks a side's small men are: dark green is lost on grass", "carthage": 1.7 },
   "lights": {
-    "day": { "dir": [-0.55, 0.78, 0.36], "sun": [5.6, 5.1, 4.3], "sky": [1.35, 1.5, 1.75], "earth": [0.45, 0.42, 0.4], "tint": [1, 1, 1], "lift": 1 },
-    "evening": { "dir": [-0.72, 0.5, 0.32], "sun": [4.9, 3.8, 2.7], "sky": [0.85, 1, 1.35], "earth": [0.3, 0.26, 0.36], "tint": [1, 0.98, 0.98], "lift": 0.95 },
-    "golden": { "dir": [-0.8, 0.36, 0.3], "sun": [5.8, 4, 2.4], "sky": [1.05, 1.15, 1.5], "earth": [0.4, 0.3, 0.34], "tint": [1.04, 0.99, 0.92], "lift": 1 },
-    "night": { "dir": [-0.5, 0.62, -0.42], "sun": [1.35, 1.75, 2.4], "sky": [0.66, 0.76, 1], "earth": [0.16, 0.17, 0.24], "tint": [0.88, 0.96, 1.02], "lift": 1.25 },
-    "burning": { "dir": [-0.8, 0.38, 0.34], "sun": [5, 2.9, 1.5], "sky": [0.62, 0.62, 0.95], "earth": [0.3, 0.2, 0.24], "tint": [1.03, 0.95, 0.92], "lift": 0.95 }
+    "day": { "dir": [-0.86, 0.36, 0.26], "sun": [10.2, 7.0, 3.8], "sky": [0.82, 0.95, 1.26], "earth": [0.31, 0.26, 0.33], "tint": [1, 1, 1], "lift": 1 },
+    "evening": { "dir": [-0.92, 0.27, 0.2], "sun": [9.6, 5.0, 2.1], "sky": [0.72, 0.8, 1.16], "earth": [0.28, 0.2, 0.3], "tint": [1, 1, 1], "lift": 1 },
+    "golden": { "dir": [-0.9, 0.3, 0.24], "sun": [11.6, 7.0, 2.9], "sky": [0.84, 0.9, 1.22], "earth": [0.34, 0.26, 0.3], "tint": [1, 1, 1], "lift": 1 },
+    "night": { "dir": [-0.62, 0.5, -0.36], "sun": [1.4, 2.0, 2.95], "sky": [0.47, 0.6, 0.86], "earth": [0.12, 0.14, 0.2], "tint": [1, 1, 1], "lift": 1.1 },
+    "burning": { "dir": [-0.9, 0.28, 0.24], "sun": [7.4, 3.5, 1.4], "sky": [0.5, 0.5, 0.86], "earth": [0.3, 0.2, 0.24], "tint": [1, 1, 1], "lift": 1 }
+  },
+  "air": {
+    "about": "Low sun (#773): what lies between the sun and the land. shade: the shade of clouds; edge: where it begins and ends in the noise; size: of a cloud against the picture's width, drift: how fast it goes; sun and sky: what is left of each in the shade, map_: the same on the campaign map, map_middle: how much of the middle stays lit there. middle: the middle of the picture stays in the sun, its reach from full to none. high_land: mountains and the campaign map have the sun this much higher and a greyer sky, or the shadows of the heights cover the story. closed: the light under a sky closed by weather; flash: the light of lightning. lamps: a fire lights the land round it; together: fires closer than so many times their glow are one lamp; high: how high it stands, in glows; day and night: its strength at the edge of the glow; flicker. grade: hollows and the last tone of the picture",
+    "shade": { "edge": [0.44, 0.6], "size": 0.65, "drift": 0.004, "sun": 0.27, "sky": [0.48, 0.57, 0.72], "map_sun": 0.66, "map_sky": [0.76, 0.81, 0.88], "map_middle": 0.7 },
+    "middle": { "stretch": [1.25, 1.15], "reach": [0.2, 0.52] },
+    "high_land": { "sun_up": 0.2, "grey": 0.6 },
+    "closed": { "sun": 0.28, "sky": 1.18, "grey": 0.72, "flash": [8.5, 10.8, 15] },
+    "lamps": { "most": 6, "colour": [1, 0.42, 0.12], "decay": 1.6, "together": 1.1, "high": 0.62, "day": 15, "night": 22, "flicker": 0.09 },
+    "grade": { "hollows": [0.12, 0.14, 0.24], "saturation": [0.84, 1.04], "dark": [0.8, 0.95, 1.2], "light": [1.05, 1, 0.9], "contrast": 0.62, "edge": 0.5 }
   },
   "finish": {
     "about": "Ink plus depth (docs/style.md): how the surface of everything is finished. ink: line width against the first finish (1), and how dark. shade: the darkest step and the curve of the soft light. hollows: darkening of hollows and corners, reckoned at half size; sizes in pixels at 1080. grain: how strongly rock and grass catch the light. stones: courses and stones of a wall in metres of the drawing. The rest of the numbers are a proposal until the owner has seen the reference pictures",

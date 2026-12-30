@@ -29,16 +29,17 @@ const ENTRY: Record<string, object> = {
   smoke: { at: "1", on: [10, 20], seconds: 2 },
   volleys: { at: "1", shooters: "a", target: "foe", assume: "test" },
   highlights: { from: "1", to: "5", points: [[0, 0], [10, 20]], why: "test" },
+  weather: { kind: "rain", from: "1", to: "10", assume: "test" },
 };
 
 test("Collection: every folder is in the list, with a picture, and no two share a list", () => {
   const folders = readdirSync(DIR, { withFileTypes: true }).filter((d) => d.isDirectory() && ![...BY_NAME, ...GROUPS].includes(d.name)).map((d) => d.name);
   assert.equal(folders.length, KITS.length);
   const pictures = ["draw.ts", "ground.ts"];
-  for (const f of folders) assert.ok(existsSync(join(DIR, f, "index.ts")) && pictures.some((p) => existsSync(join(DIR, f, p))), f);
+  for (const f of folders) assert.ok(existsSync(join(DIR, f, "index.ts")) && (pictures.some((p) => existsSync(join(DIR, f, p))) || KITS.some((k) => k.whole && k.list === f)), f);
   assert.equal(new Set(KITS.map((k) => k.list)).size, KITS.length);
   const lines = pictures.map((p) => readFileSync(join(DIR, p), "utf8")).join("\n");
-  for (const k of KITS) assert.match(lines, new RegExp(`^  ${k.list}: \\w+,$`, "m"), `${k.list} has no line in src/kits/draw.ts or ground.ts`);
+  for (const k of KITS) if (!k.whole) assert.match(lines, new RegExp(`^  ${k.list}: \\w+,$`, "m"), `${k.list} has no line in src/kits/draw.ts or ground.ts`);
 });
 
 test("Collection: an effect shows nothing before it starts, something after, and the same second gives the same picture", () => {
@@ -51,7 +52,7 @@ test("Collection: an effect shows nothing before it starts, something after, and
     assert.ok(now, k.list);
     k.now(x, 3, told, 0);
     assert.deepEqual(k.now(x, 1.5, told, 0), now, k.list);
-    assert.ok(k.places(x).length + (k.groups?.(x).length ?? 0) > 0, k.list);
+    assert.ok(k.places(x).length + (k.groups?.(x).length ?? 0) > 0 || k.whole, k.list);
   }
 });
 

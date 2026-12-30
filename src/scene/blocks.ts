@@ -13,6 +13,7 @@ import { groupKit, KITS } from "../kits/index.ts";
 import type { Camps } from "../kits/kit.ts";
 import { clearOf, type Trod, trailGround } from "../kits/trail/index.ts";
 import { type Dash, wakeOf } from "../kits/wake/index.ts";
+import { type Air, airOf, type WeatherNow } from "../kits/weather/index.ts";
 import { CLOSE, type Footing, MAP_CELL } from "./block-ground.ts";
 import { inRow, level } from "./block-rows.ts";
 import { army, lengthOf, menAt, type Pose, staying } from "./counts.ts";
@@ -124,6 +125,8 @@ export interface Plan {
   t: number;
   view: View;
   light: { rung: string; next: string; mix: number; night: number };
+  /** The weather of the second. */
+  air: Air;
   blocks: Block[];
   props: Prop[];
   portraits: Portrait[];
@@ -802,5 +805,5 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
     }
     walking.push(...list.men.filter((_, n) => n % 3 === 0).map((w): Pair => [w.x, w.y]));
   }
-  return { t, view: v, troops: m.troops, dust: alive ? dustAt(scene, on, t) : [], trodden: alive ? trodden(scene, on, t) : trods.length ? trailGround(trods, [v.x, v.y], 1280 * mpu) : null, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, portraits, leaders, armies, camps, flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named)), ...counted.map((q): Pair => [q.x, q.y]), ...walking, ...clearOf(trods)] };
+  return { t, view: v, troops: m.troops, dust: alive ? dustAt(scene, on, t) : [], trodden: alive ? trodden(scene, on, t) : trods.length ? trailGround(trods, [v.x, v.y], 1280 * mpu) : null, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, air: airOf((m.effects.weather ?? []) as WeatherNow[], t), blocks, props, portraits, leaders, armies, camps, flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named)), ...counted.map((q): Pair => [q.x, q.y]), ...walking, ...clearOf(trods)] };
 }

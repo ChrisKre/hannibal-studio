@@ -38,12 +38,46 @@ export function noiseSheet(): T.DataTexture {
   return t;
 }
 
+/**
+ * The air between the sun and the land, one set of values for every material: the shade of clouds that drift over the land, the
+ * light in the middle of the picture, and lying snow. The light sets them before each picture (block-light.ts).
+ */
+export const AIR = {
+  airN: { value: null as T.Texture | null }, airM: { value: new T.Matrix4() },
+  /** Metres of one cloud and of the next larger one, how far between the two, how far the clouds have drifted. */
+  airP: { value: new T.Vector4(1, 2, 0, 0) },
+  /** The picture's size in pixels; how much of the light stays in the middle; how closed the sky is. */
+  airF: { value: new T.Vector4(1, 1, 1, 0) },
+  /** What is left of the sun and of the sky in the shade. */
+  airS: { value: new T.Vector4(0.2, 0.4, 0.5, 0.7) },
+  /** Lying snow. */
+  airW: { value: 0 },
+};
+const { shade: SHADE, middle: MIDDLE } = style.air;
+const AIR_GLSL = `uniform sampler2D airN;uniform mat4 airM;uniform vec4 airP,airF,airS;uniform float airW;
+float airFb(vec2 p){return texture2D(airN,p/64.).r;}
+float airClouds(vec2 w){vec2 d=vec2(airP.w,-.35*airP.w)+vec2(1.32,.45);float c=mix(airFb(w/airP.x+d),airFb(w/airP.y+d),airP.z);
+return smoothstep(${SHADE.edge.map((v) => v.toFixed(4)).join()},c);}
+float airLit(vec3 w){vec2 r=(gl_FragCoord.xy/airF.xy-vec2(.5))*vec2(${MIDDLE.stretch.map((v) => v.toFixed(4)).join()});
+return max(airClouds(w.xz),airF.z*(1.-smoothstep(${MIDDLE.reach.map((v) => v.toFixed(4)).join()},length(r))))*(1.-airF.w);}
+/** Snow lies on what looks up, in drifts first. */
+float airSnow(vec2 w,float up,float unit){float n=airFb(w/(23.*unit))*.6+airFb(w/(5.*unit)+7.)*.4;return smoothstep(-.03,.07,mix(.22,.74,airW)-n)*smoothstep(.35,.75,up)*step(.001,airW);}`;
+/** The sun only where the clouds let it through; lamps shine in the shade too. */
+const LIGHTS_FRAGMENT = T.ShaderChunk.lights_fragment_begin
+  .replace("vec3 geometryPosition = - vViewPosition;", "vec3 geometryPosition = - vViewPosition;\nfloat airUp = airLit((airM * vec4(geometryPosition, 1.)).xyz);")
+  .replace("getDirectionalLightInfo( directionalLight, directLight );", "getDirectionalLightInfo( directionalLight, directLight );\ndirectLight.color *= mix(airS.x, 1., airUp);")
+  .replace(/#endif\s*#if defined\( RE_IndirectSpecular \)/, "irradiance *= mix(airS.yzw, vec3(1.), airUp);\n#endif\n#if defined( RE_IndirectSpecular )");
+
 export type Shader = { uniforms: Record<string, { value: unknown }>; vertexShader: string; fragmentShader: string };
 /** Every material writes its colour and its normal in one pass: the ink needs both, and drawing twice costs twice. `inked`: false for what has edges of its own. */
 export const two = <M extends T.Material>(m: M, more?: (q: Shader) => void, inked = true): M => {
   m.onBeforeCompile = (q: Shader) => {
+    const lit = !(m instanceof T.MeshBasicMaterial);
+    if (lit) Object.assign(q.uniforms, AIR);
     q.fragmentShader = q.fragmentShader
-      .replace("#include <common>", "layout(location = 1) out highp vec4 outN;\n#include <common>")
+      .replace("#include <common>", `layout(location = 1) out highp vec4 outN;\n#include <common>${lit ? `\n${AIR_GLSL}` : ""}`)
+      // What has no ink wears its side's colour, and a yellow sun would turn blue grey: it stands in whiter light.
+      .replace("#include <lights_fragment_begin>", inked ? LIGHTS_FRAGMENT : LIGHTS_FRAGMENT.replace("mix(airS.x, 1., airUp);", "mix(airS.x, 1., airUp);\ndirectLight.color = mix(directLight.color, vec3(.62, .70, .80) * dot(directLight.color, vec3(.3, .59, .11)) * 1.1, .75);"))
       .replace("#include <opaque_fragment>", `#include <opaque_fragment>\noutN = vec4(${m instanceof T.MeshBasicMaterial ? ".5,.5,1." : "normalize(normal) * .5 + .5"}, ${inked ? "1." : ".5"});`);
     more?.(q);
   };

@@ -96,7 +96,8 @@ One part of the picture, one file in `src/web/`, so that work on the land and wo
 | `block-land.ts` | Land and water, and what is coloured on them: realms, the ground of towns, trails, trodden ground, the soil of camps |
 | `block-woods.ts` | Trees, close up and on the campaign map |
 | `block-effects.ts` | The pieces of camps, wagons and small towns; flames, smoke, dust |
-| `block-light.ts` | Sun, sky and shadows by the hour |
+| `block-light.ts` | Sun, sky and shadows by the hour and the weather, the shade of clouds, the lamps that fires are |
+| `block-weather.ts` | Rain, snow and mist in the air |
 | `block-finish.ts` | Hollows, ink and the colour mood over the finished picture |
 | `block-material.ts` | What all of them draw with: noise, soft light, the ink's normals. A change here changes everything |
 | `block-shapes.ts` | Shapes and marks |
@@ -128,7 +129,8 @@ As on every map ([map](../map-and-terrain/formats.md#what-no-fact-backs)): the w
 - **Walls have no courses of stone yet**: they come with the Saguntum episode ([the steps](proposal.md)).
 - **No unit stands inside a camp yet**: the tents fill it. How troops take a place behind a rampart is workshop C of [#503](https://github.com/ChrisKre/hannibal-studio/issues/503). At most eight camps fit in one picture.
 - **Trees have fewer corners than in the kit**, so that wide pictures stay drawable: up to 100,000 of them stand in one.
-- **The day light is much brighter than evening.** Its numbers are the proposal in `data/block-style.json`; most of the crossing happens by day.
+- **A fire's light throws no shadows** and goes through walls and hills. A picture has at most six such lamps; fires close together share one.
+- **The bright middle belongs to the picture, not to a place:** the sun follows the camera, slowly, as the camera goes.
 - **Heights are one byte** and about 0.6 m off on average on the crossing, 9 m at most; 16 bits: [#408](https://github.com/ChrisKre/hannibal-studio/issues/408). Only the Alps stage keeps them finer so far.
 
 ## Other features

@@ -137,19 +137,23 @@ The look has two levels (decided). The **house style** is the same in every camp
 
 ## Light
 
-Open whether it stays; recommended to stay, and the kit draws it.
+**Low sun.** The sun stands low in every hour, shadows are long, and the middle of the picture lies in the sun while clouds shade the land around it. So the eye lands on the story first. On the campaign map and among mountains the sun stands a little higher and the shade is weaker, or it would cover the story.
 
 Decided: a theme has a **ladder of four lights**, and a scene's time track picks the rung. Evening is the default when a scene names no time. The light follows the hour the script names and moves continuously when time is fast-forwarded ([#146](https://github.com/ChrisKre/hannibal-studio/issues/146)). Each hour names its fact or is marked as an assumption; the time plate shows in the preview and is hidden in the film.
 
 | Light | Use |
 |---|---|
-| Day | Plain explaining |
-| Evening (default) | Most scenes |
-| Golden hour | Key moments |
-| Night | Where a fact gives night |
+| Day | Warm, low sun. Plain explaining, most battles |
+| Evening (default) | Lower and redder, darker land |
+| Golden hour | The strongest sun. Key moments |
+| Night | Moonlight: dark, but every side stays readable. Water is dark. **Fire is the only warm light** and lights the land, men and smoke round it. Where a fact gives night |
 | Burning (evening with fire, sieges) | Proposal |
 
-The numbers are proposals, in `data/block-style.json`.
+**Weather** lies over any hour: rain, storm, snow, mist ([how](features/effects/README.md#weather)). It names its fact, like the hour.
+
+**The sides keep their colours in every light:** men, border blocks and cities stand in whiter light than the land, because a yellow sun turns blue grey.
+
+The numbers are in `data/block-style.json`, under `lights` and `air`.
 
 ## Lettering
 

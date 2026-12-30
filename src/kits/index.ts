@@ -18,9 +18,10 @@ import { type Smoke, smoke } from "./smoke/index.ts";
 import { type Flash, strike } from "./strike/index.ts";
 import { trek } from "./trek/index.ts";
 import { type Volley, volley } from "./volley/index.ts";
+import { type Weather, weather } from "./weather/index.ts";
 import { wagonRing } from "./wagon-ring/index.ts";
 
-export const KITS: readonly Kit[] = [growth, smoke, fog, strike, arrow, highlight, volley];
+export const KITS: readonly Kit[] = [growth, smoke, fog, strike, arrow, highlight, volley, weather];
 /** What a scene places as a group and is no troops: one line for each folder. */
 export const GROUP_KITS: readonly GroupKit[] = [camp, fire, paddock, trek, wagonRing];
 /** The one an element belongs to. */
@@ -34,6 +35,7 @@ export interface KitLists {
   arrows?: Arrow[];
   highlights?: Highlight[];
   volleys?: Volley[];
+  weather?: Weather[];
 }
 /** What several of each are called in German, by their list. */
 export const KIT_NAMES: Record<string, string> = Object.fromEntries(KITS.map((k) => [k.list, k.names]));

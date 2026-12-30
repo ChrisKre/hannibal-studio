@@ -23,6 +23,7 @@ import { Finish, fineness } from "./block-finish.ts";
 import { Land } from "./block-land.ts";
 import { Light } from "./block-light.ts";
 import { F, many, noiseSheet, shade, two } from "./block-material.ts";
+import { setWeather } from "./block-weather.ts";
 import { Woods } from "./block-woods.ts";
 import { boatShape, markAt, markSheet, PLAIN, raftShape, shipShape, sideColour, tuskShape } from "./block-shapes.ts";
 
@@ -32,6 +33,8 @@ vec2 one=max(fwidth(cell),vec2(1e-5)),d=min(cell,1.-cell)/one;float e=1.-smooths
 mk=mix(mk,mix(plain*${F(style.blocks.edge.tone)},rim,own.y),e*.85)*lit;diffuseColor.rgb=mk;}`;
 
 const MAX_BLOCKS = 6000;
+/** Points along one side of the shadows' sheet: the low sun draws every man's shadow long, so its edges must hold. */
+const SHADOW = 6144;
 
 /** What draws WebGL here, as the browser names it: the graphics card, or a program on the processor. */
 function drawerOf(gl: WebGL2RenderingContext): string {
@@ -97,7 +100,7 @@ export class BlockRenderer {
 
     const nz = noiseSheet();
     this.land = new Land(this.scene, g, this.on, nz);
-    this.light = new Light(this.scene, this.land.fill);
+    this.light = new Light(this.scene, this.land.fill, nz, !!g.map);
 
     const wood = two(new T.MeshToonMaterial({ vertexColors: true, gradientMap: shade }));
     this.woods = new Woods(this.scene, g, this.on, nz);
@@ -248,9 +251,10 @@ export class BlockRenderer {
     const [wide, tall] = [cam.right - cam.left, cam.top - cam.bottom];
     const y0 = this.land.floor(x, y);
 
-    const hour = this.light.set(p.light);
+    const hour = this.light.set(p.light, p.air);
     const { dir } = hour;
-    this.land.look(p.t, mpu);
+    this.land.look(p.t, mpu, p.air.rain, hour.night);
+    this.light.air(cam, rt.width, rt.height, wide, p.t, p.air);
 
     // Raised land leans in from below the picture, and shadows fall in from outside it.
     const reach = tall / 2 / Math.sin(TILT);
@@ -266,20 +270,22 @@ export class BlockRenderer {
     else this.woods.show(box, mpu);
     this.cities?.draw(o.cities ?? [], dir, p.light.night, box);
 
-    this.light.shadows(dir, [x, y, y0], wide, reach, o.shadow ?? 3072, !!this.g.map);
+    this.light.shadows(dir, [x, y, y0], wide, reach, o.shadow ?? SHADOW, !!this.g.map);
     this.R.shadowMap.needsUpdate = true;
 
     this.edge.value = this.g.map ? 0 : (style.blocks.edge.width * rt.height) / 1080;
     this.place(this.troops(p), p.props);
     this.effects.dust(p.dust);
     this.land.trodden(p.trodden);
-    this.effects.draw(p.camps, hour.bright);
+    this.effects.draw(p.camps, hour, this.light.fires(p.camps.glows, p.t, hour.night));
     this.land.soil(p.camps.soil);
     this.showPortraits(p.portraits);
     this.banners.draw(p.leaders, p.t);
     this.R.setSize(w, h, false);
     this.R.setRenderTarget(rt);
     this.R.render(this.scene, cam);
+    const low = p.air.mist > 0 ? this.land.lowest(box) : 0;
+    setWeather(this.finish.post.uniforms, p.air, hour.haze, cam, { x, y, mpu, low, deep: this.g.map ? 9000 : 90 }, p.t, !!this.g.map);
     this.finish.draw(this.R, cam, w, h, sub, hour);
   }
 
