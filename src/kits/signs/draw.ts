@@ -219,6 +219,9 @@ export function drawSigns(ctx: Ctx, signs: readonly SignNow[], u: number, px: (p
           const margin = (MARGIN + 6) * u;
           const p = spot ?? [W / 2, 0.47 * H];
           if (!at) return { ...q, x: Math.max(margin, Math.min(W - margin - q.w, p[0] - q.w / 2)), y: Math.max(margin, Math.min(H - margin - q.h, p[1] - q.h / 2)), on: "right", tip: null };
+          const pole = n.sign.sign === "speech" ? (stand as Banner | null)?.top : undefined;
+          const over = pole && offPole(n, q, at, pole, u, px, W, margin);
+          if (over) return over;
           return beside(n, q, at, stand, n.sign.beside ? [n.sign.beside] : order, gap * u, px, W, H, margin, aside);
         },
       });
@@ -242,6 +245,22 @@ function beside(n: SignNow, size: { w: number; h: number }, at: Point, stand: Bo
   const b = { ...size, x: q.x + at[0] - came[0], y: q.y + at[1] - came[1] };
   return { ...b, on: q.side, tip: stand ? edge(stand, b, q.side) : at };
 }
+
+/**
+ * What a commander says leaves the top of his pole and runs over his flag to the right, or to the left where nothing flies, if the scene
+ * wants that side. Null where the picture has no room: then it stands beside the banner. Like every sign it keeps the side it came on.
+ */
+export function offPole(n: SignNow, size: { w: number; h: number }, at: Point, pole: Point, u: number, px: (p: readonly [number, number]) => Point, W: number, margin: number): (Box & { on: Side; tip: Point }) | null {
+  const side = n.sign.beside ?? "right";
+  if (side === "below") return null;
+  const left = side === "left";
+  const came = px(n.first ?? n.at!);
+  const b = { ...size, x: left ? pole[0] - POLE.aside * u - size.w : pole[0] + POLE.aside * u, y: pole[1] - (left ? size.h / 2 : size.h + POLE.over * u) };
+  const [x, y] = [b.x + came[0] - at[0], b.y + came[1] - at[1]];
+  return x < margin || x + b.w > W - margin || y < margin ? null : { ...b, on: left ? "left" : "right", tip: pole };
+}
+/** Room between the pole and a ribbon that leaves it, and between the ribbon and the top of the pole. */
+const POLE = { aside: 62, over: 6 };
 
 /** The way of a letter or a plan, as far as it is gone, and what stands at its head. Returns that, for the words to keep clear of. */
 function goes(ctx: Ctx, n: SignNow, u: number, px: (p: readonly [number, number]) => Point, behind: readonly Box[]): Box {
