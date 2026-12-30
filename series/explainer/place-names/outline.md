@@ -1,6 +1,6 @@
 # Outline: Warum heißt dein Ort so?
 
-**Open, not decided.** The first map explainer, chosen by the owner on 30 December 2026. This is the step before a beat sheet: what the film could show, in which order, and what it rests on. The title is a working title.
+**Open, not decided.** The order is worked out in the [beat sheet](beatsheet.md). The first map explainer, chosen by the owner on 30 December 2026. This is the step before a beat sheet: what the film could show, in which order, and what it rests on. The title is a working title.
 
 ## The film in one sentence
 
@@ -18,7 +18,7 @@ The last letters of a place name often tell which people founded or named it, so
 | 5 | What the endings say: -itz often "the people of ...", -ow often "belongs to ...". The names of people from the Middle Ages, still on road signs | Wenzel, both articles |
 | 6 | The line gets a name: the Elbe and Saale border of languages, from about the 8th century. Not a wall but a zone, with villages of both side by side | National Atlas 2023 |
 | 7 | The other endings light up one after the other: -ing in Bavaria, -ingen in the south-west, -weiler, -leben, -büttel, and -by at the Danish border. The whole country is a patchwork | Count; meanings: National Atlas, not for -büttel |
-| 8 | The wound: in the 1930s the Nazis wiped thousands of Slavic and Baltic names off the map, most of them in what is Poland and Russia today: about 3,000 places in East Prussia, about 1,800 in Silesia. In Brandenburg, with parts now in Poland, about 140, in Saxony 21, in Mecklenburg 9. Of those in the later GDR only 55 % came back | Lietz 2004, pages 45 and 48 |
+| 8 | The wound: in the 1930s the Nazis wiped thousands of Slavic and Baltic names off the map, most of them in what is Poland and Russia today: about 3,000 places in East Prussia, about 1,800 in Silesia. In what became the GDR there were 146, and 81 of them came back | Lietz 2004, pages 48 to 50 |
 | 9 | Back to today: the Sorbs in Lusatia still speak a Slavic language. Last picture: "Und dein Ort?" | National Atlas |
 
 Pictures from the real data: steps 4 and 7 are drawn, in the project files under `episode-1/`.
@@ -48,7 +48,7 @@ Two states, kept apart. Nothing here is a fact yet; the research steps of the st
 
 - Walter Wenzel, [Der Slawengau Quezici im Licht der Ortsnamen](https://journals.qucosa.de/ni/article/download/542/531/523), Namenkundliche Informationen 105/106 (2015), pages 405 and 406. Names on -(ov)ici are the older type and mean "people of ...", those on -ov are possessive and belong to the younger types. It covers one district near Leipzig.
 - Walter Wenzel, [Namengeographie, Namenstratigraphie und Siedlungsgeschichte](https://namenkundliche-informationen.de/ni/article/download/614/603/595), Namenkundliche Informationen. The same order of age for the whole Old Sorbian area, so not for Mecklenburg.
-- Gero Lietz, [Dobristroh oder Freienhufen, Horka oder Wehrkirch?](https://namenkundliche-informationen.de/ni/article/view/362), Namenkundliche Informationen (2004), pages 45 to 77, CC BY 3.0 DE. The summary and pages 45 to 48 were read. In Saxony nearly 80 % of the old names came back, in Brandenburg most did not.
+- Gero Lietz, [Dobristroh oder Freienhufen, Horka oder Wehrkirch?](https://namenkundliche-informationen.de/ni/article/view/362), Namenkundliche Informationen (2004), pages 45 to 77, CC BY 3.0 DE. The summary and pages 45 to 56 were read. In Saxony nearly 80 % of the old names came back, in Brandenburg most did not.
 
 **Read only through a tool that sums up pages.** The files could not be downloaded, so nothing may be quoted:
 
@@ -60,7 +60,7 @@ Two states, kept apart. Nothing here is a fact yet; the research steps of the st
 ## What the film must not say
 
 - That every -ow or -itz is Slavic. Some -ow come from German -au, and some -au were once -ow. Merkenfritz in Hesse only ends the same way.
-- That the Nazi renamings emptied today's map. In today's Germany they were few; most were further east.
+- That the Nazi renamings emptied today's map. In what became the GDR there were 146; most were further east.
 - That the line was a sharp border, or a border of blood. It was a border of languages and names.
 - That a person's town name says who that person descends from. The subject attracts people who want to hear that.
 - That most eastern places are Slavic by name: east of 11° it is 6.8 % by these two endings.
