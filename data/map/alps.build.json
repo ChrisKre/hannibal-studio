@@ -8,7 +8,7 @@
       "max": 3742.2
     }
   },
-  "config": "b08e6a47997049b3d042f9efd2d40e1504caa7a90d0fa527e4864da590289914",
+  "config": "4ad6ab51d9fc11421fe5225edd7a00058899b37c54e05fc9165e5b3460d6f3ae",
   "inputs": {
     "dem/N44_00_E006_00": "f5281ba7e3f3482b351716be32ec91a350004a8c1abee05f6eff08bdc6ad59a3",
     "wbm/N44_00_E006_00": "01e6c2534b92d280c6168debe3c5ef010914ae834601ab57a69a6d857c9a5849",
@@ -21,15 +21,15 @@
     "osm/node-1409452160-v11": "8c91ef9fb2b1e5b8d978248c50813153aa6e361135d1ab8bf025d99f77e765e7"
   },
   "code": {
-    "build.ts": "44f5604f36b8b7077c6069aec4000024841123ed7734229a32187e99206329c0",
+    "build.ts": "42086a5a8c65318d60fa28540e86e1b06378b937435b71aa723f36f990b6e5cd",
     "hydrology.ts": "bc4bbdf39acfad87295be7027876a5d2f63c3a3ff0fff5fc93a0518c52eed2a6",
     "projection.ts": "56c2b93c2b990a42efe38fe4b7792fac3eba9f96f2fbd7d6bcd444a26e693e89",
     "tiff.ts": "af21d1d985f0b12da3f536409637622c5e46e5a1d47287b363693658043ab55e"
   },
   "outputs": {
-    "relief.bin": "2eac22e0e22d3bf374d134a0c54dcc921a423cded3609b68a3a93d13bcac8a08",
+    "relief.bin": "cb860d6e9b242fccd225c07e8146ecddce55b32f35e29f9b795eba61b214b631",
     "rivers.json": "54e0c554ccb1e4659d0e58b3055bd0bbe74fb45eefe4610d0110388a5e3388ca",
-    "stage.json": "9ef671dc8b83ec9970a0f0f74b450fad0b678766586adee3b97deae05114ba94"
+    "stage.json": "0b38c1bf16bca84a39c64249b1f155f4260d6b3922f8858b8b00b8fb5b9050bd"
   },
   "saddle": {
     "how": "The saddle nearest the search start, in the stage heights (20 m cells, bilinear from GLO-30), among those whose two sides both fall at least 50 m within 3000 m of the start. depths: how far each side falls within that disk",
@@ -117,7 +117,7 @@
     "startEleMinusFound": 4.2
   },
   "lakes": {
-    "note": "Water body mask value 2 (lake), connected, at least 0.05 km². Painted as level ground at the surface height, never as water; no river is drawn across them.",
+    "note": "Water body mask value 2 (lake), connected, at least 0.05 km². The heights hold their surface; no river is drawn across them. `water`: drawn as a lake; every other one is level ground.",
     "list": [
       {
         "lon": 6.9304,
@@ -129,13 +129,15 @@
         "lon": 7.387,
         "lat": 45.0658,
         "km2": 0.92,
-        "surface": 345
+        "surface": 345,
+        "water": "Lago Grande di Avigliana"
       },
       {
         "lon": 7.3915,
         "lat": 45.0547,
         "km2": 0.6,
-        "surface": 353
+        "surface": 353,
+        "water": "Lago Piccolo di Avigliana"
       },
       {
         "lon": 7.6799,
@@ -292,19 +294,19 @@
   },
   "measured": {
     "milliseconds": {
-      "read inputs": 158,
-      "decode tiles": 4313,
-      "resample water grid": 10800,
-      "flood, directions, upstream area": 14191,
-      "local relief": 1632,
-      "river lines": 157,
-      "resample stage": 6020,
-      "relief": 1209,
-      "lakes": 75,
-      "saddle": 104,
-      "comparison with the mask": 29,
-      "hashes": 149,
-      "total": 38886
+      "read inputs": 298,
+      "decode tiles": 4299,
+      "resample water grid": 11630,
+      "flood, directions, upstream area": 19795,
+      "local relief": 2069,
+      "river lines": 246,
+      "resample stage": 6483,
+      "relief": 1555,
+      "lakes": 124,
+      "saddle": 122,
+      "comparison with the mask": 38,
+      "hashes": 168,
+      "total": 50813
     },
     "waterCells": 21133125,
     "stageCells": 11389500

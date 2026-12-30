@@ -1,6 +1,6 @@
 {
   "script": "trasimenischer-see-b",
-  "hash": "cc538ab442afb7276f05d45c9521585ccef46b6981f9d2877e068088d54348ae",
+  "hash": "511ce24935d838ee8c0635da5fcea97f6394d66aaf51d6f43e6dee290cffadc1",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -749,16 +749,23 @@
     {
       "beat": "folge-zahl",
       "n": 1,
-      "text": "Etwa fünfzehntausend Römer sind tot, darunter der Konsul, und bei Polybius sind noch mehr gefangen.",
+      "text": "Etwa fünfzehntausend Römer sind tot, darunter der Konsul.",
       "verdict": "supported",
-      "reason": "Livy 22.7 [2], Polybius 3.84-85"
+      "reason": "Livy 22.7 [2], Polybius 3.84"
     },
     {
       "beat": "folge-zahl",
       "n": 2,
+      "text": "Polybius zählt sogar noch mehr Gefangene, doch das ist wohl zu hoch, denn Flaminius hatte wahrscheinlich nur etwa fünfundzwanzigtausend Mann.",
+      "verdict": "supported",
+      "reason": "Polybius 3.85, Lazenby p61 and p65, the 'denn' read as the same argument"
+    },
+    {
+      "beat": "folge-zahl",
+      "n": 3,
       "text": "Hannibal hat nach Polybius fünfzehnhundert Männer verloren und nach Livius zweitausendfünfhundert.",
       "verdict": "supported",
-      "reason": "Polybius 3.85, Livy 22.7 [3]"
+      "reason": "Polybius 3.85, Livy 22.7 [3] in the Latin"
     },
     {
       "beat": "folge-verbuendete",

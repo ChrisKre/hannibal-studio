@@ -1,0 +1,27 @@
+{
+  "id": "music-river-of-io",
+  "kind": "music",
+  "what": "Flute, clarinet and strings over a steady pulse, mysterious",
+  "stands_for": "the investigation on the map: something moves, a question is open",
+  "status": "proposal",
+  "version": 1,
+  "mood": "driving, mysterious, suspenseful",
+  "tempo": 104,
+  "for": [
+    "place-names-a"
+  ],
+  "file": "music-river-of-io.mp3",
+  "source": {
+    "site": "incompetech.com (Kevin MacLeod)",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/River%20of%20Io.mp3",
+    "author": "Kevin MacLeod",
+    "title": "River of Io",
+    "fetched": "2026-12-30"
+  },
+  "licence": "cc-by-4.0",
+  "credit": "\"River of Io\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/",
+  "note": "Instruments: Flute, Clarinet, Strings, Percussion. 00:04:09 long. Proposed for the film on place names (#757).",
+  "sha256": "f7c36c66bb764ce9d9d93dde65d6658d294bad933a25906c76f885f1cb60effe",
+  "seconds": 249
+}

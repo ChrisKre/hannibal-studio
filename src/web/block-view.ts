@@ -20,7 +20,7 @@ import { credit } from "./ground.ts";
 import { look, SIGN_FONTS } from "../kits/signs/look.ts";
 import { drawSigns, type SignShown } from "../kits/signs/draw.ts";
 import { drawWakes } from "../kits/wake/draw.ts";
-import { CAMPAIGN } from "../scene/settings.ts";
+import { CAMPAIGN, COLOURS } from "../scene/settings.ts";
 import { onGroup } from "../kits/signs/index.ts";
 import { wholeMap } from "../kits/signs/whole.ts";
 
@@ -201,7 +201,7 @@ export class BlockView {
       cities = citiesOf(this.world?.stage.places ?? [], this.r.on, view, this.sides(m), m.cities);
       const input = this.world?.realms[m.realms?.campaign ?? CAMPAIGN];
       const states = input ? cityStates(input, m.realms?.then ?? { year: 218 }, m.realms?.from) : {};
-      const top = (s: string) => (style.sides as Record<string, { top: string }>)[s]!.top;
+      const top = (s: string) => COLOURS[s]!.top;
       for (const c of cities) {
         // A fire of the scene that stands in a city sets it alight, as it does a camp.
         Object.assign(c, states[c.id], { burn: burnAt(m.marks, c.x, c.y, c.reach) });

@@ -17,12 +17,13 @@ flowchart TD
   subgraph saturday["Every Saturday, on"]
     showrunner["Showrunner, 06:17<br/>the series plan"] --> dramaturg["Dramaturg, 07:23<br/>one beat sheet"]
   end
-  script["In a thread, when you ask:<br/>script and its fact check, storyboard"]
+  script["In a thread, when you ask:<br/>script, its fact check, its recording"]
+  board["In a thread:<br/>storyboard"]
   scene["In a thread:<br/>scene, voice, sound, music, draft film"]
   render["In a thread:<br/>final render, titles, sources page"]
   propose --> showrunner
-  dramaturg --> y1(["YES 1: Story"])
-  y1 --> script --> y2(["YES 2: Storyboard"])
+  dramaturg --> script --> y1(["YES 1: Story<br/>after listening"])
+  y1 --> board --> y2(["YES 2: Storyboard"])
   y2 --> scene --> y3(["YES 3: Film"])
   y3 --> y4(["YES 4: Release<br/>you sign the facts"])
   y4 --> render --> upload(["You upload"])
@@ -42,9 +43,9 @@ A routine is an agent that starts by itself. Times are Berlin time. The full ins
 | [Propose](routines.md#propose-daily-after-read) | Daily 05:07 | On since 28 Dec | New facts, the outlines | Outlines with the new facts | Approve only what touches the episode in production or the next three |
 | [Verify](routines.md#verify-daily) | Daily 05:41 | On since 28 Dec | Facts nobody has judged, with their passages | Verdicts, repaired facts | Decide a contradiction, if it finds one |
 | [Showrunner](routines.md#showrunner-weekly) | Saturday 06:17 | On | The week's facts, your comments on the series plan | The series plan (`content/series/plan.json`) | Approve its pull request |
-| [Dramaturg](routines.md#dramaturg-weekly) | Saturday 07:23 | On | The series plan, facts, your comments | One beat sheet (`content/beatsheets/`) | **Yes 1: Story** |
+| [Dramaturg](routines.md#dramaturg-weekly) | Saturday 07:23 | On | The series plan, facts, your comments | One beat sheet (`content/beatsheets/`) | Nothing; it merges itself. Your yes comes with the script |
 | [Product owner](routines.md#product-owner-weekly) | Sunday 19:47 | **Off** since 20 Dec | The week's work, the docs | A report (`docs/product/`) | Tick what shall be done |
-| [Writer](routines.md#writer-when-a-story-is-approved-defined-not-switched-on), [Build](routines.md#build-twice-a-week-defined-not-switched-on) | Never yet | Written down, never switched on | | | |
+| [Writer](routines.md#writer-when-a-beat-sheet-has-no-script-defined-not-switched-on), [Build](routines.md#build-twice-a-week-defined-not-switched-on) | Never yet | Written down, never switched on | | | |
 
 ## The owner's four yeses per episode
 
@@ -52,12 +53,14 @@ For making an episode, these four are all. Everything else is checked by agents 
 
 | # | Your yes | What you look at | Where | What it unlocks |
 |---|---|---|---|---|
-| 1 | **Story** | The beat sheet: the episode's shape, its clock, what the viewer knows before the characters, and per part the chain of "but" and "therefore" with the hook it ends on. No sentences yet. Written in German | Episode pages (tab planned, [#358](https://github.com/ChrisKre/hannibal-studio/issues/358)); until then the pull request | The script is written |
+| 1 | **Story** | The script, which you hear in the studio's voice, together with the beat sheet it was written from. The fact check is done before you hear it | The recording in the thread; the pull request | The storyboard is drawn |
 | 2 | **Storyboard** | The visual brief: one card per beat with its still, cast and words on screen | Episode pages, Storyboard tab | The scene is built |
 | 3 | **Film** | The draft film with voice, sound and music, marked DRAFT; the scene in the preview or the editor | The film file; `npm run studio` | The episode goes from `draft` to `review`. Nothing new is built; corrections go round again |
 | 4 | **Release** | The questionable facts and a sample of about ten, which you sign; then the upload | `npm run sign` in your own terminal; the pull request that sets `locked`, later `published` | The final render, the release |
 
-What changed on 17 December: the episode's question, its series plan and its beat sheet used to be three things to approve. They are now **one yes, the Story**: the beat sheet shows the question and the series blocks it uses. The script itself needs no yes of its own before the release check: it must follow the approved beat sheet, the fact-checker judges every sentence, and the drama check judges the telling.
+**One yes for the story** (owner, 30 December 2026, [decisions](decisions.md#from-a-book-to-a-film)). A beat sheet alone does not wait for you and merges itself. The screenwriter writes from it, and you hear the result. If you do not like the plan, say so then: the dramaturg makes a new version and the script follows. A story you said yes to waits for you again when its beat sheet changes or another script takes the place of the one you heard. Corrections inside that script follow [their own rule](#when-a-new-book-changes-a-finished-script).
+
+**A new style starts with one script.** When the blueprint of a series, its narrator or its way of telling changes, one episode is written in it and you hear it. No second script is written in the new style before you have said yes to the first.
 
 ### Yeses you give once, not per episode
 
@@ -86,15 +89,15 @@ Picking one of several offers is a choice: a music take, a title, a thumbnail, a
 | 1 | Read the books | Library lane; the nightly Read run | Passages in the private library; `content/sources/`, `content/reading/` | Code: hashes, page numbers | Once per book |
 | 2 | Facts | Researcher (`research` skill) | `content/facts/`, `content/events/`, `content/entities/` | `fact-verifier` agent, into `content/verdicts/` | Release only |
 | 3 | Series outline and plan | Showrunner; the nightly Propose run | `content/episodes/` (span, question, parts), `content/series/plan.json` | Code | Shown with the Story |
-| 4 | **Beat sheet** | Dramaturg ([role](design/roles/dramaturg.md)) | `content/beatsheets/EPISODE.json` | Code: every link names facts | **1 Story** |
-| 5 | Script | Screenwriter ([role](design/roles/script.md)) | `content/scripts/` | `fact-checker` agent, into `content/reviews/`; the drama check ([draft](design/roles/drama-check.md)) | — |
+| 4 | **Beat sheet** | Dramaturg ([role](design/roles/dramaturg.md)) | `content/beatsheets/EPISODE.json` | Code: every link names facts | — |
+| 5 | Script | Screenwriter ([role](design/roles/script.md)) | `content/scripts/` | `fact-checker` agent, into `content/reviews/`; the drama check ([draft](design/roles/drama-check.md)) | **1 Story**, with 4 |
 | 6 | Storyboard | Scene designer, asking the map designer | `content/briefs/` | Code: every element names its facts | **2 Storyboard** |
 | 7 | Scene, voice, sound, music | Scene designer; Export | `content/scenes/`, `content/voice/`, `content/music/`, `content/takes/` | Code: ground, pace, loudness | — |
 | 8 | Draft film | Export | `renders/` (not in git) | A first-time viewer | **3 Film** |
 | 9 | Release check | The owner | `content/checks/`; the episode goes to `locked` | — | **4 Release** |
 | 10 | Final render, packaging, upload | Export; the owner | The upload file, the sources page; the episode goes to `published` | Code: identical renders | With 4 |
 
-Steps 6 to 8 may start while the script is a draft; every picture then carries DRAFT. What the statuses `outline`, `draft`, `review`, `locked` and `published` mean: [content](features/series-story/formats.md#episodes-contentepisodesidjson). When the beat sheet changes after your yes, `npm run status` says so, and the script waits for the new version's yes.
+Steps 6 to 8 may start while the script is a draft; every picture then carries DRAFT. What the statuses `outline`, `draft`, `review`, `locked` and `published` mean: [content](features/series-story/formats.md#episodes-contentepisodesidjson).
 
 ### When a new book changes a finished script
 
@@ -123,10 +126,10 @@ Decided on 7 December: a role's work is read from the files, not from an extra s
 | Role | Starts when | Hands over |
 |---|---|---|
 | Showrunner | It is Saturday; an episode comes near and has no series plan; you left comments on it | The plan to the dramaturg, gaps to Research |
-| Dramaturg | An episode has its plan and no beat sheet | The beat sheet, to you |
+| Dramaturg | An episode has its plan and no beat sheet; or you want its story told otherwise | The beat sheet, to the screenwriter |
 | Researcher | A part names something missing, or a sentence is not fully supported | Verified facts to the screenwriter |
-| Screenwriter | You approved the beat sheet; or the script has open comments | The script to the scene designer, gaps to Research |
-| Scene designer | A script has no storyboard, or an older one; or the storyboard has open comments | The storyboard, to you; what the ground lacks (`needs`), to the map designer |
+| Screenwriter | You ask for the script of an episode that has a beat sheet; or the script has open comments | The script and its recording, to you; gaps to Research |
+| Scene designer | A script you said yes to has no storyboard, or an older one; or the storyboard has open comments | The storyboard, to you; what the ground lacks (`needs`), to the map designer |
 | Map designer | A storyboard's `needs` | The ground to the scene designer |
 | Scene designer | You approved the storyboard | The scene and the draft film |
 | Export | The draft film is approved | The final film and its packaging |

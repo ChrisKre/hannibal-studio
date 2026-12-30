@@ -1,6 +1,6 @@
 {
   "script": "das-gift-a",
-  "hash": "1dc080889fe8323bb5e03c32e7c8197d17c09803ef640f54012de23af77ba276",
+  "hash": "b86fa387dc5780711e9beab103c64323c3db51670de55b9c4ef4ddff5a97d405",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -583,7 +583,7 @@
       "n": 2,
       "text": "Jetzt ist der ganze Rat verdächtig.",
       "verdict": "supported",
-      "reason": "Livy 34.61 [15], 34.62 [2]"
+      "reason": "Livy 34.62 [2], 34.61 [15]"
     },
     {
       "beat": "koenig-tafel",
@@ -597,11 +597,18 @@
       "n": 4,
       "text": "Er fällt in einen fruchtbaren Küstenstreifen ein, der Karthago gehört.",
       "verdict": "supported",
-      "reason": "Livy 34.62 [2]-[4]"
+      "reason": "Livy 34.62 [2]-[3]"
     },
     {
       "beat": "koenig-tafel",
       "n": 5,
+      "text": "So erzählt es Livius, doch vielleicht geschah dieser Überfall in Wahrheit erst etwa dreißig Jahre später.",
+      "verdict": "supported",
+      "reason": "Livy 34.62, Walbank p491, Polybius 32.2, 'etwa dreißig' is a rounded inference, marked with 'vielleicht'"
+    },
+    {
+      "beat": "koenig-tafel",
+      "n": 6,
       "text": "Rom schickt zwar Scipio, um zu schlichten, aber der lässt den Streit offen, und das passt den Römern gut.",
       "verdict": "supported",
       "reason": "Livy 34.62 [15]-[17]"
@@ -1010,21 +1017,28 @@
       "n": 1,
       "text": "Auch Scipio ist nicht zu Hause gestorben.",
       "verdict": "supported",
-      "reason": "Livy 39.52 [8]"
+      "reason": "Livy 39.52 [8]-[9]"
     },
     {
       "beat": "ende-scipio",
       "n": 2,
-      "text": "In Rom hatte man ihn angeklagt, worauf er fortging und wollte nicht einmal dort begraben werden.",
+      "text": "Weil man ihn in Rom angeklagt hatte, war er fortgegangen, und er wollte nicht einmal dort begraben werden.",
       "verdict": "supported",
-      "reason": "Livy 39.52 [9]"
+      "reason": "Livy 39.52 [9], [3]-[6]"
     },
     {
       "beat": "ende-scipio",
       "n": 3,
-      "text": "Manche schreiben, er sei im selben Jahr gestorben wie Hannibal, doch Livius rechnet nach und widerspricht.",
+      "text": "Manche schreiben, er sei im selben Jahr gestorben wie Hannibal.",
       "verdict": "supported",
-      "reason": "Livy 39.50 [10], 39.52 [1]-[6]"
+      "reason": "Livy 39.50 [10], 39.52 [1]"
+    },
+    {
+      "beat": "ende-scipio",
+      "n": 4,
+      "text": "Livius widerspricht, doch vielleicht lagen zwischen den beiden wirklich nur ein paar Monate.",
+      "verdict": "supported",
+      "reason": "Livy 39.52 [1], [6], Walbank p239, marked with 'vielleicht'"
     },
     {
       "beat": "ende-grab",

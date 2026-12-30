@@ -1,20 +1,37 @@
 {
+  "about": "What belongs to the Caesar series alone (docs/features/shared-studio/README.md). `colours` of a side: `of` says whose colours of data/block-style.json it takes, `stripe` whose colour runs through them in stripes. The Aedui are Gauls too, so they keep the blue and get Rome's red in stripes: the look of the storyboard of Die Auswanderer. No source gives any people a colour. `leaders`: who can lead an army on the map, whose side they are on and the letter on their cloth (python3 scratch/blocks/portrait.py --series caesar paints it).",
   "id": "caesar",
   "title": "Caesar",
-  "sides": [],
-  "others_look_like": "",
-  "realms": [
-    "gauls",
-    "rome"
+  "sides": [
+    { "id": "rome", "foot": "block.legion", "men": "legionary", "camp": "square", "sign": "eagle" },
+    { "id": "helvetii", "foot": "block.gauls", "men": "swordsman", "camp": "palisade", "sign": "boar", "colours": { "of": "gauls" } },
+    { "id": "aedui", "foot": "block.gauls", "men": "swordsman", "camp": "palisade", "sign": "boar", "colours": { "of": "gauls", "stripe": "rome" } }
   ],
-  "may_own": {},
-  "campaign": "caesar",
-  "german": {
-    "sides": {},
-    "whose": {},
-    "people": {},
-    "pieces": {},
-    "on_the_map": {}
+  "others_look_like": "gauls",
+  "leaders": {
+    "caesar": { "name": "Caesar", "side": "rome", "letter": "C" },
+    "labienus": { "name": "Labienus", "side": "rome", "letter": "L" },
+    "orgetorix": { "name": "Orgetorix", "side": "helvetii", "letter": "O" },
+    "divico": { "name": "Divico", "side": "helvetii", "letter": "Dv" },
+    "dumnorix": { "name": "Dumnorix", "side": "aedui", "letter": "Du" },
+    "diviciacus": { "name": "Diviciacus", "side": "aedui", "letter": "Di" }
   },
-  "cities": []
+  "realms": ["gauls", "rome"],
+  "may_own": {
+    "about": "Which sides an element of the catalogue may belong to, where not every side may have it. `neutral` is nobody's.",
+    "elephant": [],
+    "trek": ["helvetii"],
+    "people": ["helvetii", "aedui"],
+    "wagon-ring": ["helvetii"],
+    "boat": ["rome", "helvetii", "aedui", "neutral"]
+  },
+  "campaign": "caesar",
+  "cities": [],
+  "german": {
+    "sides": { "rome": "Römer", "helvetii": "Helvetier", "aedui": "Häduer" },
+    "whose": { "caesar": "Caesars", "labienus": "des Labienus", "helvetii": "der Helvetier", "aedui": "der Häduer", "dumnorix": "des Dumnorix" },
+    "people": { "caesar": "Caesar", "labienus": "Labienus", "orgetorix": "Orgetorix", "divico": "Divico", "dumnorix": "Dumnorix", "diviciacus": "Diviciacus" },
+    "pieces": { "block.foot": "Fußvolk", "block.light": "Leichtes Fußvolk", "block.slingers": "Schleuderer", "block.horse": "Reiter", "block.legion": "Legionäre", "block.gauls": "Gallisches Fußvolk" },
+    "on_the_map": {}
+  }
 }

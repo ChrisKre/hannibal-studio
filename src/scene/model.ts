@@ -140,6 +140,8 @@ export interface Group extends Lockable {
   afloat?: { from: string; to: string; why: string }[];
   /** Where else it stands on purpose: camped in high mountains, inside a city, among another army. Without it the ground check refuses the picture. */
   stands?: { from: string; to: string; in: (typeof STANDS)[number]; why: string }[];
+  /** For a ring of wagons: from when to when its wagons drive together; without it they stand. */
+  gathers?: { from: string; to: string };
   /** Hand keys. A group its intents move needs none: keys here override the compiled motion only where they are set. */
   keys: GroupKey[];
 }
@@ -576,6 +578,10 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
         if (!a.why?.trim()) throw new Error(`group ${g.id}: ${what} "${a.from}" needs a why`);
         if (timeOf(a.to, beats) <= timeOf(a.from, beats)) throw new Error(`group ${g.id}: ${what} "${a.from}": "to" comes before "from"`);
       }
+    if (g.gathers) {
+      if (g.element !== "wagon-ring") throw new Error(`group ${g.id}: only a wagon-ring gathers, not a ${g.element}`);
+      if (timeOf(g.gathers.to, beats) <= timeOf(g.gathers.from, beats)) throw new Error(`group ${g.id}: gathers "${g.gathers.from}": "to" comes before "from"`);
+    }
     for (const a of g.stands ?? []) if (!STANDS.includes(a.in)) throw new Error(`group ${g.id}: stands in "${a.in}" (${STANDS.join(", ")}; for the water say \`afloat\`)`);
   }
   for (const x of file.falls) timeOf(x.at, beats);

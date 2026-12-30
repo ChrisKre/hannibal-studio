@@ -278,11 +278,13 @@
     },
     {
       "id": "rat-antwort",
-      "text": "Hanno fordert, das Heer zurückzurufen und Hannibal an Rom auszuliefern. Alle hören ihm schweigend zu, weil sie ihn achten, doch fast der ganze Rat steht auf Hannibals Seite. Nicht Hannibal habe diesen Krieg begonnen, heißt es dort, sondern Sagunt. Die Belagerung geht weiter.",
+      "text": "Hanno fordert, das Heer zurückzurufen und Hannibal an Rom auszuliefern. Alle hören ihm schweigend zu, weil sie ihn achten, doch fast der ganze Rat steht auf Hannibals Seite. Nicht Hannibal habe diesen Krieg begonnen, heißt es dort, sondern Sagunt. Ob es diesen Streit im Rat je gab, ist allerdings zweifelhaft. Die Belagerung jedenfalls geht weiter.",
       "see": "Hands go up on the full benches; Hanno sits down; a messenger leaves for Spain",
       "facts": [
-        "livy-hanno-warns-carthage"
-      ]
+        "livy-hanno-warns-carthage",
+        "lazenby-hannos-speech-suspect"
+      ],
+      "says_disputed": true
     },
     {
       "id": "kleiner-nacht",

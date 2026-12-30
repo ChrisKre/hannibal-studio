@@ -6,6 +6,8 @@
 import * as T from "three";
 import { mergeGeometries, mergeVertices } from "three/addons/utils/BufferGeometryUtils.js";
 import style from "../../data/block-style.json" with { type: "json" };
+import { COLOURS as SIDE_COLOURS, type SideColours } from "../scene/settings.ts";
+import type { Part } from "../kits/kit.ts";
 import { H, type MarkSign, SAIL } from "../scene/blocks.ts";
 
 const clamp = (u: number) => Math.max(0, Math.min(1, u));
@@ -132,7 +134,10 @@ export function tuskShape(): T.BufferGeometry {
 }
 
 /** The plain shapes a camp is put together from (src/kits/camp/), each 1 by 1 by 1 and white; a tent stands on its floor. */
-export function partShape(kind: "stake" | "pole" | "tent" | "box"): T.BufferGeometry {
+export function partShape(kind: Part["shape"]): T.BufferGeometry {
+  // A wheel stands upright along the way it rolls; a hood is a cloth over bows.
+  if (kind === "wheel") return paint(new T.CylinderGeometry(0.5, 0.5, 1, 12).rotateX(Math.PI / 2), "#ffffff");
+  if (kind === "hood") return paint(new T.CylinderGeometry(0.5, 0.5, 1, 12, 1, false, 0, Math.PI).scale(2, 1, 1).rotateZ(Math.PI / 2), "#ffffff");
   if (kind === "box") return paint(new T.BoxGeometry(1, 1, 1), "#ffffff");
   if (kind !== "tent") return paint(new T.CylinderGeometry(kind === "stake" ? 0.12 : 0.5, 0.5, 1, 5), "#ffffff");
   const P = [[-0.5, 0, 0.5], [0.5, 0, 0.5], [0.5, 1, 0], [-0.5, 1, 0], [0.5, 0, -0.5], [-0.5, 0, -0.5]];
@@ -146,7 +151,7 @@ const MARKS = ["x", "slash", "dart", "stone", "tusk", "pack", "none", "x small",
 /** The marks that are drawn lighter where every block carries a whole one: the side's colour has to stay the strongest thing. */
 const SMALL: Partial<Record<MarkSign, (typeof MARKS)[number]>> = { x: "x small", slash: "slash small" };
 // "trodden" is no side: the pale ground under an army on the campaign map, drawn as low plates.
-const COLOURS: Record<string, { top: string; side: string; mark: string }> = { ...style.sides, trodden: style.campaign.trodden };
+const COLOURS: Record<string, SideColours> = { ...SIDE_COLOURS, trodden: style.campaign.trodden };
 const SIDES = Object.keys(COLOURS);
 export const sideColour = (side: string) => COLOURS[side]!.side;
 
@@ -175,6 +180,13 @@ export function markSheet(rimmed: boolean): T.CanvasTexture {
         x.rotate(-0.7);
         x.fillRect(0, 0, 60 + H(k, 5) * 200, 3 + H(k, 6) * 7);
         x.restore();
+      }
+      // A second colour runs through the top in a broad stripe, for a people that shares its first colour with another; dark edges keep it apart.
+      if (o.stripe) {
+        x.fillStyle = o.side;
+        x.fillRect(0, 250, 800, 300);
+        x.fillStyle = o.stripe;
+        x.fillRect(0, 285, 800, 230);
       }
       x.strokeStyle = x.fillStyle = o.mark;
       x.lineCap = mk === "x" || mk === "slash" ? "butt" : "round";

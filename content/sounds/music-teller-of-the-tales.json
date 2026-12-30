@@ -1,0 +1,27 @@
+{
+  "id": "music-teller-of-the-tales",
+  "kind": "music",
+  "what": "Lute and guitar, a quiet old duet",
+  "stands_for": "the old names and the people in them",
+  "status": "proposal",
+  "version": 1,
+  "mood": "calming, mysterious, relaxed, somber",
+  "tempo": 130,
+  "for": [
+    "place-names-a"
+  ],
+  "file": "music-teller-of-the-tales.mp3",
+  "source": {
+    "site": "incompetech.com (Kevin MacLeod)",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Teller%20of%20the%20Tales.mp3",
+    "author": "Kevin MacLeod",
+    "title": "Teller of the Tales",
+    "fetched": "2026-12-30"
+  },
+  "licence": "cc-by-4.0",
+  "credit": "\"Teller of the Tales\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/",
+  "note": "Instruments: Lute, Guitar. 00:03:32 long. Proposed for the film on place names (#757).",
+  "sha256": "320b37a09fc37ec5962c975563541bee9bcbf1208b0181789248780286f4c1d4",
+  "seconds": 212
+}

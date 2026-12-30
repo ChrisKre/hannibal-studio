@@ -13,7 +13,7 @@ Milestones are videos; each holds the stories its film needs ([milestones](https
 | G6 Book ingest trusted (one per book) | *The Punic Wars* (6 Dec) and *Hannibal's Dynasty* (7 Dec) approved; *Roman Warfare*, the Smith thesis and *Mastering the West* wait ([#84](https://github.com/ChrisKre/hannibal-studio/issues/84), [#85](https://github.com/ChrisKre/hannibal-studio/issues/85), [#87](https://github.com/ChrisKre/hannibal-studio/issues/87)) | Research on those books |
 | G7 Alps facts ready | Open ([#30](https://github.com/ChrisKre/hannibal-studio/issues/30)) | The script of the Alps half |
 
-Since 17 Dec an episode also has the owner's **four yeses** (Story, Storyboard, Film, Release): [workflow](workflow.md).
+An episode also has the owner's **four yeses** (Story, Storyboard, Film, Release): [workflow](workflow.md).
 
 Nobody waits for a gate before their own work: they build against the formats with invented test content ([evidence](evidence.md#test-content)). Only the hand-over waits.
 

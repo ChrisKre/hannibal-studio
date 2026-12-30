@@ -8,8 +8,8 @@ One line per folder, in the order an episode is made ([workflow](../docs/workflo
 |---|---|---|---|---|
 | `episodes/` | An episode: number, title, question, parts with minutes, status | Episode | Showrunner, screenwriter | Status `locked` and `published` are yours |
 | `series/plan.json` | The series as one story: arcs, who is introduced where, recaps, cliffhangers | The series | Showrunner | You comment on the Series tab |
-| `beatsheets/` | How one episode is told: shape, clock, the chain of "but" and "therefore" per part, on facts. No sentences | Episode | Dramaturg | **Yes 1: Story** |
-| `scripts/` | The spoken German sentences, beat by beat, each on its facts | Script | Screenwriter | You comment; the release check locks it |
+| `beatsheets/` | How one episode is told: shape, clock, the chain of "but" and "therefore" per part, on facts. No sentences | Episode | Dramaturg | **Yes 1: Story**, with the script |
+| `scripts/` | The spoken German sentences, beat by beat, each on its facts | Script | Screenwriter | **Yes 1: Story**, after you have heard it; the release check locks it |
 | `briefs/` | The storyboard: per beat what is seen, the cast, the words on screen | Script | Scene designer | **Yes 2: Storyboard** |
 | `scenes/` | The scene as it plays: camera, units, keys, timing | Scene | Scene designer, the editor | **Yes 3: Film** |
 | `production.json` | Which episode is in production; it and the next three are firm | — | You | Yours |

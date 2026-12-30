@@ -166,7 +166,7 @@ test("Small map of a stage: the same flags, names and high land as the built one
     rmSync(root, { recursive: true, force: true });
   }
   // A stage built anew writes its small map too: one that was forgotten is found here.
-  for (const id of ["campaign", "rhone", "rhone-crossing"]) {
+  for (const id of ["alps", "campaign", "rhone", "rhone-crossing"]) {
     const data = new URL(`../data/map/${id}`, import.meta.url).pathname;
     const { from } = unpackGround(readFileSync(`${data}.ground.br`));
     assert.equal(from, (JSON.parse(readFileSync(`${data}.build.json`, "utf8")) as { outputs: Record<string, string> }).outputs["relief.bin"], `${id}: run npm run map -- build ${id}`);

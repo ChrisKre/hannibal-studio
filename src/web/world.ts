@@ -14,7 +14,7 @@ import { type Then } from "../scene/block-map.ts";
 import { BANNER, COMMANDERS, leaderWide } from "../kits/banner/index.ts";
 import { numberOf } from "../scene/host.ts";
 import { CITY_SHOWS, type CityLook, type Moment, momentOf, type View } from "../scene/model.ts";
-import { CAMPAIGN, CAPITALS, CITIES, GERMAN, REALMS } from "../scene/settings.ts";
+import { CAMPAIGN, CAPITALS, CITIES, COLOURS, GERMAN, REALMS } from "../scene/settings.ts";
 import type { Note, Notebook, NoteStep } from "../studio/note-format.ts";
 import { drawFrame } from "./frame.ts";
 import { zoomed } from "./free-view.ts";
@@ -140,7 +140,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
   const founding = new Set(realms.towns?.map((t) => t.after));
   const areas = new Map(realms.areas.map((a) => [a.id, a]));
   const nameOf = (id: string) => GERMAN.on_the_map[id] ?? labels.get(id) ?? areas.get(id)?.name ?? world.places[id]?.name ?? COMMANDERS[id]?.name ?? world.people?.[id] ?? id;
-  const colourOf = (holder: string) => (style.sides as Record<string, { top: string }>)[realms.sides[holder]!]?.top ?? style.campaign.city_free;
+  const colourOf = (holder: string) => COLOURS[realms.sides[holder]!]?.top ?? style.campaign.city_free;
   // A little more than fits, so that the camera's own limit (`held`) shows the stage from edge to edge.
   const whole = (): View => ({ x: shot.x, y: shot.y, mpu: 1990 });
   /** The view as the camera has it, kept inside the stage. */

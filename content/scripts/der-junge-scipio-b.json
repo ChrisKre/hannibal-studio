@@ -187,12 +187,14 @@
     },
     {
       "id": "goetter-name",
-      "text": "Vielleicht hatte der Senat sich ohnehin längst für ihn entschieden, und die Wahl sollte das nur noch bestätigen. Einen guten Grund für gerade diesen Mann gab es jedenfalls. Die Völker Spaniens folgen eher einzelnen Anführern als fremden Staaten. Manche waren seinem Vater und seinem Onkel gefolgt, und der Name Scipio könnte sie zurückholen.",
+      "text": "So erzählt es Livius, aber eine solche Wahl ist kaum zu glauben. Wahrscheinlich hatte der Senat sich schon vorher für Scipio entschieden, und das Volk sollte das nur noch bestätigen. Einen guten Grund für gerade diesen Mann gab es jedenfalls. Die Völker Spaniens folgen eher einzelnen Anführern als fremden Staaten. Manche waren seinem Vater und seinem Onkel gefolgt, und der Name Scipio könnte sie zurückholen.",
       "see": "On the map of Spain the names of tribes; from some of them a thin line to the name Scipio",
       "facts": [
         "goldsworthy-scipio-election-strange",
-        "goldsworthy-scipios-name-in-spain"
-      ]
+        "goldsworthy-scipios-name-in-spain",
+        "lazenby-romans-did-not-do-things-like-that"
+      ],
+      "says_disputed": true
     },
     {
       "id": "landung-heer",

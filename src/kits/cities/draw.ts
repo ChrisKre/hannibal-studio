@@ -4,6 +4,7 @@
  */
 import * as T from "three";
 import style from "../../../data/block-style.json" with { type: "json" };
+import { COLOURS } from "../../scene/settings.ts";
 import type { Footing } from "../../scene/block-ground.ts";
 import { CITY_WIDE, type CityStand, MAP } from "../../scene/block-map.ts";
 import { cityLand, type CityLand, cityPieces, growing, type Piece, standsUp } from "./index.ts";
@@ -13,7 +14,7 @@ type Shader = { uniforms: Record<string, { value: unknown }>; vertexShader: stri
 type Uniforms = Record<string, { value: any }>;
 const clamp = (v: number) => Math.min(1, Math.max(0, v));
 const ss = (a: number, b: number, v: number) => ((u) => u * u * (3 - 2 * u))(clamp((v - a) / (b - a)));
-const topOf = (side: string | null | undefined) => new T.Color(side ? (style.sides as Record<string, { top: string }>)[side]!.top : MAP.city_free);
+const topOf = (side: string | null | undefined) => new T.Color(side ? COLOURS[side]!.top : MAP.city_free);
 
 /** Directions for which the ground's shader knows how far a city's land reaches. */
 const AROUND = 128;

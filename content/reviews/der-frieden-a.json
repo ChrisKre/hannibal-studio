@@ -1,6 +1,6 @@
 {
   "script": "der-frieden-a",
-  "hash": "e90630c0155c1372eceb32060cbb02aeabeee15fc0d0d2129d86275e6a00385e",
+  "hash": "da0b319caa33aa3ffb650062fd0834a3c4df47071f00fcad8e3e5ce3b3eb7db6",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -121,28 +121,35 @@
       "n": 1,
       "text": "Zwei Dinge retten die Stadt.",
       "verdict": "supported",
-      "reason": "Livy 30.36 [10]-[11], Hoyos c15.1"
+      "reason": "Livy 30.36 [10]-[11], Hoyos 2003 c15.1"
     },
     {
       "beat": "angst-mauern",
       "n": 2,
       "text": "Das eine sind ihre Mauern, an denen schon andere Feinde gescheitert sind und die auch Scipio lange aufhalten würden.",
       "verdict": "supported",
-      "reason": "Livy 30.36 [10], Hoyos c15.1 (besieging rebels)"
+      "reason": "Hoyos 2003 c15.1, Livy 30.36 [10]"
     },
     {
       "beat": "angst-mauern",
       "n": 3,
-      "text": "Das andere ist, dass Scipio die Zeit fehlt.",
+      "text": "Das andere ist die Zeit.",
+      "verdict": "supported",
+      "reason": "Livy 30.36 [11], Hoyos 2003 c15.1, read with the next sentence"
+    },
+    {
+      "beat": "angst-mauern",
+      "n": 4,
+      "text": "Bei Livius fürchtet Scipio, dass ein Nachfolger aus Rom kommt und den Ruhm für einen Krieg erntet, den er gewonnen hat.",
       "verdict": "supported",
       "reason": "Livy 30.36 [11]"
     },
     {
       "beat": "angst-mauern",
-      "n": 4,
-      "text": "Er muss fürchten, dass ein Nachfolger aus Rom kommt und den Ruhm für einen Krieg erntet, den er gewonnen hat.",
+      "n": 5,
+      "text": "Ob diese Gefahr wirklich bestand, ist aber umstritten.",
       "verdict": "supported",
-      "reason": "Livy 30.36 [11], Hoyos c15.1"
+      "reason": "Lazenby p228: has been challenged"
     },
     {
       "beat": "angst-dritter",

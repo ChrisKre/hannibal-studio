@@ -4,6 +4,7 @@
  * pages and Node read the same.
  */
 import type { Growth } from "../map/growth.ts";
+import style from "../../data/block-style.json" with { type: "json" };
 import sharedPlans from "../../data/city-plans.json" with { type: "json" };
 import sharedGrowth from "../../data/growth.json" with { type: "json" };
 import sharedSeries from "../../data/series.json" with { type: "json" };
@@ -32,13 +33,42 @@ export interface SideLook {
   foot: string;
   men: "spearman" | "legionary" | "swordsman";
   camp: "palisade" | "square";
-  sign: "crescent" | "eagle";
+  sign: "crescent" | "eagle" | "boar";
 }
 const PLAIN: SideLook = { foot: "block.foot", men: "spearman", camp: "palisade", sign: "crescent" };
 const LOOKS = new Map(series.sides.map((s) => [s.id, s as unknown as SideLook]));
 export const lookOfSide = (side: Side): SideLook => LOOKS.get(side) ?? PLAIN;
 /** The side whose colours a side without its own takes. */
 export const OTHERS: Side = series.others_look_like;
+/** What a side is coloured with: tops, flanks, its sign, a second colour in stripes where it has one, and how much lighter its men are drawn. */
+export interface SideColours {
+  top: string;
+  side: string;
+  mark: string;
+  stripe?: string;
+  light?: number;
+}
+type OwnColours = { of: string; stripe?: string; light?: number };
+const shared = style.sides as Record<string, SideColours>;
+const light = style.men_light as unknown as Record<string, number>;
+/**
+ * The colours of every side: those of data/block-style.json, and those a series gives sides of its own (`colours`: `of` says
+ * whose, `stripe` whose top colour runs through them), so that two peoples of one colour can be told apart.
+ */
+export const COLOURS: Readonly<Record<string, SideColours>> = {
+  ...shared,
+  ...Object.fromEntries(series.sides.flatMap((s) => {
+    const own = (s as { colours?: OwnColours }).colours;
+    if (!own) return [];
+    for (const from of [own.of, own.stripe ?? own.of]) if (!shared[from]) throw new Error(`data/series.json: side ${s.id} takes its colours from "${from}", which data/block-style.json does not have`);
+    const l = own.light ?? light[own.of];
+    return [[s.id, { ...shared[own.of]!, ...(own.stripe ? { stripe: shared[own.stripe]!.top } : {}), ...(l === undefined ? {} : { light: l }) }]];
+  })),
+};
+/** How much lighter the men of a side are drawn. */
+export const menLight = (side: Side): number => COLOURS[side]?.light ?? light[side] ?? 1;
+/** Who leads armies in a series that names its own leaders; none where it leaves them to data/block-style.json. */
+export const LEADERS = (series as { leaders?: Record<string, { name: string; side: Side; letter?: string }> }).leaders;
 /** The two sides whose realms the campaign map colours, in the order of the ground's drawing (src/web/blocks.ts). */
 export const REALMS = series.realms as [Side, Side];
 /** The realm file a scene means when it names none (data/map/realms/ID.json). */

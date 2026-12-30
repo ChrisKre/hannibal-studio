@@ -1,6 +1,6 @@
 {
   "script": "lacinium-a",
-  "hash": "0368d9b878489bc54b8137d36cc3eda1bee1b94ebfcbe5e7022aad47968b6d98",
+  "hash": "5f95123c50967a9b6bca89bce0e1697cbc7e2939eb4f3061e6e6d9959625f2fa",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -357,16 +357,16 @@
     {
       "beat": "scipio-beschluss",
       "n": 1,
-      "text": "Der Senat ist verärgert, weil Scipio ihm mit dem Volk droht.",
+      "text": "Der Senat ist verärgert, weil es heißt, dass Scipio sonst das Volk entscheiden lässt.",
       "verdict": "supported",
-      "reason": "Livy 28.45 [1]-[4]"
+      "reason": "Livy 28.45 [1], 'verärgert' slightly stronger than the text"
     },
     {
       "beat": "scipio-beschluss",
       "n": 2,
       "text": "Trotzdem findet sich ein Mittelweg.",
       "verdict": "supported",
-      "reason": "Livy 28.45 [8]"
+      "reason": "Livy 28.45 [8], a fair summary"
     },
     {
       "beat": "scipio-beschluss",
@@ -380,7 +380,14 @@
       "n": 4,
       "text": "Soldaten ausheben darf er nicht, sondern nur mitnehmen, wer freiwillig kommt.",
       "verdict": "supported",
-      "reason": "Livy 28.45 [13]"
+      "reason": "Livy 28.45 [13], Lazenby p195"
+    },
+    {
+      "beat": "scipio-beschluss",
+      "n": 5,
+      "text": "So erzählt es Livius, und vielleicht macht er den Senat dabei geiziger, als er war.",
+      "verdict": "supported",
+      "reason": "Lazenby p195, marked with 'vielleicht'"
     },
     {
       "beat": "flotte-holz",
