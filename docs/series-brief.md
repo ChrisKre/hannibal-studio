@@ -9,7 +9,7 @@
 | Promise | Entertaining and true: every sentence can be traced to a source, or is openly marked as a guess | Owner ([vision](vision.md)) |
 | Language and form | German narration over animated campaign maps in the [block style](style.md#the-block-style) (26 Dec; painted before); scripts are written in German (7 Dec) | Owner |
 | Focus | **Battles and strategy**: why a commander chose a route, a ground, a moment, and what it cost | Owner (7 Dec); the second half of the line is a proposal |
-| Length | About 20 minutes an episode; later 20 to 40, once his review time per minute is measured | Owner (7 Dec) |
+| Length | 20 to 25 minutes an episode; longer ones, up to 40, only once his review time per minute is measured | Owner (7 and 27 Dec) |
 | Series | The whole war in about 30 episodes, from Hannibal's oath to his death, with threads and callbacks between episodes | Owner (7 Dec) |
 | The series question | *Wie konnte Rom fast jede Schlacht verlieren und trotzdem den Krieg gewinnen?* | Proposal ([open questions](features/series-story/proposal.md)) |
 
@@ -55,4 +55,4 @@
 | **Strategic framing** | The stakes, the morale and the ground first, then the zoom into the tactical clash |
 | **Measured, dramatic cadence** | Crisp, factual telling, with a narrative hook at the end of a beat |
 
-*Proposal, where the sample meets the [evidence rules](evidence.md):* thoughts and feelings ("knows", "eager to crush", "exhausted") and words like "brutal" or "dust" are claims: a script writes them only with a fact, names the writer who says them, or leaves them out. A hook is a question, or the next danger the facts name, never an outcome the facts do not give.
+*Proposal, where the sample meets the [evidence rules](evidence.md):* thoughts and feelings ("knows", "eager to crush", "exhausted") and words like "brutal" or "dust" are claims: a script writes them only with a fact, or leaves them out. A hook is the next danger the facts name, only rarely a question, and never an outcome the facts do not give.
