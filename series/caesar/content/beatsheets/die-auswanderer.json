@@ -3,6 +3,10 @@
   "version": 1,
   "date": "2026-12-30",
   "language": "de",
+  "approved": {
+    "version": 1,
+    "at": "2026-12-30"
+  },
   "covers": "Die ganze Folge 1 in dreizehn Blöcken und einem Vorspann, etwa 20 Minuten.",
   "archetype": "countdown",
   "why": "Bei beiden zählt das Brot die Tage. Die Helvetier nehmen Mehl für drei Monate mit, Caesars Heer hat am Ende noch für zwei Tage Getreide. Deshalb muss er abdrehen, und in diesem Moment dreht sich um, wer wen jagt.",
