@@ -1,0 +1,39 @@
+{
+  "number": 20,
+  "title": "Cato",
+  "status": "outline",
+  "span": {
+    "from": "47",
+    "to": "46"
+  },
+  "question": "Was ist Gnade wert, wenn einer sie nicht will?",
+  "events": [],
+  "threads": [
+    "labienus",
+    "die-gnade",
+    "die-zehnte"
+  ],
+  "sets_up": [],
+  "pays_off": [
+    {
+      "thread": "die-gnade",
+      "events": [],
+      "recalls": [
+        "sechzig-tage"
+      ]
+    },
+    {
+      "thread": "die-zehnte",
+      "events": [],
+      "recalls": [
+        "der-freund-des-roemischen-volkes",
+        "der-tag-an-der-sabis"
+      ]
+    }
+  ],
+  "gaps": [
+    "No facts yet. Main passages: Alexandrian War 65 to 78; African War; Plutarch, Caesar 50 to 54, Cato 58 to 72; Suetonius 70",
+    "The fullest episode: if it bursts, Zela moves to the end of episode 19"
+  ],
+  "note": "Season 2, Bürgerkrieg. Turning point: Cato will not owe his life to a tyrant. Main battle or decision: Zela as a short opening, the mutiny of the Tenth, the battle of Thapsus, Cato's death at Utica. Shape, a first idea: duel. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet."
+}

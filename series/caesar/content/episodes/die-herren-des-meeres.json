@@ -1,0 +1,30 @@
+{
+  "number": 4,
+  "title": "Die Herren des Meeres",
+  "status": "outline",
+  "span": {
+    "from": "56",
+    "to": "56"
+  },
+  "question": "Wie besiegt man Schiffe, denen kein Rammsporn etwas tut?",
+  "events": [],
+  "threads": [
+    "decimus-brutus",
+    "pompeius-und-julia"
+  ],
+  "sets_up": [
+    {
+      "thread": "decimus-brutus",
+      "events": []
+    },
+    {
+      "thread": "pompeius-und-julia",
+      "events": []
+    }
+  ],
+  "pays_off": [],
+  "gaps": [
+    "No facts yet. Main passages: Gallic War 3.7 to 3.16; Plutarch, Caesar 21; Suetonius 24"
+  ],
+  "note": "Season 1, Gallien. Turning point: hooks on poles cut the ropes of the Veneti's sails; then the wind drops. Main battle or decision: sea battle against the Veneti; in Rome's politics the deal at Luca, five more years for Caesar. Shape, a first idea: siege. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet."
+}

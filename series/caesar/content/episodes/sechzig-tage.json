@@ -1,0 +1,40 @@
+{
+  "number": 14,
+  "title": "Sechzig Tage",
+  "status": "outline",
+  "span": {
+    "from": "49",
+    "to": "49"
+  },
+  "question": "Warum lässt Caesar seine Feinde laufen?",
+  "events": [],
+  "threads": [
+    "labienus",
+    "pompeius-und-julia",
+    "die-gnade"
+  ],
+  "sets_up": [
+    {
+      "thread": "labienus",
+      "events": []
+    },
+    {
+      "thread": "die-gnade",
+      "events": []
+    }
+  ],
+  "pays_off": [
+    {
+      "thread": "labienus",
+      "events": [],
+      "recalls": [
+        "der-tag-an-der-sabis",
+        "alesia"
+      ]
+    }
+  ],
+  "gaps": [
+    "No facts yet. Main passages: Civil War 1.8 to 1.33; Plutarch, Caesar 33 to 35"
+  ],
+  "note": "Season 2, Bürgerkrieg. Turning point: at Corfinium the garrison hands over its own commander, and Caesar lets him go. Main battle or decision: Corfinium; the race to Brundisium, which Pompey wins. Shape, a first idea: countdown. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet."
+}

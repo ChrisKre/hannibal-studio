@@ -33,11 +33,15 @@
 - **No words of your books are on the page,** and no passage texts, only claims and where they come from.
 - **Pictures of old elements exist only there.** They are never removed or overwritten.
 
+## A page for each series
+
+**Each series has a page of its own,** built by the same code: add `--series NAME`. Caesar's is [here](https://claude.ai/artifact/BXRDJu4yThH4QgKJgv7yXu). Its address and whether a routine reads its comments at night stand in the [settings of the series](../shared-studio/README.md#settings-of-a-series). Without a routine, comments wait until you say "sent", and the page says so. The visual elements are shared, so every page links to the one list.
+
 ## How it is made
 
 | Step | Command | Code | Format |
 |---|---|---|---|
-| Build the pages | `npm run pages -- OUT` | `src/app/pages.ts`, `src/app/episode-page.html` | [What it shows](formats.md#episode-pages) |
+| Build the pages | `npm run pages -- OUT [--series NAME]` | `src/app/pages.ts`, `src/app/episode-page.html` | [What it shows](formats.md#episode-pages) |
 | Turn a round into issues | `npm run storyboard -- round STORE.json` | `src/scene/feedback.ts` | [Storyboard feedback](formats.md#storyboard-feedback) |
 | Pick up everything else | The Read routine, step 7 | | [Routines](../../routines.md#read-daily) |
 

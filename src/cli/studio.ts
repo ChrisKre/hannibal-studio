@@ -23,7 +23,7 @@ import { coverage, nextToRead, readQueue } from "../check/reading.ts";
 import { type Entity, type Event, eventCopiedFromPrivate, eventHash, eventNotJudgedHere, eventSources, eventVerdictOf } from "../check/context.ts";
 import { find, timeline, uses } from "../check/query.ts";
 import { type Episode, episodeNeeds } from "../check/episodes.ts";
-import { PAGE_URL, writePages } from "../app/pages.ts";
+import { PAGE_URL, pagesSeries, writePages } from "../app/pages.ts";
 import { packageCommand } from "../app/packaging.ts";
 import { storyboardCommand } from "../scene/feedback.ts";
 import { seriesCommand } from "../app/series.ts";
@@ -664,7 +664,7 @@ const code =
   : cmd === "sounds" ? await soundsCommand(ROOT, rest)
   : cmd === "package" ? await packageCommand(ROOT, rest)
   : cmd === "elements" ? (rest[0] === "canvas" ? await drawCanvases(ROOT, rest.slice(1)) : elementsCommand(rest))
-  : cmd === "storyboard" ? (rest[0] === "series" ? seriesCommand(ROOT, rest.slice(1), PAGE_URL) : await storyboardCommand(ROOT, rest, PAGE_URL))
+  : cmd === "storyboard" ? (rest[0] === "series" ? seriesCommand(ROOT, rest.slice(1), pagesSeries(ROOT).page ?? PAGE_URL) : await storyboardCommand(ROOT, rest, pagesSeries(ROOT).page ?? PAGE_URL))
   : cmd === "map" ? await map(ROOT, rest)
   : cmd === "scene" ? await scene(ROOT, rest)
   : cmd === "voice" ? await voice(ROOT, rest)

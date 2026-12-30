@@ -1,0 +1,26 @@
+{
+  "number": 2,
+  "title": "Der Freund des römischen Volkes",
+  "status": "outline",
+  "span": {
+    "from": "58",
+    "to": "58"
+  },
+  "question": "Wie führt man ein Heer, das nicht kämpfen will?",
+  "events": [],
+  "threads": [
+    "die-zehnte"
+  ],
+  "sets_up": [
+    {
+      "thread": "die-zehnte",
+      "events": []
+    }
+  ],
+  "pays_off": [],
+  "gaps": [
+    "No facts yet. Main passages: Gallic War 1.30 to 1.54; Plutarch, Caesar 19",
+    "Where the battle against Ariovistus was fought is argued about: a fact is needed before any map"
+  ],
+  "note": "Season 1, Gallien. Turning point: panic at Vesontio; Caesar says he will march with the Tenth alone if he must. Main battle or decision: battle against Ariovistus. Shape, a first idea: duel. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet."
+}
