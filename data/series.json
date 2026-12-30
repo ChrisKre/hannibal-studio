@@ -20,6 +20,13 @@
     "elephant": ["carthage"]
   },
   "campaign": "hannibal",
+  "cards": {
+    "side": "carthage",
+    "stage": "campaign",
+    "year": 218,
+    "wide": { "look": [60000, -20000], "width_km": 1750 },
+    "near": { "look": [60000, 260000], "width_km": 760 }
+  },
   "map_over_time": {
     "stage": "campaign",
     "year": 218,

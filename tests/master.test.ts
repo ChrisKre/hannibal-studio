@@ -41,15 +41,15 @@ const parts: PartStart[] = [
 ];
 const cards = cardsOf({ number: 4, title: "Erfunden", parts }, null);
 
-test("Cards: the intro after the cold open, a chapter card per told part, the end last; no title card where a beat says the title", () => {
+test("Cards: the title card after the cold open, a chapter card per told part, the end last", () => {
   const placed = placeCards(cards, parts, 90);
-  assert.deepEqual(placed.map((p) => [p.card.id, p.at]), [["intro", 20], ["chapter-eins", 23.01], ["chapter-zwei", 60], ["end", 90]]);
+  assert.deepEqual(placed.map((p) => [p.card.id, p.at]), [["title", 20], ["chapter-eins", 23.01], ["chapter-zwei", 60], ["end", 90]]);
   const untitled = parts.filter((p) => p.block !== "title");
-  assert.deepEqual(placeCards(cards, untitled, 90).slice(0, 3).map((p) => [p.card.id, p.at]), [["intro", 23.01], ["title", 23.01], ["chapter-eins", 23.01]]);
+  assert.deepEqual(placeCards(cards, untitled, 90).slice(0, 2).map((p) => [p.card.id, p.at]), [["title", 23.01], ["chapter-eins", 23.01]]);
   // The clock: at a card's own second its part begins with the card; what is spoken there comes after it.
   assert.equal(later(placed, 20), 0);
-  assert.equal(later(placed, 20, true), 6);
-  assert.equal(later(placed, 60, true), 12);
+  assert.equal(later(placed, 20, true), 8);
+  assert.equal(later(placed, 60, true), 16);
 });
 
 test("Frames: every frame of the script once and in order, the cards between them, no frame of the part before after a card", () => {
@@ -58,7 +58,7 @@ test("Frames: every frame of the script once and in order, the cards between the
   assert.deepEqual(jobs.map((j) => j.index), jobs.map((_, i) => i));
   const scenes = jobs.flatMap((j) => ("scene" in j ? Array.from({ length: j.count }, (_, k) => j.first + k) : []));
   assert.deepEqual(scenes, Array.from({ length: 2700 }, (_, i) => i));
-  assert.equal(jobs.reduce((n, j) => n + j.count, 0), (90 + 6 + 3 + 3 + 20) * 30);
+  assert.equal(jobs.reduce((n, j) => n + j.count, 0), (90 + 8 + 4 + 4 + 20) * 30);
   const after = jobs[jobs.findIndex((j) => "card" in j && j.card.id === "chapter-eins") + 1]!;
   assert.ok("scene" in after && after.scene === "b" && after.first === 691, "the first frame at or after 23.01 s");
 });
@@ -69,7 +69,7 @@ test("Sound: music plays on under a card, voice and single sounds wait, ambience
   const p = withGaps(plan, [{ at: 60, seconds: 3 }, { at: 90, seconds: 20 }], new Set(["fluss"]));
   assert.equal(p.seconds, 113);
   const at = Object.fromEntries(p.clips.map((c) => [c.id, [c.start, Math.round(c.end * 10) / 10]]));
-  // The change of music was moved 0.3 s out of a word: it still belongs to the part, and to the intro before it.
+  // The change of music was moved 0.3 s out of a word: it still belongs to the part, and to the card before it.
   const moved = { ...plan, clips: plan.clips.map((c) => (c.id === "m2" ? { ...c, start: 59.3 } : c)) };
   assert.equal(withGaps(moved, [{ at: 60, seconds: 6 }], new Set()).clips.find((c) => c.id === "m2")!.start, 59.3);
   const carried = withGaps(plan, [{ at: 60, seconds: 3, carries: true }], new Set()).clips.filter((c) => c.track === "music");
@@ -80,12 +80,12 @@ test("Sound: music plays on under a card, voice and single sounds wait, ambience
 test("Chapters: from 00:00, on the film's clock, YouTube's rules named when they are broken", () => {
   const gaps = placeCards(cards, parts, 90);
   const c = chaptersOf(parts, gaps);
-  assert.deepEqual(c, [{ at: 0, title: "Kalter Anfang" }, { at: 29, title: "Der Fluss" }, { at: 69, title: "Die Berge" }]);
+  assert.deepEqual(c, [{ at: 0, title: "Kalter Anfang" }, { at: 31, title: "Der Fluss" }, { at: 72, title: "Die Berge" }]);
   assert.deepEqual(chapterProblems(c, 122), []);
-  assert.match(chapterProblems(c.slice(0, 2), 32).join(" "), /2 chapters.*"Der Fluss" lasts 3 s/);
+  assert.match(chapterProblems(c.slice(0, 2), 32).join(" "), /2 chapters.*"Der Fluss" lasts 1 s/);
   assert.equal(stamp(3725), "1:02:05");
   const text = description({ question: "Wie?", sources: "Quellen: https://example.org", chapters: c, credits: ["\"Lied\" von X, CC BY 4.0"] });
-  assert.match(text, /^Wie\?\n\nQuellen: .*\n\nKapitel\n00:00 Kalter Anfang\n00:29 Der Fluss\n/);
+  assert.match(text, /^Wie\?\n\nQuellen: .*\n\nKapitel\n00:00 Kalter Anfang\n00:31 Der Fluss\n/);
 });
 
 test("Subtitles: at most two lines of 42 letters, in order, never over one another, no word lost", () => {
@@ -132,9 +132,9 @@ test("The upload is refused with what is missing; the review cut without a pictu
     const out = join(dir, "renders", "master", "e-draft");
     assert.ok(!existsSync(join(out, "e-draft.mp4")));
     assert.match(readFileSync(join(out, "check.md"), "utf8"), /Not for YouTube yet[\s\S]*scenes that are still drafts: s[\s\S]*parts without a chapter.*spaet/);
-    // The third beat is spoken after the intro (6 s) and its chapter card (3 s).
+    // The third beat is spoken after the title card (8 s) and its chapter card (4 s).
     const third = /3\n00:00:(\d\d),(\d+) -->.*\nDann zieht es weiter\./.exec(readFileSync(join(out, "untertitel.de.srt"), "utf8"));
-    assert.ok(third && Number(third[1]) >= 11, "the subtitles follow the film's clock");
+    assert.ok(third && Number(third[1]) >= 14, "the subtitles follow the film's clock");
     // The upload refuses before anything is drawn: these stages could be, so the list is what stops it.
     assert.equal(await master(dir, ["e", "--upload"]), 1);
     assert.match(said.join("\n"), /No upload file[\s\S]*yes to the Release[\s\S]*final voice/);
@@ -150,8 +150,8 @@ test("The review cut: scenes, cards and sound in one file, as long as the clock 
   const film = join(dir, "renders", "master", "e-draft", "e-draft.mp4");
   const { streams } = JSON.parse(execFileSync("ffprobe", ["-v", "error", "-count_frames", "-show_entries", "stream=codec_name,nb_read_frames,duration", "-of", "json", film], { encoding: "utf8" })) as { streams: { codec_name: string; nb_read_frames: string; duration: string }[] };
   assert.deepEqual(streams.map((s) => s.codec_name), ["h264", "aac"]);
-  // 11 words at 200 a minute with three pauses of 0.1 s, the intro, one chapter card, the end screen.
-  const seconds = 3.6 + 6 + 3 + 20;
+  // 11 words at 200 a minute with three pauses of 0.1 s, the title card, one chapter card, the end screen.
+  const seconds = 3.6 + 8 + 4 + 20;
   assert.ok(Math.abs(Number(streams[1]!.duration) - seconds) < 0.1, `sound ${streams[1]!.duration} s`);
   // Two frames a second. ffmpeg's -shortest may drop the last three when the picture ends after the sound.
   const missing = Math.ceil(seconds * 2) - Number(streams[0]!.nb_read_frames);
