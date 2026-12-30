@@ -56,12 +56,12 @@ The signs of [the toolkit](README.md#the-toolkit) in a scene file, and how their
 |---|---|
 | `studio` | Dark plates with a bronze line, cream bubbles |
 | `stone` | Carved tuff with red letters, after the coffin of Scipio Barbatus |
-| `book` (the default) | A painted book: parchment, red titles, a gold first letter |
+| `ribbon` (the default) | A parchment ribbon that runs out of the speaker, headings in dark ink; a thought is a dark veil |
+| `book` | A painted book: parchment, red titles, a gold first letter |
 | `stone-and-book` | A mix: facts on stone, words and sources in the book |
 | `bronze`, `papyrus`, `wax`, `floor` | The other materials of the workshop, each with the model it follows in its `what` |
 | `lava`, `codex`, `night` | The dark stone, the rich book and the dark book |
 | `sides` | A mix: Rome stone, Carthage bronze, everything else papyrus |
-| `ribbon`, `voice`, `cloth` | **Three trials for the owner to pick from** ([#773](https://github.com/ChrisKre/hannibal-studio/issues/773)): a parchment ribbon that runs out of the speaker (a thought is a veil of night); words without a plate; words on a cloth in the side's colour. `told` in the style names what draws them (`src/kits/signs/told.ts`); they unroll, move in the wind and are blown away |
 
 The letter, the dots, the dashes, the line of a race and the inks of the small map stand under `ways` and are the same in every style.
 
@@ -80,6 +80,7 @@ A style made of a material adds:
 
 | Part | Holds |
 |---|---|
+| `told` | `ribbon`: the signs are no plates but come, move in the wind and go by a way of their own (`src/kits/signs/told.ts`). Then `lettering`, the colours of `bubble` and `shade` still count, `enter`, `pointer`, `pad` and `painter` do not; the small map keeps its page |
 | `painter` | Who paints the whole sign: `stone`, `book`, `bronze`, `papyrus`, `wax`, `floor` or `codex` (`PAINTERS` in `src/kits/signs/sheets.ts`). `paint`, `fill`, `edge` and `shadow` then count only for the name of a land |
 | `material` | The painter's colours: `grain` (`GRAINS` in the same file), `base`, `lit` and `cut` edges, and what else it asks for |
 | `finish` | How letters lie on it: `carved` (into light stone), `cut` (into something dark), `scratched`, `gold` (titles in gold leaf), `stones` (large titles laid in small stones) |

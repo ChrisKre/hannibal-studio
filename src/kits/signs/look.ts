@@ -42,7 +42,7 @@ export interface Look {
   what: string;
   /** Its name in the studio's picker. */
   name: string;
-  /** Drawn without a plate (told.ts): "ribbon", "voice" or "cloth". */
+  /** Drawn without a plate (told.ts): "ribbon". */
   told?: string;
   /** Paints the whole sign (sheets.ts), with these colours. */
   painter?: string;

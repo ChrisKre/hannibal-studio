@@ -212,9 +212,8 @@ export function drawSigns(ctx: Ctx, signs: readonly SignNow[], u: number, px: (p
       // It comes and goes by its own way, not by fading.
       ctx.globalAlpha /= alpha;
       const stand = n.way ? goes(ctx, n, u, px, behind) : n.span ? measure(ctx, n, u, px, behind) : stands(n);
-      const side = n.of && n.of !== "neutral" ? COLOURS[n.of]?.top : undefined;
       const box = tell({
-        ctx, l, n, u, seed: seed(n.sign.id), ...(side ? { side } : {}),
+        ctx, l, n, u, seed: seed(n.sign.id),
         put(size, order, gap, aside) {
           const q = { w: size.w * u, h: size.h * u };
           const margin = (MARGIN + 6) * u;

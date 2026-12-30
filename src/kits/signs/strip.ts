@@ -3,13 +3,12 @@
  * the light on its folds. Wind blows from west to east. All of it follows from the seconds and a seed alone.
  * Lengths are layout units unless a name says pixels.
  */
+import { gustAt } from "../wind.ts";
 import { type Ctx } from "./look.ts";
 
 const TURN = 2 * Math.PI;
 export const ease = (v: number) => ((v = Math.min(1, Math.max(0, v))), v * v * (3 - 2 * v));
 export const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
-/** The slow swell of the wind, 0 to 1. */
-const gust = (t: number, seed: number) => 0.5 + 0.3 * Math.sin((TURN * t) / 4.1 + seed) + 0.2 * Math.sin((TURN * t) / 2.7 + 2.1 * seed);
 
 /** How a sheet hangs in the wind: how far it lies above or below its middle at `x`, and how steep it is there. */
 export interface Wave {
@@ -26,7 +25,7 @@ export type Hang = (x: number) => number;
 /** `from` and `to`: where the sheet is held and where it is free. */
 export function hang(w: Wave, from: number, to: number, t: number, seed: number, more = 0): Hang {
   const s0 = seed % 7;
-  const blow = 0.55 + 0.75 * gust(t, s0);
+  const blow = 0.55 + 0.75 * gustAt(t, s0);
   return (x) => {
     const s = clamp((x - from) / (to - from || 1), -0.2, 1.3);
     const a = (w.held + (w.free - w.held) * Math.abs(s) ** 1.3) * blow + more * (0.25 + 0.75 * s);

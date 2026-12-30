@@ -1,7 +1,7 @@
 /**
- * Signs that are no plates (#773): words on a parchment ribbon, words alone, or words on the cloth of a side. Each comes
- * out of its speaker, moves in the wind while it stays, and is carried off. `told` of a style in data/block-style.json
- * picks one. Everything follows from the sign, its seconds and its place.
+ * Signs that are no plates (#773): words on a parchment ribbon, as painters of medieval books let people speak, and a veil of
+ * night for what is only thought. Each comes out of its speaker, moves in the wind while it stays, and is carried off.
+ * `told` of a style in data/block-style.json asks for it. Everything follows from the sign, its seconds and its place.
  */
 import type { SignKind, SignNow } from "./index.ts";
 import { type Box, type Ctx, letters, type Look, type Role } from "./look.ts";
@@ -17,8 +17,6 @@ export interface Tell {
   /** Pixels to a unit. */
   u: number;
   seed: number;
-  /** The colour of its side. */
-  side?: string;
   /** Finds the box of a size in units (in pixels): beside its place, or on its spot of the picture. */
   put(size: { w: number; h: number }, order: readonly Side[], gap: number, aside: number): Box & { on: Side; tip: Point | null };
 }
@@ -469,147 +467,10 @@ function veil(q: Tell): Box {
   return b;
 }
 
-// ---- Words alone -----------------------------------------------------------------------------------------------------
-
-function voice(q: Tell): Box {
-  const { ctx, l, n, u } = q;
-  const s = l.surfaces.bare;
-  const rows = rowsOf(q, 34).map((r) => ({ ...r, h: Math.round(r.size * (r.role === "small" ? 1.5 : 1.28)), w: Math.round(lineWidth(q, r) + 16) }));
-  const big = above(n);
-  const head = big ? NUMBER : 0;
-  const size = { w: Math.max(...rows.map((r) => r.w)), h: head + rows.reduce((k, r) => k + r.h, 0) + 8 };
-  const b = q.put(size, ORDER(n.sign.sign), 44, 0.45);
-  const [bx, by] = [b.x / u, b.y / u];
-  const tip: Point | null = b.tip && [b.tip[0] / u, b.tip[1] / u];
-  const [e, t] = [gone(n), n.age];
-  const d = desk(b, u, 60, tip ? [tip] : []);
-  const [L, T] = [d.left, d.top];
-  // The map goes quiet under the words.
-  const k = ease(t / 0.5) * (1 - e);
-  ctx.save();
-  ctx.globalAlpha *= 0.72 * k;
-  ctx.filter = `blur(${22 * u}px)`;
-  ctx.fillStyle = "#07080d";
-  ctx.beginPath();
-  ctx.roundRect(b.x - 8 * u, b.y - 2 * u, b.w + 16 * u, b.h + 4 * u, 0.5 * b.h);
-  ctx.fill();
-  ctx.restore();
-  if (big) numeral(q, big, bx + size.w / 2, by + head - 12, t, e);
-  let y = by - T + head;
-  let start = 0.25;
-  const west = !tip || tip[0] <= bx + size.w / 2;
-  for (const r of rows) {
-    const long = r.role === "small" ? 0.5 : 0.3 + r.text.length * 0.035;
-    const w = clamp((t - start) / long);
-    start += long * 0.9;
-    const x = bx - L + (west ? 0 : size.w - r.w);
-    if (w > 0) d.x.drawImage(written(ink(q, r, r.w, r.h, r.role === "small" ? "#d9c08a" : "#fff4d8", 0.3), w), x * u, (y + (1 - ease(w)) * 3) * u);
-    y += r.h;
-    // A stroke of the pen under what is said, from the speaker on.
-    if (tip && r === rows.findLast((p) => p.role !== "small")) {
-      const p = new Path2D();
-      const [ax, ay] = [tip[0] - L, tip[1] - T];
-      const [cx, cy] = [west ? bx - L : bx - L + size.w, y + 1];
-      const far = west ? cx + r.w * 0.9 : cx - r.w * 0.9;
-      p.moveTo(ax * u, ay * u);
-      p.bezierCurveTo((ax + (cx - ax) * 0.5) * u, (ay + 14) * u, (ax + (cx - ax) * 0.4) * u, (cy + 6) * u, cx * u, cy * u);
-      p.bezierCurveTo((cx + (far - cx) * 0.3) * u, (cy - 5) * u, (cx + (far - cx) * 0.7) * u, (cy + 4) * u, far * u, (cy - 1) * u);
-      const all = (Math.hypot(cx - ax, cy - ay) * 1.15 + Math.abs(far - cx)) * u;
-      d.x.save();
-      d.x.lineCap = "round";
-      d.x.setLineDash([all * ease(t / 1.3), 9 * all]);
-      d.x.lineWidth = 2.2 * u;
-      d.x.strokeStyle = n.sign.sign === "thought" ? "#9fb0dc" : s.edge.colour;
-      d.x.stroke(p);
-      d.x.restore();
-      y += 7;
-    }
-  }
-  blown(d.x, bx - L - 40, bx - L + size.w, u, e);
-  d.lay(ctx, ["rgba(0, 0, 0, 0.95)", 9, 0, 2]);
-  return b;
-}
-
-// ---- Words on the cloth of a side --------------------------------------------------------------------------------------
-
-function cloth(q: Tell): Box {
-  const { ctx, n, u } = q;
-  const rows = rowsOf(q, 25).map((r) => ({ ...r, h: Math.round(r.size * 1.4), w: Math.round(lineWidth(q, r)) }));
-  const big = above(n);
-  const head = big ? NUMBER : 0;
-  const size = { w: Math.max(...rows.map((r) => r.w)) + 74, h: rows.reduce((k, r) => k + r.h, 0) + 26 };
-  const b = q.put({ w: size.w, h: head + size.h }, ORDER(n.sign.sign), 16, 0.45);
-  const [bx, by] = [b.x / u, b.y / u + head];
-  if (big) numeral(q, big, bx + size.w / 2, by - 14, n.age, gone(n));
-  const tip = b.tip;
-  const dir = tip && tip[0] > b.x + b.w / 2 ? -1 : 1;
-  const [e, t] = [gone(n), n.age];
-  const d = desk(b, u, 40, []);
-  const [L, T] = [d.left, d.top];
-  const hung = hang({ held: 0.6, free: 7.5, long: 250, pass: 2.6, bend: 0 }, dir > 0 ? bx : bx + size.w, dir > 0 ? bx + size.w : bx, t, q.seed, 16 * Math.exp(-2.4 * t) + 10 * e);
-  const on: Hang = (x) => hung(x + L);
-  const colour = n.sign.sign === "thought" ? "#232a44" : (q.side ?? "#4a3a28");
-  const w = size.w;
-  const h = size.h;
-  const sheet = once(JSON.stringify(["cloth", w, h, colour, dir, u, rows.map((r) => r.text)]), w * u, h * u, (x) => {
-    x.scale(u, u);
-    const f = (v: number) => (dir > 0 ? v : w - v);
-    x.beginPath();
-    for (const [a, c] of [[0, 0], [w, 0], [w - 24, h / 2], [w, h], [0, h]] as const) x.lineTo(f(a), c);
-    x.closePath();
-    x.save();
-    x.clip();
-    x.fillStyle = colour;
-    x.fillRect(0, 0, w, h);
-    x.fillStyle = "rgba(10, 8, 6, 0.36)";
-    x.fillRect(0, 0, w, h);
-    // The weave.
-    x.fillStyle = "rgba(255, 240, 210, 0.05)";
-    for (let i = 0; i < w; i += 2.4) x.fillRect(i, 0, 1, h);
-    x.fillStyle = "rgba(0, 0, 0, 0.09)";
-    for (let i = 0; i < h; i += 2.4) x.fillRect(0, i, w, 1);
-    x.lineWidth = 10;
-    x.strokeStyle = "#c79a35";
-    x.stroke();
-    x.lineWidth = 6;
-    x.strokeStyle = "rgba(20, 14, 8, 0.75)";
-    x.stroke();
-    x.restore();
-  });
-  const k = ease((t - 0.05) / 0.65);
-  const [xa, xb] = [bx - L, bx - L + w];
-  const [a, z] = dir > 0 ? [xa, xa + w * k] : [xb - w * k, xb];
-  drape(d.x, sheet, xa, by - T, on, u, a, z);
-  light(d.x, on, a, z, u, 2.6);
-  let y = by - T + 13;
-  for (const [i, r] of rows.entries()) {
-    const v = clamp((t - 0.4 - 0.3 * i) / (0.4 + r.w / 800));
-    if (v > 0) drape(d.x, written(ink(q, r, r.w + 20, r.h, r.role === "small" ? "#dcc48c" : "#fbf0d2", 0.3), v), xa + (dir > 0 ? 20 : 34), y, on, u, a, z);
-    y += r.h;
-  }
-  // The rod it hangs on.
-  const rod = dir > 0 ? xa : xb;
-  const g = d.x.createLinearGradient((rod - 3.5) * u, 0, (rod + 3.5) * u, 0);
-  for (const [v, c] of [[0, "#2a170b"], [0.4, "#8a5c30"], [1, "#24130a"]] as const) g.addColorStop(v, c);
-  d.x.fillStyle = g;
-  const up = ease(t / 0.25);
-  d.x.beginPath();
-  d.x.roundRect((rod - 3.2) * u, (by - T + h / 2 - (h / 2 + 7) * up) * u, 6.4 * u, (h + 14) * up * u, 3 * u);
-  d.x.fill();
-  blown(d.x, xa, xb, u, e);
-  ctx.save();
-  ctx.translate(36 * e * e * u, 0);
-  d.lay(ctx, SHADOW);
-  ctx.restore();
-  return b;
-}
-
 // ---- Which draws what ------------------------------------------------------------------------------------------------
 
-/** How each direction draws a kind of sign. A region stays free on the land, the small map keeps its page. */
+/** What `told` can name. A region stays free on the land, the small map keeps its page. */
 export const TOLD: Record<string, (q: Tell) => Box> = {
   ribbon: (q) => (q.n.sign.sign === "thought" ? veil(q) : ribbon(q)),
-  voice,
-  cloth,
 };
 export const tells = (l: Look, kind: SignKind) => (l.told && kind !== "region" && kind !== "inset" ? TOLD[l.told] : undefined);

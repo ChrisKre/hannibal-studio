@@ -228,13 +228,13 @@ test("Editor in Chrome: a style of signs is tried on without touching a file, th
   p.close();
 });
 
-test("Signs: the trials without a plate draw every sign but a land's name and the small map; every other style keeps its plates", () => {
+test("Signs: the ribbon draws every sign but a land's name and the small map; every other style keeps its plates", () => {
   for (const id of Object.keys(SIGN_STYLES)) for (const kind of SIGNS) {
     const l = look("carthage", id, undefined, kind);
     assert.equal(tells(l, kind) !== undefined, l.told !== undefined && kind !== "region" && kind !== "inset", `${id} ${kind}`);
     if (l.told) assert.ok(l.told in TOLD, `${id}: ${l.told}`);
   }
-  assert.equal(look(undefined).told, undefined, "the default is unchanged until the owner has picked");
+  assert.equal(look(undefined).told, "ribbon", "the owner's pick of 30 December 2026");
 });
 
 test("Signs: a ribbon in the wind follows from its second alone and never strays far from its place", () => {
