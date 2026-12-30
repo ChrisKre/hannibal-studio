@@ -1,8 +1,8 @@
 {
   "event": "trebia-ambush-laid",
-  "hash": "17c5b4b8d0797c84e6ddaa2acaaa09d54fbc851e6b6cd113e550887d46f679e1",
+  "hash": "46515fb70c97a14562269c39e76ede78c6b540ced278a8f7dfc7857837c96edb",
   "verdict": "supported",
-  "reason": "Polybius 3.71 [9] and Livy 21.54 [4] give a thousand horse plus a thousand foot under Mago, Polybius says they went by night, both writers have Hannibal in person at the camp giving orders, and nothing contradicts the guessed place or the guessed December 218 (Livy [7] has midwinter).",
+  "reason": "Polybius 3.71.9 and Livy 21.54.4 send Mago out with 1,000 horse and 1,000 foot, by night in Polybius, to the overgrown stream; Hannibal only dispatches them (his ride round the spot in Livy 21.54.1 is earlier), and Livy's Trebia and midwinter fit the guessed place and date.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-30"
 }

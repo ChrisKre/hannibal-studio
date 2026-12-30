@@ -30,6 +30,12 @@ export interface LeaderStand {
   go: number;
   /** How far what hangs loose lags behind the pole, to the east and to the north, about -1 to 1 (`swingOf`). */
   swing?: Pair;
+  /** How far he hangs as a pennant on the pole of another of his side, 0 to 1 (`gather`). */
+  shared?: number;
+  /** How far up its pole the banner sits above its foot, in metres: over pennants, or as one. */
+  lift?: number;
+  /** How far its pole leans to the west, in radians: enemies at one place lean apart. */
+  tilt?: number;
 }
 /**
  * How far something loose lags behind its pole now, worked out from the way of the last four seconds alone: it stays back when the

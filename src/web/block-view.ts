@@ -390,9 +390,11 @@ export class BlockView {
   /** Where a leader's banner stands on the picture: the box that names keep clear of, and the top of its pole, from where words can come. */
   private head(l: LeaderStand, view: View, u: number): { l: LeaderStand; box: [number, number, number, number]; top: [number, number] } {
     const [x, y] = this.r.px(l.x, l.y, l.z);
-    const { left, right, tall, top } = this.r.banners.size(l);
+    const { left, right, low, tall, top } = this.r.banners.size(l);
     const k = u / view.mpu;
-    return { l, box: [x - left * k, y - tall * k, x + right * k, y], top: [x, y - top * k] };
+    // A pole that leans carries its top and its flag to that side.
+    const over = (up: number) => x - Math.sin(l.tilt ?? 0) * up * k;
+    return { l, box: [Math.min(x, over(tall)) - left * k, y - tall * k, Math.max(x, over(tall)) + right * k, y - low * k], top: [over(top), y - Math.cos(l.tilt ?? 0) * top * k] };
   }
 
   /** Danger darkens the picture's edges round its place, relief lights it; night is the renderer's own light. */

@@ -7,6 +7,7 @@
 import style from "../../data/block-style.json" with { type: "json" };
 import { battleBlocks, inBattle, LENGTH, siegeOf, wallOf, battlePlaces } from "./battle.ts";
 import { type Dust, dustAt, type Trodden, trodden } from "./dust.ts";
+import { gather } from "../kits/banner/gather.ts";
 import { bannerFoot, COMMANDERS, type LeaderStand, leaderWide, swingOf } from "../kits/banner/index.ts";
 import { standGroup, standKits } from "../kits/ground.ts";
 import { groupKit } from "../kits/index.ts";
@@ -16,7 +17,7 @@ import type { Camps, Soldier } from "../kits/kit.ts";
 import { clearOf, type Trod, trailGround } from "../kits/trail/index.ts";
 import { type Dash, wakeOf } from "../kits/wake/index.ts";
 import { type Air, airOf, type WeatherNow } from "../kits/weather/index.ts";
-import { CLOSE, type Footing, MAP_CELL } from "./block-ground.ts";
+import { CLOSE, type Footing, MAP_CELL, TILT } from "./block-ground.ts";
 import { inRow, level } from "./block-rows.ts";
 import { army, lengthOf, menAt, type Pose, staying } from "./counts.ts";
 import { citiesOf, type CityStand } from "./block-map.ts";
@@ -1000,6 +1001,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
     const [cx, cy] = [Math.cos(b.h), -Math.sin(b.h)];
     flat.ropes.push({ from: [b.x - 0.45 * b.s * cx, b.y - 0.45 * b.s * cy, b.z + 0.12 * b.s], to: [q.x + 6 * u0 * cx, q.y + 6 * u0 * cy, q.z + 3 * u0], alpha: Math.min(q.alpha, b.alpha) });
   }
+  if (on.map) leaders.splice(0, leaders.length, ...gather(leaders, 1280 * mpu, Math.sin(TILT), (x, y, side) => bannerFoot(on, x, y, side)));
   const night = Math.min(1, Math.max(0, ...m.moods.filter((q) => q.mood === "night").map((q) => q.strength)));
   // Dust and trodden ground belong to a scene that shows its troops alive, also in the seconds it draws them as blocks.
   const alive = !on.map && what === "all" && (m.troops !== "blocks" || scene.file.troops.some((k) => k.look !== "blocks"));
