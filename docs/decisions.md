@@ -137,7 +137,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - The studio makes the German voice. [5 Dec][5c]
 - Music is free music for now, with the credit in the description. Sound starts sparse. [15 Dec][15c]
 - Subtitles are a German file beside the video, not in the picture. [15 Dec][15c]
-- Every episode opens with intro C, for now. [16 Dec][16a]
+- **Every card that fills the picture is a page of one book, the scorched chronicle:** burnt parchment with ink, spears, thorns and battered shields; black pages with gold only for nights, deaths and the fall of a city. Every episode opens with its title card. [30 Dec](decisions/2026-12-30-scorched-chronicle.md)
 - Films aim at 4K with 30 pictures a second. [7 Dec][7g]
 - **The same files give the same film** on the same setup. A picture follows from the scene file and its second; only a fight may be worked out from its first second. Films may be drawn with the graphics card (`--card`); a pixel may then differ now and then by one step of 255. [28 Dec][28c] [26 Dec][26g] [27 Dec][27b] [5 Dec][5c]
 - Each video's public sources page lives on GitHub Pages, in a repository of its own. [15 Dec][15d]
@@ -250,7 +250,6 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 [30yes]: decisions/2026-12.md#30-december-2026-1627-one-yes-for-beat-sheet-and-script
 [17b]: decisions/2026-12.md#17-december-2026-the-routines-follow-the-new-steps
 [17a]: decisions/2026-12.md#17-december-2026-a-beat-sheet-before-the-script-and-four-yeses-per-episode
-[16a]: decisions/2026-12.md#16-december-2026-the-intro-sting
 [15d]: decisions/2026-12.md#15-december-2026-where-the-sources-pages-live
 [30disputed]: decisions/2026-12.md#30-december-2026-1757-disputed-facts-are-settled-before-the-release
 [15c]: decisions/2026-12.md#15-december-2026-the-finished-film-without-davinci

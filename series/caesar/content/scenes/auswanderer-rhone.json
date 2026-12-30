@@ -1,0 +1,2523 @@
+{
+  "format": 1,
+  "title": "Am Fluss bei Genf: die Bitte, der Wall, die Nacht, der schmale Weg",
+  "script": "die-auswanderer-a",
+  "stage": "rhone-geneva",
+  "status": "draft",
+  "timing": {
+    "words_per_minute": 130,
+    "pause": 0.6,
+    "tail": 1.5,
+    "voice": true,
+    "how": "Each beat lasts its speech (content/voice/die-auswanderer-a.json) plus a pause of 0.6 s."
+  },
+  "places": {
+    "treffen": {
+      "at": [
+        8250,
+        2900
+      ],
+      "why": "Where the envoys meet Caesar: assumed near Geneva, south of the river, because Caesar is there."
+    },
+    "enger-weg": {
+      "at": [
+        -9600,
+        -5150
+      ],
+      "why": "Where Jura and Rhône nearly touch, on the ground of today (Fort l'Écluse): the narrow way by Caesar's description."
+    }
+  },
+  "camera": [
+    {
+      "at": "bruecke-bitte",
+      "look": [
+        7000,
+        3300
+      ],
+      "width_km": 12
+    },
+    {
+      "at": "bruecke-nein +9.42",
+      "seconds": 7,
+      "ease": "linear",
+      "look": [
+        -300,
+        900
+      ],
+      "width_km": 26
+    },
+    {
+      "at": "bruecke-antwort +8.1",
+      "seconds": 8.5,
+      "ease": "linear",
+      "look": [
+        -2000,
+        200
+      ],
+      "width_km": 8
+    },
+    {
+      "at": "bruecke-schmal",
+      "seconds": 6,
+      "look": [
+        -9000,
+        -3300
+      ],
+      "width_km": 13
+    }
+  ],
+  "time": [
+    {
+      "at": "bruecke-bitte",
+      "light": "day",
+      "hour": "Tag",
+      "assume": "No source gives an hour."
+    },
+    {
+      "at": "bruecke-zeit",
+      "seconds": 4,
+      "light": "evening",
+      "hour": "Abend",
+      "assume": "The light falls with the mood; no source gives an hour."
+    },
+    {
+      "at": "bruecke-antwort",
+      "seconds": 1.5,
+      "light": "day",
+      "hour": "Tag",
+      "assume": "No source gives an hour."
+    },
+    {
+      "at": "bruecke-nacht",
+      "seconds": 4,
+      "light": "night",
+      "hour": "Nacht",
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ]
+    },
+    {
+      "at": "bruecke-schmal",
+      "seconds": 2.5,
+      "light": "day",
+      "hour": "Tag",
+      "assume": "No source gives an hour."
+    }
+  ],
+  "rivers": [
+    {
+      "id": "rhone",
+      "name": "Rhône",
+      "through": [
+        9345,
+        5895
+      ]
+    },
+    {
+      "id": "arve",
+      "name": "Arve",
+      "through": [
+        7600,
+        2600
+      ],
+      "either": "No sentence speaks of the Arve; the legion stands near Geneva, and no fact says on which side of it."
+    }
+  ],
+  "groups": [
+    {
+      "id": "volk-see",
+      "element": "trek",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-ask-to-pass"
+      ],
+      "keys": [],
+      "note": "The people with its wagons, waiting north of the river. Where they lay and how many there are is invented.",
+      "for": "helvetii",
+      "banks": [
+        {
+          "at": "bruecke-bitte",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "helvetii-ask-to-pass",
+            "caesar-breaks-the-bridge-at-geneva"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "volk-bogen",
+      "element": "people",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-ask-to-pass"
+      ],
+      "keys": [],
+      "note": "The same people on foot.",
+      "for": "helvetii",
+      "banks": [
+        {
+          "at": "bruecke-bitte",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "helvetii-ask-to-pass",
+            "caesar-breaks-the-bridge-at-geneva"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "volk-mitte",
+      "element": "trek",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-ask-to-pass"
+      ],
+      "keys": [],
+      "note": "The same people with wagons.",
+      "for": "helvetii",
+      "banks": [
+        {
+          "at": "bruecke-bitte",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "helvetii-ask-to-pass",
+            "caesar-breaks-the-bridge-at-geneva"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "volk-west",
+      "element": "people",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-ask-to-pass"
+      ],
+      "keys": [],
+      "note": "The same people on foot, further down the river.",
+      "size": 0.7,
+      "for": "helvetii",
+      "banks": [
+        {
+          "at": "bruecke-bitte",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "helvetii-ask-to-pass",
+            "caesar-breaks-the-bridge-at-geneva"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "volk-jura",
+      "element": "trek",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "two-ways-out"
+      ],
+      "keys": [],
+      "note": "The same people with wagons, nearest to the Jura.",
+      "for": "helvetii",
+      "banks": [
+        {
+          "at": "bruecke-bitte",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "helvetii-ask-to-pass",
+            "caesar-breaks-the-bridge-at-geneva"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zug",
+      "element": "trek",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "two-ways-out"
+      ],
+      "keys": [],
+      "note": "The head of the people on its way to the narrow way; it halts before it.",
+      "size": 0.8,
+      "for": "helvetii",
+      "banks": [
+        {
+          "at": "bruecke-nacht",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "two-ways-out"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gesandte",
+      "element": "people",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-ask-to-pass",
+        "caesar-plays-for-time"
+      ],
+      "keys": [],
+      "note": "The envoys, as the smallest group the studio draws; three figures would be enough. The place of the meeting is assumed: near Geneva, because Caesar is there.",
+      "size": 0.4,
+      "afloat": [
+        {
+          "from": "bruecke-bitte",
+          "to": "bruecke-nein +17.38",
+          "why": "They cross the Rhône by boat: the bridge is down."
+        },
+        {
+          "from": "bruecke-zeit +12.67",
+          "to": "bruecke-nacht +5.55",
+          "why": "They cross again, and go back."
+        }
+      ],
+      "banks": [
+        {
+          "at": "bruecke-bitte",
+          "river": "rhone",
+          "bank": "crossing",
+          "facts": [
+            "helvetii-ask-to-pass"
+          ]
+        },
+        {
+          "at": "bruecke-bitte +9.77",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "helvetii-ask-to-pass"
+          ]
+        },
+        {
+          "at": "bruecke-nein",
+          "river": "rhone",
+          "bank": "crossing",
+          "facts": [
+            "caesar-plays-for-time"
+          ]
+        },
+        {
+          "at": "bruecke-nein +17.38",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "caesar-plays-for-time"
+          ]
+        },
+        {
+          "at": "bruecke-zeit +15.84",
+          "river": "rhone",
+          "bank": "crossing",
+          "facts": [
+            "helvetii-fail-at-the-rhone"
+          ]
+        },
+        {
+          "at": "bruecke-nacht +4.72",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "helvetii-fail-at-the-rhone"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faehre",
+      "element": "boat",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "invented",
+      "facts": [
+        "helvetii-ask-to-pass"
+      ],
+      "keys": [],
+      "note": "The boat of the envoys. No source says how they crossed."
+    },
+    {
+      "id": "legion",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "caesar-breaks-the-bridge-at-geneva"
+      ],
+      "keys": [],
+      "note": "The one legion in the province. Caesar is with it: the studio has no figure for him on close ground yet.",
+      "for": "caesar",
+      "banks": [
+        {
+          "at": "bruecke-bitte",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "caesar-breaks-the-bridge-at-geneva"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neue-1",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "caesar-plays-for-time",
+        "wall-from-the-lake-to-the-jura"
+      ],
+      "keys": [],
+      "note": "Soldiers raised in the province, on their way to the river. How many bodies and which road is invented.",
+      "for": "soldiers of the province",
+      "banks": [
+        {
+          "at": "bruecke-nein",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "caesar-plays-for-time"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neue-2",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "caesar-plays-for-time",
+        "wall-from-the-lake-to-the-jura"
+      ],
+      "keys": [],
+      "note": "Soldiers raised in the province, on their way to the river. How many bodies and which road is invented.",
+      "for": "soldiers of the province",
+      "banks": [
+        {
+          "at": "bruecke-nein",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "caesar-plays-for-time"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neue-3",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "caesar-plays-for-time",
+        "wall-from-the-lake-to-the-jura"
+      ],
+      "keys": [],
+      "note": "Soldiers raised in the province, on their way to the river. How many bodies and which road is invented.",
+      "for": "soldiers of the province",
+      "banks": [
+        {
+          "at": "bruecke-nein",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "caesar-plays-for-time"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kochfeuer-1",
+      "element": "fire",
+      "side": "neutral",
+      "count": 1,
+      "basis": "invented",
+      "keys": [],
+      "note": "A cooking fire of the waiting people: for the picture only."
+    },
+    {
+      "id": "kochfeuer-2",
+      "element": "fire",
+      "side": "neutral",
+      "count": 1,
+      "basis": "invented",
+      "keys": [],
+      "note": "A cooking fire of the waiting people: for the picture only."
+    },
+    {
+      "id": "kochfeuer-3",
+      "element": "fire",
+      "side": "neutral",
+      "count": 1,
+      "basis": "invented",
+      "keys": [],
+      "note": "A cooking fire of the waiting people: for the picture only."
+    },
+    {
+      "id": "kochfeuer-4",
+      "element": "fire",
+      "side": "neutral",
+      "count": 1,
+      "basis": "invented",
+      "keys": [],
+      "note": "A cooking fire of the waiting people: for the picture only."
+    },
+    {
+      "id": "kochfeuer-5",
+      "element": "fire",
+      "side": "neutral",
+      "count": 1,
+      "basis": "invented",
+      "keys": [],
+      "note": "A cooking fire of the waiting people: for the picture only."
+    },
+    {
+      "id": "boot-1",
+      "element": "boat",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "keys": [],
+      "note": "Boats tied together: the studio's raft is wider than this river, so boats stand for the rafts too. The number is invented."
+    },
+    {
+      "id": "boot-2",
+      "element": "boat",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "keys": [],
+      "note": "Boats tied together: the studio's raft is wider than this river, so boats stand for the rafts too. The number is invented."
+    },
+    {
+      "id": "boot-3",
+      "element": "boat",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "keys": [],
+      "note": "Boats tied together: the studio's raft is wider than this river, so boats stand for the rafts too. The number is invented."
+    },
+    {
+      "id": "boot-4",
+      "element": "boat",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "keys": [],
+      "note": "Boats tied together: the studio's raft is wider than this river, so boats stand for the rafts too. The number is invented."
+    },
+    {
+      "id": "boot-5",
+      "element": "boat",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "keys": [],
+      "note": "Boats tied together: the studio's raft is wider than this river, so boats stand for the rafts too. The number is invented."
+    },
+    {
+      "id": "boot-6",
+      "element": "boat",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "keys": [],
+      "note": "Boats tied together: the studio's raft is wider than this river, so boats stand for the rafts too. The number is invented."
+    },
+    {
+      "id": "watende-1",
+      "element": "people",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "keys": [],
+      "note": "Those who wade into the river at the shallow places. Which places, nobody says.",
+      "size": 0.4,
+      "afloat": [
+        {
+          "from": "bruecke-nacht",
+          "to": "bruecke-schmal +4.13",
+          "why": "They wade the ford."
+        }
+      ],
+      "banks": [
+        {
+          "at": "bruecke-nacht",
+          "river": "rhone",
+          "bank": "crossing",
+          "facts": [
+            "helvetii-fail-at-the-rhone"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watende-2",
+      "element": "people",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "keys": [],
+      "note": "Those who wade into the river at the shallow places. Which places, nobody says.",
+      "size": 0.4,
+      "afloat": [
+        {
+          "from": "bruecke-nacht",
+          "to": "bruecke-schmal +4.13",
+          "why": "They wade the ford."
+        }
+      ],
+      "banks": [
+        {
+          "at": "bruecke-nacht",
+          "river": "rhone",
+          "bank": "crossing",
+          "facts": [
+            "helvetii-fail-at-the-rhone"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fackel-1",
+      "element": "fire",
+      "side": "neutral",
+      "count": 1,
+      "basis": "invented",
+      "keys": [],
+      "note": "A torch or fire on the wall, so that it is seen at night: invented."
+    },
+    {
+      "id": "fackel-2",
+      "element": "fire",
+      "side": "neutral",
+      "count": 1,
+      "basis": "invented",
+      "keys": [],
+      "note": "A torch or fire on the wall, so that it is seen at night: invented."
+    },
+    {
+      "id": "fackel-3",
+      "element": "fire",
+      "side": "neutral",
+      "count": 1,
+      "basis": "invented",
+      "keys": [],
+      "note": "A torch or fire on the wall, so that it is seen at night: invented."
+    },
+    {
+      "id": "sequaner",
+      "element": "counter.foot",
+      "side": "gauls",
+      "count": 1,
+      "basis": "invented",
+      "facts": [
+        "two-ways-out",
+        "dumnorix-opens-the-narrow-way"
+      ],
+      "keys": [],
+      "note": "Caesar says a few could close the way from the mountain. The picture shows that possibility, no fight. Smaller bodies than one unit cannot be drawn.",
+      "for": "sequani",
+      "banks": [
+        {
+          "at": "bruecke-schmal",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "dumnorix-opens-the-narrow-way"
+          ]
+        }
+      ]
+    }
+  ],
+  "intents": [
+    {
+      "id": "volk-see-kommt",
+      "do": "march",
+      "group": "volk-see",
+      "from": "bruecke-bitte -12.56",
+      "to": "bruecke-bitte +6.98",
+      "start": [
+        7300,
+        6500
+      ],
+      "via": [
+        [
+          6400,
+          6200
+        ],
+        [
+          5400,
+          5500
+        ]
+      ],
+      "assume": "Where the people lay and moved is invented."
+    },
+    {
+      "id": "volk-bogen-kommt",
+      "do": "march",
+      "group": "volk-bogen",
+      "from": "bruecke-bitte -12.56",
+      "to": "bruecke-bitte +9.77",
+      "start": [
+        4600,
+        6300
+      ],
+      "via": [
+        [
+          3700,
+          5900
+        ],
+        [
+          2700,
+          5200
+        ]
+      ],
+      "assume": "Where the people lay and moved is invented."
+    },
+    {
+      "id": "volk-mitte-kommt",
+      "do": "march",
+      "group": "volk-mitte",
+      "from": "bruecke-bitte -12.56",
+      "to": "bruecke-bitte +11.16",
+      "start": [
+        1500,
+        6300
+      ],
+      "via": [
+        [
+          800,
+          5700
+        ],
+        [
+          -100,
+          5000
+        ]
+      ],
+      "assume": "Where the people lay and moved is invented."
+    },
+    {
+      "id": "volk-west-kommt",
+      "do": "march",
+      "group": "volk-west",
+      "from": "bruecke-bitte -8.37",
+      "to": "bruecke-nein +7.24",
+      "start": [
+        600,
+        4450
+      ],
+      "via": [
+        [
+          0,
+          4200
+        ],
+        [
+          -1200,
+          3400
+        ]
+      ],
+      "assume": "Where the people lay and moved is invented."
+    },
+    {
+      "id": "volk-jura-kommt",
+      "do": "march",
+      "group": "volk-jura",
+      "from": "bruecke-nein",
+      "to": "bruecke-wall +13.06",
+      "start": [
+        -1200,
+        5200
+      ],
+      "via": [
+        [
+          -2600,
+          3800
+        ],
+        [
+          -3900,
+          2300
+        ]
+      ],
+      "assume": "Where the people lay and moved is invented."
+    },
+    {
+      "id": "legion-steht",
+      "do": "hold",
+      "group": "legion",
+      "from": "bruecke-bitte",
+      "at": [
+        9250,
+        2250
+      ],
+      "fade": 0
+    },
+    {
+      "id": "gesandte-kommen",
+      "do": "march",
+      "group": "gesandte",
+      "from": "bruecke-bitte -2.79",
+      "to": "bruecke-bitte +10.61",
+      "start": [
+        8740,
+        4150
+      ],
+      "via": [
+        [
+          8765,
+          3310
+        ]
+      ],
+      "facts": [
+        "helvetii-ask-to-pass"
+      ]
+    },
+    {
+      "id": "faehre-liegt",
+      "do": "hold",
+      "group": "faehre",
+      "from": "bruecke-bitte",
+      "at": [
+        8955,
+        3985
+      ],
+      "facing": 260,
+      "fade": 0,
+      "vanish": {
+        "at": "bruecke-nein +17.38",
+        "seconds": 1
+      }
+    },
+    {
+      "id": "gesandte-gehen",
+      "do": "march",
+      "group": "gesandte",
+      "from": "bruecke-nein +0.43",
+      "to": "bruecke-nein +12.31",
+      "via": [
+        [
+          8740,
+          4150
+        ]
+      ],
+      "facts": [
+        "caesar-plays-for-time"
+      ],
+      "vanish": 1.5
+    },
+    {
+      "id": "neue-1-kommen",
+      "do": "march",
+      "group": "neue-1",
+      "from": "bruecke-nein +11.59",
+      "to": "bruecke-zeit +12.67",
+      "start": [
+        -1300,
+        -6600
+      ],
+      "via": [
+        [
+          -1300,
+          -4500
+        ],
+        [
+          -1350,
+          -350
+        ]
+      ],
+      "facts": [
+        "caesar-plays-for-time"
+      ],
+      "assume": "The road from the south is invented."
+    },
+    {
+      "id": "neue-2-kommen",
+      "do": "march",
+      "group": "neue-2",
+      "from": "bruecke-nein +12.17",
+      "to": "bruecke-zeit +13.94",
+      "start": [
+        -2900,
+        -7300
+      ],
+      "via": [
+        [
+          -2900,
+          -4500
+        ],
+        [
+          -2700,
+          -900
+        ]
+      ],
+      "facts": [
+        "caesar-plays-for-time"
+      ],
+      "assume": "The road from the south is invented."
+    },
+    {
+      "id": "neue-3-kommen",
+      "do": "march",
+      "group": "neue-3",
+      "from": "bruecke-nein +12.75",
+      "to": "bruecke-zeit +15.2",
+      "start": [
+        -4300,
+        -7900
+      ],
+      "via": [
+        [
+          -3700,
+          -5000
+        ],
+        [
+          -3050,
+          -1550
+        ]
+      ],
+      "facts": [
+        "caesar-plays-for-time"
+      ],
+      "assume": "The road from the south is invented."
+    },
+    {
+      "id": "kochfeuer-1-brennt",
+      "do": "hold",
+      "group": "kochfeuer-1",
+      "from": "bruecke-zeit +1.58",
+      "at": [
+        6500,
+        5700
+      ],
+      "fade": 1,
+      "vanish": {
+        "at": "bruecke-antwort",
+        "seconds": 1.5
+      }
+    },
+    {
+      "id": "kochfeuer-2-brennt",
+      "do": "hold",
+      "group": "kochfeuer-2",
+      "from": "bruecke-zeit +2.69",
+      "at": [
+        4700,
+        5300
+      ],
+      "fade": 1,
+      "vanish": {
+        "at": "bruecke-antwort",
+        "seconds": 1.5
+      }
+    },
+    {
+      "id": "kochfeuer-3-brennt",
+      "do": "hold",
+      "group": "kochfeuer-3",
+      "from": "bruecke-zeit +3.8",
+      "at": [
+        2600,
+        4750
+      ],
+      "fade": 1,
+      "vanish": {
+        "at": "bruecke-antwort",
+        "seconds": 1.5
+      }
+    },
+    {
+      "id": "kochfeuer-4-brennt",
+      "do": "hold",
+      "group": "kochfeuer-4",
+      "from": "bruecke-zeit +4.91",
+      "at": [
+        400,
+        4600
+      ],
+      "fade": 1,
+      "vanish": {
+        "at": "bruecke-antwort",
+        "seconds": 1.5
+      }
+    },
+    {
+      "id": "kochfeuer-5-brennt",
+      "do": "hold",
+      "group": "kochfeuer-5",
+      "from": "bruecke-zeit +6.02",
+      "at": [
+        -1100,
+        3900
+      ],
+      "fade": 1,
+      "vanish": {
+        "at": "bruecke-antwort",
+        "seconds": 1.5
+      }
+    },
+    {
+      "id": "gesandte-wieder",
+      "do": "march",
+      "group": "gesandte",
+      "from": "bruecke-antwort -0.81",
+      "to": "bruecke-antwort +5.4",
+      "start": [
+        8742,
+        4110
+      ],
+      "via": [
+        [
+          8760,
+          3480
+        ]
+      ],
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ]
+    },
+    {
+      "id": "gesandte-kehren-um",
+      "do": "march",
+      "group": "gesandte",
+      "from": "bruecke-antwort +6.61",
+      "to": "bruecke-nacht +4.72",
+      "via": [
+        [
+          8742,
+          4110
+        ]
+      ],
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "vanish": 0.8
+    },
+    {
+      "id": "faehre-wieder",
+      "do": "hold",
+      "group": "faehre",
+      "from": "bruecke-antwort",
+      "at": [
+        8955,
+        3985
+      ],
+      "facing": 260,
+      "fade": 0,
+      "vanish": {
+        "at": "bruecke-nacht +2.78",
+        "seconds": 1
+      }
+    },
+    {
+      "id": "fackel-1-brennt",
+      "do": "hold",
+      "group": "fackel-1",
+      "from": "bruecke-nacht +1.39",
+      "at": [
+        -1130,
+        370
+      ],
+      "fade": 1,
+      "vanish": {
+        "at": "bruecke-schmal",
+        "seconds": 1.5
+      }
+    },
+    {
+      "id": "fackel-2-brennt",
+      "do": "hold",
+      "group": "fackel-2",
+      "from": "bruecke-nacht +2.08",
+      "at": [
+        -2150,
+        -30
+      ],
+      "fade": 1,
+      "vanish": {
+        "at": "bruecke-schmal",
+        "seconds": 1.5
+      }
+    },
+    {
+      "id": "fackel-3-brennt",
+      "do": "hold",
+      "group": "fackel-3",
+      "from": "bruecke-nacht +2.78",
+      "at": [
+        -3260,
+        -760
+      ],
+      "fade": 1,
+      "vanish": {
+        "at": "bruecke-schmal",
+        "seconds": 1.5
+      }
+    },
+    {
+      "id": "neue-1-auf-den-wall",
+      "do": "march",
+      "group": "neue-1",
+      "from": "bruecke-nacht +0.56",
+      "to": "bruecke-nacht +16.1",
+      "via": [
+        [
+          -1550,
+          170
+        ]
+      ],
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ]
+    },
+    {
+      "id": "neue-2-auf-den-wall",
+      "do": "march",
+      "group": "neue-2",
+      "from": "bruecke-nacht +0.69",
+      "to": "bruecke-nacht +16.37",
+      "via": [
+        [
+          -2960,
+          -370
+        ]
+      ],
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ]
+    },
+    {
+      "id": "neue-3-auf-den-wall",
+      "do": "march",
+      "group": "neue-3",
+      "from": "bruecke-nacht +0.83",
+      "to": "bruecke-nacht +16.1",
+      "via": [
+        [
+          -3520,
+          -1260
+        ]
+      ],
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ]
+    },
+    {
+      "id": "boot-1-kommt",
+      "do": "cross",
+      "group": "boot-1",
+      "from": "bruecke-nacht +2.08",
+      "to": "bruecke-nacht +13.88",
+      "via": [
+        [
+          -2275,
+          645
+        ],
+        [
+          -2315,
+          675
+        ],
+        [
+          -2375,
+          675
+        ],
+        [
+          -2425,
+          705
+        ],
+        [
+          -2475,
+          715
+        ],
+        [
+          -2525,
+          745
+        ],
+        [
+          -2585,
+          745
+        ],
+        [
+          -2645,
+          755
+        ],
+        [
+          -2695,
+          775
+        ],
+        [
+          -2755,
+          775
+        ],
+        [
+          -2805,
+          795
+        ],
+        [
+          -2865,
+          795
+        ],
+        [
+          -2915,
+          775
+        ],
+        [
+          -2965,
+          755
+        ],
+        [
+          -3005,
+          715
+        ],
+        [
+          -3045,
+          665
+        ],
+        [
+          -3075,
+          625
+        ]
+      ],
+      "start": [
+        -2275,
+        645
+      ],
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "assume": "Where they tried it is invented."
+    },
+    {
+      "id": "boot-1-dreht-ab",
+      "do": "cross",
+      "group": "boot-1",
+      "from": "bruecke-nacht +19.22",
+      "to": "bruecke-schmal +4.13",
+      "via": [
+        [
+          -3075,
+          625
+        ],
+        [
+          -3045,
+          665
+        ],
+        [
+          -3005,
+          715
+        ],
+        [
+          -2965,
+          755
+        ],
+        [
+          -2925,
+          775
+        ],
+        [
+          -2875,
+          795
+        ],
+        [
+          -2815,
+          795
+        ],
+        [
+          -2765,
+          775
+        ],
+        [
+          -2705,
+          775
+        ],
+        [
+          -2655,
+          755
+        ]
+      ],
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "vanish": 1
+    },
+    {
+      "id": "boot-2-kommt",
+      "do": "cross",
+      "group": "boot-2",
+      "from": "bruecke-nacht +2.36",
+      "to": "bruecke-nacht +14.15",
+      "via": [
+        [
+          -1955,
+          605
+        ],
+        [
+          -2015,
+          605
+        ],
+        [
+          -2075,
+          615
+        ],
+        [
+          -2135,
+          615
+        ],
+        [
+          -2195,
+          615
+        ],
+        [
+          -2235,
+          645
+        ],
+        [
+          -2295,
+          665
+        ],
+        [
+          -2345,
+          675
+        ],
+        [
+          -2405,
+          685
+        ],
+        [
+          -2455,
+          705
+        ],
+        [
+          -2495,
+          735
+        ],
+        [
+          -2555,
+          745
+        ],
+        [
+          -2615,
+          745
+        ],
+        [
+          -2665,
+          755
+        ],
+        [
+          -2715,
+          775
+        ],
+        [
+          -2775,
+          785
+        ],
+        [
+          -2825,
+          795
+        ]
+      ],
+      "start": [
+        -1955,
+        605
+      ],
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "assume": "Where they tried it is invented."
+    },
+    {
+      "id": "boot-2-dreht-ab",
+      "do": "cross",
+      "group": "boot-2",
+      "from": "bruecke-nacht +18.87",
+      "to": "bruecke-schmal +3.8",
+      "via": [
+        [
+          -2825,
+          795
+        ],
+        [
+          -2775,
+          785
+        ],
+        [
+          -2725,
+          775
+        ],
+        [
+          -2675,
+          765
+        ],
+        [
+          -2615,
+          745
+        ],
+        [
+          -2565,
+          745
+        ],
+        [
+          -2505,
+          745
+        ],
+        [
+          -2465,
+          705
+        ],
+        [
+          -2415,
+          695
+        ],
+        [
+          -2355,
+          675
+        ]
+      ],
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "vanish": 1
+    },
+    {
+      "id": "boot-3-kommt",
+      "do": "cross",
+      "group": "boot-3",
+      "from": "bruecke-nacht +2.64",
+      "to": "bruecke-nacht +14.43",
+      "via": [
+        [
+          -1665,
+          695
+        ],
+        [
+          -1715,
+          685
+        ],
+        [
+          -1765,
+          655
+        ],
+        [
+          -1815,
+          635
+        ],
+        [
+          -1865,
+          605
+        ],
+        [
+          -1925,
+          605
+        ],
+        [
+          -1985,
+          605
+        ],
+        [
+          -2045,
+          605
+        ],
+        [
+          -2095,
+          615
+        ],
+        [
+          -2155,
+          615
+        ],
+        [
+          -2215,
+          625
+        ],
+        [
+          -2265,
+          645
+        ],
+        [
+          -2315,
+          675
+        ],
+        [
+          -2375,
+          675
+        ],
+        [
+          -2425,
+          705
+        ],
+        [
+          -2475,
+          715
+        ],
+        [
+          -2525,
+          745
+        ]
+      ],
+      "start": [
+        -1665,
+        695
+      ],
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "assume": "Where they tried it is invented."
+    },
+    {
+      "id": "boot-3-dreht-ab",
+      "do": "cross",
+      "group": "boot-3",
+      "from": "bruecke-nacht +18.52",
+      "to": "bruecke-schmal +3.47",
+      "via": [
+        [
+          -2525,
+          745
+        ],
+        [
+          -2475,
+          715
+        ],
+        [
+          -2425,
+          705
+        ],
+        [
+          -2375,
+          675
+        ],
+        [
+          -2315,
+          675
+        ],
+        [
+          -2275,
+          645
+        ],
+        [
+          -2225,
+          635
+        ],
+        [
+          -2165,
+          615
+        ],
+        [
+          -2115,
+          615
+        ],
+        [
+          -2055,
+          605
+        ]
+      ],
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "vanish": 1
+    },
+    {
+      "id": "boot-4-kommt",
+      "do": "cross",
+      "group": "boot-4",
+      "from": "bruecke-nacht +2.91",
+      "to": "bruecke-nacht +14.71",
+      "via": [
+        [
+          -1375,
+          795
+        ],
+        [
+          -1435,
+          785
+        ],
+        [
+          -1485,
+          765
+        ],
+        [
+          -1535,
+          745
+        ],
+        [
+          -1585,
+          735
+        ],
+        [
+          -1645,
+          715
+        ],
+        [
+          -1685,
+          695
+        ],
+        [
+          -1745,
+          665
+        ],
+        [
+          -1785,
+          635
+        ],
+        [
+          -1835,
+          625
+        ],
+        [
+          -1895,
+          605
+        ],
+        [
+          -1955,
+          605
+        ],
+        [
+          -2015,
+          605
+        ],
+        [
+          -2065,
+          605
+        ],
+        [
+          -2125,
+          615
+        ],
+        [
+          -2185,
+          615
+        ],
+        [
+          -2235,
+          645
+        ]
+      ],
+      "start": [
+        -1375,
+        795
+      ],
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "assume": "Where they tried it is invented."
+    },
+    {
+      "id": "boot-4-dreht-ab",
+      "do": "cross",
+      "group": "boot-4",
+      "from": "bruecke-nacht +18.18",
+      "to": "bruecke-schmal +3.14",
+      "via": [
+        [
+          -2235,
+          645
+        ],
+        [
+          -2185,
+          615
+        ],
+        [
+          -2125,
+          615
+        ],
+        [
+          -2075,
+          615
+        ],
+        [
+          -2015,
+          605
+        ],
+        [
+          -1955,
+          605
+        ],
+        [
+          -1905,
+          605
+        ],
+        [
+          -1845,
+          615
+        ],
+        [
+          -1795,
+          635
+        ],
+        [
+          -1755,
+          655
+        ]
+      ],
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "vanish": 1
+    },
+    {
+      "id": "boot-5-kommt",
+      "do": "cross",
+      "group": "boot-5",
+      "from": "bruecke-nacht +3.19",
+      "to": "bruecke-nacht +14.99",
+      "via": [
+        [
+          -1125,
+          955
+        ],
+        [
+          -1155,
+          915
+        ],
+        [
+          -1195,
+          875
+        ],
+        [
+          -1245,
+          845
+        ],
+        [
+          -1295,
+          825
+        ],
+        [
+          -1345,
+          805
+        ],
+        [
+          -1405,
+          795
+        ],
+        [
+          -1455,
+          775
+        ],
+        [
+          -1505,
+          755
+        ],
+        [
+          -1565,
+          745
+        ],
+        [
+          -1615,
+          725
+        ],
+        [
+          -1665,
+          695
+        ],
+        [
+          -1715,
+          685
+        ],
+        [
+          -1765,
+          655
+        ],
+        [
+          -1815,
+          635
+        ],
+        [
+          -1855,
+          605
+        ],
+        [
+          -1915,
+          605
+        ]
+      ],
+      "start": [
+        -1125,
+        955
+      ],
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "assume": "Where they tried it is invented."
+    },
+    {
+      "id": "boot-5-dreht-ab",
+      "do": "cross",
+      "group": "boot-5",
+      "from": "bruecke-nacht +17.83",
+      "to": "bruecke-schmal +2.81",
+      "via": [
+        [
+          -1915,
+          605
+        ],
+        [
+          -1865,
+          605
+        ],
+        [
+          -1815,
+          635
+        ],
+        [
+          -1765,
+          655
+        ],
+        [
+          -1715,
+          685
+        ],
+        [
+          -1665,
+          695
+        ],
+        [
+          -1625,
+          725
+        ],
+        [
+          -1575,
+          745
+        ],
+        [
+          -1515,
+          745
+        ],
+        [
+          -1465,
+          775
+        ]
+      ],
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "vanish": 1
+    },
+    {
+      "id": "boot-6-kommt",
+      "do": "cross",
+      "group": "boot-6",
+      "from": "bruecke-nacht +3.47",
+      "to": "bruecke-nacht +15.26",
+      "via": [
+        [
+          -955,
+          1215
+        ],
+        [
+          -995,
+          1175
+        ],
+        [
+          -1025,
+          1135
+        ],
+        [
+          -1045,
+          1085
+        ],
+        [
+          -1075,
+          1035
+        ],
+        [
+          -1105,
+          985
+        ],
+        [
+          -1135,
+          935
+        ],
+        [
+          -1175,
+          895
+        ],
+        [
+          -1215,
+          865
+        ],
+        [
+          -1265,
+          835
+        ],
+        [
+          -1315,
+          815
+        ],
+        [
+          -1375,
+          795
+        ],
+        [
+          -1425,
+          795
+        ],
+        [
+          -1475,
+          775
+        ],
+        [
+          -1525,
+          745
+        ],
+        [
+          -1585,
+          735
+        ],
+        [
+          -1635,
+          725
+        ]
+      ],
+      "start": [
+        -955,
+        1215
+      ],
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "assume": "Where they tried it is invented."
+    },
+    {
+      "id": "boot-6-dreht-ab",
+      "do": "cross",
+      "group": "boot-6",
+      "from": "bruecke-nacht +17.48",
+      "to": "bruecke-schmal +2.48",
+      "via": [
+        [
+          -1635,
+          725
+        ],
+        [
+          -1585,
+          735
+        ],
+        [
+          -1535,
+          745
+        ],
+        [
+          -1485,
+          765
+        ],
+        [
+          -1435,
+          785
+        ],
+        [
+          -1375,
+          795
+        ],
+        [
+          -1325,
+          805
+        ],
+        [
+          -1275,
+          825
+        ],
+        [
+          -1225,
+          855
+        ],
+        [
+          -1185,
+          885
+        ]
+      ],
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "vanish": 1
+    },
+    {
+      "id": "watende-1-kommen",
+      "do": "march",
+      "group": "watende-1",
+      "from": "bruecke-nacht +1.39",
+      "to": "bruecke-nacht +13.88",
+      "start": [
+        -1920,
+        960
+      ],
+      "via": [
+        [
+          -1880,
+          640
+        ]
+      ],
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "assume": "Which shallow places they used is not known."
+    },
+    {
+      "id": "watende-1-kehren-um",
+      "do": "march",
+      "group": "watende-1",
+      "from": "bruecke-nacht +17.35",
+      "to": "bruecke-schmal +3.31",
+      "via": [
+        [
+          -1920,
+          960
+        ]
+      ],
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "vanish": 1
+    },
+    {
+      "id": "watende-2-kommen",
+      "do": "march",
+      "group": "watende-2",
+      "from": "bruecke-nacht +2.78",
+      "to": "bruecke-nacht +15.26",
+      "start": [
+        -3420,
+        520
+      ],
+      "via": [
+        [
+          -3400,
+          280
+        ]
+      ],
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "assume": "Which shallow places they used is not known."
+    },
+    {
+      "id": "watende-2-kehren-um",
+      "do": "march",
+      "group": "watende-2",
+      "from": "bruecke-nacht +18.04",
+      "to": "bruecke-schmal +3.31",
+      "via": [
+        [
+          -3480,
+          370
+        ],
+        [
+          -3420,
+          520
+        ]
+      ],
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "vanish": 1
+    },
+    {
+      "id": "zug-zum-engen-weg",
+      "do": "march",
+      "group": "zug",
+      "from": "bruecke-nacht +12.49",
+      "to": "bruecke-schmal +16.53",
+      "start": [
+        -6150,
+        -1750
+      ],
+      "via": [
+        [
+          -6450,
+          -2400
+        ],
+        [
+          -7000,
+          -3300
+        ]
+      ],
+      "facts": [
+        "two-ways-out"
+      ],
+      "assume": "Which road they took to the narrow way is a guess."
+    },
+    {
+      "id": "sequaner-wachen",
+      "do": "hold",
+      "group": "sequaner",
+      "from": "bruecke-schmal +4.96",
+      "at": [
+        -10300,
+        -2600
+      ],
+      "fade": 1.5,
+      "facts": [
+        "two-ways-out"
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "text": "Genf",
+      "kind": "label",
+      "from": "bruecke-bitte",
+      "to": "bruecke-nacht",
+      "on": [
+        11200,
+        3300
+      ],
+      "without_fact": "label"
+    },
+    {
+      "text": "Helvetier",
+      "kind": "label",
+      "from": "bruecke-bitte +1.4",
+      "to": "bruecke-nacht",
+      "on": [
+        2700,
+        6500
+      ],
+      "without_fact": "label"
+    },
+    {
+      "text": "Caesars Legion",
+      "kind": "label",
+      "from": "bruecke-bitte +2.09",
+      "to": "bruecke-nein +8.69",
+      "on": [
+        9250,
+        1500
+      ],
+      "without_fact": "label"
+    },
+    {
+      "text": "Neue Soldaten",
+      "kind": "label",
+      "from": "bruecke-nein +13.04",
+      "to": "bruecke-wall",
+      "on": [
+        400,
+        -5200
+      ],
+      "facts": [
+        "caesar-plays-for-time"
+      ]
+    },
+    {
+      "text": "13. April",
+      "kind": "counter",
+      "from": "bruecke-nein +17.38",
+      "to": "bruecke-nein.end",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "caesar-plays-for-time"
+      ]
+    },
+    {
+      "text": "28 Kilometer",
+      "kind": "counter",
+      "from": "bruecke-wall +13.06",
+      "to": "bruecke-wall +21.23",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "wall-from-the-lake-to-the-jura"
+      ]
+    },
+    {
+      "text": "Welche Stellen befestigt waren, ist geschätzt",
+      "kind": "caption",
+      "from": "bruecke-wall +22.04",
+      "to": "bruecke-wall.end",
+      "facts": [
+        "landmark-wall-not-continuous",
+        "goldsworthy-wall-perhaps-with-gaps"
+      ]
+    },
+    {
+      "text": "Das Mehl wird wohl weniger",
+      "kind": "counter",
+      "from": "bruecke-zeit +9.5",
+      "to": "bruecke-zeit.end",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "flour-for-three-months"
+      ]
+    },
+    {
+      "text": "13. April",
+      "kind": "counter",
+      "from": "bruecke-antwort",
+      "to": "bruecke-antwort.end",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ]
+    },
+    {
+      "text": "Jura",
+      "kind": "label",
+      "from": "bruecke-schmal +3.31",
+      "to": "bruecke-schmal.end",
+      "on": [
+        -11300,
+        -300
+      ],
+      "without_fact": "label"
+    },
+    {
+      "text": "Sequaner",
+      "kind": "label",
+      "from": "bruecke-schmal +6.61",
+      "to": "bruecke-schmal.end",
+      "on": [
+        -10100,
+        -1900
+      ],
+      "without_fact": "label"
+    }
+  ],
+  "falls": [],
+  "flashes": [],
+  "arrows": [],
+  "moods": [],
+  "on_screen": [
+    {
+      "from": "bruecke-bitte",
+      "to": "bruecke-schmal.end",
+      "why": "View 3 of the storyboard: one river from the envoys to the narrow way, without a cut."
+    }
+  ],
+  "ramparts": [
+    {
+      "side": "rome",
+      "points": [
+        [
+          9500,
+          3150
+        ],
+        [
+          8300,
+          2650
+        ],
+        [
+          7000,
+          2900
+        ],
+        [
+          6300,
+          2950
+        ],
+        [
+          5750,
+          2250
+        ],
+        [
+          4900,
+          1900
+        ],
+        [
+          4000,
+          2150
+        ],
+        [
+          3300,
+          2550
+        ],
+        [
+          2400,
+          2050
+        ],
+        [
+          1200,
+          2100
+        ],
+        [
+          500,
+          1900
+        ],
+        [
+          250,
+          1250
+        ],
+        [
+          -500,
+          800
+        ],
+        [
+          -1500,
+          150
+        ],
+        [
+          -2800,
+          -250
+        ],
+        [
+          -3300,
+          -700
+        ],
+        [
+          -3700,
+          -1700
+        ],
+        [
+          -4300,
+          -2700
+        ],
+        [
+          -4750,
+          -3700
+        ],
+        [
+          -5300,
+          -4650
+        ],
+        [
+          -6900,
+          -5250
+        ],
+        [
+          -8900,
+          -5800
+        ],
+        [
+          -10000,
+          -6200
+        ]
+      ],
+      "from": "bruecke-wall +2.45",
+      "to": "bruecke-schmal.end",
+      "grow": 11,
+      "gaps": [
+        {
+          "from": 0.13,
+          "to": 0.26,
+          "trace": true,
+          "at": "bruecke-wall +21.23",
+          "seconds": 2.5
+        },
+        {
+          "from": 0.4,
+          "to": 0.5,
+          "trace": true,
+          "at": "bruecke-wall +22.53",
+          "seconds": 2.5
+        },
+        {
+          "from": 0.71,
+          "to": 0.85,
+          "trace": true,
+          "at": "bruecke-wall +23.84",
+          "seconds": 2.5
+        }
+      ],
+      "forts": [
+        0.09,
+        0.31,
+        0.56,
+        0.66,
+        0.91
+      ],
+      "facts": [
+        "wall-from-the-lake-to-the-jura",
+        "landmark-wall-not-continuous",
+        "goldsworthy-wall-perhaps-with-gaps"
+      ],
+      "assume": "Which places were fortified, where the bank ran and how many forts it had is not known."
+    }
+  ],
+  "volleys": [
+    {
+      "at": "bruecke-nacht +14.15",
+      "shooters": "neue-1",
+      "target": "boot-5",
+      "weapon": "javelin",
+      "count": 22,
+      "over": 2.5,
+      "stuck": 3,
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "assume": "How many were thrown and whom they struck is invented."
+    },
+    {
+      "at": "bruecke-nacht +14.99",
+      "shooters": "neue-1",
+      "target": "watende-1",
+      "weapon": "javelin",
+      "count": 22,
+      "over": 2.5,
+      "stuck": 3,
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "assume": "How many were thrown and whom they struck is invented."
+    },
+    {
+      "at": "bruecke-nacht +14.71",
+      "shooters": "neue-2",
+      "target": "boot-1",
+      "weapon": "javelin",
+      "count": 22,
+      "over": 2.5,
+      "stuck": 3,
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "assume": "How many were thrown and whom they struck is invented."
+    },
+    {
+      "at": "bruecke-nacht +15.82",
+      "shooters": "neue-2",
+      "target": "watende-2",
+      "weapon": "javelin",
+      "count": 22,
+      "over": 2.5,
+      "stuck": 3,
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "assume": "How many were thrown and whom they struck is invented."
+    },
+    {
+      "at": "bruecke-nacht +17.07",
+      "shooters": "neue-1",
+      "target": "boot-3",
+      "weapon": "javelin",
+      "count": 22,
+      "over": 2.5,
+      "stuck": 3,
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "assume": "How many were thrown and whom they struck is invented."
+    },
+    {
+      "at": "bruecke-nacht +17.76",
+      "shooters": "neue-2",
+      "target": "boot-2",
+      "weapon": "javelin",
+      "count": 22,
+      "over": 2.5,
+      "stuck": 3,
+      "facts": [
+        "helvetii-fail-at-the-rhone"
+      ],
+      "assume": "How many were thrown and whom they struck is invented."
+    }
+  ],
+  "signs": [
+    {
+      "id": "bitte-um-durchzug",
+      "sign": "speech",
+      "from": "bruecke-bitte +7.68",
+      "to": "bruecke-bitte.end",
+      "on": {
+        "group": "gesandte"
+      },
+      "beside": "right",
+      "words": "Dürfen wir hindurch?",
+      "source": "Gesandte der Helvetier",
+      "facts": [
+        "helvetii-ask-to-pass"
+      ]
+    },
+    {
+      "id": "schmaler-weg",
+      "sign": "plan",
+      "from": "bruecke-schmal +8.26",
+      "to": "bruecke-schmal.end",
+      "way": [
+        [
+          -7000,
+          -3700
+        ],
+        [
+          -7800,
+          -4000
+        ],
+        [
+          -8800,
+          -4300
+        ],
+        [
+          -9600,
+          -4800
+        ],
+        [
+          -10500,
+          -5150
+        ],
+        [
+          -11250,
+          -5850
+        ],
+        [
+          -11450,
+          -6500
+        ]
+      ],
+      "words": "Der schmale Weg",
+      "of": "helvetii",
+      "facts": [
+        "two-ways-out"
+      ],
+      "assume": "The line follows the foot of the Jura above today's river."
+    }
+  ]
+}

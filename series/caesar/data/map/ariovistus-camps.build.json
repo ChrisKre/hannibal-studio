@@ -1,0 +1,102 @@
+{
+  "stage": {
+    "width": 1920,
+    "height": 1080,
+    "cell": 10,
+    "heights": {
+      "min": 290.3,
+      "max": 709.5
+    }
+  },
+  "config": "35d5dece3f34df4de20aa58b480d5d9370380d01226c9e79f045d5ff314a96f3",
+  "inputs": {
+    "dem/N47_00_E006_00": "e5bdbe746e733909f0644d69a94d5d8434fa388a3766e05400bec6a1820b8717",
+    "wbm/N47_00_E006_00": "55bbfe1ac37d8620bd3bff33853f6b917a494375f59a5a7d3a8b0d1fd8ce927d",
+    "dem/N47_00_E007_00": "5012dc32581b4aebbe71dec6f22507a2944b5e6b7f8fa301b0876f947976298b",
+    "wbm/N47_00_E007_00": "54018af44f9d66fe3992245f207374ce75035ff56cb7b923a09986d4a9aee0cc"
+  },
+  "code": {
+    "build.ts": "291884fc956fc28783c4f9f4ce3a53941ace745a324d5fa1356d4cbae8adad42",
+    "hydrology.ts": "bc4bbdf39acfad87295be7027876a5d2f63c3a3ff0fff5fc93a0518c52eed2a6",
+    "projection.ts": "56c2b93c2b990a42efe38fe4b7792fac3eba9f96f2fbd7d6bcd444a26e693e89",
+    "tiff.ts": "af21d1d985f0b12da3f536409637622c5e46e5a1d47287b363693658043ab55e"
+  },
+  "outputs": {
+    "relief.bin": "b22b164aecc9c32a3dd4e88f8cbd66148b71bead070a7d874f6e7db34a543f3b",
+    "rivers.json": "78db8fc7d956c1343d344acc7ebb7205d010e4b64136cbad0d2274f978db9d61",
+    "stage.json": "5dd41f83936888ff8089af54da1b2b3822c9ff0e2484e736ca86ce63144b72f0"
+  },
+  "lakes": {
+    "note": "Water body mask value 2 (lake), connected, at least 0.05 km². The heights hold their surface; no river is drawn across them. `water`: drawn as a lake; every other one is level ground.",
+    "list": [
+      {
+        "lon": 6.8722,
+        "lat": 47.6535,
+        "km2": 0.31,
+        "surface": 364
+      },
+      {
+        "lon": 6.9134,
+        "lat": 47.6823,
+        "km2": 0.11,
+        "surface": 370
+      },
+      {
+        "lon": 6.8893,
+        "lat": 47.6968,
+        "km2": 0.09,
+        "surface": 403
+      },
+      {
+        "lon": 6.8781,
+        "lat": 47.7061,
+        "km2": 0.08,
+        "surface": 414
+      },
+      {
+        "lon": 6.9047,
+        "lat": 47.7115,
+        "km2": 0.07,
+        "surface": 438
+      },
+      {
+        "lon": 7.0135,
+        "lat": 47.642,
+        "km2": 0.07,
+        "surface": 355
+      },
+      {
+        "lon": 6.9932,
+        "lat": 47.7299,
+        "km2": 0.06,
+        "surface": 405
+      }
+    ]
+  },
+  "rivers": {
+    "km2Min": 1500,
+    "lines": 0,
+    "vertices": 0,
+    "maskRiverPixelsOnStage": 0,
+    "withinAbout100mOfADrawnRiver": null
+  },
+  "measured": {
+    "milliseconds": {
+      "read inputs": 107,
+      "decode tiles": 1878,
+      "resample water grid": 865,
+      "flood, directions, upstream area": 575,
+      "local relief": 187,
+      "river lines": 19,
+      "resample stage": 970,
+      "relief": 186,
+      "lakes": 20,
+      "saddle": 0,
+      "comparison with the mask": 5,
+      "hashes": 28,
+      "total": 7130
+    },
+    "waterCells": 1834000,
+    "stageCells": 2073600
+  }
+}

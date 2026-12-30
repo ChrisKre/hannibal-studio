@@ -94,7 +94,7 @@ The same rules hold in every folder: the owner's checks, releases, verdicts and 
 
 | Field | What it says |
 |---|---|
-| `id`, `title` | The series, and its name on the intro, the end screen and the studio's page |
+| `id`, `title` | The series, and its name on the title card and the studio's page |
 | `pages`, `nightly` | The address of the series' [episode pages](../episode-pages/README.md#a-page-for-each-series), and `true` when a routine picks up their comments at night. Hannibal's are in the code |
 | `sides` | Whose things can be, in the order pictures and lists show them. `neutral` belongs to the engine and is nobody's. For each side: `foot`, its foot soldiers as blocks (a piece of `data/block-style.json`); `men`, how they look close up (`spearman`, `legionary`, `swordsman`); `camp` (`palisade`, `square`); `sign`, on its commanders' poles (`crescent`, `eagle`, `boar`); `colours`, for a side the block style does not know: `{ "of": SIDE, "stripe"?: SIDE, "light"?: N }`, the colours of one side there, another's top colour as a stripe on every block, shield and cloth, and how much lighter its men are drawn |
 | `troops` | **How the series draws its troops:** `men` (small men) or `blocks`. Every scene and storyboard without a `troops` line of its own has this look; without the setting it is `blocks`. A scene changes it only to try something out. Hannibal and Caesar have `men` |
@@ -103,6 +103,7 @@ The same rules hold in every folder: the owner's checks, releases, verdicts and 
 | `realms` | The two sides whose land the campaign map colours; empty for none |
 | `may_own` | Which sides an element may belong to, where not every side may have it |
 | `campaign` | The realm file a scene means when it names none |
+| `cards` | The [cards](../film-and-packaging/formats.md#cards-npm-run-film----cards-episode-card-333) of an episode: whose shield and spears they carry (`side`), the `stage` and `year` BC of the map behind them, the view every title begins with (`wide`) and the land of an episode that names none (`near`), each `{ "look": [x, y], "width_km" }`. Without it the series has no cards |
 | `map_over_time` | The [map over time](../campaign-map/README.md#the-map-over-time): its `stage`, the `year` its picture begins with, the closer view of its button (`near`: `label`, `x`, `y` in stage metres, `mpu` metres a unit), and what the exported page says about itself to search (`about`). Without it the series has no such page |
 | `german` | What the editor and the map over time say instead of ids: sides, people, whose a unit is, troops, places |
 | `cities` | The cities with a model, their rank (1: always named on the map over time) and how far their walls reach |

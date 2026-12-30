@@ -68,7 +68,7 @@ What is seen, second by second, for one script on one stage. `src/scene/model.ts
 | **Look of the troops** `troops` ([#551](https://github.com/ChrisKre/hannibal-studio/issues/551)): `[{ at, look }]`, `look` one of `blocks`, `mass` (a living mass), `men`. It holds from its second until the next entry, as a cut. **Leave it out:** the scene then has the look of its series ([`troops` in `data/series.json`](../shared-studio/README.md#settings-of-a-series)). It is there to try another look. On a campaign map `men` draws every army that says its `men` as small men, one for 500. Only the drawing changes, never what happens ([the looks](../renderer/README.md#three-looks-for-troops)) | An unknown look, an entry before the one above it; `mass` on a campaign map |
 | **Spotlight** `spotlights`: `{ on, from, to, seconds }`: the world greys and darkens and the plates of `on` (area ids or the realm file's sides) lift, their shadows falling further, while the voice names them; it falls and lifts over `seconds` (1 unless said). A mood: it claims nothing | A name that is neither an area nor a side |
 
-`npm run scene -- stills SCENE T… --size 1280x720` draws smaller pictures, for the storyboard.
+`npm run scene -- stills SCENE T… --size 1280x720` draws smaller pictures. A storyboard's pictures come from [sketches](../storyboard-and-elements/formats.md#sketches-contentsketchesidjson).
 
 ## Stops
 

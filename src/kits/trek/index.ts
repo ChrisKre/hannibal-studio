@@ -100,7 +100,8 @@ function train(out: Camps, on: Site, id: number, alpha: number, long: number, wa
     // train turns back he would be on its other side at once.
     const q = side * ease(Math.min(1, chord / (Math.min(s, half) + half)));
     const to = (q: number): Pair => [p.x + q * Math.sin(h), p.y + q * Math.cos(h)];
-    const free = on.shore ? ease(on.shore(...to(q)) / (1.5 * man)) : 1;
+    // Over a width in which they can still walk: closing up faster than that, a man leaps.
+    const free = on.shore ? ease(on.shore(...to(q)) / (3 * man)) : 1;
     const [x, y] = to(q * free);
     return { x, y, h };
   };

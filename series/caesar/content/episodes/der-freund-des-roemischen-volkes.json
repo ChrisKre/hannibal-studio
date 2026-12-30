@@ -37,6 +37,7 @@
     {
       "id": "das-testament",
       "title": "Das Testament",
+      "block": "cold-open",
       "minutes": 0.5,
       "tells": "Ein Heer, das eben erst die Helvetier besiegt hat, versiegelt seine Testamente. Gallier und Händler haben von den Germanen erzählt. Einige warnen Caesar: Die Soldaten werden ihm nicht gehorchen.",
       "events": [],
@@ -54,6 +55,7 @@
     {
       "id": "vorspann",
       "title": "Vorspann",
+      "block": "title",
       "minutes": 0.25,
       "tells": "Titelkarte der Reihe und der Folge",
       "events": [],

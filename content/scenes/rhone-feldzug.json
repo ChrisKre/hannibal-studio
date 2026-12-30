@@ -379,6 +379,16 @@
             "at": "entscheidung-scipio",
             "seconds": 1,
             "show": "small"
+          },
+          {
+            "at": "entscheidung-wahl",
+            "seconds": 1,
+            "show": "hidden"
+          },
+          {
+            "at": "entscheidung-abzug +9",
+            "seconds": 1,
+            "show": "small"
           }
         ]
       },
@@ -1108,17 +1118,17 @@
       "from": "entscheidung-numidier +0.3",
       "to": "entscheidung-gesandte +22.6",
       "start": [
-        62500,
-        295500
+        54500,
+        298000
       ],
       "via": [
         [
-          61500,
-          292000
+          55000,
+          294500
         ],
         [
-          61000,
-          288500
+          60000,
+          286500
         ]
       ],
       "facts": [
@@ -1132,16 +1142,16 @@
       "from": "entscheidung-gefecht +7.0",
       "to": "entscheidung-scipio -0.3",
       "start": [
-        61000,
-        288500
+        60000,
+        286500
       ],
       "via": [
         [
-          61500,
+          57000,
           292000
         ],
         [
-          62500,
+          54500,
           296000
         ]
       ],
@@ -1265,8 +1275,8 @@
       "group": "scipio",
       "from": "entscheidung-numidier",
       "at": [
-        70000,
-        271000
+        54000,
+        270500
       ],
       "fade": 0
     },
@@ -1275,22 +1285,38 @@
       "do": "march",
       "group": "scipio",
       "from": "entscheidung-scipio +5.3",
-      "to": "entscheidung-abzug.end",
+      "to": "entscheidung-abzug +5.5",
       "start": [
-        70000,
-        271000
+        54000,
+        270500
       ],
       "via": [
         [
-          63000,
-          273500
+          54000,
+          274500
         ],
         [
-          60000,
-          278500
-        ],
+          54500,
+          278000
+        ]
+      ],
+      "facts": [
+        "scipio-marches-to-fight"
+      ]
+    },
+    {
+      "id": "scipio-weiter",
+      "do": "march",
+      "group": "scipio",
+      "from": "entscheidung-abzug +5.6",
+      "to": "entscheidung-abzug.end",
+      "start": [
+        54500,
+        278000
+      ],
+      "via": [
         [
-          57500,
+          55000,
           284500
         ]
       ],
@@ -1821,7 +1847,7 @@
       "on": {
         "group": "numidier"
       },
-      "beside": "right",
+      "beside": "below",
       "facts": [
         "first-skirmish-at-the-rhone"
       ]
@@ -1913,7 +1939,7 @@
       "on": {
         "group": "schiffe-west"
       },
-      "beside": "above",
+      "beside": "below",
       "facts": [
         "gnaeus-sent-to-iberia"
       ]
@@ -1928,7 +1954,7 @@
       "on": {
         "group": "schiffe-ost"
       },
-      "beside": "above",
+      "beside": "below",
       "facts": [
         "gnaeus-sent-to-iberia"
       ]
@@ -1978,8 +2004,8 @@
       "from": "zu-spaet-alpen +7.3",
       "to": "zu-spaet-alpen +18.0",
       "on": [
-        95000,
-        385000
+        85000,
+        354000
       ],
       "facts": [
         "army-at-the-rhone"

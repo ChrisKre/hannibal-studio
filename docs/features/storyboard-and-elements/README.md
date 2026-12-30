@@ -62,10 +62,10 @@ A version with the owner's yes is not reopened: a later idea waits for the next 
 **With the film's own code, in every series that has the block style.** Then the board shows what the film will show: the same ground, light, banners, signs and men.
 
 1. The map: `npm run map -- fetch`, then `npm run map -- build STAGE`. A ground the studio lacks is defined and built as a stage of the series, not for the sketch alone.
-2. A draft scene for the view: `"status": "draft"`, the camera, the groups, the signs, and the look of the troops that the series' start page names: `"troops": [{ "at": 0, "look": "men" }]` ([format](../scenes/formats.md#scenes-contentscenesidjson)). The studio has no setting per series yet ([#899](https://github.com/ChrisKre/hannibal-studio/issues/899)): until then every scene needs that line, or it is drawn as blocks. A draft made only for its picture stays out of the pull request, because `npm test` measures every scene in `content/scenes/`.
-3. `npm run scene -- stills SCENE SECOND…` draws it, with `--series NAME` for a series of its own. The file's name says "blocks" in every look. The still goes to `renders/boards/` ([where](formats.md#briefs-contentbriefsidjson)).
+2. A sketch for each map or view, in the series' `content/sketches/`: an ordinary scene file with the camera, the groups and the signs ([format](formats.md#sketches-contentsketchesidjson)). It goes into the pull request with the brief, so that the board can be drawn again when the look changes. It names no look for its troops.
+3. `npm run storyboard -- draw SCRIPT [BEAT…]` draws a picture for each beat into `renders/boards/`, where the episode pages take it. Add `--series NAME` for a series of its own.
 
-**The series decides between men and blocks,** not the scene. To try the other look, change the line in a draft, or use the picker in the scene editor, which leaves the film as it is. What goes into a film or an approved board has the look of its series.
+**The series decides between men and blocks,** not the scene: `troops` in [its settings](../shared-studio/README.md#settings-of-a-series). To try the other look, add `--troops blocks` or `men` to the command, or use the picker in the scene editor, which leaves the film as it is. What goes into a film or an approved board has the look of its series.
 
 **What the studio cannot draw yet,** such as a walled city close up, may still come from the [older kit](../../../scratch/blocks/README.md). The card says so under `effects`, and the header lists it under `needs`.
 
@@ -77,7 +77,7 @@ A version with the owner's yes is not reopened: a later idea waits for the next 
 |---|---|---|---|
 | The storyboard's file | written by the scene designer | `src/scene/brief.ts` | [Briefs](formats.md#briefs-contentbriefsidjson), [cast lists](formats.md#cast-lists) |
 | List the open ideas | `npm run storyboard -- ideas EPISODE` | `src/scene/brief.ts` | [Briefs](formats.md#briefs-contentbriefsidjson) |
-| Draw the pictures | `npm run scene -- stills SCENE SECOND…` | `src/scene/command.ts` | [Scenes](../scenes/formats.md#scenes-contentscenesidjson) |
+| Draw the pictures | `npm run storyboard -- draw SCRIPT [BEAT…]` | `src/scene/sketches.ts` | [Sketches](formats.md#sketches-contentsketchesidjson) |
 | Find and check the places | `npm run place -- BRIEF` | `src/scene/placement.ts` | [Cast lists](formats.md#cast-lists) |
 | Print the catalogue | `npm run elements` | `src/scene/elements.ts` | [Elements](formats.md#elements) |
 | Draw each element alone | `npm run elements -- canvas` | `src/scene/canvas.ts` | [Elements](formats.md#elements) |

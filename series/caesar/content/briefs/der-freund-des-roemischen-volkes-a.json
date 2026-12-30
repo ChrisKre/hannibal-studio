@@ -11,7 +11,10 @@
       "answers": []
     }
   ],
-  "approved": null,
+  "approved": {
+    "version": 1,
+    "at": "2026-12-30T22:09:36Z"
+  },
   "ideas": [
     {
       "id": "caesars-zahlen",
@@ -29,7 +32,7 @@
       "beats": [
         "schlacht-schilde"
       ],
-      "why": "Die Schildwand und der Sprung hinauf sind der Kern dieser Karte. Die Skizze zeigt Blöcke, die Bewegung ist geplant und noch nicht gebaut. Ohne sie steht die Masse mit den heutigen Truppen dicht zusammen, und nur der Sprung auf die Schilde fehlt."
+      "why": "Die Schildwand und der Sprung hinauf sind der Kern dieser Karte. Die Skizze zeigt nur, wo die Linien stehen; die Bewegung ist geplant und noch nicht gebaut. Ohne sie steht die Masse mit den heutigen Truppen dicht zusammen, und nur der Sprung auf die Schilde fehlt."
     },
     {
       "id": "mann-fuer-mann",
@@ -65,14 +68,14 @@
   "header": {
     "stages": [
       {
-        "stage": "Vesontio (neu)",
+        "stage": "vesontio",
         "beats": "testament-siegel, testament-angst, testament-gehorsam",
         "why": "Ansicht 1: Lager vor Vesontio bei Nacht, 3,2 km. Das ganze Lager und die Flussschleife. Die Angst wandert durch ein stehendes Bild"
       },
       {
         "stage": "gaul-east",
         "beats": "titel, koenig-traenen, koenig-soeldner, koenig-drittel, koenig-schweigen, koenig-bruder",
-        "why": "Ansicht 2: Von Bibracte bis zum Rhein, 430 km. Alle Beteiligten in einem Bild. Nur Farben und Zeichen wechseln"
+        "why": "Ansicht 2: Von Bibracte bis zum Rhein, 335 km. Alle Beteiligten in einem Bild. Nur Farben und Zeichen wechseln"
       },
       {
         "stage": "gaul",
@@ -82,45 +85,45 @@
       {
         "stage": "gaul-east",
         "beats": "antwort-drohung, antwort-vorwand, antwort-sueben, antwort-eile, antwort-rennen, antwort-vesontio",
-        "why": "Ansicht 4: Von Bibracte bis zum Rhein, 430 km. Dieselbe Ansicht wie bei der Bitte der Gallier. Das Rennen läuft quer durch das Bild"
+        "why": "Ansicht 4: Von Bibracte bis zum Rhein, 335 km. Dieselbe Ansicht wie bei der Bitte der Gallier. Das Rennen läuft quer durch das Bild"
       },
       {
-        "stage": "Vesontio (neu)",
+        "stage": "vesontio",
         "beats": "antwort-fragen, rede-offiziere, rede-zelte, rede-ausreden, rede-ehrgeiz",
         "why": "Ansicht 5: Lager vor Vesontio, Tag bis Nacht, 3,2 km. Dieselbe Ansicht wie am Anfang. Jetzt sieht man, wie es zu den Testamenten kam"
       },
       {
         "stage": "gaul-east",
         "beats": "rede-einsatz",
-        "why": "Ansicht 6: Von Bibracte bis zum Rhein, 430 km. Kurz heraus auf die Karte: was Caesar verliert, wenn niemand folgt"
+        "why": "Ansicht 6: Von Bibracte bis zum Rhein, 205 km. Kurz heraus auf die Karte: was Caesar verliert, wenn niemand folgt"
       },
       {
-        "stage": "Vesontio (neu)",
+        "stage": "vesontio",
         "beats": "rede-rat, rede-antworten, rede-glueck, rede-zehnte, rede-dank, rede-plutarch",
         "why": "Ansicht 7: Rat der Zenturionen, 1,5 km. Näher heran, weil jetzt ein Mann gegen ein ganzes Heer redet"
       },
       {
         "stage": "gaul-east",
         "beats": "rede-umweg, rede-spaeher, huegel-angebot",
-        "why": "Ansicht 8: Von Bibracte bis zum Rhein, 430 km. Der Bogen des Umwegs wird erst auf der Karte sichtbar"
+        "why": "Ansicht 8: Von Bibracte bis zum Rhein, 205 km. Der Bogen des Umwegs wird erst auf der Karte sichtbar"
       },
       {
-        "stage": "Ebene mit Hügel (neu)",
+        "stage": "talk-hill",
         "beats": "huegel-pferde, huegel-zehn, huegel-caesar, huegel-provinz, huegel-recht, huegel-mord, huegel-handel, huegel-steine, huegel-wurf",
         "why": "Ansicht 9: Der Hügel, 2,2 km. Das ganze Gespräch in einem Bild. Wie auf einer Bühne stehen beide in der Mitte und ihre Reiter außen"
       },
       {
-        "stage": "Ebene bei Belfort (neu)",
+        "stage": "ariovistus-camps",
         "beats": "huegel-boten, huegel-ketten, getreide-vorbei, getreide-hunger, getreide-fuenf, getreide-reiter, getreide-plan, getreide-bau, getreide-steht, getreide-mittag, getreide-angriff, getreide-raetsel, neumond-lose, neumond-spiegel, neumond-plan",
-        "why": "Ansicht 10: Die drei Lager, 8,5 km. Längste Ansicht. Das Zug um Zug der beiden Heere versteht man nur, wenn die Lager stehen bleiben"
+        "why": "Ansicht 10: Die drei Lager, 5 km. Längste Ansicht. Das Zug um Zug der beiden Heere versteht man nur, wenn die Lager stehen bleiben"
       },
       {
-        "stage": "Ebene bei Belfort (neu)",
+        "stage": "ariovistus-camps",
         "beats": "neumond-hilfstruppen, neumond-wagen, neumond-dio, neumond-frauen, schlacht-rechts, schlacht-speere, schlacht-schilde, schlacht-links, schlacht-gefahr, schlacht-crassus, schlacht-flucht",
         "why": "Ansicht 11: Die Schlacht, 4,2 km. Beide Flügel zugleich, sonst versteht man den Umschwung nicht. Norden ist oben, Caesar steht rechts"
       },
       {
-        "stage": "Rhein (neu)",
+        "stage": "rhine",
         "beats": "rhein-kahn, rhein-frauen, rhein-procillus, rhein-tote, rhein-sueben, winter-umkehr",
         "why": "Ansicht 12: Am Rhein, 6,5 km. Der Fluss trennt die Fliehenden von den Sueben. Beide Ufer bleiben im Bild"
       },
@@ -130,28 +133,27 @@
         "why": "Ansicht 13: Der Winter, von den Belgern bis zum Po, 1300 km. Weit heraus: wo das Heer jetzt steht und wer sich davor fürchtet"
       }
     ],
-    "theme": "Blockstil. Rom rot, Gallier blau, Häduer blau mit roten Streifen, Germanen grün. Die Skizzen zeigen Blöcke; im Film stehen dort kleine Männer.",
+    "theme": "Blockstil. Rom rot, Gallier blau, Häduer blau mit roten Streifen, Germanen grün. Die Truppen sind kleine Männer. Alle Bilder kommen aus demselben Programm wie der Film.",
     "light": "Nacht für die Angst und die Lose, Tag für Züge und Aufstellungen, tiefe Sonne für Wendepunkte.",
-    "counters": "Eine Zahl von Blöcken ist nie eine Zahl von Männern.",
-    "standards": "Caesar, Ariovist, Labienus und Publius Crassus tragen das seitlich wehende Banner mit Buchstaben, bis ihre Gesichter entschieden sind. Alle anderen sind runde Steine.",
+    "counters": "Die Zahl der gezeichneten Männer ist nie eine Zahl von Männern.",
+    "standards": "Caesar, Ariovist, Labienus und Publius Crassus tragen das seitlich wehende Banner mit Buchstaben, bis ihre Gesichter entschieden sind. Aus der Nähe steht nur der Name am Mann.",
     "effects": "Feuer, Rauch, fliegende Speere, Bänder aus Pergament für das, was jemand sagt. Der Tod von Ariovists Frauen wird nicht gezeigt.",
     "needs": [
-      "Vier nahe Böden, noch nicht gebaut: Vesontio mit der Schleife des Doubs; eine Ebene mit einem Erdhügel; die Ebene bei Belfort für die drei Lager und die Schlacht; ein Stück Rhein mit alter Breite",
-      "Länder der Häduer und Sequaner samt den Dritteln auf der mittleren Karte: koenig-soeldner, koenig-drittel, koenig-schweigen, koenig-bruder, antwort-drohung, antwort-vorwand, antwort-sueben",
-      "Germanen im Katalog: Wagen, Frauen und Wagenburg haben bisher nur die Helvetier: neumond-wagen, neumond-dio, neumond-frauen, schlacht-rechts, schlacht-speere, schlacht-schilde, schlacht-links, schlacht-gefahr, schlacht-crassus, schlacht-flucht",
+      "Die gestreiften Farben der Häduer und die Arverner auf der mittleren Karte: koenig-soeldner, koenig-drittel, koenig-schweigen, koenig-bruder, antwort-drohung, antwort-vorwand, antwort-sueben",
+      "Die geschlossene Wagenreihe der Germanen. Skizziert ist sie als Bogen aus einzelnen Wagen mit Frauen: neumond-wagen, neumond-dio, neumond-frauen, schlacht-rechts, schlacht-speere, schlacht-schilde, schlacht-links, schlacht-gefahr, schlacht-crassus, schlacht-flucht",
       "Reiter mit Läufern an der Mähne: getreide-reiter",
       "Soldaten, die auf Pferde steigen: huegel-pferde",
       "Speere, die ungeworfen fallen: schlacht-speere; Männer, die auf eine Schildwand springen: schlacht-schilde",
       "Kleine Zeichen: Testament mit Siegel, Täfelchen des Senats, Lose, Ketten, Mondsichel, Getreidebalken",
       "Blasser Stil für Pläne, Ängste und Erinnerungen (in Arbeit bei Arts_Effects): testament-angst, koenig-italien, rede-einsatz, rede-rat, neumond-spiegel, neumond-plan, schlacht-gefahr, winter-frage",
-      "Zwei Banner dicht nebeneinander (gebaut, noch nicht zusammengeführt): huegel-zehn bis huegel-steine"
+      "Banner und Gesichter aus der Nähe: Die Skizzen zeigen dort nur den Namen: testament-gehorsam, antwort-fragen, rede-zelte, rede-ehrgeiz, rede-rat, rede-antworten, rede-glueck, rede-zehnte, rede-dank, rede-plutarch, huegel-pferde, huegel-zehn, huegel-caesar, huegel-provinz, huegel-recht, huegel-mord, huegel-handel, huegel-steine, huegel-wurf, huegel-boten, huegel-ketten, getreide-vorbei, getreide-hunger, getreide-fuenf, getreide-reiter, getreide-plan, getreide-bau, getreide-steht, getreide-mittag, getreide-angriff, getreide-raetsel, neumond-lose, neumond-plan, neumond-hilfstruppen, neumond-wagen, neumond-dio, neumond-frauen, schlacht-rechts, schlacht-speere, schlacht-schilde, schlacht-links, schlacht-crassus, schlacht-flucht, rhein-kahn, rhein-procillus, rhein-sueben, winter-umkehr"
     ],
     "open": [
-      "Ort der Lager und der Schlacht: umstritten, Elsass oder Belfort. Gezeichnet bei Belfort nach der Landmark-Ausgabe, als „vermutet“ beschriftet. Der Punkt auf der Zeitleiste der Feldzugskarte liegt rund 5 km weiter nordöstlich und würde angepasst",
+      "Ort der Lager und der Schlacht: umstritten, Elsass oder Belfort. Gezeichnet bei Belfort nach der Landmark-Ausgabe, als „vermutet“ beschriftet. Der Punkt auf der Zeitleiste der Feldzugskarte liegt rund 5 km weiter nordöstlich und wird angepasst",
       "Germanen in Grün: geliehen, wie auf der Feldzugskarte. Kein Schriftsteller nennt eine Farbe",
       "Gesichter von Caesar, Ariovist und Publius Crassus",
       "Titelkarte: Platzhalter, die neue entwirft Arts_Effects",
-      "Vesontio ist von nah nur mit einzelnen Häusern gezeichnet, denn eine Stadt mit Mauer kann das Studio aus der Nähe noch nicht",
+      "Vesontio ist von nah nur eine leere Flussschleife mit Namen. Eine Stadt mit Mauer kann das Studio aus der Nähe noch nicht",
       "Die Nahaufnahmen aus dem Skript (Gesichter, Hände, Gesten) stehen hier als Zeichen von oben. Am deutlichsten: huegel-mord zeigt keine Männer in Rom, huegel-handel keine Karte Galliens, neumond-plan keine Hand. So bleibt die Ansicht stehen"
     ]
   },
@@ -159,7 +161,7 @@
     {
       "id": "testament-siegel",
       "made_from": "e6b61597bdeb",
-      "stage": "Vesontio (neu)",
+      "stage": "vesontio",
       "camera": {
         "start": "3,2 km breit",
         "end": "unverändert",
@@ -212,7 +214,7 @@
     {
       "id": "testament-angst",
       "made_from": "5d9acd0a8309",
-      "stage": "Vesontio (neu)",
+      "stage": "vesontio",
       "camera": {
         "start": "3,2 km breit",
         "end": "unverändert",
@@ -252,7 +254,7 @@
     {
       "id": "testament-gehorsam",
       "made_from": "2b53b3412397",
-      "stage": "Vesontio (neu)",
+      "stage": "vesontio",
       "camera": {
         "start": "3,2 km breit",
         "end": "unverändert",
@@ -293,7 +295,7 @@
       "made_from": "09e64ad279bc",
       "stage": "gaul-east",
       "camera": {
-        "start": "430 km breit",
+        "start": "335 km breit",
         "end": "unverändert",
         "why": "Schnitt. Alle Beteiligten in einem Bild. Nur Farben und Zeichen wechseln."
       },
@@ -326,7 +328,7 @@
       "made_from": "fcf79e70bf08",
       "stage": "gaul-east",
       "camera": {
-        "start": "430 km breit",
+        "start": "335 km breit",
         "end": "unverändert",
         "why": "Kein Schnitt."
       },
@@ -368,7 +370,7 @@
       "made_from": "49235bc1c4f2",
       "stage": "gaul-east",
       "camera": {
-        "start": "430 km breit",
+        "start": "335 km breit",
         "end": "unverändert",
         "why": "Kein Schnitt."
       },
@@ -398,7 +400,7 @@
           ]
         },
         {
-          "element": "Zahl der Blöcke",
+          "element": "Zahl der Männer im Bild",
           "tag": "reckoned",
           "why": "Ein Zeichen für „immer mehr“, keine Zählung"
         },
@@ -415,9 +417,9 @@
       "made_from": "e2edde82ace0",
       "stage": "gaul-east",
       "camera": {
-        "start": "430 km breit",
-        "end": "unverändert",
-        "why": "Kein Schnitt."
+        "start": "335 km breit",
+        "end": "langsam auf 280 km",
+        "why": "Kein Schnitt. Die Kamera fährt langsam näher heran, damit Wege und Banner Platz haben."
       },
       "happens": "Ein Drittel des Sequanerlandes wird grün, und Ariovists Banner steht darin. Das zweite Drittel beginnt sich zu färben, und Familien mit Wagen ziehen hinaus.",
       "layers": [
@@ -461,11 +463,11 @@
       "made_from": "0b2a41d4d87d",
       "stage": "gaul-east",
       "camera": {
-        "start": "430 km breit",
-        "end": "unverändert",
-        "why": "Kein Schnitt."
+        "start": "280 km breit",
+        "end": "langsam auf 335 km",
+        "why": "Kein Schnitt. Die Kamera fährt langsam zurück, bis das ganze Bild wieder zu sehen ist."
       },
-      "happens": "Vor Caesar stehen die Steine der Sequaner reglos. Sein Banner neigt sich dreimal zu ihnen. Dann glüht eine ihrer Städte nach der anderen grün auf, und Diviciacus antwortet.",
+      "happens": "Vor Caesar stehen die Männer der Sequaner reglos. Sein Banner neigt sich dreimal zu ihnen. Dann glüht eine ihrer Städte nach der anderen grün auf, und Diviciacus antwortet.",
       "layers": [
         "Grund",
         "Länder",
@@ -504,11 +506,11 @@
       "made_from": "b8dcb06e86b3",
       "stage": "gaul-east",
       "camera": {
-        "start": "430 km breit",
+        "start": "335 km breit",
         "end": "unverändert",
         "why": "Kein Schnitt."
       },
-      "happens": "Der Stein des Diviciacus rückt neben Caesars Banner. Im grünen Land leuchten drei kleine blaue Steine auf: die Geiseln.",
+      "happens": "Diviciacus und seine Männer rücken neben Caesars Banner. Im grünen Land leuchten drei kleine blaue Gruppen auf: die Geiseln.",
       "layers": [
         "Grund",
         "Länder",
@@ -793,7 +795,7 @@
       "made_from": "600136361973",
       "stage": "gaul-east",
       "camera": {
-        "start": "430 km breit",
+        "start": "335 km breit",
         "end": "unverändert",
         "why": "Schnitt. Dieselbe Ansicht wie bei der Bitte der Gallier. Das Rennen läuft quer durch das Bild."
       },
@@ -836,7 +838,7 @@
       "made_from": "225f66f438a3",
       "stage": "gaul-east",
       "camera": {
-        "start": "430 km breit",
+        "start": "335 km breit",
         "end": "unverändert",
         "why": "Kein Schnitt."
       },
@@ -880,7 +882,7 @@
       "made_from": "d260c0008afc",
       "stage": "gaul-east",
       "camera": {
-        "start": "430 km breit",
+        "start": "335 km breit",
         "end": "unverändert",
         "why": "Kein Schnitt."
       },
@@ -927,7 +929,7 @@
       "made_from": "e83f6812fe8b",
       "stage": "gaul-east",
       "camera": {
-        "start": "430 km breit",
+        "start": "335 km breit",
         "end": "unverändert",
         "why": "Kein Schnitt."
       },
@@ -971,9 +973,9 @@
       "made_from": "3e8bb0f7b9fc",
       "stage": "gaul-east",
       "camera": {
-        "start": "430 km breit",
-        "end": "unverändert",
-        "why": "Kein Schnitt."
+        "start": "335 km breit",
+        "end": "langsam auf 205 km",
+        "why": "Kein Schnitt. Die Kamera fährt langsam näher heran, damit Wege und Banner Platz haben."
       },
       "happens": "Zwei Kolonnen laufen auf dieselbe Stadt zu. Der Doubs beginnt zu leuchten und zieht seine Schleife um sie.",
       "layers": [
@@ -1013,7 +1015,7 @@
       "made_from": "f67d72935169",
       "stage": "gaul-east",
       "camera": {
-        "start": "430 km breit",
+        "start": "205 km breit",
         "end": "unverändert",
         "why": "Kein Schnitt."
       },
@@ -1052,7 +1054,7 @@
     {
       "id": "antwort-fragen",
       "made_from": "6ed9e17fb8ca",
-      "stage": "Vesontio (neu)",
+      "stage": "vesontio",
       "camera": {
         "start": "3,2 km breit",
         "end": "unverändert",
@@ -1100,7 +1102,7 @@
     {
       "id": "rede-offiziere",
       "made_from": "ec6b2a9cb16d",
-      "stage": "Vesontio (neu)",
+      "stage": "vesontio",
       "camera": {
         "start": "3,2 km breit",
         "end": "unverändert",
@@ -1138,7 +1140,7 @@
     {
       "id": "rede-zelte",
       "made_from": "c71ec6be4e2e",
-      "stage": "Vesontio (neu)",
+      "stage": "vesontio",
       "camera": {
         "start": "3,2 km breit",
         "end": "unverändert",
@@ -1177,7 +1179,7 @@
     {
       "id": "rede-ausreden",
       "made_from": "cd4285d8bdbc",
-      "stage": "Vesontio (neu)",
+      "stage": "vesontio",
       "camera": {
         "start": "3,2 km breit",
         "end": "unverändert",
@@ -1215,7 +1217,7 @@
     {
       "id": "rede-ehrgeiz",
       "made_from": "cc7415f3e509",
-      "stage": "Vesontio (neu)",
+      "stage": "vesontio",
       "camera": {
         "start": "3,2 km breit",
         "end": "unverändert",
@@ -1262,7 +1264,7 @@
       "made_from": "7a6a7df08a13",
       "stage": "gaul-east",
       "camera": {
-        "start": "430 km breit",
+        "start": "205 km breit",
         "end": "unverändert",
         "why": "Schnitt. Kurz heraus auf die Karte: was Caesar verliert, wenn niemand folgt."
       },
@@ -1292,7 +1294,7 @@
     {
       "id": "rede-rat",
       "made_from": "6d1a6785085d",
-      "stage": "Vesontio (neu)",
+      "stage": "vesontio",
       "camera": {
         "start": "1,5 km breit",
         "end": "unverändert",
@@ -1340,7 +1342,7 @@
     {
       "id": "rede-antworten",
       "made_from": "eab4d73adf87",
-      "stage": "Vesontio (neu)",
+      "stage": "vesontio",
       "camera": {
         "start": "1,5 km breit",
         "end": "unverändert",
@@ -1378,7 +1380,7 @@
     {
       "id": "rede-glueck",
       "made_from": "6cab6759fec6",
-      "stage": "Vesontio (neu)",
+      "stage": "vesontio",
       "camera": {
         "start": "1,5 km breit",
         "end": "unverändert",
@@ -1415,7 +1417,7 @@
     {
       "id": "rede-zehnte",
       "made_from": "9e88b2163337",
-      "stage": "Vesontio (neu)",
+      "stage": "vesontio",
       "camera": {
         "start": "1,5 km breit",
         "end": "unverändert",
@@ -1454,7 +1456,7 @@
     {
       "id": "rede-dank",
       "made_from": "88e04e5d7e6f",
-      "stage": "Vesontio (neu)",
+      "stage": "vesontio",
       "camera": {
         "start": "1,5 km breit",
         "end": "unverändert",
@@ -1488,7 +1490,7 @@
     {
       "id": "rede-plutarch",
       "made_from": "6cf135787da8",
-      "stage": "Vesontio (neu)",
+      "stage": "vesontio",
       "camera": {
         "start": "1,5 km breit",
         "end": "unverändert",
@@ -1533,7 +1535,7 @@
       "made_from": "f681212d935f",
       "stage": "gaul-east",
       "camera": {
-        "start": "430 km breit",
+        "start": "205 km breit",
         "end": "unverändert",
         "why": "Schnitt. Der Bogen des Umwegs wird erst auf der Karte sichtbar."
       },
@@ -1578,7 +1580,7 @@
       "made_from": "3d293a115948",
       "stage": "gaul-east",
       "camera": {
-        "start": "430 km breit",
+        "start": "205 km breit",
         "end": "unverändert",
         "why": "Kein Schnitt."
       },
@@ -1621,7 +1623,7 @@
       "made_from": "97ffc159a339",
       "stage": "gaul-east",
       "camera": {
-        "start": "430 km breit",
+        "start": "205 km breit",
         "end": "unverändert",
         "why": "Kein Schnitt."
       },
@@ -1661,7 +1663,7 @@
     {
       "id": "huegel-pferde",
       "made_from": "ee49f95db60f",
-      "stage": "Ebene mit Hügel (neu)",
+      "stage": "talk-hill",
       "camera": {
         "start": "2,2 km breit",
         "end": "unverändert",
@@ -1708,7 +1710,7 @@
     {
       "id": "huegel-zehn",
       "made_from": "8715ea9ceef9",
-      "stage": "Ebene mit Hügel (neu)",
+      "stage": "talk-hill",
       "camera": {
         "start": "2,2 km breit",
         "end": "unverändert",
@@ -1742,7 +1744,7 @@
     {
       "id": "huegel-caesar",
       "made_from": "148fa90e46dc",
-      "stage": "Ebene mit Hügel (neu)",
+      "stage": "talk-hill",
       "camera": {
         "start": "2,2 km breit",
         "end": "unverändert",
@@ -1779,7 +1781,7 @@
     {
       "id": "huegel-provinz",
       "made_from": "ef4706b8db65",
-      "stage": "Ebene mit Hügel (neu)",
+      "stage": "talk-hill",
       "camera": {
         "start": "2,2 km breit",
         "end": "unverändert",
@@ -1821,7 +1823,7 @@
     {
       "id": "huegel-recht",
       "made_from": "601168e468da",
-      "stage": "Ebene mit Hügel (neu)",
+      "stage": "talk-hill",
       "camera": {
         "start": "2,2 km breit",
         "end": "unverändert",
@@ -1855,7 +1857,7 @@
     {
       "id": "huegel-mord",
       "made_from": "c028c4fe2073",
-      "stage": "Ebene mit Hügel (neu)",
+      "stage": "talk-hill",
       "camera": {
         "start": "2,2 km breit",
         "end": "unverändert",
@@ -1898,7 +1900,7 @@
     {
       "id": "huegel-handel",
       "made_from": "1f42678ea4d5",
-      "stage": "Ebene mit Hügel (neu)",
+      "stage": "talk-hill",
       "camera": {
         "start": "2,2 km breit",
         "end": "unverändert",
@@ -1935,7 +1937,7 @@
     {
       "id": "huegel-steine",
       "made_from": "6d1afae1e1dc",
-      "stage": "Ebene mit Hügel (neu)",
+      "stage": "talk-hill",
       "camera": {
         "start": "2,2 km breit",
         "end": "unverändert",
@@ -1977,7 +1979,7 @@
     {
       "id": "huegel-wurf",
       "made_from": "9bfeb2be6259",
-      "stage": "Ebene mit Hügel (neu)",
+      "stage": "talk-hill",
       "camera": {
         "start": "2,2 km breit",
         "end": "unverändert",
@@ -2016,9 +2018,9 @@
     {
       "id": "huegel-boten",
       "made_from": "2e593c9ac602",
-      "stage": "Ebene bei Belfort (neu)",
+      "stage": "ariovistus-camps",
       "camera": {
-        "start": "8,5 km breit",
+        "start": "5 km breit",
         "end": "unverändert",
         "why": "Schnitt. Längste Ansicht. Das Zug um Zug der beiden Heere versteht man nur, wenn die Lager stehen bleiben."
       },
@@ -2058,9 +2060,9 @@
     {
       "id": "huegel-ketten",
       "made_from": "969b1055ff4d",
-      "stage": "Ebene bei Belfort (neu)",
+      "stage": "ariovistus-camps",
       "camera": {
-        "start": "8,5 km breit",
+        "start": "5 km breit",
         "end": "unverändert",
         "why": "Kein Schnitt."
       },
@@ -2100,11 +2102,11 @@
     {
       "id": "getreide-vorbei",
       "made_from": "4d617f71c2f8",
-      "stage": "Ebene bei Belfort (neu)",
+      "stage": "ariovistus-camps",
       "camera": {
-        "start": "8,5 km breit",
-        "end": "unverändert",
-        "why": "Kein Schnitt."
+        "start": "5 km breit",
+        "end": "langsam auf 7,2 km",
+        "why": "Kein Schnitt. Die Kamera fährt langsam zurück, bis das ganze Bild wieder zu sehen ist."
       },
       "happens": "Ariovists Kolonne zieht in voller Länge an Caesars Lager vorbei und lässt sich dahinter nieder. Auf der Straße bleiben die Getreidewagen stehen.",
       "layers": [
@@ -2139,9 +2141,9 @@
     {
       "id": "getreide-hunger",
       "made_from": "e95b130d21b8",
-      "stage": "Ebene bei Belfort (neu)",
+      "stage": "ariovistus-camps",
       "camera": {
-        "start": "8,5 km breit",
+        "start": "7,2 km breit",
         "end": "unverändert",
         "why": "Kein Schnitt."
       },
@@ -2173,9 +2175,9 @@
     {
       "id": "getreide-fuenf",
       "made_from": "8b5f132a8be2",
-      "stage": "Ebene bei Belfort (neu)",
+      "stage": "ariovistus-camps",
       "camera": {
-        "start": "8,5 km breit",
+        "start": "7,2 km breit",
         "end": "unverändert",
         "why": "Kein Schnitt."
       },
@@ -2210,9 +2212,9 @@
     {
       "id": "getreide-reiter",
       "made_from": "3fd4c4b6d8dc",
-      "stage": "Ebene bei Belfort (neu)",
+      "stage": "ariovistus-camps",
       "camera": {
-        "start": "8,5 km breit",
+        "start": "7,2 km breit",
         "end": "unverändert",
         "why": "Kein Schnitt."
       },
@@ -2252,9 +2254,9 @@
     {
       "id": "getreide-plan",
       "made_from": "4eb49127a237",
-      "stage": "Ebene bei Belfort (neu)",
+      "stage": "ariovistus-camps",
       "camera": {
-        "start": "8,5 km breit",
+        "start": "7,2 km breit",
         "end": "unverändert",
         "why": "Kein Schnitt."
       },
@@ -2292,9 +2294,9 @@
     {
       "id": "getreide-bau",
       "made_from": "a3d3569caea4",
-      "stage": "Ebene bei Belfort (neu)",
+      "stage": "ariovistus-camps",
       "camera": {
-        "start": "8,5 km breit",
+        "start": "7,2 km breit",
         "end": "unverändert",
         "why": "Kein Schnitt."
       },
@@ -2329,9 +2331,9 @@
     {
       "id": "getreide-steht",
       "made_from": "62ef8914e126",
-      "stage": "Ebene bei Belfort (neu)",
+      "stage": "ariovistus-camps",
       "camera": {
-        "start": "8,5 km breit",
+        "start": "7,2 km breit",
         "end": "unverändert",
         "why": "Kein Schnitt."
       },
@@ -2363,9 +2365,9 @@
     {
       "id": "getreide-mittag",
       "made_from": "eddd118f48ac",
-      "stage": "Ebene bei Belfort (neu)",
+      "stage": "ariovistus-camps",
       "camera": {
-        "start": "8,5 km breit",
+        "start": "7,2 km breit",
         "end": "unverändert",
         "why": "Kein Schnitt."
       },
@@ -2399,9 +2401,9 @@
     {
       "id": "getreide-angriff",
       "made_from": "538fa35df248",
-      "stage": "Ebene bei Belfort (neu)",
+      "stage": "ariovistus-camps",
       "camera": {
-        "start": "8,5 km breit",
+        "start": "7,2 km breit",
         "end": "unverändert",
         "why": "Kein Schnitt."
       },
@@ -2437,9 +2439,9 @@
     {
       "id": "getreide-raetsel",
       "made_from": "8ed113a7a265",
-      "stage": "Ebene bei Belfort (neu)",
+      "stage": "ariovistus-camps",
       "camera": {
-        "start": "8,5 km breit",
+        "start": "7,2 km breit",
         "end": "unverändert",
         "why": "Kein Schnitt."
       },
@@ -2477,9 +2479,9 @@
     {
       "id": "neumond-lose",
       "made_from": "3a41ec69f5f6",
-      "stage": "Ebene bei Belfort (neu)",
+      "stage": "ariovistus-camps",
       "camera": {
-        "start": "8,5 km breit",
+        "start": "7,2 km breit",
         "end": "unverändert",
         "why": "Kein Schnitt."
       },
@@ -2527,9 +2529,9 @@
     {
       "id": "neumond-spiegel",
       "made_from": "6b616f43af4a",
-      "stage": "Ebene bei Belfort (neu)",
+      "stage": "ariovistus-camps",
       "camera": {
-        "start": "8,5 km breit",
+        "start": "7,2 km breit",
         "end": "unverändert",
         "why": "Kein Schnitt."
       },
@@ -2567,9 +2569,9 @@
     {
       "id": "neumond-plan",
       "made_from": "ef51ed9153b8",
-      "stage": "Ebene bei Belfort (neu)",
+      "stage": "ariovistus-camps",
       "camera": {
-        "start": "8,5 km breit",
+        "start": "7,2 km breit",
         "end": "unverändert",
         "why": "Kein Schnitt."
       },
@@ -2610,7 +2612,7 @@
     {
       "id": "neumond-hilfstruppen",
       "made_from": "b0dbea1de31d",
-      "stage": "Ebene bei Belfort (neu)",
+      "stage": "ariovistus-camps",
       "camera": {
         "start": "4,2 km breit",
         "end": "unverändert",
@@ -2649,13 +2651,13 @@
     {
       "id": "neumond-wagen",
       "made_from": "7f0c3652d041",
-      "stage": "Ebene bei Belfort (neu)",
+      "stage": "ariovistus-camps",
       "camera": {
         "start": "4,2 km breit",
         "end": "unverändert",
         "why": "Kein Schnitt."
       },
-      "happens": "Sieben Blöcke stellen sich auf, einer neben dem anderen. Hinter ihnen rollt Wagen um Wagen heran, bis der Bogen geschlossen ist.",
+      "happens": "Sieben Haufen stellen sich auf, einer neben dem anderen. Hinter ihnen rollt Wagen um Wagen heran, bis der Bogen geschlossen ist.",
       "layers": [
         "Grund",
         "Truppen und Menschen",
@@ -2691,7 +2693,7 @@
     {
       "id": "neumond-dio",
       "made_from": "267d4350e9fe",
-      "stage": "Ebene bei Belfort (neu)",
+      "stage": "ariovistus-camps",
       "camera": {
         "start": "4,2 km breit",
         "end": "unverändert",
@@ -2733,7 +2735,7 @@
     {
       "id": "neumond-frauen",
       "made_from": "b6c4f843a721",
-      "stage": "Ebene bei Belfort (neu)",
+      "stage": "ariovistus-camps",
       "camera": {
         "start": "4,2 km breit",
         "end": "unverändert",
@@ -2770,7 +2772,7 @@
     {
       "id": "schlacht-rechts",
       "made_from": "0220318d8be8",
-      "stage": "Ebene bei Belfort (neu)",
+      "stage": "ariovistus-camps",
       "camera": {
         "start": "4,2 km breit",
         "end": "unverändert",
@@ -2804,7 +2806,7 @@
     {
       "id": "schlacht-speere",
       "made_from": "00a7236242b2",
-      "stage": "Ebene bei Belfort (neu)",
+      "stage": "ariovistus-camps",
       "camera": {
         "start": "4,2 km breit",
         "end": "unverändert",
@@ -2839,13 +2841,13 @@
     {
       "id": "schlacht-schilde",
       "made_from": "eb99c94f1962",
-      "stage": "Ebene bei Belfort (neu)",
+      "stage": "ariovistus-camps",
       "camera": {
         "start": "4,2 km breit",
         "end": "unverändert",
         "why": "Kein Schnitt."
       },
-      "happens": "Aus sieben Blöcken wird eine einzige Wand. Einzelne Römer springen hinauf, reißen Schilde weg und stechen nach unten.",
+      "happens": "Aus sieben Haufen wird eine einzige Wand. Einzelne Römer springen hinauf, reißen Schilde weg und stechen nach unten.",
       "layers": [
         "Grund",
         "Truppen und Menschen",
@@ -2878,7 +2880,7 @@
     {
       "id": "schlacht-links",
       "made_from": "462e29bef9c9",
-      "stage": "Ebene bei Belfort (neu)",
+      "stage": "ariovistus-camps",
       "camera": {
         "start": "4,2 km breit",
         "end": "unverändert",
@@ -2912,7 +2914,7 @@
     {
       "id": "schlacht-gefahr",
       "made_from": "6b27c2eceaec",
-      "stage": "Ebene bei Belfort (neu)",
+      "stage": "ariovistus-camps",
       "camera": {
         "start": "4,2 km breit",
         "end": "unverändert",
@@ -2943,7 +2945,7 @@
     {
       "id": "schlacht-crassus",
       "made_from": "ebf6fe451d26",
-      "stage": "Ebene bei Belfort (neu)",
+      "stage": "ariovistus-camps",
       "camera": {
         "start": "4,2 km breit",
         "end": "unverändert",
@@ -2982,7 +2984,7 @@
     {
       "id": "schlacht-flucht",
       "made_from": "19c6ce9f9fe5",
-      "stage": "Ebene bei Belfort (neu)",
+      "stage": "ariovistus-camps",
       "camera": {
         "start": "4,2 km breit",
         "end": "unverändert",
@@ -3021,7 +3023,7 @@
     {
       "id": "rhein-kahn",
       "made_from": "0879272a7e7e",
-      "stage": "Rhein (neu)",
+      "stage": "rhine",
       "camera": {
         "start": "6,5 km breit",
         "end": "unverändert",
@@ -3060,7 +3062,7 @@
     {
       "id": "rhein-frauen",
       "made_from": "7fda6e1633ae",
-      "stage": "Rhein (neu)",
+      "stage": "rhine",
       "camera": {
         "start": "6,5 km breit",
         "end": "unverändert",
@@ -3098,7 +3100,7 @@
     {
       "id": "rhein-procillus",
       "made_from": "6fe2b9784e4c",
-      "stage": "Rhein (neu)",
+      "stage": "rhine",
       "camera": {
         "start": "6,5 km breit",
         "end": "unverändert",
@@ -3135,7 +3137,7 @@
     {
       "id": "rhein-tote",
       "made_from": "e1626dc538bd",
-      "stage": "Rhein (neu)",
+      "stage": "rhine",
       "camera": {
         "start": "6,5 km breit",
         "end": "unverändert",
@@ -3176,7 +3178,7 @@
     {
       "id": "rhein-sueben",
       "made_from": "b5b4c0a33ff8",
-      "stage": "Rhein (neu)",
+      "stage": "rhine",
       "camera": {
         "start": "6,5 km breit",
         "end": "unverändert",
@@ -3216,7 +3218,7 @@
     {
       "id": "winter-umkehr",
       "made_from": "a92ec5297e14",
-      "stage": "Rhein (neu)",
+      "stage": "rhine",
       "camera": {
         "start": "6,5 km breit",
         "end": "unverändert",
