@@ -1,0 +1,1226 @@
+{
+  "script": "cannae-a",
+  "hash": "4598f4a93bfaa2b046d3c09f22db1d89943c6ab89a98fc04ceae6891f54ffcf2",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "beule-du",
+      "n": 1,
+      "text": "Du bist Kelte, und du stehst ganz vorn.",
+      "verdict": "supported",
+      "reason": "Polybius 3.113 [8]-[9]"
+    },
+    {
+      "beat": "beule-du",
+      "n": 2,
+      "text": "Hinter dir stehen nur wenige Männer.",
+      "verdict": "supported",
+      "reason": "Polybius 3.113 [8]"
+    },
+    {
+      "beat": "beule-du",
+      "n": 3,
+      "text": "Vor dir steht das größte Heer, das Rom je aufgestellt hat.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 197"
+    },
+    {
+      "beat": "beule-bogen",
+      "n": 1,
+      "text": "Links und rechts von dir bleiben die anderen ein Stück zurück.",
+      "verdict": "supported",
+      "reason": "Polybius 3.113 [8]"
+    },
+    {
+      "beat": "beule-bogen",
+      "n": 2,
+      "text": "Hannibals Reihe wölbt sich nach vorn, den Römern entgegen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.113 [8], [6]"
+    },
+    {
+      "beat": "beule-bogen",
+      "n": 3,
+      "text": "Und du stehst da, wo sie sich am weitesten wölbt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.113 [8]"
+    },
+    {
+      "beat": "beule-frage",
+      "n": 1,
+      "text": "Hannibal will das so.",
+      "verdict": "supported",
+      "reason": "Polybius 3.113 [9]"
+    },
+    {
+      "beat": "beule-frage",
+      "n": 2,
+      "text": "Warum schickt er ausgerechnet eine dünne Reihe voraus?",
+      "verdict": "supported",
+      "reason": "question, premise Polybius 3.113 [8]-[9]"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge zehn: Cannae.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 197, label"
+    },
+    {
+      "beat": "morgen-fahne",
+      "n": 1,
+      "text": "Es ist früh am Morgen, der zweite August.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 204"
+    },
+    {
+      "beat": "morgen-fahne",
+      "n": 2,
+      "text": "Gestern hat Paullus das Heer noch im Lager gehalten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.112"
+    },
+    {
+      "beat": "morgen-fahne",
+      "n": 3,
+      "text": "Aber heute befiehlt Varro.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 204, Polybius 3.110"
+    },
+    {
+      "beat": "morgen-fahne",
+      "n": 4,
+      "text": "Und vor seinem Zelt hängt eine rote Fahne.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 204"
+    },
+    {
+      "beat": "morgen-fahne",
+      "n": 5,
+      "text": "Sie bedeutet Schlacht.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 204"
+    },
+    {
+      "beat": "morgen-paullus",
+      "n": 1,
+      "text": "Hat er Paullus gefragt?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "morgen-paullus",
+      "n": 2,
+      "text": "Nein, erzählt Livius.",
+      "verdict": "supported",
+      "reason": "Livy 22.45 [5]"
+    },
+    {
+      "beat": "morgen-paullus",
+      "n": 3,
+      "text": "Der Historiker Adrian Goldsworthy glaubt ihm das nicht.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 204"
+    },
+    {
+      "beat": "morgen-paullus",
+      "n": 4,
+      "text": "Paullus geht jedenfalls mit.",
+      "verdict": "supported",
+      "reason": "Livy 22.45 [5]"
+    },
+    {
+      "beat": "morgen-fluss",
+      "n": 1,
+      "text": "Die Sonne geht auf, und das Heer zieht über den Fluss.",
+      "verdict": "supported",
+      "reason": "Polybius 3.113 [1]-[2]"
+    },
+    {
+      "beat": "morgen-fluss",
+      "n": 2,
+      "text": "Drüben kommen die Männer aus dem kleinen Lager dazu.",
+      "verdict": "supported",
+      "reason": "Polybius 3.113 [2], Livy 22.45 [6]"
+    },
+    {
+      "beat": "morgen-fluss",
+      "n": 3,
+      "text": "Am Ende stehen da rund achtzigtausend Mann zu Fuß und über sechstausend Reiter.",
+      "verdict": "supported",
+      "reason": "Polybius 3.113 [5]"
+    },
+    {
+      "beat": "plan-tief",
+      "n": 1,
+      "text": "Varro stellt sie anders auf als sonst.",
+      "verdict": "supported",
+      "reason": "Polybius 3.113 [3], Goldsworthy p. 205"
+    },
+    {
+      "beat": "plan-tief",
+      "n": 2,
+      "text": "Enger zusammen, und viel tiefer.",
+      "verdict": "supported",
+      "reason": "Polybius 3.113 [3], Goldsworthy p. 205"
+    },
+    {
+      "beat": "plan-tief",
+      "n": 3,
+      "text": "Reihe hinter Reihe hinter Reihe.",
+      "verdict": "supported",
+      "reason": "Polybius 3.113 [3]"
+    },
+    {
+      "beat": "plan-tief",
+      "n": 4,
+      "text": "Wie einen Rammbock.",
+      "verdict": "supported",
+      "reason": "image, Goldsworthy p. 205"
+    },
+    {
+      "beat": "plan-trebia",
+      "n": 1,
+      "text": "Dumm ist das nicht.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 206"
+    },
+    {
+      "beat": "plan-trebia",
+      "n": 2,
+      "text": "An der Trebia haben sich zehntausend Römer mitten durch Hannibals Reihe geschlagen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.74 [4],[6], Goldsworthy p. 205-206"
+    },
+    {
+      "beat": "plan-trebia",
+      "n": 3,
+      "text": "Diesmal soll es die ganze Mitte tun.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 206"
+    },
+    {
+      "beat": "plan-trebia",
+      "n": 4,
+      "text": "So versteht Goldsworthy den Plan.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 205-206"
+    },
+    {
+      "beat": "plan-reiter",
+      "n": 1,
+      "text": "Die Reiter müssen nur so lange aushalten, bis die Mitte gewonnen hat.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 206"
+    },
+    {
+      "beat": "plan-reiter",
+      "n": 2,
+      "text": "Rechts am Fluss steht Paullus mit den römischen Reitern.",
+      "verdict": "supported",
+      "reason": "Polybius 3.113-114, Livy 22.45 [6]-[7]"
+    },
+    {
+      "beat": "plan-reiter",
+      "n": 3,
+      "text": "Links steht Varro mit denen der Verbündeten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.113-114, Livy 22.45 [6]-[7]"
+    },
+    {
+      "beat": "plan-haken",
+      "n": 1,
+      "text": "Nur einen Haken hat die Sache.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 205"
+    },
+    {
+      "beat": "plan-haken",
+      "n": 2,
+      "text": "Wer so eng steht, kann sich kaum noch in eine andere Richtung drehen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 205"
+    },
+    {
+      "beat": "plan-haken",
+      "n": 3,
+      "text": "Aber wozu auch?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "plan-haken",
+      "n": 4,
+      "text": "Der Feind steht ja vorn.",
+      "verdict": "supported",
+      "reason": "Polybius 3.113 [6]"
+    },
+    {
+      "beat": "hannibal-kommt",
+      "n": 1,
+      "text": "Hannibal nimmt die Schlacht an.",
+      "verdict": "supported",
+      "reason": "Polybius 3.113 [6]"
+    },
+    {
+      "beat": "hannibal-kommt",
+      "n": 2,
+      "text": "An zwei Stellen führt er sein Heer über den Fluss.",
+      "verdict": "supported",
+      "reason": "Polybius 3.113 [6]"
+    },
+    {
+      "beat": "hannibal-kommt",
+      "n": 3,
+      "text": "Er hat rund vierzigtausend Mann zu Fuß.",
+      "verdict": "supported",
+      "reason": "Polybius 3.114, Livy 22.46 [6]"
+    },
+    {
+      "beat": "hannibal-kommt",
+      "n": 4,
+      "text": "Halb so viele.",
+      "verdict": "supported",
+      "reason": "Polybius 3.113 [5], 3.114"
+    },
+    {
+      "beat": "hannibal-kommt",
+      "n": 5,
+      "text": "Aber er hat zehntausend Reiter.",
+      "verdict": "supported",
+      "reason": "Polybius 3.114, Livy 22.46 [6]"
+    },
+    {
+      "beat": "hannibal-bunt",
+      "n": 1,
+      "text": "In die Mitte stellt er Kelten und Spanier, immer abwechselnd.",
+      "verdict": "supported",
+      "reason": "Polybius 3.114 [4], Livy 22.46 [3]"
+    },
+    {
+      "beat": "hannibal-bunt",
+      "n": 2,
+      "text": "Die Kelten mit nacktem Oberkörper und langen Schwertern.",
+      "verdict": "supported",
+      "reason": "Livy 22.46 [5]-[6]"
+    },
+    {
+      "beat": "hannibal-bunt",
+      "n": 3,
+      "text": "Die Spanier in weißem Leinen mit Purpurrand, mit kurzen Klingen zum Stechen.",
+      "verdict": "supported",
+      "reason": "Livy 22.46 [5]-[6]"
+    },
+    {
+      "beat": "hannibal-bunt",
+      "n": 4,
+      "text": "Ein seltsamer Anblick, sagt Polybius.",
+      "verdict": "supported",
+      "reason": "Polybius 3.114 [4]"
+    },
+    {
+      "beat": "hannibal-bunt",
+      "n": 5,
+      "text": "Und ein furchterregender.",
+      "verdict": "supported",
+      "reason": "Polybius 3.114 [4]"
+    },
+    {
+      "beat": "hannibal-libyer",
+      "n": 1,
+      "text": "Auf beiden Seiten davon stehen die Libyer.",
+      "verdict": "supported",
+      "reason": "Polybius 3.113, Livy 22.46 [3]"
+    },
+    {
+      "beat": "hannibal-libyer",
+      "n": 2,
+      "text": "Auf den ersten Blick könnten es Römer sein, denn sie tragen erbeutete römische Waffen.",
+      "verdict": "supported",
+      "reason": "Livy 22.46 [4], Polybius 3.114 [1]"
+    },
+    {
+      "beat": "hannibal-libyer",
+      "n": 3,
+      "text": "Das meiste kommt vom Trasimenischen See, sagt Livius.",
+      "verdict": "supported",
+      "reason": "Livy 22.46 [4]"
+    },
+    {
+      "beat": "hannibal-reserve",
+      "n": 1,
+      "text": "Dann führt Hannibal die Mitte nach vorn, bis die Reihe sich wölbt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.113 [8]"
+    },
+    {
+      "beat": "hannibal-reserve",
+      "n": 2,
+      "text": "Er selbst bleibt dort, zusammen mit seinem Bruder Mago.",
+      "verdict": "supported",
+      "reason": "Polybius 3.114"
+    },
+    {
+      "beat": "hannibal-risiko",
+      "n": 1,
+      "text": "Das ist gefährlich.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 214"
+    },
+    {
+      "beat": "hannibal-risiko",
+      "n": 2,
+      "text": "Zerbricht die Mitte zu früh, dann kann der ganze Plan scheitern, meint Goldsworthy.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 214"
+    },
+    {
+      "beat": "staub-wind",
+      "n": 1,
+      "text": "Stundenlang marschieren sie auf.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 208"
+    },
+    {
+      "beat": "staub-wind",
+      "n": 2,
+      "text": "Dann stehen sich mehr als hundertzwanzigtausend Menschen gegenüber, auf ein paar Kilometern Ebene.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 208"
+    },
+    {
+      "beat": "staub-wind",
+      "n": 3,
+      "text": "Ein Wind kommt auf.",
+      "verdict": "supported",
+      "reason": "Livy 22.46 [9]"
+    },
+    {
+      "beat": "staub-wind",
+      "n": 4,
+      "text": "Den Römern treibt er den Staub ins Gesicht, erzählt Livius.",
+      "verdict": "supported",
+      "reason": "Livy 22.46 [9]"
+    },
+    {
+      "beat": "staub-stein",
+      "n": 1,
+      "text": "Zuerst kämpfen die Leichtbewaffneten, und keiner kommt voran.",
+      "verdict": "supported",
+      "reason": "Polybius 3.115"
+    },
+    {
+      "beat": "staub-stein",
+      "n": 2,
+      "text": "Aber ein Schuss aus einer Schleuder trifft einen Mann am Flügel.",
+      "verdict": "supported",
+      "reason": "Livy 22.49 [1], Polybius 3.116"
+    },
+    {
+      "beat": "staub-stein",
+      "n": 3,
+      "text": "Es ist Paullus.",
+      "verdict": "supported",
+      "reason": "Livy 22.49 [1]"
+    },
+    {
+      "beat": "staub-stein",
+      "n": 4,
+      "text": "Er ist schwer verletzt, und er bleibt.",
+      "verdict": "supported",
+      "reason": "Livy 22.49 [1]-[2]"
+    },
+    {
+      "beat": "fluss-kampf",
+      "n": 1,
+      "text": "Dann reitet Hasdrubal los, mit den keltischen und den spanischen Reitern, am Fluss entlang.",
+      "verdict": "supported",
+      "reason": "Polybius 3.113-115, Livy 22.47 [1]"
+    },
+    {
+      "beat": "fluss-kampf",
+      "n": 2,
+      "text": "Auf der einen Seite ist Wasser, auf der anderen steht das Fußvolk.",
+      "verdict": "supported",
+      "reason": "Livy 22.47 [2]"
+    },
+    {
+      "beat": "fluss-kampf",
+      "n": 3,
+      "text": "Ausweichen kann hier keiner.",
+      "verdict": "supported",
+      "reason": "Livy 22.47 [2]"
+    },
+    {
+      "beat": "fluss-kampf",
+      "n": 4,
+      "text": "Die Pferde stehen Kopf an Kopf und kommen nicht weiter.",
+      "verdict": "supported",
+      "reason": "Livy 22.47 [2]-[3]"
+    },
+    {
+      "beat": "fluss-kampf",
+      "n": 5,
+      "text": "Also packen die Männer einander und kämpfen zu Fuß weiter.",
+      "verdict": "supported",
+      "reason": "Livy 22.47 [3], Polybius 3.115"
+    },
+    {
+      "beat": "fluss-ende",
+      "n": 1,
+      "text": "Lange dauert es nicht.",
+      "verdict": "supported",
+      "reason": "Livy 22.47 [3]"
+    },
+    {
+      "beat": "fluss-ende",
+      "n": 2,
+      "text": "Die meisten römischen Reiter sterben hier.",
+      "verdict": "supported",
+      "reason": "Polybius 3.115"
+    },
+    {
+      "beat": "fluss-ende",
+      "n": 3,
+      "text": "Die anderen werden am Ufer entlang gejagt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.115"
+    },
+    {
+      "beat": "fluss-ende",
+      "n": 4,
+      "text": "Der rechte Flügel ist weg.",
+      "verdict": "supported",
+      "reason": "Polybius 3.115, Livy 22.47 [1],[3]"
+    },
+    {
+      "beat": "fluss-paullus",
+      "n": 1,
+      "text": "Paullus lebt noch.",
+      "verdict": "supported",
+      "reason": "Polybius 3.116"
+    },
+    {
+      "beat": "fluss-paullus",
+      "n": 2,
+      "text": "Er sieht, dass sich die Schlacht in der Mitte entscheidet, bei den Legionen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.116"
+    },
+    {
+      "beat": "fluss-paullus",
+      "n": 3,
+      "text": "Also reitet er dorthin.",
+      "verdict": "supported",
+      "reason": "Polybius 3.116"
+    },
+    {
+      "beat": "mitte-prall",
+      "n": 1,
+      "text": "Und jetzt sind sie bei dir.",
+      "verdict": "supported",
+      "reason": "Polybius 3.115 [4]"
+    },
+    {
+      "beat": "mitte-prall",
+      "n": 2,
+      "text": "Acht Legionen, und du stehst am weitesten vorn.",
+      "verdict": "supported",
+      "reason": "Polybius 3.107 [9],[15], 3.115 [7]"
+    },
+    {
+      "beat": "mitte-prall",
+      "n": 3,
+      "text": "Du bist der Erste, den sie treffen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.115 [7]"
+    },
+    {
+      "beat": "mitte-halten",
+      "n": 1,
+      "text": "Ihr haltet.",
+      "verdict": "supported",
+      "reason": "Polybius 3.115 [5]"
+    },
+    {
+      "beat": "mitte-halten",
+      "n": 2,
+      "text": "Nicht lange, sagt Polybius.",
+      "verdict": "supported",
+      "reason": "Polybius 3.115 [5]"
+    },
+    {
+      "beat": "mitte-halten",
+      "n": 3,
+      "text": "Doch, lange, sagt Livius: Immer wieder müssen die Römer anrennen.",
+      "verdict": "supported",
+      "reason": "Livy 22.47 [5]"
+    },
+    {
+      "beat": "mitte-zurueck",
+      "n": 1,
+      "text": "Dann macht ihr einen Schritt zurück.",
+      "verdict": "supported",
+      "reason": "Polybius 3.115 [5], Livy 22.47 [6],[8]"
+    },
+    {
+      "beat": "mitte-zurueck",
+      "n": 2,
+      "text": "Und noch einen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.115 [5], Livy 22.47 [6],[8]"
+    },
+    {
+      "beat": "mitte-zurueck",
+      "n": 3,
+      "text": "Aus der Wölbung wird eine gerade Reihe.",
+      "verdict": "supported",
+      "reason": "Livy 22.47 [8]"
+    },
+    {
+      "beat": "mitte-zurueck",
+      "n": 4,
+      "text": "Dann biegt sie sich nach innen.",
+      "verdict": "supported",
+      "reason": "Livy 22.47 [8]"
+    },
+    {
+      "beat": "mitte-varro",
+      "n": 1,
+      "text": "Drüben auf dem anderen Flügel kann Varro zufrieden sein.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 211"
+    },
+    {
+      "beat": "mitte-varro",
+      "n": 2,
+      "text": "Vor ihm schwärmen nur Numidier herum.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 211, Polybius 3.116"
+    },
+    {
+      "beat": "mitte-varro",
+      "n": 3,
+      "text": "Und sein Fußvolk bricht durch!",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 211"
+    },
+    {
+      "beat": "mitte-varro",
+      "n": 4,
+      "text": "Genau so hat er es geplant.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 205-206"
+    },
+    {
+      "beat": "mitte-riss",
+      "n": 1,
+      "text": "Deine Reihe reißt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.115 [6]"
+    },
+    {
+      "beat": "mitte-riss",
+      "n": 2,
+      "text": "Ihr lauft, und sie laufen euch nach.",
+      "verdict": "supported",
+      "reason": "Livy 22.47 [6], Polybius 3.115 [6],[8]"
+    },
+    {
+      "beat": "mitte-riss",
+      "n": 3,
+      "text": "Von den Seiten drängen immer mehr Römer in die Mitte, dorthin, wo der Feind flieht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.115 [6],[8], Livy 22.47 [6]"
+    },
+    {
+      "beat": "mitte-riss",
+      "n": 4,
+      "text": "Es ist wie an der Trebia.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 205-206"
+    },
+    {
+      "beat": "mitte-riss",
+      "n": 5,
+      "text": "Gleich sind sie durch.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 206, Polybius 3.115 [6], Livy 22.47 [6]"
+    },
+    {
+      "beat": "falle-stille",
+      "n": 1,
+      "text": "Und rechts und links von ihnen stehen die Libyer.",
+      "verdict": "supported",
+      "reason": "Polybius 3.115, Livy 22.47 [7]"
+    },
+    {
+      "beat": "falle-stille",
+      "n": 2,
+      "text": "Die haben noch gar nicht gekämpft.",
+      "verdict": "supported",
+      "reason": "Polybius 3.113 [9], Livy 22.47 [9]-[10]"
+    },
+    {
+      "beat": "falle-drehen",
+      "n": 1,
+      "text": "Jetzt drehen sie sich.",
+      "verdict": "supported",
+      "reason": "Polybius 3.115 [9]-[10]"
+    },
+    {
+      "beat": "falle-drehen",
+      "n": 2,
+      "text": "Die einen nach links, die anderen nach rechts.",
+      "verdict": "supported",
+      "reason": "Polybius 3.115 [9]-[10]"
+    },
+    {
+      "beat": "falle-drehen",
+      "n": 3,
+      "text": "Nach innen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.115 [9]-[10]"
+    },
+    {
+      "beat": "falle-drehen",
+      "n": 4,
+      "text": "Zu den Römern.",
+      "verdict": "supported",
+      "reason": "Polybius 3.115 [8]-[11]"
+    },
+    {
+      "beat": "falle-schilde",
+      "n": 1,
+      "text": "Von beiden Seiten kommen Männer mit römischen Waffen auf die Römer zu.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 211, Polybius 3.114 [1], Livy 22.46 [4]"
+    },
+    {
+      "beat": "falle-schilde",
+      "n": 2,
+      "text": "Vielleicht halten manche sie im ersten Augenblick für ihre eigenen Leute, meint Goldsworthy.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 211"
+    },
+    {
+      "beat": "falle-eng",
+      "n": 1,
+      "text": "Dann schlagen sie zu.",
+      "verdict": "supported",
+      "reason": "Polybius 3.115, Goldsworthy p. 211"
+    },
+    {
+      "beat": "falle-eng",
+      "n": 2,
+      "text": "Der Rammbock müsste sich drehen, und das kann er nicht.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 205, 211"
+    },
+    {
+      "beat": "falle-eng",
+      "n": 3,
+      "text": "Die Römer kämpfen weiter, aber nur noch einzeln und in kleinen Gruppen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 211, Polybius 3.115"
+    },
+    {
+      "beat": "falle-eng",
+      "n": 4,
+      "text": "Eine Reihe gibt es nicht mehr.",
+      "verdict": "supported",
+      "reason": "Polybius 3.115, Goldsworthy p. 211"
+    },
+    {
+      "beat": "reiter-ritt",
+      "n": 1,
+      "text": "Und Hasdrubal?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "reiter-ritt",
+      "n": 2,
+      "text": "Der ist mit seinen Reitern hinter dem römischen Heer vorbeigezogen, zum anderen Flügel, zu Varro.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 212, Polybius 3.116"
+    },
+    {
+      "beat": "reiter-ritt",
+      "n": 3,
+      "text": "Dessen Reiter sehen ihn kommen und fliehen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 212, Polybius 3.116"
+    },
+    {
+      "beat": "reiter-ritt",
+      "n": 4,
+      "text": "Varro auch.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 212, Polybius 3.116"
+    },
+    {
+      "beat": "reiter-wahl",
+      "n": 1,
+      "text": "Jetzt bist du Hasdrubal.",
+      "verdict": "supported",
+      "reason": "address to the viewer"
+    },
+    {
+      "beat": "reiter-wahl",
+      "n": 2,
+      "text": "Vor dir läuft ein ganzer Flügel davon, und der Konsul läuft mit.",
+      "verdict": "supported",
+      "reason": "Polybius 3.116"
+    },
+    {
+      "beat": "reiter-wahl",
+      "n": 3,
+      "text": "Jagst du ihnen nach?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "reiter-ruecken",
+      "n": 1,
+      "text": "Hasdrubal lässt sie laufen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.116"
+    },
+    {
+      "beat": "reiter-ruecken",
+      "n": 2,
+      "text": "Um die kümmern sich die Numidier.",
+      "verdict": "supported",
+      "reason": "Polybius 3.116, Livy 22.48 [5]"
+    },
+    {
+      "beat": "reiter-ruecken",
+      "n": 3,
+      "text": "Er wendet, und dann reitet er den Legionen in den Rücken.",
+      "verdict": "supported",
+      "reason": "Polybius 3.116"
+    },
+    {
+      "beat": "reiter-ruecken",
+      "n": 4,
+      "text": "An vielen Stellen, immer wieder.",
+      "verdict": "supported",
+      "reason": "Polybius 3.116"
+    },
+    {
+      "beat": "reiter-ring",
+      "n": 1,
+      "text": "Vorn kommen die Kelten und die Spanier zurück.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 211"
+    },
+    {
+      "beat": "reiter-ring",
+      "n": 2,
+      "text": "An den Seiten stehen die Libyer.",
+      "verdict": "supported",
+      "reason": "Polybius 3.115"
+    },
+    {
+      "beat": "reiter-ring",
+      "n": 3,
+      "text": "Hinten sind die Reiter.",
+      "verdict": "supported",
+      "reason": "Polybius 3.116"
+    },
+    {
+      "beat": "reiter-ring",
+      "n": 4,
+      "text": "Das kleinere Heer hat das größere eingekreist.",
+      "verdict": "supported",
+      "reason": "Polybius 3.113 [5], 3.114-116"
+    },
+    {
+      "beat": "ring-aussen",
+      "n": 1,
+      "text": "Noch wehren sie sich.",
+      "verdict": "supported",
+      "reason": "Polybius 3.116, Goldsworthy p. 212"
+    },
+    {
+      "beat": "ring-aussen",
+      "n": 2,
+      "text": "Aber außen fallen sie, immer mehr, und der Ring wird immer kleiner.",
+      "verdict": "supported",
+      "reason": "Polybius 3.116"
+    },
+    {
+      "beat": "ring-aussen",
+      "n": 3,
+      "text": "Stunden muss das gedauert haben, meint Goldsworthy.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 212"
+    },
+    {
+      "beat": "stein-lentulus",
+      "n": 1,
+      "text": "Livius erzählt, wie ein Offizier namens Lentulus vorbeireitet.",
+      "verdict": "supported",
+      "reason": "Livy 22.49 [6]"
+    },
+    {
+      "beat": "stein-lentulus",
+      "n": 2,
+      "text": "Auf einem Stein sitzt ein Mann, ganz voll Blut.",
+      "verdict": "supported",
+      "reason": "Livy 22.49 [6]"
+    },
+    {
+      "beat": "stein-lentulus",
+      "n": 3,
+      "text": "Es ist Paullus.",
+      "verdict": "supported",
+      "reason": "Livy 22.49 [6]-[7]"
+    },
+    {
+      "beat": "stein-lentulus",
+      "n": 4,
+      "text": "Nimm mein Pferd, sagt Lentulus.",
+      "verdict": "supported",
+      "reason": "Livy 22.49 [7]"
+    },
+    {
+      "beat": "stein-lentulus",
+      "n": 5,
+      "text": "Solange du noch Kraft hast.",
+      "verdict": "supported",
+      "reason": "Livy 22.49 [7]"
+    },
+    {
+      "beat": "stein-antwort",
+      "n": 1,
+      "text": "Paullus will es nicht.",
+      "verdict": "supported",
+      "reason": "Livy 22.49 [9],[11]"
+    },
+    {
+      "beat": "stein-antwort",
+      "n": 2,
+      "text": "Reite nach Rom, sagt er.",
+      "verdict": "supported",
+      "reason": "Livy 22.49 [10]"
+    },
+    {
+      "beat": "stein-antwort",
+      "n": 3,
+      "text": "Sie sollen die Stadt befestigen, bevor der Sieger kommt.",
+      "verdict": "supported",
+      "reason": "Livy 22.49 [10]"
+    },
+    {
+      "beat": "stein-antwort",
+      "n": 4,
+      "text": "Und sag Quintus Fabius, dass ich seinen Rat nicht vergessen habe.",
+      "verdict": "supported",
+      "reason": "Livy 22.49 [10], 22.39"
+    },
+    {
+      "beat": "stein-antwort",
+      "n": 5,
+      "text": "Auch jetzt nicht, wo ich sterbe.",
+      "verdict": "supported",
+      "reason": "Livy 22.49 [10]"
+    },
+    {
+      "beat": "stein-ende",
+      "n": 1,
+      "text": "Erst kommen Fliehende vorbei, dann kommen die Feinde.",
+      "verdict": "supported",
+      "reason": "Livy 22.49 [12]"
+    },
+    {
+      "beat": "stein-ende",
+      "n": 2,
+      "text": "Sie töten ihn, und sie wissen nicht, wer er ist.",
+      "verdict": "supported",
+      "reason": "Livy 22.49 [12]"
+    },
+    {
+      "beat": "stein-ende",
+      "n": 3,
+      "text": "Das Pferd reißt Lentulus mit sich fort.",
+      "verdict": "supported",
+      "reason": "Livy 22.49 [12]"
+    },
+    {
+      "beat": "stein-ende",
+      "n": 4,
+      "text": "Bei Polybius gibt es keinen Stein.",
+      "verdict": "supported",
+      "reason": "Polybius 3.116"
+    },
+    {
+      "beat": "stein-ende",
+      "n": 5,
+      "text": "Da fällt Paullus mitten im Kampf.",
+      "verdict": "supported",
+      "reason": "Polybius 3.116"
+    },
+    {
+      "beat": "tote-lager",
+      "n": 1,
+      "text": "Zehntausend Römer waren in der Schlacht gar nicht dabei.",
+      "verdict": "supported",
+      "reason": "Polybius 3.117"
+    },
+    {
+      "beat": "tote-lager",
+      "n": 2,
+      "text": "Paullus hat sie im Lager gelassen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.117"
+    },
+    {
+      "beat": "tote-lager",
+      "n": 3,
+      "text": "Von dort sollten sie Hannibals Lager stürmen, solange draußen gekämpft wird.",
+      "verdict": "supported",
+      "reason": "Polybius 3.117"
+    },
+    {
+      "beat": "tote-lager",
+      "n": 4,
+      "text": "Sie haben es versucht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.117"
+    },
+    {
+      "beat": "tote-lager",
+      "n": 5,
+      "text": "Aber dann kam Hannibal selbst.",
+      "verdict": "supported",
+      "reason": "Polybius 3.117"
+    },
+    {
+      "beat": "tote-lager",
+      "n": 6,
+      "text": "Zweitausend sind gefallen, die anderen sind seine Gefangenen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.117"
+    },
+    {
+      "beat": "tote-minucius",
+      "n": 1,
+      "text": "Unter den Toten ist auch Minucius, der Fabius einmal Vater genannt hat.",
+      "verdict": "supported",
+      "reason": "Livy 22.49 [16], 22.30 [2]"
+    },
+    {
+      "beat": "tote-minucius",
+      "n": 2,
+      "text": "Und achtzig Männer, die im Senat saßen oder Anspruch auf einen Platz hatten.",
+      "verdict": "supported",
+      "reason": "Livy 22.49 [17]"
+    },
+    {
+      "beat": "tote-minucius",
+      "n": 3,
+      "text": "Sie hatten sich freiwillig gemeldet.",
+      "verdict": "supported",
+      "reason": "Livy 22.49 [17]"
+    },
+    {
+      "beat": "tote-zahl",
+      "n": 1,
+      "text": "Wie viele Römer sind gestorben?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "tote-zahl",
+      "n": 2,
+      "text": "Siebzigtausend, sagt Polybius.",
+      "verdict": "supported",
+      "reason": "Polybius 3.117"
+    },
+    {
+      "beat": "tote-zahl",
+      "n": 3,
+      "text": "Gut achtundvierzigtausend, sagt Livius.",
+      "verdict": "supported",
+      "reason": "Livy 22.49 [15]"
+    },
+    {
+      "beat": "tote-zahl",
+      "n": 4,
+      "text": "Goldsworthy glaubt eher Livius.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 213"
+    },
+    {
+      "beat": "tote-zahl",
+      "n": 5,
+      "text": "Denn bei Polybius verliert Rom mehr Männer, als sein Heer überhaupt hatte.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 213"
+    },
+    {
+      "beat": "tote-kelten",
+      "n": 1,
+      "text": "Auch Hannibal hat Männer verloren, fast sechstausend, sagt Polybius.",
+      "verdict": "supported",
+      "reason": "Polybius 3.117 [6]"
+    },
+    {
+      "beat": "tote-kelten",
+      "n": 2,
+      "text": "Viertausend davon sind Kelten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.117 [6]"
+    },
+    {
+      "beat": "tote-kelten",
+      "n": 3,
+      "text": "So wie du.",
+      "verdict": "supported",
+      "reason": "address to the viewer"
+    },
+    {
+      "beat": "nacht-lager",
+      "n": 1,
+      "text": "Es ist Nacht.",
+      "verdict": "supported",
+      "reason": "Livy 22.50 [4],[8]"
+    },
+    {
+      "beat": "nacht-lager",
+      "n": 2,
+      "text": "Im kleinen Lager sitzen siebentausend Römer, die entkommen sind.",
+      "verdict": "supported",
+      "reason": "Livy 22.49 [13]"
+    },
+    {
+      "beat": "nacht-lager",
+      "n": 3,
+      "text": "Draußen lärmt der Feind.",
+      "verdict": "supported",
+      "reason": "Livy 22.50 [8]"
+    },
+    {
+      "beat": "nacht-lager",
+      "n": 4,
+      "text": "Da redet ein Offizier, Sempronius Tuditanus.",
+      "verdict": "supported",
+      "reason": "Livy 22.50 [6]"
+    },
+    {
+      "beat": "nacht-lager",
+      "n": 5,
+      "text": "Wollt ihr euch lieber fangen lassen?",
+      "verdict": "supported",
+      "reason": "Livy 22.50 [6]"
+    },
+    {
+      "beat": "nacht-lager",
+      "n": 6,
+      "text": "Wollt ihr hören, wie sie den Preis für euren Kopf ausrechnen?",
+      "verdict": "supported",
+      "reason": "Livy 22.50 [6]"
+    },
+    {
+      "beat": "nacht-keil",
+      "n": 1,
+      "text": "Er zieht sein Schwert.",
+      "verdict": "supported",
+      "reason": "Livy 22.50 [10]"
+    },
+    {
+      "beat": "nacht-keil",
+      "n": 2,
+      "text": "Sechshundert Mann gehen mit ihm.",
+      "verdict": "supported",
+      "reason": "Livy 22.50 [11]"
+    },
+    {
+      "beat": "nacht-keil",
+      "n": 3,
+      "text": "Dicht beieinander, wie ein Keil, brechen sie mitten durch die Feinde.",
+      "verdict": "supported",
+      "reason": "Livy 22.50 [9]-[10]"
+    },
+    {
+      "beat": "nacht-keil",
+      "n": 4,
+      "text": "Von rechts fliegen Speere, also nehmen sie die Schilde auf die rechte Seite.",
+      "verdict": "supported",
+      "reason": "Livy 22.50 [11]"
+    },
+    {
+      "beat": "nacht-keil",
+      "n": 5,
+      "text": "Und sie kommen durch.",
+      "verdict": "supported",
+      "reason": "Livy 22.50 [11]"
+    },
+    {
+      "beat": "ende-siebzig",
+      "n": 1,
+      "text": "Und Varro?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "ende-siebzig",
+      "n": 2,
+      "text": "Der reitet nach Venusia.",
+      "verdict": "supported",
+      "reason": "Livy 22.49 [14], Polybius 3.117"
+    },
+    {
+      "beat": "ende-siebzig",
+      "n": 3,
+      "text": "Heute Morgen hat er mehr als achtzigtausend Mann befehligt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.113 [1],[5]"
+    },
+    {
+      "beat": "ende-siebzig",
+      "n": 4,
+      "text": "Jetzt sind siebzig Reiter bei ihm, sagt Polybius.",
+      "verdict": "supported",
+      "reason": "Polybius 3.117"
+    },
+    {
+      "beat": "ende-siebzig",
+      "n": 5,
+      "text": "Livius sagt, fünfzig.",
+      "verdict": "supported",
+      "reason": "Livy 22.49 [14], 22.50 [3]"
+    },
+    {
+      "beat": "ende-rom",
+      "n": 1,
+      "text": "Es ist Hannibals größter Sieg.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 197"
+    },
+    {
+      "beat": "ende-rom",
+      "n": 2,
+      "text": "Reite nach Rom, hat Paullus gesagt.",
+      "verdict": "supported",
+      "reason": "Livy 22.49 [10]"
+    },
+    {
+      "beat": "ende-rom",
+      "n": 3,
+      "text": "Sie sollen die Stadt befestigen, bevor der Sieger kommt.",
+      "verdict": "supported",
+      "reason": "Livy 22.49 [10]"
+    },
+    {
+      "beat": "ende-rom",
+      "n": 4,
+      "text": "Kommt er?",
+      "verdict": "supported",
+      "reason": "question"
+    }
+  ]
+}

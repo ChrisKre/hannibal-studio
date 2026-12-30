@@ -1,0 +1,440 @@
+{
+  "title": "Cannae: erste Fassung",
+  "language": "de",
+  "beats": [
+    {
+      "id": "beule-du",
+      "text": "Du bist Kelte, und du stehst ganz vorn. Hinter dir stehen nur wenige Männer. Vor dir steht das größte Heer, das Rom je aufgestellt hat.",
+      "see": "Close on bare shoulders, a long sword, a painted shield; the camera looks past him to a red wall that fills the plain",
+      "facts": [
+        "crescent-line",
+        "goldsworthy-cannae-2-august",
+        "maniples-deeper-than-usual"
+      ]
+    },
+    {
+      "id": "beule-bogen",
+      "text": "Links und rechts von dir bleiben die anderen ein Stück zurück. Hannibals Reihe wölbt sich nach vorn, den Römern entgegen. Und du stehst da, wo sie sich am weitesten wölbt.",
+      "see": "The camera rises; the line turns out to be a bow, thin, bulging towards the enemy; he is a dot at its tip",
+      "facts": [
+        "crescent-line"
+      ]
+    },
+    {
+      "id": "beule-frage",
+      "text": "Hannibal will das so. Warum schickt er ausgerechnet eine dünne Reihe voraus?",
+      "see": "Still from above: thin bow, thick block; Hannibal's banner stands in the bow, not behind it",
+      "facts": [
+        "crescent-line",
+        "polybius-hanno-on-the-right"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge zehn: Cannae.",
+      "see": "The title over the plain and the river",
+      "facts": [
+        "goldsworthy-cannae-2-august"
+      ]
+    },
+    {
+      "id": "morgen-fahne",
+      "text": "Es ist früh am Morgen, der zweite August. Gestern hat Paullus das Heer noch im Lager gehalten. Aber heute befiehlt Varro. Und vor seinem Zelt hängt eine rote Fahne. Sie bedeutet Schlacht.",
+      "see": "Grey light, a tent, a square red cloth is hoisted; faces turn to it, one after the other",
+      "facts": [
+        "goldsworthy-red-vexillum",
+        "alternate-days-command",
+        "hannibal-offers-battle-216"
+      ]
+    },
+    {
+      "id": "morgen-paullus",
+      "text": "Hat er Paullus gefragt? Nein, erzählt Livius. Der Historiker Adrian Goldsworthy glaubt ihm das nicht. Paullus geht jedenfalls mit.",
+      "see": "Two tents, a path between them; Paullus steps out in armour and looks at the flag; then he mounts",
+      "facts": [
+        "livy-varro-without-consulting",
+        "goldsworthy-paullus-agreed"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "morgen-fluss",
+      "text": "Die Sonne geht auf, und das Heer zieht über den Fluss. Drüben kommen die Männer aus dem kleinen Lager dazu. Am Ende stehen da rund achtzigtausend Mann zu Fuß und über sechstausend Reiter.",
+      "see": "Thousands of legs in shallow water, sun on wet shields; from above two streams flow into one long line",
+      "facts": [
+        "romans-cross-and-form-one-line",
+        "roman-army-at-cannae"
+      ]
+    },
+    {
+      "id": "plan-tief",
+      "text": "Varro stellt sie anders auf als sonst. Enger zusammen, und viel tiefer. Reihe hinter Reihe hinter Reihe. Wie einen Rammbock.",
+      "see": "The loose Roman chequerboard slides together, the gaps close, the line becomes a block",
+      "facts": [
+        "maniples-deeper-than-usual",
+        "goldsworthy-why-so-deep"
+      ]
+    },
+    {
+      "id": "plan-trebia",
+      "text": "Dumm ist das nicht. An der Trebia haben sich zehntausend Römer mitten durch Hannibals Reihe geschlagen. Diesmal soll es die ganze Mitte tun. So versteht Goldsworthy den Plan.",
+      "see": "The river in the rain for a moment, ten thousand men come out behind Hannibal's line; then the same arrow, many times thicker, on the dry plain",
+      "facts": [
+        "goldsworthy-roman-plan",
+        "trebia-wings-break"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "plan-reiter",
+      "text": "Die Reiter müssen nur so lange aushalten, bis die Mitte gewonnen hat. Rechts am Fluss steht Paullus mit den römischen Reitern. Links steht Varro mit denen der Verbündeten.",
+      "see": "Two thin red squares left and right of the block, a consul's banner on each",
+      "facts": [
+        "goldsworthy-roman-plan",
+        "roman-wings-at-cannae",
+        "roman-commanders-at-cannae"
+      ]
+    },
+    {
+      "id": "plan-haken",
+      "text": "Nur einen Haken hat die Sache. Wer so eng steht, kann sich kaum noch in eine andere Richtung drehen. Aber wozu auch? Der Feind steht ja vorn.",
+      "see": "A man in the middle of the block, shield against back, back against shield; he sees nothing but helmets",
+      "facts": [
+        "goldsworthy-why-so-deep",
+        "hannibal-crosses-at-two-places"
+      ]
+    },
+    {
+      "id": "hannibal-kommt",
+      "text": "Hannibal nimmt die Schlacht an. An zwei Stellen führt er sein Heer über den Fluss. Er hat rund vierzigtausend Mann zu Fuß. Halb so viele. Aber er hat zehntausend Reiter.",
+      "see": "Two dark columns through the water; then the counts: small block against big block, and beside it a cloud of horses larger than the red one",
+      "facts": [
+        "hannibal-crosses-at-two-places",
+        "punic-army-at-cannae",
+        "roman-army-at-cannae"
+      ]
+    },
+    {
+      "id": "hannibal-bunt",
+      "text": "In die Mitte stellt er Kelten und Spanier, immer abwechselnd. Die Kelten mit nacktem Oberkörper und langen Schwertern. Die Spanier in weißem Leinen mit Purpurrand, mit kurzen Klingen zum Stechen. Ein seltsamer Anblick, sagt Polybius. Und ein furchterregender.",
+      "see": "Along the line from left to right: skin, white, skin, white; swords long and short",
+      "facts": [
+        "punic-line-at-cannae",
+        "cannae-dress-of-celts-and-iberians",
+        "cannae-swords-and-shields"
+      ]
+    },
+    {
+      "id": "hannibal-libyer",
+      "text": "Auf beiden Seiten davon stehen die Libyer. Auf den ersten Blick könnten es Römer sein, denn sie tragen erbeutete römische Waffen. Das meiste kommt vom Trasimenischen See, sagt Livius.",
+      "see": "Helmets, mail, red shields, a dent in one; the camera goes up to the face under the helmet: a Libyan; for one breath, mist over a lake",
+      "facts": [
+        "libyans-in-roman-arms",
+        "punic-line-at-cannae"
+      ]
+    },
+    {
+      "id": "hannibal-reserve",
+      "text": "Dann führt Hannibal die Mitte nach vorn, bis die Reihe sich wölbt. Er selbst bleibt dort, zusammen mit seinem Bruder Mago.",
+      "see": "The line bends forward from the middle, step by step; the wings stay; Hannibal and Mago ride behind the thin rows",
+      "facts": [
+        "crescent-line",
+        "polybius-hanno-on-the-right"
+      ]
+    },
+    {
+      "id": "hannibal-risiko",
+      "text": "Das ist gefährlich. Zerbricht die Mitte zu früh, dann kann der ganze Plan scheitern, meint Goldsworthy.",
+      "see": "The bow and the block, very quiet; a pebble rolls between them",
+      "facts": [
+        "goldsworthy-plan-could-fail"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "staub-wind",
+      "text": "Stundenlang marschieren sie auf. Dann stehen sich mehr als hundertzwanzigtausend Menschen gegenüber, auf ein paar Kilometern Ebene. Ein Wind kommt auf. Den Römern treibt er den Staub ins Gesicht, erzählt Livius.",
+      "see": "Two walls of men, the heat trembles between them; the dust lifts and moves towards the red side; hands go up before eyes",
+      "facts": [
+        "goldsworthy-crowded-field",
+        "livy-volturnus-dust"
+      ]
+    },
+    {
+      "id": "staub-stein",
+      "text": "Zuerst kämpfen die Leichtbewaffneten, und keiner kommt voran. Aber ein Schuss aus einer Schleuder trifft einen Mann am Flügel. Es ist Paullus. Er ist schwer verletzt, und er bleibt.",
+      "see": "Slings whirl, stones rise like birds; one strikes; a consul's cloak sways in the saddle; hands reach up, he pushes them away",
+      "facts": [
+        "cannae-cavalry-fight-on-foot",
+        "aemilius-fights-in-the-centre"
+      ]
+    },
+    {
+      "id": "fluss-kampf",
+      "text": "Dann reitet Hasdrubal los, mit den keltischen und den spanischen Reitern, am Fluss entlang. Auf der einen Seite ist Wasser, auf der anderen steht das Fußvolk. Ausweichen kann hier keiner. Die Pferde stehen Kopf an Kopf und kommen nicht weiter. Also packen die Männer einander und kämpfen zu Fuß weiter.",
+      "see": "A narrow strip between river and shields fills up with horses until nothing moves; then men slide down, wrestle, vanish between legs",
+      "facts": [
+        "cannae-cavalry-fight-on-foot",
+        "punic-line-at-cannae",
+        "polybius-hanno-on-the-right"
+      ]
+    },
+    {
+      "id": "fluss-ende",
+      "text": "Lange dauert es nicht. Die meisten römischen Reiter sterben hier. Die anderen werden am Ufer entlang gejagt. Der rechte Flügel ist weg.",
+      "see": "The red square on the right crumbles along the river and is gone; empty ground beside the big block",
+      "facts": [
+        "cannae-cavalry-fight-on-foot"
+      ]
+    },
+    {
+      "id": "fluss-paullus",
+      "text": "Paullus lebt noch. Er sieht, dass sich die Schlacht in der Mitte entscheidet, bei den Legionen. Also reitet er dorthin.",
+      "see": "A single rider with a bloody face turns his horse away from the river, towards the roar",
+      "facts": [
+        "aemilius-fights-in-the-centre"
+      ]
+    },
+    {
+      "id": "mitte-prall",
+      "text": "Und jetzt sind sie bei dir. Acht Legionen, und du stehst am weitesten vorn. Du bist der Erste, den sie treffen.",
+      "see": "Back to the Celt from the opening; the red wall comes nearer, shields up; the first blow falls on his shield",
+      "facts": [
+        "polybius-centre-yields-soon",
+        "eight-legions"
+      ]
+    },
+    {
+      "id": "mitte-halten",
+      "text": "Ihr haltet. Nicht lange, sagt Polybius. Doch, lange, sagt Livius: Immer wieder müssen die Römer anrennen.",
+      "see": "The two lines crash, part a few steps, crash again; Hannibal behind the line, shouting; across from him Paullus does the same",
+      "facts": [
+        "polybius-centre-yields-soon",
+        "livy-romans-push-long",
+        "aemilius-fights-in-the-centre"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "mitte-zurueck",
+      "text": "Dann macht ihr einen Schritt zurück. Und noch einen. Aus der Wölbung wird eine gerade Reihe. Dann biegt sie sich nach innen.",
+      "see": "From above: the bow flattens, becomes a line, becomes a bowl; the block flows into it",
+      "facts": [
+        "livy-romans-push-long",
+        "cannae-encirclement",
+        "polybius-centre-yields-soon"
+      ]
+    },
+    {
+      "id": "mitte-varro",
+      "text": "Drüben auf dem anderen Flügel kann Varro zufrieden sein. Vor ihm schwärmen nur Numidier herum. Und sein Fußvolk bricht durch! Genau so hat er es geplant.",
+      "see": "Varro on his horse, a hand over his eyes against the dust; in the distance the red block moves forward, and forward",
+      "facts": [
+        "goldsworthy-varro-sees-success",
+        "numidians-keep-allied-horse-busy",
+        "goldsworthy-roman-plan"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "mitte-riss",
+      "text": "Deine Reihe reißt. Ihr lauft, und sie laufen euch nach. Von den Seiten drängen immer mehr Römer in die Mitte, dorthin, wo der Feind flieht. Es ist wie an der Trebia. Gleich sind sie durch.",
+      "see": "Backs, running feet; the block narrows into a wedge and pours through the hole; dust closes behind it",
+      "facts": [
+        "polybius-centre-yields-soon",
+        "cannae-encirclement",
+        "livy-romans-push-long",
+        "goldsworthy-roman-plan"
+      ]
+    },
+    {
+      "id": "falle-stille",
+      "text": "Und rechts und links von ihnen stehen die Libyer. Die haben noch gar nicht gekämpft.",
+      "see": "The noise drops away; left and right of the running Romans two dark, orderly blocks, quite still",
+      "facts": [
+        "cannae-encirclement",
+        "crescent-line",
+        "livy-romans-push-long"
+      ]
+    },
+    {
+      "id": "falle-drehen",
+      "text": "Jetzt drehen sie sich. Die einen nach links, die anderen nach rechts. Nach innen. Zu den Römern.",
+      "see": "Two blocks turn like doors; spear points come down in one movement",
+      "facts": [
+        "cannae-encirclement",
+        "polybius-centre-yields-soon"
+      ]
+    },
+    {
+      "id": "falle-schilde",
+      "text": "Von beiden Seiten kommen Männer mit römischen Waffen auf die Römer zu. Vielleicht halten manche sie im ersten Augenblick für ihre eigenen Leute, meint Goldsworthy.",
+      "see": "A tired legionary sees a red shield come out of the dust and lowers his sword; then he sees the face",
+      "facts": [
+        "goldsworthy-africans-in-the-crush",
+        "libyans-in-roman-arms"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "falle-eng",
+      "text": "Dann schlagen sie zu. Der Rammbock müsste sich drehen, und das kann er nicht. Die Römer kämpfen weiter, aber nur noch einzeln und in kleinen Gruppen. Eine Reihe gibt es nicht mehr.",
+      "see": "The block is squeezed from both sides; the man from before, in the middle, shield against back; now he tries to turn round",
+      "facts": [
+        "cannae-encirclement",
+        "goldsworthy-why-so-deep",
+        "goldsworthy-africans-in-the-crush"
+      ]
+    },
+    {
+      "id": "reiter-ritt",
+      "text": "Und Hasdrubal? Der ist mit seinen Reitern hinter dem römischen Heer vorbeigezogen, zum anderen Flügel, zu Varro. Dessen Reiter sehen ihn kommen und fliehen. Varro auch.",
+      "see": "A long curve of riders behind the red block; Varro's square sees them, wavers, bursts apart",
+      "facts": [
+        "hasdrubal-turns-on-the-rear",
+        "polybius-atilius-killed",
+        "goldsworthy-hours-of-killing"
+      ]
+    },
+    {
+      "id": "reiter-wahl",
+      "text": "Jetzt bist du Hasdrubal. Vor dir läuft ein ganzer Flügel davon, und der Konsul läuft mit. Jagst du ihnen nach?",
+      "see": "Hasdrubal reins in; to one side the fleeing consul, to the other the backs of the legions",
+      "facts": [
+        "hasdrubal-turns-on-the-rear",
+        "polybius-atilius-killed"
+      ]
+    },
+    {
+      "id": "reiter-ruecken",
+      "text": "Hasdrubal lässt sie laufen. Um die kümmern sich die Numidier. Er wendet, und dann reitet er den Legionen in den Rücken. An vielen Stellen, immer wieder.",
+      "see": "The mass of riders swings round as one; squadron after squadron runs into the rear of the block",
+      "facts": [
+        "hasdrubal-turns-on-the-rear"
+      ]
+    },
+    {
+      "id": "reiter-ring",
+      "text": "Vorn kommen die Kelten und die Spanier zurück. An den Seiten stehen die Libyer. Hinten sind die Reiter. Das kleinere Heer hat das größere eingekreist.",
+      "see": "From above the ring closes, thin and complete; inside it a red mass, twice as many",
+      "facts": [
+        "goldsworthy-africans-in-the-crush",
+        "cannae-encirclement",
+        "hasdrubal-turns-on-the-rear",
+        "roman-army-at-cannae",
+        "punic-army-at-cannae"
+      ]
+    },
+    {
+      "id": "ring-aussen",
+      "text": "Noch wehren sie sich. Aber außen fallen sie, immer mehr, und der Ring wird immer kleiner. Stunden muss das gedauert haben, meint Goldsworthy.",
+      "see": "No blows are shown; only the ring from above, a little smaller each time; the shadows of the hills grow longer",
+      "facts": [
+        "romans-circle-shrinks",
+        "goldsworthy-hours-of-killing"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "stein-lentulus",
+      "text": "Livius erzählt, wie ein Offizier namens Lentulus vorbeireitet. Auf einem Stein sitzt ein Mann, ganz voll Blut. Es ist Paullus. Nimm mein Pferd, sagt Lentulus. Solange du noch Kraft hast.",
+      "see": "Sudden quiet; a stone, a man on it, a red cloak black with blood; a rider pulls up and holds out the reins",
+      "facts": [
+        "lentulus-offers-his-horse"
+      ]
+    },
+    {
+      "id": "stein-antwort",
+      "text": "Paullus will es nicht. Reite nach Rom, sagt er. Sie sollen die Stadt befestigen, bevor der Sieger kommt. Und sag Quintus Fabius, dass ich seinen Rat nicht vergessen habe. Auch jetzt nicht, wo ich sterbe.",
+      "see": "Close on Paullus; for a moment the garden wall of the last episode, two men side by side, evening light",
+      "facts": [
+        "lentulus-offers-his-horse",
+        "livy-fabius-advises-paullus"
+      ]
+    },
+    {
+      "id": "stein-ende",
+      "text": "Erst kommen Fliehende vorbei, dann kommen die Feinde. Sie töten ihn, und sie wissen nicht, wer er ist. Das Pferd reißt Lentulus mit sich fort. Bei Polybius gibt es keinen Stein. Da fällt Paullus mitten im Kampf.",
+      "see": "Riders sweep over the picture; when the dust thins, the stone is empty; Lentulus far off, looking back",
+      "facts": [
+        "lentulus-offers-his-horse",
+        "aemilius-falls"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "tote-lager",
+      "text": "Zehntausend Römer waren in der Schlacht gar nicht dabei. Paullus hat sie im Lager gelassen. Von dort sollten sie Hannibals Lager stürmen, solange draußen gekämpft wird. Sie haben es versucht. Aber dann kam Hannibal selbst. Zweitausend sind gefallen, die anderen sind seine Gefangenen.",
+      "see": "Evening; a rampart, broken stakes; a long row of men without shields walks past Hannibal's horse",
+      "facts": [
+        "aemilius-leaves-ten-thousand",
+        "roman-camp-assault-fails"
+      ]
+    },
+    {
+      "id": "tote-minucius",
+      "text": "Unter den Toten ist auch Minucius, der Fabius einmal Vater genannt hat. Und achtzig Männer, die im Senat saßen oder Anspruch auf einen Platz hatten. Sie hatten sich freiwillig gemeldet.",
+      "see": "A helmet with a plume in the grass; then rings on hands, one after the other",
+      "facts": [
+        "livy-officers-killed-and-captured",
+        "livy-minucius-hails-father"
+      ]
+    },
+    {
+      "id": "tote-zahl",
+      "text": "Wie viele Römer sind gestorben? Siebzigtausend, sagt Polybius. Gut achtundvierzigtausend, sagt Livius. Goldsworthy glaubt eher Livius. Denn bei Polybius verliert Rom mehr Männer, als sein Heer überhaupt hatte.",
+      "see": "The plain in the last light, seen from very high; two numbers, and no picture of the dead",
+      "facts": [
+        "cannae-dead-polybius",
+        "cannae-dead-livy",
+        "goldsworthy-livy-dead-more-plausible"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "tote-kelten",
+      "text": "Auch Hannibal hat Männer verloren, fast sechstausend, sagt Polybius. Viertausend davon sind Kelten. So wie du.",
+      "see": "The place where the bow stood at the beginning; a long sword in the trampled grass, nobody beside it",
+      "facts": [
+        "punic-losses-at-cannae"
+      ]
+    },
+    {
+      "id": "nacht-lager",
+      "text": "Es ist Nacht. Im kleinen Lager sitzen siebentausend Römer, die entkommen sind. Draußen lärmt der Feind. Da redet ein Offizier, Sempronius Tuditanus. Wollt ihr euch lieber fangen lassen? Wollt ihr hören, wie sie den Preis für euren Kopf ausrechnen?",
+      "see": "Dark figures crowded behind a rampart; torches and shouting outside; one man stands up",
+      "facts": [
+        "livy-tuditanus-breaks-out",
+        "livy-fugitives-to-the-camps"
+      ]
+    },
+    {
+      "id": "nacht-keil",
+      "text": "Er zieht sein Schwert. Sechshundert Mann gehen mit ihm. Dicht beieinander, wie ein Keil, brechen sie mitten durch die Feinde. Von rechts fliegen Speere, also nehmen sie die Schilde auf die rechte Seite. Und sie kommen durch.",
+      "see": "The gate opens; a wedge of shields pushes into the torchlight; shields swing over to the right; then only darkness and running steps",
+      "facts": [
+        "livy-tuditanus-breaks-out"
+      ]
+    },
+    {
+      "id": "ende-siebzig",
+      "text": "Und Varro? Der reitet nach Venusia. Heute Morgen hat er mehr als achtzigtausend Mann befehligt. Jetzt sind siebzig Reiter bei ihm, sagt Polybius. Livius sagt, fünfzig.",
+      "see": "A small band on a long pale road; one man in front, his cloak grey with dust; the camera stays behind and lets them go",
+      "facts": [
+        "livy-varro-fifty-or-seventy",
+        "cannae-dead-polybius",
+        "roman-army-at-cannae"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "ende-rom",
+      "text": "Es ist Hannibals größter Sieg. Reite nach Rom, hat Paullus gesagt. Sie sollen die Stadt befestigen, bevor der Sieger kommt. Kommt er?",
+      "see": "The map: the plain, a road, far up the coast the city with its lamps; Lentulus' horse, one small dot, begins to move along the road",
+      "facts": [
+        "goldsworthy-cannae-2-august",
+        "lentulus-offers-his-horse"
+      ]
+    }
+  ]
+}
