@@ -1,0 +1,445 @@
+{
+  "episode": "neukarthago",
+  "version": 1,
+  "date": "2026-12-30",
+  "language": "de",
+  "covers": "Die ganze Folge 19 in zwölf Szenen. Entstanden zusammen mit dem ersten Skriptentwurf (neukarthago-a), weil der Owner am 29. Dezember gebeten hat, die Folgen der Reihe nach zu schreiben und sie danach gemeinsam zu verfeinern.",
+  "archetype": "trap",
+  "why": "Der Zuschauer steht von der ersten Minute an bei den Fünfhundert an der Lagune. Er weiß, dass der Sturm am Tor nur ablenkt, und der Kommandant weiß es nicht.",
+  "stakes": "Geld, Waffen und Geiseln von ganz Spanien, und ob der junge Feldherr wie sein Vater endet.",
+  "viewer_knows": [
+    {
+      "what": "An der Lagune warten fünfhundert Mann. Mago weiß es nicht.",
+      "facts": [
+        "new-carthage-lagoon-party"
+      ]
+    },
+    {
+      "what": "Den Plan hat Scipio von Fischern. Seine Soldaten glauben, er kommt vom Meeresgott.",
+      "facts": [
+        "polybius-fishermen-know-the-lagoon",
+        "polybius-poseidon-in-a-dream"
+      ]
+    }
+  ],
+  "arcs": [
+    "scipio-waechst",
+    "die-zweite-front"
+  ],
+  "blocks": [
+    {
+      "id": "die-lagune",
+      "place": "Am Rand der Lagune",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Am Tor wird schon gestürmt",
+          "facts": [
+            "new-carthage-second-assault"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Fünfhundert Mann mit Leitern warten",
+          "facts": [
+            "new-carthage-lagoon-party"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "new-carthage-lagoon-party"
+        ],
+        "how": "Der Anfang folgt Polybius. Bei der Ebbe wird auch Livius mit dem Wind erzählt; Appians Fassung kommt nicht vor."
+      },
+      "hook": {
+        "what": "Sie warten, dass das Wasser verschwindet",
+        "facts": [
+          "new-carthage-lagoon-party"
+        ]
+      }
+    },
+    {
+      "id": "der-winter",
+      "place": "Im Winterlager",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Nur Laelius kennt den Plan",
+          "facts": [
+            "polybius-only-laelius-knows"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "In der Stadt mit dem Geld und den Geiseln stehen nur tausend Mann",
+          "facts": [
+            "polybius-why-new-carthage"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Wer soll denn hier schon angreifen?",
+        "facts": [
+          "polybius-why-new-carthage"
+        ]
+      }
+    },
+    {
+      "id": "der-marsch",
+      "place": "An der Küste nach Süden",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ein Heer zieht los und weiß nicht, wohin",
+          "facts": [
+            "polybius-seven-days-to-new-carthage"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Heer und Flotte stehen auf einmal vor der Stadt",
+          "facts": [
+            "polybius-seven-days-to-new-carthage"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Fast rundherum ist Wasser",
+          "facts": [
+            "polybius-seven-days-to-new-carthage"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "polybius-seven-days-to-new-carthage",
+          "goldsworthy-seven-days-too-short"
+        ],
+        "how": "Eine eigene Stelle sagt, dass Polybius den Anfang des Marsches nicht nennt und dass sieben Tage vom Ebro sehr schnell wären."
+      },
+      "hook": {
+        "what": "Nur ein schmaler Streifen Land führt zu ihr hin",
+        "facts": [
+          "polybius-seven-days-to-new-carthage"
+        ]
+      }
+    },
+    {
+      "id": "der-traum",
+      "place": "Im Lager vor der Stadt",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Scipio verspricht eine Krone aus Gold",
+          "facts": [
+            "polybius-poseidon-in-a-dream"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er erzählt von einem Gott im Traum",
+          "facts": [
+            "polybius-poseidon-in-a-dream"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Wir kennen die Fischer",
+          "facts": [
+            "polybius-fishermen-know-the-lagoon"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "polybius-scipio-elected-with-his-brother"
+        ],
+        "how": "Der Traum mit der Mutter wird Polybius zugeschrieben."
+      },
+      "hook": {
+        "what": "Schon wieder ein Traum!",
+        "facts": [
+          "polybius-scipio-elected-with-his-brother"
+        ]
+      }
+    },
+    {
+      "id": "das-tor",
+      "place": "Vor dem Tor",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Zweitausend Männer aus der Stadt stürmen heraus",
+          "facts": [
+            "new-carthage-sortie"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Bei den Römern kommen immer neue Männer",
+          "facts": [
+            "new-carthage-sortie"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Sie fliehen alle durch ein einziges Tor",
+          "facts": [
+            "new-carthage-sortie"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "new-carthage-sortie"
+        ],
+        "how": "Erzählt wird Polybius. Appians Fassung mit zehntausend Mann und Maschinen kommt nicht vor."
+      },
+      "hook": {
+        "what": "Dort sterben mehr als im Kampf",
+        "facts": [
+          "new-carthage-sortie"
+        ]
+      }
+    },
+    {
+      "id": "die-leitern",
+      "place": "An der Mauer",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die Römer stellen Leitern auf",
+          "facts": [
+            "new-carthage-ladders-break"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Mauer ist zu hoch, und die Leitern brechen",
+          "facts": [
+            "livy-ladders-too-short"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Scipio lässt zum Rückzug blasen",
+          "facts": [
+            "new-carthage-second-assault"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Drinnen jubeln sie. Geschafft!",
+        "facts": [
+          "new-carthage-second-assault"
+        ]
+      }
+    },
+    {
+      "id": "der-kommandant",
+      "place": "Oben auf der Mauer",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die Römer kommen wieder, mit noch mehr Leitern",
+          "facts": [
+            "new-carthage-second-assault"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Mago holt seine Leute ans Tor",
+          "facts": [
+            "goldsworthy-attack-on-the-walls-as-a-lure"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Und genau das will Scipio",
+        "facts": [
+          "goldsworthy-attack-on-the-walls-as-a-lure"
+        ]
+      }
+    },
+    {
+      "id": "die-ebbe",
+      "place": "In der Lagune",
+      "chain": [
+        {
+          "link": "meanwhile",
+          "what": "Das Wasser läuft ab",
+          "facts": [
+            "new-carthage-lagoon-party"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Fünfhundert rennen durch den Sumpf",
+          "facts": [
+            "new-carthage-lagoon-party"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Am Tor glauben alle an den Gott",
+          "facts": [
+            "new-carthage-gate-hacked"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "new-carthage-lagoon-party",
+          "livy-lagoon-north-wind"
+        ],
+        "how": "Bei Livius hat auch der Wind geholfen, und ganz klären wird man es wohl nie: Das wird gesagt."
+      },
+      "hook": {
+        "what": "War es die Ebbe oder der Wind?",
+        "facts": [
+          "livy-lagoon-north-wind",
+          "goldsworthy-lagoon-never-settled"
+        ]
+      }
+    },
+    {
+      "id": "die-mauer",
+      "place": "Auf der leeren Mauer",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Oben steht keiner",
+          "facts": [
+            "new-carthage-lagoon-party"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Sie kommen dem Tor in den Rücken",
+          "facts": [
+            "livy-new-carthage-taken-from-behind"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Das Tor bricht",
+          "facts": [
+            "new-carthage-gate-hacked"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "new-carthage-lagoon-party"
+        ],
+        "how": "Erzählt wird Polybius; dass Livius es mit dem Wind erzählt, sagt die Szene davor."
+      },
+      "hook": {
+        "what": "Dann bricht es",
+        "facts": [
+          "new-carthage-gate-hacked"
+        ]
+      }
+    },
+    {
+      "id": "der-befehl",
+      "place": "In den Straßen der Stadt",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Scipio lässt alles töten",
+          "facts": [
+            "new-carthage-stormed"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Als die Burg fällt, kommt das Signal",
+          "facts": [
+            "new-carthage-stormed"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Selbst für die Antike war das grausam",
+        "facts": [
+          "goldsworthy-sack-brutal-even-then"
+        ]
+      }
+    },
+    {
+      "id": "die-geiseln",
+      "place": "Auf dem Platz am nächsten Tag",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Zwei Männer streiten um eine Krone",
+          "facts": [
+            "livy-quarrel-over-the-wall-crown"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Vor Scipio stehen auch Kinder",
+          "facts": [
+            "polybius-hostages-get-gifts"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er schickt sie mit Geschenken nach Hause",
+          "facts": [
+            "polybius-hostages-get-gifts"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Ein Spanier kommt mit tausendvierhundert Reitern zurück",
+          "facts": [
+            "livy-allucius-gets-his-bride"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "polybius-girl-given-to-her-father",
+          "livy-allucius-gets-his-bride"
+        ],
+        "how": "Beide Fassungen werden mit Namen erzählt, erst Polybius, dann Livius."
+      },
+      "hook": {
+        "what": "War es nun der Gott, oder war es Scipio?",
+        "facts": [
+          "polybius-scipio-writes-to-philip"
+        ]
+      }
+    },
+    {
+      "id": "die-nachricht",
+      "place": "In Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Laelius bringt die gute Nachricht nach Rom",
+          "facts": [
+            "new-carthage-stormed"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Zwölf Städte geben Rom keine Männer und kein Geld mehr",
+          "facts": [
+            "livy-twelve-colonies-refuse"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Cliffhanger: Wenn das alle machen, dann ist Rom am Ende",
+        "facts": [
+          "livy-twelve-colonies-refuse"
+        ]
+      }
+    }
+  ]
+}
