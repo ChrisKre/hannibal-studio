@@ -1,8 +1,8 @@
 # Decisions that hold
 
-What the owner has settled and what is true today, by subject. **Binding.** Each date opens the [full log](decisions/2026-12.md), with the reason, what was not chosen and the owner's words; decisions that were replaced stand only there. To reopen one, bring a new reason to the owner. What is still open is in [plan.md](plan.md#waiting-for-the-owner).
+What the owner has settled and what is true today, by subject. **Binding.** Each date opens the full decision, with the reason, what was not chosen and the owner's words; decisions that were replaced stand only there, in [the folder](decisions/2026-12.md). To reopen one, bring a new reason to the owner. What is still open is in [plan.md](plan.md#waiting-for-the-owner).
 
-**Writing down a new decision:** a section at the top of the log, and here one line, in place of the line it replaces.
+**Writing down a new decision:** a file of its own, `docs/decisions/YYYY-MM-DD-NAME.md`, [like this one](decisions/2026-12-30-one-file-per-decision.md), and here one line, in place of the line it replaces, that ends with the date as a direct link to that file. The log of December is closed.
 
 ## The channel
 
@@ -79,7 +79,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - The map shows roads, towns, ports, ships and a mine when the story needs them. What no fact backs is marked as invented. [26 Dec][26c]
 - The story lights the map: a spotlight, fog, and battle scars that stay. [26 Dec][26c]
 - **The camera stands still on this map:** two or three fixed views an episode, and a dive only before a battle map. [29 Dec][29c]
-- **What happens between armies in the land plays on this map,** not on a separate, closer one; close stages are for the places where men meet. [29 Dec][29m]
+- **What happens between armies in the land plays on this map,** not on a separate, closer one; close stages are for the places where men meet. [29 Dec][29wide]
 - **37 tools tell the story on this map,** a first set to be refined. Each sentence brings at most one new sign, which leaves with it; never more than three at once, a sidebar at most twice an episode. [29 Dec][29t]
 - **The tools are built step by step, first the signs made of words.** Their look can be switched, and it should feel like the time of the story. **The medieval book is the standard;** every other look can be kept for a single film. [29 Dec][29s] [29 Dec][29u] [29 Dec][29z]
 - **A speech bubble says only what a source reports.** [29 Dec][29v]
@@ -177,7 +177,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 [29b]: decisions/2026-12.md#29-december-2026-0846-each-side-has-its-own-banner
 [29c]: decisions/2026-12.md#29-december-2026-1427-the-camera-stands-still-on-the-campaign-map
 [29t]: decisions/2026-12.md#29-december-2026-1211-one-sign-per-sentence
-[29m]: decisions/2026-12.md#29-december-2026-1952-the-wide-moments-play-on-the-campaign-map
+[29wide]: decisions/2026-12.md#29-december-2026-1952-the-wide-moments-play-on-the-campaign-map
 [29z]: decisions/2026-12.md#29-december-2026-1909-the-medieval-book-is-the-standard
 [29hill]: decisions/2026-12.md#29-december-2026-2121-cities-on-their-hill-in-the-land
 [29x]: decisions/2026-12.md#29-december-2026-1809-nobody-stands-where-nobody-can-stand

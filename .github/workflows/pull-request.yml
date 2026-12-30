@@ -1,6 +1,6 @@
 # What happens to a pull request besides its tests (check.yml).
 # Every pull request is sized by the size rule (src/check/size.ts, run from the base branch so a pull request cannot
-# change the rule that judges it) and labelled "small" or "owner-review".
+# change the rule that judges it) and labelled "small" or "owner-review", and "shared" when it changes what every series uses.
 # A small pull request merges itself when the check passes, unless it carries "contradiction", "owner-review",
 # "needs-owner" or "hold". Everything else waits for the owner. "owner-review" is never removed by CI: the owner
 # removes it to let a pull request merge itself. A pull request that names no issue is refused (src/check/names-issue.ts,
@@ -68,6 +68,10 @@ jobs:
           else
             gh api "repos/$REPO/issues/$PR/labels" -f "labels[]=owner-review" > /dev/null
             gh api -X DELETE "repos/$REPO/issues/$PR/labels/small" > /dev/null 2>&1 || true
+          fi
+          # What every series uses is labelled for the other projects (docs/lanes.md, "Several projects"). Never removed here.
+          if jq -e 'any(.[][] | .filename, (.previous_filename // empty); test("^(src|\\.claude|\\.github|\\.githooks)/|^(AGENTS|CLAUDE)\\.md$|^package(-lock)?\\.json$"))' files.json > /dev/null; then
+            gh api "repos/$REPO/issues/$PR/labels" -f "labels[]=shared" > /dev/null
           fi
 
   issue:
