@@ -31,7 +31,7 @@ const grained = (unit: number, rocky: [number, number], amount: number, land: st
 if(grain.z>0.)dh=mix(dh,rough(wp.xz/(${F(unit)}*grain.y),st,rk),grain.z);dh*=dry*${F(amount)};normal=normalize(normal-(viewMatrix*vec4(dh.x,0.,dh.y,0.)).xyz);}}`;
 
 /** The land and the water, per pixel. gt: metres to the water (R, 4 m a step, 128 is the edge) and wood (G). */
-const GROUND_FS = `uniform vec2 rocky;uniform float alp;vec3 land(vec2 w,float wood,float steep,float y){float n=fb(w/7.),b=fb(vec2(w.x/3.,w.y/9.)+4.),l=fb(w/42.+9.);
+const GROUND_FS = `uniform vec2 rocky,snow;uniform float alp;vec3 land(vec2 w,float wood,float steep,float y){float n=fb(w/7.),b=fb(vec2(w.x/3.,w.y/9.)+4.),l=fb(w/42.+9.);
 vec3 c=mix(vec3(.088,.090,.046),vec3(.052,.062,.034),smoothstep(.35,.65,fb(w/90.+2.)));c=mix(c,vec3(.034,.05,.026),wood*.8);
 c*=.42+.55*n+.42*b+.5*(l-.4);c=mix(c,vec3(.12,.10,.065),smoothstep(.52,.72,fb(w/31.+20.))*.6);
 c*=.86+.28*n1(w*1.3);
@@ -43,7 +43,8 @@ vec2 F=vec2(dot(wp.xz,flow),dot(wp.xz,vec2(-flow.y,flow.x)))/(5.*grain.x);
 float open=smoothstep(-250.,-480.,d);vec3 A=mix(vec3(.030,.058,.088),vec3(.062,.118,.158),mix(fb(vec2(F.x/26.-tm*.35,F.y/6.)),.15+.6*fb(vec2(F.x/50.-tm*.1,F.y/34.)),open));A=mix(A,vec3(.075,.12,.13),smoothstep(-70.,0.,d)*.5);
 A+=vec3(.26,.31,.35)*step(.86,n1(vec2(F.x/16.-tm*.55,F.y/1.5)))*step(.45,n1(F/40.))*(1.-smoothstep(1.,3.,grain.x));
 A+=vec3(.24,.27,.28)*step(.5,n1(vec2(F.x/6.-tm*.8,F.y/3.)))*smoothstep(-11.,-3.,d)*.7;
-c=mix(A,c,smoothstep(-2.,3.,d+5.*(n1(w/2.)-.5)));}diffuseColor.rgb=c*1.55;}`;
+c=mix(A,c,smoothstep(-2.,3.,d+5.*(n1(w/2.)-.5)));}
+if(snow.y>0.&&d>0.){float h=wp.y/snow.y+260.*(fb(wp.xz/160.)-.5)+90.*(n1(wp.xz/38.)-.5);c=mix(c,vec3(.27,.31,.38),.9*smoothstep(snow.x-60.,snow.x+120.,h)*(1.-.75*smoothstep(.30,.62,1.-normalize(wn).y)));}diffuseColor.rgb=c*1.55;}`;
 
 /** Cities whose land the ground colours: fields and roads around them, and the holder's colour at their walls (#521). tw: place,
  * reach, how far shown; tc: the holder's colour and the city's own number. Fields and roads are invented. */
@@ -175,6 +176,8 @@ export class Land {
     this.fill = high ? CLOSE.mountains.sky : 1;
     this.U = {
       rocky: { value: new T.Vector2(...rocky) }, alp: { value: high ? 1 : 0 },
+      // The height from which snow lies, and how far this ground is raised; 0: no snow.
+      snow: { value: new T.Vector2(g.snow ?? 0, map || g.snow === undefined ? 0 : g.raise) },
       nz: { value: nz }, tm: { value: 0 }, flow: { value: new T.Vector2(-0.69, 0.73) }, gt: { value: gt }, wide: { value: 0 },
       gb: { value: new T.Vector4(g.west, -g.north, g.w * g.cell, g.h * g.cell) }, grain: { value: new T.Vector3(1, 2, 0) },
       cp: { value: Array.from({ length: CAMPS }, () => new T.Vector4()) },

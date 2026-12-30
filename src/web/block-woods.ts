@@ -3,7 +3,7 @@
  * their size on the picture.
  */
 import * as T from "three";
-import { between, type BlockGround, CLOSE, type Footing, isOpen, WOOD_STEP } from "../scene/block-ground.ts";
+import { between, type BlockGround, CLOSE, type Footing, inThicket, isOpen, WOOD_STEP } from "../scene/block-ground.ts";
 import { type CityStand, MAP } from "../scene/block-map.ts";
 import type { Plan } from "../scene/blocks.ts";
 import { treeShape } from "./block-shapes.ts";
@@ -80,9 +80,11 @@ export class Woods {
         if (x < g.west || y > g.north || x > g.west + g.w * g.cell || y < g.north - g.h * g.cell) continue;
         const d = this.on.shore(x, y);
         if (d < 45) continue;
-        const grove = fbm(x / 20, y / 20, 34, 171) > 0.6 || (d < 170 && fbm(x / 20, y / 20, 12, 172) > 0.54);
+        if (g.snow !== undefined && this.on.height(x, y) / g.raise > g.snow) continue;
+        const thicket = inThicket(g, x, y);
+        const grove = thicket || fbm(x / 20, y / 20, 34, 171) > 0.6 || (d < 170 && fbm(x / 20, y / 20, 12, 172) > 0.54);
         if (!grove && between(g.wood, ww, wh, g.west, g.north, WOOD_STEP * g.cell, x, y) < 0.5) continue;
-        if (this.cleared(x, y) || isOpen(g, x, y)) continue;
+        if (this.cleared(x, y) || (!thicket && isOpen(g, x, y))) continue;
         const o = Math.floor(hash(k, r, 85) * 4) & 3;
         M.compose(P.set(x, this.on.height(x, y) - 2, -y), Q.setFromAxisAngle(Y, hash(k, r, 86) * 6.28), S.setScalar((0.7 + 0.7 * hash(k, r, 84)) * CLOSE.tree));
         m[o]!.push(...M.elements);

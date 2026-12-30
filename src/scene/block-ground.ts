@@ -32,6 +32,9 @@ export interface BlockGround {
   drawn?: Stage["drawn"];
   /** Close ground only: places its stage keeps free of invented wood (`drawn.open`), in stage metres. */
   open?: NonNullable<Stage["drawn"]>["open"];
+  /** Close ground only: the height in metres from which snow lies (`drawn.snow`), and lines of trees and thorns (`drawn.thickets`). */
+  snow?: number;
+  thickets?: NonNullable<Stage["drawn"]>["thickets"];
   /** 0 to 1, how much invented wood; one value for WOOD_STEP cells each way. */
   wood: Float32Array;
   /** The campaign map (cells of 500 m): heights and distances are drawn otherwise than on the close ground. */
@@ -165,7 +168,7 @@ export function blockGround(stage: Stage, relief: Uint8Array, rivers: Rivers): B
     sea[i] = relief[4 * i + 2]! & 4 ? 1 : 0;
   }
   const shore = shoreOf(stage, relief, rivers);
-  const g: BlockGround = { west: stage.box.west, north: stage.box.north, w, h, cell, z, shore, raise: raiseOf(z, cell) * (map ? 1 : (stage.drawn?.heights ?? 1)), ...(map && stage.drawn ? { drawn: stage.drawn } : {}), ...(!map && stage.drawn?.open ? { open: stage.drawn.open } : {}), wood: new Float32Array(0), ...(map ? { map: drawnRivers(stage, relief, rivers) } : {}) };
+  const g: BlockGround = { west: stage.box.west, north: stage.box.north, w, h, cell, z, shore, raise: raiseOf(z, cell) * (map ? 1 : (stage.drawn?.heights ?? 1)), ...(map && stage.drawn ? { drawn: stage.drawn } : {}), ...(!map && stage.drawn?.open ? { open: stage.drawn.open } : {}), ...(!map && stage.drawn?.snow !== undefined ? { snow: stage.drawn.snow } : {}), ...(!map && stage.drawn?.thickets ? { thickets: stage.drawn.thickets } : {}), wood: new Float32Array(0), ...(map ? { map: drawnRivers(stage, relief, rivers) } : {}) };
   const T = woodland(g, lake, sea);
   const [ww, wh] = [Math.ceil(w / WOOD_STEP), Math.ceil(h / WOOD_STEP)];
   g.wood = new Float32Array(ww * wh);
@@ -179,6 +182,16 @@ export function blockGround(stage: Stage, relief: Uint8Array, rivers: Rivers): B
 /** Whether a place lies in the open country its stage asks for. The edge is uneven, so that it does not read as a circle. */
 export const isOpen = (g: Pick<BlockGround, "open">, x: number, y: number): boolean =>
   !!g.open?.some((o) => Math.hypot(x - o.x, y - o.y) < o.r * (0.75 + 0.5 * fbm(x, y, 500, 91)));
+
+/** Whether a place lies in one of the thickets its stage asks for. */
+export const inThicket = (g: Pick<BlockGround, "thickets">, x: number, y: number): boolean =>
+  !!g.thickets?.some((k) => k.points.some((a, i) => {
+    const b = k.points[i + 1];
+    if (!b) return false;
+    const [dx, dy] = [b[0] - a[0], b[1] - a[1]];
+    const u = clamp(((x - a[0]) * dx + (y - a[1]) * dy) / (dx * dx + dy * dy || 1));
+    return Math.hypot(x - a[0] - u * dx, y - a[1] - u * dy) < k.width;
+  }));
 
 /** Hills are raised so that they show at all; mountains seen from near less, or the near side of a valley hides its floor. */
 export function raiseOf(z: Float32Array, cell: number): number {

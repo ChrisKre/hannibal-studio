@@ -21,6 +21,10 @@ export interface Stage {
     woods?: { size: number; from: number };
     /** Close ground: open country, without the invented woods, round these places (stage metres; `r` about how far). */
     open?: { x: number; y: number; r: number }[];
+    /** Close ground: snow lies above this height in metres, thinner on steep slopes, and no tree grows there. */
+    snow?: number;
+    /** Close ground: trees and thorns along these lines, also where the country is `open` (stage metres; `width` to each side). */
+    thickets?: { points: [number, number][]; width: number }[];
   };
   /** Places marked without a source naming them (data/map/STAGE.json `marks`): reckoned or chosen, never firm. */
   marks?: { id: string; label: string; grade: "reckoned" | "chosen"; x: number; y: number }[];
