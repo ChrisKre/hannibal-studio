@@ -55,7 +55,7 @@ Details in [lanes](docs/lanes.md).
 - **Work starts on the owner's word.** When he says "do it" in a chat, find the issue (story, bug, contradiction, chore) or create it, and begin. Never start a story nobody asked for. **Every pull request links its issue.** Milestones are videos.
 - **Lanes are labels** (Library, Research, Script, Map, Scene, Studio app, Export, Harness): they show which area is touched and who is asked about it. A thread may touch several; it says so on its issue, and keeps out of files another open pull request changes.
 - **Branch, commit and open a pull request** with the template filled in. Never push to `main`, never merge. A `small` pull request merges itself when the check passes; a big one waits for the owner ([size rule](docs/lanes.md#workflow)).
-- **The repo is the source of truth.** An issue that decides or teaches something closes only through a pull request that writes the outcome into a file: a decision as one line in [decisions](docs/decisions.md) and a section in its [log](docs/decisions/2026-12.md), status into the [plan](docs/plan.md).
+- **The repo is the source of truth.** An issue that decides or teaches something closes only through a pull request that writes the outcome into a file: a decision as one line in [decisions](docs/decisions.md) and a [file of its own](docs/decisions/2026-12-30-one-file-per-decision.md), status into the [plan](docs/plan.md).
 - **Open ideas are `discussion` issues**, mirrored in a page marked open. Add findings there; never decide one, build on it or treat it as a rule.
 - **Shared files have one writer** ([which](docs/lanes.md#shared-files)). Do not edit `docs/handover.md` or the "Built" part of `docs/plan.md` unless your pull request ends a plan step or the owner asks.
 
