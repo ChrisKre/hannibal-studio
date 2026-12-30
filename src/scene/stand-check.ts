@@ -6,6 +6,8 @@
  * water, `stands` for the rest. The ground comes from the stage as it is built or from its small map in git, with the same
  * answer: heights are left out of it, but for what is high mountain.
  */
+import type { Rivers } from "../web/ground.ts";
+import { type BankFault, bankLook, bankProblems, lasting } from "./banks.ts";
 import { helped } from "./army-hand.ts";
 import { readGround, type StageGround } from "../map/ground-pack.ts";
 import { raised, between, cellAt, CLOSE, drawnRivers, type Footing, HIGH, MAP_CELL, riverOf, shoreOf } from "./block-ground.ts";
@@ -25,6 +27,8 @@ const PASSING: Record<(typeof FAULTS)[number], number> = { water: 1, river: 1, m
 export interface CheckGround {
   drawn: DrawnGround;
   on: Footing;
+  /** The stage's river lines, for who stands on which bank. */
+  rivers?: Rivers;
 }
 /** A footing without heights: the same from a built stage and from its small map. */
 export function flatFooting({ stage, relief, rivers, high }: StageGround): Footing {
@@ -44,7 +48,7 @@ export function checkGround(root: string, stage: string): CheckGround {
     const files = readGround(root, stage);
     // Without either it says how to build the stage.
     if (!files) return { drawn: drawnGround(root, stage), on: { height: () => 0, shore: () => 0 } };
-    known.set(key, (g = { drawn: groundFrom(files), on: flatFooting(files) }));
+    known.set(key, (g = { drawn: groundFrom(files), on: flatFooting(files), rivers: files.rivers }));
   }
   return g;
 }
@@ -158,13 +162,26 @@ const moving = (s: Scene, n: Mark, t: number) => {
 const mayCross = (s: Scene, g: Group, t: number): boolean => (s.file.intents ?? []).some((x) => x.group === g.id && x.do === "cross" && !x.how && t >= at(s, x.from) - 1e-6 && t <= at(s, x.to!) + 1e-6);
 const at = (s: Scene, w: string) => timeOf(w, s.beats);
 
-/** Every fault of what the scene shows, or of these seconds alone. */
-export function standFaults(s: Scene, g: CheckGround, seconds?: readonly number[]): Fault[] {
+/** Every fault of what the scene shows, or of these seconds alone; `banks` gets who stands on the wrong bank of a river. */
+export function standFaults(s: Scene, g: CheckGround, seconds?: readonly number[], banks: BankFault[] = []): Fault[] {
+  const river = g.rivers?.lines.length ? bankLook(s, g.rivers, g.on) : null;
+  const sides = new Map<string, BankFault>();
   const open = new Map<string, Fault>();
   const out: Fault[] = [];
   const look = (t: number, step: number) => {
     const now = new Set<string>();
-    for (const f of faultsAt(s, g, t)) {
+    const m = momentOf(s, t);
+    const plan = planAt(s, g.on, t, undefined, m);
+    const beside = new Set<string>();
+    for (const f of river?.(t, m, plan) ?? []) {
+      const key = `${f.what} ${f.group} ${f.river} ${f.says}`;
+      beside.add(key);
+      const was = sides.get(key);
+      if (!was) sides.set(key, { ...f, from: t, to: t + step });
+      else (was.to = t + step), f.most > was.most && Object.assign(was, { most: f.most, of: f.of, at: f.at });
+    }
+    for (const [key, f] of sides) if (!beside.has(key)) banks.push(f), sides.delete(key);
+    for (const f of faultsAt(s, g, t, m, plan)) {
       const key = `${f.what} ${f.group} ${f.with}`;
       now.add(key);
       const was = open.get(key);
@@ -179,6 +196,8 @@ export function standFaults(s: Scene, g: CheckGround, seconds?: readonly number[
   const close = () => {
     out.push(...open.values());
     open.clear();
+    banks.push(...sides.values());
+    sides.clear();
   };
   if (seconds) for (const t of seconds) look(t, 10), close();
   else
@@ -227,5 +246,7 @@ export function placementProblems(root: string, s: Scene, seconds?: readonly num
   const near = (list: readonly string[]) => (seconds ? [] : list);
   // The middle of a unit may pass a ditch: its men are looked at below.
   const middles = groundSpans(s, g.drawn, undefined, seconds).filter((q) => seconds || q.to - q.from >= PASSING.water || !(q.element.startsWith("counter.") && q.want === "land"));
-  return { problems: [...groundProblems(s, middles), ...standProblems(s, standFaults(s, g, seconds)), ...near(moved.problems)], notes: [...near(moved.notes)] };
+  const banks: BankFault[] = [];
+  const stand = standProblems(s, standFaults(s, g, seconds, banks));
+  return { problems: [...groundProblems(s, middles), ...stand, ...bankProblems(s, lasting(banks).sort((p, q) => p.from - q.from)), ...near(moved.problems)], notes: [...near(moved.notes)] };
 }

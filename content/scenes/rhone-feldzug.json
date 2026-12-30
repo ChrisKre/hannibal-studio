@@ -80,6 +80,34 @@
       "width_km": 440
     }
   ],
+  "rivers": [
+    {
+      "id": "rhone",
+      "name": "Rhône",
+      "through": [
+        55000,
+        312000
+      ]
+    },
+    {
+      "id": "durance",
+      "name": "Durance",
+      "through": [
+        77875,
+        316125
+      ],
+      "either": "No sentence of the film speaks of the Durance or of its crossing, and no fact of it says on which side a camp stood."
+    },
+    {
+      "id": "isere",
+      "name": "Isère",
+      "through": [
+        90875,
+        448875
+      ],
+      "either": "The film ends while the army is on its way there; no sentence speaks of this river."
+    }
+  ],
   "groups": [
     {
       "id": "heer",
@@ -210,10 +238,10 @@
             {
               "foot": 38000,
               "to": [
-                66000,
-                340000
+                75000,
+                338500
               ],
-              "why": "The foot goes off up the river behind the screen of horse; how far in this picture is chosen."
+              "why": "The foot goes off up the river, on its left bank and clear of its bend, behind the screen of horse; how far in this picture is chosen."
             }
           ],
           "assume": "All foot leaves, all horse stays with Hannibal, as the fact says."
@@ -226,6 +254,25 @@
           "facts": [
             "army-at-the-rhone",
             "elephants-thirty-seven"
+          ]
+        }
+      ],
+      "banks": [
+        {
+          "at": "marsch-scipio",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "rhone-crossing-place",
+            "army-across-and-camped"
+          ]
+        },
+        {
+          "at": "entscheidung-numidier",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "army-across-and-camped"
           ]
         }
       ]
@@ -264,6 +311,34 @@
           "at": "umweg-insel",
           "unknown": true,
           "assume": "How many men Hanno had is not handed down; one band stands for them, and no number is shown."
+        }
+      ],
+      "banks": [
+        {
+          "at": "umweg-insel",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "hanno-sent-on-the-third-night",
+            "hanno-crosses-at-an-island"
+          ]
+        },
+        {
+          "at": "umweg-insel +11.2",
+          "river": "rhone",
+          "bank": "crossing",
+          "facts": [
+            "hanno-crosses-at-an-island"
+          ]
+        },
+        {
+          "at": "umweg-geteilt +1.5",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "hanno-crosses-at-an-island",
+            "gauls-caught-from-behind"
+          ]
         }
       ]
     },
@@ -314,6 +389,23 @@
           "unknown": true,
           "assume": "The number of Scipio's men is not told here; one band of men stands for them, and no number is shown."
         }
+      ],
+      "banks": [
+        {
+          "at": "marsch-scipio",
+          "river": "rhone",
+          "bank": "left",
+          "assume": "He lands at the Massaliote mouth, which is taken here for the easternmost one, on the side of Massalia."
+        },
+        {
+          "at": "zu-spaet-scipio -5",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "scipio-three-days-late",
+            "army-across-and-camped"
+          ]
+        }
       ]
     },
     {
@@ -331,6 +423,16 @@
         {
           "at": "marsch-scipio",
           "unknown": true,
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        }
+      ],
+      "banks": [
+        {
+          "at": "marsch-scipio",
+          "river": "rhone",
+          "bank": "left",
           "facts": [
             "volcae-hold-the-far-bank"
           ]
@@ -358,6 +460,23 @@
             "scipio-thinks-hannibal-far"
           ]
         }
+      ],
+      "banks": [
+        {
+          "at": "marsch-scipio",
+          "river": "rhone",
+          "bank": "left",
+          "assume": "They set out from Scipio's camp, which is placed east of the river."
+        },
+        {
+          "at": "entscheidung-gefecht",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "scipio-marches-to-fight",
+            "army-across-and-camped"
+          ]
+        }
       ]
     },
     {
@@ -377,6 +496,17 @@
           "at": "entscheidung-numidier",
           "few": true,
           "facts": [
+            "first-skirmish-at-the-rhone"
+          ]
+        }
+      ],
+      "banks": [
+        {
+          "at": "entscheidung-numidier",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "army-across-and-camped",
             "first-skirmish-at-the-rhone"
           ]
         }
@@ -402,6 +532,14 @@
           "facts": [
             "magalus-and-the-boii"
           ]
+        }
+      ],
+      "banks": [
+        {
+          "at": "entscheidung-gesandte",
+          "river": "rhone",
+          "bank": "left",
+          "assume": "They speak to the assembled army, which has crossed by then."
         }
       ]
     },
@@ -474,7 +612,27 @@
       ],
       "keys": [],
       "for": "elephants",
-      "note": "Thirty-seven elephants as three, still on the near bank: not a count."
+      "note": "Thirty-seven elephants as three, still on the near bank: not a count.",
+      "banks": [
+        {
+          "at": "entscheidung-numidier",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "elephant-raft-of-earth",
+            "cavalry-screen-toward-the-sea"
+          ]
+        },
+        {
+          "at": "zu-spaet-scipio",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "elephant-raft-of-earth",
+            "cavalry-screen-toward-the-sea"
+          ]
+        }
+      ]
     },
     {
       "id": "schiffe",
@@ -937,7 +1095,11 @@
         ]
       },
       "facing": 100,
-      "fade": 0
+      "fade": 0,
+      "vanish": {
+        "at": "zu-spaet-scipio",
+        "seconds": 0
+      }
     },
     {
       "id": "numidier-los",

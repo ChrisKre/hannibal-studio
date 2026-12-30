@@ -9,6 +9,7 @@
 import style from "../../data/block-style.json" with { type: "json" };
 import { MEN, menProblems, menSpans } from "./men-check.ts";
 import { shownSpans } from "./shown.ts";
+import { bankTable } from "./banks.ts";
 import { checkGround, placementProblems } from "./stand-check.ts";
 import { STEP } from "./ground-check.ts";
 import { PACE, paceProblems, paceSpans } from "./pace-check.ts";
@@ -143,6 +144,15 @@ export async function scene(root: string, args: string[]): Promise<number> {
       console.log(problems.length ? `${problems.length} groups stand wrong` : `everyone stands where they can stand, ${s.seconds.toFixed(1)} s checked`);
       return problems.length ? 1 : 0;
     }
+    if (sub === "banks" && name) {
+      // Who stands on which bank of which river, from when on and by what: to be read against the script and its facts (banks.ts).
+      const s = loadScene(root, name);
+      for (const r of s.file.rivers ?? []) if (r.either) console.log(`${r.name}: no bank is said. ${r.either}`);
+      const lines = bankTable(s);
+      for (const l of lines) console.log(l);
+      if (!lines.length) console.log("this scene says of nobody on which bank of a river he stands");
+      return 0;
+    }
     if (sub === "men" && name) {
       // Man by man, as they are drawn: jumps, men on the water or in one another, whirling, feet that slide (men-check.ts).
       const s = loadScene(root, name);
@@ -167,7 +177,7 @@ export async function scene(root: string, args: string[]): Promise<number> {
     console.error((e as Error).message);
     return 1;
   }
-  console.error("Usage: scene times SCENE | scene ground SCENE | scene pace SCENE | scene men SCENE [FROM TO] | scene stills SCENE [SECONDS…] [--light day|evening|golden] [--signs STYLE] [--size WxH]");
+  console.error("Usage: scene times SCENE | scene ground SCENE | scene banks SCENE | scene pace SCENE | scene men SCENE [FROM TO] | scene stills SCENE [SECONDS…] [--light day|evening|golden] [--signs STYLE] [--size WxH]");
   return 1;
 }
 
