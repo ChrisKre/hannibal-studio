@@ -1,0 +1,10 @@
+{
+  "kind": "place",
+  "name": "Samarobriva",
+  "names": {
+    "caesar": "Samarobriva"
+  },
+  "facts": [
+    "landmark-samarobriva-is-amiens"
+  ]
+}

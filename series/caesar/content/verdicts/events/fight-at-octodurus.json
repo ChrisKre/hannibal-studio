@@ -1,0 +1,8 @@
+{
+  "event": "fight-at-octodurus",
+  "hash": "51851b98603972940d582751dddfdcee3333bdb61c48e6ca55a0f5c7347cc53f",
+  "verdict": "supported",
+  "reason": "3.1 [4] puts Galba himself at Octodurus, 3.5 [2]-[3] in the fight; the guessed year is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

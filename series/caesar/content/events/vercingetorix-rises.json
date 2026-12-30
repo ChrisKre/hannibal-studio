@@ -1,0 +1,54 @@
+{
+  "title": "Vercingetorix takes Gergovia and the command",
+  "facts": [
+    "vercingetorix-is-called-king",
+    "vercingetorix-gets-the-command"
+  ],
+  "who": [
+    "vercingetorix",
+    "arverni"
+  ],
+  "where": {
+    "place": "gergovia",
+    "sure": "guessed",
+    "from": [
+      "vercingetorix-is-called-king",
+      "goldsworthy-gergovia-near-clermont"
+    ]
+  },
+  "there": [
+    {
+      "who": "vercingetorix",
+      "from": [
+        "vercingetorix-is-called-king"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "52",
+      "to": "52",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "cenabum-massacre"
+  ],
+  "changes": [
+    {
+      "area": "aremorica",
+      "holder": "gauls",
+      "kind": "ruled",
+      "facts": [
+        "vercingetorix-gets-the-command"
+      ]
+    },
+    {
+      "place": "gergovia",
+      "holder": "gauls",
+      "facts": [
+        "vercingetorix-is-called-king"
+      ]
+    }
+  ]
+}

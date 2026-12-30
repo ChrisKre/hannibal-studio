@@ -1,0 +1,35 @@
+{
+  "claim": "At Durocortorum of the Remi Caesar held an inquiry into the revolt of the Senones and Carnutes and had Acco, its leader, put to death in the old Roman way; then he left ten legions in winter quarters, six of them at Agedincum, and went to Italy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-6-44",
+      "words": "Durocortorum Remorum reducit"
+    },
+    {
+      "source": "caesar-gallic-latin-6-44",
+      "words": "de coniuratione Senonum et Carnutum quaestionem habere instituit et de Accone"
+    },
+    {
+      "source": "caesar-gallic-latin-6-44",
+      "words": "more maiorum supplicium sumpsit"
+    },
+    {
+      "source": "caesar-gallic-latin-6-44",
+      "words": "sex reliquas in Senonum finibus Agedinci in hibernis collocavit"
+    },
+    {
+      "source": "caesar-gallic-latin-6-44",
+      "words": "in Italiam ad conventus agendos profectus est"
+    },
+    {
+      "source": "caesar-gallic-latin-6-4",
+      "words": "Libenter Caesar petentibus Aeduis dat veniam"
+    }
+  ],
+  "status": "compared",
+  "hook": "Earlier in the year he had pardoned them",
+  "compared": {
+    "hash": "b3522006144ab13a0b3f0e4bee8594b66c8ba70c8ef61f99adef1cb4b0248d05"
+  }
+}

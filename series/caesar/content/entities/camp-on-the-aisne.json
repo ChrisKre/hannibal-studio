@@ -1,0 +1,10 @@
+{
+  "kind": "place",
+  "name": "Caesar’s camp on the Aisne",
+  "names": {
+    "caesar": "flumen Axona"
+  },
+  "facts": [
+    "landmark-camp-at-berry-au-bac"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "title": "The Sugambri attack the camp at Atuatuca",
+  "facts": [
+    "sugambri-surprise-the-camp"
+  ],
+  "who": [
+    "quintus-cicero",
+    "sugambri"
+  ],
+  "where": {
+    "place": "atuatuca",
+    "sure": "stated",
+    "from": [
+      "sugambri-surprise-the-camp",
+      "goldsworthy-atuatuca-place-unknown"
+    ]
+  },
+  "there": [
+    {
+      "who": "quintus-cicero",
+      "from": [
+        "sugambri-surprise-the-camp"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "53",
+      "to": "53",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "eburones-destroyed"
+  ]
+}

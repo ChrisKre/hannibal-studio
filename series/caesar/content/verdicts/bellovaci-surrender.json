@@ -1,0 +1,8 @@
+{
+  "fact": "bellovaci-surrender",
+  "hash": "2cf22e11cd3108498b330f9185168f074bdec71b8a8f4aaa1ac8b93b9b2d76cb",
+  "verdict": "supported",
+  "reason": "2.13 [2]-[3], 2.14 [1] and 2.15 [1]-[2] give every step; 2.4 [5] the largest promised number, 60,000.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

@@ -1,0 +1,27 @@
+{
+  "claim": "Late in the summer Caesar set out for Britain from the land of the Morini, with about eighty transport ships for two legions; the traders he asked could not even tell him how large the island was",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-4-20",
+      "words": "Exigua parte aestatis reliqua Caesar"
+    },
+    {
+      "source": "caesar-gallic-latin-4-20",
+      "words": "neque quanta esset insulae magnitudo"
+    },
+    {
+      "source": "caesar-gallic-latin-4-21",
+      "words": "in Morinos proficiscitur, quod inde erat brevissimus in Britanniam traiectus"
+    },
+    {
+      "source": "caesar-gallic-latin-4-22",
+      "words": "Navibus circiter LXXX onerariis coactis contractisque, quot satis esse ad duas transportandas legiones existimabat"
+    }
+  ],
+  "status": "compared",
+  "hook": "He sails for a place nobody can describe to him",
+  "compared": {
+    "hash": "9845bb92c1781ba5e2d7f6ab5b0590e7876e60382fa1d9ded57fcfe04b5afd6b"
+  }
+}

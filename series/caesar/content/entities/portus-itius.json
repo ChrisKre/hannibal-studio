@@ -1,0 +1,10 @@
+{
+  "kind": "place",
+  "name": "Portus Itius",
+  "names": {
+    "caesar": "portus Itius"
+  },
+  "facts": [
+    "landmark-portus-itius-is-boulogne"
+  ]
+}

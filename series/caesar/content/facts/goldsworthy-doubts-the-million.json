@@ -1,0 +1,14 @@
+{
+  "claim": "Ancient writers name very different numbers of dead for the war in Gaul, up to a million in Plutarch; Goldsworthy thinks they are probably exaggerated, but that they still show how terrible the war was",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p355"
+    }
+  ],
+  "status": "compared",
+  "hook": "Nobody knows how many died",
+  "compared": {
+    "hash": "7c72ca7befdd353e7df1922c9cb365cd72495c7f321413363b39e8413abd3d91"
+  }
+}

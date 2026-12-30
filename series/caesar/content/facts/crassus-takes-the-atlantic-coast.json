@@ -1,0 +1,22 @@
+{
+  "claim": "Publius Crassus, sent with one legion to the Veneti and six other peoples on the Atlantic coast, reported that all of them had been brought under the power of Rome",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-2-34",
+      "words": "a P. Crasso, quem cum legione una miserat ad Venetos, Venellos, Osismos, Coriosolitas, Esuvios, Aulercos, Redones, quae sunt maritimae civitates"
+    },
+    {
+      "source": "caesar-gallic-latin-2-34",
+      "words": "omnes eas civitates in dicionem potestatemque populi Romani esse redactas"
+    }
+  ],
+  "status": "compared",
+  "hook": "One legion and seven peoples by the ocean",
+  "disputed_by": [
+    "landmark-coast-claimed-too-early"
+  ],
+  "compared": {
+    "hash": "ad318b78d4376f3fb66be0889f3390de4f9c0ba40fc46946bf9bca1dc9146490"
+  }
+}

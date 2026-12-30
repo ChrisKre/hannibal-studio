@@ -1,0 +1,20 @@
+{
+  "title": "Caesar loses two legions to Pompey",
+  "facts": [
+    "caesar-loses-two-legions"
+  ],
+  "who": [
+    "caesar",
+    "pompey"
+  ],
+  "when": {
+    "date": {
+      "from": "50",
+      "to": "50",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "caesar-cheered-in-italy"
+  ]
+}

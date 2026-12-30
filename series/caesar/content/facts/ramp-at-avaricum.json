@@ -1,0 +1,27 @@
+{
+  "claim": "In cold and constant rain the legions built a ramp 330 feet wide and 80 feet high in 25 days, until it almost touched the wall; then the defenders set it on fire from a tunnel below",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-24",
+      "words": "frigore et assiduis imbribus"
+    },
+    {
+      "source": "caesar-gallic-latin-7-24",
+      "words": "diebus XXV aggerem latum pedes CCCXXX, altum pedes LXXX exstruxerunt"
+    },
+    {
+      "source": "caesar-gallic-latin-7-24",
+      "words": "Cum is murum hostium paene contingeret"
+    },
+    {
+      "source": "caesar-gallic-latin-7-24",
+      "words": "fumare aggerem, quem cuniculo hostes succenderant"
+    }
+  ],
+  "status": "compared",
+  "hook": "The fire comes from under the ground",
+  "compared": {
+    "hash": "8680416576e70374eee8c26bc7d58a1a4056d442ef1fe21bf44d7f287a2bdb18"
+  }
+}

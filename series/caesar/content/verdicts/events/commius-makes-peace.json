@@ -1,0 +1,8 @@
+{
+  "event": "commius-makes-peace",
+  "hash": "ee0a35197ad30de4ab6310a073796da680b9bc868711ee480faa410e898fbd69",
+  "verdict": "supported",
+  "reason": "8.48.8-9 gives the peace; guessed 51-50 fits 8.48.10 on the following year.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

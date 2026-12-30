@@ -1,0 +1,31 @@
+{
+  "claim": "The Aedui, now in revolt, wanted the command; a council of all Gaul was called to Bibracte, and by vote it confirmed Vercingetorix; the Remi, Lingones and Treveri stayed away",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-63",
+      "words": "Defectione Aeduorum cognita"
+    },
+    {
+      "source": "caesar-gallic-latin-7-63",
+      "words": "contendunt ut ipsis summa imperi tradatur"
+    },
+    {
+      "source": "caesar-gallic-latin-7-63",
+      "words": "totius Galliae concilium Bibracte indicitur"
+    },
+    {
+      "source": "caesar-gallic-latin-7-63",
+      "words": "ad unum omnes Vercingetorigem probant imperatorem"
+    },
+    {
+      "source": "caesar-gallic-latin-7-63",
+      "words": "Ab hoc concilio Remi, Lingones, Treveri afuerunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "The Aedui want the command and lose the vote",
+  "compared": {
+    "hash": "3882687a8bc127b88ef796da04398deb2c313d3f11c8b3bcbba74e94241954e4"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Caesar keeps Gaul quiet",
+  "facts": [
+    "caesar-keeps-gaul-quiet",
+    "goldsworthy-doubts-the-million"
+  ],
+  "who": [
+    "caesar"
+  ],
+  "where": {
+    "place": "nemetocenna",
+    "sure": "stated",
+    "from": [
+      "caesar-keeps-gaul-quiet"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "caesar-keeps-gaul-quiet"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "51",
+      "to": "50",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "aquitania-submits"
+  ]
+}

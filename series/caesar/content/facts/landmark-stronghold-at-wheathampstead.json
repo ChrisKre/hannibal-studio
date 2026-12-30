@@ -1,0 +1,14 @@
+{
+  "claim": "The Landmark edition looks for the stronghold of Cassivellaunus probably at Wheathampstead near St Albans",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p145"
+    }
+  ],
+  "status": "compared",
+  "hook": "His stronghold has a likely place, not a sure one",
+  "compared": {
+    "hash": "bd7113496e68a5a62d6fdfc55b40134c185a182387f3c16533766d6865528713"
+  }
+}

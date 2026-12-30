@@ -1,0 +1,8 @@
+{
+  "event": "caesar-cheered-in-italy",
+  "hash": "c43b6da7cf8c3b1a9cc51e9ba3980d8b9e09d9b35005314daaca3639706625a7",
+  "verdict": "supported",
+  "reason": "8.51.1-3 and 8.52.1 give the event; guessed year 50 is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

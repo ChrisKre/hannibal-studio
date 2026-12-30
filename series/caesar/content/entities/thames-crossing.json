@@ -1,0 +1,10 @@
+{
+  "kind": "place",
+  "name": "Caesar’s crossing of the Thames",
+  "names": {
+    "caesar": "flumen Tamesis"
+  },
+  "facts": [
+    "goldsworthy-thames-crossing-unknown"
+  ]
+}

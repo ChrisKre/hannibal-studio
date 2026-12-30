@@ -1,0 +1,39 @@
+{
+  "claim": "After Alesia Caesar gave each soldier one prisoner as plunder, but kept back the Aedui and Arverni to win their peoples again, and returned about 20,000 of them; the Aedui submitted, the Arverni promised to obey, and he himself chose Bibracte for the winter, which he left on the last day of December",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-89",
+      "words": "toto exercitui capita singula praedae nomine distribuit"
+    },
+    {
+      "source": "caesar-gallic-latin-7-89",
+      "words": "Reservatis Aeduis atque Arvernis, si per eos civitates reciperare posset"
+    },
+    {
+      "source": "caesar-gallic-latin-7-90",
+      "words": "in Aeduos proficiscitur; civitatem recipit"
+    },
+    {
+      "source": "caesar-gallic-latin-7-90",
+      "words": "quae imperaret se facturos pollicentur"
+    },
+    {
+      "source": "caesar-gallic-latin-7-90",
+      "words": "Captivorum circiter viginti milia Aeduis Arvernisque reddit"
+    },
+    {
+      "source": "caesar-gallic-latin-7-90",
+      "words": "Ipse Bibracte hiemare constituit"
+    },
+    {
+      "source": "caesar-gallic-latin-8-2",
+      "words": "pridie Kal. Ianuarias ab oppido Bibracte proficiscitur"
+    }
+  ],
+  "status": "compared",
+  "hook": "One prisoner for every soldier",
+  "compared": {
+    "hash": "38c39066b07cacd8b9d2e1e2b3ddaf90997d2a84d3378c0586c47c046715533d"
+  }
+}

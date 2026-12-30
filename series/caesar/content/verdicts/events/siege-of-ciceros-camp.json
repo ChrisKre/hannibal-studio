@@ -1,0 +1,8 @@
+{
+  "event": "siege-of-ciceros-camp",
+  "hash": "9aa0b337cef006db77f9ae0ee2bc19214f05576c61f2707b9fc3c70c468288d1",
+  "verdict": "supported",
+  "reason": "5.39-40 Nervii and Aduatuci attack Cicero's camp, Cicero present; guessed 54 uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

@@ -1,0 +1,23 @@
+{
+  "claim": "In the last part of that summer Caesar went to Aquitania for the first time himself, with two legions; all its peoples sent envoys and gave hostages",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-8-46",
+      "words": "Aquitaniam numquam adisset"
+    },
+    {
+      "source": "caesar-gallic-latin-8-46",
+      "words": "cum duabus legionibus in eam partem Galliae est profectus"
+    },
+    {
+      "source": "caesar-gallic-latin-8-46",
+      "words": "omnes Aquitaniae civitates legatos ad Caesarem miserunt obsidesque ei dederunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "He had never been there himself",
+  "compared": {
+    "hash": "9a0dea5399430efedce81500470febf4addf1db69ad6de68563a1f4a55bb62f1"
+  }
+}

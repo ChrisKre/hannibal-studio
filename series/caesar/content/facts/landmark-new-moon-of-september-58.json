@@ -1,0 +1,14 @@
+{
+  "claim": "The Landmark edition reckons that the new moon the German women waited for fell on 18 September by the sun, 25 September in the Roman calendar of the time",
+  "kind": "date",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p46"
+    }
+  ],
+  "status": "compared",
+  "hook": "The moon gives this battle a date",
+  "compared": {
+    "hash": "5bfec6704f78d531006793c1158264dbe9a651298d94475a2faf1949a434fda2"
+  }
+}

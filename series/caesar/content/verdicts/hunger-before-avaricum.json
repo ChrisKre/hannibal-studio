@@ -1,0 +1,8 @@
+{
+  "fact": "hunger-before-avaricum",
+  "hash": "01ad7b23e5fa640c0e62b8017acc9605da782e9c6202044d354c17ea4debfeac",
+  "verdict": "supported",
+  "reason": "7.17.3-4 gives missing grain, distant cattle, the offer and the soldiers' plea.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

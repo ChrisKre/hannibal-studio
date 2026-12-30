@@ -1,0 +1,15 @@
+{
+  "claim": "The Senate had often called the Aedui brothers and kinsmen; Caesar gives this as a reason why Rome could not leave them under the rule of the Germans",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-33",
+      "words": "Aeduos, fratres consanguineosque saepe numero a senatu appellatos"
+    }
+  ],
+  "status": "compared",
+  "hook": "Brothers of the Roman people",
+  "compared": {
+    "hash": "8c9902cb89877736db7fd84593ee8fa123885ce2d529db7be14ca92b2ea5faee"
+  }
+}

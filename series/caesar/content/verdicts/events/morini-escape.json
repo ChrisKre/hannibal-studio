@@ -1,0 +1,8 @@
+{
+  "event": "morini-escape",
+  "hash": "ed311dd832438e23ec44c9174ea8265ae09cbc1a217d5fb6a3324831c77f3689",
+  "verdict": "supported",
+  "reason": "3.28-29 tell it; year guessed, uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

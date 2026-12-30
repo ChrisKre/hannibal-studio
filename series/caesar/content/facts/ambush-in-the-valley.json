@@ -1,0 +1,35 @@
+{
+  "claim": "About two miles from the camp the Eburones closed both ends of a valley on the Roman column; Sabinus laid down his weapons to talk with Ambiorix and was surrounded and killed, and Cotta, already wounded, fell fighting with most of the soldiers",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-5-32",
+      "words": "a milibus passuum circiter duobus"
+    },
+    {
+      "source": "caesar-gallic-latin-5-32",
+      "words": "ex utraque parte eius vallis subito se ostenderunt"
+    },
+    {
+      "source": "caesar-gallic-latin-5-36",
+      "words": "Cotta saucio"
+    },
+    {
+      "source": "caesar-gallic-latin-5-37",
+      "words": "iussus arma abicere imperatum facit"
+    },
+    {
+      "source": "caesar-gallic-latin-5-37",
+      "words": "paulatim circumventus interficitur"
+    },
+    {
+      "source": "caesar-gallic-latin-5-37",
+      "words": "Ibi Lucius Cotta pugnans interficitur cum maxima parte militum"
+    }
+  ],
+  "status": "compared",
+  "hook": "One dies while he talks, the other while he fights",
+  "compared": {
+    "hash": "224c64d7eda426e5a4cbffeae87882feba468f247be32a1f50a7a254f633a81e"
+  }
+}

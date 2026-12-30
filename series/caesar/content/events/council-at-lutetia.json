@@ -1,0 +1,39 @@
+{
+  "title": "The council of Gaul moves to Lutetia",
+  "facts": [
+    "council-moved-to-lutetia",
+    "senones-and-carnutes-give-in"
+  ],
+  "who": [
+    "caesar",
+    "senones",
+    "carnutes"
+  ],
+  "where": {
+    "place": "lutetia",
+    "sure": "stated",
+    "from": [
+      "council-moved-to-lutetia"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "53",
+      "to": "53",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "raid-on-the-nervii"
+  ],
+  "changes": [
+    {
+      "area": "centre",
+      "holder": "rome",
+      "kind": "ruled",
+      "facts": [
+        "senones-and-carnutes-give-in"
+      ]
+    }
+  ]
+}

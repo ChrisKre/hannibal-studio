@@ -1,0 +1,36 @@
+{
+  "title": "Sabinus lures Viridovix into a trap",
+  "facts": [
+    "false-deserter-fools-viridovix"
+  ],
+  "who": [
+    "sabinus",
+    "viridovix",
+    "venelli"
+  ],
+  "where": {
+    "place": "camp-of-sabinus-venelli",
+    "sure": "stated",
+    "from": [
+      "false-deserter-fools-viridovix"
+    ]
+  },
+  "there": [
+    {
+      "who": "sabinus",
+      "from": [
+        "false-deserter-fools-viridovix"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "56",
+      "to": "56",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "army-splits-up"
+  ]
+}

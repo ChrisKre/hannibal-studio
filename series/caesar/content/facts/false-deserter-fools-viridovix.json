@@ -1,0 +1,39 @@
+{
+  "claim": "Viridovix led the Venelli and other rebels against Sabinus, who stayed in his camp and seemed afraid; Sabinus then sent a Gaul as a false deserter with the news that the Romans would leave by night, the enemy ran up the long slope to his camp, and he broke out of two gates and beat them",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-3-17",
+      "words": "His praeerat Viridovix"
+    },
+    {
+      "source": "caesar-gallic-latin-3-17",
+      "words": "tantamque opinionem timoris praebuit"
+    },
+    {
+      "source": "caesar-gallic-latin-3-18",
+      "words": "pro perfuga ad eos venit"
+    },
+    {
+      "source": "caesar-gallic-latin-3-18",
+      "words": "proxima nocte Sabinus clam ex castris exercitum educat"
+    },
+    {
+      "source": "caesar-gallic-latin-3-19",
+      "words": "ab imo acclivis circiter passus mille"
+    },
+    {
+      "source": "caesar-gallic-latin-3-19",
+      "words": "subito duabus portis eruptionem fieri iubet"
+    },
+    {
+      "source": "caesar-gallic-latin-3-19",
+      "words": "ac statim terga verterent"
+    }
+  ],
+  "status": "compared",
+  "hook": "He lets himself be taken for a coward and wins with it",
+  "compared": {
+    "hash": "c54bb221618d2fb37c7f0e937a85560291e7ec33ed74b3e1dc0a52353e527e75"
+  }
+}

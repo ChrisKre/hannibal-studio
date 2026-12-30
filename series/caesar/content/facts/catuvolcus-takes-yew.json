@@ -1,0 +1,31 @@
+{
+  "claim": "Catuvolcus, king of half the Eburones, was too old to fight or flee; he cursed Ambiorix for the plan and killed himself with yew",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-6-31",
+      "words": "rex dimidiae partis Eburonum"
+    },
+    {
+      "source": "caesar-gallic-latin-6-31",
+      "words": "aetate iam confectus"
+    },
+    {
+      "source": "caesar-gallic-latin-6-31",
+      "words": "detestatus Ambiorigem"
+    },
+    {
+      "source": "caesar-gallic-latin-6-31",
+      "words": "taxo"
+    },
+    {
+      "source": "caesar-gallic-latin-6-31",
+      "words": "se exanimavit"
+    }
+  ],
+  "status": "compared",
+  "hook": "A king too old to run",
+  "compared": {
+    "hash": "3ad5ace483ef97071fec4097e6019ace5dcff044c5fe494b415974b6b3e67407"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Octodurus/Forum Claudii Vallensium",
+  "point": [
+    7.07392,
+    46.10085
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "167859",
+    "url": "https://pleiades.stoa.org/places/167859",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

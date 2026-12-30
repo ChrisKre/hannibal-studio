@@ -24,7 +24,7 @@ The two wide stages are campaign maps to the drawing (cells above 100 m). The ch
 
 - **Rivers** are worked out from today's heights. On `gaul-east` they show from about 1,800 km² of land above them, so the Arroux is there; on `gaul` the Rhône shows from Geneva on.
 - **Lakes:** the large natural ones are water, with today's shores ([decided](../../../docs/decisions.md#ground-and-rivers)). Reservoirs are level ground.
-- **Places:** Geneva, Bibracte, Vesontio, Rome, Aquileia, Massalia and Narbo, all by the Pleiades gazetteer. Pleiades' point for Narbo is the Roman colony.
+- **Places:** Geneva, Bibracte, Vesontio, Rome, Aquileia, Massalia and Narbo, and the towns of the war such as Avaricum, Gergovia and Alesia, all by the Pleiades gazetteer. Pleiades' point for Narbo is the Roman colony.
 - **The battlefield of 58 BC** is a mark on `gaul-east`, "Schlachtfeld, vermutet", about 4 km north-west of Toulon-sur-Arroux. The owner chose the area; the exact spot is the studio's.
 - **The Roman province beyond the Alps** in red, for the year 58 BC. Its edge is firm (a closed row of blocks) only on the Rhône at Geneva, where Caesar names the river. Everywhere else it is a reading (a row with gaps), with the reason for each stretch in `series/caesar/data/map/borders.json`.
 - **Woods are invented**, as on every map. On `battlefield` the field between the two hills is kept open, so that the hills and the lines are seen.
@@ -32,18 +32,20 @@ The two wide stages are campaign maps to the drawing (cells above 100 m). The ch
 
 ## The map over time
 
-![Divico before Caesar at the Saône, 58 BC](evidence/map-over-time.jpg)
+![Caesar shuts Vercingetorix in at Alesia, 52 BC: most of Gaul is blue again](evidence/map-over-time.jpg)
 
 **The same page as Hannibal's** ([what it does](../../../docs/features/campaign-map/README.md#the-map-over-time)), on `gaul`: `npm run studio -- --series caesar`, then `/?map`; as a [private page](https://claude.ai/artifact/TTA9KrbPSFMLd6kDmMeBYx).
 
-- **It holds episode 1:** 21 events, 61 to 58 BC. An event joins the slider when research has written it with its facts; the outline's other episodes are not on it.
-- **Six events have a place,** so only there do banners stand: Geneva, the wall on the Rhône, the Saône (twice), the lost morning, the battle. Four of these spots are the studio's choice, with the reason in `data/map/spots.json`, and the page says "Stelle ungefähr".
-- **No land changes hands yet,** because no event of episode 1 says so. The only coloured land is the province.
+- **It holds season 1's whole war:** 107 events from 61 to 50 BC, from Caesar's debts to the two legions he lost. An event joins the slider when research has written it with its facts and the fact-verifier has found them supported. Hardly any day is known, so most events after 58 BC carry only their year, marked as reckoned or guessed.
+- **55 of them have a place,** and banners stand there. Spots come from the gazetteer where it has one; 21 are the studio's choice, with the reason in `data/map/spots.json`, and the page says "Stelle ungefähr".
+- **The land of 15 groups of peoples changes hands,** each change with its fact. Blue is every people that is free or in revolt, never one realm. Plain red means that a people surrendered or gave hostages, striped red that it stood by Rome as a friend. The Lingones, Leuci and Mediomatrici stay bare: no fact says yet how they stood.
+- **The borders are readings.** Caesar names only the Garonne, the Marne and Seine, the Rhône and the Loire beside the Bituriges as dividing lines; those are firm, everything else has gaps.
+- **Banners are letters** where nobody has painted a face. The Germans' green is borrowed, so that Ariovistus is not taken for a Gaul.
 - **Episodes 13 to 22 need a map of their own:** Greece, Egypt and Africa lie outside `gaul`.
 
 ## What is not on them
 
-- **The lands of the peoples** (Helvetii, Sequani, Aedui and others), and the other Roman land: northern Italy, Italy and Spain stay without colour, though they were Roman too.
+- **The other Roman land:** northern Italy, Italy and Spain stay without colour, though they were Roman too.
 - **Caesar's wall on the Rhône** is no part of the map: a scene draws it as a [rampart](../../../docs/features/encounters/formats.md#a-rampart-in-a-scene). Also missing: the bridge at Geneva and brooks. No ground of its own has the surrender (view 14, place unknown): the flat west of `lost-hill`, its shot `surrender`, can serve as an example.
 - **Views under 150 km** on `gaul-east` are a little soft, and the ground of the closest pictures (4 km) is smooth: gullies need finer heights ([#410](https://github.com/ChrisKre/hannibal-studio/issues/410)).
 

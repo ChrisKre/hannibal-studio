@@ -1,0 +1,27 @@
+{
+  "claim": "The Belgae attacked Bibrax, a town of the Remi eight miles from Caesar’s camp; he sent Numidian and Cretan archers and Balearic slingers at midnight, and the attackers gave up the town and burned the villages around",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-2-6",
+      "words": "oppidum Remorum nomine Bibrax aberat milia passuum VIII"
+    },
+    {
+      "source": "caesar-gallic-latin-2-7",
+      "words": "de media nocte"
+    },
+    {
+      "source": "caesar-gallic-latin-2-7",
+      "words": "Numidas et Cretas sagittarios et funditores Baleares subsidio oppidanis mittit"
+    },
+    {
+      "source": "caesar-gallic-latin-2-7",
+      "words": "omnibus vicis aedificiisque quo adire potuerant incensis"
+    }
+  ],
+  "status": "compared",
+  "hook": "Slingers and archers save a town by night",
+  "compared": {
+    "hash": "159ca7514e5326fcfa07adea345469616d44c37a6e982a85503c4574828236e9"
+  }
+}

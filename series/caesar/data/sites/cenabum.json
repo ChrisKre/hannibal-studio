@@ -1,0 +1,14 @@
+{
+  "name": "Cenabum",
+  "point": [
+    1.90687,
+    47.90073
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "138281",
+    "url": "https://pleiades.stoa.org/places/138281",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

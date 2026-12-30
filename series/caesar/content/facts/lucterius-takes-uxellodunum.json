@@ -1,0 +1,43 @@
+{
+  "claim": "Lucterius and Drappes occupied Uxellodunum in the land of the Cadurci, a town on steep rocks; when they went out to fetch grain, Caninius beat them both, but those in the town did not give up",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-8-32",
+      "words": "in finibus consistunt Cadurcorum"
+    },
+    {
+      "source": "caesar-gallic-latin-8-32",
+      "words": "oppidum Vxellodunum"
+    },
+    {
+      "source": "caesar-gallic-latin-8-32",
+      "words": "occupat suis et Drappetis copiis"
+    },
+    {
+      "source": "caesar-gallic-latin-8-33",
+      "words": "praeruptissimis saxis esse munitas"
+    },
+    {
+      "source": "caesar-gallic-latin-8-35",
+      "words": "Profugit inde cum paucis Lucterius"
+    },
+    {
+      "source": "caesar-gallic-latin-8-36",
+      "words": "Capitur ipse eo proelio Drappes"
+    },
+    {
+      "source": "caesar-gallic-latin-8-39",
+      "words": "quoque in consilio permanerent oppidani"
+    },
+    {
+      "source": "caesar-gallic-latin-8-34",
+      "words": "reliquos ex oppido Drappes et Lucterius educunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "The leaders are gone, and the town goes on",
+  "compared": {
+    "hash": "546fa710340e8affc938d134cb6d86f3f56474f5fd91a4a406802f849734c5cb"
+  }
+}

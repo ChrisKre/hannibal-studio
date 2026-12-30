@@ -1,0 +1,23 @@
+{
+  "claim": "In the night of a full moon the high tide filled the warships drawn up on the beach while a storm struck the transports at anchor; Caesar lost twelve ships, and says that his men had not known what the full moon does to the ocean",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-4-29",
+      "words": "ut esset luna plena, qui dies maritimos aestus maximos in Oceano efficere consuevit, nostrisque id erat incognitum"
+    },
+    {
+      "source": "caesar-gallic-latin-4-29",
+      "words": "neque enim naves erant aliae quibus reportari possent"
+    },
+    {
+      "source": "caesar-gallic-latin-4-31",
+      "words": "XII navibus amissis"
+    }
+  ],
+  "status": "compared",
+  "hook": "No other ships to go home with",
+  "compared": {
+    "hash": "5d83b20be0949b996225dbd2dc357acd8d20ce871978ef94d084313939e3819a"
+  }
+}

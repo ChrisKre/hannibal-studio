@@ -1,0 +1,23 @@
+{
+  "claim": "Vercingetorix marched against the Bituriges; the Aedui sent troops to help them, but these stopped at the Loire and went home after a few days, and the Bituriges joined the Arverni at once",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-5",
+      "words": "ipse in Bituriges proficiscitur"
+    },
+    {
+      "source": "caesar-gallic-latin-7-5",
+      "words": "ad flumen Ligerim venissent, quod Bituriges ab Aeduis dividit, paucos dies ibi morati neque flumen transire"
+    },
+    {
+      "source": "caesar-gallic-latin-7-5",
+      "words": "Bituriges eorum discessu statim cum Arvernis iunguntur"
+    }
+  ],
+  "status": "compared",
+  "hook": "The help stops at the river",
+  "compared": {
+    "hash": "a62ed2d6dfa171b37328d19b3549697ce2a7ac96700d3b4cbb276445301b8b37"
+  }
+}

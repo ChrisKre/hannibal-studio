@@ -1,0 +1,23 @@
+{
+  "claim": "In early spring the Senones, Carnutes and Treveri stayed away from the council of Gaul; Caesar took it for the beginning of a revolt, moved the council to Lutetia of the Parisii and marched against the Senones the same day",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-6-3",
+      "words": "praeter Senones, Carnutes Treverosque venissent"
+    },
+    {
+      "source": "caesar-gallic-latin-6-3",
+      "words": "concilium Lutetiam Parisiorum transfert"
+    },
+    {
+      "source": "caesar-gallic-latin-6-3",
+      "words": "eodem die cum legionibus in Senones proficiscitur"
+    }
+  ],
+  "status": "compared",
+  "hook": "The council moves next door to the trouble",
+  "compared": {
+    "hash": "d4fe10eeba00a97553cf964a7c7ee671cc14f133576ce227dcc7bf0787329340"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Full moon and storm break the fleet",
+  "facts": [
+    "full-moon-breaks-the-fleet",
+    "landmark-full-moon-date"
+  ],
+  "who": [
+    "caesar",
+    "britons"
+  ],
+  "where": {
+    "place": "landing-in-britain",
+    "sure": "stated",
+    "from": [
+      "full-moon-breaks-the-fleet"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "full-moon-breaks-the-fleet"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "55-08",
+      "to": "55-08",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "first-landing-in-britain"
+  ]
+}

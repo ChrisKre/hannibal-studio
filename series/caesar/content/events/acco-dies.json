@@ -1,0 +1,45 @@
+{
+  "title": "Acco is put to death at Durocortorum",
+  "facts": [
+    "acco-is-executed",
+    "goldsworthy-durocortorum-is-reims",
+    "goldsworthy-acco-shocks-the-chiefs"
+  ],
+  "who": [
+    "caesar",
+    "acco",
+    "senones",
+    "carnutes"
+  ],
+  "where": {
+    "place": "durocortorum",
+    "sure": "stated",
+    "from": [
+      "acco-is-executed"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "acco-is-executed"
+      ]
+    },
+    {
+      "who": "acco",
+      "from": [
+        "acco-is-executed"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "53",
+      "to": "53",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "sugambri-at-atuatuca"
+  ]
+}

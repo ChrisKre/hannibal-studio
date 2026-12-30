@@ -1,0 +1,18 @@
+{
+  "claim": "Where the Usipetes and Tencteri were killed is much debated: Caesar names the place where Meuse and Rhine meet, but the Landmark editor believes it was where the Moselle meets the Rhine, at today’s Koblenz",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-4-15",
+      "words": "ad confluentem Mosae et Rheni"
+    },
+    {
+      "source": "landmark-caesar-2017-p116"
+    }
+  ],
+  "status": "compared",
+  "hook": "One word in an old manuscript may move the place across a country",
+  "compared": {
+    "hash": "d031c06a5485d612e7ff292b4d586183c5224f3507e47a58ae119ba5f0d7b2a0"
+  }
+}

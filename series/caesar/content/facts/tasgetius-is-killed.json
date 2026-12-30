@@ -1,0 +1,31 @@
+{
+  "claim": "Tasgetius, whom Caesar had made king of the Carnutes as his forefathers had been, was killed by his enemies in the third year of his rule; Caesar sent a legion there for the winter",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-5-25",
+      "words": "Erat in Carnutibus summo loco natus Tasgetius"
+    },
+    {
+      "source": "caesar-gallic-latin-5-25",
+      "words": "maiorum locum restituerat"
+    },
+    {
+      "source": "caesar-gallic-latin-5-25",
+      "words": "Tertium iam hunc annum regnantem inimici"
+    },
+    {
+      "source": "caesar-gallic-latin-5-25",
+      "words": "interfecerunt"
+    },
+    {
+      "source": "caesar-gallic-latin-5-25",
+      "words": "in Carnutes proficisci iubet ibique hiemare"
+    }
+  ],
+  "status": "compared",
+  "hook": "A king by Caesar’s favour is dead",
+  "compared": {
+    "hash": "883f16a5d681541f3cb959d86aae309ec8e419c3b12e28127a4352ed463a0efb"
+  }
+}

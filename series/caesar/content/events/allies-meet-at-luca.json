@@ -1,0 +1,50 @@
+{
+  "title": "Pompey and Crassus renew the pact with Caesar at Luca",
+  "facts": [
+    "luca-five-more-years",
+    "goldsworthy-crassus-perhaps-not-at-luca"
+  ],
+  "who": [
+    "caesar",
+    "pompey",
+    "marcus-crassus"
+  ],
+  "where": {
+    "place": "luca",
+    "sure": "stated",
+    "from": [
+      "luca-five-more-years"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "luca-five-more-years"
+      ]
+    },
+    {
+      "who": "pompey",
+      "from": [
+        "luca-five-more-years"
+      ]
+    },
+    {
+      "who": "marcus-crassus",
+      "from": [
+        "luca-five-more-years"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "56",
+      "to": "56",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "first-winter-in-gaul",
+    "fight-at-octodurus"
+  ]
+}

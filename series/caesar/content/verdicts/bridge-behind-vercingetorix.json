@@ -1,0 +1,8 @@
+{
+  "fact": "bridge-behind-vercingetorix",
+  "hash": "24de0d71a9871979a95c3de409d183de7b11ed805b19f76c10070f1b8dcdfcf6",
+  "verdict": "supported",
+  "reason": "7.34.3 broken bridges; 7.35.2-5 woods, two legions, disguised march, surviving piles.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

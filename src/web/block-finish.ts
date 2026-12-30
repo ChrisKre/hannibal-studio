@@ -6,6 +6,10 @@ import * as T from "three";
 import type { Troops } from "../scene/model.ts";
 import type { Hour } from "./block-light.ts";
 import { F, FINISH, NOISE } from "./block-material.ts";
+import { WEATHER_GLSL, weatherUniforms } from "./block-weather.ts";
+import style from "../../data/block-style.json" with { type: "json" };
+
+const GRADE = style.air.grade;
 
 // ---------- hollows, ink and the grade, over the finished picture
 // A pixel's place comes from its whole number, never from a value the card interpolates: a card may round that differently
@@ -32,16 +36,19 @@ return mix(mix(texelFetch(S,at(i),0).xyz,texelFetch(S,at(i+vec2(1.,0.)),0).xyz,f
 vec3 nn(vec2 q){return soft(N,q)*2.-1.;}
 float ink(vec2 q){return texelFetch(N,at(q),0).a;}
 float grit(uvec2 p){uint h=p.x*1597334677u^p.y*3812015801u;h=(h^(h>>15u))*2246822519u;h^=h>>13u;return float(h&65535u)/65535.;}
+${WEATHER_GLSL}
 vec3 finish(vec2 q){vec2 v=q/size;float w=max(1.,floor(lw*${F(FINISH.ink.width)}*(.7+.75*n1(q/(46.*lw)))+.5));vec2 e=vec2(w);
 float d=z(q),a=z(q+vec2(e.x,0.)),b=z(q-vec2(e.x,0.)),c=z(q+vec2(0.,e.y)),f=z(q-vec2(0.,e.y));
 float dd=(abs(a+b-2.*d)+abs(c+f-2.*d))/mpp;float E=smoothstep(2.2,6.,dd/w);
 float dn=max(length(nn(q+vec2(e.x,0.))-nn(q-vec2(e.x,0.))),length(nn(q+vec2(0.,e.y))-nn(q-vec2(0.,e.y))));E=max(E,smoothstep(.75,1.15,dn)*.9);
 float own=min(ink(q),min(min(ink(q+vec2(e.x,0.)),ink(q-vec2(e.x,0.))),min(ink(q+vec2(0.,e.y)),ink(q-vec2(0.,e.y)))));if(own>.25&&own<.75)E=0.;
 float oc=0.,ow=1e-4;for(int j=0;j<4;j++)for(int i=0;i<4;i++){vec2 u=q+(vec2(float(i),float(j))-1.5)*2.;float k=1./(1.+max(0.,abs(z(u)-d)/(mpp*lw)-9.));oc+=k*texelFetch(A,at(u)/2,0).r;ow+=k;}
-vec3 o=soft(C,q)*tint*lift*mix(vec3(1.),vec3(${FINISH.hollows.colour.map(F)}),oc/ow);
-o=mix(o,vec3(.016,.012,.022),E*${F(FINISH.ink.strength)});o=pow(clamp(o,0.,1.),vec3(1./2.2));
-float L=dot(o,vec3(.3,.59,.11));o=mix(vec3(L),o,.84);o=mix(o*vec3(.84,.94,1.12),o*vec3(1.1,1.0,.86),smoothstep(.12,.6,L));o=mix(o,o*o*(3.-2.*o),.55);
-vec2 r=(v-.5)*vec2(1.25,1.1);o*=1.-.5*smoothstep(.3,.9,length(r));return o;}
+vec3 o=soft(C,q)*tint*lift;float own_=dot(o,vec3(.3,.59,.11));o*=mix(vec3(1.),vec3(${GRADE.hollows.map(F)}),oc/ow*(1.-.6*smoothstep(.6,2.,own_)));
+o=mix(o,vec3(.010,.008,.016),E*${F(FINISH.ink.strength)});if(wx.x+wx.y+wx.z>.001)o=weather(o,q);
+// Bright fire rolls off softly instead of turning white.
+o*=1.12;o=o*(1.+o*.10)/(1.+o*.66);o=pow(clamp(o,0.,1.),vec3(1./2.2));
+float L=dot(o,vec3(.3,.59,.11));o=mix(vec3(L),o,mix(${GRADE.saturation.map(F)},smoothstep(.04,.30,L)));o=mix(o*vec3(${GRADE.dark.map(F)}),o*vec3(${GRADE.light.map(F)}),smoothstep(.10,.52,L));o=mix(o,o*o*(3.-2.*o),${F(GRADE.contrast)});
+vec2 r=(v-.5)*vec2(1.25,1.1);o*=1.-${F(GRADE.edge)}*smoothstep(.34,.92,length(r));return o;}
 void main(){vec3 o=vec3(0.);for(int j=0;j<sub;j++)for(int i=0;i<sub;i++)o+=finish((floor(gl_FragCoord.xy)+(vec2(float(i),float(j))+.5)/float(sub))*ss);
 o/=float(sub*sub);o+=(grit(uvec2(gl_FragCoord.xy))-.5)*.018;gl_FragColor=vec4(o,1.);}`;
 
@@ -57,7 +64,8 @@ export function fineness(look: Troops, ss: number, h: number): [ss: number, poin
 }
 
 export class Finish {
-  private readonly post: T.ShaderMaterial;
+  /** Its uniforms take the weather too (block-weather.ts). */
+  readonly post: T.ShaderMaterial;
   private readonly hollow: T.ShaderMaterial;
   private readonly sheet: T.Mesh;
   private readonly flat = new T.Scene();
@@ -68,7 +76,7 @@ export class Finish {
 
   constructor(nz: T.Texture) {
     this.post = new T.ShaderMaterial({
-      uniforms: { nz: { value: nz }, C: { value: null }, N: { value: null }, A: { value: null }, D: { value: null }, size: { value: new T.Vector2() }, near: { value: 1 }, far: { value: 2 }, lw: { value: 1 }, mpp: { value: 1 }, lift: { value: 1 }, ss: { value: new T.Vector2() }, sub: { value: 1 }, tint: { value: new T.Vector3(1, 1, 1) } },
+      uniforms: { nz: { value: nz }, C: { value: null }, N: { value: null }, A: { value: null }, D: { value: null }, size: { value: new T.Vector2() }, near: { value: 1 }, far: { value: 2 }, lw: { value: 1 }, mpp: { value: 1 }, lift: { value: 1 }, ss: { value: new T.Vector2() }, sub: { value: 1 }, tint: { value: new T.Vector3(1, 1, 1) }, ...weatherUniforms() },
       vertexShader: "void main(){gl_Position=vec4(position.xy,0.,1.);}",
       fragmentShader: POST_FS,
       depthTest: false,

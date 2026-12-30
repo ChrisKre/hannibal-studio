@@ -1,0 +1,35 @@
+{
+  "claim": "Dumnorix of the Aedui begged in vain not to be taken along to Britain and rode off with the riders of his people while the army was boarding; Caesar sent a large part of his cavalry after him with the order to kill him if he resisted, and Dumnorix died shouting that he was a free man of a free people",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-5-6",
+      "words": "omnibus primo precibus petere contendit ut in Gallia relinqueretur"
+    },
+    {
+      "source": "caesar-gallic-latin-5-7",
+      "words": "Dumnorix cum equitibus Aeduorum a castris insciente Caesare domum discedere coepit"
+    },
+    {
+      "source": "caesar-gallic-latin-5-7",
+      "words": "intermissa profectione"
+    },
+    {
+      "source": "caesar-gallic-latin-5-7",
+      "words": "si vim faciat neque pareat, interfici iubet"
+    },
+    {
+      "source": "caesar-gallic-latin-5-7",
+      "words": "saepe clamitans liberum se liberaeque esse civitatis"
+    },
+    {
+      "source": "caesar-gallic-latin-5-7",
+      "words": "circumsistunt hominem atque interficiunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "The fleet waits until one man is dead",
+  "compared": {
+    "hash": "283aa2a6e4b1d0e3de77d9622111dbe7aef04845935958a0d848b7500ebd2182"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy writes that the public flogging and killing of Acco shocked the leaders of Gaul even more than the death of Dumnorix, and he sees in it the spark of the great revolt",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p312"
+    },
+    {
+      "source": "goldsworthy-caesar-2006-p317"
+    }
+  ],
+  "status": "compared",
+  "hook": "One execution too many",
+  "compared": {
+    "hash": "4932c98bad32ffd2edf48acb4c6a32b0dfa7e65c74e3d8fe1cb294cf22492232"
+  }
+}

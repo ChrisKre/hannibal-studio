@@ -1,0 +1,17 @@
+{
+  "claim": "Alesia lay on Mont Auxois, above today’s Alise-Sainte-Reine; digs under Napoleon III and later found Roman siege works there that largely match Caesar’s account",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p250"
+    },
+    {
+      "source": "goldsworthy-caesar-2006-p337"
+    }
+  ],
+  "status": "compared",
+  "hook": "The trenches have been found",
+  "compared": {
+    "hash": "ecd98f1698882a802875e161f51acbaaf953e777d6113c6ee47e3cda92aa1123"
+  }
+}

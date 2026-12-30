@@ -1,0 +1,15 @@
+{
+  "claim": "From there Caesar came into the land of the Ambiani, who surrendered at once with everything they had",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-2-15",
+      "words": "in fines Ambianorum pervenit; qui se suaque omnia sine mora dediderunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "The next people does not even wait",
+  "compared": {
+    "hash": "19226892fcf9d26a29ef3cd3e640eb710666f6f5163098715cd37df7235cc065"
+  }
+}

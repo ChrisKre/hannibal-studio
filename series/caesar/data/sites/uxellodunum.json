@@ -1,0 +1,14 @@
+{
+  "name": "Uxellodunum",
+  "point": [
+    1.58896,
+    44.76979
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "138636",
+    "url": "https://pleiades.stoa.org/places/138636",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "rough"
+  }
+}

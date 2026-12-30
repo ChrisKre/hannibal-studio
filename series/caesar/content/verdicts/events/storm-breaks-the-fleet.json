@@ -1,0 +1,8 @@
+{
+  "event": "storm-breaks-the-fleet",
+  "hash": "2128a207b931853cdbbdecbcc5ee03ac016893d560826639130d911da5e47d7b",
+  "verdict": "supported",
+  "reason": "4.29 beached ships, 4.31 Caesar there; p127 supports August by solar year.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

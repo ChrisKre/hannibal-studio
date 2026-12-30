@@ -1,0 +1,8 @@
+{
+  "fact": "caesar-leaves-britain-before-the-equinox",
+  "hash": "922bef85464c7608d5a52f7d630645665f17e9dd79f5d222d69302f357c69639",
+  "verdict": "supported",
+  "reason": "4.34.5, 4.35, 4.36.2-3 and 4.38.4 say every part.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

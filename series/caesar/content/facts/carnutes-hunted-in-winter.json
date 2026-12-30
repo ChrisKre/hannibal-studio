@@ -1,0 +1,27 @@
+{
+  "claim": "In the worst weather Caesar put his soldiers under the roofs of Cenabum and sent riders after the Carnutes, who had fled from their villages; driven from their houses, many of them died and the rest scattered among their neighbours",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-8-5",
+      "words": "desertis vicis oppidisque"
+    },
+    {
+      "source": "caesar-gallic-latin-8-5",
+      "words": "in oppido Carnutum Cenabo castra ponit"
+    },
+    {
+      "source": "caesar-gallic-latin-8-5",
+      "words": "cum tectis expulsi nullo loco diutius consistere auderent"
+    },
+    {
+      "source": "caesar-gallic-latin-8-5",
+      "words": "dispersi magna parte amissa suorum dissipantur in finitimas civitates"
+    }
+  ],
+  "status": "compared",
+  "hook": "The soldiers have roofs, the Carnutes have none",
+  "compared": {
+    "hash": "60b1e445704524d39d8862d9011845f872d308a3ed8c900d43027504e2814c0b"
+  }
+}

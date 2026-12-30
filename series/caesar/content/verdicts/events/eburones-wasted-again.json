@@ -1,0 +1,8 @@
+{
+  "event": "eburones-wasted-again",
+  "hash": "9ba885a5215682bd03c510c6098ce37ed5a3be45fae102c74eb33da0b0396be7",
+  "verdict": "supported",
+  "reason": "8.24 [4] tells it, 5.24 [4] links Ambiorix and Eburones; year guessed.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

@@ -1,0 +1,43 @@
+{
+  "title": "The Aedui turn away from Rome",
+  "facts": [
+    "aedui-burn-noviodunum"
+  ],
+  "who": [
+    "aedui"
+  ],
+  "where": {
+    "place": "noviodunum-of-the-aedui",
+    "sure": "stated",
+    "from": [
+      "aedui-burn-noviodunum"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "52",
+      "to": "52",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "battle-of-gergovia"
+  ],
+  "changes": [
+    {
+      "area": "aedui",
+      "holder": "gauls",
+      "kind": "ruled",
+      "facts": [
+        "aedui-burn-noviodunum"
+      ]
+    },
+    {
+      "place": "noviodunum-of-the-aedui",
+      "holder": "gauls",
+      "facts": [
+        "aedui-burn-noviodunum"
+      ]
+    }
+  ]
+}

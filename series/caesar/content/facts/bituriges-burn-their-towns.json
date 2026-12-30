@@ -1,0 +1,35 @@
+{
+  "claim": "To starve the Romans, more than twenty towns of the Bituriges were set on fire in a single day; for Avaricum the Bituriges fell at the feet of the others, and Vercingetorix gave way against his own advice",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-15",
+      "words": "uno die amplius XX urbes Biturigum incenduntur"
+    },
+    {
+      "source": "caesar-gallic-latin-7-15",
+      "words": "Procumbunt omnibus Gallis ad pedes Bituriges"
+    },
+    {
+      "source": "caesar-gallic-latin-7-15",
+      "words": "Datur petentibus venia dissuadente primo Vercingetorige, post concedente"
+    },
+    {
+      "source": "caesar-gallic-latin-7-13",
+      "words": "Caesar ad oppidum Avaricum"
+    },
+    {
+      "source": "caesar-gallic-latin-7-13",
+      "words": "profectus est"
+    },
+    {
+      "source": "caesar-gallic-latin-7-14",
+      "words": "pabulatione et commeatu Romani prohibeantur"
+    }
+  ],
+  "status": "compared",
+  "hook": "One town is spared, and it is the one Caesar wants",
+  "compared": {
+    "hash": "e5a391fa7dba3679521b2f1aae4018c9ac0b011f1bb642c421f5723f90dd0c78"
+  }
+}

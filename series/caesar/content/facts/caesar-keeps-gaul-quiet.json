@@ -1,0 +1,23 @@
+{
+  "claim": "In the winter at Nemetocenna among the Belgae Caesar wanted no new war before he left: he honoured the peoples, gave their leaders rich gifts, laid no new burdens on them and, writes Hirtius, easily kept tired Gaul at peace",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-8-46",
+      "words": "hibernatque Nemetocennae"
+    },
+    {
+      "source": "caesar-gallic-latin-8-49",
+      "words": "honorifice civitates appellando, principes maximis praemiis adficiendo, nulla onera iniungendo defessam tot adversis proeliis Galliam"
+    },
+    {
+      "source": "caesar-gallic-latin-8-49",
+      "words": "facile in pace continuit"
+    }
+  ],
+  "status": "compared",
+  "hook": "The war ends with gifts",
+  "compared": {
+    "hash": "c78608c36c3b0e218a301ebae1c60edd9cf48caeb97fcb2da029ed69a58fa669"
+  }
+}

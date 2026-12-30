@@ -1,0 +1,27 @@
+{
+  "claim": "The centurion Marcus Petronius was surrounded at the gate of Gergovia and already badly wounded; he told his men to save themselves, attacked alone, drove the enemy back a little from the gate and fell",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-50",
+      "words": "Marcus Petronius"
+    },
+    {
+      "source": "caesar-gallic-latin-7-50",
+      "words": "quos cupiditate gloriae adductus in periculum deduxi"
+    },
+    {
+      "source": "caesar-gallic-latin-7-50",
+      "words": "in medios hostes irrupit duobusque interfectis reliquos a porta paulum summovit"
+    },
+    {
+      "source": "caesar-gallic-latin-7-50",
+      "words": "ita pugnans post paulum concidit ac suis saluti fuit"
+    }
+  ],
+  "status": "compared",
+  "hook": "He says that he led them into danger out of thirst for glory",
+  "compared": {
+    "hash": "3a38f73fd590971637d451968b4ce06974e2139394b1d170eea98b164333874b"
+  }
+}

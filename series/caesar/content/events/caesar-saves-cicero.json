@@ -1,0 +1,42 @@
+{
+  "title": "Caesar relieves the camp of Cicero",
+  "facts": [
+    "caesar-relieves-cicero"
+  ],
+  "who": [
+    "caesar",
+    "quintus-cicero",
+    "nervii"
+  ],
+  "where": {
+    "place": "camp-of-quintus-cicero",
+    "sure": "stated",
+    "from": [
+      "caesar-relieves-cicero"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "caesar-relieves-cicero"
+      ]
+    },
+    {
+      "who": "quintus-cicero",
+      "from": [
+        "caesar-relieves-cicero"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "54",
+      "to": "54",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "siege-of-ciceros-camp"
+  ]
+}

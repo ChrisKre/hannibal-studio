@@ -1,0 +1,17 @@
+{
+  "claim": "The Landmark edition says that Caesar’s camp on the Aisne is usually placed at Berry-au-Bac, where ditches and walls were found under Napoleon III, though it notes that the likely sites do not fit Caesar’s description in every point",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p56"
+    },
+    {
+      "source": "landmark-caesar-2017-p55"
+    }
+  ],
+  "status": "compared",
+  "hook": "An emperor’s colonel digs for another commander’s camp",
+  "compared": {
+    "hash": "1039c41e3153f355ed080d6822ac0f664fe6aa6230b6f772f822721ef64c623c"
+  }
+}

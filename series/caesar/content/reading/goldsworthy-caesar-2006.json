@@ -249,6 +249,948 @@
       ],
       "note": "Endnote 25: Caesar 1.30-33"
     },
+    "p225": {
+      "date": "2026-12-30",
+      "hash": "9fe62f4d5f107eb5989d11ea19fe604346defa3b064ddc2c838caed0233133dc",
+      "facts": [],
+      "covered": [],
+      "note": "58 BC, Ariovistus"
+    },
+    "p226": {
+      "date": "2026-12-30",
+      "hash": "a82c8284ff34e32175061a4a7d7a1883712cd56411ee6500379f6455c3ed6a76",
+      "facts": [],
+      "covered": [],
+      "note": "58 BC, Ariovistus"
+    },
+    "p227": {
+      "date": "2026-12-30",
+      "hash": "d9d9be9245015754b138077ca38d38afdabeae9f544ee21950ebf758dfccb104",
+      "facts": [],
+      "covered": [],
+      "note": "58 BC, Ariovistus"
+    },
+    "p228": {
+      "date": "2026-12-30",
+      "hash": "c37ab46a8d4e2944ec10cca0ab2ef3845c833b73deb19010418508ec57f539a9",
+      "facts": [],
+      "covered": [],
+      "note": "58 BC, Ariovistus"
+    },
+    "p229": {
+      "date": "2026-12-30",
+      "hash": "2d20626701e45839820f1fa94e94d3d62873d1e9de557b199f9e1bce222f3428",
+      "facts": [],
+      "covered": [],
+      "note": "58 BC, Ariovistus"
+    },
+    "p230": {
+      "date": "2026-12-30",
+      "hash": "8462e02d4457b95ab3ca9c0ee294b2f63c134d8cb81f6cfe8f13cd71d3f91121",
+      "facts": [],
+      "covered": [],
+      "note": "58 BC, Ariovistus"
+    },
+    "p231": {
+      "date": "2026-12-30",
+      "hash": "334ff568d437fd58a93441338694f7b1e2ad761539cd5cc4398feb8c0ba47b9a",
+      "facts": [],
+      "covered": [],
+      "note": "58 BC, Ariovistus"
+    },
+    "p232": {
+      "date": "2026-12-30",
+      "hash": "09575f8f42f6f6e85b426ac0ada06380d52e56b53891251ce992a2d6f57a92b1",
+      "facts": [],
+      "covered": [],
+      "note": "58 BC, Ariovistus"
+    },
+    "p233": {
+      "date": "2026-12-30",
+      "hash": "9e1c1cd6121654fa0ffb787592f4a1c1de2f98e97ba2cc9a22e09f53f02152b1",
+      "facts": [],
+      "covered": [],
+      "note": "58 BC, Ariovistus"
+    },
+    "p234": {
+      "date": "2026-12-30",
+      "hash": "b76d6481b16e1ca4817e054d32eed48199e9b7514231ac8f4ffa2fb091d3c7d7",
+      "facts": [],
+      "covered": [],
+      "note": "58 BC, Ariovistus"
+    },
+    "p235": {
+      "date": "2026-12-30",
+      "hash": "4590882aeae74451e87dbeb62fdb15e7fb0123f6194533cfb3b904354aa67e62",
+      "facts": [],
+      "covered": [],
+      "note": "57 BC, the Belgae"
+    },
+    "p236": {
+      "date": "2026-12-30",
+      "hash": "1d4f86e71ac6d960ba807fd809863590917539ab6dbaa4a579c1b99295f18a91",
+      "facts": [],
+      "covered": [],
+      "note": "57 BC, the Belgae"
+    },
+    "p237": {
+      "date": "2026-12-30",
+      "hash": "e4347b9aa2033c71cf5ef45bdb423b68b95497c8a943caef7ae2600f8a2d9b6c",
+      "facts": [],
+      "covered": [],
+      "note": "57 BC, the Belgae"
+    },
+    "p238": {
+      "date": "2026-12-30",
+      "hash": "61e34026e7ceaa8c166e264674ee33b42ac4e0b36888306aca89319bedb2186e",
+      "facts": [],
+      "covered": [],
+      "note": "57 BC, the Belgae"
+    },
+    "p239": {
+      "date": "2026-12-30",
+      "hash": "7e20b5143d7baa3c9d346ac56557771bef302cc48ec58fdacc6b4c51a344aa6c",
+      "facts": [],
+      "covered": [],
+      "note": "57 BC, the Belgae"
+    },
+    "p240": {
+      "date": "2026-12-30",
+      "hash": "035a5a0b0104e2a097828f46474c2414236cfd81b48b8778cdc0459583a0c157",
+      "facts": [
+        "landmark-bibrax-near-the-aisne"
+      ],
+      "covered": [],
+      "note": "57 BC, the Belgae"
+    },
+    "p241": {
+      "date": "2026-12-30",
+      "hash": "0378329b729f75b5a76ac50dcd142bcca8cdb6dcd4cde17f20b2e0b55277eb69",
+      "facts": [],
+      "covered": [],
+      "note": "57 BC, the Belgae"
+    },
+    "p242": {
+      "date": "2026-12-30",
+      "hash": "48436f46344b2dfd6feba47ce48ce603103007d33ae59b6c6191ca1c4877a3ba",
+      "facts": [
+        "landmark-noviodunum-near-soissons"
+      ],
+      "covered": [],
+      "note": "57 BC, the Belgae"
+    },
+    "p243": {
+      "date": "2026-12-30",
+      "hash": "e99853e1ba9976e6f29e27b8f71290f6e5db4b07c682c1afbcd05aa3e5d2d8ed",
+      "facts": [],
+      "covered": [],
+      "note": "57 BC, the Belgae"
+    },
+    "p244": {
+      "date": "2026-12-30",
+      "hash": "4c738ad12842d203fa72867a2103fe41a8800646335d98a9b1700124d5469a61",
+      "facts": [
+        "landmark-sabis-is-the-sambre"
+      ],
+      "covered": [],
+      "note": "57 BC, the Belgae"
+    },
+    "p246": {
+      "date": "2026-12-30",
+      "hash": "817d88fae672cd8d7ac92fcd65ba0ba7a2cba4cdda14a11f282befcf4cc0e1d5",
+      "facts": [],
+      "covered": [],
+      "note": "57 BC, the Belgae"
+    },
+    "p247": {
+      "date": "2026-12-30",
+      "hash": "bb3a556a24e667eb0882dcbf011907c61de3c303ab28fca49628013f5ab1def2",
+      "facts": [],
+      "covered": [],
+      "note": "57 BC, the Belgae"
+    },
+    "p248": {
+      "date": "2026-12-30",
+      "hash": "dd746cdc213fee3c3b5f365296ccf160e38ea8f932035a7f74aec25ef363d956",
+      "facts": [],
+      "covered": [],
+      "note": "57 BC, the Belgae"
+    },
+    "p249": {
+      "date": "2026-12-30",
+      "hash": "26d36b9bc55a77c05cf97d05f215a915da954a9a85f6415a328eeab87a15424d",
+      "facts": [],
+      "covered": [],
+      "note": "57 BC, the Belgae"
+    },
+    "p250": {
+      "date": "2026-12-30",
+      "hash": "6e51a83441eb4c62f6fb60f927d9500a9344512d959738cdb7bde25deb4f3169",
+      "facts": [
+        "goldsworthy-nervii-losses-too-high"
+      ],
+      "covered": [],
+      "note": "57 BC, the Belgae"
+    },
+    "p251": {
+      "date": "2026-12-30",
+      "hash": "45924b28b8c07c011fe2939d0afec35c0b9f250f2e1b113f1ad7a144e9723294",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p252": {
+      "date": "2026-12-30",
+      "hash": "1fe10b14ac119e65a269d0284e50334d8b76213a1d2883e18363e389c551120f",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p253": {
+      "date": "2026-12-30",
+      "hash": "f83f72bcd99f7eac8a3e53ef43dfa16efc9c6c40b805c1e7967d95e4cd7820af",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p254": {
+      "date": "2026-12-30",
+      "hash": "43127f2e568b052ce57e3d9c820371e7615d40a01c43de265db18070e270df92",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p255": {
+      "date": "2026-12-30",
+      "hash": "b8904648fbce4abddcf9bbd915af434f1ddf7798dca97174447dbfd78205e5cd",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p256": {
+      "date": "2026-12-30",
+      "hash": "8d4cae5d5dffc2a64620ab7283debedfb901a09fe48e0275379879624670bb6c",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p257": {
+      "date": "2026-12-30",
+      "hash": "00ffb1c3f6da6e602d0b5bbfd8b90a8576a9214a085a48711ca6fd205ef80934",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p258": {
+      "date": "2026-12-30",
+      "hash": "61b7352c1b2d62ab5451c0be57f38b3bb7a92ab217a34ab2d0c29c754427c609",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p259": {
+      "date": "2026-12-30",
+      "hash": "6611530ba7b3441767d5c5f64bfdac37016ec354923fd21ced404e3711bdfab0",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p260": {
+      "date": "2026-12-30",
+      "hash": "5b7f3285f8e1c12f21508a01d855a325bc3b24bc0e44ea65c69f0629f1cde486",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p261": {
+      "date": "2026-12-30",
+      "hash": "9b9f4cf60f7280bb8351b7cee3623c4763fa75b1bb0907ccfbc6a4a83bb039fa",
+      "facts": [
+        "goldsworthy-crassus-perhaps-not-at-luca"
+      ],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p262": {
+      "date": "2026-12-30",
+      "hash": "2e536e0c3116fb08b84b3e33637406f21e3e6da220a89855be6645109b160929",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p263": {
+      "date": "2026-12-30",
+      "hash": "ce36a109864373d2119e16e8e176de5d6865e99db03d16dea362f63602075499",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p264": {
+      "date": "2026-12-30",
+      "hash": "3b6de2ffaff91027043311b3d061b5ff77c813be4c1805679165d80dab23973c",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p265": {
+      "date": "2026-12-30",
+      "hash": "e46e3ee0807c52fd00e4960c71900eee4fa7858c53ef635102285a9275937818",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p266": {
+      "date": "2026-12-30",
+      "hash": "8e86f1c7904a398a40b979a9b1eaaf793208202d62480209ee1b00de100b7d24",
+      "facts": [
+        "goldsworthy-not-all-veneti-sold"
+      ],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p267": {
+      "date": "2026-12-30",
+      "hash": "700bf8138b0c8497dc0adce52630003080221abfd67090e94bf94c27820bd4d9",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p268": {
+      "date": "2026-12-30",
+      "hash": "7daf68152ad10cc487fcac3b2ccfce3524dc091b542be3e6c85bd5496a607539",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p269": {
+      "date": "2026-12-30",
+      "hash": "f3396a42a506a81f15bea126b26612c99a4a8212b1aa62ad6e98da6207b8a782",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p270": {
+      "date": "2026-12-30",
+      "hash": "29fa39ff62bff0815b80783e8bf6c437ee3447554942ef712755a40f343b3e96",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p271": {
+      "date": "2026-12-30",
+      "hash": "5a517869889966adfd3fffd42ad24f9f1f1787f2b4760555e4d0aa7b24c05566",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p272": {
+      "date": "2026-12-30",
+      "hash": "8a1015a8449dd80de8606f32d43fb83ff31472f472b1a68013577f8a6228f240",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p273": {
+      "date": "2026-12-30",
+      "hash": "7059701da51495c71664ce529285ab691f76e436ddbd59c162599121fc963f1e",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p274": {
+      "date": "2026-12-30",
+      "hash": "1d3f3b3ad908cf74f1fc73d819237db8cdd0b5818bbb1af048cca7cb7447a223",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p275": {
+      "date": "2026-12-30",
+      "hash": "e7dead15e308a4c691f256de58d53b03c7bbce4f7f3d4bc0fe304b446b3ce3ce",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p276": {
+      "date": "2026-12-30",
+      "hash": "6088a28e21d4723daa07c9150b15edb5ff40b7b7b28a8833f5a300c79d665c48",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p277": {
+      "date": "2026-12-30",
+      "hash": "fb76f84b7349c4687ae149174c751cde86840b3834bdaec34f2b33764681b3db",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p278": {
+      "date": "2026-12-30",
+      "hash": "e4f9bb22310a8152a520b79330517a7b5487520f870fbbc99dbca03626ca76c0",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p279": {
+      "date": "2026-12-30",
+      "hash": "f76db2e51f8dfc1ed8844896a3a230453ea4c3bff8ca008ffd6558e20607c167",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p280": {
+      "date": "2026-12-30",
+      "hash": "bc6816ef82cf73794d2c112720763f546e105200bde15fc87fc7d76a81d6d051",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p281": {
+      "date": "2026-12-30",
+      "hash": "5942297f61166b45f68c5018cafbe872f6db4faea8f0483f761c4a32093b51cd",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p282": {
+      "date": "2026-12-30",
+      "hash": "3272e95dca0626b9daa99ae67dbd6539e0c33d84bfb8e5025b3936c13c56af66",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p283": {
+      "date": "2026-12-30",
+      "hash": "28d7d3be8b72712e4d3b2d0c3aa4b4480b5ed87b2e09436e2af0d6c2a989cb6c",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p284": {
+      "date": "2026-12-30",
+      "hash": "f310f6d2ff4b97ac6640212200845720e4c7ab5ff861a4436846cac80eb4a65a",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p285": {
+      "date": "2026-12-30",
+      "hash": "98193de96d7b469d46d88fe822dbfead05643fa778a0f554f0437a5d649a2917",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p286": {
+      "date": "2026-12-30",
+      "hash": "199eabd43ca3c261c2428c4dec66a810ab689ad450686909c7009be34ca46256",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p287": {
+      "date": "2026-12-30",
+      "hash": "5fd4c2f0c24ba3ccd2269f7c3204d2f62306329094bfbb31db3ac7c7f4ec5401",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p288": {
+      "date": "2026-12-30",
+      "hash": "ab517d6bc5c8adaa6c83a6b4b7752b0e324a82999d3667de48df3f427eb2b16c",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p289": {
+      "date": "2026-12-30",
+      "hash": "149b0e45733d9dfe05f309058a4bc2eb75d7d118114a4e4388d6187ee66c2033",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p290": {
+      "date": "2026-12-30",
+      "hash": "60cec25844829aa4a98c514b8f0aa89ac25a6af443a4e64baf3046307f8a4708",
+      "facts": [
+        "goldsworthy-thames-crossing-unknown"
+      ],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p291": {
+      "date": "2026-12-30",
+      "hash": "5cb08c79f9349af2c3ea4242d83c94dfb00c742132bc12767a86f049821a597a",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p292": {
+      "date": "2026-12-30",
+      "hash": "3c0be3ce604714f9343c3896f9a4974a5d210fddf635806ef97f3f7993480e3b",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p293": {
+      "date": "2026-12-30",
+      "hash": "b3b16ad4d40f0d732b9e648ba466affa5f3884412937535c50a9b2f1bd98e5c8",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p294": {
+      "date": "2026-12-30",
+      "hash": "eb3429ccbd7752866f554f756da7c9c01ecc8dcd042b3add41c7e98ead33f638",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p295": {
+      "date": "2026-12-30",
+      "hash": "3db25d735531b0520510edb25561c8f64dd770a69a181274d910333980a3cf4c",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p296": {
+      "date": "2026-12-30",
+      "hash": "f297b9b5c42e173e5d7907e24a22d5495f8a1b530820ee8ca9e2b8033b91147c",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p297": {
+      "date": "2026-12-30",
+      "hash": "62387a9eeb1edbf212b3d10574de537e8bb5dbd25a3bd7f948651d0d89f5849d",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p298": {
+      "date": "2026-12-30",
+      "hash": "cc59b71f0b270e502b736ced407cfc4eba21286b1f216358470ac6f6ffd9e68b",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p299": {
+      "date": "2026-12-30",
+      "hash": "6e26df4627641aa2e7ea792f45d7a302b0d82c5e7af3c23e8a824c53061f9083",
+      "facts": [
+        "goldsworthy-atuatuca-place-unknown"
+      ],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p300": {
+      "date": "2026-12-30",
+      "hash": "ccafbfb9d17b947392752db5f1802b8fd7b9275c588999057183b2c91a5f21f5",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p301": {
+      "date": "2026-12-30",
+      "hash": "df2a8f7e67235681403be524f2613e45e9444e87dca70ef9a7c22758bc5416e9",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p302": {
+      "date": "2026-12-30",
+      "hash": "580e4c046e868c577acd6228973c2e825e03226b0f58cd9e013e46bda486b1d7",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p303": {
+      "date": "2026-12-30",
+      "hash": "f93ebf5470e0dac42a16dc6335fb7e5129bf03c3a18135a8ef14287420097c96",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p304": {
+      "date": "2026-12-30",
+      "hash": "691b572292946fdb979e69f2ba3d53db05ecc474599dd03d758ae4408116f4ed",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p305": {
+      "date": "2026-12-30",
+      "hash": "1a5ce4e9c9d358cb49237b4c9a652bdceb1e2a1dedddc2307ee70c02e02178f3",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p306": {
+      "date": "2026-12-30",
+      "hash": "29efbc62ecdd5f6372470990a6c0a83deab75aac79e87cf5565fe76d91c5ee1f",
+      "facts": [
+        "three-new-legions"
+      ],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p307": {
+      "date": "2026-12-30",
+      "hash": "d68cc35f6d7dc522bdf02e8cfcb86044c8d4580d5f80613fa9f72270134476ab",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p308": {
+      "date": "2026-12-30",
+      "hash": "99c92e630640a9fe04912717d6ee5f0f3368af86fa2148cdc138358144738ee0",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p309": {
+      "date": "2026-12-30",
+      "hash": "3901c3f58aef463f29cac204fc04e08bfcb7d00c034b5ac46429ff1c4b5ae6f7",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p310": {
+      "date": "2026-12-30",
+      "hash": "03b8b0398a73a75fe22f5c7a67a532dd20fce01be8684aa51115a0950b1d57aa",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p311": {
+      "date": "2026-12-30",
+      "hash": "c76dfcf70abdc8070f5ecd78407b62dd87b7654c1720545d74fde6741555785c",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p312": {
+      "date": "2026-12-30",
+      "hash": "e632ca6bc54034c3c579f9233ca5ffc8db66f36f0e284ba3ea91f010bf406c44",
+      "facts": [
+        "goldsworthy-acco-shocks-the-chiefs",
+        "goldsworthy-durocortorum-is-reims"
+      ],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p313": {
+      "date": "2026-12-30",
+      "hash": "65a8c73416416ce003da37cbc31582f5fc9d17e0b2f9dd287ade73c5ee3f9943",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p314": {
+      "date": "2026-12-30",
+      "hash": "470e364d173405afe268a00432c2e054955baaf59662ae0888f75f8c6dd31272",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p315": {
+      "date": "2026-12-30",
+      "hash": "543f5aaf77cf761b9815a9334953641383c48fe91ee724ce32681db127fbefef",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p316": {
+      "date": "2026-12-30",
+      "hash": "bbca7550a4b85d9e56cf990a8426d0a8e77a08a3a3f690096d3f925e08a5f528",
+      "facts": [],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p317": {
+      "date": "2026-12-30",
+      "hash": "f428002f56392436b031b2e3186a600c87e807a89167bbda67a5669c203d8baf",
+      "facts": [
+        "goldsworthy-acco-shocks-the-chiefs"
+      ],
+      "covered": [],
+      "note": "56 to 53 BC"
+    },
+    "p318": {
+      "date": "2026-12-30",
+      "hash": "4c3c7ca03247c3ce83b9497f1db89a6105d1f1a92bfdf90b0e88515b0fc5e403",
+      "facts": [],
+      "covered": [],
+      "note": "52 BC, the great revolt"
+    },
+    "p319": {
+      "date": "2026-12-30",
+      "hash": "7655e57434745e8ddf5de0ab46944bbd9641e25f4e165d8f3a5653e7b859b7b2",
+      "facts": [
+        "goldsworthy-gergovia-near-clermont"
+      ],
+      "covered": [],
+      "note": "52 BC, the great revolt"
+    },
+    "p320": {
+      "date": "2026-12-30",
+      "hash": "e668b203b62e32b9c9b3087de33b36c60d868e592e9e77edfd42e10f56e804d5",
+      "facts": [],
+      "covered": [],
+      "note": "52 BC, the great revolt"
+    },
+    "p321": {
+      "date": "2026-12-30",
+      "hash": "176608290f357101ea5cf3fbba2eee77cd9111e6bf82c127e81d0f216665db24",
+      "facts": [],
+      "covered": [],
+      "note": "52 BC, the great revolt"
+    },
+    "p322": {
+      "date": "2026-12-30",
+      "hash": "4a795241e731938f0d969b1828031ae4944a20e433e02b03b04c03caf6db0899",
+      "facts": [],
+      "covered": [],
+      "note": "52 BC, the great revolt"
+    },
+    "p323": {
+      "date": "2026-12-30",
+      "hash": "199a3ab2c3299304fc7b765dd32e471f00f583e684fab0f8df303357af2dbc76",
+      "facts": [],
+      "covered": [],
+      "note": "52 BC, the great revolt"
+    },
+    "p324": {
+      "date": "2026-12-30",
+      "hash": "388c1130757b14db95333fb4a4c7ef2fca0c4f191ea020f0a59eb25e6a97d84b",
+      "facts": [],
+      "covered": [],
+      "note": "52 BC, the great revolt"
+    },
+    "p325": {
+      "date": "2026-12-30",
+      "hash": "32b8a9644a4499fef1f1d2eb601913adb65e65b5b4888e9e926f43e8b5c16e8d",
+      "facts": [],
+      "covered": [],
+      "note": "52 BC, the great revolt"
+    },
+    "p326": {
+      "date": "2026-12-30",
+      "hash": "3f0492f9b404f433d87e39dedb645d5e7fe08a4d5da3c3b4fdd5c3f3a822528c",
+      "facts": [],
+      "covered": [],
+      "note": "52 BC, the great revolt"
+    },
+    "p327": {
+      "date": "2026-12-30",
+      "hash": "14028b66567b500f668c2c6d7952a77ac9f2bf56a35c9495e93e5170be3e803f",
+      "facts": [],
+      "covered": [],
+      "note": "52 BC, the great revolt"
+    },
+    "p328": {
+      "date": "2026-12-30",
+      "hash": "8217de59eb9daa6f33dff5a216902176f3e36069aa8b4312e442462dcf82a32b",
+      "facts": [],
+      "covered": [],
+      "note": "52 BC, the great revolt"
+    },
+    "p329": {
+      "date": "2026-12-30",
+      "hash": "5b3e8ab716fa7ad07c5f61dd460f67d738b78be8de0c25cc71cb961acca20608",
+      "facts": [],
+      "covered": [],
+      "note": "52 BC, the great revolt"
+    },
+    "p330": {
+      "date": "2026-12-30",
+      "hash": "c07a6e4a910f91ac3ca1b7fffed765a3d914930a7bef60d04f9df2d85fa610cf",
+      "facts": [],
+      "covered": [],
+      "note": "52 BC, the great revolt"
+    },
+    "p331": {
+      "date": "2026-12-30",
+      "hash": "6bd5de5bf08581ed1285cacf8c16f068d95992f21b204beac12f25f42bda038a",
+      "facts": [],
+      "covered": [],
+      "note": "52 BC, the great revolt"
+    },
+    "p332": {
+      "date": "2026-12-30",
+      "hash": "791554f3e344718aff1df7903b0e6deaa93f49e3a78da246d1fcf4f6cd7b15a2",
+      "facts": [],
+      "covered": [],
+      "note": "52 BC, the great revolt"
+    },
+    "p333": {
+      "date": "2026-12-30",
+      "hash": "f7829cd5ef5a2ae8eacd84423db2235bae6aaeb8a486901351ba81fcb1d81f5a",
+      "facts": [],
+      "covered": [],
+      "note": "52 BC, the great revolt"
+    },
+    "p334": {
+      "date": "2026-12-30",
+      "hash": "212d89d3a256ee50f9c9646cd51d2951840c0957841d9e9f8a066d2814f8bc86",
+      "facts": [],
+      "covered": [],
+      "note": "52 BC, the great revolt"
+    },
+    "p335": {
+      "date": "2026-12-30",
+      "hash": "efed47ffa9e49efc74ec78e06cc06c2869d4b97d426cef9ddc437c3738f0b370",
+      "facts": [],
+      "covered": [],
+      "note": "52 BC, the great revolt"
+    },
+    "p336": {
+      "date": "2026-12-30",
+      "hash": "398a9518f94f883f5ac6fc17cb77c5789bbc139d41a6a4c9c23d271452cae66d",
+      "facts": [],
+      "covered": [],
+      "note": "52 BC, the great revolt"
+    },
+    "p337": {
+      "date": "2026-12-30",
+      "hash": "2781870e9a7e4afae78571b620dc4145f9ed15def9bfb03b21f0523a74e8d013",
+      "facts": [
+        "alesia-on-mont-auxois"
+      ],
+      "covered": [],
+      "note": "52 BC, the great revolt"
+    },
+    "p338": {
+      "date": "2026-12-30",
+      "hash": "83f78231058f3b15af31abf77a23a534a0f5fc0198218ec455ffd8186031d8fd",
+      "facts": [],
+      "covered": [],
+      "note": "52 BC, the great revolt"
+    },
+    "p339": {
+      "date": "2026-12-30",
+      "hash": "0ac04416f2f95ec0004fb94c494380e6fbdd31a979f362da9b9a8ffef57b45c9",
+      "facts": [],
+      "covered": [],
+      "note": "52 BC, the great revolt"
+    },
+    "p340": {
+      "date": "2026-12-30",
+      "hash": "80eb35590d956787c0e8ab9d519de53de2d541e721c73994191d06bc5a895cc9",
+      "facts": [],
+      "covered": [],
+      "note": "52 BC, the great revolt"
+    },
+    "p341": {
+      "date": "2026-12-30",
+      "hash": "5bf3f4cdac95f8c6d6dc66e1319d5655d4fbf850fca4516c87f60a5ec2a6316e",
+      "facts": [],
+      "covered": [],
+      "note": "52 BC, the great revolt"
+    },
+    "p342": {
+      "date": "2026-12-30",
+      "hash": "0f43c97fde1941e992a145d3655c2a32db6410fe5e50afa97a81e2e211672f77",
+      "facts": [
+        "goldsworthy-most-peoples-give-in",
+        "plutarch-vercingetorix-rides-out"
+      ],
+      "covered": [],
+      "note": "52 BC, the great revolt"
+    },
+    "p343": {
+      "date": "2026-12-30",
+      "hash": "90fa7cec3f551cb5a1dcff4e1a725c8e4d446c2ae30311037790afafe7cbd295",
+      "facts": [],
+      "covered": [],
+      "note": "Rome and Gaul, 51 to 50 BC"
+    },
+    "p344": {
+      "date": "2026-12-30",
+      "hash": "886b7809fce49420e6bda0324dc0cf1004d561744fdea8568482cb98ce66703b",
+      "facts": [],
+      "covered": [],
+      "note": "Rome and Gaul, 51 to 50 BC"
+    },
+    "p345": {
+      "date": "2026-12-30",
+      "hash": "0bdfe012067ea7694927d7929006eabceb4fdb53366ae42ef79d50a174fe6142",
+      "facts": [],
+      "covered": [],
+      "note": "Rome and Gaul, 51 to 50 BC"
+    },
+    "p346": {
+      "date": "2026-12-30",
+      "hash": "45c53cd8e7296d67b3ad300a73322e050c9bd22974a56f820e9d432aa31409a3",
+      "facts": [],
+      "covered": [],
+      "note": "Rome and Gaul, 51 to 50 BC"
+    },
+    "p348": {
+      "date": "2026-12-30",
+      "hash": "3b33c81b140bea8a0bdfb56c2e7b7dda6efc2e2d446a62d95cee1043be1a1021",
+      "facts": [],
+      "covered": [],
+      "note": "Rome and Gaul, 51 to 50 BC"
+    },
+    "p349": {
+      "date": "2026-12-30",
+      "hash": "c570dd2d1854aca0e47efe5b72889f7ddf9c3405e239b3fa391bb638c16b0ef7",
+      "facts": [],
+      "covered": [],
+      "note": "Rome and Gaul, 51 to 50 BC"
+    },
+    "p350": {
+      "date": "2026-12-30",
+      "hash": "8901f55d38ae224f6b300e7649fd967409bfd7d15c79b72447d9d5faad1ed03d",
+      "facts": [],
+      "covered": [],
+      "note": "Rome and Gaul, 51 to 50 BC"
+    },
+    "p351": {
+      "date": "2026-12-30",
+      "hash": "cd6ba4b071e8513cc76a124bfdead5357cefb8625a27415c9e0a288727508f34",
+      "facts": [],
+      "covered": [],
+      "note": "Rome and Gaul, 51 to 50 BC"
+    },
+    "p352": {
+      "date": "2026-12-30",
+      "hash": "8fd2e3a92f7ee3c9bb75386ca6f53f071116e72639bcf4bd03568dc5284678cb",
+      "facts": [],
+      "covered": [],
+      "note": "Rome and Gaul, 51 to 50 BC"
+    },
+    "p353": {
+      "date": "2026-12-30",
+      "hash": "d02fea13e870905694776b7e0d1f330dbc73aff04158ba6b328c9ee90011ac63",
+      "facts": [],
+      "covered": [],
+      "note": "Rome and Gaul, 51 to 50 BC"
+    },
+    "p354": {
+      "date": "2026-12-30",
+      "hash": "558d2a6fceb168e079d562e3507df6c684641af1a595c82c4f4beda25d096501",
+      "facts": [],
+      "covered": [],
+      "note": "Rome and Gaul, 51 to 50 BC"
+    },
+    "p355": {
+      "date": "2026-12-30",
+      "hash": "6521ac5b07032aad962efc0e115117d97c3656fe355d7c0d78c0b726d7715c4e",
+      "facts": [
+        "goldsworthy-doubts-the-million"
+      ],
+      "covered": [],
+      "note": "Rome and Gaul, 51 to 50 BC"
+    },
+    "p356": {
+      "date": "2026-12-30",
+      "hash": "8e2b06811a2832647d8d3691669257b55e81cb7ae4842795f08e5fa7d9db2298",
+      "facts": [],
+      "covered": [],
+      "note": "Rome and Gaul, 51 to 50 BC"
+    },
     "p547": {
       "date": "2026-12-30",
       "hash": "5b4a3b40f59915a5cd68808b6cbff4fa827eafa1e2d204baa8140ccefff59a09",

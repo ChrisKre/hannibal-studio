@@ -1,0 +1,19 @@
+{
+  "title": "Commius makes his peace",
+  "facts": [
+    "commius-never-sees-a-roman-again"
+  ],
+  "who": [
+    "commius"
+  ],
+  "when": {
+    "date": {
+      "from": "51",
+      "to": "50",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "siege-of-uxellodunum"
+  ]
+}

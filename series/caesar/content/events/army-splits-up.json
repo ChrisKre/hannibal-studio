@@ -1,0 +1,24 @@
+{
+  "title": "Caesar sends his commanders to four parts of Gaul",
+  "facts": [
+    "army-sent-four-ways"
+  ],
+  "who": [
+    "caesar",
+    "labienus",
+    "publius-crassus",
+    "sabinus",
+    "decimus-brutus"
+  ],
+  "when": {
+    "date": {
+      "from": "56",
+      "to": "56",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "veneti-rise",
+    "allies-meet-at-luca"
+  ]
+}

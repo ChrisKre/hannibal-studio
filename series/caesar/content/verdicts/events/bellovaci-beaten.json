@@ -1,0 +1,8 @@
+{
+  "event": "bellovaci-beaten",
+  "hash": "5fb4ec2db5b3fcdda301cdd8bd48f83295e86879497bee5105b199c57eeee3ad",
+  "verdict": "supported",
+  "reason": "8.19.8 and 8.23.1-2 give Correus' end, hostages, Commius' refusal; guessed 51 uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

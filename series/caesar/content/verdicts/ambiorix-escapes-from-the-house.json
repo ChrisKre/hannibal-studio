@@ -1,0 +1,8 @@
+{
+  "fact": "ambiorix-escapes-from-the-house",
+  "hash": "8771803d16ea69ee714612f74ee4dcbcd301a4a50a6340a848eb2421a57fd4d7",
+  "verdict": "supported",
+  "reason": "6.30.1-4 says every part, including the credit to fortune.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

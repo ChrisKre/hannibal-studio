@@ -1,0 +1,27 @@
+{
+  "claim": "The legions broke into the camp of the Usipetes and Tencteri; while some men fought between the wagons, the women and children ran in all directions, and Caesar writes that he sent the cavalry after them",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-4-14",
+      "words": "in castra inruperunt"
+    },
+    {
+      "source": "caesar-gallic-latin-4-14",
+      "words": "inter carros impedimentaque proelium commiserunt"
+    },
+    {
+      "source": "caesar-gallic-latin-4-14",
+      "words": "at reliqua multitudo puerorum mulierumque"
+    },
+    {
+      "source": "caesar-gallic-latin-4-14",
+      "words": "passim fugere coepit, ad quos consectandos Caesar equitatum misit"
+    }
+  ],
+  "status": "compared",
+  "hook": "He writes it down himself, without a word of excuse",
+  "compared": {
+    "hash": "1a3e95d66ebecb80f9a2b8614d16f525a14011b91aea1edd0a040298a87daf04"
+  }
+}

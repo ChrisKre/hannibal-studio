@@ -1,0 +1,42 @@
+{
+  "title": "Labienus sends all his riders against Indutiomarus",
+  "facts": [
+    "indutiomarus-dies-in-the-ford"
+  ],
+  "who": [
+    "labienus",
+    "indutiomarus",
+    "treveri"
+  ],
+  "where": {
+    "place": "camp-of-labienus",
+    "sure": "stated",
+    "from": [
+      "indutiomarus-dies-in-the-ford"
+    ]
+  },
+  "there": [
+    {
+      "who": "labienus",
+      "from": [
+        "indutiomarus-dies-in-the-ford"
+      ]
+    },
+    {
+      "who": "indutiomarus",
+      "from": [
+        "indutiomarus-dies-in-the-ford"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "54",
+      "to": "53",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "caesar-saves-cicero"
+  ]
+}

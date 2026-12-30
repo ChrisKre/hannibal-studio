@@ -1,0 +1,8 @@
+{
+  "event": "thames-crossing-forced",
+  "hash": "e763a93b66ad85ba1977e80be12d6b4788f231bb3ef5ba70327e60891e4a39a0",
+  "verdict": "supported",
+  "reason": "5.18.1-5 gives river and Caesar; Cassivellaunus himself is not put there.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

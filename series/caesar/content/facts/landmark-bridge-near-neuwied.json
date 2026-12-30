@@ -1,0 +1,14 @@
+{
+  "claim": "Most scholars look for Caesar’s bridge between Koblenz and Andernach, according to the Landmark edition, and finds point to Neuwied",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p118"
+    }
+  ],
+  "status": "compared",
+  "hook": "Finds point to one stretch of the river",
+  "compared": {
+    "hash": "d842e7f4e2f5a03f8088404d400d470306eb415f3233a0f5ed7a7ed943ad5ef2"
+  }
+}

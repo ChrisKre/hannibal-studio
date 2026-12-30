@@ -1,0 +1,8 @@
+{
+  "fact": "second-bridge-over-the-rhine",
+  "hash": "b99016a2ef1957d68e32532519977f7579a8108c5ffb454660683aa847f65fe4",
+  "verdict": "supported",
+  "reason": "6.9.3-4 place and few days; 6.10.4 Suebi withdraw; 6.29.1 grain.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

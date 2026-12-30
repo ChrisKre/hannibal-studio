@@ -1,0 +1,21 @@
+{
+  "title": "Caesar sails back to Gaul",
+  "facts": [
+    "caesar-leaves-britain-before-the-equinox",
+    "twenty-days-of-thanks"
+  ],
+  "who": [
+    "caesar",
+    "britons"
+  ],
+  "when": {
+    "date": {
+      "from": "55-09",
+      "to": "55-09",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "storm-breaks-the-fleet"
+  ]
+}

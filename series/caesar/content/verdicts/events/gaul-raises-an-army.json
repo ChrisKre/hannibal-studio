@@ -1,0 +1,8 @@
+{
+  "event": "gaul-raises-an-army",
+  "hash": "19f0e812ee6a0fe045ebed3f807c2e09108da84a2273e31ff9020870db9fec91",
+  "verdict": "supported",
+  "reason": "7.75 [2]-[3] names all these peoples; 7.76 [3] army gathered; guessed year uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

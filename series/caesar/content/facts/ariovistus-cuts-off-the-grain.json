@@ -1,0 +1,31 @@
+{
+  "claim": "Ariovistus led his army past Caesar’s camp and pitched his own two miles beyond it, to cut him off from the grain that came from the Sequani and Aedui; Caesar then built a second, smaller camp beyond the Germans for two legions",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-48",
+      "words": "praeter castra Caesaris suas copias traduxit et milibus passuum duobus ultra eum castra fecit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-48",
+      "words": "frumento commeatuque qui ex Sequanis et Haeduis supportaretur Caesarem intercluderet"
+    },
+    {
+      "source": "caesar-gallic-latin-1-49",
+      "words": "ultra eum locum, quo in loco Germani consederant"
+    },
+    {
+      "source": "caesar-gallic-latin-1-49",
+      "words": "Munitis castris duas ibi legiones reliquit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-49",
+      "words": "quattuor reliquas legiones in castra maiora reduxit"
+    }
+  ],
+  "status": "compared",
+  "hook": "The enemy marches past and sits down on the supply road",
+  "compared": {
+    "hash": "26e6b5a7e22366e768aea5062bd438cff2ef33894391c0ea5de2ff86b27ba683"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Ambiorix escapes into the forest",
+  "facts": [
+    "ambiorix-escapes-from-the-house",
+    "catuvolcus-takes-yew"
+  ],
+  "who": [
+    "ambiorix",
+    "basilus",
+    "catuvolcus",
+    "eburones"
+  ],
+  "when": {
+    "date": {
+      "from": "53",
+      "to": "53",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "second-rhine-crossing"
+  ]
+}

@@ -17,6 +17,8 @@ const leaves = (nz: T.Texture) => (q: Shader) => {
   q.fragmentShader = q.fragmentShader
     .replace("#include <common>", `#include <common>\nvarying vec3 op;${NOISE}`)
     .replace("#include <color_fragment>", "#include <color_fragment>\ndiffuseColor.rgb*=.62+.76*n1(op.xz*13.+op.y*9.);")
+    // Snow lies on the crowns.
+    .replace("#include <lights_toon_fragment>", "diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.43,.48,.57),airSnow(op.xz*9.,(vec4(normal,0.)*viewMatrix).y,1.)*.85);\n#include <lights_toon_fragment>")
     .replace("#include <normal_fragment_maps>", `#include <normal_fragment_maps>
 {vec2 a=op.xz*15.+vec2(op.y*11.,-op.y*7.);normal=normalize(normal+1.5*(vec3(n1(a),n1(a+31.7),n1(a+63.1))-.5)+.6*(vec3(n1(a*2.3),n1(a*2.3+17.),n1(a*2.3+41.))-.5));}`);
 };

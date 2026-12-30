@@ -1,0 +1,19 @@
+{
+  "claim": "After the battle on the Sabis the old men of the Nervii surrendered to Caesar with the consent of all who were left; he let them keep their land and towns and ordered their neighbours to do them no harm",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-2-28",
+      "words": "omnium qui supererant consensu legatos ad Caesarem miserunt seque ei dediderunt"
+    },
+    {
+      "source": "caesar-gallic-latin-2-28",
+      "words": "suisque finibus atque oppidis uti iussit et finitimis imperavit ut ab iniuria et maleficio se suosque prohiberent"
+    }
+  ],
+  "status": "compared",
+  "hook": "He now protects the people he has almost destroyed",
+  "compared": {
+    "hash": "1b4c2c799e13a9e9b622fe9f230706ac7d9f83d034ee6426a6d8601f3d45ecf3"
+  }
+}

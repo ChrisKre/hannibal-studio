@@ -1,0 +1,19 @@
+{
+  "claim": "Caesar divides Gaul into three parts: the Belgae, the Aquitani, and those who call themselves Celts and whom Rome calls Gauls; the Garonne separates the Gauls from the Aquitani, the Marne and the Seine separate them from the Belgae",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-1",
+      "words": "Gallia est omnis divisa in partes tres"
+    },
+    {
+      "source": "caesar-gallic-latin-1-1",
+      "words": "Gallos ab Aquitanis Garumna flumen, a Belgis Matrona et Sequana dividit"
+    }
+  ],
+  "status": "compared",
+  "hook": "Three rivers cut Gaul into three parts",
+  "compared": {
+    "hash": "622bab06a4e1d8d1d39c2bbb81cc7b9fe8679d97e9d796fdc408c9e2a03afeae"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "ramp-at-avaricum",
+  "hash": "ce77af27e605db0f4b0e3c066d56ea2679b8c50705bf42aa41146c9171124807",
+  "verdict": "supported",
+  "reason": "7.24.1-2 gives cold, rain, measurements, 25 days and the tunnel fire.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

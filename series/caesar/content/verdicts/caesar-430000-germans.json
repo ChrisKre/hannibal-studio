@@ -1,0 +1,8 @@
+{
+  "fact": "caesar-430000-germans",
+  "hash": "e66974749918a114b3643a245907660205143ca42522eff9bf21441c79b30e12",
+  "verdict": "supported",
+  "reason": "4.15.2-3 gives 430,000, no Roman deaths, many killed, rest in the river.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

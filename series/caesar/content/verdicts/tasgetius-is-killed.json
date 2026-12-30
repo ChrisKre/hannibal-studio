@@ -1,0 +1,8 @@
+{
+  "fact": "tasgetius-is-killed",
+  "hash": "1fe041428ea02b730202d605e49fecafed840c36e361f8e41465502df675ed7c",
+  "verdict": "supported",
+  "reason": "5.25.1-4 says every part.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

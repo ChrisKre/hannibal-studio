@@ -1,0 +1,8 @@
+{
+  "fact": "greek-letter-on-a-spear",
+  "hash": "3ec0f0e123716a129e3a7bc38dc783023416efdb4a7a97fe99cef273582ad802",
+  "verdict": "supported",
+  "reason": "5.48.4-8 says Greek letters, reason, spear, tower and third day.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

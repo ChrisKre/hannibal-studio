@@ -1,0 +1,27 @@
+{
+  "claim": "Caesar writes that he told the assembled centurions he would break camp the next night, and that if nobody else followed him he would go with the Tenth Legion alone",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-40",
+      "words": "omniumque ordinum ad id consilium adhibitis centurionibus"
+    },
+    {
+      "source": "caesar-gallic-latin-1-40",
+      "words": "proxima nocte de quarta, vigilia castra moturum"
+    },
+    {
+      "source": "caesar-gallic-latin-1-40",
+      "words": "si praeterea nemo sequatur, tamen se cum sola decima legione iturum"
+    },
+    {
+      "source": "caesar-gallic-latin-1-41",
+      "words": "mirum in modum conversae sunt omnium mentes"
+    }
+  ],
+  "status": "compared",
+  "hook": "A general shames his whole army with a single legion",
+  "compared": {
+    "hash": "47e746bc22295255a5edd02934181940f7200ca9b32fae2108d9bcd38e339150"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "goldsworthy-atuatuca-place-unknown",
+  "hash": "92f6c52f5082fb7fd2b6f0bd90c677813e240c26725650c4d230b9dfda12c615",
+  "verdict": "supported",
+  "reason": "p299 calls the site unknown and suggests both towns; 6.32.3-4 names it.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

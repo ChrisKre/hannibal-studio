@@ -1,0 +1,8 @@
+{
+  "fact": "dumnacus-beaten-at-the-loire",
+  "hash": "0d13d6afc19fc1ed503d7af3c68cc6629bfecbe0f8129e9c7fb02d452b85fc44",
+  "verdict": "supported",
+  "reason": "8.26 [2], 8.27 [2]-[5], 8.29 [4]: siege, retreat to bridge, riders, over 12,000 killed.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

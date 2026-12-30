@@ -1,0 +1,8 @@
+{
+  "event": "veneti-rise",
+  "hash": "adcd3a06f96336c2465a4d8ea87842930ae33ed3b6035a41b0d4a7ad5c225581",
+  "verdict": "supported",
+  "reason": "3.7.2-4 and 3.8.2-5 tell it, with Crassus; year guessed, uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

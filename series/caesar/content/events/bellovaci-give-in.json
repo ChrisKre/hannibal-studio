@@ -1,0 +1,42 @@
+{
+  "title": "The Bellovaci surrender at Bratuspantium",
+  "facts": [
+    "bellovaci-surrender"
+  ],
+  "who": [
+    "caesar",
+    "bellovaci",
+    "diviciacus"
+  ],
+  "where": {
+    "place": "bratuspantium",
+    "sure": "stated",
+    "from": [
+      "bellovaci-surrender"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "bellovaci-surrender"
+      ]
+    },
+    {
+      "who": "diviciacus",
+      "from": [
+        "bellovaci-surrender"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "57",
+      "to": "57",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "suessiones-give-in"
+  ]
+}

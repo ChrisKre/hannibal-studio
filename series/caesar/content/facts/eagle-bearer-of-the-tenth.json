@@ -1,0 +1,31 @@
+{
+  "claim": "At the landing in Britain the soldiers held back, mostly because of the deep water, until the man who carried the eagle of the Tenth Legion called on them to jump if they would not betray the eagle to the enemy, and went at the Britons with it; then they all jumped",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-4-25",
+      "words": "nostris militibus cunctantibus, maxime propter altitudinem maris, qui X legionis aquilam gerebat"
+    },
+    {
+      "source": "caesar-gallic-latin-4-25",
+      "words": "desilite"
+    },
+    {
+      "source": "caesar-gallic-latin-4-25",
+      "words": "nisi vultis aquilam hostibus prodere"
+    },
+    {
+      "source": "caesar-gallic-latin-4-25",
+      "words": "se ex navi proiecit atque in hostes aquilam ferre coepit"
+    },
+    {
+      "source": "caesar-gallic-latin-4-25",
+      "words": "universi ex navi desiluerunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "Caesar tells the deed and leaves out the man’s name",
+  "compared": {
+    "hash": "2e69e1a63988d788dca060150e046815f1859bc5f200a706bd49b64eadaf653a"
+  }
+}

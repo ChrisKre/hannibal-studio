@@ -1,0 +1,27 @@
+{
+  "claim": "Some of the soldiers got back into the camp; the eagle-bearer Lucius Petrosidius threw the eagle over the rampart and died in front of it, and those inside held out until dark and all killed themselves in the night; only a few reached Labienus through the woods",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-5-37",
+      "words": "Lucius Petrosidius aquilifer"
+    },
+    {
+      "source": "caesar-gallic-latin-5-37",
+      "words": "aquilam intra vallum proiecit"
+    },
+    {
+      "source": "caesar-gallic-latin-5-37",
+      "words": "noctu ad unum omnes desperata salute se ipsi interficiunt"
+    },
+    {
+      "source": "caesar-gallic-latin-5-37",
+      "words": "Pauci ex proelio lapsi incertis itineribus per silvas ad Titum Labienum legatum in hiberna perveniunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "The eagle is saved for one night",
+  "compared": {
+    "hash": "1ef99438a425a1d7e950f763615f5fc3ec1f6e16038676199e3ede68e1f507c4"
+  }
+}
