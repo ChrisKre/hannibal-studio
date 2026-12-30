@@ -1,0 +1,14 @@
+{
+  "claim": "The notes of the Landmark edition think that Caesar must have been in contact with the Aedui about his plans much longer than he suggests, because he had been able to raise cavalry from them and their allies",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p14"
+    }
+  ],
+  "status": "compared",
+  "hook": "The Aeduan horsemen in Caesar’s army point to talks he does not mention",
+  "compared": {
+    "hash": "e093ee504f9e4a386da49b5c08ed9534615e5040f89604ddff52b63a0f8d88f4"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says the attempts to cross the Rhône were made by small groups and were certainly not full assaults on the fortifications; he thinks it more likely that they showed how loose the central authority was than that the chieftains sent them as deliberate probes",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p211"
+    }
+  ],
+  "status": "compared",
+  "hook": "The night crossings were the tries of small groups, not one great attack",
+  "compared": {
+    "hash": "420e8f89a7d3a221e82368ae931adab691e4dc102bfb8c3fc177dd9a97adb44f"
+  }
+}

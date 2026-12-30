@@ -1,0 +1,14 @@
+{
+  "claim": "The notes of the Landmark edition say it is unclear whether the three months’ rations were meant to last until the next harvest or until the Helvetii reached their goal, and that flour was not likely to stay usable for so long in changing weather",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p7"
+    }
+  ],
+  "status": "compared",
+  "hook": "Three months of flour: for what, and would it have kept?",
+  "compared": {
+    "hash": "e5435e0bf251c09da4f7bbe92472e687ad8c21ea78ad0c0cebf5dfb992867b7c"
+  }
+}

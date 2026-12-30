@@ -1,0 +1,17 @@
+{
+  "claim": "The notes of the Landmark edition say Caesar had no legitimate reason to keep the Helvetii from crossing the lands of the Sequani or Aedui, and therefore refers again to his duty as governor to protect his province",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p11"
+    }
+  ],
+  "status": "compared",
+  "hook": "The Helvetii no longer touch his province, so what gives Caesar the right to stop them?",
+  "disputed_by": [
+    "caesars-reason-to-stop-them"
+  ],
+  "compared": {
+    "hash": "29244ea9711ca727c0e4a005c4552e7a129f809bf4eaf878602be92dc9e31ec9"
+  }
+}

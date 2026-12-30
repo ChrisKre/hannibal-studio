@@ -1,8 +1,8 @@
 {
   "event": "helvetii-decide-to-leave",
-  "hash": "7220b084ef5e623f9f3c29157e550adadc5c83dc7c4b61219319a6e5e9cfaa89",
+  "hash": "a6d0617eda9e63d8f4f3aee0786655f4ba96bf44283b195dd93939ae25175311",
   "verdict": "supported",
-  "reason": "1.2 [1] and 1.3 [1]-[2] tell Orgetorix's persuasion and the decision, dated by the consuls Messala and Piso with departure in the third year. The span 61-60 is marked as guessed and nothing contradicts it.",
+  "reason": "Caesar 1.2 and 1.3 tell of Orgetorix's persuasion and the decision; the consuls of 61 (Landmark p4) and preparations from 60 (Goldsworthy p206) fit the guessed span.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

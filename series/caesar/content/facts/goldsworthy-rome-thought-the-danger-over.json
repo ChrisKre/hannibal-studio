@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says that Rome decided in 60 BC to send envoys to Gaul, and that by May of that year Cicero believed a great Gallic war was no longer to be expected",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p207"
+    }
+  ],
+  "status": "compared",
+  "hook": "Two years before the march, the danger already seemed to be over",
+  "compared": {
+    "hash": "5db274a260ae08ea5bcc2e33a3f4b64795aea7db90bf4294350375fb35d3f95b"
+  }
+}

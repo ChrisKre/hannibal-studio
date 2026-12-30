@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says it is possible that Caesar’s rampart along the Rhône had gaps where nature already made a crossing impossible, but that there is not enough evidence to confirm it",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p210"
+    }
+  ],
+  "status": "compared",
+  "hook": "Was the wall one unbroken line? This book leaves it open",
+  "compared": {
+    "hash": "e544396b1f19ad216b37f660e35385c730f67af03f6946e3c54f023912e26f51"
+  }
+}

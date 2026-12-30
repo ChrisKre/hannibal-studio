@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says coins minted at this time carried the name of Orgetorix in the form ORCIITIRIX",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p206"
+    }
+  ],
+  "status": "compared",
+  "hook": "The man who planned the march left his name on coins",
+  "compared": {
+    "hash": "1e2823fc4c625d1b5928888be8e167aa4c74cabcdab9ccd29d610097e6b8658c"
+  }
+}

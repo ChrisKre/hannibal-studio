@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy reports the suggestion of some scholars that the Helvetii mainly meant to help other tribes against Ariovistus, and that Caesar hid this to justify what he did; he finds it not convincing and holds Caesar’s own account far more plausible",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p207"
+    },
+    {
+      "source": "goldsworthy-caesar-2006-p208"
+    }
+  ],
+  "status": "compared",
+  "hook": "Did Caesar hide the real goal of the Helvetii? Some scholars suspect it, this one does not",
+  "compared": {
+    "hash": "900af17202a74c4b33cc5f69e17a0d01e1d30817431552c05680378b2d76128a"
+  }
+}

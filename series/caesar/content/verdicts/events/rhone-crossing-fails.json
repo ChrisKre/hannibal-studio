@@ -1,8 +1,8 @@
 {
   "event": "rhone-crossing-fails",
-  "hash": "1273aca49f6b657f94c77e7afab4e18f44c3bc0511ab4e123415e243f3b74f22",
+  "hash": "daf005e276b47a3b936a44c97b6fa9e71610dc5d3de7f0cab6d890611405947b",
   "verdict": "supported",
-  "reason": "1.8 [4] tells of the failed attempts at the Rhône (vadis Rhodani ... repulsi, hoc conatu destiterunt). They come after the envoys' return on the day set, the Ides of April (1.7 [5], 1.8 [3]), in the year given by 1.6 [3]; the guess of April to May is not contradicted.",
+  "reason": "Caesar 1.8 places the failed attempts at the Rhône after the refusal on the appointed day, the Ides of April (1.7), which fits the guessed April to May.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

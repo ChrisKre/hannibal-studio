@@ -1,0 +1,14 @@
+{
+  "claim": "The notes of the Landmark edition say that, according to Plutarch, Caesar took just under eight days to reach the Rhône, and think he reached it probably at Arles near the Mediterranean rather than at Geneva",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p8"
+    }
+  ],
+  "status": "compared",
+  "hook": "Under eight days from Rome to the Rhône, but probably not to Geneva",
+  "compared": {
+    "hash": "94059fc16d738ecaf655da1876b6f892d62fe4c7127ce2516510668a367d6274"
+  }
+}

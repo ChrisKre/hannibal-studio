@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy thinks the Helvetii caught Caesar unprepared in spring 58 BC: three of his four legions were near Aquileia and only one in Transalpine Gaul, he did not send for the three even when he hurried to the Rhône, and so he probably still had a war in the Balkans in mind",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p209"
+    }
+  ],
+  "status": "compared",
+  "hook": "Three of Caesar’s four legions stood far from where he needed them",
+  "compared": {
+    "hash": "8bd3e183a58a0bd2302676b77b6de40ade18fdb49b45c5d79228616bf52eeeda"
+  }
+}
