@@ -200,7 +200,7 @@
         "end": "The same: the camera stands still",
         "why": "One wide view for the whole war: it returns in scenes 4 and 8"
       },
-      "happens": "The wide map. A few blue blocks by the Po; behind them the white wall of the Alps; and far away in the west, small, Hannibal's banner. The light goes from the wood to him.",
+      "happens": "The wide map. A few blue men by the Po; behind them the white wall of the Alps; and far away in the west, small, Hannibal's banner. The light goes from the wood to him.",
       "layers": [
         "ground",
         "rivers",
@@ -706,7 +706,7 @@
         "end": "The same: the camera stands still",
         "why": "One place, one view, no cut inside the scene"
       },
-      "happens": "Three red blocks fall on the coast of Spain. Behind them, in Italy, twice as many already stand, and then twice as many again.",
+      "happens": "Three red men fall on the coast of Spain. Behind them, in Italy, twice as many already stand, and then twice as many again.",
       "layers": [
         "ground",
         "rivers",
@@ -1104,7 +1104,7 @@
         "end": "The same: the camera stands still",
         "why": "Closer to Spain, for everything he prepares: six beats, one picture"
       },
-      "happens": "Snow on the hills of Spain. From the camp at New Carthage blocks go out in all directions. Then the snow goes, and they come back on the same ways.",
+      "happens": "Snow on the hills of Spain. From the camp at New Carthage men go out in all directions. Then the snow goes, and they come back on the same ways.",
       "layers": [
         "ground",
         "rivers",
@@ -1367,7 +1367,6 @@
       },
       "effects": [
         "Weather: clear",
-        "Cannot be drawn yet: a portrait and a banner for Hasdrubal",
         "Cannot be drawn yet: the tablet as a sign of bronze"
       ],
       "words": [
@@ -1598,7 +1597,7 @@
         "end": "The same: the camera stands still",
         "why": "One place, one view, no cut inside the scene"
       },
-      "happens": "The whole army stands round Hannibal's banner, block beside block. He speaks; then arms go up, one block after the other.",
+      "happens": "The whole army stands round Hannibal's banner, group beside group. He speaks; then arms go up, one group after the other.",
       "layers": [
         "ground",
         "rivers",
@@ -1781,7 +1780,7 @@
         "end": "The same: the camera stands still",
         "why": "One place, one view, no cut inside the scene"
       },
-      "happens": "A ring of blue blocks round the small white group. An old man answers, and points to the south, where smoke still stands.",
+      "happens": "A ring of blue men round the small white group. An old man answers, and points to the south, where smoke still stands.",
       "layers": [
         "ground",
         "rivers",
@@ -2276,8 +2275,7 @@
       "effects": [
         "Weather: in the dream: thunder and rain (livy-dream-at-the-ebro)",
         "The dream is paler than the night around it: a story, not an event",
-        "Cannot be drawn yet: a trail of broken trees that grows (only its trace is seen, never a snake)",
-        "Cannot be drawn yet: lightning"
+        "Cannot be drawn yet: a trail of broken trees that grows (only its trace is seen, never a snake)"
       ],
       "words": [
         "Thought cloud: 'Dreh dich nicht um!' Hannibals Traum, nach Livius 21.22"
@@ -2398,7 +2396,7 @@
         "end": "The same: the camera stands still",
         "why": "One place, one view, no cut inside the scene"
       },
-      "happens": "Three green columns push up the valleys at once. Blue blocks stand in their way, four times; four times they give way, and each time some green stays behind.",
+      "happens": "Three green columns push up the valleys at once. Blue men stand in their way, four times; four times they give way, and each time some green stays behind.",
       "layers": [
         "ground",
         "rivers",
@@ -2508,7 +2506,7 @@
         "end": "The same: the camera stands still",
         "why": "One place, one view, no cut inside the scene"
       },
-      "happens": "At the foot of the mountains one green block stays behind, with a park of carts. The rest goes on, narrower and lighter.",
+      "happens": "At the foot of the mountains one group of green men stays behind, with a park of carts. The rest goes on, narrower and lighter.",
       "layers": [
         "ground",
         "rivers",
@@ -2562,7 +2560,6 @@
       },
       "effects": [
         "Weather: clear",
-        "Cannot be drawn yet: a letter or portrait for Hanno",
         "The strength column grows shorter by the 11,000 who stay"
       ],
       "words": [
@@ -2709,7 +2706,7 @@
         "end": "The same: the camera stands still",
         "why": "One place, one view, no cut inside the scene"
       },
-      "happens": "More green blocks leave the column, in good order. Two plates beside the road, two writers, two numbers.",
+      "happens": "More green men leave the column, in good order. Two plates beside the road, two writers, two numbers.",
       "layers": [
         "ground",
         "rivers",
@@ -3304,7 +3301,7 @@
         "end": "Follows the fleeing men to the west and stands over the village, 9 km wide",
         "why": "The camera goes with them because the ring is the point"
       },
-      "happens": "What is left of the red column runs out of the wood, is caught once more, and reaches a village. A few red blocks stand there; round them the blue ring gets thicker.",
+      "happens": "What is left of the red column runs out of the wood, is caught once more, and reaches a village. A few red men stand there; round them the blue ring gets thicker.",
       "layers": [
         "ground",
         "rivers",
@@ -3404,7 +3401,7 @@
         "end": "The same: the camera stands still",
         "why": "The same view as the plans of scene 4: the viewer sees which line has changed"
       },
-      "happens": "The dashed line from Rome to Spain is back. It stops, bends, and runs north to the Po; the red blocks that stood ready for Spain march along it.",
+      "happens": "The dashed line from Rome to Spain is back. It stops, bends, and runs north to the Po; the red men that stood ready for Spain march along it.",
       "layers": [
         "ground",
         "rivers",
@@ -3495,7 +3492,7 @@
         "end": "The same: the camera stands still",
         "why": "One place, one view, no cut inside the scene"
       },
-      "happens": "A camp by Rome, half empty; new blocks come in one by one. At the same time, far in the west, the green column goes on over the mountains.",
+      "happens": "A camp by Rome, half empty; new men come in, group by group. At the same time, far in the west, the green column goes on over the mountains.",
       "layers": [
         "ground",
         "rivers",
@@ -3589,7 +3586,7 @@
         "end": "The same: the camera stands still",
         "why": "The view of the march again: it ends at the Rhone, where episode 4 begins"
       },
-      "happens": "Hannibal's column comes down from the Pyrenees to the sea. Before it blue blocks gather round a town.",
+      "happens": "Hannibal's column comes down from the Pyrenees to the sea. Before it blue men gather round a town.",
       "layers": [
         "ground",
         "rivers",
@@ -3665,7 +3662,7 @@
         "end": "The same: the camera stands still",
         "why": "One place, one view, no cut inside the scene"
       },
-      "happens": "He sends words instead of men. The chiefs ride into his camp; then the blue blocks step apart, and the green column goes through the lane.",
+      "happens": "He sends words instead of men. The chiefs ride into his camp; then the blue men step apart, and the green column goes through the lane.",
       "layers": [
         "ground",
         "rivers",
@@ -3935,7 +3932,7 @@
         "end": "The same: the camera stands still",
         "why": "One place, one view, no cut inside the scene"
       },
-      "happens": "The ring over the Pyrenees is empty and goes out. The light runs along the way to the Rhone: there the green banner already stands on the bank, close to the red camp at the river's mouth. On the far side, block beside block, a people in arms.",
+      "happens": "The ring over the Pyrenees is empty and goes out. The light runs along the way to the Rhone: there the green banner already stands on the bank, close to the red camp at the river's mouth. On the far side, group beside group, a people in arms.",
       "layers": [
         "ground",
         "rivers",
