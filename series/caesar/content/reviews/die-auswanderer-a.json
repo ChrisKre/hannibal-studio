@@ -1,2199 +1,1156 @@
 {
   "script": "die-auswanderer-a",
-  "hash": "18b4c11d99fda74783d973f7cb433e1368e4c6f81857b9bda31432ad1ab8955a",
+  "hash": "3a474e71f4d6aa1ab6974d90c6e20954e264b7b71d6918a186f81552fa33daef",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
     {
       "beat": "feuer-haeuser",
       "n": 1,
-      "text": "Ein Volk zündet seine eigenen Häuser an.",
+      "text": "Zwischen dem Rhein und dem Genfer See brennen etwa zwölf Städte und rund vierhundert Dörfer, und die Bewohner haben das Feuer selbst gelegt.",
       "verdict": "supported",
-      "reason": "Caesar 1.5 [2]."
+      "reason": "Caesar 1.5 [2], 1.2 [3]"
     },
     {
       "beat": "feuer-haeuser",
       "n": 2,
-      "text": "Stadt um Stadt, Dorf um Dorf.",
+      "text": "Die Helvetier schneiden sich den Rückweg ab, damit, so erklärt es Caesar, alle eher bereit sind, jede Gefahr auf sich zu nehmen.",
       "verdict": "supported",
-      "reason": "Caesar 1.5 [2]: oppida sua omnia, vicos."
-    },
-    {
-      "beat": "feuer-haeuser",
-      "n": 3,
-      "text": "Etwa zwölf Städte sind es und rund vierhundert Dörfer.",
-      "verdict": "supported",
-      "reason": "Caesar 1.5 [2]: ad duodecim, ad quadringentos."
-    },
-    {
-      "beat": "feuer-haeuser",
-      "n": 4,
-      "text": "Auch das Korn verbrennt, alles, was sie nicht mitnehmen.",
-      "verdict": "supported",
-      "reason": "Caesar 1.5 [3]."
-    },
-    {
-      "beat": "feuer-warum",
-      "n": 1,
-      "text": "Es sind die Helvetier, und sie wollen fort.",
-      "verdict": "supported",
-      "reason": "Caesar 1.5 [1]."
-    },
-    {
-      "beat": "feuer-warum",
-      "n": 2,
-      "text": "Niemand soll mehr auf eine Heimkehr hoffen.",
-      "verdict": "supported",
-      "reason": "Caesar 1.5 [3]: domum reditionis spe sublata."
-    },
-    {
-      "beat": "feuer-warum",
-      "n": 3,
-      "text": "So erklärt es der Mann, der das alles aufgeschrieben hat: Caesar.",
-      "verdict": "supported",
-      "reason": "Caesar 1.5 [3] gives this purpose; the passage is Caesar's own book."
-    },
-    {
-      "beat": "feuer-warum",
-      "n": 4,
-      "text": "Auch Nachbarn verbrennen ihre Dörfer und ziehen mit.",
-      "verdict": "supported",
-      "reason": "Caesar 1.5 [3]: Rauraci, Tulingi, Latobrigi."
+      "reason": "Caesar 1.5 [3]"
     },
     {
       "beat": "feuer-mehl",
       "n": 1,
-      "text": "Jeder soll von zu Hause Mehl für drei Monate mitnehmen.",
+      "text": "Jeder soll gemahlenes Mehl für drei Monate mitnehmen.",
       "verdict": "supported",
-      "reason": "Caesar 1.5 [3]: trium mensum molita cibaria."
+      "reason": "Caesar 1.5 [3]"
     },
     {
       "beat": "feuer-mehl",
       "n": 2,
-      "text": "Drei Monate.",
+      "text": "Am achtundzwanzigsten März des Jahres achtundfünfzig vor Christus wollen sie sich alle am Ufer der Rhone sammeln.",
       "verdict": "supported",
-      "reason": "Caesar 1.5 [3]."
+      "reason": "Caesar 1.6 [3], McDevitte 1.6"
     },
     {
       "beat": "feuer-mehl",
       "n": 3,
-      "text": "So lange reicht das Brot.",
+      "text": "Auf der anderen Seite herrscht Rom.",
       "verdict": "supported",
-      "reason": "Caesar 1.5 [3]: provisions for three months."
-    },
-    {
-      "beat": "feuer-tag",
-      "n": 1,
-      "text": "Es ist das Jahr achtundfünfzig vor Christus, und alle haben eine Verabredung.",
-      "verdict": "supported",
-      "reason": "Caesar 1.6 [3]: consuls Piso and Gabinius, a day for all to meet; McDevitte 1.6 gives 58 B.C."
-    },
-    {
-      "beat": "feuer-tag",
-      "n": 2,
-      "text": "Am achtundzwanzigsten März wollen sie am Ufer der Rhone stehen.",
-      "verdict": "supported",
-      "reason": "Caesar 1.6 [3]: a. d. V. Kal. Apr., ad ripam Rhodani."
-    },
-    {
-      "beat": "feuer-tag",
-      "n": 3,
-      "text": "Auf der anderen Seite fängt Rom an.",
-      "verdict": "supported",
-      "reason": "Caesar 1.6 [2]: the Rhone separates the Helvetii from the Allobroges, in the province."
-    },
-    {
-      "beat": "feuer-frage",
-      "n": 1,
-      "text": "Darf ein ganzes Volk auswandern, wenn Rom im Weg steht?",
-      "verdict": "supported",
-      "reason": "A question; asserts nothing that needs a passage."
+      "reason": "Caesar 1.6 [2]"
     },
     {
       "beat": "titel",
       "n": 1,
       "text": "Caesar.",
       "verdict": "supported",
-      "reason": "Label."
+      "reason": "label, claims nothing"
     },
     {
       "beat": "titel",
       "n": 2,
       "text": "Folge eins: Die Auswanderer.",
       "verdict": "supported",
-      "reason": "Label."
+      "reason": "label, claims nothing"
+    },
+    {
+      "beat": "bruecke-grund",
+      "n": 1,
+      "text": "Die Helvetier fliehen nicht, sie folgen einem Plan.",
+      "verdict": "supported",
+      "reason": "Caesar 1.3 [1]-[2]"
+    },
+    {
+      "beat": "bruecke-grund",
+      "n": 2,
+      "text": "Ihr Land ist eingeschlossen vom Rhein, vom Jura, vom Genfer See und von der Rhone, und für ein so großes und kriegerisches Volk halten sie es für zu eng.",
+      "verdict": "supported",
+      "reason": "Caesar 1.2 [3], [6]"
+    },
+    {
+      "beat": "bruecke-grund",
+      "n": 3,
+      "text": "Deshalb haben sie zwei Jahre Vorbereitung angesetzt, um Zugtiere und Wagen zu kaufen und so viel Getreide zu säen wie möglich.",
+      "verdict": "supported",
+      "reason": "Caesar 1.3 [1]-[2]"
     },
     {
       "beat": "bruecke-weg",
       "n": 1,
-      "text": "Zwei Wege führen hinaus.",
+      "text": "Hinaus führen nur zwei Wege.",
       "verdict": "supported",
-      "reason": "Caesar 1.6 [1]."
+      "reason": "Caesar 1.6 [1]"
     },
     {
       "beat": "bruecke-weg",
       "n": 2,
-      "text": "Der eine ist eng und schwer, zwischen dem Jura und dem Fluss.",
+      "text": "Der eine zwängt sich zwischen dem Jura und der Rhone hindurch und ist so schmal, dass selbst einzelne Wagen kaum vorankommen.",
       "verdict": "supported",
-      "reason": "Caesar 1.6 [1]."
+      "reason": "Caesar 1.6 [1]"
     },
     {
       "beat": "bruecke-weg",
       "n": 3,
-      "text": "Der andere ist viel leichter.",
+      "text": "Der andere ist viel leichter, weil man die Rhone an einigen Stellen durchwaten kann, doch er führt durch eine römische Provinz.",
       "verdict": "supported",
-      "reason": "Caesar 1.6 [2]: multo facilius."
-    },
-    {
-      "beat": "bruecke-weg",
-      "n": 4,
-      "text": "Er führt über die Rhone, durch römisches Land.",
-      "verdict": "supported",
-      "reason": "Caesar 1.6 [2]: per provinciam nostram."
-    },
-    {
-      "beat": "bruecke-weg",
-      "n": 5,
-      "text": "An manchen Stellen kann man den Fluss sogar durchwaten.",
-      "verdict": "supported",
-      "reason": "Caesar 1.6 [2]: non nullis locis vado transitur."
+      "reason": "Caesar 1.6 [2]"
     },
     {
       "beat": "bruecke-caesar",
       "n": 1,
-      "text": "Den leichten Weg wollen sie nehmen.",
+      "text": "Als Caesar davon erfährt, bricht er in Rom sofort auf und eilt nach Genf, wo eine Brücke zu den Helvetiern hinüberführt.",
       "verdict": "supported",
-      "reason": "Caesar 1.7 [1], 1.6 [3]."
+      "reason": "Caesar 1.7 [1], 1.6 [3]"
     },
     {
       "beat": "bruecke-caesar",
       "n": 2,
-      "text": "Das hört Caesar, und er bricht sofort auf.",
-      "verdict": "supported",
-      "reason": "Caesar 1.7 [1]: maturat proficisci."
-    },
-    {
-      "beat": "bruecke-caesar",
-      "n": 3,
-      "text": "Von Rom nach Genf reist er, so schnell er nur kann.",
-      "verdict": "supported",
-      "reason": "Caesar 1.7 [1]: ab urbe, quam maximis potest itineribus."
-    },
-    {
-      "beat": "bruecke-caesar",
-      "n": 4,
-      "text": "In Genf führt eine Brücke hinüber zu den Helvetiern.",
-      "verdict": "supported",
-      "reason": "Caesar 1.6 [3]."
-    },
-    {
-      "beat": "bruecke-caesar",
-      "n": 5,
       "text": "Er lässt sie abreißen.",
       "verdict": "supported",
-      "reason": "Caesar 1.7 [2]."
+      "reason": "Caesar 1.7 [2]"
+    },
+    {
+      "beat": "bruecke-caesar",
+      "n": 3,
+      "text": "Doch in der ganzen Provinz steht nur eine einzige Legion, und deshalb lässt er dort so viele Soldaten ausheben wie nur möglich.",
+      "verdict": "supported",
+      "reason": "Caesar 1.7 [2]"
     },
     {
       "beat": "bruecke-bitte",
       "n": 1,
-      "text": "Da schicken die Helvetier ihre vornehmsten Männer zu ihm.",
+      "text": "Währenddessen schicken die Helvetier ihre vornehmsten Männer zu ihm.",
       "verdict": "supported",
-      "reason": "Caesar 1.7 [3]: nobilissimos civitatis."
+      "reason": "Caesar 1.7 [3]"
     },
     {
       "beat": "bruecke-bitte",
       "n": 2,
-      "text": "Wir wollen nur durch, sagen sie.",
+      "text": "Sie wollen nur hindurchziehen, erklären sie, und niemandem schaden, und weil ihnen kein anderer Weg bleibe, bitten sie ihn um seine Erlaubnis.",
       "verdict": "supported",
-      "reason": "Caesar 1.7 [3]."
+      "reason": "Caesar 1.7 [3]"
     },
     {
-      "beat": "bruecke-bitte",
-      "n": 3,
-      "text": "Wir tun niemandem etwas.",
-      "verdict": "supported",
-      "reason": "Caesar 1.7 [3]: sine ullo maleficio."
-    },
-    {
-      "beat": "bruecke-bitte",
-      "n": 4,
-      "text": "Einen anderen Weg haben wir nicht.",
-      "verdict": "supported",
-      "reason": "Caesar 1.7 [3]: aliud iter haberent nullum."
-    },
-    {
-      "beat": "bruecke-bitte",
-      "n": 5,
-      "text": "Erlaubst du es uns?",
-      "verdict": "supported",
-      "reason": "Caesar 1.7 [3]."
-    },
-    {
-      "beat": "bruecke-legion",
+      "beat": "bruecke-nein",
       "n": 1,
-      "text": "Caesar will es nicht erlauben.",
+      "text": "Caesar will sie nicht durchlassen, weil er, wie er schreibt, einem so feindlichen Volk keinen friedlichen Durchzug zutraut.",
       "verdict": "supported",
-      "reason": "Caesar 1.7 [3]: concedendum non putabat."
+      "reason": "Caesar 1.7 [3]-[4]"
     },
     {
-      "beat": "bruecke-legion",
+      "beat": "bruecke-nein",
       "n": 2,
-      "text": "Aber in der ganzen Provinz steht nur eine einzige Legion.",
+      "text": "Aber seine neuen Soldaten sind noch nicht beisammen, und deshalb verbirgt er sein Nein.",
       "verdict": "supported",
-      "reason": "Caesar 1.7 [2]: omnino legio una."
+      "reason": "Caesar 1.7 [5], Dio 38.31 [4]"
     },
     {
-      "beat": "bruecke-legion",
+      "beat": "bruecke-nein",
       "n": 3,
-      "text": "Neue Soldaten hat er angefordert.",
+      "text": "Er verlangt Bedenkzeit, bestellt die Gesandten für den dreizehnten April wieder zu sich und macht ihnen wohl sogar ein wenig Hoffnung.",
       "verdict": "supported",
-      "reason": "Caesar 1.7 [2]."
+      "reason": "Caesar 1.7 [5], Dio 38.31 [4]"
     },
     {
-      "beat": "bruecke-legion",
-      "n": 4,
-      "text": "Noch sind sie nicht da.",
+      "beat": "bruecke-wall",
+      "n": 1,
+      "text": "Während die Helvetier auf dem einen Ufer der Rhone auf seine Antwort warten, wächst auf dem anderen ein Wall, sechzehn Fuß hoch, also fast fünf Meter, und dazu ein Graben.",
       "verdict": "supported",
-      "reason": "Caesar 1.7 [5]: dum milites convenirent."
+      "reason": "Caesar 1.8 [1], 1.7 [5]"
+    },
+    {
+      "beat": "bruecke-wall",
+      "n": 2,
+      "text": "Die Sperre reicht vom Genfer See bis zum Jura, rund achtundzwanzig Kilometer weit, und wird mit Wachen und kleinen Festungen gesichert.",
+      "verdict": "supported",
+      "reason": "Caesar 1.8 [1]-[2]"
+    },
+    {
+      "beat": "bruecke-zeit",
+      "n": 1,
+      "text": "Jeder Tag, den Caesar gewinnt, macht ihn stärker, denn zu seiner einen Legion stoßen nun die Soldaten aus der Provinz.",
+      "verdict": "supported",
+      "reason": "Caesar 1.7 [5], 1.8 [1]"
+    },
+    {
+      "beat": "bruecke-zeit",
+      "n": 2,
+      "text": "Bei den Helvetiern dagegen zehrt das Warten vermutlich schon an dem Mehl, das nur drei Monate reichen soll.",
+      "verdict": "supported",
+      "reason": "marked guess; Caesar 1.5 [3]"
     },
     {
       "beat": "bruecke-antwort",
       "n": 1,
-      "text": "Deshalb sagt er nicht Nein.",
+      "text": "Als die Gesandten am dreizehnten April wiederkommen, erfahren sie, was für Caesar längst feststand: Niemand darf durch die Provinz ziehen.",
       "verdict": "supported",
-      "reason": "Caesar 1.7 [5]."
+      "reason": "Caesar 1.8 [3], 1.7 [3]-[5]"
     },
     {
-      "beat": "bruecke-antwort",
+      "beat": "bruecke-nacht",
+      "n": 1,
+      "text": "Die Helvetier versuchen es trotzdem.",
+      "verdict": "supported",
+      "reason": "Caesar 1.8 [4]"
+    },
+    {
+      "beat": "bruecke-nacht",
       "n": 2,
-      "text": "Er sagt: Ich brauche Zeit zum Nachdenken.",
+      "text": "Einige binden Boote zusammen und bauen mehrere Flöße, andere waten an den flachsten Stellen in den Fluss, manchmal bei Tag und öfter in der Nacht.",
       "verdict": "supported",
-      "reason": "Caesar 1.7 [5]: diem ad deliberandum."
+      "reason": "Caesar 1.8 [4]"
     },
     {
-      "beat": "bruecke-antwort",
+      "beat": "bruecke-nacht",
       "n": 3,
-      "text": "Kommt am dreizehnten April wieder.",
+      "text": "Doch am Wall laufen die Soldaten zusammen und schleudern ihnen Geschosse entgegen.",
       "verdict": "supported",
-      "reason": "Caesar 1.7 [5]: ad Id. April."
+      "reason": "Caesar 1.8 [4]"
     },
     {
-      "beat": "bruecke-antwort",
+      "beat": "bruecke-nacht",
       "n": 4,
-      "text": "Warum er das tut, schreibt er ganz offen.",
+      "text": "Schließlich geben die Helvetier auf.",
       "verdict": "supported",
-      "reason": "Caesar 1.7 [5] states the purpose."
+      "reason": "Caesar 1.8 [4]"
     },
     {
-      "beat": "bruecke-antwort",
-      "n": 5,
-      "text": "Er will Zeit gewinnen, bis seine Soldaten beisammen sind.",
-      "verdict": "supported",
-      "reason": "Caesar 1.7 [5]."
-    },
-    {
-      "beat": "bruecke-hoffnung",
+      "beat": "bruecke-schmal",
       "n": 1,
-      "text": "Bei Cassius Dio macht er ihnen sogar ein wenig Hoffnung.",
+      "text": "Damit bleibt ihnen nur noch der schmale Weg am Jura.",
       "verdict": "supported",
-      "reason": "Dio (Greek) 38.31 [4]: ti kai elpidos."
+      "reason": "Caesar 1.9 [1]"
     },
     {
-      "beat": "bruecke-hoffnung",
+      "beat": "bruecke-schmal",
       "n": 2,
-      "text": "Und während sie warten, lässt er graben.",
+      "text": "Über ihm ragt ein hoher Berg auf, von dem aus eine Handvoll Männer jeden Zug aufhalten könnte, und gegen den Willen der Sequaner kommt dort niemand hindurch.",
       "verdict": "supported",
-      "reason": "Dio (Greek) 38.31 [4]; Caesar 1.8 [1]."
-    },
-    {
-      "beat": "mauer-warten",
-      "n": 1,
-      "text": "Auf der einen Seite des Flusses wartet ein ganzes Volk auf Antwort.",
-      "verdict": "supported",
-      "reason": "Caesar 1.6 [3] (all to meet on the bank) and 1.7 [3], [5] (request, answer deferred)."
-    },
-    {
-      "beat": "mauer-warten",
-      "n": 2,
-      "text": "Mit Wagen und Zugtieren, mit Frauen und Kindern.",
-      "verdict": "supported",
-      "reason": "Caesar 1.3 [1] (draught animals, wagons); Plutarch 18 [3] (women and children on the trek)."
-    },
-    {
-      "beat": "mauer-mehl",
-      "n": 1,
-      "text": "Wahrscheinlich essen sie schon von dem Mehl, das drei Monate reichen soll.",
-      "verdict": "supported",
-      "reason": "Openly marked as a guess (\"Wahrscheinlich\")."
-    },
-    {
-      "beat": "mauer-bau",
-      "n": 1,
-      "text": "Auf der anderen Seite wächst eine Mauer.",
-      "verdict": "supported",
-      "reason": "Caesar 1.8 [1]; the bank is implied by the purpose of stopping the crossing in [2]."
-    },
-    {
-      "beat": "mauer-bau",
-      "n": 2,
-      "text": "Sechzehn Fuß wird sie hoch, fast fünf Meter, und dazu kommt ein Graben.",
-      "verdict": "supported",
-      "reason": "Caesar 1.8 [1]: pedum sedecim, fossam; the metres are a conversion."
-    },
-    {
-      "beat": "mauer-bau",
-      "n": 3,
-      "text": "Vom Genfer See zieht sie sich bis zum Jura, neunzehn römische Meilen weit.",
-      "verdict": "supported",
-      "reason": "Caesar 1.8 [1]: milia passuum XVIIII."
-    },
-    {
-      "beat": "mauer-bau",
-      "n": 4,
-      "text": "Daran stehen bald Wachen und kleine Festungen.",
-      "verdict": "supported",
-      "reason": "Caesar 1.8 [2]: praesidia, castella."
-    },
-    {
-      "beat": "mauer-wissen",
-      "n": 1,
-      "text": "Die Helvetier hoffen auf ein Ja.",
-      "verdict": "supported",
-      "reason": "Caesar 1.7 [3]: they ask for his permission."
-    },
-    {
-      "beat": "mauer-wissen",
-      "n": 2,
-      "text": "Dabei steht Caesars Antwort längst fest.",
-      "verdict": "supported",
-      "reason": "Caesar 1.7 [3]: concedendum non putabat."
-    },
-    {
-      "beat": "mauer-wissen",
-      "n": 3,
-      "text": "Er hat sie ihnen nur nicht gesagt.",
-      "verdict": "supported",
-      "reason": "Caesar 1.7 [5]."
-    },
-    {
-      "beat": "mauer-nein",
-      "n": 1,
-      "text": "Dann ist der Tag da, und die Gesandten kommen wieder.",
-      "verdict": "supported",
-      "reason": "Caesar 1.8 [3]."
-    },
-    {
-      "beat": "mauer-nein",
-      "n": 2,
-      "text": "Jetzt sagt Caesar Nein.",
-      "verdict": "supported",
-      "reason": "Caesar 1.8 [3]: negat."
-    },
-    {
-      "beat": "mauer-nein",
-      "n": 3,
-      "text": "Rom lässt niemanden durch seine Provinz, so ist es Brauch.",
-      "verdict": "supported",
-      "reason": "Caesar 1.8 [3]: more et exemplo populi Romani."
-    },
-    {
-      "beat": "mauer-nein",
-      "n": 4,
-      "text": "Wer es mit Gewalt versucht, den hält er auf.",
-      "verdict": "supported",
-      "reason": "Caesar 1.8 [3]: si vim facere conentur, prohibiturum."
-    },
-    {
-      "beat": "mauer-nacht",
-      "n": 1,
-      "text": "Sie versuchen es trotzdem.",
-      "verdict": "supported",
-      "reason": "Caesar 1.8 [4]."
-    },
-    {
-      "beat": "mauer-nacht",
-      "n": 2,
-      "text": "Die einen binden Boote zusammen und bauen Flöße.",
-      "verdict": "supported",
-      "reason": "Caesar 1.8 [4]: navibus iunctis ratibusque."
-    },
-    {
-      "beat": "mauer-nacht",
-      "n": 3,
-      "text": "Die anderen waten hinein, wo der Fluss am flachsten ist.",
-      "verdict": "supported",
-      "reason": "Caesar 1.8 [4]: qua minima altitudo fluminis erat."
-    },
-    {
-      "beat": "mauer-nacht",
-      "n": 4,
-      "text": "Manchmal am Tag, öfter in der Nacht.",
-      "verdict": "supported",
-      "reason": "Caesar 1.8 [4]: non numquam interdiu, saepius noctu."
-    },
-    {
-      "beat": "mauer-nacht",
-      "n": 5,
-      "text": "Aber an der Mauer laufen die Soldaten zusammen, und Geschosse fliegen.",
-      "verdict": "supported",
-      "reason": "Caesar 1.8 [4]: militum concursu et telis."
-    },
-    {
-      "beat": "mauer-nacht",
-      "n": 6,
-      "text": "Die Helvetier brechen nicht durch, und schließlich geben sie auf.",
-      "verdict": "supported",
-      "reason": "Caesar 1.8 [4]: repulsi, hoc conatu destiterunt."
-    },
-    {
-      "beat": "mauer-schmal",
-      "n": 1,
-      "text": "Jetzt bleibt ein einziger Weg.",
-      "verdict": "supported",
-      "reason": "Caesar 1.9 [1]."
-    },
-    {
-      "beat": "mauer-schmal",
-      "n": 2,
-      "text": "Er ist so schmal, dass kaum ein Wagen durchpasst.",
-      "verdict": "supported",
-      "reason": "Caesar 1.6 [1]: vix qua singuli carri ducerentur."
-    },
-    {
-      "beat": "mauer-schmal",
-      "n": 3,
-      "text": "Darüber hängt ein hoher Berg, und eine Handvoll Männer könnte ihn sperren.",
-      "verdict": "supported",
-      "reason": "Caesar 1.6 [1]: mons altissimus, perpauci."
-    },
-    {
-      "beat": "mauer-schmal",
-      "n": 4,
-      "text": "Und gegen den Willen der Sequaner kommt hier niemand durch.",
-      "verdict": "supported",
-      "reason": "Caesar 1.9 [1]."
+      "reason": "Caesar 1.6 [1], 1.9 [1]"
     },
     {
       "beat": "grenze-dumnorix",
       "n": 1,
-      "text": "Einer kann ihnen helfen.",
+      "text": "Da hilft den Helvetiern ein Mann namens Dumnorix.",
       "verdict": "supported",
-      "reason": "Caesar 1.9 [2]-[3]."
+      "reason": "Caesar 1.9 [2]-[4]"
     },
     {
       "beat": "grenze-dumnorix",
       "n": 2,
-      "text": "Er heißt Dumnorix, ein Häduer, und seine Frau ist Helvetierin.",
+      "text": "Er gehört zu den Häduern, hat aber eine Helvetierin zur Frau, und weil er König werden will, möchte er sich möglichst viele Völker verpflichten.",
       "verdict": "supported",
-      "reason": "Caesar 1.9 [2]-[3]."
+      "reason": "Caesar 1.9 [2]-[3]"
     },
     {
       "beat": "grenze-dumnorix",
       "n": 3,
-      "text": "Er redet mit den Sequanern, und sie hören auf ihn.",
+      "text": "Er handelt aus, dass die Sequaner den Zug nicht aufhalten und die Helvetier unterwegs keinen Schaden anrichten sollen.",
       "verdict": "supported",
-      "reason": "Caesar 1.9 [3]-[4]."
-    },
-    {
-      "beat": "grenze-dumnorix",
-      "n": 4,
-      "text": "Beide Seiten geben einander Geiseln.",
-      "verdict": "supported",
-      "reason": "Caesar 1.9 [4]."
-    },
-    {
-      "beat": "grenze-dumnorix",
-      "n": 5,
-      "text": "Die Sequaner sollen niemanden aufhalten, und die Helvetier sollen keinen Schaden anrichten.",
-      "verdict": "supported",
-      "reason": "Caesar 1.9 [4]."
-    },
-    {
-      "beat": "grenze-frei",
-      "n": 1,
-      "text": "Damit führt ihr Weg nicht mehr durch römisches Land.",
-      "verdict": "supported",
-      "reason": "Caesar 1.9 [4] with 1.6 [1]-[2]: the Sequani route is the one not through the province."
-    },
-    {
-      "beat": "grenze-frei",
-      "n": 2,
-      "text": "Ist die Sache jetzt erledigt?",
-      "verdict": "supported",
-      "reason": "A question."
+      "reason": "Caesar 1.9 [4]"
     },
     {
       "beat": "grenze-legionen",
       "n": 1,
-      "text": "Nein.",
+      "text": "Von nun an führt ihr Weg nicht mehr durch die römische Provinz.",
       "verdict": "supported",
-      "reason": "Caesar 1.10 [3]: he goes on arming."
+      "reason": "Caesar 1.9 [4], 1.10 [1]"
     },
     {
       "beat": "grenze-legionen",
       "n": 2,
-      "text": "Caesar lässt an der Mauer einen Offizier zurück, Titus Labienus.",
+      "text": "Trotzdem holt Caesar jetzt sein großes Heer.",
       "verdict": "supported",
-      "reason": "Caesar 1.10 [3]."
+      "reason": "Caesar 1.10 [3]"
     },
     {
       "beat": "grenze-legionen",
       "n": 3,
-      "text": "Er selbst eilt nach Italien.",
+      "text": "Er übergibt den Wall seinem Offizier Titus Labienus und eilt nach Italien, wo er zwei neue Legionen aushebt und drei weitere aus dem Winterlager holt.",
       "verdict": "supported",
-      "reason": "Caesar 1.10 [3]: magnis itineribus."
+      "reason": "Caesar 1.10 [3]"
     },
     {
       "beat": "grenze-legionen",
       "n": 4,
-      "text": "Dort hebt er zwei neue Legionen aus und holt drei weitere aus dem Winterlager.",
+      "text": "Mit allen fünf nimmt er den kürzesten Weg über die Alpen, obwohl er sich dort gegen Bergvölker durchkämpfen muss.",
       "verdict": "supported",
-      "reason": "Caesar 1.10 [3]."
-    },
-    {
-      "beat": "grenze-legionen",
-      "n": 5,
-      "text": "Mit allen fünf geht er auf dem kürzesten Weg über die Alpen.",
-      "verdict": "supported",
-      "reason": "Caesar 1.10 [3]: qua proximum iter per Alpes."
-    },
-    {
-      "beat": "grenze-legionen",
-      "n": 6,
-      "text": "Bergvölker stellen sich ihm entgegen, und er schlägt sie zurück.",
-      "verdict": "supported",
-      "reason": "Caesar 1.10 [4]."
+      "reason": "Caesar 1.10 [3]-[4]"
     },
     {
       "beat": "grenze-warum",
       "n": 1,
-      "text": "Warum das alles?",
+      "text": "Seinen Grund nennt er selbst: Die Helvetier wollen in ein Gebiet nicht weit von der Provinz ziehen, und ein kriegerisches Volk, das Rom feindlich gesinnt ist, wäre dort ein gefährlicher Nachbar.",
       "verdict": "supported",
-      "reason": "A question."
+      "reason": "Caesar 1.10 [1]-[2]"
     },
     {
       "beat": "grenze-warum",
       "n": 2,
-      "text": "Caesar schreibt: Die Helvetier wollen in ein Land, das nicht weit von der Provinz liegt.",
+      "text": "Außerdem rufen ihn die Häduer zu Hilfe, die Freunde Roms, weil die Helvetier, so klagen sie, ihre Felder verwüsten.",
       "verdict": "supported",
-      "reason": "Caesar 1.10 [1]."
-    },
-    {
-      "beat": "grenze-warum",
-      "n": 3,
-      "text": "Kriegerische Leute, Feinde Roms, als Nachbarn!",
-      "verdict": "supported",
-      "reason": "Caesar 1.10 [2]."
-    },
-    {
-      "beat": "grenze-warum",
-      "n": 4,
-      "text": "Das sei zu gefährlich.",
-      "verdict": "supported",
-      "reason": "Caesar 1.10 [2]: magno cum periculo provinciae."
-    },
-    {
-      "beat": "grenze-warum",
-      "n": 5,
-      "text": "Dann rufen auch noch die Häduer um Hilfe, Roms Freunde.",
-      "verdict": "supported",
-      "reason": "Caesar 1.11 [2]-[3], [5] (sociorum)."
-    },
-    {
-      "beat": "grenze-warum",
-      "n": 6,
-      "text": "Die Helvetier verwüsten unsere Felder, klagen sie.",
-      "verdict": "supported",
-      "reason": "Caesar 1.11 [1], [3]."
-    },
-    {
-      "beat": "grenze-warum",
-      "n": 7,
-      "text": "Sie schleppen unsere Kinder in die Sklaverei!",
-      "verdict": "supported",
-      "reason": "Caesar 1.11 [3]: liberi in servitutem abduci."
-    },
-    {
-      "beat": "grenze-schulden",
-      "n": 1,
-      "text": "Und was hat er selbst davon?",
-      "verdict": "supported",
-      "reason": "A question."
-    },
-    {
-      "beat": "grenze-schulden",
-      "n": 2,
-      "text": "Gehen wir zurück, in die Zeit vor diesem Krieg.",
-      "verdict": "supported",
-      "reason": "Transition; Plutarch 11 [1] is set just after the praetorship."
-    },
-    {
-      "beat": "grenze-schulden",
-      "n": 3,
-      "text": "Da soll Caesar als Statthalter nach Spanien, und er kommt nicht weg.",
-      "verdict": "supported",
-      "reason": "Plutarch 11 [1]."
-    },
-    {
-      "beat": "grenze-schulden",
-      "n": 4,
-      "text": "Seine Gläubiger halten ihn auf.",
-      "verdict": "supported",
-      "reason": "Plutarch 11 [1]."
-    },
-    {
-      "beat": "grenze-schulden",
-      "n": 5,
-      "text": "Erst als der reichste Mann in Rom für ihn bürgt, kann er reisen.",
-      "verdict": "supported",
-      "reason": "Plutarch 11 [1]: Crassus, richest of the Romans, gives surety; so he left."
+      "reason": "Caesar 1.11 [1]-[3], [5]"
     },
     {
       "beat": "grenze-triumph",
       "n": 1,
-      "text": "Und Gallien?",
+      "text": "Doch Caesar hat in Gallien auch selbst viel zu gewinnen.",
       "verdict": "supported",
-      "reason": "A question."
+      "reason": "Suetonius 22 [1]"
     },
     {
       "beat": "grenze-triumph",
       "n": 2,
-      "text": "Das hat er sich selbst ausgesucht, sagt Sueton, weil es dort Triumphe zu holen gab.",
+      "text": "Als er einst nach Spanien aufbrechen sollte, ließen ihn seine Gläubiger nicht fort, bis der reiche Crassus für ihn bürgte.",
       "verdict": "supported",
-      "reason": "Suetonius 22 [1]: Gallias potissimum elegit, materia triumphorum."
+      "reason": "Plutarch 11 [1]"
     },
     {
       "beat": "grenze-triumph",
       "n": 3,
-      "text": "Bei Cassius Dio ist in Gallien alles ruhig.",
+      "text": "Und Gallien, so berichtet Sueton, hat er sich ausgesucht, weil es dort Triumphe zu holen gab.",
       "verdict": "supported",
-      "reason": "Dio (Greek) 38.31 [1]."
+      "reason": "Suetonius 22 [1]"
     },
     {
       "beat": "grenze-triumph",
       "n": 4,
-      "text": "Dann kommt der Krieg von selbst, und Caesar bekommt, was er sich am meisten wünscht.",
+      "text": "Bei Cassius Dio dagegen ist in Gallien alles ruhig, und der Krieg kommt von selbst.",
       "verdict": "supported",
-      "reason": "Dio (Greek) 38.31 [1]: automatou polemou; his greatest desire."
-    },
-    {
-      "beat": "grenze-frage",
-      "n": 1,
-      "text": "Eine Gefahr, ein Triumph oder ein Zufall?",
-      "verdict": "supported",
-      "reason": "A question."
+      "reason": "Dio 38.31 [1]"
     },
     {
       "beat": "grenze-rhone",
       "n": 1,
-      "text": "Caesar führt sein Heer über die Rhone.",
+      "text": "Was immer ihn treibt, er führt sein Heer über die Rhone.",
       "verdict": "supported",
-      "reason": "Caesar 1.10 [4]: to the Segusiavi, trans Rhodanum."
+      "reason": "Caesar 1.10 [4]"
     },
     {
       "beat": "grenze-rhone",
       "n": 2,
-      "text": "Er schreibt selbst: Hier ist die Provinz zu Ende.",
+      "text": "Hier endet seine Provinz.",
       "verdict": "supported",
-      "reason": "Caesar 1.10 [4]: extra provinciam trans Rhodanum primi."
+      "reason": "Caesar 1.10 [4]"
     },
     {
       "beat": "fluss-saone",
       "n": 1,
-      "text": "Die Saône fließt so langsam, dass man mit bloßem Auge nicht sieht, wohin.",
+      "text": "Unterdessen kämpfen die Helvetier mit einem anderen Fluss, der Saône, die so langsam fließt, dass das Auge nicht erkennt, in welche Richtung.",
       "verdict": "supported",
-      "reason": "Caesar 1.12 [1]."
+      "reason": "Caesar 1.12 [1]"
     },
     {
       "beat": "fluss-saone",
       "n": 2,
-      "text": "Zwanzig Tage quälen sich die Helvetier hier hinüber, auf Flößen und zusammengebundenen Kähnen.",
+      "text": "Zwanzig Tage lang quälen sie sich auf Flößen und zusammengebundenen Kähnen hinüber, und als Caesars Späher sie finden, stehen drei Viertel des Volkes schon auf dem anderen Ufer.",
       "verdict": "supported",
-      "reason": "Caesar 1.12 [1], 1.13 [2]: diebus XX aegerrime."
-    },
-    {
-      "beat": "fluss-saone",
-      "n": 3,
-      "text": "Drei Viertel sind drüben.",
-      "verdict": "supported",
-      "reason": "Caesar 1.12 [2]."
-    },
-    {
-      "beat": "fluss-saone",
-      "n": 4,
-      "text": "Aber das letzte Viertel ist noch auf dieser Seite.",
-      "verdict": "supported",
-      "reason": "Caesar 1.12 [2]."
-    },
-    {
-      "beat": "fluss-mehl",
-      "n": 1,
-      "text": "Wie viel Mehl haben sie wohl noch?",
-      "verdict": "supported",
-      "reason": "A question."
+      "reason": "Caesar 1.12 [1]-[2], 1.13 [2]"
     },
     {
       "beat": "fluss-ueberfall",
       "n": 1,
-      "text": "Caesars Späher melden es ihm.",
+      "text": "Das letzte Viertel ist damit allein, denn von drüben kann ihm niemand mehr helfen.",
       "verdict": "supported",
-      "reason": "Caesar 1.12 [2]."
+      "reason": "Caesar 1.13 [4]"
     },
     {
       "beat": "fluss-ueberfall",
       "n": 2,
-      "text": "Nach Mitternacht bricht er auf, mit drei Legionen.",
+      "text": "Nach Mitternacht bricht Caesar mit drei Legionen auf und überfällt Menschen, die weder kampfbereit sind noch mit einem Angriff rechnen.",
       "verdict": "supported",
-      "reason": "Caesar 1.12 [2]: de tertia vigilia, legionibus tribus."
+      "reason": "Caesar 1.12 [2]-[3]"
     },
     {
       "beat": "fluss-ueberfall",
       "n": 3,
-      "text": "Am Ufer rechnet niemand mit ihm, und niemand ist bereit zum Kampf.",
+      "text": "Einen großen Teil von ihnen lässt er niedermachen, die übrigen fliehen und verstecken sich in den nächsten Wäldern.",
       "verdict": "supported",
-      "reason": "Caesar 1.12 [3]: impeditos et inopinantes."
-    },
-    {
-      "beat": "fluss-ueberfall",
-      "n": 4,
-      "text": "Einen großen Teil der Leute lässt er niedermachen.",
-      "verdict": "supported",
-      "reason": "Caesar 1.12 [3]: magnam partem concidit."
-    },
-    {
-      "beat": "fluss-ueberfall",
-      "n": 5,
-      "text": "Die anderen rennen und verstecken sich im nächsten Wald.",
-      "verdict": "supported",
-      "reason": "Caesar 1.12 [3]."
-    },
-    {
-      "beat": "fluss-ueberfall",
-      "n": 6,
-      "text": "Von drüben kann ihnen keiner helfen.",
-      "verdict": "supported",
-      "reason": "Caesar 1.13 [4], in Divico's speech."
-    },
-    {
-      "beat": "fluss-ueberfall",
-      "n": 7,
-      "text": "So erzählt es Caesar.",
-      "verdict": "supported",
-      "reason": "Caesar 1.12 [2]-[3]."
+      "reason": "Caesar 1.12 [3]"
     },
     {
       "beat": "fluss-rache",
       "n": 1,
-      "text": "Es sind die Tiguriner, ein Viertel des ganzen Volkes.",
+      "text": "Es sind die Tiguriner.",
       "verdict": "supported",
-      "reason": "Caesar 1.12 [2], [4]: one of four pagi."
+      "reason": "Caesar 1.12 [4]"
     },
     {
       "beat": "fluss-rache",
       "n": 2,
-      "text": "Rom kennt sie.",
+      "text": "Dieser Teil der Helvetier hat einst einen römischen Konsul getötet und sein Heer unter das Joch geschickt, und in derselben Schlacht fiel auch der Großvater von Caesars Schwiegervater.",
       "verdict": "supported",
-      "reason": "Caesar 1.12 [5]-[6]."
+      "reason": "Caesar 1.12 [5], [7]"
     },
     {
       "beat": "fluss-rache",
       "n": 3,
-      "text": "Zur Zeit der Väter haben sie einen römischen Konsul getötet und sein Heer unter dem Joch durchgeschickt.",
+      "text": "Caesar schreibt deshalb, er habe hier nicht nur Rom gerächt, sondern auch seine Familie.",
       "verdict": "supported",
-      "reason": "Caesar 1.12 [5]."
-    },
-    {
-      "beat": "fluss-rache",
-      "n": 4,
-      "text": "In derselben Schlacht töteten sie den Großvater von Caesars Schwiegervater.",
-      "verdict": "supported",
-      "reason": "Caesar 1.12 [7]: soceri avum, eodem proelio."
-    },
-    {
-      "beat": "fluss-rache",
-      "n": 5,
-      "text": "Eine Rache für Rom also, schreibt Caesar, und eine für die Familie.",
-      "verdict": "supported",
-      "reason": "Caesar 1.12 [7]: publicas, privatas iniurias."
+      "reason": "Caesar 1.12 [7]"
     },
     {
       "beat": "fluss-labienus",
       "n": 1,
-      "text": "Und jetzt noch einmal.",
+      "text": "Bei Plutarch und Appian aber hat diesen Sieg ein anderer errungen, nämlich Labienus, der Offizier vom Wall.",
       "verdict": "supported",
-      "reason": "Transition."
+      "reason": "Plutarch 18 [2], Appian 1, 15"
     },
     {
       "beat": "fluss-labienus",
       "n": 2,
-      "text": "Derselbe Fluss, derselbe Überfall.",
+      "text": "Caesar selbst erwähnt ihn an dieser Stelle mit keinem Wort.",
       "verdict": "supported",
-      "reason": "Plutarch 18 [2] (the Arar); Appian 15 (surprise attack at the river)."
-    },
-    {
-      "beat": "fluss-labienus",
-      "n": 3,
-      "text": "Nur steht an der Spitze ein anderer: Labienus, der Offizier von der Mauer.",
-      "verdict": "supported",
-      "reason": "Plutarch 18 [2]; Appian 1 and 15. \"Der Offizier von der Mauer\" only recalls the earlier beat grenze-legionen (Caesar 1.10 [3]); that passage is not listed in this beat."
-    },
-    {
-      "beat": "fluss-labienus",
-      "n": 4,
-      "text": "So erzählt es Plutarch, und so erzählt es Appian.",
-      "verdict": "supported",
-      "reason": "Plutarch 18 [2]; Appian 1 and 15. The element of surprise is only in Appian; Plutarch has Labienus crush them at the river."
-    },
-    {
-      "beat": "fluss-labienus",
-      "n": 5,
-      "text": "Und Caesar?",
-      "verdict": "supported",
-      "reason": "A question."
-    },
-    {
-      "beat": "fluss-labienus",
-      "n": 6,
-      "text": "Der erwähnt Labienus hier mit keinem Wort.",
-      "verdict": "supported",
-      "reason": "Caesar 1.12 does not name Labienus."
+      "reason": "Caesar 1.12, no mention"
     },
     {
       "beat": "fluss-bruecke",
       "n": 1,
-      "text": "Caesar will die anderen einholen und lässt eine Brücke bauen.",
+      "text": "Um den Rest des Volkes einzuholen, lässt Caesar eine Brücke schlagen und bringt sein Heer, wie er schreibt, an einem einzigen Tag über den Fluss.",
       "verdict": "supported",
-      "reason": "Caesar 1.13 [1]."
+      "reason": "Caesar 1.13 [1]-[2]"
     },
     {
       "beat": "fluss-bruecke",
       "n": 2,
-      "text": "An einem einzigen Tag ist er drüben, schreibt er.",
+      "text": "Die Helvetier, die dafür zwanzig Tage gebraucht haben, sind erschrocken und schicken ihm Gesandte.",
       "verdict": "supported",
-      "reason": "Caesar 1.13 [2]: uno die."
+      "reason": "Caesar 1.13 [2]"
     },
     {
       "beat": "fluss-bruecke",
       "n": 3,
-      "text": "Die Helvetier haben dafür zwanzig gebraucht, und sie erschrecken.",
+      "text": "An ihrer Spitze steht Divico, der sie schon im Krieg gegen jenen Konsul angeführt hat und inzwischen wohl ein alter Mann ist.",
       "verdict": "supported",
-      "reason": "Caesar 1.13 [2]: diebus XX, commoti."
+      "reason": "Caesar 1.13 [2], 1.12 [5]"
     },
     {
-      "beat": "fluss-bruecke",
+      "beat": "fluss-angebot",
+      "n": 1,
+      "text": "Sein Angebot reicht weit: Wenn Rom Frieden schließt, dann ziehen die Helvetier dorthin, wo Caesar sie haben will, und bleiben dort.",
+      "verdict": "supported",
+      "reason": "Caesar 1.13 [3]"
+    },
+    {
+      "beat": "fluss-angebot",
+      "n": 2,
+      "text": "Setzt er den Krieg aber fort, dann soll er daran denken, wie es Rom damals ergangen ist.",
+      "verdict": "supported",
+      "reason": "Caesar 1.13 [4]"
+    },
+    {
+      "beat": "fluss-geiseln",
+      "n": 1,
+      "text": "Caesar ist zum Frieden bereit, wenn die Helvetier den angerichteten Schaden wiedergutmachen und ihm Geiseln stellen, damit er sich auf ihr Versprechen verlassen kann.",
+      "verdict": "supported",
+      "reason": "Caesar 1.14 [6]"
+    },
+    {
+      "beat": "fluss-geiseln",
+      "n": 2,
+      "text": "Daran scheitert der Frieden.",
+      "verdict": "supported",
+      "reason": "Caesar 1.14 [6]-[7]"
+    },
+    {
+      "beat": "fluss-geiseln",
+      "n": 3,
+      "text": "Die Helvetier hätten von ihren Vorfahren gelernt, Geiseln zu nehmen und nicht zu geben, antwortet Divico, und das könne Rom bezeugen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.14 [7]"
+    },
+    {
+      "beat": "fluss-geiseln",
       "n": 4,
-      "text": "Jetzt schicken sie ihm den Mann, der schon einmal gegen Rom gekämpft hat.",
+      "text": "Dann geht er, und als die Helvetier am nächsten Tag aufbrechen, folgt ihnen Caesar.",
       "verdict": "supported",
-      "reason": "Caesar 1.13 [2]."
-    },
-    {
-      "beat": "divico-kommt",
-      "n": 1,
-      "text": "Er heißt Divico.",
-      "verdict": "supported",
-      "reason": "Caesar 1.13 [2]."
-    },
-    {
-      "beat": "divico-kommt",
-      "n": 2,
-      "text": "Er hat die Helvetier geführt, damals, im Krieg gegen den Konsul, der nicht zurückkam.",
-      "verdict": "supported",
-      "reason": "Caesar 1.13 [2], 1.12 [5]."
-    },
-    {
-      "beat": "divico-alt",
-      "n": 1,
-      "text": "Er muss inzwischen ein alter Mann sein.",
-      "verdict": "supported",
-      "reason": "\"Muss ... sein\" is read as an inference, so it sounds like a guess, though a confident one."
-    },
-    {
-      "beat": "divico-angebot",
-      "n": 1,
-      "text": "Divico macht ein Angebot.",
-      "verdict": "supported",
-      "reason": "Caesar 1.13 [3]."
-    },
-    {
-      "beat": "divico-angebot",
-      "n": 2,
-      "text": "Gebt uns Frieden, dann gehen wir, wohin du willst.",
-      "verdict": "supported",
-      "reason": "Caesar 1.13 [3]."
-    },
-    {
-      "beat": "divico-angebot",
-      "n": 3,
-      "text": "Sag uns, wo wir leben sollen, und dort bleiben wir.",
-      "verdict": "supported",
-      "reason": "Caesar 1.13 [3]."
-    },
-    {
-      "beat": "divico-drohung",
-      "n": 1,
-      "text": "Willst du aber Krieg, sagt Divico, dann denk daran, wie es Rom damals erging.",
-      "verdict": "supported",
-      "reason": "Caesar 1.13 [4]."
-    },
-    {
-      "beat": "divico-drohung",
-      "n": 2,
-      "text": "Einen Teil von uns hast du überfallen, als die anderen nicht helfen konnten.",
-      "verdict": "supported",
-      "reason": "Caesar 1.13 [4]."
-    },
-    {
-      "beat": "divico-drohung",
-      "n": 3,
-      "text": "Bilde dir darauf nichts ein.",
-      "verdict": "supported",
-      "reason": "Caesar 1.13 [4]."
-    },
-    {
-      "beat": "divico-drohung",
-      "n": 4,
-      "text": "Sonst trägt dieser Ort bald den Namen einer römischen Niederlage.",
-      "verdict": "supported",
-      "reason": "Caesar 1.13 [5]."
-    },
-    {
-      "beat": "divico-drohung",
-      "n": 5,
-      "text": "So lässt Caesar ihn reden.",
-      "verdict": "supported",
-      "reason": "Caesar 1.13 [3]-[5]: reported speech."
-    },
-    {
-      "beat": "divico-antwort",
-      "n": 1,
-      "text": "Caesar erwidert: Ich habe nichts vergessen.",
-      "verdict": "supported",
-      "reason": "Caesar 1.14 [1], [3]."
-    },
-    {
-      "beat": "divico-antwort",
-      "n": 2,
-      "text": "Trotzdem könnt ihr Frieden haben.",
-      "verdict": "supported",
-      "reason": "Caesar 1.14 [6]."
-    },
-    {
-      "beat": "divico-antwort",
-      "n": 3,
-      "text": "Macht den Schaden wieder gut, und gebt mir Geiseln.",
-      "verdict": "supported",
-      "reason": "Caesar 1.14 [6]."
-    },
-    {
-      "beat": "divico-geht",
-      "n": 1,
-      "text": "Geiseln?",
-      "verdict": "supported",
-      "reason": "Caesar 1.14 [6]-[7]; echo of the demand."
-    },
-    {
-      "beat": "divico-geht",
-      "n": 2,
-      "text": "Von unseren Vorfahren haben wir gelernt, Geiseln zu nehmen, sagt Divico, nicht zu geben.",
-      "verdict": "supported",
-      "reason": "Caesar 1.14 [7]."
-    },
-    {
-      "beat": "divico-geht",
-      "n": 3,
-      "text": "Das römische Volk kann es bezeugen.",
-      "verdict": "supported",
-      "reason": "Caesar 1.14 [7]."
-    },
-    {
-      "beat": "divico-geht",
-      "n": 4,
-      "text": "Dann geht er.",
-      "verdict": "supported",
-      "reason": "Caesar 1.14 [7]: discessit."
-    },
-    {
-      "beat": "divico-aufbruch",
-      "n": 1,
-      "text": "Am nächsten Tag brechen die Helvetier auf.",
-      "verdict": "supported",
-      "reason": "Caesar 1.15 [1]."
-    },
-    {
-      "beat": "divico-aufbruch",
-      "n": 2,
-      "text": "Und hinter ihnen setzt sich Caesars Heer in Bewegung.",
-      "verdict": "supported",
-      "reason": "Caesar 1.15 [1]: Idem facit Caesar."
+      "reason": "Caesar 1.14 [7], 1.15 [1]"
     },
     {
       "beat": "brot-abstand",
       "n": 1,
-      "text": "Etwa fünfzehn Tage lang zieht ein Heer hinter dem anderen her, nie mehr als sechs Meilen dahinter.",
+      "text": "Wie gefährlich dieser Gegner ist, zeigt sich sofort: Als Caesars Reiter, rund viertausend Mann, ihm zu hitzig nachsetzen, werden sie nach seinen Angaben von nur fünfhundert Reitern zurückgeworfen.",
       "verdict": "supported",
-      "reason": "Caesar 1.15 [3]."
+      "reason": "Caesar 1.15 [1]-[2]"
     },
     {
       "beat": "brot-abstand",
       "n": 2,
-      "text": "Aber Caesar greift nicht an.",
+      "text": "Von da an hält Caesar seine Männer vom Kampf zurück.",
       "verdict": "supported",
-      "reason": "Caesar 1.15 [2]."
+      "reason": "Caesar 1.15 [2]"
     },
     {
       "beat": "brot-abstand",
       "n": 3,
-      "text": "Gleich zu Beginn sind seine Reiter zu hitzig hinterhergejagt, rund viertausend.",
+      "text": "Etwa fünfzehn Tage lang ziehen die beiden Heere hintereinander her, und nie liegen mehr als fünf oder sechs römische Meilen zwischen ihnen, also höchstens neun Kilometer.",
       "verdict": "supported",
-      "reason": "Caesar 1.15 [1]."
-    },
-    {
-      "beat": "brot-abstand",
-      "n": 4,
-      "text": "Fünfhundert Reiter der Helvetier haben sie zurückgeschlagen.",
-      "verdict": "supported",
-      "reason": "Caesar 1.15 [2]."
-    },
-    {
-      "beat": "brot-abstand",
-      "n": 5,
-      "text": "Seitdem hält er seine Männer zurück.",
-      "verdict": "supported",
-      "reason": "Caesar 1.15 [2]: suos a proelio continebat."
+      "reason": "Caesar 1.15 [3]"
     },
     {
       "beat": "brot-schiffe",
       "n": 1,
-      "text": "Doch jetzt wird bei den Römern das Getreide knapp.",
+      "text": "Doch im römischen Lager wird das Getreide knapp.",
       "verdict": "supported",
-      "reason": "Caesar 1.16 [2]-[3], [5]-[6]."
+      "reason": "Caesar 1.16 [1]-[5]"
     },
     {
       "beat": "brot-schiffe",
       "n": 2,
-      "text": "Auf den Feldern ist es noch nicht reif.",
+      "text": "Auf den Feldern ist es noch nicht reif, weil es in diesem Land lange kalt bleibt.",
       "verdict": "supported",
-      "reason": "Caesar 1.16 [2]."
+      "reason": "Caesar 1.16 [2]"
     },
     {
       "beat": "brot-schiffe",
       "n": 3,
-      "text": "Caesars Vorrat liegt auf Schiffen, auf der Saône.",
+      "text": "Zwar kommt ein Vorrat auf Schiffen die Saône herauf, aber die Helvetier haben sich vom Fluss abgewandt, und Caesar will sie nicht ziehen lassen.",
       "verdict": "supported",
-      "reason": "Caesar 1.16 [3]."
-    },
-    {
-      "beat": "brot-schiffe",
-      "n": 4,
-      "text": "Aber die Helvetier ziehen vom Fluss weg, und loslassen will er sie nicht.",
-      "verdict": "supported",
-      "reason": "Caesar 1.16 [3]."
+      "reason": "Caesar 1.16 [3]"
     },
     {
       "beat": "brot-morgen",
       "n": 1,
-      "text": "Also braucht er das Korn, das ihm die Häduer versprochen haben.",
+      "text": "Also ist er auf die Häduer angewiesen, die ihm Getreide versprochen haben und ihn Tag für Tag vertrösten.",
       "verdict": "supported",
-      "reason": "Caesar 1.16 [1]-[3]."
+      "reason": "Caesar 1.16 [1], [4]-[6]"
     },
     {
       "beat": "brot-morgen",
       "n": 2,
-      "text": "Jeden Tag fordert er es.",
+      "text": "Dahinter steckt, so erfährt Caesar, auch Dumnorix, der den Helvetiern den Weg am Jura geöffnet hat und jetzt die Reiter der Häduer in Caesars eigenem Heer befehligt.",
       "verdict": "supported",
-      "reason": "Caesar 1.16 [1]: cotidie flagitare."
+      "reason": "Caesar 1.17-1.18, 1.9 [4]"
     },
     {
       "beat": "brot-morgen",
       "n": 3,
-      "text": "Es wird gerade eingesammelt, sagen sie.",
+      "text": "Bestraft wird er nicht, denn sein Bruder Diviciacus ist Caesars Freund und bittet für ihn.",
       "verdict": "supported",
-      "reason": "Caesar 1.16 [4]: conferri."
-    },
-    {
-      "beat": "brot-morgen",
-      "n": 4,
-      "text": "Es ist schon unterwegs.",
-      "verdict": "supported",
-      "reason": "Caesar 1.16 [4]: comportari."
-    },
-    {
-      "beat": "brot-morgen",
-      "n": 5,
-      "text": "Es ist gleich da.",
-      "verdict": "supported",
-      "reason": "Caesar 1.16 [4]: adesse."
-    },
-    {
-      "beat": "brot-morgen",
-      "n": 6,
-      "text": "So geht das Tag für Tag.",
-      "verdict": "supported",
-      "reason": "Caesar 1.16 [4]: Diem ex die ducere."
-    },
-    {
-      "beat": "brot-verrat",
-      "n": 1,
-      "text": "Endlich redet einer.",
-      "verdict": "supported",
-      "reason": "Caesar 1.17 [1]."
-    },
-    {
-      "beat": "brot-verrat",
-      "n": 2,
-      "text": "Mächtige Männer sorgen dafür, dass kein Korn kommt.",
-      "verdict": "supported",
-      "reason": "Caesar 1.17 [1]-[2]."
-    },
-    {
-      "beat": "brot-verrat",
-      "n": 3,
-      "text": "Und was im römischen Lager geplant wird, das verraten sie dem Feind.",
-      "verdict": "supported",
-      "reason": "Caesar 1.17 [5]."
-    },
-    {
-      "beat": "brot-verrat",
-      "n": 4,
-      "text": "Caesar fragt heimlich nach, und alles führt zu einem Namen: Dumnorix.",
-      "verdict": "supported",
-      "reason": "Caesar 1.18 [1]-[3]."
-    },
-    {
-      "beat": "brot-verrat",
-      "n": 5,
-      "text": "Der Mann, der den Helvetiern den Weg geöffnet hat.",
-      "verdict": "supported",
-      "reason": "Caesar 1.9 [4]."
-    },
-    {
-      "beat": "brot-verrat",
-      "n": 6,
-      "text": "Er führt die Reiter der Häduer, in Caesars eigenem Heer.",
-      "verdict": "supported",
-      "reason": "Caesar 1.18 [10]."
-    },
-    {
-      "beat": "brot-bruder",
-      "n": 1,
-      "text": "Jetzt droht Dumnorix eine harte Strafe.",
-      "verdict": "supported",
-      "reason": "Caesar 1.20 [1], [4]: the severe measure Diviciacus fears."
-    },
-    {
-      "beat": "brot-bruder",
-      "n": 2,
-      "text": "Aber sein Bruder Diviciacus ist Caesars Freund.",
-      "verdict": "supported",
-      "reason": "Caesar 1.20 [4]."
-    },
-    {
-      "beat": "brot-bruder",
-      "n": 3,
-      "text": "Er umarmt Caesar und bittet weinend für den Bruder.",
-      "verdict": "supported",
-      "reason": "Caesar 1.20 [1], [5]."
-    },
-    {
-      "beat": "brot-bruder",
-      "n": 4,
-      "text": "Caesar nimmt seine Hand.",
-      "verdict": "supported",
-      "reason": "Caesar 1.20 [5]: dextram prendit."
-    },
-    {
-      "beat": "brot-bruder",
-      "n": 5,
-      "text": "Dir zuliebe, sagt er, und verzeiht Dumnorix.",
-      "verdict": "supported",
-      "reason": "Caesar 1.20 [5]."
-    },
-    {
-      "beat": "brot-bruder",
-      "n": 6,
-      "text": "Bewachen lässt er ihn trotzdem.",
-      "verdict": "supported",
-      "reason": "Caesar 1.20 [5]: custodes ponit."
+      "reason": "Caesar 1.20 [1]-[5]"
     },
     {
       "beat": "brot-berg",
       "n": 1,
-      "text": "Am selben Tag kommen die Späher.",
+      "text": "Da melden die Späher, dass die Helvetier acht Meilen entfernt am Fuß eines Berges lagern, der sich leicht besteigen lässt.",
       "verdict": "supported",
-      "reason": "Caesar 1.21 [1]."
+      "reason": "Caesar 1.21 [1]-[2]"
     },
     {
       "beat": "brot-berg",
       "n": 2,
-      "text": "Die Helvetier lagern am Fuß eines Berges, acht Meilen entfernt.",
+      "text": "Caesar sieht die Gelegenheit, sie von allen Seiten zugleich anzugreifen.",
       "verdict": "supported",
-      "reason": "Caesar 1.21 [1]."
+      "reason": "Caesar 1.22 [3]"
     },
     {
-      "beat": "brot-berg",
-      "n": 3,
-      "text": "Der Aufstieg, melden sie, ist leicht.",
-      "verdict": "supported",
-      "reason": "Caesar 1.21 [2]."
-    },
-    {
-      "beat": "brot-berg",
-      "n": 4,
-      "text": "Nimmt Caesar den Gipfel, kann er sie von allen Seiten zugleich angreifen.",
-      "verdict": "supported",
-      "reason": "Caesar 1.21 [2], 1.22 [3]: undique uno tempore."
-    },
-    {
-      "beat": "berg-aufstieg",
+      "beat": "berg-plan",
       "n": 1,
-      "text": "Nach Mitternacht steigt Labienus hinauf, mit zwei Legionen und mit Männern, die den Weg kennen.",
+      "text": "Nach Mitternacht steigt Labienus mit zwei Legionen und Führern, die den Weg kennen, auf den Gipfel.",
       "verdict": "supported",
-      "reason": "Caesar 1.21 [2]."
+      "reason": "Caesar 1.21 [2]"
     },
     {
-      "beat": "berg-aufstieg",
+      "beat": "berg-plan",
       "n": 2,
-      "text": "Oben soll er warten.",
+      "text": "Er hat den Befehl, erst anzugreifen, wenn er Caesars Truppen nahe am feindlichen Lager sieht, damit der Schlag von allen Seiten im selben Augenblick fällt.",
       "verdict": "supported",
-      "reason": "Caesar 1.22 [3]."
+      "reason": "Caesar 1.22 [3]"
     },
     {
-      "beat": "berg-aufstieg",
+      "beat": "berg-plan",
       "n": 3,
-      "text": "Erst wenn Caesars Heer am Lager auftaucht, greifen sie an, von allen Seiten zugleich.",
+      "text": "Caesar selbst folgt den Helvetiern noch vor Tagesanbruch auf dem Weg, den sie genommen haben, und schickt Publius Considius voraus, der als besonders erfahrener Soldat gilt.",
       "verdict": "supported",
-      "reason": "Caesar 1.22 [3]."
-    },
-    {
-      "beat": "berg-anmarsch",
-      "n": 1,
-      "text": "Noch vor Tagesanbruch marschiert auch Caesar los.",
-      "verdict": "supported",
-      "reason": "Caesar 1.21 [3]: de quarta vigilia."
-    },
-    {
-      "beat": "berg-anmarsch",
-      "n": 2,
-      "text": "Er nimmt den Weg, den die Helvetier gegangen sind.",
-      "verdict": "supported",
-      "reason": "Caesar 1.21 [3]."
-    },
-    {
-      "beat": "berg-anmarsch",
-      "n": 3,
-      "text": "Voraus reitet Considius mit den Spähern.",
-      "verdict": "supported",
-      "reason": "Caesar 1.21 [4]; on horseback in 1.22 [2]."
-    },
-    {
-      "beat": "berg-anmarsch",
-      "n": 4,
-      "text": "Er gilt als besonders erfahrener Soldat.",
-      "verdict": "supported",
-      "reason": "Caesar 1.21 [4]."
+      "reason": "Caesar 1.21 [3]-[4]"
     },
     {
       "beat": "berg-licht",
       "n": 1,
-      "text": "Das erste Licht.",
+      "text": "Im ersten Licht des Morgens ist die Falle fast geschlossen.",
       "verdict": "supported",
-      "reason": "Caesar 1.22 [1]."
+      "reason": "Caesar 1.22 [1]"
     },
     {
       "beat": "berg-licht",
       "n": 2,
-      "text": "Labienus steht auf dem Gipfel.",
+      "text": "Labienus steht auf dem Gipfel, Caesar ist höchstens noch anderthalb Meilen vom Lager entfernt, und die Helvetier haben weder den einen noch den anderen bemerkt.",
       "verdict": "supported",
-      "reason": "Caesar 1.22 [1]."
-    },
-    {
-      "beat": "berg-licht",
-      "n": 3,
-      "text": "Caesar ist noch anderthalb Meilen vom Lager entfernt.",
-      "verdict": "supported",
-      "reason": "Caesar 1.22 [1]: non longius mille et quingentis passibus."
-    },
-    {
-      "beat": "berg-licht",
-      "n": 4,
-      "text": "Und im Lager ahnt niemand etwas.",
-      "verdict": "supported",
-      "reason": "Caesar 1.22 [1]."
-    },
-    {
-      "beat": "berg-licht",
-      "n": 5,
-      "text": "Noch ein kurzes Stück, und die Falle ist zu.",
-      "verdict": "supported",
-      "reason": "Caesar 1.22 [1], [3]: the planned attack from all sides."
+      "reason": "Caesar 1.22 [1]"
     },
     {
       "beat": "berg-considius",
       "n": 1,
-      "text": "Da kommt Considius zurück, im Galopp.",
+      "text": "Da kommt Considius im Galopp zurück.",
       "verdict": "supported",
-      "reason": "Caesar 1.22 [2]: equo admisso."
+      "reason": "Caesar 1.22 [2]"
     },
     {
       "beat": "berg-considius",
       "n": 2,
-      "text": "Der Berg gehört dem Feind!",
+      "text": "Der Berg sei in der Hand des Feindes, meldet er, denn er habe dort gallische Waffen und Abzeichen erkannt.",
       "verdict": "supported",
-      "reason": "Caesar 1.22 [2]."
+      "reason": "Caesar 1.22 [2]"
     },
     {
       "beat": "berg-considius",
       "n": 3,
-      "text": "Ich habe gallische Waffen erkannt, gallische Abzeichen!",
+      "text": "Caesar greift nicht an.",
       "verdict": "supported",
-      "reason": "Caesar 1.22 [2]."
+      "reason": "Caesar 1.22 [3]"
     },
     {
-      "beat": "berg-warten",
-      "n": 1,
-      "text": "Caesar weicht auf den nächsten Hügel aus und stellt sein Heer zur Schlacht auf.",
-      "verdict": "supported",
-      "reason": "Caesar 1.22 [3]."
-    },
-    {
-      "beat": "berg-warten",
-      "n": 2,
-      "text": "Auf dem Berg wartet Labienus auf Caesar.",
-      "verdict": "supported",
-      "reason": "Caesar 1.22 [3]."
-    },
-    {
-      "beat": "berg-warten",
-      "n": 3,
-      "text": "Angreifen darf er nicht, so lautet sein Befehl.",
-      "verdict": "supported",
-      "reason": "Caesar 1.22 [3]; the condition was told in berg-aufstieg."
-    },
-    {
-      "beat": "berg-warten",
+      "beat": "berg-considius",
       "n": 4,
-      "text": "Und die Helvetier?",
+      "text": "Er weicht auf den nächsten Hügel aus und stellt sein Heer zur Schlacht auf, während Labienus oben wie befohlen auf ihn wartet.",
       "verdict": "supported",
-      "reason": "A question."
+      "reason": "Caesar 1.22 [3]"
     },
     {
-      "beat": "berg-warten",
+      "beat": "berg-considius",
       "n": 5,
-      "text": "Die brechen ihr Lager ab und ziehen weiter.",
+      "text": "Und unten brechen die Helvetier ihr Lager ab und ziehen davon.",
       "verdict": "supported",
-      "reason": "Caesar 1.22 [4]."
+      "reason": "Caesar 1.22 [4]"
     },
     {
       "beat": "berg-wahrheit",
       "n": 1,
-      "text": "Erst spät am Tag bringen Späher die Wahrheit.",
+      "text": "Erst spät am Tag erfährt Caesar, dass auf dem Gipfel die eigenen Leute standen.",
       "verdict": "supported",
-      "reason": "Caesar 1.22 [4]: Multo denique die."
+      "reason": "Caesar 1.22 [4]"
     },
     {
       "beat": "berg-wahrheit",
       "n": 2,
-      "text": "Auf dem Berg stehen die eigenen Leute.",
+      "text": "Considius habe aus Angst gemeldet, was er gar nicht gesehen hatte, schreibt Caesar, und so trägt in seinem Buch ein anderer die Schuld an diesem Morgen.",
       "verdict": "supported",
-      "reason": "Caesar 1.22 [4]."
-    },
-    {
-      "beat": "berg-wahrheit",
-      "n": 3,
-      "text": "Considius hatte Angst, schreibt Caesar, und hat gemeldet, was er gar nicht gesehen hat.",
-      "verdict": "supported",
-      "reason": "Caesar 1.22 [4]."
-    },
-    {
-      "beat": "berg-wahrheit",
-      "n": 4,
-      "text": "In Caesars Buch trägt also ein anderer die Schuld.",
-      "verdict": "supported",
-      "reason": "Caesar 1.22 [4]: the false report is laid to Considius."
+      "reason": "Caesar 1.22 [4]"
     },
     {
       "beat": "berg-brot",
       "n": 1,
-      "text": "Und die Zeit läuft ab.",
+      "text": "Die Gelegenheit ist vorbei, und in zwei Tagen muss das Heer neues Getreide bekommen.",
       "verdict": "supported",
-      "reason": "Caesar 1.23 [1]."
+      "reason": "Caesar 1.23 [1]"
     },
     {
-      "beat": "berg-brot",
-      "n": 2,
-      "text": "Noch zwei Tage, dann muss das Heer neues Getreide bekommen.",
-      "verdict": "supported",
-      "reason": "Caesar 1.23 [1]: biduum supererat."
-    },
-    {
-      "beat": "wende-frage",
+      "beat": "wende-wahl",
       "n": 1,
-      "text": "Stell dir vor, du bist Caesar.",
+      "text": "Damit steht Caesar vor einer Entscheidung, bei der er in jedem Fall etwas verliert.",
       "verdict": "supported",
-      "reason": "Address to the viewer."
+      "reason": "Caesar 1.23 [1], 1.16 [3]"
     },
     {
-      "beat": "wende-frage",
+      "beat": "wende-wahl",
       "n": 2,
-      "text": "Vor dir ziehen die Helvetier, und du folgst ihnen seit fünfzehn Tagen.",
+      "text": "Folgt er den Helvetiern weiter, dann haben seine Legionen bald nichts mehr zu essen.",
       "verdict": "supported",
-      "reason": "Caesar 1.15 [3]; the text has \"circiter\" XV, and the script said \"etwa\" in brot-abstand."
+      "reason": "Caesar 1.23 [1]"
     },
     {
-      "beat": "wende-frage",
+      "beat": "wende-wahl",
       "n": 3,
-      "text": "Gehst du weiter, stehen deine Männer bald ohne Brot da.",
+      "text": "Dreht er ab, dann gibt er den Feind auf, dem er seit etwa fünfzehn Tagen folgt und den er nicht ziehen lassen wollte.",
       "verdict": "supported",
-      "reason": "Caesar 1.23 [1]."
+      "reason": "Caesar 1.15 [3], 1.16 [3]"
     },
     {
-      "beat": "wende-frage",
+      "beat": "wende-wahl",
       "n": 4,
-      "text": "Drehst du ab, lässt du sie laufen.",
+      "text": "Doch nur achtzehn Meilen entfernt liegt Bibracte, die größte und reichste Stadt der Häduer.",
       "verdict": "supported",
-      "reason": "Caesar 1.23 [1]: iter ab Helvetiis avertit."
+      "reason": "Caesar 1.23 [1]"
     },
     {
-      "beat": "wende-frage",
+      "beat": "wende-wahl",
       "n": 5,
-      "text": "Achtzehn Meilen entfernt liegt Bibracte, die größte und reichste Stadt der Häduer.",
+      "text": "Caesar entscheidet sich für das Brot.",
       "verdict": "supported",
-      "reason": "Caesar 1.23 [1]: longe maximo et copiosissimo, non amplius XVIII."
-    },
-    {
-      "beat": "wende-frage",
-      "n": 6,
-      "text": "Was tust du?",
-      "verdict": "supported",
-      "reason": "A question."
-    },
-    {
-      "beat": "wende-ab",
-      "n": 1,
-      "text": "Caesar dreht ab.",
-      "verdict": "supported",
-      "reason": "Caesar 1.23 [1]."
-    },
-    {
-      "beat": "wende-ab",
-      "n": 2,
-      "text": "Erst das Brot.",
-      "verdict": "supported",
-      "reason": "Caesar 1.23 [1]: rei frumentariae prospiciendum."
+      "reason": "Caesar 1.23 [1]"
     },
     {
       "beat": "wende-verrat",
       "n": 1,
-      "text": "Aber Entlaufene verraten es den Helvetiern.",
+      "text": "Entlaufene bringen die Nachricht zu den Helvetiern, und nun haben sie die Wahl.",
       "verdict": "supported",
-      "reason": "Caesar 1.23 [2]: per fugitivos."
+      "reason": "Caesar 1.23 [2]-[3]"
     },
     {
       "beat": "wende-verrat",
       "n": 2,
-      "text": "Und die ziehen nicht davon.",
+      "text": "Auch sie ändern ihren Plan.",
       "verdict": "supported",
-      "reason": "Caesar 1.23 [3]."
+      "reason": "Caesar 1.23 [3]"
     },
     {
       "beat": "wende-verrat",
       "n": 3,
+      "text": "Caesar nennt dafür zwei mögliche Gründe: Entweder halten sie seinen Abzug für Angst, zumal er am Tag zuvor nicht gekämpft hat, obwohl die Höhen schon besetzt waren.",
+      "verdict": "supported",
+      "reason": "Caesar 1.23 [3]"
+    },
+    {
+      "beat": "wende-verrat",
+      "n": 4,
+      "text": "Oder sie hoffen, sein Heer vom Getreide abzuschneiden.",
+      "verdict": "supported",
+      "reason": "Caesar 1.23 [3]"
+    },
+    {
+      "beat": "wende-verrat",
+      "n": 5,
       "text": "Sie kehren um.",
       "verdict": "supported",
-      "reason": "Caesar 1.23 [3]: itinere converso."
+      "reason": "Caesar 1.23 [3]"
     },
     {
-      "beat": "wende-verrat",
-      "n": 4,
-      "text": "Vielleicht halten sie es für Angst, schreibt Caesar.",
+      "beat": "wende-einsatz",
+      "n": 1,
+      "text": "Für beide Seiten steht nun wohl alles auf dem Spiel.",
       "verdict": "supported",
-      "reason": "Caesar 1.23 [3]: seu quod timore perterritos."
+      "reason": "marked guess"
     },
     {
-      "beat": "wende-verrat",
-      "n": 5,
-      "text": "Vielleicht wollen sie ihn vom Getreide abschneiden.",
+      "beat": "wende-einsatz",
+      "n": 2,
+      "text": "Caesar steht außerhalb seiner Provinz, sein Getreide geht zur Neige, und zwei seiner sechs Legionen sind gerade erst ausgehoben.",
       "verdict": "supported",
-      "reason": "Caesar 1.23 [3]: sive re frumentaria intercludi."
+      "reason": "Caesar 1.10, 1.23, 1.24"
+    },
+    {
+      "beat": "wende-einsatz",
+      "n": 3,
+      "text": "Die Helvetier haben ihre Häuser verbrannt, und bei ihren Wagen sind auch ihre Frauen und Kinder.",
+      "verdict": "supported",
+      "reason": "Caesar 1.5, Plutarch 18 [3]"
     },
     {
       "beat": "wende-jaeger",
       "n": 1,
-      "text": "Mit allen ihren Wagen kommen sie ihm nach, und schon greifen sie seine letzten Reihen an.",
+      "text": "Bis eben war Caesar der Jäger, doch jetzt fallen die Helvetier über seine Nachhut her, und hinter ihnen rollen ihre Wagen heran.",
       "verdict": "supported",
-      "reason": "Caesar 1.24 [4], 1.23 [3]."
+      "reason": "Caesar 1.23 [3], 1.24 [4]"
     },
     {
-      "beat": "wende-jaeger",
-      "n": 2,
-      "text": "Fünfzehn Tage lang war Caesar der Jäger.",
-      "verdict": "supported",
-      "reason": "Caesar 1.15 [3]; the text has \"circiter\" XV, and the script said \"etwa\" in brot-abstand."
-    },
-    {
-      "beat": "wende-jaeger",
-      "n": 3,
-      "text": "Jetzt jagen sie ihn.",
-      "verdict": "supported",
-      "reason": "Caesar 1.23 [3]: insequi ac lacessere."
-    },
-    {
-      "beat": "hang-aufstellung",
+      "beat": "wende-plan-caesar",
       "n": 1,
-      "text": "Caesar schickt seine Reiter vor.",
+      "text": "Um den Angriff aufzuhalten, schickt Caesar seine Reiter vor und führt die Legionen auf den nächsten Hügel.",
       "verdict": "supported",
-      "reason": "Caesar 1.24 [1]."
+      "reason": "Caesar 1.24 [1]"
     },
     {
-      "beat": "hang-aufstellung",
+      "beat": "wende-plan-caesar",
       "n": 2,
-      "text": "Sie sollen den Angriff aufhalten, während er sein Heer an einem Hügel aufstellt.",
+      "text": "Die vier erfahrenen stellt er auf halber Höhe in drei Linien auf, wo ihnen wohl der Hang helfen soll, weil sie ihre Speere von oben werfen können.",
       "verdict": "supported",
-      "reason": "Caesar 1.24 [1]-[2]."
+      "reason": "Caesar 1.24 [2], 1.25 [2]"
     },
     {
-      "beat": "hang-aufstellung",
+      "beat": "wende-plan-caesar",
       "n": 3,
-      "text": "Auf halber Höhe stehen vier erfahrene Legionen, in drei Reihen.",
+      "text": "Den beiden neuen Legionen traut er vermutlich noch nicht viel zu.",
       "verdict": "supported",
-      "reason": "Caesar 1.24 [2]."
+      "reason": "marked guess; Caesar 1.24 [2]"
     },
     {
-      "beat": "hang-aufstellung",
+      "beat": "wende-plan-caesar",
       "n": 4,
-      "text": "Ganz oben stehen die zwei neuen.",
+      "text": "Sie stehen mit den Hilfstruppen oben auf dem Kamm und sichern das Gepäck.",
       "verdict": "supported",
-      "reason": "Caesar 1.24 [2]."
+      "reason": "Caesar 1.24 [2]-[3]"
     },
     {
-      "beat": "hang-aufstellung",
-      "n": 5,
-      "text": "Der ganze Hügel ist voller Menschen.",
-      "verdict": "supported",
-      "reason": "Caesar 1.24 [3]."
-    },
-    {
-      "beat": "hang-feind",
+      "beat": "wende-plan-helvetier",
       "n": 1,
-      "text": "Unten fahren die Helvetier ihre Wagen zusammen.",
+      "text": "Währenddessen fahren die Helvetier ihre Wagen an einem Ort zusammen.",
       "verdict": "supported",
-      "reason": "Caesar 1.24 [4]."
+      "reason": "Caesar 1.24 [4]"
     },
     {
-      "beat": "hang-feind",
+      "beat": "wende-plan-helvetier",
       "n": 2,
-      "text": "Dann werfen sie Caesars Reiter zurück.",
+      "text": "Sie haben Grund, sich etwas zuzutrauen, denn erst vor gut zwei Wochen haben fünfhundert ihrer Reiter viertausend von Caesars Reitern zurückgeworfen.",
       "verdict": "supported",
-      "reason": "Caesar 1.24 [4]: reiecto nostro equitatu."
+      "reason": "Caesar 1.15 [1]-[3]"
     },
     {
-      "beat": "hang-feind",
+      "beat": "wende-plan-helvetier",
       "n": 3,
-      "text": "Dicht an dicht rücken sie den Hang herauf, auf die erste Reihe zu.",
+      "text": "Ihr Plan ist es wohl, die römische Linie mit der Wucht einer dichten Masse zu durchbrechen.",
       "verdict": "supported",
-      "reason": "Caesar 1.24 [4]: confertissima acie, sub primam aciem."
+      "reason": "marked guess; Caesar 1.24 [4]"
     },
     {
-      "beat": "hang-pferd",
-      "n": 1,
-      "text": "Da lässt Caesar sein Pferd wegbringen.",
-      "verdict": "supported",
-      "reason": "Caesar 1.25 [1]."
-    },
-    {
-      "beat": "hang-pferd",
-      "n": 2,
-      "text": "Dann alle anderen.",
-      "verdict": "supported",
-      "reason": "Caesar 1.25 [1]."
-    },
-    {
-      "beat": "hang-pferd",
-      "n": 3,
-      "text": "Die Gefahr soll für alle gleich sein, schreibt er, und keiner soll auf Flucht hoffen.",
-      "verdict": "supported",
-      "reason": "Caesar 1.25 [1]."
-    },
-    {
-      "beat": "hang-pferd",
+      "beat": "wende-plan-helvetier",
       "n": 4,
-      "text": "Plutarch gibt ihm dazu einen Satz: Das Pferd brauche ich nach dem Sieg, für die Verfolgung.",
+      "text": "Sie werfen Caesars Reiterei zurück, schließen sich eng zusammen und rücken geradewegs auf seine erste Linie zu.",
       "verdict": "supported",
-      "reason": "Plutarch (Greek) 18 [2]."
+      "reason": "Caesar 1.24 [4]"
     },
     {
-      "beat": "hang-pferd",
-      "n": 5,
-      "text": "Jetzt gehen wir auf den Feind los.",
+      "beat": "wende-pferd",
+      "n": 1,
+      "text": "Da lässt Caesar sein eigenes Pferd wegführen und dann die Pferde aller anderen, damit, wie er schreibt, die Gefahr für alle gleich ist und niemand auf Flucht hofft.",
       "verdict": "supported",
-      "reason": "Plutarch (Greek) 18 [2]."
-    },
-    {
-      "beat": "hang-pferd",
-      "n": 6,
-      "text": "Dann stürmt er zu Fuß voran.",
-      "verdict": "supported",
-      "reason": "Plutarch (Greek) 18 [2]: pezos hormesas enebale; read as continuing Plutarch's version."
+      "reason": "Caesar 1.25 [1]"
     },
     {
       "beat": "hang-speere",
       "n": 1,
-      "text": "Dann fliegen die Speere, von oben herab.",
+      "text": "Von oben werfen die Legionen ihre Speere, und die dichte Schlachtreihe wird den Helvetiern zum Verhängnis.",
       "verdict": "supported",
-      "reason": "Caesar 1.25 [2]."
+      "reason": "Caesar 1.25 [2]-[3]"
     },
     {
       "beat": "hang-speere",
       "n": 2,
-      "text": "Ein einziger Wurf geht durch mehrere Schilde und nagelt sie aneinander.",
+      "text": "Oft durchschlägt ein einziger Speer mehrere Schilde und heftet sie aneinander, und weil sich das Eisen dabei verbiegt, lässt es sich nicht mehr herausziehen.",
       "verdict": "supported",
-      "reason": "Caesar 1.25 [3]: uno ictu transfixis et conligatis."
+      "reason": "Caesar 1.25 [3]"
     },
     {
       "beat": "hang-speere",
       "n": 3,
-      "text": "Das Eisen verbiegt sich.",
+      "text": "Mit einem solchen Schild am linken Arm kann niemand richtig kämpfen.",
       "verdict": "supported",
-      "reason": "Caesar 1.25 [3]."
+      "reason": "Caesar 1.25 [3]"
     },
     {
       "beat": "hang-speere",
       "n": 4,
-      "text": "Die Gallier zerren daran und schütteln den Arm, aber sie bekommen es nicht heraus.",
+      "text": "Viele schütteln ihn lange vergeblich, bis sie den Schild lieber fallen lassen und ohne Schutz weiterkämpfen.",
       "verdict": "supported",
-      "reason": "Caesar 1.25 [3]-[4]."
-    },
-    {
-      "beat": "hang-speere",
-      "n": 5,
-      "text": "Viele lassen den Schild lieber fallen und kämpfen ohne Schutz.",
-      "verdict": "supported",
-      "reason": "Caesar 1.25 [4]."
+      "reason": "Caesar 1.25 [4]"
     },
     {
       "beat": "hang-schwerter",
       "n": 1,
-      "text": "Die dichte Reihe reißt auf, und die Römer stürmen hinein, das Schwert in der Hand.",
+      "text": "Die Reihe zerbricht.",
       "verdict": "supported",
-      "reason": "Caesar 1.25 [2]."
+      "reason": "Caesar 1.25 [2]"
     },
     {
       "beat": "hang-schwerter",
       "n": 2,
-      "text": "Lange halten die Helvetier stand.",
+      "text": "Mit gezogenen Schwertern stürmen die Römer hinein, und doch dauert es lange, bis die Helvetier, von ihren Wunden erschöpft, zurückweichen.",
       "verdict": "supported",
-      "reason": "Caesar 1.25 [5]: Tandem."
+      "reason": "Caesar 1.25 [2], [5]"
     },
     {
       "beat": "hang-schwerter",
       "n": 3,
-      "text": "Dann weichen sie, erschöpft von ihren Wunden, auf eine andere Höhe, eine Meile entfernt.",
+      "text": "Etwa eine Meile entfernt liegt eine Anhöhe, und dorthin ziehen sie sich zurück, während die Römer ihren Hang verlassen und nachrücken.",
       "verdict": "supported",
-      "reason": "Caesar 1.25 [5]."
+      "reason": "Caesar 1.25 [5]-[6]"
     },
     {
       "beat": "hang-schwerter",
       "n": 4,
-      "text": "Die Römer rücken nach.",
+      "text": "Der Sieg scheint zum Greifen nah.",
       "verdict": "supported",
-      "reason": "Caesar 1.25 [6]: succedentibus nostris."
+      "reason": "Caesar 1.25 [5]-[7]"
     },
     {
       "beat": "hang-flanke",
       "n": 1,
-      "text": "Ist das der Sieg?",
+      "text": "Doch erst jetzt erreicht das Ende des helvetischen Zuges das Schlachtfeld.",
       "verdict": "supported",
-      "reason": "A question."
+      "reason": "Caesar 1.25 [6]"
     },
     {
       "beat": "hang-flanke",
       "n": 2,
-      "text": "Doch jetzt erst kommt das Ende des Zuges an, die Boier und die Tulinger.",
+      "text": "Es sind die Boier und die Tulinger, nach Caesars Zählung etwa fünfzehntausend Mann, die den Zug nach hinten gesichert haben.",
       "verdict": "supported",
-      "reason": "Caesar 1.25 [6]: agmen claudebant."
+      "reason": "Caesar 1.25 [6]"
     },
     {
       "beat": "hang-flanke",
       "n": 3,
-      "text": "Fünfzehntausend Mann, so zählt es Caesar.",
+      "text": "Sie halten nicht an.",
       "verdict": "supported",
-      "reason": "Caesar 1.25 [6]; the text has \"circiter\" XV thousand, the script gives the round number without \"etwa\"."
+      "reason": "Caesar 1.25 [6]"
     },
     {
       "beat": "hang-flanke",
       "n": 4,
-      "text": "Sie greifen an, wie sie kommen, mitten aus dem Marsch.",
+      "text": "Direkt aus dem Marsch heraus greifen sie die Römer an der ungeschützten Seite an und beginnen, sie zu umfassen.",
       "verdict": "supported",
-      "reason": "Caesar 1.25 [6]: ex itinere."
+      "reason": "Caesar 1.25 [6]"
     },
     {
-      "beat": "hang-flanke",
+      "beat": "hang-zwei",
+      "n": 1,
+      "text": "Als die Helvetier das von ihrer Anhöhe aus sehen, gehen auch sie wieder zum Angriff über.",
+      "verdict": "supported",
+      "reason": "Caesar 1.25 [6]"
+    },
+    {
+      "beat": "hang-zwei",
+      "n": 2,
+      "text": "Die Legionen, die ihren Hang verlassen haben und nachgerückt sind, werden nun von vorn und von der Seite zugleich bedrängt.",
+      "verdict": "supported",
+      "reason": "Caesar 1.25 [6]-[7]"
+    },
+    {
+      "beat": "hang-zwei",
+      "n": 3,
+      "text": "Wenden sich alle gegen die neuen Angreifer, dann haben sie vermutlich bald die Helvetier im Rücken.",
+      "verdict": "supported",
+      "reason": "marked guess"
+    },
+    {
+      "beat": "hang-zwei",
+      "n": 4,
+      "text": "Doch Caesars Heer steht in drei Linien.",
+      "verdict": "supported",
+      "reason": "Caesar 1.25 [7]"
+    },
+    {
+      "beat": "hang-zwei",
       "n": 5,
-      "text": "Sie treffen die Römer von der Seite, dort, wo sie ungeschützt sind.",
+      "text": "Die ersten beiden halten vorn die Helvetier auf, die schon geschlagen schienen, während die dritte sich zur Seite wendet und die Boier und Tulinger abfängt.",
       "verdict": "supported",
-      "reason": "Caesar 1.25 [6]: ab latere aperto."
-    },
-    {
-      "beat": "hang-zwei",
-      "n": 1,
-      "text": "Von ihrer Höhe aus sehen das die Helvetier, und sie greifen wieder an.",
-      "verdict": "supported",
-      "reason": "Caesar 1.25 [6]."
-    },
-    {
-      "beat": "hang-zwei",
-      "n": 2,
-      "text": "Jetzt muss Caesars Heer nach zwei Seiten kämpfen.",
-      "verdict": "supported",
-      "reason": "Caesar 1.25 [7]: bipertito."
-    },
-    {
-      "beat": "hang-zwei",
-      "n": 3,
-      "text": "Zwei Reihen halten die Helvetier auf.",
-      "verdict": "supported",
-      "reason": "Caesar 1.25 [7]."
-    },
-    {
-      "beat": "hang-zwei",
-      "n": 4,
-      "text": "Die dritte dreht sich um und stellt sich den Neuen entgegen.",
-      "verdict": "supported",
-      "reason": "Caesar 1.25 [7]."
+      "reason": "Caesar 1.25 [7]"
     },
     {
       "beat": "hang-abend",
       "n": 1,
-      "text": "Lange ist nichts entschieden.",
+      "text": "So wird aus einer Schlacht ein Kampf an zwei Fronten, lang und erbittert.",
       "verdict": "supported",
-      "reason": "Caesar 1.26 [1]: ancipiti proelio diu."
+      "reason": "Caesar 1.26 [1]"
     },
     {
       "beat": "hang-abend",
       "n": 2,
-      "text": "Seit Mittag kämpfen sie, und nun wird es Abend.",
+      "text": "Vom Mittag bis zum Abend dauert er, und Caesar zollt seinen Gegnern Respekt: In dieser ganzen Zeit, schreibt er, habe niemand einen von ihnen fliehen sehen.",
       "verdict": "supported",
-      "reason": "Caesar 1.26 [2]: ab hora septima ad vesperum; the seventh hour begins at noon."
+      "reason": "Caesar 1.26 [2]"
     },
     {
       "beat": "hang-abend",
       "n": 3,
-      "text": "Caesar schreibt über seine Feinde: In der ganzen Zeit hat niemand auch nur einen fliehen sehen.",
+      "text": "Was die beiden neuen Legionen oben auf dem Kamm in diesen Stunden tun, erwähnt er nicht.",
       "verdict": "supported",
-      "reason": "Caesar 1.26 [2]: aversum hostem videre nemo potuit."
+      "reason": "Caesar 1.24-1.26, no mention"
+    },
+    {
+      "beat": "hang-weichen",
+      "n": 1,
+      "text": "Schließlich können die Helvetier und ihre Verbündeten dem Druck der Legionen nicht mehr standhalten.",
+      "verdict": "supported",
+      "reason": "Caesar 1.26 [1]"
+    },
+    {
+      "beat": "hang-weichen",
+      "n": 2,
+      "text": "Die einen ziehen sich wieder auf die Anhöhe zurück, die anderen zu den Wagen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.26 [1]"
     },
     {
       "beat": "wagen-wall",
       "n": 1,
-      "text": "Dann ist ihre Kraft zu Ende.",
+      "text": "Diese Wagen haben sie den Römern wie einen Wall in den Weg gestellt.",
       "verdict": "supported",
-      "reason": "Caesar 1.26 [1]: sustinere non possent."
+      "reason": "Caesar 1.26 [3]"
     },
     {
       "beat": "wagen-wall",
       "n": 2,
-      "text": "Die einen ziehen sich wieder auf ihre Höhe zurück, die anderen zu ihren Wagen.",
+      "text": "Bis tief in die Nacht wird hier gekämpft, denn die Verteidiger werfen ihre Geschosse von oben herab und schleudern Speere zwischen den Wagen und Rädern hindurch.",
       "verdict": "supported",
-      "reason": "Caesar 1.26 [1]."
+      "reason": "Caesar 1.26 [3]"
     },
     {
       "beat": "wagen-wall",
       "n": 3,
-      "text": "Die Wagen sind jetzt ihr Wall.",
+      "text": "So verwunden sie noch manchen Römer.",
       "verdict": "supported",
-      "reason": "Caesar 1.26 [3]: pro vallo carros."
+      "reason": "Caesar 1.26 [3]"
     },
     {
       "beat": "wagen-wall",
       "n": 4,
-      "text": "Es wird Nacht, und sie kämpfen weiter.",
+      "text": "Erst nach langem Kampf erobern Caesars Männer das Lager und die Wagen.",
       "verdict": "supported",
-      "reason": "Caesar 1.26 [3]: ad multam noctem."
+      "reason": "Caesar 1.26 [4]"
     },
     {
       "beat": "wagen-wall",
       "n": 5,
-      "text": "Von oben werfen sie ihre Geschosse, und zwischen den Rädern fliegen Speere hervor.",
+      "text": "Unter den Gefangenen sind eine Tochter und ein Sohn des Orgetorix, der die Helvetier einst zum Auszug überredet hat und noch vor dem Aufbruch gestorben ist.",
       "verdict": "supported",
-      "reason": "Caesar 1.26 [3]."
+      "reason": "Caesar 1.26 [4], 1.2-1.4"
     },
     {
       "beat": "wagen-familien",
       "n": 1,
-      "text": "Ihre Häuser haben sie selbst verbrannt.",
+      "text": "Bei Plutarch kämpfen hier nicht nur die Männer, sondern auch ihre Frauen und Kinder, die sich bis in den Tod wehren und mit ihnen niedergemacht werden.",
       "verdict": "supported",
-      "reason": "Caesar 1.5 [2]; Plutarch 18 [1]."
-    },
-    {
-      "beat": "wagen-familien",
-      "n": 2,
-      "text": "Jetzt kämpfen sie um ihre Wagen.",
-      "verdict": "supported",
-      "reason": "Caesar 1.26 [3]; Plutarch 18 [3]."
-    },
-    {
-      "beat": "wagen-familien",
-      "n": 3,
-      "text": "Bei Plutarch kämpfen hier nicht nur die Männer.",
-      "verdict": "supported",
-      "reason": "Plutarch (Greek) 18 [3]."
-    },
-    {
-      "beat": "wagen-familien",
-      "n": 4,
-      "text": "Auch die Frauen und die Kinder wehren sich, bis in den Tod.",
-      "verdict": "supported",
-      "reason": "Plutarch (Greek) 18 [3]."
-    },
-    {
-      "beat": "wagen-familien",
-      "n": 5,
-      "text": "Sie werden mit den Männern erschlagen.",
-      "verdict": "supported",
-      "reason": "Plutarch (Greek) 18 [3]: synkatekopesan."
-    },
-    {
-      "beat": "wagen-familien",
-      "n": 6,
-      "text": "Erst um Mitternacht ist es vorbei.",
-      "verdict": "supported",
-      "reason": "Plutarch (Greek) 18 [3], whose version the beat is telling; Caesar 1.26 [3] (ad multam noctem) does not contradict it."
+      "reason": "Plutarch 18 [3]"
     },
     {
       "beat": "wagen-schweigen",
       "n": 1,
-      "text": "Und Caesar?",
+      "text": "Caesar schreibt davon kein Wort.",
       "verdict": "supported",
-      "reason": "A question."
+      "reason": "Caesar 1.26, no mention"
     },
     {
       "beat": "wagen-schweigen",
       "n": 2,
-      "text": "Dass Frauen und Kinder hier kämpfen und sterben, davon schreibt er kein Wort.",
+      "text": "Er sagt auch nicht, wie viele seiner eigenen Männer gefallen sind.",
       "verdict": "supported",
-      "reason": "Caesar 1.26 says nothing of it; [4] mentions only the capture of Orgetorix's daughter and son."
+      "reason": "Caesar 1.26, no number"
     },
     {
       "beat": "wagen-schweigen",
       "n": 3,
-      "text": "Er sagt auch nicht, wie viele Römer gefallen sind.",
+      "text": "Was ihn dieser Sieg gekostet hat, lässt sich aber ahnen, denn drei Tage lang kann sein Heer den Besiegten nicht folgen, weil es Verwundete versorgen und Tote begraben muss.",
       "verdict": "supported",
-      "reason": "Caesar 1.26 [5] mentions the dead without a number."
-    },
-    {
-      "beat": "wagen-schweigen",
-      "n": 4,
-      "text": "Nur, dass sein Heer drei Tage lang nicht weiterkann.",
-      "verdict": "supported",
-      "reason": "Caesar 1.26 [5]-[6]: triduo intermisso."
-    },
-    {
-      "beat": "wagen-schweigen",
-      "n": 5,
-      "text": "Es muss seine Verwundeten versorgen und seine Toten begraben.",
-      "verdict": "supported",
-      "reason": "Caesar 1.26 [5]."
+      "reason": "Caesar 1.26 [5]-[6]"
     },
     {
       "beat": "wagen-ueberlebende",
       "n": 1,
-      "text": "Etwa hundertdreißigtausend sind noch am Leben, schreibt er.",
+      "text": "Etwa hundertdreißigtausend Menschen haben nach seinen Angaben überlebt, und sie gehen die ganze Nacht hindurch, ohne anzuhalten.",
       "verdict": "supported",
-      "reason": "Caesar 1.26 [5]: circiter milia CXXX."
-    },
-    {
-      "beat": "wagen-ueberlebende",
-      "n": 2,
-      "text": "Sie gehen los, noch in derselben Nacht.",
-      "verdict": "supported",
-      "reason": "Caesar 1.26 [5]."
-    },
-    {
-      "beat": "wagen-ueberlebende",
-      "n": 3,
-      "text": "Bis zum Morgen bleiben sie nicht stehen.",
-      "verdict": "supported",
-      "reason": "Caesar 1.26 [5]: tota nocte continenter."
+      "reason": "Caesar 1.26 [5]"
     },
     {
       "beat": "liste-ergeben",
       "n": 1,
-      "text": "Am vierten Tag erreichen sie das Land der Lingonen.",
+      "text": "Ohne Getreide kommen sie nicht weit.",
       "verdict": "supported",
-      "reason": "Caesar 1.26 [5]."
+      "reason": "Caesar 1.26 [6], 1.27 [1]"
     },
     {
       "beat": "liste-ergeben",
       "n": 2,
-      "text": "Aber Caesars Briefe sind auch dorthin unterwegs.",
+      "text": "Als ihnen alles fehlt, werfen sich ihre Gesandten Caesar zu Füßen und bitten um Frieden.",
       "verdict": "supported",
-      "reason": "Caesar 1.26 [6]."
+      "reason": "Caesar 1.27 [1]-[2]"
     },
     {
       "beat": "liste-ergeben",
       "n": 3,
-      "text": "Wer ihnen Korn gibt, heißt es darin, den behandle ich wie sie.",
+      "text": "Er verlangt ihre Waffen und eben jene Geiseln, die Divico ihm verweigert hat.",
       "verdict": "supported",
-      "reason": "Caesar 1.26 [6]."
+      "reason": "Caesar 1.27 [3], 1.14 [7]"
     },
     {
       "beat": "liste-ergeben",
       "n": 4,
-      "text": "Nun fehlt es ihnen an allem.",
-      "verdict": "supported",
-      "reason": "Caesar 1.27 [1]: omnium rerum inopia."
-    },
-    {
-      "beat": "liste-ergeben",
-      "n": 5,
-      "text": "Ihre Gesandten werfen sich Caesar vor die Füße und bitten weinend um Frieden.",
-      "verdict": "supported",
-      "reason": "Caesar 1.27 [2]."
-    },
-    {
-      "beat": "liste-ergeben",
-      "n": 6,
-      "text": "Er verlangt ihre Waffen, und er verlangt Geiseln.",
-      "verdict": "supported",
-      "reason": "Caesar 1.27 [3]."
-    },
-    {
-      "beat": "liste-ergeben",
-      "n": 7,
       "text": "Diesmal bekommt er sie.",
       "verdict": "supported",
-      "reason": "Caesar 1.28 [2]; the earlier refusal is in 1.14 [7]."
+      "reason": "Caesar 1.28 [2]"
     },
     {
       "beat": "liste-namen",
       "n": 1,
-      "text": "In ihrem Lager liegen Listen, in griechischer Schrift.",
+      "text": "Im Lager der Helvetier finden die Römer Listen, auf denen Name für Name steht, wer aufgebrochen ist.",
       "verdict": "supported",
-      "reason": "Caesar 1.29 [1]."
+      "reason": "Caesar 1.29 [1]"
     },
     {
       "beat": "liste-namen",
       "n": 2,
-      "text": "Name für Name steht da, wer losgezogen ist, auch die Kinder, die Alten und die Frauen.",
+      "text": "Dreihundertachtundsechzigtausend Menschen waren es nach Caesar, während Plutarch dreihunderttausend nennt und Appian nur etwa zweihunderttausend.",
       "verdict": "supported",
-      "reason": "Caesar 1.29 [1]: nominatim, item separatim pueri, senes mulieresque."
+      "reason": "Caesar 1.29, Plutarch 18, Appian 1"
     },
     {
       "beat": "liste-namen",
       "n": 3,
-      "text": "Dreihundertachtundsechzigtausend Menschen, schreibt Caesar.",
+      "text": "Bei der Heimkehr zählt man hundertzehntausend.",
       "verdict": "supported",
-      "reason": "Caesar 1.29 [3]."
-    },
-    {
-      "beat": "liste-namen",
-      "n": 4,
-      "text": "Bei Plutarch sind es dreihunderttausend.",
-      "verdict": "supported",
-      "reason": "Plutarch 18 [1]."
-    },
-    {
-      "beat": "liste-namen",
-      "n": 5,
-      "text": "Bei Appian nur noch etwa zweihunderttausend.",
-      "verdict": "supported",
-      "reason": "Appian 1: amphi tas eikosi myriadas."
-    },
-    {
-      "beat": "liste-heim",
-      "n": 1,
-      "text": "Und wie viele kommen nach Hause?",
-      "verdict": "supported",
-      "reason": "A question."
-    },
-    {
-      "beat": "liste-heim",
-      "n": 2,
-      "text": "Caesar lässt sie zählen und kommt auf hundertzehntausend.",
-      "verdict": "supported",
-      "reason": "Caesar 1.29 [3]."
-    },
-    {
-      "beat": "liste-heim",
-      "n": 3,
-      "text": "Das ist nicht einmal jeder Dritte auf seiner Liste.",
-      "verdict": "supported",
-      "reason": "Caesar 1.29 [3]: 110,000 of 368,000 is just under 30 percent."
+      "reason": "Caesar 1.29 [3]"
     },
     {
       "beat": "liste-fehlen",
       "n": 1,
-      "text": "Doch wer fehlt, muss nicht tot sein.",
+      "text": "Nicht alle, die fehlen, sind tot, denn die Boier dürfen auf Bitten der Häduer in deren Land bleiben.",
       "verdict": "supported",
-      "reason": "Caesar 1.28 [4]: the Boii stayed with the Haedui."
+      "reason": "Caesar 1.28 [4]"
     },
     {
       "beat": "liste-fehlen",
       "n": 2,
-      "text": "Die Boier dürfen bei den Häduern bleiben, die um sie gebeten haben.",
+      "text": "Etwa sechstausend andere fliehen bei Nacht in Richtung Rhein, doch Caesar lässt sie zurückbringen und behandelt sie, wie er schreibt, als Feinde.",
       "verdict": "supported",
-      "reason": "Caesar 1.28 [4]."
+      "reason": "Caesar 1.27 [4], 1.28 [1]"
     },
     {
       "beat": "liste-fehlen",
       "n": 3,
-      "text": "Etwa sechstausend andere fliehen bei Nacht zum Rhein.",
+      "text": "Was das bedeutet, schreibt er nicht.",
       "verdict": "supported",
-      "reason": "Caesar 1.27 [4]: circiter milia VI, prima nocte."
-    },
-    {
-      "beat": "liste-fehlen",
-      "n": 4,
-      "text": "Caesar lässt sie zurückholen.",
-      "verdict": "supported",
-      "reason": "Caesar 1.28 [1]."
-    },
-    {
-      "beat": "liste-fehlen",
-      "n": 5,
-      "text": "Er behandelt sie als Feinde.",
-      "verdict": "supported",
-      "reason": "Caesar 1.28 [1]: in hostium numero habuit."
-    },
-    {
-      "beat": "liste-fehlen",
-      "n": 6,
-      "text": "Was das heißt, schreibt er nicht.",
-      "verdict": "supported",
-      "reason": "Caesar 1.28 [1] gives no explanation."
+      "reason": "Caesar 1.28 [1], nothing further"
     },
     {
       "beat": "liste-aufbau",
       "n": 1,
-      "text": "Die Helvetier schickt er zurück in ihr Land.",
+      "text": "Die Helvetier schickt er zurück in das Land, das sie verlassen haben, und dort sollen sie wieder aufbauen, was sie selbst angezündet haben.",
       "verdict": "supported",
-      "reason": "Caesar 1.28 [3]."
+      "reason": "Caesar 1.28 [3]"
     },
     {
       "beat": "liste-aufbau",
       "n": 2,
-      "text": "Zu essen gibt es dort nichts mehr.",
+      "text": "Leer bleiben darf es nicht, denn sonst, so fürchtet Caesar, kommen die Germanen über den Rhein und werden zu Nachbarn der römischen Provinz.",
       "verdict": "supported",
-      "reason": "Caesar 1.28 [3]: domi nihil erat quo famem tolerarent."
-    },
-    {
-      "beat": "liste-aufbau",
-      "n": 3,
-      "text": "Ihre Städte und Dörfer sollen sie wieder aufbauen, dieselben, die sie selbst angezündet haben.",
-      "verdict": "supported",
-      "reason": "Caesar 1.28 [3], 1.5 [2]."
+      "reason": "Caesar 1.28 [3]"
     },
     {
       "beat": "liste-warum",
       "n": 1,
-      "text": "Und warum das alles?",
+      "text": "Warum dieser Krieg geführt wurde, bleibt umstritten.",
       "verdict": "supported",
-      "reason": "A question."
+      "reason": "Caesar, Suetonius, Dio differ"
     },
     {
       "beat": "liste-warum",
       "n": 2,
-      "text": "Solche Nachbarn waren zu gefährlich, schreibt Caesar.",
+      "text": "Caesar sagt, er habe eine Gefahr von der Provinz abgewendet, nach Sueton suchte er Triumphe, und nach Cassius Dio kam der Krieg von selbst.",
       "verdict": "supported",
-      "reason": "Caesar 1.10 [2]."
+      "reason": "Caesar 1.10, Suetonius 22, Dio 38.31"
     },
     {
       "beat": "liste-warum",
       "n": 3,
-      "text": "Er wollte Triumphe, sagt Sueton.",
+      "text": "Von der Gefahr aber erzählt der Sieger selbst, und schon der Römer Asinius Pollio fand, dass Caesar es in seinen Büchern mit der Wahrheit nicht genau genug nahm.",
       "verdict": "supported",
-      "reason": "Suetonius 22 [1]: materia triumphorum."
+      "reason": "Suetonius 56 [4]"
     },
     {
-      "beat": "liste-warum",
-      "n": 4,
-      "text": "Der Krieg kam von selbst, sagt Dio.",
-      "verdict": "supported",
-      "reason": "Dio (Greek) 38.31 [1]: automatou."
-    },
-    {
-      "beat": "liste-warum",
-      "n": 5,
-      "text": "Einen dieser Gründe hat der Sieger selbst aufgeschrieben.",
-      "verdict": "supported",
-      "reason": "Caesar 1.10 [2]; Suetonius 56 [1] names him as author."
-    },
-    {
-      "beat": "liste-warum",
-      "n": 6,
-      "text": "Und schon ein Römer, Asinius Pollio, traute seinen Büchern nicht ganz.",
-      "verdict": "supported",
-      "reason": "Suetonius 56 [4]: parum diligenter parumque integra ueritate."
-    },
-    {
-      "beat": "naechste-anfuehrer",
+      "beat": "liste-ariovist",
       "n": 1,
-      "text": "Jetzt kommen Anführer aus fast ganz Gallien und gratulieren dem Sieger.",
+      "text": "Nach dem Sieg gratulieren ihm Anführer aus fast ganz Gallien, und bald darauf bitten dieselben Männer ihn heimlich um Hilfe.",
       "verdict": "supported",
-      "reason": "Caesar 1.30 [1]: totius fere Galliae."
+      "reason": "Caesar 1.30 [1], 1.31 [1]"
     },
     {
-      "beat": "naechste-anfuehrer",
+      "beat": "liste-ariovist",
       "n": 2,
-      "text": "Doch bald stehen sie wieder da und wollen ihn heimlich sprechen.",
+      "text": "Ariovist, ein König der Germanen, hat den Sequanern schon ein Drittel ihres Landes genommen und verlangt jetzt das nächste.",
       "verdict": "supported",
-      "reason": "Caesar 1.31 [1]: secreto in occulto."
+      "reason": "Caesar 1.31 [10]"
     },
     {
-      "beat": "naechste-anfuehrer",
+      "beat": "liste-ariovist",
       "n": 3,
-      "text": "Sie weinen, und sie flehen ihn an.",
+      "text": "Wenn Caesar nicht eingreift, sagen sie, dann müssen alle Gallier ihre Heimat verlassen, so wie es die Helvetier getan haben.",
       "verdict": "supported",
-      "reason": "Caesar 1.31 [2]."
+      "reason": "Caesar 1.31 [14]"
     },
     {
-      "beat": "naechste-ariovist",
+      "beat": "liste-freund",
       "n": 1,
-      "text": "Diviciacus spricht für alle.",
+      "text": "Doch diesen König hat der Senat in Rom zum Freund erklärt, und zwar in dem Jahr, in dem Caesar selbst Konsul war.",
       "verdict": "supported",
-      "reason": "Caesar 1.31 [3]."
-    },
-    {
-      "beat": "naechste-ariovist",
-      "n": 2,
-      "text": "Ein König der Germanen sitzt in Gallien, auf dem besten Land.",
-      "verdict": "supported",
-      "reason": "Caesar 1.31 [10]."
-    },
-    {
-      "beat": "naechste-ariovist",
-      "n": 3,
-      "text": "Ein Drittel hat er den Sequanern schon genommen, und jetzt will er das nächste.",
-      "verdict": "supported",
-      "reason": "Caesar 1.31 [10]."
-    },
-    {
-      "beat": "naechste-ariovist",
-      "n": 4,
-      "text": "Er heißt Ariovist.",
-      "verdict": "supported",
-      "reason": "Caesar 1.31 [10]."
-    },
-    {
-      "beat": "naechste-ariovist",
-      "n": 5,
-      "text": "Hilfst du uns nicht, sagt Diviciacus, dann müssen alle Gallier auswandern, wie die Helvetier.",
-      "verdict": "supported",
-      "reason": "Caesar 1.31 [14]."
-    },
-    {
-      "beat": "naechste-freund",
-      "n": 1,
-      "text": "Nur hat Rom diesen König zum Freund erklärt.",
-      "verdict": "supported",
-      "reason": "Caesar 1.35 [2]: rex atque amicus a senatu appellatus."
-    },
-    {
-      "beat": "naechste-freund",
-      "n": 2,
-      "text": "In dem Jahr, als Caesar Konsul war.",
-      "verdict": "supported",
-      "reason": "Caesar 1.35 [2]: in consulatu suo."
+      "reason": "Caesar 1.35 [2]"
     }
   ]
 }
