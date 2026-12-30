@@ -745,7 +745,7 @@
       "volcae-hold-the-far-bank"
     ]
   },
-  "script": "rhone-uebergang-b",
+  "script": "rhone-uebergang-c",
   "packaging": {
     "titles": [
       {
@@ -780,12 +780,12 @@
     "thumbnails": [
       {
         "id": "a",
-        "scene": "rhone-uebergang-nah",
-        "at": 495,
+        "scene": "rhone-am-fluss",
+        "at": 384,
         "light": "golden",
         "focus": [
-          0.5,
-          0.56
+          0.47,
+          0.6
         ],
         "zoom": 2,
         "words": "37 Elefanten",
@@ -798,11 +798,11 @@
       },
       {
         "id": "b",
-        "scene": "rhone-uebergang-nah",
-        "at": 262,
+        "scene": "rhone-am-fluss",
+        "at": 212,
         "focus": [
-          0.5,
-          0.6
+          0.45,
+          0.5
         ],
         "zoom": 1.7,
         "words": "Drüben warten sie",
@@ -814,14 +814,14 @@
       },
       {
         "id": "c",
-        "scene": "rhone-uebergang-nah",
+        "scene": "rhone-am-fluss",
         "at": 6,
         "light": "golden",
         "focus": [
-          0.48,
-          0.56
+          0.44,
+          0.45
         ],
-        "zoom": 1.4,
+        "zoom": 1.6,
         "words": "Drei Tage zu spät",
         "line": "Scipio an der Rhône",
         "facts": [
@@ -845,7 +845,7 @@
         "why": "The owner: C for all, for now; to be revisited later (16 Dec)"
       },
       {
-        "section": "hanno@ueberfahrt",
+        "section": "hanno@uebergang-rauch",
         "sound": "music-prelude-and-action",
         "at": "2026-12-16T13:50:57.826Z",
         "why": "The owner: C for all, for now; to be revisited later (16 Dec)"
