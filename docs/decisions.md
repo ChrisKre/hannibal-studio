@@ -112,7 +112,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 ## Ground and rivers
 
 - Heights are measured data (Copernicus GLO-30); the same data gives the same map. No modern roads for ancient marches. [5 Dec][5c] [earlier][0]
-- Lakes and reservoirs are drawn as level ground, never as water. [5 Dec][5f] On the Caesar maps the large natural lakes a map lists are water, with today's shores; reservoirs stay land. [30 Dec][30lake]
+- Water on a map: the natural lakes and lagoons its stage file lists, with today's shores. Every other lake and all reservoirs are level ground. [30 Dec, Caesar][30lake] [30 Dec, Hannibal][30hlake]
 - Close pictures show the river's real banks, wide ones a smoothed line. [8 Dec][8a]
 - The pass is shown no closer than about 15 km across. [5 Dec][5f]
 
@@ -182,6 +182,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 [30h]: decisions/2026-12.md#30-december-2026-1252-all-episodes-are-told-in-the-new-style
 [30blueprint]: decisions/2026-12.md#30-december-2026-1235-map-films-are-told-as-an-investigation
 [30g]: decisions/2026-12.md#30-december-2026-1211-scripts-are-told-after-the-model-of-historymarche
+[30hlake]: decisions/2026-12.md#30-december-2026-1615-only-natural-lakes-and-lagoons-are-water-on-the-hannibal-maps
 [30lake]: decisions/2026-12.md#30-december-2026-1600-natural-lakes-are-water-on-the-caesar-maps
 [30bib]: decisions/2026-12.md#30-december-2026-1429-the-battle-near-bibracte-is-shown-near-toulon-sur-arroux
 [30f]: decisions/2026-12.md#30-december-2026-1120-the-caesar-series-has-22-episodes

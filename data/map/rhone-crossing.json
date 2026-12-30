@@ -124,6 +124,8 @@
       "width": 30000
     }
   },
+  "lakes": [],
+  "lakesWhy": "None: what the mask calls lakes here are ponds and pits under half a square kilometre. The owner's choice of 30 December 2026: only natural lakes and lagoons are water.",
   "relief": {
     "azimuth": 315,
     "altitude": 45,
