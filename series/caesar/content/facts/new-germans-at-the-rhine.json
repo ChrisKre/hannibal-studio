@@ -1,0 +1,31 @@
+{
+  "claim": "At the same time as this answer came envoys of the Aedui, who complained that the Harudes were plundering their land, and of the Treveri, who reported that a hundred districts of the Suebi stood on the bank of the Rhine and were trying to cross; Caesar feared that they would join Ariovistus and hurried towards him by long marches",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-37",
+      "words": "Haec eodem tempore Caesari mandata referebantur et legati ab Haeduis et a Treveris veniebant"
+    },
+    {
+      "source": "caesar-gallic-latin-1-37",
+      "words": "Harudes, qui nuper in Galliam transportati essent, fines eorum popularentur"
+    },
+    {
+      "source": "caesar-gallic-latin-1-37",
+      "words": "pagos centum Sueborum ad ripas Rheni consedisse, qui Rhenum transire conarentur"
+    },
+    {
+      "source": "caesar-gallic-latin-1-37",
+      "words": "si nova manus Sueborum cum veteribus copiis Ariovisti sese coniunxisset, minus facile resisti posset"
+    },
+    {
+      "source": "caesar-gallic-latin-1-37",
+      "words": "magnis itineribus ad Ariovistum contendit"
+    }
+  ],
+  "status": "compared",
+  "hook": "If they get across, the enemy grows",
+  "compared": {
+    "hash": "ed06be6aa70871550c4e407ef09e25bfecd3c14798b9de7a4958804f533b19fa"
+  }
+}

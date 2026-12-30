@@ -1,0 +1,27 @@
+{
+  "claim": "Caesar set out before dawn, in the fourth watch, as he had said, on a route that Diviciacus had found for him: a detour of more than fifty miles that led the army through open country; on the seventh day of marching his scouts reported the forces of Ariovistus twenty-four miles away",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-41",
+      "words": "itinere exquisito per Diviciacum"
+    },
+    {
+      "source": "caesar-gallic-latin-1-41",
+      "words": "ut milium amplius quinquaginta circuitu locis apertis exercitum duceret, de quarta vigilia, ut dixerat, profectus est"
+    },
+    {
+      "source": "caesar-gallic-latin-1-41",
+      "words": "Septimo die, cum iter non intermitteret, ab exploratoribus certior factus est Ariovisti copias a nostris milia passuum IIII et XX abesse"
+    },
+    {
+      "source": "caesar-gallic-latin-1-39",
+      "words": "angustias itineris et magnitudinem silvarum"
+    }
+  ],
+  "status": "compared",
+  "hook": "They feared narrow roads and great forests; he takes the open country",
+  "compared": {
+    "hash": "5ceefeb91302ad3d042a50b82e3af1097f5e4a8f2e80fa5bb4c9e651ba65beac"
+  }
+}

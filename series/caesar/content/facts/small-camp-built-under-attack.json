@@ -1,0 +1,31 @@
+{
+  "claim": "To open his supply road Caesar marched in three lines to a place about 600 paces from the German camp; two lines stood under arms and the third dug the camp; Ariovistus sent about 16,000 light troops and all his cavalry to stop the work, but the camp was finished",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-49",
+      "words": "ne diutius commeatu prohiberetur"
+    },
+    {
+      "source": "caesar-gallic-latin-1-49",
+      "words": "circiter passus DC ab his, castris idoneum locum delegit acieque triplici instructa ad eum locum venit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-49",
+      "words": "Primam et secundam aciem in armis esse, tertiam castra munire iussit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-49",
+      "words": "circiter hominum XVI milia expedita cum omni equitatu Ariovistus misit, quae copiae nostros terrerent et munitione prohiberent"
+    },
+    {
+      "source": "caesar-gallic-latin-1-49",
+      "words": "duas acies hostem propulsare, tertiam opus perficere iussit. Munitis castris"
+    }
+  ],
+  "status": "compared",
+  "hook": "Two lines fight while the third digs",
+  "compared": {
+    "hash": "43b451b4f3a1e8059a8fb300933fdd27eb8a7098f512fa2d514a356eaa34501e"
+  }
+}

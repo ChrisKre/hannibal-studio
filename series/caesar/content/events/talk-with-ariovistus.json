@@ -3,7 +3,11 @@
   "facts": [
     "caesar-and-ariovistus-on-the-mound",
     "ariovistus-calls-it-his-gaul",
-    "landmark-ariovistus-near-belfort"
+    "landmark-ariovistus-near-belfort",
+    "tenth-legion-on-horseback",
+    "ariovistus-and-caesars-enemies-in-rome",
+    "landmark-ariovistus-arguments-justified",
+    "caesar-lets-no-spear-fly-back"
   ],
   "who": [
     "caesar",
@@ -42,6 +46,6 @@
     ]
   },
   "after": [
-    "panic-in-the-camp"
+    "march-to-ariovistus"
   ]
 }
