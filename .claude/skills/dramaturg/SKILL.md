@@ -29,7 +29,7 @@ You write it **in German** (owner, 17 Dec 2026): he judges a turn or a hook best
 
 ## Keep it honest
 
-- **A link word is a claim.** "Therefore" says one thing caused another: write it only where the facts carry the cause, or where a writer gives it as a judgement (and then name him). Otherwise `but`, `meanwhile` or `then`.
+- **A link word is a claim.** "Therefore" says one thing caused another: write it only where the facts carry the cause, or where a writer gives it as a judgement (the blueprint says whether he is named). Otherwise `but`, `meanwhile` or `then`.
 - **A modern historian's reading stays a guess**, told with "wohl" or "vermutlich".
 - **No thoughts, feelings or speeches** the sources do not give. A shape told from one man's side uses what the writers say he did and said, and their judgement as theirs.
 - **A repeat must bring something new.** If the cold open shows a moment that returns, say what the first telling holds back and the second gives.

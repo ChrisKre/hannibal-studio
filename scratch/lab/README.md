@@ -6,6 +6,7 @@ Prototypes of the innovation lab ([ideas](../../docs/lab/ideas.md)). Throw-away 
 |---|---|---|
 | `sight/` | 1, what the general could see | `ground.py` cuts Lake Trasimene out of the Copernicus tiles, `sight.py` reckons sight lines and prints the shares, `clip.py` draws the 20 seconds |
 | `days/` | 2, a map measured in days | `prep.py` reckons the days from Rome in summer and winter and prints them by city, `page.html` bends the map |
+| `days/hannibal.*` | 2, for Hannibal episode 3 | The same from New Carthage, by ship and over land, without folds |
 | `sound/` | 3, the war as music | `prep.ts` reads the events, `score.py` makes the sound, `page.html` the picture |
 | `film.mjs`, `say.ts` | | Films a page that has `draw(second)`; speaks lines with the studio's own voice |
 
@@ -16,6 +17,8 @@ Python needs `numpy scipy pillow tifffile imagecodecs`; `film.mjs` needs Playwri
 python sight/ground.py TILES tras.npz && python sight/sight.py tras.npz && python sight/clip.py tras.npz sight.mp4
 # 2: itinere_roads.geojson from https://zenodo.org/records/17122148; tiles 6/28-40/20-27 of https://s3.amazonaws.com/elevation-tiles-prod/terrarium, saved as X-Y.png in TER
 python days/prep.py itinere_roads.geojson TER DAYS && cp days/page.html DAYS && node film.mjs DAYS days.mp4 20
+# 2 for Hannibal: only the height tiles
+python days/hannibal.py TER HAN && cp days/hannibal.html HAN/page.html && node film.mjs HAN hannibal.mp4 21
 # 3: ground-plain.jpg comes out of the step before
 node sound/prep.ts SOUND/events.json && python sound/score.py SOUND/events.json SOUND 3 && cp sound/page.html DAYS/ground-plain.jpg SOUND && node film.mjs SOUND war.mp4 61
 ```

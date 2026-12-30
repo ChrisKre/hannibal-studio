@@ -9,6 +9,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - The videos are in German, for viewers of 35 and over; facts, roles and docs are in English. [5 Dec][5c] [17 Dec][17a]
 - The focus is on battles and strategy. [7 Dec][7c]
 - An episode lasts 20 to 25 minutes. The Alps video is one 20-minute episode, from the Rhône to the plain of the Po. [7 Dec][7e] [27 Dec][27a]
+- **Hannibal: the film of the Rhône half is finished before new scripts or map tools begin.** Work the owner has ordered goes on. [30 Dec](decisions/2026-12-30-rhone-film-first.md)
 - The series has 30 episodes as a working draft, not as a final list. [7 Dec][7c] [7 Dec][7e]
 - The Caesar series tells the war in Gaul and the civil war, 58 to 44 BC, in two seasons of 12 and 10 episodes ([outline](../series/caesar/knowledge/outline.md)). The first works on its own; titles may still change. [30 Dec][30d] [30 Dec][30f]
 - Each episode is its own story with its own shape, never the same shape twice in a row. It has a title card and ends on a cliffhanger, without a preview. [8 Dec][8g] [17 Dec][17a]
@@ -167,6 +168,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Small pull requests merge themselves when the check passes, big ones wait for the owner, and nobody pushes to `main`, which GitHub protects. [6 Dec][6a] [26 Dec][26f]
 - The repository is public and is the source of truth. [26 Dec][26f] [6 Dec][6a]
 - One assistant with skills; only independent checks are separate agents. A skill is written after its work was done once by hand. [5 Dec][5a] [7 Dec][7g]
+- **The scheduled runs take their instructions from [one page](routines.md#every-run);** the tasks themselves only point there. They cover every series, as far as its books can be reached, and run in the Hannibal project, where the books are. [30 Dec](decisions/2026-12-30-routines-from-one-page.md)
 - Product owner is off until the owner says otherwise. Showrunner and Dramaturg run on Saturdays. [26 Dec][26f] [22 Dec][22a]
 - Each feature gets one folder in `docs/features/`: what is true, the formats, what is open, and the evidence. [27 Dec][27d]
 - The owner has about 8 hours a week. His time goes to taste and truth. [5 Dec][5c] [15 Dec][15c]

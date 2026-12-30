@@ -8,8 +8,8 @@ import * as T from "three";
 import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
 import style from "../../data/block-style.json" with { type: "json" };
 import type { Footing } from "../scene/block-ground.ts";
-import { type Act, type Block, H, MEN_TALL } from "../scene/blocks.ts";
-import { manAt, noise, smooth } from "../scene/men.ts";
+import { type Act, type Block, H } from "../scene/blocks.ts";
+import { menOf, noise, sizeOfMen, smooth } from "../scene/men.ts";
 import { COLOURS, lookOfSide, menLight } from "../scene/settings.ts";
 import { paint } from "./block-shapes.ts";
 
@@ -212,29 +212,21 @@ export class TroopFigures {
   }
   private men(q: Block, act: Act, on: Footing, t: number): void {
     if (act.kind === "elephant") return this.elephant(q, act);
-    const c = C[q.side]!, id = act.id, front = q.front ?? 1;
+    const c = C[q.side]!, front = q.front ?? 1;
     const boat = act.kind === "crew", alone = act.kind === "horse", rides = act.kind === "rider" || alone;
     const kind = ({ swordsman: "g", legionary: "r", spearman: "f" })[lookOfSide(q.side).men];
-    const N = rides || boat || act.tall ? 1 : 2;
-    const step = (rides ? q.L * 1.05 : q.L * 1.17) / N;
-    const tall = act.tall ?? (boat ? q.L * 1.35 : rides ? q.L * 0.72 : step * MEN_TALL);
+    const { step, tall } = sizeOfMen(q);
     // The small men of the campaign map are lighter, or they are lost on land of their own colour.
     // Dark green is lost on grass at any distance.
     const light = (act.tall && on.map ? style.campaign.men.light : 1) * (menLight(q.side));
     const { go, war, walked, lunge, flee } = act;
-    for (let a = 0; a < N; a++) for (let b = 0; b < N; b++) {
-      const k = id * 4 + a * 2 + b;
-      const u = (a - (N - 1) / 2 + (H(k, 5) - 0.5) * (N > 1 ? 0.36 : 0)) * step, v = (b - (N - 1) / 2 + (H(k, 6) - 0.5) * (N > 1 ? 0.36 : 0)) * step;
-      const first = a === N - 1 ? 1 : 0.35;
-      // In a battle each man goes, falls and flees for himself; a man on a map stands where his block does.
-      const own = N > 1 && act.then ? manAt(act.then, { dead: act.dead ?? -1, fled: act.fled ?? -1, war, front, L: q.L, step }, k, u, v, a === N - 1, t) : null;
-      const low = own?.low ?? smooth((q.fallen ?? 0) * 1.8 - H(k, 4) * 0.8);
+    for (const { k, first: ahead, own, x: x0, y: y0, h: looks, low } of menOf(q, t)) {
+      const first = ahead ? 1 : 0.35;
       // Each strikes in his own time; the one the fight picked strikes hardest.
       const beat = t * (0.85 + 0.4 * H(k, 11)) + 9 * H(k, 12);
       const cut = war * (1 - low) * Math.max(lunge * first, front * first * Math.max(0, Math.sin(beat * TAU * 0.55)) ** 6);
-      const h = (own?.h ?? q.h) + (H(k, 7) - 0.5) * (0.22 + 0.5 * war * (1 - go)) + 0.12 * noise(t * 0.5, k);
+      const h = looks + (H(k, 7) - 0.5) * (0.22 + 0.5 * war * (1 - go)) + 0.12 * noise(t * 0.5, k);
       const [ch, sh] = [Math.cos(q.h), Math.sin(q.h)];
-      const [x0, y0] = own ? [own.x, own.y] : [q.x + u * ch - v * sh, q.y - u * sh - v * ch];
       const [x, y] = [x0 + cut * 0.22 * step * ch, y0 - cut * 0.22 * step * sh];
       const s = (walked / (tall * 0.42) + H(k, 8) * 2) * Math.PI;
       // Stepping back, the legs go the other way, in shorter steps.
@@ -277,7 +269,7 @@ export class TroopFigures {
       this.put(`${kind}.shield`, sh2, c.top, 2.1 * dark);
       if (c.stripe) this.put(`${kind}.bars`, sh2, c.stripe, 2.3 * dark);
       this.put(`${kind}.rim`, sh2, c.mark, 0.7 * dark);
-      const up = kind !== "f" ? -1.1 + war * front * (2 - 1.3 * cut + 0.35 * noise(t * 0.8, k + 2)) : 1.35 - 1.2 * war * (a === 0 && !front ? 0.35 : 1) + 0.06 * noise(t, k);
+      const up = kind !== "f" ? -1.1 + war * front * (2 - 1.3 * cut + 0.35 * noise(t * 0.8, k + 2)) : 1.35 - 1.2 * war * (!ahead && !front ? 0.35 : 1) + 0.06 * noise(t, k);
       this.put(`${kind}.arm`, this.joint(seat, 0.08 + 0.34 * cut, kind !== "f" ? 0.72 : 0.7, 0.2, up), null, 1.2 * dark);
     }
   }
