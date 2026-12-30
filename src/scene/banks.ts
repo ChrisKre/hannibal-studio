@@ -96,14 +96,15 @@ export function linesOf(rivers: Rivers): Lines {
   let out = read.get(rivers);
   if (out) return out;
   const L = rivers.lines;
-  const alike = (a: number, b: number) => Math.max(a, b) <= SAME * Math.min(a, b);
+  /** Whether a piece with `up` km² above its end can go on in one with `down` at its start: a river's land never shrinks on its way. So the Arve, which ends just below Lake Geneva, is not taken for the Rhône above it. */
+  const goesOn = (up: number, down: number) => down >= 0.98 * up && down <= SAME * up;
   /** The piece that begins where this one ends; one that is joined on its way is another river. */
   const next = (k: number, seen: ReadonlySet<number>): number => {
     const [end, own] = [L[k]!.points.at(-1)!, L[k]!.km2.at(-1)!];
     let [best, d] = [-1, GAP];
     L.forEach((m, j) => {
       const e = far(m.points[0]!, end);
-      if (!seen.has(j) && e < d && alike(m.km2[0]!, own)) [best, d] = [j, e];
+      if (!seen.has(j) && e < d && goesOn(own, m.km2[0]!)) [best, d] = [j, e];
     });
     return best;
   };
@@ -124,7 +125,7 @@ export function linesOf(rivers: Rivers): Lines {
       let [best, d] = [-1, GAP];
       L.forEach((m, j) => {
         const e = far(m.points.at(-1)!, start);
-        if (!seen.has(j) && e < d && alike(m.km2.at(-1)!, own)) [best, d] = [j, e];
+        if (!seen.has(j) && e < d && goesOn(m.km2.at(-1)!, own)) [best, d] = [j, e];
       });
       if (best < 0) break;
       seen.add(best);
