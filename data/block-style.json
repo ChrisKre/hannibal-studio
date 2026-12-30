@@ -82,7 +82,7 @@
   "banner": {
     "about": "Who leads an army on the campaign map: a long cloth flown from the side of a pole, under the sign of its side, with the name on a strip of parchment (src/kits/banner/). Who has a `from`, here in letters or in portraits.people, shows a face, data/portraits/PERSON-face.webp, made by scratch/blocks/portrait.py; the others a letter. face: pixels of its side; box: the part of the person's picture [left, top, width] in shares of its width; brightness of the person; wood, gold: from the shade to the light; parchment: from the light down; ink of the name, line for the number; strip_height with two lines, in widths of the banner; strip_small: how much larger the strip of a small banner is; lean_degrees from upright",
     "face": 444, "box": [0.19, 0.02, 0.62], "brightness": 1.35,
-    "wood": ["#24130a", "#a06a3a"], "gold": ["#3a240b", "#8a6020", "#c79a35", "#f6dc8c"], "parchment": ["#f3e4c0", "#ecdcb4", "#d6bf91"], "ink": "#26170d", "line": "#6b4a28",
+    "wood": ["#24130a", "#a06a3a"], "gold": ["#3a240b", "#8a6020", "#c79a35", "#f6dc8c"], "parchment": ["#f3e4c0", "#ecdcb4", "#d6bf91"], "ink": "#26170d", "line": "#52331a",
     "strip_height": 0.45, "strip_small": 1.4, "lean_degrees": 25.8,
     "letters": {
       "fabius": { "name": "Fabius", "side": "rome" },

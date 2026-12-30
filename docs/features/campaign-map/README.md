@@ -66,6 +66,10 @@ At sea the same holds: a few ships, a dashed wake behind them. The wake comes by
 
 **It moves in one wind,** from west to east as the smoke drifts, in gusts of about four seconds; storm and rain make it blow harder. The free end waves, the portrait stays calm. Going west the cloth is drawn tight, going east it slackens. When the army sets off the cloth stays back and the pole leans; when it halts both swing on and come to rest. The cloth is never stretched. At night the banner is darker. The wind is a guess too.
 
+**Several commanders at one place** ([#773](https://github.com/ChrisKre/hannibal-studio/issues/773)): those of one side share one pole. Whoever's group the scene names first has his flag on top, the others hang below as pennants with their names, and the pole grows by them. The poles of enemies step apart and lean apart by up to 8 degrees, Rome to the left when both stand on the same spot. All of it follows from the distance, so whoever marches off takes his flag along and nothing jumps. A scene writes nothing for it. Whom the story is about (large) keeps his own pole beside one it is not about. The code: `src/kits/banner/gather.ts`. The clickable map over time still moves its banners aside one by one.
+
+![Five commanders at one place: before, with one pole per side, and with the enemies' poles leaning apart](evidence/banners-one-pole.jpg)
+
 ![The banner by day and at night: a face, a letter, large and small, and those of Caesar's series](evidence/banner.jpg)
 
 **Every commander has one.** Hannibal, Publius Scipio and the younger Scipio show a face; someone nobody has drawn yet shows the first letter of the name, which the studio draws itself. A new one is an entry in `data/block-style.json`, `banner.letters` (with `from`, a face) or `portraits.people`, and for a face one run of `python3 scratch/blocks/portrait.py PERSON`. The code: `src/scene/host.ts` (who is where), `src/web/troops.ts` (the men), `src/kits/banner/` (the banner: `cloth.ts` how the cloth lies, `draw.ts` the picture), `src/kits/wind.ts` (the wind).

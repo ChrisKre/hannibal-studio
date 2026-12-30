@@ -41,7 +41,7 @@
 | 29 | [Weigh the bad silver](#29-weigh-the-bad-silver) | Storytelling | S | Low | New |
 | 30 | [The war runs backwards](round-3.md#the-war-runs-backwards) | Storytelling | S to M | Low | **Picked** 30 Dec 2026 for Hannibal episode 15, issue #879 |
 | 31 | [The long shadow: an entrance for a new person](#31-the-long-shadow) | Storytelling | M | Low | **Picked** 30 Dec 2026 for Hannibal episode 5, only for Scipio, issue #875 |
-| 32 | [Formations for each army and age](#32-formations-for-each-army-and-age) | Animation | M | Low | **Tested** 30 Dec 2026, waits for the owner |
+| 32 | [Formations for each army and age](#32-formations-for-each-army-and-age) | Animation | M | Low | **Picked** 30 Dec 2026, with the tortoise for Caesar, issue #890 |
 | 33 | [The shadow comes back](round-4.md#the-shadow-comes-back) | Storytelling, maps | M | Low | **Tested** 30 Dec 2026, waits for the owner |
 | 34 | [The king who was never at home](round-4.md#the-king-who-was-never-at-home) | New series, datasets | L, the first film M | Medium | **Tested** 30 Dec 2026, waits for the owner |
 | 35 | [Hannibal live](round-4.md#hannibal-live) | New format | M | High | **Tested** 30 Dec 2026, waits for the owner |
@@ -154,6 +154,7 @@
 
 - **In one sentence:** the simulation knows a few building blocks, and each series has a sheet that says which army stood how, when, and which passage says so.
 - **Asked by the owner** on 30 December 2026 ([#869](https://github.com/ChrisKre/hannibal-studio/issues/869)): shield walls "and such", precise for Hannibal, Caesar and later ages.
+- **The owner's answer,** 30 December 2026: each series gets its sheet, and the tortoise may be shown for Caesar ([decision](../decisions/2026-12-30-formations-per-series.md), [#890](https://github.com/ChrisKre/hannibal-studio/issues/890)).
 - **The sheet** ([`sheet.ts`](../../scratch/lab/forms/sheet.ts)): room for each man, what the shields do, when the wall breaks, the years, the passage, and what is a guess. Asked for a phalanx of the Gauls in 216 BC, it refuses.
 - **The phalanx,** for Caesar episodes 1 and 2. Under javelins (Gallic War 1.25) one javelin can hold two shields; the men tug, and 30 to 40 let the shield go; when half of the front is bare the wall comes apart. Without time for javelins (1.52) it holds, while some Romans leap onto it and tear 5 or 6 shields away.
 - **The tortoise,** for episode 6 (5.9, Britain). 48 men close up, lift their shields one after the other and walk to a rampart; 23 to 30 javelins and stones land on the roof. Caesar names it and does not describe it; who holds the shield where follows Cassius Dio 49.30, read in a summary only.
@@ -161,7 +162,7 @@
 - **Measured** by [`check.ts`](../../scratch/lab/forms/check.ts), six trials in three versions each: no two men in one another, planted feet do not slide. The ten trials of idea 20 come out exactly as before.
 - **What the trial does not show:** that a tortoise protects better. In it the shields of men who walk each for himself catch about as many javelins, because every man there sees them coming. That one falls and not eight is the order's word, as everywhere.
 - **Guesses:** 0.66 m for each man in the wall ([Devereaux](https://acoup.blog/2023/12/15/collections-shield-walls-and-spacing-hollywood-mobs-and-ancient-tactics/) gives Gallic shields 50 to 55 cm and thinks they overlapped at times), when a wall breaks, the size of the ring, the short swords of the Germans. Flat ground: at Bibracte the Romans threw downhill.
-- **Touches a decision:** shields overhead are dropped for New Carthage ([battles](../decisions.md#battles)), because the Greek there does not say it. For Caesar the Latin does ("testudine facta"), so the owner has to say whether they may be shown there.
+- **Touches a decision:** shields overhead are dropped for New Carthage ([battles](../decisions.md#battles)), because the Greek there does not say it. For Caesar the Latin does ("testudine facta"), and the owner has allowed them there.
 - **Other ages:** a new sheet, once such a series is planned and its sources are read. Firearms also need new building blocks: volleys by rank, squares against horse, cover.
 - **Effort:** a guess: M, after [#835](https://github.com/ChrisKre/hannibal-studio/issues/835): one pull request for the sheet and the wall, one each for tortoise and ring. **Risk:** low. **Licence:** our own code.
 
