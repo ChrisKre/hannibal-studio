@@ -4,8 +4,8 @@
 
 | | |
 |---|---|
-| **State** | The film renderer, the cards and the packaging are built. No finished film exists yet: the parts are not joined by one command ([evidence](evidence/README.md)) |
-| **Still open** | [proposal.md](proposal.md): the command for the finished film, how long 4K takes, pictures in the new look |
+| **State** | Built, up to the one command for the finished film. No episode has gone through it in pictures yet ([evidence](evidence/README.md)) |
+| **Still open** | [proposal.md](proposal.md): the first finished film, layers for DaVinci, pictures in the new look |
 | **Decided in** | [decisions](../../decisions.md#voice-sound-and-film) |
 
 ## What you see
@@ -13,7 +13,8 @@
 1. **The film.** The scenes of a script, cut together in the [block style](../../style.md), in 4K with 30 pictures a second. While a scene is a draft, every picture says DRAFT.
 2. **The cards.** Intro C (the golden light, HANNIBAL letter by letter), "Folge N" with the title, a chapter card per part, and an end screen that names the next episode and leaves room for YouTube's own boxes.
 3. **Titles and thumbnails.** Three of each per episode, to choose from.
-4. **The sources page.** Public and in German: every spoken sentence with the passages it rests on. Guesses and disputes are marked.
+4. **The words beside the film.** German subtitles as a file, and a description with the chapters, the link to the sources and the credits.
+5. **The sources page.** Public and in German: every spoken sentence with the passages it rests on. Guesses and disputes are marked.
 
 ## What you do
 
@@ -26,6 +27,7 @@
 
 ## Rules
 
+- **Development is never held up.** A review cut can be made at any time and lists what is still missing. Only the upload file is refused while something is.
 - **The same files give the same film** on the same setup, however many workers draw it. With the graphics card (`--card`) a pixel may differ now and then by one step of 255 ([measured](evidence/README.md#does-the-graphics-card-give-the-same-film)).
 - **A title and the words on a thumbnail are claims.** Each names its facts, or is a question or a label. Titles stay under 100 characters.
 - **Words of your books never appear on the sources page.** They are cited by page, and a fact whose wording copies ten words in a row is left out there and reported.
@@ -36,7 +38,8 @@
 
 | Step | Command | Code | Format |
 |---|---|---|---|
-| Render the film | `npm run film -- SCRIPT` | `src/film/`, `src/web/film.ts` | [Films](formats.md#films-npm-run-film-15-332) |
+| **The finished film, all in one** | `npm run master -- EPISODE` | `src/film/master.ts`, `timeline.ts` | [The finished film](formats.md#the-finished-film-npm-run-master-327) |
+| Render only the scenes | `npm run film -- SCRIPT` | `src/film/`, `src/web/film.ts` | [Films](formats.md#films-npm-run-film-15-332) |
 | Render the cards | `npm run film -- cards EPISODE` | `src/scene/cards.ts`, `src/web/cards.ts` | [Cards](formats.md#cards-npm-run-film----cards-episode-card-333) |
 | Titles, thumbnails, sources page | `npm run package -- EPISODE OUT` | `src/app/packaging.ts` | [Packaging](formats.md#packaging-titles-thumbnails-and-the-sources-page) |
 | Lay the sound under the film | `npm run sound -- mix SCRIPT --onto FILM.mp4` | `src/sound/mix.ts` | [Voice and sound](../voice-and-sound/formats.md#the-mix-and-its-measures-npm-run-sound----mix-script-326) |

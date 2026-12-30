@@ -4,7 +4,7 @@ Nothing here is decided. When a point is settled it moves into the [README](READ
 
 | Question | Now | Who |
 |---|---|---|
-| One command for the finished film: upload file, subtitles, chapters, description, and a check that refuses what is not ready | Not started ([#327](https://github.com/ChrisKre/hannibal-studio/issues/327)) | Export, on the owner's word |
+| Transparent layers for DaVinci from the same command | Not built: no film needs them yet ([#327](https://github.com/ChrisKre/hannibal-studio/issues/327)) | Export, on the owner's word |
 | The first finished film, the Rhône half | Waits for its scenes in the refined script ([#375](https://github.com/ChrisKre/hannibal-studio/issues/375), [#336](https://github.com/ChrisKre/hannibal-studio/issues/336)) | Export |
 | Intro C for good? | "For now" (16 Dec) | The owner |
 | Thumbnail C in the block style | The published sheet shows the old look; the picture must be drawn again and picked again if it changes much | Export, then the owner |
