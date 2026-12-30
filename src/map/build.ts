@@ -44,7 +44,7 @@ export interface StageConfig {
    * ground (docs/decisions.md). Without the list the mask's lakes keep their flag, as on Hannibal's stages.
    */
   lakes?: { name: string; lon: number; lat: number }[];
-  /** How a campaign map draws the stage otherwise than Hannibal's (src/web/ground.ts); `why` stays here. */
+  /** How the stage is drawn otherwise than Hannibal's (src/web/ground.ts); `why` stays here. */
   drawn?: NonNullable<Stage["drawn"]> & { why?: string };
   /** Tiles are read at every `thin`-th pixel's block mean (an odd number), for stages too wide to hold at full detail. */
   thin?: number;

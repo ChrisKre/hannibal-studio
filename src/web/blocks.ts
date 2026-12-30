@@ -8,7 +8,7 @@
  */
 import * as T from "three";
 import style from "../../data/block-style.json" with { type: "json" };
-import { between, type BlockGround, CLOSE, type Footing, footing, held, raised, TILT, WOOD_STEP } from "../scene/block-ground.ts";
+import { between, type BlockGround, CLOSE, type Footing, footing, held, isOpen, raised, TILT, WOOD_STEP } from "../scene/block-ground.ts";
 import { type Block, H, type Plan, type Portrait, type Prop } from "../scene/blocks.ts";
 import { Banners } from "../kits/banner/draw.ts";
 import type { Camps, Part, Puff, Soil } from "../kits/kit.ts";
@@ -701,7 +701,7 @@ export class BlockRenderer {
         if (d < 45) continue;
         const grove = fbm(x / 20, y / 20, 34, 171) > 0.6 || (d < 170 && fbm(x / 20, y / 20, 12, 172) > 0.54);
         if (!grove && between(g.wood, ww, wh, g.west, g.north, WOOD_STEP * g.cell, x, y) < 0.5) continue;
-        if (this.cleared(x, y)) continue;
+        if (this.cleared(x, y) || isOpen(g, x, y)) continue;
         const o = Math.floor(hash(k, r, 85) * 4) & 3;
         M.compose(P.set(x, this.on.height(x, y) - 2, -y), Q.setFromAxisAngle(Y, hash(k, r, 86) * 6.28), S.setScalar((0.7 + 0.7 * hash(k, r, 84)) * CLOSE.tree));
         m[o]!.push(...M.elements);

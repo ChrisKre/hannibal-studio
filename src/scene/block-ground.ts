@@ -30,6 +30,8 @@ export interface BlockGround {
   raise: number;
   /** What a campaign map draws otherwise than Hannibal's: its stage says so (`drawn`). */
   drawn?: Stage["drawn"];
+  /** Close ground only: places its stage keeps free of invented wood (`drawn.open`), in stage metres. */
+  open?: NonNullable<Stage["drawn"]>["open"];
   /** 0 to 1, how much invented wood; one value for WOOD_STEP cells each way. */
   wood: Float32Array;
   /** The campaign map (cells of 500 m): heights and distances are drawn otherwise than on the close ground. */
@@ -157,13 +159,20 @@ export function blockGround(stage: Stage, relief: Uint8Array, rivers: Rivers): B
     sea[i] = relief[4 * i + 2]! & 4 ? 1 : 0;
   }
   const shore = shoreOf(stage, relief, rivers);
-  const g: BlockGround = { west: stage.box.west, north: stage.box.north, w, h, cell, z, shore, raise: raiseOf(z, cell), ...(map && stage.drawn ? { drawn: stage.drawn } : {}), wood: new Float32Array(0), ...(map ? { map: riverField(stage, rivers) } : {}) };
+  const g: BlockGround = { west: stage.box.west, north: stage.box.north, w, h, cell, z, shore, raise: raiseOf(z, cell) * (map ? 1 : (stage.drawn?.heights ?? 1)), ...(map && stage.drawn ? { drawn: stage.drawn } : {}), ...(!map && stage.drawn?.open ? { open: stage.drawn.open } : {}), wood: new Float32Array(0), ...(map ? { map: riverField(stage, rivers) } : {}) };
   const T = woodland(g, lake, sea);
   const [ww, wh] = [Math.ceil(w / WOOD_STEP), Math.ceil(h / WOOD_STEP)];
   g.wood = new Float32Array(ww * wh);
-  for (let j = 0; j < wh; j++) for (let i = 0; i < ww; i++) g.wood[j * ww + i] = (map ? mapForest : forestAt)(T, g.west + (i + 0.5) * WOOD_STEP * cell, g.north - (j + 0.5) * WOOD_STEP * cell);
+  for (let j = 0; j < wh; j++) for (let i = 0; i < ww; i++) {
+    const [x, y] = [g.west + (i + 0.5) * WOOD_STEP * cell, g.north - (j + 0.5) * WOOD_STEP * cell];
+    g.wood[j * ww + i] = isOpen(g, x, y) ? 0 : (map ? mapForest : forestAt)(T, x, y);
+  }
   return g;
 }
+
+/** Whether a place lies in the open country its stage asks for. The edge is uneven, so that it does not read as a circle. */
+export const isOpen = (g: Pick<BlockGround, "open">, x: number, y: number): boolean =>
+  !!g.open?.some((o) => Math.hypot(x - o.x, y - o.y) < o.r * (0.75 + 0.5 * fbm(x, y, 500, 91)));
 
 /** Hills are raised so that they show at all; mountains seen from near less, or the near side of a valley hides its floor. */
 export function raiseOf(z: Float32Array, cell: number): number {
