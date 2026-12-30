@@ -1,0 +1,265 @@
+{
+  "script": "syrakus-a",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats syrakus-a, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/syrakus-a/ (outside git).",
+  "beats": [
+    {
+      "id": "hand-packt",
+      "text": "Ein römisches Kriegsschiff fährt auf eine Stadtmauer zu. Da kommt eine Hand über die Mauer. Sie ist aus Eisen und hängt an einer Kette. Und sie packt das Schiff vorn am Bug.",
+      "spoken": "Ein römisches Kriegsschiff fährt auf eine Stadtmauer zu. Da kommt eine Hand über die Mauer. Sie ist aus Eisen und hängt an einer Kette. Und sie packt das Schiff vorn am Bug.",
+      "seconds": 8.649
+    },
+    {
+      "id": "hand-laesst-los",
+      "text": "Drinnen drückt ein Mann einen Hebel nach unten. Der Bug steigt aus dem Wasser, höher und höher, bis das ganze Schiff auf dem Heck steht. Und dann lässt die Hand los.",
+      "spoken": "Drinnen drückt ein Mann einen Hebel nach unten. Der Bug steigt aus dem Wasser, höher und höher, bis das ganze Schiff auf dem Heck steht. Und dann lässt die Hand los.",
+      "seconds": 7.959
+    },
+    {
+      "id": "hand-alter-mann",
+      "text": "Die Römer sind mit einer Flotte und einem Heer gekommen. Aber hinter dieser Mauer lebt ein alter Mann. Wenn nur der nicht da wäre, sagen sie, dann hätten wir die Stadt.",
+      "spoken": "Die Römer sind mit einer Flotte und einem Heer gekommen. Aber hinter dieser Mauer lebt ein alter Mann. Wenn nur der nicht da wäre, sagen sie, dann hätten wir die Stadt.",
+      "seconds": 7.782
+    },
+    {
+      "id": "titel",
+      "text": "Folge dreizehn: Archimedes.",
+      "spoken": "Folge dreizehn: Archimedes.",
+      "seconds": 2.101
+    },
+    {
+      "id": "junge-purpur",
+      "text": "Die Stadt heißt Syrakus und liegt auf Sizilien. Als der alte König Hieron stirbt, ist sie noch mit Rom verbündet. Dann kommt sein Enkel Hieronymus auf den Thron, ungefähr fünfzehn Jahre alt. Der Großvater hat sich angezogen wie jeder andere auch. Der Junge trägt Purpur und eine Krone, erzählt Livius, und manchmal fährt er mit vier weißen Pferden.",
+      "spoken": "Die Stadt heißt Syrakus und liegt auf Sizilien. Als der alte König Hieron stirbt, ist sie noch mit Rom verbündet. Dann kommt sein Enkel Hieronymus auf den Thron, ungefähr fünfzehn Jahre alt. Der Großvater hat sich angezogen wie jeder andere auch. Der Junge trägt Purpur und eine Krone, erzählt Livius, und manchmal fährt er mit vier weißen Pferden.",
+      "seconds": 18.808
+    },
+    {
+      "id": "junge-cannae",
+      "text": "Römische Gesandte kommen. Sie wollen das alte Bündnis erneuern. Und der Junge fragt sie: Wie war das eigentlich bei Cannae? Hannibals Leute erzählen da Sachen, die kann man ja kaum glauben!",
+      "spoken": "Römische Gesandte kommen. Sie wollen das alte Bündnis erneuern. Und der Junge fragt sie: Wie war das eigentlich bei Cannae? Hannibals Leute erzählen da Sachen, die kann man ja kaum glauben!",
+      "seconds": 9.546
+    },
+    {
+      "id": "junge-brueder",
+      "text": "Zu Hannibals Leuten gehören zwei Brüder, Hippokrates und Epikydes. Sie haben in seinem Heer gedient. Hippokrates erzählt dem jungen König von Hannibals Märschen und Schlachten. Keiner hat mehr Recht auf Sizilien als du, sagt er. Bald hört der Junge auf keinen anderen mehr als auf die beiden.",
+      "spoken": "Zu Hannibals Leuten gehören zwei Brüder, Hippokrates und Epikydes. Sie haben in seinem Heer gedient. Hippokrates erzählt dem jungen König von Hannibals Märschen und Schlachten. Keiner hat mehr Recht auf Sizilien als du, sagt er. Bald hört der Junge auf keinen anderen mehr als auf die beiden.",
+      "seconds": 15.236
+    },
+    {
+      "id": "junge-seite",
+      "text": "Sein Großvater hat fünfzig Jahre lang zu Rom gehalten. Der Junge verbündet sich mit Karthago.",
+      "spoken": "Sein Großvater hat fünfzig Jahre lang zu Rom gehalten. Der Junge verbündet sich mit Karthago.",
+      "seconds": 5.05
+    },
+    {
+      "id": "gasse-knoten",
+      "text": "Mit seinem Heer zieht er in die Stadt Leontinoi. Dort geht er durch eine enge Gasse, und seine Leibwache läuft hinter ihm. Da bleibt einer der Wächter stehen. Der Knoten an seinem Schuh sitzt zu fest. Er hebt den Fuß und fummelt daran herum, und alle hinter ihm müssen warten.",
+      "spoken": "Mit seinem Heer zieht er in die Stadt Leontinoi. Dort geht er durch eine enge Gasse, und seine Leibwache läuft hinter ihm. Da bleibt einer der Wächter stehen. Der Knoten an seinem Schuh sitzt zu fest. Er hebt den Fuß und fummelt daran herum, und alle hinter ihm müssen warten.",
+      "seconds": 13.159
+    },
+    {
+      "id": "gasse-mord",
+      "text": "Mit dem Schuh ist alles in Ordnung. Der Wächter gehört zu den Verschwörern. Und die anderen warten in einem leeren Haus an der Gasse. So stirbt der junge König. Nach dem Tod seines Großvaters hat er noch dreizehn Monate gelebt, schreibt Polybius.",
+      "spoken": "Mit dem Schuh ist alles in Ordnung. Der Wächter gehört zu den Verschwörern. Und die anderen warten in einem leeren Haus an der Gasse. So stirbt der junge König. Nach dem Tod seines Großvaters hat er noch dreizehn Monate gelebt, schreibt Polybius.",
+      "seconds": 12.968
+    },
+    {
+      "id": "luege-frieden",
+      "text": "In Syrakus streiten sie lange, was jetzt werden soll. Und dann entscheiden sie sich: Frieden mit Rom.",
+      "spoken": "In Syrakus streiten sie lange, was jetzt werden soll. Und dann entscheiden sie sich: Frieden mit Rom.",
+      "seconds": 5.493
+    },
+    {
+      "id": "luege-leontinoi",
+      "text": "Kurz darauf nehmen die Römer Leontinoi ein. Ihr Feldherr heißt Marcellus. Du kennst ihn aus Nola. Er lässt ungefähr zweitausend Überläufer hinrichten. Sonst rührt er nach dem Sturm keinen an, schreibt Livius. Doch den Soldaten aus Syrakus erzählt man etwas anderes: Alle Männer sind tot!",
+      "spoken": "Kurz darauf nehmen die Römer Leontinoi ein. Ihr Feldherr heißt Marcellus. Du kennst ihn aus Nola. Er lässt ungefähr zweitausend Überläufer hinrichten. Sonst rührt er nach dem Sturm keinen an, schreibt Livius. Doch den Soldaten aus Syrakus erzählt man etwas anderes: Alle Männer sind tot!",
+      "seconds": 15.927
+    },
+    {
+      "id": "luege-kreter",
+      "text": "Als das Heer von Syrakus weiterzieht, kommen ihm zwei Männer entgegen, auf der Flucht, mit Ölzweigen in den Händen. Es sind die beiden Brüder, Hippokrates und Epikydes. Ganz vorn im Heer gehen sechshundert Kreter. Die hat Hannibal am Trasimenischen See gefangen und wieder laufen lassen. Habt keine Angst, rufen die Kreter. Was euch passiert, passiert auch uns.",
+      "spoken": "Als das Heer von Syrakus weiterzieht, kommen ihm zwei Männer entgegen, auf der Flucht, mit Ölzweigen in den Händen. Es sind die beiden Brüder, Hippokrates und Epikydes. Ganz vorn im Heer gehen sechshundert Kreter. Die hat Hannibal am Trasimenischen See gefangen und wieder laufen lassen. Habt keine Angst, rufen die Kreter. Was euch passiert, passiert auch uns.",
+      "seconds": 19.223
+    },
+    {
+      "id": "luege-brief",
+      "text": "Hippokrates liest den Soldaten einen Brief vor. Abgefangen!, behauptet er. Syrakus schreibt darin an Marcellus: Gut, dass du in Leontinoi keinen verschont hast. Und jetzt befreie uns auch von unseren Söldnern. Das hören auch die Söldner. Nur: Den Brief hat Hippokrates selbst geschrieben.",
+      "spoken": "Hippokrates liest den Soldaten einen Brief vor. Abgefangen!, behauptet er. Syrakus schreibt darin an Marcellus: Gut, dass du in Leontinoi keinen verschont hast. Und jetzt befreie uns auch von unseren Söldnern. Das hören auch die Söldner. Nur: Den Brief hat Hippokrates selbst geschrieben.",
+      "seconds": 15.596
+    },
+    {
+      "id": "luege-tor",
+      "text": "Mit lautem Geschrei rennen sie zu den Waffen. Bald stehen sie vor den Toren von Syrakus. Drinnen glauben die Leute die Geschichte auch. Sie brechen das Tor auf, von innen und von außen. Am nächsten Tag haben die beiden Brüder in der Stadt das Sagen. Und mit Rom ist Krieg.",
+      "spoken": "Mit lautem Geschrei rennen sie zu den Waffen. Bald stehen sie vor den Toren von Syrakus. Drinnen glauben die Leute die Geschichte auch. Sie brechen das Tor auf, von innen und von außen. Am nächsten Tag haben die beiden Brüder in der Stadt das Sagen. Und mit Rom ist Krieg.",
+      "seconds": 13.833
+    },
+    {
+      "id": "plan-fuenf-tage",
+      "text": "Marcellus kommt mit der Flotte, und ein zweiter Feldherr kommt über Land. Fünf Tage, rechnen die Römer, dann sind wir mit den Vorbereitungen so weit, dass wir im Vorteil sind. Mit Archimedes rechnen sie nicht.",
+      "spoken": "Marcellus kommt mit der Flotte, und ein zweiter Feldherr kommt über Land. Fünf Tage, rechnen die Römer, dann sind wir mit den Vorbereitungen so weit, dass wir im Vorteil sind. Mit Archimedes rechnen sie nicht.",
+      "seconds": 10.032
+    },
+    {
+      "id": "plan-archimedes",
+      "text": "Archimedes beobachtet den Himmel und die Sterne. Vor allem aber erfindet er Maschinen. Viele Jahre lang hat König Hieron die Geschütze für die Mauern bezahlt, und Archimedes hat sie entworfen. Für jede Entfernung steht das passende da.",
+      "spoken": "Archimedes beobachtet den Himmel und die Sterne. Vor allem aber erfindet er Maschinen. Viele Jahre lang hat König Hieron die Geschütze für die Mauern bezahlt, und Archimedes hat sie entworfen. Für jede Entfernung steht das passende da.",
+      "seconds": 11.592
+    },
+    {
+      "id": "plan-harfe",
+      "text": "Marcellus hat auch etwas gebaut. Er bindet immer zwei Schiffe aneinander. Darauf liegt eine lange Leiter, mit Geländer und Dach. Mit Seilen zieht man sie hoch, bis sie an der Mauer lehnt. Das sieht aus wie eine Harfe, und so heißt sie auch.",
+      "spoken": "Marcellus hat auch etwas gebaut. Er bindet immer zwei Schiffe aneinander. Darauf liegt eine lange Leiter, mit Geländer und Dach. Mit Seilen zieht man sie hoch, bis sie an der Mauer lehnt. Das sieht aus wie eine Harfe, und so heißt sie auch.",
+      "seconds": 11.654
+    },
+    {
+      "id": "sturm-weit",
+      "text": "Marcellus greift an, mit sechzig Schiffen. Sie sind noch weit draußen, da fallen schon die ersten Steine. Sie kommen näher, und die Steine fliegen über sie weg. Da schießen die kleineren Geschütze.",
+      "spoken": "Marcellus greift an, mit sechzig Schiffen. Sie sind noch weit draußen, da fallen schon die ersten Steine. Sie kommen näher, und die Steine fliegen über sie weg. Da schießen die kleineren Geschütze.",
+      "seconds": 9.208
+    },
+    {
+      "id": "sturm-nacht",
+      "text": "Marcellus versucht es bei Nacht. Seine Schiffe schleichen sich bis dicht an die Mauer. So nah, dass kein Katapult sie mehr treffen kann. Aber in der Mauer sind Löcher, kaum größer als eine Handfläche. Und dahinter stehen Schützen.",
+      "spoken": "Marcellus versucht es bei Nacht. Seine Schiffe schleichen sich bis dicht an die Mauer. So nah, dass kein Katapult sie mehr treffen kann. Aber in der Mauer sind Löcher, kaum größer als eine Handfläche. Und dahinter stehen Schützen.",
+      "seconds": 11.14
+    },
+    {
+      "id": "sturm-harfen",
+      "text": "Jetzt die Harfen! Vier Mann stehen oben auf jeder Leiter. Plötzlich schwenken lange Balken über die Mauer. Sie lassen riesige Steine fallen und Klumpen aus Blei. Die Leitern zersplittern.",
+      "spoken": "Jetzt die Harfen! Vier Mann stehen oben auf jeder Leiter. Plötzlich schwenken lange Balken über die Mauer. Sie lassen riesige Steine fallen und Klumpen aus Blei. Die Leitern zersplittern.",
+      "seconds": 9.776
+    },
+    {
+      "id": "sturm-du",
+      "text": "Und dann kommt die eiserne Hand. Stell dir vor, du stehst auf dem Deck. Vor dir packt etwas zu. Der Boden wird schräg, dann steil. Woran hältst du dich fest?",
+      "spoken": "Und dann kommt die eiserne Hand. Stell dir vor, du stehst auf dem Deck. Vor dir packt etwas zu. Der Boden wird schräg, dann steil. Woran hältst du dich fest?",
+      "seconds": 8.068
+    },
+    {
+      "id": "sturm-faellt",
+      "text": "Die Hand lässt los. Manche Schiffe fallen auf die Seite, und manche kippen ganz um. Die meisten tauchen vorn tief ein und nehmen eine Menge Wasser auf.",
+      "spoken": "Die Hand lässt los. Manche Schiffe fallen auf die Seite, und manche kippen ganz um. Die meisten tauchen vorn tief ein und nehmen eine Menge Wasser auf.",
+      "seconds": 7.747
+    },
+    {
+      "id": "sturm-witz",
+      "text": "Marcellus ist am Verzweifeln. Aber einen Witz macht er noch. Archimedes schöpft mit meinen Schiffen das Meer aus, sagt er. Und meine Harfen hat er hinausgeworfen, weil sie nicht eingeladen waren.",
+      "spoken": "Marcellus ist am Verzweifeln. Aber einen Witz macht er noch. Archimedes schöpft mit meinen Schiffen das Meer aus, sagt er. Und meine Harfen hat er hinausgeworfen, weil sie nicht eingeladen waren.",
+      "seconds": 9.849
+    },
+    {
+      "id": "sturm-spiegel",
+      "text": "Klingt das erfunden? Polybius schreibt es keine hundert Jahre später auf. Und er glaubt daran. Es gibt noch eine andere Geschichte. Mit einem Spiegel soll Archimedes ein Schiff angezündet haben. Aber das behaupten erst viel spätere Quellen, sagt der Historiker Adrian Goldsworthy.",
+      "spoken": "Klingt das erfunden? Polybius schreibt es keine hundert Jahre später auf. Und er glaubt daran. Es gibt noch eine andere Geschichte. Mit einem Spiegel soll Archimedes ein Schiff angezündet haben. Aber das behaupten erst viel spätere Quellen, sagt der Historiker Adrian Goldsworthy.",
+      "seconds": 14.757
+    },
+    {
+      "id": "hunger-alter",
+      "text": "Danach wagen die Römer keinen Sturm mehr. Nicht, solange der alte Mann da ist. Jetzt soll der Hunger die Stadt besiegen.",
+      "spoken": "Danach wagen die Römer keinen Sturm mehr. Nicht, solange der alte Mann da ist. Jetzt soll der Hunger die Stadt besiegen.",
+      "seconds": 6.037
+    },
+    {
+      "id": "hunger-henna",
+      "text": "Inzwischen ist auch Karthago auf Sizilien gelandet, mit einem großen Heer. In der Stadt Henna, mitten auf der Insel, sitzen römische Soldaten. Ihr Kommandant fürchtet, dass die Bürger ihn verraten. Sie versammeln sich im Theater, ohne Waffen. Er gibt ein Zeichen mit seiner Toga. Und seine Soldaten fangen an zu töten.",
+      "spoken": "Inzwischen ist auch Karthago auf Sizilien gelandet, mit einem großen Heer. In der Stadt Henna, mitten auf der Insel, sitzen römische Soldaten. Ihr Kommandant fürchtet, dass die Bürger ihn verraten. Sie versammeln sich im Theater, ohne Waffen. Er gibt ein Zeichen mit seiner Toga. Und seine Soldaten fangen an zu töten.",
+      "seconds": 15.866
+    },
+    {
+      "id": "hunger-folge",
+      "text": "Marcellus verurteilt das nicht. Er hofft, dass die Angst die anderen Städte treu macht. Aber es kommt umgekehrt. Städte, die noch gezögert haben, gehen jetzt zu Karthago.",
+      "spoken": "Marcellus verurteilt das nicht. Er hofft, dass die Angst die anderen Städte treu macht. Aber es kommt umgekehrt. Städte, die noch gezögert haben, gehen jetzt zu Karthago.",
+      "seconds": 8.742
+    },
+    {
+      "id": "maenner-bitte",
+      "text": "Und noch jemand ist auf Sizilien. Du kennst sie. Es sind die Männer, die Cannae überlebt haben und zur Strafe nicht nach Hause dürfen. Sie schicken ein paar von sich zu Marcellus. Gib uns das Gefährlichste, was du hast, bitten sie. Wir wollen kämpfen! Und dann knien sie vor ihm nieder.",
+      "spoken": "Und noch jemand ist auf Sizilien. Du kennst sie. Es sind die Männer, die Cannae überlebt haben und zur Strafe nicht nach Hause dürfen. Sie schicken ein paar von sich zu Marcellus. Gib uns das Gefährlichste, was du hast, bitten sie. Wir wollen kämpfen! Und dann knien sie vor ihm nieder.",
+      "seconds": 13.981
+    },
+    {
+      "id": "maenner-antwort",
+      "text": "Marcellus fragt in Rom nach. Der Senat antwortet: Sie haben ihre Kameraden bei Cannae im Stich gelassen. Wir sehen keinen Grund, ihnen den Staat anzuvertrauen. Mach, was du für richtig hältst. Aber solange der Feind in Italien steht, kommt von denen keiner zurück.",
+      "spoken": "Marcellus fragt in Rom nach. Der Senat antwortet: Sie haben ihre Kameraden bei Cannae im Stich gelassen. Wir sehen keinen Grund, ihnen den Staat anzuvertrauen. Mach, was du für richtig hältst. Aber solange der Feind in Italien steht, kommt von denen keiner zurück.",
+      "seconds": 13.143
+    },
+    {
+      "id": "mauer-zaehlen",
+      "text": "Vor Syrakus treffen sich Römer und Syrakuser und verhandeln über einen Gefangenen. Einer der Römer schaut dabei auf die Mauer. Und er fängt an, die Steine zu zählen. Wie hoch ist einer? Wie viele liegen übereinander? Er rechnet. Die Mauer ist niedriger, als alle geglaubt haben.",
+      "spoken": "Vor Syrakus treffen sich Römer und Syrakuser und verhandeln über einen Gefangenen. Einer der Römer schaut dabei auf die Mauer. Und er fängt an, die Steine zu zählen. Wie hoch ist einer? Wie viele liegen übereinander? Er rechnet. Die Mauer ist niedriger, als alle geglaubt haben.",
+      "seconds": 15.037
+    },
+    {
+      "id": "mauer-wein",
+      "text": "Dann läuft einer aus der Stadt zu den Römern über. Drei Tage lang feiern sie da drin ein Fest für die Göttin Diana, erzählt er. Zu essen gibt es nicht viel. Aber Wein gibt es reichlich, für das ganze Volk.",
+      "spoken": "Dann läuft einer aus der Stadt zu den Römern über. Drei Tage lang feiern sie da drin ein Fest für die Göttin Diana, erzählt er. Zu essen gibt es nicht viel. Aber Wein gibt es reichlich, für das ganze Volk.",
+      "seconds": 10.369
+    },
+    {
+      "id": "mauer-nacht",
+      "text": "In der Nacht tragen sie Leitern an die Mauer. Leise klettern ungefähr tausend Männer hinauf. In den Türmen sind die meisten Wächter betrunken. Die einen schlafen, die anderen trinken noch. Als es hell wird, bricht das Tor, und Marcellus zieht ein.",
+      "spoken": "In der Nacht tragen sie Leitern an die Mauer. Leise klettern ungefähr tausend Männer hinauf. In den Türmen sind die meisten Wächter betrunken. Die einen schlafen, die anderen trinken noch. Als es hell wird, bricht das Tor, und Marcellus zieht ein.",
+      "seconds": 13.034
+    },
+    {
+      "id": "traenen",
+      "text": "Marcellus steht oben und schaut auf Syrakus hinunter. Es ist vielleicht die schönste Stadt dieser Zeit. Und da soll er geweint haben. Aus Freude, weil er es geschafft hat, und weil diese Stadt einmal so berühmt war. Dann denkt er daran, dass all das in einer Stunde brennen kann.",
+      "spoken": "Marcellus steht oben und schaut auf Syrakus hinunter. Es ist vielleicht die schönste Stadt dieser Zeit. Und da soll er geweint haben. Aus Freude, weil er es geschafft hat, und weil diese Stadt einmal so berühmt war. Dann denkt er daran, dass all das in einer Stunde brennen kann.",
+      "seconds": 13.386
+    },
+    {
+      "id": "ende-seuche",
+      "text": "Ganz hat er sie noch nicht. Der innere Teil hält sich, und Karthagos Heer kommt zu Hilfe. Da bricht im Herbst, in der Hitze, eine Seuche aus. Sie trifft beide Lager. Vom Heer aus Karthago bleibt nichts übrig. Auch Hippokrates stirbt.",
+      "spoken": "Ganz hat er sie noch nicht. Der innere Teil hält sich, und Karthagos Heer kommt zu Hilfe. Da bricht im Herbst, in der Hitze, eine Seuche aus. Sie trifft beide Lager. Vom Heer aus Karthago bleibt nichts übrig. Auch Hippokrates stirbt.",
+      "seconds": 11.896
+    },
+    {
+      "id": "ende-flotte",
+      "text": "Dann kommt Karthagos Flotte, mit hundertdreißig Kriegsschiffen. Das sind mehr, als Marcellus hat. Er fährt ihr trotzdem entgegen. Und die große Flotte dreht ab und segelt davon. Warum? Das weiß nicht einmal Livius.",
+      "spoken": "Dann kommt Karthagos Flotte, mit hundertdreißig Kriegsschiffen. Das sind mehr, als Marcellus hat. Er fährt ihr trotzdem entgegen. Und die große Flotte dreht ab und segelt davon. Warum? Das weiß nicht einmal Livius.",
+      "seconds": 12.351
+    },
+    {
+      "id": "ende-tor",
+      "text": "Am Ende hilft den Römern ein Verräter. Einer der Kommandanten in der Stadt, ein Spanier, lässt vor Sonnenaufgang römische Soldaten durch ein Tor. Syrakus ist gefallen. Marcellus gibt die Stadt zur Plünderung frei.",
+      "spoken": "Am Ende hilft den Römern ein Verräter. Einer der Kommandanten in der Stadt, ein Spanier, lässt vor Sonnenaufgang römische Soldaten durch ein Tor. Syrakus ist gefallen. Marcellus gibt die Stadt zur Plünderung frei.",
+      "seconds": 10.908
+    },
+    {
+      "id": "staub-kreise",
+      "text": "Überall rennen Soldaten durch die Straßen und suchen Beute. Mittendrin ist ein alter Mann ganz in seine Gedanken versunken. Er hat Figuren in den Staub gezeichnet und schaut sie an.",
+      "spoken": "Überall rennen Soldaten durch die Straßen und suchen Beute. Mittendrin ist ein alter Mann ganz in seine Gedanken versunken. Er hat Figuren in den Staub gezeichnet und schaut sie an.",
+      "seconds": 9.543
+    },
+    {
+      "id": "staub-soldat",
+      "text": "Ein Soldat bringt ihn um. Er hat keine Ahnung, wer das ist. Es ist Archimedes.",
+      "spoken": "Ein Soldat bringt ihn um. Er hat keine Ahnung, wer das ist. Es ist Archimedes.",
+      "seconds": 4.447
+    },
+    {
+      "id": "staub-marcellus",
+      "text": "Marcellus trifft das schwer. Er kümmert sich um das Begräbnis. Und er lässt nach den Verwandten suchen. Wer zu Archimedes gehört, der steht jetzt unter Schutz.",
+      "spoken": "Marcellus trifft das schwer. Er kümmert sich um das Begräbnis. Und er lässt nach den Verwandten suchen. Wer zu Archimedes gehört, der steht jetzt unter Schutz.",
+      "seconds": 7.745
+    },
+    {
+      "id": "kunst-rom",
+      "text": "Die Statuen und die Bilder von Syrakus nimmt er mit nach Rom. Damit fängt etwas an, sagt Livius. Die Römer bewundern jetzt die Kunst der Griechen. Und sie gewöhnen sich daran, sie zu rauben.",
+      "spoken": "Die Statuen und die Bilder von Syrakus nimmt er mit nach Rom. Damit fängt etwas an, sagt Livius. Die Römer bewundern jetzt die Kunst der Griechen. Und sie gewöhnen sich daran, sie zu rauben.",
+      "seconds": 10.553
+    },
+    {
+      "id": "tarent-angebot",
+      "text": "Und Hannibal? Dafür gehen wir noch einmal zurück. Da stehen eines Tages fünf junge Männer vor ihm. Sie kommen aus Tarent, einer reichen Hafenstadt. Hannibal hatte sie gefangen genommen und freundlich nach Hause geschickt. Jetzt bieten sie ihm ihre Stadt an. Komm nur so nah heran, dass man deine Fahnen sieht, sagen sie. Dann gehört Tarent dir.",
+      "spoken": "Und Hannibal? Dafür gehen wir noch einmal zurück. Da stehen eines Tages fünf junge Männer vor ihm. Sie kommen aus Tarent, einer reichen Hafenstadt. Hannibal hatte sie gefangen genommen und freundlich nach Hause geschickt. Jetzt bieten sie ihm ihre Stadt an. Komm nur so nah heran, dass man deine Fahnen sieht, sagen sie. Dann gehört Tarent dir.",
+      "seconds": 17.063
+    }
+  ]
+}
