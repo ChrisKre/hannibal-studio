@@ -1,0 +1,436 @@
+{
+  "title": "Trebia: zweite Fassung, nach den zehn Regeln",
+  "language": "de",
+  "beats": [
+    {
+      "id": "auftakt-fluss",
+      "text": "An einem Wintermorgen waten rund vierzigtausend Römer und Verbündete durch einen eiskalten Fluss im Norden Italiens. Es schneit, das Wasser reicht den Männern bis zur Brust, und gegessen hat an diesem Tag noch kaum einer. Als sie ans Ufer steigen, können sie ihre Waffen kaum noch halten.",
+      "see": "Snow over a grey river; a long red army wades through it, only heads and shields above the water",
+      "facts": [
+        "trebia-mid-winter",
+        "numidians-lure-the-romans-out",
+        "polybius-trebia-roman-numbers"
+      ]
+    },
+    {
+      "id": "auftakt-ebene",
+      "text": "Vor ihnen liegt eine Ebene, flach und ohne Bäume, auf der es scheinbar keinen Platz für einen Hinterhalt gibt. Dort steht Hannibals Heer, satt und an seinen Feuern gewärmt. Der römische Konsul Sempronius ist trotzdem sicher, dass er heute gewinnt, denn er hat mehr Soldaten.",
+      "see": "The empty white plain; far behind it small fires and a dark line of men",
+      "facts": [
+        "mago-hidden-by-the-stream",
+        "carthaginians-warm-and-fed",
+        "trebia-mid-winter",
+        "goldsworthy-trebia-odds"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge sechs: Trebia.",
+      "see": "The title over the river in the snow",
+      "facts": [
+        "trebia-mid-winter"
+      ]
+    },
+    {
+      "id": "konsul-ankunft",
+      "text": "Kurz vorher lagern an der Trebia zwei römische Konsuln nebeneinander. Scipio liegt verwundet in seinem Zelt, seit ihn Hannibals Reiter in der Ebene am Po geschlagen haben. Sempronius ist mit seinem Heer gekommen, um ihm zu helfen, und nun kann er fast allein bestimmen, wie es weitergeht.",
+      "see": "Two red camps side by side on the hills above the river; one general walks, the other lies in his tent",
+      "facts": [
+        "sempronius-joins-scipio",
+        "ticinus-cavalry-battle",
+        "scipio-wounded-at-the-padus",
+        "sempronius-wants-the-glory"
+      ]
+    },
+    {
+      "id": "konsul-lage",
+      "text": "Für Rom steht an diesem Fluss sehr viel auf dem Spiel. Hier stehen die Heere beider Konsuln, und wenn sie Hannibal nicht aufhalten, gibt es nach Livius keine andere Hoffnung mehr. Aber auch Hannibal darf nicht stillstehen. Er ist fremd in diesem Land, und er muss seinen Verbündeten immer wieder neue Hoffnung machen.",
+      "see": "All of northern Italy: two red blocks on one bank, one green block on the other, nothing behind the red but the road to Rome",
+      "facts": [
+        "scipio-advises-against-battle",
+        "hannibal-wants-battle-at-the-trebia"
+      ]
+    },
+    {
+      "id": "beute-kelten",
+      "text": "Zwischen der Trebia und dem Po leben Kelten, die es sich mit keiner Seite verderben wollen. Sie haben sich mit Hannibal verständigt, und trotzdem schicken sie Boten zu den Römern. Als Hannibal davon erfährt, lässt er ihr Land von zweitausend Mann zu Fuß und etwa tausend Reitern plündern.",
+      "see": "Villages in the fork of two rivers; one rider goes to the green camp, another to the red; then smoke",
+      "facts": [
+        "gauls-by-the-trebia-raided"
+      ]
+    },
+    {
+      "id": "beute-hilfe",
+      "text": "Die Kelten bitten die Römer um Hilfe. Scipio traut ihnen nicht, weil erst vor kurzem die Boier von Rom abgefallen sind. Sempronius dagegen will zeigen, dass Rom seine Freunde verteidigt, und auf eine Gelegenheit zum Kampf hat er ohnehin gewartet. Noch während Scipio zögert, schickt er den größten Teil seiner Reiter und tausend Speerwerfer über den Fluss.",
+      "see": "Two generals, one shakes his head; behind him the gate opens and red riders stream down to the ford",
+      "facts": [
+        "gauls-by-the-trebia-raided",
+        "scipio-advises-against-battle"
+      ]
+    },
+    {
+      "id": "beute-jagd",
+      "text": "Hannibals Männer sind verstreut und schwer mit Beute beladen, und die Römer jagen sie bis vor das karthagische Lager. Von dort kommt Verstärkung heraus, und nun müssen die Römer fliehen. Da schickt Sempronius bei Polybius alle seine Reiter und Speerwerfer hinterher, und wieder weichen Hannibals Leute zurück.",
+      "see": "Back and forth over the plain: green flees, red flees, green flees again, each time more riders",
+      "facts": [
+        "gauls-by-the-trebia-raided",
+        "hannibal-holds-his-men-back"
+      ]
+    },
+    {
+      "id": "beute-halt",
+      "text": "Jetzt könnte daraus eine große Schlacht werden, aber Hannibal lässt es nicht zu. Er hält seine Leute vor dem Lager an und verbietet ihnen, den Feind noch einmal anzugreifen. Eine entscheidende Schlacht will er nicht durch Zufall beginnen, sondern nur nach einem Plan. Die Römer reiten zurück und fühlen sich als Sieger.",
+      "see": "A single rider before the rampart raises his arm; the green line stops as if at a wall; the red riders turn for home",
+      "facts": [
+        "hannibal-holds-his-men-back",
+        "gauls-by-the-trebia-raided"
+      ]
+    },
+    {
+      "id": "rat-freude",
+      "text": "Sempronius ist außer sich vor Freude. Scipio hat mit seinen Reitern gegen Hannibal verloren, und er hat mit seinen gewonnen. Nun will er so bald wie möglich die große Schlacht.",
+      "see": "Red riders come home through the gate, torches, raised arms",
+      "facts": [
+        "sempronius-wants-the-glory",
+        "scipio-advises-against-battle"
+      ]
+    },
+    {
+      "id": "rat-scipio",
+      "text": "Scipio rät ihm vom Krankenbett aus davon ab. Die Soldaten sind neu im Dienst, und ein Winter voller Übungen würde sie besser machen. Außerdem würden die Kelten Hannibal wohl bald verlassen, wenn er den ganzen Winter nichts erreicht. Und bis dahin wäre auch Scipios Wunde verheilt.",
+      "see": "A tent, a man on a bed, his hand points to the snow outside and the drill ground",
+      "facts": [
+        "scipio-advises-against-battle"
+      ]
+    },
+    {
+      "id": "rat-gruende",
+      "text": "Doch auch Sempronius hat gute Gründe. Er hat mehr Soldaten als Hannibal, und er verteidigt das eigene Land, also sieht es nach Schwäche aus, wenn er der Schlacht ausweicht. Beide Heere könnten auch kaum den ganzen Winter so weit im Norden zusammenbleiben. Und ein Sieg würde Hannibal seine neuen Verbündeten viel schneller nehmen als ein ruhiger Winter.",
+      "see": "The same map from the other side: the red block is the bigger one; one by one the Celtic lights would go out",
+      "facts": [
+        "goldsworthy-sempronius-reasonable",
+        "goldsworthy-trebia-odds"
+      ]
+    },
+    {
+      "id": "rat-ruhm",
+      "text": "Dazu kommt der Ehrgeiz. Bald treten in Rom neue Konsuln ihr Amt an, und dann ist seine Zeit vorbei. Wenn er aber vorher siegt, solange Scipio krank ist, gehört der Ruhm ihm allein.",
+      "see": "Sempronius alone before his tent, looks over the river at the green fires",
+      "facts": [
+        "sempronius-wants-the-glory"
+      ]
+    },
+    {
+      "id": "rat-zweifel",
+      "text": "Ob Scipio ihn wirklich gewarnt hat, ist unsicher. Polybius erzählt es so, aber er stand der Familie Scipio nahe. Vielleicht hat die Familie diese Geschichte nach der Schlacht selbst verbreitet.",
+      "see": "The picture of the sickbed turns pale, like a drawing on old paper",
+      "facts": [
+        "goldsworthy-scipio-advice-doubted",
+        "scipio-advises-against-battle"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "plan-eile",
+      "text": "Hannibal denkt über die Lage fast genauso wie Scipio, und gerade deshalb hat er es eilig. Noch sind die Kelten begeistert, noch sind die römischen Soldaten ungeübt, und noch kann Scipio nicht kämpfen. Und er weiß inzwischen, wie ungeduldig Sempronius ist.",
+      "see": "The green camp at night; Hannibal looks over the river at the torches of the victors",
+      "facts": [
+        "hannibal-wants-battle-at-the-trebia"
+      ]
+    },
+    {
+      "id": "plan-reiter",
+      "text": "Er will also dieselbe Schlacht wie Sempronius, nur soll sie dort stattfinden, wo er es bestimmt. Zu Fuß sind die Römer stärker, aber Hannibal hat mehr als doppelt so viele Reiter, und in einer offenen Ebene ist das ein Vorteil. Eine solche Ebene liegt auf seiner Seite des Flusses.",
+      "see": "The plain between the camps; on one side a thick red bar of foot, on the other two green wings of horse",
+      "facts": [
+        "hannibal-wants-battle-at-the-trebia",
+        "goldsworthy-trebia-odds",
+        "trebia-punic-numbers",
+        "livy-ticinus-lesson",
+        "goldsworthy-camp-near-rivergaro",
+        "mago-hidden-by-the-stream"
+      ]
+    },
+    {
+      "id": "plan-bach",
+      "text": "In dieser Ebene hat Hannibal einen Bach entdeckt. Seine Ufer sind hoch und so dicht mit Dornen und Gestrüpp bewachsen, dass sich dort sogar Reiter verstecken können. In Wäldern rechnen die Römer immer mit einem Hinterhalt, weil die Kelten sie dort so oft überfallen haben. Aber wo es keine Bäume gibt, fühlen sie sich sicher.",
+      "see": "The camera comes down to the flat white plain; what looked like a line of shadow is a deep cut full of thorns",
+      "facts": [
+        "mago-hidden-by-the-stream"
+      ]
+    },
+    {
+      "id": "plan-mago",
+      "text": "Am Abend lässt er seinen jungen Bruder Mago rufen, der den Krieg von klein auf gelernt hat. Für den Hinterhalt gibt er ihm die stärksten Männer des Heeres, zuerst hundert Reiter und hundert Mann zu Fuß. Jeder von ihnen holt sich dann die Tapfersten aus seiner Einheit dazu, und so werden es zweitausend.",
+      "see": "A round piece with a small group round it; from the camp fires more and more men come and join",
+      "facts": [
+        "mago-hidden-by-the-stream"
+      ]
+    },
+    {
+      "id": "plan-nacht",
+      "text": "In der Nacht führt man sie zu dem Bach, und dort verschwinden sie zwischen den Ufern. Es regnet, und die Trebia beginnt zu steigen.",
+      "see": "A dark line goes out over the plain, reaches the cut and is gone; rain",
+      "facts": [
+        "mago-hidden-by-the-stream",
+        "trebia-mid-winter"
+      ]
+    },
+    {
+      "id": "morgen-numider",
+      "text": "Es ist die Zeit um den kürzesten Tag des Jahres. Kaum wird es hell, reiten Hannibals Numider über den Fluss bis an das römische Lager und werfen ihre Speere auf die Wachen. Hannibal schickt sie so früh, damit die Römer herauskommen, bevor sie gegessen haben.",
+      "see": "First grey light, snow; quick riders before the red gate, spears fly",
+      "facts": [
+        "numidians-lure-the-romans-out",
+        "mago-hidden-by-the-stream"
+      ]
+    },
+    {
+      "id": "morgen-befehl",
+      "text": "Sempronius lässt sofort alle seine Reiter hinaus, dann sechstausend Speerwerfer und schließlich das ganze Heer. Fast niemand hat gegessen, und niemand hat sich gegen die Kälte geschützt. Trotzdem ziehen die Männer zuerst voller Eifer los.",
+      "see": "The gate pours out red: riders, then a swarm, then column after column into the falling snow",
+      "facts": [
+        "numidians-lure-the-romans-out",
+        "trebia-mid-winter"
+      ]
+    },
+    {
+      "id": "morgen-lockt",
+      "text": "Die Numider weichen aus, kehren plötzlich um, greifen an und weichen wieder aus. So kommt das römische Heer immer näher an den Fluss und schließlich hinüber. Der Regen der Nacht hat ihn anschwellen lassen, und das Wasser geht den Männern bis zur Brust.",
+      "see": "The swarm flies apart and closes again, each time nearer the river; behind it the red army wades in",
+      "facts": [
+        "numidians-lure-the-romans-out",
+        "trebia-mid-winter"
+      ]
+    },
+    {
+      "id": "morgen-kaelte",
+      "text": "Am anderen Ufer sind sie so steif gefroren, dass sie kaum noch ihre Waffen halten können. Und je länger der Tag dauert, desto schwächer werden sie vor Müdigkeit und Hunger.",
+      "see": "Men climb the bank, water runs off them and freezes; a sword slips from a hand",
+      "facts": [
+        "trebia-mid-winter",
+        "carthaginians-warm-and-fed"
+      ]
+    },
+    {
+      "id": "morgen-feuer",
+      "text": "In Hannibals Lager haben die Soldaten inzwischen in Ruhe gegessen. Vor den Zelten brennen Feuer, und dort reiben sie sich mit Öl ein, damit ihre Glieder beweglich bleiben. Erst als die Römer den Fluss hinter sich haben, führt Hannibal sein Heer hinaus.",
+      "see": "Fires before green tents, hands over the flames, oil; then a horn, and the lines form",
+      "facts": [
+        "carthaginians-warm-and-fed"
+      ]
+    },
+    {
+      "id": "morgen-tajo",
+      "text": "Am Tajo in Spanien hat Hannibal seine Feinde angegriffen, während sie noch im Wasser waren. Die Römer lässt er ungestört herüberkommen, und nun haben sie den Fluss im Rücken.",
+      "see": "For a moment the old river with elephants on the bank; then this one, and all the red blocks already across",
+      "facts": [
+        "polybius-battle-on-the-tagus",
+        "carthaginians-warm-and-fed",
+        "trebia-wings-break"
+      ]
+    },
+    {
+      "id": "linie-roemer",
+      "text": "Auf der Ebene stellen sich die Heere auf. Die Römer haben bei Polybius etwa sechsunddreißigtausend Mann zu Fuß und bei Livius noch etwas mehr. An den beiden Seiten stehen ihre Reiter, viertausend Mann.",
+      "see": "Red squares: a long deep bar, at each end a thin one",
+      "facts": [
+        "polybius-trebia-roman-numbers",
+        "livy-trebia-roman-numbers"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "linie-hannibal",
+      "text": "Hannibal hat zwanzigtausend Mann in einer langen Reihe und davor achttausend mit Speeren und Schleudern. Aber an den Seiten stehen mehr als zehntausend Reiter, und auch die Elefanten sind dort verteilt.",
+      "see": "Green squares: one thin line, but at both ends thick wings, and before them the elephants",
+      "facts": [
+        "trebia-punic-numbers",
+        "trebia-mid-winter"
+      ]
+    },
+    {
+      "id": "linie-vormarsch",
+      "text": "Sempronius lässt sein Heer langsam und in guter Ordnung vorrücken. Hannibal wartet wohl mit Absicht und lässt ihn kommen, denn je weiter die Römer gehen, desto näher kommen sie dem Bach. Sie ziehen an ihm vorbei, und keiner bemerkt etwas.",
+      "see": "The red line rolls over the plain; it passes the dark cut with the thorns; nothing moves there",
+      "facts": [
+        "trebia-mid-winter",
+        "goldsworthy-trebia-odds",
+        "livy-velites-turn-the-elephants"
+      ]
+    },
+    {
+      "id": "kampf-leichte",
+      "text": "Zuerst treffen die leichten Truppen aufeinander. Die römischen Speerwerfer sind seit Tagesanbruch auf den Beinen und haben die meisten Speere schon auf die Numider geworfen. Die übrigen sind von der Nässe unbrauchbar geworden, und so sind sie hier von Anfang an im Nachteil.",
+      "see": "Between the lines a cloud of small men; the red ones reach behind them and find nothing",
+      "facts": [
+        "trebia-wings-break",
+        "goldsworthy-trebia-odds"
+      ]
+    },
+    {
+      "id": "kampf-reiter",
+      "text": "Dann greifen Hannibals Reiter auf beiden Seiten zugleich an. Sie sind ausgeruht und weit in der Überzahl, und bei Livius scheuen die Pferde der Römer auch noch vor den Elefanten. Die römischen Reiter fliehen, und das Fußvolk steht an beiden Seiten ohne Schutz da.",
+      "see": "Both green wings leap forward at once; the thin red ends break off; the long bar stands bare",
+      "facts": [
+        "trebia-wings-break",
+        "livy-velites-turn-the-elephants"
+      ]
+    },
+    {
+      "id": "kampf-mitte",
+      "text": "Doch in der Mitte halten die Legionen stand, obwohl sie hungrig und durchgefroren sind. Bei Livius treiben Speerwerfer sogar die Elefanten zurück und stechen sie unter dem Schwanz, wo die Haut am weichsten ist. Lange ist nicht zu erkennen, wer hier gewinnt.",
+      "see": "In the middle red and green grind against each other and neither gives; an elephant turns",
+      "facts": [
+        "trebia-wings-break",
+        "livy-velites-turn-the-elephants",
+        "goldsworthy-trebia-odds"
+      ]
+    },
+    {
+      "id": "kampf-mago",
+      "text": "Da brechen hinter den Römern zweitausend Mann aus dem Gestrüpp hervor. Es ist Mago. Er hat gewartet, bis die römische Schlachtreihe an ihm vorbei war, und nun fällt er über die hintersten Reihen her. Unter den Römern brechen Verwirrung und Schrecken aus.",
+      "see": "From the dark cut in the plain riders and men shoot up, behind every red back",
+      "facts": [
+        "trebia-wings-break",
+        "mago-hidden-by-the-stream",
+        "livy-velites-turn-the-elephants"
+      ]
+    },
+    {
+      "id": "kampf-fluegel",
+      "text": "Jetzt brechen die römischen Flügel zusammen. Von vorn drängen die Elefanten, von den Seiten die leichten Truppen, und so laufen die Männer zurück zu dem Fluss, durch den sie am Morgen gekommen sind.",
+      "see": "Left and right the red bar crumbles and streams back towards the grey water",
+      "facts": [
+        "trebia-wings-break",
+        "trebia-mid-winter"
+      ]
+    },
+    {
+      "id": "kampf-durchbruch",
+      "text": "Nur die vordersten Reihen in der Mitte kämpfen sich weiter nach vorn. Sie schlagen sich mitten durch die Kelten und einen Teil der Afrikaner, und etwa zehntausend Mann kommen auf der anderen Seite heraus. Ihren Kameraden können sie nicht mehr helfen, denn der Fluss, der Regen und Hannibals Reiter versperren ihnen den Weg. Also schließen sie die Reihen und marschieren nach Placentia.",
+      "see": "A red wedge goes through the green line and out behind it; it stops, looks back, closes up and marches off in the rain",
+      "facts": [
+        "trebia-rout",
+        "trebia-wings-break",
+        "livy-velites-turn-the-elephants"
+      ]
+    },
+    {
+      "id": "kampf-ufer",
+      "text": "Von den anderen sterben die meisten am Ufer der Trebia, unter den Elefanten und den Reitern. Manche springen in den Fluss und werden von den Strudeln verschluckt, und manche zögern am Ufer, bis die Verfolger sie einholen.",
+      "see": "The river bank, dark with men; behind them horses and elephants, before them the water",
+      "facts": [
+        "trebia-rout",
+        "livy-velites-turn-the-elephants"
+      ]
+    },
+    {
+      "id": "nacht-sieg",
+      "text": "Hannibal hat gewonnen, und von seinen eigenen Leuten sind vor allem Kelten gefallen. Doch der Regen wird zu Schnee, und die Kälte tötet nach der Schlacht noch viele Männer, viele Pferde und fast alle Elefanten.",
+      "see": "Night over the plain; snow falls on the victors' tents, and the great shapes lie down one after another",
+      "facts": [
+        "trebia-rout",
+        "elephants-die-after-trebia"
+      ]
+    },
+    {
+      "id": "nacht-floesse",
+      "text": "In der folgenden Nacht setzen bei Livius die Römer, die noch im Lager sind, auf Flößen über die Trebia. Scipio führt sie leise nach Placentia. Die Karthager hören im Regen nichts, oder sie sind so müde, dass sie nur so tun.",
+      "see": "Rafts in the dark, no light; on the green rampart a guard pulls his cloak over his head",
+      "facts": [
+        "livy-romans-to-placentia-and-cremona",
+        "livy-velites-turn-the-elephants"
+      ]
+    },
+    {
+      "id": "rom-brief",
+      "text": "Sempronius schickt Boten nach Rom. Es habe eine Schlacht gegeben, lässt er melden, aber der Sturm habe ihm den Sieg genommen. Zuerst glaubt man ihm.",
+      "see": "A messenger on the road south; behind him the storm, before him a calm city",
+      "facts": [
+        "sempronius-blames-the-storm"
+      ]
+    },
+    {
+      "id": "rom-wahrheit",
+      "text": "Aber bald erfährt Rom, was wirklich geschehen ist. Das geschlagene Heer hat sich in die Städte zurückgezogen, seine Vorräte kommen vom Meer über den Po, und die Kelten sind alle zu Hannibal übergegangen. Bei Livius glauben die Menschen, dass er nun auch ihre Stadt angreifen wird.",
+      "see": "The map of the north turns green round two small red towns; in Rome people run to the walls",
+      "facts": [
+        "sempronius-blames-the-storm",
+        "livy-terror-at-rome-after-the-trebia"
+      ]
+    },
+    {
+      "id": "rom-ruestung",
+      "text": "Doch Rom gibt nicht auf. Es stellt neue Legionen auf, rüstet sechzig Kriegsschiffe aus und wählt zwei neue Konsuln, Gnaeus Servilius und Gaius Flaminius. Sie sollen auf zwei verschiedenen Wegen in den Krieg ziehen, und ihre Vorräte werden schon vorausgeschickt.",
+      "see": "New red blocks rise in the south; two arrows go north, one on each side of the mountains",
+      "facts": [
+        "sempronius-blames-the-storm",
+        "livy-terror-at-rome-after-the-trebia"
+      ]
+    },
+    {
+      "id": "winter-gefangene",
+      "text": "Hannibal verbringt den Winter bei den Kelten. Die gefangenen Römer lässt er bewachen, aber ihre Verbündeten aus Italien behandelt er freundlich. Er ruft sie zusammen und sagt ihnen, dass er nicht gegen sie kämpft, sondern für sie, gegen Rom. Dann schickt er sie ohne Lösegeld nach Hause.",
+      "see": "Two groups in the snow; one behind a fence, the other round a fire; then the second walks home in all directions",
+      "facts": [
+        "allies-freed-in-winter-quarters"
+      ]
+    },
+    {
+      "id": "winter-verbuendete",
+      "text": "Damit will er die Verbündeten von Rom abbringen. An der Trebia waren sie mehr als die Hälfte der römischen Fußsoldaten, und wenn sie sich von Rom abwenden, fehlen Rom wohl bald die Männer für seine Heere.",
+      "see": "The red squares of the battle again; more than half of them turn a lighter red",
+      "facts": [
+        "allies-freed-in-winter-quarters",
+        "polybius-trebia-roman-numbers"
+      ]
+    },
+    {
+      "id": "winter-peruecken",
+      "text": "Den Kelten, bei denen er lebt, traut Hannibal allerdings selbst nicht. Er fürchtet, dass sie ihn umbringen wollen, und lässt sich Perücken machen, für junge Männer und für alte, dazu die passenden Kleider. So verkleidet er sich immer wieder neu, und selbst Vertraute erkennen ihn kaum noch.",
+      "see": "A row of heads of hair, dark, grey, white; the same man under each of them walks through the camp",
+      "facts": [
+        "hannibal-disguises"
+      ]
+    },
+    {
+      "id": "winter-unruhe",
+      "text": "Die Kelten haben einen Grund, unzufrieden zu sein, denn der Krieg bleibt in ihrem eigenen Land. Sie wollen endlich in das Land des Feindes, und sie hoffen dort auf Beute. Hannibal muss sie bald dorthin führen.",
+      "see": "Celtic lights flicker round the camp; many hands point south",
+      "facts": [
+        "hannibal-disguises"
+      ]
+    },
+    {
+      "id": "ende-elefanten",
+      "text": "Von den siebenunddreißig Elefanten, mit denen Hannibal an der Rhone stand, lebt jetzt nur noch ein einziger. Bei Polybius sind die anderen nach der Schlacht erfroren, während Livius sieben von ihnen erst in einem Sturm auf dem Apennin sterben lässt.",
+      "see": "Thirty-seven outlines in a row; one after another goes out, until one stands alone",
+      "facts": [
+        "elephants-thirty-seven",
+        "elephants-die-after-trebia",
+        "livy-elephants-after-the-trebia",
+        "hannibal-loses-an-eye"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "ende-wege",
+      "text": "Als es Frühling wird, erkundigt sich Hannibal nach den Wegen nach Etrurien. Die meisten sind lang, und die Römer kennen sie gut. Aber es gibt einen kurzen Weg, auf dem Flaminius ihn nicht erwartet.",
+      "see": "The mountains from above; several broad ways glow red at their end, one thin line has no guard",
+      "facts": [
+        "hannibal-takes-the-marsh-road",
+        "hannibal-disguises"
+      ]
+    },
+    {
+      "id": "ende-sumpf",
+      "text": "Als die Soldaten hören, wohin dieser Weg führt, bekommen sie Angst, denn er geht mitten durch die Sümpfe. Aber Hannibal hat sich schon entschieden.",
+      "see": "Water and reeds to the horizon; the head of the column stops at the edge",
+      "facts": [
+        "hannibal-disguises",
+        "hannibal-takes-the-marsh-road"
+      ]
+    }
+  ]
+}

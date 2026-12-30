@@ -1,20 +1,19 @@
 {
   "episode": "trasimenischer-see",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-30",
   "language": "de",
-  "covers": "Die ganze Folge 7 in zehn Szenen. Entstanden zusammen mit dem ersten Skriptentwurf (trasimenischer-see-a), weil der Owner am 29. Dezember gebeten hat, die Folgen der Reihe nach zu schreiben und sie danach gemeinsam zu verfeinern.",
+  "covers": "Die ganze Folge 7 in elf Szenen, neu gebaut nach den zehn Regeln des Erzählers. Entstanden zusammen mit dem Skript trasimenischer-see-b.",
   "archetype": "fog",
   "why": "Die Männer unten im Tal sehen nichts, und die Karte sieht alles. Und schon vorher sieht nur einer klar: Hannibal kennt die schwache Stelle in Flaminius, und alles Weitere folgt daraus.",
   "stakes": "Das Heer des Konsuls Flaminius, und damit der Weg durch Etrurien auf Rom zu.",
   "viewer_knows": [
     {
-      "what": "Ein römisches Heer steckt im Nebel in einer Falle. Wir wissen es, bevor wir wissen, wie es hineingeraten ist.",
+      "what": "Sechstausend Römer stehen über dem Nebel und hören eine Schlacht. Wie sie ausgeht, sehen wir erst mit ihnen.",
       "facts": [
-        "livy-earthquake-unfelt",
-        "trasimene-ambush"
+        "livy-six-thousand-surrender"
       ],
-      "until": "der-morgen"
+      "until": "die-sonne"
     },
     {
       "what": "Die Hügel sind besetzt, und am Eingang warten Reiter. Flaminius weiß es nicht.",
@@ -36,80 +35,90 @@
   ],
   "blocks": [
     {
-      "id": "der-nebel",
-      "place": "Zwischen dem See und den Bergen",
+      "id": "die-anhoehe",
+      "place": "Auf einer Anhöhe am Trasimenischen See",
       "chain": [
         {
           "link": "start",
-          "what": "Du hörst die Schlacht, aber du siehst sie nicht",
+          "what": "Sechstausend Römer hören im Nebel eine Schlacht, die sie nicht sehen",
           "facts": [
-            "livy-earthquake-unfelt"
+            "livy-six-thousand-surrender",
+            "polybius-six-thousand-surrender",
+            "trasimene-ambush"
           ]
         },
         {
           "link": "but",
-          "what": "Der Feind ist vor dir und hinter dir",
+          "what": "Der Nebel löst sich auf",
           "facts": [
-            "livy-earthquake-unfelt"
+            "livy-six-thousand-surrender",
+            "polybius-six-thousand-surrender"
           ]
         }
       ],
       "hook": {
-        "what": "Wie lockt man ein ganzes Heer in eine Falle?",
+        "what": "Was sie sehen, bleibt offen",
         "facts": [
-          "trasimene-ambush"
+          "livy-six-thousand-surrender",
+          "polybius-six-thousand-surrender"
         ]
       }
     },
     {
-      "id": "der-sumpf",
+      "id": "die-suempfe",
       "place": "In den Sümpfen am Arno",
       "chain": [
         {
           "link": "start",
-          "what": "Hannibal nimmt den kurzen Weg durch den Sumpf",
+          "what": "Hannibal nimmt den Weg, auf dem ihn keiner erwartet",
           "facts": [
-            "hannibal-takes-the-marsh-road"
+            "hannibal-takes-the-marsh-road",
+            "goldsworthy-porretta-pass",
+            "livy-hannibal-provokes-flaminius"
           ]
         },
         {
           "link": "but",
-          "what": "Es gibt keinen trockenen Fleck zum Schlafen, vier Tage lang",
+          "what": "Die Kelten versinken, und das Heer findet keinen Schlaf",
           "facts": [
+            "marsh-marching-order",
             "marsh-four-days-three-nights"
           ]
         },
         {
           "link": "therefore",
-          "what": "Hannibals Augen werden nicht behandelt",
+          "what": "Hannibal verliert ein Auge und kommt an",
           "facts": [
             "hannibal-loses-an-eye"
           ]
         }
       ],
       "hook": {
-        "what": "Er hat ein Auge verloren",
+        "what": "Flaminius ist nicht mehr weit",
         "facts": [
+          "marsh-four-days-three-nights",
           "hannibal-loses-an-eye"
         ]
       }
     },
     {
       "id": "der-konsul-ohne-segen",
-      "place": "In Rom",
+      "place": "Arretium, Ariminum und Rom",
       "chain": [
         {
           "link": "meanwhile",
-          "what": "Rom ist wütend auf seinen neuen Konsul",
+          "what": "Zwei römische Heere stehen getrennt",
           "facts": [
-            "livy-flaminius-without-auspices"
+            "allies-freed-in-winter-quarters",
+            "livy-hannibal-provokes-flaminius",
+            "goldsworthy-council-warning-doubted"
           ]
         },
         {
-          "link": "therefore",
-          "what": "Jedes schlimme Zeichen zählt doppelt",
+          "link": "but",
+          "what": "Rom ist wütend auf Flaminius, und die Vorzeichen sind schlimm",
           "facts": [
-            "livy-prodigies-217"
+            "livy-flaminius-without-auspices"
           ]
         }
       ],
@@ -122,53 +131,66 @@
     },
     {
       "id": "die-schwache-stelle",
-      "place": "Am Rand der Sümpfe",
+      "place": "Neben den Sümpfen",
       "chain": [
         {
           "link": "start",
-          "what": "Hannibal fragt, was für ein Mensch Flaminius ist",
+          "what": "Hannibal fragt nach dem Land und nach dem Konsul",
+          "facts": [
+            "livy-hannibal-provokes-flaminius",
+            "polybius-hannibal-studies-flaminius"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er findet die schwache Stelle in seinem Charakter",
           "facts": [
             "polybius-hannibal-studies-flaminius"
           ]
         },
         {
           "link": "therefore",
-          "what": "Er sucht die schwache Stelle in seiner Seele",
+          "what": "Er will vorbeiziehen, damit Flaminius ihm nachläuft",
           "facts": [
-            "polybius-hannibal-studies-flaminius"
+            "polybius-hannibal-studies-flaminius",
+            "livy-hannibal-provokes-flaminius"
           ]
         }
       ],
       "hook": {
-        "what": "Er soll zu dir kommen. Was tust du?",
+        "what": "Er soll nicht auf Servilius warten",
         "facts": [
-          "polybius-hannibal-studies-flaminius"
+          "polybius-hannibal-studies-flaminius",
+          "livy-hannibal-provokes-flaminius"
         ]
       }
     },
     {
       "id": "der-rauch",
-      "place": "Vor Arretium",
+      "place": "Etrurien und Arretium",
       "chain": [
         {
-          "link": "start",
-          "what": "Hannibal zieht am Konsul vorbei und brennt das Land nieder",
+          "link": "therefore",
+          "what": "Das Land brennt vor den Augen des Konsuls",
           "facts": [
-            "livy-hannibal-provokes-flaminius"
+            "livy-hannibal-provokes-flaminius",
+            "livy-council-advises-waiting",
+            "trasimene-ambush"
           ]
         },
         {
           "link": "but",
-          "what": "Der Rat will warten",
+          "what": "Man rät ihm zu warten",
           "facts": [
-            "livy-council-advises-waiting"
+            "livy-council-advises-waiting",
+            "goldsworthy-council-warning-doubted",
+            "trasimene-ambush"
           ]
         },
         {
           "link": "therefore",
-          "what": "Flaminius bricht im Zorn auf",
+          "what": "Er bricht auf, trotz der Zeichen",
           "facts": [
-            "livy-council-advises-waiting",
             "livy-flaminius-omens"
           ]
         }
@@ -178,11 +200,12 @@
           "livy-council-advises-waiting",
           "goldsworthy-council-warning-doubted"
         ],
-        "how": "Erst Polybius und Livius mit dem Rat, dann Goldsworthy mit Namen, der die Warnung für später erzählt hält."
+        "how": "Erst Polybius und Livius mit dem Rat, dann der Zweifel ohne Namen."
       },
       "hook": {
-        "what": "Hinter dem Heer läuft eine Menge mit Ketten her",
+        "what": "Hinter dem Heer gehen Leute mit Ketten",
         "facts": [
+          "livy-flaminius-omens",
           "polybius-chains-for-the-prisoners"
         ]
       }
@@ -193,24 +216,26 @@
       "chain": [
         {
           "link": "start",
-          "what": "Hannibal findet die Enge zwischen Berg und Wasser",
+          "what": "Zwischen Berg und Wasser bleibt nur ein schmaler Durchgang",
           "facts": [
-            "livy-trasimene-defile"
+            "livy-trasimene-defile",
+            "polybius-trasimene-dispositions"
           ]
         },
         {
           "link": "therefore",
-          "what": "In der Nacht legt er das Heer hinter die Hügel",
+          "what": "Hannibal versteckt in der Nacht sein ganzes Heer",
           "facts": [
             "livy-trasimene-dispositions",
             "polybius-trasimene-dispositions"
           ]
         },
         {
-          "link": "but",
-          "what": "Flaminius schickt keine Kundschafter",
+          "link": "meanwhile",
+          "what": "Flaminius kommt an und schickt keine Kundschafter",
           "facts": [
-            "flaminius-enters-at-dawn"
+            "flaminius-enters-at-dawn",
+            "goldsworthy-trasimene-site-unknown"
           ]
         }
       ],
@@ -219,22 +244,23 @@
           "livy-trasimene-dispositions",
           "polybius-trasimene-dispositions"
         ],
-        "how": "Erzählt wird, worin sich beide einig sind. Nach der Schlacht sagt das Skript, dass sie die Truppen verschieden verteilen und dass heute niemand die genaue Stelle kennt."
+        "how": "Erzählt wird, worin sich beide einig sind."
       },
       "hook": {
-        "what": "Kundschafter schickt er keine voraus",
+        "what": "Am nächsten Tag will er Hannibal einholen",
         "facts": [
-          "flaminius-enters-at-dawn"
+          "flaminius-enters-at-dawn",
+          "goldsworthy-trasimene-site-unknown"
         ]
       }
     },
     {
       "id": "der-morgen",
-      "place": "Am Ufer, vor Sonnenaufgang",
+      "place": "Am Ufer, im Nebel",
       "chain": [
         {
           "link": "start",
-          "what": "Die Römer marschieren in den Nebel hinein",
+          "what": "Das römische Heer marschiert in den Nebel hinein",
           "facts": [
             "flaminius-enters-at-dawn",
             "livy-mist-thicker-on-plain"
@@ -242,8 +268,9 @@
         },
         {
           "link": "but",
-          "what": "Hannibal wartet noch",
+          "what": "Hannibal wartet, bis der größte Teil in der Falle ist",
           "facts": [
+            "flaminius-enters-at-dawn",
             "trasimene-ambush"
           ]
         }
@@ -251,65 +278,61 @@
       "hook": {
         "what": "Er gibt das Zeichen",
         "facts": [
+          "flaminius-enters-at-dawn",
           "trasimene-ambush"
         ]
       }
     },
     {
       "id": "der-kampf",
-      "place": "In der Ebene, im Nebel",
+      "place": "Auf der Ebene am See",
       "chain": [
         {
-          "link": "start",
-          "what": "Von allen Hügeln kommen sie herunter",
+          "link": "therefore",
+          "what": "Von allen Seiten zugleich kommen die Feinde",
           "facts": [
-            "livy-mist-thicker-on-plain"
+            "livy-mist-thicker-on-plain",
+            "trasimene-ambush"
           ]
         },
         {
           "link": "therefore",
-          "what": "Jeder kämpft, wo er steht",
+          "what": "Keiner findet mehr seine Einheit",
           "facts": [
-            "livy-earthquake-unfelt"
+            "livy-earthquake-unfelt",
+            "trasimene-ambush"
           ]
         },
         {
           "link": "but",
-          "what": "Ein Insubrer erkennt den Konsul",
+          "what": "Um den Konsul wird am härtesten gekämpft, bis Ducarius ihn erkennt",
           "facts": [
             "livy-ducarius-kills-flaminius"
           ]
-        },
-        {
-          "link": "therefore",
-          "what": "Das Heer flieht in den See",
-          "facts": [
-            "livy-ducarius-kills-flaminius",
-            "trasimene-lake-drownings"
-          ]
         }
       ],
-      "hook": {
-        "what": "Es hilft ihnen nichts",
+      "disputed": {
         "facts": [
+          "trasimene-ambush",
+          "livy-ducarius-kills-flaminius"
+        ],
+        "how": "Polybius: verzweifelt. Livius: unerschrocken. Beide mit Namen."
+      },
+      "hook": {
+        "what": "Viele enden im See",
+        "facts": [
+          "livy-ducarius-kills-flaminius",
           "trasimene-lake-drownings"
         ]
       }
     },
     {
       "id": "die-sonne",
-      "place": "Auf einer Anhöhe über dem Nebel",
+      "place": "Wieder auf der Anhöhe",
       "chain": [
         {
-          "link": "meanwhile",
-          "what": "Sechstausend sind durchgebrochen und hören nur",
-          "facts": [
-            "livy-six-thousand-surrender"
-          ]
-        },
-        {
-          "link": "but",
-          "what": "Der Nebel hebt sich",
+          "link": "start",
+          "what": "Der Nebel geht, und das Heer gibt es nicht mehr",
           "facts": [
             "livy-six-thousand-surrender",
             "polybius-six-thousand-surrender"
@@ -317,59 +340,109 @@
         },
         {
           "link": "therefore",
-          "what": "Sie ergeben sich auf Maharbals Wort",
+          "what": "Maharbal umstellt sie und verspricht ihnen das Leben",
           "facts": [
-            "polybius-six-thousand-surrender"
+            "polybius-six-thousand-surrender",
+            "livy-six-thousand-surrender",
+            "livy-hannibal-leaves-maharbal"
           ]
         },
         {
           "link": "but",
-          "what": "Hannibal hält es nicht",
+          "what": "Hannibal lässt das Versprechen nicht gelten",
           "facts": [
             "polybius-six-thousand-surrender",
-            "livy-six-thousand-surrender"
+            "livy-six-thousand-surrender",
+            "polybius-chains-for-the-prisoners"
           ]
         }
       ],
       "disputed": {
         "facts": [
           "livy-six-thousand-surrender",
-          "polybius-six-thousand-surrender",
-          "livy-trasimene-losses",
-          "trasimene-hannibal-losses"
+          "polybius-six-thousand-surrender"
         ],
-        "how": "Die Ketten werden mit Livius' Namen erzählt. Bei Hannibals Verlusten stehen beide Zahlen mit Namen."
+        "how": "Die Rede bei Polybius, die Ketten bei Livius, beide mit Namen."
       },
       "hook": {
-        "what": "Flaminius finden sie nicht",
+        "what": "Ketten waren schon da",
         "facts": [
-          "italian-captives-freed"
+          "polybius-six-thousand-surrender",
+          "livy-six-thousand-surrender"
         ]
       }
     },
     {
-      "id": "der-satz",
-      "place": "Auf dem Forum in Rom",
+      "id": "nach-der-schlacht",
+      "place": "Am See",
+      "chain": [
+        {
+          "link": "therefore",
+          "what": "Fünfzehntausend Römer sind tot",
+          "facts": [
+            "livy-trasimene-losses",
+            "trasimene-hannibal-losses",
+            "polybius-six-thousand-surrender"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Verbündeten gehen frei nach Hause",
+          "facts": [
+            "italian-captives-freed",
+            "allies-freed-in-winter-quarters"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "livy-trasimene-losses",
+          "trasimene-hannibal-losses"
+        ],
+        "how": "Bei Hannibals Verlusten stehen beide Zahlen mit Namen."
+      },
+      "hook": {
+        "what": "Den Konsul findet niemand",
+        "facts": [
+          "italian-captives-freed",
+          "allies-freed-in-winter-quarters"
+        ]
+      }
+    },
+    {
+      "id": "rom-erfaehrt-es",
+      "place": "Rom",
       "chain": [
         {
           "link": "start",
-          "what": "Rom hört Gerüchte",
+          "what": "Eine Nachricht treibt die Menschen auf das Forum",
           "facts": [
             "livy-women-at-the-gates"
           ]
         },
         {
           "link": "therefore",
-          "what": "Der Prätor muss die Wahrheit sagen",
+          "what": "Der Prätor sagt einen einzigen Satz",
           "facts": [
-            "praetor-great-battle"
+            "praetor-great-battle",
+            "livy-women-at-the-gates",
+            "sempronius-blames-the-storm"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Drei Tage später kommt die nächste Niederlage",
+          "facts": [
+            "centenius-cavalry-taken",
+            "centenius-news-three-days"
           ]
         }
       ],
       "hook": {
-        "what": "Cliffhanger: Wir sind in einer großen Schlacht besiegt worden",
+        "what": "Kaum etwas scheint Hannibal noch aufzuhalten",
         "facts": [
-          "praetor-great-battle"
+          "goldsworthy-trasimene-rare-feat",
+          "trasimene-hannibal-losses"
         ]
       }
     }
