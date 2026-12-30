@@ -10,7 +10,7 @@ Orange is you. Everything else runs without you.
 
 ```mermaid
 flowchart TD
-  subgraph night["Every night, all off since 20 Dec"]
+  subgraph night["Every night, on"]
     read["Read, 03:31<br/>books become facts"] --> propose["Propose, 05:07<br/>new facts reach the outlines"]
     read --> verify["Verify, 05:41<br/>a second agent judges the facts"]
   end
@@ -90,7 +90,7 @@ Picking one of several offers is a choice: a music take, a title, a thumbnail, a
 | 5 | Script | Screenwriter ([role](design/roles/script.md)) | `content/scripts/` | `fact-checker` agent, into `content/reviews/`; the drama check ([draft](design/roles/drama-check.md)) | — |
 | 6 | Storyboard | Scene designer, asking the map designer | `content/briefs/` | Code: every element names its facts | **2 Storyboard** |
 | 7 | Scene, voice, sound, music | Scene designer; Export | `content/scenes/`, `content/voice/`, `content/music/`, `content/takes/` | Code: ground, pace, loudness | — |
-| 8 | Draft film | Export | `renders/` (not in git) | A first-time viewer; `film-review` | **3 Film** |
+| 8 | Draft film | Export | `renders/` (not in git) | A first-time viewer | **3 Film** |
 | 9 | Release check | The owner | `content/checks/`; the episode goes to `locked` | — | **4 Release** |
 | 10 | Final render, packaging, upload | Export; the owner | The upload file, the sources page; the episode goes to `published` | Code: identical renders | With 4 |
 

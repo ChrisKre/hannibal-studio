@@ -17,7 +17,7 @@ The [block style](../../docs/style.md#the-block-style), shared with Hannibal. Dr
 
 - Sizes, and how many men a block or a small man stands for: [campaign map](../../docs/features/campaign-map/README.md#size). Close up: [encounters](../../docs/features/encounters/README.md).
 - The stages `gaul` and `gaul-east`, and what is not on them: [the maps](knowledge/map.md).
-- Large natural lakes are water, unlike on Hannibal's maps. The battlefield near Bibracte is always called presumed.
+- Which lakes are water: [decisions](../../docs/decisions.md#ground-and-rivers). The battlefield near Bibracte is always called presumed.
 
 ## Files
 

@@ -14,7 +14,7 @@ flowchart LR
 
 | | |
 |---|---|
-| **State** | Built and in use: 492 facts, 489 of them verified, none signed by you yet ([evidence](evidence/README.md)). The nightly runs that read and verify are off since 20 December |
+| **State** | Built and in use; `npm run status` counts the facts. None is signed by you yet ([evidence](evidence/README.md)). Two nightly runs read and verify |
 | **Still open** | [proposal.md](proposal.md): the canon of sources, three books waiting for their gate, how often the verifier errs |
 | **Decided in** | [decisions](../../decisions.md#truth) and [the library](../../decisions.md#the-library) |
 

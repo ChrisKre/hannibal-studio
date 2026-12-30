@@ -2,7 +2,7 @@
 
 The only page that says what is built, what comes next and what is undecided. [vision.md](vision.md) says what the project is for, and [decisions.md](decisions.md) what was settled and why. The old plan is in [history/plan.md](history/plan.md): it describes what was built once, not what exists.
 
-**Current step:** 2, the whole Alps video, on its pilot: the Rhône half of episode 4. The story of the whole episode is approved (beat sheet version 2, 26 Dec). The script of the Rhône half, `rhone-uebergang-d`, tells it in nine long scenes, in the voice of the [narrator](storytelling.md#the-narrator), and is fact-checked; the owner called it "good" on 30 Dec. The [block style](style.md) is decided and **built for the Rhône scenes**: editor, stills and films draw it ([renderer](features/renderer/README.md)); its finish, "ink plus depth", waits for the owner's review (pull request 496). Its two scenes (`rhone-am-fluss`, `rhone-feldzug`), voice and music play this script ([#375](https://github.com/ChrisKre/hannibal-studio/issues/375)); the owner called the preview of the version before, `rhone-uebergang-c`, "good" on 30 Dec and has not seen these scenes to the new words yet. The older scripts, scenes and the storyboard are deleted. The Alps half has a first script, `alpenuebergang-a`, fact-checked (104 sentences); the owner has not read it yet, and no scene exists for it. First come tempo, glitches and basic fights ([#503](https://github.com/ChrisKre/hannibal-studio/issues/503)): no further animation is built before the owner has answered the tempo clip.
+**Current step:** 2, the whole Alps video, on its pilot: the Rhône half of episode 4. Its script, `rhone-uebergang-d`, is good (owner, 30 Dec) and its two scenes play it ([#375](https://github.com/ChrisKre/hannibal-studio/issues/375)). Tempo and basic fights come first ([#503](https://github.com/ChrisKre/hannibal-studio/issues/503)); then comes the first finished film ([#336](https://github.com/ChrisKre/hannibal-studio/issues/336)). The script of the Alps half, `alpenuebergang-a`, exists, without scenes. Caesar and the map explainers have [start pages](../AGENTS.md) of their own.
 
 Milestones are videos; each holds the stories its film needs ([milestones](https://github.com/ChrisKre/hannibal-studio/milestones)). Lanes are labels and none is switched on or off ([lanes](lanes.md), owner, 27 Dec). Work stops at each **gate** until the owner approves; other work goes on.
 
@@ -19,19 +19,16 @@ Nobody waits for a gate before their own work: they build against the formats wi
 
 ## Built
 
-As of 27 Dec 2026, checked against the code. `npm run status` prints today's counts, and [commands.md](commands.md) lists every command.
+What exists, without counts: `npm run status` prints today's, and [commands.md](commands.md) lists every command.
 
-- **Harness:** the evidence check, the guards and hooks, the size rule and self-merging small pull requests, GitHub Actions on every pull request; more than 300 tests.
-- **Library:** fourteen free documents (Polybius, Livy, Appian and Strabo, in translation and in Greek or Latin); six books of the owner registered in the private library, two of them approved for reading. Page text, text recognition, chapters, figures kept apart.
-- **Facts:** 492 facts, 489 verified, 1 partly supported (`ebro-mouth-sea-battle`), 2 waiting for the verifier; **none signed by the owner**; 144 events; 125 people, peoples and places. A query index (`find`, `timeline`, `uses`), the reading queue and log.
-- **Series:** 30 episodes, 29 at `outline` and episode 4 at `draft`; a series plan for episodes 1 to 7; nightly proposals; one approved beat sheet (episode 4, both halves).
-- **Scripts:** the half minute `alpen-30s-a` (approved, kept with its review; its scene in the old look and the unused drafts B and C were removed on 26 Dec), the Rhône half `rhone-uebergang` (118 sentences supported; the scenes, voice and music hang on it) and its rewrite in the storyteller voice, `rhone-uebergang-b` (186 supported).
-- **Map:** four stages (`alps`, `rhone`, `rhone-crossing`, `campaign`) drawn in the block style on measured heights; on the campaign map the realms of 218 BC with borders of small blocks, eight city models, a spotlight ([what is built, what is not](features/renderer/README.md)). The painted and the fresco look are deleted.
-- **Scenes:** four scene files for the Rhône half, all drafts, all drawn in blocks: units of foot, horse, legion and Gauls, the marching column, Hannibal's and the elder Scipio's portraits; intentions compiled to motion, fights, light, sound cues; checks for ground, pace and one colour per empire. A storyboard at version 10, not approved, with stills in the old look. An element catalogue of 25 elements, **none released by the owner**.
-- **Studio app:** the read-only preview with the evidence lens; the scene editor (inspector, timeline, dragging, keys, sessions with undo, discard and keep); the agent's tools on the command line and over MCP (`src/studio/mcp.ts`); takes and corrections; the private Episode pages.
-- **Film:** `npm run film` renders a script in 4K with parallel workers; intro, title, chapter cards and end screen. The studio's German voice (Thorsten, a provisional pick), 30 catalogued sounds and tracks, music per part, a measured mix. Titles, thumbnails and a public sources page per episode.
-- **Not built:** of the block style: Numidians, light troops, slingers and baggage as units, round pieces for single persons, walls and siege pieces, a camp close up, glowing fire and smoke, roads, towns, villages and trails on the campaign map ([#303](https://github.com/ChrisKre/hannibal-studio/issues/303), [#417](https://github.com/ChrisKre/hannibal-studio/issues/417), [#418](https://github.com/ChrisKre/hannibal-studio/issues/418), [#223](https://github.com/ChrisKre/hannibal-studio/issues/223), [#463](https://github.com/ChrisKre/hannibal-studio/issues/463)); the release command ([#327](https://github.com/ChrisKre/hannibal-studio/issues/327)); a finished film from end to end ([#336](https://github.com/ChrisKre/hannibal-studio/issues/336)), so far one minute of the Rhône half exists in 4K with sound, in the old look; scenes timed by the voice; test content ([#19](https://github.com/ChrisKre/hannibal-studio/issues/19)); the sample command ([#37](https://github.com/ChrisKre/hannibal-studio/issues/37)); the drama check ([#283](https://github.com/ChrisKre/hannibal-studio/issues/283)).
-- **Routines** ([routines](routines.md)): Showrunner and Dramaturg are on, Saturdays, first runs on 26 Dec. Read, Verify, Propose and Product owner have been off since 20 Dec.
+- **Harness:** the evidence check, the guards and hooks, the size rule, small pull requests that merge themselves, GitHub Actions on every pull request.
+- **Library and facts:** free texts in translation and in Greek or Latin, the owner's books in the private library, facts with verdicts, events, a query index, the reading queue. No fact is signed by the owner yet.
+- **Series:** for Hannibal a series plan, a beat sheet and a script for each of the 30 episodes; only the story of episode 4 has a recorded yes. All are drafts.
+- **Map, scenes, look:** the stages `alps`, `rhone`, `rhone-crossing` and `campaign`, and two scenes for the Rhône half, in the block style ([what is built, what is not](features/renderer/README.md)). No element is released by the owner.
+- **Studio app:** the preview with the evidence lens, the scene editor, the agent's tools, takes and corrections, the private Episode pages.
+- **Film:** `npm run film` with intro, title, chapter cards and end screen; the studio's German voice, sounds, music, a measured mix; titles, thumbnails and a sources page.
+- **Not built:** the release command ([#327](https://github.com/ChrisKre/hannibal-studio/issues/327)); a finished film from end to end ([#336](https://github.com/ChrisKre/hannibal-studio/issues/336)); test content ([#19](https://github.com/ChrisKre/hannibal-studio/issues/19)); what blocks cannot draw yet ([renderer](features/renderer/README.md#known-weak-points)).
+- **Routines:** which run and which do not stands in the [workflow](workflow.md#the-routines).
 
 ## Steps
 
@@ -90,5 +87,5 @@ The staff and command styles. Calculated terrain and erosion. E-book files (`.ep
 |---|---|---|
 | `poebene` #2 is only partly supported ("bei Livius erst am nächsten Morgen"): reword, or keep as a warning | Kept as a warning | Only if the half minute is ever published, which nothing plans |
 | Length of the half minute: 39.1 s at 130 words a minute (plan: about 30 s) | Accepted for step 1 | Only if the half minute is ever published, which nothing plans |
-| When Read, Verify, Propose and Product owner start again | They stay off (26 Dec) | The owner says |
+| When the Product owner run starts again | It stays off | The owner says |
 | Signed commits for `content/checks/` | Terminal-only `sign` | Before publishing |

@@ -70,22 +70,22 @@ A change is done when `npm run check` and `npm test` pass. A step is done when i
 
 ## Read before
 
-The start page of the series comes first and says which of these pages do not apply.
+Your series' start page comes first and says which of these pages do not apply. **Read the sections named, not the whole page,** and the rest only when the task needs it. Every line in [decisions](docs/decisions.md) binds whoever works on its subject.
 
 | Task | Read |
 |---|---|
-| Anything | The start page of your series; [vision](docs/vision.md), [decisions](docs/decisions.md) (binding), [workflow](docs/workflow.md), [lanes](docs/lanes.md) |
+| Anything | Decisions: [the channel](docs/decisions.md#the-channel), [truth](docs/decisions.md#truth), [working together](docs/decisions.md#working-together). Before your first pull request: [how work arrives](docs/lanes.md#workflow) |
 | Research, facts, sources | The `research` skill; [evidence](docs/evidence.md) (binding), [facts and library](docs/features/facts-and-library/README.md) |
-| Scripts, beat sheets | The blueprint your start page names, and [storytelling](docs/storytelling.md) (binding); the beat sheet, approved by the owner before a script is written: [dramaturg](docs/design/roles/dramaturg.md), [screenwriter](docs/design/roles/script.md) |
+| Beat sheets, scripts | The blueprint your start page names, and [storytelling](docs/storytelling.md) (binding); [evidence](docs/evidence.md); decisions: [from a book to a film](docs/decisions.md#from-a-book-to-a-film). Then the page of your own role, with the format it links: [dramaturg](docs/design/roles/dramaturg.md) for a beat sheet, [screenwriter](docs/design/roles/script.md) for a script, which waits for the owner's yes to its beat sheet |
 | Episodes, statuses, the visual brief | [workflow](docs/workflow.md); [content formats](docs/features/series-story/formats.md#episodes-contentepisodesidjson); storyboards: [storyboard and elements](docs/features/storyboard-and-elements/README.md) |
-| Any picture, map, troops, mock-up | The look your start page names. For the block style: [style guide](docs/style.md), drawn with the kit in [scratch/blocks](scratch/blocks/README.md); never start your own |
+| Any picture, map, troops, mock-up | The look your start page names; decisions: [the look](docs/decisions.md#the-look). For the block style: [style guide](docs/style.md), drawn with the kit in [scratch/blocks](scratch/blocks/README.md); never start your own |
 | How the code draws blocks, and what it cannot yet | [renderer](docs/features/renderer/README.md), [effects](docs/features/effects/README.md) |
-| Fights, how units move, meet, look in battle and stand on walls | [encounters](docs/features/encounters/README.md), exactly in its [formats](docs/features/encounters/formats.md) |
-| The campaign map, sieges, adventure scenes | [campaign map](docs/features/campaign-map/README.md), [sieges](docs/features/sieges/README.md), [adventure scenes](docs/features/adventure-scenes/README.md) |
-| Map, terrain, rivers | [map and terrain](docs/features/map-and-terrain/README.md); `data/map/*.json`, `data/provenance.json` |
+| Fights, how units move, meet, look in battle and stand on walls | Decisions: [battles](docs/decisions.md#battles); [encounters](docs/features/encounters/README.md), exactly in its [formats](docs/features/encounters/formats.md) |
+| The campaign map, sieges, adventure scenes | Decisions: [the campaign map](docs/decisions.md#the-campaign-map); [campaign map](docs/features/campaign-map/README.md), [sieges](docs/features/sieges/README.md), [adventure scenes](docs/features/adventure-scenes/README.md) |
+| Map, terrain, rivers | Decisions: [ground and rivers](docs/decisions.md#ground-and-rivers); [map and terrain](docs/features/map-and-terrain/README.md); `data/map/*.json`, `data/provenance.json` |
 | Scenes, camera, films | [scenes](docs/features/scenes/README.md); [routes](docs/routes.md) (old build, strong starting point) |
 | The engine, the editor, effects: what every series shares, and what belongs to one | [shared studio](docs/features/shared-studio/README.md) |
-| Building a scene | The `scene-build` skill |
+| Building a scene | The `scene-build` skill, and the rows above only for what the scene shows |
 | The scene editor, operations, takes, corrections | [scene editor](docs/features/scene-editor/README.md), exactly in its [formats](docs/features/scene-editor/formats.md) |
 | Voice, sound, music, the mix | [voice and sound](docs/features/voice-and-sound/README.md) |
 | Marches | `docs/history/code/travel.rs.txt` (keep its numbers) |

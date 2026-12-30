@@ -13,7 +13,7 @@ flowchart LR
 
 | | |
 |---|---|
-| **State** | Built. 30 episodes have an outline, 7 a plan, one (episode 4) a beat sheet you approved. The new script of its Rhône half is checked: 132 of 132 sentences supported ([evidence](evidence/README.md)) |
+| **State** | Built. Each of the 30 episodes has an outline, a plan, a beat sheet and a script; only the beat sheet of episode 4 has your recorded yes. How it was tried: [evidence](evidence/README.md) |
 | **Still open** | [proposal.md](proposal.md): the series question, thin episodes, a check of the telling |
 | **Decided in** | [decisions](../../decisions.md#from-a-book-to-a-film) and [the channel](../../decisions.md#the-channel) |
 
@@ -71,7 +71,7 @@ Cold open, title, recap and cliffhanger together take about 2 to 4 of the 20 min
 | Plan an episode | `npm run check` | [Dramaturg](../../design/roles/dramaturg.md), Saturdays | [Beat sheets](formats.md#beat-sheets-contentbeatsheetsepisodejson) |
 | Write the script | `npm run check` | [Screenwriter](../../design/roles/script.md), by hand | [Scripts](formats.md#scripts-contentscriptsidjson) |
 | Check it | `npm run script-packet`, `npm run review` | The `fact-checker` agent | [Reviews](formats.md#reviews-contentreviewsscriptjson) |
-| Follow new facts | `npm run proposals`, `npm run seen` | The Propose run (off) | [Episodes](formats.md#episodes-contentepisodesidjson) |
+| Follow new facts | `npm run proposals`, `npm run seen` | The Propose run | [Episodes](formats.md#episodes-contentepisodesidjson) |
 
 ## Other features
 
