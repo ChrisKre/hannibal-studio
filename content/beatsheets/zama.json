@@ -1,0 +1,428 @@
+{
+  "episode": "zama",
+  "version": 1,
+  "date": "2026-12-30",
+  "language": "de",
+  "covers": "Die ganze Folge 28 in zehn Szenen, gebaut nach den zehn Regeln des Erzählers. Entstanden zusammen mit dem Skript zama-a.",
+  "archetype": "duel",
+  "why": "Zwei Feldherren, die voneinander gelernt haben. Beide haben eine Antwort auf Cannae, und der Zuschauer sieht jeden Plan, bevor er geprüft wird.",
+  "stakes": "Die einen kämpfen um ihr Überleben, die anderen um die Herrschaft über die Welt. Hannibal darf diese eine Schlacht nicht verlieren.",
+  "viewer_knows": [
+    {
+      "what": "Scipio hat jetzt Masinissas Reiter, und Hannibal fehlen welche.",
+      "facts": [
+        "spies-tour-perhaps-a-trick",
+        "masinissa-arrival-disputed"
+      ],
+      "until": "die-reiter"
+    },
+    {
+      "what": "Hinter den leichten Truppen liegen gerade Gassen. Hannibal sieht sie vielleicht nicht.",
+      "facts": [
+        "polybius-lanes-for-the-elephants",
+        "goldsworthy-size-of-the-armies-at-zama"
+      ],
+      "until": "die-elefanten"
+    }
+  ],
+  "arcs": [
+    "37-elefanten",
+    "scipio-waechst",
+    "zwei-koenige-in-numidien"
+  ],
+  "blocks": [
+    {
+      "id": "zwei-maenner",
+      "place": "Zwischen zwei Heeren",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal und Scipio gehen aufeinander zu",
+          "facts": [
+            "generals-silent-before-each-other",
+            "generals-meet",
+            "polybius-seventeen-years-together"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hannibal will die Schlacht verhindern",
+          "facts": [
+            "generals-silent-before-each-other",
+            "generals-meet",
+            "hannibal-offers-what-the-war-was-about"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Morgen geht es um alles",
+        "facts": [
+          "generals-silent-before-each-other",
+          "generals-meet"
+        ]
+      }
+    },
+    {
+      "id": "der-bruch",
+      "place": "Vor Karthago",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ein Sturm treibt römische Frachter vor die Stadt",
+          "facts": [
+            "livy-storm-drives-grain-ships-to-carthage",
+            "hoyos-zama-in-autumn-202"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Karthago hungert und holt sie trotz der Waffenruhe",
+          "facts": [
+            "livy-storm-drives-grain-ships-to-carthage",
+            "hoyos-zama-in-autumn-202"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Der Krieg beginnt von Neuem",
+          "facts": [
+            "polybius-scipio-sends-the-envoys-home"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Scipio verwüstet das Land und will Hannibal herauslocken",
+        "facts": [
+          "polybius-scipio-takes-no-more-surrenders",
+          "polybius-hannibal-will-choose-the-time"
+        ]
+      }
+    },
+    {
+      "id": "die-reiter",
+      "place": "Hadrumetum und das Land dahinter",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal fehlen Reiter",
+          "facts": [
+            "polybius-tychaeus-joins-hannibal",
+            "polybius-hannibal-will-choose-the-time",
+            "hasdrubal-turns-on-the-rear"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er holt Tychaeus mit zweitausend Mann",
+          "facts": [
+            "polybius-tychaeus-joins-hannibal"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Auch Scipio wartet auf seine Reiter",
+          "facts": [
+            "polybius-scipio-takes-no-more-surrenders",
+            "masinissa-arrival-disputed",
+            "hoyos-hannibal-waited-too-long"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hannibal greift nicht an, solange sie fehlen",
+          "facts": [
+            "hoyos-hannibal-waited-too-long",
+            "hannibal-camps-near-zama",
+            "hoyos-zama-in-autumn-202"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Er bricht nach Zama auf",
+        "facts": [
+          "hoyos-hannibal-waited-too-long",
+          "hannibal-camps-near-zama"
+        ]
+      }
+    },
+    {
+      "id": "die-spaeher",
+      "place": "In Scipios Lager",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibals Späher werden gefangen",
+          "facts": [
+            "spies-shown-round-scipios-camp",
+            "spies-shown-round-scipios-camp"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Scipio zeigt ihnen alles und schickt sie zurück",
+          "facts": [
+            "spies-shown-round-scipios-camp"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hannibal erfährt wohl nichts von Masinissas Reitern",
+          "facts": [
+            "spies-tour-perhaps-a-trick",
+            "masinissa-arrival-disputed",
+            "spies-shown-round-scipios-camp"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Er bittet um ein Treffen",
+        "facts": [
+          "masinissa-arrival-disputed",
+          "spies-shown-round-scipios-camp"
+        ]
+      }
+    },
+    {
+      "id": "das-gespraech",
+      "place": "Zwischen den Heeren",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal bietet alles an, worum gekämpft wurde",
+          "facts": [
+            "hannibal-offers-what-the-war-was-about",
+            "livy-hamilcar-galled-by-sicily-and-sardinia",
+            "livy-saguntum-taken"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Scipio will, dass Karthago sich ausliefert",
+          "facts": [
+            "polybius-scipio-submit-or-win"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Beide gehen zurück zu ihren Heeren",
+          "facts": [
+            "hoyos-peace-without-the-battle",
+            "polybius-scipio-submit-or-win",
+            "generals-meet"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Hätte es die Schlacht gar nicht gebraucht?",
+        "facts": [
+          "hoyos-peace-without-the-battle",
+          "polybius-scipio-submit-or-win"
+        ]
+      }
+    },
+    {
+      "id": "zwei-plaene",
+      "place": "Auf dem Schlachtfeld, morgens",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal kann nicht umfassen und muss durch die Mitte",
+          "facts": [
+            "goldsworthy-hannibal-fights-the-roman-way",
+            "goldsworthy-size-of-the-armies-at-zama",
+            "polybius-lanes-for-the-elephants"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Elefanten sollen ein Loch reißen, die Veteranen warten hinten",
+          "facts": [
+            "polybius-hannibals-order-at-zama",
+            "goldsworthy-three-armies-in-one",
+            "goldsworthy-size-of-the-armies-at-zama"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Scipio stellt seine Abteilungen hintereinander und öffnet Gassen",
+          "facts": [
+            "polybius-lanes-for-the-elephants",
+            "goldsworthy-size-of-the-armies-at-zama"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "polybius-hannibals-order-at-zama"
+        ],
+        "how": "Die Makedonen, die nur Livius nennt, werden nicht erzählt. Die Aufstellung folgt Polybius."
+      },
+      "hook": {
+        "what": "Auf den Flügeln ist er doppelt so stark",
+        "facts": [
+          "polybius-lanes-for-the-elephants",
+          "polybius-tychaeus-joins-hannibal"
+        ]
+      }
+    },
+    {
+      "id": "die-elefanten",
+      "place": "Auf dem Schlachtfeld",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Lärm macht den Tieren Angst",
+          "facts": [
+            "goldsworthy-elephants-charged-too-early",
+            "zama-elephants-turn",
+            "polybius-elephants-run-down-the-lanes"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Einige rennen in die eigenen Reiter, die übrigen durch die Gassen",
+          "facts": [
+            "polybius-elephants-run-down-the-lanes",
+            "polybius-lanes-for-the-elephants",
+            "goldsworthy-elephants-charged-too-early"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Beide Flügel Hannibals fliehen",
+          "facts": [
+            "polybius-elephants-run-down-the-lanes",
+            "polybius-hannibal-loses-his-cavalry"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Auch Scipios Reiter sind jetzt fort",
+          "facts": [
+            "cavalry-sacrificed-on-purpose-disputed",
+            "polybius-hannibal-loses-his-cavalry"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Solange sie fortbleiben, kann Hannibal siegen",
+        "facts": [
+          "cavalry-sacrificed-on-purpose-disputed",
+          "polybius-hannibal-loses-his-cavalry"
+        ]
+      }
+    },
+    {
+      "id": "die-linien",
+      "place": "In der Mitte",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die Söldner halten sich für verraten",
+          "facts": [
+            "polybius-mercenaries-turn-on-carthaginians",
+            "polybius-mercenaries-turn-on-carthaginians"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Zwei Linien lösen sich auf, die Veteranen lassen sie nicht durch",
+          "facts": [
+            "polybius-spears-against-their-own",
+            "polybius-mercenaries-turn-on-carthaginians"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Scipio ordnet sein Heer mitten in der Schlacht neu",
+          "facts": [
+            "polybius-scipio-reforms-in-the-battle"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Sieger und Besiegte von Cannae stehen sich gegenüber",
+          "facts": [
+            "cavalry-returns-at-zama",
+            "livy-men-of-cannae-go-to-africa",
+            "goldsworthy-hannibal-fights-the-roman-way"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Kommen die Reiter rechtzeitig zurück?",
+        "facts": [
+          "cavalry-returns-at-zama",
+          "polybius-hannibal-loses-his-cavalry"
+        ]
+      }
+    },
+    {
+      "id": "cannae-umgekehrt",
+      "place": "Im Rücken der Veteranen",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die Reiter fallen den Veteranen in den Rücken",
+          "facts": [
+            "cavalry-returns-at-zama",
+            "hasdrubal-turns-on-the-rear",
+            "livy-men-of-cannae-go-to-africa"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hannibals Heer geht unter",
+          "facts": [
+            "zama-losses",
+            "livy-booty-of-zama"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Genau so hat er bei Cannae gesiegt",
+        "facts": [
+          "cavalry-returns-at-zama",
+          "hasdrubal-turns-on-the-rear"
+        ]
+      }
+    },
+    {
+      "id": "danach",
+      "place": "Hadrumetum und Karthago",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal verliert die eine Schlacht, die er nicht verlieren durfte",
+          "facts": [
+            "hannibal-escapes-to-adrumetum",
+            "polybius-does-not-blame-hannibal"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Polybius macht ihm keinen Vorwurf",
+          "facts": [
+            "polybius-does-not-blame-hannibal"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Zwischen Scipio und Karthago steht niemand mehr",
+          "facts": [
+            "livy-why-carthage-is-spared",
+            "hannibal-escapes-to-adrumetum",
+            "cavalry-returns-at-zama"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Karthago ruft Hannibal in die Stadt seiner Kindheit",
+        "facts": [
+          "livy-why-carthage-is-spared",
+          "hannibal-escapes-to-adrumetum"
+        ]
+      }
+    }
+  ]
+}

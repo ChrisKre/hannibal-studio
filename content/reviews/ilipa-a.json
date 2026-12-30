@@ -1,0 +1,1338 @@
+{
+  "script": "ilipa-a",
+  "hash": "4b64979afe406134fb973f7fd4c16f2f6c3eb20df2d0c060b7beecb94262c26e",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "auftakt-essen",
+      "n": 1,
+      "text": "Im Süden Spaniens stehen sich zwei Heere gegenüber, und in einem davon wird noch vor Sonnenaufgang gegessen.",
+      "verdict": "supported",
+      "reason": "Livy 28.14 [7], Polybius 11.20 and 11.22"
+    },
+    {
+      "beat": "auftakt-essen",
+      "n": 2,
+      "text": "Der Feldherr hat es so befohlen.",
+      "verdict": "supported",
+      "reason": "Livy 28.14 [7], Polybius 11.22"
+    },
+    {
+      "beat": "auftakt-essen",
+      "n": 3,
+      "text": "Auch die Pferde sind schon gefüttert und gesattelt, und die Männer ahnen, dass es heute ernst wird.",
+      "verdict": "supported",
+      "reason": "Livy 28.14 [7], Polybius 11.22"
+    },
+    {
+      "beat": "auftakt-hunger",
+      "n": 1,
+      "text": "Auf der anderen Seite der Ebene liegt das größere Heer, und dort hat noch niemand gefrühstückt.",
+      "verdict": "supported",
+      "reason": "Polybius 11.20 and 11.22"
+    },
+    {
+      "beat": "auftakt-hunger",
+      "n": 2,
+      "text": "Bis zum Mittag wird sich das rächen.",
+      "verdict": "supported",
+      "reason": "Polybius 11.24, Livy 28.15 [2]-[4]"
+    },
+    {
+      "beat": "auftakt-hunger",
+      "n": 3,
+      "text": "Und das Frühstück ist nur die eine Hälfte des Plans.",
+      "verdict": "supported",
+      "reason": "Polybius 11.22, two-fold stratagem"
+    },
+    {
+      "beat": "auftakt-hunger",
+      "n": 4,
+      "text": "Von der anderen wissen nicht einmal die eigenen Soldaten.",
+      "verdict": "supported",
+      "reason": "Livy 28.14 [9]"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge dreiundzwanzig: Ilipa.",
+      "verdict": "supported",
+      "reason": "title only"
+    },
+    {
+      "beat": "lage-italien",
+      "n": 1,
+      "text": "Im Jahr 206 vor Christus dauert der Krieg schon länger als ein Jahrzehnt.",
+      "verdict": "supported",
+      "reason": "Livy 28.12 [3], 28.16 [14]"
+    },
+    {
+      "beat": "lage-italien",
+      "n": 2,
+      "text": "Hannibals Bruder Hasdrubal ist mit einem Heer nach Italien gezogen und dort in der Schlacht gefallen.",
+      "verdict": "supported",
+      "reason": "Polybius 11.1 and 11.2, Livy 28.12 [6]"
+    },
+    {
+      "beat": "lage-italien",
+      "n": 3,
+      "text": "Seitdem hält Hannibal nur noch Bruttium, den äußersten Winkel im Süden.",
+      "verdict": "supported",
+      "reason": "Livy 28.12 [6]"
+    },
+    {
+      "beat": "lage-italien",
+      "n": 4,
+      "text": "Von zu Hause bekommt er nichts, denn in Karthago sorgt man sich vor allem um Spanien.",
+      "verdict": "supported",
+      "reason": "Livy 28.12 [9]"
+    },
+    {
+      "beat": "lage-spanien",
+      "n": 1,
+      "text": "Diese Sorge ist berechtigt, denn die ganze Küste am Mittelmeer und fast der ganze Osten des Landes gehören inzwischen Rom.",
+      "verdict": "supported",
+      "reason": "Livy 28.1 [3]"
+    },
+    {
+      "beat": "lage-spanien",
+      "n": 2,
+      "text": "Den Karthagern bleibt vor allem der Süden am Ozean, rund um die Stadt Gades.",
+      "verdict": "supported",
+      "reason": "Livy 28.1 [2]"
+    },
+    {
+      "beat": "lage-scipio",
+      "n": 1,
+      "text": "Verantwortlich dafür ist Publius Scipio, der noch keine dreißig Jahre alt ist.",
+      "verdict": "supported",
+      "reason": "Livy 26.18 [7], Goldsworthy p285"
+    },
+    {
+      "beat": "lage-scipio",
+      "n": 2,
+      "text": "Sein Vater und sein Onkel sind in diesem Land gefallen, und als er ihren Platz übernahm, war Karthago überall im Vorteil.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [11], 25.36 [13]-[14], Goldsworthy p285"
+    },
+    {
+      "beat": "lage-scipio",
+      "n": 3,
+      "text": "Seitdem hat er Neukarthago erobert und bei Baecula gesiegt.",
+      "verdict": "supported",
+      "reason": "Polybius 10.15, 10.38 and 10.39"
+    },
+    {
+      "beat": "lage-scipio",
+      "n": 4,
+      "text": "Eine Schlacht, die den ganzen Krieg in Spanien beendet, fehlt ihm noch.",
+      "verdict": "supported",
+      "reason": "Polybius 10.39, enemy generals still in field"
+    },
+    {
+      "beat": "lage-gisgo",
+      "n": 1,
+      "text": "Sein Gegner heißt ebenfalls Hasdrubal, ist aber der Sohn eines gewissen Gisgo.",
+      "verdict": "supported",
+      "reason": "Livy 28.1 [2]"
+    },
+    {
+      "beat": "lage-gisgo",
+      "n": 2,
+      "text": "Außer Hannibals Familie hat Karthago keinen berühmteren Feldherrn.",
+      "verdict": "supported",
+      "reason": "Livy 28.12 [13]"
+    },
+    {
+      "beat": "lage-gisgo",
+      "n": 3,
+      "text": "Im Jahr zuvor ist er jeder Schlacht ausgewichen und hat seine Männer auf die Städte des Südens verteilt, damit die Mauern sie schützen und sie die Mauern.",
+      "verdict": "supported",
+      "reason": "Livy 28.2 [15]-[16]"
+    },
+    {
+      "beat": "lage-gisgo",
+      "n": 4,
+      "text": "Scipio hätte eine Stadt nach der anderen belagern müssen, und dafür war ihm die Zeit zu schade.",
+      "verdict": "supported",
+      "reason": "Livy 28.3 [1]"
+    },
+    {
+      "beat": "lage-heer",
+      "n": 1,
+      "text": "In diesem Jahr macht er es umgekehrt.",
+      "verdict": "supported",
+      "reason": "Polybius 11.20"
+    },
+    {
+      "beat": "lage-heer",
+      "n": 2,
+      "text": "Zusammen mit Mago, dem jüngsten Bruder Hannibals, lässt er im ganzen Süden Soldaten ausheben und zieht alle Truppen zusammen.",
+      "verdict": "supported",
+      "reason": "Livy 28.12 [13], Hoyos c13.1"
+    },
+    {
+      "beat": "lage-heer",
+      "n": 3,
+      "text": "Bei Polybius sind es siebzigtausend Mann zu Fuß, viertausend Reiter und zweiunddreißig Elefanten, bei Livius immerhin fünfzigtausend zu Fuß.",
+      "verdict": "supported",
+      "reason": "Polybius 11.20, Livy 28.12 [13]"
+    },
+    {
+      "beat": "lage-heer",
+      "n": 4,
+      "text": "Karthago will die Römer damit endgültig aus Spanien vertreiben.",
+      "verdict": "supported",
+      "reason": "Hoyos c13.1"
+    },
+    {
+      "beat": "lage-lager",
+      "n": 1,
+      "text": "Hasdrubal schlägt sein Lager bei Ilipa auf, vielleicht in der Gegend des heutigen Sevilla, denn der genaue Ort ist umstritten.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p279, Hoyos c13.1"
+    },
+    {
+      "beat": "lage-lager",
+      "n": 2,
+      "text": "Er liegt auf einer Anhöhe, die leicht zu verteidigen ist, und davor breitet sich eine offene Ebene aus.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p279"
+    },
+    {
+      "beat": "lage-lager",
+      "n": 3,
+      "text": "Das ist eine Einladung, denn wer hier lagert, der will kämpfen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p279, Livy 28.12 [15]"
+    },
+    {
+      "beat": "zweifel-zahl",
+      "n": 1,
+      "text": "Scipio nimmt die Einladung an, aber er hat ein Problem.",
+      "verdict": "supported",
+      "reason": "Polybius 11.20"
+    },
+    {
+      "beat": "zweifel-zahl",
+      "n": 2,
+      "text": "Sein Heer zählt höchstens fünfundvierzigtausend Mann zu Fuß und dreitausend Reiter, und nur etwas mehr als die Hälfte davon sind Römer und Italiker.",
+      "verdict": "supported",
+      "reason": "Polybius 11.20, Livy 28.13 [5], Goldsworthy p279"
+    },
+    {
+      "beat": "zweifel-zahl",
+      "n": 3,
+      "text": "Alle anderen stammen von spanischen Völkern, und viele von ihnen sind gerade erst angeworben worden.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p279"
+    },
+    {
+      "beat": "zweifel-vater",
+      "n": 1,
+      "text": "Mit solchen Verbündeten hat seine Familie schon einmal alles verloren.",
+      "verdict": "supported",
+      "reason": "Livy 28.13 [2], 25.36 [15]"
+    },
+    {
+      "beat": "zweifel-vater",
+      "n": 2,
+      "text": "Als sein Vater und sein Onkel in Spanien kämpften, ließen die Einheimischen sie im Stich, und beide kamen dabei um.",
+      "verdict": "supported",
+      "reason": "Livy 28.13 [2], 25.34 [11], 25.36 [13]-[14]"
+    },
+    {
+      "beat": "zweifel-vater",
+      "n": 3,
+      "text": "Scipio braucht diese Männer, denn ohne sie ist sein Heer zu klein.",
+      "verdict": "supported",
+      "reason": "Polybius 11.20, Livy 28.13 [1]"
+    },
+    {
+      "beat": "zweifel-vater",
+      "n": 4,
+      "text": "Aber er darf sich nicht darauf verlassen, dass sie standhalten.",
+      "verdict": "supported",
+      "reason": "Livy 28.13 [2], Polybius 11.20"
+    },
+    {
+      "beat": "zweifel-loesung",
+      "n": 1,
+      "text": "Also fasst er einen Entschluss.",
+      "verdict": "supported",
+      "reason": "Polybius 11.20"
+    },
+    {
+      "beat": "zweifel-loesung",
+      "n": 2,
+      "text": "Die Spanier sollen dem Feind zeigen, wie groß sein Heer ist.",
+      "verdict": "supported",
+      "reason": "Polybius 11.20, Livy 28.13 [1]"
+    },
+    {
+      "beat": "zweifel-loesung",
+      "n": 3,
+      "text": "Gewinnen will er die Schlacht mit seinen eigenen Legionen.",
+      "verdict": "supported",
+      "reason": "Polybius 11.20"
+    },
+    {
+      "beat": "ankunft-angriff",
+      "n": 1,
+      "text": "Als die Römer ankommen und ihr Lager bauen, hält Mago das für seine Gelegenheit.",
+      "verdict": "supported",
+      "reason": "Polybius 11.21"
+    },
+    {
+      "beat": "ankunft-angriff",
+      "n": 2,
+      "text": "Männer mit Spaten in der Hand sind leichte Beute.",
+      "verdict": "supported",
+      "reason": "Polybius 11.21, Livy 28.13 [6]"
+    },
+    {
+      "beat": "ankunft-angriff",
+      "n": 3,
+      "text": "Er reitet mit seinen Reitern los, und neben ihm reiten die Numidier unter dem jungen Fürsten Masinissa, auf den sich Karthagos Reiterei vor allem stützt.",
+      "verdict": "supported",
+      "reason": "Polybius 11.21, Livy 28.35 [12]"
+    },
+    {
+      "beat": "ankunft-huegel",
+      "n": 1,
+      "text": "Doch Scipio hat damit gerechnet.",
+      "verdict": "supported",
+      "reason": "Polybius 11.21, Livy 28.13 [6]"
+    },
+    {
+      "beat": "ankunft-huegel",
+      "n": 2,
+      "text": "Als die Angreifer schon fast am Wall sind, bricht hinter einem Hügel eine ebenso große Schar römischer Reiter hervor.",
+      "verdict": "supported",
+      "reason": "Polybius 11.21, Livy 28.13 [6]-[7]"
+    },
+    {
+      "beat": "ankunft-huegel",
+      "n": 3,
+      "text": "Nach einem harten Kampf fliehen die Karthager in ihr Lager zurück.",
+      "verdict": "supported",
+      "reason": "Polybius 11.21, Livy 28.13 [7]-[9]"
+    },
+    {
+      "beat": "ankunft-huegel",
+      "n": 4,
+      "text": "Hasdrubals Heer ist noch immer das größere, aber die Zuversicht ist jetzt auf der anderen Seite der Ebene.",
+      "verdict": "supported",
+      "reason": "Polybius 11.20 and 11.21, Livy 28.13 [10]"
+    },
+    {
+      "beat": "reihe-abends",
+      "n": 1,
+      "text": "Darauf beginnt ein seltsames Spiel.",
+      "verdict": "supported",
+      "reason": "Livy 28.14 [2]-[3]"
+    },
+    {
+      "beat": "reihe-abends",
+      "n": 2,
+      "text": "An mehreren Tagen hintereinander führt Hasdrubal sein Heer aus dem Lager und stellt es auf, meistens erst spät am Tag.",
+      "verdict": "supported",
+      "reason": "Polybius 11.22, Livy 28.14 [2]-[3]"
+    },
+    {
+      "beat": "reihe-abends",
+      "n": 3,
+      "text": "Scipio kommt noch etwas später heraus, dann stehen sich beide Heere gegenüber, und wenn die Sonne untergeht, führt erst der eine und dann der andere seine Männer wieder zurück.",
+      "verdict": "supported",
+      "reason": "Polybius 11.22, Livy 28.14 [2]"
+    },
+    {
+      "beat": "reihe-ordnung",
+      "n": 1,
+      "text": "Die Aufstellung ist dabei immer die gleiche.",
+      "verdict": "supported",
+      "reason": "Polybius 11.22, Livy 28.14 [11]"
+    },
+    {
+      "beat": "reihe-ordnung",
+      "n": 2,
+      "text": "In der Mitte hat Hasdrubal seine besten Leute, die Libyer aus Afrika, und auf beiden Flügeln stehen seine Spanier mit den Elefanten davor, die von Weitem aussehen wie Festungstürme.",
+      "verdict": "supported",
+      "reason": "Polybius 11.22, 11.24, Livy 28.14 [4]"
+    },
+    {
+      "beat": "reihe-ordnung",
+      "n": 3,
+      "text": "Auch Scipio hat seine Besten in der Mitte und seine spanischen Verbündeten außen.",
+      "verdict": "supported",
+      "reason": "Polybius 11.22, 11.24, Livy 28.14 [4]"
+    },
+    {
+      "beat": "reihe-gewohnheit",
+      "n": 1,
+      "text": "So rechnet in beiden Lagern bald jeder damit, dass auch gekämpft wird, wie man hier jeden Tag steht.",
+      "verdict": "supported",
+      "reason": "Livy 28.14 [5]"
+    },
+    {
+      "beat": "reihe-gewohnheit",
+      "n": 2,
+      "text": "In der Mitte treffen dann Römer und Karthager aufeinander, um die es in diesem Krieg eigentlich geht.",
+      "verdict": "supported",
+      "reason": "Livy 28.14 [4]-[5]"
+    },
+    {
+      "beat": "reihe-gewohnheit",
+      "n": 3,
+      "text": "Hasdrubals Libyer dort sind erfahren, und insgesamt ist er in der Überzahl.",
+      "verdict": "supported",
+      "reason": "Livy 28.14 [19], Polybius 11.20 and 11.24"
+    },
+    {
+      "beat": "reihe-befehl",
+      "n": 1,
+      "text": "Als Scipio merkt, dass alle fest daran glauben, ändert er seine Aufstellung von Grund auf.",
+      "verdict": "supported",
+      "reason": "Livy 28.14 [6], Polybius 11.22"
+    },
+    {
+      "beat": "reihe-befehl",
+      "n": 2,
+      "text": "Der Befehl geht durch das Lager, bei Livius schon am Abend davor.",
+      "verdict": "supported",
+      "reason": "Livy 28.14 [7]"
+    },
+    {
+      "beat": "reihe-befehl",
+      "n": 3,
+      "text": "Männer und Pferde sollen gegessen haben, bevor es losgeht.",
+      "verdict": "supported",
+      "reason": "Livy 28.14 [7], Polybius 11.22"
+    },
+    {
+      "beat": "morgen-reiter",
+      "n": 1,
+      "text": "Beim ersten Licht schickt er seine ganze Reiterei und alle Leichtbewaffneten direkt vor das feindliche Lager.",
+      "verdict": "supported",
+      "reason": "Livy 28.14 [8], Polybius 11.22"
+    },
+    {
+      "beat": "morgen-reiter",
+      "n": 2,
+      "text": "Er selbst folgt mit dem Fußvolk, während die Sonne über den Horizont steigt.",
+      "verdict": "supported",
+      "reason": "Polybius 11.22"
+    },
+    {
+      "beat": "morgen-reiter",
+      "n": 3,
+      "text": "Hasdrubal wird vom Geschrei geweckt oder zumindest aufgeschreckt, stürzt aus seinem Zelt und sieht die ganze Ebene voller Feinde.",
+      "verdict": "supported",
+      "reason": "Livy 28.14 [10]"
+    },
+    {
+      "beat": "morgen-hast",
+      "n": 1,
+      "text": "Zum Nachdenken bleibt ihm kaum Zeit.",
+      "verdict": "supported",
+      "reason": "Polybius 11.22"
+    },
+    {
+      "beat": "morgen-hast",
+      "n": 2,
+      "text": "Er wirft den Römern seine Reiter entgegen und lässt das Fußvolk antreten, ohne dass jemand gegessen hat.",
+      "verdict": "supported",
+      "reason": "Polybius 11.22, Livy 28.14 [10], 28.15 [2]"
+    },
+    {
+      "beat": "morgen-hast",
+      "n": 3,
+      "text": "Alles muss schnell gehen, und jeder nimmt den Platz ein, den er schon kennt, die Libyer in der Mitte und die Spanier außen.",
+      "verdict": "supported",
+      "reason": "Livy 28.14 [11], 28.15 [2], Polybius 11.22"
+    },
+    {
+      "beat": "morgen-tausch",
+      "n": 1,
+      "text": "Als die Reihen stehen, erkennt Hasdrubal, was sich drüben verändert hat.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p282"
+    },
+    {
+      "beat": "morgen-tausch",
+      "n": 2,
+      "text": "In Scipios Mitte sind heute die Spanier, und die Legionen stehen auf den Flügeln.",
+      "verdict": "supported",
+      "reason": "Polybius 11.22, Livy 28.14 [9]"
+    },
+    {
+      "beat": "morgen-folge",
+      "n": 1,
+      "text": "Seine besten Männer haben damit Gegner vor sich, auf die es gar nicht ankommt, und seine schwächsten stehen den Legionen gegenüber.",
+      "verdict": "supported",
+      "reason": "Polybius 11.22 and 11.24"
+    },
+    {
+      "beat": "morgen-folge",
+      "n": 2,
+      "text": "Doch um seine Befehle noch zu ändern, ist es zu spät.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p282"
+    },
+    {
+      "beat": "morgen-warten",
+      "n": 1,
+      "text": "Er rechnet nun wohl jeden Augenblick mit dem Angriff, doch Scipio greift nicht an.",
+      "verdict": "supported",
+      "reason": "Polybius 11.22, marked as a guess"
+    },
+    {
+      "beat": "morgen-warten",
+      "n": 2,
+      "text": "Zwischen den Linien kämpfen die Reiter und die Leichtbewaffneten, ohne dass eine Seite gewinnt, und die beiden großen Heere sehen zu.",
+      "verdict": "supported",
+      "reason": "Polybius 11.22, Livy 28.14 [12], Goldsworthy p282"
+    },
+    {
+      "beat": "morgen-warten",
+      "n": 3,
+      "text": "Vielleicht vergehen so Stunden, die Sonne steigt, es wird heiß, und Scipio zieht den Tag mit Absicht in die Länge.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p282, Livy 28.15 [3]-[4]"
+    },
+    {
+      "beat": "angriff-los",
+      "n": 1,
+      "text": "Erst nach langem Warten gibt er das Zeichen.",
+      "verdict": "supported",
+      "reason": "Polybius 11.22, Livy 28.15 [3], Goldsworthy p282"
+    },
+    {
+      "beat": "angriff-los",
+      "n": 2,
+      "text": "Die Reiter und Leichtbewaffneten ziehen sich durch die Lücken seiner Linie zurück und sammeln sich hinter den beiden Flügeln.",
+      "verdict": "supported",
+      "reason": "Polybius 11.22, Livy 28.14 [13]"
+    },
+    {
+      "beat": "angriff-los",
+      "n": 3,
+      "text": "Dann rückt das ganze Heer vor, aber die Spanier in der Mitte haben den Befehl, langsam zu gehen.",
+      "verdict": "supported",
+      "reason": "Livy 28.14 [14], Goldsworthy p282"
+    },
+    {
+      "beat": "angriff-saeulen",
+      "n": 1,
+      "text": "Was nun folgt, hat so nah vor einem Feind noch niemand gewagt.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p282"
+    },
+    {
+      "beat": "angriff-saeulen",
+      "n": 2,
+      "text": "Die Legionen auf dem rechten Flügel drehen sich nach rechts, die auf dem linken nach links, und aus den breiten Linien werden schmale Säulen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p282, Polybius 11.22"
+    },
+    {
+      "beat": "angriff-saeulen",
+      "n": 3,
+      "text": "Dann schwenken die Spitzen dieser Säulen herum und marschieren geradewegs auf die Karthager zu.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p282"
+    },
+    {
+      "beat": "angriff-tempo",
+      "n": 1,
+      "text": "Eine schmale Säule kommt viel schneller voran als eine lange Linie, die ständig auf ihre Ordnung achten muss.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p282"
+    },
+    {
+      "beat": "angriff-tempo",
+      "n": 2,
+      "text": "Während Scipios Mitte noch langsam herangeht, sind die Flügel schon weit voraus.",
+      "verdict": "supported",
+      "reason": "Livy 28.14 [17]-[18], Goldsworthy p282"
+    },
+    {
+      "beat": "angriff-tempo",
+      "n": 3,
+      "text": "Kurz vor dem Feind schwenken sie noch einmal, ziehen sich auseinander und stehen wieder als breite Schlachtreihe da.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p282"
+    },
+    {
+      "beat": "angriff-tempo",
+      "n": 4,
+      "text": "Reiter und Leichtbewaffnete reichen sogar noch um die Enden von Hasdrubals Linie herum.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p282, Livy 28.14 [20]"
+    },
+    {
+      "beat": "angriff-starr",
+      "n": 1,
+      "text": "Die Karthager sehen dabei zu wie gebannt, und Hasdrubal unternimmt nichts.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p282"
+    },
+    {
+      "beat": "angriff-starr",
+      "n": 2,
+      "text": "Das klingt nach einem Fehler, aber er hat kaum eine gute Wahl.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p282-283"
+    },
+    {
+      "beat": "angriff-starr",
+      "n": 3,
+      "text": "Wenn er die Libyer den Legionen in die Seite schickt, bieten sie ihre eigene Seite den Spaniern, die langsam auf sie zukommen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p282-283"
+    },
+    {
+      "beat": "kampf-elefanten",
+      "n": 1,
+      "text": "Auf beiden Flügeln schlagen die Römer nun gleichzeitig zu.",
+      "verdict": "supported",
+      "reason": "Livy 28.14 [17], [19]-[20], Goldsworthy p283"
+    },
+    {
+      "beat": "kampf-elefanten",
+      "n": 2,
+      "text": "Die Leichtbewaffneten und Reiter, die um die Enden herumkommen, überschütten die Elefanten mit Speeren.",
+      "verdict": "supported",
+      "reason": "Polybius 11.24, Goldsworthy p283"
+    },
+    {
+      "beat": "kampf-elefanten",
+      "n": 3,
+      "text": "Die verwundeten Tiere laufen kreuz und quer durcheinander und töten Freund und Feind.",
+      "verdict": "supported",
+      "reason": "Polybius 11.24"
+    },
+    {
+      "beat": "kampf-fluegel",
+      "n": 1,
+      "text": "Hasdrubals Spanier halten trotzdem stand.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p283, Polybius 11.24"
+    },
+    {
+      "beat": "kampf-fluegel",
+      "n": 2,
+      "text": "Vorn drängen die Legionen, von der Seite kommen Reiter und Speerwerfer, und doch kämpfen sie eine Zeit lang tapfer.",
+      "verdict": "supported",
+      "reason": "Livy 28.14 [20], Polybius 11.24"
+    },
+    {
+      "beat": "kampf-fluegel",
+      "n": 3,
+      "text": "Für sie geht es ums Überleben.",
+      "verdict": "supported",
+      "reason": "Polybius 11.24"
+    },
+    {
+      "beat": "kampf-libyer",
+      "n": 1,
+      "text": "Mitten in dieser Schlacht stehen Hasdrubals beste Soldaten, die Libyer, und tun nichts.",
+      "verdict": "supported",
+      "reason": "Polybius 11.24, Goldsworthy p283"
+    },
+    {
+      "beat": "kampf-libyer",
+      "n": 2,
+      "text": "Den Flügeln können sie nicht helfen, weil vor ihnen Scipios Spanier warten.",
+      "verdict": "supported",
+      "reason": "Polybius 11.24, Livy 28.14 [19]"
+    },
+    {
+      "beat": "kampf-libyer",
+      "n": 3,
+      "text": "Und die kommen lange nicht nah genug heran, um gegen sie zu kämpfen.",
+      "verdict": "supported",
+      "reason": "Polybius 11.24, Goldsworthy p283"
+    },
+    {
+      "beat": "kampf-libyer",
+      "n": 4,
+      "text": "So hält ausgerechnet der Teil des Heeres, dem Scipio nicht traut, den stärksten Teil des Feindes fest.",
+      "verdict": "supported",
+      "reason": "Polybius 11.20 and 11.24, Livy 28.13 [2]"
+    },
+    {
+      "beat": "kampf-hunger",
+      "n": 1,
+      "text": "Jetzt rächt sich der leere Magen.",
+      "verdict": "supported",
+      "reason": "Polybius 11.24, Livy 28.15 [2]"
+    },
+    {
+      "beat": "kampf-hunger",
+      "n": 2,
+      "text": "In der Mittagshitze stehen die Männer Hasdrubals seit dem Morgen unter Waffen, ohne Essen und mit wachsendem Durst.",
+      "verdict": "supported",
+      "reason": "Livy 28.15 [2]-[4], Polybius 11.24"
+    },
+    {
+      "beat": "kampf-hunger",
+      "n": 3,
+      "text": "Manche stützen sich auf ihre Schilde.",
+      "verdict": "supported",
+      "reason": "Livy 28.15 [5]"
+    },
+    {
+      "beat": "kampf-hunger",
+      "n": 4,
+      "text": "Die Römer dagegen sind satt, und auf den Flügeln kämpfen ihre besten Männer gegen Hasdrubals schwächere.",
+      "verdict": "supported",
+      "reason": "Polybius 11.22 and 11.24"
+    },
+    {
+      "beat": "kampf-flucht",
+      "n": 1,
+      "text": "Langsam weicht Hasdrubals Heer zurück, Schritt für Schritt und noch immer geordnet.",
+      "verdict": "supported",
+      "reason": "Livy 28.15 [6], Polybius 11.24"
+    },
+    {
+      "beat": "kampf-flucht",
+      "n": 2,
+      "text": "Er selbst ruft seinen Männern zu, dass hinter ihnen die Hügel sicher sind, wenn sie nur nicht laufen.",
+      "verdict": "supported",
+      "reason": "Livy 28.15 [8]-[9]"
+    },
+    {
+      "beat": "kampf-flucht",
+      "n": 3,
+      "text": "Doch als die Römer noch stärker nachdrängen, reißen die Reihen auf, und alle rennen.",
+      "verdict": "supported",
+      "reason": "Livy 28.15 [7]-[9], Polybius 11.24"
+    },
+    {
+      "beat": "kampf-regen",
+      "n": 1,
+      "text": "Die Römer folgen ihnen bis an den Wall, und beinahe fällt auch das Lager noch am selben Tag.",
+      "verdict": "supported",
+      "reason": "Livy 28.15 [10]-[11], Polybius 11.24"
+    },
+    {
+      "beat": "kampf-regen",
+      "n": 2,
+      "text": "Da bricht ein Unwetter los, so plötzlich und so heftig, dass die Sieger selbst nur mit Mühe zurückkommen.",
+      "verdict": "supported",
+      "reason": "Livy 28.15 [11], Polybius 11.24"
+    },
+    {
+      "beat": "kampf-regen",
+      "n": 3,
+      "text": "Das Heer Hasdrubals ist geschlagen, aber es ist noch da.",
+      "verdict": "supported",
+      "reason": "Livy 28.15 [12]-[13]"
+    },
+    {
+      "beat": "flucht-nacht",
+      "n": 1,
+      "text": "Erschöpft schleppen seine Männer in der Nacht Steine heran, um den Wall zu erhöhen, weil sie am Morgen den Sturm erwarten.",
+      "verdict": "supported",
+      "reason": "Livy 28.15 [12]-[13]"
+    },
+    {
+      "beat": "flucht-nacht",
+      "n": 2,
+      "text": "Doch die Gefahr kommt von innen.",
+      "verdict": "supported",
+      "reason": "Livy 28.15 [14]"
+    },
+    {
+      "beat": "flucht-nacht",
+      "n": 3,
+      "text": "Ein Fürst der Turdetaner läuft mit einer großen Schar zu den Römern über, und zwei befestigte Städte werden ihnen von den Kommandanten samt der Besatzung übergeben.",
+      "verdict": "supported",
+      "reason": "Livy 28.15 [14]-[15]"
+    },
+    {
+      "beat": "flucht-nacht",
+      "n": 4,
+      "text": "Bevor noch mehr abfallen, bricht Hasdrubal in der folgenden Nacht heimlich auf.",
+      "verdict": "supported",
+      "reason": "Livy 28.15 [16]"
+    },
+    {
+      "beat": "flucht-fluss",
+      "n": 1,
+      "text": "Scipio schickt die Reiter voraus, die das fliehende Heer immer wieder von hinten und von der Seite angreifen, bis die Legionen es einholen.",
+      "verdict": "supported",
+      "reason": "Livy 28.16 [1], [4]-[5]"
+    },
+    {
+      "beat": "flucht-fluss",
+      "n": 2,
+      "text": "Dann ist es kein Kampf mehr.",
+      "verdict": "supported",
+      "reason": "Livy 28.16 [6]"
+    },
+    {
+      "beat": "flucht-fluss",
+      "n": 3,
+      "text": "Mit etwa sechstausend Mann, die kaum noch Waffen haben, rettet sich Hasdrubal auf einen steilen Berg, auf dem es nichts zu essen gibt.",
+      "verdict": "supported",
+      "reason": "Livy 28.16 [6]-[8]"
+    },
+    {
+      "beat": "flucht-schiff",
+      "n": 1,
+      "text": "Von dort lässt er seine Männer in der Nacht im Stich, erreicht ein Schiff und entkommt nach Gades.",
+      "verdict": "supported",
+      "reason": "Livy 28.16 [8]"
+    },
+    {
+      "beat": "flucht-schiff",
+      "n": 2,
+      "text": "Auch Mago ist geflohen, und das große Heer löst sich auf.",
+      "verdict": "supported",
+      "reason": "Livy 28.16 [13], Goldsworthy p284"
+    },
+    {
+      "beat": "flucht-schiff",
+      "n": 3,
+      "text": "Wie viele Männer gefallen sind, ist nicht überliefert.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p283"
+    },
+    {
+      "beat": "flucht-cannae",
+      "n": 1,
+      "text": "Zehn Jahre zuvor hat Hannibal bei Cannae ein Heer besiegt, dessen Stärke in der Mitte lag.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p197, p205, date 206 Hoyos c13.1"
+    },
+    {
+      "beat": "flucht-cannae",
+      "n": 2,
+      "text": "Bei Ilipa stand Karthagos Stärke in der Mitte.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p283, pick of army in centre"
+    },
+    {
+      "beat": "flucht-cannae",
+      "n": 3,
+      "text": "Ein Historiker unserer Zeit hält Scipios Plan für raffinierter als alles, was Hannibal je versucht hat, und spätestens jetzt weiß der wohl, dass Rom einen Feldherrn hat, der ihm gewachsen ist.",
+      "verdict": "supported",
+      "reason": "Hoyos c13.1, subtlety and equal commander"
+    },
+    {
+      "beat": "syphax-plan",
+      "n": 1,
+      "text": "Während alle Scipio für die Eroberung Spaniens feiern, denkt er schon weiter.",
+      "verdict": "supported",
+      "reason": "Livy 28.17 [2]-[3]"
+    },
+    {
+      "beat": "syphax-plan",
+      "n": 2,
+      "text": "Er will nach Afrika und den Krieg vor Karthago selbst beenden.",
+      "verdict": "supported",
+      "reason": "Livy 28.17 [3]"
+    },
+    {
+      "beat": "syphax-plan",
+      "n": 3,
+      "text": "Dafür braucht er dort einen Verbündeten, und der mächtigste König im Land ist Syphax, der Herr über den Westen Numidiens.",
+      "verdict": "supported",
+      "reason": "Livy 28.17 [4] and [10], Hoyos c13.1"
+    },
+    {
+      "beat": "syphax-hafen",
+      "n": 1,
+      "text": "Syphax will nur mit dem Feldherrn persönlich verhandeln.",
+      "verdict": "supported",
+      "reason": "Livy 28.17 [8]"
+    },
+    {
+      "beat": "syphax-hafen",
+      "n": 2,
+      "text": "Das ist gefährlich, denn er steht noch auf der Seite Karthagos, doch Scipio fährt mit nur zwei Schiffen hinüber.",
+      "verdict": "supported",
+      "reason": "Livy 28.17 [6], [11]-[12]"
+    },
+    {
+      "beat": "syphax-hafen",
+      "n": 3,
+      "text": "Als er sich dem Hafen des Königs nähert, liegt dort schon jemand vor Anker.",
+      "verdict": "supported",
+      "reason": "Livy 28.17 [13]-[14]"
+    },
+    {
+      "beat": "syphax-hafen",
+      "n": 4,
+      "text": "Es ist Hasdrubal, auf der Flucht aus Spanien, mit sieben Kriegsschiffen.",
+      "verdict": "supported",
+      "reason": "Livy 28.17 [13]"
+    },
+    {
+      "beat": "syphax-wind",
+      "n": 1,
+      "text": "Auf offener See wäre Scipio verloren, und schon springen die Karthager zu den Waffen und wollen auslaufen.",
+      "verdict": "supported",
+      "reason": "Livy 28.17 [14]"
+    },
+    {
+      "beat": "syphax-wind",
+      "n": 2,
+      "text": "Aber ein Wind vom Meer schiebt die beiden römischen Schiffe in den Hafen, bevor die Karthager ihre Anker lichten können.",
+      "verdict": "supported",
+      "reason": "Livy 28.17 [15]"
+    },
+    {
+      "beat": "syphax-wind",
+      "n": 3,
+      "text": "Dort gilt der Schutz des Königs, und niemand wagt mehr, etwas zu tun.",
+      "verdict": "supported",
+      "reason": "Livy 28.17 [16]"
+    },
+    {
+      "beat": "syphax-essen",
+      "n": 1,
+      "text": "Syphax genießt es, dass die Feldherren der beiden mächtigsten Völker am selben Tag um seine Freundschaft bitten.",
+      "verdict": "supported",
+      "reason": "Livy 28.18 [1]"
+    },
+    {
+      "beat": "syphax-essen",
+      "n": 2,
+      "text": "Er lädt sie zum Essen ein, und so liegen Scipio und Hasdrubal, die sich eben noch bekriegt haben, nebeneinander auf demselben Polster.",
+      "verdict": "supported",
+      "reason": "Livy 28.18 [2]-[5]"
+    },
+    {
+      "beat": "syphax-warnung",
+      "n": 1,
+      "text": "Scipio unterhält sich dabei so gewinnend, dass sogar sein Feind beeindruckt ist.",
+      "verdict": "supported",
+      "reason": "Livy 28.18 [6]-[7]"
+    },
+    {
+      "beat": "syphax-warnung",
+      "n": 2,
+      "text": "Aber Hasdrubal versteht auch, was dieser Besuch bedeutet.",
+      "verdict": "supported",
+      "reason": "Livy 28.18 [8]-[11]"
+    },
+    {
+      "beat": "syphax-warnung",
+      "n": 3,
+      "text": "Karthago solle nicht mehr fragen, wie es Spanien verloren hat, sagt er, sondern wie es Afrika behalten kann.",
+      "verdict": "supported",
+      "reason": "Livy 28.18 [9]"
+    },
+    {
+      "beat": "syphax-tochter",
+      "n": 1,
+      "text": "Scipio segelt mit einem Bündnis zurück nach Spanien und glaubt wohl, einen König gewonnen zu haben.",
+      "verdict": "supported",
+      "reason": "Livy 28.18 [12]"
+    },
+    {
+      "beat": "syphax-tochter",
+      "n": 2,
+      "text": "Doch Hasdrubal hat eine Tochter.",
+      "verdict": "supported",
+      "reason": "Hoyos c13.1"
+    },
+    {
+      "beat": "krank-rache",
+      "n": 1,
+      "text": "Zurück in Spanien rechnet Scipio mit der Stadt Iliturgi ab.",
+      "verdict": "supported",
+      "reason": "Livy 28.19 [4]-[8]"
+    },
+    {
+      "beat": "krank-rache",
+      "n": 2,
+      "text": "Nach der Niederlage seines Vaters hatten sich Überlebende dorthin gerettet, und die Einwohner hatten sie verraten und getötet.",
+      "verdict": "supported",
+      "reason": "Livy 28.19 [2]"
+    },
+    {
+      "beat": "krank-rache",
+      "n": 3,
+      "text": "Seine Soldaten bringen nun alle um, die sie finden, auch Frauen und kleine Kinder, und reißen die Häuser nieder, bis von der Stadt nichts mehr übrig ist.",
+      "verdict": "supported",
+      "reason": "Livy 28.20 [6]-[7]"
+    },
+    {
+      "beat": "krank-geruecht",
+      "n": 1,
+      "text": "Dann wird er plötzlich schwer krank, und mit jedem, der davon erzählt, wird es schlimmer, bis es im ganzen Land heißt, Scipio sei tot.",
+      "verdict": "supported",
+      "reason": "Livy 28.24 [1], Goldsworthy p284"
+    },
+    {
+      "beat": "krank-geruecht",
+      "n": 2,
+      "text": "Nun zeigt sich, dass Spanien nicht Rom gehorcht, sondern vor allem ihm.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p284 and p285"
+    },
+    {
+      "beat": "krank-fuersten",
+      "n": 1,
+      "text": "Mandonius und Indibilis, zwei Brüder und mächtige Fürsten, hatten gehofft, nach der Vertreibung der Karthager selbst über Spanien zu herrschen.",
+      "verdict": "supported",
+      "reason": "Livy 28.24 [3], 28.34 [3]"
+    },
+    {
+      "beat": "krank-fuersten",
+      "n": 2,
+      "text": "Jetzt sehen sie ihre Gelegenheit und plündern das Land der römischen Verbündeten.",
+      "verdict": "supported",
+      "reason": "Livy 28.24 [4]"
+    },
+    {
+      "beat": "krank-sucro",
+      "n": 1,
+      "text": "Schlimmer ist, was in seinem eigenen Heer geschieht.",
+      "verdict": "supported",
+      "reason": "Livy 28.24 [2] and [5]"
+    },
+    {
+      "beat": "krank-sucro",
+      "n": 2,
+      "text": "Bei Sucro stehen achttausend römische Soldaten, einige davon schon seit mehr als zehn Jahren in Spanien.",
+      "verdict": "supported",
+      "reason": "Livy 28.24 [5], Goldsworthy p284"
+    },
+    {
+      "beat": "krank-sucro",
+      "n": 3,
+      "text": "Wenn der Krieg gewonnen ist, fragen sie, warum schickt man sie nicht nach Hause, und wo bleibt ihr Sold?",
+      "verdict": "supported",
+      "reason": "Livy 28.24 [7]-[8]"
+    },
+    {
+      "beat": "krank-sucro",
+      "n": 4,
+      "text": "Sie jagen ihre Offiziere fort und machen zwei einfache Soldaten zu Feldherren.",
+      "verdict": "supported",
+      "reason": "Livy 28.24 [13]"
+    },
+    {
+      "beat": "meuterei-falle",
+      "n": 1,
+      "text": "Scipio ist aber nicht tot, und er erholt sich.",
+      "verdict": "supported",
+      "reason": "Livy 28.25 [3]"
+    },
+    {
+      "beat": "meuterei-falle",
+      "n": 2,
+      "text": "Zum ersten Mal steht er vor einem Aufstand der eigenen Leute, und er fürchtet, dass die Soldaten zu weit gehen oder er selbst zu hart straft.",
+      "verdict": "supported",
+      "reason": "Livy 28.25 [8]"
+    },
+    {
+      "beat": "meuterei-falle",
+      "n": 3,
+      "text": "Also verspricht er ihnen den Sold und lässt sie nach Neukarthago kommen, um ihn abzuholen.",
+      "verdict": "supported",
+      "reason": "Livy 28.25 [9]-[10]"
+    },
+    {
+      "beat": "meuterei-abend",
+      "n": 1,
+      "text": "Kurz vor der Stadt hören sie, dass Scipios übriges Heer am nächsten Morgen gegen Mandonius und Indibilis ausrücken wird.",
+      "verdict": "supported",
+      "reason": "Livy 28.26 [4] and [7]"
+    },
+    {
+      "beat": "meuterei-abend",
+      "n": 2,
+      "text": "Das freut sie, denn dann ist der Feldherr allein und in ihrer Hand.",
+      "verdict": "supported",
+      "reason": "Livy 28.26 [7]"
+    },
+    {
+      "beat": "meuterei-abend",
+      "n": 3,
+      "text": "Am Abend werden sie freundlich empfangen, und ihre fünfunddreißig Anführer sind bei freundlichen Gastgebern zum Wein eingeladen.",
+      "verdict": "supported",
+      "reason": "Livy 28.26 [2], [5]-[6] and [8]-[10]"
+    },
+    {
+      "beat": "meuterei-abend",
+      "n": 4,
+      "text": "In der Nacht liegen sie alle in Ketten.",
+      "verdict": "supported",
+      "reason": "Livy 28.26 [10]-[11]"
+    },
+    {
+      "beat": "meuterei-morgen",
+      "n": 1,
+      "text": "Am Morgen strömt die Menge auf den Markt, um dem Feldherrn Angst zu machen.",
+      "verdict": "supported",
+      "reason": "Livy 28.26 [12]"
+    },
+    {
+      "beat": "meuterei-morgen",
+      "n": 2,
+      "text": "Doch das Heer ist nur bis an das Tor marschiert und umgekehrt, und nun stellt es sich bewaffnet hinter den unbewaffneten Männern auf.",
+      "verdict": "supported",
+      "reason": "Livy 28.26 [11], [13]"
+    },
+    {
+      "beat": "meuterei-morgen",
+      "n": 3,
+      "text": "Vor ihnen sitzt Scipio, und er sieht nicht krank aus.",
+      "verdict": "supported",
+      "reason": "Livy 28.26 [14]-[15]"
+    },
+    {
+      "beat": "meuterei-urteil",
+      "n": 1,
+      "text": "Er wisse nicht einmal, wie er sie nennen solle, sagt er ihnen, Bürger, Soldaten oder Feinde.",
+      "verdict": "supported",
+      "reason": "Livy 28.27 [3]-[4]"
+    },
+    {
+      "beat": "meuterei-urteil",
+      "n": 2,
+      "text": "Als er fertig ist, schlagen die Bewaffneten mit den Schwertern an ihre Schilde.",
+      "verdict": "supported",
+      "reason": "Livy 28.29 [9]-[10]"
+    },
+    {
+      "beat": "meuterei-urteil",
+      "n": 3,
+      "text": "Die fünfunddreißig werden vor aller Augen ausgepeitscht und enthauptet, und niemand gibt einen Laut von sich.",
+      "verdict": "supported",
+      "reason": "Livy 28.29 [11], 28.26 [2]"
+    },
+    {
+      "beat": "meuterei-urteil",
+      "n": 4,
+      "text": "Danach schwört jeder der anderen einen neuen Eid und bekommt seinen Sold bis zur letzten Münze.",
+      "verdict": "supported",
+      "reason": "Livy 28.29 [12]"
+    },
+    {
+      "beat": "meuterei-gnade",
+      "n": 1,
+      "text": "Danach zieht er gegen Mandonius und Indibilis und schlägt sie.",
+      "verdict": "supported",
+      "reason": "Livy 28.33 [1]-[17], 28.34 [1]"
+    },
+    {
+      "beat": "meuterei-gnade",
+      "n": 2,
+      "text": "Als sie um Gnade bitten, verlangt er weder ihre Waffen noch Geiseln, sondern nur Geld für den Sold seiner Männer.",
+      "verdict": "supported",
+      "reason": "Livy 28.34 [3]-[4], [9], [11]"
+    },
+    {
+      "beat": "meuterei-gnade",
+      "n": 3,
+      "text": "Wenn sie noch einmal abfallen, sagt er, wird er nicht unschuldige Geiseln bestrafen, sondern sie selbst.",
+      "verdict": "supported",
+      "reason": "Livy 28.34 [10]"
+    },
+    {
+      "beat": "gades-pferde",
+      "n": 1,
+      "text": "Währenddessen sitzt Mago mit dem letzten Rest der karthagischen Macht auf der Insel Gades fest.",
+      "verdict": "supported",
+      "reason": "Livy 28.16 [13], 28.35 [2]-[3]"
+    },
+    {
+      "beat": "gades-pferde",
+      "n": 2,
+      "text": "Bei ihm ist Masinissa mit seinen Numidiern.",
+      "verdict": "supported",
+      "reason": "Livy 28.35 [2]"
+    },
+    {
+      "beat": "gades-pferde",
+      "n": 3,
+      "text": "Eines Tages klagt der junge Fürst, dass seine Pferde auf der engen Insel zugrunde gehen, und bittet, mit ihnen auf dem Festland plündern zu dürfen.",
+      "verdict": "supported",
+      "reason": "Livy 28.35 [2]-[3]"
+    },
+    {
+      "beat": "gades-pferde",
+      "n": 4,
+      "text": "Mago erlaubt es.",
+      "verdict": "supported",
+      "reason": "Livy 28.35 [3]-[4]"
+    },
+    {
+      "beat": "gades-treffen",
+      "n": 1,
+      "text": "Die Pferde sind nur ein Vorwand.",
+      "verdict": "supported",
+      "reason": "Livy 28.35 [2]-[3]"
+    },
+    {
+      "beat": "gades-treffen",
+      "n": 2,
+      "text": "Irgendwo auf dem Festland trifft Masinissa heimlich den Mann, gegen den er bei Ilipa gekämpft hat.",
+      "verdict": "supported",
+      "reason": "Livy 28.35 [4], [13], 28.13 [6]"
+    },
+    {
+      "beat": "gades-treffen",
+      "n": 3,
+      "text": "Er dankt Scipio dafür, dass der ihm nach der Schlacht von Baecula den gefangenen Neffen zurückgeschickt hat, und bietet ihm seine Hilfe an.",
+      "verdict": "supported",
+      "reason": "Livy 28.35 [8]-[9], 27.19 [8]-[12]"
+    },
+    {
+      "beat": "gades-treffen",
+      "n": 4,
+      "text": "Wenn Rom diesen Feldherrn nach Afrika schickt, sagt er, dann hat Karthago nicht mehr lange zu leben.",
+      "verdict": "supported",
+      "reason": "Livy 28.35 [11]"
+    },
+    {
+      "beat": "gades-zurueck",
+      "n": 1,
+      "text": "Warum er die Seite wechselt, war damals nicht leicht zu erkennen.",
+      "verdict": "supported",
+      "reason": "Livy 28.16 [12]"
+    },
+    {
+      "beat": "gades-zurueck",
+      "n": 2,
+      "text": "Vorläufig soll es auch niemand merken, denn Masinissa plündert zum Schein noch ein paar Felder und kehrt zu Mago zurück.",
+      "verdict": "supported",
+      "reason": "Livy 28.35 [13]"
+    },
+    {
+      "beat": "gades-befehl",
+      "n": 1,
+      "text": "Mago hat Spanien inzwischen aufgegeben.",
+      "verdict": "supported",
+      "reason": "Livy 28.36 [1]"
+    },
+    {
+      "beat": "gades-befehl",
+      "n": 2,
+      "text": "Aus Karthago kommt der Befehl, mit der Flotte nach Italien zu fahren, dort Gallier und Ligurer anzuwerben und seinem Bruder Hannibal zu helfen.",
+      "verdict": "supported",
+      "reason": "Livy 28.36 [1]-[2]"
+    },
+    {
+      "beat": "gades-befehl",
+      "n": 3,
+      "text": "Um das zu bezahlen, plündert er in Gades die Stadtkasse und sogar die Tempel und nimmt auch den Bürgern ihr Gold und Silber ab.",
+      "verdict": "supported",
+      "reason": "Livy 28.36 [3]"
+    },
+    {
+      "beat": "gades-mauer",
+      "n": 1,
+      "text": "Unterwegs versucht er noch, Neukarthago im Handstreich zu nehmen, nachts und an derselben Stelle der Mauer, über die einst Scipio in die Stadt kam.",
+      "verdict": "supported",
+      "reason": "Livy 28.36 [4]-[5]"
+    },
+    {
+      "beat": "gades-mauer",
+      "n": 2,
+      "text": "Aber die Römer sind gewarnt und warten schon hinter dem Tor.",
+      "verdict": "supported",
+      "reason": "Livy 28.36 [6]-[7]"
+    },
+    {
+      "beat": "gades-mauer",
+      "n": 3,
+      "text": "Viele seiner Männer ertrinken, als sie im Dunkeln zu den Schiffen zurückschwimmen.",
+      "verdict": "supported",
+      "reason": "Livy 28.36 [11]-[12]"
+    },
+    {
+      "beat": "gades-kreuz",
+      "n": 1,
+      "text": "Als er nach Gades zurückkehrt, ist auch dieses Tor geschlossen.",
+      "verdict": "supported",
+      "reason": "Livy 28.37 [1]"
+    },
+    {
+      "beat": "gades-kreuz",
+      "n": 2,
+      "text": "Mago lockt die obersten Beamten der Stadt zu einem Gespräch heraus und lässt sie auspeitschen und kreuzigen.",
+      "verdict": "supported",
+      "reason": "Livy 28.37 [2]"
+    },
+    {
+      "beat": "gades-kreuz",
+      "n": 3,
+      "text": "Dann segelt er davon, und kaum ist er fort, ergibt sich Gades den Römern.",
+      "verdict": "supported",
+      "reason": "Livy 28.37 [3], [10]"
+    },
+    {
+      "beat": "ende-spanien",
+      "n": 1,
+      "text": "Mit Hannibals Vater hat die Herrschaft seiner Familie in Spanien begonnen, von hier ist Hannibal selbst nach Italien aufgebrochen.",
+      "verdict": "supported",
+      "reason": "Hoyos c13.1, Livy 21.23 [1], Polybius 3.35"
+    },
+    {
+      "beat": "ende-spanien",
+      "n": 2,
+      "text": "Jetzt, im vierzehnten Jahr des Krieges, gehört den Karthagern dort nichts mehr.",
+      "verdict": "supported",
+      "reason": "Livy 28.16 [14], Hoyos c13.1"
+    },
+    {
+      "beat": "ende-rom",
+      "n": 1,
+      "text": "Scipio kommt nach Rom zurück, und sein Ruhm eilt ihm voraus.",
+      "verdict": "supported",
+      "reason": "Livy 28.38 [1], Goldsworthy p285"
+    },
+    {
+      "beat": "ende-rom",
+      "n": 2,
+      "text": "Einen Triumphzug bekommt er nicht, weil er noch nie ein hohes Amt hatte.",
+      "verdict": "supported",
+      "reason": "Livy 28.38 [4], Goldsworthy p285"
+    },
+    {
+      "beat": "ende-rom",
+      "n": 3,
+      "text": "Aber zur Wahl der Konsuln strömen mehr Menschen als zu jeder anderen in diesem Krieg.",
+      "verdict": "supported",
+      "reason": "Livy 28.38 [7]"
+    },
+    {
+      "beat": "ende-rom",
+      "n": 4,
+      "text": "Sie wollen ihn auch sehen, und sie wählen ihn, obwohl er noch so jung ist.",
+      "verdict": "supported",
+      "reason": "Livy 28.38 [6] and [8], Goldsworthy p285"
+    },
+    {
+      "beat": "ende-afrika",
+      "n": 1,
+      "text": "Das Volk erwartet, dass er den Krieg nach Afrika trägt und dort beendet.",
+      "verdict": "supported",
+      "reason": "Livy 28.38 [9]-[10]"
+    },
+    {
+      "beat": "ende-afrika",
+      "n": 2,
+      "text": "Doch noch steht Hannibal in Italien, und im Senat sitzt ein alter Mann, der ihn einst am Sieg gehindert hat.",
+      "verdict": "supported",
+      "reason": "Livy 28.40 [9] and [13]-[14], 28.41 [3]"
+    },
+    {
+      "beat": "ende-afrika",
+      "n": 3,
+      "text": "Fabius, der Zauderer, hält Scipios Plan für überstürzt und gefährlich.",
+      "verdict": "supported",
+      "reason": "Livy 28.40 [6]-[7], 28.41 [12]-[16]"
+    }
+  ]
+}

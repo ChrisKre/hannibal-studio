@@ -1,0 +1,438 @@
+{
+  "title": "Die Könige Numidiens: nach den zehn Regeln",
+  "language": "de",
+  "beats": [
+    {
+      "id": "auftakt-flucht",
+      "text": "Fünf Reiter jagen über eine Ebene in Afrika, und die Verfolger sind schon dicht bei ihnen. Einer der fünf ist verwundet. Es ist ein König ohne Reich, und von seinen Männern sind ihm nur diese vier geblieben. Dann versperrt ihnen ein breiter Fluss den Weg.",
+      "see": "Five riders on small horses cross a dry plain; dust clouds close in from three sides; ahead a brown, wide river",
+      "facts": [
+        "livy-masinissa-swims-for-his-life"
+      ]
+    },
+    {
+      "id": "auftakt-fluss",
+      "text": "Sie treiben die Pferde ins Wasser, ohne zu zögern. Die Strömung reißt sie schräg flussabwärts, und vor den Augen der Verfolger gehen zwei von ihnen im Strudel unter. Die anderen sieht niemand mehr auftauchen. Also kehrt der Feind um und meldet seinem König, dass Masinissa tot ist.",
+      "see": "The horses plunge in; the current carries them slantwise; two heads vanish in an eddy; on the bank the pursuers rein in, wait and turn",
+      "facts": [
+        "livy-masinissa-swims-for-his-life"
+      ]
+    },
+    {
+      "id": "auftakt-jubel",
+      "text": "In Karthago hört man die Nachricht mit Freude, und bald kennt sie ganz Afrika. Doch zwischen den Büschen am anderen Ufer zieht sich ein Mann an Land, der noch gebraucht wird. In der letzten Schlacht dieses Krieges wird es auf seine Reiter ankommen.",
+      "see": "Messengers ride out from the river in a star over the map; close: a hand grips a root on the far bank",
+      "facts": [
+        "livy-masinissa-swims-for-his-life",
+        "cavalry-returns-at-zama"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge sechsundzwanzig: Die Könige Numidiens.",
+      "see": "The title over the river; two banners, one on each bank",
+      "facts": [
+        "livy-masinissa-swims-for-his-life",
+        "hoyos-two-numidian-kingdoms"
+      ]
+    },
+    {
+      "id": "reiche-karte",
+      "text": "Wer dieser Mann ist, versteht man erst, wenn man einige Jahre zurückgeht. In Numidien regieren damals zwei Könige. Im Westen herrscht Syphax über das größere Reich, mit Menschen und Pferden im Überfluss. Im Osten leben die Massylier, das Volk, aus dem Masinissa kommt.",
+      "see": "Campaign map: North Africa; a broad western realm lights up, a narrow eastern one beside Carthage; herds of horses on both",
+      "facts": [
+        "hoyos-two-numidian-kingdoms",
+        "livy-syphax-asks-for-a-drillmaster",
+        "livy-syphax-drills-a-raw-army"
+      ]
+    },
+    {
+      "id": "reiche-syphax",
+      "text": "Syphax hatte sich mit Karthago verfeindet, und die beiden Scipionen, die damals in Spanien kämpften, schickten ihm drei Offiziere. Im Gespräch mit ihnen merkte der König, wie wenig er vom Krieg zu Fuß verstand. Sein Land war voll von Männern, aber sobald sie vom Pferd stiegen, waren sie nur noch ein Haufen. Also bat er, dass einer der Römer bei ihm blieb.",
+      "see": "Ten years earlier: three centurions at a king's fire; one draws ranks in the sand with a vine stick; behind them a crowd of men on foot mills about",
+      "facts": [
+        "livy-syphax-asks-for-a-drillmaster",
+        "livy-statorius-trains-numidian-foot"
+      ]
+    },
+    {
+      "id": "reiche-drill",
+      "text": "Der Mann hieß Quintus Statorius, und er brachte den jungen Numidiern bei, ihren Feldzeichen zu folgen und in der Reihe zu bleiben. Bald darauf besiegte Syphax die Karthager in offener Schlacht. Rom hatte sich einen starken Freund gemacht, und es wird diese Reihen wiedersehen.",
+      "see": "Numidian youths march behind a standard, stumbling, then in step; on a plain their line pushes back a Punic one",
+      "facts": [
+        "livy-statorius-trains-numidian-foot",
+        "livy-syphax-asks-for-a-drillmaster",
+        "livy-syphax-drills-a-raw-army"
+      ]
+    },
+    {
+      "id": "reiche-junge",
+      "text": "Karthago verbündete sich daraufhin mit dem König der Massylier. Dessen Sohn war siebzehn Jahre alt und wollte den Krieg selbst führen, und der Vater gab nach. Es war Masinissa. Zusammen mit den Karthagern schlug er Syphax so gründlich, dass der ältere König mit nur wenigen Reitern bis ans Ende Afrikas floh.",
+      "see": "A boy of seventeen stands before his father's chair; a battle on the map; a small group of riders flees west to the ocean",
+      "facts": [
+        "livy-gala-sides-with-carthage",
+        "livy-masinissa-beats-syphax"
+      ]
+    },
+    {
+      "id": "reiche-spanien",
+      "text": "Auch in Spanien kämpfte Masinissa für Karthago. Tag und Nacht hetzten seine Reiter das Heer des Publius Scipio, bis die Römer sich kaum noch aus dem Lager wagten. Der alte Scipio kam aus diesem Feldzug nicht zurück. Und genau diesem Reiterführer hat sein Sohn später heimlich die Hand gegeben.",
+      "see": "Spain: riders whirl around a Roman camp by night, spears fly over the rampart; cut: two men shake hands in an empty country",
+      "facts": [
+        "livy-masinissa-hunts-publius",
+        "livy-masinissa-meets-scipio",
+        "livy-publius-falls-in-a-night-march",
+        "scipio-chosen-for-spain"
+      ]
+    },
+    {
+      "id": "erbe-tod",
+      "text": "Zu Hause hatte Masinissa inzwischen alles verloren. Während er in Spanien für Karthago kämpfte, starb sein Vater. Der Thron ging an einen alten Onkel, dann an dessen Sohn, und dann riss ein Rivale der Familie die Macht an sich und machte einen Jungen zum König.",
+      "see": "A throne of carved wood in a tent; an old man sits, then a younger one, then a boy, with a tall man's hand on the boy's shoulder",
+      "facts": [
+        "livy-masinissa-wins-his-fathers-kingdom"
+      ]
+    },
+    {
+      "id": "erbe-heimweg",
+      "text": "Masinissa setzt nach Mauretanien über und bittet den König dort so lange, bis der ihm viertausend Mann leiht, allerdings nur als Begleitung bis zur Grenze. Dort sammeln sich ungefähr fünfhundert Numidier um ihn. Es sind weniger, als er gehofft hat, und die Geliehenen muss er nach Hause schicken.",
+      "see": "The strait; a lone ship; a man kneels before a Moorish king; at a border stone a long column turns back, five hundred riders remain",
+      "facts": [
+        "livy-masinissa-wins-his-fathers-kingdom"
+      ]
+    },
+    {
+      "id": "erbe-sieg",
+      "text": "Er greift trotzdem an. Schon nach dem ersten kleinen Erfolg strömen ihm die alten Soldaten seines Vaters zu, und mit ihnen besiegt er ein deutlich größeres Heer. Dem Rivalen verzeiht er, seinen jungen Verwandten holt er an den Hof zurück. Nun ist Masinissa König der Massylier.",
+      "see": "Grey-haired riders come in from the villages in twos and threes; a battle won; a boy is led back into the tent and given a seat",
+      "facts": [
+        "livy-masinissa-wins-his-fathers-kingdom"
+      ]
+    },
+    {
+      "id": "erbe-warnung",
+      "text": "Syphax hätte das vielleicht hingenommen, denn ihm war es ziemlich gleich, wer im Nachbarreich regierte. Aber an seinem Hof sitzt gerade der Karthager Hasdrubal, der Masinissa aus Spanien kennt. Diese Flamme, warnt er, muss man ersticken, solange sie klein ist.",
+      "see": "Two men by a brazier; one presses a lid on a small flame; through the door the eastern hills",
+      "facts": [
+        "livy-masinissa-lives-by-robbery"
+      ]
+    },
+    {
+      "id": "erbe-niederlage",
+      "text": "Also marschiert Syphax, und diesmal ist er der Stärkere. Schon im ersten Kampf wird Masinissa geschlagen, und mit ein paar Reitern entkommt er auf einen Berg. Einige Familien folgen ihm mit ihren Zelten und Herden, aber sein übriges Volk unterwirft sich dem Sieger.",
+      "see": "The western banner rolls over the eastern realm; on a green mountain a few tents and cattle",
+      "facts": [
+        "livy-masinissa-lives-by-robbery",
+        "hoyos-syphax-takes-all-numidia"
+      ]
+    },
+    {
+      "id": "raeuber-berg",
+      "text": "Aus dem König wird ein Räuber. Der Berg hat Wasser und Gras, und für Menschen, die von Milch und Fleisch leben, ist das genug. Erst nachts und dann ganz offen gehen seine Leute auf Raubzug, am liebsten bei den Karthagern, denn dort gibt es mehr zu holen.",
+      "see": "Night: riders slip down a gorge; a burning barn; by day the same riders drive cattle along an open road",
+      "facts": [
+        "livy-masinissa-lives-by-robbery"
+      ]
+    },
+    {
+      "id": "raeuber-kueste",
+      "text": "Bald sind sie so frech, dass sie ihre Beute an der Küste an Händler verkaufen, die eigens dafür mit Schiffen kommen. Karthago verliert dabei mehr Menschen als in manchem richtigen Krieg und beschwert sich bei Syphax. Doch der findet es unter der Würde eines Königs, einem Räuber durch die Berge nachzulaufen, und schickt nur einen seiner Offiziere.",
+      "see": "A beach market: cattle, captives and sacks go up a gangplank, coins are counted; at court a Punic envoy talks fast, the king waves over an officer",
+      "facts": [
+        "livy-masinissa-lives-by-robbery",
+        "livy-masinissa-swims-for-his-life"
+      ]
+    },
+    {
+      "id": "raeuber-tal",
+      "text": "Der Mann versteht sein Handwerk. Er überrascht die Räuber, treibt sie auf den Gipfel und sperrt sie in ein enges Tal, dessen beide Ausgänge er besetzt. Masinissa findet einen gewundenen Bergpfad, den seine Verfolger nicht kennen, und kommt mit fünfzig Reitern heraus. Doch in der Ebene holt man ihn ein, nur vier Männer bleiben ihm, und vor ihnen liegt der Fluss.",
+      "see": "A narrow valley, both mouths blocked by spearmen; fifty horses slide down a steep face; on the plain the ring closes; five riders break out toward the river",
+      "facts": [
+        "livy-masinissa-swims-for-his-life"
+      ]
+    },
+    {
+      "id": "raeuber-hoehle",
+      "text": "Tagelang liegt der Totgeglaubte in einer Höhle und legt Kräuter auf seine Wunde, während seine zwei letzten Begleiter für ihn stehlen gehen. Sobald er wieder reiten kann, macht er sich auf den Weg zurück. Mit nicht mehr als vierzig Mann erscheint er unter seinem Volk und sagt, wer er ist.",
+      "see": "A cave, a thin fire, crushed leaves on a wound; two men come in with a stolen lamb; then a rider pulls back his cloak in front of a village",
+      "facts": [
+        "livy-masinissa-swims-for-his-life"
+      ]
+    },
+    {
+      "id": "raeuber-rueckkehr",
+      "text": "Die Leute hatten ihn für tot gehalten, und nun steht er vor ihnen. Innerhalb weniger Tage hat er sechstausend Mann zu Fuß und viertausend zu Pferd. Er holt sich sein Reich zurück, plündert auch noch beim Nachbarn und stellt sich dann an einem günstigen Platz in den Bergen auf.",
+      "see": "People run together from the tents; the forty become thousands; a new line of men on a ridge between two towns",
+      "facts": [
+        "livy-masinissa-swims-for-his-life"
+      ]
+    },
+    {
+      "id": "raeuber-vermina",
+      "text": "Diesmal kommt der König selbst und greift von vorn an, den Hang hinauf. In der Nacht hat er aber seinen Sohn mit einem zweiten Heer losgeschickt, und der fällt den Massyliern nun in den Rücken. Masinissa ist eingeschlossen, und sein Heer geht unter. Er sammelt zweihundert Reiter um sich, teilt sie in drei Gruppen, nennt ihnen einen Treffpunkt und lässt sie losreiten.",
+      "see": "The ridge from above: a big army climbs in front, a second one appears behind; in the shrinking middle two hundred riders form three wedges",
+      "facts": [
+        "livy-masinissa-breaks-out-with-two-hundred"
+      ]
+    },
+    {
+      "id": "raeuber-syrte",
+      "text": "Nur seine Gruppe kommt durch. Der Sohn des Königs bleibt ihm auf den Fersen, doch Masinissa wechselt so lange den Weg, bis der Verfolger aufgibt. Mit sechzig Mann erreicht er die Küste an der Kleinen Syrte, und dort bleibt er, bis die Römer nach Afrika kommen.",
+      "see": "Three wedges ride; two are swallowed; tracks zigzag over the map to a flat, empty shore; sixty men look at the sea",
+      "facts": [
+        "livy-masinissa-breaks-out-with-two-hundred",
+        "livy-masinissa-urges-haste"
+      ]
+    },
+    {
+      "id": "ehe-tafel",
+      "text": "Inzwischen warben Rom und Karthago um Syphax. Scipio und Hasdrubal hatten am selben Tag an seinem Tisch gelegen, und am Ende schloss der König ein Bündnis mit Scipio.",
+      "see": "A harbour, two squadrons enter side by side; a table, a king between two guests on one couch; hands clasped",
+      "facts": [
+        "livy-enemies-on-one-couch"
+      ]
+    },
+    {
+      "id": "ehe-sophoniba",
+      "text": "Aber Hasdrubal hatte etwas, das Scipio nicht bieten konnte. Er gab Syphax seine Tochter Sophoniba zur Frau und beeilte sich mit der Hochzeit, solange der König verliebt war. Vermutlich hat Syphax auch gerechnet und Karthago in Afrika für die bessere Wette gehalten, und seitdem kämpft er gegen Rom.",
+      "see": "A wedding by torchlight; the bride's father watches the king, not the bride; on the map the western realm changes its border colour",
+      "facts": [
+        "livy-syphax-marries-hasdrubals-daughter",
+        "hoyos-syphax-gets-sophoniba",
+        "syphax-stays-for-his-wife"
+      ]
+    },
+    {
+      "id": "ehe-jetzt",
+      "text": "Nun hat Syphax erst sein Lager im Feuer und dann auch noch eine Schlacht verloren. Er ist nach Hause geflohen, und nach ungefähr fünfzehn Tagen sind Laelius und Masinissa in Numidien angekommen. Die Massylier nehmen ihren König mit offenen Armen auf, und die Besatzungen des Syphax müssen abziehen.",
+      "see": "Campaign map: two banners march west for fifteen days; in the eastern realm gates open and people run out toward the riders",
+      "facts": [
+        "livy-syphax-drills-a-raw-army",
+        "celtiberians-die-where-they-stand",
+        "livy-roman-foot-stops-the-numidian-horse",
+        "numidians-think-the-fire-an-accident"
+      ]
+    },
+    {
+      "id": "schlacht-heer",
+      "text": "Syphax könnte jetzt in seinem alten Reich bleiben und abwarten. Doch seine Frau und sein Schwiegervater drängen ihn, und Menschen und Pferde hat er genug. Er verteilt Waffen an alle, die kämpfen können, und ordnet sie so, wie er es einst von den Römern gelernt hat.",
+      "see": "A courtyard full of men; spears handed out from carts; the king rides along lines that look almost Roman",
+      "facts": [
+        "livy-syphax-drills-a-raw-army",
+        "livy-syphax-asks-for-a-drillmaster",
+        "livy-statorius-trains-numidian-foot"
+      ]
+    },
+    {
+      "id": "schlacht-schwaeche",
+      "text": "Das Heer ist so groß wie das vorige, aber fast alle darin sind Anfänger. Hinter den Reitern von Laelius und Masinissa rücken schon die Legionen an. Allerdings müssen diese Reiter erst einmal so lange durchhalten.",
+      "see": "Side by side: a boy holds a shield too high; a veteran tightens a strap without looking; far behind the riders a dust cloud on the road",
+      "facts": [
+        "livy-syphax-drills-a-raw-army",
+        "livy-roman-foot-stops-the-numidian-horse"
+      ]
+    },
+    {
+      "id": "schlacht-beginn",
+      "text": "Es fängt klein an. Ein paar Reiter wagen sich vor, um den Gegner auszuspähen, und werden mit Speeren vertrieben. Beide Seiten schicken Hilfe, die Verlierer kommen aus Zorn zurück und die Sieger aus Zuversicht. Am Ende kämpft die ganze Reiterei auf beiden Seiten.",
+      "see": "A handful of riders, a volley of javelins, then twenty, then hundreds; the space between the camps fills with horses",
+      "facts": [
+        "livy-roman-foot-stops-the-numidian-horse"
+      ]
+    },
+    {
+      "id": "schlacht-druck",
+      "text": "Und zuerst sieht es so aus, als würde die Menge entscheiden. Welle auf Welle schickt Syphax nach vorn, so viele Reiter, dass man sie kaum noch aufhalten kann.",
+      "see": "From above: the western mass bulges forward, the smaller line bends back toward the camp",
+      "facts": [
+        "livy-roman-foot-stops-the-numidian-horse",
+        "livy-syphax-drills-a-raw-army"
+      ]
+    },
+    {
+      "id": "schlacht-luecken",
+      "text": "Da öffnen sich zwischen den Reitern Lücken, und in den Lücken steht plötzlich römisches Fußvolk. So etwas haben die Numidier noch nicht erlebt, und ihr Ansturm wird langsamer, stockt und steht.",
+      "see": "Light Roman foot run up between the squadrons and set their shields; galloping horses shy, rear and bunch up",
+      "facts": [
+        "livy-roman-foot-stops-the-numidian-horse"
+      ]
+    },
+    {
+      "id": "schlacht-flucht",
+      "text": "Jetzt fassen auch die Reiter der Römer wieder Mut und greifen an. Hinter ihnen tauchen die Feldzeichen der Legionen auf, und das genügt. Die Männer des Syphax denken an ihre früheren Niederlagen, oder sie erschrecken vor dem, was sie sehen, und sie warten den Angriff nicht ab.",
+      "see": "The standards rise over the brow of a hill; the western mass turns from the front ranks backwards",
+      "facts": [
+        "livy-roman-foot-stops-the-numidian-horse",
+        "livy-syphax-drills-a-raw-army"
+      ]
+    },
+    {
+      "id": "schlacht-fang",
+      "text": "Syphax reitet nach vorn, dicht an den Feind heran. Er hofft, dass seine Leute sich schämen, wenn sie ihren König in Gefahr sehen. Doch sein Pferd wird schwer verwundet und wirft ihn ab, und er wird überwältigt. Man schleppt ihn lebend vor Laelius, und niemanden freut dieser Anblick mehr als Masinissa.",
+      "see": "The king rides alone toward the Roman line, arms wide; the horse goes down; hands grab him; he is pushed before two men on horseback",
+      "facts": [
+        "syphax-captured"
+      ]
+    },
+    {
+      "id": "cirta-bitte",
+      "text": "Nach langer Zeit hat Masinissa das Reich seiner Väter zurück. Man könnte jetzt feiern, und Masinissa sagt selbst, dass er nichts lieber täte, als in Ruhe durch sein wiedergewonnenes Land zu reiten. Aber auch wer Glück hat, sagt er, darf keine Zeit verlieren. Er bittet Laelius um die Reiter und um den Gefangenen.",
+      "see": "Masinissa points west along a road; Laelius nods; a chained man is lifted onto a horse",
+      "facts": [
+        "livy-cirta-opens-its-gates",
+        "syphax-captured",
+        "livy-masinissa-marries-the-captive-queen"
+      ]
+    },
+    {
+      "id": "cirta-mauer",
+      "text": "Die Hauptstadt des Syphax heißt Cirta, und als Masinissa davor erscheint, wissen die führenden Männer noch nicht, was mit ihrem König geschehen ist. Er ruft die angesehensten Bürger heraus, er redet ihnen zu und er droht, und nichts davon hilft. Dann lässt er ihnen ihren König zeigen, in Ketten.",
+      "see": "A city on high rock, closed gates; elders on the road shake their heads; the ranks part and a man in chains is led forward",
+      "facts": [
+        "livy-cirta-opens-its-gates",
+        "hoyos-towns-of-syphax"
+      ]
+    },
+    {
+      "id": "cirta-tor",
+      "text": "Auf den Mauern beginnt ein Weinen. Die einen laufen von ihren Posten weg, die anderen überlegen, wie sie sich mit dem Sieger gut stellen können, und das Tor geht auf. Masinissa lässt die Ausgänge besetzen, damit niemand entkommt, und er selbst reitet im Galopp zum Palast.",
+      "see": "Women and men on the wall cover their faces; the gate swings; riders fan out along the wall, one gallops straight up the main street",
+      "facts": [
+        "livy-cirta-opens-its-gates"
+      ]
+    },
+    {
+      "id": "cirta-schwelle",
+      "text": "Am Eingang kommt ihm Sophoniba entgegen. Sie sieht mehrere bewaffnete Männer und erkennt an Waffen und Kleidung, welcher von ihnen der König ist. Vor ihm fällt sie auf die Knie, eine junge und sehr schöne Frau.",
+      "see": "A palace threshold; armed men in a half circle; a woman walks past the first two and kneels before the third",
+      "facts": [
+        "livy-sophoniba-begs-masinissa"
+      ]
+    },
+    {
+      "id": "cirta-bitten",
+      "text": "Bei Livius sagt sie, dass die Götter ihn zum Herrn über ihr Leben gemacht haben und dass sie sich einem Mann aus Numidien lieber anvertraut als einem Fremden. Nur eines soll er ihr versprechen: Kein Römer darf über sie bestimmen. Und wenn es keinen anderen Weg gibt, dann soll er sie töten.",
+      "see": "Her hand on his right hand; behind him, small, the Roman standards on the road below the city",
+      "facts": [
+        "livy-sophoniba-begs-masinissa"
+      ]
+    },
+    {
+      "id": "cirta-hand",
+      "text": "Masinissa gibt ihr die Hand darauf. Erst danach denkt er darüber nach, wie er das halten soll, denn Laelius ist schon auf dem Weg hierher, und für die Römer ist sie eine Gefangene. Er findet nur einen Ausweg, und noch am selben Tag heiratet er sie.",
+      "see": "He walks up and down in a hall; through the window the dust of the approaching column; servants run with torches and garlands",
+      "facts": [
+        "livy-sophoniba-begs-masinissa",
+        "livy-masinissa-marries-the-captive-queen",
+        "livy-scipio-takes-sophoniba-from-masinissa"
+      ]
+    },
+    {
+      "id": "cirta-laelius",
+      "text": "Als Laelius eintrifft, ist die Hochzeit vorbei, und er ist so verärgert, dass er die Braut sofort zu den anderen Gefangenen stecken will. Masinissa bittet ihn, die Entscheidung Scipio zu überlassen. Laelius lässt sich darauf ein und schickt Syphax voraus ins Lager.",
+      "see": "Laelius in the doorway in dusty armour, wedding torches still burning; an argument; a guarded wagon leaves the city eastward",
+      "facts": [
+        "livy-masinissa-marries-the-captive-queen"
+      ]
+    },
+    {
+      "id": "lager-ketten",
+      "text": "Im Lager laufen die Soldaten zusammen, als wäre es ein Triumphzug. Vorn geht Syphax in Ketten, hinter ihm die Vornehmen seines Volkes. Für diesen Mann, erzählen sie einander, ist Scipio mit zwei Schiffen nach Afrika gefahren, denn zwei Großmächte haben um ihn geworben.",
+      "see": "The camp street lined with soldiers; a big man in chains walks in front; heads lean together",
+      "facts": [
+        "livy-syphax-blames-his-wife",
+        "livy-syphax-blames-his-wife",
+        "livy-enemies-on-one-couch"
+      ]
+    },
+    {
+      "id": "lager-frage",
+      "text": "Auch Scipio hat nicht vergessen, dass er an seinem Tisch gesessen hat. Er fragt ihn, warum er das Bündnis gebrochen hat. Syphax gibt zu, dass es Wahnsinn war, aber der Wahnsinn hat nicht mit dem Krieg begonnen, sagt er. Er begann an dem Tag, an dem eine Karthagerin in sein Haus kam.",
+      "see": "Scipio stands up as the prisoner enters; two men who once shared a couch, now with a chain between them",
+      "facts": [
+        "livy-syphax-blames-his-wife",
+        "livy-enemies-on-one-couch"
+      ]
+    },
+    {
+      "id": "lager-gift",
+      "text": "Mit den Fackeln dieser Hochzeit hat auch sein Palast zu brennen begonnen, so lässt Livius ihn reden, und sie selbst hat ihm die Waffen gegen seinen Gast angelegt. Nur einen Trost hat er noch, denn dieselbe Frau sitzt jetzt im Haus seines schlimmsten Feindes. Und Masinissa, sagt er, ist nicht klüger als er, sondern nur jünger.",
+      "see": "Wedding torches turn into a burning roof; then the same torches at the door of Cirta",
+      "facts": [
+        "livy-syphax-blames-his-wife",
+        "livy-masinissa-marries-the-captive-queen"
+      ]
+    },
+    {
+      "id": "lager-sorge",
+      "text": "Man kann das für die Eifersucht eines Besiegten halten, aber Scipio nimmt es ernst. Diese Frau, so heißt es, hat den Römern schon einen König abspenstig gemacht, und nun ist sie mit dem nächsten verheiratet.",
+      "see": "Scipio alone over a map; two rider pieces; he moves one off the board and keeps his finger on the other",
+      "facts": [
+        "livy-syphax-blames-his-wife",
+        "livy-scipio-takes-sophoniba-from-masinissa",
+        "livy-masinissa-honoured-as-king"
+      ]
+    },
+    {
+      "id": "lager-gespraech",
+      "text": "Als Masinissa ins Lager kommt, lobt Scipio ihn zuerst vor allen Offizieren, und dann nimmt er ihn beiseite. Er spricht davon, dass einem jungen Mann die eigenen Leidenschaften gefährlicher werden können als der Feind. Syphax ist unter römischer Führung besiegt worden, und deshalb gehört alles, was sein war, dem römischen Volk. Auch seine Frau.",
+      "see": "A cheer in front of the tent; then two men behind it, one talking, one looking at the ground",
+      "facts": [
+        "livy-scipio-takes-sophoniba-from-masinissa"
+      ]
+    },
+    {
+      "id": "lager-traenen",
+      "text": "Masinissa wird rot, und dann kommen ihm die Tränen. Er wird gehorchen, sagt er, und er bittet nur darum, dass man an sein Versprechen denkt, soweit das möglich ist. Danach geht er in sein Zelt und schickt alle hinaus, und wer draußen steht, hört ihn lange stöhnen.",
+      "see": "A tent from outside, evening; the flap falls; two guards look at each other",
+      "facts": [
+        "livy-scipio-takes-sophoniba-from-masinissa",
+        "livy-sophoniba-drinks-the-poison"
+      ]
+    },
+    {
+      "id": "lager-becher",
+      "text": "Könige haben in dieser Zeit für den Notfall Gift bei sich. Schließlich ruft Masinissa den Diener, der es verwahrt, und lässt einen Becher mischen. Sophoniba soll wissen, dass er sein erstes Versprechen gern gehalten hätte, das eines Ehemanns. Nun hält er das zweite, denn sie wird den Römern nicht lebend in die Hände fallen.",
+      "see": "A small flask, a cup, a hand that hesitates; a servant walks through the camp with a covered cup",
+      "facts": [
+        "livy-sophoniba-drinks-the-poison"
+      ]
+    },
+    {
+      "id": "lager-tod",
+      "text": "Sie nimmt den Becher aus der Hand des Dieners. Dieses Hochzeitsgeschenk nimmt sie an, sagt sie bei Livius, wenn ihr Mann ihr kein besseres geben kann. Er soll aber wissen, dass sie leichter gestorben wäre, hätte sie nicht noch so kurz vorher geheiratet. Dann trinkt sie den Becher aus, ohne ein Zeichen von Furcht.",
+      "see": "The woman stands; she takes the cup, speaks two sentences to the servant, drinks; the empty cup is put down",
+      "facts": [
+        "livy-sophoniba-drinks-the-poison"
+      ]
+    },
+    {
+      "id": "lager-preis",
+      "text": "Scipio erschrickt, als er davon hört, denn er weiß nicht, was Masinissa jetzt noch anstellen könnte. Er tröstet ihn und tadelt ihn ein wenig. Am nächsten Tag nennt er ihn vor dem ganzen Heer zum ersten Mal einen König und gibt ihm einen goldenen Kelch, ein Zepter aus Elfenbein und das Gewand, das in Rom ein Feldherr beim Triumph trägt. Von nun an darf Masinissa auf ganz Numidien hoffen.",
+      "see": "Morning assembly; a young man in a purple embroidered robe on a Roman chair, an ivory staff across his knees, his face still",
+      "facts": [
+        "livy-masinissa-honoured-as-king"
+      ]
+    },
+    {
+      "id": "ende-aelteste",
+      "text": "Nun kommen dreißig Männer aus dem engsten Rat Karthagos in Scipios Lager, werfen sich vor ihm auf den Boden und schieben die Schuld auf Hannibal und seine Anhänger. Scipio nennt seine Bedingungen, und obwohl sie hart sind, nehmen die Karthager jede einzelne davon an.",
+      "see": "Thirty old men in long robes lie face down before a Roman chair; a clerk reads from a tablet; they nod at every line",
+      "facts": [
+        "livy-carthages-elders-throw-themselves-down",
+        "livy-scipios-peace-terms-of-203",
+        "livy-carthage-plays-for-time"
+      ]
+    },
+    {
+      "id": "ende-zeit",
+      "text": "Doch sie sagen nur ja, weil sie Zeit brauchen, denn andere Gesandte sind längst unterwegs nach Italien. Dort steht der Mann, auf den sie noch hoffen. Es ist derselbe, dem sie hier gerade die Schuld gegeben haben.",
+      "see": "The old men get up and dust their knees; the camera leaves over the sea to the toe of Italy, where one camp still burns its fires",
+      "facts": [
+        "livy-carthage-plays-for-time",
+        "livy-carthages-elders-throw-themselves-down",
+        "carthage-recalls-hannibal-after-the-great-plains"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,416 @@
+{
+  "title": "Heimruf: nach den zehn Regeln",
+  "language": "de",
+  "beats": [
+    {
+      "id": "auftakt-boten",
+      "text": "An der Südspitze Italiens stehen Gesandte aus Karthago vor Hannibal und richten ihm einen Befehl aus. Er knirscht mit den Zähnen, er stöhnt, und beinahe kommen ihm die Tränen. So erzählt man es sich später, und Livius schreibt es auf. Die Männer haben ihm gesagt, dass er nach Hause kommen soll.",
+      "see": "A headland at the toe of Italy; a camp above the sea; three men in long robes in front of a tent; the man facing them turns his head away",
+      "facts": [
+        "hannibal-recalled",
+        "livy-hannibal-blames-carthages-senate",
+        "carthage-recalls-hannibal-after-the-great-plains"
+      ]
+    },
+    {
+      "id": "auftakt-frage",
+      "text": "Kein römisches Heer hat ihn aus diesem Land vertreiben können, und nun soll ihn ein Beschluss seiner eigenen Stadt hinausbringen. Doch in derselben Stadt hat man gerade um Frieden gebeten und ihm die Schuld an diesem Krieg gegeben. So sind zwei Dinge zugleich unterwegs, der Friede und Hannibal.",
+      "see": "The campaign map: one ship leaves Carthage northward to Italy, another carries olive branches to Rome; both lines crawl across the sea",
+      "facts": [
+        "livy-carthages-elders-throw-themselves-down",
+        "livy-carthage-plays-for-time",
+        "carthage-recalls-hannibal-after-the-great-plains",
+        "livy-hannibal-blames-carthages-senate",
+        "livy-fabius-warned-of-hannibal-at-home"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge siebenundzwanzig: Heimruf.",
+      "see": "The title over the headland, the sea behind it empty",
+      "facts": [
+        "hannibal-recalled"
+      ]
+    },
+    {
+      "id": "uhren-knie",
+      "text": "In Afrika liegen dreißig der angesehensten Männer Karthagos in Scipios Zelt auf dem Boden. Man hat ihnen den König Syphax genommen, dem sie beinahe mehr zutrauten als den eigenen Heeren, und seither wagt in der Stadt niemand mehr vom Krieg zu reden. Sie leugnen die Schuld nicht, aber angefangen, sagen sie, haben Hannibal und seine Anhänger.",
+      "see": "Thirty old men face down on a carpet; one lifts his head and points north over the sea",
+      "facts": [
+        "livy-carthages-elders-throw-themselves-down",
+        "syphax-captured"
+      ]
+    },
+    {
+      "id": "uhren-bedingungen",
+      "text": "Scipio sagt ihnen, dass er wegen des Sieges gekommen ist und nicht wegen eines Vertrags. Aber er nennt seinen Preis, und Karthago soll alle Gefangenen und Überläufer herausgeben und seine Heere aus Italien und Gallien abziehen. Es soll auf Spanien und die Inseln verzichten und bis auf zwanzig alle Kriegsschiffe abliefern. Dazu kommen große Mengen Getreide und eine große Summe Geld.",
+      "see": "A clerk reads; on the map the Punic colour drains from Italy, Gaul, Spain, the islands; a harbour full of warships empties to twenty",
+      "facts": [
+        "livy-scipios-peace-terms-of-203",
+        "livy-carthages-elders-throw-themselves-down"
+      ]
+    },
+    {
+      "id": "uhren-spiel",
+      "text": "Drei Tage haben sie Zeit, um darüber nachzudenken, und sie nehmen alles an. Bei Livius ist das nur ein Spiel, denn sie wollen Zeit gewinnen, bis Hannibal mit seinem Heer in Afrika steht. Vielleicht wollten manche den Frieden auch wirklich, denn schon bevor Hannibal nach Spanien ging, hatte er Gegner im Rat.",
+      "see": "Three sunrises over the camp at Tunes; the elders sign; behind their backs a messenger boat slips out of the harbour",
+      "facts": [
+        "livy-carthage-plays-for-time",
+        "livy-hanno-against-the-young-hannibal",
+        "livy-scipios-peace-terms-of-203"
+      ]
+    },
+    {
+      "id": "uhren-lauf",
+      "text": "Damit laufen zwei Uhren. Karthagos Gesandte reisen nach Rom, wo der Senat und das Volk dem Vertrag zustimmen müssen. Und seit dem Frühsommer sind andere Gesandte mit dem Befehl zur Heimkehr unterwegs, die einen zu Hannibal und die anderen zu seinem Bruder. Denn Hannibal ist nicht der Letzte seiner Familie in Italien.",
+      "see": "Split map: two lines set off, to Rome and to Italy; the second splits, one branch to Bruttium, one to the far north",
+      "facts": [
+        "treaty-of-203-approved-or-refused",
+        "livy-carthage-plays-for-time",
+        "mago-dies-at-sea",
+        "hoyos-transports-came-from-carthage",
+        "livy-mago-crucifies-magistrates"
+      ]
+    },
+    {
+      "id": "mago-lage",
+      "text": "Ganz im Norden, im Land der Insubrer, steht Hannibals Bruder Mago. Bei Cannae hat er mit Hannibal in der Mitte gekämpft, und danach schüttete er in Karthago die goldenen Ringe der toten Römer auf den Boden. Seine Verstärkung hat er nun beisammen, und es sind auch wieder Elefanten dabei.",
+      "see": "Campaign map: the plain of the Po; a Punic banner among Gallic villages; a flashback: a heap of gold rings on a stone floor",
+      "facts": [
+        "livy-mago-falls-from-the-line",
+        "mago-pours-the-rings",
+        "livy-mago-takes-genoa",
+        "punic-line-at-cannae",
+        "livy-carthage-reinforces-mago"
+      ]
+    },
+    {
+      "id": "mago-gegner",
+      "text": "Sein Auftrag war, sich mit Hannibal zu vereinigen. Doch ihm gegenüber stehen vier Legionen unter zwei Feldherren, und lange kommt keine Seite voran.",
+      "see": "Two lines on a flat field; the front swings a few paces one way and back; behind the Roman front two legions sit and wait",
+      "facts": [
+        "livy-mago-falls-from-the-line",
+        "livy-carthage-reinforces-mago"
+      ]
+    },
+    {
+      "id": "mago-reiter",
+      "text": "Die römischen Befehlshaber fürchten, dass der Feind mit jeder Stunde mutiger wird. Einer von ihnen holt die Reiter aller vier Legionen zusammen und lässt sie auf einmal losstürmen. Doch Mago hat seine Elefanten bereitgehalten, und kaum setzen sich die Pferde in Bewegung, schickt er sie ihnen entgegen.",
+      "see": "A block of horsemen gathers, starts at a trot; from behind the Punic line the grey backs of elephants push forward",
+      "facts": [
+        "livy-mago-falls-from-the-line"
+      ]
+    },
+    {
+      "id": "mago-elefanten",
+      "text": "Die Tiere trompeten, und schon ihr Anblick und ihr Geruch machen die Pferde scheu. Sie tragen ihre Reiter davon, und die Numidier überschütten sie mit Speeren. Auch das römische Fußvolk leidet, und eine der Legionen verliert so viele Leute, dass sie fast nur noch aus Scham stehen bleibt.",
+      "see": "Horses shy and scatter; Numidians on their heels; in the middle a legion shrinks to half its width and still stands",
+      "facts": [
+        "livy-mago-falls-from-the-line"
+      ]
+    },
+    {
+      "id": "mago-speere",
+      "text": "Die Römer schieben eine frische Legion hinein, Mago seine Gallier, und die Gallier halten nicht. Nun werfen die Männer der elften Legion ihre Speere auf die dicht gedrängten Elefanten, und kaum einer geht daneben. Vier Tiere stürzen, und die übrigen machen kehrt und trampeln durch die eigenen Reihen.",
+      "see": "A tight ring of spearmen; a volley at a few paces; elephants stagger, wheel and plough back through the Punic line",
+      "facts": [
+        "livy-mago-falls-from-the-line"
+      ]
+    },
+    {
+      "id": "mago-fall",
+      "text": "Selbst jetzt laufen Magos Männer nicht davon. Schritt für Schritt gehen sie zurück, ohne ihre Ordnung zu verlieren, solange sie ihn vorn kämpfen sehen. Dann trifft ihn eine Waffe durch den Oberschenkel. Er fällt, man trägt ihn halb tot vom Feld, und im selben Augenblick flieht das ganze Heer.",
+      "see": "A line walking backwards, shields up; at its head one man; he drops; the line dissolves within seconds",
+      "facts": [
+        "livy-mago-falls-from-the-line"
+      ]
+    },
+    {
+      "id": "mago-befehl",
+      "text": "In der folgenden Nacht bringen sie ihn fort, so schnell es seine Wunde erlaubt, bis an die ligurische Küste. Dort warten die Gesandten, und er soll sofort nach Afrika kommen, sein Bruder hat denselben Befehl erhalten. Mago lässt das Heer auf die Schiffe gehen und hofft wohl auch, dass ihm die See weniger Schmerzen macht als der Weg.",
+      "see": "Night: a litter carried over a pass; at dawn a bay with ships; robed men at the water; the litter goes up a gangplank",
+      "facts": [
+        "mago-dies-at-sea",
+        "livy-mago-falls-from-the-line"
+      ]
+    },
+    {
+      "id": "mago-tod",
+      "text": "Kurz hinter Sardinien stirbt er an seiner Wunde. Den Kopf seines Bruders Hasdrubal haben die Römer einst vor Hannibals Lager geworfen, und nun ist auch Mago tot. Hannibal weiß vermutlich noch nichts davon.",
+      "see": "A ship passes the long coast of Sardinia; a cloak is drawn over a face; the camera flies south-east to the camp in Bruttium",
+      "facts": [
+        "mago-dies-at-sea",
+        "hasdrubal-head-thrown"
+      ]
+    },
+    {
+      "id": "bruttium-lage",
+      "text": "Im Süden ist Hannibal das Land zu klein geworden. Von allem, was er nach Cannae in Italien gewonnen hatte, bleiben ihm nur noch wenige Städte in einem Winkel von Bruttium. Eine nach der anderen läuft zum Konsul über, weil sie den Krieg der Karthager von Tag zu Tag schwächer werden sieht. Die übrigen halten eher aus Furcht zu ihm als aus Treue.",
+      "see": "Campaign map: the red area of Hannibal's Italy shrinks year by year to a strip at the toe; towns blink over to the other side",
+      "facts": [
+        "livy-last-towns-in-bruttium",
+        "livy-hannibal-left-with-bruttium"
+      ]
+    },
+    {
+      "id": "bruttium-schlacht",
+      "text": "Vielleicht hat er sich hier noch ein letztes Mal gewehrt. Einer der römischen Geschichtsschreiber erzählt von einer Schlacht bei Kroton mit fünftausend Toten. Livius glaubt ihm nicht recht, denn entweder ist ein so großer Sieg schamlos erfunden, meint er, oder die anderen haben ihn vergessen aufzuschreiben.",
+      "see": "A battle drawn only in outline, grey and half transparent; it fades and the empty field remains",
+      "facts": [
+        "livy-last-battle-in-italy-uncertain"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "bruttium-heer",
+      "text": "Sein Heer aber hält noch immer zusammen. Es kommt aus vielen Völkern, oft fehlten ihm Geld und Brot, und doch hat man nie von einer Meuterei gehört. In Rom fürchtet man sich davor, diesem Heer noch einmal zu begegnen.",
+      "see": "Evening fires; men of many peoples, grey in their beards, mend shoes and share bread from one bowl",
+      "facts": [
+        "livy-no-mutiny-under-hannibal",
+        "livy-fabius-warned-of-hannibal-at-home",
+        "livy-plague-and-hunger-in-bruttium"
+      ]
+    },
+    {
+      "id": "bruttium-worte",
+      "text": "Und dann stehen die Gesandten vor ihm. Livius hat ihm die Antwort in den Mund gelegt. Jahrelang, sagt er, haben sie ihm weder Männer noch Geld geschickt, um ihn auf diese Weise nach Hause zu zerren, und jetzt rufen sie ihn wenigstens offen. Nicht das römische Volk, das er so oft geschlagen hat, habe Hannibal besiegt, sondern der Neid im Senat von Karthago.",
+      "see": "Back at the tent of the opening; the envoys stand with lowered eyes; behind him the sea; he speaks and they do not answer",
+      "facts": [
+        "livy-hannibal-blames-carthages-senate",
+        "hannibal-recalled"
+      ]
+    },
+    {
+      "id": "bruttium-hanno",
+      "text": "Dabei fällt auch ein Name aus Karthago, Hanno. Der alte Gegner seiner Familie hatte einst gewarnt, dass aus einem kleinen Feuer ein großer Brand werden kann, und damit den jungen Hannibal gemeint. Bei Livius sagt Hannibal nun, dass Hanno sein Haus zerstört hat und dafür ganz Karthago als Trümmerhaufen brauchte.",
+      "see": "Split: a young man boards a ship, long ago, an old senator with raised hand; then the city of Carthage under a dark cloud",
+      "facts": [
+        "livy-hanno-against-the-young-hannibal",
+        "livy-hannibal-blames-carthages-senate"
+      ]
+    },
+    {
+      "id": "bruttium-recht",
+      "text": "So einfach ist es nicht gewesen, denn Karthago hatte Heere geschickt, nur gingen sie nach Spanien und Sardinien, und fast nichts davon kam bei ihm an. Und dass er in Italien blieb, als Scipio in Afrika landete, hatte wohl eher mit der Politik zu Hause zu tun als mit dem Krieg. Jetzt aber gehorcht er, so bitter es ihm wird.",
+      "see": "Map of the war: fleets go from Carthage to Spain, Sicily, Sardinia; one thin line to Italy; he hands the scroll back and nods",
+      "facts": [
+        "hoyos-why-hannibal-stays-in-italy",
+        "livy-hannibal-blames-carthages-senate",
+        "hoyos-transports-came-from-carthage",
+        "hoyos-one-reinforcement",
+        "livy-carthage-votes-reinforcements"
+      ]
+    },
+    {
+      "id": "abzug-schiffe",
+      "text": "Doch wie bringt man ein Heer über das Meer, wenn der Feind ringsum lagert? Die Konsuln sind ausdrücklich angewiesen, ihn nicht fortzulassen. Bei Livius hat er die Schiffe schon bauen lassen, weil er den Befehl kommen sah. Wahrscheinlicher ist, dass die meisten aus Karthago kamen, denn eine ganze Flotte hätten die Römer am Strand kaum übersehen.",
+      "see": "A beach with a few half-built hulls; Roman scouts on a ridge; then sails on the horizon, dozens",
+      "facts": [
+        "hoyos-transports-came-from-carthage",
+        "livy-rome-forgets-to-give-thanks"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "abzug-warten",
+      "text": "Deshalb vergeht der Sommer. Vom Befehl bis zur Abfahrt dauert es wohl etwa vier Monate, und vielleicht wartet man in dieser Zeit auch noch auf Nachricht vom Frieden.",
+      "see": "The two lines from the opening on the map: one is at Puteoli, the other still at the headland; the sun moves over both",
+      "facts": [
+        "hoyos-transports-came-from-carthage",
+        "livy-young-envoys-know-no-old-treaty",
+        "livy-rome-forgets-to-give-thanks"
+      ]
+    },
+    {
+      "id": "abzug-auswahl",
+      "text": "Nicht alle nimmt er mit. Hannibal sucht die kräftigsten Männer aus. Wer ihm nichts nützt, kommt in die letzten Städte, die ihm geblieben sind, angeblich als Besatzung. Auch die Pferde müssen sterben, dreitausend sollen es gewesen sein, denn auf den Schiffen ist kein Raum für sie.",
+      "see": "The beach: men file past a table, some sent left to the ships, some right to a road inland; behind the dunes a line of horses, and then none",
+      "facts": [
+        "livy-last-towns-in-bruttium",
+        "hoyos-transports-came-from-carthage",
+        "hoyos-temple-massacre-doubtful"
+      ]
+    },
+    {
+      "id": "abzug-reiter",
+      "text": "Das wird ihm noch fehlen. Mit Reitern hat er bei Cannae gewonnen, und er wird ohne sie in Afrika ankommen, wo Masinissa auf Scipios Seite steht.",
+      "see": "Empty bridles hung on a fence by the sea; cut to a plain in Numidia black with horses",
+      "facts": [
+        "hoyos-temple-massacre-doubtful",
+        "hasdrubal-turns-on-the-rear",
+        "livy-masinissa-honoured-as-king"
+      ]
+    },
+    {
+      "id": "abzug-tempel",
+      "text": "In Bruttium steht der Tempel der Juno Lacinia, den bis zu diesem Tag noch niemand entweiht hat. Dort hat Hannibal selbst den Altar mit der Liste seiner Taten aufgestellt. Nun sollen sich dort Italiker versteckt haben, die nicht mit nach Afrika wollten. Livius schreibt, dass man sie im Tempel selbst umgebracht hat.",
+      "see": "A white temple on a cape; an altar with a bronze tablet beside it; men run up the steps and push the doors shut from inside",
+      "facts": [
+        "livy-killing-at-the-temple-of-juno-lacinia",
+        "lacinium-altar-livy"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "abzug-zweifel",
+      "text": "Vieles spricht dagegen, denn vielleicht ist aus den getöteten Pferden mit der Zeit ein Massaker an Menschen geworden, vielleicht gab es auch eine kleine Meuterei. Die übrigen Männer aus Italien, die mit ihm gehen, werden jedenfalls in seiner letzten Schlacht länger zu ihm stehen als alle anderen.",
+      "see": "The same temple doors open; the hall is empty; outside, the horses' tracks lead into the dunes; the men go aboard, one after the other",
+      "facts": [
+        "hoyos-temple-massacre-doubtful",
+        "livy-killing-at-the-temple-of-juno-lacinia"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "abzug-blick",
+      "text": "Im Herbst legen die Schiffe ab. Kaum je hat ein Verbannter seine Heimat so traurig verlassen wie Hannibal das Land seiner Feinde, so erzählt man sich. Immer wieder schaut er zurück zur Küste, und er verflucht sich dafür, dass er seine Soldaten nicht damals, gleich nach Cannae, nach Rom geführt hat.",
+      "see": "The stern of a ship; a man in a cloak, seen from behind, the coast sinking; for a moment the plain of Cannae lies over the water",
+      "facts": [
+        "livy-hannibal-looks-back-at-italy",
+        "hoyos-transports-came-from-carthage"
+      ]
+    },
+    {
+      "id": "abzug-maharbal",
+      "text": "Genau das hatte ihm sein Reiterführer Maharbal gleich nach der Schlacht vorgeworfen. Er verstehe zu siegen, aber nicht, den Sieg zu nutzen. Ob diese Worte je gefallen sind, ist zweifelhaft. Aber jetzt könnte Hannibal sie vor dieser Küste selbst gesprochen haben.",
+      "see": "Flashback in a few lines: a rider points toward Rome, a man shakes his head; back on the ship the coast is a thin grey stroke",
+      "facts": [
+        "maharbal-know-how-to-conquer",
+        "goldsworthy-maharbal-scene-doubted",
+        "livy-hannibal-looks-back-at-italy"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "rom-vater",
+      "text": "Nach Rom kommt in dieser Zeit ein Konsul mit zwei befreiten Gefangenen. Der eine ist sein Vater, und der andere wurde mit ihm zusammen gefangen. Fast sechzehn Jahre haben sie bei den Galliern als Sklaven gelebt. Der Sohn hat sie befreit und führt sie nun links und rechts neben sich nach Hause.",
+      "see": "The Flaminian gate; a consul on foot, two thin old men at his arms; people stop talking and make way",
+      "facts": [
+        "livy-prisoner-of-sixteen-years-comes-home"
+      ]
+    },
+    {
+      "id": "rom-vergessen",
+      "text": "So lange dauert dieser Krieg schon. Als endlich die Nachricht eintrifft, dass beide Brüder Italien verlassen haben, freut man sich und erschrickt zugleich. Die Konsuln hätten sie aufhalten sollen, und nun hängt alles an einem Heer und an einem Feldherrn.",
+      "see": "A messenger in the forum; heads turn, someone cheers, the cheer dies; eyes go to the south",
+      "facts": [
+        "livy-rome-forgets-to-give-thanks",
+        "livy-prisoner-of-sixteen-years-comes-home",
+        "livy-fabius-warned-of-hannibal-at-home"
+      ]
+    },
+    {
+      "id": "rom-dank",
+      "text": "Im Senat stehen einige Alte auf und erinnern daran, wie man die Hände zum Himmel gehoben und gefragt hat, ob man den Tag noch erleben wird, an dem Italien frei von Feinden ist. Jetzt ist der Tag da, und niemand denkt daran, den Göttern zu danken. Daraufhin beschließen sie fünf Tage lang Dankfeste in allen Tempeln.",
+      "see": "Old senators on their feet; young ones look at the floor; then temple doors open along a street, smoke rises from many altars",
+      "facts": [
+        "livy-rome-forgets-to-give-thanks"
+      ]
+    },
+    {
+      "id": "rom-gesandte",
+      "text": "Auch Karthagos Gesandte erreichen Italien. Man lässt sie nicht in die Stadt, sie müssen vor den Mauern warten und werden in einem Tempel angehört. Auch hier schieben sie alles auf Hannibal, denn ohne Erlaubnis habe er den Ebro und die Alpen überschritten, und eigentlich, sagen sie bei Livius, gelte zwischen beiden Städten noch immer der alte Friede.",
+      "see": "A villa outside the walls, guards at the door; then a temple hall, rows of togas, a small group in foreign robes in the middle",
+      "facts": [
+        "livy-young-envoys-know-no-old-treaty",
+        "livy-rome-forgets-to-give-thanks"
+      ]
+    },
+    {
+      "id": "rom-alt",
+      "text": "Einige alte Senatoren haben diesen Frieden noch selbst miterlebt, damals nach dem ersten Krieg, und fragen nach. Die Gesandten geben zu, dass sie zu jung sind, um sich daran zu erinnern. Da ruft der ganze Saal durcheinander, denn man hat Leute geschickt, die einen Vertrag erneuern sollen, den sie gar nicht kennen.",
+      "see": "An ancient senator leans forward and asks; the envoys look at each other; the benches rise in uproar",
+      "facts": [
+        "livy-young-envoys-know-no-old-treaty",
+        "peace-of-lutatius-sicily"
+      ]
+    },
+    {
+      "id": "rom-ergebnis",
+      "text": "Nach Livius schickt man sie fast ohne Antwort wieder fort. Nach Polybius dagegen nehmen Senat und Volk Scipios Bedingungen an, und ein Stück Papyrus eines anderen griechischen Schreibers sagt dasselbe. So wird es wohl gewesen sein, Rom hat zugestimmt, und der Friede ist auf dem Rückweg nach Afrika.",
+      "see": "Two versions side by side: the envoys walk out through a silent hall; the envoys receive a sealed tablet; the second picture stays",
+      "facts": [
+        "treaty-of-203-approved-or-refused",
+        "hoyos-senate-did-approve-the-peace"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "rom-fabius",
+      "text": "Einer erlebt den Ausgang nicht mehr, denn noch in diesem Jahr stirbt Fabius Maximus in hohem Alter. Er hatte Hannibal nicht besiegt, aber er hatte dafür gesorgt, dass der nicht siegt. Man hat ihn dafür verspottet, doch bei Livius steht über ihn der Satz, dass ein einziger Mann durch sein Zögern den Staat gerettet hat.",
+      "see": "An old man's bier in the forum; the crowd silent; a flashback on the map: an army on a hill that watches and never comes down",
+      "facts": [
+        "livy-fabius-dies",
+        "livy-fabius-kept-hannibal-from-winning",
+        "livy-minucius-calls-fabius-slow"
+      ]
+    },
+    {
+      "id": "rom-warnung",
+      "text": "Er hat auch eine Warnung hinterlassen. Immer wieder hat er gesagt, dass Hannibal im eigenen Land ein schwererer Gegner sein wird als in der Fremde. Nun reden sie in Rom davon, denn Syphax war ein König ohne geübte Soldaten, sagen sie, und Hasdrubal, der andere Feldherr dort, konnte vor allem gut fliehen. Aber Hannibal ist im Feldlager seines Vaters groß geworden.",
+      "see": "Street corners in Rome, evening; groups of people; on a wall a child draws an elephant with chalk",
+      "facts": [
+        "livy-fabius-warned-of-hannibal-at-home"
+      ]
+    },
+    {
+      "id": "rom-maenner",
+      "text": "Und sie zählen auf, wer mit ihm fährt. Männer, die eigenhändig römische Prätoren und Konsuln getötet haben. Männer, die über römische Mauern gestiegen und durch römische Lager gegangen sind. So viele Rutenbündel, wie Hannibal den gefallenen Feldherren abgenommen hat, sagt man, besitzen alle Beamten in Rom zusammen nicht.",
+      "see": "The ships again at night; the camera passes over sleeping veterans; between them, wrapped in cloth, bundles of Roman rods",
+      "facts": [
+        "livy-fabius-warned-of-hannibal-at-home"
+      ]
+    },
+    {
+      "id": "landung-karthago",
+      "text": "Auch in Karthago schwanken die Menschen zwischen Hoffnung und Furcht. Denken sie an Hannibal und an alles, was er geschafft hat, dann bereuen sie, dass sie um Frieden gebeten haben. Denken sie aber an die beiden verlorenen Schlachten und an den gefangenen König, dann graut ihnen vor Scipio, als hätte ihn das Schicksal geschickt, um sie zu vernichten.",
+      "see": "The harbour wall of Carthage; people look out to sea, then over their shoulders to the hills where the Roman camp lies",
+      "facts": [
+        "livy-fabius-warned-of-hannibal-at-home"
+      ]
+    },
+    {
+      "id": "landung-kueste",
+      "text": "Hannibal ist jetzt fast da. Als neunjähriger Junge ist er von hier weggefahren, und vorher hatte er am Altar geschworen, niemals ein Freund der Römer zu sein. Nach mehr als dreißig Jahren liegt die Küste Afrikas wieder vor ihm, und er schickt einen Matrosen auf den Mast. Der Mann soll ihm sagen, welches Land er sieht.",
+      "see": "Dawn at sea; a sailor climbs; below, a man past forty stands where a boy once stood",
+      "facts": [
+        "oath-at-the-altar",
+        "livy-hannibal-avoids-a-ruined-tomb",
+        "polybius-hamilcar-crosses-with-his-son",
+        "hannibal-pulls-a-speaker-down"
+      ]
+    },
+    {
+      "id": "landung-grab",
+      "text": "Der Bug zeigt genau auf ein zerstörtes Grab, ruft der Matrose herunter. Hannibal hält das für ein böses Zeichen und lässt daran vorbeisteuern, bis die Schiffe bei Leptis an Land gehen. Dort betritt er mit seinem Heer wieder afrikanischen Boden.",
+      "see": "From the mast: a broken tomb on a white headland, dead ahead; the steering oars turn; the fleet slides past it, southward",
+      "facts": [
+        "livy-hannibal-avoids-a-ruined-tomb"
+      ]
+    },
+    {
+      "id": "landung-wettlauf",
+      "text": "Der Friede ist geschlossen oder so gut wie geschlossen, und Hannibal ist trotzdem da. Beide Uhren sind fast in derselben Stunde abgelaufen. In Karthago fragt man sich, warum man alles hergeben soll, solange noch ein ganzes Heer da ist, das aus Italien kommt.",
+      "see": "The two lines on the map end side by side, a sealed tablet and a fleet; in the council hall one hand reaches for each",
+      "facts": [
+        "treaty-of-203-approved-or-refused",
+        "hoyos-senate-did-approve-the-peace",
+        "livy-hannibal-avoids-a-ruined-tomb",
+        "livy-fabius-warned-of-hannibal-at-home",
+        "polybius-carthage-trusts-in-hannibal-again"
+      ]
+    },
+    {
+      "id": "landung-ende",
+      "text": "Jetzt sind beide in Afrika, Hannibal und Scipio. Der eine hat bei Cannae ein römisches Heer eingeschlossen und vernichtet. Der andere ist schon als ganz junger Mann gegen ihn geritten. Und kurz zuvor hat der Wind zweihundert römische Frachtschiffe auseinandergetrieben, und einige davon lagen verlassen vor den Augen der Karthager, die nur zuzugreifen brauchten.",
+      "see": "Two camps on one map, Leptis and Tunes; then the sea darkens; a scattered fleet of fat transports drifts toward the city in full view",
+      "facts": [
+        "livy-hannibal-avoids-a-ruined-tomb",
+        "livy-storm-drives-grain-ships-to-carthage",
+        "son-saves-father",
+        "livy-scipio-draws-his-sword",
+        "hasdrubal-turns-on-the-rear"
+      ]
+    }
+  ]
+}

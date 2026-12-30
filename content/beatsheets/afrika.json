@@ -1,0 +1,421 @@
+{
+  "episode": "afrika",
+  "version": 1,
+  "date": "2026-12-30",
+  "language": "de",
+  "covers": "Die ganze Folge 25 in neun Szenen, gebaut nach den zehn Regeln des Erzählers. Entstanden zusammen mit dem Skript afrika-a.",
+  "archetype": "trap",
+  "why": "Der Zuschauer weiß von der ersten Minute an, dass der Friede nur gespielt ist. Er sieht zu, wie Syphax immer fester daran glaubt.",
+  "stakes": "Scipio sitzt mit dem Rücken zum Meer vor zwei Heeren. Wenn er hier scheitert, hat Fabius recht behalten.",
+  "viewer_knows": [
+    {
+      "what": "Die Diener der Gesandten sind Offiziere und zählen Wachen.",
+      "facts": [
+        "numidians-think-the-fire-an-accident",
+        "scipio-pretends-to-want-peace"
+      ],
+      "until": "die-nacht"
+    },
+    {
+      "what": "Syphax steht nicht mehr auf Scipios Seite. Das Heer weiß es noch nicht.",
+      "facts": [
+        "livy-scipio-lies-to-his-army",
+        "livy-syphax-marries-hasdrubals-daughter"
+      ],
+      "until": "die-landung"
+    }
+  ],
+  "arcs": [
+    "die-maenner-von-cannae",
+    "zwei-koenige-in-numidien"
+  ],
+  "blocks": [
+    {
+      "id": "der-becher",
+      "place": "Im Lager des Syphax, nachts",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Männer sehen Hütten brennen, den Becher noch in der Hand",
+          "facts": [
+            "numidians-think-the-fire-an-accident",
+            "numidian-huts-outside-the-ditch",
+            "carthaginian-winter-huts"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Es ist kein Unglück",
+          "facts": [
+            "numidians-think-the-fire-an-accident",
+            "scipio-pretends-to-want-peace",
+            "centurions-dressed-as-slaves"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Einige der Diener waren keine Diener",
+        "facts": [
+          "numidians-think-the-fire-an-accident",
+          "scipio-pretends-to-want-peace"
+        ]
+      }
+    },
+    {
+      "id": "die-klage",
+      "place": "Rom und Syrakus",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Gesandte aus Locri klagen über Scipios Offizier",
+          "facts": [
+            "livy-scipio-gets-sicily-with-leave-to-cross",
+            "livy-fabius-wants-scipio-recalled",
+            "livy-pleminius-worse-than-the-enemy"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Fabius will Scipio das Kommando nehmen",
+          "facts": [
+            "livy-fabius-wants-scipio-recalled",
+            "livy-fabius-against-the-africa-plan"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Scipio führt der Kommission sein Heer vor",
+          "facts": [
+            "livy-scipio-answers-with-a-parade"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Er soll übersetzen, so bald wie möglich",
+        "facts": [
+          "livy-scipio-answers-with-a-parade"
+        ]
+      }
+    },
+    {
+      "id": "der-verlorene-freund",
+      "place": "Afrika und Syrakus",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Syphax hat Sophoniba geheiratet",
+          "facts": [
+            "livy-enemies-on-one-couch",
+            "livy-syphax-marries-hasdrubals-daughter",
+            "goldsworthy-camp-numbers-unlikely"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er warnt Scipio, nach Afrika zu kommen",
+          "facts": [
+            "livy-syphax-marries-hasdrubals-daughter"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Scipio erzählt seinem Heer das Gegenteil",
+          "facts": [
+            "livy-scipio-lies-to-his-army",
+            "livy-syphax-marries-hasdrubals-daughter"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Der wichtigste Verbündete ist weg, bevor es losgeht",
+        "facts": [
+          "livy-scipio-lies-to-his-army",
+          "livy-syphax-marries-hasdrubals-daughter"
+        ]
+      }
+    },
+    {
+      "id": "die-ueberfahrt",
+      "place": "Lilybaeum und das offene Meer",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die Verbannten von Cannae gehen an Bord",
+          "facts": [
+            "livy-men-of-cannae-go-to-africa",
+            "goldsworthy-survivors-sent-to-sicily",
+            "goldsworthy-scipios-army-estimated"
+          ]
+        },
+        {
+          "link": "then",
+          "what": "Vierhundert Frachter legen ab",
+          "facts": [
+            "livy-lights-of-the-fleet-at-night",
+            "livy-size-of-the-africa-army-unknown",
+            "livy-utica-holds-out"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Nebel verschluckt die Flotte",
+          "facts": [
+            "livy-crossing-in-fog-disputed",
+            "scipio-sights-africa",
+            "livy-lands-at-the-fair-cape"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Sie ankert und wartet auf den Wind",
+          "facts": [
+            "livy-crossing-in-fog-disputed",
+            "scipio-sights-africa",
+            "livy-lands-at-the-fair-cape"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Vor ihnen liegt das Kap des Schönen",
+        "facts": [
+          "livy-lands-at-the-fair-cape",
+          "livy-crossing-in-fog-disputed"
+        ]
+      }
+    },
+    {
+      "id": "die-landung",
+      "place": "Vor Utica",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Das Land flieht, Karthago schließt die Tore",
+          "facts": [
+            "livy-africa-takes-to-the-roads"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Masinissa kommt mit wenigen Reitern und stellt eine Falle",
+          "facts": [
+            "livy-trap-at-salaeca",
+            "livy-masinissa-joins-with-few-horsemen"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Utica hält vierzig Tage stand",
+          "facts": [
+            "livy-utica-holds-out"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Scipio muss auf eine Landzunge ausweichen",
+          "facts": [
+            "livy-utica-holds-out",
+            "goldsworthy-camp-numbers-unlikely",
+            "numidian-huts-outside-the-ditch"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Vor ihm stehen zwei Heere, hinter ihm liegt das Meer",
+        "facts": [
+          "livy-utica-holds-out",
+          "goldsworthy-camp-numbers-unlikely"
+        ]
+      }
+    },
+    {
+      "id": "der-falsche-friede",
+      "place": "Zwischen drei Winterlagern",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Syphax schlägt Frieden vor",
+          "facts": [
+            "scipio-pretends-to-want-peace",
+            "hoyos-syphax-terms-status-quo",
+            "goldsworthy-camp-numbers-unlikely"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Scipios Boten sehen, dass die Lager aus Holz und Schilf sind",
+          "facts": [
+            "carthaginian-winter-huts",
+            "numidian-huts-outside-the-ditch",
+            "centurions-dressed-as-slaves"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er tut, als wolle er den Frieden, und schickt Offiziere als Diener mit",
+          "facts": [
+            "centurions-dressed-as-slaves",
+            "carthaginian-winter-huts"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er kündigt die Gespräche auf",
+          "facts": [
+            "scipio-ends-the-talks-with-a-trick",
+            "goldsworthy-deception-legally-doubtful",
+            "numidians-think-the-fire-an-accident"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Die Männer in den Hütten ahnen nichts",
+        "facts": [
+          "scipio-ends-the-talks-with-a-trick",
+          "goldsworthy-deception-legally-doubtful"
+        ]
+      }
+    },
+    {
+      "id": "die-nacht",
+      "place": "In den beiden Lagern",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Alle glauben an einen Angriff auf Utica",
+          "facts": [
+            "utica-as-a-cover",
+            "goldsworthy-camp-numbers-unlikely"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Das Heer marschiert zu den Lagern",
+          "facts": [
+            "goldsworthy-camp-numbers-unlikely",
+            "camps-set-on-fire",
+            "numidians-think-the-fire-an-accident"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Das Schilf brennt, und Masinissa steht an den Ausgängen",
+          "facts": [
+            "numidians-think-the-fire-an-accident"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Die Karthager sehen dem Feuer zu, ohne Waffen",
+          "facts": [
+            "carthaginians-stand-and-watch-the-fire",
+            "carthaginian-winter-huts",
+            "numidians-think-the-fire-an-accident"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Scipio fällt über sie her",
+          "facts": [
+            "carthaginians-stand-and-watch-the-fire",
+            "livy-losses-in-the-burning-camps",
+            "carthaginian-winter-huts"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "War es eine große Tat oder ein Unrecht?",
+        "facts": [
+          "hoyos-why-scipio-broke-off-the-talks",
+          "hoyos-syphax-terms-status-quo"
+        ]
+      }
+    },
+    {
+      "id": "die-grossen-ebenen",
+      "place": "Karthago und die Großen Ebenen",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Karthago will weder Hannibal rufen noch um Frieden bitten",
+          "facts": [
+            "carthage-chooses-to-fight-on",
+            "goldsworthy-camp-numbers-unlikely"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Sophoniba hält Syphax im Krieg",
+          "facts": [
+            "syphax-stays-for-his-wife",
+            "polybius-rumour-makes-ten-thousand-celtiberians",
+            "carthage-chooses-to-fight-on"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Beide Flügel brechen beim ersten Angriff",
+          "facts": [
+            "great-plains-wings-break-at-once",
+            "celtiberians-die-where-they-stand",
+            "carthage-chooses-to-fight-on"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Keltiberer sterben allein",
+          "facts": [
+            "celtiberians-die-where-they-stand",
+            "goldsworthy-lines-wheel-out-at-the-great-plains",
+            "great-plains-wings-break-at-once"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Hasdrubal und Syphax entkommen noch einmal",
+        "facts": [
+          "celtiberians-die-where-they-stand",
+          "goldsworthy-lines-wheel-out-at-the-great-plains"
+        ]
+      }
+    },
+    {
+      "id": "tunis",
+      "place": "Vor Karthago",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Scipio steht in Sichtweite der Stadt",
+          "facts": [
+            "polybius-libyan-towns-ripe-for-change",
+            "scipio-camps-in-sight-of-carthage",
+            "celtiberians-die-where-they-stand"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Karthago ruft Hannibal und schickt die Flotte los",
+          "facts": [
+            "carthage-recalls-hannibal-after-the-great-plains",
+            "scipio-camps-in-sight-of-carthage"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Scipio bindet Frachter zu einer Mauer zusammen",
+          "facts": [
+            "scipio-chains-his-ships-together",
+            "scipio-camps-in-sight-of-carthage",
+            "livy-sixty-transports-towed-to-carthage"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Laelius und Masinissa jagen Syphax, und bei ihm ist Sophoniba",
+        "facts": [
+          "celtiberians-die-where-they-stand",
+          "polybius-libyan-towns-ripe-for-change"
+        ]
+      }
+    }
+  ]
+}

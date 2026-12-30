@@ -1,0 +1,515 @@
+{
+  "episode": "ilipa",
+  "version": 1,
+  "date": "2026-12-30",
+  "language": "de",
+  "covers": "Die ganze Folge 23 in zwölf Szenen, gebaut nach den zehn Regeln des Erzählers. Entstanden zusammen mit dem Skript ilipa-a.",
+  "archetype": "trap",
+  "why": "Der Zuschauer weiß früh, dass Scipio einen Plan hat und dass das Frühstück nur die eine Hälfte davon ist. Die andere sieht er zusammen mit Hasdrubal.",
+  "stakes": "Wer hier verliert, verliert Spanien. Für Karthago sind das die Soldaten und das Geld, für Scipio der Weg nach Afrika.",
+  "viewer_knows": [
+    {
+      "what": "Scipio lässt sein Heer vor Sonnenaufgang essen, der Gegner nicht.",
+      "facts": [
+        "ilipa-fought-on-an-empty-stomach",
+        "scipio-turns-his-line-inside-out"
+      ],
+      "until": "die-flucht"
+    },
+    {
+      "what": "NICHT verraten: dass die Legionen auf den Flügeln stehen werden. Das Skript sagt nur, dass er seine Aufstellung ändert.",
+      "facts": [
+        "scipio-turns-his-line-inside-out",
+        "ilipa-fought-on-an-empty-stomach"
+      ],
+      "until": "der-morgen"
+    }
+  ],
+  "arcs": [
+    "die-zweite-front",
+    "scipio-waechst",
+    "zwei-koenige-in-numidien"
+  ],
+  "blocks": [
+    {
+      "id": "das-fruehstueck",
+      "place": "In der Ebene bei Ilipa, noch dunkel",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ein Heer isst vor Sonnenaufgang, auf Befehl",
+          "facts": [
+            "ilipa-fought-on-an-empty-stomach",
+            "scipio-turns-his-line-inside-out"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Das größere Heer drüben hat noch nichts gegessen",
+          "facts": [
+            "ilipa-fought-on-an-empty-stomach",
+            "scipio-turns-his-line-inside-out",
+            "ilipa-numbers-disputed"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Was ist die andere Hälfte des Plans?",
+        "facts": [
+          "ilipa-fought-on-an-empty-stomach",
+          "scipio-turns-his-line-inside-out"
+        ]
+      }
+    },
+    {
+      "id": "zwei-feldherren",
+      "place": "Spanien und Italien",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal sitzt in Bruttium fest, und Karthago sorgt sich vor allem um Spanien",
+          "facts": [
+            "livy-hannibal-left-with-bruttium",
+            "hasdrubal-dies-fighting",
+            "livy-carthage-driven-from-spain"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Fast ganz Spanien gehört schon Rom",
+          "facts": [
+            "scipio-chosen-for-spain",
+            "scipio-brothers-killed",
+            "goldsworthy-spain-turned-in-four-campaigns"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hasdrubal, der Sohn des Gisgo, zieht alles zusammen, was er hat",
+          "facts": [
+            "ilipa-numbers-disputed",
+            "hoyos-ilipa-subtler-than-hannibal"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "hasdrubal-dies-fighting"
+        ],
+        "how": "Gesagt wird nur, dass Hasdrubal in der Schlacht gefallen ist. Wie er starb, bleibt offen."
+      },
+      "hook": {
+        "what": "Sein Lager ist eine Einladung zur Schlacht",
+        "facts": [
+          "goldsworthy-ilipa-near-seville",
+          "goldsworthy-half-of-scipios-army-spanish"
+        ]
+      }
+    },
+    {
+      "id": "der-zweifel",
+      "place": "Im römischen Heer",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Fast die Hälfte von Scipios Heer sind Spanier",
+          "facts": [
+            "goldsworthy-half-of-scipios-army-spanish",
+            "scipio-does-not-trust-his-spaniards"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Solche Verbündeten haben Vater und Onkel im Stich gelassen",
+          "facts": [
+            "scipio-does-not-trust-his-spaniards",
+            "scipio-brothers-killed"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Spanier sollen Eindruck machen, siegen sollen die Legionen",
+          "facts": [
+            "scipio-does-not-trust-his-spaniards"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Wie gewinnt man mit Männern, denen man nicht traut?",
+        "facts": [
+          "scipio-does-not-trust-his-spaniards"
+        ]
+      }
+    },
+    {
+      "id": "die-tage-davor",
+      "place": "Zwischen den beiden Lagern",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Mago greift die Römer beim Lagerbau an",
+          "facts": [
+            "horsemen-behind-the-hill-at-ilipa",
+            "livy-masinissa-meets-scipio"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hinter dem Hügel warten römische Reiter",
+          "facts": [
+            "horsemen-behind-the-hill-at-ilipa",
+            "ilipa-numbers-disputed"
+          ]
+        },
+        {
+          "link": "then",
+          "what": "Tag für Tag stehen sich beide Heere gegenüber und gehen wieder heim",
+          "facts": [
+            "scipio-turns-his-line-inside-out",
+            "ilipa-fought-on-an-empty-stomach"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Alle gewöhnen sich an die Aufstellung",
+          "facts": [
+            "scipio-turns-his-line-inside-out",
+            "ilipa-fought-on-an-empty-stomach",
+            "best-troops-at-ilipa-never-fight"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Scipio ändert sie von Grund auf",
+        "facts": [
+          "scipio-turns-his-line-inside-out",
+          "ilipa-fought-on-an-empty-stomach"
+        ]
+      }
+    },
+    {
+      "id": "der-morgen",
+      "place": "Vor Hasdrubals Lager",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Scipios Reiter stehen beim ersten Licht vor dem Wall",
+          "facts": [
+            "scipio-turns-his-line-inside-out",
+            "ilipa-fought-on-an-empty-stomach"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hasdrubals Heer tritt hungrig an, so wie immer",
+          "facts": [
+            "ilipa-fought-on-an-empty-stomach",
+            "scipio-turns-his-line-inside-out"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Drüben stehen die Legionen heute auf den Flügeln",
+          "facts": [
+            "scipio-turns-his-line-inside-out",
+            "goldsworthy-column-in-the-enemys-face"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Und Scipio greift nicht an, er wartet",
+        "facts": [
+          "ilipa-fought-on-an-empty-stomach",
+          "scipio-turns-his-line-inside-out"
+        ]
+      }
+    },
+    {
+      "id": "die-zange",
+      "place": "Auf beiden Flügeln",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die Spanier in der Mitte gehen langsam",
+          "facts": [
+            "ilipa-fought-on-an-empty-stomach",
+            "best-troops-at-ilipa-never-fight",
+            "goldsworthy-column-in-the-enemys-face"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Die Legionen marschieren in Säulen auf den Feind zu",
+          "facts": [
+            "goldsworthy-column-in-the-enemys-face",
+            "scipio-turns-his-line-inside-out"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Flügel sind da, bevor die Mitte ankommt",
+          "facts": [
+            "goldsworthy-column-in-the-enemys-face",
+            "best-troops-at-ilipa-never-fight"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Libyer können nicht helfen, ohne sich selbst zu öffnen",
+          "facts": [
+            "goldsworthy-hasdrubal-had-no-good-answer",
+            "goldsworthy-column-in-the-enemys-face",
+            "best-troops-at-ilipa-never-fight"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Hasdrubals beste Männer stehen da und tun nichts",
+        "facts": [
+          "best-troops-at-ilipa-never-fight",
+          "scipio-does-not-trust-his-spaniards"
+        ]
+      }
+    },
+    {
+      "id": "die-flucht",
+      "place": "Von der Ebene bis zum Meer",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hunger und Hitze entscheiden mit",
+          "facts": [
+            "ilipa-fought-on-an-empty-stomach",
+            "best-troops-at-ilipa-never-fight"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Das Heer weicht, dann rennt es",
+          "facts": [
+            "ilipa-fought-on-an-empty-stomach",
+            "ilipa-flight",
+            "goldsworthy-hasdrubal-had-no-good-answer"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Ein Unwetter rettet das Lager",
+          "facts": [
+            "ilipa-flight",
+            "ilipa-fought-on-an-empty-stomach"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hasdrubal flieht und lässt seine Männer zurück",
+          "facts": [
+            "livy-hasdrubal-deserts-his-army",
+            "goldsworthy-no-dead-counted-at-ilipa",
+            "livy-carthage-driven-from-spain"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Rom hat jetzt einen Feldherrn, der Hannibal gewachsen ist",
+        "facts": [
+          "goldsworthy-ilipa-is-no-cannae",
+          "hoyos-ilipa-subtler-than-hannibal"
+        ]
+      }
+    },
+    {
+      "id": "der-tisch-des-koenigs",
+      "place": "Im Hafen und am Tisch des Syphax",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Scipio fährt mit zwei Schiffen nach Afrika",
+          "facts": [
+            "livy-enemies-on-one-couch",
+            "hoyos-syphax-gets-sophoniba",
+            "livy-hasdrubal-sees-africa-in-danger"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hasdrubal liegt mit sieben Kriegsschiffen im selben Hafen",
+          "facts": [
+            "livy-enemies-on-one-couch"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Beide liegen auf demselben Polster und werben um den König",
+          "facts": [
+            "livy-enemies-on-one-couch"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Hasdrubal hat eine Tochter",
+        "facts": [
+          "livy-enemies-on-one-couch",
+          "hoyos-syphax-gets-sophoniba"
+        ]
+      }
+    },
+    {
+      "id": "das-geruecht",
+      "place": "In ganz Spanien",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Iliturgi wird ausgelöscht",
+          "facts": [
+            "livy-iliturgi-wiped-out"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Scipio wird krank, und man hält ihn für tot",
+          "facts": [
+            "livy-rumour-shakes-spain",
+            "goldsworthy-spain-turned-in-four-campaigns",
+            "goldsworthy-idle-soldiers-mutiny"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Verbündete fallen ab, und achttausend Römer meutern",
+          "facts": [
+            "livy-mutiny-at-sucro",
+            "goldsworthy-idle-soldiers-mutiny"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Spanien gehorcht nicht Rom, sondern ihm",
+        "facts": [
+          "livy-rumour-shakes-spain",
+          "goldsworthy-spain-turned-in-four-campaigns"
+        ]
+      }
+    },
+    {
+      "id": "die-meuterei",
+      "place": "Neukarthago",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Scipio lockt die Meuterer mit ihrem Sold in die Stadt",
+          "facts": [
+            "livy-mutiny-ended-with-swords-on-shields",
+            "livy-mutiny-at-sucro"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "In der Nacht liegen die Anführer in Ketten",
+          "facts": [
+            "livy-mutiny-ended-with-swords-on-shields"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Fünfunddreißig sterben, die anderen schwören neu",
+          "facts": [
+            "livy-mutiny-ended-with-swords-on-shields",
+            "livy-what-shall-i-call-you"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Er hat sein Heer wieder in der Hand",
+        "facts": [
+          "livy-cattle-as-bait",
+          "livy-scipio-wants-no-hostages"
+        ]
+      }
+    },
+    {
+      "id": "gades",
+      "place": "Auf der Insel Gades und davor",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Masinissas Pferde brauchen angeblich Futter",
+          "facts": [
+            "livy-masinissa-meets-scipio",
+            "livy-carthage-driven-from-spain"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "In Wahrheit trifft er Scipio",
+          "facts": [
+            "livy-masinissa-meets-scipio",
+            "horsemen-behind-the-hill-at-ilipa",
+            "livy-massiva-sent-home"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Mago soll mit der Flotte nach Italien",
+          "facts": [
+            "livy-mago-robs-the-temples-of-gades"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er plündert Gades, und Gades lässt ihn nicht wieder herein",
+          "facts": [
+            "livy-mago-crucifies-magistrates",
+            "livy-carthage-driven-from-spain"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Masinissas Verrat kennt noch niemand",
+        "facts": [
+          "livy-masinissa-meets-scipio",
+          "livy-masinissa-talks-in-secret"
+        ]
+      }
+    },
+    {
+      "id": "rom",
+      "place": "Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Karthago hat Spanien verloren",
+          "facts": [
+            "livy-carthage-driven-from-spain",
+            "hoyos-ilipa-subtler-than-hannibal",
+            "hoyos-ilipa-subtler-than-hannibal"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Rom wählt Scipio zum Konsul",
+          "facts": [
+            "livy-crowds-come-to-see-scipio",
+            "goldsworthy-no-triumph-for-scipio"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Fabius hält seinen Plan für gefährlich",
+          "facts": [
+            "livy-crowds-come-to-see-scipio",
+            "livy-hannibal-left-with-bruttium",
+            "livy-fabius-against-the-africa-plan"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Darf er nach Afrika?",
+        "facts": [
+          "livy-crowds-come-to-see-scipio",
+          "livy-hannibal-left-with-bruttium"
+        ]
+      }
+    }
+  ]
+}

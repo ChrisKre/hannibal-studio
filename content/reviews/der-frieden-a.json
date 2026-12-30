@@ -1,0 +1,813 @@
+{
+  "script": "der-frieden-a",
+  "hash": "e90630c0155c1372eceb32060cbb02aeabeee15fc0d0d2129d86275e6a00385e",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "auftakt-feuer",
+      "n": 1,
+      "text": "Auf dem offenen Meer vor Karthago brennen Schiffe.",
+      "verdict": "supported",
+      "reason": "Livy 30.43 [12], Hoyos c15.1 (in sight of city)"
+    },
+    {
+      "beat": "auftakt-feuer",
+      "n": 2,
+      "text": "Einige Schriftsteller nennen fünfhundert, und es ist die Flotte der Stadt selbst.",
+      "verdict": "supported",
+      "reason": "Livy 30.43 [12] quingentas quidam tradunt"
+    },
+    {
+      "beat": "auftakt-feuer",
+      "n": 3,
+      "text": "Die Menschen sehen das Feuer und trauern, als stünde Karthago in Flammen.",
+      "verdict": "supported",
+      "reason": "Livy 30.43 [12] si ipsa Carthago arderet"
+    },
+    {
+      "beat": "auftakt-einer",
+      "n": 1,
+      "text": "Kein Sturm hat das getan und keine Seeschlacht.",
+      "verdict": "supported",
+      "reason": "Livy 30.43 [11]-[12], burned on Scipio's order"
+    },
+    {
+      "beat": "auftakt-einer",
+      "n": 2,
+      "text": "Die Karthager haben ihre Schiffe selbst übergeben, und einer ihrer eigenen Leute hat ihnen dazu geraten.",
+      "verdict": "supported",
+      "reason": "Livy 30.43 [11], Polybius 15.19"
+    },
+    {
+      "beat": "auftakt-einer",
+      "n": 3,
+      "text": "Er steht wohl auch irgendwo dort oben in der Menge.",
+      "verdict": "supported",
+      "reason": "Openly marked guess (wohl), contradicted by no passage"
+    },
+    {
+      "beat": "auftakt-einer",
+      "n": 4,
+      "text": "Es ist Hannibal, und er hat diesen Frieden durchgesetzt.",
+      "verdict": "supported",
+      "reason": "Polybius 15.19, Livy 30.37 [10]"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge neunundzwanzig: Der Preis.",
+      "verdict": "supported",
+      "reason": "title only"
+    },
+    {
+      "beat": "angst-hafen",
+      "n": 1,
+      "text": "Begonnen hat es kurz nach der Schlacht bei Zama.",
+      "verdict": "supported",
+      "reason": "Livy 30.36 [1] confestim a proelio"
+    },
+    {
+      "beat": "angst-hafen",
+      "n": 2,
+      "text": "Scipio lässt seine Legionen über Land auf Karthago marschieren und fährt selbst mit der Flotte vor den Hafen.",
+      "verdict": "supported",
+      "reason": "Livy 30.36 [3]"
+    },
+    {
+      "beat": "angst-hafen",
+      "n": 3,
+      "text": "Hannibals Heer ist geschlagen, mehr als zwanzigtausend Mann sind tot, und nur wenige sind entkommen.",
+      "verdict": "supported",
+      "reason": "Polybius 15.14, also 15.15"
+    },
+    {
+      "beat": "angst-oelzweige",
+      "n": 1,
+      "text": "Da kommt den Römern ein einzelnes Schiff entgegen, geschmückt mit Wollbinden und Ölzweigen, den Zeichen der Bittenden.",
+      "verdict": "supported",
+      "reason": "Livy 30.36 [4]-[5]"
+    },
+    {
+      "beat": "angst-oelzweige",
+      "n": 2,
+      "text": "An Bord sind zehn der ersten Männer Karthagos, und Hannibal selbst hat geraten, sie zu schicken.",
+      "verdict": "supported",
+      "reason": "Livy 30.36 [4]"
+    },
+    {
+      "beat": "angst-oelzweige",
+      "n": 3,
+      "text": "Sie strecken Scipio die Zweige entgegen und flehen ihn an, und er sagt ihnen nur, dass sie nach Tunes kommen sollen.",
+      "verdict": "supported",
+      "reason": "Livy 30.36 [5]-[6]"
+    },
+    {
+      "beat": "angst-kriegsrat",
+      "n": 1,
+      "text": "In Scipios Kriegsrat ist der Zorn groß, denn diese Stadt hat die Waffenruhe gebrochen.",
+      "verdict": "supported",
+      "reason": "Livy 30.36 [9]-[10], 30.25 [9]"
+    },
+    {
+      "beat": "angst-kriegsrat",
+      "n": 2,
+      "text": "Dort wird ernsthaft darüber beraten, ob man Karthago zerstören soll.",
+      "verdict": "supported",
+      "reason": "Livy 30.36 [10]"
+    },
+    {
+      "beat": "angst-mauern",
+      "n": 1,
+      "text": "Zwei Dinge retten die Stadt.",
+      "verdict": "supported",
+      "reason": "Livy 30.36 [10]-[11], Hoyos c15.1"
+    },
+    {
+      "beat": "angst-mauern",
+      "n": 2,
+      "text": "Das eine sind ihre Mauern, an denen schon andere Feinde gescheitert sind und die auch Scipio lange aufhalten würden.",
+      "verdict": "supported",
+      "reason": "Livy 30.36 [10], Hoyos c15.1 (besieging rebels)"
+    },
+    {
+      "beat": "angst-mauern",
+      "n": 3,
+      "text": "Das andere ist, dass Scipio die Zeit fehlt.",
+      "verdict": "supported",
+      "reason": "Livy 30.36 [11]"
+    },
+    {
+      "beat": "angst-mauern",
+      "n": 4,
+      "text": "Er muss fürchten, dass ein Nachfolger aus Rom kommt und den Ruhm für einen Krieg erntet, den er gewonnen hat.",
+      "verdict": "supported",
+      "reason": "Livy 30.36 [11], Hoyos c15.1"
+    },
+    {
+      "beat": "angst-dritter",
+      "n": 1,
+      "text": "Und vielleicht gibt es noch einen dritten Grund.",
+      "verdict": "supported",
+      "reason": "Hoyos c15.1, one other factor may have deterred"
+    },
+    {
+      "beat": "angst-dritter",
+      "n": 2,
+      "text": "Hannibal ist in der Stadt, und wer Karthago belagert, der bekommt es mit dem Mann zu tun, der aus seinen letzten Bürgern noch ein Heer machen könnte.",
+      "verdict": "supported",
+      "reason": "Hoyos c15.1, obvious leader of desperate resistance"
+    },
+    {
+      "beat": "angst-dritter",
+      "n": 3,
+      "text": "Scipio entscheidet sich für den Frieden.",
+      "verdict": "supported",
+      "reason": "Livy 30.36 [11]"
+    },
+    {
+      "beat": "preis-frei",
+      "n": 1,
+      "text": "Dreißig Gesandte hören sich seine Bedingungen an, und er beginnt mit dem, was die Stadt behalten darf.",
+      "verdict": "supported",
+      "reason": "Hoyos c15.1 (30 envoys), Polybius 15.18"
+    },
+    {
+      "beat": "preis-frei",
+      "n": 2,
+      "text": "Karthago behält seine Gesetze und das Land in Afrika, das ihm vor dem Krieg gehörte.",
+      "verdict": "supported",
+      "reason": "Polybius 15.18"
+    },
+    {
+      "beat": "preis-frei",
+      "n": 3,
+      "text": "Kein römischer Soldat wird in der Stadt stehen, aber dann nennt Scipio den Preis.",
+      "verdict": "supported",
+      "reason": "Polybius 15.18"
+    },
+    {
+      "beat": "preis-schiffe",
+      "n": 1,
+      "text": "Karthago gibt alle Kriegsschiffe bis auf zehn ab.",
+      "verdict": "supported",
+      "reason": "Polybius 15.18"
+    },
+    {
+      "beat": "preis-schiffe",
+      "n": 2,
+      "text": "Als man das letzte Mal über Frieden sprach, hatte Scipio der Stadt noch zwanzig lassen wollen.",
+      "verdict": "supported",
+      "reason": "Livy 30.16 [11] praeter viginti"
+    },
+    {
+      "beat": "preis-elefanten",
+      "n": 1,
+      "text": "Dazu kommen alle Elefanten, und neue dürfen sie nicht mehr abrichten.",
+      "verdict": "supported",
+      "reason": "Livy 30.37 [3], Polybius 15.18"
+    },
+    {
+      "beat": "preis-elefanten",
+      "n": 2,
+      "text": "Mit siebenunddreißig dieser Tiere stand Hannibal einst am Ufer der Rhone, und nichts machte ihm beim Übergang so viel Mühe wie sie.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [11], Greek"
+    },
+    {
+      "beat": "preis-elefanten",
+      "n": 3,
+      "text": "Später starben fast alle in Regen und Schnee.",
+      "verdict": "supported",
+      "reason": "Polybius 3.74, all except one died"
+    },
+    {
+      "beat": "preis-elefanten",
+      "n": 4,
+      "text": "Bei Zama hatte er mehr als achtzig, und einige rannten durch die Gassen einfach an den Römern vorbei.",
+      "verdict": "supported",
+      "reason": "Polybius 15.11 and 15.12"
+    },
+    {
+      "beat": "preis-elefanten",
+      "n": 5,
+      "text": "Nun muss Karthago auch die letzten abgeben.",
+      "verdict": "supported",
+      "reason": "Polybius 15.18, Livy 30.37 [3]"
+    },
+    {
+      "beat": "preis-geld",
+      "n": 1,
+      "text": "Zehntausend Talente Silber sind in fünfzig Jahren zu zahlen, und das ist gut dreimal so viel, wie Karthago nach dem ersten Krieg schuldete.",
+      "verdict": "supported",
+      "reason": "Polybius 15.18, 1.62 and 1.63 (2200 plus 1000)"
+    },
+    {
+      "beat": "preis-geld",
+      "n": 2,
+      "text": "Hundert junge Männer muss es als Geiseln stellen, und keiner davon darf jünger als vierzehn sein.",
+      "verdict": "supported",
+      "reason": "Polybius 15.18"
+    },
+    {
+      "beat": "preis-geld",
+      "n": 3,
+      "text": "Ein Kind, das in diesem Jahr geboren wird, ist fünfzig, wenn die letzte Rate bezahlt ist.",
+      "verdict": "supported",
+      "reason": "Arithmetic from Polybius 15.18, fifty yearly payments"
+    },
+    {
+      "beat": "preis-krieg",
+      "n": 1,
+      "text": "Dann geht es um künftige Kriege.",
+      "verdict": "supported",
+      "reason": "Polybius 15.18"
+    },
+    {
+      "beat": "preis-krieg",
+      "n": 2,
+      "text": "Außerhalb Afrikas darf Karthago nie wieder einen führen, und in Afrika nur, wenn Rom es erlaubt.",
+      "verdict": "supported",
+      "reason": "Polybius 15.18"
+    },
+    {
+      "beat": "preis-krieg",
+      "n": 3,
+      "text": "Selbst vor der eigenen Haustür entscheidet also Rom, ob die Stadt kämpfen darf.",
+      "verdict": "supported",
+      "reason": "Follows from Polybius 15.18, Libya clause"
+    },
+    {
+      "beat": "preis-masinissa",
+      "n": 1,
+      "text": "Gleich nebenan regiert Masinissa.",
+      "verdict": "supported",
+      "reason": "Livy 30.44 [12], 34.62 [1]-[4]"
+    },
+    {
+      "beat": "preis-masinissa",
+      "n": 2,
+      "text": "Karthago soll ihm alles zurückgeben, was ihm oder seinen Vorfahren je gehört hat, Häuser, Land und Städte innerhalb von Grenzen, die man noch festlegen wird.",
+      "verdict": "supported",
+      "reason": "Polybius 15.18, frontiers assigned"
+    },
+    {
+      "beat": "preis-masinissa",
+      "n": 3,
+      "text": "Was das genau ist, darüber wird man noch Jahre später streiten.",
+      "verdict": "supported",
+      "reason": "Livy 34.62 [4]-[17]"
+    },
+    {
+      "beat": "rat-gisgo",
+      "n": 1,
+      "text": "Als die Gesandten diese Bedingungen nach Hause bringen, steht ein Mann auf und spricht dagegen.",
+      "verdict": "supported",
+      "reason": "Polybius 15.19, Livy 30.37 [7]"
+    },
+    {
+      "beat": "rat-gisgo",
+      "n": 2,
+      "text": "Bei Livius hört ihm eine Menge zu, die keine Ruhe gibt und für den Krieg doch nicht taugt.",
+      "verdict": "supported",
+      "reason": "Livy 30.37 [7] multitudine inquieta et inbelli"
+    },
+    {
+      "beat": "rat-gisgo",
+      "n": 3,
+      "text": "Weit kommt er nicht.",
+      "verdict": "supported",
+      "reason": "Livy 30.37 [8], Polybius 15.19"
+    },
+    {
+      "beat": "rat-griff",
+      "n": 1,
+      "text": "Hannibal packt ihn und zerrt ihn mit eigenen Händen herunter.",
+      "verdict": "supported",
+      "reason": "Livy 30.37 [8] manu sua detraxit"
+    },
+    {
+      "beat": "rat-griff",
+      "n": 2,
+      "text": "Da beginnt das Murren, denn so etwas ist man in einer freien Stadt nicht gewohnt.",
+      "verdict": "supported",
+      "reason": "Livy 30.37 [8]-[9]"
+    },
+    {
+      "beat": "rat-entschuldigung",
+      "n": 1,
+      "text": "Hannibal entschuldigt sich.",
+      "verdict": "supported",
+      "reason": "Polybius 15.19, Livy 30.37 [9]-[10]"
+    },
+    {
+      "beat": "rat-entschuldigung",
+      "n": 2,
+      "text": "Mit neun Jahren, erklärt er bei Livius, hat er die Stadt verlassen, und erst nach sechsunddreißig Jahren ist er zurückgekommen.",
+      "verdict": "supported",
+      "reason": "Livy 30.37 [9]"
+    },
+    {
+      "beat": "rat-entschuldigung",
+      "n": 3,
+      "text": "Den Krieg hat er gelernt, aber wie man sich unter Bürgern benimmt, das müssen sie ihm erst beibringen.",
+      "verdict": "supported",
+      "reason": "Livy 30.37 [9]"
+    },
+    {
+      "beat": "rat-rede",
+      "n": 1,
+      "text": "Danach redet er für den Frieden, und er redet lange.",
+      "verdict": "supported",
+      "reason": "Livy 30.37 [10]"
+    },
+    {
+      "beat": "rat-rede",
+      "n": 2,
+      "text": "Vor ein paar Tagen, sagt er bei Polybius, hätte niemand in diesem Saal gewagt, auf solche Bedingungen zu hoffen.",
+      "verdict": "supported",
+      "reason": "Polybius 15.19"
+    },
+    {
+      "beat": "rat-rede",
+      "n": 3,
+      "text": "Wer noch bei Verstand ist, soll den Göttern dafür danken und beten, dass Rom es sich nicht anders überlegt.",
+      "verdict": "supported",
+      "reason": "Polybius 15.19"
+    },
+    {
+      "beat": "rat-rede",
+      "n": 4,
+      "text": "Und sie stimmen zu.",
+      "verdict": "supported",
+      "reason": "Polybius 15.19"
+    },
+    {
+      "beat": "rat-hamilkar",
+      "n": 1,
+      "text": "Vor vierzig Jahren hat schon einmal ein Karthager einen Krieg gegen Rom beenden müssen, der verloren war.",
+      "verdict": "supported",
+      "reason": "Livy 30.44 [1], Polybius 1.62"
+    },
+    {
+      "beat": "rat-hamilkar",
+      "n": 2,
+      "text": "Es war Hannibals Vater.",
+      "verdict": "supported",
+      "reason": "Polybius 1.62, Livy 21.1 [4]"
+    },
+    {
+      "beat": "rat-hamilkar",
+      "n": 3,
+      "text": "Hamilkar schloss den Frieden, und danach quälte ihn der Verlust von Sizilien und Sardinien.",
+      "verdict": "supported",
+      "reason": "Polybius 1.62, Livy 21.1 [5]"
+    },
+    {
+      "beat": "rat-hamilkar",
+      "n": 4,
+      "text": "Nun ist es der Sohn, der zum Frieden rät.",
+      "verdict": "supported",
+      "reason": "Polybius 15.19, Livy 30.37 [10]"
+    },
+    {
+      "beat": "rom-konsul",
+      "n": 1,
+      "text": "Jetzt fehlt noch Rom.",
+      "verdict": "supported",
+      "reason": "Livy 30.40 [6]-[14], 30.43 [1]-[4]"
+    },
+    {
+      "beat": "rom-konsul",
+      "n": 2,
+      "text": "Dort brennt der neue Konsul Gnaeus Lentulus darauf, nach Afrika zu gehen.",
+      "verdict": "supported",
+      "reason": "Livy 30.40 [7]"
+    },
+    {
+      "beat": "rom-konsul",
+      "n": 3,
+      "text": "Entweder gewinnt er dort einen leichten Sieg oder er unterschreibt einen berühmten Frieden, und beides wäre ihm recht.",
+      "verdict": "supported",
+      "reason": "Livy 30.40 [7]"
+    },
+    {
+      "beat": "rom-konsul",
+      "n": 4,
+      "text": "Solange er den Auftrag nicht bekommt, lässt er über nichts anderes beraten.",
+      "verdict": "supported",
+      "reason": "Livy 30.40 [8]"
+    },
+    {
+      "beat": "rom-gesandte",
+      "n": 1,
+      "text": "Nach Rom kommen auch die Gesandten Karthagos, und es sind die angesehensten Männer der Stadt.",
+      "verdict": "supported",
+      "reason": "Livy 30.42 [11]"
+    },
+    {
+      "beat": "rom-gesandte",
+      "n": 2,
+      "text": "Einer von ihnen ist Hasdrubal Haedus, ein Gegner von Hannibals Partei, und er schiebt die Schuld am Krieg auf die Gier von wenigen.",
+      "verdict": "supported",
+      "reason": "Livy 30.42 [12]-[13]"
+    },
+    {
+      "beat": "rom-gesandte",
+      "n": 3,
+      "text": "Hätte man auf ihn und auf Hanno gehört, sagt er, dann würde Karthago heute Frieden gewähren und nicht darum bitten.",
+      "verdict": "supported",
+      "reason": "Livy 30.42 [15]"
+    },
+    {
+      "beat": "rom-goetter",
+      "n": 1,
+      "text": "Viele Senatoren sind gerührt, einer aber springt auf und ruft, bei welchen Göttern sie diesen Vertrag denn beschwören wollen, nachdem sie die Götter des letzten betrogen haben.",
+      "verdict": "supported",
+      "reason": "Livy 30.42 [20]-[21]"
+    },
+    {
+      "beat": "rom-goetter",
+      "n": 2,
+      "text": "Hasdrubal antwortet, bei denselben, denn die haben ja gezeigt, wie hart sie Vertragsbrüche bestrafen.",
+      "verdict": "supported",
+      "reason": "Livy 30.42 [21]"
+    },
+    {
+      "beat": "rom-goetter",
+      "n": 3,
+      "text": "So erzählt man es sich jedenfalls in Rom.",
+      "verdict": "supported",
+      "reason": "Livy 30.42 [20], ferunt"
+    },
+    {
+      "beat": "rom-volk",
+      "n": 1,
+      "text": "Lentulus legt trotzdem Einspruch ein, und da fragt man das Volk, und alle Stimmbezirke Roms sind für den Frieden.",
+      "verdict": "supported",
+      "reason": "Livy 30.43 [1]-[3]"
+    },
+    {
+      "beat": "rom-volk",
+      "n": 2,
+      "text": "Scipio soll ihn schließen, und Scipio soll das Heer nach Hause bringen.",
+      "verdict": "supported",
+      "reason": "Livy 30.43 [3]"
+    },
+    {
+      "beat": "rom-volk",
+      "n": 3,
+      "text": "Der Krieg ist in seinem siebzehnten Jahr, und nun soll er enden.",
+      "verdict": "supported",
+      "reason": "Livy 30.44 [2]"
+    },
+    {
+      "beat": "vollzug-uebergabe",
+      "n": 1,
+      "text": "Dann kommt der Tag, an dem Karthago bezahlt.",
+      "verdict": "supported",
+      "reason": "Livy 30.43 [11]"
+    },
+    {
+      "beat": "vollzug-uebergabe",
+      "n": 2,
+      "text": "Die Tore gehen auf, und heraus kommen viertausend römische Gefangene.",
+      "verdict": "supported",
+      "reason": "Livy 30.43 [11]"
+    },
+    {
+      "beat": "vollzug-uebergabe",
+      "n": 3,
+      "text": "Einer davon ist ein Senator, und er wird Scipio für den Rest seines Lebens als den Mann verehren, der ihn befreit hat, und in seinem Triumphzug mit der Mütze der freigelassenen Sklaven hinter ihm hergehen.",
+      "verdict": "supported",
+      "reason": "Livy 30.43 [11], 30.45 [5]"
+    },
+    {
+      "beat": "vollzug-ueberlaeufer",
+      "n": 1,
+      "text": "Nicht alle freuen sich über das offene Tor.",
+      "verdict": "supported",
+      "reason": "Livy 30.43 [13]"
+    },
+    {
+      "beat": "vollzug-ueberlaeufer",
+      "n": 2,
+      "text": "Karthago muss auch die Überläufer ausliefern, Männer, die in all den Jahren die Seite gewechselt haben.",
+      "verdict": "supported",
+      "reason": "Livy 30.43 [11]"
+    },
+    {
+      "beat": "vollzug-ueberlaeufer",
+      "n": 3,
+      "text": "Die aus den latinischen Städten werden enthauptet, und die Römer unter ihnen nagelt Scipio ans Kreuz.",
+      "verdict": "supported",
+      "reason": "Livy 30.43 [13]"
+    },
+    {
+      "beat": "vollzug-flotte",
+      "n": 1,
+      "text": "Und dann bringt man die Schiffe hinaus aufs Meer, und auf Scipios Befehl werden sie verbrannt.",
+      "verdict": "supported",
+      "reason": "Livy 30.43 [12]"
+    },
+    {
+      "beat": "vollzug-flotte",
+      "n": 2,
+      "text": "Mit diesem Feuer endet Karthagos Macht zur See.",
+      "verdict": "supported",
+      "reason": "Hoyos c15.1, end of Punic seaborne power"
+    },
+    {
+      "beat": "vollzug-hanno",
+      "n": 1,
+      "text": "Als das alles anfing, hatte der alte Hanno im Rat gewarnt, die Trümmer von Sagunt würden eines Tages auf ihre eigenen Köpfe fallen.",
+      "verdict": "supported",
+      "reason": "Livy 21.10 [10]"
+    },
+    {
+      "beat": "vollzug-hanno",
+      "n": 2,
+      "text": "Damals hat ihm fast niemand recht gegeben.",
+      "verdict": "supported",
+      "reason": "Livy 21.11 [1], also 21.10 [2]"
+    },
+    {
+      "beat": "lachen-rat",
+      "n": 1,
+      "text": "Bald darauf wird das erste Geld fällig, doch die Kassen sind nach dem langen Krieg leer.",
+      "verdict": "supported",
+      "reason": "Livy 30.44 [4]"
+    },
+    {
+      "beat": "lachen-rat",
+      "n": 2,
+      "text": "Also muss es von den Bürgern kommen, und im Rat wird geklagt und geweint.",
+      "verdict": "supported",
+      "reason": "Livy 30.44 [4], [11]"
+    },
+    {
+      "beat": "lachen-rat",
+      "n": 3,
+      "text": "Mitten darin sitzt Hannibal, und er lacht.",
+      "verdict": "supported",
+      "reason": "Livy 30.44 [4]"
+    },
+    {
+      "beat": "lachen-rat",
+      "n": 4,
+      "text": "Hasdrubal Haedus fährt ihn an, dass ausgerechnet er über ihre Tränen lacht, dem sie das alles verdanken.",
+      "verdict": "supported",
+      "reason": "Livy 30.44 [5]"
+    },
+    {
+      "beat": "lachen-antwort",
+      "n": 1,
+      "text": "Wenn man in sein Herz sehen könnte, antwortet er, dann sähe man dort einen Menschen, der vor Kummer fast den Verstand verliert.",
+      "verdict": "supported",
+      "reason": "Livy 30.44 [6]"
+    },
+    {
+      "beat": "lachen-antwort",
+      "n": 2,
+      "text": "Weinen hätten sie sollen, als man ihnen die Waffen nahm und die Schiffe verbrannte.",
+      "verdict": "supported",
+      "reason": "Livy 30.44 [7]"
+    },
+    {
+      "beat": "lachen-antwort",
+      "n": 3,
+      "text": "Erst jetzt, wo jeder in den eigenen Beutel greifen muss, weinen sie, als trügen sie Karthago zu Grabe.",
+      "verdict": "supported",
+      "reason": "Livy 30.44 [9], [11]"
+    },
+    {
+      "beat": "lachen-zweifel",
+      "n": 1,
+      "text": "Livius gibt das als Erzählung weiter, und wahrscheinlich hat sie jemand erfunden.",
+      "verdict": "supported",
+      "reason": "Livy 30.44 [4] ferunt, Hoyos c15.1 (fiction)"
+    },
+    {
+      "beat": "lachen-zweifel",
+      "n": 2,
+      "text": "Das erste Geld wurde wohl erst zwei Jahre später bezahlt.",
+      "verdict": "supported",
+      "reason": "Hoyos c15.1, first payment in 199"
+    },
+    {
+      "beat": "lachen-zweifel",
+      "n": 3,
+      "text": "Aber um das Geld wird es in Karthago noch Streit geben, denn einige der ersten Männer stehlen es aus der Staatskasse, und den Bürgern droht eine schwere Steuer.",
+      "verdict": "supported",
+      "reason": "Livy 33.46 [9], 33.47 [1]-[3]"
+    },
+    {
+      "beat": "gewinner-masinissa",
+      "n": 1,
+      "text": "In Afrika hat das größte Los ein anderer gezogen.",
+      "verdict": "supported",
+      "reason": "Livy 30.44 [12]"
+    },
+    {
+      "beat": "gewinner-masinissa",
+      "n": 2,
+      "text": "Vor versammeltem Heer übergibt Scipio Masinissa das Reich seines Vaters und dazu Cirta und weiteres Land, das Syphax gehört hat.",
+      "verdict": "supported",
+      "reason": "Livy 30.44 [12]"
+    },
+    {
+      "beat": "gewinner-masinissa",
+      "n": 3,
+      "text": "Einst lag dieser Mann mit einer Wunde in einer Höhle, und man hielt ihn für tot.",
+      "verdict": "supported",
+      "reason": "Livy 29.32 [10]-[11]"
+    },
+    {
+      "beat": "gewinner-heimweg",
+      "n": 1,
+      "text": "Dann fährt Scipio nach Hause, auf Sizilien geht er an Land und zieht durch ein Italien, das sich über den Frieden genauso freut wie über den Sieg.",
+      "verdict": "supported",
+      "reason": "Livy 30.45 [1]-[2]"
+    },
+    {
+      "beat": "gewinner-heimweg",
+      "n": 2,
+      "text": "Aus den Städten kommen sie ihm entgegen, und an den Straßen stehen die Bauern.",
+      "verdict": "supported",
+      "reason": "Livy 30.45 [2]"
+    },
+    {
+      "beat": "gewinner-heimweg",
+      "n": 3,
+      "text": "In diesem Land hat es eine ganze Jugend lang keinen Sommer ohne fremde Heere gegeben.",
+      "verdict": "supported",
+      "reason": "Livy 30.21 [6]-[9]"
+    },
+    {
+      "beat": "gewinner-triumph",
+      "n": 1,
+      "text": "In Rom feiern sie ihm einen Triumph, wie ihn noch niemand gesehen hat.",
+      "verdict": "supported",
+      "reason": "Livy 30.45 [2] triumpho omnium clarissimo"
+    },
+    {
+      "beat": "gewinner-triumph",
+      "n": 2,
+      "text": "Hundertdreiundzwanzigtausend Pfund Silber trägt man in die Schatzkammer, und jeder seiner Soldaten bekommt vierhundert Kupfermünzen.",
+      "verdict": "supported",
+      "reason": "Livy 30.45 [3]"
+    },
+    {
+      "beat": "gewinner-triumph",
+      "n": 3,
+      "text": "Auch verbannte Männer von Cannae hatte er mit nach Afrika genommen.",
+      "verdict": "supported",
+      "reason": "Livy 29.24 [11]-[14], 25.6 [17]-[18]"
+    },
+    {
+      "beat": "gewinner-triumph",
+      "n": 4,
+      "text": "Nach Italien sollten sie nicht zurück, solange dort ein Feind stand, und nun steht dort keiner mehr.",
+      "verdict": "supported",
+      "reason": "Livy 25.7 [4], 30.21 [1], [8]-[9]"
+    },
+    {
+      "beat": "gewinner-syphax",
+      "n": 1,
+      "text": "Einen berühmten Gefangenen sucht die Menge vergeblich, denn König Syphax, so schreibt Livius, ist kurz vorher in Tibur gestorben.",
+      "verdict": "supported",
+      "reason": "Livy 30.45 [4]"
+    },
+    {
+      "beat": "gewinner-syphax",
+      "n": 2,
+      "text": "Nach Polybius dagegen hat man ihn im Triumphzug mitgeführt.",
+      "verdict": "supported",
+      "reason": "Livy 30.45 [5], reporting Polybius"
+    },
+    {
+      "beat": "gewinner-name",
+      "n": 1,
+      "text": "Scipio bekommt einen neuen Namen, und ob ihn zuerst die Soldaten gerufen haben, das Volk oder ein paar schmeichelnde Freunde, das hat schon Livius nicht mehr herausgefunden.",
+      "verdict": "supported",
+      "reason": "Livy 30.45 [6]"
+    },
+    {
+      "beat": "gewinner-name",
+      "n": 2,
+      "text": "Er heißt jetzt Africanus, und kein römischer Feldherr vor ihm hat den Namen eines Volkes getragen, das er besiegt hat.",
+      "verdict": "supported",
+      "reason": "Livy 30.45 [7]"
+    },
+    {
+      "beat": "gewinner-rechnung",
+      "n": 1,
+      "text": "Rom hat für diesen Frieden mit ganzen Heeren bezahlt, und der nächste Krieg zeichnet sich schon ab.",
+      "verdict": "supported",
+      "reason": "Livy 30.30 [7], 30.42 [7], Polybius 15.11"
+    },
+    {
+      "beat": "gewinner-rechnung",
+      "n": 2,
+      "text": "Im Osten sitzt König Philipp von Makedonien, der nach Cannae auf Hannibals Sieg gewettet hat.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [4], [9]-[12]"
+    },
+    {
+      "beat": "gewinner-rechnung",
+      "n": 3,
+      "text": "Rom hat ihm bereits ausrichten lassen, dass er seinen Krieg haben kann, wenn er so weitermacht.",
+      "verdict": "supported",
+      "reason": "Livy 30.42 [7]"
+    },
+    {
+      "beat": "ende-lebt",
+      "n": 1,
+      "text": "Einer ist übrig geblieben.",
+      "verdict": "supported",
+      "reason": "Livy 33.45 [6]-[8], 33.47 [7]"
+    },
+    {
+      "beat": "ende-lebt",
+      "n": 2,
+      "text": "In den Verträgen steht nichts über ihn, und niemand hat ihn ausgeliefert.",
+      "verdict": "supported",
+      "reason": "Polybius 15.18, Livy 30.37 [1]-[6], no such clause"
+    },
+    {
+      "beat": "ende-lebt",
+      "n": 3,
+      "text": "Hannibal lebt in Karthago, ein Mann von mehr als fünfundvierzig Jahren, der den Krieg gelernt hat, in einer Stadt, die ohne Roms Erlaubnis keinen mehr führen darf.",
+      "verdict": "supported",
+      "reason": "Polybius 15.19, 15.18, Livy 30.37 [9]"
+    },
+    {
+      "beat": "ende-briefe",
+      "n": 1,
+      "text": "Feinde hat er auch hier.",
+      "verdict": "supported",
+      "reason": "Livy 33.45 [6], [8], 33.47 [3]"
+    },
+    {
+      "beat": "ende-briefe",
+      "n": 2,
+      "text": "Unter ihnen sind Männer, die das Geld der Stadt für sich behalten.",
+      "verdict": "supported",
+      "reason": "Livy 33.46 [9], 33.47 [3]"
+    },
+    {
+      "beat": "ende-briefe",
+      "n": 3,
+      "text": "Eines Tages wird er ihnen in die Bücher schauen.",
+      "verdict": "supported",
+      "reason": "Livy 33.47 [1]"
+    },
+    {
+      "beat": "ende-briefe",
+      "n": 4,
+      "text": "Und dann werden sie Briefe schreiben, an gute Freunde in Rom.",
+      "verdict": "supported",
+      "reason": "Livy 33.45 [6], 33.47 [3]"
+    }
+  ]
+}

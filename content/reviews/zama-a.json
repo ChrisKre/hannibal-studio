@@ -1,0 +1,1107 @@
+{
+  "script": "zama-a",
+  "hash": "0e8af81fcd9ec13b788101b555536f165d92146bf63890fae1e26fa54d54dfad",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "auftakt-stille",
+      "n": 1,
+      "text": "Zwei Männer gehen zwischen zwei Heeren aufeinander zu.",
+      "verdict": "supported",
+      "reason": "Polybius 15.6"
+    },
+    {
+      "beat": "auftakt-stille",
+      "n": 2,
+      "text": "Ihre Reiter haben sie zurückgelassen, jeder hat nur einen Dolmetscher bei sich.",
+      "verdict": "supported",
+      "reason": "Polybius 15.6"
+    },
+    {
+      "beat": "auftakt-stille",
+      "n": 3,
+      "text": "Der eine ist Hannibal, der andere Scipio, und seit fast siebzehn Jahren führen ihre Städte Krieg.",
+      "verdict": "supported",
+      "reason": "Polybius 15.11, Livy 30.30 [14]"
+    },
+    {
+      "beat": "auftakt-stille",
+      "n": 4,
+      "text": "Dann stehen sie voreinander, und eine Weile sagt keiner ein Wort.",
+      "verdict": "supported",
+      "reason": "Livy 30.30 [2]"
+    },
+    {
+      "beat": "auftakt-einsatz",
+      "n": 1,
+      "text": "Hinter jedem von ihnen lagert ein Heer, und morgen kämpfen die einen um ihr Überleben und die anderen um die Herrschaft über die Welt.",
+      "verdict": "supported",
+      "reason": "Polybius 15.9"
+    },
+    {
+      "beat": "auftakt-einsatz",
+      "n": 2,
+      "text": "Hannibal bricht das Schweigen, denn er ist gekommen, um diese Schlacht zu verhindern.",
+      "verdict": "supported",
+      "reason": "Polybius 15.6, Livy 30.30 [2]-[3]"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge achtundzwanzig: Zama.",
+      "verdict": "supported",
+      "reason": "title only"
+    },
+    {
+      "beat": "bruch-sturm",
+      "n": 1,
+      "text": "Sieben oder acht Monate zuvor hatte noch eine Waffenruhe gegolten.",
+      "verdict": "supported",
+      "reason": "Hoyos c14.5, Livy 30.24 [11]"
+    },
+    {
+      "beat": "bruch-sturm",
+      "n": 2,
+      "text": "Zweihundert römische Frachter waren mit Verpflegung für Scipios Heer unterwegs, als der Wind umschlug und sie auseinandertrieb.",
+      "verdict": "supported",
+      "reason": "Livy 30.24 [6]-[7], Hoyos c14.5"
+    },
+    {
+      "beat": "bruch-sturm",
+      "n": 3,
+      "text": "Die meisten strandeten an einer Insel vor Karthago, andere direkt gegenüber der Stadt, und die Mannschaften ließen sie im Stich.",
+      "verdict": "supported",
+      "reason": "Livy 30.24 [9], [12]"
+    },
+    {
+      "beat": "bruch-volk",
+      "n": 1,
+      "text": "In Karthago hungerte man, und dort draußen lagen Schiffe voller Lebensmittel.",
+      "verdict": "supported",
+      "reason": "Hoyos c14.5, Livy 30.24 [10]"
+    },
+    {
+      "beat": "bruch-volk",
+      "n": 2,
+      "text": "Die Menschen liefen auf dem Marktplatz zusammen und schrien vor dem Rathaus, dass man sich so eine Beute nicht entgehen lassen darf.",
+      "verdict": "supported",
+      "reason": "Livy 30.24 [10]"
+    },
+    {
+      "beat": "bruch-volk",
+      "n": 3,
+      "text": "Einige erinnerten an die Waffenruhe, aber am Ende fuhren fünfzig Schiffe hinaus und schleppten die Frachter in den Hafen.",
+      "verdict": "supported",
+      "reason": "Livy 30.24 [11]-[12]"
+    },
+    {
+      "beat": "bruch-gesandte",
+      "n": 1,
+      "text": "Scipio schickt drei Gesandte, doch eine Antwort bekommen sie nicht.",
+      "verdict": "supported",
+      "reason": "Livy 30.25 [2], Polybius 15.2"
+    },
+    {
+      "beat": "bruch-gesandte",
+      "n": 2,
+      "text": "Auf dem Rückweg, das römische Lager ist schon zu sehen, greifen drei karthagische Kriegsschiffe das Schiff der Gesandten an.",
+      "verdict": "supported",
+      "reason": "Polybius 15.2, Livy 30.25 [4]-[6]"
+    },
+    {
+      "beat": "bruch-gesandte",
+      "n": 3,
+      "text": "Die Römer rudern es mit voller Kraft auf den Strand, und die Gesandten kommen mit dem Leben davon.",
+      "verdict": "supported",
+      "reason": "Livy 30.25 [8], Polybius 15.2"
+    },
+    {
+      "beat": "bruch-hoffnung",
+      "n": 1,
+      "text": "Einen Grund für diesen Mut gibt es.",
+      "verdict": "supported",
+      "reason": "Polybius 15.2"
+    },
+    {
+      "beat": "bruch-hoffnung",
+      "n": 2,
+      "text": "Die meisten Mächtigen der Stadt finden den Frieden zu hart, und vor allem haben sie wieder Hoffnung.",
+      "verdict": "supported",
+      "reason": "Polybius 15.2"
+    },
+    {
+      "beat": "bruch-hoffnung",
+      "n": 3,
+      "text": "Hannibal steht mit seinem Heer im Land, und sie glauben, dass sie mit ihm noch gewinnen können.",
+      "verdict": "supported",
+      "reason": "Polybius 15.2, Livy 30.25 [12]"
+    },
+    {
+      "beat": "bruch-antwort",
+      "n": 1,
+      "text": "Scipio bekommt eine Gelegenheit zur Rache geschenkt.",
+      "verdict": "supported",
+      "reason": "Polybius 15.4, vengeance expected"
+    },
+    {
+      "beat": "bruch-antwort",
+      "n": 2,
+      "text": "Ausgerechnet jetzt kehren Karthagos eigene Gesandte aus Rom zurück, und ihr Schiff legt im römischen Hafen an.",
+      "verdict": "supported",
+      "reason": "Polybius 15.4"
+    },
+    {
+      "beat": "bruch-antwort",
+      "n": 3,
+      "text": "Sie rechnen mit dem Schlimmsten, doch Scipio lässt sie höflich nach Hause bringen, denn für ihn zählt nicht, was Karthago verdient hat, sondern was sich für Römer gehört.",
+      "verdict": "supported",
+      "reason": "Polybius 15.4"
+    },
+    {
+      "beat": "bruch-staedte",
+      "n": 1,
+      "text": "Mit Karthagos Land hat er keine Nachsicht, er zieht von Stadt zu Stadt, und auch wer sich ergeben will, wird nicht mehr verschont.",
+      "verdict": "supported",
+      "reason": "Polybius 15.4"
+    },
+    {
+      "beat": "bruch-staedte",
+      "n": 2,
+      "text": "Er nimmt jede mit Gewalt und verkauft die Einwohner in die Sklaverei.",
+      "verdict": "supported",
+      "reason": "Polybius 15.4"
+    },
+    {
+      "beat": "bruch-staedte",
+      "n": 3,
+      "text": "Vielleicht will er damit auch den Mann herauslocken, der bisher nur zusieht.",
+      "verdict": "supported",
+      "reason": "Hoyos c14.5"
+    },
+    {
+      "beat": "reiter-frage",
+      "n": 1,
+      "text": "Hannibal wartet bei Hadrumetum, und ihm fehlen Reiter.",
+      "verdict": "supported",
+      "reason": "Polybius 15.5 and 15.3"
+    },
+    {
+      "beat": "reiter-frage",
+      "n": 2,
+      "text": "Bei Cannae waren sie es, die den Römern in den Rücken fielen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.116"
+    },
+    {
+      "beat": "reiter-frage",
+      "n": 3,
+      "text": "Seine Pferde aber soll er in Italien getötet haben, und solange er keine neuen hat, ist er gegen Scipio im Nachteil.",
+      "verdict": "supported",
+      "reason": "Hoyos c14.4, Polybius 15.3"
+    },
+    {
+      "beat": "reiter-absage",
+      "n": 1,
+      "text": "Sie flehen ihn an, endlich eine Schlacht zu schlagen, bevor ihr ganzes Land verwüstet ist, und er lässt ihnen ausrichten, dass sie sich um andere Dinge kümmern sollen.",
+      "verdict": "supported",
+      "reason": "Polybius 15.5"
+    },
+    {
+      "beat": "reiter-absage",
+      "n": 2,
+      "text": "Den Zeitpunkt für den Kampf sucht er selbst aus.",
+      "verdict": "supported",
+      "reason": "Polybius 15.5"
+    },
+    {
+      "beat": "reiter-tychaeus",
+      "n": 1,
+      "text": "Stattdessen wendet er sich an einen numidischen Fürsten namens Tychaeus, einen Freund des Syphax.",
+      "verdict": "supported",
+      "reason": "Polybius 15.3"
+    },
+    {
+      "beat": "reiter-tychaeus",
+      "n": 2,
+      "text": "Dessen Reiter gelten als die besten in Afrika.",
+      "verdict": "supported",
+      "reason": "Polybius 15.3"
+    },
+    {
+      "beat": "reiter-tychaeus",
+      "n": 3,
+      "text": "Wenn die Römer gewinnen, warnt er ihn, dann wird Masinissa keinen anderen Fürsten neben sich dulden, und dann ist auch Tychaeus in Lebensgefahr.",
+      "verdict": "supported",
+      "reason": "Polybius 15.3 (ambition of Massanissa)"
+    },
+    {
+      "beat": "reiter-tychaeus",
+      "n": 4,
+      "text": "Das wirkt, und Tychaeus kommt mit zweitausend Mann.",
+      "verdict": "supported",
+      "reason": "Polybius 15.3"
+    },
+    {
+      "beat": "reiter-luecke",
+      "n": 1,
+      "text": "Und Scipio hat zur selben Zeit fast dieselbe Sorge.",
+      "verdict": "supported",
+      "reason": "Polybius 15.4, Hoyos c14.5"
+    },
+    {
+      "beat": "reiter-luecke",
+      "n": 2,
+      "text": "Masinissa ist nicht bei ihm, sondern unterwirft gerade das Reich des Syphax.",
+      "verdict": "supported",
+      "reason": "Polybius 15.4, Hoyos c14.5"
+    },
+    {
+      "beat": "reiter-luecke",
+      "n": 3,
+      "text": "Einen Boten nach dem anderen schickt Scipio zu ihm.",
+      "verdict": "supported",
+      "reason": "Polybius 15.4"
+    },
+    {
+      "beat": "reiter-luecke",
+      "n": 4,
+      "text": "Er steht tief im Land des Feindes und wartet auf seine Reiter.",
+      "verdict": "supported",
+      "reason": "Hoyos c14.5"
+    },
+    {
+      "beat": "reiter-verpasst",
+      "n": 1,
+      "text": "Wenn Hannibal in diesen Tagen angegriffen hätte, wäre eine Katastrophe für die Römer viel wahrscheinlicher gewesen.",
+      "verdict": "supported",
+      "reason": "Hoyos c14.5"
+    },
+    {
+      "beat": "reiter-verpasst",
+      "n": 2,
+      "text": "Doch er wartet noch, und im Herbst bricht er dann auf und lagert bei Zama, fünf Tagesmärsche von Karthago entfernt.",
+      "verdict": "supported",
+      "reason": "Polybius 15.5, Hoyos c14.5"
+    },
+    {
+      "beat": "spaeher-fang",
+      "n": 1,
+      "text": "Von dort schickt er Späher los, die herausfinden sollen, wo die Römer stehen und wie stark sie sind.",
+      "verdict": "supported",
+      "reason": "Polybius 15.5"
+    },
+    {
+      "beat": "spaeher-fang",
+      "n": 2,
+      "text": "Sie werden gefangen und vor Scipio geführt, und auf Spione wartet gewöhnlich eine Strafe.",
+      "verdict": "supported",
+      "reason": "Polybius 15.5, Livy 30.29 [2]"
+    },
+    {
+      "beat": "spaeher-rundgang",
+      "n": 1,
+      "text": "Scipio aber lässt einen Offizier kommen, der ihnen das ganze Lager zeigen soll.",
+      "verdict": "supported",
+      "reason": "Polybius 15.5, Livy 30.29 [2]"
+    },
+    {
+      "beat": "spaeher-rundgang",
+      "n": 2,
+      "text": "Danach fragt er sie, ob sie auch alles gesehen haben.",
+      "verdict": "supported",
+      "reason": "Polybius 15.5, Livy 30.29 [3]"
+    },
+    {
+      "beat": "spaeher-rundgang",
+      "n": 3,
+      "text": "Er gibt ihnen Proviant und eine Begleitung und schickt sie zu Hannibal zurück, dem sie nichts verschweigen sollen.",
+      "verdict": "supported",
+      "reason": "Polybius 15.5"
+    },
+    {
+      "beat": "spaeher-trick",
+      "n": 1,
+      "text": "Das sieht aus wie der Hochmut eines Mannes, der sich seiner Sache sicher ist, aber wahrscheinlich steckt mehr dahinter.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p300-301, Hoyos c14.6"
+    },
+    {
+      "beat": "spaeher-trick",
+      "n": 2,
+      "text": "Bei Polybius können die Späher noch keine numidischen Reiter gesehen haben.",
+      "verdict": "supported",
+      "reason": "Polybius 15.5, Goldsworthy p301"
+    },
+    {
+      "beat": "spaeher-trick",
+      "n": 3,
+      "text": "Erst kurz danach reitet Masinissa ins Lager, mit viertausend Reitern und sechstausend Mann zu Fuß.",
+      "verdict": "supported",
+      "reason": "Polybius 15.5, Goldsworthy p301"
+    },
+    {
+      "beat": "spaeher-livius",
+      "n": 1,
+      "text": "Livius erzählt es umgekehrt, denn bei ihm ist Masinissa gerade angekommen, und die Späher bringen genau diese schlechte Nachricht mit.",
+      "verdict": "supported",
+      "reason": "Livy 30.29 [4]"
+    },
+    {
+      "beat": "spaeher-livius",
+      "n": 2,
+      "text": "In beiden Fassungen aber bittet Hannibal danach um ein Treffen.",
+      "verdict": "supported",
+      "reason": "Polybius 15.5, Livy 30.29 [5]"
+    },
+    {
+      "beat": "spaeher-livius",
+      "n": 3,
+      "text": "Bei Polybius tut er es, weil er den Mann sehen möchte, der so etwas wagt.",
+      "verdict": "supported",
+      "reason": "Polybius 15.5"
+    },
+    {
+      "beat": "treffen-alter",
+      "n": 1,
+      "text": "So stehen sie nun voreinander.",
+      "verdict": "supported",
+      "reason": "Livy 30.30 [1]-[2]"
+    },
+    {
+      "beat": "treffen-alter",
+      "n": 2,
+      "text": "Hannibal hat in Italien ein Auge verloren, und Scipio ist jünger als er, und als er zum ersten Mal gegen dieses Heer in den Kampf ritt, war er achtzehn.",
+      "verdict": "supported",
+      "reason": "Polybius 3.79 and 10.3, Livy 30.30 [10]-[11]"
+    },
+    {
+      "beat": "treffen-alter",
+      "n": 3,
+      "text": "Damals soll er seinem verwundeten Vater das Leben gerettet haben.",
+      "verdict": "supported",
+      "reason": "Polybius 10.3"
+    },
+    {
+      "beat": "treffen-glueck",
+      "n": 1,
+      "text": "Hannibal spricht vom Glück, denn er selbst, sagt er, ist der Hannibal, der nach Cannae fast ganz Italien besaß und vor den Mauern Roms überlegte, was er mit der Stadt machen soll.",
+      "verdict": "supported",
+      "reason": "Polybius 15.7, Livy 30.30 [17]"
+    },
+    {
+      "beat": "treffen-glueck",
+      "n": 2,
+      "text": "Und nun steht er in Afrika und verhandelt darüber, ob seine eigene Stadt weiterleben darf.",
+      "verdict": "supported",
+      "reason": "Polybius 15.7"
+    },
+    {
+      "beat": "treffen-glueck",
+      "n": 3,
+      "text": "Scipio ist jung, und ihn hat das Glück noch nie verlassen, und gerade das macht Hannibal Sorgen.",
+      "verdict": "supported",
+      "reason": "Polybius 15.7, Livy 30.30 [11]"
+    },
+    {
+      "beat": "treffen-angebot",
+      "n": 1,
+      "text": "Dann macht er sein Angebot.",
+      "verdict": "supported",
+      "reason": "Polybius 15.7, Livy 30.30 [24]-[25]"
+    },
+    {
+      "beat": "treffen-angebot",
+      "n": 2,
+      "text": "Rom soll Sizilien, Sardinien, Spanien und alle Inseln zwischen Italien und Afrika behalten.",
+      "verdict": "supported",
+      "reason": "Polybius 15.7, Livy 30.30 [25]"
+    },
+    {
+      "beat": "treffen-angebot",
+      "n": 3,
+      "text": "Es ist alles, worum die beiden Städte je gekämpft haben, denn der Verlust von Sizilien und Sardinien hat schon seinen Vater gequält, und diesen Krieg hat Hannibal selbst begonnen.",
+      "verdict": "supported",
+      "reason": "Polybius 15.7, Livy 21.1 [5], 30.30 [3], [30]"
+    },
+    {
+      "beat": "treffen-antwort",
+      "n": 1,
+      "text": "Scipio antwortet, dass dieses Angebot nichts Neues enthält.",
+      "verdict": "supported",
+      "reason": "Polybius 15.8"
+    },
+    {
+      "beat": "treffen-antwort",
+      "n": 2,
+      "text": "Bevor die Römer in Afrika landeten, hätte man darüber reden können.",
+      "verdict": "supported",
+      "reason": "Polybius 15.8"
+    },
+    {
+      "beat": "treffen-antwort",
+      "n": 3,
+      "text": "Seitdem hat Karthago um Frieden gebeten, ihn bekommen und gebrochen, und dafür wird es nicht auch noch mit leichteren Bedingungen belohnt.",
+      "verdict": "supported",
+      "reason": "Polybius 15.8"
+    },
+    {
+      "beat": "treffen-antwort",
+      "n": 4,
+      "text": "Entweder liefern sie sich Rom aus, ohne jede Bedingung, oder sie müssen ihn schlagen.",
+      "verdict": "supported",
+      "reason": "Polybius 15.8"
+    },
+    {
+      "beat": "treffen-preis",
+      "n": 1,
+      "text": "Es ist gut möglich, dass Scipio den Frieden hier und ohne einen einzigen Toten hätte haben können.",
+      "verdict": "supported",
+      "reason": "Hoyos c14.6"
+    },
+    {
+      "beat": "treffen-preis",
+      "n": 2,
+      "text": "Was Karthago am Ende unterschreiben wird, enthält im Kern dasselbe Angebot.",
+      "verdict": "supported",
+      "reason": "Hoyos c14.6"
+    },
+    {
+      "beat": "treffen-preis",
+      "n": 3,
+      "text": "Doch er hat jetzt Masinissas Reiter, und er will die Entscheidung.",
+      "verdict": "supported",
+      "reason": "Hoyos c14.6, Polybius 15.5"
+    },
+    {
+      "beat": "treffen-preis",
+      "n": 4,
+      "text": "Die beiden drehen sich um und gehen zurück, jeder zu seinem Heer.",
+      "verdict": "supported",
+      "reason": "Hoyos c14.6, Polybius 15.6"
+    },
+    {
+      "beat": "plan-reihen",
+      "n": 1,
+      "text": "Am nächsten Morgen bei Tagesanbruch führen beide ihre Männer hinaus.",
+      "verdict": "supported",
+      "reason": "Polybius 15.9"
+    },
+    {
+      "beat": "plan-reihen",
+      "n": 2,
+      "text": "Hannibal steht vor einer Aufgabe, die er noch nie hatte.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p303, cavalry superiority now lost"
+    },
+    {
+      "beat": "plan-reihen",
+      "n": 3,
+      "text": "Der Gegner hat die besseren Reiter, also kann er ihn nicht umfassen wie bei Cannae.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p303"
+    },
+    {
+      "beat": "plan-reihen",
+      "n": 4,
+      "text": "Er muss mitten hindurch, und dafür nimmt er sich zum ersten Mal ein Beispiel an den Römern.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p303"
+    },
+    {
+      "beat": "plan-reihen",
+      "n": 5,
+      "text": "Er stellt sein Heer in drei Linien hintereinander auf.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p302"
+    },
+    {
+      "beat": "plan-elefanten",
+      "n": 1,
+      "text": "Ganz vorn stehen Elefanten, mehr als achtzig, und so viele hat er noch in keiner Schlacht gehabt.",
+      "verdict": "supported",
+      "reason": "Polybius 15.11, Livy 30.33 [4]"
+    },
+    {
+      "beat": "plan-elefanten",
+      "n": 2,
+      "text": "Sie sollen ein Loch in die Legionen reißen, durch das alle anderen folgen können.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p303"
+    },
+    {
+      "beat": "plan-linien",
+      "n": 1,
+      "text": "Dahinter kommen zwölftausend Söldner, Ligurer, Kelten, Mauren und Schleuderer von den Balearen, wohl die Reste von Magos Heer.",
+      "verdict": "supported",
+      "reason": "Polybius 15.11, Goldsworthy p302"
+    },
+    {
+      "beat": "plan-linien",
+      "n": 2,
+      "text": "Die zweite Linie bilden Libyer und Bürger aus Karthago, die selten in einer Schlacht stehen.",
+      "verdict": "supported",
+      "reason": "Polybius 15.11, Goldsworthy p302"
+    },
+    {
+      "beat": "plan-linien",
+      "n": 3,
+      "text": "Diese beiden Linien sollen die Römer müde machen.",
+      "verdict": "supported",
+      "reason": "Polybius 15.16"
+    },
+    {
+      "beat": "plan-linien",
+      "n": 4,
+      "text": "Ungefähr zweihundert Meter dahinter wartet die dritte, und das sind die Männer aus Italien.",
+      "verdict": "supported",
+      "reason": "Polybius 15.11, Goldsworthy p302"
+    },
+    {
+      "beat": "plan-reden",
+      "n": 1,
+      "text": "Es sind eigentlich drei Heere, und es war keine Zeit, eines daraus zu machen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p303"
+    },
+    {
+      "beat": "plan-reden",
+      "n": 2,
+      "text": "Jedes Volk hört etwas anderes, die Kelten vom Hass auf Rom, die Ligurer von den fetten Äckern Italiens, die Karthager von ihren Frauen und Kindern.",
+      "verdict": "supported",
+      "reason": "Livy 30.33 [9], [11]"
+    },
+    {
+      "beat": "plan-reden",
+      "n": 3,
+      "text": "Zu seinen Veteranen geht Hannibal selbst.",
+      "verdict": "supported",
+      "reason": "Polybius 15.11, Goldsworthy p303"
+    },
+    {
+      "beat": "plan-veteranen",
+      "n": 1,
+      "text": "Siebzehn Jahre sind sie zusammen, sagt er ihnen.",
+      "verdict": "supported",
+      "reason": "Polybius 15.11"
+    },
+    {
+      "beat": "plan-veteranen",
+      "n": 2,
+      "text": "Sie sollen an die Trebia denken, an Flaminius in Etrurien und an Cannae.",
+      "verdict": "supported",
+      "reason": "Polybius 15.11"
+    },
+    {
+      "beat": "plan-veteranen",
+      "n": 3,
+      "text": "Was dort drüben steht, sind die Söhne derer, die sie geschlagen haben, oder deren Reste.",
+      "verdict": "supported",
+      "reason": "Polybius 15.11"
+    },
+    {
+      "beat": "plan-veteranen",
+      "n": 4,
+      "text": "Und damit hat er sogar recht.",
+      "verdict": "supported",
+      "reason": "Livy 29.24 [11]-[14]"
+    },
+    {
+      "beat": "plan-cannae",
+      "n": 1,
+      "text": "Denn dort drüben stehen tatsächlich Männer von Cannae.",
+      "verdict": "supported",
+      "reason": "Livy 29.24 [11]-[14]"
+    },
+    {
+      "beat": "plan-cannae",
+      "n": 2,
+      "text": "Rom hatte sie nach der Niederlage zur Strafe nach Sizilien verbannt, und sie hatten darum gebeten, wieder kämpfen zu dürfen.",
+      "verdict": "supported",
+      "reason": "Livy 25.6 [17]-[23], 25.7 [3]-[4]"
+    },
+    {
+      "beat": "plan-cannae",
+      "n": 3,
+      "text": "Scipio hat sie mitgenommen, und nun können sie ihre Schande tilgen.",
+      "verdict": "supported",
+      "reason": "Livy 29.24 [11]-[13]"
+    },
+    {
+      "beat": "plan-gassen",
+      "n": 1,
+      "text": "Scipio schaut auf die Elefanten und ändert eine einzige Sache.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p302, Polybius 15.9"
+    },
+    {
+      "beat": "plan-gassen",
+      "n": 2,
+      "text": "Sonst stehen die Abteilungen der Römer versetzt wie die Felder eines Schachbretts, sodass die hinteren die Lücken der vorderen decken.",
+      "verdict": "supported",
+      "reason": "Polybius 15.9, Goldsworthy p302"
+    },
+    {
+      "beat": "plan-gassen",
+      "n": 3,
+      "text": "Heute stellt er sie genau hintereinander, und quer durch sein ganzes Heer laufen nun gerade Gassen.",
+      "verdict": "supported",
+      "reason": "Polybius 15.9, Goldsworthy p302"
+    },
+    {
+      "beat": "plan-gassen",
+      "n": 4,
+      "text": "Vorn füllt er sie mit leichten Truppen, vielleicht auch, damit der Feind sie nicht zu früh bemerkt.",
+      "verdict": "supported",
+      "reason": "Polybius 15.9, Goldsworthy p302"
+    },
+    {
+      "beat": "plan-reiter",
+      "n": 1,
+      "text": "Auf die Flügel stellt er seinen Trumpf, denn links steht Laelius mit den Reitern aus Italien und rechts Masinissa mit den Numidiern.",
+      "verdict": "supported",
+      "reason": "Polybius 15.9"
+    },
+    {
+      "beat": "plan-reiter",
+      "n": 2,
+      "text": "Hannibals zweitausend Reiter des Tychaeus haben Landsleute gegenüber, die doppelt so viele sind.",
+      "verdict": "supported",
+      "reason": "Polybius 15.3, 15.5, 15.11"
+    },
+    {
+      "beat": "zama-laerm",
+      "n": 1,
+      "text": "Dann blasen auf beiden Seiten die Trompeten, und die Männer brüllen los.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p304"
+    },
+    {
+      "beat": "zama-laerm",
+      "n": 2,
+      "text": "Es ist der Augenblick, für den Hannibal die Elefanten geholt hat, und schon geht er schief.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p304, Polybius 15.12"
+    },
+    {
+      "beat": "zama-laerm",
+      "n": 3,
+      "text": "Die meisten Tiere sind wohl erst vor Kurzem gefangen worden und kaum abgerichtet.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p304"
+    },
+    {
+      "beat": "zama-laerm",
+      "n": 4,
+      "text": "Der Lärm macht ihnen Angst.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p304, Polybius 15.12"
+    },
+    {
+      "beat": "zama-links",
+      "n": 1,
+      "text": "Einige machen auf der Stelle kehrt und brechen in Hannibals eigene Numidier ein.",
+      "verdict": "supported",
+      "reason": "Polybius 15.12"
+    },
+    {
+      "beat": "zama-links",
+      "n": 2,
+      "text": "Masinissa sieht es und reitet sofort hinterher, und schon ist der linke Flügel leer.",
+      "verdict": "supported",
+      "reason": "Polybius 15.12"
+    },
+    {
+      "beat": "zama-gassen",
+      "n": 1,
+      "text": "Die übrigen rennen auf die Legionen zu.",
+      "verdict": "supported",
+      "reason": "Polybius 15.12, Goldsworthy p304"
+    },
+    {
+      "beat": "zama-gassen",
+      "n": 2,
+      "text": "Die leichten Truppen werfen ihre Speere, und viele dieser Männer werden verletzt oder getötet.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p304, Polybius 15.12"
+    },
+    {
+      "beat": "zama-gassen",
+      "n": 3,
+      "text": "Dann laufen sie zurück oder springen zur Seite, und vor den Elefanten öffnen sich auf einmal breite Wege.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p304, Polybius 15.9"
+    },
+    {
+      "beat": "zama-gassen",
+      "n": 4,
+      "text": "Die meisten Tiere stürmen durch die Gassen, ohne die Linie zu zerreißen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p304"
+    },
+    {
+      "beat": "zama-rechts",
+      "n": 1,
+      "text": "Andere brechen nach der Seite aus, werden von Wurfspeeren empfangen und verschwinden vom Feld.",
+      "verdict": "supported",
+      "reason": "Polybius 15.12"
+    },
+    {
+      "beat": "zama-rechts",
+      "n": 2,
+      "text": "Mitten in diesem Durcheinander greift Laelius an, und auch Hannibals rechter Flügel flieht.",
+      "verdict": "supported",
+      "reason": "Polybius 15.12"
+    },
+    {
+      "beat": "zama-rechts",
+      "n": 3,
+      "text": "Die Schlacht hat kaum begonnen, und er hat weder Elefanten noch Reiter.",
+      "verdict": "supported",
+      "reason": "Polybius 15.12"
+    },
+    {
+      "beat": "zama-rechts",
+      "n": 4,
+      "text": "Aber auch die Römer haben jetzt keine Reiter mehr.",
+      "verdict": "supported",
+      "reason": "Polybius 15.12"
+    },
+    {
+      "beat": "zama-abwesend",
+      "n": 1,
+      "text": "Denn Laelius und Masinissa jagen den Fliehenden nach, immer weiter vom Feld weg.",
+      "verdict": "supported",
+      "reason": "Polybius 15.12, Goldsworthy p304"
+    },
+    {
+      "beat": "zama-abwesend",
+      "n": 2,
+      "text": "Vielleicht hat Hannibal seine Reiter sogar dafür geopfert, das glauben manche, und andere halten es für Unsinn.",
+      "verdict": "supported",
+      "reason": "Hoyos c14.6, Goldsworthy p304"
+    },
+    {
+      "beat": "zama-abwesend",
+      "n": 3,
+      "text": "So oder so hat er jetzt Zeit gewonnen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p304"
+    },
+    {
+      "beat": "zama-abwesend",
+      "n": 4,
+      "text": "Noch ist der Sieg möglich, solange die Reiter fortbleiben.",
+      "verdict": "supported",
+      "reason": "Hoyos c14.6"
+    },
+    {
+      "beat": "zama-soeldner",
+      "n": 1,
+      "text": "Die Söldner kämpfen gut, denn sie sind schneller und verwegener als die Legionäre, und eine Zeit lang fügen sie ihnen viele Wunden zu.",
+      "verdict": "supported",
+      "reason": "Polybius 15.13"
+    },
+    {
+      "beat": "zama-soeldner",
+      "n": 2,
+      "text": "Doch die Römer rücken im geschlossenen Block nach, Reihe hinter Reihe.",
+      "verdict": "supported",
+      "reason": "Polybius 15.13"
+    },
+    {
+      "beat": "zama-soeldner",
+      "n": 3,
+      "text": "Die Söldner sehen sich nach der zweiten Linie um, die ihnen helfen müsste, aber die Karthager rühren sich nicht.",
+      "verdict": "supported",
+      "reason": "Polybius 15.13"
+    },
+    {
+      "beat": "zama-verrat",
+      "n": 1,
+      "text": "Da halten sie sich für verraten, und als sie zurückweichen, schlagen sie auf die Karthager ein.",
+      "verdict": "supported",
+      "reason": "Polybius 15.13"
+    },
+    {
+      "beat": "zama-verrat",
+      "n": 2,
+      "text": "Die Bürger aus der Stadt müssen auf einmal gegen zwei Feinde kämpfen, gegen die Römer und gegen ihre eigenen Leute.",
+      "verdict": "supported",
+      "reason": "Polybius 15.13"
+    },
+    {
+      "beat": "zama-verrat",
+      "n": 3,
+      "text": "Und nun, wo es um ihr Leben geht, kämpfen sie so wild, dass sie sogar die vorderste römische Linie durcheinanderbringen.",
+      "verdict": "supported",
+      "reason": "Polybius 15.13"
+    },
+    {
+      "beat": "zama-speere",
+      "n": 1,
+      "text": "Es reicht nicht, denn die beiden ersten Linien lösen sich auf, und die Überlebenden laufen auf die Veteranen zu, um sich hinter ihnen zu retten.",
+      "verdict": "supported",
+      "reason": "Polybius 15.13"
+    },
+    {
+      "beat": "zama-speere",
+      "n": 2,
+      "text": "Hannibal lässt die Speere gegen die eigenen Leute senken, und die Flüchtenden müssen außen herum, auf die Flügel oder ins offene Land.",
+      "verdict": "supported",
+      "reason": "Polybius 15.13"
+    },
+    {
+      "beat": "zama-boden",
+      "n": 1,
+      "text": "Zwischen den beiden Heeren liegt jetzt ein Streifen Erde, über den man kaum gehen kann.",
+      "verdict": "supported",
+      "reason": "Polybius 15.14"
+    },
+    {
+      "beat": "zama-boden",
+      "n": 2,
+      "text": "Er ist glatt vom Blut, die Toten liegen in Haufen, und überall dazwischen Waffen.",
+      "verdict": "supported",
+      "reason": "Polybius 15.14"
+    },
+    {
+      "beat": "zama-boden",
+      "n": 3,
+      "text": "Dahinter stehen Hannibals beste Männer, ausgeruht und in Reih und Glied.",
+      "verdict": "supported",
+      "reason": "Polybius 15.16"
+    },
+    {
+      "beat": "zama-boden",
+      "n": 4,
+      "text": "Genau dafür hat er sie aufgehoben, denn die Römer haben schon zwei Linien hinter sich.",
+      "verdict": "supported",
+      "reason": "Polybius 15.16"
+    },
+    {
+      "beat": "zama-ordnung",
+      "n": 1,
+      "text": "Doch mitten in der Schlacht lässt Scipio zum Halten blasen.",
+      "verdict": "supported",
+      "reason": "Polybius 15.14"
+    },
+    {
+      "beat": "zama-ordnung",
+      "n": 2,
+      "text": "Er ruft seine vordere Linie von der Verfolgung zurück, lässt die Verwundeten nach hinten tragen und führt die zweite und dritte Linie zwischen den Leichen hindurch nach vorn, links und rechts neben die erste.",
+      "verdict": "supported",
+      "reason": "Polybius 15.14"
+    },
+    {
+      "beat": "zama-ordnung",
+      "n": 3,
+      "text": "Aus drei Linien wird eine einzige.",
+      "verdict": "supported",
+      "reason": "Polybius 15.14"
+    },
+    {
+      "beat": "zama-warum",
+      "n": 1,
+      "text": "Hannibal hätte jetzt vielleicht seine Veteranen nach den Seiten führen und den Römern in die Flanke fallen können.",
+      "verdict": "supported",
+      "reason": "Hoyos c14.6"
+    },
+    {
+      "beat": "zama-warum",
+      "n": 2,
+      "text": "Dass er es nicht versucht, ist überraschend.",
+      "verdict": "supported",
+      "reason": "Hoyos c14.6"
+    },
+    {
+      "beat": "zama-warum",
+      "n": 3,
+      "text": "Er lässt seine Männer stehen und wartet, bis der Feind bereit ist.",
+      "verdict": "supported",
+      "reason": "Hoyos c14.6"
+    },
+    {
+      "beat": "zama-letzte",
+      "n": 1,
+      "text": "Dann gehen sie aufeinander los.",
+      "verdict": "supported",
+      "reason": "Polybius 15.14"
+    },
+    {
+      "beat": "zama-letzte",
+      "n": 2,
+      "text": "Auf der einen Seite stehen Sieger von Cannae, und auf der anderen sind Männer dabei, die dort besiegt wurden.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p303, Livy 29.24 [11]-[14]"
+    },
+    {
+      "beat": "zama-letzte",
+      "n": 3,
+      "text": "Beide Heere sind ungefähr gleich groß, gleich bewaffnet und gleich entschlossen.",
+      "verdict": "supported",
+      "reason": "Polybius 15.14"
+    },
+    {
+      "beat": "zama-letzte",
+      "n": 4,
+      "text": "Lange bewegt sich die Linie weder vor noch zurück.",
+      "verdict": "supported",
+      "reason": "Polybius 15.14"
+    },
+    {
+      "beat": "zama-letzte",
+      "n": 5,
+      "text": "Die Männer fallen, wo sie stehen, und keiner macht einen Schritt nach hinten.",
+      "verdict": "supported",
+      "reason": "Polybius 15.14"
+    },
+    {
+      "beat": "zama-staub",
+      "n": 1,
+      "text": "Irgendwo dort draußen reiten Laelius und Masinissa.",
+      "verdict": "supported",
+      "reason": "Polybius 15.12"
+    },
+    {
+      "beat": "zama-staub",
+      "n": 2,
+      "text": "An ihnen hängt jetzt alles, und genau im richtigen Augenblick kommen sie zurück.",
+      "verdict": "supported",
+      "reason": "Polybius 15.14, Livy 30.35 [1]"
+    },
+    {
+      "beat": "zama-ruecken",
+      "n": 1,
+      "text": "Die Reiter fallen den Veteranen in den Rücken.",
+      "verdict": "supported",
+      "reason": "Polybius 15.14, Livy 30.35 [1]"
+    },
+    {
+      "beat": "zama-ruecken",
+      "n": 2,
+      "text": "Genau so hat es Hannibal bei Cannae gemacht, als seine Reiterei die Römer von hinten angriff.",
+      "verdict": "supported",
+      "reason": "Polybius 3.116"
+    },
+    {
+      "beat": "zama-ruecken",
+      "n": 3,
+      "text": "Und Männer, denen er das angetan hat, stehen jetzt auf der anderen Seite.",
+      "verdict": "supported",
+      "reason": "Livy 29.24 [11]-[14]"
+    },
+    {
+      "beat": "zama-ruecken",
+      "n": 4,
+      "text": "Das Land ist flach, nirgends kann man sich retten, und die meisten sterben in ihren Reihen.",
+      "verdict": "supported",
+      "reason": "Polybius 15.14"
+    },
+    {
+      "beat": "zama-ende",
+      "n": 1,
+      "text": "An diesem Tag fallen mehr als zwanzigtausend von Hannibals Männern, und fast ebenso viele werden gefangen.",
+      "verdict": "supported",
+      "reason": "Polybius 15.14, Livy 30.35 [3]"
+    },
+    {
+      "beat": "zama-ende",
+      "n": 2,
+      "text": "Rom hat etwas mehr als fünfzehnhundert Tote, und von den achtzig Elefanten nimmt man ihm noch elf ab.",
+      "verdict": "supported",
+      "reason": "Polybius 15.14, Livy 30.33 [4], 30.35 [3]"
+    },
+    {
+      "beat": "danach-ort",
+      "n": 1,
+      "text": "Wo genau das geschah, hat bis heute niemand herausgefunden.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p301-302"
+    },
+    {
+      "beat": "danach-ort",
+      "n": 2,
+      "text": "Irgendwo westlich von Zama muss es gewesen sein.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p302"
+    },
+    {
+      "beat": "danach-ritt",
+      "n": 1,
+      "text": "Hannibal entkommt mit ein paar Reitern und hält erst wieder an, als er an der Küste in Hadrumetum ist.",
+      "verdict": "supported",
+      "reason": "Polybius 15.15"
+    },
+    {
+      "beat": "danach-ritt",
+      "n": 2,
+      "text": "Zum ersten Mal hat er eine große Schlacht verloren, und es war die einzige, die er auf keinen Fall verlieren durfte.",
+      "verdict": "supported",
+      "reason": "Polybius 15.16, 15.15"
+    },
+    {
+      "beat": "danach-urteil",
+      "n": 1,
+      "text": "Polybius macht ihm keinen Vorwurf, denn alles, was ein guter Feldherr tun kann, hat er getan.",
+      "verdict": "supported",
+      "reason": "Polybius 15.15, 15.16"
+    },
+    {
+      "beat": "danach-urteil",
+      "n": 2,
+      "text": "Manchmal kommt dem Tapferen der Zufall in die Quere, schreibt er, und manchmal trifft ein großer Mann auf einen noch größeren.",
+      "verdict": "supported",
+      "reason": "Polybius 15.16"
+    },
+    {
+      "beat": "danach-urteil",
+      "n": 3,
+      "text": "So sei es Hannibal an diesem Tag gegangen.",
+      "verdict": "supported",
+      "reason": "Polybius 15.16"
+    },
+    {
+      "beat": "danach-vermina",
+      "n": 1,
+      "text": "Zu spät kommt noch Hilfe, denn Vermina, der Sohn des Syphax, führt nach der Schlacht ein Heer aus Numidien heran.",
+      "verdict": "supported",
+      "reason": "Livy 30.36 [7]"
+    },
+    {
+      "beat": "danach-vermina",
+      "n": 2,
+      "text": "Die Römer kreisen es ein, und fünfzehntausend Mann sterben.",
+      "verdict": "supported",
+      "reason": "Livy 30.36 [8]"
+    },
+    {
+      "beat": "danach-karthago",
+      "n": 1,
+      "text": "Zwischen Scipio und Karthago steht nun niemand mehr.",
+      "verdict": "supported",
+      "reason": "Livy 30.36 [3]-[9], Polybius 15.14"
+    },
+    {
+      "beat": "danach-karthago",
+      "n": 2,
+      "text": "In Scipios Kriegsrat würden viele die Stadt am liebsten dem Erdboden gleichmachen.",
+      "verdict": "supported",
+      "reason": "Livy 30.36 [10]"
+    },
+    {
+      "beat": "danach-karthago",
+      "n": 3,
+      "text": "Und Hannibal bekommt eine Nachricht aus dieser Stadt, die er seit seiner Kindheit nicht betreten hat.",
+      "verdict": "supported",
+      "reason": "Livy 30.35 [10]"
+    },
+    {
+      "beat": "danach-karthago",
+      "n": 4,
+      "text": "Man ruft ihn hinein.",
+      "verdict": "supported",
+      "reason": "Livy 30.35 [10]"
+    }
+  ]
+}
