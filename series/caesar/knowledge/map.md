@@ -12,7 +12,7 @@ Both are campaign maps to the drawing (cells above 100 m). The choices, each wit
 ## What is on them
 
 - **Rivers** are worked out from today's heights. On `gaul-east` they show from about 1,800 km² of land above them, so the Arroux is there; on `gaul` the Rhône shows from Geneva on.
-- **Lakes:** the large natural ones are water, with today's shores. Reservoirs are level ground.
+- **Lakes:** the large natural ones are water, with today's shores ([decided](../../../docs/decisions.md#ground-and-rivers)). Reservoirs are level ground.
 - **Places:** Geneva, Bibracte, Vesontio, Rome, Aquileia, Massalia and Narbo, all by the Pleiades gazetteer. Pleiades' point for Narbo is the Roman colony.
 - **The battlefield of 58 BC** is a mark on `gaul-east`, "Schlachtfeld, vermutet", about 4 km north-west of Toulon-sur-Arroux. The owner chose the area; the exact spot is the studio's.
 - **Woods are invented**, as on every map.

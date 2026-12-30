@@ -35,7 +35,7 @@ Single-threaded, fixed order, no clock or randomness in any output. Two builds g
 | **Measured** | Heights (GLO-30, a surface model: forests and buildings included), the water body mask | As good as GLO-30. Not compared with reference heights here |
 | **Derived** | Rivers, the saddle, light | Follow from the heights by the rules above. Rivers are today's drainage |
 | **Chosen** | Extent, projection, cell sizes, river threshold, the plain rule, light direction, lake handling | In `data/map/alps.json`, each with its reason. The owner may change any |
-| **Unknown, shown as unknown** | Ground under lakes and reservoirs | Painted as level ground at today's surface, never as water |
+| **Unknown, shown as unknown** | Ground under lakes and reservoirs | Painted as level ground at today's surface, never as water, unless the stage [lists the lake](#what-a-stage-may-say-of-its-own) |
 
 ## Honest ground
 
