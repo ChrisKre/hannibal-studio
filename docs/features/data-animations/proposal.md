@@ -84,7 +84,7 @@ Scene 8, "Die Werkstatt der Namen", 2:27 minutes: nothing in it comes from a dat
 
 ### The whole film as a rough cut
 
-All twelve scenes of the [storyboard](../../../series/explainer/place-names/storyboard.md), drawn outside the engine on the spoken text, 25 minutes, no music and no sounds. Code: `parts.ts` and `scene1.ts` to `scene12.ts` in [scratch/data-clips](../../../scratch/data-clips/README.md). The owner has not judged it yet.
+All twelve scenes of the [storyboard](../../../series/explainer/place-names/storyboard.md), drawn outside the engine on the spoken text, 24 minutes, no music and no sounds. Code: `parts.ts` and `scene1.ts` to `scene12.ts` in [scratch/data-clips](../../../scratch/data-clips/README.md). The owner has not judged it yet.
 
 ![One frame from every scene](evidence/place-names-rough-cut.jpg)
 
