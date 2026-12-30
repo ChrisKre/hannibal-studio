@@ -28,7 +28,7 @@ None of this changes a fact. "Therefore" is itself a claim: say it only where th
 
 Write what is said before building what is seen. The owner approves the script, then the storyboard, then the scene. The storyboard is the **visual brief** (`content/briefs/`): per beat the map area, the camera, what happens, the layers, the units and people, the time of day and weather with how sure, the effects, the words on screen and the source of every element ([format](features/storyboard-and-elements/formats.md#briefs-contentbriefsidjson)). The video can be built while the script is still a `draft`.
 
-A script is a row of **beats**. A beat is one thought: one or two sentences, and one thing to look at. For each, write down:
+A script is a row of **beats**. A beat is one thought: one to three sentences, and one thing to look at. For each, write down:
 
 1. **What is said.**
 2. **What it rests on:** the facts, or that it is a guess, a question or a transition.
@@ -38,7 +38,7 @@ The videos are narrated in German. German words are longer, so assume about 130 
 
 ## Voice and words on screen
 
-The videos will have a voice, so write for the ear, although for now captions show the script: short sentences, one thought each, and names that can be said aloud. Read every script aloud before it is recorded.
+The videos will have a voice, so write for the ear, although for now captions show the script: sentences that can be followed at first hearing, and names that can be said aloud. Read every script aloud before it is recorded.
 
 - The voice tells the story. Words on screen only hold what the eye needs: a date, a place, a number, a name.
 - Once there is a voice, never write on screen what is being said at that moment. Subtitles are a separate file, for those who want them.
@@ -46,22 +46,28 @@ The videos will have a voice, so write for the ear, although for now captions sh
 
 The files are described in [content.md](content.md). A script is a file in `content/scripts/`.
 
-## The storyteller
+## The narrator
 
-The voice of the series (owner, 29 Dec 2026, [decision](decisions/2026-12.md#29-december-2026-1752-the-narrator-is-a-storyteller)). Someone tells this at a fire; nobody reads it from a desk.
+The voice of the series, after the channel [HistoryMarche](https://www.youtube.com/@HistoryMarche) (owner, 30 Dec 2026, [decision](decisions/2026-12.md#30-december-2026-1211-scripts-are-told-after-the-model-of-historymarche)). It is tried on episode 10, Cannae, first; the other scripts follow once the owner likes it. We learn how they build a story. The sentences are always ours.
 
-| Do | Instead of | Like this |
-|---|---|---|
-| **Stand among the people** and let them see, hear and do things | Reporting a result from outside | "Dann hören sie Geschrei. Hinter sich." |
-| **Learn it when they do** | Giving the outcome away | "Hat sie jemand gesehen?" |
-| **Take the vivid detail from the passage.** Read the whole passage before writing: a fact's claim leaves the best out | Adding adjectives | "Schön werden die nicht. Hauptsache, sie schwimmen." (Livy 21.26) |
-| **Say reported speech as people talk**, never more than the source reports | "Er erklärte, dass …" | "Hier drin, sagt er, trage ich Frieden und Krieg." |
-| **Name an ancient writer only where two of them disagree** | "…, sagt Polybius" | "Polybius erzählt: … Livius erzählt: …" |
+**The Caesar series follows the same ten rules** (owner, 30 Dec 2026), from the beat sheet on. Its rules for [Caesar as witness](decisions/2026-12.md#30-december-2026-1109-five-rules-for-caesar-as-witness-of-his-own-war) go first where the two meet: his motives, blame and numbers keep his name.
 
-- **In a fight, a thriller's pace:** short sentences and a clock, with a longer one now and then, or it only stutters.
-- **Once per episode, "Was tust du?"**, at the hardest choice: the options first, then what was done.
-- **Tricks wear out.** Watch for questions, sentences of one word, and beats that begin with "Und" or "Da".
-- **The map signs speak the same way**, in fewer words. A speech bubble holds only what a source reports.
+1. **Every move is a chain:** situation, what the commander wants, what stands in the way, his decision and its reason, how it goes, what it changes. Without a link the viewer only gets events.
+2. **Say what is at stake before anything happens:** what one defeat would cost him.
+3. **Take the enemy seriously.** Both sides get their plan with its reasons, before the fight. A clever loser makes the winner greater.
+4. **Few turning points, told at length.** The choice that decides something gets minutes. What decides nothing gets half a sentence, or goes.
+5. **Long sentences carry the reasons, a short one marks the turn.** Over a script 14 to 18 words a sentence on average, hardly any above 30, linked by "weil", "obwohl", "damit", "doch", "während". Six words or fewer: about once in two minutes, where something tips.
+6. **The narrator sees the whole field.** Calm and sure, in the present tense. No "du", no part played among the soldiers, almost no questions.
+7. **Hide one thing, then show it.** The line breaks, and only then the viewer learns who was waiting. Or the other way round: we know what the consul does not know yet.
+8. **Land, weather, hunger and time act too,** where a fact carries them. Days, distances and strengths come each time they matter.
+9. **Cut between the sides** with "Währenddessen" and "doch", about one turn a minute. In a battle go wing by wing, and say what it means for the centre.
+10. **End on the result and the next danger:** the losses, what they mean, one new threat.
+
+How a battle episode spends its words, after their film on [Cannae](https://www.youtube.com/watch?v=zDQDv-znHIE): opening in the danger 2%, the road to battle 53%, both plans 16%, the fight 26%, what it cost 3%.
+
+What we do not take over: invented scenes, thoughts and feelings no source gives, sentences of theirs.
+
+**The vivid detail is in the passage.** Read the whole passage before writing: a fact's claim leaves the best out. **Ancient writers are named only where two of them disagree**, or where the dispute is itself the story. **The map signs** stay short, and a speech bubble holds only what a source reports.
 
 ## Tones
 
@@ -69,7 +75,7 @@ The tone changes words, rhythm and what is left out. It never changes a fact, a 
 
 | Tone | Sounds like | Beware of |
 |---|---|---|
-| **Dramatic** | Short sentences, one person's choice and what it may cost. The outcome is held back | Invented feelings, thoughts and speeches |
+| **Dramatic** | One person's choice and what it may cost. The outcome is held back | Invented feelings, thoughts and speeches |
 | **Explaining** | A question, the answer step by step, comparisons with things people know | Lists, and too many names at once |
 
 These two are first drafts. A paragraph written by the owner is a better guide than any description, and belongs here as soon as there is one.
@@ -88,7 +94,7 @@ Pictures claim things too.
 | How sure we are | Say something like |
 |---|---|
 | One ancient writer says so, and no other contradicts him | Tell it; the page of sources names him |
-| A modern historian reads it so | Name him: "…, meint der Historiker Adrian Goldsworthy" |
+| A modern historian reads it so | Say it as a guess: "wohl", "vermutlich"; the page of sources names him. Name him aloud only where the dispute is itself the story |
 | Writers disagree | Give both, inside the story: "Bei Polybius ertrinken die Treiber. Bei Livius werfen die Tiere ihre Reiter ab." Never a sentence about "the sources" or "the video" |
 | It is our reconstruction | "He probably…", "The easiest way leads…" |
 | Nobody knows | "Nobody knows…" |
