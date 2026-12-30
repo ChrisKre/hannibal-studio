@@ -36,6 +36,8 @@ const file = (groups: object[]): SceneFile =>
     timing: { words_per_minute: 60, pause: 0, tail: 12, how: "test" },
     camera: [{ at: "eins", look: [0, 0], width_km: 5 }],
     groups, texts: [], places: {}, flashes: [], smoke: [], arrows: [], moods: [], time: [], near: [],
+    // These tests are about blocks, whatever look the series has.
+    troops: [{ at: "0", look: "blocks" }],
   }) as unknown as SceneFile;
 const scene = (...groups: object[]): Scene => resolve(file(groups), script, null);
 /** Level land with a river along x = 1000, 200 m wide. */

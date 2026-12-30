@@ -18,14 +18,14 @@ A trial of the renderer drew it from the Rhône scene, second 351; the three sig
 
 ## The block style
 
-**One set of numbers, one drawing kit.** Colours, light, camera, sizes and marks are in `data/block-style.json`. Every new picture in this look is drawn with the kit in `scratch/blocks/` ([how](../scratch/blocks/README.md)), which takes its numbers from there. Nobody starts a map, a ground or a set of troops of their own; what is missing is added to the kit.
+**One set of numbers, one drawing code.** Colours, light, camera, sizes and marks are in `data/block-style.json`. Every new picture in this look, a storyboard's too, is drawn with the film's own code ([how](features/storyboard-and-elements/README.md#how-a-cards-picture-is-drawn)). Nobody starts a map, a ground or a set of troops of their own; what is missing is added to the studio. The older kit in `scratch/blocks/` knows only blocks and is kept for [the few things the studio cannot draw yet](../scratch/blocks/README.md).
 
 | The one | Shows | Drawn by |
 |---|---|---|
-| Campaign map | From the whole western Mediterranean to one coast, about 300 km | `scratch/blocks/campaign/`; rules in [campaign map](features/campaign-map/README.md) |
-| Close ground | A river crossing, a march, a battle, on measured heights | `scratch/block-trial/` for the Rhône; [the renderer's trial](features/renderer/evidence/README.md) |
-| Siege | A walled city on its real hill | `scratch/blocks/saguntum/`; [sieges](features/sieges/README.md) |
-| Set of troops and people | The pieces below | `scratch/blocks/troops.js`; rules in [encounters](features/encounters/formats.md#what-a-unit-is) |
+| Campaign map | From the whole western Mediterranean to one coast, about 300 km | [The renderer](features/renderer/README.md#the-campaign-map); rules in [campaign map](features/campaign-map/README.md) |
+| Close ground | A river crossing, a march, a battle, on measured heights | [The renderer](features/renderer/README.md) |
+| Siege | A walled city on its real hill | `scratch/blocks/saguntum/`, until the studio can; [sieges](features/sieges/README.md) |
+| Set of troops and people | The pieces below | [The renderer](features/renderer/README.md#three-looks-for-troops); rules in [encounters](features/encounters/formats.md#what-a-unit-is) |
 
 ![The campaign map: realms, cities and the army at the decided sizes](style/map-wide.jpg)
 ![The same map closer: roads, villages, ships, the army on the road](style/map-near.jpg)

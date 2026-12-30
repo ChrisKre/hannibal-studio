@@ -14,6 +14,7 @@ import { type Brief, castProblems, ideaProblems, type PlanIdea, replyProblems } 
 import { realmTrackProblems } from "../scene/realm-track.ts";
 import { readStage } from "../map/ground-pack.ts";
 import { filmBankProblems } from "../scene/banks.ts";
+import { readStops, stopFiles, stopProblems, stopsContext } from "../scene/stops.ts";
 import { placementProblems } from "../scene/stand-check.ts";
 import { nearFights, paceProblems, paceSpans } from "../scene/pace-check.ts";
 import { marchProblems } from "../scene/intents.ts";
@@ -661,6 +662,20 @@ export function checkProject(root: string, only?: string[]): Issue[] {
         out.push(...marchProblems(s.file.intents, s.file.groups, ctx).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));
       } catch {
         // A scene that does not load is named by the scene checks above.
+      }
+    }
+  }
+  // Where every army stops, and what the film before handed over (#894, a trial): only scripts that have a file of stops.
+  if (!wanted || wanted.some((w) => /^(content\/(stops|briefs|scenes|scripts|events|entities|facts)|data\/(map|sites))\//.test(w))) {
+    const world = stopFiles(p.root).length ? readWorld(p.root) : null;
+    for (const id of stopFiles(p.root)) {
+      const where = `stops/${id}`;
+      try {
+        const f = readStops(p.root, id)!;
+        if (f.script !== id) out.push({ level: "error", where, text: `"script" is the file's name, ${id}` });
+        for (const text of stopProblems(f, stopsContext(p.root, f.stage, { world: world!, fact: (x) => factIds.has(x), scene: (x) => loadScene(p.root, x) }))) out.push({ level: "error", where, text });
+      } catch (e) {
+        out.push({ level: "error", where, text: `cannot be read: ${(e as Error).message}` });
       }
     }
   }

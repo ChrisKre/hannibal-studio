@@ -12,7 +12,7 @@ const army = (men: Men[], more: Partial<Group> = {}) =>
     {
       format: 1, title: "T", script: "t", stage: "campaign", timing: { words_per_minute: 120, pause: 0, tail: 0, how: "…" },
       places: { hanno: { at: [-90000, -60000], why: "…" } },
-      camera: [{ at: "a", look: [0, 0], width_km: 1000 }], moods: [], texts: [], falls: [], flashes: [], arrows: [],
+      camera: [{ at: "a", look: [0, 0], width_km: 1000 }], moods: [], texts: [], falls: [], flashes: [], arrows: [], troops: [{ at: "0", look: "blocks" }],
       groups: [{ id: "h", element: "counter.column", side: "carthage", for: "x", count: 1, basis: "invented", men, keys: [{ at: "a", line: [[0, 0], [0, 0]], alpha: 1 }], ...more }],
     } as unknown as SceneFile,
     script,
