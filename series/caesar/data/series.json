@@ -41,10 +41,10 @@
   "may_own": {
     "about": "Which sides an element of the catalogue may belong to, where not every side may have it. `neutral` is nobody's.",
     "elephant": [],
-    "trek": ["helvetii"],
-    "people": ["helvetii", "aedui"],
-    "wagon-ring": ["helvetii"],
-    "boat": ["rome", "helvetii", "aedui", "neutral"]
+    "trek": ["helvetii", "gauls", "germans"],
+    "people": ["helvetii", "aedui", "gauls", "germans"],
+    "wagon-ring": ["helvetii", "germans"],
+    "boat": ["rome", "helvetii", "aedui", "germans", "neutral"]
   },
   "campaign": "caesar",
   "map_over_time": {
