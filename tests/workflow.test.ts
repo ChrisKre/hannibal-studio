@@ -103,8 +103,8 @@ test("the docs check finds broken links and a command table out of step with pac
 });
 
 test("the docs check wants a start page for every series, with the same headings, and AGENTS.md leading to it", () => {
-  const page = "# Goats\n\n## Story\n\n## Look\n\n## Units and map\n\n## Files\n\n## Not for this series\n";
-  const good = { "AGENTS.md": "[g](series/goats/README.md) [s](series/sheep/README.md)", "data/series.json": '{"id":"sheep"}', "series/goats/README.md": page, "series/sheep/README.md": page };
+  const page = "# Goats\n\n## Story\n\n[told so](../../docs/storytelling.md)\n\n## Look\n\n## Units and map\n\n## Files\n\n## Not for this series\n";
+  const good = { "AGENTS.md": "[g](series/goats/README.md) [s](series/sheep/README.md)", "data/series.json": '{"id":"sheep"}', "docs/storytelling.md": "14 to 18 words a sentence", "series/goats/README.md": page, "series/sheep/README.md": page };
   const found = (files: Record<string, string>) => checkDocs(docs(files)).map((i) => i.text);
   assert.deepEqual(found(good), []);
   const { "series/sheep/README.md": _, ...missing } = good;
@@ -112,6 +112,38 @@ test("the docs check wants a start page for every series, with the same headings
   assert.deepEqual(found({ ...good, "series/sheep/README.md": page.replace("## Look\n", "") }), ["the start page lacks: Look"]);
   assert.deepEqual(found({ ...good, "AGENTS.md": "[s](series/sheep/README.md)" }), ["does not lead to series/goats/README.md"]);
   assert.deepEqual(found({ ...good, "series/goats/README.md": `${page}[gone](no.md)\n` }), ["links to no.md, which does not exist"]);
+});
+
+test("the check catches series that got mixed up: the blueprint, how a script reads, a page that leads into another series", () => {
+  const page = (blueprint: string) => `# X\n\n## Story\n\n${blueprint}\n\n## Look\n\n## Units and map\n\n## Files\n\n## Not for this series\n\n[theirs](../../docs/storytelling.md)\n`;
+  const war = "[war](../../docs/storytelling.md)";
+  const maps = "[maps](../maps/knowledge/storytelling.md)";
+  const script = (words: number, n = 60) => JSON.stringify({ title: "S", beats: Array.from({ length: n }, (_, i) => ({ id: `b${i}`, text: `Er ${"geht ".repeat(words - 2)}los.`, see: "x", without_fact: "guess" })) });
+  const good = {
+    "AGENTS.md": "[a](series/sheep/README.md) [b](series/goats/README.md) [c](series/maps/README.md)",
+    "data/series.json": '{"id":"sheep"}',
+    "docs/storytelling.md": "Over a script 14 to 18 words a sentence on average.",
+    "series/maps/knowledge/storytelling.md": "10 to 13 words a sentence on average. The others: 14 to 18 words a sentence.",
+    "series/sheep/README.md": page(war),
+    "series/goats/README.md": page(war),
+    "series/maps/README.md": page("[ours](knowledge/storytelling.md)"),
+    "content/scripts/s.json": script(14),
+    "series/goats/content/scripts/g.json": script(17),
+    "series/maps/content/scripts/m.json": script(11),
+  };
+  const found = (more: Record<string, string>) => checkDocs(docs({ ...good, ...more })).map((i) => `${i.level} ${i.where}: ${i.text}`);
+  assert.deepEqual(found({}), []);
+  assert.match(found({ "series/goats/README.md": page("As we like it.") }).join(), /^error series\/goats\/README.md: "Story" must link to one storytelling blueprint, and links to none/);
+  assert.match(found({ "series/goats/README.md": page(`${war} ${maps}`) }).join(), /links to docs\/storytelling.md and series\/maps\/knowledge\/storytelling.md/);
+  // A script told after the other blueprint, in a series' own folder and in the repository's own.
+  assert.match(found({ "series/maps/content/scripts/m.json": script(17) }).join(), /^warning series\/maps\/content\/scripts\/m.json: has 17.0 words a sentence and reads like docs\/storytelling.md/);
+  assert.match(found({ "content/scripts/s.json": script(10) }).join(), /^warning content\/scripts\/s.json: has 10.0 words/);
+  assert.deepEqual(found({ "content/scripts/s.json": script(10, 20) }), [], "a trial is too short to judge");
+  // Another series' start page and blueprint may be linked, its own files not.
+  const link = (to: string) => found({ "series/goats/knowledge/plan.md": `[x](../../maps/${to})`, "series/maps/knowledge/ideas.md": "x" });
+  assert.deepEqual(link("README.md"), []);
+  assert.deepEqual(link("knowledge/storytelling.md"), []);
+  assert.match(link("knowledge/ideas.md").join(), /^warning series\/goats\/knowledge\/plan.md: leads to series\/maps\/knowledge\/ideas.md/);
 });
 
 test("the docs check follows links to the section, as GitHub names it", () => {

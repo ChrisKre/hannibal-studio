@@ -12,6 +12,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import { dirname, join } from "node:path";
 import { createInterface } from "node:readline/promises";
 import { beatSources, checkFact, checkProject, copiedFromPrivate, type Fact, type Issue, privateLibrary, Project, type Review, reviewState, type Script, scriptHash, sentences, type Source, VERDICTS } from "../check/content.ts";
+import { blueprintsOf } from "../check/docs.ts";
 import { missingIssue, type PullRequest } from "../check/names-issue.ts";
 import { type ChangedFile, classify, type ReadFile } from "../check/size.ts";
 import { rebuild } from "../library/fetch.ts";
@@ -61,6 +62,10 @@ function section(file: string, heading: string): string | undefined {
 function status(): number {
   const lib = privateLibrary();
   console.log(lib && existsSync(lib) ? `Private library: found, ${lib}` : `Private library: missing${lib ? `, HANNIBAL_LIBRARY names ${lib}` : " (HANNIBAL_LIBRARY is not set)"}. What rests on the owner's books is not judged here`);
+  // The way in: what an agent of this series reads first.
+  const own = join(ROOT, "data", "series.json");
+  const id = existsSync(own) ? (JSON.parse(readFileSync(own, "utf8")) as { id: string }).id : undefined;
+  if (id) console.log(`Series: ${id}. Start page: series/${id}/README.md. Told after: ${blueprintsOf(REPO, id).map((b) => b.page).join(", ") || "(its start page names no blueprint)"}`);
   const plan = join(ROOT, "docs", "plan.md");
   const step = existsSync(plan) ? readFileSync(plan, "utf8").match(/^\*\*Current step:\*\*\s*(.+)$/m)?.[1] : undefined;
   console.log(`Current step: ${step ?? "(docs/plan.md names none)"}`);

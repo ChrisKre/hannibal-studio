@@ -1,11 +1,11 @@
 /**
  * Docs and repo must agree, so that an agent with only a clone is not misled.
  * Checks what can be checked without judgement: links lead to files and sections that exist, the command
- * table in docs/commands.md matches package.json, and every series has a start page. Old docs in docs/history/ describe a build that no longer exists and are skipped.
+ * table in docs/commands.md matches package.json, every series has a start page, and its scripts read like its own blueprint. Old docs in docs/history/ describe a build that no longer exists and are skipped.
  */
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { dirname, join, relative, sep } from "node:path";
-import { headingAnchor, type Issue } from "./content.ts";
+import { headingAnchor, type Issue, Project, type Script, sentences } from "./content.ts";
 
 const rel = (root: string, p: string) => relative(root, p).split(sep).join("/");
 
@@ -114,4 +114,76 @@ export function checkStartPages(root: string): Issue[] {
   return out;
 }
 
-export const checkDocs = (root: string): Issue[] => [...checkLinks(root), ...checkCommands(root), ...checkStartPages(root)];
+/** A storytelling blueprint: the page that holds its rules, and how many words a sentence has on average in a script. */
+export interface Blueprint {
+  page: string;
+  words: [number, number];
+}
+
+/** The blueprints there are: every storytelling.md in docs/ or in the knowledge of a series that says "N to M words a sentence". */
+export function blueprints(root: string): Blueprint[] {
+  return ["docs/storytelling.md", ...seriesFolders(root).map((s) => `series/${s}/knowledge/storytelling.md`)].flatMap((page) => {
+    const m = existsSync(join(root, page)) ? readFileSync(join(root, page), "utf8").match(/(\d+) to (\d+) words a sentence/) : null;
+    return m ? [{ page, words: [Number(m[1]), Number(m[2])] as [number, number] }] : [];
+  });
+}
+
+const linksIn = (root: string, page: string, text: string): string[] =>
+  [...noCode(text).matchAll(/\]\(([^)\s#]+)[^)\s]*\)/g)].filter((m) => !/^[a-z]+:/i.test(m[1])).map((m) => rel(root, join(root, dirname(page), decodeURIComponent(m[1]))));
+
+/** The blueprints a series' start page names under "Story". It is told after one. */
+export function blueprintsOf(root: string, series: string): Blueprint[] {
+  const page = startPage(series);
+  if (!existsSync(join(root, page))) return [];
+  const story = noCode(readFileSync(join(root, page), "utf8")).split(/^## /m).find((x) => x.startsWith("Story")) ?? "";
+  const named = new Set(linksIn(root, page, story));
+  return blueprints(root).filter((b) => named.has(b.page));
+}
+
+/** Trials and openings are too short for an average to say anything. */
+const LONG_ENOUGH = 60;
+
+/**
+ * Series that got mixed up: a start page that names no blueprint or two, a script whose sentences are nearer to another
+ * blueprint than to its own, a page that leads into another series' folder (its start page and the blueprints apart).
+ */
+export function checkMixUps(root: string): Issue[] {
+  if (!existsSync(join(root, "AGENTS.md"))) return [];
+  const out: Issue[] = [];
+  const all = blueprints(root);
+  const folders = seriesFolders(root);
+  for (const s of folders) {
+    if (!existsSync(join(root, startPage(s)))) continue; // checkStartPages reports it.
+    const mine = blueprintsOf(root, s);
+    if (mine.length !== 1) {
+      out.push({ level: "error", where: startPage(s), text: `"Story" must link to one storytelling blueprint, and links to ${mine.length ? mine.map((b) => b.page).join(" and ") : "none"}. There are: ${all.map((b) => b.page).join(", ")}` });
+      continue;
+    }
+    // A series without content of its own lives in the repository's own folders.
+    const home = existsSync(join(root, "series", s, "content")) ? `series/${s}/` : "";
+    const p = new Project(join(root, home));
+    const off = (n: number, [from, to]: [number, number]) => Math.max(from - n, n - to, 0);
+    for (const id of p.ids("scripts")) {
+      let said: string[];
+      try {
+        said = (p.read<Script>("scripts", id)!.beats ?? []).flatMap((b) => sentences(b.text));
+      } catch {
+        continue; // checkProject reports it.
+      }
+      if (said.length < LONG_ENOUGH) continue;
+      const n = said.join(" ").split(/\s+/).length / said.length;
+      const other = all.find((b) => b.page !== mine[0].page && off(n, b.words) < off(n, mine[0].words));
+      if (other) out.push({ level: "warning", where: `${home}content/scripts/${id}.json`, text: `has ${n.toFixed(1)} words a sentence and reads like ${other.page} (${other.words.join(" to ")}). This series is told after ${mine[0].page} (${mine[0].words.join(" to ")})` });
+    }
+    const walk = (dir: string): string[] =>
+      readdirSync(join(root, dir), { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? (e.name === "content" || e.name === "library" ? [] : walk(`${dir}/${e.name}`)) : e.name.endsWith(".md") ? [`${dir}/${e.name}`] : []));
+    for (const page of walk(`series/${s}`))
+      for (const to of new Set(linksIn(root, page, readFileSync(join(root, page), "utf8")))) {
+        const other = to.match(/^series\/([^/]+)\/./)?.[1];
+        if (other && other !== s && folders.includes(other) && to !== startPage(other) && !all.some((b) => b.page === to)) out.push({ level: "warning", where: page, text: `leads to ${to}, which belongs to another series. What both need belongs in docs/` });
+      }
+  }
+  return out;
+}
+
+export const checkDocs = (root: string): Issue[] => [...checkLinks(root), ...checkCommands(root), ...checkStartPages(root), ...checkMixUps(root)];
