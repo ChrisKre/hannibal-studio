@@ -1,0 +1,19 @@
+{
+  "title": "Philip of Macedon waits for a winner and turns to Hannibal",
+  "facts": [
+    "livy-philip-waited-for-a-winner"
+  ],
+  "who": [
+    "philip-v"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "before": [
+    "xenophanes-passes-the-roman-lines"
+  ]
+}

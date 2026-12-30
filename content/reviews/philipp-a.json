@@ -1,0 +1,1345 @@
+{
+  "script": "philipp-a",
+  "hash": "7a4e3bc6f960feb60de83d1e30ce2d7e5d83eddaafc1ecaf7b43ecd4e48f193f",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "weg-fuehrer",
+      "n": 1,
+      "text": "Ein paar Leute zeigen einem Fremden den Weg.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [8]"
+    },
+    {
+      "beat": "weg-fuehrer",
+      "n": 2,
+      "text": "Ein römischer Prätor hat sie ihm mitgegeben.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [7]-[8]"
+    },
+    {
+      "beat": "weg-fuehrer",
+      "n": 3,
+      "text": "Hier stehen unsere Soldaten, erklären sie, und da drüben steht der Feind.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [8]"
+    },
+    {
+      "beat": "weg-fuehrer",
+      "n": 4,
+      "text": "Der Fremde heißt Xenophanes.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [6],[9]"
+    },
+    {
+      "beat": "weg-luege",
+      "n": 1,
+      "text": "Mein König will ein Freund der Römer werden, hat er ihnen erzählt.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [6]"
+    },
+    {
+      "beat": "weg-luege",
+      "n": 2,
+      "text": "Das war gelogen.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [4],[9]"
+    },
+    {
+      "beat": "weg-luege",
+      "n": 3,
+      "text": "Xenophanes geht an den römischen Wachen vorbei, mitten hinein in Hannibals Lager.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [9]"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge zwölf: Ein König im Osten.",
+      "verdict": "supported",
+      "reason": "label"
+    },
+    {
+      "beat": "koenig-wartet",
+      "n": 1,
+      "text": "Der König heißt Philipp, und sein Land ist Makedonien.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [2]"
+    },
+    {
+      "beat": "koenig-wartet",
+      "n": 2,
+      "text": "Nur ein Meer liegt zwischen ihm und Italien.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [2]"
+    },
+    {
+      "beat": "koenig-wartet",
+      "n": 3,
+      "text": "Als Hannibal über die Alpen kam, hat Philipp sich gefreut.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [3]"
+    },
+    {
+      "beat": "koenig-wartet",
+      "n": 4,
+      "text": "Rom und Karthago schlagen sich!",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [3]"
+    },
+    {
+      "beat": "koenig-wartet",
+      "n": 5,
+      "text": "Aber wer wird gewinnen?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "koenig-wartet",
+      "n": 6,
+      "text": "Das hat er nicht gewusst.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [3]"
+    },
+    {
+      "beat": "koenig-wartet",
+      "n": 7,
+      "text": "Also hat er sich nicht entschieden.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [3]"
+    },
+    {
+      "beat": "koenig-drei",
+      "n": 1,
+      "text": "Dann hat Hannibal gesiegt.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [4]"
+    },
+    {
+      "beat": "koenig-drei",
+      "n": 2,
+      "text": "Und noch einmal.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [4]"
+    },
+    {
+      "beat": "koenig-drei",
+      "n": 3,
+      "text": "Und ein drittes Mal.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [4]"
+    },
+    {
+      "beat": "koenig-drei",
+      "n": 4,
+      "text": "Jetzt weiß Philipp, auf wen er setzt.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [4]"
+    },
+    {
+      "beat": "koenig-will",
+      "n": 1,
+      "text": "Er hat auch einen Grund.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 256"
+    },
+    {
+      "beat": "koenig-will",
+      "n": 2,
+      "text": "In Illyrien, auf seiner Seite des Meeres, hat Rom Verbündete.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 256"
+    },
+    {
+      "beat": "koenig-will",
+      "n": 3,
+      "text": "Die Römer sollen da weg.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 256"
+    },
+    {
+      "beat": "koenig-will",
+      "n": 4,
+      "text": "Das will Philipp vor allem, sagt der Historiker Adrian Goldsworthy.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 256"
+    },
+    {
+      "beat": "eid-schwur",
+      "n": 1,
+      "text": "In Hannibals Lager schwören sie sich Freundschaft.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [9], Polybius 7.9"
+    },
+    {
+      "beat": "eid-schwur",
+      "n": 2,
+      "text": "Bei Zeus, bei Hera, bei Apollon.",
+      "verdict": "supported",
+      "reason": "Polybius 7.9"
+    },
+    {
+      "beat": "eid-schwur",
+      "n": 3,
+      "text": "Bei der Sonne, dem Mond und der Erde.",
+      "verdict": "supported",
+      "reason": "Polybius 7.9"
+    },
+    {
+      "beat": "eid-schwur",
+      "n": 4,
+      "text": "Bei den Flüssen und den Häfen.",
+      "verdict": "supported",
+      "reason": "Polybius 7.9"
+    },
+    {
+      "beat": "eid-schwur",
+      "n": 5,
+      "text": "Als Kind hat Hannibal geschworen, niemals ein Freund der Römer zu sein.",
+      "verdict": "supported",
+      "reason": "Polybius 3.11, his own later account"
+    },
+    {
+      "beat": "eid-schwur",
+      "n": 6,
+      "text": "Jetzt schwört er, wessen Freund er ist.",
+      "verdict": "supported",
+      "reason": "Polybius 7.9"
+    },
+    {
+      "beat": "eid-text",
+      "n": 1,
+      "text": "Der Text steht bei Polybius, Wort für Wort.",
+      "verdict": "supported",
+      "reason": "Hoyos c10.3"
+    },
+    {
+      "beat": "eid-text",
+      "n": 2,
+      "text": "Und er ist etwas Besonderes.",
+      "verdict": "supported",
+      "reason": "Hoyos c10.3"
+    },
+    {
+      "beat": "eid-text",
+      "n": 3,
+      "text": "Nur dieses eine Stück ist übrig von allem, was Hannibal je geschrieben hat, sagt der Historiker Dexter Hoyos.",
+      "verdict": "supported",
+      "reason": "Hoyos c10.3"
+    },
+    {
+      "beat": "eid-text",
+      "n": 4,
+      "text": "Und auch das nur auf Griechisch.",
+      "verdict": "supported",
+      "reason": "Hoyos c10.3"
+    },
+    {
+      "beat": "eid-livius",
+      "n": 1,
+      "text": "Was haben sie sich versprochen?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "eid-livius",
+      "n": 2,
+      "text": "Bei Livius klingt es gewaltig.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [10]-[12]"
+    },
+    {
+      "beat": "eid-livius",
+      "n": 3,
+      "text": "Philipp kommt nach Italien, vielleicht mit zweihundert Schiffen.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [10]"
+    },
+    {
+      "beat": "eid-livius",
+      "n": 4,
+      "text": "Hannibal und Karthago bekommen ganz Italien, mit Rom.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [11]"
+    },
+    {
+      "beat": "eid-livius",
+      "n": 5,
+      "text": "Und danach geht es nach Griechenland, in den Krieg für Philipp.",
+      "verdict": "supported",
+      "reason": "Livy 23.33 [12]"
+    },
+    {
+      "beat": "eid-polybius",
+      "n": 1,
+      "text": "Bei Polybius liest es sich anders.",
+      "verdict": "supported",
+      "reason": "Polybius 7.9 against Livy 23.33 [10]-[12]"
+    },
+    {
+      "beat": "eid-polybius",
+      "n": 2,
+      "text": "Da kann Hannibal nach dem Sieg mit Rom Frieden schließen.",
+      "verdict": "supported",
+      "reason": "Polybius 7.9 (6)"
+    },
+    {
+      "beat": "eid-polybius",
+      "n": 3,
+      "text": "Rom darf Philipp dann nicht angreifen und muss ein paar Orte hergeben.",
+      "verdict": "supported",
+      "reason": "Polybius 7.9 (6)"
+    },
+    {
+      "beat": "eid-polybius",
+      "n": 4,
+      "text": "Und falls es doch wieder Krieg anfängt, helfen sie einander.",
+      "verdict": "supported",
+      "reason": "Polybius 7.9 (7)"
+    },
+    {
+      "beat": "eid-spur",
+      "n": 1,
+      "text": "Für Hoyos ist das eine Spur.",
+      "verdict": "supported",
+      "reason": "Hoyos c10.3"
+    },
+    {
+      "beat": "eid-spur",
+      "n": 2,
+      "text": "Vielleicht wollte Hannibal Rom gar nicht zerstören.",
+      "verdict": "supported",
+      "reason": "Hoyos c10.3"
+    },
+    {
+      "beat": "eid-spur",
+      "n": 3,
+      "text": "Vielleicht wollte er es nur klein halten.",
+      "verdict": "supported",
+      "reason": "Hoyos c10.3"
+    },
+    {
+      "beat": "schiff-bucht",
+      "n": 1,
+      "text": "Jetzt muss Philipp dem Vertrag noch selbst zustimmen.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [2]"
+    },
+    {
+      "beat": "schiff-bucht",
+      "n": 2,
+      "text": "An der Küste liegt versteckt ein Schiff.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [2]"
+    },
+    {
+      "beat": "schiff-bucht",
+      "n": 3,
+      "text": "Xenophanes steigt ein, und mit ihm drei Männer von Hannibal.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [2]-[3],[5]"
+    },
+    {
+      "beat": "schiff-bucht",
+      "n": 4,
+      "text": "Aber draußen auf dem Meer werden sie entdeckt.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [3]"
+    },
+    {
+      "beat": "schiff-bucht",
+      "n": 5,
+      "text": "Es sind Römer, und die sind schneller.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [3]-[4]"
+    },
+    {
+      "beat": "schiff-du",
+      "n": 1,
+      "text": "Stell dir vor, du bist Xenophanes.",
+      "verdict": "supported",
+      "reason": "address to the viewer"
+    },
+    {
+      "beat": "schiff-du",
+      "n": 2,
+      "text": "Man bringt dich zum Befehlshaber der Flotte.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [4]"
+    },
+    {
+      "beat": "schiff-du",
+      "n": 3,
+      "text": "Er will wissen, wer du bist und wohin du willst.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [4]"
+    },
+    {
+      "beat": "schiff-du",
+      "n": 4,
+      "text": "Hinter dir stehen die drei Karthager.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [2],[4],[6], placing staged"
+    },
+    {
+      "beat": "schiff-du",
+      "n": 5,
+      "text": "Was sagst du?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "schiff-luege",
+      "n": 1,
+      "text": "Xenophanes versucht es noch einmal.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [5]"
+    },
+    {
+      "beat": "schiff-luege",
+      "n": 2,
+      "text": "König Philipp schickt mich zu euch Römern!",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [5]"
+    },
+    {
+      "beat": "schiff-luege",
+      "n": 3,
+      "text": "Bei eurem Prätor war ich schon.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [5], 23.33 [5]"
+    },
+    {
+      "beat": "schiff-luege",
+      "n": 4,
+      "text": "Nur weiter bin ich nicht gekommen, überall waren Feinde.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [5]"
+    },
+    {
+      "beat": "schiff-kleider",
+      "n": 1,
+      "text": "Aber der Römer sieht sich die drei Karthager an.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [2],[6]"
+    },
+    {
+      "beat": "schiff-kleider",
+      "n": 2,
+      "text": "Was haben die denn an?",
+      "verdict": "supported",
+      "reason": "question, dress in Livy 23.34 [6]"
+    },
+    {
+      "beat": "schiff-kleider",
+      "n": 3,
+      "text": "Er stellt ihnen Fragen.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [6]"
+    },
+    {
+      "beat": "schiff-kleider",
+      "n": 4,
+      "text": "Als sie antworten, hört er, woher sie kommen.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [6]"
+    },
+    {
+      "beat": "schiff-kleider",
+      "n": 5,
+      "text": "Jetzt nimmt er sich auch ihre Begleiter vor und droht ihnen.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [7]"
+    },
+    {
+      "beat": "schiff-kleider",
+      "n": 6,
+      "text": "Und dann haben die Römer einen Brief von Hannibal an Philipp in der Hand.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [7]"
+    },
+    {
+      "beat": "schiff-kleider",
+      "n": 7,
+      "text": "Und den Vertrag gleich dazu.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [7]"
+    },
+    {
+      "beat": "schiff-rom",
+      "n": 1,
+      "text": "Fünf schnelle Schiffe sollen die Gefangenen nach Rom bringen, fast um ganz Italien herum.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [8]-[9], 23.38 [1]"
+    },
+    {
+      "beat": "schiff-rom",
+      "n": 2,
+      "text": "Jeder Gesandte sitzt auf einem anderen Schiff, damit sie sich nicht absprechen.",
+      "verdict": "supported",
+      "reason": "Livy 23.34 [9]"
+    },
+    {
+      "beat": "fest-einladung",
+      "n": 1,
+      "text": "Die fünf Schiffe sind noch unterwegs.",
+      "verdict": "supported",
+      "reason": "Livy 23.38 [1]-[2]"
+    },
+    {
+      "beat": "fest-einladung",
+      "n": 2,
+      "text": "An ihrem Weg liegt Cumae, eine Stadt am Meer, die zu Rom hält.",
+      "verdict": "supported",
+      "reason": "Livy 23.38 [2], 23.36 [6],[8]"
+    },
+    {
+      "beat": "fest-einladung",
+      "n": 3,
+      "text": "Capua hat sich Hannibal angeschlossen und will auch Cumae herüberholen.",
+      "verdict": "supported",
+      "reason": "Livy 23.7 [1], 23.35 [2]"
+    },
+    {
+      "beat": "fest-einladung",
+      "n": 4,
+      "text": "Also laden die Capuaner die Ratsherren von Cumae zu einem Opferfest ein.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [3]"
+    },
+    {
+      "beat": "fest-einladung",
+      "n": 5,
+      "text": "Habt keine Angst, sagen sie.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [4]"
+    },
+    {
+      "beat": "fest-einladung",
+      "n": 6,
+      "text": "Unsere Soldaten passen auf euch auf.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [4]"
+    },
+    {
+      "beat": "fest-verrat",
+      "n": 1,
+      "text": "Es ist eine Falle.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [2]"
+    },
+    {
+      "beat": "fest-verrat",
+      "n": 2,
+      "text": "Und die Leute von Cumae ahnen das.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [4]"
+    },
+    {
+      "beat": "fest-verrat",
+      "n": 3,
+      "text": "Sie sagen nicht Nein.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [4]"
+    },
+    {
+      "beat": "fest-verrat",
+      "n": 4,
+      "text": "Aber sie erzählen alles einem Römer, der mit seinem Heer bei Liternum lagert.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [5],[10]"
+    },
+    {
+      "beat": "fest-verrat",
+      "n": 5,
+      "text": "Er heißt Gracchus und ist Konsul.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [5],[10]"
+    },
+    {
+      "beat": "fest-sklaven",
+      "n": 1,
+      "text": "Viele seiner Soldaten sind neu.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [6]"
+    },
+    {
+      "beat": "fest-sklaven",
+      "n": 2,
+      "text": "Die meisten von ihnen waren Sklaven.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [6]"
+    },
+    {
+      "beat": "fest-sklaven",
+      "n": 3,
+      "text": "Willst du für uns kämpfen, hat Rom sie nach Cannae gefragt.",
+      "verdict": "supported",
+      "reason": "Livy 22.57 [11]"
+    },
+    {
+      "beat": "fest-sklaven",
+      "n": 4,
+      "text": "Jetzt üben sie und üben.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [6]"
+    },
+    {
+      "beat": "fest-sklaven",
+      "n": 5,
+      "text": "Und Gracchus hat befohlen: Hier wirft keiner einem anderen vor, was er früher war.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [7]"
+    },
+    {
+      "beat": "fest-nacht",
+      "n": 1,
+      "text": "Gefeiert wird in der Nacht.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [15]"
+    },
+    {
+      "beat": "fest-nacht",
+      "n": 2,
+      "text": "Am Nachmittag schickt Gracchus seine Männer schlafen.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [16]"
+    },
+    {
+      "beat": "fest-nacht",
+      "n": 3,
+      "text": "Als es dunkel ist, marschieren sie los, ganz leise.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [17]-[18]"
+    },
+    {
+      "beat": "fest-nacht",
+      "n": 4,
+      "text": "Um Mitternacht stehen sie vor dem Lager der Capuaner.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [18]"
+    },
+    {
+      "beat": "fest-nacht",
+      "n": 5,
+      "text": "Die denken an ihr Fest, und auf das Lager passt kaum einer auf.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [14],[18]"
+    },
+    {
+      "beat": "fest-angriff",
+      "n": 1,
+      "text": "Gracchus' Männer stürmen durch alle Tore zugleich.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [18]"
+    },
+    {
+      "beat": "fest-angriff",
+      "n": 2,
+      "text": "Mehr als zweitausend Menschen sterben, auch der Anführer der Capuaner.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [19]"
+    },
+    {
+      "beat": "fest-angriff",
+      "n": 3,
+      "text": "Die Falle war für Cumae gedacht.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [2]-[4]"
+    },
+    {
+      "beat": "fest-angriff",
+      "n": 4,
+      "text": "Jetzt liegen die darin, die sie gestellt haben.",
+      "verdict": "supported",
+      "reason": "Livy 23.35 [14],[18]-[19]"
+    },
+    {
+      "beat": "turm-hannibal",
+      "n": 1,
+      "text": "Hannibal hört davon und eilt mit seinen Männern hin.",
+      "verdict": "supported",
+      "reason": "Livy 23.36 [2]-[3]"
+    },
+    {
+      "beat": "turm-hannibal",
+      "n": 2,
+      "text": "Er findet nur noch die Toten.",
+      "verdict": "supported",
+      "reason": "Livy 23.36 [4]"
+    },
+    {
+      "beat": "turm-hannibal",
+      "n": 3,
+      "text": "Gracchus ist längst zurück in Cumae.",
+      "verdict": "supported",
+      "reason": "Livy 23.36 [1]"
+    },
+    {
+      "beat": "turm-hoeher",
+      "n": 1,
+      "text": "Am nächsten Tag kommt Hannibal wieder und belagert die Stadt.",
+      "verdict": "supported",
+      "reason": "Livy 23.36 [7], 23.37 [1]"
+    },
+    {
+      "beat": "turm-hoeher",
+      "n": 2,
+      "text": "Er lässt einen riesigen Turm aus Holz an die Mauer schieben.",
+      "verdict": "supported",
+      "reason": "Livy 23.37 [2]"
+    },
+    {
+      "beat": "turm-hoeher",
+      "n": 3,
+      "text": "Und Gracchus?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "turm-hoeher",
+      "n": 4,
+      "text": "Der baut auch einen, oben auf der Mauer.",
+      "verdict": "supported",
+      "reason": "Livy 23.37 [2]"
+    },
+    {
+      "beat": "turm-hoeher",
+      "n": 5,
+      "text": "Und seiner ist höher.",
+      "verdict": "supported",
+      "reason": "Livy 23.37 [2]"
+    },
+    {
+      "beat": "turm-feuer",
+      "n": 1,
+      "text": "Als Hannibals Turm direkt vor ihnen steht, werfen die Römer Fackeln, so viele sie können.",
+      "verdict": "supported",
+      "reason": "Livy 23.37 [4]"
+    },
+    {
+      "beat": "turm-feuer",
+      "n": 2,
+      "text": "Der Turm brennt.",
+      "verdict": "supported",
+      "reason": "Livy 23.37 [5]"
+    },
+    {
+      "beat": "turm-feuer",
+      "n": 3,
+      "text": "Die Männer darin springen herunter.",
+      "verdict": "supported",
+      "reason": "Livy 23.37 [5]"
+    },
+    {
+      "beat": "turm-feuer",
+      "n": 4,
+      "text": "Im selben Moment gehen unten zwei Tore auf, und die Römer stürmen heraus.",
+      "verdict": "supported",
+      "reason": "Livy 23.37 [5]"
+    },
+    {
+      "beat": "turm-abzug",
+      "n": 1,
+      "text": "Tags darauf stellt Hannibal sein Heer zur Schlacht auf.",
+      "verdict": "supported",
+      "reason": "Livy 23.37 [8]"
+    },
+    {
+      "beat": "turm-abzug",
+      "n": 2,
+      "text": "Er wartet.",
+      "verdict": "supported",
+      "reason": "Livy 23.37 [8]-[9]"
+    },
+    {
+      "beat": "turm-abzug",
+      "n": 3,
+      "text": "Keiner kommt heraus.",
+      "verdict": "supported",
+      "reason": "Livy 23.37 [9]"
+    },
+    {
+      "beat": "turm-abzug",
+      "n": 4,
+      "text": "Da zieht er wieder ab.",
+      "verdict": "supported",
+      "reason": "Livy 23.37 [9]"
+    },
+    {
+      "beat": "brief-schiffe",
+      "n": 1,
+      "text": "Um diese Zeit segeln fünf Schiffe an Cumae vorbei.",
+      "verdict": "supported",
+      "reason": "Livy 23.38 [1]-[2]"
+    },
+    {
+      "beat": "brief-schiffe",
+      "n": 2,
+      "text": "Freunde oder Feinde?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "brief-schiffe",
+      "n": 3,
+      "text": "Gracchus lässt nachsehen.",
+      "verdict": "supported",
+      "reason": "Livy 23.38 [2]"
+    },
+    {
+      "beat": "brief-schiffe",
+      "n": 4,
+      "text": "Es sind die Schiffe mit den Gefangenen.",
+      "verdict": "supported",
+      "reason": "Livy 23.38 [1],[3]"
+    },
+    {
+      "beat": "brief-konsul",
+      "n": 1,
+      "text": "So bekommt ein römischer Konsul die Briefe von Philipp und Hannibal in die Hand.",
+      "verdict": "supported",
+      "reason": "Livy 23.38 [3]-[4]"
+    },
+    {
+      "beat": "brief-konsul",
+      "n": 2,
+      "text": "Er liest sie.",
+      "verdict": "supported",
+      "reason": "Livy 23.38 [4]"
+    },
+    {
+      "beat": "brief-konsul",
+      "n": 3,
+      "text": "Dann versiegelt er alles und schickt es nach Rom.",
+      "verdict": "supported",
+      "reason": "Livy 23.38 [4]"
+    },
+    {
+      "beat": "brief-senat",
+      "n": 1,
+      "text": "Im Senat machen sie sich große Sorgen.",
+      "verdict": "supported",
+      "reason": "Livy 23.38 [5]"
+    },
+    {
+      "beat": "brief-senat",
+      "n": 2,
+      "text": "Schon mit Karthago werden sie kaum fertig.",
+      "verdict": "supported",
+      "reason": "Livy 23.38 [5]"
+    },
+    {
+      "beat": "brief-senat",
+      "n": 3,
+      "text": "Und jetzt auch noch Makedonien?",
+      "verdict": "supported",
+      "reason": "Livy 23.38 [5]"
+    },
+    {
+      "beat": "brief-senat",
+      "n": 4,
+      "text": "Aber sie warten nicht, bis Philipp kommt.",
+      "verdict": "supported",
+      "reason": "Livy 23.38 [6]"
+    },
+    {
+      "beat": "brief-senat",
+      "n": 5,
+      "text": "Fünfundfünfzig Schiffe sollen die Küste bewachen und herausfinden, was er vorhat.",
+      "verdict": "supported",
+      "reason": "Livy 23.38 [9]"
+    },
+    {
+      "beat": "brief-senat",
+      "n": 6,
+      "text": "Und wenn es stimmt, dann haltet ihn drüben fest!",
+      "verdict": "supported",
+      "reason": "Livy 23.38 [10]-[11]"
+    },
+    {
+      "beat": "warten-koenig",
+      "n": 1,
+      "text": "Und Philipp?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "warten-koenig",
+      "n": 2,
+      "text": "Der weiß von nichts.",
+      "verdict": "supported",
+      "reason": "Livy 23.39 [1]-[2]"
+    },
+    {
+      "beat": "warten-koenig",
+      "n": 3,
+      "text": "Bis eins der Schiffe unterwegs entkommt und zu ihm zurückfährt.",
+      "verdict": "supported",
+      "reason": "Livy 23.39 [1]"
+    },
+    {
+      "beat": "warten-koenig",
+      "n": 4,
+      "text": "Eure Gesandten sind gefangen, hört er, und die Briefe auch.",
+      "verdict": "supported",
+      "reason": "Livy 23.39 [1]"
+    },
+    {
+      "beat": "warten-koenig",
+      "n": 5,
+      "text": "Aber was hat Hannibal gesagt?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "warten-koenig",
+      "n": 6,
+      "text": "Das kann ihm keiner verraten.",
+      "verdict": "supported",
+      "reason": "Livy 23.39 [2], implied"
+    },
+    {
+      "beat": "warten-koenig",
+      "n": 7,
+      "text": "Also schickt er neue Gesandte los.",
+      "verdict": "supported",
+      "reason": "Livy 23.39 [2]"
+    },
+    {
+      "beat": "warten-sommer",
+      "n": 1,
+      "text": "Diesmal kommen sie durch, hin und auch zurück.",
+      "verdict": "supported",
+      "reason": "Livy 23.39 [3]"
+    },
+    {
+      "beat": "warten-sommer",
+      "n": 2,
+      "text": "Aber da ist der Sommer vorbei.",
+      "verdict": "supported",
+      "reason": "Livy 23.39 [4], \"da\" read loosely"
+    },
+    {
+      "beat": "warten-sommer",
+      "n": 3,
+      "text": "So viel Zeit kostet den König ein einziges gefangenes Schiff.",
+      "verdict": "supported",
+      "reason": "Livy 23.39 [4]"
+    },
+    {
+      "beat": "hilfe-samniten",
+      "n": 1,
+      "text": "Zu Hannibal kommen inzwischen Gesandte seiner eigenen Verbündeten, der Samniten.",
+      "verdict": "supported",
+      "reason": "Livy 23.42 [1],[13], 23.41 [13]-[14]"
+    },
+    {
+      "beat": "hilfe-samniten",
+      "n": 2,
+      "text": "Und sie beschweren sich.",
+      "verdict": "supported",
+      "reason": "Livy 23.42 [5],[10]-[11]"
+    },
+    {
+      "beat": "hilfe-samniten",
+      "n": 3,
+      "text": "Marcellus verwüstet unser Land, sagen sie, mit einer kleinen Truppe aus Nola!",
+      "verdict": "supported",
+      "reason": "Livy 23.42 [5],[10], 23.41 [13]-[14]"
+    },
+    {
+      "beat": "hilfe-samniten",
+      "n": 4,
+      "text": "Man könnte meinen, er hätte bei Cannae gewonnen und nicht du.",
+      "verdict": "supported",
+      "reason": "Livy 23.42 [5]"
+    },
+    {
+      "beat": "hilfe-nola",
+      "n": 1,
+      "text": "Hannibal zieht noch einmal vor Nola.",
+      "verdict": "supported",
+      "reason": "Livy 23.45 [1],[10], 23.46 [8]"
+    },
+    {
+      "beat": "hilfe-nola",
+      "n": 2,
+      "text": "Und wieder, schreibt Livius, kommt Marcellus heraus und schlägt ihn zurück.",
+      "verdict": "supported",
+      "reason": "Livy 23.46 [2]-[3], 23.45 [1], 23.16 [12]"
+    },
+    {
+      "beat": "hilfe-nola",
+      "n": 3,
+      "text": "Mehr als fünftausend Feinde sollen gefallen sein.",
+      "verdict": "supported",
+      "reason": "Livy 23.46 [4]"
+    },
+    {
+      "beat": "hilfe-nola",
+      "n": 4,
+      "text": "Hoyos glaubt nicht an einen Sieg für Marcellus.",
+      "verdict": "supported",
+      "reason": "Hoyos c11.1"
+    },
+    {
+      "beat": "hilfe-nola",
+      "n": 5,
+      "text": "Aber Nola bekommt Hannibal auch diesmal nicht.",
+      "verdict": "supported",
+      "reason": "Hoyos c11.1, Livy 23.46 [3],[8]"
+    },
+    {
+      "beat": "hilfe-reiter",
+      "n": 1,
+      "text": "Zwei Tage später reiten ein paar Hundert Männer aus seinem Lager.",
+      "verdict": "supported",
+      "reason": "Livy 23.46 [6], counted the Roman way"
+    },
+    {
+      "beat": "hilfe-reiter",
+      "n": 2,
+      "text": "Es sind Numidier und Spanier.",
+      "verdict": "supported",
+      "reason": "Livy 23.46 [6]"
+    },
+    {
+      "beat": "hilfe-reiter",
+      "n": 3,
+      "text": "Sie reiten hinüber zu den Römern.",
+      "verdict": "supported",
+      "reason": "Livy 23.46 [6]"
+    },
+    {
+      "beat": "hilfe-mago",
+      "n": 1,
+      "text": "Und Karthago?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "hilfe-mago",
+      "n": 2,
+      "text": "Dort hat sein Bruder Mago die goldenen Ringe auf den Boden geschüttet.",
+      "verdict": "supported",
+      "reason": "Livy 23.12 [1],[5], 23.32 [5]"
+    },
+    {
+      "beat": "hilfe-mago",
+      "n": 3,
+      "text": "Jetzt hat er wirklich ein Heer für Italien.",
+      "verdict": "supported",
+      "reason": "Livy 23.32 [5]"
+    },
+    {
+      "beat": "hilfe-mago",
+      "n": 4,
+      "text": "Zwölftausend Mann zu Fuß, fünfzehnhundert Reiter, zwanzig Elefanten und tausend Talente Silber.",
+      "verdict": "supported",
+      "reason": "Livy 23.32 [5]"
+    },
+    {
+      "beat": "hilfe-spanien",
+      "n": 1,
+      "text": "Da kommt eine Nachricht aus Spanien.",
+      "verdict": "supported",
+      "reason": "Livy 23.32 [6]"
+    },
+    {
+      "beat": "hilfe-spanien",
+      "n": 2,
+      "text": "Dort haben die Römer gewonnen.",
+      "verdict": "supported",
+      "reason": "Livy 23.32 [6]"
+    },
+    {
+      "beat": "hilfe-spanien",
+      "n": 3,
+      "text": "Und Mago segelt los, mit allen seinen Schiffen.",
+      "verdict": "supported",
+      "reason": "Livy 23.32 [11]"
+    },
+    {
+      "beat": "hilfe-spanien",
+      "n": 4,
+      "text": "Nach Spanien.",
+      "verdict": "supported",
+      "reason": "Livy 23.32 [11]"
+    },
+    {
+      "beat": "hilfe-einmal",
+      "n": 1,
+      "text": "Ein einziges Mal landet eine größere Verstärkung für Hannibal in Italien.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 226, Hoyos c10.4"
+    },
+    {
+      "beat": "hilfe-einmal",
+      "n": 2,
+      "text": "Wann war das?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "hilfe-einmal",
+      "n": 3,
+      "text": "Der eine Historiker sagt 215, der andere 214.",
+      "verdict": "supported",
+      "reason": "Hoyos c10.4: 215, Goldsworthy p. 226: 214"
+    },
+    {
+      "beat": "hilfe-einmal",
+      "n": 4,
+      "text": "Mehr kommt nicht.",
+      "verdict": "supported",
+      "reason": "Hoyos c10.4"
+    },
+    {
+      "beat": "flucht-boote",
+      "n": 1,
+      "text": "Bleibt noch Philipp.",
+      "verdict": "supported",
+      "reason": "transition"
+    },
+    {
+      "beat": "flucht-boote",
+      "n": 2,
+      "text": "Im nächsten Sommer legt er endlich los.",
+      "verdict": "supported",
+      "reason": "Livy 23.39 [4], 24.40 [1], Goldsworthy p. 256"
+    },
+    {
+      "beat": "flucht-boote",
+      "n": 3,
+      "text": "Er greift Apollonia an, eine Stadt auf seiner Seite des Meeres, die zu Rom hält.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [2],[7], Goldsworthy p. 256-257"
+    },
+    {
+      "beat": "flucht-boote",
+      "n": 4,
+      "text": "Aber zweitausend Römer schleichen sich nachts hinein.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [8]-[9]"
+    },
+    {
+      "beat": "flucht-boote",
+      "n": 5,
+      "text": "Und Philipp merkt nichts.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [9]"
+    },
+    {
+      "beat": "flucht-tag",
+      "n": 1,
+      "text": "Einen Tag lang halten sie still.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [10]"
+    },
+    {
+      "beat": "flucht-tag",
+      "n": 2,
+      "text": "Dann melden ihre Späher: In Philipps Lager passt ja kaum einer auf!",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [10]"
+    },
+    {
+      "beat": "flucht-tag",
+      "n": 3,
+      "text": "In der Nacht schleichen sie aus der Stadt, hinüber in sein Lager.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [11]"
+    },
+    {
+      "beat": "flucht-tag",
+      "n": 4,
+      "text": "Tausend Mann sind schon drin, bevor es jemand merkt.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [11]"
+    },
+    {
+      "beat": "flucht-koenig",
+      "n": 1,
+      "text": "Erst als am Tor die Ersten sterben, wachen die anderen auf.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [11]-[12]"
+    },
+    {
+      "beat": "flucht-koenig",
+      "n": 2,
+      "text": "Der König schreckt aus dem Schlaf hoch und rennt los, so wie er ist, halb nackt.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [13]"
+    },
+    {
+      "beat": "flucht-koenig",
+      "n": 3,
+      "text": "Bis hinunter zum Fluss, zu seinen Schiffen.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [13]"
+    },
+    {
+      "beat": "flucht-feuer",
+      "n": 1,
+      "text": "Aber die römische Flotte versperrt die Mündung.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [16]"
+    },
+    {
+      "beat": "flucht-feuer",
+      "n": 2,
+      "text": "Also verbrennt Philipp seine eigenen Schiffe und zieht über Land nach Hause.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [17]"
+    },
+    {
+      "beat": "flucht-feuer",
+      "n": 3,
+      "text": "Livius übertreibt vielleicht, sagt Goldsworthy.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 257"
+    },
+    {
+      "beat": "flucht-feuer",
+      "n": 4,
+      "text": "Aber der Angriff ist gescheitert.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 257"
+    },
+    {
+      "beat": "bilanz",
+      "n": 1,
+      "text": "Was hat der große Bund dem König also gebracht?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "bilanz",
+      "n": 2,
+      "text": "Verbrannte Schiffe.",
+      "verdict": "supported",
+      "reason": "Livy 24.40 [17]"
+    },
+    {
+      "beat": "bilanz",
+      "n": 3,
+      "text": "Und Hannibal?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "bilanz",
+      "n": 4,
+      "text": "Der hat Philipp nie um Hilfe gebeten, sagt Hoyos.",
+      "verdict": "supported",
+      "reason": "Hoyos c10.3"
+    },
+    {
+      "beat": "bilanz",
+      "n": 5,
+      "text": "Der Bund bleibt ein Versprechen auf Papier.",
+      "verdict": "supported",
+      "reason": "Hoyos c10.3"
+    },
+    {
+      "beat": "bilanz",
+      "n": 6,
+      "text": "Und Makedonien wird dafür später noch teuer bezahlen.",
+      "verdict": "supported",
+      "reason": "Hoyos c10.3"
+    },
+    {
+      "beat": "hieron-bitte",
+      "n": 1,
+      "text": "Gehen wir noch einmal zurück, nach Sizilien.",
+      "verdict": "supported",
+      "reason": "transition"
+    },
+    {
+      "beat": "hieron-bitte",
+      "n": 2,
+      "text": "Dort herrscht in Syrakus der alte König Hieron.",
+      "verdict": "supported",
+      "reason": "Livy 24.4 [1]-[2],[4]"
+    },
+    {
+      "beat": "hieron-bitte",
+      "n": 3,
+      "text": "Ungefähr fünfzig Jahre lang hat er zu Rom gehalten.",
+      "verdict": "supported",
+      "reason": "Livy 24.4 [5]"
+    },
+    {
+      "beat": "hieron-bitte",
+      "n": 4,
+      "text": "Von ihm kam die goldene Siegesgöttin.",
+      "verdict": "supported",
+      "reason": "Livy 22.37 [5]"
+    },
+    {
+      "beat": "hieron-bitte",
+      "n": 5,
+      "text": "Jetzt liegt er im Sterben, fast neunzig Jahre alt.",
+      "verdict": "supported",
+      "reason": "Livy 24.4 [4]-[5]"
+    },
+    {
+      "beat": "hieron-bitte",
+      "n": 6,
+      "text": "Bleibt den Römern treu, bittet er die Männer an seinem Bett, so wie ich es war.",
+      "verdict": "supported",
+      "reason": "Livy 24.4 [5]"
+    },
+    {
+      "beat": "hieron-junge",
+      "n": 1,
+      "text": "Dann ist er tot.",
+      "verdict": "supported",
+      "reason": "Livy 24.4 [6]"
+    },
+    {
+      "beat": "hieron-junge",
+      "n": 2,
+      "text": "Und die Männer führen seinen Enkel vor das Volk.",
+      "verdict": "supported",
+      "reason": "Livy 24.4 [1],[6]"
+    },
+    {
+      "beat": "hieron-junge",
+      "n": 3,
+      "text": "Ein paar Leute jubeln.",
+      "verdict": "supported",
+      "reason": "Livy 24.4 [6]-[7]"
+    },
+    {
+      "beat": "hieron-junge",
+      "n": 4,
+      "text": "Die hat man extra dafür hingestellt.",
+      "verdict": "supported",
+      "reason": "Livy 24.4 [7]"
+    },
+    {
+      "beat": "hieron-junge",
+      "n": 5,
+      "text": "Alle anderen haben Angst, als hätten sie ihren Vater verloren.",
+      "verdict": "supported",
+      "reason": "Livy 24.4 [7]"
+    },
+    {
+      "beat": "hieron-junge",
+      "n": 6,
+      "text": "Der neue König ist erst ungefähr fünfzehn.",
+      "verdict": "supported",
+      "reason": "Livy 24.4 [6]"
+    },
+    {
+      "beat": "hieron-junge",
+      "n": 7,
+      "text": "Wem wird er treu sein?",
+      "verdict": "supported",
+      "reason": "question"
+    }
+  ]
+}

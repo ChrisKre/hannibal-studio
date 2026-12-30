@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says that Roman troops entered Apollonia at night and then surprised the poorly guarded camp of the Macedonians besieging it, and that even if Livy's account may exaggerate the scale of the Roman success, Philip's offensive against the allied towns had been repulsed",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p257"
+    }
+  ],
+  "when": "214 BC",
+  "hook": "Perhaps not quite such a rout, but the king was beaten back",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "982271bacf1541080a2da89102b646eebade25c12750290e42b9a22a00611cf1"
+  }
+}
