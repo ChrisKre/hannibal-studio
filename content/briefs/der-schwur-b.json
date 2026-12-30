@@ -504,7 +504,7 @@
       },
       "effects": [
         "Weather: storm off Camarina (polybius-storm-off-camarina), else clear",
-        "Cannot be drawn yet: storm and high waves on the campaign map",
+        "Cannot be drawn yet: high waves",
         "Cannot be drawn yet: ships that sink"
       ],
       "words": [
@@ -4942,7 +4942,7 @@
       },
       "effects": [
         "Weather: a storm at sea (polybius-utica-and-hippo-turn)",
-        "Cannot be drawn yet: storm on the campaign map",
+        "Cannot be drawn yet: high waves",
         "Cannot be drawn yet: land and towns in the rebels' colour"
       ],
       "words": [
