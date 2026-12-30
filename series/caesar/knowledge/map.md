@@ -1,6 +1,6 @@
 # Caesar: the maps
 
-**Two wide stages carry season 1, four close ones episode 1.** Built from the same measured heights as Hannibal's maps and drawn in the same block style ([map and terrain](../../../docs/features/map-and-terrain/README.md)).
+**Two wide stages carry season 1, four close ones episode 1 and four more episode 2.** Built from the same measured heights as Hannibal's maps and drawn in the same block style ([map and terrain](../../../docs/features/map-and-terrain/README.md)).
 
 | Stage | Shows | Size, cell | Sharp from |
 |---|---|---|---|
@@ -16,7 +16,16 @@
 | `battlefield` | Two hills about 1.6 km apart, some 3 km north-west of Toulon-sur-Arroux | 16 by 9 km, 4 to 5.6 km | **Presumed.** The owner chose the area; Goldsworthy says it cannot be located. Which hill was whose is the studio's reading |
 | `lost-hill` | A hill 240 m above a wide valley: the lost morning | 16 by 9 km, 4 to 7.6 km | **Not known.** Example ground, and a picture has to say so |
 
-`saone`, `battlefield` and `lost-hill` carry a mark that says this on the map's stills. A film says it in the scene's words.
+**Four close grounds carry the near pictures of episode 2**, made the same way:
+
+| Stage | Shows | Size, pictures | How sure the place is |
+|---|---|---|---|
+| `vesontio` | The loop of the Doubs at Besançon and the ground beside it: the fear in the camp, the speech | 16 by 9 km, 1.5 to 4 km | The town is known. **Where the camp lay is not.** No houses: the studio cannot draw a walled town close up yet |
+| `talk-hill` | A real low hill in the plain east of Belfort: the talk on horseback | 16 by 9 km, 2 to 4 km | **Not known.** An example, and a picture has to say so. Heights 2.25 times life |
+| `ariovistus-camps` | The plain near Belfort: the three camps and the battle | 19 by 11 km, 4.2 to 8.5 km | **Presumed.** The Landmark's notes prefer this area, others Alsace; the spot is the studio's reading. Heights 1.2 times life, or the edges of today's woods look like cliffs |
+| `rhine` | The Rhine in the south of Alsace: the flight | 16 by 9 km, 6.5 km | **Not known.** An example; the river is today's, straightened |
+
+`saone`, `battlefield`, `lost-hill` and the four of episode 2 carry a mark that says this on the map's stills. A film says it in the scene's words.
 
 The two wide stages are campaign maps to the drawing (cells above 100 m). The choices, each with its reason, stand in `series/caesar/data/map/`.
 
@@ -28,7 +37,7 @@ The two wide stages are campaign maps to the drawing (cells above 100 m). The ch
 - **The battlefield of 58 BC** is a mark on `gaul-east`, "Schlachtfeld, vermutet", about 4 km north-west of Toulon-sur-Arroux. The owner chose the area; the exact spot is the studio's.
 - **The Roman province beyond the Alps** in red, for the year 58 BC. Its edge is firm (a closed row of blocks) only on the Rhône at Geneva, where Caesar names the river. Everywhere else it is a reading (a row with gaps), with the reason for each stretch in `series/caesar/data/map/borders.json`.
 - **Woods are invented**, as on every map. On `battlefield` the field between the two hills is kept open, so that the hills and the lines are seen.
-- **On the close grounds** only the Rhône, the Arve, the Saône and the Arroux are drawn, with today's banks; at Verbois the Rhône is wide because of today's dam. The Jura on `rhone-geneva` is raised 1.6 times life, the other close grounds three times.
+- **On the close grounds** only the Rhône, the Arve, the Saône, the Arroux, the Doubs and the Rhine are drawn, with today's banks; at Verbois the Rhône is wide because of today's dam. The Jura on `rhone-geneva` is raised 1.6 times life, the other close grounds three times, except the two named above.
 
 ## The map over time
 

@@ -1,0 +1,85 @@
+{
+  "format": 1,
+  "title": "Skizze karte-weit",
+  "script": "der-freund-des-roemischen-volkes-a",
+  "stage": "gaul",
+  "status": "draft",
+  "timing": {"words_per_minute": 200, "pause": 0.3, "tail": 1, "how": "200 words a minute, the pace of the draft voice; a sketch for the storyboard."},
+  "camera": [
+    {"at": "koenig-italien", "seconds": 0, "look": [242773, -17119], "width_km": 1400},
+    {"at": "koenig-freund", "seconds": 0, "look": [242773, -17119], "width_km": 1400},
+    {"at": "koenig-einladung", "seconds": 0, "look": [242773, -17119], "width_km": 1400},
+    {"at": "antwort-nein", "seconds": 0, "look": [242773, -17119], "width_km": 1400},
+    {"at": "antwort-forderungen", "seconds": 0, "look": [242773, -17119], "width_km": 1400},
+    {"at": "antwort-recht", "seconds": 0, "look": [242773, -17119], "width_km": 1400},
+    {"at": "winter-sequaner", "seconds": 0, "look": [192839, 113537], "width_km": 1300},
+    {"at": "winter-frage", "seconds": 0, "look": [192839, 113537], "width_km": 1300},
+    {"at": "winter-belger", "seconds": 0, "look": [192839, 113537], "width_km": 1300}
+  ],
+  "moods": [],
+  "time": [
+    {"at": "koenig-italien", "seconds": 0, "light": "evening", "hour": "Stunde angenommen", "assume": "No source gives the hour; chosen for the mood of the card."},
+    {"at": "koenig-freund", "seconds": 0, "light": "golden", "hour": "Stunde angenommen", "assume": "No source gives the hour; chosen for the mood of the card."},
+    {"at": "koenig-einladung", "seconds": 0, "light": "day", "hour": "Stunde angenommen", "assume": "No source gives the hour; chosen for the mood of the card."},
+    {"at": "antwort-nein", "seconds": 0, "light": "day", "hour": "Stunde angenommen", "assume": "No source gives the hour; chosen for the mood of the card."},
+    {"at": "antwort-forderungen", "seconds": 0, "light": "day", "hour": "Stunde angenommen", "assume": "No source gives the hour; chosen for the mood of the card."},
+    {"at": "antwort-recht", "seconds": 0, "light": "golden", "hour": "Stunde angenommen", "assume": "No source gives the hour; chosen for the mood of the card."},
+    {"at": "winter-sequaner", "seconds": 0, "light": "day", "hour": "Stunde angenommen", "assume": "No source gives the hour; chosen for the mood of the card."},
+    {"at": "winter-frage", "seconds": 0, "light": "night", "hour": "Stunde angenommen", "assume": "No source gives the hour; chosen for the mood of the card."},
+    {"at": "winter-belger", "seconds": 0, "light": "evening", "hour": "Stunde angenommen", "assume": "No source gives the hour; chosen for the mood of the card."}
+  ],
+  "groups": [
+    {"id": "koenig-freund-0", "element": "counter.foot", "side": "rome", "count": 1, "basis": "invented", "note": "Placed for the sketch.", "men": [{"at": "koenig-freund", "unknown": true, "assume": "The sources give no number for this place."}], "leader": {"person": "caesar", "number": false}, "keys": [{"at": 0, "seconds": 0, "line": [[724801, -435758], [724801, -435758]], "alpha": 0}, {"at": "koenig-freund", "seconds": 0, "line": [[724801, -435758], [724801, -435758]], "alpha": 1}, {"at": "koenig-einladung", "seconds": 0, "line": [[-45647, -38423], [-45647, -38423]], "alpha": 1}, {"at": "antwort-nein", "seconds": 0, "line": [[-45647, -38423], [-45647, -38423]], "alpha": 1}, {"at": "antwort-forderungen", "seconds": 0, "line": [[-45647, -38423], [-45647, -38423]], "alpha": 1}, {"at": "antwort-recht", "seconds": 0, "line": [[-45647, -38423], [-45647, -38423]], "alpha": 1}, {"at": "antwort-drohung", "seconds": 0, "line": [[-45647, -38423], [-45647, -38423]], "alpha": 0}, {"at": "winter-sequaner", "seconds": 0, "line": [[382590, -186869], [382590, -186869]], "alpha": 1}, {"at": "winter-frage", "seconds": 0, "line": [[382590, -186869], [382590, -186869]], "alpha": 1}, {"at": "winter-belger", "seconds": 0, "line": [[382590, -186869], [382590, -186869]], "alpha": 1}]},
+    {"id": "koenig-freund-1", "element": "counter.foot", "side": "germans", "count": 1, "basis": "invented", "note": "Placed for the sketch.", "men": [{"at": "koenig-freund", "unknown": true, "assume": "The sources give no number for this place."}], "leader": {"person": "ariovistus", "number": false}, "keys": [{"at": 0, "seconds": 0, "line": [[216946, 64703], [216946, 64703]], "alpha": 0}, {"at": "koenig-freund", "seconds": 0, "line": [[216946, 64703], [216946, 64703]], "alpha": 1}, {"at": "koenig-einladung", "seconds": 0, "line": [[254347, 66219], [254347, 66219]], "alpha": 1}, {"at": "antwort-nein", "seconds": 0, "line": [[254347, 66219], [254347, 66219]], "alpha": 1}, {"at": "antwort-forderungen", "seconds": 0, "line": [[254347, 66219], [254347, 66219]], "alpha": 1}, {"at": "antwort-recht", "seconds": 0, "line": [[254347, 66219], [254347, 66219]], "alpha": 1}, {"at": "antwort-drohung", "seconds": 0, "line": [[254347, 66219], [254347, 66219]], "alpha": 0}]},
+    {"id": "foot-rome-1", "element": "counter.foot", "side": "rome", "count": 1, "basis": "invented", "note": "Placed for the sketch.", "men": [{"at": 0, "unknown": true, "assume": "The sources give no number for this place."}], "keys": [{"at": 0, "seconds": 0, "line": [[105626, 11972], [105626, 11972]], "alpha": 0, "facing": 90}, {"at": "winter-sequaner", "seconds": 0, "line": [[105626, 11972], [105626, 11972]], "alpha": 1, "facing": 90}, {"at": "winter-frage", "seconds": 0, "line": [[105626, 11972], [105626, 11972]], "alpha": 0, "facing": 90}]},
+    {"id": "foot-rome-2", "element": "counter.foot", "side": "rome", "count": 1, "basis": "invented", "note": "Placed for the sketch.", "men": [{"at": 0, "unknown": true, "assume": "The sources give no number for this place."}], "keys": [{"at": 0, "seconds": 0, "line": [[205530, 69809], [205530, 69809]], "alpha": 0, "facing": 90}, {"at": "winter-sequaner", "seconds": 0, "line": [[205530, 69809], [205530, 69809]], "alpha": 1, "facing": 90}, {"at": "winter-frage", "seconds": 0, "line": [[205530, 69809], [205530, 69809]], "alpha": 0, "facing": 90}]},
+    {"id": "foot-rome-3", "element": "counter.foot", "side": "rome", "count": 1, "basis": "invented", "note": "Placed for the sketch.", "men": [{"at": 0, "unknown": true, "assume": "The sources give no number for this place."}], "keys": [{"at": 0, "seconds": 0, "line": [[119584, 67402], [119584, 67402]], "alpha": 0, "facing": 90}, {"at": "winter-sequaner", "seconds": 0, "line": [[119584, 67402], [119584, 67402]], "alpha": 1, "facing": 90}, {"at": "winter-frage", "seconds": 0, "line": [[119584, 67402], [119584, 67402]], "alpha": 0, "facing": 90}]},
+    {"id": "foot-rome-4", "element": "counter.foot", "side": "rome", "count": 1, "basis": "invented", "note": "Placed for the sketch.", "men": [{"at": 0, "unknown": true, "assume": "The sources give no number for this place."}], "keys": [{"at": 0, "seconds": 0, "line": [[188439, 19552], [188439, 19552]], "alpha": 0, "facing": 90}, {"at": "winter-sequaner", "seconds": 0, "line": [[188439, 19552], [188439, 19552]], "alpha": 1, "facing": 90}, {"at": "winter-frage", "seconds": 0, "line": [[188439, 19552], [188439, 19552]], "alpha": 0, "facing": 90}]},
+    {"id": "camp-rome-1", "element": "camp", "side": "rome", "count": 1, "basis": "invented", "note": "Placed for the sketch.", "keys": [{"at": 0, "seconds": 0, "line": [[151718, 39460], [151718, 39460]], "alpha": 0}, {"at": "winter-sequaner", "seconds": 0, "line": [[151718, 39460], [151718, 39460]], "alpha": 1}, {"at": "winter-frage", "seconds": 0, "line": [[151718, 39460], [151718, 39460]], "alpha": 1}, {"at": "winter-belger", "seconds": 0, "line": [[151718, 39460], [151718, 39460]], "alpha": 1}]},
+    {"id": "winter-sequaner-5", "element": "counter.foot", "side": "rome", "count": 1, "basis": "invented", "note": "Placed for the sketch.", "men": [{"at": "winter-sequaner", "unknown": true, "assume": "The sources give no number for this place."}], "leader": {"person": "labienus", "number": false}, "keys": [{"at": 0, "seconds": 0, "line": [[157548, 46236], [157548, 46236]], "alpha": 0}, {"at": "winter-sequaner", "seconds": 0, "line": [[157548, 46236], [157548, 46236]], "alpha": 1}, {"at": "winter-frage", "seconds": 0, "line": [[157548, 46236], [157548, 46236]], "alpha": 0}, {"at": "winter-belger", "seconds": 0, "line": [[157548, 46236], [157548, 46236]], "alpha": 1}]}
+  ],
+  "texts": [
+    {"text": "PROVINZ", "kind": "label", "from": "koenig-italien", "to": "koenig-italien.end", "on": [-72088, -363427], "facts": ["caesar-fears-the-germans-in-italy"], "fade_in": 0, "fade_out": 0},
+    {"text": "ITALIEN", "kind": "label", "from": "koenig-italien", "to": "koenig-italien.end", "on": [608824, -335887], "facts": ["caesar-fears-the-germans-in-italy"], "fade_in": 0, "fade_out": 0},
+    {"text": "Kimbern und Teutonen", "kind": "label", "from": "koenig-italien", "to": "koenig-italien.end", "on": [583541, 12103], "facts": ["caesar-fears-the-germans-in-italy"], "fade_in": 0, "fade_out": 0},
+    {"text": "Die alten Wege der Kimbern und Teutonen sind nur grob gezeichnet.", "kind": "caption", "from": "koenig-italien", "to": "koenig-italien.end", "screen": [0.04, 0.93], "facts": ["caesar-fears-the-germans-in-italy"], "fade_in": 0, "fade_out": 0},
+    {"text": "Ein Jahr zuvor", "kind": "caption", "from": "koenig-freund", "to": "koenig-freund.end", "screen": [0.04, 0.08], "facts": ["ariovistus-friend-under-caesar"], "fade_in": 0, "fade_out": 0},
+    {"text": "Drei Forderungen: Keine Germanen mehr über den Rhein, Die Geiseln zurück, Kein Krieg gegen die Häduer", "kind": "caption", "from": "antwort-forderungen", "to": "antwort-forderungen.end", "screen": [0.04, 0.08], "facts": ["caesars-demands-to-ariovistus"], "fade_in": 0, "fade_out": 0},
+    {"text": "ROMS PROVINZ", "kind": "label", "from": "antwort-recht", "to": "antwort-recht.end", "on": [23969, -347241], "facts": ["ariovistus-right-of-the-victor"], "fade_in": 0, "fade_out": 0},
+    {"text": "SEQUANER", "kind": "label", "from": "winter-sequaner", "to": "winter-sequaner.end", "on": [83763, -43527], "facts": ["winter-among-the-sequani", "gauls-warn-of-ariovistus"], "fade_in": 0, "fade_out": 0},
+    {"text": "PROVINZ", "kind": "label", "from": "winter-sequaner", "to": "winter-sequaner.end", "on": [47498, -286488], "facts": ["winter-among-the-sequani", "gauls-warn-of-ariovistus"], "fade_in": 0, "fade_out": 0},
+    {"text": "Winter: 58 auf 57 v. Chr.", "kind": "caption", "from": "winter-sequaner", "to": "winter-sequaner.end", "screen": [0.04, 0.08], "facts": ["winter-among-the-sequani", "gauls-warn-of-ariovistus"], "fade_in": 0, "fade_out": 0},
+    {"text": "Die Winterlager lagen im Land der Sequaner; der genaue Ort ist geschätzt.", "kind": "caption", "from": "winter-sequaner", "to": "winter-sequaner.end", "screen": [0.04, 0.93], "facts": ["winter-among-the-sequani", "gauls-warn-of-ariovistus"], "fade_in": 0, "fade_out": 0},
+    {"text": "Roms Krieg?", "kind": "caption", "from": "winter-frage", "to": "winter-frage.end", "screen": [0.04, 0.08], "facts": ["dio-a-war-for-his-ambition", "caesar-fears-the-germans-in-italy"], "fade_in": 0, "fade_out": 0},
+    {"text": "Caesars Krieg?", "kind": "caption", "from": "winter-frage", "to": "winter-frage.end", "screen": [0.7, 0.08], "facts": ["dio-a-war-for-his-ambition", "caesar-fears-the-germans-in-italy"], "fade_in": 0, "fade_out": 0},
+    {"text": "BELGER", "kind": "label", "from": "winter-belger", "to": "winter-belger.end", "on": [-29005, 237222], "facts": ["belgae-band-together"], "fade_in": 0, "fade_out": 0},
+    {"text": "Grenzen der Völker: ungefähre Lesart, keine antike Karte.", "kind": "caption", "from": "winter-belger", "to": "winter-belger.end", "screen": [0.04, 0.93], "facts": ["belgae-band-together"], "fade_in": 0, "fade_out": 0}
+  ],
+  "signs": [
+    {"id": "koenig-italien-weg-0", "sign": "plan", "from": "koenig-italien", "to": "koenig-italien.end", "way": [[274415, 116868], [150893, 12955], [73395, -131886], [71125, -275247], [207738, -344024], [355027, -254833], [522501, -265596]], "words": "Caesars Befürchtung", "facts": ["caesar-fears-the-germans-in-italy"], "assume": "The way is a reading."},
+    {"id": "koenig-freund-weg-2", "sign": "letter", "from": "koenig-freund", "to": "koenig-freund.end", "way": [[660675, -453381], [498831, -167637], [347033, 21227], [260583, 94120]], "words": "König und Freund", "facts": ["ariovistus-friend-under-caesar"], "assume": "The way is a reading."},
+    {"id": "koenig-einladung-says-0", "sign": "speech", "from": "koenig-einladung", "to": "koenig-einladung.end", "on": {"group": "koenig-freund-0"}, "beside": "left", "words": "Treffen wir uns in der Mitte", "source": "Caesar 1,34", "facts": ["ariovistus-will-not-come"]},
+    {"id": "koenig-einladung-weg-2", "sign": "letter", "from": "koenig-einladung", "to": "koenig-einladung.end", "way": [[0, -33083], [75658, -5032], [194874, 52881]], "words": "Einladung", "facts": ["ariovistus-will-not-come"], "assume": "The way is a reading."},
+    {"id": "antwort-nein-says-0", "sign": "speech", "from": "antwort-nein", "to": "antwort-nein.end", "on": {"group": "koenig-freund-1"}, "beside": "right", "words": "Wenn Caesar etwas will, soll er zu mir kommen", "source": "Caesar 1,34", "facts": ["ariovistus-will-not-come"]},
+    {"id": "antwort-nein-weg-2", "sign": "letter", "from": "antwort-nein", "to": "antwort-nein.end", "way": [[202941, 36594], [91042, -21362], [15244, -49605]], "words": "Nein", "facts": ["ariovistus-will-not-come"], "assume": "The way is a reading."},
+    {"id": "antwort-forderungen-weg-2", "sign": "letter", "from": "antwort-forderungen", "to": "antwort-forderungen.end", "way": [[0, -33083], [75658, -5032], [194874, 52881]], "words": "Forderungen", "facts": ["caesars-demands-to-ariovistus"], "assume": "The way is a reading."},
+    {"id": "antwort-recht-says-0", "sign": "speech", "from": "antwort-recht", "to": "antwort-recht.end", "on": {"group": "koenig-freund-1"}, "beside": "right", "words": "Die Sieger herrschen, wie es ihnen gefällt", "source": "Caesar 1,36", "facts": ["ariovistus-right-of-the-victor"]},
+    {"id": "winter-belger-weg-3", "sign": "letter", "from": "winter-belger", "to": "winter-belger.end", "way": [[180901, 19316], [253121, -82962], [357592, -160687]], "words": "Briefe des Labienus", "facts": ["belgae-band-together"], "assume": "The way is a reading."}
+  ],
+  "arrows": [],
+  "falls": [],
+  "flashes": [],
+  "highlights": [
+    {"points": [[74598, 77681], [53887, -110033], [59473, -297413], [128156, -362583]], "from": "koenig-italien", "to": "koenig-italien.end", "seconds": 0.5, "why": "A line of the card."},
+    {"points": [[695206, 40925], [564453, -28669], [535904, -142366], [357592, -160687]], "from": "koenig-italien", "to": "koenig-italien.end", "seconds": 0.5, "why": "A line of the card."},
+    {"points": [[91210, -32389], [152295, -42182], [217973, 37134], [261579, 72065], [264933, 160629], [214257, 136387], [148625, 101181], [89859, 55835], [91210, -32389]], "from": "koenig-freund", "to": "koenig-freund.end", "seconds": 0.5, "why": "Ariovistus's part of the land: a reading."},
+    {"points": [[91210, -32389], [152295, -42182], [217973, 37134], [261579, 72065], [264933, 160629], [214257, 136387], [148625, 101181], [89859, 55835], [91210, -32389]], "from": "koenig-einladung", "to": "koenig-einladung.end", "seconds": 0.5, "why": "Ariovistus's part of the land: a reading."},
+    {"points": [[91210, -32389], [152295, -42182], [217973, 37134], [261579, 72065], [264933, 160629], [214257, 136387], [148625, 101181], [89859, 55835], [91210, -32389]], "from": "antwort-nein", "to": "antwort-nein.end", "seconds": 0.5, "why": "Ariovistus's part of the land: a reading."},
+    {"points": [[91210, -32389], [152295, -42182], [217973, 37134], [261579, 72065], [264933, 160629], [214257, 136387], [148625, 101181], [89859, 55835], [91210, -32389]], "from": "antwort-forderungen", "to": "antwort-forderungen.end", "seconds": 0.5, "why": "Ariovistus's part of the land: a reading."},
+    {"points": [[91210, -32389], [152295, -42182], [217973, 37134], [261579, 72065], [264933, 160629], [214257, 136387], [148625, 101181], [89859, 55835], [91210, -32389]], "from": "antwort-recht", "to": "antwort-recht.end", "seconds": 0.5, "why": "Ariovistus's part of the land: a reading."},
+    {"points": [[-122154, 288170], [-64737, 281662], [-7208, 270248], [85787, 315061], [28596, 314451], [-35672, 325528], [-122154, 288170]], "from": "winter-belger", "to": "winter-belger.end", "seconds": 0.5, "why": "A line of the card."}
+  ],
+  "realms": [
+    {"at": 0, "seconds": 0, "year": 58, "campaign": "caesar"}
+  ]
+}

@@ -12,8 +12,9 @@ import { fileURLToPath } from "node:url";
 import { afterEach, test } from "node:test";
 import { chunksOf, cutOf, frameCount, sceneAt } from "../src/film/cut.ts";
 import { renderJobs, scriptCut } from "../src/film/film.ts";
+import { pageAt } from "../src/kits/book/pages.ts";
 import { chromePath } from "../src/map/stills.ts";
-import { cardScene, cardsOf, CARD_SECONDS, END_FREE, END_WORDS, nextEpisode, overlaps, wordsIn } from "../src/scene/cards.ts";
+import { type Card, cardScene, cardsOf, END_FREE, nextEpisode } from "../src/scene/cards.ts";
 import { sceneSite } from "../src/scene/command.ts";
 import { inventedStage } from "./invented-stage.ts";
 import { momentOf, resolve as resolveScene, type SceneFile, type Script } from "../src/scene/model.ts";
@@ -75,42 +76,44 @@ const episode = {
     { id: "kalt", title: "Kalter Anfang", block: "cold-open" },
     { id: "vorspann", title: "Vorspann", block: "title" },
     { id: "eins", title: "Der Fluss" },
-    { id: "zwei", title: "Die Berge" },
+    { id: "zwei", title: "Die Berge", page: "black" as const },
   ],
 };
 
-test("Cards: the owner's intro (take C, the others on demand), the title, a chapter per told part, a 20 s end screen naming the next episode, its words clear of YouTube's boxes", () => {
+test("Cards: one title card, a chapter per told part, a 20 s end screen that names the next episode", () => {
   const next = nextEpisode(episode, [episode, { number: 6, title: "Später", parts: [] }, { number: 5, title: "Ticinus", parts: [] }]);
   assert.equal(next?.title, "Ticinus");
   const cards = cardsOf(episode, next);
-  assert.deepEqual(cards.map((c) => c.id), ["intro", "title", "chapter-eins", "chapter-zwei", "end"]);
-  assert.equal(cards[0]!.take, "c", "the owner picked take C for every episode (16 Dec)");
-  assert.deepEqual(cardsOf(episode, next, { takes: true }).slice(0, 4).map((c) => c.id), ["intro", "intro-a", "intro-b", "intro-c"]);
-  const end = cards.find((c) => c.id === "end")!;
-  assert.equal(end.seconds, 20);
-  assert.equal(CARD_SECONDS.end, 20);
-  assert.equal(end.main, "Ticinus");
-  assert.equal(end.under, "Folge 5");
-  assert.equal(cards.find((c) => c.id === "title")!.over, "Folge 4");
-  assert.equal(cards.find((c) => c.id === "chapter-zwei")!.over, "Kapitel 2");
-  for (const box of END_FREE) assert.ok(!overlaps(END_WORDS, box), `the end screen's words cover ${box}`);
-  for (const box of [...END_FREE, END_WORDS]) assert.ok(box[0] >= 0 && box[1] >= 0 && box[0] + box[2] <= 1280 && box[1] + box[3] <= 720);
+  assert.deepEqual(cards.map((c) => c.id), ["title", "chapter-eins", "chapter-zwei", "end"]);
+  const [title, one, two, end] = cards as [Card, Card, Card, Card];
+  assert.deepEqual([title.over, title.main], ["Folge 4", episode.title]);
+  assert.deepEqual([one.over, two.over, two.main], ["Kapitel 1", "Kapitel 2", "Die Berge"]);
+  assert.deepEqual([one.page, two.page], ["parchment", "black"], "a dark moment asks for the black page");
+  assert.deepEqual([end.seconds, end.over, end.main, end.free], [20, "Nächste Folge", "Ticinus", END_FREE]);
   assert.equal(cardsOf(episode, null).at(-1)!.main, "Ende der Serie");
-  // A card is a scene: its clock starts at 0, it is as long as the card, and the camera moves from `from` to `to`.
-  for (const c of cards) {
+  assert.throws(() => cardsOf(episode, null, null as never), /has no cards/);
+  for (const box of END_FREE) assert.ok(box[0] >= 0 && box[1] >= 0 && box[0] + box[2] <= 1280 && box[1] + box[3] <= 720);
+});
+
+test("Cards: the title opens the map where the episode says, a chapter shows its own land; no card looks past the stage", () => {
+  const opens = { look: [-364000, -137000], width_km: 430 }, own = { look: [100000, 200000], width_km: 500 };
+  const cards = cardsOf({ ...episode, opens, parts: episode.parts.map((p) => (p.id === "zwei" ? { ...p, opens: own } : p)) }, null);
+  const seen = cards.map((c) => {
     const { file, script, seconds } = cardScene(c);
     const s = resolveScene(file, script, null, seconds);
     assert.equal(s.seconds, c.seconds);
-    const [a, b] = [momentOf(s, 0).view, momentOf(s, c.seconds).view];
-    assert.ok(Math.abs(a.x - c.from.look[0]) < 1e-6 && Math.abs(b.x - c.to.look[0]) < 1e-6, c.id);
-    assert.equal(wordsIn(c, 0), 0);
-    // The campaign stage is 2,400 × 1,350 km round 0, 0: no card looks past its edge.
-    for (const v of [c.from, c.to]) {
-      const [hw, hh] = [(v.width_km * 1000) / 2, (v.width_km * 1000 * 9) / 32];
-      assert.ok(Math.abs(v.look[0]) + hw <= 1200000 && Math.abs(v.look[1]) + hh <= 675000, `${c.id} looks past the stage`);
-    }
-  }
-  assert.equal(wordsIn(end, 19.99), 1, "the end screen's words stay to the last frame");
+    // The campaign stage is 2,400 × 1,350 km round 0, 0.
+    for (const { look, width_km } of c.camera) assert.ok(Math.abs(look[0]!) + width_km * 500 <= 1200000 && Math.abs(look[1]!) + (width_km * 500 * 9) / 16 <= 675000, `${c.id} looks past the stage`);
+    return [momentOf(s, 0).view, momentOf(s, c.seconds).view];
+  });
+  const near = (v: { x: number; y: number; mpu: number }, w: typeof own) => Math.hypot(v.x - w.look[0]!, v.y - w.look[1]!) < 1 && Math.abs(v.mpu * 1280 - w.width_km * 1000) < 1;
+  assert.ok(!near(seen[0]![0]!, opens) && near(seen[0]![1]!, opens), "the title ends where the story begins");
+  assert.ok(near(seen[1]![0]!, opens) && near(seen[2]![0]!, own));
+  // The page: the whole picture is map at first, then the window, and at the end the fire has burnt all of it.
+  const title = cards[0]!, at = (t: number) => pageAt(title, t, [0.5, 0.5]);
+  assert.deepEqual(at(0).windows[0]!.map, [640, 360, 1280]);
+  assert.ok(at(0).windows[0]!.wider! > 800 && at(2).windows[0]!.wider! < 1 && at(2).windows[0]!.map[2] < 1100);
+  assert.deepEqual([at(5).burn!.k, at(7.9).burn!.k, at(7.9).windows[0]!.map[2]], [0, 1, 1280]);
 });
 
 /** An invented stage (tests/invented-stage.ts) with two scenes of one script cut between them. */

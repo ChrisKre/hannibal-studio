@@ -1,0 +1,4969 @@
+{
+  "format": 1,
+  "script": "trasimenischer-see-b",
+  "episode": "trasimenischer-see",
+  "version": 1,
+  "fidelity": "board",
+  "changes": [
+    {
+      "version": 1,
+      "what": "First storyboard of episode 7: five scenes, four cuts, two maps, nothing drawn. The pictures are sketches made with the studio's own men, light, mist and signs.",
+      "answers": []
+    }
+  ],
+  "approved": null,
+  "ideas": [
+    {
+      "id": "what-the-general-could-see",
+      "state": "used",
+      "beats": [
+        "morgen-warten"
+      ]
+    },
+    {
+      "id": "gefangene-freilassen",
+      "state": "used",
+      "beats": [
+        "folge-verbuendete"
+      ]
+    }
+  ],
+  "header": {
+    "stages": [
+      {
+        "stage": "trasimene",
+        "beats": "Scene 1, auftakt-huegel to auftakt-sonne",
+        "why": "The opening: six thousand men on a hill who hear a battle and see nothing."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 2, titel to plan-flotte",
+        "why": "The marsh, the eye, the two consuls and the plan. The map opens once."
+      },
+      {
+        "stage": "trasimene",
+        "beats": "Scene 3, rauch-zug to see-flaminius",
+        "why": "The bait of smoke, the consul follows, the place by the lake, the hidden army."
+      },
+      {
+        "stage": "trasimene",
+        "beats": "Scene 4, morgen-nebel to folge-verbuendete",
+        "why": "The morning, the battle in the mist, the sun, the chains."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 5, rom-geruecht to rom-offen",
+        "why": "Rome hears one sentence, and the last horsemen are gone."
+      }
+    ],
+    "theme": "Block style, signs in the medieval book. No drawn scene.",
+    "light": "Mist is the light of this episode. Given by a source: the night of the ambush, the first light of the march, the mist and the sun that lifts it, the praetor shortly before sunset. Everything else is assumed and marked on its card.",
+    "counters": "Small men everywhere. Red is the army of Flaminius, green are Libyans, Iberians and light troops, blue are the Celts.",
+    "standards": "Hannibal with his portrait, and with one eye from sumpf-auge on. Flaminius and Mago carry their own banners with their names. Servilius has only a label so far.",
+    "effects": "One fight that decides something, from kampf-schrei to kampf-flucht, 90 seconds and more. It is told by what one cannot see: only the ground round the consul is lit (#803).",
+    "needs": [
+      "The ground of the lake (built for the sketches, not yet in the studio)",
+      "What a general could see, as a lit circle that moves with him (#803); the sketches use the fog of war for it",
+      "A portrait of Hannibal with one eye, from this episode on",
+      "A banner for Servilius",
+      "Marshes on the wide map, and men who sink in",
+      "Men who hide behind a ridge",
+      "Men who wade up to the neck, swim and go under",
+      "The dead of a battle, still on the ground",
+      "Men in chains; people without weapons",
+      "A plan, a report and a doubtful telling shown paler than what happens"
+    ],
+    "open": [
+      "Where the battle was is not known; several places on the north shore fit. Ours is the plain near Tuoro and Passignano",
+      "The lake is drawn as it is today; the shore may have lain elsewhere",
+      "Polybius and Livy describe the place and the order of the troops differently; ours follows Polybius, with the horsemen at the gap as in Livy",
+      "Which of Hannibal's eyes went blind: Polybius names no side",
+      "How far one could see in the mist: no source gives a number",
+      "see-flaminius goes back from the night to the evening, as the script does; if that confuses, the two beats could change places"
+    ]
+  },
+  "beats": [
+    {
+      "id": "auftakt-huegel",
+      "made_from": "153fd02625b5",
+      "stage": "trasimene",
+      "camera": {
+        "start": "Scene 1. The hill above the plain, 6 km wide",
+        "end": "The same: the camera stands still",
+        "why": "The opening is the end of the battle, seen by men who see nothing; sonne-sicht comes back to this hill"
+      },
+      "happens": "White. Out of it rises the top of a hill, and on it stand red men close together, looking down. Below them there is only mist.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "sechstausend",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "turn"
+          ],
+          "where": "On the hill",
+          "facts": [
+            "livy-six-thousand-surrender"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "fact",
+        "facts": [
+          "trasimene-ambush"
+        ]
+      },
+      "effects": [
+        "Weather: thick mist in the plain, thinner on the hills (livy-mist-thicker-on-plain)",
+        "Nobody is named: no sign, no portrait",
+        "The mist comes from the studio's own weather",
+        "Cannot be drawn yet: men who listen and lean forward"
+      ],
+      "words": [],
+      "sound": "Screams and weapons from below, muffled; the hill itself is silent",
+      "sources": [
+        {
+          "element": "sechstausend: On the hill",
+          "tag": "fact",
+          "facts": [
+            "livy-six-thousand-surrender"
+          ]
+        },
+        {
+          "element": "The place of the battle",
+          "tag": "assumed",
+          "why": "Several places on the north shore fit the texts (goldsworthy-trasimene-site-unknown); ours is the plain near Tuoro and Passignano, chosen by us"
+        },
+        {
+          "element": "The fight goes on below",
+          "tag": "fact",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "auftakt-sonne",
+      "made_from": "17de3ec4a09b",
+      "stage": "trasimene",
+      "camera": {
+        "start": "Scene 1. The hill above the plain, 6 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Sun. The mist grows thin and tears open. Between its last rags the plain appears, and it is full of green men who stand still. The picture goes before one can count.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "sechstausend",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "On the hill",
+          "facts": [
+            "livy-six-thousand-surrender"
+          ]
+        },
+        {
+          "id": "karthager",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "In the plain below, out of the mist",
+          "facts": [
+            "polybius-six-thousand-surrender"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [],
+          "where": "Between them",
+          "facts": [
+            "polybius-six-thousand-surrender"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "fact",
+        "facts": [
+          "livy-six-thousand-surrender"
+        ]
+      },
+      "effects": [
+        "Weather: the mist lifts (livy-six-thousand-surrender)",
+        "The viewer sees green only; what became of the red army stays open until sonne-sicht",
+        "Cannot be drawn yet: dead men on the ground"
+      ],
+      "words": [],
+      "sound": "The noise ends with the mist",
+      "sources": [
+        {
+          "element": "sechstausend: On the hill",
+          "tag": "fact",
+          "facts": [
+            "livy-six-thousand-surrender"
+          ]
+        },
+        {
+          "element": "karthager: In the plain below, out of the mist",
+          "tag": "fact",
+          "facts": [
+            "polybius-six-thousand-surrender"
+          ]
+        },
+        {
+          "element": "reiter: Between them",
+          "tag": "fact",
+          "facts": [
+            "polybius-six-thousand-surrender"
+          ]
+        },
+        {
+          "element": "The place of the battle",
+          "tag": "assumed",
+          "why": "Several places on the north shore fit the texts (goldsworthy-trasimene-site-unknown); ours is the plain near Tuoro and Passignano, chosen by us"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "The sources give the order of the troops; one small man stands for many"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "titel",
+      "made_from": "c4b276529905",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. Etruria and the mountains, 330 km wide",
+        "end": "The same: the camera stands still",
+        "why": "From here fourteen beats without a cut"
+      },
+      "happens": "Etruria from high above: the mountains, the Arno, the lake as a small bright spot. The title stands over it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "titel",
+          "element": "sign.question",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over Etruria",
+          "tag": "assumed",
+          "why": "The episode's title, no claim"
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "no hour",
+        "sure": "assumed",
+        "why": "A title, not a moment."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Title: 'Folge 7: Nebel am Trasimenischen See'"
+      ],
+      "sources": [
+        {
+          "element": "titel: Over Etruria",
+          "tag": "assumed",
+          "why": "The episode's title, no claim"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sumpf-weg",
+      "made_from": "20914fa7591e",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. Etruria and the mountains, 330 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Hannibal's banner stands north of the mountains. Flaminius' banner stands at Arretium. Easy roads lead round to him, and he watches them. A short way grows from Hannibal straight into the wet land at the Arno.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "North of the Apennines",
+          "facts": [
+            "hannibal-takes-the-marsh-road"
+          ]
+        },
+        {
+          "id": "flaminius",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "flaminius",
+          "do": [],
+          "where": "At Arretium",
+          "facts": [
+            "livy-hannibal-provokes-flaminius"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "Over the pass into the marshes",
+          "facts": [
+            "hannibal-takes-the-marsh-road"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear, spring",
+        "Cannot be drawn yet: marshes on the wide map"
+      ],
+      "words": [
+        "Label: 'Sümpfe am Arno'",
+        "Name of the land: 'Etrurien'",
+        "Word at the way: 'Der kurze Weg'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: North of the Apennines",
+          "tag": "fact",
+          "facts": [
+            "hannibal-takes-the-marsh-road"
+          ]
+        },
+        {
+          "element": "flaminius: At Arretium",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-provokes-flaminius"
+          ]
+        },
+        {
+          "element": "weg: Over the pass into the marshes",
+          "tag": "fact",
+          "facts": [
+            "hannibal-takes-the-marsh-road"
+          ]
+        },
+        {
+          "element": "Where the marshes lay",
+          "tag": "assumed",
+          "why": "Livy: where the Arno had flooded; the exact way is disputed"
+        },
+        {
+          "element": "The pass",
+          "tag": "assumed",
+          "why": "Goldsworthy thinks of the Porretta pass (goldsworthy-porretta-pass)"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sumpf-ordnung",
+      "made_from": "0904641af7af",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. Etruria and the mountains, 330 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The army lines up on the short way, group behind group: green foot with the baggage in front, then the blue men, last the horsemen with Mago's banner. When a blue man looks back, the horses stand there.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "In the column",
+          "facts": [
+            "marsh-marching-order"
+          ]
+        },
+        {
+          "id": "libyer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "In front",
+          "facts": [
+            "marsh-marching-order"
+          ]
+        },
+        {
+          "id": "kelten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "In the middle",
+          "facts": [
+            "marsh-marching-order"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "At the end",
+          "facts": [
+            "marsh-marching-order"
+          ]
+        },
+        {
+          "id": "mago",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "mago",
+          "do": [
+            "move"
+          ],
+          "where": "With the horsemen",
+          "facts": [
+            "marsh-marching-order"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear, spring"
+      ],
+      "words": [
+        "Label: 'Sümpfe am Arno'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: In the column",
+          "tag": "fact",
+          "facts": [
+            "marsh-marching-order"
+          ]
+        },
+        {
+          "element": "libyer: In front",
+          "tag": "fact",
+          "facts": [
+            "marsh-marching-order"
+          ]
+        },
+        {
+          "element": "kelten: In the middle",
+          "tag": "fact",
+          "facts": [
+            "marsh-marching-order"
+          ]
+        },
+        {
+          "element": "reiter: At the end",
+          "tag": "fact",
+          "facts": [
+            "marsh-marching-order"
+          ]
+        },
+        {
+          "element": "mago: With the horsemen",
+          "tag": "fact",
+          "facts": [
+            "marsh-marching-order"
+          ]
+        },
+        {
+          "element": "Where the marshes lay",
+          "tag": "assumed",
+          "why": "Livy: where the Arno had flooded; the exact way is disputed"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sumpf-marsch",
+      "made_from": "0e7ca9ebc341",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. Etruria and the mountains, 330 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "It gets dark and light and dark again over the same column. In front it moves on; behind, the ground is churned to mud and the blue men sink in. Some lie down on their packs, some on dead animals.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "In the marsh",
+          "facts": [
+            "marsh-four-days-three-nights"
+          ]
+        },
+        {
+          "id": "libyer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "In front",
+          "facts": [
+            "marsh-marching-order"
+          ]
+        },
+        {
+          "id": "kelten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "Behind, slower and slower",
+          "facts": [
+            "marsh-marching-order"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "At the end",
+          "facts": [
+            "marsh-marching-order"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the column",
+          "facts": [
+            "marsh-four-days-three-nights"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "marsh-four-days-three-nights"
+        ]
+      },
+      "effects": [
+        "Weather: wet ground, mist over the water, assumed",
+        "Cannot be drawn yet: marshes on the wide map",
+        "Cannot be drawn yet: men who sink in and lie down",
+        "Cannot be drawn yet: days and nights that pass over one picture"
+      ],
+      "words": [
+        "Word on the map: 'Vier Tage und drei Nächte'"
+      ],
+      "sound": "Steps in water, frogs, coughing",
+      "sources": [
+        {
+          "element": "hannibal: In the marsh",
+          "tag": "fact",
+          "facts": [
+            "marsh-four-days-three-nights"
+          ]
+        },
+        {
+          "element": "libyer: In front",
+          "tag": "fact",
+          "facts": [
+            "marsh-marching-order"
+          ]
+        },
+        {
+          "element": "kelten: Behind, slower and slower",
+          "tag": "fact",
+          "facts": [
+            "marsh-marching-order"
+          ]
+        },
+        {
+          "element": "reiter: At the end",
+          "tag": "fact",
+          "facts": [
+            "marsh-marching-order"
+          ]
+        },
+        {
+          "element": "wort: Beside the column",
+          "tag": "fact",
+          "facts": [
+            "marsh-four-days-three-nights"
+          ]
+        },
+        {
+          "element": "Where the marshes lay",
+          "tag": "assumed",
+          "why": "Livy: where the Arno had flooded; the exact way is disputed"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sumpf-auge",
+      "made_from": "15c913e1c073",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. Etruria and the mountains, 330 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Hannibal's banner alone in the grey land, higher than all others: he rides the last elephant. The column does not stop. A dark cloth goes over one eye of his portrait.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "On the last elephant, in the marsh",
+          "facts": [
+            "hannibal-loses-an-eye"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside him",
+          "facts": [
+            "hannibal-loses-an-eye"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: mist over the water, assumed",
+        "From here on Hannibal's portrait has one eye",
+        "Cannot be drawn yet: a portrait with one blind eye, from here to the end of the series",
+        "Cannot be drawn yet: an elephant that carries the banner"
+      ],
+      "words": [
+        "Word on the map: 'Er verliert ein Auge'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: On the last elephant, in the marsh",
+          "tag": "fact",
+          "facts": [
+            "hannibal-loses-an-eye"
+          ]
+        },
+        {
+          "element": "wort: Beside him",
+          "tag": "fact",
+          "facts": [
+            "hannibal-loses-an-eye"
+          ]
+        },
+        {
+          "element": "Where the marshes lay",
+          "tag": "assumed",
+          "why": "Livy: where the Arno had flooded; the exact way is disputed"
+        },
+        {
+          "element": "Which eye, and the cloth",
+          "tag": "invented",
+          "why": "Polybius names no side, and no cloth"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sumpf-ziel",
+      "made_from": "36fdf749a0bf",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. Etruria and the mountains, 330 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The column comes out onto dry land. It is shorter than before. Not far off stands Flaminius' banner, and it looks the wrong way.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "South of the marshes",
+          "facts": [
+            "marsh-four-days-three-nights"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Behind him",
+          "facts": [
+            "marsh-four-days-three-nights"
+          ]
+        },
+        {
+          "id": "flaminius",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "flaminius",
+          "do": [],
+          "where": "At Arretium",
+          "facts": [
+            "polybius-hannibal-studies-flaminius"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear, spring"
+      ],
+      "words": [
+        "Label: 'Sümpfe am Arno'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: South of the marshes",
+          "tag": "fact",
+          "facts": [
+            "marsh-four-days-three-nights"
+          ]
+        },
+        {
+          "element": "heer: Behind him",
+          "tag": "fact",
+          "facts": [
+            "marsh-four-days-three-nights"
+          ]
+        },
+        {
+          "element": "flaminius: At Arretium",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibal-studies-flaminius"
+          ]
+        },
+        {
+          "element": "Where the marshes lay",
+          "tag": "assumed",
+          "why": "Livy: where the Arno had flooded; the exact way is disputed"
+        },
+        {
+          "element": "How much shorter the column is",
+          "tag": "invented",
+          "why": "The sources give no number of the lost"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "konsul-heere",
+      "made_from": "623fb1c957e4",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. Etruria and the mountains, 330 km wide",
+        "end": "Opens once to 520 km, from Ariminum to Rome, and stands still until the end of the scene",
+        "why": "The clock of the episode: will the two find each other?"
+      },
+      "happens": "The camera opens. Two red banners now: Flaminius at Arretium, and Servilius' men on the other side of the mountains at Ariminum. A dotted way joins them. Hannibal stands just beside that way.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "flaminius",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "flaminius",
+          "do": [],
+          "where": "At Arretium",
+          "facts": [
+            "livy-hannibal-provokes-flaminius"
+          ]
+        },
+        {
+          "id": "servilius",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "At Ariminum",
+          "facts": [
+            "livy-council-advises-waiting"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Near Faesulae",
+          "facts": [
+            "polybius-hannibal-studies-flaminius"
+          ]
+        },
+        {
+          "id": "zusammen",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Ariminum towards Arretium",
+          "facts": [
+            "hoyos-consuls-of-217-worked-together"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a banner for Servilius",
+        "Cannot be drawn yet: a plan shown paler than what happens"
+      ],
+      "words": [
+        "Label: 'Servilius'",
+        "Word at the way: 'Zusammen'"
+      ],
+      "sources": [
+        {
+          "element": "flaminius: At Arretium",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-provokes-flaminius"
+          ]
+        },
+        {
+          "element": "servilius: At Ariminum",
+          "tag": "fact",
+          "facts": [
+            "livy-council-advises-waiting"
+          ]
+        },
+        {
+          "element": "hannibal: Near Faesulae",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibal-studies-flaminius"
+          ]
+        },
+        {
+          "element": "zusammen: From Ariminum towards Arretium",
+          "tag": "fact",
+          "facts": [
+            "hoyos-consuls-of-217-worked-together"
+          ]
+        },
+        {
+          "element": "The plan of the two consuls",
+          "tag": "assumed",
+          "why": "Hoyos thinks they had planned it together (hoyos-consuls-of-217-worked-together)"
+        },
+        {
+          "element": "Hannibal between the two armies",
+          "tag": "assumed",
+          "why": "He could get between them"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "konsul-rom",
+      "made_from": "6a0323eed456",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. Etruria and the mountains, 330 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The light moves to Rome. A row of voices rises from the city, and Flaminius' banner stands far away and small.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Rome",
+          "facts": [
+            "livy-flaminius-without-auspices"
+          ]
+        },
+        {
+          "id": "flaminius",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "flaminius",
+          "do": [],
+          "where": "At Arretium, small",
+          "facts": [
+            "livy-flaminius-without-auspices"
+          ]
+        },
+        {
+          "id": "servilius",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "At Ariminum",
+          "facts": [
+            "livy-council-advises-waiting"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Speech bubble: 'Zwei Konsuln gewählt, und nur einer ist da!' Senatoren, nach Livius 22.1"
+      ],
+      "sources": [
+        {
+          "element": "worte: Beside Rome",
+          "tag": "fact",
+          "facts": [
+            "livy-flaminius-without-auspices"
+          ]
+        },
+        {
+          "element": "flaminius: At Arretium, small",
+          "tag": "fact",
+          "facts": [
+            "livy-flaminius-without-auspices"
+          ]
+        },
+        {
+          "element": "servilius: At Ariminum",
+          "tag": "fact",
+          "facts": [
+            "livy-council-advises-waiting"
+          ]
+        },
+        {
+          "element": "His friends in the senate",
+          "tag": "fact",
+          "facts": [
+            "lazenby-flaminius-had-backing"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "konsul-zeichen",
+      "made_from": "881eaad6a902",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. Etruria and the mountains, 330 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Evening over Italy. In some places a small light jumps up, and at the edge a source card says what is reported there.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "karte",
+          "element": "sign.source",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the lower edge",
+          "facts": [
+            "livy-prodigies-217"
+          ]
+        },
+        {
+          "id": "flaminius",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "flaminius",
+          "do": [],
+          "where": "At Arretium, he knows nothing of it",
+          "facts": [
+            "livy-prodigies-217"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear, two pale moons for a moment (what is reported, not what is)",
+        "Cannot be drawn yet: a report shown paler than what happens"
+      ],
+      "words": [
+        "Card with source: 'Mars schüttelt seinen Speer.' Livius 22.1"
+      ],
+      "sources": [
+        {
+          "element": "karte: At the lower edge",
+          "tag": "fact",
+          "facts": [
+            "livy-prodigies-217"
+          ]
+        },
+        {
+          "element": "flaminius: At Arretium, he knows nothing of it",
+          "tag": "fact",
+          "facts": [
+            "livy-prodigies-217"
+          ]
+        },
+        {
+          "element": "Where the lights stand",
+          "tag": "invented",
+          "why": "The towns are named by Livy; ours are only hints"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "plan-fragen",
+      "made_from": "3712e11ad462",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. Etruria and the mountains, 330 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Hannibal's men rest beside the marshes. Single riders leave and come back to him. Over his banner stands a question.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Beside the marshes",
+          "facts": [
+            "livy-hannibal-provokes-flaminius"
+          ]
+        },
+        {
+          "id": "boten",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From him towards Arretium and back",
+          "facts": [
+            "livy-hannibal-provokes-flaminius"
+          ]
+        },
+        {
+          "id": "flaminius",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "flaminius",
+          "do": [],
+          "where": "At Arretium",
+          "facts": [
+            "polybius-hannibal-studies-flaminius"
+          ]
+        },
+        {
+          "id": "gedanke",
+          "element": "sign.thought",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Hannibal",
+          "facts": [
+            "polybius-hannibal-studies-flaminius"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Thought cloud: 'Was für ein Mann ist Flaminius?' Hannibal, nach Polybios 3.80"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Beside the marshes",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-provokes-flaminius"
+          ]
+        },
+        {
+          "element": "boten: From him towards Arretium and back",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-provokes-flaminius"
+          ]
+        },
+        {
+          "element": "flaminius: At Arretium",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibal-studies-flaminius"
+          ]
+        },
+        {
+          "element": "gedanke: Beside Hannibal",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibal-studies-flaminius"
+          ]
+        },
+        {
+          "element": "The riders",
+          "tag": "invented",
+          "why": "That he asked is told, whom he sent is not"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "plan-antwort",
+      "made_from": "f38b57676ce2",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. Etruria and the mountains, 330 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The light goes over the red camp: rampart, tents, men, everything closed. Then it finds the banner of the consul and stays there.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "flaminius",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "flaminius",
+          "do": [],
+          "where": "At Arretium",
+          "facts": [
+            "polybius-hannibal-studies-flaminius"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Beside the marshes",
+          "facts": [
+            "polybius-hannibal-studies-flaminius"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Flaminius",
+          "facts": [
+            "polybius-hannibal-studies-flaminius"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The light searches for a gap and finds the man"
+      ],
+      "words": [
+        "Word on the map: 'Die Lücke ist sein Charakter'"
+      ],
+      "sources": [
+        {
+          "element": "flaminius: At Arretium",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibal-studies-flaminius"
+          ]
+        },
+        {
+          "element": "hannibal: Beside the marshes",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibal-studies-flaminius"
+          ]
+        },
+        {
+          "element": "wort: Beside Flaminius",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibal-studies-flaminius"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "plan-hunger",
+      "made_from": "d69c2741364a",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. Etruria and the mountains, 330 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Hannibal stands before Arretium. Round him the fields go from green to grey, in a circle that grows.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Before Arretium",
+          "facts": [
+            "goldsworthy-council-warning-doubted"
+          ]
+        },
+        {
+          "id": "flaminius",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "flaminius",
+          "do": [],
+          "where": "Behind his rampart",
+          "facts": [
+            "goldsworthy-council-warning-doubted"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: ground that is eaten bare"
+      ],
+      "words": [
+        "Word on the map: 'Kaum noch Vorräte'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Before Arretium",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-council-warning-doubted"
+          ]
+        },
+        {
+          "element": "flaminius: Behind his rampart",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-council-warning-doubted"
+          ]
+        },
+        {
+          "element": "How fast the land is empty",
+          "tag": "invented",
+          "why": "The sources only say that he had to live off the land"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "plan-koeder",
+      "made_from": "c391b68a1494",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. Etruria and the mountains, 330 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "A way grows out from Hannibal, close past the red camp and into the land behind it. Flaminius' banner turns and looks after it. A second red army stands far away, and nobody asks it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Before Arretium",
+          "facts": [
+            "polybius-hannibal-studies-flaminius"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "Past Arretium to the south",
+          "facts": [
+            "polybius-hannibal-studies-flaminius"
+          ]
+        },
+        {
+          "id": "flaminius",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "flaminius",
+          "do": [],
+          "where": "At Arretium",
+          "facts": [
+            "polybius-hannibal-studies-flaminius"
+          ]
+        },
+        {
+          "id": "servilius",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "At Ariminum",
+          "facts": [
+            "livy-council-advises-waiting"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a plan shown paler than what happens"
+      ],
+      "words": [
+        "Word at the way: 'Vorbei'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Before Arretium",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibal-studies-flaminius"
+          ]
+        },
+        {
+          "element": "weg: Past Arretium to the south",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibal-studies-flaminius"
+          ]
+        },
+        {
+          "element": "flaminius: At Arretium",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibal-studies-flaminius"
+          ]
+        },
+        {
+          "element": "servilius: At Ariminum",
+          "tag": "fact",
+          "facts": [
+            "livy-council-advises-waiting"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "plan-flotte",
+      "made_from": "5ebff1f3fc1d",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. Etruria and the mountains, 330 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "To the west, on the sea, green ships come up along the coast to Pisa. They wait. On land nobody comes.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "flotte",
+          "element": "ship",
+          "side": "carthage",
+          "count": 3,
+          "do": [
+            "move"
+          ],
+          "where": "Off Pisa",
+          "facts": [
+            "hoyos-pisae-fleet-meant-a-joint-strike"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Before Arretium",
+          "facts": [
+            "hoyos-pisae-fleet-meant-a-joint-strike"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the ships",
+          "facts": [
+            "hoyos-pisae-fleet-meant-a-joint-strike"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Word on the map: '70 karthagische Schiffe'"
+      ],
+      "sound": "Waves, far off",
+      "sources": [
+        {
+          "element": "flotte: Off Pisa",
+          "tag": "fact",
+          "facts": [
+            "hoyos-pisae-fleet-meant-a-joint-strike"
+          ]
+        },
+        {
+          "element": "hannibal: Before Arretium",
+          "tag": "fact",
+          "facts": [
+            "hoyos-pisae-fleet-meant-a-joint-strike"
+          ]
+        },
+        {
+          "element": "wort: Beside the ships",
+          "tag": "fact",
+          "facts": [
+            "hoyos-pisae-fleet-meant-a-joint-strike"
+          ]
+        },
+        {
+          "element": "The plan of a joint strike",
+          "tag": "assumed",
+          "why": "Hoyos' idea; the script says 'vielleicht'"
+        },
+        {
+          "element": "Three ships for seventy",
+          "tag": "invented",
+          "why": "A sign for the fleet"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rauch-zug",
+      "made_from": "307b1a163bd9",
+      "stage": "trasimene",
+      "camera": {
+        "start": "Scene 3. From Arretium to the lake, 80 km wide",
+        "end": "The same: the camera stands still",
+        "why": "Down into the land, in the days before the battle"
+      },
+      "happens": "The land between Arretium and the lake, much closer. A long green column goes south, and to its left and right villages burn. The smoke stands high. Inside the red camp the men stand at the rampart and look.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "heer",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From the north-west past Arretium to the lake",
+          "facts": [
+            "livy-hannibal-provokes-flaminius"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At its head",
+          "facts": [
+            "livy-hannibal-provokes-flaminius"
+          ]
+        },
+        {
+          "id": "rauch",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "Over villages along the way",
+          "facts": [
+            "livy-council-advises-waiting"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "At Arretium",
+          "facts": [
+            "livy-hannibal-provokes-flaminius"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear; smoke drifts"
+      ],
+      "words": [
+        "City name: 'Arretium'",
+        "Name: 'Trasimenischer See'"
+      ],
+      "sound": "Fire, far away",
+      "sources": [
+        {
+          "element": "heer: From the north-west past Arretium to the lake",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-provokes-flaminius"
+          ]
+        },
+        {
+          "element": "hannibal: At its head",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-provokes-flaminius"
+          ]
+        },
+        {
+          "element": "rauch: Over villages along the way",
+          "tag": "fact",
+          "facts": [
+            "livy-council-advises-waiting"
+          ]
+        },
+        {
+          "element": "lager: At Arretium",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-provokes-flaminius"
+          ]
+        },
+        {
+          "element": "Which villages burn",
+          "tag": "invented",
+          "why": "The sources only say that he burnt the land"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rauch-rat",
+      "made_from": "f1fec8067c3b",
+      "stage": "trasimene",
+      "camera": {
+        "start": "Scene 3. From Arretium to the lake, 80 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "In the camp several officers stand before the consul's tent. One points over the mountains.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "At Arretium",
+          "facts": [
+            "livy-council-advises-waiting"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the camp",
+          "facts": [
+            "livy-council-advises-waiting"
+          ]
+        },
+        {
+          "id": "rauch",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "Over villages",
+          "facts": [
+            "livy-council-advises-waiting"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Further south",
+          "facts": [
+            "livy-council-advises-waiting"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a doubtful telling shown paler"
+      ],
+      "words": [
+        "Speech bubble: 'Warte auf Servilius!' Die Offiziere, nach Polybios 3.82 und Livius 22.3"
+      ],
+      "sources": [
+        {
+          "element": "lager: At Arretium",
+          "tag": "fact",
+          "facts": [
+            "livy-council-advises-waiting"
+          ]
+        },
+        {
+          "element": "worte: At the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-council-advises-waiting"
+          ]
+        },
+        {
+          "element": "rauch: Over villages",
+          "tag": "fact",
+          "facts": [
+            "livy-council-advises-waiting"
+          ]
+        },
+        {
+          "element": "hannibal: Further south",
+          "tag": "fact",
+          "facts": [
+            "livy-council-advises-waiting"
+          ]
+        },
+        {
+          "element": "The warning of the officers",
+          "tag": "assumed",
+          "why": "Goldsworthy doubts it; the script says so (goldsworthy-council-warning-doubted)"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rauch-grund",
+      "made_from": "0b75f8c3039d",
+      "stage": "trasimene",
+      "camera": {
+        "start": "Scene 3. From Arretium to the lake, 80 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "New smoke, further south, always one village nearer to Rome. The red camp stands between nothing and nothing: nobody bars the way.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "At Arretium",
+          "facts": [
+            "livy-council-advises-waiting"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the camp",
+          "facts": [
+            "livy-council-advises-waiting"
+          ]
+        },
+        {
+          "id": "rauch",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "Further south, one after another",
+          "facts": [
+            "livy-council-advises-waiting"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "At the head of the column",
+          "facts": [
+            "livy-council-advises-waiting"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Speech bubble: 'Dann zieht er ungestört bis vor die Mauern von Rom!' Flaminius, nach Livius 22.3"
+      ],
+      "sources": [
+        {
+          "element": "lager: At Arretium",
+          "tag": "fact",
+          "facts": [
+            "livy-council-advises-waiting"
+          ]
+        },
+        {
+          "element": "worte: At the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-council-advises-waiting"
+          ]
+        },
+        {
+          "element": "rauch: Further south, one after another",
+          "tag": "fact",
+          "facts": [
+            "livy-council-advises-waiting"
+          ]
+        },
+        {
+          "element": "hannibal: At the head of the column",
+          "tag": "fact",
+          "facts": [
+            "livy-council-advises-waiting"
+          ]
+        },
+        {
+          "element": "Any Roman general would have marched",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-council-warning-doubted"
+          ]
+        },
+        {
+          "element": "Perhaps he thinks Hannibal is in the trap",
+          "tag": "fact",
+          "facts": [
+            "lazenby-flaminius-thought-hannibal-in-the-trap"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rauch-pferd",
+      "made_from": "56ca6c53d3ea",
+      "stage": "trasimene",
+      "camera": {
+        "start": "Scene 3. From Arretium to the lake, 80 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Horns. The red men come out of the camp. A horse rears and throws its rider; the men beside it freeze. A standard stands in the earth, and its bearer pulls and pulls.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Out of the camp",
+          "facts": [
+            "livy-flaminius-omens"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the camp",
+          "facts": [
+            "livy-flaminius-omens"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "At Arretium",
+          "facts": [
+            "livy-flaminius-omens"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a horse that falls",
+        "Cannot be drawn yet: a standard stuck in the earth"
+      ],
+      "words": [
+        "Speech bubble: 'Dann grabt es eben aus!' Flaminius, nach Livius 22.3"
+      ],
+      "sound": "Horns, then a horse",
+      "sources": [
+        {
+          "element": "legionen: Out of the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-flaminius-omens"
+          ]
+        },
+        {
+          "element": "worte: At the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-flaminius-omens"
+          ]
+        },
+        {
+          "element": "lager: At Arretium",
+          "tag": "fact",
+          "facts": [
+            "livy-flaminius-omens"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rauch-ketten",
+      "made_from": "c0b13fd88931",
+      "stage": "trasimene",
+      "camera": {
+        "start": "Scene 3. From Arretium to the lake, 80 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The red army follows the green one along the smoke. Behind the soldiers walks a second crowd, without weapons and almost as long as the army. Something glints in their hands.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "From Arretium to the south",
+          "facts": [
+            "livy-flaminius-omens"
+          ]
+        },
+        {
+          "id": "tross",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Behind the army",
+          "facts": [
+            "polybius-chains-for-the-prisoners"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Already at the lake",
+          "facts": [
+            "polybius-trasimene-dispositions"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The chains come back at sonne-ketten",
+        "Cannot be drawn yet: people without weapons, with chains"
+      ],
+      "words": [
+        "Label: 'Mit Ketten für die Gefangenen'"
+      ],
+      "sound": "Cheerful voices, and iron that clinks",
+      "sources": [
+        {
+          "element": "legionen: From Arretium to the south",
+          "tag": "fact",
+          "facts": [
+            "livy-flaminius-omens"
+          ]
+        },
+        {
+          "element": "tross: Behind the army",
+          "tag": "fact",
+          "facts": [
+            "polybius-chains-for-the-prisoners"
+          ]
+        },
+        {
+          "element": "hannibal: Already at the lake",
+          "tag": "fact",
+          "facts": [
+            "polybius-trasimene-dispositions"
+          ]
+        },
+        {
+          "element": "How long the crowd is",
+          "tag": "invented",
+          "why": "Polybius says there were more of them than soldiers"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "see-ort",
+      "made_from": "361d053a6e39",
+      "stage": "trasimene",
+      "camera": {
+        "start": "Scene 3. From Arretium to the lake, 80 km wide",
+        "end": "Goes down once to the lake, 15 km wide, and stands still",
+        "why": "The viewer must know this ground before anybody fights on it"
+      },
+      "happens": "Down to the lake. A steep mountain comes almost to the water. Behind it the land opens like a bowl: shore, plain, a half circle of hills. Hannibal rides through the gap and looks round.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "In the plain",
+          "facts": [
+            "polybius-trasimene-dispositions"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Name: 'Trasimenischer See'",
+        "Label: 'Der Durchgang'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: In the plain",
+          "tag": "fact",
+          "facts": [
+            "polybius-trasimene-dispositions"
+          ]
+        },
+        {
+          "element": "The place of the battle",
+          "tag": "assumed",
+          "why": "Several places on the north shore fit the texts (goldsworthy-trasimene-site-unknown); ours is the plain near Tuoro and Passignano, chosen by us"
+        },
+        {
+          "element": "The shoreline",
+          "tag": "assumed",
+          "why": "Today's lake; in 217 BC the water may have stood elsewhere"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "see-falle",
+      "made_from": "0dd5e2effb26",
+      "stage": "trasimene",
+      "camera": {
+        "start": "Scene 3. From Arretium to the lake, 80 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "A small group of horsemen rides across the gap, and the bowl is closed: hills on one side, water on the other.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "tuer",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Across the narrow place",
+          "facts": [
+            "livy-trasimene-dispositions"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "In the plain",
+          "facts": [
+            "livy-trasimene-dispositions"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the plain",
+          "facts": [
+            "livy-trasimene-dispositions"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "No arrow and no ring: the horsemen show it"
+      ],
+      "words": [
+        "Word on the map: 'Eingeschlossen'"
+      ],
+      "sources": [
+        {
+          "element": "tuer: Across the narrow place",
+          "tag": "fact",
+          "facts": [
+            "livy-trasimene-dispositions"
+          ]
+        },
+        {
+          "element": "hannibal: In the plain",
+          "tag": "fact",
+          "facts": [
+            "livy-trasimene-dispositions"
+          ]
+        },
+        {
+          "element": "wort: Over the plain",
+          "tag": "fact",
+          "facts": [
+            "livy-trasimene-dispositions"
+          ]
+        },
+        {
+          "element": "The place of the battle",
+          "tag": "assumed",
+          "why": "Several places on the north shore fit the texts (goldsworthy-trasimene-site-unknown); ours is the plain near Tuoro and Passignano, chosen by us"
+        },
+        {
+          "element": "The shoreline",
+          "tag": "assumed",
+          "why": "Today's lake; in 217 BC the water may have stood elsewhere"
+        },
+        {
+          "element": "The try-out with a few horsemen",
+          "tag": "invented",
+          "why": "It shows the idea; the sources only describe the place"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "see-nacht",
+      "made_from": "444644ce81c2",
+      "stage": "trasimene",
+      "camera": {
+        "start": "Scene 3. From Arretium to the lake, 80 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Night. On the hill at the end of the plain fires burn, in full view. Everybody else goes: green and blue men climb behind the hills, horsemen wait near the gap, and one after another they become dark.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "On the hill at the eastern end",
+          "facts": [
+            "livy-trasimene-dispositions"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "In the camp",
+          "tag": "assumed",
+          "why": "An open camp has fires; no source names them"
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "In the camp",
+          "facts": [
+            "livy-trasimene-dispositions"
+          ]
+        },
+        {
+          "id": "libyer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "With him",
+          "facts": [
+            "livy-trasimene-dispositions"
+          ]
+        },
+        {
+          "id": "leichte",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Behind the hills",
+          "facts": [
+            "polybius-trasimene-dispositions"
+          ]
+        },
+        {
+          "id": "kelten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "Behind the hills, further west",
+          "facts": [
+            "polybius-trasimene-dispositions"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Near the gap",
+          "facts": [
+            "livy-trasimene-dispositions"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "polybius-trasimene-dispositions"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: men who hide behind a ridge"
+      ],
+      "words": [
+        "Label: 'Das offene Lager'"
+      ],
+      "sound": "Low voices, hooves on grass",
+      "sources": [
+        {
+          "element": "lager: On the hill at the eastern end",
+          "tag": "fact",
+          "facts": [
+            "livy-trasimene-dispositions"
+          ]
+        },
+        {
+          "element": "feuer: In the camp",
+          "tag": "assumed",
+          "why": "An open camp has fires; no source names them"
+        },
+        {
+          "element": "hannibal: In the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-trasimene-dispositions"
+          ]
+        },
+        {
+          "element": "libyer: With him",
+          "tag": "fact",
+          "facts": [
+            "livy-trasimene-dispositions"
+          ]
+        },
+        {
+          "element": "leichte: Behind the hills",
+          "tag": "fact",
+          "facts": [
+            "polybius-trasimene-dispositions"
+          ]
+        },
+        {
+          "element": "kelten: Behind the hills, further west",
+          "tag": "fact",
+          "facts": [
+            "polybius-trasimene-dispositions"
+          ]
+        },
+        {
+          "element": "reiter: Near the gap",
+          "tag": "fact",
+          "facts": [
+            "livy-trasimene-dispositions"
+          ]
+        },
+        {
+          "element": "The place of the battle",
+          "tag": "assumed",
+          "why": "Several places on the north shore fit the texts (goldsworthy-trasimene-site-unknown); ours is the plain near Tuoro and Passignano, chosen by us"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "The sources give the order of the troops; one small man stands for many"
+        },
+        {
+          "element": "Who stood where",
+          "tag": "assumed",
+          "why": "Polybius and Livy differ in detail; ours follows Polybius, with the horsemen at the gap as in Livy"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "see-stille",
+      "made_from": "0bb9e34ceb36",
+      "stage": "trasimene",
+      "camera": {
+        "start": "Scene 3. From Arretium to the lake, 80 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "A line of small men goes along the back of the hills in the dark. It stops. It goes on. No torch. In the camp the fires burn on as if everybody were there.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "zug",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Behind the hills, from east to west",
+          "facts": [
+            "polybius-trasimene-dispositions"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "On its hill",
+          "facts": [
+            "livy-trasimene-dispositions"
+          ]
+        },
+        {
+          "id": "kelten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [],
+          "where": "Already in their places",
+          "facts": [
+            "polybius-trasimene-dispositions"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "polybius-trasimene-dispositions"
+        ]
+      },
+      "effects": [
+        "Weather: clear, no moon, assumed",
+        "Cannot be drawn yet: men who hide behind a ridge"
+      ],
+      "words": [],
+      "sound": "Breath, a stone that rolls, silence",
+      "sources": [
+        {
+          "element": "zug: Behind the hills, from east to west",
+          "tag": "fact",
+          "facts": [
+            "polybius-trasimene-dispositions"
+          ]
+        },
+        {
+          "element": "lager: On its hill",
+          "tag": "fact",
+          "facts": [
+            "livy-trasimene-dispositions"
+          ]
+        },
+        {
+          "element": "kelten: Already in their places",
+          "tag": "fact",
+          "facts": [
+            "polybius-trasimene-dispositions"
+          ]
+        },
+        {
+          "element": "The place of the battle",
+          "tag": "assumed",
+          "why": "Several places on the north shore fit the texts (goldsworthy-trasimene-site-unknown); ours is the plain near Tuoro and Passignano, chosen by us"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "The sources give the order of the troops; one small man stands for many"
+        },
+        {
+          "element": "How hard this is",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-trasimene-rare-feat"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "see-flaminius",
+      "made_from": "a27ac0d9e809",
+      "stage": "trasimene",
+      "camera": {
+        "start": "Scene 3. From Arretium to the lake, 80 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Evening light goes back a few hours: on the other side of the gap the red army arrives and puts up its camp at the shore. Flaminius looks towards the fires on the far hill. No rider goes ahead.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "lager-rom",
+          "element": "camp",
+          "side": "rome",
+          "do": [
+            "appear"
+          ],
+          "where": "At the shore, before the gap",
+          "facts": [
+            "flaminius-enters-at-dawn"
+          ]
+        },
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Into the camp",
+          "facts": [
+            "flaminius-enters-at-dawn"
+          ]
+        },
+        {
+          "id": "flaminius",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "flaminius",
+          "do": [],
+          "where": "Before his camp",
+          "facts": [
+            "flaminius-enters-at-dawn"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "On the far hill",
+          "facts": [
+            "livy-trasimene-dispositions"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "In that camp",
+          "tag": "assumed",
+          "why": "An open camp has fires; no source names them"
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "In that camp",
+          "facts": [
+            "livy-trasimene-dispositions"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "fact",
+        "facts": [
+          "flaminius-enters-at-dawn"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "The words say 'Am Abend': the picture stands before the night of see-nacht, so the light tells it"
+      ],
+      "words": [],
+      "sound": "Water at the shore, hammering of tent pegs",
+      "sources": [
+        {
+          "element": "lager-rom: At the shore, before the gap",
+          "tag": "fact",
+          "facts": [
+            "flaminius-enters-at-dawn"
+          ]
+        },
+        {
+          "element": "legionen: Into the camp",
+          "tag": "fact",
+          "facts": [
+            "flaminius-enters-at-dawn"
+          ]
+        },
+        {
+          "element": "flaminius: Before his camp",
+          "tag": "fact",
+          "facts": [
+            "flaminius-enters-at-dawn"
+          ]
+        },
+        {
+          "element": "lager: On the far hill",
+          "tag": "fact",
+          "facts": [
+            "livy-trasimene-dispositions"
+          ]
+        },
+        {
+          "element": "feuer: In that camp",
+          "tag": "assumed",
+          "why": "An open camp has fires; no source names them"
+        },
+        {
+          "element": "hannibal: In that camp",
+          "tag": "fact",
+          "facts": [
+            "livy-trasimene-dispositions"
+          ]
+        },
+        {
+          "element": "The place of the battle",
+          "tag": "assumed",
+          "why": "Several places on the north shore fit the texts (goldsworthy-trasimene-site-unknown); ours is the plain near Tuoro and Passignano, chosen by us"
+        },
+        {
+          "element": "The shoreline",
+          "tag": "assumed",
+          "why": "Today's lake; in 217 BC the water may have stood elsewhere"
+        },
+        {
+          "element": "No scouts",
+          "tag": "assumed",
+          "why": "The script says that Roman armies seldom sent any then"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "morgen-nebel",
+      "made_from": "2f498960d02c",
+      "stage": "trasimene",
+      "camera": {
+        "start": "Scene 4. The plain at the lake, 10 km wide",
+        "end": "The same: the camera stands still",
+        "why": "A cut from the evening to the morning; from here twelve beats on one ground"
+      },
+      "happens": "First light, and mist rises from the lake until the plain is white. Only the hill tops stand out, and there the hidden men look across at each other. Down in the white, half hidden, the red column goes in through the gap.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Along the shore, through the gap",
+          "facts": [
+            "flaminius-enters-at-dawn"
+          ]
+        },
+        {
+          "id": "leichte",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "On the slopes",
+          "facts": [
+            "livy-mist-thicker-on-plain"
+          ]
+        },
+        {
+          "id": "kelten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [],
+          "where": "On the slopes further west",
+          "facts": [
+            "livy-mist-thicker-on-plain"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [],
+          "where": "Near the gap",
+          "facts": [
+            "livy-trasimene-dispositions"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "On the hill at the end",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "dawn",
+        "sure": "fact",
+        "facts": [
+          "flaminius-enters-at-dawn"
+        ]
+      },
+      "effects": [
+        "Weather: thick mist in the plain, thinner on the hills (livy-mist-thicker-on-plain)"
+      ],
+      "words": [
+        "Name: 'Trasimenischer See'"
+      ],
+      "sound": "Steps, soft and near; no echo",
+      "sources": [
+        {
+          "element": "legionen: Along the shore, through the gap",
+          "tag": "fact",
+          "facts": [
+            "flaminius-enters-at-dawn"
+          ]
+        },
+        {
+          "element": "leichte: On the slopes",
+          "tag": "fact",
+          "facts": [
+            "livy-mist-thicker-on-plain"
+          ]
+        },
+        {
+          "element": "kelten: On the slopes further west",
+          "tag": "fact",
+          "facts": [
+            "livy-mist-thicker-on-plain"
+          ]
+        },
+        {
+          "element": "reiter: Near the gap",
+          "tag": "fact",
+          "facts": [
+            "livy-trasimene-dispositions"
+          ]
+        },
+        {
+          "element": "hannibal: On the hill at the end",
+          "tag": "fact",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "element": "The place of the battle",
+          "tag": "assumed",
+          "why": "Several places on the north shore fit the texts (goldsworthy-trasimene-site-unknown); ours is the plain near Tuoro and Passignano, chosen by us"
+        },
+        {
+          "element": "The shoreline",
+          "tag": "assumed",
+          "why": "Today's lake; in 217 BC the water may have stood elsewhere"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "The sources give the order of the troops; one small man stands for many"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "morgen-warten",
+      "made_from": "1861bdf095b6",
+      "stage": "trasimene",
+      "camera": {
+        "start": "Scene 4. The plain at the lake, 10 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Now the picture sees no more than the consul does. All goes dark but a small circle of ground round Flaminius' banner. It goes along the plain with him; at its front edge stand a few green men, and left and right there is nothing. The viewer has just seen what is there. The circle goes on, and on.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "flaminius",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "flaminius",
+          "do": [
+            "move"
+          ],
+          "where": "In the plain, in the column",
+          "facts": [
+            "flaminius-enters-at-dawn"
+          ]
+        },
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Almost all through the gap",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "On the hill at the end",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "id": "libyer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "Before Flaminius",
+          "facts": [
+            "flaminius-enters-at-dawn"
+          ]
+        },
+        {
+          "id": "leichte",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "On the slopes",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "id": "kelten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [],
+          "where": "On the slopes",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [],
+          "where": "Near the gap",
+          "facts": [
+            "livy-trasimene-dispositions"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "dawn",
+        "sure": "fact",
+        "facts": [
+          "flaminius-enters-at-dawn"
+        ]
+      },
+      "effects": [
+        "Weather: thick mist in the plain, thinner on the hills (livy-mist-thicker-on-plain)",
+        "Idea #803: only the ground the consul can see is lit, and the circle moves with him",
+        "Three seconds without a voice before the sign",
+        "Cannot be drawn yet: a lit circle that moves with a person (#803); the sketch uses the fog of war for it"
+      ],
+      "words": [],
+      "sound": "Steps; then a trumpet",
+      "sources": [
+        {
+          "element": "flaminius: In the plain, in the column",
+          "tag": "fact",
+          "facts": [
+            "flaminius-enters-at-dawn"
+          ]
+        },
+        {
+          "element": "legionen: Almost all through the gap",
+          "tag": "fact",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "element": "hannibal: On the hill at the end",
+          "tag": "fact",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "element": "libyer: Before Flaminius",
+          "tag": "fact",
+          "facts": [
+            "flaminius-enters-at-dawn"
+          ]
+        },
+        {
+          "element": "leichte: On the slopes",
+          "tag": "fact",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "element": "kelten: On the slopes",
+          "tag": "fact",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "element": "reiter: Near the gap",
+          "tag": "fact",
+          "facts": [
+            "livy-trasimene-dispositions"
+          ]
+        },
+        {
+          "element": "The place of the battle",
+          "tag": "assumed",
+          "why": "Several places on the north shore fit the texts (goldsworthy-trasimene-site-unknown); ours is the plain near Tuoro and Passignano, chosen by us"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "The sources give the order of the troops; one small man stands for many"
+        },
+        {
+          "element": "How far one could see",
+          "tag": "invented",
+          "why": "No source gives a number; the lab's test speaks for the mist, not the hills, as what hid the army"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "kampf-schrei",
+      "made_from": "c24377f83bc9",
+      "stage": "trasimene",
+      "camera": {
+        "start": "Scene 4. The plain at the lake, 10 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "All the hidden men run at the same moment, down every slope. In the mist the red men turn their heads, each in a different direction. The first ones fall with the sword still at the belt. Behind the last of them the horsemen close the gap.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "leichte",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Down from the slopes",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "id": "kelten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "Down from the slopes, further west",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From the gap, behind the last Romans",
+          "facts": [
+            "livy-trasimene-dispositions"
+          ]
+        },
+        {
+          "id": "libyer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From the hill at the end",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "turn",
+            "die"
+          ],
+          "where": "In the plain, still in marching order",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "On the hill at the end",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the plain",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "fact",
+        "facts": [
+          "flaminius-enters-at-dawn"
+        ]
+      },
+      "effects": [
+        "Weather: thick mist in the plain, thinner on the hills (livy-mist-thicker-on-plain)",
+        "The deciding fight: from here to kampf-flucht, 90 seconds and more"
+      ],
+      "words": [
+        "Word on the map: 'Von allen Seiten'"
+      ],
+      "sound": "A shout from all sides before anything is seen",
+      "sources": [
+        {
+          "element": "leichte: Down from the slopes",
+          "tag": "fact",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "element": "kelten: Down from the slopes, further west",
+          "tag": "fact",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "element": "reiter: From the gap, behind the last Romans",
+          "tag": "fact",
+          "facts": [
+            "livy-trasimene-dispositions"
+          ]
+        },
+        {
+          "element": "libyer: From the hill at the end",
+          "tag": "fact",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "element": "legionen: In the plain, still in marching order",
+          "tag": "fact",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "element": "hannibal: On the hill at the end",
+          "tag": "fact",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "element": "wort: Over the plain",
+          "tag": "fact",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "element": "The place of the battle",
+          "tag": "assumed",
+          "why": "Several places on the north shore fit the texts (goldsworthy-trasimene-site-unknown); ours is the plain near Tuoro and Passignano, chosen by us"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "The sources give the order of the troops; one small man stands for many"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "kampf-chaos",
+      "made_from": "74377d26750d",
+      "stage": "trasimene",
+      "camera": {
+        "start": "Scene 4. The plain at the lake, 10 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "No lines any more. Small knots of red men stand back to back, green and blue between them. A knot breaks, its men run into the white and meet another.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "fight",
+            "move"
+          ],
+          "where": "In knots all over the plain",
+          "facts": [
+            "livy-earthquake-unfelt"
+          ]
+        },
+        {
+          "id": "angreifer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "fight"
+          ],
+          "where": "Between them",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "id": "kelten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "fight"
+          ],
+          "where": "Between them",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "fight"
+          ],
+          "where": "In the west",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At the end of the plain",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "fact",
+        "facts": [
+          "flaminius-enters-at-dawn"
+        ]
+      },
+      "effects": [
+        "Weather: thick mist in the plain, thinner on the hills (livy-mist-thicker-on-plain)",
+        "Cannot be drawn yet: men who fight back to back"
+      ],
+      "words": [],
+      "sound": "Close: iron, breath, names that are called",
+      "sources": [
+        {
+          "element": "legionen: In knots all over the plain",
+          "tag": "fact",
+          "facts": [
+            "livy-earthquake-unfelt"
+          ]
+        },
+        {
+          "element": "angreifer: Between them",
+          "tag": "fact",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "element": "kelten: Between them",
+          "tag": "fact",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "element": "reiter: In the west",
+          "tag": "fact",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "element": "hannibal: At the end of the plain",
+          "tag": "fact",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "element": "The place of the battle",
+          "tag": "assumed",
+          "why": "Several places on the north shore fit the texts (goldsworthy-trasimene-site-unknown); ours is the plain near Tuoro and Passignano, chosen by us"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "The sources give the order of the troops; one small man stands for many"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "kampf-beben",
+      "made_from": "0250dc780baa",
+      "stage": "trasimene",
+      "camera": {
+        "start": "Scene 4. The plain at the lake, 10 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The picture shakes, once. Birds fly up from the hills. Down in the plain nobody lifts his head.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "fight"
+          ],
+          "where": "In knots all over the plain",
+          "facts": [
+            "livy-earthquake-unfelt"
+          ]
+        },
+        {
+          "id": "angreifer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "fight"
+          ],
+          "where": "Between them",
+          "facts": [
+            "livy-earthquake-unfelt"
+          ]
+        },
+        {
+          "id": "karte",
+          "element": "sign.source",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the lower edge",
+          "facts": [
+            "livy-earthquake-unfelt"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "fact",
+        "facts": [
+          "livy-earthquake-unfelt"
+        ]
+      },
+      "effects": [
+        "Weather: thick mist in the plain, thinner on the hills (livy-mist-thicker-on-plain)",
+        "The camera itself shakes for half a second, the only time in the episode",
+        "Cannot be drawn yet: birds"
+      ],
+      "words": [
+        "Card with source: 'Ein Erdbeben, und niemand bemerkt es.' Livius 22.5"
+      ],
+      "sound": "A deep rumble under the noise of the fight",
+      "sources": [
+        {
+          "element": "legionen: In knots all over the plain",
+          "tag": "fact",
+          "facts": [
+            "livy-earthquake-unfelt"
+          ]
+        },
+        {
+          "element": "angreifer: Between them",
+          "tag": "fact",
+          "facts": [
+            "livy-earthquake-unfelt"
+          ]
+        },
+        {
+          "element": "karte: At the lower edge",
+          "tag": "fact",
+          "facts": [
+            "livy-earthquake-unfelt"
+          ]
+        },
+        {
+          "element": "The place of the battle",
+          "tag": "assumed",
+          "why": "Several places on the north shore fit the texts (goldsworthy-trasimene-site-unknown); ours is the plain near Tuoro and Passignano, chosen by us"
+        },
+        {
+          "element": "The shaking picture",
+          "tag": "invented",
+          "why": "The quake is told for many towns of Italy; how it was at the lake, nobody says"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "kampf-konsul",
+      "made_from": "ee53c08fcb7a",
+      "stage": "trasimene",
+      "camera": {
+        "start": "Scene 4. The plain at the lake, 10 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "One knot is larger than the others: Flaminius' banner stands in it. Red men hurry to him, the banner moves to where the line is thin, and round it the fight is thickest.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "flaminius",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "flaminius",
+          "do": [
+            "move"
+          ],
+          "where": "In the middle of the plain",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "id": "wache",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "fight"
+          ],
+          "where": "Round him",
+          "facts": [
+            "livy-ducarius-kills-flaminius"
+          ]
+        },
+        {
+          "id": "leichte",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "fight"
+          ],
+          "where": "From the north",
+          "facts": [
+            "livy-ducarius-kills-flaminius"
+          ]
+        },
+        {
+          "id": "kelten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "fight"
+          ],
+          "where": "From the west and south",
+          "facts": [
+            "livy-ducarius-kills-flaminius"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "fight"
+          ],
+          "where": "From the shore",
+          "facts": [
+            "livy-ducarius-kills-flaminius"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "fact",
+        "facts": [
+          "flaminius-enters-at-dawn"
+        ]
+      },
+      "effects": [
+        "Weather: thick mist in the plain, thinner on the hills (livy-mist-thicker-on-plain)",
+        "Three hours pass: the light climbs a little, the mist stays"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "flaminius: In the middle of the plain",
+          "tag": "fact",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "element": "wache: Round him",
+          "tag": "fact",
+          "facts": [
+            "livy-ducarius-kills-flaminius"
+          ]
+        },
+        {
+          "element": "leichte: From the north",
+          "tag": "fact",
+          "facts": [
+            "livy-ducarius-kills-flaminius"
+          ]
+        },
+        {
+          "element": "kelten: From the west and south",
+          "tag": "fact",
+          "facts": [
+            "livy-ducarius-kills-flaminius"
+          ]
+        },
+        {
+          "element": "reiter: From the shore",
+          "tag": "fact",
+          "facts": [
+            "livy-ducarius-kills-flaminius"
+          ]
+        },
+        {
+          "element": "The place of the battle",
+          "tag": "assumed",
+          "why": "Several places on the north shore fit the texts (goldsworthy-trasimene-site-unknown); ours is the plain near Tuoro and Passignano, chosen by us"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "The sources give the order of the troops; one small man stands for many"
+        },
+        {
+          "element": "In despair or without fear: Polybius and Livy differ",
+          "tag": "fact",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "kampf-ducarius",
+      "made_from": "0a8b3832a09f",
+      "stage": "trasimene",
+      "camera": {
+        "start": "Scene 4. The plain at the lake, 10 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "A blue horseman stands still and looks. Then he rides, straight through his own men, towards the consul's banner. The man beside the consul falls. The banner falls.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "ducarius",
+          "element": "counter.horse",
+          "side": "gauls",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "From the west towards Flaminius",
+          "facts": [
+            "livy-ducarius-kills-flaminius"
+          ]
+        },
+        {
+          "id": "kelten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "fight"
+          ],
+          "where": "Round the consul",
+          "facts": [
+            "livy-ducarius-kills-flaminius"
+          ]
+        },
+        {
+          "id": "flaminius",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "flaminius",
+          "do": [
+            "fade"
+          ],
+          "where": "In the middle of the plain",
+          "facts": [
+            "livy-ducarius-kills-flaminius"
+          ]
+        },
+        {
+          "id": "wache",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "fight",
+            "die"
+          ],
+          "where": "Round him",
+          "facts": [
+            "livy-ducarius-kills-flaminius"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "fact",
+        "facts": [
+          "flaminius-enters-at-dawn"
+        ]
+      },
+      "effects": [
+        "Weather: thick mist in the plain, thinner on the hills (livy-mist-thicker-on-plain)",
+        "One second of silence after the banner has fallen",
+        "Cannot be drawn yet: one rider who can be told from the others",
+        "Cannot be drawn yet: a banner that falls"
+      ],
+      "words": [
+        "Label: 'Ducarius'"
+      ],
+      "sound": "A single horse; then nothing",
+      "sources": [
+        {
+          "element": "ducarius: From the west towards Flaminius",
+          "tag": "fact",
+          "facts": [
+            "livy-ducarius-kills-flaminius"
+          ]
+        },
+        {
+          "element": "kelten: Round the consul",
+          "tag": "fact",
+          "facts": [
+            "livy-ducarius-kills-flaminius"
+          ]
+        },
+        {
+          "element": "flaminius: In the middle of the plain",
+          "tag": "fact",
+          "facts": [
+            "livy-ducarius-kills-flaminius"
+          ]
+        },
+        {
+          "element": "wache: Round him",
+          "tag": "fact",
+          "facts": [
+            "livy-ducarius-kills-flaminius"
+          ]
+        },
+        {
+          "element": "The place of the battle",
+          "tag": "assumed",
+          "why": "Several places on the north shore fit the texts (goldsworthy-trasimene-site-unknown); ours is the plain near Tuoro and Passignano, chosen by us"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "kampf-flucht",
+      "made_from": "50b541a650e9",
+      "stage": "trasimene",
+      "camera": {
+        "start": "Scene 4. The plain at the lake, 10 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The knots dissolve. Red men run to the only side that is open, and that is the lake. They go in, further and further, until only heads can be seen. Horsemen follow them into the shallow water. Hands go up. The camera does not come closer.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "fliehende",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "rout"
+          ],
+          "where": "Into the shallow water at the shore",
+          "facts": [
+            "trasimene-lake-drownings"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "At the shore and in the shallow water",
+          "facts": [
+            "trasimene-lake-drownings"
+          ]
+        },
+        {
+          "id": "kelten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [],
+          "where": "In the plain",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At the end of the plain",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "fact",
+        "facts": [
+          "flaminius-enters-at-dawn"
+        ]
+      },
+      "effects": [
+        "Weather: thick mist in the plain, thinner on the hills (livy-mist-thicker-on-plain)",
+        "Men stand in the water here because both sources say so",
+        "Cannot be drawn yet: men who wade up to the neck",
+        "Cannot be drawn yet: men who swim and go under"
+      ],
+      "words": [
+        "Name: 'Trasimenischer See'"
+      ],
+      "sound": "Water; the voices grow fewer",
+      "sources": [
+        {
+          "element": "fliehende: Into the shallow water at the shore",
+          "tag": "fact",
+          "facts": [
+            "trasimene-lake-drownings"
+          ]
+        },
+        {
+          "element": "reiter: At the shore and in the shallow water",
+          "tag": "fact",
+          "facts": [
+            "trasimene-lake-drownings"
+          ]
+        },
+        {
+          "element": "kelten: In the plain",
+          "tag": "fact",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "element": "hannibal: At the end of the plain",
+          "tag": "fact",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "element": "The place of the battle",
+          "tag": "assumed",
+          "why": "Several places on the north shore fit the texts (goldsworthy-trasimene-site-unknown); ours is the plain near Tuoro and Passignano, chosen by us"
+        },
+        {
+          "element": "The shoreline",
+          "tag": "assumed",
+          "why": "Today's lake; in 217 BC the water may have stood elsewhere"
+        },
+        {
+          "element": "Some try to swim in their armour",
+          "tag": "fact",
+          "facts": [
+            "trasimene-lake-drownings"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sonne-sicht",
+      "made_from": "3b0cf799a143",
+      "stage": "trasimene",
+      "camera": {
+        "start": "Scene 4. The plain at the lake, 10 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The sun comes through. The white over the plain gets holes, and it is the picture of the beginning, from the other side: green and blue men everywhere, standing. On the hill in the east, small, the red men.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "sechstausend",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "On their hill",
+          "facts": [
+            "livy-six-thousand-surrender"
+          ]
+        },
+        {
+          "id": "karthager",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "All over the plain, out of the mist",
+          "facts": [
+            "polybius-six-thousand-surrender"
+          ]
+        },
+        {
+          "id": "kelten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [],
+          "where": "Between them",
+          "facts": [
+            "polybius-six-thousand-surrender"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [],
+          "where": "At the shore",
+          "facts": [
+            "polybius-six-thousand-surrender"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "morning",
+        "sure": "fact",
+        "facts": [
+          "livy-six-thousand-surrender"
+        ]
+      },
+      "effects": [
+        "Weather: the mist lifts (livy-six-thousand-surrender)",
+        "The answer to the opening",
+        "Cannot be drawn yet: dead men on the ground"
+      ],
+      "words": [],
+      "sound": "Nothing at all, for three seconds",
+      "sources": [
+        {
+          "element": "sechstausend: On their hill",
+          "tag": "fact",
+          "facts": [
+            "livy-six-thousand-surrender"
+          ]
+        },
+        {
+          "element": "karthager: All over the plain, out of the mist",
+          "tag": "fact",
+          "facts": [
+            "polybius-six-thousand-surrender"
+          ]
+        },
+        {
+          "element": "kelten: Between them",
+          "tag": "fact",
+          "facts": [
+            "polybius-six-thousand-surrender"
+          ]
+        },
+        {
+          "element": "reiter: At the shore",
+          "tag": "fact",
+          "facts": [
+            "polybius-six-thousand-surrender"
+          ]
+        },
+        {
+          "element": "The place of the battle",
+          "tag": "assumed",
+          "why": "Several places on the north shore fit the texts (goldsworthy-trasimene-site-unknown); ours is the plain near Tuoro and Passignano, chosen by us"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "The sources give the order of the troops; one small man stands for many"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sonne-maharbal",
+      "made_from": "a430ab2b0276",
+      "stage": "trasimene",
+      "camera": {
+        "start": "Scene 4. The plain at the lake, 10 km wide",
+        "end": "Opens once to the lake, 15 km wide, as in scene 3, and stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The red men hurry away over the hills. Horsemen overtake them, left and right, until there is a ring. In it the men put down their shields.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "sechstausend",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Away over the hills",
+          "facts": [
+            "polybius-six-thousand-surrender"
+          ]
+        },
+        {
+          "id": "maharbal",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Round them",
+          "facts": [
+            "polybius-six-thousand-surrender"
+          ]
+        },
+        {
+          "id": "karthager",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "In the plain",
+          "facts": [
+            "polybius-six-thousand-surrender"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "In the plain",
+          "facts": [
+            "polybius-six-thousand-surrender"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: men who put down their weapons"
+      ],
+      "words": [
+        "Label: 'Maharbal'"
+      ],
+      "sources": [
+        {
+          "element": "sechstausend: Away over the hills",
+          "tag": "fact",
+          "facts": [
+            "polybius-six-thousand-surrender"
+          ]
+        },
+        {
+          "element": "maharbal: Round them",
+          "tag": "fact",
+          "facts": [
+            "polybius-six-thousand-surrender"
+          ]
+        },
+        {
+          "element": "karthager: In the plain",
+          "tag": "fact",
+          "facts": [
+            "polybius-six-thousand-surrender"
+          ]
+        },
+        {
+          "element": "hannibal: In the plain",
+          "tag": "fact",
+          "facts": [
+            "polybius-six-thousand-surrender"
+          ]
+        },
+        {
+          "element": "The place of the battle",
+          "tag": "assumed",
+          "why": "Several places on the north shore fit the texts (goldsworthy-trasimene-site-unknown); ours is the plain near Tuoro and Passignano, chosen by us"
+        },
+        {
+          "element": "Where they were caught",
+          "tag": "assumed",
+          "why": "An Etruscan village, says Polybius; ours lies close by"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sonne-ketten",
+      "made_from": "b5ab543ac868",
+      "stage": "trasimene",
+      "camera": {
+        "start": "Scene 4. The plain at the lake, 10 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The prisoners stand before Hannibal in rows. He speaks. Then men bring chains, and one sees that there are enough of them: they lie in the baggage of the Romans.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "gefangene",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "Before Hannibal",
+          "facts": [
+            "livy-six-thousand-surrender"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Before them",
+          "facts": [
+            "polybius-six-thousand-surrender"
+          ]
+        },
+        {
+          "id": "wachen",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "Round them",
+          "facts": [
+            "polybius-six-thousand-surrender"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Hannibal",
+          "facts": [
+            "polybius-six-thousand-surrender"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The chains of rauch-ketten come back",
+        "Cannot be drawn yet: men in chains"
+      ],
+      "words": [
+        "Speech bubble: 'Maharbal durfte euch nichts versprechen.' Hannibal, nach Polybios 3.85"
+      ],
+      "sound": "Iron, as in rauch-ketten",
+      "sources": [
+        {
+          "element": "gefangene: Before Hannibal",
+          "tag": "fact",
+          "facts": [
+            "livy-six-thousand-surrender"
+          ]
+        },
+        {
+          "element": "hannibal: Before them",
+          "tag": "fact",
+          "facts": [
+            "polybius-six-thousand-surrender"
+          ]
+        },
+        {
+          "element": "wachen: Round them",
+          "tag": "fact",
+          "facts": [
+            "polybius-six-thousand-surrender"
+          ]
+        },
+        {
+          "element": "worte: Beside Hannibal",
+          "tag": "fact",
+          "facts": [
+            "polybius-six-thousand-surrender"
+          ]
+        },
+        {
+          "element": "The place of the battle",
+          "tag": "assumed",
+          "why": "Several places on the north shore fit the texts (goldsworthy-trasimene-site-unknown); ours is the plain near Tuoro and Passignano, chosen by us"
+        },
+        {
+          "element": "The chains from the Roman baggage",
+          "tag": "invented",
+          "why": "That it was these very chains is ours; the script only says that there had been some"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "folge-zahl",
+      "made_from": "f1ff712d6847",
+      "stage": "trasimene",
+      "camera": {
+        "start": "Scene 4. The plain at the lake, 10 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Evening light over the plain. The number stands low over the ground, and nothing moves.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "karthager",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "In the plain",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Among them",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the plain",
+          "facts": [
+            "livy-trasimene-losses"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "The number stays four seconds without a voice",
+        "Cannot be drawn yet: dead men on the ground"
+      ],
+      "words": [
+        "Word on the map: 'Etwa 15.000 Tote'"
+      ],
+      "sources": [
+        {
+          "element": "karthager: In the plain",
+          "tag": "fact",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "element": "hannibal: Among them",
+          "tag": "fact",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "element": "wort: Over the plain",
+          "tag": "fact",
+          "facts": [
+            "livy-trasimene-losses"
+          ]
+        },
+        {
+          "element": "The place of the battle",
+          "tag": "assumed",
+          "why": "Several places on the north shore fit the texts (goldsworthy-trasimene-site-unknown); ours is the plain near Tuoro and Passignano, chosen by us"
+        },
+        {
+          "element": "Hannibal lost 1,500 or 2,500",
+          "tag": "fact",
+          "facts": [
+            "trasimene-hannibal-losses"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "folge-verbuendete",
+      "made_from": "fd68a14bc903",
+      "stage": "trasimene",
+      "camera": {
+        "start": "Scene 4. The plain at the lake, 10 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Two groups before Hannibal. The Romans stay. The others are waved on, and they walk out through the gap by which they came in, each to his own town.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "Under guard",
+          "facts": [
+            "italian-captives-freed"
+          ]
+        },
+        {
+          "id": "verbuendete",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Out through the gap",
+          "facts": [
+            "italian-captives-freed"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Before them",
+          "facts": [
+            "italian-captives-freed"
+          ]
+        },
+        {
+          "id": "wachen",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "At the Romans",
+          "facts": [
+            "italian-captives-freed"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Hannibal",
+          "facts": [
+            "italian-captives-freed"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "The same picture as Hamilcar's prisoners in episode 1: two groups, one is waved on. No word joins the two; no source does"
+      ],
+      "words": [
+        "Speech bubble: 'Ich kämpfe für Italien und gegen Rom!' Hannibal, nach Polybios 3.85"
+      ],
+      "sources": [
+        {
+          "element": "roemer: Under guard",
+          "tag": "fact",
+          "facts": [
+            "italian-captives-freed"
+          ]
+        },
+        {
+          "element": "verbuendete: Out through the gap",
+          "tag": "fact",
+          "facts": [
+            "italian-captives-freed"
+          ]
+        },
+        {
+          "element": "hannibal: Before them",
+          "tag": "fact",
+          "facts": [
+            "italian-captives-freed"
+          ]
+        },
+        {
+          "element": "wachen: At the Romans",
+          "tag": "fact",
+          "facts": [
+            "italian-captives-freed"
+          ]
+        },
+        {
+          "element": "worte: Beside Hannibal",
+          "tag": "fact",
+          "facts": [
+            "italian-captives-freed"
+          ]
+        },
+        {
+          "element": "The place of the battle",
+          "tag": "assumed",
+          "why": "Several places on the north shore fit the texts (goldsworthy-trasimene-site-unknown); ours is the plain near Tuoro and Passignano, chosen by us"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rom-geruecht",
+      "made_from": "ef82651e4eed",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 5. From Ariminum to Rome, 520 km wide, as in the second half of scene 2",
+        "end": "The same: the camera stands still",
+        "why": "A cut, because the story changes its place"
+      },
+      "happens": "Italy again. From the lake a thin way runs to Rome, faster than any army. When it arrives, lights gather in the middle of the city.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "nachricht",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From the lake to Rome",
+          "facts": [
+            "livy-women-at-the-gates"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At the lake",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Word at the way: 'Die Nachricht'"
+      ],
+      "sound": "Many voices, all questions",
+      "sources": [
+        {
+          "element": "nachricht: From the lake to Rome",
+          "tag": "fact",
+          "facts": [
+            "livy-women-at-the-gates"
+          ]
+        },
+        {
+          "element": "hannibal: At the lake",
+          "tag": "fact",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "element": "The way of the news",
+          "tag": "invented",
+          "why": "No source describes it"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rom-praetor",
+      "made_from": "15cd9edb82f2",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 5. From Ariminum to Rome, 520 km wide, as in the second half of scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Low sun over Rome. One voice, one sentence. The lights in the city go still.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Rome",
+          "facts": [
+            "praetor-great-battle"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At the lake",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "fact",
+        "facts": [
+          "praetor-great-battle"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "Four seconds of silence after the sentence"
+      ],
+      "words": [
+        "Speech bubble: 'Wir sind in einer großen Schlacht besiegt worden.' Der Prätor, nach Polybios 3.85"
+      ],
+      "sources": [
+        {
+          "element": "worte: Beside Rome",
+          "tag": "fact",
+          "facts": [
+            "praetor-great-battle"
+          ]
+        },
+        {
+          "element": "hannibal: At the lake",
+          "tag": "fact",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rom-servilius",
+      "made_from": "19e417a570a4",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 5. From Ariminum to Rome, 520 km wide, as in the second half of scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "From Ariminum a red group of horsemen is on its way to the lake. Green horsemen come towards it from three sides. Half of the red ones fall, the rest are led away. Servilius' men stand alone.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "move",
+            "die"
+          ],
+          "where": "On the way from Ariminum to the lake",
+          "facts": [
+            "centenius-cavalry-taken"
+          ]
+        },
+        {
+          "id": "maharbal",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Round them",
+          "facts": [
+            "centenius-cavalry-taken"
+          ]
+        },
+        {
+          "id": "servilius",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "Between Ariminum and the lake",
+          "facts": [
+            "centenius-cavalry-taken"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At the lake",
+          "facts": [
+            "centenius-cavalry-taken"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the red horsemen",
+          "facts": [
+            "centenius-cavalry-taken"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a banner for Servilius"
+      ],
+      "words": [
+        "Word on the map: '4.000 Reiter'",
+        "Label: 'Maharbal'"
+      ],
+      "sources": [
+        {
+          "element": "reiter: On the way from Ariminum to the lake",
+          "tag": "fact",
+          "facts": [
+            "centenius-cavalry-taken"
+          ]
+        },
+        {
+          "element": "maharbal: Round them",
+          "tag": "fact",
+          "facts": [
+            "centenius-cavalry-taken"
+          ]
+        },
+        {
+          "element": "servilius: Between Ariminum and the lake",
+          "tag": "fact",
+          "facts": [
+            "centenius-cavalry-taken"
+          ]
+        },
+        {
+          "element": "hannibal: At the lake",
+          "tag": "fact",
+          "facts": [
+            "centenius-cavalry-taken"
+          ]
+        },
+        {
+          "element": "wort: Beside the red horsemen",
+          "tag": "fact",
+          "facts": [
+            "centenius-cavalry-taken"
+          ]
+        },
+        {
+          "element": "Where it happened",
+          "tag": "assumed",
+          "why": "The sources differ; ours is a place between Ariminum and the lake"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rom-offen",
+      "made_from": "fabf194c31f0",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 5. From Ariminum to Rome, 520 km wide, as in the second half of scene 2",
+        "end": "Stands still; the last picture is held four seconds",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Hannibal's banner turns slowly: to Rome, to the sea, to the south. Every way is open. A question stands at the edge.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Near the lake",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "id": "servilius",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "Far off in the north-east",
+          "facts": [
+            "centenius-cavalry-taken"
+          ]
+        },
+        {
+          "id": "frage",
+          "element": "sign.question",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the lower edge",
+          "tag": "assumed",
+          "why": "A question, no claim"
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Question: 'Wohin geht er jetzt?'"
+      ],
+      "sound": "One long note, then nothing",
+      "sources": [
+        {
+          "element": "hannibal: Near the lake",
+          "tag": "fact",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "element": "servilius: Far off in the north-east",
+          "tag": "fact",
+          "facts": [
+            "centenius-cavalry-taken"
+          ]
+        },
+        {
+          "element": "frage: At the lower edge",
+          "tag": "assumed",
+          "why": "A question, no claim"
+        },
+        {
+          "element": "He asks his friends for counsel",
+          "tag": "fact",
+          "facts": [
+            "trasimene-hannibal-losses"
+          ]
+        }
+      ],
+      "changed_in": 1
+    }
+  ]
+}
