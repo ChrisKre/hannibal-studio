@@ -1,0 +1,261 @@
+{
+  "title": "Capuas Strafe: erste Fassung",
+  "language": "de",
+  "beats": [
+    {
+      "id": "tisch-gaeste",
+      "text": "Ungefähr siebenundzwanzig Männer sitzen in Capua an einem Tisch. Sie essen gut, und sie trinken viel Wein. Draußen hungert die Stadt.",
+      "see": "A long table, lamps, meat and fruit; the view goes backwards through a window into a street without a fire",
+      "facts": [
+        "livy-last-banquet-of-capua",
+        "livy-capua-starved"
+      ]
+    },
+    {
+      "id": "tisch-virrius",
+      "text": "Der Mann, der sie eingeladen hat, heißt Virrius. Damals hat er für Hannibal geredet, und die Stadt ist ihm gefolgt. Heute lädt er zu einem letzten Essen ein.",
+      "see": "The host lifts his cup and looks at each of them, one after the other",
+      "facts": [
+        "livy-last-banquet-of-capua",
+        "livy-virrius-hopes-to-rule-italy"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge siebzehn: Capuas Strafe.",
+      "see": "The title on the shut gate of Jupiter",
+      "facts": [
+        "capua-surrenders"
+      ]
+    },
+    {
+      "id": "traum-fest",
+      "text": "Du kennst noch ein anderes Festmahl in Capua, das von damals. Der Ehrengast war Hannibal. Capua wird die Hauptstadt von ganz Italien, hat er versprochen. Und im Vertrag stand: Kein karthagischer Feldherr hat einem Bürger von Capua etwas zu befehlen.",
+      "see": "The same hall, bright, full of flowers, the episode eleven feast; the lamps go out one by one until only the long table is left",
+      "facts": [
+        "livy-hannibal-promises-capua-italy",
+        "capua-treaty",
+        "livy-young-calavius-and-the-sword"
+      ]
+    },
+    {
+      "id": "hunger-ring",
+      "text": "Das ist lange her. Jetzt liegen ein doppelter Graben und ein doppelter Wall um die Stadt. Kaum jemand kommt noch durch. Der Hunger macht die Arbeit für die Römer. Die Sklaven und die einfachen Leute halten ihn nicht mehr aus.",
+      "see": "From above, two dark rings round a town; inside a queue before a closed granary",
+      "facts": [
+        "livy-capua-double-ring",
+        "livy-capua-starved"
+      ]
+    },
+    {
+      "id": "hunger-reiter",
+      "text": "Eine Zeit lang hatte die Stadt noch Hoffnung. Zu Pferd waren ihre Leute besser als die Römer. Bis einer im römischen Lager eine Idee hatte. Navius, der Riese mit dem Feldzeichen, soll es gewesen sein.",
+      "see": "Horsemen ride back in through the gate and are cheered; across the field the big man from the last episode scratches his head and looks at a horse",
+      "facts": [
+        "livy-foot-soldiers-on-horseback",
+        "livy-navius-carries-the-standard"
+      ]
+    },
+    {
+      "id": "hunger-speere",
+      "text": "Hinter jedem römischen Reiter saß auf einmal ein zweiter Mann, jung und schnell, mit sieben Speeren. Ein Zeichen, die jungen Männer springen ab, und die Speere fliegen, einer nach dem anderen. Capuas Reiter fliehen bis ans Tor.",
+      "see": "Two on one horse, a wobble, laughter in training; then the field, the jump, a hedge of men where there were only horses",
+      "facts": [
+        "livy-foot-soldiers-on-horseback"
+      ]
+    },
+    {
+      "id": "hunger-loesius",
+      "text": "In der Stadt wollen die Vornehmen jetzt nicht mehr regieren. Das höchste Amt bekommt Loesius, ein Mann aus einer kleinen Familie. Als er ein Kind war, heißt es, hat ein Seher zu seiner Mutter gesagt: Dein Sohn bekommt einmal das höchste Amt in Capua. Oje, soll sie gesagt haben. Dann ist Capua am Ende.",
+      "see": "An empty chair of office, one after another steps back from it; a small man sits down; an old memory: a woman at a well laughs",
+      "facts": [
+        "livy-last-magistrate-of-capua"
+      ]
+    },
+    {
+      "id": "brief-numider",
+      "text": "Und der wütende Brief an Hannibal? Numider sollen ihn aus der Stadt bringen. Zum Schein laufen sie zu den Römern über. Bei der ersten Gelegenheit wollen sie weiter.",
+      "see": "The letter from the end of the last episode goes from hand to hand; men with raised hands before a Roman fire",
+      "facts": [
+        "livy-garrison-accuses-hannibal",
+        "livy-letter-carriers-lose-their-hands"
+      ]
+    },
+    {
+      "id": "brief-frau",
+      "text": "Dann kommt eine Frau aus Capua ins Lager. Sie kennt einen von ihnen gut, denn er hat sie für ihre Liebe bezahlt. Sie verrät ihn, und den Brief auch. Am Ende finden die Römer mehr als siebzig falsche Überläufer. Sie schicken sie zurück in die Stadt. Ohne Hände.",
+      "see": "A woman points; the letter lies open on a Roman table; then only the gate of Capua, and the faces of those who open it",
+      "facts": [
+        "livy-letter-carriers-lose-their-hands"
+      ]
+    },
+    {
+      "id": "rat-volk",
+      "text": "Das bricht den Leuten den Mut. Sie laufen vor dem Rathaus zusammen. Seit langem kommen die Mächtigen nicht mehr zu den Sitzungen. Kommt heraus, rufen sie, oder wir holen euch aus euren Häusern!",
+      "see": "Fists on a rich man's door; one after another the doors open",
+      "facts": [
+        "livy-last-banquet-of-capua"
+      ]
+    },
+    {
+      "id": "rat-virrius",
+      "text": "Sie kommen. Fast alle wollen Boten zu den Römern schicken. Dann ist Virrius an der Reihe. Habt ihr vergessen, was wir getan haben? Wir haben die römischen Soldaten in unserer Stadt umgebracht. Wir haben Hannibal gegen Rom geschickt. Er stand vor ihren Mauern, und sie sind trotzdem hier geblieben. So sehr hassen sie uns!",
+      "see": "A full hall that falls silent; behind Virrius, as if on the wall, the shadow of a rider before Rome",
+      "facts": [
+        "livy-last-banquet-of-capua"
+      ]
+    },
+    {
+      "id": "rat-du",
+      "text": "Du sitzt in diesem Rat. Rom hat besiegten Feinden schon oft verziehen. Glaubst du daran und lässt die Tore öffnen? Oder glaubst du Virrius? Was tust du?",
+      "see": "From your seat: on the left the men who nod, on the right Virrius; everyone looks at you",
+      "facts": [
+        "livy-last-banquet-of-capua"
+      ]
+    },
+    {
+      "id": "rat-antwort",
+      "text": "Die meisten hoffen auf Rom. Sie schicken die Boten. Ungefähr siebenundzwanzig gehen mit Virrius nach Hause.",
+      "see": "Two doors; many go through the one, few through the other",
+      "facts": [
+        "livy-last-banquet-of-capua"
+      ]
+    },
+    {
+      "id": "abschied-tisch",
+      "text": "Damit sind wir wieder an dem Tisch. Nach dem Essen nehmen sie Gift. Sie geben einander die Hand, umarmen sich und weinen, um sich selbst und um ihre Stadt. Als die Tore aufgehen, lebt keiner von ihnen mehr.",
+      "see": "The lamps, the cups, seen only from outside through the window; hands that let go; then the window is dark",
+      "facts": [
+        "livy-last-banquet-of-capua"
+      ]
+    },
+    {
+      "id": "tor-auf",
+      "text": "Am nächsten Tag öffnet sich das Tor des Jupiter. Eine Legion marschiert ein. Die Römer sammeln alle Waffen ein und stellen Wachen an jedes Tor. Keiner kommt mehr heraus.",
+      "see": "Morning, the gate swings; not one shout, only boots; a heap of swords grows",
+      "facts": [
+        "capua-surrenders",
+        "livy-last-banquet-of-capua"
+      ]
+    },
+    {
+      "id": "tor-gold",
+      "text": "Die Senatoren müssen ins römische Lager. Dort legt man sie in Ketten. Sie sollen angeben, wie viel Gold und Silber sie haben. Es sind mehr als zweitausend Pfund Gold und einunddreißigtausend Pfund Silber. Dann bringt man dreiundfünfzig von ihnen in zwei andere Städte, nach Teanum und nach Cales.",
+      "see": "A scale; cups, rings, a child's silver rattle; a clerk writes without looking up",
+      "facts": [
+        "livy-gold-and-silver-of-capua"
+      ]
+    },
+    {
+      "id": "fulvius-streit",
+      "text": "Die beiden römischen Feldherren streiten sich, was mit ihnen geschehen soll. Appius möchte ihnen eher verzeihen. Der Senat in Rom soll entscheiden, sagt er. Fulvius ist härter. Sie gehen auseinander, und Appius ist sicher: Fulvius wartet, bis der Brief aus Rom da ist.",
+      "see": "Two men in one tent, one sits, one stands; one goes to bed, in the other tent the lamp stays lit",
+      "facts": [
+        "livy-fulvius-keeps-the-letter-closed"
+      ]
+    },
+    {
+      "id": "fulvius-nacht",
+      "text": "Fulvius wartet nicht. In der Nacht reitet er mit zweitausend Reitern los. Im Morgengrauen ist er in Teanum. Er lässt die Gefangenen auf den Marktplatz bringen. Alle werden hingerichtet. Sofort reitet er weiter nach Cales.",
+      "see": "Hoofs under a moon; a market square at first light, shutters close; we see only the faces at the windows, then the riders leave again",
+      "facts": [
+        "livy-fulvius-keeps-the-letter-closed",
+        "livy-gold-and-silver-of-capua"
+      ]
+    },
+    {
+      "id": "fulvius-brief",
+      "text": "Die anderen werden schon an die Pfähle gebunden, da kommt ein Reiter aus Rom, so schnell er kann. Er hat einen Brief. Ein Flüstern geht durch die Menge: Der Senat will selbst entscheiden! Fulvius nimmt den Brief. Und legt ihn sich ungeöffnet in den Schoß.",
+      "see": "A horse white with foam; the letter; the seal, very close, and a thumb that does not break it",
+      "facts": [
+        "livy-fulvius-keeps-the-letter-closed"
+      ]
+    },
+    {
+      "id": "fulvius-spaet",
+      "text": "Macht weiter, befiehlt er. Erst als alle tot sind, wird der Brief gelesen. Jetzt hält er niemanden mehr auf.",
+      "see": "The letter is opened; the wind takes the seal; behind it, out of focus, the empty square",
+      "facts": [
+        "livy-fulvius-keeps-the-letter-closed"
+      ]
+    },
+    {
+      "id": "fulvius-andere",
+      "text": "Manche erzählen, er hat ihn doch vorher gelesen. Im Brief stand: Wenn du es für richtig hältst, überlass es dem Senat. Tja. Fulvius hielt es nicht für richtig.",
+      "see": "The same moment again; this time the seal breaks, he reads, folds the letter carefully and nods to the herald",
+      "facts": [
+        "livy-taurea-executed-in-another-version",
+        "livy-fulvius-keeps-the-letter-closed"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "stadt-abreissen",
+      "text": "Was wird aus der Stadt selbst? Reißt sie ab!, fordern manche. Aber der Boden hier ist der beste in ganz Italien. Irgendjemand muss ihn bestellen. Deshalb bleibt Capua stehen.",
+      "see": "Men with a plan of the city, one crosses out houses; another lets black earth run through his fingers",
+      "facts": [
+        "livy-capua-city-without-a-state"
+      ]
+    },
+    {
+      "id": "stadt-leer",
+      "text": "Nur eine richtige Stadt ist es nicht mehr. Kein Rat. Keine Versammlung. Keine Beamten. Jedes Jahr kommt ein Mann aus Rom und spricht Recht. Ein karthagischer Feldherr hat hier nichts zu befehlen. Das hat Hannibal versprochen, und das stimmt jetzt sogar.",
+      "see": "The council hall, benches carried out, sheep in the doorway; one Roman on a folding chair",
+      "facts": [
+        "livy-capua-city-without-a-state",
+        "capua-treaty"
+      ]
+    },
+    {
+      "id": "stadt-menschen",
+      "text": "Viele Bürger von Capua werden als Sklaven verkauft. Andere müssen fort, auf die andere Seite des Tibers. Zurück dürfen sie nicht.",
+      "see": "A long column with bundles; an old man looks back until someone takes his arm",
+      "facts": [
+        "livy-capua-leaders-punished",
+        "livy-campanians-moved-away"
+      ]
+    },
+    {
+      "id": "frauen-zwei",
+      "text": "Hat denn keiner in Capua zu Rom gehalten? Doch, sagen die Römer, zwei. Zwei Frauen.",
+      "see": "A list, name after name crossed out; at the bottom two are left",
+      "facts": [
+        "livy-two-women-loyal-in-capua"
+      ]
+    },
+    {
+      "id": "frauen-namen",
+      "text": "Vestia Oppia hat jeden Tag geopfert, damit Rom gewinnt. Pacula Cluvia hat früher ihren Körper verkauft. Sie hat den Gefangenen heimlich zu essen gegeben. Beide bekommen ihre Freiheit zurück und alles, was ihnen gehört.",
+      "see": "A little smoke in a backyard; a hand pushes bread through a grating; two women stand in the empty street with a key",
+      "facts": [
+        "livy-two-women-loyal-in-capua"
+      ]
+    },
+    {
+      "id": "antwort-alle",
+      "text": "So ergeht es einer Stadt, die Rom verlässt. Rom kann sie bestrafen. Und Hannibal kann ihr nicht helfen.",
+      "see": "The map: Capua's light goes from green to grey; in the towns of the south lights flicker, and some look towards Rome",
+      "facts": [
+        "livy-capua-city-without-a-state"
+      ]
+    },
+    {
+      "id": "spanien-wahl",
+      "text": "Capua hat Rom sich zurückgeholt. Aber in Spanien sieht es schlimm aus. Beide römischen Feldherren dort sind tot, die Brüder Scipio. Ein neuer soll hin, und das Volk kommt zusammen, um ihn zu wählen. Wer meldet sich?",
+      "see": "A wide field full of people, a platform, nobody on it",
+      "facts": [
+        "livy-nobody-dares-take-spain",
+        "scipio-brothers-killed",
+        "livy-capua-city-without-a-state"
+      ]
+    },
+    {
+      "id": "spanien-keiner",
+      "text": "Keiner. Die Leute schauen die mächtigen Männer an. Und die mächtigen Männer schauen einander an.",
+      "see": "Faces, one by one, each turns to the next; the last one looks at the ground; the platform stays empty",
+      "facts": [
+        "livy-nobody-dares-take-spain"
+      ]
+    }
+  ]
+}

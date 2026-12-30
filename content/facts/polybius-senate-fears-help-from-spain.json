@@ -1,0 +1,20 @@
+{
+  "claim": "Polybius says that after Gnaeus Scipio's victory at sea the senate thought it essential to press on with the war in Spain; its great anxiety was that the Carthaginians might gain the upper hand there, get abundant supplies and recruits, and support the invasion of Italy by sending troops and money to Hannibal",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-97",
+      "words": "advantageous or rather essential not to relax their hold on Iberia"
+    },
+    {
+      "source": "polybius-shuckburgh-3-97",
+      "words": "assist the invasion of Italy, by sending troops and money to Hannibal"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "The senate fears what Spain could send to Hannibal",
+  "status": "compared",
+  "compared": {
+    "hash": "72e3b987443c048ef1301e0584d9e3ac48a0952ecc15f6248d7700a9daa5e271"
+  }
+}

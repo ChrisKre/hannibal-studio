@@ -1,0 +1,388 @@
+{
+  "episode": "hannibal-ante-portas",
+  "version": 1,
+  "date": "2026-12-30",
+  "language": "de",
+  "covers": "Die ganze Folge 16 in zehn Szenen. Entstanden zusammen mit dem ersten Skriptentwurf (hannibal-ante-portas-a), weil der Owner am 29. Dezember gebeten hat, die Folgen der Reihe nach zu schreiben und sie danach gemeinsam zu verfeinern.",
+  "archetype": "fog",
+  "why": "Keiner weiß, was der andere weiß. Rom glaubt, sein Heer vor Capua ist tot. Hannibal glaubt, es ist unterwegs. Beide irren sich, und davon lebt der ganze Marsch.",
+  "stakes": "Capua, die größte Stadt, die zu Hannibal übergelaufen ist, und für ein paar Tage auch Rom.",
+  "viewer_knows": [
+    {
+      "what": "Hannibal will gar nicht zuerst Rom. Er will, dass die Römer von Capua weggehen.",
+      "facts": [
+        "polybius-rome-as-a-lever-for-capua"
+      ]
+    },
+    {
+      "what": "Ein Teil der Römer bleibt am Ring. Hannibal erfährt es erst am fünften Tag nach seinem Abzug.",
+      "facts": [
+        "livy-senate-debates-leaving-capua",
+        "polybius-hannibal-turns-on-his-pursuers"
+      ],
+      "until": "der-abzug"
+    },
+    {
+      "what": "NICHT sagen: dass der Brief aus Capua abgefangen wird und was mit der Stadt geschieht.",
+      "facts": [
+        "livy-letter-carriers-lose-their-hands"
+      ]
+    }
+  ],
+  "arcs": [
+    "rom-gibt-nicht-auf",
+    "der-mann-der-wartete"
+  ],
+  "blocks": [
+    {
+      "id": "der-reiter",
+      "place": "Vor der Mauer von Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ein Mann reitet gemütlich an der Mauer von Rom entlang",
+          "facts": [
+            "hannibal-near-rome"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Es ist Hannibal, so nah wie nie wieder",
+          "facts": [
+            "hoyos-march-on-rome-too-late"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "maharbal-know-how-to-conquer"
+        ],
+        "how": "Dass die Szene mit Maharbal wohl erfunden ist, sagt Folge 11. Hier wird nur an sie erinnert."
+      },
+      "hook": {
+        "what": "Warum kommt er erst jetzt?",
+        "facts": [
+          "maharbal-know-how-to-conquer"
+        ]
+      }
+    },
+    {
+      "id": "der-ring",
+      "place": "Vor Capua",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Capua steckt in einem römischen Ring",
+          "facts": [
+            "livy-capua-ringed-by-three-armies"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hannibal greift von außen an, die Stadt von innen",
+          "facts": [
+            "livy-capua-clashes-bronze"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Der Ring hält",
+          "facts": [
+            "livy-more-fright-than-fight-at-capua"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Bleiben kann er auch nicht, die Pferde haben kein Futter",
+          "facts": [
+            "polybius-no-fodder-before-capua"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "livy-bridge-of-dead-elephants",
+          "livy-more-fright-than-fight-at-capua"
+        ],
+        "how": "Der Kampf wird zweimal erzählt, einmal groß und einmal als Schreck in der Nacht."
+      },
+      "hook": {
+        "what": "Was tust du?",
+        "facts": [
+          "polybius-no-fodder-before-capua"
+        ]
+      }
+    },
+    {
+      "id": "der-plan",
+      "place": "In Hannibals Lager",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Er nimmt Rom als Hebel für Capua",
+          "facts": [
+            "polybius-rome-as-a-lever-for-capua"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Capua darf nicht glauben, dass er flieht",
+          "facts": [
+            "polybius-campfires-left-burning"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er schickt einen falschen Überläufer mit einem Brief",
+          "facts": [
+            "polybius-campfires-left-burning"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Die Feuer brennen, und keiner sitzt mehr daran",
+        "facts": [
+          "polybius-campfires-left-burning"
+        ]
+      }
+    },
+    {
+      "id": "der-senat",
+      "place": "In Rom",
+      "chain": [
+        {
+          "link": "meanwhile",
+          "what": "Livius lässt den Senat schon Bescheid wissen",
+          "facts": [
+            "livy-senate-debates-leaving-capua"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Einer will alle Heere zurückholen",
+          "facts": [
+            "livy-senate-debates-leaving-capua"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Fabius hat Hannibal durchschaut",
+          "facts": [
+            "livy-senate-debates-leaving-capua"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "livy-senate-debates-leaving-capua",
+          "polybius-capua-siege-goes-on"
+        ],
+        "how": "Polybius: keiner merkt etwas, und von einem Heer aus Capua weiß er nichts. Livius: Überläufer verraten den Plan, und Fulvius kommt. Beide werden mit Namen erzählt."
+      },
+      "hook": {
+        "what": "Wer ist zuerst in Rom?",
+        "facts": [
+          "livy-senate-debates-leaving-capua"
+        ]
+      }
+    },
+    {
+      "id": "das-rennen",
+      "place": "Am Volturnus und auf der Straße nach Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Fulvius marschiert mit fünfzehntausend Mann los",
+          "facts": [
+            "livy-senate-debates-leaving-capua"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hannibal hat die Boote verbrannt",
+          "facts": [
+            "livy-routes-to-rome-disagree"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er baut Flöße und wird unterwegs gefüttert",
+          "facts": [
+            "livy-routes-to-rome-disagree"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "livy-senate-debates-leaving-capua"
+        ],
+        "how": "Der Marsch des Fulvius steht nur bei Livius. In der Szene vor der Mauer sagt das Skript, dass bei Polybius kein Heer aus Capua kommt."
+      },
+      "hook": {
+        "what": "Ein Bote ist schneller als beide",
+        "facts": [
+          "livy-women-sweep-the-altars"
+        ]
+      }
+    },
+    {
+      "id": "die-angst",
+      "place": "In den Straßen von Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ein Bote bringt die Nachricht",
+          "facts": [
+            "livy-women-sweep-the-altars"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Frauen fegen mit ihren Haaren die Altäre",
+          "facts": [
+            "livy-women-sweep-the-altars"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Ist unser Heer vor Capua tot?",
+        "facts": [
+          "polybius-legions-by-chance-in-rome"
+        ]
+      }
+    },
+    {
+      "id": "das-tor",
+      "place": "An der Mauer und in der Stadt",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal reitet an der Mauer spazieren",
+          "facts": [
+            "hannibal-near-rome"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Römer schicken Reiter, auch übergelaufene Numider",
+          "facts": [
+            "livy-numidians-ride-through-rome"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die eigenen Leute halten sie für den Feind",
+          "facts": [
+            "livy-numidians-ride-through-rome"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Warum greift er nicht an?",
+        "facts": [
+          "polybius-legions-by-chance-in-rome"
+        ]
+      }
+    },
+    {
+      "id": "die-heere",
+      "place": "Vor der Mauer",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Bei Polybius stehen durch Zufall neue Soldaten bereit",
+          "facts": [
+            "polybius-legions-by-chance-in-rome"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Bei Livius trennt der Hagel zweimal die Heere",
+          "facts": [
+            "rome-hail-and-the-sold-field"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Rom schickt Soldaten nach Spanien und verkauft das Feld unter seinem Lager",
+          "facts": [
+            "livy-will-and-luck-before-rome",
+            "livy-banks-of-rome-for-sale"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er zieht ab, und ein Ruf wird zum Sprichwort",
+          "facts": [
+            "hoyos-the-cry-hannibal-at-the-gates"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Selbst jetzt hat Rom keine Angst um seine Felder",
+        "facts": [
+          "livy-banks-of-rome-for-sale"
+        ]
+      }
+    },
+    {
+      "id": "der-abzug",
+      "place": "Auf dem Weg zurück",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Er zieht ab, dem Heer aus Capua entgegen",
+          "facts": [
+            "polybius-why-hannibal-left-rome"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Es kommt keins, der Ring steht",
+          "facts": [
+            "polybius-hannibal-turns-on-his-pursuers"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er überfällt seine Verfolger",
+          "facts": [
+            "polybius-hannibal-turns-on-his-pursuers"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Und Capua?",
+        "facts": [
+          "polybius-hannibal-turns-on-his-pursuers"
+        ]
+      }
+    },
+    {
+      "id": "der-brief",
+      "place": "In Capua",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal kommt nicht zurück",
+          "facts": [
+            "polybius-regium-almost-taken"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Seine eigenen Offiziere schreiben ihm",
+          "facts": [
+            "livy-garrison-accuses-hannibal"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Cliffhanger: Was machen die Römer mit der Stadt, die sie verraten hat?",
+        "facts": [
+          "livy-garrison-accuses-hannibal"
+        ]
+      }
+    }
+  ]
+}

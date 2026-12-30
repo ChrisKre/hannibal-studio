@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says Gaius Livius, the Roman commander of Tarentum, knew that he was too drunk to do anything when the enemy's entrance was reported to him; he ran out of his house with his servants to the harbour gate, took one of the boats lying there and got safely to the citadel",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-8-32",
+      "words": "being fully aware that his drunkenness had incapacitated him"
+    },
+    {
+      "source": "polybius-shuckburgh-8-32",
+      "words": "having seized one of the boats lying at anchor there"
+    },
+    {
+      "source": "polybius-shuckburgh-8-29",
+      "words": "Gaius Livius, who had been with his friends in the Musaeum"
+    },
+    {
+      "source": "polybius-shuckburgh-8-27",
+      "words": "Gaius Livius the commander of the town"
+    }
+  ],
+  "hook": "The drunk commander gets away in a boat",
+  "status": "compared",
+  "compared": {
+    "hash": "5947afa8f97b38c204f65ae39c37b265ee479d5b0722b55f34249e3d55ab88e5"
+  }
+}

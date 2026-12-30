@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says the citadel of Tarentum commanded the harbour mouth and had the sea free, while the city was cut off from supplies by sea, so that the besiegers were nearer to want than the besieged; when the Tarentines asked how their ships, shut in the harbour, could ever get out, Hannibal answered that they would get out, for much that nature makes difficult is solved by planning, and a few days later the fleet lay at anchor before the harbour mouth",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-11",
+      "words": "propiusque inopiam erant obsidentes quam obsessi"
+    },
+    {
+      "source": "livy-latin-25-11",
+      "words": "multa quae inpedita natura sunt consilio expediuntur"
+    },
+    {
+      "source": "livy-latin-25-11",
+      "words": "ante os ipsum portus ancoras iacit"
+    }
+  ],
+  "hook": "The besiegers are nearer to want than the besieged",
+  "status": "compared",
+  "compared": {
+    "hash": "cd4b83cdf050491fa83aa54381969bd311ccd6781051c899515ad1be39811b50"
+  }
+}

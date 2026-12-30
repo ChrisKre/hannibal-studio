@@ -1,0 +1,30 @@
+{
+  "title": "The citadel of Tarentum holds out against Hannibal",
+  "facts": [
+    "polybius-livius-escapes-by-boat",
+    "polybius-romans-lured-over-the-trench",
+    "polybius-siege-engines-destroyed-by-night",
+    "livy-besiegers-nearer-to-hunger"
+  ],
+  "who": [
+    "hannibal",
+    "tarentines"
+  ],
+  "where": {
+    "place": "tarentum",
+    "sure": "stated",
+    "from": [
+      "livy-besiegers-nearer-to-hunger"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "213",
+      "to": "212",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "tarentum-taken-by-night"
+  ]
+}
