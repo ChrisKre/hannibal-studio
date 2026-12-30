@@ -26,7 +26,7 @@ Single-threaded, fixed order, no clock or randomness in any output. Two builds g
 
 ## The small map
 
-`data/map/STAGE.ground.br` (`src/map/ground-pack.ts`, 40 to 220 kB) says of every cell of a stage whether it is sea, lake, river or higher than 1,500 m, with the river lines and the stage's named places. `map build` writes it, and a test compares its `from` with the sha256 of `relief.bin` in `STAGE.build.json`. With it the check of [who stands where](../scenes/formats.md#scenes-contentscenesidjson) gives the same answer on GitHub, where no stage is built. It exists for `campaign`, `rhone` and `rhone-crossing`; the Alps stage gets one with its next build.
+`data/map/STAGE.ground.br` (`src/map/ground-pack.ts`, 40 to 220 kB) says of every cell of a stage whether it is sea, lake, river or higher than 1,500 m, with the river lines and the stage's named places. `map build` writes it, and a test compares its `from` with the sha256 of `relief.bin` in `STAGE.build.json`. With it the check of [who stands where](../scenes/formats.md#scenes-contentscenesidjson) gives the same answer on GitHub, where no stage is built. All four Hannibal stages have one.
 
 ## What is what
 
