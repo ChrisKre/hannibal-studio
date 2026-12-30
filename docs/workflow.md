@@ -91,7 +91,7 @@ Picking one of several offers is a choice: a music take, a title, a thumbnail, a
 | 3 | Series outline and plan | Showrunner; the nightly Propose run | `content/episodes/` (span, question, parts), `content/series/plan.json` | Code | Shown with the Story |
 | 4 | **Beat sheet** | Dramaturg ([skill](../.claude/skills/dramaturg/SKILL.md)) | `content/beatsheets/EPISODE.json` | Code: every link names facts | — |
 | 5 | Script | Screenwriter ([skill](../.claude/skills/screenwriter/SKILL.md)) | `content/scripts/` | `fact-checker` agent, into `content/reviews/`; the drama check ([draft](design/roles/drama-check.md)) | **1 Story**, with 4 |
-| 6 | Storyboard | Scene designer, asking the map designer | `content/briefs/` | Code: every element names its facts | **2 Storyboard** |
+| 6 | Storyboard | Scene designer, asking the map designer | `content/briefs/` | Code: every element names its facts, [every open idea is answered](features/storyboard-and-elements/README.md#the-first-step-the-open-ideas) | **2 Storyboard** |
 | 7 | Scene, voice, sound, music | Scene designer; Export | `content/scenes/`, `content/voice/`, `content/music/`, `content/takes/` | Code: ground, pace, loudness | — |
 | 8 | Draft film | Export | `renders/` (not in git) | A first-time viewer | **3 Film** |
 | 9 | Release check | The owner | `content/checks/`; the episode goes to `locked` | — | **4 Release** |

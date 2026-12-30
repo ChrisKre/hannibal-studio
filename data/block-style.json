@@ -113,7 +113,7 @@
       "inset": { "width": 200, "sea": 0.13, "land": 0.42, "high": 0.68, "frame": 3 },
       "race": { "colour": "#ffd98a", "width": 4, "tick": 13, "clear": 34, "beside": 20 }
     },
-    "style": "book",
+    "style": "ribbon",
     "fonts": {
       "Marcellus": { "file": "Marcellus.ttf", "weight": "400" },
       "Marcellus SC": { "file": "MarcellusSC.ttf", "weight": "400" },
@@ -183,6 +183,33 @@
           "panel": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#c4932f", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [32, 24, 32, 22], "title": "#9c2418", "text": "#26170d", "small": "#6b4a28"},
           "paper": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#c4932f", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [32, 24, 32, 22], "title": "#9c2418", "text": "#26170d", "small": "#6b4a28"},
           "bubble": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#c4932f", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [32, 24, 32, 22], "title": "#9c2418", "text": "#26170d", "small": "#6b4a28"},
+          "bare": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#c4932f", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [0, 0], "title": "#e9c25f", "text": "#e9c25f", "small": "#e9c25f"}
+        },
+        "painter": "book",
+        "material": {"grain": "skin", "base": "#ecdcb4", "cut": "rgba(90, 54, 20, 0.7)", "lit": "rgba(255, 250, 226, 0.8)", "age": "96, 56, 18", "rule": "#a63a22", "gold": "#c79a35", "accent": "#24406e", "letter": "#f7dc8a", "gilt": ["#f3d67c", "#b9862a", "#ecc862"], "roll": ["#8d6a34", "#fbedc6", "#9a7740"]},
+        "initial": true,
+        "room": {"large": [0, 0, 0, 0], "talk": [0, 0, 0, 0], "label": 0.74},
+        "plates": ["number", "question"],
+        "land": {"colour": "#e9c25f", "spacing": 0.08},
+        "number": 0.72,
+        "talk": {"gap": 46, "aside": 0.3},
+        "pointer": {"label": "line", "speech": "tail", "thought": "dots"},
+        "shade": {"colour": "8, 8, 13", "intro": 0.3, "number": 0.35, "question": 0.6},
+        "enter": {"how": "unroll", "seconds": 0.9}
+      },
+      "ribbon": {
+        "name": "Spruchband",
+        "what": "Words on a parchment ribbon that comes out of the speaker, as painters of medieval books showed speech; what is only thought is a veil of night",
+        "told": "ribbon",
+        "lettering": {
+          "title": {"font": "Almendra", "weight": 700, "size": 1.12, "spacing": 0.01},
+          "text": {"font": "Fondamento", "weight": 400, "size": 1.06, "spacing": 0},
+          "small": {"font": "Fondamento", "weight": 400, "size": 1.1, "spacing": 0}
+        },
+        "surfaces": {
+          "panel": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#c4932f", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [32, 24, 32, 22], "title": "#26170d", "text": "#26170d", "small": "#43290f"},
+          "paper": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#c4932f", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [32, 24, 32, 22], "title": "#26170d", "text": "#26170d", "small": "#43290f"},
+          "bubble": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#c4932f", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [32, 24, 32, 22], "title": "#26170d", "text": "#26170d", "small": "#43290f"},
           "bare": {"paint": "plain", "fill": "rgba(0, 0, 0, 0)", "edge": {"kind": "none", "colour": "#c4932f", "width": 2, "radius": 0}, "shadow": {"colour": "rgba(0, 0, 0, 0.95)", "blur": 15}, "pad": [0, 0], "title": "#e9c25f", "text": "#e9c25f", "small": "#e9c25f"}
         },
         "painter": "book",
