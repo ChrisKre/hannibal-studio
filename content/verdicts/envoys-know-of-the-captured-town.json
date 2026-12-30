@@ -1,0 +1,9 @@
+{
+  "fact": "envoys-know-of-the-captured-town",
+  "hash": "49b09a04d57c5ca29955db4c53bef65d9b8b06927e9d1c0d5259e4b184e5dc7c",
+  "verdict": "supported",
+  "reason": "Polybius 3.52 [5] gives every part of what they told Hannibal, including the reason for coming; [3] gives the olive branches as tokens of friendship and the treacherous conspiracy, and [8] says these same people attacked two days later, which carries the hook.",
+  "by": "fact-verifier",
+  "date": "2026-12-30",
+  "doubted": true
+}

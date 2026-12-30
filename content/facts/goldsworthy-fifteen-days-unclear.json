@@ -10,7 +10,9 @@
     }
   ],
   "status": "compared",
-  "disputed_by": [],
+  "disputed_by": [
+    "torr-fifteen-days-fit"
+  ],
   "hook": "A modern historian reckons the climb at three to four weeks, not fifteen days",
   "compared": {
     "hash": "7c8bb9dcec2ebd9e5278bca4e4bcfe89878c22603aab75ff5f678573b6f4137d"

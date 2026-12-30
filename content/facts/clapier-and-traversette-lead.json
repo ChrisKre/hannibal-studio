@@ -1,0 +1,20 @@
+{
+  "claim": "Bainbridge and Cracolici, who wrote a history of the argument, say that some recent accounts name no pass at all, while others have largely settled on the Col de Clapier-Savine Coche in the Mont Cenis group, challenged only by the Col de la Traversette near Monte Viso",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "bainbridge-cracolici-tall-talks-2026-p173",
+      "words": "some writers have avoided specifying any particular pass for the crossing altogether, while others have largely converged on a communis opinio"
+    },
+    {
+      "source": "bainbridge-cracolici-tall-talks-2026-p173",
+      "words": "with the Col de Clapier-Savine Coche in the Mont Cenis group emerging as the preferred choice, challenged only by the Col de la Traversette in the Mont Viso area"
+    }
+  ],
+  "hook": "Two passes lead the search today",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "2bf20851fc1e4ebcf9ab2a5bd4c93a7f9c008f2a3a4d5e5755d0d0e059fffdba"
+  }
+}

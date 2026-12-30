@@ -1,0 +1,20 @@
+{
+  "claim": "Hannibal distrusted the envoys and hesitated for a long time, but reckoned that accepting might make them more cautious and peaceful, while refusing would make them open enemies; so he agreed and pretended to accept their friendship",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-52",
+      "words": "he for long hesitated, distrusting their word"
+    },
+    {
+      "source": "polybius-paton-3-52",
+      "words": "if he accepted their offers, he might perhaps make them more chary of attacking him and more pacific, but that if he refused, they would certainly be his declared enemies, he finally agreed to their proposals, and feigned to accept their friendship"
+    }
+  ],
+  "hook": "Both sides pretend",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "2e352de5a7b51b5095ec715a41144a53933d3fb961913317cddc3ca72c6fae77"
+  }
+}

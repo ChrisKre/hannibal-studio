@@ -1,0 +1,8 @@
+{
+  "fact": "no-trace-on-any-pass",
+  "hash": "c9109d15c01626fb1910b2d0508bd452dda5c5c1a122671729a6a30ece38bd3a",
+  "verdict": "supported",
+  "reason": "p152 quotes Lazenby in 1998: 'So far no elephant bones have been found on an Alpine pass, with a Punic coin of 218 B.C. conveniently to hand, to prove at long last which pass Hannibal used'. The same page treats the question as still unresolved, which supports the hook.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

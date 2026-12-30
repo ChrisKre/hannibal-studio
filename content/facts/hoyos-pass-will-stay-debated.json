@@ -1,0 +1,15 @@
+{
+  "claim": "Hoyos says it is debated which pass Hannibal crossed, and probably always will be",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c8.6"
+    }
+  ],
+  "hook": "Perhaps nobody will ever know which pass it was",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "cbe150cc1e0f2500a632a2a6fef7de4a948c356dcbc61154b1ccb6704fb4f67f"
+  }
+}

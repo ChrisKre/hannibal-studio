@@ -1,0 +1,16 @@
+{
+  "claim": "Polybius says Hannibal's whole army would have been destroyed in the gorge if he had not still been wary and put the pack-train and the cavalry in front and the heavy infantry in the rear",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-53",
+      "words": "Hannibal's whole army would have been utterly destroyed, had he not still been a little apprehensive and foreseeing such a contingency placed the pack-train and cavalry at the head of the column and the heavy infantry in the rear"
+    }
+  ],
+  "hook": "The order of the march is what saves the army",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "caae7a2b9cb04224fc1c0d0cde8f2c76391ea381bed1061d1cab66ebaf5de509"
+  }
+}

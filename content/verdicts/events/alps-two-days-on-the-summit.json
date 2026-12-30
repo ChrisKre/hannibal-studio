@@ -1,8 +1,8 @@
 {
   "event": "alps-two-days-on-the-summit",
-  "hash": "84a6487423d6c28dd807374c84fcaed038554b66d295e0cde173e3a2b057f046",
+  "hash": "8f67afeccb244017115064b6a82d6ae4dec222639d54c65ab0d02483ce7abfec",
   "verdict": "supported",
-  "reason": "3.53.9-10 and Livy 21.35.4-5: two days encamped on the summit after arriving on the ninth day, while stragglers and animals came in. The snow is in 3.54.1 and Livy 21.35.6.",
+  "reason": "Polybius 3.53 [9] and Livy 21.35 [4]-[5] give arrival on the ninth day and two days in camp on the summit, so days 9-10 or 10-11, inside the span. Snow is in Polybius 3.54 [1] and Livy 21.35 [6]; those said to have come in are strayed horses and pack animals (3.53 [10]), while for stragglers in general the passages say only that Hannibal waited.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-30"
 }

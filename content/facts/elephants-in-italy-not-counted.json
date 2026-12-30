@@ -1,0 +1,20 @@
+{
+  "claim": "Polybius counts the foot and the horse that reached the plain of the Po but gives no number for the elephants there; he had Hannibal bring 37 of them to the Rhône",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "polybius-paton-3-56",
+      "words": "his surviving forces numbered twelve thousand African and eight thousand Iberian foot, and not more than six thousand horse in all"
+    },
+    {
+      "source": "polybius-shuckburgh-3-42",
+      "words": "his chief difficulty was in getting the elephants across, of which he had thirty-seven"
+    }
+  ],
+  "hook": "How many of the 37 came down alive, the count does not say",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "8504a56949080e27f59bd4cbc21f8c26fade49c747cf33d9ac6dd4037e28e924"
+  }
+}

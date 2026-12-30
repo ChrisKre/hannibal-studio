@@ -31,5 +31,8 @@
   "hook": "The day counter on screen cannot simply run from 1 to 15",
   "compared": {
     "hash": "624298ea6337b4436169ee5a6bc52a26ee9dba4d92b49a8886f22b690b8db35b"
-  }
+  },
+  "disputed_by": [
+    "torr-fifteen-days-fit"
+  ]
 }

@@ -3,7 +3,8 @@
   "facts": [
     "landslip-blocks-the-path",
     "livy-landslip-thousand-feet",
-    "new-snow-on-old"
+    "new-snow-on-old",
+    "mahaney-rockfall-traversette"
   ],
   "who": [
     "carthaginian-army",
@@ -19,9 +20,12 @@
   "when": {
     "clock": {
       "campaign": "alps",
-      "day": 11,
+      "day": [
+        11,
+        12
+      ],
       "of": 15,
-      "sure": "reckoned"
+      "sure": "guessed"
     },
     "from": [
       "nine-days-up",

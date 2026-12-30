@@ -1,0 +1,20 @@
+{
+  "claim": "While the army was in flat country the chiefs of the Allobroges left it alone, out of fear of its cavalry and of the barbarians escorting it; once the escort had gone home and Hannibal's troops entered the difficult country, the chiefs gathered a force and occupied positions on the road he had to take up",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-50",
+      "words": "For as long as they had been in flat country, the various chiefs of the Allobroges had left them alone, being afraid both of the cavalry and of the barbarians who were escorting them."
+    },
+    {
+      "source": "polybius-paton-3-50",
+      "words": "when the latter had set off on their return home, and Hannibal's troops began to advance into the difficult region, the Allobrogian chieftains got together a considerable force"
+    }
+  ],
+  "hook": "The escort turns back, and the men who had kept away gather",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "8897702b03b6d52793ebc0cead7cd7232db685d6d45fca7e2d65749f4058d691"
+  }
+}
