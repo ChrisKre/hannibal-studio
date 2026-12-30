@@ -11,6 +11,7 @@ import { blockView } from "./block-view.ts";
 import type { Assets } from "./frame.ts";
 import type { Stage } from "./ground.ts";
 import { SIGN_STYLES } from "../kits/signs/look.ts";
+import { loadFaces } from "./leaves.ts";
 
 /** What a page asks for in its address besides the scene: `light=day|evening|golden` draws that rung
  * all through, `troops=blocks|mass|men` every unit in that look (#551), `signs=NAME` the signs
@@ -61,6 +62,7 @@ export async function loadSceneFile(file: SceneFile, script: Script, route: Rout
   blocks.signs = look.signs;
   await blocks.load([...new Set(file.groups.filter((g) => g.element === "counter.hero" && g.for).map((g) => g.for!))]);
   await blocks.leaders(file.groups.flatMap((g) => (g.leader ? [g.leader.person] : [])));
+  await loadFaces(file.pages ?? []);
   const campaigns = [...new Set((file.realms ?? []).filter((k) => k.year !== null).map((k) => k.campaign ?? CAMPAIGN))];
   // The cities take their colours from the story too, also where no realms are shown.
   if (blocks.map && !campaigns.length && (await fetch(`/data/realms/${CAMPAIGN}.json`)).ok) campaigns.push(CAMPAIGN);

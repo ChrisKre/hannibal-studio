@@ -22,6 +22,7 @@
   },
   "campaign": "hannibal",
   "cards": {
+    "motif": "thorn",
     "side": "carthage",
     "stage": "campaign",
     "year": 218,

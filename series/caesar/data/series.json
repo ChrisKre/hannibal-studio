@@ -49,6 +49,7 @@
   },
   "campaign": "caesar",
   "cards": {
+    "motif": "laurel",
     "side": "rome",
     "stage": "gaul",
     "year": 60,

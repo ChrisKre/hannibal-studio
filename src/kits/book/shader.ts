@@ -30,8 +30,8 @@ float light(vec3 c) { return dot(c, vec3(.3, .59, .11)); }
  */
 export const PAGE = /* glsl */ `${NOISE}
 uniform vec2 size, seed, lamp;
-uniform sampler2D map, paint, relief, arrival;
-uniform float t, black, pixel;
+uniform sampler2D map[2], paint, relief, arrival;
+uniform float t, black, pixel, laurel;
 uniform vec4 box[2], lie[2], how[2];
 uniform vec2 from[2];
 vec2 p;
@@ -46,15 +46,15 @@ float strokes(float tone, vec2 q) {
   float a = smoothstep(1. - d * 1.05, 1.32 - d * 1.05, one) * step(.08, d);
   return max(a, smoothstep(1. - (d - .48) * 1.5, 1.3 - (d - .48) * 1.5, two) * step(.5, d));
 }
-vec3 picture(vec4 at, vec2 q, float blur) { vec2 uv = (q - at.xy) / at.zw; return texture2D(map, vec2(clamp(uv.x, 0., 1.), 1. - clamp(uv.y, 0., 1.)), blur).rgb; }
+vec3 picture(sampler2D m, vec4 at, vec2 q, float blur) { vec2 uv = (q - at.xy) / at.zw; return texture2D(m, vec2(clamp(uv.x, 0., 1.), 1. - clamp(uv.y, 0., 1.)), blur).rgb; }
 /** The picture as a drawing: outlines where its colours meet, strokes for its shade. */
-float drawing(vec4 at) {
-  vec3 dx = picture(at, p + vec2(2.2, 0.), 1.) - picture(at, p - vec2(2.2, 0.), 1.), dy = picture(at, p + vec2(0., 2.2), 1.) - picture(at, p - vec2(0., 2.2), 1.);
+float drawing(sampler2D m, vec4 at) {
+  vec3 dx = picture(m, at, p + vec2(2.2, 0.), 1.) - picture(m, at, p - vec2(2.2, 0.), 1.), dy = picture(m, at, p + vec2(0., 2.2), 1.) - picture(m, at, p - vec2(0., 2.2), 1.);
   float line = smoothstep(.14, .36, sqrt(dot(dx, dx) + dot(dy, dy)));
-  float here = light(picture(at, p, 1.)), round_it = light(picture(at, p, 6.));
+  float here = light(picture(m, at, p, 1.)), round_it = light(picture(m, at, p, 6.));
   return max(strokes(clamp(here * .55 + .26 + (here - round_it) * 1.5, 0., 1.), p) * .8, line);
 }
-void window(vec4 b, vec4 at, vec4 h, vec2 start) {
+void window(sampler2D m, vec4 b, vec4 at, vec4 h, vec2 start) {
   if (b.z <= 0.) return;
   vec2 d = abs(p - b.xy) - b.zw;
   float out_of = length(max(d, 0.)) + min(max(d.x, d.y), 0.);
@@ -70,19 +70,28 @@ void window(vec4 b, vec4 at, vec4 h, vec2 start) {
     float drawn = smoothstep(-.12, .12, h.y * 1.35 - .1 - ((p.x - b.x) / b.z * .5 + .5) - (cloud(p / 70.) - .5) * .35);
     float front = length((p - start) * vec2(1., 1.15)) + (cloud(p / 75.) - .5) * 210. + (cloud(p / 15.) - .5) * 36. - h.z * 1500.;
     e = h.z > 0. ? max(out_of + torn + 4., front) : 1e4;
-    inked = max(inked, drawing(at) * soft * drawn * h.x * (1. - smoothstep(2., -2., e)));
+    inked = max(inked, drawing(m, at) * soft * drawn * h.x * (1. - smoothstep(2., -2., e)));
     wet = max(wet, exp(-abs(front) / 9.) * step(.001, h.z) * soft * (1. - step(.98, h.z)));
   }
-  if (e < edge) { edge = e; land = picture(at, p, 0.); }
+  if (e < edge) { edge = e; land = picture(m, at, p, 0.); }
 }
-/** Goatskin with stains and burnt edges that still glow, or skin dyed black. */
+/** Goatskin with stains and burnt edges that still glow, or skin dyed black; for a laurel series soaked in red and gilded, or dyed purple. */
 vec3 skin(vec2 q) {
   float grain = cloud(q / 2.6), patch_ = cloud(q / 120.);
-  if (black > .5) return mix(vec3(.030, .027, .032), vec3(.105, .086, .080), patch_ * .8 + .25 * noise(vec2(q.x / 3. + 6. * cloud(q / 50.), q.y / 26.))) * (.75 + .5 * grain);
+  if (black > .5) return mix(mix(vec3(.030, .027, .032), vec3(.036, .012, .022), laurel), mix(vec3(.105, .086, .080), vec3(.125, .040, .070), laurel), patch_ * .8 + .25 * noise(vec2(q.x / 3. + 6. * cloud(q / 50.), q.y / 26.))) * (.75 + .5 * grain);
   vec3 c = mix(vec3(.50, .36, .20), vec3(.93, .81, .58), smoothstep(.2, .75, patch_)) * (.86 + .24 * grain);
   c *= 1. - .24 * smoothstep(.55, .72, cloud(q / 210. + 31.));
   vec2 near = min(p, size - p);
   float burnt = min(near.x, near.y) + (cloud(q / 52. + 11.) - .5) * 92. + (cloud(q / 9.) - .5) * 16.;
+  if (laurel > .5) {
+    // No fire: a torn edge soaked in red, and leaf gold that has flaked off along it.
+    float cut_ = burnt * .75 + 8., soaked = 1. - smoothstep(6., 120., cut_ + (cloud(q / 34. + 3.) - .5) * 70.);
+    c *= mix(vec3(1.), vec3(.60, .10, .10), soaked * .92);
+    float leaf = (1. - smoothstep(16., 24., cut_ + (cloud(q / 12. + 8.) - .5) * 26.)) * smoothstep(.36, .46, cloud(q / 21. + 60.));
+    float shine = .55 + .9 * smoothstep(.45, .75, cloud(p / 60. + vec2(t * .10, 0.))) + .35 * grain;
+    c = mix(c, vec3(.86, .61, .22) * shine, leaf);
+    return mix(c, vec3(.040, .008, .012) * (.7 + .6 * grain), 1. - smoothstep(8., 10., cut_));
+  }
   c *= mix(vec3(1.), vec3(.12, .065, .035), 1. - smoothstep(0., 84., burnt));
   c = mix(c, vec3(.012, .009, .008), 1. - smoothstep(8., 10., burnt));
   float glow = exp(-abs(burnt - 10.) / 3.2) * (.45 + .55 * sin(t * 2.3 + cloud(p / 30.) * 22.)) * smoothstep(.46, .62, cloud(q / 63. + vec2(t * .12, 0.)));
@@ -101,8 +110,8 @@ void main() {
   p = vec2(v.x * size.x, (1. - v.y) * size.y);
   vec2 q = p + seed;
   edge = 1e4; land = vec3(0.); inked = 0.; wet = 0.;
-  window(box[0], lie[0], how[0], from[0]);
-  window(box[1], lie[1], how[1], from[1]);
+  window(map[0], box[0], lie[0], how[0], from[0]);
+  window(map[1], box[1], lie[1], how[1], from[1]);
   float page = smoothstep(-1.5, 1.5, edge);
 
   // A candle stands off the page and flickers.
@@ -145,33 +154,80 @@ void main() {
   vec3 deep = land * (1. - .72 * smoothstep(-60., 0., edge)) * (1. - .6 * shade);
   vec3 o = mix(mix(deep, raised, k), body, page);
   float rim = exp(-abs(edge - 1.) / 1.5) * (1. - k);
-  o += black > .5 ? vec3(.80, .52, .16) * rim * candle * smoothstep(.35, .6, cloud(p / 24.)) : fire(.42 + .3 * sin(t * 2. + cloud(p / 20.) * 20.)) * rim * .75 * smoothstep(.42, .6, cloud(p / 40. + t * .1));
+  o += max(black, laurel) > .5 ? vec3(.80, .52, .16) * rim * max(candle, .5) * smoothstep(.35, .6, cloud(p / 24.)) : fire(.42 + .3 * sin(t * 2. + cloud(p / 20.) * 20.)) * rim * .75 * smoothstep(.42, .6, cloud(p / 40. + t * .1));
   o += (black > .5 ? vec3(1., .72, .3) : vec3(.9, .5, .16)) * wet * .55;
 
-  // Sparks rise from below.
+  // Sparks rise from below; gold dust hangs in the light.
   for (int i = 0; i < 13; i++) {
-    float f = float(i), rise = mod(t * (50. + 80. * hash(vec2(f, 1.))) + size.y * 1.25 * hash(vec2(f, 2.)), size.y * 1.25);
+    float f = float(i), rise = mod(t * (50. + 80. * hash(vec2(f, 1.))) * (1. - .8 * laurel) + size.y * 1.25 * hash(vec2(f, 2.)), size.y * 1.25);
     float far = length(p - vec2(size.x * hash(vec2(f, 3.)) + 36. * sin(t * 1.3 + f) + rise * .18, size.y + 40. - rise));
-    o += vec3(1., .48, .12) * (exp(-pow(far / (1. + 1.4 * hash(vec2(f, 4.))), 2.)) + .16 * exp(-far / 9.)) * (.55 + .45 * sin(t * 9. + f * 3.));
+    o += mix(vec3(1., .48, .12), vec3(.95, .72, .32), laurel) * (exp(-pow(far / (1. + 1.4 * hash(vec2(f, 4.))), 2.)) + .16 * exp(-far / 9.)) * (.55 + .45 * sin(t * 9. + f * 3.));
   }
   o *= 1. - (black > .5 ? .5 : .30) * smoothstep(.35, 1.05, length((v - .5) * vec2(1., .82)) * 1.35);
   gl_FragColor = vec4(o, 1.);
 }`;
 
-/** Fire eats the page from `heart` on, and the map lies behind it; k from 0 to 1. */
-export const BURN = /* glsl */ `${NOISE}
-uniform sampler2D page, map;
+/**
+ * The ways from picture `a` to picture `b`, k from 0 to 1. `kind` 0: fire eats `a` from `heart` on. 1: `a` is turned like a leaf and
+ * shows its back. 2: ink runs over `a`, and `b` stands in it. 3: a blade cuts `a` open.
+ */
+export const PASSAGE = /* glsl */ `${NOISE}
+uniform sampler2D a, b;
 uniform vec2 size, heart;
-uniform float k, t;
-void main() {
-  vec2 p = vec2(v.x * size.x, (1. - v.y) * size.y);
+uniform float k, t, kind, black;
+vec2 p;
+vec3 at(sampler2D m, vec2 q) { return texture2D(m, vec2(q.x / size.x, 1. - q.y / size.y)).rgb; }
+vec3 burnt() {
   float hole = length((p - heart) * vec2(1., 1.12)) + (cloud(p / 75. + vec2(0., t * .25)) - .5) * 250. + (cloud(p / 17.) - .5) * 52. - (k * 1500. - 140.);
-  vec3 o = mix(texture2D(map, v).rgb, texture2D(page, v).rgb, smoothstep(-2., 2., hole));
+  vec3 o = mix(at(b, p), at(a, p), smoothstep(-2., 2., hole));
   float before = step(0., hole);
   o *= 1. - .93 * smoothstep(95., 0., hole) * before;
   float flame = exp(-abs(hole - 3.) / 7.) * (.75 + .5 * cloud(p / 14. + vec2(0., t * 3.)));
   float ember = smoothstep(60., 0., hole) * before * smoothstep(.5, .75, cloud(p / 13. + vec2(0., t * 2.2)));
   o += fire(clamp(flame, 0., 1.)) * flame * 1.6 + fire(.5) * ember * .7;
-  o += vec3(.55, .2, .04) * exp(-max(-hole, 0.) / 90.) * (1. - before) * .5 * (1. - smoothstep(.75, 1., k));
-  gl_FragColor = vec4(o, 1.);
+  return o + vec3(.55, .2, .04) * exp(-max(-hole, 0.) / 90.) * (1. - before) * .5 * (1. - smoothstep(.75, 1., k));
+}
+vec3 turned() {
+  // A roll of radius R runs from the right edge to the left; behind it lies the back of the leaf.
+  const float R = 95.;
+  float roll = mix(size.x + 60., -R * 3.4, k), d = p.x + (p.y - size.y * .5) * .16 * sin(3.14159 * k) - roll, edge = size.x + 30.;
+  float grain = cloud(p / 3.), patch_ = cloud(p / 110. + 4.);
+  vec3 back = black > .5 ? mix(vec3(.10, .085, .085), vec3(.21, .18, .165), patch_) * (.7 + .6 * grain) : mix(vec3(.46, .33, .18), vec3(.86, .72, .48), patch_) * (.8 + .35 * grain);
+  if (d > R) return at(b, p) * (1. - .62 * exp(-(d - R) / 70.) * (1. - k * .5));
+  if (d > 0.) {
+    float turn = asin(d / R), far = (3.14159 - turn) * R, near = turn * R;
+    if (roll + far < edge) return back * (.35 + .9 * cos(turn));
+    if (roll + near < size.x) return at(a, vec2(p.x - d + near, p.y)) * (.55 + .45 * cos(turn));
+    return at(b, p) * (1. - .62 * exp(-d / 70.));
+  }
+  float s = 3.14159 * R - d;
+  if (roll + s < edge) return back * (.95 + .30 * exp(d / 60.));
+  return at(a, p) * (1. - .5 * exp(-(roll + s - edge) / 60.) * step(.001, k));
+}
+vec3 inked() {
+  float n = cloud(p / 150. + 2.) * .62 + cloud(p / 34.) * .28 + .10 * noise(p / 7.);
+  float first = clamp(k * 2., 0., 1.), then = clamp(k * 2. - 1., 0., 1.), in_ = first * 1.05 - n - .02, out_ = then * 1.05 - (1. - n) * .95 - .02;
+  vec3 o = mix(at(a, p) * (1. - .45 * smoothstep(-.09, 0., in_) * step(.001, k)), vec3(.022, .014, .012) * (.6 + .8 * cloud(p / 60.)), smoothstep(0., .035, in_));
+  o += black * vec3(.9, .6, .2) * exp(-abs(in_) / .012) * (1. - step(.999, first)) * .7;
+  o = mix(o, at(b, p), smoothstep(0., .05, out_) * step(.0001, then));
+  o = mix(o, at(b, p), step(.9999, k));
+  return o + black * vec3(.9, .6, .2) * exp(-abs(out_) / .012) * step(.0001, then) * (1. - step(.999, then)) * .7;
+}
+vec3 cut() {
+  vec2 along = normalize(vec2(1., -.42)), across = vec2(-along.y, along.x), q = p - size * .5;
+  float jag = (cloud(p / 40.) - .5) * 16. + (cloud(p / 7.) - .5) * 5., s = dot(q, across) + jag;
+  float far = dot(q, along) / (size.x * .62) * .5 + .5, slash = clamp(k / .22, 0., 1.), go = clamp((k - .22) / .78, 0., 1.);
+  go *= go;
+  float open = go * size.x * .62;
+  vec3 o = at(a, p);
+  if (k >= .22) {
+    if (abs(s) < open) o = at(b, p) * (1. - .6 * exp(-(open - abs(s)) / 45.) * (1. - go));
+    else o = at(a, p - across * sign(s) * open) + (black > .5 ? vec3(.8, .5, .18) : vec3(.25, .1, .02)) * exp(-(abs(s) - open) / 3.);
+  }
+  float flash = smoothstep(.02, 0., far - slash * 1.05) * (1. - smoothstep(.1, .5, go)) * (1. - go) * step(.001, k);
+  return o + vec3(1., .93, .78) * exp(-abs(s - jag) / 2.2) * flash * 1.6 + vec3(.9, .5, .2) * exp(-abs(s - jag) / 22.) * flash * .5;
+}
+void main() {
+  p = vec2(v.x * size.x, (1. - v.y) * size.y);
+  gl_FragColor = vec4(kind < .5 ? burnt() : kind < 1.5 ? turned() : kind < 2.5 ? inked() : cut(), 1.);
 }`;
