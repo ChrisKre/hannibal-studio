@@ -1,0 +1,5524 @@
+{
+  "format": 1,
+  "script": "trebia-b",
+  "episode": "trebia",
+  "version": 1,
+  "fidelity": "board",
+  "changes": [
+    {
+      "version": 1,
+      "what": "First storyboard of episode 6: seven scenes, six cuts, two maps, nothing drawn. The pictures are sketches; rain, snow and the grey light are painted onto them.",
+      "answers": []
+    }
+  ],
+  "approved": null,
+  "ideas": [
+    {
+      "id": "rain-before-the-trebia",
+      "state": "used",
+      "beats": [
+        "plan-nacht",
+        "morgen-lockt"
+      ]
+    }
+  ],
+  "header": {
+    "stages": [
+      {
+        "stage": "trebia",
+        "beats": "Scene 1, auftakt-fluss to auftakt-ebene",
+        "why": "The opening: a hungry army in icy water, and a plain with no place to hide."
+      },
+      {
+        "stage": "trebia",
+        "beats": "Scene 2, titel to rat-zweifel",
+        "why": "Two consuls, a small victory, and the quarrel at the sickbed."
+      },
+      {
+        "stage": "trebia",
+        "beats": "Scene 3, plan-eile to plan-nacht",
+        "why": "Hannibal's plan: the horse, the brook, the brother, the rain."
+      },
+      {
+        "stage": "trebia",
+        "beats": "Scene 4, morgen-numider to morgen-kaelte",
+        "why": "The bait and the bite, over the river and into the ford."
+      },
+      {
+        "stage": "trebia",
+        "beats": "Scene 5, morgen-feuer to nacht-floesse",
+        "why": "The battle from the fires to the rafts, fourteen beats in one picture."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 6, rom-brief to rom-ruestung",
+        "why": "What Rome is told, and what Rome does."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 7, winter-gefangene to ende-sumpf",
+        "why": "The winter with the Celts, the last elephant, the way into the marshes."
+      }
+    ],
+    "theme": "Block style, signs in the medieval book. No drawn scene: the sickbed and the wigs are told by portraits and small men.",
+    "light": "The low sun before the day of battle; on that day grey light and snow, and the only warm light is at Hannibal's fires. Given by a source: the evening and night of Mago, the first light of the Numidians, the night of the rafts. Everything else is assumed and marked on its card.",
+    "counters": "Small men everywhere. On the plain one block stands for about 2,000 men, so that the picture shows it at once: red has more foot, green has more horse.",
+    "standards": "Hannibal and the elder Scipio with portraits. Mago needs one; he comes back in later episodes. Sempronius is only a name so far.",
+    "effects": "One fight that decides something: from the first stones to the river, 90 seconds and more with little speech. The skirmish over the booty stays under 20. The brook is in the picture from the second beat on, and nobody points at it until plan-bach.",
+    "needs": [
+      "The ground of the Trebia from the hills to the Po (built for the sketches, not yet in the studio)",
+      "Rain that runs down the valleys to the ford (#842), and a fact that names the rain in the hills",
+      "Falling rain, falling snow, grey winter light",
+      "A river in flood; men who wade up to the breast; men carried off by the water",
+      "A brook with high banks and thorns in which men can hide and out of which they rise",
+      "Portraits of Mago, Sempronius, Flaminius and Servilius",
+      "Elephants that turn, lie down and die; horses that shy",
+      "A memory, a doubt and a rival telling shown paler than what happens",
+      "Men who sit, eat, shiver, drop their weapons",
+      "Elephants as signs, marshes, wavering towns on the wide map"
+    ],
+    "open": [
+      "The field of the battle and the ford are not known exactly; ours follow Goldsworthy (camp near Rivergaro, plain west of the river)",
+      "Which brook it was is not known; ours is drawn by hand",
+      "Livy's rafts: with the camp near Rivergaro camp and Placentia lie on the same bank, so nobody would have to cross the Trebia. The card leaves the bank open; the sentence in the script says 'über die Trebia', as Livy does",
+      "The river courses are today's. The measured ground shows the Trebia as pools in gravel; for the morning of the battle the sketches draw it as one broad stream",
+      "The rain in the hills: Polybius 3.72 is named by the lab, but no fact says it yet; the card marks it as assumed",
+      "The views of the ford, the camps and the plain are 5 to 12 km wide"
+    ]
+  },
+  "beats": [
+    {
+      "id": "auftakt-fluss",
+      "made_from": "9cdf827b7835",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 1. The ford, 5 km wide",
+        "end": "The same: the camera stands still",
+        "why": "The opening shows the middle of the morning; scene 4 comes back to this very picture"
+      },
+      "happens": "A river in snowfall. Red men stand in it up to the breast, row behind row, their shields held high. On the far bank those who are through stop and shiver.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "From the east bank through the ford to the west bank",
+          "facts": [
+            "trebia-mid-winter"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "It follows the first light in Polybius (numidians-lure-the-romans-out)."
+      },
+      "effects": [
+        "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
+        "Nobody is named: no sign, no portrait",
+        "Cannot be drawn yet: men who wade up to the breast",
+        "Cannot be drawn yet: a river in flood: wide, fast and brown",
+        "Cannot be drawn yet: falling snow over a grey field"
+      ],
+      "words": [],
+      "sound": "Water, wind, no voices",
+      "sources": [
+        {
+          "element": "roemer: From the east bank through the ford to the west bank",
+          "tag": "fact",
+          "facts": [
+            "trebia-mid-winter"
+          ]
+        },
+        {
+          "element": "The plain and the place of the ford",
+          "tag": "assumed",
+          "why": "Goldsworthy puts Scipio's camp near Rivergaro and the plain west of the river; the exact field is ours"
+        },
+        {
+          "element": "Forty thousand men",
+          "tag": "fact",
+          "facts": [
+            "polybius-trebia-roman-numbers"
+          ]
+        },
+        {
+          "element": "Hungry since daybreak",
+          "tag": "fact",
+          "facts": [
+            "numidians-lure-the-romans-out"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "auftakt-ebene",
+      "made_from": "a04375aa93f9",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 1. The ford, 5 km wide",
+        "end": "Opens once to the whole plain, 12 km wide, and stands still",
+        "why": "The viewer sees the brook here and may forget it"
+      },
+      "happens": "The camera rises. An empty, bare plain; at its other end a long green line stands still, with fires behind it. Only a thin brook with dark bushes runs across the ground.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Out of the river onto the plain",
+          "facts": [
+            "carthaginians-warm-and-fed"
+          ]
+        },
+        {
+          "id": "karthager",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "A long line in the west",
+          "facts": [
+            "carthaginians-warm-and-fed"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [],
+          "where": "On both its ends",
+          "facts": [
+            "goldsworthy-trebia-odds"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "Before Hannibal's camp",
+          "facts": [
+            "carthaginians-warm-and-fed"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "It follows the first light in Polybius (numidians-lure-the-romans-out)."
+      },
+      "effects": [
+        "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
+        "The brook is in the picture, but neither light nor voice points to it",
+        "Cannot be drawn yet: falling snow over a grey field"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "roemer: Out of the river onto the plain",
+          "tag": "fact",
+          "facts": [
+            "carthaginians-warm-and-fed"
+          ]
+        },
+        {
+          "element": "karthager: A long line in the west",
+          "tag": "fact",
+          "facts": [
+            "carthaginians-warm-and-fed"
+          ]
+        },
+        {
+          "element": "reiter: On both its ends",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-trebia-odds"
+          ]
+        },
+        {
+          "element": "feuer: Before Hannibal's camp",
+          "tag": "fact",
+          "facts": [
+            "carthaginians-warm-and-fed"
+          ]
+        },
+        {
+          "element": "The plain and the place of the ford",
+          "tag": "assumed",
+          "why": "Goldsworthy puts Scipio's camp near Rivergaro and the plain west of the river; the exact field is ours"
+        },
+        {
+          "element": "The course of the brook",
+          "tag": "invented",
+          "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "titel",
+      "made_from": "4d35c33a2fc8",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 2. The Trebia from the hills to the Po, 30 km wide",
+        "end": "The same: the camera stands still",
+        "why": "From here twelve beats without a cut: two consuls, a small victory, a quarrel"
+      },
+      "happens": "The same river seen from high above, some days earlier and without snow. The title stands over it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "titel",
+          "element": "sign.question",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the river",
+          "tag": "assumed",
+          "why": "The episode's title, no claim"
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "no hour",
+        "sure": "assumed",
+        "why": "A title, not a moment."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Title: 'Folge 6: Trebia'"
+      ],
+      "sources": [
+        {
+          "element": "titel: Over the river",
+          "tag": "assumed",
+          "why": "The episode's title, no claim"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "konsul-ankunft",
+      "made_from": "04850e16d9a4",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 2. The Trebia from the hills to the Po, 30 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Two red camps on the hills east of the river. A long red column comes up from the south-east and settles beside the first. In the first camp one lamp burns.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "lager-scipio",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "On the hills east of the river",
+          "facts": [
+            "sempronius-joins-scipio"
+          ]
+        },
+        {
+          "id": "lager-sempronius",
+          "element": "camp",
+          "side": "rome",
+          "do": [
+            "appear"
+          ],
+          "where": "Beside it",
+          "facts": [
+            "sempronius-joins-scipio"
+          ]
+        },
+        {
+          "id": "sempronius",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "From the south-east into the new camp",
+          "facts": [
+            "sempronius-joins-scipio"
+          ]
+        },
+        {
+          "id": "placentia",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "At the Po in the north",
+          "facts": [
+            "colonies-placentia-cremona"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a portrait of Sempronius"
+      ],
+      "words": [
+        "Label: 'Scipio'",
+        "Label: 'Sempronius'",
+        "Name: 'Trebia'",
+        "City name: 'Placentia'"
+      ],
+      "sources": [
+        {
+          "element": "lager-scipio: On the hills east of the river",
+          "tag": "fact",
+          "facts": [
+            "sempronius-joins-scipio"
+          ]
+        },
+        {
+          "element": "lager-sempronius: Beside it",
+          "tag": "fact",
+          "facts": [
+            "sempronius-joins-scipio"
+          ]
+        },
+        {
+          "element": "sempronius: From the south-east into the new camp",
+          "tag": "fact",
+          "facts": [
+            "sempronius-joins-scipio"
+          ]
+        },
+        {
+          "element": "placentia: At the Po in the north",
+          "tag": "fact",
+          "facts": [
+            "colonies-placentia-cremona"
+          ]
+        },
+        {
+          "element": "The places of the camps",
+          "tag": "assumed",
+          "why": "Scipio's near Rivergaro, as Goldsworthy thinks; Sempronius beside him, Hannibal's in the plain"
+        },
+        {
+          "element": "Scipio is wounded",
+          "tag": "fact",
+          "facts": [
+            "scipio-wounded-at-the-padus"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "konsul-lage",
+      "made_from": "bbacf960e964",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 2. The Trebia from the hills to the Po, 30 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The red blocks of both consuls stand in one row. Behind them the way to the south lies empty. On the other bank the blue lights round Hannibal flicker.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Into one row before both camps",
+          "facts": [
+            "scipio-advises-against-battle"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At his camp in the west",
+          "facts": [
+            "hannibal-wants-battle-at-the-trebia"
+          ]
+        },
+        {
+          "id": "karthager",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "Before his camp",
+          "facts": [
+            "hannibal-wants-battle-at-the-trebia"
+          ]
+        },
+        {
+          "id": "kelten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [],
+          "where": "Round his camp",
+          "facts": [
+            "hannibal-wants-battle-at-the-trebia"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The light goes over the empty land behind the legions, then to the blue blocks"
+      ],
+      "words": [
+        "Name: 'Trebia'"
+      ],
+      "sources": [
+        {
+          "element": "legionen: Into one row before both camps",
+          "tag": "fact",
+          "facts": [
+            "scipio-advises-against-battle"
+          ]
+        },
+        {
+          "element": "hannibal: At his camp in the west",
+          "tag": "fact",
+          "facts": [
+            "hannibal-wants-battle-at-the-trebia"
+          ]
+        },
+        {
+          "element": "karthager: Before his camp",
+          "tag": "fact",
+          "facts": [
+            "hannibal-wants-battle-at-the-trebia"
+          ]
+        },
+        {
+          "element": "kelten: Round his camp",
+          "tag": "fact",
+          "facts": [
+            "hannibal-wants-battle-at-the-trebia"
+          ]
+        },
+        {
+          "element": "The places of the camps",
+          "tag": "assumed",
+          "why": "Scipio's near Rivergaro, as Goldsworthy thinks; Sempronius beside him, Hannibal's in the plain"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "beute-kelten",
+      "made_from": "d7b983d9866f",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 2. The Trebia from the hills to the Po, 30 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Blue villages between the river and the Po. One rider goes from them to the green camp, one to the red camps. Then green horsemen come, and smoke rises from two places.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "kelten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [],
+          "where": "Between the Trebia and the Po",
+          "facts": [
+            "gauls-by-the-trebia-raided"
+          ]
+        },
+        {
+          "id": "boten",
+          "element": "counter.horse",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "One to each side",
+          "facts": [
+            "gauls-by-the-trebia-raided"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From Hannibal's camp to the villages",
+          "facts": [
+            "gauls-by-the-trebia-raided"
+          ]
+        },
+        {
+          "id": "fussvolk",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Behind them",
+          "facts": [
+            "gauls-by-the-trebia-raided"
+          ]
+        },
+        {
+          "id": "rauch",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "Over two villages",
+          "tag": "invented",
+          "why": "Smoke is ours; the sources say that they plundered"
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At his camp",
+          "facts": [
+            "gauls-by-the-trebia-raided"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Name of the people: 'Kelten'"
+      ],
+      "sources": [
+        {
+          "element": "kelten: Between the Trebia and the Po",
+          "tag": "fact",
+          "facts": [
+            "gauls-by-the-trebia-raided"
+          ]
+        },
+        {
+          "element": "boten: One to each side",
+          "tag": "fact",
+          "facts": [
+            "gauls-by-the-trebia-raided"
+          ]
+        },
+        {
+          "element": "reiter: From Hannibal's camp to the villages",
+          "tag": "fact",
+          "facts": [
+            "gauls-by-the-trebia-raided"
+          ]
+        },
+        {
+          "element": "fussvolk: Behind them",
+          "tag": "fact",
+          "facts": [
+            "gauls-by-the-trebia-raided"
+          ]
+        },
+        {
+          "element": "rauch: Over two villages",
+          "tag": "invented",
+          "why": "Smoke is ours; the sources say that they plundered"
+        },
+        {
+          "element": "hannibal: At his camp",
+          "tag": "fact",
+          "facts": [
+            "gauls-by-the-trebia-raided"
+          ]
+        },
+        {
+          "element": "The places of the camps",
+          "tag": "assumed",
+          "why": "Scipio's near Rivergaro, as Goldsworthy thinks; Sempronius beside him, Hannibal's in the plain"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "beute-hilfe",
+      "made_from": "af1b3454624c",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 2. The Trebia from the hills to the Po, 30 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "A small blue group stands before the red camps. In one camp nothing moves. Out of the other red horsemen and javelin men stream down to the river and over it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "kelten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "Before the Roman camps",
+          "facts": [
+            "gauls-by-the-trebia-raided"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "From Sempronius' camp over the river",
+          "facts": [
+            "gauls-by-the-trebia-raided"
+          ]
+        },
+        {
+          "id": "speerwerfer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Behind them",
+          "facts": [
+            "gauls-by-the-trebia-raided"
+          ]
+        },
+        {
+          "id": "pluenderer",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [],
+          "where": "Still at the villages",
+          "facts": [
+            "gauls-by-the-trebia-raided"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: men and horses in a ford"
+      ],
+      "words": [
+        "Label: 'Bitte um Hilfe'"
+      ],
+      "sources": [
+        {
+          "element": "kelten: Before the Roman camps",
+          "tag": "fact",
+          "facts": [
+            "gauls-by-the-trebia-raided"
+          ]
+        },
+        {
+          "element": "reiter: From Sempronius' camp over the river",
+          "tag": "fact",
+          "facts": [
+            "gauls-by-the-trebia-raided"
+          ]
+        },
+        {
+          "element": "speerwerfer: Behind them",
+          "tag": "fact",
+          "facts": [
+            "gauls-by-the-trebia-raided"
+          ]
+        },
+        {
+          "element": "pluenderer: Still at the villages",
+          "tag": "fact",
+          "facts": [
+            "gauls-by-the-trebia-raided"
+          ]
+        },
+        {
+          "element": "The places of the camps",
+          "tag": "assumed",
+          "why": "Scipio's near Rivergaro, as Goldsworthy thinks; Sempronius beside him, Hannibal's in the plain"
+        },
+        {
+          "element": "The Boii have left Rome",
+          "tag": "fact",
+          "facts": [
+            "boii-ally-with-hannibal"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "beute-jagd",
+      "made_from": "185f453b3637",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 2. The Trebia from the hills to the Po, 30 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The green men are scattered and heavily loaded; red hunts them to their rampart. New green comes out of the gate, red turns. More red comes over the river, green turns again.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "pluenderer",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "rout"
+          ],
+          "where": "From the villages to the camp",
+          "facts": [
+            "gauls-by-the-trebia-raided"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Behind them to the camp",
+          "facts": [
+            "hannibal-holds-his-men-back"
+          ]
+        },
+        {
+          "id": "speerwerfer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "With them",
+          "facts": [
+            "hannibal-holds-his-men-back"
+          ]
+        },
+        {
+          "id": "verstaerkung",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Out of the camp",
+          "facts": [
+            "hannibal-holds-his-men-back"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At his camp",
+          "facts": [
+            "hannibal-holds-his-men-back"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "A skirmish of 15 to 20 seconds that swings twice; nobody breaks",
+        "Cannot be drawn yet: men loaded with booty"
+      ],
+      "words": [],
+      "sound": "Trumpets of two sorts",
+      "sources": [
+        {
+          "element": "pluenderer: From the villages to the camp",
+          "tag": "fact",
+          "facts": [
+            "gauls-by-the-trebia-raided"
+          ]
+        },
+        {
+          "element": "reiter: Behind them to the camp",
+          "tag": "fact",
+          "facts": [
+            "hannibal-holds-his-men-back"
+          ]
+        },
+        {
+          "element": "speerwerfer: With them",
+          "tag": "fact",
+          "facts": [
+            "hannibal-holds-his-men-back"
+          ]
+        },
+        {
+          "element": "verstaerkung: Out of the camp",
+          "tag": "fact",
+          "facts": [
+            "hannibal-holds-his-men-back"
+          ]
+        },
+        {
+          "element": "hannibal: At his camp",
+          "tag": "fact",
+          "facts": [
+            "hannibal-holds-his-men-back"
+          ]
+        },
+        {
+          "element": "The places of the camps",
+          "tag": "assumed",
+          "why": "Scipio's near Rivergaro, as Goldsworthy thinks; Sempronius beside him, Hannibal's in the plain"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "beute-halt",
+      "made_from": "e8ceecbc9b1a",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 2. The Trebia from the hills to the Po, 30 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Hannibal rides before his own line and lifts his arm. The line stops as if cut off. The red horsemen wait, then ride home slowly, spears up.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Before his line",
+          "facts": [
+            "hannibal-holds-his-men-back"
+          ]
+        },
+        {
+          "id": "karthager",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [],
+          "where": "One closed line before the rampart",
+          "facts": [
+            "hannibal-holds-his-men-back"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Back to the river",
+          "facts": [
+            "hannibal-holds-his-men-back"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "On the map",
+          "facts": [
+            "hannibal-holds-his-men-back"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Two seconds of silence before the Romans turn",
+        "Cannot be drawn yet: a portrait that lifts an arm"
+      ],
+      "words": [
+        "Word on the map: 'Keine Schlacht ohne Plan'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Before his line",
+          "tag": "fact",
+          "facts": [
+            "hannibal-holds-his-men-back"
+          ]
+        },
+        {
+          "element": "karthager: One closed line before the rampart",
+          "tag": "fact",
+          "facts": [
+            "hannibal-holds-his-men-back"
+          ]
+        },
+        {
+          "element": "reiter: Back to the river",
+          "tag": "fact",
+          "facts": [
+            "hannibal-holds-his-men-back"
+          ]
+        },
+        {
+          "element": "wort: On the map",
+          "tag": "fact",
+          "facts": [
+            "hannibal-holds-his-men-back"
+          ]
+        },
+        {
+          "element": "The places of the camps",
+          "tag": "assumed",
+          "why": "Scipio's near Rivergaro, as Goldsworthy thinks; Sempronius beside him, Hannibal's in the plain"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rat-freude",
+      "made_from": "8a9626ae046e",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 2. The Trebia from the hills to the Po, 30 km wide",
+        "end": "Goes down once to the two camps, 7 km wide, and stands still",
+        "why": "The dive to the quarrel; five beats in one picture"
+      },
+      "happens": "Down to the two camps. Red horsemen ride in with shouts, and a thought stands over one of the camps.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "lager-scipio",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "On the left, among the woods",
+          "facts": [
+            "scipio-advises-against-battle"
+          ]
+        },
+        {
+          "id": "lager-sempronius",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "On the right",
+          "facts": [
+            "sempronius-wants-the-glory"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Into Sempronius' camp",
+          "facts": [
+            "sempronius-wants-the-glory"
+          ]
+        },
+        {
+          "id": "gedanke",
+          "element": "sign.thought",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At Sempronius' camp",
+          "facts": [
+            "sempronius-wants-the-glory"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a portrait of Sempronius"
+      ],
+      "words": [
+        "Thought cloud: 'So bald wie möglich die große Schlacht!' Sempronius, nach Polybios 3.70"
+      ],
+      "sound": "Shouts, laughter",
+      "sources": [
+        {
+          "element": "lager-scipio: On the left, among the woods",
+          "tag": "fact",
+          "facts": [
+            "scipio-advises-against-battle"
+          ]
+        },
+        {
+          "element": "lager-sempronius: On the right",
+          "tag": "fact",
+          "facts": [
+            "sempronius-wants-the-glory"
+          ]
+        },
+        {
+          "element": "reiter: Into Sempronius' camp",
+          "tag": "fact",
+          "facts": [
+            "sempronius-wants-the-glory"
+          ]
+        },
+        {
+          "element": "gedanke: At Sempronius' camp",
+          "tag": "fact",
+          "facts": [
+            "sempronius-wants-the-glory"
+          ]
+        },
+        {
+          "element": "The places of the camps",
+          "tag": "assumed",
+          "why": "Scipio's near Rivergaro, as Goldsworthy thinks; Sempronius beside him, Hannibal's in the plain"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rat-scipio",
+      "made_from": "47139d75e153",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 2. The Trebia from the hills to the Po, 30 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Scipio's portrait before his tent; he does not stand up. He speaks towards the other camp. Between the two camps a small group of recruits drills, clumsily.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "scipio",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "publius-scipio",
+          "do": [],
+          "where": "Before his tent",
+          "facts": [
+            "scipio-advises-against-battle"
+          ]
+        },
+        {
+          "id": "lager-sempronius",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "On the right",
+          "facts": [
+            "scipio-advises-against-battle"
+          ]
+        },
+        {
+          "id": "rekruten",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "turn"
+          ],
+          "where": "Between the camps",
+          "facts": [
+            "scipio-advises-against-battle"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Scipio",
+          "facts": [
+            "scipio-advises-against-battle"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a wounded man on his bed"
+      ],
+      "words": [
+        "Speech bubble: 'Ein Winter voller Übungen macht die Legionen besser!' Scipio, nach Polybios 3.70"
+      ],
+      "sources": [
+        {
+          "element": "scipio: Before his tent",
+          "tag": "fact",
+          "facts": [
+            "scipio-advises-against-battle"
+          ]
+        },
+        {
+          "element": "lager-sempronius: On the right",
+          "tag": "fact",
+          "facts": [
+            "scipio-advises-against-battle"
+          ]
+        },
+        {
+          "element": "rekruten: Between the camps",
+          "tag": "fact",
+          "facts": [
+            "scipio-advises-against-battle"
+          ]
+        },
+        {
+          "element": "worte: Beside Scipio",
+          "tag": "fact",
+          "facts": [
+            "scipio-advises-against-battle"
+          ]
+        },
+        {
+          "element": "The places of the camps",
+          "tag": "assumed",
+          "why": "Scipio's near Rivergaro, as Goldsworthy thinks; Sempronius beside him, Hannibal's in the plain"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rat-gruende",
+      "made_from": "7152b089b498",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 2. The Trebia from the hills to the Po, 30 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The answer of the other camp: red blocks step out of it, one after another, until the space between the camps is full. A smaller green shadow of Hannibal's foot lies beside them.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "appear"
+          ],
+          "where": "Before Sempronius' camp",
+          "facts": [
+            "goldsworthy-trebia-odds"
+          ]
+        },
+        {
+          "id": "lager-sempronius",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "On the right",
+          "facts": [
+            "goldsworthy-sempronius-reasonable"
+          ]
+        },
+        {
+          "id": "scipio",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "publius-scipio",
+          "do": [],
+          "where": "Before his tent",
+          "facts": [
+            "scipio-advises-against-battle"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Below the legions",
+          "facts": [
+            "goldsworthy-trebia-odds"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Each reason brings one more row",
+        "Cannot be drawn yet: a strength shown pale beside the real troops"
+      ],
+      "words": [
+        "Word on the map: 'Mehr Soldaten als Hannibal'"
+      ],
+      "sources": [
+        {
+          "element": "legionen: Before Sempronius' camp",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-trebia-odds"
+          ]
+        },
+        {
+          "element": "lager-sempronius: On the right",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-sempronius-reasonable"
+          ]
+        },
+        {
+          "element": "scipio: Before his tent",
+          "tag": "fact",
+          "facts": [
+            "scipio-advises-against-battle"
+          ]
+        },
+        {
+          "element": "wort: Below the legions",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-trebia-odds"
+          ]
+        },
+        {
+          "element": "The places of the camps",
+          "tag": "assumed",
+          "why": "Scipio's near Rivergaro, as Goldsworthy thinks; Sempronius beside him, Hannibal's in the plain"
+        },
+        {
+          "element": "Nearly all wanted this battle",
+          "tag": "fact",
+          "facts": [
+            "hoyos-everyone-wanted-the-trebia"
+          ]
+        },
+        {
+          "element": "His reasons were sound",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-sempronius-reasonable"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rat-ruhm",
+      "made_from": "a92e652dd950",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 2. The Trebia from the hills to the Po, 30 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The rows are gone; only the two camps are left, and the light leaves Scipio's.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "lager-sempronius",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "On the right",
+          "facts": [
+            "sempronius-wants-the-glory"
+          ]
+        },
+        {
+          "id": "scipio",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "publius-scipio",
+          "do": [],
+          "where": "Before his tent, in the shade",
+          "facts": [
+            "sempronius-wants-the-glory"
+          ]
+        },
+        {
+          "id": "gedanke",
+          "element": "sign.thought",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At Sempronius' camp",
+          "facts": [
+            "sempronius-wants-the-glory"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a portrait of Sempronius"
+      ],
+      "words": [
+        "Thought cloud: 'Der Ruhm gehört mir allein!' Sempronius, nach Polybios 3.70"
+      ],
+      "sources": [
+        {
+          "element": "lager-sempronius: On the right",
+          "tag": "fact",
+          "facts": [
+            "sempronius-wants-the-glory"
+          ]
+        },
+        {
+          "element": "scipio: Before his tent, in the shade",
+          "tag": "fact",
+          "facts": [
+            "sempronius-wants-the-glory"
+          ]
+        },
+        {
+          "element": "gedanke: At Sempronius' camp",
+          "tag": "fact",
+          "facts": [
+            "sempronius-wants-the-glory"
+          ]
+        },
+        {
+          "element": "The places of the camps",
+          "tag": "assumed",
+          "why": "Scipio's near Rivergaro, as Goldsworthy thinks; Sempronius beside him, Hannibal's in the plain"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rat-zweifel",
+      "made_from": "247c0bbe1988",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 2. The Trebia from the hills to the Po, 30 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The scene at the tent grows pale, like something told. A card names the man who told it, and who his friends were.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "scipio",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "publius-scipio",
+          "do": [],
+          "where": "Before his tent, pale",
+          "facts": [
+            "scipio-advises-against-battle"
+          ]
+        },
+        {
+          "id": "karte",
+          "element": "sign.source",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the lower edge",
+          "facts": [
+            "goldsworthy-scipio-advice-doubted"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a doubtful telling shown paler than what happens"
+      ],
+      "words": [
+        "Card with source: 'Polybios stand der Familie Scipio nahe.' Goldsworthy, The Punic Wars"
+      ],
+      "sources": [
+        {
+          "element": "scipio: Before his tent, pale",
+          "tag": "fact",
+          "facts": [
+            "scipio-advises-against-battle"
+          ]
+        },
+        {
+          "element": "karte: At the lower edge",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-scipio-advice-doubted"
+          ]
+        },
+        {
+          "element": "The places of the camps",
+          "tag": "assumed",
+          "why": "Scipio's near Rivergaro, as Goldsworthy thinks; Sempronius beside him, Hannibal's in the plain"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "plan-eile",
+      "made_from": "e2adeaede556",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 3. Hannibal's plain west of the river, 12 km wide",
+        "end": "The same: the camera stands still",
+        "why": "Cut to the other side: the same plain in which the battle will be fought, still empty"
+      },
+      "happens": "The other bank. Hannibal stands alone before his camp and looks east, to the river.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Before his camp",
+          "facts": [
+            "hannibal-wants-battle-at-the-trebia"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "In the west of the plain",
+          "facts": [
+            "hannibal-wants-battle-at-the-trebia"
+          ]
+        },
+        {
+          "id": "kelten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [],
+          "where": "Beside the camp",
+          "facts": [
+            "hannibal-wants-battle-at-the-trebia"
+          ]
+        },
+        {
+          "id": "gedanke",
+          "element": "sign.thought",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside him",
+          "facts": [
+            "hannibal-wants-battle-at-the-trebia"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Thought cloud: 'Jetzt, solange Scipio krank ist!' Hannibal, nach Polybios 3.70"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Before his camp",
+          "tag": "fact",
+          "facts": [
+            "hannibal-wants-battle-at-the-trebia"
+          ]
+        },
+        {
+          "element": "lager: In the west of the plain",
+          "tag": "fact",
+          "facts": [
+            "hannibal-wants-battle-at-the-trebia"
+          ]
+        },
+        {
+          "element": "kelten: Beside the camp",
+          "tag": "fact",
+          "facts": [
+            "hannibal-wants-battle-at-the-trebia"
+          ]
+        },
+        {
+          "element": "gedanke: Beside him",
+          "tag": "fact",
+          "facts": [
+            "hannibal-wants-battle-at-the-trebia"
+          ]
+        },
+        {
+          "element": "The plain and the place of the ford",
+          "tag": "assumed",
+          "why": "Goldsworthy puts Scipio's camp near Rivergaro and the plain west of the river; the exact field is ours"
+        },
+        {
+          "element": "The course of the brook",
+          "tag": "invented",
+          "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "plan-reiter",
+      "made_from": "c9a42d2bc327",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 3. Hannibal's plain west of the river, 12 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Green horsemen ride out over the plain and fill it from edge to edge. Beyond the river, small, stands the red horse: not half as many.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Over the whole plain",
+          "facts": [
+            "goldsworthy-trebia-odds"
+          ]
+        },
+        {
+          "id": "roemische-reiter",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [],
+          "where": "Beyond the river",
+          "facts": [
+            "goldsworthy-trebia-odds"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Before his camp",
+          "facts": [
+            "hannibal-wants-battle-at-the-trebia"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Label: 'Mehr als doppelt so viele Reiter'"
+      ],
+      "sources": [
+        {
+          "element": "reiter: Over the whole plain",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-trebia-odds"
+          ]
+        },
+        {
+          "element": "roemische-reiter: Beyond the river",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-trebia-odds"
+          ]
+        },
+        {
+          "element": "hannibal: Before his camp",
+          "tag": "fact",
+          "facts": [
+            "hannibal-wants-battle-at-the-trebia"
+          ]
+        },
+        {
+          "element": "The plain and the place of the ford",
+          "tag": "assumed",
+          "why": "Goldsworthy puts Scipio's camp near Rivergaro and the plain west of the river; the exact field is ours"
+        },
+        {
+          "element": "The course of the brook",
+          "tag": "invented",
+          "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
+        },
+        {
+          "element": "What he learned at the Ticinus",
+          "tag": "fact",
+          "facts": [
+            "livy-ticinus-lesson"
+          ]
+        },
+        {
+          "element": "More than ten thousand horse",
+          "tag": "fact",
+          "facts": [
+            "trebia-punic-numbers"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "plan-bach",
+      "made_from": "06769de2c5e1",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 3. Hannibal's plain west of the river, 12 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Hannibal rides along the brook. A few horsemen beside him ride down into it, and they are gone. He looks for them and does not find them.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Along the brook",
+          "facts": [
+            "mago-hidden-by-the-stream"
+          ]
+        },
+        {
+          "id": "probe",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fade"
+          ],
+          "where": "Down between the banks",
+          "tag": "invented",
+          "why": "That he tried it out is ours; the sources say only that he had found the place"
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The light rests on the thorns",
+        "Cannot be drawn yet: high banks one can look over",
+        "Cannot be drawn yet: men who vanish behind a bank"
+      ],
+      "words": [
+        "Name: 'Der Bach'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Along the brook",
+          "tag": "fact",
+          "facts": [
+            "mago-hidden-by-the-stream"
+          ]
+        },
+        {
+          "element": "probe: Down between the banks",
+          "tag": "invented",
+          "why": "That he tried it out is ours; the sources say only that he had found the place"
+        },
+        {
+          "element": "The plain and the place of the ford",
+          "tag": "assumed",
+          "why": "Goldsworthy puts Scipio's camp near Rivergaro and the plain west of the river; the exact field is ours"
+        },
+        {
+          "element": "The course of the brook",
+          "tag": "invented",
+          "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "plan-mago",
+      "made_from": "0d398442fd55",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 3. Hannibal's plain west of the river, 12 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Evening. Mago comes to his brother's tent. A small group steps forward; each man goes back to his unit and brings nine others with him.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Before his camp",
+          "facts": [
+            "mago-hidden-by-the-stream"
+          ]
+        },
+        {
+          "id": "mago",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "mago",
+          "do": [
+            "move"
+          ],
+          "where": "To his brother",
+          "facts": [
+            "mago-hidden-by-the-stream"
+          ]
+        },
+        {
+          "id": "fussvolk",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "Before them",
+          "facts": [
+            "mago-hidden-by-the-stream"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "Beside them",
+          "facts": [
+            "mago-hidden-by-the-stream"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the group",
+          "facts": [
+            "mago-hidden-by-the-stream"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "fact",
+        "facts": [
+          "mago-hidden-by-the-stream"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a portrait of Mago",
+        "Cannot be drawn yet: a group that grows man by man"
+      ],
+      "words": [
+        "Card for a new person: 'Mago'",
+        "Word on the map: '2.000 Mann'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Before his camp",
+          "tag": "fact",
+          "facts": [
+            "mago-hidden-by-the-stream"
+          ]
+        },
+        {
+          "element": "mago: To his brother",
+          "tag": "fact",
+          "facts": [
+            "mago-hidden-by-the-stream"
+          ]
+        },
+        {
+          "element": "fussvolk: Before them",
+          "tag": "fact",
+          "facts": [
+            "mago-hidden-by-the-stream"
+          ]
+        },
+        {
+          "element": "reiter: Beside them",
+          "tag": "fact",
+          "facts": [
+            "mago-hidden-by-the-stream"
+          ]
+        },
+        {
+          "element": "wort: Beside the group",
+          "tag": "fact",
+          "facts": [
+            "mago-hidden-by-the-stream"
+          ]
+        },
+        {
+          "element": "The plain and the place of the ford",
+          "tag": "assumed",
+          "why": "Goldsworthy puts Scipio's camp near Rivergaro and the plain west of the river; the exact field is ours"
+        },
+        {
+          "element": "The course of the brook",
+          "tag": "invented",
+          "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "plan-nacht",
+      "made_from": "89ceee7d5e52",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 3. Hannibal's plain west of the river, 12 km wide",
+        "end": "Rises once to the whole valley, 58 km wide, and stands still",
+        "why": "The viewer sees the danger come while the Romans sleep"
+      },
+      "happens": "Night and rain. The camera rises until the whole valley lies below. In every fold of the hills a thin thread of light starts to run; the threads meet, and all of them run into one river. In the brook, dark, lies Mago. In the red camps everybody sleeps.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "mago",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fade"
+          ],
+          "where": "Into the brook",
+          "facts": [
+            "mago-hidden-by-the-stream"
+          ]
+        },
+        {
+          "id": "lager-rom",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "East of the river, dark",
+          "facts": [
+            "trebia-mid-winter"
+          ]
+        },
+        {
+          "id": "lager-hannibal",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "In the west",
+          "facts": [
+            "mago-hidden-by-the-stream"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "mago-hidden-by-the-stream"
+        ]
+      },
+      "effects": [
+        "Weather: heavy rain; the water of the night swells the river (trebia-mid-winter)",
+        "Idea #842: the water takes hours to the ford; the water rises there only in the morning",
+        "Cannot be drawn yet: rain that runs down the valleys to the ford (#842)",
+        "Cannot be drawn yet: falling rain"
+      ],
+      "words": [
+        "Label: 'Mago'",
+        "Name: 'Trebia'"
+      ],
+      "sound": "Rain, for a while nothing else",
+      "sources": [
+        {
+          "element": "mago: Into the brook",
+          "tag": "fact",
+          "facts": [
+            "mago-hidden-by-the-stream"
+          ]
+        },
+        {
+          "element": "lager-rom: East of the river, dark",
+          "tag": "fact",
+          "facts": [
+            "trebia-mid-winter"
+          ]
+        },
+        {
+          "element": "lager-hannibal: In the west",
+          "tag": "fact",
+          "facts": [
+            "mago-hidden-by-the-stream"
+          ]
+        },
+        {
+          "element": "The plain and the place of the ford",
+          "tag": "assumed",
+          "why": "Goldsworthy puts Scipio's camp near Rivergaro and the plain west of the river; the exact field is ours"
+        },
+        {
+          "element": "The course of the brook",
+          "tag": "invented",
+          "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
+        },
+        {
+          "element": "How fast the water runs, and where it rained",
+          "tag": "assumed",
+          "why": "The lab reckoned half of the water needs up to 9 hours to the ford; hours of rain and speed are assumed"
+        },
+        {
+          "element": "Rain in the hills",
+          "tag": "assumed",
+          "why": "Polybius 3.72 is said to name the high ground; a fact for it is still missing"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "morgen-numider",
+      "made_from": "6619f3370fe4",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 4. Both banks of the Trebia, 20 km wide",
+        "end": "The same: the camera stands still",
+        "why": "Both banks in one picture: the bait, the bite, and the river between"
+      },
+      "happens": "First light. A swarm of green riders goes through the river, up to the red ramparts, throws, and wheels away.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "numider",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Over the river to the Roman camps",
+          "facts": [
+            "numidians-lure-the-romans-out"
+          ]
+        },
+        {
+          "id": "lager-scipio",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "On the hills",
+          "facts": [
+            "numidians-lure-the-romans-out"
+          ]
+        },
+        {
+          "id": "lager-sempronius",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "Beside it",
+          "facts": [
+            "numidians-lure-the-romans-out"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "first light",
+        "sure": "fact",
+        "facts": [
+          "numidians-lure-the-romans-out"
+        ]
+      },
+      "effects": [
+        "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
+        "Cannot be drawn yet: falling snow over a grey field"
+      ],
+      "words": [
+        "Label: 'Numider'"
+      ],
+      "sound": "Hooves in water",
+      "sources": [
+        {
+          "element": "numider: Over the river to the Roman camps",
+          "tag": "fact",
+          "facts": [
+            "numidians-lure-the-romans-out"
+          ]
+        },
+        {
+          "element": "lager-scipio: On the hills",
+          "tag": "fact",
+          "facts": [
+            "numidians-lure-the-romans-out"
+          ]
+        },
+        {
+          "element": "lager-sempronius: Beside it",
+          "tag": "fact",
+          "facts": [
+            "numidians-lure-the-romans-out"
+          ]
+        },
+        {
+          "element": "The places of the camps",
+          "tag": "assumed",
+          "why": "Scipio's near Rivergaro, as Goldsworthy thinks; Sempronius beside him, Hannibal's in the plain"
+        },
+        {
+          "element": "Mago lies hidden since the night",
+          "tag": "fact",
+          "facts": [
+            "mago-hidden-by-the-stream"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "morgen-befehl",
+      "made_from": "4c9776531f30",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 4. Both banks of the Trebia, 20 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The gates open. First the horse, then the javelin men, then row after row of legions. Behind them cooking fires burn on, with nobody at them.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "After the Numidians to the river",
+          "facts": [
+            "numidians-lure-the-romans-out"
+          ]
+        },
+        {
+          "id": "speerwerfer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Behind them",
+          "facts": [
+            "numidians-lure-the-romans-out"
+          ]
+        },
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Out of both camps",
+          "facts": [
+            "numidians-lure-the-romans-out"
+          ]
+        },
+        {
+          "id": "numider",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "rout"
+          ],
+          "where": "Back to the river",
+          "facts": [
+            "numidians-lure-the-romans-out"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "It follows the first light in Polybius (numidians-lure-the-romans-out)."
+      },
+      "effects": [
+        "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
+        "They start fast and get slower",
+        "Cannot be drawn yet: full pots left on the fires",
+        "Cannot be drawn yet: falling snow over a grey field"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "reiter: After the Numidians to the river",
+          "tag": "fact",
+          "facts": [
+            "numidians-lure-the-romans-out"
+          ]
+        },
+        {
+          "element": "speerwerfer: Behind them",
+          "tag": "fact",
+          "facts": [
+            "numidians-lure-the-romans-out"
+          ]
+        },
+        {
+          "element": "legionen: Out of both camps",
+          "tag": "fact",
+          "facts": [
+            "numidians-lure-the-romans-out"
+          ]
+        },
+        {
+          "element": "numider: Back to the river",
+          "tag": "fact",
+          "facts": [
+            "numidians-lure-the-romans-out"
+          ]
+        },
+        {
+          "element": "The places of the camps",
+          "tag": "assumed",
+          "why": "Scipio's near Rivergaro, as Goldsworthy thinks; Sempronius beside him, Hannibal's in the plain"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "morgen-lockt",
+      "made_from": "ea547ee34596",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 4. Both banks of the Trebia, 20 km wide",
+        "end": "Goes down once to the ford, 5 km wide, and stands still",
+        "why": "The dive to the ford, the same view as at the beginning"
+      },
+      "happens": "Down to the ford. The green swarm turns, strikes, turns away again, always a little nearer to the water, and then it is on the other side. The red rows go in after it. It is the first picture of the episode, and the river is wider now.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "numider",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "On the west bank",
+          "facts": [
+            "numidians-lure-the-romans-out"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Into the ford and through it",
+          "facts": [
+            "trebia-mid-winter"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "It follows the first light in Polybius (numidians-lure-the-romans-out)."
+      },
+      "effects": [
+        "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
+        "The threads of light from the night arrive in the river here (idea #842)",
+        "Cannot be drawn yet: men who wade up to the breast",
+        "Cannot be drawn yet: a river in flood: wide, fast and brown",
+        "Cannot be drawn yet: falling snow over a grey field"
+      ],
+      "words": [
+        "Label: 'Die Trebia steigt'"
+      ],
+      "sound": "Water, loud",
+      "sources": [
+        {
+          "element": "numider: On the west bank",
+          "tag": "fact",
+          "facts": [
+            "numidians-lure-the-romans-out"
+          ]
+        },
+        {
+          "element": "roemer: Into the ford and through it",
+          "tag": "fact",
+          "facts": [
+            "trebia-mid-winter"
+          ]
+        },
+        {
+          "element": "The plain and the place of the ford",
+          "tag": "assumed",
+          "why": "Goldsworthy puts Scipio's camp near Rivergaro and the plain west of the river; the exact field is ours"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "morgen-kaelte",
+      "made_from": "1e7c737a2e8b",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 4. Both banks of the Trebia, 20 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "On the west bank row after row climbs out and stops. Spears fall into the grass. More and more red stands there, and it hardly moves.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Out of the river onto the west bank",
+          "facts": [
+            "carthaginians-warm-and-fed"
+          ]
+        },
+        {
+          "id": "letzte",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Still in the ford",
+          "facts": [
+            "trebia-mid-winter"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "It follows the first light in Polybius (numidians-lure-the-romans-out)."
+      },
+      "effects": [
+        "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
+        "Cannot be drawn yet: men who wade up to the breast",
+        "Cannot be drawn yet: men who shiver and drop their weapons",
+        "Cannot be drawn yet: falling snow over a grey field"
+      ],
+      "words": [],
+      "sound": "Wind, coughing",
+      "sources": [
+        {
+          "element": "roemer: Out of the river onto the west bank",
+          "tag": "fact",
+          "facts": [
+            "carthaginians-warm-and-fed"
+          ]
+        },
+        {
+          "element": "letzte: Still in the ford",
+          "tag": "fact",
+          "facts": [
+            "trebia-mid-winter"
+          ]
+        },
+        {
+          "element": "The plain and the place of the ford",
+          "tag": "assumed",
+          "why": "Goldsworthy puts Scipio's camp near Rivergaro and the plain west of the river; the exact field is ours"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "morgen-feuer",
+      "made_from": "3e5d42d3a8d3",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 5. Hannibal's plain west of the river, 12 km wide, as in scene 3",
+        "end": "The same: the camera stands still",
+        "why": "Cut to the other bank; from here fourteen beats in one picture, to the end of the battle"
+      },
+      "happens": "Warm light in the west. Green men sit at the fires, eat, rub their arms with oil. Far off, at the right edge, the first red comes out of the water. Then Hannibal lifts his arm, and the green men get up.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "Before the tents",
+          "facts": [
+            "carthaginians-warm-and-fed"
+          ]
+        },
+        {
+          "id": "karthager",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From the fires onto the plain",
+          "facts": [
+            "carthaginians-warm-and-fed"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Before them",
+          "facts": [
+            "carthaginians-warm-and-fed"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "At the river, small",
+          "facts": [
+            "carthaginians-warm-and-fed"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "It follows the first light in Polybius (numidians-lure-the-romans-out)."
+      },
+      "effects": [
+        "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
+        "The only warm light in the picture is his",
+        "Cannot be drawn yet: men who sit, eat and rub themselves with oil",
+        "Cannot be drawn yet: falling snow over a grey field"
+      ],
+      "words": [],
+      "sound": "Fire, quiet voices",
+      "sources": [
+        {
+          "element": "feuer: Before the tents",
+          "tag": "fact",
+          "facts": [
+            "carthaginians-warm-and-fed"
+          ]
+        },
+        {
+          "element": "karthager: From the fires onto the plain",
+          "tag": "fact",
+          "facts": [
+            "carthaginians-warm-and-fed"
+          ]
+        },
+        {
+          "element": "hannibal: Before them",
+          "tag": "fact",
+          "facts": [
+            "carthaginians-warm-and-fed"
+          ]
+        },
+        {
+          "element": "roemer: At the river, small",
+          "tag": "fact",
+          "facts": [
+            "carthaginians-warm-and-fed"
+          ]
+        },
+        {
+          "element": "The plain and the place of the ford",
+          "tag": "assumed",
+          "why": "Goldsworthy puts Scipio's camp near Rivergaro and the plain west of the river; the exact field is ours"
+        },
+        {
+          "element": "The course of the brook",
+          "tag": "invented",
+          "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "morgen-tajo",
+      "made_from": "3cd1de52a722",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 5. Hannibal's plain west of the river, 12 km wide, as in scene 3",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "For three seconds a pale picture lies over the river: green men strike at others in the water, as at the Tagus. It goes, and nobody disturbs the red men. They come across, and behind them the water closes the way.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "karthager",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "A long line in the west",
+          "facts": [
+            "carthaginians-warm-and-fed"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Behind his line",
+          "facts": [
+            "carthaginians-warm-and-fed"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "With their backs to the river",
+          "facts": [
+            "carthaginians-warm-and-fed"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Before the Romans",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "It follows the first light in Polybius (numidians-lure-the-romans-out)."
+      },
+      "effects": [
+        "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
+        "Cannot be drawn yet: a pale memory of episode 1 laid over the picture",
+        "Cannot be drawn yet: falling snow over a grey field"
+      ],
+      "words": [
+        "Word on the map: 'Der Fluss im Rücken'"
+      ],
+      "sources": [
+        {
+          "element": "karthager: A long line in the west",
+          "tag": "fact",
+          "facts": [
+            "carthaginians-warm-and-fed"
+          ]
+        },
+        {
+          "element": "hannibal: Behind his line",
+          "tag": "fact",
+          "facts": [
+            "carthaginians-warm-and-fed"
+          ]
+        },
+        {
+          "element": "roemer: With their backs to the river",
+          "tag": "fact",
+          "facts": [
+            "carthaginians-warm-and-fed"
+          ]
+        },
+        {
+          "element": "wort: Before the Romans",
+          "tag": "fact",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "element": "The plain and the place of the ford",
+          "tag": "assumed",
+          "why": "Goldsworthy puts Scipio's camp near Rivergaro and the plain west of the river; the exact field is ours"
+        },
+        {
+          "element": "The battle on the Tagus",
+          "tag": "fact",
+          "facts": [
+            "polybius-battle-on-the-tagus"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "linie-roemer",
+      "made_from": "ff9636cd5b65",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 5. Hannibal's plain west of the river, 12 km wide, as in scene 3",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The red lines form, slowly and exactly: six blocks wide, three deep, light troops in front. On each side one small block of horse.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Three lines before the river",
+          "facts": [
+            "polybius-trebia-roman-numbers"
+          ]
+        },
+        {
+          "id": "speerwerfer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "In front of them",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "One block on each wing",
+          "facts": [
+            "polybius-trebia-roman-numbers"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the lines",
+          "facts": [
+            "polybius-trebia-roman-numbers"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "late morning",
+        "sure": "assumed",
+        "why": "It follows the first light in Polybius (numidians-lure-the-romans-out)."
+      },
+      "effects": [
+        "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
+        "Each part lights up when the voice names it",
+        "Cannot be drawn yet: falling snow over a grey field"
+      ],
+      "words": [
+        "Number: 'Rund 36.000 zu Fuß'",
+        "Name: 'Der Bach'"
+      ],
+      "sources": [
+        {
+          "element": "legionen: Three lines before the river",
+          "tag": "fact",
+          "facts": [
+            "polybius-trebia-roman-numbers"
+          ]
+        },
+        {
+          "element": "speerwerfer: In front of them",
+          "tag": "fact",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "element": "reiter: One block on each wing",
+          "tag": "fact",
+          "facts": [
+            "polybius-trebia-roman-numbers"
+          ]
+        },
+        {
+          "element": "wort: Beside the lines",
+          "tag": "fact",
+          "facts": [
+            "polybius-trebia-roman-numbers"
+          ]
+        },
+        {
+          "element": "The plain and the place of the ford",
+          "tag": "assumed",
+          "why": "Goldsworthy puts Scipio's camp near Rivergaro and the plain west of the river; the exact field is ours"
+        },
+        {
+          "element": "The course of the brook",
+          "tag": "invented",
+          "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
+        },
+        {
+          "element": "Number of blocks and their exact places",
+          "tag": "invented",
+          "why": "The sources give the order of the lines; one block stands for about 2,000 men"
+        },
+        {
+          "element": "Livy has a few more",
+          "tag": "fact",
+          "facts": [
+            "livy-trebia-roman-numbers"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "linie-hannibal",
+      "made_from": "679c84e9e7fa",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 5. Hannibal's plain west of the river, 12 km wide, as in scene 3",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The green line grows thin and long, longer than the red one. Slingers and spearmen in front. Then the wings fill with horse, block after block, and before each wing elephants step forward.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "fussvolk",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "One long line",
+          "facts": [
+            "trebia-punic-numbers"
+          ]
+        },
+        {
+          "id": "leichte",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "In front",
+          "facts": [
+            "trebia-punic-numbers"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "On both wings",
+          "facts": [
+            "trebia-punic-numbers"
+          ]
+        },
+        {
+          "id": "elefanten",
+          "element": "elephant",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Before both wings",
+          "facts": [
+            "trebia-punic-numbers"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Behind the centre",
+          "facts": [
+            "trebia-punic-numbers"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "Opposite",
+          "facts": [
+            "polybius-trebia-roman-numbers"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "late morning",
+        "sure": "assumed",
+        "why": "It follows the first light in Polybius (numidians-lure-the-romans-out)."
+      },
+      "effects": [
+        "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
+        "Cannot be drawn yet: Gauls and Iberians who can be told apart in the green line",
+        "Cannot be drawn yet: falling snow over a grey field"
+      ],
+      "words": [
+        "Label: 'Mehr als 10.000 Reiter'"
+      ],
+      "sound": "Elephants",
+      "sources": [
+        {
+          "element": "fussvolk: One long line",
+          "tag": "fact",
+          "facts": [
+            "trebia-punic-numbers"
+          ]
+        },
+        {
+          "element": "leichte: In front",
+          "tag": "fact",
+          "facts": [
+            "trebia-punic-numbers"
+          ]
+        },
+        {
+          "element": "reiter: On both wings",
+          "tag": "fact",
+          "facts": [
+            "trebia-punic-numbers"
+          ]
+        },
+        {
+          "element": "elefanten: Before both wings",
+          "tag": "fact",
+          "facts": [
+            "trebia-punic-numbers"
+          ]
+        },
+        {
+          "element": "hannibal: Behind the centre",
+          "tag": "fact",
+          "facts": [
+            "trebia-punic-numbers"
+          ]
+        },
+        {
+          "element": "roemer: Opposite",
+          "tag": "fact",
+          "facts": [
+            "polybius-trebia-roman-numbers"
+          ]
+        },
+        {
+          "element": "The plain and the place of the ford",
+          "tag": "assumed",
+          "why": "Goldsworthy puts Scipio's camp near Rivergaro and the plain west of the river; the exact field is ours"
+        },
+        {
+          "element": "The course of the brook",
+          "tag": "invented",
+          "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
+        },
+        {
+          "element": "Number of blocks and their exact places",
+          "tag": "invented",
+          "why": "The sources give the order of the lines; one block stands for about 2,000 men"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "linie-vormarsch",
+      "made_from": "b0a3bf60af4d",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 5. Hannibal's plain west of the river, 12 km wide, as in scene 3",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The red lines walk, in step. Hannibal does not move. They come to the brook, they pass it on their left, and not one head turns. Between the thorns something green breathes.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Westwards over the plain, past the brook",
+          "facts": [
+            "trebia-mid-winter"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "On the wings",
+          "facts": [
+            "polybius-trebia-roman-numbers"
+          ]
+        },
+        {
+          "id": "karthager",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "They wait",
+          "facts": [
+            "goldsworthy-trebia-odds"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Behind his line",
+          "facts": [
+            "goldsworthy-trebia-odds"
+          ]
+        },
+        {
+          "id": "mago",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "In the brook",
+          "facts": [
+            "mago-hidden-by-the-stream"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "about noon",
+        "sure": "assumed",
+        "why": "It follows the first light in Polybius (numidians-lure-the-romans-out)."
+      },
+      "effects": [
+        "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
+        "Ten seconds without a voice while they pass",
+        "The light stays with Mago for a moment, then lets him go dark",
+        "Cannot be drawn yet: men hidden between banks and thorns",
+        "Cannot be drawn yet: falling snow over a grey field"
+      ],
+      "words": [
+        "Label: 'Mago'",
+        "Name: 'Der Bach'"
+      ],
+      "sound": "Steps of thousands, no trumpet",
+      "sources": [
+        {
+          "element": "legionen: Westwards over the plain, past the brook",
+          "tag": "fact",
+          "facts": [
+            "trebia-mid-winter"
+          ]
+        },
+        {
+          "element": "reiter: On the wings",
+          "tag": "fact",
+          "facts": [
+            "polybius-trebia-roman-numbers"
+          ]
+        },
+        {
+          "element": "karthager: They wait",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-trebia-odds"
+          ]
+        },
+        {
+          "element": "hannibal: Behind his line",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-trebia-odds"
+          ]
+        },
+        {
+          "element": "mago: In the brook",
+          "tag": "fact",
+          "facts": [
+            "mago-hidden-by-the-stream"
+          ]
+        },
+        {
+          "element": "The plain and the place of the ford",
+          "tag": "assumed",
+          "why": "Goldsworthy puts Scipio's camp near Rivergaro and the plain west of the river; the exact field is ours"
+        },
+        {
+          "element": "The course of the brook",
+          "tag": "invented",
+          "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
+        },
+        {
+          "element": "Number of blocks and their exact places",
+          "tag": "invented",
+          "why": "The sources give the order of the lines; one block stands for about 2,000 men"
+        },
+        {
+          "element": "Nobody knew of the men in the brook",
+          "tag": "fact",
+          "facts": [
+            "livy-velites-turn-the-elephants"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "kampf-leichte",
+      "made_from": "a00530e1fba4",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 5. Hannibal's plain west of the river, 12 km wide, as in scene 3",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The light troops meet. From the green side it hails; from the red side comes one spear, then another. The red javelin men go back through the gaps.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "speerwerfer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "fight",
+            "rout"
+          ],
+          "where": "Before the legions, then back",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "id": "schleuderer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Before Hannibal's line",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "Behind them",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "about noon",
+        "sure": "assumed",
+        "why": "It follows the first light in Polybius (numidians-lure-the-romans-out)."
+      },
+      "effects": [
+        "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
+        "20 seconds, longer than its words; stones and spears fly",
+        "Cannot be drawn yet: falling snow over a grey field"
+      ],
+      "words": [],
+      "sound": "Slings",
+      "sources": [
+        {
+          "element": "speerwerfer: Before the legions, then back",
+          "tag": "fact",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "element": "schleuderer: Before Hannibal's line",
+          "tag": "fact",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "element": "legionen: Behind them",
+          "tag": "fact",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "element": "The plain and the place of the ford",
+          "tag": "assumed",
+          "why": "Goldsworthy puts Scipio's camp near Rivergaro and the plain west of the river; the exact field is ours"
+        },
+        {
+          "element": "The course of the brook",
+          "tag": "invented",
+          "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
+        },
+        {
+          "element": "Number of blocks and their exact places",
+          "tag": "invented",
+          "why": "The sources give the order of the lines; one block stands for about 2,000 men"
+        },
+        {
+          "element": "They had thrown most of their spears already",
+          "tag": "fact",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "kampf-reiter",
+      "made_from": "020e4bb29f73",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 5. Hannibal's plain west of the river, 12 km wide, as in scene 3",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Both green wings start in the same moment. The small red blocks hold for a breath, then their horses shy at the elephants and they run. The long red line stands with both its sides open.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "From both wings into the red horse",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "id": "roemische-reiter",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "fight",
+            "rout"
+          ],
+          "where": "Back to the river",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "id": "elefanten",
+          "element": "elephant",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Before the wings",
+          "facts": [
+            "livy-velites-turn-the-elephants"
+          ]
+        },
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "In the middle, now alone",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "after noon",
+        "sure": "assumed",
+        "why": "It follows the first light in Polybius (numidians-lure-the-romans-out)."
+      },
+      "effects": [
+        "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
+        "The open sides light up for two seconds",
+        "Cannot be drawn yet: horses that shy",
+        "Cannot be drawn yet: falling snow over a grey field"
+      ],
+      "words": [],
+      "sound": "Hooves from both sides",
+      "sources": [
+        {
+          "element": "reiter: From both wings into the red horse",
+          "tag": "fact",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "element": "roemische-reiter: Back to the river",
+          "tag": "fact",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "element": "elefanten: Before the wings",
+          "tag": "fact",
+          "facts": [
+            "livy-velites-turn-the-elephants"
+          ]
+        },
+        {
+          "element": "legionen: In the middle, now alone",
+          "tag": "fact",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "element": "The plain and the place of the ford",
+          "tag": "assumed",
+          "why": "Goldsworthy puts Scipio's camp near Rivergaro and the plain west of the river; the exact field is ours"
+        },
+        {
+          "element": "The course of the brook",
+          "tag": "invented",
+          "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
+        },
+        {
+          "element": "Number of blocks and their exact places",
+          "tag": "invented",
+          "why": "The sources give the order of the lines; one block stands for about 2,000 men"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "kampf-mitte",
+      "made_from": "fd03bab64682",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 5. Hannibal's plain west of the river, 12 km wide, as in scene 3",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "In the middle the lines are one knot. Red pushes, green gives a step, green pushes back. At the edge javelin men run at an elephant, and the elephant turns round.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "fight"
+          ],
+          "where": "Against Hannibal's centre",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "id": "fussvolk",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "fight"
+          ],
+          "where": "They hold, step by step",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "id": "elefanten",
+          "element": "elephant",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Back, away from the javelin men",
+          "facts": [
+            "livy-velites-turn-the-elephants"
+          ]
+        },
+        {
+          "id": "speerwerfer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "fight"
+          ],
+          "where": "At the elephants",
+          "facts": [
+            "livy-velites-turn-the-elephants"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "fight"
+          ],
+          "where": "On both sides of the red line",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "after noon",
+        "sure": "assumed",
+        "why": "It follows the first light in Polybius (numidians-lure-the-romans-out)."
+      },
+      "effects": [
+        "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
+        "The long middle of the battle: 40 seconds without a voice. The snow gets thicker",
+        "Cannot be drawn yet: elephants that turn on their own men",
+        "Cannot be drawn yet: falling snow over a grey field"
+      ],
+      "words": [
+        "Name: 'Der Bach'"
+      ],
+      "sources": [
+        {
+          "element": "legionen: Against Hannibal's centre",
+          "tag": "fact",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "element": "fussvolk: They hold, step by step",
+          "tag": "fact",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "element": "elefanten: Back, away from the javelin men",
+          "tag": "fact",
+          "facts": [
+            "livy-velites-turn-the-elephants"
+          ]
+        },
+        {
+          "element": "speerwerfer: At the elephants",
+          "tag": "fact",
+          "facts": [
+            "livy-velites-turn-the-elephants"
+          ]
+        },
+        {
+          "element": "reiter: On both sides of the red line",
+          "tag": "fact",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "element": "The plain and the place of the ford",
+          "tag": "assumed",
+          "why": "Goldsworthy puts Scipio's camp near Rivergaro and the plain west of the river; the exact field is ours"
+        },
+        {
+          "element": "The course of the brook",
+          "tag": "invented",
+          "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
+        },
+        {
+          "element": "Number of blocks and their exact places",
+          "tag": "invented",
+          "why": "The sources give the order of the lines; one block stands for about 2,000 men"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "kampf-mago",
+      "made_from": "9908a5b4adff",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 5. Hannibal's plain west of the river, 12 km wide, as in scene 3",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The thorns move. Out of the brook green comes, a few, then hundreds, on foot and on horse, behind the backs of the last red row. The last row turns round, and there is no one behind them to help.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "mago-fuss",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Out of the brook into the Roman rear",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "id": "mago-reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Beside them",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "turn",
+            "fight"
+          ],
+          "where": "The last row turns",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "id": "fussvolk",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "fight"
+          ],
+          "where": "In front",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Behind his line",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "after noon",
+        "sure": "assumed",
+        "why": "It follows the first light in Polybius (numidians-lure-the-romans-out)."
+      },
+      "effects": [
+        "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
+        "The voice stops. Three seconds in which only the viewer sees him",
+        "His way is seen as a trail in the grass",
+        "Cannot be drawn yet: men who rise out of a brook",
+        "Cannot be drawn yet: falling snow over a grey field"
+      ],
+      "words": [
+        "Label: 'Mago'"
+      ],
+      "sound": "Silence, then one horn from behind",
+      "sources": [
+        {
+          "element": "mago-fuss: Out of the brook into the Roman rear",
+          "tag": "fact",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "element": "mago-reiter: Beside them",
+          "tag": "fact",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "element": "legionen: The last row turns",
+          "tag": "fact",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "element": "fussvolk: In front",
+          "tag": "fact",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "element": "hannibal: Behind his line",
+          "tag": "fact",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "element": "The plain and the place of the ford",
+          "tag": "assumed",
+          "why": "Goldsworthy puts Scipio's camp near Rivergaro and the plain west of the river; the exact field is ours"
+        },
+        {
+          "element": "The course of the brook",
+          "tag": "invented",
+          "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
+        },
+        {
+          "element": "Number of blocks and their exact places",
+          "tag": "invented",
+          "why": "The sources give the order of the lines; one block stands for about 2,000 men"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "kampf-fluegel",
+      "made_from": "be42f9291589",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 5. Hannibal's plain west of the river, 12 km wide, as in scene 3",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The ends of the red line crumble. Blocks turn into groups, groups into single men, and all of them run the way they came in the morning: to the water.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "fluegel",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "rout"
+          ],
+          "where": "From both wings to the river",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "id": "mitte",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "fight"
+          ],
+          "where": "They hold on",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "id": "elefanten",
+          "element": "elephant",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Against the wings",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "id": "leichte",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "On both sides",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Behind those who run",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "afternoon",
+        "sure": "assumed",
+        "why": "It follows the first light in Polybius (numidians-lure-the-romans-out)."
+      },
+      "effects": [
+        "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
+        "The unit falls apart from behind",
+        "Cannot be drawn yet: falling snow over a grey field"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "fluegel: From both wings to the river",
+          "tag": "fact",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "element": "mitte: They hold on",
+          "tag": "fact",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "element": "elefanten: Against the wings",
+          "tag": "fact",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "element": "leichte: On both sides",
+          "tag": "fact",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "element": "reiter: Behind those who run",
+          "tag": "fact",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "element": "The plain and the place of the ford",
+          "tag": "assumed",
+          "why": "Goldsworthy puts Scipio's camp near Rivergaro and the plain west of the river; the exact field is ours"
+        },
+        {
+          "element": "The course of the brook",
+          "tag": "invented",
+          "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
+        },
+        {
+          "element": "Number of blocks and their exact places",
+          "tag": "invented",
+          "why": "The sources give the order of the lines; one block stands for about 2,000 men"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "kampf-durchbruch",
+      "made_from": "b1a56428292a",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 5. Hannibal's plain west of the river, 12 km wide, as in scene 3",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "One piece of the red middle does not turn round. It goes forward, through blue, through green, and suddenly there is empty grass before it. It closes its rows, looks back once, and marches off.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "mitte",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "fight",
+            "move"
+          ],
+          "where": "Through the line, then away to Placentia",
+          "facts": [
+            "trebia-rout"
+          ]
+        },
+        {
+          "id": "kelten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "fight",
+            "die"
+          ],
+          "where": "In their way",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "id": "afrikaner",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "rout"
+          ],
+          "where": "Beside them",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "id": "mago",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "In the rear",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside them",
+          "facts": [
+            "trebia-rout"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "afternoon",
+        "sure": "assumed",
+        "why": "It follows the first light in Polybius (numidians-lure-the-romans-out)."
+      },
+      "effects": [
+        "Weather: rain; the river and the storm bar the way back (trebia-rout, livy-velites-turn-the-elephants)",
+        "Cannot be drawn yet: falling rain"
+      ],
+      "words": [
+        "Number: 'Etwa 10.000 Mann'"
+      ],
+      "sound": "Rain; the noise of the battle stays behind them",
+      "sources": [
+        {
+          "element": "mitte: Through the line, then away to Placentia",
+          "tag": "fact",
+          "facts": [
+            "trebia-rout"
+          ]
+        },
+        {
+          "element": "kelten: In their way",
+          "tag": "fact",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "element": "afrikaner: Beside them",
+          "tag": "fact",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "element": "mago: In the rear",
+          "tag": "fact",
+          "facts": [
+            "trebia-wings-break"
+          ]
+        },
+        {
+          "element": "wort: Beside them",
+          "tag": "fact",
+          "facts": [
+            "trebia-rout"
+          ]
+        },
+        {
+          "element": "The plain and the place of the ford",
+          "tag": "assumed",
+          "why": "Goldsworthy puts Scipio's camp near Rivergaro and the plain west of the river; the exact field is ours"
+        },
+        {
+          "element": "The course of the brook",
+          "tag": "invented",
+          "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
+        },
+        {
+          "element": "Number of blocks and their exact places",
+          "tag": "invented",
+          "why": "The sources give the order of the lines; one block stands for about 2,000 men"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "kampf-ufer",
+      "made_from": "45027840234d",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 5. Hannibal's plain west of the river, 12 km wide, as in scene 3",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The river. Red men stand along it and do not go in. Behind them come horsemen and elephants. A few jump. The water is as fast as in the morning, and nobody is on the other bank.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "rout",
+            "die"
+          ],
+          "where": "Along the bank and in the water",
+          "facts": [
+            "trebia-rout"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Behind them",
+          "facts": [
+            "trebia-rout"
+          ]
+        },
+        {
+          "id": "elefanten",
+          "element": "elephant",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Among them",
+          "facts": [
+            "trebia-rout"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "afternoon",
+        "sure": "assumed",
+        "why": "It follows the first light in Polybius (numidians-lure-the-romans-out)."
+      },
+      "effects": [
+        "Weather: rain",
+        "Shown from above, never close; the voice speaks into the noise of the water",
+        "Cannot be drawn yet: a river in flood: wide, fast and brown",
+        "Cannot be drawn yet: men carried off by the water",
+        "Cannot be drawn yet: falling rain"
+      ],
+      "words": [],
+      "sound": "Water",
+      "sources": [
+        {
+          "element": "roemer: Along the bank and in the water",
+          "tag": "fact",
+          "facts": [
+            "trebia-rout"
+          ]
+        },
+        {
+          "element": "reiter: Behind them",
+          "tag": "fact",
+          "facts": [
+            "trebia-rout"
+          ]
+        },
+        {
+          "element": "elefanten: Among them",
+          "tag": "fact",
+          "facts": [
+            "trebia-rout"
+          ]
+        },
+        {
+          "element": "The plain and the place of the ford",
+          "tag": "assumed",
+          "why": "Goldsworthy puts Scipio's camp near Rivergaro and the plain west of the river; the exact field is ours"
+        },
+        {
+          "element": "Number of blocks and their exact places",
+          "tag": "invented",
+          "why": "The sources give the order of the lines; one block stands for about 2,000 men"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "nacht-sieg",
+      "made_from": "243d43567073",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 5. Hannibal's plain west of the river, 12 km wide, as in scene 3",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Dusk. The rain turns to snow. Green and blue stand among many dark shapes; there is no cheering. Then one of the elephants sinks down, and another.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "On the field",
+          "facts": [
+            "trebia-rout"
+          ]
+        },
+        {
+          "id": "sieger",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "Behind him",
+          "facts": [
+            "trebia-rout"
+          ]
+        },
+        {
+          "id": "elefanten",
+          "element": "elephant",
+          "side": "carthage",
+          "do": [
+            "fade"
+          ],
+          "where": "On the field",
+          "facts": [
+            "elephants-die-after-trebia"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "die"
+          ],
+          "where": "Beside them",
+          "facts": [
+            "elephants-die-after-trebia"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: rain that turns to snow (elephants-die-after-trebia)",
+        "Cannot be drawn yet: elephants and horses that lie down and die",
+        "Cannot be drawn yet: snow that covers the fallen",
+        "Cannot be drawn yet: falling snow over a grey field"
+      ],
+      "words": [],
+      "sound": "Almost nothing",
+      "sources": [
+        {
+          "element": "hannibal: On the field",
+          "tag": "fact",
+          "facts": [
+            "trebia-rout"
+          ]
+        },
+        {
+          "element": "sieger: Behind him",
+          "tag": "fact",
+          "facts": [
+            "trebia-rout"
+          ]
+        },
+        {
+          "element": "elefanten: On the field",
+          "tag": "fact",
+          "facts": [
+            "elephants-die-after-trebia"
+          ]
+        },
+        {
+          "element": "reiter: Beside them",
+          "tag": "fact",
+          "facts": [
+            "elephants-die-after-trebia"
+          ]
+        },
+        {
+          "element": "The plain and the place of the ford",
+          "tag": "assumed",
+          "why": "Goldsworthy puts Scipio's camp near Rivergaro and the plain west of the river; the exact field is ours"
+        },
+        {
+          "element": "The course of the brook",
+          "tag": "invented",
+          "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
+        },
+        {
+          "element": "Mostly Celts fell on Hannibal's side",
+          "tag": "fact",
+          "facts": [
+            "trebia-rout"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "nacht-floesse",
+      "made_from": "c28067c640db",
+      "stage": "trebia",
+      "camera": {
+        "start": "Scene 5. Hannibal's plain west of the river, 12 km wide, as in scene 3",
+        "end": "Rises once to the whole river, 30 km wide, as in scene 2",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Night and rain. The camera rises to the whole river. Dark rafts lie on it; on the bank a long red row without torches goes north, to Placentia. In the green camp one fire, and nobody gets up.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "floesse",
+          "element": "boat",
+          "side": "neutral",
+          "do": [
+            "move"
+          ],
+          "where": "On the river",
+          "facts": [
+            "livy-romans-to-placentia-and-cremona"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Along the river to Placentia",
+          "facts": [
+            "livy-romans-to-placentia-and-cremona"
+          ]
+        },
+        {
+          "id": "scipio",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "publius-scipio",
+          "do": [
+            "move"
+          ],
+          "where": "At its head",
+          "facts": [
+            "livy-romans-to-placentia-and-cremona"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "In Hannibal's camp",
+          "tag": "invented",
+          "why": "The one fire is ours"
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "livy-romans-to-placentia-and-cremona"
+        ]
+      },
+      "effects": [
+        "Weather: heavy rain (livy-velites-turn-the-elephants)",
+        "Cannot be drawn yet: rafts",
+        "Cannot be drawn yet: falling rain"
+      ],
+      "words": [
+        "Label: 'Flöße'",
+        "City name: 'Placentia'"
+      ],
+      "sound": "Rain, a paddle",
+      "sources": [
+        {
+          "element": "floesse: On the river",
+          "tag": "fact",
+          "facts": [
+            "livy-romans-to-placentia-and-cremona"
+          ]
+        },
+        {
+          "element": "roemer: Along the river to Placentia",
+          "tag": "fact",
+          "facts": [
+            "livy-romans-to-placentia-and-cremona"
+          ]
+        },
+        {
+          "element": "scipio: At its head",
+          "tag": "fact",
+          "facts": [
+            "livy-romans-to-placentia-and-cremona"
+          ]
+        },
+        {
+          "element": "feuer: In Hannibal's camp",
+          "tag": "invented",
+          "why": "The one fire is ours"
+        },
+        {
+          "element": "The places of the camps",
+          "tag": "assumed",
+          "why": "Scipio's near Rivergaro, as Goldsworthy thinks; Sempronius beside him, Hannibal's in the plain"
+        },
+        {
+          "element": "Where the rafts cross",
+          "tag": "assumed",
+          "why": "Livy says they crossed the Trebia to reach Placentia. With the camp near Rivergaro camp and town lie on the same bank; the card shows rafts on the river and leaves the bank open"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rom-brief",
+      "made_from": "de1fa9a9459c",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 6. All Italy, 1,500 km wide",
+        "end": "The same: the camera stands still",
+        "why": "All Italy: the news has to go all the way down"
+      },
+      "happens": "A messenger's line runs from the Po to Rome. Over the city a scroll opens. The city stays bright.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "boten",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Placentia to Rome",
+          "facts": [
+            "sempronius-blames-the-storm"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At Rome",
+          "facts": [
+            "sempronius-blames-the-storm"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Small, in the north",
+          "facts": [
+            "sempronius-blames-the-storm"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Label: 'Boten'",
+        "Speech bubble: 'Der Sturm hat uns den Sieg genommen!' Sempronius, nach Polybios 3.75"
+      ],
+      "sources": [
+        {
+          "element": "boten: From Placentia to Rome",
+          "tag": "fact",
+          "facts": [
+            "sempronius-blames-the-storm"
+          ]
+        },
+        {
+          "element": "worte: At Rome",
+          "tag": "fact",
+          "facts": [
+            "sempronius-blames-the-storm"
+          ]
+        },
+        {
+          "element": "hannibal: Small, in the north",
+          "tag": "fact",
+          "facts": [
+            "sempronius-blames-the-storm"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rom-wahrheit",
+      "made_from": "31ee6c1bd8c0",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 6. All Italy, 1,500 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "In the north the map tells the truth: all the blue turns towards the green banner, and the red has shrunk to two small towns. A thin line of boats goes up the Po to them. In Rome the light flickers.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "In Placentia and Cremona",
+          "facts": [
+            "sempronius-blames-the-storm"
+          ]
+        },
+        {
+          "id": "kelten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "From all sides to Hannibal",
+          "facts": [
+            "sempronius-blames-the-storm"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "In the north",
+          "facts": [
+            "sempronius-blames-the-storm"
+          ]
+        },
+        {
+          "id": "gedanke",
+          "element": "sign.thought",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over Rome",
+          "facts": [
+            "livy-terror-at-rome-after-the-trebia"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: supply ships that go up a river"
+      ],
+      "words": [
+        "Thought cloud: 'Er greift auch unsere Stadt an!' In Rom, nach Livius 21.57"
+      ],
+      "sources": [
+        {
+          "element": "roemer: In Placentia and Cremona",
+          "tag": "fact",
+          "facts": [
+            "sempronius-blames-the-storm"
+          ]
+        },
+        {
+          "element": "kelten: From all sides to Hannibal",
+          "tag": "fact",
+          "facts": [
+            "sempronius-blames-the-storm"
+          ]
+        },
+        {
+          "element": "hannibal: In the north",
+          "tag": "fact",
+          "facts": [
+            "sempronius-blames-the-storm"
+          ]
+        },
+        {
+          "element": "gedanke: Over Rome",
+          "tag": "fact",
+          "facts": [
+            "livy-terror-at-rome-after-the-trebia"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rom-ruestung",
+      "made_from": "919100ef131b",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 6. All Italy, 1,500 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Rome lights up again. New red blocks appear, ships push off from the coast, and two ways start from the city, one to the east and one to the north.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "appear"
+          ],
+          "where": "Round Rome",
+          "facts": [
+            "sempronius-blames-the-storm"
+          ]
+        },
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "rome",
+          "count": 3,
+          "do": [
+            "appear",
+            "move"
+          ],
+          "where": "Before the coast",
+          "facts": [
+            "sempronius-blames-the-storm"
+          ]
+        },
+        {
+          "id": "wege",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "To Ariminum and to Arretium",
+          "facts": [
+            "livy-terror-at-rome-after-the-trebia"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Small, in the north",
+          "facts": [
+            "sempronius-blames-the-storm"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: portraits of Flaminius and Servilius"
+      ],
+      "words": [
+        "Number: '60 Kriegsschiffe'",
+        "Label: 'Servilius'",
+        "Label: 'Flaminius'"
+      ],
+      "sources": [
+        {
+          "element": "legionen: Round Rome",
+          "tag": "fact",
+          "facts": [
+            "sempronius-blames-the-storm"
+          ]
+        },
+        {
+          "element": "schiffe: Before the coast",
+          "tag": "fact",
+          "facts": [
+            "sempronius-blames-the-storm"
+          ]
+        },
+        {
+          "element": "wege: To Ariminum and to Arretium",
+          "tag": "fact",
+          "facts": [
+            "livy-terror-at-rome-after-the-trebia"
+          ]
+        },
+        {
+          "element": "hannibal: Small, in the north",
+          "tag": "fact",
+          "facts": [
+            "sempronius-blames-the-storm"
+          ]
+        },
+        {
+          "element": "Where the two ways end",
+          "tag": "assumed",
+          "why": "The script says only: two different ways; the towns are those of episode 7"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "winter-gefangene",
+      "made_from": "81d1d28e58fa",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 7. The north of Italy, 520 km wide: from Placentia to Etruria",
+        "end": "The same: the camera stands still",
+        "why": "Closer, because from here on it is about the way south"
+      },
+      "happens": "Winter in the plain. Two groups of prisoners before Hannibal: one stays behind a fence. The other is spoken to, its ropes fall, and it walks off south over the mountains, each to his own town.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Among the Celts",
+          "facts": [
+            "allies-freed-in-winter-quarters"
+          ]
+        },
+        {
+          "id": "verbuendete",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "From him over the Apennines to the south",
+          "facts": [
+            "allies-freed-in-winter-quarters"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "Under guard",
+          "facts": [
+            "allies-freed-in-winter-quarters"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Hannibal",
+          "facts": [
+            "allies-freed-in-winter-quarters"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: winter; snow on the mountains, assumed",
+        "Cannot be drawn yet: men in chains",
+        "Cannot be drawn yet: snow on the plain of the wide map"
+      ],
+      "words": [
+        "Speech bubble: 'Ich kämpfe nicht gegen euch, sondern für euch!' Hannibal, nach Polybios 3.77"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Among the Celts",
+          "tag": "fact",
+          "facts": [
+            "allies-freed-in-winter-quarters"
+          ]
+        },
+        {
+          "element": "verbuendete: From him over the Apennines to the south",
+          "tag": "fact",
+          "facts": [
+            "allies-freed-in-winter-quarters"
+          ]
+        },
+        {
+          "element": "roemer: Under guard",
+          "tag": "fact",
+          "facts": [
+            "allies-freed-in-winter-quarters"
+          ]
+        },
+        {
+          "element": "worte: Beside Hannibal",
+          "tag": "fact",
+          "facts": [
+            "allies-freed-in-winter-quarters"
+          ]
+        },
+        {
+          "element": "The place of the winter quarters",
+          "tag": "assumed",
+          "why": "Among the Celts, says Polybius; where, nobody says"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "winter-verbuendete",
+      "made_from": "74c9e518c61e",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 7. The north of Italy, 520 km wide: from Placentia to Etruria",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Where one of the freed men comes home, the town on the red land flickers for a moment, red and pale. Then the Roman army of the Trebia stands there as a row, and more than half of it goes pale as well.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "heimkehrer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "To their towns",
+          "facts": [
+            "allies-freed-in-winter-quarters"
+          ]
+        },
+        {
+          "id": "reihe",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "appear"
+          ],
+          "where": "Over the red land",
+          "facts": [
+            "polybius-trebia-roman-numbers"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the row",
+          "facts": [
+            "polybius-trebia-roman-numbers"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: towns that waver between two colours"
+      ],
+      "words": [
+        "Word on the map: 'Mehr als die Hälfte: Verbündete'"
+      ],
+      "sources": [
+        {
+          "element": "heimkehrer: To their towns",
+          "tag": "fact",
+          "facts": [
+            "allies-freed-in-winter-quarters"
+          ]
+        },
+        {
+          "element": "reihe: Over the red land",
+          "tag": "fact",
+          "facts": [
+            "polybius-trebia-roman-numbers"
+          ]
+        },
+        {
+          "element": "wort: Beside the row",
+          "tag": "fact",
+          "facts": [
+            "polybius-trebia-roman-numbers"
+          ]
+        },
+        {
+          "element": "Which towns",
+          "tag": "invented",
+          "why": "The sources name none"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "winter-peruecken",
+      "made_from": "7fcf6ea7da59",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 7. The north of Italy, 520 km wide: from Placentia to Etruria",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The banner stands among the blue. It vanishes, and a young man stands there, then an old one; the blue men look past both. A card says who tells this.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "fade",
+            "appear"
+          ],
+          "where": "Among the Celts",
+          "facts": [
+            "hannibal-disguises"
+          ]
+        },
+        {
+          "id": "kelten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [],
+          "where": "Round him",
+          "facts": [
+            "hannibal-disguises"
+          ]
+        },
+        {
+          "id": "karte",
+          "element": "sign.source",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the lower edge",
+          "facts": [
+            "hoyos-wigs-story-improbable"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "A light moment, shown pale: it is a story",
+        "Cannot be drawn yet: a portrait with changing hair and age"
+      ],
+      "words": [
+        "Card with source: 'Perücken für junge Männer und für alte. Wahrscheinlich nur eine gute Geschichte.' Polybios 3.78; Hoyos"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Among the Celts",
+          "tag": "fact",
+          "facts": [
+            "hannibal-disguises"
+          ]
+        },
+        {
+          "element": "kelten: Round him",
+          "tag": "fact",
+          "facts": [
+            "hannibal-disguises"
+          ]
+        },
+        {
+          "element": "karte: At the lower edge",
+          "tag": "fact",
+          "facts": [
+            "hoyos-wigs-story-improbable"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "winter-unruhe",
+      "made_from": "558cba7a6838",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 7. The north of Italy, 520 km wide: from Placentia to Etruria",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The blue blocks press towards the mountains, stop at their foot and look back at him.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "kelten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "To the foot of the Apennines",
+          "facts": [
+            "hannibal-disguises"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Behind them",
+          "facts": [
+            "hannibal-disguises"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the Celts",
+          "facts": [
+            "hannibal-disguises"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Speech bubble: 'Wann geht es ins Land des Feindes?' Die Kelten, nach Polybios 3.78"
+      ],
+      "sources": [
+        {
+          "element": "kelten: To the foot of the Apennines",
+          "tag": "fact",
+          "facts": [
+            "hannibal-disguises"
+          ]
+        },
+        {
+          "element": "hannibal: Behind them",
+          "tag": "fact",
+          "facts": [
+            "hannibal-disguises"
+          ]
+        },
+        {
+          "element": "worte: At the Celts",
+          "tag": "fact",
+          "facts": [
+            "hannibal-disguises"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ende-elefanten",
+      "made_from": "a68a90096b34",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 7. The north of Italy, 520 km wide: from Placentia to Etruria",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Thirty-seven small elephants in a row beside the banner. They go dark, one by one, and one stays. Behind it, on the pass of the Apennines, seven shadows stand in a storm, pale: that is Livy's version.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "In the plain",
+          "facts": [
+            "elephants-die-after-trebia"
+          ]
+        },
+        {
+          "id": "elefant",
+          "element": "elephant",
+          "side": "carthage",
+          "do": [],
+          "where": "One, beside him",
+          "facts": [
+            "elephants-die-after-trebia"
+          ]
+        },
+        {
+          "id": "andere",
+          "element": "elephant",
+          "side": "carthage",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "A row of thirty-seven",
+          "facts": [
+            "elephants-thirty-seven"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the row",
+          "facts": [
+            "elephants-die-after-trebia"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: elephants as signs on the wide map",
+        "Cannot be drawn yet: a rival telling shown paler than what happens"
+      ],
+      "words": [
+        "Number: 'Von 37 Elefanten noch einer'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: In the plain",
+          "tag": "fact",
+          "facts": [
+            "elephants-die-after-trebia"
+          ]
+        },
+        {
+          "element": "elefant: One, beside him",
+          "tag": "fact",
+          "facts": [
+            "elephants-die-after-trebia"
+          ]
+        },
+        {
+          "element": "andere: A row of thirty-seven",
+          "tag": "fact",
+          "facts": [
+            "elephants-thirty-seven"
+          ]
+        },
+        {
+          "element": "wort: Beside the row",
+          "tag": "fact",
+          "facts": [
+            "elephants-die-after-trebia"
+          ]
+        },
+        {
+          "element": "Seven more died on the Apennines, says Livy",
+          "tag": "fact",
+          "facts": [
+            "livy-elephants-after-the-trebia"
+          ]
+        },
+        {
+          "element": "The storm may be invented",
+          "tag": "fact",
+          "facts": [
+            "hoyos-winter-attacks-look-invented"
+          ]
+        },
+        {
+          "element": "Only two battles with elephants",
+          "tag": "fact",
+          "facts": [
+            "lazenby-elephants-in-two-battles-only"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ende-wege",
+      "made_from": "a4c8d9251c01",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 7. The north of Italy, 520 km wide: from Placentia to Etruria",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Spring. From the banner long ways grow round the mountains to Etruria, and at the end of them stands Flaminius and looks along them. A short one starts too, and stops at a dark spot.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "In the plain",
+          "facts": [
+            "hannibal-takes-the-marsh-road"
+          ]
+        },
+        {
+          "id": "lange-wege",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "Round the Apennines",
+          "facts": [
+            "hannibal-takes-the-marsh-road"
+          ]
+        },
+        {
+          "id": "flaminius",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "At Arretium",
+          "facts": [
+            "hannibal-takes-the-marsh-road"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear, spring"
+      ],
+      "words": [
+        "Label: 'Lang und bekannt'",
+        "Label: 'Flaminius'",
+        "Name of the land: 'Etrurien'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: In the plain",
+          "tag": "fact",
+          "facts": [
+            "hannibal-takes-the-marsh-road"
+          ]
+        },
+        {
+          "element": "lange-wege: Round the Apennines",
+          "tag": "fact",
+          "facts": [
+            "hannibal-takes-the-marsh-road"
+          ]
+        },
+        {
+          "element": "flaminius: At Arretium",
+          "tag": "fact",
+          "facts": [
+            "hannibal-takes-the-marsh-road"
+          ]
+        },
+        {
+          "element": "The course of the long ways",
+          "tag": "invented",
+          "why": "The sources say only that they are long and well known"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ende-sumpf",
+      "made_from": "2227a3d9b46e",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 7. The north of Italy, 520 km wide: from Placentia to Etruria",
+        "end": "Stands still; the last picture is held four seconds",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The short way goes on, straight into the dark spot. The spot shines wet. The green column behind the banner hesitates; the banner goes first.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "At the start of the short way",
+          "facts": [
+            "hannibal-takes-the-marsh-road"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "Over the Apennines into the marshes",
+          "facts": [
+            "hannibal-takes-the-marsh-road"
+          ]
+        },
+        {
+          "id": "flaminius",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "At Arretium, he looks the other way",
+          "facts": [
+            "hannibal-takes-the-marsh-road"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: mist over the marshes, assumed",
+        "Cannot be drawn yet: marshes on the wide map",
+        "Cannot be drawn yet: mist over one place"
+      ],
+      "words": [
+        "Label: 'Der kurze Weg'",
+        "Label: 'Sümpfe'"
+      ],
+      "sound": "Frogs, then nothing",
+      "sources": [
+        {
+          "element": "hannibal: At the start of the short way",
+          "tag": "fact",
+          "facts": [
+            "hannibal-takes-the-marsh-road"
+          ]
+        },
+        {
+          "element": "weg: Over the Apennines into the marshes",
+          "tag": "fact",
+          "facts": [
+            "hannibal-takes-the-marsh-road"
+          ]
+        },
+        {
+          "element": "flaminius: At Arretium, he looks the other way",
+          "tag": "fact",
+          "facts": [
+            "hannibal-takes-the-marsh-road"
+          ]
+        },
+        {
+          "element": "Where the marshes lay",
+          "tag": "assumed",
+          "why": "Livy: where the Arno had flooded; the exact way is disputed and belongs to episode 7"
+        }
+      ],
+      "changed_in": 1
+    }
+  ]
+}
