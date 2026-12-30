@@ -1,0 +1,966 @@
+{
+  "title": "Warum heißt dein Ort so? Erste Fassung",
+  "language": "de",
+  "beats": [
+    {
+      "id": "meldung-1937",
+      "text": "Am 14. Juni 1937 verschickt ein Mann in Brandenburg einen geheimen Brief. Er heißt Emil Stürtz, und er ist der Gauleiter der Provinz.",
+      "see": "A dark map of Brandenburg. A typed letter slides in, the date lights up, then the name Emil Stürtz",
+      "facts": [
+        "letter-1937"
+      ]
+    },
+    {
+      "id": "meldung-merken",
+      "text": "Merk dir diesen Namen.",
+      "see": "The name stays alone on the dark letter for a moment",
+      "without_fact": "transition"
+    },
+    {
+      "id": "meldung-verschwinden",
+      "text": "Aus „nationalpolitischen Gründen“, schreibt er, sollen bestimmte Namen „nach und nach verschwinden“. Gemeint sind keine Menschen, sondern Dörfer, Flüsse und Bäche.",
+      "see": "Village signs appear in the dark, among them the names of streams, and one after the other begins to flicker",
+      "facts": [
+        "letter-1937"
+      ]
+    },
+    {
+      "id": "meldung-wendisch",
+      "text": "Er nennt diese Namen „wendisch“. So heißen damals die Sorben und ihre slawische Sprache, und an die Stelle ihrer Namen sollen nun „rein deutsche“ treten.",
+      "see": "The word \"wendisch\" is lifted out of the letter; Lusatia glows faintly",
+      "facts": [
+        "letter-1937",
+        "language-vanished"
+      ]
+    },
+    {
+      "id": "meldung-listen",
+      "text": "Der Brief geht an alle Landräte. Jeder soll aufschreiben, welche solchen Namen es in seinem Kreis noch gibt, und zwar schnell und vollständig.",
+      "see": "The letter multiplies and flies to every district; empty lists open there",
+      "facts": [
+        "letter-asks-for-lists"
+      ]
+    },
+    {
+      "id": "meldung-antwort",
+      "text": "Acht Wochen später antwortet der Landrat aus dem Osthavelland. Er nennt Bötzow, Karpzow und Kartzow und schreibt, dass diese Namen auf o, w enden, also wohl slawisch sind. Und dann kommt noch ein Satz: „Ich halte aber eine Änderung nicht für notwendig.“",
+      "see": "The district of Osthavelland lights up; Bötzow, Karpzow and Kartzow are written into the list, their last two letters brighter",
+      "facts": [
+        "osthavelland-says-no",
+        "osthavelland-names"
+      ]
+    },
+    {
+      "id": "meldung-frage",
+      "text": "Was stört einen Gauleiter an einem Ortsschild? Was ist an zwei Buchstaben so gefährlich?",
+      "see": "All signs go dark; only the two letters \"ow\" remain",
+      "without_fact": "question"
+    },
+    {
+      "id": "licht-alle-orte",
+      "text": "Fangen wir mit einer Karte von heute an. Das hier sind alle deutschen Orte aus einer großen Liste, die zum größten Teil Freiwillige eingetragen haben. Von der Großstadt bis zum Weiler sind es fast neunzigtausend.",
+      "see": "89,330 fine points of dust settle on an empty map of Germany",
+      "facts": [
+        "places-counted"
+      ]
+    },
+    {
+      "id": "licht-nichts",
+      "text": "Überall wohnt jemand, und mehr verrät diese Karte noch nicht.",
+      "see": "The dust covers the whole country evenly; no pattern",
+      "without_fact": "label"
+    },
+    {
+      "id": "licht-suche",
+      "text": "Also stellen wir ihr eine Frage. Wer von euch endet auf -ow, so wie die Dörfer im Brief? Und weil es im selben Gebiet eine zweite typische Endung gibt, nehmen wir sie gleich dazu: -itz, wie in Chemnitz oder in Görlitz.",
+      "see": "Two empty signs appear, one fills with \"-ow\", one with \"-itz\"; Chemnitz and Görlitz drop under the second",
+      "facts": [
+        "chemnitz-largest-itz",
+        "ow-itz-one-area"
+      ]
+    },
+    {
+      "id": "licht-an",
+      "text": "Licht an. Gut dreitausend Orte melden sich, und sie verteilen sich nicht so, wie man es erwarten würde.",
+      "see": "Signs light up in groups, first a few, then hundreds",
+      "facts": [
+        "ow-itz-counted"
+      ]
+    },
+    {
+      "id": "licht-hinsehen",
+      "text": "Schau jetzt einmal nicht dahin, wo es leuchtet, sondern dahin, wo es aufhört.",
+      "see": "The camera draws back until the whole country is in view, half lit, half dark",
+      "without_fact": "transition"
+    },
+    {
+      "id": "licht-kante",
+      "text": "Im Osten steht Licht neben Licht, im Westen ist es fast dunkel. Und dazwischen läuft eine Kante mitten durchs Land, von Ostholstein über das Wendland und die Altmark, dann durch Ostthüringen bis hinunter in die Oberpfalz.",
+      "see": "The dark half fades down; along the edge of the light a line draws itself from Holstein to the Upper Palatinate",
+      "facts": [
+        "ow-itz-one-area",
+        "ow-itz-in-the-east"
+      ]
+    },
+    {
+      "id": "licht-nur-namen",
+      "text": "Diese Kante haben wir nicht eingezeichnet. Auf unserer Karte gibt es keinen Fluss, keinen Zaun und keine Landesgrenze, da stehen nur Namen.",
+      "see": "Rivers, borders and roads are switched on and off again; only the signs stay",
+      "without_fact": "label"
+    },
+    {
+      "id": "licht-zweifel",
+      "text": "Aber Vorsicht, vielleicht täuscht uns das Bild. Was, wenn es im Osten einfach mehr Orte gibt, sodass dort von allem mehr leuchten würde?",
+      "see": "The lights go out again; the dust of all places returns",
+      "without_fact": "question"
+    },
+    {
+      "id": "probe-strich",
+      "text": "Das können wir prüfen. Wir ziehen einen geraden Strich von Nord nach Süd, genau am elften Längengrad. Diesen Strich haben wir selbst ausgesucht, er ist keine Grenze, sondern nur unser Lineal.",
+      "see": "One straight vertical line drops through the country, a pair of scales grows out of it",
+      "without_fact": "label"
+    },
+    {
+      "id": "probe-alle",
+      "text": "Zuerst kommen alle Orte auf die Waage, egal wie sie enden. Östlich vom Strich liegt knapp die Hälfte, also herrscht fast Gleichstand, und mehr Orte gibt es im Osten nicht.",
+      "see": "All points of dust pour into the two pans; the scales come to rest almost level",
+      "facts": [
+        "ow-itz-in-the-east"
+      ]
+    },
+    {
+      "id": "probe-leuchtende",
+      "text": "Jetzt wiegen wir nur die leuchtenden. Wenn die Endung nichts bedeutet, müsste auch von ihnen ungefähr die Hälfte im Osten liegen. Es sind fünfundneunzig von hundert.",
+      "see": "The dust falls away; only the lit signs pour in, and the eastern pan crashes down",
+      "facts": [
+        "ow-itz-in-the-east"
+      ]
+    },
+    {
+      "id": "probe-kein-zufall",
+      "text": "Nach einem Zufall sieht das wohl nicht aus.",
+      "see": "The scales stay tilted; the edge glows again",
+      "without_fact": "guess"
+    },
+    {
+      "id": "licht-ddr",
+      "text": "Vielleicht denkst du jetzt an eine andere Grenze, nämlich an die zwischen der DDR und der Bundesrepublik. Hat sie etwas damit zu tun?",
+      "see": "A grey outline of the former inner German border fades in beside the glowing edge",
+      "without_fact": "question"
+    },
+    {
+      "id": "licht-viel-aelter",
+      "text": "Nein, denn solche Namen stammen aus dem frühen und hohen Mittelalter. Als sie entstanden, war an die DDR noch lange nicht zu denken.",
+      "see": "The grey outline fades away; the edge of names keeps glowing and the calendar runs back past it into the Middle Ages",
+      "facts": [
+        "ow-itz-one-area"
+      ]
+    },
+    {
+      "id": "licht-haken",
+      "text": "Wer hat diese Kante dann gezogen?",
+      "see": "The edge stands alone on the black map",
+      "without_fact": "question"
+    },
+    {
+      "id": "falsche-im-westen",
+      "text": "Bevor wir das klären, müssen wir ehrlich sein, denn unsere Karte hat einen Schönheitsfehler. Auch westlich vom Strich leuchtet es, und zwar 144 Mal.",
+      "see": "West of the ruler single signs start to blink",
+      "facts": [
+        "ow-itz-in-the-west"
+      ]
+    },
+    {
+      "id": "falsche-namen",
+      "text": "Manche dieser Lichter stehen weit draußen im Westen. Titz in Nordrhein-Westfalen gehört dazu, Bitz in Baden-Württemberg, Schlitz in Hessen und Ihlow in Niedersachsen.",
+      "see": "Four lonely signs far out report by name, one after the other",
+      "facts": [
+        "ow-itz-in-the-west"
+      ]
+    },
+    {
+      "id": "falsche-geirrt",
+      "text": "Was machen die da? Haben wir uns geirrt?",
+      "see": "The four signs blink; the edge behind them dims",
+      "without_fact": "question"
+    },
+    {
+      "id": "falsche-ihlow",
+      "text": "Nehmen wir Ihlow. In unserer Liste steht dieser Name gleich dreimal, einmal in Niedersachsen und zweimal in Brandenburg, dort also, wo ohnehin alles leuchtet.",
+      "see": "Three signs with the same name rise, one in the northwest, two in Brandenburg",
+      "facts": [
+        "three-ihlows"
+      ]
+    },
+    {
+      "id": "falsche-ihlow-offen",
+      "text": "Vielleicht haben alle drei denselben Ursprung, vielleicht auch nicht. Woher das Ihlow im Westen seinen Namen hat, haben wir nicht herausgefunden.",
+      "see": "The two signs in Brandenburg stay bright, a question mark hangs on the one in the west",
+      "without_fact": "guess"
+    },
+    {
+      "id": "falsche-unecht",
+      "text": "Aber solche Ausreißer sind bekannt. Auch auf einer Karte der Forschung liegen ein paar Namen verstreut außerhalb, und dort gelten sie als unecht.",
+      "see": "The lonely signs in the west turn pale one by one",
+      "facts": [
+        "ow-itz-one-area"
+      ]
+    },
+    {
+      "id": "falsche-au",
+      "text": "Wie kann ein Name unecht sein? Ein -ow kann zum Beispiel auch aus einem deutschen -au entstanden sein. Dann sind die Buchstaben gleich, aber die Herkunft ist eine andere.",
+      "see": "A sign ending in -au changes its last letters to -ow in front of us",
+      "facts": [
+        "au-was-once-ow"
+      ]
+    },
+    {
+      "id": "falsche-spur",
+      "text": "Merken wir uns das: Eine Endung ist kein Beweis, sie ist eine Spur. Ein einzelner Fußabdruck sagt wenig, aber Tausende, die fast alle in dieselbe Richtung zeigen, sagen viel.",
+      "see": "One footprint in the dark, then thousands, all running to the same side",
+      "without_fact": "label"
+    },
+    {
+      "id": "falsche-stuertz",
+      "text": "Und mitten in diesem Licht sitzt 1937 Emil Stürtz. Er sucht nicht nach einem oder zwei Namen, er will ein Verzeichnis, und es soll „erschöpfend“ sein.",
+      "see": "The country darkens around Brandenburg; the letter and the name Emil Stürtz glow for a moment",
+      "facts": [
+        "letter-1937"
+      ]
+    },
+    {
+      "id": "falsche-frage",
+      "text": "Was steht auf diesen Schildern, das er nicht lesen will? Was ist an zwei Buchstaben so gefährlich?",
+      "see": "Only \"-ow\" and \"-itz\" remain on two signs",
+      "without_fact": "question"
+    },
+    {
+      "id": "sinn-umdrehen",
+      "text": "Dafür müssen wir ein Schild umdrehen.",
+      "see": "A village sign turns slowly on its post",
+      "without_fact": "transition"
+    },
+    {
+      "id": "sinn-boehlitz",
+      "text": "Das hier ist Böhlitz, bei Wurzen. Im Jahr 1222 wird der Name so geschrieben: Buliz. Der Namenforscher Wenzel liest darin ein altes sorbisches Wort, nämlich Bulici, und das heißt: die Leute des Bula.",
+      "see": "The sign Böhlitz turns; on its back the writing of 1222, \"Buliz\", then \"Bulici\"",
+      "facts": [
+        "ici-becomes-itz"
+      ]
+    },
+    {
+      "id": "sinn-bula",
+      "text": "Bula klingt nach einem Spitznamen. Wenzel stellt ihn zu sorbischen Wörtern, die „kullern“ bedeuten oder einen runden Gegenstand.",
+      "see": "A small round figure stands behind the sign, faceless, with other figures around him",
+      "facts": [
+        "ici-becomes-itz"
+      ]
+    },
+    {
+      "id": "sinn-bula-rund",
+      "text": "Vielleicht war Bula also ein runder Mann, aber das ist nur unsere Vermutung. Sicherer ist etwas anderes: Wenn Wenzel recht hat, steht sein Name noch heute am Ortseingang.",
+      "see": "The round figure rolls a little to one side and stands up again",
+      "without_fact": "guess"
+    },
+    {
+      "id": "sinn-leute",
+      "text": "So sind im altsorbischen Gebiet viele der ältesten slawischen Ortsnamen gebaut. Vorne steht ein Mensch, und hinten hängt eine Endung, die seine Leute meint.",
+      "see": "More signs around it turn, each with a group of small figures behind it",
+      "facts": [
+        "itz-people-of"
+      ]
+    },
+    {
+      "id": "sinn-besitz",
+      "text": "Eine zweite Gruppe kam etwas später dazu, und bei einem Teil von ihr steht hinten ein -ov. Auch darin steckt ein Mensch, aber nun geht es nicht um seine Leute, sondern um das, was ihm gehört.",
+      "see": "A second kind of sign turns: one figure alone behind it, his hand on a house",
+      "facts": [
+        "ow-owned-by"
+      ]
+    },
+    {
+      "id": "sinn-norden-offen",
+      "text": "Eine Lücke müssen wir hier zugeben. Unsere Quelle spricht über das altsorbische Gebiet, aber die meisten -ow stehen weiter im Norden.",
+      "see": "The signs in the south stay turned; those in the north stay as they are, with a question mark",
+      "facts": [
+        "itz-south-ow-north"
+      ]
+    },
+    {
+      "id": "sinn-norden-ehrlich",
+      "text": "Dort könnte es ähnlich gewesen sein, nur belegen können wir es nicht.",
+      "see": "The question mark stays over the north",
+      "without_fact": "guess"
+    },
+    {
+      "id": "sinn-bobritz",
+      "text": "Und manchmal streitet die Forschung über einen einzigen Namen. Südlich von Eilenburg lag einmal ein Ort, der Bobritz hieß. Steckt darin eine Gegend voller Biber? Oder ein Mann, der Bobr hieß, und seine Leute?",
+      "see": "A sign for a vanished village flickers near a river: Bobritz",
+      "facts": [
+        "bobritz-beaver-or-man"
+      ]
+    },
+    {
+      "id": "sinn-bobritz-indizien",
+      "text": "Für die Biber spricht, dass ein Fluss in der Nähe ist. Für den Mann sprechen die Nachbarorte, denn dort stecken auch Leute im Namen. Wenzel neigt zu dem Mann, entschieden ist es aber nicht.",
+      "see": "On one side of the sign a beaver builds at the river, on the other side people stand among neighbouring villages",
+      "facts": [
+        "bobritz-beaver-or-man"
+      ]
+    },
+    {
+      "id": "sinn-biber-merken",
+      "text": "Vergiss den Biber nicht, er kommt noch einmal wieder.",
+      "see": "The beaver swims out of the picture",
+      "without_fact": "transition"
+    },
+    {
+      "id": "sinn-farben",
+      "text": "Geben wir den beiden Endungen jetzt verschiedene Farben, dann teilt sich das Licht noch einmal. Die -ow stehen fast alle im Norden, die -itz dagegen meistens im Süden.",
+      "see": "The two endings take two colours: -ow in the north, -itz in the south",
+      "facts": [
+        "itz-south-ow-north"
+      ]
+    },
+    {
+      "id": "sinn-versteckt",
+      "text": "Und einige -ow haben sich vielleicht nur versteckt. Manche Orte im einst slawischen Gebiet, die heute auf -au enden, endeten früher einmal auf -ow.",
+      "see": "In the south pale signs on -au glimmer under the bright ones",
+      "facts": [
+        "au-was-once-ow"
+      ]
+    },
+    {
+      "id": "sinn-haken",
+      "text": "Da war also vielleicht ein Bula, vielleicht ein Bobr, und da waren ihre Leute. Wann kamen sie hierher, und wo sind sie geblieben?",
+      "see": "The signs stay lit, the small figures behind them fade",
+      "without_fact": "question"
+    },
+    {
+      "id": "saum-wanderung",
+      "text": "In der zweiten Hälfte des ersten Jahrtausends wandern Slawen ein und werden hier sesshaft. Ein genaues Jahr nennt unsere Quelle nicht.",
+      "see": "Small lights move into the empty country from the east and settle",
+      "facts": [
+        "slavic-migration"
+      ]
+    },
+    {
+      "id": "saum-linie",
+      "text": "Etwa seit dem achten Jahrhundert bildet sich dann eine Sprachgrenze heraus. Östlich davon liegt das slawische Siedlungsgebiet, westlich das germanische, und die Forschung nennt diese Grenze nach zwei Flüssen die Elbe-Saale-Linie.",
+      "see": "The Elbe and the Saale light up and lie down beside the edge of names",
+      "facts": [
+        "elbe-saale-line"
+      ]
+    },
+    {
+      "id": "saum-antwort",
+      "text": "Und genau sie ist der Westrand unserer Lichter. Die Kante auf der Karte ist also eine alte Sprachgrenze, und man sieht sie bis heute an den Ortsnamen.",
+      "see": "The line of the rivers and the edge of the signs merge into one glowing band",
+      "facts": [
+        "elbe-saale-line",
+        "ow-itz-one-area"
+      ]
+    },
+    {
+      "id": "saum-keine-mauer",
+      "text": "Aber eine Mauer war sie nie. Man muss sie sich eher als Saum vorstellen, in dem sorbische und fränkische Dörfer dicht nebeneinander lagen.",
+      "see": "Close to the edge: villages of both colours side by side",
+      "facts": [
+        "border-is-a-seam"
+      ]
+    },
+    {
+      "id": "saum-nachbarn",
+      "text": "Wer dort ins Nachbardorf ging, hörte vielleicht schon nach einem kurzen Weg die andere Sprache.",
+      "see": "A path runs from one village to the next, its colour changes halfway",
+      "without_fact": "guess"
+    },
+    {
+      "id": "saum-keine-vorfahren",
+      "text": "Heißt das, wer heute in Chemnitz wohnt, stammt von Slawen ab? Das kann unsere Karte nicht zeigen, denn sie zählt Namen und keine Vorfahren.",
+      "see": "Today's people walk past a sign; no line connects them with the figures behind it",
+      "without_fact": "label"
+    },
+    {
+      "id": "saum-burgen",
+      "text": "Im zehnten Jahrhundert wechselt die Macht. Rund um Eilenburg kann man das an einzelnen Orten zeigen, denn von Taucha, Eilenburg und Püchau aus wird jetzt das Land eines slawischen Stammes beherrscht, und die Herren sind Deutsche.",
+      "see": "Three castles light up around Eilenburg, their light covers the villages between them",
+      "facts": [
+        "german-rule"
+      ]
+    },
+    {
+      "id": "saum-verstummt",
+      "text": "Danach verstummt die Sprache, nicht an einem Tag, sondern über Jahrhunderte. Fast überall in Deutschland verschwindet das Slawische, und nur in der Lausitz haben die Sorben ihre Sprachen bis heute bewahrt.",
+      "see": "Small voices as waves over the villages grow flat, one after the other; only Lusatia keeps moving",
+      "facts": [
+        "language-vanished"
+      ]
+    },
+    {
+      "id": "saum-frage",
+      "text": "Vielerorts sind also nur die Schilder noch da. Was kann an ihnen im Jahr 1937 noch gefährlich sein?",
+      "see": "The country is silent, the signs still glow; the letter of 1937 slides over them",
+      "without_fact": "question"
+    },
+    {
+      "id": "saum-haken",
+      "text": "Und hat eigentlich nur der Osten solche Spuren?",
+      "see": "The west of the country lies black",
+      "without_fact": "question"
+    },
+    {
+      "id": "schichten-ingen",
+      "text": "Nein. Machen wir im Südwesten das Licht an, dann leuchtet dort die Endung -ingen. Solche Namen sind typisch für eine Siedlungszeit, die ungefähr im vierten Jahrhundert beginnt.",
+      "see": "The southwest lights up in a new colour, village by village",
+      "facts": [
+        "ingen-names"
+      ]
+    },
+    {
+      "id": "schichten-ing",
+      "text": "Im bairischen Raum lautet die passende Endung -ing. Und jetzt rate, wie viele von hundert Orten auf -ing in Bayern liegen. Es sind fünfundneunzig, dieselbe Zahl wie bei unserem Licht im Osten.",
+      "see": "The colour jumps to Bavaria and loses its last two letters",
+      "facts": [
+        "ingen-names",
+        "ing-in-bavaria"
+      ]
+    },
+    {
+      "id": "schichten-wald",
+      "text": "Dann kommt der Wald an die Reihe. Etwa ab dem achten Jahrhundert wird überall in Mitteleuropa gerodet, und das steht bis heute auf den Schildern. Im Rheinland endet der Ort auf -rath, nördlich von Mittelhessen auf -rode und in Norddeutschland auf -rade.",
+      "see": "Forest covers the map; clearings open in three regions",
+      "facts": [
+        "rode-rath-rade"
+      ]
+    },
+    {
+      "id": "schichten-axt",
+      "text": "Das sind drei Gegenden, aber es ist eine Wortfamilie. Fast immer sagt sie dasselbe: Hier war einmal Wald, oder hier hat ihn jemand gerodet.",
+      "see": "Three signs in one colour stand in three clearings",
+      "facts": [
+        "rode-rath-rade"
+      ]
+    },
+    {
+      "id": "schichten-by",
+      "text": "Und oben in Schleswig-Holstein endet mancher Ort auf -by. Das hat eine Bevölkerung hinterlassen, die Dänisch sprach, und es bedeutet Hof oder kleines Dorf.",
+      "see": "In the far north 67 signs light up between two inlets",
+      "facts": [
+        "by-names",
+        "by-counted"
+      ]
+    },
+    {
+      "id": "schichten-lesen",
+      "text": "Schicht für Schicht wird aus der Landkarte ein Text, den man lesen kann, wenn man nur auf die letzten Buchstaben achtet.",
+      "see": "All layers shine at once, each in its colour",
+      "without_fact": "label"
+    },
+    {
+      "id": "schichten-falle",
+      "text": "Aber darin steckt eine Falle. Früher hat man aus den Endungen ganze Völker gelesen, aus -ingen die Alemannen und aus -heim die Franken. Die heutige Forschung lehnt das ab.",
+      "see": "The names of tribes appear in big letters over the endings, then crack and fade",
+      "facts": [
+        "endings-are-not-tribes"
+      ]
+    },
+    {
+      "id": "schichten-kein-stammbaum",
+      "text": "Eine Endung ist eine Spur, aber sie ist kein Stammbaum.",
+      "see": "The tribal names are gone; the signs stay",
+      "without_fact": "label"
+    },
+    {
+      "id": "schichten-haken",
+      "text": "Doch was passiert, wenn jemand aus der Karte trotzdem einen Stammbaum machen will, und wenn darin nur eine einzige Schicht vorkommen darf?",
+      "see": "All colours are lit; a hand reaches for the switch of one of them",
+      "without_fact": "question"
+    },
+    {
+      "id": "krieg-zurueck",
+      "text": "Zurück ins Jahr 1937. Zurück zum Brief von Emil Stürtz.",
+      "see": "The colours go out; the letter lies on the dark map again",
+      "without_fact": "transition"
+    },
+    {
+      "id": "krieg-boden",
+      "text": "Die Nationalsozialisten haben ein festes Bild vom Osten, er soll „urgermanischer Boden“ sein. Nur stehen dort Tausende Ortsnamen, die etwas anderes erzählen, weil sie an slawische und baltische Siedler erinnern.",
+      "see": "A slogan in old print covers the east; the signs shine through the paper",
+      "facts": [
+        "ur-germanic-soil"
+      ]
+    },
+    {
+      "id": "krieg-antwort",
+      "text": "Das ist wohl die Antwort auf unsere Frage. Zwei Buchstaben auf einem Schild sagen, dass hier auch andere gelebt haben. Gefährlich ist das nur für jemanden, der behauptet, hier seien immer nur Germanen gewesen. So jedenfalls lesen wir den Brief.",
+      "see": "The slogan and one village sign face each other; the two letters burn a hole into the paper",
+      "without_fact": "guess"
+    },
+    {
+      "id": "krieg-zweck",
+      "text": "Das Historische Ortsverzeichnis von Sachsen beschreibt den Zweck ähnlich. Die neuen Namen sollten die slawischen tilgen, damit es so aussieht, als hätten in Sachsen durchgehend Deutsche gesiedelt.",
+      "see": "A gapless row of new signs is painted over the old ones",
+      "facts": [
+        "names-to-hide-slavic-past"
+      ]
+    },
+    {
+      "id": "krieg-sorben",
+      "text": "Dabei leben in der Lausitz noch immer Menschen, die Sorbisch sprechen. Im März 1937 wird die sorbische Organisation Domowina verboten, die Sprache wird aus der Öffentlichkeit verbannt, und sogar das Wort „wendisch“ soll niemand mehr benutzen.",
+      "see": "In Lusatia a hall goes dark, then the last moving waves of voices are pressed flat",
+      "facts": [
+        "domowina-banned",
+        "language-vanished"
+      ]
+    },
+    {
+      "id": "krieg-geheim",
+      "text": "Laut sagen soll man von den neuen Ortsnamen nichts. Im September 1937 mahnt ein Regierungspräsident seine Landräte, die Maßnahmen seien „unbedingt geheim zu halten“, und in der Presse dürfe nichts stehen. Man will die Leute nicht verärgern, weil sie an ihrer Heimat hängen.",
+      "see": "A newspaper page with a blacked-out column",
+      "facts": [
+        "renaming-kept-secret"
+      ]
+    },
+    {
+      "id": "krieg-naundorf",
+      "text": "Dass es dabei nicht um Ordnung geht, sieht man an einem kleinen Vergleich. In Sachsen gibt es über dreißig Orte namens Naundorf, und kein einziger davon wird umbenannt. Aber ein einzelnes Gut, das Jüdenhain heißt, verliert seinen Namen.",
+      "see": "More than thirty signs named Naundorf stay lit; the one sign Jüdenhain goes out",
+      "facts": [
+        "naundorf-kept"
+      ]
+    },
+    {
+      "id": "krieg-wehrmacht",
+      "text": "Sogar die Wehrmacht hat Bedenken, denn sie braucht Karten, die noch zu gebrauchen sind. Auch diese Bedenken werden zurückgestellt.",
+      "see": "An army map on a table; names on it cross themselves out",
+      "facts": [
+        "army-had-doubts"
+      ]
+    },
+    {
+      "id": "krieg-osten",
+      "text": "Dann gehen die Lichter aus. In Ostpreußen trifft es fast dreitausend Gemeinden und Ortsteile, also beinahe so viele, wie vorhin auf unserer ganzen Karte geleuchtet haben. In Schlesien verlieren rund achtzehnhundert Ortschaften ihren Namen.",
+      "see": "The map widens to the borders of 1937; in East Prussia and Silesia the lights go out in swathes",
+      "facts": [
+        "renamed-in-the-reich",
+        "ow-itz-counted"
+      ]
+    },
+    {
+      "id": "krieg-146",
+      "text": "Und westlich davon, auf dem Gebiet der späteren DDR? Der Forscher Gero Lietz zählt dort nur 146 Änderungen, davon 79 in Sachsen. Das Ortsverzeichnis nennt für Sachsen rund hundert Orte, allerdings in anderen Grenzen. Gegen die Tausende im Osten ist beides wenig.",
+      "see": "Back to the west of the Oder: only single signs go out",
+      "facts": [
+        "renamed-146",
+        "renamed-in-the-reich",
+        "saxony-about-a-hundred"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "krieg-haken",
+      "text": "Warum sind es dort so wenige? Und wie tauft man überhaupt ein Dorf um?",
+      "see": "The camera stops in front of a single sign in the dark",
+      "without_fact": "question"
+    },
+    {
+      "id": "werkstatt-auswahl",
+      "text": "Zum Beispiel so. Im Herbst 1937 braucht das Dorf Dobristroh im Kreis Calau einen neuen Namen, und im Gespräch sind Hirschfeld, Hirschgrube, Braunheide und Braunfelde.",
+      "see": "The sign Dobristroh; its name flips through the proposals like a departure board",
+      "facts": [
+        "dobristroh-freienhufen"
+      ]
+    },
+    {
+      "id": "werkstatt-unauffaellig",
+      "text": "Das klingt alles ganz normal, und das ist auch die Absicht. Die neuen Namen sollen wirken, als wären sie schon immer da gewesen.",
+      "see": "The new sign gets painted rust and moss",
+      "facts": [
+        "new-names-look-old"
+      ]
+    },
+    {
+      "id": "werkstatt-freienhufen",
+      "text": "Am Ende heißt das Dorf Freienhufen, und der Ortschronist schreibt dazu ein Gedicht. Der fremde alte Name, heißt es darin, „ließ die Seele kalt und leer“.",
+      "see": "The board stops at Freienhufen; a sheet with a poem is pinned to the post",
+      "facts": [
+        "dobristroh-freienhufen",
+        "freienhufen-reason"
+      ]
+    },
+    {
+      "id": "werkstatt-bluno",
+      "text": "Manchmal genügt ein winziger Eingriff. Aus Bluno wird Blunau, und schon klingt es deutsch.",
+      "see": "One letter of the sign Bluno is crossed out, two are painted in its place",
+      "facts": [
+        "bluno-blunau"
+      ]
+    },
+    {
+      "id": "werkstatt-luppa",
+      "text": "Und manchmal wird es absurd. Wendischluppa wird in den Nachbarort Deutschluppa eingemeindet, und dann wird der wendische Name gestrichen. Doch wenn ein Ort Deutschluppa heißt, muss es ja noch ein anderes Luppa geben, ein nicht deutsches. Also streicht man auch das „Deutsch“, und übrig bleibt Luppa.",
+      "see": "Two signs side by side: Wendischluppa goes out; then the word Deutsch is painted over on the other",
+      "facts": [
+        "deutschluppa-luppa"
+      ]
+    },
+    {
+      "id": "werkstatt-wiesa",
+      "text": "Das preußische Dorf Wiesa trifft es sogar zweimal. Zwei Jahre lang heißt es Rabental, dann will man auch das nicht mehr, und es wird Altwiese.",
+      "see": "One sign changes twice in a row: Wiesa, Rabental, Altwiese",
+      "facts": [
+        "wiesa-renamed-twice"
+      ]
+    },
+    {
+      "id": "werkstatt-gero",
+      "text": "Selten ist die Botschaft so offen wie hier: Aus Byhleguhre wird Geroburg. Der Name erinnert an Markgraf Gero, der im Jahr 940 den Bund der Wenden zerschlug. Das Dorf trägt also jetzt den Namen des Siegers.",
+      "see": "The sign Byhleguhre is taken down; a sign with a sword in it is put up",
+      "facts": [
+        "byhleguhre-geroburg",
+        "new-names-look-old"
+      ]
+    },
+    {
+      "id": "werkstatt-nowawes",
+      "text": "Und dann ist da Nowawes. Hier haben sich im achtzehnten Jahrhundert Siedler aus Böhmen niedergelassen, und der Name kommt aus dem Tschechischen, wo er Neuendorf bedeutet. Seit dem 1. April 1938 heißt die Stadt Babelsberg.",
+      "see": "Houses around a triangular square; the sign Nowawes is pasted over with Babelsberg",
+      "facts": [
+        "nowawes-means-new-village",
+        "nowawes-babelsberg"
+      ]
+    },
+    {
+      "id": "werkstatt-biber",
+      "text": "Nur ist Babelsberg selbst ein slawischer Name, und er bedeutet so viel wie Biberberg.",
+      "see": "The pasted sign peels; behind the new name the beaver from scene 4 looks out",
+      "facts": [
+        "babelsberg-is-slavic"
+      ]
+    },
+    {
+      "id": "werkstatt-da-ist-er",
+      "text": "Da ist er wieder.",
+      "see": "The beaver swims past the sign",
+      "without_fact": "transition"
+    },
+    {
+      "id": "werkstatt-sturtzimil",
+      "text": "Und Emil Stürtz, der die Umbenennungen so eifrig vorantreibt? Er soll früher selbst anders geheißen haben, nämlich Sturtzimil. So steht es bei Lietz, und der beruft sich auf den Autor Klee.",
+      "see": "The name Emil Stürtz from the first letter grows longer, letter by letter: Sturtzimil",
+      "facts": [
+        "stuertz-sturtzimil"
+      ]
+    },
+    {
+      "id": "werkstatt-eine-quelle",
+      "text": "Das ist unsere einzige Spur, eine zweite Quelle haben wir nicht gefunden. Wenn sie stimmt, dann geschah mit den Dörfern wohl dasselbe wie vorher mit seinem eigenen Namen.",
+      "see": "The longer name and the shorter one stand one above the other, with a question mark",
+      "without_fact": "guess"
+    },
+    {
+      "id": "werkstatt-haken",
+      "text": "Hat denn niemand Nein gesagt?",
+      "see": "Thuringia stays bright at the edge of the picture",
+      "without_fact": "question"
+    },
+    {
+      "id": "bremser-thueringen",
+      "text": "Doch. Schau nach Thüringen, wo der Gauleiter schon seit 1936 auf neue Namen drängt. Am Ende wird dort aus solchen Gründen kein einziger Ort umbenannt.",
+      "see": "All of Thuringia stays lit while a hand presses a switch again and again",
+      "facts": [
+        "thuringia-changed-none"
+      ]
+    },
+    {
+      "id": "bremser-gutachten",
+      "text": "Zwei Beamte haben das verhindert, der Direktor der Staatsarchive und ein Landrat. Ihr Mittel waren Gutachten und Berichte, und die waren äußerst diplomatisch und geschickt formuliert.",
+      "see": "Two desks, a pile of paper grows between the switch and the lights",
+      "facts": [
+        "thuringia-changed-none"
+      ]
+    },
+    {
+      "id": "bremser-kleid",
+      "text": "In Merseburg schreibt der Regierungspräsident Robert Sommer im März 1939 einen Brief. Ein Name, findet er, darf nicht „wie ein altes Kleid“ gewechselt werden. Wer nur rein germanische Namen gelten lässt, müsste in der Mitte und im Osten des Reichs weit mehr als die Hälfte ändern, sogar Berlin.",
+      "see": "A letter; an old dress on a hanger with a village sign as its label",
+      "facts": [
+        "sommer-letter"
+      ]
+    },
+    {
+      "id": "bremser-alte-karte",
+      "text": "Und er denkt weiter. Wenn man die Namen immer wieder ändert, dann stehen spätere Generationen eines Tages verständnislos vor einer alten Karte, weil sie mit ihr keine Erinnerung mehr verbindet.",
+      "see": "A child of a later time stands before an old map whose names mean nothing to it",
+      "facts": [
+        "sommer-old-map"
+      ]
+    },
+    {
+      "id": "bremser-guentersmark",
+      "text": "Kurz darauf verlieren zwei Gemeinden bei Delitzsch ihre Namen, Güntheritz und Rackwitz. Seit dem 1. April 1939 heißen sie zusammen Güntersmark. Doch es gibt Proteste, auch Sommer setzt sich ein, und neununddreißig Tage später ist Güntersmark wieder verschwunden.",
+      "see": "Two signs go out, one new sign lights up; a calendar runs 39 days, then the new sign goes out",
+      "facts": [
+        "guentersmark",
+        "sommer-letter"
+      ]
+    },
+    {
+      "id": "bremser-saultitz",
+      "text": "In Saultitz bei Meißen wehren sich die Leute selbst. 1937 wird ihr Ortsname gestrichen, aber sie sind so widerspenstig, dass er im November 1938 zurückkommt.",
+      "see": "A single sign goes out and, after a crowd has gathered around it, comes on again",
+      "facts": [
+        "saultitz-refused"
+      ]
+    },
+    {
+      "id": "bremser-keine-helden",
+      "text": "Waren die Beamten also Helden? Vorsicht, denn im selben Brief schreibt Sommer, in „völkisch gefährdeten Gebieten“ könne man einzelne Namen durchaus ändern, wenn auch mit größter Vorsicht.",
+      "see": "The letter again; one paragraph lower down lights up",
+      "facts": [
+        "sommer-letter"
+      ]
+    },
+    {
+      "id": "bremser-osthavelland",
+      "text": "Und die Landräte in Brandenburg, die nichts ändern wollten, so wie der im Osthavelland? Bei etlichen findet Lietz Zurückhaltung und Desinteresse. Ob sie die Pläne absichtlich scheitern ließen, bleibt offen.",
+      "see": "The district of Osthavelland from scene 1 stays lit, its light is pale",
+      "facts": [
+        "landraete-uninterested"
+      ]
+    },
+    {
+      "id": "bremser-schulterzucken",
+      "text": "Vielleicht hat manchen Namen also kein Mut gerettet, sondern ein Schulterzucken.",
+      "see": "Behind the lit signs a man closes a file and puts it on a pile",
+      "without_fact": "guess"
+    },
+    {
+      "id": "bremser-haken",
+      "text": "Dann ist der Krieg vorbei. Kommen die alten Namen jetzt zurück?",
+      "see": "Everything goes dark; then one spark",
+      "without_fact": "question"
+    },
+    {
+      "id": "zurueck-quote",
+      "text": "In Sachsen meistens ja, denn dort kehren von hundert geänderten Namen fast achtzig zurück. In Brandenburg, dem Land von Emil Stürtz, ist es nur ungefähr jeder vierte.",
+      "see": "The south of the map lights up almost completely; the north keeps its gaps",
+      "facts": [
+        "names-restored"
+      ]
+    },
+    {
+      "id": "zurueck-warum",
+      "text": "In Sachsen beschließt es der Landtag. In Brandenburg geschieht es meist stillschweigend, wenn überhaupt, und so heißt Geroburg einfach wieder Byhleguhre, ohne dass es dazu einen amtlichen Beschluss gibt.",
+      "see": "In Dresden a stamp comes down on a list; in Brandenburg single signs come on without any stamp",
+      "facts": [
+        "fifteen-wanted-the-new-name",
+        "byhleguhre-back"
+      ]
+    },
+    {
+      "id": "zurueck-siegel",
+      "text": "Manchmal hängt es dort am Zufall, zum Beispiel daran, ob das alte Siegel noch da ist.",
+      "see": "A drawer opens; an old village seal lies in it, and a sign outside goes on",
+      "facts": [
+        "old-seal-decides"
+      ]
+    },
+    {
+      "id": "zurueck-neue",
+      "text": "Und viele Menschen sind selbst neu hier. Sie sind aus dem Osten geflohen oder vertrieben worden, und mit den alten Ortsnamen verbindet sie nichts.",
+      "see": "People with suitcases and carts walk past a sign with a new name and go into the village",
+      "facts": [
+        "newcomers-no-link"
+      ]
+    },
+    {
+      "id": "zurueck-fuenfzehn",
+      "text": "Dann gibt es Orte, die gar nicht zurückwollen. Fünfzehn Gemeinden im Kreis Weißwasser-Görlitz sprechen sich klar für den neuen Namen aus, und Horka zum Beispiel möchte lieber Wehrkirch bleiben. Die Behörden in Dresden ignorieren das, und so heißt es wieder Horka.",
+      "see": "Fifteen signs flicker; Horka changes between Wehrkirch and Horka and stops at Horka",
+      "facts": [
+        "fifteen-wanted-the-new-name"
+      ]
+    },
+    {
+      "id": "zurueck-wem",
+      "text": "Wem gehört ein Ortsname? Denen, die ihn einmal gegeben haben? Denen, die heute dort wohnen? Oder dem Staat?",
+      "see": "A sign without a name stands between people, an office and a flag",
+      "without_fact": "question"
+    },
+    {
+      "id": "zurueck-adlig",
+      "text": "Der neue Staat zögert nicht lange, er tauft selbst um. Jetzt stört nicht mehr das Wort „wendisch“, sondern das Wort „adlig“, und aus Adlig Dubrau wird 1950 einfach Dubrau.",
+      "see": "The word Adlig falls off the sign Adlig Dubrau",
+      "facts": [
+        "adlig-dubrau"
+      ]
+    },
+    {
+      "id": "zurueck-karl-marx",
+      "text": "Und drei Jahre später geht das größte Licht auf -itz aus. Am 10. Mai 1953 verkündet Ministerpräsident Otto Grotewohl: „Von nun an trägt diese Stadt den stolzen und verpflichtenden Namen Karl-Marx-Stadt.“ Vorher hieß sie Chemnitz.",
+      "see": "The biggest sign on -itz goes out; a new, long sign lights up in its place",
+      "facts": [
+        "karl-marx-stadt",
+        "chemnitz-largest-itz"
+      ]
+    },
+    {
+      "id": "zurueck-muster",
+      "text": "Die Gründe sind wohl andere als 1937. Aber eines kommt uns bekannt vor: Wer die Macht hat, greift offenbar gern zum Pinsel.",
+      "see": "The letter of 1937 and the speech of 1953 lie side by side",
+      "without_fact": "guess"
+    },
+    {
+      "id": "zurueck-haken",
+      "text": "Und was, wenn ein Dorf den Pinsel selbst in die Hand nimmt?",
+      "see": "One small light at the Elbe",
+      "without_fact": "question"
+    },
+    {
+      "id": "rueterberg-name",
+      "text": "Dafür müssen wir an die Elbe. Bis 1938 heißt dieses Dorf Wendisch Wehningen, dann wird es in Rüterberg umbenannt. Und nach dem Krieg führt niemand den alten Namen wieder ein.",
+      "see": "A village on a tongue of land at the Elbe; its sign changes from Wendisch Wehningen to Rüterberg",
+      "facts": [
+        "rueterberg-was-wendisch-wehningen",
+        "village-republic"
+      ]
+    },
+    {
+      "id": "rueterberg-junker",
+      "text": "Einem Ort ganz in der Nähe geht es anders. Junker Wehningen verliert 1947 das Wort „Junker“, weil nichts mehr an die alten Herren erinnern soll. Dass in Rüterberg nichts mehr an die slawische Vergangenheit erinnert, stört die Behörden offenbar nicht.",
+      "see": "Next to it the word Junker is painted over on a neighbouring sign",
+      "facts": [
+        "rueterberg-was-wendisch-wehningen"
+      ]
+    },
+    {
+      "id": "rueterberg-zaun",
+      "text": "Dann kommt der Zaun. 1967 wird das Dorf vollständig eingeschlossen, und seine rund hundertfünfzig Bewohner kommen nur noch mit Ausweis durch ein bewachtes Tor. Ab 23 Uhr bleibt es zu, bis zum Morgengrauen.",
+      "see": "A fence closes around the one light; a gate shuts and a clock shows 23:00",
+      "facts": [
+        "rueterberg-fenced-in"
+      ]
+    },
+    {
+      "id": "rueterberg-idee",
+      "text": "Im Herbst 1989 hat Hans Rasenberger, der Leiter des Dorfklubs, eine ungewöhnliche Idee. Er hat sich mit den Dorfgemeinschaften der Schweiz beschäftigt, und am 8. November schlägt er in einer Versammlung vor, dass Rüterberg sich eigene Gesetze geben soll.",
+      "see": "A meeting room; a sheet of paper goes from hand to hand",
+      "facts": [
+        "village-republic"
+      ]
+    },
+    {
+      "id": "rueterberg-republik",
+      "text": "Neunzig Rüterberger sind da, und alle stimmen zu, weil sie sich nicht länger bevormunden lassen wollen. Ihr Dorf ist jetzt eine Dorfrepublik.",
+      "see": "Ninety hands go up; the sign gets a second line: Dorfrepublik",
+      "facts": [
+        "village-republic"
+      ]
+    },
+    {
+      "id": "rueterberg-mauer",
+      "text": "Und schon am nächsten Tag öffnet sich in Berlin die Grenze.",
+      "see": "The border far behind the village opens in one bright line",
+      "facts": [
+        "village-republic"
+      ]
+    },
+    {
+      "id": "rueterberg-noch-zu",
+      "text": "Nur am Dorftor geht die Kontrolle noch mehrere Tage weiter. Wer in der DDR lebt, darf jetzt in den Westen reisen, aber immer noch nicht nach Rüterberg.",
+      "see": "Cars roll west through the open border, while the small gate at Rüterberg stays shut",
+      "facts": [
+        "rueterberg-still-closed"
+      ]
+    },
+    {
+      "id": "rueterberg-titel",
+      "text": "Seit 1991 darf das Dorf seinen Titel offiziell tragen. Und den hat sich diesmal kein Gauleiter ausgedacht und kein Ministerpräsident, sondern das Dorf selbst.",
+      "see": "A road sign with the additional line is screwed on",
+      "facts": [
+        "village-republic-title",
+        "village-republic"
+      ]
+    },
+    {
+      "id": "rueterberg-chemnitz",
+      "text": "Im Frühjahr 1990 werden auch die Karl-Marx-Städter gefragt. Sechsundsiebzig Prozent stimmen für den alten Namen, und das größte Licht auf -itz geht wieder an: Chemnitz.",
+      "see": "Ballot papers fall into a box; the biggest sign on -itz comes on again",
+      "facts": [
+        "chemnitz-vote",
+        "chemnitz-largest-itz"
+      ]
+    },
+    {
+      "id": "dein-ort-65",
+      "text": "Und die übrigen? Von den 146 Änderungen aus der NS-Zeit galten 2004 noch immer 65, also fast jede zweite.",
+      "see": "Of the 146 signs 81 shine in the old light, 65 in another one",
+      "facts": [
+        "sixty-five-remain"
+      ]
+    },
+    {
+      "id": "dein-ort-kein-antrag",
+      "text": "Nach 1989, schreibt Lietz, gab es keinen einzigen Antrag, eine davon rückgängig zu machen. Er hat das im Jahr 2004 geschrieben.",
+      "see": "An empty letter tray on an office desk",
+      "facts": [
+        "no-application-after-1989"
+      ]
+    },
+    {
+      "id": "dein-ort-stand",
+      "text": "Vielleicht hat sich seitdem etwas geändert, das haben wir nicht geprüft.",
+      "see": "The year 2004 stands over the map, the years after it stay empty",
+      "without_fact": "guess"
+    },
+    {
+      "id": "dein-ort-zuhause",
+      "text": "Und vermutlich denkt in Freienhufen kaum jemand an 1937, wenn er am Ortsschild vorbeifährt. Es ist wohl einfach der Name von zu Hause.",
+      "see": "Evening in a village, the sign Freienhufen, a school bus stops",
+      "without_fact": "guess"
+    },
+    {
+      "id": "dein-ort-strasse",
+      "text": "Ganz weg ist der alte Name trotzdem nicht, denn seit 1992 gibt es in Freienhufen eine Dobristroher Straße.",
+      "see": "Under the big sign a small street sign lights up",
+      "facts": [
+        "dobristroher-strasse"
+      ]
+    },
+    {
+      "id": "dein-ort-liste",
+      "text": "Und die Liste aus dem Osthavelland? Bötzow steht heute noch auf der Karte, Kartzow auch, und Karpzow steckt in einem Doppelnamen: Buchow-Karpzow.",
+      "see": "The list from scene 1 lies over today's map; the three names light up in their places",
+      "facts": [
+        "letter-names-today",
+        "osthavelland-names"
+      ]
+    },
+    {
+      "id": "dein-ort-antwort",
+      "text": "Was war nun an den zwei Buchstaben so gefährlich? Vielleicht nur, dass sie uns daran erinnern, dass vor uns schon jemand hier war. Und das tun sie still, auf jedem Ortsschild, jeden Tag.",
+      "see": "The letter of 1937 fades; \"-ow\" shines alone, then its neighbours join in",
+      "without_fact": "guess"
+    },
+    {
+      "id": "dein-ort-offen",
+      "text": "Bula hat uns wohl nicht mehr hinterlassen als einen Namen, und vielleicht ist nicht einmal der ganz sicher. Aber nach so langer Zeit ist das schon viel.",
+      "see": "The gaps in the map are shown openly as unlit fields",
+      "without_fact": "guess"
+    },
+    {
+      "id": "dein-ort-du",
+      "text": "Und jetzt du. Achte einmal auf das nächste Ortsschild, an dem du vorbeikommst, und zwar nicht auf den ganzen Namen, sondern nur auf die letzten Buchstaben.",
+      "see": "The map glides down towards the country, all layers lit in their colours",
+      "without_fact": "transition"
+    },
+    {
+      "id": "dein-ort-schluss",
+      "text": "Wie endet dein Ort?",
+      "see": "The flight goes on down until every single sign can be read",
+      "without_fact": "question"
+    }
+  ]
+}
