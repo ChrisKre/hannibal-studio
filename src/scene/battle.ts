@@ -412,7 +412,7 @@ function part(s: Square, z: Square): boolean {
 }
 
 /** How fast blocks part at most that stand in one another, in block lengths a second. */
-const PUSHED = 1.2;
+const PUSHED = 1.6;
 const COLUMN_FILES = 2;
 /** Everything a battle carries from one frame to the next. */
 interface State {

@@ -74,6 +74,8 @@ A skirmish of 15 to 20 seconds has only closing in, a short holding and breaking
 | How units go along a way, together or one by one | `src/scene/lead.ts` | [Going together](formats.md#going-together) |
 | Ramparts: their line, their height, who mans them, their pieces | `src/kits/rampart/` | [In a scene](formats.md#a-rampart-in-a-scene) |
 | How the men of a block move one by one | `src/scene/men.ts` | [Single men](formats.md#single-men) |
+| From the march into the fight | `src/scene/take-over.ts` | [Single men](formats.md#single-men) |
+| Every man as he is drawn and measured | `src/scene/figures.ts`, `men-check.ts` | [Single men](formats.md#single-men) |
 | From a short order to the steps | `src/scene/encounter.ts` | [Who meets whom](formats.md#who-meets-whom) |
 | Every speed, horse with its own | `data/battle-tempo.json` | [Tempo](formats.md#tempo) |
 | An army counted on the campaign map | `src/scene/counts.ts` | [How many blocks](formats.md#how-many-blocks) |

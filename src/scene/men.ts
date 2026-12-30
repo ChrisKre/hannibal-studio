@@ -67,7 +67,7 @@ export function manAt(then: Then, d: Drill, k: number, u: number, v: number, fir
   // To the side he turns towards his way; backwards he keeps his eyes on the foe.
   // While his block turns on its place he only follows it.
   const still = 1 - smooth(Math.abs(wrap(q.h - was.h)) / 0.7);
-  const look = (1 - smooth(d.fled / 0.8)) * still * turn * 0.8 * smooth((pace - 0.12) * 3) * smooth((1.9 - Math.abs(turn)) / 1.5) * (0.1 + 0.9 * calm);
+  const look = (1 - smooth(d.fled / 0.8)) * still * turn * 0.8 * smooth((pace - 0.12) * 3) * smooth((1.9 - Math.abs(turn)) / 0.6) * (0.1 + 0.9 * calm);
   const low = d.dead > 0 ? smooth((d.dead - FALL * H(k, 4)) / 0.7) : 0;
   // In front one man is ahead now, then the next; whoever is behind him closes up.
   const reach = d.war * (1 - low) * (1 - smooth(pace * 2)) * d.front * (first ? 0.5 + 0.6 * noise(t * 0.45 + 7 * H(k, 15), k) : 0.25);

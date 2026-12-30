@@ -30,7 +30,7 @@ export interface Figure {
   room: number;
 }
 /** How far a man goes on one step, against his height: what his legs reach at full swing, so that no foot slides. */
-const STRIDE = { man: 0.52, rider: 0.37, elephant: 0.39 } as const;
+export const STRIDE = { man: 0.52, rider: 0.37, elephant: 0.39 } as const;
 /** Two men keep at least this much of the room of one between them. */
 const APART = 0.62;
 

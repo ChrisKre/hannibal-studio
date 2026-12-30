@@ -7,7 +7,9 @@
  * `npm run scene -- times SCENE`             the beats and their times
  */
 import style from "../../data/block-style.json" with { type: "json" };
-import { placementProblems } from "./stand-check.ts";
+import { MEN, menProblems, menSpans } from "./men-check.ts";
+import { shownSpans } from "./shown.ts";
+import { checkGround, placementProblems } from "./stand-check.ts";
 import { STEP } from "./ground-check.ts";
 import { PACE, paceProblems, paceSpans } from "./pace-check.ts";
 import { existsSync, readFileSync } from "node:fs";
@@ -141,6 +143,16 @@ export async function scene(root: string, args: string[]): Promise<number> {
       console.log(problems.length ? `${problems.length} groups stand wrong` : `everyone stands where they can stand, ${s.seconds.toFixed(1)} s checked`);
       return problems.length ? 1 : 0;
     }
+    if (sub === "men" && name) {
+      // Man by man, as they are drawn: jumps, men on the water or in one another, whirling, feet that slide (men-check.ts).
+      const s = loadScene(root, name);
+      const [from, to] = more.map(Number);
+      const spans = shownSpans(s).map(([a, b]) => [Math.max(a, from ?? a), Math.min(b, to ?? b)] as const).filter(([a, b]) => b > a);
+      const problems = menProblems(s, menSpans(s, checkGround(root, s.file.stage).on, spans));
+      for (const p of problems) console.log(p);
+      console.log(problems.length ? `${problems.length} faults of single men` : `every man goes soundly, ${spans.reduce((n, [a, b]) => n + b - a, 0).toFixed(1)} s checked every ${MEN.look} s`);
+      return problems.length ? 1 : 0;
+    }
     if (sub === "stills" && name) {
       const s = loadScene(root, name);
       // `--size 1280x720` draws smaller pictures, e.g. for the storyboard on the episode page; layout stays 720 units.
@@ -155,7 +167,7 @@ export async function scene(root: string, args: string[]): Promise<number> {
     console.error((e as Error).message);
     return 1;
   }
-  console.error("Usage: scene times SCENE | scene ground SCENE | scene pace SCENE | scene stills SCENE [SECONDS…] [--light day|evening|golden] [--signs STYLE] [--size WxH]");
+  console.error("Usage: scene times SCENE | scene ground SCENE | scene pace SCENE | scene men SCENE [FROM TO] | scene stills SCENE [SECONDS…] [--light day|evening|golden] [--signs STYLE] [--size WxH]");
   return 1;
 }
 

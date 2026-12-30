@@ -92,6 +92,10 @@ Holds for every battle with a `version` (`src/scene/lead.ts`). Units on a march 
 
 Holds for the look `men` (`src/scene/men.ts`); how a scene names its look: [renderer](../renderer/README.md). **The fight is worked out by blocks, whatever the look.** Each man then follows the way of his own block, with a delay of his own.
 
+**From the march into the fight** ([#800](https://github.com/ChrisKre/hannibal-studio/issues/800), `src/scene/take-over.ts`): a battle gives its units places and sizes of their own. A unit that is in the picture when its battle begins starts from where its blocks stand, and goes to its place in the fight within 1.2 to 6 seconds, the farther the longer. At the end of a battle nothing of the kind happens: the marks stand again where the scene file puts them, so a battle lasts as long as its men are seen.
+
+**What the film shows is one list** (`src/scene/figures.ts`): where each man stands, where he looks and how his legs go, after they have made room for each other. The renderer draws it and [the check](../scenes/formats.md#scenes-contentscenesidjson) measures it. **Legs step by the metres a man has really gone,** never by the clock.
+
 | When the block | The man | How much |
 |---|---|---|
 | Goes ahead | Walks | |

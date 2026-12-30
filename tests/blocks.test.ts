@@ -491,3 +491,17 @@ test("Block picture: what is drawn without ink never shares the shader of what h
   assert.notEqual(key(false), key(true));
   assert.equal(key(false), key(false));
 });
+
+test("Block plan: an elephant on a raft under way goes with it and keeps its feet still (#800)", () => {
+  const over = [{ at: "eins", points: [[1000, 0]], alpha: 1 }, { at: "eins +1", seconds: 6, points: [[1200, 0]] }];
+  // The animal's own way lags behind the raft's by a little, as it is written by hand.
+  const late = [{ at: "eins", points: [[1000, 0]], alpha: 1 }, { at: "eins +1.3", seconds: 6, points: [[1200, 0]] }];
+  const s = scene(group("e", "elephant", "carthage", late), group("f", "raft", "carthage", over));
+  const men = { ...s, file: { ...s.file, troops: [{ at: 0, look: "men" }] } } as typeof s;
+  for (const t of [3, 4, 5]) {
+    const p = planAt(men, plain, t);
+    const [e, raft] = [p.blocks.find((b) => b.mark === "tusk")!, p.props.find((q) => q.kind === "raft")!];
+    assert.ok(Math.hypot(e.x - raft.x, e.y - raft.y) < 0.15 * raft.s, `${e.x} on ${raft.x} at ${t}`);
+    assert.equal(e.act!.go, 0);
+  }
+});

@@ -96,7 +96,7 @@ export interface Act {
   pace?: number;
   dead?: number;
   fled?: number;
-  then?: (ago: number) => { x: number; y: number; h: number };
+  then?: (ago: number) => { x: number; y: number; h: number; walked?: number };
   /** Nobody's soldier: a man, a woman or a child of a people on the move, and how many metres he stands above the ground. */
   folk?: "man" | "woman" | "child";
   up?: number;
@@ -510,18 +510,24 @@ export function marching(scene: Scene, g: Group, n: Mark, t: number, wide: numbe
 }
 /** Where the studio had to move an army or draw it with fewer men to find it room, and where it found none. */
 export const movedArmy = (scene: Scene, g: Group, n: Mark, wide: number, on: Footing) => movedOf(scene, on, wayOf(scene, g, n, wide, on));
+/** The seconds at which the camera jumps or the scene comes on screen. */
+const begins = (scene: Scene): number[] => [...new Set([...shownSpans(scene).map(([a]) => a), ...scene.file.camera.slice(1).filter((k) => k.seconds === 0).map((k) => timeOf(k.at, scene.beats))])];
 /**
  * The seconds at which a new picture begins while a mark stands: the camera jumps, or the scene comes on screen. What the
  * eye did not see is over by then, so nobody runs after his army into the new picture.
  */
 function anew(scene: Scene, track: Track): number[] {
   if (track.anew) return track.anew;
-  const begins = [...shownSpans(scene).map(([a]) => a), ...scene.file.camera.slice(1).filter((k) => k.seconds === 0).map((k) => timeOf(k.at, scene.beats))];
-  return (track.anew = [...new Set(begins)].filter((t) => {
+  return (track.anew = begins(scene).filter((t) => {
     const i = Math.floor(t / STEP);
     const [a, b] = [track.p[i], track.p[i + 1]];
     return a && b && Math.hypot(a[0] - b[0], a[1] - b[1]) < 0.01 * 1280 * Math.max(track.was[i]!.mpu, track.was[i + 1]!.mpu) && track.cuts.every((c) => Math.abs(c.t - t) > STEP);
   }));
+}
+/** Whether between two seconds the picture began anew for a mark: the camera jumped, the scene came on, or it was put elsewhere at once. */
+export function beganAnew(scene: Scene, of: string, from: number, to: number): boolean {
+  const within = (t: number) => t > from && t <= to;
+  return (tracks(scene).get(of)?.cuts ?? []).some((c) => within(c.t)) || begins(scene).some(within);
 }
 function wayOf(scene: Scene, group: Group, n: Mark, wide: number, on: Footing): Marching {
   const track = tracks(scene).get(keyOf(n))!;
@@ -591,8 +597,8 @@ function fighting(scene: Scene, on: Footing, t: number, troops: Troops): Block[]
   return list;
 }
 
-/** One second of the scene. `view` is the scene's camera unless the editor's free view replaces it. */
-export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: Moment = momentOf(scene, t)): Plan {
+/** One second of the scene. `view` is the scene's camera unless the editor's free view replaces it; without `ground` dust and trodden earth are left out. */
+export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: Moment = momentOf(scene, t), ground = true): Plan {
   const all = tracks(scene);
   const v = view ?? m.view;
   const mpu = v.mpu;
@@ -643,7 +649,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
     return { ...more, way: { back: (s: number) => along(way, s, h), go: clamp(speed / (0.5 * man)) } };
   };
   /** A unit standing in its square, or stretched into two files along the way it came (`column` 0 to 1). */
-  const unit = (n: Mark, id: number, h: number, speed: number, column: number, way: Pair[]) => {
+  const unit = (n: Mark, id: number, h: number, speed: number, column: number, way: Pair[], columnWas = column) => {
     const name = pieceOf(n.element, n.side);
     const p = PIECES[name]!;
     // On the campaign map the army on the march is the arrow: three files of larger blocks, or it is lost on the land.
@@ -671,9 +677,16 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
     // Come up to a rampart, it draws out along it: each file becomes two or three, so that nobody passes another.
     const wall = on.map ? null : manning(bare, ramparts, CLOSE.unit * u0, n.x, n.y);
     const order = columnOrder(p.ranks, p.files, files);
+    // While the column forms or closes up a block goes less or farther than its unit: its men step by their own way.
+    const walks = (dx: number, row: number, far: number) => {
+      const ahead = (c: number) => ((1 - c) * dx - c * row * p.gap[0]!) * k0;
+      const own = Math.abs(speed + (ahead(column) - ahead(columnWas)) / 0.25);
+      return { walked: far + ahead(column), go: Math.min(1, own / size[0]! / 0.35) };
+    };
     for (let r = 0; r < p.ranks; r++) {
       // Ranks follow the front rank a moment later, so a unit flows instead of sliding like a stamp.
-      const at = was(track, t - 0.18 * r * p.ranks / 5, [n.x, n.y], t);
+      const later = (0.18 * r * p.ranks) / 5;
+      const at = was(track, t - later, [n.x, n.y], t);
       for (let f = 0; f < p.files; f++) {
         const k = r * p.files + f;
         const loose = (p.loose ?? 0.25) * (1 + 6 * crack);
@@ -713,7 +726,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
         const part: Block["part"] = p.each || !on.map ? [0, 0, 1, 1] : [(p.ranks - 1 - r) / p.ranks, f / p.files, 1 / p.ranks, 1 / p.files];
         // On the campaign map a unit covers whole mountains: it stays nearly level; only a column follows the land.
         block({ x, y, z: 0, h: hd, pitch: 0.09 * Math.cos(w) * wild, ...seen(n.alpha) }, [size[0]!, size[1]!, tall], n.side, p.mark as MarkSign, part);
-        if (!on.map) acts(n.element === "counter.horse" ? "rider" : "man", k, id, { rank: r, go: Math.min(1, speed / size[0]! / 0.35), war: n.engage ?? 0 });
+        if (!on.map) acts(n.element === "counter.horse" ? "rider" : "man", k, id, { rank: r, ...walks(dx, order[k]![0], gone(track, Math.max(0, t - later), at)), war: n.engage ?? 0 });
         const b = blocks[blocks.length - 1]!;
         if (!on.map && !p.each) b.front = r === 0 ? 1 : Math.max(column, wall?.spread ?? 0);
         // Its height follows once every block has found its place.
@@ -897,7 +910,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
       const long = (on.map ? style.campaign.column.larger : 1) * (Math.ceil((p.ranks * p.files) / 2) + 1) * p.gap[0]! * CLOSE.unit * u0;
       const way = behind(track, t, [n.x, n.y], Math.max(long, 40 * mpu), FORM.moved + FORM.over + 1);
       const hd = headingOf(track, t, on, h);
-      unit(n, id, hd, speed, columnAt(t, [n.x, n.y]), way);
+      unit(n, id, hd, speed, columnAt(t, [n.x, n.y]), way, columnAt(t - 0.25, old));
     }
   }
   // The wake lies under the ships that follow in it; it is ink over the picture, so it is left out there.
@@ -921,7 +934,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
   }
   const night = Math.min(1, Math.max(0, ...m.moods.filter((q) => q.mood === "night").map((q) => q.strength)));
   // Dust and trodden ground belong to a scene that shows its troops alive, also in the seconds it draws them as blocks.
-  const alive = !on.map && (m.troops !== "blocks" || scene.file.troops.some((k) => k.look !== "blocks"));
+  const alive = ground && !on.map && (m.troops !== "blocks" || scene.file.troops.some((k) => k.look !== "blocks"));
   for (const l of on.map ? m.leaders ?? [] : []) {
     const side = leaderWide(l.large) * 1280 * mpu;
     leaders.push({ ...l, z: bannerFoot(on, l.x, l.y, side), side });
