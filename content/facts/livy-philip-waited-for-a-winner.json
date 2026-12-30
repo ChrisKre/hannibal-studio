@@ -1,0 +1,25 @@
+{
+  "claim": "Livy says King Philip of Macedon, whom only the Ionian Sea parted from Italy, was glad when he heard that Hannibal had crossed the Alps and that Rome and Carthage were at war, but wavered over which side he would rather see win while their strength was still uncertain; after the third battle and the third Carthaginian victory he leaned to the side of fortune and sent envoys to Hannibal",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-33",
+      "words": "mari tantum Ionio discretus erat"
+    },
+    {
+      "source": "livy-latin-23-33",
+      "words": "utrius populi mallet victoriam esse incertis adhuc viribus fluctuatus animo fuerat"
+    },
+    {
+      "source": "livy-latin-23-33",
+      "words": "postquam tertia iam pugna, tertia victoria cum Poenis erat, ad fortunam inclinavit legatosque ad Hannibalem misit"
+    }
+  ],
+  "when": "218 to 215 BC",
+  "hook": "A king waits for the third victory before he picks a side",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "c1369670c5bf8a20180e4d2cbef34e35f4d0dcf7a99c3fa8a06e8d47b6cdb29b"
+  }
+}

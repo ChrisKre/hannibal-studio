@@ -114,6 +114,6 @@ export const camp: GroupKit = {
   burns: reach,
   stand(out, n, on) {
     const colours = style.sides[on.side as keyof typeof style.sides];
-    pitch(out, on.H, on.height, on.t, { x: n.x, y: n.y, k: (style.close.camp * (on.mpu * on.size) * n.alpha) / CAMP_WIDE, side: on.side, colours, burn: burnAt(on.marks, n.x, n.y, reach(on)), id: on.id });
+    pitch(out, on.H, on.height, on.t, { x: n.x, y: n.y, k: (style.close.camp * (on.mpu * on.size) * n.alpha) / CAMP_WIDE, side: n.side, colours, burn: burnAt(on.marks, n.x, n.y, reach(on)), id: on.id });
   },
 };

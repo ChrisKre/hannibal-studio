@@ -1,0 +1,394 @@
+{
+  "title": "Der Weg nach Cannae: erste Fassung",
+  "language": "de",
+  "beats": [
+    {
+      "id": "leer-reiter",
+      "text": "Du reitest in ein feindliches Lager. Nur zwei Mann sind bei dir. Feuer brennen. Die Zelte stehen offen. Und nirgends ist ein Mensch.",
+      "see": "Early light, a gate standing open; three riders at a walk between tents; canvas moves in the wind, fires crackle",
+      "facts": [
+        "livy-statilius-smells-a-trap",
+        "livy-hannibal-leaves-his-camp-full"
+      ]
+    },
+    {
+      "id": "leer-silber",
+      "text": "Da glänzt etwas auf dem Weg. Silber. Es liegt einfach da. Drüben wartet das römische Heer, und die Soldaten wollen herein. Was sagst du ihnen?",
+      "see": "The horse's hoof beside a silver cup in the dust; another; a whole trail; outside, behind the gate, a wall of faces",
+      "facts": [
+        "livy-statilius-smells-a-trap"
+      ]
+    },
+    {
+      "id": "leer-frage",
+      "text": "Mit Fabius hat Rom gewartet. Warum will es jetzt doch die Schlacht?",
+      "see": "The riders turn; the camera rises over the empty camp, higher, to the hills behind it, and stops there",
+      "facts": [
+        "fabius-refuses-battle",
+        "senate-orders-battle"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge neun: Der Weg nach Cannae.",
+      "see": "The title over the campaign map",
+      "facts": [
+        "hannibal-seizes-cannae"
+      ]
+    },
+    {
+      "id": "winter-rueckblick",
+      "text": "Es ist Winter. Fabius wollte nicht kämpfen. Minucius hat gekämpft, und Fabius musste ihn retten. Jetzt lagern die Heere bei Geronium einander gegenüber.",
+      "see": "Snow on the hills; the two heads from the last episode as pieces on the map, then the camps, and between them a white field",
+      "facts": [
+        "fabius-refuses-battle",
+        "fabius-rescues-minucius",
+        "hannibal-seizes-cannae"
+      ]
+    },
+    {
+      "id": "winter-gold",
+      "text": "Und der Krieg frisst Roms Geld auf. Das wissen sie auch in Neapel. Von dort kommen Gesandte in den Senat, mit vierzig schweren goldenen Schalen. Rom bedankt sich und nimmt nur eine. Die leichteste.",
+      "see": "Forty golden bowls in a long row on the senate floor; a hand passes over them and picks up the smallest",
+      "facts": [
+        "livy-naples-golden-bowls"
+      ]
+    },
+    {
+      "id": "winter-hiero",
+      "text": "König Hiero, ein alter Freund Roms, schickt eine ganze Flotte. Getreide, Bogenschützen, Schleuderer. Und eine Siegesgöttin aus Gold. Die Göttin behalten die Römer gern. Einen Sieg könnten sie gebrauchen.",
+      "see": "Ships in Ostia, sacks, archers with foreign bows; men carry a golden winged figure up the Capitol",
+      "facts": [
+        "livy-hiero-sends-help-216"
+      ]
+    },
+    {
+      "id": "wahl-rede",
+      "text": "Das Volk wählt neue Konsuln, und ein Volkstribun redet sich in Rage. Die Adligen haben Hannibal nach Italien geholt! Sie ziehen den Krieg mit Absicht in die Länge! Er hört erst auf, wenn ihr einen von euch zum Konsul macht!",
+      "see": "A speaker above a dense crowd, his fist, faces that nod; at the edge men in fine togas, silent",
+      "facts": [
+        "livy-herennius-blames-the-nobles"
+      ]
+    },
+    {
+      "id": "wahl-varro",
+      "text": "Er meint Gaius Terentius Varro. Als keiner für Minucius reden wollte, hat Varro es getan. Sein Vater soll ein Metzger gewesen sein, heißt es. Der Historiker Adrian Goldsworthy gibt darauf nichts. So redet man in Rom eben über seine Gegner.",
+      "see": "Varro steps out of the crowd; behind him, drawn in chalk on a wall, a butcher's knife, and somebody laughing",
+      "facts": [
+        "livy-herennius-blames-the-nobles",
+        "livy-varro-backs-the-bill",
+        "goldsworthy-butcher-invective"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "wahl-allein",
+      "text": "Von allen Bewerbern wird nur einer gewählt. Varro.",
+      "see": "Six men in white togas; five step back, one after the other",
+      "facts": [
+        "varro-alone-elected"
+      ]
+    },
+    {
+      "id": "wahl-paullus",
+      "text": "Die Adligen suchen einen, der ihn bremsen kann. Lucius Aemilius Paullus will nicht, und er will lange nicht. Am Ende lässt er sich überreden. Er wird Varros Kollege, und zugleich sein Gegner.",
+      "see": "A house door by night, senators before it; a grey man shakes his head, once, twice; then he takes the toga",
+      "facts": [
+        "paullus-a-match"
+      ]
+    },
+    {
+      "id": "acht-zahl",
+      "text": "Dann beschließt der Senat: Diesmal reichen vier Legionen nicht. So viele hebt Rom sonst im Jahr aus. Jetzt sollen es acht sein. Mit den Verbündeten sind das rund achtzigtausend Mann zu Fuß und sechstausend Reiter. Livius hat auch andere Zahlen gelesen.",
+      "see": "Four red squares, then eight, then as many again in a paler red; they fill the road out of Rome from edge to edge",
+      "facts": [
+        "eight-legions",
+        "goldsworthy-armies-216",
+        "livy-levy-uncertain"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "acht-befehl",
+      "text": "Der Auftrag aber ist bei Polybius klar. Zieht hinaus, und schlagt die Schlacht.",
+      "see": "A seal comes down on wax; the eight squares begin to move",
+      "facts": [
+        "senate-orders-battle"
+      ]
+    },
+    {
+      "id": "acht-schwur",
+      "text": "Zum ersten Mal lassen die Offiziere ihre Soldaten einen Eid schwören. Bisher haben die Männer es einander freiwillig versprochen. Keiner läuft weg. Keiner verlässt seine Reihe, außer um eine Waffe zu holen, einen Feind zu treffen oder einen Kameraden zu retten.",
+      "see": "Rows of men, hands raised; the camera goes along the faces, some very young; lips move together",
+      "facts": [
+        "livy-soldiers-bound-by-oath"
+      ]
+    },
+    {
+      "id": "acht-rache",
+      "text": "Viele Senatoren ziehen selbst mit, und ihre Söhne auch. Sogar Minucius ist wieder dabei. Und dann sind da die Verbündeten. Hannibal hat ihre Felder verwüstet. Sie wollen Rache.",
+      "see": "Grey heads and boys in the same ranks; Minucius among them, without his old rank; then farmers in armour who turn round once to a black field",
+      "facts": [
+        "goldsworthy-army-eager-216"
+      ]
+    },
+    {
+      "id": "acht-versprechen",
+      "text": "Varro verspricht noch mehr. An dem Tag, an dem ich Hannibal sehe, ist dieser Krieg zu Ende! Paullus hält nur eine einzige Rede. Ich wundere mich, sagt er, wie jemand in der Toga schon wissen kann, was er in der Rüstung tun muss.",
+      "see": "Varro on the platform, cheers; then Paullus, alone, quiet; the cheering stops, somebody coughs",
+      "facts": [
+        "livy-varro-promises-a-quick-end"
+      ]
+    },
+    {
+      "id": "rat-fabius",
+      "text": "Als Paullus aufbricht, redet Fabius ihm ins Gewissen. So wird es jedenfalls erzählt, schreibt Livius. Du glaubst, dein härtester Kampf ist der gegen Hannibal? Da irrst du dich. Der gegen Varro wird mindestens so hart.",
+      "see": "Evening, a garden wall; Fabius and Paullus side by side; beyond the wall the noise of the crowd",
+      "facts": [
+        "livy-fabius-advises-paullus"
+      ]
+    },
+    {
+      "id": "rat-ort",
+      "text": "Wenn er sofort losschlägt, sagt Fabius, dann wird bald ein anderer Ort berühmter sein als der Trasimenische See. Hannibal lebt von einem Tag auf den anderen. Von dem Heer, das er über den Ebro geführt hat, ist kaum ein Drittel übrig. Bleib still sitzen, und du besiegst ihn.",
+      "see": "The lake in the mist for one moment; then the shrinking number of Hannibal's men, from Spain to here; it stops, very small",
+      "facts": [
+        "livy-fabius-advises-paullus"
+      ]
+    },
+    {
+      "id": "rat-antwort",
+      "text": "Froh klingt Paullus nicht, als er antwortet. Was du sagst, ist wahr. Aber leicht ist es nicht. Wenn es schiefgeht, dann sterbe ich lieber durch die Waffen der Feinde als durch die Stimmen der Bürger.",
+      "see": "Paullus looks over the wall at the torches of the crowd",
+      "facts": [
+        "livy-paullus-fears-the-voters"
+      ]
+    },
+    {
+      "id": "rat-zweifel",
+      "text": "War Paullus wirklich ein Mann des Fabius? Goldsworthy sieht keinen guten Grund dafür. Aber Paullus hatte mächtige Nachkommen, und die haben auf seinen Ruf geachtet. Varro hatte sie nicht.",
+      "see": "The two consuls as statues; one gets polished by careful hands, on the other the dust settles",
+      "facts": [
+        "goldsworthy-paullus-not-fabian",
+        "goldsworthy-varro-scapegoat"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "heer-ankunft",
+      "text": "Livius lässt die neuen Legionen schon bei Geronium auf die alten treffen. So viele Römer hat Hannibal noch nie vor sich gehabt. Und er freut sich. Denn sein Getreide reicht kaum noch für zehn Tage.",
+      "see": "The long red column flows into the camp and does not end; opposite, Hannibal; behind him a nearly empty grain pit",
+      "facts": [
+        "livy-two-camps-at-geronium",
+        "hannibal-ten-days-corn",
+        "eight-legions"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "heer-rede",
+      "text": "Paullus redet zu den Soldaten. Die Männer an der Trebia hatten den Feind vorher noch nie gesehen. Und die am See haben ihn nicht einmal in der Schlacht gesehen. Ihr aber kennt ihn. Und ihr seid fast doppelt so viele.",
+      "see": "Paullus on a small mound, tens of thousands around him; at the edge the pictures of river and mist, fading",
+      "facts": [
+        "aemilius-nearly-double",
+        "senate-orders-battle"
+      ]
+    },
+    {
+      "id": "heer-streit",
+      "text": "Dann geraten Römer und Hannibals Plünderer aneinander. Die Römer gewinnen, und sie gewinnen hoch. Paullus hält sie auf, denn er fürchtet einen Hinterhalt. Varro tobt. Heute hätten wir den Krieg beenden können!",
+      "see": "Dust, running men, Hannibal's foragers flee; a horn calls the Romans back; Varro throws his helmet into the grass",
+      "facts": [
+        "livy-skirmish-1700"
+      ]
+    },
+    {
+      "id": "silber-morgen",
+      "text": "Am nächsten Morgen ist es drüben still. Kein Posten, kein Laut. Dann drängt sich vor den Zelten der Konsuln eine Menge. Hannibal ist geflohen! Er hat alles stehen lassen!",
+      "see": "The enemy camp in the dawn, smoke rises straight up; a scout goes nearer, and nearer; then he runs",
+      "facts": [
+        "livy-hannibal-leaves-his-camp-full",
+        "livy-statilius-smells-a-trap"
+      ]
+    },
+    {
+      "id": "silber-bericht",
+      "text": "Und jetzt bist du wieder da, wo wir angefangen haben. In dem leeren Lager, mit dem Silber auf dem Weg. Der Reiter heißt Statilius. Ihm fällt etwas auf. Die Feuer brennen nur auf der Seite, die man von den Römern aus sieht. Das ist eine Falle, meldet er.",
+      "see": "The opening scene from the rider's eye; he turns in the saddle: bright fires on one side, dark tents on the other",
+      "facts": [
+        "livy-statilius-smells-a-trap"
+      ]
+    },
+    {
+      "id": "silber-gier",
+      "text": "Aber die Soldaten haben nur ein Wort gehört. Silber. Wenn ihr kein Zeichen gebt, gehen wir allein! Varro gibt das Zeichen.",
+      "see": "Statilius' mouth moves without sound; the word runs through the ranks; the first men step out of line; Varro lifts his arm",
+      "facts": [
+        "livy-statilius-smells-a-trap"
+      ]
+    },
+    {
+      "id": "silber-huehner",
+      "text": "Paullus lässt die heiligen Hühner befragen. Die verheißen nichts Gutes. Varro ist schon mit den ersten Männern im Tor, da erreicht ihn die Nachricht. Er denkt an Flaminius, der auf kein Zeichen gehört hat. Er bleibt stehen.",
+      "see": "A cage, grain on the ground, hens that turn away; a messenger runs; Varro in the gate, one foot already outside",
+      "facts": [
+        "livy-chickens-and-two-slaves",
+        "livy-flaminius-omens"
+      ]
+    },
+    {
+      "id": "silber-sklaven",
+      "text": "Die Soldaten hören nicht mehr auf ihn. Da kommen zwei Sklaven gelaufen, die Hannibals Reiter vor Monaten gefangen hatten. Sie sind entwischt. Hinter den Hügeln dort, sagen sie, liegt das ganze Heer und wartet auf euch.",
+      "see": "Two ragged men break through the crowd; one points; the camera goes over the ridge from the opening, and behind it thousands lie flat in the grass",
+      "facts": [
+        "livy-chickens-and-two-slaves",
+        "livy-hannibal-leaves-his-camp-full"
+      ]
+    },
+    {
+      "id": "hunger-murren",
+      "text": "Der Trick ist misslungen, und Hannibal hat ein Problem. Seine Männer wollen ihren Sold. Dann wollen sie Brot. Man erzählt sich, dass die Söldner aus Spanien überlaufen wollen. Sogar Hannibal selbst soll daran gedacht haben, mit den Reitern nach Gallien zu fliehen.",
+      "see": "An empty kettle passed from hand to hand; low voices at a fire that stop as Hannibal walks by",
+      "facts": [
+        "livy-hannibal-marches-to-cannae",
+        "livy-hannibal-thinks-of-gaul"
+      ]
+    },
+    {
+      "id": "hunger-zweifel",
+      "text": "Oder hat man das nur erzählt, damit Fabius recht behält? Goldsworthy hält das für möglich.",
+      "see": "The fire burns down; over the picture, faintly, the head of Fabius on a coin",
+      "facts": [
+        "goldsworthy-flight-doubted"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "hunger-marsch",
+      "text": "Eines Nachts lässt Hannibal wieder Feuer brennen und Zelte stehen. Die Römer sollen glauben, dass er wieder auf sie lauert. Aber diesmal ist er wirklich fort. Er zieht dorthin, wo es wärmer ist und das Korn früher reif wird.",
+      "see": "The same fires, the same tents; the Romans stand at their rampart and do not move; far off a dark line on a pale road",
+      "facts": [
+        "livy-hannibal-marches-to-cannae",
+        "livy-hannibal-thinks-of-gaul"
+      ]
+    },
+    {
+      "id": "cannae-speicher",
+      "text": "Dort liegt auf einem Hügel eine Stadt in Trümmern. Aber in ihrer Burg haben die Römer das Getreide der ganzen Gegend gesammelt. Hannibal nimmt sie ein. Jetzt isst er römisches Brot. Die Stadt heißt Cannae.",
+      "see": "A low hill over a yellow plain, broken walls; doors open, grain runs out golden; the name appears on the map, quite small",
+      "facts": [
+        "hannibal-seizes-cannae",
+        "goldsworthy-consuls-arrive-late",
+        "goldsworthy-both-need-battle"
+      ]
+    },
+    {
+      "id": "cannae-wann",
+      "text": "Die Konsuln ziehen ihm nach, mit dem ganzen Heer. So erzählt es Livius. Bei Polybius stoßen sie überhaupt erst zum Heer, als Hannibal schon in Cannae sitzt.",
+      "see": "The pieces on the map change places once, then stand still; the great red column turns south",
+      "facts": [
+        "goldsworthy-consuls-arrive-late",
+        "hannibal-seizes-cannae",
+        "camp-fifty-stades",
+        "livy-hannibal-marches-to-cannae",
+        "goldsworthy-armies-216"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "ebene-sicht",
+      "text": "Am zweiten Tag haben sie ihn eingeholt. Paullus schaut sich um. Kein Wald, kein Berg, alles flach und kahl. Hannibal hat die besseren Reiter. Nicht hier, sagt Paullus. Varro sagt: Doch. Hier.",
+      "see": "The endless plain in the heat; the two consuls on horseback, one looks at the ground, the other at the enemy",
+      "facts": [
+        "camp-fifty-stades",
+        "aemilius-fears-the-plain"
+      ]
+    },
+    {
+      "id": "ebene-wechsel",
+      "text": "Und wer von beiden hat das Sagen? Beide. Immer abwechselnd. Einen Tag befiehlt Paullus, am nächsten Tag Varro.",
+      "see": "A field marshal's staff changes hands, sun up, sun down, and again",
+      "facts": [
+        "alternate-days-command"
+      ]
+    },
+    {
+      "id": "ebene-erster",
+      "text": "Am nächsten Tag ist Varro dran. Er rückt vor. Mitten auf dem Marsch fallen Hannibals Reiter über sie her, und die Reihen geraten durcheinander. Aber dann halten die Römer stand. Bis es Nacht wird, sind sie sogar im Vorteil.",
+      "see": "Day one of the count in the corner of the map; riders out of the dust, a red column that bends and does not break",
+      "facts": [
+        "alternate-days-command",
+        "skirmish-on-the-march"
+      ]
+    },
+    {
+      "id": "ebene-zweiter",
+      "text": "Am Tag darauf befiehlt wieder Paullus. Er will hier nicht kämpfen, aber zurück kann er auch nicht mehr. Also lässt er zwei Lager bauen, ein großes und ein kleines, und zwischen ihnen fließt der Aufidus.",
+      "see": "Day two; spades, stakes; the river between two camps, shallow, slow, brown",
+      "facts": [
+        "two-camps-on-the-aufidus"
+      ]
+    },
+    {
+      "id": "rede-schaut",
+      "text": "Hannibal ruft seine Männer zusammen. Schaut euch um, sagt er. Was hättet ihr euch von den Göttern Besseres wünschen können als dieses Land? Hier, wo unsere Reiter so viel stärker sind?",
+      "see": "Hannibal in the middle of a wide ring; he says nothing more and only points; thousands of heads turn to the plain",
+      "facts": [
+        "hannibal-speaks-before-cannae"
+      ]
+    },
+    {
+      "id": "rede-weltherr",
+      "text": "Drei Schlachten habt ihr gewonnen. Bisher ging es um das Land. Jetzt geht es um die Städte. Gewinnt noch diese eine, und ganz Italien gehört euch.",
+      "see": "The three battlefields light up on the map one after the other; then all the cities of Italy at once",
+      "facts": [
+        "hannibal-speaks-before-cannae"
+      ]
+    },
+    {
+      "id": "rom-betet",
+      "text": "In Rom wissen sie, dass sich die Heere gegenüberstehen. Jeder redet von irgendeinem Orakel. In jedem Tempel und in jedem Haus gibt es ein Zeichen. Die Menschen beten, sie opfern, sie legen Gelübde ab.",
+      "see": "Rome at night, lamps in every window; a procession, smoke of offerings; the golden Victory on the Capitol in the glow",
+      "facts": [
+        "polybius-rome-prays-before-cannae"
+      ]
+    },
+    {
+      "id": "letzter-angebot",
+      "text": "Zwei Tage nach seiner Rede führt Hannibal das Heer hinaus an den Fluss und stellt es zur Schlacht auf. Es ist der Tag des Paullus. Und Paullus bleibt im Lager. Bald geht ihnen dort das Essen aus, denkt er. Dann müssen sie fort.",
+      "see": "The dark line along the river, sun on shields; the closed gates of both camps; for a moment it could be Fabius standing there",
+      "facts": [
+        "hannibal-offers-battle-216",
+        "goldsworthy-31-july-1-august",
+        "hannibal-camps-by-larger-roman-camp"
+      ]
+    },
+    {
+      "id": "letzter-wasser",
+      "text": "Hannibal wartet lange. Dann schickt er seine Numidier los. Am Fluss holen die Römer gerade Wasser. Die Reiter jagen sie auseinander und galoppieren weiter, bis fast ans Tor des kleinen Lagers.",
+      "see": "Buckets roll down the bank; riders without bridles through spray; the guards at the gate look into their faces",
+      "facts": [
+        "numidians-raid-the-watering",
+        "hannibal-offers-battle-216"
+      ]
+    },
+    {
+      "id": "letzter-warten",
+      "text": "Die römischen Soldaten wollen hinaus. Sie sind es leid. Warum also wollen sie die Schlacht? Vielleicht darum: Nichts erträgt der Mensch so schwer wie das Warten, sagt Polybius.",
+      "see": "Behind the rampart, shoulder to shoulder, hands round spear shafts; nobody speaks",
+      "facts": [
+        "polybius-soldiers-chafe-at-waiting"
+      ]
+    },
+    {
+      "id": "letzter-morgen",
+      "text": "Und Varro will die Schlacht jetzt erst recht. Aber heute hat noch Paullus das Sagen. Morgen ist Varro dran.",
+      "see": "Night over the river; two camps, a few fires; in one tent the light stays on; then in the east the first grey stripe",
+      "facts": [
+        "polybius-soldiers-chafe-at-waiting",
+        "alternate-days-command",
+        "livy-consuls-quarrel-at-cannae"
+      ]
+    }
+  ]
+}

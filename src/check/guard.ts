@@ -4,8 +4,10 @@
  * repeated without knowing who made a change.
  */
 
+/** A path as its own series sees it: `series/NAME/` before it changes no rule (docs/features/shared-studio/README.md). */
+export const inSeries = (rel: string): string => rel.replace(/^series\/[^/]+\//, "");
 /** Paths relative to the project root, with forward slashes. */
-export const isChecksPath = (rel: string): boolean => /^content\/checks(\/|$)/.test(rel);
+export const isChecksPath = (rel: string): boolean => /^content\/checks(\/|$)/.test(inSeries(rel));
 
 /** Every object marked `"locked": true`, by its id, or by where it sits if it has none. */
 export function lockedObjects(doc: unknown): Map<string, string> {
@@ -26,7 +28,8 @@ const count = (s: string, re: RegExp) => (s.match(re) ?? []).length;
 const CHECKED = /"status"\s*:\s*"checked"/g;
 
 /** Why this edit must not happen, or undefined if it may. `before` is undefined for a new file. */
-export function refuseEdit(rel: string, before: string | undefined, after: string): string | undefined {
+export function refuseEdit(path: string, before: string | undefined, after: string): string | undefined {
+  const rel = inSeries(path);
   if (isChecksPath(rel)) return "content/checks/ belongs to the owner. Only `npm run sign` writes there, from the owner's own terminal.";
   if (/^content\/releases(\/|$)/.test(rel)) return "content/releases/ holds the owner's releases of element looks and sounds. Only `npm run release` writes there, from the owner's own terminal.";
   if (/^content\/verdicts(\/|$)/.test(rel)) return "content/verdicts/ holds the fact-verifier's judgements. Only `npm run verdict` writes there, from the verifier's own report.";
@@ -75,9 +78,9 @@ export function refuseCommand(command: string): string | undefined {
   if (/content[\\/]+checks/.test(command)) return "content/checks/ belongs to the owner. Do not write there through the shell.";
   if (/content[\\/]+verdicts/.test(command)) return "content/verdicts/ is written only by `npm run verdict`, from the fact-verifier's report.";
   if (/content[\\/]+reviews/.test(command)) return "content/reviews/ is written only by `npm run review`, from the fact-checker's report.";
-  if (/\b(npm\s+run\s+sign|studio(\.ts)?\s+sign)\b/.test(command)) return "`sign` is the owner's command. Ask the owner to run it.";
+  if (/\b(npm\s+run\s+sign|studio(\.ts)?\s+(--series[\s=]+\S+\s+)?sign)\b/.test(command)) return "`sign` is the owner's command. Ask the owner to run it.";
   if (/content[\\/]+releases/.test(command)) return "content/releases/ belongs to the owner. Only `npm run release` writes there.";
-  if (/\b(npm\s+run\s+release|studio(\.ts)?\s+release)\b/.test(command)) return "`release` is the owner's command. Ask the owner to run it.";
+  if (/\b(npm\s+run\s+release|studio(\.ts)?\s+(--series[\s=]+\S+\s+)?release)\b/.test(command)) return "`release` is the owner's command. Ask the owner to run it.";
   if (/--no-verify\b/.test(command)) return "Do not skip the commit checks.";
   if (pushesToMain(command)) return "Never push to main. Push your branch and open a pull request (docs/lanes.md).";
   if (/\bgh\s+pr\s+merge\b/.test(command) || /pulls\/\d+\/merge\b/.test(command) || /repos\/[^\s/]+\/[^\s/]+\/merges\b/.test(command))

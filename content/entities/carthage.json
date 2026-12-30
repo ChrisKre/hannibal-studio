@@ -4,5 +4,19 @@
   "begins": {
     "holder": "carthage",
     "assume": "Carthage itself."
-  }
+  },
+  "facts": [
+    "goldsworthy-carthage-honours-tyre",
+    "goldsworthy-child-sacrifice",
+    "goldsworthy-carthage-controls-the-trade",
+    "goldsworthy-mago-farming-manual",
+    "goldsworthy-carthage-land-in-300",
+    "goldsworthy-carthage-keeps-citizenship-close",
+    "goldsworthy-suffetes-do-not-command",
+    "goldsworthy-citizens-seldom-fight",
+    "goldsworthy-round-naval-harbour",
+    "goldsworthy-libyans-the-steadiest",
+    "goldsworthy-not-just-mercenaries",
+    "goldsworthy-failed-generals-crucified"
+  ]
 }

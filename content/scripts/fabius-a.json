@@ -1,0 +1,498 @@
+{
+  "title": "Der Zauderer: erste Fassung",
+  "language": "de",
+  "beats": [
+    {
+      "id": "feuer-wache",
+      "text": "Du bist römischer Soldat, und du bewachst einen Pass. Es ist Nacht. Unten in der Ebene lagert Hannibal, und hier bei dir will er hinaus. Da siehst du Feuer, oben auf den Bergen. Und dann noch mehr, direkt über dir.",
+      "see": "Black mountain, a small guard post at a narrow way; one light on the ridge above, then ten, then a whole slope of them",
+      "facts": [
+        "livy-fire-breathing-cattle",
+        "oxen-with-torches",
+        "four-thousand-hold-the-pass"
+      ]
+    },
+    {
+      "id": "feuer-wesen",
+      "text": "Ihr glaubt, ihr seid umzingelt. Ihr lasst den Pass im Stich und rennt dorthin, wo es am dunkelsten ist. Da steht etwas vor euch. Es ist kein Mensch, und es sieht aus, als ob es Feuer speit.",
+      "see": "The guards climb through the dark; a huge shape turns its head, flames where its forehead should be; the men freeze",
+      "facts": [
+        "livy-fire-breathing-cattle"
+      ]
+    },
+    {
+      "id": "feuer-feldherr",
+      "text": "Ganz in der Nähe steht das römische Heer in seinem Lager. Der Feldherr versteht nicht, was dort oben geschieht. Und er bleibt, wo er ist. Er heißt Fabius, und er will nicht gegen Hannibal kämpfen. Kann man Hannibal so besiegen?",
+      "see": "A Roman camp on a hill, everyone at the rampart, faces lit from afar; one older man turns round and goes back into his tent",
+      "facts": [
+        "fabius-stays-in-camp",
+        "fabius-refuses-battle",
+        "four-thousand-hold-the-pass"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge acht: Der Zauderer.",
+      "see": "The title over the campaign map",
+      "facts": [
+        "goldsworthy-cunctator"
+      ]
+    },
+    {
+      "id": "rom-schlag",
+      "text": "Zurück nach Rom. Zwei große Schlachten hat die Stadt gegen Hannibal verloren, an der Trebia und am Trasimenischen See. Erst drei Tage ist die Nachricht vom See alt, da kommt schon die nächste. Viertausend Reiter hatte der andere Konsul zu Hilfe geschickt. Sie sind verloren, alle.",
+      "see": "Rome in the evening; the two lost places glow on the map; a messenger rides in, the crowd parts, and a third point goes out",
+      "facts": [
+        "centenius-news-three-days",
+        "centenius-cavalry-taken",
+        "trebia-rout",
+        "trasimene-ambush"
+      ]
+    },
+    {
+      "id": "rom-einer",
+      "text": "Jetzt tut Rom etwas, das es lange nicht getan hat. Einer allein soll befehlen. Ein Diktator. Zwölf Amtsdiener begleiten einen Konsul. Den Diktator begleiten vierundzwanzig.",
+      "see": "An empty street; lictors come round the corner, two by two, and the row does not end",
+      "facts": [
+        "livy-people-elect-dictator",
+        "fabius-made-dictator",
+        "dictator-twenty-four-lictors"
+      ]
+    },
+    {
+      "id": "rom-fabius",
+      "text": "Gewählt wird Quintus Fabius Maximus. Er ist ungefähr achtundfünfzig. Im Gesicht hat er eine Warze, und von ihr hat er seinen Spitznamen. Als Kind hielt man ihn für schwer von Begriff.",
+      "see": "Behind the lictors an elderly man with a wart on his face, walking without hurry",
+      "facts": [
+        "goldsworthy-fabius-career",
+        "goldsworthy-verrucosus",
+        "fabius-made-dictator"
+      ]
+    },
+    {
+      "id": "rom-minucius",
+      "text": "Der zweite Mann im Heer heißt Marcus Minucius. Er ist der Reiterführer des Diktators. Und er wird ihm noch Ärger machen.",
+      "see": "A younger man on horseback beside him; his horse dances, the old man's stands still",
+      "facts": [
+        "goldsworthy-dictator-elected",
+        "livy-minucius-calls-fabius-slow"
+      ]
+    },
+    {
+      "id": "rom-goetter",
+      "text": "Als Erstes redet Fabius von den Göttern. Flaminius ist am See gefallen, der Konsul, der ohne ihren Segen losgezogen war. Nicht sein Leichtsinn war das Schlimmste, sagt Fabius im Senat. Schlimmer war, dass er die Zeichen und die Opfer missachtet hat.",
+      "see": "The senate; Fabius speaks quietly, and behind him for a moment the gap before the altar from the last episode",
+      "facts": [
+        "livy-fabius-blames-neglected-rites",
+        "livy-flaminius-without-auspices",
+        "livy-ducarius-kills-flaminius"
+      ]
+    },
+    {
+      "id": "rom-gebet",
+      "text": "Drei Tage lang decken die Römer ihren Göttern den Tisch. Sie versprechen ihnen Spiele und neue Tempel. Und sie bereiten sich darauf vor, um ihre eigene Stadt zu kämpfen. Die Mauern sollen verstärkt und die Brücken abgerissen werden.",
+      "see": "Couches with images of the gods, dishes before them; outside, men heave stones onto the wall and break the planks of a bridge",
+      "facts": [
+        "livy-lectisternium-and-temples",
+        "livy-sibylline-prescriptions",
+        "livy-walls-and-bridges"
+      ]
+    },
+    {
+      "id": "meer-wein",
+      "text": "Aber Hannibal kommt nicht. Er zieht durch Umbrien an die Adria. Seine Männer sind krank vom Winter und vom Sumpf, und die Pferde haben die Räude. Die Pferde lässt er in altem Wein baden. Davon hat er mehr als genug.",
+      "see": "The road to Rome stays empty; the sea, wide and blue; horses in the surf-light, men pour red wine over their backs",
+      "facts": [
+        "adriatic-after-ten-days",
+        "hunger-mange",
+        "horses-bathed-in-old-wine"
+      ]
+    },
+    {
+      "id": "meer-schiff",
+      "text": "Zum ersten Mal, seit er in Italien ist, steht er am Meer. Er schickt Boten nach Karthago und lässt berichten, was er getan hat. Dort jubeln sie und versprechen Hilfe. Nur wenig davon kommt je bei ihm an.",
+      "see": "A single sail runs out from the shore, over the whole sea to Carthage; from there many sails set out, and fade",
+      "facts": [
+        "first-message-by-sea",
+        "goldsworthy-little-aid"
+      ]
+    },
+    {
+      "id": "warten-angebot",
+      "text": "Im Süden, in Apulien, holt Fabius ihn ein. Hannibal führt sein Heer hinaus, bis vor das römische Lager, und stellt es zur Schlacht auf. Er wartet. Aus dem Lager kommt niemand.",
+      "see": "Two camps in Apulia; Hannibal's line, shields in the sun, before a closed gate; the shadows move, the gate stays shut",
+      "facts": [
+        "fabius-refuses-battle",
+        "livy-camp-near-arpi",
+        "livy-picenum-rest-and-raids",
+        "goldsworthy-fabius-wise"
+      ]
+    },
+    {
+      "id": "warten-spott",
+      "text": "Hannibal spottet. Mit dem Mut der Römer ist es also vorbei! Aber heimlich macht er sich Sorgen, sagt Livius. Dieser Mann ist nicht wie Flaminius.",
+      "see": "Hannibal laughs before his men; he turns his horse, and his face changes",
+      "facts": [
+        "livy-camp-near-arpi",
+        "livy-hannibal-tests-fabius"
+      ]
+    },
+    {
+      "id": "warten-rechnung",
+      "text": "Fabius hat gerechnet. Drüben stehen Männer, die seit ihrer Jugend nichts anderes kennen als den Krieg. Mindestens die Hälfte seiner eigenen Soldaten ist neu. In der Schlacht ist Hannibal besser. Aber was hat Rom, das Hannibal nicht hat?",
+      "see": "Fabius on the rampart; the two armies as squares on a scale, it tips to Hannibal; the empty pan waits",
+      "facts": [
+        "polybius-fabius-uses-supplies-and-men",
+        "goldsworthy-fabius-wise"
+      ]
+    },
+    {
+      "id": "warten-brot",
+      "text": "Brot. Und Männer. Von beidem hat Rom fast ohne Ende. Hannibal aber muss das Essen für sein Heer aus dem Land holen. Also soll er keines mehr finden.",
+      "see": "Wagons with grain roll in behind the Roman camp, new recruits behind them; across the valley small groups with sickles leave Hannibal's camp",
+      "facts": [
+        "polybius-fabius-uses-supplies-and-men",
+        "fabius-picks-off-foragers",
+        "goldsworthy-refuge-order",
+        "goldsworthy-fabius-wise"
+      ]
+    },
+    {
+      "id": "warten-hoehe",
+      "text": "Fabius bleibt auf den Höhen, nie zu nah an Hannibal und nie zu weit weg. Wer von Hannibals Leuten loszieht, um Beute zu machen, kommt oft nicht zurück. Und wo er durchziehen will, sollen die Menschen ihre eigenen Häuser anzünden und gehen.",
+      "see": "Seen from above: a dark column in the valley, a red one along the ridge, always beside it; sparks at the edges, where small groups vanish; farms burn before the column arrives",
+      "facts": [
+        "livy-fabius-keeps-to-the-heights",
+        "fabius-picks-off-foragers",
+        "livy-burn-and-leave-edict"
+      ]
+    },
+    {
+      "id": "warten-locken",
+      "text": "Hannibal versucht alles, um ihn herunterzulocken. Er verschwindet plötzlich. Er versteckt sich hinter einer Biegung der Straße und lauert. Er verwüstet vor seinen Augen die Felder der Verbündeten. Fabius kommt nicht herunter.",
+      "see": "A bend in the road, spears behind the rocks; the ridge above; Fabius looks down, and rides on along the top",
+      "facts": [
+        "livy-hannibal-tests-fabius",
+        "livy-fabius-keeps-to-the-heights"
+      ]
+    },
+    {
+      "id": "warten-feige",
+      "text": "Vorsichtig nennt ihr das? Feige ist das! So redet Minucius über seinen eigenen Feldherrn. Zuerst nur unter ein paar Leuten, und dann so laut, dass es alle hören.",
+      "see": "At a campfire Minucius speaks to three men; at the next fire heads turn; soon half the camp listens",
+      "facts": [
+        "livy-minucius-calls-fabius-slow",
+        "livy-minucius-on-mount-massicus"
+      ]
+    },
+    {
+      "id": "capua-reiter",
+      "text": "Drei Reiter kommen zu Hannibal. Sie sind aus Kampanien. Am See waren sie seine Gefangenen, und er hat sie freigelassen. Komm mit deinem Heer zu uns, sagen sie, und du kannst die Stadt Capua haben.",
+      "see": "Three horsemen on the path out of the last episode, now riding back; behind them, far off, a rich white city",
+      "facts": [
+        "livy-three-campanian-horsemen",
+        "italian-captives-freed"
+      ]
+    },
+    {
+      "id": "capua-name",
+      "text": "Hannibal zögert, und dann zieht er los. Und jetzt erzählt Livius eine Geschichte. Nach Casinum soll der Führer ihn bringen. Aber Hannibal spricht den Namen falsch aus, und der Führer versteht Casilinum. Am Ende steht Hannibal in einer Ebene, ringsum Berge und Flüsse. Wo in aller Welt sind wir hier?",
+      "see": "Two almost equal names on the map, far apart; the column turns down the wrong valley; mountains close round it",
+      "facts": [
+        "livy-casinum-casilinum",
+        "livy-three-campanian-horsemen"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "capua-fuehrer",
+      "text": "Den Führer lässt er auspeitschen und ans Kreuz schlagen.",
+      "see": "An empty road in the evening light, a cross as a shadow on the ground",
+      "facts": [
+        "livy-casinum-casilinum"
+      ]
+    },
+    {
+      "id": "capua-absicht",
+      "text": "Vielleicht war es aber gar kein Irrtum. Bei Polybius will Hannibal genau in diese Ebene. Entweder muss Fabius jetzt kämpfen, oder alle sehen, dass Rom sein Land aufgegeben hat.",
+      "see": "The same valley again, now with the right name; Hannibal looks at it from the pass as at a set table",
+      "facts": [
+        "hannibal-aims-at-capua-plains",
+        "livy-casinum-casilinum"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "capua-brand",
+      "text": "Er schickt Maharbal mit den Reitern los. Hier wachsen berühmte Weine, und hier stehen die Höfe römischer Bürger. Bald steigt überall Rauch auf.",
+      "see": "Maharbal rides at the head of the Numidians between vines; farm after farm, column of smoke after column of smoke",
+      "facts": [
+        "livy-maharbal-raids-to-sinuessa",
+        "livy-minucius-on-mount-massicus",
+        "goldsworthy-refuge-order"
+      ]
+    },
+    {
+      "id": "capua-schau",
+      "text": "Oben auf dem Berg steht das römische Heer und sieht zu. Sind wir hergekommen, um uns das anzuschauen, ruft Minucius, wie unsere Verbündeten erschlagen werden und ihre Häuser brennen? Der Rauch zieht uns in die Augen, und wir laufen hier oben durch die Wälder wie eine Herde Vieh!",
+      "see": "The ridge, thousands of men at its edge, the smoke in their faces; Minucius on a rock, his arm pointing down",
+      "facts": [
+        "livy-minucius-on-mount-massicus"
+      ]
+    },
+    {
+      "id": "capua-wahl",
+      "text": "Dürften die Soldaten jetzt wählen, dann hieße ihr Feldherr Minucius.",
+      "see": "The men crowd round Minucius; behind them, alone, Fabius",
+      "facts": [
+        "livy-minucius-on-mount-massicus"
+      ]
+    },
+    {
+      "id": "capua-treu",
+      "text": "Und die Städte? Zwei Schlachten hat Rom verloren, und jetzt brennt auch noch das Land. Keine einzige läuft zu Hannibal über. Auch Capua nicht. Noch nicht.",
+      "see": "City after city on the map stays red; the camera rests on Capua, a flicker, it stays red",
+      "facts": [
+        "no-city-revolted",
+        "goldsworthy-capua-hopes",
+        "livy-maharbal-raids-to-sinuessa"
+      ]
+    },
+    {
+      "id": "falle-zu",
+      "text": "Der Sommer geht zu Ende. Hannibal hat riesige Beute gemacht, und er muss irgendwo überwintern. In dieser Ebene kann er nicht bleiben. Hinaus will er durch denselben engen Pass, durch den er gekommen ist. Und genau das hat Fabius erwartet.",
+      "see": "Autumn colours; long rows of cattle and wagons; the narrow pass, and in it, one after the other, Roman shields",
+      "facts": [
+        "livy-fabius-holds-callicula",
+        "four-thousand-hold-the-pass"
+      ]
+    },
+    {
+      "id": "falle-jetzt",
+      "text": "Viertausend Römer stehen im Pass. Einer davon bist du. Mit dem Rest lagert Fabius auf einem Hügel davor. Jetzt sitzt Hannibal fest. Fabius will ihm die Beute abnehmen, und vielleicht ist damit sogar der ganze Krieg zu Ende. Morgen.",
+      "see": "From above: valley, pass, hill, the red blocks close the ring; Fabius bent over a sketch of the ground, a lamp",
+      "facts": [
+        "four-thousand-hold-the-pass",
+        "livy-skirmish-before-callicula",
+        "oxen-with-torches"
+      ]
+    },
+    {
+      "id": "falle-du",
+      "text": "Und jetzt wechselst du die Seite. Du bist Hannibal. Der Pass ist besetzt. Neben dir lagert der Feind. Du hast Tausende Rinder dabei. Was machst du?",
+      "see": "Through Hannibal's eye: the pass, the hill with the Roman fires, and then, slowly, the cattle",
+      "facts": [
+        "oxen-with-torches",
+        "four-thousand-hold-the-pass",
+        "livy-hasdrubal-drives-oxen"
+      ]
+    },
+    {
+      "id": "ochsen-holz",
+      "text": "Sammelt trockenes Holz, befiehlt er, so viel ihr finden könnt. Dann sucht die zweitausend stärksten Ochsen aus. Und dann esst und legt euch schlafen.",
+      "see": "Men carry bundles of twigs through the dusk; oxen are led out one by one; the camp goes quiet",
+      "facts": [
+        "oxen-with-torches"
+      ]
+    },
+    {
+      "id": "ochsen-feuer",
+      "text": "In der Nacht binden sie den Tieren die Bündel an die Hörner. Sie zünden sie an und treiben die Herde den Berg hinauf. Als die Hitze die Haut erreicht, rennen die Ochsen los wie wahnsinnig. Sie werfen die Köpfe hin und her, und es sieht aus, als ob der ganze Berg brennt.",
+      "see": "A spark, a torch, two horns in flame; then the whole herd, a river of fire up the black slope",
+      "facts": [
+        "oxen-with-torches",
+        "livy-hasdrubal-drives-oxen",
+        "livy-fire-breathing-cattle"
+      ]
+    },
+    {
+      "id": "ochsen-pass",
+      "text": "Bei Polybius laufen die Wachen den Lichtern entgegen. Bei Livius fliehen sie vor ihnen. So oder so verlassen sie ihren Posten. Und unten, im Dunkeln, führt Hannibal sein Heer durch den Pass.",
+      "see": "The guards from the opening run uphill towards the lights; below them, without a single torch, rank after rank walks through",
+      "facts": [
+        "guards-leave-the-gorge",
+        "march-order-through-the-pass",
+        "livy-fire-breathing-cattle"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "ochsen-fabius",
+      "text": "Und Fabius? Er begreift nicht, was da geschieht. Er ahnt eine List. In dieser Nacht führt er niemanden hinaus. Als es hell wird, ist Hannibal durch. Und mit ihm die Beute.",
+      "see": "Fabius at the rampart, listening; the sky pales; the plain lies there, empty, trampled, cold ashes",
+      "facts": [
+        "fabius-stays-in-camp"
+      ]
+    },
+    {
+      "id": "spott-schule",
+      "text": "Er war gefangen! Und du hast ihn gehen lassen! In Rom schimpfen sie, und im Heer lachen sie über ihn. Sie nennen ihn Hannibals Paedagogus. So heißt der Sklave, der ein Kind zur Schule bringt und immer hinter ihm hergeht.",
+      "see": "A drawing scratched on a wall: a boy with an elephant on a string, and behind him an old man carrying his books",
+      "facts": [
+        "fabius-in-disrepute",
+        "goldsworthy-paedagogus"
+      ]
+    },
+    {
+      "id": "spott-gut",
+      "text": "Hannibal hat noch eine Gemeinheit für ihn. Überläufer zeigen ihm ein Landgut. Das gehört Fabius. Ringsum lässt er alles niederbrennen, nur dort krümmt keiner einen Halm. Jeder soll denken: Die beiden haben ein Geschäft gemacht.",
+      "see": "Black fields up to a boundary stone, and behind it green vines, white walls, a cat in the sun",
+      "facts": [
+        "livy-fabius-farm-spared"
+      ]
+    },
+    {
+      "id": "spott-verkauf",
+      "text": "Und was macht Fabius? Er hat mit Hannibal Gefangene ausgetauscht, und für zweihundertsiebenundvierzig Römer ist er ihm noch Silber schuldig. Der Senat lässt sich Zeit mit dem Geld. Da schickt Fabius seinen Sohn nach Rom und verkauft das Land. Er bezahlt die Männer selbst.",
+      "see": "A young man rides to Rome with a deed; silver on a scale; a line of thin men walks free",
+      "facts": [
+        "livy-fabius-sells-his-farm"
+      ]
+    },
+    {
+      "id": "minucius-arzt",
+      "text": "Bald nach der Nacht mit den Ochsen muss Fabius nach Rom, zu einem Opfer. Das Heer lässt er bei Minucius. Mach es wie ich, sagt er, und nicht wie Flaminius. Es klingt fast wie eine Bitte. Auch ein Arzt hilft manchmal mehr, wenn er den Kranken ruhen lässt. Minucius hört gar nicht mehr zu. Er denkt schon an die Schlacht.",
+      "see": "Two men at a tent door; the old one speaks, his hand on the other's arm; the young one looks past him to the plain",
+      "facts": [
+        "livy-fabius-warns-minucius",
+        "fabius-called-away-for-sacrifices"
+      ]
+    },
+    {
+      "id": "minucius-sieg",
+      "text": "Hannibal ist inzwischen wieder in Apulien, bei der Stadt Geronium. Er lässt Getreide für den Winter sammeln, und dafür muss er sein Heer aufteilen. Minucius passt die Stunde ab, in der die meisten draußen sind. Seine Reiter fallen über die Männer auf den Feldern her. Und an Hannibals Lager reißen die Römer schon die Pfähle heraus.",
+      "see": "Harvest fields, scattered men with sickles, riders from all sides; at the palisade Roman hands pull at the stakes, and behind it Hannibal himself",
+      "facts": [
+        "hannibal-digs-in-at-geronium",
+        "minucius-attacks-foragers",
+        "romans-tear-at-hannibals-palisade",
+        "geronium-stormed",
+        "livy-feint-toward-rome"
+      ]
+    },
+    {
+      "id": "minucius-knapp",
+      "text": "Mit Mühe hält Hannibal den Wall. Dann kommt Verstärkung, und Minucius zieht ab. In Rom machen sie daraus einen großen Sieg. Endlich einer, der kämpft!",
+      "see": "The wall holds; the riders withdraw; the news runs to Rome and grows with every mile: ten dead, a hundred, a whole army",
+      "facts": [
+        "minucius-attacks-foragers",
+        "success-exaggerated-in-rome"
+      ]
+    },
+    {
+      "id": "minucius-gleich",
+      "text": "Und jetzt tun die Römer etwas, das es noch nie gegeben hat. Sie geben Minucius dieselbe Macht wie Fabius. Ein Krieg, ein Heer, zwei Männer an der Spitze. Also teilen sie das Heer. Jeder bekommt die Hälfte, und jeder schlägt sein eigenes Lager auf.",
+      "see": "The twenty-four lictors part into two rows; the army on the map splits down the middle, two camps",
+      "facts": [
+        "two-dictators",
+        "livy-equal-command",
+        "goldsworthy-metilius-law",
+        "livy-alternate-days-refused",
+        "fabius-offers-choice"
+      ]
+    },
+    {
+      "id": "huegel-freude",
+      "text": "Hannibal entgeht nichts, was drüben geschieht. Und er freut sich.",
+      "see": "Hannibal looks from his camp at two Roman camps where yesterday there was one; he smiles",
+      "facts": [
+        "ambush-in-the-hollows",
+        "livy-ambush-for-minucius"
+      ]
+    },
+    {
+      "id": "huegel-kahl",
+      "text": "Zwischen seinem Lager und dem von Minucius liegt ein Hügel. Ringsum ist alles kahl. Kein Baum, kein Busch, nichts, wo sich jemand verstecken könnte. Aber im Boden sind Mulden. In der Nacht legt Hannibal rund fünftausend Mann hinein.",
+      "see": "A bare hill in the moonlight, harmless; the camera sinks lower, and the hollows are full of men",
+      "facts": [
+        "ambush-in-the-hollows",
+        "livy-ambush-for-minucius"
+      ]
+    },
+    {
+      "id": "huegel-kommt",
+      "text": "Am Morgen besetzen ein paar Leute von ihm den Hügel. Mehr braucht es nicht. Minucius schickt die Leichtbewaffneten los, dann die Reiter, und dann kommt er selbst mit seinen Legionen.",
+      "see": "A handful of men on the bare top; from the Roman camp first a trickle, then a stream, then everything",
+      "facts": [
+        "ambush-in-the-hollows",
+        "livy-ambush-for-minucius"
+      ]
+    },
+    {
+      "id": "huegel-falle",
+      "text": "Da stehen aus dem kahlen Boden die Fünftausend auf. Sie greifen von den Seiten an und von hinten. Keiner hat mehr den Mut zu kämpfen, und keiner glaubt noch, dass er entkommt.",
+      "see": "The ground itself seems to rise; the Roman lines bend, break, run into each other",
+      "facts": [
+        "ambush-in-the-hollows",
+        "fabius-rescues-minucius",
+        "livy-ambush-for-minucius"
+      ]
+    },
+    {
+      "id": "huegel-fabius",
+      "text": "Drüben im anderen Lager hört Fabius das Geschrei. In der Nacht mit den Ochsen ist er im Lager geblieben. Diesmal nicht. Schimpfen können wir ein andermal, sagt er. Tragt die Feldzeichen hinaus!",
+      "see": "Fabius at the rampart, the same picture as in the night of the oxen; this time he does not turn round; the gate opens",
+      "facts": [
+        "livy-fabius-comes-to-the-rescue",
+        "fabius-rescues-minucius",
+        "fabius-stays-in-camp"
+      ]
+    },
+    {
+      "id": "huegel-himmel",
+      "text": "Wie vom Himmel geschickt taucht seine Linie auf. Die Fliehenden bleiben stehen und sammeln sich hinter ihr. Und Hannibal lässt zum Rückzug blasen.",
+      "see": "A fresh, straight red line comes down from the height; the broken men turn round; a horn, and the dark lines let go",
+      "facts": [
+        "livy-fabius-comes-to-the-rescue",
+        "fabius-rescues-minucius"
+      ]
+    },
+    {
+      "id": "huegel-wolke",
+      "text": "Die Wolke hat immer nur auf den Bergen gehangen, soll er auf dem Heimweg gesagt haben. Jetzt hat sie uns doch noch ein Unwetter geschickt.",
+      "see": "Hannibal rides back, looks up at the ridge; a dark cloud there, first drops on his shoulder",
+      "facts": [
+        "livy-cloud-on-the-mountains"
+      ]
+    },
+    {
+      "id": "vater-rede",
+      "text": "Zurück im Lager ruft Minucius seine Männer zusammen. Der Beste ist, wer selbst weiß, was zu tun ist, sagt er. Der Zweitbeste hört auf guten Rat. Wer beides nicht kann, taugt nichts. Solange wir das Befehlen noch lernen, gehorchen wir einem Klügeren.",
+      "see": "Minucius on foot among tired, bandaged men; no rock this time, no raised arm",
+      "facts": [
+        "livy-minucius-learns-to-obey"
+      ]
+    },
+    {
+      "id": "vater-gruss",
+      "text": "Dann lässt er zusammenpacken und zieht hinüber in das andere Lager. Vor allen Leuten bleibt er vor Fabius stehen. Und er sagt: Vater.",
+      "see": "The two camps on the map become one again; two men face each other, silence, all the standards behind them",
+      "facts": [
+        "livy-minucius-hails-father",
+        "livy-minucius-learns-to-obey",
+        "fabius-rescues-minucius"
+      ]
+    },
+    {
+      "id": "ende-lob",
+      "text": "Jetzt loben sie Fabius auch in Rom. Im Herbst übernehmen die Konsuln das Heer, und sie machen es genau wie er. Hannibal wird das Essen knapp, erzählt Livius. So knapp, dass er nach Gallien zurückginge, wenn es nicht nach Flucht aussähe.",
+      "see": "Rome cheers; first snow on the hills round Geronium; the grain store, half empty; Hannibal looks north, to the Alps",
+      "facts": [
+        "livy-hannibal-respects-fabius",
+        "livy-consuls-keep-fabius-ways"
+      ]
+    },
+    {
+      "id": "ende-acht",
+      "text": "Kann man Hannibal also besiegen, ohne gegen ihn zu kämpfen? Machen die nächsten Konsuln so weiter, schreibt Livius, dann kann er sein Heer hier nicht mehr ernähren. Aber Rom will nicht mehr warten. Der Senat stellt acht Legionen auf. So viele wie noch nie, sagt Polybius. Und ihr Befehl heißt: Schlacht.",
+      "see": "Winter; the thin red line on the ridge; then from Rome one square, two, four, eight, more red than the map has ever held, moving south",
+      "facts": [
+        "eight-legions",
+        "senate-orders-battle",
+        "livy-consuls-keep-fabius-ways",
+        "fabius-refuses-battle"
+      ],
+      "says_disputed": true
+    }
+  ]
+}

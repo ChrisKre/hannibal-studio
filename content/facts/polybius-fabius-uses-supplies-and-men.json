@@ -1,0 +1,29 @@
+{
+  "claim": "Polybius says the enemy had been trained in war from their earliest youth, had a general who had grown up with them and had beaten the Romans twice running, while the Roman army was the exact opposite; Fabius, unable to offer battle because the Romans were plainly inferior, therefore fell back on what the Romans had more of and carried on the war with it: an inexhaustible supply of provisions and of men",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-89",
+      "words": "had been trained from their earliest youth without intermission in war"
+    },
+    {
+      "source": "polybius-shuckburgh-3-89",
+      "words": "their manifest inferiority making it impossible for Fabius to offer the enemy battle"
+    },
+    {
+      "source": "polybius-shuckburgh-3-89",
+      "words": "an inexhaustible supply of provisions and of men"
+    },
+    {
+      "source": "polybius-greek-3-89",
+      "words": "τὰ προτερήματα Ῥωμαίων ἀκατάτριπτα χορήγια"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "In Polybius, Fabius fights with what Rome has without end: food and men",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "362998b4677ddf3a4b54675f28d2e1e630f47f31a3b5fff5c85138552cd8f62b"
+  }
+}

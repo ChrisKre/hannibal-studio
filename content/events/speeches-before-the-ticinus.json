@@ -1,0 +1,30 @@
+{
+  "title": "Hannibal and Scipio speak to their armies before the cavalry fight",
+  "facts": [
+    "livy-scipio-mocks-the-shadows-of-men",
+    "livy-hannibal-swears-on-a-lamb",
+    "livy-wolf-and-bees-in-the-camp"
+  ],
+  "who": [
+    "hannibal",
+    "publius-scipio",
+    "carthaginian-army",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "218-11",
+      "to": "218-12",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-and-scipio-close-in"
+  ],
+  "before": [
+    "ticinus-cavalry-fight"
+  ],
+  "topics": [
+    "strategy"
+  ]
+}

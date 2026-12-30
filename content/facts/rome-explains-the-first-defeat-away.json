@@ -1,0 +1,25 @@
+{
+  "claim": "Polybius says that when news of the cavalry fight reached Rome, people were surprised but found excuses not to think it a defeat: some blamed the general's rashness, others the treachery of the Celts, and since the infantry was unharmed they held their hopes unharmed too; when the other consul's legions came through Rome, people thought the battle would be decided by their mere appearance",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-68",
+      "words": "οὐ μὴν ἠπόρουν γε σκήψεων πρὸς τὸ μὴ δοκεῖν αὐτοῖς ἧτταν εἶναι τὸ γεγονός"
+    },
+    {
+      "source": "polybius-greek-3-68",
+      "words": "οἱ μὲν ᾐτιῶντο τὴν τοῦ στρατηγοῦ προπέτειαν, οἱ δὲ τὴν τῶν Κελτῶν ἐθελοκάκησιν"
+    },
+    {
+      "source": "polybius-shuckburgh-3-68",
+      "words": "they believed that his mere appearance at the seat of war would settle the matter"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Rome loses a cavalry fight and finds three reasons why it is no defeat",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "ccd67a6b93c8773d7dbcb67b7df1ab655e16d77088dfa3659fbdebe9b4c741aa"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says that at Cannae the Roman maniples were too confused to form a new fighting line against the Libyans, and that most of the men were weary while the Libyans were fresh and well formed; he thinks it even possible that the Romans did not at once realise that these were enemies, since the Africans wore Roman equipment; in the lull the Gauls and Spaniards who had broken began to rally and return to the fight",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p211"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "In the crush, the Romans may take the Libyans for their own men",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "765143e0f454750696323d337a1da13156ae4ae1856b57171431035e067eb1d1"
+  }
+}

@@ -8,8 +8,7 @@
  */
 import { existsSync, readFileSync } from "node:fs";
 import { relative, resolve } from "node:path";
-import { checkProject } from "../../src/check/content.ts";
-import { refuseCommand, refuseEdit } from "../../src/check/guard.ts";
+import { inSeries, refuseCommand, refuseEdit } from "../../src/check/guard.ts";
 
 interface Input {
   cwd?: string;
@@ -56,10 +55,15 @@ if (mode === "before-bash") {
     else after = apply(before ?? "", t.old_string ?? "", t.new_string ?? "", t.replace_all);
     const why = refuseEdit(rel, before, after);
     if (why) block(why);
-  } else if (rel.startsWith("content/") || rel.startsWith("library/")) {
+  } else if (/^(content|library)\//.test(inSeries(rel))) {
+    // A file of another series is checked by that series' settings, which are read on import.
+    const path = inSeries(rel);
+    const home = resolve(root, rel.slice(0, rel.length - path.length));
+    if (home !== root) process.env.HANNIBAL_ROOT = home;
+    const { checkProject } = await import("../../src/check/content.ts");
     // A changed source or passage can lapse the facts that use it, so library and sources are checked whole.
-    const whole = rel.startsWith("library/") || rel.startsWith("content/sources/");
-    const issues = checkProject(root, whole ? undefined : [rel]);
+    const whole = path.startsWith("library/") || path.startsWith("content/sources/");
+    const issues = checkProject(home, whole ? undefined : [path]);
     if (issues.length) block(issues.map((i) => `${i.level} ${i.where}: ${i.text}`).join("\n"));
   }
 }

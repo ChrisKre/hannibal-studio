@@ -1,0 +1,432 @@
+{
+  "episode": "fabius",
+  "version": 1,
+  "date": "2026-12-30",
+  "language": "de",
+  "covers": "Die ganze Folge 8 in elf Szenen. Entstanden zusammen mit dem ersten Skriptentwurf (fabius-a), weil der Owner am 29. Dezember gebeten hat, die Folgen der Reihe nach zu schreiben und sie danach gemeinsam zu verfeinern.",
+  "archetype": "political-thriller",
+  "why": "Der gefährlichste Gegner des Fabius sitzt im eigenen Lager. Hannibal ist draußen, aber Minucius, das Heer und Rom entscheiden, ob Fabius seinen Plan zu Ende führen darf.",
+  "stakes": "Das letzte Heer zwischen Hannibal und einer dritten Niederlage, und die Treue der Städte.",
+  "viewer_knows": [
+    {
+      "what": "Die Lichter auf dem Berg sind nicht, was die Wachen glauben. Was sie sind, erfahren wir erst mit Hannibals Plan.",
+      "facts": [
+        "livy-fire-breathing-cattle",
+        "oxen-with-torches"
+      ],
+      "until": "die-ochsen"
+    },
+    {
+      "what": "Im kahlen Hügel liegen fünftausend Mann. Minucius weiß es nicht.",
+      "facts": [
+        "ambush-in-the-hollows",
+        "livy-ambush-for-minucius"
+      ],
+      "until": "der-kahle-huegel"
+    },
+    {
+      "what": "NICHT sagen: dass die acht Legionen bei Cannae untergehen, und dass Capua später doch überläuft. Nur 'noch nicht'.",
+      "facts": [
+        "eight-legions",
+        "no-city-revolted"
+      ]
+    }
+  ],
+  "arcs": [
+    "wer-die-seite-wechselt",
+    "rom-gibt-nicht-auf",
+    "der-mann-der-wartete"
+  ],
+  "blocks": [
+    {
+      "id": "das-feuer",
+      "place": "Am Pass über der Falernischen Ebene, nachts",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Eine Wache sieht Lichter auf dem Berg",
+          "facts": [
+            "livy-fire-breathing-cattle"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Der Feldherr bleibt im Lager",
+          "facts": [
+            "fabius-stays-in-camp"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Kann man Hannibal besiegen, indem man nicht gegen ihn kämpft?",
+        "facts": [
+          "fabius-refuses-battle"
+        ]
+      }
+    },
+    {
+      "id": "einer-allein",
+      "place": "In Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Drei Tage nach der Nachricht vom See kommt die nächste Niederlage",
+          "facts": [
+            "centenius-news-three-days"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Rom gibt einem Einzigen alle Macht",
+          "facts": [
+            "livy-people-elect-dictator",
+            "fabius-made-dictator"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Der redet zuerst von den Göttern",
+          "facts": [
+            "livy-fabius-blames-neglected-rites"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Jeder glaubt, dass Hannibal jetzt nach Rom kommt",
+        "facts": [
+          "livy-walls-and-bridges"
+        ]
+      }
+    },
+    {
+      "id": "das-meer",
+      "place": "An der Adria",
+      "chain": [
+        {
+          "link": "meanwhile",
+          "what": "Hannibal zieht ans Meer und heilt Männer und Pferde",
+          "facts": [
+            "adriatic-after-ten-days",
+            "horses-bathed-in-old-wine"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Von der versprochenen Hilfe kommt kaum etwas an",
+          "facts": [
+            "goldsworthy-little-aid"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Er muss den Krieg mit dem führen, was er hat",
+        "facts": [
+          "goldsworthy-little-aid"
+        ]
+      }
+    },
+    {
+      "id": "das-warten",
+      "place": "In Apulien, zwischen zwei Lagern",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal bietet die Schlacht an",
+          "facts": [
+            "fabius-refuses-battle",
+            "livy-camp-near-arpi"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Niemand kommt heraus",
+          "facts": [
+            "fabius-refuses-battle"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hannibal reizt ihn, und Fabius bleibt auf den Höhen",
+          "facts": [
+            "livy-hannibal-tests-fabius",
+            "livy-fabius-keeps-to-the-heights"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "livy-camp-near-arpi"
+        ],
+        "how": "Wo genau das Lager stand, erzählen beide verschieden. Das Skript sagt nur 'weiter im Süden'."
+      },
+      "hook": {
+        "what": "Minucius nennt ihn vor allen feige",
+        "facts": [
+          "livy-minucius-calls-fabius-slow"
+        ]
+      }
+    },
+    {
+      "id": "das-reiche-land",
+      "place": "In der Ebene vor Capua",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Drei Reiter versprechen Hannibal Capua",
+          "facts": [
+            "livy-three-campanian-horsemen"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Er landet am falschen Ort, erzählt Livius",
+          "facts": [
+            "livy-casinum-casilinum"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Ebene brennt, und das römische Heer schaut zu",
+          "facts": [
+            "livy-maharbal-raids-to-sinuessa",
+            "livy-minucius-on-mount-massicus"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Keine Stadt läuft über",
+          "facts": [
+            "no-city-revolted"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "livy-casinum-casilinum",
+          "hannibal-aims-at-capua-plains"
+        ],
+        "how": "Erst die Verwechslung mit Livius' Namen, dann Polybius, bei dem Hannibal genau dorthin will."
+      },
+      "hook": {
+        "what": "Auch Capua nicht. Noch nicht.",
+        "facts": [
+          "no-city-revolted",
+          "goldsworthy-capua-hopes"
+        ]
+      }
+    },
+    {
+      "id": "die-falle",
+      "place": "Am Pass, im Herbst",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal muss vor dem Winter hinaus",
+          "facts": [
+            "livy-fabius-holds-callicula"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Fabius hat den Pass besetzt",
+          "facts": [
+            "four-thousand-hold-the-pass"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Du bist Hannibal. Was machst du?",
+        "facts": [
+          "four-thousand-hold-the-pass"
+        ]
+      }
+    },
+    {
+      "id": "die-ochsen",
+      "place": "Am Berg über dem Pass",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Zweitausend Ochsen tragen Feuer den Berg hinauf",
+          "facts": [
+            "oxen-with-torches"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Wachen verlassen den Pass",
+          "facts": [
+            "guards-leave-the-gorge"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Fabius geht nicht hinaus",
+          "facts": [
+            "fabius-stays-in-camp"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Als es hell wird, ist Hannibal fort",
+        "facts": [
+          "fabius-stays-in-camp"
+        ]
+      }
+    },
+    {
+      "id": "der-spott",
+      "place": "Im Lager und in Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Sie nennen ihn Hannibals Schulsklaven",
+          "facts": [
+            "goldsworthy-paedagogus"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hannibal verschont nur sein Gut",
+          "facts": [
+            "livy-fabius-farm-spared"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Fabius verkauft es und bezahlt damit Gefangene",
+          "facts": [
+            "livy-fabius-sells-his-farm"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Jeder soll denken, die beiden hätten ein Geschäft gemacht",
+        "facts": [
+          "livy-fabius-farm-spared"
+        ]
+      }
+    },
+    {
+      "id": "zwei-feldherren",
+      "place": "Bei Geronium",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Fabius muss nach Rom und bittet Minucius, nicht zu kämpfen",
+          "facts": [
+            "livy-fabius-warns-minucius"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Minucius greift an und hat Erfolg",
+          "facts": [
+            "minucius-attacks-foragers"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Rom macht ihn Fabius gleich",
+          "facts": [
+            "two-dictators",
+            "livy-equal-command"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "two-dictators",
+          "livy-equal-command",
+          "fabius-offers-choice",
+          "livy-alternate-days-refused",
+          "minucius-attacks-foragers",
+          "livy-decimius-version"
+        ],
+        "how": "Das Skript sagt 'dieselbe Macht' und nennt Minucius nicht Diktator. Der Kampf folgt Polybius. Wer die Teilung vorschlug, bleibt offen."
+      },
+      "hook": {
+        "what": "Hannibal weiß davon, und er freut sich",
+        "facts": [
+          "livy-ambush-for-minucius"
+        ]
+      }
+    },
+    {
+      "id": "der-kahle-huegel",
+      "place": "Zwischen den Lagern",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal versteckt fünftausend Mann, wo keiner sich verstecken kann",
+          "facts": [
+            "ambush-in-the-hollows",
+            "livy-ambush-for-minucius"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Minucius läuft hinein",
+          "facts": [
+            "ambush-in-the-hollows"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Diesmal kommt Fabius von den Bergen herunter",
+          "facts": [
+            "livy-fabius-comes-to-the-rescue",
+            "fabius-rescues-minucius"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Minucius steht vor dem Mann, den er feige genannt hat",
+        "facts": [
+          "livy-minucius-hails-father"
+        ]
+      }
+    },
+    {
+      "id": "rom-wartet-nicht",
+      "place": "Vor Fabius' Zelt, dann in Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Minucius nennt Fabius Vater",
+          "facts": [
+            "livy-minucius-hails-father"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Rom lobt Fabius, und Hannibal wird das Essen knapp",
+          "facts": [
+            "livy-hannibal-respects-fabius",
+            "livy-consuls-keep-fabius-ways"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Der Senat will die Schlacht",
+          "facts": [
+            "senate-orders-battle"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "eight-legions"
+        ],
+        "how": "Die Zahl steht mit Polybius' Namen da. Livius hat verschiedene Angaben gefunden, das gehört in Folge 9."
+      },
+      "hook": {
+        "what": "Cliffhanger: acht Legionen, so viele wie noch nie",
+        "facts": [
+          "eight-legions",
+          "senate-orders-battle"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "livy-gracchus-reads-the-letters",
+  "hash": "1a3d20c5a14cd051f93c0a487202e81615068b92ab1028c644166a2cca65aeb9",
+  "verdict": "supported",
+  "reason": "23.38 [1]-[2] gives the five ships with the captured envoys sailing round Italy past Cumae and Gracchus sending ships because it was not known whether they were hostile or allied; [4] says the consul read the letters of Philip and Hannibal, sent everything sealed to the senate by land and the envoys by ship.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

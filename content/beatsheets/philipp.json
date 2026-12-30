@@ -1,0 +1,374 @@
+{
+  "episode": "philipp",
+  "version": 1,
+  "date": "2026-12-30",
+  "language": "de",
+  "covers": "Die ganze Folge 12 in zehn Szenen. Entstanden zusammen mit dem ersten Skriptentwurf (philipp-a), weil der Owner am 29. Dezember gebeten hat, die Folgen der Reihe nach zu schreiben und sie danach gemeinsam zu verfeinern.",
+  "archetype": "fog",
+  "why": "Zwei Männer wollen zusammen kämpfen, und zwischen ihnen liegt ein Meer voller römischer Schiffe. Keiner weiß, was der andere tut. Der Zuschauer sieht den Brief wandern, der Feind liest ihn zuerst.",
+  "stakes": "Ob Hannibal einen starken Verbündeten von außen bekommt, bevor Rom sich erholt.",
+  "viewer_knows": [
+    {
+      "what": "Der Konsul hat die Briefe gelesen. Philipp wartet noch und weiß von nichts.",
+      "facts": [
+        "livy-gracchus-reads-the-letters",
+        "livy-philip-loses-a-summer"
+      ],
+      "until": "das-warten"
+    },
+    {
+      "what": "Die Römer stehen schon in Apollonia. Philipp merkt es nicht.",
+      "facts": [
+        "livy-philip-flees-half-dressed"
+      ],
+      "until": "die-flucht"
+    },
+    {
+      "what": "NICHT sagen: was aus dem Jungen in Syrakus wird.",
+      "facts": [
+        "polybius-hieronymus-only-a-boy"
+      ]
+    }
+  ],
+  "arcs": [
+    "wer-die-seite-wechselt",
+    "karthago-zu-hause",
+    "die-maenner-von-cannae"
+  ],
+  "blocks": [
+    {
+      "id": "der-weg",
+      "place": "Auf einer Straße in Apulien",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Römer zeigen einem Fremden den Weg",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Er hat sie belogen und geht zu Hannibal",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Wer schickt diesen Mann?",
+        "facts": [
+          "livy-xenophanes-fools-the-praetor"
+        ]
+      }
+    },
+    {
+      "id": "der-koenig",
+      "place": "In Makedonien",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Philipp freut sich über den Krieg und wartet ab",
+          "facts": [
+            "livy-philip-waited-for-a-winner"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hannibal siegt dreimal",
+          "facts": [
+            "livy-philip-waited-for-a-winner"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Philipp will die Römer aus Illyrien haben und setzt auf Hannibal",
+          "facts": [
+            "goldsworthy-philip-limited-war"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Jetzt weiß er, auf wen er setzt",
+        "facts": [
+          "livy-philip-waited-for-a-winner"
+        ]
+      }
+    },
+    {
+      "id": "der-eid",
+      "place": "In Hannibals Lager",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Sie schwören bei vielen Göttern",
+          "facts": [
+            "treaty-with-philip"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Livius und Polybius schreiben verschiedene Verträge auf",
+          "facts": [
+            "livy-philip-treaty-terms",
+            "polybius-philip-treaty-after-victory"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Vielleicht sollte Rom gar nicht untergehen",
+          "facts": [
+            "hoyos-treaty-shows-rome-surviving"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "livy-philip-treaty-terms",
+          "polybius-philip-treaty-after-victory"
+        ],
+        "how": "Beide Fassungen nacheinander, jede mit Namen. Das Skript entscheidet nicht, Hoyos deutet die zweite."
+      },
+      "hook": {
+        "what": "Der Vertrag muss noch zu Philipp",
+        "facts": [
+          "livy-philips-envoys-caught-at-sea"
+        ]
+      }
+    },
+    {
+      "id": "das-schiff",
+      "place": "Auf dem Meer vor Kalabrien",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ein verstecktes Schiff bringt den Vertrag nach Osten",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Römer sind schneller, und die Lüge klappt kein zweites Mal",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Der Brief fährt nach Rom",
+          "facts": [
+            "livy-gracchus-reads-the-letters"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Auf dem Weg liegt Cumae",
+        "facts": [
+          "livy-gracchus-reads-the-letters"
+        ]
+      }
+    },
+    {
+      "id": "das-fest",
+      "place": "Bei Cumae und Hamae",
+      "chain": [
+        {
+          "link": "meanwhile",
+          "what": "Capua stellt Cumae eine Falle",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Gracchus erfährt davon, und mit ihm die früheren Sklaven",
+          "facts": [
+            "livy-gracchus-trains-the-volunteers"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Fallensteller sterben in ihrem eigenen Lager",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Hannibal eilt mit seinen Männern hin",
+        "facts": [
+          "livy-gracchus-strikes-at-hamae"
+        ]
+      }
+    },
+    {
+      "id": "der-turm",
+      "place": "Vor den Mauern von Cumae",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal schiebt einen Turm an die Mauer",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Gracchus baut einen höheren",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Der Turm brennt, und Hannibal zieht ab",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Fünf Schiffe segeln vorbei",
+        "facts": [
+          "livy-gracchus-reads-the-letters"
+        ]
+      }
+    },
+    {
+      "id": "das-warten",
+      "place": "In Cumae, in Rom und in Makedonien",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Der Konsul liest die Briefe",
+          "facts": [
+            "livy-gracchus-reads-the-letters"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Rom schickt fünfundfünfzig Schiffe",
+          "facts": [
+            "livy-rome-sends-a-fleet-against-philip"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Philipp weiß nicht einmal, was Hannibal geantwortet hat",
+          "facts": [
+            "livy-philip-loses-a-summer"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Der Sommer ist vorbei",
+        "facts": [
+          "livy-philip-loses-a-summer"
+        ]
+      }
+    },
+    {
+      "id": "die-hilfe",
+      "place": "In Hannibals Lager, vor Nola und in Karthago",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibals eigene Verbündete beschweren sich",
+          "facts": [
+            "livy-samnites-complain-to-hannibal"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Vor Nola kommt er wieder nicht weiter",
+          "facts": [
+            "livy-nola-second-year"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Magos Heer fährt nach Spanien statt nach Italien",
+          "facts": [
+            "livy-magos-army-sent-to-spain"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "livy-nola-second-year",
+          "hoyos-nola-victories-roman-tradition",
+          "hoyos-one-reinforcement",
+          "goldsworthy-bomilcar-in-214"
+        ],
+        "how": "Bei Nola stehen Livius und Hoyos mit Namen nebeneinander. Bei der Verstärkung sagt das Skript, dass nur das Jahr umstritten ist."
+      },
+      "hook": {
+        "what": "Bleibt noch Philipp",
+        "facts": [
+          "livy-philip-flees-half-dressed"
+        ]
+      }
+    },
+    {
+      "id": "die-flucht",
+      "place": "Vor Apollonia",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Philipp greift endlich an",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Nachts stehen die Römer in seinem Lager",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er verbrennt seine Schiffe, und der Bund bleibt Papier",
+          "facts": [
+            "livy-philip-burns-his-ships",
+            "hoyos-philip-never-asked"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Makedonien wird dafür noch bezahlen",
+        "facts": [
+          "hoyos-philip-never-asked"
+        ]
+      }
+    },
+    {
+      "id": "der-junge",
+      "place": "In Syrakus",
+      "chain": [
+        {
+          "link": "meanwhile",
+          "what": "Der alte Hieron stirbt und bittet um Treue zu Rom",
+          "facts": [
+            "livy-hiero-asks-for-loyalty"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Sein Erbe ist ungefähr fünfzehn",
+          "facts": [
+            "livy-hiero-asks-for-loyalty"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Cliffhanger: Keiner weiß, wem der Junge treu sein wird",
+        "facts": [
+          "livy-hiero-asks-for-loyalty"
+        ]
+      }
+    }
+  ]
+}

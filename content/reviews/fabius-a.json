@@ -1,0 +1,1520 @@
+{
+  "script": "fabius-a",
+  "hash": "5784d9aa3daf89c73546b06767615e6ad12ac0b79a6c9021a705ae538a490bca",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "feuer-wache",
+      "n": 1,
+      "text": "Du bist römischer Soldat, und du bewachst einen Pass.",
+      "verdict": "supported",
+      "reason": "Livy 22.17 [4]"
+    },
+    {
+      "beat": "feuer-wache",
+      "n": 2,
+      "text": "Es ist Nacht.",
+      "verdict": "supported",
+      "reason": "Livy 22.17 [1],[6]"
+    },
+    {
+      "beat": "feuer-wache",
+      "n": 3,
+      "text": "Unten in der Ebene lagert Hannibal, und hier bei dir will er hinaus.",
+      "verdict": "supported",
+      "reason": "Polybius 3.92, 3.93"
+    },
+    {
+      "beat": "feuer-wache",
+      "n": 4,
+      "text": "Da siehst du Feuer, oben auf den Bergen.",
+      "verdict": "supported",
+      "reason": "Livy 22.17 [4]"
+    },
+    {
+      "beat": "feuer-wache",
+      "n": 5,
+      "text": "Und dann noch mehr, direkt über dir.",
+      "verdict": "supported",
+      "reason": "Livy 22.17 [4]"
+    },
+    {
+      "beat": "feuer-wesen",
+      "n": 1,
+      "text": "Ihr glaubt, ihr seid umzingelt.",
+      "verdict": "supported",
+      "reason": "Livy 22.17 [4]"
+    },
+    {
+      "beat": "feuer-wesen",
+      "n": 2,
+      "text": "Ihr lasst den Pass im Stich und rennt dorthin, wo es am dunkelsten ist.",
+      "verdict": "supported",
+      "reason": "Livy 22.17 [4]"
+    },
+    {
+      "beat": "feuer-wesen",
+      "n": 3,
+      "text": "Da steht etwas vor euch.",
+      "verdict": "supported",
+      "reason": "Livy 22.17 [4]-[5]"
+    },
+    {
+      "beat": "feuer-wesen",
+      "n": 4,
+      "text": "Es ist kein Mensch, und es sieht aus, als ob es Feuer speit.",
+      "verdict": "supported",
+      "reason": "Livy 22.17 [5]-[6]"
+    },
+    {
+      "beat": "feuer-feldherr",
+      "n": 1,
+      "text": "Ganz in der Nähe steht das römische Heer in seinem Lager.",
+      "verdict": "supported",
+      "reason": "Polybius 3.92, 3.94"
+    },
+    {
+      "beat": "feuer-feldherr",
+      "n": 2,
+      "text": "Der Feldherr versteht nicht, was dort oben geschieht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.94"
+    },
+    {
+      "beat": "feuer-feldherr",
+      "n": 3,
+      "text": "Und er bleibt, wo er ist.",
+      "verdict": "supported",
+      "reason": "Polybius 3.94"
+    },
+    {
+      "beat": "feuer-feldherr",
+      "n": 4,
+      "text": "Er heißt Fabius, und er will nicht gegen Hannibal kämpfen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.89, 3.92, 3.94"
+    },
+    {
+      "beat": "feuer-feldherr",
+      "n": 5,
+      "text": "Kann man Hannibal so besiegen?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge acht: Der Zauderer.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 196, Cunctator"
+    },
+    {
+      "beat": "rom-schlag",
+      "n": 1,
+      "text": "Zurück nach Rom.",
+      "verdict": "supported",
+      "reason": "transition"
+    },
+    {
+      "beat": "rom-schlag",
+      "n": 2,
+      "text": "Zwei große Schlachten hat die Stadt gegen Hannibal verloren, an der Trebia und am Trasimenischen See.",
+      "verdict": "supported",
+      "reason": "Polybius 3.74, 3.84"
+    },
+    {
+      "beat": "rom-schlag",
+      "n": 3,
+      "text": "Erst drei Tage ist die Nachricht vom See alt, da kommt schon die nächste.",
+      "verdict": "supported",
+      "reason": "Polybius 3.86 [6]"
+    },
+    {
+      "beat": "rom-schlag",
+      "n": 4,
+      "text": "Viertausend Reiter hatte der andere Konsul zu Hilfe geschickt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.86 [3]"
+    },
+    {
+      "beat": "rom-schlag",
+      "n": 5,
+      "text": "Sie sind verloren, alle.",
+      "verdict": "supported",
+      "reason": "Polybius 3.86 [5]"
+    },
+    {
+      "beat": "rom-einer",
+      "n": 1,
+      "text": "Jetzt tut Rom etwas, das es lange nicht getan hat.",
+      "verdict": "supported",
+      "reason": "Livy 22.8 [5]"
+    },
+    {
+      "beat": "rom-einer",
+      "n": 2,
+      "text": "Einer allein soll befehlen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.87"
+    },
+    {
+      "beat": "rom-einer",
+      "n": 3,
+      "text": "Ein Diktator.",
+      "verdict": "supported",
+      "reason": "Livy 22.8 [5]-[6], Polybius 3.87"
+    },
+    {
+      "beat": "rom-einer",
+      "n": 4,
+      "text": "Zwölf Amtsdiener begleiten einen Konsul.",
+      "verdict": "supported",
+      "reason": "Polybius 3.87"
+    },
+    {
+      "beat": "rom-einer",
+      "n": 5,
+      "text": "Den Diktator begleiten vierundzwanzig.",
+      "verdict": "supported",
+      "reason": "Polybius 3.87"
+    },
+    {
+      "beat": "rom-fabius",
+      "n": 1,
+      "text": "Gewählt wird Quintus Fabius Maximus.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 191"
+    },
+    {
+      "beat": "rom-fabius",
+      "n": 2,
+      "text": "Er ist ungefähr achtundfünfzig.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 191"
+    },
+    {
+      "beat": "rom-fabius",
+      "n": 3,
+      "text": "Im Gesicht hat er eine Warze, und von ihr hat er seinen Spitznamen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 191"
+    },
+    {
+      "beat": "rom-fabius",
+      "n": 4,
+      "text": "Als Kind hielt man ihn für schwer von Begriff.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 191"
+    },
+    {
+      "beat": "rom-minucius",
+      "n": 1,
+      "text": "Der zweite Mann im Heer heißt Marcus Minucius.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 191"
+    },
+    {
+      "beat": "rom-minucius",
+      "n": 2,
+      "text": "Er ist der Reiterführer des Diktators.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 191"
+    },
+    {
+      "beat": "rom-minucius",
+      "n": 3,
+      "text": "Und er wird ihm noch Ärger machen.",
+      "verdict": "supported",
+      "reason": "Livy 22.12 [11]-[12], Goldsworthy p. 191"
+    },
+    {
+      "beat": "rom-goetter",
+      "n": 1,
+      "text": "Als Erstes redet Fabius von den Göttern.",
+      "verdict": "supported",
+      "reason": "Livy 22.9 [7]"
+    },
+    {
+      "beat": "rom-goetter",
+      "n": 2,
+      "text": "Flaminius ist am See gefallen, der Konsul, der ohne ihren Segen losgezogen war.",
+      "verdict": "supported",
+      "reason": "Livy 22.6 [4], 22.1 [5]-[7]"
+    },
+    {
+      "beat": "rom-goetter",
+      "n": 3,
+      "text": "Nicht sein Leichtsinn war das Schlimmste, sagt Fabius im Senat.",
+      "verdict": "supported",
+      "reason": "Livy 22.9 [7]"
+    },
+    {
+      "beat": "rom-goetter",
+      "n": 4,
+      "text": "Schlimmer war, dass er die Zeichen und die Opfer missachtet hat.",
+      "verdict": "supported",
+      "reason": "Livy 22.9 [7]"
+    },
+    {
+      "beat": "rom-gebet",
+      "n": 1,
+      "text": "Drei Tage lang decken die Römer ihren Göttern den Tisch.",
+      "verdict": "supported",
+      "reason": "Livy 22.10 [8]"
+    },
+    {
+      "beat": "rom-gebet",
+      "n": 2,
+      "text": "Sie versprechen ihnen Spiele und neue Tempel.",
+      "verdict": "supported",
+      "reason": "Livy 22.10 [6],[9], 22.9 [10]"
+    },
+    {
+      "beat": "rom-gebet",
+      "n": 3,
+      "text": "Und sie bereiten sich darauf vor, um ihre eigene Stadt zu kämpfen.",
+      "verdict": "supported",
+      "reason": "Livy 22.8 [7]"
+    },
+    {
+      "beat": "rom-gebet",
+      "n": 4,
+      "text": "Die Mauern sollen verstärkt und die Brücken abgerissen werden.",
+      "verdict": "supported",
+      "reason": "Livy 22.8 [7]"
+    },
+    {
+      "beat": "meer-wein",
+      "n": 1,
+      "text": "Aber Hannibal kommt nicht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.86"
+    },
+    {
+      "beat": "meer-wein",
+      "n": 2,
+      "text": "Er zieht durch Umbrien an die Adria.",
+      "verdict": "supported",
+      "reason": "Polybius 3.86"
+    },
+    {
+      "beat": "meer-wein",
+      "n": 3,
+      "text": "Seine Männer sind krank vom Winter und vom Sumpf, und die Pferde haben die Räude.",
+      "verdict": "supported",
+      "reason": "Polybius 3.87 [2], 3.88 [1]"
+    },
+    {
+      "beat": "meer-wein",
+      "n": 4,
+      "text": "Die Pferde lässt er in altem Wein baden.",
+      "verdict": "supported",
+      "reason": "Polybius 3.88 [1]"
+    },
+    {
+      "beat": "meer-wein",
+      "n": 5,
+      "text": "Davon hat er mehr als genug.",
+      "verdict": "supported",
+      "reason": "Polybius 3.88 [1]"
+    },
+    {
+      "beat": "meer-schiff",
+      "n": 1,
+      "text": "Zum ersten Mal, seit er in Italien ist, steht er am Meer.",
+      "verdict": "supported",
+      "reason": "Polybius 3.87"
+    },
+    {
+      "beat": "meer-schiff",
+      "n": 2,
+      "text": "Er schickt Boten nach Karthago und lässt berichten, was er getan hat.",
+      "verdict": "supported",
+      "reason": "Polybius 3.87"
+    },
+    {
+      "beat": "meer-schiff",
+      "n": 3,
+      "text": "Dort jubeln sie und versprechen Hilfe.",
+      "verdict": "supported",
+      "reason": "Polybius 3.87, Goldsworthy p. 193"
+    },
+    {
+      "beat": "meer-schiff",
+      "n": 4,
+      "text": "Nur wenig davon kommt je bei ihm an.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 193"
+    },
+    {
+      "beat": "warten-angebot",
+      "n": 1,
+      "text": "Im Süden, in Apulien, holt Fabius ihn ein.",
+      "verdict": "supported",
+      "reason": "Livy 22.12 [2]-[3], 22.9 [5]"
+    },
+    {
+      "beat": "warten-angebot",
+      "n": 2,
+      "text": "Hannibal führt sein Heer hinaus, bis vor das römische Lager, und stellt es zur Schlacht auf.",
+      "verdict": "supported",
+      "reason": "Polybius 3.89"
+    },
+    {
+      "beat": "warten-angebot",
+      "n": 3,
+      "text": "Er wartet.",
+      "verdict": "supported",
+      "reason": "Polybius 3.89"
+    },
+    {
+      "beat": "warten-angebot",
+      "n": 4,
+      "text": "Aus dem Lager kommt niemand.",
+      "verdict": "supported",
+      "reason": "Polybius 3.89, Goldsworthy p. 193"
+    },
+    {
+      "beat": "warten-spott",
+      "n": 1,
+      "text": "Hannibal spottet.",
+      "verdict": "supported",
+      "reason": "Livy 22.12 [4]"
+    },
+    {
+      "beat": "warten-spott",
+      "n": 2,
+      "text": "Mit dem Mut der Römer ist es also vorbei!",
+      "verdict": "supported",
+      "reason": "Livy 22.12 [4]"
+    },
+    {
+      "beat": "warten-spott",
+      "n": 3,
+      "text": "Aber heimlich macht er sich Sorgen, sagt Livius.",
+      "verdict": "supported",
+      "reason": "Livy 22.12 [5]"
+    },
+    {
+      "beat": "warten-spott",
+      "n": 4,
+      "text": "Dieser Mann ist nicht wie Flaminius.",
+      "verdict": "supported",
+      "reason": "Livy 22.12 [5]"
+    },
+    {
+      "beat": "warten-rechnung",
+      "n": 1,
+      "text": "Fabius hat gerechnet.",
+      "verdict": "supported",
+      "reason": "Polybius 3.89 [4],[8]"
+    },
+    {
+      "beat": "warten-rechnung",
+      "n": 2,
+      "text": "Drüben stehen Männer, die seit ihrer Jugend nichts anderes kennen als den Krieg.",
+      "verdict": "supported",
+      "reason": "Polybius 3.89 [5]"
+    },
+    {
+      "beat": "warten-rechnung",
+      "n": 3,
+      "text": "Mindestens die Hälfte seiner eigenen Soldaten ist neu.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 193"
+    },
+    {
+      "beat": "warten-rechnung",
+      "n": 4,
+      "text": "In der Schlacht ist Hannibal besser.",
+      "verdict": "supported",
+      "reason": "Polybius 3.89 [8]"
+    },
+    {
+      "beat": "warten-rechnung",
+      "n": 5,
+      "text": "Aber was hat Rom, das Hannibal nicht hat?",
+      "verdict": "supported",
+      "reason": "Polybius 3.89 [8]-[9]"
+    },
+    {
+      "beat": "warten-brot",
+      "n": 1,
+      "text": "Brot.",
+      "verdict": "supported",
+      "reason": "Polybius 3.89"
+    },
+    {
+      "beat": "warten-brot",
+      "n": 2,
+      "text": "Und Männer.",
+      "verdict": "supported",
+      "reason": "Polybius 3.89"
+    },
+    {
+      "beat": "warten-brot",
+      "n": 3,
+      "text": "Von beidem hat Rom fast ohne Ende.",
+      "verdict": "supported",
+      "reason": "Polybius 3.89"
+    },
+    {
+      "beat": "warten-brot",
+      "n": 4,
+      "text": "Hannibal aber muss das Essen für sein Heer aus dem Land holen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 193"
+    },
+    {
+      "beat": "warten-brot",
+      "n": 5,
+      "text": "Also soll er keines mehr finden.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 193"
+    },
+    {
+      "beat": "warten-hoehe",
+      "n": 1,
+      "text": "Fabius bleibt auf den Höhen, nie zu nah an Hannibal und nie zu weit weg.",
+      "verdict": "supported",
+      "reason": "Livy 22.12 [8]"
+    },
+    {
+      "beat": "warten-hoehe",
+      "n": 2,
+      "text": "Wer von Hannibals Leuten loszieht, um Beute zu machen, kommt oft nicht zurück.",
+      "verdict": "supported",
+      "reason": "Polybius 3.90"
+    },
+    {
+      "beat": "warten-hoehe",
+      "n": 3,
+      "text": "Und wo er durchziehen will, sollen die Menschen ihre eigenen Häuser anzünden und gehen.",
+      "verdict": "supported",
+      "reason": "Livy 22.11 [4]-[5]"
+    },
+    {
+      "beat": "warten-locken",
+      "n": 1,
+      "text": "Hannibal versucht alles, um ihn herunterzulocken.",
+      "verdict": "supported",
+      "reason": "Livy 22.12 [6]-[7]"
+    },
+    {
+      "beat": "warten-locken",
+      "n": 2,
+      "text": "Er verschwindet plötzlich.",
+      "verdict": "supported",
+      "reason": "Livy 22.12 [7]"
+    },
+    {
+      "beat": "warten-locken",
+      "n": 3,
+      "text": "Er versteckt sich hinter einer Biegung der Straße und lauert.",
+      "verdict": "supported",
+      "reason": "Livy 22.12 [7]"
+    },
+    {
+      "beat": "warten-locken",
+      "n": 4,
+      "text": "Er verwüstet vor seinen Augen die Felder der Verbündeten.",
+      "verdict": "supported",
+      "reason": "Livy 22.12 [6]"
+    },
+    {
+      "beat": "warten-locken",
+      "n": 5,
+      "text": "Fabius kommt nicht herunter.",
+      "verdict": "supported",
+      "reason": "Livy 22.12 [8]"
+    },
+    {
+      "beat": "warten-feige",
+      "n": 1,
+      "text": "Vorsichtig nennt ihr das?",
+      "verdict": "supported",
+      "reason": "Livy 22.12 [12], 22.14 [14]"
+    },
+    {
+      "beat": "warten-feige",
+      "n": 2,
+      "text": "Feige ist das!",
+      "verdict": "supported",
+      "reason": "Livy 22.12 [12], 22.14 [14]"
+    },
+    {
+      "beat": "warten-feige",
+      "n": 3,
+      "text": "So redet Minucius über seinen eigenen Feldherrn.",
+      "verdict": "supported",
+      "reason": "Livy 22.12 [11]-[12]"
+    },
+    {
+      "beat": "warten-feige",
+      "n": 4,
+      "text": "Zuerst nur unter ein paar Leuten, und dann so laut, dass es alle hören.",
+      "verdict": "supported",
+      "reason": "Livy 22.12 [12]"
+    },
+    {
+      "beat": "capua-reiter",
+      "n": 1,
+      "text": "Drei Reiter kommen zu Hannibal.",
+      "verdict": "supported",
+      "reason": "Livy 22.13 [2]-[3]"
+    },
+    {
+      "beat": "capua-reiter",
+      "n": 2,
+      "text": "Sie sind aus Kampanien.",
+      "verdict": "supported",
+      "reason": "Livy 22.13 [2]"
+    },
+    {
+      "beat": "capua-reiter",
+      "n": 3,
+      "text": "Am See waren sie seine Gefangenen, und er hat sie freigelassen.",
+      "verdict": "supported",
+      "reason": "Livy 22.13 [2]"
+    },
+    {
+      "beat": "capua-reiter",
+      "n": 4,
+      "text": "Komm mit deinem Heer zu uns, sagen sie, und du kannst die Stadt Capua haben.",
+      "verdict": "supported",
+      "reason": "Livy 22.13 [3]"
+    },
+    {
+      "beat": "capua-name",
+      "n": 1,
+      "text": "Hannibal zögert, und dann zieht er los.",
+      "verdict": "supported",
+      "reason": "Livy 22.13 [3]"
+    },
+    {
+      "beat": "capua-name",
+      "n": 2,
+      "text": "Und jetzt erzählt Livius eine Geschichte.",
+      "verdict": "supported",
+      "reason": "label, the story is Livy 22.13"
+    },
+    {
+      "beat": "capua-name",
+      "n": 3,
+      "text": "Nach Casinum soll der Führer ihn bringen.",
+      "verdict": "supported",
+      "reason": "Livy 22.13 [5]"
+    },
+    {
+      "beat": "capua-name",
+      "n": 4,
+      "text": "Aber Hannibal spricht den Namen falsch aus, und der Führer versteht Casilinum.",
+      "verdict": "supported",
+      "reason": "Livy 22.13 [6]"
+    },
+    {
+      "beat": "capua-name",
+      "n": 5,
+      "text": "Am Ende steht Hannibal in einer Ebene, ringsum Berge und Flüsse.",
+      "verdict": "supported",
+      "reason": "Livy 22.13 [6]-[7]"
+    },
+    {
+      "beat": "capua-name",
+      "n": 6,
+      "text": "Wo in aller Welt sind wir hier?",
+      "verdict": "supported",
+      "reason": "Livy 22.13 [7]"
+    },
+    {
+      "beat": "capua-fuehrer",
+      "n": 1,
+      "text": "Den Führer lässt er auspeitschen und ans Kreuz schlagen.",
+      "verdict": "supported",
+      "reason": "Livy 22.13 [9]"
+    },
+    {
+      "beat": "capua-absicht",
+      "n": 1,
+      "text": "Vielleicht war es aber gar kein Irrtum.",
+      "verdict": "supported",
+      "reason": "marked guess"
+    },
+    {
+      "beat": "capua-absicht",
+      "n": 2,
+      "text": "Bei Polybius will Hannibal genau in diese Ebene.",
+      "verdict": "supported",
+      "reason": "Polybius 3.90"
+    },
+    {
+      "beat": "capua-absicht",
+      "n": 3,
+      "text": "Entweder muss Fabius jetzt kämpfen, oder alle sehen, dass Rom sein Land aufgegeben hat.",
+      "verdict": "supported",
+      "reason": "Polybius 3.90"
+    },
+    {
+      "beat": "capua-brand",
+      "n": 1,
+      "text": "Er schickt Maharbal mit den Reitern los.",
+      "verdict": "supported",
+      "reason": "Livy 22.13 [9]"
+    },
+    {
+      "beat": "capua-brand",
+      "n": 2,
+      "text": "Hier wachsen berühmte Weine, und hier stehen die Höfe römischer Bürger.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 193"
+    },
+    {
+      "beat": "capua-brand",
+      "n": 3,
+      "text": "Bald steigt überall Rauch auf.",
+      "verdict": "supported",
+      "reason": "Livy 22.14 [1]"
+    },
+    {
+      "beat": "capua-schau",
+      "n": 1,
+      "text": "Oben auf dem Berg steht das römische Heer und sieht zu.",
+      "verdict": "supported",
+      "reason": "Livy 22.14 [3]"
+    },
+    {
+      "beat": "capua-schau",
+      "n": 2,
+      "text": "Sind wir hergekommen, um uns das anzuschauen, ruft Minucius, wie unsere Verbündeten erschlagen werden und ihre Häuser brennen?",
+      "verdict": "supported",
+      "reason": "Livy 22.14 [4]"
+    },
+    {
+      "beat": "capua-schau",
+      "n": 3,
+      "text": "Der Rauch zieht uns in die Augen, und wir laufen hier oben durch die Wälder wie eine Herde Vieh!",
+      "verdict": "supported",
+      "reason": "Livy 22.14 [8]"
+    },
+    {
+      "beat": "capua-wahl",
+      "n": 1,
+      "text": "Dürften die Soldaten jetzt wählen, dann hieße ihr Feldherr Minucius.",
+      "verdict": "supported",
+      "reason": "Livy 22.14 [15]"
+    },
+    {
+      "beat": "capua-treu",
+      "n": 1,
+      "text": "Und die Städte?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "capua-treu",
+      "n": 2,
+      "text": "Zwei Schlachten hat Rom verloren, und jetzt brennt auch noch das Land.",
+      "verdict": "supported",
+      "reason": "Polybius 3.90, Livy 22.13 [11]"
+    },
+    {
+      "beat": "capua-treu",
+      "n": 3,
+      "text": "Keine einzige läuft zu Hannibal über.",
+      "verdict": "supported",
+      "reason": "Polybius 3.90, Goldsworthy p. 194, Livy 22.13 [11]"
+    },
+    {
+      "beat": "capua-treu",
+      "n": 4,
+      "text": "Auch Capua nicht.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 194"
+    },
+    {
+      "beat": "capua-treu",
+      "n": 5,
+      "text": "Noch nicht.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 194"
+    },
+    {
+      "beat": "falle-zu",
+      "n": 1,
+      "text": "Der Sommer geht zu Ende.",
+      "verdict": "supported",
+      "reason": "Livy 22.15 [1]"
+    },
+    {
+      "beat": "falle-zu",
+      "n": 2,
+      "text": "Hannibal hat riesige Beute gemacht, und er muss irgendwo überwintern.",
+      "verdict": "supported",
+      "reason": "Polybius 3.92 [8]-[9]"
+    },
+    {
+      "beat": "falle-zu",
+      "n": 3,
+      "text": "In dieser Ebene kann er nicht bleiben.",
+      "verdict": "supported",
+      "reason": "Livy 22.15 [2]"
+    },
+    {
+      "beat": "falle-zu",
+      "n": 4,
+      "text": "Hinaus will er durch denselben engen Pass, durch den er gekommen ist.",
+      "verdict": "supported",
+      "reason": "Polybius 3.92 [10], Livy 22.15 [3]"
+    },
+    {
+      "beat": "falle-zu",
+      "n": 5,
+      "text": "Und genau das hat Fabius erwartet.",
+      "verdict": "supported",
+      "reason": "Livy 22.15 [3], Polybius 3.92 [10]-[11]"
+    },
+    {
+      "beat": "falle-jetzt",
+      "n": 1,
+      "text": "Viertausend Römer stehen im Pass.",
+      "verdict": "supported",
+      "reason": "Polybius 3.92 [11]"
+    },
+    {
+      "beat": "falle-jetzt",
+      "n": 2,
+      "text": "Einer davon bist du.",
+      "verdict": "supported",
+      "reason": "address to the viewer"
+    },
+    {
+      "beat": "falle-jetzt",
+      "n": 3,
+      "text": "Mit dem Rest lagert Fabius auf einem Hügel davor.",
+      "verdict": "supported",
+      "reason": "Polybius 3.92 [11]"
+    },
+    {
+      "beat": "falle-jetzt",
+      "n": 4,
+      "text": "Jetzt sitzt Hannibal fest.",
+      "verdict": "supported",
+      "reason": "Livy 22.16 [4]-[5]"
+    },
+    {
+      "beat": "falle-jetzt",
+      "n": 5,
+      "text": "Fabius will ihm die Beute abnehmen, und vielleicht ist damit sogar der ganze Krieg zu Ende.",
+      "verdict": "supported",
+      "reason": "Polybius 3.93"
+    },
+    {
+      "beat": "falle-jetzt",
+      "n": 6,
+      "text": "Morgen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.93"
+    },
+    {
+      "beat": "falle-du",
+      "n": 1,
+      "text": "Und jetzt wechselst du die Seite.",
+      "verdict": "supported",
+      "reason": "address to the viewer"
+    },
+    {
+      "beat": "falle-du",
+      "n": 2,
+      "text": "Du bist Hannibal.",
+      "verdict": "supported",
+      "reason": "address to the viewer"
+    },
+    {
+      "beat": "falle-du",
+      "n": 3,
+      "text": "Der Pass ist besetzt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.92 [11], Livy 22.16 [8]"
+    },
+    {
+      "beat": "falle-du",
+      "n": 4,
+      "text": "Neben dir lagert der Feind.",
+      "verdict": "supported",
+      "reason": "Polybius 3.92, 3.93, Livy 22.16 [1]"
+    },
+    {
+      "beat": "falle-du",
+      "n": 5,
+      "text": "Du hast Tausende Rinder dabei.",
+      "verdict": "supported",
+      "reason": "Polybius 3.93, Livy 22.16 [7]"
+    },
+    {
+      "beat": "falle-du",
+      "n": 6,
+      "text": "Was machst du?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "ochsen-holz",
+      "n": 1,
+      "text": "Sammelt trockenes Holz, befiehlt er, so viel ihr finden könnt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.93"
+    },
+    {
+      "beat": "ochsen-holz",
+      "n": 2,
+      "text": "Dann sucht die zweitausend stärksten Ochsen aus.",
+      "verdict": "supported",
+      "reason": "Polybius 3.93"
+    },
+    {
+      "beat": "ochsen-holz",
+      "n": 3,
+      "text": "Und dann esst und legt euch schlafen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.93"
+    },
+    {
+      "beat": "ochsen-feuer",
+      "n": 1,
+      "text": "In der Nacht binden sie den Tieren die Bündel an die Hörner.",
+      "verdict": "supported",
+      "reason": "Polybius 3.93"
+    },
+    {
+      "beat": "ochsen-feuer",
+      "n": 2,
+      "text": "Sie zünden sie an und treiben die Herde den Berg hinauf.",
+      "verdict": "supported",
+      "reason": "Polybius 3.93, Livy 22.17 [2]"
+    },
+    {
+      "beat": "ochsen-feuer",
+      "n": 3,
+      "text": "Als die Hitze die Haut erreicht, rennen die Ochsen los wie wahnsinnig.",
+      "verdict": "supported",
+      "reason": "Livy 22.17 [2]"
+    },
+    {
+      "beat": "ochsen-feuer",
+      "n": 4,
+      "text": "Sie werfen die Köpfe hin und her, und es sieht aus, als ob der ganze Berg brennt.",
+      "verdict": "supported",
+      "reason": "Livy 22.17 [3]"
+    },
+    {
+      "beat": "ochsen-pass",
+      "n": 1,
+      "text": "Bei Polybius laufen die Wachen den Lichtern entgegen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.94"
+    },
+    {
+      "beat": "ochsen-pass",
+      "n": 2,
+      "text": "Bei Livius fliehen sie vor ihnen.",
+      "verdict": "supported",
+      "reason": "Livy 22.17 [4]-[6]"
+    },
+    {
+      "beat": "ochsen-pass",
+      "n": 3,
+      "text": "So oder so verlassen sie ihren Posten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.94, Livy 22.17 [4]"
+    },
+    {
+      "beat": "ochsen-pass",
+      "n": 4,
+      "text": "Und unten, im Dunkeln, führt Hannibal sein Heer durch den Pass.",
+      "verdict": "supported",
+      "reason": "Polybius 3.93, 3.94, Livy 22.17 [7]"
+    },
+    {
+      "beat": "ochsen-fabius",
+      "n": 1,
+      "text": "Und Fabius?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "ochsen-fabius",
+      "n": 2,
+      "text": "Er begreift nicht, was da geschieht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.94"
+    },
+    {
+      "beat": "ochsen-fabius",
+      "n": 3,
+      "text": "Er ahnt eine List.",
+      "verdict": "supported",
+      "reason": "Polybius 3.94"
+    },
+    {
+      "beat": "ochsen-fabius",
+      "n": 4,
+      "text": "In dieser Nacht führt er niemanden hinaus.",
+      "verdict": "supported",
+      "reason": "Polybius 3.94"
+    },
+    {
+      "beat": "ochsen-fabius",
+      "n": 5,
+      "text": "Als es hell wird, ist Hannibal durch.",
+      "verdict": "supported",
+      "reason": "Polybius 3.94"
+    },
+    {
+      "beat": "ochsen-fabius",
+      "n": 6,
+      "text": "Und mit ihm die Beute.",
+      "verdict": "supported",
+      "reason": "Polybius 3.94"
+    },
+    {
+      "beat": "spott-schule",
+      "n": 1,
+      "text": "Er war gefangen!",
+      "verdict": "supported",
+      "reason": "Polybius 3.94"
+    },
+    {
+      "beat": "spott-schule",
+      "n": 2,
+      "text": "Und du hast ihn gehen lassen!",
+      "verdict": "supported",
+      "reason": "Polybius 3.94"
+    },
+    {
+      "beat": "spott-schule",
+      "n": 3,
+      "text": "In Rom schimpfen sie, und im Heer lachen sie über ihn.",
+      "verdict": "supported",
+      "reason": "Polybius 3.94, Goldsworthy p. 195"
+    },
+    {
+      "beat": "spott-schule",
+      "n": 4,
+      "text": "Sie nennen ihn Hannibals Paedagogus.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 195"
+    },
+    {
+      "beat": "spott-schule",
+      "n": 5,
+      "text": "So heißt der Sklave, der ein Kind zur Schule bringt und immer hinter ihm hergeht.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p. 195"
+    },
+    {
+      "beat": "spott-gut",
+      "n": 1,
+      "text": "Hannibal hat noch eine Gemeinheit für ihn.",
+      "verdict": "supported",
+      "reason": "Livy 22.23 [4]"
+    },
+    {
+      "beat": "spott-gut",
+      "n": 2,
+      "text": "Überläufer zeigen ihm ein Landgut.",
+      "verdict": "supported",
+      "reason": "Livy 22.23 [4]"
+    },
+    {
+      "beat": "spott-gut",
+      "n": 3,
+      "text": "Das gehört Fabius.",
+      "verdict": "supported",
+      "reason": "Livy 22.23 [4]"
+    },
+    {
+      "beat": "spott-gut",
+      "n": 4,
+      "text": "Ringsum lässt er alles niederbrennen, nur dort krümmt keiner einen Halm.",
+      "verdict": "supported",
+      "reason": "Livy 22.23 [4]"
+    },
+    {
+      "beat": "spott-gut",
+      "n": 5,
+      "text": "Jeder soll denken: Die beiden haben ein Geschäft gemacht.",
+      "verdict": "supported",
+      "reason": "Livy 22.23 [4]"
+    },
+    {
+      "beat": "spott-verkauf",
+      "n": 1,
+      "text": "Und was macht Fabius?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "spott-verkauf",
+      "n": 2,
+      "text": "Er hat mit Hannibal Gefangene ausgetauscht, und für zweihundertsiebenundvierzig Römer ist er ihm noch Silber schuldig.",
+      "verdict": "supported",
+      "reason": "Livy 22.23 [6]-[7]"
+    },
+    {
+      "beat": "spott-verkauf",
+      "n": 3,
+      "text": "Der Senat lässt sich Zeit mit dem Geld.",
+      "verdict": "supported",
+      "reason": "Livy 22.23 [7]-[8]"
+    },
+    {
+      "beat": "spott-verkauf",
+      "n": 4,
+      "text": "Da schickt Fabius seinen Sohn nach Rom und verkauft das Land.",
+      "verdict": "supported",
+      "reason": "Livy 22.23 [8]"
+    },
+    {
+      "beat": "spott-verkauf",
+      "n": 5,
+      "text": "Er bezahlt die Männer selbst.",
+      "verdict": "supported",
+      "reason": "Livy 22.23 [8]"
+    },
+    {
+      "beat": "minucius-arzt",
+      "n": 1,
+      "text": "Bald nach der Nacht mit den Ochsen muss Fabius nach Rom, zu einem Opfer.",
+      "verdict": "supported",
+      "reason": "Polybius 3.94, Livy 22.18 [8]"
+    },
+    {
+      "beat": "minucius-arzt",
+      "n": 2,
+      "text": "Das Heer lässt er bei Minucius.",
+      "verdict": "supported",
+      "reason": "Polybius 3.94"
+    },
+    {
+      "beat": "minucius-arzt",
+      "n": 3,
+      "text": "Mach es wie ich, sagt er, und nicht wie Flaminius.",
+      "verdict": "supported",
+      "reason": "Livy 22.18 [8]"
+    },
+    {
+      "beat": "minucius-arzt",
+      "n": 4,
+      "text": "Es klingt fast wie eine Bitte.",
+      "verdict": "supported",
+      "reason": "Livy 22.18 [8]"
+    },
+    {
+      "beat": "minucius-arzt",
+      "n": 5,
+      "text": "Auch ein Arzt hilft manchmal mehr, wenn er den Kranken ruhen lässt.",
+      "verdict": "supported",
+      "reason": "Livy 22.18 [9]"
+    },
+    {
+      "beat": "minucius-arzt",
+      "n": 6,
+      "text": "Minucius hört gar nicht mehr zu.",
+      "verdict": "supported",
+      "reason": "Polybius 3.94, Livy 22.18 [10]"
+    },
+    {
+      "beat": "minucius-arzt",
+      "n": 7,
+      "text": "Er denkt schon an die Schlacht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.94"
+    },
+    {
+      "beat": "minucius-sieg",
+      "n": 1,
+      "text": "Hannibal ist inzwischen wieder in Apulien, bei der Stadt Geronium.",
+      "verdict": "supported",
+      "reason": "Livy 22.18 [7]"
+    },
+    {
+      "beat": "minucius-sieg",
+      "n": 2,
+      "text": "Er lässt Getreide für den Winter sammeln, und dafür muss er sein Heer aufteilen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.100 [2]-[7]"
+    },
+    {
+      "beat": "minucius-sieg",
+      "n": 3,
+      "text": "Minucius passt die Stunde ab, in der die meisten draußen sind.",
+      "verdict": "supported",
+      "reason": "Polybius 3.102 [1]"
+    },
+    {
+      "beat": "minucius-sieg",
+      "n": 4,
+      "text": "Seine Reiter fallen über die Männer auf den Feldern her.",
+      "verdict": "supported",
+      "reason": "Polybius 3.102 [2],[4]"
+    },
+    {
+      "beat": "minucius-sieg",
+      "n": 5,
+      "text": "Und an Hannibals Lager reißen die Römer schon die Pfähle heraus.",
+      "verdict": "supported",
+      "reason": "Polybius 3.102 [4]"
+    },
+    {
+      "beat": "minucius-knapp",
+      "n": 1,
+      "text": "Mit Mühe hält Hannibal den Wall.",
+      "verdict": "supported",
+      "reason": "Polybius 3.102"
+    },
+    {
+      "beat": "minucius-knapp",
+      "n": 2,
+      "text": "Dann kommt Verstärkung, und Minucius zieht ab.",
+      "verdict": "supported",
+      "reason": "Polybius 3.102"
+    },
+    {
+      "beat": "minucius-knapp",
+      "n": 3,
+      "text": "In Rom machen sie daraus einen großen Sieg.",
+      "verdict": "supported",
+      "reason": "Polybius 3.103"
+    },
+    {
+      "beat": "minucius-knapp",
+      "n": 4,
+      "text": "Endlich einer, der kämpft!",
+      "verdict": "supported",
+      "reason": "Polybius 3.103"
+    },
+    {
+      "beat": "minucius-gleich",
+      "n": 1,
+      "text": "Und jetzt tun die Römer etwas, das es noch nie gegeben hat.",
+      "verdict": "supported",
+      "reason": "Polybius 3.103 [3]-[4]"
+    },
+    {
+      "beat": "minucius-gleich",
+      "n": 2,
+      "text": "Sie geben Minucius dieselbe Macht wie Fabius.",
+      "verdict": "supported",
+      "reason": "Polybius 3.103 [4], Goldsworthy p. 195"
+    },
+    {
+      "beat": "minucius-gleich",
+      "n": 3,
+      "text": "Ein Krieg, ein Heer, zwei Männer an der Spitze.",
+      "verdict": "supported",
+      "reason": "Polybius 3.103 [4]"
+    },
+    {
+      "beat": "minucius-gleich",
+      "n": 4,
+      "text": "Also teilen sie das Heer.",
+      "verdict": "supported",
+      "reason": "Polybius 3.103 [8], Livy 22.27 [10]"
+    },
+    {
+      "beat": "minucius-gleich",
+      "n": 5,
+      "text": "Jeder bekommt die Hälfte, und jeder schlägt sein eigenes Lager auf.",
+      "verdict": "supported",
+      "reason": "Livy 22.27 [10]-[11], Polybius 3.103 [8]"
+    },
+    {
+      "beat": "huegel-freude",
+      "n": 1,
+      "text": "Hannibal entgeht nichts, was drüben geschieht.",
+      "verdict": "supported",
+      "reason": "Livy 22.28 [1]"
+    },
+    {
+      "beat": "huegel-freude",
+      "n": 2,
+      "text": "Und er freut sich.",
+      "verdict": "supported",
+      "reason": "Livy 22.28 [1]"
+    },
+    {
+      "beat": "huegel-kahl",
+      "n": 1,
+      "text": "Zwischen seinem Lager und dem von Minucius liegt ein Hügel.",
+      "verdict": "supported",
+      "reason": "Polybius 3.104 [3], Livy 22.28 [3]"
+    },
+    {
+      "beat": "huegel-kahl",
+      "n": 2,
+      "text": "Ringsum ist alles kahl.",
+      "verdict": "supported",
+      "reason": "Polybius 3.104 [4]"
+    },
+    {
+      "beat": "huegel-kahl",
+      "n": 3,
+      "text": "Kein Baum, kein Busch, nichts, wo sich jemand verstecken könnte.",
+      "verdict": "supported",
+      "reason": "Livy 22.28 [5]-[6]"
+    },
+    {
+      "beat": "huegel-kahl",
+      "n": 4,
+      "text": "Aber im Boden sind Mulden.",
+      "verdict": "supported",
+      "reason": "Polybius 3.104 [4]"
+    },
+    {
+      "beat": "huegel-kahl",
+      "n": 5,
+      "text": "In der Nacht legt Hannibal rund fünftausend Mann hinein.",
+      "verdict": "supported",
+      "reason": "Livy 22.28 [7], Polybius 3.104 [4]"
+    },
+    {
+      "beat": "huegel-kommt",
+      "n": 1,
+      "text": "Am Morgen besetzen ein paar Leute von ihm den Hügel.",
+      "verdict": "supported",
+      "reason": "Livy 22.28 [8]"
+    },
+    {
+      "beat": "huegel-kommt",
+      "n": 2,
+      "text": "Mehr braucht es nicht.",
+      "verdict": "supported",
+      "reason": "Livy 22.28 [8]-[9]"
+    },
+    {
+      "beat": "huegel-kommt",
+      "n": 3,
+      "text": "Minucius schickt die Leichtbewaffneten los, dann die Reiter, und dann kommt er selbst mit seinen Legionen.",
+      "verdict": "supported",
+      "reason": "Livy 22.28 [10], Polybius 3.104 [6]-[7]"
+    },
+    {
+      "beat": "huegel-falle",
+      "n": 1,
+      "text": "Da stehen aus dem kahlen Boden die Fünftausend auf.",
+      "verdict": "supported",
+      "reason": "Livy 22.28 [14], Polybius 3.105"
+    },
+    {
+      "beat": "huegel-falle",
+      "n": 2,
+      "text": "Sie greifen von den Seiten an und von hinten.",
+      "verdict": "supported",
+      "reason": "Livy 22.28 [14]"
+    },
+    {
+      "beat": "huegel-falle",
+      "n": 3,
+      "text": "Keiner hat mehr den Mut zu kämpfen, und keiner glaubt noch, dass er entkommt.",
+      "verdict": "supported",
+      "reason": "Livy 22.28 [14]"
+    },
+    {
+      "beat": "huegel-fabius",
+      "n": 1,
+      "text": "Drüben im anderen Lager hört Fabius das Geschrei.",
+      "verdict": "supported",
+      "reason": "Livy 22.29 [1]"
+    },
+    {
+      "beat": "huegel-fabius",
+      "n": 2,
+      "text": "In der Nacht mit den Ochsen ist er im Lager geblieben.",
+      "verdict": "supported",
+      "reason": "Polybius 3.94"
+    },
+    {
+      "beat": "huegel-fabius",
+      "n": 3,
+      "text": "Diesmal nicht.",
+      "verdict": "supported",
+      "reason": "Livy 22.29 [2]-[3], Polybius 3.105"
+    },
+    {
+      "beat": "huegel-fabius",
+      "n": 4,
+      "text": "Schimpfen können wir ein andermal, sagt er.",
+      "verdict": "supported",
+      "reason": "Livy 22.29 [2]"
+    },
+    {
+      "beat": "huegel-fabius",
+      "n": 5,
+      "text": "Tragt die Feldzeichen hinaus!",
+      "verdict": "supported",
+      "reason": "Livy 22.29 [2]"
+    },
+    {
+      "beat": "huegel-himmel",
+      "n": 1,
+      "text": "Wie vom Himmel geschickt taucht seine Linie auf.",
+      "verdict": "supported",
+      "reason": "Livy 22.29 [3]"
+    },
+    {
+      "beat": "huegel-himmel",
+      "n": 2,
+      "text": "Die Fliehenden bleiben stehen und sammeln sich hinter ihr.",
+      "verdict": "supported",
+      "reason": "Livy 22.29 [4]-[5], Polybius 3.105"
+    },
+    {
+      "beat": "huegel-himmel",
+      "n": 3,
+      "text": "Und Hannibal lässt zum Rückzug blasen.",
+      "verdict": "supported",
+      "reason": "Livy 22.29 [6]"
+    },
+    {
+      "beat": "huegel-wolke",
+      "n": 1,
+      "text": "Die Wolke hat immer nur auf den Bergen gehangen, soll er auf dem Heimweg gesagt haben.",
+      "verdict": "supported",
+      "reason": "Livy 22.30 [10]"
+    },
+    {
+      "beat": "huegel-wolke",
+      "n": 2,
+      "text": "Jetzt hat sie uns doch noch ein Unwetter geschickt.",
+      "verdict": "supported",
+      "reason": "Livy 22.30 [10]"
+    },
+    {
+      "beat": "vater-rede",
+      "n": 1,
+      "text": "Zurück im Lager ruft Minucius seine Männer zusammen.",
+      "verdict": "supported",
+      "reason": "Livy 22.29 [7]-[8]"
+    },
+    {
+      "beat": "vater-rede",
+      "n": 2,
+      "text": "Der Beste ist, wer selbst weiß, was zu tun ist, sagt er.",
+      "verdict": "supported",
+      "reason": "Livy 22.29 [8]"
+    },
+    {
+      "beat": "vater-rede",
+      "n": 3,
+      "text": "Der Zweitbeste hört auf guten Rat.",
+      "verdict": "supported",
+      "reason": "Livy 22.29 [8]"
+    },
+    {
+      "beat": "vater-rede",
+      "n": 4,
+      "text": "Wer beides nicht kann, taugt nichts.",
+      "verdict": "supported",
+      "reason": "Livy 22.29 [8]"
+    },
+    {
+      "beat": "vater-rede",
+      "n": 5,
+      "text": "Solange wir das Befehlen noch lernen, gehorchen wir einem Klügeren.",
+      "verdict": "supported",
+      "reason": "Livy 22.29 [9]"
+    },
+    {
+      "beat": "vater-gruss",
+      "n": 1,
+      "text": "Dann lässt er zusammenpacken und zieht hinüber in das andere Lager.",
+      "verdict": "supported",
+      "reason": "Livy 22.30 [1]"
+    },
+    {
+      "beat": "vater-gruss",
+      "n": 2,
+      "text": "Vor allen Leuten bleibt er vor Fabius stehen.",
+      "verdict": "supported",
+      "reason": "Livy 22.30 [2]"
+    },
+    {
+      "beat": "vater-gruss",
+      "n": 3,
+      "text": "Und er sagt: Vater.",
+      "verdict": "supported",
+      "reason": "Livy 22.30 [2]"
+    },
+    {
+      "beat": "ende-lob",
+      "n": 1,
+      "text": "Jetzt loben sie Fabius auch in Rom.",
+      "verdict": "supported",
+      "reason": "Livy 22.30 [7]"
+    },
+    {
+      "beat": "ende-lob",
+      "n": 2,
+      "text": "Im Herbst übernehmen die Konsuln das Heer, und sie machen es genau wie er.",
+      "verdict": "supported",
+      "reason": "Livy 22.32 [1]"
+    },
+    {
+      "beat": "ende-lob",
+      "n": 3,
+      "text": "Hannibal wird das Essen knapp, erzählt Livius.",
+      "verdict": "supported",
+      "reason": "Livy 22.32 [3]"
+    },
+    {
+      "beat": "ende-lob",
+      "n": 4,
+      "text": "So knapp, dass er nach Gallien zurückginge, wenn es nicht nach Flucht aussähe.",
+      "verdict": "supported",
+      "reason": "Livy 22.32 [3]"
+    },
+    {
+      "beat": "ende-acht",
+      "n": 1,
+      "text": "Kann man Hannibal also besiegen, ohne gegen ihn zu kämpfen?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "ende-acht",
+      "n": 2,
+      "text": "Machen die nächsten Konsuln so weiter, schreibt Livius, dann kann er sein Heer hier nicht mehr ernähren.",
+      "verdict": "supported",
+      "reason": "Livy 22.32 [3]"
+    },
+    {
+      "beat": "ende-acht",
+      "n": 3,
+      "text": "Aber Rom will nicht mehr warten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.107 [7]"
+    },
+    {
+      "beat": "ende-acht",
+      "n": 4,
+      "text": "Der Senat stellt acht Legionen auf.",
+      "verdict": "supported",
+      "reason": "Polybius 3.107 [9]"
+    },
+    {
+      "beat": "ende-acht",
+      "n": 5,
+      "text": "So viele wie noch nie, sagt Polybius.",
+      "verdict": "supported",
+      "reason": "Polybius 3.107 [9]"
+    },
+    {
+      "beat": "ende-acht",
+      "n": 6,
+      "text": "Und ihr Befehl heißt: Schlacht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.107 [7], 3.108"
+    }
+  ]
+}

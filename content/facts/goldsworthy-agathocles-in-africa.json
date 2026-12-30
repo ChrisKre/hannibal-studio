@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Agathocles, tyrant of Syracuse, landed at Cape Bon in 310, caused panic and political upheaval in Carthage and beat a much larger Carthaginian army, but could not storm the city or raise enough of its Libyan subjects in revolt, and in the end left his army behind and went home",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p28"
+    }
+  ],
+  "when": "310 BC",
+  "hook": "Before the wars with Rome, an enemy had already carried war to Carthage's own land",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "cede5cabb3aed29cc4e0eced88e6bd5a39cbe68574fbcb29d1113f305266fdb8"
+  }
+}

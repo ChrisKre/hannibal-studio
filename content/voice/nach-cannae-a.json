@@ -1,0 +1,271 @@
+{
+  "script": "nach-cannae-a",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats nach-cannae-a, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/nach-cannae-a/ (outside git).",
+  "beats": [
+    {
+      "id": "abend-gedraenge",
+      "text": "Die Schlacht von Cannae ist vorbei. Alle drängen sich um Hannibal und gratulieren ihm. Ruh dich aus, sagen sie. Und gönn auch deinen Männern Ruhe. Sie sind erschöpft.",
+      "spoken": "Die Schlacht von Cannae ist vorbei. Alle drängen sich um Hannibal und gratulieren ihm. Ruh dich aus, sagen sie. Und gönn auch deinen Männern Ruhe. Sie sind erschöpft.",
+      "seconds": 8.451
+    },
+    {
+      "id": "abend-maharbal",
+      "text": "Nur einer will nichts von Ausruhen hören. Er heißt Maharbal, so wie der Mann, der in Sagunt ein Stück der Mauer eingerissen hat. In fünf Tagen, sagt er, isst du als Sieger auf dem Kapitol! Ich reite mit den Reitern voraus. Die Römer sollen erst merken, dass ich komme, wenn ich schon da bin.",
+      "spoken": "Nur einer will nichts von Ausruhen hören. Er heißt Maharbal, so wie der Mann, der in Sagunt ein Stück der Mauer eingerissen hat. In fünf Tagen, sagt er, isst du als Sieger auf dem Kapitol! Ich reite mit den Reitern voraus. Die Römer sollen erst merken, dass ich komme, wenn ich schon da bin.",
+      "seconds": 14.609
+    },
+    {
+      "id": "abend-satz",
+      "text": "Hannibal lobt ihn. Aber er braucht Zeit zum Nachdenken. Da sagt Maharbal: Siegen kannst du, Hannibal. Mit einem Sieg etwas anfangen kannst du nicht.",
+      "spoken": "Hannibal lobt ihn. Aber er braucht Zeit zum Nachdenken. Da sagt Maharbal: Siegen kannst du, Hannibal. Mit einem Sieg etwas anfangen kannst du nicht.",
+      "seconds": 7.479
+    },
+    {
+      "id": "abend-zweifel",
+      "text": "So erzählt es Livius. Wahrscheinlich ist die Szene erfunden, meint der Historiker Adrian Goldsworthy. Aber die Frage bleibt. Warum marschiert Hannibal nicht nach Rom?",
+      "spoken": "So erzählt es Livius. Wahrscheinlich ist die Szene erfunden, meint der Historiker Adrian Goldsworthy. Aber die Frage bleibt. Warum marschiert Hannibal nicht nach Rom?",
+      "seconds": 8.922
+    },
+    {
+      "id": "titel",
+      "text": "Folge elf: Nach Cannae.",
+      "spoken": "Folge elf: Nach Cannae.",
+      "seconds": 1.561
+    },
+    {
+      "id": "feld-morgen",
+      "text": "Am nächsten Morgen gehen die Sieger über das Feld. Selbst ihnen graut es. Unter einem toten Römer ziehen sie einen Numidier hervor, und der lebt noch. Seine Nase und seine Ohren sind zerfetzt. Der Römer konnte keine Waffe mehr halten. Da hat er mit den Zähnen weitergekämpft.",
+      "spoken": "Am nächsten Morgen gehen die Sieger über das Feld. Selbst ihnen graut es. Unter einem toten Römer ziehen sie einen Numidier hervor, und der lebt noch. Seine Nase und seine Ohren sind zerfetzt. Der Römer konnte keine Waffe mehr halten. Da hat er mit den Zähnen weitergekämpft.",
+      "seconds": 13.964
+    },
+    {
+      "id": "feld-konsul",
+      "text": "Am Trasimenischen See hat Hannibal nach dem toten Konsul suchen lassen und ihn nicht gefunden. Diesmal sucht er wieder einen, Paullus. Und diesmal findet er ihn und lässt ihn begraben. Jedenfalls schreiben das einige, sagt Livius.",
+      "spoken": "Am Trasimenischen See hat Hannibal nach dem toten Konsul suchen lassen und ihn nicht gefunden. Diesmal sucht er wieder einen, Paullus. Und diesmal findet er ihn und lässt ihn begraben. Jedenfalls schreiben das einige, sagt Livius.",
+      "seconds": 12.968
+    },
+    {
+      "id": "schwert-fluestern",
+      "text": "In der Stadt Canusium sitzen Tausende, die entkommen sind. Und in einem Haus reden ein paar junge Adlige miteinander. Nur weg aus Italien, sagen sie. Mit dem Schiff, zu irgendeinem König.",
+      "spoken": "In der Stadt Canusium sitzen Tausende, die entkommen sind. Und in einem Haus reden ein paar junge Adlige miteinander. Nur weg aus Italien, sagen sie. Mit dem Schiff, zu irgendeinem König.",
+      "seconds": 10.217
+    },
+    {
+      "id": "schwert-schwur",
+      "text": "Da kommt einer herein, der ist noch sehr jung. Er zieht sein Schwert und hält es über ihre Köpfe. Ich schwöre, dass ich Rom nicht im Stich lasse! Und dass ich keinen anderen gehen lasse! Und jetzt schwört ihr!",
+      "spoken": "Da kommt einer herein, der ist noch sehr jung. Er zieht sein Schwert und hält es über ihre Köpfe. Ich schwöre, dass ich Rom nicht im Stich lasse! Und dass ich keinen anderen gehen lasse! Und jetzt schwört ihr!",
+      "seconds": 10.141
+    },
+    {
+      "id": "schwert-name",
+      "text": "Sie erschrecken, als stünde Hannibal vor ihnen. Und sie schwören. Den Jungen mit dem Schwert kennst du schon. Auf seinem ersten Feldzug soll er seinen Vater gerettet haben. Es ist Publius Scipio.",
+      "spoken": "Sie erschrecken, als stünde Hannibal vor ihnen. Und sie schwören. Den Jungen mit dem Schwert kennst du schon. Auf seinem ersten Feldzug soll er seinen Vater gerettet haben. Es ist Publius Scipio.",
+      "seconds": 9.5
+    },
+    {
+      "id": "rom-angst",
+      "text": "In Rom wissen sie von alldem nichts. Sie haben gehört, dass beide Konsuln tot sind und das ganze Heer vernichtet ist. Als Nächstes, da sind sie sicher, kommt Hannibal. Fast in jedem Haus wird geweint, um die Toten und um die Lebenden. Denn keiner weiß, wer noch lebt.",
+      "spoken": "In Rom wissen sie von alldem nichts. Sie haben gehört, dass beide Konsuln tot sind und das ganze Heer vernichtet ist. Als Nächstes, da sind sie sicher, kommt Hannibal. Fast in jedem Haus wird geweint, um die Toten und um die Lebenden. Denn keiner weiß, wer noch lebt.",
+      "seconds": 13.731
+    },
+    {
+      "id": "rom-fabius",
+      "text": "Fabius hat einen Plan. Schickt Reiter auf die großen Straßen, sagt er. Sie sollen jeden fragen, den sie treffen. Wer lebt noch? Wo ist Hannibal, und was hat er vor? Und stellt Wachen an die Tore, damit keiner die Stadt verlässt.",
+      "spoken": "Fabius hat einen Plan. Schickt Reiter auf die großen Straßen, sagt er. Sie sollen jeden fragen, den sie treffen. Wer lebt noch? Wo ist Hannibal, und was hat er vor? Und stellt Wachen an die Tore, damit keiner die Stadt verlässt.",
+      "seconds": 12.034
+    },
+    {
+      "id": "rom-brief",
+      "text": "Dann kommt ein Brief von Varro, dem Konsul, der überlebt hat. Paullus ist tot, schreibt er, und das Heer gibt es nicht mehr. Ungefähr zehntausend Mann hat er noch beisammen. Und Hannibal? Der sitzt in Cannae und feilscht um den Preis seiner Gefangenen.",
+      "spoken": "Dann kommt ein Brief von Varro, dem Konsul, der überlebt hat. Paullus ist tot, schreibt er, und das Heer gibt es nicht mehr. Ungefähr zehntausend Mann hat er noch beisammen. Und Hannibal? Der sitzt in Cannae und feilscht um den Preis seiner Gefangenen.",
+      "seconds": 13.416
+    },
+    {
+      "id": "rom-trauer",
+      "text": "Jetzt erst erfahren sie in jedem Haus, wer fehlt. Es gibt keine verheiratete Frau mehr, die nicht trauert, schreibt Livius. Der Senat gibt ihnen dreißig Tage. Dann muss Schluss sein mit dem Weinen.",
+      "spoken": "Jetzt erst erfahren sie in jedem Haus, wer fehlt. Es gibt keine verheiratete Frau mehr, die nicht trauert, schreibt Livius. Der Senat gibt ihnen dreißig Tage. Dann muss Schluss sein mit dem Weinen.",
+      "seconds": 10.15
+    },
+    {
+      "id": "rom-opfer",
+      "text": "Die Angst bringt sie zu etwas Furchtbarem. Sie schlagen in ihren heiligen Büchern nach. Dann werden auf dem Rindermarkt vier Menschen lebendig begraben, ein Gallier und eine Gallierin, ein Grieche und eine Griechin. Das war kein römischer Brauch, schreibt Livius.",
+      "spoken": "Die Angst bringt sie zu etwas Furchtbarem. Sie schlagen in ihren heiligen Büchern nach. Dann werden auf dem Rindermarkt vier Menschen lebendig begraben, ein Gallier und eine Gallierin, ein Grieche und eine Griechin. Das war kein römischer Brauch, schreibt Livius.",
+      "seconds": 12.847
+    },
+    {
+      "id": "rom-sklaven",
+      "text": "Und dann rüsten sie wieder. Sie holen Siebzehnjährige, und sogar noch Jüngere. Sie lassen neue Waffen machen, und sie holen alte aus den Tempeln, Beute aus früheren Kriegen. Der Staat kauft sogar achttausend Sklaven. Jeden Einzelnen fragen sie: Willst du für uns kämpfen?",
+      "spoken": "Und dann rüsten sie wieder. Sie holen Siebzehnjährige, und sogar noch Jüngere. Sie lassen neue Waffen machen, und sie holen alte aus den Tempeln, Beute aus früheren Kriegen. Der Staat kauft sogar achttausend Sklaven. Jeden Einzelnen fragen sie: Willst du für uns kämpfen?",
+      "seconds": 13.092
+    },
+    {
+      "id": "preis-frieden",
+      "text": "Hannibal wartet inzwischen wohl auf etwas ganz anderes. Nach den Regeln seiner Zeit hat er den Krieg gewonnen, sagt Goldsworthy. Jetzt muss Rom nur noch um Frieden bitten.",
+      "spoken": "Hannibal wartet inzwischen wohl auf etwas ganz anderes. Nach den Regeln seiner Zeit hat er den Krieg gewonnen, sagt Goldsworthy. Jetzt muss Rom nur noch um Frieden bitten.",
+      "seconds": 8.808
+    },
+    {
+      "id": "preis-boten",
+      "text": "Zu den gefangenen Römern ist er auf einmal freundlich. Ich will euch nicht vernichten, sagt er. Ich kämpfe um Ehre und um Macht. Zehn von ihnen dürfen nach Rom, um das Lösegeld für alle zu holen. Sie müssen schwören, dass sie wiederkommen. Und er gibt ihnen Carthalo mit, einen vornehmen Karthager. Falls die Römer über Frieden reden wollen.",
+      "spoken": "Zu den gefangenen Römern ist er auf einmal freundlich. Ich will euch nicht vernichten, sagt er. Ich kämpfe um Ehre und um Macht. Zehn von ihnen dürfen nach Rom, um das Lösegeld für alle zu holen. Sie müssen schwören, dass sie wiederkommen. Und er gibt ihnen Carthalo mit, einen vornehmen Karthager. Falls die Römer über Frieden reden wollen.",
+      "seconds": 17.373
+    },
+    {
+      "id": "preis-carthalo",
+      "text": "Aber Carthalo wird gar nicht erst vorgelassen. Ein Bote geht ihm entgegen. Verlass das römische Land, sagt er. Noch heute, bevor es Nacht wird.",
+      "spoken": "Aber Carthalo wird gar nicht erst vorgelassen. Ein Bote geht ihm entgegen. Verlass das römische Land, sagt er. Noch heute, bevor es Nacht wird.",
+      "seconds": 7.911
+    },
+    {
+      "id": "preis-wahl",
+      "text": "Die Gefangenen aber stehen jetzt in Rom. Draußen strecken Menschen die Hände aus. Gebt uns unsere Kinder wieder! Unsere Brüder! Auch viele Senatoren haben Verwandte unter den Gefangenen. Du sitzt im Senat. Gerade habt ihr Sklaven gekauft, weil euch die Männer fehlen. Was tust du?",
+      "spoken": "Die Gefangenen aber stehen jetzt in Rom. Draußen strecken Menschen die Hände aus. Gebt uns unsere Kinder wieder! Unsere Brüder! Auch viele Senatoren haben Verwandte unter den Gefangenen. Du sitzt im Senat. Gerade habt ihr Sklaven gekauft, weil euch die Männer fehlen. Was tust du?",
+      "seconds": 14.793
+    },
+    {
+      "id": "preis-manlius",
+      "text": "Dann spricht Manlius Torquatus, ein harter Mann. Siebentausend wart ihr in dem Lager, sagt er. Einer hat euch gerufen, fast die ganze Nacht. Sechshundert sind ihm gefolgt und durchgekommen. Und ihr? Ihr habt in den Zelten auf den Morgen gewartet.",
+      "spoken": "Dann spricht Manlius Torquatus, ein harter Mann. Siebentausend wart ihr in dem Lager, sagt er. Einer hat euch gerufen, fast die ganze Nacht. Sechshundert sind ihm gefolgt und durchgekommen. Und ihr? Ihr habt in den Zelten auf den Morgen gewartet.",
+      "seconds": 12.225
+    },
+    {
+      "id": "preis-nein",
+      "text": "Rom kauft sie nicht frei. Es geht auch ums Geld, denn die Sklaven waren teuer. Dabei hätten die Gefangenen sogar weniger gekostet, sagt Livius.",
+      "spoken": "Rom kauft sie nicht frei. Es geht auch ums Geld, denn die Sklaven waren teuer. Dabei hätten die Gefangenen sogar weniger gekostet, sagt Livius.",
+      "seconds": 7.928
+    },
+    {
+      "id": "preis-abschied",
+      "text": "Weinend bringen die Leute die Gesandten zum Tor. Einer aber, so erzählen es Polybius und Livius, will sich drücken. Er ist nach dem Schwur noch einmal kurz ins Lager zurückgelaufen, als hätte er etwas vergessen. Damit, meint er, hat er sein Wort gehalten. Der Senat lässt ihn festnehmen und zu Hannibal zurückbringen. Livius kennt auch eine andere Fassung, da waren es zehn, und sie durften bleiben.",
+      "spoken": "Weinend bringen die Leute die Gesandten zum Tor. Einer aber, so erzählen es Polybius und Livius, will sich drücken. Er ist nach dem Schwur noch einmal kurz ins Lager zurückgelaufen, als hätte er etwas vergessen. Damit, meint er, hat er sein Wort gehalten. Der Senat lässt ihn festnehmen und zu Hannibal zurückbringen. Livius kennt auch eine andere Fassung, da waren es zehn, und sie durften bleiben.",
+      "seconds": 20.975
+    },
+    {
+      "id": "preis-schreck",
+      "text": "Hannibal hat die größte Schlacht seines Lebens gewonnen. Aber als er diese Antwort hört, sagt Polybius, da ist sein Schrecken größer als vorher seine Freude.",
+      "spoken": "Hannibal hat die größte Schlacht seines Lebens gewonnen. Aber als er diese Antwort hört, sagt Polybius, da ist sein Schrecken größer als vorher seine Freude.",
+      "seconds": 7.561
+    },
+    {
+      "id": "frage-weg",
+      "text": "Hätte er also doch marschieren sollen? In fünf Tagen nach Rom, das schaffen wohl nicht einmal Reiter, sagt Goldsworthy. Der Historiker Dexter Hoyos rechnet anders. In drei Wochen, sagt er, hätte das ganze Heer dort sein können, und dann hätte Hannibal die Stadt einschließen können.",
+      "spoken": "Hätte er also doch marschieren sollen? In fünf Tagen nach Rom, das schaffen wohl nicht einmal Reiter, sagt Goldsworthy. Der Historiker Dexter Hoyos rechnet anders. In drei Wochen, sagt er, hätte das ganze Heer dort sein können, und dann hätte Hannibal die Stadt einschließen können.",
+      "seconds": 14.218
+    },
+    {
+      "id": "frage-offen",
+      "text": "Hätte Rom dann gekämpft? Oder hätte es doch um Frieden gebeten? Darauf, meint Goldsworthy, gibt es keine Antwort.",
+      "spoken": "Hätte Rom dann gekämpft? Oder hätte es doch um Frieden gebeten? Darauf, meint Goldsworthy, gibt es keine Antwort.",
+      "seconds": 6.432
+    },
+    {
+      "id": "heim-varro",
+      "text": "Und Varro kommt nach Hause. In Karthago hätte man so einen Feldherrn bestraft, und zwar schwer, meint Livius. In Rom gehen ihm die Leute in Scharen entgegen. Sie danken ihm, weil er den Staat nicht aufgegeben hat.",
+      "spoken": "Und Varro kommt nach Hause. In Karthago hätte man so einen Feldherrn bestraft, und zwar schwer, meint Livius. In Rom gehen ihm die Leute in Scharen entgegen. Sie danken ihm, weil er den Staat nicht aufgegeben hat.",
+      "seconds": 11.169
+    },
+    {
+      "id": "heim-sizilien",
+      "text": "Seine Soldaten dürfen nicht nach Hause. Wer bei Cannae entkommen ist, muss nach Sizilien. Zurück darf er erst, wenn der Krieg vorbei ist. Merk dir diese Männer.",
+      "spoken": "Seine Soldaten dürfen nicht nach Hause. Wer bei Cannae entkommen ist, muss nach Sizilien. Zurück darf er erst, wenn der Krieg vorbei ist. Merk dir diese Männer.",
+      "seconds": 8.545
+    },
+    {
+      "id": "capua-jetzt",
+      "text": "Rom bittet nicht um Frieden. Aber jetzt fangen Roms Verbündete an zu zweifeln. Erinnerst du dich an Capua? Drei Reiter haben Hannibal diese Stadt versprochen. Jetzt gehört sie zu ihm.",
+      "spoken": "Rom bittet nicht um Frieden. Aber jetzt fangen Roms Verbündete an zu zweifeln. Erinnerst du dich an Capua? Drei Reiter haben Hannibal diese Stadt versprochen. Jetzt gehört sie zu ihm.",
+      "seconds": 9.485
+    },
+    {
+      "id": "capua-fest",
+      "text": "Als er kommt, läuft ihm die Stadt entgegen, mit Frauen und Kindern. In einem reichen Haus gibt es ein Festmahl, schon am hellen Tag. Nur ein junger Mann feiert nicht mit. Er ist krank, sagt er. Als die Sonne untergeht, steht er mit seinem Vater draußen im Garten.",
+      "spoken": "Als er kommt, läuft ihm die Stadt entgegen, mit Frauen und Kindern. In einem reichen Haus gibt es ein Festmahl, schon am hellen Tag. Nur ein junger Mann feiert nicht mit. Er ist krank, sagt er. Als die Sonne untergeht, steht er mit seinem Vater draußen im Garten.",
+      "seconds": 14.085
+    },
+    {
+      "id": "capua-schwert",
+      "text": "Dort schlägt er die Toga zurück. Darunter trägt er ein Schwert. Heute Abend, sagt er, töte ich Hannibal.",
+      "spoken": "Dort schlägt er die Toga zurück. Darunter trägt er ein Schwert. Heute Abend, sagt er, töte ich Hannibal.",
+      "seconds": 5.359
+    },
+    {
+      "id": "capua-vater",
+      "text": "Der Vater fleht ihn an. Dann musst du zuerst mich durchbohren! Dem Sohn kommen die Tränen. Er wirft das Schwert über die Gartenmauer. Und dann geht er zurück an den Tisch, als wäre nichts gewesen. So erzählt es Livius.",
+      "spoken": "Der Vater fleht ihn an. Dann musst du zuerst mich durchbohren! Dem Sohn kommen die Tränen. Er wirft das Schwert über die Gartenmauer. Und dann geht er zurück an den Tisch, als wäre nichts gewesen. So erzählt es Livius.",
+      "seconds": 10.757
+    },
+    {
+      "id": "capua-freiheit",
+      "text": "Am nächsten Tag verspricht Hannibal der Stadt: Capua wird bald die Hauptstadt von ganz Italien. Und dann lässt er einen Bürger in Ketten legen, der gegen ihn geredet hat. Da habt ihr eure Freiheit!, ruft der Mann in die Menge. Sie ziehen ihm ein Tuch über den Kopf.",
+      "spoken": "Am nächsten Tag verspricht Hannibal der Stadt: Capua wird bald die Hauptstadt von ganz Italien. Und dann lässt er einen Bürger in Ketten legen, der gegen ihn geredet hat. Da habt ihr eure Freiheit!, ruft der Mann in die Menge. Sie ziehen ihm ein Tuch über den Kopf.",
+      "seconds": 12.417
+    },
+    {
+      "id": "sueden-karte",
+      "text": "Capua ist nicht die einzige Stadt. Nach und nach fällt ein großer Teil von Süditalien an Hannibal. Aber die meisten Verbündeten bleiben bei Rom. Und die neuen Freunde muss er jetzt auch beschützen.",
+      "spoken": "Capua ist nicht die einzige Stadt. Nach und nach fällt ein großer Teil von Süditalien an Hannibal. Aber die meisten Verbündeten bleiben bei Rom. Und die neuen Freunde muss er jetzt auch beschützen.",
+      "seconds": 10.444
+    },
+    {
+      "id": "nola-tore",
+      "text": "Auch Nola will er haben. Aber dort sind römische Soldaten in der Stadt. Er steht vor geschlossenen Toren, und auf der Mauer ist kein einziger Bewaffneter. Die haben Angst, denkt er. Er lässt alles holen, was man zum Stürmen braucht.",
+      "spoken": "Auch Nola will er haben. Aber dort sind römische Soldaten in der Stadt. Er steht vor geschlossenen Toren, und auf der Mauer ist kein einziger Bewaffneter. Die haben Angst, denkt er. Er lässt alles holen, was man zum Stürmen braucht.",
+      "seconds": 11.804
+    },
+    {
+      "id": "nola-marcellus",
+      "text": "Da fliegt das mittlere Tor auf. Heraus kommen die Römer, erst das Fußvolk, dann die Reiter. Dann gehen auch die beiden anderen Tore auf. Der Mann, der sich das ausgedacht hat, heißt Marcellus.",
+      "spoken": "Da fliegt das mittlere Tor auf. Heraus kommen die Römer, erst das Fußvolk, dann die Reiter. Dann gehen auch die beiden anderen Tore auf. Der Mann, der sich das ausgedacht hat, heißt Marcellus.",
+      "seconds": 9.837
+    },
+    {
+      "id": "nola-livius",
+      "text": "Wie viele Feinde dort gefallen sind, da will sich Livius nicht festlegen. Aber der Tag war wichtig. Gegen Hannibal nicht zu verlieren, sagt er, das war damals schwerer, als ihn später zu besiegen.",
+      "spoken": "Wie viele Feinde dort gefallen sind, da will sich Livius nicht festlegen. Aber der Tag war wichtig. Gegen Hannibal nicht zu verlieren, sagt er, das war damals schwerer, als ihn später zu besiegen.",
+      "seconds": 10.076
+    },
+    {
+      "id": "ringe-haufen",
+      "text": "Übers Meer, nach Karthago. Hannibals Bruder Mago ist da und berichtet dem Rat. Im Eingang lässt er etwas auf den Boden schütten. Goldene Ringe, ein ganzer Haufen. Römische Ringe. Nur die vornehmsten Reiter tragen so etwas, erklärt er.",
+      "spoken": "Übers Meer, nach Karthago. Hannibals Bruder Mago ist da und berichtet dem Rat. Im Eingang lässt er etwas auf den Boden schütten. Goldene Ringe, ein ganzer Haufen. Römische Ringe. Nur die vornehmsten Reiter tragen so etwas, erklärt er.",
+      "seconds": 12.75
+    },
+    {
+      "id": "ringe-hanno",
+      "text": "Mago braucht Soldaten, Geld und Getreide. Und alle sind begeistert. Na, Hanno?, ruft einer. Tut dir der Krieg immer noch leid? Es ist der Hanno, der schon wegen Sagunt gewarnt hat. Und Hanno sagt: Ja.",
+      "spoken": "Mago braucht Soldaten, Geld und Getreide. Und alle sind begeistert. Na, Hanno?, ruft einer. Tut dir der Krieg immer noch leid? Es ist der Hanno, der schon wegen Sagunt gewarnt hat. Und Hanno sagt: Ja.",
+      "seconds": 11.754
+    },
+    {
+      "id": "ringe-fragen",
+      "text": "Dann fragt er zurück. Ist auch nur ein einziges Volk der Latiner zu uns gekommen? Nein, sagt Mago. Ein einziger römischer Bürger? Nein. Hat Rom um Frieden gebeten? Nein.",
+      "spoken": "Dann fragt er zurück. Ist auch nur ein einziges Volk der Latiner zu uns gekommen? Nein, sagt Mago. Ein einziger römischer Bürger? Nein. Hat Rom um Frieden gebeten? Nein.",
+      "seconds": 10.039
+    },
+    {
+      "id": "ringe-krieg",
+      "text": "Dann haben wir noch genau denselben Krieg wie an dem Tag, als Hannibal nach Italien kam. Kaum einer hört auf ihn. Karthago verspricht Reiter und Elefanten. Aber eilig hat es damit keiner.",
+      "spoken": "Dann haben wir noch genau denselben Krieg wie an dem Tag, als Hannibal nach Italien kam. Kaum einer hört auf ihn. Karthago verspricht Reiter und Elefanten. Aber eilig hat es damit keiner.",
+      "seconds": 9.258
+    },
+    {
+      "id": "koenig-schiff",
+      "text": "Einer verfolgt das alles von der anderen Seite des Meeres. Es ist Philipp, der König von Makedonien. Dreimal hat Hannibal jetzt gesiegt. Da schickt Philipp Gesandte zu ihm. Sie machen einen Bogen um die Häfen, in denen römische Schiffe liegen. Aber dann laufen sie römischen Wachen in die Arme.",
+      "spoken": "Einer verfolgt das alles von der anderen Seite des Meeres. Es ist Philipp, der König von Makedonien. Dreimal hat Hannibal jetzt gesiegt. Da schickt Philipp Gesandte zu ihm. Sie machen einen Bogen um die Häfen, in denen römische Schiffe liegen. Aber dann laufen sie römischen Wachen in die Arme.",
+      "seconds": 15.163
+    },
+    {
+      "id": "koenig-ende",
+      "text": "Man bringt sie zum Prätor. Ihr Anführer bleibt ganz ruhig. Der König schickt uns, sagt er, wir wollen Freunde der Römer werden. Der Prätor freut sich. Endlich mal einer, der zu uns kommt! Er gibt ihnen sogar Begleiter mit. Die zeigen ihnen genau, wo der Feind steht. Und genau da wollen sie hin.",
+      "spoken": "Man bringt sie zum Prätor. Ihr Anführer bleibt ganz ruhig. Der König schickt uns, sagt er, wir wollen Freunde der Römer werden. Der Prätor freut sich. Endlich mal einer, der zu uns kommt! Er gibt ihnen sogar Begleiter mit. Die zeigen ihnen genau, wo der Feind steht. Und genau da wollen sie hin.",
+      "seconds": 15.276
+    }
+  ]
+}

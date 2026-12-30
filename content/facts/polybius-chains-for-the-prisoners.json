@@ -1,0 +1,21 @@
+{
+  "claim": "Polybius says Flaminius had filled the crowd with such confidence that those who followed his army unarmed for the sake of booty, bringing chains and fetters and all such gear, were more in number than those who bore arms",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-82",
+      "words": "πλείους εἶναι τῶν τὰ ὅπλα φερόντων τοὺς ἐκτὸς παρεπομένους τῆς ὠφελείας χάριν, κομίζοντας ἁλύσεις καὶ πέδας"
+    },
+    {
+      "source": "polybius-shuckburgh-3-82",
+      "words": "the unarmed citizens who followed his camp in hope of booty, bringing chains and fetters and all such gear, were more numerous than the soldiers themselves"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "They follow the army for booty, and they bring chains",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e98ce353fb3870dc531ff3beffd805732afe77cb3cd97d2a3bb598f32d501a78"
+  }
+}

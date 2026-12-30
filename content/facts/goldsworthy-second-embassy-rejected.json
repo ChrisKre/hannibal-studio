@@ -8,6 +8,9 @@
   ],
   "hook": "Goldsworthy doubts Livy's embassy in the middle of the siege",
   "status": "compared",
+  "disputed_by": [
+    "livy-hannibal-turns-envoys-away"
+  ],
   "compared": {
     "hash": "fcefeb49119843bbb953d7e08473cc7ea064c85851923787686f9d1e62dd8061"
   }

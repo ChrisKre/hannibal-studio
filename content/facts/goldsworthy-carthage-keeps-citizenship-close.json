@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Carthage was reluctant to give citizenship and political rights to the peoples it came to control, so that its citizen body did not grow much as its power spread over Africa, Spain, Sicily and Sardinia",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p29"
+    }
+  ],
+  "when": "before 218 BC",
+  "hook": "Carthage's power grew, but the number of its citizens hardly did",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e4f8a14fc7fdbdf22b1aa89f785ae0c9bb2b4a592045f3b318bb3ba90e9ad0b2"
+  }
+}

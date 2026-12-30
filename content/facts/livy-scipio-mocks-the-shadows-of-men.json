@@ -1,0 +1,29 @@
+{
+  "claim": "Livy has Scipio tell his soldiers, who were new to him because his own army was in Spain, that they would fight shadows of men, worn out by hunger, cold and filth and battered among the rocks, with broken weapons and lame horses, and that he feared nothing more than that it would look as if the Alps had beaten Hannibal",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-40",
+      "words": "novo imperatori apud novos milites pauca verba facienda sunt"
+    },
+    {
+      "source": "livy-latin-21-40",
+      "words": "effigies immo, umbrae hominum, fame frigore, inluvie squalore enecti, contusi ac debilitati inter saxa rupesque"
+    },
+    {
+      "source": "livy-latin-21-40",
+      "words": "quassata fractaque arma, claudi ac debiles equi"
+    },
+    {
+      "source": "livy-latin-21-40",
+      "words": "nihil magis vereor quam ne, cum vos pugnaveritis, Alpes vicisse Hannibalem videantur"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "What Scipio says he fears most: that the Alps will get the credit",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "c334eb14d33f2344ee1158b21701fa93abe2babe396dea433a9ae7325d0edd67"
+  }
+}

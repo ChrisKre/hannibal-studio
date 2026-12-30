@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says that Greek and Roman historians were allowed by custom to invent fitting speeches for the leading men at great events, and that custom encouraged stock scenes for such things as the sack of a city; he still thinks it probable that the bare course of events in their accounts is close to what happened",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p20"
+    }
+  ],
+  "when": "antiquity",
+  "hook": "The speeches in the ancient histories may be the historians' own work",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "ef3b8e68d9ac056879ff4a0ebf28b0d93da10995f1dfa3a43f3f19bb1f7c0487"
+  }
+}

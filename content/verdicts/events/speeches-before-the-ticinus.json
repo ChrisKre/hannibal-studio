@@ -1,0 +1,8 @@
+{
+  "event": "speeches-before-the-ticinus",
+  "hash": "9525dca15a7337923e338e49d05ff337bc7c659e156d6edc0d01ca583b4eaa49",
+  "verdict": "supported",
+  "reason": "Livy 21.40 gives Scipio's speech to his soldiers and 21.45 [4]-[8] Hannibal's to his assembled men; the cavalry fight follows in 21.46 [3]-[7]. The date is marked guessed and nothing in the passages contradicts it; no place is stated.",
+  "by": "fact-verifier",
+  "date": "2026-12-29"
+}

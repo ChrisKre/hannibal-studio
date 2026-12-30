@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the Numidians were renowned for their superb light horsemen, who rode small horses without bridle or saddle, wore the enemy down with volleys of javelins and avoided close combat unless everything was in their favour",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p32"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "Riders without bridle or saddle",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "5c5067ef972c86a3d434bd4b6e7a235a11e4806567029fb9c23f26adaca69ea1"
+  }
+}

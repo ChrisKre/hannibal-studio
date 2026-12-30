@@ -1,0 +1,22 @@
+{
+  "title": "The trap closes on the Roman infantry at Cannae",
+  "facts": [
+    "goldsworthy-africans-in-the-crush",
+    "goldsworthy-varro-sees-success"
+  ],
+  "who": [
+    "terentius-varro",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "cannae-centre-gives-way"
+  ],
+  "part_of": "cannae-battle"
+}

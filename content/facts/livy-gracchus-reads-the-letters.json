@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says the five ships that were carrying Philip's and Hannibal's captured envoys around Italy to Rome were sailing past Cumae when Gracchus, not knowing whether they were friends or enemies, sent ships to meet them; the consul read the letters of Philip and Hannibal and sent everything on to the senate under seal by land, and the envoys by sea",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-38",
+      "words": "cum praeter Cumas velis ferrentur neque hostium an sociorum essent satis sciretur, Gracchus obviam ex classe sua naves misit"
+    },
+    {
+      "source": "livy-latin-23-38",
+      "words": "Consul litteris Philippi atque Hannibalis perlectis consignata omnia ad senatum itinere terrestri misit"
+    }
+  ],
+  "when": "215 BC",
+  "hook": "A Roman consul reads what Philip and Hannibal have written",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "0cfe0a595ed860cd7a8cfd4cbd1a2844e151cdc62cb886c61a54277dbeafbbfc"
+  }
+}

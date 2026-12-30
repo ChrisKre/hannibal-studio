@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the UN commander in the Gulf War of 1991 claimed that Hannibal's campaigns had inspired his swift and successful operation",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p16"
+    }
+  ],
+  "when": "1991 AD",
+  "hook": "A general of 1991 named Hannibal as an inspiration",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e133b6f6835671fd372d983013a7888b878ae30835e839fae980a0404d66602b"
+  }
+}

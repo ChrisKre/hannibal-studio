@@ -1,0 +1,25 @@
+{
+  "claim": "Polybius says that after the Numidians had ridden up to the camp and stopped the watering, Gaius Terentius grew still more eager to fight, and the soldiers were eager too and bore the delay badly, because for all people the time of waiting is the hardest, while what has once been decided has to be endured",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-112",
+      "words": "the soldiers were eager for a battle, and chafed at the delay"
+    },
+    {
+      "source": "polybius-shuckburgh-3-112",
+      "words": "there is nothing more intolerable to mankind than suspense"
+    },
+    {
+      "source": "polybius-greek-3-112",
+      "words": "βαρύτατος γὰρ δὴ πᾶσιν ἀνθρώποις ὁ τοῦ μέλλειν γίνεται χρόνος"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "In Polybius, nothing is harder for people to bear than the time of waiting",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "31d7394e13ed22c4df367b7780232c1414712dc6d30866ab8b74402ee166a050"
+  }
+}

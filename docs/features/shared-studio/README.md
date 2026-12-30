@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **State** | Begun. The sides, cities and names of the series stand in a settings file; the folders are still Hannibal's |
+| **State** | Built, not yet used by a second series: one collection of effects, settings for each series, and a folder of its own for each new one |
 | **Still open** | [proposal.md](proposal.md): the steps to the first second series |
 | **Decided in** | [decisions](../../decisions.md#the-studios-code) ([#627](https://github.com/ChrisKre/hannibal-studio/issues/627)) |
 
@@ -44,6 +44,22 @@ In it so far: `strike` (scene list `flashes`), `arrow` (`arrows`), `highlight` (
 
 **The trail** (folder `src/kits/trail/`) has no list in a scene file: it comes with every army that marches. `index.ts` works out how bare the ground is from the ways walked, `ground.ts` colours the map's ground with it. **The wake** behind ships (`src/kits/wake/`) comes by itself in the same way: `index.ts` lays the dashes, `draw.ts` draws them.
 
+## The folder of a series
+
+**Hannibal lives in the repository's own folders** (`content/`, `data/`, `library/`). Every other series lives in `series/NAME/`, with the same folders inside. It exists as soon as `series/NAME/data/series.json` does.
+
+| What | Where it comes from |
+|---|---|
+| Facts, scripts, scenes, maps, built stages | Only from the series' own folder |
+| `data/series.json`, `data/city-plans.json` | The series' own file; without one, Hannibal's |
+| Code, effects, `data/block-style.json`, portraits | Shared |
+
+**To work in it,** add `--series NAME` to any command: `npm run studio -- --series NAME`. Without it a command means Hannibal. `npm run check` checks every series, each by its own settings.
+
+The same rules hold in every folder: the owner's checks, releases, verdicts and reviews are closed to agents, locked objects stay locked, and the size of a pull request is judged alike.
+
+**Not yet for a series of its own:** new sides have no colours of their own (they stand in `data/block-style.json`) and take those of `others_look_like`, so that field must name a side with colours, or a scene can show no troops and no camps. The first series that needs its own colours brings them.
+
 ## Settings of a series
 
 `data/series.json` names what is Hannibal's own. The code asks for it through `src/scene/settings.ts`, in Node and in the browser.
@@ -53,7 +69,7 @@ In it so far: `strike` (scene list `flashes`), `arrow` (`arrows`), `highlight` (
 | `id`, `title` | The series, and its name on the intro, the end screen and the studio's page |
 | `sides` | Whose things can be, in the order pictures and lists show them. `neutral` belongs to the engine and is nobody's. For each side: `foot`, its foot soldiers as blocks (a piece of `data/block-style.json`); `men`, how they look close up (`spearman`, `legionary`, `swordsman`); `camp` (`palisade`, `square`); `sign`, on its commanders' poles (`crescent`, `eagle`) |
 | `others_look_like` | The side whose colours a side without its own takes |
-| `realms` | The two sides whose land the campaign map colours |
+| `realms` | The two sides whose land the campaign map colours; empty for none |
 | `may_own` | Which sides an element may belong to, where not every side may have it |
 | `campaign` | The realm file a scene means when it names none |
 | `german` | What the editor and the map over time say instead of ids: sides, people, whose a unit is, troops, places |

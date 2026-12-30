@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the famous round naval harbour of Carthage had ramps for about 180 ships; the excavations date it to the second century at the earliest, though that may have been a rebuilding, and he thinks it likely that an earlier harbour was as grand",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p31"
+    }
+  ],
+  "when": "2nd century BC at the earliest",
+  "hook": "The famous round harbour may not have stood yet in Hannibal's day",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "1a170926ae35f6d04557c26d0216716f89f2200ff2dc486797452d54d6da3fbe"
+  }
+}

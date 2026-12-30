@@ -1,0 +1,23 @@
+{
+  "title": "Gracchus reads Philip's and Hannibal's letters at Cumae",
+  "facts": [
+    "livy-gracchus-reads-the-letters"
+  ],
+  "who": [
+    "tiberius-gracchus"
+  ],
+  "when": {
+    "date": {
+      "from": "215",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "philips-envoys-caught",
+    "hannibal-besieges-cumae"
+  ],
+  "topics": [
+    "diplomacy"
+  ]
+}

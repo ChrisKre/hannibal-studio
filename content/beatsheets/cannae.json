@@ -1,0 +1,471 @@
+{
+  "episode": "cannae",
+  "version": 1,
+  "date": "2026-12-30",
+  "language": "de",
+  "covers": "Die ganze Folge 10 in zwölf Szenen. Entstanden zusammen mit dem ersten Skriptentwurf (cannae-a), weil der Owner am 29. Dezember gebeten hat, die Folgen der Reihe nach zu schreiben und sie danach gemeinsam zu verfeinern.",
+  "archetype": "trap",
+  "why": "Der Zuschauer sieht von oben, wie sich die Falle öffnet, während die Römer glauben, dass sie gewinnen. Erzählt wird zuerst aus der dünnen Reihe, die nachgeben soll.",
+  "stakes": "Das größte Heer, das Rom je aufgestellt hat.",
+  "viewer_knows": [
+    {
+      "what": "Hannibals Mitte ist absichtlich dünn. Wozu, zeigt sich erst, wenn die Libyer sich nach innen drehen.",
+      "facts": [
+        "crescent-line"
+      ],
+      "until": "die-falle"
+    },
+    {
+      "what": "Der tiefe römische Block kann sich kaum drehen.",
+      "facts": [
+        "goldsworthy-why-so-deep"
+      ],
+      "until": "die-falle"
+    },
+    {
+      "what": "NICHT sagen: ob Hannibal nach Rom zieht. Maharbal kommt erst in Folge 11.",
+      "facts": [
+        "cannae-dead-polybius"
+      ]
+    }
+  ],
+  "arcs": [
+    "der-mann-der-wartete"
+  ],
+  "blocks": [
+    {
+      "id": "die-woelbung",
+      "place": "In Hannibals erster Reihe",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ein Kelte steht dem größten Heer Roms gegenüber",
+          "facts": [
+            "crescent-line",
+            "goldsworthy-cannae-2-august"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Seine Reihe ist dünn, und Hannibal will das so",
+          "facts": [
+            "crescent-line"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Warum schickt er ausgerechnet eine dünne Reihe voraus?",
+        "facts": [
+          "crescent-line"
+        ]
+      }
+    },
+    {
+      "id": "der-morgen",
+      "place": "In den römischen Lagern am Aufidus",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Varro befiehlt, und die rote Fahne hängt",
+          "facts": [
+            "goldsworthy-red-vexillum",
+            "alternate-days-command"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Ob Paullus gefragt wurde, ist umstritten",
+          "facts": [
+            "livy-varro-without-consulting",
+            "goldsworthy-paullus-agreed"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Das ganze Heer geht über den Fluss",
+          "facts": [
+            "romans-cross-and-form-one-line"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "livy-varro-without-consulting",
+          "goldsworthy-paullus-agreed"
+        ],
+        "how": "Livius sagt Nein, Goldsworthy glaubt ihm nicht. Beide mit Namen."
+      },
+      "hook": {
+        "what": "Achtzigtausend Mann zu Fuß",
+        "facts": [
+          "roman-army-at-cannae"
+        ]
+      }
+    },
+    {
+      "id": "der-rammbock",
+      "place": "In der römischen Aufstellung",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Varro stellt die Männer eng und tief",
+          "facts": [
+            "maniples-deeper-than-usual"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Mitte soll durchbrechen wie an der Trebia",
+          "facts": [
+            "goldsworthy-roman-plan"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "So eng kann sich keiner mehr drehen",
+          "facts": [
+            "goldsworthy-why-so-deep"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "roman-commanders-at-cannae"
+        ],
+        "how": "Umstritten ist nur, ob Atilius in der Mitte dabei war. Das Skript nennt nur Paullus rechts und Varro links."
+      },
+      "hook": {
+        "what": "Wozu auch? Der Feind steht ja vorn",
+        "facts": [
+          "goldsworthy-why-so-deep"
+        ]
+      }
+    },
+    {
+      "id": "der-bogen",
+      "place": "In Hannibals Aufstellung",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal kommt mit halb so vielen Männern und mehr Reitern",
+          "facts": [
+            "punic-army-at-cannae",
+            "roman-army-at-cannae"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Seine Libyer stehen ganz außen, in römischen Waffen",
+          "facts": [
+            "libyans-in-roman-arms",
+            "crescent-line"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Alles hängt daran, dass die Mitte nicht zu früh bricht",
+          "facts": [
+            "goldsworthy-plan-could-fail"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "punic-line-at-cannae",
+          "polybius-hanno-on-the-right"
+        ],
+        "how": "Umstritten sind der genaue Platz der Libyer und der Name des Befehlshabers rechts. Das Skript sagt beides nicht."
+      },
+      "hook": {
+        "what": "Zerbricht die Mitte zu früh, kann der ganze Plan scheitern",
+        "facts": [
+          "goldsworthy-plan-could-fail"
+        ]
+      }
+    },
+    {
+      "id": "am-fluss",
+      "place": "Am Ufer des Aufidus",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Staub, Wind, und ein Stein trifft Paullus",
+          "facts": [
+            "livy-volturnus-dust",
+            "aemilius-fights-in-the-centre"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hasdrubals Reiter fegen den rechten Flügel weg",
+          "facts": [
+            "cannae-cavalry-fight-on-foot"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Paullus lebt und reitet in die Mitte",
+          "facts": [
+            "aemilius-fights-in-the-centre"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Die Schlacht entscheidet sich in der Mitte",
+        "facts": [
+          "aemilius-fights-in-the-centre"
+        ]
+      }
+    },
+    {
+      "id": "die-mitte",
+      "place": "In der dünnen Reihe",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die Römer treffen auf die Kelten",
+          "facts": [
+            "polybius-centre-yields-soon"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Kelten halten, wie lange, ist umstritten",
+          "facts": [
+            "polybius-centre-yields-soon",
+            "livy-romans-push-long"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Wölbung kippt nach innen, und die Römer laufen hinterher",
+          "facts": [
+            "cannae-encirclement"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "polybius-centre-yields-soon",
+          "livy-romans-push-long"
+        ],
+        "how": "Polybius: nicht lange. Livius: lange. Beide mit Namen in einem Satz."
+      },
+      "hook": {
+        "what": "Gleich sind sie durch",
+        "facts": [
+          "goldsworthy-roman-plan"
+        ]
+      }
+    },
+    {
+      "id": "die-falle",
+      "place": "Zwischen den Libyern",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die Libyer haben noch gar nicht gekämpft",
+          "facts": [
+            "cannae-encirclement"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Sie drehen sich nach innen",
+          "facts": [
+            "cannae-encirclement"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Der Rammbock kann sich nicht drehen",
+          "facts": [
+            "goldsworthy-why-so-deep"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Eine Reihe gibt es nicht mehr. Und wo ist Hasdrubal?",
+        "facts": [
+          "hasdrubal-turns-on-the-rear"
+        ]
+      }
+    },
+    {
+      "id": "hasdrubals-wahl",
+      "place": "Hinter dem römischen Heer",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Varro und seine Reiter fliehen",
+          "facts": [
+            "hasdrubal-turns-on-the-rear"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hasdrubal jagt ihnen nicht nach",
+          "facts": [
+            "hasdrubal-turns-on-the-rear"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Der Ring schließt sich und wird kleiner",
+          "facts": [
+            "hasdrubal-turns-on-the-rear",
+            "romans-circle-shrinks"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Stunden muss das gedauert haben",
+        "facts": [
+          "goldsworthy-hours-of-killing"
+        ]
+      }
+    },
+    {
+      "id": "der-stein",
+      "place": "Auf dem Schlachtfeld",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Lentulus bietet Paullus sein Pferd an",
+          "facts": [
+            "lentulus-offers-his-horse"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Paullus will es nicht und schickt eine Botschaft an Fabius",
+          "facts": [
+            "lentulus-offers-his-horse",
+            "livy-fabius-advises-paullus"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "livy-fabius-advises-paullus"
+        ],
+        "how": "Die Szene wird als Livius' Erzählung eingeführt, und am Ende steht Polybius daneben, bei dem Paullus im Kampf fällt."
+      },
+      "hook": {
+        "what": "Sie sollen die Stadt befestigen, bevor der Sieger kommt",
+        "facts": [
+          "lentulus-offers-his-horse"
+        ]
+      }
+    },
+    {
+      "id": "die-toten",
+      "place": "In der Ebene am Abend",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Auch der Angriff auf Hannibals Lager ist gescheitert",
+          "facts": [
+            "roman-camp-assault-fails"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Unter den Toten sind Minucius und achtzig Senatoren",
+          "facts": [
+            "livy-officers-killed-and-captured"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Wie viele es sind, darüber streiten Polybius und Livius",
+          "facts": [
+            "cannae-dead-polybius",
+            "cannae-dead-livy"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "cannae-dead-polybius",
+          "cannae-dead-livy",
+          "goldsworthy-livy-dead-more-plausible",
+          "punic-losses-at-cannae"
+        ],
+        "how": "Beide Zahlen mit Namen, dann Goldsworthys Urteil mit Grund. Hannibals Verluste nach Polybius, mit Namen."
+      },
+      "hook": {
+        "what": "Viertausend davon sind Kelten",
+        "facts": [
+          "punic-losses-at-cannae"
+        ]
+      }
+    },
+    {
+      "id": "die-nacht",
+      "place": "Im kleinen römischen Lager",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Tausende Entkommene sitzen fest",
+          "facts": [
+            "livy-fugitives-to-the-camps"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Einer will sich nicht fangen lassen",
+          "facts": [
+            "livy-tuditanus-breaks-out"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Sechshundert brechen durch",
+          "facts": [
+            "livy-tuditanus-breaks-out"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Und sie kommen durch",
+        "facts": [
+          "livy-tuditanus-breaks-out"
+        ]
+      }
+    },
+    {
+      "id": "die-strasse",
+      "place": "Auf dem Weg nach Venusia und nach Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Varro bleiben siebzig Reiter oder fünfzig",
+          "facts": [
+            "livy-varro-fifty-or-seventy"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Was der Sieger jetzt tut, weiß noch keiner",
+          "facts": [
+            "lentulus-offers-his-horse"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "livy-varro-fifty-or-seventy",
+          "cannae-dead-polybius"
+        ],
+        "how": "Beide Zahlen mit Namen."
+      },
+      "hook": {
+        "what": "Cliffhanger: Was wird Hannibal mit diesem Sieg tun?",
+        "facts": [
+          "cannae-dead-polybius"
+        ]
+      }
+    }
+  ]
+}

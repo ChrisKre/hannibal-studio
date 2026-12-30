@@ -1,0 +1,277 @@
+{
+  "script": "der-weg-nach-cannae-a",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats der-weg-nach-cannae-a, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/der-weg-nach-cannae-a/ (outside git).",
+  "beats": [
+    {
+      "id": "leer-reiter",
+      "text": "Du reitest in ein feindliches Lager. Nur zwei Mann sind bei dir. Feuer brennen. Die Zelte stehen offen. Und nirgends ist ein Mensch.",
+      "spoken": "Du reitest in ein feindliches Lager. Nur zwei Mann sind bei dir. Feuer brennen. Die Zelte stehen offen. Und nirgends ist ein Mensch.",
+      "seconds": 7.136
+    },
+    {
+      "id": "leer-silber",
+      "text": "Da glänzt etwas auf dem Weg. Silber. Es liegt einfach da. Drüben wartet das römische Heer, und die Soldaten wollen herein. Was sagst du ihnen?",
+      "spoken": "Da glänzt etwas auf dem Weg. Silber. Es liegt einfach da. Drüben wartet das römische Heer, und die Soldaten wollen herein. Was sagst du ihnen?",
+      "seconds": 7.578
+    },
+    {
+      "id": "leer-frage",
+      "text": "Mit Fabius hat Rom gewartet. Warum will es jetzt doch die Schlacht?",
+      "spoken": "Mit Fabius hat Rom gewartet. Warum will es jetzt doch die Schlacht?",
+      "seconds": 3.425
+    },
+    {
+      "id": "titel",
+      "text": "Folge neun: Der Weg nach Cannae.",
+      "spoken": "Folge neun: Der Weg nach Cannae.",
+      "seconds": 1.928
+    },
+    {
+      "id": "winter-rueckblick",
+      "text": "Es ist Winter. Fabius wollte nicht kämpfen. Minucius hat gekämpft, und Fabius musste ihn retten. Jetzt lagern die Heere bei Geronium einander gegenüber.",
+      "spoken": "Es ist Winter. Fabius wollte nicht kämpfen. Minucius hat gekämpft, und Fabius musste ihn retten. Jetzt lagern die Heere bei Geronium einander gegenüber.",
+      "seconds": 8.289
+    },
+    {
+      "id": "winter-gold",
+      "text": "Und der Krieg frisst Roms Geld auf. Das wissen sie auch in Neapel. Von dort kommen Gesandte in den Senat, mit vierzig schweren goldenen Schalen. Rom bedankt sich und nimmt nur eine. Die leichteste.",
+      "spoken": "Und der Krieg frisst Roms Geld auf. Das wissen sie auch in Neapel. Von dort kommen Gesandte in den Senat, mit vierzig schweren goldenen Schalen. Rom bedankt sich und nimmt nur eine. Die leichteste.",
+      "seconds": 10.687
+    },
+    {
+      "id": "winter-hiero",
+      "text": "König Hiero, ein alter Freund Roms, schickt eine ganze Flotte. Getreide, Bogenschützen, Schleuderer. Und eine Siegesgöttin aus Gold. Die Göttin behalten die Römer gern. Einen Sieg könnten sie gebrauchen.",
+      "spoken": "König Hiero, ein alter Freund Roms, schickt eine ganze Flotte. Getreide, Bogenschützen, Schleuderer. Und eine Siegesgöttin aus Gold. Die Göttin behalten die Römer gern. Einen Sieg könnten sie gebrauchen.",
+      "seconds": 10.985
+    },
+    {
+      "id": "wahl-rede",
+      "text": "Das Volk wählt neue Konsuln, und ein Volkstribun redet sich in Rage. Die Adligen haben Hannibal nach Italien geholt! Sie ziehen den Krieg mit Absicht in die Länge! Er hört erst auf, wenn ihr einen von euch zum Konsul macht!",
+      "spoken": "Das Volk wählt neue Konsuln, und ein Volkstribun redet sich in Rage. Die Adligen haben Hannibal nach Italien geholt! Sie ziehen den Krieg mit Absicht in die Länge! Er hört erst auf, wenn ihr einen von euch zum Konsul macht!",
+      "seconds": 11.159
+    },
+    {
+      "id": "wahl-varro",
+      "text": "Er meint Gaius Terentius Varro. Als keiner für Minucius reden wollte, hat Varro es getan. Sein Vater soll ein Metzger gewesen sein, heißt es. Der Historiker Adrian Goldsworthy gibt darauf nichts. So redet man in Rom eben über seine Gegner.",
+      "spoken": "Er meint Gaius Terentius Varro. Als keiner für Minucius reden wollte, hat Varro es getan. Sein Vater soll ein Metzger gewesen sein, heißt es. Der Historiker Adrian Goldsworthy gibt darauf nichts. So redet man in Rom eben über seine Gegner.",
+      "seconds": 13.27
+    },
+    {
+      "id": "wahl-allein",
+      "text": "Von allen Bewerbern wird nur einer gewählt. Varro.",
+      "spoken": "Von allen Bewerbern wird nur einer gewählt. Varro.",
+      "seconds": 2.984
+    },
+    {
+      "id": "wahl-paullus",
+      "text": "Die Adligen suchen einen, der ihn bremsen kann. Lucius Aemilius Paullus will nicht, und er will lange nicht. Am Ende lässt er sich überreden. Er wird Varros Kollege, und zugleich sein Gegner.",
+      "spoken": "Die Adligen suchen einen, der ihn bremsen kann. Lucius Aemilius Paullus will nicht, und er will lange nicht. Am Ende lässt er sich überreden. Er wird Varros Kollege, und zugleich sein Gegner.",
+      "seconds": 10.393
+    },
+    {
+      "id": "acht-zahl",
+      "text": "Dann beschließt der Senat: Diesmal reichen vier Legionen nicht. So viele hebt Rom sonst im Jahr aus. Jetzt sollen es acht sein. Mit den Verbündeten sind das rund achtzigtausend Mann zu Fuß und sechstausend Reiter. Livius hat auch andere Zahlen gelesen.",
+      "spoken": "Dann beschließt der Senat: Diesmal reichen vier Legionen nicht. So viele hebt Rom sonst im Jahr aus. Jetzt sollen es acht sein. Mit den Verbündeten sind das rund achtzigtausend Mann zu Fuß und sechstausend Reiter. Livius hat auch andere Zahlen gelesen.",
+      "seconds": 13.519
+    },
+    {
+      "id": "acht-befehl",
+      "text": "Der Auftrag aber ist bei Polybius klar. Zieht hinaus, und schlagt die Schlacht.",
+      "spoken": "Der Auftrag aber ist bei Polybius klar. Zieht hinaus, und schlagt die Schlacht.",
+      "seconds": 4.24
+    },
+    {
+      "id": "acht-schwur",
+      "text": "Zum ersten Mal lassen die Offiziere ihre Soldaten einen Eid schwören. Bisher haben die Männer es einander freiwillig versprochen. Keiner läuft weg. Keiner verlässt seine Reihe, außer um eine Waffe zu holen, einen Feind zu treffen oder einen Kameraden zu retten.",
+      "spoken": "Zum ersten Mal lassen die Offiziere ihre Soldaten einen Eid schwören. Bisher haben die Männer es einander freiwillig versprochen. Keiner läuft weg. Keiner verlässt seine Reihe, außer um eine Waffe zu holen, einen Feind zu treffen oder einen Kameraden zu retten.",
+      "seconds": 13.421
+    },
+    {
+      "id": "acht-rache",
+      "text": "Viele Senatoren ziehen selbst mit, und ihre Söhne auch. Sogar Minucius ist wieder dabei. Und dann sind da die Verbündeten. Hannibal hat ihre Felder verwüstet. Sie wollen Rache.",
+      "spoken": "Viele Senatoren ziehen selbst mit, und ihre Söhne auch. Sogar Minucius ist wieder dabei. Und dann sind da die Verbündeten. Hannibal hat ihre Felder verwüstet. Sie wollen Rache.",
+      "seconds": 9.357
+    },
+    {
+      "id": "acht-versprechen",
+      "text": "Varro verspricht noch mehr. An dem Tag, an dem ich Hannibal sehe, ist dieser Krieg zu Ende! Paullus hält nur eine einzige Rede. Ich wundere mich, sagt er, wie jemand in der Toga schon wissen kann, was er in der Rüstung tun muss.",
+      "spoken": "Varro verspricht noch mehr. An dem Tag, an dem ich Hannibal sehe, ist dieser Krieg zu Ende! Paullus hält nur eine einzige Rede. Ich wundere mich, sagt er, wie jemand in der Toga schon wissen kann, was er in der Rüstung tun muss.",
+      "seconds": 11.57
+    },
+    {
+      "id": "rat-fabius",
+      "text": "Als Paullus aufbricht, redet Fabius ihm ins Gewissen. So wird es jedenfalls erzählt, schreibt Livius. Du glaubst, dein härtester Kampf ist der gegen Hannibal? Da irrst du dich. Der gegen Varro wird mindestens so hart.",
+      "spoken": "Als Paullus aufbricht, redet Fabius ihm ins Gewissen. So wird es jedenfalls erzählt, schreibt Livius. Du glaubst, dein härtester Kampf ist der gegen Hannibal? Da irrst du dich. Der gegen Varro wird mindestens so hart.",
+      "seconds": 11.669
+    },
+    {
+      "id": "rat-ort",
+      "text": "Wenn er sofort losschlägt, sagt Fabius, dann wird bald ein anderer Ort berühmter sein als der Trasimenische See. Hannibal lebt von einem Tag auf den anderen. Von dem Heer, das er über den Ebro geführt hat, ist kaum ein Drittel übrig. Bleib still sitzen, und du besiegst ihn.",
+      "spoken": "Wenn er sofort losschlägt, sagt Fabius, dann wird bald ein anderer Ort berühmter sein als der Trasimenische See. Hannibal lebt von einem Tag auf den anderen. Von dem Heer, das er über den Ebro geführt hat, ist kaum ein Drittel übrig. Bleib still sitzen, und du besiegst ihn.",
+      "seconds": 14.056
+    },
+    {
+      "id": "rat-antwort",
+      "text": "Froh klingt Paullus nicht, als er antwortet. Was du sagst, ist wahr. Aber leicht ist es nicht. Wenn es schiefgeht, dann sterbe ich lieber durch die Waffen der Feinde als durch die Stimmen der Bürger.",
+      "spoken": "Froh klingt Paullus nicht, als er antwortet. Was du sagst, ist wahr. Aber leicht ist es nicht. Wenn es schiefgeht, dann sterbe ich lieber durch die Waffen der Feinde als durch die Stimmen der Bürger.",
+      "seconds": 9.678
+    },
+    {
+      "id": "rat-zweifel",
+      "text": "War Paullus wirklich ein Mann des Fabius? Goldsworthy sieht keinen guten Grund dafür. Aber Paullus hatte mächtige Nachkommen, und die haben auf seinen Ruf geachtet. Varro hatte sie nicht.",
+      "spoken": "War Paullus wirklich ein Mann des Fabius? Goldsworthy sieht keinen guten Grund dafür. Aber Paullus hatte mächtige Nachkommen, und die haben auf seinen Ruf geachtet. Varro hatte sie nicht.",
+      "seconds": 9.263
+    },
+    {
+      "id": "heer-ankunft",
+      "text": "Livius lässt die neuen Legionen schon bei Geronium auf die alten treffen. So viele Römer hat Hannibal noch nie vor sich gehabt. Und er freut sich. Denn sein Getreide reicht kaum noch für zehn Tage.",
+      "spoken": "Livius lässt die neuen Legionen schon bei Geronium auf die alten treffen. So viele Römer hat Hannibal noch nie vor sich gehabt. Und er freut sich. Denn sein Getreide reicht kaum noch für zehn Tage.",
+      "seconds": 10.495
+    },
+    {
+      "id": "heer-rede",
+      "text": "Paullus redet zu den Soldaten. Die Männer an der Trebia hatten den Feind vorher noch nie gesehen. Und die am See haben ihn nicht einmal in der Schlacht gesehen. Ihr aber kennt ihn. Und ihr seid fast doppelt so viele.",
+      "spoken": "Paullus redet zu den Soldaten. Die Männer an der Trebia hatten den Feind vorher noch nie gesehen. Und die am See haben ihn nicht einmal in der Schlacht gesehen. Ihr aber kennt ihn. Und ihr seid fast doppelt so viele.",
+      "seconds": 10.449
+    },
+    {
+      "id": "heer-streit",
+      "text": "Dann geraten Römer und Hannibals Plünderer aneinander. Die Römer gewinnen, und sie gewinnen hoch. Paullus hält sie auf, denn er fürchtet einen Hinterhalt. Varro tobt. Heute hätten wir den Krieg beenden können!",
+      "spoken": "Dann geraten Römer und Hannibals Plünderer aneinander. Die Römer gewinnen, und sie gewinnen hoch. Paullus hält sie auf, denn er fürchtet einen Hinterhalt. Varro tobt. Heute hätten wir den Krieg beenden können!",
+      "seconds": 10.879
+    },
+    {
+      "id": "silber-morgen",
+      "text": "Am nächsten Morgen ist es drüben still. Kein Posten, kein Laut. Dann drängt sich vor den Zelten der Konsuln eine Menge. Hannibal ist geflohen! Er hat alles stehen lassen!",
+      "spoken": "Am nächsten Morgen ist es drüben still. Kein Posten, kein Laut. Dann drängt sich vor den Zelten der Konsuln eine Menge. Hannibal ist geflohen! Er hat alles stehen lassen!",
+      "seconds": 8.87
+    },
+    {
+      "id": "silber-bericht",
+      "text": "Und jetzt bist du wieder da, wo wir angefangen haben. In dem leeren Lager, mit dem Silber auf dem Weg. Der Reiter heißt Statilius. Ihm fällt etwas auf. Die Feuer brennen nur auf der Seite, die man von den Römern aus sieht. Das ist eine Falle, meldet er.",
+      "spoken": "Und jetzt bist du wieder da, wo wir angefangen haben. In dem leeren Lager, mit dem Silber auf dem Weg. Der Reiter heißt Statilius. Ihm fällt etwas auf. Die Feuer brennen nur auf der Seite, die man von den Römern aus sieht. Das ist eine Falle, meldet er.",
+      "seconds": 13.381
+    },
+    {
+      "id": "silber-gier",
+      "text": "Aber die Soldaten haben nur ein Wort gehört. Silber. Wenn ihr kein Zeichen gebt, gehen wir allein! Varro gibt das Zeichen.",
+      "spoken": "Aber die Soldaten haben nur ein Wort gehört. Silber. Wenn ihr kein Zeichen gebt, gehen wir allein! Varro gibt das Zeichen.",
+      "seconds": 6.313
+    },
+    {
+      "id": "silber-huehner",
+      "text": "Paullus lässt die heiligen Hühner befragen. Die verheißen nichts Gutes. Varro ist schon mit den ersten Männern im Tor, da erreicht ihn die Nachricht. Er denkt an Flaminius, der auf kein Zeichen gehört hat. Er bleibt stehen.",
+      "spoken": "Paullus lässt die heiligen Hühner befragen. Die verheißen nichts Gutes. Varro ist schon mit den ersten Männern im Tor, da erreicht ihn die Nachricht. Er denkt an Flaminius, der auf kein Zeichen gehört hat. Er bleibt stehen.",
+      "seconds": 10.596
+    },
+    {
+      "id": "silber-sklaven",
+      "text": "Die Soldaten hören nicht mehr auf ihn. Da kommen zwei Sklaven gelaufen, die Hannibals Reiter vor Monaten gefangen hatten. Sie sind entwischt. Hinter den Hügeln dort, sagen sie, liegt das ganze Heer und wartet auf euch.",
+      "spoken": "Die Soldaten hören nicht mehr auf ihn. Da kommen zwei Sklaven gelaufen, die Hannibals Reiter vor Monaten gefangen hatten. Sie sind entwischt. Hinter den Hügeln dort, sagen sie, liegt das ganze Heer und wartet auf euch.",
+      "seconds": 11.184
+    },
+    {
+      "id": "hunger-murren",
+      "text": "Der Trick ist misslungen, und Hannibal hat ein Problem. Seine Männer wollen ihren Sold. Dann wollen sie Brot. Man erzählt sich, dass die Söldner aus Spanien überlaufen wollen. Sogar Hannibal selbst soll daran gedacht haben, mit den Reitern nach Gallien zu fliehen.",
+      "spoken": "Der Trick ist misslungen, und Hannibal hat ein Problem. Seine Männer wollen ihren Sold. Dann wollen sie Brot. Man erzählt sich, dass die Söldner aus Spanien überlaufen wollen. Sogar Hannibal selbst soll daran gedacht haben, mit den Reitern nach Gallien zu fliehen.",
+      "seconds": 13.27
+    },
+    {
+      "id": "hunger-zweifel",
+      "text": "Oder hat man das nur erzählt, damit Fabius recht behält? Goldsworthy hält das für möglich.",
+      "spoken": "Oder hat man das nur erzählt, damit Fabius recht behält? Goldsworthy hält das für möglich.",
+      "seconds": 4.854
+    },
+    {
+      "id": "hunger-marsch",
+      "text": "Eines Nachts lässt Hannibal wieder Feuer brennen und Zelte stehen. Die Römer sollen glauben, dass er wieder auf sie lauert. Aber diesmal ist er wirklich fort. Er zieht dorthin, wo es wärmer ist und das Korn früher reif wird.",
+      "spoken": "Eines Nachts lässt Hannibal wieder Feuer brennen und Zelte stehen. Die Römer sollen glauben, dass er wieder auf sie lauert. Aber diesmal ist er wirklich fort. Er zieht dorthin, wo es wärmer ist und das Korn früher reif wird.",
+      "seconds": 11.9
+    },
+    {
+      "id": "cannae-speicher",
+      "text": "Dort liegt auf einem Hügel eine Stadt in Trümmern. Aber in ihrer Burg haben die Römer das Getreide der ganzen Gegend gesammelt. Hannibal nimmt sie ein. Jetzt isst er römisches Brot. Die Stadt heißt Cannae.",
+      "spoken": "Dort liegt auf einem Hügel eine Stadt in Trümmern. Aber in ihrer Burg haben die Römer das Getreide der ganzen Gegend gesammelt. Hannibal nimmt sie ein. Jetzt isst er römisches Brot. Die Stadt heißt Cannae.",
+      "seconds": 10.123
+    },
+    {
+      "id": "cannae-wann",
+      "text": "Die Konsuln ziehen ihm nach, mit dem ganzen Heer. So erzählt es Livius. Bei Polybius stoßen sie überhaupt erst zum Heer, als Hannibal schon in Cannae sitzt.",
+      "spoken": "Die Konsuln ziehen ihm nach, mit dem ganzen Heer. So erzählt es Livius. Bei Polybius stoßen sie überhaupt erst zum Heer, als Hannibal schon in Cannae sitzt.",
+      "seconds": 8.202
+    },
+    {
+      "id": "ebene-sicht",
+      "text": "Am zweiten Tag haben sie ihn eingeholt. Paullus schaut sich um. Kein Wald, kein Berg, alles flach und kahl. Hannibal hat die besseren Reiter. Nicht hier, sagt Paullus. Varro sagt: Doch. Hier.",
+      "spoken": "Am zweiten Tag haben sie ihn eingeholt. Paullus schaut sich um. Kein Wald, kein Berg, alles flach und kahl. Hannibal hat die besseren Reiter. Nicht hier, sagt Paullus. Varro sagt: Doch. Hier.",
+      "seconds": 11.07
+    },
+    {
+      "id": "ebene-wechsel",
+      "text": "Und wer von beiden hat das Sagen? Beide. Immer abwechselnd. Einen Tag befiehlt Paullus, am nächsten Tag Varro.",
+      "spoken": "Und wer von beiden hat das Sagen? Beide. Immer abwechselnd. Einen Tag befiehlt Paullus, am nächsten Tag Varro.",
+      "seconds": 6.173
+    },
+    {
+      "id": "ebene-erster",
+      "text": "Am nächsten Tag ist Varro dran. Er rückt vor. Mitten auf dem Marsch fallen Hannibals Reiter über sie her, und die Reihen geraten durcheinander. Aber dann halten die Römer stand. Bis es Nacht wird, sind sie sogar im Vorteil.",
+      "spoken": "Am nächsten Tag ist Varro dran. Er rückt vor. Mitten auf dem Marsch fallen Hannibals Reiter über sie her, und die Reihen geraten durcheinander. Aber dann halten die Römer stand. Bis es Nacht wird, sind sie sogar im Vorteil.",
+      "seconds": 11.263
+    },
+    {
+      "id": "ebene-zweiter",
+      "text": "Am Tag darauf befiehlt wieder Paullus. Er will hier nicht kämpfen, aber zurück kann er auch nicht mehr. Also lässt er zwei Lager bauen, ein großes und ein kleines, und zwischen ihnen fließt der Aufidus.",
+      "spoken": "Am Tag darauf befiehlt wieder Paullus. Er will hier nicht kämpfen, aber zurück kann er auch nicht mehr. Also lässt er zwei Lager bauen, ein großes und ein kleines, und zwischen ihnen fließt der Aufidus.",
+      "seconds": 9.356
+    },
+    {
+      "id": "rede-schaut",
+      "text": "Hannibal ruft seine Männer zusammen. Schaut euch um, sagt er. Was hättet ihr euch von den Göttern Besseres wünschen können als dieses Land? Hier, wo unsere Reiter so viel stärker sind?",
+      "spoken": "Hannibal ruft seine Männer zusammen. Schaut euch um, sagt er. Was hättet ihr euch von den Göttern Besseres wünschen können als dieses Land? Hier, wo unsere Reiter so viel stärker sind?",
+      "seconds": 9.748
+    },
+    {
+      "id": "rede-weltherr",
+      "text": "Drei Schlachten habt ihr gewonnen. Bisher ging es um das Land. Jetzt geht es um die Städte. Gewinnt noch diese eine, und ganz Italien gehört euch.",
+      "spoken": "Drei Schlachten habt ihr gewonnen. Bisher ging es um das Land. Jetzt geht es um die Städte. Gewinnt noch diese eine, und ganz Italien gehört euch.",
+      "seconds": 7.181
+    },
+    {
+      "id": "rom-betet",
+      "text": "In Rom wissen sie, dass sich die Heere gegenüberstehen. Jeder redet von irgendeinem Orakel. In jedem Tempel und in jedem Haus gibt es ein Zeichen. Die Menschen beten, sie opfern, sie legen Gelübde ab.",
+      "spoken": "In Rom wissen sie, dass sich die Heere gegenüberstehen. Jeder redet von irgendeinem Orakel. In jedem Tempel und in jedem Haus gibt es ein Zeichen. Die Menschen beten, sie opfern, sie legen Gelübde ab.",
+      "seconds": 10.882
+    },
+    {
+      "id": "letzter-angebot",
+      "text": "Zwei Tage nach seiner Rede führt Hannibal das Heer hinaus an den Fluss und stellt es zur Schlacht auf. Es ist der Tag des Paullus. Und Paullus bleibt im Lager. Bald geht ihnen dort das Essen aus, denkt er. Dann müssen sie fort.",
+      "spoken": "Zwei Tage nach seiner Rede führt Hannibal das Heer hinaus an den Fluss und stellt es zur Schlacht auf. Es ist der Tag des Paullus. Und Paullus bleibt im Lager. Bald geht ihnen dort das Essen aus, denkt er. Dann müssen sie fort.",
+      "seconds": 11.274
+    },
+    {
+      "id": "letzter-wasser",
+      "text": "Hannibal wartet lange. Dann schickt er seine Numidier los. Am Fluss holen die Römer gerade Wasser. Die Reiter jagen sie auseinander und galoppieren weiter, bis fast ans Tor des kleinen Lagers.",
+      "spoken": "Hannibal wartet lange. Dann schickt er seine Numidier los. Am Fluss holen die Römer gerade Wasser. Die Reiter jagen sie auseinander und galoppieren weiter, bis fast ans Tor des kleinen Lagers.",
+      "seconds": 10.05
+    },
+    {
+      "id": "letzter-warten",
+      "text": "Die römischen Soldaten wollen hinaus. Sie sind es leid. Warum also wollen sie die Schlacht? Vielleicht darum: Nichts erträgt der Mensch so schwer wie das Warten, sagt Polybius.",
+      "spoken": "Die römischen Soldaten wollen hinaus. Sie sind es leid. Warum also wollen sie die Schlacht? Vielleicht darum: Nichts erträgt der Mensch so schwer wie das Warten, sagt Polybius.",
+      "seconds": 9.166
+    },
+    {
+      "id": "letzter-morgen",
+      "text": "Und Varro will die Schlacht jetzt erst recht. Aber heute hat noch Paullus das Sagen. Morgen ist Varro dran.",
+      "spoken": "Und Varro will die Schlacht jetzt erst recht. Aber heute hat noch Paullus das Sagen. Morgen ist Varro dran.",
+      "seconds": 5.306
+    }
+  ]
+}
