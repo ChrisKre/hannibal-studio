@@ -10,6 +10,8 @@ import { type Dust, dustAt, type Trodden, trodden } from "./dust.ts";
 import { bannerFoot, COMMANDERS, type LeaderStand, leaderWide } from "../kits/banner/index.ts";
 import { standGroup, standKits } from "../kits/ground.ts";
 import { groupKit, KITS } from "../kits/index.ts";
+import { manning, raisedOn, rampartPlaces } from "../kits/rampart/ground.ts";
+import { courseOf, type RampartNow } from "../kits/rampart/index.ts";
 import type { Camps } from "../kits/kit.ts";
 import { clearOf, type Trod, trailGround } from "../kits/trail/index.ts";
 import { type Dash, wakeOf } from "../kits/wake/index.ts";
@@ -133,6 +135,8 @@ export interface Plan {
   armies: { person: string; per: number; why?: string }[];
   /** Camps with their trodden ground, flames, smoke and glow. */
   camps: Camps;
+  /** The ramparts troops stand on, and metres of one unit of their pieces (src/kits/rampart/). */
+  raised?: { list: RampartNow[]; u: number };
   flat: Flat;
   /** Where units stand: woods keep clear of them on the campaign map. */
   units: Pair[];
@@ -153,6 +157,7 @@ const DRAWS = new Set(["boat", "raft", "ship", "elephant", "horse", "counter.foo
 /** Why a scene cannot be drawn in blocks yet, or null when it can. Said on the page and in the terminal. */
 export function notInBlocks(file: SceneFile, cell: number): string | null {
   if (cell > MAP_CELL && file.troops?.some((k) => k.look === "mass")) return "on a campaign map troops are blocks or men, never a mass (#551, #417)";
+  if (cell > MAP_CELL && file.ramparts?.length) return "a rampart stands on close ground only: on a campaign map nobody would see it (#526)";
   if (cell <= MAP_CELL && file.groups.some((g) => g.leader)) return "a \"leader\" stands on the campaign map only; close up a person is a counter.hero (#417)";
   const missing = [...new Set(file.groups.map((g) => g.element).filter((e): e is string => !!e && !DRAWS.has(e) && !groupKit(e)))];
   if (missing.length) return `blocks draw no ${missing.join(", ")} yet (#435)`;
@@ -402,6 +407,9 @@ export function clearings(scene: Scene): Pair[] {
     const k = `${Math.round(p[0] / 60)},${Math.round(p[1] / 60)}`;
     if (!seen.has(k)) seen.add(k), out.push(p);
   };
+  // As wide as a rampart is in the widest picture of the scene.
+  const far = Math.max(...scene.file.camera.map((k) => k.width_km)) / 1.28;
+  for (const r of scene.file.ramparts ?? []) for (const p of rampartPlaces({ course: courseOf(r.points.map((q) => place(scene.route, q, scene.named))) }, CLOSE.unit * far * sizeAt(far) * (r.size ?? 1))) add(p);
   const wide = new Map(scene.file.groups.map((g) => [g.id, groupKit(g.element)?.clear]));
   const open = new Map(scene.file.groups.map((g) => [g.id, groupKit(g.element)?.open]));
   for (const [key, L] of tracks(scene))
@@ -488,12 +496,14 @@ function wayOf(scene: Scene, group: Group, n: Mark, wide: number, on: Footing): 
 }
 
 /** One second of the scene. `view` is the scene's camera unless the editor's free view replaces it. */
-export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Moment = momentOf(scene, t)): Plan {
+export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: Moment = momentOf(scene, t)): Plan {
   const all = tracks(scene);
   const v = view ?? m.view;
   const mpu = v.mpu;
   // How many metres one of a piece's own units is, here.
   const u0 = mpu * sizeAt(mpu);
+  const ramparts = m.effects.ramparts as RampartNow[];
+  const on = raisedOn(bare, ramparts, CLOSE.unit * u0);
   const blocks: Block[] = [];
   const men: (Man & { stand: () => void })[] = [];
   const props: Prop[] = [];
@@ -560,6 +570,8 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
       [ox, oy] = [dx * push - dy * slide, dy * push + dx * slide];
     }
     const mid = on.height(n.x, n.y);
+    // Come up to a rampart, it draws out along it: each file becomes two or three, so that nobody passes another.
+    const wall = on.map ? null : manning(bare, ramparts, CLOSE.unit * u0, n.x, n.y);
     const order = columnOrder(p.ranks, p.files, files);
     for (let r = 0; r < p.ranks; r++) {
       // Ranks follow the front rank a moment later, so a unit flows instead of sliding like a stamp.
@@ -589,6 +601,13 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
           y += (cy - y) * column;
           hd = h + Math.atan2(Math.sin(c.h - h), Math.cos(c.h - h)) * column;
         }
+        if (wall) {
+          const slot = f * p.ranks + r;
+          const c = wall.place(Math.floor(slot / 2), slot % 2, Math.ceil((p.ranks * p.files) / 2), Math.min(p.gap[1]!, 1.14 * p.block[1]!) * k0);
+          x += (c.x - x) * wall.spread;
+          y += (c.y - y) * wall.spread;
+          hd = turned(hd, c.h, wall.spread);
+        }
         const w = t * 7.5 + H(k, id) * 6;
         const hop = Math.max(0, Math.sin(w)) * 4.2 * wild * k0;
         const tall = name === "block.gauls" ? size[2]! * gaulish(k) : size[2]!;
@@ -598,17 +617,17 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
         block({ x, y, z: 0, h: hd, pitch: 0.09 * Math.cos(w) * wild }, [size[0]!, size[1]!, tall], n.side, p.mark as MarkSign, part);
         if (!on.map) acts(n.element === "counter.horse" ? "rider" : "man", k, id, { rank: r, go: Math.min(1, speed / size[0]! / 0.35), war: n.engage ?? 0 });
         const b = blocks[blocks.length - 1]!;
-        if (!on.map && !p.each) b.front = r === 0 ? 1 : column;
+        if (!on.map && !p.each) b.front = r === 0 ? 1 : Math.max(column, wall?.spread ?? 0);
         // Its height follows once every block has found its place.
         const stand = () => {
-          if (!on.map) b.y = inRow(on, b.x, b.y, size[0]!);
+          if (!on.map) b.y += (inRow(on, b.x, b.y, size[0]!) - b.y) * (1 - (wall?.spread ?? 0));
           const own = on.height(b.x, b.y);
           b.z = (on.map ? own + ((mid - own) * 2 * (1 - column)) / 3 : own) + tall / 2 + hop;
           if (on.map) return;
           const { up, foot } = level(on, b.x, b.y, size[0]!);
           [b.up, b.H, b.z] = [up, tall + foot, b.z - foot / 2];
         };
-        men.push({ b, forming: Math.max(4 * column * (1 - column), Math.min(1, 2 * crack)), stand });
+        men.push({ b, forming: Math.max(4 * column * (1 - column), wall ? 4 * wall.spread * (1 - wall.spread) : 0, Math.min(1, 2 * crack)), stand });
       }
     }
   };
@@ -767,7 +786,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
   // The wake lies under the ships that follow in it; it is ink over the picture, so it is left out there.
   const ships = props.filter((q) => q.kind === "ship");
   flat.dashes = flat.dashes.filter(({ p }) => ships.every((q) => p.every(([x, y]) => Math.hypot(x - q.x, y - q.y) > 0.5 * q.s)));
-  standKits(camps, m.effects, { H, t, mpu, height: on.height });
+  standKits(camps, m.effects, { H, t, mpu, size: sizeAt(mpu), unit: CLOSE.unit, height: on.height, shore: on.shore });
   makeRoom(men);
   for (const q of men) q.stand();
   const counted = on.map ? men.map((q) => q.b) : [];
@@ -802,5 +821,5 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
     }
     walking.push(...list.men.filter((_, n) => n % 3 === 0).map((w): Pair => [w.x, w.y]));
   }
-  return { t, view: v, troops: m.troops, dust: alive ? dustAt(scene, on, t) : [], trodden: alive ? trodden(scene, on, t) : trods.length ? trailGround(trods, [v.x, v.y], 1280 * mpu) : null, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, portraits, leaders, armies, camps, flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named)), ...counted.map((q): Pair => [q.x, q.y]), ...walking, ...clearOf(trods)] };
+  return { t, view: v, troops: m.troops, dust: alive ? dustAt(scene, bare, t) : [], trodden: alive ? trodden(scene, bare, t) : trods.length ? trailGround(trods, [v.x, v.y], 1280 * mpu) : null, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, portraits, leaders, armies, camps, ...(ramparts.length ? { raised: { list: ramparts, u: CLOSE.unit * u0 } } : {}), flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named)), ...counted.map((q): Pair => [q.x, q.y]), ...walking, ...clearOf(trods)] };
 }

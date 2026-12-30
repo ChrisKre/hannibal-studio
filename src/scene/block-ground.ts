@@ -264,6 +264,8 @@ export interface Footing {
   shore(x: number, y: number): number;
   /** The ground is a campaign map. */
   map?: boolean;
+  /** What stands on it raises this ground (src/kits/rampart/); here the land as it lies. */
+  bare?: Footing;
   /** The land lies above HIGH metres. */
   high?(x: number, y: number): boolean;
 }

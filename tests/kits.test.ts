@@ -26,6 +26,7 @@ const ENTRY: Record<string, object> = {
   fog: { side: "rome", points: [[0, 0], [0, 90], [90, 90], [90, 0]], from: "1", to: "9", opens: [0, 0], assume: "test" },
   flashes: { at: "1", on: [10, 20] },
   arrows: { at: "1", from: [0, 0], to: [10, 20], grow: 2 },
+  ramparts: { side: "rome", points: [[0, 0], [0, 900]], from: "1", to: "9", assume: "test" },
   smoke: { at: "1", on: [10, 20], seconds: 2 },
   volleys: { at: "1", shooters: "a", target: "foe", assume: "test" },
   highlights: { from: "1", to: "5", points: [[0, 0], [10, 20]], why: "test" },

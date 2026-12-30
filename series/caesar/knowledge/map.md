@@ -33,7 +33,7 @@ The two wide stages are campaign maps to the drawing (cells above 100 m). The ch
 ## What is not on them
 
 - **The lands of the peoples** (Helvetii, Sequani, Aedui and others), and the other Roman land: northern Italy, Italy and Spain stay without colour, though they were Roman too.
-- **Caesar's wall on the Rhône**, the bridge at Geneva and brooks. No ground of its own has the surrender (view 14, place unknown): the flat west of `lost-hill`, its shot `surrender`, can serve as an example.
+- **Caesar's wall on the Rhône** is no part of the map: a scene draws it as a [rampart](../../../docs/features/encounters/formats.md#a-rampart-in-a-scene). Also missing: the bridge at Geneva and brooks. No ground of its own has the surrender (view 14, place unknown): the flat west of `lost-hill`, its shot `surrender`, can serve as an example.
 - **Views under 150 km** on `gaul-east` are a little soft, and the ground of the closest pictures (4 km) is smooth: gullies need finer heights ([#410](https://github.com/ChrisKre/hannibal-studio/issues/410)).
 
 ## To build them again

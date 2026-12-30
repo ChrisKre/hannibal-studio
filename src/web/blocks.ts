@@ -12,6 +12,7 @@ import { between, type BlockGround, CLOSE, type Footing, footing, held, isOpen, 
 import { type Block, H, type Plan, type Portrait, type Prop } from "../scene/blocks.ts";
 import { Banners } from "../kits/banner/draw.ts";
 import type { Camps, Part, Puff, Soil } from "../kits/kit.ts";
+import { raisedOn } from "../kits/rampart/ground.ts";
 import { CITY_IDS, COLOURS, REALMS } from "../scene/settings.ts";
 import { type CityStand, MAP, type Realms } from "../scene/block-map.ts";
 import { CityModels, HOLES, holeUniforms } from "../kits/cities/draw.ts";
@@ -502,7 +503,7 @@ export class BlockRenderer {
     }
     let rest = p.blocks;
     for (const [look, f] of this.figures) {
-      if (look === p.troops) rest = f.draw(p.blocks, this.on, p.t);
+      if (look === p.troops) rest = f.draw(p.blocks, p.raised ? raisedOn(this.on, p.raised.list, p.raised.u) : this.on, p.t);
       else f.clear();
     }
     return rest;

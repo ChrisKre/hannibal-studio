@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| **State** | Marching, columns, fights of foot and horse, falling and fleeing are built and used for the Rhône crossing. Ramparts and walls that troops can stand on are decided, **not built**. A whole encounter can be given as one short order |
+| **State** | Marching, columns, fights of foot and horse, falling and fleeing are built and used for the Rhône crossing. Ramparts that troops walk up to and man are built; storming one is not tried, and walls of stone are decided, **not built**. A whole encounter can be given as one short order |
 | **Still open** | [proposal.md](proposal.md): the kinds of encounter that come later |
 | **Decided in** | [decisions](../../decisions.md#battles) |
 
@@ -36,6 +36,10 @@ A skirmish of 15 to 20 seconds has only closing in, a short holding and breaking
 
 **Units go together.** Side by side they turn as one line, or go one behind the other, keep their front, or each for itself. From the march they go into the fight without a halt ([how](formats.md#going-together)).
 
+**A rampart is manned.** A unit that walks up to one draws out along it in two ranks, stands higher and looks outwards. The bank can grow along its line, and stretches of it can fade to a thin line where the sources doubt it ([how](formats.md#a-rampart-in-a-scene)).
+
+![Caesar's rampart at the Rhône grows, then keeps only parts of it: a test](evidence/rampart-rhone.jpg)
+
 **Drawn as real men,** each one goes his own way within the fight: he steps back facing the foe, falls after his neighbour, and runs when he sees the others run ([how](formats.md#single-men)).
 
 ## Rules
@@ -52,7 +56,7 @@ A skirmish of 15 to 20 seconds has only closing in, a short holding and breaking
 
 | What | Issue | First needed by |
 |---|---|---|
-| **Ramparts and walls as raised ground.** Two pieces, a rampart and a wall, serve for camps, palisades, siege rings and city walls. Troops climb, stand, fight and fall there as on a hill ([how](formats.md#positions)) | [#526](https://github.com/ChrisKre/hannibal-studio/issues/526) | Geronium (8), or Saguntum (2) if it is made first |
+| **Walls of stone as raised ground,** the same piece as the rampart, higher and narrower, with towers and a breach; **a rampart that is stormed** ([how](formats.md#positions)) | [#526](https://github.com/ChrisKre/hannibal-studio/issues/526) | Geronium (8), or Saguntum (2) if it is made first |
 | A wall that falls, ladder, ram, siege tower, throwers | [#144](https://github.com/ChrisKre/hannibal-studio/issues/144), [#472](https://github.com/ChrisKre/hannibal-studio/issues/472) | Saguntum (2) |
 | More shapes than the closed line and the column: staggered, wedge, crescent, ring | [#303](https://github.com/ChrisKre/hannibal-studio/issues/303), [#304](https://github.com/ChrisKre/hannibal-studio/issues/304) | Trebia (6), Cannae (10) |
 | A fresh unit closes up behind a worn one; two lines change places | [#304](https://github.com/ChrisKre/hannibal-studio/issues/304), [#513](https://github.com/ChrisKre/hannibal-studio/issues/513) | Trebia, Cannae, Zama |
@@ -68,6 +72,7 @@ A skirmish of 15 to 20 seconds has only closing in, a short holding and breaking
 |---|---|---|
 | Every block's way in a fight | `src/scene/battle.ts` | [Battles in a scene file](../scenes/formats.md#battles-block-by-block) |
 | How units go along a way, together or one by one | `src/scene/lead.ts` | [Going together](formats.md#going-together) |
+| Ramparts: their line, their height, who mans them, their pieces | `src/kits/rampart/` | [In a scene](formats.md#a-rampart-in-a-scene) |
 | How the men of a block move one by one | `src/scene/men.ts` | [Single men](formats.md#single-men) |
 | From a short order to the steps | `src/scene/encounter.ts` | [Who meets whom](formats.md#who-meets-whom) |
 | Every speed, horse with its own | `data/battle-tempo.json` | [Tempo](formats.md#tempo) |
