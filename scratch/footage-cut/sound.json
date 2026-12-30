@@ -1,0 +1,13 @@
+[
+{"file": "river-current.ogg", "at": 0, "end": 15.6, "db": -8, "in": 0.6, "fade": 1.5},
+{"file": "wind-open.ogg", "from": 12, "loop": true, "at": 0, "end": 33.0, "db": -8, "in": 1, "fade": 0.3},
+{"file": "music-dark-times.mp3", "at": 0.5, "end": 33.0, "db": -10, "in": 2, "fade": 0.4},
+{"file": "impact-low.ogg", "at": 33.55, "end": 36.7, "db": -2, "free": true},
+{"file": "wind-open.ogg", "from": 10, "loop": true, "at": 34.5, "end": 62, "db": -4, "in": 2, "fade": 4},
+{"file": "music-interloper.mp3", "at": 35.5, "end": 51.2, "db": -10, "in": 2, "fade": 2.5},
+{"file": "impact-low.ogg", "at": 48.2, "end": 51.3, "db": -6, "free": true},
+{"file": "music-hero-down.mp3", "at": 51, "end": 82.6, "db": -11, "in": 2.5, "fade": 0.8},
+{"file": "raw:nov89.webm", "from": 60, "out": 82.3, "out_end": 90.4, "db": -4, "in": 1, "fade": 0.7, "free": true, "only": "footage"},
+{"file": "wind-open.ogg", "from": 12, "at": 83.8, "end": 94.5, "db": -3, "in": 0.6, "fade": 1.5},
+{"file": "music-hero-down.mp3", "from": 40, "at": 93.6, "end": 122.4, "db": -11, "in": 1.5, "fade": 3}
+]
