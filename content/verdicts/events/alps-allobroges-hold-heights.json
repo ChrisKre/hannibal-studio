@@ -1,8 +1,8 @@
 {
   "event": "alps-allobroges-hold-heights",
-  "hash": "3530ac91c2840babeaa58e0085c8a6e36906675b04818f223cf2094870e791ef",
+  "hash": "6837bb51663841b8cd7bd6d9ad2cfd762b594f16bb4627a5fbd4d6a49435f882",
   "verdict": "supported",
-  "reason": "Polybius 3.50 [3], [5] and [9] put the Allobroges in advantageous posts on the road of ascent; that these lay on high ground over the path is said by Goldsworthy p163. No time is claimed.",
+  "reason": "Polybius 3.50 [3] says the Allobrogian chieftains 'occupied advantageous positions on the road by which the Carthaginians would be obliged to ascend', and [7] and [9] speak of their post and posts. That these were heights is said by Livy 21.32 [8] ('imminentes tumulos insidentes montani') and by Goldsworthy p163, who puts the gathered force on high ground over the path; the event claims no time.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

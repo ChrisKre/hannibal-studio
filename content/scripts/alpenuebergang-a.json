@@ -1,0 +1,370 @@
+{
+  "title": "Über Rhône und Alpen: die Alpen, erste Fassung nach den zehn Regeln",
+  "language": "de",
+  "beats": [
+    {
+      "id": "insel-brueder",
+      "text": "Nach vier Tagesmärschen erreicht Hannibal ein fruchtbares, dicht besiedeltes Land zwischen zwei Flüssen, das die Insel genannt wird. Dort stehen sich zwei Brüder mit ihren Heeren gegenüber, weil jeder von ihnen herrschen will. Der ältere bittet Hannibal um Hilfe, und Hannibal sieht, wie viel ihm dieser Streit gerade jetzt nützen kann.",
+      "see": "A green triangle between two rivers; two small armies face each other, Hannibal's long column arrives between them",
+      "facts": [
+        "island-four-days",
+        "polybius-elder-brother"
+      ]
+    },
+    {
+      "id": "insel-lohn",
+      "text": "Er hilft dem älteren, den jüngeren zu vertreiben, und der Sieger zeigt sich dankbar. Das Heer bekommt reichlich Vorräte und neue Waffen für die alten, und die meisten Männer erhalten Kleidung und Stiefel, die ihnen in den Bergen noch sehr helfen werden. Vor ihnen liegt jetzt das Land der Allobroger, eines gallischen Volkes, und die Karthager fürchten diesen Weg. Deshalb begleitet der Sieger sie mit seinem eigenen Heer und deckt ihnen den Rücken.",
+      "see": "Carts with grain and boots roll to the camp; the elder brother's army falls in behind the column",
+      "facts": [
+        "polybius-elder-brother"
+      ]
+    },
+    {
+      "id": "weg-fuehrer",
+      "text": "Manche Schriftsteller der Antike behaupten, ein Gott oder ein Held habe Hannibal den Weg über die Alpen gezeigt. Polybios nennt das falsch, und er ist selbst durch die Alpen gereist und hat Männer befragt, die in jener Zeit dabei waren. Hannibal hat Führer aus der Gegend, und keltische Heere sind schon vor ihm über diese Berge gezogen. Der Weg ist also möglich, aber jede Verzögerung bedeutet schlechteres Wetter auf den Pässen.",
+      "see": "On the map the line of the column stops before the wall of the mountains; faint older tracks of Celtic armies cross it",
+      "facts": [
+        "polybius-no-divine-guide",
+        "polybius-went-over-the-pass",
+        "celts-crossed-the-alps-before",
+        "goldsworthy-why-not-fight-at-the-rhone"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "weg-fluss",
+      "text": "Zehn Tage lang marschiert das Heer am Fluss entlang. Solange es durch flaches Land geht, lassen die Häuptlinge der Allobroger es in Ruhe, weil sie seine Reiterei fürchten und auch die Krieger, die es begleiten.",
+      "see": "The column on the flat, riders on its flank, the escort behind; on the hills small groups that keep away",
+      "facts": [
+        "river-not-named",
+        "allobroges-wait-for-the-escort"
+      ]
+    },
+    {
+      "id": "weg-berge",
+      "text": "Dann beginnt der Aufstieg, und die Begleiter kehren um. Livius erzählt, wie der Anblick der Berge den Männern neue Angst macht: Gipfel, deren Schnee fast in den Himmel übergeht, elende Hütten auf den Felsen und Menschen mit wilden Haaren. Und jetzt sind die Krieger fort, vor denen sich die Häuptlinge der Allobroger gefürchtet haben.",
+      "see": "The escort turns back; the column stands small before the wall of the mountains",
+      "facts": [
+        "allobroges-wait-for-the-escort",
+        "livy-mountains-up-close"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "erste-plan",
+      "text": "Die Häuptlinge sammeln ihre Männer und besetzen die Stellen, an denen Hannibal vorbeimuss. Bleibt ihr Plan geheim, so ist sein ganzes Heer verloren. Doch Hannibal erfährt davon, lässt haltmachen und schickt gallische Führer voraus, die herausfinden sollen, was der Feind vorhat.",
+      "see": "Red posts light up along the narrow road; the column stops, two scouts go ahead",
+      "facts": [
+        "allobroges-hold-the-road",
+        "allobroges-wait-for-the-escort",
+        "posts-empty-at-night"
+      ]
+    },
+    {
+      "id": "erste-luecke",
+      "text": "Die Führer finden die Lücke. Nur bei Tag bewachen die Allobroger den Weg, und nachts ziehen sie ab, nach Polybios in eine Stadt in der Nähe. Also rückt Hannibal bei Tag ganz offen vor, als wollte er den Durchgang erzwingen, und schlägt sein Lager nicht weit vom Feind auf.",
+      "see": "Day: posts lit. Night: posts dark, a small town lit. The army moves up in the open and camps",
+      "facts": [
+        "posts-empty-at-night",
+        "heights-taken-at-night"
+      ]
+    },
+    {
+      "id": "erste-nacht",
+      "text": "In der Nacht brennen in seinem Lager die Feuer, und der größte Teil des Heeres bleibt dort. Hannibal selbst steigt mit seinen besten Männern, die nur leichte Waffen tragen, durch die Engstelle und besetzt die leeren Posten der Allobroger.",
+      "see": "Camp fires below; a thin line of men climbs in the dark to the empty posts",
+      "facts": [
+        "heights-taken-at-night",
+        "posts-empty-at-night"
+      ]
+    },
+    {
+      "id": "erste-morgen",
+      "text": "Am Morgen sehen die Allobroger, was geschehen ist, und zuerst geben sie ihren Angriff auf. Doch unten auf dem Pfad schiebt sich der lange Zug aus Lasttieren und Reitern nur langsam und mühsam voran, und dieser Anblick verlockt sie, ihn doch noch zu überfallen.",
+      "see": "Dawn; black posts on the heights; below the slow, endless line of animals",
+      "facts": [
+        "column-attacked"
+      ]
+    },
+    {
+      "id": "erste-pfad",
+      "text": "Sie greifen an. Der Pfad ist schmal, und daneben geht es steil hinab. Verwundete Pferde geraten in Panik, rennen in die Lasttiere hinein oder stoßen alles beiseite, was ihnen im Weg steht, und viele Tiere stürzen mitsamt ihrer Last in die Tiefe. Der größere Schaden kommt hier nicht vom Feind, sondern vom Gelände.",
+      "see": "The line of animals breaks; loads fall over the edge",
+      "facts": [
+        "animals-over-the-edge",
+        "ground-killed-more",
+        "column-attacked"
+      ]
+    },
+    {
+      "id": "erste-zoegern",
+      "text": "Hannibal steht oben und muss sich entscheiden. Livius erzählt, dass er seine Männer zuerst zurückhält, weil ein Angriff das Durcheinander auf dem Pfad noch vergrößern würde. Aber wenn das Heer seinen Tross verliert, sind auch die Männer verloren, die diesen Kampf überleben.",
+      "see": "Hannibal's block still on the height; below the column is about to break in two",
+      "facts": [
+        "livy-hannibal-holds-back-first",
+        "hannibal-cannot-lose-the-pack-train"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "erste-sturm",
+      "text": "Er stürmt hinunter.",
+      "see": "The black block rushes down the slope",
+      "facts": [
+        "hannibal-charges-down"
+      ]
+    },
+    {
+      "id": "erste-sieg",
+      "text": "Weil er von oben kommt, erleiden die Allobroger schwere Verluste. Aber er selbst verliert ebenso viele Männer, denn der Kampf macht das Gedränge auf dem Pfad noch schlimmer. Die meisten Angreifer fallen, die übrigen fliehen, und erst dann kommt der Rest des Zuges langsam und mit großer Mühe über die gefährliche Stelle.",
+      "see": "The red blocks shrink and scatter; the line of animals moves again",
+      "facts": [
+        "hannibal-charges-down",
+        "allobroges-routed"
+      ]
+    },
+    {
+      "id": "erste-stadt",
+      "text": "Hannibal sammelt so viele Männer, wie er kann, und erobert die Stadt, aus der die Angreifer gekommen sind. Sie ist fast leer. Er findet dort Männer und Tiere wieder, die ihm der Feind abgenommen hatte, dazu Korn und Vieh für zwei oder drei Tage. Und er erreicht noch mehr: Die Völker am weiteren Weg haben jetzt Angst, sich mit ihm anzulegen.",
+      "see": "The little town on the heights goes black; the posts along the road ahead go dark",
+      "facts": [
+        "town-taken",
+        "captured-town-frightens-the-next-peoples"
+      ]
+    },
+    {
+      "id": "zweite-zweige",
+      "text": "Nach einem Ruhetag zieht das Heer weiter, und einige Tage lang geschieht nichts. Dann kommen Hannibal Menschen entgegen, die Zweige und Kränze tragen, das Zeichen der Freundschaft. Sie sagen, dass sie vom Schicksal der Stadt wissen und weder Unrecht tun noch Unrecht leiden wollen. Zum Beweis versprechen sie Geiseln.",
+      "see": "A small group with green branches comes down the road to the head of the column",
+      "facts": [
+        "rest-day-at-the-town",
+        "envoys-with-branches",
+        "envoys-know-of-the-captured-town"
+      ]
+    },
+    {
+      "id": "zweite-abwaegen",
+      "text": "Hannibal zögert lange, denn er glaubt ihnen nicht. Weist er sie ab, so hat er sicher neue Feinde, und nimmt er an, so überlegen sie sich einen Angriff vielleicht zweimal. Also tut er, als nähme er ihre Freundschaft an. Aber dann bringen sie die Geiseln wirklich, dazu Vieh im Überfluss, und schließlich vertraut er ihnen so weit, dass sie ihn durch das nächste schwere Gelände führen dürfen.",
+      "see": "Cattle and hostages pass into the camp; the men with the branches take their place at the head of the column",
+      "facts": [
+        "hannibal-weighs-the-envoys-offer",
+        "hostages-and-guides"
+      ]
+    },
+    {
+      "id": "zweite-ordnung",
+      "text": "Ganz verlässt er sich trotzdem nicht auf sie. Er ordnet den Zug so, dass er einem Angriff standhalten kann: Die Reiter gehen vorn, und dahinter kommt die Masse des Fußvolks.",
+      "see": "The column re-forms: animals and riders in front, the heavy blocks last",
+      "facts": [
+        "baggage-in-front",
+        "livy-column-order",
+        "column-order-saves-the-army"
+      ]
+    },
+    {
+      "id": "zweite-schlucht",
+      "text": "Zwei Tage später zieht das Heer durch eine steile, schwer begehbare Schlucht. Da rollen von den Hängen Felsen herab, und Krieger fallen dem Zug in den Rücken. Es sind dieselben Menschen, die mit den Zweigen gekommen waren.",
+      "see": "The gorge from above; rocks roll; red blocks strike the tail of the column",
+      "facts": [
+        "gorge-ambush",
+        "rocks-rolled",
+        "baggage-in-front"
+      ]
+    },
+    {
+      "id": "zweite-kampf",
+      "text": "Doch dort hinten steht die schwere Infanterie, und sie fängt den Stoß auf. Hätte Hannibal den Zug nicht so geordnet, wäre in dieser Schlucht sein ganzes Heer untergegangen. Trotzdem sterben sehr viele Männer, Pferde und Lasttiere, weil die Angreifer oben an den Hängen mitziehen, Felsen hinabrollen und mit Steinen werfen.",
+      "see": "The heavy blocks hold; along the slopes the red line keeps pace with the column",
+      "facts": [
+        "baggage-in-front",
+        "column-order-saves-the-army",
+        "losses-in-the-gorge",
+        "rocks-rolled"
+      ]
+    },
+    {
+      "id": "zweite-nacht",
+      "text": "Am Abend ist das Heer in zwei Teile gerissen. Hannibal verbringt die Nacht mit der Hälfte seiner Männer an einem weißen Felsen, der ihnen Schutz gibt, getrennt von den Pferden und vom Tross. Von dort deckt er die anderen, die sich die ganze Nacht hindurch mühsam aus der Schlucht herausarbeiten.",
+      "see": "Night; a pale rock with half the army round it; in the gorge the line creeps on",
+      "facts": [
+        "night-at-the-white-rock"
+      ]
+    },
+    {
+      "id": "zweite-morgen",
+      "text": "Am nächsten Tag sind die Angreifer fort. Ein Historiker vermutet, dass sie vor allem auf Beute aus waren und dass ihnen der Preis dafür zu hoch wurde.",
+      "see": "Morning; empty slopes",
+      "facts": [
+        "summit-reached",
+        "lazenby-gauls-wanted-plunder"
+      ]
+    },
+    {
+      "id": "zweite-elefanten",
+      "text": "Hannibal vereinigt sein Heer wieder und führt es weiter hinauf. Kleine Trupps überfallen noch immer die Spitze oder das Ende des Zuges und rauben einzelne Lasttiere. Nur an die Elefanten wagt sich niemand heran, weil der fremde Anblick dieser Tiere den Feinden Angst macht.",
+      "see": "The column whole again; small red dots pick at both ends and stay clear of the elephants",
+      "facts": [
+        "summit-reached",
+        "elephants-kept-them-off"
+      ]
+    },
+    {
+      "id": "gipfel-lager",
+      "text": "Am neunten Tag des Aufstiegs erreicht Hannibal die Passhöhe. Zwei Tage lässt er dort lagern, damit die Überlebenden sich ausruhen und die Nachzügler aufholen können. Auch viele Pferde, die in Panik davongelaufen waren, finden ins Lager zurück, weil sie der Spur des Heeres gefolgt sind.",
+      "see": "The camp on the bare saddle; single horses come up along the track",
+      "facts": [
+        "nine-days-up",
+        "strays-return",
+        "summit-reached"
+      ]
+    },
+    {
+      "id": "gipfel-schnee",
+      "text": "Es ist wohl Anfang November, und auf den Höhen sammelt sich schon der Schnee. Die Männer sind mutlos, weil sie so viel gelitten haben und noch mehr Leid erwarten.",
+      "see": "Snow line creeps down round the camp",
+      "facts": [
+        "lazenby-summit-early-november",
+        "snow-lying-on-summit",
+        "men-in-low-spirits"
+      ]
+    },
+    {
+      "id": "gipfel-blick",
+      "text": "Deshalb ruft Hannibal sie zusammen und zeigt ihnen Italien. Dort unten liegt die Ebene des Po, und die Gallier, die darin leben, sind ihre Freunde. Er zeigt ihnen sogar, in welcher Richtung Rom liegt.",
+      "see": "The map opens to the east: the plain of the Po, and far off a small red city",
+      "facts": [
+        "view-of-italy",
+        "men-in-low-spirits"
+      ]
+    },
+    {
+      "id": "gipfel-pass",
+      "text": "Polybios erzählt das von der Passhöhe, Livius erst von einem Felsvorsprung auf dem weiteren Marsch. Um den Pass selbst wird bis heute gestritten, und ein Historiker meint sogar, dass man von keinem Pass, den ein Heer benutzen kann, die Ebene des Po sieht.",
+      "see": "Three passes light up on the map with their names, Col de Clapier, Col de la Traversette, Montgenèvre; none stays lit",
+      "facts": [
+        "view-of-italy",
+        "livy-view-on-the-march",
+        "goldsworthy-view-uncertain",
+        "lazenby-col-de-clapier",
+        "torr-traversette",
+        "hoyos-montgenevre-or-larche",
+        "hoyos-no-pass-shows-the-plain",
+        "livy-pass-disagreement",
+        "hoyos-pass-will-stay-debated"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "gipfel-scipio",
+      "text": "Etwa zur selben Zeit landet Scipio mit wenigen Männern in Italien. Er übernimmt die Legionen, die gegen die Kelten im Norden kämpfen, und schlägt in der Ebene des Po sein Lager auf, weil er Hannibal unbedingt zur Schlacht stellen will.",
+      "see": "West coast of Italy: one ship; a red line runs north to the Po and becomes a camp",
+      "facts": [
+        "scipio-waits-on-the-po"
+      ]
+    },
+    {
+      "id": "abstieg-schnee",
+      "text": "Hannibal bricht auf, und der Abstieg beginnt. Feinde trifft er kaum noch, und trotzdem verliert er hier fast so viele Männer wie auf dem Weg hinauf. Der Pfad ist schmal und steil, der Schnee verdeckt den Boden, und wer danebentritt oder stolpert, stürzt in den Abgrund.",
+      "see": "The column on a thin white path; single squares fall away",
+      "facts": [
+        "descent-nearly-as-costly"
+      ]
+    },
+    {
+      "id": "abstieg-ende",
+      "text": "Dann bleibt der Zug stehen. Der Weg ist weg.",
+      "see": "The line stops at a gap in the slope",
+      "facts": [
+        "landslip-blocks-the-path",
+        "livy-landslip-thousand-feet"
+      ]
+    },
+    {
+      "id": "abstieg-umweg",
+      "text": "Erdrutsche haben den Hang auf fast dreihundert Metern weggerissen, und für Elefanten und Lasttiere gibt es kein Durchkommen. Hannibal versucht, die Stelle zu umgehen. Doch unter dem frischen Schnee liegt alter, der hart gefroren ist, und darauf rutschen die Männer den steilen Hang hinab. Die Tiere brechen durch die harte Schicht und stecken mit ihren Lasten darin fest wie eingefroren.",
+      "see": "The detour over the white slope; men slide, animals stick",
+      "facts": [
+        "landslip-blocks-the-path",
+        "hoyos-no-rock-to-split",
+        "new-snow-on-old"
+      ]
+    },
+    {
+      "id": "abstieg-bau",
+      "text": "Also gibt er den Umweg auf. Auf dem Grat lässt er den Schnee wegräumen und ein Lager aufschlagen, und dann bauen seine Soldaten den Weg am Abhang wieder auf. Nach einem Tag ist er breit genug für Pferde und Lasttiere, und Hannibal schickt sie weiter unten auf die Weide, wo kein Schnee mehr liegt.",
+      "see": "Men work along the cliff; a thin line closes the gap; horses cross to green ground",
+      "facts": [
+        "path-rebuilt",
+        "landslip-blocks-the-path"
+      ]
+    },
+    {
+      "id": "abstieg-essig",
+      "text": "Livius erzählt, dass die Männer dabei einen Felsen mit einem großen Feuer erhitzten und Essig darübergossen, bis er mürbe wurde. Polybios erwähnt davon nichts, und Historiker streiten noch heute, ob man die Geschichte glauben soll.",
+      "see": "A fire at the rock, drawn as a tale, paler than the rest",
+      "facts": [
+        "livy-fire-and-vinegar",
+        "goldsworthy-vinegar-maybe-invented",
+        "hoyos-no-rock-to-split",
+        "lazenby-vinegar-doubted-without-need"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "abstieg-elefanten",
+      "text": "Für die Elefanten ist der neue Weg noch zu schmal. Deshalb arbeiten die Numidier in Schichten weiter, während die Tiere hungern, denn so weit oben wächst nichts, was sie fressen könnten. Nach drei Tagen sind auch die Elefanten hinüber, in elendem Zustand.",
+      "see": "The path grows wider; the elephants wait, then cross one by one",
+      "facts": [
+        "path-rebuilt"
+      ]
+    },
+    {
+      "id": "ebene-tage",
+      "text": "Noch einmal drei Tage, dann erreicht Hannibal die Ebene. Seit dem Aufbruch in Spanien sind fünf Monate vergangen. Für die Alpen nennt Polybios fünfzehn Tage, doch manche Historiker rechnen eher mit drei bis vier Wochen.",
+      "see": "The column comes out on the green plain; a day counter runs to 15 and on",
+      "facts": [
+        "third-day-to-the-plain",
+        "fifteen-days-over-the-alps",
+        "days-add-up-past-fifteen",
+        "goldsworthy-fifteen-days-unclear",
+        "lazenby-fifteen-days-from-the-gorge"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "ebene-elefanten",
+      "text": "Wie viele Elefanten angekommen sind, sagt Polybios nicht. Ein Historiker glaubt, dass es alle siebenunddreißig waren.",
+      "see": "Thirty-seven elephants come down, one after another",
+      "facts": [
+        "elephants-in-italy-not-counted",
+        "hoyos-all-elephants-came-through"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "ebene-zahl",
+      "text": "An der Rhône hatte er achtunddreißigtausend Mann zu Fuß und mehr als achttausend Reiter. Jetzt sind es zwanzigtausend und höchstens sechstausend, und diese Zahl hat er später selbst in eine Inschrift setzen lassen, auch wenn andere in der Antike viel höhere nannten. Nicht alle, die fehlen, sind tot, denn viele Soldaten sind vermutlich davongelaufen.",
+      "see": "The squares of the army: 38 and 8 become 20 and 6; the rest stay as outlines",
+      "facts": [
+        "army-at-the-rhone",
+        "army-reaches-italy",
+        "livy-army-reaches-italy",
+        "goldsworthy-few-battle-losses",
+        "hoyos-many-deserted"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "ebene-ende",
+      "text": "Hannibal ist in Italien, und die Kelten, auf die er gezählt hat, sind nah. Aber sein Heer ist am Ende seiner Kräfte, und in derselben Ebene wartet Scipio, der ihn an der Rhône verpasst hat, auf die Schlacht.",
+      "see": "Black squares at the foot of the mountains; in the same plain the red camp",
+      "facts": [
+        "army-recovers-at-the-foot",
+        "view-of-italy",
+        "messengers-to-the-celts",
+        "scipio-waits-on-the-po",
+        "scipio-three-days-late"
+      ]
+    }
+  ]
+}
