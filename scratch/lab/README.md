@@ -9,7 +9,8 @@ Prototypes of the innovation lab ([ideas](../../docs/lab/ideas.md)). Throw-away 
 | `days/hannibal.*` | 2, for Hannibal episode 3 | The same from New Carthage, by ship and over land, without folds |
 | `sound/` | 3, the war as music | `prep.ts` reads the events, `score.py` makes the sound, `page.html` the picture |
 | `troops/` | 18, troops man by man | `sim.ts` is the fight (five layers), `scene.ts` its invented order, `today.ts` the same order through the studio's code, `bake.ts` writes and measures both, `check.ts` tries other dials; `column.ts` does the same for a column over the Col Clapier on the heights `ground.ts` cuts out; `view.ts` draws, `site.ts` lays out a folder to film |
-| `arms/` | 19, horse, arrows, spears, elephants | `world.ts` works out the bodies (feet and dials from `troops/`), `scenes.ts` holds the invented orders, `check.ts` measures them (`node arms/check.ts 7,8,99` for three versions), `draw.ts` draws, `films.ts` says what each clip shows, `site.ts` lays out a folder to film |
+| `arms/` | 20, horse, arrows, spears, elephants | `world.ts` works out the bodies (feet and dials from `troops/`), `scenes.ts` holds the invented orders, `check.ts` measures them (`node arms/check.ts 7,8,99` for three versions), `draw.ts` draws, `films.ts` says what each clip shows, `site.ts` lays out a folder to film |
+| `forms/` | 21, formations for each army | `sheet.ts` says which army stood how and which passage says so, `scenes.ts` holds the invented orders, `check.ts` measures them, `films.ts` says what each clip shows; the bodies are those of `arms/` (`node arms/site.ts DIR FILM forms` lays out a folder to film) |
 | `film.mjs`, `say.ts` | | Films a page that has `draw(second)`; speaks lines with the studio's own voice |
 
 Python needs `numpy scipy pillow tifffile imagecodecs`; `film.mjs` needs Playwright (`NODE_PATH=$(npm root -g)`).
