@@ -1,6 +1,6 @@
 # Weekly run of the lab
 
-**Open: proposed on 30 December 2026, not switched on** (issue #787). It starts only on the owner's word.
+**Open: proposed on 30 December 2026, not switched on** (issue #787). On 30 December the owner chose one more round by hand first, on a single field, so that he can see what it uses. It starts only on the owner's word.
 
 ## What a run does
 
