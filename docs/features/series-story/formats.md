@@ -96,7 +96,7 @@ How one episode is told, decided before its script is written (owner, 17 Dec 202
 | Every beat has its own `id` and a `see`: something visible that happens. A camera move alone does not count | `see` must exist. Whether it is an event is judged by the owner and the test viewer |
 | A beat names `facts`, or `without_fact`: `guess`, `question`, `transition` or `label` | yes |
 | A fact that is not `compared` gives a warning | yes |
-| A disputed fact gives a warning unless the beat says so and sets `says_disputed`, or the owner has ruled it over every rival (`ruling`). The overruled side still warns | yes |
+| A disputed fact is told as disputed, and the beat sets `says_disputed`. It needs no word if the owner has ruled it over every rival (`ruling`), or if the beat tells nothing of what is disputed, tells it as a guess ("wohl"), or an earlier beat has told the dispute: then `"dispute_not_told": { "FACT": "the reason, in one sentence" }` | One warning per script lists the rest, beat by beat. While there is one, the episode does not reach `review` |
 | **A beat may last longer than its words** (`pace`, decided 27 Dec 2026, [#510](https://github.com/ChrisKre/hannibal-studio/issues/510)): `"pace": { "seconds": 82, "sentences": [1, 4.6, 13, 38.5, 68.6] }` gives the beat's whole length and the second at which each sentence begins; between them the picture tells the story alone. The length holds whatever the voice does, and offsets into the beat are plain seconds. `voice -- beats` writes one file per sentence (`BEAT.1.wav`, `BEAT.2.wav`, …) and says when one is longer than its room. It is timing, not content: a review does not lapse by it | One beginning per sentence, each with room for its words at 130 a minute |
 
 ## Reviews: `content/reviews/SCRIPT.json`
@@ -139,7 +139,7 @@ One video, with its status (decided 7 December 2026 on [#110](https://github.com
 |---|---|---|
 | `outline` | A span, a question and its events; no script yet | `number` (unique, from 0), `title`, `span` (years before Christ, as for events), `question`. `events`, `script`, `brief` and `scene` must exist where named; `threads` are words until #107 |
 | `draft` | A script exists. Facts may be unverified, beats missing: the video can be built, every frame marked DRAFT (and TEST where invented) | `script` names a script. A warning when the checks allow `review` |
-| `review` | The owner has said yes to the Film; the fact-checker has judged every sentence of the script as it is now; none is `unsupported` | The review is current and has no `unsupported` sentence |
+| `review` | The owner has said yes to the Film; the fact-checker has judged every sentence of the script as it is now; none is `unsupported` | The review is current and has no `unsupported` sentence; no disputed fact is told as plain |
 | `locked` | The owner approved the script, every questionable fact and the sample. A change to the script lapses its review, which is an error until it is `review` again | All of `review`; every **questionable** fact the script and scene name is `checked`; `sample` lists at least 10 of the other facts they name (all of them, if fewer), each `checked` |
 | `published` | The video is online | `published.date`, `published.url` (https) and `published.facts`: every fact the video used, frozen at release |
 

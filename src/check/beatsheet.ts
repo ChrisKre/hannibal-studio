@@ -13,7 +13,7 @@
  * It judges only what the sheet names. Whether a link's facts carry what it says is the fact-checker's work, once the
  * script tells it; whether the sheet is exciting is the owner's.
  */
-import type { Fact, Issue, Project } from "./content.ts";
+import { type Fact, type Issue, openRivals, type Project } from "./content.ts";
 import type { Episode } from "./episodes.ts";
 import { readSeriesPlan } from "./series.ts";
 
@@ -155,7 +155,8 @@ export function checkBeatSheets(p: Project): Issue[] {
       const told = new Set(list(b.disputed?.facts));
       for (const f of named) {
         if (!facts.has(f)) continue;
-        const rivals = list(p.read<Fact>("facts", f)?.disputed_by);
+        const fact = p.read<Fact>("facts", f);
+        const rivals = fact ? openRivals(fact) : [];
         if (rivals.length && !(b.disputed?.how && told.has(f))) warn(`${at} uses the disputed fact "${f}" (rival: ${rivals.join(", ")}) and does not say in "disputed" how the disagreement is told`);
       }
     }

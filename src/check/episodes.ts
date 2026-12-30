@@ -10,7 +10,7 @@
  */
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { type Fact, type Issue, openRivals, type Project, type Review, type Script, scriptHash, type Source, type Verdict } from "./content.ts";
+import { type Fact, type Issue, openRivals, type Project, type Review, type Script, scriptHash, type Source, toldAsPlain, type Verdict } from "./content.ts";
 import { type Event, parseDate } from "./context.ts";
 import { checkSeen, type Seen } from "./outline.ts";
 import { packagingProblems } from "../app/packaging.ts";
@@ -139,6 +139,8 @@ function needsFor(p: Project, e: Episode, status: string): string[] {
     const r = currentReview(p, e.script!);
     const beatsUnseen = script.beats.some((b) => p.unseen((b.facts ?? []).flatMap((f) => (p.read<Fact>("facts", f)?.sources ?? []).map((s) => s.source))).length);
     if (!r && !beatsUnseen) out.push(p.read<Review>("reviews", e.script!) ? "a new review by the fact-checker: the script or its passages changed" : "a review by the fact-checker");
+    const plain = script.beats.flatMap((b) => toldAsPlain(p, b)).length;
+    if (plain) out.push(`${plain} disputed fact${plain > 1 ? "s" : ""} in the script told as disputed, or marked with a reason (npm run check -- content/scripts/${e.script}.json)`);
     const bad = r?.sentences.filter((x) => x.verdict === "unsupported") ?? [];
     if (bad.length) out.push(`${bad.length} unsupported sentence${bad.length > 1 ? "s" : ""} rewritten (${bad.map((x) => `${x.beat} #${x.n}`).join(", ")})`);
   }

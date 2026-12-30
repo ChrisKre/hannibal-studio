@@ -26,6 +26,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - **When a new book has been read, the owner sees what it changes, one list per episode.** Wrong or disputed sentences are corrected at once and shown beside the old ones; story changes wait for his yes; an episode being filmed changes only for a real mistake. [How](workflow.md#when-a-new-book-changes-a-finished-script). [30 Dec][30book]
 - **Caesar series: Caesar is witness of his own war.** Places, marches and units are told plainly; motives, blame, praise and the numbers of enemies and dead always with his name. His silences are told, and later writers who agree are no proof. This goes before the rule above in that series. [30 Dec][30e]
 - Caesar series: the battle near Bibracte is shown north-west of Toulon-sur-Arroux, and the film says that the place is presumed. [30 Dec][30bib]
+- **A disputed fact told as plain holds back the film.** The beat says that the writers differ, or gives a [reason](features/series-story/formats.md#scripts-contentscriptsidjson) why nothing needs saying there. [30 Dec][30disputed]
 - Drafts may use facts that are not approved, and invented test content, marked everywhere. A published film may not. [6 Dec][6a] [6 Dec][6f]
 - Events stand above facts and carry who, where and when. An ancient place on today's map is a claim of its own, with how sure it is. [7 Dec][7a]
 - Facts are small files in git; the index for questions is rebuilt from them. [7 Dec][7a] [5 Dec][5a]
@@ -235,6 +236,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 [17a]: decisions/2026-12.md#17-december-2026-a-beat-sheet-before-the-script-and-four-yeses-per-episode
 [16a]: decisions/2026-12.md#16-december-2026-the-intro-sting
 [15d]: decisions/2026-12.md#15-december-2026-where-the-sources-pages-live
+[30disputed]: decisions/2026-12.md#30-december-2026-1757-a-disputed-fact-told-as-plain-holds-back-the-film
 [15c]: decisions/2026-12.md#15-december-2026-the-finished-film-without-davinci
 [15a]: decisions/2026-12.md#15-december-2026-the-studio-thought-big
 [8j]: decisions/2026-12.md#8-december-2026-one-empire-one-colour
