@@ -9,11 +9,12 @@
 import style from "../../data/block-style.json" with { type: "json" };
 import { MEN, menProblems, menSpans } from "./men-check.ts";
 import { shownSpans } from "./shown.ts";
+import { drawnNow, drawnState, looksAt, spansText, writeDrawn } from "./drawn.ts";
 import { bankTable } from "./banks.ts";
 import { checkGround, placementProblems } from "./stand-check.ts";
 import { STEP } from "./ground-check.ts";
 import { PACE, paceProblems, paceSpans } from "./pace-check.ts";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { readStage } from "../map/ground-pack.ts";
 import { drawInChrome, type Site } from "../map/stills.ts";
@@ -153,6 +154,35 @@ export async function scene(root: string, args: string[]): Promise<number> {
       if (!lines.length) console.log("this scene says of nobody on which bank of a river he stands");
       return 0;
     }
+    if (sub === "changed") {
+      // Which finished scenes the code draws differently than when they were last looked at (drawn.ts).
+      const dir = join(root, "data", "drawn");
+      const names = name ? [name] : existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5)) : [];
+      let n = 0;
+      for (const id of names) {
+        const { state, spans } = drawnState(root, id, loadScene(root, id));
+        if (state === "none") console.log(`${id}: no record yet; npm run scene -- seen ${id} makes one`);
+        else if (state === "same") console.log(`${id}: draws what it drew`);
+        else n++, console.log(`${id}: ${state === "rewritten" ? "the scene itself was changed; drawn differently" : "the code draws it differently"} at ${spansText(spans) || "no second"}. Look at it again: npm run scene -- seen ${id}`);
+      }
+      return n ? 1 : 0;
+    }
+    if (sub === "seen" && name) {
+      // The changed seconds are measured and drawn, then the record is written: whoever runs this looks at the stills.
+      const s = loadScene(root, name);
+      const { state, spans, now } = drawnState(root, name, s);
+      if (state === "same") return console.log(`${name}: draws what it drew, nothing to look at`), 0;
+      const problems = [...placementProblems(root, s).problems, ...menProblems(s, menSpans(s, checkGround(root, s.file.stage).on))];
+      for (const p of problems) console.log(p);
+      if (problems.length) return console.error(`${name}: ${problems.length} faults; nothing is written down until they are repaired`), 1;
+      const times = looksAt(state === "none" ? shownSpans(s).map(([a, b]) => [Math.ceil(a), Math.floor(b)] as [number, number]) : spans);
+      // `--film`: the new film or clip has been looked through instead. A few stills at a time, so that a slow computer gets through.
+      const film = more.includes("--film");
+      for (let i = 0; !film && i < times.length; i += 6) for (const line of await sceneStills(root, name, times.slice(i, i + 6), { w: 1280, h: 720 })) console.log(`renders/scenes/${name}/${line}`);
+      writeDrawn(root, name, now ?? drawnNow(root, s));
+      console.log(`${film ? "Seen in the film" : `${times.length} stills: look at each of them`}${state === "none" ? "" : ` (changed: ${spansText(spans) || "nothing that is drawn"})`}. The record data/drawn/${name}.json goes into the same pull request, with a before and after for the owner.`);
+      return 0;
+    }
     if (sub === "men" && name) {
       // Man by man, as they are drawn: jumps, men on the water or in one another, whirling, feet that slide (men-check.ts).
       const s = loadScene(root, name);
@@ -177,7 +207,7 @@ export async function scene(root: string, args: string[]): Promise<number> {
     console.error((e as Error).message);
     return 1;
   }
-  console.error("Usage: scene times SCENE | scene ground SCENE | scene banks SCENE | scene pace SCENE | scene men SCENE [FROM TO] | scene stills SCENE [SECONDS…] [--light day|evening|golden] [--signs STYLE] [--size WxH]");
+  console.error("Usage: scene times SCENE | scene ground SCENE | scene banks SCENE | scene pace SCENE | scene men SCENE [FROM TO] | scene changed [SCENE] | scene seen SCENE [--film] | scene stills SCENE [SECONDS…] [--light day|evening|golden] [--signs STYLE] [--size WxH]");
   return 1;
 }
 
