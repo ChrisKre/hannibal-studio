@@ -4,11 +4,13 @@
  */
 import * as T from "three";
 import style from "../../data/block-style.json" with { type: "json" };
-import type { Camps, Part, Puff } from "../kits/kit.ts";
+import type { Camps, Part, Puff, Shield } from "../kits/kit.ts";
 import type { Footing } from "../scene/block-ground.ts";
 import type { Plan } from "../scene/blocks.ts";
+import { COLOURS, lookOfSide, menLight } from "../scene/settings.ts";
 import { partShape } from "./block-shapes.ts";
 import { many, shade, two } from "./block-material.ts";
+import { looseShield, SHIELD_LIGHT } from "./troops.ts";
 
 /** Flames glow and smoke covers: soft puffs that face the camera, shaped by their number alone. */
 const PUFF_VS = "in vec2 own;out vec2 u;out vec2 k;void main(){u=uv*2.-1.;k=own;vec4 c=modelViewMatrix*instanceMatrix*vec4(0.,0.,0.,1.);float s=length(instanceMatrix[0].xyz);c.xy+=position.xy*s*SIZE;c.z+=s*2.;gl_Position=projectionMatrix*c;}";
@@ -25,6 +27,7 @@ const MAX_PARTS = 2000;
 const MAX_BOXES = 8000;
 const MAX_PUFFS = 3000;
 const MAX_DUST = 6000;
+const MAX_SHIELDS = 1000;
 
 export class Effects {
   private readonly scene: T.Scene;
@@ -34,6 +37,8 @@ export class Effects {
   private readonly flames: T.InstancedMesh;
   private readonly smoke: T.InstancedMesh;
   private dusty: T.InstancedMesh | null = null;
+  /** Loose shields, long and round, made when a picture first has one. */
+  private loose: Record<string, T.InstancedMesh> | null = null;
 
   constructor(scene: T.Scene, on: Footing, nz: T.Texture) {
     this.scene = scene;
@@ -81,6 +86,36 @@ export class Effects {
     }
   }
 
+  /** The shields on nobody's arm, each as its side carries them. */
+  private shields(list: readonly Shield[]): void {
+    if (list.length > MAX_SHIELDS) throw new Error(`too many loose shields: ${list.length}, at most ${MAX_SHIELDS}`);
+    if (list.length && !this.loose) {
+      // Without ink, as the men who carried them.
+      const plain = two(new T.MeshToonMaterial({ vertexColors: true, gradientMap: shade, side: T.DoubleSide }), undefined, false);
+      this.loose = Object.fromEntries([true, false].flatMap((long) => Object.entries(looseShield(long)).map(([k, g]) => [`${long} ${k}`, many(this.scene, g, plain, MAX_SHIELDS)])));
+      for (const o of Object.values(this.loose)) o.setColorAt(0, new T.Color());
+    }
+    if (!this.loose) return;
+    for (const o of Object.values(this.loose)) o.count = 0;
+    const [M, X, Y, Z, col] = [new T.Matrix4(), new T.Vector3(), new T.Vector3(), new T.Vector3(), new T.Color()];
+    for (const q of list) {
+      const c = COLOURS[q.side];
+      if (!c) continue;
+      Y.set(q.out[0], q.out[2], -q.out[1]).normalize();
+      X.set(q.long[0], q.long[2], -q.long[1]);
+      Z.crossVectors(X, Y).normalize();
+      X.crossVectors(Y, Z);
+      M.makeBasis(X, Y, Z).scale(new T.Vector3(q.tall, q.tall, q.tall)).setPosition(q.x, q.z, -q.y);
+      for (const [k, colour] of [["shield", c.top], ["bars", c.stripe], ["rim", c.mark]] as const) {
+        if (!colour) continue;
+        const o = this.loose[`${lookOfSide(q.side).men !== "spearman"} ${k}`]!;
+        o.setMatrixAt(o.count, M);
+        o.setColorAt(o.count++, col.set(colour).multiplyScalar(SHIELD_LIGHT[k] * menLight(q.side)));
+      }
+    }
+    for (const o of Object.values(this.loose)) o.instanceMatrix.needsUpdate = o.instanceColor!.needsUpdate = true;
+  }
+
   /** `bright`: the hour beside an evening. */
   draw(c: Camps, bright: number): void {
     const [M, P, S, Y, qa, qb, up, col] = [new T.Matrix4(), new T.Vector3(), new T.Vector3(), new T.Vector3(0, 1, 0), new T.Quaternion(), new T.Quaternion(), new T.Vector3(), new T.Color()];
@@ -107,6 +142,7 @@ export class Effects {
       o.count = list.length;
       o.instanceMatrix.needsUpdate = own.needsUpdate = true;
     }
+    this.shields(c.shields ?? []);
     // Smoke has no light of its own: it is as bright as the hour, but stays readable at night.
     (this.smoke.material as T.ShaderMaterial).uniforms.pale!.value = style.fire.smoke * Math.max(0.8, bright);
   }

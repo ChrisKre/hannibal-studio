@@ -8,7 +8,7 @@ import * as T from "three";
 import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
 import style from "../../data/block-style.json" with { type: "json" };
 import type { Footing } from "../scene/block-ground.ts";
-import { type Act, type Block, H } from "../scene/blocks.ts";
+import { type Act, type Block, H, soldierId } from "../scene/blocks.ts";
 import { menOf, noise, sizeOfMen, smooth } from "../scene/men.ts";
 import { COLOURS, lookOfSide, menLight } from "../scene/settings.ts";
 import { paint } from "./block-shapes.ts";
@@ -24,6 +24,21 @@ const at = (g: T.BufferGeometry, x: number, y: number, z: number, c: string, tur
   if (turn) g.rotateX(turn[0]).rotateY(turn[1]).rotateZ(turn[2]);
   return paint(g.translate(x, y, z), c);
 };
+/** How far a shield on an arm leans back, so that it shows from above; a drawing choice. Its outside then looks `SHIELD_TURN` away from up. */
+const SHIELD_TURN = -Math.PI / 2 + 0.6;
+/** A shield for a man one unit tall: long or round, with its bar and the wood or iron in its middle. */
+export function shieldShape(long: boolean) {
+  const W = "#ffffff";
+  return {
+    shield: paint((long ? new T.CylinderGeometry(0.2, 0.2, 0.045, 14).scale(1.6, 1, 1) : new T.CylinderGeometry(0.25, 0.25, 0.045, 16)).rotateZ(SHIELD_TURN), W),
+    bars: at(long ? new T.BoxGeometry(0.6, 0.03, 0.15) : new T.BoxGeometry(0.46, 0.03, 0.15), 0, 0, 0, W, [0, 0, SHIELD_TURN]).translate(0.026, 0.018, 0),
+    rim: at(long ? new T.BoxGeometry(0.4, 0.05, 0.04) : new T.SphereGeometry(0.05, 8, 6), 0, 0, 0, W, [0, 0, SHIELD_TURN]).translate(0.03, 0.02, 0),
+  };
+}
+/** The same with its outside up and its long side along x, for a shield that is on nobody's arm. */
+export const looseShield = (long: boolean) => Object.fromEntries(Object.entries(shieldShape(long)).map(([k, g]) => [k, g.rotateZ(-SHIELD_TURN)])) as ReturnType<typeof shieldShape>;
+/** How a shield is coloured: the side's colour, its stripe and its mark, each with how light it is. */
+export const SHIELD_LIGHT = { shield: 2.1, bars: 2.3, rim: 0.7 } as const;
 /**
  * A man one unit tall, looking along x; every part turns about its own joint, and white takes the side's colour. Helmet,
  * shield and weapon are a guess (docs/features/renderer/README.md, "What no fact backs"); only the Gauls' long sword has a
@@ -39,12 +54,9 @@ function man(gaul: boolean, bare: boolean) {
     body: mergeGeometries([...head, at(new T.CylinderGeometry(0.035, 0.035, 0.3, 6), 0.1, 0.66, 0.2, SKIN, [0, 0, -1.1])])!,
     cloth: mergeGeometries([at(new T.CylinderGeometry(0.17, 0.15, 0.36, 10).scale(0.75, 1, 1.12), 0, 0.62, 0, W), at(new T.CylinderGeometry(0.15, 0.21, 0.2, 10).scale(0.85, 1, 1), 0, 0.4, 0, W), at(new T.SphereGeometry(0.2, 10, 6).scale(0.8, 0.45, 1.25), -0.02, 0.77, 0, W), at(new T.BoxGeometry(0.07, 0.5, 0.36), -0.16, 0.52, 0, W, [0, 0, -0.22])])!,
     left: leg(-0.085), right: leg(0.085),
-    // The shield leans back a little, so that it shows from above; a drawing choice.
-    shield: paint((gaul ? new T.CylinderGeometry(0.2, 0.2, 0.045, 14).scale(1.6, 1, 1) : new T.CylinderGeometry(0.25, 0.25, 0.045, 16)).rotateZ(-Math.PI / 2 + 0.6), W),
+    ...shieldShape(gaul),
     // The second colour of a people that has one: a broad bar over the shield, a belt round the shirt.
-    bars: mergeGeometries([0].map((z) => at(gaul ? new T.BoxGeometry(0.6, 0.03, 0.15) : new T.BoxGeometry(0.46, 0.03, 0.15), 0, 0, z, W, [0, 0, -Math.PI / 2 + 0.6]).translate(0.026, 0.018, 0)))!,
     bands: mergeGeometries([[0.18, 0.52]].map(([r, y]) => at(new T.CylinderGeometry(r!, r!, 0.1, 10).scale(0.8, 1, 1.16), 0, y!, 0, W)))!,
-    rim: mergeGeometries([at(gaul ? new T.BoxGeometry(0.4, 0.05, 0.04) : new T.SphereGeometry(0.05, 8, 6), 0, 0, 0, W, [0, 0, -Math.PI / 2 + 0.6]).translate(0.03, 0.02, 0)])!,
     arm: gaul
       ? mergeGeometries([at(new T.BoxGeometry(0.46, 0.02, 0.055), 0.28, 0, 0, "#8f9698"), at(new T.BoxGeometry(0.05, 0.05, 0.16), 0.05, 0, 0, BRONZE)])!
       : mergeGeometries([at(new T.CylinderGeometry(0.016, 0.02, 1.35, 5), 0.2, 0, 0, WOOD, [0, 0, -Math.PI / 2]), at(new T.ConeGeometry(0.04, 0.17, 5), 0.95, 0, 0, "#d5d9da", [0, 0, -Math.PI / 2])])!,
@@ -141,14 +153,14 @@ export class TroopFigures {
   private joint(base: T.Matrix4, x: number, y: number, z: number, rz: number, ry = 0): T.Matrix4 {
     return this.B.multiplyMatrices(base, this.A.makeRotationFromEuler(this.E.set(0, ry, rz)).setPosition(x, y, z));
   }
-  /** Draws the blocks that say what they do, and gives back the others. */
-  draw(list: readonly Block[], on: Footing, t: number): Block[] {
+  /** Draws the blocks that say what they do, and gives back the others. `bare`: the men without a shield (`Soldier.id`). */
+  draw(list: readonly Block[], on: Footing, t: number, bare?: ReadonlySet<string>): Block[] {
     for (const k of Object.keys(this.m)) this.n[k] = 0;
     const rest: Block[] = [];
     for (const q of list) {
       if (!q.act || !C[q.side]) rest.push(q);
       else if (this.look === "mass") this.mass(q, q.act, on, t);
-      else this.men(q, q.act, on, t);
+      else this.men(q, q.act, on, t, bare);
     }
     for (const [k, o] of Object.entries(this.m)) {
       o.count = this.n[k]!;
@@ -210,7 +222,7 @@ export class TroopFigures {
     this.put(`${kind}.body`, seat, null, 1);
     this.put(`${kind}.cloth`, seat, c.top, 1.75 * light);
   }
-  private men(q: Block, act: Act, on: Footing, t: number): void {
+  private men(q: Block, act: Act, on: Footing, t: number, bare?: ReadonlySet<string>): void {
     if (act.kind === "elephant") return this.elephant(q, act);
     const c = C[q.side]!, front = q.front ?? 1;
     const boat = act.kind === "crew", alone = act.kind === "horse", rides = act.kind === "rider" || alone;
@@ -265,10 +277,12 @@ export class TroopFigures {
       this.put(`${kind}.left`, this.joint(seat, 0, 0.45, 0, rides ? 0.5 : swing), null, dark);
       this.put(`${kind}.right`, this.joint(seat, 0, 0.45, 0, rides ? 0.5 : -swing), null, dark);
       // Marching: shield at the side, spear up. At blows: shield before him, spear levelled.
-      const sh2 = this.joint(seat, 0.1 + 0.12 * war, 0.6, -0.2 + 0.1 * war, 0, 0.5 * (1 - war)).clone();
-      this.put(`${kind}.shield`, sh2, c.top, 2.1 * dark);
-      if (c.stripe) this.put(`${kind}.bars`, sh2, c.stripe, 2.3 * dark);
-      this.put(`${kind}.rim`, sh2, c.mark, 0.7 * dark);
+      if (!bare?.size || !bare.has(soldierId(q, k))) {
+        const sh2 = this.joint(seat, 0.1 + 0.12 * war, 0.6, -0.2 + 0.1 * war, 0, 0.5 * (1 - war)).clone();
+        this.put(`${kind}.shield`, sh2, c.top, SHIELD_LIGHT.shield * dark);
+        if (c.stripe) this.put(`${kind}.bars`, sh2, c.stripe, SHIELD_LIGHT.bars * dark);
+        this.put(`${kind}.rim`, sh2, c.mark, SHIELD_LIGHT.rim * dark);
+      }
       const up = kind !== "f" ? -1.1 + war * front * (2 - 1.3 * cut + 0.35 * noise(t * 0.8, k + 2)) : 1.35 - 1.2 * war * (!ahead && !front ? 0.35 : 1) + 0.06 * noise(t, k);
       this.put(`${kind}.arm`, this.joint(seat, 0.08 + 0.34 * cut, kind !== "f" ? 0.72 : 0.7, 0.2, up), null, 1.2 * dark);
     }
