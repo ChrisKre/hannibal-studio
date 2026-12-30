@@ -1,0 +1,259 @@
+{
+  "script": "der-weg-nach-cannae-b",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats der-weg-nach-cannae-b, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/der-weg-nach-cannae-b/ (outside git).",
+  "beats": [
+    {
+      "id": "auftakt-lager",
+      "text": "An einem Morgen im Jahr 216 vor Christus bleibt es in Hannibals Lager still. Die Feuer brennen noch, die Zelte stehen offen, und auf den Wegen liegt Silber. Menschen sind nirgends zu sehen.",
+      "spoken": "An einem Morgen im Jahr 216 vor Christus bleibt es in Hannibals Lager still. Die Feuer brennen noch, die Zelte stehen offen, und auf den Wegen liegt Silber. Menschen sind nirgends zu sehen.",
+      "seconds": 10.015
+    },
+    {
+      "id": "auftakt-tor",
+      "text": "Gegenüber lagern die beiden neuen Konsuln Roms mit einem Heer, das Hannibal endlich schlagen soll. So erzählt es Livius. Die Soldaten wollen das verlassene Lager plündern, und einer der Konsuln gibt ihnen das Zeichen zum Aufbruch. Wohin der Feind verschwunden ist, haben sie noch nicht herausgefunden.",
+      "spoken": "Gegenüber lagern die beiden neuen Konsuln Roms mit einem Heer, das Hannibal endlich schlagen soll. So erzählt es Livius. Die Soldaten wollen das verlassene Lager plündern, und einer der Konsuln gibt ihnen das Zeichen zum Aufbruch. Wohin der Feind verschwunden ist, haben sie noch nicht herausgefunden.",
+      "seconds": 15.209
+    },
+    {
+      "id": "titel",
+      "text": "Folge neun: Der Weg nach Cannae.",
+      "spoken": "Folge neun: Der Weg nach Cannae.",
+      "seconds": 1.928
+    },
+    {
+      "id": "winter-lage",
+      "text": "Einige Monate früher, im Winter, liegt Hannibal bei einem ärmlichen Ort in Apulien, der Geronium heißt. Er hat die Römer an der Trebia und am Trasimenischen See geschlagen und steht noch immer in Italien. Ein römisches Heer lagert ihm gegenüber und beobachtet ihn, aber es greift nicht an.",
+      "spoken": "Einige Monate früher, im Winter, liegt Hannibal bei einem ärmlichen Ort in Apulien, der Geronium heißt. Er hat die Römer an der Trebia und am Trasimenischen See geschlagen und steht noch immer in Italien. Ein römisches Heer lagert ihm gegenüber und beobachtet ihn, aber es greift nicht an.",
+      "seconds": 15.122
+    },
+    {
+      "id": "winter-fabius",
+      "text": "So vorsichtig hat auch Fabius den Krieg geführt, als er Diktator war. Eine Schlacht wollte er nicht wagen, weil Hannibals Männer seit ihrer Jugend Krieg führten und schon zweimal hintereinander gesiegt hatten. Er verließ sich auf das, wovon Rom mehr besitzt als Hannibal, nämlich Vorräte und Menschen.",
+      "spoken": "So vorsichtig hat auch Fabius den Krieg geführt, als er Diktator war. Eine Schlacht wollte er nicht wagen, weil Hannibals Männer seit ihrer Jugend Krieg führten und schon zweimal hintereinander gesiegt hatten. Er verließ sich auf das, wovon Rom mehr besitzt als Hannibal, nämlich Vorräte und Menschen.",
+      "seconds": 14.397
+    },
+    {
+      "id": "winter-konsuln",
+      "text": "Nach ihm haben die Konsuln des Jahres 217 es im Herbst genauso gemacht. Wenn Hannibals Leute ausrückten, um Getreide zu holen, fielen die Römer an günstigen Stellen über sie her, doch zur großen Schlacht traten sie nie an. Bald war die Not so groß, dass Hannibal nach Gallien zurückgekehrt wäre, wenn das nicht wie eine Flucht ausgesehen hätte. So jedenfalls stellt es Livius dar.",
+      "spoken": "Nach ihm haben die Konsuln des Jahres 217 es im Herbst genauso gemacht. Wenn Hannibals Leute ausrückten, um Getreide zu holen, fielen die Römer an günstigen Stellen über sie her, doch zur großen Schlacht traten sie nie an. Bald war die Not so groß, dass Hannibal nach Gallien zurückgekehrt wäre, wenn das nicht wie eine Flucht ausgesehen hätte. So jedenfalls stellt es Livius dar.",
+      "seconds": 19.349
+    },
+    {
+      "id": "winter-zeit",
+      "text": "Die Zeit arbeitet also gegen ihn. Er steht in einem feindlichen Land, und Nachschub und Geld bekommt er nicht. Von dem Heer, das er in Spanien über den Ebro geführt hat, soll kaum noch ein Drittel übrig sein. Was er braucht, ist eine Schlacht, und gerade die verweigert ihm Rom.",
+      "spoken": "Die Zeit arbeitet also gegen ihn. Er steht in einem feindlichen Land, und Nachschub und Geld bekommt er nicht. Von dem Heer, das er in Spanien über den Ebro geführt hat, soll kaum noch ein Drittel übrig sein. Was er braucht, ist eine Schlacht, und gerade die verweigert ihm Rom.",
+      "seconds": 13.468
+    },
+    {
+      "id": "rom-gold",
+      "text": "Aber auch für Rom ist das Warten teuer, denn der Krieg leert die Staatskasse. Die Verbündeten wissen es und wollen helfen. Neapel bietet dem Senat vierzig schwere goldene Schalen an, und König Hieron von Syrakus schickt Getreide, tausend Bogenschützen und Schleuderer und eine goldene Siegesgöttin.",
+      "spoken": "Aber auch für Rom ist das Warten teuer, denn der Krieg leert die Staatskasse. Die Verbündeten wissen es und wollen helfen. Neapel bietet dem Senat vierzig schwere goldene Schalen an, und König Hieron von Syrakus schickt Getreide, tausend Bogenschützen und Schleuderer und eine goldene Siegesgöttin.",
+      "seconds": 15.667
+    },
+    {
+      "id": "rom-felder",
+      "text": "Einen Sieg könnte Rom gebrauchen. Hannibals Heer hat die Felder Italiens verwüstet, und besonders die Soldaten der Verbündeten brennen darauf, sich dafür zu rächen. Auch in der Stadt sind viele das Abwarten leid.",
+      "spoken": "Einen Sieg könnte Rom gebrauchen. Hannibals Heer hat die Felder Italiens verwüstet, und besonders die Soldaten der Verbündeten brennen darauf, sich dafür zu rächen. Auch in der Stadt sind viele das Abwarten leid.",
+      "seconds": 10.709
+    },
+    {
+      "id": "wahl-rede",
+      "text": "So wird aus der Wahl der neuen Konsuln ein Streit darüber, wie man diesen Krieg führen soll. Ein Volkstribun ruft, die Adligen hätten Hannibal nach Italien geholt, und sie zögen den Krieg mit Absicht in die Länge, obwohl man ihn längst beenden könnte. Aufhören werde er erst, wenn ein Mann aus dem Volk Konsul wird, der keine berühmten Vorfahren hat.",
+      "spoken": "So wird aus der Wahl der neuen Konsuln ein Streit darüber, wie man diesen Krieg führen soll. Ein Volkstribun ruft, die Adligen hätten Hannibal nach Italien geholt, und sie zögen den Krieg mit Absicht in die Länge, obwohl man ihn längst beenden könnte. Aufhören werde er erst, wenn ein Mann aus dem Volk Konsul wird, der keine berühmten Vorfahren hat.",
+      "seconds": 17.404
+    },
+    {
+      "id": "wahl-varro",
+      "text": "Der Mann, den er meint, heißt Gaius Terentius Varro. Im Jahr zuvor hat er sich öffentlich dafür eingesetzt, dass der ungeduldige Reiterführer Minucius genauso viel befehlen darf wie Fabius. Man erzählt sich, sein Vater sei Metzger gewesen, aber solche Geschichten gehören in Rom zum politischen Streit und sind wohl nicht ernst zu nehmen. Varro gewinnt die Wahl, und zwar als einziger von sechs Bewerbern.",
+      "spoken": "Der Mann, den er meint, heißt Gaius Terentius Varro. Im Jahr zuvor hat er sich öffentlich dafür eingesetzt, dass der ungeduldige Reiterführer Minucius genauso viel befehlen darf wie Fabius. Man erzählt sich, sein Vater sei Metzger gewesen, aber solche Geschichten gehören in Rom zum politischen Streit und sind wohl nicht ernst zu nehmen. Varro gewinnt die Wahl, und zwar als einziger von sechs Bewerbern.",
+      "seconds": 20.425
+    },
+    {
+      "id": "wahl-paullus",
+      "text": "Jetzt suchen die Adligen einen zweiten Konsul, der ihm gewachsen ist. Lucius Aemilius Paullus hat dieses Amt schon einmal gehabt und in Illyrien gesiegt. Danach wäre er wegen eines Skandals beinahe verurteilt worden, und er sträubt sich lange, bevor er sich überreden lässt. Livius macht aus den beiden von Anfang an Gegner. Wahrscheinlich ist das nicht, denn Varro selbst hat die Wahl seines Kollegen geleitet.",
+      "spoken": "Jetzt suchen die Adligen einen zweiten Konsul, der ihm gewachsen ist. Lucius Aemilius Paullus hat dieses Amt schon einmal gehabt und in Illyrien gesiegt. Danach wäre er wegen eines Skandals beinahe verurteilt worden, und er sträubt sich lange, bevor er sich überreden lässt. Livius macht aus den beiden von Anfang an Gegner. Wahrscheinlich ist das nicht, denn Varro selbst hat die Wahl seines Kollegen geleitet.",
+      "seconds": 20.772
+    },
+    {
+      "id": "heer-zahl",
+      "text": "Dann trifft der Senat eine Entscheidung, die es in Rom noch nie gegeben hat. In einem gewöhnlichen Jahr hebt die Stadt vier Legionen aus, und die meisten Kriege gewinnt sie mit zweien. Diesmal sollen acht Legionen gemeinsam kämpfen, und jede ist größer als sonst. Mit den Verbündeten sind das rund achtzigtausend Mann zu Fuß und sechstausend Reiter, während Hannibal vierzigtausend Mann zu Fuß und zehntausend Reiter hat.",
+      "spoken": "Dann trifft der Senat eine Entscheidung, die es in Rom noch nie gegeben hat. In einem gewöhnlichen Jahr hebt die Stadt vier Legionen aus, und die meisten Kriege gewinnt sie mit zweien. Diesmal sollen acht Legionen gemeinsam kämpfen, und jede ist größer als sonst. Mit den Verbündeten sind das rund achtzigtausend Mann zu Fuß und sechstausend Reiter, während Hannibal vierzigtausend Mann zu Fuß und zehntausend Reiter hat.",
+      "seconds": 20.83
+    },
+    {
+      "id": "heer-sinn",
+      "text": "Ein solches Heer ist nicht für das Warten gemacht. Um Hannibal nur zu beobachten, wie Fabius es getan hat, braucht man nicht so viele Männer, und an einem Ort sind sie auf die Dauer kaum zu ernähren. Wer sie aufstellt, der will die Schlacht.",
+      "spoken": "Ein solches Heer ist nicht für das Warten gemacht. Um Hannibal nur zu beobachten, wie Fabius es getan hat, braucht man nicht so viele Männer, und an einem Ort sind sie auf die Dauer kaum zu ernähren. Wer sie aufstellt, der will die Schlacht.",
+      "seconds": 11.032
+    },
+    {
+      "id": "heer-einsatz",
+      "text": "Damit setzt Rom fast alles auf eine einzige Schlacht. Paullus wird es den Soldaten später selbst sagen. Es geht nicht um ein paar Legionen, sondern um das ganze Dasein der Stadt, denn wenn dieses Heer verliert, dann hat sie nichts mehr, womit sie noch siegen könnte.",
+      "spoken": "Damit setzt Rom fast alles auf eine einzige Schlacht. Paullus wird es den Soldaten später selbst sagen. Es geht nicht um ein paar Legionen, sondern um das ganze Dasein der Stadt, denn wenn dieses Heer verliert, dann hat sie nichts mehr, womit sie noch siegen könnte.",
+      "seconds": 11.484
+    },
+    {
+      "id": "heer-auszug",
+      "text": "Viele Senatoren und ihre Söhne ziehen selbst mit, und auch Minucius ist wieder dabei, jetzt als Offizier einer Legion. Bevor sie losmarschieren, müssen die Soldaten zum ersten Mal vor ihren Offizieren einen Eid ablegen, den sie einander bis dahin nur freiwillig geschworen haben. Sie werden nicht fliehen, und sie werden ihre Reihe nur verlassen, um eine Waffe zu holen, einen Feind zu treffen oder einen Mitbürger zu retten.",
+      "spoken": "Viele Senatoren und ihre Söhne ziehen selbst mit, und auch Minucius ist wieder dabei, jetzt als Offizier einer Legion. Bevor sie losmarschieren, müssen die Soldaten zum ersten Mal vor ihren Offizieren einen Eid ablegen, den sie einander bis dahin nur freiwillig geschworen haben. Sie werden nicht fliehen, und sie werden ihre Reihe nur verlassen, um eine Waffe zu holen, einen Feind zu treffen oder einen Mitbürger zu retten.",
+      "seconds": 20.255
+    },
+    {
+      "id": "rat-varro",
+      "text": "Varro verspricht dem Volk, den Krieg an dem Tag zu beenden, an dem er den Feind zu Gesicht bekommt. Paullus hält nur eine einzige Rede. Er wundere sich, sagt er, wie ein Feldherr schon in der Stadt wissen kann, was er im Feld tun muss, bevor er sein eigenes Heer, das des Gegners und das Gelände kennt.",
+      "spoken": "Varro verspricht dem Volk, den Krieg an dem Tag zu beenden, an dem er den Feind zu Gesicht bekommt. Paullus hält nur eine einzige Rede. Er wundere sich, sagt er, wie ein Feldherr schon in der Stadt wissen kann, was er im Feld tun muss, bevor er sein eigenes Heer, das des Gegners und das Gelände kennt.",
+      "seconds": 14.027
+    },
+    {
+      "id": "rat-fabius",
+      "text": "Als Paullus aufbricht, soll Fabius ihn gewarnt haben. Er werde gegen zwei Männer kämpfen müssen, gegen Hannibal und gegen seinen eigenen Kollegen. Dabei sei Hannibal zu besiegen, wenn Rom nur stillsitzt, denn er werde mit jedem Tag schwächer. Wenn Varro aber sofort losschlägt, dann wird bald ein anderer Ort berühmter sein als der Trasimenische See.",
+      "spoken": "Als Paullus aufbricht, soll Fabius ihn gewarnt haben. Er werde gegen zwei Männer kämpfen müssen, gegen Hannibal und gegen seinen eigenen Kollegen. Dabei sei Hannibal zu besiegen, wenn Rom nur stillsitzt, denn er werde mit jedem Tag schwächer. Wenn Varro aber sofort losschlägt, dann wird bald ein anderer Ort berühmter sein als der Trasimenische See.",
+      "seconds": 17.751
+    },
+    {
+      "id": "rat-antwort",
+      "text": "Paullus antwortet, das alles sei wahr, aber nicht leicht zu tun. Wenn es schiefgeht, will er lieber durch die Waffen der Feinde sterben als durch die Stimmen zorniger Bürger. Ob er wirklich so dachte wie Fabius, ist allerdings zweifelhaft. Der Senat will die Entscheidung, und mit diesem Auftrag schickt er Paullus ins Feld.",
+      "spoken": "Paullus antwortet, das alles sei wahr, aber nicht leicht zu tun. Wenn es schiefgeht, will er lieber durch die Waffen der Feinde sterben als durch die Stimmen zorniger Bürger. Ob er wirklich so dachte wie Fabius, ist allerdings zweifelhaft. Der Senat will die Entscheidung, und mit diesem Auftrag schickt er Paullus ins Feld.",
+      "seconds": 15.612
+    },
+    {
+      "id": "falle-wann",
+      "text": "Wann die neuen Konsuln zu ihrem Heer stoßen, erzählen Polybius und Livius verschieden. Livius lässt sie schon bei Geronium auf Hannibal treffen, und bei ihm entgeht Rom dort nur knapp einer Katastrophe.",
+      "spoken": "Wann die neuen Konsuln zu ihrem Heer stoßen, erzählen Polybius und Livius verschieden. Livius lässt sie schon bei Geronium auf Hannibal treffen, und bei ihm entgeht Rom dort nur knapp einer Katastrophe.",
+      "seconds": 10.569
+    },
+    {
+      "id": "falle-lage",
+      "text": "In seiner Erzählung freut sich Hannibal, als er die neuen Truppen sieht, obwohl der Feind nun viel stärker ist als zuvor. Sein Getreide reicht kaum noch für zehn Tage, und rauben kann er nichts mehr, weil alles Korn der Gegend in befestigte Städte gebracht worden ist. Wenn er noch länger warten muss, laufen seine Spanier vor Hunger zu den Römern über. Kämpfen die neuen Konsuln, dann kommt ihm das gerade recht.",
+      "spoken": "In seiner Erzählung freut sich Hannibal, als er die neuen Truppen sieht, obwohl der Feind nun viel stärker ist als zuvor. Sein Getreide reicht kaum noch für zehn Tage, und rauben kann er nichts mehr, weil alles Korn der Gegend in befestigte Städte gebracht worden ist. Wenn er noch länger warten muss, laufen seine Spanier vor Hunger zu den Römern über. Kämpfen die neuen Konsuln, dann kommt ihm das gerade recht.",
+      "seconds": 19.157
+    },
+    {
+      "id": "falle-gefecht",
+      "text": "Zuerst verliert er. Seine Plünderer geraten in ein ungeordnetes Gefecht mit den Römern, und siebzehnhundert von ihnen fallen, während die Römer und ihre Verbündeten nur hundert Mann verlieren. Den Oberbefehl hat an diesem Tag Paullus, und er hält die Verfolger zurück, weil er einen Hinterhalt fürchtet. Varro tobt. Der Krieg, ruft er, hätte heute zu Ende sein können.",
+      "spoken": "Zuerst verliert er. Seine Plünderer geraten in ein ungeordnetes Gefecht mit den Römern, und siebzehnhundert von ihnen fallen, während die Römer und ihre Verbündeten nur hundert Mann verlieren. Den Oberbefehl hat an diesem Tag Paullus, und er hält die Verfolger zurück, weil er einen Hinterhalt fürchtet. Varro tobt. Der Krieg, ruft er, hätte heute zu Ende sein können.",
+      "seconds": 18.083
+    },
+    {
+      "id": "falle-plan",
+      "text": "Hannibal nimmt die Niederlage gelassen hin, denn er kann sie gebrauchen. Er weiß, dass die beiden Konsuln zerstritten sind und dass fast zwei Drittel ihrer Soldaten Rekruten sind, die gerade einen leichten Sieg erlebt haben. In der folgenden Nacht führt er sein Heer hinaus. Es nimmt nichts mit außer seinen Waffen.",
+      "spoken": "Hannibal nimmt die Niederlage gelassen hin, denn er kann sie gebrauchen. Er weiß, dass die beiden Konsuln zerstritten sind und dass fast zwei Drittel ihrer Soldaten Rekruten sind, die gerade einen leichten Sieg erlebt haben. In der folgenden Nacht führt er sein Heer hinaus. Es nimmt nichts mit außer seinen Waffen.",
+      "seconds": 14.373
+    },
+    {
+      "id": "falle-morgen",
+      "text": "Als es hell wird, sind drüben die Posten verschwunden, und eine ungewohnte Stille liegt über dem Lager. Römische Soldaten gehen näher heran und finden niemanden. Bald drängt sich vor den Zelten der Konsuln eine Menge, die ruft, der Feind sei in solcher Hast geflohen, dass er sogar die Zelte stehen gelassen habe. Die Soldaten wollen ihm nach, und das Lager wollen sie sofort plündern.",
+      "spoken": "Als es hell wird, sind drüben die Posten verschwunden, und eine ungewohnte Stille liegt über dem Lager. Römische Soldaten gehen näher heran und finden niemanden. Bald drängt sich vor den Zelten der Konsuln eine Menge, die ruft, der Feind sei in solcher Hast geflohen, dass er sogar die Zelte stehen gelassen habe. Die Soldaten wollen ihm nach, und das Lager wollen sie sofort plündern.",
+      "seconds": 18.412
+    },
+    {
+      "id": "falle-statilius",
+      "text": "Varro steht auf der Seite der Menge. Paullus mahnt zur Vorsicht und kann sich schließlich nur noch helfen, indem er den Offizier Marius Statilius mit einer Reiterschar aus Lukanien vorausschickt. Statilius lässt seine Leute vor dem Wall halten und reitet mit nur zwei Begleitern in das Lager hinein.",
+      "spoken": "Varro steht auf der Seite der Menge. Paullus mahnt zur Vorsicht und kann sich schließlich nur noch helfen, indem er den Offizier Marius Statilius mit einer Reiterschar aus Lukanien vorausschickt. Statilius lässt seine Leute vor dem Wall halten und reitet mit nur zwei Begleitern in das Lager hinein.",
+      "seconds": 14.888
+    },
+    {
+      "id": "falle-bericht",
+      "text": "Er sieht sich gründlich um, und was er findet, passt nicht zu einer Flucht. Die Feuer brennen nur auf der Seite, die den Römern zugewandt ist. Alles, was Wert hat, liegt offen in den Zelten, und das Silber auf den Wegen sieht aus, als hätte es jemand als Köder hingeworfen. Als er zurückkommt, meldet er eine Falle.",
+      "spoken": "Er sieht sich gründlich um, und was er findet, passt nicht zu einer Flucht. Die Feuer brennen nur auf der Seite, die den Römern zugewandt ist. Alles, was Wert hat, liegt offen in den Zelten, und das Silber auf den Wegen sieht aus, als hätte es jemand als Köder hingeworfen. Als er zurückkommt, meldet er eine Falle.",
+      "seconds": 15.136
+    },
+    {
+      "id": "falle-silber",
+      "text": "Seine Warnung bewirkt das Gegenteil. Die Soldaten haben von Silber gehört, und sie schreien, dass sie auch ohne ihre Feldherren losziehen, wenn sie kein Zeichen bekommen. Varro gibt das Zeichen.",
+      "spoken": "Seine Warnung bewirkt das Gegenteil. Die Soldaten haben von Silber gehört, und sie schreien, dass sie auch ohne ihre Feldherren losziehen, wenn sie kein Zeichen bekommen. Varro gibt das Zeichen.",
+      "seconds": 9.563
+    },
+    {
+      "id": "falle-huehner",
+      "text": "Paullus hat unterdessen die heiligen Hühner befragen lassen, und das Vorzeichen ist schlecht. Er lässt es seinem Kollegen melden, der mit den Feldzeichen gerade durch das Tor zieht. Varro ärgert sich, aber er muss an den Konsul Flaminius denken, der erst vor kurzem über solche Zeichen gespottet hat und in der nächsten Schlacht gefallen ist. Er befiehlt die Umkehr.",
+      "spoken": "Paullus hat unterdessen die heiligen Hühner befragen lassen, und das Vorzeichen ist schlecht. Er lässt es seinem Kollegen melden, der mit den Feldzeichen gerade durch das Tor zieht. Varro ärgert sich, aber er muss an den Konsul Flaminius denken, der erst vor kurzem über solche Zeichen gespottet hat und in der nächsten Schlacht gefallen ist. Er befiehlt die Umkehr.",
+      "seconds": 17.437
+    },
+    {
+      "id": "falle-ungehorsam",
+      "text": "Doch die Soldaten, denen er eben noch nachgegeben hat, gehorchen ihm nicht mehr. Ein ganzes Heer will in die Falle laufen, und keiner seiner beiden Feldherren kann es aufhalten.",
+      "spoken": "Doch die Soldaten, denen er eben noch nachgegeben hat, gehorchen ihm nicht mehr. Ein ganzes Heer will in die Falle laufen, und keiner seiner beiden Feldherren kann es aufhalten.",
+      "seconds": 8.528
+    },
+    {
+      "id": "falle-sklaven",
+      "text": "Da hilft ihnen der Zufall. Zwei Sklaven, die im Jahr zuvor beim Futterholen von Numidiern gefangen wurden, sind an diesem Tag entkommen und laufen zu ihren Herren zurück. Man bringt sie vor die Konsuln, und sie berichten, wo Hannibal ist. Hinter den nächsten Hügeln liegt sein ganzes Heer, auf der einen Seite das Fußvolk und auf der anderen die Reiter, und wartet, bis die Römer mit Beute beladen sind.",
+      "spoken": "Da hilft ihnen der Zufall. Zwei Sklaven, die im Jahr zuvor beim Futterholen von Numidiern gefangen wurden, sind an diesem Tag entkommen und laufen zu ihren Herren zurück. Man bringt sie vor die Konsuln, und sie berichten, wo Hannibal ist. Hinter den nächsten Hügeln liegt sein ganzes Heer, auf der einen Seite das Fußvolk und auf der anderen die Reiter, und wartet, bis die Römer mit Beute beladen sind.",
+      "seconds": 19.427
+    },
+    {
+      "id": "falle-deutung",
+      "text": "Erst jetzt gehorcht das Heer seinen Konsuln wieder. Vieles an dieser Geschichte ist unwahrscheinlich, und Livius will damit wohl zeigen, wie ein leichtsinniger Volksführer sein Heer in Gefahr bringt. Bei Polybius streiten die beiden auch, aber nicht darüber, ob sie kämpfen sollen, sondern wann und wo.",
+      "spoken": "Erst jetzt gehorcht das Heer seinen Konsuln wieder. Vieles an dieser Geschichte ist unwahrscheinlich, und Livius will damit wohl zeigen, wie ein leichtsinniger Volksführer sein Heer in Gefahr bringt. Bei Polybius streiten die beiden auch, aber nicht darüber, ob sie kämpfen sollen, sondern wann und wo.",
+      "seconds": 13.422
+    },
+    {
+      "id": "hunger-murren",
+      "text": "Hannibal hat nichts gewonnen, und sein Vorrat geht zu Ende. Im Lager verlangen die Männer laut ihren Sold, und sie klagen über das knappe Brot, bis sie am Ende hungern. Es heißt sogar, er habe daran gedacht, das Fußvolk zurückzulassen und mit den Reitern nach Gallien zu fliehen. Das kann aber auch erfunden sein, um zu zeigen, wie klug das Warten des Fabius war.",
+      "spoken": "Hannibal hat nichts gewonnen, und sein Vorrat geht zu Ende. Im Lager verlangen die Männer laut ihren Sold, und sie klagen über das knappe Brot, bis sie am Ende hungern. Es heißt sogar, er habe daran gedacht, das Fußvolk zurückzulassen und mit den Reitern nach Gallien zu fliehen. Das kann aber auch erfunden sein, um zu zeigen, wie klug das Warten des Fabius war.",
+      "seconds": 18.268
+    },
+    {
+      "id": "hunger-wahl",
+      "text": "In dieser Lage muss er zwei Aufgaben auf einmal lösen. Sein Heer braucht Getreide, und die Römer müssen endlich zur Schlacht gezwungen werden, mit welchem Mittel auch immer. Als die neue Ernte reif wird, findet er einen Ort, an dem er beides bekommen kann.",
+      "spoken": "In dieser Lage muss er zwei Aufgaben auf einmal lösen. Sein Heer braucht Getreide, und die Römer müssen endlich zur Schlacht gezwungen werden, mit welchem Mittel auch immer. Als die neue Ernte reif wird, findet er einen Ort, an dem er beides bekommen kann.",
+      "seconds": 12.517
+    },
+    {
+      "id": "hunger-marsch",
+      "text": "Er bricht in der Nacht auf und lässt wieder Feuer brennen und ein paar Zelte stehen, damit die Römer an einen neuen Hinterhalt glauben und in ihrem Lager bleiben. Dann führt er sein Heer nach Süden in den wärmeren Teil Apuliens, wo früher geerntet wird. Bis die Römer sicher sind, dass er wirklich fort ist, hat er einen Vorsprung.",
+      "spoken": "Er bricht in der Nacht auf und lässt wieder Feuer brennen und ein paar Zelte stehen, damit die Römer an einen neuen Hinterhalt glauben und in ihrem Lager bleiben. Dann führt er sein Heer nach Süden in den wärmeren Teil Apuliens, wo früher geerntet wird. Bis die Römer sicher sind, dass er wirklich fort ist, hat er einen Vorsprung.",
+      "seconds": 16.173
+    },
+    {
+      "id": "cannae-burg",
+      "text": "Sein Ziel ist eine Stadt, die schon in Trümmern liegt. Nur ihre Burg wird noch gebraucht. Dort sammeln die Römer das Getreide aus der Gegend von Canusium, und von dort holt ihr Heer, was es zum Leben braucht. Hannibal nimmt die Burg ein. Die Stadt heißt Cannae.",
+      "spoken": "Sein Ziel ist eine Stadt, die schon in Trümmern liegt. Nur ihre Burg wird noch gebraucht. Dort sammeln die Römer das Getreide aus der Gegend von Canusium, und von dort holt ihr Heer, was es zum Leben braucht. Hannibal nimmt die Burg ein. Die Stadt heißt Cannae.",
+      "seconds": 12.242
+    },
+    {
+      "id": "cannae-folge",
+      "text": "Mit diesem einen Zug hat er das Brot der Römer in der Hand. Außerdem beherrscht der Ort das Land ringsum, und dieses Land ist flach und kahl. Wer hier kämpft, der kämpft in einem Gelände, in dem die stärkeren Reiter den Vorteil haben, und die stärkeren Reiter hat Hannibal.",
+      "spoken": "Mit diesem einen Zug hat er das Brot der Römer in der Hand. Außerdem beherrscht der Ort das Land ringsum, und dieses Land ist flach und kahl. Wer hier kämpft, der kämpft in einem Gelände, in dem die stärkeren Reiter den Vorteil haben, und die stärkeren Reiter hat Hannibal.",
+      "seconds": 12.971
+    },
+    {
+      "id": "befehl-frage",
+      "text": "Im römischen Heer löst die Nachricht große Unruhe aus. Bei Polybius sind Varro und Paullus noch gar nicht dort, und das ist wahrscheinlich richtig. Es führen die Konsuln des Vorjahres, und sie schicken einen Boten nach dem anderen nach Rom und fragen, was sie tun sollen. Wenn sie näher heranrücken, können sie der Schlacht nicht mehr ausweichen. Bleiben sie fern, dann wird das Land weiter geplündert, und die Verbündeten sind schon jetzt unruhig.",
+      "spoken": "Im römischen Heer löst die Nachricht große Unruhe aus. Bei Polybius sind Varro und Paullus noch gar nicht dort, und das ist wahrscheinlich richtig. Es führen die Konsuln des Vorjahres, und sie schicken einen Boten nach dem anderen nach Rom und fragen, was sie tun sollen. Wenn sie näher heranrücken, können sie der Schlacht nicht mehr ausweichen. Bleiben sie fern, dann wird das Land weiter geplündert, und die Verbündeten sind schon jetzt unruhig.",
+      "seconds": 20.161
+    },
+    {
+      "id": "befehl-senat",
+      "text": "Der Senat beschließt die Schlacht. Die Befehlshaber sollen nur noch warten, bis die neuen Konsuln mit ihren Legionen eintreffen. Paullus, auf den die Stadt ihre größten Hoffnungen setzt, soll eine günstige Gelegenheit suchen und dann um alles kämpfen.",
+      "spoken": "Der Senat beschließt die Schlacht. Die Befehlshaber sollen nur noch warten, bis die neuen Konsuln mit ihren Legionen eintreffen. Paullus, auf den die Stadt ihre größten Hoffnungen setzt, soll eine günstige Gelegenheit suchen und dann um alles kämpfen.",
+      "seconds": 12.926
+    },
+    {
+      "id": "befehl-rede",
+      "text": "Als alle vereint sind, spricht Paullus zu den Soldaten, weil die früheren Niederlagen noch auf ihnen lasten. Damals, sagt er, haben ungeübte Männer gegen einen Feind gekämpft, den sie nie zuvor gesehen hatten. Jetzt aber kennen sie ihn seit zwei Jahren, und sie sind fast doppelt so viele.",
+      "spoken": "Als alle vereint sind, spricht Paullus zu den Soldaten, weil die früheren Niederlagen noch auf ihnen lasten. Damals, sagt er, haben ungeübte Männer gegen einen Feind gekämpft, den sie nie zuvor gesehen hatten. Jetzt aber kennen sie ihn seit zwei Jahren, und sie sind fast doppelt so viele.",
+      "seconds": 14.146
+    },
+    {
+      "id": "ende-ebene",
+      "text": "Am nächsten Morgen brechen sie auf, und am zweiten Tag sehen sie den Feind. Ungefähr neun Kilometer vor ihm schlagen sie ihr Lager auf. Paullus blickt über das flache, kahle Land und will hier nicht kämpfen, weil Hannibal die stärkeren Reiter hat. Varro hat dem Volk ein schnelles Ende des Krieges versprochen, und er will es.",
+      "spoken": "Am nächsten Morgen brechen sie auf, und am zweiten Tag sehen sie den Feind. Ungefähr neun Kilometer vor ihm schlagen sie ihr Lager auf. Paullus blickt über das flache, kahle Land und will hier nicht kämpfen, weil Hannibal die stärkeren Reiter hat. Varro hat dem Volk ein schnelles Ende des Krieges versprochen, und er will es.",
+      "seconds": 16.481
+    },
+    {
+      "id": "ende-wechsel",
+      "text": "Der Senat will die Entscheidung, und Hannibal will sie auch. Über den Ort aber streiten die beiden Konsuln, und keiner von ihnen steht über dem anderen. Wenn beide beim Heer sind, führt jeder es abwechselnd einen Tag lang. Morgen ist Varro an der Reihe.",
+      "spoken": "Der Senat will die Entscheidung, und Hannibal will sie auch. Über den Ort aber streiten die beiden Konsuln, und keiner von ihnen steht über dem anderen. Wenn beide beim Heer sind, führt jeder es abwechselnd einen Tag lang. Morgen ist Varro an der Reihe.",
+      "seconds": 12.317
+    }
+  ]
+}

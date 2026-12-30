@@ -1,0 +1,1009 @@
+{
+  "script": "der-weg-nach-cannae-b",
+  "hash": "8e5f79876f20f19a7fa26889a551d2622baac2a0ff5a6303317c7c3deacceac1",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "auftakt-lager",
+      "n": 1,
+      "text": "An einem Morgen im Jahr 216 vor Christus bleibt es in Hannibals Lager still.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [1] dawn and silence, year from Goldsworthy p200"
+    },
+    {
+      "beat": "auftakt-lager",
+      "n": 2,
+      "text": "Die Feuer brennen noch, die Zelte stehen offen, und auf den Wegen liegt Silber.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [2], [6] fires, open tents, silver on paths"
+    },
+    {
+      "beat": "auftakt-lager",
+      "n": 3,
+      "text": "Menschen sind nirgends zu sehen.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [2] camp found deserted"
+    },
+    {
+      "beat": "auftakt-tor",
+      "n": 1,
+      "text": "Gegenüber lagern die beiden neuen Konsuln Roms mit einem Heer, das Hannibal endlich schlagen soll.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 both consuls present, Goldsworthy p200 and Polybius 3.107 battle intended"
+    },
+    {
+      "beat": "auftakt-tor",
+      "n": 2,
+      "text": "So erzählt es Livius.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 tells it, Goldsworthy p201 confirms attribution"
+    },
+    {
+      "beat": "auftakt-tor",
+      "n": 3,
+      "text": "Die Soldaten wollen das verlassene Lager plündern, und einer der Konsuln gibt ihnen das Zeichen zum Aufbruch.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [3], [7] plunder wanted, Varro gives the signal"
+    },
+    {
+      "beat": "auftakt-tor",
+      "n": 4,
+      "text": "Wohin der Feind verschwunden ist, haben sie noch nicht herausgefunden.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [11] hiding place only revealed later"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge neun: Der Weg nach Cannae.",
+      "verdict": "supported",
+      "reason": "label, Pol. 3.107 the move from Geronium to Cannae"
+    },
+    {
+      "beat": "winter-lage",
+      "n": 1,
+      "text": "Einige Monate früher, im Winter, liegt Hannibal bei einem ärmlichen Ort in Apulien, der Geronium heißt.",
+      "verdict": "supported",
+      "reason": "Livy 22.32 [4] winter at Gereonium, 22.39 [16] poor Apulian place"
+    },
+    {
+      "beat": "winter-lage",
+      "n": 2,
+      "text": "Er hat die Römer an der Trebia und am Trasimenischen See geschlagen und steht noch immer in Italien.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p200 both defeats, Hannibal still in Apulia"
+    },
+    {
+      "beat": "winter-lage",
+      "n": 3,
+      "text": "Ein römisches Heer lagert ihm gegenüber und beobachtet ihn, aber es greift nicht an.",
+      "verdict": "supported",
+      "reason": "Polybius 3.107 camps facing, Goldsworthy p200 watching warily"
+    },
+    {
+      "beat": "winter-fabius",
+      "n": 1,
+      "text": "So vorsichtig hat auch Fabius den Krieg geführt, als er Diktator war.",
+      "verdict": "supported",
+      "reason": "Polybius 3.89 Fabius avoids risk, Goldsworthy p200 dictatorship"
+    },
+    {
+      "beat": "winter-fabius",
+      "n": 2,
+      "text": "Eine Schlacht wollte er nicht wagen, weil Hannibals Männer seit ihrer Jugend Krieg führten und schon zweimal hintereinander gesiegt hatten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.89 trained since youth, two successive victories"
+    },
+    {
+      "beat": "winter-fabius",
+      "n": 3,
+      "text": "Er verließ sich auf das, wovon Rom mehr besitzt als Hannibal, nämlich Vorräte und Menschen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.89 advantage in provisions and men"
+    },
+    {
+      "beat": "winter-konsuln",
+      "n": 1,
+      "text": "Nach ihm haben die Konsuln des Jahres 217 es im Herbst genauso gemacht.",
+      "verdict": "supported",
+      "reason": "Livy 22.32 [1] consuls use Fabius' methods in autumn"
+    },
+    {
+      "beat": "winter-konsuln",
+      "n": 2,
+      "text": "Wenn Hannibals Leute ausrückten, um Getreide zu holen, fielen die Römer an günstigen Stellen über sie her, doch zur großen Schlacht traten sie nie an.",
+      "verdict": "supported",
+      "reason": "Livy 22.32 [2] foragers attacked, general battle avoided"
+    },
+    {
+      "beat": "winter-konsuln",
+      "n": 3,
+      "text": "Bald war die Not so groß, dass Hannibal nach Gallien zurückgekehrt wäre, wenn das nicht wie eine Flucht ausgesehen hätte.",
+      "verdict": "supported",
+      "reason": "Livy 22.32 [3] want, Gaul, fear of seeming flight"
+    },
+    {
+      "beat": "winter-konsuln",
+      "n": 4,
+      "text": "So jedenfalls stellt es Livius dar.",
+      "verdict": "supported",
+      "reason": "Livy 22.32 [1]-[3] is indeed the source"
+    },
+    {
+      "beat": "winter-zeit",
+      "n": 1,
+      "text": "Die Zeit arbeitet also gegen ihn.",
+      "verdict": "supported",
+      "reason": "Livy 22.39 [11] and [15] time strengthens Rome and weakens him"
+    },
+    {
+      "beat": "winter-zeit",
+      "n": 2,
+      "text": "Er steht in einem feindlichen Land, und Nachschub und Geld bekommt er nicht.",
+      "verdict": "supported",
+      "reason": "Livy 22.39 [13] and [15]"
+    },
+    {
+      "beat": "winter-zeit",
+      "n": 3,
+      "text": "Von dem Heer, das er in Spanien über den Ebro geführt hat, soll kaum noch ein Drittel übrig sein.",
+      "verdict": "supported",
+      "reason": "Livy 22.39 [14], soll marks it as reported"
+    },
+    {
+      "beat": "winter-zeit",
+      "n": 4,
+      "text": "Was er braucht, ist eine Schlacht, und gerade die verweigert ihm Rom.",
+      "verdict": "supported",
+      "reason": "Livy 22.32 [2] he seeks a full battle, the consuls do not enter one"
+    },
+    {
+      "beat": "rom-gold",
+      "n": 1,
+      "text": "Aber auch für Rom ist das Warten teuer, denn der Krieg leert die Staatskasse.",
+      "verdict": "supported",
+      "reason": "Livy 22.32 [5] treasury drained by war"
+    },
+    {
+      "beat": "rom-gold",
+      "n": 2,
+      "text": "Die Verbündeten wissen es und wollen helfen.",
+      "verdict": "supported",
+      "reason": "Livy 22.32 [5]-[7] and 22.37 [3]-[4] allies offer help"
+    },
+    {
+      "beat": "rom-gold",
+      "n": 3,
+      "text": "Neapel bietet dem Senat vierzig schwere goldene Schalen an, und König Hieron von Syrakus schickt Getreide, tausend Bogenschützen und Schleuderer und eine goldene Siegesgöttin.",
+      "verdict": "supported",
+      "reason": "Livy 22.32 [4] forty bowls, 22.37 [5]-[8] Hiero's gifts"
+    },
+    {
+      "beat": "rom-felder",
+      "n": 1,
+      "text": "Einen Sieg könnte Rom gebrauchen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p200 earlier defeats and expected confrontation"
+    },
+    {
+      "beat": "rom-felder",
+      "n": 2,
+      "text": "Hannibals Heer hat die Felder Italiens verwüstet, und besonders die Soldaten der Verbündeten brennen darauf, sich dafür zu rächen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p200 devastated fields, allied soldiers desperate for revenge"
+    },
+    {
+      "beat": "rom-felder",
+      "n": 3,
+      "text": "Auch in der Stadt sind viele das Abwarten leid.",
+      "verdict": "supported",
+      "reason": "Livy 22.34 [2]-[7] common people behind Varro against the drawn out war"
+    },
+    {
+      "beat": "wahl-rede",
+      "n": 1,
+      "text": "So wird aus der Wahl der neuen Konsuln ein Streit darüber, wie man diesen Krieg führen soll.",
+      "verdict": "supported",
+      "reason": "Livy 22.34 [1] fierce contest, [4]-[11] about the conduct of the war"
+    },
+    {
+      "beat": "wahl-rede",
+      "n": 2,
+      "text": "Ein Volkstribun ruft, die Adligen hätten Hannibal nach Italien geholt, und sie zögen den Krieg mit Absicht in die Länge, obwohl man ihn längst beenden könnte.",
+      "verdict": "supported",
+      "reason": "Livy 22.34 [2]-[4] the tribune's charge"
+    },
+    {
+      "beat": "wahl-rede",
+      "n": 3,
+      "text": "Aufhören werde er erst, wenn ein Mann aus dem Volk Konsul wird, der keine berühmten Vorfahren hat.",
+      "verdict": "supported",
+      "reason": "Livy 22.34 [7] a true plebeian and new man as consul"
+    },
+    {
+      "beat": "wahl-varro",
+      "n": 1,
+      "text": "Der Mann, den er meint, heißt Gaius Terentius Varro.",
+      "verdict": "supported",
+      "reason": "Livy 22.34 [2]-[3] tribune campaigns for Varro"
+    },
+    {
+      "beat": "wahl-varro",
+      "n": 2,
+      "text": "Im Jahr zuvor hat er sich öffentlich dafür eingesetzt, dass der ungeduldige Reiterführer Minucius genauso viel befehlen darf wie Fabius.",
+      "verdict": "supported",
+      "reason": "Livy 22.25 [10], [18] Varro backs the bill, Goldsworthy p199 agrees"
+    },
+    {
+      "beat": "wahl-varro",
+      "n": 3,
+      "text": "Man erzählt sich, sein Vater sei Metzger gewesen, aber solche Geschichten gehören in Rom zum politischen Streit und sind wohl nicht ernst zu nehmen.",
+      "verdict": "supported",
+      "reason": "Livy 22.25 [19] butcher rumour, Goldsworthy p199 dismisses it"
+    },
+    {
+      "beat": "wahl-varro",
+      "n": 4,
+      "text": "Varro gewinnt die Wahl, und zwar als einziger von sechs Bewerbern.",
+      "verdict": "supported",
+      "reason": "Livy 22.35 [1]-[2] five rivals named, Varro alone elected"
+    },
+    {
+      "beat": "wahl-paullus",
+      "n": 1,
+      "text": "Jetzt suchen die Adligen einen zweiten Konsul, der ihm gewachsen ist.",
+      "verdict": "supported",
+      "reason": "Livy 22.35 [3]-[4] nobles seek a match for Varro"
+    },
+    {
+      "beat": "wahl-paullus",
+      "n": 2,
+      "text": "Lucius Aemilius Paullus hat dieses Amt schon einmal gehabt und in Illyrien gesiegt.",
+      "verdict": "supported",
+      "reason": "Livy 22.35 [3] earlier consulship, Goldsworthy p199 Illyrian success"
+    },
+    {
+      "beat": "wahl-paullus",
+      "n": 3,
+      "text": "Danach wäre er wegen eines Skandals beinahe verurteilt worden, und er sträubt sich lange, bevor er sich überreden lässt.",
+      "verdict": "supported",
+      "reason": "Livy 22.35 [3] near condemnation and long refusal, Goldsworthy p199 scandal"
+    },
+    {
+      "beat": "wahl-paullus",
+      "n": 4,
+      "text": "Livius macht aus den beiden von Anfang an Gegner.",
+      "verdict": "supported",
+      "reason": "Livy 22.35 [4] given as opponent, not colleague"
+    },
+    {
+      "beat": "wahl-paullus",
+      "n": 5,
+      "text": "Wahrscheinlich ist das nicht, denn Varro selbst hat die Wahl seines Kollegen geleitet.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p199 hostility unlikely, Varro presided over the vote"
+    },
+    {
+      "beat": "heer-zahl",
+      "n": 1,
+      "text": "Dann trifft der Senat eine Entscheidung, die es in Rom noch nie gegeben hat.",
+      "verdict": "supported",
+      "reason": "Pol. 3.107 [9] never done before"
+    },
+    {
+      "beat": "heer-zahl",
+      "n": 2,
+      "text": "In einem gewöhnlichen Jahr hebt die Stadt vier Legionen aus, und die meisten Kriege gewinnt sie mit zweien.",
+      "verdict": "supported",
+      "reason": "Pol. 3.107 [10] and [14] four a year, most wars settled with two"
+    },
+    {
+      "beat": "heer-zahl",
+      "n": 3,
+      "text": "Diesmal sollen acht Legionen gemeinsam kämpfen, und jede ist größer als sonst.",
+      "verdict": "supported",
+      "reason": "Pol. 3.107 [9]-[11] and [15] eight together, each raised in number"
+    },
+    {
+      "beat": "heer-zahl",
+      "n": 4,
+      "text": "Mit den Verbündeten sind das rund achtzigtausend Mann zu Fuß und sechstausend Reiter, während Hannibal vierzigtausend Mann zu Fuß und zehntausend Reiter hat.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p200 all four figures"
+    },
+    {
+      "beat": "heer-sinn",
+      "n": 1,
+      "text": "Ein solches Heer ist nicht für das Warten gemacht.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p200 the old strategy did not need so large a force"
+    },
+    {
+      "beat": "heer-sinn",
+      "n": 2,
+      "text": "Um Hannibal nur zu beobachten, wie Fabius es getan hat, braucht man nicht so viele Männer, und an einem Ort sind sie auf die Dauer kaum zu ernähren.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p200 supply problems, p201 hard to feed when concentrated"
+    },
+    {
+      "beat": "heer-sinn",
+      "n": 3,
+      "text": "Wer sie aufstellt, der will die Schlacht.",
+      "verdict": "supported",
+      "reason": "Pol. 3.107 [7] and 3.108 resolved on battle"
+    },
+    {
+      "beat": "heer-einsatz",
+      "n": 1,
+      "text": "Damit setzt Rom fast alles auf eine einzige Schlacht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.109 existence at stake, 3.107 eight legions committed"
+    },
+    {
+      "beat": "heer-einsatz",
+      "n": 2,
+      "text": "Paullus wird es den Soldaten später selbst sagen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.109 speech of Aemilius to the troops"
+    },
+    {
+      "beat": "heer-einsatz",
+      "n": 3,
+      "text": "Es geht nicht um ein paar Legionen, sondern um das ganze Dasein der Stadt, denn wenn dieses Heer verliert, dann hat sie nichts mehr, womit sie noch siegen könnte.",
+      "verdict": "supported",
+      "reason": "Polybius 3.109 existence risked, no further reserves"
+    },
+    {
+      "beat": "heer-auszug",
+      "n": 1,
+      "text": "Viele Senatoren und ihre Söhne ziehen selbst mit, und auch Minucius ist wieder dabei, jetzt als Offizier einer Legion.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p200 senators, sons, Minucius as tribune"
+    },
+    {
+      "beat": "heer-auszug",
+      "n": 2,
+      "text": "Bevor sie losmarschieren, müssen die Soldaten zum ersten Mal vor ihren Offizieren einen Eid ablegen, den sie einander bis dahin nur freiwillig geschworen haben.",
+      "verdict": "supported",
+      "reason": "Livy 22.38 [2]-[5] oath before the tribunes in place of the voluntary one"
+    },
+    {
+      "beat": "heer-auszug",
+      "n": 3,
+      "text": "Sie werden nicht fliehen, und sie werden ihre Reihe nur verlassen, um eine Waffe zu holen, einen Feind zu treffen oder einen Mitbürger zu retten.",
+      "verdict": "supported",
+      "reason": "Livy 22.38 [4] three permitted reasons"
+    },
+    {
+      "beat": "rat-varro",
+      "n": 1,
+      "text": "Varro verspricht dem Volk, den Krieg an dem Tag zu beenden, an dem er den Feind zu Gesicht bekommt.",
+      "verdict": "supported",
+      "reason": "Livy 22.38 [6]-[7]"
+    },
+    {
+      "beat": "rat-varro",
+      "n": 2,
+      "text": "Paullus hält nur eine einzige Rede.",
+      "verdict": "supported",
+      "reason": "Livy 22.38 [8] a single speech"
+    },
+    {
+      "beat": "rat-varro",
+      "n": 3,
+      "text": "Er wundere sich, sagt er, wie ein Feldherr schon in der Stadt wissen kann, was er im Feld tun muss, bevor er sein eigenes Heer, das des Gegners und das Gelände kennt.",
+      "verdict": "supported",
+      "reason": "Livy 22.38 [9]"
+    },
+    {
+      "beat": "rat-fabius",
+      "n": 1,
+      "text": "Als Paullus aufbricht, soll Fabius ihn gewarnt haben.",
+      "verdict": "supported",
+      "reason": "Livy 22.38 [13]"
+    },
+    {
+      "beat": "rat-fabius",
+      "n": 2,
+      "text": "Er werde gegen zwei Männer kämpfen müssen, gegen Hannibal und gegen seinen eigenen Kollegen.",
+      "verdict": "supported",
+      "reason": "Livy 22.39 [4]-[5] and [18]"
+    },
+    {
+      "beat": "rat-fabius",
+      "n": 3,
+      "text": "Dabei sei Hannibal zu besiegen, wenn Rom nur stillsitzt, denn er werde mit jedem Tag schwächer.",
+      "verdict": "supported",
+      "reason": "Livy 22.39 [15]"
+    },
+    {
+      "beat": "rat-fabius",
+      "n": 4,
+      "text": "Wenn Varro aber sofort losschlägt, dann wird bald ein anderer Ort berühmter sein als der Trasimenische See.",
+      "verdict": "supported",
+      "reason": "Livy 22.39 [8]"
+    },
+    {
+      "beat": "rat-antwort",
+      "n": 1,
+      "text": "Paullus antwortet, das alles sei wahr, aber nicht leicht zu tun.",
+      "verdict": "supported",
+      "reason": "Livy 22.40 [1]"
+    },
+    {
+      "beat": "rat-antwort",
+      "n": 2,
+      "text": "Wenn es schiefgeht, will er lieber durch die Waffen der Feinde sterben als durch die Stimmen zorniger Bürger.",
+      "verdict": "supported",
+      "reason": "Livy 22.40 [3]"
+    },
+    {
+      "beat": "rat-antwort",
+      "n": 3,
+      "text": "Ob er wirklich so dachte wie Fabius, ist allerdings zweifelhaft.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p199 no good reason to see him as a follower of Fabius"
+    },
+    {
+      "beat": "rat-antwort",
+      "n": 4,
+      "text": "Der Senat will die Entscheidung, und mit diesem Auftrag schickt er Paullus ins Feld.",
+      "verdict": "supported",
+      "reason": "Pol. 3.107 and 3.108 battle resolved, Aemilius instructed"
+    },
+    {
+      "beat": "falle-wann",
+      "n": 1,
+      "text": "Wann die neuen Konsuln zu ihrem Heer stoßen, erzählen Polybius und Livius verschieden.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p200-p201 contrasts both writers on the arrival"
+    },
+    {
+      "beat": "falle-wann",
+      "n": 2,
+      "text": "Livius lässt sie schon bei Geronium auf Hannibal treffen, und bei ihm entgeht Rom dort nur knapp einer Katastrophe.",
+      "verdict": "supported",
+      "reason": "Livy 22.40, 22.44 [1] Geronium, 22.42 [10] looming disaster averted"
+    },
+    {
+      "beat": "falle-lage",
+      "n": 1,
+      "text": "In seiner Erzählung freut sich Hannibal, als er die neuen Truppen sieht, obwohl der Feind nun viel stärker ist als zuvor.",
+      "verdict": "supported",
+      "reason": "Livy 22.40 [7] rejoices although enemy grew by half"
+    },
+    {
+      "beat": "falle-lage",
+      "n": 2,
+      "text": "Sein Getreide reicht kaum noch für zehn Tage, und rauben kann er nichts mehr, weil alles Korn der Gegend in befestigte Städte gebracht worden ist.",
+      "verdict": "supported",
+      "reason": "Livy 22.40 [8]-[9] ten days' corn, rest in fortified towns"
+    },
+    {
+      "beat": "falle-lage",
+      "n": 3,
+      "text": "Wenn er noch länger warten muss, laufen seine Spanier vor Hunger zu den Römern über.",
+      "verdict": "supported",
+      "reason": "Livy 22.40 [9] Spaniards would have deserted from hunger"
+    },
+    {
+      "beat": "falle-lage",
+      "n": 4,
+      "text": "Kämpfen die neuen Konsuln, dann kommt ihm das gerade recht.",
+      "verdict": "supported",
+      "reason": "Livy 22.40 [7] joy at arrival, 22.44 [4] hopes for battle"
+    },
+    {
+      "beat": "falle-gefecht",
+      "n": 1,
+      "text": "Zuerst verliert er.",
+      "verdict": "supported",
+      "reason": "Livy 22.41 [1]-[2] the clash goes against the Carthaginians"
+    },
+    {
+      "beat": "falle-gefecht",
+      "n": 2,
+      "text": "Seine Plünderer geraten in ein ungeordnetes Gefecht mit den Römern, und siebzehnhundert von ihnen fallen, während die Römer und ihre Verbündeten nur hundert Mann verlieren.",
+      "verdict": "supported",
+      "reason": "Livy 22.41 [1]-[2] disorderly fight, 1700 against at most 100"
+    },
+    {
+      "beat": "falle-gefecht",
+      "n": 3,
+      "text": "Den Oberbefehl hat an diesem Tag Paullus, und er hält die Verfolger zurück, weil er einen Hinterhalt fürchtet.",
+      "verdict": "supported",
+      "reason": "Livy 22.41 [2] Paullus commands, fears ambush, stops pursuit"
+    },
+    {
+      "beat": "falle-gefecht",
+      "n": 4,
+      "text": "Varro tobt.",
+      "verdict": "supported",
+      "reason": "Livy 22.41 [3] Varro indignant and shouting"
+    },
+    {
+      "beat": "falle-gefecht",
+      "n": 5,
+      "text": "Der Krieg, ruft er, hätte heute zu Ende sein können.",
+      "verdict": "supported",
+      "reason": "Livy 22.41 [3] war could have been ended"
+    },
+    {
+      "beat": "falle-plan",
+      "n": 1,
+      "text": "Hannibal nimmt die Niederlage gelassen hin, denn er kann sie gebrauchen.",
+      "verdict": "supported",
+      "reason": "Livy 22.41 [4] little troubled, rather pleased"
+    },
+    {
+      "beat": "falle-plan",
+      "n": 2,
+      "text": "Er weiß, dass die beiden Konsuln zerstritten sind und dass fast zwei Drittel ihrer Soldaten Rekruten sind, die gerade einen leichten Sieg erlebt haben.",
+      "verdict": "supported",
+      "reason": "Livy 22.41 [5] discordant commanders, two thirds recruits, [1]-[2] the easy win"
+    },
+    {
+      "beat": "falle-plan",
+      "n": 3,
+      "text": "In der folgenden Nacht führt er sein Heer hinaus.",
+      "verdict": "supported",
+      "reason": "Livy 22.41 [6] the following night"
+    },
+    {
+      "beat": "falle-plan",
+      "n": 4,
+      "text": "Es nimmt nichts mit außer seinen Waffen.",
+      "verdict": "supported",
+      "reason": "Livy 22.41 [6] only their weapons"
+    },
+    {
+      "beat": "falle-morgen",
+      "n": 1,
+      "text": "Als es hell wird, sind drüben die Posten verschwunden, und eine ungewohnte Stille liegt über dem Lager.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [1] daybreak, outposts gone, unusual silence"
+    },
+    {
+      "beat": "falle-morgen",
+      "n": 2,
+      "text": "Römische Soldaten gehen näher heran und finden niemanden.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [1]-[2] approach and discovery of emptiness"
+    },
+    {
+      "beat": "falle-morgen",
+      "n": 3,
+      "text": "Bald drängt sich vor den Zelten der Konsuln eine Menge, die ruft, der Feind sei in solcher Hast geflohen, dass er sogar die Zelte stehen gelassen habe.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [2] crowd at consuls' tents reports hasty flight"
+    },
+    {
+      "beat": "falle-morgen",
+      "n": 4,
+      "text": "Die Soldaten wollen ihm nach, und das Lager wollen sie sofort plündern.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [3] demand for pursuit and immediate plunder"
+    },
+    {
+      "beat": "falle-statilius",
+      "n": 1,
+      "text": "Varro steht auf der Seite der Menge.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [3], [4] and [7]"
+    },
+    {
+      "beat": "falle-statilius",
+      "n": 2,
+      "text": "Paullus mahnt zur Vorsicht und kann sich schließlich nur noch helfen, indem er den Offizier Marius Statilius mit einer Reiterschar aus Lukanien vorausschickt.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [4] urges caution and at last sends Statilius with a Lucanian troop"
+    },
+    {
+      "beat": "falle-statilius",
+      "n": 3,
+      "text": "Statilius lässt seine Leute vor dem Wall halten und reitet mit nur zwei Begleitern in das Lager hinein.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [5] others halted, two horsemen with him"
+    },
+    {
+      "beat": "falle-bericht",
+      "n": 1,
+      "text": "Er sieht sich gründlich um, und was er findet, passt nicht zu einer Flucht.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [5]"
+    },
+    {
+      "beat": "falle-bericht",
+      "n": 2,
+      "text": "Die Feuer brennen nur auf der Seite, die den Römern zugewandt ist.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [6] fires on the side facing the enemy"
+    },
+    {
+      "beat": "falle-bericht",
+      "n": 3,
+      "text": "Alles, was Wert hat, liegt offen in den Zelten, und das Silber auf den Wegen sieht aus, als hätte es jemand als Köder hingeworfen.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [6] open tents, valuables in reach, silver as if thrown for bait"
+    },
+    {
+      "beat": "falle-bericht",
+      "n": 4,
+      "text": "Als er zurückkommt, meldet er eine Falle.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [5]"
+    },
+    {
+      "beat": "falle-silber",
+      "n": 1,
+      "text": "Seine Warnung bewirkt das Gegenteil.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [7] the report inflamed their greed"
+    },
+    {
+      "beat": "falle-silber",
+      "n": 2,
+      "text": "Die Soldaten haben von Silber gehört, und sie schreien, dass sie auch ohne ihre Feldherren losziehen, wenn sie kein Zeichen bekommen.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [6]-[7]"
+    },
+    {
+      "beat": "falle-silber",
+      "n": 3,
+      "text": "Varro gibt das Zeichen.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [7]"
+    },
+    {
+      "beat": "falle-huehner",
+      "n": 1,
+      "text": "Paullus hat unterdessen die heiligen Hühner befragen lassen, und das Vorzeichen ist schlecht.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [8] sacred chickens withhold approval"
+    },
+    {
+      "beat": "falle-huehner",
+      "n": 2,
+      "text": "Er lässt es seinem Kollegen melden, der mit den Feldzeichen gerade durch das Tor zieht.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [8] message reaches Varro at the gate"
+    },
+    {
+      "beat": "falle-huehner",
+      "n": 3,
+      "text": "Varro ärgert sich, aber er muss an den Konsul Flaminius denken, der erst vor kurzem über solche Zeichen gespottet hat und in der nächsten Schlacht gefallen ist.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [9] Flaminius recalled, 22.3 [13] mockery, 22.6 [4] death"
+    },
+    {
+      "beat": "falle-huehner",
+      "n": 4,
+      "text": "Er befiehlt die Umkehr.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [10] Varro orders the standards back"
+    },
+    {
+      "beat": "falle-ungehorsam",
+      "n": 1,
+      "text": "Doch die Soldaten, denen er eben noch nachgegeben hat, gehorchen ihm nicht mehr.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [10], [12] soldiers disobey after earlier indulgence"
+    },
+    {
+      "beat": "falle-ungehorsam",
+      "n": 2,
+      "text": "Ein ganzes Heer will in die Falle laufen, und keiner seiner beiden Feldherren kann es aufhalten.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [10]-[12] ambush waiting, consuls without control until slaves arrive"
+    },
+    {
+      "beat": "falle-sklaven",
+      "n": 1,
+      "text": "Da hilft ihnen der Zufall.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [10] by chance"
+    },
+    {
+      "beat": "falle-sklaven",
+      "n": 2,
+      "text": "Zwei Sklaven, die im Jahr zuvor beim Futterholen von Numidiern gefangen wurden, sind an diesem Tag entkommen und laufen zu ihren Herren zurück.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [11] caught among the foragers under the consuls before, escaped that day"
+    },
+    {
+      "beat": "falle-sklaven",
+      "n": 3,
+      "text": "Man bringt sie vor die Konsuln, und sie berichten, wo Hannibal ist.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [11]"
+    },
+    {
+      "beat": "falle-sklaven",
+      "n": 4,
+      "text": "Hinter den nächsten Hügeln liegt sein ganzes Heer, auf der einen Seite das Fußvolk und auf der anderen die Reiter, und wartet, bis die Römer mit Beute beladen sind.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [11] whole army behind the nearest hills, 22.41 [7]-[8] foot on one side, horse on the other"
+    },
+    {
+      "beat": "falle-deutung",
+      "n": 1,
+      "text": "Erst jetzt gehorcht das Heer seinen Konsuln wieder.",
+      "verdict": "supported",
+      "reason": "Livy 22.42 [12] consuls regain authority through the slaves' arrival"
+    },
+    {
+      "beat": "falle-deutung",
+      "n": 2,
+      "text": "Vieles an dieser Geschichte ist unwahrscheinlich, und Livius will damit wohl zeigen, wie ein leichtsinniger Volksführer sein Heer in Gefahr bringt.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p201 account implausible, p199 Livy's demagogue theme, marked wohl"
+    },
+    {
+      "beat": "falle-deutung",
+      "n": 3,
+      "text": "Bei Polybius streiten die beiden auch, aber nicht darüber, ob sie kämpfen sollen, sondern wann und wo.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p200 dispute over when and where, Polybius 3.110 fits"
+    },
+    {
+      "beat": "hunger-murren",
+      "n": 1,
+      "text": "Hannibal hat nichts gewonnen, und sein Vorrat geht zu Ende.",
+      "verdict": "supported",
+      "reason": "Livy 22.43 [1]-[2] returns without result, corn scarce"
+    },
+    {
+      "beat": "hunger-murren",
+      "n": 2,
+      "text": "Im Lager verlangen die Männer laut ihren Sold, und sie klagen über das knappe Brot, bis sie am Ende hungern.",
+      "verdict": "supported",
+      "reason": "Livy 22.43 [3] pay demanded, scarcity, finally hunger"
+    },
+    {
+      "beat": "hunger-murren",
+      "n": 3,
+      "text": "Es heißt sogar, er habe daran gedacht, das Fußvolk zurückzulassen und mit den Reitern nach Gallien zu fliehen.",
+      "verdict": "supported",
+      "reason": "Livy 22.43 [4] reported idea of fleeing with cavalry"
+    },
+    {
+      "beat": "hunger-murren",
+      "n": 4,
+      "text": "Das kann aber auch erfunden sein, um zu zeigen, wie klug das Warten des Fabius war.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p203 possibly meant to stress Fabius' wisdom"
+    },
+    {
+      "beat": "hunger-wahl",
+      "n": 1,
+      "text": "In dieser Lage muss er zwei Aufgaben auf einmal lösen.",
+      "verdict": "supported",
+      "reason": "Livy 22.43 [2]-[5] grain shortage, Pol. 3.107 the wish to force a battle"
+    },
+    {
+      "beat": "hunger-wahl",
+      "n": 2,
+      "text": "Sein Heer braucht Getreide, und die Römer müssen endlich zur Schlacht gezwungen werden, mit welchem Mittel auch immer.",
+      "verdict": "supported",
+      "reason": "same passages"
+    },
+    {
+      "beat": "hunger-wahl",
+      "n": 3,
+      "text": "Als die neue Ernte reif wird, findet er einen Ort, an dem er beides bekommen kann.",
+      "verdict": "supported",
+      "reason": "Pol. 3.107 moves at the new harvest and seizes the store"
+    },
+    {
+      "beat": "hunger-marsch",
+      "n": 1,
+      "text": "Er bricht in der Nacht auf und lässt wieder Feuer brennen und ein paar Zelte stehen, damit die Römer an einen neuen Hinterhalt glauben und in ihrem Lager bleiben.",
+      "verdict": "supported",
+      "reason": "Livy 22.43 [6]"
+    },
+    {
+      "beat": "hunger-marsch",
+      "n": 2,
+      "text": "Dann führt er sein Heer nach Süden in den wärmeren Teil Apuliens, wo früher geerntet wird.",
+      "verdict": "supported",
+      "reason": "Livy 22.43 [5] warmer and earlier harvest, Goldsworthy p200 south"
+    },
+    {
+      "beat": "hunger-marsch",
+      "n": 3,
+      "text": "Bis die Römer sicher sind, dass er wirklich fort ist, hat er einen Vorsprung.",
+      "verdict": "supported",
+      "reason": "Livy 22.43 [7] scouts first, then the column seen far off"
+    },
+    {
+      "beat": "cannae-burg",
+      "n": 1,
+      "text": "Sein Ziel ist eine Stadt, die schon in Trümmern liegt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.107 town already in ruins"
+    },
+    {
+      "beat": "cannae-burg",
+      "n": 2,
+      "text": "Nur ihre Burg wird noch gebraucht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.107 citadel serves as store"
+    },
+    {
+      "beat": "cannae-burg",
+      "n": 3,
+      "text": "Dort sammeln die Römer das Getreide aus der Gegend von Canusium, und von dort holt ihr Heer, was es zum Leben braucht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.107 Canusium supplies collected and taken to camp"
+    },
+    {
+      "beat": "cannae-burg",
+      "n": 4,
+      "text": "Hannibal nimmt die Burg ein.",
+      "verdict": "supported",
+      "reason": "Polybius 3.107 occupies the citadel"
+    },
+    {
+      "beat": "cannae-burg",
+      "n": 5,
+      "text": "Die Stadt heißt Cannae.",
+      "verdict": "supported",
+      "reason": "Polybius 3.107 names Cannae"
+    },
+    {
+      "beat": "cannae-folge",
+      "n": 1,
+      "text": "Mit diesem einen Zug hat er das Brot der Römer in der Hand.",
+      "verdict": "supported",
+      "reason": "Pol. 3.107 the store that fed the Roman camp"
+    },
+    {
+      "beat": "cannae-folge",
+      "n": 2,
+      "text": "Außerdem beherrscht der Ort das Land ringsum, und dieses Land ist flach und kahl.",
+      "verdict": "supported",
+      "reason": "Pol. 3.107 commands the district, 3.110 flat and bare"
+    },
+    {
+      "beat": "cannae-folge",
+      "n": 3,
+      "text": "Wer hier kämpft, der kämpft in einem Gelände, in dem die stärkeren Reiter den Vorteil haben, und die stärkeren Reiter hat Hannibal.",
+      "verdict": "supported",
+      "reason": "Pol. 3.110 and 3.111 [2] superior cavalry on such ground"
+    },
+    {
+      "beat": "befehl-frage",
+      "n": 1,
+      "text": "Im römischen Heer löst die Nachricht große Unruhe aus.",
+      "verdict": "supported",
+      "reason": "Polybius 3.107 great commotion in the Roman army"
+    },
+    {
+      "beat": "befehl-frage",
+      "n": 2,
+      "text": "Bei Polybius sind Varro und Paullus noch gar nicht dort, und das ist wahrscheinlich richtig.",
+      "verdict": "supported",
+      "reason": "Polybius 3.107 consuls sent afterwards, Goldsworthy p201 prefers this"
+    },
+    {
+      "beat": "befehl-frage",
+      "n": 3,
+      "text": "Es führen die Konsuln des Vorjahres, und sie schicken einen Boten nach dem anderen nach Rom und fragen, was sie tun sollen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p200 proconsuls lead and send repeated messages"
+    },
+    {
+      "beat": "befehl-frage",
+      "n": 4,
+      "text": "Wenn sie näher heranrücken, können sie der Schlacht nicht mehr ausweichen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.107 approaching makes battle unavoidable"
+    },
+    {
+      "beat": "befehl-frage",
+      "n": 5,
+      "text": "Bleiben sie fern, dann wird das Land weiter geplündert, und die Verbündeten sind schon jetzt unruhig.",
+      "verdict": "supported",
+      "reason": "Polybius 3.107 country plundered, allies unsettled"
+    },
+    {
+      "beat": "befehl-senat",
+      "n": 1,
+      "text": "Der Senat beschließt die Schlacht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.107 Senate resolves on battle"
+    },
+    {
+      "beat": "befehl-senat",
+      "n": 2,
+      "text": "Die Befehlshaber sollen nur noch warten, bis die neuen Konsuln mit ihren Legionen eintreffen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.107 [7] commanders to wait, 3.108 forces united"
+    },
+    {
+      "beat": "befehl-senat",
+      "n": 3,
+      "text": "Paullus, auf den die Stadt ihre größten Hoffnungen setzt, soll eine günstige Gelegenheit suchen und dann um alles kämpfen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.107 hopes on Aemilius, 3.108 opportunity and decisive battle"
+    },
+    {
+      "beat": "befehl-rede",
+      "n": 1,
+      "text": "Als alle vereint sind, spricht Paullus zu den Soldaten, weil die früheren Niederlagen noch auf ihnen lasten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.108 forces united, speech answers depression over defeats"
+    },
+    {
+      "beat": "befehl-rede",
+      "n": 2,
+      "text": "Damals, sagt er, haben ungeübte Männer gegen einen Feind gekämpft, den sie nie zuvor gesehen hatten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.108 raw levies, enemy never seen before"
+    },
+    {
+      "beat": "befehl-rede",
+      "n": 3,
+      "text": "Jetzt aber kennen sie ihn seit zwei Jahren, und sie sind fast doppelt so viele.",
+      "verdict": "supported",
+      "reason": "Polybius 3.109 two years' contact, nearly double numbers"
+    },
+    {
+      "beat": "ende-ebene",
+      "n": 1,
+      "text": "Am nächsten Morgen brechen sie auf, und am zweiten Tag sehen sie den Feind.",
+      "verdict": "supported",
+      "reason": "Polybius 3.110 [1] departure next day, enemy sighted second day"
+    },
+    {
+      "beat": "ende-ebene",
+      "n": 2,
+      "text": "Ungefähr neun Kilometer vor ihm schlagen sie ihr Lager auf.",
+      "verdict": "supported",
+      "reason": "Polybius 3.110 [1] about fifty stades, roughly nine kilometres"
+    },
+    {
+      "beat": "ende-ebene",
+      "n": 3,
+      "text": "Paullus blickt über das flache, kahle Land und will hier nicht kämpfen, weil Hannibal die stärkeren Reiter hat.",
+      "verdict": "supported",
+      "reason": "Polybius 3.110 [2] flat bare ground, enemy cavalry superior"
+    },
+    {
+      "beat": "ende-ebene",
+      "n": 4,
+      "text": "Varro hat dem Volk ein schnelles Ende des Krieges versprochen, und er will es.",
+      "verdict": "supported",
+      "reason": "Livy 22.38 [6]-[7] Varro's promise, Polybius 3.110 [3] opposes Paullus"
+    },
+    {
+      "beat": "ende-wechsel",
+      "n": 1,
+      "text": "Der Senat will die Entscheidung, und Hannibal will sie auch.",
+      "verdict": "supported",
+      "reason": "Polybius 3.107 Senate resolves battle, Hannibal wants to force it"
+    },
+    {
+      "beat": "ende-wechsel",
+      "n": 2,
+      "text": "Über den Ort aber streiten die beiden Konsuln, und keiner von ihnen steht über dem anderen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.110 dispute over ground, command shared by turns"
+    },
+    {
+      "beat": "ende-wechsel",
+      "n": 3,
+      "text": "Wenn beide beim Heer sind, führt jeder es abwechselnd einen Tag lang.",
+      "verdict": "supported",
+      "reason": "Polybius 3.110 command alternates daily when both present"
+    },
+    {
+      "beat": "ende-wechsel",
+      "n": 4,
+      "text": "Morgen ist Varro an der Reihe.",
+      "verdict": "supported",
+      "reason": "Polybius 3.110 [4] next day is Terentius' turn"
+    }
+  ]
+}

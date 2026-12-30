@@ -1,0 +1,1079 @@
+{
+  "script": "tarent-b",
+  "hash": "aa518d994611b055ebe1895b351fead03b05bc19027d537d6ffe1096ca8f2446",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "auftakt-pfiff",
+      "n": 1,
+      "text": "Es ist Nacht, als vor der Stadtmauer von Tarent jemand pfeift.",
+      "verdict": "supported",
+      "reason": "Polybius 8.27, 8.31"
+    },
+    {
+      "beat": "auftakt-pfiff",
+      "n": 2,
+      "text": "Der Wächter im Torturm kennt dieses Zeichen.",
+      "verdict": "supported",
+      "reason": "Polybius 8.27"
+    },
+    {
+      "beat": "auftakt-pfiff",
+      "n": 3,
+      "text": "Draußen steht Philemenus, ein leidenschaftlicher Jäger aus der Stadt, und er bringt heute etwas besonders Schweres.",
+      "verdict": "supported",
+      "reason": "Polybius 8.27, 8.31"
+    },
+    {
+      "beat": "auftakt-pfiff",
+      "n": 4,
+      "text": "Der Wächter geht hinunter und schließt die kleine Pforte auf.",
+      "verdict": "supported",
+      "reason": "Polybius 8.31"
+    },
+    {
+      "beat": "auftakt-eber",
+      "n": 1,
+      "text": "Vier Männer tragen auf einer Bahre einen toten Eber herein.",
+      "verdict": "supported",
+      "reason": "Polybius 8.31, litter and four men"
+    },
+    {
+      "beat": "auftakt-eber",
+      "n": 2,
+      "text": "Der Wächter beugt sich über das Tier und betastet es.",
+      "verdict": "supported",
+      "reason": "Polybius 8.31, guard feels boar"
+    },
+    {
+      "beat": "auftakt-eber",
+      "n": 3,
+      "text": "Bisher hat er von der Beute immer seinen Teil bekommen.",
+      "verdict": "supported",
+      "reason": "Polybius 8.31, his usual share"
+    },
+    {
+      "beat": "auftakt-eber",
+      "n": 4,
+      "text": "In diesem Augenblick stechen die Jäger ihn nieder.",
+      "verdict": "supported",
+      "reason": "Polybius 8.31, guard killed"
+    },
+    {
+      "beat": "auftakt-eber",
+      "n": 5,
+      "text": "Wer hinter ihnen draußen vor der Pforte wartet, erfährt er nicht mehr.",
+      "verdict": "supported",
+      "reason": "Polybius 8.31, Libyans waiting outside"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge vierzehn: Tarent bei Nacht.",
+      "verdict": "supported",
+      "reason": "Polybius 8.28 and 8.31"
+    },
+    {
+      "beat": "hafen-warum",
+      "n": 1,
+      "text": "Hannibal braucht eine Stadt mit einem Hafen, damit ihm Verstärkung über das Meer kommen kann.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p230"
+    },
+    {
+      "beat": "hafen-warum",
+      "n": 2,
+      "text": "In Neapel und in Cumae ist er gescheitert, doch es gibt noch Tarent.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p230"
+    },
+    {
+      "beat": "hafen-warum",
+      "n": 3,
+      "text": "Die Stadt ist reich und berühmt, und ihr Hafen liegt Makedonien gegenüber.",
+      "verdict": "supported",
+      "reason": "Livy 24.13 [5]"
+    },
+    {
+      "beat": "hafen-warum",
+      "n": 4,
+      "text": "Wenn König Philipp doch noch nach Italien kommt, dann soll er hier landen.",
+      "verdict": "supported",
+      "reason": "Livy 24.13 [5]"
+    },
+    {
+      "beat": "hafen-fuenf",
+      "n": 1,
+      "text": "Im Jahr 214 vor Christus kommen fünf junge Adlige aus Tarent zu ihm.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p230, Livy 24.13 [1]"
+    },
+    {
+      "beat": "hafen-fuenf",
+      "n": 2,
+      "text": "Er hatte sie am Trasimenischen See und bei Cannae gefangen genommen und freundlich nach Hause geschickt, und nun wollen sie sich erkenntlich zeigen.",
+      "verdict": "supported",
+      "reason": "Livy 24.13 [1]-[2]"
+    },
+    {
+      "beat": "hafen-fuenf",
+      "n": 3,
+      "text": "Ein großer Teil der Jugend sei für ihn, versichern sie, und das Volk folge der Jugend.",
+      "verdict": "supported",
+      "reason": "Livy 24.13 [2]-[3]"
+    },
+    {
+      "beat": "hafen-fuenf",
+      "n": 4,
+      "text": "Sobald man von der Mauer aus seine Fahnen sehe, werde Tarent sich ergeben.",
+      "verdict": "supported",
+      "reason": "Livy 24.13 [3]"
+    },
+    {
+      "beat": "hafen-vergeblich",
+      "n": 1,
+      "text": "Hannibal marschiert hin und verbietet seinen Leuten, dort auch nur einen Halm anzurühren.",
+      "verdict": "supported",
+      "reason": "Livy 24.20.10, by the commander's order"
+    },
+    {
+      "beat": "hafen-vergeblich",
+      "n": 2,
+      "text": "Aber drei Tage vor ihm ist ein römischer Offizier eingetroffen.",
+      "verdict": "supported",
+      "reason": "Livy 24.20.12-13, Marcus Livius"
+    },
+    {
+      "beat": "hafen-vergeblich",
+      "n": 3,
+      "text": "Er hat die jungen Männer der Stadt bewaffnet und lässt die Tore Tag und Nacht bewachen.",
+      "verdict": "supported",
+      "reason": "Livy 24.20.13, levy and guard posts"
+    },
+    {
+      "beat": "hafen-vergeblich",
+      "n": 4,
+      "text": "Niemand kommt heraus, und kein Bote bringt eine Nachricht.",
+      "verdict": "supported",
+      "reason": "Livy 24.20.11 and 14"
+    },
+    {
+      "beat": "hafen-vergeblich",
+      "n": 5,
+      "text": "Nach ein paar Tagen zieht Hannibal ab, ohne etwas zu zerstören, denn aufgegeben hat er Tarent nicht.",
+      "verdict": "supported",
+      "reason": "Livy 24.20.14-15"
+    },
+    {
+      "beat": "benevent-versprechen",
+      "n": 1,
+      "text": "Im selben Jahr verliert er ein ganzes Heer, ohne dabei zu sein.",
+      "verdict": "supported",
+      "reason": "Livy 24.14 [1], 24.16 [4]"
+    },
+    {
+      "beat": "benevent-versprechen",
+      "n": 2,
+      "text": "Hanno, einer seiner Feldherren, trifft bei Benevent auf Gracchus.",
+      "verdict": "supported",
+      "reason": "Livy 24.14 [1]-[2]"
+    },
+    {
+      "beat": "benevent-versprechen",
+      "n": 3,
+      "text": "In dessen Legionen dienen Sklaven, die sich freiwillig gemeldet haben und nun schon im zweiten Jahr auf ihre Freiheit warten.",
+      "verdict": "supported",
+      "reason": "Livy 24.14 [3]-[4]"
+    },
+    {
+      "beat": "benevent-versprechen",
+      "n": 4,
+      "text": "Vor der Schlacht verspricht Gracchus jedem die Freiheit, der ihm den Kopf eines Feindes bringt.",
+      "verdict": "supported",
+      "reason": "Livy 24.14 [7]"
+    },
+    {
+      "beat": "benevent-koepfe",
+      "n": 1,
+      "text": "Dieses Versprechen bremst seine eigenen Leute.",
+      "verdict": "supported",
+      "reason": "Livy 24.15 [3]"
+    },
+    {
+      "beat": "benevent-koepfe",
+      "n": 2,
+      "text": "Die Tapfersten töten einen Gegner und bleiben dann mitten im Gedränge stehen, um ihm den Kopf abzuschneiden.",
+      "verdict": "supported",
+      "reason": "Livy 24.15 [4]"
+    },
+    {
+      "beat": "benevent-koepfe",
+      "n": 3,
+      "text": "Danach tragen sie ihn in der rechten Hand, in die das Schwert gehört, und deshalb befiehlt Gracchus, die Köpfe wegzuwerfen.",
+      "verdict": "supported",
+      "reason": "Livy 24.15 [4]-[5]"
+    },
+    {
+      "beat": "benevent-koepfe",
+      "n": 4,
+      "text": "Als auch das noch nicht reicht, ruft er ihnen zu, dass keiner von ihnen frei wird, wenn der Feind heute nicht geschlagen ist.",
+      "verdict": "supported",
+      "reason": "Livy 24.15 [7]-[8]"
+    },
+    {
+      "beat": "benevent-sieg",
+      "n": 1,
+      "text": "Darauf stürmen sie mit solcher Gewalt los, dass Hannos Linie zerbricht, und dringen zusammen mit den Fliehenden in sein Lager ein, bis von achtzehntausend Mann nicht einmal zweitausend übrig sind.",
+      "verdict": "supported",
+      "reason": "Livy 24.15 [2], 24.16 [1]-[4]"
+    },
+    {
+      "beat": "benevent-sieg",
+      "n": 2,
+      "text": "Gracchus lässt seine Sklaven frei, und Hannibal hat ein Heer weniger.",
+      "verdict": "supported",
+      "reason": "Livy 24.16 [4], [9]"
+    },
+    {
+      "beat": "benevent-sieg",
+      "n": 3,
+      "text": "Er kann eben immer nur an einem Ort sein.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p230"
+    },
+    {
+      "beat": "geiseln",
+      "n": 1,
+      "text": "Dass Tarent abfallen könnte, fürchtet man in Rom schon lange, wo Geiseln aus Tarent und aus Thurii festgehalten werden.",
+      "verdict": "supported",
+      "reason": "Livy 25.7 [10]-[12]"
+    },
+    {
+      "beat": "geiseln",
+      "n": 2,
+      "text": "Ein Mann aus Tarent namens Phileas besticht zwei Wächter und führt die Geiseln in der Nacht aus Rom hinaus, doch unterwegs holt man sie ein.",
+      "verdict": "supported",
+      "reason": "Livy 25.7 [11]-[13]"
+    },
+    {
+      "beat": "geiseln",
+      "n": 3,
+      "text": "Zur Strafe werden alle ausgepeitscht und von einem Felsen gestürzt.",
+      "verdict": "supported",
+      "reason": "Livy 25.7 [13], 25.8 [1]"
+    },
+    {
+      "beat": "schwur",
+      "n": 1,
+      "text": "In Tarent packt die Menschen der Zorn, und manche haben unter den Toten einen Verwandten oder einen Freund.",
+      "verdict": "supported",
+      "reason": "Livy 25.8 [1]-[2]"
+    },
+    {
+      "beat": "schwur",
+      "n": 2,
+      "text": "Etwa dreizehn junge Adlige verschwören sich, und an ihrer Spitze stehen Nikon und Philemenus, der Mann mit dem Eber.",
+      "verdict": "supported",
+      "reason": "Livy 25.8 [3]"
+    },
+    {
+      "beat": "schwur",
+      "n": 3,
+      "text": "Weil sie zuerst mit Hannibal sprechen wollen, verlassen sie eines Nachts die Stadt, angeblich zur Jagd, und gehen zu seinem Lager.",
+      "verdict": "supported",
+      "reason": "Livy 25.8 [4]"
+    },
+    {
+      "beat": "lager-verhaftet",
+      "n": 1,
+      "text": "Noch vor Tagesanbruch verstecken sich die anderen in einem Wald an der Straße, und nur Nikon und Philemenus gehen weiter.",
+      "verdict": "supported",
+      "reason": "Polybius 8.26"
+    },
+    {
+      "beat": "lager-verhaftet",
+      "n": 2,
+      "text": "Die Wachen packen sie, doch wer sie sind und woher sie kommen, sagen sie nicht.",
+      "verdict": "supported",
+      "reason": "Polybius 8.26"
+    },
+    {
+      "beat": "lager-verhaftet",
+      "n": 3,
+      "text": "Sie verlangen nur, mit dem Feldherrn zu sprechen, und als sie vor ihm stehen, bitten sie darum, mit ihm allein zu sein.",
+      "verdict": "supported",
+      "reason": "Polybius 8.26"
+    },
+    {
+      "beat": "lager-rinder",
+      "n": 1,
+      "text": "Hannibal lobt sie und bittet sie, bald wiederzukommen, denn erst will er prüfen, ob ihre Geschichte stimmt.",
+      "verdict": "supported",
+      "reason": "Polybius 8.26"
+    },
+    {
+      "beat": "lager-rinder",
+      "n": 2,
+      "text": "Auf dem Rückweg, sagt er, sollen sie die ersten Rinder mitnehmen, die am Morgen auf die Weide getrieben werden, und keiner werde sie daran hindern.",
+      "verdict": "supported",
+      "reason": "Polybius 8.26"
+    },
+    {
+      "beat": "lager-rinder",
+      "n": 3,
+      "text": "In Tarent sieht das nach einem gelungenen Raubzug aus.",
+      "verdict": "supported",
+      "reason": "Polybius 8.26"
+    },
+    {
+      "beat": "lager-rinder",
+      "n": 4,
+      "text": "Die jungen Männer verkaufen einen Teil der Beute, geben mit dem Rest ein Festessen, und man glaubt ihnen.",
+      "verdict": "supported",
+      "reason": "Polybius 8.26"
+    },
+    {
+      "beat": "vertrag",
+      "n": 1,
+      "text": "Beim nächsten Treffen werden sie sich einig.",
+      "verdict": "supported",
+      "reason": "Polybius 8.25.1, Livy 25.8.8"
+    },
+    {
+      "beat": "vertrag",
+      "n": 2,
+      "text": "Tarent soll frei sein und nach eigenen Gesetzen leben, und an Karthago muss es nichts zahlen.",
+      "verdict": "supported",
+      "reason": "Livy 25.8.8, Polybius 8.25.2"
+    },
+    {
+      "beat": "vertrag",
+      "n": 3,
+      "text": "Nur die Häuser der Römer darf Hannibal plündern.",
+      "verdict": "supported",
+      "reason": "Polybius 8.25.2"
+    },
+    {
+      "beat": "vertrag",
+      "n": 4,
+      "text": "Nun braucht er noch einen Weg durch die Mauer, und den soll Philemenus ihm öffnen.",
+      "verdict": "supported",
+      "reason": "Polybius 8.25.7-8"
+    },
+    {
+      "beat": "jagd",
+      "n": 1,
+      "text": "Philemenus gilt als ein Mann, der nichts im Kopf hat außer der Jagd.",
+      "verdict": "supported",
+      "reason": "Polybius 8.27"
+    },
+    {
+      "beat": "jagd",
+      "n": 2,
+      "text": "Immer wieder zieht er in der Nacht hinaus, weil er am Tag angeblich die Feinde fürchtet.",
+      "verdict": "supported",
+      "reason": "Polybius 8.27"
+    },
+    {
+      "beat": "jagd",
+      "n": 3,
+      "text": "Nie kommt er mit leeren Händen zurück.",
+      "verdict": "supported",
+      "reason": "Polybius 8.27"
+    },
+    {
+      "beat": "jagd",
+      "n": 4,
+      "text": "Einen Teil des Wildes fängt er selbst, und einen Teil bekommt er von Hannibal.",
+      "verdict": "supported",
+      "reason": "Polybius 8.27"
+    },
+    {
+      "beat": "jagd",
+      "n": 5,
+      "text": "Die Beute teilt er mit dem römischen Kommandanten und mit den Wächtern am Tor, und bald genügt ein Pfiff, damit sie ihm öffnen.",
+      "verdict": "supported",
+      "reason": "Polybius 8.27"
+    },
+    {
+      "beat": "krank",
+      "n": 1,
+      "text": "Hannibal lagert drei Tagesmärsche entfernt und bewegt sich nicht.",
+      "verdict": "supported",
+      "reason": "Polybius 8.28, Livy 25.8 [12]"
+    },
+    {
+      "beat": "krank",
+      "n": 2,
+      "text": "Damit die Römer keinen Verdacht schöpfen, lässt er verbreiten, er sei krank, und sie gewöhnen sich daran.",
+      "verdict": "supported",
+      "reason": "Polybius 8.28, Livy 25.8 [12]"
+    },
+    {
+      "beat": "krank",
+      "n": 3,
+      "text": "In der Stadt suchen die Verschwörer inzwischen einen Tag aus, an dem der römische Kommandant schon früh mit seinen Freunden feiern will.",
+      "verdict": "supported",
+      "reason": "Polybius 8.27, Greek 8.25 [11]"
+    },
+    {
+      "beat": "marsch-auswahl",
+      "n": 1,
+      "text": "Als es so weit ist, bricht Hannibal vor Tagesanbruch mit zehntausend Mann auf, den schnellsten und mutigsten, die er hat.",
+      "verdict": "supported",
+      "reason": "Polybius 8.28"
+    },
+    {
+      "beat": "marsch-auswahl",
+      "n": 2,
+      "text": "In Tarent darf niemand erfahren, dass er kommt.",
+      "verdict": "supported",
+      "reason": "Polybius 8.28"
+    },
+    {
+      "beat": "marsch-auswahl",
+      "n": 3,
+      "text": "Achtzig numidische Reiter schwärmen weit vor ihnen aus und fangen jeden ab, dem sie begegnen.",
+      "verdict": "supported",
+      "reason": "Polybius 8.28"
+    },
+    {
+      "beat": "marsch-auswahl",
+      "n": 4,
+      "text": "Entkommt ihnen doch einer, dann soll er in der Stadt nur von ein paar plündernden Numidiern erzählen.",
+      "verdict": "supported",
+      "reason": "Polybius 8.28"
+    },
+    {
+      "beat": "marsch-schlucht",
+      "n": 1,
+      "text": "Unterwegs lässt er in einer Schlucht halten, tief unten an einem Fluss, wo sie keiner sehen kann.",
+      "verdict": "supported",
+      "reason": "Polybius 8.28"
+    },
+    {
+      "beat": "marsch-schlucht",
+      "n": 2,
+      "text": "Er ruft seine Offiziere zusammen, sagt ihnen aber nicht, wohin es geht.",
+      "verdict": "supported",
+      "reason": "Polybius 8.28"
+    },
+    {
+      "beat": "marsch-schlucht",
+      "n": 3,
+      "text": "Auf sie warte der größte Preis, um den sie je gekämpft haben.",
+      "verdict": "supported",
+      "reason": "Polybius 8.28"
+    },
+    {
+      "beat": "marsch-schlucht",
+      "n": 4,
+      "text": "Als es dunkel ist, marschieren sie weiter.",
+      "verdict": "supported",
+      "reason": "Polybius 8.28"
+    },
+    {
+      "beat": "fest-nachricht",
+      "n": 1,
+      "text": "In Tarent ist das Gelage in vollem Gange, als gegen Sonnenuntergang die Meldung kommt, dass Numidier durch das Land streifen.",
+      "verdict": "supported",
+      "reason": "Polybius 8.29"
+    },
+    {
+      "beat": "fest-nachricht",
+      "n": 2,
+      "text": "Der Kommandant denkt an Plünderer, wie er es soll.",
+      "verdict": "supported",
+      "reason": "Polybius 8.28 and 8.29"
+    },
+    {
+      "beat": "fest-nachricht",
+      "n": 3,
+      "text": "Er befiehlt, dass die Hälfte der Reiter gegen sie ausrücken soll, und denkt sich weiter nichts dabei.",
+      "verdict": "supported",
+      "reason": "Polybius 8.29"
+    },
+    {
+      "beat": "fest-nachricht",
+      "n": 4,
+      "text": "Von zehntausend Mann in einer Schlucht hat ihm keiner etwas gesagt.",
+      "verdict": "supported",
+      "reason": "Polybius 8.28 and 8.29"
+    },
+    {
+      "beat": "fest-heimweg",
+      "n": 1,
+      "text": "Auf dem Heimweg begegnen ihm junge Leute, die offenbar auch gefeiert haben.",
+      "verdict": "supported",
+      "reason": "Polybius 8.29"
+    },
+    {
+      "beat": "fest-heimweg",
+      "n": 2,
+      "text": "Sie torkeln und lachen, er lacht mit, und sie begleiten ihn sogar bis vor seine Tür.",
+      "verdict": "supported",
+      "reason": "Polybius 8.29"
+    },
+    {
+      "beat": "fest-heimweg",
+      "n": 3,
+      "text": "Vergnügt und ohne jede Sorge legt er sich ins Bett.",
+      "verdict": "supported",
+      "reason": "Polybius 8.29"
+    },
+    {
+      "beat": "fest-heimweg",
+      "n": 4,
+      "text": "Die jungen Leute sind die Verschwörer, die ihren Rausch nur gespielt haben, und nun verteilen sie sich um den Marktplatz und um sein Haus.",
+      "verdict": "supported",
+      "reason": "Polybius 8.29"
+    },
+    {
+      "beat": "fest-heimweg",
+      "n": 5,
+      "text": "Wenn jemand etwas bemerkt, dann geht die Meldung zuerst hierher.",
+      "verdict": "supported",
+      "reason": "Polybius 8.29"
+    },
+    {
+      "beat": "feuer-zeichen",
+      "n": 1,
+      "text": "Dann gehen junge Verschwörer in den Osten der Stadt, zu den Gräbern innerhalb der Mauer.",
+      "verdict": "supported",
+      "reason": "Polybius 8.30, eastern quarter tombs"
+    },
+    {
+      "beat": "feuer-zeichen",
+      "n": 2,
+      "text": "Es sind viele, weil man in Tarent einem alten Orakel folgt und die Toten innerhalb der Stadt begräbt.",
+      "verdict": "supported",
+      "reason": "Polybius 8.30, oracle and burials"
+    },
+    {
+      "beat": "feuer-zeichen",
+      "n": 3,
+      "text": "Zwischen den Steinen warten sie und schauen hinaus.",
+      "verdict": "supported",
+      "reason": "Polybius 8.30, waiting at the tomb"
+    },
+    {
+      "beat": "feuer-zeichen",
+      "n": 4,
+      "text": "Dann leuchtet draußen auf einem Grab ein Feuer auf.",
+      "verdict": "supported",
+      "reason": "Polybius 8.30, Hannibal's agreed fire"
+    },
+    {
+      "beat": "feuer-zeichen",
+      "n": 5,
+      "text": "Sie zünden ihr eigenes an, und das Feuer da draußen geht wieder aus.",
+      "verdict": "supported",
+      "reason": "Polybius 8.30, answering fire, then extinguished"
+    },
+    {
+      "beat": "feuer-zeichen",
+      "n": 6,
+      "text": "Hannibal ist da.",
+      "verdict": "supported",
+      "reason": "Polybius 8.30, Hannibal's arrival"
+    },
+    {
+      "beat": "feuer-tor",
+      "n": 1,
+      "text": "Jetzt laufen sie zum Tor.",
+      "verdict": "supported",
+      "reason": "Polybius 8.30"
+    },
+    {
+      "beat": "feuer-tor",
+      "n": 2,
+      "text": "Bis Hannibal dort ankommt, müssen die Wächter tot sein, und er marschiert schon langsam heran.",
+      "verdict": "supported",
+      "reason": "Polybius 8.30"
+    },
+    {
+      "beat": "feuer-tor",
+      "n": 3,
+      "text": "Sie überwältigen die Wachen und schlagen die Riegel durch.",
+      "verdict": "supported",
+      "reason": "Polybius 8.30"
+    },
+    {
+      "beat": "feuer-tor",
+      "n": 4,
+      "text": "Als die Torflügel aufschwingen, ist Hannibal gerade zur Stelle und muss nicht einmal anhalten.",
+      "verdict": "supported",
+      "reason": "Polybius 8.30"
+    },
+    {
+      "beat": "eber-tor",
+      "n": 1,
+      "text": "Währenddessen steht Philemenus vor einem anderen Tor in der Nähe und pfeift.",
+      "verdict": "supported",
+      "reason": "Polybius 8.31"
+    },
+    {
+      "beat": "eber-tor",
+      "n": 2,
+      "text": "Hannibal verlässt sich nicht gern auf einen einzigen Weg, darum hat er ihm außer dem Eber noch tausend Libyer mitgegeben.",
+      "verdict": "supported",
+      "reason": "Polybius 8.31"
+    },
+    {
+      "beat": "eber-tor",
+      "n": 3,
+      "text": "Sie sind es, die der Wächter nicht mehr gesehen hat.",
+      "verdict": "supported",
+      "reason": "Polybius 8.31, guard killed first"
+    },
+    {
+      "beat": "eber-tor",
+      "n": 4,
+      "text": "Dreißig von ihnen schlüpfen durch die Pforte und machen das große Tor auf.",
+      "verdict": "supported",
+      "reason": "Polybius 8.31"
+    },
+    {
+      "beat": "eber-tor",
+      "n": 5,
+      "text": "Wenig später treffen beide Züge am Marktplatz zusammen.",
+      "verdict": "supported",
+      "reason": "Polybius 8.31"
+    },
+    {
+      "beat": "gassen-trompete",
+      "n": 1,
+      "text": "Hannibal schickt drei Trupps Gallier in die Straßen, die zum Markt führen.",
+      "verdict": "supported",
+      "reason": "Polybius 8.32"
+    },
+    {
+      "beat": "gassen-trompete",
+      "n": 2,
+      "text": "Jeder Römer soll getötet werden und kein Tarentiner.",
+      "verdict": "supported",
+      "reason": "Polybius 8.32"
+    },
+    {
+      "beat": "gassen-trompete",
+      "n": 3,
+      "text": "Damit die Römer auch wirklich herauskommen, haben die Verschwörer römische Trompeten besorgt.",
+      "verdict": "supported",
+      "reason": "Polybius 8.32"
+    },
+    {
+      "beat": "gassen-trompete",
+      "n": 4,
+      "text": "Aus dem Theater bläst es Alarm.",
+      "verdict": "supported",
+      "reason": "Polybius 8.32"
+    },
+    {
+      "beat": "gassen-trompete",
+      "n": 5,
+      "text": "Die Soldaten greifen zu den Waffen und laufen wie gewohnt zur Burg, ungeordnet und in kleinen Gruppen, und so laufen viele von ihnen dem Feind genau in die Schwerter.",
+      "verdict": "supported",
+      "reason": "Polybius 8.32"
+    },
+    {
+      "beat": "gassen-boot",
+      "n": 1,
+      "text": "Auch der Kommandant wacht auf.",
+      "verdict": "supported",
+      "reason": "Polybius 8.29 and 8.32"
+    },
+    {
+      "beat": "gassen-boot",
+      "n": 2,
+      "text": "Er ist zu betrunken, um noch irgendetwas zu befehlen, und das weiß er selbst.",
+      "verdict": "supported",
+      "reason": "Polybius 8.32"
+    },
+    {
+      "beat": "gassen-boot",
+      "n": 3,
+      "text": "Mit seinen Dienern rennt er zum Hafen, springt in ein Boot und rettet sich in die Burg.",
+      "verdict": "supported",
+      "reason": "Polybius 8.32"
+    },
+    {
+      "beat": "gassen-boot",
+      "n": 4,
+      "text": "Dort, direkt an der Hafeneinfahrt, sammeln sich die Römer, die noch leben.",
+      "verdict": "supported",
+      "reason": "Polybius 8.33, Livy 25.11 [11]"
+    },
+    {
+      "beat": "morgen",
+      "n": 1,
+      "text": "Als es hell wird, trauen sich die Tarentiner noch nicht aus dem Haus.",
+      "verdict": "supported",
+      "reason": "Polybius 8.32, third paragraph"
+    },
+    {
+      "beat": "morgen",
+      "n": 2,
+      "text": "Die Trompeten waren römisch, geplündert hat keiner, also denken sie, es sei eine Sache unter Römern gewesen.",
+      "verdict": "supported",
+      "reason": "Polybius 8.32, third paragraph"
+    },
+    {
+      "beat": "morgen",
+      "n": 3,
+      "text": "Dann sehen sie die Toten auf der Straße und Gallier, die ihnen die Rüstungen ausziehen.",
+      "verdict": "supported",
+      "reason": "Polybius 8.32, third paragraph"
+    },
+    {
+      "beat": "morgen",
+      "n": 4,
+      "text": "Hannibal ruft sie auf den Marktplatz, und sie jubeln ihm zu, vor allem aus Erleichterung.",
+      "verdict": "supported",
+      "reason": "Polybius 8.33"
+    },
+    {
+      "beat": "inschrift",
+      "n": 1,
+      "text": "Er schickt sie nach Hause, und jeder soll an seine Tür schreiben, dass hier ein Tarentiner wohnt.",
+      "verdict": "supported",
+      "reason": "Polybius 8.33"
+    },
+    {
+      "beat": "inschrift",
+      "n": 2,
+      "text": "Wer das an ein Haus schreibt, in dem ein Römer lebt, der wird mit dem Tod bestraft.",
+      "verdict": "supported",
+      "reason": "Polybius 8.33"
+    },
+    {
+      "beat": "inschrift",
+      "n": 3,
+      "text": "Danach gehen seine Männer durch die Straßen und plündern jedes Haus, an dem nichts steht.",
+      "verdict": "supported",
+      "reason": "Polybius 8.33"
+    },
+    {
+      "beat": "burg-falle",
+      "n": 1,
+      "text": "Die Stadt Tarent gehört jetzt Hannibal.",
+      "verdict": "supported",
+      "reason": "Polybius 8.34"
+    },
+    {
+      "beat": "burg-falle",
+      "n": 2,
+      "text": "Nur die Burg fehlt ihm noch.",
+      "verdict": "supported",
+      "reason": "Polybius 8.34, Livy 25.11 [1]"
+    },
+    {
+      "beat": "burg-falle",
+      "n": 3,
+      "text": "Er beginnt eine Befestigung zwischen der Stadt und der Burg und wartet darauf, dass die Römer ihn dabei stören.",
+      "verdict": "supported",
+      "reason": "Polybius 8.34, Livy 25.11 [2-3]"
+    },
+    {
+      "beat": "burg-falle",
+      "n": 4,
+      "text": "Als sie herausstürmen, lässt er seine Leute ein Stück zurückweichen, bis die meisten Gegner über ihren eigenen Graben gekommen sind.",
+      "verdict": "supported",
+      "reason": "Polybius 8.34, Livy 25.11 [4]"
+    },
+    {
+      "beat": "burg-falle",
+      "n": 5,
+      "text": "Dann gibt er das Zeichen, und die Römer stürzen auf der Flucht in den Graben zurück.",
+      "verdict": "supported",
+      "reason": "Polybius 8.34, Livy 25.11 [5-6]"
+    },
+    {
+      "beat": "burg-maschinen",
+      "n": 1,
+      "text": "Er lässt Belagerungsmaschinen bauen.",
+      "verdict": "supported",
+      "reason": "Polybius 8.36, Livy 25.11 [10]"
+    },
+    {
+      "beat": "burg-maschinen",
+      "n": 2,
+      "text": "Doch über das Meer bekommen die Römer Verstärkung, und mit ihr brechen sie nachts aus und zerstören alles.",
+      "verdict": "supported",
+      "reason": "Polybius 8.36, Livy 25.11 [10]"
+    },
+    {
+      "beat": "burg-maschinen",
+      "n": 3,
+      "text": "Weil ihre Burg die Einfahrt des Hafens beherrscht, kommt für sie immer neuer Nachschub, während die Schiffe der Stadt im inneren Hafen gefangen liegen und eher den Belagerern der Hunger droht.",
+      "verdict": "supported",
+      "reason": "Livy 25.11 [11], [15], Polybius 8.36"
+    },
+    {
+      "beat": "burg-schiffe",
+      "n": 1,
+      "text": "Die Tarentiner sehen keinen Ausweg, solange aus Karthago keine Flotte kommt.",
+      "verdict": "supported",
+      "reason": "Polybius 8.36"
+    },
+    {
+      "beat": "burg-schiffe",
+      "n": 2,
+      "text": "Hannibal sagt ihnen, dass es auch ohne Karthago geht.",
+      "verdict": "supported",
+      "reason": "Polybius 8.36"
+    },
+    {
+      "beat": "burg-schiffe",
+      "n": 3,
+      "text": "Vom Hafen führt eine Straße durch die Stadt bis zum offenen Meer.",
+      "verdict": "supported",
+      "reason": "Livy 25.11 [17], Polybius 8.36"
+    },
+    {
+      "beat": "burg-schiffe",
+      "n": 4,
+      "text": "Er lässt Wagen zusammenbinden und die Schiffe darauf heben.",
+      "verdict": "supported",
+      "reason": "Livy 25.11 [17-18]"
+    },
+    {
+      "beat": "burg-schiffe",
+      "n": 5,
+      "text": "Und so rollt eine Kriegsflotte durch Tarent, gezogen von Menschen und Tieren.",
+      "verdict": "supported",
+      "reason": "Livy 25.11 [18-19]"
+    },
+    {
+      "beat": "burg-bilanz",
+      "n": 1,
+      "text": "Wenige Tage später liegen die Schiffe vor der Burg und schneiden ihr die Zufuhr ab.",
+      "verdict": "supported",
+      "reason": "Livy 25.11 [19], Polybius 8.36"
+    },
+    {
+      "beat": "burg-bilanz",
+      "n": 2,
+      "text": "Hannibal hat nun die Stadt am Meer, die er so dringend haben wollte.",
+      "verdict": "supported",
+      "reason": "Livy 24.13 [5]"
+    },
+    {
+      "beat": "burg-bilanz",
+      "n": 3,
+      "text": "Aber über der Hafeneinfahrt sitzen immer noch die Römer, und an ihnen müsste jede Flotte aus Makedonien vorbei.",
+      "verdict": "supported",
+      "reason": "Livy 25.11 [11], 24.13 [5]"
+    },
+    {
+      "beat": "capua-hunger",
+      "n": 1,
+      "text": "Während er in Tarent beschäftigt ist, wächst die Gefahr für seine Verbündeten in Capua.",
+      "verdict": "supported",
+      "reason": "Livy 25.13 [1-2]"
+    },
+    {
+      "beat": "capua-hunger",
+      "n": 2,
+      "text": "Sie hungern, weil die römischen Heere niemanden haben säen lassen.",
+      "verdict": "supported",
+      "reason": "Livy 25.13 [1]"
+    },
+    {
+      "beat": "capua-hunger",
+      "n": 3,
+      "text": "Hanno bringt Getreide in ein Lager bei Benevent und fordert die Capuaner auf, jeden Wagen zu schicken, den sie auftreiben können.",
+      "verdict": "supported",
+      "reason": "Livy 25.13 [4-6]"
+    },
+    {
+      "beat": "capua-hunger",
+      "n": 4,
+      "text": "Es kommen etwas mehr als vierhundert.",
+      "verdict": "supported",
+      "reason": "Livy 25.13 [7]"
+    },
+    {
+      "beat": "capua-hunger",
+      "n": 5,
+      "text": "Nicht einmal der Hunger, soll Hanno geschimpft haben, bringt diese Leute auf die Beine.",
+      "verdict": "supported",
+      "reason": "Livy 25.13 [7]"
+    },
+    {
+      "beat": "capua-lager",
+      "n": 1,
+      "text": "Er setzt einen neuen Tag fest, und bis dahin haben die Römer davon erfahren.",
+      "verdict": "supported",
+      "reason": "Livy 25.13 [7-8]"
+    },
+    {
+      "beat": "capua-lager",
+      "n": 2,
+      "text": "Vor Sonnenaufgang greift Konsul Fulvius das Lager an.",
+      "verdict": "supported",
+      "reason": "Livy 25.13 [11-13]"
+    },
+    {
+      "beat": "capua-lager",
+      "n": 3,
+      "text": "Es liegt steil am Berg, und er verliert so viele Männer, dass er den Sturm schon abbrechen will.",
+      "verdict": "supported",
+      "reason": "Livy 25.13 [13], 25.14 [1-3]"
+    },
+    {
+      "beat": "capua-lager",
+      "n": 4,
+      "text": "Da wirft der Anführer einer verbündeten Kohorte seine Fahne über den Wall, mitten unter die Feinde, und seine Männer dringen ihr nach.",
+      "verdict": "supported",
+      "reason": "Livy 25.14 [4-6], [8]"
+    },
+    {
+      "beat": "capua-lager",
+      "n": 5,
+      "text": "Das Lager fällt, und mit ihm das Getreide für Capua.",
+      "verdict": "supported",
+      "reason": "Livy 25.14 [10-11]"
+    },
+    {
+      "beat": "gracchus-tal",
+      "n": 1,
+      "text": "Danach verliert Rom den Mann, der die Sklaven zu Siegern gemacht hat.",
+      "verdict": "supported",
+      "reason": "Livy 25.16, 24.14 to 24.16"
+    },
+    {
+      "beat": "gracchus-tal",
+      "n": 2,
+      "text": "Gracchus steht in Lukanien, und ein Einheimischer namens Flavus, sein Gastfreund, lockt ihn mit einer guten Nachricht aus dem Lager.",
+      "verdict": "supported",
+      "reason": "Livy 25.16 [1], [5-6], [9-10], [15]"
+    },
+    {
+      "beat": "gracchus-tal",
+      "n": 3,
+      "text": "Die abtrünnigen Lukaner wollten zu Rom zurück, behauptet er, aber sie wollten es von Gracchus selbst hören.",
+      "verdict": "supported",
+      "reason": "Livy 25.16 [10], [13]"
+    },
+    {
+      "beat": "gracchus-tal",
+      "n": 4,
+      "text": "Mit wenigen Reitern folgt er ihm in ein Tal, und auf den Hängen warten Hannibals Truppen.",
+      "verdict": "supported",
+      "reason": "Livy 25.16 [7-8], [15], [22]"
+    },
+    {
+      "beat": "gracchus-tod",
+      "n": 1,
+      "text": "Als die Speere von allen Seiten kommen, springt Gracchus vom Pferd.",
+      "verdict": "supported",
+      "reason": "Livy 25.16 [16]"
+    },
+    {
+      "beat": "gracchus-tod",
+      "n": 2,
+      "text": "Weil er keinen Schild mitgenommen hat, wickelt er sich den Mantel um den linken Arm und geht auf den Verräter los, und dabei stirbt er.",
+      "verdict": "supported",
+      "reason": "Livy 25.16 [21], [23-24]"
+    },
+    {
+      "beat": "gracchus-tod",
+      "n": 3,
+      "text": "Andere erzählen, dass man ihn beim Baden an einem Fluss überraschte.",
+      "verdict": "supported",
+      "reason": "Livy 25.17 [1-2]"
+    },
+    {
+      "beat": "gracchus-feuer",
+      "n": 1,
+      "text": "Hannibal, so heißt es meistens, lässt dem toten Feind vor dem eigenen Lager einen Scheiterhaufen errichten.",
+      "verdict": "supported",
+      "reason": "Livy 25.17 [4]"
+    },
+    {
+      "beat": "gracchus-feuer",
+      "n": 2,
+      "text": "Sein ganzes Heer zieht in Waffen daran vorbei, und er selbst erweist ihm jede Ehre.",
+      "verdict": "supported",
+      "reason": "Livy 25.17 [5]"
+    },
+    {
+      "beat": "gracchus-feuer",
+      "n": 3,
+      "text": "Die Männer, die Gracchus befreit hat, verlassen ihre Fahnen, als hätte sein Tod sie aus dem Dienst entlassen.",
+      "verdict": "supported",
+      "reason": "Livy 25.20 [4], 24.16 [9]"
+    },
+    {
+      "beat": "gracchus-feuer",
+      "n": 4,
+      "text": "Rom muss sie in den Dörfern und Marktflecken suchen lassen.",
+      "verdict": "supported",
+      "reason": "Livy 25.22 [2], [4]"
+    },
+    {
+      "beat": "ende-capua",
+      "n": 1,
+      "text": "Dann schließen drei römische Heere einen Ring aus Graben und Wall um Capua.",
+      "verdict": "supported",
+      "reason": "Livy 25.22 [8]"
+    },
+    {
+      "beat": "ende-capua",
+      "n": 2,
+      "text": "Gerade noch rechtzeitig schlagen sich Boten zu Hannibal durch und flehen ihn an, die Stadt nicht aufzugeben.",
+      "verdict": "supported",
+      "reason": "Livy 25.22 [10], [15]"
+    },
+    {
+      "beat": "ende-capua",
+      "n": 3,
+      "text": "Er antwortet stolz, die Konsuln würden seine Ankunft nicht aushalten.",
+      "verdict": "supported",
+      "reason": "Livy 25.22 [15]"
+    },
+    {
+      "beat": "ende-capua",
+      "n": 4,
+      "text": "Die Boten kommen kaum noch hinein, so weit ist der Ring schon geschlossen.",
+      "verdict": "supported",
+      "reason": "Livy 25.22 [16]"
+    },
+    {
+      "beat": "ende-spanien",
+      "n": 1,
+      "text": "Italien ist nicht der einzige Schauplatz dieses Krieges.",
+      "verdict": "supported",
+      "reason": "Livy 25.32 [1]"
+    },
+    {
+      "beat": "ende-spanien",
+      "n": 2,
+      "text": "Weit im Westen wollen zwei römische Brüder den Kampf um Spanien endlich zu Ende bringen, Publius und Gnaeus Scipio.",
+      "verdict": "supported",
+      "reason": "Livy 25.32 [2], Polybius 3.49"
+    },
+    {
+      "beat": "ende-spanien",
+      "n": 3,
+      "text": "Vor ihnen stehen drei feindliche Heere.",
+      "verdict": "supported",
+      "reason": "Livy 25.32 [3]"
+    },
+    {
+      "beat": "ende-spanien",
+      "n": 4,
+      "text": "Im Vertrauen auf zwanzigtausend neue Verbündete teilen die Brüder ihre eigenen Truppen auf.",
+      "verdict": "supported",
+      "reason": "Livy 25.32 [3], [7-8]"
+    },
+    {
+      "beat": "ende-spanien",
+      "n": 5,
+      "text": "Es wird ihr letzter Feldzug.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p270"
+    }
+  ]
+}
