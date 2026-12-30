@@ -38,6 +38,8 @@ export interface Air {
   lies: number;
   cloud: number;
   flash: number;
+  /** How hard it blows: 0.5 on a calm day, 1 in a storm; mist needs still air. */
+  wind: number;
 }
 
 const COMES = 4;
@@ -85,5 +87,5 @@ export function airOf(list: readonly WeatherNow[], t: number): Air {
   const most = (f: (w: WeatherNow) => number) => list.reduce((k, w) => Math.max(k, f(w)), 0);
   const of = (...kinds: WeatherKind[]) => most((w) => (kinds.includes(w.kind) ? w.strength : 0));
   const storm = of("storm");
-  return { rain: of("rain", "storm"), snow: of("snow"), mist: of("mist"), lies: most((w) => w.lies), cloud: Math.max(Math.min(1, 1.35 * of("clouds")), Math.min(1, 1.35 * of("rain")), Math.min(1, 1.6 * storm), Math.min(1, 0.85 * of("snow")), 0.22 * of("mist")), flash: storm * lightning(t) };
+  return { rain: of("rain", "storm"), snow: of("snow"), mist: of("mist"), lies: most((w) => w.lies), cloud: Math.max(Math.min(1, 1.35 * of("clouds")), Math.min(1, 1.35 * of("rain")), Math.min(1, 1.6 * storm), Math.min(1, 0.85 * of("snow")), 0.22 * of("mist")), flash: storm * lightning(t), wind: Math.max(0.25, 0.5 + 0.2 * of("rain") + 0.12 * of("snow") + 0.5 * storm - 0.25 * of("mist")) };
 }

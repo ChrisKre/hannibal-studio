@@ -63,7 +63,7 @@ const fonts = [...new Set(["Cinzel.ttf", "AlegreyaSans-Medium.ttf", "AlegreyaSan
 const licences = readdirSync(site.dirs.web! + "/fonts").filter((f) => f.endsWith("-OFL.txt") && fonts.some((x) => x.startsWith(f.slice(0, -"-OFL.txt".length))));
 for (const f of [...fonts, ...licences]) take(`web/fonts/${f}`);
 for (const f of [`data/realms/${CAMPAIGN}.json`, "data/borders.json", `stages/${stage}/stage.json`, `stages/${stage}/rivers.json`]) take(f);
-for (const f of readdirSync(site.dirs.portraits!).filter((x) => x.endsWith("-banner.webp") && x.slice(0, -"-banner.webp".length) in COMMANDERS)) take(`portraits/${f}`);
+for (const f of readdirSync(site.dirs.portraits!).filter((x) => x.endsWith("-face.webp") && x.slice(0, -"-face.webp".length) in COMMANDERS)) take(`portraits/${f}`);
 for (const [path, make] of Object.entries(site.made!)) put(path.slice(1), JSON.stringify(make()));
 
 // The heights: the first byte of four is the old look's shading, which nothing here reads.

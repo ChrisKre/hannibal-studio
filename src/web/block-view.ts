@@ -227,7 +227,7 @@ export class BlockView {
     if (realms && m.spot) this.spot(ctx, realms, m.spot, u, [
       ...cities.filter((c) => c.side && m.spot!.on.includes(c.side)).map((c) => [...this.px([c.x, c.y]), (2.2 * c.reach * u) / view.mpu] as const),
       ...m.marks.filter((q) => q.alpha > 0.5 && m.spot!.on.includes(q.side)).map((q) => [...this.px([q.x, q.y]), (plan.leaders.some((l) => l.of === `${q.group}/${q.index}`) ? 100 : 22) * u] as const),
-      ...heads.filter((h) => m.marks.some((q) => `${q.group}/${q.index}` === h.l.of && m.spot!.on.includes(q.side))).map(({ x, y, w, h }) => [x, y - h / 2, 0.62 * Math.max(w, h)] as const),
+      ...heads.filter((h) => m.marks.some((q) => `${q.group}/${q.index}` === h.l.of && m.spot!.on.includes(q.side))).map(({ box: [a, b, c, d] }) => [(a + c) / 2, (b + d) / 2, 0.62 * Math.max(c - a, d - b)] as const),
     ]);
     this.moods(ctx, m, u, view);
     this.light(ctx, cities, u, view);
@@ -245,7 +245,7 @@ export class BlockView {
     this.water(ctx, plan, u);
     this.over(ctx, m, u, this.signs ?? scene.file.sign_style);
     // A sign of a group with a commander stands beside his banner.
-    const banners = heads.filter((h) => h.l.alpha > 0.3).map((h) => ({ of: h.l.of, x: h.box[0], y: h.box[1], w: h.box[2] - h.box[0], h: h.box[3] - h.box[1] }));
+    const banners = heads.filter((h) => h.l.alpha > 0.3).map((h) => ({ of: h.l.of, x: h.box[0], y: h.box[1], w: h.box[2] - h.box[0], h: h.box[3] - h.box[1], top: h.top }));
     this.signsShown = drawSigns(ctx, m.signs ?? [], u, (p) => this.px(p), ({ sign }) => banners.find((h) => h.of.startsWith(`${onGroup(sign.on)}/`)) ?? null, m.spot?.strength, (of, kind) => look(of, this.signs ?? scene.file.sign_style, undefined, kind), banners, () => ({ ink: this.whole(), shows: [[0, 0], [w, 0], [w, h], [0, h]].map(([a, b]) => {
       const [x, y] = this.ground(a!, b!);
       return [(x - this.g.west) / (this.g.w * this.g.cell), (this.g.north - y) / (this.g.h * this.g.cell)];
@@ -383,16 +383,16 @@ export class BlockView {
     }
   }
 
-  /** How wide a leader's banner is with its plate, as a share of the picture's width. */
-  bannerWide(l: Pick<LeaderStand, "name" | "number" | "large">): number {
-    return 2 * this.r.banners.size({ ...l, side: leaderWide(l.large), alpha: 1 }).half;
+  /** How far a leader's banner reaches to the left and right of its pole, as shares of the picture's width. */
+  bannerSpan(l: Pick<LeaderStand, "name" | "number" | "large">): { left: number; right: number } {
+    return this.r.banners.size({ ...l, side: leaderWide(l.large), alpha: 1 });
   }
-  /** Where a leader's banner stands on the picture: its foot, width and height, and the box that names keep clear of. */
-  private head(l: LeaderStand, view: View, u: number): { l: LeaderStand; x: number; y: number; w: number; h: number; box: [number, number, number, number] } {
+  /** Where a leader's banner stands on the picture: the box that names keep clear of, and the top of its pole, from where words can come. */
+  private head(l: LeaderStand, view: View, u: number): { l: LeaderStand; box: [number, number, number, number]; top: [number, number] } {
     const [x, y] = this.r.px(l.x, l.y, l.z);
-    const { half, tall } = this.r.banners.size(l);
-    const [w, h] = [(2 * half * u) / view.mpu, (tall * u) / view.mpu];
-    return { l, x, y, w, h, box: [x - w / 2, y - h, x + w / 2, y] };
+    const { left, right, tall, top } = this.r.banners.size(l);
+    const k = u / view.mpu;
+    return { l, box: [x - left * k, y - tall * k, x + right * k, y], top: [x, y - top * k] };
   }
 
   /** Danger darkens the picture's edges round its place, relief lights it; night is the renderer's own light. */

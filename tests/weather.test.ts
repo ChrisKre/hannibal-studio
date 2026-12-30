@@ -27,7 +27,7 @@ test("Weather says what backs it, and snow alone lies", () => {
 });
 
 test("A clear sky is no weather; only a storm has lightning", () => {
-  assert.deepEqual(Object.values(airOf([], 7.7)), [0, 0, 0, 0, 0, 0]);
+  assert.deepEqual(Object.values(airOf([], 7.7)), [0, 0, 0, 0, 0, 0, 0.5]);
   const at = (kind: Weather["kind"], t: number) => airOf([{ kind, strength: 1, lies: 0 }], t);
   const seconds = Array.from({ length: 6000 }, (_, i) => i / 100);
   assert.ok(seconds.some((t) => at("storm", t).flash > 0.8));

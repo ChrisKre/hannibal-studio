@@ -88,10 +88,7 @@ export class BlockRenderer {
     const gl = this.R.getContext() as WebGL2RenderingContext;
     this.card = !drawsOnProcessor(gl);
     this.drawer = drawerOf(gl);
-    this.banners = new Banners(this.scene, {
-      toon: (color) => two(new T.MeshToonMaterial({ color, gradientMap: shade })),
-      flat: (map) => two(new T.MeshBasicMaterial({ map, side: T.DoubleSide, alphaTest: 0.5 })),
-    });
+    this.banners = new Banners(this.scene, (map?: T.Texture) => two(new T.MeshBasicMaterial({ ...(map ? { map } : {}), vertexColors: true, side: T.DoubleSide, alphaTest: 0.5 })));
     this.R.shadowMap.enabled = true;
     this.R.shadowMap.type = T.PCFShadowMap;
     this.R.shadowMap.autoUpdate = false;
@@ -282,7 +279,7 @@ export class BlockRenderer {
     this.effects.draw(p.camps, hour, this.light.fires(p.camps.glows, p.t, hour.night));
     this.land.soil(p.camps.soil);
     this.showPortraits(p.portraits);
-    this.banners.draw(p.leaders, p.t);
+    this.banners.draw(p.leaders, p.t, p.air.wind, hour.night);
     this.R.setSize(w, h, false);
     this.R.setRenderTarget(rt);
     this.R.render(this.scene, cam);

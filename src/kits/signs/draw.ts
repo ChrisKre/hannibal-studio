@@ -19,7 +19,7 @@ export interface SignShown {
   at?: Point;
 }
 /** A commander's banner in the picture, and whose it is: "group/…". */
-export type Banner = Box & { of: string };
+export type Banner = Box & { of: string; top?: Point };
 /** The whole map for a small one: how much ink lies where (alpha), and the corners of what the picture shows, in shares of it. */
 export interface Chart {
   ink: CanvasImageSource & { width: number; height: number };
