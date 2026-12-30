@@ -1,0 +1,16 @@
+{
+  "claim": "After German power was set up in the 10th century, the tribal area of the Quezici near Eilenburg was ruled from fortified places such as Taucha, Eilenburg and Püchau",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "wenzel-quezici-410",
+      "words": "Nach Errichtung der deutschen Macht im 10. Jahrhundert wurde das Stammesgebiet der Quezici von Burgwardhauptorten aus beherrscht, im Südwesten von Taucha aus"
+    }
+  ],
+  "when": "10th century",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e5d95fa314c54443ac8779a443386b5bb882586443a5eaffe36c98120f5b6774"
+  }
+}

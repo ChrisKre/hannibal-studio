@@ -1,0 +1,29 @@
+{
+  "documents": {
+    "atlas-ortsnamen-2023": {
+      "author": "Heinz Peter Brogiato, Christian Hanewinkel",
+      "title": "Was Ortsnamen uns erzählen können (Nationalatlas aktuell 17, 2023)",
+      "year": 2023
+    },
+    "bundesregierung-chemnitz": {
+      "author": "Presse- und Informationsamt der Bundesregierung",
+      "title": "Deutliche Mehrheit für ursprünglichen Namen (web page)",
+      "year": 2026
+    },
+    "planet-wissen-rueterberg": {
+      "author": "planet wissen (WDR)",
+      "title": "Rüterberg (web page)",
+      "year": 2020
+    },
+    "hov-umbenennungen": {
+      "author": "Eric Iwanski, ISGV",
+      "title": "Ortsumbenennungen im Nationalsozialismus (Historisches Ortsverzeichnis von Sachsen, web page)",
+      "year": 2026
+    },
+    "kalesse-nowawes-2006": {
+      "author": "Andreas Kalesse",
+      "title": "Nowawes - eine Kolonie auf einem religiös motivierten Grundriss",
+      "year": 2006
+    }
+  }
+}

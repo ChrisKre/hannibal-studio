@@ -1,0 +1,16 @@
+{
+  "claim": "Among the names the Landrat of Osthavelland listed on 10 August 1937 were Bötzow, Karpzow and Kartzow. Lietz prints a fourth as \"Zeestrow\"",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-74",
+      "words": "Es folgen Namen wie Bötzow, Karpzow, Kartzow, Zeestrow u.a."
+    }
+  ],
+  "when": "10 August 1937",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "4cf309ae684fa92e92abaf5855ae73f8da2c329affc7d351f6f1a93a8047a32e"
+  }
+}

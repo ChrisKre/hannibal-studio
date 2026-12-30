@@ -1,0 +1,26 @@
+{
+  "claim": "In the area of the later GDR there were 146 ideologically motivated changes of place names between 1936 and 1939: 79 in Saxony, 54 in Brandenburg, 9 in Mecklenburg-Vorpommern, 4 in Saxony-Anhalt and none in Thuringia, by the borders of the states before 1952",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "lietz-49",
+      "words": "gab es zwischen 1936 und 1939 insgesamt 146 ideologisch motivierte Ortsnamenänderungen"
+    },
+    {
+      "source": "lietz-49",
+      "words": "Sachsen 79 (Land Sachsen: 20, Prov. Schlesien: 59); Brandenburg 54"
+    },
+    {
+      "source": "lietz-49",
+      "words": "(Gebietsstand vor 1952)"
+    }
+  ],
+  "when": "1936-1939",
+  "status": "compared",
+  "disputed_by": [
+    "saxony-about-a-hundred"
+  ],
+  "compared": {
+    "hash": "5e917c4f21fdc7bbdf2a24221d495cf2c3f09ae6fd6199194c32b4ee7453c08d"
+  }
+}

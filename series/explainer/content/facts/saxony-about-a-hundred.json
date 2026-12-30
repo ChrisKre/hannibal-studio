@@ -1,0 +1,17 @@
+{
+  "claim": "According to the place name directory of Saxony (ISGV), around 100 places in what is Saxony today were given new names under the Nazi policy on place names, most of them in the east, which was under Prussian administration",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "saxony-directory-renamings"
+    }
+  ],
+  "when": "the Nazi period",
+  "status": "compared",
+  "disputed_by": [
+    "renamed-146"
+  ],
+  "compared": {
+    "hash": "b9b0a7c73b47f9d32b6035f16c6ffd72feff4b41b7b2ce12849caaf3582dbb17"
+  }
+}

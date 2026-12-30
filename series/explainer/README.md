@@ -15,4 +15,5 @@ The reasons stand in [decisions](../../docs/decisions.md).
 | Folder | What it is |
 |---|---|
 | [knowledge](knowledge/README.md) | Ideas, datasets, and what is still open about collecting them |
-| [place-names](place-names/outline.md) | The first film, on German place names: [outline](place-names/outline.md) and [beat sheet](place-names/beatsheet.md), waiting for the owner. Its look: [road signs at night](../../docs/design/episode-1-look.md) |
+| [place-names](place-names/outline.md) | The first film, on German place names: [outline](place-names/outline.md) and [beat sheet](place-names/beatsheet.md), approved by the owner on 30 December 2026. Its look: [road signs at night](../../docs/design/episode-1-look.md) |
+| [content](content/facts), [library](library/free) | The film's 70 facts and the texts they rest on. Pages under copyright are only named in `library/private.json`; the private library holds their words |

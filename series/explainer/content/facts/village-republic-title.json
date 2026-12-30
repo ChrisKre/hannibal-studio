@@ -1,0 +1,20 @@
+{
+  "claim": "Since 1991 Rüterberg has had the right to carry the additional title \"Dorfrepublik 1967-1989\", granted by the interior minister of Mecklenburg-Vorpommern",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-76",
+      "words": "Seit 1991 hat der Ort Rüterberg das Recht, die Zusatzbezeichnung „Dorfrepublik 1967"
+    },
+    {
+      "source": "lietz-76",
+      "words": "vom Innenminister Mecklenburg-Vorpommerns verliehene Ehrentitel"
+    }
+  ],
+  "when": "1991",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "4d016d98ce2da7cd4bfc66b7fbdb3ee74a88bb8f5d2519820e000d4bb135e346"
+  }
+}

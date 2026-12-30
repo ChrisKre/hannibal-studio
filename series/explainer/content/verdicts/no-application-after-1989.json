@@ -1,0 +1,8 @@
+{
+  "fact": "no-application-after-1989",
+  "hash": "89e9a05781478836fdff2a44f90b78f43b491c827745f68178d537c5ed603c7b",
+  "verdict": "supported",
+  "reason": "lietz-60 [5] says: \"Nach 1989 gab es keinen einzigen Antrag auf Rücknahme von in den dreißiger Jahren angeordneten Umbenennungen.\" The document is dated 2004.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

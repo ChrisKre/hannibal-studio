@@ -1,0 +1,20 @@
+{
+  "claim": "In the list, 91 percent of the names ending in -ow lie north of 52 degrees latitude and 69 percent of those ending in -itz lie south of it",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "ortsnamen-gezaehlt",
+      "words": "-ow: 91 percent lie north of 52 degrees latitude"
+    },
+    {
+      "source": "ortsnamen-gezaehlt",
+      "words": "-itz: 69 percent lie south of 52 degrees"
+    }
+  ],
+  "when": "today",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "f6ee5fa7b6e4cc9c9d366b3caaec52e34dd45d9d9c357ec12c98d2e0a4a76168"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "claim": "In Brandenburg several Landräte met the plans of the Oberpräsident with reserve and lack of interest, and so helped, intentionally or not, to make them fail in their districts",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-54",
+      "words": "begegneten etliche Landräte den Plänen des Oberpräsidenten mit Reserviertheit und Desinteresse und trugen so für ihren jeweiligen Landkreis – gewollt oder ungewollt – zum Scheitern der Pläne bei"
+    }
+  ],
+  "when": "1937",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "84fa2ca3fb62d76ca26d99bc2f276febfb15a64ef90307a2a46386cd380db718"
+  }
+}

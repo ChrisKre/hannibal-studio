@@ -1,0 +1,20 @@
+{
+  "claim": "Bötzow, Kartzow and Zeestow stand in today's list of places in Brandenburg under these names. Karpzow stands in it only as part of Buchow-Karpzow",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "ortsnamen-gezaehlt",
+      "words": "Bötzow (13.14 east, 52.66 north), Kartzow (12.98 east, 52.49 north), Zeestow (12.96 east, 52.57 north), Buchow-Karpzow"
+    },
+    {
+      "source": "ortsnamen-gezaehlt",
+      "words": "No entry is named Karpzow alone"
+    }
+  ],
+  "when": "today",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "7e698f21edf9142edbd612abb23615ada76deaf3b6614d52d53d066baebf90cc"
+  }
+}

@@ -1,0 +1,29 @@
+Endings of place names in Germany, counted in Overture Maps, divisions, release 2026-12-16.
+
+[1] What was counted: every entry with country Germany and subtype "locality", 89,330 in all: cities, towns, villages and hamlets. The list was entered largely by volunteers. Parts of towns are not in it as localities, so some known names are missing.
+
+[2] How: the primary name ends in the letters named, exactly at its end. Nothing was sorted by meaning. A name can end in these letters for another reason. Double names such as "Dubrau - Dubrawa" count by their last part.
+
+[3] -ow: 1,285. -itz: 1,786. Together 3,071. East of 11 degrees longitude lie 2,927 of the 3,071, 95.3 percent; of all 89,330 places it is 48.2 percent. West of it lie 144.
+
+[4] -ow: 91 percent lie north of 52 degrees latitude, 768 of the 1,285 in Mecklenburg-Vorpommern and 427 in Brandenburg. -itz: 69 percent lie south of 52 degrees, the most in Saxony, 550. In Mecklenburg-Vorpommern 1,066 of 4,538 places end in -ow or -itz.
+
+[5] Saxony: 44 places end in -ow, 208 in -au.
+
+[6] -ing: 2,614, of them 2,481 in Bavaria, 95 percent; names on -ling and the like are counted in. -ingen: 1,561, of them 755 in Baden-Württemberg, 207 in Lower Saxony and 203 in Bavaria.
+
+[7] -leben: 253, of them 125 in Saxony-Anhalt and 83 in Thuringia, 82 percent together.
+
+[8] -rode: 347, of them 93 in Lower Saxony, 87 in Hesse, 76 in Thuringia and 63 in Saxony-Anhalt. -rath: 239, of them 166 in North Rhine-Westphalia and 64 in Rhineland-Palatinate. -rade: 79, of them 48 in Schleswig-Holstein.
+
+[9] -by: 74, of them 67 in Schleswig-Holstein. -fehn: 38, all in Lower Saxony. -koog: 39, all in Schleswig-Holstein.
+
+[10] Places named Ihlow: three. One in Lower Saxony (7.41 east, 53.40 north), two in Brandenburg (13.34 east, 51.87 north and 14.07 east, 52.62 north).
+
+[11] West of 11 degrees: Titz in North Rhine-Westphalia (6.43 east, 51.01 north), Bitz in Baden-Württemberg (9.09 east, 48.24 north), Schlitz in Hesse (9.55 east, 50.69 north).
+
+[12] In the list in Brandenburg: Bötzow (13.14 east, 52.66 north), Kartzow (12.98 east, 52.49 north), Zeestow (12.96 east, 52.57 north), Buchow-Karpzow (12.94 east, 52.52 north), Freienhufen (13.96 east, 51.58 north), Byhleguhre (14.17 east, 51.88 north). No entry is named Karpzow alone, Zeestrow, Dobristroh or Geroburg.
+
+[13] In the list elsewhere: Horka in Saxony (14.90 east, 51.30 north), Rüterberg in Mecklenburg-Vorpommern (11.19 east, 53.15 north). No entry is named Wehrkirch.
+
+[14] The most populous place whose name ends in -itz is Chemnitz, with 243,089 people in the list; next is Görlitz, with 57,304.

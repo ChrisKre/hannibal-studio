@@ -1,0 +1,16 @@
+{
+  "claim": "In Freienhufen, called Dobristroh until 1937, there has been a Dobristroher Straße since 1992",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-68",
+      "words": "In Freienhufen (bis 1937: Dobristroh) gibt es seit 1992 eine Dobristroher Str."
+    }
+  ],
+  "when": "since 1992",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "441f1ffb237d3a4ed7bd4d8b61e54911a5ea807274a31e78f79fef1f45fa00c8"
+  }
+}

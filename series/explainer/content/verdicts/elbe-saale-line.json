@@ -1,0 +1,8 @@
+{
+  "fact": "elbe-saale-line",
+  "hash": "bdb77642d7824c9c2558a18e8955cd43395141c2227fd9b6a4936d19c0d78c0e",
+  "verdict": "supported",
+  "reason": "Atlas p2 [1] gives the name for the western border of the area, its formation from about the 8th century, and its role as a language border between Slavic east and Germanic west. The packet itself does not show that the atlas is by the named institute; only the content was checked.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

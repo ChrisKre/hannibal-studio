@@ -1,0 +1,8 @@
+{
+  "fact": "letter-1937",
+  "hash": "9fb118d4b1f34c2bfe7499042ac6266cc60b9a52068c1a53405e12cca0cbb7b3",
+  "verdict": "supported",
+  "reason": "p51 [3] gives the secret letter of 14.6.1937 and Stürtz's two offices; p51 [4] and p52 [1] give the wish that Wendish names \"nach und nach verschwinden\" and be replaced by purely German ones, \"soweit irgendwie vertretbar\".",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

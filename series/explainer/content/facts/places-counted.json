@@ -1,0 +1,16 @@
+{
+  "claim": "The data set Overture Maps, release of 16 December 2026, lists 89,330 cities, towns, villages and hamlets in Germany",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "ortsnamen-gezaehlt",
+      "words": "89,330 in all: cities, towns, villages and hamlets"
+    }
+  ],
+  "when": "today",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "0995e3511bc402a46c1b6f9b9aad7d389400a8dceef967c01a3dde29c7caf2b2"
+  }
+}

@@ -1,6 +1,6 @@
 # Beat Sheet: Warum heißt dein Ort so?
 
-**Version 2, 30. Dezember 2026. Wartet auf dein Ja.** Written in German, as every beat sheet is ([dramaturg](../../../docs/design/roles/dramaturg.md)). It is a readable draft, not the studio's beat sheet file: that needs facts, and this film has none yet. Each beat names what it would rest on. Background and sources: [outline](outline.md).
+**Version 2, 30. Dezember 2026. Von Chris freigegeben, mit dem Brief von 1937 am Anfang.** Danach nur an die geprüften Fakten angepasst. Written in German, as every beat sheet is ([dramaturg](../../../docs/design/roles/dramaturg.md)). It is a readable draft, not yet the studio's beat sheet file. Its 70 facts are in [content/facts](../content/facts), each compared with its passage and judged by the fact-verifier. Background and sources: [outline](outline.md).
 
 **Neu gegenüber Version 1:** 26 statt 9 Minuten, weil die Filme der Reihe 20 bis 40 Minuten lang sein sollen. Dazu gekommen sind die Szenen 5, 8, 9, 10 und 11.
 
@@ -19,7 +19,7 @@
 
 ## Die Beats
 
-Verbindung: **aber** heißt Hindernis, **also** heißt Folge, **dann** heißt nur danach. Belegt durch: **Z** gezählt, **L** Lietz 2004 (im Original gelesen), **W** Wenzel 2015 (im Original gelesen), **A** Nationalatlas und **N** andere Seiten (nur zusammengefasst gelesen), **offen** ohne Beleg.
+Verbindung: **aber** heißt Hindernis, **also** heißt Folge, **dann** heißt nur danach. Belegt durch: **Z** gezählt, **L** Lietz 2004, **W** Wenzel 2015 und 2019, **A** Nationalatlas 2023, **N** Seiten von Bundesregierung und planet wissen, **S** das Historische Ortsverzeichnis von Sachsen (Iwanski), **K** Kalesse 2006 über Nowawes, alle im Original gelesen. **Offen** heißt ohne Beleg.
 
 ### Teil 1: Die Kante (9 Minuten)
 
@@ -27,7 +27,7 @@ Verbindung: **aber** heißt Hindernis, **also** heißt Folge, **dann** heißt nu
 |---|---|---|---|
 | **1. Die Meldung** (1:30) | 1937 sollen in Brandenburg wendische Ortsnamen nach und nach verschwinden. Es soll geheim bleiben | Dunkles Land. Ein Schild nach dem anderen flackert | L, S. 51 bis 53 |
 | | **Also** müssen die Landräte Listen schreiben | Der Kreis Osthavelland wird hell | L, S. 51 und 52 |
-| | **Aber** aus Osthavelland kommt die Antwort: Die Namen enden auf „ow“, sie sind wohl slawisch, eine Änderung sei nicht nötig | Bötzow, Karpzow, Kartzow und Zeestow leuchten. Sie stehen in seinem Brief vom 10. August 1937 | L, S. 54 und 74 |
+| | **Aber** aus Osthavelland kommt die Antwort: Die Namen enden auf „ow“, sie sind wohl slawisch, eine Änderung sei nicht nötig | Bötzow, Karpzow und Kartzow leuchten. Sie stehen in seinem Brief vom 10. August 1937. Als vierten druckt Lietz „Zeestrow“, wohl Zeestow, das bleibt **offen** | L, S. 54 und 74 |
 | | *Haken:* Was ist an zwei Buchstaben so gefährlich? | Nur „-ow“ bleibt stehen | Frage |
 | **2. Das Licht geht an** (2:00) | Heute: 89.330 Orte in Deutschland | Alle als Staub | Z |
 | | **Dann** leuchten alle auf, die auf -ow oder -itz enden, gut 3.000 | Schilder gehen in Gruppen an | Z, zweimal |
@@ -36,13 +36,13 @@ Verbindung: **aber** heißt Hindernis, **also** heißt Folge, **dann** heißt nu
 | **3. Die Falschen** (1:30) | **Aber** im Westen leuchten auch welche: Ihlow in Ostfriesland, Titz, Bitz, Schlitz | Sie melden sich mit Namen | Z |
 | | **Also** reicht die Endung allein nicht. Ihlow soll vom Eibenwald kommen. Zwei andere Ihlow liegen in Brandenburg | Ein Ihlow geht aus, zwei bleiben an | Z; Bedeutung **offen** |
 | | *Haken:* Und die übrigen dreitausend? | Zurück auf das ganze Land | Frage |
-| **4. Was die Buchstaben sagen** (2:15) | -itz geht oft auf „die Leute des …“ zurück, -ow oft auf einen Besitzer | Zwei Schilder drehen sich um, dahinter der alte Name | W, S. 397 bis 406, für die Gegend um Leipzig; für den Norden **offen** |
+| **4. Was die Buchstaben sagen** (2:15) | -itz geht oft auf „die Leute des …“ zurück, -ow oft auf einen Besitzer | Zwei Schilder drehen sich um, dahinter der alte Name | W 2015, S. 398, und W 2019, S. 328, für das altsorbische Gebiet; für den Norden **offen** |
 | | **Aber** schon ein Name wird zum Rätsel. Bobritz bei Eilenburg: ein Platz mit Bibern? Oder die Leute von einem Mann, der Bobr hieß? | Ein Schild mit zwei Rückseiten | W, S. 397. Umstritten, Wenzel neigt zu den Leuten des Bobr |
-| | Und -itz sitzt meist im Süden, -ow im Norden. In Sachsen könnte aus -ow ein -au geworden sein, wie bei Zwickau. **Nicht bewiesen, wird so gesagt** | -itz wird orange, Zwickau und Glauchau glimmen blass | Z, zweimal; Grund **offen** |
+| | Und -itz sitzt meist im Süden, -ow im Norden. Manches -au im Osten lautete früher auf -ow. In Sachsen stehen heute 208 -au gegen 44 -ow. Ob das auch für Zwickau gilt, ist **offen** | -itz wird orange, Zwickau und Glauchau glimmen blass | Z, zweimal; A; für Zwickau und als Grund für das Nord-Süd-Bild **offen** |
 | | *Haken:* Wer waren diese Leute, und wo sind sie geblieben? | Die Schilder bleiben, das Land wird leer | Frage |
 | **5. Der Saum** (1:45) | In der zweiten Hälfte des ersten Jahrtausends wandern Slawen ein. Seit etwa dem 8. Jahrhundert liegt an Elbe und Saale eine Sprachgrenze | Beide Flüsse leuchten auf und folgen der Kante streckenweise | W, S. 406; A |
 | | **Aber** sie ist keine Mauer. Dörfer beider Sprachen liegen nebeneinander | Nah am Wendland: helle und dunkle Orte gemischt | A; Z |
-| | **Dann** kommt im 10. Jahrhundert die deutsche Herrschaft. Über Jahrhunderte verschwindet die Sprache fast ganz | Die Stimmen werden leiser, die Schilder nicht | W, S. 410; A |
+| | **Dann** kommt im 10. Jahrhundert die deutsche Herrschaft, belegt für die Gegend um Eilenburg. Über Jahrhunderte verschwindet die Sprache fast ganz | Die Stimmen werden leiser, die Schilder nicht | W, S. 410; A |
 | | *Haken:* Hat denn nur der Osten solche Spuren? | Der Westen ist noch dunkel | Frage |
 
 ### Teil 2: Das ganze Land ist beschriftet (4 Minuten)
@@ -52,9 +52,9 @@ Verbindung: **aber** heißt Hindernis, **also** heißt Folge, **dann** heißt nu
 | **6. Schicht für Schicht** (4:00) | Seit etwa dem 4. Jahrhundert: -ingen im Südwesten, in Bayern -ing | Der Süden geht an, 95 % der -ing liegen in Bayern | A; Z einmal |
 | | **Dann** -leben: fruchtbarer Boden um Magdeburg und in Thüringen | Ein heller Fleck mitten im Land | A; Z einmal |
 | | **Dann** wird Wald gerodet: -rode, -rath, -rade. Dasselbe Wort, drei Gegenden | Drei Gruppen in einer Farbe | A; Z einmal |
-| | Oben im Norden -by, das dänische Wort für Dorf | 74 Schilder, fast alle in Schleswig-Holstein | A; Z einmal |
-| | Und zuletzt -fehn, wo Moor trockengelegt wurde | 38 Schilder, alle in Niedersachsen | A; Z einmal |
-| | **Aber** Vorsicht: Früher las man die Endungen als Stämme, -ingen für Alemannen, -heim für Franken. Das gilt heute als widerlegt | Die Stammesnamen erscheinen und verblassen | A |
+| | Oben im Norden -by, dänisch für Hof oder kleines Dorf | 74 Schilder, fast alle in Schleswig-Holstein | A; Z einmal |
+| | Und zuletzt -fehn, wo Moor trockengelegt wurde. Die meisten sind erst aus dem 19. Jahrhundert | 38 Schilder, alle in Niedersachsen | A; Z einmal |
+| | **Aber** Vorsicht: Früher las man die Endungen als Stämme, -ingen für Alemannen, -heim für Franken. Das lehnt die Forschung heute ab | Die Stammesnamen erscheinen und verblassen | A |
 | | *Haken:* Ein Land aus lauter Schichten. Was, wenn jemand nur eine davon behalten will? | Alle Farben zugleich, dann wird es dunkler | Frage |
 
 ### Teil 3: Der Krieg gegen die Namen (9 Minuten)
@@ -63,17 +63,18 @@ Verbindung: **aber** heißt Hindernis, **also** heißt Folge, **dann** heißt nu
 |---|---|---|---|
 | **7. Die Schilder gehen aus** (2:15) | **Jetzt** versteht man den Brief vom Anfang: Die Namen passen nicht zum Bild vom „urgermanischen Boden“ | Die Grenzen des Reichs von 1937 erscheinen | L, S. 47 |
 | | **Also** werden Tausende geändert, etwa 3.000 in Ostpreußen, etwa 1.800 Orte in Schlesien | Im Osten geht das Licht aus | L, S. 48 |
-| | **Aber** im Gebiet der späteren DDR sind es nur 146 | Wenige Schilder erlöschen | L, S. 49 |
+| | **Aber** im Gebiet der späteren DDR sind es nur 146 | Wenige Schilder erlöschen | L, S. 49. Für das heutige Sachsen nennt S rund 100, L 79 in etwas anderen Grenzen; beide Zahlen werden genannt oder keine |
 | | *Haken:* Wie tauft man ein Dorf um? | Nah an ein einzelnes Schild | Frage |
 | **8. Die Werkstatt** (2:30) | Dobristroh soll neu heißen. Zur Wahl stehen Hirschfeld, Hirschgrube, Braunheide und andere. Es wird Freienhufen | Das Schild wechselt durch die Vorschläge | L, S. 57 |
-| | Byhleguhre wird Geroburg, nach dem Markgrafen, der die Wenden besiegte | Ein Schild, das den Sieger trägt | L, S. 59 |
-| | Nowawes, tschechisch für neues Dorf, wird Babelsberg | Ein Schild wird überklebt | L, S. 59; N |
+| | Byhleguhre wird Geroburg, nach dem Markgrafen, der die Wenden besiegte. Nach dem Krieg heißt es wieder Byhleguhre, ohne dass es je amtlich beschlossen wurde | Ein Schild, das den Sieger trägt | L, S. 59 und 62 |
+| | Nowawes, tschechisch für neues Dorf, wird Babelsberg | Ein Schild wird überklebt | L, S. 59; K, S. 67 |
 | | **Aber** Babelsberg ist selbst slawisch und heißt so viel wie Biberberg | Hinter dem neuen Namen steht wieder ein alter | L, S. 59 |
-| | Und der Gauleiter, der in Brandenburg am eifrigsten umbenennt, Emil Stürtz? Er soll selbst einmal Sturtzimil geheißen haben | Ein Name auf einem Aktendeckel wird kürzer | L, S. 51, nach Klee 2003. Nur eine Quelle, muss geprüft werden |
+| | Und der Gauleiter, der in Brandenburg am eifrigsten umbenennt, Emil Stürtz? Er soll selbst einmal Sturtzimil geheißen haben | Ein Name auf einem Aktendeckel wird kürzer | L, S. 51, nach Klee 2003. Nur diese Quelle, wird so gesagt |
 | | *Haken:* Hat denn niemand Nein gesagt? | Thüringen bleibt hell | Frage |
 | **9. Die stillen Bremser** (2:00) | In Thüringen wird kein Name geändert. Ein Archivdirektor und ein Landrat verhindern es mit Gutachten und Berichten | Ein ganzes Land bleibt an | L, S. 49 und 55 |
 | | Bei Delitzsch werden Güntheritz und Rackwitz am 1. April 1939 zu Güntersmark. Nach Protest ist der Name am 10. Mai wieder weg | Zwei Schilder gehen aus und wieder an | L, S. 55, 60 und 75 |
-| | **Aber** das sind keine Helden. Mancher will nur keine Arbeit damit, mancher findet Umbenennungen anderswo richtig | Das Licht bleibt, aber blass | L, S. 54 bis 56 |
+| | In Saultitz bei Meißen wehren sich die Leute selbst. Der Name ist gestrichen, am 11. November 1938 kommt er zurück | Ein einzelnes Schild geht wieder an | S; L, S. 75 |
+| | **Aber** die Beamten sind keine Helden. Mancher will nur keine Arbeit damit, mancher findet Umbenennungen anderswo richtig | Das Licht bleibt, aber blass | L, S. 54 bis 56 |
 | | *Haken:* 1945 ist der Spuk vorbei. Kommen die Namen zurück? | Alles dunkel, dann ein Funke | Frage |
 | **10. Zurück?** (2:15) | In Sachsen kommen nahezu 80 % zurück, in Brandenburg nur 14 von 54 | Der Süden geht an, der Norden bleibt lückenhaft | L, S. 49 |
 | | **Aber** nicht alle wollen: 15 Gemeinden bei Weißwasser und Görlitz möchten den neuen Namen behalten. Sie bekommen den alten trotzdem | Horka flackert zwischen zwei Namen | L, S. 62 |
@@ -86,11 +87,11 @@ Verbindung: **aber** heißt Hindernis, **also** heißt Folge, **dann** heißt nu
 |---|---|---|---|
 | **11. Rüterberg** (1:45) | Bis 1938 hieß es Wendisch Wehningen. Der alte Name kam nie zurück | Ein Dorf genau am Saum, an der Elbe | L, S. 68 |
 | | **Dann** sperrt die DDR das Dorf ein. Seit 1967 steht ringsum ein Zaun, nachts ist das Tor zu | Ein Zaun schließt sich um ein Licht | N; dass das Dorf eingeschlossen war, auch L, S. 76 |
-| | **Also** gibt es sich selbst einen Titel: Am 8. November 1989 erklärt es sich zur Dorfrepublik. Am Tag danach fällt die Mauer | Das Schild bekommt eine zweite Zeile | N; dass das eine aus dem anderen folgt, ist **offen** |
+| | **Also** gibt es sich selbst einen Titel: Am 8. November 1989 erklärt es sich zur Dorfrepublik. Am Tag danach fällt die Mauer | Das Schild bekommt eine zweite Zeile | N: Sie wollten sich nicht länger bevormunden lassen |
 | | 1990 stimmen in Chemnitz 76,1 % für den alten Namen | Das größte -itz geht wieder an | N |
 | **12. Dein Ort** (2:15) | Von den 146 Änderungen gelten 65 bis heute. Nach 1989 stellte niemand den Antrag, eine davon zurückzunehmen | 65 Schilder in anderem Licht | L, S. 50 und 60, Stand 2004 |
 | | **Aber** in Freienhufen gibt es seit 1992 wieder eine Dobristroher Straße | Ein kleines Straßenschild | L, S. 68 |
-| | Und Bötzow, Karpzow, Kartzow und Zeestow, die Namen aus dem Brief, stehen noch heute auf der Karte | Dieselben vier Schilder wie am Anfang | Z |
+| | Und Bötzow und Kartzow, Namen aus dem Brief, stehen noch heute auf der Karte. Karpzow steckt in Buchow-Karpzow | Dieselben Schilder wie am Anfang | Z |
 | | *Schluss:* Und wie endet dein Ort? | Flug hinab, bis jeder Name lesbar ist | Frage |
 
 ## Warum diese Reihenfolge
@@ -111,9 +112,10 @@ Verbindung: **aber** heißt Hindernis, **also** heißt Folge, **dann** heißt nu
 
 ## Was vor dem Skript fehlt
 
-1. Fakten in der Form des Studios, geprüft vom Faktenprüfer. Bis dahin ist jede Zeile hier ein Plan.
-2. Der Nationalatlas im Original. Szene 5 und vor allem **Szene 6 hängen fast ganz an ihm.** Der Download schlug fehl.
-3. Eine zweite Quelle für 1937 bis 1950. Teil 3 ruht fast allein auf Lietz.
-4. Belege für Ihlow, für -ow im Norden, für die Spur mit -au und für Rüterberg nach 1967.
-5. Welche 146 Orte es waren und wo sie liegen, für die Szenen 7 bis 12. Eine Liste habe ich noch nicht.
-6. Eine zweite Rechnung für die gezeichnete Kante und für die Endungen in Szene 6.
+Alle 12 Szenen haben Fakten. Der Faktenprüfer fand 69 von 70 sofort belegt. Einer ging zu weit (die slawische Einwanderung, bezogen auf Eilenburg) und wurde enger gefasst, dann war auch er belegt. Offen bleibt:
+
+1. **Brandenburg und Thüringen ruhen allein auf Lietz.** Für Sachsen gibt es eine zweite Stimme, das Historische Ortsverzeichnis. Sie bestätigt Zweck, Umfang und Rückkehr der Namen, stützt sich aber zum Teil auch auf Lietz.
+2. **Welche Orte es waren.** Wikipedia hat eine [Liste für die Lausitz](https://de.wikipedia.org/wiki/Liste_von_Ortsumbenennungen_in_der_Lausitz_1936/37) mit 137 Orten, alt und neu. 115 davon liegen in Deutschland, 88 haben schon eine Position in unseren Daten. Sie taugt als Spur für die Karte, nicht als Beleg, und es sind nicht genau die 146 von Lietz.
+3. Belege für die Bedeutung von Ihlow, für -ow im Norden und für Zwickau. Ohne Beleg fallen diese Sätze weg, die Szenen stehen auch so.
+4. Eine zweite Rechnung für die gezeichnete Kante und für die Endungen in Szene 6.
+5. Der Stand der Rückbenennungen ist von 2004. Ob seitdem ein Ort seinen alten Namen zurückbekam, ist nicht geprüft.

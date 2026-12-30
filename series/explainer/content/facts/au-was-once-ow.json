@@ -1,0 +1,14 @@
+{
+  "claim": "According to the Leibniz-Institut für Länderkunde, names in the once Slavic area of Germany that end in -au today sometimes ended in -ow originally, and the other way round an -ow can have grown out of a German -au",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "atlas-ortsnamen-2"
+    }
+  ],
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "0fd4fa0db9c13d89c9f091e348c41911a73145e834e5670aa84a60854914faad"
+  }
+}

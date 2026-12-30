@@ -1,0 +1,8 @@
+{
+  "fact": "saxony-au-ow",
+  "hash": "0fc45b37cfb99ef78ed2353d0af29c243bbcdfeca17e580295e37e8d80576aa1",
+  "verdict": "supported",
+  "reason": "Counts [5]: in Saxony 44 places end in -ow and 208 in -au.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}
