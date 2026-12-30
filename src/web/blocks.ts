@@ -12,7 +12,7 @@ import { between, type BlockGround, CLOSE, type Footing, footing, held, raised, 
 import { type Block, H, type Plan, type Portrait, type Prop } from "../scene/blocks.ts";
 import { Banners } from "../kits/banner/draw.ts";
 import type { Camps, Part, Puff, Soil } from "../kits/kit.ts";
-import { CITY_IDS, REALMS } from "../scene/settings.ts";
+import { CITY_IDS, COLOURS, REALMS } from "../scene/settings.ts";
 import { type CityStand, MAP, type Realms } from "../scene/block-map.ts";
 import { CityModels, HOLES, holeUniforms } from "../kits/cities/draw.ts";
 import type { Troops, View } from "../scene/model.ts";
@@ -129,9 +129,8 @@ c=mix(A,c,smoothstep(-2.,3.,d+5.*(n1(w/2.)-.5)));}diffuseColor.rgb=c*1.55;}`;
 const TOWNS = Math.max(1, CITY_IDS.length);
 /** Small towns whose ground the map colours. */
 const SMALL_TOWNS = 64;
-const SIDE_COLOURS: Record<string, { top: string }> = style.sides;
 /** The colour of one of the two realms; a series without realms never shows it. */
-const realmColour = (i: 0 | 1) => new T.Color(SIDE_COLOURS[REALMS[i]]?.top ?? "#808080");
+const realmColour = (i: 0 | 1) => new T.Color(COLOURS[REALMS[i]]?.top ?? "#808080");
 /** The campaign map's ground, per pixel, in km. gt: km to the coast (R, 100 m a step, 128 is the edge), wood (G), km to the
  * nearest river line (B) and the river's size (A). rt: the realms (src/scene/block-map.ts). px: km of one layout unit. On a close view, under 460 km wide,
  * a river is drawn wider: there the story is told along it. */
@@ -429,7 +428,7 @@ export class BlockRenderer {
     this.props = { canoe: this.many(boatShape(), wood, 400), raft: this.many(raftShape(), wood, 200), ship: this.many(shipShape(), wood, 100), tusk: this.many(tuskShape(), wood, 400) };
     const plain = two(new T.MeshToonMaterial({ vertexColors: true, gradientMap: shade, side: T.DoubleSide }));
     const part = (k: Part["shape"]) => this.many(partShape(k), plain, k === "box" ? MAX_BOXES : MAX_PARTS);
-    this.parts = { stake: part("stake"), pole: part("pole"), tent: part("tent"), box: part("box") };
+    this.parts = { stake: part("stake"), pole: part("pole"), tent: part("tent"), box: part("box"), wheel: part("wheel"), hood: part("hood") };
     for (const q of Object.values(this.parts)) q.setColorAt(0, new T.Color());
     this.smoke = this.puffs(SMOKE_FS, "5.6", false, nz);
     this.flames = this.puffs(FLAME_FS, "4.6", true, nz);
@@ -1000,7 +999,7 @@ export class BlockRenderer {
 
   private camps(c: Camps): void {
     const [M, P, S, Y, qa, qb, up, col] = [new T.Matrix4(), new T.Vector3(), new T.Vector3(), new T.Vector3(0, 1, 0), new T.Quaternion(), new T.Quaternion(), new T.Vector3(), new T.Color()];
-    const n = { stake: 0, pole: 0, tent: 0, box: 0 };
+    const n = { stake: 0, pole: 0, tent: 0, box: 0, wheel: 0, hood: 0 };
     for (const q of c.parts) {
       if (n[q.shape] === (q.shape === "box" ? MAX_BOXES : MAX_PARTS)) throw new Error("too many camps in one picture");
       if (q.up) qa.setFromUnitVectors(Y, up.set(...q.up));

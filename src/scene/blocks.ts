@@ -5,7 +5,7 @@
  * Sizes, colours and the make-up of each unit come from data/block-style.json. No number of blocks is a number of men, but on the campaign map (src/scene/counts.ts).
  */
 import style from "../../data/block-style.json" with { type: "json" };
-import { battleBlocks, battlePlaces } from "./battle.ts";
+import { battleBlocks, LENGTH, siegeOf, wallOf, battlePlaces } from "./battle.ts";
 import { type Dust, dustAt, type Trodden, trodden } from "./dust.ts";
 import { bannerFoot, COMMANDERS, type LeaderStand, leaderWide } from "../kits/banner/index.ts";
 import { standGroup, standKits } from "../kits/ground.ts";
@@ -20,7 +20,7 @@ import { citiesOf, type CityStand } from "./block-map.ts";
 import { type Around, leaderAt, type Marching, movedOf, standing, trodOf, type Walker, walkers } from "./host.ts";
 import { type Hinder, HINDERS } from "./placing.ts";
 import { type Group, type Mark, type Moment, momentOf, type Pair, place, type Scene, type SceneFile, timeOf, type View, type Troops } from "./model.ts";
-import { lookOfSide, OTHERS } from "./settings.ts";
+import { COLOURS, lookOfSide, OTHERS } from "./settings.ts";
 
 /** A number between 0 and 1 that follows from its place in the list alone. */
 export const H = (i: number, j = 0): number => {
@@ -67,6 +67,10 @@ export interface Block extends Stand {
   /** In a living mass: the block now and a little earlier, for the pieces that follow later. */
   trail?: Block[];
 }
+/** How tall a man of a close picture is drawn against the ground he has: far more than in life, or nobody would see him. */
+export const MEN_TALL = 1.65;
+/** How tall the men of a block stand that is so many metres long: two of them side by side, a little apart. */
+export const manOf = (L: number): number => ((L * 1.17) / 2) * MEN_TALL;
 export interface Act {
   /** `crew` sits in a boat, `horse` has no rider. */
   kind: "man" | "rider" | "horse" | "crew" | "elephant";
@@ -87,6 +91,9 @@ export interface Act {
   dead?: number;
   fled?: number;
   then?: (ago: number) => { x: number; y: number; h: number };
+  /** Nobody's soldier: a man, a woman or a child of a people on the move, and how many metres he stands above the ground. */
+  folk?: "man" | "woman" | "child";
+  up?: number;
   /** One man of an army on the campaign map (host.ts): how tall he stands, in metres; then the block is he alone. */
   tall?: number;
 }
@@ -247,12 +254,12 @@ function was(track: Track | undefined, t: number, now: Pair, until: number): Pai
   }
   return [a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u];
 }
-/** The way behind a mark, from where it stands back to `length` metres, at most a minute long; it ends at a cut, or at a halt of `halt` seconds. */
-function behind(track: Track | undefined, t: number, now: Pair, length: number, halt = Infinity): Pair[] {
+/** The way behind a mark, from where it stands back to `length` metres, at most `most` seconds long; it ends at a cut, or at a halt of `halt` seconds. */
+function behind(track: Track | undefined, t: number, now: Pair, length: number, halt = Infinity, most = 60): Pair[] {
   const out: Pair[] = [now];
   let [left, still] = [length, 0];
   const cut = track?.cuts.findLast((c) => c.t <= t)?.t ?? -1;
-  for (let i = Math.ceil(t / STEP) - 1; track && i >= 0 && i * STEP >= cut && left > 0 && t - i * STEP < 60; i--) {
+  for (let i = Math.ceil(t / STEP) - 1; track && i >= 0 && i * STEP >= cut && left > 0 && t - i * STEP < most; i--) {
     const p = track.p[i];
     if (!p) break;
     const q = out[out.length - 1]!;
@@ -424,7 +431,7 @@ const PIECES = style.pieces as unknown as Record<string, Piece>;
 export const pieceOf = (element: string, side: string): string =>
   element === "counter.horse" ? "block.horse" : lookOfSide(side).foot;
 /** Sides the block style has no colour for stand in another's (none on the close stages today). */
-export const sideOf = (side: string) => (side in style.sides ? side : OTHERS);
+export const sideOf = (side: string) => (side in COLOURS ? side : OTHERS);
 
 /** The cities a campaign map shows at a moment, for what must not stand on them. */
 export const standingCities = (scene: Scene, on: Footing, m: Pick<Moment, "cities">, v: Pick<View, "mpu">): CityStand[] =>
@@ -513,6 +520,20 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
     b.act = { kind, id, rank: 0, unit, shown: 1, walked: 0.9 * b.L * t, go: 0, war: 0, flee: 0, lunge: 0, ...rest };
   };
 
+  /** How tall a man of this group is: as in the battle whose wall it is, else as the picture shows its units. */
+  const manHere = (n: Mark) => (on.map ? style.campaign.men.tall * 1280 * mpu : manOf(wallOf(scene, n.group) ? LENGTH : PIECES["block.foot"]!.block[0]! * CLOSE.unit * u0));
+  /** What a group of the collection knows of its men's size, of the way it came, and of what is done with it. */
+  const onTheWay = (n: Mark, track: Track | undefined, h: number, speed: number) => {
+    const man = manHere(n);
+    const g = scene.file.groups.find((q) => q.id === n.group);
+    const siege = siegeOf(scene, n.group, t);
+    const gathers = g?.gathers && [timeOf(g.gathers.from, scene.beats), timeOf(g.gathers.to, scene.beats)];
+    const more = { man, ...(siege ? { siege } : {}), ...(gathers ? { gathered: clamp((t - gathers[0]!) / (gathers[1]! - gathers[0]!)) } : {}) };
+    if (!groupKit(n.element)?.moves) return more;
+    // A people is long and slow: its way counts from where it came into the picture, not a minute only.
+    const way = behind(track, t, [n.x, n.y], 1280 * mpu, Infinity, Infinity);
+    return { ...more, way: { back: (s: number) => along(way, s, h), go: clamp(speed / (0.5 * man)) } };
+  };
   /** A unit standing in its square, or stretched into two files along the way it came (`column` 0 to 1). */
   const unit = (n: Mark, id: number, h: number, speed: number, column: number, way: Pair[]) => {
     const name = pieceOf(n.element, n.side);
@@ -673,8 +694,17 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
         const own = on.height(x, y);
         blocks.push({ of, x, y, z: (on.map ? own + ((z - own) * 2) / 3 : own) + tall / 2 + Math.max(0, Math.sin(step)) * 4.2 * wild * k, h: -w, pitch: 0.09 * Math.cos(step) * wild, ...(on.map ? {} : { up: slope(x, y, Math.max(12, L)) }), L, W, H: tall, side: sideOf(n.side), mark: "none", part: [0, 0, 1, 1], guard: true });
       }
-    } else if (standGroup(camps, n, { H, t, mpu, size: sizeAt(mpu), height: on.height, map: !!on.map, id, side: sideOf(n.side), marks: m.marks })) {
-      // Drawn by the collection.
+    } else if (standGroup(camps, n, { H, t, mpu, size: sizeAt(mpu), height: on.height, map: !!on.map, id, side: sideOf(n.side), marks: m.marks, shore: on.shore, ...onTheWay(n, track, h, speed) })) {
+      // Drawn by the collection; the people it puts there stand in the look of the troops.
+      const man = manHere(n);
+      for (const [i, q] of (camps.folk?.splice(0) ?? []).entries()) {
+        // On the map woods keep clear of them, as of an army's men.
+        if (on.map && i % 3 === 0) walking.push([q.x, q.y]);
+        const tall = man * { armed: 1, man: 0.97, woman: 0.9, child: 0.62 }[q.kind];
+        const [L, high] = [0.42 * tall, 0.78 * tall];
+        block({ x: q.x, y: q.y, z: on.height(q.x, q.y) + q.up + high / 2 + 0.06 * tall * q.go * Math.max(0, Math.sin(7 * t + 6 * H(q.id, id))), h: q.h }, [L * q.shown, L * q.shown, high * q.shown], n.side, "none");
+        acts("man", q.id, id, { tall, up: q.up, shown: q.shown, go: q.go, war: q.war, walked: 0.9 * tall * t, ...(q.kind === "armed" ? {} : { folk: q.kind }) });
+      }
     } else {
       /** The army on the march is a column; it draws out and closes up again over some seconds, never at once. */
       const columnAt = (t: number, now: Pair) => {

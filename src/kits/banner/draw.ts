@@ -18,6 +18,8 @@ const [BAR, PLATE, POLE] = [1.6, 1.5, 1.85];
 /** The right wing of Rome's eagle with half its tail, from the neck down, and its head, which looks to the right; about its middle. */
 const WING: [number, number][] = [[0.07, 0.3], [0.16, 0.26], [0.3, 0.38], [0.46, 0.52], [0.62, 0.6], [0.66, 0.44], [0.58, 0.43], [0.62, 0.28], [0.52, 0.29], [0.53, 0.15], [0.42, 0.18], [0.4, 0.05], [0.3, 0.1], [0.22, -0.02], [0.14, -0.12], [0.1, -0.24], [0.22, -0.5], [0.08, -0.46]];
 const HEAD: [number, number][] = [[-0.06, 0.48], [0, 0.5], [0.08, 0.49], [0.12, 0.43], [0.21, 0.38], [0.11, 0.36]];
+/** A boar on a pole, looking to the right, for peoples whose standard it is taken to be: a guess (docs/features/renderer/README.md). */
+const BOAR: [number, number][] = [[-0.62, 0.12], [-0.55, 0.26], [-0.42, 0.3], [-0.36, 0.42], [-0.26, 0.33], [-0.16, 0.46], [-0.06, 0.35], [0.05, 0.47], [0.14, 0.34], [0.26, 0.4], [0.32, 0.26], [0.46, 0.18], [0.66, 0.02], [0.64, -0.08], [0.5, -0.08], [0.52, 0.02], [0.44, -0.04], [0.36, -0.14], [0.36, -0.42], [0.24, -0.42], [0.2, -0.18], [-0.18, -0.16], [-0.24, -0.42], [-0.37, -0.42], [-0.38, -0.2], [-0.5, -0.06], [-0.58, 0.02], [-0.72, 0.0], [-0.72, 0.08]];
 /** Pixels of a plate's sheet: name, second line, height with both and with the name alone. */
 const SHEET = { name: 92, line: 46, both: 176, one: 124, side: 38 };
 
@@ -96,13 +98,14 @@ export class Banners {
     return { o, cloth, rest: Float32Array.from(cloth.array), plate };
   }
 
-  /** What stands on the pole: an eagle, or a disc in a crescent, as the settings give the side. */
+  /** What stands on the pole: an eagle, a boar, or a disc in a crescent, as the settings give the side. */
   private static sign(side: string): T.BufferGeometry[] {
     const solid = (s: T.Shape, y: number, k = 1) => new T.ExtrudeGeometry(s, { depth: 0.05, bevelThickness: 0.02, bevelSize: 0.015, bevelSegments: 2, curveSegments: 20 }).scale(k, k, 1).translate(0, y, -0.02);
     if (lookOfSide(side).sign === "eagle") {
       const left = WING.map(([x, y]) => new T.Vector2(-x, y)).reverse();
       return [solid(new T.Shape([...[...HEAD, ...WING, [0, -0.52] as const].map(([x, y]) => new T.Vector2(x, y)), ...left, new T.Vector2(-0.09, 0.4)]), POLE + 0.32, 0.6)];
     }
+    if (lookOfSide(side).sign === "boar") return [solid(new T.Shape(BOAR.map(([x, y]) => new T.Vector2(x, y)).reverse()), POLE + 0.3, 0.62)];
     const [crescent, disc] = [new T.Shape(), new T.Shape()];
     crescent.absarc(0, 0, 0.27, Math.PI * 0.94, Math.PI * 2.06, false);
     crescent.absarc(0, 0.12, 0.235, Math.PI * 1.98, Math.PI * 1.02, true);

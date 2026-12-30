@@ -34,15 +34,25 @@ An effect is a folder in `src/kits/`. The engine knows none by name: the scene f
 
 In it so far: `growth` (`growth`: [built-up land that rises year by year](#a-city-that-grows)), `strike` (scene list `flashes`), `arrow` (`arrows`), `highlight` (`highlights`), `smoke` (`smoke`), `fog` (`fog`), `volley` (`volleys`; its scenes are refused until the block look draws it, #435).
 
-**What a scene places as a group** (scene list `groups`) but is no troops has a contract of its own, `GroupKit` in `kit.ts`: its entries in the catalogue, its German names, how far trees keep clear, whether it can burn, and what it puts on the ground. To add one, make the folder and add it to `GROUP_KITS` in `index.ts`. In it so far: `paddock` (a fenced meadow with horses), `camp`, and `fire` (`fire`, `blaze` with smoke). A fire inside a camp or a city sets that alight.
+**What a scene places as a group** (scene list `groups`) but is no troops has a contract of its own, `GroupKit` in `kit.ts`: its entries in the catalogue, its German names, how far trees keep clear, whether it can burn, and what it puts on the ground. To add one, make the folder and add it to `GROUP_KITS` in `index.ts`. In it so far: `paddock` (a fenced meadow with horses), `camp`, `fire` (`fire`, `blaze` with smoke), `trek` (`trek`: [a people on the move](#a-people-on-the-move) with ox wagons; `people`: the same without wagons) and `wagon-ring` (its wagons as a rampart). A fire inside a camp or a city sets that alight.
 
 **The signs** (scene list `signs`, folder `src/kits/signs/`) are in the collection, but they are one system and not single effects: they share a style, a shade and the room round their places, and the check looks at all of them together. So the engine calls them by name. `index.ts` says what a sign is and when it is refused, `elements.ts` holds the catalogue and the German names, `draw.ts` draws, `look.ts` reads the style, `sheets.ts` paints stone, book and the other materials.
 
 **The cities** (scene list `cities`, folder `src/kits/cities/`) are called by name too, because a city stands in the land: the ground opens for its hill. `index.ts` works out the hill, the walls and the houses, `draw.ts` draws them. Which cities there are and what each looks like is the series' own, in `data/city-plans.json`.
 
-**The commanders' banners** (`leader` of an army, folder `src/kits/banner/`) are called by name, because a banner goes with its army: `index.ts` says how large it is, how its cloth moves and where its foot stands, `draw.ts` draws it. Who has one stands in `data/block-style.json`.
+**The commanders' banners** (`leader` of an army, folder `src/kits/banner/`) are called by name, because a banner goes with its army: `index.ts` says how large it is, how its cloth moves and where its foot stands, `draw.ts` draws it. Who has one stands in `data/block-style.json`, or in the `leaders` of the series' own settings.
 
 **The trail** (folder `src/kits/trail/`) has no list in a scene file: it comes with every army that marches. `index.ts` works out how bare the ground is from the ways walked, `ground.ts` colours the map's ground with it. **The wake** behind ships (`src/kits/wake/`) comes by itself in the same way: `index.ts` lays the dashes, `draw.ts` draws them.
+
+## A people on the move
+
+![A people with its wagons turns back](evidence/trek-turns.jpg)
+
+- **`trek` and `people`** are placed as groups, one mark for each train (`size`: how long it is). The head goes where the keys lead it, wagons and people follow on the way it came: give the head an arc, and they turn one after another. Beside water they close up. They work on close ground and on the campaign map, in every look of the troops.
+- **`wagon-ring`** is a group of one mark; `facing` says where its closed front looks, and it is open behind. With `"gathers": { "from", "to" }` its wagons drive together. A battle that names it in [`walls`](../scenes/formats.md#battles-block-by-block) is fought across it, until the wagons are stormed; then those before the attackers tip over, and the people draw back to the open side. Nobody among them is shown falling.
+- **Invented:** how many wagons and people there are, their order, look and clothes, the shape and size of the ring. How the pictures were made: [evidence](evidence/README.md).
+
+![The ring of wagons is fought for at night](evidence/wagon-ring.jpg)
 
 ## A city that grows
 
@@ -67,7 +77,7 @@ The choices stand in `data/map/STAGE.growth.json`, the blocks in `data/growth.js
 
 The same rules hold in every folder: the owner's checks, releases, verdicts and reviews are closed to agents, locked objects stay locked, and the size of a pull request is judged alike.
 
-**Not yet for a series of its own:** new sides have no colours of their own (they stand in `data/block-style.json`) and take those of `others_look_like`, so that field must name a side with colours, or a scene can show no troops and no camps. The first series that needs its own colours brings them.
+**Sides of its own:** a side the block style does not know takes the colours its `colours` name, else those of `others_look_like`. One of the two must name a side with colours, or a scene can show no troops and no camps.
 
 ## Settings of a series
 
@@ -76,7 +86,8 @@ The same rules hold in every folder: the owner's checks, releases, verdicts and 
 | Field | What it says |
 |---|---|
 | `id`, `title` | The series, and its name on the intro, the end screen and the studio's page |
-| `sides` | Whose things can be, in the order pictures and lists show them. `neutral` belongs to the engine and is nobody's. For each side: `foot`, its foot soldiers as blocks (a piece of `data/block-style.json`); `men`, how they look close up (`spearman`, `legionary`, `swordsman`); `camp` (`palisade`, `square`); `sign`, on its commanders' poles (`crescent`, `eagle`) |
+| `sides` | Whose things can be, in the order pictures and lists show them. `neutral` belongs to the engine and is nobody's. For each side: `foot`, its foot soldiers as blocks (a piece of `data/block-style.json`); `men`, how they look close up (`spearman`, `legionary`, `swordsman`); `camp` (`palisade`, `square`); `sign`, on its commanders' poles (`crescent`, `eagle`, `boar`); `colours`, for a side the block style does not know: `{ "of": SIDE, "stripe"?: SIDE, "light"?: N }`, the colours of one side there, another's top colour as a stripe on every block, shield and cloth, and how much lighter its men are drawn |
+| `leaders` | Who can lead an army on the campaign map: `{ ID: { "name", "side", "letter" } }`. With it the series has these leaders and no others. `python3 scratch/blocks/portrait.py --series NAME` paints their cloths |
 | `others_look_like` | The side whose colours a side without its own takes |
 | `realms` | The two sides whose land the campaign map colours; empty for none |
 | `may_own` | Which sides an element may belong to, where not every side may have it |
@@ -84,7 +95,7 @@ The same rules hold in every folder: the owner's checks, releases, verdicts and 
 | `german` | What the editor and the map over time say instead of ids: sides, people, whose a unit is, troops, places |
 | `cities` | The cities with a model, their rank (1: always named on the map over time) and how far their walls reach |
 
-Colours, portraits and banners still stand in `data/block-style.json`.
+The colours themselves, portraits and the shapes of the cloths stand in `data/block-style.json`.
 
 **New names stay out.** `tests/series-names.test.ts` counts the lines of shared code that name a side, a person or a city of the series. Its list may only get shorter: whoever moves a name lowers the number, and whoever adds one fails the test.
 

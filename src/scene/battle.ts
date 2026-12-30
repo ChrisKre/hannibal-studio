@@ -10,7 +10,8 @@
  */
 import style from "../../data/block-style.json" with { type: "json" };
 import tempo from "../../data/battle-tempo.json" with { type: "json" };
-import { type Block, gaulish, H, type MarkSign, pieceOf, sideOf } from "./blocks.ts";
+import { type Block, gaulish, H, manOf, type MarkSign, pieceOf, sideOf } from "./blocks.ts";
+import { ringReach } from "../kits/wagon-ring/index.ts";
 import type { Footing } from "./block-ground.ts";
 import { inRow, level } from "./block-rows.ts";
 import { checkMeetings, type End, type Meet, ordered } from "./encounter.ts";
@@ -80,6 +81,11 @@ export interface Battle extends Lockable {
    */
   version?: number;
   units: BattleUnit[];
+  /**
+   * Rings of wagons that are fought for: the group that shows one, and when it is stormed. Until then no foe of its side gets
+   * past the wagons, and its own men in it stay behind them; without `until` it holds.
+   */
+  walls?: { group: string; until?: string }[];
   /** What happens, step by step. What stands here wins over what `meet` works out. */
   steps: BattleStep[];
   /** Who meets whom: the steps follow from it (src/scene/encounter.ts). */
@@ -119,6 +125,12 @@ export function checkBattles(list: readonly Battle[], groups: readonly Group[], 
       if (u.column && !u.at) throw new Error(`${where}: unit ${u.id}: a column says where its front stands (at)`);
     }
     if (b.version !== undefined && !(Number.isInteger(b.version) && b.version > 0)) throw new Error(`${where}: a version is a whole number above 0`);
+    for (const w of b.walls ?? []) {
+      const g = groups.find((q) => q.id === w.group);
+      if (g?.element !== "wagon-ring" || g.count !== 1) throw new Error(`${where}: a wall is a group of one wagon-ring, not "${w.group}"`);
+      if (b.version === undefined) throw new Error(`${where}: "walls" needs a battle with a version`);
+      if (w.until !== undefined && (timeOf(w.until, beats) <= from || timeOf(w.until, beats) > until)) throw new Error(`${where}: the wall "${w.group}" is stormed while the battle lasts`);
+    }
     let last = from;
     for (const s of b.steps) {
       const what = `${where}: ${s.do} at "${s.at}"`;
@@ -164,6 +176,21 @@ export function checkBattles(list: readonly Battle[], groups: readonly Group[], 
 /** Is a group fighting in a battle at `t`? Then its blocks stand in for its marks. */
 export function inBattle(s: Scene, group: string, t: number): boolean {
   return s.file.battles.some((b) => t >= timeOf(b.from, s.beats) && (b.until === undefined || t < timeOf(b.until, s.beats)) && b.units.some((u) => u.group === group));
+}
+
+/** The battle a group is a wall of. */
+export const wallOf = (s: Scene, group: string): Battle | undefined => s.file.battles.find((b) => b.walls?.some((w) => w.group === group));
+/** How a wall fares: how near its foes are at it, 0 to 1, and seconds since it was stormed, below 0 before. */
+export function siegeOf(s: Scene, group: string, t: number): { war: number; fell: number } | undefined {
+  const b = wallOf(s, group);
+  if (!b || t < timeOf(b.from, s.beats)) return undefined;
+  const g = s.file.groups.find((q) => q.id === group)!;
+  const w = b.walls!.find((q) => q.group === group)!;
+  const [m, R] = [groupAt(s, g, timeOf(b.from, s.beats))[0], ringReach(g.size) * manOf(LENGTH)];
+  if (!m) return undefined;
+  const at = s.file.battles.indexOf(b);
+  const far = Math.min(Infinity, ...fighters(s, t).filter((q) => q.battle === at && q.unit.side !== g.side && q.fallen === 0).map((q) => Math.abs(Math.hypot(q.x - m.x, q.y - m.y) - R)));
+  return { war: Math.min(1, Math.max(0, (5 - far / LENGTH) / 2.5)), fell: w.until === undefined ? -1 : t - timeOf(w.until, s.beats) };
 }
 
 // ---- Working it out ----------------------------------------------------------------------------------------------------
@@ -465,6 +492,43 @@ export function workOut(s: Scene, b: Battle, stop = Infinity, runs: Runs = []): 
     const p = s.route!.points.reduce((a, q) => (Math.hypot(q[0] - x, q[1] - y) < Math.hypot(a[0] - x, a[1] - y) ? q : a));
     return p[3] / s.route!.length;
   };
+  /** The rings of wagons, as they stand when the battle begins. */
+  const walls = (b.walls ?? []).flatMap((w) => {
+    const g = s.file.groups.find((q) => q.id === w.group)!;
+    const m = groupAt(s, g, from)[0];
+    return m ? [{ x: m.x, y: m.y, R: ringReach(g.size) * manOf(L), side: g.side!, until: w.until === undefined ? Infinity : time(w.until) }] : [];
+  });
+  type Wall = (typeof walls)[number];
+  /** Its foes stop before a wall, its own men who are inside stay behind it: how far from its middle their blocks come. */
+  const limit = (w: Wall, u: Unit) => (u.side !== w.side ? w.R + 0.98 * L : Math.hypot(u.x - w.x, u.y - w.y) < w.R + 2 * L ? w.R - 0.72 * L : null);
+  /** How far back a whole file of a unit stands, because a wall is in the way of its first man. */
+  const backed = (u: Unit, front: Pair): number => {
+    let back = 0;
+    for (const w of walls) {
+      const most = now < w.until ? limit(w, u) : null;
+      if (most === null) continue;
+      const [px, py] = [front[0] - w.x, front[1] - w.y];
+      const [out, far] = [u.side !== w.side, Math.hypot(px, py)];
+      if (out ? far >= most : far <= most) continue;
+      const d = dir(u.h);
+      const along = px * d[0] + py * d[1];
+      const root = along * along - far * far + most * most;
+      if (root > 0) back = Math.max(back, out ? along + Math.sqrt(root) : along - Math.sqrt(root));
+    }
+    return back;
+  };
+  /** Nobody is pushed through the wagons either. */
+  const keepOut = (up: Man[]) => {
+    for (const w of walls)
+      if (now < w.until)
+        for (const m of up) {
+          if (m.u.side === w.side) continue;
+          const [dx, dy] = [m.x - w.x, m.y - w.y];
+          const far = Math.hypot(dx, dy) || 1;
+          const least = w.R + 0.9 * L;
+          if (far < least) (m.x = w.x + (dx / far) * least), (m.y = w.y + (dy / far) * least);
+        }
+  };
   /** Who has been at a foe. */
   const reached = new Set<string>();
   const units = new Map<string, Unit>();
@@ -602,6 +666,14 @@ export function workOut(s: Scene, b: Battle, stop = Infinity, runs: Runs = []): 
       }
     }
     return at;
+  };
+  /** Where a block belongs once the walls in its way are reckoned with. */
+  const post = (u: Unit, rank: number, file: number): Pair => {
+    const at = slot(u, rank, file);
+    if (!walls.length) return at;
+    const back = backed(u, rank ? slot(u, 0, file) : at);
+    const d = dir(u.h);
+    return back ? [at[0] - back * d[0], at[1] - back * d[1]] : at;
   };
   for (const g of b.units) {
     const group = s.file.groups.find((q) => q.id === g.group)!;
@@ -942,7 +1014,7 @@ export function workOut(s: Scene, b: Battle, stop = Infinity, runs: Runs = []): 
       } else if (u.end !== null) turn(u.end, true);
     }
     // Two of a unit that would have to pass each other change places instead, so that nobody jams on the way in.
-    if (free && k % 5 === 0) for (const u of units.values()) if (!u.trail && t < u.broke) swapPlaces(u.files.flatMap((l, f) => l.flatMap((m, i) => (m.died === Infinity ? [{ f, i, m, at: slot(u, i, f) }] : []))), u.files);
+    if (free && k % 5 === 0) for (const u of units.values()) if (!u.trail && t < u.broke) swapPlaces(u.files.flatMap((l, f) => l.flatMap((m, i) => (m.died === Infinity ? [{ f, i, m, at: post(u, i, f) }] : []))), u.files);
     const up: Man[] = [];
     for (const u of units.values())
       u.files.forEach((file, f) =>
@@ -953,7 +1025,7 @@ export function workOut(s: Scene, b: Battle, stop = Infinity, runs: Runs = []): 
           const calm = u.on || u.met < Infinity ? 1 : 0.35;
           const wild = (free ? 0.12 : u.piece === "block.gauls" ? 1 : 0.3) * calm;
           const pace = tempoOf(u);
-          let [tx, ty] = slot(u, i, f);
+          let [tx, ty] = post(u, i, f);
           // Horse at its foe never stands: it wheels in and out of the line.
           const [mill, beat] = rides(u.piece) && u.met < Infinity && u.on ? [pace.mill, 2.6] : [(free ? 0.03 : 0.1) * calm, 1];
           tx += L * (mill * Math.sin(t * 0.55 * beat + 6 * R(m.id, 1)) + (R(m.id, 2) - 0.5) * 0.34 * wild);
@@ -991,6 +1063,7 @@ export function workOut(s: Scene, b: Battle, stop = Infinity, runs: Runs = []): 
           m.h += Math.sign(dh) * Math.min(Math.abs(dh) * 0.12, ((pace.turn * Math.PI) / 180) * dt);
         }),
       );
+    if (walls.length) keepOut(up);
     // Room for each.
     up.sort((p, q) => p.x - q.x || p.id - q.id);
     const widest = Math.max(L, ...[...units.values()].map((u) => u.L));
@@ -1008,6 +1081,7 @@ export function workOut(s: Scene, b: Battle, stop = Infinity, runs: Runs = []): 
         }
       }
     }
+    if (walls.length) keepOut(up);
     // Blows: whoever has a foe before him strikes, each at his own slow beat; the one struck is shaken.
     for (const m of up) {
       if (t < m.next || t >= m.flees) continue;
@@ -1048,8 +1122,9 @@ const kept = new WeakMap<Scene, Film[]>();
 /** What a battle's film follows from. Its reasons and locks are not among it. */
 function filmKey(s: Scene, b: Battle): string {
   const boats = new Set(b.steps.flatMap((q) => (q.do === "land" ? q.from : [])));
+  const rings = new Set((b.walls ?? []).map((w) => w.group));
   const plain = JSON.stringify(b, (k, v: unknown) => (["why", "locked", "facts", "assume"].includes(k) ? undefined : v));
-  return JSON.stringify([plain, s.beats.map((x) => [x.id, x.start, x.end, x.planned]), s.seconds, s.named, s.file.groups.filter((g) => boats.has(g.id) || b.units.some((u) => u.group === g.id)).map((g) => [g.id, g.element, g.side, g.count, boats.has(g.id) ? g.keys : 0])]);
+  return JSON.stringify([plain, s.beats.map((x) => [x.id, x.start, x.end, x.planned]), s.seconds, s.named, s.file.groups.filter((g) => boats.has(g.id) || rings.has(g.id) || b.units.some((u) => u.group === g.id)).map((g) => [g.id, g.element, g.side, g.count, boats.has(g.id) || rings.has(g.id) ? g.keys : 0, ...(rings.has(g.id) ? [g.size ?? 1] : [])])]);
 }
 /** What a run rests on besides its steps; whoever lands counts with his boats. */
 const runKey = (s: Scene, b: Battle) => filmKey(s, { ...b, steps: b.steps.filter((q) => q.do === "land"), meet: undefined, ends: undefined, losses: undefined } as unknown as Battle);

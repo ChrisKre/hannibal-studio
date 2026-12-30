@@ -67,7 +67,7 @@ export type Draw<Now> = (ctx: CanvasRenderingContext2D, now: Now, pen: Pen) => v
 
 /** A plain shape standing on the ground: length, height and width in metres, colour and how light it is. */
 export interface Part {
-  shape: "stake" | "pole" | "tent" | "box";
+  shape: "stake" | "pole" | "tent" | "box" | "wheel" | "hood";
   x: number;
   y: number;
   z: number;
@@ -107,6 +107,22 @@ export interface Glow {
   id: number;
   alpha: number;
 }
+/** One of the people an effect puts on the ground; the renderer draws him in the scene's look of its troops. */
+export interface Folk {
+  /** `armed`: a man of his side as its soldiers look. */
+  kind: "man" | "woman" | "child" | "armed";
+  x: number;
+  y: number;
+  /** Heading clockwise from east in radians. */
+  h: number;
+  /** Metres he stands above the ground: on a wagon. */
+  up: number;
+  id: number;
+  shown: number;
+  /** How much he walks and how much he fights, 0 to 1. */
+  go: number;
+  war: number;
+}
 /** What effects, camps and cities put on the ground: pieces, trodden soil, flames, smoke and the glow of fires. */
 export interface Camps {
   parts: Part[];
@@ -114,6 +130,7 @@ export interface Camps {
   flames: Puff[];
   smoke: Puff[];
   glows: Glow[];
+  folk?: Folk[];
 }
 
 /** Where an effect stands: `H` gives the same number for the same block, `mpu` metres per layout unit, `i` its place in the list. */
@@ -135,6 +152,16 @@ export interface Site extends Omit<Ground, "i"> {
   id: number;
   side: string;
   marks: readonly Mark[];
+  /** How tall a man stands in this picture, in metres of the ground. */
+  man: number;
+  /** Metres to the water's edge, less than 0 on the water. */
+  shore?(x: number, y: number): number;
+  /** For what `moves`: the place and heading so many metres back along the way it came, and how much it goes, 0 to 1. */
+  way?: { back(s: number): { x: number; y: number; h: number }; go: number };
+  /** How far it has come together, 0 to 1 (the group's `gathers`). */
+  gathered?: number;
+  /** In a battle that names it in `walls`: how hard it is fought for, 0 to 1, and seconds since it was stormed, below 0 before. */
+  siege?: { war: number; fell: number };
 }
 /** Elements a scene places as a group (scene list `groups`), but that are no troops: a camp, a fire. The scene gives their place, side and time. */
 export interface GroupKit {
@@ -145,6 +172,8 @@ export interface GroupKit {
   clear?: number;
   /** How far round its place the land is open, in metres: no tree in the whole circle. */
   open?: number;
+  /** It is drawn along the way it came (`Site.way`). */
+  moves?: boolean;
   /** It can burn: how far it reaches, in metres. A fire within sets it alight and is not drawn by itself. */
   burns?(site: Pick<Site, "mpu" | "size">): number;
   stand(out: Camps, mark: Mark, site: Site): void;
@@ -153,6 +182,9 @@ export interface GroupKit {
 /** What the catalogue says of the size of troops and camps, and of props and fires. */
 export const COUNTER_SIZE = "keeps its size on the picture, smaller on wide pictures (data/block-style.json, `close` and `campaign`); never true to scale";
 export const PROP_SIZE = "larger than life; keeps its size on the picture, smaller on wide pictures; never a size or a count";
+
+/** A number that stands for one mark of a group: two groups never look alike. */
+export const seedOf = (n: Pick<Mark, "group" | "index">): number => [...n.group].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 9973, 7) + 13 * n.index;
 
 /** Starts and stops gently: 0 to 1. */
 export const ease = (u: number) => {

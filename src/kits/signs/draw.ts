@@ -4,6 +4,7 @@
  * keeps the side of its place it came on, so nothing jumps while its army walks.
  */
 import style from "../../../data/block-style.json" with { type: "json" };
+import { COLOURS } from "../../scene/settings.ts";
 import { partOf, type SignKind, type SignNow } from "./index.ts";
 import { type Box, type Ctx, letters, look, type Look, painterOf, type Role, type Surface, surface } from "./look.ts";
 import { dust, mosaic, patches, sheet, type Sheet } from "./sheets.ts";
@@ -26,7 +27,6 @@ export interface Chart {
 /** What stands at a sign's place: the box to keep clear of, such as a commander's banner. */
 export type Stands = (sign: SignNow) => Box | null;
 
-const SIDE_COLOURS = style.sides as Record<string, { top: string }>;
 const LEAVE = 0.35;
 /** Sizes of the letters, and how wide a line may run. */
 const SIZE = { region: 44, word: 21, note: 18, name: 21, line: 20, number: 150, counts: 32, says: 22, small: 17, bubble: 21, question: 46 };
@@ -257,7 +257,7 @@ function goes(ctx: Ctx, n: SignNow, u: number, px: (p: readonly [number, number]
     const r = 0.8 * SCRIBED.plan.head * u;
     return { x: ex - r, y: ey - r, w: 2 * r, h: 2 * r };
   }
-  letter(ctx, x, y, u, n.of ? SIDE_COLOURS[n.of]?.top : undefined);
+  letter(ctx, x, y, u, n.of ? COLOURS[n.of]?.top : undefined);
   const [w2, h2] = [SCRIBED.letter.size * u, 0.62 * SCRIBED.letter.size * u];
   return { x: x - w2 / 2, y: y - h2 / 2, w: w2, h: h2 };
 }
@@ -426,7 +426,7 @@ function card(ctx: Ctx, l: Look, n: SignNow, u: number, at: Point | undefined, s
   const large = LARGE.includes(kind);
   const s: Surface = l.surfaces[bubble ? "bubble" : kind === "source" ? "paper" : "panel"];
   const painter = painterOf(l);
-  const side = n.of && n.of !== "neutral" ? (l.sides ?? {})[n.of] ?? SIDE_COLOURS[n.of]?.top : undefined;
+  const side = n.of && n.of !== "neutral" ? (l.sides ?? {})[n.of] ?? COLOURS[n.of]?.top : undefined;
   const { rows, first } = linesOf(ctx, l, n, u);
   const tall = (r: Line) => r.size * LEAD * l.lettering[r.role].size * u;
   /** The small map stands over its words. */
