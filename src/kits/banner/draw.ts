@@ -10,6 +10,7 @@ import { TILT } from "../../scene/block-ground.ts";
 import { COLOURS, lookOfSide } from "../../scene/settings.ts";
 import { gustAt } from "../wind.ts";
 import { FLAG, flagAt, PIECES } from "./cloth.ts";
+import { PENNANT } from "./gather.ts";
 import { BANNER, COMMANDERS, type LeaderStand } from "./index.ts";
 
 const B = style.banner;
@@ -200,6 +201,10 @@ function fringe(x: Ctx, x0: number, y0: number, w: number, h: number, n: number)
 
 interface Banner {
   o: T.Group;
+  /** The pole with its bands and sign, which one who shares another's pole does without. */
+  staff: T.Group;
+  /** The piece of pole under a banner that sits higher. */
+  post: T.Mesh;
   cloth: T.BufferGeometry;
   strip: T.Mesh;
   tassel: T.Group;
@@ -257,12 +262,15 @@ export class Banners {
     };
     // Nothing here casts a shadow: at this size it would lie over a whole coast, and the pole's would read as a route.
     const metal = this.painted();
+    const staff = new T.Group();
+    o.add(staff);
     // The pole, thinner upwards, with gilt bands and an iron foot; the sign of its side on a knob; three rings that hold the cloth.
-    add(walnut(new T.CylinderGeometry(0.026, 0.038, POLE, 14).translate(0, POLE / 2, 0)), metal);
-    for (const y of [0.42, 0.5, POLE - 0.05]) add(gilt(new T.CylinderGeometry(0.045, 0.045, 0.035, 14).translate(0, y, 0)), metal);
-    add(gilt(new T.ConeGeometry(0.05, 0.2, 12).rotateX(Math.PI).translate(0, 0.02, 0)), metal);
-    add(gilt(new T.SphereGeometry(0.075, 16, 12).scale(1, 0.8, 1).translate(0, POLE + 0.02, 0)), metal);
-    for (const s of signShapes(p.side)) add(gilt(new T.ExtrudeGeometry(s, { depth: 0.05, bevelThickness: 0.035, bevelSize: 0.03, bevelOffset: -0.012, bevelSegments: 4, curveSegments: 24 }).scale(SIGN[sign], SIGN[sign], 1).translate(0, POLE + 0.07 + RISE[sign] * SIGN[sign], -0.02)), metal);
+    add(walnut(new T.CylinderGeometry(0.026, 0.038, POLE, 14).translate(0, POLE / 2, 0)), metal, staff);
+    const post = add(walnut(new T.CylinderGeometry(0.038, 0.04, 1, 14).translate(0, -0.5, 0)), metal);
+    for (const y of [0.42, 0.5, POLE - 0.05]) add(gilt(new T.CylinderGeometry(0.045, 0.045, 0.035, 14).translate(0, y, 0)), metal, staff);
+    add(gilt(new T.ConeGeometry(0.05, 0.2, 12).rotateX(Math.PI).translate(0, 0.02, 0)), metal, staff);
+    add(gilt(new T.SphereGeometry(0.075, 16, 12).scale(1, 0.8, 1).translate(0, POLE + 0.02, 0)), metal, staff);
+    for (const s of signShapes(p.side)) add(gilt(new T.ExtrudeGeometry(s, { depth: 0.05, bevelThickness: 0.035, bevelSize: 0.03, bevelOffset: -0.012, bevelSegments: 4, curveSegments: 24 }).scale(SIGN[sign], SIGN[sign], 1).translate(0, POLE + 0.07 + RISE[sign] * SIGN[sign], -0.02)), metal, staff);
     for (const y of [2.08, 1.72, 1.36]) add(gilt(new T.TorusGeometry(0.05, 0.014, 8, 16).translate(0.02, y, 0.03)), metal);
     const tassel = new T.Group();
     tassel.position.set(0.02, POLE - 0.06, 0.06);
@@ -292,7 +300,7 @@ export class Banners {
     strip.geometry.setAttribute("color", new T.BufferAttribute(new Float32Array(12).fill(1), 3));
     o.visible = false;
     this.scene.add(o);
-    return { o, cloth, strip, tassel, seed: seedOf(who) };
+    return { o, staff, post, cloth, strip, tassel, seed: seedOf(who) };
   }
 
   /** The name on a short strip of parchment with curled, forked ends, and under it the number of men. */
@@ -335,13 +343,14 @@ export class Banners {
 
 
   /** A small banner's strip is larger for its cloth, so that the name can still be read. */
-  private static stripScale = (l: Pick<LeaderStand, "large">) => mix(B.strip_small, 1, l.large);
+  private static stripScale = (l: Pick<LeaderStand, "large" | "shared">) => mix(mix(B.strip_small, 1, l.large), PENNANT.strip, l.shared ?? 0);
 
   /** How far it reaches to the left and right of its pole and upwards, and where the pole ends, in metres. */
-  size(l: Pick<LeaderStand, "name" | "number" | "large" | "side" | "alpha">): { left: number; right: number; tall: number; top: number } {
+  size(l: Pick<LeaderStand, "name" | "number" | "large" | "side" | "alpha" | "shared" | "lift">): { left: number; right: number; low: number; tall: number; top: number } {
     const strip = this.words(l.name, l.number).wide * Banners.stripScale(l);
     const s = l.side * l.alpha;
-    return { left: s * BANNER.left, right: s * Math.max(BANNER.right, STRIP.x + strip), tall: s * BANNER.tall, top: s * POLE };
+    const [up, shared] = [(l.lift ?? 0) * l.alpha, l.shared ?? 0];
+    return { low: shared * (up + 0.7 * s), left: s * BANNER.left, right: s * Math.max(BANNER.right, STRIP.x + strip), tall: up + s * mix(BANNER.tall, POLE, shared), top: up + s * POLE };
   }
 
   /** `wind`: how hard it blows (`Air.wind`); `night`: 0 to 1, in the moon's light a banner is darker and cooler, but still readable. */
@@ -353,9 +362,10 @@ export class Banners {
       if (!b) throw new Error(`the banner of ${l.person} is not loaded`);
       const p = this.words(l.name, l.number);
       const k = Banners.stripScale(l);
+      const shared = l.shared ?? 0;
       b.strip.material = p.mat;
       b.strip.scale.set(p.wide * k, p.tall * k, 1);
-      b.strip.position.set(STRIP.x + (p.wide * k) / 2, STRIP.y, STRIP.z);
+      b.strip.position.set(STRIP.x + (p.wide * k) / 2, mix(STRIP.y, PENNANT.y, shared), STRIP.z);
       const swing = l.swing ?? [0, 0];
       const gust = gustAt(t, b.seed);
       flagAt({ t, wind, gust, swing, seed: b.seed }, (b.cloth.attributes.position as T.BufferAttribute).array as Float32Array);
@@ -366,7 +376,15 @@ export class Banners {
       const s = l.side * l.alpha;
       b.o.position.set(l.x, l.z + 0.012 * s * l.go * Math.abs(Math.sin(5.2 * t)), -l.y);
       b.o.scale.set(s, s * UP, s);
-      b.o.rotation.set(-LEAN, 0, -0.13 * swing[0] + 0.014 * l.go * Math.sin(5.2 * t) + 0.008 * wind * Math.sin(1.3 * t + b.seed));
+      const sway = (l.tilt ?? 0) - 0.13 * swing[0] + 0.014 * l.go * Math.sin(5.2 * t) + 0.008 * wind * Math.sin(1.3 * t + b.seed);
+      b.o.rotation.set(-LEAN, 0, sway);
+      // Up its pole, over the pennants on it or as one of them.
+      const lift = (l.lift ?? 0) * l.alpha * UP;
+      b.o.position.add(new T.Vector3(-Math.sin(sway) * lift, Math.cos(sway) * Math.cos(LEAN) * lift, -Math.cos(sway) * Math.sin(LEAN) * lift));
+      b.staff.scale.set(1 - shared, 1, 1 - shared);
+      b.staff.visible = shared < 0.99;
+      b.post.visible = lift > 0 && b.staff.visible;
+      b.post.scale.set(1 - shared, lift / (s * UP) || 1, 1 - shared);
     }
   }
 }

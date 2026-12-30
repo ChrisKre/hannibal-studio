@@ -80,4 +80,6 @@ Make it again when `src/scene/block-map.ts`, `src/scene/counts.ts`, `src/kits/ci
 
 `banner.jpg` (30 December, [#773](https://github.com/ChrisKre/hannibal-studio/issues/773)): the side-flown standard. The last picture is `npm run scene -- stills rhone-feldzug 250`; the first three are throw-away scenes with made-up armies on the campaign stage, by day, at night and with Caesar's sides (`HANNIBAL_ROOT` on a folder with that series' `data/series.json`). How far the cloth lags and that it keeps its length: `node --test tests/host.test.ts`.
 
+`banners-one-pole.jpg` (30 December, [#773](https://github.com/ChrisKre/hannibal-studio/issues/773)): a throw-away scene with five made-up armies near Placentia, 620 km wide. That nobody's flag jumps when another walks past: `node --test tests/banner-gather.test.ts`.
+
 `rhone-three-fixes.jpg` (30 December, [#773](https://github.com/ChrisKre/hannibal-studio/issues/773)): before and after, from `npm run scene -- stills rhone-am-fluss 556` and `npm run scene -- stills rhone-feldzug 73 162`: no trodden ground on the water, the letter's label beside Hannibal's banner, the Rhône without gaps.
