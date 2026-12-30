@@ -1,0 +1,14 @@
+{
+  "claim": "The notes of the Landmark edition take the burning as a sign that the Helvetii seriously meant to settle elsewhere: people who wanted power over the whole of Gaul would have kept their homeland as a base",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p6"
+    }
+  ],
+  "status": "compared",
+  "hook": "Whoever burns his own home does not plan to come back to it",
+  "compared": {
+    "hash": "4f4ebd2636aa5cfc99180cf77bb3f4b011181ab257778ae12a81061938c9d91e"
+  }
+}

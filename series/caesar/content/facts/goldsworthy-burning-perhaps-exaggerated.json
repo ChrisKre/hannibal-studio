@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy doubts Caesar’s statement that the Helvetii burned all their settlements, and the impression he gives that everybody left; he thinks both may be overstated, but has no doubt that the upheaval was huge",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p209"
+    }
+  ],
+  "status": "compared",
+  "hook": "Did really every village burn? A historian has his doubts",
+  "disputed_by": [
+    "helvetii-burn-their-homes"
+  ],
+  "compared": {
+    "hash": "9f217dc5c10181a84bb995cfbf8b3f8ad3f24b26360be2196f711fe59ffa5280"
+  }
+}

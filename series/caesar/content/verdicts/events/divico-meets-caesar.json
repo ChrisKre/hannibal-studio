@@ -1,8 +1,8 @@
 {
   "event": "divico-meets-caesar",
-  "hash": "5a04f6f9d71e7b8cec1f21dc6576b3e534edd01a610091fb1c5e99af6dab569e",
+  "hash": "3658446ba2903dd1d81b0ad3de58329290c8cb4a2958d51c30bc5dd5b54253dc",
   "verdict": "supported",
-  "reason": "Caesar 1.13 has Divico lead the embassy and speak with Caesar, and 1.14 gives both replies. The guessed year 58 fits the consular date in 1.6 and is not contradicted.",
+  "reason": "Caesar 1.13 and 1.14 report the exchange between Divico and Caesar; nothing contradicts the guessed year 58.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

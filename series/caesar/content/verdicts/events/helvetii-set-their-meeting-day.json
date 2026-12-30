@@ -1,8 +1,8 @@
 {
   "event": "helvetii-set-their-meeting-day",
-  "hash": "fd6ea10e78587e003b7891956dfc90feebb89a7b73a8e70d0fbbdf50e98ddb60",
+  "hash": "0a6e1b50d30c77bf489d581429ec5f459dace514fc1bd7946b71ce9a71e1390f",
   "verdict": "supported",
-  "reason": "1.6 [3] says they named a day to meet on the bank of the Rhône, a. d. V. Kal. Apr. in the consulship of Piso and Gabinius (58 BC). When the day was set is not stated, but 58 is marked as guessed and nothing contradicts it.",
+  "reason": "Caesar 1.6 says they named the day for gathering on the bank of the Rhône, 28 March 58; when they named it is not said, but the guessed year is not contradicted.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

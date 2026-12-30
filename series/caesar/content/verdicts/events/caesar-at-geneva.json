@@ -1,8 +1,8 @@
 {
   "event": "caesar-at-geneva",
-  "hash": "2a28b6d60b298683791f2bf8f7698d1278fe15386f2ba2640bdfcb279b57da42",
+  "hash": "fb816180d8acb81c5b000e697a79ec68bf2f999fb88e36897087589dc6cf98b8",
   "verdict": "supported",
-  "reason": "1.7 [1] says Caesar reached Genava, and [5] that he put the envoys off to gain time. 1.6 [3] sets the Helvetian muster for 28 March in the consulship of Piso and Gabinius (58 BC), and 1.7 [5] tells the envoys to return on the Ides of April (13 April), so the reckoning falls within March to April 58.",
+  "reason": "Caesar 1.7 says 'ad Genavam pervenit' and has him put the envoys off to the Ides of April; with the gathering set for 28 March 58 BC in 1.6, the reckoning falls in March to April.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

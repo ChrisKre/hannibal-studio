@@ -1,0 +1,8 @@
+{
+  "fact": "goldsworthy-wall-perhaps-with-gaps",
+  "hash": "84fa05fd7d346ff6ca59ace5a6f5c5819cbe658a64b6fa6544388f6af5140084",
+  "verdict": "supported",
+  "reason": "p210 calls gaps at naturally impassable places possible and finds the evidence too thin to confirm them.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

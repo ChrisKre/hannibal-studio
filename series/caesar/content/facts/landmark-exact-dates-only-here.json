@@ -1,0 +1,14 @@
+{
+  "claim": "The notes of the Landmark edition say that the exact dates at the start of the war with the Helvetii, the meeting day at the Rhône and the day set for Caesar’s answer, are the only ones in Caesar’s seven books of the Gallic War",
+  "kind": "date",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p8"
+    }
+  ],
+  "status": "compared",
+  "hook": "Nowhere else in his seven books on Gaul does Caesar date so exactly",
+  "compared": {
+    "hash": "d984f1fc42bcd92b7712e776413adcebe8822ddee97739c93b69ab18316a46a0"
+  }
+}

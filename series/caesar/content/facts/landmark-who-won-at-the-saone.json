@@ -1,0 +1,14 @@
+{
+  "claim": "The notes of the Landmark edition report that scholars have accused Caesar of deliberate falsification because he does not say that Labienus led the attack on the Tigurini; they answer that Caesar was on the scene as the commander who ordered it, and that his account was perfectly normal from a Roman point of view",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p13"
+    }
+  ],
+  "status": "compared",
+  "hook": "Did Caesar steal Labienus’ victory, or was that simply how Romans told it?",
+  "compared": {
+    "hash": "ec2d3394a5cc25875aa61ffa3f614716f1e7fe9ab574872baa71bb2bef87b4d2"
+  }
+}

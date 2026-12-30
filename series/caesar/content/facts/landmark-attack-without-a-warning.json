@@ -1,0 +1,14 @@
+{
+  "claim": "The notes of the Landmark edition call the attack at the Saône unprovoked and highly problematic: Caesar had only forbidden the Helvetii to march through the Province, which they had accepted in the end, and had not even warned them to leave Rome’s friends and allies in Gaul alone",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p13"
+    }
+  ],
+  "status": "compared",
+  "hook": "Caesar strikes at the Saône without having warned the Helvetii",
+  "compared": {
+    "hash": "04d8b5b991a779bc32f46bde4e78a93fcc67044495ba01a178903903381e9c96"
+  }
+}
