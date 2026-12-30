@@ -34,6 +34,19 @@ A card's `cast` lists everything on screen in its beat, one entry per thing (#18
 
 `cast_approved` is `{ hash, at }`: the designer writes it from the owner's tick "Cast is right" on the card (`on: "cast:BEAT"` in the page's store), with `castHash` of the cast then. `npm run check` (`castProblems`) refuses elements, sides, verbs and params the catalogue does not have, a counter counted as more than one body, an entry with neither facts nor a tag and a reason, an unknown fact and a beat where nothing does anything; it warns at more than eight counters in a beat (the counter rule, a proposal), at parked elements and at a cast changed since it was approved.
 
+## Sketches: `content/sketches/ID.json`
+
+The pictures of a storyboard whose scenes are not built yet, in every series (`src/scene/sketches.ts`). **A sketch is an ordinary [scene file](../scenes/formats.md#scenes-contentscenesidjson),** drawn by the film's own renderer. A storyboard has one per map or view, as many as it needs; `script` says whose they are. They are committed with the brief, so that the board can be drawn again when the look changes.
+
+| What | Rule |
+|---|---|
+| **Which pictures** | One for each beat that an entry of `camera` names in `at`, at 70 % of the beat. Or, in place of that, `pictures`: a list of times as a scene writes them, `["BEAT", "BEAT +4", "BEAT.end -1"]`; the bare name is again 70 % of the beat |
+| **Two pictures of a beat** | The second, also from another sketch (sketches go by name), becomes `BEAT-2`; a third is refused |
+| **Drawing** | `npm run storyboard -- draw SCRIPT [BEAT…]`, for a series of its own with `--series NAME`: 1280 x 720, into `renders/boards/SCRIPT/vVERSION/BEAT.jpg`. The version is the brief's, or `--version N`. At the end it names the beats no sketch shows |
+| **Troops** | The look of [the series](../shared-studio/README.md#settings-of-a-series). `--troops blocks` or `men` tries the other one and leaves the files alone |
+| **Not refused** | Troops that stand where nobody can stand: a sketch places them roughly. The command prints it as a note, and the scene built later has to repair it. `npm run check` and `npm test` do not look at sketches |
+| **Not possible yet** | A walled town close up, with its walls, houses, rams, sheds and siege tower. Those pictures alone still come from `scratch/blocks/saguntum`, with the studio's small men, and go into the same folder by hand |
+
 ## Elements
 
 `src/scene/elements.ts` is the catalogue of everything a scene or a cast list may show (#182): per element its `family` (counter, prop, sign, line, effect, word, light), what it is and stands for, what a count of it means, its sides, params and verbs, its layer and scale, the drawing function in `src/web/frame.ts`, a `status` (`proposal`, `draft`, `parked`; approval is the owner's release, below), a `version` and where its look is decided. `npm run elements` prints it; `--json` for tools.

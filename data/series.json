@@ -2,6 +2,7 @@
   "about": "What is Hannibal's own in the studio, named once (docs/features/shared-studio/README.md). The code in src/ names no country, no person and no city of a series; it reads them here. Colours, portraits and banners are still in data/block-style.json.",
   "id": "hannibal",
   "title": "Hannibal",
+  "troops": "men",
   "sides": [
     { "id": "carthage", "foot": "block.foot", "men": "spearman", "camp": "palisade", "sign": "crescent" },
     { "id": "rome", "foot": "block.legion", "men": "legionary", "camp": "square", "sign": "eagle" },
