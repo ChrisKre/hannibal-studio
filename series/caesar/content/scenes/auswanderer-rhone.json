@@ -1114,7 +1114,7 @@
       "id": "neue-1-auf-den-wall",
       "do": "march",
       "group": "neue-1",
-      "from": "bruecke-nacht +2.5",
+      "from": "bruecke-nacht +0.56",
       "to": "bruecke-nacht +16.1",
       "via": [
         [
@@ -1130,7 +1130,7 @@
       "id": "neue-2-auf-den-wall",
       "do": "march",
       "group": "neue-2",
-      "from": "bruecke-nacht +2.64",
+      "from": "bruecke-nacht +0.69",
       "to": "bruecke-nacht +16.37",
       "via": [
         [
@@ -1146,7 +1146,7 @@
       "id": "neue-3-auf-den-wall",
       "do": "march",
       "group": "neue-3",
-      "from": "bruecke-nacht +2.78",
+      "from": "bruecke-nacht +0.83",
       "to": "bruecke-nacht +16.1",
       "via": [
         [
@@ -1990,8 +1990,8 @@
       "id": "watende-1-kommen",
       "do": "march",
       "group": "watende-1",
-      "from": "bruecke-nacht +2.78",
-      "to": "bruecke-nacht +13.18",
+      "from": "bruecke-nacht +1.39",
+      "to": "bruecke-nacht +13.88",
       "start": [
         -1920,
         960
@@ -2015,10 +2015,6 @@
       "to": "bruecke-schmal +3.31",
       "via": [
         [
-          -1780,
-          740
-        ],
-        [
           -1920,
           960
         ]
@@ -2032,8 +2028,8 @@
       "id": "watende-2-kommen",
       "do": "march",
       "group": "watende-2",
-      "from": "bruecke-nacht +4.16",
-      "to": "bruecke-nacht +14.57",
+      "from": "bruecke-nacht +2.78",
+      "to": "bruecke-nacht +15.26",
       "start": [
         -3420,
         520
