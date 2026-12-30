@@ -1,8 +1,8 @@
 {
   "event": "panic-in-the-camp",
-  "hash": "4b92a6b05043755d1494ca82af2b39d0ff254ddc70d6e3d404ad65a8e1c8d24d",
+  "hash": "19fdaf0046f05f3c20fb285db047b3988d5959991d162ea62cf64cdcb726a188",
   "verdict": "supported",
-  "reason": "1.39 [1] puts Caesar and the panic at Vesontio, 1.40 the speech; the guessed year is not contradicted.",
+  "reason": "1.39 [1] puts the panic in the days of the halt at Vesontio with Caesar there, and 1.40-1.41 follow with his speech and the departure; the year 58 is a marked guess that nothing contradicts.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

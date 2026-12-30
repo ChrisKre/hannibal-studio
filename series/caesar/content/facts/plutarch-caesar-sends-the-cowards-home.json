@@ -1,0 +1,27 @@
+{
+  "claim": "In Plutarch the frightened ones are above all the young nobles who had come along for luxury and money; Caesar tells them to go home if they are so unmanly and soft, and says he will march against the barbarians with the Tenth Legion alone, for he is no worse a general than Marius",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "plutarch-caesar-greek-19",
+      "words": "μάλιστα ὅσοι τῶν ἐπιφανῶν καὶ νέων αὐτῷ συνεξῆλθον ὡς δὴ τρυφῇ χρησόμενοι καὶ χρηματισμῷ"
+    },
+    {
+      "source": "plutarch-caesar-greek-19",
+      "words": "ἐκέλευσεν ἀπιέναι καὶ μὴ κινδυνεύειν παρὰ γνώμην οὕτως ἀνάνδρως καὶ μαλακῶς ἔχοντας"
+    },
+    {
+      "source": "plutarch-caesar-greek-19",
+      "words": "τὸ δέκατον τάγμα μόνον παραλαβὼν ἐπὶ τοὺς βαρβάρους πορεύσεσθαι"
+    },
+    {
+      "source": "plutarch-caesar-greek-19",
+      "words": "μήτε αὐτὸς ὢν Μαρίου χείρων στρατηγός"
+    }
+  ],
+  "status": "compared",
+  "hook": "In Plutarch he shows them the way home",
+  "compared": {
+    "hash": "bffc353377bda09c6a6ea8196b9a8c2368963690cfa3656880e5ce7b6c09f2f8"
+  }
+}

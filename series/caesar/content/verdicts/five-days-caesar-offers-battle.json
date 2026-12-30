@@ -1,0 +1,8 @@
+{
+  "fact": "five-days-caesar-offers-battle",
+  "hash": "1d819686eb24920a74e50bb7c00643c961dd62c30636a0db78cd2625e06c0a66",
+  "verdict": "supported",
+  "reason": "1.48 [3] gives five days in a row with the army drawn up before the camp; [4] says Ariovistus kept his army in camp on all these days and fought daily with cavalry.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

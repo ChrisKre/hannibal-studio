@@ -1,0 +1,31 @@
+{
+  "claim": "Caesar writes that he called the centurions of all ranks to a council and scolded them for thinking it was theirs to ask where they were being led and why; he reminded them that Gaius Marius had beaten the Cimbri and Teutones, and said that the grain was his concern and the road they would soon judge for themselves",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-40",
+      "words": "omniumque ordinum ad id consilium adhibitis centurionibus, vehementer eos incusavit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-40",
+      "words": "aut quam in partem aut quo consilio ducerentur sibi quaerendum aut cogitandum putarent"
+    },
+    {
+      "source": "caesar-gallic-latin-1-40",
+      "words": "Cimbris et Teutonis a C. Mario pulsis"
+    },
+    {
+      "source": "caesar-gallic-latin-1-40",
+      "words": "Haec sibi esse curae; frumentum Sequanos, Leucos, Lingones subministrare"
+    },
+    {
+      "source": "caesar-gallic-latin-1-40",
+      "words": "de itinere ipsos brevi tempore iudicaturos"
+    }
+  ],
+  "status": "compared",
+  "hook": "He answers every excuse in turn",
+  "compared": {
+    "hash": "e10021d7ceebe52470fe8d66127da09ca4f9a23bfeb24bd72bc8bf57bd8a754f"
+  }
+}

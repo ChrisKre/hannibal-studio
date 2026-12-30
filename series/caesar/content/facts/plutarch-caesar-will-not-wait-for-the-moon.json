@@ -1,0 +1,19 @@
+{
+  "claim": "Plutarch says that when Caesar learned of the prophecy and saw the Germans keep still, he thought it better to fight them while they had no heart for it than to sit and wait for their moment; he attacked their defences and the hills they camped on until they came down in anger",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "plutarch-caesar-greek-19",
+      "words": "ταῦτα τῷ Καίσαρι πυνθανομένῳ καὶ τοὺς Γερμανοὺς ἡσυχάζοντας ὁρῶντι καλῶς ἔχειν ἔδοξεν ἀπροθύμοις οὖσιν αὐτοῖς συμβαλεῖν μᾶλλον ἢ τὸν ἐκείνων ἀναμένοντα καιρὸν καθῆσθαι"
+    },
+    {
+      "source": "plutarch-caesar-greek-19",
+      "words": "προσβολὰς ποιούμενος τοῖς ἐρύμασι καὶ λόφοις ἐφʼ ὧν ἐστρατοπέδευον, ἐξηγρίαινε καὶ παρώξυνε καταβάντας πρὸς ὀργὴν διαγωνίσασθαι"
+    }
+  ],
+  "status": "compared",
+  "hook": "What holds the enemy back tells Caesar when to strike",
+  "compared": {
+    "hash": "376bc8105944455f182823c19d749b3f39cb86669f40848c31061f0f7493cfc8"
+  }
+}

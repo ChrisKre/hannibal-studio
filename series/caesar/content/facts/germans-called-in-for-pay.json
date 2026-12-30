@@ -1,0 +1,23 @@
+{
+  "claim": "In Caesar’s account Diviciacus said that the Arverni and the Sequani, in their long struggle for power with the Aedui, had called in Germans for pay; about 15,000 crossed the Rhine at first, and now there were about 120,000 in Gaul",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-31",
+      "words": "cum tantopere de potentatu inter se multos annos contenderent, factum esse uti ab Arvernis Sequanisque Germani mercede arcesserentur"
+    },
+    {
+      "source": "caesar-gallic-latin-1-31",
+      "words": "Horum primo circiter milia XV Rhenum transisse"
+    },
+    {
+      "source": "caesar-gallic-latin-1-31",
+      "words": "nunc esse in Gallia ad C et XX milium numerum"
+    }
+  ],
+  "status": "compared",
+  "hook": "They were hired as helpers, and more and more came",
+  "compared": {
+    "hash": "2896a1e91f4ba27c7f8a85ea1c51e1c7e9dfa72f1e2e0d4a88e24dc022d1398f"
+  }
+}

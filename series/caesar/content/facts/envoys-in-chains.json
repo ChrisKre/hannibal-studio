@@ -1,0 +1,31 @@
+{
+  "claim": "When Ariovistus asked for another talk, Caesar sent him the young Gaius Valerius Procillus, who spoke Gallic as Ariovistus did, and Marcus Metius, a guest-friend of Ariovistus; Ariovistus shouted before his army whether they had come to spy, let them say nothing and put them in chains",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-47",
+      "words": "aut iterum conloquio diem constitueret aut, si id minus vellet, ex suis legatis aliquem ad se mitteret"
+    },
+    {
+      "source": "caesar-gallic-latin-1-47",
+      "words": "propter linguae Gallicae scientiam, qua multa iam Ariovistus longinqua consuetudine utebatur"
+    },
+    {
+      "source": "caesar-gallic-latin-1-47",
+      "words": "una M. Metium, qui hospitio Ariovisti utebatur"
+    },
+    {
+      "source": "caesar-gallic-latin-1-47",
+      "words": "C. Valerium Procillum, C. Valerii Caburi filium, summa virtute et humanitate adulescentem"
+    },
+    {
+      "source": "caesar-gallic-latin-1-47",
+      "words": "exercitu suo praesente conclamavit: quid ad se venirent? an speculandi causa? Conantes dicere prohibuit et in catenas coniecit"
+    }
+  ],
+  "status": "compared",
+  "hook": "They come to talk and are chained as spies",
+  "compared": {
+    "hash": "5802632386afe7fe8e2ace4bcb1d655cc705171dbd645538cd84cd85478df10f"
+  }
+}

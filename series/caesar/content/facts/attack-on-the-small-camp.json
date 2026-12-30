@@ -1,0 +1,23 @@
+{
+  "claim": "The next day Caesar again drew up his army from both camps and led it back around noon, because the enemy did not come out; only then did Ariovistus send part of his forces against the smaller camp, and they fought hard until evening, with many wounded on both sides",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-50",
+      "words": "Ubi ne tum quidem eos prodire intellexit, circiter meridiem exercitum in castra reduxit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-50",
+      "words": "Tum demum Ariovistus partem suarum copiarum, quae castra minora oppugnaret, misit. Acriter utrimque usque ad vesperum pugnatum est"
+    },
+    {
+      "source": "caesar-gallic-latin-1-50",
+      "words": "multis et inlatis et acceptis vulneribus"
+    }
+  ],
+  "status": "compared",
+  "hook": "He refuses the battle and attacks when the legions have gone back",
+  "compared": {
+    "hash": "dbeb79681247775dc70d1b39f23b31d41e529a89ccec0e592b13ae077500e7ac"
+  }
+}

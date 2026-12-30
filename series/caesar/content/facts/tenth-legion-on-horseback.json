@@ -1,0 +1,27 @@
+{
+  "claim": "For the talk Ariovistus demanded that both sides come with horsemen only; Caesar did not dare to trust his life to the Gallic riders, took their horses and put soldiers of the Tenth Legion on them; one of them joked that Caesar was doing more than he had promised: he had promised to make them his bodyguard, and now he was making them knights",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-42",
+      "words": "uterque cum equitatu veniret"
+    },
+    {
+      "source": "caesar-gallic-latin-1-42",
+      "words": "neque salutem suam Gallorum equitatui committere audebat"
+    },
+    {
+      "source": "caesar-gallic-latin-1-42",
+      "words": "omnibus equis Gallis equitibus detractis eo legionarios milites legionis X., cui quam maxime confidebat, imponere"
+    },
+    {
+      "source": "caesar-gallic-latin-1-42",
+      "words": "plus quam pollicitus esset Caesarem facere; pollicitum se in cohortis praetoriae loco X. legionem habiturum ad equum rescribere"
+    }
+  ],
+  "status": "compared",
+  "hook": "A joke from the ranks: foot soldiers become knights",
+  "compared": {
+    "hash": "8d5563b1223503a2ce66f09fe01313752f5bf73f02ed7eb239db09efc9bb6f67"
+  }
+}
