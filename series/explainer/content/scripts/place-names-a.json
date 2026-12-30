@@ -264,7 +264,7 @@
     },
     {
       "id": "sinn-leute",
-      "text": "So sind im altsorbischen Gebiet viele der ältesten slawischen Ortsnamen gebaut. Vorne steht ein Mensch, und hinten hängt eine Endung, die seine Leute meint.",
+      "text": "Namen, die so gebaut sind, gehören im altsorbischen Gebiet zu den ältesten slawischen Ortsnamen. Vorne steht ein Mensch, und hinten hängt eine Endung, die seine Leute meint.",
       "see": "More signs around it turn, each with a group of small figures behind it",
       "facts": [
         "itz-people-of"
@@ -280,10 +280,12 @@
     },
     {
       "id": "sinn-norden-offen",
-      "text": "Eine Lücke müssen wir hier zugeben. Unsere Quelle spricht über das altsorbische Gebiet, aber die meisten -ow stehen weiter im Norden.",
+      "text": "Eine Lücke müssen wir hier zugeben. Was unsere Quelle über die beiden Endungen sagt, gilt für das altsorbische Gebiet. Fast alle -ow stehen aber im Norden.",
       "see": "The signs in the south stay turned; those in the north stay as they are, with a question mark",
       "facts": [
-        "itz-south-ow-north"
+        "itz-south-ow-north",
+        "itz-people-of",
+        "ow-owned-by"
       ]
     },
     {

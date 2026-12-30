@@ -5,21 +5,23 @@ import { at, border, both, idx, itz, luck, ow, places, rivers, S, shape, west } 
 declare const d3: any;
 
 // `lamp` is the colour of a sign too small to read, `plate` the ground of one that can be read.
-const YELLOW = { lamp: "#ffce00", plate: "#ffce00", ink: "#14130c" };
-const ORANGE = { lamp: "#ff7a1a", plate: "#ff7a1a", ink: "#14130c" };
-const PALE = "#cfe3ff", NIGHT_INK = "#aebccd", QUIET = "#748396", FACE = "Barlow Semi Condensed";
-const SOURCES = "Daten: Overture Maps, © OpenStreetMap-Mitwirkende (ODbL). Umriss und Flüsse: Natural Earth.";
-const kindOf = (i: number) => (places[i][4] === 1 ? YELLOW : ORANGE);
+export const YELLOW = { lamp: "#ffce00", plate: "#ffce00", ink: "#14130c" };
+export const ORANGE = { lamp: "#ff7a1a", plate: "#ff7a1a", ink: "#14130c" };
+export const PALE = "#cfe3ff", NIGHT_INK = "#aebccd", QUIET = "#748396", FACE = "Barlow Semi Condensed";
+export const SOURCES = "Daten: Overture Maps, © OpenStreetMap-Mitwirkende (ODbL). Umriss und Flüsse: Natural Earth.";
+/** The film shows both endings in yellow until its scene 4 tells them apart: `tones.apart = false` does that. */
+export const tones = { apart: true };
+export const kindOf = (i: number) => (places[i][4] === 1 || !tones.apart ? YELLOW : ORANGE);
 
-const sheet = (w = W, h = H) => { const c = document.createElement("canvas"); c.width = w; c.height = h; return c.getContext("2d")!; };
-const write = (g: Ctx, s: string, x: number, y: number, size: number, o: { color?: string; alpha?: number; weight?: number; align?: CanvasTextAlign } = {}) => {
+export const sheet = (w = W, h = H) => { const c = document.createElement("canvas"); c.width = w; c.height = h; return c.getContext("2d")!; };
+export const write = (g: Ctx, s: string, x: number, y: number, size: number, o: { color?: string; alpha?: number; weight?: number; align?: CanvasTextAlign } = {}) => {
   if (o.alpha === 0) return;
   g.save(); g.globalAlpha *= o.alpha ?? 1; g.font = `${o.weight ?? 500} ${size}px ${FACE}`; g.textAlign = o.align ?? "left"; g.textBaseline = "alphabetic"; g.fillStyle = o.color ?? NIGHT_INK; g.fillText(s, x, y + size * 0.34); g.restore();
 };
 
 let far: HTMLCanvasElement | undefined;
 /** Land, rivers and every other place, at the scale of the country. */
-function night(g: Ctx, alpha = 1) {
+export function night(g: Ctx, alpha = 1) {
   if (!far) {
     const l = sheet(); l.fillStyle = "#11161e"; l.fill(shape); l.strokeStyle = "#2c3746"; l.lineWidth = 1.2; l.stroke(shape);
     l.save(); l.clip(shape); l.strokeStyle = "#24435e"; l.lineWidth = 1.3; l.stroke(rivers); l.restore();
@@ -31,14 +33,14 @@ function night(g: Ctx, alpha = 1) {
 
 let lampSheet: Ctx | undefined, haze: Ctx | undefined, noise: HTMLCanvasElement | undefined;
 /** Draws what shines on its own sheet, then the sheet with its glow over the picture. */
-function shine(g: Ctx, paint: (l: Ctx) => void, wide = 16, strong = 0.5, tight = 0.45) {
+export function shine(g: Ctx, paint: (l: Ctx) => void, wide = 16, strong = 0.5, tight = 0.45) {
   lampSheet ??= sheet(); haze ??= sheet(W / 4, H / 4);
   lampSheet.clearRect(0, 0, W, H); lampSheet.save(); paint(lampSheet); lampSheet.restore();
   g.save(); g.globalCompositeOperation = "lighter"; g.imageSmoothingQuality = "high";
   for (const [b, a] of [[3, tight], [wide, strong]]) { if (a < 0.01) continue; haze.clearRect(0, 0, W / 4, H / 4); haze.filter = `blur(${b / 4}px)`; haze.drawImage(lampSheet.canvas, 0, 0, W / 4, H / 4); haze.filter = "none"; g.globalAlpha = a; g.drawImage(haze.canvas, 0, 0, W, H); }
   g.restore(); g.drawImage(lampSheet.canvas, 0, 0);
 }
-function finish(g: Ctx, words = SOURCES) {
+export function finish(g: Ctx, words = SOURCES) {
   write(g, words, 88, 1040, 18, { color: QUIET });
   if (!noise) { const l = sheet(), img = l.createImageData(W, H); let s = 7; const r = () => (s = (s * 16807) % 2147483647) / 2147483647; for (let i = 0; i < img.data.length; i += 4) { const n = r() + r() - 1; img.data[i] = img.data[i + 1] = img.data[i + 2] = n > 0 ? 255 : 0; img.data[i + 3] = Math.abs(n) * 9; } l.putImageData(img, 0, 0); noise = l.canvas; }
   g.drawImage(noise, 0, 0);
@@ -46,12 +48,12 @@ function finish(g: Ctx, words = SOURCES) {
 
 type Tone = typeof YELLOW;
 const between = (a: Tone, b: Tone, k: number): Tone => ({ lamp: d3.interpolateRgb(a.lamp, b.lamp)(k), plate: d3.interpolateRgb(a.plate, b.plate)(k), ink: d3.interpolateRgb(a.ink, b.ink)(k) });
-function board(l: Ctx, x: number, y: number, w: number, h: number, tone: Tone, edgeWidth: number) {
+export function board(l: Ctx, x: number, y: number, w: number, h: number, tone: Tone, edgeWidth: number) {
   l.fillStyle = tone.plate; l.beginPath(); l.roundRect(x, y, w, h, h * 0.16); l.fill();
   if (edgeWidth > 0.3) { l.strokeStyle = tone.ink; l.lineWidth = edgeWidth; l.beginPath(); l.roundRect(x + edgeWidth * 1.4, y + edgeWidth * 1.4, w - edgeWidth * 2.8, h - edgeWidth * 2.8, h * 0.11); l.stroke(); }
 }
 /** A place sign round its middle. `mark` turns the ending round: writing becomes ground. Returns its width. */
-function placeSign(l: Ctx, n: string, cx: number, cy: number, size: number, tone: Tone, o: { mark?: number; alpha?: number; left?: boolean } = {}) {
+export function placeSign(l: Ctx, n: string, cx: number, cy: number, size: number, tone: Tone, o: { mark?: number; alpha?: number; left?: boolean } = {}) {
   l.save(); l.globalAlpha *= o.alpha ?? 1; l.font = `600 ${size}px ${FACE}`; l.textAlign = "left"; l.textBaseline = "alphabetic";
   const full = l.measureText(n).width, w = full + size * 0.95, h = size * 1.55, x = o.left ? cx : cx - w / 2, tx = x + size * 0.475, base = cy + size * 0.34;
   board(l, x, cy - h / 2, w, h, tone, size * 0.075);
@@ -65,7 +67,7 @@ function placeSign(l: Ctx, n: string, cx: number, cy: number, size: number, tone
   l.restore(); return w;
 }
 /** The title is a place sign itself. */
-function heading(l: Ctx, lines: string[], alpha = 1, size = 74) {
+export function heading(l: Ctx, lines: string[], alpha = 1, size = 74) {
   if (!alpha) return;
   l.save(); l.globalAlpha *= alpha; l.font = `600 ${size}px ${FACE}`; l.textAlign = "center"; l.textBaseline = "alphabetic";
   const w = Math.max(...lines.map((s) => l.measureText(s).width)) + size * 0.9, h = size * (0.62 + lines.length * 1.05);
@@ -73,7 +75,7 @@ function heading(l: Ctx, lines: string[], alpha = 1, size = 74) {
   lines.forEach((s, i) => l.fillText(s, 88 + w / 2, 80 + size * (1.17 + i * 1.05))); l.restore();
 }
 /** Small signs, too small to read; each flares when it lights up. */
-function lamps(l: Ctx, list: number[], t = 99, from = 0, long = 0, scale = 1, dim = 1) {
+export function lamps(l: Ctx, list: number[], t = 99, from = 0, long = 0, scale = 1, dim = 1) {
   for (const i of list) {
     const k = clamp((t - from - luck[i] * long) / 0.5); if (k <= 0) continue;
     const s = scale * (1 + 1.5 * Math.sin(Math.PI * k) * (1 - k)); l.globalAlpha = dim * Math.min(1, k * 3) * (0.78 + luck[(i * 7) % luck.length] * 0.22); l.fillStyle = kindOf(i).lamp;

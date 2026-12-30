@@ -4,6 +4,7 @@
  *   node render.ts 2 5                   only these
  *   SET=names node render.ts             the clips of names.ts, for the place names episode
  *   SET=night node render.ts             the same movements as road signs at night
+ *   SET=board node render.ts --at 0      the stills of the storyboard
  *   node render.ts 2 --at 0,4.5,7        single frames as jpg, to look at (OUT=FOLDER/ puts either elsewhere)
  */
 import { spawn } from "node:child_process";
@@ -16,6 +17,7 @@ const SETS: Record<string, { code: string[]; data: string; list: string }> = {
   clips: { code: ["clips.ts"], data: "data.json", list: "CLIPS" },
   names: { code: ["names.ts"], data: "names.json", list: "CLIPS" },
   night: { code: ["names.ts", "names-night.ts"], data: "names.json", list: "NIGHT" },
+  board: { code: ["names.ts", "names-night.ts", "board.ts"], data: "board.json", list: "BOARD" },
 };
 const SET = SETS[process.env.SET ?? "clips"];
 const args = process.argv.slice(2), at = args.indexOf("--at");
