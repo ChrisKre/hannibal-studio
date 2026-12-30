@@ -296,10 +296,11 @@
     },
     {
       "id": "berg-wahrheit",
-      "text": "Erst spät am Tag erfährt Caesar, dass auf dem Gipfel die eigenen Leute standen. Considius habe aus Angst gemeldet, was er gar nicht gesehen hatte, schreibt Caesar, und so trägt in seinem Buch ein anderer die Schuld an diesem Morgen.",
-      "see": "The standards on the summit turn out to be Roman; the place where the camp stood is empty",
+      "text": "Erst spät am Tag erfährt Caesar, dass auf dem Gipfel die eigenen Leute standen. Considius habe aus Angst gemeldet, was er gar nicht gesehen hatte, schreibt Caesar, und so trägt in seinem Buch ein anderer die Schuld an diesem Morgen. Doch angehalten hat das Heer Caesar selbst, und die Meldung hat er wohl viel zu spät prüfen lassen. So lange stehen Labienus und seine zwei Legionen ungeschützt auf dem Berg.",
+      "see": "The standards on the summit turn out to be Roman; the place where the camp stood is empty; Caesar's halted army and the two lone legions on the hill stand far apart",
       "facts": [
-        "considius-false-report"
+        "considius-false-report",
+        "goldsworthy-caesar-shares-the-blame"
       ]
     },
     {
@@ -475,13 +476,14 @@
     },
     {
       "id": "liste-namen",
-      "text": "Im Lager der Helvetier finden die Römer Listen, auf denen Name für Name steht, wer aufgebrochen ist. Dreihundertachtundsechzigtausend Menschen waren es nach Caesar, während Plutarch dreihunderttausend nennt und Appian nur etwa zweihunderttausend. Bei der Heimkehr zählt man hundertzehntausend.",
-      "see": "Tablets covered with names lie in the camp; a crowd stands on the map and shrinks twice as the numbers fall; then a small part of it walks home",
+      "text": "Im Lager der Helvetier finden die Römer Listen, auf denen Name für Name steht, wer aufgebrochen ist. Dreihundertachtundsechzigtausend Menschen waren es nach Caesar, während Plutarch dreihunderttausend nennt und Appian nur etwa zweihunderttausend. Bei der Heimkehr zählt man hundertzehntausend. Ob hier wirklich ein ganzes Volk unterwegs war, ist umstritten. Der Forscher Walser hält den Zug für eine sehr große Schar von Söldnern. Doch auf den Listen stehen, so schreibt Caesar, auch Kinder, Alte und Frauen.",
+      "see": "Tablets covered with names lie in the camp; a crowd stands on the map and shrinks twice as the numbers fall; then a small part of it walks home; the crowd turns into armed men only, then the children, old people and women return beside them",
       "facts": [
         "caesar-368000-on-the-lists",
         "plutarch-300000-helvetii",
         "appian-200000-helvetii",
-        "caesar-110000-went-home"
+        "caesar-110000-went-home",
+        "landmark-walser-mercenaries-not-a-people"
       ],
       "says_disputed": true
     },
