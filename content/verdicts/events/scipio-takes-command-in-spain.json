@@ -1,8 +1,8 @@
 {
   "event": "scipio-takes-command-in-spain",
-  "hash": "301bd266488487ea1948ba39a7fd5cf33996ba7bf5be92f51c28f7db0ae9c888",
+  "hash": "914ebd0030d8b7efcb9334c7362980a11b32af70a301f2cd7e598451def2ba52",
   "verdict": "supported",
-  "reason": "Livy 26.18 has the young Scipio step forward at the assembly in Rome and win every vote; the guessed 211-210 fits Goldsworthy p269.",
+  "reason": "Livy 26.18 shows Scipio standing as candidate in person and elected at Rome after Capua's recovery, and Hoyos c10.1 puts it late in 210, inside the guessed span.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-30"
 }

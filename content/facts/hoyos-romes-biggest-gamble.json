@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos calls it Rome's biggest gamble of the whole war that the people gave the shaky command in northern Spain to Publius Scipio, aged twenty-five, who had held no office higher than aedile, and removed a steady older commander for him",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c10.1"
+    }
+  ],
+  "hook": "Rome bets on a man of twenty-five",
+  "status": "compared",
+  "compared": {
+    "hash": "018825f9a75fe2ac5033c21d1a2e3791faf7ee78f1967bad1a865f29acbec3c4"
+  }
+}

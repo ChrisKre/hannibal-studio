@@ -1,8 +1,8 @@
 {
   "event": "after-cannae-no-march-on-rome",
-  "hash": "ddf79a634546112744e0237282eff4f837264b553ed668be357a7b9e4dd55175",
+  "hash": "f5bf73b7d8068073818280772b2a135d93bb361cf213ef64449539abfef7a97f",
   "verdict": "supported",
-  "reason": "Livy 22.51 has Hannibal put off Maharbal's proposal, and p216 says he did not try to march on Rome in 216, which fits the guessed date.",
+  "reason": "Livy 22.51 gives the exchange between Maharbal and Hannibal, Goldsworthy p216 says no march on the city was tried in 216, and nothing contradicts the guessed year.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-30"
 }

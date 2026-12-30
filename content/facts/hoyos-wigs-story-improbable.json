@@ -1,0 +1,17 @@
+{
+  "claim": "Hoyos calls the story that Hannibal wore wigs and unusual clothes in the winter among the Gauls, to escape a dagger, fairly improbable",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c7.5"
+    }
+  ],
+  "hook": "Hannibal in a wig: a good story, but is it true?",
+  "status": "compared",
+  "disputed_by": [
+    "hannibal-disguises"
+  ],
+  "compared": {
+    "hash": "9d057dcceb66b223e8a17f9f47bafbae818c0c08d59b9483efd59c44cc6314c6"
+  }
+}

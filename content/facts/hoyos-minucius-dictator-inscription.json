@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says that Minucius dedicated something to Hercules, probably in 217 or early in 216, and that its base survives with an inscription that calls him dictator",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-appendix"
+    }
+  ],
+  "hook": "An inscription still calls Fabius's rival dictator",
+  "status": "compared",
+  "compared": {
+    "hash": "98234821541284074bf710eedf8edf1625d3f874d4f51f8a480b4c03dc875377"
+  }
+}

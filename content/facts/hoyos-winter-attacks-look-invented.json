@@ -1,0 +1,17 @@
+{
+  "claim": "Hoyos says Hannibal was almost unable to move for several months after the Trebia, perhaps staying at Clastidium; the attacks on depots and the attempt to cross the Apennines in a snowstorm that Livy tells of look to him like later inventions to fill that gap",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c7.5"
+    }
+  ],
+  "hook": "Livy's snowstorm on the Apennines may never have happened",
+  "status": "compared",
+  "disputed_by": [
+    "livy-storm-on-the-apennines"
+  ],
+  "compared": {
+    "hash": "e89eef2294dd11bae1516a3d6146de9920ca74852a68ce35eed0bdd25f2fb87a"
+  }
+}

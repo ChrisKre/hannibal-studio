@@ -1,8 +1,8 @@
 {
   "event": "fabius-praised-after-the-rescue",
-  "hash": "5e47bbe66a8f42668a1c18f637a8ad182bd9e70b06f9d9fa70eac3df0af5f8a6",
+  "hash": "42efeec1e9334d07cef78e817ad8b69d5fca7a982fdf98c445a9a6033d17de35",
   "verdict": "supported",
-  "reason": "22.30 [7]-[9] gives the praise at Rome and the respect of Hannibal and the Carthaginians; nothing contradicts the guessed year.",
+  "reason": "Livy 22.30 reports praise for Fabius at Rome and equal renown with Hannibal and his men, and Hoyos c7.6 sets the rescue in the 217 campaign.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-30"
 }

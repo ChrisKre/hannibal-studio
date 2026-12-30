@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says Hannibal burned the wife and children of Dasius Altinius to frighten others from changing sides, and that it achieved the opposite: when Roman soldiers broke into Arpi its 3,000 armed townsmen went over to them, and so did nearly a thousand Spaniards of the garrison",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c8.6"
+    }
+  ],
+  "hook": "Cruelty meant as a warning drives a town away",
+  "status": "compared",
+  "compared": {
+    "hash": "8a0c6255607aff01051e1ed35089047e4f44d4246e28ebfca08f1d1f65735fb6"
+  }
+}

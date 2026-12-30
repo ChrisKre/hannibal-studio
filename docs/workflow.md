@@ -96,6 +96,15 @@ Picking one of several offers is a choice: a music take, a title, a thumbnail, a
 
 Steps 6 to 8 may start while the script is a draft; every picture then carries DRAFT. What the statuses `outline`, `draft`, `review`, `locked` and `published` mean: [content](features/series-story/formats.md#episodes-contentepisodesidjson). When the beat sheet changes after your yes, `npm run status` says so, and the script waits for the new version's yes.
 
+### When a new book changes a finished script
+
+Decided by the owner on 30 Dec 2026. No nightly run rewrites a script. When a book has been read, the thread that read it makes **one list per episode**, each entry with the sentence as it is, the sentence as it would be, and the source. The list has two parts:
+
+- **Corrections**: the sentence is wrong, or tells as plain fact what the book disputes. The thread that writes the scripts makes them at once; the fact check runs again, and the owner is shown the old and the new sentence side by side.
+- **Story changes**: a new scene, or another reason for a battle. They wait for the owner's yes.
+
+An episode whose film is being made changes only for a real mistake.
+
 ## Who is who
 
 | Role | Looks at | Never does |

@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says Capua was punished severely when it surrendered, but nowhere near as savagely as Alexander had treated Thebes or as Rome would later treat Jerusalem",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c8.8"
+    }
+  ],
+  "hook": "Capua's end was hard, but other cities fared worse",
+  "status": "compared",
+  "compared": {
+    "hash": "96d64d9674da4622cabed7bee6ca6162dd91738573f94a98970195dc1104ff46"
+  }
+}

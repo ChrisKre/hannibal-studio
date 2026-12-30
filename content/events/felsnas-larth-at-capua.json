@@ -1,0 +1,20 @@
+{
+  "title": "An Etruscan of Hannibal's army stays at Capua",
+  "facts": [
+    "hoyos-felsnas-larth-the-etruscan"
+  ],
+  "where": {
+    "place": "capua",
+    "sure": "stated",
+    "from": [
+      "hoyos-felsnas-larth-the-etruscan"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "212",
+      "to": "212",
+      "sure": "guessed"
+    }
+  }
+}
