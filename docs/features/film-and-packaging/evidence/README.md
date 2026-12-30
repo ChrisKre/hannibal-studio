@@ -69,7 +69,7 @@ Drawn by the studio at 1280 × 720 on 30 December 2026 ([#773](https://github.co
 ## Make it again
 
 ```
-node --test tests/film.test.ts tests/packaging.test.ts                   # 1 minute, 14 tests
+node --test tests/film.test.ts tests/packaging.test.ts                   # 2 minutes, 15 tests
 node --test tests/master.test.ts                                         # 1 minute, 7 tests
 npm run voice -- beats rhone-uebergang-d --speed 0.62 && npm run master -- ueber-die-alpen --no-picture   # 15 minutes, nearly all of it the voice
 HANNIBAL_LIBRARY=… npm run package -- ueber-die-alpen OUT --no-thumbnails   # seconds
