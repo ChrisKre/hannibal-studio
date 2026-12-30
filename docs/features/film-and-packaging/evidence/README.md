@@ -60,10 +60,16 @@ One worker and three gave the same file. **So a 20-minute film at 4K does not fi
 
 The pixel that is left lies on bare ground; probably the ground's own drawing, not tested. Drawn through OpenGL instead, 600 pictures were all the same, too few to say that it is steadier. **So a card film's checksum may change although nobody can see a difference.** Compare two card films with a tolerance of one step instead. Without the card, the same probe finds no difference.
 
+## The cards as pages of the scorched chronicle
+
+![Left the old cards, right the new ones: title, chapter, end screen; below, Caesar's title and a black page](cards.jpg)
+
+Drawn by the studio at 1280 × 720 on 30 December 2026 ([#773](https://github.com/ChrisKre/hannibal-studio/issues/773)): on the left the cards as they were, on the right the same second of the same episode now. The bottom row is Caesar's first title and, as a trial, one of its chapters on the black page; no episode asks for a black page yet. How the cards move was looked at in single pictures only.
+
 ## Make it again
 
 ```
-node --test tests/film.test.ts tests/packaging.test.ts                   # 1 minute, 14 tests
+node --test tests/film.test.ts tests/packaging.test.ts                   # 2 minutes, 15 tests
 node --test tests/master.test.ts                                         # 1 minute, 7 tests
 npm run voice -- beats rhone-uebergang-d --speed 0.62 && npm run master -- ueber-die-alpen --no-picture   # 15 minutes, nearly all of it the voice
 HANNIBAL_LIBRARY=… npm run package -- ueber-die-alpen OUT --no-thumbnails   # seconds

@@ -48,6 +48,13 @@
     "boat": ["rome", "helvetii", "aedui", "neutral"]
   },
   "campaign": "caesar",
+  "cards": {
+    "side": "rome",
+    "stage": "gaul",
+    "year": 60,
+    "wide": { "look": [40000, -20000], "width_km": 1250 },
+    "near": { "look": [80000, 0], "width_km": 640 }
+  },
   "map_over_time": {
     "stage": "gaul",
     "year": 58,

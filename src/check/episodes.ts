@@ -13,6 +13,7 @@ import { join } from "node:path";
 import { type Fact, type Issue, openRivals, type Project, type Review, type Script, scriptHash, type Source, toldAsPlain, type Verdict } from "./content.ts";
 import { type Event, parseDate } from "./context.ts";
 import { checkSeen, type Seen } from "./outline.ts";
+import { PAGES } from "../scene/cards.ts";
 import { packagingProblems } from "../app/packaging.ts";
 
 export const EPISODE_STATUSES = ["outline", "draft", "review", "locked", "published"] as const;
@@ -171,6 +172,11 @@ function needsFor(p: Project, e: Episode, status: string): string[] {
 
 const parseIso = (s: unknown): boolean => typeof s === "string" && /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(Date.parse(s));
 
+/** A view of the map for a card (src/scene/cards.ts), or none. */
+const opensWell = (v: unknown): boolean =>
+  v === undefined || (isObj(v) && Array.isArray(v.look) && v.look.length === 2 && v.look.every(Number.isFinite) && typeof v.width_km === "number" && v.width_km > 0);
+const OPENS = 'is the land a card shows: { "look": [x, y], "width_km": 430 }, in metres on the stage of the series\' cards';
+
 /** Checks one episode: its form, what it names, and that its status is one it has reached. */
 export function checkEpisode(p: Project, id: string, e: Episode): Issue[] {
   const out: Issue[] = [];
@@ -208,6 +214,7 @@ export function checkEpisode(p: Project, id: string, e: Episode): Issue[] {
     const missing = episodeFacts(p, e).filter((f) => !listed.has(f));
     if (missing.length) warn(`its script or scene names facts that published.facts does not list: ${missing.join(", ")}`);
   }
+  if (!opensWell(e.opens)) err(`"opens" ${OPENS}`);
   checkParts(p, e, err, warn);
   for (const x of packagingProblems(p, e)) (x.level === "error" ? err : warn)(x.text);
   if (e.status === "draft" && currentReview(p, e.script ?? "") && !needsFor(p, e, "review").length) warn("the fact-checker finds no unsupported sentence: ready for review, which comes with the owner's yes to the Film");
@@ -241,6 +248,8 @@ function checkParts(p: Project, e: Episode, err: (t: string) => void, warn: (t: 
     if (ids.has(part.id)) err(`${at} appears twice`);
     ids.add(part.id);
     if (typeof part.title !== "string" || !part.title.trim()) err(`${at} needs a "title"`);
+    if (!opensWell(part.opens)) err(`${at}: "opens" ${OPENS}`);
+    if (part.page !== undefined && !PAGES.includes(part.page as never)) err(`${at}: its chapter card has no "page" called "${String(part.page)}" (${PAGES.join(", ")})`);
     if (typeof part.minutes !== "number" || !(part.minutes > 0)) err(`${at} needs "minutes": its length, more than 0`);
     if (!strings(part.events)) err(`${at} needs "events": a list of event ids`);
     for (const ev of strings(part.events) ? part.events : []) {

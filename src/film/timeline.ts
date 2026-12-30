@@ -32,17 +32,16 @@ export const later = (gaps: readonly Gap[], t: number, withGap = false): number 
   gaps.reduce((s, g) => ((withGap ? g.at <= t + EPS : g.at < t - EPS) ? s + g.seconds : s), 0);
 
 /**
- * Where the cards go: the intro before the part that says the title (after the cold open), a chapter card before each
- * part the script tells, the end screen after the last beat. The title card only where no beat says the title: a script
- * that does brings its own picture for it.
+ * Where the cards go: the title card before the part that says the title (after the cold open), a chapter card before
+ * each part the script tells, the end screen after the last beat.
  */
 export function placeCards(cards: Card[], parts: PartStart[], seconds: number): Placed[] {
   const title = parts.find((p) => p.block === "title" && p.at !== null);
   const opening = title?.at ?? parts.find((p) => p.block !== "cold-open" && p.at !== null)?.at ?? 0;
   const out: Placed[] = [];
   for (const card of cards) {
-    const at = card.kind === "intro" ? opening : card.kind === "title" ? (title ? null : opening) : card.kind === "end" ? seconds : parts.find((p) => card.id === `chapter-${p.id}`)?.at ?? null;
-    // A chapter card is short and many tracks begin softly: it would be silent. The intro is long enough for its own.
+    const at = card.kind === "title" ? opening : card.kind === "end" ? seconds : parts.find((p) => card.id === `chapter-${p.id}`)?.at ?? null;
+    // A chapter card is short and many tracks begin softly: it would be silent. The title card is long enough for its own.
     if (at !== null) out.push({ at, seconds: card.seconds, card, ...(card.kind === "chapter" && !out.some((p) => p.at === at) ? { carries: true } : {}) });
   }
   return out.sort((a, b) => a.at - b.at);
