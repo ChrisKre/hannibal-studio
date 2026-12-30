@@ -51,7 +51,7 @@
       "Gesichter von Caesar und Labienus",
       "Titelkarte der Reihe",
       "Ort des Berges am verlorenen Morgen: kein Buch nennt ihn, gezeichnet ist ein Beispielgelände",
-      "Schlachtfeld: vermutet nordwestlich von Toulon-sur-Arroux; Aufstellung im Gelände ist unsere Wahl",
+      "Schlachtfeld: umstritten. Die Landmark-Ausgabe nennt den Ort nordwestlich von Toulon-sur-Arroux, Goldsworthy hält ihn für nicht bestimmbar. Gezeichnet als „vermutet“, Aufstellung im Gelände ist unsere Wahl",
       "liste-namen weicht vom Skript ab: drei Mengen nebeneinander statt einer, die schrumpft"
     ]
   },
@@ -1922,9 +1922,10 @@
           "element": "Ort",
           "tag": "assumed",
           "facts": [
-            "landmark-battlefield-near-toulon"
+            "landmark-battlefield-near-toulon",
+            "goldsworthy-battlefield-not-located"
           ],
-          "why": "Vermuteter Ort nordwestlich von Toulon-sur-Arroux; das Bild sagt „vermutlich“"
+          "why": "Umstritten: Die Landmark-Ausgabe nennt den Ort nordwestlich von Toulon-sur-Arroux, Goldsworthy hält ihn für nicht bestimmbar. Das Bild sagt „vermutet“"
         },
         {
           "element": "Richtung des Angriffs",
