@@ -146,7 +146,7 @@ export interface Group extends Lockable {
   keys: GroupKey[];
 }
 /** What a group may stand in on its scene's word (`stands`), but for the water. */
-export const STANDS = ["mountains", "city", "others"] as const;
+export const STANDS = ["river", "mountains", "city", "others"] as const;
 /** Elements a group may be: the rest (arrows, flashes, smoke, light, words) have their own lists in a scene file. */
 const GROUP_FAMILIES = ["counter", "prop", "sign", "effect"];
 const GROUP_ELEMENTS = new Set(["counter.foot", "counter.horse", "counter.column", "counter.hero", "boat", "ship", "raft", "elephant", "horse"]);

@@ -12,7 +12,7 @@ import { type Footing, TILT } from "./block-ground.ts";
 import { ELEPHANT, type Kind, march, packOf, quarters } from "./column.ts";
 import { type Men, numbersOf } from "./counts.ts";
 import type { Trod } from "../kits/trail/index.ts";
-import { around, ashore, atSea, type Fit, fit, FEWER, type Hinder, landBetween, type Room, roomAt, type Sight, type Try } from "./placing.ts";
+import { around, ashore, atSea, type Fit, fit, FEWER, type Hinder, landBetween, type Room, roomAt, sameBank, type Sight, type Try } from "./placing.ts";
 import { type BeatTime, type Change, ease, type Group, type Mark, type Pair, type Pos, type Scene, timeOf } from "./model.ts";
 
 /** How an army on the campaign map goes from a second on; it changes over some seconds, never at once. */
@@ -331,22 +331,29 @@ const shapeOf = (asks: Asks): Slot[] => {
   const men = order === "closed" ? square(foot, horse, elephant) : camp(foot, horse)!;
   return elephant ? [...men, { kind: "e", x: 0, y: -0.014, band: -1 }] : men;
 };
-/** The place where an army stands at a spot by the one rule of placing.ts, or null where there is none within a camp's width. */
-export function settled(on: Footing, at: Pair, sights: readonly Sight[], asks: Asks, allowed?: ReadonlySet<Hinder>, tries?: (reach: number) => Try[]): Fit<Slot> | null {
+/** The place where an army stands at a spot by the one rule of placing.ts, or null where there is none within a camp's width; `as`: it stands exactly so, only moved as a whole. */
+export function settled(on: Footing, at: Pair, sights: readonly Sight[], asks: Asks, allowed?: ReadonlySet<Hinder>, tries?: (reach: number) => Try[], as?: readonly Slot[]): Fit<Slot> | null {
   const { order, foot, horse, elephant = false } = asks;
   const room = roomAt(on, at, sights, allowed);
-  const dry = (a: Pair, b: Pair) => allowed?.has("water") || landBetween(on, at, sights, a, b);
+  // A camp lies on the bank of its spot; from a spot in a river itself, on either.
+  const over = allowed?.has("water") || allowed?.has("river");
+  const spot = (q: Pair, wide: number): Pair => [at[0] + q[0] * wide, at[1] + q[1] * wide];
+  const inRiver = sights.some((q) => (on.river?.(...at, q.wide) ?? 1) <= 0);
+  const bank = (a: Pair, b: Pair) => over || (inRiver && !a[0] && !a[1]) || sights.every((q) => sameBank(on, q.wide, spot(a, q.wide), spot(b, q.wide)));
+  const dry = (a: Pair, b: Pair) => (allowed?.has("water") || landBetween(on, at, sights, a, b)) && bank(a, b);
   // From a spot on land nobody is sent over the water; from one in the water, to any shore.
   const home = on.shore(...at) > 0;
   const middles = new Map<string, boolean>();
   const near = (m: Pair) => {
     const key = m.join();
-    if (!middles.has(key)) middles.set(key, m[0] || m[1] ? room(...m) && (!home || dry([0, 0], m)) : home || !!allowed?.has("water"));
+    if (!middles.has(key)) middles.set(key, m[0] || m[1] ? room(...m) && (home ? dry([0, 0], m) : bank([0, 0], m)) : home || !!allowed?.has("water"));
     return middles.get(key)!;
   };
   const make = (close: number, free: Room, m: Pair): Slot[] | null => {
+    if (as && close < 1) return null;
     if (!near(m)) return null;
     const reached = ([x, y]: Pair) => dry(m, [m[0] + x, m[1] + y]);
+    if (as) return as.every((q) => free(q.x, q.y) && reached([q.x, q.y])) ? [...as] : null;
     if (order === "column") return lines(asks, close, free, reached);
     let men: Slot[] | null;
     if (order === "closed") {
@@ -356,7 +363,7 @@ export function settled(on: Footing, at: Pair, sights: readonly Sight[], asks: A
     return men && elephant ? [...men, { kind: "e", x: 0, y: -0.014, band: -1 }] : men;
   };
   // A column's camp is long one way and narrow the other: it may go as far as it is long.
-  const shape = shapeOf(asks);
+  const shape = as ?? shapeOf(asks);
   const reach = order === "column" ? Math.max(spread(shape), spread(shape.map((q) => ({ x: q.y, y: q.x })))) : spread(shape);
   return fit(make, room, (tries ?? around)(reach));
 }
@@ -675,11 +682,19 @@ function partsOf(s: Scene, group: string, c: Course, crowd: Crowd, order: Order,
         const what = !f ? "none" : km > 0 ? "moved" : f.close < 1 ? "closer" : crowd.per > S.per ? "fewer" : null;
         if (what) moved.push({ t: since, what, km, per: crowd.per });
       };
-      // After a short move everyone takes the place he had, unless he has no room there.
+      // After a short move everyone takes the place he had. Where some would have no room there, the camp goes beside its spot as
+      // it is: formed anew, its men would cross each other's way on so short a one.
       const old = k && legs[k - 1]!.long < 0.6 ? part.halts[k - 1]!.forms.at(-1)!.slots : null;
-      const same = old && men.every((id) => (order !== "column" && crowd.kindOf(id) === "p") || (old.has(id) && room(old.get(id)!.x, old.get(id)!.y)));
+      let same: Map<number, Slot> | null = null;
+      if (old && men.every((id) => (order !== "column" && crowd.kindOf(id) === "p") || old.has(id))) {
+        const mine = men.filter((id) => old.has(id));
+        const as = mine.map((id) => old.get(id)!);
+        const beside = on.shore(...here) <= 0 && as.every((q) => room(q.x, q.y)) ? { slots: as, dx: 0, dy: 0, close: 1 } : settled(on, here, sights, { order, foot: 0, horse: 0 }, allowed, undefined, as);
+        if (beside) same = new Map(mine.map((id, i) => [id, beside.slots[i]!]));
+        if (beside?.dx || beside?.dy) tell(beside);
+      }
       if (k) part.legs[k - 1]!.together = !!same;
-      const halt: Halt = { at: spot, cities: sights.at(-1)?.cities ?? [], forms: [{ t: start, seconds: 0, slots: same ? new Map(men.filter((id) => old.has(id)).map((id) => [id, old.get(id)!])) : settle(crowd, order, men, h, find, tell) }] };
+      const halt: Halt = { at: spot, cities: sights.at(-1)?.cities ?? [], forms: [{ t: start, seconds: 0, slots: same ?? settle(crowd, order, men, h, find, tell) }] };
       // Where its number changes while it stands, the others close up.
       for (const q of holds) {
         const t = q.t + 0.4 * q.seconds;
@@ -961,7 +976,7 @@ function aroundCities([x, y]: Pair, cities: Halt["cities"]): Pair {
   }
   return [x, y];
 }
-/** A place in stage metres, the metres a man has gone until there, by which his feet step, and where the road leads there. */
+/** A place in stage metres, the metres a man has gone until there, by which his feet step, and where the road leads there (clockwise from east, as a man looks). */
 type Spot = [number, number, number, number];
 /** How far a man goes on a leg in all. */
 const longOf = (p: Part, k: number, id: number): number => {
@@ -970,7 +985,7 @@ const longOf = (p: Part, k: number, id: number): number => {
   return f ? f.out.s.at(-1)! + f.off - l.filed!.join + f.into.s.at(-1)! : l.leg.s.at(-1)!;
 };
 /** Where the road leads as an army sets off on a leg. */
-const setsOff = (p: Part, k: number): number => (p.legs[k] ? pointAt(p.legs[k]!.leg, p.legs[k]!.filed?.join ?? 0).h : Math.PI / 2);
+const setsOff = (p: Part, k: number): number => (p.legs[k] ? -pointAt(p.legs[k]!.leg, p.legs[k]!.filed?.join ?? 0).h : Math.PI / 2);
 /** Where a man of a column is at a second. */
 function fileOf(p: Part, id: number, t: number, wide: number, step: number, on: Footing): Spot {
   for (let k = p.legs.length - 1; k >= 0; k--) {
@@ -994,22 +1009,22 @@ function fileOf(p: Part, id: number, t: number, wide: number, step: number, on: 
     if (d <= 0) continue;
     if (d < first) {
       const [h, [x, y]] = [p.halts[k]!, onLane(out, d, wide)];
-      return [...aroundCities([h.at[0] + x, h.at[1] + y], h.cities), before + d, pointAt(leg, f.join).h];
+      return [...aroundCities([h.at[0] + x, h.at[1] + y], h.cities), before + d, -pointAt(leg, f.join).h];
     }
     const r = f.join + d - first;
     if (r < off) {
       const [q, lane] = [pointAt(leg, r), widthOn(p, k, r, m.lane, on) * wide];
-      return [q.x - Math.sin(q.h) * lane, q.y + Math.cos(q.h) * lane, before + d, q.h];
+      return [q.x - Math.sin(q.h) * lane, q.y + Math.cos(q.h) * lane, before + d, -q.h];
     }
     const h = p.halts[k + 1]!;
     if (r - off < into.s.at(-1)!) {
       const [x, y] = onLane(into, r - off, wide);
       // Newcomers may have changed the camp since he turned off for it.
       const [first, now, u] = [h.forms[0]!.slots.get(id), slotAt(h, id, t, wide), (r - off) / into.s.at(-1)!];
-      return [...aroundCities([h.at[0] + x + (first ? (now[0] - first.x * wide) * u : 0), h.at[1] + y + (first ? (now[1] - first.y * wide) * u : 0)], h.cities), before + d, pointAt(leg, off).h];
+      return [...aroundCities([h.at[0] + x + (first ? (now[0] - first.x * wide) * u : 0), h.at[1] + y + (first ? (now[1] - first.y * wide) * u : 0)], h.cities), before + d, -pointAt(leg, off).h];
     }
     const [x, y] = slotAt(h, id, t, wide);
-    return [h.at[0] + x, h.at[1] + y, before + longOf(p, k, id), p.legs[k + 1] && t > p.legs[k + 1]!.leg.t0 - 1 ? setsOff(p, k + 1) : pointAt(leg, off).h];
+    return [h.at[0] + x, h.at[1] + y, before + longOf(p, k, id), p.legs[k + 1] && t > p.legs[k + 1]!.leg.t0 - 1 ? setsOff(p, k + 1) : -pointAt(leg, off).h];
   }
   const h = p.halts[0]!;
   const [x, y] = slotAt(h, id, t, wide);
@@ -1044,7 +1059,7 @@ function spotOf(p: Part, id: number, t: number, wide: number, step: number, on: 
   }
   let before = 0;
   for (let j = 0; j < k; j++) before += longOf(p, j, id);
-  return [q.x + x, q.y + y, before + s, q.h];
+  return [q.x + x, q.y + y, before + s, -q.h];
 }
 
 /** How far each order holds at a second; together they are 1. */
