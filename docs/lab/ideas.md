@@ -27,6 +27,7 @@
 | 15 | [Germany in train minutes](#15-germany-in-train-minutes) | Datasets | M | Low | New, needs 2 |
 | 16 | [Can that be true?](#16-can-that-be-true) | New series | L | Medium | New, needs 1 |
 | 17 | [The drowned land](#17-the-drowned-land) | New series | L | Medium | New |
+| 18 | [Hannibal as an animated figure](#18-hannibal-as-an-animated-figure) | Animation | M | Medium | Tested, **on hold** since 30 Dec 2026 |
 
 ## Tested
 
@@ -65,6 +66,14 @@
 - **Still a guess:** that a large army with horses and elephants would sail as fast as Scipio's sixty ships; the day of loading; where Hannibal would have landed (Genoa here). The two maps compare sailing without a fight with a march full of fights: without them the model needs about two months at 20 km a day. The crossing of the Rhone and the pass are disputed.
 - **Repaired:** no coast folds over itself any more. The price: some places are drawn up to a day too far out in the first map, and Pisa a week in the second.
 
+### 18. Hannibal as an animated figure
+
+On hold by the owner's word, 30 December 2026. Not to be taken up before he asks.
+
+- **In one sentence:** close shots of Hannibal as in a serious anime, for the moments when he weighs what to do.
+- **Everything else:** the [animation workshop](animation.md), with three films and the honest limits; the first, a 3D figure, the owner turned down.
+- **Reuse:** measured heights, the adventure scenes. **Effort:** M for one scene of 10 to 30 seconds. **Risk:** medium: only a face from the front is shown so far.
+
 ## New
 
 ### 4. The news arrives late
@@ -93,7 +102,7 @@
 - **In one sentence:** Hannibal shows his men the plain of the Po from the pass; we work out from which passes it can be seen.
 - **Why:** a famous scene, tested in front of the viewer.
 - **Reuse:** the code of idea 1, heights, the facts `goldsworthy-view-uncertain` and `livy-hannibal-looks-back-at-italy`.
-- **Effort:** S. **Risk:** medium: scholars use this argument already, so read them first. **Unproven:** everything; not reckoned yet.
+- **Effort:** S. **Risk:** medium: scholars use this argument already, so read them first. **First reckoning:** from near the Col Clapier the plain can be seen ([found on the way](animation.md#where-it-could-serve)); the other passes are not reckoned.
 
 ### 8. Draw only what is expensive once
 
