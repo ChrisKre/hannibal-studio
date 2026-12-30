@@ -1,0 +1,24 @@
+{
+  "claim": "The notes of the Landmark edition say that, from Caesar’s own indications of ground and distance, the site of the battle has been identified north-west of Toulon-sur-Arroux in Burgundy",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p20"
+    }
+  ],
+  "status": "compared",
+  "hook": "The notes name a place in Burgundy for a battle that Caesar only describes",
+  "disputed_by": [
+    "goldsworthy-battlefield-not-located"
+  ],
+  "compared": {
+    "hash": "7b801431e20a3ec54d07ee8db7a24f912baf41e4da116f67811f723ae94a2920"
+  },
+  "ruling": {
+    "over": [
+      "goldsworthy-battlefield-not-located"
+    ],
+    "by": "owner",
+    "decision": "decisions.md#30-december-2026-1429-the-battle-near-bibracte-is-shown-near-toulon-sur-arroux"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "The notes of the Landmark edition say that spot excavations at the site they name have revealed where Caesar’s baggage camp stood, several trenches with ash, charcoal and burnt bones nearby, which they read as the burial of the cremated Roman dead, and much Gallic pottery at the presumed place of the Helvetian wagon fort",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p20"
+    }
+  ],
+  "status": "compared",
+  "hook": "Ash, burnt bones and pottery may be what is left of the battle",
+  "compared": {
+    "hash": "fca8d7c2658feedb7ee17b96ee1d9abd508b754a954e7535c63ccadbce495029"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy judges that the failed attack was embarrassing and could easily have become a disaster if the Helvetii had understood the situation and turned on either part of the divided Roman army",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p218"
+    },
+    {
+      "source": "goldsworthy-caesar-2006-p219"
+    }
+  ],
+  "status": "compared",
+  "hook": "Caesar’s army stood divided, and the enemy did not know it",
+  "compared": {
+    "hash": "678f87cc4cbb28df9d50f0092ce5afca11cae3a437e7037a8ee4abb06adc6472"
+  }
+}

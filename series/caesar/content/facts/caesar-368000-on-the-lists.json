@@ -27,7 +27,8 @@
   "hook": "A list with names on it, found in the camp",
   "disputed_by": [
     "plutarch-300000-helvetii",
-    "appian-200000-helvetii"
+    "appian-200000-helvetii",
+    "landmark-walser-mercenaries-not-a-people"
   ],
   "compared": {
     "hash": "2bb9b3f71c54816a8f74e7b02b742f2152484b8238ea6eee6cb909acf9225a18"

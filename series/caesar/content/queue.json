@@ -1,10 +1,10 @@
 {
-  "readable": {},
+  "readable": {"goldsworthy-caesar-2006": "#715", "landmark-caesar-2017": "#716"},
   "entries": [
-    { "tier": "now", "document": "landmark-caesar-2017", "passages": "p18-p26", "campaign": "gaul", "video": "Episode 1", "why": "Caesar 1.20-1.29 with its notes, map and battle diagram: the lost hill and where the battle near Bibracte was fought" },
-    { "tier": "now", "document": "goldsworthy-caesar-2006", "passages": "p212-p224", "campaign": "gaul", "video": "Episode 1", "why": "From the Jura to the return of the Helvetii: the lost morning and the battle near Bibracte" },
-    { "tier": "now", "document": "goldsworthy-caesar-2006", "passages": ["p547", "p548"], "campaign": "gaul", "video": "Episode 1", "why": "The endnotes of that chapter" },
-    { "tier": "next", "document": "landmark-caesar-2017", "passages": "p3-p17", "campaign": "gaul", "video": "Episode 1", "why": "Caesar 1.1-1.19 with its notes" },
-    { "tier": "next", "document": "goldsworthy-caesar-2006", "passages": "p205-p211", "campaign": "gaul", "video": "Episode 1", "why": "The start of the campaign, up to the Rhône" }
+    {"tier": "now", "document": "landmark-caesar-2017", "passages": "p18-p26", "campaign": "gaul", "video": "Episode 1", "why": "Caesar 1.20-1.29 with its notes, map and battle diagram: the lost hill and where the battle near Bibracte was fought"},
+    {"tier": "now", "document": "goldsworthy-caesar-2006", "passages": "p212-p224", "campaign": "gaul", "video": "Episode 1", "why": "From the Jura to the return of the Helvetii: the lost morning and the battle near Bibracte"},
+    {"tier": "now", "document": "goldsworthy-caesar-2006", "passages": ["p547", "p548"], "campaign": "gaul", "video": "Episode 1", "why": "The endnotes of that chapter"},
+    {"tier": "next", "document": "landmark-caesar-2017", "passages": "p3-p17", "campaign": "gaul", "video": "Episode 1", "why": "Caesar 1.1-1.19 with its notes"},
+    {"tier": "next", "document": "goldsworthy-caesar-2006", "passages": "p205-p211", "campaign": "gaul", "video": "Episode 1", "why": "The start of the campaign, up to the Rhône"}
   ]
 }
