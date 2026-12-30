@@ -12,10 +12,10 @@ import { fileURLToPath } from "node:url";
 import { afterEach, test } from "node:test";
 import { chunksOf, cutOf, frameCount, sceneAt } from "../src/film/cut.ts";
 import { renderJobs, scriptCut } from "../src/film/film.ts";
-import { buildFrom, type StageConfig } from "../src/map/build.ts";
 import { chromePath } from "../src/map/stills.ts";
 import { cardScene, cardsOf, CARD_SECONDS, END_FREE, END_WORDS, nextEpisode, overlaps, wordsIn } from "../src/scene/cards.ts";
 import { sceneSite } from "../src/scene/command.ts";
+import { inventedStage } from "./invented-stage.ts";
 import { momentOf, resolve as resolveScene, type SceneFile, type Script } from "../src/scene/model.ts";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -113,22 +113,10 @@ test("Cards: the owner's intro (take C, the others on demand), the title, a chap
   assert.equal(wordsIn(end, 19.99), 1, "the end screen's words stay to the last frame");
 });
 
-/** An invented stage, built as the real ones are, with two scenes of one script cut between them. */
+/** An invented stage (tests/invented-stage.ts) with two scenes of one script cut between them. */
 function inventedFilm(): string {
   const dir = temp();
-  const [width, height] = [360, 240];
-  const z = new Float32Array(width * height).map((_, c) => 800 + 600 * Math.sin((c % width) / 30) * Math.cos(Math.floor(c / width) / 25));
-  const cfg: StageConfig = {
-    projection: { lon0: 7.05, lat0: 45.0, k0: 1 },
-    stage: { west: -6000, east: 6000, south: -3375, north: 3375, cell: 50 },
-    water: { west: -9000, east: 9000, south: -6000, north: 6000, cell: 100, riverKm2: 1, plain: { radius: 500, relief: 20, km2: 50 } },
-    tiles: [],
-    relief: { azimuth: 315, altitude: 45, flat: 160, top: 4000 },
-  };
-  const built = buildFrom(cfg, { width, height, west: 6.9, north: 45.1, step: 1 / 1200, z, water: new Uint8Array(width * height) }, { lon: 7.05, lat: 45.0 });
-  const mapDir = join(dir, "data", "cache", "map", "test");
-  mkdirSync(mapDir, { recursive: true });
-  for (const [k, v] of Object.entries(built.outputs)) writeFileSync(join(mapDir, k), v);
+  inventedStage(dir, "test");
   for (const sub of ["content/scenes", "content/scripts", "data/map"]) mkdirSync(join(dir, sub), { recursive: true });
   const script: Script = { title: "Invented", beats: [{ id: "eins", text: "Ein zwei drei vier", see: "marks" }, { id: "zwei", text: "fünf sechs", see: "closer" }] };
   const timing = { words_per_minute: 240, pause: 0, tail: 0, how: "test" };

@@ -23,7 +23,7 @@ test("small: tests, one lane's code, routine fact fixes, non-binding docs", () =
 });
 
 test("big: binding rules, guards, CI, scripts, scenes, the approved look", () => {
-  for (const f of ["AGENTS.md", "CLAUDE.md", "docs/decisions.md", "docs/decisions/2026-12.md", "docs/evidence.md", ".claude/hooks/hook.ts", ".claude/agents/x.md", ".githooks/pre-commit", ".github/workflows/check.yml", "src/check/size.ts", "package.json", "content/scripts/alps.json", "content/scenes/alps.json", "content/releases/horse.json", "series/caesar/content/releases/horse.json", "src/map/style.ts"]) {
+  for (const f of ["AGENTS.md", "CLAUDE.md", "docs/decisions.md", "docs/decisions/2026-12.md", "docs/evidence.md", "docs/routines.md", ".claude/hooks/hook.ts", ".claude/agents/x.md", ".githooks/pre-commit", ".github/workflows/check.yml", "src/check/size.ts", "package.json", "content/scripts/alps.json", "content/scenes/alps.json", "content/releases/horse.json", "series/caesar/content/releases/horse.json", "src/map/style.ts"]) {
     assert.equal(classify([file(f)]).size, "big", f);
   }
 });

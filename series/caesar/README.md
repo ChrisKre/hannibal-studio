@@ -24,7 +24,7 @@ The [block style](../../docs/style.md#the-block-style), shared with Hannibal. Dr
 The [episode guide](https://claude.ai/artifact/BXRDJu4yThH4QgKJgv7yXu) (private to the owner) shows every episode, the storyboard and the [series plan](content/series/plan.json), and takes comments. How it works: [episode pages](../../docs/features/episode-pages/README.md).
 
 - The plan is a first draft by hand. Only what it says of episode 1 rests on facts; every later entry names the passage it still needs.
-- **No routine runs for this series.** Comments are picked up when the owner says "sent" in the Caesar project.
+- **The studio's [routines](../../docs/routines.md#which-series-a-run-covers) cover this series,** but for reading its books: these lie in the Caesar project. Comments become issues at night, or at once when the owner says "sent" there.
 
 ## Files
 
