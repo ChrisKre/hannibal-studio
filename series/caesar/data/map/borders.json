@@ -1,0 +1,214 @@
+{
+  "about": "Border lines of the Caesar series (format: src/map/realms.ts), in degrees, each with why it runs there. `follows`: river (drawn along the stage's own river between the ends), ridge or line. How sure a stretch is stands with the area that uses it. No ancient writer draws a border.",
+  "lines": [
+    {
+      "id": "rhone-geneva",
+      "follows": "river",
+      "points": [
+        [
+          6.144,
+          46.202
+        ],
+        [
+          6.0,
+          46.17
+        ],
+        [
+          5.89,
+          46.11
+        ]
+      ],
+      "why": "The Rhône from Lake Geneva to the gorge under the Jura. Caesar names the river as what divides the province from the Helvetii (1.2, 1.6), and has their second way lead over it."
+    },
+    {
+      "id": "rhone-lyon",
+      "follows": "river",
+      "points": [
+        [
+          5.89,
+          46.11
+        ],
+        [
+          5.83,
+          45.95
+        ],
+        [
+          5.72,
+          45.68
+        ],
+        [
+          5.4,
+          45.82
+        ],
+        [
+          5.1,
+          45.82
+        ],
+        [
+          4.85,
+          45.75
+        ]
+      ],
+      "why": "The Rhône from the gorge to the Saône. Caesar calls the Segusiavi the first people outside the province, across the Rhône (1.10), but the Allobroges had villages on the far bank too (1.11), so the river is a reading here."
+    },
+    {
+      "id": "rhone-vienne",
+      "follows": "river",
+      "points": [
+        [
+          4.85,
+          45.75
+        ],
+        [
+          4.86,
+          45.5
+        ],
+        [
+          4.8,
+          45.2
+        ],
+        [
+          4.86,
+          44.95
+        ]
+      ],
+      "why": "The Rhône from the Saône's mouth to about Valence: the Segusiavi bordered on the province (7.64). That the river was the line down to here is a reading."
+    },
+    {
+      "id": "cevennes",
+      "follows": "ridge",
+      "points": [
+        [
+          4.86,
+          44.95
+        ],
+        [
+          4.45,
+          44.95
+        ],
+        [
+          4.1,
+          44.75
+        ],
+        [
+          3.85,
+          44.45
+        ],
+        [
+          3.55,
+          44.1
+        ],
+        [
+          3.1,
+          43.8
+        ],
+        [
+          2.6,
+          43.65
+        ]
+      ],
+      "why": "West round the Helvii, who border on the Arverni and among whom Caesar gathers troops of the province (7.7), and along the Cévennes. The ridge as a border is a reading."
+    },
+    {
+      "id": "tolosa",
+      "follows": "line",
+      "points": [
+        [
+          2.6,
+          43.65
+        ],
+        [
+          2.2,
+          43.95
+        ],
+        [
+          1.6,
+          44.0
+        ],
+        [
+          1.0,
+          43.75
+        ],
+        [
+          0.85,
+          43.3
+        ],
+        [
+          0.95,
+          42.8
+        ]
+      ],
+      "why": "Round Tolosa, which Caesar counts to the province (1.10, 3.20). How far its land reached, no source here says: our own line."
+    },
+    {
+      "id": "pyrenees",
+      "follows": "ridge",
+      "points": [
+        [
+          0.95,
+          42.8
+        ],
+        [
+          1.4,
+          42.6
+        ],
+        [
+          2.0,
+          42.45
+        ],
+        [
+          2.7,
+          42.42
+        ],
+        [
+          3.17,
+          42.43
+        ]
+      ],
+      "why": "The main ridge of the Pyrenees to the sea, against Roman Spain. A reading."
+    },
+    {
+      "id": "alps-west",
+      "follows": "ridge",
+      "points": [
+        [
+          7.2,
+          43.66
+        ],
+        [
+          6.95,
+          43.95
+        ],
+        [
+          6.5,
+          44.25
+        ],
+        [
+          6.15,
+          44.6
+        ],
+        [
+          6.1,
+          45.05
+        ],
+        [
+          6.25,
+          45.45
+        ],
+        [
+          6.5,
+          45.85
+        ],
+        [
+          6.75,
+          46.15
+        ],
+        [
+          6.8,
+          46.39
+        ]
+      ],
+      "why": "The western Alps. Caesar comes from the peoples of the heights, who fight him, down to the Vocontii in the province (1.10); so the heights lay outside. Where exactly is our own line."
+    }
+  ]
+}
