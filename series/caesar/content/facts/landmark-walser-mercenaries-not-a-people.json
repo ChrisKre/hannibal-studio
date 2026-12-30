@@ -1,0 +1,17 @@
+{
+  "claim": "The notes of the Landmark edition report that the scholar Walser takes the lists as a sign that the migration of a whole nation, as Caesar presents it, was in reality a very large band of mercenaries",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p26"
+    }
+  ],
+  "status": "compared",
+  "hook": "Did a people set out, or an army for hire?",
+  "disputed_by": [
+    "caesar-368000-on-the-lists"
+  ],
+  "compared": {
+    "hash": "16570ef3482937192f0ac009c7f8e1aaadb42e87bbffe771c3289b31bed1a434"
+  }
+}

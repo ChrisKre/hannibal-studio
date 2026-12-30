@@ -1,0 +1,17 @@
+{
+  "claim": "Lazenby thinks there is no need to doubt Livy's story that a rock was heated and split with vinegar",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p47"
+    }
+  ],
+  "hook": "One historian believes in the vinegar",
+  "status": "compared",
+  "disputed_by": [
+    "hoyos-no-rock-to-split"
+  ],
+  "compared": {
+    "hash": "24052b6c57813d7937fa6f908976302072ff4a3c68108c7c14615063acee46d4"
+  }
+}

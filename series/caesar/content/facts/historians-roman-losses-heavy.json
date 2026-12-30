@@ -1,0 +1,17 @@
+{
+  "claim": "Two modern accounts judge the Roman losses in the battle serious: Goldsworthy calls them comparatively heavy, and the notes of the Landmark edition say they must have been substantial",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p222"
+    },
+    {
+      "source": "landmark-caesar-2017-p25"
+    }
+  ],
+  "status": "compared",
+  "hook": "Caesar gives no number for his own dead; two modern accounts take that number to have been serious",
+  "compared": {
+    "hash": "bea4b10754a8e22e6938cca839cf25dd30e7c00f211195cbc64d2f123cffb849"
+  }
+}

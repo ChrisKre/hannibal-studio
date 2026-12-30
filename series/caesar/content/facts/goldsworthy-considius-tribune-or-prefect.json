@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy thinks Publius Considius was probably a tribune or prefect, and probably at least in his forties, and notes that Caesar does not give his rank and that some have taken him for a centurion",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p218"
+    }
+  ],
+  "status": "compared",
+  "hook": "Not a frightened recruit but an experienced officer in middle age",
+  "disputed_by": [
+    "landmark-considius-centurion"
+  ],
+  "compared": {
+    "hash": "c19999518670fc3dac3133f66c945f295c9c02db7c8099220579336dd88fbf01"
+  }
+}

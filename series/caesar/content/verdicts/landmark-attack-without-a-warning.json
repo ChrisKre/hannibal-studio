@@ -1,0 +1,8 @@
+{
+  "fact": "landmark-attack-without-a-warning",
+  "hash": "e79f3c2d142cd9107eb2d975bf9a188962046857d2dff6d60dbdd2bb23205e35",
+  "verdict": "supported",
+  "reason": "Note 1.12e on p13 says each part: unprovoked, highly problematic, only the Province forbidden and accepted, no warning about the allies.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "The notes of the Landmark edition suggest that Gallic auxiliaries or horsemen in Labienus’ force could explain Considius’ mistake, but say that Caesar’s report leaves no room for this",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p19"
+    }
+  ],
+  "status": "compared",
+  "hook": "Considius may really have seen Gauls on the hill, only not the enemy’s",
+  "compared": {
+    "hash": "ca5ee5a9816b6bb5723d43ad8cdde263fa2b87a22169dddf2980e6be3df09df8"
+  }
+}

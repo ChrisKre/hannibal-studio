@@ -1,8 +1,8 @@
 {
   "event": "helvetii-burn-their-towns",
-  "hash": "924f34e6fd4fa046fc45c1e4f1f829b9884cfa1706a849ab17a79812777828fd",
+  "hash": "9586bebfbf7c2b076eedd94027f2c7bcfb263c9584df76beb2221bf7b7b15d64",
   "verdict": "supported",
-  "reason": "1.5 [2]-[3] tells the burning and, in the same step, the Boii joining as allies (not that the Boii burned anything). The year 58 is marked as guessed and fits the gathering day in 1.6.",
+  "reason": "Caesar 1.5 [2] tells of the burning once they thought themselves ready, and 1.6 [3] sets the muster for 28 March in the consulship of Piso and Gabinius (58 BC), so the year, marked as guessed, is not contradicted.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

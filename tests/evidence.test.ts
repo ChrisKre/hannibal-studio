@@ -157,6 +157,16 @@ test("the owner's ruling between rival facts silences the script warning for the
   assert.match(warnings(root).join("\n"), /uses the disputed fact "a" without saying so/);
 });
 
+test("a series in series/NAME/ finds the owner's ruling in the repository's decisions (#722)", () => {
+  const { root, put } = project();
+  put("docs/decisions/2026-12.md", "# The log\n\n## 6 December 2026: sheep\n");
+  const ruling = { over: ["b"], by: "owner", decision: "decisions.md#6-december-2026-sheep" };
+  put("series/other/content/sources/missing.json", { document: "lost-book", passage: "1.1" });
+  put("series/other/content/facts/a.json", fact({ sources: [{ source: "missing", words: "x" }], disputed_by: ["b"], ruling }));
+  put("series/other/content/facts/b.json", fact({ sources: [{ source: "missing", words: "x" }], disputed_by: ["a"] }));
+  assert.doesNotMatch(errors(join(root, "series", "other")).join("\n"), /ruling/);
+});
+
 test("a ruling is refused unless it is the owner's, names a decision that exists, and rules over a rival", () => {
   const { root, put } = project();
   put("docs/decisions.md", "# Decisions\n\n## 6 December 2026: sheep\n");

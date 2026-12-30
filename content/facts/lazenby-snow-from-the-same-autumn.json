@@ -1,0 +1,20 @@
+{
+  "claim": "Lazenby thinks Polybius was probably wrong that the hard snow on the way down was left from the winter before: in a normal summer the snow melts on slopes below about 3,000 metres, but on a high pass new snow falls early and hardens",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p45"
+    },
+    {
+      "source": "lazenby-hannibals-war-1998-p46"
+    }
+  ],
+  "hook": "The ice under the new snow was perhaps no older than that autumn",
+  "status": "compared",
+  "disputed_by": [
+    "new-snow-on-old"
+  ],
+  "compared": {
+    "hash": "3a78290a60c9ec82abb3f750fe84125b427262b605ba4037dd0f50fe9f7c0903"
+  }
+}

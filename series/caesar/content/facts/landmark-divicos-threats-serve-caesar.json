@@ -1,0 +1,14 @@
+{
+  "claim": "The notes of the Landmark edition think Caesar reports Divico’s speech in some detail because its threats and proud defiance further justify his decision to fight, and let him present the Helvetii as even more dangerous than they perhaps were",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p13"
+    }
+  ],
+  "status": "compared",
+  "hook": "The proud words of the enemy are of use to Caesar, who wrote them down",
+  "compared": {
+    "hash": "cabf862808d68bce6c06ffad762f6655bc932760e34e1ebfc7f6b79a254bb521"
+  }
+}

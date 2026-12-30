@@ -1,0 +1,15 @@
+{
+  "claim": "Hoyos finds it incredible that Hannibal lost more than 20,000 men in the four or five weeks after the Rhône, with about five scattered days of fighting and another week of hit-and-run attacks; he thinks further desertions very probable, less in the mountains than after the army had reached Italy and before Hannibal counted it",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c7.4"
+    }
+  ],
+  "hook": "Perhaps the Alps did not kill them all: many may have walked away",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "803ac664e8b969ee8f1ec40d23815dcccd2d83608b80d57360e7748ffdced005"
+  }
+}

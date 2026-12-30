@@ -1,0 +1,15 @@
+{
+  "claim": "Lazenby takes the setting of the Pleiades in Polybius to mean the first two weeks of November, or the end of October at the earliest, and dates Hannibal's arrival at the summit by it",
+  "kind": "date",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p33"
+    }
+  ],
+  "hook": "The stars give the season: about the start of November",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "ba1f1cf903667e97eb10eb062d6f9bac9f2145e4edff4974ed6d416d5904c964"
+  }
+}

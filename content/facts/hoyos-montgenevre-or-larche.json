@@ -1,0 +1,18 @@
+{
+  "claim": "Hoyos thinks Hannibal's route would best lead to the Montgenèvre pass or a neighbour of it such as the Larche, each fairly easy to climb from Gaul and steep on the way down to Italy; the Clapier and the Traversette he finds much harder to fit to the evidence",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c7.3"
+    }
+  ],
+  "hook": "Another scholar, another pass",
+  "status": "compared",
+  "disputed_by": [
+    "torr-traversette",
+    "lazenby-col-de-clapier"
+  ],
+  "compared": {
+    "hash": "445d81799df4b6049c73930fe5e57b5d1e56d00a2f6659a5ab677f3f5ba78c61"
+  }
+}

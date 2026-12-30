@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says that the ancient writers paint Flaminius as rash because he lost, but that the two consuls of 217 in fact worked to one plan: Flaminius stood at Arretium and Servilius at Ariminum, so that Hannibal would have to get past one of them",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c7.5"
+    }
+  ],
+  "hook": "Behind the consul blamed for Trasimene there may have been a sensible plan",
+  "status": "compared",
+  "compared": {
+    "hash": "36d4169119b56e89119a70479cbeba3404096f0890f6eadac6b786d64b6267a8"
+  }
+}

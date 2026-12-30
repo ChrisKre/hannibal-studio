@@ -27,5 +27,8 @@
   "status": "compared",
   "compared": {
     "hash": "49815b4e40e2b5f4c2c15b9f2a2a1f16843774ef2e44d1d8f9db0e422feb164c"
-  }
+  },
+  "disputed_by": [
+    "hoyos-black-stones-smells-of-fiction"
+  ]
 }

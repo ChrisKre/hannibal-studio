@@ -1,8 +1,8 @@
 {
   "event": "march-to-the-island",
-  "hash": "9402492a8421e8e6446c8556af3f9cc003d6c69b926267047f31693ba01f3d27",
+  "hash": "9d64453b2c078a077af1bb48c8656654d9ff654e41677f80fb2b8ece85417d5b",
   "verdict": "supported",
-  "reason": "Polybius 3.49 gives four successive marching days from the crossing and Hannibal's own arrival at the Island; Livy 21.31 agrees.",
+  "reason": "Polybius 3.49.5 (Greek and Shuckburgh) says Hannibal marched four days in succession from the crossing and came to the place called the Island, which gives days 1 to 4 counted from the crossing and puts Hannibal himself there. The packet does not define day 1 of the 'rhone' clock; this verdict takes it as the first day of that march.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-30"
 }

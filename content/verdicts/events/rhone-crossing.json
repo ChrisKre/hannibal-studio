@@ -1,8 +1,8 @@
 {
   "event": "rhone-crossing",
-  "hash": "332e70aaad3966dc17e7ffcfd4d40d133bb6f04930bfb1b052c00febaef985a9",
+  "hash": "a2a40f690d104ec26826e5995390399a82e074c78748d4a0a72ee83b40f726a6",
   "verdict": "supported",
-  "reason": "Polybius 3.42-43 and Livy 21.27 put Hannibal at the single-stream stretch directing the passage, and Polybius has him fighting on the far side.",
+  "reason": "Polybius 3.42.1 places the crossing at the single stream, about four days' march from the sea. 3.43.6-11 and Livy 21.27.7 have Hannibal there himself, giving the signal and, in Polybius, fighting on the far bank.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-30"
 }

@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says we cannot know how accurate Caesar’s figures for the Helvetii are, that very many of the missing had presumably just scattered, and that many people, perhaps tens of thousands, must nevertheless have been killed",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p223"
+    }
+  ],
+  "status": "compared",
+  "hook": "Between Caesar’s two totals lie more than two hundred thousand people, and not all of them need have died",
+  "compared": {
+    "hash": "f2648c54940f9cfef98b3b1598e0d4cb7c7bde950b87a0808b133c96cb4fd1d9"
+  }
+}

@@ -1,8 +1,8 @@
 {
   "event": "storm-on-the-apennines",
-  "hash": "6e858f43fa38eb0552e56622133310c81e05f645dc9a13732bb90859848ed07f",
+  "hash": "621d77e96c7725b65a1814dfb93912ca3fe4f97b0b8deec238672b8260b8518c",
   "verdict": "supported",
-  "reason": "Livy 21.58 [2]-[11] and 21.59 [1] give the storm and the return towards Placentia; the guessed 217 fits the first signs of spring.",
+  "reason": "Livy 21.58-59 has the storm halt Hannibal in the Apennines and his return towards Placentia at the first signs of spring, which fits the guessed year 217.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-30"
 }

@@ -1,8 +1,8 @@
 {
   "event": "divico-meets-caesar",
-  "hash": "7a76e13b225bb7bc8634b0feadd79799398ee26c385a7fe70da16a279ab5d25f",
+  "hash": "3658446ba2903dd1d81b0ad3de58329290c8cb4a2958d51c30bc5dd5b54253dc",
   "verdict": "supported",
-  "reason": "1.13 [2]-[5] names Divico as head of the embassy and gives his speech to Caesar; 1.14 gives Caesar's answer and Divico's reply. The year 58 is marked guessed and is not contradicted.",
+  "reason": "Caesar 1.13 and 1.14 report the exchange between Divico and Caesar; nothing contradicts the guessed year 58.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

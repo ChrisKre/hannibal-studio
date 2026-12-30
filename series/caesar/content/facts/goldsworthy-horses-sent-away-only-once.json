@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy says Caesar never again sent the horses away in any of his later battles, and takes it as a sign that he knew his legionaries did not yet know him well",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p220"
+    },
+    {
+      "source": "goldsworthy-caesar-2006-p221"
+    }
+  ],
+  "status": "compared",
+  "hook": "The great gesture may show a general who still has to win over his own men",
+  "compared": {
+    "hash": "d79af430846db4c6b67c3f00adc221eb0fa2f01d0f4721e0462f58f3cc90f9c4"
+  }
+}

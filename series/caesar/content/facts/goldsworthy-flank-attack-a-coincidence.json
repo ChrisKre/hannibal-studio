@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy thinks it unlikely that the attack of the Boii and Tulingi on the Roman flank was planned, and calls it probably just a lucky coincidence for the Helvetii",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p222"
+    }
+  ],
+  "status": "compared",
+  "hook": "What looks like a trap may have been chance",
+  "compared": {
+    "hash": "2ae854099763eaef06f655135dd4ce9f0131a79f57d6bc0c4170067f7a5f6f8e"
+  }
+}

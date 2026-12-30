@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says Scipio's army cannot have marched the 500 kilometres to New Carthage in ten days, unless Laelius's warships escorted transports that carried the troops and that the sources do not mention",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c10.1"
+    }
+  ],
+  "hook": "Too fast to be true, unless part of the way was by sea",
+  "status": "compared",
+  "compared": {
+    "hash": "adf78c8eb7bdaaff5deba698503f2566b2d7c0ad4fdb68814c1d6eb1ea49c77b"
+  }
+}

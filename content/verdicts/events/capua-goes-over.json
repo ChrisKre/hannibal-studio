@@ -1,8 +1,8 @@
 {
   "event": "capua-goes-over",
-  "hash": "18d16bfa65415a6fde9fd948f487592e7ce44929abfb6adb59c9e296b2d813f9",
+  "hash": "51eb581d6d624e2cd3b9f61665d52a03cffa073c8afd841310075b9fead5dedf",
   "verdict": "supported",
-  "reason": "Livy 23.7 gives the treaty with the Campanians and then Hannibal's own entry into the city, while 22.61 lists them among the defectors. The 216 date is a marked guess that Hoyos c10.1 fits.",
+  "reason": "Livy 23.7 gives the treaty and Hannibal's own entry into Capua, and Hoyos 2003 c10.1 fits the guessed year 216.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-30"
 }

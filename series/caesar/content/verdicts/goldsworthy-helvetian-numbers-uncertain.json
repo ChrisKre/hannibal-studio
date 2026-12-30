@@ -1,0 +1,8 @@
+{
+  "fact": "goldsworthy-helvetian-numbers-uncertain",
+  "hash": "7da3c26dbaee630bef2f2c74bbd48e45002ecb4adcef522618a0c56eb86469ce",
+  "verdict": "supported",
+  "reason": "p223 says the accuracy of the figures is unknowable, presumes that very many dispersed, and still reckons with perhaps tens of thousands killed. Its totals of 368,000 and 110,000 differ by more than 200,000.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

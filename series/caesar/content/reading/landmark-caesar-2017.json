@@ -1,0 +1,288 @@
+{
+  "document": "landmark-caesar-2017",
+  "passages": {
+    "p3": {
+      "date": "2026-12-30",
+      "hash": "ebe2c0e1bca326dc6623661a554a90e0e7cd64fe7365c247c89ee6ea5dcf5d35",
+      "facts": [],
+      "covered": [],
+      "note": "Caesar 1.1 with notes. The start of the notes is lost in the scan"
+    },
+    "p4": {
+      "date": "2026-12-30",
+      "hash": "b8399af01ffc2002e978c9d5d2b9ad58864f3957979c8bf73d07df37082bc92f",
+      "facts": [
+        "landmark-germans-pressed-the-helvetii"
+      ],
+      "covered": [
+        "helvetii-shut-in"
+      ],
+      "note": "Caesar 1.1-2 with notes. Note 1.2e names Walser 1998 as a critic of Caesar's account"
+    },
+    "p5": {
+      "date": "2026-12-30",
+      "hash": "77e65f12ebf6dc75bad3ae804a40a57ecc40af8292530ecc7abae6b1e726edd5",
+      "facts": [],
+      "covered": [
+        "helvetii-prepare-two-years"
+      ],
+      "note": "Caesar 1.2-3 with notes; many misreadings in the notes"
+    },
+    "p6": {
+      "date": "2026-12-30",
+      "hash": "7ab1bf6fd312b2f37d62836846ecf1976f372ccf9ff7f4bfb5f5c334d1b77185",
+      "facts": [
+        "landmark-burning-shows-they-meant-to-leave",
+        "landmark-three-gauls-like-three-romans"
+      ],
+      "covered": [
+        "orgetorix-dies-before-the-march",
+        "helvetii-burn-their-homes"
+      ],
+      "note": "Caesar 1.3-5 with notes"
+    },
+    "p7": {
+      "date": "2026-12-30",
+      "hash": "898dfc93c7a57bd95efe04a10e5aee00808ec592a6afb44f31a9c482e9e0b4e2",
+      "facts": [
+        "landmark-flour-would-not-keep"
+      ],
+      "covered": [
+        "flour-for-three-months",
+        "neighbours-join-the-helvetii",
+        "two-ways-out"
+      ],
+      "note": "Caesar 1.5-6 with notes"
+    },
+    "p8": {
+      "date": "2026-12-30",
+      "hash": "e9839da72a7a0035e2884032bf6101591c5ebe13a61cbb0b1ec7ea807756a6d9",
+      "facts": [
+        "landmark-tenth-legion-at-geneva",
+        "landmark-eight-days-probably-to-arles",
+        "landmark-exact-dates-only-here"
+      ],
+      "covered": [
+        "two-ways-out",
+        "meeting-day-at-the-rhone",
+        "caesar-breaks-the-bridge-at-geneva",
+        "helvetii-ask-to-pass"
+      ],
+      "note": "Caesar 1.6-7 with notes"
+    },
+    "p9": {
+      "date": "2026-12-30",
+      "hash": "9bcddaed6d7cedf900a21cba64ed8745ef9dcf86f22d2021e39bc8ab305a1fe0",
+      "facts": [
+        "landmark-wall-not-continuous"
+      ],
+      "covered": [
+        "caesar-plays-for-time",
+        "wall-from-the-lake-to-the-jura",
+        "helvetii-fail-at-the-rhone",
+        "dumnorix-opens-the-narrow-way"
+      ],
+      "note": "Caesar 1.7-9 with notes. Note 1.8a names Napoleon III 1866, I.52-55, for the wall; the scan misreads several words of it"
+    },
+    "p10": {
+      "date": "2026-12-30",
+      "hash": "28b1beec9797785642a3c2d0a34d7ffda389890e9b4cb4bad9a864d57c4fb61c",
+      "facts": [],
+      "covered": [],
+      "note": "Map 1.9 only: a lead, not a fact"
+    },
+    "p11": {
+      "date": "2026-12-30",
+      "hash": "e9bc4c869340d2cd08926f5ca26acd8947d641d79b225a9ca84efaa4a9b86390",
+      "facts": [
+        "landmark-no-legitimate-reason",
+        "landmark-crossing-the-rhone-was-forbidden"
+      ],
+      "covered": [
+        "dumnorix-opens-the-narrow-way",
+        "caesars-reason-to-stop-them",
+        "caesar-brings-five-legions",
+        "caesar-leaves-his-province",
+        "goldsworthy-new-legions-without-the-senate"
+      ],
+      "note": "Caesar 1.9-11 with notes. Note 1.10e has Caesar himself station the legions near Aquileia; Goldsworthy p209 calls it unknown who did. Not written as a fact: no video needs it"
+    },
+    "p12": {
+      "date": "2026-12-30",
+      "hash": "fa0d165bc612914fba6c75cebb88cb5dd64d91b3c7a94427354cf392c385b3ef",
+      "facts": [
+        "landmark-aedui-complaints-exaggerated"
+      ],
+      "covered": [
+        "aedui-call-for-help",
+        "saone-attack-on-the-last-quarter"
+      ],
+      "note": "Caesar 1.11-12 with notes. Note 1.12b: the place of the crossing is debated (Holmes 1911, 616-19)"
+    },
+    "p13": {
+      "date": "2026-12-30",
+      "hash": "f900578cb57fc778e38776d58557063637f02660e5124a61459def84d3e44c60",
+      "facts": [
+        "landmark-attack-without-a-warning",
+        "landmark-who-won-at-the-saone",
+        "landmark-divicos-threats-serve-caesar"
+      ],
+      "covered": [
+        "saone-attack-on-the-last-quarter",
+        "tigurini-and-the-old-defeat",
+        "saone-bridged-in-a-day",
+        "divico-offers-peace"
+      ],
+      "note": "Caesar 1.12-13 with notes"
+    },
+    "p14": {
+      "date": "2026-12-30",
+      "hash": "16488d479d33a9d47db75ef2234e6ebee4d9c48c6716fcd2bba4c3a9d892ebb4",
+      "facts": [
+        "landmark-caesar-warned-earlier-than-he-says"
+      ],
+      "covered": [
+        "divico-gives-no-hostages",
+        "five-hundred-riders-beat-four-thousand"
+      ],
+      "note": "Caesar 1.13-15 with notes"
+    },
+    "p15": {
+      "date": "2026-12-30",
+      "hash": "18b93af85895ce3c930c16500cbaccec93415848d6972e4c90db8b74892c6a27",
+      "facts": [
+        "landmark-grain-short-in-late-june"
+      ],
+      "covered": [
+        "five-hundred-riders-beat-four-thousand",
+        "fifteen-days-behind-them",
+        "roman-grain-runs-short",
+        "dumnorix-holds-back-the-grain"
+      ],
+      "note": "Caesar 1.15-17 with notes"
+    },
+    "p16": {
+      "date": "2026-12-30",
+      "hash": "353012f83a050b1eae6c3848e6c05c4c9a162f148d8e3f50b1a038f0db411167",
+      "facts": [],
+      "covered": [
+        "dumnorix-holds-back-the-grain"
+      ],
+      "note": "Caesar 1.17-18 with notes"
+    },
+    "p17": {
+      "date": "2026-12-30",
+      "hash": "9e610b7818e754a1d9c42d0ac0f1727b4af2b86c8dc7eb657fec28aa2fd5cd83",
+      "facts": [],
+      "covered": [
+        "dumnorix-holds-back-the-grain",
+        "caesar-spares-dumnorix"
+      ],
+      "note": "Caesar 1.18-19 with notes"
+    },
+    "p18": {
+      "date": "2026-12-30",
+      "hash": "e9e03302adfbe629b90852a76cb799d91ec877292d7e996014c9b1386e39b4da",
+      "facts": [],
+      "covered": [
+        "caesar-spares-dumnorix",
+        "labienus-takes-the-hill"
+      ],
+      "note": "Caesar 1.20-21 with notes"
+    },
+    "p19": {
+      "date": "2026-12-30",
+      "hash": "8092a7e33b68f5da3ded4e927399c28201c7e9ed170b6deff1e7b2e738909c25",
+      "facts": [
+        "landmark-bibracte-is-mont-beuvray",
+        "landmark-considius-gallic-troops",
+        "landmark-considius-centurion"
+      ],
+      "covered": [
+        "considius-false-report",
+        "two-days-of-bread-left",
+        "helvetii-turn-and-follow"
+      ],
+      "note": "Caesar 1.21-23 with notes"
+    },
+    "p20": {
+      "date": "2026-12-30",
+      "hash": "d3480a8c6034b4b13c13cc26427b66784b8039dbf560a192f3dd8b3947993942",
+      "facts": [
+        "landmark-battlefield-near-toulon",
+        "landmark-finds-on-the-battlefield"
+      ],
+      "covered": [
+        "roman-line-on-the-slope"
+      ],
+      "note": "Caesar 1.24 with notes and Map 1.23. The map is a lead, not a fact. Note 1.24a names Holmes 1911, 624-31 and Veith 1906, 81-84, 508"
+    },
+    "p21": {
+      "date": "2026-12-30",
+      "hash": "50c4b1ea087d3f5939f13ac68de804722bd060c1601b9c9d37ddf7fa5e12e31b",
+      "facts": [],
+      "covered": [],
+      "note": "Figure only: Bibracte"
+    },
+    "p22": {
+      "date": "2026-12-30",
+      "hash": "d8127f2911632afcbb332821fb35078e54263341e47da4d8111942b2c84af691",
+      "facts": [],
+      "covered": [
+        "caesar-sends-the-horses-away",
+        "plutarch-the-horse-for-the-pursuit",
+        "javelins-pin-the-shields",
+        "boii-and-tulingi-in-the-flank"
+      ],
+      "note": "Caesar 1.24-25 with notes"
+    },
+    "p23": {
+      "date": "2026-12-30",
+      "hash": "148b83c83155a780a8e4a744f2e72fcc04e1fffbc0259d23d58dd62660a60e3f",
+      "facts": [],
+      "covered": [],
+      "note": "Diagram 1.25 of the battle: a lead, not a fact"
+    },
+    "p24": {
+      "date": "2026-12-30",
+      "hash": "60901458b68186d1076201e316b7313852dcd85d114839fde9a9dd9b781a9f1f",
+      "facts": [],
+      "covered": [
+        "boii-and-tulingi-in-the-flank",
+        "battle-until-deep-night"
+      ],
+      "note": "Caesar 1.25-26 with notes"
+    },
+    "p25": {
+      "date": "2026-12-30",
+      "hash": "da6198868ba59c9a896957156407a12c8b626fb4a90f601ccd2a8ce5f16a7009",
+      "facts": [
+        "historians-roman-losses-heavy"
+      ],
+      "covered": [
+        "battle-until-deep-night",
+        "survivors-march-through-the-night",
+        "caesar-on-the-night-of-the-wagons",
+        "helvetii-surrender",
+        "six-thousand-flee-by-night"
+      ],
+      "note": "Caesar 1.26-27 with notes"
+    },
+    "p26": {
+      "date": "2026-12-30",
+      "hash": "0a5dd177c7d5a893bf9d246f9fdbc7addda4caf85c797894658a9ee43a720b78",
+      "facts": [
+        "landmark-walser-mercenaries-not-a-people",
+        "landmark-burned-villages-in-the-ground",
+        "landmark-lists-on-wood-or-wax"
+      ],
+      "covered": [
+        "six-thousand-flee-by-night",
+        "sent-home-to-rebuild",
+        "boii-stay-with-the-aedui",
+        "caesar-368000-on-the-lists"
+      ],
+      "note": "Caesar 1.28-29 with notes"
+    }
+  }
+}

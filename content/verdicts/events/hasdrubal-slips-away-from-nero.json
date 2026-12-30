@@ -1,8 +1,8 @@
 {
   "event": "hasdrubal-slips-away-from-nero",
-  "hash": "e3d15ac38636c4df0fd21d0a5577d99daa6750b22b59a98d0b224344e1025d19",
+  "hash": "332d2771f759b9e688dc97850caad622bea1e7e1720db502c9effdb1c22a3591",
   "verdict": "supported",
-  "reason": "Livy 26.17 tells it of Hasdrubal son of Hamilcar and Nero's Romans; 211 BC is marked guessed and nothing in the passage contradicts it.",
+  "reason": "Livy 26.17 tells the sham talks and the escape from Nero's blocked pass, and Hoyos c9.6 puts Nero's sailing early in 210, which fits the guessed year.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-30"
 }

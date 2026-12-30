@@ -1,8 +1,8 @@
 {
   "event": "hannibal-in-disguise",
-  "hash": "41c104f455ecb49b95b2daaf5a1fdba447079e4ac9d7c69d6e80bc39c165abf0",
+  "hash": "4e72d14920752d93a0c7fcd137be19aefab10a9a6c109323535d4d48185626a4",
   "verdict": "supported",
-  "reason": "Polybius 3.78 and Livy 22.1 [1]-[4] place the disguises in winter quarters, before he left them as spring approached. The guessed span from December 218 to March 217 is not contradicted.",
+  "reason": "Polybius 3.78 and Livy 22.1 tell of the changing wigs and clothes in winter quarters among the Gauls, which fits the guessed winter span.",
   "by": "fact-verifier",
-  "date": "2026-12-17"
+  "date": "2026-12-30"
 }

@@ -1,8 +1,8 @@
 {
   "event": "fifteen-days-march",
-  "hash": "00a6391847a1b8b49f887307a60db37f0e4075ae9a3d69caa10666142bb4e5a5",
+  "hash": "f25a09a2f8e522cabe08c3fc7d960645e8b10127a266d381fd27cdadc1da722f",
   "verdict": "supported",
-  "reason": "1.15 [3] says they marched for about fifteen days with no more than five or six miles between the enemy's rear and the Roman van. The year 58 is marked guessed and is not contradicted.",
+  "reason": "Caesar 1.15 gives the march of about fifteen days, and nothing contradicts the guessed year 58 BC, which follows from the consuls named in 1.6.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

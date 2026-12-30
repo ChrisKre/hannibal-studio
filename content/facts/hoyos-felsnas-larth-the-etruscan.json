@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos tells of the only Etruscan known to have served with Hannibal in Italy, Felsnas Larth from Tarquinii: he died at the age of 106, and his surviving epitaph says that he had stayed at Capua and fought beside Hannibal and his people",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c8.6"
+    }
+  ],
+  "hook": "An old man's epitaph still boasts that he fought for Hannibal",
+  "status": "compared",
+  "compared": {
+    "hash": "2b471b0f3daf7d92ea7b5b287a2f82d5a19421499ee0cf0b7928aac1b4ede72a"
+  }
+}

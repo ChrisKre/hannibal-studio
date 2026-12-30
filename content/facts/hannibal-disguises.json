@@ -38,7 +38,9 @@
   "when": "217 BC",
   "hook": "A general in disguise among his own allies: wigs in Polybius, a change of head-covering in Livy",
   "status": "compared",
-  "disputed_by": [],
+  "disputed_by": [
+    "hoyos-wigs-story-improbable"
+  ],
   "compared": {
     "hash": "8ef976ad80b9cc7977e2adb4fde92c31a28f6210b7d85385a5b8e7b5127fb1e0"
   }

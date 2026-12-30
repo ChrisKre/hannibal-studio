@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos calls Livy's version of the treaty between Hannibal and Philip preposterous: Roman historians invented harsher terms, among them that Carthage was to get all Italy with the city of Rome; he says Livy here deliberately passes over a sound source, the text of the treaty itself",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c8.3"
+    }
+  ],
+  "hook": "A treaty that Rome's historians made worse",
+  "status": "compared",
+  "compared": {
+    "hash": "27cde21967029cbaf5cd03fc73a69db3baa72ab14a7ec49f06b9dbdb2f5d010b"
+  }
+}

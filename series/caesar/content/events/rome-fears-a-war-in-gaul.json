@@ -1,0 +1,22 @@
+{
+  "title": "Rome fears a war in Gaul",
+  "facts": [
+    "goldsworthy-rome-feared-war-in-gaul",
+    "goldsworthy-rome-thought-the-danger-over"
+  ],
+  "who": [
+    "helvetii",
+    "aedui"
+  ],
+  "when": {
+    "date": {
+      "from": "60",
+      "to": "60",
+      "sure": "stated"
+    },
+    "from": [
+      "goldsworthy-rome-feared-war-in-gaul",
+      "goldsworthy-rome-thought-the-danger-over"
+    ]
+  }
+}

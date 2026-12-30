@@ -1,0 +1,17 @@
+{
+  "claim": "The notes of the Landmark edition think Caesar vastly exaggerates the threat to Rome’s allies, for reasons of propaganda: plundering farms for supplies is something quite different from storming towns and enslaving children",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p12"
+    }
+  ],
+  "status": "compared",
+  "hook": "The complaints of the allies also give Caesar a reason to step in",
+  "disputed_by": [
+    "aedui-call-for-help"
+  ],
+  "compared": {
+    "hash": "75cb75aff7aa86a94950548b418ea1b5664a780661bb94642947e4443683d6e2"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos thinks that once ships could sail in 217 Hannibal got word to Carthage, perhaps by a merchant ship from a port in the Gallic north; a few months later seventy Punic ships came to the coast near Pisae expecting to meet him, and he may even have had a strike at Rome by land and water in mind",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c7.5"
+    }
+  ],
+  "hook": "Seventy Punic ships look for Hannibal on the coast near Pisae",
+  "status": "compared",
+  "compared": {
+    "hash": "5963d387ad409f825cb7aa5d6e9de9f5ff01946fb7451e90693e7816828ef706"
+  }
+}

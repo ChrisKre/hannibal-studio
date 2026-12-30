@@ -1,8 +1,8 @@
 {
   "event": "minucius-made-equal",
-  "hash": "d2620ceffc7b528f9f491e7869d69c61ad1f7813c4d5b90db687978fe5e2596d",
+  "hash": "9bc3c4940614b2d953a045edb91414316e549f990c7b006e9ef45cc03be1ecc0",
   "verdict": "supported",
-  "reason": "Polybius 3.103 [4], [7]-[8] and Livy 22.25 [10], 22.26 [7] and 22.27 [10]-[11] give the equal command and the divided army; Goldsworthy p195 fits the guessed year.",
+  "reason": "Polybius 3.103 and Livy 22.25-27 tell the equal command and the divided army, and Goldsworthy p195 fits the guessed year 217.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-30"
 }

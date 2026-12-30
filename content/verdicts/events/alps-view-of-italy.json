@@ -1,8 +1,8 @@
 {
   "event": "alps-view-of-italy",
-  "hash": "125ba6601bc54d0d2b35db94ed76061f5a09d0e9a9fe55f5c6eb3075822b4fc1",
+  "hash": "72d94ca1c08a2172c52a58d6806f339dcf80f0a07cd68693fbda0b2c2a08d20a",
   "verdict": "supported",
-  "reason": "Polybius 3.54.2-3 has Hannibal himself gather the men during the summit camp and show them the plain of the Po, which also supports his presence. The descent began the next day (3.54.4), after arrival on the ninth day and a two-day stay (3.53.9), so the speech falls on day 10 or day 11, inside the span given.",
+  "reason": "Polybius 3.54.1-4 has Hannibal himself gather the men and show them the plain of the Po the day before the descent; arrival on day 9 and a two-day halt (3.53.9) put that on day 10 or 11. Livy 21.35.7-8 differs, placing it on a promontory after the army had set out at dawn, but the event follows Polybius for the place.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

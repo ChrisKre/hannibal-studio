@@ -1,0 +1,20 @@
+{
+  "claim": "Lazenby takes the fifteen days for the final pass only: nine days from the gorge to the summit and six down; the whole march from the first climb to the plains would then have taken about twenty-four days",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p47"
+    },
+    {
+      "source": "lazenby-hannibals-war-1998-p48"
+    }
+  ],
+  "hook": "Fifteen days, or more than three weeks?",
+  "status": "compared",
+  "disputed_by": [
+    "torr-fifteen-days-fit"
+  ],
+  "compared": {
+    "hash": "e7be9834bcddc062f5cc3dd07b1ac3a8274cb0f099b2e4ba37dbe15aa44122a8"
+  }
+}

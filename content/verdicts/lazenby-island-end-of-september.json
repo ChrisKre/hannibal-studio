@@ -1,0 +1,9 @@
+{
+  "fact": "lazenby-island-end-of-september",
+  "hash": "2bda7e120ada7360fbcf7b66a062c895baf77a428240aa2d3f270af1fe630d14",
+  "verdict": "supported",
+  "reason": "Page 39 dates the arrival at the Island to the end of September, with 'probably', and places it four days after the crossing of the Rhône.",
+  "by": "fact-verifier",
+  "date": "2026-12-30",
+  "doubted": true
+}

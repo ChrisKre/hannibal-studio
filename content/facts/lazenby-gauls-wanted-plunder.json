@@ -1,0 +1,15 @@
+{
+  "claim": "Lazenby thinks the attackers in the gorge wanted above all plunder, not to stop Hannibal, and that they let the army go once plunder could only be had at a heavy price",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p44"
+    }
+  ],
+  "hook": "In the morning the attackers are gone, perhaps because the prize had become too dear",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "32f1586ff0dc83aad19b72fd305b987b68fe6724858fe0c6647a4aa3e654ce45"
+  }
+}

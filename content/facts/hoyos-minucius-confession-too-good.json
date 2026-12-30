@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos calls Minucius's public confession of his mistakes too good to be true; he thinks it just conceivable that the two had agreed to work together, to starve Hannibal over the winter or to catch him between their two armies",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c7.6"
+    }
+  ],
+  "hook": "Did Minucius ever say sorry?",
+  "status": "compared",
+  "compared": {
+    "hash": "607489b4a89ffd19108011fdfddd73e6125b71271c9ac8fb5df0b44741681eb9"
+  }
+}

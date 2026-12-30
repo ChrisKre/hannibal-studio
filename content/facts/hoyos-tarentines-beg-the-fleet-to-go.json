@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says Bomilcar's fleet spent months at Tarentum without breaking the Romans in the citadel, until in 211 the Tarentines begged him to leave: the besieged managed on very short rations, while the city could not feed his tens of thousands of crewmen",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c8.7"
+    }
+  ],
+  "hook": "The fleet that came to help eats the city empty",
+  "status": "compared",
+  "compared": {
+    "hash": "408feb36a8569d781923574435e434b9fa5ba41031dbff332b4e91ac4f23b239"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "The notes of the Landmark edition think the Helvetian lists were probably wooden tablets written in ink, or possibly wax tablets, in Greek letters but in the Celtic language",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p26"
+    }
+  ],
+  "status": "compared",
+  "hook": "What the names of a whole people may have been written on",
+  "compared": {
+    "hash": "0641d94e1e32c2747370f33c909d2208f1c39854cdb4f47b11307b2063dc0783"
+  }
+}

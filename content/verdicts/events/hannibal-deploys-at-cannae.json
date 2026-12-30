@@ -1,8 +1,8 @@
 {
   "event": "hannibal-deploys-at-cannae",
-  "hash": "c643c3f2847710df5d1cc8cd20afe6c9def05c0dfb5293e9a5c5bcc7d9a72dba",
+  "hash": "c17105130241fefec5a0ad21d6fc454cb6ceb25f397d814e4ef2d2ec14b3fdba",
   "verdict": "supported",
-  "reason": "The event names no place and no time of day. Its date of 216 BC is marked guessed, with no from_passages, and none of the passages gives a year or contradicts it. Polybius 3.113.6-8 and Livy 22.46.1-3 tell the crossing and the deployment; Polybius 3.113.8 (Greek 'μηνοειδὲς', crescent-shaped) supports the crescent. Mago is named in Polybius 3.114 and Livy 22.46.7, Maharbal only in Livy 22.46.7 (Goldsworthy p207 also notes that Livy is the one who names him), and the Numidian horse in both. Two notes: Polybius 3.114 gives the right wing to Hanno, not Maharbal, so the sources disagree on that commander; and the label 'son of Hamilcar' is not in these passages, which call Mago only Hannibal's brother.",
+  "reason": "Polybius 3.113 gives the crossing, the crescent and the Numidians, and Livy 22.46 names Mago and Maharbal, though Polybius 3.114 and Hoyos c7.7 put Hanno on the right instead of Maharbal; 216 fits Hoyos c7.7.",
   "by": "fact-verifier",
-  "date": "2026-12-15"
+  "date": "2026-12-30"
 }

@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos thinks it not very likely that Hannibal would have welcomed a Macedonian army in Italy, least of all one led by the ambitious young king himself, since Greek kings had come before to help and then turned to building empires of their own, as Pyrrhus had done last",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c8.3"
+    }
+  ],
+  "hook": "An ally Hannibal may not have wanted to see in Italy",
+  "status": "compared",
+  "compared": {
+    "hash": "fc69ac89285f6f9a2fa71514a63358d265187b04af313b5740a425d77676fee0"
+  }
+}
