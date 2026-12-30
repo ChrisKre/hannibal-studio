@@ -26,9 +26,9 @@ Verbindung: **aber** heißt Hindernis, **also** heißt Folge, **dann** heißt nu
 | | **Also** reicht die Endung allein nicht. Ihlow soll vom Eibenwald kommen | Ihlow geht aus, zwei andere Ihlow in Brandenburg bleiben an | Z; Bedeutung **offen**, nur schwacher Beleg |
 | | *Haken:* Und die übrigen dreitausend? | Zurück auf das ganze Land | Frage |
 | **4. Was die Buchstaben sagen** (1:20) | -itz geht oft auf eine slawische Endung zurück: „die Leute des …“ | Ein Schild dreht sich um, dahinter der alte Name | W 2015, S. 397 bis 406 |
-| | Bobritz bei Eilenburg: wohl die Leute von einem Mann namens Bobr. Den Ort gibt es nicht mehr | Ein Schild ohne Ort | W 2015, S. 397, von ihm als wahrscheinlich bezeichnet |
+| | **Aber** schon ein Name wird zum Rätsel. Bobritz bei Eilenburg, den Ort gibt es nicht mehr: ein Platz, an dem Biber leben? Oder die Leute von einem Mann, der Bobr hieß, Biber? | Ein Schild ohne Ort, mit zwei Rückseiten | W 2015, S. 397. Umstritten: Wenzel neigt zu den Leuten des Bobr. Dass bobr Biber heißt, folgt aus seiner anderen Deutung |
 | | -ow ist oft ein Besitz: Der Ort gehört jemandem | Ein zweites Schild dreht sich | W; er behandelt den Süden, für den Norden **offen** |
-| | **Also** stehen auf den Schildern Menschen aus dem Mittelalter | Viele Schilder drehen sich zugleich | W |
+| | **Also** stehen auf vielen Schildern Menschen aus dem Mittelalter | Viele Schilder drehen sich zugleich | W |
 | | *Haken:* Wo sind sie geblieben? | Die Schilder bleiben, das Land wird leer | Frage |
 | **5. Der Saum** (1:10) | In der zweiten Hälfte des ersten Jahrtausends wandern Slawen ein | Elbe und Saale leuchten auf (Bewegung 3) | W 2015, S. 406 |
 | | Die Kante folgt den beiden Flüssen streckenweise. Seit etwa dem 8. Jahrhundert liegt hier eine Sprachgrenze | Fluss und Kante nebeneinander | A |
