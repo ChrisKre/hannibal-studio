@@ -1,0 +1,17 @@
+{
+  "claim": "Lazenby thinks the two consuls of 216 were in broad agreement before Cannae: Aemilius carried on the advance that Varro had ordered, and later it was in the interest of his family that he should seem to have been against Varro from the start",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p75"
+    },
+    {
+      "source": "lazenby-hannibals-war-1998-p77"
+    }
+  ],
+  "hook": "Was the quarrel of the consuls made up afterwards?",
+  "status": "compared",
+  "compared": {
+    "hash": "96e3f78a47dd2bad2b0128f2bb2a56e1d592a2b675a11294b7558fd9f26806f6"
+  }
+}

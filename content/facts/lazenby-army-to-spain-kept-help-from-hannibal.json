@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby thinks it was probably mainly due to Scipio's decision of 218 to send his army on to Spain, and to the Senate's later support for it, that, as far as is known, no reinforcements ever reached Hannibal from Spain",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p52"
+    }
+  ],
+  "hook": "Why does no help from Spain ever reach Hannibal?",
+  "status": "compared",
+  "compared": {
+    "hash": "3fbf65f65b9af3fcc2f008404c94081da5eaa4ef1f1de06dbbeffce49fc98135"
+  }
+}

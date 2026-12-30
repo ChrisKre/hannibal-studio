@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby thinks there was probably an element of bluff in Rome's stand over Saguntum: that would explain why the Senate did nothing to help the town when Hannibal called the bluff, and such bluffs had worked before",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p28"
+    }
+  ],
+  "hook": "Was Rome only bluffing?",
+  "status": "compared",
+  "compared": {
+    "hash": "c6cfafdd0dc0bd323df0eba464122ce4fd34aa33c1e4b1bb1211c67df95aa550"
+  }
+}

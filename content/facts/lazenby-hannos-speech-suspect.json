@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby says that if Livy has put the embassy to Hannibal in the wrong place, his debate in the senate of Carthage, with Hanno asking for Hannibal to be handed over, must also be regarded with suspicion, because it presupposes the attack on Saguntum",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p26"
+    }
+  ],
+  "hook": "Did Hanno ever make this speech?",
+  "status": "compared",
+  "compared": {
+    "hash": "6c6c02124ad0e953557ddf28cb43fcc569d36368ca90b8d8456f03fa44366ed9"
+  }
+}

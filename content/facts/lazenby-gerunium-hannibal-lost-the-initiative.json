@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby says the skirmishing with Minucius at Gerunium was about the only time in the war when Hannibal let an enemy general seize the initiative",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p71"
+    }
+  ],
+  "hook": "For once it is not Hannibal who decides",
+  "status": "compared",
+  "compared": {
+    "hash": "479d3f51323db5a3f9dd824d002f12a4aed629f06241951741c1c2df71a15171"
+  }
+}

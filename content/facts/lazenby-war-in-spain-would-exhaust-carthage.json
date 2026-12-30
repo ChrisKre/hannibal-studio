@@ -1,0 +1,17 @@
+{
+  "claim": "Lazenby reckons that Hannibal must have seen a war of defence in Spain and Africa as a repeat of the first war: Rome could replace its losses until Carthage was exhausted, so its league of allies had to be broken up, and for that an army had to invade Italy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p29"
+    },
+    {
+      "source": "lazenby-hannibals-war-1998-p30"
+    }
+  ],
+  "hook": "Why not simply wait for the Romans in Spain?",
+  "status": "compared",
+  "compared": {
+    "hash": "55097b4a006d2c086a218feab9745f4b3618d05132a9007202b3c1e1912ba746"
+  }
+}

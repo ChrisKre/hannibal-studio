@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby thinks 15,000 was probably the total of all Romans killed at Lake Trasimene and that Polybius's 15,000 prisoners are probably too high; Livy's 10,000 who escaped probably include all survivors, most of them captured",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p65"
+    }
+  ],
+  "hook": "More dead and prisoners than there were soldiers?",
+  "status": "compared",
+  "compared": {
+    "hash": "237054b5568fac634e79767862764fc741921fc278b681ce99ca2432706cc8be"
+  }
+}

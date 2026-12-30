@@ -1,0 +1,9 @@
+{
+  "fact": "lazenby-elephants-at-casilinum-unhistorical",
+  "hash": "4248719c3f9435522aabac0898aca857ad35ba5819fb1d8237413aa60eb03bd4",
+  "verdict": "supported",
+  "reason": "p92 rejects Livy's elephants at Casilinum as almost certainly unhistorical, since all but one had died in the winter of 218/7 and the replacements came only in 215.",
+  "by": "fact-verifier",
+  "date": "2026-12-30",
+  "doubted": true
+}

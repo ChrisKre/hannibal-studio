@@ -1,0 +1,14 @@
+{
+  "claim": "Against the tradition of a lonely man at odds with his fellow senators, Lazenby assumes that Flaminius had powerful senators behind him, who were perhaps glad to deny it after his defeat and death",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p59"
+    }
+  ],
+  "hook": "Was Flaminius really alone against the Senate?",
+  "status": "compared",
+  "compared": {
+    "hash": "9e1bd6900b99cac5d85191607c18ab484c8a5ecb9a5e0f33a4ebd82bae44855d"
+  }
+}

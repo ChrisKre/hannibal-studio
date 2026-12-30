@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby thinks Flaminius may have believed that it was Hannibal who was marching into a trap: he hoped to catch him between his own army and that of Servilius, as two Roman armies had caught the Gauls at Telamon eight years before",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p65"
+    }
+  ],
+  "hook": "Who was hunting whom?",
+  "status": "compared",
+  "compared": {
+    "hash": "786f3ae10a4fd51909a472001c4f53da71d175a7b3bfa686fc1251edc0066be8"
+  }
+}
