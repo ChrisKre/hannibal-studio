@@ -1,0 +1,8 @@
+{
+  "fact": "rueterberg-fence-cost",
+  "hash": "bc146f30015ca1e12cac16233383816d2b60abf677a85357c17c9f5404b2e69a",
+  "verdict": "supported",
+  "reason": "Section 18 gives this cost, likewise as a reported and approximate figure, for the 1988 fence that took the place of the earlier one around Rüterberg.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

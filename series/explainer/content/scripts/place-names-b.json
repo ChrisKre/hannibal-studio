@@ -1,0 +1,951 @@
+{
+  "title": "Warum heißt dein Ort so? Fassung 2",
+  "language": "de",
+  "beats": [
+    {
+      "id": "tor-elf",
+      "text": "Jeden Abend um elf geht an diesem Dorf das Tor zu. Es bleibt zu, bis es hell wird.",
+      "see": "Night. A metal gate in a high fence, a lamp, the gate falls shut. Sound: river, a dog far off, then metal on metal",
+      "facts": [
+        "rueterberg-fenced-in"
+      ]
+    },
+    {
+      "id": "tor-zaun",
+      "text": "Dahinter leben rund hundertfünfzig Menschen, an der Elbe, eingeschlossen von einem Zaun. Wer nach Hause will, muss seinen Ausweis zeigen.",
+      "see": "The fence, the watchtower, lit windows behind the wire; a hand holds out an identity card. Sound: boots on gravel",
+      "facts": [
+        "rueterberg-fenced-in"
+      ]
+    },
+    {
+      "id": "raum-genug",
+      "text": "Am 8. November 1989 wollen sie sich das nicht länger gefallen lassen.",
+      "see": "The date, typed. Sound: chairs scrape, voices grow",
+      "facts": [
+        "village-republic",
+        "rueterberg-meeting"
+      ]
+    },
+    {
+      "id": "raum-offizier",
+      "text": "Neunzig von ihnen kommen zu einer Versammlung. Mit ihnen ein höherer Offizier der Grenztruppen und der Chef der Polizei im Kreis.",
+      "see": "A village hall from behind, heads and shoulders; two uniform caps on a table. Sound: the voices stop",
+      "facts": [
+        "rueterberg-meeting"
+      ]
+    },
+    {
+      "id": "raum-papier",
+      "text": "Dann verteilt ein Mann ein Blatt Papier. Er heißt Hans Rasenberger, er leitet den Dorfklub, und auf dem Blatt steht, was aus diesem Dorf werden soll.",
+      "see": "A sheet goes from hand to hand; then the real Hans Rasenberger. We never see what the sheet says. Sound: only paper",
+      "facts": [
+        "rueterberg-meeting"
+      ]
+    },
+    {
+      "id": "raum-morgen",
+      "text": "Keiner hier ahnt, was morgen in Berlin passiert.",
+      "see": "The hall in silence, a clock. Two seconds without speech. Sound: the clock",
+      "facts": [
+        "rueterberg-meeting"
+      ]
+    },
+    {
+      "id": "schild-spaeter",
+      "text": "Wie das ausgeht, erzählen wir noch. Aber vorher müssen wir uns das Schild ansehen, das an diesem Dorf steht.",
+      "see": "The camera leaves the hall and stops at the yellow village sign in the dark. Sound: wind",
+      "without_fact": "transition"
+    },
+    {
+      "id": "schild-1938",
+      "text": "Denn Rüterberg heißt das Dorf erst seit 1938. Davor hieß es Wendisch Wehningen. Dieser Name ist verschwunden, und niemand hat ihn zurückgeholt.",
+      "see": "The sign: under the name Rüterberg an older one shines through, Wendisch Wehningen, and goes out. Sound: a lamp dies",
+      "facts": [
+        "rueterberg-was-wendisch-wehningen"
+      ]
+    },
+    {
+      "id": "schild-tausende",
+      "text": "Und er ist nicht der einzige. Im Osten des Deutschen Reichs verschwinden damals Tausende Ortsnamen. Und mancher Landrat wird ermahnt, das unbedingt geheim zu halten.",
+      "see": "From the one sign up to the night map; lamp after lamp goes out. Sound: switches, faster and faster, then nothing",
+      "facts": [
+        "renamed-in-the-reich",
+        "renaming-kept-secret"
+      ]
+    },
+    {
+      "id": "schild-frage",
+      "text": "Wer hat Angst vor einem Ortsschild?",
+      "see": "One sign alone in the dark. Three seconds without speech, then the title",
+      "without_fact": "question"
+    },
+    {
+      "id": "brief-stuertz",
+      "text": "Eine Spur führt nach Brandenburg. Am 14. Juni 1937 verschickt dort ein Mann einen geheimen Brief. Er heißt Emil Stürtz, und er ist der Gauleiter der Provinz.",
+      "see": "Film: typewriter keys in close-up. The letter slides into an envelope. No face: we have none. Sound: keys, a drawer",
+      "facts": [
+        "letter-1937"
+      ]
+    },
+    {
+      "id": "brief-verschwinden",
+      "text": "Aus „nationalpolitischen Gründen“, schreibt er, sollen bestimmte Namen „nach und nach verschwinden“. Er meint keine Menschen. Er meint Dörfer, Flüsse und Bäche mit wendischen Namen.",
+      "see": "The letter fills the picture, the quoted words lit; behind it fog over a river",
+      "facts": [
+        "letter-1937"
+      ]
+    },
+    {
+      "id": "brief-wendisch",
+      "text": "Wendisch, so heißen damals die Sorben und ihre slawische Sprache. Und dieses Wort stand auch auf dem Schild von Rüterberg.",
+      "see": "The village sign from the opening; only the word Wendisch glows in it",
+      "facts": [
+        "letter-1937",
+        "language-vanished",
+        "rueterberg-was-wendisch-wehningen"
+      ]
+    },
+    {
+      "id": "brief-listen",
+      "text": "Jeder Landrat soll aufschreiben, welche solchen Namen es in seinem Kreis noch gibt. Das Verzeichnis soll „erschöpfend“ sein.",
+      "see": "The same envelope falls on desk after desk, lamp after lamp. Sound: stamps",
+      "facts": [
+        "letter-asks-for-lists"
+      ]
+    },
+    {
+      "id": "brief-antwort",
+      "text": "Acht Wochen später antwortet der Landrat aus dem Osthavelland. Er nennt Bötzow, Karpzow und Kartzow. Diese Namen enden auf o, w, schreibt er, also sind sie wohl slawisch. Und dann kommt noch ein Satz: „Ich halte aber eine Änderung nicht für notwendig.“",
+      "see": "Photo: the real town sign of Bötzow today, dated. Then the typed sentence, letter by letter. Two seconds of silence",
+      "facts": [
+        "osthavelland-says-no",
+        "osthavelland-names"
+      ]
+    },
+    {
+      "id": "brief-frage",
+      "text": "Zwei Buchstaben, und schon steht ein Dorf auf einer Liste. Was verraten sie?",
+      "see": "The sign Bötzow at night; ow stays lit, the rest goes dark",
+      "without_fact": "question"
+    },
+    {
+      "id": "spur-karte",
+      "text": "Machen wir das Licht an. Jeder Punkt hier ist ein deutscher Ort, von der Großstadt bis zum Weiler. Es sind fast neunzigtausend.",
+      "see": "From the sign straight up: villages at night, more and more, until the whole country lies below. Sound: wind, a rising tone",
+      "facts": [
+        "places-counted"
+      ]
+    },
+    {
+      "id": "spur-suche",
+      "text": "Und jetzt lassen wir nur die an, die auf -ow enden, so wie die Dörfer auf der Liste. Dazu nehmen wir -itz, wie in Chemnitz oder in Görlitz, denn beide Endungen bilden zusammen ein einziges Gebiet.",
+      "see": "The country goes dark, then lamps on two endings come on one after the other",
+      "facts": [
+        "ow-itz-one-area",
+        "chemnitz-largest-itz",
+        "osthavelland-names"
+      ]
+    },
+    {
+      "id": "spur-licht",
+      "text": "Gut dreitausend Orte leuchten.",
+      "see": "The full map in light. Three seconds without speech",
+      "facts": [
+        "ow-itz-counted"
+      ]
+    },
+    {
+      "id": "spur-hinsehen",
+      "text": "Schau jetzt nicht dahin, wo es hell ist. Schau dahin, wo es aufhört.",
+      "see": "Slow flight along the dark side of the edge",
+      "without_fact": "transition"
+    },
+    {
+      "id": "spur-kante",
+      "text": "Da läuft eine Kante mitten durchs Land, von Ostholstein über das Wendland und die Altmark bis hinunter in die Oberpfalz.",
+      "see": "The flight follows the edge from north to south, low over the lamps",
+      "facts": [
+        "ow-itz-one-area"
+      ]
+    },
+    {
+      "id": "spur-nur-namen",
+      "text": "Wir haben sie nicht eingezeichnet. Da stehen nur Namen.",
+      "see": "The edge from above, nothing but lamps",
+      "without_fact": "label"
+    },
+    {
+      "id": "spur-zweifel",
+      "text": "Oder täuscht uns das Bild? Vielleicht gibt es im Osten einfach mehr Orte.",
+      "see": "The lamps flicker",
+      "without_fact": "question"
+    },
+    {
+      "id": "spur-strich",
+      "text": "Wir ziehen einen geraden Strich von Nord nach Süd, am elften Längengrad.",
+      "see": "One straight line of light is drawn across the country. Sound: a pencil",
+      "without_fact": "label"
+    },
+    {
+      "id": "spur-probe",
+      "text": "Von allen Orten liegt knapp die Hälfte östlich davon. Von den leuchtenden sind es fünfundneunzig von hundert.",
+      "see": "A hundred lamps; five go to the left, ninety-five to the right. Two seconds of silence",
+      "facts": [
+        "ow-itz-in-the-east"
+      ]
+    },
+    {
+      "id": "spur-ddr",
+      "text": "Mit der Grenze der DDR hat das nichts zu tun. Solche Namen stammen aus dem frühen und hohen Mittelalter.",
+      "see": "The later border shines up for a moment beside the edge and goes out",
+      "facts": [
+        "ow-itz-one-area"
+      ]
+    },
+    {
+      "id": "spur-ausreisser",
+      "text": "Ein paar Lichter stehen auch im Westen, 144 sind es. Titz in Nordrhein-Westfalen gehört dazu, und Schlitz in Hessen.",
+      "see": "Two real town signs in the dark, far from the others",
+      "facts": [
+        "ow-itz-in-the-west"
+      ]
+    },
+    {
+      "id": "spur-merken",
+      "text": "Ein einzelner Name beweist also noch nichts. Aber Tausende, die fast alle in dieselbe Richtung zeigen, sind eine Spur.",
+      "see": "Footprints in snow: one, then a whole track. Drawn",
+      "without_fact": "label"
+    },
+    {
+      "id": "spur-haken",
+      "text": "Wer hat sie hinterlassen?",
+      "see": "The track leads into the dark",
+      "without_fact": "question"
+    },
+    {
+      "id": "schild-umdrehen",
+      "text": "Dafür drehen wir ein Schild um.",
+      "see": "A town sign from behind: screws, rust. A hand takes hold of it. Sound: metal",
+      "without_fact": "transition"
+    },
+    {
+      "id": "schild-boehlitz",
+      "text": "Das hier ist Böhlitz, bei Wurzen. Im Jahr 1222 wird der Name so geschrieben: Buliz. Der Namenforscher Wenzel liest darin ein altes sorbisches Wort, nämlich Bulici, und das heißt: die Leute des Bula.",
+      "see": "The sign Böhlitz turns; on its back the older names, scratched into the metal",
+      "facts": [
+        "ici-becomes-itz"
+      ]
+    },
+    {
+      "id": "schild-bula",
+      "text": "Bula klingt nach einem Spitznamen. Wenzel stellt ihn zu sorbischen Wörtern, die „kullern“ bedeuten oder einen runden Gegenstand.",
+      "see": "A round figure stands in the light of a doorway, drawn, only an outline",
+      "facts": [
+        "ici-becomes-itz"
+      ]
+    },
+    {
+      "id": "schild-bula-rund",
+      "text": "Vielleicht war Bula also ein runder Mann, aber das ist nur unsere Vermutung. Und wenn Wenzel recht hat, steht sein Name noch heute am Ortseingang.",
+      "see": "The outline fades, the sign stays. Two seconds of silence",
+      "without_fact": "guess"
+    },
+    {
+      "id": "schild-leute",
+      "text": "Namen, die so gebaut sind, gehören im altsorbischen Gebiet zu den ältesten slawischen Ortsnamen. Vorne steht ein Mensch, und hinten hängt eine Endung, die seine Leute meint.",
+      "see": "More signs turn over, one after the other; behind each a small group of outlines",
+      "facts": [
+        "itz-people-of"
+      ]
+    },
+    {
+      "id": "schild-bobritz",
+      "text": "Und manchmal streitet die Forschung über einen einzigen Namen. Südlich von Eilenburg lag einmal ein Ort, der Bobritz hieß. Steckt darin eine Gegend voller Biber? Oder ein Mann, der Bobr hieß, und seine Leute?",
+      "see": "A sign with no village behind it, only a field in fog. A beaver looks out of the water; a man stands on the other bank",
+      "facts": [
+        "bobritz-beaver-or-man"
+      ]
+    },
+    {
+      "id": "schild-indizien",
+      "text": "Für die Biber spricht, dass ein Fluss in der Nähe ist. Für den Mann sprechen die Nachbarorte, denn dort stecken auch Leute im Namen. Wenzel neigt zu dem Mann, entschieden ist es aber nicht.",
+      "see": "Light falls on the river, then on the man. Neither goes away",
+      "facts": [
+        "bobritz-beaver-or-man"
+      ]
+    },
+    {
+      "id": "schild-biber",
+      "text": "Vergiss den Biber nicht, er kommt noch einmal wieder.",
+      "see": "The beaver dives. Rings on the water, two seconds of silence",
+      "without_fact": "transition"
+    },
+    {
+      "id": "schild-linie",
+      "text": "In der zweiten Hälfte des ersten Jahrtausends wandern Slawen hier ein. Etwa seit dem achten Jahrhundert bildet sich eine Sprachgrenze heraus, östlich davon slawisch, westlich germanisch.",
+      "see": "Figures with torches come over dark hills; behind them fires are lit, one village after the other",
+      "facts": [
+        "slavic-migration",
+        "elbe-saale-line"
+      ]
+    },
+    {
+      "id": "schild-kante",
+      "text": "Und genau sie ist unsere Kante.",
+      "see": "The fires become the lamps of the map",
+      "facts": [
+        "elbe-saale-line",
+        "ow-itz-one-area"
+      ]
+    },
+    {
+      "id": "schild-saum",
+      "text": "Eine Mauer war sie nie. Man muss sie sich eher als Saum vorstellen, in dem sorbische und fränkische Dörfer dicht nebeneinander lagen.",
+      "see": "Two villages in one valley, a path between them, a light walking from one to the other. Sound: two bells",
+      "facts": [
+        "border-is-a-seam"
+      ]
+    },
+    {
+      "id": "schild-nachbarn",
+      "text": "Wer dort ins Nachbardorf ging, hörte vielleicht schon nach einem kurzen Weg die andere Sprache.",
+      "see": "The light reaches the other village; a door opens",
+      "without_fact": "guess"
+    },
+    {
+      "id": "schild-wehningen",
+      "text": "Nur wenige Kilometer von dem Dorf an der Elbe gibt es einen zweiten Ort mit fast demselben Namen. Der eine heißt Junker Wehningen, der andere Wendisch Wehningen.",
+      "see": "The river at night, two signs on its bank. The second is the sign from the opening",
+      "facts": [
+        "two-wehningen",
+        "rueterberg-was-wendisch-wehningen",
+        "rueterberg-fenced-in"
+      ]
+    },
+    {
+      "id": "schild-verstummt",
+      "text": "Dann verstummt die slawische Sprache, nicht an einem Tag, sondern über Jahrhunderte. Nur in der Lausitz haben die Sorben ihre Sprachen bis heute bewahrt.",
+      "see": "The fires go out slowly, from west to east; one region stays lit. Sound: voices that grow fewer",
+      "facts": [
+        "language-vanished"
+      ]
+    },
+    {
+      "id": "schild-uebrig",
+      "text": "Vielerorts sind also nur die Schilder noch da.",
+      "see": "A single sign in fog",
+      "without_fact": "label"
+    },
+    {
+      "id": "schild-westen",
+      "text": "Und nicht nur im Osten steht so etwas am Ortseingang. Wo ein Ort im Rheinland auf -rath endet oder anderswo auf -rode, da war fast immer einmal Wald. Und in Schleswig-Holstein endet mancher Ort auf -by, weil dort Menschen Dänisch sprachen.",
+      "see": "Real town signs, one cut each: an axe in wood under -rath and -rode, the sea under -by",
+      "facts": [
+        "rode-rath-rade",
+        "by-names"
+      ]
+    },
+    {
+      "id": "schild-falle",
+      "text": "Aber darin steckt eine Falle. Früher hat man aus den Endungen ganze Völker gelesen, aus -ingen die Alemannen und aus -heim die Franken. Die heutige Forschung lehnt das ab.",
+      "see": "An old schoolroom map with tribes in colours; the colours run",
+      "facts": [
+        "endings-are-not-tribes"
+      ]
+    },
+    {
+      "id": "schild-stammbaum",
+      "text": "Eine Endung ist eine Spur, sie ist kein Stammbaum. Unsere Karte zählt Namen und keine Vorfahren.",
+      "see": "People of today walk past a town sign, blurred",
+      "without_fact": "label"
+    },
+    {
+      "id": "schild-haken",
+      "text": "Doch was passiert, wenn jemand aus der Karte trotzdem einen Stammbaum machen will?",
+      "see": "The typewriter from scene 2, one key falls",
+      "without_fact": "question"
+    },
+    {
+      "id": "angriff-zurueck",
+      "text": "Zurück ins Jahr 1937. Zurück zum Brief von Emil Stürtz.",
+      "see": "The letter under a lamp",
+      "without_fact": "transition"
+    },
+    {
+      "id": "angriff-boden",
+      "text": "Die Nationalsozialisten haben ein festes Bild vom Osten, er soll „urgermanischer Boden“ sein. Nur stehen dort Tausende Ortsnamen, die etwas anderes erzählen, weil sie an slawische und baltische Siedler erinnern.",
+      "see": "Night flight low over the lit signs of the east; the words urgermanischer Boden lie over them like a shadow",
+      "facts": [
+        "ur-germanic-soil"
+      ]
+    },
+    {
+      "id": "angriff-zweck",
+      "text": "Das Historische Ortsverzeichnis von Sachsen beschreibt den Zweck ähnlich. Die neuen Namen sollten die slawischen tilgen, damit es so aussieht, als hätten in Sachsen durchgehend Deutsche gesiedelt.",
+      "see": "The signs are wiped, one after the other, by the same grey hand",
+      "facts": [
+        "names-to-hide-slavic-past"
+      ]
+    },
+    {
+      "id": "angriff-sorben",
+      "text": "Dabei leben in der Lausitz noch immer Menschen, die Sorbisch sprechen. Im März 1937 wird die sorbische Organisation Domowina verboten, die Sprache wird aus der Öffentlichkeit verbannt, und sogar das Wort „wendisch“ soll niemand mehr benutzen.",
+      "see": "Lusatia: a house with lit windows, voices singing. The windows go dark, the song breaks off in the middle",
+      "facts": [
+        "domowina-banned",
+        "language-vanished"
+      ]
+    },
+    {
+      "id": "angriff-geheim",
+      "text": "Laut sagen soll man von den neuen Ortsnamen nichts. Man will die Leute nicht verärgern, weil sie an ihrer Heimat hängen.",
+      "see": "A newspaper, columns blacked out. Sound: a radio is switched off",
+      "facts": [
+        "renaming-kept-secret"
+      ]
+    },
+    {
+      "id": "angriff-naundorf",
+      "text": "Dass es dabei nicht um Ordnung geht, sieht man an einem kleinen Vergleich. In Sachsen gibt es über dreißig Orte namens Naundorf, und kein einziger davon wird umbenannt. Aber ein einzelnes Gut, das Jüdenhain heißt, verliert seinen Namen.",
+      "see": "Thirty identical signs, all lit. Far behind them a small one goes out",
+      "facts": [
+        "naundorf-kept"
+      ]
+    },
+    {
+      "id": "angriff-wehrmacht",
+      "text": "Sogar die Wehrmacht hat Bedenken, denn sie braucht Karten, die noch zu gebrauchen sind. Auch diese Bedenken werden zurückgestellt.",
+      "see": "An officer's hand on a map; the names under it change while it points",
+      "facts": [
+        "army-had-doubts"
+      ]
+    },
+    {
+      "id": "angriff-lichter",
+      "text": "Dann gehen die Lichter aus.",
+      "see": "The map of the opening. Lamps die in rows. Four seconds without speech",
+      "without_fact": "transition"
+    },
+    {
+      "id": "angriff-osten",
+      "text": "In Ostpreußen trifft es fast dreitausend Gemeinden und Ortsteile. In Schlesien verlieren rund achtzehnhundert Ortschaften ihren Namen.",
+      "see": "The east lies black. Only the two numbers stand in the dark",
+      "facts": [
+        "renamed-in-the-reich"
+      ]
+    },
+    {
+      "id": "angriff-146",
+      "text": "Weiter westlich, auf dem Gebiet der späteren DDR, zählt der Forscher Gero Lietz 146 Änderungen. Ein anderes Verzeichnis kommt allein für Sachsen auf rund hundert statt 79, allerdings in anderen Grenzen.",
+      "see": "Further west single lamps go out, each with its own small sound",
+      "facts": [
+        "renamed-146",
+        "saxony-about-a-hundred"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "angriff-wie",
+      "text": "Aber wie nimmt man einem Dorf eigentlich seinen Namen?",
+      "see": "One lit sign",
+      "without_fact": "question"
+    },
+    {
+      "id": "werkstatt-druck",
+      "text": "Auf dem Papier geht alles seinen Gang. Der Bürgermeister stellt einen Antrag, und die Gemeinderäte werden angehört. Aber in einem Schreiben vom September 1937 heißt es, der Landrat solle seinen Einfluss nutzen, damit Bedenken rechtzeitig verschwinden, und zwar gemeinsam mit dem Kreisleiter der Partei.",
+      "see": "A council room at night, empty chairs. A man in a coat takes his place at the end of the table. Sound: a chair, a clock",
+      "facts": [
+        "councils-pressed"
+      ]
+    },
+    {
+      "id": "werkstatt-auswahl",
+      "text": "Zum Beispiel so. Im Herbst 1937 braucht das Dorf Dobristroh im Kreis Calau einen neuen Namen, und im Gespräch sind Hirschfeld, Hirschgrube, Braunheide und Braunfelde.",
+      "see": "A table, a lamp, hands without faces. Cards with names are laid down and turned over",
+      "facts": [
+        "dobristroh-freienhufen"
+      ]
+    },
+    {
+      "id": "werkstatt-unauffaellig",
+      "text": "Das klingt alles ganz normal, und das ist auch die Absicht. Die neuen Namen sollen wirken, als wären sie schon immer da gewesen.",
+      "see": "A new sign is painted, then rubbed with dirt until it looks old",
+      "facts": [
+        "new-names-look-old"
+      ]
+    },
+    {
+      "id": "werkstatt-freienhufen",
+      "text": "Am Ende heißt das Dorf Freienhufen, und der Ortschronist schreibt dazu ein Gedicht. Der fremde alte Name, heißt es darin, „ließ die Seele kalt und leer“.",
+      "see": "The sign Freienhufen is screwed on, four turns. The line of the poem is spoken into silence",
+      "facts": [
+        "dobristroh-freienhufen",
+        "freienhufen-reason"
+      ]
+    },
+    {
+      "id": "werkstatt-nachbarn",
+      "text": "Ob die Nachbarn das auch so empfanden, haben wir nicht herausgefunden.",
+      "see": "The old sign lies face down in the grass",
+      "without_fact": "guess"
+    },
+    {
+      "id": "werkstatt-luppa",
+      "text": "Und manchmal wird es absurd. Wendischluppa wird in den Nachbarort Deutschluppa eingemeindet, und dann wird der wendische Name gestrichen. Doch wenn ein Ort Deutschluppa heißt, muss es ja noch ein anderes Luppa geben, ein nicht deutsches. Also streicht man auch das „Deutsch“, und übrig bleibt Luppa.",
+      "see": "Two signs side by side. One is taken down, then the brush comes for half of the other. Sound: almost comic, a brush, a pause",
+      "facts": [
+        "deutschluppa-luppa"
+      ]
+    },
+    {
+      "id": "werkstatt-gero",
+      "text": "Selten ist die Botschaft so offen wie hier: Aus Byhleguhre wird Geroburg. Der Name erinnert an Markgraf Gero, der im Jahr 940 den Bund der Wenden zerschlug. Das Dorf trägt also jetzt den Namen des Siegers.",
+      "see": "The sign Byhleguhre falls. A shadow with a sword passes over the new one",
+      "facts": [
+        "byhleguhre-geroburg",
+        "new-names-look-old"
+      ]
+    },
+    {
+      "id": "werkstatt-nowawes",
+      "text": "Und dann ist da Nowawes. Hier haben sich im achtzehnten Jahrhundert Siedler aus Böhmen niedergelassen, und der Name kommt aus dem Tschechischen, wo er Neuendorf bedeutet. Seit dem 1. April 1938 heißt die Stadt Babelsberg.",
+      "see": "Weavers' houses, low and in rows, drawn. The sign changes in one cut",
+      "facts": [
+        "nowawes-means-new-village",
+        "nowawes-babelsberg"
+      ]
+    },
+    {
+      "id": "werkstatt-biber",
+      "text": "Nur ist Babelsberg selbst ein slawischer Name, und er bedeutet so viel wie Biberberg.",
+      "see": "Water at night. A beaver swims through the picture, unhurried. Three seconds without speech",
+      "facts": [
+        "babelsberg-is-slavic"
+      ]
+    },
+    {
+      "id": "werkstatt-da-ist-er",
+      "text": "Da ist er wieder.",
+      "see": "The beaver looks at us and dives",
+      "without_fact": "transition"
+    },
+    {
+      "id": "werkstatt-sturtzimil",
+      "text": "Und Emil Stürtz, der die Umbenennungen so eifrig vorantreibt? Er soll früher selbst anders geheißen haben, nämlich Sturtzimil. So steht es im Personenlexikon von Ernst Klee, auf Seite 613.",
+      "see": "A thick book, a finger moves down a page and stops. The name is typed, the last letters struck out. Sound: the music stops",
+      "facts": [
+        "stuertz-sturtzimil"
+      ]
+    },
+    {
+      "id": "werkstatt-eine-quelle",
+      "text": "Das ist unsere einzige Spur, eine zweite Quelle haben wir nicht gefunden. Wenn sie stimmt, dann geschah mit den Dörfern wohl dasselbe wie vorher mit seinem eigenen Namen.",
+      "see": "Two names over each other, a village sign beside them",
+      "without_fact": "guess"
+    },
+    {
+      "id": "werkstatt-rueterberg",
+      "text": "Auch außerhalb von Brandenburg geht es weiter. Am 9. September 1938 ist in Mecklenburg das Dorf an der Elbe an der Reihe. Aus Wendisch Wehningen wird Rüterberg.",
+      "see": "The river, the sign from the opening. This time we see the old name go. Four seconds without speech",
+      "facts": [
+        "rueterberg-was-wendisch-wehningen"
+      ]
+    },
+    {
+      "id": "werkstatt-haken",
+      "text": "Hat denn niemand Nein gesagt?",
+      "see": "The empty village street",
+      "without_fact": "question"
+    },
+    {
+      "id": "nein-thueringen",
+      "text": "Doch. Schau nach Thüringen, wo der Gauleiter schon seit 1936 auf neue Namen drängt. Am Ende wird dort aus solchen Gründen kein einziger Ort umbenannt.",
+      "see": "Thuringia from above, all lamps lit; a hand reaches for a switch and does not press it",
+      "facts": [
+        "thuringia-changed-none"
+      ]
+    },
+    {
+      "id": "nein-gutachten",
+      "text": "Zwei Beamte haben das verhindert, der Direktor der Staatsarchive und ein Landrat. Ihr Mittel waren Gutachten und Berichte, und die waren äußerst diplomatisch und geschickt formuliert.",
+      "see": "Two men at desks, drawn as outlines; paper piles up until the door no longer opens",
+      "facts": [
+        "thuringia-changed-none"
+      ]
+    },
+    {
+      "id": "nein-kleid",
+      "text": "In Merseburg schreibt der Regierungspräsident Robert Sommer im März 1939 einen Brief. Ein Name, findet er, darf nicht „wie ein altes Kleid“ gewechselt werden. Wer nur rein germanische Namen gelten lässt, müsste in der Mitte und im Osten des Reichs weit mehr als die Hälfte ändern, sogar Berlin.",
+      "see": "An old dress on a hanger in an empty room, moving in a draught",
+      "facts": [
+        "sommer-letter"
+      ]
+    },
+    {
+      "id": "nein-karte",
+      "text": "Wenn man die Namen immer wieder ändert, dann stehen spätere Generationen eines Tages verständnislos vor einer alten Karte, weil sie mit ihr keine Erinnerung mehr verbindet.",
+      "see": "A child in front of a large old map; the names on it fade",
+      "facts": [
+        "sommer-old-map"
+      ]
+    },
+    {
+      "id": "nein-guentersmark",
+      "text": "Kurz darauf verlieren zwei Gemeinden bei Delitzsch ihre Namen, Güntheritz und Rackwitz. Seit dem 1. April 1939 heißen sie zusammen Güntersmark. Doch es gibt Proteste, auch Sommer setzt sich ein, und neununddreißig Tage später ist Güntersmark wieder verschwunden.",
+      "see": "Two signs become one. A calendar loses its leaves, thirty-nine of them, and the new sign is gone",
+      "facts": [
+        "guentersmark",
+        "sommer-letter"
+      ]
+    },
+    {
+      "id": "nein-saultitz",
+      "text": "In Saultitz bei Meißen wehren sich die Leute selbst. 1937 wird ihr Ortsname gestrichen, aber sie sind so widerspenstig, dass er im November 1938 zurückkommt.",
+      "see": "A village street. One figure stands before the sign, then ten, then all. The sign is screwed back on",
+      "facts": [
+        "saultitz-refused"
+      ]
+    },
+    {
+      "id": "nein-helden",
+      "text": "Waren die Beamten also Helden? Vorsicht, denn im selben Brief schreibt Sommer, in „völkisch gefährdeten Gebieten“ könne man einzelne Namen durchaus ändern, wenn auch mit größter Vorsicht.",
+      "see": "Sommer's letter again; the lamp swings, and the other sentence comes into the light",
+      "facts": [
+        "sommer-letter"
+      ]
+    },
+    {
+      "id": "nein-landraete",
+      "text": "Und die Landräte in Brandenburg, die nichts ändern wollten, so wie der im Osthavelland? Bei etlichen findet Lietz Zurückhaltung und Desinteresse. Ob sie die Pläne absichtlich scheitern ließen, bleibt offen.",
+      "see": "The desk of the Landrat; the envelope lies there unopened",
+      "facts": [
+        "landraete-uninterested"
+      ]
+    },
+    {
+      "id": "nein-schulterzucken",
+      "text": "Vielleicht hat manchen Namen also kein Mut gerettet, sondern ein Schulterzucken.",
+      "see": "Photo: the sign of Kartzow today, dated",
+      "without_fact": "guess"
+    },
+    {
+      "id": "danach-stuertz",
+      "text": "Und der Mann, der den Brief geschrieben hat? Emil Stürtz wird im April 1945 als vermisst gemeldet, zwölf Jahre später erklärt man ihn für tot.",
+      "see": "An empty chair at the typewriter; the lamp goes out. Sound: far thunder",
+      "facts": [
+        "stuertz-missing",
+        "letter-1937"
+      ]
+    },
+    {
+      "id": "danach-frage",
+      "text": "Jetzt könnten die Dörfer ihre Namen zurückholen. Aber tun sie das auch?",
+      "see": "The sign Rüterberg, dust on it",
+      "without_fact": "question"
+    },
+    {
+      "id": "danach-quote",
+      "text": "In Sachsen meistens ja, denn dort kehren von hundert geänderten Namen fast achtzig zurück. In Brandenburg, dem Land von Emil Stürtz, ist es nur ungefähr jeder vierte.",
+      "see": "Lamps come back on in Saxony, fast. In Brandenburg only here and there",
+      "facts": [
+        "names-restored"
+      ]
+    },
+    {
+      "id": "danach-warum",
+      "text": "In Sachsen beschließt es meistens der Landtag. In Brandenburg geschieht es meist stillschweigend, wenn überhaupt, und so heißt Geroburg einfach wieder Byhleguhre, ohne dass es dazu einen amtlichen Beschluss gibt.",
+      "see": "A parliament votes; far away a man carries an old sign out of a barn and hangs it up at night",
+      "facts": [
+        "fifteen-wanted-the-new-name",
+        "byhleguhre-back"
+      ]
+    },
+    {
+      "id": "danach-siegel",
+      "text": "Manchmal hängt es dort am Zufall, zum Beispiel daran, ob das alte Siegel noch da ist.",
+      "see": "A drawer is pulled open: an old seal. Another drawer: empty",
+      "facts": [
+        "old-seal-decides"
+      ]
+    },
+    {
+      "id": "danach-neue",
+      "text": "Und viele Menschen sind selbst neu hier. Sie sind aus dem Osten geflohen oder vertrieben worden, und mit den alten Ortsnamen verbindet sie nichts.",
+      "see": "Photo: a refugee trek of 1945, dated. Handcarts pass a town sign nobody looks at",
+      "facts": [
+        "newcomers-no-link"
+      ]
+    },
+    {
+      "id": "danach-fuenfzehn",
+      "text": "Dann gibt es Orte, die gar nicht zurückwollen. Fünfzehn Gemeinden im Kreis Weißwasser-Görlitz sprechen sich klar für den neuen Namen aus, und Horka zum Beispiel möchte lieber Wehrkirch bleiben. Die Behörden in Dresden ignorieren das, und so heißt es wieder Horka.",
+      "see": "A meeting, hands go up for the new name. A letter from Dresden, a stamp. The old sign is put back",
+      "facts": [
+        "fifteen-wanted-the-new-name"
+      ]
+    },
+    {
+      "id": "danach-wem",
+      "text": "Wem gehört ein Ortsname? Denen, die ihn einmal gegeben haben? Denen, die heute dort wohnen? Oder dem Staat?",
+      "see": "Three signs, three groups of outlines, one after the other",
+      "without_fact": "question"
+    },
+    {
+      "id": "danach-junker",
+      "text": "Und die neuen Behörden stören sich an anderen Wörtern. Junker Wehningen, der Nachbar des Dorfes an der Elbe, verliert 1947 das „Junker“, weil nichts mehr an die alten Herren erinnern soll.",
+      "see": "The two signs on the river from scene 4. In the first one the word Junker is painted over",
+      "facts": [
+        "two-wehningen",
+        "rueterberg-fenced-in"
+      ]
+    },
+    {
+      "id": "danach-wendisch",
+      "text": "Dass Rüterberg nicht mehr ausdrücklich an die slawische Vergangenheit erinnert, stört die Behörden offenbar nicht.",
+      "see": "The second sign, untouched",
+      "facts": [
+        "rueterberg-was-wendisch-wehningen"
+      ]
+    },
+    {
+      "id": "danach-adlig",
+      "text": "Drei Jahre später trifft es das Wort „adlig“. Aus Adlig Dubrau wird 1950 einfach Dubrau.",
+      "see": "The word Adlig drops off the sign and lies in the grass",
+      "facts": [
+        "adlig-dubrau"
+      ]
+    },
+    {
+      "id": "danach-karl-marx",
+      "text": "Und dann geht das größte Licht auf -itz aus. Am 10. Mai 1953 verkündet Ministerpräsident Otto Grotewohl: „Von nun an trägt diese Stadt den stolzen und verpflichtenden Namen Karl-Marx-Stadt.“ Vorher hieß sie Chemnitz.",
+      "see": "Photo: Grotewohl speaking, June 1953, dated. A crowd's applause, cut off",
+      "facts": [
+        "karl-marx-stadt",
+        "chemnitz-largest-itz"
+      ]
+    },
+    {
+      "id": "danach-krockow",
+      "text": "Christian Graf von Krockow hat dafür eine Erklärung. Je gewalttätiger und darum kurzlebiger ein Regime, „desto größer sein Drang zum Taufen und Umtaufen“. Als könnten Namen es vor dem Umsturz schützen.",
+      "see": "Signs change faster and faster, one regime's paint over the other's. Then stillness",
+      "facts": [
+        "regimes-rename"
+      ]
+    },
+    {
+      "id": "danach-haken",
+      "text": "Und das Dorf an der Elbe? Dorthin müssen wir jetzt zurück.",
+      "see": "The river in the dark. A searchlight goes on",
+      "without_fact": "transition"
+    },
+    {
+      "id": "zaun-grenze",
+      "text": "Nach Kriegsende wird Rüterberg über Nacht zum Grenzdorf. Auf drei Seiten liegt die britische Zone.",
+      "see": "The tongue of land from above; the river around it turns into a line",
+      "facts": [
+        "rueterberg-border-village"
+      ]
+    },
+    {
+      "id": "zaun-1952",
+      "text": "Ab 1952 wird schärfer kontrolliert. Mehrere Familien müssen ihre Häuser räumen und werden umgesiedelt, und am Ufer wächst ein Zaun.",
+      "see": "Lit windows go dark, one house after the other. Posts are driven in. Sound: hammer blows",
+      "facts": [
+        "rueterberg-border-village"
+      ]
+    },
+    {
+      "id": "zaun-1967",
+      "text": "1967 kommt der zweite Zaun, und jetzt ist das Dorf ganz eingeschlossen. Wer hier wohnt, muss am Tor den Ausweis zeigen. Ab 23 Uhr bleibt es zu, bis zum Morgengrauen.",
+      "see": "Photo: the remains of the real fence and the watchtower, dated. Then the gate of the opening falls shut",
+      "facts": [
+        "rueterberg-fenced-in"
+      ]
+    },
+    {
+      "id": "zaun-1988",
+      "text": "1988 bekommt Rüterberg noch einmal einen neuen Zaun, einen stabileren. Für die Leute im Dorf ist das eine Provokation.",
+      "see": "Photo: the yellow sign of the soldier taking aim, dated. New mesh is pulled tight",
+      "facts": [
+        "rueterberg-fence-1988"
+      ]
+    },
+    {
+      "id": "zaun-kosten",
+      "text": "Rund elf Millionen Mark soll er gekostet haben, für ein Dorf mit etwa hundertfünfzig Menschen.",
+      "see": "The new fence from above, a bright ring around a few dark roofs",
+      "facts": [
+        "rueterberg-fence-cost",
+        "rueterberg-fenced-in"
+      ]
+    },
+    {
+      "id": "zaun-antrag",
+      "text": "Und so beantragt Hans Rasenberger im Oktober 1989 in Ost-Berlin eine Einwohnerversammlung. Sie wird bewilligt, für den 8. November.",
+      "see": "A form, a stamp, the calendar of the opening",
+      "facts": [
+        "rueterberg-fence-1988"
+      ]
+    },
+    {
+      "id": "blatt-raum",
+      "text": "Da sind wir wieder. Neunzig Rüterberger, ein Offizier, ein Polizeichef und ein Blatt Papier.",
+      "see": "The meeting of the opening, the same picture, the same clock",
+      "facts": [
+        "rueterberg-meeting"
+      ]
+    },
+    {
+      "id": "blatt-schweiz",
+      "text": "Rasenberger hat sich schon vor Jahren mit der Schweiz und ihren Dorfgemeinschaften beschäftigt. Und nun steht auf dem Blatt, dass Rüterberg sich seine eigenen Gesetze geben soll.",
+      "see": "The sheet turns towards us at last",
+      "facts": [
+        "rueterberg-meeting"
+      ]
+    },
+    {
+      "id": "blatt-warten",
+      "text": "Und dann entscheiden sie.",
+      "see": "Faces as outlines, the officer's cap, the clock. Four seconds without speech",
+      "without_fact": "transition"
+    },
+    {
+      "id": "blatt-ja",
+      "text": "Alle stimmen zu.",
+      "see": "Ninety hands. Sound: chairs, then a breath",
+      "facts": [
+        "rueterberg-meeting",
+        "village-republic"
+      ]
+    },
+    {
+      "id": "blatt-republik",
+      "text": "Sie wollen sich nicht länger bevormunden lassen. Ihr Dorf ist jetzt eine Dorfrepublik.",
+      "see": "Photo: Hans Rasenberger with the flag of the village, May 1990, dated. Music opens",
+      "facts": [
+        "village-republic"
+      ]
+    },
+    {
+      "id": "blatt-mauer",
+      "text": "Und schon am nächsten Tag öffnet sich in Berlin die Grenze.",
+      "see": "Film: the open border near Lübeck, November 1989, named and dated. Car horns, voices. Four seconds without speech",
+      "facts": [
+        "village-republic"
+      ]
+    },
+    {
+      "id": "blatt-noch-zu",
+      "text": "Nur am Dorftor geht die Kontrolle noch mehrere Tage weiter. Wer in der DDR lebt, darf jetzt in den Westen reisen, aber immer noch nicht nach Rüterberg.",
+      "see": "The gate, still shut, a guard's lamp",
+      "facts": [
+        "rueterberg-still-closed"
+      ]
+    },
+    {
+      "id": "blatt-wachen",
+      "text": "Irgendwann werden die Wachen klammheimlich abgezogen, und dann ist auch das Tor verschwunden.",
+      "see": "The lamp goes out. The gate stands open, then only the road is there. Two seconds of silence",
+      "facts": [
+        "rueterberg-guards-gone"
+      ]
+    },
+    {
+      "id": "blatt-titel",
+      "text": "Seit 1991 darf das Dorf seinen Titel offiziell tragen. Und den hat sich diesmal kein Gauleiter ausgedacht und kein Ministerpräsident, sondern das Dorf selbst.",
+      "see": "Photo: the real town sign, Rüterberg, Dorfrepublik 1967-1989",
+      "facts": [
+        "village-republic-title",
+        "village-republic"
+      ]
+    },
+    {
+      "id": "blatt-chemnitz",
+      "text": "Im Frühjahr 1990 werden auch die Karl-Marx-Städter gefragt. Sechsundsiebzig Prozent stimmen für den alten Namen, und das größte Licht auf -itz geht wieder an: Chemnitz.",
+      "see": "Photo: the car window with the sticker Ich bin ein Chemnitzer, April 1990, dated. Then the lamp on the map",
+      "facts": [
+        "chemnitz-vote",
+        "chemnitz-largest-itz"
+      ]
+    },
+    {
+      "id": "ende-65",
+      "text": "Und die übrigen? Von den 146 Änderungen aus der NS-Zeit galten 2004 noch immer 65, also fast jede zweite.",
+      "see": "The map of today; 65 white lamps among the yellow ones",
+      "facts": [
+        "sixty-five-remain"
+      ]
+    },
+    {
+      "id": "ende-rueterberg",
+      "text": "Rüterberg ist eine davon. Wendisch Wehningen hat niemand wieder eingeführt.",
+      "see": "The old name shines through the sign once more, very faintly",
+      "facts": [
+        "rueterberg-was-wendisch-wehningen",
+        "sixty-five-remain"
+      ]
+    },
+    {
+      "id": "ende-kein-antrag",
+      "text": "Nach 1989, schreibt Lietz, gab es keinen einzigen Antrag, eine davon rückgängig zu machen. Er hat das im Jahr 2004 geschrieben.",
+      "see": "An empty letter tray, dust in the light",
+      "facts": [
+        "no-application-after-1989"
+      ]
+    },
+    {
+      "id": "ende-stand",
+      "text": "Vielleicht hat sich seitdem etwas geändert, das haben wir nicht geprüft.",
+      "see": "The tray, a little longer",
+      "without_fact": "guess"
+    },
+    {
+      "id": "ende-zuhause",
+      "text": "Und vermutlich denkt in Freienhufen kaum jemand an 1937, wenn er am Ortsschild vorbeifährt. Es ist wohl einfach der Name von zu Hause.",
+      "see": "A car passes the sign Freienhufen in the evening, a light goes on in a house",
+      "without_fact": "guess"
+    },
+    {
+      "id": "ende-strasse",
+      "text": "Ganz weg ist der alte Name trotzdem nicht, denn seit 1992 gibt es in Freienhufen eine Dobristroher Straße.",
+      "see": "A street sign: Dobristroher Straße",
+      "facts": [
+        "dobristroher-strasse"
+      ]
+    },
+    {
+      "id": "ende-liste",
+      "text": "Und die Liste aus dem Osthavelland? Bötzow steht heute noch auf der Karte, und Kartzow auch.",
+      "see": "Photo: the real town signs, today",
+      "facts": [
+        "letter-names-today",
+        "osthavelland-names"
+      ]
+    },
+    {
+      "id": "ende-antwort",
+      "text": "Wer hat also Angst vor einem Ortsschild? Vielleicht jeder, der behaupten will, dass vor ihm niemand da war. Denn das Schild widerspricht ihm, ganz still, jeden Tag.",
+      "see": "One sign alone in the dark, as at the end of the opening. Then day breaks behind it for the first time in the film. Three seconds of silence",
+      "without_fact": "guess"
+    },
+    {
+      "id": "ende-bula",
+      "text": "Bula hat uns wohl nicht mehr hinterlassen als einen Namen, und vielleicht ist nicht einmal der ganz sicher. Aber nach so langer Zeit ist das schon viel.",
+      "see": "The sign Böhlitz in the first sun; the round outline beside it for a moment",
+      "without_fact": "guess"
+    },
+    {
+      "id": "ende-du",
+      "text": "Und jetzt du. Achte einmal auf das nächste Ortsschild, an dem du vorbeikommst, und zwar nicht auf den ganzen Namen, sondern nur auf die letzten Buchstaben.",
+      "see": "A road in the morning, through the windscreen",
+      "without_fact": "transition"
+    },
+    {
+      "id": "ende-schluss",
+      "text": "Wie endet dein Ort?",
+      "see": "A town sign comes closer, too bright to read. Black",
+      "without_fact": "question"
+    }
+  ]
+}
