@@ -1,0 +1,425 @@
+{
+  "title": "Krieg in der Toga: zweite Fassung, nach den zehn Regeln",
+  "language": "de",
+  "beats": [
+    {
+      "id": "auftakt-wald",
+      "text": "In der Ebene des Po, im Norden Italiens, marschiert ein römisches Heer auf einer Straße in den Wald hinein. Sein Befehlshaber hat es eilig, und niemand ist vorausgegangen, um den Weg zu erkunden. Dann brechen von allen Seiten gallische Krieger zwischen den Bäumen hervor, und viele Römer sterben, bevor der Rest ins offene Land entkommt.",
+      "see": "A road between two dark woods; a long red column goes in; the trees on both sides fill with blocks",
+      "facts": [
+        "manlius-ambushed-in-the-woods"
+      ]
+    },
+    {
+      "id": "auftakt-fern",
+      "text": "Rom ist seit kurzem im Krieg mit Karthago, aber diese Angreifer sind keine Karthager. Hannibal ist noch weit weg, auf der anderen Seite der Alpen. Und doch hilft ihm dieser Überfall, denn er bringt den Plan durcheinander, mit dem Rom diesen Krieg führen will.",
+      "see": "The map widens: the wood by the Po, then the Alps, and far behind them, small, Hannibal's banner",
+      "facts": [
+        "manlius-ambushed-in-the-woods",
+        "boii-revolt-polybius",
+        "scipios-legions-sent-to-the-rescue",
+        "goldsworthy-meant-to-go-on"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge drei: Krieg in der Toga.",
+      "see": "The title over the folds of a white toga",
+      "facts": [
+        "toga-peace-or-war"
+      ]
+    },
+    {
+      "id": "toga-frage",
+      "text": "Einige Monate vorher, gegen Ende des Winters, stehen fünf ältere Männer aus Rom vor dem Rat von Karthago. Hannibal hat Sagunt zerstört, eine Stadt unter Roms Schutz. Nun wollen sie wissen, ob er das im Auftrag seiner Stadt getan hat.",
+      "see": "The hall of the council in Carthage, five figures in white before the crowded benches",
+      "facts": [
+        "livy-five-old-envoys",
+        "goldsworthy-who-led-the-last-embassy",
+        "saguntum-in-romes-faith"
+      ]
+    },
+    {
+      "id": "toga-antwort",
+      "text": "Die Karthager halten schon die Frage für falsch. Wer Hannibal einen Befehl gegeben hat, gehe nur sie selbst etwas an. Es komme allein darauf an, ob er Sagunt angreifen durfte, und in dem Vertrag, der den letzten Krieg beendet hat, sei Sagunt nicht geschützt.",
+      "see": "One man rises on the benches; the text of a treaty is read out, and read out again",
+      "facts": [
+        "livy-five-old-envoys",
+        "polybius-carthage-pleads-the-treaty"
+      ]
+    },
+    {
+      "id": "toga-ebro",
+      "text": "Dann gibt es noch einen zweiten Vertrag, nach dem kein karthagisches Heer den Fluss Ebro überschreiten darf. Von ihm wollen die Karthager überhaupt nichts hören, denn den habe Hannibals Vorgänger geschlossen, ohne sie zu fragen. Rom selbst habe schließlich auch einmal einen Vertrag verworfen, weil sein Volk ihm nicht zugestimmt hatte.",
+      "see": "On the map the line of the Ebro lights up and fades; a second scroll is pushed aside",
+      "facts": [
+        "livy-five-old-envoys",
+        "polybius-carthage-pleads-the-treaty",
+        "ebro-treaty-polybius"
+      ]
+    },
+    {
+      "id": "toga-krieg",
+      "text": "Auf diese Gründe geht der älteste der Gesandten nicht mehr ein. In der Falte seiner Toga, sagt er, trage er den Frieden und den Krieg, und sie sollten bestimmen, was davon er hierlässt. Das Oberhaupt der Stadt antwortet, das könne er selbst entscheiden. Er wählt den Krieg. Da rufen viele im Saal, dass sie den Krieg annehmen.",
+      "see": "The hand on the fold of cloth; it opens; the whole hall is on its feet",
+      "facts": [
+        "toga-peace-or-war",
+        "polybius-carthage-pleads-the-treaty"
+      ]
+    },
+    {
+      "id": "plan-rom",
+      "text": "Wie Rom diesen Krieg führen will, steht bald fest. Publius Scipio, einer der beiden Konsuln, soll mit seinen Legionen nach Spanien, wo Hannibal steht. Der andere Konsul soll über Sizilien nach Afrika übersetzen und Karthago selbst bedrohen. Zur See ist Rom weit überlegen, denn es hat ungefähr doppelt so viele große Kriegsschiffe.",
+      "see": "Two arrows leave Rome, one west to Spain, one south over Sicily to Carthage",
+      "facts": [
+        "scipio-consul",
+        "hoyos-why-invade-italy",
+        "scipio-lands-at-massalia"
+      ]
+    },
+    {
+      "id": "plan-bleiben",
+      "text": "Hannibal kann sich ausrechnen, was ihm droht. Bleibt er in Spanien, dann schlägt er dort wohl jedes römische Heer. Aber während er in Spanien siegt, können die Römer in Afrika landen, Karthago einschließen und die Stadt aushungern.",
+      "see": "New Carthage in winter; the southern arrow grows and closes round Carthage",
+      "facts": [
+        "hoyos-why-invade-italy"
+      ]
+    },
+    {
+      "id": "plan-maenner",
+      "text": "Selbst wenn er jeden Angriff abwehrt, ist der Krieg damit nicht zu Ende. Roms Vorrat an Männern ist fast unerschöpflich, und so kann es immer neue Heere schicken, bis Karthago keine Kraft mehr hat. Beenden kann Hannibal diesen Krieg nur, wenn er ihn zu den Römern trägt.",
+      "see": "Red blocks fall at the coast of Spain, and behind them new ones already stand",
+      "facts": [
+        "hoyos-why-invade-italy"
+      ]
+    },
+    {
+      "id": "plan-bund",
+      "text": "In Italien ist Rom von Verbündeten umgeben, und viele von ihnen hat es einst mit Gewalt zu Verbündeten gemacht. Schlägt Hannibal die Römer vor deren Augen und behandelt er sie selbst gut, dann wechseln vielleicht einige die Seite. Mit jedem von ihnen würde Rom schwächer und Hannibal stärker.",
+      "see": "Italy as a net of towns tied to Rome; one thread lights up and begins to loosen",
+      "facts": [
+        "hoyos-why-invade-italy"
+      ]
+    },
+    {
+      "id": "plan-weg",
+      "text": "Also will er nach Italien, und zwar über Land. Auf diesem Weg liegen der Ebro, die Pyrenäen, das ganze südliche Gallien und zuletzt die Alpen. So will jede der beiden Seiten den Krieg ins Land der anderen tragen.",
+      "see": "The way lights up piece by piece: river, mountains, river, and at last a white wall",
+      "facts": [
+        "gades-vows-to-hercules",
+        "messengers-to-the-celts",
+        "pass-hard-not-impossible",
+        "scipio-consul"
+      ]
+    },
+    {
+      "id": "winter-boten",
+      "text": "Aber kommt ein ganzes Heer überhaupt über die Alpen? Schon vor der Kriegserklärung hat Hannibal Boten zu den Kelten geschickt, die in den Bergen und in der reichen Ebene am Po leben. Die Kelten am Po hassen die Römer, denn ihr eigener Krieg gegen Rom liegt erst wenige Jahre zurück. Hannibal verspricht ihnen alles, was sie wollen, weil er ohne sie in Italien nicht kämpfen zu können glaubt.",
+      "see": "Small riders leave New Carthage and vanish into the white of the Alps",
+      "facts": [
+        "messengers-to-the-celts",
+        "hoyos-agents-to-the-gauls",
+        "pass-hard-not-impossible"
+      ]
+    },
+    {
+      "id": "winter-heim",
+      "text": "Im Winter lässt er seine spanischen Soldaten nach Hause gehen. Der nächste Feldzug werde sie weit weg führen, sagt er ihnen, und niemand wisse, wann sie ihre Familien wiedersehen. Als der Frühling beginnt, kehren sie ausgeruht zurück.",
+      "see": "Blocks leave the camp in all directions; the snow goes from the hills; they come back",
+      "facts": [
+        "gades-vows-to-hercules"
+      ]
+    },
+    {
+      "id": "winter-tausch",
+      "text": "Dann sichert er, was er zurücklassen muss, denn die Römer könnten auch in Afrika landen. Fast sechzehntausend Spanier schickt er dorthin, und dafür holt er Afrikaner nach Spanien. Fern von der Heimat, so die Überlegung, bleiben beide treu.",
+      "see": "Two columns of ships pass each other in the strait",
+      "facts": [
+        "africa-spain-troop-exchange",
+        "gades-vows-to-hercules"
+      ]
+    },
+    {
+      "id": "winter-bruder",
+      "text": "Spanien selbst vertraut er seinem Bruder Hasdrubal an, der genauso heißt wie der ermordete Vorgänger. Er bekommt mehr als zwölftausend Mann zu Fuß, eine kleine Flotte und einundzwanzig Elefanten. Das wissen wir so genau, weil Hannibal die Zahlen später in Italien auf eine Bronzetafel schreiben ließ. Wohl schon jetzt ist geplant, dass der Bruder eines Tages mit frischen Truppen nachkommt.",
+      "see": "A second banner beside Hannibal's; ships, foot, twenty-one grey shapes gather behind it",
+      "facts": [
+        "hasdrubal-21-elephants",
+        "hoyos-why-invade-italy",
+        "hasdrubals-murder-told-two-ways",
+        "lacinium-bronze-tablet"
+      ]
+    },
+    {
+      "id": "winter-gades",
+      "text": "Bevor er aufbricht, reist Hannibal nach Gades, dem heutigen Cádiz, und löst ein, was er dem Gott Herkules gelobt hat. Als Neunjähriger hat er an einem Altar geschworen, niemals ein Freund der Römer zu sein. Jetzt steht der Krieg gegen sie bevor, und er verspricht dem Gott neue Gaben, wenn auch dieses Unternehmen gelingt.",
+      "see": "An altar by the ocean; for a moment a boy's hand lies on it",
+      "facts": [
+        "gades-vows-to-hercules",
+        "oath-at-the-altar"
+      ]
+    },
+    {
+      "id": "winter-antwort",
+      "text": "Endlich kommen die Boten aus den Alpen zurück. Die Kelten sind bereit und warten auf ihn. Der Weg über die Alpen sei mühsam und schwierig, melden sie, aber nicht unmöglich.",
+      "see": "The small riders come out of the white again; in the plain of the Po lights go on",
+      "facts": [
+        "pass-hard-not-impossible"
+      ]
+    },
+    {
+      "id": "winter-rede",
+      "text": "Jetzt sagt Hannibal seinem Heer offen, dass es gegen Rom geht. Die Römer hätten verlangt, dass man ihn ausliefert und alle seine Offiziere dazu. Er erzählt von dem fruchtbaren Land, in das er sie führen will, und von den Freunden, die dort auf sie warten. Als er sieht, wie begeistert die Männer sind, nennt er ihnen den Tag des Aufbruchs.",
+      "see": "Hannibal on a step before the full camp; arms go up block after block",
+      "facts": [
+        "pass-hard-not-impossible",
+        "messengers-to-the-celts"
+      ]
+    },
+    {
+      "id": "werber-spanien",
+      "text": "Noch bevor Hannibal aufbricht, sucht auch Rom Verbündete. Die fünf Gesandten sind von Karthago gleich nach Spanien weitergefahren, und zuerst nehmen die Bargusier sie freundlich auf, weil sie genug von der Herrschaft Karthagos haben. Danach kommen sie zum Volk der Volkianer.",
+      "see": "A small white group lands in the north-east of Spain; one people after the other lights up",
+      "facts": [
+        "livy-bargusii-tired-of-punic-rule",
+        "livy-five-old-envoys",
+        "hasdrubal-21-elephants",
+        "livy-tribes-beyond-the-ebro"
+      ]
+    },
+    {
+      "id": "werber-volkianer",
+      "text": "Dort antwortet ihnen der Älteste im Rat und fragt, ob sie sich nicht schämen. Die Karthager hätten in Sagunt einen Feind vernichtet, Rom aber habe dort einen Verbündeten verraten, und das sei schlimmer. Freunde sollten die Römer suchen, wo noch niemand von Sagunt gehört hat.",
+      "see": "A ring of men round a fire; an old man points to the south, where smoke still stands",
+      "facts": [
+        "volciani-turn-rome-away"
+      ]
+    },
+    {
+      "id": "werber-gallien",
+      "text": "Diese Antwort spricht sich in ganz Spanien herum, und von da an hört Rom in keinem Rat mehr ein freundlicheres Wort. Also ziehen die Gesandten nach Gallien weiter und bitten dort, Hannibal nicht durchzulassen. Da bricht ein solches Gelächter aus, dass die Alten ihre jungen Männer kaum beruhigen können. Niemand will den Krieg ins eigene Land holen, nur damit er Italien verschont.",
+      "see": "The lights in Spain go out one by one; a crowd of armed men, heads thrown back",
+      "facts": [
+        "volciani-turn-rome-away",
+        "livy-gauls-laugh-at-the-envoys"
+      ]
+    },
+    {
+      "id": "werber-massilia",
+      "text": "Erst in Massilia, dem heutigen Marseille, treffen sie wieder auf Freunde, und dort erfahren sie, dass Hannibal ihnen zuvorgekommen ist. Er hat die Gallier längst für sich gewonnen. Ganz sicher kann aber auch Hannibal nicht sein, denn sie bleiben nur zahm, solange ihre Fürsten immer wieder Gold bekommen.",
+      "see": "The harbour of Massilia; along the way to the Rhone small heaps of gold already shine",
+      "facts": [
+        "livy-massilia-knows-of-the-gold"
+      ]
+    },
+    {
+      "id": "werber-heim",
+      "text": "Als die Gesandten wieder in Rom sind, wartet die ganze Stadt auf den Krieg. Dort heißt es, Hannibal habe den Ebro schon überschritten.",
+      "see": "The white group enters Rome; at the edge of the map the line of the Ebro is broken",
+      "facts": [
+        "livy-massilia-knows-of-the-gold"
+      ]
+    },
+    {
+      "id": "ebro-heer",
+      "text": "Begonnen hat dieser Marsch im späten Frühjahr. Von Neukarthago aus ist Hannibal an der Küste entlang nach Norden gezogen, bis er am Ebro steht, an der Grenze aus dem Vertrag. Neunzigtausend Mann zu Fuß und zwölftausend Reiter folgen ihm.",
+      "see": "The army as one long column up the coast; it stops at the river; the number stands beside it",
+      "facts": [
+        "goldsworthy-late-spring",
+        "army-at-the-ebro",
+        "ebro-treaty-polybius",
+        "livy-dream-at-the-ebro"
+      ]
+    },
+    {
+      "id": "ebro-traum",
+      "text": "Später erzählt man sich, dass er hier einen Traum hat. Ein junger Mann, der aussieht wie ein Gott, will ihn im Auftrag Jupiters nach Italien führen, und Hannibal darf sich dabei nicht umdrehen. Eine Weile gehorcht er, dann ist die Neugier stärker. Hinter ihm wälzt sich eine riesige Schlange durchs Land und reißt Bäume und Büsche nieder, und ihr folgt mit Donner ein Unwetter.",
+      "see": "Night by the river; a light goes ahead; behind the sleeper the woods bend and break",
+      "facts": [
+        "livy-dream-at-the-ebro"
+      ]
+    },
+    {
+      "id": "ebro-deutung",
+      "text": "Das sei die Verwüstung Italiens, sagt der Führer, und Hannibal solle weitergehen und nicht länger fragen. Polybius hält von solchen Geschichten nichts. Um über die Alpen zu kommen, brauchte Hannibal keinen Gott, sondern Führer, die das Land kannten.",
+      "see": "The storm fades into plain morning light; three columns go over the river",
+      "facts": [
+        "livy-dream-at-the-ebro",
+        "polybius-no-divine-guide",
+        "livy-three-columns"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "marsch-tempo",
+      "text": "Zwischen dem Ebro und den Pyrenäen leben Völker, die sich ihm nicht freiwillig unterwerfen. Für einen langen Feldzug hat er keine Zeit, wenn er noch in diesem Jahr nach Italien kommen will. Also treibt er seine Männer hart an und lässt Städte im Sturm nehmen, auch wenn das viele von ihnen das Leben kostet. Nach vielleicht einem Monat sind mindestens vier Völker eingeschüchtert.",
+      "see": "Three columns strike up the valleys at once; towns go dark; the number of the army begins to fall",
+      "facts": [
+        "goldsworthy-month-beyond-the-ebro",
+        "army-at-the-ebro",
+        "polybius-four-tribes"
+      ]
+    },
+    {
+      "id": "marsch-hanno",
+      "text": "Wirklich sicher ist das Land damit nicht. Elftausend Mann bleiben deshalb hier, und ihr Befehlshaber soll besonders auf die Bargusier achten, die Roms Gesandte so freundlich empfangen haben. Auch das schwere Gepäck lässt Hannibal zurück, damit das Heer schneller vorankommt.",
+      "see": "One block stays behind at the foot of the mountains with a park of carts; the rest goes on, narrower",
+      "facts": [
+        "hanno-rules-north-of-the-ebro",
+        "polybius-sent-home-by-design",
+        "baggage-left-with-hanno",
+        "goldsworthy-month-beyond-the-ebro",
+        "goldsworthy-twenty-thousand-lost",
+        "livy-bargusii-tired-of-punic-rule"
+      ]
+    },
+    {
+      "id": "marsch-umkehr",
+      "text": "Auf dem Weg über die Pyrenäen machen plötzlich dreitausend Mann kehrt. Es sind Karpetaner, Männer aus dem Volk, das Hannibal am Tajo geschlagen hat. Weniger der Krieg schreckt sie als der lange Weg und die Alpen, die sie für unüberwindlich halten. Holt er sie mit Gewalt zurück, dann könnte das auch die anderen gegen ihn aufbringen.",
+      "see": "A pass road; a piece of the column turns round and walks down against the stream",
+      "facts": [
+        "carpetani-turn-back",
+        "livy-seven-thousand-sent-home",
+        "polybius-battle-on-the-tagus",
+        "livy-hermandica-and-arbocala"
+      ]
+    },
+    {
+      "id": "marsch-list",
+      "text": "Livius erzählt, wie Hannibal sich mit einer List hilft. Er tut so, als hätte er die Karpetaner selbst entlassen, und schickt noch mehr als siebentausend andere nach Hause, die ebenfalls genug haben. Bei Polybius dagegen zwingt ihn niemand dazu. Hannibal lässt dort von sich aus elftausend Mann heimkehren, damit er in Spanien Freunde hat und alle anderen hoffen, eines Tages auch nach Hause zu dürfen.",
+      "see": "Blocks leave the column in good order and wave; beside the road two plates with two numbers",
+      "facts": [
+        "livy-seven-thousand-sent-home",
+        "polybius-sent-home-by-design"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "marsch-zahl",
+      "text": "Mit neunzigtausend Mann zu Fuß ist Hannibal über den Ebro gegangen, mit fünfzigtausend verlässt er die Pyrenäen. Selbst wenn man alle abzieht, die zurückbleiben sollten oder heimgehen durften, fehlen noch immer etwa zwanzigtausend. Einige sind gefallen, die meisten sind wohl zurückgeblieben oder davongelaufen. Wer jetzt noch dabei ist, der ist durch die ständigen Kämpfe hart geworden.",
+      "see": "The squares of the army from Ebro to pass; the missing ones stay as pale outlines on the road",
+      "facts": [
+        "army-at-the-ebro",
+        "army-over-the-pyrenees",
+        "goldsworthy-twenty-thousand-lost",
+        "polybius-sent-home-by-design"
+      ]
+    },
+    {
+      "id": "po-staedte",
+      "text": "Währenddessen beginnt der Krieg in Italien, ohne dass ein Karthager dort ist. In der Ebene am Po gründet Rom zwei Städte, Placentia und Cremona, und treibt den Bau ihrer Mauern voran. In jede sollen sechstausend Siedler ziehen, und die Ebene, in der sie Land bekommen, gehört den Galliern.",
+      "see": "The plain of the Po: two square towns rise on both sides of the river, red on foreign ground",
+      "facts": [
+        "colonies-placentia-cremona",
+        "livy-boii-revolt-over-colonies"
+      ]
+    },
+    {
+      "id": "po-boier",
+      "text": "Eines dieser gallischen Völker sind die Boier. Als ihr Krieg gegen Rom zu Ende ging, mussten sie Geiseln geben, und nun warten sie seit langem auf eine Gelegenheit. Bei Livius bringen vor allem die neuen Städte sie zum Aufstand, bei Polybius ist es die Nachricht, dass Hannibal kommt. Sie schlagen los, obwohl Rom noch immer ihre Geiseln hat, und die Insubrer ziehen mit.",
+      "see": "The Boii's land lights up; a messenger's track comes over the Alps; then the second people lights up",
+      "facts": [
+        "boii-revolt-polybius",
+        "livy-boii-revolt-over-colonies",
+        "boii-seize-the-land-commissioners"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "po-mutina",
+      "text": "Die Siedler fliehen in die Stadt Mutina, und mit ihnen drei hohe Beamte, die das Land verteilen sollten. Vor der Stadt kommt es zu einem Gespräch, für das die Boier den Römern Sicherheit versprechen. Doch sie brechen ihr Wort. Bei Polybius sind es die drei Beamten, die sie festnehmen, und gegen sie wollen die Boier ihre eigenen Geiseln eintauschen.",
+      "see": "People run through the fields to a gate; later three figures come out of it, and the ring closes round them",
+      "facts": [
+        "boii-seize-the-land-commissioners",
+        "boii-revolt-polybius"
+      ]
+    },
+    {
+      "id": "po-wald",
+      "text": "Als der Prätor Lucius Manlius davon hört, packt ihn der Zorn. Er bricht sofort mit seinem Heer nach Mutina auf und lässt die Straße nicht erkunden. So führt er seine Männer auf jene Straße in den Wald, an der die Boier schon auf ihn warten.",
+      "see": "The road of the opening, now with its name; the column goes in under the trees",
+      "facts": [
+        "manlius-ambushed-in-the-woods"
+      ]
+    },
+    {
+      "id": "po-dorf",
+      "text": "Nach schweren Verlusten kämpft sich der Rest mit Mühe ins offene Land durch. Bei Livius führt die Straße danach noch einmal durch Wald, und die Gallier fallen über das Ende der Kolonne her. Am Ende sitzen die Überlebenden in einem Dorf am Po fest, und die Zahl der Feinde ringsum wächst jeden Tag.",
+      "see": "A few red blocks in a village at the river; round it the ring gets thicker",
+      "facts": [
+        "manlius-ambushed-in-the-woods",
+        "brixian-gauls-aid-romans"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "rom-legionen",
+      "text": "In Rom ist man gerade dabei, die Legionen für Spanien aufzustellen. Nun kommt die Nachricht, dass eine ganze Legion eingeschlossen ist, und zwar in Italien. Der Senat zögert nicht lange. Truppen, die für den Kampf gegen Hannibal bestimmt waren, marschieren jetzt an den Po.",
+      "see": "The western arrow from Rome stops, bends, and runs north to the Po",
+      "facts": [
+        "scipios-legions-sent-to-the-rescue",
+        "colonies-placentia-cremona"
+      ]
+    },
+    {
+      "id": "rom-zeit",
+      "text": "Scipio, der nach Spanien soll, fehlen damit seine Männer, und er muss neue ausheben. Das kostet ihn Zeit, und solange er in Italien wartet, marschiert Hannibal.",
+      "see": "An empty camp outside Rome; far in the west the green column moves on",
+      "facts": [
+        "scipios-legions-sent-to-the-rescue",
+        "goldsworthy-meant-to-go-on",
+        "scipio-consul"
+      ]
+    },
+    {
+      "id": "gallien-angst",
+      "text": "Auch Hannibal hat es jetzt mit Galliern zu tun, die zu den Waffen greifen. Sie haben gehört, dass er die Völker in Spanien unterworfen und dort Truppen zurückgelassen hat, und fürchten, dass es ihnen ebenso ergeht. Bei der Stadt Ruscino sammeln sich mehrere Stämme, bereit zum Kampf.",
+      "see": "Where the Pyrenees meet the sea: the column comes down, and before it blocks gather round a town",
+      "facts": [
+        "livy-gifts-open-the-way-at-ruscino"
+      ]
+    },
+    {
+      "id": "gallien-gast",
+      "text": "Einen Kampf fürchtet Hannibal weniger als den Zeitverlust. Er lässt den Fürsten sagen, dass er als Gast gekommen sei und nicht als Feind. Sein Schwert werde er erst in Italien ziehen, wenn sie ihn ließen. Die Fürsten kommen in sein Lager, nehmen seine Geschenke gern an und lassen das ganze Heer in Frieden vorbeiziehen.",
+      "see": "Chiefs ride into the camp; gold goes from hand to hand; the blocks open a lane for the column",
+      "facts": [
+        "livy-gifts-open-the-way-at-ruscino"
+      ]
+    },
+    {
+      "id": "gallien-ernte",
+      "text": "Es ist Spätsommer, und das Korn am Weg ist reif oder schon geerntet. Das Heer kann von dem Land leben, durch das es zieht, und muss weniger mittragen. Sein schweres Gepäck hat es in Spanien gelassen, und so kommt es schnell voran.",
+      "see": "Yellow fields on both sides of the road, the column light and long",
+      "facts": [
+        "goldsworthy-living-off-the-harvest",
+        "scipio-thinks-hannibal-far",
+        "army-over-the-pyrenees",
+        "baggage-left-with-hanno",
+        "goldsworthy-twenty-thousand-lost"
+      ]
+    },
+    {
+      "id": "see-konsul",
+      "text": "Endlich hat auch Scipio genug Männer und segelt mit sechzig Kriegsschiffen nach Westen, immer an der Küste entlang. In der Nähe von Massilia geht er an der Mündung der Rhone an Land. Er hat gehört, dass Hannibal in den Pyrenäen ist. Weil das Gelände dort schwierig ist und viele Stämme dazwischen leben, glaubt er ihn noch weit weg.",
+      "see": "Sixty ships along the coast; the anchor falls at the river mouth; a dotted ring where he thinks Hannibal is",
+      "facts": [
+        "scipio-lands-at-massalia",
+        "scipio-thinks-hannibal-far",
+        "scipios-legions-sent-to-the-rescue"
+      ]
+    },
+    {
+      "id": "see-ende",
+      "text": "Doch Hannibal ist nicht mehr in den Pyrenäen. Er steht schon an der Rhone, nur wenige Tagesmärsche nördlich von den Römern. Viele Gallier hat er unterwegs mit Geschenken für sich gewonnen. Jetzt liegt der Strom vor ihm, und drüben wartet ein Volk in Waffen, das ihn nicht herüberlassen will.",
+      "see": "The dotted ring is empty; up the river the green column reaches the bank; on the far side, block beside block",
+      "facts": [
+        "scipio-thinks-hannibal-far",
+        "scipio-lands-at-massalia",
+        "volcae-hold-the-far-bank",
+        "goldsworthy-meant-to-go-on",
+        "livy-gifts-open-the-way-at-ruscino"
+      ]
+    }
+  ]
+}
