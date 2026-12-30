@@ -10,12 +10,12 @@ Scheduled cloud agents that keep the knowledge base sound and growing, and (once
 
 What holds for each of them:
 
-1. **Set up.** Node 22.18 or later, else stop and say so. `npm ci`. The run does not have the library's place: set `HANNIBAL_LIBRARY=/mnt/project-files/library` for the series whose books lie in this project, today Hannibal's. If that library cannot be read, stop, unless the routine says it needs none.
+1. **Set up.** Node 22.18 or later, else stop and say so. `npm ci`. The run does not have the library's place: set `HANNIBAL_LIBRARY=/mnt/project-files/library` if that folder exists. Read and Verify run in the Hannibal project, where Hannibal's books lie, and stop if it cannot be read. Propose, Showrunner and Dramaturg run in the project Quality_Manager, without the books.
 2. **One at a time.** Leave out a series whose pull request from this routine's earlier run is still open. If none is left, stop.
 3. **Read what the routine names,** and for each series first its start page ([AGENTS.md](../AGENTS.md)) with the blueprint it names; what stands there wins over this page. Otherwise this page and the pages it links win over anything a run remembers.
 4. **Independent judges.** Facts are judged by a fresh `fact-verifier` agent that gets only the path of the packet, written outside the repository. If that type is missing, a general agent gets the body of `.claude/agents/fact-verifier.md`, word for word. Tell it to paraphrase passages marked `private`, never to quote them. If a verdict is refused because a hash was copied wrongly, ask again for that fact alone.
 5. **The owner's books.** Their words go only into `HANNIBAL_LIBRARY/words/FACT.json`, never into git, an issue or a pull request.
-6. **Before the pull request**, `npm run check` and `npm test` pass with the library set. Paste the check's output, because GitHub cannot read the books. Commit (never `--no-verify`), push, label `routine`. If nothing changed, no pull request.
+6. **Before the pull request**, `npm run check` and `npm test` pass, for Read and Verify with the library set. These two paste the check's output, because GitHub cannot read the books. Commit (never `--no-verify`), push, label `routine`. If nothing changed, no pull request.
 7. **Never:** push to `main`, merge, run `sign` or `release`, write `content/checks/` or `content/releases/`, write `content/verdicts/` except through `npm run verdict`, set `checked`, change a locked object, invent a quotation or a citation. Each routine writes only what its section names.
 8. **The final message** has five lines or fewer: what was done, the links, what failed or was skipped.
 
@@ -87,7 +87,7 @@ Decided on 6 Dec 2026 ([decisions](decisions.md), [facts and library](features/f
 
 ## Propose: daily, after Read
 
-Decided by the owner on 7 Dec 2026 ([decisions](decisions.md), [#121](https://github.com/ChrisKre/hannibal-studio/issues/121)); built in [#124](https://github.com/ChrisKre/hannibal-studio/issues/124). A run of its own, right after Read, so that Read stays one job and the proposals see the night's facts. **Switched on 7 Dec 2026 (owner), daily at 05:07 Berlin** (after Read at 03:31, before Verify at 05:41), as a scheduled task of the project (`trig_01FQyuR8kcQTtJog38DdDAsv`). It needs no library for outlines; it writes no script beats (owner, 17 Dec 2026).
+Decided by the owner on 7 Dec 2026 ([decisions](decisions.md), [#121](https://github.com/ChrisKre/hannibal-studio/issues/121)); built in [#124](https://github.com/ChrisKre/hannibal-studio/issues/124). A run of its own, right after Read, so that Read stays one job and the proposals see the night's facts. **Switched on 7 Dec 2026 (owner), daily at 05:07 Berlin** (after Read at 03:31, before Verify at 05:41), as a scheduled task. It needs no library: a passage from a book it knows by the fact's claim alone; it writes no script beats (owner, 17 Dec 2026).
 
 New facts never rewrite the story silently: this run turns every episode that new facts have not reached into a proposal, and the size rule decides what merges itself.
 
@@ -134,7 +134,7 @@ Hard rules, besides AGENTS.md: write only `content/series/plan.json` (and issues
 
 ## Dramaturg: weekly
 
-Decided by the owner on 17 Dec 2026 ([decisions](decisions.md)). Switched on 22 Dec 2026: Saturdays 07:23 Berlin, after the Showrunner. It needs the library to read a passage where an order or a cause matters. Role: [dramaturg](../.claude/skills/dramaturg/SKILL.md); format: [content](features/series-story/formats.md#beat-sheets-contentbeatsheetsepisodejson).
+Decided by the owner on 17 Dec 2026 ([decisions](decisions.md)). Switched on 22 Dec 2026: Saturdays 07:23 Berlin, after the Showrunner. It runs without the library: where an order or a cause rests on a book passage it cannot read, the pull request names the fact, and the sheet claims no more than the fact says. Role: [dramaturg](../.claude/skills/dramaturg/SKILL.md); format: [content](features/series-story/formats.md#beat-sheets-contentbeatsheetsepisodejson).
 
 1. Read [AGENTS.md](../AGENTS.md), [workflow](workflow.md), the [series brief](series-brief.md), [storytelling](storytelling.md) and the role.
 2. The series brief is Hannibal's alone; Caesar has his [five rules](../series/caesar/README.md#story).
