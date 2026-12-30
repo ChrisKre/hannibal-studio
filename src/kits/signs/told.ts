@@ -467,6 +467,37 @@ function veil(q: Tell): Box {
   return b;
 }
 
+// ---- Date, place and caption: a strip that lies still over the running map ----------------------------------------------
+
+/**
+ * A line of the scene's `texts` on the same parchment: a date or place runs out to the right from its spot, a caption opens from its
+ * middle. `k`: how far it is out, 0 to 1; `t`: seconds of the scene. It hardly moves, because it stands while others speak.
+ */
+export function strip(ctx: Ctx, l: Look, text: string, date: boolean, at: Point, u: number, k: number, t: number): void {
+  if (k <= 0.002) return;
+  // Dates keep the letters of the names on the map.
+  const font: Look = date ? { ...l, name: `${l.name}, date`, lettering: { ...l.lettering, text: { font: "Cinzel", weight: 700, size: 1, spacing: 0.04, capitals: true } } } : l;
+  const row: Row = { role: "text", text, size: date ? 19 : 23 };
+  const n = { sign: { sign: "word" } } as SignNow;
+  const q: Tell = { ctx, l: font, n, u, seed: 0, put: () => { throw new Error("a strip has its own place"); } };
+  const h = date ? 36 : 42;
+  const w = Math.round(lineWidth(q, row) + 2 * 32);
+  const x = clamp(at[0] / u - (date ? 0 : w / 2), 8, ctx.canvas.width / u - 8 - w);
+  const y = at[1] / u - h / 2;
+  const d = desk({ x: x * u, y: y * u, w: w * u, h: h * u }, u, 24, []);
+  const seed = [...text].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
+  const [a, b] = [x - d.left, x - d.left + w];
+  const on = hang({ held: date ? 0.2 : 0.7, free: 1.5, long: 360, pass: 5.2, bend: 1.2 }, a, b, t, seed);
+  const open = ease(k);
+  const [from, to] = date ? [a, a + w * open] : [a + (w / 2) * (1 - open), b - (w / 2) * (1 - open)];
+  drape(d.x, parchment(q, w, h, 0, "both"), a, y - d.top, on, u, from, to);
+  light(d.x, on, from, to, u, 2);
+  drape(d.x, ink(q, row, w, h, l.surfaces.bubble.text, date ? 0 : 0.3), a, y - d.top, on, u, from, to);
+  const r = (3 + 6 * (1 - open)) * Math.min(1, (1 - open) * 8);
+  for (const end of date ? [to] : [from, to]) roll(d.x, end, y - d.top + on(end), h, r, u);
+  d.lay(ctx, SHADOW);
+}
+
 // ---- Which draws what ------------------------------------------------------------------------------------------------
 
 /** What `told` can name. A region stays free on the land, the small map keeps its page. */
