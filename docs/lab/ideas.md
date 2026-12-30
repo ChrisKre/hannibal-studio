@@ -29,7 +29,7 @@
 | 17 | [The drowned land](#17-the-drowned-land) | New series | L | Medium | New |
 | 18 | [Troops worked out man by man](#18-troops-worked-out-man-by-man) | Animation | M to L | Medium | **Picked** 30 Dec 2026, issue #835; other weapons and horse are explored further |
 | 19 | [Hannibal as an animated figure](#19-hannibal-as-an-animated-figure) | Animation | M | High | **Dropped** 30 Dec 2026 |
-| 20 | [Horse, arrows, spears, elephants](#20-horse-arrows-spears-elephants) | Animation | M to L | Medium | **Tested** 30 Dec 2026, waits for the owner |
+| 20 | [Horse, arrows, spears, elephants](#20-horse-arrows-spears-elephants) | Animation | M to L | Medium | **Picked** 30 Dec 2026: horse, javelins, elephants, issue #862; formations are explored further |
 
 ## Tested
 
@@ -98,6 +98,7 @@
 
 - **In one sentence:** the movement of idea 18 carries horses, elephants, long spears and everything that is thrown, each as a body with weight, and the order still says who holds, who breaks and who turns.
 - **Asked by the owner** on 30 December 2026 ([#841](https://github.com/ChrisKre/hannibal-studio/issues/841)): "horse against foot, what else? Different weapons: arrows, spears etc?"
+- **The owner's answer,** 30 December 2026: build horse, javelins and elephants ([#862](https://github.com/ChrisKre/hannibal-studio/issues/862)), and explore the formations of each army in the lab.
 - **Horse against foot.** Rider and horse are half a ton that cannot stop or turn at once. Before men who stand, the horse brakes, swerves or rears, and the rider throws and comes again; where men run, it rides in. Same charge, two orders: in the first the horses refused 48, 44 and 48 times in two charges (three versions), in the second 21 to 24 of 24 riders got in.
 - **Things that fly.** Each leaves a hand, falls as a stone falls and meets a shield, a man or the ground, where it stays. Of 48 to 52 javelins 38 to 45 struck shields. The number of dead stays the order's.
 - **Long spear against sword.** The swordsman waits outside the points, rushes in and is stopped (43 to 47 times) or gets past them (37 to 47 blows). From far away one hardly sees the difference; the weakest of the four.
