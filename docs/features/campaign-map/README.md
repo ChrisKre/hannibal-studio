@@ -255,7 +255,9 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 
 ![The Rhône film's signs, before in the medieval book and now on the ribbon](evidence/ribbon.jpg)
 
-**The ribbon** unrolls from the banner, folds back for each further line and carries the source small on its last fold. It moves in the wind, from west to east, and is blown away when its sentence ends. It needs about a second and a half to be read out in full, so a sign of less than three seconds is too short for it. The wind and the way it folds are invented.
+**The ribbon** leaves the top of the pole and runs over the flag, or to the left where the scene wants it there; where the picture has no room above, it stands beside the flag. It unrolls, folds back for each further line and carries the source small on its last fold. It moves in the wind, from west to east, and is blown away when its sentence ends. It needs about a second and a half to be read out in full, so a sign of less than three seconds is too short for it. The wind and the way it folds are invented.
+
+![Speech from the top of the pole, to the right over the flag and to the left](evidence/ribbon-pole.jpg)
 
 **Date, place and caption** stand on a strip of the same parchment, which hardly moves: a date runs out to the right, a caption opens from its middle. Dates keep the letters of the names on the map.
 
