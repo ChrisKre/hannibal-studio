@@ -197,10 +197,11 @@ export function bodyOf(s: Scene, id: string, t: number, wide: number, on: Footin
   }
   return { men: mine, others: [...rest], leader };
 }
-/** Points on the commander where he stands on the map, a little within what he covers. */
+/** Points on the commander's banner where he stands on the map: up its pole, and over the strip and the cloth that fly to the east of it. */
 export function portrait(l: LeaderStand): Pair[] {
   const { x, y } = outline([], l)!;
   // As close to one another upwards as sideways, so that a click between two of them still means him.
-  const rows = Math.ceil((2.5 * (y[1] - y[0])) / (x[1] - x[0]));
-  return Array.from({ length: rows }, (_, i) => (i + 0.3) / rows).flatMap((v) => [0.15, 0.5, 0.85].map((u): Pair => [x[0] + u * (x[1] - x[0]), y[0] + v * (y[1] - y[0])]));
+  const step = 0.36 * l.side;
+  const [up, along] = [Math.floor((0.95 * (y[1] - y[0])) / step), Math.floor((x[1] - l.x) / step)];
+  return Array.from({ length: up + 1 }, (_, i) => i).flatMap((i) => Array.from({ length: i > 1 && i < 0.8 * up ? along : 1 }, (_, k): Pair => [l.x + k * step, y[0] + i * step]));
 }

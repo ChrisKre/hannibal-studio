@@ -7,7 +7,7 @@
 import style from "../../data/block-style.json" with { type: "json" };
 import { battleBlocks, inBattle, LENGTH, siegeOf, wallOf, battlePlaces } from "./battle.ts";
 import { type Dust, dustAt, type Trodden, trodden } from "./dust.ts";
-import { bannerFoot, COMMANDERS, type LeaderStand, leaderWide } from "../kits/banner/index.ts";
+import { bannerFoot, COMMANDERS, type LeaderStand, leaderWide, swingOf } from "../kits/banner/index.ts";
 import { standGroup, standKits } from "../kits/ground.ts";
 import { groupKit } from "../kits/index.ts";
 import { manning, raisedOn, rampartPlaces } from "../kits/rampart/ground.ts";
@@ -936,8 +936,9 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
       const g = scene.file.groups.find((g) => g.id === n.group)!;
       if (g.men) {
         const wide = 1280 * mpu;
+        const now: Pair = [n.x, n.y];
         const leader = on.map ? leaderAt(scene, g, n, t, wide, on, speed) : null;
-        if (leader) leaders.push(leader);
+        if (leader) leaders.push({ ...leader, swing: swingOf((ago) => (ago ? was(track, t - ago, now, t) : now), wide) });
         if (on.map && m.troops === "men") {
           const list = marching(scene, g, n, t, wide, on);
           trods.push(...trodOf(scene, on, wayOf(scene, g, n, wide, on), t, n.alpha));

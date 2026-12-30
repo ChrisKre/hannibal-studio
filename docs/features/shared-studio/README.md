@@ -40,7 +40,7 @@ In it so far: `growth` (`growth`: [built-up land that rises year by year](#a-cit
 
 **The cities** (scene list `cities`, folder `src/kits/cities/`) are called by name too, because a city stands in the land: the ground opens for its hill. `index.ts` works out the hill, the walls and the houses, `draw.ts` draws them. Which cities there are and what each looks like is the series' own, in `data/city-plans.json`.
 
-**The commanders' banners** (`leader` of an army, folder `src/kits/banner/`) are called by name, because a banner goes with its army: `index.ts` says how large it is, how its cloth moves and where its foot stands, `draw.ts` draws it. Who has one stands in `data/block-style.json`, or in the `leaders` of the series' own settings.
+**The commanders' banners** (`leader` of an army, folder `src/kits/banner/`) are called by name, because a banner goes with its army: `index.ts` says how large it is, how far its cloth lags and where its foot stands, `cloth.ts` how the cloth lies in the wind of `src/kits/wind.ts`, `draw.ts` draws it. Who has one stands in `data/block-style.json`, or in the `leaders` of the series' own settings.
 
 **The trail** (folder `src/kits/trail/`) has no list in a scene file: it comes with every army that marches. `index.ts` works out how bare the ground is from the ways walked, `ground.ts` colours the map's ground with it. **The wake** behind ships (`src/kits/wake/`) comes by itself in the same way: `index.ts` lays the dashes, `draw.ts` draws them.
 

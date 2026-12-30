@@ -10,7 +10,9 @@ import { readGround } from "../src/map/ground-pack.ts";
 import { blockGround, footing, type Footing } from "../src/scene/block-ground.ts";
 import { marching, notInBlocks, planAt } from "../src/scene/blocks.ts";
 import type { Men } from "../src/scene/counts.ts";
-import { bannerFoot, clothAt, COMMANDERS } from "../src/kits/banner/index.ts";
+import { FLAG, flagAt, PIECES } from "../src/kits/banner/cloth.ts";
+import { bannerFoot, COMMANDERS, swingOf } from "../src/kits/banner/index.ts";
+import { gustAt } from "../src/kits/wind.ts";
 import { outline, sharesAt, standing } from "../src/scene/host.ts";
 import { type Group, momentOf, resolve, type SceneFile, type Script } from "../src/scene/model.ts";
 
@@ -124,10 +126,9 @@ test("Leaders: the banner moves only while the army goes, and one nobody has dra
   const at = (t: number) => planAt(s, open, t).leaders[0]!;
   assert.deepEqual([at(1).go, at(28).go, at(2).name, at(2).number], [0, 0, "Fabius", ""]);
   assert.ok(at(13).go > 0.5);
-  for (const [who, { side }] of Object.entries(COMMANDERS)) {
-    assert.ok(existsSync(new URL(`../data/portraits/${who}-banner.webp`, import.meta.url)), `${who} has no cloth: python3 scratch/blocks/portrait.py ${who}`);
+  for (const [who, { from }] of Object.entries(COMMANDERS)) {
+    if (from) assert.ok(existsSync(new URL(`../data/portraits/${who}-face.webp`, import.meta.url)), `${who} has no face: python3 scratch/blocks/portrait.py ${who}`);
     assert.ok(existsSync(new URL(`../content/entities/${who}.json`, import.meta.url)), `${who} is no entity`);
-    assert.ok(Object.hasOwn(style.banner.cloth, side), `${who}: no cloth for the side ${side}`);
   }
 });
 
@@ -160,19 +161,41 @@ test("Host: on the map over time each army stands closed beside its spot, on lan
   assert.ok(p[1] < q[0] || q[1] < p[0] || p[3] < q[2] || q[3] < p[2], "the two do not cross");
 });
 
-test("Banner: the portrait keeps its shape on the march, and the foot does not hop from summit to summit", () => {
-  // The camera looks down on the banner, so a move towards it shows as a stretch; the portrait ends 0.92 of the cloth's width under its bar.
-  const slant = Math.tan(((style.camera_degrees - style.banner.lean_degrees) * Math.PI) / 180);
-  const at = (x: number, d: number, t: number) => {
-    const [dx, dz] = clothAt(x, d, style.banner.wind.march, t);
-    return [x + dx, -d + dz * slant] as const;
-  };
-  const seen: number[][] = [];
-  for (let t = 0; t < 20; t += 0.1) {
-    const [a, b, c] = [at(-0.4, 0.05, t), at(-0.4, 0.92, t), at(0.4, 0.92, t)];
-    seen.push([a[1] - b[1], c[0] - b[0], a[0] - b[0], c[1] - b[1]]);
+test("Banner: the cloth keeps its length in every wind, the portrait hardly moves, and the free end waves", () => {
+  const [nu, nv] = PIECES;
+  for (const wind of [0.25, 0.5, 1]) for (const swing of [[0, 0], [-0.6, 0], [0.8, 0.3]] as const) {
+    const ends: number[] = [];
+    for (let t = 0; t < 12; t += 0.25) {
+      const p = flagAt({ t, wind, gust: gustAt(t, 5), swing, seed: 5 });
+      const at = (i: number, j: number) => p.slice(3 * (i * (nv + 1) + j), 3 * (i * (nv + 1) + j) + 3);
+      const far = (a: Float32Array, b: Float32Array) => Math.hypot(a[0]! - b[0]!, a[1]! - b[1]!, a[2]! - b[2]!);
+      // Along the middle, where nothing is taken in: as long as it was woven.
+      let long = 0;
+      for (let i = 0; i < nu; i++) long += far(at(i, nv / 2), at(i + 1, nv / 2));
+      assert.ok(Math.abs(long - FLAG.long) < 1e-3, `${long}`);
+      // The field with the portrait, beside the pole, stays as high as it is and nearly as wide.
+      assert.ok(Math.abs(far(at(14, 0), at(14, nv)) - FLAG.tall) < 0.12);
+      assert.ok(at(26, nv / 2)[0]! - at(2, nv / 2)[0]! > 0.85 * 24 * (FLAG.long / nu), "the portrait is seen from the front");
+      ends.push(at(nu, nv / 2)[2]!);
+    }
+    assert.ok(Math.max(...ends) - Math.min(...ends) > 0.05, "the free end waves");
   }
-  for (const i of [0, 1, 2, 3]) assert.ok(Math.max(...seen.map((q) => q[i]!)) - Math.min(...seen.map((q) => q[i]!)) < 0.03, `measure ${i}`);
+  assert.deepEqual(flagAt({ t: 3, wind: 0.5, gust: 0.4, swing: [0, 0], seed: 1 }), flagAt({ t: 3, wind: 0.5, gust: 0.4, swing: [0, 0], seed: 1 }));
+});
+
+test("Banner: what hangs loose stays back when the army sets off, swings past when it halts, and comes to rest", () => {
+  const wide = 480000;
+  /** Stands, goes east from second 5 to 10 at the pace of a march, stands. */
+  const x = (t: number) => 0.014 * wide * Math.max(0, Math.min(5, t - 5));
+  const at = (t: number) => swingOf((ago) => [x(t - ago), 0], wide);
+  assert.deepEqual(at(4).map(Math.abs), [0, 0]);
+  assert.ok(at(5.5)[0] < -0.2, "back when it sets off");
+  assert.ok(at(10.5)[0] > 0.2, "on when it halts");
+  assert.ok(Math.abs(at(14.5)[0]) < 0.1, "at rest again");
+  for (let t = 4; t < 15; t += 1 / 24) assert.ok(Math.abs(at(t + 1 / 24)[0] - at(t)[0]) < 0.12, `no jump at ${t}`);
+});
+
+test("Banner: the foot does not hop from summit to summit", () => {
   // Over the hills between the Ebro and the Pyrenees: how far it rises and sinks on the way, in widths of the cloth.
   const land = readGround(new URL("..", import.meta.url).pathname, "campaign")!;
   const on = footing(blockGround(land.stage, land.relief, land.rivers));

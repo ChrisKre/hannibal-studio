@@ -90,7 +90,6 @@ test("Sides of a series: the settings of Caesar's give its peoples colours, a st
   assert.deepEqual([c.colours.helvetii.top, c.colours.helvetii.stripe, c.colours.aedui.top, c.colours.aedui.stripe], [style.sides.gauls.top, undefined, style.sides.gauls.top, style.sides.rome.top]);
   for (const [who, l] of Object.entries<{ side: string }>(c.leaders)) {
     assert.ok(c.sides.includes(l.side), who);
-    assert.ok(existsSync(join(ROOT, "data", "portraits", `${who}-banner.webp`)), `${who} has no cloth: python3 scratch/blocks/portrait.py --series caesar ${who}`);
     assert.ok(existsSync(join(ROOT, "series", "caesar", "content", "entities", `${who}.json`)), `${who} is no entity`);
   }
 });

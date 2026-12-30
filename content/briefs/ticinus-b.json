@@ -1,0 +1,4459 @@
+{
+  "format": 1,
+  "script": "ticinus-b",
+  "episode": "ticinus",
+  "version": 1,
+  "fidelity": "board",
+  "changes": [
+    {
+      "version": 1,
+      "what": "First storyboard of episode 5: eight scenes, seven cuts, two maps, nothing drawn. The pictures are sketches.",
+      "answers": []
+    }
+  ],
+  "approved": null,
+  "ideas": [
+    {
+      "id": "strength-squares-across-episodes",
+      "state": "used",
+      "beats": [
+        "alpen-zahl"
+      ]
+    }
+  ],
+  "header": {
+    "stages": [
+      {
+        "stage": "po-west",
+        "beats": "Scene 1, auftakt-konsul to auftakt-junge",
+        "why": "The opening: a consul in a ring, and nobody moves."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 2, titel to staunen-rom",
+        "why": "Two armies that thought each other far away come into one plain."
+      },
+      {
+        "stage": "po-west",
+        "beats": "Scene 3, plan-scipio to ring-lohn",
+        "why": "The bridge, the march, then the ring of the prisoners."
+      },
+      {
+        "stage": "po-west",
+        "beats": "Scene 4, ring-scipio to sohn-sklave",
+        "why": "The battle from the first dust to the pale second telling."
+      },
+      {
+        "stage": "po-west",
+        "beats": "Scene 5, rueckzug-nacht to verrat-boier",
+        "why": "The retreat, then the betrayal in the night."
+      },
+      {
+        "stage": "po-west",
+        "beats": "Scene 6, flucht-trebia to flucht-korn",
+        "why": "The second flight, and the corn."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 7, rom-ausreden to rom-marsch",
+        "why": "What Rome makes of it."
+      },
+      {
+        "stage": "po-west",
+        "beats": "Scene 8, rom-hannibal to rom-hannibal",
+        "why": "Hannibal chooses the field of episode 6."
+      }
+    ],
+    "theme": "Block style, signs in the medieval book. No drawn scene: the prisoners, the lamb and the betrayal are told by small men.",
+    "light": "The low sun. Given by a source: the night of the retreat and the two hours before dawn at Placentia. Everything else is assumed and marked on its card. The day of the battle has dust, not weather.",
+    "counters": "Small men everywhere. The Numidians wear Carthage's green; the Gauls wear blue on both sides, also in Scipio's army, so that the betrayal is seen before it is told.",
+    "standards": "Hannibal and Scipio face each other as portraits for the first time. The young Scipio stays unnamed until the beat sohn-name.",
+    "effects": "One fight that decides something: the cavalry battle, 75 to 90 seconds, longer than its words. The opening is its middle, seen without names.",
+    "needs": [
+      "The ground between Ticinus and Trebia (built for the sketches, not yet in the studio); episode 6 needs it as well",
+      "A portrait of the young Scipio; a portrait or letter for Sempronius",
+      "Riders who get off and fight on foot; riders who go round a line through dust",
+      "Men in chains, a fight of two single men, single persons close up",
+      "A bridge of boats that is built, walked on and drifts away",
+      "The strength column that shrinks (begun in episode 3)",
+      "A rival telling and a memory shown paler than what happens",
+      "Coins, sacks of corn, a gate that opens",
+      "Small places that change sides one by one"
+    ],
+    "open": [
+      "The field of the battle is not known; ours lies between the Ticinus and the Po",
+      "The place of Scipio's camp by Placentia is ours; it has to lie west of the Trebia for the later flight to make sense",
+      "The river courses are today's; the lower Trebia is painted onto the sketches by hand, because the built ground lacks it",
+      "The views of the field, the ring and the camp are 4 to 11 km wide"
+    ]
+  },
+  "beats": [
+    {
+      "id": "auftakt-konsul",
+      "made_from": "69cf9146e6b5",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 1. The field between Ticinus and Po, 8 km wide",
+        "end": "The same: the camera stands still",
+        "why": "The opening shows the middle of the battle; scene 4 comes back to this very picture"
+      },
+      "happens": "A ring of green horsemen turns round a few red ones. In the middle one red rider hangs in his saddle. At the edge of the picture a red squadron stands and does not move.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "feinde",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "A ring round the consul",
+          "facts": [
+            "son-saves-father"
+          ]
+        },
+        {
+          "id": "konsul",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "fight",
+            "die"
+          ],
+          "where": "In the ring, two or three men and the wounded one",
+          "facts": [
+            "son-saves-father"
+          ]
+        },
+        {
+          "id": "schwadron",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [],
+          "where": "Apart, to the east",
+          "facts": [
+            "son-saves-father"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Nobody is named: no sign, no portrait"
+      ],
+      "words": [],
+      "sound": "Hooves and iron; the squadron is silent",
+      "sources": [
+        {
+          "element": "feinde: A ring round the consul",
+          "tag": "fact",
+          "facts": [
+            "son-saves-father"
+          ]
+        },
+        {
+          "element": "konsul: In the ring, two or three men and the wounded one",
+          "tag": "fact",
+          "facts": [
+            "son-saves-father"
+          ]
+        },
+        {
+          "element": "schwadron: Apart, to the east",
+          "tag": "fact",
+          "facts": [
+            "son-saves-father"
+          ]
+        },
+        {
+          "element": "The field",
+          "tag": "invented",
+          "why": "No source names it; ours lies between the Ticinus and the Po, west of the bridge"
+        },
+        {
+          "element": "Number of blocks and their exact places",
+          "tag": "invented",
+          "why": "The sources give the order of the lines, not their size"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "auftakt-junge",
+      "made_from": "7c2572f2a452",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 1. The field between Ticinus and Po, 8 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "One rider moves a few steps out of the squadron, turns, and calls. Nobody follows. Between him and the ring there is only grass.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "junge",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Before the squadron",
+          "facts": [
+            "son-saves-father"
+          ]
+        },
+        {
+          "id": "schwadron",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [],
+          "where": "Behind him",
+          "facts": [
+            "son-saves-father"
+          ]
+        },
+        {
+          "id": "feinde",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "The ring",
+          "facts": [
+            "son-saves-father"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Two seconds without a voice at the end: he looks at the ring"
+      ],
+      "words": [
+        "Label: 'Achtzehn Jahre alt'"
+      ],
+      "sources": [
+        {
+          "element": "junge: Before the squadron",
+          "tag": "fact",
+          "facts": [
+            "son-saves-father"
+          ]
+        },
+        {
+          "element": "schwadron: Behind him",
+          "tag": "fact",
+          "facts": [
+            "son-saves-father"
+          ]
+        },
+        {
+          "element": "feinde: The ring",
+          "tag": "fact",
+          "facts": [
+            "son-saves-father"
+          ]
+        },
+        {
+          "element": "The field",
+          "tag": "invented",
+          "why": "No source names it; ours lies between the Ticinus and the Po, west of the bridge"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "titel",
+      "made_from": "77356c0133f9",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. Upper Italy, 620 km wide: from the Rhone to the plain of the Po",
+        "end": "The same: the camera stands still",
+        "why": "From here ten beats without a cut: two armies come into one plain"
+      },
+      "happens": "The plain of the Po with the white wall of the Alps round it. The title stands over it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "titel",
+          "element": "sign.question",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the plain",
+          "tag": "assumed",
+          "why": "The episode's title, no claim"
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "no hour",
+        "sure": "assumed",
+        "why": "A title, not a moment."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Title: 'Folge 5: Der erste Kampf in Italien'"
+      ],
+      "sources": [
+        {
+          "element": "titel: Over the plain",
+          "tag": "assumed",
+          "why": "The episode's title, no claim"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "alpen-heer",
+      "made_from": "4791d4fe1740",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. Upper Italy, 620 km wide: from the Rhone to the plain of the Po",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "A thin green column comes out of the white wall and stops at its foot. Its men stand far apart; some lie down.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Out of the Alps to their foot",
+          "facts": [
+            "army-recovers-at-the-foot"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Behind him, thin and torn",
+          "facts": [
+            "army-recovers-at-the-foot"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: snow on the mountains, clear in the plain; assumed",
+        "Cannot be drawn yet: men who walk badly and lie down"
+      ],
+      "words": [
+        "Date plate: 'Spätherbst 218 v. Chr.'",
+        "Label: 'Alpen'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Out of the Alps to their foot",
+          "tag": "fact",
+          "facts": [
+            "army-recovers-at-the-foot"
+          ]
+        },
+        {
+          "element": "heer: Behind him, thin and torn",
+          "tag": "fact",
+          "facts": [
+            "army-recovers-at-the-foot"
+          ]
+        },
+        {
+          "element": "Late in the year",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-ascent-november"
+          ]
+        },
+        {
+          "element": "The place where he comes out",
+          "tag": "assumed",
+          "why": "The pass is disputed; as in episode 4"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "alpen-zahl",
+      "made_from": "7699568d0b7a",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. Upper Italy, 620 km wide: from the Rhone to the plain of the Po",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The strength column of the army stands beside the banner, with the mark of the Pyrenees above it. It sinks to less than half. A small second column stands beside it: the horsemen.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At the foot of the Alps",
+          "facts": [
+            "army-reaches-italy"
+          ]
+        },
+        {
+          "id": "zahl",
+          "element": "sign.number",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside him",
+          "facts": [
+            "army-reaches-italy"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a strength column beside a banner that shrinks (begun in episode 3)"
+      ],
+      "words": [
+        "Number: '50.000 zu Fuß' (at the Pyrenees)",
+        "Number: '20.000 zu Fuß, höchstens 6.000 Reiter'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: At the foot of the Alps",
+          "tag": "fact",
+          "facts": [
+            "army-reaches-italy"
+          ]
+        },
+        {
+          "element": "zahl: Beside him",
+          "tag": "fact",
+          "facts": [
+            "army-reaches-italy"
+          ]
+        },
+        {
+          "element": "The number at the Pyrenees",
+          "tag": "fact",
+          "facts": [
+            "army-over-the-pyrenees"
+          ]
+        },
+        {
+          "element": "Losses more by running away than by fighting",
+          "tag": "fact",
+          "facts": [
+            "hoyos-men-lost-by-desertion-after-the-alps"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "alpen-tauriner",
+      "made_from": "a7feba89b293",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. Upper Italy, 620 km wide: from the Rhone to the plain of the Po",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Blue blocks stand near a town at the foot of the mountains. A green rider goes to them and comes back alone.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "In his camp",
+          "facts": [
+            "taurini-town-taken"
+          ]
+        },
+        {
+          "id": "bote",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "To the Taurini and back",
+          "facts": [
+            "taurini-town-taken"
+          ]
+        },
+        {
+          "id": "tauriner",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [],
+          "where": "At their town",
+          "facts": [
+            "taurini-town-taken"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Name of the people: 'Tauriner'",
+        "Word on the map: 'Kein Bündnis'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: In his camp",
+          "tag": "fact",
+          "facts": [
+            "taurini-town-taken"
+          ]
+        },
+        {
+          "element": "bote: To the Taurini and back",
+          "tag": "fact",
+          "facts": [
+            "taurini-town-taken"
+          ]
+        },
+        {
+          "element": "tauriner: At their town",
+          "tag": "fact",
+          "facts": [
+            "taurini-town-taken"
+          ]
+        },
+        {
+          "element": "The place of the town",
+          "tag": "assumed",
+          "why": "Near today's Turin; the sources do not name it"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "alpen-stadt",
+      "made_from": "13313dd8a50e",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. Upper Italy, 620 km wide: from the Rhone to the plain of the Po",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Green closes round the town from three sides. Smoke. The town goes dark. Then its neighbours' lights turn green, one after the other.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "belagerer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Round the town",
+          "facts": [
+            "taurini-town-taken"
+          ]
+        },
+        {
+          "id": "rauch",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the town",
+          "tag": "invented",
+          "why": "Smoke is ours; the sources only say that it was taken"
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "South of it",
+          "facts": [
+            "taurini-town-taken"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: small places that change sides one by one"
+      ],
+      "words": [
+        "Word on the map: 'Nach drei Tagen'"
+      ],
+      "sources": [
+        {
+          "element": "belagerer: Round the town",
+          "tag": "fact",
+          "facts": [
+            "taurini-town-taken"
+          ]
+        },
+        {
+          "element": "rauch: Over the town",
+          "tag": "invented",
+          "why": "Smoke is ours; the sources only say that it was taken"
+        },
+        {
+          "element": "hannibal: South of it",
+          "tag": "fact",
+          "facts": [
+            "taurini-town-taken"
+          ]
+        },
+        {
+          "element": "To frighten the others",
+          "tag": "fact",
+          "facts": [
+            "lazenby-turin-calculated-terror"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "alpen-kelten",
+      "made_from": "ee4b0dc6d87d",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. Upper Italy, 620 km wide: from the Rhone to the plain of the Po",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Down the river many small blue lights. Across the way to them lies a red bar.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "kelten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "appear"
+          ],
+          "where": "Along the Po, east of the red line",
+          "facts": [
+            "celts-held-back-by-rome"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "appear"
+          ],
+          "where": "Between them and Hannibal",
+          "facts": [
+            "celts-held-back-by-rome"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "In the west of the plain",
+          "facts": [
+            "celts-held-back-by-rome"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Name of the people: 'Kelten'"
+      ],
+      "sources": [
+        {
+          "element": "kelten: Along the Po, east of the red line",
+          "tag": "fact",
+          "facts": [
+            "celts-held-back-by-rome"
+          ]
+        },
+        {
+          "element": "roemer: Between them and Hannibal",
+          "tag": "fact",
+          "facts": [
+            "celts-held-back-by-rome"
+          ]
+        },
+        {
+          "element": "hannibal: In the west of the plain",
+          "tag": "fact",
+          "facts": [
+            "celts-held-back-by-rome"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "staunen-hannibal",
+      "made_from": "ff450fd507a2",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. Upper Italy, 620 km wide: from the Rhone to the plain of the Po",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "From the mouth of the Rhone two dashed ways grow at the same time: one over the mountains, one over the sea to Genua and up into the plain. Both end in the same small piece of land.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "In the west of the plain",
+          "facts": [
+            "hannibal-and-scipio-astonished"
+          ]
+        },
+        {
+          "id": "scipio",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "publius-scipio",
+          "do": [
+            "appear"
+          ],
+          "where": "In the middle of the plain, north of the Po",
+          "facts": [
+            "hannibal-and-scipio-astonished"
+          ]
+        },
+        {
+          "id": "wege",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From the Rhone, over the Alps and over the sea",
+          "facts": [
+            "hannibal-and-scipio-astonished"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The way over the Alps glows first, then the way over the sea"
+      ],
+      "words": [
+        "Label: 'Scipios Weg'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: In the west of the plain",
+          "tag": "fact",
+          "facts": [
+            "hannibal-and-scipio-astonished"
+          ]
+        },
+        {
+          "element": "scipio: In the middle of the plain, north of the Po",
+          "tag": "fact",
+          "facts": [
+            "hannibal-and-scipio-astonished"
+          ]
+        },
+        {
+          "element": "wege: From the Rhone, over the Alps and over the sea",
+          "tag": "fact",
+          "facts": [
+            "hannibal-and-scipio-astonished"
+          ]
+        },
+        {
+          "element": "By sea to Genua",
+          "tag": "fact",
+          "facts": [
+            "livy-scipio-to-genua"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "staunen-scipio",
+      "made_from": "87da70dbd088",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. Upper Italy, 620 km wide: from the Rhone to the plain of the Po",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Back at the mouth of the Rhone, for a look: many red ships turn west, to Spain. One turns east. In the plain that one ship becomes a red army.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "nach-spanien",
+          "element": "ship",
+          "side": "rome",
+          "count": 3,
+          "do": [
+            "move"
+          ],
+          "where": "From the Rhone to the west",
+          "facts": [
+            "gnaeus-sent-to-iberia"
+          ]
+        },
+        {
+          "id": "nach-italien",
+          "element": "ship",
+          "side": "rome",
+          "count": 1,
+          "do": [
+            "move",
+            "land"
+          ],
+          "where": "From the Rhone to Genua",
+          "facts": [
+            "scipio-waits-on-the-po"
+          ]
+        },
+        {
+          "id": "scipio",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "publius-scipio",
+          "do": [],
+          "where": "In the plain",
+          "facts": [
+            "scipio-waits-on-the-po"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The light goes to the coast and back; the camera does not move"
+      ],
+      "words": [
+        "Label: 'Gnaeus nach Spanien'"
+      ],
+      "sources": [
+        {
+          "element": "nach-spanien: From the Rhone to the west",
+          "tag": "fact",
+          "facts": [
+            "gnaeus-sent-to-iberia"
+          ]
+        },
+        {
+          "element": "nach-italien: From the Rhone to Genua",
+          "tag": "fact",
+          "facts": [
+            "scipio-waits-on-the-po"
+          ]
+        },
+        {
+          "element": "scipio: In the plain",
+          "tag": "fact",
+          "facts": [
+            "scipio-waits-on-the-po"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "staunen-beide",
+      "made_from": "8d67ef7420f0",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. Upper Italy, 620 km wide: from the Rhone to the plain of the Po",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Both banners stand in one plain for the first time, a hand's breadth apart. Now it is Scipio who cannot believe it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "In the west",
+          "facts": [
+            "hannibal-and-scipio-astonished"
+          ]
+        },
+        {
+          "id": "scipio",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "publius-scipio",
+          "do": [],
+          "where": "East of the Ticinus",
+          "facts": [
+            "hannibal-and-scipio-astonished"
+          ]
+        },
+        {
+          "id": "gedanke",
+          "element": "sign.thought",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Scipio",
+          "facts": [
+            "hannibal-and-scipio-astonished"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a banner with a red sign for Scipio on the wide map"
+      ],
+      "words": [
+        "Thought cloud: 'Er ist über die Alpen?' Scipio, nach Polybios 3.61"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: In the west",
+          "tag": "fact",
+          "facts": [
+            "hannibal-and-scipio-astonished"
+          ]
+        },
+        {
+          "element": "scipio: East of the Ticinus",
+          "tag": "fact",
+          "facts": [
+            "hannibal-and-scipio-astonished"
+          ]
+        },
+        {
+          "element": "gedanke: Beside Scipio",
+          "tag": "fact",
+          "facts": [
+            "hannibal-and-scipio-astonished"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "staunen-rom",
+      "made_from": "45dbc08f0821",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. Upper Italy, 620 km wide: from the Rhone to the plain of the Po",
+        "end": "Opens once to all Italy, 1,500 km wide, and stands still",
+        "why": "The camera opens because the news goes through all Italy"
+      },
+      "happens": "The camera draws back until all Italy is seen. A line runs from Rome to Sicily. There a red army with ships stands ready for Africa; the arrow to Carthage goes out, and the army turns round.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "botschaft",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Rome to Sicily",
+          "facts": [
+            "sempronius-recalled"
+          ]
+        },
+        {
+          "id": "sempronius",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "turn",
+            "move"
+          ],
+          "where": "On Sicily, then to the north",
+          "facts": [
+            "sempronius-recalled"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Small, in the north",
+          "facts": [
+            "hannibal-and-scipio-astonished"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a portrait or letter for Sempronius",
+        "Cannot be drawn yet: an arrow that goes out"
+      ],
+      "words": [
+        "Card for a new person: 'Sempronius'",
+        "Word on the map: 'Zurück nach Norden!'"
+      ],
+      "sources": [
+        {
+          "element": "botschaft: From Rome to Sicily",
+          "tag": "fact",
+          "facts": [
+            "sempronius-recalled"
+          ]
+        },
+        {
+          "element": "sempronius: On Sicily, then to the north",
+          "tag": "fact",
+          "facts": [
+            "sempronius-recalled"
+          ]
+        },
+        {
+          "element": "hannibal: Small, in the north",
+          "tag": "fact",
+          "facts": [
+            "hannibal-and-scipio-astonished"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "plan-scipio",
+      "made_from": "078ba08a6645",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 3. The plain from the Ticinus to the Trebia, 110 km wide",
+        "end": "The same: the camera stands still",
+        "why": "The whole plain first, then down to one meadow: his bridge, his march, and then the ring"
+      },
+      "happens": "Boats are pushed side by side across a river. A red column goes over, from east to west.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Over the Ticinus, from east to west",
+          "facts": [
+            "goldsworthy-ticinus-bridge"
+          ]
+        },
+        {
+          "id": "scipio",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "publius-scipio",
+          "do": [],
+          "where": "At the bridge",
+          "facts": [
+            "goldsworthy-ticinus-bridge"
+          ]
+        },
+        {
+          "id": "boote",
+          "element": "boat",
+          "side": "neutral",
+          "do": [
+            "move"
+          ],
+          "where": "Across the river, side by side",
+          "facts": [
+            "goldsworthy-ticinus-bridge"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a bridge of boats that is built",
+        "Cannot be drawn yet: a bridge men walk on"
+      ],
+      "words": [
+        "Name: 'Ticinus'",
+        "Name: 'Po'",
+        "City name: 'Placentia'"
+      ],
+      "sources": [
+        {
+          "element": "legionen: Over the Ticinus, from east to west",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-ticinus-bridge"
+          ]
+        },
+        {
+          "element": "scipio: At the bridge",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-ticinus-bridge"
+          ]
+        },
+        {
+          "element": "boote: Across the river, side by side",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-ticinus-bridge"
+          ]
+        },
+        {
+          "element": "The place of the bridge",
+          "tag": "assumed",
+          "why": "Near today's Pavia, as Goldsworthy thinks"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "plan-hannibal",
+      "made_from": "e66630eb72dc",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 3. The plain from the Ticinus to the Trebia, 110 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "From the west the green column comes down the river. Left and right of it the small blue lights stay as they are.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Down the Po to the east",
+          "facts": [
+            "celts-held-back-by-rome"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Behind him",
+          "facts": [
+            "celts-held-back-by-rome"
+          ]
+        },
+        {
+          "id": "kelten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [],
+          "where": "Left and right of the way",
+          "facts": [
+            "celts-held-back-by-rome"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "West of the bridge",
+          "facts": [
+            "celts-held-back-by-rome"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Name of the people: 'Kelten'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Down the Po to the east",
+          "tag": "fact",
+          "facts": [
+            "celts-held-back-by-rome"
+          ]
+        },
+        {
+          "element": "heer: Behind him",
+          "tag": "fact",
+          "facts": [
+            "celts-held-back-by-rome"
+          ]
+        },
+        {
+          "element": "kelten: Left and right of the way",
+          "tag": "fact",
+          "facts": [
+            "celts-held-back-by-rome"
+          ]
+        },
+        {
+          "element": "roemer: West of the bridge",
+          "tag": "fact",
+          "facts": [
+            "celts-held-back-by-rome"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ring-gefangene",
+      "made_from": "6ca7e39e7ef0",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 3. The plain from the Ticinus to the Trebia, 110 km wide",
+        "end": "Goes down once to a meadow, 4 km wide, and stands still",
+        "why": "The dive to the ring; from here five beats without a cut"
+      },
+      "happens": "The army stands as a wide ring. Into the empty middle a few bent men are led, one tied to the other.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "A closed ring",
+          "facts": [
+            "prisoners-duel-before-the-army"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At its edge",
+          "facts": [
+            "prisoners-duel-before-the-army"
+          ]
+        },
+        {
+          "id": "gefangene",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "Into the middle",
+          "facts": [
+            "prisoners-duel-before-the-army"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: men in chains",
+        "Cannot be drawn yet: single persons close up"
+      ],
+      "words": [],
+      "sound": "Chains",
+      "sources": [
+        {
+          "element": "heer: A closed ring",
+          "tag": "fact",
+          "facts": [
+            "prisoners-duel-before-the-army"
+          ]
+        },
+        {
+          "element": "hannibal: At its edge",
+          "tag": "fact",
+          "facts": [
+            "prisoners-duel-before-the-army"
+          ]
+        },
+        {
+          "element": "gefangene: Into the middle",
+          "tag": "fact",
+          "facts": [
+            "prisoners-duel-before-the-army"
+          ]
+        },
+        {
+          "element": "The meadow and the shape of the ring",
+          "tag": "invented",
+          "why": "Polybius says: before the whole army; where, nobody says"
+        },
+        {
+          "element": "The prisoners in the Gauls' blue",
+          "tag": "assumed",
+          "why": "They were taken in the Alps"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ring-angebot",
+      "made_from": "7720767f1d1e",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 3. The plain from the Ticinus to the Trebia, 110 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Weapons lie in the grass, horses stand beside them. Hannibal asks. Every one of the bent men lifts an arm.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Before the prisoners",
+          "facts": [
+            "prisoners-duel-before-the-army"
+          ]
+        },
+        {
+          "id": "gefangene",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "In the middle",
+          "facts": [
+            "prisoners-duel-before-the-army"
+          ]
+        },
+        {
+          "id": "pferde",
+          "element": "horse",
+          "side": "gauls",
+          "do": [],
+          "where": "Beside the weapons",
+          "facts": [
+            "prisoners-duel-before-the-army"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "The ring",
+          "facts": [
+            "prisoners-duel-before-the-army"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Two seconds without a voice before the arms go up",
+        "Cannot be drawn yet: weapons on the ground, men who lift an arm"
+      ],
+      "words": [
+        "Label: 'Waffen und Pferde für den Sieger'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Before the prisoners",
+          "tag": "fact",
+          "facts": [
+            "prisoners-duel-before-the-army"
+          ]
+        },
+        {
+          "element": "gefangene: In the middle",
+          "tag": "fact",
+          "facts": [
+            "prisoners-duel-before-the-army"
+          ]
+        },
+        {
+          "element": "pferde: Beside the weapons",
+          "tag": "fact",
+          "facts": [
+            "prisoners-duel-before-the-army"
+          ]
+        },
+        {
+          "element": "heer: The ring",
+          "tag": "fact",
+          "facts": [
+            "prisoners-duel-before-the-army"
+          ]
+        },
+        {
+          "element": "The meadow and the shape of the ring",
+          "tag": "invented",
+          "why": "Polybius says: before the whole army; where, nobody says"
+        },
+        {
+          "element": "The prisoners in the Gauls' blue",
+          "tag": "assumed",
+          "why": "They were taken in the Alps"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ring-los",
+      "made_from": "faa09d9c4bf0",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 3. The plain from the Ticinus to the Trebia, 110 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Two men in the ring. We see the first blow, then only the backs of those who watch. One rides out of the ring on a horse, one lies still, and the rest look at both in the same way.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "zwei",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "fight",
+            "die"
+          ],
+          "where": "In the middle",
+          "facts": [
+            "prisoners-duel-before-the-army"
+          ]
+        },
+        {
+          "id": "gefangene",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [],
+          "where": "At the side",
+          "facts": [
+            "prisoners-duel-before-the-army"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "The ring",
+          "facts": [
+            "prisoners-duel-before-the-army"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At its edge",
+          "facts": [
+            "prisoners-duel-before-the-army"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The death is not shown close",
+        "Cannot be drawn yet: a fight of two single men"
+      ],
+      "words": [
+        "Label: 'Das Los entscheidet'"
+      ],
+      "sources": [
+        {
+          "element": "zwei: In the middle",
+          "tag": "fact",
+          "facts": [
+            "prisoners-duel-before-the-army"
+          ]
+        },
+        {
+          "element": "gefangene: At the side",
+          "tag": "fact",
+          "facts": [
+            "prisoners-duel-before-the-army"
+          ]
+        },
+        {
+          "element": "heer: The ring",
+          "tag": "fact",
+          "facts": [
+            "prisoners-duel-before-the-army"
+          ]
+        },
+        {
+          "element": "hannibal: At its edge",
+          "tag": "fact",
+          "facts": [
+            "prisoners-duel-before-the-army"
+          ]
+        },
+        {
+          "element": "The meadow and the shape of the ring",
+          "tag": "invented",
+          "why": "Polybius says: before the whole army; where, nobody says"
+        },
+        {
+          "element": "The prisoners in the Gauls' blue",
+          "tag": "assumed",
+          "why": "They were taken in the Alps"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ring-rede",
+      "made_from": "0086ba785c06",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 3. The plain from the Ticinus to the Trebia, 110 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Hannibal stands in the middle now. Behind the army the way back lights up in the grass and far beyond the edge of the picture: rivers, mountains, rivers.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "In the middle of the ring",
+          "facts": [
+            "hannibal-win-or-die"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "The ring",
+          "facts": [
+            "hannibal-win-or-die"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the speaker",
+          "facts": [
+            "hannibal-win-or-die"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Speech bubble: 'Hinter uns: Flüsse, Berge, Feinde. Siegen oder sterben!' Hannibal, nach Polybios 3.63"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: In the middle of the ring",
+          "tag": "fact",
+          "facts": [
+            "hannibal-win-or-die"
+          ]
+        },
+        {
+          "element": "heer: The ring",
+          "tag": "fact",
+          "facts": [
+            "hannibal-win-or-die"
+          ]
+        },
+        {
+          "element": "worte: Beside the speaker",
+          "tag": "fact",
+          "facts": [
+            "hannibal-win-or-die"
+          ]
+        },
+        {
+          "element": "The meadow and the shape of the ring",
+          "tag": "invented",
+          "why": "Polybius says: before the whole army; where, nobody says"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ring-lohn",
+      "made_from": "02799338da58",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 3. The plain from the Ticinus to the Trebia, 110 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Small in the middle: a lamb, a stone, a raised hand. The ring holds its breath. The blow is heard, not seen; then every weapon goes up.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "In the middle",
+          "facts": [
+            "livy-hannibal-swears-on-a-lamb"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "The ring",
+          "facts": [
+            "livy-hannibal-swears-on-a-lamb"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the speaker",
+          "facts": [
+            "livy-hannibal-swears-on-a-lamb"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a drawn hand with stone and lamb, laid over the picture"
+      ],
+      "words": [
+        "Speech bubble: 'Land in Italien, Afrika oder Spanien!' Hannibal, nach Livius 21.45"
+      ],
+      "sound": "Silence, one blow, a shout of thousands",
+      "sources": [
+        {
+          "element": "hannibal: In the middle",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-swears-on-a-lamb"
+          ]
+        },
+        {
+          "element": "heer: The ring",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-swears-on-a-lamb"
+          ]
+        },
+        {
+          "element": "worte: Beside the speaker",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-swears-on-a-lamb"
+          ]
+        },
+        {
+          "element": "The meadow and the shape of the ring",
+          "tag": "invented",
+          "why": "Polybius says: before the whole army; where, nobody says"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ring-scipio",
+      "made_from": "e6729ceaa973",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 4. The field between Ticinus and Po, 8 km wide, as in scene 1",
+        "end": "The same: the camera stands still",
+        "why": "The field of the battle, seen before anything happens on it; from here ten beats in one picture"
+      },
+      "happens": "The red camp. Scipio before the lines. Over the heads of his men, pale, the starved column of scene 2 goes by, the way he describes it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "scipio",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "publius-scipio",
+          "do": [],
+          "where": "Before his men",
+          "facts": [
+            "livy-scipio-mocks-the-shadows-of-men"
+          ]
+        },
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "In lines before the camp",
+          "facts": [
+            "livy-scipio-mocks-the-shadows-of-men"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "Behind them",
+          "facts": [
+            "livy-scipio-mocks-the-shadows-of-men"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the speaker",
+          "facts": [
+            "livy-scipio-mocks-the-shadows-of-men"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a pale memory laid over the picture"
+      ],
+      "words": [
+        "Speech bubble: 'Dort stehen nur noch Schatten von Männern!' Scipio, nach Livius 21.40"
+      ],
+      "sources": [
+        {
+          "element": "scipio: Before his men",
+          "tag": "fact",
+          "facts": [
+            "livy-scipio-mocks-the-shadows-of-men"
+          ]
+        },
+        {
+          "element": "legionen: In lines before the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-scipio-mocks-the-shadows-of-men"
+          ]
+        },
+        {
+          "element": "lager: Behind them",
+          "tag": "fact",
+          "facts": [
+            "livy-scipio-mocks-the-shadows-of-men"
+          ]
+        },
+        {
+          "element": "worte: Beside the speaker",
+          "tag": "fact",
+          "facts": [
+            "livy-scipio-mocks-the-shadows-of-men"
+          ]
+        },
+        {
+          "element": "The field",
+          "tag": "invented",
+          "why": "No source names it; ours lies between the Ticinus and the Po, west of the bridge"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "treffen-staub",
+      "made_from": "a14f2a1ff263",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 4. The field between Ticinus and Po, 8 km wide, as in scene 1",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Two columns of riders on the wide grass, each in its own cloud. The clouds drift towards each other. Both stop.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "roemer",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "From the camp to the west",
+          "facts": [
+            "ticinus-cavalry-battle"
+          ]
+        },
+        {
+          "id": "speerwerfer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "With them",
+          "facts": [
+            "ticinus-cavalry-battle"
+          ]
+        },
+        {
+          "id": "karthager",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From the west",
+          "facts": [
+            "ticinus-cavalry-battle"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "the same day",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear and dry, dust; the dust from ticinus-cavalry-battle",
+        "Dust clouds seen before the men"
+      ],
+      "words": [],
+      "sound": "Two sounds of hooves that become one",
+      "sources": [
+        {
+          "element": "roemer: From the camp to the west",
+          "tag": "fact",
+          "facts": [
+            "ticinus-cavalry-battle"
+          ]
+        },
+        {
+          "element": "speerwerfer: With them",
+          "tag": "fact",
+          "facts": [
+            "ticinus-cavalry-battle"
+          ]
+        },
+        {
+          "element": "karthager: From the west",
+          "tag": "fact",
+          "facts": [
+            "ticinus-cavalry-battle"
+          ]
+        },
+        {
+          "element": "The field",
+          "tag": "invented",
+          "why": "No source names it; ours lies between the Ticinus and the Po, west of the bridge"
+        },
+        {
+          "element": "Scipio wants to look at the enemy",
+          "tag": "fact",
+          "facts": [
+            "livy-wolf-and-bees-in-the-camp"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "treffen-aufstellung",
+      "made_from": "3ac5217a4274",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 4. The field between Ticinus and Po, 8 km wide, as in scene 1",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Two lines form in the grass. Red: a loose row of javelin men and Gallic horse in front, a closed line of horse behind. Green: a closed line in the middle, a loose swarm on each wing.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "speerwerfer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "In front",
+          "facts": [
+            "ticinus-cavalry-battle"
+          ]
+        },
+        {
+          "id": "gallische-reiter",
+          "element": "counter.horse",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "Beside them in front",
+          "facts": [
+            "ticinus-cavalry-battle"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "The second line",
+          "facts": [
+            "ticinus-cavalry-battle"
+          ]
+        },
+        {
+          "id": "karthager",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "In the middle",
+          "facts": [
+            "ticinus-cavalry-battle"
+          ]
+        },
+        {
+          "id": "numider",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "On both wings",
+          "facts": [
+            "ticinus-cavalry-battle"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Each part lights up when the voice names it"
+      ],
+      "words": [
+        "Label: 'Speerwerfer'",
+        "Label: 'Numider'"
+      ],
+      "sources": [
+        {
+          "element": "speerwerfer: In front",
+          "tag": "fact",
+          "facts": [
+            "ticinus-cavalry-battle"
+          ]
+        },
+        {
+          "element": "gallische-reiter: Beside them in front",
+          "tag": "fact",
+          "facts": [
+            "ticinus-cavalry-battle"
+          ]
+        },
+        {
+          "element": "roemer: The second line",
+          "tag": "fact",
+          "facts": [
+            "ticinus-cavalry-battle"
+          ]
+        },
+        {
+          "element": "karthager: In the middle",
+          "tag": "fact",
+          "facts": [
+            "ticinus-cavalry-battle"
+          ]
+        },
+        {
+          "element": "numider: On both wings",
+          "tag": "fact",
+          "facts": [
+            "ticinus-cavalry-battle"
+          ]
+        },
+        {
+          "element": "The field",
+          "tag": "invented",
+          "why": "No source names it; ours lies between the Ticinus and the Po, west of the bridge"
+        },
+        {
+          "element": "Number of blocks and their exact places",
+          "tag": "invented",
+          "why": "The sources give the order of the lines, not their size"
+        },
+        {
+          "element": "The Gallic horse fights for Rome in blue",
+          "tag": "assumed",
+          "why": "One people, one colour"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "treffen-stoss",
+      "made_from": "ad4afbc98e2b",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 4. The field between Ticinus and Po, 8 km wide, as in scene 1",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Green rides, straight and fast. The javelin men turn before the first spear has left a hand and run back through the gaps of their own horse. Behind them the lines hit each other.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "karthager",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Straight into the red line",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        },
+        {
+          "id": "speerwerfer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "rout"
+          ],
+          "where": "Back through the gaps",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "fight"
+          ],
+          "where": "They hold",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        },
+        {
+          "id": "numider",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "On the wings, they start to swing out",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The great fight of the episode, from the first gallop to the flight: 75 to 90 seconds, longer than its words"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "karthager: Straight into the red line",
+          "tag": "fact",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        },
+        {
+          "element": "speerwerfer: Back through the gaps",
+          "tag": "fact",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        },
+        {
+          "element": "roemer: They hold",
+          "tag": "fact",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        },
+        {
+          "element": "numider: On the wings, they start to swing out",
+          "tag": "fact",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        },
+        {
+          "element": "The field",
+          "tag": "invented",
+          "why": "No source names it; ours lies between the Ticinus and the Po, west of the bridge"
+        },
+        {
+          "element": "Number of blocks and their exact places",
+          "tag": "invented",
+          "why": "The sources give the order of the lines, not their size"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "treffen-gemenge",
+      "made_from": "f2edcf7ec307",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 4. The field between Ticinus and Po, 8 km wide, as in scene 1",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The two lines are one knot. Many have jumped down and fight beside their horses. Nobody wins. Dust hides the wings.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "karthager",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "fight",
+            "die"
+          ],
+          "where": "In the knot",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "fight",
+            "die"
+          ],
+          "where": "In the knot",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        },
+        {
+          "id": "abgesessene-r",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "fight"
+          ],
+          "where": "Between the horses",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        },
+        {
+          "id": "abgesessene-k",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "fight"
+          ],
+          "where": "Between the horses",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "15 seconds without a voice: the knot sways and does not move",
+        "Cannot be drawn yet: riders who get off and fight on foot",
+        "Cannot be drawn yet: dust that hides the wings"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "karthager: In the knot",
+          "tag": "fact",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        },
+        {
+          "element": "roemer: In the knot",
+          "tag": "fact",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        },
+        {
+          "element": "abgesessene-r: Between the horses",
+          "tag": "fact",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        },
+        {
+          "element": "abgesessene-k: Between the horses",
+          "tag": "fact",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        },
+        {
+          "element": "The field",
+          "tag": "invented",
+          "why": "No source names it; ours lies between the Ticinus and the Po, west of the bridge"
+        },
+        {
+          "element": "Number of blocks and their exact places",
+          "tag": "invented",
+          "why": "The sources give the order of the lines, not their size"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "treffen-numider",
+      "made_from": "6a74734b2561",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 4. The field between Ticinus and Po, 8 km wide, as in scene 1",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Out of the dust behind the red line the two swarms come and close like a hand. First they ride over the javelin men, then they reach the backs of the red riders.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "numider",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Round both wings into the rear",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        },
+        {
+          "id": "speerwerfer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "rout",
+            "die"
+          ],
+          "where": "Behind the red line",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "fight"
+          ],
+          "where": "In the knot",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        },
+        {
+          "id": "karthager",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "fight"
+          ],
+          "where": "In front of them",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Their way round is seen as a trail in the grass"
+      ],
+      "words": [
+        "Label: 'Numider'"
+      ],
+      "sound": "New hooves, from behind",
+      "sources": [
+        {
+          "element": "numider: Round both wings into the rear",
+          "tag": "fact",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        },
+        {
+          "element": "speerwerfer: Behind the red line",
+          "tag": "fact",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        },
+        {
+          "element": "roemer: In the knot",
+          "tag": "fact",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        },
+        {
+          "element": "karthager: In front of them",
+          "tag": "fact",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        },
+        {
+          "element": "The field",
+          "tag": "invented",
+          "why": "No source names it; ours lies between the Ticinus and the Po, west of the bridge"
+        },
+        {
+          "element": "Number of blocks and their exact places",
+          "tag": "invented",
+          "why": "The sources give the order of the lines, not their size"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "treffen-bruch",
+      "made_from": "251e3eca8f4e",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 4. The field between Ticinus and Po, 8 km wide, as in scene 1",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The red line bursts in all directions. One small knot stays together, and in it one man sinks in the saddle. It is the ring of the opening.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "roemer",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "rout"
+          ],
+          "where": "In all directions",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        },
+        {
+          "id": "konsul",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "fight"
+          ],
+          "where": "The knot round the consul",
+          "facts": [
+            "scipio-wounded-at-the-padus"
+          ]
+        },
+        {
+          "id": "feinde",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "They close the ring",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        },
+        {
+          "id": "schwadron",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [],
+          "where": "Apart, to the east",
+          "facts": [
+            "son-saves-father"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The last second is exactly the first picture of the episode"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "roemer: In all directions",
+          "tag": "fact",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        },
+        {
+          "element": "konsul: The knot round the consul",
+          "tag": "fact",
+          "facts": [
+            "scipio-wounded-at-the-padus"
+          ]
+        },
+        {
+          "element": "feinde: They close the ring",
+          "tag": "fact",
+          "facts": [
+            "ticinus-numidians-behind"
+          ]
+        },
+        {
+          "element": "schwadron: Apart, to the east",
+          "tag": "fact",
+          "facts": [
+            "son-saves-father"
+          ]
+        },
+        {
+          "element": "The field",
+          "tag": "invented",
+          "why": "No source names it; ours lies between the Ticinus and the Po, west of the bridge"
+        },
+        {
+          "element": "Number of blocks and their exact places",
+          "tag": "invented",
+          "why": "The sources give the order of the lines, not their size"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sohn-ritt",
+      "made_from": "03cc4daefc7c",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 4. The field between Ticinus and Po, 8 km wide, as in scene 1",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The boy rides, alone, straight into the ring. For two seconds he is the only red between green. Then the whole squadron comes after him, and the ring opens.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "junge",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "From the squadron into the ring",
+          "facts": [
+            "son-saves-father"
+          ]
+        },
+        {
+          "id": "schwadron",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "After him",
+          "facts": [
+            "son-saves-father"
+          ]
+        },
+        {
+          "id": "feinde",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "rout"
+          ],
+          "where": "They give way",
+          "facts": [
+            "son-saves-father"
+          ]
+        },
+        {
+          "id": "konsul",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [],
+          "where": "In the middle",
+          "facts": [
+            "son-saves-father"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "He starts before the voice says so"
+      ],
+      "words": [
+        "Label: 'Der Sohn'"
+      ],
+      "sound": "One horse, then many",
+      "sources": [
+        {
+          "element": "junge: From the squadron into the ring",
+          "tag": "fact",
+          "facts": [
+            "son-saves-father"
+          ]
+        },
+        {
+          "element": "schwadron: After him",
+          "tag": "fact",
+          "facts": [
+            "son-saves-father"
+          ]
+        },
+        {
+          "element": "feinde: They give way",
+          "tag": "fact",
+          "facts": [
+            "son-saves-father"
+          ]
+        },
+        {
+          "element": "konsul: In the middle",
+          "tag": "fact",
+          "facts": [
+            "son-saves-father"
+          ]
+        },
+        {
+          "element": "The field",
+          "tag": "invented",
+          "why": "No source names it; ours lies between the Ticinus and the Po, west of the bridge"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sohn-name",
+      "made_from": "a6c6e9b2894f",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 4. The field between Ticinus and Po, 8 km wide, as in scene 1",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Evening before the red camp. Father and son stand side by side before the lines. The son's name appears, and it is the father's.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "scipio",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "publius-scipio",
+          "do": [],
+          "where": "Before the lines",
+          "facts": [
+            "son-saves-father"
+          ]
+        },
+        {
+          "id": "sohn",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "appear"
+          ],
+          "where": "Beside him",
+          "facts": [
+            "son-saves-father"
+          ]
+        },
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "Before the camp",
+          "facts": [
+            "son-saves-father"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "Behind them",
+          "facts": [
+            "son-saves-father"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "He gets the sign that he will carry from episode 18 on",
+        "Cannot be drawn yet: a portrait of the young Scipio (he leads later episodes)"
+      ],
+      "words": [
+        "Card for a new person: 'Publius Cornelius Scipio, der Sohn'"
+      ],
+      "sources": [
+        {
+          "element": "scipio: Before the lines",
+          "tag": "fact",
+          "facts": [
+            "son-saves-father"
+          ]
+        },
+        {
+          "element": "sohn: Beside him",
+          "tag": "fact",
+          "facts": [
+            "son-saves-father"
+          ]
+        },
+        {
+          "element": "legionen: Before the camp",
+          "tag": "fact",
+          "facts": [
+            "son-saves-father"
+          ]
+        },
+        {
+          "element": "lager: Behind them",
+          "tag": "fact",
+          "facts": [
+            "son-saves-father"
+          ]
+        },
+        {
+          "element": "The field",
+          "tag": "invented",
+          "why": "No source names it; ours lies between the Ticinus and the Po, west of the bridge"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sohn-sklave",
+      "made_from": "ae828c1953a6",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 4. The field between Ticinus and Po, 8 km wide, as in scene 1",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The same ride again, pale, like something told. But the rider at its head has no name now. A card names the two tellers.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "The same way into the ring",
+          "facts": [
+            "livy-coelius-ligurian-slave"
+          ]
+        },
+        {
+          "id": "feinde",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [],
+          "where": "The ring",
+          "facts": [
+            "livy-coelius-ligurian-slave"
+          ]
+        },
+        {
+          "id": "karte",
+          "element": "sign.source",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the lower edge",
+          "facts": [
+            "livy-coelius-ligurian-slave"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a rival telling shown paler than what happens"
+      ],
+      "words": [
+        "Card with source: 'Polybios: der Sohn. Coelius: ein Sklave aus Ligurien.' Livius 21.46"
+      ],
+      "sources": [
+        {
+          "element": "reiter: The same way into the ring",
+          "tag": "fact",
+          "facts": [
+            "livy-coelius-ligurian-slave"
+          ]
+        },
+        {
+          "element": "feinde: The ring",
+          "tag": "fact",
+          "facts": [
+            "livy-coelius-ligurian-slave"
+          ]
+        },
+        {
+          "element": "karte: At the lower edge",
+          "tag": "fact",
+          "facts": [
+            "livy-coelius-ligurian-slave"
+          ]
+        },
+        {
+          "element": "The field",
+          "tag": "invented",
+          "why": "No source names it; ours lies between the Ticinus and the Po, west of the bridge"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rueckzug-nacht",
+      "made_from": "8c6c018e3790",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 5. The plain, 110 km wide, as in scene 3",
+        "end": "The same: the camera stands still",
+        "why": "The wide plain again: retreat, pursuit and the Celts' answer in three beats"
+      },
+      "happens": "Night over the plain. The fires of the red camp burn on, but a dark column is already on its way: over the Po, to the lights of Placentia.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "From the Ticinus over the Po to Placentia",
+          "facts": [
+            "livy-six-hundred-at-the-po"
+          ]
+        },
+        {
+          "id": "lagerfeuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "In the empty camp",
+          "tag": "invented",
+          "why": "That the fires burn on is ours"
+        },
+        {
+          "id": "placentia",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "South of the Po",
+          "facts": [
+            "colonies-placentia-cremona"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "livy-six-hundred-at-the-po"
+        ]
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "City name: 'Placentia'"
+      ],
+      "sound": "Steps on wood",
+      "sources": [
+        {
+          "element": "legionen: From the Ticinus over the Po to Placentia",
+          "tag": "fact",
+          "facts": [
+            "livy-six-hundred-at-the-po"
+          ]
+        },
+        {
+          "element": "lagerfeuer: In the empty camp",
+          "tag": "invented",
+          "why": "That the fires burn on is ours"
+        },
+        {
+          "element": "placentia: South of the Po",
+          "tag": "fact",
+          "facts": [
+            "colonies-placentia-cremona"
+          ]
+        },
+        {
+          "element": "What Scipio has learned",
+          "tag": "fact",
+          "facts": [
+            "livy-ticinus-lesson"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rueckzug-bruecke",
+      "made_from": "20fa4feb0b02",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 5. The plain, 110 km wide, as in scene 3",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Green riders reach the river. The bridge swings away with the current; six hundred red men stand on the wrong bank. Upstream the banner looks for two days, until boats lie side by side.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "To the river",
+          "facts": [
+            "livy-six-hundred-at-the-po"
+          ]
+        },
+        {
+          "id": "gefangene",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "On the near bank",
+          "facts": [
+            "livy-six-hundred-at-the-po"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Up the river, then he stops",
+          "facts": [
+            "hannibal-bridges-the-po"
+          ]
+        },
+        {
+          "id": "boote",
+          "element": "boat",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Across the Po",
+          "facts": [
+            "hannibal-bridges-the-po"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a bridge that drifts away"
+      ],
+      "words": [
+        "Number: 'Etwa 600 Gefangene'"
+      ],
+      "sources": [
+        {
+          "element": "reiter: To the river",
+          "tag": "fact",
+          "facts": [
+            "livy-six-hundred-at-the-po"
+          ]
+        },
+        {
+          "element": "gefangene: On the near bank",
+          "tag": "fact",
+          "facts": [
+            "livy-six-hundred-at-the-po"
+          ]
+        },
+        {
+          "element": "hannibal: Up the river, then he stops",
+          "tag": "fact",
+          "facts": [
+            "hannibal-bridges-the-po"
+          ]
+        },
+        {
+          "element": "boote: Across the Po",
+          "tag": "fact",
+          "facts": [
+            "hannibal-bridges-the-po"
+          ]
+        },
+        {
+          "element": "Polybius has another river for it",
+          "tag": "fact",
+          "facts": [
+            "polybius-six-hundred-at-the-first-river"
+          ]
+        },
+        {
+          "element": "Which bridge",
+          "tag": "assumed",
+          "why": "The script says only 'a bridge'; the sketch shows the Po, as in Livy"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rueckzug-kelten",
+      "made_from": "ce077112fb10",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 5. The plain, 110 km wide, as in scene 3",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "All along the river the small blue lights begin to move, all towards the green camp. Carts with food come with them.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "kelten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "From all sides to Hannibal's camp",
+          "facts": [
+            "celts-join-after-the-first-fight"
+          ]
+        },
+        {
+          "id": "essen",
+          "element": "trek",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "With them",
+          "facts": [
+            "celts-join-after-the-first-fight"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "In his camp, south of the Po",
+          "facts": [
+            "celts-join-after-the-first-fight"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "South of the Po",
+          "facts": [
+            "celts-join-after-the-first-fight"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Name of the people: 'Kelten'"
+      ],
+      "sources": [
+        {
+          "element": "kelten: From all sides to Hannibal's camp",
+          "tag": "fact",
+          "facts": [
+            "celts-join-after-the-first-fight"
+          ]
+        },
+        {
+          "element": "essen: With them",
+          "tag": "fact",
+          "facts": [
+            "celts-join-after-the-first-fight"
+          ]
+        },
+        {
+          "element": "hannibal: In his camp, south of the Po",
+          "tag": "fact",
+          "facts": [
+            "celts-join-after-the-first-fight"
+          ]
+        },
+        {
+          "element": "lager: South of the Po",
+          "tag": "fact",
+          "facts": [
+            "celts-join-after-the-first-fight"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "verrat-placentia",
+      "made_from": "069466392e1c",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 5. The plain, 110 km wide, as in scene 3",
+        "end": "Goes down once to the Roman camp, 11 km wide, and stands still",
+        "why": "The dive to the camp: four beats, one place"
+      },
+      "happens": "The green line stands on the plain and waits. From the red camp nobody comes out. In one corner of the camp the tents have another colour: blue.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "karthager",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "In a long line before the camp",
+          "facts": [
+            "scipio-at-placentia-refuses-battle"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Behind his line",
+          "facts": [
+            "scipio-at-placentia-refuses-battle"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "By Placentia",
+          "facts": [
+            "scipio-at-placentia-refuses-battle"
+          ]
+        },
+        {
+          "id": "kelten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [],
+          "where": "In one corner of the Roman camp",
+          "facts": [
+            "celts-desert-from-the-roman-camp"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "karthager: In a long line before the camp",
+          "tag": "fact",
+          "facts": [
+            "scipio-at-placentia-refuses-battle"
+          ]
+        },
+        {
+          "element": "hannibal: Behind his line",
+          "tag": "fact",
+          "facts": [
+            "scipio-at-placentia-refuses-battle"
+          ]
+        },
+        {
+          "element": "lager: By Placentia",
+          "tag": "fact",
+          "facts": [
+            "scipio-at-placentia-refuses-battle"
+          ]
+        },
+        {
+          "element": "kelten: In one corner of the Roman camp",
+          "tag": "fact",
+          "facts": [
+            "celts-desert-from-the-roman-camp"
+          ]
+        },
+        {
+          "element": "The place of the camp by Placentia",
+          "tag": "invented",
+          "why": "Polybius says: by Placentia; ours lies west of the Trebia, because Scipio later crosses the river to the hills"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "verrat-nacht",
+      "made_from": "e2c54a10c713",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 5. The plain, 110 km wide, as in scene 3",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Before dawn. In the blue corner something moves. It goes from tent to tent, quickly, then a stream of blue leaves by the gate and runs towards the green fires.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "kelten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "fight",
+            "move"
+          ],
+          "where": "Out of the camp to Hannibal",
+          "facts": [
+            "celts-desert-from-the-roman-camp"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "By Placentia",
+          "facts": [
+            "scipio-at-placentia-refuses-battle"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "In both camps",
+          "tag": "invented",
+          "why": "Camp fires, ours"
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "before dawn",
+        "sure": "fact",
+        "facts": [
+          "celts-desert-from-the-roman-camp"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "What happens to the dead is only told"
+      ],
+      "words": [
+        "Number: 'Mehr als 2.000'"
+      ],
+      "sound": "Almost nothing, then shouts",
+      "sources": [
+        {
+          "element": "kelten: Out of the camp to Hannibal",
+          "tag": "fact",
+          "facts": [
+            "celts-desert-from-the-roman-camp"
+          ]
+        },
+        {
+          "element": "lager: By Placentia",
+          "tag": "fact",
+          "facts": [
+            "scipio-at-placentia-refuses-battle"
+          ]
+        },
+        {
+          "element": "feuer: In both camps",
+          "tag": "invented",
+          "why": "Camp fires, ours"
+        },
+        {
+          "element": "The place of the camp by Placentia",
+          "tag": "invented",
+          "why": "Polybius says: by Placentia; ours lies west of the Trebia, because Scipio later crosses the river to the hills"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "verrat-heim",
+      "made_from": "1dd5c5d95cc4",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 5. The plain, 110 km wide, as in scene 3",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The blue stream stands before Hannibal. He speaks to them, and it divides into many small ones that leave the picture on all sides.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Before his camp",
+          "facts": [
+            "celts-desert-from-the-roman-camp"
+          ]
+        },
+        {
+          "id": "kelten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move",
+            "fade"
+          ],
+          "where": "From him home, in all directions",
+          "facts": [
+            "celts-desert-from-the-roman-camp"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "West of the Roman camp",
+          "facts": [
+            "scipio-at-placentia-refuses-battle"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Word on the map: 'Nach Hause geschickt'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Before his camp",
+          "tag": "fact",
+          "facts": [
+            "celts-desert-from-the-roman-camp"
+          ]
+        },
+        {
+          "element": "kelten: From him home, in all directions",
+          "tag": "fact",
+          "facts": [
+            "celts-desert-from-the-roman-camp"
+          ]
+        },
+        {
+          "element": "lager: West of the Roman camp",
+          "tag": "fact",
+          "facts": [
+            "scipio-at-placentia-refuses-battle"
+          ]
+        },
+        {
+          "element": "The place of the camp by Placentia",
+          "tag": "invented",
+          "why": "Polybius says: by Placentia; ours lies west of the Trebia, because Scipio later crosses the river to the hills"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "verrat-boier",
+      "made_from": "cd05f1e672c1",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 5. The plain, 110 km wide, as in scene 3",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Another blue people comes, with three men in chains. Hannibal looks at the three and sends them back with a gesture. Then hands are shaken.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Before his camp",
+          "facts": [
+            "boii-ally-with-hannibal"
+          ]
+        },
+        {
+          "id": "boier",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "To him and back",
+          "facts": [
+            "boii-ally-with-hannibal"
+          ]
+        },
+        {
+          "id": "gefangene",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "Three men among them",
+          "facts": [
+            "boii-ally-with-hannibal"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "Behind him",
+          "facts": [
+            "boii-ally-with-hannibal"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: single persons close up; men in chains"
+      ],
+      "words": [
+        "Name of the people: 'Boier'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Before his camp",
+          "tag": "fact",
+          "facts": [
+            "boii-ally-with-hannibal"
+          ]
+        },
+        {
+          "element": "boier: To him and back",
+          "tag": "fact",
+          "facts": [
+            "boii-ally-with-hannibal"
+          ]
+        },
+        {
+          "element": "gefangene: Three men among them",
+          "tag": "fact",
+          "facts": [
+            "boii-ally-with-hannibal"
+          ]
+        },
+        {
+          "element": "lager: Behind him",
+          "tag": "fact",
+          "facts": [
+            "boii-ally-with-hannibal"
+          ]
+        },
+        {
+          "element": "The three were seized in episode 3",
+          "tag": "fact",
+          "facts": [
+            "boii-seize-the-land-commissioners"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "flucht-trebia",
+      "made_from": "3d730c6c5f08",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 6. The Trebia with Placentia and the hills, 40 km wide",
+        "end": "The same: the camera stands still",
+        "why": "Camp, river and hills in one picture: the ground of episode 6"
+      },
+      "happens": "Second night, second column without fires. Before it a river, behind the river hills.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "From the camp over the Trebia to the hills",
+          "facts": [
+            "scipio-moves-to-the-trebia"
+          ]
+        },
+        {
+          "id": "scipio",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "publius-scipio",
+          "do": [
+            "move"
+          ],
+          "where": "In the column, carried",
+          "facts": [
+            "scipio-moves-to-the-trebia"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "Empty",
+          "facts": [
+            "scipio-moves-to-the-trebia"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "before dawn",
+        "sure": "fact",
+        "facts": [
+          "scipio-moves-to-the-trebia"
+        ]
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Name: 'Trebia'",
+        "City name: 'Placentia'"
+      ],
+      "sources": [
+        {
+          "element": "legionen: From the camp over the Trebia to the hills",
+          "tag": "fact",
+          "facts": [
+            "scipio-moves-to-the-trebia"
+          ]
+        },
+        {
+          "element": "scipio: In the column, carried",
+          "tag": "fact",
+          "facts": [
+            "scipio-moves-to-the-trebia"
+          ]
+        },
+        {
+          "element": "lager: Empty",
+          "tag": "fact",
+          "facts": [
+            "scipio-moves-to-the-trebia"
+          ]
+        },
+        {
+          "element": "The place of the camp by Placentia",
+          "tag": "invented",
+          "why": "Polybius says: by Placentia; ours lies west of the Trebia, because Scipio later crosses the river to the hills"
+        },
+        {
+          "element": "The place of the new camp",
+          "tag": "assumed",
+          "why": "Near today's Rivergaro, as Goldsworthy thinks"
+        },
+        {
+          "element": "That Scipio is carried",
+          "tag": "invented",
+          "why": "The sources only say that the wound hurt him"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "flucht-lager",
+      "made_from": "512a2e5b2e09",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 6. The Trebia with Placentia and the hills, 40 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The swarm of the Numidians comes over the plain, reaches the empty camp and stops there. Smoke rises. Far ahead the last red blocks climb out of the river.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "numider",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "To the empty camp, where they stay",
+          "facts": [
+            "scipio-moves-to-the-trebia"
+          ]
+        },
+        {
+          "id": "rauch",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "In the camp",
+          "facts": [
+            "scipio-moves-to-the-trebia"
+          ]
+        },
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Up into the hills",
+          "facts": [
+            "scipio-moves-to-the-trebia"
+          ]
+        },
+        {
+          "id": "letzte",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "rout"
+          ],
+          "where": "At the river",
+          "facts": [
+            "scipio-moves-to-the-trebia"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "The Romans leave before dawn (scipio-moves-to-the-trebia); the pursuit in the morning is our reading."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Card with source: 'Livius: Sie suchen Beute. Polybios: Sie legen Feuer.'"
+      ],
+      "sound": "Hooves that stop",
+      "sources": [
+        {
+          "element": "numider: To the empty camp, where they stay",
+          "tag": "fact",
+          "facts": [
+            "scipio-moves-to-the-trebia"
+          ]
+        },
+        {
+          "element": "rauch: In the camp",
+          "tag": "fact",
+          "facts": [
+            "scipio-moves-to-the-trebia"
+          ]
+        },
+        {
+          "element": "legionen: Up into the hills",
+          "tag": "fact",
+          "facts": [
+            "scipio-moves-to-the-trebia"
+          ]
+        },
+        {
+          "element": "letzte: At the river",
+          "tag": "fact",
+          "facts": [
+            "scipio-moves-to-the-trebia"
+          ]
+        },
+        {
+          "element": "The place of the camp by Placentia",
+          "tag": "invented",
+          "why": "Polybius says: by Placentia; ours lies west of the Trebia, because Scipio later crosses the river to the hills"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "flucht-korn",
+      "made_from": "bcecf5b7ee90",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 6. The Trebia with Placentia and the hills, 40 km wide",
+        "end": "Opens once to the whole plain, 110 km wide",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The camera opens to the west. A walled place full of corn; a small heap of gold lies before its gate, and the gate opens from inside. The green banner goes in. The red men come out unharmed.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "clastidium",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "South of the Po, to the west",
+          "facts": [
+            "clastidium-betrayed"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "To Clastidium",
+          "facts": [
+            "clastidium-betrayed"
+          ]
+        },
+        {
+          "id": "besatzung",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Out of the gate, unharmed",
+          "facts": [
+            "clastidium-betrayed"
+          ]
+        },
+        {
+          "id": "korn",
+          "element": "trek",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From the place to Hannibal's camp",
+          "facts": [
+            "clastidium-betrayed"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: coins; a gate that opens; sacks of corn"
+      ],
+      "words": [
+        "City name: 'Clastidium'",
+        "Number: '400 Goldstücke'"
+      ],
+      "sources": [
+        {
+          "element": "clastidium: South of the Po, to the west",
+          "tag": "fact",
+          "facts": [
+            "clastidium-betrayed"
+          ]
+        },
+        {
+          "element": "hannibal: To Clastidium",
+          "tag": "fact",
+          "facts": [
+            "clastidium-betrayed"
+          ]
+        },
+        {
+          "element": "besatzung: Out of the gate, unharmed",
+          "tag": "fact",
+          "facts": [
+            "clastidium-betrayed"
+          ]
+        },
+        {
+          "element": "korn: From the place to Hannibal's camp",
+          "tag": "fact",
+          "facts": [
+            "clastidium-betrayed"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rom-ausreden",
+      "made_from": "7ef0b7c187bf",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 7. All Italy, 1,500 km wide, as at the end of scene 2",
+        "end": "The same: the camera stands still",
+        "why": "All Italy, because the next army comes from its other end"
+      },
+      "happens": "Rome. Three voices over the city, one after the other; each knows a reason. Up in the north the red blocks of the infantry stand whole.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "stimmen",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over Rome",
+          "facts": [
+            "rome-explains-the-first-defeat-away"
+          ]
+        },
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "In the north, untouched",
+          "facts": [
+            "rome-explains-the-first-defeat-away"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Small, in the north",
+          "facts": [
+            "rome-explains-the-first-defeat-away"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Speech bubble: 'Die Legionen haben noch gar nicht gekämpft!' In Rom, nach Polybios 3.68"
+      ],
+      "sources": [
+        {
+          "element": "stimmen: Over Rome",
+          "tag": "fact",
+          "facts": [
+            "rome-explains-the-first-defeat-away"
+          ]
+        },
+        {
+          "element": "legionen: In the north, untouched",
+          "tag": "fact",
+          "facts": [
+            "rome-explains-the-first-defeat-away"
+          ]
+        },
+        {
+          "element": "hannibal: Small, in the north",
+          "tag": "fact",
+          "facts": [
+            "rome-explains-the-first-defeat-away"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rom-marsch",
+      "made_from": "cde84fa55535",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 7. All Italy, 1,500 km wide, as at the end of scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "From the south a long red column comes up through Italy. It goes into Rome, the city lights up, and it leaves on the other side, longer and brighter than before.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "sempronius",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "From the south through Rome to the north",
+          "facts": [
+            "rome-explains-the-first-defeat-away"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Small, in the north",
+          "facts": [
+            "rome-explains-the-first-defeat-away"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a city that cheers"
+      ],
+      "words": [
+        "Word on the map: 'Vierzig Tage Marsch'",
+        "City name: 'Ariminum'"
+      ],
+      "sound": "Steps and cheering",
+      "sources": [
+        {
+          "element": "sempronius: From the south through Rome to the north",
+          "tag": "fact",
+          "facts": [
+            "rome-explains-the-first-defeat-away"
+          ]
+        },
+        {
+          "element": "hannibal: Small, in the north",
+          "tag": "fact",
+          "facts": [
+            "rome-explains-the-first-defeat-away"
+          ]
+        },
+        {
+          "element": "Forty days, Ariminum",
+          "tag": "fact",
+          "facts": [
+            "sempronius-men-march-forty-days"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rom-hannibal",
+      "made_from": "b18fee88eb57",
+      "stage": "po-west",
+      "camera": {
+        "start": "Scene 8. The Trebia, 40 km wide, as in scene 6",
+        "end": "Stands still; the last picture is held four seconds",
+        "why": "The ground of the next battle, empty; episode 6 begins here"
+      },
+      "happens": "Two red camps side by side on the hills. Across the river, on the empty plain, one single green rider. He goes slowly from place to place, stops, and looks at the ground.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "lager-scipio",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "On the hills east of the Trebia",
+          "facts": [
+            "sempronius-men-march-forty-days"
+          ]
+        },
+        {
+          "id": "lager-sempronius",
+          "element": "camp",
+          "side": "rome",
+          "do": [
+            "appear"
+          ],
+          "where": "Beside it",
+          "facts": [
+            "sempronius-men-march-forty-days"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Alone on the plain west of the river",
+          "facts": [
+            "goldsworthy-camp-near-rivergaro"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Label: 'Scipio'",
+        "Label: 'Sempronius'",
+        "Name: 'Trebia'"
+      ],
+      "sound": "Wind",
+      "sources": [
+        {
+          "element": "lager-scipio: On the hills east of the Trebia",
+          "tag": "fact",
+          "facts": [
+            "sempronius-men-march-forty-days"
+          ]
+        },
+        {
+          "element": "lager-sempronius: Beside it",
+          "tag": "fact",
+          "facts": [
+            "sempronius-men-march-forty-days"
+          ]
+        },
+        {
+          "element": "hannibal: Alone on the plain west of the river",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-camp-near-rivergaro"
+          ]
+        },
+        {
+          "element": "That he rides alone",
+          "tag": "assumed",
+          "why": "The script says only that he chooses the field"
+        }
+      ],
+      "changed_in": 1
+    }
+  ]
+}

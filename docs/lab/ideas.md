@@ -30,11 +30,16 @@
 | 18 | [Troops worked out man by man](#18-troops-worked-out-man-by-man) | Animation | M to L | Medium | **Picked** 30 Dec 2026, issue #835; other weapons and horse are explored further |
 | 19 | [Hannibal as an animated figure](#19-hannibal-as-an-animated-figure) | Animation | M | High | **Dropped** 30 Dec 2026 |
 | 20 | [Horse, arrows, spears, elephants](#20-horse-arrows-spears-elephants) | Animation | M to L | Medium | **Picked** 30 Dec 2026: horse, javelins, elephants, issue #862; formations are explored further |
-| Rounds | [Round 2](round-2.md) and [round 3](round-3.md), three ideas each | | | | Tested, shown to the owner |
+| 21 | [The rain before the battle](round-2.md#the-rain-before-the-battle) | Maps | M | Low | **Picked** 30 Dec 2026 for Hannibal episode 6, issue #842 |
+| 22 | [The star over the pass](round-2.md#the-star-that-dates-the-pass) | Storytelling | S | Medium | **Picked** 30 Dec 2026, only as an easter egg in Hannibal episode 4, issue #851 |
+| 23 | [The ring at Cannae](round-2.md#the-ring-at-cannae) | Storytelling | M | Medium | Tested; second version made after the owner's answer, waits for him |
+| 24 | [Put out the witnesses](round-3.md#put-out-the-witnesses) | Storytelling | S to M | Low | Tested for Hannibal episode 24, waits for the owner |
+| 25 | [What is not certain casts no shadow](round-3.md#what-is-not-certain-casts-no-shadow) | Storytelling | S to M | Medium | Tested for Hannibal episode 11, waits for the owner |
 | 26 | [The shadows of Cannae at Zama](#26-the-shadows-of-cannae-at-zama) | Storytelling | M | High | New |
 | 27 | [Seven years at one gate](#27-seven-years-at-one-gate) | Storytelling | M | Medium | New |
 | 28 | [The men of Cannae carry a sign](#28-the-men-of-cannae-carry-a-sign) | Storytelling | S | Low | New |
 | 29 | [Weigh the bad silver](#29-weigh-the-bad-silver) | Storytelling | S | Low | New |
+| 30 | [The war runs backwards](round-3.md#the-war-runs-backwards) | Storytelling | S to M | Low | Tested for Hannibal episode 15, waits for the owner |
 
 ## Tested
 
