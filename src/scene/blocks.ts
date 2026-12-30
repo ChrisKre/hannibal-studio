@@ -5,20 +5,21 @@
  * Sizes, colours and the make-up of each unit come from data/block-style.json. No number of blocks is a number of men, but on the campaign map (src/scene/counts.ts).
  */
 import style from "../../data/block-style.json" with { type: "json" };
-import { battleBlocks, LENGTH, siegeOf, wallOf, battlePlaces } from "./battle.ts";
+import { battleBlocks, inBattle, LENGTH, siegeOf, wallOf, battlePlaces } from "./battle.ts";
 import { type Dust, dustAt, type Trodden, trodden } from "./dust.ts";
 import { bannerFoot, COMMANDERS, type LeaderStand, leaderWide } from "../kits/banner/index.ts";
 import { standGroup, standKits } from "../kits/ground.ts";
-import { groupKit, KITS } from "../kits/index.ts";
+import { groupKit } from "../kits/index.ts";
 import { manning, raisedOn, rampartPlaces } from "../kits/rampart/ground.ts";
 import { courseOf, type RampartNow } from "../kits/rampart/index.ts";
-import type { Camps } from "../kits/kit.ts";
+import type { Camps, Soldier } from "../kits/kit.ts";
 import { clearOf, type Trod, trailGround } from "../kits/trail/index.ts";
 import { type Dash, wakeOf } from "../kits/wake/index.ts";
 import { CLOSE, type Footing, MAP_CELL } from "./block-ground.ts";
 import { inRow, level } from "./block-rows.ts";
 import { army, lengthOf, menAt, type Pose, staying } from "./counts.ts";
 import { citiesOf, type CityStand } from "./block-map.ts";
+import { menOf, sizeOfMen } from "./men.ts";
 import { type Around, leaderAt, type Marching, movedOf, standing, trodOf, type Walker, walkers } from "./host.ts";
 import { type Hinder, HINDERS } from "./placing.ts";
 import { type Group, type Mark, type Moment, momentOf, type Pair, place, type Scene, type SceneFile, timeOf, type View, type Troops } from "./model.ts";
@@ -158,12 +159,12 @@ const DRAWS = new Set(["boat", "raft", "ship", "elephant", "horse", "counter.foo
 export function notInBlocks(file: SceneFile, cell: number): string | null {
   if (cell > MAP_CELL && file.troops?.some((k) => k.look === "mass")) return "on a campaign map troops are blocks or men, never a mass (#551, #417)";
   if (cell > MAP_CELL && file.ramparts?.length) return "a rampart stands on close ground only: on a campaign map nobody would see it (#526)";
+  if (cell > MAP_CELL && file.volleys?.length) return "a volley flies on close ground only: on a campaign map nobody would see it";
   if (cell <= MAP_CELL && file.groups.some((g) => g.leader)) return "a \"leader\" stands on the campaign map only; close up a person is a counter.hero (#417)";
   const missing = [...new Set(file.groups.map((g) => g.element).filter((e): e is string => !!e && !DRAWS.has(e) && !groupKit(e)))];
   if (missing.length) return `blocks draw no ${missing.join(", ")} yet (#435)`;
   if (file.groups.some((g) => !g.element)) return "a group names no element of the catalogue";
-  const undrawn = KITS.filter((k) => k.undrawn).map((k) => k.list);
-  const more = ([...(cell > MAP_CELL ? ["route", "snow", "grows"] : ["route", "snow", "realms", "grows", "spotlights", "cities"]), ...undrawn] as (keyof SceneFile)[]).filter((k) => {
+  const more = ((cell > MAP_CELL ? ["route", "snow", "grows"] : ["route", "snow", "realms", "grows", "spotlights", "cities"]) as (keyof SceneFile)[]).filter((k) => {
     // A route may be named for its places; only drawing its line is still missing.
     const v = k === "route" ? file.route?.keys : (file as unknown as Record<string, unknown>)[k];
     return Array.isArray(v) ? v.length > 0 : !!v;
@@ -495,8 +496,42 @@ function wayOf(scene: Scene, group: Group, n: Mark, wide: number, on: Footing): 
   };
 }
 
-/** One second of the scene. `view` is the scene's camera unless the editor's free view replaces it. */
-export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: Moment = momentOf(scene, t)): Plan {
+/** Where the men of these blocks stand, in every look of the troops. */
+export function soldiersOf(blocks: readonly Block[], on: Footing, t: number): Soldier[] {
+  return blocks.flatMap((q) => {
+    // Women, children and men with bundles neither throw nor are thrown at; a portrait's guard and a sail do nothing.
+    if (!q.act || q.act.folk || q.act.kind === "horse" || q.act.shown < 0.5) return [];
+    const { kind, unit, id, up = 0, fled = -1 } = q.act;
+    if (kind === "elephant") return [{ id: `${q.of} ${unit} ${id}`, x: q.x, y: q.y, z: q.z - q.H / 2, tall: q.H, low: 0, flees: false }];
+    const { tall } = sizeOfMen(q);
+    return menOf(q, t).map((n) => ({ id: `${q.of} ${unit} ${n.k}`, x: n.x, y: n.y, z: kind === "crew" ? q.z - q.H / 2 : on.height(n.x, n.y) + up, tall, low: n.low, flees: fled > 0 }));
+  });
+}
+/** Men worked out for other seconds than the picture's, by scene and ground: a volley asks for the same few again and again. */
+const asked = new WeakMap<Scene, WeakMap<Footing, Map<string, Soldier[]>>>();
+function soldiersAt(scene: Scene, bare: Footing, group: string, t: number, v: View): Soldier[] {
+  let by = asked.get(scene);
+  if (!by) asked.set(scene, (by = new WeakMap()));
+  let all = by.get(bare);
+  if (!all) by.set(bare, (all = new Map()));
+  const T = Math.min(scene.seconds, Math.max(0, t));
+  const fights = inBattle(scene, group, T);
+  // A battle keeps its metres however wide the picture is; only a bank under it does not.
+  const key = fights && !scene.file.ramparts.length ? `${group} ${T}` : `${group} ${T} ${v.mpu}`;
+  let men = all.get(key);
+  if (!men) {
+    if (all.size > 600) all.clear();
+    const m = momentOf(scene, T);
+    const on = raisedOn(bare, m.effects.ramparts as RampartNow[], CLOSE.unit * v.mpu * sizeAt(v.mpu));
+    const own = (q: Block) => q.of.startsWith(`${group}/`);
+    const blocks = fights ? battleBlocks(scene, on, T, "men") : planAt(scene, bare, T, v, { ...m, marks: m.marks.filter((q) => q.group === group), leaders: [], effects: { ...m.effects, volleys: [] } }, true).blocks;
+    all.set(key, (men = soldiersOf(blocks.filter(own), on, T)));
+  }
+  return men;
+}
+
+/** One second of the scene. `view` is the scene's camera unless the editor's free view replaces it. `bodies`: only the blocks its marks stand for, without battles and dust. */
+export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: Moment = momentOf(scene, t), bodies = false): Plan {
   const all = tracks(scene);
   const v = view ?? m.view;
   const mpu = v.mpu;
@@ -786,7 +821,6 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
   // The wake lies under the ships that follow in it; it is ink over the picture, so it is left out there.
   const ships = props.filter((q) => q.kind === "ship");
   flat.dashes = flat.dashes.filter(({ p }) => ships.every((q) => p.every(([x, y]) => Math.hypot(x - q.x, y - q.y) > 0.5 * q.s)));
-  standKits(camps, m.effects, { H, t, mpu, size: sizeAt(mpu), unit: CLOSE.unit, height: on.height, shore: on.shore });
   makeRoom(men);
   for (const q of men) q.stand();
   const counted = on.map ? men.map((q) => q.b) : [];
@@ -794,7 +828,8 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
   const pale = style.campaign.trodden;
   const b = style.campaign.count.share * 1280 * mpu;
   blocks.push(...counted.map((q): Block => ({ ...q, z: q.z - q.H / 2 + (pale.size[1]! * b) / 2, L: q.L + (pale.size[0]! - 1) * b, W: q.W + (pale.size[0]! - 1) * b, H: pale.size[1]! * b, side: "trodden", mark: "none", part: [0, 0, 1, 1] })));
-  blocks.push(...battleBlocks(scene, on, t, m.troops));
+  if (!bodies) blocks.push(...battleBlocks(scene, on, t, m.troops));
+  standKits(camps, m.effects, { H, t, mpu, size: sizeAt(mpu), unit: CLOSE.unit, height: on.height, shore: on.shore, soldiers: (group, T) => soldiersAt(scene, bare, group, T, v) });
   for (const q of horses) {
     // A swimming horse is led by a line from the nearest canoe (docs/features/storyboard-and-elements/formats.md, element "horse").
     const b = canoes.sort((i, j) => Math.hypot(i.x - q.x, i.y - q.y) - Math.hypot(j.x - q.x, j.y - q.y))[0];
@@ -804,7 +839,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
   }
   const night = Math.min(1, Math.max(0, ...m.moods.filter((q) => q.mood === "night").map((q) => q.strength)));
   // Dust and trodden ground belong to a scene that shows its troops alive, also in the seconds it draws them as blocks.
-  const alive = !on.map && (m.troops !== "blocks" || scene.file.troops.some((k) => k.look !== "blocks"));
+  const alive = !on.map && !bodies && (m.troops !== "blocks" || scene.file.troops.some((k) => k.look !== "blocks"));
   for (const l of on.map ? m.leaders ?? [] : []) {
     const side = leaderWide(l.large) * 1280 * mpu;
     leaders.push({ ...l, z: bannerFoot(on, l.x, l.y, side), side });

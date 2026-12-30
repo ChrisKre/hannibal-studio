@@ -124,3 +124,21 @@ HANNIBAL_ROOT=/tmp/rampart node scratch/rampart/stills.ts OUT [NAME…]
 ![The night on the river](rampart-night.jpg)
 
 **Pictures without a rampart did not change.** Eleven stills drawn with the code before and after are the same to the byte: blocks, men and mass close up, two camps with fire and smoke at night, elephants, horse, a column, a people on the move, a ring of wagons that is fought for, and armies with banners on a map. The first five have Hannibal's settings; all stand on the storyboard's example ground, because no stage of Hannibal's was built here.
+
+## Javelins and arrows
+
+Test pictures of 30 December 2026, on the stages `battlefield` and `rhone-geneva`. They belong to no episode: how many units there are, where they stand and who falls are guesses.
+
+```sh
+npm run map -- build battlefield --series caesar
+HANNIBAL_ROOT=/tmp/javelins node scratch/javelins/stills.ts OUT [NAME…]
+```
+
+| Picture | Scene in `scratch/javelins/stills.ts` | What it shows |
+|---|---|---|
+| [volley-slope.jpg](volley-slope.jpg) | `hang`, second 4.8 | The Roman volley in the air |
+| [volley-three.jpg](volley-three.jpg) | `hang`, second 6; `wagen`, second 10; `rhone`, second 8 | It strikes the closed line; javelins from the wagons by night; from the rampart onto boats |
+
+**Pictures without a volley did not change.** Seventeen stills drawn with the code before and after are the same to the byte: five of Hannibal's scene `rhone-am-fluss` (seconds 20, 60, 100, 140, 170), eight of `scratch/people-and-wagons` and four of `scratch/rampart`.
+
+**What it costs:** the plan of a picture with 110 javelins in a battle of 8 units takes about 22 ms instead of 13 while the camera moves (Node, this machine, without the drawing).
