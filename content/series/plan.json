@@ -5513,36 +5513,6 @@
         "italian-captives-freed"
       ],
       "state": "open"
-    },
-    {
-      "id": "soeldnerkrieg-ohne-spaeteres-echo",
-      "what": "The unpaid army of episode 1 takes a large part of that episode and never returns: episode 29, where Carthage must pay again with empty chests, does not recall it. One sentence there would close it",
-      "episodes": [
-        "der-schwur",
-        "der-frieden"
-      ],
-      "facts": [
-        "polybius-gesco-ships-them-in-parts",
-        "polybius-sicca-and-the-sums",
-        "polybius-mercenaries-blame-hamilcar",
-        "polybius-hanno-asks-for-a-discount",
-        "livy-hannibal-laughs"
-      ],
-      "state": "open"
-    },
-    {
-      "id": "paullus-begraben-in-elf",
-      "what": "Episode 22 sets the burial of Paullus against the head of Hasdrubal, but episodes 10 and 11 do not tell that Hannibal had him buried. Half a sentence in episode 11 would prepare it",
-      "episodes": [
-        "nach-cannae",
-        "hasdrubal"
-      ],
-      "facts": [
-        "hasdrubal-head-thrown",
-        "livy-hannibal-sees-carthages-fortune",
-        "hoyos-buried-enemies-and-a-thrown-head"
-      ],
-      "state": "open"
     }
   ],
   "research": [
