@@ -1,0 +1,27 @@
+{
+  "claim": "The Remi, the Belgae nearest to Gaul, put themselves under the protection and power of Rome, offered hostages, grain and help, and said that all the other Belgae were in arms",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-2-3",
+      "words": "Remi, qui proximi Galliae ex Belgis sunt"
+    },
+    {
+      "source": "caesar-gallic-latin-2-3",
+      "words": "se suaque omnia in fidem atque potestatem populi Romani permittere"
+    },
+    {
+      "source": "caesar-gallic-latin-2-3",
+      "words": "obsides dare et imperata facere et oppidis recipere et frumento ceterisque rebus iuvare"
+    },
+    {
+      "source": "caesar-gallic-latin-2-3",
+      "words": "reliquos omnes Belgas in armis esse"
+    }
+  ],
+  "status": "compared",
+  "hook": "One people of the Belgae steps out of line and tells what it knows",
+  "compared": {
+    "hash": "67eb3e77282a86b8ceb0e35584d71fcc17309b7fa4aa2abd7ef896cc0ad2ba0a"
+  }
+}

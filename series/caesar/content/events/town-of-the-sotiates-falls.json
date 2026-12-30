@@ -1,0 +1,46 @@
+{
+  "title": "Crassus takes the town of the Sotiates",
+  "facts": [
+    "crassus-takes-the-town-of-the-sotiates",
+    "landmark-sotiates-town-is-sos"
+  ],
+  "who": [
+    "publius-crassus",
+    "sotiates"
+  ],
+  "where": {
+    "place": "sotium",
+    "sure": "stated",
+    "from": [
+      "crassus-takes-the-town-of-the-sotiates",
+      "landmark-sotiates-town-is-sos"
+    ]
+  },
+  "there": [
+    {
+      "who": "publius-crassus",
+      "from": [
+        "crassus-takes-the-town-of-the-sotiates"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "56",
+      "to": "56",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "army-splits-up"
+  ],
+  "changes": [
+    {
+      "place": "sotium",
+      "holder": "rome",
+      "facts": [
+        "crassus-takes-the-town-of-the-sotiates"
+      ]
+    }
+  ]
+}

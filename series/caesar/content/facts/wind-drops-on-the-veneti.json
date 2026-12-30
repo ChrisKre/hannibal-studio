@@ -1,0 +1,23 @@
+{
+  "claim": "When the ships of the Veneti turned to flee, the wind dropped and they could not move; the fight lasted from about the fourth hour until sunset, and very few of their ships reached the land",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-3-15",
+      "words": "tanta subito malacia ac tranquillitas extitit ut se ex loco movere non possent"
+    },
+    {
+      "source": "caesar-gallic-latin-3-15",
+      "words": "ut perpaucae ex omni numero noctis interventu ad terram"
+    },
+    {
+      "source": "caesar-gallic-latin-3-15",
+      "words": "ab hora fere IIII usque ad solis occasum"
+    }
+  ],
+  "status": "compared",
+  "hook": "The wind decides, and it stops",
+  "compared": {
+    "hash": "4132cd2ee82cbd3e4c5979ff0b6661a6193f8d8df8002a776c5c5811a97975ec"
+  }
+}

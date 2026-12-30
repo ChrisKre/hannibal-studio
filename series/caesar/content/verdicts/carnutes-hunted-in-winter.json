@@ -1,0 +1,8 @@
+{
+  "fact": "carnutes-hunted-in-winter",
+  "hash": "c5708af0cf7e96fbdc514515c5e45b48f2dd2f42512a5483a8982106e65c25a3",
+  "verdict": "supported",
+  "reason": "8.5.1-4 gives flight, storms, roofs at Cenabum, riders, heavy losses, scattering to neighbours.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Caesar burns Cenabum",
+  "facts": [
+    "cenabum-is-burned"
+  ],
+  "who": [
+    "caesar",
+    "carnutes"
+  ],
+  "where": {
+    "place": "cenabum",
+    "sure": "stated",
+    "from": [
+      "cenabum-is-burned"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "cenabum-is-burned"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "52",
+      "to": "52",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "caesar-crosses-the-cevennes"
+  ],
+  "changes": [
+    {
+      "place": "cenabum",
+      "holder": "rome",
+      "facts": [
+        "cenabum-is-burned"
+      ]
+    }
+  ]
+}

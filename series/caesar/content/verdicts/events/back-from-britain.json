@@ -1,0 +1,8 @@
+{
+  "event": "back-from-britain",
+  "hash": "30f44ae01036dc62a9f4586d9674bad9cb8d18b646deae7a65ddc66da8a73aaa",
+  "verdict": "supported",
+  "reason": "4.36.2-3 has the equinox near; guessed September fits.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

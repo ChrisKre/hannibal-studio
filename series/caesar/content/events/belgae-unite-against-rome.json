@@ -1,0 +1,21 @@
+{
+  "title": "The Belgae band together against Rome",
+  "facts": [
+    "belgae-band-together"
+  ],
+  "who": [
+    "belgae",
+    "caesar",
+    "labienus"
+  ],
+  "when": {
+    "date": {
+      "from": "58",
+      "to": "57",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "first-winter-in-gaul"
+  ]
+}

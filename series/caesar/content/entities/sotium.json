@@ -1,0 +1,10 @@
+{
+  "kind": "place",
+  "name": "Sotium",
+  "names": {
+    "caesar": "oppidum Sotiatium"
+  },
+  "facts": [
+    "landmark-sotiates-town-is-sos"
+  ]
+}

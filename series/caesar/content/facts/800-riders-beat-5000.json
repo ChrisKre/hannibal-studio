@@ -1,0 +1,23 @@
+{
+  "claim": "By Caesar’s account the Germans asked for a truce, and on that very day 800 of their riders attacked his 5,000 horsemen and put them to flight; 74 of his riders died",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-4-12",
+      "words": "quorum erat V milium numerus, cum ipsi non amplius DCCC equites haberent"
+    },
+    {
+      "source": "caesar-gallic-latin-4-12",
+      "words": "is dies indutiis erat ab his petitus"
+    },
+    {
+      "source": "caesar-gallic-latin-4-12",
+      "words": "ex equitibus nostris interficiuntur IIII et LXX"
+    }
+  ],
+  "status": "compared",
+  "hook": "One rider against six, and the six run",
+  "compared": {
+    "hash": "994d118c9eab1704ccf2d9c97a7ba9f9659c9bc1ff002e6413ff5c5c6e8ecd5b"
+  }
+}

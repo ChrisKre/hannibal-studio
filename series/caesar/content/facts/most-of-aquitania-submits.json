@@ -1,0 +1,27 @@
+{
+  "claim": "Aquitanians and Cantabrians, 50,000 men by Caesar’s count, were beaten by Publius Crassus in their own camp when fresh cohorts went round by a longer way and broke in elsewhere; then the greatest part of Aquitania surrendered and sent hostages",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-3-26",
+      "words": "longiore itinere circumductis"
+    },
+    {
+      "source": "caesar-gallic-latin-3-26",
+      "words": "Hostes undique circumventi"
+    },
+    {
+      "source": "caesar-gallic-latin-3-26",
+      "words": "ex milium L numero, quae ex Aquitania Cantabrisque convenisse constabat"
+    },
+    {
+      "source": "caesar-gallic-latin-3-27",
+      "words": "maxima pars Aquitaniae sese Crasso dedidit obsidesque ultro misit"
+    }
+  ],
+  "status": "compared",
+  "hook": "A victory won without Caesar",
+  "compared": {
+    "hash": "f09de4291822793896bf98a3260864d39f839e86b9230d8b0480e812fa07a07e"
+  }
+}

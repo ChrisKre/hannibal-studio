@@ -1,0 +1,30 @@
+{
+  "title": "Most of Aquitania gives in to Publius Crassus",
+  "facts": [
+    "most-of-aquitania-submits"
+  ],
+  "who": [
+    "publius-crassus",
+    "aquitani"
+  ],
+  "when": {
+    "date": {
+      "from": "56",
+      "to": "56",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "town-of-the-sotiates-falls"
+  ],
+  "changes": [
+    {
+      "area": "aquitania",
+      "holder": "rome",
+      "kind": "ruled",
+      "facts": [
+        "most-of-aquitania-submits"
+      ]
+    }
+  ]
+}

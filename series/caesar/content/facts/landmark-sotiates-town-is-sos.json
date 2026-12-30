@@ -1,0 +1,14 @@
+{
+  "claim": "The Landmark edition identifies the town of the Sotiates as Sotium, today Sos",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p98"
+    }
+  ],
+  "status": "compared",
+  "hook": "The town in Aquitania has a name on today’s map",
+  "compared": {
+    "hash": "ddda426bf0ec08d71436d53be0d10005797bfb4b87efac082887c7f3979a8c68"
+  }
+}

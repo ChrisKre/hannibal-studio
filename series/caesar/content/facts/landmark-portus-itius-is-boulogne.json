@@ -1,0 +1,14 @@
+{
+  "claim": "The harbour from which Caesar sailed to Britain, Portus Itius, is identified with today’s Boulogne; the Landmark edition also names Wissant and Calais as possible",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p121"
+    }
+  ],
+  "status": "compared",
+  "hook": "From here Rome looks across to Britain",
+  "compared": {
+    "hash": "c7af07f2b3fa40306df1d7cb97aa144d60c69aef232b865c96261926ec8b345a"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "claim": "In front of the lines at Alesia the Romans dug pits with sharpened, fire-hardened stakes and hid them under twigs; they called them lilies because they looked like the flower",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-73",
+      "words": "praeacuti et praeusti demittebantur"
+    },
+    {
+      "source": "caesar-gallic-latin-7-73",
+      "words": "viminibus ac virgultis integebatur"
+    },
+    {
+      "source": "caesar-gallic-latin-7-73",
+      "words": "Id ex similitudine floris lilium appellabant"
+    }
+  ],
+  "status": "compared",
+  "hook": "The soldiers name the trap after a flower",
+  "compared": {
+    "hash": "904d7bdfa755f535afed3d3fe129916b27f31e33a439f6ea52ce87a452000512"
+  }
+}

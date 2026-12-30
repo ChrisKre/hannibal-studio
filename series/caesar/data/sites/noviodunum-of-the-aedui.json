@@ -1,0 +1,14 @@
+{
+  "name": "Noviodunum?/Nevirnum?",
+  "point": [
+    3.15955,
+    46.98717
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "138495",
+    "url": "https://pleiades.stoa.org/places/138495",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

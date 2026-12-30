@@ -1,0 +1,31 @@
+{
+  "claim": "The Atuatuci surrendered their town when the high Roman works began to move towards the wall, kept back a third of their weapons and broke out at night; Caesar beat them back and sold all who were in the town, 53,000 people by the count of the buyers",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-2-31",
+      "words": "Ubi vero moveri et adpropinquare muris viderunt"
+    },
+    {
+      "source": "caesar-gallic-latin-2-32",
+      "words": "circiter parte tertia, ut postea perspectum est, celata atque in oppido retenta"
+    },
+    {
+      "source": "caesar-gallic-latin-2-33",
+      "words": "omnibus copiis repente ex oppido eruptionem fecerunt"
+    },
+    {
+      "source": "caesar-gallic-latin-2-33",
+      "words": "sectionem eius oppidi universa Caesar vendidit"
+    },
+    {
+      "source": "caesar-gallic-latin-2-33",
+      "words": "capitum numerus ad eum relatus est milium LIII"
+    }
+  ],
+  "status": "compared",
+  "hook": "A whole town is sold in one lot",
+  "compared": {
+    "hash": "ce96c45e736c1997c568b3ea0d4c5f245220409c49b0c98bf860f8a0634dd298"
+  }
+}

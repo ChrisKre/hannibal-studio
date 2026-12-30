@@ -1,0 +1,17 @@
+{
+  "claim": "The Landmark edition places Noviodunum of the Suessiones on a height near today’s Soissons; Goldsworthy calls the exact place unknown but thinks the area of Soissons most probable",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p60"
+    },
+    {
+      "source": "goldsworthy-caesar-2006-p242"
+    }
+  ],
+  "status": "compared",
+  "hook": "The town is gone; the area is likely",
+  "compared": {
+    "hash": "82d4836312a98f6c006bc8bbf53afcddd07a04ef0f3276c92507c8887abada93"
+  }
+}

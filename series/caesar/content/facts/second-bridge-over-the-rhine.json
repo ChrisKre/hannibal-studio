@@ -1,0 +1,27 @@
+{
+  "claim": "Caesar had a second bridge built over the Rhine a little upstream of the first, finished in a few days; the Suebi drew back into their farthest woods, and he turned round for want of grain",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-6-9",
+      "words": "paulum supra eum locum quo ante exercitum traduxerat facere pontem instituit"
+    },
+    {
+      "source": "caesar-gallic-latin-6-9",
+      "words": "paucis diebus opus efficitur"
+    },
+    {
+      "source": "caesar-gallic-latin-6-10",
+      "words": "penitus ad extremos fines se recepisse"
+    },
+    {
+      "source": "caesar-gallic-latin-6-29",
+      "words": "inopiam frumenti veritus"
+    }
+  ],
+  "status": "compared",
+  "hook": "The second bridge takes only a few days",
+  "compared": {
+    "hash": "0c73d9da51c4fb87dc013807a88cc73f76046ecc74c96d74dae9fafae04b9ab4"
+  }
+}

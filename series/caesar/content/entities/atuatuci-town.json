@@ -1,0 +1,10 @@
+{
+  "kind": "place",
+  "name": "the town of the Atuatuci",
+  "names": {
+    "caesar": "unum oppidum egregie natura munitum"
+  },
+  "facts": [
+    "landmark-atuatuci-town-unknown"
+  ]
+}

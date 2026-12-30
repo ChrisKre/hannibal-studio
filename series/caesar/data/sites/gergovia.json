@@ -1,0 +1,14 @@
+{
+  "name": "Gergovia?",
+  "point": [
+    3.12414,
+    45.71817
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "138373",
+    "url": "https://pleiades.stoa.org/places/138373",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

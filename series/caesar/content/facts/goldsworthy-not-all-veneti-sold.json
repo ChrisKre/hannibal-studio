@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy doubts that all the Veneti were sold: so many people could hardly be rounded up, and perhaps it struck only the men of fighting age who had been taken or had surrendered",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p266"
+    }
+  ],
+  "status": "compared",
+  "hook": "Was a whole people really sold?",
+  "disputed_by": [
+    "veneti-council-killed"
+  ],
+  "compared": {
+    "hash": "2c8d5712d08d61cec2fdca94f3377d8de0a451cfc1bbd2252e492c91419997e3"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Gesoriacum/Bononia",
+  "point": [
+    1.61483,
+    50.72567
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "109008",
+    "url": "https://pleiades.stoa.org/places/109008",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

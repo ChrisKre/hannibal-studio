@@ -1,0 +1,14 @@
+{
+  "claim": "Durocortorum, where Acco died, is today’s Reims",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p312"
+    }
+  ],
+  "status": "compared",
+  "hook": "One of the chief towns of the Remi",
+  "compared": {
+    "hash": "e0d22d36b623151932ebe8e0e317dda71601f4dc3176c89e9d28a4507ff10662"
+  }
+}

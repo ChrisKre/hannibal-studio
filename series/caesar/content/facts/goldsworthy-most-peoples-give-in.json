@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy writes that after Alesia nearly all the peoples who had taken part in the revolt gave in",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p342"
+    }
+  ],
+  "status": "compared",
+  "hook": "Nearly all, not all",
+  "compared": {
+    "hash": "b4fed9e8c685eb8a52ac1d1f4c3158ab3d9051bdea08617f1adfbaf02e264bcb"
+  }
+}

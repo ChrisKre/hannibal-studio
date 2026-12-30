@@ -1,0 +1,45 @@
+{
+  "title": "Caesar is beaten at Gergovia",
+  "facts": [
+    "attack-on-gergovia-fails",
+    "petronius-saves-his-men",
+    "goldsworthy-gergovia-near-clermont"
+  ],
+  "who": [
+    "caesar",
+    "vercingetorix",
+    "arverni"
+  ],
+  "where": {
+    "place": "gergovia",
+    "sure": "guessed",
+    "from": [
+      "attack-on-gergovia-fails",
+      "goldsworthy-gergovia-near-clermont"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "attack-on-gergovia-fails"
+      ]
+    },
+    {
+      "who": "vercingetorix",
+      "from": [
+        "attack-on-gergovia-fails"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "52",
+      "to": "52",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "litaviccus-revolt"
+  ]
+}

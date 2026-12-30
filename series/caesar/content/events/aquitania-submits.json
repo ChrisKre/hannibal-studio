@@ -1,0 +1,20 @@
+{
+  "title": "Aquitania gives hostages",
+  "facts": [
+    "aquitania-gives-hostages"
+  ],
+  "who": [
+    "caesar",
+    "aquitani"
+  ],
+  "when": {
+    "date": {
+      "from": "51",
+      "to": "51",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "siege-of-uxellodunum"
+  ]
+}

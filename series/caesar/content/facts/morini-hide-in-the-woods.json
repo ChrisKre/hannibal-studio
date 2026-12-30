@@ -1,0 +1,31 @@
+{
+  "claim": "Late in the summer Caesar went against the Morini and Menapii, who withdrew with all they had into woods and swamps; his men felled trees until storms and rain stopped them, and he burned villages and farms and led the army away",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-3-28",
+      "words": "prope exacta iam aestas erat"
+    },
+    {
+      "source": "caesar-gallic-latin-3-28",
+      "words": "continentesque silvas ac paludes habebant, eo se suaque omnia contulerunt"
+    },
+    {
+      "source": "caesar-gallic-latin-3-29",
+      "words": "silvas caedere instituit"
+    },
+    {
+      "source": "caesar-gallic-latin-3-29",
+      "words": "sunt tempestates consecutae uti opus necessario intermitteretur"
+    },
+    {
+      "source": "caesar-gallic-latin-3-29",
+      "words": "vastatis omnibus eorum agris, vicis aedificiisque incensis, Caesar exercitum reduxit"
+    }
+  ],
+  "status": "compared",
+  "hook": "An enemy who will not come out for a battle",
+  "compared": {
+    "hash": "e2443067d862cbbcde9c45baee81a71fd0f0df9bc8ff6d5e2e6a5d9f2ec56af2"
+  }
+}

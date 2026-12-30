@@ -1,0 +1,8 @@
+{
+  "event": "second-rhine-crossing",
+  "hash": "942e3bf3023a9715e3da2d950f69f23ce785d242c6bd518f40f24181c55c2ce6",
+  "verdict": "supported",
+  "reason": "6.9.3-5 and 6.29 give bridge and Caesar; year guessed, uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

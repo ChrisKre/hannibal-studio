@@ -1,0 +1,18 @@
+{
+  "claim": "Most scholars, says the Landmark edition, put Caesar’s first landing in Britain on the beach between Walmer and Deal",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-4-23",
+      "words": "aperto ac plano litore naves constituit"
+    },
+    {
+      "source": "landmark-caesar-2017-p123"
+    }
+  ],
+  "status": "compared",
+  "hook": "An open beach after the high coast",
+  "compared": {
+    "hash": "1e81f0bef4160359e260e8b7aaae8be7369341dd7d59c050299d9f206a576b8b"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "claim": "For these deeds a thanksgiving of fifteen days was decreed after Caesar’s letters, which, he writes, had happened to nobody before",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-2-35",
+      "words": "omni Gallia pacata"
+    },
+    {
+      "source": "caesar-gallic-latin-2-35",
+      "words": "ex litteris Caesaris dierum XV supplicatio decreta est, quod ante id tempus accidit nulli"
+    }
+  ],
+  "status": "compared",
+  "hook": "Rome celebrates longer than ever",
+  "compared": {
+    "hash": "5ec362a3ebcde2d044ce4245494d5ce50d8cae0d9d0b96a8b8c4fffd25980cc7"
+  }
+}

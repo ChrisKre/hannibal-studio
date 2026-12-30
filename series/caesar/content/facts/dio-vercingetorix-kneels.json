@@ -1,0 +1,27 @@
+{
+  "claim": "In Cassius Dio Vercingetorix comes to Caesar unannounced, hoping for pardon because they had once been friends; he falls on his knees without a word, and Caesar reproaches him with that friendship and has him chained",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "dio-greek-40-41",
+      "words": "ἐν φιλίᾳ ποτὲ τῷ Καίσαρι ἐγεγόνει, συγγνώμης παρʼ αὐτοῦ τεύξεσθαι"
+    },
+    {
+      "source": "dio-greek-40-41",
+      "words": "εἶπε μὲν οὐδέν, πεσὼν δὲ ἐς γόνυ"
+    },
+    {
+      "source": "dio-greek-40-41",
+      "words": "εὐθὺς ἐν δεσμοῖς ἔδησε"
+    }
+  ],
+  "status": "compared",
+  "hook": "Dio says that the two had once been friends",
+  "disputed_by": [
+    "vercingetorix-is-handed-over",
+    "plutarch-vercingetorix-rides-out"
+  ],
+  "compared": {
+    "hash": "e027590951adb8c3de5650163edf0d27e2cd3c690f37e6f8e59a2cdbf4de746d"
+  }
+}

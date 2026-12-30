@@ -1,0 +1,56 @@
+{
+  "title": "Caesar shuts Vercingetorix in at Alesia",
+  "facts": [
+    "two-rings-around-alesia",
+    "lilies-in-front-of-the-ditch",
+    "alesia-on-mont-auxois"
+  ],
+  "who": [
+    "caesar",
+    "vercingetorix",
+    "mandubii"
+  ],
+  "where": {
+    "place": "alesia",
+    "sure": "stated",
+    "from": [
+      "two-rings-around-alesia",
+      "alesia-on-mont-auxois"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "two-rings-around-alesia"
+      ]
+    },
+    {
+      "who": "vercingetorix",
+      "from": [
+        "two-rings-around-alesia"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "52",
+      "to": "52",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "cavalry-battle-before-alesia"
+  ],
+  "changes": [
+    {
+      "place": "alesia",
+      "holder": "gauls",
+      "besieged": true,
+      "by": "rome",
+      "facts": [
+        "two-rings-around-alesia"
+      ]
+    }
+  ]
+}

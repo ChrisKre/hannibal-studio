@@ -1,0 +1,23 @@
+{
+  "claim": "Every village and farm that anyone saw was burned, and prisoners insisted that Ambiorix had just been seen and was hardly out of sight; but he escaped from hiding place to hiding place with no more than four riders to whom he trusted his life",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-6-43",
+      "words": "Omnes vici atque omnia aedificia quae quisque conspexerat incendebantur"
+    },
+    {
+      "source": "caesar-gallic-latin-6-43",
+      "words": "visum ab se Ambiorigem in fuga circumspicerent captivi"
+    },
+    {
+      "source": "caesar-gallic-latin-6-43",
+      "words": "non maiore equitum praesidio quam quattuor, quibus solis vitam suam committere audebat"
+    }
+  ],
+  "status": "compared",
+  "hook": "They burn everything and do not get the one man",
+  "compared": {
+    "hash": "62a3cd55b0d799609d214ffb1f75caabafd636e370be230bc20bdaf98adcb38e"
+  }
+}

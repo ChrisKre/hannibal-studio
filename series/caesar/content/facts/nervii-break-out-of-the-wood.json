@@ -1,0 +1,39 @@
+{
+  "claim": "While six legions were building their camp on a hill above the river Sabis, the Nervii and their allies burst out of the wood on the other bank, swept the cavalry aside and ran through the river and up the hill; many Romans had no time even to put on their helmets",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-2-19",
+      "words": "interim legiones VI quae primae venerant, opere dimenso, castra munire coeperunt"
+    },
+    {
+      "source": "caesar-gallic-latin-2-19",
+      "words": "subito omnibus copiis provolaverunt"
+    },
+    {
+      "source": "caesar-gallic-latin-2-19",
+      "words": "incredibili celeritate ad flumen decucurrerunt"
+    },
+    {
+      "source": "caesar-gallic-latin-2-19",
+      "words": "adverso colle ad nostra castra"
+    },
+    {
+      "source": "caesar-gallic-latin-2-21",
+      "words": "ad galeas induendas scutisque tegimenta detrahenda tempus defuerit"
+    },
+    {
+      "source": "caesar-gallic-latin-2-18",
+      "words": "ad flumen Sabim"
+    },
+    {
+      "source": "caesar-gallic-latin-2-16",
+      "words": "una cum Atrebatibus et Viromanduis, finitimis suis"
+    }
+  ],
+  "status": "compared",
+  "hook": "No line of battle, no helmets, no time",
+  "compared": {
+    "hash": "9049a070f257173af60f6547cd69bbc0b2bebe6d11c170b1bc096cd5a7f2e6dc"
+  }
+}

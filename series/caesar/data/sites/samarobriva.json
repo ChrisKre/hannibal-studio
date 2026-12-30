@@ -1,0 +1,14 @@
+{
+  "name": "Samarobriva Ambianorum",
+  "point": [
+    2.29795,
+    49.89361
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "109321",
+    "url": "https://pleiades.stoa.org/places/109321",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

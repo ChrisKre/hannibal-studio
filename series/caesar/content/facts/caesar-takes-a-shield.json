@@ -1,0 +1,19 @@
+{
+  "claim": "Caesar writes that he came to the hard-pressed Twelfth Legion on the right, took a shield from a soldier in the rear, went into the front line, called the centurions by name and had the ranks opened so that the men could use their swords",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-2-25",
+      "words": "scuto ab novissimis [uni] militi detracto, quod ipse eo sine scuto venerat, in primam aciem processit centurionibusque nominatim appellatis"
+    },
+    {
+      "source": "caesar-gallic-latin-2-25",
+      "words": "manipulos laxare iussit, quo facilius gladiis uti possent"
+    }
+  ],
+  "status": "compared",
+  "hook": "The commander fights without a shield of his own",
+  "compared": {
+    "hash": "6bd9b98b3bf2237b4549415772f397829ee15a3e0f85ec93e09df50b1ed1ba7f"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "claim": "Servius Galba, sent with the Twelfth Legion to open the road over the Alps, was attacked in his winter camp at Octodurus; after more than six hours he broke out and won, but the next day burned the village and took the legion back to winter among the Allobroges",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-3-1",
+      "words": "cum legione XII. et parte equitatus in Nantuates, Veragros Sedunosque misit"
+    },
+    {
+      "source": "caesar-gallic-latin-3-1",
+      "words": "iter per Alpes"
+    },
+    {
+      "source": "caesar-gallic-latin-3-1",
+      "words": "in vico Veragrorum, qui appellatur Octodurus hiemare"
+    },
+    {
+      "source": "caesar-gallic-latin-3-5",
+      "words": "amplius horis sex continenter pugnaretur"
+    },
+    {
+      "source": "caesar-gallic-latin-3-6",
+      "words": "omnibus portis eruptione facta"
+    },
+    {
+      "source": "caesar-gallic-latin-3-6",
+      "words": "postero die omnibus eius vici aedificiis incensis in provinciam reverti contendit"
+    },
+    {
+      "source": "caesar-gallic-latin-3-6",
+      "words": "inde in Allobroges perduxit ibique hiemavit"
+    }
+  ],
+  "status": "compared",
+  "hook": "A victory, and still a retreat",
+  "compared": {
+    "hash": "3c81aaab5082da3ee7ebdc0cb2412848b87d6cc93760ebacb234dac29d3f5143"
+  }
+}

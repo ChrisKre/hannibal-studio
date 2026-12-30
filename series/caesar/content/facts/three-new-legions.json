@@ -1,0 +1,22 @@
+{
+  "claim": "Before the winter was over Caesar had three new legions, one of them lent by Pompey: twice as many cohorts as he had lost with Sabinus",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-6-1",
+      "words": "ab Gnaeo Pompeio proconsule petit"
+    },
+    {
+      "source": "caesar-gallic-latin-6-1",
+      "words": "tribus ante exactam hiemem et constitutis et adductis legionibus duplicatoque earum cohortium numero, quas cum Quinto Titurio amiserat"
+    },
+    {
+      "source": "goldsworthy-caesar-2006-p306"
+    }
+  ],
+  "status": "compared",
+  "hook": "He wants Gaul to see that Rome can replace any loss",
+  "compared": {
+    "hash": "b116bc146118e6d58e3ed9a580e8c6c183f4cec941870f0cacd058f513a97034"
+  }
+}

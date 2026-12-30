@@ -1,0 +1,19 @@
+{
+  "title": "The legions wade through the Loire",
+  "facts": [
+    "wading-through-the-loire"
+  ],
+  "who": [
+    "caesar"
+  ],
+  "when": {
+    "date": {
+      "from": "52",
+      "to": "52",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "aedui-leave-rome"
+  ]
+}

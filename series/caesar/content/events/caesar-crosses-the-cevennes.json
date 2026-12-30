@@ -1,0 +1,22 @@
+{
+  "title": "Caesar comes over the Cevennes through the snow",
+  "facts": [
+    "through-six-feet-of-snow",
+    "caesar-rides-day-and-night"
+  ],
+  "who": [
+    "caesar",
+    "arverni",
+    "decimus-brutus"
+  ],
+  "when": {
+    "date": {
+      "from": "52",
+      "to": "52",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "vercingetorix-rises"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "event": "bellovaci-give-in",
+  "hash": "25121e2d9fcab76cd963521408e520d7f3f9d0487ff0c898b6ba3fc74bf5f247",
+  "verdict": "supported",
+  "reason": "2.13 [2]-[3] brings Caesar to Bratuspantium; 2.14 [1] has Diviciacus back with him and speaking; guessed year not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

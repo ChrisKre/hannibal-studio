@@ -1,0 +1,31 @@
+{
+  "claim": "Correus, the leader of the Bellovaci, lay in ambush, but Caesar knew of the plan; when his men fled, Correus would neither flee nor surrender and fought on until the angry victors killed him with their javelins, and the Bellovaci gave hostages",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-8-17",
+      "words": "quos in insidiis eo loco collocaret"
+    },
+    {
+      "source": "caesar-gallic-latin-8-18",
+      "words": "Explorato hostium consilio"
+    },
+    {
+      "source": "caesar-gallic-latin-8-19",
+      "words": "nulla calamitate victus Correus excedere proelio silvasque petere aut invitantibus nostris ad deditionem potuit adduci"
+    },
+    {
+      "source": "caesar-gallic-latin-8-19",
+      "words": "in se tela conicere"
+    },
+    {
+      "source": "caesar-gallic-latin-8-23",
+      "words": "obsides conficiunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "They ask him to surrender, and he goes on wounding them",
+  "compared": {
+    "hash": "303de286b823ee37418fc4860fd1083c549aa05cb9054a251ef7aedc411ccb10"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "claim": "For the army that was to save Alesia a council of leaders set each people a number of men; Caesar’s list reaches from the Aedui and Arverni to the Sequani, the Helvetii, the Pictones, the Ambiani, the Nervii, the Morini and the peoples of the Atlantic coast",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-75",
+      "words": "concilio principum indicto"
+    },
+    {
+      "source": "caesar-gallic-latin-7-75",
+      "words": "certum numerum cuique ex civitate imperandum"
+    },
+    {
+      "source": "caesar-gallic-latin-7-75",
+      "words": "Imperant Aeduis"
+    },
+    {
+      "source": "caesar-gallic-latin-7-75",
+      "words": "Arvernis"
+    },
+    {
+      "source": "caesar-gallic-latin-7-75",
+      "words": "Sequanis"
+    },
+    {
+      "source": "caesar-gallic-latin-7-75",
+      "words": "Helvetiis"
+    },
+    {
+      "source": "caesar-gallic-latin-7-75",
+      "words": "Pictonibus"
+    },
+    {
+      "source": "caesar-gallic-latin-7-75",
+      "words": "Ambianis"
+    },
+    {
+      "source": "caesar-gallic-latin-7-75",
+      "words": "Nerviis, Morinis"
+    },
+    {
+      "source": "caesar-gallic-latin-7-75",
+      "words": "quae Oceanum attingunt"
+    },
+    {
+      "source": "caesar-gallic-latin-7-76",
+      "words": "fiduciae pleni ad Alesiam proficiscuntur"
+    }
+  ],
+  "status": "compared",
+  "hook": "Caesar writes down who was to send how many",
+  "compared": {
+    "hash": "e2f148392cb28f509d9f5daa4fc6c1fa4a77680ad46a6bfa703e9fbb82c0d95a"
+  }
+}

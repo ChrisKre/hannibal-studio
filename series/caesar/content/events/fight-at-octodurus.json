@@ -1,0 +1,34 @@
+{
+  "title": "Galba is attacked at Octodurus",
+  "facts": [
+    "galba-burns-octodurus"
+  ],
+  "who": [
+    "galba"
+  ],
+  "where": {
+    "place": "octodurus",
+    "sure": "stated",
+    "from": [
+      "galba-burns-octodurus"
+    ]
+  },
+  "there": [
+    {
+      "who": "galba",
+      "from": [
+        "galba-burns-octodurus"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "57",
+      "to": "57",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "atuatuci-lose-their-town"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "claim": "Vercassivellaunus attacked the camp on the northern hill of Alesia with 60,000 men, by Caesar’s count, while Vercingetorix came out of the town; Labienus was about to lose the line there when Caesar came, known by the colour of his clothes, and his cavalry appeared behind the enemy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-83",
+      "words": "Erat a septentrionibus collis"
+    },
+    {
+      "source": "caesar-gallic-latin-7-83",
+      "words": "LX milia ex omni numero deligunt"
+    },
+    {
+      "source": "caesar-gallic-latin-7-83",
+      "words": "Vercassivellaunum Arvernum"
+    },
+    {
+      "source": "caesar-gallic-latin-7-84",
+      "words": "ex oppido egreditur"
+    },
+    {
+      "source": "caesar-gallic-latin-7-87",
+      "words": "postquam neque aggeres neque fossae vim hostium sustinere poterant"
+    },
+    {
+      "source": "caesar-gallic-latin-7-88",
+      "words": "ex colore vestitus cognito"
+    },
+    {
+      "source": "caesar-gallic-latin-7-88",
+      "words": "Repente post tergum equitatus cernitur"
+    }
+  ],
+  "status": "compared",
+  "hook": "A colour says who is coming",
+  "compared": {
+    "hash": "463572a37bf1973a8605026067d510ade0b3eb400d9859f63a16621a9a20159d"
+  }
+}

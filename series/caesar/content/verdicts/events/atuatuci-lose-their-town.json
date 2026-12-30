@@ -1,0 +1,8 @@
+{
+  "event": "atuatuci-lose-their-town",
+  "hash": "b8d6287a95786e902982a8b1381865f20cc2111f75d63e183ab152c2ed25de76",
+  "verdict": "supported",
+  "reason": "2.31-2.33 tell surrender, sortie and sale at the town; 2.33.1 and 2.33.6 put Caesar there. The year 57 is marked guessed and uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

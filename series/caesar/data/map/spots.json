@@ -32,6 +32,142 @@
         46.7103
       ],
       "why": "The owner chose the area, north-west of Toulon-sur-Arroux, as presumed (30 December 2026), after the notes of the Landmark edition; Goldsworthy says the battlefield cannot be located. The exact spot is the studio's reading of today's ground."
+    },
+    "ariovistus-battlefield": {
+      "label": "Schlachtfeld gegen Ariovist, ungefähr",
+      "at": [
+        7.05,
+        47.72
+      ],
+      "why": "Chosen: in upper Alsace, some fifty miles from the Rhine at most, as the sources let us guess. No fact pins down the field."
+    },
+    "camp-on-the-aisne": {
+      "label": "Lager an der Aisne, vermutet",
+      "at": [
+        3.9,
+        49.41
+      ],
+      "why": "Berry-au-Bac, the usual place according to the Landmark edition (fact landmark-camp-at-berry-au-bac); the spot on today's map is the studio's reading."
+    },
+    "noviodunum": {
+      "label": "Noviodunum der Suessionen, vermutet",
+      "at": [
+        3.29,
+        49.4
+      ],
+      "why": "On a height near today's Soissons, as the Landmark edition has it (fact landmark-noviodunum-near-soissons)."
+    },
+    "sabis-battlefield": {
+      "label": "Schlachtfeld an der Sabis, vermutet",
+      "at": [
+        3.97,
+        50.27
+      ],
+      "why": "On the Sambre, the traditional reading (fact landmark-sabis-is-the-sambre). The stretch near Maubeuge is the studio's choice."
+    },
+    "atuatuci-town": {
+      "label": "Stadt der Atuatuker, ungefähr",
+      "at": [
+        4.86,
+        50.46
+      ],
+      "why": "Not identified; it must have stood in or north of the Ardennes, near Sambre or Meuse (fact landmark-atuatuci-town-unknown). The studio chose their meeting."
+    },
+    "land-of-the-ambiani": {
+      "label": "Land der Ambianer",
+      "at": [
+        2.25,
+        49.85
+      ],
+      "why": "Caesar names only their land (fact ambiani-surrender). The spot stands near today's Amiens."
+    },
+    "veneti-sea-battle": {
+      "label": "Seeschlacht gegen die Veneter, ungefähr",
+      "at": [
+        -3.0,
+        47.5
+      ],
+      "why": "No fact names the water. The studio chose the bay of Quiberon, in the land of the Veneti."
+    },
+    "camp-of-sabinus-venelli": {
+      "label": "Lager des Sabinus bei den Venellern, ungefähr",
+      "at": [
+        -1.3,
+        49.2
+      ],
+      "why": "Caesar names only the people, the Venelli. The spot in the Cotentin is the studio's choice."
+    },
+    "camp-of-the-usipetes": {
+      "label": "Lager der Usipeter und Tenkterer, umstritten",
+      "at": [
+        7.45,
+        50.33
+      ],
+      "why": "Near the meeting of Moselle and Rhine, as the Landmark editor believes; Caesar names Meuse and Rhine (fact landmark-massacre-near-the-moselle)."
+    },
+    "rhine-bridge": {
+      "label": "Erste Rheinbrücke, vermutet",
+      "at": [
+        7.46,
+        50.42
+      ],
+      "why": "Near Neuwied, to which finds point according to the Landmark edition (fact landmark-bridge-near-neuwied)."
+    },
+    "second-rhine-bridge": {
+      "label": "Zweite Rheinbrücke, vermutet",
+      "at": [
+        7.51,
+        50.41
+      ],
+      "why": "Between Weissenthurm and Urmitz, according to the Landmark edition (fact landmark-second-bridge-near-urmitz)."
+    },
+    "landing-in-britain": {
+      "label": "Landung in Britannien, ungefähr",
+      "at": [
+        1.4,
+        51.21
+      ],
+      "why": "An open, flat shore on the Channel (Caesar 4.23). The studio chose the coast between Walmer and Deal."
+    },
+    "thames-crossing": {
+      "label": "Übergang über die Themse, ungefähr",
+      "at": [
+        -0.13,
+        51.49
+      ],
+      "why": "The place is unknown (fact goldsworthy-thames-crossing-unknown). The spot in today's London is the studio's choice."
+    },
+    "stronghold-of-cassivellaunus": {
+      "label": "Festung des Cassivellaunus, vermutet",
+      "at": [
+        -0.28,
+        51.81
+      ],
+      "why": "Wheathampstead near St Albans, probable according to the Landmark edition (fact landmark-stronghold-at-wheathampstead)."
+    },
+    "atuatuca": {
+      "label": "Atuatuca, ungefähr",
+      "at": [
+        5.7,
+        50.68
+      ],
+      "why": "The place is unknown (fact goldsworthy-atuatuca-place-unknown). The spot between Tongeren and Liège is the studio's choice, in the land of the Eburones."
+    },
+    "camp-of-quintus-cicero": {
+      "label": "Lager des Quintus Cicero, ungefähr",
+      "at": [
+        4.1,
+        50.4
+      ],
+      "why": "Caesar says only that he wintered among the Nervii. The spot is the studio's choice."
+    },
+    "camp-of-labienus": {
+      "label": "Lager des Labienus, ungefähr",
+      "at": [
+        5.35,
+        49.65
+      ],
+      "why": "Caesar says only that he wintered on the border of the Treveri, among the Remi. The spot is the studio's choice."
     }
   }
 }

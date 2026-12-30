@@ -1,0 +1,17 @@
+{
+  "claim": "The Landmark edition judges that the subjection of the peoples on the Atlantic coast was claimed too early, and that the statement that all Gaul was pacified was premature too",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p78"
+    }
+  ],
+  "status": "compared",
+  "hook": "On paper the war is over",
+  "disputed_by": [
+    "crassus-takes-the-atlantic-coast"
+  ],
+  "compared": {
+    "hash": "208fa62c01c8111af716af301cedd703f1712b21c0dbdd12ca485fcd6b7ceffd"
+  }
+}

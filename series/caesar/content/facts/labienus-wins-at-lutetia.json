@@ -1,0 +1,31 @@
+{
+  "claim": "Near Lutetia Labienus sent some boats and five cohorts noisily up the Seine by night, crossed quietly downstream with three legions and beat the army of old Camulogenus, who died in the fight; the Gauls had given the order to burn Lutetia",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-58",
+      "words": "Lutetiam incendi pontesque eius oppidi rescindi iubent"
+    },
+    {
+      "source": "caesar-gallic-latin-7-60",
+      "words": "adverso flumine magno tumultu proficisci imperat"
+    },
+    {
+      "source": "caesar-gallic-latin-7-60",
+      "words": "egressus cum tribus legionibus eum locum petit quo naves appelli iusserat"
+    },
+    {
+      "source": "caesar-gallic-latin-7-62",
+      "words": "Eandem fortunam tulit Camulogenus"
+    },
+    {
+      "source": "caesar-gallic-latin-7-57",
+      "words": "Camulogeno Aulerco, qui prope confectus aetate"
+    }
+  ],
+  "status": "compared",
+  "hook": "Noise upstream, silence downstream",
+  "compared": {
+    "hash": "29ebea6eca3438dfd1579c7e250af2efd890fe15d187c5c1c66fbb4ca1721dc2"
+  }
+}

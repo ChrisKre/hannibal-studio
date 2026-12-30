@@ -1,0 +1,58 @@
+{
+  "title": "The army that came to help breaks at Alesia",
+  "facts": [
+    "army-to-save-alesia",
+    "last-attack-at-alesia"
+  ],
+  "who": [
+    "caesar",
+    "vercingetorix",
+    "vercassivellaunus",
+    "labienus",
+    "commius"
+  ],
+  "where": {
+    "place": "alesia",
+    "sure": "stated",
+    "from": [
+      "last-attack-at-alesia",
+      "alesia-on-mont-auxois"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "last-attack-at-alesia"
+      ]
+    },
+    {
+      "who": "labienus",
+      "from": [
+        "last-attack-at-alesia"
+      ]
+    },
+    {
+      "who": "vercingetorix",
+      "from": [
+        "last-attack-at-alesia"
+      ]
+    },
+    {
+      "who": "vercassivellaunus",
+      "from": [
+        "last-attack-at-alesia"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "52",
+      "to": "52",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "mandubii-starve"
+  ]
+}

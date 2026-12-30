@@ -1,0 +1,31 @@
+{
+  "claim": "In the battle Caesar, on the right wing, broke the left of the Germans, while their right pressed the Romans hard, until young Publius Crassus, who led the cavalry, sent in the third line; then all the enemy fled and did not stop before the Rhine",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-52",
+      "words": "ipse a dextro cornu"
+    },
+    {
+      "source": "caesar-gallic-latin-1-52",
+      "words": "a sinistro cornu pulsa atque in fugam coniecta esset, a dextro cornu vehementer multitudine suorum nostram aciem premebant"
+    },
+    {
+      "source": "caesar-gallic-latin-1-52",
+      "words": "P. Crassus adulescens, qui equitatui praeerat"
+    },
+    {
+      "source": "caesar-gallic-latin-1-52",
+      "words": "tertiam aciem laborantibus nostris subsidio misit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-53",
+      "words": "omnes hostes terga verterunt nec prius fugere destiterunt quam ad flumen Rhenum"
+    }
+  ],
+  "status": "compared",
+  "hook": "The decisive order comes from a young man, not from Caesar",
+  "compared": {
+    "hash": "64750517a65e9945a17aafcfb45031668a1bf5781d9b6745ccaa03e608706cb7"
+  }
+}

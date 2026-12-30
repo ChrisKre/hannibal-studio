@@ -1,0 +1,21 @@
+{
+  "title": "Caesar wastes the land of Ambiorix again",
+  "facts": [
+    "land-of-ambiorix-wasted-again"
+  ],
+  "who": [
+    "caesar",
+    "ambiorix",
+    "eburones"
+  ],
+  "when": {
+    "date": {
+      "from": "51",
+      "to": "51",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "bellovaci-beaten"
+  ]
+}

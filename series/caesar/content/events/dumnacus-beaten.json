@@ -1,0 +1,47 @@
+{
+  "title": "Fabius beats Dumnacus, and the coast submits",
+  "facts": [
+    "dumnacus-beaten-at-the-loire",
+    "carnutes-and-the-coast-submit"
+  ],
+  "who": [
+    "dumnacus",
+    "carnutes"
+  ],
+  "when": {
+    "date": {
+      "from": "51",
+      "to": "51",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "bellovaci-beaten"
+  ],
+  "changes": [
+    {
+      "area": "centre",
+      "holder": "rome",
+      "kind": "ruled",
+      "facts": [
+        "carnutes-and-the-coast-submit"
+      ]
+    },
+    {
+      "area": "aremorica",
+      "holder": "rome",
+      "kind": "ruled",
+      "facts": [
+        "carnutes-and-the-coast-submit"
+      ]
+    },
+    {
+      "area": "west",
+      "holder": "rome",
+      "kind": "ruled",
+      "facts": [
+        "dumnacus-beaten-at-the-loire"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "claim": "Cassius Dio says that Caesar’s soldiers complained that this war was none of their business and had not been voted, but came from Caesar’s own ambition, and that they threatened to desert him",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "dio-greek-38-35",
+      "words": "πόλεμον οὔτε προσήκοντα οὔτε ἐψηφισμένον διὰ τὴν ἰδίαν τοῦ Καίσαρος φιλοτιμίαν ἀναιροῖντο"
+    },
+    {
+      "source": "dio-greek-38-35",
+      "words": "προσεπηπείλουν ἐγκαταλείψειν αὐτόν"
+    }
+  ],
+  "status": "compared",
+  "hook": "Not only fear: a reproach against the general himself",
+  "compared": {
+    "hash": "b9b959d4e46a75962d2220dfa14472fd363200fa24ae6ae894a754c17fe0cfe9"
+  }
+}

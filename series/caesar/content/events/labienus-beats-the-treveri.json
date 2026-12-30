@@ -1,0 +1,30 @@
+{
+  "title": "Labienus beats the Treveri",
+  "facts": [
+    "labienus-pretends-to-flee"
+  ],
+  "who": [
+    "labienus",
+    "treveri"
+  ],
+  "when": {
+    "date": {
+      "from": "53",
+      "to": "53",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "council-at-lutetia"
+  ],
+  "changes": [
+    {
+      "area": "treveri",
+      "holder": "rome",
+      "kind": "ruled",
+      "facts": [
+        "labienus-pretends-to-flee"
+      ]
+    }
+  ]
+}

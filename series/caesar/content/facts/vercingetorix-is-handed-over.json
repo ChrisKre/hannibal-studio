@@ -1,0 +1,27 @@
+{
+  "claim": "The day after the defeat Vercingetorix told his council that he had fought for the freedom of all, and that they could kill him or hand him over alive; Caesar sat before the camp, the leaders were brought to him, and Vercingetorix was handed over",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-89",
+      "words": "communis libertatis causa"
+    },
+    {
+      "source": "caesar-gallic-latin-7-89",
+      "words": "seu morte sua Romanis satisfacere seu vivum tradere velint"
+    },
+    {
+      "source": "caesar-gallic-latin-7-89",
+      "words": "in munitione pro castris consedit: eo duces producuntur; Vercingetorix deditur, arma proiciuntur"
+    }
+  ],
+  "status": "compared",
+  "hook": "Caesar gives the scene only a few words",
+  "disputed_by": [
+    "plutarch-vercingetorix-rides-out",
+    "dio-vercingetorix-kneels"
+  ],
+  "compared": {
+    "hash": "eea1ec13b40a358b9a1e2b61b5f0f2d1e2e91a85866d318f058077ac3255888f"
+  }
+}

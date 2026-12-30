@@ -1,0 +1,8 @@
+{
+  "event": "army-splits-up",
+  "hash": "cf1f68d42b14b7477324364a3af7e180627fb9f73e6ed817d0fcc70b94078684",
+  "verdict": "supported",
+  "reason": "3.11 sends Labienus, Crassus, Sabinus and Brutus to four regions; guessed 56 uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

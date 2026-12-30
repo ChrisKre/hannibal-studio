@@ -1,0 +1,8 @@
+{
+  "fact": "last-attack-at-alesia",
+  "hash": "1267b3b95e9f2259099cac8f3001dd935de7d30fe6c565e08a84587ad54d1f2b",
+  "verdict": "supported",
+  "reason": "7.83 [2]-[8], 7.84 [1], 7.87 [2]-[3], 7.88 [1]-[4] give every part.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

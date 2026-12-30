@@ -1,0 +1,14 @@
+{
+  "claim": "The Landmark edition thinks the winter quarters after the war with Ariovistus were probably in and around Vesontio, today’s Besançon",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p48"
+    }
+  ],
+  "status": "compared",
+  "hook": "Where the army probably spent the winter",
+  "compared": {
+    "hash": "f800472157775598301bebdf77e28615c883e4143f0fc586121b71a262553965"
+  }
+}

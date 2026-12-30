@@ -1,0 +1,8 @@
+{
+  "fact": "bituriges-burn-their-towns",
+  "hash": "8a705a7ac48b8686b58a6f4d39a0715d4f3d038c85aebf5e093497e61a7ff92a",
+  "verdict": "supported",
+  "reason": "7.14 [2] gives the purpose, 7.15 [1]-[6] the rest, 7.13 [3] Caesar's target.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

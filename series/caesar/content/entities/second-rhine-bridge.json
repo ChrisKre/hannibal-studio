@@ -1,0 +1,10 @@
+{
+  "kind": "place",
+  "name": "Caesar’s second bridge over the Rhine",
+  "names": {
+    "caesar": "pons"
+  },
+  "facts": [
+    "landmark-second-bridge-near-urmitz"
+  ]
+}

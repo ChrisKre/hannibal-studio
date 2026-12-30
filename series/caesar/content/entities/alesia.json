@@ -1,0 +1,10 @@
+{
+  "kind": "place",
+  "name": "Alesia",
+  "names": {
+    "caesar": "Alesia"
+  },
+  "facts": [
+    "alesia-on-mont-auxois"
+  ]
+}

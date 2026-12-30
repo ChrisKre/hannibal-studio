@@ -1,0 +1,14 @@
+{
+  "name": "Bratuspantium",
+  "point": [
+    1.96083,
+    49.5026
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "114770",
+    "url": "https://pleiades.stoa.org/places/114770",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "rough"
+  }
+}

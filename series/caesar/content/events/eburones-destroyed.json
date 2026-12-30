@@ -1,0 +1,32 @@
+{
+  "title": "Caesar gives the Eburones over to plunder",
+  "facts": [
+    "everyone-may-plunder-the-eburones",
+    "ambiorix-gets-away"
+  ],
+  "who": [
+    "caesar",
+    "eburones",
+    "ambiorix"
+  ],
+  "when": {
+    "date": {
+      "from": "53",
+      "to": "53",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "ambiorix-slips-away"
+  ],
+  "changes": [
+    {
+      "area": "eburones",
+      "holder": "rome",
+      "kind": "ruled",
+      "facts": [
+        "everyone-may-plunder-the-eburones"
+      ]
+    }
+  ]
+}

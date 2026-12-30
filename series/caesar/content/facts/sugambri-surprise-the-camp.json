@@ -1,0 +1,35 @@
+{
+  "claim": "Two thousand riders of the Sugambri came over the Rhine for their share of the plunder; a prisoner told them that the baggage of the whole army lay at Atuatuca, three hours away, and they almost broke into the camp, held by Quintus Cicero with one new legion",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-6-35",
+      "words": "Cogunt equitum duo milia Sugambri"
+    },
+    {
+      "source": "caesar-gallic-latin-6-35",
+      "words": "Tribus horis Aduatucam venire potestis"
+    },
+    {
+      "source": "caesar-gallic-latin-6-36",
+      "words": "Cicero, qui omnes superiores dies"
+    },
+    {
+      "source": "caesar-gallic-latin-6-37",
+      "words": "ab decumana porta in castra irrumpere conantur"
+    },
+    {
+      "source": "caesar-gallic-latin-6-37",
+      "words": "Aegre portas nostri tuentur"
+    },
+    {
+      "source": "caesar-gallic-latin-6-32",
+      "words": "legionem quartamdecimam reliquit"
+    }
+  ],
+  "status": "compared",
+  "hook": "The invitation to plunder reaches the wrong guests",
+  "compared": {
+    "hash": "4f3d43bbd3b65f3c99d779cdcb2ad140bd2d44f63a1af01d62269b3074a72bb6"
+  }
+}

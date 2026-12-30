@@ -1,0 +1,23 @@
+{
+  "claim": "Ariovistus found a small boat tied to the bank of the Rhine and escaped in it; his two wives and one of his two daughters died in the flight, and the other daughter was captured",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-53",
+      "words": "naviculam deligatam ad ripam nactus ea profugit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-53",
+      "words": "utraque in ea fuga periit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-53",
+      "words": "harum altera occisa, altera capta est"
+    }
+  ],
+  "status": "compared",
+  "hook": "The king saves himself, and his family pays",
+  "compared": {
+    "hash": "b7e6f7434de39d5e1077bce2278c4c19d2ed502df0fe3e396eb35b1152626cd1"
+  }
+}

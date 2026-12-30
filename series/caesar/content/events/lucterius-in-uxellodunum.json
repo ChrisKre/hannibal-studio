@@ -1,0 +1,54 @@
+{
+  "title": "Lucterius and Drappes hold Uxellodunum",
+  "facts": [
+    "lucterius-takes-uxellodunum",
+    "landmark-uxellodunum-puy-dissolud"
+  ],
+  "who": [
+    "lucterius",
+    "drappes"
+  ],
+  "where": {
+    "place": "uxellodunum",
+    "sure": "guessed",
+    "from": [
+      "lucterius-takes-uxellodunum",
+      "landmark-uxellodunum-puy-dissolud"
+    ]
+  },
+  "there": [
+    {
+      "who": "lucterius",
+      "from": [
+        "lucterius-takes-uxellodunum"
+      ]
+    },
+    {
+      "who": "drappes",
+      "from": [
+        "lucterius-takes-uxellodunum"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "51",
+      "to": "51",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "dumnacus-beaten"
+  ],
+  "changes": [
+    {
+      "place": "uxellodunum",
+      "holder": "gauls",
+      "besieged": true,
+      "by": "rome",
+      "facts": [
+        "lucterius-takes-uxellodunum"
+      ]
+    }
+  ]
+}

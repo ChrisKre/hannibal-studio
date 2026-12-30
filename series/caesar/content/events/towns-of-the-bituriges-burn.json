@@ -1,0 +1,20 @@
+{
+  "title": "The Bituriges burn their own towns",
+  "facts": [
+    "bituriges-burn-their-towns"
+  ],
+  "who": [
+    "vercingetorix",
+    "bituriges"
+  ],
+  "when": {
+    "date": {
+      "from": "52",
+      "to": "52",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "cenabum-burns"
+  ]
+}
