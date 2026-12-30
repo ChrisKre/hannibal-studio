@@ -3,9 +3,12 @@
   "title": "Caesar",
   "sides": [],
   "others_look_like": "",
-  "realms": [],
+  "realms": [
+    "gauls",
+    "rome"
+  ],
   "may_own": {},
-  "campaign": "",
+  "campaign": "caesar",
   "german": {
     "sides": {},
     "whose": {},
