@@ -1,0 +1,27 @@
+{
+  "id": "music-invariance",
+  "kind": "music",
+  "what": "Marimba and low strings, dark and ticking",
+  "stands_for": "counting and testing, one check after another",
+  "status": "proposal",
+  "version": 1,
+  "mood": "dark, driving, mysterious, suspenseful",
+  "tempo": 108,
+  "for": [
+    "place-names-a"
+  ],
+  "file": "music-invariance.mp3",
+  "source": {
+    "site": "incompetech.com (Kevin MacLeod)",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Invariance.mp3",
+    "author": "Kevin MacLeod",
+    "title": "Invariance",
+    "fetched": "2026-12-30"
+  },
+  "licence": "cc-by-4.0",
+  "credit": "\"Invariance\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/",
+  "note": "Instruments: Marimba, Xylophone, Percussion, Basses. 00:03:37 long. Proposed for the film on place names (#757).",
+  "sha256": "1d6e3b8e1a2dca31d911396b2839c832da6380ff05a5538d2050aacaace52eef",
+  "seconds": 217
+}

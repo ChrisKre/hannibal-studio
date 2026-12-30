@@ -1,0 +1,27 @@
+{
+  "id": "music-lost-time",
+  "kind": "music",
+  "what": "Low strings alone, slow and sad",
+  "stands_for": "names that are taken away, people who lose a home",
+  "status": "proposal",
+  "version": 1,
+  "mood": "somber, dark",
+  "tempo": 55,
+  "for": [
+    "place-names-a"
+  ],
+  "file": "music-lost-time.mp3",
+  "source": {
+    "site": "incompetech.com (Kevin MacLeod)",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lost%20Time.mp3",
+    "author": "Kevin MacLeod",
+    "title": "Lost Time",
+    "fetched": "2026-12-30"
+  },
+  "licence": "cc-by-4.0",
+  "credit": "\"Lost Time\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/",
+  "note": "Instruments: Violas, Cellos, Basses. 00:03:47 long. Proposed for the film on place names (#757).",
+  "sha256": "c6c06198854392d729d965fc531cff8b3580c177944a1f7c8542b99edf3f7f65",
+  "seconds": 227
+}
