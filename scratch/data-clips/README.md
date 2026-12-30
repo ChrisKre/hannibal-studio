@@ -15,6 +15,7 @@ SET=names node render.ts                  # its six movements, plain
 SET=night node render.ts                  # five of them as road signs at night
 node board-prep.ts && SET=board node render.ts --at 0   # the 27 stills of the place names storyboard
 node voice.ts licht-alle-orte licht-haken && node board-prep.ts && SOUND=.cache/voice.wav SET=scene2 node render.ts   # scene 2 of that film with its voice (about 5 minutes)
+SPEED=0.7 node voice.ts werkstatt-auswahl werkstatt-haken scene8 && node board-prep.ts && SOUND=.cache/scene8.wav SET=scene8 node render.ts   # scene 8, with a slower voice
 ```
 
 | File | Holds |
@@ -26,6 +27,8 @@ node voice.ts licht-alle-orte licht-haken && node board-prep.ts && SOUND=.cache/
 | `names-night.ts` | Five of them in the look the owner chose, [road signs at night](../../docs/design/episode-1-look.md) |
 | `board.ts`, `board-prep.ts` | The stills of the [storyboard](../../series/explainer/place-names/storyboard.md) in the same look, and the borders of the states they need |
 | `scene2.ts`, `voice.ts` | Scene 2 of that storyboard as one run on the spoken text. `voice.ts` speaks it with the studio's own voice, the one place where these prototypes use the studio's code |
+| `scene8.ts` | Scene 8, the same way: nine drawn cases on one sign |
+| `spoken.ts` | When a sentence or a word is spoken, for both scenes |
 | `render.ts` | Chrome draws, ffmpeg encodes; the same clip rendered twice gave the same file |
 
 The clips, the data and the packages are not in git.

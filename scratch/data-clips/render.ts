@@ -6,6 +6,7 @@
  *   SET=night node render.ts             the same movements as road signs at night
  *   SET=board node render.ts --at 0      the stills of the storyboard
  *   SET=scene2 node render.ts            scene 2 of the place names film; SOUND=FILE.wav lays its voice under it
+ *   SET=scene8 node render.ts            scene 8, the same way
  *   node render.ts 2 --at 0,4.5,7        single frames as jpg, to look at (OUT=FOLDER/ puts either elsewhere)
  */
 import { spawn } from "node:child_process";
@@ -19,7 +20,8 @@ const SETS: Record<string, { code: string[]; data: string; list: string }> = {
   names: { code: ["names.ts"], data: "names.json", list: "CLIPS" },
   night: { code: ["names.ts", "names-night.ts"], data: "names.json", list: "NIGHT" },
   board: { code: ["names.ts", "names-night.ts", "board.ts"], data: "board.json", list: "BOARD" },
-  scene2: { code: ["names.ts", "names-night.ts", "scene2.ts"], data: "scene2.json", list: "SCENE2" },
+  scene2: { code: ["names.ts", "names-night.ts", "spoken.ts", "scene2.ts"], data: "scene2.json", list: "SCENE2" },
+  scene8: { code: ["names.ts", "names-night.ts", "spoken.ts", "scene8.ts"], data: "scene8-data.json", list: "SCENE8" },
 };
 const SET = SETS[process.env.SET ?? "clips"];
 const args = process.argv.slice(2), at = args.indexOf("--at");

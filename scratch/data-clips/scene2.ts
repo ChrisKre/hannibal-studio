@@ -7,19 +7,12 @@ import { clamp, de, ease, H, line, mix, seg, W } from "./kit.ts";
 import type { Clip, Ctx, P } from "./kit.ts";
 import { at, border, both, idx, luck, places, proj, rivers, shape } from "./names.ts";
 import { FACE, finish, night, PALE, placeSign, sheet, shine, SOURCES, tones, write, YELLOW } from "./names-night.ts";
+import { off, on, span, spoken } from "./spoken.ts";
 declare const d3: any;
 declare const DATA: any;
-type Said = { beat: string; n: number; text: string; at: number; end: number };
-
-const said = (beat: string, n = 1): Said => DATA.voice.sentences.find((s: Said) => s.beat === beat && s.n === n);
-const on = (beat: string, n = 1) => said(beat, n).at, off = (beat: string, n = 1) => said(beat, n).end;
-/** When a word is spoken: its place among the letters of its sentence. */
-const spoken = (beat: string, n: number, w: string) => { const s = said(beat, n), i = s.text.indexOf(w); if (i < 0) throw new Error(`${w} is not in ${beat} ${n}`); return mix(s.at, s.end, i / s.text.length); };
 const T0 = { suche: on("licht-suche"), an: on("licht-an"), hin: on("licht-hinsehen"), kante: on("licht-kante", 2), nur: on("licht-nur-namen"), zweifel: on("licht-zweifel"), strich: on("probe-strich", 2), alle: on("probe-alle"), nurL: on("probe-leuchtende"), zufall: on("probe-kein-zufall"), ddr: on("licht-ddr"), alt: on("licht-viel-aelter"), haken: on("licht-haken") };
 /** The clock runs back from 1990, slowly at first, and gives way to the word "Mittelalter" when it is spoken. */
 const clock = { from: 1990, to: 1100, a: T0.alt + 0.3, b: spoken("licht-viel-aelter", 1, "Mittelalter") }, clockAt = (year: number) => mix(clock.a, clock.b, Math.sqrt((clock.from - year) / (clock.from - clock.to)));
-/** Up between a and a+up, down between b and b+down. */
-const span = (t: number, a: number, b: number, up = 0.5, down = 0.5) => seg(t, a, a + up) * (1 - seg(t, b, b + down));
 const WHITE = "#ffffff", EMPTY = { lamp: "#3a4350", plate: "#1c232d", ink: "#66758a" };
 
 const wake = places.map((p, i) => 1.4 + (p[3] >= 3 ? luck[i] * 1.6 : 1.2 + luck[i] ** 0.8 * 9.4)), order = [...wake].sort(d3.ascending);

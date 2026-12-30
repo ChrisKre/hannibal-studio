@@ -198,6 +198,8 @@ Hier werden Namen gemacht. Jeder Fall hat einen eigenen Trick mit dem Schild.
 | `werkstatt-sturtzimil`, `werkstatt-eine-quelle` | Der Name aus dem ersten Brief wächst Buchstabe für Buchstabe: Sturtzimil. Dann stehen beide Namen untereinander, dazwischen ein Fragezeichen. | nach der Quelle gezeichnet |
 | `werkstatt-haken` | Alles ist dunkel, nur am Rand leuchtet Thüringen. | aus Daten |
 
+**Ausprobiert:** Auch diese Szene gibt es als bewegten Probeclip, 2:27 Minuten, mit langsamerer Stimme. Gebaut mit [scene8.ts](../../../scratch/data-clips/scene8.ts). Der dreieckige Platz fehlt darin, statt seiner stehen einfache Häuser.
+
 **Fehlt noch:**
 
 - Der dreieckige Platz von Nowawes braucht einen alten Plan als Vorlage. Sonst zeigen wir nur das Schild.

@@ -27,4 +27,4 @@ for (;;) { const n = (next.get(key(here)) ?? []).find((q) => !seen.has(key(q)));
 console.log(`inner border: ${edges.size} edges in the west, ${next.size} shared points, ${ends.length} ends`, ends.slice(0, 4), `chain of ${inner.length} from ${inner[0]} to ${inner.at(-1)}`);
 writeFileSync(`${CACHE}board.json`, JSON.stringify({ ...names, states, inner }));
 console.log(states.map((s: any) => s.name).join(", "));
-if (existsSync(`${CACHE}voice.json`)) writeFileSync(`${CACHE}scene2.json`, JSON.stringify({ ...names, states, inner, voice: JSON.parse(readFileSync(`${CACHE}voice.json`, "utf8")) }));
+for (const [voice, data] of [["voice", "scene2"], ["scene8", "scene8-data"]]) if (existsSync(`${CACHE}${voice}.json`)) writeFileSync(`${CACHE}${data}.json`, JSON.stringify({ ...names, states, inner, voice: JSON.parse(readFileSync(`${CACHE}${voice}.json`, "utf8")) }));
