@@ -9,6 +9,7 @@ Prototypes of the innovation lab ([ideas](../../docs/lab/ideas.md)). Throw-away 
 | `days/hannibal.*` | 2, for Hannibal episode 3 | The same from New Carthage, by ship and over land, without folds |
 | `sound/` | 3, the war as music | `prep.ts` reads the events, `score.py` makes the sound, `page.html` the picture |
 | `troops/` | 18, troops man by man | `sim.ts` is the fight (five layers), `scene.ts` its invented order, `today.ts` the same order through the studio's code, `bake.ts` writes and measures both, `check.ts` tries other dials; `column.ts` does the same for a column over the Col Clapier on the heights `ground.ts` cuts out; `view.ts` draws, `site.ts` lays out a folder to film |
+| `arms/` | 19, horse, arrows, spears, elephants | `world.ts` works out the bodies (feet and dials from `troops/`), `scenes.ts` holds the invented orders, `check.ts` measures them (`node arms/check.ts 7,8,99` for three versions), `draw.ts` draws, `films.ts` says what each clip shows, `site.ts` lays out a folder to film |
 | `film.mjs`, `say.ts` | | Films a page that has `draw(second)`; speaks lines with the studio's own voice |
 
 Python needs `numpy scipy pillow tifffile imagecodecs`; `film.mjs` needs Playwright (`NODE_PATH=$(npm root -g)`).
@@ -25,6 +26,8 @@ node sound/prep.ts SOUND/events.json && python sound/score.py SOUND/events.json 
 # 18: tiles 12/2123-2128/1468-1472 of https://s3.amazonaws.com/elevation-tiles-prod/terrarium, saved as X-Y.png in TER; `npm ci` first. fight.json holds the camera
 node troops/bake.ts FIGHT && node troops/check.ts && node troops/site.ts FIGHT troops/fight.json && node film.mjs FIGHT fight.mp4 48
 node troops/ground.ts TER COLUMN && LAND=COLUMN node troops/column.ts COLUMN && node troops/site.ts COLUMN COLUMN/../column.json && node film.mjs COLUMN column.mp4 58
+# 19: FILM is horse (27 seconds), close (8), missiles (34), spear (20) or elephants (24)
+node arms/check.ts && node arms/site.ts DIR FILM && node film.mjs DIR FILM.mp4 27
 ```
 
 Voice and noises are laid under the clips with ffmpeg. The finished clips lie in the lab project's files, `lab/2026-12-30/`.
