@@ -3,6 +3,7 @@
  * a scene would show it, without troops, and over it what the owner checks: the stage's marks and names with how sure
  * they are, and the derived saddle. Query: stage=ID, shots=a,b, light=day|evening|golden, realms=YEAR.
  */
+import { CITIES } from "../scene/settings.ts";
 import { momentOf } from "../scene/model.ts";
 import type { BlockView } from "./block-view.ts";
 import { drawFrame } from "./frame.ts";
@@ -56,7 +57,7 @@ function notes(ctx: Ctx, stage: Stage, blocks: BlockView, u: number): boolean {
   const places = (stage.places ?? []).flatMap((k) => (at(k) ? [{ ...k, at: at(k)! }] : []));
   for (const k of places) {
     ring(ctx, ...k.at, 4, u, k.grade === "certain" ? "filled" : "open");
-    if (!blocks.map) words(ctx, k.label, k.at[0] + 9 * u, k.at[1] + 5 * u, 15, u);
+    if (!blocks.map || !CITIES.length) words(ctx, k.label, k.at[0] + 9 * u, k.at[1] + 5 * u, 15, u);
   }
   for (const k of stage.marks ?? []) {
     const p = at(k);

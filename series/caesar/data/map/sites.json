@@ -1,0 +1,26 @@
+{
+  "about": "Spots on today's map for the places of the Caesar series, each a place of the Pleiades gazetteer (series/caesar/data/provenance.json). `npm run map -- sites --series caesar` writes series/caesar/data/sites/ from them. That an ancient name belongs to the spot is Pleiades' word until a fact says so.",
+  "sites": {
+    "geneva": {
+      "pleiades": "177528"
+    },
+    "bibracte": {
+      "pleiades": "177473"
+    },
+    "vesontio": {
+      "pleiades": "177657"
+    },
+    "aquileia": {
+      "pleiades": "187290"
+    },
+    "rome": {
+      "pleiades": "423025"
+    },
+    "massalia": {
+      "pleiades": "148127"
+    },
+    "narbo": {
+      "pleiades": "246347"
+    }
+  }
+}

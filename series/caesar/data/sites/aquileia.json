@@ -1,0 +1,14 @@
+{
+  "name": "Aquileia",
+  "point": [
+    13.37095,
+    45.76963
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "187290",
+    "url": "https://pleiades.stoa.org/places/187290",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

@@ -35,7 +35,7 @@ Single-threaded, fixed order, no clock or randomness in any output. Two builds g
 | **Measured** | Heights (GLO-30, a surface model: forests and buildings included), the water body mask | As good as GLO-30. Not compared with reference heights here |
 | **Derived** | Rivers, the saddle, light | Follow from the heights by the rules above. Rivers are today's drainage |
 | **Chosen** | Extent, projection, cell sizes, river threshold, the plain rule, light direction, lake handling | In `data/map/alps.json`, each with its reason. The owner may change any |
-| **Unknown, shown as unknown** | Ground under lakes and reservoirs | Painted as level ground at today's surface, never as water |
+| **Unknown, shown as unknown** | Ground under lakes and reservoirs | Painted as level ground at today's surface, never as water, unless the stage [lists the lake](#what-a-stage-may-say-of-its-own) |
 
 ## Honest ground
 
@@ -97,6 +97,20 @@ Stills: `npm run map -- stills rhone-crossing [stage|crossing|hanno]`.
 
 Stills: `npm run map -- stills campaign [stage|march|italy]`.
 
+## What a stage may say of its own
+
+Fields of `data/map/STAGE.json` for a stage that needs something else than Hannibal's. Without them everything comes out as it did. First used by [Caesar's maps](../../../series/caesar/knowledge/map.md).
+
+| Field | What it does |
+|---|---|
+| `lakes`: `[{ name, lon, lat }]` | Only these lakes are water; every other lake or reservoir of the mask becomes level ground. A point that hits no lake is refused. Without the list the mask's lakes keep their flag, and a campaign map draws every one as water at the sea's height |
+| `drawn.lakes` | On a campaign map the lakes lie at their own height, a little under their shore |
+| `drawn.rivers` | How many times larger than they are the rivers count when a campaign map draws them. The drawing shows a river from 7,300 km² of land above it on near pictures and from 20,000 on the widest; `3` divides both by three. Where a river runs never changes |
+| `drawn.heights` | How high a campaign map raises the land, as a share of what it does otherwise. Snow stays on the same mountains |
+| `drawn.woods`: `{ size, from }` | The invented woods: km from one clump to the next (80 otherwise), and how high the noise must stand for one (0.52 otherwise; more is less wood). They keep off the rivers |
+
+**North of 50 N** the dataset's pixels are 1.5 arc seconds wide and 1 high. A stage that reaches there needs `thin` as a multiple of three, so that a block of pixels stays square.
+
 ## Place names
 
 A stage file may name `places`: each a site in `data/sites/` and the film's word for it, and the entity in `content/entities/` the name stands for.
@@ -128,6 +142,8 @@ The owner's rule (7 December 2026): whatever the map shows that no fact backs is
 | The river's banks in close views | **Today's** river from the water body mask: dammed and straightened since antiquity; in 218 BC the lower Rhône was likely wider and braided in places, and no fact says how it looked at the crossing | [The crossing stage](#the-crossing-stage) |
 | The coast and the Rhône's delta | Today's. The delta has grown since antiquity | [The Rhône stage](#the-rhône-stage) |
 | Lakes, reservoirs and lagoons as level ground | Unknown, shown as unknown | [Honest ground](#honest-ground) |
+| Which lakes are water (Caesar's maps), and their shores | Chosen: large natural lakes, with **today's** shores; those under the Jura were moved in the 19th century | `lakes` in the stage file |
+| How large rivers, how high land and how dense woods are drawn on a stage of its own | Chosen by eye | `drawn` in the stage file, with its `why` |
 | Extent, projection, cell size, thinning of each stage | Chosen | Each stage file |
 | The pass and the route over it (Col Clapier) | One theory. The saddle is found in the heights; the route is a least-cost path | [Honest ground](#honest-ground), [routes](../../routes.md), the label on screen |
 | Names of places and their spots | The spot is the Pleiades gazetteer's (CC BY 3.0). That the name belongs there is Pleiades' word until a fact identifies the place: `gazetteer` against `certain` | [Place names](#place-names), the ring on the stills, each site file |

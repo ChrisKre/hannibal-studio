@@ -1,0 +1,14 @@
+{
+  "name": "Vesontio",
+  "point": [
+    6.02792,
+    47.23724
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "177657",
+    "url": "https://pleiades.stoa.org/places/177657",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

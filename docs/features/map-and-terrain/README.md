@@ -19,6 +19,8 @@ A stage is a piece of ground at one sharpness. The closer the camera, the smalle
 | [`rhone-crossing`](formats.md#the-crossing-stage) | The stretch where Hannibal may have crossed | 96 by 54 km | about 25 km |
 | `alps` | Col Clapier and its valleys | 90 by 51 km | about 15 km at the pass |
 
+The Caesar series has two of its own, `gaul` and `gaul-east`: [its maps](../../../series/caesar/knowledge/map.md).
+
 From one stage to the next a film cuts or blends; a zoom without a cut is not built ([#262](https://github.com/ChrisKre/hannibal-studio/issues/262)).
 
 ## How sure we are
@@ -28,7 +30,7 @@ From one stage to the next a film cuts or blends; a zoom without a cut is not bu
 | **Measured** | Heights and water of today (Copernicus GLO-30) |
 | **Derived** | Rivers, the pass, light: worked out from the heights by fixed rules |
 | **Chosen** | Extent, sharpness, which rivers are drawn. Each stage file gives the reason |
-| **Unknown, shown as unknown** | The ground under lakes and reservoirs: drawn as level ground, never as water |
+| **Unknown, shown as unknown** | The ground under lakes and reservoirs: drawn as level ground, never as water. Caesar's maps list the natural lakes that are water |
 
 ## Rules
 

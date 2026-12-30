@@ -33,7 +33,7 @@ export function flatFooting({ stage, relief, rivers, high }: StageGround): Footi
   const g = { west: stage.box.west, north: stage.box.north, w: stage.width, h: stage.height, cell: stage.box.cell };
   const at = (x: number, y: number) => between(shore, g.w, g.h, g.west, g.north, g.cell, x, y);
   const up = (x: number, y: number) => cellAt(g, high, x, y) === 1;
-  return { map, shore: at, high: up, height: (x, y) => raised(up(x, y) ? 1.2 * HIGH : 0, at(x, y), map) };
+  return { map, shore: at, high: up, height: (x, y) => raised(up(x, y) ? 1.2 * HIGH : 0, at(x, y), map, undefined, map ? stage.drawn : undefined) };
 }
 const known = new Map<string, CheckGround>();
 /** The ground of a stage, read once. */
