@@ -189,6 +189,12 @@
           ]
         }
       ],
+      "disputed": {
+        "facts": [
+          "polybius-rome-looks-to-illyria"
+        ],
+        "how": "Hier steht der Grund, den Polybius nennt. Der Block \"die-stadt-wird-kleiner\" setzt Hoyos dagegen: Der Senat war sich nicht einig."
+      },
       "hook": {
         "what": "Kein Feind im Rücken, wenn er weiterzieht. Wohin?",
         "facts": [
@@ -307,7 +313,10 @@
       ],
       "disputed": {
         "facts": [
-          "roman-envoys-before-or-in-the-siege"
+          "roman-envoys-before-or-in-the-siege",
+          "livy-hannibal-turns-envoys-away",
+          "hoyos-embassy-moved-into-the-siege",
+          "livy-hanno-against-the-young-hannibal"
         ],
         "how": "Die Szene wird erst mit Livius erzählt, dann stellt Polybius sie infrage, und Hoyos sagt, warum sie erfunden sein könnte."
       },
@@ -360,6 +369,12 @@
           ]
         }
       ],
+      "disputed": {
+        "facts": [
+          "hoyos-senate-deadlocked"
+        ],
+        "how": "Hoyos wird als Vermutung mit Namen genannt. Den Grund bei Polybius, Illyrien, hat der Block \"die-falsche-richtung\" schon erzählt."
+      },
       "hook": {
         "what": "Maharbal zeigt Hannibal die frischen Trümmer",
         "facts": [
@@ -433,6 +448,12 @@
           ]
         }
       ],
+      "disputed": {
+        "facts": [
+          "livy-five-old-envoys"
+        ],
+        "how": "Umstritten ist nur, wer die Gesandten anführte. Das Skript sagt \"fünf ältere Männer\" und nennt keinen Namen."
+      },
       "hook": {
         "what": "Cliffhanger: In der Falte der Toga stecken Frieden und Krieg. Was soll ich euch dalassen?",
         "facts": [

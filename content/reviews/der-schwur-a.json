@@ -1,8 +1,8 @@
 {
   "script": "der-schwur-a",
-  "hash": "5859492773f15def85d05f5a7bfe6104f8c7544120270ac4114922671ac4c67d",
+  "hash": "abd4567182d2e1273032251b1040231173e2c5203e9848a605a2372b48df71ae",
   "by": "fact-checker",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "sentences": [
     {
       "beat": "koenig-verdacht",
@@ -156,56 +156,70 @@
       "n": 1,
       "text": "Angefangen hat dieser Krieg lange vor ihm, mit einer Stadt in Not.",
       "verdict": "supported",
-      "reason": "1.10, 1.56"
+      "reason": "Polybius 1.10, 1.56"
     },
     {
       "beat": "berg-bruecke",
       "n": 2,
       "text": "Sie heißt Messana und liegt auf Sizilien, und sie ruft gleich zwei Mächte um Hilfe: Karthago und Rom.",
       "verdict": "supported",
-      "reason": "1.10"
+      "reason": "Polybius 1.10"
     },
     {
       "beat": "berg-bruecke",
       "n": 3,
-      "text": "Karthago herrscht schon über Libyen, über Teile Spaniens und fast ganz Sizilien.",
+      "text": "Karthago herrscht schon über Libyen, über Teile Spaniens und über fast das ganze übrige Sizilien.",
       "verdict": "supported",
-      "reason": "1.10"
+      "reason": "Polybius 1.10"
     },
     {
       "beat": "berg-bruecke",
       "n": 4,
       "text": "In Rom sehen sie das und erschrecken.",
       "verdict": "supported",
-      "reason": "1.10"
+      "reason": "Polybius 1.10"
     },
     {
       "beat": "berg-bruecke",
       "n": 5,
       "text": "Wer Messana hat, der hat eine Brücke nach Italien.",
       "verdict": "supported",
-      "reason": "1.10"
+      "reason": "Polybius 1.10"
     },
     {
       "beat": "berg-bruecke",
       "n": 6,
-      "text": "Also schickt Rom ein Heer hinüber.",
+      "text": "So erklärt es Polybius.",
       "verdict": "supported",
-      "reason": "1.11"
+      "reason": "Polybius 1.10"
     },
     {
       "beat": "berg-bruecke",
       "n": 7,
-      "text": "Es soll einer einzigen Stadt helfen.",
+      "text": "Der Historiker Dexter Hoyos glaubt eher, dass Rom sich gegen das starke Syrakus stellen wollte und auf leichte Beute hoffte.",
       "verdict": "supported",
-      "reason": "1.11"
+      "reason": "Hoyos, Mastering the West c1.2"
     },
     {
       "beat": "berg-bruecke",
       "n": 8,
+      "text": "Jedenfalls schickt es ein Heer hinüber.",
+      "verdict": "supported",
+      "reason": "Polybius 1.11"
+    },
+    {
+      "beat": "berg-bruecke",
+      "n": 9,
+      "text": "Es soll einer einzigen Stadt helfen.",
+      "verdict": "supported",
+      "reason": "Polybius 1.11"
+    },
+    {
+      "beat": "berg-bruecke",
+      "n": 10,
       "text": "Daraus werden vierundzwanzig Jahre Krieg.",
       "verdict": "supported",
-      "reason": "1.63"
+      "reason": "Polybius 1.63"
     },
     {
       "beat": "berg-schiffe",
