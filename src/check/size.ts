@@ -31,6 +31,7 @@ export interface Size {
 const BIG_PATHS: [RegExp, string][] = [
   [/^(AGENTS|CLAUDE)\.md$/, "binding rules"],
   [/^docs\/((decisions|evidence|storytelling|vision)\.md$|decisions\/)/, "binding docs"],
+  [/^docs\/routines\.md$/, "what the scheduled runs do while nobody watches"],
   [/^\.claude\//, "agents, hooks, skills or settings"],
   [/^\.githooks\//, "git hooks"],
   [/^\.github\//, "CI, templates or workflows"],

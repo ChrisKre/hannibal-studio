@@ -1,72 +1,89 @@
 /**
- * A volley of arrows (scene list `volleys`): from the marks of one group, arcs through the air onto another group's marks
- * or a place, and the arrows stay stuck in the ground a moment. For fighting at a distance with bows.
+ * A volley (scene list `volleys`): javelins or arrows leave the men of one group, fly in an arc over the ground onto the men of
+ * another or onto a place, and stay stuck in shields and ground a while. Whoever throws lifts his javelin first. Nobody falls by
+ * it: who falls says the battle. `ground.ts` puts it on the ground, from the men as they stand in that second.
  */
 import type { Lockable, Pair, Pos } from "../../scene/model.ts";
 import type { Kit } from "../kit.ts";
 
+/** What flies. A `pilum` is the Romans' javelin: its long iron bends when it strikes, so that its shaft hangs down. */
+export const WEAPONS = ["javelin", "pilum", "arrow"] as const;
+export type Weapon = (typeof WEAPONS)[number];
 export interface Volley extends Lockable {
   at: string;
-  /** The group that shoots. */
+  /** The group that throws or shoots. */
   shooters: string;
-  /** The group shot at, or `on` a place. */
+  /** The group it is meant for, or `on` a place. */
   target?: string;
   on?: Pos;
-  /** Seconds in the air; 1.8 unless said. */
+  weapon?: Weapon;
+  /** Seconds in the air, and seconds over which they leave. */
   seconds?: number;
-  /** How many arrows are drawn; 14 unless said. Claims no number. */
-  arrows?: number;
+  over?: number;
+  /** How many are drawn; claims no number. */
+  count?: number;
+  /** Seconds they stay stuck. */
+  stuck?: number;
   facts?: string[];
   assume?: string;
 }
-/** An arrow: from where, to where, how far through the flight (0 to 1), and after it how many seconds stuck. */
+/** One javelin or arrow: its number, when it leaves and when it strikes. */
 export interface Shot {
-  from: Pair;
-  to: Pair;
-  u: number;
-  stuck: number;
-  seed: number;
+  k: number;
+  leaves: number;
+  strikes: number;
 }
-/** Seconds: over how many the arrows leave, how long they fly and stay stuck; and how many there are. */
-export const VOLLEY = { launch: 0.7, flight: 1.8, stuck: 2.5, arrows: 14 };
+export interface VolleyNow {
+  shooters: string;
+  target?: string;
+  on?: Pair;
+  weapon: Weapon;
+  stuck: number;
+  /** How many there are in all. */
+  count: number;
+  /** Those that are lifted, fly or are stuck now. */
+  shots: Shot[];
+}
+/** Unless said: seconds a javelin is lifted, over which they leave, in the air and stuck, seconds it takes to go, and how many. */
+export const VOLLEY = { lift: { javelin: 0.8, pilum: 0.8, arrow: 0 }, over: 1.2, flight: 1.7, stuck: 6, goes: 0.8, count: { javelin: 50, pilum: 50, arrow: 40 }, most: 150 };
+/** Men are asked for every fifth of a second only: at these seconds a javelin leaves its man or strikes one. */
+const BEAT = 0.2;
+const beat = (t: number) => Math.round(Math.ceil(t / BEAT - 1e-6) * BEAT * 1000) / 1000;
 const frac = (x: number) => x - Math.floor(x);
 
-export const volley: Kit<Volley, Shot[]> = {
+export const volley: Kit<Volley, VolleyNow> = {
   list: "volleys",
   name: "Salve",
   names: "Salven",
-  title: (x, who) => `Salve: ${who(x.shooters)}`,
-  element: { id: "volley", family: "effect", what: "Arrows that arc high from one body onto another, their shadows on the ground below, and stay stuck a moment", stands_for: "Shooting with bows the sources name; a few arrows drawn for many, never a count", count_means: "nothing", sides: "any", params: [{ name: "seconds", range: [1, 3], what: "Seconds in the air" }, { name: "arrows", range: [4, 30], what: "How many are drawn" }], verbs: ["shoot", "stick", "fade"], layer: "effects", scale: "fixed in units; the arc lifts with the distance", status: "draft", version: 1, look: "The owner's fight look (8 Dec): arrows for fighting at a distance; not drawn yet (#435)" },
+  title: (x, who) => `${x.weapon === "javelin" || x.weapon === "pilum" ? "Speere" : "Pfeile"}: ${who(x.shooters)}`,
+  element: { id: "volley", family: "effect", what: "Javelins or arrows that leave the men of one body, fly in an arc onto another and stay stuck in shields and ground a while; whoever throws lifts his javelin first", stands_for: "Throwing or shooting the sources name; some drawn for many, never a count. Who falls says the battle, not the volley", count_means: "nothing", sides: "any", params: [{ name: "seconds", range: [0.8, 3], what: "Seconds in the air" }, { name: "over", range: [0.2, 40], what: "Seconds over which they leave" }, { name: "count", range: [4, VOLLEY.most], what: "How many are drawn" }, { name: "stuck", range: [1, 30], what: "Seconds they stay stuck" }], verbs: ["lift", "fly", "stick", "fade"], layer: "effects", scale: "as long as the men who throw are tall; the arc lifts with the distance", status: "draft", version: 2, look: "docs/style.md, the block style" },
   times: ["at"],
   places: (x) => (x.on ? [x.on] : []),
   groups: (x) => (x.target ? [x.shooters, x.target] : [x.shooters]),
   held: false,
   of_a_fight: true,
-  undrawn: "#435",
   check(x) {
-    if (!x.target === !x.on) throw new Error(`volley "${x.at}": shoot at a group (target) or a place (on), one of them`);
-    if (!x.facts?.length && !x.assume) throw new Error(`volley "${x.at}": name the facts for the volley, or say in "assume" why it is shown`);
+    const say = (what: string) => new Error(`volley "${x.at}": ${what}`);
+    if (!x.target === !x.on) throw say("at a group (target) or a place (on), one of them");
+    if (x.target === x.shooters) throw say("nobody throws at his own group");
+    if (!x.facts?.length && !x.assume?.trim()) throw say('name the facts for the volley, or say in "assume" why it is shown');
+    if (x.weapon !== undefined && !WEAPONS.includes(x.weapon)) throw say(`a weapon is one of ${WEAPONS.join(", ")}`);
+    if (x.count !== undefined && !(Number.isInteger(x.count) && x.count > 0 && x.count <= VOLLEY.most)) throw say(`"count" is a whole number, at most ${VOLLEY.most}`);
+    for (const k of ["seconds", "over", "stuck"] as const) if (x[k] !== undefined && !(x[k]! > 0)) throw say(`"${k}" is a number of seconds above 0`);
   },
   now(x, t, told, i) {
-    const t0 = told.at(x.at);
-    const flight = x.seconds ?? VOLLEY.flight;
-    if (t < t0 || t > t0 + VOLLEY.launch + flight + VOLLEY.stuck) return null;
-    const out: Shot[] = [];
-    for (let k = 0; k < (x.arrows ?? VOLLEY.arrows); k++) {
-      const r = (j: number) => frac(Math.sin((i + 1) * 12.9898 + k * 78.233 + j * 37.719) * 43758.5453);
-      const start = t0 + VOLLEY.launch * r(1);
-      if (t < start) continue;
-      const from = told.marks(x.shooters, start);
-      const to = x.target ? told.marks(x.target, start + flight) : [told.place(x.on!)];
-      if (!from.length || !to.length) continue;
-      const f = from[k % from.length]!;
-      const g = to[Math.floor(r(2) * to.length) % to.length]!;
-      // Arrows fall round their mark, not on one point: a scatter of a tenth of the distance.
-      const d = Math.hypot(g[0] - f[0], g[1] - f[1]) * 0.1;
-      const aim: Pair = [g[0] + (r(3) - 0.5) * 2 * d, g[1] + (r(4) - 0.5) * 2 * d];
-      out.push({ from: f, to: aim, u: Math.min(1, (t - start) / flight), stuck: Math.max(0, t - start - flight), seed: i * 100 + k });
+    const weapon = x.weapon ?? "arrow";
+    const [t0, lift, flight, stuck, count] = [told.at(x.at), VOLLEY.lift[weapon], x.seconds ?? VOLLEY.flight, x.stuck ?? VOLLEY.stuck, x.count ?? VOLLEY.count[weapon]];
+    if (t <= t0) return null;
+    const shots: Shot[] = [];
+    for (let k = 0; k < count; k++) {
+      // Evenly over the time, each a little early or late: a long volley never stops.
+      const r = frac(Math.sin((i + 1) * 12.9898 + k * 78.233) * 43758.5453);
+      const leaves = beat(t0 + lift + ((k + r) / count) * (x.over ?? VOLLEY.over));
+      const strikes = beat(leaves + flight * (0.92 + 0.16 * frac(r * 7919)));
+      if (t > leaves - lift && t < strikes + stuck + VOLLEY.goes) shots.push({ k, leaves, strikes });
     }
-    return out;
+    return shots.length ? { shooters: x.shooters, ...(x.target ? { target: x.target } : { on: told.place(x.on!) }), weapon, stuck, count, shots } : null;
   },
   without_facts: "assumed",
 };

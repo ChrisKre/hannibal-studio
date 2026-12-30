@@ -40,6 +40,10 @@ A skirmish of 15 to 20 seconds has only closing in, a short holding and breaking
 
 ![Caesar's rampart at the Rhône grows, then keeps only parts of it: a test](evidence/rampart-rhone.jpg)
 
+**Javelins and arrows fly.** They leave the men who throw, from a unit, a rampart or a ring of wagons, and stay stuck in shields and ground ([how](formats.md#javelins-and-arrows)).
+
+![Three tests: down the slope, from the wagons by night, from the rampart onto boats](evidence/volley-three.jpg)
+
 **Drawn as real men,** each one goes his own way within the fight: he steps back facing the foe, falls after his neighbour, and runs when he sees the others run ([how](formats.md#single-men)).
 
 ## Rules
@@ -73,6 +77,7 @@ A skirmish of 15 to 20 seconds has only closing in, a short holding and breaking
 | Every block's way in a fight | `src/scene/battle.ts` | [Battles in a scene file](../scenes/formats.md#battles-block-by-block) |
 | How units go along a way, together or one by one | `src/scene/lead.ts` | [Going together](formats.md#going-together) |
 | Ramparts: their line, their height, who mans them, their pieces | `src/kits/rampart/` | [In a scene](formats.md#a-rampart-in-a-scene) |
+| Javelins and arrows: who throws, where they strike, their look | `src/kits/volley/` | [Javelins and arrows](formats.md#javelins-and-arrows) |
 | How the men of a block move one by one | `src/scene/men.ts` | [Single men](formats.md#single-men) |
 | From the march into the fight | `src/scene/take-over.ts` | [Single men](formats.md#single-men) |
 | Every man as he is drawn and measured | `src/scene/figures.ts`, `men-check.ts` | [Single men](formats.md#single-men) |

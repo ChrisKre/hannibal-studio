@@ -212,6 +212,30 @@ Scene list `ramparts`, on close ground only ([#788](https://github.com/ChrisKre/
 
 ![Soldiers come up from behind and spread along it: a test](evidence/rampart-climb.jpg)
 
+### Javelins and arrows
+
+Scene list `volleys`, on close ground only ([#804](https://github.com/ChrisKre/hannibal-studio/issues/804)):
+
+`{ at, shooters, target | on, weapon?, count?, over?, seconds?, stuck?, facts | assume }`
+
+| Field | What it says | Unless said |
+|---|---|---|
+| `at` | When arms go up. The first javelin leaves 0.8 seconds later, the first arrow at once | It must be there |
+| `shooters` | The group that throws: a unit, one that mans a rampart, the armed men of a `wagon-ring`, a boat. In a battle its blocks throw | It must be there |
+| `target`, or `on` | The group it is meant for, or a place | One of them must be there |
+| `weapon` | `javelin`, `pilum` (the Romans' with its long iron, which bends when it strikes, so that the shaft hangs down) or `arrow` | `arrow` |
+| `count` | How many are drawn, at most 150. It counts nobody | 50, arrows 40 |
+| `over` | Seconds over which they leave: a short one is a volley, a long one goes on and on | 1.2 |
+| `seconds`, `stuck` | Seconds in the air, and stuck | 1.7 and 6 |
+
+- **Who throws:** the men nearest to the foe, one after another, each at someone near before him. About six in ten strike a shield and stay in it wherever its man goes; the others stick in the ground, or are gone in the water.
+- **Nobody falls by a volley.** Who falls says the battle (`losses`, or a step `lose`).
+- **Refused:** neither or both of target and place, a group that throws at itself, neither facts nor `assume`, a campaign map. Nothing checks how far the bodies stand apart; good pictures had 200 to 600 m.
+- **Invented:** how many there are, how far they fly, whom they strike. They are drawn longer and stouter than in life, or nobody would see them.
+- **Not built:** shields pinned to each other, shields thrown away.
+
+![Javelins fly down the slope into the closed line: a test](evidence/volley-slope.jpg)
+
 ### What the sources give for structures
 
 Every structure names a fact or says that it is a guess.

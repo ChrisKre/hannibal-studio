@@ -115,7 +115,7 @@ export function menSpans(s: Scene, on: Footing, spans: readonly (readonly [numbe
       const m = momentOf(s, t);
       const { x, y, mpu } = m.view;
       // Drawn as blocks or as a mass there are no single men.
-      const now = m.troops !== "men" ? [] : figures(planAt(s, on, t, m.view, m, false).blocks.filter((q) => q.side !== "trodden"), t);
+      const now = m.troops !== "men" ? [] : figures(planAt(s, on, t, m.view, m, "troops").blocks.filter((q) => q.side !== "trodden"), t);
       const near = now.filter((f) => Math.abs(f.x - x) < 660 * mpu && Math.abs(f.y - y) < 500 * mpu);
       const excused = (of: string) => {
         const g = groups.get(of.split("/")[0]!);
