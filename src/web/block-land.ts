@@ -87,12 +87,12 @@ A+=vec3(.07,.10,.11)*smoothstep(-min(9.*gk,12.),-1.,d)*(.6+.4*step(.5,fract(d/(2
 /** Snow begins at a height as it is drawn: a map that raises its heights less has it on the same mountains. */
 const mapMain = (heights = 1) => (heights === 1 ? MAP_MAIN : MAP_MAIN.replace("smoothstep(19.,24.,wp.y/1000.", `smoothstep(19.,24.,wp.y/${F(1000 * heights)}`));
 
-/** The trodden ground of up to eight camps: a place in the camp's own units (xy), metres of one of them, 1 a palisade, 2 a square. */
+/** The trodden ground of up to eight camps: a place in the camp's own units (xy), metres of one of them, 1 a palisade, 2 a square, and up to 0.49 more the less it is trodden. */
 const CAMPS = 8;
 const SOIL_FS = `uniform vec4 cp[${CAMPS}];
 vec3 soil(vec3 c,vec2 w){for(int i=0;i<${CAMPS};i++){vec4 o=cp[i];if(o.w<.5)break;vec2 q=(w-o.xy)/o.z*vec2(1.,-1.);if(max(abs(q.x),abs(q.y))>66.)continue;float d;
 if(o.w>1.5)d=59.-max(abs(q.x),abs(q.y));else{q.y*=1.12;float a=atan(q.y,q.x);d=53.*(1.+.045*sin(a*2.+1.2)+.03*sin(a*5.+1.))-length(q);}
-float n=fb(q/5.+7.);c=mix(c,vec3(.150,.099,.051)*(.62+.7*n),smoothstep(-1.5,1.5,d+4.*(n-.5)));}return c;}`;
+float n=fb(q/5.+7.);c=mix(c,vec3(.150,.099,.051)*(.62+.7*n),smoothstep(-1.5,1.5,d+4.*(n-.5))*(1.-fract(o.w)/.49));}return c;}`;
 
 /** Ground that fights have trodden bare. */
 const TRODDEN_MAIN = "\nif(tro>.5){vec2 k=(wp.xz-trb.xy)/trb.zw;if(k.x>0.&&k.x<1.&&k.y>0.&&k.y<1.){float q=texture2D(tr,k).r;q=smoothstep(.06,.95,q*(.55+.9*fb(wp.xz/26.))+.12*(q>0.?n1(wp.xz/7.)-.5:0.));diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.150,.105,.062)*(.6+.8*fb(wp.xz/14.+3.)),.78*q);}}";
@@ -367,7 +367,7 @@ export class Land {
     if (list.length > CAMPS) throw new Error(`more than ${CAMPS} camps in one picture`);
     (this.U.cp!.value as T.Vector4[]).forEach((v, i) => {
       const q: Soil | undefined = list[i];
-      q ? v.set(q.x, -q.y, q.k, q.square ? 2 : 1) : v.set(0, 0, 1, 0);
+      q ? v.set(q.x, -q.y, q.k, (q.square ? 2 : 1) + 0.49 * (1 - (q.worn ?? 1))) : v.set(0, 0, 1, 0);
     });
   }
   /** The ground that a fight or a march has trodden bare. */
