@@ -8,5 +8,6 @@ Throw-away code of workshops: measurements and prototypes, kept only so that the
 - `block-trial/`: the trial of one 3D renderer on the close Rhône crossing ([design page](../docs/features/renderer/evidence/README.md)); the close ground of the kit. Its scene `rhone-uebergang-nah` and script were deleted on 30 December 2026; `pack.ts` needs them back from git at `af27255f`.
 - `data-clips/`: twelve ways to show data on a map, for the new series of map explainers ([what is open](../docs/features/data-animations/proposal.md)).
 - `map-styles/`: six looks for the data series, on the census of 2022 ([what they showed](../docs/design/map-styles.md)).
+- `lab/`: prototypes of the innovation lab ([ideas](../docs/lab/ideas.md)).
 
 The measurements of the editor workshop (`editor-perf/`) were removed on 26 December 2026; they are in git at `fefc4a6`.

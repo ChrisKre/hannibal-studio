@@ -1,0 +1,56 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:C;src:url(fonts/Cinzel.ttf);font-weight:400 900}@font-face{font-family:A;src:url(fonts/AlegreyaSans-Medium.ttf)}
+body{margin:0;background:#07090d;overflow:hidden}canvas{position:absolute;left:0;top:0}</style>
+<canvas id=c width=1920 height=1080></canvas><canvas id=o width=1920 height=1080></canvas>
+<script>
+// The map is a net of small triangles. Each corner knows its place in kilometres and its days from Rome in summer and in winter;
+// in days it keeps its direction from Rome and stands as far out as the journey is long.
+const W=1920,H=1080,ease=t=>{t=Math.max(0,Math.min(1,t));return t*t*t*(t*(6*t-15)+10)},mix=(a,b,t)=>a+(b-a)*t;
+let m,D,gl,U,n,sum,win;const go=(async()=>{
+ m=await(await fetch('meta.json')).json();D=new Float32Array(await(await fetch('days.bin')).arrayBuffer());
+ const img=new Image;img.src='ground.jpg';await img.decode();await Promise.all(['700 40px C','40px A'].map(f=>document.fonts.load(f)));
+ gl=c.getContext('webgl2',{antialias:true,preserveDrawingBuffer:true});
+ const N=m.W*m.H,st=2,w=Math.floor((m.W-1)/st)+1,h=Math.floor((m.H-1)/st)+1,v=new Float32Array(w*h*6);
+ const blur=(off)=>{const a=D.slice(off,off+N);return a};sum=blur(0);win=blur(N);
+ for(let j=0;j<h;j++)for(let i=0;i<w;i++){const k=j*st*m.W+i*st,q=(j*w+i)*6;v[q]=m.x0+(i*st+.5)*m.cell;v[q+1]=m.y1-(j*st+.5)*m.cell;v[q+2]=sum[k];v[q+3]=win[k];v[q+4]=D[2*N+k];v[q+5]=0}
+ const ix=new Uint32Array((w-1)*(h-1)*6);let p=0;for(let j=0;j<h-1;j++)for(let i=0;i<w-1;i++){const a=j*w+i;ix.set([a,a+1,a+w,a+1,a+w+1,a+w],p);p+=6}n=p;
+ const sh=(t,s)=>{const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw gl.getShaderInfoLog(x);return x},P=gl.createProgram();
+ gl.attachShader(P,sh(gl.VERTEX_SHADER,`#version 300 es
+ in vec2 p;in vec2 d;in float s;uniform float a,b,k,z;uniform vec2 full;uniform vec2 at;out vec2 uv;out float t;out float sea;out float stretch;
+ void main(){float T=mix(d.x,d.y,b);float r=max(length(p),.001);vec2 q=mix(p,p/r*T*k,a);uv=vec2((p.x-(${m.x0}.))/full.x,((${m.y1}.)-p.y)/full.y);t=T;sea=s;stretch=T*k/r;
+ gl_Position=vec4((q.x-at.x)*z/960.,(q.y-at.y)*z/540.,T/500.+s*.4-.2,1.);}`));
+ gl.attachShader(P,sh(gl.FRAGMENT_SHADER,`#version 300 es
+ precision highp float;in vec2 uv;in float t;in float sea;in float stretch;uniform sampler2D g;uniform float iso,step_,cold,a;out vec4 o;
+ void main(){vec3 c=texture(g,uv).rgb;c=pow(c,vec3(.92))*1.18;float grey=dot(c,vec3(.3,.55,.15));c=mix(c,vec3(grey)*vec3(.72,.86,1.08),cold*.62);
+ if(sea>.5)c*=mix(1.,.55,cold);
+ float f=t/step_,w=fwidth(f);float l=1.-smoothstep(0.,1.6,abs(fract(f+.5)-.5)/max(w,1e-5));l*=step(.5,f)*smoothstep(.6,.25,w);
+ float show=smoothstep(iso-1.,iso,t);l*=1.-show;c=mix(c,vec3(1.,.84,.47),l*.85);o=vec4(c,1.);}`));
+ gl.linkProgram(P);gl.useProgram(P);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,v,gl.STATIC_DRAW);
+ gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,ix,gl.STATIC_DRAW);
+ [['p',2,0],['d',2,8],['s',1,16]].forEach(([x,s,o])=>{const l=gl.getAttribLocation(P,x);gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,s,gl.FLOAT,false,24,o)});
+ gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,img);gl.generateMipmap(gl.TEXTURE_2D);
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+ U=x=>gl.getUniformLocation(P,x);gl.uniform2f(U('full'),m.W*m.cell,m.H*m.cell);gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL)})();
+window.draw=async t=>{await go;
+ const a=ease((t-4.6)/3.4),b=ease((t-11.2)/3.6),k=62,at=[mix(250,mix(150,-2500,b),a),mix(70,mix(120,-3400,b),a)],z=mix(.375,mix(.36,.078,b),a),iso=ease((t-2.2)/2.2)*150,step=10;
+ gl.clearColor(.027,.035,.05,1);gl.clear(16640);for(const[x,v]of[['a',a],['b',b],['k',k],['z',z],['iso',iso],['step_',step],['cold',b]])gl.uniform1f(U(x),v);gl.uniform2f(U('at'),...at);
+ gl.drawElements(gl.TRIANGLES,n,gl.UNSIGNED_INT,0);gl.finish();
+ const g=o.getContext('2d');g.clearRect(0,0,W,H);const S=(x,y)=>[960+(x-at[0])*z,540-(y-at[1])*z];
+ const text=(s,x,y,f,col='#f0e6d0',al=1,an='left')=>{if(al<=0)return;g.globalAlpha=Math.min(1,al);g.font=f;g.textAlign=an;g.lineJoin='round';g.lineWidth=7;g.strokeStyle='rgba(8,10,14,.8)';g.strokeText(s,x,y);g.fillStyle=col;g.fillText(s,x,y);g.globalAlpha=1};
+ // the circles beyond the land, so that the measure stays readable
+ if(a>.5){g.globalAlpha=(a-.5)*2*.3;g.strokeStyle='#ffd678';g.lineWidth=1.2;for(let d=10;d<=150;d+=10){g.beginPath();g.arc(...S(0,0),d*k*z,0,7);g.stroke()}g.globalAlpha=1;
+  const marks=b<.5?[10,20]:[50,100];for(const d of marks){const[x,y]=S(0,-d*k);text(d+' Tage',x,Math.min(y+6,1e5),'26px A','#ffd678',(a-.6)*2.5*(Math.abs(b-.5)*2),'center')}}
+ const names=['Karthago','Alexandria','Athen','London','Köln','Cádiz','Mailand','Istanbul','Marseille'];
+ const off={Mailand:[0,-22,'center'],Marseille:[-14,28,'right'],London:[14,-10,'left'],'Köln':[14,-10,'left'],Karthago:[14,30,'left'],Alexandria:[14,-12,'left'],Athen:[14,26,'left'],'Cádiz':[-14,28,'right'],Istanbul:[14,-8,'left']};
+ for(const c of names){const[x,y]=m.cities[c],r=Math.hypot(x,y),[ds,dw]=m.days[c],T=mix(ds,dw,b),f=T*k/r,[X,Y]=S(mix(x,x*f,a),mix(y,y*f,a));
+  const hero=c==='Karthago';g.fillStyle=hero?'#ff9d4a':'#f0e6d0';g.strokeStyle='#0a0c10';g.lineWidth=3;g.beginPath();g.arc(X,Y,hero?9:6,0,7);g.fill();g.stroke();
+  const[u,v,an]=off[c],al=c==='Marseille'?1-b*1.5:c==='London'?a*2-.6:c==='Köln'?1-b*1.5:1;text(c+(a>.3?`  ${Math.round(T)}`:''),X+u,Y+v,(hero?'38':'28')+'px A',hero?'#ffb066':'#f0e6d0',al,an)}
+ const[rx,ry]=S(0,0);g.fillStyle='#c43a2e';g.strokeStyle='#f0e6d0';g.lineWidth=3;g.beginPath();g.arc(rx,ry,11,0,7);g.fill();g.stroke();text('Rom',rx+16,ry-12,'700 34px C','#fff');
+ const F='700 60px C',s1=1-ease((t-4.6)/1),s2=ease((t-6)/1)*(1-ease((t-11.2)/.8)),s3=ease((t-12.6)/1);
+ text('Das Reich in Kilometern',80,112,F,'#f0e6d0',s1);text('Das Reich in Reisetagen: Sommer',80,112,F,'#f0e6d0',s2);text('Das Reich: Winter',80,112,F,'#dfeaf5',s3);
+ text('Die Linien: je zehn Tage ab Rom',80,164,'36px A','#ffd678',ease((t-2.4)/.8)*(1-ease((t-11)/.8)));text('Kein Schiff fährt über das offene Meer',80,164,'36px A','#dfeaf5',s3);
+ text('Gerechnet, nicht geprüft: zu Fuß 30 km am Tag auf der Straße, Schiff 120 km (angenommen). Straßen: Itiner-e, CC BY 4.0. Höhen: Terrain Tiles (Mapzen, u. a. SRTM, GMTED, ETOPO1)',1880,1052,'19px A','#c9c2b2',.9,'right');
+ text('Karthago: im Sommer 7 Tage, im Winter über 130',80,968,'700 50px C','#ffb066',ease((t-15.6)/.8));
+ const e=Math.max(0,t-19.5)*2;if(e){g.globalAlpha=Math.min(1,e);g.fillStyle='#000';g.fillRect(0,0,W,H);g.globalAlpha=1}
+ return 1};
+</script>

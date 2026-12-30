@@ -39,7 +39,7 @@ A starting point, not measured on any film of ours. LEMMiNO's [Flight 370](https
 |---|---|
 | A narrator who sees the whole field and almost never asks | One who investigates with the viewer, and one question that returns |
 | 14 to 18 words a sentence | 10 to 13 |
-| No sentence about "die Quellen" or "das Video" ([screenwriter](../../../docs/design/roles/script.md)) | Short sentences on how we know are welcome: what we counted, what we did not find |
+| No sentence about "die Quellen" or "das Video" ([screenwriter](../../../.claude/skills/screenwriter/SKILL.md)) | Short sentences on how we know are welcome: what we counted, what we did not find |
 
 ## What we do not take over
 
