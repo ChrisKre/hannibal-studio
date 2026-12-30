@@ -1,12 +1,12 @@
 /** Road signs at night: every place in -ow or -itz is a small yellow place sign that throws the light back. Close up it can be read. */
 import { cell, clamp, ease, grain, H, layer, MAP, mix, put, random, W } from "../common.js";
 import { byWeight, HOME, outline, rivers, room, source, TEXT as T, view } from "../episode1.js";
-const YELLOW = "#ffce00", WHITE = "#cfe3ff", BLACK = "#14130c", FONT = "Barlow Semi Condensed";
+const YELLOW = "#ffce00", ORANGE = "#ff7a1a", WHITE = "#cfe3ff", BLACK = "#14130c", FONT = "Barlow Semi Condensed";
 export const name = "Ortsschild bei Nacht";
 let memo;
 
-function sign(l, x, y, w, h, r, border) {
-  l.fillStyle = YELLOW; l.beginPath(); l.roundRect(x, y, w, h, r); l.fill();
+function sign(l, x, y, w, h, r, border, color = YELLOW) {
+  l.fillStyle = color; l.beginPath(); l.roundRect(x, y, w, h, r); l.fill();
   if (border > 0.3) { l.strokeStyle = BLACK; l.lineWidth = border; l.beginPath(); l.roundRect(x + border * 1.4, y + border * 1.4, w - border * 2.8, h - border * 2.8, r * 0.7); l.stroke(); }
 }
 
@@ -31,8 +31,10 @@ export function flight(d, t) {
   return { k, x: mix(far[0], 1180, t) - cx * k, y: mix(far[1], H / 2, t) - cy * k };
 }
 
-/** `t`: country 0 to town 1; `light(x, y)`: how brightly a place (in km) is lit; `title` and `words`: how clearly the writing shows. */
+/** `t`: country 0 to town 1; `light(x, y)`: how brightly a place (in km) is lit; `title` and `words`: how clearly the writing shows; `itz`: a colour of its own for -itz (in a still: `@land+orange`). */
 export function draw(ctx, d, S, at, see) {
+  const [where, tint] = (at ?? "").split("+"), itz = (tint === "orange" ? ORANGE : see?.itz) ?? YELLOW, color = (p) => (p.g === 2 ? itz : YELLOW);
+  at = where;
   see ??= { t: at === "ort" ? 1 : 0, light: () => 1, title: 1, words: 1 };
   const v = flight(d, see.t), z = v.k / view(d, "ort").k, all = named(ctx, d), read = ease((see.t - 0.62) / 0.33), grow = ease((see.t - 0.1) / 0.9), near = see.t > 0.5;
   ctx.fillStyle = "#07090d"; ctx.fillRect(0, 0, W, H);
@@ -45,14 +47,14 @@ export function draw(ctx, d, S, at, see) {
     const x = v.x + p.x * v.k, y = v.y + p.y * v.k;
     if (x < -120 || x > W + 120 || y < -40 || y > H + 40) continue;
     const a = see.light(p.x, p.y);
-    if (p.own) { if (p.named && see.t > 0) top.push([p, x, y, a]); else { const s = mix(1, 1.9, grow); lit.globalAlpha = a * (0.72 + p.glint * 0.28); sign(lit, x - 2.6 * s, y - 1.7 * s, 5.2 * s, 3.4 * s, 0.6 * s); } continue; }
+    if (p.own) { if (p.named && see.t > 0) top.push([p, x, y, a]); else { const s = mix(1, 1.9, grow); lit.globalAlpha = a * (0.72 + p.glint * 0.28); sign(lit, x - 2.6 * s, y - 1.7 * s, 5.2 * s, 3.4 * s, 0.6 * s, 0, color(p)); } continue; }
     const q = mix(p.g ? 2 : 0.9, 3.6, grow);
     ctx.globalAlpha = p.g ? 0.25 + 0.75 * a : 0.2 + p.glint * 0.25 + 0.3 * grow; ctx.fillStyle = p.g ? WHITE : "#7890a8"; ctx.fillRect(x - q / 2, y - q / 2, q, q);
     if (read && p.named) { ctx.globalAlpha = read; ctx.font = `500 ${p.f * z}px ${FONT}`; ctx.fillStyle = p.g ? WHITE : "#7f8ea3"; ctx.fillText(p.name, x, y - 6); }
   }
   for (const [p, x, y, a] of top.reverse()) {
     const w = Math.max(5.2, p.w * z), h = Math.max(3.4, p.h * z);
-    lit.globalAlpha = a; sign(lit, x - w / 2, y - h / 2, w, h, h * 0.16, p.f * 0.075 * z * read);
+    lit.globalAlpha = a; sign(lit, x - w / 2, y - h / 2, w, h, h * 0.16, p.f * 0.075 * z * read, color(p));
     if (read) { lit.globalAlpha = read; lit.fillStyle = BLACK; lit.font = `600 ${p.f * z}px ${FONT}`; lit.fillText(p.name, x, y + p.f * z * 0.34); }
   }
   ctx.globalCompositeOperation = "lighter";
@@ -67,7 +69,9 @@ export function draw(ctx, d, S, at, see) {
   }
   ctx.textAlign = "left"; ctx.globalAlpha = see.words;
   const y = near ? 400 : 560;
-  sign(ctx, 90, y, 34, 22, 4); ctx.fillStyle = "#fff"; ctx.font = `600 31px ${FONT}`; ctx.fillText(T.slav, 142, y + 22);
+  ctx.font = `600 31px ${FONT}`;
+  if (itz === YELLOW) { sign(ctx, 90, y, 34, 22, 4); ctx.fillStyle = "#fff"; ctx.fillText(T.slav, 142, y + 22); }
+  else { sign(ctx, 90, y, 34, 22, 4); sign(ctx, 250, y, 34, 22, 4, 0, itz); ctx.fillStyle = "#fff"; ctx.fillText("-ow", 142, y + 22); ctx.fillText("-itz", 302, y + 22); }
   ctx.fillStyle = WHITE; ctx.fillRect(102, y + 56, 10, 10); ctx.fillText(T.west, 142, y + 72);
   ctx.fillStyle = "#aebccd"; ctx.font = `500 28px ${FONT}`;
   if (near) ctx.fillText(T.ort, 90, y + 130); else { ctx.fillText(T.count, 90, y + 150); ctx.fillText(T.share, 90, y + 188); }
