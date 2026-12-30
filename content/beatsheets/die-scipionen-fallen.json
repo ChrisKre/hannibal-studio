@@ -1,11 +1,11 @@
 {
   "episode": "die-scipionen-fallen",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-30",
   "language": "de",
-  "covers": "Die ganze Folge 15 in zwölf Szenen. Entstanden zusammen mit dem ersten Skriptentwurf (die-scipionen-fallen-a), weil der Owner am 29. Dezember gebeten hat, die Folgen der Reihe nach zu schreiben und sie danach gemeinsam zu verfeinern.",
+  "covers": "Die ganze Folge in 14 Szenen, neu gebaut nach den zehn Regeln des Erzählers. Entstanden zusammen mit dem Skript die-scipionen-fallen-b.",
   "archetype": "countdown",
-  "why": "Zwischen dem Tod des einen Bruders und dem Tod des anderen liegen neunundzwanzig Tage. Der Zuschauer sieht den ersten sterben und weiß, was Gnaeus nur ahnt.",
+  "why": "Am Anfang steht ein Heer auf einem kahlen Hügel und stapelt Sättel. Der Zuschauer erfährt, wie es dorthin kam, und sieht den einen Bruder sterben, während der andere es nur ahnt.",
   "clock": {
     "what": "Neunundzwanzig Tage: vom Tod des Publius bis zum Tod des Gnaeus.",
     "facts": [
@@ -15,23 +15,24 @@
   "stakes": "Ob ein zweites Heer aus Spanien zu Hannibal nach Italien kommt.",
   "viewer_knows": [
     {
-      "what": "Publius ist tot.",
-      "facts": [
-        "livy-publius-falls-in-a-night-march"
-      ],
-      "until": "das-ende"
-    },
-    {
-      "what": "Die Keltiberer sind gekauft, der Krieg zu Hause ist ein Vorwand.",
-      "facts": [
-        "livy-hasdrubal-buys-the-celtiberians"
-      ]
-    },
-    {
       "what": "NICHT sagen: dass der junge Scipio nach Spanien geht und dass Masinissa die Seite wechselt.",
       "facts": [
         "scipio-chosen-for-spain"
       ]
+    },
+    {
+      "what": "Die Spanier in Hasdrubals Mitte wollen nicht siegen. Er weiß es nicht.",
+      "facts": [
+        "livy-hibera-the-centre-gives-way"
+      ],
+      "until": "hibera"
+    },
+    {
+      "what": "Publius ist tot. Gnaeus hat es noch nicht gehört.",
+      "facts": [
+        "livy-publius-falls-in-a-night-march"
+      ],
+      "until": "die-rechnung"
     }
   ],
   "arcs": [
@@ -42,375 +43,466 @@
   ],
   "blocks": [
     {
-      "id": "die-saettel",
+      "id": "der-huegel",
       "place": "Auf einem kahlen Hügel in Spanien",
       "chain": [
         {
           "link": "start",
-          "what": "Ein Heer sitzt auf einem Hügel fest",
+          "what": "Ein römisches Heer braucht einen Wall und findet nichts dafür",
           "facts": [
-            "livy-wall-of-packsaddles"
-          ]
-        },
-        {
-          "link": "but",
-          "what": "Der Boden ist zu hart zum Graben",
-          "facts": [
-            "livy-wall-of-packsaddles"
+            "livy-wall-of-packsaddles",
+            "scipio-brothers-killed"
           ]
         },
         {
           "link": "therefore",
-          "what": "Sie bauen eine Mauer aus Sätteln",
+          "what": "Es stapelt die Sättel der Lasttiere",
           "facts": [
-            "livy-wall-of-packsaddles"
+            "livy-wall-of-packsaddles",
+            "livy-gnaeus-guesses-the-worst",
+            "scipio-brothers-killed"
           ]
         }
       ],
       "hook": {
-        "what": "Er ahnt, dass sein Bruder geschlagen ist",
+        "what": "Wo bleibt der Bruder?",
         "facts": [
+          "livy-wall-of-packsaddles",
           "livy-gnaeus-guesses-the-worst"
         ]
       }
     },
     {
-      "id": "die-rhone",
-      "place": "An der Rhone",
+      "id": "das-heer-an-der-rhone",
+      "place": "Rhone und Ebro, sieben Jahre vorher",
       "chain": [
         {
           "link": "start",
-          "what": "Ein Konsul kommt drei Tage zu spät",
+          "what": "Publius schickt sein Heer trotz Hannibal nach Spanien",
           "facts": [
-            "scipio-three-days-late"
-          ]
-        },
-        {
-          "link": "but",
-          "what": "Sein Heer schickt er trotzdem nach Spanien",
-          "facts": [
-            "gnaeus-sent-to-iberia"
+            "gnaeus-sent-to-iberia",
+            "scipio-three-days-late",
+            "goldsworthy-spain-decision"
           ]
         },
         {
           "link": "therefore",
-          "what": "Dort soll es Hannibals Nachschub aufhalten",
+          "what": "Es soll verhindern, dass von dort Hilfe nach Italien kommt",
           "facts": [
-            "polybius-senate-fears-help-from-spain"
+            "polybius-senate-fears-help-from-spain",
+            "goldsworthy-why-spain-mattered",
+            "livy-hasdrubal-ordered-to-italy"
           ]
         }
       ],
       "hook": {
-        "what": "Was kann ein Heer am falschen Ende der Welt ausrichten?",
+        "what": "Gegen sie steht Hannibals Bruder",
         "facts": [
-          "polybius-senate-fears-help-from-spain"
+          "ebro-mouth-sea-battle",
+          "hoyos-hasdrubal-no-master-of-war"
         ]
       }
     },
     {
-      "id": "die-brueder",
-      "place": "Am Ebro und in Sagunt",
+      "id": "die-muendung",
+      "place": "Mündung des Ebro",
       "chain": [
         {
           "link": "start",
-          "what": "Gnaeus schlägt eine Flotte am Ebro",
+          "what": "Hasdrubals Heer sieht vom Strand aus zu",
+          "facts": [
+            "ebro-mouth-sea-battle"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Gerade dorthin fliehen seine Schiffe",
           "facts": [
             "ebro-mouth-sea-battle"
           ]
         },
         {
           "link": "therefore",
-          "what": "Rom schickt ihm seinen Bruder",
+          "what": "Rom gewinnt das Meer und schickt Publius",
           "facts": [
-            "polybius-publius-scipio-twenty-ships"
+            "ebro-mouth-sea-battle",
+            "polybius-publius-scipio-twenty-ships",
+            "polybius-senate-fears-help-from-spain"
           ]
-        },
+        }
+      ],
+      "hook": {
+        "what": "Die Brüder gehen über den Ebro",
+        "facts": [
+          "ebro-mouth-sea-battle",
+          "polybius-publius-scipio-twenty-ships"
+        ]
+      }
+    },
+    {
+      "id": "die-geiseln",
+      "place": "Sagunt",
+      "chain": [
         {
-          "link": "but",
-          "what": "Karthago hält die Söhne der Spanier fest",
+          "link": "start",
+          "what": "Karthago hält die Söhne mächtiger Spanier fest",
           "facts": [
-            "abilyx-frees-the-hostages"
+            "abilyx-frees-the-hostages",
+            "livy-saguntum-given-back"
           ]
         },
         {
           "link": "therefore",
-          "what": "Ein Spanier spielt sie den Römern zu",
+          "what": "Abilyx rät, sie nach Hause zu schicken",
           "facts": [
             "abilyx-frees-the-hostages"
           ]
+        },
+        {
+          "link": "but",
+          "what": "Er bringt sie zu den Römern",
+          "facts": [
+            "abilyx-frees-the-hostages",
+            "livy-saguntum-given-back"
+          ]
         }
       ],
-      "disputed": {
-        "facts": [
-          "polybius-publius-scipio-twenty-ships"
-        ],
-        "how": "Umstritten ist nur die Zahl der Schiffe, und die nennt das Skript nicht."
-      },
       "hook": {
-        "what": "Die Römer bringen die Kinder nach Hause",
+        "what": "Rom bekommt den Dank",
         "facts": [
-          "abilyx-frees-the-hostages"
+          "abilyx-frees-the-hostages",
+          "livy-saguntum-given-back"
         ]
       }
     },
     {
       "id": "der-befehl",
-      "place": "In Hasdrubals Lager und bei Hibera",
+      "place": "Karthago und Spanien",
       "chain": [
         {
           "link": "start",
-          "what": "Hasdrubal soll nach Italien",
+          "what": "Hasdrubal soll mit seinem Heer nach Italien",
           "facts": [
-            "livy-hasdrubal-ordered-to-italy"
+            "livy-hasdrubal-ordered-to-italy",
+            "goldsworthy-hibera-not-cannae",
+            "livy-hibera-keeps-hasdrubal-out"
           ]
         },
         {
           "link": "but",
-          "what": "Seine Spanier wollen gar nicht gewinnen",
+          "what": "Er warnt, dass Spanien dann verloren ist",
+          "facts": [
+            "livy-hasdrubal-ordered-to-italy",
+            "livy-hibera-the-centre-gives-way"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Er marschiert trotzdem los",
+        "facts": [
+          "livy-hasdrubal-ordered-to-italy",
+          "livy-hibera-the-centre-gives-way"
+        ]
+      }
+    },
+    {
+      "id": "hibera",
+      "place": "Bei Hibera am Ebro",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die Scipionen stellen sich ihm in den Weg",
+          "facts": [
+            "livy-hibera-the-centre-gives-way",
+            "goldsworthy-hibera-not-cannae"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Seine Spanier wollen nicht siegen",
           "facts": [
             "livy-hibera-the-centre-gives-way"
           ]
         },
         {
           "link": "therefore",
-          "what": "Er kommt nicht",
+          "what": "Die Mitte läuft davon, und Hasdrubal verliert sein Heer",
           "facts": [
-            "livy-hibera-keeps-hasdrubal-out"
+            "livy-hibera-the-centre-gives-way",
+            "livy-hibera-keeps-hasdrubal-out",
+            "goldsworthy-hibera-not-cannae"
           ]
         }
       ],
-      "hook": {
-        "what": "In Rom freuen sie sich vor allem, dass er nicht kommt",
+      "disputed": {
         "facts": [
-          "livy-hibera-keeps-hasdrubal-out"
+          "goldsworthy-hibera-not-cannae"
+        ],
+        "how": "Der Vergleich mit Cannae steht da, und warum er nicht stimmt."
+      },
+      "hook": {
+        "what": "Hannibal bleibt allein",
+        "facts": [
+          "livy-hibera-keeps-hasdrubal-out",
+          "livy-hasdrubal-ordered-to-italy"
         ]
       }
     },
     {
-      "id": "die-freunde",
-      "place": "In Sagunt und in Afrika",
+      "id": "gute-jahre",
+      "place": "Sagunt und Afrika",
       "chain": [
         {
           "link": "start",
-          "what": "Rom gibt Sagunt seinen Bewohnern zurück",
+          "what": "Die Brüder geben Sagunt seinen Bewohnern zurück",
           "facts": [
-            "livy-saguntum-given-back"
+            "livy-saguntum-given-back",
+            "scholars-scipios-fell-in-211",
+            "goldsworthy-why-spain-mattered"
           ]
         },
         {
           "link": "but",
-          "what": "In Afrika findet Karthago einen jungen Freund",
+          "what": "In Afrika siegt der junge Masinissa für Karthago",
           "facts": [
-            "livy-gala-sides-with-carthage"
+            "livy-scipios-send-centurions-to-syphax",
+            "livy-gala-sides-with-carthage",
+            "livy-statorius-trains-numidian-foot"
           ]
         }
       ],
       "hook": {
-        "what": "Merk dir den Namen Masinissa",
+        "what": "Er kommt nach Spanien",
         "facts": [
-          "livy-masinissa-beats-syphax"
+          "livy-scipios-send-centurions-to-syphax",
+          "livy-gala-sides-with-carthage"
         ]
       }
     },
     {
       "id": "der-plan",
-      "place": "Im Lager der Brüder",
+      "place": "Südspanien",
       "chain": [
         {
           "link": "start",
-          "what": "Die Brüder teilen ihr Heer",
+          "what": "Zwanzigtausend Keltiberer machen den Brüdern Mut",
           "facts": [
-            "livy-scipios-divide-their-army"
+            "livy-scipios-divide-their-army",
+            "scholars-scipios-fell-in-211",
+            "goldsworthy-why-spain-mattered"
           ]
         },
         {
-          "link": "but",
-          "what": "Gegenüber steht einer, der Spanien besser kennt",
+          "link": "therefore",
+          "what": "Sie teilen ihr Heer, um alle drei Feinde auf einmal zu treffen",
           "facts": [
+            "livy-scipios-divide-their-army",
             "livy-hasdrubal-buys-the-celtiberians"
           ]
         }
       ],
       "hook": {
-        "what": "Alles hängt an den Keltiberern",
+        "what": "Alles hängt an den neuen Verbündeten",
         "facts": [
+          "livy-scipios-divide-their-army",
           "livy-hasdrubal-buys-the-celtiberians"
         ]
       }
     },
     {
       "id": "das-geld",
-      "place": "Am Fluss bei Amtorgis",
+      "place": "Am Fluss zwischen den Lagern",
       "chain": [
         {
           "link": "start",
-          "what": "Hasdrubal bietet den Keltiberern Geld fürs Nachhausegehen",
+          "what": "Hasdrubal sieht, wie wenige Römer es sind",
+          "facts": [
+            "livy-hasdrubal-buys-the-celtiberians",
+            "livy-scipios-divide-their-army"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er bezahlt die Keltiberer dafür, nach Hause zu gehen",
           "facts": [
             "livy-hasdrubal-buys-the-celtiberians"
           ]
         },
         {
           "link": "therefore",
-          "what": "Zwanzigtausend Mann packen ihre Feldzeichen ein",
+          "what": "Zwanzigtausend Mann ziehen ab",
           "facts": [
-            "livy-hasdrubal-buys-the-celtiberians"
+            "livy-hasdrubal-buys-the-celtiberians",
+            "livy-scipios-divide-their-army"
           ]
         }
       ],
       "hook": {
-        "what": "Ohne sie ist Gnaeus zu schwach",
+        "what": "Gnaeus kann nur noch zurückweichen",
         "facts": [
-          "livy-hasdrubal-buys-the-celtiberians"
+          "livy-hasdrubal-buys-the-celtiberians",
+          "livy-scipios-divide-their-army"
         ]
       }
     },
     {
-      "id": "publius",
-      "place": "In Publius' Lager und auf einem Feld in der Nacht",
+      "id": "der-nachtmarsch",
+      "place": "Im Süden Spaniens",
       "chain": [
         {
-          "link": "meanwhile",
-          "what": "Masinissas Reiter sperren Publius ein",
+          "link": "start",
+          "what": "Masinissas Reiter halten Publius fest",
           "facts": [
+            "livy-masinissa-hunts-publius",
+            "livy-publius-falls-in-a-night-march"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er zieht nachts Indibilis entgegen",
+          "facts": [
+            "livy-publius-falls-in-a-night-march",
+            "scipio-brothers-killed",
             "livy-masinissa-hunts-publius"
           ]
         },
         {
-          "link": "therefore",
-          "what": "Er schleicht um Mitternacht hinaus",
-          "facts": [
-            "livy-publius-falls-in-a-night-march"
-          ]
-        },
-        {
           "link": "but",
-          "what": "Von drei Seiten kommt der Feind",
+          "what": "Drei Feinde schließen ihn ein",
           "facts": [
-            "livy-publius-falls-in-a-night-march"
-          ]
-        }
-      ],
-      "disputed": {
-        "facts": [
-          "son-saves-father"
-        ],
-        "how": "Umstritten ist, wer den Konsul am Ticinus gerettet hat (Folge 5). Das Skript sagt hier nur: erzählt man."
-      },
-      "hook": {
-        "what": "Diesmal nicht",
-        "facts": [
-          "son-saves-father"
-        ]
-      }
-    },
-    {
-      "id": "die-stille",
-      "place": "In Gnaeus' Lager",
-      "chain": [
-        {
-          "link": "start",
-          "what": "Es ist still, und keiner sagt warum",
-          "facts": [
-            "livy-gnaeus-guesses-the-worst"
-          ]
-        },
-        {
-          "link": "but",
-          "what": "Drüben stehen auf einmal drei Heere",
-          "facts": [
-            "livy-gnaeus-guesses-the-worst"
+            "livy-publius-falls-in-a-night-march",
+            "scipio-brothers-killed"
           ]
         },
         {
           "link": "therefore",
-          "what": "Gnaeus rechnet nach und flieht",
+          "what": "Publius fällt",
           "facts": [
-            "livy-gnaeus-guesses-the-worst"
+            "livy-publius-falls-in-a-night-march",
+            "scipio-brothers-killed"
           ]
         }
       ],
       "hook": {
-        "what": "Es gibt nur eine Antwort",
+        "what": "Sein Bruder weiß noch nichts",
         "facts": [
-          "livy-gnaeus-guesses-the-worst"
+          "son-saves-father",
+          "livy-publius-falls-in-a-night-march"
         ]
       }
     },
     {
-      "id": "das-ende",
-      "place": "Wieder auf dem Hügel",
+      "id": "die-rechnung",
+      "place": "Im Lager des Gnaeus",
       "chain": [
         {
           "link": "start",
-          "what": "Die Feinde staunen über die Mauer",
+          "what": "Es ist still, und niemand weiß warum",
           "facts": [
-            "livy-wall-of-packsaddles"
-          ]
-        },
-        {
-          "link": "but",
-          "what": "Mit Stangen kommen sie hindurch",
-          "facts": [
-            "livy-wall-of-packsaddles"
+            "livy-gnaeus-guesses-the-worst"
           ]
         },
         {
           "link": "therefore",
-          "what": "Gnaeus stirbt neunundzwanzig Tage nach seinem Bruder",
+          "what": "Gnaeus rechnet nach, was mit seinem Bruder ist",
           "facts": [
+            "livy-gnaeus-guesses-the-worst"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er flieht bei Nacht, und die Reiter holen ihn ein",
+          "facts": [
+            "livy-gnaeus-guesses-the-worst",
+            "scipio-brothers-killed"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Da ist der Hügel vom Anfang",
+        "facts": [
+          "livy-wall-of-packsaddles",
+          "scipio-brothers-killed"
+        ]
+      }
+    },
+    {
+      "id": "der-wall-aus-saetteln",
+      "place": "Auf dem Hügel",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die Feinde bleiben vor dem Wall aus Sätteln stehen",
+          "facts": [
+            "livy-wall-of-packsaddles",
             "scipio-brothers-killed"
           ]
         },
         {
           "link": "but",
-          "what": "In Spanien trauern sie um ihn",
+          "what": "Er hält nicht lange",
           "facts": [
-            "livy-spain-mourns-the-scipios"
-          ]
-        }
-      ],
-      "hook": {
-        "what": "Wozu also das Ganze?",
-        "facts": [
-          "goldsworthy-why-spain-mattered"
-        ]
-      }
-    },
-    {
-      "id": "marcius",
-      "place": "Nördlich des Ebro",
-      "chain": [
-        {
-          "link": "start",
-          "what": "Die Reste wählen sich selbst einen Feldherrn",
-          "facts": [
-            "livy-soldiers-elect-marcius"
-          ]
-        },
-        {
-          "link": "therefore",
-          "what": "Aus Tränen wird Wut",
-          "facts": [
-            "livy-tears-turn-to-rage"
-          ]
-        },
-        {
-          "link": "but",
-          "what": "Die Sieger streiten sich",
-          "facts": [
-            "hoyos-victors-quarrel-in-spain"
+            "livy-wall-of-packsaddles",
+            "scipio-brothers-killed"
           ]
         }
       ],
       "disputed": {
         "facts": [
-          "scholars-doubt-marcius-victories"
+          "livy-two-stories-of-gnaeus-death"
         ],
-        "how": "Die großen Siege des Marcius nennt das Skript mit Hoyos' Namen wohl erfunden und erzählt sie nicht."
+        "how": "Beide Fassungen stehen nebeneinander."
       },
       "hook": {
-        "what": "Einer in Rom hat Vater und Onkel verloren",
+        "what": "Wie Gnaeus starb, erzählt man auf zwei Arten",
         "facts": [
+          "livy-two-stories-of-gnaeus-death",
+          "scipio-brothers-killed"
+        ]
+      }
+    },
+    {
+      "id": "was-uebrig-bleibt",
+      "place": "Nördlich des Ebro und in Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Spanien trauert um die Brüder",
+          "facts": [
+            "livy-spain-mourns-the-scipios",
+            "scipio-brothers-killed",
+            "goldsworthy-why-spain-mattered"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Reste des Heeres wählen Marcius",
+          "facts": [
+            "livy-soldiers-elect-marcius",
+            "scholars-doubt-marcius-victories"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Sieger zerstreiten sich",
+          "facts": [
+            "scholars-doubt-marcius-victories",
+            "hoyos-victors-quarrel-in-spain",
+            "livy-writers-disagree-on-marcius"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "livy-writers-disagree-on-marcius",
+          "scholars-doubt-marcius-victories"
+        ],
+        "how": "Die großen Siege des Marcius heißen \"wohl stark übertrieben\"."
+      },
+      "hook": {
+        "what": "Der junge Scipio hat Vater und Onkel verloren",
+        "facts": [
+          "livy-senate-dislikes-an-elected-general",
           "goldsworthy-scipios-name-in-spain"
         ]
       }
@@ -420,24 +512,27 @@
       "place": "Vor Capua",
       "chain": [
         {
-          "link": "meanwhile",
-          "what": "Hannibal kommt an den Ring um Capua nicht heran",
+          "link": "start",
+          "what": "Hannibal will Capua retten",
           "facts": [
+            "polybius-campfires-left-burning",
             "polybius-no-fodder-before-capua"
           ]
         },
         {
-          "link": "therefore",
-          "what": "Er lässt die Feuer brennen und verschwindet",
+          "link": "but",
+          "what": "Er kommt nicht an den Wällen der Römer vorbei",
           "facts": [
-            "polybius-campfires-left-burning"
+            "polybius-campfires-left-burning",
+            "polybius-no-fodder-before-capua"
           ]
         }
       ],
       "hook": {
-        "what": "Cliffhanger: Wohin ist Hannibal?",
+        "what": "An seinen Feuern sitzt niemand mehr",
         "facts": [
-          "polybius-campfires-left-burning"
+          "polybius-campfires-left-burning",
+          "polybius-rome-as-a-lever-for-capua"
         ]
       }
     }

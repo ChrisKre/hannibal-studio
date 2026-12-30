@@ -1,0 +1,981 @@
+{
+  "script": "capua-b",
+  "hash": "d99f7e5903e6ceaafa037b7d6713abfae69a5f71cbe5579ad6ecae5c339eee01",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "auftakt-pfahl",
+      "n": 1,
+      "text": "In der Stadt Cales sitzt ein römischer Feldherr auf seinem Richterstuhl und sieht zu, wie gefangene Senatoren an Pfähle gebunden werden.",
+      "verdict": "supported",
+      "reason": "Livy 26.15 [1], [8]"
+    },
+    {
+      "beat": "auftakt-pfahl",
+      "n": 2,
+      "text": "Da kommt ein Reiter aus Rom, so schnell er kann, und bringt ihm einen Brief und einen Beschluss des Senats.",
+      "verdict": "supported",
+      "reason": "Livy 26.15 [8]"
+    },
+    {
+      "beat": "auftakt-brief",
+      "n": 1,
+      "text": "Ein Murmeln geht durch die Menge, denn alle glauben zu wissen, was darin steht.",
+      "verdict": "supported",
+      "reason": "Livy 26.15 [9]"
+    },
+    {
+      "beat": "auftakt-brief",
+      "n": 2,
+      "text": "Rom will über diese Männer selbst entscheiden, und dann dürfen sie heute nicht sterben.",
+      "verdict": "supported",
+      "reason": "Livy 26.15 [9]"
+    },
+    {
+      "beat": "auftakt-brief",
+      "n": 3,
+      "text": "Der Feldherr nimmt den Brief entgegen, und auch er rechnet mit genau diesem Inhalt.",
+      "verdict": "supported",
+      "reason": "Livy 26.15 [9]"
+    },
+    {
+      "beat": "auftakt-brief",
+      "n": 4,
+      "text": "Dann legt er ihn ungeöffnet in seinen Schoß.",
+      "verdict": "supported",
+      "reason": "Livy 26.15 [9]"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge siebzehn: Capuas Strafe.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "stadt-reich",
+      "n": 1,
+      "text": "Die Gefangenen kommen aus Capua.",
+      "verdict": "supported",
+      "reason": "Livy 26.16 [1]-[2], [5]"
+    },
+    {
+      "beat": "stadt-reich",
+      "n": 2,
+      "text": "Es ist eine der vornehmsten und reichsten Städte Italiens, und ihr Ackerland gilt als das fruchtbarste von allen.",
+      "verdict": "supported",
+      "reason": "Livy 26.16 [7], [12]"
+    },
+    {
+      "beat": "stadt-reich",
+      "n": 3,
+      "text": "Rom hatte ihr ein Bündnis zu gleichen Bedingungen gegeben, dazu eigene Gesetze und einem großen Teil ihrer Leute sogar das römische Bürgerrecht.",
+      "verdict": "supported",
+      "reason": "Livy 23.5 [9]"
+    },
+    {
+      "beat": "stadt-traum",
+      "n": 1,
+      "text": "Trotzdem hat sie nach der Niederlage von Cannae die Seite gewechselt.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "stadt-traum",
+      "n": 2,
+      "text": "Vibius Virrius, einer ihrer Gesandten, hat den anderen damals ausgemalt, was dabei zu gewinnen wäre.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "stadt-traum",
+      "n": 3,
+      "text": "Wenn Hannibal gesiegt hat und mit seinem Heer nach Afrika zurückkehrt, dann werden die Leute von Capua über Italien herrschen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "stadt-versprechen",
+      "n": 1,
+      "text": "Hannibal hat das gern bestätigt.",
+      "verdict": "supported",
+      "reason": "Livy 23.10 [1]-[2]"
+    },
+    {
+      "beat": "stadt-versprechen",
+      "n": 2,
+      "text": "Bald, versprach er, werde Capua die Hauptstadt von ganz Italien sein, und auch die Römer würden sich hier ihr Recht holen.",
+      "verdict": "supported",
+      "reason": "Livy 23.10 [2]"
+    },
+    {
+      "beat": "stadt-versprechen",
+      "n": 3,
+      "text": "Und im Vertrag stand, dass kein karthagischer Feldherr einem Bürger von Capua etwas zu befehlen hat.",
+      "verdict": "supported",
+      "reason": "Livy 23.7 [1]"
+    },
+    {
+      "beat": "stadt-einsatz",
+      "n": 1,
+      "text": "Im Jahr 211 vor Christus sieht es anders aus.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "stadt-einsatz",
+      "n": 2,
+      "text": "Die Stadt, der Hannibal die Herrschaft über Italien versprochen hat, ist eingeschlossen und hungert.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "stadt-einsatz",
+      "n": 3,
+      "text": "Wenn sie fällt, verliert Hannibal mehr als nur diese eine Stadt.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "reiter-staerke",
+      "n": 1,
+      "text": "Dabei hatte Capua eine Zeit lang noch Hoffnung.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "reiter-staerke",
+      "n": 2,
+      "text": "Auch als die Römer sie schon eingeschlossen hatten, kam die Stadt immer wieder heraus und griff an, und zu Pferd war sie fast jedes Mal überlegen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "reiter-staerke",
+      "n": 3,
+      "text": "Nur zu Fuß verlor sie.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "reiter-staerke",
+      "n": 4,
+      "text": "Für die Römer war das trotzdem ärgerlich, weil sie sich ausgerechnet von einem eingeschlossenen und fast schon besiegten Feind schlagen lassen mussten.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "reiter-idee",
+      "n": 1,
+      "text": "Da hatte im römischen Lager jemand eine Idee, und wahrscheinlich war es der Zenturio Navius.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "reiter-idee",
+      "n": 2,
+      "text": "Aus allen Legionen suchten sie junge, schnelle Männer aus und gaben ihnen kleine Schilde und je sieben Speere.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "reiter-idee",
+      "n": 3,
+      "text": "Jeder von ihnen lernte, hinter einem Reiter aufzusitzen und auf ein Zeichen abzuspringen, bis sie es nach täglicher Übung ohne Angst konnten.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "reiter-angriff",
+      "n": 1,
+      "text": "Dann ritten sie auf die Ebene zwischen Lager und Mauer hinaus.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "reiter-angriff",
+      "n": 2,
+      "text": "Capuas Reiter stellten sich zum Kampf, und als sie nah genug waren, sprang aus der römischen Reiterei plötzlich eine Reihe Fußsoldaten herunter.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "reiter-angriff",
+      "n": 3,
+      "text": "Speer auf Speer traf Pferde und Männer, und noch größer als der Schaden war der Schreck.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "reiter-angriff",
+      "n": 4,
+      "text": "Die Römer trieben sie bis an die Tore zurück und waren von da an auch zu Pferd die Stärkeren.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "reiter-folge",
+      "n": 1,
+      "text": "Nun konnte der Stadt wohl nur noch Hannibal helfen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "reiter-folge",
+      "n": 2,
+      "text": "Er kam, griff den Ring vergeblich an und marschierte dann sogar vor die Mauern von Rom, aber auch das hat die Belagerer nicht von Capua weggebracht.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "reiter-folge",
+      "n": 3,
+      "text": "Danach ist er in den äußersten Süden gezogen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "amt-loesius",
+      "n": 1,
+      "text": "Jetzt will von den vornehmen Männern in Capua keiner mehr regieren.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "amt-loesius",
+      "n": 2,
+      "text": "So fällt das höchste Amt an Seppius Loesius, einen Mann von geringer Herkunft.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "amt-loesius",
+      "n": 3,
+      "text": "Als er ein Kind war, soll ein Seher seiner Mutter gesagt haben, dass ihr Sohn einmal genau dieses Amt bekommen werde.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "amt-loesius",
+      "n": 4,
+      "text": "Dann, soll sie geantwortet haben, muss es um Capua schlimm stehen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "amt-gnade",
+      "n": 1,
+      "text": "Die Römer haben jedem Verzeihung versprochen, der bis zu einem festen Tag zu ihnen herüberkommt.",
+      "verdict": "supported",
+      "reason": "Livy 26.12 [5]"
+    },
+    {
+      "beat": "amt-gnade",
+      "n": 2,
+      "text": "Niemand hat es gewagt, weil alle fürchten, dass ihre Schuld dafür zu groß ist.",
+      "verdict": "supported",
+      "reason": "Livy 26.12 [6]"
+    },
+    {
+      "beat": "amt-schuld",
+      "n": 1,
+      "text": "Sie haben Grund dazu.",
+      "verdict": "supported",
+      "reason": "Livy 23.7 [3]"
+    },
+    {
+      "beat": "amt-schuld",
+      "n": 2,
+      "text": "Als die Stadt damals zu Hannibal überging, hat das Volk die Römer ergreifen lassen, die in Capua dienten oder Geschäfte machten, und sie in die Bäder gesperrt.",
+      "verdict": "supported",
+      "reason": "Livy 23.7 [3]"
+    },
+    {
+      "beat": "amt-schuld",
+      "n": 3,
+      "text": "Dort sind sie in der Hitze erstickt.",
+      "verdict": "supported",
+      "reason": "Livy 23.7 [3]"
+    },
+    {
+      "beat": "brief-plan",
+      "n": 1,
+      "text": "Auch die karthagische Besatzung hat Angst um ihr Leben.",
+      "verdict": "supported",
+      "reason": "Livy 26.12 [10]-[11]"
+    },
+    {
+      "beat": "brief-plan",
+      "n": 2,
+      "text": "Ihre Befehlshaber Bostar und Hanno haben Hannibal deshalb einen zornigen Brief geschrieben.",
+      "verdict": "supported",
+      "reason": "Livy 26.12 [10]-[11]"
+    },
+    {
+      "beat": "brief-plan",
+      "n": 3,
+      "text": "Wo die Legionen stehen, da gehört auch sein Heer hin, und wenn er zurückkommt, sind sie und die Leute von Capua bereit, auszubrechen.",
+      "verdict": "supported",
+      "reason": "Livy 26.12 [13]-[14]"
+    },
+    {
+      "beat": "brief-plan",
+      "n": 4,
+      "text": "Aber der Brief muss erst durch den römischen Ring.",
+      "verdict": "supported",
+      "reason": "Livy 26.12 [15]-[16]"
+    },
+    {
+      "beat": "brief-numidier",
+      "n": 1,
+      "text": "Tragen sollen ihn Numidier, die sich als Überläufer ausgeben.",
+      "verdict": "supported",
+      "reason": "Livy 26.12 [15]"
+    },
+    {
+      "beat": "brief-numidier",
+      "n": 2,
+      "text": "Im römischen Lager wird sich niemand über sie wundern, weil in Capua seit so langer Zeit gehungert wird, dass jeder einen guten Grund zum Weglaufen hat.",
+      "verdict": "supported",
+      "reason": "Livy 26.12 [15]"
+    },
+    {
+      "beat": "brief-numidier",
+      "n": 3,
+      "text": "Von dort wollen sie bei der ersten Gelegenheit zu Hannibal.",
+      "verdict": "supported",
+      "reason": "Livy 26.12 [15]-[16]"
+    },
+    {
+      "beat": "brief-frau",
+      "n": 1,
+      "text": "Dann kommt eine Frau aus Capua ins Lager.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "brief-frau",
+      "n": 2,
+      "text": "Sie hat mit einem dieser Numidier geschlafen, sie kennt den Plan, und sie verrät ihn dem römischen Feldherrn.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "brief-frau",
+      "n": 3,
+      "text": "Der Mann behauptet zuerst, sie gar nicht zu kennen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "brief-frau",
+      "n": 4,
+      "text": "Als er sieht, dass man die Folter für ihn vorbereitet, gesteht er und gibt den Brief heraus.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "brief-haende",
+      "n": 1,
+      "text": "Er war nicht der Einzige.",
+      "verdict": "supported",
+      "reason": "Livy 26.12 [19]"
+    },
+    {
+      "beat": "brief-haende",
+      "n": 2,
+      "text": "Im römischen Lager finden sie mehr als siebzig falsche Überläufer.",
+      "verdict": "supported",
+      "reason": "Livy 26.12 [19]"
+    },
+    {
+      "beat": "brief-haende",
+      "n": 3,
+      "text": "Sie schlagen sie mit Ruten, hacken ihnen die Hände ab und schicken sie zurück nach Capua.",
+      "verdict": "supported",
+      "reason": "Livy 26.12 [19]"
+    },
+    {
+      "beat": "rat-volk",
+      "n": 1,
+      "text": "Dieser Anblick bricht der Stadt den Mut.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rat-volk",
+      "n": 2,
+      "text": "Das Volk läuft vor dem Rathaus zusammen und zwingt Loesius, den Rat einzuberufen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rat-volk",
+      "n": 3,
+      "text": "Den mächtigen Männern, die seit Langem nicht mehr zu den Sitzungen kommen, drohen sie, sie mit Gewalt aus ihren Häusern zu holen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rat-volk",
+      "n": 4,
+      "text": "Aus Angst kommen sie, und der Rat füllt sich.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rat-boten",
+      "n": 1,
+      "text": "Die meisten wollen Gesandte zu den Römern schicken und die Stadt übergeben.",
+      "verdict": "supported",
+      "reason": "Livy 26.13 [2], 26.14 [2]"
+    },
+    {
+      "beat": "rat-boten",
+      "n": 2,
+      "text": "Sie hoffen auf Milde, weil Rom besiegten Feinden schon in vielen Kriegen verziehen hat.",
+      "verdict": "supported",
+      "reason": "Livy 26.14 [2]"
+    },
+    {
+      "beat": "rat-virrius",
+      "n": 1,
+      "text": "Virrius glaubt nicht daran.",
+      "verdict": "supported",
+      "reason": "Livy 26.13 [3], [16]"
+    },
+    {
+      "beat": "rat-virrius",
+      "n": 2,
+      "text": "Er ist es, der die Stadt damals zum Abfall überredet hat, und jetzt zählt er auf, was sie seitdem getan hat.",
+      "verdict": "supported",
+      "reason": "Livy 26.13 [2], [5]-[6], 23.6 [1]-[3]"
+    },
+    {
+      "beat": "rat-virrius",
+      "n": 3,
+      "text": "Sie hat die Römer in ihrer Mitte qualvoll umgebracht.",
+      "verdict": "supported",
+      "reason": "Livy 26.13 [5]"
+    },
+    {
+      "beat": "rat-virrius",
+      "n": 4,
+      "text": "Sie hat das Lager der Belagerer angegriffen, und zuletzt hat sie Hannibal gegen Rom geschickt.",
+      "verdict": "supported",
+      "reason": "Livy 26.13 [6]"
+    },
+    {
+      "beat": "rat-hass",
+      "n": 1,
+      "text": "Dann spricht er von den Römern.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rat-hass",
+      "n": 2,
+      "text": "Hannibal hat ihr Lager zum Teil erobert, das Land ihrer Verbündeten verbrannt und vor ihrer eigenen Stadt gestanden, und nichts davon hat sie von Capua weggezogen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rat-hass",
+      "n": 3,
+      "text": "Selbst wilde Tiere laufen zurück, wenn jemand an ihre Jungen geht.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rat-hass",
+      "n": 4,
+      "text": "Die Römer sind geblieben, so sehr wollen sie Capuas Blut.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rat-einladung",
+      "n": 1,
+      "text": "Er will nicht im Triumphzug durch Rom geführt und danach an einem Pfahl enthauptet werden.",
+      "verdict": "supported",
+      "reason": "Livy 26.13 [15]"
+    },
+    {
+      "beat": "rat-einladung",
+      "n": 2,
+      "text": "In seinem Haus, sagt er, ist ein Essen vorbereitet, und nach dem Essen wird ein Becher herumgehen.",
+      "verdict": "supported",
+      "reason": "Livy 26.13 [17]-[18]"
+    },
+    {
+      "beat": "rat-einladung",
+      "n": 3,
+      "text": "Viele geben ihm recht, aber nur ungefähr siebenundzwanzig Senatoren gehen mit ihm.",
+      "verdict": "supported",
+      "reason": "Livy 26.14 [1], [3]"
+    },
+    {
+      "beat": "rat-becher",
+      "n": 1,
+      "text": "Sie trinken viel Wein, um nicht an das zu denken, was kommt, und dann nehmen sie das Gift.",
+      "verdict": "supported",
+      "reason": "Livy 26.14 [3]"
+    },
+    {
+      "beat": "rat-becher",
+      "n": 2,
+      "text": "Sie reichen einander die Hand, umarmen sich ein letztes Mal und weinen um sich und um ihre Stadt.",
+      "verdict": "supported",
+      "reason": "Livy 26.14 [4]"
+    },
+    {
+      "beat": "rat-becher",
+      "n": 3,
+      "text": "Weil sie so viel gegessen und getrunken haben, wirkt das Gift nur langsam, und viele quälen sich noch die ganze Nacht und einen Teil des nächsten Tages.",
+      "verdict": "supported",
+      "reason": "Livy 26.14 [5]"
+    },
+    {
+      "beat": "rat-becher",
+      "n": 4,
+      "text": "Aber keiner von ihnen lebt noch, als sich die Tore öffnen.",
+      "verdict": "supported",
+      "reason": "Livy 26.14 [5]"
+    },
+    {
+      "beat": "tor-jupiter",
+      "n": 1,
+      "text": "Am Tag nach der Übergabe geht das Jupitertor auf, und eine Legion marschiert ein.",
+      "verdict": "supported",
+      "reason": "Livy 26.14 [2], [6]"
+    },
+    {
+      "beat": "tor-jupiter",
+      "n": 2,
+      "text": "Sie sammelt alle Waffen ein, stellt Wachen an jedes Tor, damit niemand entkommt, und nimmt die karthagische Besatzung gefangen.",
+      "verdict": "supported",
+      "reason": "Livy 26.14 [7]"
+    },
+    {
+      "beat": "tor-jupiter",
+      "n": 3,
+      "text": "Die Senatoren müssen ins römische Lager gehen und werden dort in Ketten gelegt.",
+      "verdict": "supported",
+      "reason": "Livy 26.14 [7]-[8]"
+    },
+    {
+      "beat": "tor-listen",
+      "n": 1,
+      "text": "Man lässt sie angeben, wie viel Gold und Silber sie besitzen.",
+      "verdict": "supported",
+      "reason": "Livy 26.14 [8]"
+    },
+    {
+      "beat": "tor-listen",
+      "n": 2,
+      "text": "Dreiundfünfzig von ihnen gelten als die Männer, die am meisten zum Abfall von Rom geraten haben, und sie bringt man fort.",
+      "verdict": "supported",
+      "reason": "Livy 26.14 [9]"
+    },
+    {
+      "beat": "tor-listen",
+      "n": 3,
+      "text": "Fünfundzwanzig kommen nach Cales, achtundzwanzig nach Teanum.",
+      "verdict": "supported",
+      "reason": "Livy 26.14 [9]"
+    },
+    {
+      "beat": "streit-appius",
+      "n": 1,
+      "text": "Was mit ihnen geschehen soll, darüber streiten die beiden Feldherren.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "streit-appius",
+      "n": 2,
+      "text": "Appius Claudius ist eher bereit zu verzeihen, und er will die Entscheidung dem Senat in Rom überlassen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "streit-appius",
+      "n": 3,
+      "text": "Außerdem soll man die Gefangenen erst fragen, ob ihnen etwa römische Verbündete geholfen haben.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "streit-fulvius",
+      "n": 1,
+      "text": "Gerade das will Quintus Fulvius auf keinen Fall.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "streit-fulvius",
+      "n": 2,
+      "text": "Diese Männer haben keine Skrupel, meint er, und wegen ihrer Aussagen würden sich Roms treue Verbündete von zweifelhaften Vorwürfen bedroht fühlen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "streit-fulvius",
+      "n": 3,
+      "text": "Eine solche Untersuchung, sagt er, werde er verhindern.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "streit-fulvius",
+      "n": 4,
+      "text": "Als sie auseinandergehen, glaubt Appius trotzdem, dass sein Kollege auf Post aus Rom warten wird.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "streit-nacht",
+      "n": 1,
+      "text": "Fulvius wartet nicht, denn genau dieser Brief könnte ihn aufhalten.",
+      "verdict": "supported",
+      "reason": "Livy 26.15 [6]"
+    },
+    {
+      "beat": "streit-nacht",
+      "n": 2,
+      "text": "Seine Offiziere sollen zweitausend ausgesuchte Reiter bereitmachen, und noch in der Nacht reitet er mit ihnen los.",
+      "verdict": "supported",
+      "reason": "Livy 26.15 [6]-[7]"
+    },
+    {
+      "beat": "teanum-morgen",
+      "n": 1,
+      "text": "Im ersten Licht zieht er in Teanum ein und reitet geradewegs auf den Marktplatz.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "teanum-morgen",
+      "n": 2,
+      "text": "Er lässt die Gefangenen aus Capua vorführen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "teanum-morgen",
+      "n": 3,
+      "text": "Alle werden mit Ruten geschlagen und mit dem Beil hingerichtet.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "teanum-morgen",
+      "n": 4,
+      "text": "Danach jagt er weiter nach Cales, wo die übrigen fünfundzwanzig sind.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "cales-brief",
+      "n": 1,
+      "text": "Dort werden sie schon an die Pfähle gebunden, als der Reiter aus Rom kommt.",
+      "verdict": "supported",
+      "reason": "Livy 26.15 [8]"
+    },
+    {
+      "beat": "cales-brief",
+      "n": 2,
+      "text": "Fulvius nimmt den Brief, legt ihn ungeöffnet in seinen Schoß und befiehlt, das Urteil zu vollstrecken.",
+      "verdict": "supported",
+      "reason": "Livy 26.15 [9]"
+    },
+    {
+      "beat": "cales-brief",
+      "n": 3,
+      "text": "Erst als alle tot sind, lässt er ihn vorlesen.",
+      "verdict": "supported",
+      "reason": "Livy 26.15 [9]-[10]"
+    },
+    {
+      "beat": "cales-brief",
+      "n": 4,
+      "text": "Nun ist es zu spät, um noch etwas zu verhindern, und genau deshalb hatte er es so eilig.",
+      "verdict": "supported",
+      "reason": "Livy 26.15 [10]"
+    },
+    {
+      "beat": "cales-andere",
+      "n": 1,
+      "text": "Manche erzählen es anders.",
+      "verdict": "supported",
+      "reason": "Livy 26.16 [4]"
+    },
+    {
+      "beat": "cales-andere",
+      "n": 2,
+      "text": "Danach hat er den Beschluss doch vorher gelesen, und darin stand, er solle die Sache dem Senat überlassen, wenn er es für richtig halte.",
+      "verdict": "supported",
+      "reason": "Livy 26.16 [4]"
+    },
+    {
+      "beat": "cales-andere",
+      "n": 3,
+      "text": "Fulvius hat das so verstanden, dass er selbst entscheiden darf.",
+      "verdict": "supported",
+      "reason": "Livy 26.16 [4]"
+    },
+    {
+      "beat": "cales-taurea",
+      "n": 1,
+      "text": "Als er schon aufstehen will, drängt sich ein Mann durch die Menge und ruft seinen Namen.",
+      "verdict": "supported",
+      "reason": "Livy 26.15 [11], rival version flagged in the next beat"
+    },
+    {
+      "beat": "cales-taurea",
+      "n": 2,
+      "text": "Es ist Vibellius Taurea aus Capua.",
+      "verdict": "supported",
+      "reason": "Livy 26.15 [11]"
+    },
+    {
+      "beat": "cales-taurea",
+      "n": 3,
+      "text": "Fulvius solle auch ihn töten lassen, verlangt er, dann könne er sich rühmen, einen tapfereren Mann umgebracht zu haben, als er selbst einer ist.",
+      "verdict": "supported",
+      "reason": "Livy 26.15 [12]"
+    },
+    {
+      "beat": "cales-taurea",
+      "n": 4,
+      "text": "Fulvius erklärt ihn für verwirrt.",
+      "verdict": "supported",
+      "reason": "Livy 26.15 [13]"
+    },
+    {
+      "beat": "cales-taurea",
+      "n": 5,
+      "text": "Außerdem verbiete es ihm jetzt der Beschluss des Senats.",
+      "verdict": "supported",
+      "reason": "Livy 26.15 [13]"
+    },
+    {
+      "beat": "cales-schwert",
+      "n": 1,
+      "text": "Da sagt Taurea, dass er seine Frau und seine Kinder mit eigener Hand getötet hat, damit ihnen nichts Schlimmeres geschieht.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "cales-schwert",
+      "n": 2,
+      "text": "Er zieht ein Schwert unter seinem Gewand hervor und stößt es sich in die Brust.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "cales-schwert",
+      "n": 3,
+      "text": "So steht es in der einen Erzählung.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "cales-schwert",
+      "n": 4,
+      "text": "In einer anderen ist er nie freiwillig gekommen, sondern stand mit den anderen am Pfahl.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "urteil-abreissen",
+      "n": 1,
+      "text": "Übrig bleibt die Frage, was aus der Stadt werden soll.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "urteil-abreissen",
+      "n": 2,
+      "text": "Einige wollen sie zerstören, weil sie mächtig ist, nah bei Rom liegt und dessen Feind war.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "urteil-abreissen",
+      "n": 3,
+      "text": "Doch am Ende entscheidet der Nutzen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "urteil-abreissen",
+      "n": 4,
+      "text": "Das beste Ackerland Italiens braucht Menschen, die es bestellen, und diese Menschen müssen irgendwo wohnen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "urteil-huelle",
+      "n": 1,
+      "text": "Also bleiben die Häuser stehen, und nur die Stadt wird abgeschafft.",
+      "verdict": "supported",
+      "reason": "Livy 26.16 [9], [12]"
+    },
+    {
+      "beat": "urteil-huelle",
+      "n": 2,
+      "text": "Capua soll keinen Rat mehr haben, keine Volksversammlung und keine Beamten, damit sich die Menschen dort nie wieder zu etwas verabreden können.",
+      "verdict": "supported",
+      "reason": "Livy 26.16 [9]-[10]"
+    },
+    {
+      "beat": "urteil-huelle",
+      "n": 3,
+      "text": "Das ganze Land und alle öffentlichen Gebäude gehören jetzt dem römischen Volk.",
+      "verdict": "supported",
+      "reason": "Livy 26.16 [8]"
+    },
+    {
+      "beat": "urteil-huelle",
+      "n": 4,
+      "text": "Recht spricht ein Mann, den Rom jedes Jahr schickt.",
+      "verdict": "supported",
+      "reason": "Livy 26.16 [10]"
+    },
+    {
+      "beat": "urteil-menschen",
+      "n": 1,
+      "text": "Ungefähr siebzig führende Männer aus Capua und seinen Nachbarstädten sind tot, ungefähr dreihundert Adlige sitzen im Gefängnis, und von den übrigen Bürgern werden viele verkauft.",
+      "verdict": "supported",
+      "reason": "Livy 26.16 [5]-[6]"
+    },
+    {
+      "beat": "urteil-menschen",
+      "n": 2,
+      "text": "Auch von denen, die frei bleiben, dürfen viele nicht bleiben, wo sie sind.",
+      "verdict": "supported",
+      "reason": "Livy 26.34 [7]-[9]"
+    },
+    {
+      "beat": "urteil-menschen",
+      "n": 3,
+      "text": "Wer während der Belagerung in der Stadt war, muss fort und jenseits des Tibers leben.",
+      "verdict": "supported",
+      "reason": "Livy 26.34 [7]"
+    },
+    {
+      "beat": "urteil-frauen",
+      "n": 1,
+      "text": "Als man fragt, wer in ganz Capua zu Rom gehalten hat, findet man zwei Frauen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "urteil-frauen",
+      "n": 2,
+      "text": "Vestia Oppia hat jeden Tag für den Sieg der Römer geopfert.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "urteil-frauen",
+      "n": 3,
+      "text": "Und Pacula Cluvia, die früher ihren Körper verkauft hatte, hat den Gefangenen heimlich zu essen gegeben.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "urteil-frauen",
+      "n": 4,
+      "text": "Beide bekommen ihren Besitz und ihre Freiheit zurück.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "folge-hannibal",
+      "n": 1,
+      "text": "Hannibal bedrückt vor allem, was der Fall von Capua in Italien auslöst.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "folge-hannibal",
+      "n": 2,
+      "text": "Rom hat Capua hartnäckiger belagert, als er es verteidigt hat, und viele Völker Italiens wenden sich deshalb von ihm ab.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "folge-hannibal",
+      "n": 3,
+      "text": "Er kann nicht in jede Stadt eine Besatzung legen, ohne sein Heer in lauter kleine Teile zu zerreißen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "folge-hannibal",
+      "n": 4,
+      "text": "Zieht er die Männer aber ab, dann schwankt die Treue seiner Verbündeten zwischen Hoffnung und Furcht.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "folge-raub",
+      "n": 1,
+      "text": "Also plündert er, was er nicht halten kann, damit es wenigstens den Römern nichts mehr nützt.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "folge-raub",
+      "n": 2,
+      "text": "Das kostet ihn die Zuneigung derer, denen er es antut, und dazu die von anderen, denen er damit ein Beispiel gibt.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "folge-spanien",
+      "n": 1,
+      "text": "In Rom können sie sich nun um das kümmern, was ihnen genauso wichtig ist wie Italien.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "folge-spanien",
+      "n": 2,
+      "text": "In Spanien sind innerhalb von dreißig Tagen zwei Feldherren gefallen, die Brüder Publius und Gnaeus Scipio.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "folge-spanien",
+      "n": 3,
+      "text": "Das Volk soll einen Nachfolger wählen, und man wartet darauf, dass sich Bewerber melden.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "folge-niemand",
+      "n": 1,
+      "text": "Es meldet sich keiner.",
+      "verdict": "supported",
+      "reason": "Livy 26.18 [5]"
+    },
+    {
+      "beat": "folge-niemand",
+      "n": 2,
+      "text": "Am Tag der Wahl steht die Menge auf dem Marsfeld und schaut die berühmtesten Männer der Stadt an, und die schauen einander an.",
+      "verdict": "supported",
+      "reason": "Livy 26.18 [6]"
+    },
+    {
+      "beat": "folge-niemand",
+      "n": 3,
+      "text": "So schlecht steht es also um Rom, murmeln die Leute, dass niemand mehr den Mut hat, nach Spanien zu gehen.",
+      "verdict": "supported",
+      "reason": "Livy 26.18 [6]"
+    }
+  ]
+}

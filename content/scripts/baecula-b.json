@@ -1,0 +1,271 @@
+{
+  "title": "Kein König: zweite Fassung, nach den zehn Regeln",
+  "language": "de",
+  "beats": [
+    {
+      "id": "auftakt-ruf",
+      "text": "In einem eroberten Lager in Spanien drängt sich eine große Menge um einen jungen Römer. Viele dieser Männer waren am Tag zuvor noch seine Feinde, und jetzt rufen sie ihm alle dasselbe Wort zu. Sie nennen ihn König.",
+      "see": "A captured camp on a hill; a great crowd of Spanish warriors presses round one young Roman and lifts its hands",
+      "facts": [
+        "livy-king-is-unbearable-in-rome",
+        "scipio-called-king"
+      ]
+    },
+    {
+      "id": "auftakt-stille",
+      "text": "Scipio lässt seinen Herold für Ruhe sorgen, denn in Rom ist dieses Wort unerträglich. Und während er hier gefeiert wird, ist der Feldherr, den er geschlagen hat, mit seinem Geld und seinen Elefanten entkommen.",
+      "see": "A herald raises his hand; the crowd falls silent; far behind them, very small, elephants march north",
+      "facts": [
+        "livy-king-is-unbearable-in-rome",
+        "baecula-hasdrubal-escapes"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge einundzwanzig: Kein König.",
+      "see": "The title over the crowd and the camp",
+      "facts": [
+        "scipio-called-king"
+      ]
+    },
+    {
+      "id": "lage-tyrannen",
+      "text": "Im Frühjahr 208 vor Christus sieht Hasdrubal, Hannibals Bruder, wie ihm Spanien davonläuft. Seit die Karthager die beiden Scipionen besiegt haben, glauben sie, dass ihnen das Land ohnehin gehört, und behandeln seine Völker wie Tyrannen. So haben sie sich aus Verbündeten Feinde gemacht.",
+      "see": "Campaign map, still: Spain, spring; dark colour over the south, and at its edges one light after another turns away",
+      "facts": [
+        "polybius-power-lost-by-tyranny",
+        "hasdrubal-21-elephants",
+        "goldsworthy-baecula-near-bailen",
+        "livy-spanish-leaders-leave-hasdrubal"
+      ]
+    },
+    {
+      "id": "lage-edeco",
+      "text": "Scipio macht es umgekehrt. Den Winter über gewinnt er in Tarraco die Spanier für sich, indem er ihnen ihre Geiseln zurückgibt. Edeco, der Fürst der Edetaner, dessen Frau und Kinder unter ihnen sind, kommt als Erster, damit es aussieht wie ein freier Entschluss, und er bekommt seine Familie und Roms Freundschaft. Danach schließen sich auch alle anderen Völker nördlich des Ebro den Römern an.",
+      "see": "A prince with his kinsmen before the young general; a woman and children run towards him",
+      "facts": [
+        "polybius-edeco-comes-to-scipio",
+        "livy-spanish-leaders-leave-hasdrubal"
+      ]
+    },
+    {
+      "id": "lage-indibilis",
+      "text": "Dann verliert Hasdrubal die beiden mächtigsten Fürsten des Landes. Indibilis und Mandonius galten als Karthagos treueste Freunde, aber Hasdrubal hatte so getan, als misstraute er ihnen, und viel Geld von ihnen verlangt, dazu ihre Frauen und Töchter als Geiseln. Eine davon war die Frau, die in Neukarthago vor Scipio auf die Knie gefallen ist. In der Nacht ziehen die beiden mit allen ihren Leuten aus seinem Lager auf die Hügel, und die meisten anderen Spanier folgen ihrem Beispiel.",
+      "see": "Night in Hasdrubal's camp: two princes lead their warriors out between the tents and up to the hills above",
+      "facts": [
+        "polybius-edeco-comes-to-scipio",
+        "livy-spanish-leaders-leave-hasdrubal",
+        "polybius-wife-of-mandonius"
+      ]
+    },
+    {
+      "id": "plan-hasdrubal",
+      "text": "Hasdrubal rechnet sich aus, wohin das führt. Sein Feind wird immer stärker und er selbst immer schwächer, und wenn er nichts wagt, geht es so weiter. Deshalb will er so bald wie möglich kämpfen. Wenn er siegt, kann er in Ruhe überlegen, was als Nächstes kommt. Wenn er verliert, will er mit den Überlebenden nach Gallien ziehen, dort Männer anwerben und nach Italien gehen, um das Schicksal seines Bruders zu teilen.",
+      "see": "Hasdrubal alone over a map; one arrow to Scipio, a second, thin, over the Pyrenees to Italy",
+      "facts": [
+        "livy-spanish-leaders-leave-hasdrubal",
+        "polybius-hasdrubal-plans-for-defeat",
+        "hasdrubal-21-elephants"
+      ]
+    },
+    {
+      "id": "plan-italien",
+      "text": "So stellt es Polybius dar. Wahrscheinlich aber stand der Marsch nach Italien für ihn längst fest. Geplant war er schon vor Jahren, und damals sollte er einen siegreichen Hannibal noch stärker machen. Jetzt geht es darum, ihm in einer letzten Anstrengung zu helfen.",
+      "see": "The thin arrow grows thick before any battle has been fought; at its end, in the toe of Italy, Hannibal's banner",
+      "facts": [
+        "goldsworthy-italy-planned-before-baecula",
+        "hoyos-hasdrubals-march-a-last-effort",
+        "polybius-hasdrubal-plans-for-defeat"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "plan-scipio",
+      "text": "Auch Scipio will die Schlacht, und zwar schnell. Er kämpft lieber gegen einen einzigen Feldherrn als gegen alle drei zugleich. Weil vor der ganzen Küste Spaniens keine karthagische Flotte mehr zu sehen ist, lässt er seine Schiffe an Land ziehen und steckt die Mannschaften in sein Heer. Waffen hat er genug, seit ihm Neukarthago mit seinen Handwerkern gehört, und seine Soldaten hat er dort hart üben lassen.",
+      "see": "Ships are drawn up on a beach; their crews are handed shields and helmets",
+      "facts": [
+        "livy-spanish-leaders-leave-hasdrubal",
+        "goldsworthy-baecula-near-bailen"
+      ]
+    },
+    {
+      "id": "marsch-indibilis",
+      "text": "Auf dem Marsch zu Hasdrubal kommen ihm Indibilis und Mandonius entgegen. Indibilis prahlt nicht damit, dass er die Seite gewechselt hat, er entschuldigt es eher. Er wisse, dass ein Überläufer den alten Freunden verhasst und den neuen verdächtig ist. Aber nur mit dem Körper sei er zuletzt bei den Karthagern gewesen, mit dem Herzen schon lange nicht mehr.",
+      "see": "On the road south two princes come to meet the Roman column; one speaks with lowered head",
+      "facts": [
+        "livy-spanish-leaders-leave-hasdrubal"
+      ]
+    },
+    {
+      "id": "marsch-familien",
+      "text": "Dann fällt er vor Scipio nieder und nennt ihn König. Scipio geht darüber hinweg. Er lässt ihre Frauen und Kinder holen, und die Männer weinen vor Freude. Am nächsten Tag schließen sie einen Vertrag, und bald lagern die Krieger der beiden Fürsten neben den Römern.",
+      "see": "Women and children come out of a tent; warriors who weep; a bent knee before the young general",
+      "facts": [
+        "livy-spanish-leaders-leave-hasdrubal",
+        "baecula-hasdrubal-escapes",
+        "scipio-called-king"
+      ]
+    },
+    {
+      "id": "berg-lage",
+      "text": "Hasdrubal liegt bei Baecula, in der Nähe der Silberminen. Als die Römer kommen, führt er das Heer auf einen Hügel. Hinter ihm schützt ihn ein Fluss, und vorne fällt der Hang steil ab. Darunter liegt noch eine zweite Ebene, deren Rand genauso schwer zu ersteigen ist. Eine solche Stellung greift kein Feldherr gern an.",
+      "see": "The hill of Baecula turns slowly: a river behind it, steep edges in front, one step below another, the camp on top",
+      "facts": [
+        "baecula-hasdrubal-escapes",
+        "livy-stones-on-the-slope-of-baecula",
+        "goldsworthy-baecula-near-bailen",
+        "goldsworthy-did-hasdrubal-want-this-battle"
+      ]
+    },
+    {
+      "id": "berg-warten",
+      "text": "Zwei Tage lang wartet Scipio unten im Tal. Doch je länger er zögert, desto eher können Mago und der andere Hasdrubal eintreffen, der Sohn Gisgos, und dann ist er von Feinden umringt. Vielleicht setzt der Hasdrubal auf dem Hügel genau darauf. Also entschließt sich Scipio zum Angriff.",
+      "see": "Scipio below, small, looks up; at the edge of the map two more dark banners begin to move",
+      "facts": [
+        "baecula-hasdrubal-escapes",
+        "goldsworthy-did-hasdrubal-want-this-battle"
+      ]
+    },
+    {
+      "id": "berg-rede",
+      "text": "Dass der Feind sich auf Hügel flüchtet, sagt er seinen Männern, zeigt nur, dass er den Felsen mehr vertraut als seinem Mut und seinen Waffen. Die Mauern von Neukarthago waren höher, und dort sind sie auch hinaufgekommen.",
+      "see": "The general rides along the ranks and points up at the rocks",
+      "facts": [
+        "livy-stones-on-the-slope-of-baecula"
+      ]
+    },
+    {
+      "id": "sturm-hang",
+      "text": "Zuerst schickt er nur die Leichtbewaffneten und ausgesuchte Fußsoldaten den Hang hinauf, geradewegs auf die Vorposten zu. Von oben fliegt ihnen alles entgegen, was sich werfen lässt. Die Römer heben die Steine auf, die hier überall herumliegen, und werfen zurück, und sogar die Trossknechte klettern zwischen den Soldaten mit. Sie werden fast begraben unter Speeren und Steinen, aber sie kommen hinauf. Und sobald sie festen Boden unter den Füßen haben, halten die leichten Truppen des Feindes ihnen nicht mehr stand.",
+      "see": "Light troops climb between boulders under a hail of missiles; camp servants with stones in their hands among them",
+      "facts": [
+        "livy-stones-on-the-slope-of-baecula",
+        "polybius-baecula-from-both-sides"
+      ]
+    },
+    {
+      "id": "sturm-oben",
+      "text": "Hasdrubal hat bis dahin ruhig zugesehen, weil er sicher war, dass sich niemand ernsthaft an diesen Hügel wagt. Erst als seine Männer in Bedrängnis geraten, führt er das Heer aus dem Lager, um es oben an der Kante aufzustellen.",
+      "see": "Hasdrubal on the crest watches; then his army streams out of the gate towards the edge",
+      "facts": [
+        "polybius-baecula-from-both-sides"
+      ]
+    },
+    {
+      "id": "sturm-seiten",
+      "text": "Scipio hat den größten Teil seines Heeres zurückgehalten und in zwei Hälften geteilt. Mit der einen steigt er selbst um den Hügel herum und greift von der einen Seite an, und Laelius kommt mit der anderen Hälfte von der gegenüberliegenden Seite. Als sie oben ankommen, sind bei Polybius die Flügel des Feindes noch gar nicht besetzt, weil Hasdrubal sein Heer zu spät herausgeführt hat.",
+      "see": "From above: the fight in the middle; and two long red columns that climb unseen round both ends of the hill",
+      "facts": [
+        "polybius-baecula-from-both-sides",
+        "livy-stones-on-the-slope-of-baecula"
+      ]
+    },
+    {
+      "id": "sturm-ende",
+      "text": "Sie versuchen noch, sich nach beiden Seiten umzudrehen, während von überall Geschrei kommt. Dann weichen sie zurück, und jetzt gelangen auch die Römer in der Mitte ganz hinauf. Ungefähr achttausend Feinde sollen gefallen sein, und zwölftausend geraten in Gefangenschaft.",
+      "see": "The dark line tries to turn both ways at once and breaks in the middle; the red blocks meet on the crest",
+      "facts": [
+        "livy-stones-on-the-slope-of-baecula",
+        "polybius-baecula-from-both-sides",
+        "livy-king-is-unbearable-in-rome"
+      ]
+    },
+    {
+      "id": "sturm-entkommen",
+      "text": "Hasdrubal ist nicht unter ihnen. Sein Geld und seine Elefanten hat er in Sicherheit gebracht, bei Livius sogar schon vor der Schlacht. Er sammelt von den Fliehenden, wen er kann, und zieht zum Tajo und weiter auf die Pyrenäen zu. Vielleicht wollte er hier nie bis zum Ende kämpfen. Und vielleicht haben die Freunde der Scipionen den Sieg später auch größer gemacht, als er war.",
+      "see": "Behind the hill, already far off: wagons with money, elephants, a column that grows as stragglers join it",
+      "facts": [
+        "baecula-hasdrubal-escapes",
+        "livy-king-is-unbearable-in-rome",
+        "goldsworthy-did-hasdrubal-want-this-battle",
+        "goldsworthy-baecula-perhaps-exaggerated"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "koenig-ruf",
+      "text": "Die gefangenen Spanier dürfen ohne Lösegeld nach Hause gehen. Zusammen mit denen, die sich schon früher ergeben haben, rufen sie Scipio das Wort zu, das er von Edeco und Indibilis schon einmal gehört und übergangen hat.",
+      "see": "Morning after the battle: prisoners are untied and sent home; the same word runs through the crowd",
+      "facts": [
+        "livy-king-is-unbearable-in-rome",
+        "scipio-called-king"
+      ]
+    },
+    {
+      "id": "koenig-antwort",
+      "text": "Diesmal muss er antworten. Der größte Titel, sagt er, ist für ihn Imperator, denn so haben ihn seine Soldaten genannt. Der Name König gelte anderswo viel, in Rom aber sei er nicht zu ertragen. Bei Livius bittet er sie, es still für sich zu denken, wenn sie in ihm den Geist eines Königs sehen, und das Wort nicht auszusprechen.",
+      "see": "The young general speaks in the silence; behind him his own soldiers listen as closely as the Spaniards",
+      "facts": [
+        "livy-king-is-unbearable-in-rome",
+        "scipio-called-king"
+      ]
+    },
+    {
+      "id": "koenig-macht",
+      "text": "Mit der römischen Ordnung verträgt sich ein König nicht, und deshalb liegt ihm so viel daran, dass dieser Titel verschwindet. Folgen sollen sie ihm trotzdem. Indibilis ist nun vertraglich verpflichtet, den römischen Feldherren zu folgen, und in dieser Gegend unterwerfen sich alle Spanier, die bis dahin zu Karthago gehalten haben.",
+      "see": "Spanish princes ride home with captured horses; on the map their lands take a thin red edge",
+      "facts": [
+        "goldsworthy-did-hasdrubal-want-this-battle",
+        "scipio-called-king",
+        "baecula-hasdrubal-escapes"
+      ]
+    },
+    {
+      "id": "junge-massiva",
+      "text": "Die Afrikaner unter den Gefangenen sollen verkauft werden. Dabei fällt ein schöner Junge auf, der aus einer königlichen Familie stammt. Er heißt Massiva und ist der Neffe Masinissas, der mit seinen numidischen Reitern für Karthago kämpft. Der Onkel hatte ihm die Schlacht verboten, weil er noch zu jung war. Da nahm er heimlich Waffen und ein Pferd, und als das Pferd stürzte, wurde er gefangen.",
+      "see": "A line of African prisoners before a clerk; among them a boy who stands very straight",
+      "facts": [
+        "livy-massiva-sent-home"
+      ]
+    },
+    {
+      "id": "junge-heimkehr",
+      "text": "Scipio fragt ihn, ob er zu Masinissa zurückwill, und der Junge weint vor Freude. Er bekommt einen goldenen Ring, einen spanischen Mantel und ein Pferd mit Zaumzeug, und Reiter begleiten ihn auf den Weg. Masinissa ist noch immer Roms Feind, aber für diesen Jungen wird er Scipio eines Tages danken.",
+      "see": "The boy on a new horse, a gold ring on his finger, riders beside him; on a far hill a Numidian prince",
+      "facts": [
+        "livy-massiva-sent-home",
+        "livy-masinissa-meets-scipio"
+      ]
+    },
+    {
+      "id": "rat-verfolgen",
+      "text": "Dann geht es um Hasdrubal. Einige raten, ihm sofort nachzusetzen. Scipio hält das für zu gefährlich, weil sich Mago und der andere Hasdrubal mit ihm vereinigen könnten, und schickt nur eine Truppe zu den Pässen der Pyrenäen, die nach ihm Ausschau halten soll. Er selbst nutzt den Rest des Sommers, um weitere Völker Spaniens auf seine Seite zu ziehen.",
+      "see": "A Roman council in the captured camp; one hand points north, Scipio's points to two dark banners in the west",
+      "facts": [
+        "livy-massiva-sent-home",
+        "polybius-scipio-lets-hasdrubal-go",
+        "hoyos-three-armies-could-have-stopped-scipio"
+      ]
+    },
+    {
+      "id": "rat-drei",
+      "text": "Wenige Tage nach der Schlacht treffen die beiden anderen Feldherren tatsächlich bei Hasdrubal ein. Um ihm zu helfen, ist es zu spät. Hätten die drei von Anfang an zusammengearbeitet, dann hätten sie gegen Scipio wohl viel mehr erreicht.",
+      "see": "Three commanders round one fire, for the first time in the same tent",
+      "facts": [
+        "livy-three-generals-confer",
+        "hoyos-three-armies-could-have-stopped-scipio",
+        "livy-massiva-sent-home"
+      ]
+    },
+    {
+      "id": "rat-plan",
+      "text": "Nun beraten sie, was noch zu retten ist. Scipio hat die Menschen durch seine Großzügigkeit so für sich eingenommen, dass Hasdrubal und Mago glauben, ihre spanischen Soldaten würden immer weiter überlaufen, solange sie in seiner Nähe sind. Mago soll deshalb auf den Balearen neue Söldner anwerben, und der Sohn Gisgos soll sich weit in den Westen zurückziehen und keine Schlacht annehmen. Hasdrubal aber soll mit seinen Spaniern nach Italien, wo sich dieser Krieg entscheidet. Auch der Rat von Karthago hat das so beschlossen.",
+      "see": "On the map three arrows part: one to the Balearic islands, one to the far west, one over the Pyrenees",
+      "facts": [
+        "livy-three-generals-confer",
+        "livy-massiva-sent-home"
+      ]
+    },
+    {
+      "id": "ende-hasdrubal",
+      "text": "Scipio hat einen großen Teil Spaniens gewonnen, und er hat einen Feind ziehen lassen. Er verlässt sich darauf, dass die Legionen in Italien mit Hasdrubal fertigwerden. Irrt er sich, dann stehen dort bald zwei Brüder, und Rom muss gegen beide zugleich kämpfen.",
+      "see": "The red watchers at the Pyrenees look one way; the dark column crosses at the other end; behind the mountains, Gaul",
+      "facts": [
+        "hoyos-three-armies-could-have-stopped-scipio",
+        "goldsworthy-baecula-perhaps-exaggerated",
+        "polybius-scipio-lets-hasdrubal-go",
+        "hasdrubal-21-elephants"
+      ]
+    }
+  ]
+}

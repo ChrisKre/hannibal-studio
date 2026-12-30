@@ -24,9 +24,9 @@ Made on 27 December 2026 from commit `f301841`, on the whole Rhône half of epis
 ## Make it again
 
 ```
-npm run voice -- beats rhone-uebergang-c      # 2 minutes, downloads the voice once
-npm run sound -- mix rhone-uebergang-c        # 1.5 minutes
-node docs/features/voice-and-sound/evidence/draw.ts renders/mix/rhone-uebergang-c/report.json
+npm run voice -- beats rhone-uebergang-d --speed 0.62      # 2 minutes, downloads the voice once
+npm run sound -- mix rhone-uebergang-d        # 1.5 minutes
+node docs/features/voice-and-sound/evidence/draw.ts renders/mix/rhone-uebergang-d/report.json
 ```
 
 Make it again when the voice, `src/sound/`, `src/voice/`, or the script, scenes or music of the Rhône half change. The numbers above are copied by hand from the mix of the script before, `rhone-uebergang-b` (deleted 30 Dec 2026). Nothing warns yet when this page is out of date.

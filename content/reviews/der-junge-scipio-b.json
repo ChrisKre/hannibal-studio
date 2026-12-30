@@ -1,0 +1,792 @@
+{
+  "script": "der-junge-scipio-b",
+  "hash": "a7e82decd9781a0850b400d33f66f8d35afc10c3fc3cd69a3be52d20cafb8a48",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "auftakt-stille",
+      "n": 1,
+      "text": "Auf dem Marsfeld vor Rom hat das Volk soeben einen Feldherrn gewählt, und zwar einstimmig, bis auf den letzten Mann.",
+      "verdict": "supported",
+      "reason": "Livy 26.18 [6], [9]"
+    },
+    {
+      "beat": "auftakt-stille",
+      "n": 2,
+      "text": "Nach einer solchen Wahl müsste gejubelt werden.",
+      "verdict": "supported",
+      "reason": "narrator's expectation, no historical claim"
+    },
+    {
+      "beat": "auftakt-stille",
+      "n": 3,
+      "text": "Stattdessen wird es plötzlich still, weil den Leuten erst jetzt klar wird, was sie getan haben.",
+      "verdict": "supported",
+      "reason": "Livy 26.18 [10]"
+    },
+    {
+      "beat": "auftakt-graeber",
+      "n": 1,
+      "text": "Der Mann, dem sie den Krieg in Spanien anvertraut haben, ist ungefähr vierundzwanzig Jahre alt.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "auftakt-graeber",
+      "n": 2,
+      "text": "Und dort, wohin sie ihn schicken, liegen die Gräber seines Vaters und seines Onkels.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge achtzehn: Der junge Scipio.",
+      "verdict": "supported",
+      "reason": "title only"
+    },
+    {
+      "beat": "spanien-wert",
+      "n": 1,
+      "text": "Jahrelang war Spanien das einzige Land, aus dem in Rom gute Nachrichten kamen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p253"
+    },
+    {
+      "beat": "spanien-wert",
+      "n": 2,
+      "text": "Dort führten zwei Brüder den Krieg, Publius und Gnaeus Scipio, und sie taten es mit wenig Geld und wenigen Männern.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p253"
+    },
+    {
+      "beat": "spanien-wert",
+      "n": 3,
+      "text": "Trotzdem banden sie einen großen Teil von Karthagos Kräften, und sie verhinderten, dass ein zweites Heer aus Spanien nach Italien zog.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p253"
+    },
+    {
+      "beat": "spanien-verlust",
+      "n": 1,
+      "text": "Wohl im Jahr 211 vor Christus haben Karthagos Heere beide vernichtet.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "spanien-verlust",
+      "n": 2,
+      "text": "Publius fiel zuerst, von einer Lanze durchbohrt, und neunundzwanzig Tage später war auch Gnaeus tot.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "spanien-verlust",
+      "n": 3,
+      "text": "Viele Verbündete verließen die Römer daraufhin.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "spanien-verlust",
+      "n": 4,
+      "text": "Was die Brüder in Jahren gewonnen hatten, war in weniger als einem Monat fast ganz verloren.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "spanien-marcius",
+      "n": 1,
+      "text": "Die Überlebenden sammelten sich nördlich des Ebro.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "spanien-marcius",
+      "n": 2,
+      "text": "Weil sie keinen Feldherrn mehr hatten, wählten die Soldaten sich selbst einen, einen jungen Mann namens Marcius, der den Krieg bei Gnaeus gelernt hatte.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "spanien-marcius",
+      "n": 3,
+      "text": "Mit ihm haben sie dieses kleine Stück Land gehalten.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "spanien-marcius",
+      "n": 4,
+      "text": "Von dort aus könnte Rom noch einmal anfangen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "nero-pass",
+      "n": 1,
+      "text": "Zuerst schickt der Senat Gaius Claudius Nero, einen der Belagerer von Capua, mit zwölftausend Mann zu Fuß und elfhundert Reitern.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "nero-pass",
+      "n": 2,
+      "text": "Nero übernimmt das Heer am Ebro, zieht dem Feind sofort entgegen, und schon bald sitzt sein Gegner in einem Tal in der Falle.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "nero-pass",
+      "n": 3,
+      "text": "Es ist Hasdrubal, der Bruder Hannibals.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "nero-pass",
+      "n": 4,
+      "text": "Nero hat den Ausgang des Passes besetzt, und Hasdrubal kommt nicht mehr heraus.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "nero-angebot",
+      "n": 1,
+      "text": "Hasdrubal lässt ihm ein Angebot machen, das zu gut klingt.",
+      "verdict": "supported",
+      "reason": "Livy 26.17 [5], [15]"
+    },
+    {
+      "beat": "nero-angebot",
+      "n": 2,
+      "text": "Wenn Nero ihn ziehen lässt, will er mit seinem ganzen Heer Spanien verlassen.",
+      "verdict": "supported",
+      "reason": "Livy 26.17 [5]"
+    },
+    {
+      "beat": "nero-angebot",
+      "n": 3,
+      "text": "Nero ist begeistert und stimmt zu, am nächsten Tag über die Einzelheiten zu sprechen, über die Übergabe der Burgen und den Abzug der Besatzungen.",
+      "verdict": "supported",
+      "reason": "Livy 26.17 [6]-[7]"
+    },
+    {
+      "beat": "nero-naechte",
+      "n": 1,
+      "text": "Noch in derselben Nacht verlassen die ersten Soldaten das Tal auf schmalen Pfaden, und zwar nur wenige, damit es niemand hört.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "nero-naechte",
+      "n": 2,
+      "text": "Am Tag redet und schreibt Hasdrubal mit Absicht über lauter Nebensachen, damit man am nächsten Tag weitermachen muss.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "nero-naechte",
+      "n": 3,
+      "text": "So gewinnt er einen Tag nach dem anderen und eine Nacht nach der anderen, bis fast sein ganzes Fußvolk draußen ist.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "nero-nebel",
+      "n": 1,
+      "text": "Dann liegt eines Morgens dichter Nebel über dem Tal.",
+      "verdict": "supported",
+      "reason": "Livy 26.17 [12]"
+    },
+    {
+      "beat": "nero-nebel",
+      "n": 2,
+      "text": "Hasdrubal lässt sich entschuldigen, weil ihm sein Glaube an diesem Tag ernste Geschäfte verbiete, und Nero hat noch immer keinen Verdacht.",
+      "verdict": "supported",
+      "reason": "Livy 26.17 [12]-[13]"
+    },
+    {
+      "beat": "nero-nebel",
+      "n": 3,
+      "text": "Im Nebel ziehen die Reiter und die Elefanten ab.",
+      "verdict": "supported",
+      "reason": "Livy 26.17 [13]"
+    },
+    {
+      "beat": "nero-nebel",
+      "n": 4,
+      "text": "Als die Sonne am Vormittag durchkommt, blicken die Römer auf ein leeres Lager.",
+      "verdict": "supported",
+      "reason": "Livy 26.17 [14]"
+    },
+    {
+      "beat": "nero-folge",
+      "n": 1,
+      "text": "Nero jagt ihm nach, aber Hasdrubal lässt sich auf keine Schlacht mehr ein.",
+      "verdict": "supported",
+      "reason": "Livy 26.17 [15]-[16]"
+    },
+    {
+      "beat": "nero-folge",
+      "n": 2,
+      "text": "In Spanien geht es unterdessen weder vor noch zurück, und kein einziges Volk, das von Rom abgefallen ist, kehrt zurück.",
+      "verdict": "supported",
+      "reason": "Livy 26.18 [1]"
+    },
+    {
+      "beat": "nero-folge",
+      "n": 3,
+      "text": "Der Senat will nun mehr Truppen schicken und einen neuen Feldherrn.",
+      "verdict": "supported",
+      "reason": "Livy 26.18 [2]"
+    },
+    {
+      "beat": "nero-folge",
+      "n": 4,
+      "text": "Zwei sind dort innerhalb von dreißig Tagen gefallen, und der nächste soll mit besonderer Sorgfalt ausgesucht werden.",
+      "verdict": "supported",
+      "reason": "Livy 26.18 [3]"
+    },
+    {
+      "beat": "wahl-niemand",
+      "n": 1,
+      "text": "Weil man sich auf keinen Namen einigen kann, soll das Volk entscheiden.",
+      "verdict": "supported",
+      "reason": "Livy 26.18 [4]"
+    },
+    {
+      "beat": "wahl-niemand",
+      "n": 2,
+      "text": "Man wartet auf Bewerber, aber niemand meldet sich.",
+      "verdict": "supported",
+      "reason": "Livy 26.18 [5]"
+    },
+    {
+      "beat": "wahl-niemand",
+      "n": 3,
+      "text": "Am Tag der Wahl blickt die Menge auf ihre berühmtesten Männer, die einander nur ansehen, und das Murren wird lauter.",
+      "verdict": "supported",
+      "reason": "Livy 26.18 [6], louder is dramatisation"
+    },
+    {
+      "beat": "wahl-niemand",
+      "n": 4,
+      "text": "Die Lage sei wohl so verzweifelt, dass keiner mehr nach Spanien gehen wolle.",
+      "verdict": "supported",
+      "reason": "Livy 26.18 [6]"
+    },
+    {
+      "beat": "wahl-huegel",
+      "n": 1,
+      "text": "Da tritt ein junger Mann vor und stellt sich auf eine Anhöhe, wo ihn alle sehen können.",
+      "verdict": "supported",
+      "reason": "Livy 26.18 [7]"
+    },
+    {
+      "beat": "wahl-huegel",
+      "n": 2,
+      "text": "Es ist Publius Cornelius Scipio, der Sohn des gefallenen Publius.",
+      "verdict": "supported",
+      "reason": "Livy 26.18 [7], [9]"
+    },
+    {
+      "beat": "wahl-huegel",
+      "n": 3,
+      "text": "Alle Blicke richten sich auf ihn, die Menge ruft ihm Glück und Erfolg zu, und dann stimmt ein Mann nach dem anderen für ihn.",
+      "verdict": "supported",
+      "reason": "Livy 26.18 [8]-[9]"
+    },
+    {
+      "beat": "wahl-huegel",
+      "n": 4,
+      "text": "Erst nach der Wahl kommt die Stille.",
+      "verdict": "supported",
+      "reason": "Livy 26.18 [10]"
+    },
+    {
+      "beat": "wahl-gruende",
+      "n": 1,
+      "text": "Sie fragen sich, ob ihre Zuneigung stärker war als ihr Verstand.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "wahl-gruende",
+      "n": 2,
+      "text": "Am meisten stört sie sein Alter.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "wahl-gruende",
+      "n": 3,
+      "text": "Und manche fürchten, dass auf seiner Familie ein Unglück liegt.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "wahl-gruende",
+      "n": 4,
+      "text": "Ein solches Kommando hatte vor ihm nur bekommen, wer schon ein hohes Amt hinter sich hatte.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "jugend-ticinus",
+      "n": 1,
+      "text": "Einen Krieg hat er allerdings schon gesehen, und zwar von Anfang an.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "jugend-ticinus",
+      "n": 2,
+      "text": "Er war wohl achtzehn, als Hannibal nach Italien kam und in einem Reiterkampf seinen Vater einkreiste.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "jugend-ticinus",
+      "n": 3,
+      "text": "Der Vater war schwer verwundet, und die Leibwache des Sohnes traute sich nicht heran.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "jugend-ticinus",
+      "n": 4,
+      "text": "Da soll der Junge ganz allein mitten unter die Feinde geritten sein, bis seine Männer ihm folgen mussten.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "jugend-ticinus",
+      "n": 5,
+      "text": "Der Geschichtsschreiber Coelius gibt den Ruhm dagegen einem Sklaven aus Ligurien.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "jugend-schwert",
+      "n": 1,
+      "text": "Auch die Schlacht von Cannae überlebte er.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "jugend-schwert",
+      "n": 2,
+      "text": "Kurz danach hörte er, dass einige junge Adlige Rom verloren gaben und mit dem Schiff zu irgendeinem König fliehen wollten.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "jugend-schwert",
+      "n": 3,
+      "text": "Die anderen wollten darüber beraten.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "jugend-schwert",
+      "n": 4,
+      "text": "Scipio sagte, jetzt müsse man handeln, ging mit ein paar Männern in das Haus der Verschwörer und hielt ihnen das gezogene Schwert über die Köpfe.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "jugend-schwert",
+      "n": 5,
+      "text": "Jeder musste schwören, Rom niemals zu verlassen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "jugend-amt",
+      "n": 1,
+      "text": "Auch auf ein Amt hat er nicht gewartet, bis er an der Reihe war.",
+      "verdict": "supported",
+      "reason": "Livy 25.2 [6]"
+    },
+    {
+      "beat": "jugend-amt",
+      "n": 2,
+      "text": "Als er sich um die Stelle eines Ädils bewarb, wollten ihn die Volkstribunen nicht zulassen, weil er zu jung war.",
+      "verdict": "supported",
+      "reason": "Livy 25.2 [6]"
+    },
+    {
+      "beat": "jugend-amt",
+      "n": 3,
+      "text": "Wenn alle Bürger mich wählen wollen, antwortete er, dann bin ich alt genug.",
+      "verdict": "supported",
+      "reason": "Livy 25.2 [7]"
+    },
+    {
+      "beat": "jugend-amt",
+      "n": 4,
+      "text": "So erzählt es Livius.",
+      "verdict": "supported",
+      "reason": "Livy 25.2 [6]-[7]"
+    },
+    {
+      "beat": "jugend-amt",
+      "n": 5,
+      "text": "Bei Polybius hat er seiner Mutter vorher von einem Traum berichtet, in dem er gewählt nach Hause kam.",
+      "verdict": "supported",
+      "reason": "Polybius 10.4"
+    },
+    {
+      "beat": "goetter-kapitol",
+      "n": 1,
+      "text": "Überhaupt erzählt man sich viel über diesen Mann.",
+      "verdict": "supported",
+      "reason": "Livy 26.19 [6]-[9]"
+    },
+    {
+      "beat": "goetter-kapitol",
+      "n": 2,
+      "text": "Seit er erwachsen ist, beginnt er kein Geschäft, ohne vorher auf das Kapitol zu gehen und lange im Tempel zu sitzen, meistens allein.",
+      "verdict": "supported",
+      "reason": "Livy 26.19 [5]"
+    },
+    {
+      "beat": "goetter-kapitol",
+      "n": 3,
+      "text": "Manche glauben deshalb, dass er von einem Gott abstammt.",
+      "verdict": "supported",
+      "reason": "Livy 26.19 [6]"
+    },
+    {
+      "beat": "goetter-kapitol",
+      "n": 4,
+      "text": "Es heißt sogar, im Schlafzimmer seiner Mutter habe man oft eine riesige Schlange gesehen.",
+      "verdict": "supported",
+      "reason": "Livy 26.19 [7]"
+    },
+    {
+      "beat": "goetter-rechnung",
+      "n": 1,
+      "text": "Scipio bestätigt solche Geschichten nicht, aber er bestreitet sie auch nicht.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "goetter-rechnung",
+      "n": 2,
+      "text": "Wahrscheinlich weiß er genau, was sie ihm nützen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "goetter-rechnung",
+      "n": 3,
+      "text": "Soldaten gehen mutiger in die Gefahr, wenn sie glauben, dass ein Gott hinter dem Plan steht, und so lässt er sie in diesem Glauben.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "goetter-rechnung",
+      "n": 4,
+      "text": "Für Polybius beruhen seine Pläne auf Berechnung.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "goetter-rede",
+      "n": 1,
+      "text": "Jetzt sieht er, wie sich die Stimmung auf dem Marsfeld dreht.",
+      "verdict": "supported",
+      "reason": "Livy 26.19 [1], 26.18 [6], [10]"
+    },
+    {
+      "beat": "goetter-rede",
+      "n": 2,
+      "text": "Er ruft die Menge noch einmal zusammen und spricht über sein Alter, über das Kommando und über den Krieg, der vor ihm liegt.",
+      "verdict": "supported",
+      "reason": "Livy 26.19 [1]"
+    },
+    {
+      "beat": "goetter-rede",
+      "n": 3,
+      "text": "Er redet so stolz und so sicher, dass die Begeisterung zurückkehrt.",
+      "verdict": "supported",
+      "reason": "Livy 26.19 [1]-[2]"
+    },
+    {
+      "beat": "goetter-rede",
+      "n": 4,
+      "text": "Am Ende hoffen sie mehr, als ein Mensch eigentlich versprechen kann.",
+      "verdict": "supported",
+      "reason": "Livy 26.19 [2]"
+    },
+    {
+      "beat": "goetter-name",
+      "n": 1,
+      "text": "Vielleicht hatte der Senat sich ohnehin längst für ihn entschieden, und die Wahl sollte das nur noch bestätigen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "goetter-name",
+      "n": 2,
+      "text": "Einen guten Grund für gerade diesen Mann gab es jedenfalls.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "goetter-name",
+      "n": 3,
+      "text": "Die Völker Spaniens folgen eher einzelnen Anführern als fremden Staaten.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "goetter-name",
+      "n": 4,
+      "text": "Manche waren seinem Vater und seinem Onkel gefolgt, und der Name Scipio könnte sie zurückholen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "landung-heer",
+      "n": 1,
+      "text": "Mit zehntausend Mann zu Fuß und tausend Reitern segelt Scipio die Küste entlang nach Spanien.",
+      "verdict": "supported",
+      "reason": "Livy 26.19 [10]-[11]"
+    },
+    {
+      "beat": "landung-heer",
+      "n": 2,
+      "text": "In Emporiae geht er an Land, und von dort marschiert er weiter nach Tarraco, wohin ihm schon Gesandte aus der ganzen Provinz entgegenkommen.",
+      "verdict": "supported",
+      "reason": "Livy 26.19 [11]-[12]"
+    },
+    {
+      "beat": "landung-heer",
+      "n": 3,
+      "text": "Zusammen mit den Männern, die Spanien gehalten haben, hat er nun achtundzwanzigtausend Fußsoldaten und dreitausend Reiter.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p271, Livy 26.19 [10]"
+    },
+    {
+      "beat": "landung-marcius",
+      "n": 1,
+      "text": "Er besucht die Soldaten in ihren Winterlagern und lobt sie, weil sie nach zwei solchen Niederlagen nicht aufgegeben haben.",
+      "verdict": "supported",
+      "reason": "Livy 26.20 [1]"
+    },
+    {
+      "beat": "landung-marcius",
+      "n": 2,
+      "text": "Marcius, den sie selbst gewählt haben, behält er bei sich und ehrt ihn.",
+      "verdict": "supported",
+      "reason": "Livy 26.20 [3], 25.37 [5]-[6]"
+    },
+    {
+      "beat": "landung-marcius",
+      "n": 3,
+      "text": "Offenbar hat Scipio keine Angst davor, dass ein anderer ihm Ruhm wegnimmt.",
+      "verdict": "supported",
+      "reason": "Livy 26.20 [3]"
+    },
+    {
+      "beat": "landung-uebermacht",
+      "n": 1,
+      "text": "Doch sein Heer ist kaum so stark wie jedes einzelne der drei Heere, die Karthago in Spanien stehen hat.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "landung-uebermacht",
+      "n": 2,
+      "text": "Eines führt Hasdrubal, Hannibals Bruder, eines der andere Bruder, Mago, und das dritte ein anderer Hasdrubal, der Sohn Gisgos.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "landung-uebermacht",
+      "n": 3,
+      "text": "Gegen alle drei zugleich zu kämpfen, wäre zu gefährlich.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "plan-ursache",
+      "n": 1,
+      "text": "Aber er hat Fragen gestellt, schon in Rom und jetzt erst recht.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "plan-ursache",
+      "n": 2,
+      "text": "Er wollte wissen, warum sein Vater geschlagen wurde, und er hat zwei Gründe gefunden.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "plan-ursache",
+      "n": 3,
+      "text": "Die keltiberischen Verbündeten haben die Römer verraten, und die Brüder hatten ihr Heer geteilt.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "plan-ursache",
+      "n": 4,
+      "text": "An der Kraft des Feindes lag es also nicht, und deshalb teilt er die allgemeine Angst vor den Karthagern nicht.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "plan-streit",
+      "n": 1,
+      "text": "Und jetzt macht der Feind denselben Fehler.",
+      "verdict": "supported",
+      "reason": "Polybius 10.7"
+    },
+    {
+      "beat": "plan-streit",
+      "n": 2,
+      "text": "Seit ihrem Sieg streiten sich die drei Feldherren, und jeder ist in eine andere Ecke des Landes gezogen.",
+      "verdict": "supported",
+      "reason": "Hoyos c11.4, Polybius 10.7"
+    },
+    {
+      "beat": "plan-streit",
+      "n": 3,
+      "text": "Dabei behandeln sie die Völker, die ihnen gehorchen, schlecht.",
+      "verdict": "supported",
+      "reason": "Polybius 10.7"
+    },
+    {
+      "beat": "plan-wahl",
+      "n": 1,
+      "text": "Es liegt nahe, einen von ihnen anzugreifen, bevor die anderen ihm helfen können.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "plan-wahl",
+      "n": 2,
+      "text": "Doch Scipio sieht darin eine Falle.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "plan-wahl",
+      "n": 3,
+      "text": "Wenn der Angegriffene zurückweicht und die anderen herankommen, ist er eingekreist, und dann trifft ihn dasselbe Unglück wie seinen Vater und seinen Onkel.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "plan-wahl",
+      "n": 4,
+      "text": "Also greift er keinen von ihnen an.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "plan-stadt",
+      "n": 1,
+      "text": "Er hat nämlich gehört, dass alle drei Heere mindestens zehn Tagesmärsche von einem Ort entfernt sind, der ihnen wichtiger sein müsste als jeder andere.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "plan-stadt",
+      "n": 2,
+      "text": "Neukarthago ist ihre Stadt am Meer, mit einem Hafen für eine ganze Flotte.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "plan-stadt",
+      "n": 3,
+      "text": "Dort liegt der größte Teil ihres Geldes und ihrer Waffen, und dort halten sie die Geiseln aus ganz Spanien fest, damit deren Familien gehorchen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "plan-tausend",
+      "n": 1,
+      "text": "Bewacht wird das alles von nur ungefähr tausend Soldaten.",
+      "verdict": "supported",
+      "reason": "Polybius 10.8, Hoyos c12.2"
+    },
+    {
+      "beat": "plan-tausend",
+      "n": 2,
+      "text": "Weil fast das ganze Land Karthago gehört, kommt niemand auf den Gedanken, dass jemand diese Stadt angreifen könnte.",
+      "verdict": "supported",
+      "reason": "Polybius 10.8"
+    },
+    {
+      "beat": "plan-tausend",
+      "n": 3,
+      "text": "Nicht einmal den Ebro lassen die drei Feldherren beobachten, obwohl sie wissen müssten, dass ein neuer Römer mit frischen Truppen angekommen ist.",
+      "verdict": "supported",
+      "reason": "Hoyos c12.2"
+    },
+    {
+      "beat": "plan-tausend",
+      "n": 4,
+      "text": "Vielleicht halten sie ihn für zu jung, um gefährlich zu sein.",
+      "verdict": "supported",
+      "reason": "Hoyos c12.2, hedged"
+    },
+    {
+      "beat": "plan-fischer",
+      "n": 1,
+      "text": "Die Stadt liegt zwischen dem Meer und einer Lagune, und nur ein schmaler Streifen verbindet sie mit dem Festland.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "plan-fischer",
+      "n": 2,
+      "text": "Im Winter befragt Scipio Leute, die sie kennen, und darunter sind Fischer.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "plan-fischer",
+      "n": 3,
+      "text": "Von ihnen erfährt er, dass die Lagune flach ist.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "plan-fischer",
+      "n": 4,
+      "text": "An den meisten Stellen kann man hindurchwaten, und gegen Abend zieht sich das Wasser gewöhnlich noch weiter zurück.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "plan-laelius",
+      "n": 1,
+      "text": "Davon erfährt niemand etwas außer Gaius Laelius, der die Flotte führt und seit seiner Jugend bei Scipio ist.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "plan-laelius",
+      "n": 2,
+      "text": "Sonst sagt er keinem, wohin es geht.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "plan-laelius",
+      "n": 3,
+      "text": "Drei feindliche Heere stehen mindestens zehn Tagesmärsche von der Stadt entfernt, und er muss schneller sein als sie.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    }
+  ]
+}

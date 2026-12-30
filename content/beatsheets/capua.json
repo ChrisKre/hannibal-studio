@@ -1,29 +1,24 @@
 {
   "episode": "capua",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-30",
   "language": "de",
-  "covers": "Die ganze Folge 17 in elf Szenen. Entstanden zusammen mit dem ersten Skriptentwurf (capua-a), weil der Owner am 29. Dezember gebeten hat, die Folgen der Reihe nach zu schreiben und sie danach gemeinsam zu verfeinern.",
+  "covers": "Die ganze Folge 17 in elf Szenen. Entstanden zusammen mit dem Skript capua-b, gebaut nach den zehn Regeln des Erzählers.",
   "archetype": "aftermath",
-  "why": "Die Entscheidung ist schon gefallen, bevor die Folge beginnt: Hannibal kommt nicht. Jetzt geht es darum, was aus denen wird, die auf ihn gesetzt haben.",
+  "why": "Die Entscheidung ist gefallen, bevor die Folge beginnt: Hannibal kommt nicht. Jetzt geht es darum, was aus denen wird, die auf ihn gesetzt haben.",
   "stakes": "Was mit den Menschen von Capua geschieht, und was die anderen Städte in Italien daraus lernen.",
   "viewer_knows": [
     {
-      "what": "Hannibal ist schon am anderen Ende von Italien, als die Stadt noch auf ihn wartet.",
+      "what": "In dem Brief steht wohl, dass Rom selbst entscheiden will",
       "facts": [
-        "polybius-regium-almost-taken"
-      ]
-    },
-    {
-      "what": "Am Tisch des Virrius sitzen Männer, die am nächsten Tag nicht mehr leben wollen. Gesagt wird es erst, als die Szene wiederkommt.",
-      "facts": [
-        "livy-last-banquet-of-capua"
+        "livy-fulvius-keeps-the-letter-closed"
       ],
-      "until": "der-abschied"
+      "until": "die-pfaehle"
     },
     {
-      "what": "NICHT sagen: wer sich für Spanien meldet.",
+      "what": "NICHT sagen: wer sich für Spanien meldet",
       "facts": [
+        "scipio-chosen-for-spain",
         "livy-nobody-dares-take-spain"
       ]
     }
@@ -33,112 +28,153 @@
   ],
   "blocks": [
     {
-      "id": "der-tisch",
-      "place": "In einem Haus in Capua",
+      "id": "der-brief-aus-rom",
+      "place": "Auf dem Marktplatz von Cales",
       "chain": [
         {
           "link": "start",
-          "what": "Männer essen und trinken, während die Stadt hungert",
+          "what": "Gefangene werden an Pfähle gebunden",
           "facts": [
-            "livy-last-banquet-of-capua"
+            "livy-fulvius-keeps-the-letter-closed"
           ]
         },
         {
           "link": "but",
-          "what": "Morgen kommen die Römer",
+          "what": "Da kommt ein Reiter mit einem Brief aus Rom",
           "facts": [
-            "capua-surrenders"
+            "livy-fulvius-keeps-the-letter-closed"
           ]
         }
       ],
       "hook": {
-        "what": "Wer hat sie eingeladen, und warum heute?",
+        "what": "Was steht darin, und wird er gelesen?",
         "facts": [
-          "livy-virrius-hopes-to-rule-italy"
+          "livy-fulvius-keeps-the-letter-closed"
         ]
       }
     },
     {
       "id": "der-traum",
-      "place": "Capua nach Cannae",
+      "place": "Capua",
       "chain": [
         {
-          "link": "meanwhile",
-          "what": "Hannibal verspricht der Stadt ganz Italien",
+          "link": "start",
+          "what": "Hannibal verspricht der Stadt die Herrschaft über Italien",
           "facts": [
-            "livy-hannibal-promises-capua-italy"
+            "livy-hannibal-promises-capua-italy",
+            "capua-treaty"
           ]
         },
         {
           "link": "but",
-          "what": "Davon ist nichts übrig, jetzt liegt ein Ring um die Stadt",
+          "what": "Jetzt ist sie eingeschlossen und hungert",
           "facts": [
-            "livy-capua-double-ring"
+            "livy-hannibal-plunders-what-he-cannot-hold",
+            "livy-capua-starved",
+            "livy-hannibal-promises-capua-italy"
           ]
         }
       ],
       "hook": {
-        "what": "Kein Karthager soll hier etwas befehlen",
+        "what": "Mit dieser Stadt verliert Hannibal mehr als eine Stadt",
         "facts": [
-          "capua-treaty"
+          "livy-hannibal-plunders-what-he-cannot-hold",
+          "livy-capua-starved"
         ]
       }
     },
     {
-      "id": "der-hunger",
-      "place": "Im Ring um Capua",
+      "id": "die-reiter",
+      "place": "Auf der Ebene vor der Mauer",
       "chain": [
         {
           "link": "start",
-          "what": "Die Römer schließen die Stadt ein und warten",
-          "facts": [
-            "livy-capua-double-ring",
-            "livy-capua-starved"
-          ]
-        },
-        {
-          "link": "but",
           "what": "Zu Pferd ist Capua überlegen",
           "facts": [
+            "livy-capua-starved",
+            "livy-capua-ringed-by-three-armies",
             "livy-foot-soldiers-on-horseback"
           ]
         },
         {
           "link": "therefore",
-          "what": "Navius setzt Fußsoldaten hinter die Reiter",
+          "what": "Die Römer setzen junge Fußsoldaten hinter ihre Reiter",
+          "facts": [
+            "livy-foot-soldiers-on-horseback",
+            "goldsworthy-navius-no-reform"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Capua verliert auch dort",
           "facts": [
             "livy-foot-soldiers-on-horseback"
           ]
         }
       ],
       "hook": {
-        "what": "Ein Kind aus kleiner Familie bekommt das höchste Amt",
+        "what": "Jetzt kann nur noch Hannibal helfen",
         "facts": [
+          "hoyos-march-on-rome-too-late",
+          "livy-capua-starved"
+        ]
+      }
+    },
+    {
+      "id": "das-amt",
+      "place": "In Capua",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Kein Vornehmer will mehr regieren",
+          "facts": [
+            "livy-last-magistrate-of-capua"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Rom verspricht Verzeihung, und niemand traut sich",
+          "facts": [
+            "livy-garrison-accuses-hannibal"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Sie haben Grund zur Angst",
+        "facts": [
+          "livy-romans-killed-in-the-baths",
           "livy-last-magistrate-of-capua"
         ]
       }
     },
     {
-      "id": "der-brief",
+      "id": "der-zornige-brief",
       "place": "Im römischen Lager",
       "chain": [
         {
           "link": "start",
-          "what": "Numider sollen den Brief zu Hannibal bringen",
+          "what": "Die Besatzung ruft Hannibal zu Hilfe",
+          "facts": [
+            "livy-garrison-accuses-hannibal"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Eine Frau verrät die Boten",
           "facts": [
             "livy-letter-carriers-lose-their-hands"
           ]
         },
         {
-          "link": "but",
-          "what": "Eine Frau verrät sie",
+          "link": "therefore",
+          "what": "Mehr als siebzig verlieren ihre Hände",
           "facts": [
             "livy-letter-carriers-lose-their-hands"
           ]
         }
       ],
       "hook": {
-        "what": "Ohne Hände kommen sie zurück",
+        "what": "So kommen sie zurück in die Stadt",
         "facts": [
           "livy-letter-carriers-lose-their-hands"
         ]
@@ -150,212 +186,205 @@
       "chain": [
         {
           "link": "start",
-          "what": "Das Volk zwingt die Mächtigen in den Rat",
+          "what": "Das Volk zwingt den Rat zusammen",
           "facts": [
-            "livy-last-banquet-of-capua"
+            "livy-last-banquet-of-capua",
+            "livy-letter-carriers-lose-their-hands"
           ]
         },
         {
           "link": "but",
-          "what": "Virrius glaubt nicht an Gnade",
+          "what": "Die meisten hoffen auf Milde, und Virrius glaubt nicht daran",
           "facts": [
-            "livy-last-banquet-of-capua"
-          ]
-        },
-        {
-          "link": "but",
-          "what": "Die Mehrheit hofft auf Rom",
-          "facts": [
-            "livy-last-banquet-of-capua"
+            "livy-last-banquet-of-capua",
+            "livy-virrius-hopes-to-rule-italy"
           ]
         }
       ],
       "hook": {
-        "what": "Was tust du?",
+        "what": "Er lädt zu einem letzten Essen ein",
         "facts": [
-          "livy-last-banquet-of-capua"
+          "livy-last-banquet-of-capua",
+          "capua-surrenders"
         ]
       }
     },
     {
-      "id": "der-abschied",
-      "place": "Wieder am Tisch",
+      "id": "der-becher",
+      "place": "Im Haus des Virrius",
       "chain": [
         {
           "link": "start",
-          "what": "Wer Virrius glaubt, geht mit ihm nach Hause",
+          "what": "Sie trinken, um nicht an das zu denken, was kommt",
           "facts": [
+            "capua-surrenders",
             "livy-last-banquet-of-capua"
           ]
         },
         {
           "link": "therefore",
-          "what": "Aus dem Festmahl vom Anfang wird ein Abschied",
+          "what": "Dann nehmen sie das Gift",
           "facts": [
+            "capua-surrenders",
             "livy-last-banquet-of-capua"
           ]
         }
       ],
       "hook": {
-        "what": "Als die Tore aufgehen, lebt keiner mehr",
+        "what": "Am nächsten Tag öffnet sich das Tor",
         "facts": [
-          "livy-last-banquet-of-capua"
+          "capua-surrenders"
         ]
       }
     },
     {
-      "id": "das-tor",
-      "place": "Am Tor des Jupiter",
+      "id": "der-streit",
+      "place": "Capua und das römische Lager",
       "chain": [
         {
           "link": "start",
-          "what": "Eine Legion marschiert ein",
+          "what": "Die Stadt gibt ihre Waffen und ihr Gold ab",
           "facts": [
             "capua-surrenders"
           ]
         },
         {
-          "link": "therefore",
-          "what": "Die Senatoren kommen in Ketten",
+          "link": "but",
+          "what": "Die beiden Feldherren sind sich über die Schuldigen nicht einig",
           "facts": [
-            "livy-gold-and-silver-of-capua"
+            "livy-fulvius-keeps-the-letter-closed"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Fulvius wartet die Antwort aus Rom nicht ab",
+          "facts": [
+            "livy-fulvius-keeps-the-letter-closed"
           ]
         }
       ],
       "hook": {
-        "what": "Was soll mit ihnen geschehen?",
+        "what": "Er reitet in der Nacht los",
         "facts": [
           "livy-fulvius-keeps-the-letter-closed"
         ]
       }
     },
     {
-      "id": "der-ungeoeffnete-brief",
-      "place": "In Teanum und Cales",
+      "id": "die-pfaehle",
+      "place": "Teanum und Cales",
       "chain": [
         {
           "link": "start",
-          "what": "Appius will auf den Senat warten",
+          "what": "In Teanum sterben die ersten Gefangenen",
           "facts": [
-            "livy-fulvius-keeps-the-letter-closed"
+            "livy-fulvius-keeps-the-letter-closed",
+            "capua-surrenders"
           ]
         },
         {
           "link": "but",
-          "what": "Fulvius reitet in der Nacht los",
+          "what": "In Cales kommt der Brief, und Fulvius lässt ihn zu",
           "facts": [
-            "livy-fulvius-keeps-the-letter-closed"
+            "livy-fulvius-keeps-the-letter-closed",
+            "capua-surrenders"
           ]
         },
         {
-          "link": "but",
-          "what": "Ein Brief aus Rom kommt rechtzeitig",
+          "link": "then",
+          "what": "Taurea fordert denselben Tod und tötet sich selbst",
           "facts": [
-            "livy-fulvius-keeps-the-letter-closed"
-          ]
-        },
-        {
-          "link": "but",
-          "what": "Er öffnet ihn nicht",
-          "facts": [
-            "livy-fulvius-keeps-the-letter-closed"
+            "livy-taurea-stabs-himself",
+            "livy-taurea-executed-in-another-version"
           ]
         }
       ],
       "disputed": {
         "facts": [
-          "livy-taurea-executed-in-another-version"
+          "livy-taurea-executed-in-another-version",
+          "livy-taurea-stabs-himself"
         ],
-        "how": "Umstritten sind das Ende des Taurea, das hier fehlt, und ob Fulvius den Brief vorher gelesen hat. Das zweite erzählt das Skript in beiden Fassungen."
+        "how": "Die andere Fassung bekommt einen eigenen Abschnitt."
       },
       "hook": {
-        "what": "Manche erzählen, er hat ihn doch gelesen",
+        "what": "Was wird aus der Stadt?",
         "facts": [
-          "livy-taurea-executed-in-another-version"
+          "livy-capua-city-without-a-state",
+          "livy-capua-leaders-punished"
         ]
       }
     },
     {
-      "id": "die-stadt",
-      "place": "In Capua",
+      "id": "die-huelle",
+      "place": "Capua",
       "chain": [
         {
           "link": "start",
-          "what": "Manche wollen die Stadt abreißen",
+          "what": "Manche wollen die Stadt zerstören",
           "facts": [
-            "livy-capua-city-without-a-state"
+            "livy-capua-city-without-a-state",
+            "livy-capua-leaders-punished"
           ]
         },
         {
           "link": "but",
-          "what": "Jemand muss das Land bestellen",
+          "what": "Ihr Land ist zu wertvoll",
           "facts": [
-            "livy-capua-city-without-a-state"
+            "livy-capua-city-without-a-state",
+            "livy-capua-leaders-punished"
           ]
         },
         {
           "link": "therefore",
-          "what": "Es bleiben Häuser ohne Rat und ohne Rechte",
+          "what": "Die Häuser bleiben, die Stadt wird abgeschafft",
           "facts": [
-            "livy-capua-city-without-a-state"
+            "livy-capua-city-without-a-state",
+            "capua-treaty"
           ]
         }
       ],
       "hook": {
-        "what": "Hat denn keiner zu Rom gehalten?",
+        "what": "Nur zwei Frauen haben zu Rom gehalten",
         "facts": [
-          "livy-two-women-loyal-in-capua"
-        ]
-      }
-    },
-    {
-      "id": "zwei-frauen",
-      "place": "In einem Hinterhof in Capua",
-      "chain": [
-        {
-          "link": "start",
-          "what": "Zwei Frauen haben den Römern geholfen",
-          "facts": [
-            "livy-two-women-loyal-in-capua"
-          ]
-        },
-        {
-          "link": "but",
-          "what": "Der Stadt hat Hannibal nicht geholfen",
-          "facts": [
-            "livy-capua-city-without-a-state"
-          ]
-        }
-      ],
-      "hook": {
-        "what": "Hannibal kann ihnen nicht helfen",
-        "facts": [
-          "livy-capua-city-without-a-state"
+          "livy-two-women-loyal-in-capua",
+          "livy-campanians-moved-away"
         ]
       }
     },
     {
       "id": "keiner",
-      "place": "Auf dem Marsfeld in Rom",
+      "place": "Italien und das Marsfeld",
       "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal verliert Städte, die er nicht schützen kann",
+          "facts": [
+            "livy-hannibal-plunders-what-he-cannot-hold",
+            "livy-capua-city-without-a-state"
+          ]
+        },
         {
           "link": "meanwhile",
           "what": "Rom sucht einen Feldherrn für Spanien",
           "facts": [
-            "livy-nobody-dares-take-spain"
+            "scipio-chosen-for-spain",
+            "livy-nobody-dares-take-spain",
+            "scipio-brothers-killed"
           ]
         },
         {
           "link": "but",
-          "what": "Die mächtigen Männer schauen einander nur an",
+          "what": "Niemand meldet sich",
           "facts": [
+            "scipio-chosen-for-spain",
             "livy-nobody-dares-take-spain"
           ]
         }
       ],
       "hook": {
-        "what": "Cliffhanger: Keiner meldet sich",
+        "what": "Die Berühmten schauen einander an",
         "facts": [
+          "scipio-chosen-for-spain",
           "livy-nobody-dares-take-spain"
         ]
       }

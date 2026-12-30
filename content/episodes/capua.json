@@ -2,7 +2,7 @@
   "number": 17,
   "title": "Capuas Strafe",
   "status": "draft",
-  "script": "capua-a",
+  "script": "capua-b",
   "span": {
     "from": "211",
     "to": "211"

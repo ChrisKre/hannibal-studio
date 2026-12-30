@@ -1,0 +1,1177 @@
+{
+  "script": "fabius-und-marcellus-b",
+  "hash": "be054cf1c2b9b71f0abb2adbfbd21c10337ad72716a4d858bff678d667dcda95",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "auftakt-tor",
+      "n": 1,
+      "text": "In der letzten Nachtwache steht eine Kolonne vor dem Tor der Stadt Salapia.",
+      "verdict": "supported",
+      "reason": "Livy 27.28 [9]"
+    },
+    {
+      "beat": "auftakt-tor",
+      "n": 2,
+      "text": "Die Männer an der Spitze tragen römische Waffen, sie rufen auf Lateinisch nach den Wachen und verlangen, dass man ihnen öffnet, weil der Konsul da sei.",
+      "verdict": "supported",
+      "reason": "Livy 27.28 [9]"
+    },
+    {
+      "beat": "auftakt-tor",
+      "n": 3,
+      "text": "Ein Brief im Namen des Marcellus hat sie angekündigt.",
+      "verdict": "supported",
+      "reason": "Livy 27.28 [5]"
+    },
+    {
+      "beat": "auftakt-ring",
+      "n": 1,
+      "text": "Aber Marcellus ist tot.",
+      "verdict": "supported",
+      "reason": "Livy 27.28 [1], [4]"
+    },
+    {
+      "beat": "auftakt-ring",
+      "n": 2,
+      "text": "Seinen Ring hat Hannibal, und Hannibal steht mit seinem Heer hinter dieser Kolonne in der Dunkelheit.",
+      "verdict": "supported",
+      "reason": "Livy 27.28 [4], [9]"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge zwanzig: Schild und Schwert.",
+      "verdict": "supported",
+      "reason": "Livy 27.28 (episode title only, states no fact)"
+    },
+    {
+      "beat": "lage-zwoelf",
+      "n": 1,
+      "text": "Ein Jahr zuvor, im Jahr 209 vor Christus, glauben viele Senatoren in Rom, dass es mit ihrer Herrschaft zu Ende geht.",
+      "verdict": "supported",
+      "reason": "Livy 27.9 [14], Goldsworthy p238"
+    },
+    {
+      "beat": "lage-zwoelf",
+      "n": 2,
+      "text": "Zwölf ihrer dreißig Kolonien haben erklärt, dass sie weder Soldaten noch Geld mehr haben, und nun fürchtet man, dass alle anderen es genauso machen werden.",
+      "verdict": "supported",
+      "reason": "Livy 27.9 [7], [13], [14], Goldsworthy p238"
+    },
+    {
+      "beat": "lage-achtzehn",
+      "n": 1,
+      "text": "Die Konsuln lassen die Gesandten der übrigen achtzehn rufen.",
+      "verdict": "supported",
+      "reason": "Livy 27.10 [2]"
+    },
+    {
+      "beat": "lage-achtzehn",
+      "n": 2,
+      "text": "Für sie alle antwortet Marcus Sextilius, ein Mann aus der Stadt Fregellae.",
+      "verdict": "supported",
+      "reason": "Livy 27.10 [3]"
+    },
+    {
+      "beat": "lage-achtzehn",
+      "n": 3,
+      "text": "Ihre Soldaten stehen bereit, sagt er, und wenn Rom mehr braucht, dann bekommt es mehr.",
+      "verdict": "supported",
+      "reason": "Livy 27.10 [3], [4]"
+    },
+    {
+      "beat": "lage-achtzehn",
+      "n": 4,
+      "text": "Der Senat dankt ihnen mit den höchsten Ehren.",
+      "verdict": "supported",
+      "reason": "Livy 27.10 [6]"
+    },
+    {
+      "beat": "lage-achtzehn",
+      "n": 5,
+      "text": "Die zwölf anderen straft er mit Schweigen, und niemand darf sie auch nur erwähnen.",
+      "verdict": "supported",
+      "reason": "Livy 27.10 [10]"
+    },
+    {
+      "beat": "lage-gold",
+      "n": 1,
+      "text": "Schon vorher haben die Senatoren ihr eigenes Gold und Silber hergegeben, damit die Flotte Ruderer bekommt.",
+      "verdict": "supported",
+      "reason": "Livy 26.36 [4], [5], [11], [12]"
+    },
+    {
+      "beat": "lage-gold",
+      "n": 2,
+      "text": "Jetzt holt man sogar das Gold hervor, das für den äußersten Notfall zurückgelegt war.",
+      "verdict": "supported",
+      "reason": "Livy 27.10 [11]"
+    },
+    {
+      "beat": "lage-gold",
+      "n": 3,
+      "text": "Rom wird diesen Krieg wohl gewinnen, wenn es lange genug durchhält, aber es spürt jedes Jahr, das er dauert.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p238"
+    },
+    {
+      "beat": "hannibal-not",
+      "n": 1,
+      "text": "Auch Hannibal verliert.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "hannibal-not",
+      "n": 2,
+      "text": "Seit dem Fall von Capua, das er nicht schützen konnte, wenden sich viele Völker Italiens von ihm ab, und er kann nicht überall Soldaten hinstellen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "hannibal-not",
+      "n": 3,
+      "text": "In Salapia hat einer der führenden Männer die Stadt den Römern in die Hände gespielt, und mit ihr fünfhundert Numidier, die tapfersten Reiter im ganzen Heer.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "hannibal-not",
+      "n": 4,
+      "text": "Sie kämpften, bis nur noch höchstens fünfzig von ihnen lebten.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "hannibal-not",
+      "n": 5,
+      "text": "Seitdem ist Hannibal seinen Feinden auch zu Pferd nicht mehr überlegen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "hannibal-herdonea",
+      "n": 1,
+      "text": "Gefährlich blieb er trotzdem.",
+      "verdict": "supported",
+      "reason": "Livy 27.1 [3], [12]"
+    },
+    {
+      "beat": "hannibal-herdonea",
+      "n": 2,
+      "text": "Bei Herdonea überraschte er den Prokonsul Gnaeus Fulvius, schickte ihm während der Schlacht die Reiter in den Rücken, und der Römer starb mit elf seiner Militärtribunen.",
+      "verdict": "supported",
+      "reason": "Livy 27.1 [6], [8], [11], [12]"
+    },
+    {
+      "beat": "hannibal-herdonea",
+      "n": 3,
+      "text": "Aber auch Herdonea wollte heimlich zu Rom zurück.",
+      "verdict": "supported",
+      "reason": "Livy 27.1 [6], [14]"
+    },
+    {
+      "beat": "hannibal-herdonea",
+      "n": 4,
+      "text": "Weil Hannibal wusste, dass ihm die Stadt nicht treu bleiben würde, sobald er abzog, ließ er alle Einwohner wegführen und brannte die leeren Häuser nieder.",
+      "verdict": "supported",
+      "reason": "Livy 27.1 [14]"
+    },
+    {
+      "beat": "hannibal-patt",
+      "n": 1,
+      "text": "So ist dieser Krieg zum Stillstand gekommen.",
+      "verdict": "supported",
+      "reason": "Hoyos c12.1"
+    },
+    {
+      "beat": "hannibal-patt",
+      "n": 2,
+      "text": "Die Römer können Hannibal vielleicht nicht vernichten, doch er kann auch sie nicht mehr bedrohen und nicht einmal alle Verbündeten schützen, die ihm geblieben sind.",
+      "verdict": "supported",
+      "reason": "Hoyos c12.1"
+    },
+    {
+      "beat": "plan-fabius",
+      "n": 1,
+      "text": "Einer der Konsuln dieses Jahres ist Fabius, der Mann, der Hannibal einst die offene Schlacht verweigert hat.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "plan-fabius",
+      "n": 2,
+      "text": "Jetzt will er Tarent zurückholen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "plan-fabius",
+      "n": 3,
+      "text": "Er sagt sich, dass Hannibal ohnehin von überall verdrängt ist, und wenn man ihm auch noch diese Stadt nimmt, dann hat er keinen festen Platz mehr und keinen Grund, in Italien zu bleiben.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "plan-ablenkung",
+      "n": 1,
+      "text": "Dafür muss Hannibal beschäftigt sein.",
+      "verdict": "supported",
+      "reason": "Livy 27.12 [2], [3]"
+    },
+    {
+      "beat": "plan-ablenkung",
+      "n": 2,
+      "text": "Fabius bittet deshalb die beiden anderen Feldherren, Fulvius und Marcellus, so hart wie möglich gegen ihn zu kämpfen, solange er selbst Tarent belagert.",
+      "verdict": "supported",
+      "reason": "Livy 27.12 [2], [3]"
+    },
+    {
+      "beat": "plan-ablenkung",
+      "n": 3,
+      "text": "Und ganz im Süden lässt er achttausend Mann los, von denen die meisten bisher vom Raub gelebt haben.",
+      "verdict": "supported",
+      "reason": "Livy 27.12 [4], [5]"
+    },
+    {
+      "beat": "plan-ablenkung",
+      "n": 4,
+      "text": "Sie sollen das Land der Bruttier verwüsten und dann die Stadt Caulonia angreifen.",
+      "verdict": "supported",
+      "reason": "Livy 27.12 [6]"
+    },
+    {
+      "beat": "plan-marcellus",
+      "n": 1,
+      "text": "Bei Marcellus rennt er damit offene Türen ein.",
+      "verdict": "supported",
+      "reason": "Livy 27.12 [7]"
+    },
+    {
+      "beat": "plan-marcellus",
+      "n": 2,
+      "text": "Nach Cannae, so sagt er es selbst, war er es, der den siegesstolzen Hannibal wieder klein gemacht hat, und er ist überzeugt, dass es kein anderer römischer Feldherr so gut mit ihm aufnehmen kann.",
+      "verdict": "supported",
+      "reason": "Livy 27.2 [2], 27.12 [7]"
+    },
+    {
+      "beat": "plan-syrakus",
+      "n": 1,
+      "text": "Dass er überhaupt gegen Hannibal kämpft, liegt an Syrakus.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "plan-syrakus",
+      "n": 2,
+      "text": "Er hatte die Stadt erobert, und wie die Besiegten klagten, hatte er ihnen sogar die Bilder ihrer Götter genommen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "plan-syrakus",
+      "n": 3,
+      "text": "Als ihm das Los wieder Sizilien geben wollte, zogen Sizilier in Trauerkleidern von Senator zu Senator und klagten, dann solle ihre Insel lieber im Feuer des Ätna untergehen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "plan-syrakus",
+      "n": 4,
+      "text": "Daraufhin tauschte Marcellus mit seinem Kollegen und bekam den Krieg gegen Hannibal.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "canusium-verfolgung",
+      "n": 1,
+      "text": "Sobald auf den Feldern genug Futter steht, zieht Marcellus nach Canusium, wo Hannibal gerade versucht, die Einwohner auf seine Seite zu ziehen.",
+      "verdict": "supported",
+      "reason": "Livy 27.12 [7], [8]"
+    },
+    {
+      "beat": "canusium-verfolgung",
+      "n": 2,
+      "text": "Hannibal weicht aus, weil das Land hier so offen ist, dass man nirgends einen Hinterhalt legen kann.",
+      "verdict": "supported",
+      "reason": "Livy 27.12 [8]"
+    },
+    {
+      "beat": "canusium-verfolgung",
+      "n": 3,
+      "text": "Er sucht Wald und Hügel.",
+      "verdict": "supported",
+      "reason": "Livy 27.12 [8]"
+    },
+    {
+      "beat": "canusium-verfolgung",
+      "n": 4,
+      "text": "Doch Marcellus folgt ihm auf dem Fuß, schlägt sein Lager neben dem des Feindes auf und stellt sofort seine Legionen zur Schlacht bereit.",
+      "verdict": "supported",
+      "reason": "Livy 27.12 [9]"
+    },
+    {
+      "beat": "canusium-erster",
+      "n": 1,
+      "text": "Auf einer Ebene holt er ihn ein.",
+      "verdict": "supported",
+      "reason": "Livy 27.12 [10]"
+    },
+    {
+      "beat": "canusium-erster",
+      "n": 2,
+      "text": "Hannibals Männer bauen noch an ihrem Lager, als die Römer von allen Seiten auf sie losgehen, und so muss er kämpfen, obwohl er diese Schlacht vermeiden wollte.",
+      "verdict": "supported",
+      "reason": "Livy 27.12 [9], [10]"
+    },
+    {
+      "beat": "canusium-erster",
+      "n": 3,
+      "text": "Als es dunkel wird, hat keiner gewonnen.",
+      "verdict": "supported",
+      "reason": "Livy 27.12 [10]"
+    },
+    {
+      "beat": "canusium-zweiter",
+      "n": 1,
+      "text": "Bei Sonnenaufgang stehen die Römer schon wieder da.",
+      "verdict": "supported",
+      "reason": "Livy 27.12 [11], [12]"
+    },
+    {
+      "beat": "canusium-zweiter",
+      "n": 2,
+      "text": "Dieser Mann, sagt Hannibal zu seinen Soldaten, lässt uns nicht marschieren, kein Lager aufschlagen und nicht einmal Atem holen.",
+      "verdict": "supported",
+      "reason": "Livy 27.12 [12]"
+    },
+    {
+      "beat": "canusium-zweiter",
+      "n": 3,
+      "text": "Nach mehr als zwei Stunden weicht ein Teil der Römer zurück, und Marcellus schickt eine frische Legion nach vorn.",
+      "verdict": "supported",
+      "reason": "Livy 27.12 [13], [14]"
+    },
+    {
+      "beat": "canusium-zweiter",
+      "n": 4,
+      "text": "Doch während die einen noch zurückgehen, rücken die anderen nur zögernd nach, und dabei gerät das ganze Heer in Unordnung.",
+      "verdict": "supported",
+      "reason": "Livy 27.12 [15]"
+    },
+    {
+      "beat": "canusium-zweiter",
+      "n": 5,
+      "text": "Dann läuft es davon.",
+      "verdict": "supported",
+      "reason": "Livy 27.12 [15]"
+    },
+    {
+      "beat": "canusium-zweiter",
+      "n": 6,
+      "text": "Ungefähr zweitausendsiebenhundert Römer und Verbündete sterben.",
+      "verdict": "supported",
+      "reason": "Livy 27.12 [16]"
+    },
+    {
+      "beat": "canusium-rede",
+      "n": 1,
+      "text": "Im Lager hält Marcellus eine Rede, die den Männern mehr wehtut als die Niederlage.",
+      "verdict": "supported",
+      "reason": "Livy 27.13 [1]"
+    },
+    {
+      "beat": "canusium-rede",
+      "n": 2,
+      "text": "Er sehe hier dieselben Körper und dieselben Waffen, sagt er, aber mit römischen Soldaten habe er nicht das Gefühl zu sprechen.",
+      "verdict": "supported",
+      "reason": "Livy 27.13 [6]"
+    },
+    {
+      "beat": "canusium-rede",
+      "n": 3,
+      "text": "Wer sein Feldzeichen verloren hat, bekommt Gerste, und die Zenturionen dieser Einheiten müssen ohne Gürtel und mit gezogenem Schwert dastehen.",
+      "verdict": "supported",
+      "reason": "Livy 27.13 [9]"
+    },
+    {
+      "beat": "canusium-rede",
+      "n": 4,
+      "text": "Am nächsten Tag, befiehlt er, treten alle wieder an.",
+      "verdict": "supported",
+      "reason": "Livy 27.13 [8], [9]"
+    },
+    {
+      "beat": "canusium-satz",
+      "n": 1,
+      "text": "Mit diesem Feind, sagt Hannibal, als er davon hört, haben wir einen vor uns, der weder das Glück noch das Unglück ertragen kann.",
+      "verdict": "supported",
+      "reason": "Livy 27.14 [1]"
+    },
+    {
+      "beat": "canusium-satz",
+      "n": 2,
+      "text": "Wenn er gesiegt hat, setzt er den Besiegten nach, und wenn er besiegt ist, fängt er mit den Siegern von vorne an.",
+      "verdict": "supported",
+      "reason": "Livy 27.14 [1]"
+    },
+    {
+      "beat": "canusium-dritter",
+      "n": 1,
+      "text": "Der dritte Kampf ist noch härter.",
+      "verdict": "supported",
+      "reason": "Livy 27.14 [2]"
+    },
+    {
+      "beat": "canusium-dritter",
+      "n": 2,
+      "text": "Als er lange nicht entschieden ist, lässt Hannibal die Elefanten nach vorn führen, und sie zertrampeln die Römer in den ersten Reihen oder jagen sie auseinander.",
+      "verdict": "supported",
+      "reason": "Livy 27.14 [6], [7]"
+    },
+    {
+      "beat": "canusium-dritter",
+      "n": 3,
+      "text": "Da reißt der Militärtribun Gaius Decimius Flavus ein Feldzeichen an sich, führt seine Leute genau dorthin, wo die Tiere am schlimmsten wüten, und lässt sie ihre Speere werfen.",
+      "verdict": "supported",
+      "reason": "Livy 27.14 [8]"
+    },
+    {
+      "beat": "canusium-dritter",
+      "n": 4,
+      "text": "Aus dieser Nähe ist es nicht schwer zu treffen.",
+      "verdict": "supported",
+      "reason": "Livy 27.14 [9]"
+    },
+    {
+      "beat": "canusium-dritter",
+      "n": 5,
+      "text": "Die verwundeten Elefanten drehen um und rennen in Hannibals eigene Reihen, und hinter ihnen dringen die Römer ein.",
+      "verdict": "supported",
+      "reason": "Livy 27.14 [9]-[11]"
+    },
+    {
+      "beat": "canusium-bilanz",
+      "n": 1,
+      "text": "Achttausend Feinde sollen gefallen sein, und dreitausend Römer und Verbündete.",
+      "verdict": "supported",
+      "reason": "Livy 27.14 [13], [14]"
+    },
+    {
+      "beat": "canusium-bilanz",
+      "n": 2,
+      "text": "Doch hinter manchem kleinen Sieg, den Livius aus diesen Jahren meldet, steckt vermutlich eine Niederlage.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p236"
+    },
+    {
+      "beat": "canusium-bilanz",
+      "n": 3,
+      "text": "In der Nacht zieht Hannibal ab.",
+      "verdict": "supported",
+      "reason": "Livy 27.14 [15]"
+    },
+    {
+      "beat": "canusium-bilanz",
+      "n": 4,
+      "text": "Marcellus will ihm folgen, aber er kann nicht, weil er zu viele Verwundete hat.",
+      "verdict": "supported",
+      "reason": "Livy 27.14 [15]"
+    },
+    {
+      "beat": "sued-hirpiner",
+      "n": 1,
+      "text": "Währenddessen ergeben sich die Hirpiner und die Lukaner dem Konsul Fulvius und liefern ihm die Besatzungen aus, die Hannibal in ihre Städte gelegt hatte.",
+      "verdict": "supported",
+      "reason": "Livy 27.15 [2]"
+    },
+    {
+      "beat": "sued-hirpiner",
+      "n": 2,
+      "text": "Fulvius belässt es bei einem Tadel.",
+      "verdict": "supported",
+      "reason": "Livy 27.15 [2]"
+    },
+    {
+      "beat": "sued-hirpiner",
+      "n": 3,
+      "text": "Das hat Wirkung, denn wer sieht, dass Rom die Heimkehrer schont und nur die mit Gewalt eroberten Städte hart bestraft, der kommt eher von selbst zurück.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p237"
+    },
+    {
+      "beat": "sued-caulonia",
+      "n": 1,
+      "text": "Hannibal zieht nun zu den Bruttiern, wo Caulonia belagert wird.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "sued-caulonia",
+      "n": 2,
+      "text": "Als er kommt, flüchten die Belagerer auf eine Anhöhe.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "sued-caulonia",
+      "n": 3,
+      "text": "Doch dass er dort unten ist, gehört zum Plan der Römer.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "sued-caulonia",
+      "n": 4,
+      "text": "Währenddessen steht Fabius vor Tarent.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "tarent-lage",
+      "n": 1,
+      "text": "Er lagert direkt an der Hafeneinfahrt und lässt Schiffe mit Leitern und Kriegsmaschinen beladen, um die Mauern vom Meer aus anzugreifen.",
+      "verdict": "supported",
+      "reason": "Livy 27.15 [4]-[7]"
+    },
+    {
+      "beat": "tarent-lage",
+      "n": 2,
+      "text": "Die karthagische Flotte ist weit weg, bei Korkyra.",
+      "verdict": "supported",
+      "reason": "Livy 27.15 [7]"
+    },
+    {
+      "beat": "tarent-lage",
+      "n": 3,
+      "text": "Und in der Burg von Tarent halten noch immer Römer aus, die von dort mithelfen können.",
+      "verdict": "supported",
+      "reason": "Livy 26.39 [1], [21] and 27.15 [13]-[14]"
+    },
+    {
+      "beat": "tarent-liebe",
+      "n": 1,
+      "text": "Aber die Stadt fällt nicht durch Maschinen.",
+      "verdict": "supported",
+      "reason": "Livy 27.15 [8]-[11], [18]"
+    },
+    {
+      "beat": "tarent-liebe",
+      "n": 2,
+      "text": "Hannibal hat eine Truppe Bruttier in Tarent gelassen, und ihr Kommandant ist leidenschaftlich in eine Frau verliebt.",
+      "verdict": "supported",
+      "reason": "Livy 27.15 [9]"
+    },
+    {
+      "beat": "tarent-liebe",
+      "n": 3,
+      "text": "Der Bruder dieser Frau dient im Heer des Fabius.",
+      "verdict": "supported",
+      "reason": "Livy 27.15 [9]"
+    },
+    {
+      "beat": "tarent-bruder",
+      "n": 1,
+      "text": "Er erfährt durch einen Brief seiner Schwester davon und geht mit Erlaubnis des Konsuls in die Stadt, als wäre er übergelaufen.",
+      "verdict": "supported",
+      "reason": "Livy 27.15 [10]-[11]"
+    },
+    {
+      "beat": "tarent-bruder",
+      "n": 2,
+      "text": "Dort gewinnt er das Vertrauen des Offiziers, und mit Hilfe der Schwester bringt er ihn dazu, seinen Teil der Mauer zu verraten.",
+      "verdict": "supported",
+      "reason": "Livy 27.15 [11], [17]"
+    },
+    {
+      "beat": "tarent-bruder",
+      "n": 3,
+      "text": "In einer anderen Fassung war sie früher sogar die Geliebte von Fabius selbst.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p236"
+    },
+    {
+      "beat": "tarent-nacht",
+      "n": 1,
+      "text": "In der verabredeten Nacht geht Fabius um den Hafen herum und versteckt sich mit seinen Männern im Osten der Stadt.",
+      "verdict": "supported",
+      "reason": "Livy 27.15 [12]-[14]"
+    },
+    {
+      "beat": "tarent-nacht",
+      "n": 2,
+      "text": "Dann blasen in der Burg, am Hafen und auf den Schiffen zugleich die Trompeten, und überall dort, wo am wenigsten Gefahr droht, wird mit Absicht am lautesten geschrien.",
+      "verdict": "supported",
+      "reason": "Livy 27.15 [14], [16]"
+    },
+    {
+      "beat": "tarent-nacht",
+      "n": 3,
+      "text": "Bei Fabius bleibt es still.",
+      "verdict": "supported",
+      "reason": "Livy 27.15 [14] (Latin [15])"
+    },
+    {
+      "beat": "tarent-mauer",
+      "n": 1,
+      "text": "Democrates, der hier das Kommando hat, hört aus der übrigen Stadt ein Geschrei, als wäre sie schon erobert, und führt seine Leute zur Burg hinüber.",
+      "verdict": "supported",
+      "reason": "Livy 27.15 [15]-[16]"
+    },
+    {
+      "beat": "tarent-mauer",
+      "n": 2,
+      "text": "Darauf hat Fabius gewartet.",
+      "verdict": "supported",
+      "reason": "Livy 27.15 [14]-[17]"
+    },
+    {
+      "beat": "tarent-mauer",
+      "n": 3,
+      "text": "Als auch auf der Mauer keine Stimme mehr zu hören ist, lässt er die Leitern zu der Stelle tragen, an der die Bruttier Wache halten, und die Bruttier helfen den Römern hinauf.",
+      "verdict": "supported",
+      "reason": "Livy 27.15 [17]-[18]"
+    },
+    {
+      "beat": "tarent-mauer",
+      "n": 4,
+      "text": "Bei Tagesanbruch stehen sie auf dem Marktplatz.",
+      "verdict": "supported",
+      "reason": "Livy 27.15 [19]"
+    },
+    {
+      "beat": "tarent-philemenus",
+      "n": 1,
+      "text": "Die Tarentiner werfen ihre Speere und fliehen.",
+      "verdict": "supported",
+      "reason": "Livy 27.16 [2]"
+    },
+    {
+      "beat": "tarent-philemenus",
+      "n": 2,
+      "text": "Mit der Stadt gehen auch die Männer unter, die sie einst an Hannibal verraten haben.",
+      "verdict": "supported",
+      "reason": "Livy 27.16 [2]-[3] and 26.39 [15]"
+    },
+    {
+      "beat": "tarent-philemenus",
+      "n": 3,
+      "text": "Nico fällt im Kampf, und Philemenus reitet in vollem Galopp davon.",
+      "verdict": "supported",
+      "reason": "Livy 27.16 [2]-[3]"
+    },
+    {
+      "beat": "tarent-philemenus",
+      "n": 4,
+      "text": "Kurz danach läuft sein Pferd allein durch die Straßen, doch seine Leiche wird nie gefunden.",
+      "verdict": "supported",
+      "reason": "Livy 27.16 [3] (Latin [4])"
+    },
+    {
+      "beat": "tarent-toeten",
+      "n": 1,
+      "text": "Die Römer töten Karthager und Tarentiner, bewaffnet oder nicht.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "tarent-toeten",
+      "n": 2,
+      "text": "Sie töten auch viele Bruttier, vielleicht aus Versehen, vielleicht aus altem Hass, und vielleicht, damit es aussieht, als wäre Tarent im Kampf erobert worden und nicht durch Verrat.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "tarent-toeten",
+      "n": 3,
+      "text": "Dreißigtausend Sklaven sollen sie dort erbeutet haben.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "tarent-goetter",
+      "n": 1,
+      "text": "Als ein Schreiber fragt, was mit den riesigen Götterbildern geschehen soll, die wie Kämpfer dastehen, denkt mancher wohl an Syrakus, wo Marcellus nach der Klage der Besiegten den Tempeln alles genommen hat.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "tarent-goetter",
+      "n": 2,
+      "text": "Fabius lässt die Statuen stehen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "tarent-goetter",
+      "n": 3,
+      "text": "Die Tarentiner, sagt er, sollen ihre zornigen Götter behalten.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "tarent-hannibal",
+      "n": 1,
+      "text": "Hannibal ist Tag und Nacht marschiert, um die Stadt zu retten, und kommt trotzdem zu spät.",
+      "verdict": "supported",
+      "reason": "Livy 27.16 [9]-[10]"
+    },
+    {
+      "beat": "tarent-hannibal",
+      "n": 2,
+      "text": "Auch die Römer haben ihren Hannibal, sagt er, als er es erfährt.",
+      "verdict": "supported",
+      "reason": "Livy 27.16 [9] (Latin [10])"
+    },
+    {
+      "beat": "tarent-hannibal",
+      "n": 3,
+      "text": "Durch dieselbe List, mit der wir Tarent gewonnen haben, haben wir es wieder verloren.",
+      "verdict": "supported",
+      "reason": "Livy 27.16 [10]"
+    },
+    {
+      "beat": "metapont-brief",
+      "n": 1,
+      "text": "Ein paar Tage später zieht er sich nach Metapont zurück und versucht es mit einer neuen List.",
+      "verdict": "supported",
+      "reason": "Livy 27.16 [12], [14]"
+    },
+    {
+      "beat": "metapont-brief",
+      "n": 2,
+      "text": "Zwei Männer aus dieser Stadt bringen Fabius einen Brief ihrer führenden Leute.",
+      "verdict": "supported",
+      "reason": "Livy 27.16 [12]"
+    },
+    {
+      "beat": "metapont-brief",
+      "n": 3,
+      "text": "Sie wollen ihm Metapont ausliefern und die karthagische Besatzung dazu, wenn er ihnen dafür verzeiht.",
+      "verdict": "supported",
+      "reason": "Livy 27.16 [12]"
+    },
+    {
+      "beat": "metapont-brief",
+      "n": 4,
+      "text": "Fabius hält das Angebot für echt und nennt den Tag, an dem er kommen wird.",
+      "verdict": "supported",
+      "reason": "Livy 27.16 [13]"
+    },
+    {
+      "beat": "metapont-voegel",
+      "n": 1,
+      "text": "Hannibal legt sich nicht weit von Metapont in den Hinterhalt.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "metapont-voegel",
+      "n": 2,
+      "text": "Doch bevor Fabius aufbricht, befragt er die Vögel, und mehr als einmal ist ihr Zeichen schlecht.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "metapont-voegel",
+      "n": 3,
+      "text": "Auch der Opferschauer warnt ihn vor einer Falle.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "metapont-voegel",
+      "n": 4,
+      "text": "Vielleicht ist es auch nur seine alte Vorsicht, jedenfalls bleibt er in Tarent.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "metapont-voegel",
+      "n": 5,
+      "text": "Als die beiden Männer wiederkommen, um ihn zu drängen, lässt er sie festnehmen, und sie gestehen alles.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "anklage-tribun",
+      "n": 1,
+      "text": "In Rom hat Fabius nun den Ruhm.",
+      "verdict": "supported",
+      "reason": "Livy 27.20 [9]"
+    },
+    {
+      "beat": "anklage-tribun",
+      "n": 2,
+      "text": "Marcellus dagegen soll sein Kommando verlieren, denn der Volkstribun Publicius Bibulus wirft ihm vor, dass sein Heer zweimal geschlagen wurde und den Sommer in Venusia unter Dächern verbringt.",
+      "verdict": "supported",
+      "reason": "Livy 27.20 [10]-[12], 27.21 [3]"
+    },
+    {
+      "beat": "anklage-tribun",
+      "n": 3,
+      "text": "Hannibal sei schon das zehnte Jahr in Italien, sagt er, und habe hier länger gelebt als in Karthago.",
+      "verdict": "supported",
+      "reason": "Livy 27.21 [2]"
+    },
+    {
+      "beat": "anklage-wahl",
+      "n": 1,
+      "text": "Marcellus kommt selbst nach Rom und zählt auf, was er alles getan hat.",
+      "verdict": "supported",
+      "reason": "Livy 27.20 [12]-[13], 27.21 [4]"
+    },
+    {
+      "beat": "anklage-wahl",
+      "n": 2,
+      "text": "Danach ist von der Anklage nichts mehr übrig, und schon am nächsten Tag wählen ihn die Römer zum Konsul.",
+      "verdict": "supported",
+      "reason": "Livy 27.21 [4]"
+    },
+    {
+      "beat": "huegel-lage",
+      "n": 1,
+      "text": "Im Jahr 208 stehen beide Konsuln gemeinsam gegen Hannibal, Marcellus und sein Kollege Crispinus.",
+      "verdict": "supported",
+      "reason": "Livy 27.26 [1], Goldsworthy p237"
+    },
+    {
+      "beat": "huegel-lage",
+      "n": 2,
+      "text": "Zwei Heeren zugleich fühlt Hannibal sich nicht gewachsen, und deshalb sucht er einen Ort für einen Hinterhalt.",
+      "verdict": "supported",
+      "reason": "Livy 27.26 [1]-[2]"
+    },
+    {
+      "beat": "huegel-lage",
+      "n": 3,
+      "text": "Marcellus dagegen brennt so sehr auf die Schlacht, dass ihm die Lager nie nah genug beieinander sind.",
+      "verdict": "supported",
+      "reason": "Livy 27.27 [1]"
+    },
+    {
+      "beat": "huegel-wald",
+      "n": 1,
+      "text": "Zwischen ihnen liegt ein bewaldeter Hügel, den noch niemand besetzt hat.",
+      "verdict": "supported",
+      "reason": "Livy 27.26 [7]"
+    },
+    {
+      "beat": "huegel-wald",
+      "n": 2,
+      "text": "Wie er auf der Seite des Feindes aussieht, wissen die Römer nicht.",
+      "verdict": "supported",
+      "reason": "Livy 27.26 [7]"
+    },
+    {
+      "beat": "huegel-wald",
+      "n": 3,
+      "text": "Die Soldaten murren, man müsse ihn nehmen, bevor Hannibal es tut, weil sie ihn sonst im Nacken haben.",
+      "verdict": "supported",
+      "reason": "Livy 27.26 [9]"
+    },
+    {
+      "beat": "huegel-wald",
+      "n": 4,
+      "text": "Da schlägt Marcellus seinem Kollegen vor, mit ein paar Reitern selbst nachzusehen.",
+      "verdict": "supported",
+      "reason": "Livy 27.26 [10]"
+    },
+    {
+      "beat": "huegel-ritt",
+      "n": 1,
+      "text": "So verlassen beide Konsuln Roms das Lager mit nur zweihundertzwanzig Reitern.",
+      "verdict": "supported",
+      "reason": "Livy 27.26 [11], 27.27 [2]"
+    },
+    {
+      "beat": "huegel-ritt",
+      "n": 2,
+      "text": "Vierzig davon kommen aus Fregellae, aus der Stadt, deren Gesandter für die achtzehn Kolonien gesprochen hat.",
+      "verdict": "supported",
+      "reason": "Livy 27.26 [11], 27.10 [3]"
+    },
+    {
+      "beat": "huegel-ritt",
+      "n": 3,
+      "text": "Die anderen sind Etrusker.",
+      "verdict": "supported",
+      "reason": "Livy 27.26 [11]"
+    },
+    {
+      "beat": "huegel-ritt",
+      "n": 4,
+      "text": "Auch der Sohn des Marcellus reitet mit.",
+      "verdict": "supported",
+      "reason": "Livy 27.26 [12]"
+    },
+    {
+      "beat": "huegel-falle",
+      "n": 1,
+      "text": "Hannibal hat diesen Hügel nicht vergessen, er hielt ihn nur für einen Hinterhalt geeigneter als für ein Lager.",
+      "verdict": "supported",
+      "reason": "Livy 27.26 [7]"
+    },
+    {
+      "beat": "huegel-falle",
+      "n": 2,
+      "text": "In der Nacht hat er Numidier mitten im Wald versteckt, und am Tag darf sich keiner von ihnen rühren.",
+      "verdict": "supported",
+      "reason": "Livy 27.26 [8]"
+    },
+    {
+      "beat": "huegel-falle",
+      "n": 3,
+      "text": "Sie warten auf ein paar Soldaten, die sich beim Holzholen zu weit vorwagen.",
+      "verdict": "supported",
+      "reason": "Livy 27.27 [3]"
+    },
+    {
+      "beat": "huegel-falle",
+      "n": 4,
+      "text": "Jetzt reiten zwei Konsuln auf sie zu.",
+      "verdict": "supported",
+      "reason": "Livy 27.26 [11], 27.27 [3]"
+    },
+    {
+      "beat": "huegel-kampf",
+      "n": 1,
+      "text": "Ein Späher gibt das Zeichen.",
+      "verdict": "supported",
+      "reason": "Livy 27.27 [3]"
+    },
+    {
+      "beat": "huegel-kampf",
+      "n": 2,
+      "text": "Zuerst schneiden sie den Römern den Rückweg ab, und dann brechen sie von allen Seiten hervor.",
+      "verdict": "supported",
+      "reason": "Livy 27.27 [4]"
+    },
+    {
+      "beat": "huegel-kampf",
+      "n": 3,
+      "text": "Die Etrusker fliehen, aber die Männer aus Fregellae kämpfen weiter, bis beide Konsuln verwundet sind.",
+      "verdict": "supported",
+      "reason": "Livy 27.27 [5]-[7]"
+    },
+    {
+      "beat": "huegel-kampf",
+      "n": 4,
+      "text": "Marcellus gleitet sterbend vom Pferd, von einer Lanze durchbohrt.",
+      "verdict": "supported",
+      "reason": "Livy 27.27 [7]"
+    },
+    {
+      "beat": "huegel-kampf",
+      "n": 5,
+      "text": "Crispinus, den zwei Speere getroffen haben, entkommt mit den wenigen, die noch leben, und mit dem verwundeten Sohn.",
+      "verdict": "supported",
+      "reason": "Livy 27.27 [7]"
+    },
+    {
+      "beat": "huegel-urteil",
+      "n": 1,
+      "text": "Marcellus war über sechzig Jahre alt und galt als umsichtiger Feldherr.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "huegel-urteil",
+      "n": 2,
+      "text": "Bei Polybius lauerten die Numidier dort nur zufällig, eigentlich auf einfache Soldaten, und er nennt den Ritt eine Unvorsichtigkeit, die eines Feldherrn nicht würdig ist.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "huegel-urteil",
+      "n": 3,
+      "text": "Über diesen Tag gibt es so viele Geschichten, dass schon Livius sie nicht alle erzählen wollte.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ring-grab",
+      "n": 1,
+      "text": "Hannibal verlegt sein Lager auf den Hügel, findet den Toten und lässt ihn begraben.",
+      "verdict": "supported",
+      "reason": "Livy 27.28 [1]"
+    },
+    {
+      "beat": "ring-grab",
+      "n": 2,
+      "text": "Den Ring behält er.",
+      "verdict": "supported",
+      "reason": "Livy 27.28 [4]"
+    },
+    {
+      "beat": "ring-grab",
+      "n": 3,
+      "text": "Es ist der Siegelring des Konsuls, und mit ihm kann er Briefe schreiben, als wäre er Marcellus.",
+      "verdict": "supported",
+      "reason": "Livy 27.28 [4]-[5]"
+    },
+    {
+      "beat": "ring-crispinus",
+      "n": 1,
+      "text": "Genau das fürchtet Crispinus.",
+      "verdict": "supported",
+      "reason": "Livy 27.28 [4]"
+    },
+    {
+      "beat": "ring-crispinus",
+      "n": 2,
+      "text": "Er hat sich in der nächsten Nacht verwundet in die Berge zurückgezogen, und von dort schickt er Boten in die Städte der Umgebung.",
+      "verdict": "supported",
+      "reason": "Livy 27.28 [2]-[4]"
+    },
+    {
+      "beat": "ring-crispinus",
+      "n": 3,
+      "text": "Marcellus ist tot, lässt er ausrichten, der Feind hat seinen Ring, und niemand soll einem Brief glauben, der seinen Namen trägt.",
+      "verdict": "supported",
+      "reason": "Livy 27.28 [4]"
+    },
+    {
+      "beat": "ring-brief",
+      "n": 1,
+      "text": "Sein Bote kommt kurz vor Hannibals Brief in Salapia an.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ring-brief",
+      "n": 2,
+      "text": "Darin steht, dass Marcellus in der folgenden Nacht eintreffen wird und dass die Besatzung sich bereithalten soll.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ring-brief",
+      "n": 3,
+      "text": "Die Leute von Salapia ahnen, wofür Hannibal sich rächen will, denn bei ihnen hat er seine fünfhundert Reiter verloren.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ring-brief",
+      "n": 4,
+      "text": "Sie schicken den Überbringer wieder fort, damit er nichts mitbekommt, und besetzen die Mauern und das Tor.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ring-tor",
+      "n": 1,
+      "text": "So stehen in der letzten Nachtwache die Männer mit den römischen Waffen vor dem Tor und rufen nach den Wachen.",
+      "verdict": "supported",
+      "reason": "Livy 27.28 [9]"
+    },
+    {
+      "beat": "ring-tor",
+      "n": 2,
+      "text": "Es sind Überläufer.",
+      "verdict": "supported",
+      "reason": "Livy 27.28 [9]"
+    },
+    {
+      "beat": "ring-tor",
+      "n": 3,
+      "text": "Die Wachen tun, als wären sie gerade erst aufgewacht, laufen durcheinander und mühen sich mit dem Fallgitter ab.",
+      "verdict": "supported",
+      "reason": "Livy 27.28 [10]"
+    },
+    {
+      "beat": "ring-tor",
+      "n": 4,
+      "text": "Mit Hebeln und Seilen heben sie es nur so weit, dass man aufrecht hindurchgehen kann.",
+      "verdict": "supported",
+      "reason": "Livy 27.28 [10]"
+    },
+    {
+      "beat": "ring-tor",
+      "n": 5,
+      "text": "Ungefähr sechshundert Mann drängen hinein.",
+      "verdict": "supported",
+      "reason": "Livy 27.28 [11]"
+    },
+    {
+      "beat": "ring-tor",
+      "n": 6,
+      "text": "Dann lassen sie das Seil los.",
+      "verdict": "supported",
+      "reason": "Livy 27.28 [11]"
+    },
+    {
+      "beat": "ring-falle",
+      "n": 1,
+      "text": "Mit lautem Krachen stürzt das Gitter herunter.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ring-falle",
+      "n": 2,
+      "text": "Die Überläufer haben ihre Waffen noch über der Schulter hängen, weil sie sich unter Freunden glaubten, und werden von den Leuten der Stadt angegriffen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ring-falle",
+      "n": 3,
+      "text": "Auf Hannibals Soldaten draußen fliegen Steine und Speere von den Mauern.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ring-falle",
+      "n": 4,
+      "text": "Diesmal ist er es, der in seiner eigenen List gefangen ist, und er zieht ab.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ende-bilanz",
+      "n": 1,
+      "text": "Rom hat an einem Tag einen Konsul verloren, und auch der andere wird an seinen Wunden sterben.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p237, Hoyos c12.3"
+    },
+    {
+      "beat": "ende-bilanz",
+      "n": 2,
+      "text": "Gewonnen hat Hannibal damit wenig.",
+      "verdict": "supported",
+      "reason": "Hoyos c12.3"
+    },
+    {
+      "beat": "ende-bilanz",
+      "n": 3,
+      "text": "Die beiden Konsuln hatten eine Schlacht gewollt, die er gut hätte gewinnen können, und nun achtet Crispinus darauf, nicht mehr zu kämpfen.",
+      "verdict": "supported",
+      "reason": "Hoyos c12.3"
+    },
+    {
+      "beat": "ende-bruder",
+      "n": 1,
+      "text": "Im Süden Italiens kann Hannibal jetzt nur noch verteidigen, was er hat.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ende-bruder",
+      "n": 2,
+      "text": "Seine letzte Hoffnung ist ein zweites Heer, und das soll ihm sein Bruder Hasdrubal aus Spanien bringen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ende-bruder",
+      "n": 3,
+      "text": "Doch auch Hasdrubal sind die mächtigsten Verbündeten davongelaufen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    }
+  ]
+}

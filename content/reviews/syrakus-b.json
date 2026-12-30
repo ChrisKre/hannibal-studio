@@ -1,0 +1,1219 @@
+{
+  "script": "syrakus-b",
+  "hash": "6ba04e0c97f7b1b4488c9f764bb652b9987e0109b7e487153101732ecac8f353",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "auftakt-flotte",
+      "n": 1,
+      "text": "Sechzig römische Kriegsschiffe fahren auf die Mauer von Syrakus zu, und auf der anderen Seite der Stadt greift gleichzeitig ein Heer vom Land her an.",
+      "verdict": "supported",
+      "reason": "Polybius 8.6 and 8.5"
+    },
+    {
+      "beat": "auftakt-flotte",
+      "n": 2,
+      "text": "Fünf Tage, haben die Römer gerechnet, dann sind ihre Belagerungswerke so weit, dass sie im Vorteil sind.",
+      "verdict": "supported",
+      "reason": "Polybius 8.5"
+    },
+    {
+      "beat": "auftakt-flotte",
+      "n": 3,
+      "text": "An Männern, Schiffen und Maschinen fehlt es ihnen nicht.",
+      "verdict": "supported",
+      "reason": "Polybius 8.5 and 8.6"
+    },
+    {
+      "beat": "auftakt-mann",
+      "n": 1,
+      "text": "Nur einen Mann haben sie übersehen.",
+      "verdict": "supported",
+      "reason": "Livy 24.34 [1], Polybius 8.5"
+    },
+    {
+      "beat": "auftakt-mann",
+      "n": 2,
+      "text": "Er ist alt, er beobachtet den Himmel und die Sterne, und er steht hinter dieser Mauer.",
+      "verdict": "supported",
+      "reason": "Livy 24.34 [2], Polybius 8.9"
+    },
+    {
+      "beat": "auftakt-mann",
+      "n": 3,
+      "text": "Aus den fünf Tagen werden Jahre.",
+      "verdict": "supported",
+      "reason": "Livy 25.31 [5]"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge dreizehn: Archimedes.",
+      "verdict": "supported",
+      "reason": "Livy 24.34 [2]"
+    },
+    {
+      "beat": "koenig-erbe",
+      "n": 1,
+      "text": "Dabei war Syrakus lange mit Rom befreundet.",
+      "verdict": "supported",
+      "reason": "Livy 24.4 [5]"
+    },
+    {
+      "beat": "koenig-erbe",
+      "n": 2,
+      "text": "Fünfzig Jahre lang hatte König Hieron das Bündnis gehalten.",
+      "verdict": "supported",
+      "reason": "Livy 24.4 [5]"
+    },
+    {
+      "beat": "koenig-erbe",
+      "n": 3,
+      "text": "Nun ist er tot, und sein Enkel Hieronymus ist König, ein Junge von ungefähr fünfzehn Jahren.",
+      "verdict": "supported",
+      "reason": "Livy 24.4 [1], [6]"
+    },
+    {
+      "beat": "koenig-erbe",
+      "n": 4,
+      "text": "Mit ihm ändert sich für die Römer auf Sizilien alles.",
+      "verdict": "supported",
+      "reason": "Livy 24.4 [1]"
+    },
+    {
+      "beat": "koenig-brueder",
+      "n": 1,
+      "text": "Er schickt Gesandte zu Hannibal, der sie freundlich aufnimmt, und mit ihnen kommen zwei Brüder nach Syrakus, Hippokrates und Epikydes, die in Karthago zu Hause sind und deren Familie aus Syrakus stammt.",
+      "verdict": "supported",
+      "reason": "Polybius 7.2"
+    },
+    {
+      "beat": "koenig-brueder",
+      "n": 2,
+      "text": "Weil sie in Hannibals Heer gedient haben, kann Hippokrates dem Jungen von den Märschen und Schlachten in Italien erzählen, und er redet ihm ein, dass niemand ein besseres Recht auf ganz Sizilien habe als er.",
+      "verdict": "supported",
+      "reason": "Polybius 7.4, service in 7.2"
+    },
+    {
+      "beat": "koenig-brueder",
+      "n": 3,
+      "text": "Bald hört der König auf keinen anderen mehr.",
+      "verdict": "supported",
+      "reason": "Polybius 7.4"
+    },
+    {
+      "beat": "koenig-cannae",
+      "n": 1,
+      "text": "Als Gesandte aus Rom das alte Bündnis erneuern wollen, lacht er sie aus.",
+      "verdict": "supported",
+      "reason": "Livy 24.6 [4]"
+    },
+    {
+      "beat": "koenig-cannae",
+      "n": 2,
+      "text": "Wie die Schlacht bei Cannae für sie ausgegangen sei, fragt er, denn was Hannibals Leute darüber erzählen, könne man ja kaum glauben.",
+      "verdict": "supported",
+      "reason": "Livy 24.6 [4]-[5]"
+    },
+    {
+      "beat": "koenig-cannae",
+      "n": 3,
+      "text": "Dann verbündet er sich mit Karthago.",
+      "verdict": "supported",
+      "reason": "Livy 24.6 [7], Polybius 7.4"
+    },
+    {
+      "beat": "koenig-cannae",
+      "n": 4,
+      "text": "Wenn die Römer aus Sizilien vertrieben sind, soll ihm die halbe Insel gehören, und kurz darauf verlangt er schon die ganze.",
+      "verdict": "supported",
+      "reason": "Livy 24.6 [7]-[8], Polybius 7.4"
+    },
+    {
+      "beat": "koenig-gasse",
+      "n": 1,
+      "text": "Sehr weit kommt er damit nicht.",
+      "verdict": "supported",
+      "reason": "Livy 24.7 [1]"
+    },
+    {
+      "beat": "koenig-gasse",
+      "n": 2,
+      "text": "Mit fünfzehntausend Mann zieht er in die Stadt Leontinoi, und dort gibt es eine enge Gasse, durch die er immer zum Marktplatz geht.",
+      "verdict": "supported",
+      "reason": "Livy 24.7 [2]-[3]"
+    },
+    {
+      "beat": "koenig-gasse",
+      "n": 3,
+      "text": "In einem leeren Haus an dieser Gasse warten Verschwörer.",
+      "verdict": "supported",
+      "reason": "Livy 24.7 [3]-[4]"
+    },
+    {
+      "beat": "koenig-gasse",
+      "n": 4,
+      "text": "Einer von ihnen gehört zur Leibwache des Königs.",
+      "verdict": "supported",
+      "reason": "Livy 24.7 [4]"
+    },
+    {
+      "beat": "koenig-gasse",
+      "n": 5,
+      "text": "Er bleibt plötzlich stehen, hebt den Fuß und tut so, als müsste er einen Knoten lockern.",
+      "verdict": "supported",
+      "reason": "Livy 24.7 [5]"
+    },
+    {
+      "beat": "koenig-tod",
+      "n": 1,
+      "text": "Alle hinter ihm müssen warten, und für einen Augenblick geht der König ohne Schutz weiter.",
+      "verdict": "supported",
+      "reason": "Livy 24.7 [4]-[5]"
+    },
+    {
+      "beat": "koenig-tod",
+      "n": 2,
+      "text": "Mehr brauchen die Verschwörer nicht.",
+      "verdict": "supported",
+      "reason": "Livy 24.7 [5]"
+    },
+    {
+      "beat": "koenig-tod",
+      "n": 3,
+      "text": "Dreizehn Monate nach dem Tod seines Großvaters ist auch Hieronymus tot, und in Syrakus greifen die Menschen auf den Straßen zu den Waffen.",
+      "verdict": "supported",
+      "reason": "Polybius 7.7, Livy 24.21 [7]-[10]"
+    },
+    {
+      "beat": "stadt-streit",
+      "n": 1,
+      "text": "Zuerst rächt sich die Stadt an der Familie des Königs, sogar an Hierons Tochter und an ihren beiden Mädchen, die niemandem etwas getan haben.",
+      "verdict": "supported",
+      "reason": "Livy 24.25 [10], 24.26 [1]-[12]"
+    },
+    {
+      "beat": "stadt-streit",
+      "n": 2,
+      "text": "Dann streitet sie über das Bündnis.",
+      "verdict": "supported",
+      "reason": "Livy 24.28 [1] and [9]"
+    },
+    {
+      "beat": "stadt-streit",
+      "n": 3,
+      "text": "Einer ihrer führenden Männer warnt, dass es weniger wichtig sei, für welche Seite sie sich entscheiden, als dass sie es alle gemeinsam tun.",
+      "verdict": "supported",
+      "reason": "Livy 24.28 [1]-[5]"
+    },
+    {
+      "beat": "stadt-streit",
+      "n": 4,
+      "text": "Sonst hätten sie den Krieg bald innerhalb ihrer eigenen Mauern.",
+      "verdict": "supported",
+      "reason": "Livy 24.28 [4]"
+    },
+    {
+      "beat": "stadt-frieden",
+      "n": 1,
+      "text": "Am Ende beschließt Syrakus den Frieden mit Rom, denn einen Krieg gegen die Römer traut es sich nicht zu.",
+      "verdict": "supported",
+      "reason": "Livy 24.28 [9]"
+    },
+    {
+      "beat": "stadt-frieden",
+      "n": 2,
+      "text": "Damit wäre die Sache entschieden.",
+      "verdict": "supported",
+      "reason": "Livy 24.28 [9]"
+    },
+    {
+      "beat": "stadt-frieden",
+      "n": 3,
+      "text": "Doch die beiden Brüder, die von Hannibal gekommen sind, sind noch im Land.",
+      "verdict": "supported",
+      "reason": "Polybius 7.2, Livy 24.30 [2]"
+    },
+    {
+      "beat": "stadt-frieden",
+      "n": 4,
+      "text": "Sie fürchten, dass Syrakus sie an Rom ausliefert und dass das ihr Tod ist.",
+      "verdict": "supported",
+      "reason": "Livy 24.30 [14]"
+    },
+    {
+      "beat": "luege-leontinoi",
+      "n": 1,
+      "text": "Die Brüder sind in Leontinoi, und während noch über den Frieden verhandelt wurde, ist ein römischer Posten getötet worden.",
+      "verdict": "supported",
+      "reason": "Livy 24.30 [1]-[2]"
+    },
+    {
+      "beat": "luege-leontinoi",
+      "n": 2,
+      "text": "Marcellus, der Mann, der Nola gehalten hat, lässt die Stadt angreifen, und seine wütenden Soldaten nehmen sie beim ersten Sturm.",
+      "verdict": "supported",
+      "reason": "Livy 24.30 [1], 23.16"
+    },
+    {
+      "beat": "luege-leontinoi",
+      "n": 3,
+      "text": "Ungefähr zweitausend Überläufer lässt er auspeitschen und enthaupten.",
+      "verdict": "supported",
+      "reason": "Livy 24.30 [6]"
+    },
+    {
+      "beat": "luege-leontinoi",
+      "n": 4,
+      "text": "Den Bürgern und den anderen Soldaten tut er nach der Eroberung nichts.",
+      "verdict": "supported",
+      "reason": "Livy 24.30 [7]"
+    },
+    {
+      "beat": "luege-geruecht",
+      "n": 1,
+      "text": "Zu derselben Zeit marschieren achttausend Soldaten aus Syrakus heran, und auch Söldner sind unter ihnen.",
+      "verdict": "supported",
+      "reason": "Livy 24.30 [3], 24.31 [8]"
+    },
+    {
+      "beat": "luege-geruecht",
+      "n": 2,
+      "text": "Unterwegs kommt ihnen ein Bote entgegen und ruft, dass die Stadt gefallen ist, und das ist wahr.",
+      "verdict": "supported",
+      "reason": "Livy 24.30 [3]"
+    },
+    {
+      "beat": "luege-geruecht",
+      "n": 3,
+      "text": "Dann erzählt er, die Römer hätten Soldaten und Bürger ohne Unterschied niedergemacht, und kein erwachsener Mann sei mehr am Leben.",
+      "verdict": "supported",
+      "reason": "Livy 24.30 [4]"
+    },
+    {
+      "beat": "luege-geruecht",
+      "n": 4,
+      "text": "Das ist falsch, aber die Männer glauben es und wollen keinen Schritt weitergehen.",
+      "verdict": "supported",
+      "reason": "Livy 24.30 [3], [5]-[8]"
+    },
+    {
+      "beat": "luege-kreter",
+      "n": 1,
+      "text": "Die beiden Brüder sind aus Leontinoi entkommen, und die Feldherren dieser achttausend Mann jagen sie.",
+      "verdict": "supported",
+      "reason": "Livy 24.30 [2], [9]-[11]"
+    },
+    {
+      "beat": "luege-kreter",
+      "n": 2,
+      "text": "Ihnen bleibt nur ein Wagnis, und so gehen sie mit Ölzweigen in den Händen genau dem Heer entgegen, das sie fangen soll.",
+      "verdict": "supported",
+      "reason": "Livy 24.30 [12], [14]"
+    },
+    {
+      "beat": "luege-kreter",
+      "n": 3,
+      "text": "Zufällig marschieren an der Spitze sechshundert Kreter, die Hannibal am Trasimenischen See gefangen und wieder freigelassen hat.",
+      "verdict": "supported",
+      "reason": "Livy 24.30 [13]"
+    },
+    {
+      "beat": "luege-kreter",
+      "n": 4,
+      "text": "Sie rufen, dass sie jedes Schicksal mit ihnen teilen werden.",
+      "verdict": "supported",
+      "reason": "Livy 24.31 [1]"
+    },
+    {
+      "beat": "luege-brief",
+      "n": 1,
+      "text": "Dann greift Hippokrates zu einer List.",
+      "verdict": "supported",
+      "reason": "Livy 24.31 [6]"
+    },
+    {
+      "beat": "luege-brief",
+      "n": 2,
+      "text": "Er liest den Soldaten einen Brief vor, der angeblich abgefangen wurde.",
+      "verdict": "supported",
+      "reason": "Livy 24.31 [6]"
+    },
+    {
+      "beat": "luege-brief",
+      "n": 3,
+      "text": "Darin loben die Feldherren von Syrakus Marcellus dafür, dass er in Leontinoi keinen geschont hat, und bitten ihn, sie auch noch von den Söldnern in ihrem eigenen Heer zu befreien.",
+      "verdict": "supported",
+      "reason": "Livy 24.31 [7]-[9]"
+    },
+    {
+      "beat": "luege-brief",
+      "n": 4,
+      "text": "Geschrieben hat ihn Hippokrates selbst.",
+      "verdict": "supported",
+      "reason": "Livy 24.31 [6]"
+    },
+    {
+      "beat": "luege-tor",
+      "n": 1,
+      "text": "Mit wildem Geschrei greifen die Söldner zu den Waffen, und ihre Feldherren fliehen.",
+      "verdict": "supported",
+      "reason": "Livy 24.31 [8]-[10]"
+    },
+    {
+      "beat": "luege-tor",
+      "n": 2,
+      "text": "Nun lassen die Brüder die falsche Nachricht auch noch nach Syrakus bringen, durch einen Soldaten, der behauptet, er habe alles selbst gesehen.",
+      "verdict": "supported",
+      "reason": "Livy 24.31 [14]-[15]"
+    },
+    {
+      "beat": "luege-tor",
+      "n": 3,
+      "text": "In der Stadt glaubt man ihm.",
+      "verdict": "supported",
+      "reason": "Livy 24.32 [1]"
+    },
+    {
+      "beat": "luege-tor",
+      "n": 4,
+      "text": "Als die Brüder vor dem Tor stehen, brechen die Menschen es von innen auf, während die Soldaten von außen dagegen drücken.",
+      "verdict": "supported",
+      "reason": "Livy 24.32 [6]"
+    },
+    {
+      "beat": "luege-tor",
+      "n": 5,
+      "text": "Am nächsten Tag sind Hippokrates und Epikydes die Herren von Syrakus, und der Frieden mit Rom ist vergessen.",
+      "verdict": "supported",
+      "reason": "Livy 24.32 [2], [9]"
+    },
+    {
+      "beat": "plan-rom",
+      "n": 1,
+      "text": "Nun muss Rom die Stadt mit Gewalt nehmen.",
+      "verdict": "supported",
+      "reason": "Livy 24.33 [3], [9]"
+    },
+    {
+      "beat": "plan-rom",
+      "n": 2,
+      "text": "Marcellus übernimmt die Flotte, und Appius Claudius führt das Heer an die Landmauer.",
+      "verdict": "supported",
+      "reason": "Polybius 8.5 and 8.6"
+    },
+    {
+      "beat": "plan-rom",
+      "n": 3,
+      "text": "Weil Leontinoi beim ersten Anlauf gefallen ist, glauben sie, dass sie auch in diese weite Stadt irgendwo hineinkommen.",
+      "verdict": "supported",
+      "reason": "Livy 24.33 [9]"
+    },
+    {
+      "beat": "plan-archimedes",
+      "n": 1,
+      "text": "Hinter der Mauer aber ist seit Jahren alles vorbereitet.",
+      "verdict": "supported",
+      "reason": "Livy 24.34 [13]"
+    },
+    {
+      "beat": "plan-archimedes",
+      "n": 2,
+      "text": "König Hieron hat seine Geschütze bezahlt, und Archimedes, der große Mathematiker, hat sie entworfen.",
+      "verdict": "supported",
+      "reason": "Livy 24.34 [13], Polybius 8.9"
+    },
+    {
+      "beat": "plan-archimedes",
+      "n": 3,
+      "text": "Für jede Entfernung steht das richtige bereit, denn er hat die Mauer Stück für Stück so ausgerüstet, wie das Gelände es verlangt.",
+      "verdict": "supported",
+      "reason": "Polybius 8.7, Livy 24.34 [3]"
+    },
+    {
+      "beat": "plan-archimedes",
+      "n": 4,
+      "text": "Ganz gleich, wie die Römer angreifen, die Verteidiger sind darauf vorbereitet.",
+      "verdict": "supported",
+      "reason": "Polybius 8.5"
+    },
+    {
+      "beat": "plan-harfe",
+      "n": 1,
+      "text": "Auch Marcellus hat etwas bauen lassen.",
+      "verdict": "supported",
+      "reason": "Polybius 8.6"
+    },
+    {
+      "beat": "plan-harfe",
+      "n": 2,
+      "text": "Er bindet je zwei Schiffe aneinander und legt eine lange, überdachte Leiter darüber, die an Seilen vom Mast hochgezogen wird, bis sie die Mauerkrone erreicht.",
+      "verdict": "supported",
+      "reason": "Polybius 8.6"
+    },
+    {
+      "beat": "plan-harfe",
+      "n": 3,
+      "text": "Oben stehen vier Mann, die als Erste hinüberspringen sollen.",
+      "verdict": "supported",
+      "reason": "Polybius 8.6"
+    },
+    {
+      "beat": "plan-harfe",
+      "n": 4,
+      "text": "Weil das Ganze aussieht wie eine Harfe, nennt man es auch so, und vier solche Harfen bringt er mit.",
+      "verdict": "supported",
+      "reason": "Polybius 8.6, eight ships in pairs"
+    },
+    {
+      "beat": "sturm-weit",
+      "n": 1,
+      "text": "Die Schiffe sind noch weit draußen, als die ersten Steine zwischen ihnen einschlagen.",
+      "verdict": "supported",
+      "reason": "Polybius 8.7"
+    },
+    {
+      "beat": "sturm-weit",
+      "n": 2,
+      "text": "Sie fahren weiter, und bald fliegen die Geschosse über sie hinweg, aber da beginnen schon die kleineren Geschütze zu schießen, die genau für diese Entfernung gebaut sind.",
+      "verdict": "supported",
+      "reason": "Polybius 8.7"
+    },
+    {
+      "beat": "sturm-weit",
+      "n": 3,
+      "text": "Die Flotte kommt nicht weiter.",
+      "verdict": "supported",
+      "reason": "Polybius 8.7"
+    },
+    {
+      "beat": "sturm-nacht",
+      "n": 1,
+      "text": "Deshalb versucht er es im Schutz der Nacht.",
+      "verdict": "supported",
+      "reason": "Polybius 8.7"
+    },
+    {
+      "beat": "sturm-nacht",
+      "n": 2,
+      "text": "Seine Schiffe kommen bis dicht an die Mauer, wo kein Katapult sie mehr treffen kann.",
+      "verdict": "supported",
+      "reason": "Polybius 8.7"
+    },
+    {
+      "beat": "sturm-nacht",
+      "n": 3,
+      "text": "Aber auch daran hat Archimedes gedacht.",
+      "verdict": "supported",
+      "reason": "Polybius 8.7"
+    },
+    {
+      "beat": "sturm-nacht",
+      "n": 4,
+      "text": "Etwa in der Höhe eines Mannes ist die Mauer voller Löcher, von außen etwa so groß wie eine Handfläche, und dahinter stehen Bogenschützen.",
+      "verdict": "supported",
+      "reason": "Polybius 8.7"
+    },
+    {
+      "beat": "sturm-nacht",
+      "n": 5,
+      "text": "Unter ihren Salven können die Soldaten an Deck nichts mehr ausrichten.",
+      "verdict": "supported",
+      "reason": "Polybius 8.7"
+    },
+    {
+      "beat": "sturm-harfen",
+      "n": 1,
+      "text": "Nun sollen die Harfen es entscheiden.",
+      "verdict": "supported",
+      "reason": "Polybius 8.7"
+    },
+    {
+      "beat": "sturm-harfen",
+      "n": 2,
+      "text": "Als sie sich der Mauer nähern, erheben sich dahinter auf einmal lange Balken, die vorher keiner gesehen hat, und schwenken weit über die Brüstung hinaus.",
+      "verdict": "supported",
+      "reason": "Polybius 8.7"
+    },
+    {
+      "beat": "sturm-harfen",
+      "n": 3,
+      "text": "An ihnen hängen gewaltige Steine und Klumpen aus Blei.",
+      "verdict": "supported",
+      "reason": "Polybius 8.7"
+    },
+    {
+      "beat": "sturm-harfen",
+      "n": 4,
+      "text": "Sie fallen genau auf die Leitern, zerschlagen sie und bringen die Schiffe darunter in höchste Gefahr.",
+      "verdict": "supported",
+      "reason": "Polybius 8.7"
+    },
+    {
+      "beat": "sturm-hand",
+      "n": 1,
+      "text": "Dann greift eine eiserne Hand nach den Schiffen.",
+      "verdict": "supported",
+      "reason": "Polybius 8.8"
+    },
+    {
+      "beat": "sturm-hand",
+      "n": 2,
+      "text": "Sie hängt an einer Kette von der Mauer herab, und ein Mann lenkt sie, bis sie sich vorn am Bug festkrallt.",
+      "verdict": "supported",
+      "reason": "Polybius 8.8"
+    },
+    {
+      "beat": "sturm-hand",
+      "n": 3,
+      "text": "Drinnen drückt er einen Hebel nach unten, und der Bug steigt aus dem Wasser, höher und höher, bis das ganze Schiff senkrecht auf seinem Heck steht.",
+      "verdict": "supported",
+      "reason": "Polybius 8.8"
+    },
+    {
+      "beat": "sturm-hand",
+      "n": 4,
+      "text": "Dann lässt die Hand los.",
+      "verdict": "supported",
+      "reason": "Polybius 8.8"
+    },
+    {
+      "beat": "sturm-faellt",
+      "n": 1,
+      "text": "Manche Schiffe fallen auf die Seite, und einige kippen ganz um.",
+      "verdict": "supported",
+      "reason": "Polybius 8.8"
+    },
+    {
+      "beat": "sturm-faellt",
+      "n": 2,
+      "text": "Die meisten schlagen mit dem Bug tief ins Meer und laufen voll Wasser.",
+      "verdict": "supported",
+      "reason": "Polybius 8.8"
+    },
+    {
+      "beat": "sturm-faellt",
+      "n": 3,
+      "text": "Marcellus ist fast verzweifelt, aber einen Scherz macht er noch.",
+      "verdict": "supported",
+      "reason": "Polybius 8.8"
+    },
+    {
+      "beat": "sturm-faellt",
+      "n": 4,
+      "text": "Archimedes schöpfe mit seinen Schiffen das Meer aus, sagt er, und seine Harfen habe er aus dem Haus geprügelt, weil sie nicht eingeladen waren.",
+      "verdict": "supported",
+      "reason": "Polybius 8.8"
+    },
+    {
+      "beat": "sturm-land",
+      "n": 1,
+      "text": "An der Landmauer ergeht es Appius nicht besser.",
+      "verdict": "supported",
+      "reason": "Polybius 8.9"
+    },
+    {
+      "beat": "sturm-land",
+      "n": 2,
+      "text": "Seine Männer werden schon weit vor der Mauer getroffen, und wer sie erreicht, den hebt eine dieser Hände mitsamt der Rüstung in die Luft und lässt ihn fallen.",
+      "verdict": "supported",
+      "reason": "Polybius 8.9"
+    },
+    {
+      "beat": "sturm-land",
+      "n": 3,
+      "text": "Von da an wagen die Römer keinen Sturm mehr.",
+      "verdict": "supported",
+      "reason": "Polybius 8.9"
+    },
+    {
+      "beat": "sturm-land",
+      "n": 4,
+      "text": "Sie sind sicher, dass sie die Stadt nehmen könnten, wenn nur dieser eine alte Mann nicht wäre.",
+      "verdict": "supported",
+      "reason": "Polybius 8.9"
+    },
+    {
+      "beat": "sturm-spiegel",
+      "n": 1,
+      "text": "Dass Archimedes mit einem Spiegel ein Schiff in Brand gesetzt habe, steht erst in viel späteren Berichten.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p263"
+    },
+    {
+      "beat": "sturm-spiegel",
+      "n": 2,
+      "text": "An die eiserne Hand dagegen glaubt schon Polybius, der keine hundert Jahre nach der Belagerung geschrieben hat.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p263, Polybius 8.8"
+    },
+    {
+      "beat": "hunger-plan",
+      "n": 1,
+      "text": "Wenn die Stadt nicht zu stürmen ist, dann soll der Hunger sie besiegen.",
+      "verdict": "supported",
+      "reason": "Polybius 8.9"
+    },
+    {
+      "beat": "hunger-plan",
+      "n": 2,
+      "text": "Appius bleibt mit zwei Dritteln des Heeres vor Syrakus und sperrt die Zufahrt zu Land und zu Wasser.",
+      "verdict": "supported",
+      "reason": "Polybius 8.9"
+    },
+    {
+      "beat": "hunger-plan",
+      "n": 3,
+      "text": "Marcellus zieht mit dem Rest los und holt sich die Städte zurück, die zu Karthago übergegangen sind.",
+      "verdict": "supported",
+      "reason": "Polybius 8.9, Livy 24.35 [1]"
+    },
+    {
+      "beat": "hunger-plan",
+      "n": 4,
+      "text": "Megara zerstört er, um die anderen abzuschrecken.",
+      "verdict": "supported",
+      "reason": "Livy 24.35 [2]"
+    },
+    {
+      "beat": "hunger-karthago",
+      "n": 1,
+      "text": "Doch nun setzt Karthago alles auf diese Insel.",
+      "verdict": "supported",
+      "reason": "Livy 24.35 [5], 24.36 [4]"
+    },
+    {
+      "beat": "hunger-karthago",
+      "n": 2,
+      "text": "Fünfundzwanzigtausend Mann zu Fuß, dreitausend Reiter und zwölf Elefanten landen unter dem Feldherrn Himilko, und in wenigen Tagen fällt ihnen Agrigent zu.",
+      "verdict": "supported",
+      "reason": "Livy 24.35 [3], [6]"
+    },
+    {
+      "beat": "hunger-karthago",
+      "n": 3,
+      "text": "Auch die Belagerten schöpfen wieder Mut.",
+      "verdict": "supported",
+      "reason": "Livy 24.35 [6]"
+    },
+    {
+      "beat": "hunger-karthago",
+      "n": 4,
+      "text": "Hippokrates schleicht sich nachts mit zehntausend Mann aus der Stadt, um sich mit Himilko zu verbinden, und in vielen Städten hofft man schon, dass die Römer bald von der Insel vertrieben sind.",
+      "verdict": "supported",
+      "reason": "Livy 24.35 [6]-[8]"
+    },
+    {
+      "beat": "henna-theater",
+      "n": 1,
+      "text": "Eine dieser Städte ist Henna.",
+      "verdict": "supported",
+      "reason": "Livy 24.37 [1]-[2]"
+    },
+    {
+      "beat": "henna-theater",
+      "n": 2,
+      "text": "Hoch oben auf einem Felsen mitten auf der Insel, fürchtet der römische Kommandant, dass die Bürger ihn an Karthago verraten.",
+      "verdict": "supported",
+      "reason": "Livy 24.37 [2]-[3], 24.38 [3], 24.39 [8]"
+    },
+    {
+      "beat": "henna-theater",
+      "n": 3,
+      "text": "Tatsächlich haben ihre Anführer das schon verabredet.",
+      "verdict": "supported",
+      "reason": "Livy 24.37 [5]"
+    },
+    {
+      "beat": "henna-theater",
+      "n": 4,
+      "text": "Als sie die Schlüssel der Stadt verlangen, bittet er darum, dass darüber das ganze Volk entscheidet.",
+      "verdict": "supported",
+      "reason": "Livy 24.37 [7], [11]"
+    },
+    {
+      "beat": "henna-theater",
+      "n": 5,
+      "text": "Die Menschen kommen ohne Waffen ins Theater, und ringsum stehen seine Soldaten und warten auf ein Zeichen.",
+      "verdict": "supported",
+      "reason": "Livy 24.38 [6]-[9], 24.39 [1]-[3]"
+    },
+    {
+      "beat": "henna-toga",
+      "n": 1,
+      "text": "Mit der Toga gibt er das Zeichen.",
+      "verdict": "supported",
+      "reason": "Livy 24.39 [3]-[4]"
+    },
+    {
+      "beat": "henna-toga",
+      "n": 2,
+      "text": "Von oben stürmen die Soldaten in die Menge, und andere versperren unten die Ausgänge.",
+      "verdict": "supported",
+      "reason": "Livy 24.39 [4]"
+    },
+    {
+      "beat": "henna-toga",
+      "n": 3,
+      "text": "Danach morden sie in der ganzen Stadt weiter.",
+      "verdict": "supported",
+      "reason": "Livy 24.39 [6]"
+    },
+    {
+      "beat": "henna-toga",
+      "n": 4,
+      "text": "Marcellus verurteilt das nicht, weil er hofft, dass die Angst nun auch die anderen Städte zum Gehorsam zwingt.",
+      "verdict": "supported",
+      "reason": "Livy 24.39 [7]"
+    },
+    {
+      "beat": "henna-folge",
+      "n": 1,
+      "text": "Das Gegenteil geschieht.",
+      "verdict": "supported",
+      "reason": "Livy 24.39 [9]"
+    },
+    {
+      "beat": "henna-folge",
+      "n": 2,
+      "text": "Die Nachricht läuft in kaum einem Tag über ganz Sizilien, und Städte, die bisher gezögert haben, gehen jetzt zu Karthago über.",
+      "verdict": "supported",
+      "reason": "Livy 24.39 [8]-[9]"
+    },
+    {
+      "beat": "henna-folge",
+      "n": 3,
+      "text": "Rom hat eine Festung behalten und dafür andere Städte verloren.",
+      "verdict": "supported",
+      "reason": "Livy 24.39 [7], [9]"
+    },
+    {
+      "beat": "maenner-bitte",
+      "n": 1,
+      "text": "Auf Sizilien stehen auch Männer, die nichts lieber wollen als kämpfen und es nicht dürfen.",
+      "verdict": "supported",
+      "reason": "Livy 25.6 [17]-[21]"
+    },
+    {
+      "beat": "maenner-bitte",
+      "n": 2,
+      "text": "Es sind die Überlebenden von Cannae, die Rom zur Strafe auf die Insel geschickt hat.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p218, Livy 25.6 [17]-[18]"
+    },
+    {
+      "beat": "maenner-bitte",
+      "n": 3,
+      "text": "Sie bitten Marcellus um die schwerste und gefährlichste Aufgabe, die er hat.",
+      "verdict": "supported",
+      "reason": "Livy 25.6 [23]"
+    },
+    {
+      "beat": "maenner-bitte",
+      "n": 4,
+      "text": "Sogar Sklaven, sagen sie, dürfen für Rom kämpfen und bekommen dafür die Freiheit.",
+      "verdict": "supported",
+      "reason": "Livy 25.6 [21]-[22]"
+    },
+    {
+      "beat": "maenner-bitte",
+      "n": 5,
+      "text": "Dann fallen sie vor ihm auf die Knie.",
+      "verdict": "supported",
+      "reason": "Livy 25.7 [1]"
+    },
+    {
+      "beat": "maenner-antwort",
+      "n": 1,
+      "text": "Marcellus fragt in Rom nach, und die Antwort ist hart.",
+      "verdict": "supported",
+      "reason": "Livy 25.7 [1]-[4]"
+    },
+    {
+      "beat": "maenner-antwort",
+      "n": 2,
+      "text": "Wer seine Kameraden bei Cannae im Stich gelassen habe, dem müsse man den Staat nicht anvertrauen.",
+      "verdict": "supported",
+      "reason": "Livy 25.7 [3]"
+    },
+    {
+      "beat": "maenner-antwort",
+      "n": 3,
+      "text": "Er könne sie einsetzen, wenn er das für richtig halte, aber keiner von ihnen darf nach Italien zurück, solange der Feind dort steht.",
+      "verdict": "supported",
+      "reason": "Livy 25.7 [4]"
+    },
+    {
+      "beat": "mauer-steine",
+      "n": 1,
+      "text": "Syrakus hält weiter aus, denn aus Karthago kommen immer wieder Lebensmittel in den Hafen.",
+      "verdict": "supported",
+      "reason": "Livy 25.23 [3]"
+    },
+    {
+      "beat": "mauer-steine",
+      "n": 2,
+      "text": "Dann hilft den Römern eine Kleinigkeit.",
+      "verdict": "supported",
+      "reason": "Transition, borne out by 25.23 [11]-[12]"
+    },
+    {
+      "beat": "mauer-steine",
+      "n": 3,
+      "text": "Beide Seiten verhandeln über einen Gefangenen und treffen sich dazu mehrmals bei einem Turm, dicht an der Mauer.",
+      "verdict": "supported",
+      "reason": "Livy 25.23 [8]-[11]"
+    },
+    {
+      "beat": "mauer-steine",
+      "n": 4,
+      "text": "Während die anderen reden, sieht sich ein Römer diese Mauer genauer an.",
+      "verdict": "supported",
+      "reason": "Livy 25.23 [11]"
+    },
+    {
+      "beat": "mauer-steine",
+      "n": 5,
+      "text": "Er zählt die Steine, schätzt, wie hoch jeder von ihnen ist, und rechnet.",
+      "verdict": "supported",
+      "reason": "Livy 25.23 [11]-[12]"
+    },
+    {
+      "beat": "mauer-fest",
+      "n": 1,
+      "text": "An dieser Stelle ist die Mauer niedriger, als alle geglaubt haben, und gewöhnliche Leitern würden reichen.",
+      "verdict": "supported",
+      "reason": "Livy 25.23 [12]"
+    },
+    {
+      "beat": "mauer-fest",
+      "n": 2,
+      "text": "Weil die Stelle aber besonders gut bewacht wird, muss Marcellus auf eine Gelegenheit warten, und die bringt ihm ein Überläufer.",
+      "verdict": "supported",
+      "reason": "Livy 25.23 [13]-[14]"
+    },
+    {
+      "beat": "mauer-fest",
+      "n": 3,
+      "text": "In Syrakus feiert man drei Tage lang das Fest der Diana, berichtet er.",
+      "verdict": "supported",
+      "reason": "Livy 25.23 [14]"
+    },
+    {
+      "beat": "mauer-fest",
+      "n": 4,
+      "text": "Weil es sonst an vielem fehlt, hat Epikydes dem ganzen Volk reichlich Wein ausgeben lassen.",
+      "verdict": "supported",
+      "reason": "Livy 25.23 [14]"
+    },
+    {
+      "beat": "mauer-nacht",
+      "n": 1,
+      "text": "In der Nacht schleichen ungefähr tausend ausgesuchte Männer in einer langen, dünnen Reihe zur Mauer.",
+      "verdict": "supported",
+      "reason": "Livy 25.23 [15]-[16]"
+    },
+    {
+      "beat": "mauer-nacht",
+      "n": 2,
+      "text": "Die Ersten steigen lautlos hinauf, und ihr Mut steckt die Zögernden an.",
+      "verdict": "supported",
+      "reason": "Livy 25.23 [17]"
+    },
+    {
+      "beat": "mauer-nacht",
+      "n": 3,
+      "text": "In den Türmen finden sie viele Wachen betrunken oder schlafend.",
+      "verdict": "supported",
+      "reason": "Livy 25.24 [2]"
+    },
+    {
+      "beat": "mauer-nacht",
+      "n": 4,
+      "text": "Dann bläst oben eine Trompete, und auf einmal glauben die übrigen Wächter, dass schon alles verloren ist.",
+      "verdict": "supported",
+      "reason": "Livy 25.24 [3]-[5]"
+    },
+    {
+      "beat": "mauer-nacht",
+      "n": 5,
+      "text": "Manche springen vor Angst von der Mauer.",
+      "verdict": "supported",
+      "reason": "Livy 25.24 [5]"
+    },
+    {
+      "beat": "mauer-nacht",
+      "n": 6,
+      "text": "Die Stadt aber ist so groß, dass viele Bürger gar nicht merken, was geschieht.",
+      "verdict": "supported",
+      "reason": "Livy 25.24 [6]"
+    },
+    {
+      "beat": "mauer-weint",
+      "n": 1,
+      "text": "Am Morgen zieht Marcellus durch das aufgebrochene Tor ein und steht auf der Höhe über der Stadt.",
+      "verdict": "supported",
+      "reason": "Livy 25.24 [7] [11]"
+    },
+    {
+      "beat": "mauer-weint",
+      "n": 2,
+      "text": "Unter ihm liegt Syrakus, damals vielleicht die schönste Stadt von allen.",
+      "verdict": "supported",
+      "reason": "Livy 25.24 [11]"
+    },
+    {
+      "beat": "mauer-weint",
+      "n": 3,
+      "text": "Es heißt, dass er weint.",
+      "verdict": "supported",
+      "reason": "Livy 25.24 [11]"
+    },
+    {
+      "beat": "mauer-weint",
+      "n": 4,
+      "text": "Er weint aus Freude über seinen Erfolg, und er weint um den alten Ruhm dieser Stadt, die in einer Stunde in Flammen stehen könnte.",
+      "verdict": "supported",
+      "reason": "Livy 25.24 [11] [14]"
+    },
+    {
+      "beat": "mauer-beute",
+      "n": 1,
+      "text": "Noch hat er nur die äußeren Stadtteile.",
+      "verdict": "supported",
+      "reason": "Livy 25.24 [14], 25.25 [1], [5]"
+    },
+    {
+      "beat": "mauer-beute",
+      "n": 2,
+      "text": "Achradina, das Viertel am Meer, hat eine eigene Mauer, und dort stehen römische Überläufer, die keine Gnade zu erwarten haben und jedes Gespräch verhindern.",
+      "verdict": "supported",
+      "reason": "Livy 25.25 [1], 24.34 [4]"
+    },
+    {
+      "beat": "mauer-beute",
+      "n": 3,
+      "text": "Zwei andere Stadtteile bitten ihn um Schonung.",
+      "verdict": "supported",
+      "reason": "Livy 25.25 [6]"
+    },
+    {
+      "beat": "mauer-beute",
+      "n": 4,
+      "text": "Er verbietet seinen Soldaten, einen freien Menschen zu verletzen, und erlaubt ihnen, alles andere mitzunehmen.",
+      "verdict": "supported",
+      "reason": "Livy 25.25 [7]"
+    },
+    {
+      "beat": "pest-heere",
+      "n": 1,
+      "text": "Während Marcellus Achradina belagert, rücken von außen Himilko und Hippokrates mit Karthagos Heer heran.",
+      "verdict": "supported",
+      "reason": "Livy 25.26 [2]-[3]"
+    },
+    {
+      "beat": "pest-heere",
+      "n": 2,
+      "text": "Nun sitzt er selbst zwischen zwei Feinden.",
+      "verdict": "supported",
+      "reason": "Livy 25.26 [3]-[4]"
+    },
+    {
+      "beat": "pest-heere",
+      "n": 3,
+      "text": "Ihren ersten Angriff wehren die Römer ab.",
+      "verdict": "supported",
+      "reason": "Livy 25.26 [5]"
+    },
+    {
+      "beat": "pest-heere",
+      "n": 4,
+      "text": "Dann bricht in der unerträglichen Hitze des Herbstes eine Seuche aus, und vor der Stadt wütet sie noch viel schlimmer als in ihr.",
+      "verdict": "supported",
+      "reason": "Livy 25.26 [7], [12]"
+    },
+    {
+      "beat": "pest-ende",
+      "n": 1,
+      "text": "Sie trifft beide Lager.",
+      "verdict": "supported",
+      "reason": "Livy 25.26 [7]"
+    },
+    {
+      "beat": "pest-ende",
+      "n": 2,
+      "text": "Marcellus bringt seine Kranken in den Schatten der Häuser, doch das Heer Karthagos liegt draußen und kann nirgendwohin.",
+      "verdict": "supported",
+      "reason": "Livy 25.26 [14]-[15]"
+    },
+    {
+      "beat": "pest-ende",
+      "n": 3,
+      "text": "Als die Sizilier das merken, schleichen sie sich nach Hause in ihre Städte.",
+      "verdict": "supported",
+      "reason": "Livy 25.26 [13]"
+    },
+    {
+      "beat": "pest-ende",
+      "n": 4,
+      "text": "Am Ende begräbt niemand mehr die Toten.",
+      "verdict": "supported",
+      "reason": "Livy 25.26 [10]"
+    },
+    {
+      "beat": "pest-ende",
+      "n": 5,
+      "text": "Die Karthager sterben bis zum letzten Mann, und mit ihnen Himilko und Hippokrates.",
+      "verdict": "supported",
+      "reason": "Livy 25.26 [14]"
+    },
+    {
+      "beat": "pest-ende",
+      "n": 6,
+      "text": "Ein ganzes Heer ist verschwunden, vernichtet von einer Krankheit.",
+      "verdict": "supported",
+      "reason": "Livy 25.26 [13]-[14]"
+    },
+    {
+      "beat": "flotte-wendet",
+      "n": 1,
+      "text": "Nun hängt alles an der Flotte.",
+      "verdict": "supported",
+      "reason": "Livy 25.27 [2], [5], [13]"
+    },
+    {
+      "beat": "flotte-wendet",
+      "n": 2,
+      "text": "Karthago schickt hundertdreißig Kriegsschiffe und siebenhundert Frachter, die stärkste Flotte, die es in diesem Krieg aussendet.",
+      "verdict": "supported",
+      "reason": "Livy 25.27 [4], Hoyos c11.2"
+    },
+    {
+      "beat": "flotte-wendet",
+      "n": 3,
+      "text": "Marcellus hat weniger Schiffe und fährt ihr trotzdem entgegen.",
+      "verdict": "supported",
+      "reason": "Livy 25.27 [9]"
+    },
+    {
+      "beat": "flotte-wendet",
+      "n": 4,
+      "text": "Mehrere Tage liegen sich beide am Kap Pachynos gegenüber und warten darauf, dass der Wind nachlässt.",
+      "verdict": "supported",
+      "reason": "Livy 25.27 [10]-[11]"
+    },
+    {
+      "beat": "flotte-wendet",
+      "n": 5,
+      "text": "Als die Römer endlich auf ihn zuhalten, dreht der Admiral Bomilkar ab und segelt nach Tarent.",
+      "verdict": "supported",
+      "reason": "Livy 25.27 [12]"
+    },
+    {
+      "beat": "flotte-wendet",
+      "n": 6,
+      "text": "Warum er das getan hat, weiß niemand.",
+      "verdict": "supported",
+      "reason": "Livy 25.27 [12]"
+    },
+    {
+      "beat": "ende-tor",
+      "n": 1,
+      "text": "Für Syrakus ist es das Ende.",
+      "verdict": "supported",
+      "reason": "Livy 25.30 [10], 25.31 [2]"
+    },
+    {
+      "beat": "ende-tor",
+      "n": 2,
+      "text": "Ein spanischer Söldnerführer namens Moericus, der einen Abschnitt der Hafenmauer bewacht, verständigt sich heimlich mit Marcellus.",
+      "verdict": "supported",
+      "reason": "Livy 25.27 [7], 25.30 [2]-[6]"
+    },
+    {
+      "beat": "ende-tor",
+      "n": 3,
+      "text": "Vor Tagesanbruch öffnet er den Römern dort ein Tor.",
+      "verdict": "supported",
+      "reason": "Livy 25.30 [7]-[8]"
+    },
+    {
+      "beat": "ende-tor",
+      "n": 4,
+      "text": "Kurz darauf ist die Insel am Hafen gefallen, und die übrige Stadt gibt auf.",
+      "verdict": "supported",
+      "reason": "Livy 25.30 [10], 25.31 [2]"
+    },
+    {
+      "beat": "ende-archimedes",
+      "n": 1,
+      "text": "Marcellus überlässt die Stadt seinen Soldaten zur Plünderung.",
+      "verdict": "supported",
+      "reason": "Livy 25.31 [8]"
+    },
+    {
+      "beat": "ende-archimedes",
+      "n": 2,
+      "text": "Während sie durch die Straßen laufen, sitzt Archimedes über Figuren, die er in den Staub gezeichnet hat, und achtet auf nichts anderes.",
+      "verdict": "supported",
+      "reason": "Livy 25.31 [9]"
+    },
+    {
+      "beat": "ende-archimedes",
+      "n": 3,
+      "text": "Ein Soldat, der nicht weiß, wen er vor sich hat, tötet ihn.",
+      "verdict": "supported",
+      "reason": "Livy 25.31 [9]"
+    },
+    {
+      "beat": "ende-ehre",
+      "n": 1,
+      "text": "Marcellus ist betroffen, als er davon hört.",
+      "verdict": "supported",
+      "reason": "Livy 25.31 [10]"
+    },
+    {
+      "beat": "ende-ehre",
+      "n": 2,
+      "text": "Er sorgt für das Begräbnis und lässt die Verwandten des Archimedes suchen, um sie zu ehren und zu schützen.",
+      "verdict": "supported",
+      "reason": "Livy 25.31 [10]"
+    },
+    {
+      "beat": "ende-ehre",
+      "n": 3,
+      "text": "Dann lässt er die Statuen und Gemälde von Syrakus nach Rom bringen.",
+      "verdict": "supported",
+      "reason": "Livy 25.40 [1]"
+    },
+    {
+      "beat": "ende-ehre",
+      "n": 4,
+      "text": "Damit beginnt dort die Bewunderung für die griechische Kunst, und auch die Gewohnheit, sie überall zu rauben.",
+      "verdict": "supported",
+      "reason": "Livy 25.40 [2]"
+    },
+    {
+      "beat": "bilanz",
+      "n": 1,
+      "text": "Rom hat Syrakus wieder in der Hand, und Karthago hat bei dem Versuch, es zu retten, ein ganzes Heer verloren.",
+      "verdict": "supported",
+      "reason": "Livy 25.26 [14], 25.30 [8]-[12]"
+    },
+    {
+      "beat": "bilanz",
+      "n": 2,
+      "text": "Hannibal aber hat unterdessen in Italien selbst nach einer Hafenstadt gegriffen.",
+      "verdict": "supported",
+      "reason": "Livy 24.13 [5], 25.8 [11]"
+    },
+    {
+      "beat": "bilanz",
+      "n": 3,
+      "text": "In Tarent schleichen sich junge Männer nachts aus der Stadt, und sie sagen, dass sie auf die Jagd gehen.",
+      "verdict": "supported",
+      "reason": "Livy 25.8 [4], Polybius 8.25 [4]"
+    }
+  ]
+}

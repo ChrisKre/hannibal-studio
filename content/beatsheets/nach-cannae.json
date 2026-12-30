@@ -1,13 +1,19 @@
 {
   "episode": "nach-cannae",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-30",
   "language": "de",
-  "covers": "Die ganze Folge 11 in elf Szenen. Entstanden zusammen mit dem ersten Skriptentwurf (nach-cannae-a), weil der Owner am 29. Dezember gebeten hat, die Folgen der Reihe nach zu schreiben und sie danach gemeinsam zu verfeinern.",
+  "covers": "Die ganze Folge in 12 Szenen, neu gebaut nach den zehn Regeln des Erzählers. Entstanden zusammen mit dem Skript nach-cannae-b.",
   "archetype": "aftermath",
   "why": "Die Schlacht ist gewonnen, und jetzt wartet Hannibal auf ein einziges Wort: Frieden. Jede Szene zeigt jemanden, der es sagen könnte und es nicht sagt.",
   "stakes": "Ob Rom den Krieg nach seiner schlimmsten Niederlage überhaupt weiterführt.",
   "viewer_knows": [
+    {
+      "what": "NICHT sagen: was aus Capua und aus den Männern von Cannae wird.",
+      "facts": [
+        "goldsworthy-survivors-sent-to-sicily"
+      ]
+    },
     {
       "what": "Hannibal sitzt in Cannae und feilscht, während Rom ihn schon vor den Mauern erwartet.",
       "facts": [
@@ -16,16 +22,11 @@
       "until": "rom"
     },
     {
-      "what": "Die Gesandten aus Makedonien wollen zu Hannibal. Der Prätor weiß es nicht.",
+      "what": "In Nola stehen die Römer hinter drei Toren bereit. Hannibal weiß es nicht.",
       "facts": [
-        "livy-xenophanes-fools-the-praetor"
-      ]
-    },
-    {
-      "what": "NICHT sagen: was aus Capua und aus den Männern von Cannae wird.",
-      "facts": [
-        "goldsworthy-survivors-sent-to-sicily"
-      ]
+        "livy-marcellus-sallies-from-nola"
+      ],
+      "until": "nola"
     }
   ],
   "arcs": [
@@ -37,19 +38,19 @@
   ],
   "blocks": [
     {
-      "id": "der-abend",
-      "place": "In Hannibals Lager, am Abend der Schlacht",
+      "id": "maharbal",
+      "place": "Auf dem Schlachtfeld, am Abend",
       "chain": [
         {
           "link": "start",
-          "what": "Alle raten Hannibal zur Ruhe",
+          "what": "Maharbal will mit den Reitern sofort nach Rom",
           "facts": [
             "maharbal-know-how-to-conquer"
           ]
         },
         {
           "link": "but",
-          "what": "Maharbal will sofort nach Rom",
+          "what": "Hannibal braucht Zeit zum Nachdenken",
           "facts": [
             "maharbal-know-how-to-conquer"
           ]
@@ -58,264 +59,309 @@
       "disputed": {
         "facts": [
           "maharbal-know-how-to-conquer",
-          "goldsworthy-maharbal-scene-doubted",
-          "goldsworthy-march-on-rome-open"
+          "goldsworthy-maharbal-scene-doubted"
         ],
-        "how": "Erzählt als Livius' Szene, danach Goldsworthys Zweifel mit Namen. Den Streit über den Marsch auf Rom erzählt die Szene die-frage."
+        "how": "Das Skript sagt, dass das Gespräch wahrscheinlich erfunden ist."
       },
       "hook": {
-        "what": "Warum marschiert Hannibal nicht nach Rom?",
+        "what": "War das der Tag, der Rom gerettet hat?",
         "facts": [
-          "goldsworthy-march-on-rome-open"
+          "maharbal-know-how-to-conquer",
+          "goldsworthy-maharbal-scene-doubted"
         ]
       }
     },
     {
-      "id": "das-feld",
-      "place": "Auf dem Schlachtfeld",
+      "id": "der-weg-nach-rom",
+      "place": "In Apulien",
       "chain": [
         {
           "link": "start",
-          "what": "Die Sieger sehen, was sie getan haben",
+          "what": "Der Weg nach Rom ist frei",
           "facts": [
-            "livy-field-the-next-day"
-          ]
-        },
-        {
-          "link": "therefore",
-          "what": "Hannibal lässt begraben, vielleicht auch Paullus",
-          "facts": [
-            "livy-hannibal-buries-his-dead"
-          ]
-        }
-      ],
-      "disputed": {
-        "facts": [
-          "livy-hannibal-buries-his-dead"
-        ],
-        "how": "Umstritten ist nur, wie viele Tote Hannibal hatte. Die Zahl steht in Folge 10, hier sagt das Skript keine."
-      },
-      "hook": {
-        "what": "Einige schreiben es, sicher ist es nicht",
-        "facts": [
-          "livy-hannibal-buries-his-dead"
-        ]
-      }
-    },
-    {
-      "id": "das-schwert",
-      "place": "In Canusium",
-      "chain": [
-        {
-          "link": "start",
-          "what": "Junge Adlige wollen fliehen",
-          "facts": [
-            "livy-scipio-draws-his-sword"
+            "goldsworthy-maharbal-scene-doubted",
+            "hoyos-blockade-would-have-worked",
+            "hoyos-army-to-rome-in-three-weeks"
           ]
         },
         {
           "link": "but",
-          "what": "Einer hält ihnen das Schwert über den Kopf",
+          "what": "Eine Belagerung würde Hannibal festhalten",
           "facts": [
-            "livy-scipio-draws-his-sword"
-          ]
-        }
-      ],
-      "disputed": {
-        "facts": [
-          "son-saves-father"
-        ],
-        "how": "Das Skript sagt: soll er seinen Vater gerettet haben. Die andere Fassung steht in Folge 5."
-      },
-      "hook": {
-        "what": "Es ist Publius Scipio",
-        "facts": [
-          "livy-young-scipio-at-canusium"
-        ]
-      }
-    },
-    {
-      "id": "rom",
-      "place": "In Rom",
-      "chain": [
-        {
-          "link": "start",
-          "what": "Rom hält alles für verloren",
-          "facts": [
-            "livy-rome-believes-all-lost"
-          ]
-        },
-        {
-          "link": "but",
-          "what": "Fabius hat einen Plan",
-          "facts": [
-            "livy-fabius-calms-rome-after-cannae"
-          ]
-        },
-        {
-          "link": "therefore",
-          "what": "Rom trauert, opfert und rüstet wieder",
-          "facts": [
-            "livy-mourning-limited-to-thirty-days",
-            "livy-vestals-and-buried-alive",
-            "livy-slaves-armed-after-cannae"
-          ]
-        }
-      ],
-      "hook": {
-        "what": "Willst du für uns kämpfen?",
-        "facts": [
-          "livy-slaves-armed-after-cannae"
-        ]
-      }
-    },
-    {
-      "id": "der-preis",
-      "place": "Zwischen Hannibals Lager und dem Senat",
-      "chain": [
-        {
-          "link": "start",
-          "what": "Hannibal wartet darauf, dass Rom um Frieden bittet",
-          "facts": [
-            "goldsworthy-carthalo-hints-at-peace"
-          ]
-        },
-        {
-          "link": "but",
-          "what": "Carthalo wird weggeschickt",
-          "facts": [
-            "livy-carthalo-turned-away"
-          ]
-        },
-        {
-          "link": "but",
-          "what": "Rom kauft nicht einmal die eigenen Leute frei",
-          "facts": [
-            "livy-senate-refuses-the-ransom"
-          ]
-        },
-        {
-          "link": "therefore",
-          "what": "Hannibals Freude schlägt um",
-          "facts": [
-            "polybius-hannibal-struck-by-rome"
-          ]
-        }
-      ],
-      "hook": {
-        "what": "Sein Schrecken ist größer als vorher seine Freude",
-        "facts": [
-          "polybius-hannibal-struck-by-rome"
-        ]
-      }
-    },
-    {
-      "id": "die-frage",
-      "place": "Auf der Straße nach Rom",
-      "chain": [
-        {
-          "link": "start",
-          "what": "Fünf Tage reichen nicht",
-          "facts": [
+            "goldsworthy-march-on-rome-open",
             "goldsworthy-rome-too-far-for-cavalry"
           ]
         },
         {
-          "link": "but",
-          "what": "Drei Wochen hätten gereicht, sagt Hoyos",
+          "link": "therefore",
+          "what": "Er wartet darauf, dass Rom verhandelt",
           "facts": [
-            "hoyos-army-to-rome-in-three-weeks",
-            "hoyos-blockade-would-have-worked"
+            "goldsworthy-hundred-thousand-lost",
+            "goldsworthy-carthalo-hints-at-peace",
+            "goldsworthy-march-on-rome-open"
           ]
         }
       ],
       "disputed": {
         "facts": [
           "hoyos-blockade-would-have-worked",
-          "goldsworthy-march-on-rome-open"
+          "goldsworthy-march-on-rome-open",
+          "goldsworthy-maharbal-scene-doubted"
         ],
-        "how": "Beide Historiker mit Namen. Das Skript entscheidet nicht."
+        "how": "Die Gründe dafür und dagegen stehen nebeneinander. Es wird nicht entschieden."
       },
       "hook": {
-        "what": "Darauf gibt es keine Antwort",
+        "what": "Rom müsste jetzt verhandeln",
         "facts": [
-          "goldsworthy-march-on-rome-open"
+          "goldsworthy-hundred-thousand-lost",
+          "goldsworthy-carthalo-hints-at-peace"
         ]
       }
     },
     {
-      "id": "die-heimkehr",
-      "place": "Vor den Toren Roms",
+      "id": "der-morgen-danach",
+      "place": "Auf dem Schlachtfeld und in den Lagern",
       "chain": [
         {
           "link": "start",
-          "what": "Dem geschlagenen Konsul danken sie",
+          "what": "Selbst den Siegern graut vor dem Schlachtfeld",
           "facts": [
-            "goldsworthy-varro-thanked"
+            "livy-field-the-next-day",
+            "maharbal-know-how-to-conquer",
+            "goldsworthy-camps-surrender"
           ]
         },
         {
           "link": "but",
-          "what": "Seine Soldaten müssen nach Sizilien",
+          "what": "Nur wenige brechen in der Nacht mit Tuditanus aus dem Lager aus",
           "facts": [
-            "goldsworthy-survivors-sent-to-sicily"
+            "livy-tuditanus-breaks-out",
+            "livy-senate-refuses-the-ransom"
           ]
         }
       ],
       "hook": {
-        "what": "Merk dir diese Männer",
+        "what": "Wohin gehen die Überlebenden?",
         "facts": [
-          "goldsworthy-survivors-sent-to-sicily"
+          "livy-tuditanus-breaks-out",
+          "livy-senate-refuses-the-ransom"
+        ]
+      }
+    },
+    {
+      "id": "canusium",
+      "place": "Canusium",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die Überlebenden sammeln sich",
+          "facts": [
+            "livy-busa-of-canusium",
+            "livy-young-scipio-at-canusium",
+            "goldsworthy-maharbal-scene-doubted"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Junge Adlige wollen Rom verlassen",
+          "facts": [
+            "livy-scipio-draws-his-sword",
+            "livy-young-scipio-at-canusium"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Der junge Scipio zwingt sie mit dem Schwert zum Eid",
+          "facts": [
+            "livy-scipio-draws-his-sword",
+            "son-saves-father"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Es gibt wieder etwas wie ein Heer",
+        "facts": [
+          "livy-varro-gathers-the-survivors",
+          "goldsworthy-maharbal-scene-doubted"
+        ]
+      }
+    },
+    {
+      "id": "rom",
+      "place": "Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Rom hält das ganze Heer für vernichtet",
+          "facts": [
+            "livy-rome-believes-all-lost",
+            "livy-fabius-calms-rome-after-cannae"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Fabius bringt Ordnung in die Stadt",
+          "facts": [
+            "livy-fabius-calms-rome-after-cannae",
+            "fabius-refuses-battle"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Varros Brief sagt, dass Hannibal nicht kommt",
+          "facts": [
+            "livy-varros-letter-from-canusium"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Stadt trauert und stellt zugleich neue Truppen auf",
+          "facts": [
+            "livy-slaves-armed-after-cannae",
+            "goldsworthy-varro-thanked"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Rom denkt nicht an Frieden",
+        "facts": [
+          "livy-slaves-armed-after-cannae",
+          "goldsworthy-varro-thanked"
+        ]
+      }
+    },
+    {
+      "id": "rom-redet-nicht",
+      "place": "Zwischen Cannae und Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal bietet die Gefangenen zum Kauf an und wartet auf ein Friedenswort",
+          "facts": [
+            "livy-hannibal-offers-ransom",
+            "goldsworthy-carthalo-hints-at-peace"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Sein Gesandter muss vor der Stadt umkehren",
+          "facts": [
+            "livy-carthalo-turned-away",
+            "goldsworthy-carthalo-hints-at-peace"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Der Senat lehnt sogar den Freikauf der eigenen Leute ab",
+          "facts": [
+            "livy-senate-refuses-the-ransom",
+            "polybius-hannibal-struck-by-rome"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Hannibal erschrickt über diesen Gegner",
+        "facts": [
+          "livy-senate-refuses-the-ransom",
+          "polybius-hannibal-struck-by-rome"
         ]
       }
     },
     {
       "id": "capua",
-      "place": "In Capua",
+      "place": "Capua",
       "chain": [
         {
           "link": "start",
-          "what": "Capua geht zu Hannibal über",
+          "what": "Die zweite Stadt Italiens geht zu Hannibal über",
           "facts": [
-            "capua-treaty"
+            "goldsworthy-march-on-rome-open",
+            "hoyos-capua-treaty-gave-little",
+            "livy-virrius-hopes-to-rule-italy"
           ]
         },
         {
           "link": "but",
-          "what": "Ein junger Mann bringt ein Schwert zum Festmahl mit",
+          "what": "Ein junger Mann sitzt mit einem Schwert unter der Toga an seinem Tisch",
           "facts": [
             "livy-young-calavius-and-the-sword"
           ]
         },
         {
-          "link": "but",
-          "what": "Und am nächsten Tag liegt ein Bürger in Ketten",
+          "link": "therefore",
+          "what": "Sein Vater hält ihn auf",
           "facts": [
-            "livy-decius-magius-taken-away"
+            "livy-young-calavius-and-the-sword"
           ]
         }
       ],
       "hook": {
-        "what": "Da habt ihr eure Freiheit!",
+        "what": "Hannibals Versprechen von Freiheit hält einen Tag",
         "facts": [
+          "livy-hannibal-promises-capua-italy",
           "livy-decius-magius-taken-away"
         ]
       }
     },
     {
-      "id": "nola",
-      "place": "Vor den Mauern von Nola",
+      "id": "der-sueden",
+      "place": "Süditalien",
       "chain": [
         {
           "link": "start",
-          "what": "Der Süden fällt an Hannibal, Stück für Stück",
+          "what": "Rom verliert den größten Teil des Südens",
           "facts": [
+            "hoyos-allies-in-patches",
+            "goldsworthy-war-of-towns",
             "goldsworthy-most-allies-stay"
           ]
         },
         {
           "link": "but",
-          "what": "In Nola wartet Marcellus hinter drei Toren",
+          "what": "Hannibal muss die neuen Freunde beschützen und braucht einen Hafen",
+          "facts": [
+            "livy-ambush-before-naples",
+            "livy-nuceria-starved-and-burnt",
+            "livy-nola-senate-plays-for-time"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Vielleicht ergibt sich Nola",
+        "facts": [
+          "livy-ambush-before-naples",
+          "livy-nuceria-starved-and-burnt"
+        ]
+      }
+    },
+    {
+      "id": "nola",
+      "place": "Nola",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Der Rat hält Hannibal hin und ruft Marcellus",
+          "facts": [
+            "livy-nola-senate-plays-for-time"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Marcellus wartet hinter drei geschlossenen Toren",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hannibal hält das für Angst",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Tore gehen auf",
           "facts": [
             "livy-marcellus-sallies-from-nola"
           ]
@@ -323,81 +369,96 @@
       ],
       "disputed": {
         "facts": [
-          "livy-nola-losses-doubted",
-          "goldsworthy-most-allies-stay"
+          "livy-marcellus-sallies-from-nola"
         ],
-        "how": "Die Größe des Sieges bezweifelt schon Livius, und das Skript sagt es."
+        "how": "Das Skript sagt, dass es vielleicht nur ein kleines Gefecht war."
       },
       "hook": {
-        "what": "Gegen Hannibal nicht zu verlieren war schwer genug",
+        "what": "Hannibal zieht ab",
         "facts": [
+          "livy-marcellus-sallies-from-nola",
           "livy-nola-losses-doubted"
         ]
       }
     },
     {
-      "id": "die-ringe",
-      "place": "Im Rat von Karthago",
+      "id": "der-wald",
+      "place": "In einem Wald in Norditalien",
       "chain": [
         {
           "link": "start",
-          "what": "Mago schüttet die Ringe aus",
+          "what": "Ein römisches Heer marschiert zwischen angesägten Bäumen",
           "facts": [
-            "mago-pours-the-rings"
-          ]
-        },
-        {
-          "link": "but",
-          "what": "Hanno stellt drei Fragen",
-          "facts": [
-            "livy-hanno-asks-mago"
+            "livy-litana-the-falling-forest",
+            "goldsworthy-most-serious-crisis"
           ]
         },
         {
           "link": "therefore",
-          "what": "Es ist noch derselbe Krieg",
+          "what": "Der Wald stürzt auf das Heer",
           "facts": [
-            "livy-hanno-asks-mago"
+            "livy-litana-the-falling-forest",
+            "livy-postumius-skull-cup"
           ]
         }
       ],
       "hook": {
-        "what": "Eilig hat es damit keiner",
+        "what": "Noch immer spricht in Rom niemand von Frieden",
         "facts": [
-          "livy-carthage-votes-reinforcements"
+          "goldsworthy-most-serious-crisis",
+          "livy-peoples-who-went-over"
+        ]
+      }
+    },
+    {
+      "id": "die-ringe",
+      "place": "Karthago",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Mago schüttet die goldenen Ringe aus",
+          "facts": [
+            "mago-pours-the-rings",
+            "livy-pictor-brings-the-oracle"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hanno fragt, was der Sieg gebracht hat",
+          "facts": [
+            "mago-pours-the-rings",
+            "livy-hanno-asks-mago",
+            "livy-hanno-warns-carthage"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Es ist noch genau derselbe Krieg",
+        "facts": [
+          "livy-hanno-asks-mago",
+          "mago-pours-the-rings"
         ]
       }
     },
     {
       "id": "der-koenig",
-      "place": "In Makedonien und in Apulien",
+      "place": "Makedonien",
       "chain": [
         {
           "link": "start",
           "what": "König Philipp schickt Gesandte zu Hannibal",
           "facts": [
-            "livy-xenophanes-fools-the-praetor"
-          ]
-        },
-        {
-          "link": "but",
-          "what": "Die Römer fangen sie ab",
-          "facts": [
-            "livy-xenophanes-fools-the-praetor"
-          ]
-        },
-        {
-          "link": "therefore",
-          "what": "Ihr Anführer lügt, und die Römer zeigen ihm den Weg",
-          "facts": [
-            "livy-xenophanes-fools-the-praetor"
+            "livy-xenophanes-fools-the-praetor",
+            "livy-senate-refuses-the-ransom",
+            "goldsworthy-carthalo-hints-at-peace"
           ]
         }
       ],
       "hook": {
-        "what": "Cliffhanger: Und genau da wollen sie hin",
+        "what": "Kommt das Bündnis zustande?",
         "facts": [
-          "livy-xenophanes-fools-the-praetor"
+          "livy-xenophanes-fools-the-praetor",
+          "livy-senate-refuses-the-ransom"
         ]
       }
     }

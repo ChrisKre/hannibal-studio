@@ -1,31 +1,32 @@
 {
   "episode": "syrakus",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-30",
   "language": "de",
-  "covers": "Die ganze Folge 13 in elf Szenen. Entstanden zusammen mit dem ersten Skriptentwurf (syrakus-a), weil der Owner am 29. Dezember gebeten hat, die Folgen der Reihe nach zu schreiben und sie danach gemeinsam zu verfeinern.",
+  "covers": "Die ganze Folge in 13 Szenen, neu gebaut nach den zehn Regeln des Erzählers. Entstanden zusammen mit dem Skript syrakus-b.",
   "archetype": "duel",
-  "why": "Zwei Männer, die sich nie begegnen: Marcellus mit Heer und Flotte, Archimedes mit einem Stock und dem Staub vor seinen Füßen. Jeder Zug des einen bekommt eine Antwort des anderen.",
+  "why": "Zwei Männer, die sich nie begegnen: Marcellus mit Heer und Flotte, Archimedes hinter seiner Mauer. Jeder Zug des einen bekommt eine Antwort des anderen.",
   "stakes": "Ob Sizilien, und mit ihm das Meer zwischen Karthago und Hannibal, an Karthago geht.",
   "viewer_knows": [
-    {
-      "what": "Der Knoten am Schuh ist ein Vorwand.",
-      "facts": [
-        "livy-dinomenes-and-the-shoe"
-      ],
-      "until": "die-gasse"
-    },
-    {
-      "what": "Den Brief hat Hippokrates selbst geschrieben. Die Soldaten wissen es nicht.",
-      "facts": [
-        "livy-forged-letter-to-marcellus"
-      ]
-    },
     {
       "what": "NICHT sagen: wie Marcellus stirbt und was Hannibal in Tarent gelingt.",
       "facts": [
         "livy-five-young-tarentines"
       ]
+    },
+    {
+      "what": "Den Brief hat Hippokrates selbst geschrieben. Die Soldaten wissen es nicht.",
+      "facts": [
+        "livy-forged-letter-to-marcellus"
+      ],
+      "until": "die-luege"
+    },
+    {
+      "what": "Hinter der Mauer steht für jede Entfernung ein Geschütz bereit. Die Römer wissen es nicht.",
+      "facts": [
+        "archimedes-engines"
+      ],
+      "until": "der-sturm"
     }
   ],
   "arcs": [
@@ -34,164 +35,166 @@
   ],
   "blocks": [
     {
-      "id": "die-hand",
+      "id": "fuenf-tage",
       "place": "Vor der Mauer von Syrakus",
       "chain": [
         {
           "link": "start",
-          "what": "Eine eiserne Hand hebt ein Kriegsschiff aus dem Wasser",
+          "what": "Die Römer rechnen mit fünf Tagen",
           "facts": [
-            "polybius-iron-hand"
+            "polybius-harp-ships",
+            "polybius-five-days-for-syracuse"
           ]
         },
         {
-          "link": "therefore",
-          "what": "Die Römer geben einem einzigen alten Mann die Schuld",
+          "link": "but",
+          "what": "Einen Mann haben sie übersehen",
           "facts": [
+            "livy-one-man-in-syracuse",
+            "polybius-five-days-for-syracuse",
             "polybius-only-one-old-man"
           ]
         }
       ],
       "hook": {
-        "what": "Wer ist dieser alte Mann?",
+        "what": "Aus fünf Tagen werden Jahre",
         "facts": [
-          "livy-one-man-in-syracuse"
+          "livy-one-man-in-syracuse",
+          "polybius-five-days-for-syracuse"
         ]
       }
     },
     {
-      "id": "der-junge",
-      "place": "Im Palast von Syrakus",
+      "id": "der-junge-koenig",
+      "place": "Syrakus und Leontinoi",
       "chain": [
         {
           "link": "start",
-          "what": "Ein Junge wird König",
+          "what": "Der Enkel Hierons hört auf Hannibals Männer",
           "facts": [
-            "livy-hieronymus-dressed-as-a-king"
-          ]
-        },
-        {
-          "link": "but",
-          "what": "Zwei Brüder aus Hannibals Heer sitzen neben ihm",
-          "facts": [
-            "polybius-hippocrates-and-epicydes"
+            "polybius-hippocrates-and-epicydes",
+            "polybius-hieronymus-wants-all-sicily"
           ]
         },
         {
           "link": "therefore",
-          "what": "Syrakus verbündet sich mit Karthago",
+          "what": "Er verbündet sich mit Karthago",
           "facts": [
-            "livy-hieronymus-joins-hannibal"
-          ]
-        }
-      ],
-      "disputed": {
-        "facts": [
-          "livy-hieronymus-dressed-as-a-king",
-          "polybius-hieronymus-only-a-boy"
-        ],
-        "how": "Umstritten ist, wie grausam der Junge war. Das Skript sagt davon nichts. Purpur und Pferde erzählt es mit Livius' Namen."
-      },
-      "hook": {
-        "what": "Der Junge stellt sich gegen fünfzig Jahre Treue",
-        "facts": [
-          "livy-hiero-asks-for-loyalty"
-        ]
-      }
-    },
-    {
-      "id": "die-gasse",
-      "place": "In Leontinoi",
-      "chain": [
-        {
-          "link": "start",
-          "what": "Der König geht durch eine enge Gasse",
-          "facts": [
-            "livy-dinomenes-and-the-shoe"
+            "livy-hieronymus-asks-about-cannae",
+            "livy-hieronymus-joins-hannibal",
+            "polybius-hieronymus-wants-all-sicily"
           ]
         },
         {
           "link": "but",
-          "what": "Ein Wächter hält die Leibwache auf",
+          "what": "In einer engen Gasse wird er ermordet",
           "facts": [
-            "livy-dinomenes-and-the-shoe"
+            "livy-dinomenes-and-the-shoe",
+            "polybius-hieronymus-only-a-boy",
+            "livy-bloody-robe-in-syracuse"
           ]
         }
       ],
-      "disputed": {
-        "facts": [
-          "polybius-hieronymus-only-a-boy"
-        ],
-        "how": "Daraus stammt nur die Zahl der Monate, mit Polybius' Namen."
-      },
       "hook": {
-        "what": "Was wird jetzt aus Syrakus?",
+        "what": "Wem gehört die Stadt jetzt?",
         "facts": [
-          "livy-syracuse-votes-for-peace"
+          "livy-dinomenes-and-the-shoe",
+          "polybius-hieronymus-only-a-boy"
+        ]
+      }
+    },
+    {
+      "id": "die-freie-stadt",
+      "place": "Syrakus",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die Stadt streitet über das Bündnis",
+          "facts": [
+            "livy-hieros-family-wiped-out",
+            "livy-apollonides-warns-syracuse"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Sie entscheidet sich für den Frieden mit Rom",
+          "facts": [
+            "livy-syracuse-votes-for-peace",
+            "polybius-hippocrates-and-epicydes",
+            "livy-cretans-shelter-the-brothers"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Zwei Männer wollen das verhindern",
+        "facts": [
+          "livy-syracuse-votes-for-peace",
+          "polybius-hippocrates-and-epicydes"
         ]
       }
     },
     {
       "id": "die-luege",
-      "place": "Zwischen Leontinoi und Syrakus",
+      "place": "Leontinoi und der Weg nach Syrakus",
       "chain": [
         {
           "link": "start",
-          "what": "Syrakus will Frieden mit Rom",
+          "what": "Marcellus nimmt Leontinoi",
           "facts": [
-            "livy-syracuse-votes-for-peace"
+            "livy-false-news-from-leontini",
+            "livy-cretans-shelter-the-brothers",
+            "livy-marcellus-sallies-from-nola"
           ]
         },
         {
           "link": "but",
-          "what": "Eine falsche Nachricht läuft vor Marcellus her",
+          "what": "Ein falsches Gerücht macht daraus ein Massaker",
           "facts": [
-            "livy-false-news-from-leontini"
-          ]
-        },
-        {
-          "link": "but",
-          "what": "Ein gefälschter Brief macht die Söldner wütend",
-          "facts": [
+            "livy-false-news-from-leontini",
             "livy-forged-letter-to-marcellus"
           ]
         },
         {
           "link": "therefore",
-          "what": "Das Tor bricht, und mit Rom ist Krieg",
+          "what": "Die Brüder gewinnen das Heer mit einem gefälschten Brief",
           "facts": [
-            "livy-syracuse-gates-broken-open"
+            "livy-forged-letter-to-marcellus"
           ]
         }
       ],
       "hook": {
-        "what": "Und mit Rom ist Krieg",
+        "what": "Das Heer öffnet ihnen Syrakus",
         "facts": [
-          "livy-siege-of-syracuse-begins"
+          "livy-forged-letter-to-marcellus",
+          "livy-syracuse-gates-broken-open"
         ]
       }
     },
     {
-      "id": "der-plan",
-      "place": "In der Bucht und auf der Mauer",
+      "id": "zwei-seiten-einer-mauer",
+      "place": "Vor und hinter der Mauer",
       "chain": [
         {
           "link": "start",
-          "what": "Fünf Tage, rechnen die Römer",
+          "what": "Rom muss die Stadt mit Gewalt nehmen",
           "facts": [
-            "polybius-five-days-for-syracuse"
-          ]
-        },
-        {
-          "link": "but",
-          "what": "Mit Archimedes rechnen sie nicht",
-          "facts": [
-            "polybius-five-days-for-syracuse"
+            "livy-siege-of-syracuse-begins",
+            "polybius-five-days-for-syracuse",
+            "polybius-harp-ships"
           ]
         },
         {
           "link": "meanwhile",
-          "what": "Marcellus baut seine Harfen",
+          "what": "Archimedes hat die Mauer Stück für Stück ausgerüstet",
+          "facts": [
+            "livy-one-man-in-syracuse",
+            "archimedes-engines",
+            "polybius-only-one-old-man"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Marcellus bringt schwimmende Leitern mit",
           "facts": [
             "polybius-harp-ships"
           ]
@@ -206,171 +209,242 @@
     },
     {
       "id": "der-sturm",
-      "place": "Unter der Mauer",
+      "place": "Am Wasser unter der Mauer",
       "chain": [
         {
           "link": "start",
-          "what": "Sechzig Schiffe greifen an",
+          "what": "Steine treffen die Flotte weit draußen",
           "facts": [
-            "polybius-harp-ships"
-          ]
-        },
-        {
-          "link": "but",
-          "what": "Für jede Entfernung gibt es ein Geschütz",
-          "facts": [
+            "archimedes-engines",
             "polybius-beams-over-the-wall"
           ]
         },
         {
-          "link": "but",
-          "what": "Auch nachts wartet Archimedes schon",
+          "link": "therefore",
+          "what": "Marcellus kommt bei Nacht",
           "facts": [
+            "polybius-beams-over-the-wall",
             "archimedes-engines"
           ]
         },
         {
-          "link": "therefore",
-          "what": "Marcellus macht einen Witz und gibt den Sturm auf",
+          "link": "but",
+          "what": "Eine eiserne Hand hebt Schiffe aus dem Wasser",
           "facts": [
-            "polybius-marcellus-jokes"
+            "polybius-iron-hand"
           ]
         }
       ],
+      "disputed": {
+        "facts": [
+          "goldsworthy-archimedes-mirror-late"
+        ],
+        "how": "Die Brennspiegel werden als spätere Erfindung genannt."
+      },
       "hook": {
-        "what": "Nicht, solange der alte Mann da ist",
+        "what": "Die Römer geben den Sturm auf",
         "facts": [
           "polybius-only-one-old-man"
         ]
       }
     },
     {
-      "id": "die-insel",
-      "place": "In Henna und im Winterlager",
+      "id": "der-hunger",
+      "place": "Sizilien",
       "chain": [
         {
-          "link": "meanwhile",
-          "what": "In Henna töten Römer die Bürger im Theater",
+          "link": "start",
+          "what": "Marcellus will die Stadt aushungern",
+          "facts": [
+            "polybius-only-one-old-man",
+            "livy-marcellus-destroys-megara"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Karthago landet ein großes Heer",
+          "facts": [
+            "livy-himilco-takes-agrigentum",
+            "livy-marcellus-catches-hippocrates-at-acrillae"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Die Städte der Insel beginnen zu schwanken",
+        "facts": [
+          "livy-himilco-takes-agrigentum",
+          "livy-marcellus-catches-hippocrates-at-acrillae"
+        ]
+      }
+    },
+    {
+      "id": "henna",
+      "place": "Im Theater von Henna",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die Bürger kommen ohne Waffen zur Versammlung",
           "facts": [
             "livy-pinarius-strikes-at-henna"
           ]
         },
         {
           "link": "but",
-          "what": "Die Angst treibt die Städte zu Karthago",
+          "what": "Eine Toga gibt das Zeichen zum Morden",
           "facts": [
+            "livy-pinarius-strikes-at-henna",
             "livy-henna-turns-sicily"
           ]
-        },
+        }
+      ],
+      "hook": {
+        "what": "Statt Gehorsam erntet Rom Hass",
+        "facts": [
+          "livy-henna-turns-sicily"
+        ]
+      }
+    },
+    {
+      "id": "die-maenner-von-cannae",
+      "place": "Winterlager auf Sizilien",
+      "chain": [
         {
-          "link": "therefore",
-          "what": "Die Männer von Cannae bitten darum, kämpfen zu dürfen",
+          "link": "start",
+          "what": "Die Überlebenden von Cannae bitten um die schwerste Aufgabe",
           "facts": [
-            "livy-cannae-men-ask-to-fight"
+            "livy-cannae-men-ask-to-fight",
+            "goldsworthy-survivors-sent-to-sicily"
           ]
         },
         {
           "link": "but",
-          "what": "Der Senat sagt Nein",
+          "what": "Der Senat lehnt ab",
           "facts": [
             "livy-cannae-men-ask-to-fight"
           ]
         }
       ],
       "hook": {
-        "what": "Von denen kommt keiner zurück",
+        "what": "Sie bleiben verbannt",
         "facts": [
           "livy-cannae-men-ask-to-fight"
         ]
       }
     },
     {
-      "id": "die-steine",
-      "place": "An der Mauer",
+      "id": "die-mauer",
+      "place": "An der Mauer, in der Nacht des Festes",
       "chain": [
         {
           "link": "start",
-          "what": "Ein Römer zählt Steine",
+          "what": "Ein Römer zählt die Steine der Mauer",
           "facts": [
             "livy-counting-the-stones-of-syracuse"
           ]
         },
         {
           "link": "therefore",
-          "what": "In einer Festnacht reichen einfache Leitern",
+          "what": "Tausend Männer steigen hinauf, während die Stadt feiert",
           "facts": [
             "livy-feast-of-diana-at-syracuse"
           ]
         },
         {
           "link": "but",
-          "what": "Marcellus weint, als er die Stadt sieht",
+          "what": "Marcellus weint, als er die Stadt vor sich sieht",
           "facts": [
+            "livy-feast-of-diana-at-syracuse",
             "livy-marcellus-weeps-over-syracuse"
           ]
         }
       ],
       "hook": {
-        "what": "All das kann in einer Stunde brennen",
+        "what": "Noch hat er nur einen Teil",
         "facts": [
-          "livy-marcellus-weeps-over-syracuse"
+          "livy-marcellus-weeps-over-syracuse",
+          "livy-plunder-without-killing"
         ]
       }
     },
     {
-      "id": "das-ende",
-      "place": "In der inneren Stadt und auf dem Meer",
+      "id": "die-seuche",
+      "place": "Vor Syrakus",
       "chain": [
         {
           "link": "start",
-          "what": "Karthago kommt zu Hilfe",
+          "what": "Karthagos Heer rückt an",
           "facts": [
             "livy-plague-at-syracuse"
           ]
         },
         {
           "link": "but",
-          "what": "Die Seuche nimmt das Heer, und die Flotte dreht ab",
+          "what": "Eine Seuche vernichtet es",
           "facts": [
-            "livy-bomilcar-sails-past-syracuse"
-          ]
-        },
-        {
-          "link": "therefore",
-          "what": "Ein Verräter öffnet das Tor",
-          "facts": [
-            "livy-moericus-opens-the-gate"
+            "livy-plague-at-syracuse"
           ]
         }
       ],
       "hook": {
-        "what": "Marcellus lässt plündern. Und Archimedes?",
+        "what": "Nun hängt alles an der Flotte",
         "facts": [
-          "livy-syracuse-plundered"
+          "livy-bomilcar-sails-past-syracuse",
+          "hoyos-great-fleet-achieves-nothing"
         ]
       }
     },
     {
-      "id": "der-staub",
-      "place": "In einem Hof in Syrakus",
+      "id": "bomilkar",
+      "place": "Kap Pachynos",
       "chain": [
         {
           "link": "start",
-          "what": "Ein alter Mann zeichnet in den Staub",
+          "what": "Karthago schickt seine stärkste Flotte",
           "facts": [
-            "archimedes-killed"
+            "livy-bomilcar-sails-past-syracuse",
+            "hoyos-great-fleet-achieves-nothing"
           ]
         },
         {
           "link": "but",
-          "what": "Ein Soldat erkennt ihn nicht",
+          "what": "Der Admiral dreht ab",
+          "facts": [
+            "livy-bomilcar-sails-past-syracuse",
+            "hoyos-great-fleet-achieves-nothing"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Warum, weiß niemand",
+        "facts": [
+          "livy-bomilcar-sails-past-syracuse",
+          "hoyos-great-fleet-achieves-nothing"
+        ]
+      }
+    },
+    {
+      "id": "figuren-im-staub",
+      "place": "Syrakus",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ein Tor wird geöffnet",
+          "facts": [
+            "livy-bomilcar-sails-past-syracuse",
+            "livy-moericus-opens-the-gate",
+            "archimedes-killed"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Ein Soldat tötet Archimedes",
           "facts": [
             "archimedes-killed"
           ]
         },
         {
           "link": "therefore",
-          "what": "Marcellus ehrt den Gegner und nimmt die Kunst mit",
+          "what": "Marcellus ehrt ihn und nimmt die Kunst der Stadt mit",
           "facts": [
             "livy-marcellus-honours-archimedes",
             "livy-syracusan-art-goes-to-rome"
@@ -378,35 +452,10 @@
         }
       ],
       "hook": {
-        "what": "Und Hannibal?",
+        "what": "In Tarent gehen junge Männer nachts auf die Jagd",
         "facts": [
-          "livy-five-young-tarentines"
-        ]
-      }
-    },
-    {
-      "id": "tarent",
-      "place": "In Hannibals Lager in Italien",
-      "chain": [
-        {
-          "link": "meanwhile",
-          "what": "Fünf junge Männer kommen aus Tarent",
-          "facts": [
-            "livy-five-young-tarentines"
-          ]
-        },
-        {
-          "link": "therefore",
-          "what": "Sie bieten Hannibal ihre Stadt an",
-          "facts": [
-            "livy-five-young-tarentines"
-          ]
-        }
-      ],
-      "hook": {
-        "what": "Cliffhanger: Dann gehört Tarent dir",
-        "facts": [
-          "livy-five-young-tarentines"
+          "livy-plague-at-syracuse",
+          "livy-moericus-opens-the-gate"
         ]
       }
     }

@@ -1,0 +1,290 @@
+{
+  "title": "Der junge Scipio: zweite Fassung, nach den zehn Regeln",
+  "language": "de",
+  "beats": [
+    {
+      "id": "auftakt-stille",
+      "text": "Auf dem Marsfeld vor Rom hat das Volk soeben einen Feldherrn gewählt, und zwar einstimmig, bis auf den letzten Mann. Nach einer solchen Wahl müsste gejubelt werden. Stattdessen wird es plötzlich still, weil den Leuten erst jetzt klar wird, was sie getan haben.",
+      "see": "The Field of Mars, thousands of raised hands; then the hands sink and nobody moves",
+      "facts": [
+        "scipio-chosen-for-spain",
+        "livy-rome-worries-about-its-choice"
+      ]
+    },
+    {
+      "id": "auftakt-graeber",
+      "text": "Der Mann, dem sie den Krieg in Spanien anvertraut haben, ist ungefähr vierundzwanzig Jahre alt. Und dort, wohin sie ihn schicken, liegen die Gräber seines Vaters und seines Onkels.",
+      "see": "A very young man on a small rise above the silent crowd; on the horizon two burial mounds",
+      "facts": [
+        "scipio-chosen-for-spain",
+        "livy-rome-worries-about-its-choice"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge achtzehn: Der junge Scipio.",
+      "see": "The title over the crowd and the young man",
+      "facts": [
+        "scipio-chosen-for-spain"
+      ]
+    },
+    {
+      "id": "spanien-wert",
+      "text": "Jahrelang war Spanien das einzige Land, aus dem in Rom gute Nachrichten kamen. Dort führten zwei Brüder den Krieg, Publius und Gnaeus Scipio, und sie taten es mit wenig Geld und wenigen Männern. Trotzdem banden sie einen großen Teil von Karthagos Kräften, und sie verhinderten, dass ein zweites Heer aus Spanien nach Italien zog.",
+      "see": "Campaign map, still: Spain; year after year a dark arrow towards the Alps is stopped by a red block",
+      "facts": [
+        "goldsworthy-why-spain-mattered",
+        "scipio-brothers-killed"
+      ]
+    },
+    {
+      "id": "spanien-verlust",
+      "text": "Wohl im Jahr 211 vor Christus haben Karthagos Heere beide vernichtet. Publius fiel zuerst, von einer Lanze durchbohrt, und neunundzwanzig Tage später war auch Gnaeus tot. Viele Verbündete verließen die Römer daraufhin. Was die Brüder in Jahren gewonnen hatten, war in weniger als einem Monat fast ganz verloren.",
+      "see": "The red block splits in two; one half goes out, then the other; almost all of Spain darkens",
+      "facts": [
+        "scipio-brothers-killed",
+        "goldsworthy-why-spain-mattered",
+        "scholars-scipios-fell-in-211"
+      ]
+    },
+    {
+      "id": "spanien-marcius",
+      "text": "Die Überlebenden sammelten sich nördlich des Ebro. Weil sie keinen Feldherrn mehr hatten, wählten die Soldaten sich selbst einen, einen jungen Mann namens Marcius, der den Krieg bei Gnaeus gelernt hatte. Mit ihm haben sie dieses kleine Stück Land gehalten. Von dort aus könnte Rom noch einmal anfangen.",
+      "see": "Beaten men gather north of a river, dig a ditch, and drop their votes one after the other",
+      "facts": [
+        "livy-soldiers-elect-marcius",
+        "scholars-doubt-marcius-victories"
+      ]
+    },
+    {
+      "id": "nero-pass",
+      "text": "Zuerst schickt der Senat Gaius Claudius Nero, einen der Belagerer von Capua, mit zwölftausend Mann zu Fuß und elfhundert Reitern. Nero übernimmt das Heer am Ebro, zieht dem Feind sofort entgegen, und schon bald sitzt sein Gegner in einem Tal in der Falle. Es ist Hasdrubal, der Bruder Hannibals. Nero hat den Ausgang des Passes besetzt, und Hasdrubal kommt nicht mehr heraus.",
+      "see": "Ships land soldiers; the red column marches south and closes the mouth of a mountain valley with a dark block inside",
+      "facts": [
+        "livy-hasdrubal-talks-his-way-out",
+        "hasdrubal-21-elephants"
+      ]
+    },
+    {
+      "id": "nero-angebot",
+      "text": "Hasdrubal lässt ihm ein Angebot machen, das zu gut klingt. Wenn Nero ihn ziehen lässt, will er mit seinem ganzen Heer Spanien verlassen. Nero ist begeistert und stimmt zu, am nächsten Tag über die Einzelheiten zu sprechen, über die Übergabe der Burgen und den Abzug der Besatzungen.",
+      "see": "A herald with a staff walks between the lines; two men at a table with scrolls",
+      "facts": [
+        "livy-hasdrubal-talks-his-way-out"
+      ]
+    },
+    {
+      "id": "nero-naechte",
+      "text": "Noch in derselben Nacht verlassen die ersten Soldaten das Tal auf schmalen Pfaden, und zwar nur wenige, damit es niemand hört. Am Tag redet und schreibt Hasdrubal mit Absicht über lauter Nebensachen, damit man am nächsten Tag weitermachen muss. So gewinnt er einen Tag nach dem anderen und eine Nacht nach der anderen, bis fast sein ganzes Fußvolk draußen ist.",
+      "see": "By day the two men at the table, more and more scrolls; by night small groups climb out over the mountain paths",
+      "facts": [
+        "livy-hasdrubal-talks-his-way-out"
+      ]
+    },
+    {
+      "id": "nero-nebel",
+      "text": "Dann liegt eines Morgens dichter Nebel über dem Tal. Hasdrubal lässt sich entschuldigen, weil ihm sein Glaube an diesem Tag ernste Geschäfte verbiete, und Nero hat noch immer keinen Verdacht. Im Nebel ziehen die Reiter und die Elefanten ab. Als die Sonne am Vormittag durchkommt, blicken die Römer auf ein leeres Lager.",
+      "see": "Fog fills the valley; elephants and horses file out like shadows; the sun rises on empty tents",
+      "facts": [
+        "livy-hasdrubal-talks-his-way-out"
+      ]
+    },
+    {
+      "id": "nero-folge",
+      "text": "Nero jagt ihm nach, aber Hasdrubal lässt sich auf keine Schlacht mehr ein. In Spanien geht es unterdessen weder vor noch zurück, und kein einziges Volk, das von Rom abgefallen ist, kehrt zurück. Der Senat will nun mehr Truppen schicken und einen neuen Feldherrn. Zwei sind dort innerhalb von dreißig Tagen gefallen, und der nächste soll mit besonderer Sorgfalt ausgesucht werden.",
+      "see": "Red riders chase the rear of a column that will not turn; far off in Rome the Senate meets",
+      "facts": [
+        "livy-hasdrubal-talks-his-way-out",
+        "livy-nobody-dares-take-spain",
+        "scipio-chosen-for-spain"
+      ]
+    },
+    {
+      "id": "wahl-niemand",
+      "text": "Weil man sich auf keinen Namen einigen kann, soll das Volk entscheiden. Man wartet auf Bewerber, aber niemand meldet sich. Am Tag der Wahl blickt die Menge auf ihre berühmtesten Männer, die einander nur ansehen, und das Murren wird lauter. Die Lage sei wohl so verzweifelt, dass keiner mehr nach Spanien gehen wolle.",
+      "see": "The Field of Mars before the vote: a row of famous faces, each looking at the next",
+      "facts": [
+        "scipio-chosen-for-spain",
+        "livy-nobody-dares-take-spain"
+      ]
+    },
+    {
+      "id": "wahl-huegel",
+      "text": "Da tritt ein junger Mann vor und stellt sich auf eine Anhöhe, wo ihn alle sehen können. Es ist Publius Cornelius Scipio, der Sohn des gefallenen Publius. Alle Blicke richten sich auf ihn, die Menge ruft ihm Glück und Erfolg zu, und dann stimmt ein Mann nach dem anderen für ihn. Erst nach der Wahl kommt die Stille.",
+      "see": "A young man walks out of the row and climbs a small rise; every head turns",
+      "facts": [
+        "scipio-chosen-for-spain"
+      ]
+    },
+    {
+      "id": "wahl-gruende",
+      "text": "Sie fragen sich, ob ihre Zuneigung stärker war als ihr Verstand. Am meisten stört sie sein Alter. Und manche fürchten, dass auf seiner Familie ein Unglück liegt. Ein solches Kommando hatte vor ihm nur bekommen, wer schon ein hohes Amt hinter sich hatte.",
+      "see": "The crowd breaks into small groups, heads together; one hand points west",
+      "facts": [
+        "livy-rome-worries-about-its-choice",
+        "scipio-chosen-for-spain",
+        "goldsworthy-scipio-command-without-precedent"
+      ]
+    },
+    {
+      "id": "jugend-ticinus",
+      "text": "Einen Krieg hat er allerdings schon gesehen, und zwar von Anfang an. Er war wohl achtzehn, als Hannibal nach Italien kam und in einem Reiterkampf seinen Vater einkreiste. Der Vater war schwer verwundet, und die Leibwache des Sohnes traute sich nicht heran. Da soll der Junge ganz allein mitten unter die Feinde geritten sein, bis seine Männer ihm folgen mussten. Der Geschichtsschreiber Coelius gibt den Ruhm dagegen einem Sklaven aus Ligurien.",
+      "see": "A cavalry fight at a river: a boy rides alone into a ring of enemies round a wounded man",
+      "facts": [
+        "son-saves-father",
+        "livy-coelius-ligurian-slave"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "jugend-schwert",
+      "text": "Auch die Schlacht von Cannae überlebte er. Kurz danach hörte er, dass einige junge Adlige Rom verloren gaben und mit dem Schiff zu irgendeinem König fliehen wollten. Die anderen wollten darüber beraten. Scipio sagte, jetzt müsse man handeln, ging mit ein paar Männern in das Haus der Verschwörer und hielt ihnen das gezogene Schwert über die Köpfe. Jeder musste schwören, Rom niemals zu verlassen.",
+      "see": "A lamplit room in a small town; a drawn sword over the heads of seated young men",
+      "facts": [
+        "livy-scipio-draws-his-sword",
+        "goldsworthy-scipio-command-without-precedent"
+      ]
+    },
+    {
+      "id": "jugend-amt",
+      "text": "Auch auf ein Amt hat er nicht gewartet, bis er an der Reihe war. Als er sich um die Stelle eines Ädils bewarb, wollten ihn die Volkstribunen nicht zulassen, weil er zu jung war. Wenn alle Bürger mich wählen wollen, antwortete er, dann bin ich alt genug. So erzählt es Livius. Bei Polybius hat er seiner Mutter vorher von einem Traum berichtet, in dem er gewählt nach Hause kam.",
+      "see": "The Forum on election day: a very young man in a white toga beside the candidates",
+      "facts": [
+        "livy-scipio-old-enough",
+        "polybius-scipio-elected-with-his-brother"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "goetter-kapitol",
+      "text": "Überhaupt erzählt man sich viel über diesen Mann. Seit er erwachsen ist, beginnt er kein Geschäft, ohne vorher auf das Kapitol zu gehen und lange im Tempel zu sitzen, meistens allein. Manche glauben deshalb, dass er von einem Gott abstammt. Es heißt sogar, im Schlafzimmer seiner Mutter habe man oft eine riesige Schlange gesehen.",
+      "see": "Before dawn a single figure goes up the steps of the great temple and sits down in the dark",
+      "facts": [
+        "livy-scipio-alone-on-the-capitol",
+        "livy-scipio-and-the-snake"
+      ]
+    },
+    {
+      "id": "goetter-rechnung",
+      "text": "Scipio bestätigt solche Geschichten nicht, aber er bestreitet sie auch nicht. Wahrscheinlich weiß er genau, was sie ihm nützen. Soldaten gehen mutiger in die Gefahr, wenn sie glauben, dass ein Gott hinter dem Plan steht, und so lässt er sie in diesem Glauben. Für Polybius beruhen seine Pläne auf Berechnung.",
+      "see": "The same figure seen from the front: on his knees a wax tablet covered with figures",
+      "facts": [
+        "livy-scipio-and-the-snake",
+        "polybius-scipio-calculates",
+        "polybius-scipio-elected-with-his-brother"
+      ]
+    },
+    {
+      "id": "goetter-rede",
+      "text": "Jetzt sieht er, wie sich die Stimmung auf dem Marsfeld dreht. Er ruft die Menge noch einmal zusammen und spricht über sein Alter, über das Kommando und über den Krieg, der vor ihm liegt. Er redet so stolz und so sicher, dass die Begeisterung zurückkehrt. Am Ende hoffen sie mehr, als ein Mensch eigentlich versprechen kann.",
+      "see": "He speaks from the rise; the crowd that stood silent straightens up",
+      "facts": [
+        "livy-scipio-alone-on-the-capitol",
+        "livy-rome-worries-about-its-choice"
+      ]
+    },
+    {
+      "id": "goetter-name",
+      "text": "Vielleicht hatte der Senat sich ohnehin längst für ihn entschieden, und die Wahl sollte das nur noch bestätigen. Einen guten Grund für gerade diesen Mann gab es jedenfalls. Die Völker Spaniens folgen eher einzelnen Anführern als fremden Staaten. Manche waren seinem Vater und seinem Onkel gefolgt, und der Name Scipio könnte sie zurückholen.",
+      "see": "On the map of Spain the names of tribes; from some of them a thin line to the name Scipio",
+      "facts": [
+        "goldsworthy-scipio-election-strange",
+        "goldsworthy-scipios-name-in-spain"
+      ]
+    },
+    {
+      "id": "landung-heer",
+      "text": "Mit zehntausend Mann zu Fuß und tausend Reitern segelt Scipio die Küste entlang nach Spanien. In Emporiae geht er an Land, und von dort marschiert er weiter nach Tarraco, wohin ihm schon Gesandte aus der ganzen Provinz entgegenkommen. Zusammen mit den Männern, die Spanien gehalten haben, hat er nun achtundzwanzigtausend Fußsoldaten und dreitausend Reiter.",
+      "see": "Thirty large ships along a mountainous coast; men wade ashore and form a column",
+      "facts": [
+        "livy-scipio-lands-at-emporiae",
+        "goldsworthy-scipios-army-in-spain"
+      ]
+    },
+    {
+      "id": "landung-marcius",
+      "text": "Er besucht die Soldaten in ihren Winterlagern und lobt sie, weil sie nach zwei solchen Niederlagen nicht aufgegeben haben. Marcius, den sie selbst gewählt haben, behält er bei sich und ehrt ihn. Offenbar hat Scipio keine Angst davor, dass ein anderer ihm Ruhm wegnimmt.",
+      "see": "A winter camp; the young general walks along the ranks with another young man at his side",
+      "facts": [
+        "livy-scipio-honours-marcius",
+        "livy-soldiers-elect-marcius",
+        "scholars-doubt-marcius-victories"
+      ]
+    },
+    {
+      "id": "landung-uebermacht",
+      "text": "Doch sein Heer ist kaum so stark wie jedes einzelne der drei Heere, die Karthago in Spanien stehen hat. Eines führt Hasdrubal, Hannibals Bruder, eines der andere Bruder, Mago, und das dritte ein anderer Hasdrubal, der Sohn Gisgos. Gegen alle drei zugleich zu kämpfen, wäre zu gefährlich.",
+      "see": "Three dark blocks far apart in the west and south of Spain, each as large as the red one",
+      "facts": [
+        "goldsworthy-scipios-army-in-spain",
+        "polybius-three-armies-ten-days-away",
+        "hoyos-victors-quarrel-in-spain",
+        "hasdrubal-21-elephants"
+      ]
+    },
+    {
+      "id": "plan-ursache",
+      "text": "Aber er hat Fragen gestellt, schon in Rom und jetzt erst recht. Er wollte wissen, warum sein Vater geschlagen wurde, und er hat zwei Gründe gefunden. Die keltiberischen Verbündeten haben die Römer verraten, und die Brüder hatten ihr Heer geteilt. An der Kraft des Feindes lag es also nicht, und deshalb teilt er die allgemeine Angst vor den Karthagern nicht.",
+      "see": "Scipio with old soldiers at a fire; on the map the two halves of his father's army drift apart again",
+      "facts": [
+        "polybius-three-armies-ten-days-away"
+      ]
+    },
+    {
+      "id": "plan-streit",
+      "text": "Und jetzt macht der Feind denselben Fehler. Seit ihrem Sieg streiten sich die drei Feldherren, und jeder ist in eine andere Ecke des Landes gezogen. Dabei behandeln sie die Völker, die ihnen gehorchen, schlecht.",
+      "see": "The three dark banners turn their backs on each other; villages around them burn",
+      "facts": [
+        "polybius-three-armies-ten-days-away",
+        "scholars-doubt-marcius-victories"
+      ]
+    },
+    {
+      "id": "plan-wahl",
+      "text": "Es liegt nahe, einen von ihnen anzugreifen, bevor die anderen ihm helfen können. Doch Scipio sieht darin eine Falle. Wenn der Angegriffene zurückweicht und die anderen herankommen, ist er eingekreist, und dann trifft ihn dasselbe Unglück wie seinen Vater und seinen Onkel. Also greift er keinen von ihnen an.",
+      "see": "The red block moves on one dark block; from two sides the others close in; the picture winds back",
+      "facts": [
+        "polybius-three-armies-ten-days-away"
+      ]
+    },
+    {
+      "id": "plan-stadt",
+      "text": "Er hat nämlich gehört, dass alle drei Heere mindestens zehn Tagesmärsche von einem Ort entfernt sind, der ihnen wichtiger sein müsste als jeder andere. Neukarthago ist ihre Stadt am Meer, mit einem Hafen für eine ganze Flotte. Dort liegt der größte Teil ihres Geldes und ihrer Waffen, und dort halten sie die Geiseln aus ganz Spanien fest, damit deren Familien gehorchen.",
+      "see": "The three dark blocks fade; on the empty coast between them one harbour town begins to glow",
+      "facts": [
+        "polybius-why-new-carthage",
+        "polybius-three-armies-ten-days-away",
+        "livy-one-city-all-spain"
+      ]
+    },
+    {
+      "id": "plan-tausend",
+      "text": "Bewacht wird das alles von nur ungefähr tausend Soldaten. Weil fast das ganze Land Karthago gehört, kommt niemand auf den Gedanken, dass jemand diese Stadt angreifen könnte. Nicht einmal den Ebro lassen die drei Feldherren beobachten, obwohl sie wissen müssten, dass ein neuer Römer mit frischen Truppen angekommen ist. Vielleicht halten sie ihn für zu jung, um gefährlich zu sein.",
+      "see": "Inside the walls: craftsmen, fishermen, and a handful of soldiers on a citadel far too big for them",
+      "facts": [
+        "polybius-why-new-carthage",
+        "hoyos-nobody-watches-the-ebro"
+      ]
+    },
+    {
+      "id": "plan-fischer",
+      "text": "Die Stadt liegt zwischen dem Meer und einer Lagune, und nur ein schmaler Streifen verbindet sie mit dem Festland. Im Winter befragt Scipio Leute, die sie kennen, und darunter sind Fischer. Von ihnen erfährt er, dass die Lagune flach ist. An den meisten Stellen kann man hindurchwaten, und gegen Abend zieht sich das Wasser gewöhnlich noch weiter zurück.",
+      "see": "Fishermen push their boats over a lagoon; one climbs out and stands knee-deep under the town wall",
+      "facts": [
+        "polybius-fishermen-know-the-lagoon",
+        "polybius-seven-days-to-new-carthage"
+      ]
+    },
+    {
+      "id": "plan-laelius",
+      "text": "Davon erfährt niemand etwas außer Gaius Laelius, der die Flotte führt und seit seiner Jugend bei Scipio ist. Sonst sagt er keinem, wohin es geht. Drei feindliche Heere stehen mindestens zehn Tagesmärsche von der Stadt entfernt, und er muss schneller sein als sie.",
+      "see": "Two men over a map by one lamp; outside an army sleeps",
+      "facts": [
+        "polybius-only-laelius-knows",
+        "polybius-fishermen-know-the-lagoon",
+        "son-saves-father",
+        "polybius-three-armies-ten-days-away"
+      ]
+    }
+  ]
+}
