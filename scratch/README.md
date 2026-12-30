@@ -2,7 +2,7 @@
 
 Throw-away code of workshops: measurements and prototypes, kept only so that their numbers can be repeated. Nothing here is part of the studio, no command uses it, and all but the kit may be deleted once its workshop is decided.
 
-- `blocks/`: **the drawing kit of the block style.** Every picture of the new look is drawn with it ([README](blocks/README.md)). It stays until the renderer can draw the same.
+- `blocks/`: **the drawing kit of the block style.** Only for what the studio cannot draw yet ([README](blocks/README.md)); every other picture comes from the film's own code.
 - `blocks/moves/`: how blocks could move, for the workshop on the movement of the block style ([how to repeat it](blocks/moves/README.md)).
 - `tempo/`, `drills/`: the fights and units of workshop A ([design page](../docs/features/encounters/README.md)).
 - `cities/`: who holds a city at each episode, tested for workshop B ([what it showed](../docs/features/campaign-map/evidence/README.md#who-holds-a-city-tested-over-the-series)).

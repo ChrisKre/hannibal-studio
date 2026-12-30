@@ -4,7 +4,10 @@ from PIL import Image,ImageDraw
 from scipy.ndimage import gaussian_filter as G, distance_transform_edt as edt, map_coordinates
 OUT='/tmp/gaul/bin'; os.makedirs(OUT,exist_ok=True); os.makedirs('/tmp/gaul/t',exist_ok=True)
 # id: lon0,lat0 centre, width km, zoom, w,h cells
-ST={'wide':(6.3,45.3,1500,8,1500,960),'mid':(6.7,46.65,520,10,1500,960),'rhone':(6.03,46.17,40,12,1300,840),'saone':(4.76,45.95,15,13,1200,780),'battle':(4.09,46.725,13,13,1300,840),'hill':(4.145,46.735,13,13,1300,840)}
+ST={'wide':(6.3,45.3,1500,8,1500,960),'mid':(6.7,46.65,520,10,1500,960),'rhone':(6.03,46.17,40,12,1300,840),'saone':(4.76,45.95,15,13,1200,780),'battle':(4.09,46.725,13,13,1300,840),'hill':(4.145,46.735,13,13,1300,840),
+# episode 2, "Der Freund des roemischen Volkes": two far maps, Vesontio in the bend of the Doubs, the plain below the Vosges east of Belfort (camps and battle, presumed), a flat place for the talk (example), the Rhine (example)
+'west':(6.0,45.9,1850,8,1500,960),'ost':(6.2,47.45,560,10,1500,960),'veso':(6.03,47.235,9,14,1300,840),'camps':(6.985,47.685,20,13,1500,960),'mound':(7.03,47.665,5,14,1300,840),'rhine':(7.56,47.82,11,13,1300,840)}
+FAR=('wide','mid','west','ost'); SEA=('wide','west')
 def tile(z,x,y):
     f=f'/tmp/gaul/t/{z}_{x}_{y}.png'
     if not os.path.exists(f):
@@ -31,8 +34,8 @@ def run(s):
                 q=[tuple(2*v for v in P(*c[:2])) for c in ring]
                 if len(q)>2:d.polygon(q,fill=fill if i==0 else 255-fill)
     riv=[]
-    if s in('wide','mid'):
-        if s=='wide':
+    if s in FAR:
+        if s in SEA:
             d.rectangle([0,0,w*2,h*2],fill=255)
             for f in json.load(open('raw/ne_10m_land.geojson'))['features']: poly(f['geometry'],0)
         for f in json.load(open('raw/ne_10m_lakes.geojson'))['features']:
@@ -63,17 +66,21 @@ def run(s):
         if s=='rhone':
             from scipy.ndimage import binary_dilation,label
             lb,n=label(m); a=np.bincount(lb.ravel()); m&=a[lb]>400; m=binary_dilation(m,iterations=3)
-        elif s=='hill': m[:]=False
-        elif s=='saone':
+        elif s in('hill','camps','mound'): m[:]=False
+        elif s in('saone','veso','rhine'):
             from scipy.ndimage import label
             lb,n=label(m); a=np.bincount(lb.ravel()); m&=a[lb]>3000
+            if s=='rhine': # today's river and its canal become one broad stream again: the old width is a guess
+                m=edt(~m)<34; m=edt(m)>26
         print('water share',m.mean())
     D=np.where(m,-edt(m),edt(~m)) if m.any() else np.full(m.shape,99.); D=G(D,1.0)
-    if s not in('wide','mid'): Z=G(Z,1.6)
+    if s not in FAR: Z=G(Z,1.6)
+    if s=='mound': # the earth mound Caesar names stands on no map: added here, 26 m high, and said on the card
+        yy,xx=np.mgrid[0:h,0:w]; r=np.hypot((xx-w/2)*cell,(yy-h/2)*cell*1.15); base=Z[h//2,w//2]; k=np.clip((.30-r)/.17,0,1); k=k*k*(3-2*k); Z=Z*.35+G(Z,40)*.65; Z=Z+k*26
     Z.astype(np.float32).tofile(f'{OUT}/{s}.z.f32'); D.astype(np.float32).tofile(f'{OUT}/{s}.d.f32')
     json.dump(dict(lon0=lon0,lat0=lat0,kx=kx,ky=ky,w=w,h=h,cell=cell,km=W,zmin=float(Z.min()),zmax=float(Z.max()),rivers=riv),open(f'{OUT}/{s}.json','w')); print(s,Z.min(),Z.max())
     # quick look
-    dx,dy=np.gradient(Z); sh=np.clip(128+(dx+dy)/(cell*1000)*(-300 if s not in('wide','mid') else -900),0,255); im=np.stack([sh*.7+(Z-Z.min())/(np.ptp(Z))*70]*3,-1); im[m]=[40,90,200]
+    dx,dy=np.gradient(Z); sh=np.clip(128+(dx+dy)/(cell*1000)*(-300 if s not in FAR else -900),0,255); im=np.stack([sh*.7+(Z-Z.min())/(np.ptp(Z))*70]*3,-1); im[m]=[40,90,200]
     I=Image.fromarray(im.clip(0,255).astype(np.uint8)); dd=ImageDraw.Draw(I)
     for r in riv: dd.line([((a/cell)+w/2,h/2-b/cell) for a,b in r['p']],fill=(60,120,230),width=2)
     I.save(f'/tmp/gaul/{s}.png')

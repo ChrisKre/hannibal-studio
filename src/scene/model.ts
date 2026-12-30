@@ -18,7 +18,7 @@ import type { LeaderStand } from "../kits/banner/index.ts";
 import { type BankKey, checkBanks, type SceneRiver } from "./banks.ts";
 import { checkHosts, type Leader, type OrderKey, type Standing } from "./host.ts";
 import { compileIntents, type Intent } from "./intents.ts";
-import { CAMPAIGN, CITY_IDS, type Side, SIDES } from "./settings.ts";
+import { CAMPAIGN, CITY_IDS, type Side, SIDES, TROOP_LOOK } from "./settings.ts";
 import { checkSigns, type Sign, type SignNow, signsAt } from "../kits/signs/index.ts";
 import type { Then } from "./block-map.ts";
 
@@ -277,7 +277,9 @@ export interface CityKey extends Change {
 /** How troops are drawn (#551; on the campaign map blocks or men, #417): the blocks of the style guide, a living mass of small pieces, or small figures. */
 export const TROOPS = ["blocks", "mass", "men"] as const;
 export type Troops = (typeof TROOPS)[number];
-/** From `at` on troops are drawn so, until a later entry says otherwise: a cut, no blend. Only the drawing changes, never what happens. */
+/** Whether any second of a scene draws its troops alive, not as blocks: by its own `troops`, or by its series until the first of them. */
+export const showsAlive = (troops: readonly TroopsKey[]) => troops.some((k) => k.look !== "blocks") || (TROOP_LOOK !== "blocks" && !troops.some((k) => Number(k.at) === 0));
+/** From `at` on troops are drawn so, until a later entry says otherwise: a cut, no blend. Before the first entry the look of the series holds (settings.ts, `TROOP_LOOK`). Only the drawing changes, never what happens. */
 export interface TroopsKey extends Lockable {
   at: string;
   look: Troops;
@@ -924,7 +926,7 @@ export function momentOf(s: Scene, t: number): Moment {
     return [id, look];
   }));
 
-  return { t, beat, view, light, route, moods, marks, effects, snow, texts, signs: signsAt(s, t), realms, grows, spot, cities, troops: f.troops.filter((k) => at(k.at) <= t).at(-1)?.look ?? "blocks" };
+  return { t, beat, view, light, route, moods, marks, effects, snow, texts, signs: signsAt(s, t), realms, grows, spot, cities, troops: f.troops.filter((k) => at(k.at) <= t).at(-1)?.look ?? TROOP_LOOK };
 }
 
 /** The fraction of the route nearest a point (to the nearest vertex: enough to tell the lower side). */

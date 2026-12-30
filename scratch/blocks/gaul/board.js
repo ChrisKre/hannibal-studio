@@ -5,11 +5,13 @@
  */
 import { style, T, H, cl, mix, engine, grid, groundMesh, two, U, NOISE, grain, leaves, puffs, toon, blockMesh, inst, merge, mergeVertices, rect, box, cyl, roof, paint, SIDE, treeGeo } from "../engine.js";
 
-for (const [n, f] of [["Gotisch", "GrenzeGotisch"], ["Fond", "Fondamento"]]) document.fonts.add(await new FontFace(n, `url(/src/web/fonts/${f}.ttf)`).load());
+for (const [n, f] of [["Gotisch", "GrenzeGotisch"], ["Fond", "Fondamento"], ["Alm", "Almendra-Bold"]]) document.fonts.add(await new FontFace(n, `url(/src/web/fonts/${f}.ttf)`).load());
 const E = engine(), S = E.scene;
 const bin = async (n, k) => { const r = await fetch(`/bin/${n}`); return k ? r.json() : new Float32Array(await r.arrayBuffer()); };
 /** How high the measured heights stand, in cells: the far maps lift low land more, as the campaign map does. */
-const RISE = { wide: (z) => Math.sqrt(z) * 0.13 + z * 0.0052, mid: (z) => z * 0.0062 + Math.sqrt(z) * 0.1, rhone: (z) => z * 0.05, saone: (z) => z * 0.2, battle: (z) => z * 0.5, hill: (z) => z * 0.32 };
+const RISE = { wide: (z) => Math.sqrt(z) * 0.13 + z * 0.0052, mid: (z) => z * 0.0062 + Math.sqrt(z) * 0.1, rhone: (z) => z * 0.05, saone: (z) => z * 0.2, battle: (z) => z * 0.5, hill: (z) => z * 0.32, veso: (z) => z * 0.22, camps: (z) => z * 0.2, mound: (z) => z * 1.1, rhine: (z) => z * 0.2 };
+RISE.west = RISE.wide; RISE.ost = RISE.mid;
+const FAR = ["wide", "mid", "west", "ost"], SEA = ["wide", "west"];
 const G = {};
 let g, V;
 const lc = (c) => { const k = new T.Color(c); return new T.Vector3(k.r, k.g, k.b); };
@@ -20,14 +22,14 @@ ovt.minFilter = T.LinearFilter; ovt.generateMipmaps = false;
 const load = async (id) => {
   if (G[id]) return G[id];
   const m0 = await bin(`${id}.json`, 1), Z = await bin(`${id}.z.f32`), D = await bin(`${id}.d.f32`);
-  const m = { west: -m0.w / 2, north: m0.h / 2, w: m0.w, h: m0.h, cell: 1 }, far = id === "wide" || id === "mid";
+  const m = { west: -m0.w / 2, north: m0.h / 2, w: m0.w, h: m0.h, cell: 1 }, far = FAR.includes(id);
   const zb = far ? 0 : m0.zmin, hz = grid(m, Z), wd = grid(m, D), gk = far ? 1 : 2.2;
   const ht = (x, y) => { const d = wd(x, y); return d < 0 ? (far ? Math.max(-1.4, d * 0.5) : RISE[id](Math.max(0, hz(x, y) - zb)) - 1.2) : RISE[id](Math.max(0, hz(x, y) - zb)) + (far ? 0.3 : 0); };
   const dt = new Uint8Array(D.length);
   for (let i = 0; i < D.length; i++) dt[i] = Math.max(0, Math.min(255, 128 + D[i] * 6));
   const dtx = new T.DataTexture(dt, m.w, m.h, T.RedFormat);
   dtx.unpackAlignment = 1; dtx.magFilter = dtx.minFilter = T.LinearFilter; dtx.needsUpdate = true;
-  const X = { dt: { value: dtx }, ov: { value: ovt }, ob: { value: new T.Vector4(0, 0, 1, 1) }, sz: { value: new T.Vector2(m.w, m.h) }, gk: { value: gk }, gu: { value: far ? 0.8 : 1.4 }, snow: { value: id === "wide" ? 15.5 : id === "mid" ? 17.5 : 999 } };
+  const X = { dt: { value: dtx }, ov: { value: ovt }, ob: { value: new T.Vector4(0, 0, 1, 1) }, sz: { value: new T.Vector2(m.w, m.h) }, gk: { value: gk }, gu: { value: far ? 0.8 : 1.4 }, snow: { value: SEA.includes(id) ? 15.5 : far ? 17.5 : 999 } };
   const mat = two(new T.MeshLambertMaterial({ color: 0xffffff }), (q) => {
     Object.assign(q.uniforms, U, X);
     q.vertexShader = q.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 wp;varying vec3 wn;").replace("#include <begin_vertex>", "#include <begin_vertex>\nwp=position;wn=normal;");
@@ -98,7 +100,7 @@ const unit = (L, o) => {
 /** People who are no troops: small plain blocks, loose. */
 const folk = (L, o) => { const s = o.s * V; for (let i = 0; i < o.n; i++) { const a = i * 2.4 + 1, r = Math.sqrt((i + 0.3) / o.n), x = o.x + Math.cos(a) * r * o.rx * V, y = o.y + Math.sin(a) * r * (o.ry ?? o.rx) * V, k = 0.55 + 0.5 * H(i, 3); L.push({ x, y, z: Math.max(g.ht(x, y), g.far ? 0.2 : -9) + s * k, h: H(i, 4) * 3, L: s * 0.7, W: s * 0.7, H: 2 * s * k, sd: o.side ?? "G", r: rect(o.side ?? "G", "none") }); } };
 /** The trek: wagons (the kit's baggage piece stands in) with people beside them, along a way from the head back. */
-const trek = (L, o) => { const w = way(o.way), d = o.gap * V, head = (o.head ?? 1) * w.l; for (let i = 0; i < o.n; i++) { const s = head - i * d; if (s < 0) break; const q = w.pos(s), j = (H(i, 7) - 0.5) * (o.wide ?? 0.012) * V, x = q.x - Math.sin(q.h) * j, y = q.y + Math.cos(q.h) * j; if (i % 3 === 2) folk(L, { x, y, n: 7, rx: o.w * 0.55, s: o.w * 0.13 }); else { const b = o.w * V; for (const u of [0.28, -0.3]) { const X = x + Math.cos(q.h) * u * b, Y = y + Math.sin(q.h) * u * b, H0 = (u > 0 ? 0.34 : 0.5) * b; L.push({ x: X, y: Y, z: Math.max(g.ht(X, Y), 0) + H0 / 2, h: q.h + (o.back ? 3.14 : 0), L: (u > 0 ? 0.36 : 0.62) * b, W: 0.4 * b, H: H0, sd: "G", r: rect("G", u > 0 ? "none" : "pack") }); } } } };
+const trek = (L, o) => { const w = way(o.way), d = o.gap * V, head = (o.head ?? 1) * w.l; for (let i = 0; i < o.n; i++) { const s = head - i * d; if (s < 0) break; const q = w.pos(s), j = (H(i, 7) - 0.5) * (o.wide ?? 0.012) * V, x = q.x - Math.sin(q.h) * j, y = q.y + Math.cos(q.h) * j; if (i % 3 === 2) folk(L, { x, y, n: 7, rx: o.w * 0.55, s: o.w * 0.13 }); else { const b = o.w * V; for (const u of [0.28, -0.3]) { const X = x + Math.cos(q.h) * u * b, Y = y + Math.sin(q.h) * u * b, H0 = (u > 0 ? 0.34 : 0.5) * b; L.push({ x: X, y: Y, z: Math.max(g.ht(X, Y), 0) + H0 / 2, h: q.h + (o.back ? 3.14 : 0), L: (u > 0 ? 0.36 : 0.62) * b, W: 0.4 * b, H: H0, sd: o.side ?? "G", r: rect(o.side ?? "G", u > 0 ? "none" : "pack") }); } } } };
 const march = (L, o) => { const w = way(o.way), d = o.gap * V, head = (o.head ?? 1) * w.l; for (let i = 0; i < o.n; i++) { const s = head - i * d; if (s < 0) break; const q = w.pos(s); unit(L, { id: o.id ?? "block.legion", side: o.side ?? "R", w: o.w, x: q.x, y: q.y, h: q.h }); } };
 const rounds = new T.Group();
 S.add(rounds);
@@ -112,7 +114,7 @@ const round = (o) => {
 };
 // ---------- painting on the ground
 const pl = (P, c, w, d, close) => { const u = V / 1280; O.strokeStyle = c; O.lineWidth = w * u; O.setLineDash((d || []).map((q) => q * u)); O.beginPath(); P.forEach((p, i) => (i ? O.lineTo(p[0], p[1]) : O.moveTo(p[0], p[1]))); if (close) O.closePath(); O.stroke(); O.setLineDash([]); };
-const LANDC = { G: "63,126,166", R: "176,55,44", A: "63,126,166", N: "214,178,96", D: "70,66,60" };
+const LANDC = { G: "63,126,166", R: "176,55,44", A: "63,126,166", N: "214,178,96", D: "70,66,60", C: "58,124,78" };
 const land = (q) => {
   const P = spl([...q.ring, q.ring[0]].map(at), 8), u = V / 1280, a = q.a ?? 0.34, trace = () => { O.beginPath(); P.forEach((p, i) => (i ? O.lineTo(p[0], p[1]) : O.moveTo(p[0], p[1]))); O.closePath(); };
   O.save(); trace(); O.clip(); O.fillStyle = `rgba(${LANDC[q.c]},${a})`; O.fillRect(-2000, -2000, 4000, 4000);
@@ -125,7 +127,7 @@ const paintGround = (o, v) => {
   g.X.ob.value.set(v.x, v.y, rw, rh);
   O.setTransform(1, 0, 0, 1, 0, 0); O.clearRect(0, 0, ovc.width, ovc.height); O.setTransform(k, 0, 0, -k, ovc.width / 2 - v.x * k, ovc.height / 2 + v.y * k); O.lineJoin = O.lineCap = "round";
   (o.lands ?? []).forEach(land);
-  for (const r of g.m0.rivers) { if (r.r > (o.g === "wide" ? 6 : 8)) continue; const P = r.p.map((p) => [p[0] / g.m0.cell, p[1] / g.m0.cell]), hot = (o.glow ?? []).includes(r.n); if (hot) (pl(P, "rgba(255,190,80,.35)", 15), pl(P, "rgba(255,205,110,.9)", 6)); pl(P, "rgba(12,16,22,.7)", o.g === "wide" ? 3.4 : 5); pl(P, "#5d9cc2", o.g === "wide" ? 2 : 3.2); }
+  for (const r of g.m0.rivers) { if (r.r > (SEA.includes(o.g) ? 6 : 8)) continue; const P = r.p.map((p) => [p[0] / g.m0.cell, p[1] / g.m0.cell]), hot = (o.glow ?? []).includes(r.n); if (hot) (pl(P, "rgba(255,190,80,.35)", 15), pl(P, "rgba(255,205,110,.9)", 6)); pl(P, "rgba(12,16,22,.7)", SEA.includes(o.g) ? 3.4 : 5); pl(P, "#5d9cc2", SEA.includes(o.g) ? 2 : 3.2); }
   for (const q of o.lines ?? []) {
     const P = way(q.way).P, w = q.w ?? 5;
     if (q.k === "plan") pl(P, "rgba(14,10,8,.72)", w + 4, [19, 13]), pl(P, "#ffb52e", w, [19, 13]);
@@ -144,21 +146,33 @@ const sheet = (x, X, Y, w, h, un) => { x.save(); x.shadowColor = "rgba(0,0,0,.8)
 /** A sign in the book style: a red title, lines below; bar: how much of the bread is left, 0 to 1. */
 const sign = (x, o, w, h) => {
   const un = w / 1280, pT = (o.size ?? 30) * un, pL = pT * 0.62, pad = 20 * un;
-  x.font = `${pT}px Gotisch`; x.letterSpacing = "0px"; let W = x.measureText(o.title).width; x.font = `${pL}px Fond`;
+  x.font = `${pT}px Alm`; x.letterSpacing = "0px"; let W = x.measureText(o.title).width; x.font = `${pL}px Fond`;
   for (const l of o.lines ?? []) W = Math.max(W, x.measureText(l).width);
   if (o.bar != null) W = Math.max(W, 190 * un);
   const H0 = pad * 1.5 + pT + (o.lines ?? []).length * pL * 1.35 + (o.bar != null ? 26 * un : 0), X = (o.at[0] * w) - (W + 2 * pad) * (o.ax ?? 0.5), Y = o.at[1] * h;
-  sheet(x, X, Y, W + 2 * pad, H0, un); x.textAlign = "center"; const c = X + W / 2 + pad; x.fillStyle = "#9c2418"; x.font = `${pT}px Gotisch`; x.fillText(o.title, c, Y + pad * 0.7 + pT * 0.85); x.fillStyle = "#26170d"; x.font = `${pL}px Fond`;
+  sheet(x, X, Y, W + 2 * pad, H0, un); x.textAlign = "center"; const c = X + W / 2 + pad; x.fillStyle = "#26170d"; x.font = `${pT}px Alm`; x.fillText(o.title, c, Y + pad * 0.7 + pT * 0.85); x.fillStyle = "#26170d"; x.font = `${pL}px Fond`;
   (o.lines ?? []).forEach((l, i) => x.fillText(l, c, Y + pad * 0.7 + pT + pL * (1.05 + 1.35 * i)));
   if (o.bar != null) { const bw = W, by = Y + H0 - 32 * un; x.fillStyle = "rgba(90,54,20,.35)"; x.fillRect(X + pad, by, bw, 12 * un); x.fillStyle = "#b9862a"; x.fillRect(X + pad, by, bw * o.bar, 12 * un); }
 };
-const banner = (x, o, p, un) => { // a cloth with a letter: nobody has drawn these people yet
-  const s = (o.s ?? 52) * un, [X, Y] = p, top = Y - s * 2.1; x.save(); x.shadowColor = "rgba(0,0,0,.7)"; x.shadowBlur = 8 * un; x.strokeStyle = style.banner.wood[1]; x.lineWidth = 4 * un; x.beginPath(); x.moveTo(X, Y); x.lineTo(X, top - 8 * un); x.stroke();
-  const sd = SIDE[o.side ?? "R"]; x.fillStyle = sd.f; x.fillRect(X - s / 2, top, s, s); x.restore(); x.strokeStyle = style.banner.gold[2]; x.lineWidth = 2.4 * un; x.strokeRect(X - s / 2 + 3 * un, top + 3 * un, s - 6 * un, s - 6 * un);
-  x.fillStyle = style.banner.gold[2]; for (let i = 0; i < 9; i++) x.fillRect(X - s / 2 + (i * s) / 9, top + s, s / 14, s * 0.13);
-  x.fillStyle = style.banner.gold[3]; x.font = `${s * 0.62}px Cinzel`; x.letterSpacing = "0px"; x.textAlign = "center"; x.fillText(o.letter, X, top + s * 0.73);
-  const ph = 19 * un; x.font = `${13.5 * un}px Cinzel`; const pw = x.measureText(o.name).width + 16 * un; x.fillStyle = style.banner.parchment[1]; x.fillRect(X - pw / 2, top - ph, pw, ph); x.strokeStyle = style.banner.gold[1]; x.lineWidth = 1.4 * un; x.strokeRect(X - pw / 2, top - ph, pw, ph); x.fillStyle = style.banner.ink; x.fillText(o.name, X, top - ph * 0.28);
+/** Who leads: a cloth flown from the side of a pole (docs/decisions/2026-12-30-side-flown-standard.md), with a letter until a portrait is drawn. A sketch: the film's standard is src/kits/banner. */
+const banner = (x, o, p, un) => {
+  const s = (o.s ?? 52) * un, [X, Y] = p, top = Y - s * 2.1, l = s * 1.75, sd = SIDE[o.side ?? "R"], N = 14, wv = (u) => Math.sin(u * 5.2 + 0.6) * s * 0.075 * u;
+  x.save(); x.shadowColor = "rgba(0,0,0,.7)"; x.shadowBlur = 8 * un; x.strokeStyle = style.banner.wood[1]; x.lineWidth = 4 * un; x.beginPath(); x.moveTo(X, Y); x.lineTo(X, top - 10 * un); x.stroke();
+  x.fillStyle = sd.f; x.beginPath(); for (let i = 0; i <= N; i++) x.lineTo(X + (l * i) / N, top + wv(i / N)); if (o.side && o.side !== "R") x.lineTo(X + l * 0.82, top + s / 2 + wv(1)); for (let i = N; i >= 0; i--) x.lineTo(X + (l * i) / N, top + s + wv(i / N)); x.closePath(); x.fill(); x.restore();
+  x.strokeStyle = style.banner.gold[2]; x.lineWidth = 2.2 * un; for (const e of [3 * un, s - 3 * un]) { x.beginPath(); for (let i = 0; i <= N; i++) x.lineTo(X + (l * 0.98 * i) / N, top + e + wv(i / N)); x.stroke(); }
+  x.fillStyle = style.banner.gold[3]; x.beginPath(); x.arc(X, top - 12 * un, 5 * un, 0, 7); x.fill();
+  x.font = `${s * (o.letter.length > 1 ? 0.5 : 0.62)}px Cinzel`; x.letterSpacing = "0px"; x.textAlign = "center"; x.fillText(o.letter, X + s * 0.62, top + s * 0.73 + wv(0.35));
+  if (o.name === "") return; const ph = 19 * un; x.font = `${13.5 * un}px Cinzel`; const pw = x.measureText(o.name).width + 16 * un, c = X + l * 0.5; x.fillStyle = style.banner.parchment[1]; x.fillRect(c - pw / 2, top - ph - 3 * un, pw, ph); x.strokeStyle = style.banner.gold[1]; x.lineWidth = 1.4 * un; x.strokeRect(c - pw / 2, top - ph - 3 * un, pw, ph); x.fillStyle = style.banner.ink; x.fillText(o.name, c, top - ph * 0.28 - 3 * un);
 };
+/** What somebody says, on a ribbon of parchment that runs out of the speaker (docs/decisions/2026-12-30-speech-on-a-ribbon.md); to: the ribbon's middle in shares of the picture. */
+const ribbon = (x, o, p, w, h, un) => {
+  const px = (o.size ?? 21) * un; x.save(); x.font = `${px}px Fond`; x.letterSpacing = "0px"; const W = Math.max(...o.t.map((t) => x.measureText(t).width)) + 52 * un, Hh = o.t.length * px * 1.25 + 16 * un, cx = o.to[0] * w, cy = o.to[1] * h, l = cx - W / 2, wv = (u) => Math.sin(u * 6.5 + 0.5) * 4.5 * un, N = 30, right = p[0] > cx;
+  const a = right ? l + W : l; x.shadowColor = "rgba(0,0,0,.75)"; x.shadowBlur = 12 * un; x.fillStyle = "#d6bf91"; x.beginPath(); x.moveTo(p[0], p[1]); x.quadraticCurveTo((p[0] + a) / 2, p[1], a, cy - Hh * 0.28); x.lineTo(a, cy + Hh * 0.28); x.quadraticCurveTo((p[0] + a) / 2, p[1] + 8 * un, p[0], p[1] + 5 * un); x.fill();
+  const q = x.createLinearGradient(l, 0, l + W, 0); q.addColorStop(0, "#d9c391"); q.addColorStop(0.12, "#f3e4c0"); q.addColorStop(0.88, "#ecdcb4"); q.addColorStop(1, "#cbb27c"); x.fillStyle = q; x.beginPath(); for (let i = 0; i <= N; i++) x.lineTo(l + (W * i) / N, cy - Hh / 2 + wv(i / N)); if (!right) x.lineTo(l + W - 14 * un, cy); for (let i = N; i >= 0; i--) x.lineTo(l + (W * i) / N, cy + Hh / 2 + wv(i / N)); if (right) x.lineTo(l + 14 * un, cy); x.closePath(); x.fill(); x.shadowBlur = 0; x.strokeStyle = "#8a6020"; x.lineWidth = 1.6 * un; x.stroke();
+  x.fillStyle = "#26170d"; x.textAlign = "center"; o.t.forEach((t, i) => x.fillText(t, cx, cy - Hh / 2 + 8 * un + px * (0.95 + 1.25 * i))); x.restore();
+};
+/** The moon as it stood: lit from the left while it wanes, k: the share of its face that is lit. */
+const moon = (x, o, w, h) => { const un = w / 1280, r = (o.r ?? 34) * un, X = o.at[0] * w, Y = o.at[1] * h; x.save(); const gr = x.createRadialGradient(X, Y, r * 0.6, X, Y, r * 3); gr.addColorStop(0, "rgba(190,205,235,.35)"); gr.addColorStop(1, "rgba(190,205,235,0)"); x.fillStyle = gr; x.fillRect(X - 3 * r, Y - 3 * r, 6 * r, 6 * r); x.fillStyle = "#1a1e2a"; x.beginPath(); x.arc(X, Y, r, 0, 7); x.fill(); x.fillStyle = "#f3ecd6"; x.beginPath(); x.arc(X, Y, r, Math.PI / 2, Math.PI * 1.5); x.ellipse(X, Y, r * (1 - 2 * o.k), r, 0, Math.PI * 1.5, Math.PI / 2, true); x.fill(); x.strokeStyle = "rgba(240,230,200,.5)"; x.lineWidth = 1.4 * un; x.beginPath(); x.arc(X, Y, r, 0, 7); x.stroke(); x.restore(); };
 /** Javelins on their way: the studio cannot draw them yet, so the board marks them as thin strokes. */
 const javelins = (x, o, P, un) => { const [a, b] = [at(o.from), at(o.to)], n = o.n ?? 26; for (let i = 0; i < n; i++) { const j = (H(i, 1) - 0.5) * o.wide * V, nx = -(b[1] - a[1]), ny = b[0] - a[0], l = Math.hypot(nx, ny), u = 0.15 + 0.7 * H(i, 2), p = (t) => { const X = mix(a[0], b[0], t) + (nx / l) * j, Y = mix(a[1], b[1], t) + (ny / l) * j; return P(X, Y, mix(g.ht(...a), g.ht(...b), t) + 0.05 * V * (1 - (2 * t - 1) ** 2) + 0.01 * V); }; const [A, B] = [p(u - 0.045), p(u + 0.045)]; for (const [c, w] of [["rgba(10,8,8,.8)", 4], ["#f0e2bb", 1.9]]) { x.strokeStyle = c; x.lineWidth = w * un; x.beginPath(); x.moveTo(...A); x.lineTo(...B); x.stroke(); } } };
 
@@ -187,14 +201,16 @@ window.draw = async (o) => {
   if (o.spot) { const c2 = document.createElement("canvas"); c2.width = w; c2.height = h; const y = c2.getContext("2d"); y.filter = "saturate(.3) brightness(.42)"; y.drawImage(q.k, 0, 0); y.filter = `blur(${26 * un}px)`; y.globalCompositeOperation = "destination-out"; for (const [a, b, r, e] of o.spot) { const s = P(...at([a, b])); y.beginPath(); y.ellipse(s[0], s[1], r * w, r * w * (e ?? 0.8), 0, 0, 7); y.fill(); } x.drawImage(c2, 0, 0); }
   (o.throws ?? []).forEach((j) => javelins(x, j, P, un));
   for (const a of o.arrows ?? []) { const W = way(a.way), n = 40, R = []; for (let i = 0; i <= n; i++) { const s = W.pos((W.l * i) / n); R.push(P(s.x, s.y)); } const [e1, e0] = [R[n], R[n - 4]], an = Math.atan2(e1[1] - e0[1], e1[0] - e0[0]), aw = (a.w ?? 7) * un, col = a.c ?? "#ffb52e"; for (const [c, k] of [["rgba(14,10,8,.75)", 4 * un], [col, 0]]) { x.strokeStyle = x.fillStyle = c; x.lineWidth = aw + k; x.lineCap = "round"; x.setLineDash(a.dash ? [16 * un, 13 * un] : []); x.beginPath(); R.slice(0, n - 1).forEach((r, i) => (i ? x.lineTo(...r) : x.moveTo(...r))); x.stroke(); x.setLineDash([]); x.beginPath(); const hl = aw * 3 + k; x.moveTo(e1[0] + Math.cos(an) * hl * 0.5, e1[1] + Math.sin(an) * hl * 0.5); x.lineTo(e1[0] - Math.cos(an - 0.5) * hl, e1[1] - Math.sin(an - 0.5) * hl); x.lineTo(e1[0] - Math.cos(an + 0.5) * hl, e1[1] - Math.sin(an + 0.5) * hl); x.fill(); } }
+  for (const q of o.says ?? []) ribbon(x, q, P(...at(q.p)).map((v, i) => v + (i ? (q.up ?? 0) * -un : 0)), w, h, un); // behind the cloth, so that the letter stays free
   for (const b of o.banners ?? []) banner(x, b, P(...at(b.p)), un);
   for (const l of o.names ?? []) { const [A, B] = P(...at(l.p)); x.save(); x.translate(A + (l.dx ?? 0) * un, B + (l.dy ?? 0) * un); x.rotate(-(l.a ?? 0)); TX(x, l.t, 0, 0, (l.s ?? 15) * un, l.c === "river" ? "#a9d2e8" : l.c === "land" ? "#fbf0cf" : l.c === "mount" ? "#e9e4d8" : "#f1e2b8", { sp: l.sp ?? (l.c === "land" || l.c === "mount" ? 0.22 : 0.05), f: l.c === "river" ? "Aleg" : "Cinzel" }); x.restore(); }
   if (o.dim) { x.fillStyle = `rgba(6,6,10,${o.dim})`; x.fillRect(0, 0, w, h); }
   o.over?.({ x, w, h, un, P: (p, z) => P(...at(p), z), TX, sheet, sign: (s) => sign(x, s, w, h), SIDE, H });
+  if (o.moon) moon(x, o.moon, w, h);
   for (const s of o.signs ?? []) sign(x, s, w, h);
-  if (o.note) { x.font = `${13 * un}px Aleg`; x.letterSpacing = "0px"; const W = x.measureText(o.note).width; x.fillStyle = "rgba(8,8,13,.78)"; x.fillRect(12 * un, h - 34 * un, W + 20 * un, 23 * un); x.fillStyle = "#e6d6ac"; x.textAlign = "left"; x.fillText(o.note, 22 * un, h - 18 * un); }
+  if (o.note) { x.font = `${14 * un}px Fond`; x.letterSpacing = "0px"; const W = x.measureText(o.note).width; sheet(x, 12 * un, h - 40 * un, W + 26 * un, 28 * un, un * 0.6); x.fillStyle = "#26170d"; x.textAlign = "left"; x.fillText(o.note, 25 * un, h - 21 * un); }
   return q.k;
 };
-const { SHOTS } = await import("./shots.js");
+const SHOTS = { ...(await import("./shots.js")).SHOTS, ...(await import("./shots-ariovist.js")).SHOTS };
 window.still = (id, more = {}) => { if (!SHOTS[id]) throw new Error(`no shot ${id}`); return window.draw({ ...SHOTS[id], ...more }); };
 window.ids = Object.keys(SHOTS);
