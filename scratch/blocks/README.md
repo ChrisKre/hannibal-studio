@@ -29,6 +29,8 @@ The grounds of `gaul/board` are in a folder of their own: `BLOCKS_DIR=/mnt/proje
 
 Heights and realm areas are too large for git: `/mnt/project-files/blocks/` (another folder: `BLOCKS_DIR`). `heights.py`, `campaign/data.mjs` and `campaign/realm.py` made them from the studio's stages.
 
+**The light** is the low sun of the studio, from the same numbers. The kit has no shade of clouds, no weather and no fires that light the land: a sketch is plainer than the film, and what depends on the light is judged on a still from the studio.
+
 **The finish, "ink plus depth"** ([style guide](../../docs/style.md#ink-plus-depth)), is in `engine.js` and takes its numbers from `finish` in the numbers file:
 
 | Function | Does |

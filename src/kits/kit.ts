@@ -33,6 +33,8 @@ export interface Kit<Entry extends Lockable = any, Now = any> {
   /** Every place an entry names; each must be known. When `held`, the editor shows a handle in their middle that can be dragged. */
   places(x: Entry): Pos[];
   held: boolean;
+  /** It lies over the whole picture and names no place: weather. The renderer draws it with the light, so it has no picture of its own here. */
+  whole?: boolean;
   /** Part of a fight: the timeline lists it with the fights, not with the signs. */
   of_a_fight?: boolean;
   /** Every group an entry names; each must be known. */
