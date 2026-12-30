@@ -4,7 +4,7 @@
 
 ![One frame of each clip](evidence/round-1.jpg)
 
-## The clips and a recommendation
+## The twelve clips and a recommendation
 
 | # | Way to show it | Good for | Test data | Recommendation |
 |---|---|---|---|---|
@@ -22,6 +22,27 @@
 | 12 | One place opens into its whole history, day by day | Depth at one place | Hot days in Jena, 1950 to 2025 | **Take first** |
 
 Not tried: two maps of one place compared (the most useful next, it fits most of the ten best ideas), a grid of people that grows as towers, a line that cuts through the land and becomes a profile, uncertainty that is drawn (blur, a range that breathes).
+
+## Episode 1, the place names: six movements
+
+The owner chose the first episode on 30 December 2026: German places in -ow and -itz, and where they stop. Six movements were tried on the real places, each once alone and all six in one run of 71 seconds without a voice. Code: `names.ts` in [scratch/data-clips](../../../scratch/data-clips/README.md). They use the same frame as the map looks (Germany on the right, 1.16 pixels a kilometre, EPSG:3035), so a movement can be put into a look.
+
+![One frame of each movement](evidence/place-names.jpg)
+
+| # | Movement | What it does in the film | Recommendation |
+|---|---|---|---|
+| 1 | A written name lights up its ending and shrinks into its point | The question; ties word and map together | **Take** |
+| 2 | All places are dust, then the endings light up in groups | The surprise | **Take** |
+| 3 | The line where the endings stop draws itself, then two rivers | The border, and the way to "why" | **Take** |
+| 4 | The points fall down and pile up from west to east | Proof in numbers | Leave out: it says again what 3 shows. Good if the film needs a pause for the numbers |
+| 5 | The odd ones in the west show themselves by name | Honesty, and a smile | **Take** |
+| 6 | A flight down to one town until every name can be read | The viewer looks for his own town | **Take**, as the end |
+
+- **Points light up in no order.** A wave from east to west would look like people moving, which the data does not say.
+- **The line is a calculation, not a historical border.** West of it, fewer than 3 % of the places round a spot end in -ow or -itz (near places count more, 15 km). With 2 % or 5 % it moves by less than 10 km at the four parallels checked (51 to 54 degrees north); at 50.2 degrees the 5 % line runs about 85 km further east. East of it 14.5 % of the places end so, west of it 0.2 %. It is only worked out from 50 to 54.3 degrees north.
+- **Not said by the data:** that these endings are Slavic, and that Elbe and Saale explain the line. Both need sources (researched under [#685](https://github.com/ChrisKre/hannibal-studio/issues/685)).
+- **The count by ending is blind:** Merkenfritz and "Lauf an der Pegnitz" count too. Names doubled on the map are drawn at the larger place (Görlitz, Chemnitz, Zeitz).
+- **Counted three times alike:** 89,330 places, 3,071 in -ow or -itz, 95.3 % of them east of 11 degrees, against 48.2 % of all, in the ideas thread, in its separate check and here. The figures of the line and of Lüchow (26 of 187 within 15 km) were counted only here.
 
 ## What the clips taught
 
@@ -43,6 +64,7 @@ Not tried: two maps of one place compared (the most useful next, it fits most of
 | OpenFlights routes | Open Database License | **June 2014, not updated since** | Only for the test; a film needs newer data |
 | World Atlas of Language Structures, 138A | CC BY 4.0 | | A selection of languages, not of speakers |
 | NOAA GHCN-Daily, station Jena | [CC0](https://registry.opendata.aws/noaa-ghcn/); NOAA asks to be named, and changed data must not be called original | Daily | One station, not corrected for moves |
+| Overture Maps, divisions, release 2026-12-16 (OpenStreetMap contributors) | ODbL | 16 December 2026 | What volunteers entered; Berlin's districts are not in it |
 | Natural Earth through `world-atlas` | Public domain | | Its borders are one view of disputed ones |
 
 - **Clip 6 is a model:** it puts each country's CO₂ at the country's middle.
@@ -50,5 +72,5 @@ Not tried: two maps of one place compared (the most useful next, it fits most of
 
 ## To decide
 
-1. Which of the twelve go on, in the map styles the owner picks.
+1. Which of the six movements the place names film uses.
 2. Whether the turn from map to chart becomes the series' own mark.

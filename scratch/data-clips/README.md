@@ -9,6 +9,9 @@ node prep.ts                  # fetches the data once, checks it, prints every n
 node render.ts                # all clips, 1920x1080, 30 frames a second, into out/ (about 3 minutes on 4 cores)
 node render.ts 2 5            # only these
 node render.ts 2 --at 0,4.5   # single frames, to look at
+
+node places.ts && node names-prep.ts      # the 89,330 German places, for episode 1
+SET=names node render.ts                  # its six movements
 ```
 
 | File | Holds |
@@ -16,6 +19,7 @@ node render.ts 2 --at 0,4.5   # single frames, to look at
 | `prep.ts` | The sources with address and hash, and all sums. It warns when the data is not the state the clips were made from |
 | `kit.ts` | The look, the map, text, time, and the turning of a country into a bar or a circle |
 | `clips.ts` | The twelve clips. Each is drawn from its second alone, so any frame can be drawn by itself |
+| `places.ts`, `names-prep.ts`, `names.ts` | Episode 1, the place names: the places, the sums and the line, the six movements |
 | `render.ts` | Chrome draws, ffmpeg encodes; the same clip rendered twice gave the same file |
 
 The clips, the data and the packages are not in git.

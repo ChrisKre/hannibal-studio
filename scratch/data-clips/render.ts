@@ -2,6 +2,7 @@
  * Draws the clips in headless Chrome and encodes them.
  *   node render.ts                       every clip, 1920x1080, 30 frames a second, into out/
  *   node render.ts 2 5                   only these
+ *   SET=names node render.ts             the clips of names.ts, for the place names episode
  *   node render.ts 2 --at 0,4.5,7        single frames as jpg, to look at (OUT=FOLDER/ puts either elsewhere)
  */
 import { spawn } from "node:child_process";
@@ -10,6 +11,7 @@ import { stripTypeScriptTypes } from "node:module";
 import { chromium } from "playwright-core";
 
 const HERE = new URL(".", import.meta.url).pathname, OUT = process.env.OUT ?? `${HERE}out/`, FPS = 30;
+const SET = process.env.SET === "names" ? { code: "names.ts", data: "names.json" } : { code: "clips.ts", data: "data.json" };
 const args = process.argv.slice(2), at = args.indexOf("--at");
 const stills = at < 0 ? null : args[at + 1].split(",").map(Number);
 const only = (at < 0 ? args : args.slice(0, at)).map(Number);
@@ -18,8 +20,8 @@ mkdirSync(OUT, { recursive: true });
 const js = (f: string) => stripTypeScriptTypes(readFileSync(HERE + f, "utf8")).replace(/^import .*$/gm, "").replace(/^export /gm, "").replace(/^declare .*$/gm, "");
 const page = `<!doctype html><meta charset="utf-8"><canvas id="c" width="1920" height="1080"></canvas>
 <script>${readFileSync(`${HERE}node_modules/d3/dist/d3.min.js`, "utf8")}</script>
-<script>const DATA = ${readFileSync(`${HERE}.cache/data.json`, "utf8").replaceAll("<", "\\u003c")};</script>
-<script>${js("kit.ts")}\n${js("clips.ts")}
+<script>const DATA = ${readFileSync(`${HERE}.cache/${SET.data}`, "utf8").replaceAll("<", "\\u003c")};</script>
+<script>${js("kit.ts")}\n${js(SET.code)}
 const pen = document.getElementById("c").getContext("2d", { willReadFrequently: true }); const made = {};
 window.list = CLIPS.map((c) => ({ id: c.id, seconds: c.seconds }));
 window.frame = async (i, t, type) => {
