@@ -28,6 +28,8 @@ export interface BlockGround {
   shore: Float32Array;
   /** How many times life its heights are drawn, on close ground. */
   raise: number;
+  /** What a campaign map draws otherwise than Hannibal's: its stage says so (`drawn`). */
+  drawn?: Stage["drawn"];
   /** 0 to 1, how much invented wood; one value for WOOD_STEP cells each way. */
   wood: Float32Array;
   /** The campaign map (cells of 500 m): heights and distances are drawn otherwise than on the close ground. */
@@ -155,7 +157,7 @@ export function blockGround(stage: Stage, relief: Uint8Array, rivers: Rivers): B
     sea[i] = relief[4 * i + 2]! & 4 ? 1 : 0;
   }
   const shore = shoreOf(stage, relief, rivers);
-  const g: BlockGround = { west: stage.box.west, north: stage.box.north, w, h, cell, z, shore, raise: raiseOf(z, cell), wood: new Float32Array(0), ...(map ? { map: riverField(stage, rivers) } : {}) };
+  const g: BlockGround = { west: stage.box.west, north: stage.box.north, w, h, cell, z, shore, raise: raiseOf(z, cell), ...(map && stage.drawn ? { drawn: stage.drawn } : {}), wood: new Float32Array(0), ...(map ? { map: riverField(stage, rivers) } : {}) };
   const T = woodland(g, lake, sea);
   const [ww, wh] = [Math.ceil(w / WOOD_STEP), Math.ceil(h / WOOD_STEP)];
   g.wood = new Float32Array(ww * wh);
@@ -176,11 +178,13 @@ function riverField(stage: Stage, rivers: Rivers): NonNullable<BlockGround["map"
   const river = new Float32Array(w * h).fill(MAP_FAR);
   const size = new Float32Array(w * h);
   const best = new Float32Array(w * h).fill(1e9);
-  const reach = Math.ceil(9000 / cell);
+  // 9 km on cells of 500 m. On finer cells the pictures are closer and the lines as much narrower, so 18 cells do there too.
+  const reach = Math.min(18, Math.ceil(9000 / cell));
+  const bold = stage.drawn?.rivers ?? 1;
   for (const pts of smoothLines(rivers))
     for (let q = 0; q + 1 < pts.length; q++) {
       const [[ax, ay, a2], [bx, by]] = [pts[q]!, pts[q + 1]!];
-      const s = Math.sqrt(a2 / 1e5);
+      const s = Math.sqrt((a2 * bold) / 1e5);
       const [dx, dy] = [bx - ax, by - ay];
       const len = dx * dx + dy * dy || 1;
       const [i0, i1] = [Math.min(ax, bx), Math.max(ax, bx)].map((x) => Math.floor((x - west) / cell)) as [number, number];
@@ -201,13 +205,16 @@ function riverField(stage: Stage, rivers: Rivers): NonNullable<BlockGround["map"
 }
 
 /** Invented woods of the campaign map, in clumps of some tens of kilometres; none high up or on the water. */
-function mapForest(T: Woodland, x: number, y: number): number {
+function mapForest(T: Woodland & Pick<BlockGround, "map" | "drawn">, x: number, y: number): number {
   const i = Math.max(0, Math.min(T.h - 1, Math.floor((T.north - y) / T.cell))) * T.w + Math.max(0, Math.min(T.w - 1, Math.floor((x - T.west) / T.cell)));
   if (T.lake[i] || T.sea[i]) return 0;
-  return clamp((fbm(x / 1000, y / 1000, 80, 71) * clamp((1700 - T.z[i]!) / 300) - 0.52) / 0.06);
+  const own = T.drawn?.woods;
+  // A stage that says how its woods lie also keeps them off its rivers, or the story's rivers vanish under trees.
+  if (own && T.map!.river[i]! < 16 * T.cell) return 0;
+  return clamp((fbm(x / 1000, y / 1000, own?.size ?? 80, 71) * clamp((1700 - T.z[i]!) / 300) - (own?.from ?? 0.52)) / 0.06);
 }
 
-function woodland(g: BlockGround, lake: Uint8Array, sea: Uint8Array): Woodland {
+function woodland(g: BlockGround, lake: Uint8Array, sea: Uint8Array): Woodland & BlockGround {
   const { w, h, z, cell } = g;
   const slope = new Float32Array(w * h);
   for (let y = 1; y < h - 1; y++) for (let x = 1; x < w - 1; x++) {
@@ -229,11 +236,16 @@ export function between(a: Float32Array, w: number, h: number, west: number, nor
 }
 
 /** A height as the picture raises it: `heights` times life, and the banks stand over the water. */
-export const raised = (z: number, shore: number, map = false, raise = CLOSE.heights) => {
+export const raised = (z: number, shore: number, map = false, raise = CLOSE.heights, drawn?: Stage["drawn"]) => {
   if (!map) return z * raise - 7 * (1 - clamp((shore + 8) / 36));
   // The campaign map lifts low land strongly and mountains less, and the coast stands over the sea.
   const up = Math.max(0, z);
-  return shore < 0 ? Math.max(-1600, shore / 2) : 350 + 160 * Math.sqrt(up) + 6.9 * up;
+  const sea = Math.max(-1600, shore / 2);
+  const land = 350 + 160 * Math.sqrt(up) + 6.9 * up;
+  if (!drawn) return shore < 0 ? sea : land;
+  // A lake lies at its own height, a little under its shore; the sea is what lies at 0.
+  const lake = drawn.lakes ? clamp(up / 20) : 0;
+  return (drawn.heights ?? 1) * (shore < 0 ? sea + (land - 150 - sea) * lake : land);
 };
 
 /** What stands on the ground asks these two, in stage metres. */
@@ -251,7 +263,7 @@ export const cellAt = (g: Pick<BlockGround, "west" | "north" | "w" | "h" | "cell
   a[Math.max(0, Math.min(g.h - 1, Math.floor((g.north - y) / g.cell))) * g.w + Math.max(0, Math.min(g.w - 1, Math.floor((x - g.west) / g.cell)))]!;
 export const footing = (g: BlockGround): Footing => {
   const shore = (x: number, y: number) => between(g.shore, g.w, g.h, g.west, g.north, g.cell, x, y);
-  return { shore, map: !!g.map, high: (x, y) => cellAt(g, g.z, x, y) > HIGH, height: (x, y) => raised(between(g.z, g.w, g.h, g.west, g.north, g.cell, x, y), shore(x, y), !!g.map, g.raise) };
+  return { shore, map: !!g.map, high: (x, y) => cellAt(g, g.z, x, y) > HIGH, height: (x, y) => raised(between(g.z, g.w, g.h, g.west, g.north, g.cell, x, y), shore(x, y), !!g.map, g.raise, g.drawn) };
 };
 
 /** The view moved as far as it takes to keep the stage's edge out of the picture; the slanted camera sees further north and

@@ -293,6 +293,28 @@ test("Block ground: heights lose the steps of their byte and stay true to it; di
   assert.deepEqual([...distance(5, 1, (i) => i === 1)], [1, 0, 1, 2, 3]);
 });
 
+test("Campaign map: a stage that says so has its lakes at their own height, larger rivers, lower land, and woods off the rivers", () => {
+  const [w, h, cell] = [400, 240, 120];
+  const plain: Stage = { box: { west: -24000, east: 24000, south: -14400, north: 14400, cell }, width: w, height: h, relief: { flat: 160, top: 4900 }, saddle: null };
+  // Land at some 400 m, a lake in the west, and sea along the south.
+  const relief = new Uint8Array(w * h * 4);
+  const up = Math.round(Math.sqrt(400 / 4900) * 255);
+  for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) relief.set([160, j > 200 ? 0 : up, j > 200 ? 4 : i > 40 && i < 120 && j > 60 && j < 140 ? 1 : 0, 255], 4 * (j * w + i));
+  const rivers = { km2Min: 1000, lines: [{ points: [[10000, 14000], [10000, -9000]], km2: [2000, 2000] }] } as unknown as Rivers;
+  const [a, b] = [plain, { ...plain, drawn: { rivers: 4, heights: 0.5, lakes: true, woods: { size: 3, from: 0.3 } } }].map((s) => blockGround(s, relief, rivers)) as [ReturnType<typeof blockGround>, ReturnType<typeof blockGround>];
+  const [on, own] = [footing(a), footing(b)];
+  const [lake, land, sea] = [[-14400, 2400], [2000, 2400], [0, -13000]] as [number, number][] as [[number, number], [number, number], [number, number]];
+  assert.ok(on.height(...lake) < 0, "without it a lake lies as deep as the sea");
+  assert.ok(own.height(...lake) > 0.8 * own.height(...land) && own.height(...lake) < own.height(...land), `${own.height(...lake)} ${own.height(...land)}`);
+  assert.ok(own.height(...sea) < 0, "the sea stays below");
+  assert.ok(Math.abs(own.height(...land) - on.height(...land) / 2) < 1);
+  const at = (g: typeof a) => g.map!.size[100 * w + Math.floor((10000 + 24000) / cell)]!;
+  assert.ok(Math.abs(at(b) - 2 * at(a)) < 1e-6, "four times the land is twice the size");
+  const wood = (g: typeof a, x: number, y: number) => g.wood[Math.floor((14400 - y) / cell / 4) * Math.ceil(w / 4) + Math.floor((x + 24000) / cell / 4)]!;
+  for (let y = 12000; y > -8000; y -= 480) assert.equal(wood(b, 10000, y), 0, "a tree on the river");
+  assert.ok(b.wood.some((v) => v > 0));
+});
+
 function hasChrome(): boolean {
   try {
     return !!chromePath();

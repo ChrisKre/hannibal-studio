@@ -164,6 +164,8 @@ float rs=G.a,lim=mix(.27,.447,smoothstep(.47,1.25,px)),half_=(.5+1.3*rs)*px*(1.+
 if(half_>0.&&inCity<.5){c=mix(c,vec3(.004,.005,.007),(1.-smoothstep(half_+.3*px,half_+1.1*px,e))*.75);c=mix(c,vec3(.050,.135,.235),1.-smoothstep(half_-.3*px,half_+.3*px,e));}
 vec2 wa=w/.55;vec3 A=mix(vec3(.022,.044,.070),vec3(.046,.088,.120),fb(vec2(wa.x/40.-tm*.03,wa.y/14.)));A+=vec3(.05,.08,.09)*.55*step(.76,n1(vec2(wa.x/7.-tm*.2,wa.y/1.2)))*step(.55,n1(wa/21.));
 A+=vec3(.07,.10,.11)*smoothstep(-min(9.*gk,12.),-1.,d)*(.6+.4*step(.5,fract(d/(2.4*gk)+n*.9)));c=mix(A,c,smoothstep(-.35,.35,d+(n-.5)*gk));diffuseColor.rgb=c*1.6;}`;
+/** Snow begins at a height as it is drawn: a map that raises its heights less has it on the same mountains. */
+const mapMain = (heights = 1) => (heights === 1 ? MAP_MAIN : MAP_MAIN.replace("smoothstep(19.,24.,wp.y/1000.", `smoothstep(19.,24.,wp.y/${F(1000 * heights)}`));
 
 /** The trodden ground of up to eight camps: a place in the camp's own units (xy), metres of one of them, 1 a palisade, 2 a square. */
 const CAMPS = 8;
@@ -402,7 +404,7 @@ export class BlockRenderer {
       q.vertexShader = q.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 wp;varying vec3 wn;").replace("#include <begin_vertex>", "#include <begin_vertex>\nwp=position;wn=normal;");
       q.fragmentShader = q.fragmentShader
         .replace("#include <common>", `#include <common>\nvarying vec3 wp;varying vec3 wn;uniform float tm,wide;uniform vec2 flow;uniform vec3 grain;uniform sampler2D gt;uniform vec4 gb;uniform sampler2D tr;uniform vec4 trb;uniform float tro;${NOISE}\n${GRAIN}\n${map ? MAP_FS : GROUND_FS}\n${SOIL_FS}\n${whole ? "" : holes}`)
-        .replace("#include <map_fragment>", `${whole ? "" : "hole(wp.xz);"}${map ? MAP_MAIN : GROUND_MAIN + TRODDEN_MAIN}\ndiffuseColor.rgb=soil(diffuseColor.rgb,wp.xz);`)
+        .replace("#include <map_fragment>", `${whole ? "" : "hole(wp.xz);"}${map ? mapMain(g.drawn?.heights) : GROUND_MAIN + TRODDEN_MAIN}\ndiffuseColor.rgb=soil(diffuseColor.rgb,wp.xz);`)
         // Water has no grain. The land's rock begins where its colour does.
         .replace("#include <normal_fragment_maps>", map
           ? grained(800, [0.03, 0.14], FINISH.grain.campaign, "smoothstep(-.3,.7,(texture2D(gt,(wp.xz-gb.xy)/gb.zw).r*255.-128.)*.1)")
@@ -576,7 +578,7 @@ export class BlockRenderer {
   private floor(x: number, y: number): number {
     const l = this.levels.find((q) => q.cell >= (this.g.map ? 16000 : 600)) ?? this.levels.at(-1)!;
     const at = (a: Float32Array) => between(a, l.w, l.h, this.g.west, this.g.north, l.cell, x, y);
-    return raised(at(l.z), this.g.map ? Math.max(1, at(l.shore)) : at(l.shore), !!this.g.map, this.g.raise);
+    return raised(at(l.z), this.g.map ? Math.max(1, at(l.shore)) : at(l.shore), !!this.g.map, this.g.raise, this.g.drawn);
   }
   /** How far the land in and round a box stands over a height. */
   private above(box: number[], y0: number): number {
@@ -625,7 +627,7 @@ export class BlockRenderer {
     const [pos, nor] = [new Float32Array(n * n * 3), new Float32Array(n * n * 3)];
     const at = (a: number, b: number) => {
       const o = Math.max(0, Math.min(l.h - 1, b)) * l.w + Math.max(0, Math.min(l.w - 1, a));
-      return raised(l.z[o]!, l.shore[o]!, !!this.g.map, this.g.raise);
+      return raised(l.z[o]!, l.shore[o]!, !!this.g.map, this.g.raise, this.g.drawn);
     };
     for (let b = 0, o = 0; b < n; b++) for (let a = 0; a < n; a++, o += 3) {
       const [u, v] = [Math.min(l.w - 1, i * SQUARE + a), Math.min(l.h - 1, j * SQUARE + b)];

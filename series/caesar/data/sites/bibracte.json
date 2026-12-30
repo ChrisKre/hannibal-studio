@@ -1,0 +1,14 @@
+{
+  "name": "Bibracte",
+  "point": [
+    4.03559,
+    46.92583
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "177473",
+    "url": "https://pleiades.stoa.org/places/177473",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

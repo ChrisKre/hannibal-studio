@@ -19,6 +19,8 @@ A stage is a piece of ground at one sharpness. The closer the camera, the smalle
 | [`rhone-crossing`](formats.md#the-crossing-stage) | The stretch where Hannibal may have crossed | 96 by 54 km | about 25 km |
 | `alps` | Col Clapier and its valleys | 90 by 51 km | about 15 km at the pass |
 
+The Caesar series has two of its own, `gaul` and `gaul-east`: [its maps](../../../series/caesar/knowledge/map.md).
+
 From one stage to the next a film cuts or blends; a zoom without a cut is not built ([#262](https://github.com/ChrisKre/hannibal-studio/issues/262)).
 
 ## How sure we are

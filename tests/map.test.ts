@@ -43,7 +43,7 @@ interface Spec {
   predictor: 1 | 2 | 3;
   tile?: [number, number];
   rowsPerStrip?: number;
-  geo?: { west: number; north: number; step: number; point: boolean };
+  geo?: { west: number; north: number; step: number; /** Where a pixel is not square: its height. */ stepY?: number; point: boolean };
 }
 
 /** Writes the samples the plain way, then applies the predictor and compression as the TIFF spec describes. */
@@ -101,7 +101,7 @@ function writeTiff(s: Spec): Uint8Array {
     const g = s.geo;
     const tieX = g.point ? g.west + g.step / 2 : g.west;
     const tieY = g.point ? g.north - g.step / 2 : g.north;
-    entries.push([33550, 12, [g.step, g.step, 0]], [33922, 12, [0, 0, 0, tieX, tieY, 0]], [34735, 3, [1, 1, 0, 2, 1024, 0, 1, 2, 1025, 0, 1, g.point ? 2 : 1]]);
+    entries.push([33550, 12, [g.step, g.stepY ?? g.step, 0]], [33922, 12, [0, 0, 0, tieX, tieY, 0]], [34735, 3, [1, 1, 0, 2, 1024, 0, 1, 2, 1025, 0, 1, g.point ? 2 : 1]]);
   }
   entries.sort((a, b) => a[0] - b[0]);
   const size: Record<number, number> = { 3: 2, 4: 4, 12: 8 };
@@ -217,6 +217,29 @@ test("Thinned tiles: a block becomes its mean height and its middle pixel's wate
   assert.deepEqual([withSea.water[2], withSea.water[3], withSea.water[8], withSea.water[11]], [1, 1, 1, 0]);
   assert.deepEqual(tileCorner("N36_00_W006_00"), { west: -6, south: 36 });
   assert.throws(() => tileCorner("N36_W006"), /not a tile/);
+});
+
+test("Thinned tiles north of 50 N: wider pixels give the same square blocks on the same grid, beside a tile from further south", () => {
+  // As in GLO-30: 12 by 8 pixels a degree instead of 12 by 12, each tile half a pixel west of its degree.
+  const tile = (north: number, across: number, base: number) => {
+    const [dx, dy] = [1 / across, 1 / 12];
+    const geo = { west: 6 - dx / 2, north: north + dy / 2, step: dx, stepY: dy, point: false };
+    const n = across * 12;
+    return {
+      dem: writeTiff({ width: across, height: 12, values: Array.from({ length: n }, (_, i) => base + (i % across) / across), kind: "f32", le: true, compression: 8, predictor: 3, tile: [16, 16], geo }),
+      wbm: writeTiff({ width: across, height: 12, values: Array.from({ length: n }, () => 0), kind: "u8", le: true, compression: 8, predictor: 2, geo }),
+    };
+  };
+  const north = thinTile(tile(51, 8, 100), 3);
+  const south = thinTile(tile(50, 12, 0), 3);
+  assert.deepEqual([north.width, north.height], [4, 4]);
+  assert.ok(Math.abs(north.step - south.step) < 1e-12 && Math.abs(north.west - south.west) < 1e-12, `${north.west} ${south.west}`);
+  // Two pixels across, three down: the mean of 0/8 and 1/8.
+  assert.ok(Math.abs(north.z[0]! - 100.0625) < 1e-4, String(north.z[0]));
+  const m = mosaicThin(2, (i) => [tile(51, 8, 100), tile(50, 12, 0)][i]!, 3);
+  assert.deepEqual([m.width, m.height], [4, 8]);
+  // 8 pixels cannot be cut into blocks that are as wide as 1 pixel is high.
+  assert.throws(() => thinTile(tile(51, 8, 100), 1), /cannot be thinned/);
 });
 
 test("Projection: the central meridian matches the integrated meridian arc, and the map is conformal", () => {
@@ -392,6 +415,25 @@ test("Build: a stage without a saddle and with a sea; no river is drawn across t
   const lines = (JSON.parse(built.outputs["rivers.json"] as string) as { lines: { points: [number, number][] }[] }).lines;
   assert.ok(lines.length > 0);
   for (const l of lines) for (const q of l.points) assert.ok(q[1] > shoreY - 150, `a river vertex lies in the sea: ${q}`);
+});
+
+test("Build: only the lakes a stage lists stay water, a list that misses its lake is refused, and the stage carries how it is drawn", () => {
+  const { cfg, m } = inventedStage();
+  const { saddle: _none, ...rest } = cfg;
+  // Two lakes on the stage, round 7.02 E and 7.08 E.
+  const water = new Uint8Array(m.water.length);
+  const col = (lon: number) => Math.round((lon - m.west) / m.step);
+  const row = Math.round((m.north - 45.0) / m.step);
+  for (const lon of [7.02, 7.08]) for (let j = -5; j <= 5; j++) for (let i = -5; i <= 5; i++) water[(row + j) * m.width + col(lon) + i] = 2;
+  const land = { ...m, water };
+  const flags = (b: { outputs: Record<string, Uint8Array | string> }) => (b.outputs["relief.bin"] as Uint8Array).filter((_, i) => i % 4 === 2).reduce((n, v) => n + (v & 1), 0);
+  const all = buildFrom(rest, land);
+  const one = buildFrom({ ...rest, lakes: [{ name: "der eine", lon: 7.02, lat: 45.0 }], drawn: { rivers: 3, lakes: true, why: "test" } }, land);
+  assert.ok(flags(one) > 0 && Math.abs(flags(one) / flags(all) - 0.5) < 0.1, `${flags(one)} of ${flags(all)}`);
+  assert.deepEqual((one.record.lakes as { list: { water?: string }[] }).list.map((l) => l.water).sort(), ["der eine", undefined]);
+  assert.deepEqual((JSON.parse(one.outputs["stage.json"] as string) as { drawn: unknown }).drawn, { rivers: 3, lakes: true });
+  assert.equal((JSON.parse(all.outputs["stage.json"] as string) as { drawn?: unknown }).drawn, undefined);
+  assert.throws(() => buildFrom({ ...rest, lakes: [{ name: "keiner", lon: 7.05, lat: 45.0 }] }, land), /has no lake/);
 });
 
 test("Build: water from tiles of its own, and marks carried onto the stage at their projected place, without their reasons", () => {

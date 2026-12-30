@@ -16,6 +16,7 @@ import { packFile, packGround } from "./ground-pack.ts";
 import { forward, inverse, type Projection } from "./projection.ts";
 import { findInput, readInput, readProvenance } from "./provenance.ts";
 import { readTiff } from "./tiff.ts";
+import type { Stage } from "../web/ground.ts";
 
 export interface Box {
   west: number;
@@ -38,6 +39,13 @@ export interface StageConfig {
    * this site as certain, by a fact. Otherwise it is `gazetteer`: the gazetteer's word alone.
    */
   places?: { site: string; entity?: string; label: string }[];
+  /**
+   * The lakes that are water on this stage, each by a point on it; every other lake and reservoir of the mask is level
+   * ground (docs/decisions.md). Without the list the mask's lakes keep their flag, as on Hannibal's stages.
+   */
+  lakes?: { name: string; lon: number; lat: number }[];
+  /** How a campaign map draws the stage otherwise than Hannibal's (src/web/ground.ts); `why` stays here. */
+  drawn?: NonNullable<Stage["drawn"]> & { why?: string };
   /** Tiles are read at every `thin`-th pixel's block mean (an odd number), for stages too wide to hold at full detail. */
   thin?: number;
   /** A pass to derive from the heights, for stages that have one. */
@@ -122,31 +130,37 @@ export function mosaic(tiles: { dem: Uint8Array; wbm: Uint8Array }[]): Mosaic {
 /**
  * One tile at a coarser pixel: each `k` by `k` block becomes its mean height and the water value of its middle pixel.
  * The block mean is what a wide stage needs: picking single pixels 30 m apart for cells of 80 m would alias ridges.
+ *
+ * North of 50 N the dataset's pixels are half as wide again in degrees (1.5 by 1 arc second). There a block has fewer
+ * pixels across, so that every thinned tile has the same square pixel. Such a tile sits a quarter of an arc second (some
+ * 5 m) off the others' pixel grid; it is laid onto theirs, which a stage with cells of 80 m or more cannot show.
  */
 export function thinTile(t: { dem: Uint8Array; wbm: Uint8Array }, k: number): { west: number; north: number; step: number; width: number; height: number; z: Float32Array; water: Uint8Array } {
   if (k % 2 !== 1 || k < 1) throw new Error("thin must be an odd number");
   const [dem, wbm] = [readTiff(t.dem), readTiff(t.wbm)];
   const g = dem.geo;
-  if (!g || !wbm.geo || g.dx !== g.dy || g.west !== wbm.geo.west || g.north !== wbm.geo.north || wbm.width !== dem.width) throw new Error("a tile has no position, or its water mask does not cover it");
+  if (!g || !wbm.geo || g.west !== wbm.geo.west || g.north !== wbm.geo.north || wbm.width !== dem.width) throw new Error("a tile has no position, or its water mask does not cover it");
   if (!(dem.data instanceof Float32Array) || !(wbm.data instanceof Uint8Array)) throw new Error("unexpected sample type in a tile");
-  if (dem.width % k || dem.height % k) throw new Error(`a tile of ${dem.width} by ${dem.height} pixels cannot be thinned by ${k}`);
-  const [width, height] = [dem.width / k, dem.height / k];
+  // Pixels across a block: k, or fewer where a pixel is wider than high.
+  const across = Math.round((k * g.dy) / g.dx);
+  if (across < 1 || Math.abs(across * g.dx - k * g.dy) > g.dy * 1e-6 || dem.width % across || dem.height % k) throw new Error(`a tile of ${dem.width} by ${dem.height} pixels cannot be thinned by ${k}`);
+  const [width, height] = [dem.width / across, dem.height / k];
   const z = new Float32Array(width * height);
   const water = new Uint8Array(width * height);
-  const mid = (k - 1) / 2;
+  const [midX, midY] = [across >> 1, k >> 1];
   for (let y = 0; y < height; y++) {
     for (let x = 0; x < width; x++) {
       let sum = 0;
-      for (let dy = 0; dy < k; dy++) for (let dx = 0; dx < k; dx++) {
-        const v = dem.data[(y * k + dy) * dem.width + x * k + dx]!;
+      for (let dy = 0; dy < k; dy++) for (let dx = 0; dx < across; dx++) {
+        const v = dem.data[(y * k + dy) * dem.width + x * across + dx]!;
         if (Number.isNaN(v) || v === dem.noData) throw new Error("a tile holds no-data pixels");
         sum += v;
       }
-      z[y * width + x] = sum / (k * k);
-      water[y * width + x] = wbm.data[(y * k + mid) * dem.width + x * k + mid]!;
+      z[y * width + x] = sum / (across * k);
+      water[y * width + x] = wbm.data[(y * k + midY) * dem.width + x * across + midX]!;
     }
   }
-  return { west: g.west, north: g.north, step: g.dx * k, width, height, z, water };
+  return { west: g.dx === g.dy ? g.west : g.west + (g.dx - g.dy) / 2, north: g.north, step: g.dy * k, width, height, z, water };
 }
 
 /** Thinned tiles side by side. Tiles are read one at a time, so a wide stage does not hold them all at full detail. */
@@ -318,11 +332,19 @@ export function buildFrom(
   lap("relief");
 
   // Lakes on the stage, as the water body mask has them.
+  const kept = new Map((cfg.lakes ?? []).map((l) => {
+    const [x, y] = forward(p, l.lon, l.lat);
+    const [i, j] = [Math.floor((x - s.west) / s.cell), Math.floor((s.north - y) / s.cell)];
+    if (i < 0 || j < 0 || i >= g.w || j >= g.h || sr.water[j * g.w + i] !== 2) throw new Error(`lake "${l.name}": the water body mask has no lake at ${l.lon} E, ${l.lat} N`);
+    return [j * g.w + i, l.name] as const;
+  }));
   const seen = new Uint8Array(g.w * g.h);
-  const lakes: { lon: number; lat: number; km2: number; surface: number }[] = [];
+  const lakes: { lon: number; lat: number; km2: number; surface: number; water?: string }[] = [];
   for (let c = 0; c < g.w * g.h; c++) {
     if (seen[c] || sr.water[c] !== 2) continue;
     const stack = [c];
+    const cells: number[] = [];
+    let name: string | undefined;
     seen[c] = 1;
     let n = 0;
     let sx = 0;
@@ -330,6 +352,8 @@ export function buildFrom(
     let sz = 0;
     while (stack.length) {
       const q = stack.pop()!;
+      if (cfg.lakes) cells.push(q);
+      name ??= kept.get(q);
       n++;
       sx += q % g.w;
       sy += Math.floor(q / g.w);
@@ -347,10 +371,11 @@ export function buildFrom(
         }
       }
     }
+    if (cfg.lakes && !name) for (const q of cells) relief[4 * q + 2]! &= ~FLAG.lake;
     const km2 = (n * s.cell * s.cell) / 1e6;
     if (km2 < 0.05) continue;
     const [lon, lat] = inverse(p, g.x(sx / n), g.y(sy / n));
-    lakes.push({ lon: round(lon, 4), lat: round(lat, 4), km2: round(km2, 2), surface: Math.round(sz / n) });
+    lakes.push({ lon: round(lon, 4), lat: round(lat, 4), km2: round(km2, 2), surface: Math.round(sz / n), ...(name ? { water: name } : {}) });
   }
   lakes.sort((a, b) => b.km2 - a.km2);
   lap("lakes");
@@ -418,6 +443,7 @@ export function buildFrom(
     relief: { format: "RGBA bytes, row by row from the north-west: R light (flat = level ground), G sqrt(height/top)*255, B flags (1 lake, 2 river surface, 4 sea), A what G rounds away: (exact - G + 0.5)*250, or 255 when the stage does not keep it", ...cfg.relief },
     heights: { min: round(lo, 1), max: round(hi, 1) },
     saddle: candidates[0] ?? null,
+    ...(cfg.drawn ? { drawn: Object.fromEntries(Object.entries(cfg.drawn).filter(([k]) => k !== "why")) } : {}),
     ...(cfg.shots ? { shots: cfg.shots } : {}),
     ...(cfg.marks
       ? {
@@ -449,7 +475,7 @@ export function buildFrom(
       others: candidates.slice(1),
       startEleMinusFound: start.ele !== undefined && candidates[0] ? round(start.ele - candidates[0].height, 1) : null,
     } } : {}),
-    lakes: { note: "Water body mask value 2 (lake), connected, at least 0.05 km². The heights hold their surface; no river is drawn across them.", list: lakes },
+    lakes: { note: "Water body mask value 2 (lake), connected, at least 0.05 km². The heights hold their surface; no river is drawn across them." + (cfg.lakes ? " `water`: drawn as a lake; every other one is level ground." : ""), list: lakes },
     rivers: { km2Min: cfg.water.riverKm2, lines: riverLines.length, vertices: riverLines.reduce((n, l) => n + l.points.length, 0), maskRiverPixelsOnStage: maskRiver, withinAbout100mOfADrawnRiver: maskRiver ? round(nearDrawn / maskRiver, 3) : null },
   };
   lap("hashes");

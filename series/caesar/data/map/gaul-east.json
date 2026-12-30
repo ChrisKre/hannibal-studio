@@ -1,0 +1,234 @@
+{
+  "about": "The middle stage of the Caesar series: from the Loire to Lake Constance and from the Isère to the Vosges, the ground of episode 1 (the Helvetii's land, the two ways out, the march to Bibracte) and of the way to Vesontio in episode 2. Every number here is a choice, not a measurement; the build records what came out in gaul-east.build.json.",
+  "projection": {
+    "kind": "transverse mercator, WGS 84",
+    "lon0": 6.4,
+    "lat0": 46.6,
+    "k0": 1,
+    "why": "Conformal, centred on the Jura: the scale error is about 0.12 % at the east and west edges (307 km from the central meridian)."
+  },
+  "stage": {
+    "west": -307200,
+    "east": 307200,
+    "south": -172800,
+    "north": 172800,
+    "cell": 120,
+    "why": "614 by 346 km, 16:9: from the Loire in the west to the Rhine above Lake Constance in the east, so that the Helvetii's whole land (between the Rhine, the Jura, Lake Geneva and the Rhône), the Saône and Bibracte lie on it, away from the edges the camera cannot show. On the wide stage these are pictures of 150 to 400 km, too close for its cells of 500 m. The cell of 120 m keeps a view sharp down to about 120 m a unit, a picture some 150 km wide; it is above 100 m, so the stage is drawn as a campaign map."
+  },
+  "water": {
+    "west": -312000,
+    "east": 328800,
+    "south": -220800,
+    "north": 240000,
+    "cell": 120,
+    "riverKm2": 1000,
+    "plain": {
+      "radius": 1200,
+      "relief": 60,
+      "km2": 1500
+    },
+    "why": "Rivers need their catchments: the Saône and the Doubs rise near 48 N, the Rhône near 8.4 E, the Rhine and the Aare in the Alps, the Loire near 44.8 N, so water is computed on 45 tiles (2–11 E, 44–49 N). The small part of the Rhine's land east of 11 E and of the Allier's south of 44.6 N is left out. Drawn from 1,000 km² of land above, so that the Arroux, on which Toulon-sur-Arroux stands, is there; on flat land, where the surface model cannot tell where water runs, from 1,500 km²."
+  },
+  "lakes": [
+    {
+      "name": "Genfersee",
+      "lon": 6.5,
+      "lat": 46.43
+    },
+    {
+      "name": "Neuenburgersee",
+      "lon": 6.87,
+      "lat": 46.91
+    },
+    {
+      "name": "Bielersee",
+      "lon": 7.17,
+      "lat": 47.09
+    },
+    {
+      "name": "Murtensee",
+      "lon": 7.08,
+      "lat": 46.93
+    },
+    {
+      "name": "Bodensee",
+      "lon": 9.4,
+      "lat": 47.6
+    },
+    {
+      "name": "Zürichsee",
+      "lon": 8.65,
+      "lat": 47.25
+    },
+    {
+      "name": "Vierwaldstättersee",
+      "lon": 8.4,
+      "lat": 47.02
+    },
+    {
+      "name": "Zugersee",
+      "lon": 8.48,
+      "lat": 47.12
+    },
+    {
+      "name": "Thunersee",
+      "lon": 7.72,
+      "lat": 46.69
+    },
+    {
+      "name": "Brienzersee",
+      "lon": 7.97,
+      "lat": 46.73
+    },
+    {
+      "name": "Walensee",
+      "lon": 9.2,
+      "lat": 47.125
+    },
+    {
+      "name": "Lac d’Annecy",
+      "lon": 6.18,
+      "lat": 45.86
+    },
+    {
+      "name": "Lac du Bourget",
+      "lon": 5.865,
+      "lat": 45.73
+    },
+    {
+      "name": "Lago Maggiore",
+      "lon": 8.65,
+      "lat": 45.95
+    },
+    {
+      "name": "Luganersee",
+      "lon": 8.9724,
+      "lat": 45.9734
+    },
+    {
+      "name": "Comer See",
+      "lon": 9.26,
+      "lat": 46.05
+    },
+    {
+      "name": "Iseosee",
+      "lon": 10.06,
+      "lat": 45.73
+    }
+  ],
+  "lakesWhy": "Large natural lakes, chosen by the studio; Caesar names Lake Geneva as a border of the Helvetii. Drawn with today's shores: those of the lakes under the Jura were moved in the 19th century. Everything else the water body mask calls a lake, today's reservoirs among it, is level ground.",
+  "drawn": {
+    "rivers": 4,
+    "heights": 0.45,
+    "lakes": true,
+    "woods": {
+      "size": 30,
+      "from": 0.57
+    },
+    "why": "rivers: The drawing never shows a river with less than about 7,300 km² of land above it on a campaign map. Counted four times, rivers show from about 1,800: the Doubs, the upper Loire and the Arroux at Toulon-sur-Arroux (about 2,100). heights: seen from nearer, Hannibal's campaign heights turn the Jura into spikes that hide the valleys the story goes through; 0.45 was chosen by eye. lakes: at the sea's height Lake Geneva would lie in a deep pit. woods: invented as everywhere, in smaller clumps, because Hannibal's, 80 km apart, cover half a picture seen from nearer; kept off the rivers, which the story needs to be seen."
+  },
+  "thin": 3,
+  "tiles": [
+    "N44_00_E002_00",
+    "N44_00_E003_00",
+    "N44_00_E004_00",
+    "N44_00_E005_00",
+    "N44_00_E006_00",
+    "N44_00_E007_00",
+    "N44_00_E008_00",
+    "N44_00_E009_00",
+    "N44_00_E010_00",
+    "N45_00_E002_00",
+    "N45_00_E003_00",
+    "N45_00_E004_00",
+    "N45_00_E005_00",
+    "N45_00_E006_00",
+    "N45_00_E007_00",
+    "N45_00_E008_00",
+    "N45_00_E009_00",
+    "N45_00_E010_00",
+    "N46_00_E002_00",
+    "N46_00_E003_00",
+    "N46_00_E004_00",
+    "N46_00_E005_00",
+    "N46_00_E006_00",
+    "N46_00_E007_00",
+    "N46_00_E008_00",
+    "N46_00_E009_00",
+    "N46_00_E010_00",
+    "N47_00_E002_00",
+    "N47_00_E003_00",
+    "N47_00_E004_00",
+    "N47_00_E005_00",
+    "N47_00_E006_00",
+    "N47_00_E007_00",
+    "N47_00_E008_00",
+    "N47_00_E009_00",
+    "N47_00_E010_00",
+    "N48_00_E002_00",
+    "N48_00_E003_00",
+    "N48_00_E004_00",
+    "N48_00_E005_00",
+    "N48_00_E006_00",
+    "N48_00_E007_00",
+    "N48_00_E008_00",
+    "N48_00_E009_00",
+    "N48_00_E010_00"
+  ],
+  "tilesWhy": "45 tiles, 2–11 E and 44–49 N, each 3 by 3 block of pixels as its mean height, about 90 m: enough for 120 m cells.",
+  "places": [
+    {
+      "site": "geneva",
+      "entity": "geneva",
+      "label": "Genava"
+    },
+    {
+      "site": "bibracte",
+      "entity": "bibracte",
+      "label": "Bibracte"
+    },
+    {
+      "site": "vesontio",
+      "label": "Vesontio"
+    }
+  ],
+  "shots": {
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 614400
+    },
+    "helvetii": {
+      "x": 85000,
+      "y": 35000,
+      "width": 400000
+    },
+    "march": {
+      "x": -107000,
+      "y": -20000,
+      "width": 400000
+    },
+    "geneva": {
+      "x": -30000,
+      "y": -45000,
+      "width": 160000
+    }
+  },
+  "relief": {
+    "azimuth": 315,
+    "altitude": 45,
+    "flat": 160,
+    "top": 4900,
+    "why": "Light from the north-west, as on the other stages. top is above Mont Blanc (about 4,810 m), the highest ground on the stage."
+  },
+  "marks": [
+    {
+      "id": "battle-near-bibracte",
+      "label": "Schlachtfeld, vermutet",
+      "lon": 4.1,
+      "lat": 46.72,
+      "grade": "chosen",
+      "why": "No ancient writer names the place. The owner chose to show the battle north-west of Toulon-sur-Arroux, as presumed (30 December 2026), after the notes of the Landmark edition; Goldsworthy says it cannot be located. The spot itself is the studio's: about 4 km north-west of the town."
+    }
+  ]
+}

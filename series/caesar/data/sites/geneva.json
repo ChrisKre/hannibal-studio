@@ -1,0 +1,14 @@
+{
+  "name": "Genava",
+  "point": [
+    6.1438,
+    46.20196
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "177528",
+    "url": "https://pleiades.stoa.org/places/177528",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}
