@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says that as the Romans pushed back Hannibal's centre at Cannae, the narrow gaps between their maniples vanished and the units merged into one great crowd, while the officers fed in men from the reserve lines to keep the advance going; at last the Gauls and Spaniards gave way in the centre and the Romans surged forward, victory in sight",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p210"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "At the moment of success the Roman lines were one crowd, Goldsworthy says",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "9c0326f07d0364265d011f8c06cdae90cf359a11f789a6e406d8d16cd92f43f6"
+  }
+}

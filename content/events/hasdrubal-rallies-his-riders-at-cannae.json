@@ -1,0 +1,20 @@
+{
+  "title": "Hasdrubal holds his riders back from the pursuit",
+  "facts": [
+    "goldsworthy-hasdrubal-rallies-his-riders"
+  ],
+  "who": [
+    "iberians"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "cannae-cavalry-by-the-river"
+  ],
+  "part_of": "cannae-battle"
+}

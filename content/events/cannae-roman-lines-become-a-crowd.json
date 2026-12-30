@@ -1,0 +1,22 @@
+{
+  "title": "The Roman lines merge into a crowd and the Libyans turn on it",
+  "facts": [
+    "goldsworthy-roman-lines-become-a-crowd",
+    "goldsworthy-libyans-turn-in-order"
+  ],
+  "who": [
+    "romans",
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "cannae-cavalry-by-the-river"
+  ],
+  "part_of": "cannae-battle"
+}

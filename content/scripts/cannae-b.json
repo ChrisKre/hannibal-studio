@@ -1,0 +1,599 @@
+{
+  "title": "Cannae: zweite Fassung, nach den zehn Regeln",
+  "language": "de",
+  "beats": [
+    {
+      "id": "auftakt",
+      "text": "Auf einer staubigen Ebene in Apulien hat das größte Heer, das Rom je aufgestellt hat, den Sieg vor Augen. Die Mitte des Feindes ist eingebrochen, die Kelten und Iberer weichen zurück, und immer mehr Römer drängen in die Lücke, um die Schlacht zu beenden. Doch rechts und links von ihnen stehen Männer, die bis jetzt nur gewartet haben.",
+      "see": "From above: a broad red block pours into a gap in a thin line; at both edges of the picture two still, dark blocks, not yet named",
+      "facts": [
+        "goldsworthy-roman-lines-become-a-crowd",
+        "goldsworthy-libyans-turn-in-order",
+        "crescent-line",
+        "eight-legions",
+        "livy-volturnus-dust",
+        "goldsworthy-africans-in-the-crush",
+        "livy-hannibal-marches-to-cannae",
+        "goldsworthy-31-july-1-august"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge zehn: Cannae.",
+      "see": "The title over the plain and the river, empty now",
+      "facts": [
+        "goldsworthy-cannae-2-august"
+      ]
+    },
+    {
+      "id": "lage-ort",
+      "text": "Ende Juli des Jahres 216 vor Christus stehen sich in Apulien, im Süden Italiens, zwei Heere gegenüber, und beide müssen die Entscheidung bald suchen.",
+      "see": "Campaign map, still: the heel of Italy, two banners a finger apart",
+      "facts": [
+        "goldsworthy-31-july-1-august",
+        "goldsworthy-both-need-battle",
+        "livy-hannibal-marches-to-cannae",
+        "goldsworthy-cannae-2-august"
+      ]
+    },
+    {
+      "id": "lage-rom",
+      "text": "Hannibal, der Feldherr Karthagos, hat die Römer in diesem Krieg schon dreimal geschlagen. Zuletzt hat ihm der vorsichtige Fabius ein halbes Jahr lang die Schlacht verweigert, und Rom hat die Zeit genutzt, um sich zu erholen. Jetzt will der Senat die große Schlacht. Acht Legionen hat er aufgeboten, doppelt so viele wie in einem gewöhnlichen Jahr, und mit den Verbündeten sind das ungefähr achtzigtausend Mann zu Fuß und sechstausend Reiter.",
+      "see": "Campaign map: three small marks of old battles; then the squares of the Roman strength grow beside the banner until they fill the panel",
+      "facts": [
+        "hannibal-speaks-before-cannae",
+        "fabius-refuses-battle",
+        "goldsworthy-armies-216",
+        "senate-orders-battle",
+        "eight-legions"
+      ]
+    },
+    {
+      "id": "lage-rekruten",
+      "text": "Die Soldaten sind zuversichtlich, und besonders die Verbündeten, deren Felder Hannibal verwüstet hat, wollen endlich Rache. Doch mehr als die Hälfte des Heeres besteht aus Rekruten, die Truppen haben kaum gemeinsam geübt, und keiner ihrer Offiziere hat je so viele Männer geführt.",
+      "see": "A Roman column on the march: new shields beside worn ones, gaps, an officer riding back and forth",
+      "facts": [
+        "goldsworthy-army-eager-216",
+        "goldsworthy-army-new-to-its-size"
+      ]
+    },
+    {
+      "id": "lage-hannibal",
+      "text": "Hannibal hat fünfzigtausend Mann, und seine größte Stärke sind die zehntausend Reiter. Aber neue Libyer oder Iberer hat er nicht mehr bekommen, und seine Soldaten haben schon nach ihrem Sold und nach Brot gerufen. Rom ist nach drei Niederlagen stärker als zuvor. Hannibal würde vielleicht schon eine einzige nicht überstehen.",
+      "see": "The other banner: forty squares on foot, ten on horse; behind it the long road back over the Alps, empty",
+      "facts": [
+        "punic-army-at-cannae",
+        "polybius-cavalry-lesson",
+        "goldsworthy-no-new-libyans-or-spaniards",
+        "livy-hannibal-marches-to-cannae",
+        "goldsworthy-roman-plan",
+        "goldsworthy-armies-216",
+        "hannibal-speaks-before-cannae"
+      ]
+    },
+    {
+      "id": "lage-korn",
+      "text": "Um die Römer zur Schlacht zu zwingen, hat er ihnen in diesem Sommer etwas weggenommen, das beide Heere brauchen. In der Burg der zerstörten Stadt Cannae lag das Getreide, aus dem sich das römische Heer versorgte. Damit haben seine Männer fürs Erste zu essen, und die Römer müssen ein riesiges Heer ohne diese Vorräte ernähren.",
+      "see": "The hill of Cannae with its broken walls; Hannibal's banner on the citadel, grain sacks going the wrong way",
+      "facts": [
+        "hannibal-seizes-cannae",
+        "goldsworthy-no-safe-withdrawal",
+        "goldsworthy-both-need-battle"
+      ]
+    },
+    {
+      "id": "lage-zwang",
+      "text": "Lange hilft das Hannibal aber nicht. Um Nachschub zu suchen, müsste er seine Leute weit im Land verteilen, und das kann er nicht mehr wagen, seit die Römer so nah sind. Wem hier zuerst das Essen ausgeht, der muss abziehen, und wer vor den Augen des Feindes abzieht, ist in Gefahr.",
+      "see": "The two camps on the still map; thin foraging lines reach out from Hannibal's camp and shrink back one by one",
+      "facts": [
+        "goldsworthy-both-need-battle",
+        "goldsworthy-no-safe-withdrawal"
+      ]
+    },
+    {
+      "id": "streit-konsuln",
+      "text": "Geführt wird das römische Heer von zwei Konsuln, und sie sind sich nicht einig. Lucius Aemilius Paullus stammt aus einer reichen, mächtigen Familie und hat schon in Illyrien einen Krieg gewonnen. Gaius Terentius Varro ist ein Aufsteiger. Weil Paullus einflussreiche Nachkommen hat und Varro nicht, wird man später vor allem Varro die Schuld an diesem Feldzug geben. Dabei hat auch er gute Gründe.",
+      "see": "Two consuls' banners side by side; Varro's a little apart",
+      "facts": [
+        "goldsworthy-varro-scapegoat",
+        "aemilius-fears-the-plain",
+        "goldsworthy-no-safe-withdrawal"
+      ]
+    },
+    {
+      "id": "streit-paullus",
+      "text": "Ungefähr neun Kilometer vor Hannibals Lager machen die Römer halt. Paullus sieht ringsum nur flaches, kahles Land. Hier will er nicht kämpfen, weil Hannibal die stärkeren Reiter hat. Er möchte den Feind weglocken, in ein Gelände, in dem das Fußvolk entscheidet.",
+      "see": "The plain from the Roman side: nothing taller than a thistle; a distance line of nine kilometres to the hill",
+      "facts": [
+        "camp-fifty-stades",
+        "aemilius-fears-the-plain"
+      ]
+    },
+    {
+      "id": "streit-varro",
+      "text": "Varro widerspricht, aus Unerfahrenheit, wie es später heißt. Und doch spricht einiges für ihn. Wer jetzt umkehrt, muss zurück über die offene Ebene, wo die feindlichen Reiter im Vorteil sind. Die Soldaten, die auf den Kampf brennen, würden den Mut verlieren. Und je länger der Feldzug dauert, desto eher müssen die Konsuln das Heer teilen, weil sie so viele Menschen und Pferde nicht satt bekommen.",
+      "see": "The same plain, seen backwards: the long way home, and cavalry that could ride anywhere on it",
+      "facts": [
+        "aemilius-fears-the-plain",
+        "goldsworthy-no-safe-withdrawal",
+        "goldsworthy-army-eager-216"
+      ]
+    },
+    {
+      "id": "streit-wechsel",
+      "text": "Einigen müssen sie sich nicht, denn wenn zwei Konsuln gemeinsam im Feld stehen, führt jeder das Heer abwechselnd einen Tag lang. Der nächste Tag gehört Varro. Er lässt vorrücken, obwohl Paullus protestiert.",
+      "see": "A small marker of command moves from one banner to the other; the column sets off",
+      "facts": [
+        "alternate-days-command"
+      ]
+    },
+    {
+      "id": "marsch",
+      "text": "Hannibal lässt sie nicht einfach kommen. Seine Reiter und Leichtbewaffneten greifen die Römer mitten auf dem Marsch an, und in den Reihen bricht Verwirrung aus. Aber die Römer fangen sich. Sie stellen schweres Fußvolk nach vorn, schicken Legionäre zwischen ihre leichten Truppen und gewinnen langsam die Oberhand, bis die Nacht den Kampf beendet. Varro ist dem Feind näher gekommen, und mit jedem Schritt wird es gefährlicher, noch einmal umzukehren.",
+      "see": "Riders strike the long red column from the side; it buckles, then a hard edge of shields forms; dusk",
+      "facts": [
+        "skirmish-on-the-march",
+        "alternate-days-command",
+        "goldsworthy-no-safe-withdrawal"
+      ]
+    },
+    {
+      "id": "lager-paullus",
+      "text": "Am Tag darauf befiehlt wieder Paullus. Er hält den Ort noch immer für falsch, aber er kann das Heer nicht mehr sicher wegführen, weil der Feind zu nah ist. Also schlägt er am Fluss Aufidus zwei Lager auf. Zwei Drittel des Heeres bleiben auf der einen Seite. Das letzte Drittel liegt knapp zwei Kilometer entfernt am anderen Ufer, damit es die eigenen Leute beim Futterholen schützt und die des Feindes bedroht.",
+      "see": "Block map of the river: a large camp, a ford, a small camp on the other bank",
+      "facts": [
+        "two-camps-on-the-aufidus",
+        "alternate-days-command",
+        "goldsworthy-no-safe-withdrawal"
+      ]
+    },
+    {
+      "id": "lager-hannibal",
+      "text": "Hannibal fürchtet, dass der missglückte Angriff seinen Männern den Mut genommen hat. Also ruft er sie zusammen und zeigt ihnen das Land ringsum. Etwas Besseres, sagt er, hätten sie sich von den Göttern nicht wünschen können, als mit ihren überlegenen Reitern gerade hier um alles zu kämpfen. Dann schlägt er sein Lager auf derselben Seite des Flusses auf, auf der das große Lager der Römer steht.",
+      "see": "Hannibal's banner before his ranks; then his camp moves across the river towards the larger Roman camp",
+      "facts": [
+        "hannibal-speaks-before-cannae",
+        "hannibal-camps-by-larger-roman-camp"
+      ]
+    },
+    {
+      "id": "angebot-ebene",
+      "text": "Am ersten August führt er sein ganzes Heer hinaus und stellt es am Fluss auf. Wenn die Römer jetzt kommen, dann kämpfen sie in der offenen Ebene, die seinen Reitern gehört. Aber an diesem Tag befiehlt Paullus, und er bleibt im Lager. Er verstärkt die Wachen und wartet ab, weil er sieht, dass Hannibal bald weiterziehen muss, um seine Männer zu ernähren.",
+      "see": "Hannibal's whole line on the bank, facing a closed gate; the sun moves, nobody comes",
+      "facts": [
+        "hannibal-offers-battle-216",
+        "goldsworthy-31-july-1-august",
+        "aemilius-fears-the-plain"
+      ]
+    },
+    {
+      "id": "angebot-wasser",
+      "text": "Hannibal hat keine Zeit zum Warten. Während das übrige Heer ins Lager zurückgeht, schickt er seine numidischen Reiter über den Fluss. Sie überfallen die Männer, die für das kleine Lager Wasser holen, und reiten bis dicht vor das Tor.",
+      "see": "Light horsemen splash through the ford; water carriers drop their jars and run for the gate",
+      "facts": [
+        "numidians-raid-the-watering",
+        "hannibal-offers-battle-216",
+        "numidians-keep-allied-horse-busy"
+      ]
+    },
+    {
+      "id": "angebot-zorn",
+      "text": "Für die Römer ist das schwer zu ertragen. Ihr größtes Heer sitzt hinter seinen Wällen, und das kleine Lager kann nicht einmal mehr Wasser holen. Die Soldaten sind das Warten leid, und Varro will jetzt erst recht kämpfen.",
+      "see": "Inside the rampart: men crowd at the wall and look out; Varro's banner among them",
+      "facts": [
+        "polybius-soldiers-chafe-at-waiting",
+        "livy-varro-without-consulting",
+        "numidians-raid-the-watering",
+        "eight-legions"
+      ]
+    },
+    {
+      "id": "angebot-stadt",
+      "text": "Währenddessen hat Rom erfahren, dass sich die Heere gegenüberstehen. Die Menschen haben Angst, weil sie sich ausmalen, was geschieht, wenn auch dieses Heer verloren geht. In jedem Haus und in jedem Tempel sehen sie Vorzeichen, und in der ganzen Stadt wird gebetet und geopfert.",
+      "see": "Campaign map: a road north to Rome; the city by night, small lights in every street",
+      "facts": [
+        "polybius-rome-prays-before-cannae"
+      ]
+    },
+    {
+      "id": "wahl-platz",
+      "text": "Am zweiten August hat Varro das Kommando, und er hat sich entschieden. Er wird kämpfen, aber nicht dort, wo Hannibal es ihm angeboten hat. Auf der anderen Seite des Flusses, wo das kleine Lager steht, ist die Ebene schmaler. Links begrenzen sie die Hügel von Cannae und rechts der Aufidus, und wenn das römische Heer den Raum dazwischen ausfüllt, können Hannibals Reiter es nicht umgehen.",
+      "see": "Block map: the river, the hills, the gap between them; a line drawn from one to the other fits exactly",
+      "facts": [
+        "goldsworthy-paullus-agreed",
+        "goldsworthy-roman-plan",
+        "goldsworthy-why-so-deep",
+        "alternate-days-command",
+        "goldsworthy-red-vexillum",
+        "two-camps-on-the-aufidus"
+      ]
+    },
+    {
+      "id": "wahl-gefragt",
+      "text": "Seinen Kollegen soll er nicht einmal gefragt haben, aber das ist kaum zu glauben. Wahrscheinlich hat Paullus zugestimmt. Auf diesem Platz fehlt Hannibals Reitern immerhin der offene Raum, vor dem er gewarnt hat.",
+      "see": "The two consuls' banners over the same gap on the map",
+      "facts": [
+        "livy-varro-without-consulting",
+        "goldsworthy-paullus-agreed",
+        "aemilius-fears-the-plain",
+        "goldsworthy-roman-plan"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "morgen-fahne",
+      "text": "Früh am Morgen hängt vor Varros Zelt eine rote Fahne, das Zeichen zur Schlacht. Als die Sonne aufgeht, zieht das Heer aus dem großen Lager über den Fluss und nimmt drüben die Männer aus dem kleinen Lager auf.",
+      "see": "Grey light, a tent, a red cloth goes up; then the ford full of men, the first sun on the water",
+      "facts": [
+        "goldsworthy-red-vexillum",
+        "romans-cross-and-form-one-line"
+      ]
+    },
+    {
+      "id": "morgen-zehntausend",
+      "text": "Zehntausend Mann lässt Paullus zurück, und auch das ist durchdacht. Wenn Hannibal mit seinem ganzen Heer ausrückt, sollen sie sein Lager stürmen. Wenn er dort eine starke Wache lässt, fehlen ihm diese Männer in der Schlacht.",
+      "see": "The large camp, still full of men; a dotted arrow points from it to Hannibal's camp",
+      "facts": [
+        "aemilius-leaves-ten-thousand"
+      ]
+    },
+    {
+      "id": "morgen-antwort",
+      "text": "Ob Hannibal überhaupt kommt, ist nicht sicher. Den Platz haben die Römer ausgesucht, und niemand zwingt ihn, dort zu kämpfen. Aber auch er braucht die Schlacht, bevor seinen Männern das Essen ausgeht, und er zögert nicht lange. Seine Schleuderer von den Balearen und die übrigen Leichtbewaffneten schickt er voraus, damit sie den Aufmarsch decken, und dann geht er mit dem Heer an zwei Stellen über den Fluss. Nur eine Wache bleibt im Lager zurück.",
+      "see": "The Romans stand and wait; on the far bank light troops wade in, behind them two dark columns",
+      "facts": [
+        "goldsworthy-roman-plan",
+        "hannibal-crosses-at-two-places",
+        "goldsworthy-libyans-hidden",
+        "goldsworthy-both-need-battle",
+        "roman-camp-assault-fails"
+      ]
+    },
+    {
+      "id": "rom-trebia",
+      "text": "Varros Plan ist einfach, und er beruht auf dem, was die Römer in diesem Krieg erlebt haben. An der Trebia hat Hannibal ihre Reiter vertrieben und ihre Flügel zerschlagen. In der Mitte aber sind die Legionäre trotzdem durchgebrochen, mitten durch die Kelten und einen Teil der Libyer. Was damals in einer verlorenen Schlacht gelungen ist, soll heute die Schlacht gewinnen.",
+      "see": "A small faded picture of the Trebia: both wings gone, a red wedge out through the front",
+      "facts": [
+        "goldsworthy-roman-plan",
+        "trebia-wings-break"
+      ]
+    },
+    {
+      "id": "rom-block",
+      "text": "Deshalb lässt er das Fußvolk enger zusammenrücken und viel tiefer antreten als üblich. Das hat mehrere Vorteile. Die Ebene ist schmal, ein tiefer Block bleibt beim Vorrücken besser in Ordnung als eine breite Linie, und die vielen Rekruten haben ringsum Kameraden, die ihnen Halt geben. Außerdem entwickelt eine solche Masse einen gewaltigen Druck nach vorn, und wenn sie einmal in Bewegung ist, lässt sie sich kaum noch aufhalten.",
+      "see": "The Roman line folds together: gaps close, rows stack up behind rows, until it is a block",
+      "facts": [
+        "maniples-deeper-than-usual",
+        "goldsworthy-why-so-deep",
+        "goldsworthy-army-new-to-its-size"
+      ]
+    },
+    {
+      "id": "rom-fluegel",
+      "text": "Zu den Befehlshabern dieser Mitte gehört Servilius, ein Konsul des vergangenen Jahres. Am Fluss schützt Paullus ihre rechte Flanke, mit wohl zweitausendvierhundert Reitern, und bei den Hügeln schützt Varro die linke, mit vielleicht dreitausendsechshundert. Zusammen sind das sechstausend gegen zehntausend. Aber sie müssen nicht siegen, sie müssen nur aushalten, bis das Fußvolk gewonnen hat. Wahrscheinlich stehen beide Konsuln dort, um ihnen Mut zu machen.",
+      "see": "The two small wings light up, one at the water, one at the hills; a consul's banner on each",
+      "facts": [
+        "goldsworthy-roman-plan",
+        "goldsworthy-roman-cavalry-216",
+        "roman-wings-at-cannae",
+        "roman-commanders-at-cannae",
+        "punic-army-at-cannae"
+      ]
+    },
+    {
+      "id": "rom-preis",
+      "text": "Der Plan könnte gelingen. Aber er hat einen Preis, denn so dicht gedrängte Einheiten können ihre Aufstellung nicht mehr ändern und sich kaum in eine andere Richtung wenden.",
+      "see": "Close on the block: shield against shield, no gap; the camera stays on its unguarded side",
+      "facts": [
+        "goldsworthy-why-so-deep",
+        "goldsworthy-roman-plan"
+      ]
+    },
+    {
+      "id": "han-einsicht",
+      "text": "Währenddessen stellt Hannibal sein Heer auf, und er hat richtig erkannt, dass der große Stoß in der Mitte kommt. Er hat aber nur halb so viel Fußvolk wie die Römer. Also will er die Kraft des Gegners nicht brechen, sondern sie gegen ihn selbst wenden.",
+      "see": "The other side of the field: Hannibal's banner, before him the red block, seen over his shoulder",
+      "facts": [
+        "goldsworthy-crowded-field",
+        "punic-army-at-cannae",
+        "roman-army-at-cannae",
+        "goldsworthy-libyans-hidden"
+      ]
+    },
+    {
+      "id": "han-halbmond",
+      "text": "In die Mitte stellt er die Kelten und die Iberer. Dann führt er die mittleren Einheiten nach vorn und lässt die anderen auf beiden Seiten immer weiter zurückbleiben, bis sich die ganze Linie wie ein Halbmond den Römern entgegenwölbt. Dadurch wird sie dünn. Ausgerechnet dort, wo der stärkste Stoß treffen wird, steht nun eine dünne Reihe, und ganz vorn stehen die, die er zuerst treffen wird.",
+      "see": "From above: the straight line bends forward into a crescent and thins as it bends",
+      "facts": [
+        "crescent-line",
+        "punic-line-at-cannae",
+        "goldsworthy-crowded-field",
+        "polybius-centre-yields-soon"
+      ]
+    },
+    {
+      "id": "han-libyer",
+      "text": "An den beiden Enden der Linie hält er sein geübtestes Fußvolk zurück, die Libyer. Es sind Männer aus Afrika, vielleicht acht- bis zehntausend, geteilt in zwei Blöcke, und sie tragen römische Waffen aus den früheren Schlachten. Wahrscheinlich stehen sie so, dass die Römer sie gar nicht sehen können. In den Angriff schickt er sie nicht.",
+      "see": "Two dark blocks behind the ends of the crescent, Roman helmets, Roman shields; the view from the Roman side does not show them",
+      "facts": [
+        "punic-line-at-cannae",
+        "crescent-line",
+        "libyans-in-roman-arms",
+        "goldsworthy-libyans-hidden",
+        "goldsworthy-no-new-libyans-or-spaniards",
+        "goldsworthy-centre-not-expendable"
+      ]
+    },
+    {
+      "id": "han-reiter",
+      "text": "Seine Reiter verteilt er mit Absicht ungleich. Die Numidier schickt er zu den Hügeln, Varro gegenüber. Alle schweren Reiter aber, die Kelten und Iberer, stellt er unter einem Offizier namens Hasdrubal an den Fluss, wo Paullus steht. Dort sind sie den Römern wohl weit überlegen.",
+      "see": "The two wings fill with horsemen: a loose swarm on the right, a dense mass on the left by the water",
+      "facts": [
+        "punic-line-at-cannae",
+        "goldsworthy-libyans-hidden",
+        "numidians-keep-allied-horse-busy",
+        "roman-commanders-at-cannae",
+        "goldsworthy-roman-cavalry-216"
+      ]
+    },
+    {
+      "id": "han-zeit",
+      "text": "Von nun an hängt alles an der Zeit. Bricht die dünne Mitte zu früh, dann treffen die Legionen vielleicht noch in guter Ordnung auf die wenigen Libyer, und der ganze Plan kann scheitern. Hält sie lange genug, dann können seine Reiter die Schlacht vielleicht wenden. Deshalb bleibt er selbst bei den Männern, die das Schwerste aushalten müssen, neben seinem Bruder Mago, mitten im Halbmond.",
+      "see": "The banner of Hannibal moves to the tip of the crescent and stays",
+      "facts": [
+        "goldsworthy-plan-could-fail",
+        "polybius-hanno-on-the-right",
+        "crescent-line"
+      ]
+    },
+    {
+      "id": "feld-warten",
+      "text": "Der Aufmarsch dauert wohl Stunden. Dann stehen auf ungefähr fünfzehn Quadratkilometern mehr als hundertfünfundzwanzigtausend Menschen und sechzehntausend Pferde. Die Sonne blendet keine der beiden Seiten, der Wind aber, den die Leute hier Volturnus nennen, bläst den Römern den Staub ins Gesicht.",
+      "see": "Both armies complete for the first time, from high above; long shadows sideways, dust drifting one way",
+      "facts": [
+        "goldsworthy-crowded-field",
+        "cannae-sun-from-the-side",
+        "livy-volturnus-dust"
+      ]
+    },
+    {
+      "id": "feld-anblick",
+      "text": "Ihnen gegenüber steht ein Heer, das fremd und furchterregend aussieht. Es sind Kelten mit nacktem Oberkörper und langen Schwertern, die nur zum Schlagen taugen, und zwischen ihnen Iberer in weißen Leinenhemden mit purpurnem Rand, deren kurze Klingen auch stechen können.",
+      "see": "Through the dust: bare shoulders, white linen, two kinds of blades side by side",
+      "facts": [
+        "cannae-dress-of-celts-and-iberians",
+        "cannae-swords-and-shields",
+        "livy-volturnus-dust"
+      ]
+    },
+    {
+      "id": "fluss-beginn",
+      "text": "Zuerst kämpfen die Leichtbewaffneten zwischen den Linien. Schon ganz am Anfang trifft ein Schleudergeschoss den Konsul Paullus und verwundet ihn schwer, aber er bleibt auf dem Feld. Dann prallen am Fluss die Reiter aufeinander.",
+      "see": "Stones and javelins in the empty strip; a jolt in the consul's saddle; by the water two masses of horse close",
+      "facts": [
+        "cannae-cavalry-fight-on-foot",
+        "aemilius-fights-in-the-centre"
+      ]
+    },
+    {
+      "id": "fluss-enge",
+      "text": "Gewöhnlich greifen Reiter an, weichen aus und kommen wieder. Dafür ist hier kein Platz, weil auf der einen Seite das Wasser liegt und auf der anderen das Fußvolk steht. Die Pferde stoßen Kopf an Kopf zusammen und kommen nicht weiter, die Männer reißen einander herunter und kämpfen am Boden. Den Römern sollte diese Enge helfen, weil sie dem stärkeren Gegner den Raum nimmt.",
+      "see": "Horses jammed between river and shields; riders grapple and slide to the ground",
+      "facts": [
+        "cannae-cavalry-fight-on-foot",
+        "goldsworthy-roman-plan"
+      ]
+    },
+    {
+      "id": "fluss-ende",
+      "text": "Sie hilft ihnen nicht genug. Der Kampf ist hart und kurz, und am Ende sind die meisten römischen Reiter tot. Die übrigen fliehen am Ufer entlang. Damit hat die rechte Flanke der Legionen keine Reiter mehr, die sie schützen, noch ehe die Mitte gewonnen hat.",
+      "see": "Red counters go out one by one; a few run along the bank; the side of the block lies bare",
+      "facts": [
+        "cannae-cavalry-fight-on-foot",
+        "hasdrubal-turns-on-the-rear",
+        "livy-romans-push-long",
+        "goldsworthy-roman-plan"
+      ]
+    },
+    {
+      "id": "fluss-hasdrubal",
+      "text": "Jetzt kommt es auf Hasdrubal an. Reiter, die einem fliehenden Feind nachsetzen, sind nur schwer wieder zu sammeln, und wenn sie davonjagen, fehlen sie Hannibal. Hasdrubal aber hält sie schon nach einem kurzen Stück auf und bringt sie wieder in Ordnung. Was er mit ihnen vorhat, zeigt sich erst später.",
+      "see": "The chase along the river stops; the riders gather around one banner and turn",
+      "facts": [
+        "goldsworthy-hasdrubal-rallies-his-riders",
+        "goldsworthy-plan-could-fail",
+        "hasdrubal-turns-on-the-rear"
+      ]
+    },
+    {
+      "id": "mitte-haelt",
+      "text": "In der Mitte sind inzwischen die Legionen auf den Halbmond getroffen, und er hält. Die Kelten gelten als Männer, die wild beginnen und schnell ermüden, doch heute stehen sie fest, während Hannibal dicht hinter ihnen auf und ab reitet und sie anfeuert. Bei Polybius geht das nur kurze Zeit gut, bei Livius müssen die Römer lange und immer wieder anlaufen.",
+      "see": "The tip of the crescent under the weight of the block; it shivers and stands; Hannibal's banner moves along behind it",
+      "facts": [
+        "livy-romans-push-long",
+        "goldsworthy-gauls-held-long",
+        "polybius-centre-yields-soon"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "links-varro",
+      "text": "Auf dem anderen Flügel kann Varro bis jetzt zufrieden sein. Die Numidier greifen seine Reiter bald von der einen und bald von der anderen Seite an, aber sie richten wenig aus. Er muss sie auch nicht vertreiben, denn solange er dort steht, ist die linke Flanke der Legionen sicher. Allerdings halten die Numidier damit auch ihn fest, und seine Reiter können keinem anderen mehr helfen.",
+      "see": "By the hills: a loose swarm circles a standing block of horse, comes, turns away, comes again",
+      "facts": [
+        "numidians-keep-allied-horse-busy",
+        "goldsworthy-varro-sees-success"
+      ]
+    },
+    {
+      "id": "mitte-paullus",
+      "text": "Auch Paullus ist jetzt hier. Er hat das Gefecht am Fluss überlebt, und weil er sieht, dass die Legionen die Schlacht entscheiden werden, ist er zu ihnen geritten. Trotz seiner Wunde kämpft er in der Mitte mit und treibt seine Männer nach vorn. Hannibal tut auf der anderen Seite dasselbe, und so kämpfen beide Feldherren dort, wo sich alles entscheidet.",
+      "see": "The consul's banner reaches the middle of the block; across the fighting line, Hannibal's",
+      "facts": [
+        "aemilius-fights-in-the-centre"
+      ]
+    },
+    {
+      "id": "mitte-weicht",
+      "text": "Dann wird der Druck in der Mitte zu groß. Schritt für Schritt gehen die Kelten und Iberer zurück, zuerst noch mit dem Gesicht zum Feind. Aus der Wölbung wird eine gerade Linie, und dann beginnt sie sich nach innen zu biegen. Für die Römer geht der Plan auf, und Hannibals dünne Linie hält wohl nicht mehr lange.",
+      "see": "From above, slowly: crescent, straight line, hollow; the red block follows it in",
+      "facts": [
+        "livy-romans-push-long",
+        "goldsworthy-gauls-held-long",
+        "goldsworthy-roman-lines-become-a-crowd",
+        "cannae-encirclement",
+        "goldsworthy-varro-sees-success",
+        "goldsworthy-plan-could-fail"
+      ]
+    },
+    {
+      "id": "mitte-sog",
+      "text": "Weil der Feind gerade in der Mitte nachgibt, drängen alle dorthin. Von den Seiten rücken die Einheiten nach innen, von hinten schicken die Offiziere immer neue Männer nach vorn, und die schmalen Lücken zwischen ihnen verschwinden. Aus geordneten Reihen wird eine einzige große Menge. Dann reißt die dünne Linie. Die Kelten und Iberer, die sich so tapfer gewehrt haben, wenden sich zur Flucht, und die Römer stürmen in die Lücke, den Sieg vor Augen.",
+      "see": "The rows of the block blur into one mass, streaming to one point; the line in front tears",
+      "facts": [
+        "goldsworthy-roman-lines-become-a-crowd",
+        "polybius-centre-yields-soon",
+        "cannae-encirclement",
+        "livy-romans-push-long",
+        "goldsworthy-africans-in-the-crush",
+        "goldsworthy-gauls-held-long"
+      ]
+    },
+    {
+      "id": "falle-tasche",
+      "text": "Die Mitte der dünnen Linie ist eingebrochen, aber an ihren Enden stehen noch immer die Libyer. Mit jedem Schritt nach vorn sind die Römer tiefer zwischen sie hineingelaufen, und genau so hat Hannibal es geplant.",
+      "see": "The opening picture again, now from higher up: the mass deep in the hollow, the two dark blocks to its right and left",
+      "facts": [
+        "cannae-encirclement",
+        "crescent-line",
+        "goldsworthy-libyans-turn-in-order"
+      ]
+    },
+    {
+      "id": "falle-libyer",
+      "text": "Die Libyer drehen sich nach innen. In geschlossenen Reihen greifen sie die Römer von beiden Seiten an, ausgeruhte Männer gegen erschöpfte. Mancher Legionär begreift vielleicht nicht einmal sofort, dass es Feinde sind, weil sie römische Waffen und Rüstungen tragen.",
+      "see": "The two blocks turn like doors and close in; for a moment red shields face red shields",
+      "facts": [
+        "goldsworthy-libyans-turn-in-order",
+        "goldsworthy-africans-in-the-crush",
+        "libyans-in-roman-arms",
+        "cannae-encirclement"
+      ]
+    },
+    {
+      "id": "falle-preis",
+      "text": "Jetzt zahlen die Römer den Preis für ihre dichte Aufstellung. Eine neue Schlachtreihe bringen sie nicht mehr zustande, also wenden sich die Männer einzeln oder in kleinen Gruppen gegen die Angreifer. Der Vormarsch bleibt stehen. Die Kelten und Iberer, die eben noch geflohen sind, sammeln sich und kehren in den Kampf zurück. Vorn, rechts und links steht nun der Feind.",
+      "see": "The mass stops, its edges turn outward in small knots; the torn line in front knits together; only the rear is open",
+      "facts": [
+        "goldsworthy-africans-in-the-crush",
+        "goldsworthy-why-so-deep",
+        "cannae-encirclement",
+        "goldsworthy-libyans-turn-in-order",
+        "hasdrubal-turns-on-the-rear"
+      ]
+    },
+    {
+      "id": "ring-varro",
+      "text": "Hinter den Römern aber ist längst Hasdrubal unterwegs. Er ist mit seinen Reitern vom Fluss zum anderen Flügel gezogen, um Varros Männern in den Rücken zu fallen. Die sehen ihn kommen und warten nicht auf ihn. Zwischen ihm und den Numidiern säßen sie in der Falle. Sie fliehen, und auch Varro flieht. Damit schützt kein Reiter mehr den Rücken der Legionen.",
+      "see": "A dense mass of riders crosses the whole picture behind the Romans, from the river to the hills; the horse there scatters before it arrives",
+      "facts": [
+        "hasdrubal-turns-on-the-rear",
+        "goldsworthy-hasdrubal-rallies-his-riders",
+        "livy-varro-fifty-or-seventy"
+      ]
+    },
+    {
+      "id": "ring-hasdrubal",
+      "text": "Zum zweiten Mal an diesem Tag läuft vor Hasdrubal ein geschlagener Feind davon, und zum zweiten Mal lässt er sich nicht mitreißen. Die Verfolgung überlässt er den Numidiern. Er selbst wendet und greift die Legionen von hinten an, an vielen Stellen zugleich, mit einer Schwadron nach der anderen.",
+      "see": "The Numidians stream away to the edge; the heavy riders wheel towards the open rear of the mass",
+      "facts": [
+        "hasdrubal-turns-on-the-rear",
+        "goldsworthy-hasdrubal-rallies-his-riders"
+      ]
+    },
+    {
+      "id": "ring-zu",
+      "text": "Damit ist der Ring geschlossen. Ein kleineres Heer hat ein größeres umzingelt.",
+      "see": "From straight above: the ring closes; the camera holds still, no sound but the wind",
+      "facts": [
+        "cannae-encirclement",
+        "hasdrubal-turns-on-the-rear",
+        "punic-army-at-cannae",
+        "roman-army-at-cannae"
+      ]
+    },
+    {
+      "id": "ende-lager",
+      "text": "Auch der Angriff auf Hannibals Lager hilft den Römern nicht mehr. Ihre zehntausend Mann haben es gleich zu Beginn der Schlacht versucht, und die Wache hält zunächst stand, gerät dann aber in Bedrängnis. Da kommt ihr Hannibal, der inzwischen überall die Oberhand hat, zu Hilfe. Zweitausend Römer fallen, und die übrigen werden gefangen genommen.",
+      "see": "The other bank: an attack on a gate; then Hannibal's banner comes back over the ford",
+      "facts": [
+        "roman-camp-assault-fails",
+        "aemilius-leaves-ten-thousand"
+      ]
+    },
+    {
+      "id": "ende-kreis",
+      "text": "Die Eingeschlossenen kämpfen weiter und wenden sich gegen jeden Angriff. Solange ihre äußeren Reihen halten, halten auch sie. Aber außen fällt einer nach dem anderen, und der Kreis wird immer enger. Es dauert wohl Stunden, und die Pausen zwischen den Kämpfen werden länger, weil auch die Sieger kaum noch Kraft haben.",
+      "see": "The ring from above, smaller each time the light changes; shadows grow long",
+      "facts": [
+        "romans-circle-shrinks",
+        "goldsworthy-hours-of-killing"
+      ]
+    },
+    {
+      "id": "ende-paullus",
+      "text": "Mitten in diesem Kampf ist auch Paullus gefallen. Später wird erzählt, dass ein Offizier namens Lentulus ihn blutüberströmt auf einem Stein sitzen sah und ihm sein Pferd anbot. Lentulus solle fliehen, sagte der Konsul, und den Senatoren ausrichten, dass sie Rom befestigen müssen, bevor der Sieger kommt. Er selbst wolle bei seinen toten Soldaten sterben.",
+      "see": "A stone in the turmoil, a man on it, a rider bending down; then the horse gallops off alone with its rider",
+      "facts": [
+        "aemilius-falls",
+        "lentulus-offers-his-horse"
+      ]
+    },
+    {
+      "id": "preis-rom",
+      "text": "Livius zählt mehr als achtundvierzigtausend tote Römer und Verbündete. Bei Polybius sind es sogar ungefähr siebzigtausend, was wahrscheinlich zu viel ist. Unter den Toten sind neben Paullus auch Servilius, einer der Befehlshaber der Mitte, und Minucius, den Fabius im Jahr zuvor noch vor Hannibal gerettet hatte. Achtzig Senatoren oder Männer, die in den Senat gehört hätten, liegen auf dem Feld.",
+      "see": "The plain, quiet; counters lie where they stood; a few larger banners among them, on the ground",
+      "facts": [
+        "cannae-dead-livy",
+        "cannae-dead-polybius",
+        "goldsworthy-livy-dead-more-plausible",
+        "livy-officers-killed-and-captured",
+        "aemilius-falls",
+        "roman-commanders-at-cannae",
+        "fabius-rescues-minucius"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "preis-hannibal",
+      "text": "Auch der Sieger hat bezahlt. Von den fünftausendsiebenhundert Mann, die Hannibal verloren hat, waren viertausend Kelten. Viele von ihnen standen wohl in der dünnen Linie, die nachgeben musste und nicht zu früh brechen durfte.",
+      "see": "Along the line where the crescent stood; Hannibal's banner stops there",
+      "facts": [
+        "punic-losses-at-cannae",
+        "crescent-line",
+        "goldsworthy-plan-could-fail",
+        "punic-line-at-cannae"
+      ]
+    },
+    {
+      "id": "preis-reiter",
+      "text": "Varro erreicht mit höchstens siebzig Reitern die Stadt Venusia. Am Morgen hat er das größte Heer geführt, das Rom je aufgestellt hatte. Dieses Heer gibt es nicht mehr, und wenn Paullus recht behält, dann ist die Stadt selbst als Nächstes in Gefahr.",
+      "see": "Campaign map, still: a tiny band reaches Venusia; the road north to Rome lies empty and lit",
+      "facts": [
+        "livy-varro-fifty-or-seventy",
+        "cannae-dead-polybius",
+        "eight-legions",
+        "lentulus-offers-his-horse",
+        "goldsworthy-march-on-rome-open"
+      ]
+    },
+    {
+      "id": "preis-maharbal",
+      "text": "Nach dem Sieg raten fast alle Hannibal, sich und seinen Männern Ruhe zu gönnen. Einer seiner Reiterführer aber will keine Stunde verlieren. Er will nach Rom.",
+      "see": "Hannibal's banner in a crowd at dusk; one rider's banner apart, turned to the north",
+      "facts": [
+        "maharbal-know-how-to-conquer"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "claim": "Goldsworthy says that at Cannae the columns of the Libyan infantry on either side of the Romans turned to face inwards and advanced with their ranks neatly dressed; whether they had their orders beforehand or were sent word now is unknown",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p211"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p210"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "The Libyans turned inwards with their ranks in order, Goldsworthy says",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "a8d896e70fc829646e2ea1c567dd1bee571075c58b8504d16d98d471ef240df3"
+  }
+}

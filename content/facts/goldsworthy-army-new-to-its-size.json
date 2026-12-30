@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says that at Cannae more than half the Roman army were recent recruits, that the army as a whole had had little or no time to train together, and that none of its officers had experience of leading or serving in so large a force",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p205"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Rome's largest army had hardly trained together, Goldsworthy says",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "5dbddffc8cb31eb03c630a39a0b13acfb75d0cafe98fd16d2e0cf17cacc3fbcc"
+  }
+}
