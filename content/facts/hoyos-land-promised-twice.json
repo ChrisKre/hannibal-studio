@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos points to a contradiction in Hannibal's plans: he had promised his soldiers land in Italy as a reward, and this could not be admitted to the Italians who joined him from late 216 on",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c8.2"
+    }
+  ],
+  "hook": "Whose land did Hannibal promise his soldiers?",
+  "status": "compared",
+  "compared": {
+    "hash": "890ae7783878dc0001ef8f28acf6d5a7ec454f23b95f9429abb2863616ab3df6"
+  }
+}

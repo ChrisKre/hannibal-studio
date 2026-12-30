@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says Marcellus turned Fabius's way of war upside down: he kept close to Hannibal, probed his outposts and at times met him in battle; he had little hope of beating him, but could not be beaten himself, and Hannibal's army kept shrinking",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c10.4"
+    }
+  ],
+  "hook": "Marcellus does not avoid Hannibal, he clings to him",
+  "status": "compared",
+  "compared": {
+    "hash": "1e837199491ee07780d7628aa4ba61a712aa03af71d8a49db795a5d87c8d9420"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos goes through the reasons given for not marching on Rome after Cannae and finds none of them insurmountable: the army was soon marching again, knew the mountains on the way, and could have built siege engines or got them from towns that joined; he says that holding back a second time, after Trasimene, cost Carthage the war",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c7.7"
+    }
+  ],
+  "hook": "Every excuse for not marching on Rome gets an answer",
+  "status": "compared",
+  "compared": {
+    "hash": "2ce79e5e3e5a8376d5603f820fe9f71d7ff6646f185ebe84de99738792dffa84"
+  }
+}

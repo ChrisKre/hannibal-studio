@@ -1,8 +1,8 @@
 {
   "event": "capua-loses-its-state",
-  "hash": "06f5305cab58b3c8cd6e990f0fb9715a9ca25f42ac4b437c4b59163b86cf42fe",
+  "hash": "2177e440eebeb947c5974b9940a48f70b3b69664281f3c7d27f05d93f0b667ff",
   "verdict": "supported",
-  "reason": "26.16 [6]-[10] gives the punishments and the loss of senate, assembly and magistrates at Capua; the date is marked guessed and nothing contradicts it.",
+  "reason": "Livy 26.16 has Capua punished and stripped of senate, assembly and magistrates; the guessed span 211 to 210 is not contradicted.",
   "by": "fact-verifier",
-  "date": "2026-12-29"
+  "date": "2026-12-30"
 }

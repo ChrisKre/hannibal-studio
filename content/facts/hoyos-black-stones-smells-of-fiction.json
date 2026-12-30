@@ -1,0 +1,17 @@
+{
+  "claim": "Hoyos finds that Livy's story of Nero, who trapped Hasdrubal in a mountain pass called Black Stones and was fooled by false peace talks, smells of later fiction; the place name may still hint at a small true core, perhaps a cautious standoff south of the Ebro",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c9.6"
+    }
+  ],
+  "hook": "Did Hasdrubal really talk his way out of the trap?",
+  "status": "compared",
+  "disputed_by": [
+    "livy-hasdrubal-talks-his-way-out"
+  ],
+  "compared": {
+    "hash": "c4f584f72abf0541b326fcc2a2d6ff4c450cdb13763971900133a10cdd466057"
+  }
+}

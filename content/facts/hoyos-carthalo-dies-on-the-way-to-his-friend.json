@@ -1,0 +1,17 @@
+{
+  "claim": "Hoyos says Carthalo, who commanded the garrison of Tarentum and whose family had ties of friendship with that of Fabius, was killed as he tried to reach the consul for safety when the Romans took the city",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c10.4"
+    },
+    {
+      "source": "hoyos-mastering-the-west-2015-c1.1"
+    }
+  ],
+  "hook": "An enemy commander hopes for an old family friendship and does not get that far",
+  "status": "compared",
+  "compared": {
+    "hash": "3261dfe212d2fbeca716bcde2d3e912fdf8d671c67458c32f2cefc1aa3d96be8"
+  }
+}

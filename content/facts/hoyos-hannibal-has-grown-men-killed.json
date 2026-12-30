@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says that on the march down the east coast of Italy after Trasimene Hannibal had all the grown men they met killed, though few there can have been Romans; either he did not know that, or he meant to spread fear of his army",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c7.6"
+    }
+  ],
+  "hook": "The man who promised Italians their freedom kills the ones he meets",
+  "status": "compared",
+  "compared": {
+    "hash": "81c0ec3d262f4b61d4a19e8f3c482279fe466d044fa742ac43585f209aa0fa20"
+  }
+}

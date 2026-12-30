@@ -1,0 +1,17 @@
+{
+  "claim": "Hoyos retells an anecdote that he finds in Plutarch: before Cannae an officer named Gisco looked uneasily at the huge Roman army, and Hannibal told him that he had missed one thing, that among so many men not one was called Gisco; the joke cheered everyone up",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c7.7"
+    },
+    {
+      "source": "hoyos-mastering-the-west-2015-appendix"
+    }
+  ],
+  "hook": "Before Cannae Hannibal makes a joke",
+  "status": "compared",
+  "compared": {
+    "hash": "c10eae6302f200ad746ba02857f728f733c1b850fc22a5475871d9d5032b185b"
+  }
+}

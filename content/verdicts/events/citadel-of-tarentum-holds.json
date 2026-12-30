@@ -1,0 +1,8 @@
+{
+  "event": "citadel-of-tarentum-holds",
+  "hash": "9e67b6bad41962a717d12bcf47a84bf6accb52b1960a107d96b261c266ee44f3",
+  "verdict": "supported",
+  "reason": "Livy 25.11 and Polybius 8.36 show Hannibal failing to storm the citadel at Tarentum and turning to blockade, and Hoyos c8.7 puts the city's capture in winter 213-212, which fits the guessed date.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos distrusts the picture of a rash Sempronius and a cautious Scipio at the Trebia, which he calls the first of a series of black-and-white contrasts between Roman commanders; apart perhaps from Scipio, he says, the Romans were all looking for one great battle",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c7.4"
+    }
+  ],
+  "hook": "Was Sempronius really the only one who wanted to fight?",
+  "status": "compared",
+  "compared": {
+    "hash": "9d05a65630f1d00df3e7b69b1358040be1252760034ff8eb9380ff68bde0e44a"
+  }
+}

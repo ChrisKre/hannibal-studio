@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos reckons that Hannibal lost 18,000 foot and 3,000 horse between the Rhone and Italy, and finds it incredible that so many died in the fighting; he thinks many deserted, more after the army had reached the plain than in the mountains",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c7.4"
+    }
+  ],
+  "hook": "Did the Alps kill half the army, or did part of it simply walk away?",
+  "status": "compared",
+  "compared": {
+    "hash": "ceac0bc645919d9d54abfc9bf3f491cb81e7cf2d4f8ffee812604e22cf55d14a"
+  }
+}

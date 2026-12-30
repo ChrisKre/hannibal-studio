@@ -1,8 +1,8 @@
 {
   "event": "scipio-at-the-walls-of-new-carthage",
-  "hash": "71d37b4c0910ce388b5964acd419341cb9a1e29095809f0bf27536e3b5ec65d3",
+  "hash": "2a5a593a9dbdb64d8572b75145b06ab90ec12bacc471bea434ef2fa30bfc5eab",
   "verdict": "supported",
-  "reason": "Polybius 10.9 and 10.11 give the camp and the speech by Scipio himself. Livy 26.42 sends Laelius round with the ships and has fleet and army reach the city together, so both men are there; Polybius 10.9 alone gives only Laelius's orders. The 209 date is a marked guess and nothing contradicts it.",
+  "reason": "Polybius 10.9 and 10.11 give the camp and the speech, Livy 26.42 brings Laelius's fleet in together with the army, and Hoyos c10.1 fits the guessed year 209.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-30"
 }

@@ -17,6 +17,209 @@
       ],
       "covered": [],
       "note": "Read by hand for the Alps half of episode 4 (#131, #132), beside Polybius 3.49-56 and Livy 21.31-38."
+    },
+    "c1.1": {
+      "date": "2026-12-30",
+      "hash": "f2cfaccbd7961b9e600b253c5a48412eb4cb12d17d53e04e41987ad01296b664",
+      "facts": [
+        "hoyos-carthalo-dies-on-the-way-to-his-friend"
+      ],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c7.4": {
+      "date": "2026-12-30",
+      "hash": "0d2764c07a92568aaddd6dc632c68879c0906a7161b0fd67ecb319eed803850f",
+      "facts": [
+        "hoyos-everyone-wanted-the-trebia",
+        "hoyos-men-lost-by-desertion-after-the-alps"
+      ],
+      "covered": [
+        "hoyos-all-elephants-came-through",
+        "hoyos-many-deserted"
+      ],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c7.5": {
+      "date": "2026-12-30",
+      "hash": "a520b31fc3cc445f87abf5e37d8e2f4e20ccf324f33e4d18a8a190161ab60481",
+      "facts": [
+        "hoyos-consuls-of-217-worked-together",
+        "hoyos-pisae-fleet-meant-a-joint-strike",
+        "hoyos-wigs-story-improbable",
+        "hoyos-winter-attacks-look-invented"
+      ],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c7.6": {
+      "date": "2026-12-30",
+      "hash": "85f1519a9c000436b7a77261c211c78c104901ede3874ca502d50ecdd47cf201",
+      "facts": [
+        "hoyos-hannibal-has-grown-men-killed",
+        "hoyos-minucius-confession-too-good"
+      ],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c7.7": {
+      "date": "2026-12-30",
+      "hash": "9e64f243c0f1170366dd4be7ae7072f1c983afb019f712caf79055a81db3eb9c",
+      "facts": [
+        "hoyos-each-excuse-has-an-answer",
+        "hoyos-nobody-is-called-gisco"
+      ],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c8.1": {
+      "date": "2026-12-30",
+      "hash": "df26722b1a24f7588c4a5f61136793271f9a821943f76db95138c54e024030d8",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c8.2": {
+      "date": "2026-12-30",
+      "hash": "f4be185252c95bfee47b42e4dc4bff4025536bd6357a748a6a5eb65c289d3581",
+      "facts": [
+        "hoyos-land-promised-twice"
+      ],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c8.3": {
+      "date": "2026-12-30",
+      "hash": "e30ac3e11dd9ccc3d89bd38a94b69d7bd8026f9416251c9748dfc4b28f1e50f9",
+      "facts": [
+        "hoyos-livy-changes-the-treaty",
+        "hoyos-philip-not-wanted-in-italy"
+      ],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c8.4": {
+      "date": "2026-12-30",
+      "hash": "3051455f3bf2c6c52f596a07a51562903e11d8b44a4962a5fc794f4022a1938c",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c8.5": {
+      "date": "2026-12-30",
+      "hash": "7d9449a91349f28cd8bab5363b9adbea74e7dfd69d5088f94e5d214933cef337",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c8.6": {
+      "date": "2026-12-30",
+      "hash": "2af741ecea7de0be4ffd5af62cf35034772f7dea66526428faea8b5ba278afb0",
+      "facts": [
+        "hoyos-altinius-burning-backfired",
+        "hoyos-felsnas-larth-the-etruscan"
+      ],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c8.7": {
+      "date": "2026-12-30",
+      "hash": "6f88a3f3f3526def35f2ca42d3a8f10cce674beb961a72a4db65d08fdc838fb9",
+      "facts": [
+        "hoyos-tarentines-beg-the-fleet-to-go"
+      ],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c8.8": {
+      "date": "2026-12-30",
+      "hash": "e6c60d44c2b6fbfb4e8d956ddfde511f79bee0efc0821ec1cf1d0535e99939ec",
+      "facts": [
+        "hoyos-capua-not-treated-like-thebes"
+      ],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c9.1": {
+      "date": "2026-12-30",
+      "hash": "593d1be68687d7918802c7e10f6e052c9ed850255b3f5d4fc0d81ec1cdeef6fe",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c9.2": {
+      "date": "2026-12-30",
+      "hash": "54d5ed3947b451c2a52893c63aa5912d81fb6da620021594b16a146853a73f82",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c9.3": {
+      "date": "2026-12-30",
+      "hash": "038b83579cbe109b6e3edea489d74f507e638ec4011f7fa335dc5fa6c6ed546a",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c9.4": {
+      "date": "2026-12-30",
+      "hash": "b7774a985ead0f7dd9fca0a241573a16819d836920a1a13b7a870195b1a02d07",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c9.5": {
+      "date": "2026-12-30",
+      "hash": "78da04d5592091e4f2a1732e625e1fcd1bb957c8d27e59d35b31c0916a260f04",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c9.6": {
+      "date": "2026-12-30",
+      "hash": "48a74f17e605d5e9d0739114454aac54ffa0418500c6c4454e752f09087bff97",
+      "facts": [
+        "hoyos-black-stones-smells-of-fiction"
+      ],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c10.1": {
+      "date": "2026-12-30",
+      "hash": "aaadd98f24dfb24677ee83d93bc6a870c4504a1d16c143123496bccf527ff440",
+      "facts": [
+        "hoyos-march-to-new-carthage-needed-ships",
+        "hoyos-romes-biggest-gamble"
+      ],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c10.3": {
+      "date": "2026-12-30",
+      "hash": "ada2e9810a5b9f9c1e4d3478a8eca3914b9ce55aedd1c06881412b56c15e3ee4",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c10.4": {
+      "date": "2026-12-30",
+      "hash": "358d6644506f9ac6884a7919a0f356af99e80ffaf9af134fa2b8127ff3170db0",
+      "facts": [
+        "hoyos-carthalo-dies-on-the-way-to-his-friend",
+        "hoyos-marcellus-turns-fabian-tactics-round"
+      ],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "appendix": {
+      "date": "2026-12-30",
+      "hash": "ae07839edfafdf27b14e1239b02c4f965c72877630438d5c9e794a10b4d6a1ad",
+      "facts": [
+        "hoyos-minucius-dictator-inscription",
+        "hoyos-nobody-is-called-gisco"
+      ],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
     }
   }
 }
