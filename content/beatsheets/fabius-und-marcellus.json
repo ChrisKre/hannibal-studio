@@ -1,0 +1,438 @@
+{
+  "episode": "fabius-und-marcellus",
+  "version": 2,
+  "date": "2026-12-30",
+  "language": "de",
+  "covers": "Die ganze Folge 20 in elf Szenen. Entstanden zusammen mit dem Skript fabius-und-marcellus-b, gebaut nach den zehn Regeln des Erzählers.",
+  "archetype": "duel",
+  "why": "Marcellus will Hannibal unbedingt schlagen, und Hannibal wird ihn nicht los. Fabius nutzt das für seinen eigenen Plan. Am Ende gewinnt keiner der beiden, was er wollte.",
+  "stakes": "Tarent, Hannibals wichtigster Platz im Süden, und wie lange Rom den Krieg noch bezahlen kann.",
+  "viewer_knows": [
+    {
+      "what": "Marcellus ist tot, und Hannibal hat seinen Ring",
+      "facts": [
+        "livy-letter-with-a-dead-mans-ring"
+      ]
+    },
+    {
+      "what": "Die Wachen in Salapia sind gewarnt",
+      "facts": [
+        "livy-letter-with-a-dead-mans-ring",
+        "livy-salapia-betrayed-to-marcellus"
+      ],
+      "until": "der-ring"
+    },
+    {
+      "what": "NICHT sagen: ob Hasdrubal nach Italien kommt",
+      "facts": [
+        "hoyos-hannibal-defeats-himself-at-salapia",
+        "livy-spanish-leaders-leave-hasdrubal",
+        "hasdrubal-21-elephants"
+      ]
+    }
+  ],
+  "arcs": [
+    "wer-die-seite-wechselt",
+    "rom-gibt-nicht-auf",
+    "der-mann-der-wartete",
+    "wie-man-feinde-begraebt"
+  ],
+  "blocks": [
+    {
+      "id": "das-tor",
+      "place": "Vor dem Tor von Salapia",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Eine Kolonne in römischen Waffen verlangt Einlass für den Konsul",
+          "facts": [
+            "livy-letter-with-a-dead-mans-ring"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Der Konsul ist tot, und Hannibal hat seinen Ring",
+          "facts": [
+            "livy-letter-with-a-dead-mans-ring"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Öffnen die Wachen?",
+        "facts": [
+          "livy-letter-with-a-dead-mans-ring"
+        ]
+      }
+    },
+    {
+      "id": "zwoelf-kolonien",
+      "place": "Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Zwölf Kolonien geben nichts mehr",
+          "facts": [
+            "livy-twelve-colonies-refuse",
+            "goldsworthy-colonies-tired-not-disloyal"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Achtzehn stehen zu Rom, und Fregellae spricht für sie",
+          "facts": [
+            "livy-eighteen-colonies-stand"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Rom greift nach seinem letzten Gold",
+          "facts": [
+            "livy-senators-give-up-their-gold",
+            "livy-eighteen-colonies-stand",
+            "goldsworthy-colonies-tired-not-disloyal"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Rom gewinnt nur, wenn es lange genug durchhält",
+        "facts": [
+          "livy-senators-give-up-their-gold",
+          "livy-eighteen-colonies-stand"
+        ]
+      }
+    },
+    {
+      "id": "der-patt",
+      "place": "Im Süden Italiens",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal verliert Salapia und seine besten Reiter",
+          "facts": [
+            "livy-hannibal-plunders-what-he-cannot-hold",
+            "livy-salapia-betrayed-to-marcellus"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Er schlägt noch ein römisches Heer und verbrennt Herdonea",
+          "facts": [
+            "livy-second-herdonea",
+            "livy-herdonea-revolts-and-is-burnt"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Keiner kann den anderen vernichten",
+        "facts": [
+          "hoyos-stalemate-of-211"
+        ]
+      }
+    },
+    {
+      "id": "drei-plaene",
+      "place": "Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Fabius will Tarent zurück",
+          "facts": [
+            "livy-marcellus-beaten-near-canusium",
+            "fabius-refuses-battle"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die anderen sollen Hannibal festhalten",
+          "facts": [
+            "livy-marcellus-beaten-near-canusium",
+            "goldsworthy-two-armies-keep-hannibal-busy"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Marcellus will nichts lieber als das",
+          "facts": [
+            "livy-marcellus-beaten-near-canusium",
+            "livy-marcellus-stays-on-hannibals-heels"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Marcellus bekommt seinen Krieg",
+        "facts": [
+          "livy-sicilians-dread-marcellus",
+          "livy-syracusans-kneel-before-marcellus"
+        ]
+      }
+    },
+    {
+      "id": "drei-tage",
+      "place": "Auf der Ebene bei Canusium",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Marcellus zwingt Hannibal zur Schlacht",
+          "facts": [
+            "livy-marcellus-beaten-near-canusium"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Am zweiten Tag läuft sein Heer davon",
+          "facts": [
+            "livy-marcellus-beaten-near-canusium"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er beschämt seine Männer und tritt wieder an",
+          "facts": [
+            "livy-barley-for-the-beaten"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Elefanten brechen ein und wenden sich gegen Hannibal",
+          "facts": [
+            "livy-elephants-turn-near-canusium"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Hannibal zieht ab, und Marcellus kann nicht folgen",
+        "facts": [
+          "livy-elephants-turn-near-canusium",
+          "goldsworthy-livy-may-hide-defeats"
+        ]
+      }
+    },
+    {
+      "id": "die-tuer",
+      "place": "Vor Tarent",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ganze Völker kehren zu Rom zurück",
+          "facts": [
+            "livy-hirpini-and-lucanians-surrender",
+            "goldsworthy-mild-terms-bring-towns-back"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Hannibal rettet Caulonia",
+          "facts": [
+            "tarentum-retaken",
+            "hoyos-three-armies-could-have-stopped-scipio"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Fabius steht vor Tarent",
+          "facts": [
+            "tarentum-retaken",
+            "livy-ship-fight-near-tarentum"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Tür öffnet kein Rammbock, sondern ein verliebter Offizier",
+          "facts": [
+            "livy-a-love-affair-opens-tarentum",
+            "tarentum-retaken"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "livy-a-love-affair-opens-tarentum",
+          "livy-hirpini-and-lucanians-surrender"
+        ],
+        "how": "Die andere Fassung bekommt einen eigenen Satz."
+      },
+      "hook": {
+        "what": "Er verrät seinen Teil der Mauer",
+        "facts": [
+          "livy-a-love-affair-opens-tarentum",
+          "tarentum-retaken"
+        ]
+      }
+    },
+    {
+      "id": "die-nacht-von-tarent",
+      "place": "In Tarent",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Überall Lärm, nur bei Fabius ist es still",
+          "facts": [
+            "tarentum-retaken"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Wachen laufen zum Lärm, und die Leitern kommen",
+          "facts": [
+            "tarentum-retaken"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Tarent fällt mit denen, die es verraten haben",
+          "facts": [
+            "tarentum-retaken",
+            "livy-ship-fight-near-tarentum"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Hannibal kommt zu spät",
+        "facts": [
+          "livy-the-romans-have-their-hannibal",
+          "tarentum-retaken"
+        ]
+      }
+    },
+    {
+      "id": "die-voegel",
+      "place": "Metapont",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal lockt Fabius mit einem Brief",
+          "facts": [
+            "tarentum-retaken",
+            "livy-birds-save-fabius"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Vögel und die Vorsicht halten Fabius zurück",
+          "facts": [
+            "tarentum-retaken",
+            "livy-birds-save-fabius",
+            "goldsworthy-livy-may-hide-defeats"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "In Rom wartet auf Marcellus eine Anklage",
+        "facts": [
+          "livy-marcellus-accused-and-elected"
+        ]
+      }
+    },
+    {
+      "id": "der-huegel",
+      "place": "Zwischen den Lagern",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Marcellus wird nach der Anklage wieder Konsul",
+          "facts": [
+            "livy-marcellus-accused-and-elected"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er sucht die Schlacht, und Hannibal sucht einen Hinterhalt",
+          "facts": [
+            "livy-marcellus-rides-to-the-wooded-hill",
+            "goldsworthy-mild-terms-bring-towns-back"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Beide Konsuln reiten selbst zum Hügel",
+          "facts": [
+            "livy-marcellus-rides-to-the-wooded-hill",
+            "livy-eighteen-colonies-stand"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Im Wald warten Numidier",
+          "facts": [
+            "livy-marcellus-rides-to-the-wooded-hill"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Marcellus stirbt",
+        "facts": [
+          "livy-marcellus-rides-to-the-wooded-hill"
+        ]
+      }
+    },
+    {
+      "id": "der-ring",
+      "place": "Salapia",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal begräbt Marcellus und behält den Ring",
+          "facts": [
+            "livy-letter-with-a-dead-mans-ring"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Crispinus warnt die Städte",
+          "facts": [
+            "livy-letter-with-a-dead-mans-ring"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Wachen spielen mit und lassen das Gitter fallen",
+          "facts": [
+            "livy-letter-with-a-dead-mans-ring"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Hannibal steckt in seiner eigenen List",
+        "facts": [
+          "livy-letter-with-a-dead-mans-ring"
+        ]
+      }
+    },
+    {
+      "id": "der-bruder",
+      "place": "Von Italien nach Spanien",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal hat einen Konsul getötet und wenig gewonnen",
+          "facts": [
+            "hoyos-hannibal-defeats-himself-at-salapia",
+            "goldsworthy-mild-terms-bring-towns-back"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er kann nur noch auf seinen Bruder hoffen",
+          "facts": [
+            "hoyos-hannibal-defeats-himself-at-salapia",
+            "livy-spanish-leaders-leave-hasdrubal",
+            "hasdrubal-21-elephants"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "hasdrubal-21-elephants"
+        ],
+        "how": "Der Satz sagt, wessen Fassung er erzählt, oder steht mit \"wohl\" oder \"vielleicht\" da."
+      },
+      "hook": {
+        "what": "Doch Hasdrubal laufen die Verbündeten davon",
+        "facts": [
+          "hoyos-hannibal-defeats-himself-at-salapia",
+          "livy-spanish-leaders-leave-hasdrubal"
+        ]
+      }
+    }
+  ]
+}

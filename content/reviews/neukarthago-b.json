@@ -1,0 +1,911 @@
+{
+  "script": "neukarthago-b",
+  "hash": "00f429c8ee4eea9f3c252f11550ec28767b132e801c22ed1bf543937123ef3a7",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "auftakt-ufer",
+      "n": 1,
+      "text": "Am Rand einer Lagune an der spanischen Küste stehen fünfhundert Römer mit Leitern und warten.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "auftakt-ufer",
+      "n": 2,
+      "text": "Auf der anderen Seite des Wassers steigt die Mauer der Stadt auf, in der das meiste Geld der Karthager in Spanien liegt.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "auftakt-ufer",
+      "n": 3,
+      "text": "Von der Landseite dringt der Lärm einer Schlacht herüber, die für die Angreifer bisher schlecht verläuft.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "auftakt-wasser",
+      "n": 1,
+      "text": "Niemand auf der Mauer achtet auf diese Männer, denn vor ihnen liegt Wasser, und durch Wasser kann man keine Stadt stürmen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "auftakt-wasser",
+      "n": 2,
+      "text": "Aber Scipio, der sie hier aufgestellt hat, weiß, worauf sie warten.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge neunzehn: Neukarthago.",
+      "verdict": "supported",
+      "reason": "title only"
+    },
+    {
+      "beat": "marsch-geheim",
+      "n": 1,
+      "text": "Im Frühjahr 209 vor Christus führt der junge Scipio sein Heer über den Ebro nach Süden.",
+      "verdict": "supported",
+      "reason": "Livy 26.42 [1], Hoyos c12.2, Goldsworthy p273"
+    },
+    {
+      "beat": "marsch-geheim",
+      "n": 2,
+      "text": "Fünfundzwanzigtausend Mann zu Fuß und zweitausendfünfhundert Reiter folgen ihm, und keiner von ihnen weiß, wohin.",
+      "verdict": "supported",
+      "reason": "Livy 26.42 [1], [5], Polybius 10.9"
+    },
+    {
+      "beat": "marsch-geheim",
+      "n": 3,
+      "text": "Einige raten ihm, das nächste der drei karthagischen Heere anzugreifen, solange sie weit voneinander entfernt sind.",
+      "verdict": "supported",
+      "reason": "Livy 26.42 [2]"
+    },
+    {
+      "beat": "marsch-geheim",
+      "n": 4,
+      "text": "Er lehnt ab, weil ein Angriff auf eines von ihnen die anderen herbeirufen könnte.",
+      "verdict": "supported",
+      "reason": "Livy 26.42 [2]"
+    },
+    {
+      "beat": "marsch-einsatz",
+      "n": 1,
+      "text": "Was er selbst vorhat, ist nicht weniger kühn.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "marsch-einsatz",
+      "n": 2,
+      "text": "Er hat fast alles bei sich, was Rom in Spanien an Soldaten besitzt, und im Norden bleiben nur dreitausend Mann zu Fuß und dreihundert Reiter zurück.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "marsch-einsatz",
+      "n": 3,
+      "text": "Sein Vater und sein Onkel sind in diesem Land geschlagen worden und gefallen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "marsch-einsatz",
+      "n": 4,
+      "text": "Und noch immer hat der Feind drei Heere in Spanien.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "marsch-laelius",
+      "n": 1,
+      "text": "Allein Laelius kennt das Ziel.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "marsch-laelius",
+      "n": 2,
+      "text": "Er fährt mit der Flotte an der Küste entlang und muss die Schiffe so führen, dass sie im selben Augenblick ankommen wie das Heer.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "marsch-laelius",
+      "n": 3,
+      "text": "Sie sind auch die Rückversicherung.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "marsch-laelius",
+      "n": 4,
+      "text": "Wenn der Angriff scheitert, kann Scipio seine Männer über das Meer retten.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "marsch-tage",
+      "n": 1,
+      "text": "Am siebten Tag stehen Heer und Flotte vor Neukarthago.",
+      "verdict": "supported",
+      "reason": "Livy 26.42 [6], Polybius 10.9"
+    },
+    {
+      "beat": "marsch-tage",
+      "n": 2,
+      "text": "Für den Weg vom Ebro sind sieben Tage kaum zu schaffen, und vielleicht hat er länger gedauert.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p273"
+    },
+    {
+      "beat": "marsch-tage",
+      "n": 3,
+      "text": "Sicher ist, dass die Römer unerwartet auftauchen und dass keines der drei Heere in der Nähe ist.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p273, Polybius 10.7"
+    },
+    {
+      "beat": "stadt-lage",
+      "n": 1,
+      "text": "Die Stadt liegt auf einem Hügel, der wie eine Halbinsel ins Wasser ragt.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "stadt-lage",
+      "n": 2,
+      "text": "Im Osten und im Süden umgibt sie das Meer, im Westen und zum Teil auch im Norden die Lagune.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "stadt-lage",
+      "n": 3,
+      "text": "Mit dem Festland ist sie nur durch einen Streifen Land verbunden, der ungefähr dreihundertsiebzig Meter breit ist.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "stadt-lage",
+      "n": 4,
+      "text": "Wer trockenen Fußes an die Stadt heran will, muss über diesen Streifen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "stadt-schatz",
+      "n": 1,
+      "text": "Für die Karthager ist sie Burg, Schatzkammer und Waffenlager zugleich.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "stadt-schatz",
+      "n": 2,
+      "text": "Hier liegt das Geld, mit dem sie ihre Söldner bezahlen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "stadt-schatz",
+      "n": 3,
+      "text": "Von Afrika kommt man auf dem Meer bequem hierher.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "stadt-schatz",
+      "n": 4,
+      "text": "Und hier leben die Geiseln aus den vornehmen Familien Spaniens, und wer sie in der Hand hat, dem werden nach Scipios Rechnung auch ihre Völker gehorchen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "stadt-mago",
+      "n": 1,
+      "text": "Ein Offizier namens Mago befehligt die Stadt, und er hat nur tausend Soldaten.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "stadt-mago",
+      "n": 2,
+      "text": "Die Hälfte seiner Leute lässt er in der Burg, die übrigen stellt er auf den Hügel im Osten.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "stadt-mago",
+      "n": 3,
+      "text": "Dazu bewaffnet er zweitausend kräftige Bürger mit allem, was er in der Stadt findet, und schickt sie an das Tor zum Festland.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "stadt-mago",
+      "n": 4,
+      "text": "Die anderen Einwohner, Handwerker und Fischer, sollen auf der Mauer helfen, so gut sie können.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "stadt-hoffnung",
+      "n": 1,
+      "text": "Aber die Mauern sind hoch, und je länger eine Belagerung dauert, desto eher kann Hilfe kommen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rede-spanien",
+      "n": 1,
+      "text": "Vor dem Sturm erfahren endlich auch die Soldaten, wozu sie hier sind.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rede-spanien",
+      "n": 2,
+      "text": "Ihr werdet die Mauern einer einzigen Stadt angreifen, sagt Scipio, aber in dieser einen Stadt erobert ihr ganz Spanien.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rede-spanien",
+      "n": 3,
+      "text": "Wer zuerst oben auf der Mauer steht, dem verspricht er eine Krone aus Gold.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rede-traum",
+      "n": 1,
+      "text": "Dann sagt er noch etwas.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rede-traum",
+      "n": 2,
+      "text": "Der Meeresgott sei ihm im Schlaf erschienen und habe ihm diesen Plan eingegeben, und wenn es so weit ist, werde er ihnen helfen, und zwar so, dass alle es sehen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rede-traum",
+      "n": 3,
+      "text": "Vielleicht glaubt er selbst an seinen Traum.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rede-traum",
+      "n": 4,
+      "text": "Seine Soldaten sind nach dieser Rede jedenfalls voller Eifer.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ausfall-morgen",
+      "n": 1,
+      "text": "Am nächsten Morgen umstellt Laelius die Stadt vom Meer her mit Schiffen voller Wurfgeschosse.",
+      "verdict": "supported",
+      "reason": "Polybius 10.12 [1]"
+    },
+    {
+      "beat": "ausfall-morgen",
+      "n": 2,
+      "text": "Auf dem Landstreifen stehen zweitausend der stärksten Römer mit den Leiterträgern bereit.",
+      "verdict": "supported",
+      "reason": "Polybius 10.12 [1], [5]"
+    },
+    {
+      "beat": "ausfall-morgen",
+      "n": 3,
+      "text": "Doch als die Trompeten zum Angriff blasen, geht das Tor von innen auf, und Magos bewaffnete Bürger stürmen heraus.",
+      "verdict": "supported",
+      "reason": "Polybius 10.12 [4]"
+    },
+    {
+      "beat": "ausfall-falle",
+      "n": 1,
+      "text": "Mago hofft, die Römer zu überraschen und in Panik zu versetzen.",
+      "verdict": "supported",
+      "reason": "Polybius 10.12 [4]"
+    },
+    {
+      "beat": "ausfall-falle",
+      "n": 2,
+      "text": "Scipio aber hat damit gerechnet und seine Männer absichtlich dicht am eigenen Lager stehen lassen.",
+      "verdict": "supported",
+      "reason": "Polybius 10.12 [7]"
+    },
+    {
+      "beat": "ausfall-falle",
+      "n": 3,
+      "text": "So müssen die Bürger weit herauskommen, und durch das eine Tor kommen sie nur langsam nach.",
+      "verdict": "supported",
+      "reason": "Polybius 10.12 [6]-[7]"
+    },
+    {
+      "beat": "ausfall-falle",
+      "n": 4,
+      "text": "Die Römer dagegen haben ihre Verstärkung direkt hinter sich.",
+      "verdict": "supported",
+      "reason": "Polybius 10.12 [6]"
+    },
+    {
+      "beat": "ausfall-tor",
+      "n": 1,
+      "text": "Eine Zeit lang hält sich der Kampf die Waage, weil auf beiden Seiten die Besten stehen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ausfall-tor",
+      "n": 2,
+      "text": "Dann drückt die Masse der Römer die Bürger zurück, und sie fliehen alle auf einmal zu dem einen Tor.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ausfall-tor",
+      "n": 3,
+      "text": "Im Gedränge werden mehr von ihnen zu Tode getreten, als im Kampf gefallen sind.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ausfall-tor",
+      "n": 4,
+      "text": "Der Schreck ist so groß, dass sogar die Wachen von der Mauer weglaufen, und die Römer stellen ihre Leitern auf, ohne dass jemand sie stört.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "leitern-schilde",
+      "n": 1,
+      "text": "Scipio ist überall zu sehen.",
+      "verdict": "supported",
+      "reason": "Polybius 10.13 [3]-[4]"
+    },
+    {
+      "beat": "leitern-schilde",
+      "n": 2,
+      "text": "Drei Männer mit großen Schilden begleiten ihn und decken ihn zur Mauer hin, damit er an der ganzen Front entlanggehen kann.",
+      "verdict": "supported",
+      "reason": "Polybius 10.13 [2]-[3]"
+    },
+    {
+      "beat": "leitern-schilde",
+      "n": 3,
+      "text": "So sieht er selbst, wo Hilfe gebraucht wird, und seine Soldaten sehen, dass er ihnen zusieht.",
+      "verdict": "supported",
+      "reason": "Polybius 10.13 [4]-[5]"
+    },
+    {
+      "beat": "leitern-hoehe",
+      "n": 1,
+      "text": "Doch die Mauern sind höher, als die Leitern vertragen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "leitern-hoehe",
+      "n": 2,
+      "text": "Die kurzen reichen nicht hinauf, die langen brechen unter dem Gewicht der vielen Männer.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "leitern-hoehe",
+      "n": 3,
+      "text": "Manchen wird in der Höhe schwindlig, und sie stürzen hinunter.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "leitern-hoehe",
+      "n": 4,
+      "text": "Von den Zinnen werfen die Verteidiger Balken, die gleich eine ganze Reihe von Männern mitreißen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "leitern-hoehe",
+      "n": 5,
+      "text": "Für jeden, der fällt, steigt sofort der nächste auf.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "leitern-rueckzug",
+      "n": 1,
+      "text": "Als die Männer nicht mehr können, lässt Scipio zum Rückzug blasen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "leitern-rueckzug",
+      "n": 2,
+      "text": "In der Stadt atmen sie auf.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "leitern-rueckzug",
+      "n": 3,
+      "text": "Mit Leitern, das wissen sie jetzt, ist ihre Mauer nicht zu nehmen, und für alles andere brauchen die Römer Zeit, in der eines der Heere eintreffen kann.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "zweiter-ansturm",
+      "n": 1,
+      "text": "Aber sie haben sich zu früh gefreut.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "zweiter-ansturm",
+      "n": 2,
+      "text": "Scipio schickt ausgeruhte Truppen gegen das Tor und die Landseite und gibt ihnen noch mehr Leitern mit als zuvor, bis fast die ganze Mauer voller Männer ist.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "zweiter-ansturm",
+      "n": 3,
+      "text": "In der Stadt gehen die Wurfgeschosse aus, und die vielen Toten nehmen den Verteidigern den Mut.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "zweiter-ansturm",
+      "n": 4,
+      "text": "Trotzdem halten sie noch stand.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "zweiter-zweck",
+      "n": 1,
+      "text": "Für Scipio kostet dieser zweite Angriff viele Leben, und er nimmt es in Kauf.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p276"
+    },
+    {
+      "beat": "zweiter-zweck",
+      "n": 2,
+      "text": "Er lenkt damit alle Augen auf die Landseite.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p276, Polybius 10.14 [14]"
+    },
+    {
+      "beat": "zweiter-zweck",
+      "n": 3,
+      "text": "Auf der anderen Seite, wo die Mauer an der Lagune entlangläuft, steht inzwischen kein einziger Wächter mehr.",
+      "verdict": "supported",
+      "reason": "Polybius 10.14 [13], Goldsworthy p276"
+    },
+    {
+      "beat": "ebbe-beginn",
+      "n": 1,
+      "text": "Jetzt ist die Stunde gekommen, die er kennt und seine Soldaten nicht.",
+      "verdict": "supported",
+      "reason": "Polybius 10.14 [2], [8], [11]"
+    },
+    {
+      "beat": "ebbe-beginn",
+      "n": 2,
+      "text": "Während auf den Leitern am heftigsten gekämpft wird, weicht das Wasser von den Rändern der Lagune zurück.",
+      "verdict": "supported",
+      "reason": "Polybius 10.14 [7]-[8]"
+    },
+    {
+      "beat": "ebbe-beginn",
+      "n": 3,
+      "text": "Es strömt mit solcher Gewalt durch den Kanal ins Meer hinaus, dass alle, die nicht damit gerechnet haben, ihren Augen nicht trauen.",
+      "verdict": "supported",
+      "reason": "Polybius 10.14 [8]"
+    },
+    {
+      "beat": "ebbe-lauf",
+      "n": 1,
+      "text": "Er gibt den fünfhundert Männern am Ufer Führer mit, und dann schickt er sie hinein.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ebbe-lauf",
+      "n": 2,
+      "text": "Sie laufen um die Wette durch den Sumpf.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ebbe-lauf",
+      "n": 3,
+      "text": "Drüben sieht das ganze Heer, wie das Meer seinen Leuten Platz macht, und alle denken an den Gott, der ihnen seine Hilfe versprochen hat.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ebbe-lauf",
+      "n": 4,
+      "text": "Mit neuem Mut rennen sie Schild an Schild an das Tor und schlagen mit Äxten auf die Bohlen ein.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ebbe-wind",
+      "n": 1,
+      "text": "Bei Polybius weicht das Wasser dort gewöhnlich gegen Abend.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ebbe-wind",
+      "n": 2,
+      "text": "Bei Livius ist es Mittag, und ein scharfer Nordwind hilft der Ebbe nach, bis das Wasser an manchen Stellen nur noch knapp über die Knie reicht.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ebbe-wind",
+      "n": 3,
+      "text": "Bei Appian packt Scipio sogar selbst die erste Leiter, und seine Schildträger müssen ihn festhalten.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ebbe-wind",
+      "n": 4,
+      "text": "Ob nun Wind oder Ebbe das Wasser vertrieben hat, wird sich wohl nie ganz klären lassen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "mauer-leer",
+      "n": 1,
+      "text": "Die fünfhundert Männer erreichen die Mauer, stellen ihre Leitern an und steigen hinauf.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "mauer-leer",
+      "n": 2,
+      "text": "Niemand hält sie auf.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "mauer-leer",
+      "n": 3,
+      "text": "Von dort laufen sie, so schnell sie können, zu dem Tor, an dem gekämpft wird, und auch jetzt bemerkt sie keiner, weil alle nur nach vorn sehen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "mauer-leer",
+      "n": 4,
+      "text": "Erst als den Verteidigern Speere in den Rücken fliegen, begreifen sie, dass der Feind schon in der Stadt ist.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "mauer-tor",
+      "n": 1,
+      "text": "Die Römer schlagen von innen auf die Riegel ein, ihre Kameraden von außen auf die Türen, und das Tor gibt nach.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "mauer-tor",
+      "n": 2,
+      "text": "Zur selben Zeit kommen auch auf der Landseite die ersten über die Mauer.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "mauer-tor",
+      "n": 3,
+      "text": "Die Stadt ist verloren.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "sieg-toeten",
+      "n": 1,
+      "text": "Scipio lässt die meisten seiner Soldaten auf die Einwohner los.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "sieg-toeten",
+      "n": 2,
+      "text": "Nach römischem Brauch sollen sie jeden töten, dem sie begegnen, und noch nichts plündern.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "sieg-toeten",
+      "n": 3,
+      "text": "Wahrscheinlich soll das Schrecken verbreiten.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "sieg-toeten",
+      "n": 4,
+      "text": "Selbst für diese Zeit sind die Römer dabei besonders grausam, und dass sie vorher unter der Mauer gelitten haben, erklärt es zum Teil, aber es entschuldigt nichts.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "sieg-burg",
+      "n": 1,
+      "text": "Er selbst zieht mit tausend Mann zur Burg.",
+      "verdict": "supported",
+      "reason": "Polybius 10.15"
+    },
+    {
+      "beat": "sieg-burg",
+      "n": 2,
+      "text": "Mago denkt zuerst an Widerstand.",
+      "verdict": "supported",
+      "reason": "Polybius 10.15"
+    },
+    {
+      "beat": "sieg-burg",
+      "n": 3,
+      "text": "Als er aber sieht, dass die ganze Stadt in der Hand des Feindes ist, bittet er um sein Leben und übergibt die Burg.",
+      "verdict": "supported",
+      "reason": "Polybius 10.15"
+    },
+    {
+      "beat": "sieg-burg",
+      "n": 4,
+      "text": "Jetzt erst kommt das Signal, mit dem Töten aufzuhören.",
+      "verdict": "supported",
+      "reason": "Polybius 10.15"
+    },
+    {
+      "beat": "sieg-krone",
+      "n": 1,
+      "text": "Am nächsten Tag soll die Krone für den Ersten auf der Mauer vergeben werden, und zwei Männer melden sich, ein Zenturio und ein Mann von der Flotte.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "sieg-krone",
+      "n": 2,
+      "text": "Soldaten und Matrosen stehen sich so erbittert gegenüber, dass sie beinahe aufeinander losgehen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "sieg-krone",
+      "n": 3,
+      "text": "Da beendet Scipio den Streit.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "sieg-krone",
+      "n": 4,
+      "text": "Er wisse sicher, sagt er, dass beide im selben Augenblick oben gewesen sind, und jeder bekommt eine Krone.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "gefangene-handwerker",
+      "n": 1,
+      "text": "Dann entscheidet er über ungefähr zehntausend Gefangene, und er tut etwas, womit sie nach diesem Tag kaum rechnen konnten.",
+      "verdict": "supported",
+      "reason": "Polybius 10.17"
+    },
+    {
+      "beat": "gefangene-handwerker",
+      "n": 2,
+      "text": "Die Bürger und ihre Familien lässt er nach Hause gehen.",
+      "verdict": "supported",
+      "reason": "Polybius 10.17"
+    },
+    {
+      "beat": "gefangene-handwerker",
+      "n": 3,
+      "text": "Zweitausend Handwerker werden Sklaven des römischen Staates, doch wenn sie gute Arbeit leisten, sollen sie nach dem Sieg über Karthago frei sein.",
+      "verdict": "supported",
+      "reason": "Polybius 10.17"
+    },
+    {
+      "beat": "gefangene-handwerker",
+      "n": 4,
+      "text": "Die einen sind ihm dankbar, und die anderen haben einen Grund, für Roms Sieg zu arbeiten.",
+      "verdict": "supported",
+      "reason": "Polybius 10.17"
+    },
+    {
+      "beat": "gefangene-kinder",
+      "n": 1,
+      "text": "Danach ruft er die Geiseln, mehr als dreihundert Menschen, darunter auch Kinder.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "gefangene-kinder",
+      "n": 2,
+      "text": "Die Kinder holt er einzeln zu sich, streicht ihnen über den Kopf und sagt, dass sie keine Angst haben müssen, weil sie bald ihre Eltern wiedersehen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "gefangene-kinder",
+      "n": 3,
+      "text": "Mädchen schenkt er Ohrringe und Armbänder, jungen Männern Dolche und Schwerter.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "gefangene-kinder",
+      "n": 4,
+      "text": "Und die anderen sollen nach Hause schreiben, dass Rom sie freilässt, wenn ihre Familien auf seine Seite kommen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "gefangene-frau",
+      "n": 1,
+      "text": "Eine ältere Frau fällt vor ihm auf die Knie.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "gefangene-frau",
+      "n": 2,
+      "text": "Sie ist die Frau des Mandonius, dessen Bruder ein König der Ilergeten ist, und sie bittet ihn, besser für die Frauen zu sorgen, als die Karthager es getan haben.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "gefangene-frau",
+      "n": 3,
+      "text": "Scipio denkt, dass ihnen etwas zu essen fehlt.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "gefangene-frau",
+      "n": 4,
+      "text": "Du verstehst mich nicht, sagt sie.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "gefangene-frau",
+      "n": 5,
+      "text": "Da sieht er die jungen Frauen an und begreift, wovor sie sich fürchten, und ihm kommen die Tränen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "gefangene-frau",
+      "n": 6,
+      "text": "Er werde sie beschützen, verspricht er, wie seine eigenen Schwestern und Töchter.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "gefangene-braut",
+      "n": 1,
+      "text": "Als seine Leute ihm ein besonders schönes Mädchen bringen, gibt er es bei Polybius einfach dem Vater zurück.",
+      "verdict": "supported",
+      "reason": "Polybius 10.19"
+    },
+    {
+      "beat": "gefangene-braut",
+      "n": 2,
+      "text": "Livius erzählt mehr.",
+      "verdict": "supported",
+      "reason": "Livy 26.50"
+    },
+    {
+      "beat": "gefangene-braut",
+      "n": 3,
+      "text": "Bei ihm ist sie mit Allucius verlobt, einem Fürsten der Keltiberer, und Scipio lässt ihn holen und gibt ihm seine Braut unberührt wieder.",
+      "verdict": "supported",
+      "reason": "Livy 26.50 [2]-[3], [6]"
+    },
+    {
+      "beat": "gefangene-braut",
+      "n": 4,
+      "text": "Das Gold, mit dem ihre Eltern sie freikaufen wollen, schenkt er dem Paar zur Hochzeit.",
+      "verdict": "supported",
+      "reason": "Livy 26.50 [10]-[12]"
+    },
+    {
+      "beat": "gefangene-braut",
+      "n": 5,
+      "text": "Dafür verlangt er nur, dass Allucius ein Freund Roms wird, und nach wenigen Tagen kehrt dieser mit vierzehnhundert Reitern zurück.",
+      "verdict": "supported",
+      "reason": "Livy 26.50 [7], [14]"
+    },
+    {
+      "beat": "folge-karthago",
+      "n": 1,
+      "text": "Karthagos Feldherren verschweigen den Verlust, solange es geht.",
+      "verdict": "supported",
+      "reason": "Livy 26.51 [11]"
+    },
+    {
+      "beat": "folge-karthago",
+      "n": 2,
+      "text": "Dann reden sie ihn klein.",
+      "verdict": "supported",
+      "reason": "Livy 26.51 [11]"
+    },
+    {
+      "beat": "folge-karthago",
+      "n": 3,
+      "text": "Eine einzige Stadt sei an einem einzigen Tag beinahe gestohlen worden, von einem überheblichen jungen Mann, der bald an das Schicksal seiner Familie denken werde.",
+      "verdict": "supported",
+      "reason": "Livy 26.51 [12]-[13]"
+    },
+    {
+      "beat": "folge-karthago",
+      "n": 4,
+      "text": "Aber sie wissen selbst sehr gut, wie viel Kraft ihnen seit diesem Tag fehlt.",
+      "verdict": "supported",
+      "reason": "Livy 26.51 [14]"
+    },
+    {
+      "beat": "folge-spanien",
+      "n": 1,
+      "text": "Verloren haben sie den größten Teil ihres Geldes und ihrer Waffen, dazu ihre Geiseln und einen Hafen, wie es in Spanien kaum einen zweiten gibt.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "folge-spanien",
+      "n": 2,
+      "text": "Damit hat Scipio sie auf einen Schlag aus dem Osten Spaniens vertrieben, und immer mehr spanische Völker und Fürsten gehen zu ihm über.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "folge-rom",
+      "n": 1,
+      "text": "In Rom aber bekommen die Konsuln etwas zu hören, das sie erschreckt.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "folge-rom",
+      "n": 2,
+      "text": "Dreißig Kolonien hat Rom in Italien, und seit fast zehn Jahren schicken sie Männer und Geld für den Krieg gegen Hannibal.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "folge-rom",
+      "n": 3,
+      "text": "Jetzt erklären zwölf von ihnen den Konsuln ins Gesicht, dass sie nichts mehr geben können.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "folge-rom",
+      "n": 4,
+      "text": "Und Rom muss fürchten, dass andere ihnen folgen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    }
+  ]
+}

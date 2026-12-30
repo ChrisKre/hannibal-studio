@@ -1,5 +1,5 @@
 /**
- * `npm run voice -- beats SCRIPT [--voice V] [--final]`   speech per beat into renders/voice/SCRIPT/BEAT.wav, and the
+ * `npm run voice -- beats SCRIPT [--voice V] [--speed S] [--final]`   speech per beat into renders/voice/SCRIPT/BEAT.wav, and the
  *                                                         lengths into content/voice/SCRIPT.json (the scene's beat times)
  * `npm run voice -- samples SCRIPT BEAT…`                 the same beats in every voice, into renders/voice/samples/
  * `npm run voice -- list`                                 the voices, their licences, and which one the studio speaks with
@@ -50,23 +50,24 @@ function episodeStatus(root: string, script: string): string | undefined {
   return undefined;
 }
 
-export async function beats(root: string, id: string, opts: { voice?: string; final?: boolean } = {}): Promise<VoiceFile> {
+export async function beats(root: string, id: string, opts: { voice?: string; final?: boolean; speed?: number } = {}): Promise<VoiceFile> {
   const script = scriptOf(root, id);
   const v = voiceById(opts.voice ?? studioVoice(root).voice);
   if (opts.final) {
     const status = episodeStatus(root, id);
     if (status !== "locked") throw new Error(`the final voice is made at "locked"; the episode of ${id} is "${status ?? "none"}". Leave out --final for a draft voice`);
   }
+  const settings = { ...SETTINGS, speed: opts.speed ?? SETTINGS.speed };
   const list = pronunciation(root);
-  const tts = await speaker(root, v, SETTINGS);
+  const tts = await speaker(root, v, settings);
   const out = join(root, "renders", "voice", id);
   mkdirSync(out, { recursive: true });
   const file: VoiceFile = {
     script: id,
     voice: v.id,
     stage: opts.final ? "final" : "draft",
-    settings: SETTINGS,
-    how: `Made by npm run voice -- beats ${id}, ${ENGINE}. Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/${id}/ (outside git).`,
+    settings,
+    how: `Made by npm run voice -- beats ${id}${opts.speed ? ` --speed ${opts.speed}` : ""}, ${ENGINE}. Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/${id}/ (outside git).`,
     beats: [],
   };
   for (const b of script.beats) {
@@ -75,7 +76,7 @@ export async function beats(root: string, id: string, opts: { voice?: string; fi
       // A beat with a pace of its own (#510): one file per sentence, each spoken at its own second.
       let seconds = 0;
       for (const [i, text] of sentencesOf(b.text).entries()) {
-        const bytes = speak(root, tts, v, SETTINGS, spokenText(text, list));
+        const bytes = speak(root, tts, v, settings, spokenText(text, list));
         writeFileSync(join(out, `${b.id}.${i + 1}.wav`), bytes);
         const [from, next] = [b.pace.sentences[i]!, b.pace.sentences[i + 1] ?? b.pace.seconds];
         if (from + wavSeconds(bytes) > next) console.error(`${b.id}, sentence ${i + 1}: spoken in ${wavSeconds(bytes).toFixed(1)} s, but the next begins ${(next - from).toFixed(1)} s after it; move the beat's sentences apart (pace)`);
@@ -84,7 +85,7 @@ export async function beats(root: string, id: string, opts: { voice?: string; fi
       file.beats.push({ id: b.id, text: b.text, spoken, seconds: Math.round(seconds * 1000) / 1000 });
       continue;
     }
-    const bytes = speak(root, tts, v, SETTINGS, spoken);
+    const bytes = speak(root, tts, v, settings, spoken);
     writeFileSync(join(out, `${b.id}.wav`), bytes);
     file.beats.push({ id: b.id, text: b.text, spoken, seconds: Math.round(wavSeconds(bytes) * 1000) / 1000 });
   }
@@ -133,7 +134,10 @@ export async function voice(root: string, args: string[]): Promise<number> {
     }
     if (sub === "beats" && id) {
       const at = rest.indexOf("--voice");
-      const f = await beats(root, id, { voice: at >= 0 ? rest[at + 1] : undefined, final: rest.includes("--final") });
+      const slow = rest.indexOf("--speed");
+      const speed = slow >= 0 ? Number(rest[slow + 1]) : undefined;
+      if (speed !== undefined && !(speed >= 0.4 && speed <= 1.5)) throw new Error("--speed takes a number from 0.4 (slow) to 1.5");
+      const f = await beats(root, id, { voice: at >= 0 ? rest[at + 1] : undefined, final: rest.includes("--final"), speed });
       for (const b of f.beats) console.log(`${b.id.padEnd(24)} ${b.seconds.toFixed(2).padStart(6)} s`);
       console.log(`${f.beats.length} beats, ${f.beats.reduce((n, b) => n + b.seconds, 0).toFixed(1)} s of speech, voice ${f.voice} (${f.stage}) → content/voice/${id}.json, renders/voice/${id}/`);
       return 0;
@@ -146,6 +150,6 @@ export async function voice(root: string, args: string[]): Promise<number> {
     console.error((e as Error).message);
     return 1;
   }
-  console.error("Usage: voice list | voice beats SCRIPT [--voice V] [--final] | voice samples SCRIPT BEAT…");
+  console.error("Usage: voice list | voice beats SCRIPT [--voice V] [--speed S] [--final] | voice samples SCRIPT BEAT…");
   return 1;
 }

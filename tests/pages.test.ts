@@ -203,3 +203,13 @@ test("a page with no text column to measure keeps all its lines", () => {
   const page: Layout = { width: 595, height: 842, lines: ["Fictia", "Nemo"].map((t, i) => ({ text: `${t}\n`, words: [{ str: t, x0: 100 + i * 50, x1: 130 + i * 50, y: 500 - i * 30, size: 6 }] })) };
   assert.deepEqual(splitFigures(page), { text: "Fictia\nNemo\n", figure: "" });
 });
+
+test("a year before BC or a day before its month is not a note number, nor the end of a thousand", () => {
+  const raw = "The first campaigns, 58 BC, were won.12 The Gauls came.\nCicero, 15 March 60 BC. He left.7\nIt fell in the war, 264 B.C. All was over.\nThe 32,000 Boii stayed.\n1.25\nHe fought.\nStrabo (born c. 64 B.C.E.).\n";
+  const text = cleanPage(raw, 205, new Set());
+  assert.match(text, /campaigns, 58 BC, were won\.\[\^12\] The Gauls/);
+  assert.match(text, /Cicero, 15 March 60 BC\. He left\.\[\^7\]/);
+  assert.match(text, /The 32,000 Boii stayed\.\n1\.25\nHe fought/);
+  assert.match(text, /c\. 64 B\.C\.E\./);
+  assert.match(text, /war, 264 B\.C\. All/);
+});

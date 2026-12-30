@@ -65,6 +65,7 @@ Taste (the look, the tone, the final wording) stays with the owner. How the role
 Each series has a Claude project of its own on this repository ([shared studio](features/shared-studio/README.md)). Projects share the repository and nothing else: not the chat, the memory, the instructions or the uploaded files.
 
 - **What every series must know stands in the repository**, never only in a chat or a project's memory.
+- **A series' books lie in its own project's folder.** There `HANNIBAL_LIBRARY` is `/mnt/project-files/library`, as for Hannibal, but with that series' books only. With `--series NAME` the same commands register and read them; their names stand in `series/NAME/library/private.json`, the reading order and the approved gates in `series/NAME/content/queue.json`.
 - **Before changing shared code** (engine, editor, effects), look at the open pull requests, whichever project they come from. Label your own `shared`.
 - **To ask another project for something**, open an issue labelled `shared` that says which series needs what, and for which video.
 - **A new shared effect announces itself** in its pull request: what it shows, its settings, and a picture.

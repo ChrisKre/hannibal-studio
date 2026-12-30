@@ -1,0 +1,385 @@
+{
+  "title": "Der erste Kampf in Italien: zweite Fassung, nach den zehn Regeln",
+  "language": "de",
+  "beats": [
+    {
+      "id": "auftakt-konsul",
+      "text": "In der Ebene des Po ist ein römischer Konsul von feindlichen Reitern umringt. Er ist schwer verwundet, und nur zwei oder drei seiner Männer sind noch bei ihm. Ganz in der Nähe steht eine Schwadron ausgesuchter römischer Reiter, aber sie rührt sich nicht, weil die Feinde in der Überzahl sind.",
+      "see": "A ring of green horsemen, in its middle three red blocks; at the edge a red squadron stands still",
+      "facts": [
+        "son-saves-father",
+        "ticinus-cavalry-battle"
+      ]
+    },
+    {
+      "id": "auftakt-junge",
+      "text": "An ihrer Spitze reitet ein Achtzehnjähriger, der zum ersten Mal im Krieg ist. Er versucht seine Männer anzutreiben, doch sie zögern, und der Konsul dort drüben ist sein Vater.",
+      "see": "One round piece before the squadron; between him and the ring only grass",
+      "facts": [
+        "son-saves-father"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge fünf: Der erste Kampf in Italien.",
+      "see": "The title over the plain and the white wall of the Alps behind it",
+      "facts": [
+        "livy-ticinus-lesson"
+      ]
+    },
+    {
+      "id": "alpen-heer",
+      "text": "Es ist schon später Herbst, als Hannibal am Fuß der Alpen ankommt, und sein Heer ist kaum wiederzuerkennen. Die Männer sind halb verhungert und so erschöpft, dass viele nicht mehr auf sich achten, und fast wie wilde Tiere sehen sie aus.",
+      "see": "At the foot of the white wall a thin, ragged column comes to a stop",
+      "facts": [
+        "army-recovers-at-the-foot",
+        "goldsworthy-ascent-november"
+      ]
+    },
+    {
+      "id": "alpen-zahl",
+      "text": "Mit etwa fünfzigtausend Mann zu Fuß ist er aus den Pyrenäen gekommen. Jetzt sind es noch zwanzigtausend, dazu höchstens sechstausend Reiter, und mit diesem kleinen Heer will er Rom in Italien besiegen.",
+      "see": "The squares of the army: most are only outlines; twenty and six are left",
+      "facts": [
+        "army-over-the-pyrenees",
+        "army-reaches-italy",
+        "hannibal-win-or-die"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "alpen-tauriner",
+      "text": "Bevor er kämpfen kann, müssen sich Männer und Pferde erholen, und sie brauchen dringend zu essen. In der Nähe leben die Tauriner, und Hannibal bietet ihnen ein Bündnis an. Aber sie trauen ihm nicht und lehnen ab.",
+      "see": "A hill town above the camp; a rider goes up to its gate and comes back",
+      "facts": [
+        "army-recovers-at-the-foot",
+        "taurini-town-taken",
+        "goldsworthy-taurini-town-food"
+      ]
+    },
+    {
+      "id": "alpen-stadt",
+      "text": "Hannibal schließt ihre wichtigste Stadt ein und nimmt sie nach drei Tagen. Wer sich gewehrt hat, wird getötet, und die Vorräte für den Winter bekommt vermutlich sein Heer. Die Nachbarn erschrecken darüber so sehr, dass sie sich ihm ergeben.",
+      "see": "The ring closes round the hill; the town goes dark; the lights of its neighbours change colour one by one",
+      "facts": [
+        "taurini-town-taken",
+        "goldsworthy-taurini-town-food"
+      ]
+    },
+    {
+      "id": "alpen-kelten",
+      "text": "Mehr Hilfe erhofft er sich weiter unten in der Ebene. Dort leben die Kelten, mit denen er schon im Winter verhandelt hat, und sie würden sich ihm gern anschließen. Doch zwischen ihnen und Hannibal steht bereits ein römisches Heer.",
+      "see": "Down the river many small lights, and across the way to them a red bar",
+      "facts": [
+        "celts-held-back-by-rome",
+        "messengers-to-the-celts",
+        "taurini-town-taken"
+      ]
+    },
+    {
+      "id": "staunen-hannibal",
+      "text": "Als Hannibal hört, wer dieses Heer führt, will er es zuerst nicht glauben. Es ist der Konsul Publius Scipio, den er vor kurzem an der Rhone zurückgelassen hat. Die Fahrt von dort nach Italien ist lang und schwierig, und trotzdem hat Scipio schon den Po überquert.",
+      "see": "Two dotted ways from the Rhone, one over the mountains, one over the sea; both end in the same plain",
+      "facts": [
+        "hannibal-and-scipio-astonished"
+      ]
+    },
+    {
+      "id": "staunen-scipio",
+      "text": "Scipio ist mit nur wenigen Männern zurückgekommen. Sein eigenes Heer hat er mit seinem Bruder Gnaeus nach Spanien weitergeschickt, damit dort der Krieg weitergeht. Dafür hat er in Italien die Legionen übernommen, die gegen die Boier gekämpft haben, und ist mit ihnen an den Po gezogen.",
+      "see": "At the mouth of the Rhone the red arrow splits: the thick one goes on to Spain, the thin one turns back",
+      "facts": [
+        "scipio-waits-on-the-po",
+        "gnaeus-sent-to-iberia"
+      ]
+    },
+    {
+      "id": "staunen-beide",
+      "text": "Scipio kann es ebenso wenig fassen, denn er war überzeugt, dass Hannibal in den Alpen zugrunde geht, wenn er sich überhaupt hineinwagt. Nun ist dieser Mann nicht nur am Leben, sondern belagert schon Städte in Italien.",
+      "see": "Both banners in one picture for the first time, a hand's breadth of plain between them",
+      "facts": [
+        "hannibal-and-scipio-astonished"
+      ]
+    },
+    {
+      "id": "staunen-rom",
+      "text": "In Rom ist der Schrecken groß. Der zweite Konsul, Sempronius, steht mit seinem Heer auf Sizilien und will von dort Karthago angreifen. Nun bekommt er den Befehl, alles stehen zu lassen und so schnell wie möglich nach Norden zu kommen. Bis dahin ist Scipio mit seinem Heer allein.",
+      "see": "A messenger's track runs the whole length of Italy down to Sicily; the southern arrow stops and turns",
+      "facts": [
+        "sempronius-recalled",
+        "hannibal-and-scipio-astonished",
+        "scipio-consul"
+      ]
+    },
+    {
+      "id": "plan-scipio",
+      "text": "Scipio hat gehofft, Hannibal gleich am Fuß der Alpen abzufangen, weil das sicherer und leichter ist, und nun sucht er bald die Schlacht. Also lässt er über den Ticinus, einen Nebenfluss des Po, eine Brücke aus Booten legen und führt seine Legionen hinüber.",
+      "see": "Boats are pushed side by side across a river; the red column goes over",
+      "facts": [
+        "scipio-waits-on-the-po",
+        "goldsworthy-ticinus-bridge",
+        "livy-scipio-mocks-the-shadows-of-men",
+        "livy-scipio-to-genua"
+      ]
+    },
+    {
+      "id": "plan-hannibal",
+      "text": "Auch Hannibal will nicht warten. Die Kelten halten still, weil die Römer in ihrem Land stehen, und einige müssen sogar in Scipios Heer dienen. Also will er ihnen durch eine Tat Mut machen, und dafür muss er jetzt vorrücken.",
+      "see": "The green column sets out down the river; left and right the small lights stay dim",
+      "facts": [
+        "celts-held-back-by-rome",
+        "army-reaches-italy",
+        "army-recovers-at-the-foot"
+      ]
+    },
+    {
+      "id": "ring-gefangene",
+      "text": "Als die beiden Heere schon nah beieinander sind, ruft Hannibal seine Soldaten zusammen. In ihre Mitte lässt er junge Männer in schweren Ketten führen, Gefangene aus den Kämpfen in den Alpen. Er hat sie mit Absicht hungern und schlagen lassen, um sie auf diesen Auftritt vorzubereiten.",
+      "see": "The whole army as a ring; in the empty middle a few bent figures",
+      "facts": [
+        "prisoners-duel-before-the-army"
+      ]
+    },
+    {
+      "id": "ring-angebot",
+      "text": "Vor ihnen liegen prächtige Waffen, und daneben stehen Pferde. Hannibal fragt, wer von ihnen gegen einen anderen auf Leben und Tod kämpfen will. Der Sieger bekommt die Waffen und ein Pferd, und der Verlierer hat sein Leiden hinter sich.",
+      "see": "Bright weapons on the ground; every one of the bent figures lifts an arm",
+      "facts": [
+        "prisoners-duel-before-the-army"
+      ]
+    },
+    {
+      "id": "ring-los",
+      "text": "Alle wollen kämpfen, und deshalb muss das Los entscheiden. Die Ausgelosten jubeln, während die übrigen verzweifelt sind. Und als der Kampf vorbei ist, beglückwünschen die anderen Gefangenen den Toten genauso wie den Sieger.",
+      "see": "Two figures in the ring; then one rides out, one lies still, and the rest look at both",
+      "facts": [
+        "prisoners-duel-before-the-army"
+      ]
+    },
+    {
+      "id": "ring-rede",
+      "text": "Dann erklärt Hannibal seinen Soldaten, warum er ihnen das gezeigt hat, denn ihre eigene Lage ist dieselbe. Hinter ihnen liegen ein langer Weg, große Flüsse und viele Feinde, sodass keiner nach Hause fliehen kann. Sie können nur siegen, sterben oder lebend in die Hände der Römer fallen.",
+      "see": "Behind the army the way back lights up: rivers, mountains, rivers, as far as the edge of the map",
+      "facts": [
+        "hannibal-win-or-die",
+        "prisoners-duel-before-the-army"
+      ]
+    },
+    {
+      "id": "ring-lohn",
+      "text": "Wer siegt, dem verspricht er Land in Italien, in Afrika oder in Spanien, oder Silber, wenn ihm das lieber ist. Dann nimmt er ein Lamm in die linke und einen Stein in die rechte Hand. Die Götter sollen ihn erschlagen wie dieses Lamm, wenn er sein Wort bricht. Und er schlägt zu.",
+      "see": "A lamb, a stone, a raised hand; the ring of blocks holds its breath, then every weapon goes up",
+      "facts": [
+        "livy-hannibal-swears-on-a-lamb"
+      ]
+    },
+    {
+      "id": "ring-scipio",
+      "text": "Auch Scipio spricht zu seinen Männern, die ihn noch kaum kennen. Dort drüben, sagt er, stehen nur noch die Schatten von Männern, von Hunger und Kälte erschöpft, mit zerbrochenen Waffen und lahmen Pferden. Nichts fürchte er mehr, als dass es am Ende so aussieht, als hätten schon die Alpen Hannibal besiegt.",
+      "see": "The red camp: the general before the lines; over their heads the pale outline of the starved column",
+      "facts": [
+        "livy-scipio-mocks-the-shadows-of-men"
+      ]
+    },
+    {
+      "id": "treffen-staub",
+      "text": "Wenig später reitet Scipio mit seinen Reitern und den leichten Speerwerfern hinaus, um sich Hannibals Heer aus der Nähe anzusehen. Hannibal hat am selben Tag denselben Gedanken und ist ebenfalls mit seinen Reitern unterwegs. Zuerst sieht keiner den anderen, doch dann bemerken beide den Staub.",
+      "see": "Two columns on the plain, each in its own cloud; the clouds drift towards each other",
+      "facts": [
+        "ticinus-cavalry-battle",
+        "livy-wolf-and-bees-in-the-camp"
+      ]
+    },
+    {
+      "id": "treffen-aufstellung",
+      "text": "Beide stellen sich sofort auf. Scipio schickt die Speerwerfer und seine gallischen Reiter nach vorn, und die übrigen Reiter bleiben dahinter. Hannibal stellt die Reiter, auf die am meisten Verlass ist, in die Mitte, und mit ihnen will er geradeaus angreifen. An beide Enden seiner Linie stellt er die Numider, Reiter aus Nordafrika, die den Feind umgehen sollen.",
+      "see": "Two lines form in the grass; on the wings of the green one two loose swarms",
+      "facts": [
+        "ticinus-cavalry-battle",
+        "ticinus-numidians-behind",
+        "goldsworthy-camp-near-rivergaro"
+      ]
+    },
+    {
+      "id": "treffen-stoss",
+      "text": "Beide Seiten haben es so eilig, dass die Speerwerfer keinen einzigen Speer mehr werfen können. Als Hannibals Reiter auf sie zustürmen, fürchten die Speerwerfer, unter die Hufe zu geraten. Sie fliehen durch die Lücken zwischen den eigenen Reitern nach hinten, und dann prallen die beiden Linien aufeinander.",
+      "see": "The front swarm of small red blocks runs back through the gaps; behind it the lines hit each other",
+      "facts": [
+        "ticinus-numidians-behind",
+        "ticinus-cavalry-battle"
+      ]
+    },
+    {
+      "id": "treffen-gemenge",
+      "text": "Lange ist nicht zu erkennen, wer gewinnt. Viele Reiter springen ab und kämpfen zu Fuß weiter, sodass aus dem Reitergefecht ein dichtes Gedränge wird. Die Römer verlieren viele Männer, die Karthager aber sogar noch mehr.",
+      "see": "The two lines become one knot; blocks stand beside their horses; the clouds of dust hide the wings",
+      "facts": [
+        "ticinus-numidians-behind",
+        "ticinus-cavalry-battle"
+      ]
+    },
+    {
+      "id": "treffen-numider",
+      "text": "Doch während in der Mitte gekämpft wird, sind die Numider außen herumgeritten und tauchen plötzlich hinter den Römern auf. Zuerst reiten sie die Speerwerfer nieder, die zu Beginn nach hinten geflohen sind, und dann greifen sie die römischen Reiter von hinten an.",
+      "see": "Out of the dust behind the red line come the two swarms and close like a hand",
+      "facts": [
+        "ticinus-numidians-behind",
+        "ticinus-cavalry-battle"
+      ]
+    },
+    {
+      "id": "treffen-bruch",
+      "text": "Von zwei Seiten zugleich angegriffen, halten die Römer nicht mehr stand. Bei Polybius fliehen die meisten in alle Richtungen, und nur ein Teil bleibt dicht um den verwundeten Konsul zusammen.",
+      "see": "The red line bursts; a small red knot stays together, one banner in it sinks",
+      "facts": [
+        "ticinus-numidians-behind",
+        "scipio-wounded-at-the-padus"
+      ]
+    },
+    {
+      "id": "sohn-ritt",
+      "text": "Vor der Schwadron sieht der Achtzehnjährige, wie wenige Reiter noch bei seinem Vater sind. Seine Männer zögern noch immer, obwohl er sie antreibt. Da reitet er allein los, mitten in die Feinde hinein. Jetzt müssen auch die anderen mit, und die Gegner weichen erschrocken auseinander.",
+      "see": "The round piece leaves the squadron and goes alone into the green ring; then the whole squadron follows and the ring opens",
+      "facts": [
+        "son-saves-father"
+      ]
+    },
+    {
+      "id": "sohn-name",
+      "text": "Der Vater ist gerettet, und vor dem ganzen Heer nennt er als Erster den Jungen seinen Retter. Der Sohn trägt denselben Namen wie er, Publius Cornelius Scipio. Einige Jahre später wird Rom diesem Sohn den Krieg in Spanien anvertrauen.",
+      "see": "The red camp in the evening; father and son side by side, two banners with the same sign",
+      "facts": [
+        "son-saves-father",
+        "scipio-chosen-for-spain"
+      ]
+    },
+    {
+      "id": "sohn-sklave",
+      "text": "Ob es wirklich so war, ist nicht sicher. Polybius hat die Geschichte von Laelius, einem Freund des Sohnes seit der Kindheit. Coelius, ein anderer Schreiber, sagt dagegen, dass ein Sklave den Konsul gerettet hat, ein Mann aus Ligurien. Livius kennt beide Fassungen und gibt offen zu, dass ihm der Sohn lieber wäre.",
+      "see": "The same ride again, pale; but the round piece at its head now has no name",
+      "facts": [
+        "livy-coelius-ligurian-slave",
+        "son-saves-father"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "rueckzug-nacht",
+      "text": "Scipio hat an diesem Tag gesehen, dass Hannibals Reiter stärker sind und dass die offene Ebene deshalb ihnen gehört. Noch in der Nacht lässt er leise zusammenpacken. Sein ganzes Heer eilt zurück über den Po, bis zu der neuen römischen Stadt Placentia.",
+      "see": "Night: the red camp's fires burn on, but the column is already on the bridge",
+      "facts": [
+        "livy-ticinus-lesson",
+        "livy-six-hundred-at-the-po",
+        "colonies-placentia-cremona",
+        "scipio-wounded-at-the-padus"
+      ]
+    },
+    {
+      "id": "rueckzug-bruecke",
+      "text": "Hannibal erwartet noch eine große Schlacht, und als er den Abzug bemerkt, ist es schon zu spät. An einer Brücke nimmt er etwa sechshundert Römer gefangen, doch die Brücke selbst ist unbrauchbar gemacht, und er kommt nicht hinüber. Zwei Tage sucht er flussaufwärts nach einer besseren Stelle, bis er selbst eine Brücke aus Booten bauen kann.",
+      "see": "Riders at the river; the bridge swings away with the current; upstream boats are tied together",
+      "facts": [
+        "livy-six-hundred-at-the-po",
+        "polybius-six-hundred-at-the-first-river",
+        "hannibal-bridges-the-po",
+        "scipio-wounded-at-the-padus"
+      ]
+    },
+    {
+      "id": "rueckzug-kelten",
+      "text": "Doch der Reiterkampf bringt ihm jetzt das, worauf er gehofft hat. Kaum hat er gesiegt, da kommen aus der ganzen Umgebung die Kelten zu ihm. Sie bieten ihm Freundschaft an, bringen seinem Heer zu essen und schicken ihm Krieger.",
+      "see": "All along the river the small lights go green and move towards the camp",
+      "facts": [
+        "celts-join-after-the-first-fight",
+        "celts-held-back-by-rome"
+      ]
+    },
+    {
+      "id": "verrat-placentia",
+      "text": "Bei Placentia stellt Hannibal sein Heer vor dem römischen Lager auf und bietet die Schlacht an. Doch Scipio bleibt hinter seinem Wall und lässt seine Wunde heilen. In seinem Lager sind aber auch Kelten, und nach allem, was sie gesehen haben, glauben sie jetzt eher an Hannibal.",
+      "see": "The green line stands on the plain; from the red camp nobody comes; in one corner of the camp other colours",
+      "facts": [
+        "scipio-at-placentia-refuses-battle",
+        "celts-desert-from-the-roman-camp"
+      ]
+    },
+    {
+      "id": "verrat-nacht",
+      "text": "In der Nacht liegen diese Kelten wach in ihren Zelten und warten, bis das Lager schläft. Kurz vor dem Morgen greifen sie zu den Waffen und fallen über die Römer her, die ihnen am nächsten sind. Den Toten schlagen sie die Köpfe ab. Dann laufen mehr als zweitausend von ihnen zu Hannibal über.",
+      "see": "Dark tents; from one corner a movement spreads; then a stream of blocks leaves by the gate",
+      "facts": [
+        "celts-desert-from-the-roman-camp"
+      ]
+    },
+    {
+      "id": "verrat-heim",
+      "text": "Hannibal empfängt sie freundlich, behält sie aber nicht bei sich. Er schickt sie nach Hause, wo sie erzählen sollen, was sie getan haben. Nach einem solchen Verrat, so rechnet er, bleibt auch ihren Völkern nichts anderes übrig, als sich ihm anzuschließen.",
+      "see": "The stream divides into many small ones; where each arrives, a light turns green",
+      "facts": [
+        "celts-desert-from-the-roman-camp"
+      ]
+    },
+    {
+      "id": "verrat-boier",
+      "text": "Zur selben Zeit kommen auch die Boier, die den Aufstand gegen Rom begonnen haben. Sie übergeben Hannibal die drei römischen Beamten, die sie damals gefangen genommen haben. Er schließt ein Bündnis mit ihnen, lässt ihnen aber die drei Römer, denn gegen sie wollen die Boier ihre eigenen Leute eintauschen, die Rom als Geiseln festhält.",
+      "see": "Three figures in chains before Hannibal's tent; he sends them back with a gesture",
+      "facts": [
+        "boii-ally-with-hannibal",
+        "boii-seize-the-land-commissioners",
+        "boii-revolt-polybius"
+      ]
+    },
+    {
+      "id": "flucht-trebia",
+      "text": "Scipio ist jetzt überzeugt, dass alle Gallier abfallen werden. In der nächsten Nacht bricht er wieder heimlich auf, obwohl ihn die Wunde quält. Er will über den Fluss Trebia auf die Hügel, denn dort nützen Hannibal seine Reiter weniger.",
+      "see": "Second night, second column without fires; ahead a river, behind it hills",
+      "facts": [
+        "scipio-moves-to-the-trebia"
+      ]
+    },
+    {
+      "id": "flucht-lager",
+      "text": "Dieses Mal bemerkt Hannibal den Abzug früher und schickt sofort die Numider hinterher. In der Ebene könnten sie die Römer noch einholen, doch auf dem Weg liegt das verlassene Lager. Bei Livius durchsuchen sie es nach Beute, bei Polybius zünden sie es an. Damit verlieren sie wertvolle Zeit, und die meisten Römer kommen noch über die Trebia.",
+      "see": "The swarm reaches the empty camp and stops; smoke; far ahead the last red blocks climb out of the river",
+      "facts": [
+        "scipio-moves-to-the-trebia"
+      ]
+    },
+    {
+      "id": "flucht-korn",
+      "text": "Scipio ist entkommen, und für Hannibal wird es bei Livius jeden Tag schwerer, sein Heer zu ernähren. Er braucht Getreide, und die Römer haben sehr viel davon an einem Ort namens Clastidium gelagert. Er muss den Ort nicht einmal stürmen, weil ihn der Befehlshaber der Besatzung für vierhundert Goldstücke verrät. Den gefangenen Soldaten tut Hannibal nichts, und bei Polybius will er damit zeigen, dass man sich vor ihm nicht fürchten muss.",
+      "see": "A walled place full of grain sacks; a small heap of gold; the gate opens from inside",
+      "facts": [
+        "clastidium-betrayed",
+        "scipio-moves-to-the-trebia"
+      ]
+    },
+    {
+      "id": "rom-ausreden",
+      "text": "In Rom will man in dem Reiterkampf keine richtige Niederlage sehen. Die einen geben dem Konsul die Schuld, weil er leichtsinnig gewesen sei, die anderen den Kelten, die ihn verraten hätten. Die Legionen selbst haben ja noch gar nicht gekämpft.",
+      "see": "The Forum: heads together, hands wave the news away; on the map the red infantry blocks stand untouched",
+      "facts": [
+        "rome-explains-the-first-defeat-away"
+      ]
+    },
+    {
+      "id": "rom-marsch",
+      "text": "Dann ziehen die Soldaten des Sempronius durch die Stadt, auf dem Weg von Sizilien nach Norden. Viele Römer glauben, dass dieses Heer nur aufzutauchen braucht, und der Krieg ist entschieden.",
+      "see": "A long red column through the streets, people at every window; it goes out by the northern gate",
+      "facts": [
+        "rome-explains-the-first-defeat-away",
+        "sempronius-men-march-forty-days"
+      ]
+    },
+    {
+      "id": "rom-hannibal",
+      "text": "Nach einem Marsch von vierzig Tagen quer durch Italien erreicht dieses Heer den Norden und schlägt an der Trebia sein Lager neben dem von Scipio auf. Hannibal hat jetzt die Heere beider Konsuln gegen sich, und Sempronius bereitet schon die Schlacht vor. Doch auf der flachen Ebene westlich des Flusses ist Hannibal bereits unterwegs. Er sucht das Schlachtfeld aus.",
+      "see": "Two red camps side by side on the hills; across the river a single rider crosses the empty plain and stops",
+      "facts": [
+        "sempronius-men-march-forty-days",
+        "goldsworthy-camp-near-rivergaro",
+        "scipio-moves-to-the-trebia"
+      ]
+    }
+  ]
+}

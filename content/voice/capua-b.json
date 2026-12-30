@@ -1,0 +1,265 @@
+{
+  "script": "capua-b",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats capua-b, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/capua-b/ (outside git).",
+  "beats": [
+    {
+      "id": "auftakt-pfahl",
+      "text": "In der Stadt Cales sitzt ein römischer Feldherr auf seinem Richterstuhl und sieht zu, wie gefangene Senatoren an Pfähle gebunden werden. Da kommt ein Reiter aus Rom, so schnell er kann, und bringt ihm einen Brief und einen Beschluss des Senats.",
+      "spoken": "In der Stadt Cales sitzt ein römischer Feldherr auf seinem Richterstuhl und sieht zu, wie gefangene Senatoren an Pfähle gebunden werden. Da kommt ein Reiter aus Rom, so schnell er kann, und bringt ihm einen Brief und einen Beschluss des Senats.",
+      "seconds": 12.3
+    },
+    {
+      "id": "auftakt-brief",
+      "text": "Ein Murmeln geht durch die Menge, denn alle glauben zu wissen, was darin steht. Rom will über diese Männer selbst entscheiden, und dann dürfen sie heute nicht sterben. Der Feldherr nimmt den Brief entgegen, und auch er rechnet mit genau diesem Inhalt. Dann legt er ihn ungeöffnet in seinen Schoß.",
+      "spoken": "Ein Murmeln geht durch die Menge, denn alle glauben zu wissen, was darin steht. Rom will über diese Männer selbst entscheiden, und dann dürfen sie heute nicht sterben. Der Feldherr nimmt den Brief entgegen, und auch er rechnet mit genau diesem Inhalt. Dann legt er ihn ungeöffnet in seinen Schoß.",
+      "seconds": 14.219
+    },
+    {
+      "id": "titel",
+      "text": "Folge siebzehn: Capuas Strafe.",
+      "spoken": "Folge siebzehn: Capuas Strafe.",
+      "seconds": 1.976
+    },
+    {
+      "id": "stadt-reich",
+      "text": "Die Gefangenen kommen aus Capua. Es ist eine der vornehmsten und reichsten Städte Italiens, und ihr Ackerland gilt als das fruchtbarste von allen. Rom hatte ihr ein Bündnis zu gleichen Bedingungen gegeben, dazu eigene Gesetze und einem großen Teil ihrer Leute sogar das römische Bürgerrecht.",
+      "spoken": "Die Gefangenen kommen aus Capua. Es ist eine der vornehmsten und reichsten Städte Italiens, und ihr Ackerland gilt als das fruchtbarste von allen. Rom hatte ihr ein Bündnis zu gleichen Bedingungen gegeben, dazu eigene Gesetze und einem großen Teil ihrer Leute sogar das römische Bürgerrecht.",
+      "seconds": 14.982
+    },
+    {
+      "id": "stadt-traum",
+      "text": "Trotzdem hat sie nach der Niederlage von Cannae die Seite gewechselt. Vibius Virrius, einer ihrer Gesandten, hat den anderen damals ausgemalt, was dabei zu gewinnen wäre. Wenn Hannibal gesiegt hat und mit seinem Heer nach Afrika zurückkehrt, dann werden die Leute von Capua über Italien herrschen.",
+      "spoken": "Trotzdem hat sie nach der Niederlage von Cannae die Seite gewechselt. Vibius Virrius, einer ihrer Gesandten, hat den anderen damals ausgemalt, was dabei zu gewinnen wäre. Wenn Hannibal gesiegt hat und mit seinem Heer nach Afrika zurückkehrt, dann werden die Leute von Capua über Italien herrschen.",
+      "seconds": 14.57
+    },
+    {
+      "id": "stadt-versprechen",
+      "text": "Hannibal hat das gern bestätigt. Bald, versprach er, werde Capua die Hauptstadt von ganz Italien sein, und auch die Römer würden sich hier ihr Recht holen. Und im Vertrag stand, dass kein karthagischer Feldherr einem Bürger von Capua etwas zu befehlen hat.",
+      "spoken": "Hannibal hat das gern bestätigt. Bald, versprach er, werde Capua die Hauptstadt von ganz Italien sein, und auch die Römer würden sich hier ihr Recht holen. Und im Vertrag stand, dass kein karthagischer Feldherr einem Bürger von Capua etwas zu befehlen hat.",
+      "seconds": 12.778
+    },
+    {
+      "id": "stadt-einsatz",
+      "text": "Im Jahr 211 vor Christus sieht es anders aus. Die Stadt, der Hannibal die Herrschaft über Italien versprochen hat, ist eingeschlossen und hungert. Wenn sie fällt, verliert Hannibal mehr als nur diese eine Stadt.",
+      "spoken": "Im Jahr 211 vor Christus sieht es anders aus. Die Stadt, der Hannibal die Herrschaft über Italien versprochen hat, ist eingeschlossen und hungert. Wenn sie fällt, verliert Hannibal mehr als nur diese eine Stadt.",
+      "seconds": 11.654
+    },
+    {
+      "id": "reiter-staerke",
+      "text": "Dabei hatte Capua eine Zeit lang noch Hoffnung. Auch als die Römer sie schon eingeschlossen hatten, kam die Stadt immer wieder heraus und griff an, und zu Pferd war sie fast jedes Mal überlegen. Nur zu Fuß verlor sie. Für die Römer war das trotzdem ärgerlich, weil sie sich ausgerechnet von einem eingeschlossenen und fast schon besiegten Feind schlagen lassen mussten.",
+      "spoken": "Dabei hatte Capua eine Zeit lang noch Hoffnung. Auch als die Römer sie schon eingeschlossen hatten, kam die Stadt immer wieder heraus und griff an, und zu Pferd war sie fast jedes Mal überlegen. Nur zu Fuß verlor sie. Für die Römer war das trotzdem ärgerlich, weil sie sich ausgerechnet von einem eingeschlossenen und fast schon besiegten Feind schlagen lassen mussten.",
+      "seconds": 17.544
+    },
+    {
+      "id": "reiter-idee",
+      "text": "Da hatte im römischen Lager jemand eine Idee, und wahrscheinlich war es der Zenturio Navius. Aus allen Legionen suchten sie junge, schnelle Männer aus und gaben ihnen kleine Schilde und je sieben Speere. Jeder von ihnen lernte, hinter einem Reiter aufzusitzen und auf ein Zeichen abzuspringen, bis sie es nach täglicher Übung ohne Angst konnten.",
+      "spoken": "Da hatte im römischen Lager jemand eine Idee, und wahrscheinlich war es der Zenturio Navius. Aus allen Legionen suchten sie junge, schnelle Männer aus und gaben ihnen kleine Schilde und je sieben Speere. Jeder von ihnen lernte, hinter einem Reiter aufzusitzen und auf ein Zeichen abzuspringen, bis sie es nach täglicher Übung ohne Angst konnten.",
+      "seconds": 17.759
+    },
+    {
+      "id": "reiter-angriff",
+      "text": "Dann ritten sie auf die Ebene zwischen Lager und Mauer hinaus. Capuas Reiter stellten sich zum Kampf, und als sie nah genug waren, sprang aus der römischen Reiterei plötzlich eine Reihe Fußsoldaten herunter. Speer auf Speer traf Pferde und Männer, und noch größer als der Schaden war der Schreck. Die Römer trieben sie bis an die Tore zurück und waren von da an auch zu Pferd die Stärkeren.",
+      "spoken": "Dann ritten sie auf die Ebene zwischen Lager und Mauer hinaus. Capuas Reiter stellten sich zum Kampf, und als sie nah genug waren, sprang aus der römischen Reiterei plötzlich eine Reihe Fußsoldaten herunter. Speer auf Speer traf Pferde und Männer, und noch größer als der Schaden war der Schreck. Die Römer trieben sie bis an die Tore zurück und waren von da an auch zu Pferd die Stärkeren.",
+      "seconds": 18.615
+    },
+    {
+      "id": "reiter-folge",
+      "text": "Nun konnte der Stadt wohl nur noch Hannibal helfen. Er kam, griff den Ring vergeblich an und marschierte dann sogar vor die Mauern von Rom, aber auch das hat die Belagerer nicht von Capua weggebracht. Danach ist er in den äußersten Süden gezogen.",
+      "spoken": "Nun konnte der Stadt wohl nur noch Hannibal helfen. Er kam, griff den Ring vergeblich an und marschierte dann sogar vor die Mauern von Rom, aber auch das hat die Belagerer nicht von Capua weggebracht. Danach ist er in den äußersten Süden gezogen.",
+      "seconds": 11.553
+    },
+    {
+      "id": "amt-loesius",
+      "text": "Jetzt will von den vornehmen Männern in Capua keiner mehr regieren. So fällt das höchste Amt an Seppius Loesius, einen Mann von geringer Herkunft. Als er ein Kind war, soll ein Seher seiner Mutter gesagt haben, dass ihr Sohn einmal genau dieses Amt bekommen werde. Dann, soll sie geantwortet haben, muss es um Capua schlimm stehen.",
+      "spoken": "Jetzt will von den vornehmen Männern in Capua keiner mehr regieren. So fällt das höchste Amt an Seppius Loesius, einen Mann von geringer Herkunft. Als er ein Kind war, soll ein Seher seiner Mutter gesagt haben, dass ihr Sohn einmal genau dieses Amt bekommen werde. Dann, soll sie geantwortet haben, muss es um Capua schlimm stehen.",
+      "seconds": 16.92
+    },
+    {
+      "id": "amt-gnade",
+      "text": "Die Römer haben jedem Verzeihung versprochen, der bis zu einem festen Tag zu ihnen herüberkommt. Niemand hat es gewagt, weil alle fürchten, dass ihre Schuld dafür zu groß ist.",
+      "spoken": "Die Römer haben jedem Verzeihung versprochen, der bis zu einem festen Tag zu ihnen herüberkommt. Niemand hat es gewagt, weil alle fürchten, dass ihre Schuld dafür zu groß ist.",
+      "seconds": 8.847
+    },
+    {
+      "id": "amt-schuld",
+      "text": "Sie haben Grund dazu. Als die Stadt damals zu Hannibal überging, hat das Volk die Römer ergreifen lassen, die in Capua dienten oder Geschäfte machten, und sie in die Bäder gesperrt. Dort sind sie in der Hitze erstickt.",
+      "spoken": "Sie haben Grund dazu. Als die Stadt damals zu Hannibal überging, hat das Volk die Römer ergreifen lassen, die in Capua dienten oder Geschäfte machten, und sie in die Bäder gesperrt. Dort sind sie in der Hitze erstickt.",
+      "seconds": 10.082
+    },
+    {
+      "id": "brief-plan",
+      "text": "Auch die karthagische Besatzung hat Angst um ihr Leben. Ihre Befehlshaber Bostar und Hanno haben Hannibal deshalb einen zornigen Brief geschrieben. Wo die Legionen stehen, da gehört auch sein Heer hin, und wenn er zurückkommt, sind sie und die Leute von Capua bereit, auszubrechen. Aber der Brief muss erst durch den römischen Ring.",
+      "spoken": "Auch die karthagische Besatzung hat Angst um ihr Leben. Ihre Befehlshaber Bostar und Hanno haben Hannibal deshalb einen zornigen Brief geschrieben. Wo die Legionen stehen, da gehört auch sein Heer hin, und wenn er zurückkommt, sind sie und die Leute von Capua bereit, auszubrechen. Aber der Brief muss erst durch den römischen Ring.",
+      "seconds": 15.72
+    },
+    {
+      "id": "brief-numidier",
+      "text": "Tragen sollen ihn Numidier, die sich als Überläufer ausgeben. Im römischen Lager wird sich niemand über sie wundern, weil in Capua seit so langer Zeit gehungert wird, dass jeder einen guten Grund zum Weglaufen hat. Von dort wollen sie bei der ersten Gelegenheit zu Hannibal.",
+      "spoken": "Tragen sollen ihn Numidier, die sich als Überläufer ausgeben. Im römischen Lager wird sich niemand über sie wundern, weil in Capua seit so langer Zeit gehungert wird, dass jeder einen guten Grund zum Weglaufen hat. Von dort wollen sie bei der ersten Gelegenheit zu Hannibal.",
+      "seconds": 13.179
+    },
+    {
+      "id": "brief-frau",
+      "text": "Dann kommt eine Frau aus Capua ins Lager. Sie hat mit einem dieser Numidier geschlafen, sie kennt den Plan, und sie verrät ihn dem römischen Feldherrn. Der Mann behauptet zuerst, sie gar nicht zu kennen. Als er sieht, dass man die Folter für ihn vorbereitet, gesteht er und gibt den Brief heraus.",
+      "spoken": "Dann kommt eine Frau aus Capua ins Lager. Sie hat mit einem dieser Numidier geschlafen, sie kennt den Plan, und sie verrät ihn dem römischen Feldherrn. Der Mann behauptet zuerst, sie gar nicht zu kennen. Als er sieht, dass man die Folter für ihn vorbereitet, gesteht er und gibt den Brief heraus.",
+      "seconds": 13.971
+    },
+    {
+      "id": "brief-haende",
+      "text": "Er war nicht der Einzige. Im römischen Lager finden sie mehr als siebzig falsche Überläufer. Sie schlagen sie mit Ruten, hacken ihnen die Hände ab und schicken sie zurück nach Capua.",
+      "spoken": "Er war nicht der Einzige. Im römischen Lager finden sie mehr als siebzig falsche Überläufer. Sie schlagen sie mit Ruten, hacken ihnen die Hände ab und schicken sie zurück nach Capua.",
+      "seconds": 8.296
+    },
+    {
+      "id": "rat-volk",
+      "text": "Dieser Anblick bricht der Stadt den Mut. Das Volk läuft vor dem Rathaus zusammen und zwingt Loesius, den Rat einzuberufen. Den mächtigen Männern, die seit Langem nicht mehr zu den Sitzungen kommen, drohen sie, sie mit Gewalt aus ihren Häusern zu holen. Aus Angst kommen sie, und der Rat füllt sich.",
+      "spoken": "Dieser Anblick bricht der Stadt den Mut. Das Volk läuft vor dem Rathaus zusammen und zwingt Loesius, den Rat einzuberufen. Den mächtigen Männern, die seit Langem nicht mehr zu den Sitzungen kommen, drohen sie, sie mit Gewalt aus ihren Häusern zu holen. Aus Angst kommen sie, und der Rat füllt sich.",
+      "seconds": 14.167
+    },
+    {
+      "id": "rat-boten",
+      "text": "Die meisten wollen Gesandte zu den Römern schicken und die Stadt übergeben. Sie hoffen auf Milde, weil Rom besiegten Feinden schon in vielen Kriegen verziehen hat.",
+      "spoken": "Die meisten wollen Gesandte zu den Römern schicken und die Stadt übergeben. Sie hoffen auf Milde, weil Rom besiegten Feinden schon in vielen Kriegen verziehen hat.",
+      "seconds": 8.046
+    },
+    {
+      "id": "rat-virrius",
+      "text": "Virrius glaubt nicht daran. Er ist es, der die Stadt damals zum Abfall überredet hat, und jetzt zählt er auf, was sie seitdem getan hat. Sie hat die Römer in ihrer Mitte qualvoll umgebracht. Sie hat das Lager der Belagerer angegriffen, und zuletzt hat sie Hannibal gegen Rom geschickt.",
+      "spoken": "Virrius glaubt nicht daran. Er ist es, der die Stadt damals zum Abfall überredet hat, und jetzt zählt er auf, was sie seitdem getan hat. Sie hat die Römer in ihrer Mitte qualvoll umgebracht. Sie hat das Lager der Belagerer angegriffen, und zuletzt hat sie Hannibal gegen Rom geschickt.",
+      "seconds": 13.906
+    },
+    {
+      "id": "rat-hass",
+      "text": "Dann spricht er von den Römern. Hannibal hat ihr Lager zum Teil erobert, das Land ihrer Verbündeten verbrannt und vor ihrer eigenen Stadt gestanden, und nichts davon hat sie von Capua weggezogen. Selbst wilde Tiere laufen zurück, wenn jemand an ihre Jungen geht. Die Römer sind geblieben, so sehr wollen sie Capuas Blut.",
+      "spoken": "Dann spricht er von den Römern. Hannibal hat ihr Lager zum Teil erobert, das Land ihrer Verbündeten verbrannt und vor ihrer eigenen Stadt gestanden, und nichts davon hat sie von Capua weggezogen. Selbst wilde Tiere laufen zurück, wenn jemand an ihre Jungen geht. Die Römer sind geblieben, so sehr wollen sie Capuas Blut.",
+      "seconds": 15.656
+    },
+    {
+      "id": "rat-einladung",
+      "text": "Er will nicht im Triumphzug durch Rom geführt und danach an einem Pfahl enthauptet werden. In seinem Haus, sagt er, ist ein Essen vorbereitet, und nach dem Essen wird ein Becher herumgehen. Viele geben ihm recht, aber nur ungefähr siebenundzwanzig Senatoren gehen mit ihm.",
+      "spoken": "Er will nicht im Triumphzug durch Rom geführt und danach an einem Pfahl enthauptet werden. In seinem Haus, sagt er, ist ein Essen vorbereitet, und nach dem Essen wird ein Becher herumgehen. Viele geben ihm recht, aber nur ungefähr siebenundzwanzig Senatoren gehen mit ihm.",
+      "seconds": 13.732
+    },
+    {
+      "id": "rat-becher",
+      "text": "Sie trinken viel Wein, um nicht an das zu denken, was kommt, und dann nehmen sie das Gift. Sie reichen einander die Hand, umarmen sich ein letztes Mal und weinen um sich und um ihre Stadt. Weil sie so viel gegessen und getrunken haben, wirkt das Gift nur langsam, und viele quälen sich noch die ganze Nacht und einen Teil des nächsten Tages. Aber keiner von ihnen lebt noch, als sich die Tore öffnen.",
+      "spoken": "Sie trinken viel Wein, um nicht an das zu denken, was kommt, und dann nehmen sie das Gift. Sie reichen einander die Hand, umarmen sich ein letztes Mal und weinen um sich und um ihre Stadt. Weil sie so viel gegessen und getrunken haben, wirkt das Gift nur langsam, und viele quälen sich noch die ganze Nacht und einen Teil des nächsten Tages. Aber keiner von ihnen lebt noch, als sich die Tore öffnen.",
+      "seconds": 19.907
+    },
+    {
+      "id": "tor-jupiter",
+      "text": "Am Tag nach der Übergabe geht das Jupitertor auf, und eine Legion marschiert ein. Sie sammelt alle Waffen ein, stellt Wachen an jedes Tor, damit niemand entkommt, und nimmt die karthagische Besatzung gefangen. Die Senatoren müssen ins römische Lager gehen und werden dort in Ketten gelegt.",
+      "spoken": "Am Tag nach der Übergabe geht das Jupitertor auf, und eine Legion marschiert ein. Sie sammelt alle Waffen ein, stellt Wachen an jedes Tor, damit niemand entkommt, und nimmt die karthagische Besatzung gefangen. Die Senatoren müssen ins römische Lager gehen und werden dort in Ketten gelegt.",
+      "seconds": 15.909
+    },
+    {
+      "id": "tor-listen",
+      "text": "Man lässt sie angeben, wie viel Gold und Silber sie besitzen. Dreiundfünfzig von ihnen gelten als die Männer, die am meisten zum Abfall von Rom geraten haben, und sie bringt man fort. Fünfundzwanzig kommen nach Cales, achtundzwanzig nach Teanum.",
+      "spoken": "Man lässt sie angeben, wie viel Gold und Silber sie besitzen. Dreiundfünfzig von ihnen gelten als die Männer, die am meisten zum Abfall von Rom geraten haben, und sie bringt man fort. Fünfundzwanzig kommen nach Cales, achtundzwanzig nach Teanum.",
+      "seconds": 12.985
+    },
+    {
+      "id": "streit-appius",
+      "text": "Was mit ihnen geschehen soll, darüber streiten die beiden Feldherren. Appius Claudius ist eher bereit zu verzeihen, und er will die Entscheidung dem Senat in Rom überlassen. Außerdem soll man die Gefangenen erst fragen, ob ihnen etwa römische Verbündete geholfen haben.",
+      "spoken": "Was mit ihnen geschehen soll, darüber streiten die beiden Feldherren. Appius Claudius ist eher bereit zu verzeihen, und er will die Entscheidung dem Senat in Rom überlassen. Außerdem soll man die Gefangenen erst fragen, ob ihnen etwa römische Verbündete geholfen haben.",
+      "seconds": 14.154
+    },
+    {
+      "id": "streit-fulvius",
+      "text": "Gerade das will Quintus Fulvius auf keinen Fall. Diese Männer haben keine Skrupel, meint er, und wegen ihrer Aussagen würden sich Roms treue Verbündete von zweifelhaften Vorwürfen bedroht fühlen. Eine solche Untersuchung, sagt er, werde er verhindern. Als sie auseinandergehen, glaubt Appius trotzdem, dass sein Kollege auf Post aus Rom warten wird.",
+      "spoken": "Gerade das will Quintus Fulvius auf keinen Fall. Diese Männer haben keine Skrupel, meint er, und wegen ihrer Aussagen würden sich Roms treue Verbündete von zweifelhaften Vorwürfen bedroht fühlen. Eine solche Untersuchung, sagt er, werde er verhindern. Als sie auseinandergehen, glaubt Appius trotzdem, dass sein Kollege auf Post aus Rom warten wird.",
+      "seconds": 18.704
+    },
+    {
+      "id": "streit-nacht",
+      "text": "Fulvius wartet nicht, denn genau dieser Brief könnte ihn aufhalten. Seine Offiziere sollen zweitausend ausgesuchte Reiter bereitmachen, und noch in der Nacht reitet er mit ihnen los.",
+      "spoken": "Fulvius wartet nicht, denn genau dieser Brief könnte ihn aufhalten. Seine Offiziere sollen zweitausend ausgesuchte Reiter bereitmachen, und noch in der Nacht reitet er mit ihnen los.",
+      "seconds": 9.947
+    },
+    {
+      "id": "teanum-morgen",
+      "text": "Im ersten Licht zieht er in Teanum ein und reitet geradewegs auf den Marktplatz. Er lässt die Gefangenen aus Capua vorführen. Alle werden mit Ruten geschlagen und mit dem Beil hingerichtet. Danach jagt er weiter nach Cales, wo die übrigen fünfundzwanzig sind.",
+      "spoken": "Im ersten Licht zieht er in Teanum ein und reitet geradewegs auf den Marktplatz. Er lässt die Gefangenen aus Capua vorführen. Alle werden mit Ruten geschlagen und mit dem Beil hingerichtet. Danach jagt er weiter nach Cales, wo die übrigen fünfundzwanzig sind.",
+      "seconds": 13.895
+    },
+    {
+      "id": "cales-brief",
+      "text": "Dort werden sie schon an die Pfähle gebunden, als der Reiter aus Rom kommt. Fulvius nimmt den Brief, legt ihn ungeöffnet in seinen Schoß und befiehlt, das Urteil zu vollstrecken. Erst als alle tot sind, lässt er ihn vorlesen. Nun ist es zu spät, um noch etwas zu verhindern, und genau deshalb hatte er es so eilig.",
+      "spoken": "Dort werden sie schon an die Pfähle gebunden, als der Reiter aus Rom kommt. Fulvius nimmt den Brief, legt ihn ungeöffnet in seinen Schoß und befiehlt, das Urteil zu vollstrecken. Erst als alle tot sind, lässt er ihn vorlesen. Nun ist es zu spät, um noch etwas zu verhindern, und genau deshalb hatte er es so eilig.",
+      "seconds": 15.893
+    },
+    {
+      "id": "cales-andere",
+      "text": "Manche erzählen es anders. Danach hat er den Beschluss doch vorher gelesen, und darin stand, er solle die Sache dem Senat überlassen, wenn er es für richtig halte. Fulvius hat das so verstanden, dass er selbst entscheiden darf.",
+      "spoken": "Manche erzählen es anders. Danach hat er den Beschluss doch vorher gelesen, und darin stand, er solle die Sache dem Senat überlassen, wenn er es für richtig halte. Fulvius hat das so verstanden, dass er selbst entscheiden darf.",
+      "seconds": 10.041
+    },
+    {
+      "id": "cales-taurea",
+      "text": "Als er schon aufstehen will, drängt sich ein Mann durch die Menge und ruft seinen Namen. Es ist Vibellius Taurea aus Capua. Fulvius solle auch ihn töten lassen, verlangt er, dann könne er sich rühmen, einen tapfereren Mann umgebracht zu haben, als er selbst einer ist. Fulvius erklärt ihn für verwirrt. Außerdem verbiete es ihm jetzt der Beschluss des Senats.",
+      "spoken": "Als er schon aufstehen will, drängt sich ein Mann durch die Menge und ruft seinen Namen. Es ist Vibellius Taurea aus Capua. Fulvius solle auch ihn töten lassen, verlangt er, dann könne er sich rühmen, einen tapfereren Mann umgebracht zu haben, als er selbst einer ist. Fulvius erklärt ihn für verwirrt. Außerdem verbiete es ihm jetzt der Beschluss des Senats.",
+      "seconds": 17.032
+    },
+    {
+      "id": "cales-schwert",
+      "text": "Da sagt Taurea, dass er seine Frau und seine Kinder mit eigener Hand getötet hat, damit ihnen nichts Schlimmeres geschieht. Er zieht ein Schwert unter seinem Gewand hervor und stößt es sich in die Brust. So steht es in der einen Erzählung. In einer anderen ist er nie freiwillig gekommen, sondern stand mit den anderen am Pfahl.",
+      "spoken": "Da sagt Taurea, dass er seine Frau und seine Kinder mit eigener Hand getötet hat, damit ihnen nichts Schlimmeres geschieht. Er zieht ein Schwert unter seinem Gewand hervor und stößt es sich in die Brust. So steht es in der einen Erzählung. In einer anderen ist er nie freiwillig gekommen, sondern stand mit den anderen am Pfahl.",
+      "seconds": 14.758
+    },
+    {
+      "id": "urteil-abreissen",
+      "text": "Übrig bleibt die Frage, was aus der Stadt werden soll. Einige wollen sie zerstören, weil sie mächtig ist, nah bei Rom liegt und dessen Feind war. Doch am Ende entscheidet der Nutzen. Das beste Ackerland Italiens braucht Menschen, die es bestellen, und diese Menschen müssen irgendwo wohnen.",
+      "spoken": "Übrig bleibt die Frage, was aus der Stadt werden soll. Einige wollen sie zerstören, weil sie mächtig ist, nah bei Rom liegt und dessen Feind war. Doch am Ende entscheidet der Nutzen. Das beste Ackerland Italiens braucht Menschen, die es bestellen, und diese Menschen müssen irgendwo wohnen.",
+      "seconds": 14.504
+    },
+    {
+      "id": "urteil-huelle",
+      "text": "Also bleiben die Häuser stehen, und nur die Stadt wird abgeschafft. Capua soll keinen Rat mehr haben, keine Volksversammlung und keine Beamten, damit sich die Menschen dort nie wieder zu etwas verabreden können. Das ganze Land und alle öffentlichen Gebäude gehören jetzt dem römischen Volk. Recht spricht ein Mann, den Rom jedes Jahr schickt.",
+      "spoken": "Also bleiben die Häuser stehen, und nur die Stadt wird abgeschafft. Capua soll keinen Rat mehr haben, keine Volksversammlung und keine Beamten, damit sich die Menschen dort nie wieder zu etwas verabreden können. Das ganze Land und alle öffentlichen Gebäude gehören jetzt dem römischen Volk. Recht spricht ein Mann, den Rom jedes Jahr schickt.",
+      "seconds": 16.864
+    },
+    {
+      "id": "urteil-menschen",
+      "text": "Ungefähr siebzig führende Männer aus Capua und seinen Nachbarstädten sind tot, ungefähr dreihundert Adlige sitzen im Gefängnis, und von den übrigen Bürgern werden viele verkauft. Auch von denen, die frei bleiben, dürfen viele nicht bleiben, wo sie sind. Wer während der Belagerung in der Stadt war, muss fort und jenseits des Tibers leben.",
+      "spoken": "Ungefähr siebzig führende Männer aus Capua und seinen Nachbarstädten sind tot, ungefähr dreihundert Adlige sitzen im Gefängnis, und von den übrigen Bürgern werden viele verkauft. Auch von denen, die frei bleiben, dürfen viele nicht bleiben, wo sie sind. Wer während der Belagerung in der Stadt war, muss fort und jenseits des Tibers leben.",
+      "seconds": 17.372
+    },
+    {
+      "id": "urteil-frauen",
+      "text": "Als man fragt, wer in ganz Capua zu Rom gehalten hat, findet man zwei Frauen. Vestia Oppia hat jeden Tag für den Sieg der Römer geopfert. Und Pacula Cluvia, die früher ihren Körper verkauft hatte, hat den Gefangenen heimlich zu essen gegeben. Beide bekommen ihren Besitz und ihre Freiheit zurück.",
+      "spoken": "Als man fragt, wer in ganz Capua zu Rom gehalten hat, findet man zwei Frauen. Vestia Oppia hat jeden Tag für den Sieg der Römer geopfert. Und Pacula Cluvia, die früher ihren Körper verkauft hatte, hat den Gefangenen heimlich zu essen gegeben. Beide bekommen ihren Besitz und ihre Freiheit zurück.",
+      "seconds": 15.608
+    },
+    {
+      "id": "folge-hannibal",
+      "text": "Hannibal bedrückt vor allem, was der Fall von Capua in Italien auslöst. Rom hat Capua hartnäckiger belagert, als er es verteidigt hat, und viele Völker Italiens wenden sich deshalb von ihm ab. Er kann nicht in jede Stadt eine Besatzung legen, ohne sein Heer in lauter kleine Teile zu zerreißen. Zieht er die Männer aber ab, dann schwankt die Treue seiner Verbündeten zwischen Hoffnung und Furcht.",
+      "spoken": "Hannibal bedrückt vor allem, was der Fall von Capua in Italien auslöst. Rom hat Capua hartnäckiger belagert, als er es verteidigt hat, und viele Völker Italiens wenden sich deshalb von ihm ab. Er kann nicht in jede Stadt eine Besatzung legen, ohne sein Heer in lauter kleine Teile zu zerreißen. Zieht er die Männer aber ab, dann schwankt die Treue seiner Verbündeten zwischen Hoffnung und Furcht.",
+      "seconds": 19.305
+    },
+    {
+      "id": "folge-raub",
+      "text": "Also plündert er, was er nicht halten kann, damit es wenigstens den Römern nichts mehr nützt. Das kostet ihn die Zuneigung derer, denen er es antut, und dazu die von anderen, denen er damit ein Beispiel gibt.",
+      "spoken": "Also plündert er, was er nicht halten kann, damit es wenigstens den Römern nichts mehr nützt. Das kostet ihn die Zuneigung derer, denen er es antut, und dazu die von anderen, denen er damit ein Beispiel gibt.",
+      "seconds": 10.173
+    },
+    {
+      "id": "folge-spanien",
+      "text": "In Rom können sie sich nun um das kümmern, was ihnen genauso wichtig ist wie Italien. In Spanien sind innerhalb von dreißig Tagen zwei Feldherren gefallen, die Brüder Publius und Gnaeus Scipio. Das Volk soll einen Nachfolger wählen, und man wartet darauf, dass sich Bewerber melden.",
+      "spoken": "In Rom können sie sich nun um das kümmern, was ihnen genauso wichtig ist wie Italien. In Spanien sind innerhalb von dreißig Tagen zwei Feldherren gefallen, die Brüder Publius und Gnaeus Scipio. Das Volk soll einen Nachfolger wählen, und man wartet darauf, dass sich Bewerber melden.",
+      "seconds": 15.725
+    },
+    {
+      "id": "folge-niemand",
+      "text": "Es meldet sich keiner. Am Tag der Wahl steht die Menge auf dem Marsfeld und schaut die berühmtesten Männer der Stadt an, und die schauen einander an. So schlecht steht es also um Rom, murmeln die Leute, dass niemand mehr den Mut hat, nach Spanien zu gehen.",
+      "spoken": "Es meldet sich keiner. Am Tag der Wahl steht die Menge auf dem Marsfeld und schaut die berühmtesten Männer der Stadt an, und die schauen einander an. So schlecht steht es also um Rom, murmeln die Leute, dass niemand mehr den Mut hat, nach Spanien zu gehen.",
+      "seconds": 12.242
+    }
+  ]
+}

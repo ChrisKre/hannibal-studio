@@ -80,7 +80,9 @@ export function cleanPage(raw: string, printed: number, heads: Set<string>): str
   const out: string[] = [];
   for (const line of lines) {
     // A note number: one to three digits after the end of a sentence, at the end of a line or before the next sentence.
-    const marked = line.replace(/([.,;:!?'"’”)])\s?(\d{1,3})(?=\s+\p{Lu}|\s*$)/gu, "$1[^$2]");
+    // Not a year or a day: "the first campaigns, 58 BC", "Cicero, 15 March 60 BC". Nor the end of "32,000".
+    // A line that is only a section number ("1.25", in the margin of an edition) holds none either.
+    const marked = /^\s*\d{1,2}\.\d{1,3}$/.test(line) ? line : line.replace(/([.,;:!?'"’”)])(?!(?<=\d,)\d{3})\s?(\d{1,3})(?!\s+(?:BCE?|AD|CE|B\.\s?C\.(?:\s?E\.?)?|A\.\s?D\.|January|February|March|April|May|June|July|August|September|October|November|December)(?!\p{L}))(?=\s+\p{Lu}|\s*$)/gu, "$1[^$2]");
     const prev = out.at(-1);
     if (prev !== undefined && /\p{Ll}-$/u.test(prev) && /^\p{Ll}/u.test(marked.trim())) {
       // "thir-" + "ties" is one word split by the printer.

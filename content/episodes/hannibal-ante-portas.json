@@ -2,6 +2,7 @@
   "number": 16,
   "title": "Hannibal vor den Toren",
   "status": "draft",
+  "script": "hannibal-ante-portas-b",
   "span": {
     "from": "211",
     "to": "211"
@@ -85,6 +86,5 @@
       "polybius-why-hannibal-left-rome",
       "rome-hail-and-the-sold-field"
     ]
-  },
-  "script": "hannibal-ante-portas-a"
+  }
 }

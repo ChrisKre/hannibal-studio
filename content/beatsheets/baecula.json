@@ -1,0 +1,314 @@
+{
+  "episode": "baecula",
+  "version": 2,
+  "date": "2026-12-30",
+  "language": "de",
+  "covers": "Die ganze Folge 21 in sieben Szenen. Entstanden zusammen mit dem Skript baecula-b, gebaut nach den zehn Regeln des Erzählers.",
+  "archetype": "aftermath",
+  "why": "Der Sieg wird schon in der ersten Minute gezeigt. Gefragt wird, was er wert ist: Scipio wird gefeiert, und der geschlagene Feldherr ist mit Geld und Elefanten entkommen.",
+  "stakes": "Wem Spaniens Völker folgen, und ob ein zweites Heer nach Italien kommt.",
+  "viewer_knows": [
+    {
+      "what": "Hasdrubal entkommt mit seinem Geld und seinen Elefanten",
+      "facts": [
+        "livy-king-is-unbearable-in-rome",
+        "baecula-hasdrubal-escapes"
+      ]
+    },
+    {
+      "what": "NICHT sagen: ob Hasdrubal seinen Bruder erreicht",
+      "facts": [
+        "hoyos-three-armies-could-have-stopped-scipio",
+        "goldsworthy-baecula-perhaps-exaggerated",
+        "polybius-scipio-lets-hasdrubal-go"
+      ]
+    }
+  ],
+  "arcs": [
+    "scipio-waechst",
+    "hannibals-brueder",
+    "zwei-koenige-in-numidien"
+  ],
+  "blocks": [
+    {
+      "id": "der-ruf",
+      "place": "In einem eroberten Lager",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Spanier rufen einen Römer zum König aus",
+          "facts": [
+            "livy-king-is-unbearable-in-rome",
+            "scipio-called-king"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "In Rom ist dieses Wort unerträglich",
+          "facts": [
+            "livy-king-is-unbearable-in-rome",
+            "baecula-hasdrubal-escapes"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Und der geschlagene Feldherr ist entkommen",
+        "facts": [
+          "livy-king-is-unbearable-in-rome",
+          "baecula-hasdrubal-escapes"
+        ]
+      }
+    },
+    {
+      "id": "die-tyrannen",
+      "place": "Spanien",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Karthago behandelt seine Verbündeten wie Untertanen",
+          "facts": [
+            "polybius-power-lost-by-tyranny",
+            "hasdrubal-21-elephants",
+            "goldsworthy-baecula-near-bailen"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Scipio gibt die Geiseln zurück",
+          "facts": [
+            "polybius-edeco-comes-to-scipio",
+            "livy-spanish-leaders-leave-hasdrubal"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Indibilis und Mandonius gehen in der Nacht",
+          "facts": [
+            "polybius-edeco-comes-to-scipio",
+            "livy-spanish-leaders-leave-hasdrubal",
+            "polybius-wife-of-mandonius"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "hasdrubal-21-elephants",
+          "polybius-hasdrubal-plans-for-defeat"
+        ],
+        "how": "Der Satz sagt, wessen Fassung er erzählt, oder steht mit \"wohl\" oder \"vielleicht\" da."
+      },
+      "hook": {
+        "what": "Hasdrubal wird mit jedem Tag schwächer",
+        "facts": [
+          "livy-spanish-leaders-leave-hasdrubal",
+          "polybius-hasdrubal-plans-for-defeat"
+        ]
+      }
+    },
+    {
+      "id": "zwei-die-kaempfen-wollen",
+      "place": "In beiden Lagern",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hasdrubal will kämpfen oder zu seinem Bruder",
+          "facts": [
+            "livy-spanish-leaders-leave-hasdrubal",
+            "polybius-hasdrubal-plans-for-defeat",
+            "hasdrubal-21-elephants"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Scipio will ihn allein treffen, bevor drei Heere kommen",
+          "facts": [
+            "livy-spanish-leaders-leave-hasdrubal",
+            "goldsworthy-baecula-near-bailen"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die beiden Fürsten schließen sich ihm an",
+          "facts": [
+            "livy-spanish-leaders-leave-hasdrubal",
+            "baecula-hasdrubal-escapes",
+            "scipio-called-king"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "hasdrubal-21-elephants",
+          "polybius-hasdrubal-plans-for-defeat"
+        ],
+        "how": "Beide Deutungen stehen nacheinander da."
+      },
+      "hook": {
+        "what": "Hasdrubal wartet auf einem Hügel",
+        "facts": [
+          "baecula-hasdrubal-escapes",
+          "livy-stones-on-the-slope-of-baecula"
+        ]
+      }
+    },
+    {
+      "id": "der-huegel",
+      "place": "Baecula",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Den Hügel greift man nicht gern an",
+          "facts": [
+            "baecula-hasdrubal-escapes",
+            "livy-stones-on-the-slope-of-baecula",
+            "goldsworthy-baecula-near-bailen"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Jeder Tag bringt die anderen Heere näher",
+          "facts": [
+            "baecula-hasdrubal-escapes",
+            "goldsworthy-did-hasdrubal-want-this-battle"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Leichten klettern vorne hinauf",
+          "facts": [
+            "livy-stones-on-the-slope-of-baecula",
+            "polybius-baecula-from-both-sides"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Scipio und Laelius kommen von beiden Seiten",
+          "facts": [
+            "polybius-baecula-from-both-sides",
+            "livy-stones-on-the-slope-of-baecula"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hasdrubal ist mit Geld und Elefanten fort",
+          "facts": [
+            "baecula-hasdrubal-escapes",
+            "livy-king-is-unbearable-in-rome",
+            "goldsworthy-did-hasdrubal-want-this-battle"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "War es überhaupt ein großer Sieg?",
+        "facts": [
+          "baecula-hasdrubal-escapes",
+          "livy-king-is-unbearable-in-rome"
+        ]
+      }
+    },
+    {
+      "id": "kein-koenig",
+      "place": "Am Morgen danach",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Alle rufen das Wort",
+          "facts": [
+            "livy-king-is-unbearable-in-rome",
+            "scipio-called-king"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Scipio will nur Feldherr heißen",
+          "facts": [
+            "livy-king-is-unbearable-in-rome",
+            "scipio-called-king"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Sie folgen ihm trotzdem",
+          "facts": [
+            "goldsworthy-did-hasdrubal-want-this-battle",
+            "scipio-called-king",
+            "baecula-hasdrubal-escapes"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Unter den Gefangenen steht ein Junge",
+        "facts": [
+          "livy-massiva-sent-home"
+        ]
+      }
+    },
+    {
+      "id": "der-neffe",
+      "place": "Vor Scipios Zelt",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ein Junge aus königlicher Familie soll verkauft werden",
+          "facts": [
+            "livy-massiva-sent-home"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Scipio schickt ihn mit Geschenken zu Masinissa",
+          "facts": [
+            "livy-massiva-sent-home",
+            "livy-masinissa-meets-scipio"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Dafür wird Masinissa ihm eines Tages danken",
+        "facts": [
+          "livy-massiva-sent-home",
+          "livy-masinissa-meets-scipio"
+        ]
+      }
+    },
+    {
+      "id": "drei-feldherren",
+      "place": "Im Lager der Karthager",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Scipio verfolgt Hasdrubal nicht",
+          "facts": [
+            "livy-massiva-sent-home",
+            "polybius-scipio-lets-hasdrubal-go",
+            "hoyos-three-armies-could-have-stopped-scipio"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Die anderen beiden kommen zu spät",
+          "facts": [
+            "livy-three-generals-confer",
+            "hoyos-three-armies-could-have-stopped-scipio",
+            "livy-massiva-sent-home"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hasdrubal soll nach Italien",
+          "facts": [
+            "livy-three-generals-confer",
+            "livy-massiva-sent-home"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Bald stehen dort vielleicht zwei Brüder",
+        "facts": [
+          "hoyos-three-armies-could-have-stopped-scipio",
+          "goldsworthy-baecula-perhaps-exaggerated"
+        ]
+      }
+    }
+  ]
+}

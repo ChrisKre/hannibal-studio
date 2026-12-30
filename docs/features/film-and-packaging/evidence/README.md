@@ -49,7 +49,7 @@ The pixel that is left lies on bare ground; probably the ground's own drawing, n
 ```
 node --test tests/film.test.ts tests/packaging.test.ts                   # 1 minute, 14 tests
 HANNIBAL_LIBRARY=… npm run package -- ueber-die-alpen OUT --no-thumbnails   # seconds
-npm run film -- rhone-uebergang-c --from 118 --to 120 --size 1920x1080        # 2 minutes, needs the built stages
+npm run film -- rhone-uebergang-d --from 118 --to 120 --size 1920x1080        # 2 minutes, needs the built stages
 node scratch/card-probe/probe.ts --frames 60 --runs 21 --passes 1           # 10 minutes with a graphics card
 ```
 

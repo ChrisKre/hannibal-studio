@@ -1,0 +1,1107 @@
+{
+  "script": "hasdrubal-b",
+  "hash": "fb46ee9c20ccf16d77c035dd8ae2b1394709fcae78f88ee95c94b5b0ea77169d",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "auftakt-signal",
+      "n": 1,
+      "text": "Bei der Stadt Sena lässt Hasdrubal, der Bruder Hannibals, zwei römische Lager beobachten.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "auftakt-signal",
+      "n": 2,
+      "text": "Seine Späher sollen nachsehen, ob ein Wall größer geworden ist, und zählen, wie oft die Trompete ihr Signal gibt.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "auftakt-signal",
+      "n": 3,
+      "text": "Kein Lager ist gewachsen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "auftakt-signal",
+      "n": 4,
+      "text": "Aber in dem des Prätors erklingt das Signal einmal und in dem des Konsuls zweimal.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "auftakt-konsul",
+      "n": 1,
+      "text": "Hasdrubal kennt die Römer lange genug, um zu wissen, was das heißt.",
+      "verdict": "supported",
+      "reason": "Livy 27.47 [5]"
+    },
+    {
+      "beat": "auftakt-konsul",
+      "n": 2,
+      "text": "Dort sind jetzt zwei Konsuln.",
+      "verdict": "supported",
+      "reason": "Livy 27.47 [5]"
+    },
+    {
+      "beat": "auftakt-konsul",
+      "n": 3,
+      "text": "Der zweite müsste am anderen Ende Italiens stehen und Hannibal bewachen, und wenn er stattdessen hier ist, dann muss seinem Bruder etwas Schlimmes zugestoßen sein.",
+      "verdict": "supported",
+      "reason": "Livy 27.35 [10], 27.47 [5]-[7]"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge zweiundzwanzig: Der zweite Bruder.",
+      "verdict": "supported",
+      "reason": "Livy 27.47 [1] (title only, no claim to test)"
+    },
+    {
+      "beat": "lage-warnung",
+      "n": 1,
+      "text": "Begonnen hat es einige Monate früher, mit einer Warnung aus Massilia.",
+      "verdict": "supported",
+      "reason": "Livy 27.36 [1], [4]"
+    },
+    {
+      "beat": "lage-warnung",
+      "n": 2,
+      "text": "Hasdrubal ist in Gallien, melden die Gesandten, und weil er viel Gold für Söldner mitbringt, geraten die Gallier in Aufregung.",
+      "verdict": "supported",
+      "reason": "Livy 27.36 [1]-[2]"
+    },
+    {
+      "beat": "lage-warnung",
+      "n": 3,
+      "text": "Nur der Winter hält ihn noch auf.",
+      "verdict": "supported",
+      "reason": "Livy 27.36 [4]"
+    },
+    {
+      "beat": "lage-warnung",
+      "n": 4,
+      "text": "Im Frühjahr 207 vor Christus will er über die Alpen nach Italien.",
+      "verdict": "supported",
+      "reason": "Livy 27.36 [4], Goldsworthy p239"
+    },
+    {
+      "beat": "lage-hasdrubal",
+      "n": 1,
+      "text": "Es ist der Mann, der Scipio bei Baecula entkommen ist.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "lage-hasdrubal",
+      "n": 2,
+      "text": "Hannibal hatte seinen Bruder einst in Spanien zurückgelassen, und dort war er noch, als bei Cannae ein anderer Mann namens Hasdrubal die Reiter geführt hat.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "lage-hasdrubal",
+      "n": 3,
+      "text": "Jetzt kommt der Bruder selbst.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "lage-angst",
+      "n": 1,
+      "text": "In Rom bricht Panik aus.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "lage-angst",
+      "n": 2,
+      "text": "Seit zehn Jahren steht Hannibal unbesiegt im Land, zwölf Kolonien haben ihre Hilfe verweigert, und erst im Vorjahr hat man zwei Konsuln begraben.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "lage-angst",
+      "n": 3,
+      "text": "Wenn sich nun die beiden Brüder vereinigen, droht ein neues Cannae, und niemand weiß, ob die Stadt das noch einmal übersteht.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "lage-plan",
+      "n": 1,
+      "text": "Deshalb schickt der Senat die beiden neuen Konsuln an die beiden Enden Italiens.",
+      "verdict": "supported",
+      "reason": "Livy 27.35 [10]"
+    },
+    {
+      "beat": "lage-plan",
+      "n": 2,
+      "text": "Der eine soll im Süden Hannibal festhalten, damit er seinem Bruder nicht entgegenziehen kann, der andere soll Hasdrubal abfangen, sobald er von den Alpen herunterkommt.",
+      "verdict": "supported",
+      "reason": "Livy 27.38 [6]-[7]"
+    },
+    {
+      "beat": "konsuln-livius",
+      "n": 1,
+      "text": "Einer von ihnen ist Gaius Claudius Nero, ein tüchtiger Mann, nur vielen zu hitzig.",
+      "verdict": "supported",
+      "reason": "Livy 27.34 [1]-[2]"
+    },
+    {
+      "beat": "konsuln-livius",
+      "n": 2,
+      "text": "Darum sucht der Senat ihm einen besonnenen Kollegen und kommt auf Marcus Livius.",
+      "verdict": "supported",
+      "reason": "Livy 27.34 [3]"
+    },
+    {
+      "beat": "konsuln-livius",
+      "n": 3,
+      "text": "Den hatte das Volk nach seinem ersten Konsulat verurteilt, und er war darüber so verbittert, dass er jahrelang auf dem Land blieb.",
+      "verdict": "supported",
+      "reason": "Livy 27.34 [3]-[4]"
+    },
+    {
+      "beat": "konsuln-livius",
+      "n": 4,
+      "text": "Als man ihn in die Stadt zurückholte, trug er alte Kleider, langes Haar und einen langen Bart.",
+      "verdict": "supported",
+      "reason": "Livy 27.34 [5]"
+    },
+    {
+      "beat": "konsuln-weigerung",
+      "n": 1,
+      "text": "Livius will nicht.",
+      "verdict": "supported",
+      "reason": "Livy 27.34 [12]"
+    },
+    {
+      "beat": "konsuln-weigerung",
+      "n": 2,
+      "text": "Wenn sie ihn für einen guten Mann halten, sagt er, dann hätten sie ihn nicht verurteilen dürfen, und wenn er schuldig war, dann dürften sie ihm kein zweites Konsulat anvertrauen.",
+      "verdict": "supported",
+      "reason": "Livy 27.34 [13]"
+    },
+    {
+      "beat": "konsuln-weigerung",
+      "n": 3,
+      "text": "Sie wählen ihn trotzdem.",
+      "verdict": "supported",
+      "reason": "Livy 27.34 [15]"
+    },
+    {
+      "beat": "konsuln-feinde",
+      "n": 1,
+      "text": "Dazu kommt, dass er und Nero verfeindet sind.",
+      "verdict": "supported",
+      "reason": "Livy 27.35 [7]"
+    },
+    {
+      "beat": "konsuln-feinde",
+      "n": 2,
+      "text": "Livius findet, sie bräuchten sich nicht zu versöhnen, weil jeder sich mehr anstrengt, wenn er fürchten muss, dass der andere auf seine Kosten groß wird.",
+      "verdict": "supported",
+      "reason": "Livy 27.35 [8]"
+    },
+    {
+      "beat": "konsuln-feinde",
+      "n": 3,
+      "text": "Erst der alte Fabius und der Senat bringen sie dazu, ihren Streit zu begraben.",
+      "verdict": "supported",
+      "reason": "Livy 27.35 [6], [9]"
+    },
+    {
+      "beat": "konsuln-feinde",
+      "n": 4,
+      "text": "Als Fabius ihn dann mahnt, nicht zu kämpfen, bevor er den Feind kennt, soll Livius geantwortet haben, er greife an, sobald er ihn sieht.",
+      "verdict": "supported",
+      "reason": "Livy 27.40 [8]"
+    },
+    {
+      "beat": "konsuln-feinde",
+      "n": 5,
+      "text": "Entweder gewinne er Ruhm oder die Freude, dass seine Mitbürger besiegt werden.",
+      "verdict": "supported",
+      "reason": "Livy 27.40 [9]"
+    },
+    {
+      "beat": "alpen-hasdrubal",
+      "n": 1,
+      "text": "Hasdrubal kommt schneller über die Alpen, als irgendjemand erwartet hat.",
+      "verdict": "supported",
+      "reason": "Livy 27.39 [6]"
+    },
+    {
+      "beat": "alpen-hasdrubal",
+      "n": 2,
+      "text": "Als Hannibal hier durchzog, fürchteten die Bergvölker noch um ihre Festungen und ihr Vieh.",
+      "verdict": "supported",
+      "reason": "Livy 27.39 [8]"
+    },
+    {
+      "beat": "alpen-hasdrubal",
+      "n": 3,
+      "text": "Inzwischen haben sie begriffen, dass dieser Krieg zwei fernen Mächten gehört und ihre Täler nur der Weg dorthin sind.",
+      "verdict": "supported",
+      "reason": "Livy 27.39 [9]"
+    },
+    {
+      "beat": "alpen-hasdrubal",
+      "n": 4,
+      "text": "Sie nehmen Hasdrubal freundlich auf, und manche ziehen sogar mit ihm.",
+      "verdict": "supported",
+      "reason": "Livy 27.39 [6]"
+    },
+    {
+      "beat": "alpen-hasdrubal",
+      "n": 5,
+      "text": "Vielleicht hilft auch sein Gold.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p239 (marked as a guess in both)"
+    },
+    {
+      "beat": "alpen-hannibal",
+      "n": 1,
+      "text": "Hannibal ahnt davon nichts.",
+      "verdict": "supported",
+      "reason": "Livy 27.39 [4]"
+    },
+    {
+      "beat": "alpen-hannibal",
+      "n": 2,
+      "text": "Er weiß zwar, dass sein Bruder in diesem Sommer kommt, aber er selbst hat für den Weg über Rhône und Alpen fünf Monate gebraucht, und deshalb bricht er langsamer aus seinem Winterlager auf.",
+      "verdict": "supported",
+      "reason": "Livy 27.39 [4]-[5]"
+    },
+    {
+      "beat": "alpen-placentia",
+      "n": 1,
+      "text": "Dann verliert Hasdrubal die Zeit wieder, die er gewonnen hat.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "alpen-placentia",
+      "n": 2,
+      "text": "In der Ebene liegt Placentia, eine berühmte Kolonie der Römer, und er glaubt, dass ihr Fall alle anderen in Schrecken versetzen würde.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "alpen-placentia",
+      "n": 3,
+      "text": "Er belagert sie vergeblich.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "alpen-placentia",
+      "n": 4,
+      "text": "Auch Hannibal hat es jetzt nicht mehr eilig.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "alpen-placentia",
+      "n": 5,
+      "text": "Er weiß, wie lange eine Belagerung dauert, und an genau dieser Stadt ist er einst selbst gescheitert.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "sued-grumentum",
+      "n": 1,
+      "text": "Als Hannibal schließlich nach Lukanien zieht, stellt Nero sich ihm bei Grumentum in den Weg.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "sued-grumentum",
+      "n": 2,
+      "text": "Er benutzt eine List, die auch von Hannibal sein könnte.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "sued-grumentum",
+      "n": 3,
+      "text": "In der Nacht schickt er einige Kohorten hinter die kahlen Hügel, wo niemand einen Hinterhalt vermutet, und mitten in der Schlacht fallen sie Hannibals Männern in die Flanke.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "sued-grumentum",
+      "n": 4,
+      "text": "Mehr als achttausend von ihnen sollen gefallen sein.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "sued-kreise",
+      "n": 1,
+      "text": "Hannibal schleicht sich davon, während in seinem Lager die Feuer brennen und ein paar Numidier sich auf dem Wall zeigen, als wäre es noch voll.",
+      "verdict": "supported",
+      "reason": "Livy 27.42 [10]"
+    },
+    {
+      "beat": "sued-kreise",
+      "n": 2,
+      "text": "Doch Nero bleibt ihm auf der Spur.",
+      "verdict": "supported",
+      "reason": "Livy 27.42 [14], [17]"
+    },
+    {
+      "beat": "sued-kreise",
+      "n": 3,
+      "text": "Hannibal zieht durch den Süden Italiens hin und her, ohne sich von ihm lösen zu können, und bei Canusium macht er halt.",
+      "verdict": "supported",
+      "reason": "Hoyos c12.4, Livy 27.42 [14]-[17]"
+    },
+    {
+      "beat": "sued-kreise",
+      "n": 4,
+      "text": "Eine Nachricht von seinem Bruder hat ihn nicht erreicht.",
+      "verdict": "supported",
+      "reason": "Hoyos c12.4"
+    },
+    {
+      "beat": "brief-reiter",
+      "n": 1,
+      "text": "Dabei ist eine unterwegs.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "brief-reiter",
+      "n": 2,
+      "text": "Hasdrubal hat die Belagerung aufgegeben und sechs Reiter mit einem Brief losgeschickt, vier Gallier und zwei Numidier.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "brief-reiter",
+      "n": 3,
+      "text": "Mitten durch die Feinde reiten sie fast durch ganz Italien.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "brief-reiter",
+      "n": 4,
+      "text": "Doch Hannibal bleibt nicht an einem Ort.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "brief-reiter",
+      "n": 5,
+      "text": "Auf der Suche nach ihm verirren sie sich, und bei Tarent laufen sie Römern in die Arme, die auf den Feldern Futter holen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "brief-nero",
+      "n": 1,
+      "text": "Unter Androhung der Folter geben sie zu, dass sie einen Brief für Hannibal haben.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "brief-nero",
+      "n": 2,
+      "text": "Mit unversehrtem Siegel wird er zu Nero gebracht.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "brief-nero",
+      "n": 3,
+      "text": "In Umbrien will Hasdrubal seinen Bruder treffen, und durch Umbrien führt eine Straße nach Rom.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "nero-entschluss",
+      "n": 1,
+      "text": "Nero weiß nun etwas, das Hannibal nicht weiß.",
+      "verdict": "supported",
+      "reason": "Livy 27.43 [3]-[5]"
+    },
+    {
+      "beat": "nero-entschluss",
+      "n": 2,
+      "text": "Seine Aufgabe ist es, im Süden zu bleiben, denn der Senat hat jedem Konsul seinen Feind zugeteilt.",
+      "verdict": "supported",
+      "reason": "Livy 27.35 [10], 27.43 [6]"
+    },
+    {
+      "beat": "nero-entschluss",
+      "n": 3,
+      "text": "Aber er findet, dass dies nicht die Zeit ist, sich an solche Grenzen zu halten.",
+      "verdict": "supported",
+      "reason": "Livy 27.43 [6]"
+    },
+    {
+      "beat": "nero-entschluss",
+      "n": 4,
+      "text": "Er will heimlich nach Norden marschieren, ausgerechnet zu Livius, und mit ihm zusammen Hasdrubal schlagen.",
+      "verdict": "supported",
+      "reason": "Livy 27.43 [7], [11]-[12], 27.35 [7]"
+    },
+    {
+      "beat": "nero-wagnis",
+      "n": 1,
+      "text": "Alles hängt daran, dass Hannibal nichts merkt.",
+      "verdict": "supported",
+      "reason": "Livy 27.44 [3]"
+    },
+    {
+      "beat": "nero-wagnis",
+      "n": 2,
+      "text": "Sonst kann er mit seinem ganzen Heer hinter Nero herziehen oder das Lager überfallen, das ohne Feldherrn und ohne seine besten Männer zurückbleibt.",
+      "verdict": "supported",
+      "reason": "Livy 27.44 [2], [4]"
+    },
+    {
+      "beat": "nero-aufbruch",
+      "n": 1,
+      "text": "Sechstausend Fußsoldaten und tausend Reiter sucht er aus.",
+      "verdict": "supported",
+      "reason": "Livy 27.43 [11]"
+    },
+    {
+      "beat": "nero-aufbruch",
+      "n": 2,
+      "text": "Er sagt ihnen, sie würden eine Stadt in Lukanien überfallen, und in der Nacht marschieren sie los.",
+      "verdict": "supported",
+      "reason": "Livy 27.43 [11]-[12]"
+    },
+    {
+      "beat": "nero-aufbruch",
+      "n": 3,
+      "text": "Dann biegt er nach Picenum ab, in Richtung Norden.",
+      "verdict": "supported",
+      "reason": "Livy 27.43 [12]"
+    },
+    {
+      "beat": "nero-aufbruch",
+      "n": 4,
+      "text": "Erst als der Feind weit genug hinter ihnen liegt, verrät er seinen Soldaten, wohin es wirklich geht.",
+      "verdict": "supported",
+      "reason": "Livy 27.45 [1]"
+    },
+    {
+      "beat": "nero-strasse",
+      "n": 1,
+      "text": "Vor ihnen liegen ungefähr vierhundert Kilometer.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p240"
+    },
+    {
+      "beat": "nero-strasse",
+      "n": 2,
+      "text": "Boten sind vorausgeritten, damit an der Straße überall Essen bereitsteht und Wagen für alle, die nicht mehr können.",
+      "verdict": "supported",
+      "reason": "Livy 27.43 [10]"
+    },
+    {
+      "beat": "nero-strasse",
+      "n": 3,
+      "text": "Die Männer tragen fast nichts bei sich außer ihren Waffen.",
+      "verdict": "supported",
+      "reason": "Livy 27.46 [2]"
+    },
+    {
+      "beat": "nero-strasse",
+      "n": 4,
+      "text": "Überall stehen Menschen von den Feldern am Weg, beten für sie und bieten ihnen an, was sie haben.",
+      "verdict": "supported",
+      "reason": "Livy 27.45 [7]-[10]"
+    },
+    {
+      "beat": "nero-strasse",
+      "n": 5,
+      "text": "Sie nehmen nur, was sie brauchen, und marschieren bei Tag und bei Nacht.",
+      "verdict": "supported",
+      "reason": "Livy 27.45 [11]"
+    },
+    {
+      "beat": "nero-rom",
+      "n": 1,
+      "text": "In Rom weiß man nicht, ob man diesen Konsul loben oder tadeln soll.",
+      "verdict": "supported",
+      "reason": "Livy 27.44 [1]"
+    },
+    {
+      "beat": "nero-rom",
+      "n": 2,
+      "text": "Früher war nur ein Hannibal in Italien, sagen die Leute, und jetzt sind es beinahe zwei.",
+      "verdict": "supported",
+      "reason": "Livy 27.44 [5]"
+    },
+    {
+      "beat": "nero-rom",
+      "n": 3,
+      "text": "Und gegen den zweiten zieht nun ausgerechnet Nero, den Hasdrubal in Spanien mit falschen Friedensgesprächen hereingelegt hat wie ein Kind.",
+      "verdict": "supported",
+      "reason": "Livy 27.44 [9]"
+    },
+    {
+      "beat": "lager-nacht",
+      "n": 1,
+      "text": "Hasdrubals Lager liegt nur fünfhundert Schritte neben dem des Livius.",
+      "verdict": "supported",
+      "reason": "Livy 27.46 [4]"
+    },
+    {
+      "beat": "lager-nacht",
+      "n": 2,
+      "text": "Deshalb wartet Nero hinter den Bergen, bis es dunkel ist, und führt seine Leute dann lautlos hinein.",
+      "verdict": "supported",
+      "reason": "Livy 27.46 [4]-[5]"
+    },
+    {
+      "beat": "lager-nacht",
+      "n": 3,
+      "text": "Jeder kommt im Zelt eines Mannes unter, der denselben Rang hat wie er.",
+      "verdict": "supported",
+      "reason": "Livy 27.46 [1], [5]"
+    },
+    {
+      "beat": "lager-nacht",
+      "n": 4,
+      "text": "So braucht niemand ein neues Zelt aufzustellen, und von außen sieht alles aus wie vorher.",
+      "verdict": "supported",
+      "reason": "Livy 27.46 [2]"
+    },
+    {
+      "beat": "lager-rat",
+      "n": 1,
+      "text": "Am nächsten Tag wollen viele im Kriegsrat die Schlacht verschieben, bis Neros müde Männer sich erholt haben.",
+      "verdict": "supported",
+      "reason": "Livy 27.46 [5], [7]"
+    },
+    {
+      "beat": "lager-rat",
+      "n": 2,
+      "text": "Nero beschwört sie, das nicht zu tun.",
+      "verdict": "supported",
+      "reason": "Livy 27.46 [8]"
+    },
+    {
+      "beat": "lager-rat",
+      "n": 3,
+      "text": "Sein Plan sei sicher gewesen, weil er schnell war, und erst durch Zögern werde er leichtsinnig.",
+      "verdict": "supported",
+      "reason": "Livy 27.46 [8]"
+    },
+    {
+      "beat": "lager-rat",
+      "n": 4,
+      "text": "Noch schläft Hannibal, und noch weiß Hasdrubal nicht, gegen wie viele er kämpft.",
+      "verdict": "supported",
+      "reason": "Livy 27.46 [9], [11]"
+    },
+    {
+      "beat": "lager-rat",
+      "n": 5,
+      "text": "Er setzt sich durch, und die Römer rücken sofort zur Schlacht aus.",
+      "verdict": "supported",
+      "reason": "Livy 27.46 [12]"
+    },
+    {
+      "beat": "lager-schilde",
+      "n": 1,
+      "text": "Auch Hasdrubals Heer steht schon vor dem Lager.",
+      "verdict": "supported",
+      "reason": "Livy 27.47 [1]"
+    },
+    {
+      "beat": "lager-schilde",
+      "n": 2,
+      "text": "Er selbst reitet ein Stück voraus, und da fallen ihm alte Schilde auf, die er vorher nicht gesehen hat, und Pferde, die auffallend mager sind.",
+      "verdict": "supported",
+      "reason": "Livy 27.47 [1]"
+    },
+    {
+      "beat": "lager-schilde",
+      "n": 3,
+      "text": "Er lässt zum Rückzug blasen und schickt seine Späher aus, und mit ihnen kommt die Nachricht von den zwei Signalen.",
+      "verdict": "supported",
+      "reason": "Livy 27.47 [2]-[5]"
+    },
+    {
+      "beat": "lager-irrtum",
+      "n": 1,
+      "text": "Aber wie der zweite Konsul von Hannibal fortgekommen ist, kann er sich nicht erklären.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "lager-irrtum",
+      "n": 2,
+      "text": "Dass Hannibal sich so hat täuschen lassen, kommt ihm nicht in den Sinn.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "lager-irrtum",
+      "n": 3,
+      "text": "Manchmal fürchtet er, dass sein Brief abgefangen wurde.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "lager-irrtum",
+      "n": 4,
+      "text": "Aber eher glaubt er, dass sein Bruder schwer geschlagen ist, und er fürchtet, dass er selbst zu spät gekommen ist.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "lager-irrtum",
+      "n": 5,
+      "text": "In der ersten Nachtwache lässt er die Feuer löschen und zieht sich leise zurück.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "fluss-nacht",
+      "n": 1,
+      "text": "Er will an den Fluss Metaurus und hinüber.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "fluss-nacht",
+      "n": 2,
+      "text": "Doch in der Dunkelheit fehlen ihm plötzlich die Führer.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "fluss-nacht",
+      "n": 3,
+      "text": "Bei Livius sind sie davongelaufen, vielleicht hat sich das Heer aber auch einfach verirrt.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "fluss-nacht",
+      "n": 4,
+      "text": "Die Männer ziehen kreuz und quer über die Felder, und manche legen sich todmüde irgendwo hin und schlafen ein.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "fluss-ufer",
+      "n": 1,
+      "text": "Hasdrubal führt sie am Ufer entlang und hofft, bei Tageslicht einen Übergang zu finden.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "fluss-ufer",
+      "n": 2,
+      "text": "Aber der Fluss macht eine Biegung nach der anderen, und je weiter sie sich vom Meer entfernen, desto höher werden die Ufer.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "fluss-ufer",
+      "n": 3,
+      "text": "Eine Furt findet er nicht.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "fluss-ufer",
+      "n": 4,
+      "text": "Und mit jeder Stunde, die er sucht, kommen die Römer näher.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "schlacht-stellung",
+      "n": 1,
+      "text": "Es ist wohl der zweiundzwanzigste Juni.",
+      "verdict": "supported",
+      "reason": "Hoyos c12.5"
+    },
+    {
+      "beat": "schlacht-stellung",
+      "n": 2,
+      "text": "Zuerst holt ihn Nero mit den Reitern ein, dann kommen die Leichtbewaffneten.",
+      "verdict": "supported",
+      "reason": "Livy 27.48 [1]"
+    },
+    {
+      "beat": "schlacht-stellung",
+      "n": 3,
+      "text": "Hasdrubal will auf einem Hügel über dem Fluss ein Lager bauen, doch da ist auch Livius mit dem ganzen Fußvolk da, fertig aufgestellt zum Kampf.",
+      "verdict": "supported",
+      "reason": "Livy 27.48 [2]-[3]"
+    },
+    {
+      "beat": "schlacht-stellung",
+      "n": 4,
+      "text": "Die Römer sind vermutlich deutlich in der Überzahl.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p242"
+    },
+    {
+      "beat": "schlacht-plan",
+      "n": 1,
+      "text": "Hasdrubal muss kämpfen, und er macht das Beste daraus.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "schlacht-plan",
+      "n": 2,
+      "text": "Auf den linken Flügel stellt er die Gallier, denen er wenig zutraut, und zwischen ihnen und dem Feind liegt ein Hügel.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "schlacht-plan",
+      "n": 3,
+      "text": "Die Elefanten kommen nach vorn.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "schlacht-plan",
+      "n": 4,
+      "text": "Mit den Spaniern, seinen altgedienten Soldaten, will er den linken Flügel der Römer angreifen, und er ist entschlossen, an diesem Tag zu siegen oder zu sterben.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "schlacht-elefanten",
+      "n": 1,
+      "text": "Dort stößt er auf Livius, und auf beiden Seiten wird furchtbar gestorben.",
+      "verdict": "supported",
+      "reason": "Livy 27.48 [9]"
+    },
+    {
+      "beat": "schlacht-elefanten",
+      "n": 2,
+      "text": "Zuerst bringen die Elefanten die vordersten Römer durcheinander.",
+      "verdict": "supported",
+      "reason": "Livy 27.48 [10]"
+    },
+    {
+      "beat": "schlacht-elefanten",
+      "n": 3,
+      "text": "Aber als der Kampf heftiger wird und das Geschrei zunimmt, sind sie nicht mehr zu lenken und irren zwischen den Linien umher, wie Schiffe ohne Steuer.",
+      "verdict": "supported",
+      "reason": "Livy 27.48 [11]"
+    },
+    {
+      "beat": "schlacht-meissel",
+      "n": 1,
+      "text": "Ihre Führer haben für diesen Fall einen Meißel und einen Hammer dabei.",
+      "verdict": "supported",
+      "reason": "Livy 27.49 [1]"
+    },
+    {
+      "beat": "schlacht-meissel",
+      "n": 2,
+      "text": "Wenn ein Tier auf die eigenen Leute losgeht, schlagen sie ihm den Meißel zwischen den Ohren in den Nacken.",
+      "verdict": "supported",
+      "reason": "Livy 27.49 [1]"
+    },
+    {
+      "beat": "schlacht-meissel",
+      "n": 3,
+      "text": "So sollen an diesem Tag mehr Elefanten durch ihre eigenen Führer gestorben sein als durch den Feind.",
+      "verdict": "supported",
+      "reason": "Livy 27.49 [1]"
+    },
+    {
+      "beat": "schlacht-nero",
+      "n": 1,
+      "text": "Nero steht währenddessen am rechten Ende der römischen Linie, und bei ihm geschieht nichts.",
+      "verdict": "supported",
+      "reason": "Livy 27.48 [4], [8]"
+    },
+    {
+      "beat": "schlacht-nero",
+      "n": 2,
+      "text": "Der Hügel vor den Galliern ist nicht zu nehmen.",
+      "verdict": "supported",
+      "reason": "Livy 27.48 [8], [12]-[13]"
+    },
+    {
+      "beat": "schlacht-nero",
+      "n": 3,
+      "text": "Wozu sind wir dann so weit und so schnell marschiert, ruft er seinen Männern zu.",
+      "verdict": "supported",
+      "reason": "Livy 27.48 [12]"
+    },
+    {
+      "beat": "schlacht-marsch",
+      "n": 1,
+      "text": "Dann tut er noch einmal, was niemand von ihm erwartet, und verlässt seinen Platz.",
+      "verdict": "supported",
+      "reason": "Livy 27.48 [13]-[14]"
+    },
+    {
+      "beat": "schlacht-marsch",
+      "n": 2,
+      "text": "Er nimmt mehrere Kohorten vom rechten Flügel, führt sie hinter dem ganzen römischen Heer vorbei und taucht am anderen Ende der Schlacht wieder auf, direkt neben Hasdrubals Spaniern.",
+      "verdict": "supported",
+      "reason": "Livy 27.48 [13]-[14], Polybius 11.1"
+    },
+    {
+      "beat": "schlacht-marsch",
+      "n": 3,
+      "text": "Kaum haben sie ihn an ihrer Seite bemerkt, da kämpft er schon in ihrem Rücken.",
+      "verdict": "supported",
+      "reason": "Livy 27.48 [14]"
+    },
+    {
+      "beat": "schlacht-ende",
+      "n": 1,
+      "text": "Bis dahin war offen, wer gewinnt.",
+      "verdict": "supported",
+      "reason": "Polybius 11.1"
+    },
+    {
+      "beat": "schlacht-ende",
+      "n": 2,
+      "text": "Jetzt werden die Spanier von vorn, von der Seite und von hinten angegriffen, und die meisten von ihnen fallen dort, wo sie stehen.",
+      "verdict": "supported",
+      "reason": "Livy 27.48 [15], Polybius 11.1"
+    },
+    {
+      "beat": "schlacht-ende",
+      "n": 3,
+      "text": "Bei den Galliern gibt es kaum noch Widerstand.",
+      "verdict": "supported",
+      "reason": "Livy 27.48 [16]"
+    },
+    {
+      "beat": "schlacht-ende",
+      "n": 4,
+      "text": "Viele sind in der Nacht zurückgeblieben, und die übrigen sind so erschöpft, dass sie kaum ihre Waffen tragen können.",
+      "verdict": "supported",
+      "reason": "Livy 27.48 [16]"
+    },
+    {
+      "beat": "tod-hasdrubal",
+      "n": 1,
+      "text": "Solange es noch Hoffnung gab, hat Hasdrubal seine Müden angetrieben und die Fliehenden zurückgeholt.",
+      "verdict": "supported",
+      "reason": "Livy 27.49 [3]-[4], Polybius 11.2"
+    },
+    {
+      "beat": "tod-hasdrubal",
+      "n": 2,
+      "text": "Als alles verloren ist, will er sein Heer nicht überleben.",
+      "verdict": "supported",
+      "reason": "Livy 27.49 [4]"
+    },
+    {
+      "beat": "tod-hasdrubal",
+      "n": 3,
+      "text": "Er gibt seinem Pferd die Sporen, reitet mitten in eine römische Kohorte und fällt im Kampf.",
+      "verdict": "supported",
+      "reason": "Livy 27.49 [4]"
+    },
+    {
+      "beat": "tod-hasdrubal",
+      "n": 4,
+      "text": "Einer anderen Überlieferung nach hat er sich selbst getötet.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p242"
+    },
+    {
+      "beat": "tod-zahlen",
+      "n": 1,
+      "text": "Livius zählt sechsundfünfzigtausend tote Feinde und nennt den Tag eine Vergeltung für Cannae.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "tod-zahlen",
+      "n": 2,
+      "text": "Glaubhafter sind die Zahlen des Polybius, mindestens zehntausend Tote auf der einen Seite und zweitausend auf der anderen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "tod-zahlen",
+      "n": 3,
+      "text": "Als man dem Konsul Livius am nächsten Tag meldet, dass Reste des Heeres führerlos abziehen und leicht zu vernichten wären, lässt er sie gehen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "tod-zahlen",
+      "n": 4,
+      "text": "Einige sollen übrig bleiben, um von dieser Niederlage zu erzählen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "rom-warten",
+      "n": 1,
+      "text": "In Rom ist seit Neros Aufbruch Tag für Tag kein Senator aus dem Rathaus gegangen, und das Volk steht von Sonnenaufgang bis Sonnenuntergang auf dem Forum.",
+      "verdict": "supported",
+      "reason": "Livy 27.50 [4]"
+    },
+    {
+      "beat": "rom-warten",
+      "n": 2,
+      "text": "Als die Nachricht vom Sieg kommt, können die Menschen sie zuerst nicht glauben.",
+      "verdict": "supported",
+      "reason": "Polybius 11.3, Livy 27.50 [7]"
+    },
+    {
+      "beat": "rom-frieden",
+      "n": 1,
+      "text": "Dann laufen sie den Gesandten des Heeres bis zur Milvischen Brücke entgegen.",
+      "verdict": "supported",
+      "reason": "Livy 27.51 [1]-[2]"
+    },
+    {
+      "beat": "rom-frieden",
+      "n": 2,
+      "text": "Und von diesem Tag an trauen sie sich wieder, zu kaufen und zu verkaufen, Geld zu verleihen und Schulden zu bezahlen, als wäre schon Frieden.",
+      "verdict": "supported",
+      "reason": "Livy 27.51 [10]"
+    },
+    {
+      "beat": "kopf-rueckweg",
+      "n": 1,
+      "text": "Nero ist da schon wieder unterwegs.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "kopf-rueckweg",
+      "n": 2,
+      "text": "Noch in der Nacht nach der Schlacht kehrt er um, und am sechsten Tag soll er in seinem Lager im Süden gewesen sein, was für eine so weite Strecke kaum zu glauben ist.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "kopf-rueckweg",
+      "n": 3,
+      "text": "Hannibal hat nicht bemerkt, dass er nach Norden marschiert war.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "kopf-wurf",
+      "n": 1,
+      "text": "Er erfährt es auf andere Weise.",
+      "verdict": "supported",
+      "reason": "Livy 27.51 [11]-[12]"
+    },
+    {
+      "beat": "kopf-wurf",
+      "n": 2,
+      "text": "Die Römer werfen etwas vor seine Vorposten.",
+      "verdict": "supported",
+      "reason": "Livy 27.51 [11]"
+    },
+    {
+      "beat": "kopf-wurf",
+      "n": 3,
+      "text": "Es ist der Kopf seines Bruders.",
+      "verdict": "supported",
+      "reason": "Livy 27.51 [11]"
+    },
+    {
+      "beat": "kopf-schicksal",
+      "n": 1,
+      "text": "Nero hat ihn sorgfältig aufbewahrt und mitgebracht.",
+      "verdict": "supported",
+      "reason": "Livy 27.51 [11]"
+    },
+    {
+      "beat": "kopf-schicksal",
+      "n": 2,
+      "text": "Hannibal dagegen hat Paullus nach Cannae und Marcellus im Jahr zuvor ehrenvoll begraben lassen.",
+      "verdict": "supported",
+      "reason": "Hoyos c12.5"
+    },
+    {
+      "beat": "kopf-schicksal",
+      "n": 3,
+      "text": "Zwei gefangene Afrikaner, die Nero freilässt, müssen ihm berichten, wie alles gekommen ist.",
+      "verdict": "supported",
+      "reason": "Livy 27.51 [11]"
+    },
+    {
+      "beat": "kopf-schicksal",
+      "n": 4,
+      "text": "Er erkenne das Schicksal Karthagos, soll Hannibal gesagt haben.",
+      "verdict": "supported",
+      "reason": "Livy 27.51 [12]"
+    },
+    {
+      "beat": "ende-triumph",
+      "n": 1,
+      "text": "In Rom feiern die beiden Konsuln, die einmal Feinde waren, zusammen einen einzigen Triumph.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ende-triumph",
+      "n": 2,
+      "text": "Livius fährt im Wagen, und Nero reitet ohne seine Soldaten, weil sie noch immer Hannibal bewachen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ende-triumph",
+      "n": 3,
+      "text": "Aber die Leute auf der Straße reden vor allem von Nero.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ende-bruttium",
+      "n": 1,
+      "text": "Hannibal kann den Krieg in Italien nicht mehr gewinnen.",
+      "verdict": "supported",
+      "reason": "Hoyos c12.5"
+    },
+    {
+      "beat": "ende-bruttium",
+      "n": 2,
+      "text": "Er zieht alle seine Truppen bei den Bruttiern zusammen, im letzten Winkel des Landes, und nimmt die Einwohner von Metapont mit.",
+      "verdict": "supported",
+      "reason": "Livy 27.51 [13]"
+    },
+    {
+      "beat": "ende-bruttium",
+      "n": 3,
+      "text": "Die Römer folgen ihm, aber eine Schlacht suchen auch sie nicht.",
+      "verdict": "supported",
+      "reason": "Hoyos c12.5"
+    },
+    {
+      "beat": "ende-spanien",
+      "n": 1,
+      "text": "In Spanien aber ist noch nichts entschieden.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "ende-spanien",
+      "n": 2,
+      "text": "Dort sammelt gegen Scipio der andere Hasdrubal, der Sohn Gisgos, ein Heer von mehr als fünfzigtausend Mann, und diesmal weicht er der Schlacht nicht mehr aus.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    }
+  ]
+}

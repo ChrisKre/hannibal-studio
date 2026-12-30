@@ -1,0 +1,701 @@
+{
+  "script": "baecula-b",
+  "hash": "fa4d2ef57eab485250a924ae0d46c913a95ceb9968cdf1ab560186ed03caaedc",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "auftakt-ruf",
+      "n": 1,
+      "text": "In einem eroberten Lager in Spanien drängt sich eine große Menge um einen jungen Römer.",
+      "verdict": "supported",
+      "reason": "Livy 27.19 [2]-[3], Polybius 10.40"
+    },
+    {
+      "beat": "auftakt-ruf",
+      "n": 2,
+      "text": "Viele dieser Männer waren am Tag zuvor noch seine Feinde, und jetzt rufen sie ihm alle dasselbe Wort zu.",
+      "verdict": "supported",
+      "reason": "Livy 27.19 [3]"
+    },
+    {
+      "beat": "auftakt-ruf",
+      "n": 3,
+      "text": "Sie nennen ihn König.",
+      "verdict": "supported",
+      "reason": "Livy 27.19 [3], Polybius 10.40"
+    },
+    {
+      "beat": "auftakt-stille",
+      "n": 1,
+      "text": "Scipio lässt seinen Herold für Ruhe sorgen, denn in Rom ist dieses Wort unerträglich.",
+      "verdict": "supported",
+      "reason": "Livy 27.19 [4]"
+    },
+    {
+      "beat": "auftakt-stille",
+      "n": 2,
+      "text": "Und während er hier gefeiert wird, ist der Feldherr, den er geschlagen hat, mit seinem Geld und seinen Elefanten entkommen.",
+      "verdict": "supported",
+      "reason": "Livy 27.19 [1], Polybius 10.39"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge einundzwanzig: Kein König.",
+      "verdict": "supported",
+      "reason": "Polybius 10.40"
+    },
+    {
+      "beat": "lage-tyrannen",
+      "n": 1,
+      "text": "Im Frühjahr 208 vor Christus sieht Hasdrubal, Hannibals Bruder, wie ihm Spanien davonläuft.",
+      "verdict": "supported",
+      "reason": "Livy 27.17 [2]-[4], Livy 21.22 [2], Goldsworthy p277"
+    },
+    {
+      "beat": "lage-tyrannen",
+      "n": 2,
+      "text": "Seit die Karthager die beiden Scipionen besiegt haben, glauben sie, dass ihnen das Land ohnehin gehört, und behandeln seine Völker wie Tyrannen.",
+      "verdict": "supported",
+      "reason": "Polybius 10.36"
+    },
+    {
+      "beat": "lage-tyrannen",
+      "n": 3,
+      "text": "So haben sie sich aus Verbündeten Feinde gemacht.",
+      "verdict": "supported",
+      "reason": "Polybius 10.36"
+    },
+    {
+      "beat": "lage-edeco",
+      "n": 1,
+      "text": "Scipio macht es umgekehrt.",
+      "verdict": "supported",
+      "reason": "Polybius 10.34, Livy 27.17 [1]"
+    },
+    {
+      "beat": "lage-edeco",
+      "n": 2,
+      "text": "Den Winter über gewinnt er in Tarraco die Spanier für sich, indem er ihnen ihre Geiseln zurückgibt.",
+      "verdict": "supported",
+      "reason": "Polybius 10.34, Livy 27.17 [1]"
+    },
+    {
+      "beat": "lage-edeco",
+      "n": 3,
+      "text": "Edeco, der Fürst der Edetaner, dessen Frau und Kinder unter ihnen sind, kommt als Erster, damit es aussieht wie ein freier Entschluss, und er bekommt seine Familie und Roms Freundschaft.",
+      "verdict": "supported",
+      "reason": "Polybius 10.34, 10.35"
+    },
+    {
+      "beat": "lage-edeco",
+      "n": 4,
+      "text": "Danach schließen sich auch alle anderen Völker nördlich des Ebro den Römern an.",
+      "verdict": "supported",
+      "reason": "Polybius 10.35"
+    },
+    {
+      "beat": "lage-indibilis",
+      "n": 1,
+      "text": "Dann verliert Hasdrubal die beiden mächtigsten Fürsten des Landes.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "lage-indibilis",
+      "n": 2,
+      "text": "Indibilis und Mandonius galten als Karthagos treueste Freunde, aber Hasdrubal hatte so getan, als misstraute er ihnen, und viel Geld von ihnen verlangt, dazu ihre Frauen und Töchter als Geiseln.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "lage-indibilis",
+      "n": 3,
+      "text": "Eine davon war die Frau, die in Neukarthago vor Scipio auf die Knie gefallen ist.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "lage-indibilis",
+      "n": 4,
+      "text": "In der Nacht ziehen die beiden mit allen ihren Leuten aus seinem Lager auf die Hügel, und die meisten anderen Spanier folgen ihrem Beispiel.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "plan-hasdrubal",
+      "n": 1,
+      "text": "Hasdrubal rechnet sich aus, wohin das führt.",
+      "verdict": "supported",
+      "reason": "Livy 27.17 [4]"
+    },
+    {
+      "beat": "plan-hasdrubal",
+      "n": 2,
+      "text": "Sein Feind wird immer stärker und er selbst immer schwächer, und wenn er nichts wagt, geht es so weiter.",
+      "verdict": "supported",
+      "reason": "Livy 27.17 [4]"
+    },
+    {
+      "beat": "plan-hasdrubal",
+      "n": 3,
+      "text": "Deshalb will er so bald wie möglich kämpfen.",
+      "verdict": "supported",
+      "reason": "Livy 27.17 [4]"
+    },
+    {
+      "beat": "plan-hasdrubal",
+      "n": 4,
+      "text": "Wenn er siegt, kann er in Ruhe überlegen, was als Nächstes kommt.",
+      "verdict": "supported",
+      "reason": "Polybius 10.37"
+    },
+    {
+      "beat": "plan-hasdrubal",
+      "n": 5,
+      "text": "Wenn er verliert, will er mit den Überlebenden nach Gallien ziehen, dort Männer anwerben und nach Italien gehen, um das Schicksal seines Bruders zu teilen.",
+      "verdict": "supported",
+      "reason": "Polybius 10.37"
+    },
+    {
+      "beat": "plan-italien",
+      "n": 1,
+      "text": "So stellt es Polybius dar.",
+      "verdict": "supported",
+      "reason": "Polybius 10.37"
+    },
+    {
+      "beat": "plan-italien",
+      "n": 2,
+      "text": "Wahrscheinlich aber stand der Marsch nach Italien für ihn längst fest.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p277, Hoyos c12.2"
+    },
+    {
+      "beat": "plan-italien",
+      "n": 3,
+      "text": "Geplant war er schon vor Jahren, und damals sollte er einen siegreichen Hannibal noch stärker machen.",
+      "verdict": "supported",
+      "reason": "Hoyos c12.2"
+    },
+    {
+      "beat": "plan-italien",
+      "n": 4,
+      "text": "Jetzt geht es darum, ihm in einer letzten Anstrengung zu helfen.",
+      "verdict": "supported",
+      "reason": "Hoyos c12.2"
+    },
+    {
+      "beat": "plan-scipio",
+      "n": 1,
+      "text": "Auch Scipio will die Schlacht, und zwar schnell.",
+      "verdict": "supported",
+      "reason": "Livy 27.17 [5]"
+    },
+    {
+      "beat": "plan-scipio",
+      "n": 2,
+      "text": "Er kämpft lieber gegen einen einzigen Feldherrn als gegen alle drei zugleich.",
+      "verdict": "supported",
+      "reason": "Livy 27.17 [5], Goldsworthy p277"
+    },
+    {
+      "beat": "plan-scipio",
+      "n": 3,
+      "text": "Weil vor der ganzen Küste Spaniens keine karthagische Flotte mehr zu sehen ist, lässt er seine Schiffe an Land ziehen und steckt die Mannschaften in sein Heer.",
+      "verdict": "supported",
+      "reason": "Livy 27.17 [6]"
+    },
+    {
+      "beat": "plan-scipio",
+      "n": 4,
+      "text": "Waffen hat er genug, seit ihm Neukarthago mit seinen Handwerkern gehört, und seine Soldaten hat er dort hart üben lassen.",
+      "verdict": "supported",
+      "reason": "Livy 27.17 [7], Goldsworthy p277"
+    },
+    {
+      "beat": "marsch-indibilis",
+      "n": 1,
+      "text": "Auf dem Marsch zu Hasdrubal kommen ihm Indibilis und Mandonius entgegen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "marsch-indibilis",
+      "n": 2,
+      "text": "Indibilis prahlt nicht damit, dass er die Seite gewechselt hat, er entschuldigt es eher.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "marsch-indibilis",
+      "n": 3,
+      "text": "Er wisse, dass ein Überläufer den alten Freunden verhasst und den neuen verdächtig ist.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "marsch-indibilis",
+      "n": 4,
+      "text": "Aber nur mit dem Körper sei er zuletzt bei den Karthagern gewesen, mit dem Herzen schon lange nicht mehr.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "marsch-familien",
+      "n": 1,
+      "text": "Dann fällt er vor Scipio nieder und nennt ihn König.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "marsch-familien",
+      "n": 2,
+      "text": "Scipio geht darüber hinweg.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "marsch-familien",
+      "n": 3,
+      "text": "Er lässt ihre Frauen und Kinder holen, und die Männer weinen vor Freude.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "marsch-familien",
+      "n": 4,
+      "text": "Am nächsten Tag schließen sie einen Vertrag, und bald lagern die Krieger der beiden Fürsten neben den Römern.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "berg-lage",
+      "n": 1,
+      "text": "Hasdrubal liegt bei Baecula, in der Nähe der Silberminen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "berg-lage",
+      "n": 2,
+      "text": "Als die Römer kommen, führt er das Heer auf einen Hügel.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "berg-lage",
+      "n": 3,
+      "text": "Hinter ihm schützt ihn ein Fluss, und vorne fällt der Hang steil ab.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "berg-lage",
+      "n": 4,
+      "text": "Darunter liegt noch eine zweite Ebene, deren Rand genauso schwer zu ersteigen ist.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "berg-lage",
+      "n": 5,
+      "text": "Eine solche Stellung greift kein Feldherr gern an.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "berg-warten",
+      "n": 1,
+      "text": "Zwei Tage lang wartet Scipio unten im Tal.",
+      "verdict": "supported",
+      "reason": "Polybius 10.38, Goldsworthy p278"
+    },
+    {
+      "beat": "berg-warten",
+      "n": 2,
+      "text": "Doch je länger er zögert, desto eher können Mago und der andere Hasdrubal eintreffen, der Sohn Gisgos, und dann ist er von Feinden umringt.",
+      "verdict": "supported",
+      "reason": "Polybius 10.38"
+    },
+    {
+      "beat": "berg-warten",
+      "n": 3,
+      "text": "Vielleicht setzt der Hasdrubal auf dem Hügel genau darauf.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p277-278"
+    },
+    {
+      "beat": "berg-warten",
+      "n": 4,
+      "text": "Also entschließt sich Scipio zum Angriff.",
+      "verdict": "supported",
+      "reason": "Polybius 10.38"
+    },
+    {
+      "beat": "berg-rede",
+      "n": 1,
+      "text": "Dass der Feind sich auf Hügel flüchtet, sagt er seinen Männern, zeigt nur, dass er den Felsen mehr vertraut als seinem Mut und seinen Waffen.",
+      "verdict": "supported",
+      "reason": "Livy 27.18 [8]"
+    },
+    {
+      "beat": "berg-rede",
+      "n": 2,
+      "text": "Die Mauern von Neukarthago waren höher, und dort sind sie auch hinaufgekommen.",
+      "verdict": "supported",
+      "reason": "Livy 27.18 [8]"
+    },
+    {
+      "beat": "sturm-hang",
+      "n": 1,
+      "text": "Zuerst schickt er nur die Leichtbewaffneten und ausgesuchte Fußsoldaten den Hang hinauf, geradewegs auf die Vorposten zu.",
+      "verdict": "supported",
+      "reason": "Polybius 10.39"
+    },
+    {
+      "beat": "sturm-hang",
+      "n": 2,
+      "text": "Von oben fliegt ihnen alles entgegen, was sich werfen lässt.",
+      "verdict": "supported",
+      "reason": "Livy 27.18 [11]"
+    },
+    {
+      "beat": "sturm-hang",
+      "n": 3,
+      "text": "Die Römer heben die Steine auf, die hier überall herumliegen, und werfen zurück, und sogar die Trossknechte klettern zwischen den Soldaten mit.",
+      "verdict": "supported",
+      "reason": "Livy 27.18 [12]"
+    },
+    {
+      "beat": "sturm-hang",
+      "n": 4,
+      "text": "Sie werden fast begraben unter Speeren und Steinen, aber sie kommen hinauf.",
+      "verdict": "supported",
+      "reason": "Livy 27.18 [13]-[14]"
+    },
+    {
+      "beat": "sturm-hang",
+      "n": 5,
+      "text": "Und sobald sie festen Boden unter den Füßen haben, halten die leichten Truppen des Feindes ihnen nicht mehr stand.",
+      "verdict": "supported",
+      "reason": "Livy 27.18 [14]"
+    },
+    {
+      "beat": "sturm-oben",
+      "n": 1,
+      "text": "Hasdrubal hat bis dahin ruhig zugesehen, weil er sicher war, dass sich niemand ernsthaft an diesen Hügel wagt.",
+      "verdict": "supported",
+      "reason": "Polybius 10.39"
+    },
+    {
+      "beat": "sturm-oben",
+      "n": 2,
+      "text": "Erst als seine Männer in Bedrängnis geraten, führt er das Heer aus dem Lager, um es oben an der Kante aufzustellen.",
+      "verdict": "supported",
+      "reason": "Polybius 10.39"
+    },
+    {
+      "beat": "sturm-seiten",
+      "n": 1,
+      "text": "Scipio hat den größten Teil seines Heeres zurückgehalten und in zwei Hälften geteilt.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "sturm-seiten",
+      "n": 2,
+      "text": "Mit der einen steigt er selbst um den Hügel herum und greift von der einen Seite an, und Laelius kommt mit der anderen Hälfte von der gegenüberliegenden Seite.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "sturm-seiten",
+      "n": 3,
+      "text": "Als sie oben ankommen, sind bei Polybius die Flügel des Feindes noch gar nicht besetzt, weil Hasdrubal sein Heer zu spät herausgeführt hat.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "sturm-ende",
+      "n": 1,
+      "text": "Sie versuchen noch, sich nach beiden Seiten umzudrehen, während von überall Geschrei kommt.",
+      "verdict": "supported",
+      "reason": "Livy 27.18 [16]"
+    },
+    {
+      "beat": "sturm-ende",
+      "n": 2,
+      "text": "Dann weichen sie zurück, und jetzt gelangen auch die Römer in der Mitte ganz hinauf.",
+      "verdict": "supported",
+      "reason": "Livy 27.18 [17]"
+    },
+    {
+      "beat": "sturm-ende",
+      "n": 3,
+      "text": "Ungefähr achttausend Feinde sollen gefallen sein, und zwölftausend geraten in Gefangenschaft.",
+      "verdict": "supported",
+      "reason": "Livy 27.18 [20], 27.19 [2]"
+    },
+    {
+      "beat": "sturm-entkommen",
+      "n": 1,
+      "text": "Hasdrubal ist nicht unter ihnen.",
+      "verdict": "supported",
+      "reason": "Polybius 10.39, Livy 27.19 [1]"
+    },
+    {
+      "beat": "sturm-entkommen",
+      "n": 2,
+      "text": "Sein Geld und seine Elefanten hat er in Sicherheit gebracht, bei Livius sogar schon vor der Schlacht.",
+      "verdict": "supported",
+      "reason": "Polybius 10.39, Livy 27.19 [1]"
+    },
+    {
+      "beat": "sturm-entkommen",
+      "n": 3,
+      "text": "Er sammelt von den Fliehenden, wen er kann, und zieht zum Tajo und weiter auf die Pyrenäen zu.",
+      "verdict": "supported",
+      "reason": "Polybius 10.39, Livy 27.19 [1]"
+    },
+    {
+      "beat": "sturm-entkommen",
+      "n": 4,
+      "text": "Vielleicht wollte er hier nie bis zum Ende kämpfen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p278"
+    },
+    {
+      "beat": "sturm-entkommen",
+      "n": 5,
+      "text": "Und vielleicht haben die Freunde der Scipionen den Sieg später auch größer gemacht, als er war.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p278-279"
+    },
+    {
+      "beat": "koenig-ruf",
+      "n": 1,
+      "text": "Die gefangenen Spanier dürfen ohne Lösegeld nach Hause gehen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "koenig-ruf",
+      "n": 2,
+      "text": "Zusammen mit denen, die sich schon früher ergeben haben, rufen sie Scipio das Wort zu, das er von Edeco und Indibilis schon einmal gehört und übergangen hat.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "koenig-antwort",
+      "n": 1,
+      "text": "Diesmal muss er antworten.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "koenig-antwort",
+      "n": 2,
+      "text": "Der größte Titel, sagt er, ist für ihn Imperator, denn so haben ihn seine Soldaten genannt.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "koenig-antwort",
+      "n": 3,
+      "text": "Der Name König gelte anderswo viel, in Rom aber sei er nicht zu ertragen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "koenig-antwort",
+      "n": 4,
+      "text": "Bei Livius bittet er sie, es still für sich zu denken, wenn sie in ihm den Geist eines Königs sehen, und das Wort nicht auszusprechen.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "koenig-macht",
+      "n": 1,
+      "text": "Mit der römischen Ordnung verträgt sich ein König nicht, und deshalb liegt ihm so viel daran, dass dieser Titel verschwindet.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "koenig-macht",
+      "n": 2,
+      "text": "Folgen sollen sie ihm trotzdem.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "koenig-macht",
+      "n": 3,
+      "text": "Indibilis ist nun vertraglich verpflichtet, den römischen Feldherren zu folgen, und in dieser Gegend unterwerfen sich alle Spanier, die bis dahin zu Karthago gehalten haben.",
+      "verdict": "supported",
+      "reason": "supported in the second check, no objection"
+    },
+    {
+      "beat": "junge-massiva",
+      "n": 1,
+      "text": "Die Afrikaner unter den Gefangenen sollen verkauft werden.",
+      "verdict": "supported",
+      "reason": "Livy 27.19 [2], [8]"
+    },
+    {
+      "beat": "junge-massiva",
+      "n": 2,
+      "text": "Dabei fällt ein schöner Junge auf, der aus einer königlichen Familie stammt.",
+      "verdict": "supported",
+      "reason": "Livy 27.19 [8]"
+    },
+    {
+      "beat": "junge-massiva",
+      "n": 3,
+      "text": "Er heißt Massiva und ist der Neffe Masinissas, der mit seinen numidischen Reitern für Karthago kämpft.",
+      "verdict": "supported",
+      "reason": "Livy 27.19 [9]"
+    },
+    {
+      "beat": "junge-massiva",
+      "n": 4,
+      "text": "Der Onkel hatte ihm die Schlacht verboten, weil er noch zu jung war.",
+      "verdict": "supported",
+      "reason": "Livy 27.19 [10]"
+    },
+    {
+      "beat": "junge-massiva",
+      "n": 5,
+      "text": "Da nahm er heimlich Waffen und ein Pferd, und als das Pferd stürzte, wurde er gefangen.",
+      "verdict": "supported",
+      "reason": "Livy 27.19 [10]"
+    },
+    {
+      "beat": "junge-heimkehr",
+      "n": 1,
+      "text": "Scipio fragt ihn, ob er zu Masinissa zurückwill, und der Junge weint vor Freude.",
+      "verdict": "supported",
+      "reason": "Livy 27.19 [11]-[12]"
+    },
+    {
+      "beat": "junge-heimkehr",
+      "n": 2,
+      "text": "Er bekommt einen goldenen Ring, einen spanischen Mantel und ein Pferd mit Zaumzeug, und Reiter begleiten ihn auf den Weg.",
+      "verdict": "supported",
+      "reason": "Livy 27.19 [12]"
+    },
+    {
+      "beat": "junge-heimkehr",
+      "n": 3,
+      "text": "Masinissa ist noch immer Roms Feind, aber für diesen Jungen wird er Scipio eines Tages danken.",
+      "verdict": "supported",
+      "reason": "Livy 27.20 [8], 28.35 [8]"
+    },
+    {
+      "beat": "rat-verfolgen",
+      "n": 1,
+      "text": "Dann geht es um Hasdrubal.",
+      "verdict": "supported",
+      "reason": "Livy 27.20 [1]"
+    },
+    {
+      "beat": "rat-verfolgen",
+      "n": 2,
+      "text": "Einige raten, ihm sofort nachzusetzen.",
+      "verdict": "supported",
+      "reason": "Livy 27.20 [1]"
+    },
+    {
+      "beat": "rat-verfolgen",
+      "n": 3,
+      "text": "Scipio hält das für zu gefährlich, weil sich Mago und der andere Hasdrubal mit ihm vereinigen könnten, und schickt nur eine Truppe zu den Pässen der Pyrenäen, die nach ihm Ausschau halten soll.",
+      "verdict": "supported",
+      "reason": "Livy 27.20 [2], Polybius 10.39 and 10.40 (lookout)"
+    },
+    {
+      "beat": "rat-verfolgen",
+      "n": 4,
+      "text": "Er selbst nutzt den Rest des Sommers, um weitere Völker Spaniens auf seine Seite zu ziehen.",
+      "verdict": "supported",
+      "reason": "Livy 27.20 [2]"
+    },
+    {
+      "beat": "rat-drei",
+      "n": 1,
+      "text": "Wenige Tage nach der Schlacht treffen die beiden anderen Feldherren tatsächlich bei Hasdrubal ein.",
+      "verdict": "supported",
+      "reason": "Livy 27.20 [3]"
+    },
+    {
+      "beat": "rat-drei",
+      "n": 2,
+      "text": "Um ihm zu helfen, ist es zu spät.",
+      "verdict": "supported",
+      "reason": "Livy 27.20 [3]"
+    },
+    {
+      "beat": "rat-drei",
+      "n": 3,
+      "text": "Hätten die drei von Anfang an zusammengearbeitet, dann hätten sie gegen Scipio wohl viel mehr erreicht.",
+      "verdict": "supported",
+      "reason": "Hoyos c12.2"
+    },
+    {
+      "beat": "rat-plan",
+      "n": 1,
+      "text": "Nun beraten sie, was noch zu retten ist.",
+      "verdict": "supported",
+      "reason": "Livy 27.20 [3]-[4]"
+    },
+    {
+      "beat": "rat-plan",
+      "n": 2,
+      "text": "Scipio hat die Menschen durch seine Großzügigkeit so für sich eingenommen, dass Hasdrubal und Mago glauben, ihre spanischen Soldaten würden immer weiter überlaufen, solange sie in seiner Nähe sind.",
+      "verdict": "supported",
+      "reason": "Livy 27.20 [5]"
+    },
+    {
+      "beat": "rat-plan",
+      "n": 3,
+      "text": "Mago soll deshalb auf den Balearen neue Söldner anwerben, und der Sohn Gisgos soll sich weit in den Westen zurückziehen und keine Schlacht annehmen.",
+      "verdict": "supported",
+      "reason": "Livy 27.20 [7]-[8]"
+    },
+    {
+      "beat": "rat-plan",
+      "n": 4,
+      "text": "Hasdrubal aber soll mit seinen Spaniern nach Italien, wo sich dieser Krieg entscheidet.",
+      "verdict": "supported",
+      "reason": "Livy 27.20 [6]-[7]"
+    },
+    {
+      "beat": "rat-plan",
+      "n": 5,
+      "text": "Auch der Rat von Karthago hat das so beschlossen.",
+      "verdict": "supported",
+      "reason": "Livy 27.20 [6] (implied by the conditional)"
+    },
+    {
+      "beat": "ende-hasdrubal",
+      "n": 1,
+      "text": "Scipio hat einen großen Teil Spaniens gewonnen, und er hat einen Feind ziehen lassen.",
+      "verdict": "supported",
+      "reason": "Hoyos c12.2"
+    },
+    {
+      "beat": "ende-hasdrubal",
+      "n": 2,
+      "text": "Er verlässt sich darauf, dass die Legionen in Italien mit Hasdrubal fertigwerden.",
+      "verdict": "supported",
+      "reason": "Hoyos c12.2"
+    },
+    {
+      "beat": "ende-hasdrubal",
+      "n": 3,
+      "text": "Irrt er sich, dann stehen dort bald zwei Brüder, und Rom muss gegen beide zugleich kämpfen.",
+      "verdict": "supported",
+      "reason": "Hoyos c12.2, Livy 21.22 [2], Polybius 3.33 [6]"
+    }
+  ]
+}

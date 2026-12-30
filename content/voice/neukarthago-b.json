@@ -1,0 +1,229 @@
+{
+  "script": "neukarthago-b",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats neukarthago-b, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/neukarthago-b/ (outside git).",
+  "beats": [
+    {
+      "id": "auftakt-ufer",
+      "text": "Am Rand einer Lagune an der spanischen Küste stehen fünfhundert Römer mit Leitern und warten. Auf der anderen Seite des Wassers steigt die Mauer der Stadt auf, in der das meiste Geld der Karthager in Spanien liegt. Von der Landseite dringt der Lärm einer Schlacht herüber, die für die Angreifer bisher schlecht verläuft.",
+      "spoken": "Am Rand einer Lagune an der spanischen Küste stehen fünfhundert Römer mit Leitern und warten. Auf der anderen Seite des Wassers steigt die Mauer der Stadt auf, in der das meiste Geld der Karthager in Spanien liegt. Von der Landseite dringt der Lärm einer Schlacht herüber, die für die Angreifer bisher schlecht verläuft.",
+      "seconds": 16.767
+    },
+    {
+      "id": "auftakt-wasser",
+      "text": "Niemand auf der Mauer achtet auf diese Männer, denn vor ihnen liegt Wasser, und durch Wasser kann man keine Stadt stürmen. Aber Scipio, der sie hier aufgestellt hat, weiß, worauf sie warten.",
+      "spoken": "Niemand auf der Mauer achtet auf diese Männer, denn vor ihnen liegt Wasser, und durch Wasser kann man keine Stadt stürmen. Aber Scipio, der sie hier aufgestellt hat, weiß, worauf sie warten.",
+      "seconds": 8.955
+    },
+    {
+      "id": "titel",
+      "text": "Folge neunzehn: Neukarthago.",
+      "spoken": "Folge neunzehn: Neukarthago.",
+      "seconds": 1.96
+    },
+    {
+      "id": "marsch-geheim",
+      "text": "Im Frühjahr 209 vor Christus führt der junge Scipio sein Heer über den Ebro nach Süden. Fünfundzwanzigtausend Mann zu Fuß und zweitausendfünfhundert Reiter folgen ihm, und keiner von ihnen weiß, wohin. Einige raten ihm, das nächste der drei karthagischen Heere anzugreifen, solange sie weit voneinander entfernt sind. Er lehnt ab, weil ein Angriff auf eines von ihnen die anderen herbeirufen könnte.",
+      "spoken": "Im Frühjahr 209 vor Christus führt der junge Scipio sein Heer über den Ebro nach Süden. Fünfundzwanzigtausend Mann zu Fuß und zweitausendfünfhundert Reiter folgen ihm, und keiner von ihnen weiß, wohin. Einige raten ihm, das nächste der drei karthagischen Heere anzugreifen, solange sie weit voneinander entfernt sind. Er lehnt ab, weil ein Angriff auf eines von ihnen die anderen herbeirufen könnte.",
+      "seconds": 21.355
+    },
+    {
+      "id": "marsch-einsatz",
+      "text": "Was er selbst vorhat, ist nicht weniger kühn. Er hat fast alles bei sich, was Rom in Spanien an Soldaten besitzt, und im Norden bleiben nur dreitausend Mann zu Fuß und dreihundert Reiter zurück. Sein Vater und sein Onkel sind in diesem Land geschlagen worden und gefallen. Und noch immer hat der Feind drei Heere in Spanien.",
+      "spoken": "Was er selbst vorhat, ist nicht weniger kühn. Er hat fast alles bei sich, was Rom in Spanien an Soldaten besitzt, und im Norden bleiben nur dreitausend Mann zu Fuß und dreihundert Reiter zurück. Sein Vater und sein Onkel sind in diesem Land geschlagen worden und gefallen. Und noch immer hat der Feind drei Heere in Spanien.",
+      "seconds": 16.503
+    },
+    {
+      "id": "marsch-laelius",
+      "text": "Allein Laelius kennt das Ziel. Er fährt mit der Flotte an der Küste entlang und muss die Schiffe so führen, dass sie im selben Augenblick ankommen wie das Heer. Sie sind auch die Rückversicherung. Wenn der Angriff scheitert, kann Scipio seine Männer über das Meer retten.",
+      "spoken": "Allein Laelius kennt das Ziel. Er fährt mit der Flotte an der Küste entlang und muss die Schiffe so führen, dass sie im selben Augenblick ankommen wie das Heer. Sie sind auch die Rückversicherung. Wenn der Angriff scheitert, kann Scipio seine Männer über das Meer retten.",
+      "seconds": 12.886
+    },
+    {
+      "id": "marsch-tage",
+      "text": "Am siebten Tag stehen Heer und Flotte vor Neukarthago. Für den Weg vom Ebro sind sieben Tage kaum zu schaffen, und vielleicht hat er länger gedauert. Sicher ist, dass die Römer unerwartet auftauchen und dass keines der drei Heere in der Nähe ist.",
+      "spoken": "Am siebten Tag stehen Heer und Flotte vor Neukarthago. Für den Weg vom Ebro sind sieben Tage kaum zu schaffen, und vielleicht hat er länger gedauert. Sicher ist, dass die Römer unerwartet auftauchen und dass keines der drei Heere in der Nähe ist.",
+      "seconds": 12.472
+    },
+    {
+      "id": "stadt-lage",
+      "text": "Die Stadt liegt auf einem Hügel, der wie eine Halbinsel ins Wasser ragt. Im Osten und im Süden umgibt sie das Meer, im Westen und zum Teil auch im Norden die Lagune. Mit dem Festland ist sie nur durch einen Streifen Land verbunden, der ungefähr dreihundertsiebzig Meter breit ist. Wer trockenen Fußes an die Stadt heran will, muss über diesen Streifen.",
+      "spoken": "Die Stadt liegt auf einem Hügel, der wie eine Halbinsel ins Wasser ragt. Im Osten und im Süden umgibt sie das Meer, im Westen und zum Teil auch im Norden die Lagune. Mit dem Festland ist sie nur durch einen Streifen Land verbunden, der ungefähr dreihundertsiebzig Meter breit ist. Wer trockenen Fußes an die Stadt heran will, muss über diesen Streifen.",
+      "seconds": 17.727
+    },
+    {
+      "id": "stadt-schatz",
+      "text": "Für die Karthager ist sie Burg, Schatzkammer und Waffenlager zugleich. Hier liegt das Geld, mit dem sie ihre Söldner bezahlen. Von Afrika kommt man auf dem Meer bequem hierher. Und hier leben die Geiseln aus den vornehmen Familien Spaniens, und wer sie in der Hand hat, dem werden nach Scipios Rechnung auch ihre Völker gehorchen.",
+      "spoken": "Für die Karthager ist sie Burg, Schatzkammer und Waffenlager zugleich. Hier liegt das Geld, mit dem sie ihre Söldner bezahlen. Von Afrika kommt man auf dem Meer bequem hierher. Und hier leben die Geiseln aus den vornehmen Familien Spaniens, und wer sie in der Hand hat, dem werden nach Scipios Rechnung auch ihre Völker gehorchen.",
+      "seconds": 15.64
+    },
+    {
+      "id": "stadt-mago",
+      "text": "Ein Offizier namens Mago befehligt die Stadt, und er hat nur tausend Soldaten. Die Hälfte seiner Leute lässt er in der Burg, die übrigen stellt er auf den Hügel im Osten. Dazu bewaffnet er zweitausend kräftige Bürger mit allem, was er in der Stadt findet, und schickt sie an das Tor zum Festland. Die anderen Einwohner, Handwerker und Fischer, sollen auf der Mauer helfen, so gut sie können.",
+      "spoken": "Ein Offizier namens Mago befehligt die Stadt, und er hat nur tausend Soldaten. Die Hälfte seiner Leute lässt er in der Burg, die übrigen stellt er auf den Hügel im Osten. Dazu bewaffnet er zweitausend kräftige Bürger mit allem, was er in der Stadt findet, und schickt sie an das Tor zum Festland. Die anderen Einwohner, Handwerker und Fischer, sollen auf der Mauer helfen, so gut sie können.",
+      "seconds": 20.033
+    },
+    {
+      "id": "stadt-hoffnung",
+      "text": "Aber die Mauern sind hoch, und je länger eine Belagerung dauert, desto eher kann Hilfe kommen.",
+      "spoken": "Aber die Mauern sind hoch, und je länger eine Belagerung dauert, desto eher kann Hilfe kommen.",
+      "seconds": 4.451
+    },
+    {
+      "id": "rede-spanien",
+      "text": "Vor dem Sturm erfahren endlich auch die Soldaten, wozu sie hier sind. Ihr werdet die Mauern einer einzigen Stadt angreifen, sagt Scipio, aber in dieser einen Stadt erobert ihr ganz Spanien. Wer zuerst oben auf der Mauer steht, dem verspricht er eine Krone aus Gold.",
+      "spoken": "Vor dem Sturm erfahren endlich auch die Soldaten, wozu sie hier sind. Ihr werdet die Mauern einer einzigen Stadt angreifen, sagt Scipio, aber in dieser einen Stadt erobert ihr ganz Spanien. Wer zuerst oben auf der Mauer steht, dem verspricht er eine Krone aus Gold.",
+      "seconds": 13.466
+    },
+    {
+      "id": "rede-traum",
+      "text": "Dann sagt er noch etwas. Der Meeresgott sei ihm im Schlaf erschienen und habe ihm diesen Plan eingegeben, und wenn es so weit ist, werde er ihnen helfen, und zwar so, dass alle es sehen. Vielleicht glaubt er selbst an seinen Traum. Seine Soldaten sind nach dieser Rede jedenfalls voller Eifer.",
+      "spoken": "Dann sagt er noch etwas. Der Meeresgott sei ihm im Schlaf erschienen und habe ihm diesen Plan eingegeben, und wenn es so weit ist, werde er ihnen helfen, und zwar so, dass alle es sehen. Vielleicht glaubt er selbst an seinen Traum. Seine Soldaten sind nach dieser Rede jedenfalls voller Eifer.",
+      "seconds": 13.332
+    },
+    {
+      "id": "ausfall-morgen",
+      "text": "Am nächsten Morgen umstellt Laelius die Stadt vom Meer her mit Schiffen voller Wurfgeschosse. Auf dem Landstreifen stehen zweitausend der stärksten Römer mit den Leiterträgern bereit. Doch als die Trompeten zum Angriff blasen, geht das Tor von innen auf, und Magos bewaffnete Bürger stürmen heraus.",
+      "spoken": "Am nächsten Morgen umstellt Laelius die Stadt vom Meer her mit Schiffen voller Wurfgeschosse. Auf dem Landstreifen stehen zweitausend der stärksten Römer mit den Leiterträgern bereit. Doch als die Trompeten zum Angriff blasen, geht das Tor von innen auf, und Magos bewaffnete Bürger stürmen heraus.",
+      "seconds": 15.929
+    },
+    {
+      "id": "ausfall-falle",
+      "text": "Mago hofft, die Römer zu überraschen und in Panik zu versetzen. Scipio aber hat damit gerechnet und seine Männer absichtlich dicht am eigenen Lager stehen lassen. So müssen die Bürger weit herauskommen, und durch das eine Tor kommen sie nur langsam nach. Die Römer dagegen haben ihre Verstärkung direkt hinter sich.",
+      "spoken": "Mago hofft, die Römer zu überraschen und in Panik zu versetzen. Scipio aber hat damit gerechnet und seine Männer absichtlich dicht am eigenen Lager stehen lassen. So müssen die Bürger weit herauskommen, und durch das eine Tor kommen sie nur langsam nach. Die Römer dagegen haben ihre Verstärkung direkt hinter sich.",
+      "seconds": 15.609
+    },
+    {
+      "id": "ausfall-tor",
+      "text": "Eine Zeit lang hält sich der Kampf die Waage, weil auf beiden Seiten die Besten stehen. Dann drückt die Masse der Römer die Bürger zurück, und sie fliehen alle auf einmal zu dem einen Tor. Im Gedränge werden mehr von ihnen zu Tode getreten, als im Kampf gefallen sind. Der Schreck ist so groß, dass sogar die Wachen von der Mauer weglaufen, und die Römer stellen ihre Leitern auf, ohne dass jemand sie stört.",
+      "spoken": "Eine Zeit lang hält sich der Kampf die Waage, weil auf beiden Seiten die Besten stehen. Dann drückt die Masse der Römer die Bürger zurück, und sie fliehen alle auf einmal zu dem einen Tor. Im Gedränge werden mehr von ihnen zu Tode getreten, als im Kampf gefallen sind. Der Schreck ist so groß, dass sogar die Wachen von der Mauer weglaufen, und die Römer stellen ihre Leitern auf, ohne dass jemand sie stört.",
+      "seconds": 18.528
+    },
+    {
+      "id": "leitern-schilde",
+      "text": "Scipio ist überall zu sehen. Drei Männer mit großen Schilden begleiten ihn und decken ihn zur Mauer hin, damit er an der ganzen Front entlanggehen kann. So sieht er selbst, wo Hilfe gebraucht wird, und seine Soldaten sehen, dass er ihnen zusieht.",
+      "spoken": "Scipio ist überall zu sehen. Drei Männer mit großen Schilden begleiten ihn und decken ihn zur Mauer hin, damit er an der ganzen Front entlanggehen kann. So sieht er selbst, wo Hilfe gebraucht wird, und seine Soldaten sehen, dass er ihnen zusieht.",
+      "seconds": 12.509
+    },
+    {
+      "id": "leitern-hoehe",
+      "text": "Doch die Mauern sind höher, als die Leitern vertragen. Die kurzen reichen nicht hinauf, die langen brechen unter dem Gewicht der vielen Männer. Manchen wird in der Höhe schwindlig, und sie stürzen hinunter. Von den Zinnen werfen die Verteidiger Balken, die gleich eine ganze Reihe von Männern mitreißen. Für jeden, der fällt, steigt sofort der nächste auf.",
+      "spoken": "Doch die Mauern sind höher, als die Leitern vertragen. Die kurzen reichen nicht hinauf, die langen brechen unter dem Gewicht der vielen Männer. Manchen wird in der Höhe schwindlig, und sie stürzen hinunter. Von den Zinnen werfen die Verteidiger Balken, die gleich eine ganze Reihe von Männern mitreißen. Für jeden, der fällt, steigt sofort der nächste auf.",
+      "seconds": 16.876
+    },
+    {
+      "id": "leitern-rueckzug",
+      "text": "Als die Männer nicht mehr können, lässt Scipio zum Rückzug blasen. In der Stadt atmen sie auf. Mit Leitern, das wissen sie jetzt, ist ihre Mauer nicht zu nehmen, und für alles andere brauchen die Römer Zeit, in der eines der Heere eintreffen kann.",
+      "spoken": "Als die Männer nicht mehr können, lässt Scipio zum Rückzug blasen. In der Stadt atmen sie auf. Mit Leitern, das wissen sie jetzt, ist ihre Mauer nicht zu nehmen, und für alles andere brauchen die Römer Zeit, in der eines der Heere eintreffen kann.",
+      "seconds": 11.809
+    },
+    {
+      "id": "zweiter-ansturm",
+      "text": "Aber sie haben sich zu früh gefreut. Scipio schickt ausgeruhte Truppen gegen das Tor und die Landseite und gibt ihnen noch mehr Leitern mit als zuvor, bis fast die ganze Mauer voller Männer ist. In der Stadt gehen die Wurfgeschosse aus, und die vielen Toten nehmen den Verteidigern den Mut. Trotzdem halten sie noch stand.",
+      "spoken": "Aber sie haben sich zu früh gefreut. Scipio schickt ausgeruhte Truppen gegen das Tor und die Landseite und gibt ihnen noch mehr Leitern mit als zuvor, bis fast die ganze Mauer voller Männer ist. In der Stadt gehen die Wurfgeschosse aus, und die vielen Toten nehmen den Verteidigern den Mut. Trotzdem halten sie noch stand.",
+      "seconds": 15.395
+    },
+    {
+      "id": "zweiter-zweck",
+      "text": "Für Scipio kostet dieser zweite Angriff viele Leben, und er nimmt es in Kauf. Er lenkt damit alle Augen auf die Landseite. Auf der anderen Seite, wo die Mauer an der Lagune entlangläuft, steht inzwischen kein einziger Wächter mehr.",
+      "spoken": "Für Scipio kostet dieser zweite Angriff viele Leben, und er nimmt es in Kauf. Er lenkt damit alle Augen auf die Landseite. Auf der anderen Seite, wo die Mauer an der Lagune entlangläuft, steht inzwischen kein einziger Wächter mehr.",
+      "seconds": 12.102
+    },
+    {
+      "id": "ebbe-beginn",
+      "text": "Jetzt ist die Stunde gekommen, die er kennt und seine Soldaten nicht. Während auf den Leitern am heftigsten gekämpft wird, weicht das Wasser von den Rändern der Lagune zurück. Es strömt mit solcher Gewalt durch den Kanal ins Meer hinaus, dass alle, die nicht damit gerechnet haben, ihren Augen nicht trauen.",
+      "spoken": "Jetzt ist die Stunde gekommen, die er kennt und seine Soldaten nicht. Während auf den Leitern am heftigsten gekämpft wird, weicht das Wasser von den Rändern der Lagune zurück. Es strömt mit solcher Gewalt durch den Kanal ins Meer hinaus, dass alle, die nicht damit gerechnet haben, ihren Augen nicht trauen.",
+      "seconds": 13.954
+    },
+    {
+      "id": "ebbe-lauf",
+      "text": "Er gibt den fünfhundert Männern am Ufer Führer mit, und dann schickt er sie hinein. Sie laufen um die Wette durch den Sumpf. Drüben sieht das ganze Heer, wie das Meer seinen Leuten Platz macht, und alle denken an den Gott, der ihnen seine Hilfe versprochen hat. Mit neuem Mut rennen sie Schild an Schild an das Tor und schlagen mit Äxten auf die Bohlen ein.",
+      "spoken": "Er gibt den fünfhundert Männern am Ufer Führer mit, und dann schickt er sie hinein. Sie laufen um die Wette durch den Sumpf. Drüben sieht das ganze Heer, wie das Meer seinen Leuten Platz macht, und alle denken an den Gott, der ihnen seine Hilfe versprochen hat. Mit neuem Mut rennen sie Schild an Schild an das Tor und schlagen mit Äxten auf die Bohlen ein.",
+      "seconds": 16.766
+    },
+    {
+      "id": "ebbe-wind",
+      "text": "Bei Polybius weicht das Wasser dort gewöhnlich gegen Abend. Bei Livius ist es Mittag, und ein scharfer Nordwind hilft der Ebbe nach, bis das Wasser an manchen Stellen nur noch knapp über die Knie reicht. Bei Appian packt Scipio sogar selbst die erste Leiter, und seine Schildträger müssen ihn festhalten. Ob nun Wind oder Ebbe das Wasser vertrieben hat, wird sich wohl nie ganz klären lassen.",
+      "spoken": "Bei Polybius weicht das Wasser dort gewöhnlich gegen Abend. Bei Livius ist es Mittag, und ein scharfer Nordwind hilft der Ebbe nach, bis das Wasser an manchen Stellen nur noch knapp über die Knie reicht. Bei Appian packt Scipio sogar selbst die erste Leiter, und seine Schildträger müssen ihn festhalten. Ob nun Wind oder Ebbe das Wasser vertrieben hat, wird sich wohl nie ganz klären lassen.",
+      "seconds": 19.183
+    },
+    {
+      "id": "mauer-leer",
+      "text": "Die fünfhundert Männer erreichen die Mauer, stellen ihre Leitern an und steigen hinauf. Niemand hält sie auf. Von dort laufen sie, so schnell sie können, zu dem Tor, an dem gekämpft wird, und auch jetzt bemerkt sie keiner, weil alle nur nach vorn sehen. Erst als den Verteidigern Speere in den Rücken fliegen, begreifen sie, dass der Feind schon in der Stadt ist.",
+      "spoken": "Die fünfhundert Männer erreichen die Mauer, stellen ihre Leitern an und steigen hinauf. Niemand hält sie auf. Von dort laufen sie, so schnell sie können, zu dem Tor, an dem gekämpft wird, und auch jetzt bemerkt sie keiner, weil alle nur nach vorn sehen. Erst als den Verteidigern Speere in den Rücken fliegen, begreifen sie, dass der Feind schon in der Stadt ist.",
+      "seconds": 17.808
+    },
+    {
+      "id": "mauer-tor",
+      "text": "Die Römer schlagen von innen auf die Riegel ein, ihre Kameraden von außen auf die Türen, und das Tor gibt nach. Zur selben Zeit kommen auch auf der Landseite die ersten über die Mauer. Die Stadt ist verloren.",
+      "spoken": "Die Römer schlagen von innen auf die Riegel ein, ihre Kameraden von außen auf die Türen, und das Tor gibt nach. Zur selben Zeit kommen auch auf der Landseite die ersten über die Mauer. Die Stadt ist verloren.",
+      "seconds": 10.534
+    },
+    {
+      "id": "sieg-toeten",
+      "text": "Scipio lässt die meisten seiner Soldaten auf die Einwohner los. Nach römischem Brauch sollen sie jeden töten, dem sie begegnen, und noch nichts plündern. Wahrscheinlich soll das Schrecken verbreiten. Selbst für diese Zeit sind die Römer dabei besonders grausam, und dass sie vorher unter der Mauer gelitten haben, erklärt es zum Teil, aber es entschuldigt nichts.",
+      "spoken": "Scipio lässt die meisten seiner Soldaten auf die Einwohner los. Nach römischem Brauch sollen sie jeden töten, dem sie begegnen, und noch nichts plündern. Wahrscheinlich soll das Schrecken verbreiten. Selbst für diese Zeit sind die Römer dabei besonders grausam, und dass sie vorher unter der Mauer gelitten haben, erklärt es zum Teil, aber es entschuldigt nichts.",
+      "seconds": 17.054
+    },
+    {
+      "id": "sieg-burg",
+      "text": "Er selbst zieht mit tausend Mann zur Burg. Mago denkt zuerst an Widerstand. Als er aber sieht, dass die ganze Stadt in der Hand des Feindes ist, bittet er um sein Leben und übergibt die Burg. Jetzt erst kommt das Signal, mit dem Töten aufzuhören.",
+      "spoken": "Er selbst zieht mit tausend Mann zur Burg. Mago denkt zuerst an Widerstand. Als er aber sieht, dass die ganze Stadt in der Hand des Feindes ist, bittet er um sein Leben und übergibt die Burg. Jetzt erst kommt das Signal, mit dem Töten aufzuhören.",
+      "seconds": 12.585
+    },
+    {
+      "id": "sieg-krone",
+      "text": "Am nächsten Tag soll die Krone für den Ersten auf der Mauer vergeben werden, und zwei Männer melden sich, ein Zenturio und ein Mann von der Flotte. Soldaten und Matrosen stehen sich so erbittert gegenüber, dass sie beinahe aufeinander losgehen. Da beendet Scipio den Streit. Er wisse sicher, sagt er, dass beide im selben Augenblick oben gewesen sind, und jeder bekommt eine Krone.",
+      "spoken": "Am nächsten Tag soll die Krone für den Ersten auf der Mauer vergeben werden, und zwei Männer melden sich, ein Zenturio und ein Mann von der Flotte. Soldaten und Matrosen stehen sich so erbittert gegenüber, dass sie beinahe aufeinander losgehen. Da beendet Scipio den Streit. Er wisse sicher, sagt er, dass beide im selben Augenblick oben gewesen sind, und jeder bekommt eine Krone.",
+      "seconds": 18.642
+    },
+    {
+      "id": "gefangene-handwerker",
+      "text": "Dann entscheidet er über ungefähr zehntausend Gefangene, und er tut etwas, womit sie nach diesem Tag kaum rechnen konnten. Die Bürger und ihre Familien lässt er nach Hause gehen. Zweitausend Handwerker werden Sklaven des römischen Staates, doch wenn sie gute Arbeit leisten, sollen sie nach dem Sieg über Karthago frei sein. Die einen sind ihm dankbar, und die anderen haben einen Grund, für Roms Sieg zu arbeiten.",
+      "spoken": "Dann entscheidet er über ungefähr zehntausend Gefangene, und er tut etwas, womit sie nach diesem Tag kaum rechnen konnten. Die Bürger und ihre Familien lässt er nach Hause gehen. Zweitausend Handwerker werden Sklaven des römischen Staates, doch wenn sie gute Arbeit leisten, sollen sie nach dem Sieg über Karthago frei sein. Die einen sind ihm dankbar, und die anderen haben einen Grund, für Roms Sieg zu arbeiten.",
+      "seconds": 20.68
+    },
+    {
+      "id": "gefangene-kinder",
+      "text": "Danach ruft er die Geiseln, mehr als dreihundert Menschen, darunter auch Kinder. Die Kinder holt er einzeln zu sich, streicht ihnen über den Kopf und sagt, dass sie keine Angst haben müssen, weil sie bald ihre Eltern wiedersehen. Mädchen schenkt er Ohrringe und Armbänder, jungen Männern Dolche und Schwerter. Und die anderen sollen nach Hause schreiben, dass Rom sie freilässt, wenn ihre Familien auf seine Seite kommen.",
+      "spoken": "Danach ruft er die Geiseln, mehr als dreihundert Menschen, darunter auch Kinder. Die Kinder holt er einzeln zu sich, streicht ihnen über den Kopf und sagt, dass sie keine Angst haben müssen, weil sie bald ihre Eltern wiedersehen. Mädchen schenkt er Ohrringe und Armbänder, jungen Männern Dolche und Schwerter. Und die anderen sollen nach Hause schreiben, dass Rom sie freilässt, wenn ihre Familien auf seine Seite kommen.",
+      "seconds": 20.31
+    },
+    {
+      "id": "gefangene-frau",
+      "text": "Eine ältere Frau fällt vor ihm auf die Knie. Sie ist die Frau des Mandonius, dessen Bruder ein König der Ilergeten ist, und sie bittet ihn, besser für die Frauen zu sorgen, als die Karthager es getan haben. Scipio denkt, dass ihnen etwas zu essen fehlt. Du verstehst mich nicht, sagt sie. Da sieht er die jungen Frauen an und begreift, wovor sie sich fürchten, und ihm kommen die Tränen. Er werde sie beschützen, verspricht er, wie seine eigenen Schwestern und Töchter.",
+      "spoken": "Eine ältere Frau fällt vor ihm auf die Knie. Sie ist die Frau des Mandonius, dessen Bruder ein König der Ilergeten ist, und sie bittet ihn, besser für die Frauen zu sorgen, als die Karthager es getan haben. Scipio denkt, dass ihnen etwas zu essen fehlt. Du verstehst mich nicht, sagt sie. Da sieht er die jungen Frauen an und begreift, wovor sie sich fürchten, und ihm kommen die Tränen. Er werde sie beschützen, verspricht er, wie seine eigenen Schwestern und Töchter.",
+      "seconds": 22.987
+    },
+    {
+      "id": "gefangene-braut",
+      "text": "Als seine Leute ihm ein besonders schönes Mädchen bringen, gibt er es bei Polybius einfach dem Vater zurück. Livius erzählt mehr. Bei ihm ist sie mit Allucius verlobt, einem Fürsten der Keltiberer, und Scipio lässt ihn holen und gibt ihm seine Braut unberührt wieder. Das Gold, mit dem ihre Eltern sie freikaufen wollen, schenkt er dem Paar zur Hochzeit. Dafür verlangt er nur, dass Allucius ein Freund Roms wird, und nach wenigen Tagen kehrt dieser mit vierzehnhundert Reitern zurück.",
+      "spoken": "Als seine Leute ihm ein besonders schönes Mädchen bringen, gibt er es bei Polybius einfach dem Vater zurück. Livius erzählt mehr. Bei ihm ist sie mit Allucius verlobt, einem Fürsten der Keltiberer, und Scipio lässt ihn holen und gibt ihm seine Braut unberührt wieder. Das Gold, mit dem ihre Eltern sie freikaufen wollen, schenkt er dem Paar zur Hochzeit. Dafür verlangt er nur, dass Allucius ein Freund Roms wird, und nach wenigen Tagen kehrt dieser mit vierzehnhundert Reitern zurück.",
+      "seconds": 23.213
+    },
+    {
+      "id": "folge-karthago",
+      "text": "Karthagos Feldherren verschweigen den Verlust, solange es geht. Dann reden sie ihn klein. Eine einzige Stadt sei an einem einzigen Tag beinahe gestohlen worden, von einem überheblichen jungen Mann, der bald an das Schicksal seiner Familie denken werde. Aber sie wissen selbst sehr gut, wie viel Kraft ihnen seit diesem Tag fehlt.",
+      "spoken": "Karthagos Feldherren verschweigen den Verlust, solange es geht. Dann reden sie ihn klein. Eine einzige Stadt sei an einem einzigen Tag beinahe gestohlen worden, von einem überheblichen jungen Mann, der bald an das Schicksal seiner Familie denken werde. Aber sie wissen selbst sehr gut, wie viel Kraft ihnen seit diesem Tag fehlt.",
+      "seconds": 15.447
+    },
+    {
+      "id": "folge-spanien",
+      "text": "Verloren haben sie den größten Teil ihres Geldes und ihrer Waffen, dazu ihre Geiseln und einen Hafen, wie es in Spanien kaum einen zweiten gibt. Damit hat Scipio sie auf einen Schlag aus dem Osten Spaniens vertrieben, und immer mehr spanische Völker und Fürsten gehen zu ihm über.",
+      "spoken": "Verloren haben sie den größten Teil ihres Geldes und ihrer Waffen, dazu ihre Geiseln und einen Hafen, wie es in Spanien kaum einen zweiten gibt. Damit hat Scipio sie auf einen Schlag aus dem Osten Spaniens vertrieben, und immer mehr spanische Völker und Fürsten gehen zu ihm über.",
+      "seconds": 14.107
+    },
+    {
+      "id": "folge-rom",
+      "text": "In Rom aber bekommen die Konsuln etwas zu hören, das sie erschreckt. Dreißig Kolonien hat Rom in Italien, und seit fast zehn Jahren schicken sie Männer und Geld für den Krieg gegen Hannibal. Jetzt erklären zwölf von ihnen den Konsuln ins Gesicht, dass sie nichts mehr geben können. Und Rom muss fürchten, dass andere ihnen folgen.",
+      "spoken": "In Rom aber bekommen die Konsuln etwas zu hören, das sie erschreckt. Dreißig Kolonien hat Rom in Italien, und seit fast zehn Jahren schicken sie Männer und Geld für den Krieg gegen Hannibal. Jetzt erklären zwölf von ihnen den Konsuln ins Gesicht, dass sie nichts mehr geben können. Und Rom muss fürchten, dass andere ihnen folgen.",
+      "seconds": 16.59
+    }
+  ]
+}
