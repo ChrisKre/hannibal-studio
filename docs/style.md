@@ -8,6 +8,14 @@ Each row says where it stands:
 - **Proposal**: a number from the pictures that the owner has seen but not fixed. It holds until someone brings a better one.
 - **Open**: not clear yet. Do not build on it.
 
+## The target
+
+**Decided** (owner, 30 December 2026, [decisions](decisions.md#the-look)): this is where the picture of every war series is going. **It is not built yet**: the studio still draws what the rest of this page describes, and the workshops of [#773](https://github.com/ChrisKre/hannibal-studio/issues/773) lead there.
+
+![The target: low warm sun on the fight at the Rhône, long shadows, dark land around it, one column of smoke](style/target.jpg)
+
+A trial of the renderer drew it from the Rhône scene, second 351; the three signs were added for the trial. Still weak in it: the elephants in the dark, and the blue of the Gauls, which the warm light turns grey. The trial's code is in commit `52afba4e`, a starting point for the workshops.
+
 ## The block style
 
 **One set of numbers, one drawing kit.** Colours, light, camera, sizes and marks are in `data/block-style.json`. Every new picture in this look is drawn with the kit in `scratch/blocks/` ([how](../scratch/blocks/README.md)), which takes its numbers from there. Nobody starts a map, a ground or a set of troops of their own; what is missing is added to the kit.

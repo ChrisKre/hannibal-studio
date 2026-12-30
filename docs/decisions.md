@@ -58,6 +58,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - A block means troops, a round piece means one person, a portrait square means a main character. Hannibal rides with eight small guards, four on wide maps; the guard is a guess and marked as one. There are no standards, but for the commander's banner on the campaign map. [26 Dec][26b] [27 Dec][27b] [29 Dec][29a]
 - The light follows the hour that the story names; without a source for the hour it is marked as a guess. [7 Dec][7f]
 - **The book style covers everything that tells:** signs, date, chapter and caption. Its headings are easy to read and in dark ink, because red belongs to Rome. Names on the map stay in Cinzel. The other sign styles stay available. [30 Dec][30look] [7 Dec][7f]
+- **The target look of every war series is the low sun:** warm light on the fight, long shadows, dark land around it, on a richer ground, river, smoke and fire ([picture](style.md#the-target)). The workshops work towards it. [30 Dec][30target]
 - **Light is worked on first,** then terrain and trees, water, the signs and cards, fire and fog, cities and camps: every colour is judged in the light. [30 Dec][30look]
 
 ## The campaign map
@@ -185,6 +186,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 [29u]: decisions/2026-12.md#29-december-2026-1726-carved-stone-and-the-medieval-book
 [29s]: decisions/2026-12.md#29-december-2026-1654-build-the-map-tools-in-a-look-that-can-be-switched
 [29m]: decisions/2026-12.md#29-december-2026-midday-men-beside-their-commander-on-the-map-over-time
+[30target]: decisions/2026-12.md#30-december-2026-1834-the-low-sun-is-the-target-look
 [30look]: decisions/2026-12.md#30-december-2026-1751-one-hand-for-the-whole-picture-light-first
 [30h]: decisions/2026-12.md#30-december-2026-1252-all-episodes-are-told-in-the-new-style
 [30blueprint]: decisions/2026-12.md#30-december-2026-1235-map-films-are-told-as-an-investigation
