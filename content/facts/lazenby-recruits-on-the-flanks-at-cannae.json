@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby supposes that at Cannae the most seasoned Roman troops stood in the centre and the new levies on either side of them, which may help to explain why Hannibal's encirclement succeeded",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p80"
+    }
+  ],
+  "hook": "Who stood where the trap closed?",
+  "status": "compared",
+  "compared": {
+    "hash": "721320931c0ed6371a0decc68e0fe3be819b440d872ebd11ec7cd401c5b44e08"
+  }
+}

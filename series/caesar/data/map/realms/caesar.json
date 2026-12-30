@@ -1,0 +1,105 @@
+{
+  "about": "Realms of the Caesar series (format and rules: docs/features/map-and-terrain/formats.md, src/map/realms.ts). So far only the Roman province beyond the Alps, for the beats feuer-mehl and grenze-rhone of Die Auswanderer. Northern Italy, Italy and Roman Spain were Roman too and are not coloured yet.",
+  "campaign": "caesar",
+  "sides": {
+    "rome": "rome"
+  },
+  "areas": [
+    {
+      "id": "province",
+      "name": "Römische Provinz",
+      "begins": {
+        "holder": "rome",
+        "kind": "ruled",
+        "facts": [
+          "two-ways-out",
+          "caesar-leaves-his-province"
+        ]
+      },
+      "why": "The province Caesar calls ours, from Geneva to the Pyrenees. Only the Rhône at Geneva is named as its edge by a fact; everything else is a reading from the peoples and towns he counts to it (the Allobroges, Vocontii, Helvii, Tolosa, Narbo). Along Lake Geneva the free points run through the lake and its shore is the edge.",
+      "open": "Wie weit die Allobroger jenseits der Rhone reichten, wo die Grenze in den Alpen und um Tolosa lief, und welches Land der freien Stadt Massalia gehörte.",
+      "outline": [
+        {
+          "line": "rhone-geneva",
+          "edge": "firm"
+        },
+        {
+          "line": "rhone-lyon",
+          "edge": "approximate"
+        },
+        {
+          "line": "rhone-vienne",
+          "edge": "approximate"
+        },
+        {
+          "line": "cevennes",
+          "edge": "approximate"
+        },
+        {
+          "line": "tolosa",
+          "edge": "approximate"
+        },
+        {
+          "line": "pyrenees",
+          "edge": "approximate"
+        },
+        {
+          "sea": [
+            [
+              3.6,
+              42.6
+            ],
+            [
+              4.2,
+              42.9
+            ],
+            [
+              6.2,
+              42.6
+            ],
+            [
+              7.3,
+              43.3
+            ]
+          ]
+        },
+        {
+          "line": "alps-west",
+          "edge": "approximate"
+        },
+        {
+          "sea": [
+            [
+              6.8,
+              46.39
+            ],
+            [
+              6.7,
+              46.45
+            ],
+            [
+              6.5,
+              46.45
+            ],
+            [
+              6.33,
+              46.4
+            ],
+            [
+              6.24,
+              46.32
+            ],
+            [
+              6.19,
+              46.25
+            ],
+            [
+              6.144,
+              46.202
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

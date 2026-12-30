@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby calls the massacre in the chief town of the Taurini a calculated act of terror: with it Hannibal soon won the submission of the tribes nearby while his own forces were still weak",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p49"
+    }
+  ],
+  "hook": "A massacre as a message to the neighbours",
+  "status": "compared",
+  "compared": {
+    "hash": "209dce4a2dccb62bdf51f396df227e07171ff867ca193bdc7089fbf259919751"
+  }
+}

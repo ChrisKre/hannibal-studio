@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby calls the battle of the Ticinus no more than a cavalry skirmish, but says it already showed Hannibal's favourite tactic: to pin the enemy's centre and attack his flanks and rear",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p53"
+    }
+  ],
+  "hook": "A small fight shows Hannibal's favourite trick",
+  "status": "compared",
+  "compared": {
+    "hash": "1efb960f67bcfbb87ad3cf688e3f924596a28a82be37c36edc00143baf8e1fcc"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "title": "Vorspann C: Dein Dorf",
+  "language": "de",
+  "beats": [
+    {
+      "id": "du-herbst",
+      "text": "Stell dir vor, du wohnst in Dobristroh. Das ist ein Dorf im Kreis Calau, und es ist Herbst 1937.",
+      "see": "Fog over fields, a village street, smoke from a chimney. Sound: a cart, a church bell",
+      "facts": [
+        "dobristroh-freienhufen"
+      ]
+    },
+    {
+      "id": "du-namen",
+      "text": "Irgendwo reden Leute über dein Ortsschild. Hirschfeld wäre möglich. Oder Hirschgrube. Oder Braunheide.",
+      "see": "A closed door with light under it; name after name is typed and struck out. Sound: muffled voices, a typewriter",
+      "facts": [
+        "dobristroh-freienhufen"
+      ]
+    },
+    {
+      "id": "du-zeitung",
+      "text": "In der Zeitung liest du davon vielleicht nichts. Solche Pläne sollen geheim bleiben.",
+      "see": "A newspaper on the kitchen table, a hand turns the page",
+      "facts": [
+        "renaming-kept-secret"
+      ]
+    },
+    {
+      "id": "du-schild",
+      "text": "Und dann heißt dein Dorf Freienhufen.",
+      "see": "A hammer, two screws, a new sign. Two seconds without speech",
+      "facts": [
+        "dobristroh-freienhufen"
+      ]
+    },
+    {
+      "id": "du-antwort",
+      "text": "Stell dir das einmal vor. Deine Haustür ist dieselbe, und deine Nachbarn sind dieselben. Aber wenn dich jemand fragt, woher du kommst, dann stimmt deine Antwort nicht mehr.",
+      "see": "The street as before; at its end the new sign. Sound: the bell again",
+      "without_fact": "guess"
+    },
+    {
+      "id": "du-tausende",
+      "text": "Dobristroh ist nicht allein. Im Osten des Deutschen Reichs verschwinden damals Tausende Ortsnamen.",
+      "see": "From the one village up to the night map; the lamps go out",
+      "facts": [
+        "dobristroh-freienhufen",
+        "renamed-in-the-reich"
+      ]
+    },
+    {
+      "id": "du-frage",
+      "text": "Wer nimmt einem Dorf seinen Namen? Und was hat der alte Name verbrochen?",
+      "see": "One dark sign. Three seconds without speech, then the title",
+      "without_fact": "question"
+    }
+  ]
+}

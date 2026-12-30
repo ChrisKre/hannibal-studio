@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby calls the fight at sea in the First Punic War the greatest naval war in ancient history; at its end Rome was the strongest naval state in the Mediterranean",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p19"
+    }
+  ],
+  "hook": "The greatest naval war of antiquity",
+  "status": "compared",
+  "compared": {
+    "hash": "68505bd991d5ec485c083ee16163b99036b1127aed2d770d89379b9bb26b791e"
+  }
+}

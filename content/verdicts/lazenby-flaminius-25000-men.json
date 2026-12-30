@@ -1,0 +1,9 @@
+{
+  "fact": "lazenby-flaminius-25000-men",
+  "hash": "54b9f91ee99dd52d00473cce852c442ecab58c9031f786d2b4f197c6b92a0bab",
+  "verdict": "supported",
+  "reason": "p61 derives some 25,000 men from Livy's figures after Fabius Pictor and doubts that the terrain could hold many more.",
+  "by": "fact-verifier",
+  "date": "2026-12-30",
+  "doubted": true
+}

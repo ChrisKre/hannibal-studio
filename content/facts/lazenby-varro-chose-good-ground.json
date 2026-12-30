@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby gives Varro credit for the battlefield at Cannae: on the right bank the ground rises from the sea, with a ridge along the river, and so it offered the foot soldiers more hope than the plain on the left bank",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p79"
+    }
+  ],
+  "hook": "The loser of Cannae had picked his ground well",
+  "status": "compared",
+  "compared": {
+    "hash": "0a3b68cc96c6cf785fc97b7edcdb6a6eef7b59c59fd18b23adf20f837b30252a"
+  }
+}

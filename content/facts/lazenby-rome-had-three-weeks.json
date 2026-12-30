@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby thinks Hannibal could not have won the war by marching on Rome after Cannae: the city was over 400 kilometres away, at twenty kilometres a day the army needed three weeks, and that was ample time to organize the defence",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p85"
+    }
+  ],
+  "hook": "Three weeks of warning for Rome",
+  "status": "compared",
+  "compared": {
+    "hash": "b99a826cc0a00dd61bea830ea1dc21d329379b51a5b5baa84ad0a20be6d48ba1"
+  }
+}

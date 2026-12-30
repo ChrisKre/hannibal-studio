@@ -1,0 +1,15 @@
+{
+  "claim": "A higher officer of the border troops and the head of the district police office took part in the meeting of 90 people of Rüterberg on 8 November 1989. Hans Rasenberger, head of the village club, handed out a paper there: the village should take the original form of Swiss democracy as its model and so be able to make its own laws. All agreed, not suspecting that the border would be opened in Berlin the next day",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "rueterberg-planet-wissen"
+    }
+  ],
+  "when": "8 November 1989",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "a852d7c3e3dd527f6fd627e9ed595f307e3e39e38b6bb285732d8dfdc77ae591"
+  }
+}

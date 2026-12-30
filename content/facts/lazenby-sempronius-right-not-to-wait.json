@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby thinks it arguable that Sempronius was right not to wait: he probably had more foot soldiers than Hannibal, 36,000 to 29,000 if Polybius's figures are about right, and there was much to be said for trying to crush Hannibal before more Celts joined him",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p58"
+    }
+  ],
+  "hook": "Was the hasty consul right after all?",
+  "status": "compared",
+  "compared": {
+    "hash": "5e49daf91c2c81397137618fc0c6c046bed054bc708a684448c4dce52a9f4c37"
+  }
+}

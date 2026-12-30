@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby finds a loss of about 20,000 foot and 1,000 horse between New Carthage and the Pyrenees very high; he points out that Polybius does not name Hannibal's inscription as his source for these figures, as he does for others",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p34"
+    }
+  ],
+  "hook": "Did Hannibal really lose twenty thousand men before Gaul?",
+  "status": "compared",
+  "compared": {
+    "hash": "3f3fc6888825997bd6675f9e3bd86f1f2115b2be7fa69ec1983826788d7ffce3"
+  }
+}

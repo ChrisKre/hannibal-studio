@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby says the elephants with which Livy has Hannibal fight at Casilinum are almost certainly unhistorical: all but one of the first ones had died in the winter of 218, and the new ones reached him only in 215",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p92"
+    }
+  ],
+  "hook": "Elephants that were almost certainly not there",
+  "status": "compared",
+  "compared": {
+    "hash": "5a06f63e3d8198b0cdd93db30b7bb0a5a2f372c291f9d9f6d01c4d82d2f37a02"
+  }
+}

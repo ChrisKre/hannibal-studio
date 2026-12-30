@@ -1,0 +1,235 @@
+{
+  "script": "alpenuebergang-a",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats alpenuebergang-a, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/alpenuebergang-a/ (outside git).",
+  "beats": [
+    {
+      "id": "insel-brueder",
+      "text": "Nach vier Tagesmärschen erreicht Hannibal ein fruchtbares, dicht besiedeltes Land zwischen zwei Flüssen, das die Insel genannt wird. Dort stehen sich zwei Brüder mit ihren Heeren gegenüber, weil jeder von ihnen herrschen will. Der ältere bittet Hannibal um Hilfe, und Hannibal sieht, wie viel ihm dieser Streit gerade jetzt nützen kann.",
+      "spoken": "Nach vier Tagesmärschen erreicht Hannibal ein fruchtbares, dicht besiedeltes Land zwischen zwei Flüssen, das die Insel genannt wird. Dort stehen sich zwei Brüder mit ihren Heeren gegenüber, weil jeder von ihnen herrschen will. Der ältere bittet Hannibal um Hilfe, und Hannibal sieht, wie viel ihm dieser Streit gerade jetzt nützen kann.",
+      "seconds": 15.996
+    },
+    {
+      "id": "insel-lohn",
+      "text": "Er hilft dem älteren, den jüngeren zu vertreiben, und der Sieger zeigt sich dankbar. Das Heer bekommt reichlich Vorräte und neue Waffen für die alten, und die meisten Männer erhalten Kleidung und Stiefel, die ihnen in den Bergen noch sehr helfen werden. Vor ihnen liegt jetzt das Land der Allobroger, eines gallischen Volkes, und die Karthager fürchten diesen Weg. Deshalb begleitet der Sieger sie mit seinem eigenen Heer und deckt ihnen den Rücken.",
+      "spoken": "Er hilft dem älteren, den jüngeren zu vertreiben, und der Sieger zeigt sich dankbar. Das Heer bekommt reichlich Vorräte und neue Waffen für die alten, und die meisten Männer erhalten Kleidung und Stiefel, die ihnen in den Bergen noch sehr helfen werden. Vor ihnen liegt jetzt das Land der Allobroger, eines gallischen Volkes, und die Karthager fürchten diesen Weg. Deshalb begleitet der Sieger sie mit seinem eigenen Heer und deckt ihnen den Rücken.",
+      "seconds": 20.267
+    },
+    {
+      "id": "weg-fuehrer",
+      "text": "Manche Schriftsteller der Antike behaupten, ein Gott oder ein Held habe Hannibal den Weg über die Alpen gezeigt. Polybios nennt das falsch, und er ist selbst durch die Alpen gereist und hat Männer befragt, die in jener Zeit dabei waren. Hannibal hat Führer aus der Gegend, und keltische Heere sind schon vor ihm über diese Berge gezogen. Der Weg ist also möglich, aber jede Verzögerung bedeutet schlechteres Wetter auf den Pässen.",
+      "spoken": "Manche Schriftsteller der Antike behaupten, ein Gott oder ein Held habe Hannibal den Weg über die Alpen gezeigt. Polybios nennt das falsch, und er ist selbst durch die Alpen gereist und hat Männer befragt, die in jener Zeit dabei waren. Hannibal hat Führer aus der Gegend, und keltische Heere sind schon vor ihm über diese Berge gezogen. Der Weg ist also möglich, aber jede Verzögerung bedeutet schlechteres Wetter auf den Pässen.",
+      "seconds": 21.67
+    },
+    {
+      "id": "weg-fluss",
+      "text": "Zehn Tage lang marschiert das Heer am Fluss entlang. Solange es durch flaches Land geht, lassen die Häuptlinge der Allobroger es in Ruhe, weil sie seine Reiterei fürchten und auch die Krieger, die es begleiten.",
+      "spoken": "Zehn Tage lang marschiert das Heer am Fluss entlang. Solange es durch flaches Land geht, lassen die Häuptlinge der Allobroger es in Ruhe, weil sie seine Reiterei fürchten und auch die Krieger, die es begleiten.",
+      "seconds": 10.009
+    },
+    {
+      "id": "weg-berge",
+      "text": "Dann beginnt der Aufstieg, und die Begleiter kehren um. Livius erzählt, wie der Anblick der Berge den Männern neue Angst macht: Gipfel, deren Schnee fast in den Himmel übergeht, elende Hütten auf den Felsen und Menschen mit wilden Haaren. Und jetzt sind die Krieger fort, vor denen sich die Häuptlinge der Allobroger gefürchtet haben.",
+      "spoken": "Dann beginnt der Aufstieg, und die Begleiter kehren um. Livius erzählt, wie der Anblick der Berge den Männern neue Angst macht: Gipfel, deren Schnee fast in den Himmel übergeht, elende Hütten auf den Felsen und Menschen mit wilden Haaren. Und jetzt sind die Krieger fort, vor denen sich die Häuptlinge der Allobroger gefürchtet haben.",
+      "seconds": 15.461
+    },
+    {
+      "id": "erste-plan",
+      "text": "Die Häuptlinge sammeln ihre Männer und besetzen die Stellen, an denen Hannibal vorbeimuss. Bleibt ihr Plan geheim, so ist sein ganzes Heer verloren. Doch Hannibal erfährt davon, lässt haltmachen und schickt gallische Führer voraus, die herausfinden sollen, was der Feind vorhat.",
+      "spoken": "Die Häuptlinge sammeln ihre Männer und besetzen die Stellen, an denen Hannibal vorbeimuss. Bleibt ihr Plan geheim, so ist sein ganzes Heer verloren. Doch Hannibal erfährt davon, lässt haltmachen und schickt gallische Führer voraus, die herausfinden sollen, was der Feind vorhat.",
+      "seconds": 14.169
+    },
+    {
+      "id": "erste-luecke",
+      "text": "Die Führer finden die Lücke. Nur bei Tag bewachen die Allobroger den Weg, und nachts ziehen sie ab, nach Polybios in eine Stadt in der Nähe. Also rückt Hannibal bei Tag ganz offen vor, als wollte er den Durchgang erzwingen, und schlägt sein Lager nicht weit vom Feind auf.",
+      "spoken": "Die Führer finden die Lücke. Nur bei Tag bewachen die Allobroger den Weg, und nachts ziehen sie ab, nach Polybios in eine Stadt in der Nähe. Also rückt Hannibal bei Tag ganz offen vor, als wollte er den Durchgang erzwingen, und schlägt sein Lager nicht weit vom Feind auf.",
+      "seconds": 12.794
+    },
+    {
+      "id": "erste-nacht",
+      "text": "In der Nacht brennen in seinem Lager die Feuer, und der größte Teil des Heeres bleibt dort. Hannibal selbst steigt mit seinen besten Männern, die nur leichte Waffen tragen, durch die Engstelle und besetzt die leeren Posten der Allobroger.",
+      "spoken": "In der Nacht brennen in seinem Lager die Feuer, und der größte Teil des Heeres bleibt dort. Hannibal selbst steigt mit seinen besten Männern, die nur leichte Waffen tragen, durch die Engstelle und besetzt die leeren Posten der Allobroger.",
+      "seconds": 11.523
+    },
+    {
+      "id": "erste-morgen",
+      "text": "Am Morgen sehen die Allobroger, was geschehen ist, und zuerst geben sie ihren Angriff auf. Doch unten auf dem Pfad schiebt sich der lange Zug aus Lasttieren und Reitern nur langsam und mühsam voran, und dieser Anblick verlockt sie, ihn doch noch zu überfallen.",
+      "spoken": "Am Morgen sehen die Allobroger, was geschehen ist, und zuerst geben sie ihren Angriff auf. Doch unten auf dem Pfad schiebt sich der lange Zug aus Lasttieren und Reitern nur langsam und mühsam voran, und dieser Anblick verlockt sie, ihn doch noch zu überfallen.",
+      "seconds": 12.551
+    },
+    {
+      "id": "erste-pfad",
+      "text": "Sie greifen an. Der Pfad ist schmal, und daneben geht es steil hinab. Verwundete Pferde geraten in Panik, rennen in die Lasttiere hinein oder stoßen alles beiseite, was ihnen im Weg steht, und viele Tiere stürzen mitsamt ihrer Last in die Tiefe. Der größere Schaden kommt hier nicht vom Feind, sondern vom Gelände.",
+      "spoken": "Sie greifen an. Der Pfad ist schmal, und daneben geht es steil hinab. Verwundete Pferde geraten in Panik, rennen in die Lasttiere hinein oder stoßen alles beiseite, was ihnen im Weg steht, und viele Tiere stürzen mitsamt ihrer Last in die Tiefe. Der größere Schaden kommt hier nicht vom Feind, sondern vom Gelände.",
+      "seconds": 16.342
+    },
+    {
+      "id": "erste-zoegern",
+      "text": "Hannibal steht oben und muss sich entscheiden. Livius erzählt, dass er seine Männer zuerst zurückhält, weil ein Angriff das Durcheinander auf dem Pfad noch vergrößern würde. Aber wenn das Heer seinen Tross verliert, sind auch die Männer verloren, die diesen Kampf überleben.",
+      "spoken": "Hannibal steht oben und muss sich entscheiden. Livius erzählt, dass er seine Männer zuerst zurückhält, weil ein Angriff das Durcheinander auf dem Pfad noch vergrößern würde. Aber wenn das Heer seinen Tross verliert, sind auch die Männer verloren, die diesen Kampf überleben.",
+      "seconds": 13.071
+    },
+    {
+      "id": "erste-sturm",
+      "text": "Er stürmt hinunter.",
+      "spoken": "Er stürmt hinunter.",
+      "seconds": 0.987
+    },
+    {
+      "id": "erste-sieg",
+      "text": "Weil er von oben kommt, erleiden die Allobroger schwere Verluste. Aber er selbst verliert ebenso viele Männer, denn der Kampf macht das Gedränge auf dem Pfad noch schlimmer. Die meisten Angreifer fallen, die übrigen fliehen, und erst dann kommt der Rest des Zuges langsam und mit großer Mühe über die gefährliche Stelle.",
+      "spoken": "Weil er von oben kommt, erleiden die Allobroger schwere Verluste. Aber er selbst verliert ebenso viele Männer, denn der Kampf macht das Gedränge auf dem Pfad noch schlimmer. Die meisten Angreifer fallen, die übrigen fliehen, und erst dann kommt der Rest des Zuges langsam und mit großer Mühe über die gefährliche Stelle.",
+      "seconds": 14.691
+    },
+    {
+      "id": "erste-stadt",
+      "text": "Hannibal sammelt so viele Männer, wie er kann, und erobert die Stadt, aus der die Angreifer gekommen sind. Sie ist fast leer. Er findet dort Männer und Tiere wieder, die ihm der Feind abgenommen hatte, dazu Korn und Vieh für zwei oder drei Tage. Und er erreicht noch mehr: Die Völker am weiteren Weg haben jetzt Angst, sich mit ihm anzulegen.",
+      "spoken": "Hannibal sammelt so viele Männer, wie er kann, und erobert die Stadt, aus der die Angreifer gekommen sind. Sie ist fast leer. Er findet dort Männer und Tiere wieder, die ihm der Feind abgenommen hatte, dazu Korn und Vieh für zwei oder drei Tage. Und er erreicht noch mehr: Die Völker am weiteren Weg haben jetzt Angst, sich mit ihm anzulegen.",
+      "seconds": 17.268
+    },
+    {
+      "id": "zweite-zweige",
+      "text": "Nach einem Ruhetag zieht das Heer weiter, und einige Tage lang geschieht nichts. Dann kommen Hannibal Menschen entgegen, die Zweige und Kränze tragen, das Zeichen der Freundschaft. Sie sagen, dass sie vom Schicksal der Stadt wissen und weder Unrecht tun noch Unrecht leiden wollen. Zum Beweis versprechen sie Geiseln.",
+      "spoken": "Nach einem Ruhetag zieht das Heer weiter, und einige Tage lang geschieht nichts. Dann kommen Hannibal Menschen entgegen, die Zweige und Kränze tragen, das Zeichen der Freundschaft. Sie sagen, dass sie vom Schicksal der Stadt wissen und weder Unrecht tun noch Unrecht leiden wollen. Zum Beweis versprechen sie Geiseln.",
+      "seconds": 15.256
+    },
+    {
+      "id": "zweite-abwaegen",
+      "text": "Hannibal zögert lange, denn er glaubt ihnen nicht. Weist er sie ab, so hat er sicher neue Feinde, und nimmt er an, so überlegen sie sich einen Angriff vielleicht zweimal. Also tut er, als nähme er ihre Freundschaft an. Aber dann bringen sie die Geiseln wirklich, dazu Vieh im Überfluss, und schließlich vertraut er ihnen so weit, dass sie ihn durch das nächste schwere Gelände führen dürfen.",
+      "spoken": "Hannibal zögert lange, denn er glaubt ihnen nicht. Weist er sie ab, so hat er sicher neue Feinde, und nimmt er an, so überlegen sie sich einen Angriff vielleicht zweimal. Also tut er, als nähme er ihre Freundschaft an. Aber dann bringen sie die Geiseln wirklich, dazu Vieh im Überfluss, und schließlich vertraut er ihnen so weit, dass sie ihn durch das nächste schwere Gelände führen dürfen.",
+      "seconds": 18.703
+    },
+    {
+      "id": "zweite-ordnung",
+      "text": "Ganz verlässt er sich trotzdem nicht auf sie. Er ordnet den Zug so, dass er einem Angriff standhalten kann: Die Reiter gehen vorn, und dahinter kommt die Masse des Fußvolks.",
+      "spoken": "Ganz verlässt er sich trotzdem nicht auf sie. Er ordnet den Zug so, dass er einem Angriff standhalten kann: Die Reiter gehen vorn, und dahinter kommt die Masse des Fußvolks.",
+      "seconds": 8.377
+    },
+    {
+      "id": "zweite-schlucht",
+      "text": "Zwei Tage später zieht das Heer durch eine steile, schwer begehbare Schlucht. Da rollen von den Hängen Felsen herab, und Krieger fallen dem Zug in den Rücken. Es sind dieselben Menschen, die mit den Zweigen gekommen waren.",
+      "spoken": "Zwei Tage später zieht das Heer durch eine steile, schwer begehbare Schlucht. Da rollen von den Hängen Felsen herab, und Krieger fallen dem Zug in den Rücken. Es sind dieselben Menschen, die mit den Zweigen gekommen waren.",
+      "seconds": 10.8
+    },
+    {
+      "id": "zweite-kampf",
+      "text": "Doch dort hinten steht die schwere Infanterie, und sie fängt den Stoß auf. Hätte Hannibal den Zug nicht so geordnet, wäre in dieser Schlucht sein ganzes Heer untergegangen. Trotzdem sterben sehr viele Männer, Pferde und Lasttiere, weil die Angreifer oben an den Hängen mitziehen, Felsen hinabrollen und mit Steinen werfen.",
+      "spoken": "Doch dort hinten steht die schwere Infanterie, und sie fängt den Stoß auf. Hätte Hannibal den Zug nicht so geordnet, wäre in dieser Schlucht sein ganzes Heer untergegangen. Trotzdem sterben sehr viele Männer, Pferde und Lasttiere, weil die Angreifer oben an den Hängen mitziehen, Felsen hinabrollen und mit Steinen werfen.",
+      "seconds": 15.018
+    },
+    {
+      "id": "zweite-nacht",
+      "text": "Am Abend ist das Heer in zwei Teile gerissen. Hannibal verbringt die Nacht mit der Hälfte seiner Männer an einem weißen Felsen, der ihnen Schutz gibt, getrennt von den Pferden und vom Tross. Von dort deckt er die anderen, die sich die ganze Nacht hindurch mühsam aus der Schlucht herausarbeiten.",
+      "spoken": "Am Abend ist das Heer in zwei Teile gerissen. Hannibal verbringt die Nacht mit der Hälfte seiner Männer an einem weißen Felsen, der ihnen Schutz gibt, getrennt von den Pferden und vom Tross. Von dort deckt er die anderen, die sich die ganze Nacht hindurch mühsam aus der Schlucht herausarbeiten.",
+      "seconds": 13.537
+    },
+    {
+      "id": "zweite-morgen",
+      "text": "Am nächsten Tag sind die Angreifer fort. Ein Historiker vermutet, dass sie vor allem auf Beute aus waren und dass ihnen der Preis dafür zu hoch wurde.",
+      "spoken": "Am nächsten Tag sind die Angreifer fort. Ein Historiker vermutet, dass sie vor allem auf Beute aus waren und dass ihnen der Preis dafür zu hoch wurde.",
+      "seconds": 7.328
+    },
+    {
+      "id": "zweite-elefanten",
+      "text": "Hannibal vereinigt sein Heer wieder und führt es weiter hinauf. Kleine Trupps überfallen noch immer die Spitze oder das Ende des Zuges und rauben einzelne Lasttiere. Nur an die Elefanten wagt sich niemand heran, weil der fremde Anblick dieser Tiere den Feinden Angst macht.",
+      "spoken": "Hannibal vereinigt sein Heer wieder und führt es weiter hinauf. Kleine Trupps überfallen noch immer die Spitze oder das Ende des Zuges und rauben einzelne Lasttiere. Nur an die Elefanten wagt sich niemand heran, weil der fremde Anblick dieser Tiere den Feinden Angst macht.",
+      "seconds": 13.862
+    },
+    {
+      "id": "gipfel-lager",
+      "text": "Am neunten Tag des Aufstiegs erreicht Hannibal die Passhöhe. Zwei Tage lässt er dort lagern, damit die Überlebenden sich ausruhen und die Nachzügler aufholen können. Auch viele Pferde, die in Panik davongelaufen waren, finden ins Lager zurück, weil sie der Spur des Heeres gefolgt sind.",
+      "spoken": "Am neunten Tag des Aufstiegs erreicht Hannibal die Passhöhe. Zwei Tage lässt er dort lagern, damit die Überlebenden sich ausruhen und die Nachzügler aufholen können. Auch viele Pferde, die in Panik davongelaufen waren, finden ins Lager zurück, weil sie der Spur des Heeres gefolgt sind.",
+      "seconds": 15.189
+    },
+    {
+      "id": "gipfel-schnee",
+      "text": "Es ist wohl Anfang November, und auf den Höhen sammelt sich schon der Schnee. Die Männer sind mutlos, weil sie so viel gelitten haben und noch mehr Leid erwarten.",
+      "spoken": "Es ist wohl Anfang November, und auf den Höhen sammelt sich schon der Schnee. Die Männer sind mutlos, weil sie so viel gelitten haben und noch mehr Leid erwarten.",
+      "seconds": 7.27
+    },
+    {
+      "id": "gipfel-blick",
+      "text": "Deshalb ruft Hannibal sie zusammen und zeigt ihnen Italien. Dort unten liegt die Ebene des Po, und die Gallier, die darin leben, sind ihre Freunde. Er zeigt ihnen sogar, in welcher Richtung Rom liegt.",
+      "spoken": "Deshalb ruft Hannibal sie zusammen und zeigt ihnen Italien. Dort unten liegt die Ebene des Po, und die Gallier, die darin leben, sind ihre Freunde. Er zeigt ihnen sogar, in welcher Richtung Rom liegt.",
+      "seconds": 10.491
+    },
+    {
+      "id": "gipfel-pass",
+      "text": "Polybios erzählt das von der Passhöhe, Livius erst von einem Felsvorsprung auf dem weiteren Marsch. Um den Pass selbst wird bis heute gestritten, und ein Historiker meint sogar, dass man von keinem Pass, den ein Heer benutzen kann, die Ebene des Po sieht.",
+      "spoken": "Polybios erzählt das von der Passhöhe, Livius erst von einem Felsvorsprung auf dem weiteren Marsch. Um den Pass selbst wird bis heute gestritten, und ein Historiker meint sogar, dass man von keinem Pass, den ein Heer benutzen kann, die Ebene des Po sieht.",
+      "seconds": 11.991
+    },
+    {
+      "id": "gipfel-scipio",
+      "text": "Etwa zur selben Zeit landet Scipio mit wenigen Männern in Italien. Er übernimmt die Legionen, die gegen die Kelten im Norden kämpfen, und schlägt in der Ebene des Po sein Lager auf, weil er Hannibal unbedingt zur Schlacht stellen will.",
+      "spoken": "Etwa zur selben Zeit landet Scipio mit wenigen Männern in Italien. Er übernimmt die Legionen, die gegen die Kelten im Norden kämpfen, und schlägt in der Ebene des Po sein Lager auf, weil er Hannibal unbedingt zur Schlacht stellen will.",
+      "seconds": 11.4
+    },
+    {
+      "id": "abstieg-schnee",
+      "text": "Hannibal bricht auf, und der Abstieg beginnt. Feinde trifft er kaum noch, und trotzdem verliert er hier fast so viele Männer wie auf dem Weg hinauf. Der Pfad ist schmal und steil, der Schnee verdeckt den Boden, und wer danebentritt oder stolpert, stürzt in den Abgrund.",
+      "spoken": "Hannibal bricht auf, und der Abstieg beginnt. Feinde trifft er kaum noch, und trotzdem verliert er hier fast so viele Männer wie auf dem Weg hinauf. Der Pfad ist schmal und steil, der Schnee verdeckt den Boden, und wer danebentritt oder stolpert, stürzt in den Abgrund.",
+      "seconds": 13.283
+    },
+    {
+      "id": "abstieg-ende",
+      "text": "Dann bleibt der Zug stehen. Der Weg ist weg.",
+      "spoken": "Dann bleibt der Zug stehen. Der Weg ist weg.",
+      "seconds": 2.45
+    },
+    {
+      "id": "abstieg-umweg",
+      "text": "Erdrutsche haben den Hang auf fast dreihundert Metern weggerissen, und für Elefanten und Lasttiere gibt es kein Durchkommen. Hannibal versucht, die Stelle zu umgehen. Doch unter dem frischen Schnee liegt alter, der hart gefroren ist, und darauf rutschen die Männer den steilen Hang hinab. Die Tiere brechen durch die harte Schicht und stecken mit ihren Lasten darin fest wie eingefroren.",
+      "spoken": "Erdrutsche haben den Hang auf fast dreihundert Metern weggerissen, und für Elefanten und Lasttiere gibt es kein Durchkommen. Hannibal versucht, die Stelle zu umgehen. Doch unter dem frischen Schnee liegt alter, der hart gefroren ist, und darauf rutschen die Männer den steilen Hang hinab. Die Tiere brechen durch die harte Schicht und stecken mit ihren Lasten darin fest wie eingefroren.",
+      "seconds": 18.152
+    },
+    {
+      "id": "abstieg-bau",
+      "text": "Also gibt er den Umweg auf. Auf dem Grat lässt er den Schnee wegräumen und ein Lager aufschlagen, und dann bauen seine Soldaten den Weg am Abhang wieder auf. Nach einem Tag ist er breit genug für Pferde und Lasttiere, und Hannibal schickt sie weiter unten auf die Weide, wo kein Schnee mehr liegt.",
+      "spoken": "Also gibt er den Umweg auf. Auf dem Grat lässt er den Schnee wegräumen und ein Lager aufschlagen, und dann bauen seine Soldaten den Weg am Abhang wieder auf. Nach einem Tag ist er breit genug für Pferde und Lasttiere, und Hannibal schickt sie weiter unten auf die Weide, wo kein Schnee mehr liegt.",
+      "seconds": 14.541
+    },
+    {
+      "id": "abstieg-essig",
+      "text": "Livius erzählt, dass die Männer dabei einen Felsen mit einem großen Feuer erhitzten und Essig darübergossen, bis er mürbe wurde. Polybios erwähnt davon nichts, und Historiker streiten noch heute, ob man die Geschichte glauben soll.",
+      "spoken": "Livius erzählt, dass die Männer dabei einen Felsen mit einem großen Feuer erhitzten und Essig darübergossen, bis er mürbe wurde. Polybios erwähnt davon nichts, und Historiker streiten noch heute, ob man die Geschichte glauben soll.",
+      "seconds": 12.331
+    },
+    {
+      "id": "abstieg-elefanten",
+      "text": "Für die Elefanten ist der neue Weg noch zu schmal. Deshalb arbeiten die Numidier in Schichten weiter, während die Tiere hungern, denn so weit oben wächst nichts, was sie fressen könnten. Nach drei Tagen sind auch die Elefanten hinüber, in elendem Zustand.",
+      "spoken": "Für die Elefanten ist der neue Weg noch zu schmal. Deshalb arbeiten die Numidier in Schichten weiter, während die Tiere hungern, denn so weit oben wächst nichts, was sie fressen könnten. Nach drei Tagen sind auch die Elefanten hinüber, in elendem Zustand.",
+      "seconds": 13.17
+    },
+    {
+      "id": "ebene-tage",
+      "text": "Noch einmal drei Tage, dann erreicht Hannibal die Ebene. Seit dem Aufbruch in Spanien sind fünf Monate vergangen. Für die Alpen nennt Polybios fünfzehn Tage, doch manche Historiker rechnen eher mit drei bis vier Wochen.",
+      "spoken": "Noch einmal drei Tage, dann erreicht Hannibal die Ebene. Seit dem Aufbruch in Spanien sind fünf Monate vergangen. Für die Alpen nennt Polybios fünfzehn Tage, doch manche Historiker rechnen eher mit drei bis vier Wochen.",
+      "seconds": 11.649
+    },
+    {
+      "id": "ebene-elefanten",
+      "text": "Wie viele Elefanten angekommen sind, sagt Polybios nicht. Ein Historiker glaubt, dass es alle siebenunddreißig waren.",
+      "spoken": "Wie viele Elefanten angekommen sind, sagt Polybios nicht. Ein Historiker glaubt, dass es alle siebenunddreißig waren.",
+      "seconds": 6.326
+    },
+    {
+      "id": "ebene-zahl",
+      "text": "An der Rhône hatte er achtunddreißigtausend Mann zu Fuß und mehr als achttausend Reiter. Jetzt sind es zwanzigtausend und höchstens sechstausend, und diese Zahl hat er später selbst in eine Inschrift setzen lassen, auch wenn andere in der Antike viel höhere nannten. Nicht alle, die fehlen, sind tot, denn viele Soldaten sind vermutlich davongelaufen.",
+      "spoken": "An der Rhône hatte er achtunddreißigtausend Mann zu Fuß und mehr als achttausend Reiter. Jetzt sind es zwanzigtausend und höchstens sechstausend, und diese Zahl hat er später selbst in eine Inschrift setzen lassen, auch wenn andere in der Antike viel höhere nannten. Nicht alle, die fehlen, sind tot, denn viele Soldaten sind vermutlich davongelaufen.",
+      "seconds": 18.832
+    },
+    {
+      "id": "ebene-ende",
+      "text": "Hannibal ist in Italien, und die Kelten, auf die er gezählt hat, sind nah. Aber sein Heer ist am Ende seiner Kräfte, und in derselben Ebene wartet Scipio, der ihn an der Rhône verpasst hat, auf die Schlacht.",
+      "spoken": "Hannibal ist in Italien, und die Kelten, auf die er gezählt hat, sind nah. Aber sein Heer ist am Ende seiner Kräfte, und in derselben Ebene wartet Scipio, der ihn an der Rhône verpasst hat, auf die Schlacht.",
+      "seconds": 10.902
+    }
+  ]
+}

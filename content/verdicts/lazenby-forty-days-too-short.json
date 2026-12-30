@@ -1,0 +1,9 @@
+{
+  "fact": "lazenby-forty-days-too-short",
+  "hash": "ad091b14c531dea82bfa11a04f6b55dad0c45a1374a1fee75c8d2ba10f52e8b0",
+  "verdict": "supported",
+  "reason": "p55 doubts the forty days for about 1300 km and suggests Polybius may have erred over the starting point, offering Rhegium as an example.",
+  "by": "fact-verifier",
+  "date": "2026-12-30",
+  "doubted": true
+}

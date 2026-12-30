@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby says that Fabius took over when the war could almost have been lost in a morning, and that by refusing to be drawn he gave Rome the breathing space it needed",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p73"
+    }
+  ],
+  "hook": "A war that could almost have been lost in a morning",
+  "status": "compared",
+  "compared": {
+    "hash": "02d749f3372628cea6e1bb482f15a3e48c26a027dc8694436960d13196ec7879"
+  }
+}

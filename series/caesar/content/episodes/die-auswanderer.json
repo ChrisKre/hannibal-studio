@@ -3,6 +3,7 @@
   "title": "Die Auswanderer",
   "status": "draft",
   "script": "die-auswanderer-a",
+  "brief": "die-auswanderer-a",
   "span": {
     "from": "58",
     "to": "58"

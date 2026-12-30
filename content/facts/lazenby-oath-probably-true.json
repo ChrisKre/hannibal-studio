@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby says the story of Hannibal's oath has inevitably been doubted, but thinks it is probably true, because Polybius says Hannibal himself told it to Antiochus",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p20"
+    }
+  ],
+  "hook": "Did the boy really swear?",
+  "status": "compared",
+  "compared": {
+    "hash": "a4a0075d83b304c5eff17d7509bbf0634ddc4b6b40463edc26e6cb3e5005e9ca"
+  }
+}

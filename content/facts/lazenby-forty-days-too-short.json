@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby finds forty days very short for a march of something like 1,300 kilometres from Lilybaeum to Ariminum, and thinks Polybius may have been mistaken and should have named Regium, on the Italian side of the strait, as the start",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p55"
+    }
+  ],
+  "hook": "Thirteen hundred kilometres in forty days?",
+  "status": "compared",
+  "compared": {
+    "hash": "437ea7aa6b3ebc62dde80507c1a68b69f52c1124d3401bb6afde509fc1b62f57"
+  }
+}

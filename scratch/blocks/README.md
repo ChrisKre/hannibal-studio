@@ -14,6 +14,7 @@ The one place where pictures and clips of the [block style](../../docs/style.md)
 | `campaign/zoom` | From the campaign map down to Saguntum | `"frame('z', 5)"` |
 | `saguntum/siege` | The walled city, its defenders, the siege pieces | `"frame('storm', 6)"` |
 | `camp` | Camps close up, whole or burning (`burn: 1`): Rome's square, the palisade of everyone else; troops beside them through `troops` | `"camp([{side:'C', x:0, y:0}], {x:0, y:0, width:300})"` |
+| `gaul/board` | The storyboard pictures of the Caesar episode "Die Auswanderer" (`gaul/shots.js`, one entry per beat). Sketches for the board only: the measured grounds come from `gaul/prep.py`, the map for the film is made in the studio | `"still('wende-wahl')"` |
 | `troops` | Every kind of troops and people on open ground | `"troops([{id:'block.foot', side:'C', x:0, y:0}], {x:0, y:0, width:400})"` |
 
 The close Rhône crossing has its measured ground and real scene file in [`scratch/block-trial`](../block-trial/README.md); it takes its numbers from the same file. Sides in the kit: `C` Carthage, `R` Rome, `G` Gauls, `S` Saguntum.
@@ -23,6 +24,8 @@ cd scratch/block-trial && npm install && cd ../..          # three 0.170.0, once
 export NODE_PATH=$(npm root -g)                            # where playwright is installed
 node scratch/blocks/shot.mjs campaign/map out.jpg "still('s2')"
 ```
+
+The grounds of `gaul/board` are in a folder of their own: `BLOCKS_DIR=/mnt/project-files/blocks/gaul` (Copernicus DEM and water mask, AWS Terrain Tiles, Natural Earth).
 
 Heights and realm areas are too large for git: `/mnt/project-files/blocks/` (another folder: `BLOCKS_DIR`). `heights.py`, `campaign/data.mjs` and `campaign/realm.py` made them from the studio's stages.
 
