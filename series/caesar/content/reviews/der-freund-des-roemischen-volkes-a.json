@@ -1,0 +1,1548 @@
+{
+  "script": "der-freund-des-roemischen-volkes-a",
+  "hash": "0fa346b71f5c199ebfba84eb4dc770d5c5ecdf856a3e4062e784561ff6bb574c",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "testament-siegel",
+      "n": 1,
+      "text": "Überall im römischen Lager bei Vesontio versiegeln Soldaten ihr Testament.",
+      "verdict": "supported",
+      "reason": "Caesar 1.39 [4]: 'Vulgo totis castris testamenta obsignabantur'; [1] places the army at Vesontio."
+    },
+    {
+      "beat": "testament-siegel",
+      "n": 2,
+      "text": "Dabei hat dieses Heer eben erst die Helvetier besiegt.",
+      "verdict": "supported",
+      "reason": "Caesar 1.26 [4] and 1.27 [1]-[2] tell the defeat and surrender of the Helvetii shortly before."
+    },
+    {
+      "beat": "testament-angst",
+      "n": 1,
+      "text": "Gallier und Händler haben ihnen von den Germanen erzählt, von riesigen Körpern und unglaublichem Mut.",
+      "verdict": "supported",
+      "reason": "Caesar 1.39 [1]: Gauls and traders spoke of 'ingenti magnitudine corporum' and 'incredibili virtute'."
+    },
+    {
+      "beat": "testament-angst",
+      "n": 2,
+      "text": "Oft hätten die Erzähler selbst nicht einmal ihren Blick ertragen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.39 [1]: in frequent encounters ('saepe numero') they could not bear even their face and the glance of their eyes."
+    },
+    {
+      "beat": "testament-gehorsam",
+      "n": 1,
+      "text": "Einige warnen Caesar sogar: Wenn er den Aufbruch befiehlt, werden ihm die Soldaten nicht gehorchen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.39 [7]: some reported that the soldiers would not obey when he ordered the camp to be moved."
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Caesar.",
+      "verdict": "supported",
+      "reason": "Label; claims nothing."
+    },
+    {
+      "beat": "titel",
+      "n": 2,
+      "text": "Folge zwei: Der Freund des römischen Volkes.",
+      "verdict": "supported",
+      "reason": "Label with the episode title; it states no historical fact."
+    },
+    {
+      "beat": "koenig-traenen",
+      "n": 1,
+      "text": "Angefangen hat es mit einem geheimen Gespräch.",
+      "verdict": "supported",
+      "reason": "Caesar 1.31 [1]: the leaders ask to speak with him 'secreto in occulto'."
+    },
+    {
+      "beat": "koenig-traenen",
+      "n": 2,
+      "text": "Nach dem Sieg über die Helvetier kommen Anführer aus fast ganz Gallien, um Caesar zu gratulieren, und bald darauf werfen sie sich ihm weinend zu Füßen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.30 [1] (leaders of almost all Gaul congratulate him) and 1.31 [1]-[2] (the same men return and fall weeping at his feet). The exact interval is not given; 'bald darauf' is read as mere sequence."
+    },
+    {
+      "beat": "koenig-traenen",
+      "n": 3,
+      "text": "Was sie zu sagen haben, darf niemand erfahren, denn sonst, so fürchten sie, erwartet sie die Folter.",
+      "verdict": "supported",
+      "reason": "Caesar 1.31 [2]: if it were made known they saw themselves facing 'summum in cruciatum'."
+    },
+    {
+      "beat": "koenig-soeldner",
+      "n": 1,
+      "text": "Für alle spricht Diviciacus, ein Häduer.",
+      "verdict": "supported",
+      "reason": "Caesar 1.31 [3]: 'Locutus est pro his Diviciacus Haeduus'."
+    },
+    {
+      "beat": "koenig-soeldner",
+      "n": 2,
+      "text": "So gibt Caesar seine Geschichte wieder: Viele Jahre lang haben die Häduer mit den Arvernern um die Macht in Gallien gekämpft.",
+      "verdict": "supported",
+      "reason": "Caesar 1.31 [3]-[4]: Aedui and Arverni lead the two factions and contended for supremacy for many years."
+    },
+    {
+      "beat": "koenig-soeldner",
+      "n": 3,
+      "text": "Dann holten sich die Arverner und die Sequaner Hilfe von jenseits des Rheins, nämlich Germanen, die für Geld kämpfen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.31 [4]-[5]: Arverni and Sequani brought in Germans 'mercede', who crossed the Rhine."
+    },
+    {
+      "beat": "koenig-soeldner",
+      "n": 4,
+      "text": "Zuerst kamen etwa fünfzehntausend.",
+      "verdict": "supported",
+      "reason": "Caesar 1.31 [5]: 'primo circiter milia XV'."
+    },
+    {
+      "beat": "koenig-soeldner",
+      "n": 5,
+      "text": "Inzwischen sollen es hundertzwanzigtausend sein.",
+      "verdict": "supported",
+      "reason": "Caesar 1.31 [5]: now about 120,000 ('ad C et XX milium'); told as a report."
+    },
+    {
+      "beat": "koenig-drittel",
+      "n": 1,
+      "text": "Die Häduer wurden besiegt und mussten Geiseln stellen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.31 [6]-[7]: the Aedui were beaten and forced to give hostages."
+    },
+    {
+      "beat": "koenig-drittel",
+      "n": 2,
+      "text": "Aber den Sequanern, die gesiegt haben, geht es jetzt noch schlechter.",
+      "verdict": "supported",
+      "reason": "Caesar 1.31 [10]: 'peius victoribus Sequanis quam Haeduis victis accidisse'."
+    },
+    {
+      "beat": "koenig-drittel",
+      "n": 3,
+      "text": "Denn Ariovist, der König der Germanen, hat sich in ihrem Land niedergelassen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.31 [10]: 'Ariovistus, rex Germanorum, in eorum finibus consedisset'."
+    },
+    {
+      "beat": "koenig-drittel",
+      "n": 4,
+      "text": "Ein Drittel davon hat er schon genommen, und jetzt sollen sie ein zweites Drittel räumen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.31 [10]: he had occupied a third of the land and now orders them to leave another third."
+    },
+    {
+      "beat": "koenig-schweigen",
+      "n": 1,
+      "text": "Alle flehen laut um Hilfe.",
+      "verdict": "supported",
+      "reason": "Caesar 1.32 [1]: all present began to ask for help 'magno fletu'; the next sentence gives the exception."
+    },
+    {
+      "beat": "koenig-schweigen",
+      "n": 2,
+      "text": "Nur die Sequaner bleiben stumm und schauen zu Boden.",
+      "verdict": "supported",
+      "reason": "Caesar 1.32 [2]-[3]: only the Sequani look at the ground with bowed heads and stay silent."
+    },
+    {
+      "beat": "koenig-schweigen",
+      "n": 3,
+      "text": "Caesar fragt sie nach dem Grund, mehrmals, und bekommt keine Antwort.",
+      "verdict": "supported",
+      "reason": "Caesar 1.32 [2]-[3]: he asked the cause, 'saepius', and could get no word from them."
+    },
+    {
+      "beat": "koenig-schweigen",
+      "n": 4,
+      "text": "Schließlich antwortet Diviciacus für sie: Ariovist hat alle ihre Städte in der Hand, und deshalb wagen sie nicht einmal im Geheimen zu klagen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.32 [3]-[5]: Diviciacus answers that they dare not complain even in secret, because all their towns are in Ariovistus' power."
+    },
+    {
+      "beat": "koenig-bruder",
+      "n": 1,
+      "text": "Caesar verspricht den Galliern, sich darum zu kümmern.",
+      "verdict": "supported",
+      "reason": "Caesar 1.33 [1]: 'pollicitusque est sibi eam rem curae futuram'."
+    },
+    {
+      "beat": "koenig-bruder",
+      "n": 2,
+      "text": "Rom hat die Häduer oft Brüder genannt, und dass sie jetzt den Germanen dienen müssen, hält er für eine Schande.",
+      "verdict": "supported",
+      "reason": "Caesar 1.33 [2]: often called brothers by the Senate, now in servitude to the Germans, which he thought 'turpissimum'."
+    },
+    {
+      "beat": "koenig-italien",
+      "n": 1,
+      "text": "Aber er sieht auch Rom selbst in Gefahr.",
+      "verdict": "supported",
+      "reason": "Caesar 1.33 [3]: he saw it as 'populo Romano periculosum'."
+    },
+    {
+      "beat": "koenig-italien",
+      "n": 2,
+      "text": "Wenn die Germanen erst ganz Gallien haben, schreibt er, dann ziehen sie weiter in die römische Provinz und von dort nach Italien, so wie einst die Kimbern und Teutonen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.33 [3]: once they held all Gaul they would go into the province and on to Italy, as the Cimbri and Teutoni had."
+    },
+    {
+      "beat": "koenig-freund",
+      "n": 1,
+      "text": "Nur ist dieser König ein Freund Roms.",
+      "verdict": "supported",
+      "reason": "Caesar 1.35 [2]: 'rex atque amicus a senatu appellatus'."
+    },
+    {
+      "beat": "koenig-freund",
+      "n": 2,
+      "text": "Der Senat selbst hat ihm diesen Titel gegeben, und zwar in dem Jahr, in dem Caesar Konsul war.",
+      "verdict": "supported",
+      "reason": "Caesar 1.35 [2]: named so by the Senate 'in consulatu suo'."
+    },
+    {
+      "beat": "koenig-einladung",
+      "n": 1,
+      "text": "Also schickt Caesar Gesandte zu ihm.",
+      "verdict": "supported",
+      "reason": "Caesar 1.34 [1]: he decided to send envoys to Ariovistus."
+    },
+    {
+      "beat": "koenig-einladung",
+      "n": 2,
+      "text": "Er will über Dinge reden, die für beide wichtig sind, und Ariovist soll dafür einen Ort nennen, der in der Mitte zwischen ihnen liegt.",
+      "verdict": "supported",
+      "reason": "Caesar 1.34 [1]: Ariovistus is to choose a place midway between them, for talks on state affairs and matters most important to both."
+    },
+    {
+      "beat": "antwort-nein",
+      "n": 1,
+      "text": "Doch Ariovist kommt nicht.",
+      "verdict": "supported",
+      "reason": "Caesar 1.34 [2]: he declines and says Caesar should come to him."
+    },
+    {
+      "beat": "antwort-nein",
+      "n": 2,
+      "text": "Wenn er etwas von Caesar gewollt hätte, wäre er zu ihm gegangen, lässt er ausrichten, und wenn Caesar etwas von ihm wolle, dann solle Caesar kommen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.34 [2] says exactly this."
+    },
+    {
+      "beat": "antwort-nein",
+      "n": 3,
+      "text": "Und was hat Caesar überhaupt in diesem Teil Galliens zu suchen?",
+      "verdict": "supported",
+      "reason": "Caesar 1.34 [4]: he wonders what business Caesar has in his Gaul. The sentence continues his reply."
+    },
+    {
+      "beat": "antwort-nein",
+      "n": 4,
+      "text": "Den hat schließlich Ariovist im Krieg erobert.",
+      "verdict": "supported",
+      "reason": "Caesar 1.34 [4]: 'in sua Gallia, quam bello vicisset'; in context this is Ariovistus' argument."
+    },
+    {
+      "beat": "antwort-forderungen",
+      "n": 1,
+      "text": "Darauf stellt Caesar Forderungen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.35 [1]-[2]: he sends envoys again with what he demands."
+    },
+    {
+      "beat": "antwort-forderungen",
+      "n": 2,
+      "text": "Ariovist soll keine weiteren Germanen über den Rhein holen, den Häduern ihre Geiseln zurückgeben und weder gegen sie noch gegen ihre Verbündeten Krieg führen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.35 [3] lists these demands; the clause on the Sequani's hostages is only left out."
+    },
+    {
+      "beat": "antwort-forderungen",
+      "n": 3,
+      "text": "Sonst, droht Caesar, werde er das Unrecht an den Häduern nicht hinnehmen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.35 [4]: 'se Haeduorum iniurias non neglecturum'."
+    },
+    {
+      "beat": "antwort-recht",
+      "n": 1,
+      "text": "Aber Ariovist antwortet mit dem, was Rom selbst tut.",
+      "verdict": "supported",
+      "reason": "Caesar 1.36 [1]: he points out that the Roman people also rules the conquered at its own discretion."
+    },
+    {
+      "beat": "antwort-recht",
+      "n": 2,
+      "text": "Im Krieg herrschen die Sieger über die Besiegten, wie es ihnen gefällt.",
+      "verdict": "supported",
+      "reason": "Caesar 1.36 [1]: by the law of war victors rule the vanquished as they wish; in context his argument."
+    },
+    {
+      "beat": "antwort-recht",
+      "n": 3,
+      "text": "Er schreibe den Römern ja auch nicht vor, wie sie ihr Recht gebrauchen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.36 [2]: he does not prescribe to the Roman people how to use its right."
+    },
+    {
+      "beat": "antwort-drohung",
+      "n": 1,
+      "text": "Dann droht auch er.",
+      "verdict": "supported",
+      "reason": "Caesar 1.36 [6]-[7] is a threat in answer to Caesar's."
+    },
+    {
+      "beat": "antwort-drohung",
+      "n": 2,
+      "text": "Niemand habe je gegen ihn gekämpft, ohne unterzugehen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.36 [6]: 'neminem secum sine sua pernicie contendisse'."
+    },
+    {
+      "beat": "antwort-drohung",
+      "n": 3,
+      "text": "Caesar könne kommen, wann er wolle, und dann werde er sehen, was die Germanen können, die vierzehn Jahre lang kein Dach über dem Kopf hatten.",
+      "verdict": "supported",
+      "reason": "Caesar 1.36 [7]: let him come when he wished; he would learn what the Germans could do, who had not been under a roof for fourteen years."
+    },
+    {
+      "beat": "antwort-vorwand",
+      "n": 1,
+      "text": "Caesar schreibt, er habe eine Gefahr für Rom gesehen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.33 [3]: 'populo Romano periculosum videbat'."
+    },
+    {
+      "beat": "antwort-vorwand",
+      "n": 2,
+      "text": "Der Geschichtsschreiber Cassius Dio erzählt es anders.",
+      "verdict": "supported",
+      "reason": "Dio 38.34 [3]-[6] gives glory, power and a pretext as the motives instead."
+    },
+    {
+      "beat": "antwort-vorwand",
+      "n": 3,
+      "text": "Bei ihm will Caesar den Krieg, weil der ihm Ruhm und Macht bringt.",
+      "verdict": "supported",
+      "reason": "Dio 38.34 [3]: he looked to the glory from the war and the power from that glory."
+    },
+    {
+      "beat": "antwort-vorwand",
+      "n": 4,
+      "text": "Die Forderungen sollen Ariovist gar nicht einschüchtern, sondern wütend machen, damit Caesar einen Vorwand hat.",
+      "verdict": "supported",
+      "reason": "Dio 38.34 [6]: he did this not to frighten him but to enrage him and so gain a pretext for war."
+    },
+    {
+      "beat": "antwort-sueben",
+      "n": 1,
+      "text": "Zusammen mit der Antwort erreichen Caesar zwei schlechte Nachrichten.",
+      "verdict": "supported",
+      "reason": "Caesar 1.37 [1]: at the same time as the reply came envoys from the Aedui and the Treveri, each with bad news."
+    },
+    {
+      "beat": "antwort-sueben",
+      "n": 2,
+      "text": "Die Haruden, die gerade erst nach Gallien gekommen sind, verwüsten das Land der Häduer.",
+      "verdict": "supported",
+      "reason": "Caesar 1.37 [2]: the Harudes, recently brought into Gaul, were ravaging the Aedui's land."
+    },
+    {
+      "beat": "antwort-sueben",
+      "n": 3,
+      "text": "Und am Ufer des Rheins stehen hundert Gaue der Sueben und versuchen, herüberzukommen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.37 [3]: a hundred cantons of the Suebi at the banks of the Rhine, trying to cross."
+    },
+    {
+      "beat": "antwort-eile",
+      "n": 1,
+      "text": "Wenn sie sich mit Ariovist vereinigen, fürchtet Caesar, dann ist er noch schwerer aufzuhalten.",
+      "verdict": "supported",
+      "reason": "Caesar 1.37 [3]: if the new band of Suebi joined Ariovistus' forces he would be less easy to resist."
+    },
+    {
+      "beat": "antwort-eile",
+      "n": 2,
+      "text": "Deshalb besorgt er so schnell wie möglich Getreide und eilt ihm entgegen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.37 [4]: grain got as fast as possible, then forced marches toward Ariovistus."
+    },
+    {
+      "beat": "antwort-rennen",
+      "n": 1,
+      "text": "Nach drei Tagen erfährt er, dass auch Ariovist unterwegs ist, und zwar nach Vesontio, in die größte Stadt der Sequaner.",
+      "verdict": "supported",
+      "reason": "Caesar 1.38 [1]: after three days' march he hears that Ariovistus is hurrying to Vesontio, the largest town of the Sequani."
+    },
+    {
+      "beat": "antwort-rennen",
+      "n": 2,
+      "text": "Dort lagert alles, was man für einen Krieg braucht.",
+      "verdict": "supported",
+      "reason": "Caesar 1.38 [1]: greatest supply there of all things useful for war."
+    },
+    {
+      "beat": "antwort-rennen",
+      "n": 3,
+      "text": "Der Doubs fließt fast ganz um die Stadt herum, wie mit dem Zirkel gezogen, und die einzige Lücke füllt ein hoher Berg.",
+      "verdict": "supported",
+      "reason": "Caesar 1.38 [2]-[3]: the Dubis surrounds almost the whole town as if drawn with a compass; a high mountain fills the remaining gap."
+    },
+    {
+      "beat": "antwort-vesontio",
+      "n": 1,
+      "text": "Also marschiert Caesar bei Tag und bei Nacht.",
+      "verdict": "supported",
+      "reason": "Caesar 1.38 [5]: 'magnis nocturnis diurnisque itineribus contendit'."
+    },
+    {
+      "beat": "antwort-vesontio",
+      "n": 2,
+      "text": "Er ist zuerst da.",
+      "verdict": "supported",
+      "reason": "Caesar 1.38 [1] and [5]: he wanted to forestall Ariovistus and occupied the town with a garrison."
+    },
+    {
+      "beat": "antwort-fragen",
+      "n": 1,
+      "text": "Die Stadt ist gewonnen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.38 [5]: the town is occupied and garrisoned."
+    },
+    {
+      "beat": "antwort-fragen",
+      "n": 2,
+      "text": "Doch das Heer bleibt ein paar Tage, um sich mit Getreide zu versorgen, und die Männer fangen an, Fragen zu stellen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.39 [1]: a few days' stay for grain and supplies, and 'ex percontatione nostrorum'."
+    },
+    {
+      "beat": "rede-offiziere",
+      "n": 1,
+      "text": "Was sie über die Germanen hören, versetzt bald das ganze Heer in Angst.",
+      "verdict": "supported",
+      "reason": "Caesar 1.39 [1]: from this talk fear suddenly seized 'omnem exercitum'."
+    },
+    {
+      "beat": "rede-offiziere",
+      "n": 2,
+      "text": "Angefangen hat es, schreibt Caesar, bei den Offizieren, die ihm aus Freundschaft aus Rom gefolgt sind und wenig Erfahrung im Krieg haben.",
+      "verdict": "supported",
+      "reason": "Caesar 1.39 [2]: it arose first among tribunes, prefects and others who had followed him from the city out of friendship and had little military experience."
+    },
+    {
+      "beat": "rede-zelte",
+      "n": 1,
+      "text": "Die einen bitten um Urlaub, jeder mit einem anderen Grund.",
+      "verdict": "supported",
+      "reason": "Caesar 1.39 [3]: each gave a different reason and asked leave to depart."
+    },
+    {
+      "beat": "rede-zelte",
+      "n": 2,
+      "text": "Die anderen bleiben, weil sie sich schämen, doch sie verstecken sich in ihren Zelten, und manchmal können sie die Tränen nicht zurückhalten.",
+      "verdict": "supported",
+      "reason": "Caesar 1.39 [3]-[4]: some stayed out of shame, hid in their tents and at times could not hold back tears."
+    },
+    {
+      "beat": "rede-zelte",
+      "n": 3,
+      "text": "Nach und nach werden sogar die erfahrenen Soldaten und Zenturionen unsicher.",
+      "verdict": "supported",
+      "reason": "Caesar 1.39 [5]: gradually even experienced soldiers and centurions were unsettled."
+    },
+    {
+      "beat": "rede-ausreden",
+      "n": 1,
+      "text": "Wer nicht als ängstlich gelten will, hat eine Erklärung.",
+      "verdict": "supported",
+      "reason": "Caesar 1.39 [6]: those who wished to be thought less timid gave other reasons."
+    },
+    {
+      "beat": "rede-ausreden",
+      "n": 2,
+      "text": "Den Feind fürchte er nicht, sagt er, nur die engen Wege, die großen Wälder und dass das Getreide nicht rechtzeitig nachkommt.",
+      "verdict": "supported",
+      "reason": "Caesar 1.39 [6]: not the enemy, but the narrow route, the great forests and the grain supply."
+    },
+    {
+      "beat": "rede-ehrgeiz",
+      "n": 1,
+      "text": "Bei Cassius Dio aber geht es nicht nur um Angst.",
+      "verdict": "supported",
+      "reason": "Dio 38.35 [1]-[2]: besides their fear the soldiers object to the war itself."
+    },
+    {
+      "beat": "rede-ehrgeiz",
+      "n": 2,
+      "text": "Dieser Krieg gehe sie nichts an, sagen die Soldaten dort, niemand habe ihn beschlossen, und geführt werde er nur für Caesars Ehrgeiz.",
+      "verdict": "supported",
+      "reason": "Dio 38.35 [2]: a war neither their concern (προσήκοντα) nor voted, undertaken for Caesar's personal ambition."
+    },
+    {
+      "beat": "rede-ehrgeiz",
+      "n": 3,
+      "text": "Wenn er nicht umkehrt, drohen sie, dann lassen sie ihn im Stich.",
+      "verdict": "supported",
+      "reason": "Dio 38.35 [2]: they threatened to desert him 'ἂν μὴ μεταβάληται'. The Greek means changing his course; 'umkehrt' is read in that sense."
+    },
+    {
+      "beat": "rede-einsatz",
+      "n": 1,
+      "text": "Folgen sie ihm jetzt nicht, dann hat Caesar diesen Krieg wohl verloren, bevor er Ariovist überhaupt gesehen hat.",
+      "verdict": "supported",
+      "reason": "Guess, marked as one by 'wohl'."
+    },
+    {
+      "beat": "rede-einsatz",
+      "n": 2,
+      "text": "Dann schützt vermutlich niemand mehr die Häduer und die Sequaner.",
+      "verdict": "supported",
+      "reason": "Guess, marked as one by 'vermutlich'."
+    },
+    {
+      "beat": "rede-einsatz",
+      "n": 3,
+      "text": "Und jeder Tag, der hier vergeht, hilft wahrscheinlich den Sueben am Rhein.",
+      "verdict": "supported",
+      "reason": "Guess, marked as one by 'wahrscheinlich'."
+    },
+    {
+      "beat": "rede-rat",
+      "n": 1,
+      "text": "Also ruft er die Zenturionen aller Ränge zusammen und schimpft.",
+      "verdict": "supported",
+      "reason": "Caesar 1.40 [1]: council called with centurions of all ranks, 'vehementer eos incusavit'."
+    },
+    {
+      "beat": "rede-rat",
+      "n": 2,
+      "text": "Wohin er sie führe und wozu, das hätten sie nicht zu fragen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.40 [1]: he blames them for thinking they should ask where or for what purpose they were led."
+    },
+    {
+      "beat": "rede-rat",
+      "n": 3,
+      "text": "Und wovor haben sie eigentlich Angst?",
+      "verdict": "supported",
+      "reason": "Caesar 1.40 [4]: 'quid tandem vererentur?'"
+    },
+    {
+      "beat": "rede-rat",
+      "n": 4,
+      "text": "Schon Marius hat die Kimbern und Teutonen geschlagen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.40 [5]: 'Cimbris et Teutonis a C. Mario pulsis'."
+    },
+    {
+      "beat": "rede-rat",
+      "n": 5,
+      "text": "Ariovists Germanen aber sind oft von den Helvetiern besiegt worden, und selbst die Helvetier waren diesem Heer nicht gewachsen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.40 [7]: these same Germans were often met and mostly beaten by the Helvetii, who were no match for the Roman army."
+    },
+    {
+      "beat": "rede-antworten",
+      "n": 1,
+      "text": "Dann nimmt er ihnen Ausrede für Ausrede.",
+      "verdict": "supported",
+      "reason": "Caesar 1.40 [10]-[11]: he answers those who hide their fear behind grain supply and route."
+    },
+    {
+      "beat": "rede-antworten",
+      "n": 2,
+      "text": "Das Getreide?",
+      "verdict": "supported",
+      "reason": "Names the excuse answered in Caesar 1.40 [10]-[11]."
+    },
+    {
+      "beat": "rede-antworten",
+      "n": 3,
+      "text": "Das ist seine Sorge, und auf den Feldern ist es schon reif.",
+      "verdict": "supported",
+      "reason": "Caesar 1.40 [11]: 'Haec sibi esse curae ... iamque esse in agris frumenta matura'."
+    },
+    {
+      "beat": "rede-antworten",
+      "n": 4,
+      "text": "Der Weg?",
+      "verdict": "supported",
+      "reason": "Names the excuse answered in Caesar 1.40 [10]-[11]."
+    },
+    {
+      "beat": "rede-antworten",
+      "n": 5,
+      "text": "Über den können sie bald selbst urteilen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.40 [11]: 'de itinere ipsos brevi tempore iudicaturos'."
+    },
+    {
+      "beat": "rede-glueck",
+      "n": 1,
+      "text": "Und dass die Soldaten nicht gehorchen sollen, beunruhigt ihn nicht, behauptet er.",
+      "verdict": "supported",
+      "reason": "Caesar 1.40 [12]: 'nihil se ea re commoveri'."
+    },
+    {
+      "beat": "rede-glueck",
+      "n": 2,
+      "text": "So etwas geschehe nur Feldherren, die das Glück verlassen hat oder die der Habgier überführt sind.",
+      "verdict": "supported",
+      "reason": "Caesar 1.40 [12]: whenever an army disobeyed, either fortune had failed the general or greed had been proved."
+    },
+    {
+      "beat": "rede-glueck",
+      "n": 3,
+      "text": "Dass er ein ehrlicher Mann ist, zeige aber sein ganzes Leben, und dass er Glück hat, habe man im Krieg gegen die Helvetier gesehen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.40 [13]: his integrity seen in his whole life, his good fortune in the Helvetian war."
+    },
+    {
+      "beat": "rede-zehnte",
+      "n": 1,
+      "text": "Eigentlich wollte er mit dem Aufbruch noch warten.",
+      "verdict": "supported",
+      "reason": "Caesar 1.40 [14]: he had meant to put it off to a later day."
+    },
+    {
+      "beat": "rede-zehnte",
+      "n": 2,
+      "text": "Jetzt aber zieht er schon in der nächsten Nacht los, um zu sehen, was bei seinen Männern stärker ist, das Pflichtgefühl oder die Angst.",
+      "verdict": "supported",
+      "reason": "Caesar 1.40 [14]: he will break camp the next night to see whether honour and duty or fear is stronger."
+    },
+    {
+      "beat": "rede-zehnte",
+      "n": 3,
+      "text": "Und wenn ihm sonst niemand folgt, dann geht er mit der Zehnten Legion allein.",
+      "verdict": "supported",
+      "reason": "Caesar 1.40 [15]: 'cum sola decima legione iturum'."
+    },
+    {
+      "beat": "rede-zehnte",
+      "n": 4,
+      "text": "An ihr zweifelt er nicht.",
+      "verdict": "supported",
+      "reason": "Caesar 1.40 [15]: 'de qua non dubitet'."
+    },
+    {
+      "beat": "rede-dank",
+      "n": 1,
+      "text": "Da schlägt die Stimmung um.",
+      "verdict": "supported",
+      "reason": "Caesar 1.41 [1]: the minds of all were wonderfully changed."
+    },
+    {
+      "beat": "rede-dank",
+      "n": 2,
+      "text": "Die Zehnte Legion dankt ihm als Erste.",
+      "verdict": "supported",
+      "reason": "Caesar 1.41 [2]: 'princepsque X. legio ... gratias egit'."
+    },
+    {
+      "beat": "rede-dank",
+      "n": 3,
+      "text": "Danach lassen sich auch die anderen Legionen entschuldigen: Sie hätten nie gezweifelt und nie Angst gehabt.",
+      "verdict": "supported",
+      "reason": "Caesar 1.41 [3]: the other legions made excuse through tribunes and centurions: never doubted, never feared."
+    },
+    {
+      "beat": "rede-plutarch",
+      "n": 1,
+      "text": "Bei Plutarch klingt Caesar noch härter.",
+      "verdict": "supported",
+      "reason": "A comparison of tone; Plutarch 19 [2] has him tell them to leave as unmanly and soft, which carries it."
+    },
+    {
+      "beat": "rede-plutarch",
+      "n": 2,
+      "text": "Dort sagt er vor allem den jungen Vornehmen, die auf ein gutes Leben und auf Geld gehofft haben, sie sollen nach Hause gehen, wenn sie so weich sind.",
+      "verdict": "supported",
+      "reason": "Plutarch 19 [2]: the frightened officers, especially the young nobles who hoped for luxury and money, are told to go, being so unmanly and soft."
+    },
+    {
+      "beat": "rede-umweg",
+      "n": 1,
+      "text": "Noch vor Tagesanbruch bricht er auf, und seine Legionen folgen ihm.",
+      "verdict": "supported",
+      "reason": "Caesar 1.41 [4]: he set out in the fourth watch, leading the army; Goldsworthy p227 says before dawn."
+    },
+    {
+      "beat": "rede-umweg",
+      "n": 2,
+      "text": "Doch er führt sie auf einen Umweg von mehr als fünfzig Meilen, also mehr als siebzig Kilometern, damit es durch offenes Land geht.",
+      "verdict": "supported",
+      "reason": "Caesar 1.41 [4]: a detour of more than fifty miles to lead the army through open country; the conversion fits Roman miles."
+    },
+    {
+      "beat": "rede-umweg",
+      "n": 3,
+      "text": "Ganz unrecht hatten seine Männer mit den engen Wegen wohl nicht.",
+      "verdict": "supported",
+      "reason": "Marked by 'wohl'; Goldsworthy p227 says the change may suggest he saw some justification in the criticism, and Caesar 1.39 [6] names the narrow route."
+    },
+    {
+      "beat": "rede-spaeher",
+      "n": 1,
+      "text": "Vermutlich ziehen sie in die Gegend des heutigen Belfort.",
+      "verdict": "supported",
+      "reason": "Marked by 'vermutlich'; Landmark p39 note 1.43a and p45 note 1.48b place the events near modern Belfort."
+    },
+    {
+      "beat": "rede-spaeher",
+      "n": 2,
+      "text": "Am siebten Tag melden die Späher: Ariovists Truppen sind noch vierundzwanzig Meilen entfernt, etwa fünfunddreißig Kilometer.",
+      "verdict": "supported",
+      "reason": "Caesar 1.41 [5]: on the seventh day scouts report Ariovistus' forces 24 miles away; the conversion fits."
+    },
+    {
+      "beat": "huegel-angebot",
+      "n": 1,
+      "text": "Jetzt, da Caesar so nahe ist, will Ariovist auf einmal doch reden.",
+      "verdict": "supported",
+      "reason": "Caesar 1.42 [1]: he now agrees to the talk because Caesar has come nearer."
+    },
+    {
+      "beat": "huegel-angebot",
+      "n": 2,
+      "text": "Aber er stellt eine Bedingung: Beide sollen nur mit Reitern kommen, ohne einen einzigen Fußsoldaten, denn er fürchte eine Falle.",
+      "verdict": "supported",
+      "reason": "Caesar 1.42 [5]: no foot soldier, both with cavalry only, since he feared an ambush."
+    },
+    {
+      "beat": "huegel-pferde",
+      "n": 1,
+      "text": "Doch Caesars Reiter sind Gallier, und denen wagt er sein Leben nicht anzuvertrauen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.42 [6]: he did not dare entrust his safety to the Gallic cavalry."
+    },
+    {
+      "beat": "huegel-pferde",
+      "n": 2,
+      "text": "Das Gespräch absagen will er auch nicht.",
+      "verdict": "supported",
+      "reason": "Caesar 1.42 [6]: he did not want the talk to be called off."
+    },
+    {
+      "beat": "huegel-pferde",
+      "n": 3,
+      "text": "Also lässt er die Gallier absteigen und setzt Soldaten der Zehnten Legion auf ihre Pferde.",
+      "verdict": "supported",
+      "reason": "Caesar 1.42 [6]: Gallic riders taken off their horses, soldiers of the Tenth put on them."
+    },
+    {
+      "beat": "huegel-pferde",
+      "n": 4,
+      "text": "Einer von ihnen scherzt, Caesar tue mehr, als er versprochen habe: Zur Leibwache wollte er sie machen, und jetzt erhebt er sie in den Ritterstand.",
+      "verdict": "supported",
+      "reason": "Caesar 1.42 [7]: the soldier's joke, more than promised, praetorian cohort and now 'ad equum rescribere'; Ritterstand is the sense of the pun."
+    },
+    {
+      "beat": "huegel-zehn",
+      "n": 1,
+      "text": "In einer weiten Ebene erhebt sich ein großer Erdhügel, etwa gleich weit von beiden Lagern entfernt.",
+      "verdict": "supported",
+      "reason": "Caesar 1.43 [1]: a great plain with a fairly large earthen mound, about equally far from both camps."
+    },
+    {
+      "beat": "huegel-zehn",
+      "n": 2,
+      "text": "Zweihundert Schritt davor bleiben die Reiter beider Seiten stehen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.43 [2]: Caesar's mounted legion halts 200 paces from the mound, Ariovistus' riders at the same distance."
+    },
+    {
+      "beat": "huegel-zehn",
+      "n": 3,
+      "text": "Von dort reiten Caesar und Ariovist weiter, jeder mit zehn Mann, und auf dem Hügel bleiben alle im Sattel.",
+      "verdict": "partly",
+      "reason": "Caesar 1.43 [3] gives the ten men each and the talk on horseback only as Ariovistus' demand ('postulavit'); [4] says only that they came there. That all really did so, with ten men and staying in the saddle, is inferred, not said."
+    },
+    {
+      "beat": "huegel-caesar",
+      "n": 1,
+      "text": "Caesar erinnert ihn daran, was er Rom verdankt.",
+      "verdict": "supported",
+      "reason": "Caesar 1.43 [4]: he recalls his own and the Senate's favours."
+    },
+    {
+      "beat": "huegel-caesar",
+      "n": 2,
+      "text": "König und Freund habe ihn der Senat genannt, und solche Ehren bekämen nur wenige.",
+      "verdict": "supported",
+      "reason": "Caesar 1.43 [4]: called king and friend by the Senate, which had fallen to few."
+    },
+    {
+      "beat": "huegel-caesar",
+      "n": 3,
+      "text": "Dann stellt er noch einmal die Forderungen, die schon seine Gesandten überbracht haben.",
+      "verdict": "supported",
+      "reason": "Caesar 1.43 [9]: 'Postulavit deinde eadem quae legatis in mandatis dederat'."
+    },
+    {
+      "beat": "huegel-provinz",
+      "n": 1,
+      "text": "Ariovist aber dreht den Vorwurf um: Er sei nicht von selbst über den Rhein gekommen, sagt er, die Gallier hätten ihn gerufen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.44 [2]: he crossed the Rhine not of his own accord but asked and summoned by the Gauls."
+    },
+    {
+      "beat": "huegel-provinz",
+      "n": 2,
+      "text": "Nie zuvor habe ein römisches Heer die Grenzen der Provinz überschritten.",
+      "verdict": "supported",
+      "reason": "Caesar 1.44 [7] says this, as Ariovistus' words; the subjunctive keeps the attribution."
+    },
+    {
+      "beat": "huegel-provinz",
+      "n": 3,
+      "text": "Was also will Caesar hier?",
+      "verdict": "supported",
+      "reason": "Caesar 1.44 [8]: 'Quid sibi vellet? Cur in suas possessiones veniret?'"
+    },
+    {
+      "beat": "huegel-provinz",
+      "n": 4,
+      "text": "Dieses Gallien sei seine Provinz, so wie das andere die der Römer.",
+      "verdict": "supported",
+      "reason": "Caesar 1.44 [8]: 'Provinciam suam hanc esse Galliam, sicut illam nostram'."
+    },
+    {
+      "beat": "huegel-recht",
+      "n": 1,
+      "text": "Nach den Regeln der Zeit hatte er damit wohl nicht einmal unrecht.",
+      "verdict": "supported",
+      "reason": "Landmark p32 note 1.36a (correct by the norms of international relations) and p41 note 1.44a (arguments of this speech quite justified); hedged with 'wohl'."
+    },
+    {
+      "beat": "huegel-mord",
+      "n": 1,
+      "text": "Und dann wird er noch deutlicher.",
+      "verdict": "supported",
+      "reason": "Transition to the open threat in Caesar 1.44 [11]-[12]."
+    },
+    {
+      "beat": "huegel-mord",
+      "n": 2,
+      "text": "Wenn Caesar nicht abzieht, behandelt er ihn als Feind.",
+      "verdict": "supported",
+      "reason": "Caesar 1.44 [11]: unless he withdraws, he will treat him as an enemy."
+    },
+    {
+      "beat": "huegel-mord",
+      "n": 3,
+      "text": "Und wenn Ariovist Caesar tötet, dann tut er damit vielen vornehmen Männern in Rom einen Gefallen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.44 [12]: by killing him he would please many nobles and leading men of the Roman people."
+    },
+    {
+      "beat": "huegel-mord",
+      "n": 4,
+      "text": "Das wisse er von diesen Männern selbst, durch ihre Boten.",
+      "verdict": "supported",
+      "reason": "Caesar 1.44 [12]: 'id se ab ipsis per eorum nuntios compertum habere'."
+    },
+    {
+      "beat": "huegel-mord",
+      "n": 5,
+      "text": "So steht es in Caesars eigenem Buch.",
+      "verdict": "supported",
+      "reason": "The passage is Caesar's own Gallic War, 1.44 [12]."
+    },
+    {
+      "beat": "huegel-handel",
+      "n": 1,
+      "text": "Doch er macht ihm auch ein Angebot.",
+      "verdict": "supported",
+      "reason": "Caesar 1.44 [13] contains the offer."
+    },
+    {
+      "beat": "huegel-handel",
+      "n": 2,
+      "text": "Wenn Caesar geht und ihm Gallien überlässt, dann belohnt er ihn reich und führt für ihn jeden Krieg, den er will.",
+      "verdict": "supported",
+      "reason": "Caesar 1.44 [13]: if he leaves and hands over Gaul, a great reward and any wars he wishes fought for him."
+    },
+    {
+      "beat": "huegel-steine",
+      "n": 1,
+      "text": "Noch während sie verhandeln, kommt eine Meldung: Ariovists Reiter rücken näher an den Hügel heran und werfen Steine und Speere auf die Römer.",
+      "verdict": "supported",
+      "reason": "Caesar 1.46 [1]: during the talk it is reported that Ariovistus' riders come nearer the mound and throw stones and missiles at the Romans."
+    },
+    {
+      "beat": "huegel-wurf",
+      "n": 1,
+      "text": "Caesar bricht das Gespräch ab und reitet zu seinen Leuten zurück.",
+      "verdict": "supported",
+      "reason": "Caesar 1.46 [2]: he ended the talk and withdrew to his men."
+    },
+    {
+      "beat": "huegel-wurf",
+      "n": 2,
+      "text": "Kein einziger Speer darf zurückfliegen, befiehlt er.",
+      "verdict": "supported",
+      "reason": "Caesar 1.46 [2]: he ordered that no missile at all be thrown back."
+    },
+    {
+      "beat": "huegel-wurf",
+      "n": 3,
+      "text": "Vor dem Kampf sei ihm nicht bange gewesen, schreibt er, aber niemand sollte sagen können, er habe den Feind bei einem Gespräch in eine Falle gelockt.",
+      "verdict": "supported",
+      "reason": "Caesar 1.46 [3]: he saw no danger in a fight but would not have it said that they were trapped by him under a pledge at a parley."
+    },
+    {
+      "beat": "huegel-boten",
+      "n": 1,
+      "text": "Zwei Tage später will Ariovist noch einmal reden.",
+      "verdict": "supported",
+      "reason": "Caesar 1.47 [1]: 'Biduo post' Ariovistus asks to resume the talks."
+    },
+    {
+      "beat": "huegel-boten",
+      "n": 2,
+      "text": "Diesmal geht Caesar nicht selbst.",
+      "verdict": "supported",
+      "reason": "Caesar 1.47 [2] and [4]: he saw no reason for a talk and sent others."
+    },
+    {
+      "beat": "huegel-boten",
+      "n": 3,
+      "text": "Er schickt den jungen Procillus, der Gallisch spricht wie Ariovist.",
+      "verdict": "supported",
+      "reason": "Caesar 1.47 [4]: Procillus, 'adulescentem', chosen also for his Gallic, which Ariovistus spoke from long habit."
+    },
+    {
+      "beat": "huegel-boten",
+      "n": 4,
+      "text": "Mit ihm geht Metius, ein Gastfreund des Königs.",
+      "verdict": "supported",
+      "reason": "Caesar 1.47 [4]: 'M. Metium, qui hospitio Ariovisti utebatur'."
+    },
+    {
+      "beat": "huegel-ketten",
+      "n": 1,
+      "text": "Als Ariovist die beiden in seinem Lager sieht, schreit er vor dem ganzen Heer, was sie bei ihm wollen und ob sie etwa spionieren.",
+      "verdict": "supported",
+      "reason": "Caesar 1.47 [5]: on seeing them in his camp he shouted before his army why they came and whether to spy."
+    },
+    {
+      "beat": "huegel-ketten",
+      "n": 2,
+      "text": "Sie versuchen zu antworten, doch er lässt sie nicht zu Wort kommen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.47 [5]: 'Conantes dicere prohibuit'."
+    },
+    {
+      "beat": "huegel-ketten",
+      "n": 3,
+      "text": "Er legt sie in Ketten.",
+      "verdict": "supported",
+      "reason": "Caesar 1.47 [5]: 'in catenas coniecit'."
+    },
+    {
+      "beat": "getreide-vorbei",
+      "n": 1,
+      "text": "Noch am selben Tag rückt Ariovist vor.",
+      "verdict": "supported",
+      "reason": "Caesar 1.48 [1]: 'Eodem die castra promovit'."
+    },
+    {
+      "beat": "getreide-vorbei",
+      "n": 2,
+      "text": "Am Tag darauf zieht er mit seinem Heer an Caesars Lager vorbei und schlägt zwei Meilen dahinter sein eigenes auf.",
+      "verdict": "supported",
+      "reason": "Caesar 1.48 [2]: next day he led his forces past Caesar's camp and camped two miles beyond it."
+    },
+    {
+      "beat": "getreide-vorbei",
+      "n": 3,
+      "text": "Damit steht er zwischen den Römern und dem Getreide, das ihnen die Sequaner und die Häduer schicken sollen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.48 [2]: to cut Caesar off from grain coming from the Sequani and Aedui; 1.49 [1] confirms the effect."
+    },
+    {
+      "beat": "getreide-hunger",
+      "n": 1,
+      "text": "Schlagen muss er Caesar so vielleicht gar nicht.",
+      "verdict": "supported",
+      "reason": "Guess, marked as one by 'vielleicht'."
+    },
+    {
+      "beat": "getreide-hunger",
+      "n": 2,
+      "text": "Er kann wohl einfach warten, bis das römische Heer hungert.",
+      "verdict": "supported",
+      "reason": "Guess, marked as one by 'wohl'."
+    },
+    {
+      "beat": "getreide-fuenf",
+      "n": 1,
+      "text": "Caesar lässt sein Heer vor dem Lager antreten, damit Ariovist kämpfen kann, wenn er will.",
+      "verdict": "supported",
+      "reason": "Caesar 1.48 [3]: forces drawn up before the camp so that Ariovistus had the chance to fight if he wished."
+    },
+    {
+      "beat": "getreide-fuenf",
+      "n": 2,
+      "text": "Fünf Tage hintereinander stehen die Legionen dort in Schlachtordnung, doch Ariovist hält sein Heer die ganze Zeit im Lager.",
+      "verdict": "supported",
+      "reason": "Caesar 1.48 [3]-[4]: five days in a row in battle order; Ariovistus kept his army in camp on all these days."
+    },
+    {
+      "beat": "getreide-reiter",
+      "n": 1,
+      "text": "Nur seine Reiter kämpfen, und zwar jeden Tag.",
+      "verdict": "supported",
+      "reason": "Caesar 1.48 [4]: 'equestri proelio cotidie contendit' while the army stayed in camp."
+    },
+    {
+      "beat": "getreide-reiter",
+      "n": 2,
+      "text": "Sechstausend sind es nach Caesars Zählung, und jeder hat sich einen schnellen und tapferen Mann zu Fuß ausgesucht, der ihn im Kampf beschützt.",
+      "verdict": "supported",
+      "reason": "Caesar 1.48 [5]: six thousand riders, each having chosen one very fast and brave foot soldier for his safety."
+    },
+    {
+      "beat": "getreide-reiter",
+      "n": 3,
+      "text": "Fällt ein Reiter verwundet vom Pferd, stellen sich diese Männer um ihn.",
+      "verdict": "supported",
+      "reason": "Caesar 1.48 [6]: they stood around a rider who fell from his horse with a serious wound."
+    },
+    {
+      "beat": "getreide-reiter",
+      "n": 4,
+      "text": "Und wenn es schnell gehen muss, halten sie sich an den Mähnen fest und laufen mit den Pferden mit.",
+      "verdict": "supported",
+      "reason": "Caesar 1.48 [7]: for a longer advance or quick retreat they held the manes and kept pace with the horses."
+    },
+    {
+      "beat": "getreide-plan",
+      "n": 1,
+      "text": "Der Weg für das Getreide aber bleibt versperrt.",
+      "verdict": "supported",
+      "reason": "Caesar 1.49 [1]: 'ne diutius commeatu prohiberetur' shows the supply still blocked."
+    },
+    {
+      "beat": "getreide-plan",
+      "n": 2,
+      "text": "Deshalb will Caesar ihn wieder freimachen, und zwar mit einem zweiten Lager auf der anderen Seite der Germanen, nur etwa sechshundert Schritt von ihnen entfernt.",
+      "verdict": "supported",
+      "reason": "Caesar 1.49 [1]: a camp site beyond the Germans, about 600 paces from them, so as not to be cut off any longer."
+    },
+    {
+      "beat": "getreide-plan",
+      "n": 3,
+      "text": "In drei Linien marschiert sein Heer dorthin.",
+      "verdict": "supported",
+      "reason": "Caesar 1.49 [1]: 'acieque triplici instructa ad eum locum venit'."
+    },
+    {
+      "beat": "getreide-bau",
+      "n": 1,
+      "text": "Die ersten beiden Linien bleiben unter Waffen, die dritte beginnt zu graben.",
+      "verdict": "supported",
+      "reason": "Caesar 1.49 [2]: first and second lines under arms, the third fortifies the camp."
+    },
+    {
+      "beat": "getreide-bau",
+      "n": 2,
+      "text": "Etwa sechzehntausend Mann schickt Ariovist nach Caesars Zählung dagegen los, dazu alle seine Reiter.",
+      "verdict": "supported",
+      "reason": "Caesar 1.49 [3]: about sixteen thousand light-armed men with all the cavalry."
+    },
+    {
+      "beat": "getreide-bau",
+      "n": 3,
+      "text": "Sie sollen die Römer erschrecken und den Bau verhindern.",
+      "verdict": "supported",
+      "reason": "Caesar 1.49 [3]: to frighten the Romans and keep them from fortifying."
+    },
+    {
+      "beat": "getreide-steht",
+      "n": 1,
+      "text": "Doch die beiden Linien wehren die Angreifer ab, während die dritte weitergräbt.",
+      "verdict": "supported",
+      "reason": "Caesar 1.49 [4]: two lines are to drive off the enemy, the third to finish the work; the camp is then finished."
+    },
+    {
+      "beat": "getreide-steht",
+      "n": 2,
+      "text": "Schließlich steht das kleine Lager.",
+      "verdict": "supported",
+      "reason": "Caesar 1.49 [4]: 'Munitis castris', set against the 'castra maiora'."
+    },
+    {
+      "beat": "getreide-steht",
+      "n": 3,
+      "text": "Zwei Legionen bleiben darin, die übrigen vier führt Caesar in das große zurück.",
+      "verdict": "supported",
+      "reason": "Caesar 1.49 [4]: two legions left there, the other four led back to the larger camp."
+    },
+    {
+      "beat": "getreide-mittag",
+      "n": 1,
+      "text": "Aber seine Schlacht bekommt Caesar noch immer nicht.",
+      "verdict": "supported",
+      "reason": "Caesar 1.50 [1]-[2]: he offers battle and the enemy still does not come out."
+    },
+    {
+      "beat": "getreide-mittag",
+      "n": 2,
+      "text": "Am nächsten Tag lässt er das Heer aus beiden Lagern ausrücken, doch wieder kommt niemand heraus, und gegen Mittag führt er seine Männer zurück.",
+      "verdict": "supported",
+      "reason": "Caesar 1.50 [1]-[2]: next day out of both camps, no one came out even then, back about midday."
+    },
+    {
+      "beat": "getreide-angriff",
+      "n": 1,
+      "text": "Erst jetzt schickt Ariovist einen Teil seines Heeres los, gegen das kleine Lager.",
+      "verdict": "supported",
+      "reason": "Caesar 1.50 [2]: 'Tum demum' he sent part of his forces against the smaller camp."
+    },
+    {
+      "beat": "getreide-angriff",
+      "n": 2,
+      "text": "Bis zum Abend wird auf beiden Seiten erbittert gekämpft, und viele werden verwundet.",
+      "verdict": "supported",
+      "reason": "Caesar 1.50 [2]: fierce fighting on both sides until evening, many wounds given and received."
+    },
+    {
+      "beat": "getreide-angriff",
+      "n": 3,
+      "text": "Als die Sonne untergeht, zieht er seine Truppen wieder ab.",
+      "verdict": "supported",
+      "reason": "Caesar 1.50 [2]: at sunset he led his forces back to camp."
+    },
+    {
+      "beat": "getreide-raetsel",
+      "n": 1,
+      "text": "Ariovists Männer können also kämpfen.",
+      "verdict": "supported",
+      "reason": "Follows from the fierce fighting in Caesar 1.50 [2] and the daily cavalry fights in 1.48 [4]."
+    },
+    {
+      "beat": "getreide-raetsel",
+      "n": 2,
+      "text": "Warum nimmt er dann die große Schlacht nicht an?",
+      "verdict": "supported",
+      "reason": "A question; its premise is in Caesar 1.48 [4] and 1.50 [2]-[3]."
+    },
+    {
+      "beat": "neumond-lose",
+      "n": 1,
+      "text": "Die Antwort bekommt Caesar von seinen Gefangenen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.50 [3]: he learned the reason by questioning captives."
+    },
+    {
+      "beat": "neumond-lose",
+      "n": 2,
+      "text": "Bei den Germanen, erfährt er, werfen die Frauen das Los und sagen danach, ob man kämpfen soll oder nicht.",
+      "verdict": "supported",
+      "reason": "Caesar 1.50 [3]: the matrons declare by lots and prophecies whether battle is useful or not."
+    },
+    {
+      "beat": "neumond-lose",
+      "n": 3,
+      "text": "Und diesmal haben sie verkündet: Vor dem Neumond können die Germanen nicht siegen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.50 [4]: it was not 'fas' for the Germans to win if they fought before the new moon."
+    },
+    {
+      "beat": "neumond-lose",
+      "n": 4,
+      "text": "Es ist vermutlich September, und bis zum Neumond sind es wohl nur noch wenige Tage.",
+      "verdict": "supported",
+      "reason": "Landmark p46 note 1.50d: the new moon was still a few days off and fell in September; hedged."
+    },
+    {
+      "beat": "neumond-spiegel",
+      "n": 1,
+      "text": "In Vesontio hatte Caesars Heer Angst vor diesem Gegner.",
+      "verdict": "supported",
+      "reason": "Caesar 1.39 [1]: fear seized the whole army at Vesontio."
+    },
+    {
+      "beat": "neumond-spiegel",
+      "n": 2,
+      "text": "Jetzt ist es Ariovists Heer, das zurückgehalten wird, durch einen Spruch der Frauen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.50 [3]-[4]: Ariovistus avoided a decisive battle because of the women's declaration."
+    },
+    {
+      "beat": "neumond-plan",
+      "n": 1,
+      "text": "Caesar will nicht warten, bis ihre Zeit kommt.",
+      "verdict": "supported",
+      "reason": "Plutarch 19 [4]: rather than sit and wait for their moment."
+    },
+    {
+      "beat": "neumond-plan",
+      "n": 2,
+      "text": "Plutarch erklärt seinen Plan so: Es ist besser, jetzt zu kämpfen, solange ihnen der Mut fehlt.",
+      "verdict": "supported",
+      "reason": "Plutarch 19 [4]: it seemed good to engage them while they were dispirited (ἀπροθύμοις)."
+    },
+    {
+      "beat": "neumond-hilfstruppen",
+      "n": 1,
+      "text": "Am nächsten Tag stellt er alle Hilfstruppen vor dem kleinen Lager auf, wo der Feind sie sehen kann.",
+      "verdict": "supported",
+      "reason": "Caesar 1.51 [1]: next day all auxiliaries in the enemy's sight before the smaller camp."
+    },
+    {
+      "beat": "neumond-hilfstruppen",
+      "n": 2,
+      "text": "Sie sollen Eindruck machen, denn im Vergleich zu den Germanen hat er, wie er schreibt, nur wenige Legionäre.",
+      "verdict": "supported",
+      "reason": "Caesar 1.51 [1]: for show, because his legionaries were weaker in number compared with the enemy."
+    },
+    {
+      "beat": "neumond-hilfstruppen",
+      "n": 3,
+      "text": "Er selbst führt das Heer in drei Linien bis an das Lager der Germanen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.51 [1]: 'triplici instructa acie usque ad castra hostium accessit'."
+    },
+    {
+      "beat": "neumond-wagen",
+      "n": 1,
+      "text": "Jetzt müssen die Germanen heraus, schreibt Caesar.",
+      "verdict": "supported",
+      "reason": "Caesar 1.51 [2]: 'Tum demum necessario' they led out their forces."
+    },
+    {
+      "beat": "neumond-wagen",
+      "n": 2,
+      "text": "Stamm neben Stamm stellen sie sich auf, und auch Sueben und Haruden sind dabei.",
+      "verdict": "supported",
+      "reason": "Caesar 1.51 [2]: drawn up by tribes at equal intervals, Harudes and Suebi among them."
+    },
+    {
+      "beat": "neumond-wagen",
+      "n": 3,
+      "text": "Mit Wagen und Karren schließen sie ihr ganzes Heer ein, damit niemand auf Flucht hoffen kann.",
+      "verdict": "supported",
+      "reason": "Caesar 1.51 [2]: the whole line surrounded with wagons and carts so that no hope was left in flight."
+    },
+    {
+      "beat": "neumond-dio",
+      "n": 1,
+      "text": "Bei Cassius Dio dagegen zwingt Ariovist niemand.",
+      "verdict": "supported",
+      "reason": "Dio 38.48 [4]: he leads out against the Romans because things went well and he cared little for the women; no compulsion is told."
+    },
+    {
+      "beat": "neumond-dio",
+      "n": 2,
+      "text": "Am Abend zuvor hat er dort beinahe den römischen Wall erobert, und seitdem gibt er nicht mehr viel auf den Spruch der Frauen.",
+      "verdict": "supported",
+      "reason": "Dio 38.48 [3]-[4]: towards evening he almost took their rampart, then paid little more heed to the women; battle the next day."
+    },
+    {
+      "beat": "neumond-frauen",
+      "n": 1,
+      "text": "Auf den Wagen stehen jetzt die Frauen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.51 [3]: 'Eo mulieres imposuerunt'."
+    },
+    {
+      "beat": "neumond-frauen",
+      "n": 2,
+      "text": "Sie strecken die Hände aus und flehen die Männer unter Tränen an, sie nicht in die Sklaverei der Römer zu geben.",
+      "verdict": "supported",
+      "reason": "Caesar 1.51 [3]: with outstretched hands, weeping, they begged not to be given into slavery to the Romans."
+    },
+    {
+      "beat": "schlacht-rechts",
+      "n": 1,
+      "text": "Caesar gibt jeder Legion einen hohen Offizier, damit jeder Mann einen Zeugen für seine Tapferkeit hat.",
+      "verdict": "supported",
+      "reason": "Caesar 1.52 [1]: one legate each, and the quaestor, over the legions, so that each man had a witness of his courage."
+    },
+    {
+      "beat": "schlacht-rechts",
+      "n": 2,
+      "text": "Er selbst beginnt die Schlacht auf dem rechten Flügel, weil ihm der Feind dort am schwächsten scheint.",
+      "verdict": "supported",
+      "reason": "Caesar 1.52 [2]: he began the battle on the right wing, having noticed that part of the enemy was least firm."
+    },
+    {
+      "beat": "schlacht-speere",
+      "n": 1,
+      "text": "Auf das Zeichen stürmen die Römer los.",
+      "verdict": "supported",
+      "reason": "Caesar 1.52 [3]: 'signo dato impetum fecerunt'."
+    },
+    {
+      "beat": "schlacht-speere",
+      "n": 2,
+      "text": "Aber auch die Germanen rennen, so plötzlich und so schnell, dass zum Werfen kein Platz mehr bleibt.",
+      "verdict": "supported",
+      "reason": "Caesar 1.52 [3]: the enemy ran forward so suddenly and fast that there was no room to throw."
+    },
+    {
+      "beat": "schlacht-speere",
+      "n": 3,
+      "text": "Gegen die Helvetier haben die Speere noch die Schilde durchbohrt und aneinandergeheftet.",
+      "verdict": "supported",
+      "reason": "Caesar 1.25 [3]: shields pierced and pinned together by the javelins."
+    },
+    {
+      "beat": "schlacht-speere",
+      "n": 4,
+      "text": "Jetzt lassen die Soldaten sie fallen und greifen zum Schwert.",
+      "verdict": "supported",
+      "reason": "Caesar 1.52 [4]: 'Relictis pilis comminus gladiis pugnatum est'."
+    },
+    {
+      "beat": "schlacht-schilde",
+      "n": 1,
+      "text": "Die Germanen schließen sich schnell zu einer dichten Masse zusammen und halten den Schwertern stand.",
+      "verdict": "supported",
+      "reason": "Caesar 1.52 [4]: they quickly formed a phalanx and met the sword attacks."
+    },
+    {
+      "beat": "schlacht-schilde",
+      "n": 2,
+      "text": "Da springen etliche Römer auf diese Wand aus Schilden hinauf.",
+      "verdict": "supported",
+      "reason": "Caesar 1.52 [5]: 'complures nostri qui in phalanga insilirent'."
+    },
+    {
+      "beat": "schlacht-schilde",
+      "n": 3,
+      "text": "Sie reißen die Schilde mit den Händen weg und stechen von oben zu.",
+      "verdict": "supported",
+      "reason": "Caesar 1.52 [5]: they tore away the shields by hand and wounded from above."
+    },
+    {
+      "beat": "schlacht-links",
+      "n": 1,
+      "text": "So wird der linke Flügel der Germanen geschlagen und flieht.",
+      "verdict": "supported",
+      "reason": "Caesar 1.52 [6]: the enemy's left wing was beaten and put to flight."
+    },
+    {
+      "beat": "schlacht-links",
+      "n": 2,
+      "text": "Doch am anderen Ende der Schlacht steht es umgekehrt, denn dort sind die Germanen in der Überzahl und setzen den Römern schwer zu.",
+      "verdict": "supported",
+      "reason": "Caesar 1.52 [6]: on their right wing they pressed the Roman line hard by their great number."
+    },
+    {
+      "beat": "schlacht-gefahr",
+      "n": 1,
+      "text": "Wenn die römische Linie hier bricht, dann hilft wohl auch der Sieg auf der anderen Seite nicht mehr.",
+      "verdict": "supported",
+      "reason": "Guess, marked as one by 'wohl' and a condition."
+    },
+    {
+      "beat": "schlacht-crassus",
+      "n": 1,
+      "text": "Caesar kämpft auf dem anderen Flügel.",
+      "verdict": "supported",
+      "reason": "Caesar 1.52 [2]: he opened the battle on the right wing, opposite the enemy's left; the pressure is at the other end."
+    },
+    {
+      "beat": "schlacht-crassus",
+      "n": 2,
+      "text": "Doch der junge Publius Crassus, der die Reiter führt, steckt nicht mitten im Kampf, und er sieht, was hier geschieht.",
+      "verdict": "supported",
+      "reason": "Caesar 1.52 [7]: young P. Crassus, commander of the cavalry, noticed it and was freer than those in the battle line."
+    },
+    {
+      "beat": "schlacht-crassus",
+      "n": 3,
+      "text": "Er schickt den bedrängten Männern die dritte Linie zu Hilfe.",
+      "verdict": "supported",
+      "reason": "Caesar 1.52 [7]: 'tertiam aciem laborantibus nostris subsidio misit'."
+    },
+    {
+      "beat": "schlacht-crassus",
+      "n": 4,
+      "text": "Nicht Caesar gibt diesen Befehl, und Caesar schreibt es selbst.",
+      "verdict": "supported",
+      "reason": "Caesar 1.52 [7], his own account, names Crassus as the one who sent the third line."
+    },
+    {
+      "beat": "schlacht-flucht",
+      "n": 1,
+      "text": "Der Kampf beginnt von Neuem, und dann wendet sich das ganze Heer der Germanen zur Flucht.",
+      "verdict": "supported",
+      "reason": "Caesar 1.53 [1]: 'proelium restitutum est, atque omnes hostes terga verterunt'; 'beginnt von Neuem' is read as the battle being renewed."
+    },
+    {
+      "beat": "schlacht-flucht",
+      "n": 2,
+      "text": "Erst am Rhein bleiben sie stehen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.53 [1]: they did not stop fleeing until they reached the Rhine."
+    },
+    {
+      "beat": "rhein-kahn",
+      "n": 1,
+      "text": "Einige versuchen, hinüberzuschwimmen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.53 [2]: a very few tried to swim across."
+    },
+    {
+      "beat": "rhein-kahn",
+      "n": 2,
+      "text": "Ariovist findet einen kleinen Kahn, der am Ufer angebunden ist, und entkommt.",
+      "verdict": "supported",
+      "reason": "Caesar 1.53 [3]: he found a small boat tied to the bank and escaped in it."
+    },
+    {
+      "beat": "rhein-kahn",
+      "n": 3,
+      "text": "Die übrigen, schreibt Caesar, haben seine Reiter eingeholt und getötet.",
+      "verdict": "supported",
+      "reason": "Caesar 1.53 [3]: 'reliquos omnes consecuti equites nostri interfecerunt'."
+    },
+    {
+      "beat": "rhein-frauen",
+      "n": 1,
+      "text": "Auch Ariovists Familie schafft es nicht über den Fluss.",
+      "verdict": "supported",
+      "reason": "Caesar 1.53 [4]: both wives died in the flight, one daughter was killed, the other captured."
+    },
+    {
+      "beat": "rhein-frauen",
+      "n": 2,
+      "text": "Seine beiden Frauen sterben auf der Flucht, und von seinen zwei Töchtern wird eine getötet, die andere gefangen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.53 [4] says exactly this."
+    },
+    {
+      "beat": "rhein-procillus",
+      "n": 1,
+      "text": "Bei der Verfolgung stößt Caesar selbst auf einen Mann, den seine Bewacher in drei Ketten mitschleppen.",
+      "verdict": "supported",
+      "reason": "Caesar 1.53 [5]: dragged by his guards in threefold chains, he met Caesar himself in the pursuit."
+    },
+    {
+      "beat": "rhein-procillus",
+      "n": 2,
+      "text": "Es ist Procillus.",
+      "verdict": "supported",
+      "reason": "Caesar 1.53 [5]: C. Valerius Procillus."
+    },
+    {
+      "beat": "rhein-procillus",
+      "n": 3,
+      "text": "Dreimal haben sie vor seinen Augen das Los befragt, ob sie ihn sofort verbrennen oder für später aufheben sollen, und jedes Mal hat das Los ihn gerettet.",
+      "verdict": "supported",
+      "reason": "Caesar 1.53 [7]: lots consulted three times in his presence, burn at once or keep for another time; saved by the lots."
+    },
+    {
+      "beat": "rhein-procillus",
+      "n": 4,
+      "text": "Über dieses Wiedersehen, schreibt Caesar, habe er sich nicht weniger gefreut als über den Sieg.",
+      "verdict": "supported",
+      "reason": "Caesar 1.53 [6]: it brought him no less pleasure than the victory itself."
+    },
+    {
+      "beat": "rhein-tote",
+      "n": 1,
+      "text": "Wie viele Germanen gestorben sind, schreibt er nicht.",
+      "verdict": "supported",
+      "reason": "Caesar 1.53 tells the flight and killing and gives no number of dead."
+    },
+    {
+      "beat": "rhein-tote",
+      "n": 2,
+      "text": "Plutarch nennt achtzigtausend, doch auch er gibt nur weiter, was man erzählt.",
+      "verdict": "supported",
+      "reason": "Plutarch 19 [5]: eight myriads of dead, 'λέγουσι' (they say)."
+    },
+    {
+      "beat": "rhein-sueben",
+      "n": 1,
+      "text": "Und am Rhein stehen noch die Sueben, die herüberwollten.",
+      "verdict": "supported",
+      "reason": "Caesar 1.54 [1]: the Suebi who had come to the banks of the Rhine; 1.37 [3]: they were trying to cross."
+    },
+    {
+      "beat": "winter-umkehr",
+      "n": 1,
+      "text": "Doch als die Sueben von der Schlacht hören, kehren auch sie um.",
+      "verdict": "supported",
+      "reason": "Caesar 1.54 [1]: at the news of the battle the Suebi began to return home."
+    },
+    {
+      "beat": "winter-sequaner",
+      "n": 1,
+      "text": "In einem einzigen Sommer hat Caesar zwei große Kriege beendet.",
+      "verdict": "supported",
+      "reason": "Caesar 1.54 [2]: 'una aestate duobus maximis bellis confectis'."
+    },
+    {
+      "beat": "winter-sequaner",
+      "n": 2,
+      "text": "Aber sein Heer geht nicht zurück in die Provinz.",
+      "verdict": "supported",
+      "reason": "Caesar 1.54 [2]: the army was led into winter quarters among the Sequani, so not into the province."
+    },
+    {
+      "beat": "winter-sequaner",
+      "n": 3,
+      "text": "Es überwintert bei den Sequanern, unter dem Kommando von Labienus.",
+      "verdict": "supported",
+      "reason": "Caesar 1.54 [2]: winter quarters 'in Sequanos', Labienus in command."
+    },
+    {
+      "beat": "winter-sequaner",
+      "n": 4,
+      "text": "Bisher stand Ariovists Heer in ihrem Land, und jetzt steht dort das römische.",
+      "verdict": "supported",
+      "reason": "Caesar 1.31 [10]: Ariovistus had settled in their land; 1.54 [2]: now the Roman army winters there."
+    },
+    {
+      "beat": "winter-frage",
+      "n": 1,
+      "text": "War es also Roms Krieg oder Caesars?",
+      "verdict": "supported",
+      "reason": "A question; the two views come from Caesar 1.33 [3] and Dio 38.35 [2]."
+    },
+    {
+      "beat": "winter-frage",
+      "n": 2,
+      "text": "Er selbst schreibt von einer Gefahr für Rom.",
+      "verdict": "supported",
+      "reason": "Caesar 1.33 [3]: 'populo Romano periculosum videbat'."
+    },
+    {
+      "beat": "winter-frage",
+      "n": 3,
+      "text": "Doch bei Cassius Dio hatten schon seine eigenen Soldaten eine andere Antwort.",
+      "verdict": "supported",
+      "reason": "Dio 38.35 [2]: the soldiers said the war was undertaken for Caesar's personal ambition."
+    },
+    {
+      "beat": "winter-belger",
+      "n": 1,
+      "text": "Noch im selben Winter kommen Gerüchte und Briefe von Labienus.",
+      "verdict": "supported",
+      "reason": "Caesar 2.1 [1]: frequent rumours and letters from Labienus; the winter is given by 'in hibernis' (bracketed in the text) and by 'hiemare' in [3]."
+    },
+    {
+      "beat": "winter-belger",
+      "n": 2,
+      "text": "Die Belger verbünden sich gegen Rom und tauschen Geiseln aus, denn sie fürchten, dass dieses Heer als Nächstes zu ihnen kommt.",
+      "verdict": "supported",
+      "reason": "Caesar 2.1 [1]-[2]: the Belgae conspire against Rome and exchange hostages; the first cause is fear that the army would be led against them."
+    }
+  ]
+}
