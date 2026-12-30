@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **State** | Ten effects are built and a scene file can call them |
+| **State** | Eleven effects are built and a scene file can call them |
 | **Still open** | [proposal.md](proposal.md): what a picture may show beyond its fact, and a list of wishes |
 | **Decided in** | [style guide](../../style.md#ink-plus-depth) (how fire, smoke and camps look) |
 
@@ -19,6 +19,7 @@ An effect follows from its second and a few numbers (where, when, how strong) al
 | Burning camp | a `fire` or `blaze` that stands in a `camp` | The camp's tents burn and char |
 | Smoke signal | `smoke` | A column that keeps its height on the picture and thins at the end |
 | Strike | `flashes` | A burst of light and a ring that widens |
+| Javelins and arrows | `volleys` | They leave the men who throw, fly in an arc and stay stuck in shields and ground ([format](../encounters/formats.md#javelins-and-arrows)) |
 | Fight | `fights` | Two units close up and push; the losing one is driven back and loosens |
 | Movement | `arrows` | An arched arrow that grows |
 | Highlight | `highlights` | A warm glow runs along a line, such as a river |
@@ -32,7 +33,7 @@ Strike, movement, highlight and fog stand in the [shared collection](../shared-s
 
 How fast flames and smoke go stands once, under `fire` in `data/block-style.json`.
 
-**In the scene format, but not drawn in blocks:** arrow volleys (`volleys`), falls beside a mountain path (`falls`, they need a `route`), snow (`snow`), realms that gain ground (`grows`). A scene that uses one does not open, and the studio says why.
+**In the scene format, but not drawn in blocks:** falls beside a mountain path (`falls`, they need a `route`), snow (`snow`), realms that gain ground (`grows`). A scene that uses one does not open, and the studio says why.
 
 **Camps.** Rome's `camp` is a square with ditch and streets, everyone else's an uneven palisade. A `fire` or `blaze` inside a camp sets its tents alight, as strongly as it is shown itself; no word in the scene file is needed. Code: `src/kits/camp/` and `src/kits/fire/`.
 

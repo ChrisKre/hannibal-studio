@@ -3,7 +3,7 @@
  * a place, a heading and a gait of his own. Everything follows from the block's own way and the second, so the same second
  * always gives the same picture, and where a unit stands, who breaks and how many fall stay the fight's.
  */
-import { H } from "./blocks.ts";
+import { type Block, H, MEN_TALL } from "./blocks.ts";
 
 /** Where a block was some seconds ago. */
 export type Then = (ago: number) => { x: number; y: number; h: number };
@@ -67,4 +67,42 @@ export function manAt(then: Then, d: Drill, k: number, u: number, v: number, fir
   const [a, b] = [u + reach * d.step, v + wide * d.step];
   const [c, s] = [Math.cos(q.h), Math.sin(q.h)];
   return { x: q.x + a * c - b * s, y: q.y - a * s - b * c, h: q.h + look, low, gait: back && d.fled <= 0 ? -1 : 1, pace };
+}
+
+/** One man of a block: which one he is, how tall, where he stands and looks, and how far he has fallen. */
+export interface OfBlock {
+  k: number;
+  /** He stands in his block's first row. */
+  first: boolean;
+  /** Where he stands and looks when he moves for himself; null when he only goes with his block. */
+  own: Man | null;
+  x: number;
+  y: number;
+  h: number;
+  low: number;
+}
+/** How tall the men of a block stand and how much room each has, in metres of the ground; a block of foot has two by two. */
+export function sizeOfMen(q: Block): { n: number; step: number; tall: number } {
+  const act = q.act!;
+  const [boat, rides] = [act.kind === "crew", act.kind === "rider" || act.kind === "horse"];
+  const n = rides || boat || act.tall ? 1 : 2;
+  const step = (rides ? q.L * 1.05 : q.L * 1.17) / n;
+  return { n, step, tall: act.tall ?? (boat ? q.L * 1.35 : rides ? q.L * 0.72 : step * MEN_TALL) };
+}
+/** The men of a block that says what they do: what the look `men` draws, and whom a volley leaves and meets. */
+export function menOf(q: Block, t: number): OfBlock[] {
+  const act = q.act!;
+  const { n, step } = sizeOfMen(q);
+  const out: OfBlock[] = [];
+  for (let a = 0; a < n; a++) for (let b = 0; b < n; b++) {
+    const k = act.id * 4 + a * 2 + b;
+    const u = (a - (n - 1) / 2 + (H(k, 5) - 0.5) * (n > 1 ? 0.36 : 0)) * step, v = (b - (n - 1) / 2 + (H(k, 6) - 0.5) * (n > 1 ? 0.36 : 0)) * step;
+    const first = a === n - 1;
+    // In a battle each man goes, falls and flees for himself; a man on a map stands where his block does.
+    const own = n > 1 && act.then ? manAt(act.then, { dead: act.dead ?? -1, fled: act.fled ?? -1, war: act.war, front: q.front ?? 1, L: q.L, step }, k, u, v, first, t) : null;
+    const [ch, sh] = [Math.cos(q.h), Math.sin(q.h)];
+    const [x, y] = own ? [own.x, own.y] : [q.x + u * ch - v * sh, q.y - u * sh - v * ch];
+    out.push({ k, first, own, x, y, h: own?.h ?? q.h, low: own?.low ?? smooth((q.fallen ?? 0) * 1.8 - H(k, 4) * 0.8) });
+  }
+  return out;
 }
