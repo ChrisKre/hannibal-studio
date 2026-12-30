@@ -1,0 +1,361 @@
+{
+  "script": "die-auswanderer-a",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats die-auswanderer-a, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/die-auswanderer-a/ (outside git).",
+  "beats": [
+    {
+      "id": "feuer-haeuser",
+      "text": "Zwischen dem Rhein und dem Genfer See brennen nach Caesars Zählung etwa zwölf Städte und rund vierhundert Dörfer, und die Bewohner haben das Feuer selbst gelegt. Die Helvetier schneiden sich den Rückweg ab, damit, so erklärt es Caesar, alle eher bereit sind, jede Gefahr auf sich zu nehmen.",
+      "spoken": "Zwischen dem Rhein und dem Genfer See brennen nach Zäsars Zählung etwa zwölf Städte und rund vierhundert Dörfer, und die Bewohner haben das Feuer selbst gelegt. Die Helvetier schneiden sich den Rückweg ab, damit, so erklärt es Zäsar, alle eher bereit sind, jede Gefahr auf sich zu nehmen.",
+      "seconds": 14.55
+    },
+    {
+      "id": "feuer-mehl",
+      "text": "Jeder soll gemahlenes Mehl für drei Monate mitnehmen. Am achtundzwanzigsten März des Jahres achtundfünfzig vor Christus wollen sie sich alle am Ufer der Rhone sammeln. Auf der anderen Seite herrscht Rom.",
+      "spoken": "Jeder soll gemahlenes Mehl für drei Monate mitnehmen. Am achtundzwanzigsten März des Jahres achtundfünfzig vor Christus wollen sie sich alle am Ufer der Rhone sammeln. Auf der anderen Seite herrscht Rom.",
+      "seconds": 11.169
+    },
+    {
+      "id": "titel",
+      "text": "Caesar. Folge eins: Die Auswanderer.",
+      "spoken": "Zäsar. Folge eins: Die Auswanderer.",
+      "seconds": 2.798
+    },
+    {
+      "id": "bruecke-grund",
+      "text": "Die Helvetier fliehen nicht, sie folgen einem Plan. Ihr Land ist eingeschlossen vom Rhein, vom Jura, vom Genfer See und von der Rhone, und für ein so großes und kriegerisches Volk halten sie es für zu eng. Deshalb haben sie zwei Jahre Vorbereitung angesetzt, um Zugtiere und Wagen zu kaufen und so viel Getreide zu säen wie möglich.",
+      "spoken": "Die Helvetier fliehen nicht, sie folgen einem Plan. Ihr Land ist eingeschlossen vom Rhein, vom Jura, vom Genfer See und von der Rhone, und für ein so großes und kriegerisches Volk halten sie es für zu eng. Deshalb haben sie zwei Jahre Vorbereitung angesetzt, um Zugtiere und Wagen zu kaufen und so viel Getreide zu säen wie möglich.",
+      "seconds": 17.347
+    },
+    {
+      "id": "bruecke-weg",
+      "text": "Hinaus führen nur zwei Wege. Der eine zwängt sich zwischen dem Jura und der Rhone hindurch und ist so schmal, dass selbst einzelne Wagen kaum vorankommen. Der andere ist viel leichter, weil man die Rhone an einigen Stellen durchwaten kann, doch er führt durch eine römische Provinz.",
+      "spoken": "Hinaus führen nur zwei Wege. Der eine zwängt sich zwischen dem Jura und der Rhone hindurch und ist so schmal, dass selbst einzelne Wagen kaum vorankommen. Der andere ist viel leichter, weil man die Rhone an einigen Stellen durchwaten kann, doch er führt durch eine römische Provinz.",
+      "seconds": 12.932
+    },
+    {
+      "id": "bruecke-caesar",
+      "text": "Als Caesar davon erfährt, bricht er in Rom sofort auf und eilt nach Genf, wo eine Brücke zu den Helvetiern hinüberführt. Er lässt sie abreißen. Doch in der ganzen Provinz steht nur eine einzige Legion, und deshalb lässt er dort so viele Soldaten ausheben wie nur möglich.",
+      "spoken": "Als Zäsar davon erfährt, bricht er in Rom sofort auf und eilt nach Genf, wo eine Brücke zu den Helvetiern hinüberführt. Er lässt sie abreißen. Doch in der ganzen Provinz steht nur eine einzige Legion, und deshalb lässt er dort so viele Soldaten ausheben wie nur möglich.",
+      "seconds": 13.464
+    },
+    {
+      "id": "bruecke-bitte",
+      "text": "Währenddessen schicken die Helvetier ihre vornehmsten Männer zu ihm. Sie wollen nur hindurchziehen, erklären sie, und niemandem schaden, und weil ihnen kein anderer Weg bleibe, bitten sie ihn um seine Erlaubnis.",
+      "spoken": "Währenddessen schicken die Helvetier ihre vornehmsten Männer zu ihm. Sie wollen nur hindurchziehen, erklären sie, und niemandem schaden, und weil ihnen kein anderer Weg bleibe, bitten sie ihn um seine Erlaubnis.",
+      "seconds": 10.082
+    },
+    {
+      "id": "bruecke-nein",
+      "text": "Caesar will sie nicht durchlassen, weil er, wie er schreibt, einem so feindlichen Volk keinen friedlichen Durchzug zutraut. Aber seine neuen Soldaten sind noch nicht beisammen, und deshalb verbirgt er sein Nein. Er verlangt Bedenkzeit, bestellt die Gesandten für den dreizehnten April wieder zu sich und macht ihnen wohl sogar ein wenig Hoffnung.",
+      "spoken": "Zäsar will sie nicht durchlassen, weil er, wie er schreibt, einem so feindlichen Volk keinen friedlichen Durchzug zutraut. Aber seine neuen Soldaten sind noch nicht beisammen, und deshalb verbirgt er sein Nein. Er verlangt Bedenkzeit, bestellt die Gesandten für den dreizehnten April wieder zu sich und macht ihnen wohl sogar ein wenig Hoffnung.",
+      "seconds": 16.699
+    },
+    {
+      "id": "bruecke-wall",
+      "text": "Während die Helvetier auf dem einen Ufer der Rhone auf seine Antwort warten, wächst auf dem anderen ein Wall, sechzehn Fuß hoch, also fast fünf Meter, und dazu ein Graben. Die Sperre reicht vom Genfer See bis zum Jura, rund achtundzwanzig Kilometer weit, und wird mit Wachen und kleinen Festungen gesichert. Lückenlos ist sie aber wohl nicht. Befestigt werden vermutlich nur die Stellen, an denen man leicht hinüberkommt.",
+      "spoken": "Während die Helvetier auf dem einen Ufer der Rhone auf seine Antwort warten, wächst auf dem anderen ein Wall, sechzehn Fuß hoch, also fast fünf Meter, und dazu ein Graben. Die Sperre reicht vom Genfer See bis zum Jura, rund achtundzwanzig Kilometer weit, und wird mit Wachen und kleinen Festungen gesichert. Lückenlos ist sie aber wohl nicht. Befestigt werden vermutlich nur die Stellen, an denen man leicht hinüberkommt.",
+      "seconds": 18.988
+    },
+    {
+      "id": "bruecke-zeit",
+      "text": "Jeder Tag, den Caesar gewinnt, macht ihn stärker, denn zu seiner einen Legion stoßen nun die Soldaten aus der Provinz. Bei den Helvetiern dagegen zehrt das Warten vermutlich schon an dem Mehl, das nur drei Monate reichen soll.",
+      "spoken": "Jeder Tag, den Zäsar gewinnt, macht ihn stärker, denn zu seiner einen Legion stoßen nun die Soldaten aus der Provinz. Bei den Helvetiern dagegen zehrt das Warten vermutlich schon an dem Mehl, das nur drei Monate reichen soll.",
+      "seconds": 10.853
+    },
+    {
+      "id": "bruecke-antwort",
+      "text": "Als die Gesandten am dreizehnten April wiederkommen, erfahren sie, was für Caesar längst feststand: Niemand darf durch die Provinz ziehen.",
+      "spoken": "Als die Gesandten am dreizehnten April wiederkommen, erfahren sie, was für Zäsar längst feststand: Niemand darf durch die Provinz ziehen.",
+      "seconds": 6.683
+    },
+    {
+      "id": "bruecke-nacht",
+      "text": "Die Helvetier versuchen es trotzdem. Einige binden Boote zusammen und bauen mehrere Flöße, andere waten an den flachsten Stellen in den Fluss, manchmal bei Tag und öfter in der Nacht. Doch am Wall laufen die Soldaten zusammen und schleudern ihnen Geschosse entgegen. Schließlich geben die Helvetier auf.",
+      "spoken": "Die Helvetier versuchen es trotzdem. Einige binden Boote zusammen und bauen mehrere Flöße, andere waten an den flachsten Stellen in den Fluss, manchmal bei Tag und öfter in der Nacht. Doch am Wall laufen die Soldaten zusammen und schleudern ihnen Geschosse entgegen. Schließlich geben die Helvetier auf.",
+      "seconds": 15.465
+    },
+    {
+      "id": "bruecke-schmal",
+      "text": "Damit bleibt ihnen nur noch der schmale Weg am Jura. Über ihm ragt ein hoher Berg auf, von dem aus eine Handvoll Männer jeden Zug aufhalten könnte, und gegen den Willen der Sequaner kommt dort niemand hindurch.",
+      "spoken": "Damit bleibt ihnen nur noch der schmale Weg am Jura. Über ihm ragt ein hoher Berg auf, von dem aus eine Handvoll Männer jeden Zug aufhalten könnte, und gegen den Willen der Sequaner kommt dort niemand hindurch.",
+      "seconds": 10.095
+    },
+    {
+      "id": "grenze-dumnorix",
+      "text": "Da hilft den Helvetiern ein Mann namens Dumnorix. Er gehört zu den Häduern, hat aber eine Helvetierin zur Frau, und weil er König werden will, möchte er sich möglichst viele Völker verpflichten. Er handelt aus, dass die Sequaner den Zug nicht aufhalten und die Helvetier unterwegs keinen Schaden anrichten sollen.",
+      "spoken": "Da hilft den Helvetiern ein Mann namens Dumnorix. Er gehört zu den Häduern, hat aber eine Helvetierin zur Frau, und weil er König werden will, möchte er sich möglichst viele Völker verpflichten. Er handelt aus, dass die Sequaner den Zug nicht aufhalten und die Helvetier unterwegs keinen Schaden anrichten sollen.",
+      "seconds": 15.422
+    },
+    {
+      "id": "grenze-legionen",
+      "text": "Von nun an führt ihr Weg nicht mehr durch die römische Provinz. Trotzdem holt Caesar jetzt sein großes Heer. Er übergibt den Wall seinem Offizier Titus Labienus und eilt nach Italien, wo er zwei neue Legionen aushebt und drei weitere aus dem Winterlager holt. Mit allen fünf nimmt er den kürzesten Weg über die Alpen, obwohl er sich dort gegen Bergvölker durchkämpfen muss.",
+      "spoken": "Von nun an führt ihr Weg nicht mehr durch die römische Provinz. Trotzdem holt Zäsar jetzt sein großes Heer. Er übergibt den Wall seinem Offizier Titus Labienus und eilt nach Italien, wo er zwei neue Legionen aushebt und drei weitere aus dem Winterlager holt. Mit allen fünf nimmt er den kürzesten Weg über die Alpen, obwohl er sich dort gegen Bergvölker durchkämpfen muss.",
+      "seconds": 19.038
+    },
+    {
+      "id": "grenze-warum",
+      "text": "Seinen Grund nennt er selbst: Die Helvetier wollen in ein Gebiet nicht weit von der Provinz ziehen, und ein kriegerisches Volk, das Rom feindlich gesinnt ist, wäre dort ein gefährlicher Nachbar. Außerdem rufen ihn die Häduer zu Hilfe, die Freunde Roms, weil die Helvetier, so klagen sie, ihre Felder verwüsten.",
+      "spoken": "Seinen Grund nennt er selbst: Die Helvetier wollen in ein Gebiet nicht weit von der Provinz ziehen, und ein kriegerisches Volk, das Rom feindlich gesinnt ist, wäre dort ein gefährlicher Nachbar. Außerdem rufen ihn die Häduer zu Hilfe, die Freunde Roms, weil die Helvetier, so klagen sie, ihre Felder verwüsten.",
+      "seconds": 14.318
+    },
+    {
+      "id": "grenze-triumph",
+      "text": "Doch Caesar hat in Gallien auch selbst viel zu gewinnen. Als er einst nach Spanien aufbrechen sollte, ließen ihn seine Gläubiger nicht fort, bis der reiche Crassus für ihn bürgte. Und Gallien, so berichtet Sueton, hat er sich ausgesucht, weil es dort Triumphe zu holen gab. Bei Cassius Dio dagegen ist in Gallien alles ruhig, und der Krieg kommt von selbst.",
+      "spoken": "Doch Zäsar hat in Gallien auch selbst viel zu gewinnen. Als er einst nach Spanien aufbrechen sollte, ließen ihn seine Gläubiger nicht fort, bis der reiche Crassus für ihn bürgte. Und Gallien, so berichtet Sueton, hat er sich ausgesucht, weil es dort Triumphe zu holen gab. Bei Cassius Dio dagegen ist in Gallien alles ruhig, und der Krieg kommt von selbst.",
+      "seconds": 18.008
+    },
+    {
+      "id": "grenze-rhone",
+      "text": "Was immer ihn treibt, er führt sein Heer über die Rhone. Hier endet seine Provinz. Ohne Erlaubnis des Senats darf er sie mit seinem Heer nicht verlassen.",
+      "spoken": "Was immer ihn treibt, er führt sein Heer über die Rhone. Hier endet seine Provinz. Ohne Erlaubnis des Senats darf er sie mit seinem Heer nicht verlassen.",
+      "seconds": 7.171
+    },
+    {
+      "id": "fluss-saone",
+      "text": "Unterdessen kämpfen die Helvetier mit einem anderen Fluss, der Saône, die so langsam fließt, dass das Auge nicht erkennt, in welche Richtung. Zwanzig Tage lang quälen sie sich auf Flößen und zusammengebundenen Kähnen hinüber, und als Caesars Späher sie finden, stehen drei Viertel des Volkes schon auf dem anderen Ufer.",
+      "spoken": "Unterdessen kämpfen die Helvetier mit einem anderen Fluss, der Saône, die so langsam fließt, dass das Auge nicht erkennt, in welche Richtung. Zwanzig Tage lang quälen sie sich auf Flößen und zusammengebundenen Kähnen hinüber, und als Zäsars Späher sie finden, stehen drei Viertel des Volkes schon auf dem anderen Ufer.",
+      "seconds": 15.342
+    },
+    {
+      "id": "fluss-ueberfall",
+      "text": "Das letzte Viertel ist damit allein, denn von drüben kann ihm niemand mehr helfen. Nach Mitternacht bricht Caesar mit drei Legionen auf und überfällt Menschen, die weder kampfbereit sind noch mit einem Angriff rechnen. Einen großen Teil von ihnen lässt er niedermachen, die übrigen fliehen und verstecken sich in den nächsten Wäldern. Dabei hat Caesar sie vorher nicht einmal aufgefordert, die Freunde Roms in Ruhe zu lassen.",
+      "spoken": "Das letzte Viertel ist damit allein, denn von drüben kann ihm niemand mehr helfen. Nach Mitternacht bricht Zäsar mit drei Legionen auf und überfällt Menschen, die weder kampfbereit sind noch mit einem Angriff rechnen. Einen großen Teil von ihnen lässt er niedermachen, die übrigen fliehen und verstecken sich in den nächsten Wäldern. Dabei hat Zäsar sie vorher nicht einmal aufgefordert, die Freunde Roms in Ruhe zu lassen.",
+      "seconds": 20.518
+    },
+    {
+      "id": "fluss-rache",
+      "text": "Es sind die Tiguriner. Dieser Teil der Helvetier hat einst einen römischen Konsul getötet und sein Heer unter das Joch geschickt, und in derselben Schlacht fiel auch der Großvater von Caesars Schwiegervater. Caesar schreibt deshalb, er habe hier nicht nur Rom gerächt, sondern auch seine Familie.",
+      "spoken": "Es sind die Tiguriner. Dieser Teil der Helvetier hat einst einen römischen Konsul getötet und sein Heer unter das Joch geschickt, und in derselben Schlacht fiel auch der Großvater von Zäsars Schwiegervater. Zäsar schreibt deshalb, er habe hier nicht nur Rom gerächt, sondern auch seine Familie.",
+      "seconds": 13.848
+    },
+    {
+      "id": "fluss-labienus",
+      "text": "Bei Plutarch und Appian aber hat diesen Sieg ein anderer errungen, nämlich Labienus, der Offizier vom Wall. Caesar selbst erwähnt ihn an dieser Stelle mit keinem Wort.",
+      "spoken": "Bei Plutarch und Appian aber hat diesen Sieg ein anderer errungen, nämlich Labienus, der Offizier vom Wall. Zäsar selbst erwähnt ihn an dieser Stelle mit keinem Wort.",
+      "seconds": 8.821
+    },
+    {
+      "id": "fluss-bruecke",
+      "text": "Um den Rest des Volkes einzuholen, lässt Caesar eine Brücke schlagen und bringt sein Heer, wie er schreibt, an einem einzigen Tag über den Fluss. Die Helvetier, die dafür zwanzig Tage gebraucht haben, sind erschrocken und schicken ihm Gesandte. An ihrer Spitze steht Divico, der sie schon im Krieg gegen jenen Konsul angeführt hat und inzwischen wohl ein alter Mann ist.",
+      "spoken": "Um den Rest des Volkes einzuholen, lässt Zäsar eine Brücke schlagen und bringt sein Heer, wie er schreibt, an einem einzigen Tag über den Fluss. Die Helvetier, die dafür zwanzig Tage gebraucht haben, sind erschrocken und schicken ihm Gesandte. An ihrer Spitze steht Divico, der sie schon im Krieg gegen jenen Konsul angeführt hat und inzwischen wohl ein alter Mann ist.",
+      "seconds": 17.209
+    },
+    {
+      "id": "fluss-angebot",
+      "text": "Sein Angebot reicht weit: Wenn Rom Frieden schließt, dann ziehen die Helvetier dorthin, wo Caesar sie haben will, und bleiben dort. Setzt er den Krieg aber fort, dann soll er daran denken, wie es Rom damals ergangen ist.",
+      "spoken": "Sein Angebot reicht weit: Wenn Rom Frieden schließt, dann ziehen die Helvetier dorthin, wo Zäsar sie haben will, und bleiben dort. Setzt er den Krieg aber fort, dann soll er daran denken, wie es Rom damals ergangen ist.",
+      "seconds": 10.723
+    },
+    {
+      "id": "fluss-geiseln",
+      "text": "Caesar ist zum Frieden bereit, wenn die Helvetier den angerichteten Schaden wiedergutmachen und ihm Geiseln stellen, damit er sich auf ihr Versprechen verlassen kann. Daran scheitert der Frieden. Die Helvetier hätten von ihren Vorfahren gelernt, Geiseln zu nehmen und nicht zu geben, antwortet Divico, und das könne Rom bezeugen. Dann geht er, und als die Helvetier am nächsten Tag aufbrechen, folgt ihnen Caesar.",
+      "spoken": "Zäsar ist zum Frieden bereit, wenn die Helvetier den angerichteten Schaden wiedergutmachen und ihm Geiseln stellen, damit er sich auf ihr Versprechen verlassen kann. Daran scheitert der Frieden. Die Helvetier hätten von ihren Vorfahren gelernt, Geiseln zu nehmen und nicht zu geben, antwortet Divico, und das könne Rom bezeugen. Dann geht er, und als die Helvetier am nächsten Tag aufbrechen, folgt ihnen Zäsar.",
+      "seconds": 19.774
+    },
+    {
+      "id": "brot-abstand",
+      "text": "Wie gefährlich dieser Gegner ist, zeigt sich sofort: Als Caesars Reiter, rund viertausend Mann, ihm zu hitzig nachsetzen, werden sie nach seinen Angaben von nur fünfhundert Reitern zurückgeworfen. Von da an hält Caesar seine Männer vom Kampf zurück. Etwa fünfzehn Tage lang ziehen die beiden Heere hintereinander her, und nie liegen mehr als fünf oder sechs römische Meilen zwischen ihnen, also höchstens neun Kilometer.",
+      "spoken": "Wie gefährlich dieser Gegner ist, zeigt sich sofort: Als Zäsars Reiter, rund viertausend Mann, ihm zu hitzig nachsetzen, werden sie nach seinen Angaben von nur fünfhundert Reitern zurückgeworfen. Von da an hält Zäsar seine Männer vom Kampf zurück. Etwa fünfzehn Tage lang ziehen die beiden Heere hintereinander her, und nie liegen mehr als fünf oder sechs römische Meilen zwischen ihnen, also höchstens neun Kilometer.",
+      "seconds": 19.772
+    },
+    {
+      "id": "brot-schiffe",
+      "text": "Doch im römischen Lager wird das Getreide knapp. Auf den Feldern ist es noch nicht reif, weil es in diesem Land lange kalt bleibt. Zwar kommt ein Vorrat auf Schiffen die Saône herauf, aber die Helvetier haben sich vom Fluss abgewandt, und Caesar will sie nicht ziehen lassen.",
+      "spoken": "Doch im römischen Lager wird das Getreide knapp. Auf den Feldern ist es noch nicht reif, weil es in diesem Land lange kalt bleibt. Zwar kommt ein Vorrat auf Schiffen die Saône herauf, aber die Helvetier haben sich vom Fluss abgewandt, und Zäsar will sie nicht ziehen lassen.",
+      "seconds": 12.607
+    },
+    {
+      "id": "brot-morgen",
+      "text": "Also ist er auf die Häduer angewiesen, die ihm Getreide versprochen haben und ihn Tag für Tag vertrösten. Dahinter steckt, so erfährt Caesar, auch Dumnorix, der den Helvetiern den Weg am Jura geöffnet hat und jetzt die Reiter der Häduer in Caesars eigenem Heer befehligt. Bestraft wird er nicht, denn sein Bruder Diviciacus ist Caesars Freund und bittet für ihn.",
+      "spoken": "Also ist er auf die Häduer angewiesen, die ihm Getreide versprochen haben und ihn Tag für Tag vertrösten. Dahinter steckt, so erfährt Zäsar, auch Dumnorix, der den Helvetiern den Weg am Jura geöffnet hat und jetzt die Reiter der Häduer in Zäsars eigenem Heer befehligt. Bestraft wird er nicht, denn sein Bruder Diwiziakus ist Zäsars Freund und bittet für ihn.",
+      "seconds": 17.542
+    },
+    {
+      "id": "brot-berg",
+      "text": "Da melden die Späher, dass die Helvetier acht Meilen entfernt am Fuß eines Berges lagern, der sich leicht besteigen lässt. Caesar sieht die Gelegenheit, sie von allen Seiten zugleich anzugreifen.",
+      "spoken": "Da melden die Späher, dass die Helvetier acht Meilen entfernt am Fuß eines Berges lagern, der sich leicht besteigen lässt. Zäsar sieht die Gelegenheit, sie von allen Seiten zugleich anzugreifen.",
+      "seconds": 9.624
+    },
+    {
+      "id": "berg-plan",
+      "text": "Nach Mitternacht steigt Labienus mit zwei Legionen und Führern, die den Weg kennen, auf den Gipfel. Er hat den Befehl, erst anzugreifen, wenn er Caesars Truppen nahe am feindlichen Lager sieht, damit der Schlag von allen Seiten im selben Augenblick fällt. Caesar selbst folgt den Helvetiern noch vor Tagesanbruch auf dem Weg, den sie genommen haben, und schickt Publius Considius voraus, der als besonders erfahrener Soldat gilt.",
+      "spoken": "Nach Mitternacht steigt Labienus mit zwei Legionen und Führern, die den Weg kennen, auf den Gipfel. Er hat den Befehl, erst anzugreifen, wenn er Zäsars Truppen nahe am feindlichen Lager sieht, damit der Schlag von allen Seiten im selben Augenblick fällt. Zäsar selbst folgt den Helvetiern noch vor Tagesanbruch auf dem Weg, den sie genommen haben, und schickt Publius Considius voraus, der als besonders erfahrener Soldat gilt.",
+      "seconds": 20.584
+    },
+    {
+      "id": "berg-licht",
+      "text": "Im ersten Licht des Morgens ist die Falle fast geschlossen. Labienus steht auf dem Gipfel, Caesar ist höchstens noch anderthalb Meilen vom Lager entfernt, und die Helvetier haben weder den einen noch den anderen bemerkt.",
+      "spoken": "Im ersten Licht des Morgens ist die Falle fast geschlossen. Labienus steht auf dem Gipfel, Zäsar ist höchstens noch anderthalb Meilen vom Lager entfernt, und die Helvetier haben weder den einen noch den anderen bemerkt.",
+      "seconds": 10.44
+    },
+    {
+      "id": "berg-considius",
+      "text": "Da kommt Considius im Galopp zurück. Der Berg sei in der Hand des Feindes, meldet er, denn er habe dort gallische Waffen und Abzeichen erkannt. Caesar greift nicht an. Er weicht auf den nächsten Hügel aus und stellt sein Heer zur Schlacht auf, während Labienus oben wie befohlen auf ihn wartet. Und unten brechen die Helvetier ihr Lager ab und ziehen davon.",
+      "spoken": "Da kommt Considius im Galopp zurück. Der Berg sei in der Hand des Feindes, meldet er, denn er habe dort gallische Waffen und Abzeichen erkannt. Zäsar greift nicht an. Er weicht auf den nächsten Hügel aus und stellt sein Heer zur Schlacht auf, während Labienus oben wie befohlen auf ihn wartet. Und unten brechen die Helvetier ihr Lager ab und ziehen davon.",
+      "seconds": 17.618
+    },
+    {
+      "id": "berg-wahrheit",
+      "text": "Erst spät am Tag erfährt Caesar, dass auf dem Gipfel die eigenen Leute standen. Considius habe aus Angst gemeldet, was er gar nicht gesehen hatte, schreibt Caesar, und so trägt in seinem Buch ein anderer die Schuld an diesem Morgen. Doch angehalten hat das Heer Caesar selbst, und die Meldung hat er wohl viel zu spät prüfen lassen. So lange stehen Labienus und seine zwei Legionen ungeschützt auf dem Berg.",
+      "spoken": "Erst spät am Tag erfährt Zäsar, dass auf dem Gipfel die eigenen Leute standen. Considius habe aus Angst gemeldet, was er gar nicht gesehen hatte, schreibt Zäsar, und so trägt in seinem Buch ein anderer die Schuld an diesem Morgen. Doch angehalten hat das Heer Zäsar selbst, und die Meldung hat er wohl viel zu spät prüfen lassen. So lange stehen Labienus und seine zwei Legionen ungeschützt auf dem Berg.",
+      "seconds": 19.839
+    },
+    {
+      "id": "berg-brot",
+      "text": "Die Gelegenheit ist vorbei, und in zwei Tagen muss das Heer neues Getreide bekommen.",
+      "spoken": "Die Gelegenheit ist vorbei, und in zwei Tagen muss das Heer neues Getreide bekommen.",
+      "seconds": 3.842
+    },
+    {
+      "id": "wende-wahl",
+      "text": "Damit steht Caesar vor einer Entscheidung, bei der er in jedem Fall etwas verliert. Folgt er den Helvetiern weiter, dann haben seine Legionen bald nichts mehr zu essen. Dreht er ab, dann gibt er den Feind auf, dem er seit etwa fünfzehn Tagen folgt und den er nicht ziehen lassen wollte. Doch nur achtzehn Meilen entfernt liegt Bibracte, die größte und reichste Stadt der Häduer. Caesar entscheidet sich für das Brot.",
+      "spoken": "Damit steht Zäsar vor einer Entscheidung, bei der er in jedem Fall etwas verliert. Folgt er den Helvetiern weiter, dann haben seine Legionen bald nichts mehr zu essen. Dreht er ab, dann gibt er den Feind auf, dem er seit etwa fünfzehn Tagen folgt und den er nicht ziehen lassen wollte. Doch nur achtzehn Meilen entfernt liegt Bibracte, die größte und reichste Stadt der Häduer. Zäsar entscheidet sich für das Brot.",
+      "seconds": 20.493
+    },
+    {
+      "id": "wende-verrat",
+      "text": "Entlaufene bringen die Nachricht zu den Helvetiern, und nun haben sie die Wahl. Auch sie ändern ihren Plan. Caesar nennt dafür zwei mögliche Gründe: Entweder halten sie seinen Abzug für Angst, zumal er am Tag zuvor nicht gekämpft hat, obwohl die Höhen schon besetzt waren. Oder sie hoffen, sein Heer vom Getreide abzuschneiden. Sie kehren um.",
+      "spoken": "Entlaufene bringen die Nachricht zu den Helvetiern, und nun haben sie die Wahl. Auch sie ändern ihren Plan. Zäsar nennt dafür zwei mögliche Gründe: Entweder halten sie seinen Abzug für Angst, zumal er am Tag zuvor nicht gekämpft hat, obwohl die Höhen schon besetzt waren. Oder sie hoffen, sein Heer vom Getreide abzuschneiden. Sie kehren um.",
+      "seconds": 16.263
+    },
+    {
+      "id": "wende-einsatz",
+      "text": "Für beide Seiten steht nun wohl alles auf dem Spiel. Caesar steht außerhalb seiner Provinz, sein Getreide geht zur Neige, und zwei seiner sechs Legionen sind gerade erst ausgehoben. Die Helvetier haben ihre Häuser verbrannt, und bei ihren Wagen sind auch ihre Frauen und Kinder.",
+      "spoken": "Für beide Seiten steht nun wohl alles auf dem Spiel. Zäsar steht außerhalb seiner Provinz, sein Getreide geht zur Neige, und zwei seiner sechs Legionen sind gerade erst ausgehoben. Die Helvetier haben ihre Häuser verbrannt, und bei ihren Wagen sind auch ihre Frauen und Kinder.",
+      "seconds": 13.543
+    },
+    {
+      "id": "wende-jaeger",
+      "text": "Bis eben war Caesar der Jäger, doch jetzt fallen die Helvetier über seine Nachhut her, und hinter ihnen rollen ihre Wagen heran.",
+      "spoken": "Bis eben war Zäsar der Jäger, doch jetzt fallen die Helvetier über seine Nachhut her, und hinter ihnen rollen ihre Wagen heran.",
+      "seconds": 5.962
+    },
+    {
+      "id": "wende-plan-caesar",
+      "text": "Um den Angriff aufzuhalten, schickt Caesar seine Reiter vor und führt die Legionen auf den nächsten Hügel. Die vier erfahrenen stellt er auf halber Höhe in drei Linien auf, wo ihnen wohl der Hang helfen soll, weil sie ihre Speere von oben werfen können. Den beiden neuen Legionen traut er vermutlich noch nicht viel zu. Sie stehen mit den Hilfstruppen oben auf dem Kamm und sichern das Gepäck.",
+      "spoken": "Um den Angriff aufzuhalten, schickt Zäsar seine Reiter vor und führt die Legionen auf den nächsten Hügel. Die vier erfahrenen stellt er auf halber Höhe in drei Linien auf, wo ihnen wohl der Hang helfen soll, weil sie ihre Speere von oben werfen können. Den beiden neuen Legionen traut er vermutlich noch nicht viel zu. Sie stehen mit den Hilfstruppen oben auf dem Kamm und sichern das Gepäck.",
+      "seconds": 19.958
+    },
+    {
+      "id": "wende-plan-helvetier",
+      "text": "Währenddessen fahren die Helvetier ihre Wagen an einem Ort zusammen. Sie haben Grund, sich etwas zuzutrauen, denn erst vor gut zwei Wochen haben fünfhundert ihrer Reiter viertausend von Caesars Reitern zurückgeworfen. Ihr Plan ist es wohl, die römische Linie mit der Wucht einer dichten Masse zu durchbrechen. Sie werfen Caesars Reiterei zurück, schließen sich eng zusammen und rücken geradewegs auf seine erste Linie zu.",
+      "spoken": "Währenddessen fahren die Helvetier ihre Wagen an einem Ort zusammen. Sie haben Grund, sich etwas zuzutrauen, denn erst vor gut zwei Wochen haben fünfhundert ihrer Reiter viertausend von Zäsars Reitern zurückgeworfen. Ihr Plan ist es wohl, die römische Linie mit der Wucht einer dichten Masse zu durchbrechen. Sie werfen Zäsars Reiterei zurück, schließen sich eng zusammen und rücken geradewegs auf seine erste Linie zu.",
+      "seconds": 20.957
+    },
+    {
+      "id": "wende-pferd",
+      "text": "Da lässt Caesar sein eigenes Pferd wegführen und dann die Pferde aller anderen, damit, wie er schreibt, die Gefahr für alle gleich ist und niemand auf Flucht hofft.",
+      "spoken": "Da lässt Zäsar sein eigenes Pferd wegführen und dann die Pferde aller anderen, damit, wie er schreibt, die Gefahr für alle gleich ist und niemand auf Flucht hofft.",
+      "seconds": 7.256
+    },
+    {
+      "id": "hang-speere",
+      "text": "Von oben werfen die Legionen ihre Speere in die dichte Schlachtreihe der Helvetier. Oft durchschlägt ein einziger Speer mehrere Schilde und heftet sie aneinander, und weil sich das Eisen dabei verbiegt, lässt es sich nicht mehr herausziehen. Mit einem solchen Schild am linken Arm kann niemand richtig kämpfen. Viele schütteln ihn lange vergeblich, bis sie den Schild lieber fallen lassen und ohne Schutz weiterkämpfen.",
+      "spoken": "Von oben werfen die Legionen ihre Speere in die dichte Schlachtreihe der Helvetier. Oft durchschlägt ein einziger Speer mehrere Schilde und heftet sie aneinander, und weil sich das Eisen dabei verbiegt, lässt es sich nicht mehr herausziehen. Mit einem solchen Schild am linken Arm kann niemand richtig kämpfen. Viele schütteln ihn lange vergeblich, bis sie den Schild lieber fallen lassen und ohne Schutz weiterkämpfen.",
+      "seconds": 19.988
+    },
+    {
+      "id": "hang-schwerter",
+      "text": "Die Reihe zerbricht. Mit gezogenen Schwertern stürmen die Römer hinein, und doch dauert es lange, bis die Helvetier, von ihren Wunden erschöpft, zurückweichen. Etwa eine Meile entfernt liegt eine Anhöhe, und dorthin ziehen sie sich zurück, während die Römer ihren Hang verlassen und nachrücken. Der Sieg scheint zum Greifen nah.",
+      "spoken": "Die Reihe zerbricht. Mit gezogenen Schwertern stürmen die Römer hinein, und doch dauert es lange, bis die Helvetier, von ihren Wunden erschöpft, zurückweichen. Etwa eine Meile entfernt liegt eine Anhöhe, und dorthin ziehen sie sich zurück, während die Römer ihren Hang verlassen und nachrücken. Der Sieg scheint zum Greifen nah.",
+      "seconds": 15.538
+    },
+    {
+      "id": "hang-flanke",
+      "text": "Doch erst jetzt erreicht das Ende des helvetischen Zuges das Schlachtfeld. Es sind die Boier und die Tulinger, nach Caesars Zählung etwa fünfzehntausend Mann, die den Zug nach hinten gesichert haben. Sie halten nicht an. Direkt aus dem Marsch heraus greifen sie die Römer an der ungeschützten Seite an und beginnen, sie zu umfassen.",
+      "spoken": "Doch erst jetzt erreicht das Ende des helvetischen Zuges das Schlachtfeld. Es sind die Boier und die Tulinger, nach Zäsars Zählung etwa fünfzehntausend Mann, die den Zug nach hinten gesichert haben. Sie halten nicht an. Direkt aus dem Marsch heraus greifen sie die Römer an der ungeschützten Seite an und beginnen, sie zu umfassen.",
+      "seconds": 16.815
+    },
+    {
+      "id": "hang-zwei",
+      "text": "Als die Helvetier das von ihrer Anhöhe aus sehen, gehen auch sie wieder zum Angriff über. Die Legionen, die ihren Hang verlassen haben und nachgerückt sind, werden nun von vorn und von der Seite zugleich bedrängt. Wenden sich alle gegen die neuen Angreifer, dann haben sie vermutlich bald die Helvetier im Rücken. Doch Caesars Heer steht in drei Linien. Die ersten beiden halten vorn die Helvetier auf, die schon geschlagen schienen, während die dritte sich zur Seite wendet und die Boier und Tulinger abfängt.",
+      "spoken": "Als die Helvetier das von ihrer Anhöhe aus sehen, gehen auch sie wieder zum Angriff über. Die Legionen, die ihren Hang verlassen haben und nachgerückt sind, werden nun von vorn und von der Seite zugleich bedrängt. Wenden sich alle gegen die neuen Angreifer, dann haben sie vermutlich bald die Helvetier im Rücken. Doch Zäsars Heer steht in drei Linien. Die ersten beiden halten vorn die Helvetier auf, die schon geschlagen schienen, während die dritte sich zur Seite wendet und die Boier und Tulinger abfängt.",
+      "seconds": 24.52
+    },
+    {
+      "id": "hang-abend",
+      "text": "So wird aus einer Schlacht ein Kampf an zwei Fronten, lang und erbittert. Vom Mittag bis zum Abend dauert er, und Caesar zollt seinen Gegnern Respekt: In dieser ganzen Zeit, schreibt er, habe niemand einen von ihnen fliehen sehen. Was die beiden neuen Legionen oben auf dem Kamm in diesen Stunden tun, erwähnt er nicht.",
+      "spoken": "So wird aus einer Schlacht ein Kampf an zwei Fronten, lang und erbittert. Vom Mittag bis zum Abend dauert er, und Zäsar zollt seinen Gegnern Respekt: In dieser ganzen Zeit, schreibt er, habe niemand einen von ihnen fliehen sehen. Was die beiden neuen Legionen oben auf dem Kamm in diesen Stunden tun, erwähnt er nicht.",
+      "seconds": 15.204
+    },
+    {
+      "id": "hang-weichen",
+      "text": "Schließlich können die Helvetier und ihre Verbündeten dem Druck der Legionen nicht mehr standhalten. Die einen ziehen sich wieder auf die Anhöhe zurück, die anderen zu den Wagen.",
+      "spoken": "Schließlich können die Helvetier und ihre Verbündeten dem Druck der Legionen nicht mehr standhalten. Die einen ziehen sich wieder auf die Anhöhe zurück, die anderen zu den Wagen.",
+      "seconds": 7.879
+    },
+    {
+      "id": "wagen-wall",
+      "text": "Diese Wagen haben sie den Römern wie einen Wall in den Weg gestellt. Bis tief in die Nacht wird hier gekämpft, denn die Verteidiger werfen ihre Geschosse von oben herab und schleudern Speere zwischen den Wagen und Rädern hindurch. So verwunden sie noch manchen Römer. Erst nach langem Kampf erobern Caesars Männer das Lager und die Wagen. Unter den Gefangenen sind eine Tochter und ein Sohn des Orgetorix, der die Helvetier einst zum Auszug überredet hat und noch vor dem Aufbruch gestorben ist.",
+      "spoken": "Diese Wagen haben sie den Römern wie einen Wall in den Weg gestellt. Bis tief in die Nacht wird hier gekämpft, denn die Verteidiger werfen ihre Geschosse von oben herab und schleudern Speere zwischen den Wagen und Rädern hindurch. So verwunden sie noch manchen Römer. Erst nach langem Kampf erobern Zäsars Männer das Lager und die Wagen. Unter den Gefangenen sind eine Tochter und ein Sohn des Orgetorix, der die Helvetier einst zum Auszug überredet hat und noch vor dem Aufbruch gestorben ist.",
+      "seconds": 24.176
+    },
+    {
+      "id": "wagen-familien",
+      "text": "Bei Plutarch kämpfen hier nicht nur die Männer, sondern auch ihre Frauen und Kinder, die sich bis in den Tod wehren und mit ihnen niedergemacht werden.",
+      "spoken": "Bei Plutarch kämpfen hier nicht nur die Männer, sondern auch ihre Frauen und Kinder, die sich bis in den Tod wehren und mit ihnen niedergemacht werden.",
+      "seconds": 7.042
+    },
+    {
+      "id": "wagen-schweigen",
+      "text": "Caesar schreibt davon kein Wort. Er sagt auch nicht, wie viele seiner eigenen Männer gefallen sind. Was ihn dieser Sieg gekostet hat, lässt sich aber ahnen, denn drei Tage lang kann sein Heer den Besiegten nicht folgen, weil es Verwundete versorgen und Tote begraben muss.",
+      "spoken": "Zäsar schreibt davon kein Wort. Er sagt auch nicht, wie viele seiner eigenen Männer gefallen sind. Was ihn dieser Sieg gekostet hat, lässt sich aber ahnen, denn drei Tage lang kann sein Heer den Besiegten nicht folgen, weil es Verwundete versorgen und Tote begraben muss.",
+      "seconds": 12.503
+    },
+    {
+      "id": "wagen-ueberlebende",
+      "text": "Etwa hundertdreißigtausend Menschen haben nach seinen Angaben überlebt, und sie gehen die ganze Nacht hindurch, ohne anzuhalten.",
+      "spoken": "Etwa hundertdreißigtausend Menschen haben nach seinen Angaben überlebt, und sie gehen die ganze Nacht hindurch, ohne anzuhalten.",
+      "seconds": 6.234
+    },
+    {
+      "id": "liste-ergeben",
+      "text": "Ohne Getreide kommen sie nicht weit. Als ihnen alles fehlt, werfen sich ihre Gesandten Caesar zu Füßen und bitten um Frieden. Er verlangt ihre Waffen und eben jene Geiseln, die Divico ihm verweigert hat. Diesmal bekommt er sie.",
+      "spoken": "Ohne Getreide kommen sie nicht weit. Als ihnen alles fehlt, werfen sich ihre Gesandten Zäsar zu Füßen und bitten um Frieden. Er verlangt ihre Waffen und eben jene Geiseln, die Divico ihm verweigert hat. Diesmal bekommt er sie.",
+      "seconds": 11.946
+    },
+    {
+      "id": "liste-namen",
+      "text": "Im Lager der Helvetier finden die Römer Listen, auf denen Name für Name steht, wer aufgebrochen ist. Dreihundertachtundsechzigtausend Menschen waren es nach Caesar, während Plutarch dreihunderttausend nennt und Appian nur etwa zweihunderttausend. Bei der Heimkehr zählt man hundertzehntausend. Ob hier wirklich ein ganzes Volk unterwegs war, ist umstritten. Der Forscher Walser hält den Zug für eine sehr große Schar von Söldnern. Doch auf den Listen stehen, so schreibt Caesar, auch Kinder, Alte und Frauen.",
+      "spoken": "Im Lager der Helvetier finden die Römer Listen, auf denen Name für Name steht, wer aufgebrochen ist. Dreihundertachtundsechzigtausend Menschen waren es nach Zäsar, während Plutarch dreihunderttausend nennt und Appian nur etwa zweihunderttausend. Bei der Heimkehr zählt man hundertzehntausend. Ob hier wirklich ein ganzes Volk unterwegs war, ist umstritten. Der Forscher Walser hält den Zug für eine sehr große Schar von Söldnern. Doch auf den Listen stehen, so schreibt Zäsar, auch Kinder, Alte und Frauen.",
+      "seconds": 27.087
+    },
+    {
+      "id": "liste-fehlen",
+      "text": "Nicht alle, die fehlen, sind tot, denn die Boier dürfen auf Bitten der Häduer in deren Land bleiben. Etwa sechstausend andere fliehen bei Nacht in Richtung Rhein, doch Caesar lässt sie zurückbringen und behandelt sie, wie er schreibt, als Feinde. Was das bedeutet, schreibt er nicht.",
+      "spoken": "Nicht alle, die fehlen, sind tot, denn die Boier dürfen auf Bitten der Häduer in deren Land bleiben. Etwa sechstausend andere fliehen bei Nacht in Richtung Rhein, doch Zäsar lässt sie zurückbringen und behandelt sie, wie er schreibt, als Feinde. Was das bedeutet, schreibt er nicht.",
+      "seconds": 14.477
+    },
+    {
+      "id": "liste-aufbau",
+      "text": "Die Helvetier schickt er zurück in das Land, das sie verlassen haben, und dort sollen sie wieder aufbauen, was sie selbst angezündet haben. Leer bleiben darf es nicht, denn sonst, so fürchtet Caesar, kommen die Germanen über den Rhein und werden zu Nachbarn der römischen Provinz.",
+      "spoken": "Die Helvetier schickt er zurück in das Land, das sie verlassen haben, und dort sollen sie wieder aufbauen, was sie selbst angezündet haben. Leer bleiben darf es nicht, denn sonst, so fürchtet Zäsar, kommen die Germanen über den Rhein und werden zu Nachbarn der römischen Provinz.",
+      "seconds": 13.675
+    },
+    {
+      "id": "liste-warum",
+      "text": "Warum dieser Krieg geführt wurde, bleibt umstritten. Caesar sagt, er habe eine Gefahr von der Provinz abgewendet, nach Sueton suchte er Triumphe, und nach Cassius Dio kam der Krieg von selbst. Von der Gefahr aber erzählt der Sieger selbst, und schon der Römer Asinius Pollio fand, dass Caesar es in seinen Büchern mit der Wahrheit nicht genau genug nahm.",
+      "spoken": "Warum dieser Krieg geführt wurde, bleibt umstritten. Zäsar sagt, er habe eine Gefahr von der Provinz abgewendet, nach Sueton suchte er Triumphe, und nach Cassius Dio kam der Krieg von selbst. Von der Gefahr aber erzählt der Sieger selbst, und schon der Römer Asinius Pollio fand, dass Zäsar es in seinen Büchern mit der Wahrheit nicht genau genug nahm.",
+      "seconds": 17.091
+    },
+    {
+      "id": "liste-ariovist",
+      "text": "Nach dem Sieg gratulieren ihm Anführer aus fast ganz Gallien, und bald darauf bitten dieselben Männer ihn heimlich um Hilfe. Ariovist, ein König der Germanen, hat den Sequanern schon ein Drittel ihres Landes genommen und verlangt jetzt das nächste. Wenn Caesar nicht eingreift, sagen sie, dann müssen alle Gallier ihre Heimat verlassen, so wie es die Helvetier getan haben.",
+      "spoken": "Nach dem Sieg gratulieren ihm Anführer aus fast ganz Gallien, und bald darauf bitten dieselben Männer ihn heimlich um Hilfe. Ariowist, ein König der Germanen, hat den Sequanern schon ein Drittel ihres Landes genommen und verlangt jetzt das nächste. Wenn Zäsar nicht eingreift, sagen sie, dann müssen alle Gallier ihre Heimat verlassen, so wie es die Helvetier getan haben.",
+      "seconds": 17.878
+    },
+    {
+      "id": "liste-freund",
+      "text": "Doch diesen König hat der Senat in Rom zum Freund erklärt, und zwar in dem Jahr, in dem Caesar selbst Konsul war.",
+      "spoken": "Doch diesen König hat der Senat in Rom zum Freund erklärt, und zwar in dem Jahr, in dem Zäsar selbst Konsul war.",
+      "seconds": 5.371
+    }
+  ]
+}

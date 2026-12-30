@@ -1,6 +1,6 @@
 # Film and packaging
 
-**The studio turns the scenes of a script into one film file, with intro, title, chapter cards and end screen. It also makes what surrounds the video: titles, thumbnails and a public page of sources.**
+**The studio turns the scenes of a script into one film file, with title card, chapter cards and end screen. It also makes what surrounds the video: titles, thumbnails and a public page of sources.**
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 ## What you see
 
 1. **The film.** The scenes of a script, cut together in the [block style](../../style.md), in 4K with 30 pictures a second. While a scene is a draft, every picture says DRAFT.
-2. **The cards.** Intro C (the golden light, HANNIBAL letter by letter), "Folge N" with the title, a chapter card per part, and an end screen that names the next episode and leaves room for YouTube's own boxes.
+2. **The cards.** Pages of one scorched medieval book: a title card that burns open over the place where the story begins, a chapter card per part whose map is first drawn in ink, and an end screen that names the next episode and leaves room for YouTube's own boxes.
 3. **Titles and thumbnails.** Three of each per episode, to choose from.
 4. **The words beside the film.** German subtitles as a file, and a description with the chapters, the link to the sources and the credits.
 5. **The sources page.** Public and in German: every spoken sentence with the passages it rests on. Guesses and disputes are marked.

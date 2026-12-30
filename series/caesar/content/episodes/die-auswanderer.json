@@ -2,6 +2,7 @@
   "number": 1,
   "title": "Die Auswanderer",
   "status": "draft",
+  "opens": { "look": [165000, -76000], "width_km": 330 },
   "script": "die-auswanderer-a",
   "brief": "die-auswanderer-a",
   "span": {
@@ -39,6 +40,7 @@
     {
       "id": "das-feuer",
       "title": "Das Feuer",
+      "block": "cold-open",
       "minutes": 0.5,
       "tells": "Ein Volk zündet seine eigenen Städte und Dörfer an, damit, so erklärt es Caesar, alle zu jeder Gefahr bereit sind. Mehl nimmt jeder nur für drei Monate mit. Ab jetzt läuft die Zeit.",
       "events": [
@@ -59,6 +61,7 @@
     {
       "id": "vorspann",
       "title": "Vorspann",
+      "block": "title",
       "minutes": 0.25,
       "tells": "Titelkarte der Reihe und der Folge",
       "events": [],
