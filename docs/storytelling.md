@@ -52,7 +52,7 @@ The voice of the war series, Hannibal and Caesar, after the channel [HistoryMarc
 
 **The Caesar series follows the same ten rules** (owner, 30 Dec 2026), from the beat sheet on. Its rules for [Caesar as witness](decisions/2026-12.md#30-december-2026-1109-five-rules-for-caesar-as-witness-of-his-own-war) go first where the two meet: his motives, blame and numbers keep his name.
 
-**Each type of series has its own blueprint** (owner, 30 Dec 2026). These rules are the one for war series. The map explainers work out theirs and write it into their own folder, `series/NAME/knowledge/storytelling.md`; until then their style is open.
+**Each type of series has its own blueprint** (owner, 30 Dec 2026). These rules are the one for war series. The map explainers have [their own](../series/explainer/knowledge/storytelling.md).
 
 1. **Every move is a chain:** situation, what the commander wants, what stands in the way, his decision and its reason, how it goes, what it changes. Without a link the viewer only gets events.
 2. **Say what is at stake before anything happens:** what one defeat would cost him.
