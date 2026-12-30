@@ -7,7 +7,7 @@ import { momentOf, resolve, type SceneFile, type Script } from "../src/scene/mod
 import { curve, numbersIn, partOf, type Sign, sentenceTimes, signProblems, SIGNS } from "../src/kits/signs/index.ts";
 import { applyOp } from "../src/studio/ops.ts";
 import { look, painterOf, SIGN_FONTS, SIGN_STYLE, SIGN_STYLES } from "../src/kits/signs/look.ts";
-import { boxBeside } from "../src/kits/signs/draw.ts";
+import { boxBeside, offPole } from "../src/kits/signs/draw.ts";
 import { hang } from "../src/kits/signs/strip.ts";
 import { tells, TOLD } from "../src/kits/signs/told.ts";
 import { wholeMap } from "../src/kits/signs/whole.ts";
@@ -244,4 +244,20 @@ test("Signs: a ribbon in the wind follows from its second alone and never strays
     assert.equal(y, hang(wave, 0, 400, t, 5)(x));
     assert.ok(Math.abs(y) < 12, `${t} s, ${x}: ${y}`);
   }
+});
+
+test("what a commander says leaves the top of his pole, over his flag, and stands beside him where the picture ends", () => {
+  const now = (beside?: "left" | "right" | "above" | "below", first: [number, number] = [600, 500]) => ({ sign: { id: "a", sign: "speech", ...(beside ? { beside } : {}) }, at: [600, 500], first, age: 1, left: 1 }) as unknown as SignNow;
+  const size = { w: 300, h: 80 };
+  const put = (n: SignNow, pole: [number, number]) => offPole(n, size, [600, 500], pole, 1, (p) => [p[0], p[1]], 1280, 24);
+  const right = put(now(), [600, 300])!;
+  assert.deepEqual(right.tip, [600, 300]);
+  assert.ok(right.x > 600 && right.y + right.h < 300, "to the right and above the flag");
+  const left = put(now("left"), [600, 300])!;
+  assert.ok(left.on === "left" && left.x + left.w < 600);
+  assert.equal(put(now(), [600, 90]), null, "no room above");
+  assert.equal(put(now(), [1000, 300]), null, "no room to the right");
+  assert.equal(put(now("below"), [600, 300]), null, "the scene wants it below");
+  // It came where there was no room, and stays beside the banner though its army has walked on.
+  assert.equal(put(now(undefined, [1000, 500]), [600, 300]), null);
 });
