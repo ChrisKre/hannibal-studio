@@ -1,0 +1,8 @@
+{
+  "fact": "landmark-wall-not-continuous",
+  "hash": "f8f16aca08802d6ff50c2650cbcb16579bcb91dc96208fc2bb8f18d0bb287075",
+  "verdict": "supported",
+  "reason": "Note 1.8a on p9 reports this scholarly agreement; the scan is damaged there, but the relevant words remain readable.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

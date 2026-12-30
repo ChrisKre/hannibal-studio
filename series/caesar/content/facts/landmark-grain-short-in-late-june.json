@@ -1,0 +1,14 @@
+{
+  "claim": "The notes of the Landmark edition date the Roman shortage of grain to late June, before the harvest in that region, and presume that the grain on the Saône had been shipped up the Rhône from the Province, where harvesting starts considerably earlier",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p15"
+    }
+  ],
+  "status": "compared",
+  "hook": "Late June: the harvest is in sight, but not yet ripe",
+  "compared": {
+    "hash": "3f5fd3169d99ff99670529a4af0ff784aa8472b20835869015422f8b10b3b718"
+  }
+}

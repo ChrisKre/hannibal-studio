@@ -1,0 +1,17 @@
+{
+  "claim": "The notes of the Landmark edition say scholars agree that Caesar did not build an unbroken fortification from Lake Geneva to the Jura, but fortified only the places that gave easier access to the Province",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p9"
+    }
+  ],
+  "status": "compared",
+  "hook": "Caesar’s book has a wall nineteen miles long; the notes say it was not one unbroken work",
+  "disputed_by": [
+    "wall-from-the-lake-to-the-jura"
+  ],
+  "compared": {
+    "hash": "c6ed01fceec6b2af4720b747f7eb89220897cfd24cbc626d3e711e3b4e8ebfc2"
+  }
+}

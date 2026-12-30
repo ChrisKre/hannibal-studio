@@ -1,0 +1,14 @@
+{
+  "claim": "The notes of the Landmark edition call Caesar’s sketch of the motives of the Helvetii probably correct, think that the pressure of Germans from north of the Rhine might have been the most important of them, and report that recent research also stresses the acute danger from Ariovistus’ expansion",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p4"
+    }
+  ],
+  "status": "compared",
+  "hook": "Perhaps the Helvetii were also being pushed out",
+  "compared": {
+    "hash": "b20edfa086c153a0c683c10b768c07dbc2002bee57a5197e2ecdabf03f2830a8"
+  }
+}

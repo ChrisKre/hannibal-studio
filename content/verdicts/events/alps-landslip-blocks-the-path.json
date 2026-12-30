@@ -1,8 +1,8 @@
 {
   "event": "alps-landslip-blocks-the-path",
-  "hash": "d98d29584239e0b4f0707dcfa805f40963c42af019a2f8b623f398c33767ea19",
+  "hash": "3e283f261ab9c45520cf08d4098cf291247f1ced104988d223456f705d739976",
   "verdict": "supported",
-  "reason": "Polybius 3.54 [7] gives the place, the old and the recent landslip, and that neither elephants nor pack animals could pass; Livy 21.36 [2] agrees. The descent began on day 11 or 12 (3.53 [9], 3.54 [4]); no passage gives the day the cliff was reached, but the event marks it as guessed and nothing rules it out.",
+  "reason": "Polybius 3.54.7 describes the place where a landslip had carried away the face of the mountain and neither elephants nor pack-animals could pass. Summit on the ninth day, two days' camp (3.53.9) and descent the next day (3.54.4) give day 11 or 12 if the ninth day is counted from the start of the climb; the day is marked as guessed, and Polybius and Livy do not contradict it.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

@@ -19,5 +19,8 @@
   "hook": "While they wait for his answer, he builds it in their way",
   "compared": {
     "hash": "ec22aace6a442e5fd2c41b5c2f47e687b300b1838bd6f25eb1a857a1443264b2"
-  }
+  },
+  "disputed_by": [
+    "landmark-wall-not-continuous"
+  ]
 }

@@ -1,0 +1,18 @@
+{
+  "claim": "Lazenby thinks the Allobroges may have made their first attack in the Gorges de la Bourne; Hoyos places it in a gorge perhaps in the Vercors, the mountains above the Isère",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p42"
+    },
+    {
+      "source": "hoyos-mastering-the-west-2015-c7.3"
+    }
+  ],
+  "hook": "Two scholars look for the first trap in the same corner of France",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "ba7548ef341ea5942f1c4fc5e4f78852c74ca494da2b7d65800a5cad714f157e"
+  }
+}

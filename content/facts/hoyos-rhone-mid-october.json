@@ -1,0 +1,17 @@
+{
+  "claim": "Hoyos dates Hannibal's crossing of the Rhône to around the middle of October",
+  "kind": "date",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c7.3"
+    }
+  ],
+  "hook": "Around the middle of October",
+  "status": "compared",
+  "disputed_by": [
+    "lazenby-island-end-of-september"
+  ],
+  "compared": {
+    "hash": "158b8c7ccdd2e26a6d0d0ef36a2e560b6fe5e347aedd6b4dde4dc69b5e4af4ff"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "The notes of the Landmark edition compare the pact of Orgetorix, Dumnorix and Casticus, sealed by oath and marriage, with the one Caesar, Pompey and Crassus had recently made in Rome",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p6"
+    }
+  ],
+  "status": "compared",
+  "hook": "Three ambitious men swear to help each other: in Gaul, and in Rome",
+  "compared": {
+    "hash": "5678216bfcc2183a05c8ec83170e82ee578a223d7c195758d6550954f83ec3bd"
+  }
+}

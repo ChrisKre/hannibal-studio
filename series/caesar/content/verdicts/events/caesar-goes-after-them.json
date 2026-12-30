@@ -1,8 +1,8 @@
 {
   "event": "caesar-goes-after-them",
-  "hash": "bfdb024c09a96979a84e0211ea23d06b586f69666e13930a45d15e76f221c972",
+  "hash": "6e12d048d469e70e24fff8453c48dc1bf0c35f8b05978b2010a9729cf4d71b7b",
   "verdict": "supported",
-  "reason": "Caesar 1.10 has him leave Labienus in charge, bring five legions and march beyond the province; 1.11 has the Aedui ask for help. The guessed year 58 follows from the consuls in 1.6 and is not contradicted.",
+  "reason": "Caesar 1.10 gives Labienus' post, the five legions and the march beyond the province, 1.11 the Aedui's plea; nothing contradicts the guessed year 58.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

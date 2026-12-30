@@ -22,5 +22,8 @@
   "status": "compared",
   "compared": {
     "hash": "57f14a9a695ae3028bb6be02ef387261cb3045722e2bb98610797f2e23f07c39"
-  }
+  },
+  "disputed_by": [
+    "hoyos-no-rock-to-split"
+  ]
 }

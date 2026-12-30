@@ -1,0 +1,17 @@
+{
+  "claim": "Hoyos thinks the people who offered friendship and then attacked were probably the Tricorii, and that it probably happened in the valley of the Drac",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c7.3"
+    }
+  ],
+  "hook": "Polybius leaves the traitors without a name; a modern historian guesses one",
+  "status": "compared",
+  "disputed_by": [
+    "lazenby-gorge-at-pontcharra"
+  ],
+  "compared": {
+    "hash": "cd5158600017f09a2f7dd94322c154471c64c7dd1326e58f9b52c881a9f1246d"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "The notes of the Landmark edition say that the single legion in Further Gaul when Caesar arrived was the Tenth",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p8"
+    }
+  ],
+  "status": "compared",
+  "hook": "The one legion Caesar finds in Further Gaul gets a number",
+  "compared": {
+    "hash": "2df3f1192fde3ccb935e3cce335861ee10d8cf62bb0dcc761df3f02f6572cf81"
+  }
+}

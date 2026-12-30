@@ -1,0 +1,15 @@
+{
+  "claim": "Hoyos writes that thirty-seven elephants came down into northern Italy with the army, and that apparently none of them had died",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c7.4"
+    }
+  ],
+  "hook": "Thousands of men are gone, and apparently not one elephant",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "09249637cf327fd1ccc243b754acbaf4da1afd8ae522ab78fe89e73b39fec7c0"
+  }
+}

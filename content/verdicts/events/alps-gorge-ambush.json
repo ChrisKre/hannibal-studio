@@ -1,8 +1,8 @@
 {
   "event": "alps-gorge-ambush",
-  "hash": "4734362e244f1cb115a04a1aad430788b390d4d9756328024cdf4f05e8ec7370",
+  "hash": "f28b9f7a5f933ec4d9b520ef2a2aaa315cdd9cd040c1ba1b6eb88c0de0b95d09",
   "verdict": "supported",
-  "reason": "Polybius 3.52.8 puts the attack in a difficult, precipitous gorge after two days' march from the envoys on day 6, so day 8; the night and the next day's advance (3.53.5-6) lead to the summit on the ninth day (3.53.9). Livy 21.34.5-6 has the elephants in the van of the column attacked.",
+  "reason": "Polybius 3.52.3 and 3.52.8 say those living near the pass attacked in a difficult, precipitous gorge, and Livy 21.34.4 puts the elephants in the column's van. One day of rest, the fourth day of march and two more days give day 8, the day before the summit was reached on the ninth (3.53.6-9).",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

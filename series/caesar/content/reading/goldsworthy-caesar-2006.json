@@ -1,6 +1,91 @@
 {
   "document": "goldsworthy-caesar-2006",
   "passages": {
+    "p205": {
+      "date": "2026-12-30",
+      "hash": "7c6acf1dc16f7bce54d3858654de9fd9cdc199b4f1233d11dc0acbd3e6dd2082",
+      "facts": [
+        "goldsworthy-rome-feared-war-in-gaul"
+      ],
+      "covered": [
+        "meeting-day-at-the-rhone"
+      ],
+      "note": "Endnotes 1 and 2: Cicero, and Caesar 1.2-7"
+    },
+    "p206": {
+      "date": "2026-12-30",
+      "hash": "86d03f0326ec4877cecae858313f281f66e8b8c32c88053a9eb9e38455b2bd77",
+      "facts": [
+        "goldsworthy-coins-of-orgetorix"
+      ],
+      "covered": [
+        "helvetii-shut-in"
+      ],
+      "note": "Endnotes 3 and 4: Caesar 1.2-3"
+    },
+    "p207": {
+      "date": "2026-12-30",
+      "hash": "e98d27340b2db8acef1d3579e1be6d6421c11a2550b2034ef0a1a450e8b805db",
+      "facts": [
+        "goldsworthy-no-plot-with-ariovistus",
+        "goldsworthy-rome-thought-the-danger-over"
+      ],
+      "covered": [
+        "helvetii-prepare-two-years",
+        "orgetorix-dies-before-the-march"
+      ],
+      "note": "Endnotes 5 and 6 (6 called on p208)"
+    },
+    "p208": {
+      "date": "2026-12-30",
+      "hash": "725dd8744cf363e657d220f2a016381cd7bd080b2fcf8d213d539ae0385d07fb",
+      "facts": [
+        "goldsworthy-no-plot-with-ariovistus"
+      ],
+      "covered": [],
+      "note": "Endnotes 6 and 7 (7 called on p209)"
+    },
+    "p209": {
+      "date": "2026-12-30",
+      "hash": "6789ba70c84299c066e60b5964a571aa5ecfdccfb08c5a591809da3be53b79b9",
+      "facts": [
+        "goldsworthy-burning-perhaps-exaggerated",
+        "goldsworthy-caesar-wrong-footed"
+      ],
+      "covered": [
+        "helvetii-burn-their-homes",
+        "caesar-368000-on-the-lists",
+        "goldsworthy-helvetian-numbers-uncertain"
+      ],
+      "note": "Endnotes 7 and 8 (8 called on p210). Says it is not known who stationed the legions near Aquileia"
+    },
+    "p210": {
+      "date": "2026-12-30",
+      "hash": "58c2332b3f310f9b1fe2533912f1f13004088a988ce3ad533bd2bf002b312129",
+      "facts": [
+        "goldsworthy-wall-perhaps-with-gaps"
+      ],
+      "covered": [
+        "caesar-breaks-the-bridge-at-geneva",
+        "helvetii-ask-to-pass",
+        "caesar-plays-for-time",
+        "wall-from-the-lake-to-the-jura",
+        "goldsworthy-many-groups-not-one-column"
+      ],
+      "note": "Endnotes 8 and 9 (9 called on p211)"
+    },
+    "p211": {
+      "date": "2026-12-30",
+      "hash": "d70ca70f50e4fda461e05a894083e943c001893d9f7d93af3cd96c9f4773f1a8",
+      "facts": [
+        "goldsworthy-small-groups-at-the-rhone"
+      ],
+      "covered": [
+        "helvetii-fail-at-the-rhone",
+        "dumnorix-opens-the-narrow-way"
+      ],
+      "note": "Endnotes 9-11"
+    },
     "p212": {
       "date": "2026-12-30",
       "hash": "c45f1eb5bb9da6e0b503cf1616dc0ba7cbc2b533bf0945a5b94beae904059ce2",
@@ -170,6 +255,13 @@
       "facts": [],
       "covered": [],
       "note": "Endnotes to chapter 10, up to 31; read with the pages they belong to"
+    },
+    "p548": {
+      "date": "2026-12-30",
+      "hash": "1444e5f04d3b922918b9022fc989d7a6837b0e8a7a4644debd1c2ad49e06c804",
+      "facts": [],
+      "covered": [],
+      "note": "Endnotes to chapter 10 from 22 on, and to chapter 11; read with the pages they belong to"
     }
   }
 }

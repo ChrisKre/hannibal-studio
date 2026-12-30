@@ -1,0 +1,14 @@
+{
+  "claim": "The notes of the Landmark edition say that by leading his army across the Rhône Caesar crossed the border of the Province into independent Gaul, which the law explicitly forbade without the Senate’s permission",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p11"
+    }
+  ],
+  "status": "compared",
+  "hook": "Caesar mentions the crossing in passing; the law forbade it",
+  "compared": {
+    "hash": "fcf9b9f470c33636e379bfc3359d503443a2a8e14a9c65a66787ef3670238d40"
+  }
+}
