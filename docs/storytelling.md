@@ -13,7 +13,7 @@ How a video is told. These are guidelines, to be corrected after each video.
 
 ## Beat sheet first
 
-Before any sentence, decide how the episode is told ([workflow](workflow.md), [dramaturg](design/roles/dramaturg.md); owner, 17 Dec 2026). A script written straight from facts is a protocol: this happened, and then this.
+Before any sentence, decide how the episode is told ([workflow](workflow.md), [dramaturg](../.claude/skills/dramaturg/SKILL.md); owner, 17 Dec 2026). A script written straight from facts is a protocol: this happened, and then this.
 
 - **Each thing follows from the last with "but" or "therefore".** A row of "and then" is a list.
 - **Keep the clock audible.** When two sides act at once, cut between them; do not tell one after the other.

@@ -75,7 +75,7 @@ Troops as units of blocks ([block style](features/encounters/README.md)), scener
 - **Rust** comes in only on a measurement: routing every march takes over 30 s, building the terrain over 5 min, or the simulation returns.
 - **The editor:** the agent makes the scene, the owner corrects it and may add single things (25 Dec). New editor features come from use in a film in production.
 - **A story without a current film** gets the milestone of its film and waits for the owner's word.
-- **Skills** (`research`, `script`, `scene`, `film-review`) are written only after their work has been done once by hand. The first three after step 1, `film-review` after the first draft film.
+- **Skills** are written only after their work has been done once by hand.
 
 ## Left out until a video needs it
 
