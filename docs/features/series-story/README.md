@@ -5,10 +5,10 @@
 ```mermaid
 flowchart LR
   A[Series plan: what runs through all episodes] --> B[Beat sheet: how this episode is told]
-  B --> C{Your yes: Story}
-  C --> D[Script: the German sentences]
+  B --> D[Script: the German sentences]
   D --> E[Fact-checker judges every sentence]
-  E --> F[Storyboard and scenes]
+  E --> C{You hear it. Your yes: Story}
+  C --> F[Storyboard and scenes]
 ```
 
 | | |
@@ -28,7 +28,7 @@ flowchart LR
 
 | When | You | Where |
 |---|---|---|
-| Per episode | Say yes to the beat sheet | **Yes 1, the Story** ([workflow](../../workflow.md#the-owners-four-yeses-per-episode)) |
+| Per episode | Hear the script and say yes to it and its beat sheet | **Yes 1, the Story** ([workflow](../../workflow.md#the-owners-four-yeses-per-episode)) |
 | Whenever you like | Comment on an arc, a part or an idea | Episode pages, Series plan |
 | Whenever you like | Change the order, a title or a question of an episode | Say it in a thread |
 | Before the release | Read the script once more: `locked` is yours | **Yes 4, the Release** |
@@ -37,7 +37,7 @@ flowchart LR
 
 How to write is in [storytelling](../../storytelling.md) (binding) and the [series brief](../../series-brief.md). The rules of the way:
 
-- **No script without an approved beat sheet.** The screenwriter does not plan again.
+- **No script without a beat sheet.** The screenwriter does not plan again.
 - **A script says no more than its facts.** What rests on nothing is a guess, a question, a transition or a label, and sounds like one.
 - **Another agent checks every sentence**, without knowing who wrote it or why. A changed sentence is checked again.
 - **Where sources disagree, the story says so**, as two tellings, never as a lecture about "the sources".

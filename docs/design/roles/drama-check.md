@@ -4,7 +4,7 @@
 
 ## What it is
 
-The fact-checker guards what is true. Nothing guards whether the script is a story, and the writer cannot judge his own. The drama check is a separate reader that gets **only the script's sentences, part by part, and the approved beat sheet without its fact names**. It answers the questions below with yes or no and the sentence it means. It reports; it never edits, and it never judges truth.
+The fact-checker guards what is true. Nothing guards whether the script is a story, and the writer cannot judge his own. The drama check is a separate reader that gets **only the script's sentences, part by part, and the beat sheet without its fact names**. It answers the questions below with yes or no and the sentence it means. It reports; it never edits, and it never judges truth.
 
 Its answers are a report in the script's pull request. They are not a gate: a "no" is fixed by the screenwriter, or explained.
 

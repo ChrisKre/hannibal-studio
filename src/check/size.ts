@@ -6,6 +6,7 @@
  *
  * One exception reads the files themselves (decided by the owner on 7 December 2026, #121; built in #124): a change to an
  * episode that is at `outline` in both versions, is not firm, and touches only `events`, `gaps` and `seen` is small.
+ * A second one: a beat sheet the owner has not said yes to is small (30 December 2026, #762). His yes comes with its script.
  * Another series' files (series/NAME/) follow the same rules, but for this exception: their episodes always wait.
  * "Firm" is the episode in production (`content/production.json`) and the next three by number, judged on the base.
  */
@@ -36,7 +37,7 @@ const BIG_PATHS: [RegExp, string][] = [
   [/^src\/check\//, "the checks and guards"],
   [/^package(-lock)?\.json$/, "commands or dependencies"],
   [/^content\/(scripts|scenes|checks)\//, "what viewers hear and see, or the owner's checks"],
-  [/^content\/beatsheets\//, "how an episode is told: the owner's yes before the script is written"],
+  [/^content\/beatsheets\//, "how an episode is told: the owner said yes to it, or this is his yes"],
   [/^content\/episodes\//, "an episode's status: locked and published are the owner's"],
   [/^content\/production\.json$/, "which episode is in production: the owner's"],
   [/(^|\/)(style|moods)\.ts$/, "the approved map look and moods"],
@@ -108,9 +109,19 @@ export function rulingChanged(f: ChangedFile, read: ReadFile): boolean {
   return before === "unreadable" || after === "unreadable" || (before || "null") !== (after || "null");
 }
 
+const SHEET = /^content\/beatsheets\/[^/]+\.json$/;
+
+/** Whether a beat sheet, written or changed in place, carries no yes of the owner before or after (#762): it waits for its script. */
+export function sheetWithoutYes(f: ChangedFile, read: ReadFile): boolean {
+  if (f.status !== "added" && f.status !== "modified") return false;
+  const after = json(read(f.filename, "head"));
+  const before = f.status === "added" ? {} : json(read(f.filename, "base"));
+  return !!before && !!after && !before.approved && !after.approved;
+}
+
 /**
- * `read`, when given, lets an outline-only episode change be small (see the top of this file). Without it, every
- * change to content/episodes/ is big, as before.
+ * `read`, when given, lets an outline-only episode or a beat sheet without the owner's yes be small (see the top of this file).
+ * Without it, every change to content/episodes/ and content/beatsheets/ is big.
  */
 export function classify(files: ChangedFile[], read?: ReadFile): Size {
   const reasons = new Set<string>();
@@ -118,8 +129,9 @@ export function classify(files: ChangedFile[], read?: ReadFile): Size {
   let facts = 0;
   for (const f of files) {
     const outlineOnly = !!read && EPISODE.test(f.filename) && !f.previous_filename && notOutlineOnly(f, read) === undefined;
+    const planOnly = !!read && SHEET.test(inSeries(f.filename)) && sheetWithoutYes(f, read);
     for (const path of [f.filename, f.previous_filename].filter((x): x is string => !!x)) {
-      if (outlineOnly && path === f.filename) continue;
+      if ((outlineOnly || planOnly) && path === f.filename) continue;
       for (const [re, why] of BIG_PATHS) if (re.test(inSeries(path))) reasons.add(`${path}: ${why}${read && EPISODE.test(path) ? ` (${notOutlineOnly(f, read)})` : ""}`);
     }
     if (/^content\/facts\//.test(inSeries(f.filename))) {
