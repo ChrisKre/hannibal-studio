@@ -1,11 +1,13 @@
-# The drawing kit of the block style
+# The older drawing kit of the block style
 
-The one place where pictures and clips of the [block style](../../docs/style.md) are drawn until the studio's own renderer exists. It is prototype code: no command of the studio uses it, and it goes away when the renderer can draw the same.
+**Do not draw storyboards or new pictures with it.** They come from the film's own code ([how](../../docs/features/storyboard-and-elements/README.md#how-a-cards-picture-is-drawn)). The kit draws only blocks, no small men, and has no weather and none of the studio's banners and speech ribbons. It is kept for what the studio cannot draw yet: a walled city and its siege close up (`saguntum/siege`), and for `portrait.py`, which makes the commanders' portraits.
+
+It is prototype code from before the studio could draw the [block style](../../docs/style.md): no command of the studio uses it, and it goes away when the renderer can draw the rest.
 
 **Rules for every thread**
 
 1. Colours, light, camera, sizes and marks come from [`data/block-style.json`](../../data/block-style.json). Do not copy them into a file. A new number is a change there, and a changed look is the owner's decision first.
-2. Do not start a new map, ground or set of troops, and do not copy code from `map-depth/` or `adventure-style/` in the project files: those are the rounds before. What is missing is added here, by pull request.
+2. Do not start a new map, ground or set of troops, and do not copy code from `map-depth/` or `adventure-style/` in the project files: those are the rounds before. What is missing is added to the studio.
 3. A place, road, town or army on a picture still needs its fact or is named as invented in the text beside it. Which roads and towns of 218 BC may be shown is in [map](../../docs/features/map-and-terrain/README.md).
 
 | Page | Draws | Example |
@@ -14,7 +16,7 @@ The one place where pictures and clips of the [block style](../../docs/style.md)
 | `campaign/zoom` | From the campaign map down to Saguntum | `"frame('z', 5)"` |
 | `saguntum/siege` | The walled city, its defenders, the siege pieces | `"frame('storm', 6)"` |
 | `camp` | Camps close up, whole or burning (`burn: 1`): Rome's square, the palisade of everyone else; troops beside them through `troops` | `"camp([{side:'C', x:0, y:0}], {x:0, y:0, width:300})"` |
-| `gaul/board` | The storyboard pictures of the Caesar episodes "Die Auswanderer" (`gaul/shots.js`) and "Der Freund des römischen Volkes" (`gaul/shots-ariovist.js`), one entry per beat. Sketches for the board only: the measured grounds come from `gaul/prep.py`, the map for the film is made in the studio | `"still('wende-wahl')"` |
+| `gaul/board` | The first storyboard pictures of the Caesar episodes "Die Auswanderer" (`gaul/shots.js`) and "Der Freund des römischen Volkes" (`gaul/shots-ariovist.js`), one entry per beat. Sketches for the board only: the measured grounds come from `gaul/prep.py`, the map for the film is made in the studio | `"still('wende-wahl')"` |
 | `troops` | Every kind of troops and people on open ground | `"troops([{id:'block.foot', side:'C', x:0, y:0}], {x:0, y:0, width:400})"` |
 
 The close Rhône crossing has its measured ground and real scene file in [`scratch/block-trial`](../block-trial/README.md); it takes its numbers from the same file. Sides in the kit: `C` Carthage, `R` Rome, `G` Gauls, `S` Saguntum.

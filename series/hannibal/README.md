@@ -10,7 +10,7 @@ The Second Punic War in about 30 episodes of 20 to 25 minutes. It lives in the r
 
 ## Look
 
-The [block style](../../docs/style.md#the-block-style), and no other. Draw with the kit in [scratch/blocks](../../scratch/blocks/README.md) and the numbers in `data/block-style.json`.
+The [block style](../../docs/style.md#the-block-style), and no other. Every picture, storyboards too, is drawn [with the film's own code](../../docs/features/storyboard-and-elements/README.md#how-a-cards-picture-is-drawn), its troops as small men; the numbers are in `data/block-style.json`.
 
 ## Units and map
 
