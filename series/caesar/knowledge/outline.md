@@ -6,6 +6,8 @@
 
 **How Caesar is used.** The owner's five rules for Caesar as a witness hold (30 December 2026, [sources report](https://claude.ai/code/artifact/bc648f49-ac38-4fcd-94b5-a88c1bcc318e)): places and marches plainly; motives, blame, and numbers of enemies and dead always with his name. So every cause and every enemy number in the tables below is *Caesar's*, unless another writer is named. Where he is silent and others are not, that is a beat of its own.
 
+**How it is told.** The [ten rules of the narrator](../../../docs/storytelling.md#the-narrator) are binding here too, for beat sheets and scripts (owner, 30 December 2026). The five rules above go first where the two meet.
+
 ## What holds the series together
 
 - **The big question** (proposal): *Wie wird aus dem Eroberer Galliens der Mann, an dem die Republik zerbricht?*
