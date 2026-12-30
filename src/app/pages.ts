@@ -201,7 +201,6 @@ export interface PagesData {
   nightly: boolean;
   /** The block style's planned pieces (docs/style.md). */
   blocks: BlockElementView[];
-  legacy: LegacyView | null;
   /** The sound catalogue (#323) with each sound's licence, release and the player's file beside the page. */
   sounds: CatalogueSoundView[];
   /** The storyboard feedback boxes (#158), so the page and the commands share one list. */
@@ -392,7 +391,7 @@ export function pagesData(p: Project, built: string, issues: Issue[] = checkProj
       facts: usedList, events: strings(e.events) ? e.events : [], boards: boardsWithFacts(boardsOf(p.root, id)),
     };
   });
-  return { built, repo: REPO_URL, episodes, facts, events, nightly: series.nightly, ...(series.folder ? { elements: null, shared_elements: `${PAGE_URL}#elements`, blocks: [] } : { elements: elementsOf(p.root), blocks: blockElementsOf(p.root) }), legacy: legacyOf(p.root), sounds: soundsOf(p.root), feedback: BOXES, series: seriesView(p, episodes, fact) };
+  return { built, repo: REPO_URL, episodes, facts, events, nightly: series.nightly, ...(series.folder ? { elements: null, shared_elements: `${PAGE_URL}#elements`, blocks: [] } : { elements: elementsOf(p.root), blocks: blockElementsOf(p.root) }), sounds: soundsOf(p.root), feedback: BOXES, series: seriesView(p, episodes, fact) };
 }
 
 /** Where a board's still is published beside the page, and the render it is copied from (`npm run scene -- stills`). */
@@ -526,26 +525,9 @@ export interface ElementView extends Element {
   release: { state: ReleaseState; why: string };
 }
 /** Where a canvas picture is published beside the page, by the element's version, as WebP (the pages together may hold 256 MiB),
- * and the render it is made from. The old look's pictures are at `legacyPath`: never publish over them. */
+ * and the render it is made from. */
 export const canvasPath = (id: string, version: number, zoom: string) => `stills/canvas/${id}/v${version}/${zoom}.webp`;
 const canvasRender = (root: string, id: string, zoom: string) => join(root, "renders", "elements", id, `${zoom}.png`);
-
-/**
- * The elements of the painted look (content/elements/legacy.json, #500): a record for the owner on a page of its own.
- * Nothing in the code or the roles reads it as a model. The pictures live only on the published pages.
- */
-export interface LegacyView {
-  /** The last day the look was in use; comments up to then are about it. */
-  until: string;
-  elements: { id: string; version: number; what: string; pictures: { zoom: string; file: string }[] }[];
-}
-export const legacyPath = (id: string, version: number, zoom: string) => `stills/elements/${id}/v${version}/${zoom}.png`;
-export function legacyOf(root: string): LegacyView | null {
-  const file = join(root, "content", "elements", "legacy.json");
-  if (!existsSync(file)) return null;
-  const { until, elements } = JSON.parse(readFileSync(file, "utf8")) as { until: string; elements: { id: string; version: number; what: string; pictures: string[] }[] };
-  return { until, elements: elements.map((e) => ({ ...e, pictures: e.pictures.map((zoom) => ({ zoom, file: legacyPath(e.id, e.version, zoom) })) })) };
-}
 
 /** A planned piece of the block style (docs/style.md) with its closest test picture beside the page. */
 export interface BlockElementView extends BlockElement {

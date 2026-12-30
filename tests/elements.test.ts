@@ -7,9 +7,9 @@ import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { test } from "node:test";
-import { blockElementsOf, canvasPath, elementsOf, legacyOf } from "../src/app/pages.ts";
+import { blockElementsOf, elementsOf } from "../src/app/pages.ts";
 import { BLOCK_ELEMENTS } from "../src/scene/block-elements.ts";
-import { NO_CANVAS, ZOOMS } from "../src/scene/canvas.ts";
+import { NO_CANVAS } from "../src/scene/canvas.ts";
 import { type Brief, castHash, castProblems, type CastEntry } from "../src/scene/brief.ts";
 import { elementOf, ELEMENTS } from "../src/scene/elements.ts";
 import { SIDES } from "../src/scene/settings.ts";
@@ -180,15 +180,10 @@ test("The block style's pieces: each names facts that exist or says why not, has
   for (const b of blockElementsOf(root)) assert.equal(b.pictures.length, 1, `${b.id}: a planned piece shows one picture`);
 });
 
-test("The pages show an element as in use only if the studio draws it, planned pieces apart, the old look on its own page (#500)", () => {
+test("The pages show an element as in use only if the studio draws it, planned pieces apart (#500)", () => {
   const root = join(import.meta.dirname, "..");
   const elements = elementsOf(root);
   assert.deepEqual(elements.filter((e) => !e.in_use).map((e) => e.id), Object.keys(NO_CANVAS).sort((a, b) => elements.findIndex((e) => e.id === a) - elements.findIndex((e) => e.id === b)));
   const planned = blockElementsOf(root).map((b) => b.id);
   assert.ok(planned.includes("block.ram") && !planned.includes("block.foot") && !planned.includes("block.commander"), "a built piece is no longer planned");
-  const old = legacyOf(root)!;
-  assert.ok(old.elements.length > 20);
-  // A new picture never lands on an old one: the old ones exist nowhere else.
-  const paths = new Set(old.elements.flatMap((e) => e.pictures.map((p) => p.file)));
-  for (const e of ELEMENTS) for (const z of ZOOMS) assert.ok(!paths.has(canvasPath(e.id, e.version, z.id)));
 });
