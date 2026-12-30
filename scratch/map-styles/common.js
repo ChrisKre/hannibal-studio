@@ -5,8 +5,8 @@ export const MAP = { x: 1040, y: 38, k: 1.16 };
 export async function load() {
   const meta = await (await fetch("/grid/grid.json")).json();
   const buf = await (await fetch("/grid/grid.bin")).arrayBuffer();
-  const n = meta.w * meta.h;
-  return { ...meta, pop: new Uint16Array(buf, 0, n), age: new Uint16Array(buf, n * 2, n), land: new Uint8Array(buf, n * 4, n) };
+  const n = meta.w * meta.h, more = await fetch("/grid/places.json");
+  return { ...meta, ...(more.ok ? await more.json() : {}), pop: new Uint16Array(buf, 0, n), age: new Uint16Array(buf, n * 2, n), land: new Uint8Array(buf, n * 4, n) };
 }
 
 /** The same random numbers on every run. */
