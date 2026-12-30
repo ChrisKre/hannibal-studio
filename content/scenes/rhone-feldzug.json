@@ -118,12 +118,17 @@
             "show": "large"
           },
           {
+            "at": "marsch-heer +9.8",
+            "seconds": 1,
+            "show": "small"
+          },
+          {
             "at": "marsch-scipio",
             "seconds": 0,
             "show": "small"
           },
           {
-            "at": "entscheidung-abzug +8.4",
+            "at": "entscheidung-abzug +8.3",
             "seconds": 1,
             "show": "large"
           },
@@ -131,11 +136,6 @@
             "at": "zu-spaet-scipio",
             "seconds": 0,
             "show": "small"
-          },
-          {
-            "at": "zu-spaet-alpen",
-            "seconds": 1,
-            "show": "large"
           }
         ]
       },
@@ -199,7 +199,7 @@
           "assume": "Polybius gives the number for the march on from the crossing; before it, the whole army on the near bank is drawn with it too."
         },
         {
-          "at": "entscheidung-abzug +25.7",
+          "at": "entscheidung-abzug +25.5",
           "seconds": 2,
           "foot": 0,
           "horse": 8000,
@@ -1070,7 +1070,7 @@
         "magalus-and-the-boii"
       ],
       "vanish": {
-        "at": "entscheidung-abzug +20.0",
+        "at": "entscheidung-abzug +19.7",
         "seconds": 1.5
       }
     },
@@ -1536,8 +1536,8 @@
     {
       "id": "erst-italien",
       "sign": "word",
-      "from": "entscheidung-abzug +17.4",
-      "to": "entscheidung-abzug +21.5",
+      "from": "entscheidung-abzug +17.2",
+      "to": "entscheidung-abzug +21.3",
       "words": "Keine Schlacht",
       "note": "Nicht vor Italien",
       "on": {
@@ -1598,7 +1598,7 @@
     {
       "id": "die-frage",
       "sign": "question",
-      "from": "zu-spaet-alpen +11.8",
+      "from": "zu-spaet-alpen +11.3",
       "to": "zu-spaet-alpen.end +2.1",
       "words": "Halten ihn die Alpen auf?",
       "screen": [
@@ -1777,7 +1777,7 @@
       "assume": "No hour: day claims nothing here."
     },
     {
-      "at": "entscheidung-abzug +19.0",
+      "at": "entscheidung-abzug +18.8",
       "seconds": 3,
       "light": "golden",
       "hour": "Sonnenaufgang",

@@ -35,9 +35,9 @@
     },
     {
       "id": "schwur-altar",
-      "text": "Angefangen hat es an einem Altar. Hannibal ist neun Jahre alt, sein Vater zieht in den Krieg, und der Junge bettelt, dass er mitdarf. Da führt ihn der Vater zum Opfertier. Leg die Hand darauf und schwöre: niemals Roms Freund! So hat Hannibal es später selbst erzählt.",
-      "spoken": "Angefangen hat es an einem Altar. Hannibal ist neun Jahre alt, sein Vater zieht in den Krieg, und der Junge bettelt, dass er mitdarf. Da führt ihn der Vater zum Opfertier. Leg die Hand darauf und schwöre: niemals Roms Freund! So hat Hannibal es später selbst erzählt.",
-      "seconds": 13.47
+      "text": "Gehen wir zurück, an einen Altar. Hannibal ist neun Jahre alt, sein Vater zieht in den Krieg, und der Junge bettelt, dass er mitdarf. Da führt ihn der Vater zum Opfertier. Leg die Hand darauf und schwöre: niemals Roms Freund! So hat Hannibal es später selbst erzählt.",
+      "spoken": "Gehen wir zurück, an einen Altar. Hannibal ist neun Jahre alt, sein Vater zieht in den Krieg, und der Junge bettelt, dass er mitdarf. Da führt ihn der Vater zum Opfertier. Leg die Hand darauf und schwöre: niemals Roms Freund! So hat Hannibal es später selbst erzählt.",
+      "seconds": 13.331
     },
     {
       "id": "schwur-krieg",
@@ -113,9 +113,9 @@
     },
     {
       "id": "uebergang-kampf",
-      "text": "Vorn springen Bewaffnete aus den Booten, und von hinten rückt eine Schlachtreihe an. Die Volcae stürmen gegen die einen an und werden zurückgeworfen. Sie stürmen gegen die anderen an und werden wieder zurückgeworfen.",
-      "spoken": "Vorn springen Bewaffnete aus den Booten, und von hinten rückt eine Schlachtreihe an. Die Volcae stürmen gegen die einen an und werden zurückgeworfen. Sie stürmen gegen die anderen an und werden wieder zurückgeworfen.",
-      "seconds": 10.844
+      "text": "Vorn springen Bewaffnete aus den Booten, und von hinten rückt eine Schlachtreihe an. Die Volcae stürmen gegen die einen an und gegen die anderen. Auf beiden Seiten werden sie zurückgeworfen.",
+      "spoken": "Vorn springen Bewaffnete aus den Booten, und von hinten rückt eine Schlachtreihe an. Die Volcae stürmen gegen die einen an und gegen die anderen. Auf beiden Seiten werden sie zurückgeworfen.",
+      "seconds": 9.416
     },
     {
       "id": "uebergang-flucht",
@@ -149,9 +149,9 @@
     },
     {
       "id": "entscheidung-abzug",
-      "text": "Scipio lässt das Gepäck auf die Schiffe bringen und marschiert los, den Fluss hinauf. Er will die Schlacht. Hannibal schwankt. Schone deine Männer, reden die Gesandten auf ihn ein, erst Italien. Und so entscheidet er sich: keine Schlacht, bevor er in Italien ist. Bei Sonnenaufgang stellt er alle seine Reiter zum Meer hin auf, wie einen Schild, und dahinter zieht das Fußvolk ab. Er selbst bleibt zurück und wartet auf die Elefanten.",
-      "spoken": "Scipio lässt das Gepäck auf die Schiffe bringen und marschiert los, den Fluss hinauf. Er will die Schlacht. Hannibal schwankt. Schone deine Männer, reden die Gesandten auf ihn ein, erst Italien. Und so entscheidet er sich: keine Schlacht, bevor er in Italien ist. Bei Sonnenaufgang stellt er alle seine Reiter zum Meer hin auf, wie einen Schild, und dahinter zieht das Fußvolk ab. Er selbst bleibt zurück und wartet auf die Elefanten.",
-      "seconds": 21.01
+      "text": "Scipio lässt das Gepäck auf die Schiffe bringen und marschiert los, den Fluss hinauf. Er will die Schlacht. Hannibal schwankt. Schone deine Männer, reden die Gesandten auf ihn ein, erst Italien. Und so entscheidet er sich: keine Schlacht, bevor er in Italien ist. Bei Sonnenaufgang stellt er alle seine Reiter zum Meer hin auf, wie einen Schild, und dahinter zieht das Fußvolk ab. Er selbst, sagt Polybios, bleibt zurück und wartet auf die Elefanten.",
+      "spoken": "Scipio lässt das Gepäck auf die Schiffe bringen und marschiert los, den Fluss hinauf. Er will die Schlacht. Hannibal schwankt. Schone deine Männer, reden die Gesandten auf ihn ein, erst Italien. Und so entscheidet er sich: keine Schlacht, bevor er in Italien ist. Bei Sonnenaufgang stellt er alle seine Reiter zum Meer hin auf, wie einen Schild, und dahinter zieht das Fußvolk ab. Er selbst, sagt Polybios, bleibt zurück und wartet auf die Elefanten.",
+      "seconds": 22.429
     },
     {
       "id": "elefanten-floesse",
@@ -173,9 +173,9 @@
     },
     {
       "id": "zu-spaet-alpen",
-      "text": "Falls er herabsteigt. Denn vor Hannibal liegen jetzt die Alpen. Leicht wird das nicht, haben ihm seine Boten gesagt. Aber unmöglich ist es nicht. Haben sie recht?",
-      "spoken": "Falls er herabsteigt. Denn vor Hannibal liegen jetzt die Alpen. Leicht wird das nicht, haben ihm seine Boten gesagt. Aber unmöglich ist es nicht. Haben sie recht?",
-      "seconds": 8.15
+      "text": "Falls er herabsteigt. Denn vor Hannibal liegen jetzt die Alpen. Leicht wird das nicht, haben ihm Boten gesagt. Aber unmöglich ist es nicht. Haben sie recht?",
+      "spoken": "Falls er herabsteigt. Denn vor Hannibal liegen jetzt die Alpen. Leicht wird das nicht, haben ihm Boten gesagt. Aber unmöglich ist es nicht. Haben sie recht?",
+      "seconds": 7.879
     }
   ]
 }
