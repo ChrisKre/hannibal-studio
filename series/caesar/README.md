@@ -11,7 +11,9 @@ The big question, the threads and the shapes in the outline are still proposals.
 
 ## Look
 
-The [block style](../../docs/style.md#the-block-style), shared with Hannibal. Draw with the kit in [scratch/blocks](../../scratch/blocks/README.md) and the numbers in `data/block-style.json`.
+The [block style](../../docs/style.md#the-block-style), shared with Hannibal. Every picture, storyboards too, is drawn [with the film's own code](../../docs/features/storyboard-and-elements/README.md#how-a-cards-picture-is-drawn); the numbers are in `data/block-style.json`.
+
+**Troops: small men.** This is the look of the whole series ([rule](../../docs/decisions/2026-12-30-one-code-for-every-picture.md)).
 
 ## Units and map
 

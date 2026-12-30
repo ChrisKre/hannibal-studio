@@ -1,0 +1,3386 @@
+{
+  "format": 1,
+  "script": "der-freund-des-roemischen-volkes-a",
+  "episode": "der-freund-des-roemischen-volkes",
+  "version": 1,
+  "fidelity": "board",
+  "changes": [
+    {
+      "version": 1,
+      "what": "Erstes Storyboard: 80 Karten in 13 Ansichten mit 12 Schnitten",
+      "answers": []
+    }
+  ],
+  "approved": null,
+  "ideas": [
+    {
+      "id": "caesars-zahlen",
+      "state": "used",
+      "beats": [
+        "koenig-soeldner",
+        "getreide-reiter",
+        "getreide-bau"
+      ],
+      "why": "Jede Zahl, die nur bei Caesar steht, trägt auf der Tafel ihre Herkunft: „nach Caesar“ oder „nach Diviciacus, bei Caesar“."
+    },
+    {
+      "id": "phalanx-der-germanen",
+      "state": "used",
+      "beats": [
+        "schlacht-schilde"
+      ],
+      "why": "Die Schildwand und der Sprung hinauf sind der Kern dieser Karte. Die Skizze zeigt Blöcke, die Bewegung ist geplant und noch nicht gebaut. Ohne sie steht die Masse mit den heutigen Truppen dicht zusammen, und nur der Sprung auf die Schilde fehlt."
+    },
+    {
+      "id": "mann-fuer-mann",
+      "state": "used",
+      "beats": [
+        "getreide-reiter",
+        "schlacht-links",
+        "schlacht-crassus"
+      ],
+      "why": "Reiter mit Läufern und der weichende Flügel brauchen diese Bewegung am meisten. Ist sie nicht fertig, geht es auch mit den heutigen Truppen."
+    },
+    {
+      "id": "was-der-feldherr-sah",
+      "state": "declined",
+      "why": "Der Ort der Schlacht ist nur vermutet. Eine Sichtlinie, die aus dem Gelände gerechnet wird, täuschte Wissen vor, das niemand hat."
+    },
+    {
+      "id": "ohne-schatten",
+      "state": "declined",
+      "why": "Bei Dio und Caesar steht Zeuge gegen Zeuge. Ohne Schatten sähe eine Fassung falsch aus. Beide stehen gleich groß nebeneinander."
+    },
+    {
+      "id": "der-echte-mond",
+      "state": "used",
+      "beats": [
+        "neumond-lose",
+        "neumond-spiegel",
+        "neumond-plan"
+      ],
+      "why": "Als schmale Sichel, links hell, die von Karte zu Karte dünner wird. Kein eigener Himmel, die Ansicht von oben bleibt."
+    }
+  ],
+  "header": {
+    "stages": [
+      {
+        "stage": "Vesontio (neu)",
+        "beats": "testament-siegel, testament-angst, testament-gehorsam",
+        "why": "Ansicht 1: Lager vor Vesontio bei Nacht, 3,2 km. Das ganze Lager und die Flussschleife. Die Angst wandert durch ein stehendes Bild"
+      },
+      {
+        "stage": "gaul-east",
+        "beats": "titel, koenig-traenen, koenig-soeldner, koenig-drittel, koenig-schweigen, koenig-bruder",
+        "why": "Ansicht 2: Von Bibracte bis zum Rhein, 430 km. Alle Beteiligten in einem Bild. Nur Farben und Zeichen wechseln"
+      },
+      {
+        "stage": "gaul",
+        "beats": "koenig-italien, koenig-freund, koenig-einladung, antwort-nein, antwort-forderungen, antwort-recht",
+        "why": "Ansicht 3: Rom und der Rhein zugleich, 1400 km. Hier geht es um Rom. Die Boten reiten zwischen zwei stehenden Bannern hin und her"
+      },
+      {
+        "stage": "gaul-east",
+        "beats": "antwort-drohung, antwort-vorwand, antwort-sueben, antwort-eile, antwort-rennen, antwort-vesontio",
+        "why": "Ansicht 4: Von Bibracte bis zum Rhein, 430 km. Dieselbe Ansicht wie bei der Bitte der Gallier. Das Rennen läuft quer durch das Bild"
+      },
+      {
+        "stage": "Vesontio (neu)",
+        "beats": "antwort-fragen, rede-offiziere, rede-zelte, rede-ausreden, rede-ehrgeiz",
+        "why": "Ansicht 5: Lager vor Vesontio, Tag bis Nacht, 3,2 km. Dieselbe Ansicht wie am Anfang. Jetzt sieht man, wie es zu den Testamenten kam"
+      },
+      {
+        "stage": "gaul-east",
+        "beats": "rede-einsatz",
+        "why": "Ansicht 6: Von Bibracte bis zum Rhein, 430 km. Kurz heraus auf die Karte: was Caesar verliert, wenn niemand folgt"
+      },
+      {
+        "stage": "Vesontio (neu)",
+        "beats": "rede-rat, rede-antworten, rede-glueck, rede-zehnte, rede-dank, rede-plutarch",
+        "why": "Ansicht 7: Rat der Zenturionen, 1,5 km. Näher heran, weil jetzt ein Mann gegen ein ganzes Heer redet"
+      },
+      {
+        "stage": "gaul-east",
+        "beats": "rede-umweg, rede-spaeher, huegel-angebot",
+        "why": "Ansicht 8: Von Bibracte bis zum Rhein, 430 km. Der Bogen des Umwegs wird erst auf der Karte sichtbar"
+      },
+      {
+        "stage": "Ebene mit Hügel (neu)",
+        "beats": "huegel-pferde, huegel-zehn, huegel-caesar, huegel-provinz, huegel-recht, huegel-mord, huegel-handel, huegel-steine, huegel-wurf",
+        "why": "Ansicht 9: Der Hügel, 2,2 km. Das ganze Gespräch in einem Bild. Wie auf einer Bühne stehen beide in der Mitte und ihre Reiter außen"
+      },
+      {
+        "stage": "Ebene bei Belfort (neu)",
+        "beats": "huegel-boten, huegel-ketten, getreide-vorbei, getreide-hunger, getreide-fuenf, getreide-reiter, getreide-plan, getreide-bau, getreide-steht, getreide-mittag, getreide-angriff, getreide-raetsel, neumond-lose, neumond-spiegel, neumond-plan",
+        "why": "Ansicht 10: Die drei Lager, 8,5 km. Längste Ansicht. Das Zug um Zug der beiden Heere versteht man nur, wenn die Lager stehen bleiben"
+      },
+      {
+        "stage": "Ebene bei Belfort (neu)",
+        "beats": "neumond-hilfstruppen, neumond-wagen, neumond-dio, neumond-frauen, schlacht-rechts, schlacht-speere, schlacht-schilde, schlacht-links, schlacht-gefahr, schlacht-crassus, schlacht-flucht",
+        "why": "Ansicht 11: Die Schlacht, 4,2 km. Beide Flügel zugleich, sonst versteht man den Umschwung nicht. Norden ist oben, Caesar steht rechts"
+      },
+      {
+        "stage": "Rhein (neu)",
+        "beats": "rhein-kahn, rhein-frauen, rhein-procillus, rhein-tote, rhein-sueben, winter-umkehr",
+        "why": "Ansicht 12: Am Rhein, 6,5 km. Der Fluss trennt die Fliehenden von den Sueben. Beide Ufer bleiben im Bild"
+      },
+      {
+        "stage": "gaul",
+        "beats": "winter-sequaner, winter-frage, winter-belger",
+        "why": "Ansicht 13: Der Winter, von den Belgern bis zum Po, 1300 km. Weit heraus: wo das Heer jetzt steht und wer sich davor fürchtet"
+      }
+    ],
+    "theme": "Blockstil. Rom rot, Gallier blau, Häduer blau mit roten Streifen, Germanen grün. Die Skizzen zeigen Blöcke; im Film stehen dort kleine Männer.",
+    "light": "Nacht für die Angst und die Lose, Tag für Züge und Aufstellungen, tiefe Sonne für Wendepunkte.",
+    "counters": "Eine Zahl von Blöcken ist nie eine Zahl von Männern.",
+    "standards": "Caesar, Ariovist, Labienus und Publius Crassus tragen das seitlich wehende Banner mit Buchstaben, bis ihre Gesichter entschieden sind. Alle anderen sind runde Steine.",
+    "effects": "Feuer, Rauch, fliegende Speere, Bänder aus Pergament für das, was jemand sagt. Der Tod von Ariovists Frauen wird nicht gezeigt.",
+    "needs": [
+      "Vier nahe Böden, noch nicht gebaut: Vesontio mit der Schleife des Doubs; eine Ebene mit einem Erdhügel; die Ebene bei Belfort für die drei Lager und die Schlacht; ein Stück Rhein mit alter Breite",
+      "Länder der Häduer und Sequaner samt den Dritteln auf der mittleren Karte: koenig-soeldner, koenig-drittel, koenig-schweigen, koenig-bruder, antwort-drohung, antwort-vorwand, antwort-sueben",
+      "Germanen im Katalog: Wagen, Frauen und Wagenburg haben bisher nur die Helvetier: neumond-wagen, neumond-dio, neumond-frauen, schlacht-rechts, schlacht-speere, schlacht-schilde, schlacht-links, schlacht-gefahr, schlacht-crassus, schlacht-flucht",
+      "Reiter mit Läufern an der Mähne: getreide-reiter",
+      "Soldaten, die auf Pferde steigen: huegel-pferde",
+      "Speere, die ungeworfen fallen: schlacht-speere; Männer, die auf eine Schildwand springen: schlacht-schilde",
+      "Kleine Zeichen: Testament mit Siegel, Täfelchen des Senats, Lose, Ketten, Mondsichel, Getreidebalken",
+      "Blasser Stil für Pläne, Ängste und Erinnerungen (in Arbeit bei Arts_Effects): testament-angst, koenig-italien, rede-einsatz, rede-rat, neumond-spiegel, neumond-plan, schlacht-gefahr, winter-frage",
+      "Zwei Banner dicht nebeneinander (gebaut, noch nicht zusammengeführt): huegel-zehn bis huegel-steine"
+    ],
+    "open": [
+      "Ort der Lager und der Schlacht: umstritten, Elsass oder Belfort. Gezeichnet bei Belfort nach der Landmark-Ausgabe, als „vermutet“ beschriftet. Der Punkt auf der Zeitleiste der Feldzugskarte liegt rund 5 km weiter nordöstlich und würde angepasst",
+      "Germanen in Grün: geliehen, wie auf der Feldzugskarte. Kein Schriftsteller nennt eine Farbe",
+      "Gesichter von Caesar, Ariovist und Publius Crassus",
+      "Titelkarte: Platzhalter, die neue entwirft Arts_Effects",
+      "Vesontio ist von nah nur mit einzelnen Häusern gezeichnet, denn eine Stadt mit Mauer kann das Studio aus der Nähe noch nicht",
+      "Die Nahaufnahmen aus dem Skript (Gesichter, Hände, Gesten) stehen hier als Zeichen von oben. Am deutlichsten: huegel-mord zeigt keine Männer in Rom, huegel-handel keine Karte Galliens, neumond-plan keine Hand. So bleibt die Ansicht stehen"
+    ]
+  },
+  "beats": [
+    {
+      "id": "testament-siegel",
+      "made_from": "e6b61597bdeb",
+      "stage": "Vesontio (neu)",
+      "camera": {
+        "start": "3,2 km breit",
+        "end": "unverändert",
+        "why": "Erstes Bild. Das ganze Lager und die Flussschleife. Die Angst wandert durch ein stehendes Bild."
+      },
+      "happens": "Nacht im Lager vor Vesontio. An einem Feuer nach dem anderen klappt ein Täfelchen auf, und ein rotes Siegel drückt sich hinein. Es werden immer mehr.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "Nacht",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [
+        "Feuer"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "Testamente im ganzen Lager; Sieg über die Helvetier",
+          "tag": "fact",
+          "facts": [
+            "panic-at-vesontio",
+            "helvetii-surrender"
+          ]
+        },
+        {
+          "element": "Zahl und Aussehen der Täfelchen",
+          "tag": "invented",
+          "why": "Caesar schreibt nur, dass überall Testamente versiegelt wurden"
+        },
+        {
+          "element": "Platz des Lagers",
+          "tag": "assumed",
+          "why": "Caesar sagt nicht, wo es vor der Stadt lag"
+        },
+        {
+          "element": "Schleife des Doubs",
+          "tag": "fact",
+          "facts": [
+            "caesar-takes-vesontio"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "testament-angst",
+      "made_from": "5d9acd0a8309",
+      "stage": "Vesontio (neu)",
+      "camera": {
+        "start": "3,2 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Ein Händler steht zwischen den Männern am Feuer. Hinter ihm wächst der Schatten eines riesigen Kriegers über die Zelte, und die Zuhörer weichen zurück.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "Nacht",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [
+        "Feuer"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "Erzählungen von riesigen Germanen",
+          "tag": "fact",
+          "facts": [
+            "panic-at-vesontio"
+          ]
+        },
+        {
+          "element": "Schatten des Kriegers",
+          "tag": "assumed",
+          "why": "Zeigt die Angst der Zuhörer, keinen Menschen. Bekommt den blassen Stil für Ängste, sobald es ihn gibt"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "testament-gehorsam",
+      "made_from": "2b53b3412397",
+      "stage": "Vesontio (neu)",
+      "camera": {
+        "start": "3,2 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Drei Offiziere gehen zu Caesars Banner. An den Feuern bleibt alles sitzen. Die Warnung läuft als Band aus der Gruppe heraus.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "Nacht",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [
+        "Feuer"
+      ],
+      "words": [
+        "„Sie werden dir nicht gehorchen“"
+      ],
+      "sources": [
+        {
+          "element": "Warnung, dass die Soldaten nicht gehorchen",
+          "tag": "fact",
+          "facts": [
+            "excuses-at-vesontio"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "titel",
+      "made_from": "09e64ad279bc",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "430 km breit",
+        "end": "unverändert",
+        "why": "Schnitt. Alle Beteiligten in einem Bild. Nur Farben und Zeichen wechseln."
+      },
+      "happens": "Die Karte liegt im Dunkeln, am Rhein glimmt es grün auf. Darüber steht der Titel.",
+      "layers": [
+        "Grund",
+        "Schrift"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "Nacht",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "Caesar, Folge 2: Der Freund des römischen Volkes"
+      ],
+      "sources": [
+        {
+          "element": "Titelkarte",
+          "tag": "assumed",
+          "why": "Schlichter Platzhalter. Die neue Titelkarte entwirft das Projekt Arts_Effects"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "koenig-traenen",
+      "made_from": "fcf79e70bf08",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "430 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Von allen Seiten kommen Anführer auf Caesars Lager zu. Dann rücken fünf von ihnen dicht vor sein Banner, und das Licht wird enger.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abend",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "„Niemand darf davon wissen“"
+      ],
+      "sources": [
+        {
+          "element": "Glückwünsche, Tränen und Bitte um Geheimhaltung",
+          "tag": "fact",
+          "facts": [
+            "gauls-warn-of-ariovistus"
+          ]
+        },
+        {
+          "element": "Ort des Treffens",
+          "tag": "assumed",
+          "why": "Caesar nennt keinen. Gezeichnet bei Bibracte, wo die Folge davor endet"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "koenig-soeldner",
+      "made_from": "49235bc1c4f2",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "430 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Häduer gegen Arverner und Sequaner, zwei Pfeile stoßen auf das gestreifte Land. Dann kommt ein erster Trupp über den Rhein, danach immer mehr, bis das Ufer voll ist.",
+      "layers": [
+        "Grund",
+        "Länder",
+        "Truppen und Menschen",
+        "Schrift"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "120 000, nach Diviciacus, bei Caesar"
+      ],
+      "sources": [
+        {
+          "element": "Söldner von jenseits des Rheins, 15 000, dann 120 000",
+          "tag": "fact",
+          "facts": [
+            "germans-called-in-for-pay"
+          ]
+        },
+        {
+          "element": "Zahl der Blöcke",
+          "tag": "reckoned",
+          "why": "Ein Zeichen für „immer mehr“, keine Zählung"
+        },
+        {
+          "element": "Grenzen der Völker",
+          "tag": "assumed",
+          "why": "Ungefähre Lesart. Das Bild sagt es"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "koenig-drittel",
+      "made_from": "e2edde82ace0",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "430 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Ein Drittel des Sequanerlandes wird grün, und Ariovists Banner steht darin. Das zweite Drittel beginnt sich zu färben, und Familien mit Wagen ziehen hinaus.",
+      "layers": [
+        "Grund",
+        "Länder",
+        "Truppen und Menschen",
+        "Banner"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Ein Drittel genommen, das zweite verlangt",
+          "tag": "fact",
+          "facts": [
+            "gauls-warn-of-ariovistus",
+            "germans-called-in-for-pay"
+          ]
+        },
+        {
+          "element": "Welche Drittel",
+          "tag": "assumed",
+          "why": "Nicht überliefert. Das Bild sagt es"
+        },
+        {
+          "element": "Ausziehende Familien",
+          "tag": "reckoned",
+          "why": "Zeigt die Forderung, kein bezeugtes Ereignis"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "koenig-schweigen",
+      "made_from": "0b2a41d4d87d",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "430 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Vor Caesar stehen die Steine der Sequaner reglos. Sein Banner neigt sich dreimal zu ihnen. Dann glüht eine ihrer Städte nach der anderen grün auf, und Diviciacus antwortet.",
+      "layers": [
+        "Grund",
+        "Länder",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abend",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "„Er hat alle ihre Städte“"
+      ],
+      "sources": [
+        {
+          "element": "Schweigen der Sequaner, Antwort des Diviciacus",
+          "tag": "fact",
+          "facts": [
+            "sequani-dare-not-speak"
+          ]
+        },
+        {
+          "element": "Lage und Zahl der Städte",
+          "tag": "invented",
+          "why": "Nur Vesontio ist benannt"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "koenig-bruder",
+      "made_from": "b8dcb06e86b3",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "430 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Der Stein des Diviciacus rückt neben Caesars Banner. Im grünen Land leuchten drei kleine blaue Steine auf: die Geiseln.",
+      "layers": [
+        "Grund",
+        "Länder",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "Brüder Roms"
+      ],
+      "sources": [
+        {
+          "element": "„Brüder“ Roms, Geiseln der Häduer",
+          "tag": "fact",
+          "facts": [
+            "aedui-called-brothers"
+          ]
+        },
+        {
+          "element": "Ort der Geiseln",
+          "tag": "invented",
+          "why": "Nicht überliefert"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "koenig-italien",
+      "made_from": "d11ee206803d",
+      "stage": "gaul",
+      "camera": {
+        "start": "1400 km breit",
+        "end": "unverändert",
+        "why": "Schnitt. Hier geht es um Rom. Die Boten reiten zwischen zwei stehenden Bannern hin und her."
+      },
+      "happens": "Ein gestrichelter Pfeil wächst vom Rhein durch Gallien über die Rhone bis nach Italien. Neben ihm glimmen zwei alte Spuren auf, die der Kimbern und Teutonen.",
+      "layers": [
+        "Grund",
+        "Länder"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abend",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Caesars Befürchtung und die Kimbern und Teutonen",
+          "tag": "fact",
+          "facts": [
+            "caesar-fears-the-germans-in-italy"
+          ]
+        },
+        {
+          "element": "Pfeil nach Italien",
+          "tag": "reckoned",
+          "why": "Caesars Befürchtung, kein Ereignis. Deshalb gestrichelt und im blassen Stil, sobald es ihn gibt"
+        },
+        {
+          "element": "Wege der Kimbern und Teutonen",
+          "tag": "assumed",
+          "why": "Nur grob gezeichnet. Das Bild sagt es"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "koenig-freund",
+      "made_from": "8aa727944d30",
+      "stage": "gaul",
+      "camera": {
+        "start": "1400 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Ein Täfelchen mit den Worten „König und Freund“ wandert von Rom zu Ariovist. Am Anfang des Weges steht Caesars Banner.",
+      "layers": [
+        "Grund",
+        "Länder",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "Später Nachmittag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "Ein Jahr zuvor",
+        "König und Freund"
+      ],
+      "sources": [
+        {
+          "element": "Titel im Jahr von Caesars Konsulat",
+          "tag": "fact",
+          "facts": [
+            "ariovistus-friend-under-caesar"
+          ]
+        },
+        {
+          "element": "Aussehen des Täfelchens",
+          "tag": "invented",
+          "why": "Ein Zeichen, kein erhaltenes Stück"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "koenig-einladung",
+      "made_from": "90aefd96c482",
+      "stage": "gaul",
+      "camera": {
+        "start": "1400 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Zwei Reiter lösen sich von Caesars Banner. Auf halbem Weg zu Ariovist blinkt ein Punkt.",
+      "layers": [
+        "Grund",
+        "Länder",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "„Treffen wir uns in der Mitte“"
+      ],
+      "sources": [
+        {
+          "element": "Bitte um ein Treffen in der Mitte",
+          "tag": "fact",
+          "facts": [
+            "ariovistus-will-not-come"
+          ]
+        },
+        {
+          "element": "Blinkender Punkt",
+          "tag": "assumed",
+          "why": "Es wurde nie ein Ort genannt. Der Punkt liegt einfach zwischen den beiden"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "antwort-nein",
+      "made_from": "7d429123a993",
+      "stage": "gaul",
+      "camera": {
+        "start": "1400 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Der Punkt in der Mitte erlischt. Ariovists Banner rührt sich nicht. Die Reiter kehren um.",
+      "layers": [
+        "Grund",
+        "Länder",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "„Wenn Caesar etwas will, soll er zu mir kommen“"
+      ],
+      "sources": [
+        {
+          "element": "Ariovists Absage",
+          "tag": "fact",
+          "facts": [
+            "ariovistus-will-not-come"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "antwort-forderungen",
+      "made_from": "223456a79dc8",
+      "stage": "gaul",
+      "camera": {
+        "start": "1400 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Die Reiter ziehen noch einmal los. Zeile für Zeile erscheinen drei Forderungen.",
+      "layers": [
+        "Grund",
+        "Länder",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "Drei Forderungen, Keine Germanen mehr über den Rhein, Die Geiseln zurück, Kein Krieg gegen die Häduer"
+      ],
+      "sources": [
+        {
+          "element": "Caesars drei Forderungen",
+          "tag": "fact",
+          "facts": [
+            "caesars-demands-to-ariovistus"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "antwort-recht",
+      "made_from": "662d18e97faa",
+      "stage": "gaul",
+      "camera": {
+        "start": "1400 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Erst leuchtet Roms Provinz auf, dann genauso hell Ariovists Land. Beide sehen sich gleich.",
+      "layers": [
+        "Grund",
+        "Länder",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "Später Nachmittag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "„Die Sieger herrschen, wie es ihnen gefällt“"
+      ],
+      "sources": [
+        {
+          "element": "Das Recht des Siegers",
+          "tag": "fact",
+          "facts": [
+            "ariovistus-right-of-the-victor"
+          ]
+        },
+        {
+          "element": "Größe von Ariovists Land",
+          "tag": "assumed",
+          "why": "Lesart. Kein Schriftsteller zieht seine Grenze"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "antwort-drohung",
+      "made_from": "600136361973",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "430 km breit",
+        "end": "unverändert",
+        "why": "Schnitt. Dieselbe Ansicht wie bei der Bitte der Gallier. Das Rennen läuft quer durch das Bild."
+      },
+      "happens": "Zurück auf der näheren Karte. Aus dem offenen Feld stehen Germanen auf, eine Gruppe nach der anderen. Zelte haben sie keine.",
+      "layers": [
+        "Grund",
+        "Länder",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abend",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "„Vierzehn Jahre ohne ein Dach“"
+      ],
+      "sources": [
+        {
+          "element": "Drohung und die vierzehn Jahre ohne Dach",
+          "tag": "fact",
+          "facts": [
+            "ariovistus-right-of-the-victor"
+          ]
+        },
+        {
+          "element": "Zahl und Ort der Gruppen",
+          "tag": "invented",
+          "why": "Nur für das Bild"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "antwort-vorwand",
+      "made_from": "225f66f438a3",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "430 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Derselbe Brief geht zweimal auf den Weg. Beim ersten Mal steht „Eine Gefahr für Rom“ daneben, beim zweiten Mal „Ein Vorwand für den Krieg“.",
+      "layers": [
+        "Grund",
+        "Länder",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abend",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "Caesar, Eine Gefahr für Rom",
+        "Cassius Dio, Ein Vorwand für den Krieg"
+      ],
+      "sources": [
+        {
+          "element": "Caesars Grund und der Vorwurf bei Dio",
+          "tag": "fact",
+          "facts": [
+            "caesar-fears-the-germans-in-italy",
+            "dio-caesar-wanted-a-pretext"
+          ]
+        },
+        {
+          "element": "Zwei Fassungen nebeneinander",
+          "tag": "reckoned",
+          "why": "Beide gleich groß und gleich hell, damit das Bild nicht Partei nimmt"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "antwort-sueben",
+      "made_from": "d260c0008afc",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "430 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Zwei Boten kommen gleichzeitig an. Bei den Häduern steigt Rauch auf, und am Rhein drängt Gruppe um Gruppe ans Wasser.",
+      "layers": [
+        "Grund",
+        "Länder",
+        "Truppen und Menschen",
+        "Banner"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [
+        "Feuer"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "Haruden bei den Häduern, Sueben am Rhein",
+          "tag": "fact",
+          "facts": [
+            "new-germans-at-the-rhine"
+          ]
+        },
+        {
+          "element": "Stelle der Sueben am Rhein",
+          "tag": "assumed",
+          "why": "Caesar nennt keine. Das Bild sagt es"
+        },
+        {
+          "element": "Brände",
+          "tag": "invented",
+          "why": "Caesar schreibt von Verwüstung, nicht von Feuer an bestimmten Orten"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "antwort-eile",
+      "made_from": "e83f6812fe8b",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "430 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Die Sueben und Ariovists Heer strecken sich aufeinander zu. Caesars Kolonne setzt sich in Bewegung und wird schneller.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Caesars Sorge und sein Aufbruch",
+          "tag": "fact",
+          "facts": [
+            "new-germans-at-the-rhine"
+          ]
+        },
+        {
+          "element": "Pfeile aufeinander zu",
+          "tag": "reckoned",
+          "why": "Zeigt, was Caesar befürchtet"
+        },
+        {
+          "element": "Caesars Weg",
+          "tag": "assumed",
+          "why": "Geschätzt. Das Bild sagt es"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "antwort-rennen",
+      "made_from": "3e8bb0f7b9fc",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "430 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Zwei Kolonnen laufen auf dieselbe Stadt zu. Der Doubs beginnt zu leuchten und zieht seine Schleife um sie.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "Vesontio, heute Besançon"
+      ],
+      "sources": [
+        {
+          "element": "Vesontio, Vorräte, der Doubs, der Berg",
+          "tag": "fact",
+          "facts": [
+            "caesar-takes-vesontio"
+          ]
+        },
+        {
+          "element": "Wege beider Heere",
+          "tag": "assumed",
+          "why": "Geschätzt. Das Bild sagt es"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "antwort-vesontio",
+      "made_from": "f67d72935169",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "430 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Tag und Nacht wechseln über der marschierenden Kolonne. Fackeln gehen an. Caesars Banner steht in der Stadt, als das andere noch weit weg ist.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "Nacht, davor Tag",
+        "sure": "fact",
+        "facts": [
+          "caesar-takes-vesontio"
+        ]
+      },
+      "effects": [
+        "Feuer"
+      ],
+      "words": [
+        "Zuerst da"
+      ],
+      "sources": [
+        {
+          "element": "Marsch bei Tag und Nacht, Caesar ist zuerst da",
+          "tag": "fact",
+          "facts": [
+            "caesar-takes-vesontio"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "antwort-fragen",
+      "made_from": "6ed9e17fb8ca",
+      "stage": "Vesontio (neu)",
+      "camera": {
+        "start": "3,2 km breit",
+        "end": "unverändert",
+        "why": "Schnitt. Dieselbe Ansicht wie am Anfang. Jetzt sieht man, wie es zu den Testamenten kam."
+      },
+      "happens": "Wagen mit Getreide rollen aus der Stadt ins Lager. Neben dem Tor bleiben immer mehr Männer bei einem Händler stehen.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "Vesontio, heute Besançon"
+      ],
+      "sources": [
+        {
+          "element": "Aufenthalt wegen des Getreides, Gespräche mit Händlern",
+          "tag": "fact",
+          "facts": [
+            "panic-at-vesontio",
+            "caesar-takes-vesontio"
+          ]
+        },
+        {
+          "element": "Furt und Weg der Wagen",
+          "tag": "invented",
+          "why": "Wie das Getreide ins Lager kam, steht nirgends. Im Film ist eine Brücke nötig, denn niemand fährt durch den Fluss"
+        },
+        {
+          "element": "Platz des Lagers",
+          "tag": "assumed",
+          "why": "Caesar sagt nicht, wo es vor der Stadt lag"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rede-offiziere",
+      "made_from": "ec6b2a9cb16d",
+      "stage": "Vesontio (neu)",
+      "camera": {
+        "start": "3,2 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Bei den Zelten der Offiziere wird der Boden blass. Die Blässe kriecht durch die Gassen, von Zelt zu Zelt.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abend",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Die Angst beginnt bei den Offizieren",
+          "tag": "fact",
+          "facts": [
+            "panic-at-vesontio"
+          ]
+        },
+        {
+          "element": "Blasse Farbe",
+          "tag": "assumed",
+          "why": "Ein Zeichen für die Angst"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rede-zelte",
+      "made_from": "c71ec6be4e2e",
+      "stage": "Vesontio (neu)",
+      "camera": {
+        "start": "3,2 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Ein Offizier nach dem anderen tritt vor Caesar. Hinter ihnen werden die Gassen leer, die Feuer kleiner. Ein paar alte Soldaten schauen herüber.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abend",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [
+        "Feuer"
+      ],
+      "words": [
+        "„Ich bitte um Urlaub“"
+      ],
+      "sources": [
+        {
+          "element": "Urlaub, Scham und Tränen",
+          "tag": "fact",
+          "facts": [
+            "excuses-at-vesontio"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rede-ausreden",
+      "made_from": "cd4285d8bdbc",
+      "stage": "Vesontio (neu)",
+      "camera": {
+        "start": "3,2 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Drei Zeilen erscheinen nacheinander: die Wege, die Wälder, das Getreide. Bei jeder nicken mehr Männer.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Schrift"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abend",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [
+        "Feuer"
+      ],
+      "words": [
+        "Nicht der Feind …, die engen Wege, die großen Wälder, das Getreide"
+      ],
+      "sources": [
+        {
+          "element": "Die drei Ausreden",
+          "tag": "fact",
+          "facts": [
+            "excuses-at-vesontio"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rede-ehrgeiz",
+      "made_from": "cc7415f3e509",
+      "stage": "Vesontio (neu)",
+      "camera": {
+        "start": "3,2 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Es wird Nacht. Die Männer drehen sich vom Zelt des Feldherrn weg. Aus der Runde am Tor läuft das Band.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "Nacht",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [
+        "Feuer"
+      ],
+      "words": [
+        "Bei Cassius Dio",
+        "„Niemand hat diesen Krieg beschlossen“"
+      ],
+      "sources": [
+        {
+          "element": "Vorwurf der Soldaten bei Dio",
+          "tag": "fact",
+          "facts": [
+            "dio-a-war-for-his-ambition"
+          ]
+        },
+        {
+          "element": "Tafel „Bei Cassius Dio“",
+          "tag": "reckoned",
+          "why": "Damit klar bleibt, dass Caesar davon nichts schreibt"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rede-einsatz",
+      "made_from": "7a6a7df08a13",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "430 km breit",
+        "end": "unverändert",
+        "why": "Schnitt. Kurz heraus auf die Karte: was Caesar verliert, wenn niemand folgt."
+      },
+      "happens": "Das Lager wird grau. Caesars Banner steht allein zwischen Vesontio und dem Rhein. Hinter ihm erlischt eine Stadt, dann die nächste. Vom Rhein her wächst ein Pfeil.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "Nacht",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Was Caesar verlieren könnte",
+          "tag": "reckoned",
+          "why": "Überlegung des Skripts, dort mit „wohl“ gesagt. Im Film im blassen Stil, sobald es ihn gibt"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rede-rat",
+      "made_from": "6d1a6785085d",
+      "stage": "Vesontio (neu)",
+      "camera": {
+        "start": "1,5 km breit",
+        "end": "unverändert",
+        "why": "Schnitt. Näher heran, weil jetzt ein Mann gegen ein ganzes Heer redet."
+      },
+      "happens": "Die Zenturionen schließen den Halbkreis. Caesars Banner tritt in die Mitte. Hinter ihm leuchtet kurz der alte Sieg des Marius auf.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "Zenturionen, aller Ränge",
+        "„Marius hat sie schon geschlagen“"
+      ],
+      "sources": [
+        {
+          "element": "Rat der Zenturionen, Marius, die Helvetier",
+          "tag": "fact",
+          "facts": [
+            "caesar-scolds-the-centurions"
+          ]
+        },
+        {
+          "element": "Halbkreis und Zahl der Männer",
+          "tag": "invented",
+          "why": "Nur für das Bild"
+        },
+        {
+          "element": "Platz der Versammlung",
+          "tag": "invented",
+          "why": "Nicht überliefert"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rede-antworten",
+      "made_from": "eab4d73adf87",
+      "stage": "Vesontio (neu)",
+      "camera": {
+        "start": "1,5 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Zwei Tafeln drehen sich um: „Das Getreide?“ und „Der Weg?“. Auf jeder erscheint eine kurze Antwort.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "Das Getreide?, Meine Sorge",
+        "Der Weg?, Urteilt selbst"
+      ],
+      "sources": [
+        {
+          "element": "Caesars Antworten",
+          "tag": "fact",
+          "facts": [
+            "caesar-scolds-the-centurions"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rede-glueck",
+      "made_from": "6cab6759fec6",
+      "stage": "Vesontio (neu)",
+      "camera": {
+        "start": "1,5 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Caesars Banner geht an den Männern entlang, von einem zum nächsten. Der Halbkreis dreht sich mit.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "Später Nachmittag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "„Mein Glück habt ihr bei den Helvetiern gesehen“"
+      ],
+      "sources": [
+        {
+          "element": "Glück, Ehrlichkeit, der Sieg über die Helvetier",
+          "tag": "fact",
+          "facts": [
+            "caesar-will-go-with-the-tenth"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rede-zehnte",
+      "made_from": "9e88b2163337",
+      "stage": "Vesontio (neu)",
+      "camera": {
+        "start": "1,5 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Unten stehen sechs Legionen. Fünf werden dunkel, nur die Zehnte bleibt im Licht. Ein Pfeil zeigt aus dem Lager hinaus.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abend",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Aufbruch in der nächsten Nacht, notfalls nur mit der Zehnten",
+          "tag": "fact",
+          "facts": [
+            "caesar-will-go-with-the-tenth"
+          ]
+        },
+        {
+          "element": "Sechs Legionen",
+          "tag": "reckoned",
+          "why": "Caesar lässt später zwei im kleinen Lager und führt vier zurück"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rede-dank",
+      "made_from": "88e04e5d7e6f",
+      "stage": "Vesontio (neu)",
+      "camera": {
+        "start": "1,5 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Die Zehnte tritt vor. Dann rückt eine Legion nach der anderen auf und schließt zu ihr auf.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner"
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "Später Nachmittag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Dank der Zehnten, Entschuldigung der anderen",
+          "tag": "fact",
+          "facts": [
+            "other-legions-ask-pardon"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rede-plutarch",
+      "made_from": "6cf135787da8",
+      "stage": "Vesontio (neu)",
+      "camera": {
+        "start": "1,5 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Drei Vornehme stehen mit Gepäck am Rand. Caesars Banner dreht sich zu ihnen. Sie weichen einen Schritt zurück.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "Später Nachmittag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "Bei Plutarch",
+        "„Geht nach Hause!“"
+      ],
+      "sources": [
+        {
+          "element": "Plutarchs härtere Fassung",
+          "tag": "fact",
+          "facts": [
+            "plutarch-caesar-sends-the-cowards-home"
+          ]
+        },
+        {
+          "element": "Tafel „Bei Plutarch“",
+          "tag": "reckoned",
+          "why": "Damit klar bleibt, wer es erzählt"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rede-umweg",
+      "made_from": "f681212d935f",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "430 km breit",
+        "end": "unverändert",
+        "why": "Schnitt. Der Bogen des Umwegs wird erst auf der Karte sichtbar."
+      },
+      "happens": "Im Dunkeln verlässt die Kolonne die Stadt. Der kurze Weg durch den Wald bleibt grau liegen, sie schwenkt in einem weiten Bogen ins offene Land.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "Vor Tagesanbruch",
+        "sure": "fact",
+        "facts": [
+          "detour-through-open-country"
+        ]
+      },
+      "effects": [],
+      "words": [
+        "Über 50 Meilen, Umweg"
+      ],
+      "sources": [
+        {
+          "element": "Aufbruch vor Tagesanbruch, Umweg von mehr als fünfzig Meilen",
+          "tag": "fact",
+          "facts": [
+            "detour-through-open-country",
+            "goldsworthy-detour-a-concession"
+          ]
+        },
+        {
+          "element": "Verlauf des Umwegs",
+          "tag": "assumed",
+          "why": "Geschätzt. Das Bild sagt es"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rede-spaeher",
+      "made_from": "3d293a115948",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "430 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Es wird Tag. Späher reiten voraus und kommen zurück. Weit vorn klappt ein zweites Lager auf.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "24 Meilen, etwa 35 Kilometer"
+      ],
+      "sources": [
+        {
+          "element": "Siebter Tag, vierundzwanzig Meilen, Gegend von Belfort",
+          "tag": "fact",
+          "facts": [
+            "detour-through-open-country",
+            "landmark-ariovistus-near-belfort"
+          ]
+        },
+        {
+          "element": "Ort der beiden Heere",
+          "tag": "assumed",
+          "why": "Vermutet. Das Bild sagt es"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "huegel-angebot",
+      "made_from": "97ffc159a339",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "430 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Aus dem anderen Lager reiten Boten herüber. Ariovists Bedingung läuft als Band aus seinem Banner.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "„Nur Reiter! Kein einziger Fußsoldat“"
+      ],
+      "sources": [
+        {
+          "element": "Bedingung: nur Reiter",
+          "tag": "fact",
+          "facts": [
+            "tenth-legion-on-horseback"
+          ]
+        },
+        {
+          "element": "Zahl der Boten",
+          "tag": "invented",
+          "why": "Nur für das Bild"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "huegel-pferde",
+      "made_from": "ee49f95db60f",
+      "stage": "Ebene mit Hügel (neu)",
+      "camera": {
+        "start": "2,2 km breit",
+        "end": "unverändert",
+        "why": "Schnitt. Das ganze Gespräch in einem Bild. Wie auf einer Bühne stehen beide in der Mitte und ihre Reiter außen."
+      },
+      "happens": "Gallische Reiter steigen ab und treten zurück. Schwere Legionäre sitzen auf, eine Reihe nach der anderen, nicht sehr elegant. Einer macht einen Witz.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "„Er macht uns zu Rittern!“"
+      ],
+      "sources": [
+        {
+          "element": "Die Zehnte auf Pferden, der Scherz",
+          "tag": "fact",
+          "facts": [
+            "tenth-legion-on-horseback"
+          ]
+        },
+        {
+          "element": "Zahl der Pferde",
+          "tag": "invented",
+          "why": "Nur für das Bild"
+        },
+        {
+          "element": "Lage und Form des Hügels",
+          "tag": "invented",
+          "why": "Caesar nennt einen großen Erdhügel in einer weiten Ebene, mehr nicht. Gezeichnet ist er höher"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "huegel-zehn",
+      "made_from": "8715ea9ceef9",
+      "stage": "Ebene mit Hügel (neu)",
+      "camera": {
+        "start": "2,2 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Zwei Reihen Reiter halten auf beiden Seiten an. Von jeder lösen sich elf Mann und reiten zum Hügel, bis die beiden Banner nebeneinander stehen.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Hügel, zweihundert Schritt, je zehn Begleiter",
+          "tag": "fact",
+          "facts": [
+            "caesar-and-ariovistus-on-the-mound"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "huegel-caesar",
+      "made_from": "148fa90e46dc",
+      "stage": "Ebene mit Hügel (neu)",
+      "camera": {
+        "start": "2,2 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Caesars Band läuft nach links. Unter dem Hügel erscheint noch einmal das Täfelchen des Senats. Ariovists Banner bewegt sich nicht.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "„König und Freund: das verdankst du Rom“"
+      ],
+      "sources": [
+        {
+          "element": "Erinnerung an den Titel, die alten Forderungen",
+          "tag": "fact",
+          "facts": [
+            "caesar-and-ariovistus-on-the-mound"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "huegel-provinz",
+      "made_from": "ef4706b8db65",
+      "stage": "Ebene mit Hügel (neu)",
+      "camera": {
+        "start": "2,2 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Ariovist zieht eine Linie quer durch das Bild. Auf seiner Seite wird der Boden grün, auf der anderen rot.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "„Dieses Gallien ist meine Provinz“"
+      ],
+      "sources": [
+        {
+          "element": "„Meine Provinz“",
+          "tag": "fact",
+          "facts": [
+            "ariovistus-calls-it-his-gaul"
+          ]
+        },
+        {
+          "element": "Linie und Farben",
+          "tag": "reckoned",
+          "why": "Sein Bild von Gallien, keine Grenze im Gelände"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "huegel-recht",
+      "made_from": "601168e468da",
+      "stage": "Ebene mit Hügel (neu)",
+      "camera": {
+        "start": "2,2 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Es wird still. Licht fällt auf Ariovists Seite. Die zehn Römer drehen sich zu Caesar um.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Urteil der Landmark-Ausgabe",
+          "tag": "fact",
+          "facts": [
+            "landmark-ariovistus-arguments-justified"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "huegel-mord",
+      "made_from": "c028c4fe2073",
+      "stage": "Ebene mit Hügel (neu)",
+      "camera": {
+        "start": "2,2 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Alles außer dem Hügel wird dunkel. Der Satz kommt langsam aus Ariovists Banner.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abend",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "In Caesars eigenem Buch",
+        "„In Rom wäre mancher froh, wenn du tot bist“"
+      ],
+      "sources": [
+        {
+          "element": "Drohung und die Boten aus Rom",
+          "tag": "fact",
+          "facts": [
+            "ariovistus-and-caesars-enemies-in-rome"
+          ]
+        },
+        {
+          "element": "Tafel „In Caesars eigenem Buch“",
+          "tag": "reckoned",
+          "why": "Die Quelle ist hier die Überraschung"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "huegel-handel",
+      "made_from": "1f42678ea4d5",
+      "stage": "Ebene mit Hügel (neu)",
+      "camera": {
+        "start": "2,2 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Das Licht geht wieder auf. Ariovists Banner rückt ein Stück auf Caesar zu. Ein zweites Band öffnet sich.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abend",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "„Geh, und ich führe für dich jeden Krieg“"
+      ],
+      "sources": [
+        {
+          "element": "Das Angebot",
+          "tag": "fact",
+          "facts": [
+            "ariovistus-and-caesars-enemies-in-rome"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "huegel-steine",
+      "made_from": "6d1afae1e1dc",
+      "stage": "Ebene mit Hügel (neu)",
+      "camera": {
+        "start": "2,2 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Hinter dem Hügel lösen sich Ariovists Reiter aus ihrer Reihe und jagen außen herum. Steine und Speere fliegen auf die Zehnte.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abend",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [
+        "Geschosse"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "Angriff während des Gesprächs",
+          "tag": "fact",
+          "facts": [
+            "caesar-and-ariovistus-on-the-mound",
+            "caesar-lets-no-spear-fly-back"
+          ]
+        },
+        {
+          "element": "Weg der Reiter",
+          "tag": "invented",
+          "why": "Caesar schreibt nur, dass sie näher kamen"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "huegel-wurf",
+      "made_from": "9bfeb2be6259",
+      "stage": "Ebene mit Hügel (neu)",
+      "camera": {
+        "start": "2,2 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Caesar reitet den Hügel hinunter. In seiner Reihe heben sich schon die Arme. Das Band erscheint, und sie sinken wieder.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abend",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [
+        "Geschosse"
+      ],
+      "words": [
+        "„Kein Speer fliegt zurück!“"
+      ],
+      "sources": [
+        {
+          "element": "Kein Speer zurück",
+          "tag": "fact",
+          "facts": [
+            "caesar-lets-no-spear-fly-back"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "huegel-boten",
+      "made_from": "2e593c9ac602",
+      "stage": "Ebene bei Belfort (neu)",
+      "camera": {
+        "start": "8,5 km breit",
+        "end": "unverändert",
+        "why": "Schnitt. Längste Ansicht. Das Zug um Zug der beiden Heere versteht man nur, wenn die Lager stehen bleiben."
+      },
+      "happens": "Neue Ansicht, sie bleibt bis zum Vorabend der Schlacht. Zwei Männer reiten aus Caesars Lager und werden immer kleiner.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "Zwei Tage später"
+      ],
+      "sources": [
+        {
+          "element": "Procillus und Metius",
+          "tag": "fact",
+          "facts": [
+            "envoys-in-chains"
+          ]
+        },
+        {
+          "element": "Ort der Lager",
+          "tag": "assumed",
+          "why": "Umstritten: Elsass oder Belfort. Gezeichnet nach der Landmark-Ausgabe bei Belfort. Das Bild sagt es"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "huegel-ketten",
+      "made_from": "969b1055ff4d",
+      "stage": "Ebene bei Belfort (neu)",
+      "camera": {
+        "start": "8,5 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Am Rand des Bildes schließt sich ein Ring von Kriegern um die beiden. Dann legen sich Ketten um sie.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abend",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "„Wollt ihr spionieren?“"
+      ],
+      "sources": [
+        {
+          "element": "Der Vorwurf und die Ketten",
+          "tag": "fact",
+          "facts": [
+            "envoys-in-chains"
+          ]
+        },
+        {
+          "element": "Ariovists erstes Lager",
+          "tag": "assumed",
+          "why": "Es lag weiter östlich, als das Bild zeigt. Die Entfernung ist gerafft"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "getreide-vorbei",
+      "made_from": "4d617f71c2f8",
+      "stage": "Ebene bei Belfort (neu)",
+      "camera": {
+        "start": "8,5 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Ariovists Kolonne zieht in voller Länge an Caesars Lager vorbei und lässt sich dahinter nieder. Auf der Straße bleiben die Getreidewagen stehen.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Vorbeimarsch, zwei Meilen, die abgeschnittene Zufuhr",
+          "tag": "fact",
+          "facts": [
+            "ariovistus-cuts-off-the-grain"
+          ]
+        },
+        {
+          "element": "Verlauf der Straße",
+          "tag": "assumed",
+          "why": "Geschätzt"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "getreide-hunger",
+      "made_from": "e95b130d21b8",
+      "stage": "Ebene bei Belfort (neu)",
+      "camera": {
+        "start": "8,5 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Es wird Abend. Bei Ariovist gehen ruhig die Feuer an. Der Balken mit Caesars Getreide wird kürzer.",
+      "layers": [
+        "Grund",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abend",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "Getreide"
+      ],
+      "sources": [
+        {
+          "element": "Balken",
+          "tag": "reckoned",
+          "why": "Ein Zeichen, keine Zahl. Das Bild sagt es"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "getreide-fuenf",
+      "made_from": "8b5f132a8be2",
+      "stage": "Ebene bei Belfort (neu)",
+      "camera": {
+        "start": "8,5 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Die Legionen rücken aus und stehen. Das Licht wandert fünfmal über sie, die Tafel zählt mit. Gegenüber bleibt das Tor zu.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "Fünfter Tag"
+      ],
+      "sources": [
+        {
+          "element": "Fünf Tage Schlachtordnung",
+          "tag": "fact",
+          "facts": [
+            "five-days-caesar-offers-battle"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "getreide-reiter",
+      "made_from": "3fd4c4b6d8dc",
+      "stage": "Ebene bei Belfort (neu)",
+      "camera": {
+        "start": "8,5 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Reiter brechen aus dem Lager, neben jedem läuft ein Mann. Ein Reiter stürzt, und die Läufer schließen sich um ihn.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "6000 Reiter, und 6000 Läufer, nach Caesar"
+      ],
+      "sources": [
+        {
+          "element": "Reiter und Läufer, 6000 nach Caesar",
+          "tag": "fact",
+          "facts": [
+            "german-riders-with-runners"
+          ]
+        },
+        {
+          "element": "Einzelne Gefechte",
+          "tag": "invented",
+          "why": "Caesar beschreibt die Kampfweise, kein bestimmtes Gefecht"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "getreide-plan",
+      "made_from": "4eb49127a237",
+      "stage": "Ebene bei Belfort (neu)",
+      "camera": {
+        "start": "8,5 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Hinter dem Lager der Germanen blinkt ein leeres Viereck auf. Drei Linien marschieren am Feind vorbei darauf zu.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Drei Linien, sechshundert Schritt",
+          "tag": "fact",
+          "facts": [
+            "small-camp-built-under-attack",
+            "ariovistus-cuts-off-the-grain"
+          ]
+        },
+        {
+          "element": "Weg der drei Linien",
+          "tag": "assumed",
+          "why": "Geschätzt"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "getreide-bau",
+      "made_from": "a3d3569caea4",
+      "stage": "Ebene bei Belfort (neu)",
+      "camera": {
+        "start": "8,5 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Erde fliegt, ein Wall wächst. Davor stehen zwei Linien, und auf sie läuft eine Welle aus leichtem Fußvolk und Reitern zu.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "16 000 Mann, nach Caesar"
+      ],
+      "sources": [
+        {
+          "element": "Bau unter Angriff, 16 000 nach Caesar",
+          "tag": "fact",
+          "facts": [
+            "small-camp-built-under-attack"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "getreide-steht",
+      "made_from": "62ef8914e126",
+      "stage": "Ebene bei Belfort (neu)",
+      "camera": {
+        "start": "8,5 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Der Wall schließt sich. Zwei Legionen bleiben, vier marschieren im Abendlicht zurück.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abend",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Zwei Legionen bleiben, vier gehen",
+          "tag": "fact",
+          "facts": [
+            "small-camp-built-under-attack"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "getreide-mittag",
+      "made_from": "eddd118f48ac",
+      "stage": "Ebene bei Belfort (neu)",
+      "camera": {
+        "start": "8,5 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Aus beiden Lagern rücken Truppen aus. Die Schatten werden kurz. Niemand kommt, also drehen sie um.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Mittag",
+        "sure": "fact",
+        "facts": [
+          "attack-on-the-small-camp"
+        ]
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Angebot bis Mittag",
+          "tag": "fact",
+          "facts": [
+            "attack-on-the-small-camp"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "getreide-angriff",
+      "made_from": "538fa35df248",
+      "stage": "Ebene bei Belfort (neu)",
+      "camera": {
+        "start": "8,5 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Kaum sind sie fort, geht das Tor auf. Germanen laufen gegen das kleine Lager an, die Schatten werden lang, und mit der Sonne ziehen sie ab.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner"
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "Nachmittag bis Sonnenuntergang",
+        "sure": "fact",
+        "facts": [
+          "attack-on-the-small-camp"
+        ]
+      },
+      "effects": [
+        "Geschosse"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "Angriff bis zum Abend",
+          "tag": "fact",
+          "facts": [
+            "attack-on-the-small-camp"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "getreide-raetsel",
+      "made_from": "8ed113a7a265",
+      "stage": "Ebene bei Belfort (neu)",
+      "camera": {
+        "start": "8,5 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Das Tor der Germanen ist wieder zu. Eine Wache führt Gefangene in Caesars Lager.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abend",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Der Angriff und die verweigerte Schlacht",
+          "tag": "fact",
+          "facts": [
+            "attack-on-the-small-camp",
+            "five-days-caesar-offers-battle"
+          ]
+        },
+        {
+          "element": "Zeitpunkt der Gefangennahme",
+          "tag": "assumed",
+          "why": "Caesar sagt nur, dass er Gefangene befragte"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "neumond-lose",
+      "made_from": "3a41ec69f5f6",
+      "stage": "Ebene bei Belfort (neu)",
+      "camera": {
+        "start": "8,5 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Es wird Nacht, und am Himmel steht eine dünne Mondsichel. Vor dem Lager der Germanen fallen die Lose. Aus Caesars Lager kommt der Satz der Gefangenen.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "Nacht",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [
+        "Feuer"
+      ],
+      "words": [
+        "„Nicht vor dem Neumond“"
+      ],
+      "sources": [
+        {
+          "element": "Die Lose der Frauen, Neumond im September",
+          "tag": "fact",
+          "facts": [
+            "women-say-wait-for-the-new-moon",
+            "landmark-new-moon-of-september-58"
+          ]
+        },
+        {
+          "element": "Form der Sichel",
+          "tag": "reckoned",
+          "why": "Wenige Tage vor dem Neumond vom 18. September, dann ist sie links hell"
+        },
+        {
+          "element": "Aussehen der Lose",
+          "tag": "invented",
+          "why": "Caesar beschreibt sie nicht"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "neumond-spiegel",
+      "made_from": "6b616f43af4a",
+      "stage": "Ebene bei Belfort (neu)",
+      "camera": {
+        "start": "8,5 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Zwei Lichtkreise, sonst ist alles dunkel: links die Lose, rechts ein versiegeltes Testament.",
+      "layers": [
+        "Grund"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "Nacht",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [
+        "Feuer"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "Beide Heere wurden zurückgehalten",
+          "tag": "fact",
+          "facts": [
+            "women-say-wait-for-the-new-moon",
+            "panic-at-vesontio"
+          ]
+        },
+        {
+          "element": "Testament im Bild",
+          "tag": "reckoned",
+          "why": "Rückgriff auf den Anfang, es liegt nicht wirklich hier"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "neumond-plan",
+      "made_from": "ef51ed9153b8",
+      "stage": "Ebene bei Belfort (neu)",
+      "camera": {
+        "start": "8,5 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Zwei gestrichelte Pfeile legen sich auf das Lager der Germanen, einer aus jedem römischen Lager. Die Sichel wird noch dünner.",
+      "layers": [
+        "Grund",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "Nacht",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [
+        "Feuer"
+      ],
+      "words": [
+        "Jetzt, solange ihnen der Mut fehlt"
+      ],
+      "sources": [
+        {
+          "element": "Plutarchs Erklärung",
+          "tag": "fact",
+          "facts": [
+            "plutarch-caesar-will-not-wait-for-the-moon"
+          ]
+        },
+        {
+          "element": "Pfeile",
+          "tag": "reckoned",
+          "why": "Caesars Plan, noch kein Ereignis"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "neumond-hilfstruppen",
+      "made_from": "b0dbea1de31d",
+      "stage": "Ebene bei Belfort (neu)",
+      "camera": {
+        "start": "4,2 km breit",
+        "end": "unverändert",
+        "why": "Schnitt. Beide Flügel zugleich, sonst versteht man den Umschwung nicht. Norden ist oben, Caesar steht rechts."
+      },
+      "happens": "Neue Ansicht, näher heran. Vor dem kleinen Lager breiten sich die Hilfstruppen aus. Daneben gehen drei Linien vor, bis sie vor den Zelten der Germanen stehen.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Hilfstruppen zum Schein, drei Linien",
+          "tag": "fact",
+          "facts": [
+            "auxiliaries-for-show"
+          ]
+        },
+        {
+          "element": "Ort und Richtung der Schlacht",
+          "tag": "assumed",
+          "why": "Umstritten. Das Bild sagt „vermutet“. Dass die Römer von Süden kommen, ist unsere Lesart"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "neumond-wagen",
+      "made_from": "7f0c3652d041",
+      "stage": "Ebene bei Belfort (neu)",
+      "camera": {
+        "start": "4,2 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Sieben Blöcke stellen sich auf, einer neben dem anderen. Hinter ihnen rollt Wagen um Wagen heran, bis der Bogen geschlossen ist.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "Caesar, Sie müssen heraus"
+      ],
+      "sources": [
+        {
+          "element": "Sieben Stämme, Wagen, kein Ausweg",
+          "tag": "fact",
+          "facts": [
+            "germans-forced-out-of-their-camp"
+          ]
+        },
+        {
+          "element": "Form der Wagenreihe",
+          "tag": "reckoned",
+          "why": "Caesar schreibt, sie schloss das ganze Heer ein. Die Form ist gezeichnet"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "neumond-dio",
+      "made_from": "267d4350e9fe",
+      "stage": "Ebene bei Belfort (neu)",
+      "camera": {
+        "start": "4,2 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Dieselbe Aufstellung, andere Erklärung: Ariovists Banner geht an den Losen vorbei nach vorn.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "Cassius Dio, Er kommt von selbst"
+      ],
+      "sources": [
+        {
+          "element": "Dios Fassung",
+          "tag": "fact",
+          "facts": [
+            "dio-ariovistus-forgets-the-women"
+          ]
+        },
+        {
+          "element": "Zwei Fassungen nacheinander",
+          "tag": "reckoned",
+          "why": "Gleiches Bild, nur die Tafel wechselt"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "neumond-frauen",
+      "made_from": "b6c4f843a721",
+      "stage": "Ebene bei Belfort (neu)",
+      "camera": {
+        "start": "4,2 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Auf den Wagen stehen jetzt Frauen. Sie beugen sich zu den Männern hinunter, und ihr Ruf läuft als Band heraus.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "Später Nachmittag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "„Gebt uns nicht in die Sklaverei!“"
+      ],
+      "sources": [
+        {
+          "element": "Die Bitte der Frauen",
+          "tag": "fact",
+          "facts": [
+            "germans-forced-out-of-their-camp"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "schlacht-rechts",
+      "made_from": "0220318d8be8",
+      "stage": "Ebene bei Belfort (neu)",
+      "camera": {
+        "start": "4,2 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Vor jede Legion tritt ein Offizier. Caesars Banner reitet ans rechte Ende der Linie, und dort wird es hell.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Offiziere, Caesar auf dem rechten Flügel",
+          "tag": "fact",
+          "facts": [
+            "battle-against-ariovistus"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "schlacht-speere",
+      "made_from": "00a7236242b2",
+      "stage": "Ebene bei Belfort (neu)",
+      "camera": {
+        "start": "4,2 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Beide Seiten rennen los. Der Streifen zwischen ihnen verschwindet in Sekunden, und überall fallen Speere ungeworfen ins Gras.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Kein Platz für die Speere, Rückblick auf die Helvetier",
+          "tag": "fact",
+          "facts": [
+            "no-time-for-the-javelins",
+            "javelins-pin-the-shields"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "schlacht-schilde",
+      "made_from": "eb99c94f1962",
+      "stage": "Ebene bei Belfort (neu)",
+      "camera": {
+        "start": "4,2 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Aus sieben Blöcken wird eine einzige Wand. Einzelne Römer springen hinauf, reißen Schilde weg und stechen nach unten.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Phalanx und der Sprung auf die Schilde",
+          "tag": "fact",
+          "facts": [
+            "no-time-for-the-javelins"
+          ]
+        },
+        {
+          "element": "Wie viele springen",
+          "tag": "invented",
+          "why": "Caesar schreibt „etliche“"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "schlacht-links",
+      "made_from": "462e29bef9c9",
+      "stage": "Ebene bei Belfort (neu)",
+      "camera": {
+        "start": "4,2 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Rechts bei Caesar zerfällt die Wand. Links schiebt die Masse die römische Linie zurück, Schritt für Schritt.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Sieg rechts, Bedrängnis links",
+          "tag": "fact",
+          "facts": [
+            "battle-against-ariovistus"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "schlacht-gefahr",
+      "made_from": "6b27c2eceaec",
+      "stage": "Ebene bei Belfort (neu)",
+      "camera": {
+        "start": "4,2 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Es wird dunkel um die linke Seite. Die Linie wird dünner. Hinter ihr liegt der Weg zum Lager offen.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abend",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Pfeil zum Lager",
+          "tag": "reckoned",
+          "why": "Was droht, nicht was geschah. Im Film im blassen Stil, sobald es ihn gibt"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "schlacht-crassus",
+      "made_from": "ebf6fe451d26",
+      "stage": "Ebene bei Belfort (neu)",
+      "camera": {
+        "start": "4,2 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Am Rand bei den Reitern wird es hell, und das Banner des Publius Crassus erscheint. Es dreht sich zur Linie. Die dritte Linie läuft los.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner"
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "Später Nachmittag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Crassus schickt die dritte Linie",
+          "tag": "fact",
+          "facts": [
+            "battle-against-ariovistus"
+          ]
+        },
+        {
+          "element": "Platz der Reiter",
+          "tag": "assumed",
+          "why": "Caesar sagt nur, dass Crassus freier war als die Männer in der Linie"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "schlacht-flucht",
+      "made_from": "19c6ce9f9fe5",
+      "stage": "Ebene bei Belfort (neu)",
+      "camera": {
+        "start": "4,2 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Die Masse kippt, bricht durch die eigenen Wagen und läuft nach Osten aus dem Bild.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner"
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "Später Nachmittag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Flucht bis zum Rhein",
+          "tag": "fact",
+          "facts": [
+            "battle-against-ariovistus"
+          ]
+        },
+        {
+          "element": "Länge der Flucht",
+          "tag": "reckoned",
+          "why": "Umstritten (5 oder 50 Meilen). Das Bild nennt keine Zahl"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rhein-kahn",
+      "made_from": "0879272a7e7e",
+      "stage": "Rhein (neu)",
+      "camera": {
+        "start": "6,5 km breit",
+        "end": "unverändert",
+        "why": "Schnitt. Der Fluss trennt die Fliehenden von den Sueben. Beide Ufer bleiben im Bild."
+      },
+      "happens": "Männer springen ins Wasser. Ein kleiner Kahn löst sich vom Ufer, darin Ariovists Banner. Hinter ihm erreichen Reiter das Ufer.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner"
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "Später Nachmittag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Der Kahn, die Schwimmer, die Reiter",
+          "tag": "fact",
+          "facts": [
+            "ariovistus-escapes-in-a-boat"
+          ]
+        },
+        {
+          "element": "Stelle am Rhein und Breite des Flusses",
+          "tag": "assumed",
+          "why": "Beispielstelle. Der Rhein ist heute begradigt, die alte Breite ist geschätzt"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rhein-frauen",
+      "made_from": "7fda6e1633ae",
+      "stage": "Rhein (neu)",
+      "camera": {
+        "start": "6,5 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Der Kahn wird kleiner. Am Ufer führen Reiter ein Mädchen weg. Vom Tod der anderen ist nichts zu sehen.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abend",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Ariovists Familie",
+          "tag": "fact",
+          "facts": [
+            "ariovistus-escapes-in-a-boat"
+          ]
+        },
+        {
+          "element": "Tod der Frauen",
+          "tag": "reckoned",
+          "why": "Nur gesprochen, nicht gezeigt"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rhein-procillus",
+      "made_from": "6fe2b9784e4c",
+      "stage": "Rhein (neu)",
+      "camera": {
+        "start": "6,5 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Caesars Banner hält an. Vor ihm steht ein Mann in Ketten, seine Bewacher laufen weg. Dreimal erscheinen die Lose, dann fällt eine Kette nach der anderen.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "Später Nachmittag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "Dreimal das Los"
+      ],
+      "sources": [
+        {
+          "element": "Procillus, drei Ketten, dreimal das Los",
+          "tag": "fact",
+          "facts": [
+            "procillus-and-the-three-lots"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rhein-tote",
+      "made_from": "e1626dc538bd",
+      "stage": "Rhein (neu)",
+      "camera": {
+        "start": "6,5 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Das Ufer ist leer bis auf Waffen und zerbrochene Wagen. Eine blasse Zahl erscheint und verschwindet wieder.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Schrift"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abend",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "80 000?, nach Plutarch"
+      ],
+      "sources": [
+        {
+          "element": "Plutarchs Zahl",
+          "tag": "fact",
+          "facts": [
+            "plutarch-80000-dead-germans"
+          ]
+        },
+        {
+          "element": "Blasse Schrift mit Fragezeichen",
+          "tag": "reckoned",
+          "why": "Plutarch gibt selbst nur weiter, was man erzählt"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rhein-sueben",
+      "made_from": "b5b4c0a33ff8",
+      "stage": "Rhein (neu)",
+      "camera": {
+        "start": "6,5 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Die Römer stehen am Ufer. Gegenüber stehen die Sueben, dicht und dunkel. Niemand bewegt sich.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abend",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Die Sueben am anderen Ufer",
+          "tag": "fact",
+          "facts": [
+            "suebi-turn-back",
+            "new-germans-at-the-rhine"
+          ]
+        },
+        {
+          "element": "Dass sie genau hier standen",
+          "tag": "assumed",
+          "why": "Caesar nennt keine Stelle"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "winter-umkehr",
+      "made_from": "a92ec5297e14",
+      "stage": "Rhein (neu)",
+      "camera": {
+        "start": "6,5 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Kein Schnitt. Drüben dreht sich die erste Gruppe um, dann alle.",
+      "layers": [
+        "Grund",
+        "Truppen und Menschen",
+        "Banner"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Umkehr der Sueben",
+          "tag": "fact",
+          "facts": [
+            "suebi-turn-back"
+          ]
+        },
+        {
+          "element": "Angriff der Ubier",
+          "tag": "reckoned",
+          "why": "Caesar schreibt, dass Nachbarn viele Sueben töteten. Das Skript lässt es weg, das Bild auch"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "winter-sequaner",
+      "made_from": "82e0ea224466",
+      "stage": "gaul",
+      "camera": {
+        "start": "1300 km breit",
+        "end": "unverändert",
+        "why": "Schnitt. Weit heraus: wo das Heer jetzt steht und wer sich davor fürchtet."
+      },
+      "happens": "Weite Karte. Das Land der Sequaner wird rot. Labienus’ Banner bleibt dort, Caesars Banner zieht über die Alpen nach Süden.",
+      "layers": [
+        "Grund",
+        "Länder",
+        "Truppen und Menschen",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [
+        "Winter, 58 auf 57 v. Chr."
+      ],
+      "sources": [
+        {
+          "element": "Winterlager bei den Sequanern, Labienus",
+          "tag": "fact",
+          "facts": [
+            "winter-among-the-sequani",
+            "gauls-warn-of-ariovistus"
+          ]
+        },
+        {
+          "element": "Orte der Lager",
+          "tag": "assumed",
+          "why": "Geschätzt, nach der Landmark-Ausgabe nahe Vesontio"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "winter-frage",
+      "made_from": "bf7f3783067b",
+      "stage": "gaul",
+      "camera": {
+        "start": "1300 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Es wird Nacht. Wo Vesontio liegt, brennt noch einmal das Feuer vom Anfang. Zwei Fragen stehen links und rechts davon.",
+      "layers": [
+        "Grund",
+        "Länder",
+        "Banner",
+        "Schrift"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "Nacht",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [
+        "Feuer"
+      ],
+      "words": [
+        "Roms Krieg?",
+        "Caesars Krieg?"
+      ],
+      "sources": [
+        {
+          "element": "Dios Vorwurf und Caesars Grund",
+          "tag": "fact",
+          "facts": [
+            "dio-a-war-for-his-ambition",
+            "caesar-fears-the-germans-in-italy"
+          ]
+        },
+        {
+          "element": "Feuer von Vesontio",
+          "tag": "reckoned",
+          "why": "Erinnerung an den Anfang, kein Ereignis im Winter"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "winter-belger",
+      "made_from": "30e2284f6f4c",
+      "stage": "gaul",
+      "camera": {
+        "start": "1300 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt."
+      },
+      "happens": "Ein Brief wandert von Labienus zu Caesar. Hinter ihm leuchtet im Norden ein Volk nach dem anderen auf, bis alle verbunden sind.",
+      "layers": [
+        "Grund",
+        "Länder",
+        "Truppen und Menschen",
+        "Banner"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abend",
+        "sure": "assumed",
+        "why": "Keine Quelle nennt die Stunde. Das Licht folgt der Stimmung der Szene"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Briefe des Labienus, Bündnis der Belger",
+          "tag": "fact",
+          "facts": [
+            "belgae-band-together"
+          ]
+        },
+        {
+          "element": "Lage der Völker",
+          "tag": "assumed",
+          "why": "Ungefähr. Das Bild sagt es"
+        }
+      ],
+      "changed_in": 1
+    }
+  ]
+}
