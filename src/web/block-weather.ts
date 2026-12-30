@@ -25,8 +25,8 @@ float flakes(vec2 p,float w,float v,float big,float s,float many){p+=vec2(-tm*v*
 float d=length(p-(c+.2+.6*e)*w),g=big*(.6+.7*grain2(c,s+2.));return step(1.-many,grain2(c,s+3.))*(1.-smoothstep(g*.35,g,d));}
 /** wx: rain, snow, mist, and 1 on the campaign map. */
 vec3 weather(vec3 o,vec2 q){vec3 W=place(q);vec2 p=q/lw+pan.xy,g=W.xz/bank;
-if(wx.z>.001){float n=.62*fb(g*3.1+vec2(tm*.018,.7))+.38*fb(g*11.+vec2(tm*.045,tm*.012)),low=exp(-max(0.,W.y-pan.z)/pan.w);
-float m=smoothstep(.62-.42*wx.z,.88-.36*wx.z,n+.26*(low-.6))*mix(.25,1.,low);float l=.62+.9*(fb(g*11.+vec2(tm*.045+.35,tm*.012-.3))*-1.+n+.25);o=mix(o,haze*1.5*clamp(l,.35,1.25),clamp(m*(.55+.45*wx.z),0.,.93));}
+if(wx.z>.001){float n=.62*fb(g*3.1+vec2(tm*.045,.7))+.38*fb(g*11.+vec2(tm*.12,tm*.03)),low=exp(-max(0.,W.y-pan.z)/pan.w);
+float m=smoothstep(.62-.42*wx.z,.88-.36*wx.z,n+.26*(low-.6))*mix(.25,1.,low);float l=.62+.9*(fb(g*11.+vec2(tm*.12+.35,tm*.03-.3))*-1.+n+.25);o=mix(o,haze*1.5*clamp(l,.35,1.25),clamp(m*(.55+.45*wx.z),0.,.93));}
 if(wx.x>.001){float v=smoothstep(.36,.66,fb(vec2(p.x+p.y*.16,p.y*.35)/170.+vec2(-tm*.35,tm*.9)));o=mix(o,haze*1.05,wx.x*(.06+.24*v));
 float s=drops(p,8.,84.,1500.,1.,.6*wx.x)*.42+drops(p*1.5+31.,8.,96.,1750.,5.,.6*wx.x)*.34+drops(p*.7+77.,11.,100.,1080.,9.,.26*wx.x)*.8;
 o+=haze*s*(.75+.9*v);if(wx.w<.5)o+=haze*.42*(rings(p,23.,20.,.34*wx.x)+rings(p+13.,17.,30.,.3*wx.x));}
