@@ -1,0 +1,26 @@
+{
+  "claim": "Only then, Caesar writes, did the Germans lead their men out, because they had to; they drew up tribe by tribe at equal distances, seven peoples from the Harudes to the Suebi, and closed their line in with wagons and carts so that no hope was left in flight; on them stood the women, who in tears begged the men not to give them into slavery to the Romans",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-51",
+      "words": "Tum demum necessario Germani suas copias castris eduxerunt generatimque constituerunt paribus intervallis, Harudes, Marcomanos, Tribocos, Vangiones, Nemetes, Sedusios, Suebos"
+    },
+    {
+      "source": "caesar-gallic-latin-1-51",
+      "words": "omnemque aciem suam raedis et carris circumdederunt, ne qua spes in fuga relinqueretur"
+    },
+    {
+      "source": "caesar-gallic-latin-1-51",
+      "words": "Eo mulieres imposuerunt, quae ad proelium proficiscentes milites passis manibus flentes implorabant ne se in servitutem Romanis traderent"
+    }
+  ],
+  "status": "compared",
+  "hook": "They block their own way out",
+  "disputed_by": [
+    "dio-ariovistus-forgets-the-women"
+  ],
+  "compared": {
+    "hash": "4cfeeab71c85e6ad108c25cb038d4a6fb913e0f26750c9a02d063346b8a629f2"
+  }
+}

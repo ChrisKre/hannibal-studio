@@ -1,0 +1,22 @@
+{
+  "claim": "Caesar writes that he saw a danger for Rome if the Germans got used to crossing the Rhine: once they held all Gaul, he thought, they would go on into the Roman province and from there to Italy, as the Cimbri and Teutones had done before",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-33",
+      "words": "Germanos consuescere Rhenum transire et in Galliam magnam eorum multitudinem venire populo Romano periculosum videbat"
+    },
+    {
+      "source": "caesar-gallic-latin-1-33",
+      "words": "ut ante Cimbri Teutonique fecissent, in provinciam exirent atque inde in Italiam contenderent"
+    }
+  ],
+  "status": "compared",
+  "hook": "He reaches back to the march of the Cimbri and Teutones",
+  "disputed_by": [
+    "dio-caesar-wanted-a-pretext"
+  ],
+  "compared": {
+    "hash": "9ca53d6c111310a826183013ed4f9ef133390918814b8f11797a32e7d8436c5d"
+  }
+}

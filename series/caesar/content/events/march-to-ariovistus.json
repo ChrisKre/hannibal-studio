@@ -1,0 +1,21 @@
+{
+  "title": "The army marches on to Ariovistus by a detour",
+  "facts": [
+    "detour-through-open-country",
+    "goldsworthy-detour-a-concession"
+  ],
+  "who": [
+    "caesar",
+    "diviciacus"
+  ],
+  "when": {
+    "date": {
+      "from": "58",
+      "to": "58",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "panic-in-the-camp"
+  ]
+}

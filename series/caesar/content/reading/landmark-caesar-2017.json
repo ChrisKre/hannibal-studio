@@ -284,6 +284,15 @@
       ],
       "note": "Caesar 1.28-29 with notes"
     },
+    "p32": {
+      "date": "2026-12-30",
+      "hash": "545d5049bf0c404ad92979a4e526ecf1b97a1308ac402f86152019225f629e2a",
+      "facts": [
+        "landmark-ariovistus-arguments-justified"
+      ],
+      "covered": [],
+      "note": "The notes, read for episode 2; the translation was not read against the Latin"
+    },
     "p39": {
       "date": "2026-12-30",
       "hash": "81fb0ed42a9899e03d70244ecfc7066480e55b9fe7c3d3a373a5bc91abf8c287",
@@ -292,6 +301,15 @@
       ],
       "covered": [],
       "note": "The notes, read for places, dates and doubts; the translation was not read against the Latin"
+    },
+    "p41": {
+      "date": "2026-12-30",
+      "hash": "82da4f1708fa5924dbc4ccc8f4147de5cbce2b933be6fbcb6bd5edcf3a50b45d",
+      "facts": [
+        "landmark-ariovistus-arguments-justified"
+      ],
+      "covered": [],
+      "note": "The notes, read for episode 2; the translation was not read against the Latin"
     },
     "p45": {
       "date": "2026-12-30",

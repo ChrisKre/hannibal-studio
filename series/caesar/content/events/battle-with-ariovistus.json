@@ -1,12 +1,18 @@
 {
   "title": "The battle against Ariovistus",
   "facts": [
-    "ariovistus-cuts-off-the-grain",
     "women-say-wait-for-the-new-moon",
     "landmark-new-moon-of-september-58",
     "battle-against-ariovistus",
     "ariovistus-escapes-in-a-boat",
-    "plutarch-80000-dead-germans"
+    "plutarch-80000-dead-germans",
+    "dio-ariovistus-forgets-the-women",
+    "plutarch-caesar-will-not-wait-for-the-moon",
+    "auxiliaries-for-show",
+    "germans-forced-out-of-their-camp",
+    "no-time-for-the-javelins",
+    "procillus-and-the-three-lots",
+    "suebi-turn-back"
   ],
   "who": [
     "caesar",
@@ -31,7 +37,6 @@
     {
       "who": "ariovistus",
       "from": [
-        "ariovistus-cuts-off-the-grain",
         "ariovistus-escapes-in-a-boat"
       ]
     },
@@ -54,6 +59,6 @@
     ]
   },
   "after": [
-    "talk-with-ariovistus"
+    "two-camps-on-the-grain-road"
   ]
 }

@@ -1,0 +1,35 @@
+{
+  "claim": "Of the officers who had followed Caesar from Rome, he writes, some asked for leave under one pretext or another, others stayed out of shame, hid in their tents and could not always hold back their tears; men who did not want to seem afraid said they feared not the enemy but the narrow road, the great forests or a lack of grain; some even told Caesar that the soldiers would not obey when he ordered them to march",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-39",
+      "words": "alius alia causa inlata, quam sibi ad proficiscendum necessariam esse diceret, petebat ut eius voluntate discedere liceret"
+    },
+    {
+      "source": "caesar-gallic-latin-1-39",
+      "words": "non nulli pudore adducti, ut timoris suspicionem vitarent, remanebant"
+    },
+    {
+      "source": "caesar-gallic-latin-1-39",
+      "words": "neque interdum lacrimas tenere poterant: abditi in tabernaculis"
+    },
+    {
+      "source": "caesar-gallic-latin-1-39",
+      "words": "non se hostem vereri, sed angustias itineris et magnitudinem silvarum"
+    },
+    {
+      "source": "caesar-gallic-latin-1-39",
+      "words": "aut rem frumentariam, ut satis commode supportari posset, timere dicebant"
+    },
+    {
+      "source": "caesar-gallic-latin-1-39",
+      "words": "non fore dicto audientes milites neque propter timorem signa laturos"
+    }
+  ],
+  "status": "compared",
+  "hook": "Some say they fear only the road, the forests or a lack of grain",
+  "compared": {
+    "hash": "d2c592dd92fc61788a5c27036befed11c92dc1e269f3625a423aa276413009f1"
+  }
+}

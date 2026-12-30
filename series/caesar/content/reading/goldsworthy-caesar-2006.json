@@ -266,7 +266,9 @@
     "p227": {
       "date": "2026-12-30",
       "hash": "d9d9be9245015754b138077ca38d38afdabeae9f544ee21950ebf758dfccb104",
-      "facts": [],
+      "facts": [
+        "goldsworthy-detour-a-concession"
+      ],
       "covered": [],
       "note": "58 BC, Ariovistus"
     },
