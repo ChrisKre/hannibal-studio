@@ -28,6 +28,7 @@
     "map": "node src/cli/studio.ts map",
     "scene": "node src/cli/studio.ts scene",
     "film": "node src/cli/studio.ts film",
+    "master": "node src/cli/studio.ts master",
     "preview": "node src/cli/studio.ts preview",
     "studio": "node src/cli/studio.ts studio",
     "pages": "node src/cli/studio.ts pages",
