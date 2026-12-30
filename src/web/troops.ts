@@ -141,6 +141,10 @@ export class TroopFigures {
     for (const [k, g] of Object.entries(horse())) add(`h.${k}`, g, MAX.horses);
     for (const [k, g] of Object.entries(elephant())) add(`e.${k}`, g, 4 * MAX.elephants);
   }
+  /** What it draws with. */
+  get meshes(): T.InstancedMesh[] {
+    return Object.values(this.m);
+  }
   /** Nothing of this look is in the picture. */
   clear(): void {
     for (const o of Object.values(this.m)) o.count = 0;

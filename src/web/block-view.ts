@@ -74,7 +74,9 @@ export class BlockView {
   named = true;
   /** How many times finer the picture is drawn before it is made smaller. */
   ss = 1.5;
-  private readonly r: BlockRenderer;
+  /** Trial: draw only the last pass again, over what the picture before left. */
+  again = false;
+  readonly r: BlockRenderer;
   private planted = "";
   private last: Scene | null = null;
   /** The small towns in the last picture, for a page that lets them be clicked. */
@@ -194,7 +196,12 @@ export class BlockView {
       if (key !== this.planted) this.r.plant(clear);
       this.planted = key;
     }
-    const plan = planAt(scene, this.r.on, m.t, view, m);
+    // What is planned, feared, remembered or only told is drawn on its own, over what happens.
+    const faint = m.marks.filter((q) => q.pale);
+    const plan = planAt(scene, this.r.on, m.t, view, faint.length ? { ...m, marks: m.marks.flatMap((q) => (!q.pale ? [q] : q.pale < 0.999 ? [{ ...q, alpha: q.alpha * (1 - q.pale) }] : [])) } : m);
+    const pale = faint.length ? planAt(scene, this.r.on, m.t, view, { ...m, leaders: [], effects: Object.fromEntries(Object.keys(m.effects).map((k) => [k, []])) as Moment["effects"], marks: faint.map((q) => ({ ...q, alpha: q.alpha * q.pale! })) }, "marks") : undefined;
+    if (pale) this.r.aim(view, w, h);
+    const spots = faint.map((q) => ({ at: this.r.px(...(q.pageOn ?? [q.x, q.y])), r: ((q.page ?? 0) / view.mpu) * u, k: q.alpha * q.pale! }));
     const realms = this.realms(m);
     let cities: CityStand[] = [];
     let towns: TownStand[] = [];
@@ -216,7 +223,7 @@ export class BlockView {
       const up = m.realms?.alpha ?? 0;
       if (realms && up > 0.02) plan.blocks.push(...borderBlocks(realms, this.r.on, view, sideOf).map((b) => ({ ...b, H: b.H * up })));
     }
-    this.r.draw(plan, w, h, { ss: this.ss, cities, clear: towns.map((t) => [t.x, t.y, 0.62 * t.wide * t.shown]) });
+    this.r.draw(plan, w, h, { ss: this.ss, pale, spots, again: this.again, cities, clear: towns.map((t) => [t.x, t.y, 0.62 * t.wide * t.shown]) });
     this.townsShown = towns;
     this.armies = plan.armies;
     ctx.save();

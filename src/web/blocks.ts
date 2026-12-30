@@ -22,8 +22,9 @@ import { TroopFigures } from "./troops.ts";
 import { Effects } from "./block-effects.ts";
 import { Finish, fineness } from "./block-finish.ts";
 import { Land } from "./block-land.ts";
-import { Light } from "./block-light.ts";
+import { type Hour, Light } from "./block-light.ts";
 import { F, fades, many, noiseSheet, shade, two } from "./block-material.ts";
+import { Pale, type PaleSpot } from "./block-pale.ts";
 import { setWeather } from "./block-weather.ts";
 import { Woods } from "./block-woods.ts";
 import { boatShape, markAt, markSheet, PLAIN, raftShape, shipShape, sideColour, tuskShape } from "./block-shapes.ts";
@@ -76,6 +77,9 @@ export class BlockRenderer {
   /** Who leads an army on the campaign map; the page writes names round them. */
   readonly banners: Banners;
   private readonly cities: CityModels | null = null;
+  private readonly pale = new Pale();
+  /** Trial: 1 pale bodies, 2 outlines, 3 a page of the book. */
+  paleLook = 1;
   private readonly cam = new T.OrthographicCamera(-1, 1, 1, -1, 10, 1);
   readonly drawer: string;
   private size = [1, 1];
@@ -88,7 +92,7 @@ export class BlockRenderer {
     const gl = this.R.getContext() as WebGL2RenderingContext;
     this.card = !drawsOnProcessor(gl);
     this.drawer = drawerOf(gl);
-    this.banners = new Banners(this.scene, (map?: T.Texture) => two(new T.MeshBasicMaterial({ ...(map ? { map } : {}), vertexColors: true, side: T.DoubleSide, alphaTest: 0.5 })));
+    this.banners = new Banners(this.scene, (map?: T.Texture) => two(new T.MeshBasicMaterial({ ...(map ? { map } : {}), vertexColors: true, side: T.DoubleSide, alphaTest: 0.5 }), undefined, true, true));
     this.R.shadowMap.enabled = true;
     this.R.shadowMap.type = T.PCFShadowMap;
     this.R.shadowMap.autoUpdate = false;
@@ -100,7 +104,7 @@ export class BlockRenderer {
     this.land = new Land(this.scene, g, this.on, nz);
     this.light = new Light(this.scene, this.land.fill, nz, !!g.map);
 
-    const wood = two(new T.MeshToonMaterial({ vertexColors: true, gradientMap: shade }), fades);
+    const wood = two(new T.MeshToonMaterial({ vertexColors: true, gradientMap: shade }), fades, true, true);
     this.woods = new Woods(this.scene, g, this.on, nz);
     this.props = { canoe: many(this.scene, boatShape(), wood, 400, true), raft: many(this.scene, raftShape(), wood, 200, true), ship: many(this.scene, shipShape(), wood, 100, true), tusk: many(this.scene, tuskShape(), wood, 400, true) };
     this.effects = new Effects(this.scene, this.on, nz);
@@ -125,7 +129,7 @@ export class BlockRenderer {
         .replace("#include <color_fragment>", "if(top<.5){\n#include <color_fragment>\n}")
         .replace("#include <emissivemap_fragment>", "totalEmissiveRadiance+=mk*.16;");
       fades(q);
-    }, !!g.map);
+    }, !!g.map, true);
     const sheet = markSheet(!!g.map);
     this.blocks = many(this.scene, cube, mat, MAX_BLOCKS, true);
     this.blocks.setColorAt(0, new T.Color());
@@ -207,10 +211,10 @@ export class BlockRenderer {
       if (this.plates.has(key)) return;
       map.colorSpace = T.SRGBColorSpace;
       map.anisotropy = 8;
-      const toon = (color: string) => two(new T.MeshToonMaterial({ color, gradientMap: shade }));
+      const toon = (color: string) => two(new T.MeshToonMaterial({ color, gradientMap: shade }), undefined, true, true);
       const gold = toon(p.gold);
       // One unit wide. The plate leans back round its lower edge, so that the slanted camera looks at it nearly straight.
-      const plate = new T.Mesh(new T.BoxGeometry(1, 1, p.thick).translate(0, 0.5, 0), [gold, gold, gold, gold, two(new T.MeshBasicMaterial({ map })), gold]);
+      const plate = new T.Mesh(new T.BoxGeometry(1, 1, p.thick).translate(0, 0.5, 0), [gold, gold, gold, gold, two(new T.MeshBasicMaterial({ map }), undefined, true, true), gold]);
       plate.position.set(0, p.lift, p.forward);
       plate.rotation.x = (-p.tilt_degrees * Math.PI) / 180;
       const [w, h, d] = p.foot as [number, number, number];
@@ -241,7 +245,7 @@ export class BlockRenderer {
     this.R.forceContextLoss();
   }
   /** Draws the plan into this.canvas, w × h pixels. `ss`: how many times finer it is drawn before it is made smaller. */
-  draw(p: Plan, w: number, h: number, o: { ss?: number; shadow?: number; cities?: CityStand[]; clear?: [number, number, number][] } = {}): void {
+  draw(p: Plan, w: number, h: number, o: { ss?: number; shadow?: number; cities?: CityStand[]; clear?: [number, number, number][]; pale?: Plan; spots?: PaleSpot[]; again?: boolean } = {}): void {
     const [ss, sub] = fineness(p.troops, o.ss ?? 1.5, h);
     const rt = this.finish.open(w, h, ss);
     this.aim(p.view, w, h);
@@ -251,6 +255,10 @@ export class BlockRenderer {
     const y0 = this.land.floor(x, y);
 
     const hour = this.light.set(p.light, p.air);
+    if (o.again) {
+      this.pale.set(this.finish.post.uniforms, o.pale ? this.paleLook : 0, o.spots ?? [], p.t, hour.night, w, h, ss);
+      return this.finish.draw(this.R, cam, w, h, sub, hour);
+    }
     const { dir } = hour;
     this.land.look(p.t, mpu, p.air.rain, hour.night);
     this.light.air(cam, rt.width, rt.height, wide, p.t, p.air);
@@ -285,7 +293,19 @@ export class BlockRenderer {
     this.R.render(this.scene, cam);
     const low = p.air.mist > 0 ? this.land.lowest(box) : 0;
     setWeather(this.finish.post.uniforms, p.air, hour.haze, cam, { x, y, mpu, low, deep: this.g.map ? 9000 : 90 }, p.t, !!this.g.map);
+    if (o.pale) this.drawPale(o.pale, hour, rt.width, rt.height);
+    this.pale.set(this.finish.post.uniforms, o.pale ? this.paleLook : 0, o.spots ?? [], p.t, hour.night, w, h, ss);
     this.finish.draw(this.R, cam, w, h, sub, hour);
+  }
+
+  /** What is not really there, alone and seen by the same camera, into a picture of its own. */
+  private drawPale(p: Plan, hour: Hour, w: number, h: number): void {
+    this.place(this.troops(p), p.props);
+    this.effects.draw(p.camps, hour, []);
+    this.showPortraits(p.portraits);
+    this.banners.draw(p.leaders, p.t, p.air.wind, 0);
+    const keep = new Set<T.Object3D>([this.blocks, ...Object.values(this.props), ...[...this.figures.values()].flatMap((f) => f.meshes), ...this.effects.things, ...this.plates.values(), ...this.banners.things]);
+    this.pale.draw(this.R, this.scene, this.cam, keep, w, h);
   }
 
   private place(list: Block[], props: Prop[]): void {
