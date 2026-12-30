@@ -8,6 +8,9 @@
   ],
   "hook": "Did later Romans move an embassy to look better?",
   "status": "compared",
+  "disputed_by": [
+    "livy-hannibal-turns-envoys-away"
+  ],
   "compared": {
     "hash": "86661be909b881de362c03d224c6979ea24053d75b6be2d73c4e96e01af4606d"
   }

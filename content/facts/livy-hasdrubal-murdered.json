@@ -17,6 +17,9 @@
   ],
   "hook": "Under torture the murderer looks as if he were laughing",
   "status": "compared",
+  "disputed_by": [
+    "hasdrubals-murder-told-two-ways"
+  ],
   "compared": {
     "hash": "903bfd4cdd04b17351a213b6a24314e28a9a364005415789842c77812ffa7fce"
   }

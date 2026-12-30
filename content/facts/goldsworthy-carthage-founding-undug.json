@@ -1,0 +1,18 @@
+{
+  "claim": "Goldsworthy says it is impossible to tell whether the founding legend of Carthage holds any truth: excavation has found no trace of settlement there before the very end of the eighth century, and what the Carthaginians themselves told about their beginnings is unknown",
+  "kind": "date",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p26"
+    }
+  ],
+  "when": "end of the 8th century BC",
+  "hook": "The ground of Carthage does not confirm the date of the legend",
+  "status": "compared",
+  "disputed_by": [
+    "goldsworthy-dido-and-the-ox-hide"
+  ],
+  "compared": {
+    "hash": "79d9127a339071cf74f888d0f6a5cc754141f41fdc86f91372f8a646bd32a71d"
+  }
+}

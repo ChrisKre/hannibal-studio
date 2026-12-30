@@ -13,6 +13,9 @@
   ],
   "hook": "A nine-year-old goes with the army to Spain",
   "status": "compared",
+  "disputed_by": [
+    "livy-hanno-against-the-young-hannibal"
+  ],
   "compared": {
     "hash": "98826db107714703b3df928f2c266c3fe339f9ed7e0869da24856ab550bdbe83"
   }

@@ -1,5 +1,6 @@
 /** How the effects drawn over the map are drawn, by their list (src/kits/index.ts); the others stand on the ground (ground.ts). For the page only. */
 import { drawArrow } from "./arrow/draw.ts";
+import { drawFog } from "./fog/draw.ts";
 import { drawHighlight } from "./highlight/draw.ts";
 import { KITS } from "./index.ts";
 import type { Draw, Pen } from "./kit.ts";
@@ -7,6 +8,7 @@ import { drawStrike } from "./strike/draw.ts";
 import { drawVolley } from "./volley/draw.ts";
 
 const DRAW: Record<string, Draw<any>> = {
+  fog: drawFog,
   flashes: drawStrike,
   arrows: drawArrow,
   highlights: drawHighlight,

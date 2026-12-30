@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Carthage kept a close bond with Tyre throughout its history and sent an expedition there every year to sacrifice at the temple of Melquart, even after it had grown powerful and founded colonies of its own",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p26"
+    }
+  ],
+  "when": "to 146 BC",
+  "hook": "A great power that never forgot its mother city",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "2956353544a1128b53772e2e2a7dce527c42d703dbbdd9a1d862c86e1d67c505"
+  }
+}

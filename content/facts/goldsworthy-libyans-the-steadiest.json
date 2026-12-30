@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Libyans were probably the steadiest and most disciplined part of most Carthaginian armies: their close-order foot carried long spears and round or oval shields and wore helmets and probably linen cuirasses",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p32"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "The backbone of many Carthaginian armies came from Libya",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e0325d925b6badc89fbeda0c699adea8a161ab63244daf724e0e423581a6e066"
+  }
+}

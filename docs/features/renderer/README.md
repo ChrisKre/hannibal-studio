@@ -68,7 +68,8 @@ A stage with cells above 100 m is a campaign map and is drawn by the [decided ru
 | The army stretches into a column | Yes, on the way it marches: three files, half the horse before the foot and half behind |
 | A trail behind the army, a dashed plan ahead, Hannibal in front | **The dashed plan and Hannibal, yes** ([signs with a way](../campaign-map/README.md#signs-with-a-way)). **The trail, yes** (`src/kits/trail/`, `campaign.trail` in `data/block-style.json`), behind small men; not behind blocks or an army whose number nobody knows. A look back shows the way as a glowing line; in `der-aufbruch` the army alone does |
 | Roads, villages, ports; ships by themselves; a mine | **No.** Ships a scene names are drawn |
-| Fog of not knowing, scars of battles, a realm that gains ground | **No.** A scene file has no word for the first two yet |
+| Fog of not knowing | **Yes** (`src/kits/fog/`, scene list `fog`); no film uses it yet |
+| Scars of battles, a realm that gains ground | **No.** A scene file has no word for the first yet |
 | Change to a close stage without a jump | **No** ([#262](https://github.com/ChrisKre/hannibal-studio/issues/262)) |
 
 Border blocks stand at fixed places. When the camera comes nearer, a new one grows between two others while those get shorter, so a closed row stays closed and nothing slides. Trees and cities keep their size on the picture. The realms' own names (ROMA, HISPANIA PUNICA) are left out: the decided pictures have none, and they covered the cities' names.

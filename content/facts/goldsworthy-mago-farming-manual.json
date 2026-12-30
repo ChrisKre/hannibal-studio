@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the farming manual of the Carthaginian nobleman Mago, which probably dates to the late fourth century, was translated into Greek and Latin after 146 and had a massive influence; it dealt with running a large estate worked at least partly by servile labour",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p29"
+    }
+  ],
+  "when": "probably late 4th century BC",
+  "hook": "After Carthage fell, others went on learning farming from a Carthaginian",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "fa2b3945ece2589131ff3c023e2da54b685a24be8ebd735b855abb556f087c40"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Carthage is founded, in the legend by Elissa from Tyre",
+  "facts": [
+    "goldsworthy-dido-and-the-ox-hide",
+    "goldsworthy-carthage-founding-undug"
+  ],
+  "where": {
+    "place": "carthage",
+    "sure": "stated",
+    "from": [
+      "goldsworthy-dido-and-the-ox-hide"
+    ]
+  },
+  "there": [],
+  "when": {
+    "date": {
+      "from": "814",
+      "to": "814",
+      "sure": "guessed"
+    },
+    "from": [
+      "goldsworthy-dido-and-the-ox-hide"
+    ]
+  }
+}

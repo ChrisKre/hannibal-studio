@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the Greeks won a great victory at Himera in 480 in their long contest with Carthage for Sicily, in the same year as Xerxes' defeat at Salamis, but that the Carthaginians persevered",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p28"
+    }
+  ],
+  "when": "480 BC",
+  "hook": "Carthage fought over Sicily long before Rome came",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "28b43fadc66f25566d1038c51cd5e0b1effef41bfc1ec6b2978759d277dbe535"
+  }
+}

@@ -52,8 +52,8 @@ What the owner changes is locked and the agent leaves it, as everywhere in the [
 | Arrow for a plan | `signs`: `plan`, `way` (works) | Time, words, delete (work); its points | 2 |
 | Letter or envoys on the way | `signs`: `letter`, `way` (works) | Time, words, delete (work); its points | 2 |
 | Race against each other | `signs`: `race`, two armies, the fact for the gap (works) | Time, words, delete (work) | 2 |
-| Fog | `fog`: whose view, from when, what lifts it | Time | 2 |
-| Small map in the corner | `signs`: `inset`; the frame follows the camera | Corner, time | 2 |
+| Fog | `fog`: whose view, from when, where it opens (works) | Time (works) | 2 |
+| Small map in the corner | `signs`: `inset`; the frame follows the camera (works) | Corner, time (work) | 2 |
 | Stones for days | `signs`: `days`, the march, the fact that counts them | Time | 3 |
 | Height of the way | `signs`: `profile`, the route; heights come from the map | Corner, time | 3 |
 | Several possible ways | `signs`: `ways`, each with its facts and how sure it is | Pull points, time | 3 |
@@ -80,7 +80,7 @@ A step is built for a film that needs it, and only the tools its storyboard asks
 | Step | What | First needed by |
 |---|---|---|
 | 1. The list, and signs made of words | Built ([README](README.md#signs-made-of-words)); in the editor a sign is moved, timed, reworded and deleted; on which side of its army it stands (`beside`) is open there | The Rhône half of episode 4 |
-| **2. What moves on the map** | Dashed plan, letter, race, trail and wake: built ([README](README.md#signs-with-a-way)). Left: fog, small map | The Rhône half of episode 4 |
+| **2. What moves on the map** | Dashed plan, letter, race, trail, wake, fog and small map: built ([README](README.md#signs-with-a-way)). | The Rhône half of episode 4 |
 | **3. The mountains** | Stones for days, height, possible ways, snow | The Alps, episode 4 |
 | **4. The great battles** | Swords, scars, face-off, losses, two versions, sidebar, ribbon | Cannae, episode 10 |
 | **5. The cities change sides** | Siege ring: built. Left: spreading colour, wavering city, bond, coins | Capua, episodes 11 to 17 |

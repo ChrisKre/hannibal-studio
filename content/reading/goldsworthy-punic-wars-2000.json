@@ -1635,6 +1635,258 @@
       ],
       "covered": [],
       "note": "Batch reading (#552)."
+    },
+    "p9": {
+      "date": "2026-12-30",
+      "hash": "66675e96137c8b67ef5cf20d595fb22a583f8296c16db8239a1b60fafb9df160",
+      "facts": [],
+      "covered": [],
+      "note": "Preface; nothing about the wars themselves."
+    },
+    "p10": {
+      "date": "2026-12-30",
+      "hash": "cc85c1c6893f9bbc131992de1c203b320754444627b2788e3fd5dc7bb26cb5dc",
+      "facts": [],
+      "covered": [],
+      "note": "Preface; modern books recommended (Lazenby, Walbank)."
+    },
+    "p11": {
+      "date": "2026-12-30",
+      "hash": "cf9ce4e1fc4aca8b20af1f9860984c7147d17b107f7a7eb82e348929ce6e1620",
+      "facts": [],
+      "covered": [],
+      "note": "Preface; says many battlefields cannot be located for certain and names Kromayer and Veith as the starting place."
+    },
+    "p12": {
+      "date": "2026-12-30",
+      "hash": "06f1a020d455d47af33ca6e84c9b68cbeaaaf2d38a2688c4b00702748ad74165",
+      "facts": [
+        "goldsworthy-civilians-barely-recorded"
+      ],
+      "covered": [],
+      "note": "Introduction. No endnotes. The 50,000 dead of Cannae are in the Cannae facts."
+    },
+    "p13": {
+      "date": "2026-12-30",
+      "hash": "ac93650d8e43153907c88bf8c87c952c1b2488fdd589bf911e73d4d5cad63108",
+      "facts": [
+        "goldsworthy-regulus-legend"
+      ],
+      "covered": [],
+      "note": "Introduction. No endnotes; its portraits of commanders are told in detail in later chapters."
+    },
+    "p14": {
+      "date": "2026-12-30",
+      "hash": "3fc06e7d6e9752d8871010fdd2c1e90a6299184ed241d0b4aeb59a00beb09887",
+      "facts": [],
+      "covered": [],
+      "note": "Introduction, a half page; no endnotes."
+    },
+    "p16": {
+      "date": "2026-12-30",
+      "hash": "3f42da127f268b4d4d53f43b63a63cdbba056d4dbca19e5c47060798410abb86",
+      "facts": [
+        "goldsworthy-gulf-war-commander"
+      ],
+      "covered": [
+        "goldsworthy-schlieffen"
+      ],
+      "note": "Endnote 1: Chandler on Napoleon; Liddell Hart 1930; Fuller 1954."
+    },
+    "p17": {
+      "date": "2026-12-30",
+      "hash": "876fdc93c4f4beceee0dc75ea1da2c8a5ea3974111ca7bb2e67f9e0226d67506",
+      "facts": [],
+      "covered": [],
+      "note": "Endnote 2: modern studies of the wars. About modern books, no fact written."
+    },
+    "p18": {
+      "date": "2026-12-30",
+      "hash": "8d03d63e64b2df76040a195572d813d637fe85a52ee5cafc5307b57f5be208e9",
+      "facts": [],
+      "covered": [],
+      "note": "Endnote 3: Bagnall, Peddie, Keegan. The book's own plan, no fact written."
+    },
+    "p19": {
+      "date": "2026-12-30",
+      "hash": "be30e3c7895cc1d8dedb3dd4c0f3c6d74952ef3f316329649117342520595750",
+      "facts": [
+        "goldsworthy-no-punic-account"
+      ],
+      "covered": [
+        "hoyos-sosylus-teaches-greek"
+      ],
+      "note": "Endnote 4: Nepos, Hannibal 13.3 (not in the library) for Silenus and Sosylus."
+    },
+    "p20": {
+      "date": "2026-12-30",
+      "hash": "8bf6ee8136a018d9896b9c5fbf3bc72acb175db09299ec915bbecb83055b73b9",
+      "facts": [
+        "goldsworthy-speeches-may-be-invented",
+        "goldsworthy-polybius-kind-to-the-scipios"
+      ],
+      "covered": [
+        "polybius-travels-west"
+      ],
+      "note": "No endnote on the page; note 5 follows on p21."
+    },
+    "p21": {
+      "date": "2026-12-30",
+      "hash": "98271d1f4a266a73ecc8b6ae11eeb864dc2d3fe0c5b28ae40e24903f4c93d183",
+      "facts": [
+        "goldsworthy-polybius-kind-to-the-scipios"
+      ],
+      "covered": [],
+      "note": "Endnote 5: Walbank, Commentary 1, 1-37."
+    },
+    "p22": {
+      "date": "2026-12-30",
+      "hash": "b2288c25d1bbfdcd169d92ff9a7f3da85e395cd8aa9eceb6234d93953a55b94c",
+      "facts": [
+        "goldsworthy-livy-misread-the-pikes"
+      ],
+      "covered": [],
+      "note": "Endnote 6: Walsh 1961, Luce 1977; Polybius 18.24.8-9 and Livy on Cynoscephalae (Polybius 18 is not in the library; the note's Livy reference, 34.8.13, looks like a slip for book 33)."
+    },
+    "p23": {
+      "date": "2026-12-30",
+      "hash": "f85b794d5a0e5a7f62c5ab577aa7202f16315a46ec20a2cc79364af00ee32447",
+      "facts": [
+        "goldsworthy-first-roman-histories"
+      ],
+      "covered": [
+        "lacinium-bronze-tablet"
+      ],
+      "note": "Endnote 7: Walbank 1, 26-35; Polybius 1.14-15 on Philinus and Fabius Pictor (not in the library)."
+    },
+    "p24": {
+      "date": "2026-12-30",
+      "hash": "f68f9053b278b2a38309f675da6e664090aae5e7abe931625a343a5fb42ec759",
+      "facts": [
+        "goldsworthy-numbers-easily-corrupted"
+      ],
+      "covered": [],
+      "note": "No endnotes."
+    },
+    "p25": {
+      "date": "2026-12-30",
+      "hash": "fdbc1063c12a40b01bff400466e18de6942c31ab26860803b990392bd2291d8b",
+      "facts": [],
+      "covered": [],
+      "note": "Endnote 1 (chapter 1): Toynbee 1965. The Mediterranean about 300; background, no fact written."
+    },
+    "p26": {
+      "date": "2026-12-30",
+      "hash": "fd968697a844e47983bc8c8df33cae18d1dca57f8e07e4eecbbe4ff962e2069c",
+      "facts": [
+        "goldsworthy-dido-and-the-ox-hide",
+        "goldsworthy-carthage-founding-undug",
+        "goldsworthy-carthage-honours-tyre",
+        "goldsworthy-child-sacrifice"
+      ],
+      "covered": [],
+      "note": "Endnote 2: Picard, Lancel, Ezekiel 27.12; the legend's ancient source is not named. Note 3: Polybius 31.12 for the sacrifice at Tyre (not in the library)."
+    },
+    "p27": {
+      "date": "2026-12-30",
+      "hash": "c05d7a40403d5cc8c9d24c4467fffeb1398e4f1d5719e67ac006103904b8849c",
+      "facts": [
+        "goldsworthy-child-sacrifice"
+      ],
+      "covered": [],
+      "note": "Endnote 3: Picard, Lancel. Demeter brought to Carthage in 396 left out."
+    },
+    "p28": {
+      "date": "2026-12-30",
+      "hash": "9cb42d8c892644d456ae2a19b51d9b541351a2091022f566688309a404bb6430",
+      "facts": [
+        "goldsworthy-greeks-win-at-himera",
+        "goldsworthy-agathocles-in-africa",
+        "goldsworthy-carthage-controls-the-trade"
+      ],
+      "covered": [],
+      "note": "Endnotes 4 and 5: Picard, Lancel."
+    },
+    "p29": {
+      "date": "2026-12-30",
+      "hash": "fe71a4a2c721cf20b71b0bf97bd4e298837aaed2bb57bd5e3bf2d40f65ea4d83",
+      "facts": [
+        "goldsworthy-mago-farming-manual",
+        "goldsworthy-carthage-land-in-300",
+        "goldsworthy-carthage-keeps-citizenship-close"
+      ],
+      "covered": [],
+      "note": "Endnote 6: Lancel; Diodorus 20.8.3-4 on the farms Agathocles saw (not in the library)."
+    },
+    "p30": {
+      "date": "2026-12-30",
+      "hash": "c1d3ccbe69c1a3be52565ccbcb4ad6cb3ac31e0d491a854e4657d06a514d4116",
+      "facts": [
+        "goldsworthy-suffetes-do-not-command"
+      ],
+      "covered": [],
+      "note": "Endnote 7: Picard against Lancel on the constitution. Aristotle's praise is not referenced."
+    },
+    "p31": {
+      "date": "2026-12-30",
+      "hash": "f6433990ff8aa4c9558b09f258c4e035f8569d615a93edb5344c667f114c4a56",
+      "facts": [
+        "goldsworthy-citizens-seldom-fight",
+        "goldsworthy-round-naval-harbour"
+      ],
+      "covered": [],
+      "note": "Endnote 8: Plutarch, Pyrrhus 8; Adcock. Note 9 (p32) covers the harbour: Lancel, Hurst 1979."
+    },
+    "p32": {
+      "date": "2026-12-30",
+      "hash": "e2294b4f53e42cdba70164bf152ac060d806fb1173330bd251be567665cd53e1",
+      "facts": [
+        "goldsworthy-libyans-the-steadiest",
+        "goldsworthy-numidians-without-bridle",
+        "goldsworthy-spanish-swords"
+      ],
+      "covered": [
+        "africa-spain-troop-exchange",
+        "livy-iaculatores"
+      ],
+      "note": "Endnotes 9 and 10: Polybius 3.72.3, 83.3, 84.14 on the lonchophoroi; Lazenby, Rawlings, Head. Note 11: Polybius 3.33.5-16 on the exchange of troops."
+    },
+    "p33": {
+      "date": "2026-12-30",
+      "hash": "d9393fe26d696d3f88568e9be15832af4c36993e70ae52306d397c47ffb86ef4",
+      "facts": [
+        "goldsworthy-not-just-mercenaries"
+      ],
+      "covered": [
+        "livy-castulo-strong-town",
+        "hoyos-hasdrubal-marries-a-kings-daughter",
+        "hoyos-hannibals-spanish-wife"
+      ],
+      "note": "Endnotes 11 to 13: Polybius 1.67, 1.69, 1.78, 2.7.6-11 (Autaritus' Gauls; 2.7 is not in the library); Livy 24.51.7, 29.23; Diodorus 25.12."
+    },
+    "p34": {
+      "date": "2026-12-30",
+      "hash": "a8f7a631aa498eb70c446e4b950cfc80747bd46f3b24e7da7ac22662083d9bef",
+      "facts": [
+        "goldsworthy-forest-elephants"
+      ],
+      "covered": [
+        "livy-chisel-and-mallet",
+        "crescent-line",
+        "goldsworthy-gauls-in-the-picked-column"
+      ],
+      "note": "Endnotes 14 and 15: Livy 21.11.8, 26.38; Polybius 3.114.4, 8.30.1, 5.84.2-7 (Raphia, not in the library); Scullard on elephants."
+    },
+    "p35": {
+      "date": "2026-12-30",
+      "hash": "6c319417784524ea6f205f387689fb7dd090161795a846f6d40224eb8d93009c",
+      "facts": [
+        "goldsworthy-suffetes-do-not-command",
+        "goldsworthy-failed-generals-crucified",
+        "goldsworthy-finest-punic-army"
+      ],
+      "covered": [],
+      "note": "No endnote on the page; note 16 (p36) points to the book's chapter 12, on Zama."
     }
   }
 }

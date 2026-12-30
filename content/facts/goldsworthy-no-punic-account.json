@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says no account of any part of the wars from the Carthaginian side exists: even the lost histories that favoured Carthage were written by Greeks, in Greek, so that we see the wars only through Greek or Roman eyes",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p19"
+    }
+  ],
+  "when": "264-146 BC",
+  "hook": "The losers' own version of this war is missing",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "72324eb5d07e2aa3ac3fcb54b32b05eeaac06465048567e6e0906e51b846ac99"
+  }
+}

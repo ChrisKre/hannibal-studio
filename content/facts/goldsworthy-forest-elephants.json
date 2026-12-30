@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy thinks Carthage's war elephants were probably African forest elephants, somewhat smaller than Indian ones; there is no direct evidence that they carried towers, though Polybius' account of the battle of Raphia implies that the African breed could bear the weight",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p34"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "Towers on Carthage's elephants are not proven",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "33d498aed49a531dbf2bca3d32b2809e600599f680d3db78acaab280ab15854c"
+  }
+}

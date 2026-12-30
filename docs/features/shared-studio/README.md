@@ -32,7 +32,7 @@ An effect is a folder in `src/kits/`. The engine knows none by name: the scene f
 
 **To add one:** make the folder, add its line to both lists, and an example entry to `tests/kits.test.ts`. So two series that add effects at the same time meet in those lines only. Troops belong to the renderer.
 
-In it so far: `strike` (scene list `flashes`), `arrow` (`arrows`), `highlight` (`highlights`), `smoke` (`smoke`), `volley` (`volleys`; its scenes are refused until the block look draws it, #435).
+In it so far: `strike` (scene list `flashes`), `arrow` (`arrows`), `highlight` (`highlights`), `smoke` (`smoke`), `fog` (`fog`), `volley` (`volleys`; its scenes are refused until the block look draws it, #435).
 
 **What a scene places as a group** (scene list `groups`) but is no troops has a contract of its own, `GroupKit` in `kit.ts`: its entries in the catalogue, its German names, how far trees keep clear, whether it can burn, and what it puts on the ground. To add one, make the folder and add it to `GROUP_KITS` in `index.ts`. In it so far: `camp`, and `fire` (`fire`, `blaze` with smoke). A fire inside a camp or a city sets that alight.
 

@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the army Hannibal led into Italy in 218 was probably the finest Carthage ever put into the field; he puts this down partly to Hannibal's leadership, but more to long years of hard fighting in Spain under Hamilcar, Hasdrubal and Hannibal himself",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p35"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Hannibal's army was years in the making",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e5f796dce614d685faf094e9fc1beb8c6214ff3a56c8ca705f7a4d40cead3fd5"
+  }
+}

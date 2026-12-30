@@ -1,0 +1,8 @@
+{
+  "fact": "goldsworthy-numbers-easily-corrupted",
+  "hash": "8db9530a24d0a70145302bf64116a3f0e0b2fb5f15b48c37bc589c6c964f5cdc",
+  "verdict": "supported",
+  "reason": "Page 24 gives the warning about figures even in the best sources and blames hand copying, with Roman numerals singled out.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

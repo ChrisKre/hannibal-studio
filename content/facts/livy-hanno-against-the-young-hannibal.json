@@ -17,6 +17,9 @@
   ],
   "hook": "Keep the boy at home, warns Hanno: a small fire can grow",
   "status": "compared",
+  "disputed_by": [
+    "polybius-hamilcar-crosses-with-his-son"
+  ],
   "compared": {
     "hash": "6545179096291c8b2968a03bce7b4342fcb4b3979edcd65aa640c87d2f7d0107"
   }
