@@ -18,6 +18,7 @@ export interface Dust {
 }
 /** How long a puff hangs in the air, in seconds. */
 const LIFE = 5;
+const clamp = (v: number) => Math.min(1, Math.max(0, v));
 /** Steps a second at which blocks raise dust and tread the ground. */
 const RATE = 2;
 
@@ -62,6 +63,8 @@ export function dustAt(s: Scene, on: Footing, t: number): Dust[] {
 
 /** The trodden ground of a fight is a square round its middle: cells a side, and metres. */
 const TRODDEN = { n: 768, wide: 4600 };
+/** Metres from the water's edge to where the ground can be trodden quite bare. */
+const BANK = 12;
 export interface Trodden {
   /** How bare each cell is, 0 to 1, row after row from north to south. */
   worn: Float32Array;
@@ -76,6 +79,8 @@ interface Wear {
   k: number;
   now: Float32Array;
   before: Float32Array;
+  /** How far each cell is land, 0 to 1: men in boats and rafts tread nothing bare, and the bank ends at the water. */
+  land: Float32Array;
 }
 const wears = new WeakMap<Scene, Map<number, Wear>>();
 /** The ground trodden so far by the battle that began last; null before the first one. */
@@ -90,8 +95,11 @@ export function trodden(s: Scene, on: Footing, t: number): Trodden | null {
   const mine = wears.get(s) ?? wears.set(s, new Map()).get(s)!;
   let w = mine.get(which);
   // Backwards it starts anew: the same second gives the same ground, whatever was asked for before.
-  if (!w || w.on !== on || w.k > last) mine.set(which, (w = { on, k: first - 1, now: new Float32Array(n * n), before: new Float32Array(n * n) }));
   const cell = wide / n;
+  if (!w || w.on !== on || w.k > last) {
+    const land = w?.on === on ? w.land : Float32Array.from({ length: n * n }, (_, i) => clamp(on.shore(at[0] - wide / 2 + ((i % n) + 0.5) * cell, at[1] + wide / 2 - (Math.floor(i / n) + 0.5) * cell) / BANK));
+    mine.set(which, (w = { on, k: first - 1, now: new Float32Array(n * n), before: new Float32Array(n * n), land }));
+  }
   while (w.k < last) {
     w.k++;
     w.before.set(w.now);
@@ -109,6 +117,6 @@ export function trodden(s: Scene, on: Footing, t: number): Trodden | null {
   }
   // Between two whole steps the ground wears evenly.
   const u = t * RATE - (last - 1);
-  const { now, before } = w;
-  return { worn: now.map((v, i) => before[i]! + (v - before[i]!) * u), at, n, wide };
+  const { now, before, land } = w;
+  return { worn: now.map((v, i) => land[i]! * (before[i]! + (v - before[i]!) * u)), at, n, wide };
 }
