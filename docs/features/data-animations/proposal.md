@@ -44,6 +44,17 @@ The owner chose the first episode on 30 December 2026: German places in -ow and 
 - **The count by ending is blind:** Merkenfritz and "Lauf an der Pegnitz" count too. Names doubled on the map are drawn at the larger place (Görlitz, Chemnitz, Zeitz).
 - **Counted three times alike:** 89,330 places, 3,071 in -ow or -itz, 95.3 % of them east of 11 degrees, against 48.2 % of all, in the ideas thread, in its separate check and here. The figures of the line and of Lüchow (26 of 187 within 15 km) were counted only here.
 
+### In the look "road signs at night"
+
+The owner chose [that look](../../design/episode-1-look.md) the same day. The five recommended movements were drawn in it, one minute in one run (`names-night.ts`). Still open: which of them the film uses.
+
+![One frame of each movement in the look](evidence/place-names-night.jpg)
+
+- **The colour change explains itself.** All signs start yellow, as in the street; then the endings turn round (writing becomes ground), and only then do those in -itz turn orange. Yellow and orange stay apart under simulated red, green and blue colour blindness (OKLab difference of 13 or more; 8 is the floor used).
+- **The line is a dashed road marking** and the title says "Hier wird es selten", not "Hier hört es auf": the endings go on beyond it, and it must not look like a wall. Its figures wait for a second count and stay out of the script until then.
+- **To dim signs, draw them fainter.** A dark cover over the land left bright slivers along the coast.
+- **Eight signs at the scale of the country need places set by hand:** Zeitz, Colditz and Chemnitz cover each other otherwise.
+
 ## What the clips taught
 
 - **The turn from map to chart is the strongest moment**, because the viewer sees where each value comes from. It needs an outline of one country as one piece: islands first fold into the largest part.
