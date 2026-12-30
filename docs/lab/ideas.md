@@ -40,7 +40,7 @@
 | 28 | [The men of Cannae carry a sign](#28-the-men-of-cannae-carry-a-sign) | Storytelling | S | Low | New |
 | 29 | [Weigh the bad silver](#29-weigh-the-bad-silver) | Storytelling | S | Low | New |
 | 30 | [The war runs backwards](round-3.md#the-war-runs-backwards) | Storytelling | S to M | Low | Tested for Hannibal episode 15, waits for the owner |
-| 31 | [The long shadow: an entrance for a new person](#31-the-long-shadow) | Storytelling | M | Low | Tested, waits for the owner |
+| 31 | [The long shadow: an entrance for a new person](#31-the-long-shadow) | Storytelling | M | Low | **Picked** 30 Dec 2026 for Hannibal episode 5, only for Scipio, issue #875 |
 
 ## Tested
 
@@ -131,6 +131,7 @@
 ![The rider's evening shadow is a commander's, just before his name](evidence/entrance.jpg)
 
 - **In one sentence:** a rider without a name does his deed, and in the evening his shadow grows into that of a commander over land and army; when the voice says his name, he becomes a portrait and the ribbon opens.
+- **The owner's answer,** 30 December 2026: build it, only for him ([#875](https://github.com/ChrisKre/hannibal-studio/issues/875)).
 - **Where it fits:** Hannibal episode 5, beats `sohn-ritt` and `sohn-name` of `ticinus-b`: the eighteen-year-old Scipio. The voice speaks these beats unchanged; the script already names him only after the deed.
 - **What it adds:** the viewer sees who the boy will become. The next beat, `sohn-sklave`, doubts the story, so a shadow larger than the man stands for his later fame, not for a fact of that day.
 - **Where the short name card is enough:** for everybody else. Of the 33 people the plan introduces, most come in one sentence in the middle of an argument. Hannibal, Archimedes and Masinissa are already held back by the words of their scripts. Shown twice, the shadow would mean nothing.
