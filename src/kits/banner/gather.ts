@@ -5,7 +5,7 @@
  * carry their flags to the pole or away from it and nothing jumps.
  */
 import type { Pair } from "../../scene/model.ts";
-import { type Side } from "../../scene/settings.ts";
+import { REALMS, type Side } from "../../scene/settings.ts";
 import { BANNER, COMMANDERS, type LeaderStand } from "./index.ts";
 
 /** A pennant's strip: how large it is for its cloth, and its middle's height in widths of the cloth. */
@@ -52,7 +52,7 @@ export function gather(list: readonly LeaderStand[], wide: number, lean: number,
     const foes = sideOf(a) !== sideOf(b);
     // Rome stands to the left where two share a place; two that pass through one another change sides within a short way.
     const need = (p: LeaderStand, q: LeaderStand) => p.side * BANNER.right + q.side * BANNER.left - (foes ? APART.saves * (p.side + q.side) : 0);
-    const lean0 = sideOf(a) === "rome" || sideOf(b) !== "rome" ? 1 : -1;
+    const lean0 = sideOf(a) === REALMS[1] || sideOf(b) !== REALMS[1] ? 1 : -1;
     const way = clamp(((b.x - a.x) / need(a, b) + 0.15 * lean0) / 0.15 / 2 + 0.5) * 2 - 1;
     const gap = way >= 0 ? way * need(a, b) : way * need(b, a);
     if (foes) {
