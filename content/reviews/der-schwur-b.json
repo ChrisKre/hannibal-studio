@@ -1,6 +1,6 @@
 {
   "script": "der-schwur-b",
-  "hash": "87b8eae5346198b9213a426a062b03df831dd53e65edae22f5aa829c92cfe201",
+  "hash": "098a54f6709e5d953a5d5f5839c081f2dbd97cb55d56ee050c4019db0504e0a7",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -1185,35 +1185,35 @@
       "n": 1,
       "text": "Im Lager weiß niemand von dieser Abmachung.",
       "verdict": "supported",
-      "reason": "Pol. 1.85 not knowing the terms"
+      "reason": "Polybius 1.85, Hoyos 2003 c3.5"
     },
     {
       "beat": "saege-ende",
       "n": 2,
       "text": "Die Männer sehen nur, dass ihre Anführer festgehalten werden, halten das für Verrat und greifen zu den Waffen.",
       "verdict": "supported",
-      "reason": "Pol. 1.85 perfidy, seized their arms"
+      "reason": "Polybius 1.85"
     },
     {
       "beat": "saege-ende",
       "n": 3,
       "text": "Daraufhin umstellt Hamilkar sie mit seinen Elefanten und dem ganzen Heer.",
       "verdict": "supported",
-      "reason": "Pol. 1.85 elephants and entire force"
+      "reason": "Polybius 1.85"
     },
     {
       "beat": "saege-ende",
       "n": 4,
-      "text": "Polybius zählt mehr als vierzigtausend Tote.",
+      "text": "Polybius zählt mehr als vierzigtausend Tote, auch wenn diese Zahl vielleicht zu hoch ist.",
       "verdict": "supported",
-      "reason": "Pol. 1.85 more than forty thousand"
+      "reason": "Polybius 1.85: more than forty thousand, Hoyos 2015 c6.2: may be exaggerated"
     },
     {
       "beat": "saege-ende",
       "n": 5,
       "text": "Den Ort nennt man nach seiner Form die Säge.",
       "verdict": "supported",
-      "reason": "Pol. 1.85 named from its shape"
+      "reason": "Polybius 1.85, named from its shape"
     },
     {
       "beat": "saege-sieg",

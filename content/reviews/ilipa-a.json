@@ -1,6 +1,6 @@
 {
   "script": "ilipa-a",
-  "hash": "4b64979afe406134fb973f7fd4c16f2f6c3eb20df2d0c060b7beecb94262c26e",
+  "hash": "b5c00a495fc4545921cc07b9865c500d7987389f6da449c3b18b60d3e2e46797",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -163,28 +163,35 @@
       "n": 1,
       "text": "In diesem Jahr macht er es umgekehrt.",
       "verdict": "supported",
-      "reason": "Polybius 11.20"
+      "reason": "Polybius 11.20, Hoyos 2015 c10.2"
     },
     {
       "beat": "lage-heer",
       "n": 2,
       "text": "Zusammen mit Mago, dem jüngsten Bruder Hannibals, lässt er im ganzen Süden Soldaten ausheben und zieht alle Truppen zusammen.",
       "verdict": "supported",
-      "reason": "Livy 28.12 [13], Hoyos c13.1"
+      "reason": "Livy 28.12 [13], Polybius 11.20, Hoyos 2003 c13.1"
     },
     {
       "beat": "lage-heer",
       "n": 3,
-      "text": "Bei Polybius sind es siebzigtausend Mann zu Fuß, viertausend Reiter und zweiunddreißig Elefanten, bei Livius immerhin fünfzigtausend zu Fuß.",
+      "text": "Bei Livius sind es fünfzigtausend Mann zu Fuß, und das ist wohl näher an der Wahrheit als die siebzigtausend bei Polybius.",
       "verdict": "supported",
-      "reason": "Polybius 11.20, Livy 28.12 [13]"
+      "reason": "Livy 28.12 [13], Polybius 11.20, Hoyos 2015 c10.2"
     },
     {
       "beat": "lage-heer",
       "n": 4,
+      "text": "Dazu kommen mindestens viertausend Reiter und nach Polybius zweiunddreißig Elefanten.",
+      "verdict": "supported",
+      "reason": "Polybius 11.20, Livy 28.12 [13], 'mindestens viertausend' covers both"
+    },
+    {
+      "beat": "lage-heer",
+      "n": 5,
       "text": "Karthago will die Römer damit endgültig aus Spanien vertreiben.",
       "verdict": "supported",
-      "reason": "Hoyos c13.1"
+      "reason": "Hoyos 2003 c13.1"
     },
     {
       "beat": "lage-lager",
@@ -576,21 +583,28 @@
       "n": 1,
       "text": "Die Karthager sehen dabei zu wie gebannt, und Hasdrubal unternimmt nichts.",
       "verdict": "supported",
-      "reason": "Goldsworthy p282"
+      "reason": "Goldsworthy p282, Hoyos 2015 c10.2"
     },
     {
       "beat": "angriff-starr",
       "n": 2,
-      "text": "Das klingt nach einem Fehler, aber er hat kaum eine gute Wahl.",
+      "text": "Vielleicht verpasst er hier den Sieg, denn zwischen Scipios Flügeln und seiner Mitte reißen Lücken auf, und dort könnten seine Reiter und Elefanten hineinstoßen.",
       "verdict": "supported",
-      "reason": "Goldsworthy p282-283"
+      "reason": "Hoyos 2015 c10.2"
     },
     {
       "beat": "angriff-starr",
       "n": 3,
+      "text": "Vielleicht hat er aber auch kaum eine gute Wahl.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p282-283, marked with 'vielleicht'"
+    },
+    {
+      "beat": "angriff-starr",
+      "n": 4,
       "text": "Wenn er die Libyer den Legionen in die Seite schickt, bieten sie ihre eigene Seite den Spaniern, die langsam auf sie zukommen.",
       "verdict": "supported",
-      "reason": "Goldsworthy p282-283"
+      "reason": "Goldsworthy p282-283, Livy 28.14 [14], [18]"
     },
     {
       "beat": "kampf-elefanten",

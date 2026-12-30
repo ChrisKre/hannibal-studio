@@ -1,6 +1,6 @@
 {
   "script": "zama-a",
-  "hash": "0e8af81fcd9ec13b788101b555536f165d92146bf63890fae1e26fa54d54dfad",
+  "hash": "e51456bb7d939c575fe10d27e96ea970708ad3dfbf2d8c9e9cfcbb1246cd0703",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -1045,7 +1045,7 @@
       "n": 1,
       "text": "Polybius macht ihm keinen Vorwurf, denn alles, was ein guter Feldherr tun kann, hat er getan.",
       "verdict": "supported",
-      "reason": "Polybius 15.15, 15.16"
+      "reason": "Polybius 15.15-16"
     },
     {
       "beat": "danach-urteil",
@@ -1060,6 +1060,20 @@
       "text": "So sei es Hannibal an diesem Tag gegangen.",
       "verdict": "supported",
       "reason": "Polybius 15.16"
+    },
+    {
+      "beat": "danach-urteil",
+      "n": 4,
+      "text": "Ein Historiker urteilt heute härter.",
+      "verdict": "supported",
+      "reason": "Hoyos 2015 c11.4"
+    },
+    {
+      "beat": "danach-urteil",
+      "n": 5,
+      "text": "Keine der Maßnahmen, die Polybius lobt, hat gewirkt, und so gut wie in seinen besten Jahren war Hannibal bei Zama nicht mehr.",
+      "verdict": "supported",
+      "reason": "Hoyos 2015 c11.4"
     },
     {
       "beat": "danach-vermina",

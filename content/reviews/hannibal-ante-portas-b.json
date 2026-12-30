@@ -1,6 +1,6 @@
 {
   "script": "hannibal-ante-portas-b",
-  "hash": "740473622fc6cc4eda1ce22dabbb1214eeeb1c482bd3dbb6608f6e3c05d2abf4",
+  "hash": "66b4f4472ec7774e2b2d7d87918eeec433968868a8d94c17b4d23f9a7158dc03",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -996,7 +996,14 @@
       "n": 3,
       "text": "Da ruft Hannibal einen Herold und lässt die Läden der Geldwechsler am römischen Forum zum Verkauf ausrufen.",
       "verdict": "supported",
-      "reason": "Livy 26.11 [7]"
+      "reason": "Livy 26.11 [7], Hoyos 2015 c8.8"
+    },
+    {
+      "beat": "schlacht-feld",
+      "n": 4,
+      "text": "So erzählt es zumindest Livius, und vielleicht ist es nur eine gute Geschichte.",
+      "verdict": "supported",
+      "reason": "Livy 26.11, Hoyos 2015 c8.8, the doubt is marked with 'vielleicht'"
     },
     {
       "beat": "rueck-gruende",

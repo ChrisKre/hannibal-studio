@@ -377,12 +377,14 @@
     },
     {
       "id": "schlacht-feld",
-      "text": "Die andere Nachricht ist kleiner, aber sie macht ihn wütend. In Rom hat jemand das Feld gekauft, auf dem er gerade lagert, und der Preis ist seinetwegen nicht gesunken. Da ruft Hannibal einen Herold und lässt die Läden der Geldwechsler am römischen Forum zum Verkauf ausrufen.",
+      "text": "Die andere Nachricht ist kleiner, aber sie macht ihn wütend. In Rom hat jemand das Feld gekauft, auf dem er gerade lagert, und der Preis ist seinetwegen nicht gesunken. Da ruft Hannibal einen Herold und lässt die Läden der Geldwechsler am römischen Forum zum Verkauf ausrufen. So erzählt es zumindest Livius, und vielleicht ist es nur eine gute Geschichte.",
       "see": "His own tents on a field; a buyer's hand on a contract; then a herald in the camp calling out shops",
       "facts": [
         "rome-hail-and-the-sold-field",
-        "livy-banks-of-rome-for-sale"
-      ]
+        "livy-banks-of-rome-for-sale",
+        "hoyos-sold-field-a-good-story"
+      ],
+      "says_disputed": true
     },
     {
       "id": "rueck-gruende",

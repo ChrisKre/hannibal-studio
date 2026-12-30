@@ -388,11 +388,13 @@
     },
     {
       "id": "winter-peruecken",
-      "text": "Den Kelten, bei denen er lebt, traut Hannibal allerdings selbst nicht. Er fürchtet, dass sie ihn umbringen wollen, und lässt sich Perücken machen, für junge Männer und für alte, dazu die passenden Kleider. So verkleidet er sich immer wieder neu, und selbst Vertraute erkennen ihn kaum noch.",
+      "text": "Den Kelten, bei denen er lebt, traut Hannibal allerdings selbst nicht. Polybius erzählt, dass er Angst hat, ermordet zu werden, und sich deshalb Perücken machen lässt, für junge Männer und für alte, dazu die passenden Kleider. So verkleidet er sich immer wieder neu, und selbst Vertraute erkennen ihn kaum noch. Wahrscheinlich ist das aber nur eine gute Geschichte.",
       "see": "A row of heads of hair, dark, grey, white; the same man under each of them walks through the camp",
       "facts": [
-        "hannibal-disguises"
-      ]
+        "hannibal-disguises",
+        "hoyos-wigs-story-improbable"
+      ],
+      "says_disputed": true
     },
     {
       "id": "winter-unruhe",
@@ -404,13 +406,14 @@
     },
     {
       "id": "ende-elefanten",
-      "text": "Von den siebenunddreißig Elefanten, mit denen Hannibal an der Rhone stand, lebt jetzt nur noch ein einziger. Bei Polybius sind die anderen nach der Schlacht erfroren, während Livius sieben von ihnen erst in einem Sturm auf dem Apennin sterben lässt.",
+      "text": "Von den siebenunddreißig Elefanten, mit denen Hannibal an der Rhone stand, lebt jetzt nur noch ein einziger. Bei Polybius sind die anderen nach der Schlacht erfroren, während Livius sieben von ihnen erst in einem Sturm auf dem Apennin sterben lässt. Dieser Sturm ist aber vielleicht erst später erfunden worden.",
       "see": "Thirty-seven outlines in a row; one after another goes out, until one stands alone",
       "facts": [
         "elephants-thirty-seven",
         "elephants-die-after-trebia",
         "livy-elephants-after-the-trebia",
-        "hannibal-loses-an-eye"
+        "hannibal-loses-an-eye",
+        "hoyos-winter-attacks-look-invented"
       ],
       "says_disputed": true
     },
