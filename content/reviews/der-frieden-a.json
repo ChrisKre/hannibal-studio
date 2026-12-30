@@ -1,6 +1,6 @@
 {
   "script": "der-frieden-a",
-  "hash": "da0b319caa33aa3ffb650062fd0834a3c4df47071f00fcad8e3e5ce3b3eb7db6",
+  "hash": "837ce441e70069b798258f11f3b72f50acbd1fb9469e96619f0c7de030e49fd0",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -289,42 +289,70 @@
       "n": 1,
       "text": "Gleich nebenan regiert Masinissa.",
       "verdict": "supported",
-      "reason": "Livy 30.44 [12], 34.62 [1]-[4]"
+      "reason": "Livy 30.44 [12] has Scipio confirm Masinissa in his father's kingdom with Cirta added, and Livy 34.62 and Polybius 32.2 show him disputing and seizing land bordering on Carthage's, so ruling next door is covered"
     },
     {
       "beat": "preis-masinissa",
       "n": 2,
-      "text": "Karthago soll ihm alles zurückgeben, was ihm oder seinen Vorfahren je gehört hat, Häuser, Land und Städte innerhalb von Grenzen, die man noch festlegen wird.",
+      "text": "Karthago soll ihm alles zurückgeben, was ihm oder seinen Vorfahren je gehört hat, Häuser, Land und Städte innerhalb fester Grenzen.",
       "verdict": "supported",
-      "reason": "Polybius 15.18, frontiers assigned"
+      "reason": "Polybius 15.18 says Carthage must restore to Massanissa all houses, territory and cities belonging to him or his ancestors within the frontiers assigned to him, and \"fester Grenzen\" is read as those assigned frontiers"
     },
     {
       "beat": "preis-masinissa",
       "n": 3,
-      "text": "Was das genau ist, darüber wird man noch Jahre später streiten.",
+      "text": "Wo diese Grenzen verlaufen, darüber wird man noch Jahre später streiten.",
       "verdict": "supported",
-      "reason": "Livy 34.62 [4]-[17]"
+      "reason": "Livy 34.62 [8]-[11] has both sides arguing before the senate over the limits fixed by Scipio, and Polybius 32.2 puts the quarrel after a \"long peace\", which covers \"Jahre später\", though Livy speaks of the limits of Carthaginian rule rather than of Masinissa's frontiers"
+    },
+    {
+      "beat": "preis-masinissa",
+      "n": 4,
+      "text": "Bei Polybius zieht Karthago dabei vor dem Senat in Rom immer den Kürzeren.",
+      "verdict": "supported",
+      "reason": "Polybius 32.2 says that when both parties referred the case to the Roman Senate it \"always happened that the Carthaginians got the worst of it\", and the sentence names him as the source"
+    },
+    {
+      "beat": "preis-masinissa",
+      "n": 5,
+      "text": "Mit Recht hat das nichts zu tun, schreibt er, sondern mit dem Vorteil der Römer.",
+      "verdict": "supported",
+      "reason": "Polybius 32.2 says the rulings were \"not on the merits of the case, but because the judges were convinced that such a decision was in their interests\""
     },
     {
       "beat": "rat-gisgo",
       "n": 1,
       "text": "Als die Gesandten diese Bedingungen nach Hause bringen, steht ein Mann auf und spricht dagegen.",
       "verdict": "supported",
-      "reason": "Polybius 15.19, Livy 30.37 [7]"
+      "reason": "Livy 30.37 [7] and Polybius 15.19 both have the envoys report the terms at home and a man come forward to speak against them"
     },
     {
       "beat": "rat-gisgo",
       "n": 2,
-      "text": "Bei Livius hört ihm eine Menge zu, die keine Ruhe gibt und für den Krieg doch nicht taugt.",
+      "text": "Livius nennt ihn Gisgo.",
       "verdict": "supported",
-      "reason": "Livy 30.37 [7] multitudine inquieta et inbelli"
+      "reason": "Livy 30.37 [7] names him Gisgo"
     },
     {
       "beat": "rat-gisgo",
       "n": 3,
+      "text": "Vielleicht ist es sogar derselbe, der vor Cannae so unruhig auf die vielen Römer blickte und über dessen Namen dann alle lachten.",
+      "verdict": "supported",
+      "reason": "Marked as a guess with \"vielleicht\", and Lazenby p229-230 makes the same suggestion, while Hoyos c7.7 gives the uneasy Gisco at Cannae and the joke on his name that cheered everyone up"
+    },
+    {
+      "beat": "rat-gisgo",
+      "n": 4,
+      "text": "Bei Livius hört ihm eine Menge zu, die keine Ruhe gibt und für den Krieg doch nicht taugt.",
+      "verdict": "supported",
+      "reason": "Livy 30.37 [7] says he was heard by a \"multitudine inquieta eadem et inbelli\", restless and unfit for war"
+    },
+    {
+      "beat": "rat-gisgo",
+      "n": 5,
       "text": "Weit kommt er nicht.",
       "verdict": "supported",
-      "reason": "Livy 30.37 [8], Polybius 15.19"
+      "reason": "Livy 30.37 [8] and Polybius 15.19 have Hannibal pull him down from the platform as he speaks"
     },
     {
       "beat": "rat-griff",
@@ -555,14 +583,28 @@
       "n": 1,
       "text": "Und dann bringt man die Schiffe hinaus aufs Meer, und auf Scipios Befehl werden sie verbrannt.",
       "verdict": "supported",
-      "reason": "Livy 30.43 [12]"
+      "reason": "Livy 30.43.12 says Scipio ordered the ships to be taken out to sea and burned"
     },
     {
       "beat": "vollzug-flotte",
       "n": 2,
+      "text": "Manche schreiben von fünfhundert Schiffen.",
+      "verdict": "supported",
+      "reason": "Livy 30.43.12 says \"quingentas fuisse ... quidam tradunt\", so some writers give five hundred"
+    },
+    {
+      "beat": "vollzug-flotte",
+      "n": 3,
+      "text": "Wenn das auch nur ungefähr stimmt, hätte diese Flotte im Krieg viel mehr tun können.",
+      "verdict": "supported",
+      "reason": "Lazenby p231 says that if this is anything like the truth it shows how much more the Carthaginian fleet could have done"
+    },
+    {
+      "beat": "vollzug-flotte",
+      "n": 4,
       "text": "Mit diesem Feuer endet Karthagos Macht zur See.",
       "verdict": "supported",
-      "reason": "Hoyos c15.1, end of Punic seaborne power"
+      "reason": "Hoyos c15.1 says the burning hulks symbolized the end of Punic seaborne power, which the sentence compresses without changing the meaning"
     },
     {
       "beat": "vollzug-hanno",

@@ -220,6 +220,12 @@
       "seconds": 13.149
     },
     {
+      "id": "feld-gisgo",
+      "text": "Auf Hannibals Seite, so wird erzählt, blickt ein Offizier namens Gisgo unruhig auf das riesige Heer der Römer. Eines hast du übersehen, sagt Hannibal zu ihm. So viele Männer stehen dort drüben, und kein Einziger von ihnen heißt Gisgo. Da müssen alle lachen.",
+      "spoken": "Auf Hannibals Seite, so wird erzählt, blickt ein Offizier namens Gisgo unruhig auf das riesige Heer der Römer. Eines hast du übersehen, sagt Hannibal zu ihm. So viele Männer stehen dort drüben, und kein Einziger von ihnen heißt Gisgo. Da müssen alle lachen.",
+      "seconds": 13.238
+    },
+    {
       "id": "fluss-beginn",
       "text": "Zuerst kämpfen die Leichtbewaffneten zwischen den Linien. Schon ganz am Anfang trifft ein Schleudergeschoss den Konsul Paullus und verwundet ihn schwer, aber er bleibt auf dem Feld. Dann prallen am Fluss die Reiter aufeinander.",
       "spoken": "Zuerst kämpfen die Leichtbewaffneten zwischen den Linien. Schon ganz am Anfang trifft ein Schleudergeschoss den Konsul Paullus und verwundet ihn schwer, aber er bleibt auf dem Feld. Dann prallen am Fluss die Reiter aufeinander.",
@@ -287,9 +293,9 @@
     },
     {
       "id": "falle-preis",
-      "text": "Jetzt zahlen die Römer den Preis für ihre dichte Aufstellung. Eine neue Schlachtreihe bringen sie nicht mehr zustande, also wenden sich die Männer einzeln oder in kleinen Gruppen gegen die Angreifer. Der Vormarsch bleibt stehen. Die Kelten und Iberer, die eben noch geflohen sind, sammeln sich und kehren in den Kampf zurück. Vorn, rechts und links steht nun der Feind.",
-      "spoken": "Jetzt zahlen die Römer den Preis für ihre dichte Aufstellung. Eine neue Schlachtreihe bringen sie nicht mehr zustande, also wenden sich die Männer einzeln oder in kleinen Gruppen gegen die Angreifer. Der Vormarsch bleibt stehen. Die Kelten und Iberer, die eben noch geflohen sind, sammeln sich und kehren in den Kampf zurück. Vorn, rechts und links steht nun der Feind.",
-      "seconds": 17.961
+      "text": "Jetzt zahlen die Römer den Preis für ihre dichte Aufstellung. Eine neue Schlachtreihe bringen sie nicht mehr zustande, also wenden sich die Männer einzeln oder in kleinen Gruppen gegen die Angreifer. Vermutlich trifft es hier an den Seiten gerade die Rekruten, weil die erfahrensten Soldaten in der Mitte stehen. Der Vormarsch bleibt stehen. Die Kelten und Iberer, die eben noch geflohen sind, sammeln sich und kehren in den Kampf zurück. Vorn, rechts und links steht nun der Feind.",
+      "spoken": "Jetzt zahlen die Römer den Preis für ihre dichte Aufstellung. Eine neue Schlachtreihe bringen sie nicht mehr zustande, also wenden sich die Männer einzeln oder in kleinen Gruppen gegen die Angreifer. Vermutlich trifft es hier an den Seiten gerade die Rekruten, weil die erfahrensten Soldaten in der Mitte stehen. Der Vormarsch bleibt stehen. Die Kelten und Iberer, die eben noch geflohen sind, sammeln sich und kehren in den Kampf zurück. Vorn, rechts und links steht nun der Feind.",
+      "seconds": 23.545
     },
     {
       "id": "ring-varro",

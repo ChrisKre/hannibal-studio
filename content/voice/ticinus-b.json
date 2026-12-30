@@ -35,9 +35,9 @@
     },
     {
       "id": "alpen-zahl",
-      "text": "Mit etwa fünfzigtausend Mann zu Fuß ist er aus den Pyrenäen gekommen. Jetzt sind es noch zwanzigtausend, dazu höchstens sechstausend Reiter, und mit diesem kleinen Heer will er Rom in Italien besiegen.",
-      "spoken": "Mit etwa fünfzigtausend Mann zu Fuß ist er aus den Pyrenäen gekommen. Jetzt sind es noch zwanzigtausend, dazu höchstens sechstausend Reiter, und mit diesem kleinen Heer will er Rom in Italien besiegen.",
-      "seconds": 10.073
+      "text": "Mit etwa fünfzigtausend Mann zu Fuß ist er aus den Pyrenäen gekommen. Jetzt sind es noch zwanzigtausend, dazu höchstens sechstausend Reiter. Dass so viele im Kampf gefallen sind, ist kaum zu glauben. Vermutlich sind viele davongelaufen, und zwar eher hier unten in der Ebene als oben in den Bergen. Mit diesem kleinen Heer will er Rom in Italien besiegen.",
+      "spoken": "Mit etwa fünfzigtausend Mann zu Fuß ist er aus den Pyrenäen gekommen. Jetzt sind es noch zwanzigtausend, dazu höchstens sechstausend Reiter. Dass so viele im Kampf gefallen sind, ist kaum zu glauben. Vermutlich sind viele davongelaufen, und zwar eher hier unten in der Ebene als oben in den Bergen. Mit diesem kleinen Heer will er Rom in Italien besiegen.",
+      "seconds": 18.749
     },
     {
       "id": "alpen-tauriner",
@@ -47,9 +47,9 @@
     },
     {
       "id": "alpen-stadt",
-      "text": "Hannibal schließt ihre wichtigste Stadt ein und nimmt sie nach drei Tagen. Wer sich gewehrt hat, wird getötet, und die Vorräte für den Winter bekommt vermutlich sein Heer. Die Nachbarn erschrecken darüber so sehr, dass sie sich ihm ergeben.",
-      "spoken": "Hannibal schließt ihre wichtigste Stadt ein und nimmt sie nach drei Tagen. Wer sich gewehrt hat, wird getötet, und die Vorräte für den Winter bekommt vermutlich sein Heer. Die Nachbarn erschrecken darüber so sehr, dass sie sich ihm ergeben.",
-      "seconds": 11.375
+      "text": "Hannibal schließt ihre wichtigste Stadt ein und nimmt sie nach drei Tagen. Wer sich gewehrt hat, wird getötet, und die Vorräte für den Winter bekommt vermutlich sein Heer. Wahrscheinlich soll das die Nachbarn erschrecken, solange sein eigenes Heer noch schwach ist. Und es wirkt, denn sie ergeben sich ihm.",
+      "spoken": "Hannibal schließt ihre wichtigste Stadt ein und nimmt sie nach drei Tagen. Wer sich gewehrt hat, wird getötet, und die Vorräte für den Winter bekommt vermutlich sein Heer. Wahrscheinlich soll das die Nachbarn erschrecken, solange sein eigenes Heer noch schwach ist. Und es wirkt, denn sie ergeben sich ihm.",
+      "seconds": 13.88
     },
     {
       "id": "alpen-kelten",

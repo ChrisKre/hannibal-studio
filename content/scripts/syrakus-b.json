@@ -353,11 +353,12 @@
     },
     {
       "id": "flotte-wendet",
-      "text": "Nun hängt alles an der Flotte. Karthago schickt hundertdreißig Kriegsschiffe und siebenhundert Frachter, die stärkste Flotte, die es in diesem Krieg aussendet. Marcellus hat weniger Schiffe und fährt ihr trotzdem entgegen. Mehrere Tage liegen sich beide am Kap Pachynos gegenüber und warten darauf, dass der Wind nachlässt. Als die Römer endlich auf ihn zuhalten, dreht der Admiral Bomilkar ab und segelt nach Tarent. Warum er das getan hat, weiß niemand.",
+      "text": "Nun hängt alles an der Flotte. Karthago schickt hundertdreißig Kriegsschiffe und siebenhundert Frachter, die stärkste Flotte, die es in diesem Krieg aussendet. Zum ersten Mal in diesem Krieg ist sie größer als die römische Flotte, die ihr gegenübersteht. Siegt sie deutlich, dann ist Syrakus wahrscheinlich gerettet. Marcellus fährt ihr trotzdem entgegen. Mehrere Tage liegen sich beide am Kap Pachynos gegenüber und warten darauf, dass der Wind nachlässt. Als die Römer endlich auf ihn zuhalten, dreht der Admiral Bomilkar ab und segelt nach Tarent. Warum er das getan hat, weiß niemand.",
       "see": "Off a rocky cape a horizon full of sails; the smaller red line moves first; the great fleet turns away",
       "facts": [
         "livy-bomilcar-sails-past-syracuse",
-        "hoyos-great-fleet-achieves-nothing"
+        "hoyos-great-fleet-achieves-nothing",
+        "lazenby-carthages-fleet-outnumbered-rome-once"
       ]
     },
     {

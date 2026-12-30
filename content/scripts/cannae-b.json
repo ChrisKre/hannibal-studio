@@ -369,6 +369,14 @@
       ]
     },
     {
+      "id": "feld-gisgo",
+      "text": "Auf Hannibals Seite, so wird erzählt, blickt ein Offizier namens Gisgo unruhig auf das riesige Heer der Römer. Eines hast du übersehen, sagt Hannibal zu ihm. So viele Männer stehen dort drüben, und kein Einziger von ihnen heißt Gisgo. Da müssen alle lachen.",
+      "see": "A small rise behind the Libyans; Hannibal on his horse, beside him an officer shading his eyes; the Roman lines fill the whole plain; then the officers' shoulders shake with laughter",
+      "facts": [
+        "hoyos-nobody-is-called-gisco"
+      ]
+    },
+    {
       "id": "fluss-beginn",
       "text": "Zuerst kämpfen die Leichtbewaffneten zwischen den Linien. Schon ganz am Anfang trifft ein Schleudergeschoss den Konsul Paullus und verwundet ihn schwer, aber er bleibt auf dem Feld. Dann prallen am Fluss die Reiter aufeinander.",
       "see": "Stones and javelins in the empty strip; a jolt in the consul's saddle; by the water two masses of horse close",
@@ -484,14 +492,15 @@
     },
     {
       "id": "falle-preis",
-      "text": "Jetzt zahlen die Römer den Preis für ihre dichte Aufstellung. Eine neue Schlachtreihe bringen sie nicht mehr zustande, also wenden sich die Männer einzeln oder in kleinen Gruppen gegen die Angreifer. Der Vormarsch bleibt stehen. Die Kelten und Iberer, die eben noch geflohen sind, sammeln sich und kehren in den Kampf zurück. Vorn, rechts und links steht nun der Feind.",
+      "text": "Jetzt zahlen die Römer den Preis für ihre dichte Aufstellung. Eine neue Schlachtreihe bringen sie nicht mehr zustande, also wenden sich die Männer einzeln oder in kleinen Gruppen gegen die Angreifer. Vermutlich trifft es hier an den Seiten gerade die Rekruten, weil die erfahrensten Soldaten in der Mitte stehen. Der Vormarsch bleibt stehen. Die Kelten und Iberer, die eben noch geflohen sind, sammeln sich und kehren in den Kampf zurück. Vorn, rechts und links steht nun der Feind.",
       "see": "The mass stops, its edges turn outward in small knots; the torn line in front knits together; only the rear is open",
       "facts": [
         "goldsworthy-africans-in-the-crush",
         "goldsworthy-why-so-deep",
         "cannae-encirclement",
         "goldsworthy-libyans-turn-in-order",
-        "hasdrubal-turns-on-the-rear"
+        "hasdrubal-turns-on-the-rear",
+        "lazenby-recruits-on-the-flanks-at-cannae"
       ]
     },
     {

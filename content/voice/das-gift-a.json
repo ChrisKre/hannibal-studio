@@ -35,9 +35,9 @@
     },
     {
       "id": "amt-kassen",
-      "text": "Nach ein paar Jahren fehlt das Geld für Rom. Die mächtigen Männer der Stadt schlagen vor, eine Steuer von allen Bürgern zu erheben. Da lässt sich Hannibal in eines der höchsten Ämter wählen, und er bestellt als Erstes den Beamten zu sich, der die Kasse verwaltet. Der Mann kommt nicht.",
-      "spoken": "Nach ein paar Jahren fehlt das Geld für Rom. Die mächtigen Männer der Stadt schlagen vor, eine Steuer von allen Bürgern zu erheben. Da lässt sich Hannibal in eines der höchsten Ämter wählen, und er bestellt als Erstes den Beamten zu sich, der die Kasse verwaltet. Der Mann kommt nicht.",
-      "seconds": 13.029
+      "text": "Schon im Jahr 199 ist ein Viertel des Silbers für Rom mit schlechtem Metall vermischt, und die verlegenen Gesandten müssen sich dort Geld leihen. Ein paar Jahre später fehlt das Geld erneut. Die mächtigen Männer der Stadt schlagen vor, eine Steuer von allen Bürgern zu erheben. Da lässt sich Hannibal in eines der höchsten Ämter wählen, und er bestellt als Erstes den Beamten zu sich, der die Kasse verwaltet. Der Mann kommt nicht.",
+      "spoken": "Schon im Jahr 199 ist ein Viertel des Silbers für Rom mit schlechtem Metall vermischt, und die verlegenen Gesandten müssen sich dort Geld leihen. Ein paar Jahre später fehlt das Geld erneut. Die mächtigen Männer der Stadt schlagen vor, eine Steuer von allen Bürgern zu erheben. Da lässt sich Hannibal in eines der höchsten Ämter wählen, und er bestellt als Erstes den Beamten zu sich, der die Kasse verwaltet. Der Mann kommt nicht.",
+      "seconds": 21.623
     },
     {
       "id": "amt-richter",
@@ -59,9 +59,9 @@
     },
     {
       "id": "amt-rechnung",
-      "text": "Er behält recht, denn nur fünf Jahre später kann Karthago den Römern anbieten, die gesamte restliche Summe auf einmal zu bezahlen, achttausend Talente. Daran hat er wohl seinen Anteil, doch da lebt er schon nicht mehr hier.",
-      "spoken": "Er behält recht, denn nur fünf Jahre später kann Karthago den Römern anbieten, die gesamte restliche Summe auf einmal zu bezahlen, achttausend Talente. Daran hat er wohl seinen Anteil, doch da lebt er schon nicht mehr hier.",
-      "seconds": 10.682
+      "text": "Er behält recht, denn nur fünf Jahre später kann Karthago den Römern anbieten, die gesamte restliche Summe auf einmal zu bezahlen, achttausend Talente. Rom lehnt ab, denn solange Karthago jedes Jahr zahlt, sieht jeder, wer den Krieg gewonnen hat. An dem vielen Geld hat Hannibal wohl seinen Anteil, doch da lebt er schon nicht mehr hier.",
+      "spoken": "Er behält recht, denn nur fünf Jahre später kann Karthago den Römern anbieten, die gesamte restliche Summe auf einmal zu bezahlen, achttausend Talente. Rom lehnt ab, denn solange Karthago jedes Jahr zahlt, sieht jeder, wer den Krieg gewonnen hat. An dem vielen Geld hat Hannibal wohl seinen Anteil, doch da lebt er schon nicht mehr hier.",
+      "seconds": 16.147
     },
     {
       "id": "amt-briefe",
@@ -209,9 +209,9 @@
     },
     {
       "id": "osten-side",
-      "text": "Schließlich gibt man dem größten Feldherrn seiner Zeit eine Flotte. Vor Side trifft er auf die Schiffe von Rhodos, deren Mannschaften auf dem Meer geübter sind. Hannibal bedrängt ihren Anführer hart, doch auf dem anderen Flügel verlieren die Leute des Königs, die Sieger eilen herbei, und er muss fliehen.",
-      "spoken": "Schließlich gibt man dem größten Feldherrn seiner Zeit eine Flotte. Vor Side trifft er auf die Schiffe von Rhodos, deren Mannschaften auf dem Meer geübter sind. Hannibal bedrängt ihren Anführer hart, doch auf dem anderen Flügel verlieren die Leute des Königs, die Sieger eilen herbei, und er muss fliehen.",
-      "seconds": 14.669
+      "text": "Schließlich gibt man dem größten Feldherrn seiner Zeit eine Flotte. Vor Side trifft er auf die Schiffe von Rhodos. Seine eigenen sind größer, aber die Mannschaften aus Rhodos sind auf dem Meer geübter. Hannibal bedrängt ihren Anführer hart, doch auf dem anderen Flügel verlieren die Leute des Königs, die Sieger eilen herbei, und er muss fliehen.",
+      "spoken": "Schließlich gibt man dem größten Feldherrn seiner Zeit eine Flotte. Vor Side trifft er auf die Schiffe von Rhodos. Seine eigenen sind größer, aber die Mannschaften aus Rhodos sind auf dem Meer geübter. Hannibal bedrängt ihren Anführer hart, doch auf dem anderen Flügel verlieren die Leute des Königs, die Sieger eilen herbei, und er muss fliehen.",
+      "seconds": 16.815
     },
     {
       "id": "osten-flucht",
@@ -226,6 +226,12 @@
       "seconds": 12.359
     },
     {
+      "id": "osten-schrift",
+      "text": "Einmal kämpft Hannibal sogar mit der Feder. Er schreibt auf, was ein römischer Konsul in Asien getan hat, wahrscheinlich um die Leute von Rhodos gegen Rom aufzubringen.",
+      "spoken": "Einmal kämpft Hannibal sogar mit der Feder. Er schreibt auf, was ein römischer Konsul in Asien getan hat, wahrscheinlich um die Leute von Rhodos gegen Rom aufzubringen.",
+      "seconds": 8.426
+    },
+    {
       "id": "osten-schlangen",
       "text": "Sein letzter Gastgeber ist Prusias, der König von Bithynien. Der führt einen kleinen Krieg gegen König Eumenes von Pergamon und lässt Hannibal noch einmal eine Flotte führen. Diesmal gewinnt er, denn er lässt Tonkrüge auf die feindlichen Decks schleudern, und als sie zerbrechen, kriechen Giftschlangen heraus.",
       "spoken": "Sein letzter Gastgeber ist Prusias, der König von Bithynien. Der führt einen kleinen Krieg gegen König Eumenes von Pergamon und lässt Hannibal noch einmal eine Flotte führen. Diesmal gewinnt er, denn er lässt Tonkrüge auf die feindlichen Decks schleudern, und als sie zerbrechen, kriechen Giftschlangen heraus.",
@@ -233,9 +239,9 @@
     },
     {
       "id": "ende-gesandter",
-      "text": "Im Winter kommt ein römischer Gesandter an den Hof des Prusias, und er heißt Flamininus. Vielleicht wirft er dem König vor, dass er den schlimmsten Feind Roms bei sich wohnen lässt. Vielleicht hat Prusias auch von selbst die Idee, wie er den Römern einen Gefallen tun kann, das lässt Livius offen.",
-      "spoken": "Im Winter kommt ein römischer Gesandter an den Hof des Prusias, und er heißt Flamininus. Vielleicht wirft er dem König vor, dass er den schlimmsten Feind Roms bei sich wohnen lässt. Vielleicht hat Prusias auch von selbst die Idee, wie er den Römern einen Gefallen tun kann, das lässt Livius offen.",
-      "seconds": 13.486
+      "text": "Im Winter kommt ein römischer Gesandter an den Hof des Prusias, und er heißt Flamininus. Vielleicht wirft er dem König vor, dass er den schlimmsten Feind Roms bei sich wohnen lässt. Vielleicht hat Prusias auch von selbst die Idee, wie er den Römern einen Gefallen tun kann, das lässt Livius offen. Bei zwei anderen Schriftstellern ist der Gesandte wegen etwas anderem gekommen und betreibt Hannibals Tod auf eigene Faust.",
+      "spoken": "Im Winter kommt ein römischer Gesandter an den Hof des Prusias, und er heißt Flamininus. Vielleicht wirft er dem König vor, dass er den schlimmsten Feind Roms bei sich wohnen lässt. Vielleicht hat Prusias auch von selbst die Idee, wie er den Römern einen Gefallen tun kann, das lässt Livius offen. Bei zwei anderen Schriftstellern ist der Gesandte wegen etwas anderem gekommen und betreibt Hannibals Tod auf eigene Faust.",
+      "seconds": 20.069
     },
     {
       "id": "ende-ausgaenge",
@@ -256,16 +262,28 @@
       "seconds": 13.368
     },
     {
+      "id": "ende-buch",
+      "text": "Auch Scipio lässt man zu Hause nicht in Ruhe. Im Senat verlangt jemand eine Abrechnung über das Geld, das König Antiochos gezahlt hat. Scipio lässt seinen Bruder das Rechnungsbuch holen und zerreißt es vor aller Augen. Nach dreitausend Talenten fragt ihr, sagt er, aber nicht danach, durch wen fünfzehntausend in eure Schatzkammer gekommen sind.",
+      "spoken": "Auch Scipio lässt man zu Hause nicht in Ruhe. Im Senat verlangt jemand eine Abrechnung über das Geld, das König Antiochos gezahlt hat. Scipio lässt seinen Bruder das Rechnungsbuch holen und zerreißt es vor aller Augen. Nach dreitausend Talenten fragt ihr, sagt er, aber nicht danach, durch wen fünfzehntausend in eure Schatzkammer gekommen sind.",
+      "seconds": 17.853
+    },
+    {
       "id": "ende-scipio",
-      "text": "Auch Scipio ist nicht zu Hause gestorben. Weil man ihn in Rom angeklagt hatte, war er fortgegangen, und er wollte nicht einmal dort begraben werden. Manche schreiben, er sei im selben Jahr gestorben wie Hannibal. Livius widerspricht, doch vielleicht lagen zwischen den beiden wirklich nur ein paar Monate.",
-      "spoken": "Auch Scipio ist nicht zu Hause gestorben. Weil man ihn in Rom angeklagt hatte, war er fortgegangen, und er wollte nicht einmal dort begraben werden. Manche schreiben, er sei im selben Jahr gestorben wie Hannibal. Livius widerspricht, doch vielleicht lagen zwischen den beiden wirklich nur ein paar Monate.",
-      "seconds": 14.391
+      "text": "Man klagt ihn auch vor dem Volk an. Es gehört sich nicht für euch, antwortet er, Vorwürfe gegen einen Mann zu hören, dem seine Ankläger verdanken, dass sie überhaupt reden können. Bei Polybius gehen die Leute danach einfach nach Hause, aber gewonnen hat er damit wohl nicht. Er verlässt Rom, und er will nicht einmal dort begraben werden. Manche schreiben, er sei im selben Jahr gestorben wie Hannibal. Livius widerspricht, doch vielleicht lagen zwischen den beiden wirklich nur ein paar Monate.",
+      "spoken": "Man klagt ihn auch vor dem Volk an. Es gehört sich nicht für euch, antwortet er, Vorwürfe gegen einen Mann zu hören, dem seine Ankläger verdanken, dass sie überhaupt reden können. Bei Polybius gehen die Leute danach einfach nach Hause, aber gewonnen hat er damit wohl nicht. Er verlässt Rom, und er will nicht einmal dort begraben werden. Manche schreiben, er sei im selben Jahr gestorben wie Hannibal. Livius widerspricht, doch vielleicht lagen zwischen den beiden wirklich nur ein paar Monate.",
+      "seconds": 23.389
     },
     {
       "id": "ende-grab",
       "text": "Hannibal begrub man in der Nähe seines Hauses. Viel später ließ ein römischer Kaiser das Grab in weißem Marmor erneuern. Es war Septimius Severus, und er kam aus Afrika wie Hannibal.",
       "spoken": "Hannibal begrub man in der Nähe seines Hauses. Viel später ließ ein römischer Kaiser das Grab in weißem Marmor erneuern. Es war Septimius Severus, und er kam aus Afrika wie Hannibal.",
       "seconds": 10.588
+    },
+    {
+      "id": "ende-viertel",
+      "text": "In Karthago entstand in diesen Jahren ein neues Viertel mit Läden und Wohnungen. Vielleicht konnte die Stadt es bauen, weil Hannibal ihre Kassen in Ordnung gebracht hatte. Später wurde es zerstört, aber unter römischem Schutt blieb es erhalten, und heute nennt man es das Hannibal-Viertel.",
+      "spoken": "In Karthago entstand in diesen Jahren ein neues Viertel mit Läden und Wohnungen. Vielleicht konnte die Stadt es bauen, weil Hannibal ihre Kassen in Ordnung gebracht hatte. Später wurde es zerstört, aber unter römischem Schutt blieb es erhalten, und heute nennt man es das Hannibal-Viertel.",
+      "seconds": 13.916
     },
     {
       "id": "ende-frage",

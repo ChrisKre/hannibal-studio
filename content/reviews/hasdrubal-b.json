@@ -1,6 +1,6 @@
 {
   "script": "hasdrubal-b",
-  "hash": "fb46ee9c20ccf16d77c035dd8ae2b1394709fcae78f88ee95c94b5b0ea77169d",
+  "hash": "77d9a005485a531cb7204ec3b854622a09d0e45e27d6211cf3bbb4a11c1cdde9",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -1052,21 +1052,28 @@
       "n": 1,
       "text": "In Rom feiern die beiden Konsuln, die einmal Feinde waren, zusammen einen einzigen Triumph.",
       "verdict": "supported",
-      "reason": "supported in the second check, no objection"
+      "reason": "Livy 28.9.9-11 has the consuls agree not to separate the triumph and hold it jointly, and Livy 27.35.7-9 gives their earlier enmity"
     },
     {
       "beat": "ende-triumph",
       "n": 2,
-      "text": "Livius fährt im Wagen, und Nero reitet ohne seine Soldaten, weil sie noch immer Hannibal bewachen.",
+      "text": "Es ist der erste, den Rom in diesem Krieg für einen Sieg erlaubt.",
       "verdict": "supported",
-      "reason": "supported in the second check, no objection"
+      "reason": "Lazenby p191 calls it the first triumph allowed to any general for a victory in this war"
     },
     {
       "beat": "ende-triumph",
       "n": 3,
+      "text": "Livius fährt im Wagen, und Nero reitet ohne seine Soldaten, weil sie noch immer Hannibal bewachen.",
+      "verdict": "supported",
+      "reason": "Livy 28.9.10 has Livius in the four-horse chariot and Nero on horseback without soldiers, and 28.9.3 says Nero's legions were kept in the province facing Hannibal"
+    },
+    {
+      "beat": "ende-triumph",
+      "n": 4,
       "text": "Aber die Leute auf der Straße reden vor allem von Nero.",
       "verdict": "supported",
-      "reason": "supported in the second check, no objection"
+      "reason": "Livy 28.9.11-15 reports the spectators' talk in praise of Nero, which followed him to the Capitol"
     },
     {
       "beat": "ende-bruttium",
