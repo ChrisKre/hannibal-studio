@@ -210,12 +210,15 @@
     },
     {
       "id": "koenig-tafel",
-      "text": "Er sei gar nicht zu einzelnen Leuten geschickt worden, steht darauf, sondern zum ganzen Rat. Jetzt ist der ganze Rat verdächtig. Karthago streitet, und Masinissa nutzt es sofort aus. Er fällt in einen fruchtbaren Küstenstreifen ein, der Karthago gehört. Rom schickt zwar Scipio, um zu schlichten, aber der lässt den Streit offen, und das passt den Römern gut.",
+      "text": "Er sei gar nicht zu einzelnen Leuten geschickt worden, steht darauf, sondern zum ganzen Rat. Jetzt ist der ganze Rat verdächtig. Karthago streitet, und Masinissa nutzt es sofort aus. Er fällt in einen fruchtbaren Küstenstreifen ein, der Karthago gehört. So erzählt es Livius, doch vielleicht geschah dieser Überfall in Wahrheit erst etwa dreißig Jahre später. Rom schickt zwar Scipio, um zu schlichten, aber der lässt den Streit offen, und das passt den Römern gut.",
       "see": "Morning: officials read the tablet, look at each other sideways; on the map Numidian riders seep over the dotted border to the coast; Scipio on a hill between two parties turns his horse away",
       "facts": [
         "livy-aristos-notice",
-        "livy-masinissa-takes-the-emporia"
-      ]
+        "livy-masinissa-takes-the-emporia",
+        "walbank-emporia-quarrel-dated-too-early",
+        "polybius-masinissa-gets-the-emporia"
+      ],
+      "says_disputed": true
     },
     {
       "id": "koenig-ephesos",
@@ -371,11 +374,12 @@
     },
     {
       "id": "ende-scipio",
-      "text": "Auch Scipio ist nicht zu Hause gestorben. In Rom hatte man ihn angeklagt, worauf er fortging und wollte nicht einmal dort begraben werden. Manche schreiben, er sei im selben Jahr gestorben wie Hannibal, doch Livius rechnet nach und widerspricht.",
+      "text": "Auch Scipio ist nicht zu Hause gestorben. Weil man ihn in Rom angeklagt hatte, war er fortgegangen, und er wollte nicht einmal dort begraben werden. Manche schreiben, er sei im selben Jahr gestorben wie Hannibal. Livius widerspricht, doch vielleicht lagen zwischen den beiden wirklich nur ein paar Monate.",
       "see": "Two graves, one by the sea in Italy, one on a hill in the north; the same evening light moves from one to the other",
       "facts": [
         "livy-hannibal-and-scipio-same-year-disputed",
-        "livy-hannibals-last-words"
+        "livy-hannibals-last-words",
+        "walbank-scipio-and-hannibal-died-months-apart"
       ],
       "says_disputed": true
     },

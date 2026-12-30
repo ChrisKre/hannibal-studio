@@ -1,6 +1,6 @@
 {
   "script": "fabius-b",
-  "hash": "8abac6ec497d6dfe2d81651904653d23a94eb17acf6f649938e86529e3ab58d8",
+  "hash": "a0f315c32e4206cb3d5512ce5d77d5ada6b5436eb96021830d1391d1be949eb0",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -338,7 +338,7 @@
       "n": 2,
       "text": "Er will nach Casinum, spricht den Namen aber so aus, dass sein Führer Casilinum versteht und das Heer in die falsche Gegend bringt.",
       "verdict": "supported",
-      "reason": "Livy 22.13 [5]-[6]"
+      "reason": "Livy 22.13 [5]-[6], [8]"
     },
     {
       "beat": "ebene-casinum",
@@ -346,6 +346,13 @@
       "text": "Dafür lässt Hannibal den Führer auspeitschen und ans Kreuz schlagen.",
       "verdict": "supported",
       "reason": "Livy 22.13 [9]"
+    },
+    {
+      "beat": "ebene-casinum",
+      "n": 4,
+      "text": "Aber an dieser schönen Geschichte stimmt etwas nicht, denn die Orte, die Livius auf dem Weg nennt, liegen in ganz verschiedenen Richtungen.",
+      "verdict": "supported",
+      "reason": "Lazenby p69: something is wrong with the story, the places lie in different directions"
     },
     {
       "beat": "ebene-brand",

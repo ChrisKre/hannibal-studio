@@ -441,12 +441,14 @@
     },
     {
       "id": "zama-ende",
-      "text": "An diesem Tag fallen mehr als zwanzigtausend von Hannibals Männern, und fast ebenso viele werden gefangen. Rom hat etwas mehr als fünfzehnhundert Tote, und von den achtzig Elefanten nimmt man ihm noch elf ab.",
+      "text": "Bei Polybius fallen an diesem Tag mehr als zwanzigtausend von Hannibals Männern, und fast ebenso viele werden gefangen. Rom verliert bei ihm etwas mehr als fünfzehnhundert Mann. Appian nennt zweitausendfünfhundert und bei Masinissa noch etwas mehr, und das ist vielleicht näher an der Wahrheit. Von den achtzig Elefanten nimmt man Hannibal noch elf ab.",
       "see": "Dusk over the plain; standards are piled in a heap; eleven elephants on ropes walk through the Roman camp",
       "facts": [
         "zama-losses",
-        "livy-booty-of-zama"
-      ]
+        "livy-booty-of-zama",
+        "lazenby-appians-zama-losses"
+      ],
+      "says_disputed": true
     },
     {
       "id": "danach-ort",

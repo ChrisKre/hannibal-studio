@@ -1,6 +1,6 @@
 {
   "script": "der-weg-nach-cannae-b",
-  "hash": "8e5f79876f20f19a7fa26889a551d2622baac2a0ff5a6303317c7c3deacceac1",
+  "hash": "47d07c3dc3fbe2d2e0ef3e1cc926113043e1c06427085553edca2b43c49d021d",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -982,28 +982,28 @@
       "n": 1,
       "text": "Der Senat will die Entscheidung, und Hannibal will sie auch.",
       "verdict": "supported",
-      "reason": "Polybius 3.107 Senate resolves battle, Hannibal wants to force it"
+      "reason": "Polybius 3.107, 3.108"
     },
     {
       "beat": "ende-wechsel",
       "n": 2,
-      "text": "Über den Ort aber streiten die beiden Konsuln, und keiner von ihnen steht über dem anderen.",
+      "text": "Über den Ort aber streiten die beiden Konsuln, so wird es jedenfalls später erzählt, und keiner von ihnen steht über dem anderen.",
       "verdict": "supported",
-      "reason": "Polybius 3.110 dispute over ground, command shared by turns"
+      "reason": "Polybius 3.110, Lazenby p75 and p77 for the reservation"
     },
     {
       "beat": "ende-wechsel",
       "n": 3,
       "text": "Wenn beide beim Heer sind, führt jeder es abwechselnd einen Tag lang.",
       "verdict": "supported",
-      "reason": "Polybius 3.110 command alternates daily when both present"
+      "reason": "Polybius 3.110, Lazenby p77"
     },
     {
       "beat": "ende-wechsel",
       "n": 4,
       "text": "Morgen ist Varro an der Reihe.",
       "verdict": "supported",
-      "reason": "Polybius 3.110 [4] next day is Terentius' turn"
+      "reason": "Polybius 3.110, Lazenby p77"
     }
   ]
 }

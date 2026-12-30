@@ -59,13 +59,15 @@
     },
     {
       "id": "angst-mauern",
-      "text": "Zwei Dinge retten die Stadt. Das eine sind ihre Mauern, an denen schon andere Feinde gescheitert sind und die auch Scipio lange aufhalten würden. Das andere ist, dass Scipio die Zeit fehlt. Er muss fürchten, dass ein Nachfolger aus Rom kommt und den Ruhm für einen Krieg erntet, den er gewonnen hat.",
+      "text": "Zwei Dinge retten die Stadt. Das eine sind ihre Mauern, an denen schon andere Feinde gescheitert sind und die auch Scipio lange aufhalten würden. Das andere ist die Zeit. Bei Livius fürchtet Scipio, dass ein Nachfolger aus Rom kommt und den Ruhm für einen Krieg erntet, den er gewonnen hat. Ob diese Gefahr wirklich bestand, ist aber umstritten.",
       "see": "The triple wall of Carthage from the attacker's side, very high; cut to Rome: a man tries on the red cloak of a general",
       "facts": [
         "livy-why-carthage-is-spared",
         "hoyos-why-the-peace-was-not-worse",
-        "livy-a-consul-wants-the-glory"
-      ]
+        "livy-a-consul-wants-the-glory",
+        "lazenby-why-scipio-made-peace"
+      ],
+      "says_disputed": true
     },
     {
       "id": "angst-dritter",

@@ -144,11 +144,12 @@
     },
     {
       "id": "ebene-casinum",
-      "text": "Bei Livius ist Hannibal in dieser Ebene allerdings nur durch einen Irrtum. Er will nach Casinum, spricht den Namen aber so aus, dass sein Führer Casilinum versteht und das Heer in die falsche Gegend bringt. Dafür lässt Hannibal den Führer auspeitschen und ans Kreuz schlagen.",
+      "text": "Bei Livius ist Hannibal in dieser Ebene allerdings nur durch einen Irrtum. Er will nach Casinum, spricht den Namen aber so aus, dass sein Führer Casilinum versteht und das Heer in die falsche Gegend bringt. Dafür lässt Hannibal den Führer auspeitschen und ans Kreuz schlagen. Aber an dieser schönen Geschichte stimmt etwas nicht, denn die Orte, die Livius auf dem Weg nennt, liegen in ganz verschiedenen Richtungen.",
       "see": "Two place names on the map, almost the same; a man points down the wrong road",
       "facts": [
         "livy-casinum-casilinum",
-        "hannibal-aims-at-capua-plains"
+        "hannibal-aims-at-capua-plains",
+        "lazenby-casinum-story-does-not-fit"
       ],
       "says_disputed": true
     },

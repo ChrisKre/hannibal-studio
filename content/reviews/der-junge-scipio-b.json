@@ -1,6 +1,6 @@
 {
   "script": "der-junge-scipio-b",
-  "hash": "bac57c8957d1fa5a9adeb91b48f4caf450baa6fc55e35346149ca1e2d8b0a085",
+  "hash": "18795701dfc7fece965da4d16dd4c3b4e366d00de22de2347397ed7c9632c514",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -532,30 +532,37 @@
     {
       "beat": "goetter-name",
       "n": 1,
-      "text": "Vielleicht hatte der Senat sich ohnehin längst für ihn entschieden, und die Wahl sollte das nur noch bestätigen.",
+      "text": "So erzählt es Livius, aber eine solche Wahl ist kaum zu glauben.",
       "verdict": "supported",
-      "reason": "supported in the second check, no objection"
+      "reason": "Lazenby p133, Goldsworthy p270, for the election only"
     },
     {
       "beat": "goetter-name",
       "n": 2,
-      "text": "Einen guten Grund für gerade diesen Mann gab es jedenfalls.",
+      "text": "Wahrscheinlich hatte der Senat sich schon vorher für Scipio entschieden, und das Volk sollte das nur noch bestätigen.",
       "verdict": "supported",
-      "reason": "supported in the second check, no objection"
+      "reason": "Lazenby p133, Goldsworthy p270, marked with 'wahrscheinlich'"
     },
     {
       "beat": "goetter-name",
       "n": 3,
-      "text": "Die Völker Spaniens folgen eher einzelnen Anführern als fremden Staaten.",
+      "text": "Einen guten Grund für gerade diesen Mann gab es jedenfalls.",
       "verdict": "supported",
-      "reason": "supported in the second check, no objection"
+      "reason": "Goldsworthy p270"
     },
     {
       "beat": "goetter-name",
       "n": 4,
+      "text": "Die Völker Spaniens folgen eher einzelnen Anführern als fremden Staaten.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p270"
+    },
+    {
+      "beat": "goetter-name",
+      "n": 5,
       "text": "Manche waren seinem Vater und seinem Onkel gefolgt, und der Name Scipio könnte sie zurückholen.",
       "verdict": "supported",
-      "reason": "supported in the second check, no objection"
+      "reason": "Goldsworthy p270-271"
     },
     {
       "beat": "landung-heer",
