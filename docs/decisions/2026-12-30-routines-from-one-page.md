@@ -1,6 +1,6 @@
 # 30 December 2026: the scheduled runs take their instructions from one page
 
-The owner wanted the routines of the other projects in the project Quality_Manager. Read and Verify need the private library, which lies in the Hannibal project's files. Asked how to bring them under one roof, he first chose "Control them from here" ([#815](https://github.com/ChrisKre/hannibal-studio/issues/815)).
+The owner wanted the routines of the other projects in the project Quality_Manager. Read and Verify need the private library, which lies in the Hannibal project's files. Asked how to bring them under one roof, he first chose "Control them from here", then "Move the three that need no books" ([#815](https://github.com/ChrisKre/hannibal-studio/issues/815)).
 
 | Decision | Why |
 |---|---|
