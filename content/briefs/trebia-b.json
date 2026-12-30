@@ -11,7 +11,10 @@
       "answers": []
     }
   ],
-  "approved": null,
+  "approved": {
+    "version": 1,
+    "at": "2026-12-30T21:28:49Z"
+  },
   "ideas": [
     {
       "id": "rain-before-the-trebia",
@@ -62,7 +65,7 @@
     ],
     "theme": "Block style, signs in the medieval book. No drawn scene: the sickbed and the wigs are told by portraits and small men.",
     "light": "The low sun before the day of battle; on that day grey light and snow, and the only warm light is at Hannibal's fires. Given by a source: the evening and night of Mago, the first light of the Numidians, the night of the rafts. Everything else is assumed and marked on its card.",
-    "counters": "Small men everywhere. On the plain one block stands for about 2,000 men, so that the picture shows it at once: red has more foot, green has more horse.",
+    "counters": "Small men everywhere. On the plain one unit stands for about 2,000 men, so that the picture shows it at once: red has more foot, green has more horse.",
     "standards": "Hannibal and the elder Scipio with portraits. Mago needs one; he comes back in later episodes. Sempronius is only a name so far.",
     "effects": "One fight that decides something: from the first stones to the river, 90 seconds and more with little speech. The skirmish over the booty stays under 20. The brook is in the picture from the second beat on, and nobody points at it until plan-bach.",
     "needs": [
@@ -128,8 +131,7 @@
         "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
         "Nobody is named: no sign, no portrait",
         "Cannot be drawn yet: men who wade up to the breast",
-        "Cannot be drawn yet: a river in flood: wide, fast and brown",
-        "Cannot be drawn yet: falling snow over a grey field"
+        "Cannot be drawn yet: a river in flood: wide, fast and brown"
       ],
       "words": [],
       "sound": "Water, wind, no voices",
@@ -159,6 +161,11 @@
           "facts": [
             "numidians-lure-the-romans-out"
           ]
+        },
+        {
+          "element": "Snow lying on the ground",
+          "tag": "assumed",
+          "why": "The sources name snow and cold (trebia-mid-winter), not how much of it lay; on white ground the men stand out"
         }
       ],
       "changed_in": 1
@@ -232,8 +239,7 @@
       },
       "effects": [
         "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
-        "The brook is in the picture, but neither light nor voice points to it",
-        "Cannot be drawn yet: falling snow over a grey field"
+        "The brook is in the picture, but neither light nor voice points to it"
       ],
       "words": [],
       "sources": [
@@ -274,6 +280,11 @@
           "element": "The course of the brook",
           "tag": "invented",
           "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
+        },
+        {
+          "element": "Snow lying on the ground",
+          "tag": "assumed",
+          "why": "The sources name snow and cold (trebia-mid-winter), not how much of it lay; on white ground the men stand out"
         }
       ],
       "changed_in": 1
@@ -461,7 +472,7 @@
         "end": "The same: the camera stands still",
         "why": "One place, one view, no cut inside the scene"
       },
-      "happens": "The red blocks of both consuls stand in one row. Behind them the way to the south lies empty. On the other bank the blue lights round Hannibal flicker.",
+      "happens": "The red men of both consuls stand in one row. Behind them the way to the south lies empty. On the other bank the blue lights round Hannibal flicker.",
       "layers": [
         "ground",
         "rivers",
@@ -522,7 +533,7 @@
       },
       "effects": [
         "Weather: clear",
-        "The light goes over the empty land behind the legions, then to the blue blocks"
+        "The light goes over the empty land behind the legions, then to the blue men"
       ],
       "words": [
         "Name: 'Trebia'"
@@ -1325,7 +1336,7 @@
         "end": "The same: the camera stands still",
         "why": "One place, one view, no cut inside the scene"
       },
-      "happens": "The answer of the other camp: red blocks step out of it, one after another, until the space between the camps is full. A smaller green shadow of Hannibal's foot lies beside them.",
+      "happens": "The answer of the other camp: red men step out of it, one after another, until the space between the camps is full. A smaller green shadow of Hannibal's foot lies beside them.",
       "layers": [
         "ground",
         "rivers",
@@ -2138,10 +2149,9 @@
         ]
       },
       "effects": [
-        "Weather: heavy rain; the water of the night swells the river (trebia-mid-winter)",
+        "Weather: heavy rain; the water of the night swells the river (rain-swells-the-trebia-in-the-night)",
         "Idea #842: the water takes hours to the ford; the water rises there only in the morning",
-        "Cannot be drawn yet: rain that runs down the valleys to the ford (#842)",
-        "Cannot be drawn yet: falling rain"
+        "Cannot be drawn yet: rain that runs down the valleys to the ford (#842)"
       ],
       "words": [
         "Label: 'Mago'",
@@ -2149,6 +2159,13 @@
       ],
       "sound": "Rain, for a while nothing else",
       "sources": [
+        {
+          "element": "Rain in the night",
+          "tag": "fact",
+          "facts": [
+            "rain-swells-the-trebia-in-the-night"
+          ]
+        },
         {
           "element": "mago: Into the brook",
           "tag": "fact",
@@ -2186,9 +2203,9 @@
           "why": "The lab reckoned half of the water needs up to 9 hours to the ford; hours of rain and speed are assumed"
         },
         {
-          "element": "Rain in the hills",
+          "element": "Water that runs down the valleys",
           "tag": "assumed",
-          "why": "Polybius 3.72 is said to name the high ground; a fact for it is still missing"
+          "why": "Backed are rain in the night above the camps and a river up to the men's chests; Polybius does not name hills, so the threads in the valleys are a small guess"
         }
       ],
       "changed_in": 1
@@ -2254,8 +2271,7 @@
         ]
       },
       "effects": [
-        "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
-        "Cannot be drawn yet: falling snow over a grey field"
+        "Weather: snow falls, grey light, very cold (trebia-mid-winter)"
       ],
       "words": [
         "Label: 'Numider'"
@@ -2294,6 +2310,11 @@
           "facts": [
             "mago-hidden-by-the-stream"
           ]
+        },
+        {
+          "element": "Snow lying on the ground",
+          "tag": "assumed",
+          "why": "The sources name snow and cold (trebia-mid-winter), not how much of it lay; on white ground the men stand out"
         }
       ],
       "changed_in": 1
@@ -2374,8 +2395,7 @@
       "effects": [
         "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
         "They start fast and get slower",
-        "Cannot be drawn yet: full pots left on the fires",
-        "Cannot be drawn yet: falling snow over a grey field"
+        "Cannot be drawn yet: full pots left on the fires"
       ],
       "words": [],
       "sources": [
@@ -2411,6 +2431,11 @@
           "element": "The places of the camps",
           "tag": "assumed",
           "why": "Scipio's near Rivergaro, as Goldsworthy thinks; Sempronius beside him, Hannibal's in the plain"
+        },
+        {
+          "element": "Snow lying on the ground",
+          "tag": "assumed",
+          "why": "The sources name snow and cold (trebia-mid-winter), not how much of it lay; on white ground the men stand out"
         }
       ],
       "changed_in": 1
@@ -2469,8 +2494,7 @@
         "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
         "The threads of light from the night arrive in the river here (idea #842)",
         "Cannot be drawn yet: men who wade up to the breast",
-        "Cannot be drawn yet: a river in flood: wide, fast and brown",
-        "Cannot be drawn yet: falling snow over a grey field"
+        "Cannot be drawn yet: a river in flood: wide, fast and brown"
       ],
       "words": [
         "Label: 'Die Trebia steigt'"
@@ -2495,6 +2519,11 @@
           "element": "The plain and the place of the ford",
           "tag": "assumed",
           "why": "Goldsworthy puts Scipio's camp near Rivergaro and the plain west of the river; the exact field is ours"
+        },
+        {
+          "element": "Snow lying on the ground",
+          "tag": "assumed",
+          "why": "The sources name snow and cold (trebia-mid-winter), not how much of it lay; on white ground the men stand out"
         }
       ],
       "changed_in": 1
@@ -2551,8 +2580,7 @@
       "effects": [
         "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
         "Cannot be drawn yet: men who wade up to the breast",
-        "Cannot be drawn yet: men who shiver and drop their weapons",
-        "Cannot be drawn yet: falling snow over a grey field"
+        "Cannot be drawn yet: men who shiver and drop their weapons"
       ],
       "words": [],
       "sound": "Wind, coughing",
@@ -2575,6 +2603,11 @@
           "element": "The plain and the place of the ford",
           "tag": "assumed",
           "why": "Goldsworthy puts Scipio's camp near Rivergaro and the plain west of the river; the exact field is ours"
+        },
+        {
+          "element": "Snow lying on the ground",
+          "tag": "assumed",
+          "why": "The sources name snow and cold (trebia-mid-winter), not how much of it lay; on white ground the men stand out"
         }
       ],
       "changed_in": 1
@@ -2652,8 +2685,7 @@
       "effects": [
         "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
         "The only warm light in the picture is his",
-        "Cannot be drawn yet: men who sit, eat and rub themselves with oil",
-        "Cannot be drawn yet: falling snow over a grey field"
+        "Cannot be drawn yet: men who sit, eat and rub themselves with oil"
       ],
       "words": [],
       "sound": "Fire, quiet voices",
@@ -2695,6 +2727,11 @@
           "element": "The course of the brook",
           "tag": "invented",
           "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
+        },
+        {
+          "element": "Snow lying on the ground",
+          "tag": "assumed",
+          "why": "The sources name snow and cold (trebia-mid-winter), not how much of it lay; on white ground the men stand out"
         }
       ],
       "changed_in": 1
@@ -2771,8 +2808,7 @@
       },
       "effects": [
         "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
-        "Cannot be drawn yet: a pale memory of episode 1 laid over the picture",
-        "Cannot be drawn yet: falling snow over a grey field"
+        "Cannot be drawn yet: a pale memory of episode 1 laid over the picture"
       ],
       "words": [
         "Word on the map: 'Der Fluss im Rücken'"
@@ -2817,6 +2853,11 @@
           "facts": [
             "polybius-battle-on-the-tagus"
           ]
+        },
+        {
+          "element": "Snow lying on the ground",
+          "tag": "assumed",
+          "why": "The sources name snow and cold (trebia-mid-winter), not how much of it lay; on white ground the men stand out"
         }
       ],
       "changed_in": 1
@@ -2830,7 +2871,7 @@
         "end": "The same: the camera stands still",
         "why": "One place, one view, no cut inside the scene"
       },
-      "happens": "The red lines form, slowly and exactly: six blocks wide, three deep, light troops in front. On each side one small block of horse.",
+      "happens": "The red lines form, slowly and exactly: six units wide, three deep, light troops in front. On each side one small group of horse.",
       "layers": [
         "ground",
         "rivers",
@@ -2870,7 +2911,7 @@
           "do": [
             "move"
           ],
-          "where": "One block on each wing",
+          "where": "One unit on each wing",
           "facts": [
             "polybius-trebia-roman-numbers"
           ]
@@ -2896,8 +2937,7 @@
       },
       "effects": [
         "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
-        "Each part lights up when the voice names it",
-        "Cannot be drawn yet: falling snow over a grey field"
+        "Each part lights up when the voice names it"
       ],
       "words": [
         "Number: 'Rund 36.000 zu Fuß'",
@@ -2919,7 +2959,7 @@
           ]
         },
         {
-          "element": "reiter: One block on each wing",
+          "element": "reiter: One unit on each wing",
           "tag": "fact",
           "facts": [
             "polybius-trebia-roman-numbers"
@@ -2943,9 +2983,9 @@
           "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
         },
         {
-          "element": "Number of blocks and their exact places",
+          "element": "Number of units and their exact places",
           "tag": "invented",
-          "why": "The sources give the order of the lines; one block stands for about 2,000 men"
+          "why": "The sources give the order of the lines; one unit stands for about 2,000 men"
         },
         {
           "element": "Livy has a few more",
@@ -2953,6 +2993,11 @@
           "facts": [
             "livy-trebia-roman-numbers"
           ]
+        },
+        {
+          "element": "Snow lying on the ground",
+          "tag": "assumed",
+          "why": "The sources name snow and cold (trebia-mid-winter), not how much of it lay; on white ground the men stand out"
         }
       ],
       "changed_in": 1
@@ -2966,7 +3011,7 @@
         "end": "The same: the camera stands still",
         "why": "One place, one view, no cut inside the scene"
       },
-      "happens": "The green line grows thin and long, longer than the red one. Slingers and spearmen in front. Then the wings fill with horse, block after block, and before each wing elephants step forward.",
+      "happens": "The green line grows thin and long, longer than the red one. Slingers and spearmen in front. Then the wings fill with horse, group after group, and before each wing elephants step forward.",
       "layers": [
         "ground",
         "rivers",
@@ -3053,8 +3098,7 @@
       },
       "effects": [
         "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
-        "Cannot be drawn yet: Gauls and Iberians who can be told apart in the green line",
-        "Cannot be drawn yet: falling snow over a grey field"
+        "Cannot be drawn yet: Gauls and Iberians who can be told apart in the green line"
       ],
       "words": [
         "Label: 'Mehr als 10.000 Reiter'"
@@ -3114,9 +3158,14 @@
           "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
         },
         {
-          "element": "Number of blocks and their exact places",
+          "element": "Number of units and their exact places",
           "tag": "invented",
-          "why": "The sources give the order of the lines; one block stands for about 2,000 men"
+          "why": "The sources give the order of the lines; one unit stands for about 2,000 men"
+        },
+        {
+          "element": "Snow lying on the ground",
+          "tag": "assumed",
+          "why": "The sources name snow and cold (trebia-mid-winter), not how much of it lay; on white ground the men stand out"
         }
       ],
       "changed_in": 1
@@ -3205,8 +3254,7 @@
         "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
         "Ten seconds without a voice while they pass",
         "The light stays with Mago for a moment, then lets him go dark",
-        "Cannot be drawn yet: men hidden between banks and thorns",
-        "Cannot be drawn yet: falling snow over a grey field"
+        "Cannot be drawn yet: men hidden between banks and thorns"
       ],
       "words": [
         "Label: 'Mago'",
@@ -3260,9 +3308,9 @@
           "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
         },
         {
-          "element": "Number of blocks and their exact places",
+          "element": "Number of units and their exact places",
           "tag": "invented",
-          "why": "The sources give the order of the lines; one block stands for about 2,000 men"
+          "why": "The sources give the order of the lines; one unit stands for about 2,000 men"
         },
         {
           "element": "Nobody knew of the men in the brook",
@@ -3270,6 +3318,11 @@
           "facts": [
             "livy-velites-turn-the-elephants"
           ]
+        },
+        {
+          "element": "Snow lying on the ground",
+          "tag": "assumed",
+          "why": "The sources name snow and cold (trebia-mid-winter), not how much of it lay; on white ground the men stand out"
         }
       ],
       "changed_in": 1
@@ -3337,8 +3390,7 @@
       },
       "effects": [
         "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
-        "20 seconds, longer than its words; stones and spears fly",
-        "Cannot be drawn yet: falling snow over a grey field"
+        "20 seconds, longer than its words; stones and spears fly"
       ],
       "words": [],
       "sound": "Slings",
@@ -3375,9 +3427,9 @@
           "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
         },
         {
-          "element": "Number of blocks and their exact places",
+          "element": "Number of units and their exact places",
           "tag": "invented",
-          "why": "The sources give the order of the lines; one block stands for about 2,000 men"
+          "why": "The sources give the order of the lines; one unit stands for about 2,000 men"
         },
         {
           "element": "They had thrown most of their spears already",
@@ -3385,6 +3437,11 @@
           "facts": [
             "trebia-wings-break"
           ]
+        },
+        {
+          "element": "Snow lying on the ground",
+          "tag": "assumed",
+          "why": "The sources name snow and cold (trebia-mid-winter), not how much of it lay; on white ground the men stand out"
         }
       ],
       "changed_in": 1
@@ -3398,7 +3455,7 @@
         "end": "The same: the camera stands still",
         "why": "One place, one view, no cut inside the scene"
       },
-      "happens": "Both green wings start in the same moment. The small red blocks hold for a breath, then their horses shy at the elephants and they run. The long red line stands with both its sides open.",
+      "happens": "Both green wings start in the same moment. The small red men hold for a breath, then their horses shy at the elephants and they run. The long red line stands with both its sides open.",
       "layers": [
         "ground",
         "rivers",
@@ -3465,8 +3522,7 @@
       "effects": [
         "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
         "The open sides light up for two seconds",
-        "Cannot be drawn yet: horses that shy",
-        "Cannot be drawn yet: falling snow over a grey field"
+        "Cannot be drawn yet: horses that shy"
       ],
       "words": [],
       "sound": "Hooves from both sides",
@@ -3510,9 +3566,14 @@
           "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
         },
         {
-          "element": "Number of blocks and their exact places",
+          "element": "Number of units and their exact places",
           "tag": "invented",
-          "why": "The sources give the order of the lines; one block stands for about 2,000 men"
+          "why": "The sources give the order of the lines; one unit stands for about 2,000 men"
+        },
+        {
+          "element": "Snow lying on the ground",
+          "tag": "assumed",
+          "why": "The sources name snow and cold (trebia-mid-winter), not how much of it lay; on white ground the men stand out"
         }
       ],
       "changed_in": 1
@@ -3605,8 +3666,7 @@
       "effects": [
         "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
         "The long middle of the battle: 40 seconds without a voice. The snow gets thicker",
-        "Cannot be drawn yet: elephants that turn on their own men",
-        "Cannot be drawn yet: falling snow over a grey field"
+        "Cannot be drawn yet: elephants that turn on their own men"
       ],
       "words": [
         "Name: 'Der Bach'"
@@ -3658,9 +3718,14 @@
           "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
         },
         {
-          "element": "Number of blocks and their exact places",
+          "element": "Number of units and their exact places",
           "tag": "invented",
-          "why": "The sources give the order of the lines; one block stands for about 2,000 men"
+          "why": "The sources give the order of the lines; one unit stands for about 2,000 men"
+        },
+        {
+          "element": "Snow lying on the ground",
+          "tag": "assumed",
+          "why": "The sources name snow and cold (trebia-mid-winter), not how much of it lay; on white ground the men stand out"
         }
       ],
       "changed_in": 1
@@ -3756,8 +3821,7 @@
         "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
         "The voice stops. Three seconds in which only the viewer sees him",
         "His way is seen as a trail in the grass",
-        "Cannot be drawn yet: men who rise out of a brook",
-        "Cannot be drawn yet: falling snow over a grey field"
+        "Cannot be drawn yet: men who rise out of a brook"
       ],
       "words": [
         "Label: 'Mago'"
@@ -3810,9 +3874,14 @@
           "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
         },
         {
-          "element": "Number of blocks and their exact places",
+          "element": "Number of units and their exact places",
           "tag": "invented",
-          "why": "The sources give the order of the lines; one block stands for about 2,000 men"
+          "why": "The sources give the order of the lines; one unit stands for about 2,000 men"
+        },
+        {
+          "element": "Snow lying on the ground",
+          "tag": "assumed",
+          "why": "The sources name snow and cold (trebia-mid-winter), not how much of it lay; on white ground the men stand out"
         }
       ],
       "changed_in": 1
@@ -3905,8 +3974,7 @@
       },
       "effects": [
         "Weather: snow falls, grey light, very cold (trebia-mid-winter)",
-        "The unit falls apart from behind",
-        "Cannot be drawn yet: falling snow over a grey field"
+        "The unit falls apart from behind"
       ],
       "words": [],
       "sources": [
@@ -3956,9 +4024,14 @@
           "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
         },
         {
-          "element": "Number of blocks and their exact places",
+          "element": "Number of units and their exact places",
           "tag": "invented",
-          "why": "The sources give the order of the lines; one block stands for about 2,000 men"
+          "why": "The sources give the order of the lines; one unit stands for about 2,000 men"
+        },
+        {
+          "element": "Snow lying on the ground",
+          "tag": "assumed",
+          "why": "The sources name snow and cold (trebia-mid-winter), not how much of it lay; on white ground the men stand out"
         }
       ],
       "changed_in": 1
@@ -4049,8 +4122,7 @@
         "why": "It follows the first light in Polybius (numidians-lure-the-romans-out)."
       },
       "effects": [
-        "Weather: rain; the river and the storm bar the way back (trebia-rout, livy-velites-turn-the-elephants)",
-        "Cannot be drawn yet: falling rain"
+        "Weather: rain; the river and the storm bar the way back (trebia-rout, livy-velites-turn-the-elephants)"
       ],
       "words": [
         "Number: 'Etwa 10.000 Mann'"
@@ -4103,9 +4175,9 @@
           "why": "The sources say: between the camps, high banks, thorns. Which brook, nobody knows; ours is drawn by hand"
         },
         {
-          "element": "Number of blocks and their exact places",
+          "element": "Number of units and their exact places",
           "tag": "invented",
-          "why": "The sources give the order of the lines; one block stands for about 2,000 men"
+          "why": "The sources give the order of the lines; one unit stands for about 2,000 men"
         }
       ],
       "changed_in": 1
@@ -4177,8 +4249,7 @@
         "Weather: rain",
         "Shown from above, never close; the voice speaks into the noise of the water",
         "Cannot be drawn yet: a river in flood: wide, fast and brown",
-        "Cannot be drawn yet: men carried off by the water",
-        "Cannot be drawn yet: falling rain"
+        "Cannot be drawn yet: men carried off by the water"
       ],
       "words": [],
       "sound": "Water",
@@ -4210,9 +4281,9 @@
           "why": "Goldsworthy puts Scipio's camp near Rivergaro and the plain west of the river; the exact field is ours"
         },
         {
-          "element": "Number of blocks and their exact places",
+          "element": "Number of units and their exact places",
           "tag": "invented",
-          "why": "The sources give the order of the lines; one block stands for about 2,000 men"
+          "why": "The sources give the order of the lines; one unit stands for about 2,000 men"
         }
       ],
       "changed_in": 1
@@ -4290,8 +4361,7 @@
       "effects": [
         "Weather: rain that turns to snow (elephants-die-after-trebia)",
         "Cannot be drawn yet: elephants and horses that lie down and die",
-        "Cannot be drawn yet: snow that covers the fallen",
-        "Cannot be drawn yet: falling snow over a grey field"
+        "Cannot be drawn yet: snow that covers the fallen"
       ],
       "words": [],
       "sound": "Almost nothing",
@@ -4419,8 +4489,7 @@
       },
       "effects": [
         "Weather: heavy rain (livy-velites-turn-the-elephants)",
-        "Cannot be drawn yet: rafts",
-        "Cannot be drawn yet: falling rain"
+        "Cannot be drawn yet: rafts"
       ],
       "words": [
         "Label: 'Flöße'",
@@ -4678,7 +4747,7 @@
         "end": "The same: the camera stands still",
         "why": "One place, one view, no cut inside the scene"
       },
-      "happens": "Rome lights up again. New red blocks appear, ships push off from the coast, and two ways start from the city, one to the east and one to the north.",
+      "happens": "Rome lights up again. New red men appear, ships push off from the coast, and two ways start from the city, one to the east and one to the north.",
       "layers": [
         "ground",
         "rivers",
@@ -5108,7 +5177,7 @@
         "end": "The same: the camera stands still",
         "why": "One place, one view, no cut inside the scene"
       },
-      "happens": "The blue blocks press towards the mountains, stop at their foot and look back at him.",
+      "happens": "The blue men press towards the mountains, stop at their foot and look back at him.",
       "layers": [
         "ground",
         "rivers",

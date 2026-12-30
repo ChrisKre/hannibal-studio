@@ -186,7 +186,7 @@
           "why": "No source names it; ours lies between the Ticinus and the Po, west of the bridge"
         },
         {
-          "element": "Number of blocks and their exact places",
+          "element": "Number of units and their exact places",
           "tag": "invented",
           "why": "The sources give the order of the lines, not their size"
         }
@@ -1063,8 +1063,7 @@
         "why": "No source gives the hour; day claims nothing."
       },
       "effects": [
-        "Weather: clear",
-        "Cannot be drawn yet: a banner with a red sign for Scipio on the wide map"
+        "Weather: clear"
       ],
       "words": [
         "Thought cloud: 'Er ist über die Alpen?' Scipio, nach Polybios 3.61"
@@ -1157,7 +1156,6 @@
       },
       "effects": [
         "Weather: clear",
-        "Cannot be drawn yet: a portrait or letter for Sempronius",
         "Cannot be drawn yet: an arrow that goes out"
       ],
       "words": [
@@ -2279,7 +2277,7 @@
           "why": "No source names it; ours lies between the Ticinus and the Po, west of the bridge"
         },
         {
-          "element": "Number of blocks and their exact places",
+          "element": "Number of units and their exact places",
           "tag": "invented",
           "why": "The sources give the order of the lines, not their size"
         },
@@ -2405,7 +2403,7 @@
           "why": "No source names it; ours lies between the Ticinus and the Po, west of the bridge"
         },
         {
-          "element": "Number of blocks and their exact places",
+          "element": "Number of units and their exact places",
           "tag": "invented",
           "why": "The sources give the order of the lines, not their size"
         }
@@ -2529,7 +2527,7 @@
           "why": "No source names it; ours lies between the Ticinus and the Po, west of the bridge"
         },
         {
-          "element": "Number of blocks and their exact places",
+          "element": "Number of units and their exact places",
           "tag": "invented",
           "why": "The sources give the order of the lines, not their size"
         }
@@ -2654,7 +2652,7 @@
           "why": "No source names it; ours lies between the Ticinus and the Po, west of the bridge"
         },
         {
-          "element": "Number of blocks and their exact places",
+          "element": "Number of units and their exact places",
           "tag": "invented",
           "why": "The sources give the order of the lines, not their size"
         }
@@ -2773,7 +2771,7 @@
           "why": "No source names it; ours lies between the Ticinus and the Po, west of the bridge"
         },
         {
-          "element": "Number of blocks and their exact places",
+          "element": "Number of units and their exact places",
           "tag": "invented",
           "why": "The sources give the order of the lines, not their size"
         }
@@ -3966,7 +3964,7 @@
         "end": "The same: the camera stands still",
         "why": "One place, one view, no cut inside the scene"
       },
-      "happens": "The swarm of the Numidians comes over the plain, reaches the empty camp and stops there. Smoke rises. Far ahead the last red blocks climb out of the river.",
+      "happens": "The swarm of the Numidians comes over the plain, reaches the empty camp and stops there. Smoke rises. Far ahead the last red men climb out of the river.",
       "layers": [
         "ground",
         "rivers",
@@ -4195,7 +4193,7 @@
         "end": "The same: the camera stands still",
         "why": "All Italy, because the next army comes from its other end"
       },
-      "happens": "Rome. Three voices over the city, one after the other; each knows a reason. Up in the north the red blocks of the infantry stand whole.",
+      "happens": "Rome. Three voices over the city, one after the other; each knows a reason. Up in the north the red men of the infantry stand whole.",
       "layers": [
         "ground",
         "rivers",
