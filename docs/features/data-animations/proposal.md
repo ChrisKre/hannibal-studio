@@ -21,7 +21,7 @@
 | 11 | A ranking that keeps changing, beside a map that fills | A race | Solar power's share, 2010 to 2025 | Leave: the eye cannot follow bars and map at once |
 | 12 | One place opens into its whole history, day by day | Depth at one place | Hot days in Jena, 1950 to 2025 | **Take first** |
 
-Not tried: a grid of people that grows as towers, a line that cuts through the land and becomes a profile, a map that splits in two and is compared, uncertainty that is drawn (blur, a range that breathes).
+Not tried: two maps of one place compared (the most useful next, it fits most of the ten best ideas), a grid of people that grows as towers, a line that cuts through the land and becomes a profile, uncertainty that is drawn (blur, a range that breathes).
 
 ## What the clips taught
 
@@ -42,7 +42,7 @@ Not tried: a grid of people that grows as towers, a line that cuts through the l
 | Our World in Data, energy data (Ember, Energy Institute) | CC BY 4.0, as above | To 2025 | 2025 has figures for fewer countries |
 | OpenFlights routes | Open Database License | **June 2014, not updated since** | Only for the test; a film needs newer data |
 | World Atlas of Language Structures, 138A | CC BY 4.0 | | A selection of languages, not of speakers |
-| NOAA GHCN-Daily, station Jena | Terms not checked yet | Daily | One station, not corrected for moves |
+| NOAA GHCN-Daily, station Jena | [CC0](https://registry.opendata.aws/noaa-ghcn/); NOAA asks to be named, and changed data must not be called original | Daily | One station, not corrected for moves |
 | Natural Earth through `world-atlas` | Public domain | | Its borders are one view of disputed ones |
 
 - **Clip 6 is a model:** it puts each country's CO₂ at the country's middle.
