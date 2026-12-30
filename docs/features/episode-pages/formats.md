@@ -8,14 +8,24 @@ One private Artifact page, "Episode pages" ([#114](https://github.com/ChrisKre/h
 
 | Where | Shows |
 |---|---|
-| Overview | Every episode: number, title, span, status, length, facts still to approve (questionable, not signed), open questions, setups no later episode pays off yet (`sets_up` without a later `pays_off` that `recalls` it) |
+| Overview | Every episode: number, title, the link to its listening page, span, status, length, facts still to approve (questionable, not signed), open questions, setups no later episode pays off yet (`sets_up` without a later `pays_off` that `recalls` it) |
 | Episode, top | Status on the way `outline` → `published`, what it still needs for the next one (as `npm run status`), what new facts have not reached it, counts (parts or beats, facts, not yet verified, questionable, open questions) and length (the parts' minutes, or the script's words at 130 a minute) |
-| Episode, body | With a script: each beat's sentences underlined by the fact-checker's verdict (only while its review is current), what is seen, its facts. Without one: the outline's parts, their events (place and time, how sure) and questions with the facts that answer them or what is missing. Each fact with its status (`checked`, `verified`, `verifier: partly`, `compared`, …) and its warnings: questionable and why, a rival, a disputed fact the beat does not say is disputed, a guess |
+| Episode, body | With a script (episode 4: with both its scripts, one after the other): each beat's sentences underlined by the fact-checker's verdict (only while its review is current), what is seen, its facts. Without one: the outline's parts, their events (place and time, how sure) and questions with the facts that answer them or what is missing. Each fact with its status (`checked`, `verified`, `verifier: partly`, `compared`, …) and its warnings: questionable and why, a rival, a disputed fact the beat does not say is disputed, a guess |
 | Episode, side panel | Open questions and what the library lacks, threads with what it sets up (and where it is paid off) and calls back to, what the checks say about it, links to the episode file, script, brief, scene, the issues its notes name, and its pull requests; the status request |
 | Series plan (`#series`, [#233](https://github.com/ChrisKre/hannibal-studio/issues/233)) | The showrunner's plan (`content/series/plan.json`, [series plan](../series-story/formats.md#series-plan-contentseriesplanjson)), linked from the overview and every episode: arcs as rows across the episodes they touch, then each arc with its steps and facts; who is introduced where (to keep or said once); setups nothing pays off yet (an outline's `sets_up` without a later `pays_off`, and the plan's `setup` blocks whose arc has no later step); ideas not yet placed; what the plan needs from research; each planned episode's blocks and frame minutes. Plan entries that name an episode with no file are listed in red. Without the file the tab is not shown |
 | Episode, Series plan tab (`#ID/series`) | The episode's blocks in the order they play (kind, minutes or "inside a part", the part or the new part proposed, what, the episodes a recap or callback draws on, its arc, its facts and gaps); beside them who is introduced, the arcs through it, its threads, ideas that touch it, research it needs |
 
 **What it holds:** claims, ids, statuses and the episode's own words. Never a passage's text or the words a fact quotes, so a private book's words never reach the page. **What the owner writes there** (comments on a part, beat, fact, the episode or the series; ticks; a request for `locked` or `published`) stays in the page's store until the Read run turns it into issues; a tick is a note, not a signature, and a request changes no status. The storyboard has a tab of its own, with its stills, sound and takes ([below](#storyboard-feedback)).
+
+### Listening pages: `content/listening.json`
+
+```json
+{ "EPISODE": { "url": "https://claude.ai/artifact/…", "scripts": ["SCRIPT", "SECOND-HALF"] } }
+```
+
+- `url`: the private page where the episode's script is read aloud. `scripts`: the scripts that page reads, in order.
+- Episode 4 is told in two scripts and its episode file names the first; the page shows the others listed here after it.
+- When the episode uses a script the listening page does not read, the page says "older script", and `npm test` fails until the line is changed. A text changed under the same script id is not noticed.
 
 ## Storyboard feedback
 

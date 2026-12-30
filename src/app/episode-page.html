@@ -166,11 +166,11 @@ function event(eid) {
 function overview() {
   document.getElementById("where").textContent = "Series overview";
   const rows = data.episodes.map((e) => `<tr class="go" data-go="${esc(e.id)}">
-    <td class="n">${e.number}</td><td><a href="#${esc(e.id)}">${esc(e.title)}</a></td><td>${esc(e.span)}</td><td>${esc(e.status)}</td>
+    <td class="n">${e.number}</td><td><a href="#${esc(e.id)}">${esc(e.title)}</a></td><td>${e.listen ? `<a href="${href(e.listen.url)}" target="_blank" rel="noopener">Listen</a>${e.listen.old ? ` <span class="w">older script</span>` : ""}` : ""}</td><td>${esc(e.span)}</td><td>${esc(e.status)}</td>
     <td class="n">${e.minutes ? esc(Math.round(e.minutes)) + " min" : ""}</td><td class="n">${e.toApprove.length}</td><td class="n">${e.counts.open}</td>
     <td>${esc(e.setsUp.filter((s) => !s.paidBy.length).map((s) => s.thread).join(", "))}</td></tr>`).join("");
   return `<h1>The series</h1><p class="lead">Every episode in order, rebuilt from the files in git on ${esc(stamp(data.built))}. Open one for its outline or script, its facts and its open questions. Comment below to rename, merge or reorder episodes: the comment becomes an issue the next morning.</p>
-    <table class="stack"><thead><tr><th>#</th><th>Title</th><th>Span</th><th>Status</th><th>Length</th><th>Facts to approve</th><th>Open questions</th><th>Setups not paid off yet</th></tr></thead><tbody>${rows}</tbody></table>
+    <table class="stack"><thead><tr><th>#</th><th>Title</th><th>Listen</th><th>Span</th><th>Status</th><th>Length</th><th>Facts to approve</th><th>Open questions</th><th>Setups not paid off yet</th></tr></thead><tbody>${rows}</tbody></table>
     ${data.series ? `<h3>Series plan</h3><p><a href="#series">The showrunner's plan for the whole war</a>: ${data.series.arcs.length} arcs, ${data.series.introductions.length} introductions, ${Object.keys(data.series.episodes).length} episodes planned${data.series.openSetups.length ? `, ${data.series.openSetups.length} setups nothing pays off yet` : ""}. Comment on it there; the showrunner answers.</p>` : ""}
     ${data.elements ? `<h3>Visual elements</h3><p><a href="#elements">Every thing a scene can show today</a>: ${data.elements.filter((x) => x.in_use).length} in use, ${data.elements.filter((x) => x.release && x.release.state === "released").length} released by you, ${(data.blocks || []).length} planned.${data.legacy ? ` <a href="#legacy">The old painted look</a> is kept apart.` : ""}</p>` : ""}
     ${data.sounds && data.sounds.length ? `<h3>Sounds</h3><p><a href="#sounds">Every sound and music track the films may use, to listen to</a>: ${data.sounds.length} in the catalogue, ${data.sounds.filter((x) => x.status === "wanted").length} still wanted, ${data.sounds.filter((x) => x.release.state === "released").length} released by you.</p>` : ""}
@@ -333,21 +333,23 @@ function episode(e) {
   const len = e.lengthFrom === "script" ? `${e.minutes} min from the words` : e.lengthFrom === "parts" ? `${Math.round(e.minutes)} min planned` : "not yet known";
   const needs = e.next ? (e.needs.length ? `For <b>${esc(e.next)}</b> it still needs: ${e.needs.map(esc).join("; ")}.` : `Ready for <b>${esc(e.next)}</b>${OWNER[e.status] ? ", which you approve" : ""}.`) : "Published.";
   const head = `<a class="back" href="#">← Series overview</a><h1>${e.number}. ${esc(e.title)}</h1><p class="q">${esc(e.question)}</p>
+    ${e.listen ? `<p><a class="listen" href="${href(e.listen.url)}" target="_blank" rel="noopener">▶ Listen to this episode</a>${e.listen.old ? ` <span class="w">It still reads an older script.</span>` : ""}</p>` : ""}
     <div class="track">${track}</div><p>${needs}</p>
     ${e.stale.map((s) => `<p class="w">Out of date: ${esc(s)}</p>`).join("")}
     <div class="counts"><div><b>${c.beats}</b><small>${e.script ? "beats" : "parts"}</small></div><div><b>${c.facts}</b><small>facts</small></div><div><b>${c.unverified}</b><small>not yet verified</small></div><div><b>${c.questionable}</b><small>questionable</small></div><div><b>${c.open}</b><small>open questions</small></div><div><b>${esc(len)}</b><small>length</small></div></div>
     ${e.note ? `<p class="meta">${esc(e.note)}</p>` : ""}`;
   let body = "";
   if (e.script) {
-    const r = e.script.reviewed;
-    body += `<p class="meta">Script ${esc(e.script.id)}. ${r === "current" ? "Underlined by the fact-checker's verdict: green supported, amber partly, red unsupported." : r === "lapsed" ? "The fact-checker's review has lapsed: the script or its passages changed since." : "Not yet judged by the fact-checker."}</p>`;
-    body += e.script.beats.map((b) => `<section class="part" id="beat-${esc(b.id)}"><header><h2>${esc(b.id)}</h2>${tick(e.id, "beat:" + b.id, "Looks right")}</header>
+    body += [e.script, ...e.more].map((s) => {
+    const r = s.reviewed;
+    return `<p class="meta">Script ${esc(s.id)}. ${r === "current" ? "Underlined by the fact-checker's verdict: green supported, amber partly, red unsupported." : r === "lapsed" ? "The fact-checker's review has lapsed: the script or its passages changed since." : "Not yet judged by the fact-checker."}</p>` + s.beats.map((b) => `<section class="part" id="beat-${esc(b.id)}"><header><h2>${esc(b.id)}</h2>${tick(e.id, "beat:" + b.id, "Looks right")}</header>
       <p class="sent">${b.sentences.map((s) => `<span class="${esc(s.verdict || "none")}" title="${esc(s.verdict ? s.verdict + (s.reason ? ": " + s.reason : "") : "not yet judged")}">${esc(s.text)}</span>`).join(" ")}</p>
       ${b.sentences.filter((s) => s.reason).map((s) => `<div class="w">${esc(s.verdict)}: ${esc(s.reason)}</div>`).join("")}
       ${b.warnings.map((w) => `<div class="w">${esc(w)}</div>`).join("")}
       ${b.see ? `<p class="meta">Seen: ${esc(b.see)}${e.boards.some((x) => x.beats.some((y) => y.id === b.id)) ? ` · <a href="#${esc(e.id)}/storyboard">storyboard card</a>` : " · no storyboard card yet"}</p>` : ""}
       ${b.without_fact ? `<p class="meta">Without a fact: ${esc(b.without_fact)}</p>` : ""}
       <ul>${b.facts.map((f) => fact(e.id, f, b.warnings.length ? false : true)).join("")}</ul>${comments(e.id, "beat:" + b.id)}</section>`).join("");
+    }).join("");
   } else if (e.parts.length) {
     body += `<p class="meta">No script yet: the outline, part by part. Tick a part when what it tells is right.</p>`;
     body += e.parts.map((p) => `<section class="part" id="part-${esc(p.id)}"><header><h2>${esc(p.title)}</h2><span class="meta">${p.half ? esc(p.half) + " · " : ""}${esc(p.minutes)} min</span>${tick(e.id, "part:" + p.id, "Looks right")}</header>

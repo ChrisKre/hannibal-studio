@@ -60,6 +60,29 @@ function project() {
   return { root, p, put };
 }
 
+test("a listening page: its link, both scripts it reads, and a mark when it reads an older script", () => {
+  const t = project();
+  t.put("content/scripts/s-two.json", { title: "T2", language: "de", beats: [{ id: "c1", text: "Er kommt an.", see: "A lake", facts: ["sheep-800"] }] });
+  const url = "https://claude.ai/artifact/invented";
+  t.put("content/listening.json", { two: { url, scripts: ["s", "s-two"] } });
+  const at = (id: string) => pagesData(new Project(t.root), "2026-12-07T00:00:00Z").episodes.find((e) => e.id === id)!;
+  const two = at("two");
+  assert.deepEqual(two.listen, { url, old: false });
+  assert.deepEqual([two.script!.id, ...two.more.map((x) => x.id)], ["s", "s-two"]);
+  assert.equal(two.counts.beats, 2);
+  assert.ok(two.facts.includes("sheep-800"));
+  assert.ok(two.links.some((l) => l.url === url));
+  assert.equal(at("one").listen, undefined);
+  t.put("content/listening.json", { two: { url, scripts: ["s-before", "s-two"] } });
+  assert.deepEqual(at("two").listen, { url, old: true });
+  assert.deepEqual(at("two").more, []);
+});
+
+test("every episode of the series has a listening page that reads its script of today", () => {
+  const d = pagesData(new Project(join(import.meta.dirname, "..")), "2026-12-30T00:00:00Z", []);
+  assert.deepEqual(d.episodes.filter((e) => e.script && (!e.listen || e.listen.old)).map((e) => e.id), []);
+});
+
 test("an outline episode: parts, counts, open questions, setups paid off or not, links", () => {
   const t = project();
   const d = pagesData(t.p, "2026-12-07T00:00:00Z");

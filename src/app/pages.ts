@@ -77,6 +77,11 @@ export interface PartView {
   events: string[];
   questions: { ask: string; facts: string[]; missing?: string }[];
 }
+export interface ScriptView {
+  id: string;
+  reviewed: "current" | "lapsed" | "none";
+  beats: BeatView[];
+}
 export interface EpisodeView {
   id: string;
   number: number;
@@ -94,7 +99,11 @@ export interface EpisodeView {
   lengthFrom: "parts" | "script" | "none";
   counts: { beats: number; facts: number; unverified: number; questionable: number; open: number };
   parts: PartView[];
-  script?: { id: string; reviewed: "current" | "lapsed" | "none"; beats: BeatView[] };
+  script?: ScriptView;
+  /** The other scripts its listening page reads: episode 4 is told in two. */
+  more: ScriptView[];
+  /** The page where the owner hears the episode read aloud; `old` when it reads another script than the episode uses now. */
+  listen?: { url: string; old: boolean };
   open: { ask: string; where?: string }[];
   gaps: string[];
   threads: string[];
@@ -255,6 +264,38 @@ function eventView(p: Project, id: string): EventView {
   return { id, title: e.title, where: place ? `${place} (${e.where!.sure})` : undefined, when: when || undefined };
 }
 
+/** `content/listening.json`: per episode, the page where its scripts are read aloud, and the scripts that page reads. */
+function readListening(root: string): Record<string, { url: string; scripts: string[] }> {
+  const file = join(root, "content", "listening.json");
+  return existsSync(file) ? (JSON.parse(readFileSync(file, "utf8")) as Record<string, { url: string; scripts: string[] }>) : {};
+}
+
+/** A script sentence by sentence, with the fact-checker's verdicts while his review is current. */
+function scriptView(p: Project, id: string, fact: (id: string) => string): ScriptView | undefined {
+  const s = p.read<Script>("scripts", id);
+  if (!s) return undefined;
+  const r = p.read<Review>("reviews", id);
+  const current = !!r && scriptHash(p, s) === r.hash;
+  return {
+    id,
+    reviewed: !r ? "none" : current ? "current" : "lapsed",
+    beats: s.beats.map((b) => {
+      const warnings: string[] = [];
+      const named = b.facts ?? [];
+      if (toldAsPlain(p, b).length) warnings.push("uses a disputed fact without saying so");
+      if (b.without_fact === "guess") warnings.push("a guess: the video must say so");
+      return {
+        id: b.id,
+        sentences: sentences(b.text).map((text, i) => {
+          const j = current ? r!.sentences.find((x) => x.beat === b.id && x.n === i + 1) : undefined;
+          return { text, verdict: j?.verdict, reason: j && j.verdict !== "supported" ? j.reason : undefined };
+        }),
+        see: b.see, facts: named.map(fact), without_fact: b.without_fact, warnings,
+      };
+    }),
+  };
+}
+
 /** Issue numbers named in a text, as `#131`. */
 const issuesIn = (s: string | undefined): number[] => [...(s ?? "").matchAll(/#(\d+)/g)].map((m) => Number(m[1]));
 
@@ -262,6 +303,7 @@ const issuesIn = (s: string | undefined): number[] => [...(s ?? "").matchAll(/#(
 export function pagesData(p: Project, built: string, issues: Issue[] = checkProject(p.root)): PagesData {
   const ids = p.ids("episodes").sort((a, b) => (p.read<Episode>("episodes", a)!.number ?? 0) - (p.read<Episode>("episodes", b)!.number ?? 0));
   const eps = ids.map((id) => [id, p.read<Episode>("episodes", id)!] as const);
+  const listening = readListening(p.root);
   const facts: Record<string, FactView> = {};
   const events: Record<string, EventView> = {};
   const fact = (id: string) => (facts[id] ??= factView(p, id)).id;
@@ -277,39 +319,20 @@ export function pagesData(p: Project, built: string, issues: Issue[] = checkProj
       events: (x.events ?? []).map(event),
       questions: (x.questions ?? []).map((q) => ({ ask: q.ask, facts: (q.facts ?? []).map(fact), missing: q.missing })),
     }));
-    let script: EpisodeView["script"];
-    const s = typeof e.script === "string" ? p.read<Script>("scripts", e.script) : undefined;
-    if (s) {
-      const r = p.read<Review>("reviews", e.script!);
-      const current = !!r && scriptHash(p, s) === r.hash;
-      script = {
-        id: e.script!,
-        reviewed: !r ? "none" : current ? "current" : "lapsed",
-        beats: s.beats.map((b) => {
-          const warnings: string[] = [];
-          const named = b.facts ?? [];
-          if (toldAsPlain(p, b).length) warnings.push("uses a disputed fact without saying so");
-          if (b.without_fact === "guess") warnings.push("a guess: the video must say so");
-          return {
-            id: b.id,
-            sentences: sentences(b.text).map((text, i) => {
-              const j = current ? r!.sentences.find((x) => x.beat === b.id && x.n === i + 1) : undefined;
-              return { text, verdict: j?.verdict, reason: j && j.verdict !== "supported" ? j.reason : undefined };
-            }),
-            see: b.see, facts: named.map(fact), without_fact: b.without_fact, warnings,
-          };
-        }),
-      };
-    }
-    const used = new Set([...episodeFacts(p, e), ...parts.flatMap((x) => x.questions.flatMap((q) => q.facts)), ...episodeEventFacts(p, strings(e.events) ? e.events : [])]);
+    // The episode's script, and the other half its listening page reads with it. A page that reads another script is old.
+    const heard = listening[id];
+    const old = !!heard && !heard.scripts.includes(String(e.script));
+    const views = typeof e.script !== "string" ? [] : [...new Set([e.script, ...(heard && !old ? heard.scripts : [])])].flatMap((x) => scriptView(p, x, fact) ?? []);
+    const [script, ...more] = views as [ScriptView | undefined, ...ScriptView[]];
+    const used = new Set([...episodeFacts(p, e), ...more.flatMap((x) => x.beats.flatMap((b) => b.facts)), ...parts.flatMap((x) => x.questions.flatMap((q) => q.facts)), ...episodeEventFacts(p, strings(e.events) ? e.events : [])]);
     for (const f of used) fact(f);
     for (const ev of strings(e.events) ? e.events : []) event(ev);
     const usedList = [...used].sort();
     const toApprove = usedList.filter((f) => facts[f].questionable.length && facts[f].status !== "checked");
     const open = parts.flatMap((x) => x.questions.filter((q) => q.missing).map((q) => ({ ask: `${q.ask} Missing: ${q.missing}`, where: x.id })));
     const gaps = strings(e.gaps) ? e.gaps : [];
-    const words = s ? s.beats.reduce((n, b) => n + (b.text ?? "").split(/\s+/).filter(Boolean).length, 0) : 0;
-    const minutes = s ? Math.round((words / WPM) * 10) / 10 : parts.reduce((n, x) => n + (x.minutes || 0), 0);
+    const words = views.flatMap((x) => x.beats).flatMap((b) => b.sentences).reduce((n, x) => n + x.text.split(/\s+/).filter(Boolean).length, 0);
+    const minutes = script ? Math.round((words / WPM) * 10) / 10 : parts.reduce((n, x) => n + (x.minutes || 0), 0);
     const later = eps.filter(([, o]) => o.number > e.number);
     const setsUp = (Array.isArray(e.sets_up) ? e.sets_up : []).filter(isObj).map((x) => ({
       thread: String(x.thread), events: strings(x.events) ? x.events : [],
@@ -317,11 +340,12 @@ export function pagesData(p: Project, built: string, issues: Issue[] = checkProj
     }));
     const paysOff = (Array.isArray(e.pays_off) ? e.pays_off : []).filter(isObj).map((x) => ({ thread: String(x.thread), events: strings(x.events) ? x.events : [], recalls: strings(x.recalls) ? x.recalls : [] }));
     const { next, needs } = episodeNeeds(p, e);
-    const mine = (i: Issue) => i.where === `episodes/${id}` || (!!script && (i.where.startsWith(`scripts/${script.id}`) || i.where.startsWith(`reviews/${script.id}`)));
+    const mine = (i: Issue) => i.where === `episodes/${id}` || views.some((x) => i.where.startsWith(`scripts/${x.id}`) || i.where.startsWith(`reviews/${x.id}`));
     const nums = new Set([...issuesIn(typeof e.note === "string" ? e.note : ""), ...gaps.flatMap(issuesIn), ...parts.flatMap((x) => x.questions.flatMap((q) => issuesIn(q.missing)))]);
     const links = [
       { label: "Episode file", url: `${REPO_URL}/blob/main/content/episodes/${id}.json` },
-      ...(script ? [{ label: `Script ${script.id}`, url: `${REPO_URL}/blob/main/content/scripts/${script.id}.json` }] : []),
+      ...(heard ? [{ label: "Listen to the episode", url: heard.url }] : []),
+      ...views.map((x) => ({ label: `Script ${x.id}`, url: `${REPO_URL}/blob/main/content/scripts/${x.id}.json` })),
       ...(typeof e.brief === "string" ? [{ label: `Brief ${e.brief}`, url: `${REPO_URL}/blob/main/content/briefs/${e.brief}.json` }] : []),
       ...(typeof e.scene === "string" ? [{ label: `Scene ${e.scene}`, url: `${REPO_URL}/blob/main/content/scenes/${e.scene}.json` }] : []),
       ...[...nums].sort((a, b) => a - b).map((n) => ({ label: `#${n}`, url: `${REPO_URL}/issues/${n}` })),
@@ -333,15 +357,15 @@ export function pagesData(p: Project, built: string, issues: Issue[] = checkProj
       note: typeof e.note === "string" ? e.note : undefined,
       next, needs, stale: staleness(p, e).map(staleText),
       warnings: issues.filter(mine).map((i) => `${i.level}: ${i.where.split("/").slice(1).join("/")}: ${i.text}`),
-      minutes, lengthFrom: s ? "script" : parts.length ? "parts" : "none",
+      minutes, lengthFrom: script ? "script" : parts.length ? "parts" : "none",
       counts: {
-        beats: script ? script.beats.length : parts.length,
+        beats: script ? views.flatMap((x) => x.beats).length : parts.length,
         facts: usedList.length,
         unverified: usedList.filter((f) => !["verified", "checked"].includes(facts[f].status)).length,
         questionable: usedList.filter((f) => facts[f].questionable.length).length,
         open: open.length || gaps.length,
       },
-      parts, script, open, gaps, threads: strings(e.threads) ? e.threads : [], setsUp, paysOff, links, toApprove,
+      parts, script, more, listen: heard ? { url: heard.url, old } : undefined, open, gaps, threads: strings(e.threads) ? e.threads : [], setsUp, paysOff, links, toApprove,
       facts: usedList, events: strings(e.events) ? e.events : [], boards: boardsWithFacts(boardsOf(p.root, id)),
     };
   });
