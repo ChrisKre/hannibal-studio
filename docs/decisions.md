@@ -84,7 +84,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - **The camera stands still on this map:** two or three fixed views an episode, and a dive only before a battle map. [29 Dec][29c]
 - **What happens between armies in the land plays on this map,** not on a separate, closer one; close stages are for the places where men meet. [29 Dec][29wide]
 - **37 tools tell the story on this map,** a first set to be refined. Each sentence brings at most one new sign, which leaves with it; never more than three at once, a sidebar at most twice an episode. [29 Dec][29t]
-- **The tools are built step by step, first the signs made of words.** Their look can be switched, and it should feel like the time of the story. **The medieval book is the standard;** every other look can be kept for a single film. [29 Dec][29s] [29 Dec][29u] [29 Dec][29z]
+- **The tools are built step by step, first the signs made of words.** Their look can be switched, and it should feel like the time of the story. **The standard is the ribbon of a medieval book:** what is said runs out of its speaker on parchment, what is only thought stands on a dark veil; every other look can be kept for a single film. [30 Dec](decisions/2026-12-30-speech-on-a-ribbon.md) [29 Dec][29s] [29 Dec][29u] [29 Dec][29z]
 - **A speech bubble says only what a source reports.** [29 Dec][29v]
 - On the map the owner changes directly what the viewer sees of a city. Who holds a city or an area, and where a border runs, changes only through an event and its fact; he leaves a note for the agent. [28 Dec][28g]
 
