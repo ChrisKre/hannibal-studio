@@ -12,11 +12,14 @@
     },
     {
       "version": 2,
-      "what": "Viel weniger Schnitte: 15 Ansichten und 14 Schnitte statt 42 Bildwechseln. Der Wall an der Rhone hat Lücken.",
+      "what": "Viel weniger Schnitte: 15 Ansichten und 14 Schnitte statt 42 Bildwechseln. Der Wall an der Rhone hat Lücken. Nach der Freigabe: der Wortlaut von vier Karten nach dem Skript aus #742.",
       "answers": []
     }
   ],
-  "approved": null,
+  "approved": {
+    "version": 2,
+    "at": "2026-12-30T15:19:18Z"
+  },
   "header": {
     "stages": [
       {
@@ -101,8 +104,7 @@
     "standards": "Caesar und Labienus tragen ein Banner mit Buchstaben, bis ihre Bilder entschieden sind. Gallische Anführer sind runde Steine.",
     "effects": "Feuer, Rauch, fliegende Geschosse. Keine Verlustzahlen, niemand fällt sichtbar in wagen-familien.",
     "needs": [
-      "Weite und mittlere Karte: entstehen in der Aufgabe zur Karte von Gallien (#727). Der Genfer See muss als Wasser zu lesen sein.",
-      "Grenze der Provinz: feuer-mehl, grenze-rhone, bruecke-caesar. Nicht im ersten Schritt der Karte.",
+      "Weite und mittlere Karte mit See und Rand der Provinz: gebaut (#731, #745). Die Länder der Häduer, Sequaner, Helvetier und Santonen fehlen noch: grenze-dumnorix, grenze-warum, brot-morgen, bruecke-grund, liste-fehlen, liste-ariovist",
       "Naher Grund: bruecke-bitte, bruecke-wall, bruecke-zeit, bruecke-antwort, bruecke-nacht, bruecke-schmal, fluss-saone, fluss-ueberfall, fluss-rache, fluss-labienus, fluss-bruecke, brot-berg, berg-plan, berg-licht, berg-considius, berg-wahrheit, berg-brot, wende-jaeger, wende-plan-caesar, wende-plan-helvetier, wende-pferd, hang-speere, hang-schwerter, hang-flanke, hang-zwei, hang-abend, hang-weichen, wagen-wall, wagen-familien, wagen-schweigen, liste-ergeben",
       "Volk unterwegs mit Wagen, auch als Wagenburg: feuer-haeuser, feuer-mehl, bruecke-grund, bruecke-bitte, bruecke-wall, bruecke-zeit, bruecke-antwort, bruecke-nacht, bruecke-schmal, grenze-legionen, grenze-warum, fluss-saone, fluss-ueberfall, fluss-rache, fluss-bruecke, fluss-angebot, fluss-geiseln, brot-abstand, brot-schiffe, brot-berg, berg-plan, berg-licht, berg-considius, wende-wahl, wende-verrat, wende-einsatz, wende-jaeger, wende-plan-helvetier, hang-schwerter, hang-flanke, hang-weichen, wagen-wall, wagen-familien, wagen-schweigen, wagen-ueberlebende, liste-ergeben, liste-fehlen, liste-aufbau, liste-ariovist",
       "Seiten und Banner für Caesars Reihe: feuer-mehl, bruecke-grund, bruecke-weg, bruecke-caesar, bruecke-bitte, bruecke-nein, bruecke-wall, bruecke-zeit, bruecke-antwort, bruecke-nacht, bruecke-schmal, grenze-dumnorix, grenze-legionen, grenze-warum, grenze-triumph, grenze-rhone, fluss-ueberfall, fluss-rache, fluss-labienus, fluss-bruecke, fluss-angebot, fluss-geiseln, brot-abstand, brot-morgen, berg-plan, berg-licht, berg-considius, berg-wahrheit, berg-brot, wende-wahl, wende-verrat, wende-einsatz, wende-plan-caesar, wende-plan-helvetier, wende-pferd, wagen-wall, liste-ergeben, liste-fehlen, liste-ariovist, liste-freund",
@@ -123,7 +125,7 @@
   "beats": [
     {
       "id": "feuer-haeuser",
-      "made_from": "3ab6f80502fd",
+      "made_from": "af07a051e3c2",
       "stage": "gaul-east",
       "camera": {
         "start": "350 km breit",
@@ -538,7 +540,7 @@
     },
     {
       "id": "bruecke-wall",
-      "made_from": "f3436ef7c77a",
+      "made_from": "4f6feb24dc80",
       "stage": "Rhone bei Genf",
       "camera": {
         "start": "26 km breit",
@@ -1014,7 +1016,7 @@
     },
     {
       "id": "grenze-rhone",
-      "made_from": "a0e08dac38f5",
+      "made_from": "86bd6a6529e3",
       "stage": "gaul",
       "camera": {
         "start": "1220 km breit",
@@ -1120,7 +1122,7 @@
     },
     {
       "id": "fluss-ueberfall",
-      "made_from": "e34b903159f5",
+      "made_from": "2afac5e239ed",
       "stage": "Saône",
       "camera": {
         "start": "7 km breit",
