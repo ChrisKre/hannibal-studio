@@ -1,0 +1,265 @@
+{
+  "script": "trebia-a",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats trebia-a, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/trebia-a/ (outside git).",
+  "beats": [
+    {
+      "id": "fluss-du",
+      "text": "Das Wasser geht dir bis zur Brust. Es ist mitten im Winter, und es schneit. Gegessen hast du heute noch nichts. Vor dir steigen die Ersten ans Ufer, und sie können kaum noch ihre Waffen halten.",
+      "spoken": "Das Wasser geht dir bis zur Brust. Es ist mitten im Winter, und es schneit. Gegessen hast du heute noch nichts. Vor dir steigen die Ersten ans Ufer, und sie können kaum noch ihre Waffen halten.",
+      "seconds": 9.134
+    },
+    {
+      "id": "fluss-feuer",
+      "text": "Drüben brennen Feuer vor den Zelten. Hannibals Männer haben in Ruhe gegessen. Jetzt reiben sie sich mit Öl ein, damit die Glieder geschmeidig werden. Sie haben Zeit. Sie warten, bis ihr durch den Fluss seid.",
+      "spoken": "Drüben brennen Feuer vor den Zelten. Hannibals Männer haben in Ruhe gegessen. Jetzt reiben sie sich mit Öl ein, damit die Glieder geschmeidig werden. Sie haben Zeit. Sie warten, bis ihr durch den Fluss seid.",
+      "seconds": 10.814
+    },
+    {
+      "id": "titel",
+      "text": "Folge sechs: Trebia.",
+      "spoken": "Folge sechs: Trebia.",
+      "seconds": 1.579
+    },
+    {
+      "id": "konsul-rueckblick",
+      "text": "Wie kommt ein römisches Heer in dieses Wasser? Hannibals Reiter haben die Römer schon einmal geschlagen, in der Ebene am Po. Der Konsul Scipio ist verwundet. Die Kelten laufen zu Hannibal über, und Scipio hat sich über die Trebia zurückgezogen, in die Hügel.",
+      "spoken": "Wie kommt ein römisches Heer in dieses Wasser? Hannibals Reiter haben die Römer schon einmal geschlagen, in der Ebene am Po. Der Konsul Scipio ist verwundet. Die Kelten laufen zu Hannibal über, und Scipio hat sich über die Trebia zurückgezogen, in die Hügel.",
+      "seconds": 13.03
+    },
+    {
+      "id": "konsul-zwei",
+      "text": "Jetzt ist der zweite Konsul da. Er heißt Sempronius. Eben noch war er auf Sizilien und wollte Afrika angreifen. Vierzig Tage sind seine Soldaten nach Norden marschiert, sagt Polybius. Sie kamen mit Schiffen, sagt Livius. Jetzt lagern beide Konsuln an der Trebia, und Hannibal ist ganz in der Nähe.",
+      "spoken": "Jetzt ist der zweite Konsul da. Er heißt Sempronius. Eben noch war er auf Sizilien und wollte Afrika angreifen. Vierzig Tage sind seine Soldaten nach Norden marschiert, sagt Polybius. Sie kamen mit Schiffen, sagt Livius. Jetzt lagern beide Konsuln an der Trebia, und Hannibal ist ganz in der Nähe.",
+      "seconds": 17.189
+    },
+    {
+      "id": "beute-kelten",
+      "text": "Zwischen der Trebia und dem Po leben Kelten, die es sich mit keinem verderben wollen. Mit Hannibal haben sie Freundschaft geschlossen, und trotzdem schicken sie Boten zu den Römern, erzählt Polybius. Hannibal erfährt davon. Er schickt zweitausend Mann zu Fuß und tausend Reiter los, und die plündern das Land.",
+      "spoken": "Zwischen der Trebia und dem Po leben Kelten, die es sich mit keinem verderben wollen. Mit Hannibal haben sie Freundschaft geschlossen, und trotzdem schicken sie Boten zu den Römern, erzählt Polybius. Hannibal erfährt davon. Er schickt zweitausend Mann zu Fuß und tausend Reiter los, und die plündern das Land.",
+      "seconds": 15.535
+    },
+    {
+      "id": "beute-hilfe",
+      "text": "Die Kelten laufen zu den Römern und flehen um Hilfe. Scipio traut ihnen nicht. Sempronius wartet nicht, bis sein Kollege sich entschieden hat. Er schickt seine Reiter über den Fluss.",
+      "spoken": "Die Kelten laufen zu den Römern und flehen um Hilfe. Scipio traut ihnen nicht. Sempronius wartet nicht, bis sein Kollege sich entschieden hat. Er schickt seine Reiter über den Fluss.",
+      "seconds": 9.57
+    },
+    {
+      "id": "beute-jagd",
+      "text": "Hannibals Plünderer sind verstreut und schwer mit Beute beladen. Die Römer jagen sie zurück bis vor ihr Lager. Von dort kommt Hilfe, und nun müssen die Römer weichen. Da schickt Sempronius Verstärkung. Bei Polybius sind es alle Reiter, die er hat, und wieder laufen Hannibals Männer.",
+      "spoken": "Hannibals Plünderer sind verstreut und schwer mit Beute beladen. Die Römer jagen sie zurück bis vor ihr Lager. Von dort kommt Hilfe, und nun müssen die Römer weichen. Da schickt Sempronius Verstärkung. Bei Polybius sind es alle Reiter, die er hat, und wieder laufen Hannibals Männer.",
+      "seconds": 14.308
+    },
+    {
+      "id": "beute-halt",
+      "text": "Und Hannibal? Der hält seine Leute vor dem Lager an. Umdrehen, stehen bleiben, keiner verfolgt sie. Er lässt sogar zum Rückzug blasen. Eine große Schlacht will er hier nicht. Nicht ohne Plan, und nicht aus Zufall. Die Römer reiten heim und fühlen sich als Sieger.",
+      "spoken": "Und Hannibal? Der hält seine Leute vor dem Lager an. Umdrehen, stehen bleiben, keiner verfolgt sie. Er lässt sogar zum Rückzug blasen. Eine große Schlacht will er hier nicht. Nicht ohne Plan, und nicht aus Zufall. Die Römer reiten heim und fühlen sich als Sieger.",
+      "seconds": 13.923
+    },
+    {
+      "id": "bett-jubel",
+      "text": "Sempronius ist außer sich vor Freude. Scipio hat mit seinen Reitern verloren. Er, Sempronius, hat gesiegt! Jetzt will er die große Schlacht, und zwar bald.",
+      "spoken": "Sempronius ist außer sich vor Freude. Scipio hat mit seinen Reitern verloren. Er, Sempronius, hat gesiegt! Jetzt will er die große Schlacht, und zwar bald.",
+      "seconds": 8.537
+    },
+    {
+      "id": "bett-rat",
+      "text": "Er setzt sich zu seinem verwundeten Kollegen. Warte, sagt Scipio. Lass unsere Männer einen Winter lang üben, dann kämpfen sie besser. Und die Kelten bleiben Hannibal nicht treu, wenn er bloß herumsitzt. Außerdem will ich dabei sein, wenn meine Wunde verheilt ist.",
+      "spoken": "Er setzt sich zu seinem verwundeten Kollegen. Warte, sagt Scipio. Lass unsere Männer einen Winter lang üben, dann kämpfen sie besser. Und die Kelten bleiben Hannibal nicht treu, wenn er bloß herumsitzt. Außerdem will ich dabei sein, wenn meine Wunde verheilt ist.",
+      "seconds": 13.039
+    },
+    {
+      "id": "bett-antwort",
+      "text": "Worauf denn noch warten?, fragt Sempronius. Auf einen dritten Konsul? Auf ein anderes Heer? Unsere Väter haben vor den Mauern von Karthago gekämpft. Und wir sitzen hier, mitten in Italien, zwei Konsuln mit zwei Heeren, und zittern in unserem Lager.",
+      "spoken": "Worauf denn noch warten?, fragt Sempronius. Auf einen dritten Konsul? Auf ein anderes Heer? Unsere Väter haben vor den Mauern von Karthago gekämpft. Und wir sitzen hier, mitten in Italien, zwei Konsuln mit zwei Heeren, und zittern in unserem Lager.",
+      "seconds": 13.175
+    },
+    {
+      "id": "bett-ruhm",
+      "text": "Polybius schreibt, dass Sempronius genau weiß, wie recht Scipio hat. Aber bald kommen neue Konsuln. Und wenn er jetzt siegt, solange der andere krank im Bett liegt, dann gehört der Ruhm ihm allein.",
+      "spoken": "Polybius schreibt, dass Sempronius genau weiß, wie recht Scipio hat. Aber bald kommen neue Konsuln. Und wenn er jetzt siegt, solange der andere krank im Bett liegt, dann gehört der Ruhm ihm allein.",
+      "seconds": 10.097
+    },
+    {
+      "id": "bett-zweifel",
+      "text": "Vielleicht war er aber gar nicht so dumm. Der Historiker Adrian Goldsworthy traut der Szene am Krankenbett nicht. Polybius stand der Familie Scipio nahe. Und die Römer hatten mehr Männer. Kaum ein anderer Konsul, meint Goldsworthy, hätte anders gehandelt.",
+      "spoken": "Vielleicht war er aber gar nicht so dumm. Der Historiker Adrian Goldsworthy traut der Szene am Krankenbett nicht. Polybius stand der Familie Scipio nahe. Und die Römer hatten mehr Männer. Kaum ein anderer Konsul, meint Goldsworthy, hätte anders gehandelt.",
+      "seconds": 13.131
+    },
+    {
+      "id": "bach-eile",
+      "text": "Einer will die Schlacht genauso dringend, und das ist Hannibal. Er sieht es wie Scipio, und gerade darum hat er es eilig. Noch sind die Kelten begeistert. Noch sind die Legionen ungeübt. Noch liegt Scipio im Bett. Und dass Sempronius ein Hitzkopf ist, hat sich bis zu ihm herumgesprochen.",
+      "spoken": "Einer will die Schlacht genauso dringend, und das ist Hannibal. Er sieht es wie Scipio, und gerade darum hat er es eilig. Noch sind die Kelten begeistert. Noch sind die Legionen ungeübt. Noch liegt Scipio im Bett. Und dass Sempronius ein Hitzkopf ist, hat sich bis zu ihm herumgesprochen.",
+      "seconds": 14.65
+    },
+    {
+      "id": "bach-frage",
+      "text": "Zwischen den beiden Lagern liegt eine Ebene, flach und ohne Bäume. Die Römer fürchten sich vor Wäldern, denn dort haben die Kelten ihnen immer aufgelauert. Vor offenem Land fürchten sie sich nicht. Du aber willst hier zweitausend Mann verstecken. Was tust du?",
+      "spoken": "Zwischen den beiden Lagern liegt eine Ebene, flach und ohne Bäume. Die Römer fürchten sich vor Wäldern, denn dort haben die Kelten ihnen immer aufgelauert. Vor offenem Land fürchten sie sich nicht. Du aber willst hier zweitausend Mann verstecken. Was tust du?",
+      "seconds": 13.024
+    },
+    {
+      "id": "bach-ort",
+      "text": "Hannibal ist die Gegend selbst abgeritten. Da läuft ein Bach durch die Ebene, mit hohen Ufern, zugewachsen mit Dornen und Gestrüpp. Hier drin verschwindet sogar ein Reiter. Er holt seinen Bruder Mago. Das ist der Platz, sagt er, den du besetzen musst.",
+      "spoken": "Hannibal ist die Gegend selbst abgeritten. Da läuft ein Bach durch die Ebene, mit hohen Ufern, zugewachsen mit Dornen und Gestrüpp. Hier drin verschwindet sogar ein Reiter. Er holt seinen Bruder Mago. Das ist der Platz, sagt er, den du besetzen musst.",
+      "seconds": 12.89
+    },
+    {
+      "id": "bach-maenner",
+      "text": "Mago ist jung und voller Eifer, und das Kriegshandwerk hat er von klein auf gelernt. Hannibal gibt ihm hundert Reiter und hundert Mann zu Fuß, die stärksten im Heer. Jeder von ihnen holt sich die Tapfersten aus seiner Einheit dazu. Am Ende sind es tausend Reiter und tausend Mann zu Fuß. Ihr habt einen Feind, sagt Hannibal, der für solche Listen blind ist.",
+      "spoken": "Mago ist jung und voller Eifer, und das Kriegshandwerk hat er von klein auf gelernt. Hannibal gibt ihm hundert Reiter und hundert Mann zu Fuß, die stärksten im Heer. Jeder von ihnen holt sich die Tapfersten aus seiner Einheit dazu. Am Ende sind es tausend Reiter und tausend Mann zu Fuß. Ihr habt einen Feind, sagt Hannibal, der für solche Listen blind ist.",
+      "seconds": 18.903
+    },
+    {
+      "id": "bach-nacht",
+      "text": "In der Nacht ziehen sie los. Wer sich so verstecken will, sagt Polybius, der legt die Waffen, die auffallen, flach auf den Boden und schiebt den Helm unter den Schild. In dieser Nacht regnet es, und die Trebia steigt.",
+      "spoken": "In der Nacht ziehen sie los. Wer sich so verstecken will, sagt Polybius, der legt die Waffen, die auffallen, flach auf den Boden und schiebt den Helm unter den Schild. In dieser Nacht regnet es, und die Trebia steigt.",
+      "seconds": 11.086
+    },
+    {
+      "id": "morgen-reiter",
+      "text": "Es wird hell, irgendwann um den kürzesten Tag des Jahres. Vor dem römischen Lager tauchen Numider auf. Sie reiten bis an die Tore und werfen ihre Speere auf die Wachen. Gefrühstückt hat bei den Römern noch fast keiner. Und genau das hat Hannibal gewollt.",
+      "spoken": "Es wird hell, irgendwann um den kürzesten Tag des Jahres. Vor dem römischen Lager tauchen Numider auf. Sie reiten bis an die Tore und werfen ihre Speere auf die Wachen. Gefrühstückt hat bei den Römern noch fast keiner. Und genau das hat Hannibal gewollt.",
+      "seconds": 13.498
+    },
+    {
+      "id": "morgen-hinaus",
+      "text": "Sempronius schickt sofort alle seine Reiter hinaus. Dann sechstausend Speerwerfer. Dann das ganze Heer. Die Numider weichen aus, kehren um, werfen und weichen wieder aus. Und mit jedem Mal sind sie ein Stück näher am Fluss.",
+      "spoken": "Sempronius schickt sofort alle seine Reiter hinaus. Dann sechstausend Speerwerfer. Dann das ganze Heer. Die Numider weichen aus, kehren um, werfen und weichen wieder aus. Und mit jedem Mal sind sie ein Stück näher am Fluss.",
+      "seconds": 12.161
+    },
+    {
+      "id": "morgen-wasser",
+      "text": "Dann sind sie drüben, und die Römer gehen hinterher. Und da stehst du nun im Wasser. Bis zur Brust.",
+      "spoken": "Dann sind sie drüben, und die Römer gehen hinterher. Und da stehst du nun im Wasser. Bis zur Brust.",
+      "seconds": 4.833
+    },
+    {
+      "id": "morgen-tajo",
+      "text": "Am Tajo hat Hannibal schon einmal gewartet, bis ein Feind durch den Fluss kam. Damals hat er ihn im Wasser angegriffen. Diesmal lässt er sie hinüber. Und jetzt liegt der Fluss in ihrem Rücken.",
+      "spoken": "Am Tajo hat Hannibal schon einmal gewartet, bis ein Feind durch den Fluss kam. Damals hat er ihn im Wasser angegriffen. Diesmal lässt er sie hinüber. Und jetzt liegt der Fluss in ihrem Rücken.",
+      "seconds": 9.352
+    },
+    {
+      "id": "linie-zahlen",
+      "text": "Jetzt stellen sich die Heere auf. Die Römer haben etwa sechsunddreißigtausend Mann zu Fuß, sagt Polybius. Livius kommt auf noch ein paar Tausend mehr. Hannibal hat zwanzigtausend in einer langen Reihe und davor achttausend mit Speeren und Schleudern. Zu Fuß sind die Römer also stärker.",
+      "spoken": "Jetzt stellen sich die Heere auf. Die Römer haben etwa sechsunddreißigtausend Mann zu Fuß, sagt Polybius. Livius kommt auf noch ein paar Tausend mehr. Hannibal hat zwanzigtausend in einer langen Reihe und davor achttausend mit Speeren und Schleudern. Zu Fuß sind die Römer also stärker.",
+      "seconds": 15.091
+    },
+    {
+      "id": "linie-reiter",
+      "text": "Aber zähl die Pferde. Viertausend Reiter hat Sempronius. Hannibal hat mehr als zehntausend, die Kelten mitgerechnet. Und bei seinen Flügeln stehen die Elefanten.",
+      "spoken": "Aber zähl die Pferde. Viertausend Reiter hat Sempronius. Hannibal hat mehr als zehntausend, die Kelten mitgerechnet. Und bei seinen Flügeln stehen die Elefanten.",
+      "seconds": 9.276
+    },
+    {
+      "id": "linie-langsam",
+      "text": "Sempronius lässt vorrücken, langsam und in guter Ordnung, so wie es sich für Römer gehört. Seine Speerwerfer sind seit dem Morgengrauen auf den Beinen. Die meisten Speere haben sie schon nach den Numidern geworfen. Und die übrigen sind so nass, dass sie nichts mehr taugen.",
+      "spoken": "Sempronius lässt vorrücken, langsam und in guter Ordnung, so wie es sich für Römer gehört. Seine Speerwerfer sind seit dem Morgengrauen auf den Beinen. Die meisten Speere haben sie schon nach den Numidern geworfen. Und die übrigen sind so nass, dass sie nichts mehr taugen.",
+      "seconds": 13.26
+    },
+    {
+      "id": "zange-reiter",
+      "text": "Dann greifen Hannibals Reiter an, auf beiden Seiten zugleich. Sie sind ausgeruht, und sie sind viel mehr. Die römischen Reiter weichen zurück. Ihre Pferde scheuen vor den Elefanten, erzählt Livius, vor dem Anblick und vor dem fremden Geruch. Jetzt ist das römische Fußvolk an den Seiten ungeschützt.",
+      "spoken": "Dann greifen Hannibals Reiter an, auf beiden Seiten zugleich. Sie sind ausgeruht, und sie sind viel mehr. Die römischen Reiter weichen zurück. Ihre Pferde scheuen vor den Elefanten, erzählt Livius, vor dem Anblick und vor dem fremden Geruch. Jetzt ist das römische Fußvolk an den Seiten ungeschützt.",
+      "seconds": 15.193
+    },
+    {
+      "id": "zange-mitte",
+      "text": "In der Mitte halten sie stand. Halb erfroren und mit leerem Magen kämpfen sie lange, und keiner weicht. Leichte Truppen gehen sogar auf die Elefanten los. Mit Speeren bringen sie die Tiere zum Umdrehen, und dann stechen sie ihnen unter den Schwanz, wo die Haut am weichsten ist. So erzählt es Livius.",
+      "spoken": "In der Mitte halten sie stand. Halb erfroren und mit leerem Magen kämpfen sie lange, und keiner weicht. Leichte Truppen gehen sogar auf die Elefanten los. Mit Speeren bringen sie die Tiere zum Umdrehen, und dann stechen sie ihnen unter den Schwanz, wo die Haut am weichsten ist. So erzählt es Livius.",
+      "seconds": 14.805
+    },
+    {
+      "id": "zange-mago",
+      "text": "Und während sie noch kämpfen, wird hinter den Römern die Ebene lebendig. An dem Bach sind sie vorhin vorbeimarschiert, und keiner hat etwas gesehen. Jetzt brechen Mago und seine Männer aus dem Gestrüpp und fallen über die letzten Reihen her.",
+      "spoken": "Und während sie noch kämpfen, wird hinter den Römern die Ebene lebendig. An dem Bach sind sie vorhin vorbeimarschiert, und keiner hat etwas gesehen. Jetzt brechen Mago und seine Männer aus dem Gestrüpp und fallen über die letzten Reihen her.",
+      "seconds": 10.853
+    },
+    {
+      "id": "durchbruch-fluegel",
+      "text": "Die römischen Flügel geben nach. Vor ihnen stehen die Elefanten, und von den Seiten drängen die leichten Truppen. Sie drehen sich um und laufen. Und hinter ihnen liegt der Fluss.",
+      "spoken": "Die römischen Flügel geben nach. Vor ihnen stehen die Elefanten, und von den Seiten drängen die leichten Truppen. Sie drehen sich um und laufen. Und hinter ihnen liegt der Fluss.",
+      "seconds": 8.684
+    },
+    {
+      "id": "durchbruch-zehntausend",
+      "text": "Nur vorn in der Mitte geht es noch vorwärts. Da schlagen sich Römer durch die Kelten und durch einen Teil der Libyer, mitten durch Hannibals Reihe. Zehntausend Mann kommen auf der anderen Seite heraus. Aber zurück können sie nicht. Da sind Hannibals Reiter, da ist der Fluss, und der Regen prasselt auf sie herunter. Also schließen sie die Reihen und marschieren nach Placentia.",
+      "spoken": "Nur vorn in der Mitte geht es noch vorwärts. Da schlagen sich Römer durch die Kelten und durch einen Teil der Libyer, mitten durch Hannibals Reihe. Zehntausend Mann kommen auf der anderen Seite heraus. Aber zurück können sie nicht. Da sind Hannibals Reiter, da ist der Fluss, und der Regen prasselt auf sie herunter. Also schließen sie die Reihen und marschieren nach Placentia.",
+      "seconds": 18.277
+    },
+    {
+      "id": "durchbruch-ufer",
+      "text": "Viele andere rennen zurück an die Trebia. Durch dieses Wasser sind sie gekommen. Manche springen und werden von den Strudeln verschluckt. Manche zögern, und die holt der Feind ein. Die meisten, die nicht entkommen, sterben dort, unter den Elefanten und den Reitern.",
+      "spoken": "Viele andere rennen zurück an die Trebia. Durch dieses Wasser sind sie gekommen. Manche springen und werden von den Strudeln verschluckt. Manche zögern, und die holt der Feind ein. Die meisten, die nicht entkommen, sterben dort, unter den Elefanten und den Reitern.",
+      "seconds": 13.235
+    },
+    {
+      "id": "durchbruch-kaelte",
+      "text": "Hannibal hat gewonnen. Gestorben sind auf seiner Seite vor allem Kelten. Seine Männer jubeln, sagt Polybius. Sie sind so durchgefroren, dass sie sich kaum freuen können, sagt Livius. Und in der Nacht darauf setzen die Römer, die noch im Lager waren, auf Flößen über den Fluss. Scipio führt sie leise davon, hinter die Mauern von Placentia. Die Karthager hören es nicht, denn der Regen ist zu laut. Oder sie sind so müde, sagt Livius, dass sie nur so tun.",
+      "spoken": "Hannibal hat gewonnen. Gestorben sind auf seiner Seite vor allem Kelten. Seine Männer jubeln, sagt Polybius. Sie sind so durchgefroren, dass sie sich kaum freuen können, sagt Livius. Und in der Nacht darauf setzen die Römer, die noch im Lager waren, auf Flößen über den Fluss. Scipio führt sie leise davon, hinter die Mauern von Placentia. Die Karthager hören es nicht, denn der Regen ist zu laut. Oder sie sind so müde, sagt Livius, dass sie nur so tun.",
+      "seconds": 24.636
+    },
+    {
+      "id": "nachricht-brief",
+      "text": "Sempronius würde die Niederlage am liebsten verschweigen. Er lässt in Rom ausrichten: Es gab eine Schlacht. Der Sturm hat uns den Sieg genommen.",
+      "spoken": "Sempronius würde die Niederlage am liebsten verschweigen. Er lässt in Rom ausrichten: Es gab eine Schlacht. Der Sturm hat uns den Sieg genommen.",
+      "seconds": 7.049
+    },
+    {
+      "id": "nachricht-rom",
+      "text": "Zuerst glauben sie ihm. Dann kommen andere Nachrichten. Das Heer hat sein Lager verlassen und sitzt hinter Stadtmauern. Die Kelten sind zu Hannibal übergegangen. Essen bekommen die Soldaten nur noch über den Po, vom Meer her. Und jetzt hat Rom Angst. Manche sehen Hannibal schon vor den Toren.",
+      "spoken": "Zuerst glauben sie ihm. Dann kommen andere Nachrichten. Das Heer hat sein Lager verlassen und sitzt hinter Stadtmauern. Die Kelten sind zu Hannibal übergegangen. Essen bekommen die Soldaten nur noch über den Po, vom Meer her. Und jetzt hat Rom Angst. Manche sehen Hannibal schon vor den Toren.",
+      "seconds": 14.604
+    },
+    {
+      "id": "nachricht-ruestung",
+      "text": "Aber wenn Rom wirklich Angst hat, sagt Polybius, dann ist es am gefährlichsten. Sie wählen zwei neue Konsuln. Sie heben neue Legionen aus. Sie rüsten sechzig Kriegsschiffe und schicken Vorräte nach Norden.",
+      "spoken": "Aber wenn Rom wirklich Angst hat, sagt Polybius, dann ist es am gefährlichsten. Sie wählen zwei neue Konsuln. Sie heben neue Legionen aus. Sie rüsten sechzig Kriegsschiffe und schicken Vorräte nach Norden.",
+      "seconds": 11.468
+    },
+    {
+      "id": "winter-gefangene",
+      "text": "Hannibal überwintert bei den Kelten. Seine römischen Gefangenen bekommen gerade genug zu essen. Aber auch Verbündete der Römer sind dabei, Männer aus Italien. Die behandelt er freundlich, und dann ruft er sie zusammen. Ich bin nicht gekommen, um gegen euch zu kämpfen, sagt er. Ich kämpfe für euch, gegen Rom. Sie dürfen nach Hause gehen. Ohne Lösegeld.",
+      "spoken": "Hannibal überwintert bei den Kelten. Seine römischen Gefangenen bekommen gerade genug zu essen. Aber auch Verbündete der Römer sind dabei, Männer aus Italien. Die behandelt er freundlich, und dann ruft er sie zusammen. Ich bin nicht gekommen, um gegen euch zu kämpfen, sagt er. Ich kämpfe für euch, gegen Rom. Sie dürfen nach Hause gehen. Ohne Lösegeld.",
+      "seconds": 18.404
+    },
+    {
+      "id": "winter-victumulae",
+      "text": "Livius erzählt aus diesem Winter auch etwas anderes. In dem Ort Victumulae ergeben sich die Leute und liefern ihre Waffen ab. Dann bekommen Hannibals Männer plötzlich ein Zeichen, und sie plündern die Stadt.",
+      "spoken": "Livius erzählt aus diesem Winter auch etwas anderes. In dem Ort Victumulae ergeben sich die Leute und liefern ihre Waffen ab. Dann bekommen Hannibals Männer plötzlich ein Zeichen, und sie plündern die Stadt.",
+      "seconds": 10.453
+    },
+    {
+      "id": "winter-peruecken",
+      "text": "Wer soll so einem Mann trauen? Und er selbst traut den Kelten auch nicht. Sie könnten ihn umbringen, fürchtet er. Also lässt er sich Perücken machen, für junge Männer und für alte, und dazu die passenden Kleider. Mal ist er jung, mal ist er alt. Selbst wer ihn gut kennt, erkennt ihn kaum.",
+      "spoken": "Wer soll so einem Mann trauen? Und er selbst traut den Kelten auch nicht. Sie könnten ihn umbringen, fürchtet er. Also lässt er sich Perücken machen, für junge Männer und für alte, und dazu die passenden Kleider. Mal ist er jung, mal ist er alt. Selbst wer ihn gut kennt, erkennt ihn kaum.",
+      "seconds": 14.589
+    },
+    {
+      "id": "elefant-sturm",
+      "text": "Beim ersten Hauch von Frühling will er über den Apennin, sagt Livius. Ein Sturm reißt ihm die Zelte weg, und zwei Tage lang sitzt das Heer im Eis fest. Dann kehrt er um.",
+      "spoken": "Beim ersten Hauch von Frühling will er über den Apennin, sagt Livius. Ein Sturm reißt ihm die Zelte weg, und zwei Tage lang sitzt das Heer im Eis fest. Dann kehrt er um.",
+      "seconds": 9.097
+    },
+    {
+      "id": "elefant-einer",
+      "text": "Und die Elefanten? Siebenunddreißig waren es an der Rhone. An der Trebia haben sie die Römer noch zurückgedrängt. Dann kamen Regen, Schnee und Kälte, und fast alle sind gestorben. Sieben hat erst der Sturm im Gebirge geholt, sagt Livius. Einer bleibt.",
+      "spoken": "Und die Elefanten? Siebenunddreißig waren es an der Rhone. An der Trebia haben sie die Römer noch zurückgedrängt. Dann kamen Regen, Schnee und Kälte, und fast alle sind gestorben. Sieben hat erst der Sturm im Gebirge geholt, sagt Livius. Einer bleibt.",
+      "seconds": 13.997
+    },
+    {
+      "id": "elefant-sumpf",
+      "text": "Bei Polybius bricht Hannibal auf, sobald die Jahreszeit wechselt. Er fragt die Leute, die das Land kennen, nach den Wegen nach Etrurien. Die meisten sind lang, und der Feind kennt sie. Aber es gibt einen kurzen, auf dem ihn keiner erwartet. Er führt durch die Sümpfe.",
+      "spoken": "Bei Polybius bricht Hannibal auf, sobald die Jahreszeit wechselt. Er fragt die Leute, die das Land kennen, nach den Wegen nach Etrurien. Die meisten sind lang, und der Feind kennt sie. Aber es gibt einen kurzen, auf dem ihn keiner erwartet. Er führt durch die Sümpfe.",
+      "seconds": 13.218
+    }
+  ]
+}
