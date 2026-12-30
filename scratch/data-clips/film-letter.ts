@@ -5,18 +5,11 @@ import type { Shot } from "./film.ts";
 import { FACE, sheet, write } from "./names-night.ts";
 import { off, on, span, spoken } from "./spoken.ts";
 import { blend, INK, plate, stamp, TYPE, wide } from "./parts.ts";
+import { all, DIM, envelope, grime, lampOver, sheetPaper, strike, wood } from "./film-kit.ts";
 import { BLACK, cam, fog, glow, lens, old_, person, rnd, sky, trees, village } from "./opening.ts";
 declare const d3: any;
 
 export const LETTER: Shot[] = (() => {
-  const DIM = { lamp: "#2a250f", plate: "#2a250f", ink: "#0f0e08" };
-  const all = (g: Ctx, c: string) => { g.fillStyle = c; g.fillRect(0, 0, W, H); };
-  /** Old paper with fibres and stains, drawn once. */
-  let stock: HTMLCanvasElement | undefined;
-  const sheetPaper = () => { if (stock) return stock; const l = sheet(1500, 1900); l.fillStyle = "#e4d9bf"; l.fillRect(0, 0, 1500, 1900); for (let i = 0; i < 5200; i++) { l.strokeStyle = `rgba(${rnd(i) > 0.5 ? "255,250,232" : "110,88,54"},${0.05 + 0.1 * rnd(i, 1)})`; l.lineWidth = 1; const x = rnd(i, 2) * 1500, y = rnd(i, 3) * 1900; l.beginPath(); l.moveTo(x, y); l.lineTo(x + (rnd(i, 4) - 0.5) * 26, y + (rnd(i, 5) - 0.5) * 26); l.stroke(); } for (let i = 0; i < 9; i++) { const x = rnd(i, 6) * 1500, y = rnd(i, 7) * 1900, r = 160 + 300 * rnd(i, 8), s = l.createRadialGradient(x, y, 0, x, y, r); s.addColorStop(0, "rgba(140,104,52,.13)"); s.addColorStop(1, "rgba(140,104,52,0)"); l.fillStyle = s; l.fillRect(0, 0, 1500, 1900); } return (stock = l.canvas); };
-  /** Typed as by a machine: every letter a little off its line, some struck harder. */
-  const strike = (g: Ctx, s: string, x: number, y: number, size: number, n: number, o: { bold?: boolean; color?: string } = {}) => { g.font = `${o.bold ? 700 : 400} ${size}px ${TYPE}`; g.textBaseline = "alphabetic"; g.textAlign = "left"; const w = g.measureText("m").width; for (let i = 0; i < Math.min(n, s.length); i++) { g.save(); g.globalAlpha *= 0.78 + 0.22 * rnd(i, size); g.fillStyle = o.color ?? INK; g.fillText(s[i], x + i * w, y + (rnd(i, 3) - 0.5) * size * 0.07); g.restore(); } return w; };
-  const lampOver = (g: Ctx, x: number, y: number, r: number, a = 0.5) => glow(g, x, y, r, "255,204,132", a);
 
   // The machine: roller, paper, and one arm that comes up with each letter.
   const DATE = "den 14. Juni 1937", STEP = 0.27;
@@ -32,14 +25,6 @@ export const LETTER: Shot[] = (() => {
       for (let r_ = 0; r_ < 2; r_++) for (let i = 0; i < 12; i++) { const hit = up > 0.3 && i === (n * 5) % 12 && r_ === n % 2, x = 330 + i * 116 + r_ * 50, y = 985 + r_ * 96 + (hit ? 18 : 0); g.fillStyle = "#050505"; g.beginPath(); g.ellipse(x, y + 9, 47, 34, 0, 0, 7); g.fill(); g.fillStyle = "#d9d2c0"; g.beginPath(); g.ellipse(x, y, 45, 31, 0, 0, 7); g.fill(); g.fillStyle = "#14130f"; g.beginPath(); g.ellipse(x, y, 38, 25, 0, 0, 7); g.fill(); g.fillStyle = "#d9d2c0"; g.font = `600 32px ${FACE}`; g.textAlign = "center"; g.fillText("QWERTZUIOPASDFGHJKLYXCVB"[i + r_ * 12], x, y + 11); }
     }); lens(g, t, 0.85);
   }
-  function envelope(g: Ctx, x: number, y: number, s: number, turn: number, o: { secret?: number; open?: number; letter?: number } = {}) {
-    g.save(); g.translate(x, y); g.rotate(turn); g.scale(s, s); g.shadowColor = "rgba(0,0,0,.8)"; g.shadowBlur = 40; g.shadowOffsetY = 18;
-    if (o.open) { g.fillStyle = "#a88d5c"; g.beginPath(); g.moveTo(-330, -210); g.lineTo(0, -210 - 210 * o.open); g.lineTo(330, -210); g.fill(); } g.fillStyle = "#8f774c"; g.fillRect(-330, -210, 660, 420); g.shadowColor = "transparent";
-    if (o.letter !== undefined) { g.save(); g.beginPath(); g.rect(-900, -2000, 1800, 2205); g.clip(); g.drawImage(sheetPaper(), 0, 0, 1500, 1000, -300, -205 - 620 * o.letter, 600, 400); g.fillStyle = "rgba(60,50,34,.5)"; for (let i = 0; i < 7; i++) g.fillRect(-250, -150 - 620 * o.letter + i * 40, 500 - 170 * rnd(i, 6), 9); g.restore(); }
-    g.fillStyle = "#c3a874"; g.beginPath(); g.moveTo(-330, 210); g.lineTo(-330, -210); g.lineTo(0, o.letter === undefined ? -210 : 40); g.lineTo(330, -210); g.lineTo(330, 210); g.fill(); if (o.letter === undefined) { g.fillRect(-330, -210, 660, 420); g.strokeStyle = "rgba(80,58,24,.35)"; g.lineWidth = 3; g.strokeRect(-322, -202, 644, 404); g.fillStyle = "rgba(60,46,24,.55)"; for (let i = 0; i < 3; i++) g.fillRect(-60, 20 + i * 44, 270 - i * 60, 8); } else { g.strokeStyle = "rgba(80,58,24,.45)"; g.lineWidth = 3; g.beginPath(); g.moveTo(-330, -210); g.lineTo(0, 40); g.lineTo(330, -210); g.stroke(); }
-    if (o.secret) stamp(g, "Geheim", -150, -100, 62, o.secret); g.restore();
-  }
-  const wood = (g: Ctx) => { all(g, "#1c120b"); for (let i = 0; i < 60; i++) { g.strokeStyle = `rgba(${i % 2 ? "0,0,0" : "120,78,42"},${0.08 + 0.12 * rnd(i, 2)})`; g.lineWidth = 2 + 5 * rnd(i, 3); const y = -80 + i * 22; g.beginPath(); g.moveTo(-300, y); g.bezierCurveTo(500, y + 30 * (rnd(i) - 0.5), 1300, y + 40 * (rnd(i, 1) - 0.5), W + 300, y); g.stroke(); } };
   const slide = spoken("brief-stuertz", 2, "geheimen");
   function closing(g: Ctx, t: number) { const s = t - 100.6, hit = seg(t, slide - 0.12, slide + 0.02), shake = t > slide ? 9 * Math.exp(-(t - slide) * 9) * Math.sin((t - slide) * 70) : 0, k = seg(t, 100.8, 102.0), shut = t > slide - 0.55; wood(g); cam(g, mix(1.05, 1.32, ease(s / 4.6)), 960, 560 + shake, () => { lampOver(g, 700, 300, 1100, 0.55); envelope(g, 960, 620, 1.25, -0.05, shut ? { secret: hit } : { open: 1 - seg(t, slide - 1.0, slide - 0.6), letter: 1 - k }); }); lens(g, t, 0.9); }
   /** The man at his desk, against the window. We have no picture of him, so there is no face. */
@@ -69,7 +54,6 @@ export const LETTER: Shot[] = (() => {
   }
   // The sign of the opening once more: only one word shines in it.
   const WEN = on("brief-wendisch") - 0.3, SCH = spoken("brief-wendisch", 2, "Schild");
-  const grime = (g: Ctx, w: number, z: number, seed = 0) => { for (let i = 0; i < 110; i++) { g.fillStyle = `rgba(40,30,8,${0.05 + 0.13 * rnd(i, 4 + seed)})`; g.beginPath(); g.ellipse((rnd(i, seed) - 0.5) * w, (rnd(i, 1 + seed) - 0.5) * z, 3 + 24 * rnd(i, 2) ** 3, 2 + 12 * rnd(i, 3) ** 3, rnd(i, 5) * 3, 0, 7); g.fill(); } };
   function wendisch(g: Ctx, t: number) {
     const s = t - WEN, back = ease(seg(t, on("brief-wendisch", 2) - 0.5, SCH + 0.6)), z = mix(2.05, 1.02, back), w = 1560; all(g, BLACK); trees(g, 960, 13, 200, "#0a0f17"); fog(g, 640, s * 60, 0.8, 1.2);
     cam(g, z + s * 0.012, mix(640, 960, back), 520, () => { g.save(); g.translate(960, 500); g.rotate(0.008 * Math.sin(s * 1.4)); g.fillStyle = "#232b35"; g.fillRect(-16, 170, 32, 900); plate(g, "", 0, 0, w, 238, { ...old_, plate: d3.interpolateRgb("#151207", "#8a6f0c")(0.25 + 0.4 * back) });
@@ -124,5 +108,5 @@ export const LETTER: Shot[] = (() => {
     for (let i = 0; i < 90; i++) { const v = 40 + 90 * rnd(i, 2), y = (rnd(i) * 1300 + s * v) % 1200 - 60, x = (rnd(i, 1) * 2100 + 40 * Math.sin(s * 0.7 + i) + s * 30) % 2000 - 40, r = 1 + 3.4 * rnd(i, 4) ** 2; g.fillStyle = `rgba(236,244,252,${0.2 + 0.4 * rnd(i, 5)})`; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); } fog(g, hz - 120, s * 40, 0.7 * up); lens(g, t, 0.7);
   }
   void (0 as unknown as P);
-  return [[95, machine], [100.6, closing], [on("brief-stuertz", 3) - 0.2, office], [on("brief-verschwinden") - 0.25, quoted], [RIV, river], [WEN, wendisch], [DESK, desks], [LIST, listing], [DRV, threeSigns], [on("brief-antwort", 3) - 0.35, endings], [on("brief-antwort", 4) - 0.25, answer], [ASK, twoLetters], [SN, snowy], [WHO + 4.2, (g) => all(g, "#000")]];
+  return [[95, machine], [100.6, closing], [on("brief-stuertz", 3) - 0.2, office], [on("brief-verschwinden") - 0.25, quoted], [RIV, river], [WEN, wendisch], [DESK, desks], [LIST, listing], [DRV, threeSigns], [on("brief-antwort", 3) - 0.35, endings], [on("brief-antwort", 4) - 0.25, answer], [ASK, twoLetters], [SN, snowy]];
 })();

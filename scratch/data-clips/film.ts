@@ -10,10 +10,14 @@ import { on } from "./spoken.ts";
 import { lens } from "./opening.ts";
 import { MAPS } from "./film-maps.ts";
 import { LETTER } from "./film-letter.ts";
+import { NAMES } from "./film-names.ts";
+import { COUNCIL } from "./film-council.ts";
+import { AFTER } from "./film-after.ts";
+import { ENDING } from "./film-end.ts";
 declare const DATA: any;
 
 export type Shot = [number, (g: Ctx, t: number) => void];
-const RUN = [...LETTER, ...MAPS].sort((a, b) => a[0] - b[0]);
+const RUN = [...LETTER, ...NAMES, ...COUNCIL, ...MAPS, ...AFTER, ...ENDING].sort((a, b) => a[0] - b[0]);
 /** Where a part begins: just before its first sentence. The first follows the title of the opening. */
 const STARTS: [string, number][] = [["1-brief", 95], ["2-spur", on("spur-karte") - 1.2], ["3-schild", on("schild-umdrehen") - 1.0], ["4-angriff", on("angriff-zurueck") - 1.0], ["5-werkstatt", on("werkstatt-druck") - 0.6], ["6-nein", on("nein-thueringen") - 1.0], ["7-danach", on("danach-stuertz") - 0.6], ["8-zaun", on("zaun-grenze") - 1.2], ["9-blatt", on("blatt-raum") - 1.0], ["10-ende", on("ende-65") - 1.0]];
 const whole = (s: number) => Math.round(s * 30) / 30, ends = [...STARTS.slice(1).map(([, s]) => whole(s)), whole(DATA.voice.seconds + 4)];
