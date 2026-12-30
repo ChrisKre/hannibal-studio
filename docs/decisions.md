@@ -9,6 +9,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - The videos are in German, for viewers of 35 and over; facts, roles and docs are in English. [5 Dec][5c] [17 Dec][17a]
 - The focus is on battles and strategy. [7 Dec][7c]
 - An episode lasts 20 to 25 minutes. The Alps video is one 20-minute episode, from the Rhône to the plain of the Po. [7 Dec][7e] [27 Dec][27a]
+- **Hannibal: the film of the Rhône half is finished before new scripts or map tools begin.** Work the owner has ordered goes on. [30 Dec](decisions/2026-12-30-rhone-film-first.md)
 - The series has 30 episodes as a working draft, not as a final list. [7 Dec][7c] [7 Dec][7e]
 - The Caesar series tells the war in Gaul and the civil war, 58 to 44 BC, in two seasons of 12 and 10 episodes ([outline](../series/caesar/knowledge/outline.md)). The first works on its own; titles may still change. [30 Dec][30d] [30 Dec][30f]
 - Each episode is its own story with its own shape, never the same shape twice in a row. It has a title card and ends on a cliffhanger, without a preview. [8 Dec][8g] [17 Dec][17a]
