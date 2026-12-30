@@ -2,12 +2,17 @@
   "format": 1,
   "script": "die-auswanderer-a",
   "episode": "die-auswanderer",
-  "version": 1,
+  "version": 2,
   "fidelity": "board",
   "changes": [
     {
       "version": 1,
-      "what": "Erstes Storyboard, nach der Skriptfassung mit den beiden Zusätzen (#723)",
+      "what": "Erstes Storyboard, nach der Skriptfassung mit allen Zusätzen aus den Büchern",
+      "answers": []
+    },
+    {
+      "version": 2,
+      "what": "Viel weniger Schnitte: 15 Ansichten und 14 Schnitte statt 42 Bildwechseln. Der Wall an der Rhone hat Lücken.",
       "answers": []
     }
   ],
@@ -15,19 +20,79 @@
   "header": {
     "stages": [
       {
+        "stage": "gaul-east",
+        "beats": "feuer-haeuser, feuer-mehl, titel, bruecke-grund, bruecke-weg",
+        "why": "Ansicht 1: Land der Helvetier, 350 km. Brand, Titel und die zwei Wege spielen auf demselben Bild"
+      },
+      {
         "stage": "gaul",
-        "beats": "bruecke-caesar, grenze-legionen, grenze-warum, grenze-triumph",
-        "why": "Die weite Karte: Rom, Aquileia, Genf und die Santonen in einem Bild"
+        "beats": "bruecke-caesar",
+        "why": "Ansicht 2: Weite Karte, 1220 km. Rom und Genf zugleich"
+      },
+      {
+        "stage": "Rhone bei Genf",
+        "beats": "bruecke-bitte, bruecke-nein, bruecke-wall, bruecke-zeit, bruecke-antwort, bruecke-nacht, bruecke-schmal",
+        "why": "Ansicht 3: Rhone bei Genf, 12 bis 26 km. Bitte, Wall, Nein und Nachtangriff an einem Fluss"
       },
       {
         "stage": "gaul-east",
-        "beats": "feuer-haeuser, feuer-mehl, titel, bruecke-grund, bruecke-weg, bruecke-nein, grenze-dumnorix, grenze-rhone, fluss-angebot, fluss-geiseln, brot-abstand, brot-schiffe, brot-morgen, wende-wahl, wende-verrat, wende-einsatz, wagen-ueberlebende, liste-namen, liste-fehlen, liste-aufbau, liste-warum, liste-ariovist, liste-freund",
-        "why": "Die mittlere Karte vom Rhein bis hinter Bibracte, für den Zug und die Verfolgung"
+        "beats": "grenze-dumnorix",
+        "why": "Ansicht 4: Von Bibracte bis zum Rhein, 420 km. Drei Völker zugleich"
       },
       {
-        "stage": "Naher Grund (noch nicht gebaut)",
-        "beats": "bruecke-bitte, bruecke-wall, bruecke-zeit, bruecke-antwort, bruecke-nacht, bruecke-schmal, fluss-saone, fluss-ueberfall, fluss-rache, fluss-labienus, fluss-bruecke, brot-berg, berg-plan, berg-licht, berg-considius, berg-wahrheit, berg-brot, wende-jaeger, wende-plan-caesar, wende-plan-helvetier, wende-pferd, hang-speere, hang-schwerter, hang-flanke, hang-zwei, hang-abend, hang-weichen, wagen-wall, wagen-familien, wagen-schweigen, liste-ergeben",
-        "why": "Rhone bei Genf, Saône, der Berg des verlorenen Morgens, das Schlachtfeld und die Übergabe"
+        "stage": "gaul",
+        "beats": "grenze-legionen, grenze-warum, grenze-triumph, grenze-rhone",
+        "why": "Ansicht 5: Weite Karte, 1220 km. Dieselbe Ansicht wie bei Caesars Eile nach Genf"
+      },
+      {
+        "stage": "Saône",
+        "beats": "fluss-saone, fluss-ueberfall, fluss-rache, fluss-labienus, fluss-bruecke",
+        "why": "Ansicht 6: Saône, 7 km. Überfahrt, Überfall, Rückblick und Brücke an einer Stelle"
+      },
+      {
+        "stage": "gaul-east",
+        "beats": "fluss-angebot, fluss-geiseln, brot-abstand, brot-schiffe, brot-morgen",
+        "why": "Ansicht 7: Verfolgung, 195 km. Die ganze Strecke von der Saône bis Bibracte"
+      },
+      {
+        "stage": "Berg",
+        "beats": "brot-berg, berg-plan, berg-licht, berg-considius, berg-wahrheit, berg-brot",
+        "why": "Ansicht 8: Der Berg, 7,6 km. Der ganze verlorene Morgen in einem Bild"
+      },
+      {
+        "stage": "gaul-east",
+        "beats": "wende-wahl, wende-verrat",
+        "why": "Ansicht 9: Verfolgung, 195 km. Dieselbe Ansicht wie vor dem Berg"
+      },
+      {
+        "stage": "gaul-east",
+        "beats": "wende-einsatz",
+        "why": "Ansicht 10: Von Bibracte bis zum Rhein, 420 km. Der ganze Rückweg der Helvetier"
+      },
+      {
+        "stage": "Schlachtfeld",
+        "beats": "wende-jaeger, wende-plan-caesar, wende-plan-helvetier, wende-pferd, hang-speere, hang-schwerter, hang-flanke, hang-zwei, hang-abend, hang-weichen",
+        "why": "Ansicht 11: Schlachtfeld bei Tag, 5,6 km. Beide Hügel, die Wagen und die offene Flanke"
+      },
+      {
+        "stage": "Schlachtfeld",
+        "beats": "wagen-wall, wagen-familien, wagen-schweigen",
+        "why": "Ansicht 12: Schlachtfeld bei Nacht, 4 km. Die Wagenburg"
+      },
+      {
+        "stage": "gaul-east",
+        "beats": "wagen-ueberlebende",
+        "why": "Ansicht 13: Von Bibracte bis zum Rhein, 420 km. Der Zug nach Norden"
+      },
+      {
+        "stage": "Übergabe",
+        "beats": "liste-ergeben",
+        "why": "Ansicht 14: Übergabe, 4 km. Caesar und die Besiegten von nah"
+      },
+      {
+        "stage": "gaul-east",
+        "beats": "liste-namen, liste-fehlen, liste-aufbau, liste-warum, liste-ariovist, liste-freund",
+        "why": "Ansicht 15: Von Bibracte bis zum Rhein, 420 km. Von den Listen bis zu Ariovist ein Bild"
       }
     ],
     "theme": "Blockstil. Rom rot, Gallier blau, Verbündete gestreift. Die Skizzen zeigen Blöcke; im Film stehen dort kleine Männer.",
@@ -61,9 +126,9 @@
       "made_from": "3ab6f80502fd",
       "stage": "gaul-east",
       "camera": {
-        "start": "300 km breit",
+        "start": "350 km breit",
         "end": "unverändert",
-        "why": "Steht still. Die Feuer wandern durchs Bild, nicht die Kamera."
+        "why": "Erstes Bild. Es bleibt bis zu den zwei Wegen stehen; nur Licht und Farben wechseln."
       },
       "happens": "Etwa zwanzig Feuer gehen nacheinander an, vom Rhein bis zum Genfer See. Zwischen ihnen fädelt sich ein Zug aus Wagen und Menschen auf und rollt nach Südwesten. Kein Wagen dreht um.",
       "layers": [
@@ -104,20 +169,28 @@
           "why": "Damit das Feuer trägt. Caesar nennt keine Tageszeit"
         },
         {
+          "element": "Zweifel, dass alles brannte",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-burning-perhaps-exaggerated"
+          ]
+        },
+        {
           "element": "Reihenfolge der Brände",
           "tag": "invented",
           "why": "Nur für das Bild"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "feuer-mehl",
       "made_from": "89521a38fa5a",
       "stage": "gaul-east",
       "camera": {
-        "start": "200 km breit",
+        "start": "350 km breit",
         "end": "unverändert",
-        "why": "Steht still. Der Schritt vom blauen Volk zum roten Land ist die Bewegung."
+        "why": "Kein Schnitt. Im selben Bild kommt jetzt das rote Land dazu."
       },
       "happens": "Zwei Züge laufen auf Genf zu und halten am Ufer. Das Brotzeichen erscheint voll. Dann leuchtet jenseits der Rhone das Land rot auf, und eine Grenze zieht sich den Fluss entlang.",
       "layers": [
@@ -170,16 +243,17 @@
           "tag": "invented",
           "why": "Nur für das Bild"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "titel",
       "made_from": "99b39a123bde",
       "stage": "gaul-east",
       "camera": {
-        "start": "420 km breit",
+        "start": "350 km breit",
         "end": "unverändert",
-        "why": "Steht still."
+        "why": "Kein Schnitt. Das Bild wird nur dunkel."
       },
       "happens": "Das Bild wird dunkel, nur die Glut bleibt. Der Titel steht darüber.",
       "layers": [
@@ -210,16 +284,17 @@
           "tag": "invented",
           "why": "Gestaltung der Reihe, noch nicht entschieden"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "bruecke-grund",
       "made_from": "74ea539c8491",
       "stage": "gaul-east",
       "camera": {
-        "start": "300 km breit",
+        "start": "350 km breit",
         "end": "unverändert",
-        "why": "Steht still, damit der Ring aus Wasser und Bergen sich schließen kann."
+        "why": "Kein Schnitt. Die Glut erlischt, es wird Tag, und das Land ist wieder heil: So sieht man, dass wir zurückgehen."
       },
       "happens": "Rückblende: Das Land ist heil. Rhein, Jura, See und Rhone leuchten nacheinander auf und schließen das blaue Land ein. Wagen und Zugtiere sammeln sich in seiner Mitte.",
       "layers": [
@@ -263,16 +338,17 @@
           "tag": "invented",
           "why": "Ihre Lage nennt niemand"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "bruecke-weg",
       "made_from": "294ba76d7d9b",
       "stage": "gaul-east",
       "camera": {
-        "start": "190 km breit",
+        "start": "350 km breit",
         "end": "unverändert",
-        "why": "Steht still. Dünn gegen breit ist der ganze Gedanke."
+        "why": "Kein Schnitt. Dünn gegen breit ist der ganze Gedanke."
       },
       "happens": "Zwei Wege zeichnen sich. Der eine ist dünn und zwängt sich zwischen Jura und Fluss, der andere ist breit und läuft über die Rhone ins rote Land. Am Fluss blinken die flachen Stellen auf.",
       "layers": [
@@ -308,16 +384,17 @@
           "tag": "invented",
           "why": "Caesar sagt nur, dass es welche gibt"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "bruecke-caesar",
       "made_from": "478b173d4545",
       "stage": "gaul",
       "camera": {
-        "start": "1080 km breit",
+        "start": "1220 km breit",
         "end": "unverändert",
-        "why": "Steht still. Rom und Genf sind zugleich im Bild, damit die Strecke zu sehen ist. Schnitt auf die fallende Brücke am nahen Boden."
+        "why": "Schnitt auf die weite Karte. Rom und Genf sind zugleich im Bild, damit die Strecke zu sehen ist."
       },
       "happens": "Caesars Banner eilt von Rom an der Küste entlang nach Genf. Dort fällt die Brücke. Am Fluss steht eine einzige Legion, und aus der ganzen Provinz setzen sich kleine Gruppen in Bewegung.",
       "layers": [
@@ -354,16 +431,17 @@
           "tag": "invented",
           "why": "Keine Quelle nennt sie"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "bruecke-bitte",
       "made_from": "341bf03b2cd6",
       "stage": "Rhone bei Genf",
       "camera": {
-        "start": "10 km breit",
-        "end": "Nah heran, weil hier zum ersten Mal Menschen einander gegenüberstehen.",
-        "why": "Nah heran, weil hier zum ersten Mal Menschen einander gegenüberstehen."
+        "start": "12 km breit",
+        "end": "unverändert",
+        "why": "Schnitt an den Fluss. Zum ersten Mal stehen sich Menschen gegenüber."
       },
       "happens": "Drei Gesandte kommen am Rest der Brücke vorbei über den Fluss und bleiben vor Caesars Banner stehen. Drüben wartet dicht gedrängt das Volk.",
       "layers": [
@@ -407,18 +485,19 @@
           "tag": "assumed",
           "why": "Bei Genf, weil Caesar dort ist"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "bruecke-nein",
       "made_from": "564239e42d85",
-      "stage": "gaul-east",
+      "stage": "Rhone bei Genf",
       "camera": {
-        "start": "175 km breit",
-        "end": "unverändert",
-        "why": "Steht still. Schnitt vom nahen Gespräch auf die Karte, die Caesars Grund zeigt."
+        "start": "12 km breit",
+        "end": "26 km breit",
+        "why": "Kein Schnitt. Das Bild wird langsam weiter und zeigt, was die Gesandten nicht sehen."
       },
-      "happens": "Die Gesandten gehen zurück. Erst jetzt sehen wir, was sie nicht sehen: Weit hinter Caesar sind seine neuen Soldaten noch auf der Straße.",
+      "happens": "Die Gesandten gehen über den Fluss zurück. Erst jetzt sehen wir, was sie nicht sehen: Hinter Caesar sind seine neuen Soldaten noch auf der Straße.",
       "layers": [
         "Grund",
         "Banner, Seiten und Grenzen"
@@ -454,7 +533,8 @@
           "tag": "invented",
           "why": "Nur die Aushebung ist belegt"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "bruecke-wall",
@@ -462,10 +542,10 @@
       "stage": "Rhone bei Genf",
       "camera": {
         "start": "26 km breit",
-        "end": "Steht so hoch, dass See und Jura zugleich im Bild sind.",
-        "why": "Der Wall läuft durch das ganze Bild."
+        "end": "unverändert",
+        "why": "Kein Schnitt, das Bild steht. Es ist so weit, dass See und Jura zugleich zu sehen sind."
       },
-      "happens": "Vom See her wächst am südlichen Ufer der Wall, Stück um Stück, bis zum Jura. Kleine Festungen setzen sich darauf. Am anderen Ufer wartet das Volk.",
+      "happens": "Vom See her wächst am südlichen Ufer der Wall, Stück um Stück, bis zum Jura. Kleine Festungen setzen sich darauf. Dann verblassen einzelne Strecken zu einer dünnen Linie, und der Wall steht nur noch dort, wo man leicht hinüberkommt. Am anderen Ufer wartet das Volk.",
       "layers": [
         "Grund",
         "Wall und Graben",
@@ -493,9 +573,17 @@
           ]
         },
         {
-          "element": "Genauer Verlauf",
+          "element": "Lücken im Wall",
+          "tag": "fact",
+          "facts": [
+            "landmark-wall-not-continuous",
+            "goldsworthy-wall-perhaps-with-gaps"
+          ]
+        },
+        {
+          "element": "Welche Stellen befestigt sind",
           "tag": "assumed",
-          "why": "Am südlichen Ufer gezeichnet, durchgehend wie bei Caesar. Das Bild sagt es"
+          "why": "Kein Schriftsteller nennt sie. Gezeichnet am südlichen Ufer; das Bild sagt es"
         },
         {
           "element": "Zahl der Festungen",
@@ -507,18 +595,19 @@
           "tag": "reckoned",
           "why": "Neunzehn römische Meilen"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "bruecke-zeit",
       "made_from": "1daf7e5958a9",
       "stage": "Rhone bei Genf",
       "camera": {
-        "start": "17 km breit",
-        "end": "Langsam näher an den Fluss: links wird es voller, rechts wird es weniger.",
-        "why": "Langsam näher an den Fluss: links wird es voller, rechts wird es weniger."
+        "start": "26 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt. Drüben wird es weniger, hier wird es mehr."
       },
-      "happens": "Von Süden kommen neue Soldaten an den Wall und füllen die Lücken. Drüben brennen Kochfeuer, und das Brotzeichen verliert sein erstes Stück.",
+      "happens": "Von Süden kommen neue Soldaten an den Wall und verteilen sich dahinter. Drüben brennen Kochfeuer, und das Brotzeichen verliert sein erstes Stück.",
       "layers": [
         "Grund",
         "Wall und Graben",
@@ -555,16 +644,17 @@
           "tag": "invented",
           "why": "Nur für das Bild"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "bruecke-antwort",
       "made_from": "b131d0175f6d",
       "stage": "Rhone bei Genf",
       "camera": {
-        "start": "9 km breit",
+        "start": "26 km breit",
         "end": "unverändert",
-        "why": "Derselbe Blick wie bei der Bitte. Neu ist nur der Wall."
+        "why": "Kein Schnitt. Neu gegenüber der ersten Bitte ist nur der Wall."
       },
       "happens": "Die Gesandten kommen wieder. Diesmal steht hinter Caesar der fertige Wall. Sie bleiben kurz stehen und kehren um.",
       "layers": [
@@ -598,17 +688,25 @@
           "facts": [
             "wall-from-the-lake-to-the-jura"
           ]
+        },
+        {
+          "element": "Lücke im Wall",
+          "tag": "fact",
+          "facts": [
+            "landmark-wall-not-continuous"
+          ]
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "bruecke-nacht",
       "made_from": "e0ca292d2255",
       "stage": "Rhone bei Genf",
       "camera": {
-        "start": "7 km breit",
-        "end": "Bleibt auf der Seite des Walls und lässt die Flöße auf uns zukommen.",
-        "why": "Bleibt auf der Seite des Walls und lässt die Flöße auf uns zukommen."
+        "start": "26 km breit",
+        "end": "8 km breit",
+        "why": "Kein Schnitt. Während es dunkel wird, geht die Kamera langsam an den Fluss heran."
       },
       "happens": "Flöße und Watende kommen über den dunklen Fluss. Auf dem Wall laufen die Soldaten zusammen, Geschosse fliegen. Ein Floß nach dem anderen dreht ab, bis der Fluss leer ist.",
       "layers": [
@@ -651,16 +749,17 @@
           "tag": "invented",
           "why": "Caesar sagt nur, dass es mehrere sind"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "bruecke-schmal",
       "made_from": "4e2ab10ac0f8",
       "stage": "Rhone bei Genf",
       "camera": {
-        "start": "13 km breit",
-        "end": "Gleitet flussabwärts vom Wall bis dorthin, wo Berg und Fluss sich fast berühren.",
-        "why": "Gleitet flussabwärts vom Wall bis dorthin, wo Berg und Fluss sich fast berühren."
+        "start": "8 km breit",
+        "end": "13 km breit",
+        "why": "Kein Schnitt. Es wird Tag, und die Kamera gleitet flussabwärts dorthin, wo Berg und Fluss sich fast berühren."
       },
       "happens": "Der breite Weg über den Fluss erlischt. Übrig bleibt der dünne am Fuß des Jura. Über ihm steht eine Handvoll Bewaffneter, und der Zug hält an.",
       "layers": [
@@ -700,16 +799,17 @@
           "tag": "reckoned",
           "why": "Caesar sagt, wenige könnten den Weg sperren. Das Bild zeigt diese Möglichkeit und keinen Kampf"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "grenze-dumnorix",
       "made_from": "3b042e8fc64a",
       "stage": "gaul-east",
       "camera": {
-        "start": "260 km breit",
+        "start": "420 km breit",
         "end": "unverändert",
-        "why": "Steht still. Vier Völker müssen gleichzeitig zu sehen sein."
+        "why": "Schnitt auf die Karte. Die drei Völker müssen gleichzeitig zu sehen sein."
       },
       "happens": "Dumnorix kommt aus dem Land der Häduer und stellt sich zwischen die beiden Völker. Eine Linie geht zu den Sequanern, eine zu den Helvetiern. Dann leuchtet der schmale Weg auf.",
       "layers": [
@@ -742,16 +842,17 @@
           "tag": "assumed",
           "why": "Lesart ohne antike Karte, gestrichelt. Das Bild sagt es"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "grenze-legionen",
       "made_from": "46107f07a5b3",
       "stage": "gaul",
       "camera": {
-        "start": "860 km breit",
+        "start": "1220 km breit",
         "end": "unverändert",
-        "why": "Steht still. Zwei Bewegungen zugleich: Das Volk zieht weg, und das Heer kommt."
+        "why": "Schnitt auf die weite Karte. Das Volk zieht weg, und das Heer kommt, beides in einem Bild."
       },
       "happens": "Links rollen die Wagen am Ende des Walls vorbei nach Westen, Labienus bleibt zurück. Rechts sammeln sich fünf Legionen und schieben sich über die Alpen. Kleine Trupps auf den Höhen weichen.",
       "layers": [
@@ -792,16 +893,17 @@
             "dumnorix-opens-the-narrow-way"
           ]
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "grenze-warum",
       "made_from": "b2f3a9caeef0",
       "stage": "gaul",
       "camera": {
-        "start": "740 km breit",
+        "start": "1220 km breit",
         "end": "unverändert",
-        "why": "Steht still. Der Plan reicht von Genf bis zum Atlantik."
+        "why": "Kein Schnitt. Der Plan läuft durch das stehende Bild bis zum Atlantik."
       },
       "happens": "Eine gestrichelte Linie zieht sich nach Westen bis zu den Santonen, nahe an der Provinz vorbei. Im Land der Häduer brennen Felder, und von dort läuft ein Bote zu Caesar.",
       "layers": [
@@ -851,16 +953,17 @@
           "tag": "reckoned",
           "why": "Regel der Karte: Verbündete tragen Streifen"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "grenze-triumph",
       "made_from": "dabb69f92a62",
       "stage": "gaul",
       "camera": {
-        "start": "950 km breit",
+        "start": "1220 km breit",
         "end": "unverändert",
-        "why": "Steht still. Das Licht springt von Rom nach Gallien."
+        "why": "Kein Schnitt. Nur das Licht springt von Rom nach Gallien."
       },
       "happens": "Alles wird dunkel bis auf Italien. Ein Ring kleiner Figuren hält Caesar fest. Crassus tritt dazu, und der Ring öffnet sich. Dann beginnt weit oben im ruhigen Gallien ein Fleck zu glühen.",
       "layers": [
@@ -906,16 +1009,17 @@
           "tag": "invented",
           "why": "Ein Zeichen für die Schulden"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "grenze-rhone",
       "made_from": "a0e08dac38f5",
-      "stage": "gaul-east",
+      "stage": "gaul",
       "camera": {
-        "start": "150 km breit",
+        "start": "1220 km breit",
         "end": "unverändert",
-        "why": "Steht still. Der Augenblick gehört der Linie."
+        "why": "Kein Schnitt. Es wird wieder hell, und der Augenblick gehört der Linie."
       },
       "happens": "Sechs Legionen überqueren den Fluss. Als die erste die rote Linie überschreitet, erlischt das Rot hinter ihr.",
       "layers": [
@@ -942,6 +1046,13 @@
           ]
         },
         {
+          "element": "Verbot, ohne den Senat die Provinz zu verlassen",
+          "tag": "fact",
+          "facts": [
+            "landmark-crossing-the-rhone-was-forbidden"
+          ]
+        },
+        {
           "element": "Sechs Legionen",
           "tag": "reckoned",
           "why": "Eine am Wall und fünf aus Italien"
@@ -956,7 +1067,8 @@
           "tag": "assumed",
           "why": "Betont den Wendepunkt"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "fluss-saone",
@@ -965,7 +1077,7 @@
       "camera": {
         "start": "7 km breit",
         "end": "unverändert",
-        "why": "Steht still, so langsam wie der Fluss."
+        "why": "Schnitt an die Saône. Das Bild steht, so langsam wie der Fluss."
       },
       "happens": "Flöße und zusammengebundene Kähne pendeln über den trägen Fluss. Die meisten Wagen stehen schon drüben, das letzte Viertel wartet noch.",
       "layers": [
@@ -1003,7 +1115,8 @@
           "tag": "assumed",
           "why": "Nicht überliefert. Das Bild sagt es"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "fluss-ueberfall",
@@ -1012,7 +1125,7 @@
       "camera": {
         "start": "7 km breit",
         "end": "unverändert",
-        "why": "Gleicher Blick wie eben. Beide Ufer bleiben im Bild."
+        "why": "Kein Schnitt. Es wird Nacht, beide Ufer bleiben im Bild."
       },
       "happens": "Drei Legionen kommen aus dem Dunkel und treffen auf das wartende Viertel. Wer kann, läuft in den Wald. Am anderen Ufer steht das übrige Volk und kann nichts tun. Noch steht kein Name im Bild.",
       "layers": [
@@ -1039,6 +1152,13 @@
           ]
         },
         {
+          "element": "Angriff ohne Warnung",
+          "tag": "fact",
+          "facts": [
+            "landmark-attack-without-a-warning"
+          ]
+        },
+        {
           "element": "Dunkelheit beim Angriff",
           "tag": "assumed",
           "why": "Belegt ist nur der Aufbruch nach Mitternacht"
@@ -1048,18 +1168,19 @@
           "tag": "invented",
           "why": "Nur für das Bild"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "fluss-rache",
       "made_from": "68062486c46f",
-      "stage": "Rückblick",
+      "stage": "Saône",
       "camera": {
-        "start": "4 km breit",
-        "end": "Nah heran und wieder zurück, ein einziger Atemzug.",
-        "why": "Nah heran und wieder zurück, ein einziger Atemzug."
+        "start": "7 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt. Das Bild wird braun wie eine Erinnerung und danach wieder Nacht."
       },
-      "happens": "Das Bild wird braun wie eine Erinnerung. Der Konsul fällt, römische Soldaten gehen gebückt unter dem Joch hindurch. Jetzt erscheint der Name: die Tiguriner. Dann sind wir wieder am Fluss.",
+      "happens": "Über den Fluss legt sich eine braune Erinnerung. Der Konsul fällt, römische Soldaten gehen gebückt unter dem Joch hindurch. Jetzt erscheint der Name: die Tiguriner. Dann sind wir wieder am Fluss.",
       "layers": [
         "Grund",
         "Volk und Wagen",
@@ -1095,16 +1216,17 @@
           "tag": "invented",
           "why": "Zeichen für einen Rückblick"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "fluss-labienus",
       "made_from": "122f8832573b",
       "stage": "Saône",
       "camera": {
-        "start": "4.6 km breit",
-        "end": "Näher als vorhin.",
-        "why": "Nur das Banner wechselt."
+        "start": "7 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt. Nur das Banner wechselt."
       },
       "happens": "Derselbe Angriff noch einmal. Doch Caesars Banner wird dunkel, und neben ihm richtet sich das von Labienus auf.",
       "layers": [
@@ -1145,7 +1267,8 @@
           "tag": "invented",
           "why": "Aussehen und Zeichen sind geraten"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "fluss-bruecke",
@@ -1154,7 +1277,7 @@
       "camera": {
         "start": "7 km breit",
         "end": "unverändert",
-        "why": "Steht still. Zwei Bewegungen laufen aufeinander zu."
+        "why": "Kein Schnitt. Es wird Tag, und zwei Bewegungen laufen aufeinander zu."
       },
       "happens": "Eine Brücke wächst über den Fluss, und die Legionen marschieren hinüber. Aus dem Zug der Wagen löst sich eine kleine Gruppe mit einem alten Mann an der Spitze und kommt ihnen entgegen.",
       "layers": [
@@ -1198,16 +1321,17 @@
           "tag": "invented",
           "why": "Caesar beschreibt sie nicht"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "fluss-angebot",
       "made_from": "eaf5212dd8ed",
       "stage": "gaul-east",
       "camera": {
-        "start": "165 km breit",
+        "start": "195 km breit",
         "end": "unverändert",
-        "why": "Steht still. Das Licht ist das Angebot, die Reihe die Drohung."
+        "why": "Schnitt auf die Karte der Verfolgung. Das Licht ist das Angebot, die Reihe die Drohung."
       },
       "happens": "Divico steht vor Caesar. Im Westen leuchtet ein leeres Stück Land auf, und der Zug dreht sich dorthin. Dann erlischt es, und hinter Divico treten Krieger in eine Reihe.",
       "layers": [
@@ -1239,16 +1363,17 @@
           "tag": "invented",
           "why": "Zeichen für das Angebot, kein Ort. Das Bild sagt es"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "fluss-geiseln",
       "made_from": "1d8e5262061a",
       "stage": "gaul-east",
       "camera": {
-        "start": "150 km breit",
+        "start": "195 km breit",
         "end": "unverändert",
-        "why": "Steht still, bis beide Züge laufen."
+        "why": "Kein Schnitt. Das Bild steht, bis beide Züge laufen."
       },
       "happens": "Divico dreht sich um und geht. Der Wagenzug setzt sich in Bewegung, und mit Abstand folgt ihm die römische Kolonne.",
       "layers": [
@@ -1289,16 +1414,17 @@
             "divico-gives-no-hostages"
           ]
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "brot-abstand",
       "made_from": "27206413a31a",
       "stage": "gaul-east",
       "camera": {
-        "start": "150 km breit",
+        "start": "195 km breit",
         "end": "unverändert",
-        "why": "Steht still. Die gleiche Lücke ist nur zu sehen, wenn sich sonst nichts bewegt."
+        "why": "Kein Schnitt. Die gleiche Lücke ist nur zu sehen, wenn sich sonst nichts bewegt."
       },
       "happens": "Eine große Reiterschar jagt den Wagen nach und wird von einer kleinen zurückgeworfen. Danach kriechen zwei Züge über das Land, und die Lücke zwischen ihnen bleibt immer gleich.",
       "layers": [
@@ -1347,16 +1473,17 @@
           "tag": "reckoned",
           "why": "Sechs römische Meilen"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "brot-schiffe",
       "made_from": "04835945ec3a",
       "stage": "gaul-east",
       "camera": {
-        "start": "150 km breit",
+        "start": "195 km breit",
         "end": "unverändert",
-        "why": "Steht still. Fluss und Züge laufen auseinander."
+        "why": "Kein Schnitt. Fluss und Züge laufen auseinander."
       },
       "happens": "Schiffe mit Getreide kommen die Saône herauf. Doch beide Züge biegen vom Fluss ab, und die Schiffe bleiben zurück. Die Felder am Weg sind noch grün.",
       "layers": [
@@ -1392,16 +1519,17 @@
           "tag": "invented",
           "why": "Nur für das Bild"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "brot-morgen",
       "made_from": "704ca7cc1a82",
       "stage": "gaul-east",
       "camera": {
-        "start": "150 km breit",
+        "start": "195 km breit",
         "end": "unverändert",
-        "why": "Steht still. Die Linie macht die Entdeckung."
+        "why": "Kein Schnitt. Die Linie macht die Entdeckung."
       },
       "happens": "Die Straße zum römischen Lager bleibt leer, und der Balken sinkt. Eine rote Linie läuft vom fehlenden Getreide zu Dumnorix, und der steht mitten in Caesars eigener Reiterei. Diviciacus tritt vor ihn.",
       "layers": [
@@ -1449,16 +1577,17 @@
           "tag": "invented",
           "why": "Caesar sagt nicht, woher das Getreide kommen sollte"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "brot-berg",
       "made_from": "954673a5c3b3",
       "stage": "Berg",
       "camera": {
-        "start": "7.6 km breit",
-        "end": "Hebt sich vom Lager zum Gipfel.",
-        "why": "Hebt sich vom Lager zum Gipfel."
+        "start": "7,6 km breit",
+        "end": "unverändert",
+        "why": "Schnitt an den Berg. Dieses Bild trägt den ganzen verlorenen Morgen."
       },
       "happens": "Im Abendlicht liegt das Lager der Helvetier am Fuß eines Berges. Der Gipfel ist leer. Ein Weg leuchtet auf, der von hinten hinaufführt.",
       "layers": [
@@ -1493,16 +1622,17 @@
           "tag": "assumed",
           "why": "Der Aufbruch folgt nach Mitternacht"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "berg-plan",
       "made_from": "4c9b93498822",
       "stage": "Berg",
       "camera": {
-        "start": "7.6 km breit",
+        "start": "7,6 km breit",
         "end": "unverändert",
-        "why": "Steht still. Der Zuschauer sieht beide Arme der Zange, das Lager sieht keinen."
+        "why": "Kein Schnitt. Der Zuschauer sieht beide Arme der Zange, das Lager sieht keinen."
       },
       "happens": "Labienus steigt mit zwei Legionen auf den Gipfel. Erst später setzt sich unten Caesars Kolonne in Bewegung, mit Considius ein Stück voraus. Die Lagerfeuer brennen ruhig weiter.",
       "layers": [
@@ -1549,16 +1679,17 @@
           "tag": "invented",
           "why": "Das Bild sagt es"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "berg-licht",
       "made_from": "dec9cd57d243",
       "stage": "Berg",
       "camera": {
-        "start": "7.6 km breit",
+        "start": "7,6 km breit",
         "end": "unverändert",
-        "why": "Steht still und wartet. Eine stille Sekunde ohne Stimme."
+        "why": "Kein Schnitt. Eine stille Sekunde ohne Stimme."
       },
       "happens": "Die Sonne kommt. Auf dem Gipfel stehen Legionen, auf der Straße stehen Legionen, dazwischen schläft das Lager. Zwei gestrichelte Pfeile zeigen den Schlag, der jetzt kommen soll.",
       "layers": [
@@ -1594,16 +1725,17 @@
           "tag": "reckoned",
           "why": "Plan nach Caesars Befehl, deshalb gestrichelt"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "berg-considius",
       "made_from": "78a0833c4f51",
       "stage": "Berg",
       "camera": {
-        "start": "7.6 km breit",
+        "start": "7,6 km breit",
         "end": "unverändert",
-        "why": "Steht still. Der Zuschauer weiß es besser als Caesar: Oben wehen römische Zeichen."
+        "why": "Kein Schnitt. Der Zuschauer weiß es besser als Caesar: Oben wehen römische Zeichen."
       },
       "happens": "Considius jagt zurück. Caesars Heer schwenkt auf einen Hügel und stellt sich auf. Oben rührt sich Labienus nicht. Unten rollen die Wagen aus dem Lager davon.",
       "layers": [
@@ -1643,16 +1775,17 @@
           "tag": "invented",
           "why": "Beispielgelände"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "berg-wahrheit",
       "made_from": "13f12d9e9054",
       "stage": "Berg",
       "camera": {
-        "start": "7.6 km breit",
-        "end": "Zieht langsam zurück, bis die Lücke zwischen beiden das Bild füllt.",
-        "why": "Zieht langsam zurück, bis die Lücke zwischen beiden das Bild füllt."
+        "start": "7,6 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt. Die Lücke zwischen beiden Heeren steht im Bild, das Licht zeigt auf sie."
       },
       "happens": "Der Lagerplatz ist leer und raucht noch. Eine Linie geht endlich von Caesar zum Gipfel hinauf. Dann bleibt das Licht auf zwei Stellen stehen: hier das haltende Heer, dort allein die zwei Legionen.",
       "layers": [
@@ -1697,16 +1830,17 @@
             "considius-false-report"
           ]
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "berg-brot",
       "made_from": "d72e6339bcfe",
       "stage": "Berg",
       "camera": {
-        "start": "4.2 km breit",
-        "end": "Nah am Lager.",
-        "why": "Kurz, eine einzige Aussage."
+        "start": "7,6 km breit",
+        "end": "5 km breit",
+        "why": "Kein Schnitt. Die Kamera geht langsam zu Caesars Lager."
       },
       "happens": "Ein kleiner Haufen Säcke wird aus dem Lager getragen. Der Balken fällt auf einen schmalen Rest.",
       "layers": [
@@ -1737,16 +1871,17 @@
           "tag": "invented",
           "why": "Nur für das Bild"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "wende-wahl",
       "made_from": "b3e43da84da1",
       "stage": "gaul-east",
       "camera": {
-        "start": "94 km breit",
+        "start": "195 km breit",
         "end": "unverändert",
-        "why": "Steht still. Der einzige Stillstand der Kolonne im ganzen Film."
+        "why": "Schnitt zurück auf die Karte der Verfolgung. Zum ersten Mal steht die Kolonne still."
       },
       "happens": "Die Kolonne steht an einer Gabelung. Links ziehen die Wagen davon, rechts leuchtet der Weg nach Bibracte. Eine stille Sekunde, dann schwenkt die Spitze nach Bibracte.",
       "layers": [
@@ -1786,16 +1921,17 @@
           "tag": "assumed",
           "why": "Geschätzt. Das Bild sagt es"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "wende-verrat",
       "made_from": "83025a214f81",
       "stage": "gaul-east",
       "camera": {
-        "start": "80 km breit",
+        "start": "195 km breit",
         "end": "unverändert",
-        "why": "Steht still. Die Umkehr füllt das Bild."
+        "why": "Kein Schnitt. Die Umkehr geschieht im stehenden Bild."
       },
       "happens": "Drei kleine Figuren lösen sich von den Römern und laufen zu den Wagen. Deren Spitze hält an, dreht in weitem Bogen und kommt zurück.",
       "layers": [
@@ -1826,16 +1962,17 @@
           "tag": "invented",
           "why": "Keine Quelle nennt sie"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "wende-einsatz",
       "made_from": "ef283c82282b",
       "stage": "gaul-east",
       "camera": {
-        "start": "330 km breit",
+        "start": "420 km breit",
         "end": "unverändert",
-        "why": "Steht still und weit, damit der Rückweg der Helvetier ganz zu sehen ist."
+        "why": "Schnitt auf die Karte bis zum Rhein. Der Rückweg der Helvetier ist ganz zu sehen."
       },
       "happens": "Hinter den Römern liegt der Weg nach Bibracte. Hinter den Helvetiern stehen ihre Wagen mit den Familien, und weit im Osten liegt schwarz das verbrannte Land.",
       "layers": [
@@ -1877,16 +2014,17 @@
             "plutarch-women-and-children-at-the-wagons"
           ]
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "wende-jaeger",
       "made_from": "3c47eda5b796",
       "stage": "Schlachtfeld",
       "camera": {
-        "start": "5.6 km breit",
-        "end": "Gleitet von der Spitze der Kolonne zu ihrem Ende, dorthin, wo es gefährlich wird.",
-        "why": "Gleitet von der Spitze der Kolonne zu ihrem Ende, dorthin, wo es gefährlich wird."
+        "start": "5,6 km breit",
+        "end": "unverändert",
+        "why": "Schnitt auf das Schlachtfeld. Dieses Bild hält bis zum Abend."
       },
       "happens": "Krieger und Reiter stoßen auf das Ende der römischen Kolonne. Hinter ihnen rollen alle Wagen heran.",
       "layers": [
@@ -1932,16 +2070,17 @@
           "tag": "invented",
           "why": "Kein Schriftsteller nennt sie"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "wende-plan-caesar",
       "made_from": "11d21f4c83b7",
       "stage": "Schlachtfeld",
       "camera": {
-        "start": "5.2 km breit",
+        "start": "5,6 km breit",
         "end": "unverändert",
-        "why": "Steht still. Schritt für Schritt baut sich der Plan auf."
+        "why": "Kein Schnitt. Schritt für Schritt baut sich der Plan auf."
       },
       "happens": "Die Reiter gehen nach vorn. Vier Legionen ziehen sich am Hang in drei Linien auseinander, zwei weitere füllen oben den Kamm um das Gepäck.",
       "layers": [
@@ -1982,16 +2121,17 @@
           "tag": "assumed",
           "why": "Ort vermutet, Hang unsere Wahl. Das Bild sagt es"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "wende-plan-helvetier",
       "made_from": "8a933356e511",
       "stage": "Schlachtfeld",
       "camera": {
-        "start": "5.2 km breit",
+        "start": "5,6 km breit",
         "end": "unverändert",
-        "why": "Derselbe Blick, jetzt von der anderen Seite des Bildes her gefüllt."
+        "why": "Kein Schnitt. Dasselbe Bild füllt sich von der anderen Seite."
       },
       "happens": "Gegenüber fahren die Wagen zu einem Ring zusammen. Caesars Reiter werden zur Seite gedrängt. Eine dichte Masse schließt sich und steigt den Hang hinauf.",
       "layers": [
@@ -2031,16 +2171,17 @@
             "plutarch-women-and-children-at-the-wagons"
           ]
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "wende-pferd",
       "made_from": "5171ef04a075",
       "stage": "Schlachtfeld",
       "camera": {
-        "start": "4 km breit",
-        "end": "So nah wie erlaubt.",
-        "why": "Eine stille Geste vor dem Lärm."
+        "start": "5,6 km breit",
+        "end": "4 km breit",
+        "why": "Kein Schnitt. Die Kamera geht langsam zu Caesar, so nah wie erlaubt."
       },
       "happens": "Zuerst wird Caesars Pferd über den Kamm geführt, dann alle anderen. Caesars Banner bleibt vorn bei den Männern.",
       "layers": [
@@ -2070,7 +2211,8 @@
           "tag": "invented",
           "why": "Einige stehen für alle"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "hang-speere",
@@ -2078,8 +2220,8 @@
       "stage": "Schlachtfeld",
       "camera": {
         "start": "4 km breit",
-        "end": "Fährt mit den Speeren den Hang hinunter.",
-        "why": "Fährt mit den Speeren den Hang hinunter."
+        "end": "rückt ein Stück hangabwärts",
+        "why": "Kein Schnitt. Sie bleibt nah und rückt mit den Speeren den Hang hinunter."
       },
       "happens": "Ein Schwarm Speere fliegt hangabwärts in die dichte Reihe. Schilde hängen paarweise zusammen. Männer schütteln den Arm und lassen den Schild fallen. In der Reihe öffnen sich Lücken.",
       "layers": [
@@ -2109,16 +2251,17 @@
           "tag": "invented",
           "why": "Sind erst zu sehen, wenn die Truppen Schilde tragen"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "hang-schwerter",
       "made_from": "3bd995127990",
       "stage": "Schlachtfeld",
       "camera": {
-        "start": "5.2 km breit",
-        "end": "Geht mit den Legionen hangabwärts.",
-        "why": "So merkt man erst spät, wie weit sie von oben weg sind."
+        "start": "4 km breit",
+        "end": "5,6 km breit",
+        "why": "Kein Schnitt. Langsam zurück ins weite Bild: So merkt man, wie weit die Römer von oben weg sind."
       },
       "happens": "Die Reihe zerbricht. Die Römer laufen in die Lücken, der Hang hinter ihnen wird leer. Die Helvetier weichen auf die Anhöhe gegenüber.",
       "layers": [
@@ -2157,16 +2300,17 @@
           "tag": "assumed",
           "why": "Passender Hügel im vermuteten Gelände"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "hang-flanke",
       "made_from": "e438a1c2a411",
       "stage": "Schlachtfeld",
       "camera": {
-        "start": "5.2 km breit",
-        "end": "Schwenkt kurz auf die leere Straße, bevor dort jemand auftaucht.",
-        "why": "Schwenkt kurz auf die leere Straße, bevor dort jemand auftaucht."
+        "start": "5,6 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt. Die Straße unten war die ganze Zeit leer im Bild."
       },
       "happens": "Von unten kommt eine frische Masse ins Bild, die vorher nirgends zu sehen war. Ohne zu halten läuft sie den Römern in die Seite und beginnt, sich um sie zu legen.",
       "layers": [
@@ -2198,16 +2342,17 @@
           "tag": "reckoned",
           "why": "Offen ist die rechte Seite der Römer, hier im Süden"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "hang-zwei",
       "made_from": "628f87ce46bb",
       "stage": "Schlachtfeld",
       "camera": {
-        "start": "5.2 km breit",
+        "start": "5,6 km breit",
         "end": "unverändert",
-        "why": "Steht still und hoch. Die Drehung der dritten Linie ist der Wendepunkt der Schlacht."
+        "why": "Kein Schnitt. Die Drehung der dritten Linie ist der Wendepunkt der Schlacht."
       },
       "happens": "Auch die Helvetier kommen wieder von der Anhöhe herunter. Das römische Heer teilt sich: Zwei Linien halten nach vorn, die dritte löst sich und dreht sich zur Seite.",
       "layers": [
@@ -2235,16 +2380,17 @@
             "boii-and-tulingi-in-the-flank"
           ]
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "hang-abend",
       "made_from": "097181c26a4b",
       "stage": "Schlachtfeld",
       "camera": {
-        "start": "5.6 km breit",
-        "end": "Zieht langsam auf, bis der stille Kamm mit im Bild ist.",
-        "why": "Zieht langsam auf, bis der stille Kamm mit im Bild ist."
+        "start": "5,6 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt. Nur das Licht sinkt. Der stille Kamm ist mit im Bild."
       },
       "happens": "Das Licht sinkt über zwei Kämpfen zugleich. Die Reihen werden dünner, doch keine weicht. Oben auf dem Kamm stehen die beiden neuen Legionen und rühren sich nicht.",
       "layers": [
@@ -2290,16 +2436,17 @@
           "tag": "invented",
           "why": "Keine gezählten Verluste"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "hang-weichen",
       "made_from": "72fd63a81a6d",
       "stage": "Schlachtfeld",
       "camera": {
-        "start": "5.2 km breit",
-        "end": "Folgt der zweiten Gruppe zu den Wagen und nimmt uns in die Nacht mit.",
-        "why": "Folgt der zweiten Gruppe zu den Wagen und nimmt uns in die Nacht mit."
+        "start": "5,6 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt. Die beiden Massen treiben im stehenden Bild auseinander."
       },
       "happens": "Die beiden Massen treiben auseinander, die eine die Anhöhe hinauf, die andere zu den Wagen.",
       "layers": [
@@ -2334,7 +2481,8 @@
             "battle-until-deep-night"
           ]
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "wagen-wall",
@@ -2342,8 +2490,8 @@
       "stage": "Schlachtfeld",
       "camera": {
         "start": "4 km breit",
-        "end": "Bleibt vor den Wagen, auf der Seite der Angreifer.",
-        "why": "Bleibt vor den Wagen, auf der Seite der Angreifer."
+        "end": "unverändert",
+        "why": "Schnitt in die Nacht, vor die Wagen."
       },
       "happens": "Die Wagen stehen wie ein Wall im Dunkeln. Von oben und zwischen den Rädern kommen Speere. Die Römer laufen an, weichen, laufen wieder an. Endlich sind sie drin, und zwei Gefangene werden weggeführt.",
       "layers": [
@@ -2383,7 +2531,8 @@
           "tag": "invented",
           "why": "Damit man in der Nacht etwas sieht"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "wagen-familien",
@@ -2392,7 +2541,7 @@
       "camera": {
         "start": "4 km breit",
         "end": "unverändert",
-        "why": "Steht still. Keine Effekte, kein Zoom."
+        "why": "Kein Schnitt. Keine Effekte."
       },
       "happens": "Zwischen den Männern stehen kleinere Figuren auf den Wagen. Ein Licht nach dem anderen geht aus. Niemand wird fallend gezeigt.",
       "layers": [
@@ -2424,7 +2573,8 @@
           "tag": "invented",
           "why": "Zeichen für die Toten"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "wagen-schweigen",
@@ -2432,8 +2582,8 @@
       "stage": "Schlachtfeld",
       "camera": {
         "start": "4 km breit",
-        "end": "Gleitet über die Gräber.",
-        "why": "Lange Pause vor dem nächsten Satz."
+        "end": "unverändert",
+        "why": "Kein Schnitt. Es wird Morgen am selben Ort. Lange Pause vor dem nächsten Satz."
       },
       "happens": "Morgen. Zerbrochene Wagen, dazwischen Rauch. Reihe um Reihe wird ein Grab ausgehoben. Das Lager bleibt stehen.",
       "layers": [
@@ -2475,16 +2625,17 @@
           "tag": "invented",
           "why": "Gefunden wurden mehrere Gräben mit Verbranntem. So soll es der Film zeigen"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "wagen-ueberlebende",
       "made_from": "a9cf7a7595ab",
       "stage": "gaul-east",
       "camera": {
-        "start": "150 km breit",
+        "start": "420 km breit",
         "end": "unverändert",
-        "why": "Steht still. Der Zug braucht das ganze Bild."
+        "why": "Schnitt auf die Karte bis zum Rhein. Der Zug ist klein in einem großen, dunklen Land."
       },
       "happens": "Ein langer Zug von Menschen, ohne Wagen, geht durch die Nacht nach Norden. Hinter ihm verglimmt das Schlachtfeld.",
       "layers": [
@@ -2522,7 +2673,8 @@
           "tag": "invented",
           "why": "Nicht überliefert"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "liste-ergeben",
@@ -2530,8 +2682,8 @@
       "stage": "Übergabe",
       "camera": {
         "start": "4 km breit",
-        "end": "Der Aufbau spiegelt Divicos Auftritt, nur steht jetzt niemand mehr aufrecht.",
-        "why": "Der Aufbau spiegelt Divicos Auftritt, nur steht jetzt niemand mehr aufrecht."
+        "end": "unverändert",
+        "why": "Schnitt zu Caesar. Der Aufbau spiegelt Divicos Auftritt, nur steht jetzt niemand mehr aufrecht."
       },
       "happens": "Gesandte knien vor Caesar. Waffen türmen sich auf. Dann gehen Menschen einzeln zu ihm hinüber: die Geiseln, die Divico verweigert hat.",
       "layers": [
@@ -2570,16 +2722,17 @@
           "tag": "invented",
           "why": "Nicht genau bekannt. Das Bild sagt es"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "liste-namen",
       "made_from": "a1746ec7d03e",
       "stage": "gaul-east",
       "camera": {
-        "start": "330 km breit",
+        "start": "420 km breit",
         "end": "unverändert",
-        "why": "Steht still. Abweichung vom Skript: Dort schrumpft eine einzige Menge zweimal. Das sähe aus wie Tote, dabei sind es drei verschiedene Angaben."
+        "why": "Letzter Schnitt. Abweichung vom Skript: Dort schrumpft eine einzige Menge zweimal. Das sähe aus wie Tote, dabei sind es drei verschiedene Angaben."
       },
       "happens": "Tafeln mit Namen klappen auf. Daneben stehen drei Mengen, eine für jeden Schriftsteller. Rechts, hinter einem Strich, die kleine Menge, die heimkehrt. Dann wird aus der ersten Menge ein Heer aus Bewaffneten, bis Kinder, Alte und Frauen neben ihnen wieder auftauchen.",
       "layers": [
@@ -2641,16 +2794,17 @@
           "tag": "reckoned",
           "why": "Eine Figur für 1000 Menschen"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "liste-fehlen",
       "made_from": "d60a5b1f80ff",
       "stage": "gaul-east",
       "camera": {
-        "start": "330 km breit",
+        "start": "420 km breit",
         "end": "unverändert",
-        "why": "Steht still. Das Verschwinden bekommt eine Pause."
+        "why": "Kein Schnitt. Das Verschwinden bekommt eine Pause."
       },
       "happens": "Bei den Häduern gehen kleine Lichter an: Die Boier bleiben. Im Norden läuft eine Gruppe auf den Rhein zu, wird zurückgeholt und ist dann nicht mehr da. Die Stelle bleibt leer.",
       "layers": [
@@ -2695,18 +2849,19 @@
           "tag": "reckoned",
           "why": "Caesar sagt nur „als Feinde“. Das Bild deutet nichts hinein"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "liste-aufbau",
       "made_from": "c4fd63103287",
       "stage": "gaul-east",
       "camera": {
-        "start": "270 km breit",
-        "end": "Genau der Ausschnitt der ersten Einstellung.",
-        "why": "Genau der Ausschnitt der ersten Einstellung."
+        "start": "420 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt. Fast das Bild vom Anfang, nur ist jetzt alles schwarz."
       },
-      "happens": "Wir sind wieder im Bild vom Anfang, nur ist jetzt alles schwarz. Menschen kommen an, der erste Balken steht. Drüben am Rhein tauchen fremde Gestalten auf.",
+      "happens": "Wir sind wieder im Land vom Anfang, nur ist jetzt alles schwarz. Menschen kommen an, der erste Balken steht. Drüben am Rhein tauchen fremde Gestalten auf.",
       "layers": [
         "Grund",
         "Volk und Wagen"
@@ -2747,16 +2902,17 @@
           "tag": "invented",
           "why": "Das Bild sagt es"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "liste-warum",
       "made_from": "f1cd8a40a337",
       "stage": "gaul-east",
       "camera": {
-        "start": "360 km breit",
+        "start": "420 km breit",
         "end": "unverändert",
-        "why": "Steht still."
+        "why": "Kein Schnitt. Buch und Zettel legen sich über die Karte."
       },
       "happens": "Caesars Buch liegt offen auf der Karte des Feldzugs. Drei Zettel legen sich daneben, einer für jede Erklärung. Am Ende fällt ein Schatten auf das Buch.",
       "layers": [
@@ -2808,16 +2964,17 @@
           "tag": "invented",
           "why": "Ein Zeichen, kein antikes Buch"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "liste-ariovist",
       "made_from": "568ec6fbe8b3",
       "stage": "gaul-east",
       "camera": {
-        "start": "290 km breit",
+        "start": "420 km breit",
         "end": "unverändert",
-        "why": "Steht still. Das Dunkel wandert."
+        "why": "Kein Schnitt. Das Dunkel wandert."
       },
       "happens": "Anführer sammeln sich um Caesar. Im Land der Sequaner wird ein Drittel dunkel, dann beginnt das nächste. Überall in Gallien tauchen Wagenzüge auf wie der vom Anfang.",
       "layers": [
@@ -2854,16 +3011,17 @@
           "tag": "reckoned",
           "why": "Zeigt die Befürchtung der Gallier, kein Ereignis"
         }
-      ]
+      ],
+      "changed_in": 2
     },
     {
       "id": "liste-freund",
       "made_from": "e040392a5aa4",
       "stage": "gaul-east",
       "camera": {
-        "start": "150 km breit",
-        "end": "Fährt als einzige Karteneinstellung ganz nah heran.",
-        "why": "Letztes Bild der Folge."
+        "start": "420 km breit",
+        "end": "unverändert",
+        "why": "Kein Schnitt. Alles wird dunkel, nur der Stein des Ariovist wächst. Letztes Bild der Folge."
       },
       "happens": "Der Stein des Ariovist dreht sich. An ihm hängt ein römisches Zeichen. Schnitt ins Schwarze.",
       "layers": [
@@ -2893,7 +3051,8 @@
           "tag": "invented",
           "why": "Aussehen erfunden"
         }
-      ]
+      ],
+      "changed_in": 2
     }
   ]
 }
