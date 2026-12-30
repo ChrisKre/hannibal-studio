@@ -1,0 +1,468 @@
+{
+  "title": "Sagunt: zweite Fassung, nach den zehn Regeln",
+  "language": "de",
+  "beats": [
+    {
+      "id": "auftakt-speer",
+      "text": "Vor einer Stadt an der Küste Spaniens geht ein Feldherr zu nah an die Mauer heran. Ein Wurfspieß trifft ihn in den Oberschenkel, und er stürzt schwer verwundet zu Boden. Um ihn herum bricht Panik aus, und beinahe geben seine Männer alle ihre Belagerungswerke auf.",
+      "see": "At the foot of a high wall: rams under their sheds, a rain of javelins; one banner goes down",
+      "facts": [
+        "livy-hannibal-wounded-at-saguntum"
+      ]
+    },
+    {
+      "id": "auftakt-stadt",
+      "text": "Der Verwundete ist Hannibal. Sein Heer ist den Verteidigern weit überlegen, und trotzdem wird ihn diese eine Stadt monatelang aufhalten. Sie heißt Sagunt, sie hat starke Mauern, und sie hofft auf Hilfe aus Rom.",
+      "see": "The camera's still view of the whole town on its hill, ringed; far away on the campaign map Rome glows",
+      "facts": [
+        "livy-hannibal-wounded-at-saguntum",
+        "livy-150000-at-saguntum",
+        "saguntum-taken-eighth-month",
+        "saguntum-in-romes-faith",
+        "livy-saguntum-grows-smaller",
+        "livy-alorcus-brings-terms"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge zwei: Sagunt.",
+      "see": "The title over the coast",
+      "facts": [
+        "saguntum-besieged"
+      ]
+    },
+    {
+      "id": "tajo-feldherr",
+      "text": "Ein Jahr vorher, im Sommer 220 vor Christus, macht Hannibal um Sagunt noch einen Bogen. Er ist erst seit kurzer Zeit Karthagos Feldherr in Spanien. Sein Vater Hamilkar hat ihm geraten, den Römern keinen Vorwand für einen Krieg zu geben, solange der Rest des Landes nicht sicher ist. Stattdessen zieht er gegen die Vakkäer und erobert zwei ihrer Städte.",
+      "see": "Campaign map, still: Hannibal's banner leaves New Carthage, passes Saguntum at a distance and goes inland",
+      "facts": [
+        "polybius-hannibal-spared-saguntum-at-first",
+        "livy-hermandica-and-arbocala",
+        "army-elects-hannibal",
+        "hoyos-romans-execute-saguntines",
+        "polybius-saguntum-keeps-sending-envoys",
+        "hoyos-embassy-moved-into-the-siege"
+      ]
+    },
+    {
+      "id": "tajo-ueberfall",
+      "text": "Auf dem Rückweg ist sein Heer schwer mit Beute beladen. In der Nähe des Flusses Tajo fallen die Karpetaner über ihn her, das stärkste Volk dieser Gegend, und mit ihnen die Vertriebenen aus den Ländern, die er gerade unterworfen hat. Zusammen sollen es mehr als hunderttausend Mann gewesen sein.",
+      "see": "The long column with its carts; from the hills block after block comes down on it",
+      "facts": [
+        "polybius-battle-on-the-tagus",
+        "livy-hermandica-and-arbocala"
+      ]
+    },
+    {
+      "id": "tajo-ausweg",
+      "text": "In einer offenen Schlacht würde er gegen sie verlieren. Hannibal weicht deshalb aus und schlägt am Ufer sein Lager auf. Als es bei den Feinden still geworden ist, führt er sein Heer durch eine Furt auf die andere Seite, und dort lässt er am Ufer mit Absicht Platz.",
+      "see": "Night at the river: fires on one bank, a dark file through the ford; on the far bank a wide empty strip",
+      "facts": [
+        "polybius-battle-on-the-tagus",
+        "livy-hermandica-and-arbocala"
+      ]
+    },
+    {
+      "id": "tajo-irrtum",
+      "text": "Die Karpetaner halten das für Angst. Sie glauben, dass nur noch der Fluss zwischen ihnen und dem Sieg liegt, und rennen ohne Befehl hinein, jeder dort, wo er gerade steht.",
+      "see": "Morning: the crowd sees the empty camp and pours into the water along the whole bank",
+      "facts": [
+        "livy-hermandica-and-arbocala"
+      ]
+    },
+    {
+      "id": "tajo-fluss",
+      "text": "Genau darauf hat Hannibal gewartet. Mitten in der Strömung greifen seine Reiter an, und dort hat ein Mann zu Fuß kaum Halt, während ein Pferd noch sicher steht. Wer das andere Ufer trotzdem erreicht, trifft auf vierzig Elefanten. Dann geht Hannibal selbst durch den Fluss zurück und schlägt das ganze Heer in die Flucht.",
+      "see": "The river from above: horsemen cut through the crowd in midstream, grey shapes walk up and down the bank; then his line crosses back",
+      "facts": [
+        "polybius-battle-on-the-tagus",
+        "livy-hermandica-and-arbocala"
+      ]
+    },
+    {
+      "id": "tajo-ergebnis",
+      "text": "Nach diesem Sieg stellt sich ihm südlich des Ebro nur noch Sagunt entgegen. Der Rest des Landes ist sicher, wie sein Vater es geraten hat, und damit fehlt ihm bald der Grund, die Stadt zu schonen.",
+      "see": "All the land south of the Ebro in Carthage's colour; one bright point at the coast",
+      "facts": [
+        "polybius-battle-on-the-tagus",
+        "polybius-hannibal-spared-saguntum-at-first",
+        "livy-all-south-of-ebro-punic"
+      ]
+    },
+    {
+      "id": "boten-angst",
+      "text": "In Sagunt sehen sie, was auf sie zukommt. Die Stadt hat sich schon vor Jahren unter den Schutz Roms gestellt, und nun schickt sie einen Boten nach dem anderen, um vor der wachsenden Macht Karthagos zu warnen. Lange hört in Rom niemand hin.",
+      "see": "Small ships from Saguntum to Rome, one after the other; the doors there stay closed",
+      "facts": [
+        "polybius-saguntum-keeps-sending-envoys",
+        "saguntum-in-romes-faith"
+      ]
+    },
+    {
+      "id": "boten-gesandte",
+      "text": "Schließlich schicken die Römer doch Gesandte nach Spanien. Als Hannibal nach seinem Sieg ins Winterquartier nach Neukarthago zurückkehrt, warten sie dort schon auf ihn und stellen zwei Forderungen. Er soll den Fluss Ebro nicht überschreiten, wie es Rom mit seinem Vorgänger in einem Vertrag vereinbart hat, und er soll Sagunt in Ruhe lassen.",
+      "see": "The royal city of New Carthage; two men in togas in the hall; on the map two signs light up, the river and the town",
+      "facts": [
+        "polybius-saguntum-keeps-sending-envoys",
+        "new-carthage-the-capital",
+        "ebro-treaty-polybius",
+        "saguntum-in-romes-faith"
+      ]
+    },
+    {
+      "id": "boten-karte",
+      "text": "Die zweite Forderung ist heikel, denn Sagunt liegt weit südlich des Ebro, und ringsum gehört das Land zu Karthago. Der Grieche Polybius schreibt, dass der Vertrag über diesen Teil Spaniens kein Wort sagt. Beim Römer Livius steht darin, dass Sagunt frei bleiben soll. So können beide Seiten glauben, im Recht zu sein.",
+      "see": "Map: the Ebro as a line, Saguntum far below it, Carthage's colour all round; the treaty shown twice, once with the town's name and once without",
+      "facts": [
+        "ebro-treaty-polybius",
+        "livy-ebro-treaty-saguntum-free",
+        "goldsworthy-saguntum-far-south-of-the-ebro",
+        "livy-all-south-of-ebro-punic",
+        "hoyos-two-demands-not-to-provoke",
+        "polybius-saguntum-keeps-sending-envoys"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "boten-vorwurf",
+      "text": "Hannibal antwortet mit einem Vorwurf. Kurz zuvor hat Rom in Sagunt einen Streit zwischen zwei Parteien geschlichtet und dabei mehrere führende Bürger hinrichten lassen, die wohl eher zu Karthago hielten. Das werde er nicht hinnehmen, sagt er, denn Karthago habe Menschen, denen Unrecht geschieht, immer beschützt.",
+      "see": "Flashback in the town: two parties, a Roman judge between them, one side is led away; then back in the hall, Hannibal on his feet",
+      "facts": [
+        "polybius-saguntum-keeps-sending-envoys",
+        "hoyos-romans-execute-saguntines",
+        "hoyos-anger-with-a-purpose"
+      ]
+    },
+    {
+      "id": "boten-sorge",
+      "text": "Polybius sieht darin die blinde Wut eines jungen Mannes, doch vielleicht steckt auch eine Sorge dahinter. Schon auf Sizilien und auf Sardinien hat Rom eingegriffen, nachdem man es um Hilfe gebeten hatte, und beide Male hat Karthago am Ende eine Insel verloren. Jetzt hat Rom solche Freunde in Spanien.",
+      "see": "Two islands light up one after the other and turn red; then the bright point on the Spanish coast",
+      "facts": [
+        "polybius-saguntum-keeps-sending-envoys",
+        "hoyos-anger-with-a-purpose",
+        "hoyos-hannibal-hears-a-trap",
+        "sardinia-given-up",
+        "rome-holds-sicily-but-hieros-part",
+        "polybius-mamertines-call-for-two-helpers"
+      ]
+    },
+    {
+      "id": "boten-abfahrt",
+      "text": "Die Gesandten sind nun überzeugt, dass es Krieg geben wird, und fahren weiter nach Karthago, um auch dort zu warnen. Hannibal fragt ebenfalls zu Hause an. Er meldet, dass die Saguntiner Untertanen Karthagos Unrecht tun, und will wissen, wie er sich verhalten soll. Ob er allein handelt oder im Auftrag seiner Stadt, das wird Rom später noch fragen.",
+      "see": "Two ships leave New Carthage for the same harbour, one Roman, one Punic",
+      "facts": [
+        "polybius-saguntum-keeps-sending-envoys",
+        "saguntines-wronged-carthages-subjects",
+        "livy-five-old-envoys"
+      ]
+    },
+    {
+      "id": "plan-rom",
+      "text": "Auch in Rom rechnen sie jetzt mit einem langen Krieg, und sie haben eine klare Vorstellung davon. Gekämpft wird in Spanien, weit weg von zu Hause, und Sagunt soll ihr Stützpunkt sein. Vorher aber wollen sie noch in Illyrien Ordnung schaffen, auf der anderen Seite der Adria, wo ein Mann namens Demetrios Städte überfällt, die Rom unterstehen.",
+      "see": "Campaign map: a dotted line from Rome to Saguntum; then the marker moves the other way, across the Adriatic",
+      "facts": [
+        "polybius-rome-looks-to-illyria",
+        "polybius-saguntum-keeps-sending-envoys"
+      ]
+    },
+    {
+      "id": "plan-zeit",
+      "text": "Dafür glauben sie genug Zeit zu haben, und kurz vor dem Sommer schicken sie einen Feldherrn nach Osten. Doch Hannibal ist schneller. Er führt sein Heer von Neukarthago geradewegs nach Sagunt.",
+      "see": "Both ends of the still map at once: red ships go east, Hannibal's column goes north along the Spanish coast",
+      "facts": [
+        "polybius-rome-looks-to-illyria",
+        "saguntum-besieged"
+      ]
+    },
+    {
+      "id": "plan-hannibal",
+      "text": "Er will verhindern, dass die Römer ihren Krieg in Spanien führen können. Fällt Sagunt, dann werden auch die anderen Völker Spaniens vorsichtiger sein, während die Beute seine Soldaten anspornt und die Leute in Karthago für ihn gewinnt. Der größte Vorteil aber ist, dass er keinen Feind im Rücken hat, wohin er danach auch zieht.",
+      "see": "Hannibal's banner before Saguntum; from it thin lines: to the tribes, to Carthage, and one that ends in fog",
+      "facts": [
+        "polybius-hannibals-reasons-for-saguntum",
+        "polybius-rome-looks-to-illyria"
+      ]
+    },
+    {
+      "id": "mauer-stadt",
+      "text": "Sagunt ist die reichste Stadt der Gegend und hat den fruchtbarsten Boden Spaniens. Sie liegt am Fuß der Berge, wenig mehr als einen Kilometer vom Meer entfernt. Hannibal verwüstet ihre Felder, aber aushungern will er sie nicht. Er will sie im Sturm nehmen, und deshalb greift er an drei Stellen zugleich an.",
+      "see": "Close map of the town: hill, fields, harbour side; the fields go dark, three arrows touch the wall",
+      "facts": [
+        "livy-saguntum-rich-city",
+        "polybius-saguntum-place-and-soil",
+        "goldsworthy-storm-not-starve",
+        "livy-hannibal-wounded-at-saguntum"
+      ]
+    },
+    {
+      "id": "mauer-ecke",
+      "text": "An einer Ecke der Mauer ist das Gelände flacher, und dorthin lässt er die Rammböcke schieben. Aber die Saguntiner kennen diese schwache Stelle selbst. Sie haben die Mauer hier höher gebaut als anderswo, ein gewaltiger Turm überragt alles, und oben warten ihre besten jungen Männer.",
+      "see": "The corner of the wall: flat ground in front, but the highest tower of the town above it",
+      "facts": [
+        "livy-hannibal-wounded-at-saguntum"
+      ]
+    },
+    {
+      "id": "mauer-ausfall",
+      "text": "Sie werfen so viele Speere hinunter, dass die Belagerer nirgends mehr sicher arbeiten können, und bald wagen sie sich sogar vor die Mauer und überfallen die Posten. In diesen Kämpfen sterben beinahe so viele Karthager wie Saguntiner. Hannibal packt an den Belagerungswerken selbst mit an, um seinen Männern Mut zu machen, und bringt sich dabei leichtsinnig in Gefahr.",
+      "see": "Small gates open and close; raiders among the sheds; Hannibal with a spade among his men",
+      "facts": [
+        "livy-hannibal-wounded-at-saguntum",
+        "polybius-hannibal-digs-with-his-men"
+      ]
+    },
+    {
+      "id": "mauer-pause",
+      "text": "Als er zu nah an die Mauer herangeht, trifft ihn der Wurfspieß. Seine Männer sehen ihn fallen, und die Panik ist so groß, dass sie um ein Haar alles zurücklassen, was sie vor der Mauer gebaut haben. Einige Tage lang gibt es keinen Angriff, bis die Wunde versorgt ist. An den Belagerungswerken aber wird weitergearbeitet.",
+      "see": "The picture of the opening again; then quiet, hammering, more and more sheds in front of the wall",
+      "facts": [
+        "livy-hannibal-wounded-at-saguntum"
+      ]
+    },
+    {
+      "id": "bresche-tuerme",
+      "text": "Der nächste Angriff ist heftiger und trifft die Stadt an so vielen Stellen, dass die Verteidiger nicht überall zugleich sein können. Unter den Rammböcken stürzen drei Türme nebeneinander ein und mit ihnen die Mauer dazwischen. Die Karthager glauben, die Stadt sei erobert, und stürmen in die Lücke.",
+      "see": "Rams at five points; three towers lean and fall in a row; dust; the crowd runs at the gap",
+      "facts": [
+        "livy-three-towers-fall",
+        "livy-150000-at-saguntum"
+      ]
+    },
+    {
+      "id": "bresche-reihe",
+      "text": "Hinter den Trümmern steht aber eine zweite Mauer, und sie besteht aus Menschen. Die Saguntiner haben sich zwischen der Lücke und den ersten Häusern in geschlossener Reihe aufgestellt wie zu einer Feldschlacht. Keiner von ihnen weicht einen Schritt zurück, denn wo einer seinen Platz verlässt, kommt der Feind in die Stadt.",
+      "see": "The dust settles: a line of shields between rubble and houses",
+      "facts": [
+        "livy-three-towers-fall"
+      ]
+    },
+    {
+      "id": "bresche-feuer",
+      "text": "Außerdem haben sie eine Waffe, vor der sich die Angreifer besonders fürchten. Es ist ein Wurfspeer mit einer fast meterlangen Eisenspitze, der mit Werg und Pech umwickelt und brennend geworfen wird. Selbst wenn er nur im Schild stecken bleibt, muss der Mann den Schild wegwerfen, und dem nächsten Speer steht er schutzlos gegenüber.",
+      "see": "One burning spear, slowly, from hand to shield; the shield falls; the next one is already in the air",
+      "facts": [
+        "livy-falarica"
+      ]
+    },
+    {
+      "id": "bresche-sieg",
+      "text": "Lange ist nicht zu erkennen, wer gewinnt. Doch je länger die Verteidiger standhalten, desto mutiger werden sie, und plötzlich stoßen sie mit lautem Geschrei vor. Sie drängen die Karthager auf die Trümmer zurück und jagen sie bis in ihr Lager. Die Mauer ist offen, und Sagunt hat trotzdem gehalten.",
+      "see": "The line begins to move forward; the attackers go back over the rubble, then run",
+      "facts": [
+        "livy-saguntines-drive-them-back",
+        "livy-three-towers-fall"
+      ]
+    },
+    {
+      "id": "rat-zweifel",
+      "text": "Aus Rom kommt noch immer kein Heer. Livius lässt in diesem Augenblick wenigstens Gesandte an der Küste landen, die Hannibal nicht einmal empfängt. Doch wahrscheinlich hat es diese Landung nie gegeben. Polybius kennt nur die Gesandtschaft in Neukarthago, und spätere Römer haben sie wohl in die Belagerung verlegt, damit es nicht so aussieht, als hätte Rom die Stadt im Stich gelassen.",
+      "see": "A single ship on the beach; from the walls heads turn towards it; then the ship fades until the shore is empty",
+      "facts": [
+        "roman-envoys-before-or-in-the-siege",
+        "hoyos-embassy-moved-into-the-siege",
+        "goldsworthy-second-embassy-rejected",
+        "livy-hannibal-turns-envoys-away",
+        "livy-saguntum-grows-smaller",
+        "goldsworthy-why-rome-was-slow"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "rat-hanno",
+      "text": "Währenddessen wird in Karthago über Sagunt gestritten. Bei Livius steht Hanno ganz allein gegen den Rat auf, derselbe Mann, der schon davor gewarnt hatte, den jungen Hannibal zum Heer zu schicken. Mit seinen Rammböcken erschüttere Hannibal in Wahrheit die Mauern von Karthago, sagt er, und die Trümmer von Sagunt würden ihnen allen auf den Kopf fallen.",
+      "see": "Carthage's council, one man standing; behind him, faint, the falling towers of Saguntum",
+      "facts": [
+        "livy-hanno-warns-carthage",
+        "livy-hanno-against-the-young-hannibal"
+      ]
+    },
+    {
+      "id": "rat-antwort",
+      "text": "Hanno fordert, das Heer zurückzurufen und Hannibal an Rom auszuliefern. Alle hören ihm schweigend zu, weil sie ihn achten, doch fast der ganze Rat steht auf Hannibals Seite. Nicht Hannibal habe diesen Krieg begonnen, heißt es dort, sondern Sagunt. Die Belagerung geht weiter.",
+      "see": "Hands go up on the full benches; Hanno sits down; a messenger leaves for Spain",
+      "facts": [
+        "livy-hanno-warns-carthage"
+      ]
+    },
+    {
+      "id": "kleiner-nacht",
+      "text": "In Sagunt arbeiten sie Tag und Nacht, um die Lücke zu schließen. Hannibal gönnt seinen erschöpften Soldaten ein paar Tage Ruhe und verspricht ihnen dann die Beute der Stadt. Von da an brennen sie auf den nächsten Angriff.",
+      "see": "Torches at the breach, stones passed from hand to hand; in the camp a crowd round one speaker",
+      "facts": [
+        "livy-tower-and-pickaxes"
+      ]
+    },
+    {
+      "id": "kleiner-turm",
+      "text": "Diesmal lässt er einen fahrbaren Turm heranschieben, der höher ist als alle Mauern. Von seinen Stockwerken aus schießen Katapulte die Verteidiger von der Mauer herunter. Unten beginnen etwa fünfhundert Afrikaner mit Spitzhacken zu graben, und sie haben leichtes Spiel, weil die Steine nach alter Art nur mit Lehm verbunden sind.",
+      "see": "A tower on wheels rises above the wall line; below, small figures with picks; stone after stone slides out",
+      "facts": [
+        "livy-tower-and-pickaxes"
+      ]
+    },
+    {
+      "id": "kleiner-festung",
+      "text": "Die Mauer bricht auf breiter Strecke zusammen, und die Karthager dringen ein. Sie besetzen eine Anhöhe und bauen sie mitten in der Stadt zu einer Festung aus. Doch die Saguntiner geben nicht auf, sondern errichten weiter innen eine neue Mauer.",
+      "see": "The town from above: one hill inside changes colour; a fresh wall grows across the streets",
+      "facts": [
+        "livy-saguntum-grows-smaller",
+        "livy-tower-and-pickaxes"
+      ]
+    },
+    {
+      "id": "kleiner-stadt",
+      "text": "So verteidigen sie sich weiter, aber mit jeder neuen Mauer wird ihre Stadt ein Stück kleiner. Die Vorräte gehen zu Ende, das Land ringsum gehört dem Feind, und Rom, ihre einzige Hoffnung, ist weit weg.",
+      "see": "The same view, three times: the town's colour shrinks towards the citadel; an empty sea",
+      "facts": [
+        "livy-saguntum-grows-smaller"
+      ]
+    },
+    {
+      "id": "kleiner-rom",
+      "text": "Als die Nachricht von der Belagerung in Rom ankommt, stehen beide Konsuln, die obersten Feldherren des Jahres, mit Flotte und Heer in Illyrien. Der Senat kann sich wahrscheinlich nicht einigen, was zu tun ist. Bisher hat Karthago immer nachgegeben, wenn Rom gedroht hat, und viele erwarten wohl, dass es auch diesmal so kommt.",
+      "see": "Rome: the messenger in the senate house, two empty chairs; on the map the fleet lies on the wrong side of the Adriatic",
+      "facts": [
+        "goldsworthy-why-rome-was-slow",
+        "hoyos-senate-deadlocked",
+        "goldsworthy-carthage-had-always-backed-down",
+        "polybius-rome-looks-to-illyria"
+      ]
+    },
+    {
+      "id": "kleiner-chance",
+      "text": "So sitzt Hannibal monatelang mit seinem Heer vor dieser einen Stadt fest, ohne dass ihn jemand von außen angreift. Rom lässt damit vielleicht seine beste Gelegenheit aus.",
+      "see": "The still map: Hannibal's banner tied to one point; three dotted red arrows that never become solid",
+      "facts": [
+        "hoyos-rome-missed-a-chance",
+        "hoyos-siege-may-to-winter"
+      ]
+    },
+    {
+      "id": "kleiner-maharbal",
+      "text": "Einmal schöpft Sagunt noch Hoffnung. Zwei Völker, bei denen Hannibal mit großer Härte Soldaten ausheben lässt, halten seine Werber fest, und er muss sofort aufbrechen, um einen Aufstand zu verhindern. Doch Maharbal, der ihn vertritt, greift so entschlossen an, dass niemand den Feldherrn vermisst. Als Hannibal zurückkommt, liegt ein weiteres Stück der Mauer in Trümmern.",
+      "see": "Hannibal's banner leaves; on the walls people breathe out; then a second banner goes up and three rams start at once",
+      "facts": [
+        "livy-hannibal-leaves-maharbal"
+      ]
+    },
+    {
+      "id": "angebot-burg",
+      "text": "Nun greift er die Burg an, und nach vielen Toten auf beiden Seiten geht ein Teil von ihr verloren. In dieser Lage versuchen zwei Männer, doch noch einen Frieden zu erreichen.",
+      "see": "The citadel on its rock, half of it in the other colour; two small figures between the lines",
+      "facts": [
+        "livy-alorcus-brings-terms",
+        "livy-hannibal-leaves-maharbal"
+      ]
+    },
+    {
+      "id": "angebot-alkon",
+      "text": "Der erste ist ein Bürger der Stadt namens Alkon, der sich nachts zu Hannibal schleicht und ihn unter Tränen anfleht. Doch er bekommt nur harte Bedingungen zu hören. In Sagunt werde man jeden töten, der so etwas vorschlägt, sagt er, und bleibt bei den Belagerern.",
+      "see": "Night: a man on his knees before a tent; at dawn he is still there, looking at the town",
+      "facts": [
+        "livy-alorcus-brings-terms"
+      ]
+    },
+    {
+      "id": "angebot-alorcus",
+      "text": "Der zweite ist Alorcus, ein Spanier, der in Hannibals Heer dient und zugleich ein alter Gastfreund der Stadt ist. Er übergibt den Wachen offen seine Waffe, geht hinein und darf vor dem Rat sprechen. Solange sie sich wehren oder auf Rom hoffen konnten, sagt er, habe er nie von Frieden gesprochen. Jetzt gebe es beides nicht mehr.",
+      "see": "A soldier lays his sword into a guard's hands and walks in alone through the broken gate",
+      "facts": [
+        "livy-alorcus-brings-terms"
+      ]
+    },
+    {
+      "id": "angebot-bedingungen",
+      "text": "Hannibal werde ihnen, ihren Frauen und ihren Kindern das Leben lassen, wenn sie alles Gold und Silber abgeben und die Stadt ohne Waffen verlassen, jeder mit nur zwei Gewändern. Wo sie eine neue Stadt bauen dürfen, bestimmt er.",
+      "see": "Three pictures: a heap of gold, a file of people with bundles, an empty field with a stake in it",
+      "facts": [
+        "livy-alorcus-brings-terms"
+      ]
+    },
+    {
+      "id": "angebot-wahl",
+      "text": "Der Rat muss zwischen zwei Übeln wählen. Nimmt er an, dann überleben die Menschen, aber ihre Stadt gibt es nicht mehr. Lehnt er ab, sagt Alorcus, dann werden sie getötet und ihre Familien verschleppt. Während er noch spricht, drängt sich immer mehr Volk in den Rat, um zuzuhören.",
+      "see": "The council hall fills from the back; faces, nobody speaks",
+      "facts": [
+        "livy-alorcus-brings-terms",
+        "livy-gold-into-the-fire"
+      ]
+    },
+    {
+      "id": "feuer-gold",
+      "text": "Eine Antwort bekommt er nicht. Die führenden Männer verlassen plötzlich den Saal, und auf dem Marktplatz lassen sie alles Gold und Silber zusammentragen, das der Stadt und ihren Bürgern gehört. Statt es Hannibal zu geben, werfen sie es in ein Feuer, das sie in aller Eile angezündet haben. Dann stürzen sich die meisten von ihnen selbst hinein.",
+      "see": "The forum: hands carry vessels, coins, statues; a fire; then the picture stays on the smoke above the roofs",
+      "facts": [
+        "livy-gold-into-the-fire",
+        "livy-alorcus-brings-terms"
+      ]
+    },
+    {
+      "id": "feuer-turm",
+      "text": "Schrecken und Verwirrung laufen durch die ganze Stadt. In diesem Moment stürzt an der Burg ein Turm ein, der schon lange erschüttert war. Ein Trupp Karthager dringt durch die Lücke und sieht, dass die üblichen Wachen fehlen. Hannibal erkennt, dass er diese Gelegenheit nicht verpassen darf, und greift mit dem ganzen Heer an.",
+      "see": "Smoke in the middle of the town; at its edge a tower goes down without a defender near it; a signal waves",
+      "facts": [
+        "livy-saguntum-taken",
+        "livy-gold-into-the-fire"
+      ]
+    },
+    {
+      "id": "feuer-ende",
+      "text": "In kürzester Zeit ist Sagunt erobert. Nun geschieht, wovor Alorcus gewarnt hat, denn Hannibal hat befohlen, alle erwachsenen Männer zu töten. Manche schließen sich mit ihren Frauen und Kindern ein und zünden das Haus über sich an, während andere kämpfen, bis sie sterben.",
+      "see": "From above, no fighting shown: the last bright streets go dark, single roofs burn",
+      "facts": [
+        "livy-saguntum-taken",
+        "livy-alorcus-brings-terms"
+      ]
+    },
+    {
+      "id": "feuer-bilanz",
+      "text": "Bis in den achten Monat hat die Stadt durchgehalten, und ein römisches Heer ist nie gekommen. Wer gefangen wird, den bekommen Hannibals Soldaten als Sklaven.",
+      "see": "The ruin on its hill, the sea behind it empty; a file of prisoners leaves the gate",
+      "facts": [
+        "saguntum-taken-eighth-month",
+        "polybius-saguntum-booty",
+        "goldsworthy-why-rome-was-slow",
+        "livy-saguntum-taken"
+      ]
+    },
+    {
+      "id": "toga-beute",
+      "text": "Hannibals Rechnung geht auf. Obwohl die Saguntiner so viel vernichtet haben, ist die Beute riesig. Die Soldaten sind für den nächsten Feldzug bereit, und in Karthago, wohin er einen Teil der Beute schickt, gibt man ihm nun gern, was er verlangt. Das Geld behält er selbst, weil er noch etwas Größeres vorhat.",
+      "see": "Three streams leave Saguntum: people to the camp, goods to Carthage, chests of silver into Hannibal's tent",
+      "facts": [
+        "polybius-saguntum-booty",
+        "polybius-hannibals-reasons-for-saguntum",
+        "livy-gold-into-the-fire"
+      ]
+    },
+    {
+      "id": "toga-scham",
+      "text": "In Rom löst die Nachricht Trauer, Zorn und Scham aus, weil man den Verbündeten nicht geholfen hat, und dazu eine Angst, als stünde der Feind schon vor den Toren. Den Krieg von Sagunt aus zu führen, ist nun nicht mehr möglich. Rom schickt noch einmal Gesandte, diesmal nur nach Karthago und mit einer einzigen Frage.",
+      "see": "The senate house, men on their feet; on the map the dotted line from Rome to Saguntum goes out",
+      "facts": [
+        "livy-rome-hears-of-saguntum",
+        "polybius-rome-looks-to-illyria",
+        "polybius-saguntum-keeps-sending-envoys",
+        "livy-five-old-envoys"
+      ]
+    },
+    {
+      "id": "toga-gesandte",
+      "text": "Fünf ältere Männer sollen herausfinden, ob Hannibal auf eigene Faust gehandelt hat oder im Auftrag seiner Stadt. Karthago könnte den Krieg noch vermeiden, wenn es ihn verurteilt und an Rom ausliefert. Stellt es sich hinter ihn, sollen sie den Krieg erklären.",
+      "see": "A ship with five men in togas crosses to Carthage; the harbour chain opens",
+      "facts": [
+        "livy-five-old-envoys",
+        "goldsworthy-who-led-the-last-embassy"
+      ]
+    },
+    {
+      "id": "toga-falte",
+      "text": "Im Rat von Karthago wird heftig über Verträge und über Schuld gestritten, bis der älteste der Römer auf eine Falte seiner Toga zeigt. Darin trage er den Frieden und den Krieg, sagt er, und er werde ihnen dalassen, was sie verlangen.",
+      "see": "The hall of the council; five men in white; one hand holds a fold of cloth, and every eye is on it",
+      "facts": [
+        "toga-peace-or-war",
+        "polybius-carthage-pleads-the-treaty"
+      ]
+    }
+  ]
+}

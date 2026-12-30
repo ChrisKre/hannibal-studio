@@ -1,0 +1,1072 @@
+{
+  "script": "sagunt-b",
+  "hash": "f929bec733d7fa4ff030ad89bfaed6de600f67dc7c02a43dcb6112b36a55ab13",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "auftakt-speer",
+      "n": 1,
+      "text": "Vor einer Stadt an der Küste Spaniens geht ein Feldherr zu nah an die Mauer heran.",
+      "verdict": "supported",
+      "reason": "Livy 21.7 [10]"
+    },
+    {
+      "beat": "auftakt-speer",
+      "n": 2,
+      "text": "Ein Wurfspieß trifft ihn in den Oberschenkel, und er stürzt schwer verwundet zu Boden.",
+      "verdict": "supported",
+      "reason": "Livy 21.7 [10]"
+    },
+    {
+      "beat": "auftakt-speer",
+      "n": 3,
+      "text": "Um ihn herum bricht Panik aus, und beinahe geben seine Männer alle ihre Belagerungswerke auf.",
+      "verdict": "supported",
+      "reason": "Livy 21.7 [10], works almost abandoned"
+    },
+    {
+      "beat": "auftakt-stadt",
+      "n": 1,
+      "text": "Der Verwundete ist Hannibal.",
+      "verdict": "supported",
+      "reason": "Livy 21.7 [10]"
+    },
+    {
+      "beat": "auftakt-stadt",
+      "n": 2,
+      "text": "Sein Heer ist den Verteidigern weit überlegen, und trotzdem wird ihn diese eine Stadt monatelang aufhalten.",
+      "verdict": "supported",
+      "reason": "Livy 21.8 [3]-[4] numbers, Polybius 3.17 eighth month"
+    },
+    {
+      "beat": "auftakt-stadt",
+      "n": 3,
+      "text": "Sie heißt Sagunt, sie hat starke Mauern, und sie hofft auf Hilfe aus Rom.",
+      "verdict": "supported",
+      "reason": "Livy 21.7 [7], 21.11 [12], 21.13 [3]"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge zwei: Sagunt.",
+      "verdict": "supported",
+      "reason": "title only"
+    },
+    {
+      "beat": "tajo-feldherr",
+      "n": 1,
+      "text": "Ein Jahr vorher, im Sommer 220 vor Christus, macht Hannibal um Sagunt noch einen Bogen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.14 next summer and keeping aloof, Hoyos c7.3 for the year"
+    },
+    {
+      "beat": "tajo-feldherr",
+      "n": 2,
+      "text": "Er ist erst seit kurzer Zeit Karthagos Feldherr in Spanien.",
+      "verdict": "supported",
+      "reason": "Polybius 3.13, Hoyos c7.3"
+    },
+    {
+      "beat": "tajo-feldherr",
+      "n": 3,
+      "text": "Sein Vater Hamilkar hat ihm geraten, den Römern keinen Vorwand für einen Krieg zu geben, solange der Rest des Landes nicht sicher ist.",
+      "verdict": "supported",
+      "reason": "Polybius 3.14, end"
+    },
+    {
+      "beat": "tajo-feldherr",
+      "n": 4,
+      "text": "Stattdessen zieht er gegen die Vakkäer und erobert zwei ihrer Städte.",
+      "verdict": "supported",
+      "reason": "Polybius 3.14, Livy 21.5 [5]-[6]"
+    },
+    {
+      "beat": "tajo-ueberfall",
+      "n": 1,
+      "text": "Auf dem Rückweg ist sein Heer schwer mit Beute beladen.",
+      "verdict": "supported",
+      "reason": "Livy 21.5 [8]"
+    },
+    {
+      "beat": "tajo-ueberfall",
+      "n": 2,
+      "text": "In der Nähe des Flusses Tajo fallen die Karpetaner über ihn her, das stärkste Volk dieser Gegend, und mit ihnen die Vertriebenen aus den Ländern, die er gerade unterworfen hat.",
+      "verdict": "supported",
+      "reason": "Livy 21.5 [7]-[8], Polybius 3.14"
+    },
+    {
+      "beat": "tajo-ueberfall",
+      "n": 3,
+      "text": "Zusammen sollen es mehr als hunderttausend Mann gewesen sein.",
+      "verdict": "supported",
+      "reason": "Livy 21.5, Polybius 3.14"
+    },
+    {
+      "beat": "tajo-ausweg",
+      "n": 1,
+      "text": "In einer offenen Schlacht würde er gegen sie verlieren.",
+      "verdict": "supported",
+      "reason": "Polybius 3.14, Livy 21.5"
+    },
+    {
+      "beat": "tajo-ausweg",
+      "n": 2,
+      "text": "Hannibal weicht deshalb aus und schlägt am Ufer sein Lager auf.",
+      "verdict": "supported",
+      "reason": "Livy 21.5 [9]"
+    },
+    {
+      "beat": "tajo-ausweg",
+      "n": 3,
+      "text": "Als es bei den Feinden still geworden ist, führt er sein Heer durch eine Furt auf die andere Seite, und dort lässt er am Ufer mit Absicht Platz.",
+      "verdict": "supported",
+      "reason": "Livy 21.5 [9]-[11]"
+    },
+    {
+      "beat": "tajo-irrtum",
+      "n": 1,
+      "text": "Die Karpetaner halten das für Angst.",
+      "verdict": "supported",
+      "reason": "Livy 21.5 [12]"
+    },
+    {
+      "beat": "tajo-irrtum",
+      "n": 2,
+      "text": "Sie glauben, dass nur noch der Fluss zwischen ihnen und dem Sieg liegt, und rennen ohne Befehl hinein, jeder dort, wo er gerade steht.",
+      "verdict": "supported",
+      "reason": "Livy 21.5 [12]"
+    },
+    {
+      "beat": "tajo-fluss",
+      "n": 1,
+      "text": "Genau darauf hat Hannibal gewartet.",
+      "verdict": "supported",
+      "reason": "Livy 21.5 [9]-[11], Polybius 3.14"
+    },
+    {
+      "beat": "tajo-fluss",
+      "n": 2,
+      "text": "Mitten in der Strömung greifen seine Reiter an, und dort hat ein Mann zu Fuß kaum Halt, während ein Pferd noch sicher steht.",
+      "verdict": "supported",
+      "reason": "Livy 21.5 [13]-[14], Polybius 3.14"
+    },
+    {
+      "beat": "tajo-fluss",
+      "n": 3,
+      "text": "Wer das andere Ufer trotzdem erreicht, trifft auf vierzig Elefanten.",
+      "verdict": "supported",
+      "reason": "Livy 21.5, Polybius 3.14 about forty elephants"
+    },
+    {
+      "beat": "tajo-fluss",
+      "n": 4,
+      "text": "Dann geht Hannibal selbst durch den Fluss zurück und schlägt das ganze Heer in die Flucht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.14, Livy 21.5"
+    },
+    {
+      "beat": "tajo-ergebnis",
+      "n": 1,
+      "text": "Nach diesem Sieg stellt sich ihm südlich des Ebro nur noch Sagunt entgegen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.14, Livy 21.5 [17]"
+    },
+    {
+      "beat": "tajo-ergebnis",
+      "n": 2,
+      "text": "Der Rest des Landes ist sicher, wie sein Vater es geraten hat, und damit fehlt ihm bald der Grund, die Stadt zu schonen.",
+      "verdict": "supported",
+      "reason": "Livy 21.5 [17], Polybius 3.14 only until the rest was secured"
+    },
+    {
+      "beat": "boten-angst",
+      "n": 1,
+      "text": "In Sagunt sehen sie, was auf sie zukommt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.15"
+    },
+    {
+      "beat": "boten-angst",
+      "n": 2,
+      "text": "Die Stadt hat sich schon vor Jahren unter den Schutz Roms gestellt, und nun schickt sie einen Boten nach dem anderen, um vor der wachsenden Macht Karthagos zu warnen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.30 and 3.15"
+    },
+    {
+      "beat": "boten-angst",
+      "n": 3,
+      "text": "Lange hört in Rom niemand hin.",
+      "verdict": "supported",
+      "reason": "Polybius 3.15"
+    },
+    {
+      "beat": "boten-gesandte",
+      "n": 1,
+      "text": "Schließlich schicken die Römer doch Gesandte nach Spanien.",
+      "verdict": "supported",
+      "reason": "Polybius 3.15"
+    },
+    {
+      "beat": "boten-gesandte",
+      "n": 2,
+      "text": "Als Hannibal nach seinem Sieg ins Winterquartier nach Neukarthago zurückkehrt, warten sie dort schon auf ihn und stellen zwei Forderungen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.15"
+    },
+    {
+      "beat": "boten-gesandte",
+      "n": 3,
+      "text": "Er soll den Fluss Ebro nicht überschreiten, wie es Rom mit seinem Vorgänger in einem Vertrag vereinbart hat, und er soll Sagunt in Ruhe lassen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.15 and 2.13"
+    },
+    {
+      "beat": "boten-karte",
+      "n": 1,
+      "text": "Die zweite Forderung ist heikel, denn Sagunt liegt weit südlich des Ebro, und ringsum gehört das Land zu Karthago.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p144, Hoyos c7.4, Livy 21.5 [17]"
+    },
+    {
+      "beat": "boten-karte",
+      "n": 2,
+      "text": "Der Grieche Polybius schreibt, dass der Vertrag über diesen Teil Spaniens kein Wort sagt.",
+      "verdict": "supported",
+      "reason": "Polybius 2.13"
+    },
+    {
+      "beat": "boten-karte",
+      "n": 3,
+      "text": "Beim Römer Livius steht darin, dass Sagunt frei bleiben soll.",
+      "verdict": "supported",
+      "reason": "Livy 21.2 [7]"
+    },
+    {
+      "beat": "boten-karte",
+      "n": 4,
+      "text": "So können beide Seiten glauben, im Recht zu sein.",
+      "verdict": "supported",
+      "reason": "conclusion from the two versions, worded as a possibility"
+    },
+    {
+      "beat": "boten-vorwurf",
+      "n": 1,
+      "text": "Hannibal antwortet mit einem Vorwurf.",
+      "verdict": "supported",
+      "reason": "Polybius 3.15"
+    },
+    {
+      "beat": "boten-vorwurf",
+      "n": 2,
+      "text": "Kurz zuvor hat Rom in Sagunt einen Streit zwischen zwei Parteien geschlichtet und dabei mehrere führende Bürger hinrichten lassen, die wohl eher zu Karthago hielten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.15, Hoyos c7.3, leaning marked as a guess"
+    },
+    {
+      "beat": "boten-vorwurf",
+      "n": 3,
+      "text": "Das werde er nicht hinnehmen, sagt er, denn Karthago habe Menschen, denen Unrecht geschieht, immer beschützt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.15"
+    },
+    {
+      "beat": "boten-sorge",
+      "n": 1,
+      "text": "Polybius sieht darin die blinde Wut eines jungen Mannes, doch vielleicht steckt auch eine Sorge dahinter.",
+      "verdict": "supported",
+      "reason": "Polybius 3.15, the worry marked as a guess, Hoyos c7.4"
+    },
+    {
+      "beat": "boten-sorge",
+      "n": 2,
+      "text": "Schon auf Sizilien und auf Sardinien hat Rom eingegriffen, nachdem man es um Hilfe gebeten hatte, und beide Male hat Karthago am Ende eine Insel verloren.",
+      "verdict": "supported",
+      "reason": "Polybius 1.10, 1.88, 2.1, 3.27"
+    },
+    {
+      "beat": "boten-sorge",
+      "n": 3,
+      "text": "Jetzt hat Rom solche Freunde in Spanien.",
+      "verdict": "supported",
+      "reason": "Hoyos c7.4"
+    },
+    {
+      "beat": "boten-abfahrt",
+      "n": 1,
+      "text": "Die Gesandten sind nun überzeugt, dass es Krieg geben wird, und fahren weiter nach Karthago, um auch dort zu warnen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.15"
+    },
+    {
+      "beat": "boten-abfahrt",
+      "n": 2,
+      "text": "Hannibal fragt ebenfalls zu Hause an.",
+      "verdict": "supported",
+      "reason": "Polybius 3.15"
+    },
+    {
+      "beat": "boten-abfahrt",
+      "n": 3,
+      "text": "Er meldet, dass die Saguntiner Untertanen Karthagos Unrecht tun, und will wissen, wie er sich verhalten soll.",
+      "verdict": "supported",
+      "reason": "Polybius 3.15"
+    },
+    {
+      "beat": "boten-abfahrt",
+      "n": 4,
+      "text": "Ob er allein handelt oder im Auftrag seiner Stadt, das wird Rom später noch fragen.",
+      "verdict": "supported",
+      "reason": "Livy 21.18 [1]"
+    },
+    {
+      "beat": "plan-rom",
+      "n": 1,
+      "text": "Auch in Rom rechnen sie jetzt mit einem langen Krieg, und sie haben eine klare Vorstellung davon.",
+      "verdict": "supported",
+      "reason": "Polybius 3.16"
+    },
+    {
+      "beat": "plan-rom",
+      "n": 2,
+      "text": "Gekämpft wird in Spanien, weit weg von zu Hause, und Sagunt soll ihr Stützpunkt sein.",
+      "verdict": "supported",
+      "reason": "Polybius 3.15 end and 3.16"
+    },
+    {
+      "beat": "plan-rom",
+      "n": 3,
+      "text": "Vorher aber wollen sie noch in Illyrien Ordnung schaffen, auf der anderen Seite der Adria, wo ein Mann namens Demetrios Städte überfällt, die Rom unterstehen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.16"
+    },
+    {
+      "beat": "plan-zeit",
+      "n": 1,
+      "text": "Dafür glauben sie genug Zeit zu haben, und kurz vor dem Sommer schicken sie einen Feldherrn nach Osten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.16"
+    },
+    {
+      "beat": "plan-zeit",
+      "n": 2,
+      "text": "Doch Hannibal ist schneller.",
+      "verdict": "supported",
+      "reason": "Polybius 3.16 anticipated their measures"
+    },
+    {
+      "beat": "plan-zeit",
+      "n": 3,
+      "text": "Er führt sein Heer von Neukarthago geradewegs nach Sagunt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.17"
+    },
+    {
+      "beat": "plan-hannibal",
+      "n": 1,
+      "text": "Er will verhindern, dass die Römer ihren Krieg in Spanien führen können.",
+      "verdict": "supported",
+      "reason": "Polybius 3.17, first advantage"
+    },
+    {
+      "beat": "plan-hannibal",
+      "n": 2,
+      "text": "Fällt Sagunt, dann werden auch die anderen Völker Spaniens vorsichtiger sein, während die Beute seine Soldaten anspornt und die Leute in Karthago für ihn gewinnt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.17"
+    },
+    {
+      "beat": "plan-hannibal",
+      "n": 3,
+      "text": "Der größte Vorteil aber ist, dass er keinen Feind im Rücken hat, wohin er danach auch zieht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.17, greatest advantage of all"
+    },
+    {
+      "beat": "mauer-stadt",
+      "n": 1,
+      "text": "Sagunt ist die reichste Stadt der Gegend und hat den fruchtbarsten Boden Spaniens.",
+      "verdict": "supported",
+      "reason": "Livy 21.7 [2], Polybius 3.17"
+    },
+    {
+      "beat": "mauer-stadt",
+      "n": 2,
+      "text": "Sie liegt am Fuß der Berge, wenig mehr als einen Kilometer vom Meer entfernt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.17, about seven stades"
+    },
+    {
+      "beat": "mauer-stadt",
+      "n": 3,
+      "text": "Hannibal verwüstet ihre Felder, aber aushungern will er sie nicht.",
+      "verdict": "supported",
+      "reason": "Livy 21.7 [4], Goldsworthy p144"
+    },
+    {
+      "beat": "mauer-stadt",
+      "n": 4,
+      "text": "Er will sie im Sturm nehmen, und deshalb greift er an drei Stellen zugleich an.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p144, Livy 21.7 [4]"
+    },
+    {
+      "beat": "mauer-ecke",
+      "n": 1,
+      "text": "An einer Ecke der Mauer ist das Gelände flacher, und dorthin lässt er die Rammböcke schieben.",
+      "verdict": "supported",
+      "reason": "Livy 21.7 [5]"
+    },
+    {
+      "beat": "mauer-ecke",
+      "n": 2,
+      "text": "Aber die Saguntiner kennen diese schwache Stelle selbst.",
+      "verdict": "supported",
+      "reason": "Livy 21.7 [7]"
+    },
+    {
+      "beat": "mauer-ecke",
+      "n": 3,
+      "text": "Sie haben die Mauer hier höher gebaut als anderswo, ein gewaltiger Turm überragt alles, und oben warten ihre besten jungen Männer.",
+      "verdict": "supported",
+      "reason": "Livy 21.7 [7]"
+    },
+    {
+      "beat": "mauer-ausfall",
+      "n": 1,
+      "text": "Sie werfen so viele Speere hinunter, dass die Belagerer nirgends mehr sicher arbeiten können, und bald wagen sie sich sogar vor die Mauer und überfallen die Posten.",
+      "verdict": "supported",
+      "reason": "Livy 21.7 [8]"
+    },
+    {
+      "beat": "mauer-ausfall",
+      "n": 2,
+      "text": "In diesen Kämpfen sterben beinahe so viele Karthager wie Saguntiner.",
+      "verdict": "supported",
+      "reason": "Livy 21.7 [9]"
+    },
+    {
+      "beat": "mauer-ausfall",
+      "n": 3,
+      "text": "Hannibal packt an den Belagerungswerken selbst mit an, um seinen Männern Mut zu machen, und bringt sich dabei leichtsinnig in Gefahr.",
+      "verdict": "supported",
+      "reason": "Polybius 3.17"
+    },
+    {
+      "beat": "mauer-pause",
+      "n": 1,
+      "text": "Als er zu nah an die Mauer herangeht, trifft ihn der Wurfspieß.",
+      "verdict": "supported",
+      "reason": "Livy 21.7 [10]"
+    },
+    {
+      "beat": "mauer-pause",
+      "n": 2,
+      "text": "Seine Männer sehen ihn fallen, und die Panik ist so groß, dass sie um ein Haar alles zurücklassen, was sie vor der Mauer gebaut haben.",
+      "verdict": "supported",
+      "reason": "Livy 21.7 [10]"
+    },
+    {
+      "beat": "mauer-pause",
+      "n": 3,
+      "text": "Einige Tage lang gibt es keinen Angriff, bis die Wunde versorgt ist.",
+      "verdict": "supported",
+      "reason": "Livy 21.8 [1]"
+    },
+    {
+      "beat": "mauer-pause",
+      "n": 4,
+      "text": "An den Belagerungswerken aber wird weitergearbeitet.",
+      "verdict": "supported",
+      "reason": "Livy 21.8 [1]"
+    },
+    {
+      "beat": "bresche-tuerme",
+      "n": 1,
+      "text": "Der nächste Angriff ist heftiger und trifft die Stadt an so vielen Stellen, dass die Verteidiger nicht überall zugleich sein können.",
+      "verdict": "supported",
+      "reason": "Livy 21.8 [2], [4]"
+    },
+    {
+      "beat": "bresche-tuerme",
+      "n": 2,
+      "text": "Unter den Rammböcken stürzen drei Türme nebeneinander ein und mit ihnen die Mauer dazwischen.",
+      "verdict": "supported",
+      "reason": "Livy 21.8 [5]"
+    },
+    {
+      "beat": "bresche-tuerme",
+      "n": 3,
+      "text": "Die Karthager glauben, die Stadt sei erobert, und stürmen in die Lücke.",
+      "verdict": "supported",
+      "reason": "Livy 21.8 [6]"
+    },
+    {
+      "beat": "bresche-reihe",
+      "n": 1,
+      "text": "Hinter den Trümmern steht aber eine zweite Mauer, und sie besteht aus Menschen.",
+      "verdict": "supported",
+      "reason": "image for Livy 21.8 [8]"
+    },
+    {
+      "beat": "bresche-reihe",
+      "n": 2,
+      "text": "Die Saguntiner haben sich zwischen der Lücke und den ersten Häusern in geschlossener Reihe aufgestellt wie zu einer Feldschlacht.",
+      "verdict": "supported",
+      "reason": "Livy 21.8 [7], [9]"
+    },
+    {
+      "beat": "bresche-reihe",
+      "n": 3,
+      "text": "Keiner von ihnen weicht einen Schritt zurück, denn wo einer seinen Platz verlässt, kommt der Feind in die Stadt.",
+      "verdict": "supported",
+      "reason": "Livy 21.8 [8]"
+    },
+    {
+      "beat": "bresche-feuer",
+      "n": 1,
+      "text": "Außerdem haben sie eine Waffe, vor der sich die Angreifer besonders fürchten.",
+      "verdict": "supported",
+      "reason": "Livy 21.8 [10]-[12]"
+    },
+    {
+      "beat": "bresche-feuer",
+      "n": 2,
+      "text": "Es ist ein Wurfspeer mit einer fast meterlangen Eisenspitze, der mit Werg und Pech umwickelt und brennend geworfen wird.",
+      "verdict": "supported",
+      "reason": "Livy 21.8 [10]-[12]"
+    },
+    {
+      "beat": "bresche-feuer",
+      "n": 3,
+      "text": "Selbst wenn er nur im Schild stecken bleibt, muss der Mann den Schild wegwerfen, und dem nächsten Speer steht er schutzlos gegenüber.",
+      "verdict": "supported",
+      "reason": "Livy 21.8 [12]"
+    },
+    {
+      "beat": "bresche-sieg",
+      "n": 1,
+      "text": "Lange ist nicht zu erkennen, wer gewinnt.",
+      "verdict": "supported",
+      "reason": "Livy 21.8"
+    },
+    {
+      "beat": "bresche-sieg",
+      "n": 2,
+      "text": "Doch je länger die Verteidiger standhalten, desto mutiger werden sie, und plötzlich stoßen sie mit lautem Geschrei vor.",
+      "verdict": "supported",
+      "reason": "Livy 21.9 [1]"
+    },
+    {
+      "beat": "bresche-sieg",
+      "n": 3,
+      "text": "Sie drängen die Karthager auf die Trümmer zurück und jagen sie bis in ihr Lager.",
+      "verdict": "supported",
+      "reason": "Livy 21.9 [2]"
+    },
+    {
+      "beat": "bresche-sieg",
+      "n": 4,
+      "text": "Die Mauer ist offen, und Sagunt hat trotzdem gehalten.",
+      "verdict": "supported",
+      "reason": "Livy 21.8, 21.9 [2]"
+    },
+    {
+      "beat": "rat-zweifel",
+      "n": 1,
+      "text": "Aus Rom kommt noch immer kein Heer.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p145, p150"
+    },
+    {
+      "beat": "rat-zweifel",
+      "n": 2,
+      "text": "Livius lässt in diesem Augenblick wenigstens Gesandte an der Küste landen, die Hannibal nicht einmal empfängt.",
+      "verdict": "supported",
+      "reason": "Livy 21.9 [3]"
+    },
+    {
+      "beat": "rat-zweifel",
+      "n": 3,
+      "text": "Doch wahrscheinlich hat es diese Landung nie gegeben.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p145, Hoyos c7.3, marked as likely"
+    },
+    {
+      "beat": "rat-zweifel",
+      "n": 4,
+      "text": "Polybius kennt nur die Gesandtschaft in Neukarthago, und spätere Römer haben sie wohl in die Belagerung verlegt, damit es nicht so aussieht, als hätte Rom die Stadt im Stich gelassen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.15, Goldsworthy p145, Hoyos c7.3"
+    },
+    {
+      "beat": "rat-hanno",
+      "n": 1,
+      "text": "Währenddessen wird in Karthago über Sagunt gestritten.",
+      "verdict": "supported",
+      "reason": "Livy 21.10 [1]-[2], 21.11 [1]"
+    },
+    {
+      "beat": "rat-hanno",
+      "n": 2,
+      "text": "Bei Livius steht Hanno ganz allein gegen den Rat auf, derselbe Mann, der schon davor gewarnt hatte, den jungen Hannibal zum Heer zu schicken.",
+      "verdict": "supported",
+      "reason": "Livy 21.10 [2], 21.3"
+    },
+    {
+      "beat": "rat-hanno",
+      "n": 3,
+      "text": "Mit seinen Rammböcken erschüttere Hannibal in Wahrheit die Mauern von Karthago, sagt er, und die Trümmer von Sagunt würden ihnen allen auf den Kopf fallen.",
+      "verdict": "supported",
+      "reason": "Livy 21.10 [9]-[10]"
+    },
+    {
+      "beat": "rat-antwort",
+      "n": 1,
+      "text": "Hanno fordert, das Heer zurückzurufen und Hannibal an Rom auszuliefern.",
+      "verdict": "supported",
+      "reason": "Livy 21.10 [13]"
+    },
+    {
+      "beat": "rat-antwort",
+      "n": 2,
+      "text": "Alle hören ihm schweigend zu, weil sie ihn achten, doch fast der ganze Rat steht auf Hannibals Seite.",
+      "verdict": "supported",
+      "reason": "Livy 21.10 [2], 21.11 [1]"
+    },
+    {
+      "beat": "rat-antwort",
+      "n": 3,
+      "text": "Nicht Hannibal habe diesen Krieg begonnen, heißt es dort, sondern Sagunt.",
+      "verdict": "supported",
+      "reason": "Livy 21.11 [2]"
+    },
+    {
+      "beat": "rat-antwort",
+      "n": 4,
+      "text": "Die Belagerung geht weiter.",
+      "verdict": "supported",
+      "reason": "Livy 21.11 [3]-[6]"
+    },
+    {
+      "beat": "kleiner-nacht",
+      "n": 1,
+      "text": "In Sagunt arbeiten sie Tag und Nacht, um die Lücke zu schließen.",
+      "verdict": "supported",
+      "reason": "Livy 21.11 [5]"
+    },
+    {
+      "beat": "kleiner-nacht",
+      "n": 2,
+      "text": "Hannibal gönnt seinen erschöpften Soldaten ein paar Tage Ruhe und verspricht ihnen dann die Beute der Stadt.",
+      "verdict": "supported",
+      "reason": "Livy 21.11 [3]-[4]"
+    },
+    {
+      "beat": "kleiner-nacht",
+      "n": 3,
+      "text": "Von da an brennen sie auf den nächsten Angriff.",
+      "verdict": "supported",
+      "reason": "Livy 21.11 [4]"
+    },
+    {
+      "beat": "kleiner-turm",
+      "n": 1,
+      "text": "Diesmal lässt er einen fahrbaren Turm heranschieben, der höher ist als alle Mauern.",
+      "verdict": "supported",
+      "reason": "Livy 21.11 [7]"
+    },
+    {
+      "beat": "kleiner-turm",
+      "n": 2,
+      "text": "Von seinen Stockwerken aus schießen Katapulte die Verteidiger von der Mauer herunter.",
+      "verdict": "supported",
+      "reason": "Livy 21.11 [7]"
+    },
+    {
+      "beat": "kleiner-turm",
+      "n": 3,
+      "text": "Unten beginnen etwa fünfhundert Afrikaner mit Spitzhacken zu graben, und sie haben leichtes Spiel, weil die Steine nach alter Art nur mit Lehm verbunden sind.",
+      "verdict": "supported",
+      "reason": "Livy 21.11 [8]"
+    },
+    {
+      "beat": "kleiner-festung",
+      "n": 1,
+      "text": "Die Mauer bricht auf breiter Strecke zusammen, und die Karthager dringen ein.",
+      "verdict": "supported",
+      "reason": "Livy 21.11 [9]"
+    },
+    {
+      "beat": "kleiner-festung",
+      "n": 2,
+      "text": "Sie besetzen eine Anhöhe und bauen sie mitten in der Stadt zu einer Festung aus.",
+      "verdict": "supported",
+      "reason": "Livy 21.11 [10]"
+    },
+    {
+      "beat": "kleiner-festung",
+      "n": 3,
+      "text": "Doch die Saguntiner geben nicht auf, sondern errichten weiter innen eine neue Mauer.",
+      "verdict": "supported",
+      "reason": "Livy 21.11 [10]"
+    },
+    {
+      "beat": "kleiner-stadt",
+      "n": 1,
+      "text": "So verteidigen sie sich weiter, aber mit jeder neuen Mauer wird ihre Stadt ein Stück kleiner.",
+      "verdict": "supported",
+      "reason": "Livy 21.11 [11]"
+    },
+    {
+      "beat": "kleiner-stadt",
+      "n": 2,
+      "text": "Die Vorräte gehen zu Ende, das Land ringsum gehört dem Feind, und Rom, ihre einzige Hoffnung, ist weit weg.",
+      "verdict": "supported",
+      "reason": "Livy 21.11 [12]"
+    },
+    {
+      "beat": "kleiner-rom",
+      "n": 1,
+      "text": "Als die Nachricht von der Belagerung in Rom ankommt, stehen beide Konsuln, die obersten Feldherren des Jahres, mit Flotte und Heer in Illyrien.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p150, Hoyos c8.1"
+    },
+    {
+      "beat": "kleiner-rom",
+      "n": 2,
+      "text": "Der Senat kann sich wahrscheinlich nicht einigen, was zu tun ist.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.1, marked as a guess"
+    },
+    {
+      "beat": "kleiner-rom",
+      "n": 3,
+      "text": "Bisher hat Karthago immer nachgegeben, wenn Rom gedroht hat, und viele erwarten wohl, dass es auch diesmal so kommt.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p149-150, marked as a guess"
+    },
+    {
+      "beat": "kleiner-chance",
+      "n": 1,
+      "text": "So sitzt Hannibal monatelang mit seinem Heer vor dieser einen Stadt fest, ohne dass ihn jemand von außen angreift.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.1"
+    },
+    {
+      "beat": "kleiner-chance",
+      "n": 2,
+      "text": "Rom lässt damit vielleicht seine beste Gelegenheit aus.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.1, marked as a guess"
+    },
+    {
+      "beat": "kleiner-maharbal",
+      "n": 1,
+      "text": "Einmal schöpft Sagunt noch Hoffnung.",
+      "verdict": "supported",
+      "reason": "Livy 21.11 [13]"
+    },
+    {
+      "beat": "kleiner-maharbal",
+      "n": 2,
+      "text": "Zwei Völker, bei denen Hannibal mit großer Härte Soldaten ausheben lässt, halten seine Werber fest, und er muss sofort aufbrechen, um einen Aufstand zu verhindern.",
+      "verdict": "supported",
+      "reason": "Livy 21.11 [13]"
+    },
+    {
+      "beat": "kleiner-maharbal",
+      "n": 3,
+      "text": "Doch Maharbal, der ihn vertritt, greift so entschlossen an, dass niemand den Feldherrn vermisst.",
+      "verdict": "supported",
+      "reason": "Livy 21.12 [1]"
+    },
+    {
+      "beat": "kleiner-maharbal",
+      "n": 4,
+      "text": "Als Hannibal zurückkommt, liegt ein weiteres Stück der Mauer in Trümmern.",
+      "verdict": "supported",
+      "reason": "Livy 21.12 [2]"
+    },
+    {
+      "beat": "angebot-burg",
+      "n": 1,
+      "text": "Nun greift er die Burg an, und nach vielen Toten auf beiden Seiten geht ein Teil von ihr verloren.",
+      "verdict": "supported",
+      "reason": "Livy 21.12 [3]"
+    },
+    {
+      "beat": "angebot-burg",
+      "n": 2,
+      "text": "In dieser Lage versuchen zwei Männer, doch noch einen Frieden zu erreichen.",
+      "verdict": "supported",
+      "reason": "Livy 21.12 [3]"
+    },
+    {
+      "beat": "angebot-alkon",
+      "n": 1,
+      "text": "Der erste ist ein Bürger der Stadt namens Alkon, der sich nachts zu Hannibal schleicht und ihn unter Tränen anfleht.",
+      "verdict": "supported",
+      "reason": "Livy 21.12 [3]-[4]"
+    },
+    {
+      "beat": "angebot-alkon",
+      "n": 2,
+      "text": "Doch er bekommt nur harte Bedingungen zu hören.",
+      "verdict": "supported",
+      "reason": "Livy 21.12 [4]"
+    },
+    {
+      "beat": "angebot-alkon",
+      "n": 3,
+      "text": "In Sagunt werde man jeden töten, der so etwas vorschlägt, sagt er, und bleibt bei den Belagerern.",
+      "verdict": "supported",
+      "reason": "Livy 21.12 [4]"
+    },
+    {
+      "beat": "angebot-alorcus",
+      "n": 1,
+      "text": "Der zweite ist Alorcus, ein Spanier, der in Hannibals Heer dient und zugleich ein alter Gastfreund der Stadt ist.",
+      "verdict": "supported",
+      "reason": "Livy 21.12 [6], 21.13 [2]"
+    },
+    {
+      "beat": "angebot-alorcus",
+      "n": 2,
+      "text": "Er übergibt den Wachen offen seine Waffe, geht hinein und darf vor dem Rat sprechen.",
+      "verdict": "supported",
+      "reason": "Livy 21.12 [7]-[8]"
+    },
+    {
+      "beat": "angebot-alorcus",
+      "n": 3,
+      "text": "Solange sie sich wehren oder auf Rom hoffen konnten, sagt er, habe er nie von Frieden gesprochen.",
+      "verdict": "supported",
+      "reason": "Livy 21.13 [3]"
+    },
+    {
+      "beat": "angebot-alorcus",
+      "n": 4,
+      "text": "Jetzt gebe es beides nicht mehr.",
+      "verdict": "supported",
+      "reason": "Livy 21.13 [4]"
+    },
+    {
+      "beat": "angebot-bedingungen",
+      "n": 1,
+      "text": "Hannibal werde ihnen, ihren Frauen und ihren Kindern das Leben lassen, wenn sie alles Gold und Silber abgeben und die Stadt ohne Waffen verlassen, jeder mit nur zwei Gewändern.",
+      "verdict": "supported",
+      "reason": "Livy 21.13 [6]-[7]"
+    },
+    {
+      "beat": "angebot-bedingungen",
+      "n": 2,
+      "text": "Wo sie eine neue Stadt bauen dürfen, bestimmt er.",
+      "verdict": "supported",
+      "reason": "Livy 21.13 [6], 21.12 [5]"
+    },
+    {
+      "beat": "angebot-wahl",
+      "n": 1,
+      "text": "Der Rat muss zwischen zwei Übeln wählen.",
+      "verdict": "supported",
+      "reason": "Livy 21.13 [8]-[9]"
+    },
+    {
+      "beat": "angebot-wahl",
+      "n": 2,
+      "text": "Nimmt er an, dann überleben die Menschen, aber ihre Stadt gibt es nicht mehr.",
+      "verdict": "supported",
+      "reason": "Livy 21.13 [6]-[7]"
+    },
+    {
+      "beat": "angebot-wahl",
+      "n": 3,
+      "text": "Lehnt er ab, sagt Alorcus, dann werden sie getötet und ihre Familien verschleppt.",
+      "verdict": "supported",
+      "reason": "Livy 21.13 [9]"
+    },
+    {
+      "beat": "angebot-wahl",
+      "n": 4,
+      "text": "Während er noch spricht, drängt sich immer mehr Volk in den Rat, um zuzuhören.",
+      "verdict": "supported",
+      "reason": "Livy 21.14 [1]"
+    },
+    {
+      "beat": "feuer-gold",
+      "n": 1,
+      "text": "Eine Antwort bekommt er nicht.",
+      "verdict": "supported",
+      "reason": "Livy 21.14 [1]"
+    },
+    {
+      "beat": "feuer-gold",
+      "n": 2,
+      "text": "Die führenden Männer verlassen plötzlich den Saal, und auf dem Marktplatz lassen sie alles Gold und Silber zusammentragen, das der Stadt und ihren Bürgern gehört.",
+      "verdict": "supported",
+      "reason": "Livy 21.14 [1]"
+    },
+    {
+      "beat": "feuer-gold",
+      "n": 3,
+      "text": "Statt es Hannibal zu geben, werfen sie es in ein Feuer, das sie in aller Eile angezündet haben.",
+      "verdict": "supported",
+      "reason": "Livy 21.14 [1]"
+    },
+    {
+      "beat": "feuer-gold",
+      "n": 4,
+      "text": "Dann stürzen sich die meisten von ihnen selbst hinein.",
+      "verdict": "supported",
+      "reason": "Livy 21.14 [1]"
+    },
+    {
+      "beat": "feuer-turm",
+      "n": 1,
+      "text": "Schrecken und Verwirrung laufen durch die ganze Stadt.",
+      "verdict": "supported",
+      "reason": "Livy 21.14 [2]"
+    },
+    {
+      "beat": "feuer-turm",
+      "n": 2,
+      "text": "In diesem Moment stürzt an der Burg ein Turm ein, der schon lange erschüttert war.",
+      "verdict": "supported",
+      "reason": "Livy 21.14 [2]"
+    },
+    {
+      "beat": "feuer-turm",
+      "n": 3,
+      "text": "Ein Trupp Karthager dringt durch die Lücke und sieht, dass die üblichen Wachen fehlen.",
+      "verdict": "supported",
+      "reason": "Livy 21.14 [2]"
+    },
+    {
+      "beat": "feuer-turm",
+      "n": 4,
+      "text": "Hannibal erkennt, dass er diese Gelegenheit nicht verpassen darf, und greift mit dem ganzen Heer an.",
+      "verdict": "supported",
+      "reason": "Livy 21.14 [2]-[3]"
+    },
+    {
+      "beat": "feuer-ende",
+      "n": 1,
+      "text": "In kürzester Zeit ist Sagunt erobert.",
+      "verdict": "supported",
+      "reason": "Livy 21.14 [3]"
+    },
+    {
+      "beat": "feuer-ende",
+      "n": 2,
+      "text": "Nun geschieht, wovor Alorcus gewarnt hat, denn Hannibal hat befohlen, alle erwachsenen Männer zu töten.",
+      "verdict": "supported",
+      "reason": "Livy 21.14 [3], 21.13 [9]"
+    },
+    {
+      "beat": "feuer-ende",
+      "n": 3,
+      "text": "Manche schließen sich mit ihren Frauen und Kindern ein und zünden das Haus über sich an, während andere kämpfen, bis sie sterben.",
+      "verdict": "supported",
+      "reason": "Livy 21.14 [4]"
+    },
+    {
+      "beat": "feuer-bilanz",
+      "n": 1,
+      "text": "Bis in den achten Monat hat die Stadt durchgehalten, und ein römisches Heer ist nie gekommen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.17, Goldsworthy p150"
+    },
+    {
+      "beat": "feuer-bilanz",
+      "n": 2,
+      "text": "Wer gefangen wird, den bekommen Hannibals Soldaten als Sklaven.",
+      "verdict": "supported",
+      "reason": "Polybius 3.17"
+    },
+    {
+      "beat": "toga-beute",
+      "n": 1,
+      "text": "Hannibals Rechnung geht auf.",
+      "verdict": "supported",
+      "reason": "Polybius 3.17"
+    },
+    {
+      "beat": "toga-beute",
+      "n": 2,
+      "text": "Obwohl die Saguntiner so viel vernichtet haben, ist die Beute riesig.",
+      "verdict": "supported",
+      "reason": "Polybius 3.17, Livy 21.14 [1], [4]"
+    },
+    {
+      "beat": "toga-beute",
+      "n": 3,
+      "text": "Die Soldaten sind für den nächsten Feldzug bereit, und in Karthago, wohin er einen Teil der Beute schickt, gibt man ihm nun gern, was er verlangt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.17"
+    },
+    {
+      "beat": "toga-beute",
+      "n": 4,
+      "text": "Das Geld behält er selbst, weil er noch etwas Größeres vorhat.",
+      "verdict": "supported",
+      "reason": "Polybius 3.17"
+    },
+    {
+      "beat": "toga-scham",
+      "n": 1,
+      "text": "In Rom löst die Nachricht Trauer, Zorn und Scham aus, weil man den Verbündeten nicht geholfen hat, und dazu eine Angst, als stünde der Feind schon vor den Toren.",
+      "verdict": "supported",
+      "reason": "Livy 21.16 [2]"
+    },
+    {
+      "beat": "toga-scham",
+      "n": 2,
+      "text": "Den Krieg von Sagunt aus zu führen, ist nun nicht mehr möglich.",
+      "verdict": "supported",
+      "reason": "Polybius 3.15 and 3.16"
+    },
+    {
+      "beat": "toga-scham",
+      "n": 3,
+      "text": "Rom schickt noch einmal Gesandte, diesmal nur nach Karthago und mit einer einzigen Frage.",
+      "verdict": "supported",
+      "reason": "Livy 21.18 [1], [3], Polybius 3.15"
+    },
+    {
+      "beat": "toga-gesandte",
+      "n": 1,
+      "text": "Fünf ältere Männer sollen herausfinden, ob Hannibal auf eigene Faust gehandelt hat oder im Auftrag seiner Stadt.",
+      "verdict": "supported",
+      "reason": "Livy 21.18 [1]"
+    },
+    {
+      "beat": "toga-gesandte",
+      "n": 2,
+      "text": "Karthago könnte den Krieg noch vermeiden, wenn es ihn verurteilt und an Rom ausliefert.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p145"
+    },
+    {
+      "beat": "toga-gesandte",
+      "n": 3,
+      "text": "Stellt es sich hinter ihn, sollen sie den Krieg erklären.",
+      "verdict": "supported",
+      "reason": "Livy 21.18 [2]"
+    },
+    {
+      "beat": "toga-falte",
+      "n": 1,
+      "text": "Im Rat von Karthago wird heftig über Verträge und über Schuld gestritten, bis der älteste der Römer auf eine Falte seiner Toga zeigt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.21 and 3.33"
+    },
+    {
+      "beat": "toga-falte",
+      "n": 2,
+      "text": "Darin trage er den Frieden und den Krieg, sagt er, und er werde ihnen dalassen, was sie verlangen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33"
+    }
+  ]
+}
