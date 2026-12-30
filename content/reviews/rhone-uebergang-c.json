@@ -1,0 +1,904 @@
+{
+  "script": "rhone-uebergang-c",
+  "hash": "7eb62e0371d08b7ec0c4ba23e2179ea75e99bea81e5e972abc14833b357cf73d",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "fluss-boote",
+      "n": 1,
+      "text": "Der Strom ist voller Boote.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [3] has an uncountable number of craft, and Livy 21.28 [2] a great mass of vessels on the river."
+    },
+    {
+      "beat": "fluss-boote",
+      "n": 2,
+      "text": "Die Ruderer schreien und rudern um die Wette, und hinter den Booten schwimmen Pferde, am Zügel gezogen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.43 [7]: the men in the boats compete with each other, shouting. Polybius 3.43 [4] and Livy 21.27 [9]: horses swim behind the sterns, drawn by reins."
+    },
+    {
+      "beat": "fluss-boote",
+      "n": 3,
+      "text": "Drüben wartet fast ein ganzes Volk in Waffen.",
+      "verdict": "supported",
+      "reason": "Livy 21.26 [6]: the Volcae brought almost all their people across and held the far bank with arms."
+    },
+    {
+      "beat": "fluss-boote",
+      "n": 4,
+      "text": "Die Krieger singen und schwingen ihre Schilde über den Köpfen: Kommt nur her!",
+      "verdict": "supported",
+      "reason": "Livy 21.28 [1]: song, and shields shaken above their heads. Polybius 3.43 [8]: they sing the war song and challenge to battle, which the exclamation paraphrases."
+    },
+    {
+      "beat": "fluss-elefanten",
+      "n": 1,
+      "text": "Am Ufer hinter den Booten stehen noch siebenunddreißig Elefanten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [11]: thirty-seven elephants, whose crossing was still Hannibal's main difficulty. 'Am Ufer' is read as 'on the near side', not as an exact position."
+    },
+    {
+      "beat": "fluss-elefanten",
+      "n": 2,
+      "text": "Vor ihnen liegt der Fluss, und hinter dem Fluss liegen die Alpen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [1], [11] puts the river crossing before them; Polybius 3.56 [2]-[3] and Livy 21.38 [1], [5] put the Alps after the Rhone on the way to Italy."
+    },
+    {
+      "beat": "fluss-elefanten",
+      "n": 3,
+      "text": "Der Mann, der da hinüberwill, heißt Hannibal.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [1]: Hannibal set about the crossing at once."
+    },
+    {
+      "beat": "fluss-elefanten",
+      "n": 4,
+      "text": "Und dort, wo dieser Fluss ins Meer fließt, ist ein römisches Heer an Land gegangen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.41 [5]-[6]: Publius anchored at the first mouth of the Rhone and disembarked his forces. Livy 21.26 [4] has his camp at the nearest mouth."
+    },
+    {
+      "beat": "fluss-frage",
+      "n": 1,
+      "text": "Wie bringt ein Mann ein ganzes Heer, mit Elefanten, über diesen Fluss und über diese Berge, bevor Rom ihn stellt?",
+      "verdict": "supported",
+      "reason": "A real question. It states no historical fact as true beyond the task it asks about."
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge vier: Über Rhône und Alpen.",
+      "verdict": "supported",
+      "reason": "A title label. It claims nothing the passages would have to support."
+    },
+    {
+      "beat": "schwur-altar",
+      "n": 1,
+      "text": "Gehen wir zurück, an einen Altar.",
+      "verdict": "supported",
+      "reason": "A transition. The altar is in Polybius 3.11: Hannibal stood near it at the sacrifice."
+    },
+    {
+      "beat": "schwur-altar",
+      "n": 2,
+      "text": "Hannibal ist neun Jahre alt, sein Vater zieht in den Krieg, und der Junge bettelt, dass er mitdarf.",
+      "verdict": "supported",
+      "reason": "Polybius 3.11: nine years old, his father about to go on his Iberian expedition, the boy begging to be allowed to go. 'Krieg' is read as a rendering of the military 'expedition'; the packet has only the English here."
+    },
+    {
+      "beat": "schwur-altar",
+      "n": 3,
+      "text": "Da führt ihn der Vater zum Opfertier.",
+      "verdict": "supported",
+      "reason": "Polybius 3.11: the father took him by the right hand, led him to the altar and bade him lay his hand on the victim."
+    },
+    {
+      "beat": "schwur-altar",
+      "n": 4,
+      "text": "Leg die Hand darauf und schwöre: niemals Roms Freund!",
+      "verdict": "supported",
+      "reason": "Polybius 3.11: he was to lay his hand on the victim and swear never to be friends with Rome. The command is turned into direct speech with the same meaning."
+    },
+    {
+      "beat": "schwur-altar",
+      "n": 5,
+      "text": "So hat Hannibal es später selbst erzählt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.11 gives the story as Hannibal's own statement to Antiochus, after his final defeat."
+    },
+    {
+      "beat": "schwur-krieg",
+      "n": 1,
+      "text": "Aus dem Jungen wird der Mann, den die Soldaten in Spanien zu ihrem Feldherrn wählen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.13: after Hasdrubal's death the troops in Iberia elected Hannibal commander-in-chief."
+    },
+    {
+      "beat": "schwur-krieg",
+      "n": 2,
+      "text": "Er greift Sagunt an.",
+      "verdict": "supported",
+      "reason": "Polybius 3.17: he led his army straight against Saguntum and besieged it."
+    },
+    {
+      "beat": "schwur-krieg",
+      "n": 3,
+      "text": "Bis in den achten Monat hält die Stadt stand, dann fällt sie.",
+      "verdict": "supported",
+      "reason": "Polybius 3.17: the siege extended to the eighth month, then he took the town."
+    },
+    {
+      "beat": "schwur-krieg",
+      "n": 4,
+      "text": "Sagunt war mit Rom verbündet.",
+      "verdict": "supported",
+      "reason": "Livy 21.16 [2] calls the destroyed Saguntines allies, from the Roman senators' point of view."
+    },
+    {
+      "beat": "schwur-krieg",
+      "n": 5,
+      "text": "Und in Rom schämen sie sich, weil keiner geholfen hat, und sie sind wütend.",
+      "verdict": "supported",
+      "reason": "Livy 21.16 [2]: the senators felt shame that aid was withheld and rage against the Carthaginians. 'In Rom' stands for the senators."
+    },
+    {
+      "beat": "schwur-krieg",
+      "n": 6,
+      "text": "Bald steht in Karthago ein Römer vor den Ratsherren und zeigt auf die Falten seiner Toga.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33: the senior Roman ambassador pointed to the folds of his toga before the Carthaginian assembly, whose senators then answer."
+    },
+    {
+      "beat": "schwur-krieg",
+      "n": 7,
+      "text": "Hier drin trage ich Frieden und Krieg, sagt er.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33: he said that in the folds he carried peace and war."
+    },
+    {
+      "beat": "schwur-krieg",
+      "n": 8,
+      "text": "Was soll ich euch geben?",
+      "verdict": "supported",
+      "reason": "Polybius 3.33: he would leave with them whichever they bade him. The question form keeps the meaning."
+    },
+    {
+      "beat": "schwur-krieg",
+      "n": 9,
+      "text": "Such es dir selbst aus, antwortet einer der Obersten der Stadt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33: the Carthaginian Suffete bade him bring out whichever he chose. 'Einer der Obersten der Stadt' is a gloss for Suffete."
+    },
+    {
+      "beat": "schwur-krieg",
+      "n": 10,
+      "text": "Dann Krieg, sagt der Römer.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33: the Roman said that it should be war."
+    },
+    {
+      "beat": "schwur-krieg",
+      "n": 11,
+      "text": "Und die meisten rufen: Wir nehmen ihn an!",
+      "verdict": "supported",
+      "reason": "Polybius 3.33: a majority of the senators cried out that they accepted it."
+    },
+    {
+      "beat": "schwur-krieg",
+      "n": 12,
+      "text": "Jetzt ist Krieg mit Rom, und Hannibal hat einen Schwur zu halten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33 gives the declaration and acceptance of war; Polybius 3.11 gives the oath never to be friends with Rome."
+    },
+    {
+      "beat": "marsch-heer",
+      "n": 1,
+      "text": "Also marschiert Hannibal.",
+      "verdict": "supported",
+      "reason": "Polybius 3.35 [1]: on the appointed day he led his army forward."
+    },
+    {
+      "beat": "marsch-heer",
+      "n": 2,
+      "text": "Rund hunderttausend Mann gehen mit ihm über den Ebro.",
+      "verdict": "supported",
+      "reason": "Livy 21.23 [1]: ninety thousand foot and twelve thousand horse taken across the Ebro. Polybius 3.35 [1]-[2] has the same figures, so about a hundred thousand is right."
+    },
+    {
+      "beat": "marsch-heer",
+      "n": 3,
+      "text": "Über die Pyrenäen führt er keine sechzigtausend mehr.",
+      "verdict": "supported",
+      "reason": "Polybius 3.35 [7]: fifty thousand foot and about nine thousand horse led through the Pyrenees, that is about fifty-nine thousand."
+    },
+    {
+      "beat": "marsch-heer",
+      "n": 4,
+      "text": "Viele sind unterwegs in den Kämpfen gefallen, andere hat er als Wache zurückgelassen oder nach Hause geschickt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.35 [3]: great fights with heavy loss of men. Polybius 3.35 [5]-[6]: a force left with Hanno and an equal number sent home; Livy 21.23 [3], [5] agrees on both."
+    },
+    {
+      "beat": "marsch-heer",
+      "n": 5,
+      "text": "Mit dem Rest zieht er durch Gallien.",
+      "verdict": "supported",
+      "reason": "Polybius 3.35 [7] and 3.41 [7]: with the remaining army he went through the Pyrenees and the land of the Celts to the Rhone."
+    },
+    {
+      "beat": "marsch-heer",
+      "n": 6,
+      "text": "Die Völker am Weg gewinnt er mit Geschenken, oder mit Angst.",
+      "verdict": "supported",
+      "reason": "Livy 21.26 [6]: the others pacified by fear or payment; Livy 21.23 [1] has gifts to win over the Gauls. Polybius 3.41 [7] says money and force."
+    },
+    {
+      "beat": "marsch-heer",
+      "n": 7,
+      "text": "So kommt er an die Rhône, etwa vier Tagesmärsche vom Meer.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [1]: he reached the river at a distance of nearly four days' march from the sea."
+    },
+    {
+      "beat": "marsch-scipio",
+      "n": 1,
+      "text": "Unten am Meer gehen sechzig römische Schiffe vor Anker.",
+      "verdict": "supported",
+      "reason": "Polybius 3.41 [2], [5]: Publius sailed with sixty ships and anchored at the first mouth of the Rhone. Livy 21.26 [3]-[4] also has sixty ships."
+    },
+    {
+      "beat": "marsch-scipio",
+      "n": 2,
+      "text": "Der Konsul Publius Cornelius Scipio bringt sein Heer an Land.",
+      "verdict": "supported",
+      "reason": "Polybius 3.41 [6]: he disembarked his forces. Livy 21.6 [3] names P. Cornelius Scipio as consul."
+    },
+    {
+      "beat": "marsch-scipio",
+      "n": 3,
+      "text": "Hannibal, da ist er sicher, ist noch weit weg.",
+      "verdict": "supported",
+      "reason": "Polybius 3.41 [6]: he was convinced that Hannibal was still a long way off."
+    },
+    {
+      "beat": "marsch-scipio",
+      "n": 4,
+      "text": "Dann kommt die Meldung: Er steht schon am Fluss.",
+      "verdict": "supported",
+      "reason": "Polybius 3.41 [7]-[8]: Hannibal had come to the Rhone crossing and Publius was told the enemy was there. Livy 21.26 [5]: he learned that Hannibal was already busy with crossing the Rhone."
+    },
+    {
+      "beat": "marsch-scipio",
+      "n": 5,
+      "text": "Scipio mag es kaum glauben.",
+      "verdict": "supported",
+      "reason": "Polybius 3.41 [8]: he partly disbelieved it because of the speed of the arrival."
+    },
+    {
+      "beat": "marsch-scipio",
+      "n": 6,
+      "text": "Er sucht dreihundert Reiter aus, seine besten, und schickt sie los.",
+      "verdict": "supported",
+      "reason": "Polybius 3.41 [9]: he sent out three hundred of his bravest horsemen. Livy 21.26 [5]: three hundred picked horsemen."
+    },
+    {
+      "beat": "marsch-scipio",
+      "n": 7,
+      "text": "Sie sollen Hannibal finden.",
+      "verdict": "supported",
+      "reason": "Livy 21.26 [5]: sent ahead to explore everything and view the enemy, while Scipio did not know where to meet him. Polybius 3.41 [8] says he wanted exact knowledge."
+    },
+    {
+      "beat": "falle-boote",
+      "n": 1,
+      "text": "Hannibal will hinüber, und zwar sofort.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [1]: on reaching the river he at once set about the crossing."
+    },
+    {
+      "beat": "falle-boote",
+      "n": 2,
+      "text": "Er kauft den Leuten am Fluss ihre Boote ab, und seine Männer höhlen selbst noch Baumstämme aus.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [2]: he bought up the river people's canoes and boats. Livy 21.26 [8]-[9]: after the Gauls, the soldiers themselves also made hulls from single trees."
+    },
+    {
+      "beat": "falle-boote",
+      "n": 3,
+      "text": "Schön werden die nicht.",
+      "verdict": "supported",
+      "reason": "Livy 21.26 [9]: the soldiers made shapeless hulls (alveos informes)."
+    },
+    {
+      "beat": "falle-boote",
+      "n": 4,
+      "text": "Hauptsache, sie schwimmen.",
+      "verdict": "supported",
+      "reason": "Livy 21.26 [9]: they cared for nothing except that the hulls could float and take loads. The load is left out, which does not change the meaning."
+    },
+    {
+      "beat": "falle-boote",
+      "n": 5,
+      "text": "Nach zwei Tagen hat er so viele Boote, dass keiner sie mehr zählt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [3]: in two days there was an uncountable number of craft."
+    },
+    {
+      "beat": "falle-volcae",
+      "n": 1,
+      "text": "Aber auf der anderen Seite sammeln sich die Volcae, Reiter und Krieger, das ganze Ufer entlang.",
+      "verdict": "supported",
+      "reason": "Livy 21.26 [6] names the Volcae on the far bank; Livy 21.27 [1] has horse and men holding the whole bank. Polybius 3.42 [4] says a mass of barbarians gathered there."
+    },
+    {
+      "beat": "falle-volcae",
+      "n": 2,
+      "text": "Sie haben den Fluss zu ihrer Mauer gemacht.",
+      "verdict": "supported",
+      "reason": "Livy 21.26 [6]: they crossed so as to have the river as a defence (pro munimento). 'Mauer' is an image for the same thing."
+    },
+    {
+      "beat": "falle-frage",
+      "n": 1,
+      "text": "Stell dir vor, du bist Hannibal.",
+      "verdict": "supported",
+      "reason": "An address to the viewer that makes no historical claim."
+    },
+    {
+      "beat": "falle-frage",
+      "n": 2,
+      "text": "Fährst du hinüber, musst du gegen fast ein ganzes Volk an Land.",
+      "verdict": "supported",
+      "reason": "Livy 21.26 [6]: almost the whole people held the far bank in arms. Polybius 3.42 [5]: a forced crossing against so many enemies seemed impossible."
+    },
+    {
+      "beat": "falle-frage",
+      "n": 3,
+      "text": "Bleibst du stehen, droht dir bald der Angriff von allen Seiten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [5]: he could not stay, for fear of having the enemy upon him from all sides. 'Bald' is not a word of the passage, but is read as the nearness of that danger, not as a stated time."
+    },
+    {
+      "beat": "falle-frage",
+      "n": 4,
+      "text": "Und vom Meer her suchen dich dreihundert römische Reiter.",
+      "verdict": "supported",
+      "reason": "Polybius 3.41 [5], [9] and Livy 21.26 [4]-[5]: three hundred horsemen sent from the Rhone mouth to scout the enemy."
+    },
+    {
+      "beat": "falle-frage",
+      "n": 5,
+      "text": "Was tust du?",
+      "verdict": "supported",
+      "reason": "A question to the viewer that makes no claim."
+    },
+    {
+      "beat": "falle-hanno",
+      "n": 1,
+      "text": "Hannibal findet einen dritten Weg.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [5]-[6]: able neither to force the crossing nor to stay, he sends out a detachment. 'Dritter Weg' sums this up."
+    },
+    {
+      "beat": "falle-hanno",
+      "n": 2,
+      "text": "In der dritten Nacht schickt er einen Teil seiner Männer fort, den Fluss hinauf.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [6]-[7]: when the third night came he sent out part of the army, which marched against the current along the river."
+    },
+    {
+      "beat": "falle-hanno",
+      "n": 3,
+      "text": "Hanno führt sie, und Leute aus der Gegend zeigen ihnen den Weg.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [6]: native guides, and Hanno in command of all. Livy 21.27 [2], [4] also has Hanno and Gallic guides."
+    },
+    {
+      "beat": "falle-hanno",
+      "n": 4,
+      "text": "Weit oben sollen sie ungesehen hinüber und dann dem Feind in den Rücken fallen.",
+      "verdict": "supported",
+      "reason": "Livy 21.27 [2]-[3]: a day's march upstream, cross as secretly as possible, lead the column round and attack the enemy from the rear."
+    },
+    {
+      "beat": "umweg-insel",
+      "n": 1,
+      "text": "Einen ganzen Tagesmarsch zieht Hanno den Fluss hinauf, bis eine kleine Insel den Strom teilt.",
+      "verdict": "supported",
+      "reason": "Livy 21.27 [2], [4]: one day's march upstream, to where the river divides around a small island. Polybius 3.42 [7] gives two hundred stades and the same divided river."
+    },
+    {
+      "beat": "umweg-insel",
+      "n": 2,
+      "text": "Niemand hält ihn auf.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [8]: they got across safely with nobody hindering them. The passage says this of the crossing, while the sentence stands just before it in the telling."
+    },
+    {
+      "beat": "umweg-insel",
+      "n": 3,
+      "text": "Seine Männer schlagen Bäume und binden Flöße, so schnell es geht.",
+      "verdict": "supported",
+      "reason": "Livy 21.27 [5]: timber hastily felled and rafts built. Polybius 3.42 [8]: wood tied together into many rafts in a short time."
+    },
+    {
+      "beat": "umweg-insel",
+      "n": 4,
+      "text": "Die Spanier brauchen keine: Sie stopfen ihre Kleider in Schläuche, legen sich auf ihre Schilde und schwimmen.",
+      "verdict": "supported",
+      "reason": "Livy 21.27 [5]: the Spaniards, without any craft, put their clothes into skins, laid their shields on top, lay on them and swam across."
+    },
+    {
+      "beat": "umweg-insel",
+      "n": 5,
+      "text": "Drüben besetzen sie einen festen Platz und ruhen einen Tag, auf derselben Seite wie der Feind.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [9]: they seized a strong place and rested that day. Livy 21.27 [6]: one day's rest. Having crossed, they are on the enemy's bank."
+    },
+    {
+      "beat": "umweg-geteilt",
+      "n": 1,
+      "text": "Jetzt ist Hannibals Heer geteilt.",
+      "verdict": "supported",
+      "reason": "Livy 21.27 [2]: Hanno was sent off with part of the troops, while Hannibal stayed with the rest."
+    },
+    {
+      "beat": "umweg-geteilt",
+      "n": 2,
+      "text": "Er selbst steht unten bei den Booten und wartet auf ein Zeichen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.43 [2], [6]: Hannibal held his men ready at the crossing, and smoke was the agreed signal. Livy 21.27 [7]-[8] agrees."
+    },
+    {
+      "beat": "umweg-geteilt",
+      "n": 3,
+      "text": "Und Scipios Reiter kommen den Fluss herauf.",
+      "verdict": "supported",
+      "reason": "Livy 21.26 [4]-[5] and Polybius 3.41 [5], [9]: the horsemen were sent from the river mouth towards Hannibal, who was upstream at the crossing (Polybius 3.42 [1])."
+    },
+    {
+      "beat": "umweg-geteilt",
+      "n": 4,
+      "text": "Was, wenn sie ihn jetzt finden?",
+      "verdict": "supported",
+      "reason": "An open question that states nothing as fact."
+    },
+    {
+      "beat": "uebergang-rauch",
+      "n": 1,
+      "text": "Die fünfte Nacht ist vorbei, und unten bei den Booten stehen alle bereit.",
+      "verdict": "supported",
+      "reason": "Polybius 3.43 [1]-[2]: after the fifth night had come, Hanno's men advanced towards dawn, and Hannibal had his soldiers ready with the boats manned."
+    },
+    {
+      "beat": "uebergang-rauch",
+      "n": 2,
+      "text": "Da steigt drüben Rauch auf.",
+      "verdict": "supported",
+      "reason": "Polybius 3.43 [6] and Livy 21.27 [7]: the men on the far side signalled with smoke."
+    },
+    {
+      "beat": "uebergang-rauch",
+      "n": 3,
+      "text": "Das ist Hanno.",
+      "verdict": "supported",
+      "reason": "Polybius 3.43 [6]: the smoke was the agreed signal of his own men's arrival. Polybius 3.42 [6] names Hanno as their commander."
+    },
+    {
+      "beat": "uebergang-rauch",
+      "n": 4,
+      "text": "Alle in die Boote!",
+      "verdict": "supported",
+      "reason": "Polybius 3.43 [6]: he ordered all to embark at once."
+    },
+    {
+      "beat": "uebergang-boote",
+      "n": 1,
+      "text": "Weiter oben fahren die großen und brechen die Strömung, in ihrem Schutz die kleinen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.43 [3]: the larger boats upstream take the force of the current so that the canoes below cross more safely. Livy 21.27 [8] agrees."
+    },
+    {
+      "beat": "uebergang-boote",
+      "n": 2,
+      "text": "Die Volcae laufen aus ihrem Lager ans Ufer und singen ihnen entgegen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.43 [5], [8]: they poured out of their camp and sang the war song at the bank. Livy 21.28 [1] has them run to the bank with song; Livy 21.26 [6] names the Volcae."
+    },
+    {
+      "beat": "uebergang-boote",
+      "n": 3,
+      "text": "Hier soll keiner an Land kommen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.43 [5]: they were convinced they would easily prevent the landing. Polybius 3.42 [4] gives the same purpose."
+    },
+    {
+      "beat": "uebergang-geschrei",
+      "n": 1,
+      "text": "Dann hören sie Geschrei.",
+      "verdict": "supported",
+      "reason": "Livy 21.28 [3]: a more terrible shouting arose."
+    },
+    {
+      "beat": "uebergang-geschrei",
+      "n": 2,
+      "text": "Hinter sich.",
+      "verdict": "supported",
+      "reason": "Livy 21.28 [3]: the shouting came from the rear (ab tergo)."
+    },
+    {
+      "beat": "uebergang-geschrei",
+      "n": 3,
+      "text": "Hannos Männer sind in ihrem Lager.",
+      "verdict": "supported",
+      "reason": "Livy 21.28 [3]: the camp had been taken by Hanno. Polybius 3.43 [9]: his men fell on the tents and some set the camp on fire."
+    },
+    {
+      "beat": "uebergang-kampf",
+      "n": 1,
+      "text": "Vorn springen Bewaffnete aus den Booten, und von hinten rückt eine Schlachtreihe an.",
+      "verdict": "supported",
+      "reason": "Livy 21.28 [3]: a great force of armed men came ashore from the ships, and an unexpected battle line pressed from behind."
+    },
+    {
+      "beat": "uebergang-kampf",
+      "n": 2,
+      "text": "Die Volcae stürmen gegen die einen an und gegen die anderen.",
+      "verdict": "supported",
+      "reason": "Livy 21.28 [4]: they tried to force their way in both directions. Polybius 3.43 [10] has some run to the tents and others fight the attackers, which does not contradict it."
+    },
+    {
+      "beat": "uebergang-kampf",
+      "n": 3,
+      "text": "Auf beiden Seiten werden sie zurückgeworfen.",
+      "verdict": "supported",
+      "reason": "Livy 21.28 [4]: having tried in both directions, they were driven back."
+    },
+    {
+      "beat": "uebergang-flucht",
+      "n": 1,
+      "text": "Schließlich brechen sie durch, wo noch eine Lücke ist, und rennen.",
+      "verdict": "supported",
+      "reason": "Livy 21.28 [4]: they broke through where the way seemed most open and fled in all directions. Polybius 3.43 [12] says they turned quickly; 'schließlich' is read only as 'after the failed attacks', as in Livy."
+    },
+    {
+      "beat": "uebergang-flucht",
+      "n": 2,
+      "text": "Ihre Mauer hat nicht gehalten.",
+      "verdict": "supported",
+      "reason": "Livy 21.26 [6] has the river as their defence; Livy 21.28 [4] and Polybius 3.43 [12] have it crossed and the defenders in flight."
+    },
+    {
+      "beat": "uebergang-lager",
+      "n": 1,
+      "text": "Hannibal holt den Rest seiner Männer herüber, und in dieser Nacht lagert sein Heer am anderen Ufer, direkt am Wasser.",
+      "verdict": "supported",
+      "reason": "Polybius 3.44 [1]-[2]: he brought over the men left on the other side and camped that night right by the river."
+    },
+    {
+      "beat": "uebergang-lager",
+      "n": 2,
+      "text": "Und die Elefanten?",
+      "verdict": "supported",
+      "reason": "A question that makes no claim."
+    },
+    {
+      "beat": "uebergang-lager",
+      "n": 3,
+      "text": "Die stehen noch auf der anderen Seite.",
+      "verdict": "supported",
+      "reason": "Polybius 3.44 [4]: only the next day does he appoint men for the elephants' crossing. Polybius 3.45 [6]: he still waits for them after that."
+    },
+    {
+      "beat": "entscheidung-numidier",
+      "n": 1,
+      "text": "Und wo sind die Römer?",
+      "verdict": "supported",
+      "reason": "A question. Polybius 3.44 [3] has Hannibal wanting to know where the enemy is."
+    },
+    {
+      "beat": "entscheidung-numidier",
+      "n": 2,
+      "text": "Hannibal will es wissen und schickt fünfhundert numidische Reiter los.",
+      "verdict": "supported",
+      "reason": "Polybius 3.44 [3] and Livy 21.29 [1]: five hundred Numidian horsemen sent to find out where and how many the enemy were."
+    },
+    {
+      "beat": "entscheidung-gesandte",
+      "n": 1,
+      "text": "In seinem Lager stehen Gäste, Gallier aus der Ebene des Po, von der anderen Seite der Alpen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.44 [5], [9]: the chiefs around Magilus, Celts, had come to him from the plains of the Po and were brought before the army. Livy 21.30 [8] has the envoys come across the Alps."
+    },
+    {
+      "beat": "entscheidung-gesandte",
+      "n": 2,
+      "text": "Wir führen euch, versprechen sie dem Heer.",
+      "verdict": "supported",
+      "reason": "Polybius 3.44 [5]-[7]: before the assembled army they promise to be guides."
+    },
+    {
+      "beat": "entscheidung-gesandte",
+      "n": 3,
+      "text": "Der Weg ist kurz, und er ist sicher.",
+      "verdict": "supported",
+      "reason": "Polybius 3.44 [7]: they would lead them to Italy quickly or by a short way (syntomos) and in safety. 'Kurz' is one accepted reading of the Greek word."
+    },
+    {
+      "beat": "entscheidung-gesandte",
+      "n": 4,
+      "text": "Doch die Männer haben Angst, vor den Römern und noch mehr vor den Bergen.",
+      "verdict": "supported",
+      "reason": "Livy 21.29 [7]: the men feared the enemy, but more the immense march and the Alps. Only Livy says this, and he places it after the cavalry fight; Polybius 3.44 does not deny it."
+    },
+    {
+      "beat": "entscheidung-gesandte",
+      "n": 5,
+      "text": "Bei Livius hält Hannibal ihnen entgegen: Was sind die Alpen denn anderes als hohe Berge?",
+      "verdict": "supported",
+      "reason": "Livy 21.30 [6]: what else did they believe the Alps to be than high mountains? The attribution to Livy is right."
+    },
+    {
+      "beat": "entscheidung-gesandte",
+      "n": 6,
+      "text": "Und diese Gesandten hier, sind die etwa geflogen?",
+      "verdict": "supported",
+      "reason": "Livy 21.30 [8]: the very envoys they see did not cross the Alps carried aloft on wings. The ironic question keeps the meaning."
+    },
+    {
+      "beat": "entscheidung-gefecht",
+      "n": 1,
+      "text": "Und die Numidier?",
+      "verdict": "supported",
+      "reason": "A question that makes no claim."
+    },
+    {
+      "beat": "entscheidung-gefecht",
+      "n": 2,
+      "text": "Die kommen zurück, auf der Flucht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.45 [1]: after the assembly the Numidians came back, the survivors in headlong flight."
+    },
+    {
+      "beat": "entscheidung-gefecht",
+      "n": 3,
+      "text": "Sie sind auf Scipios Reiter gestoßen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.45 [2]: they met the Roman horsemen sent out by Publius. Livy 21.29 [2] agrees."
+    },
+    {
+      "beat": "entscheidung-gefecht",
+      "n": 4,
+      "text": "Fünfhundert sind losgeritten, und mehr als zweihundert kommen nicht zurück.",
+      "verdict": "supported",
+      "reason": "Polybius 3.44 [3] gives five hundred sent. Polybius 3.45 [2] and Livy 21.29 [3] give more than two hundred dead."
+    },
+    {
+      "beat": "entscheidung-gefecht",
+      "n": 5,
+      "text": "Auch die Römer haben viele verloren, aber sie jagen ihnen nach, bis vor das Lager.",
+      "verdict": "supported",
+      "reason": "Polybius 3.45 [2]-[3]: about a hundred and forty Romans and Celts fell, and the Romans pursued up to the Carthaginian camp. The loss includes Gauls on the Roman side."
+    },
+    {
+      "beat": "entscheidung-gefecht",
+      "n": 6,
+      "text": "Jetzt wissen sie, wo Hannibal steht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.45 [3]: they viewed the camp and hurried back to report the enemy's presence."
+    },
+    {
+      "beat": "entscheidung-abzug",
+      "n": 1,
+      "text": "Scipio lässt das Gepäck auf die Schiffe bringen und marschiert los, den Fluss hinauf.",
+      "verdict": "supported",
+      "reason": "Polybius 3.45 [4]: he at once put the baggage on the ships and advanced with the whole army along the river."
+    },
+    {
+      "beat": "entscheidung-abzug",
+      "n": 2,
+      "text": "Er will die Schlacht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.45 [4]: he was eager to engage the enemy."
+    },
+    {
+      "beat": "entscheidung-abzug",
+      "n": 3,
+      "text": "Hannibal schwankt.",
+      "verdict": "supported",
+      "reason": "Livy 21.29 [6]: Hannibal was uncertain whether to go on to Italy or fight the Roman army."
+    },
+    {
+      "beat": "entscheidung-abzug",
+      "n": 4,
+      "text": "Schone deine Männer, reden die Gesandten auf ihn ein, erst Italien.",
+      "verdict": "supported",
+      "reason": "Livy 21.29 [6]: the envoys of the Boii and Magalus advise attacking Italy with his strength nowhere used up beforehand."
+    },
+    {
+      "beat": "entscheidung-abzug",
+      "n": 5,
+      "text": "Und so entscheidet er sich: keine Schlacht, bevor er in Italien ist.",
+      "verdict": "supported",
+      "reason": "Livy 21.31 [2]-[3]: he did not intend to fight the Romans before reaching Italy. Livy 21.29 [6] says the envoys' arrival turned him from an immediate battle."
+    },
+    {
+      "beat": "entscheidung-abzug",
+      "n": 6,
+      "text": "Bei Sonnenaufgang stellt er alle seine Reiter zum Meer hin auf, wie einen Schild, und dahinter zieht das Fußvolk ab.",
+      "verdict": "supported",
+      "reason": "Polybius 3.45 [5]: at first light he placed all the cavalry towards the sea as a covering force and moved the infantry out of the camp."
+    },
+    {
+      "beat": "entscheidung-abzug",
+      "n": 7,
+      "text": "Er selbst, sagt Polybios, bleibt zurück und wartet auf die Elefanten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.45 [6]: he himself waited for the elephants and the men left with them. The attribution is right."
+    },
+    {
+      "beat": "elefanten-floesse",
+      "n": 1,
+      "text": "Ein römisches Heer marschiert den Fluss herauf, und siebenunddreißig Elefanten stehen noch auf der falschen Seite.",
+      "verdict": "supported",
+      "reason": "Polybius 3.45 [4], [6]: Publius advances along the river while Hannibal still waits for the elephants. Polybius 3.42 [11] gives thirty-seven."
+    },
+    {
+      "beat": "elefanten-floesse",
+      "n": 2,
+      "text": "Elefanten gehen nicht gern ins Wasser.",
+      "verdict": "supported",
+      "reason": "Polybius 3.46 [7]: the animals obey as far as the water but do not dare to step into it. The sentence says this more mildly."
+    },
+    {
+      "beat": "elefanten-floesse",
+      "n": 3,
+      "text": "Also baut Hannibal ihnen ein Stück Land: Flöße, am Ufer festgebunden, zweihundert Fuß weit in den Strom hinein, und darauf Erde, bis es aussieht wie ein Weg.",
+      "verdict": "supported",
+      "reason": "Polybius 3.46 [1]-[6]: rafts held by ropes from the land, about two plethra (two hundred feet) into the stream, covered with earth until they looked like the road on land. Livy 21.28 [7] also has two hundred feet and earth."
+    },
+    {
+      "beat": "elefanten-floesse",
+      "n": 4,
+      "text": "Die Weibchen gehen voran, die anderen folgen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.46 [7]: two females were put in front and the others obeyed them. Livy 21.28 [8] also has the females leading."
+    },
+    {
+      "beat": "elefanten-floesse",
+      "n": 5,
+      "text": "Und Scipio kommt näher.",
+      "verdict": "supported",
+      "reason": "Polybius 3.45 [4], [6]: Publius is marching up the river to meet the enemy while the elephants are still awaited."
+    },
+    {
+      "beat": "elefanten-floesse",
+      "n": 6,
+      "text": "Dann werden die Seile gelöst, und Boote ziehen die äußeren Flöße hinaus auf den Fluss.",
+      "verdict": "supported",
+      "reason": "Polybius 3.46 [8]: the ties to the other rafts were cut and boats pulled the last rafts away with the animals. Livy 21.28 [9] has the ties loosed."
+    },
+    {
+      "beat": "elefanten-wasser",
+      "n": 1,
+      "text": "Jetzt ist ringsum nur Wasser, und die Tiere packt die Angst.",
+      "verdict": "supported",
+      "reason": "Polybius 3.46 [9]: surrounded by the stream on all sides, they were afraid. Livy 21.28 [10]-[11] also has fear and water all around."
+    },
+    {
+      "beat": "elefanten-wasser",
+      "n": 2,
+      "text": "Sie drängen hin und her, und mitten im Strom stürzen einige hinein.",
+      "verdict": "supported",
+      "reason": "Polybius 3.46 [9], [11]: they turned and rushed in every direction, and some threw themselves into the river in mid-stream. Livy 21.28 [11]-[12] has crowding and some falling in."
+    },
+    {
+      "beat": "elefanten-wasser",
+      "n": 3,
+      "text": "Polybius erzählt: Ihre Treiber ertrinken, die Elefanten aber laufen durch den Fluss, den Rüssel über dem Wasser.",
+      "verdict": "supported",
+      "reason": "Polybius 3.46 [11]-[12]: the drivers of those that fell in all perished, while the elephants held their trunks above the water and went most of the way upright through it. 'Ihre' is read as the drivers of the fallen animals."
+    },
+    {
+      "beat": "elefanten-wasser",
+      "n": 4,
+      "text": "Livius erzählt es anders: Sie werfen ihre Reiter ab und tasten sich Schritt für Schritt ins Flache.",
+      "verdict": "supported",
+      "reason": "Livy 21.28 [12]: having thrown off their drivers, they sought the shallows step by step and got to land. 'Reiter' stands for Livy's rectores."
+    },
+    {
+      "beat": "elefanten-wasser",
+      "n": 5,
+      "text": "Hinüber kommen sie, da sind sich beide einig.",
+      "verdict": "supported",
+      "reason": "Polybius 3.46 [10]-[11] and 3.47 [1]: most were carried over, the fallen were saved. Livy 21.28 [9], [12]: the rest were ferried and the fallen reached land."
+    },
+    {
+      "beat": "elefanten-wasser",
+      "n": 6,
+      "text": "Hannibal folgt seinem Heer als Letzter, weg vom Meer.",
+      "verdict": "supported",
+      "reason": "Polybius 3.47 [1]: with the elephants and cavalry he brought up the rear, along the river away from the sea. 'Als Letzter' is read as 'in the rearguard', not as Hannibal alone."
+    },
+    {
+      "beat": "zu-spaet-scipio",
+      "n": 1,
+      "text": "Dann kommt Scipio an, bereit zur Schlacht, und findet ein leeres Lager.",
+      "verdict": "supported",
+      "reason": "Livy 21.32 [1]-[2]: he came to the enemy camp in battle order, meaning to fight without delay, and found the works deserted."
+    },
+    {
+      "beat": "zu-spaet-scipio",
+      "n": 2,
+      "text": "Seit etwa drei Tagen ist Hannibal fort.",
+      "verdict": "supported",
+      "reason": "Livy 21.32 [1]: about three days after Hannibal left the bank. Polybius 3.49 [1]: three days after the departure."
+    },
+    {
+      "beat": "zu-spaet-scipio",
+      "n": 3,
+      "text": "Damit hat Scipio nicht gerechnet, und der Vorsprung ist zu groß.",
+      "verdict": "supported",
+      "reason": "Polybius 3.49 [1]-[2]: he was utterly astonished, having been convinced they would never dare this route. Livy 21.32 [2]: he saw he could not easily catch them, so far ahead were they."
+    },
+    {
+      "beat": "zu-spaet-scipio",
+      "n": 4,
+      "text": "Er kehrt um, zurück zum Meer, und teilt nun auch sein Heer.",
+      "verdict": "supported",
+      "reason": "Livy 21.32 [2]-[3], [5]: he returned to the sea and the ships, sent his brother off with most of the troops and kept a small force."
+    },
+    {
+      "beat": "zu-spaet-scipio",
+      "n": 5,
+      "text": "Sein Bruder Gnaeus zieht mit den meisten Männern weiter nach Spanien.",
+      "verdict": "supported",
+      "reason": "Livy 21.32 [3]: Cn. Scipio, his brother, sent with the greatest part of the forces against Hasdrubal, for Spain. Polybius 3.49 [4] also sends the brother to Iberia."
+    },
+    {
+      "beat": "zu-spaet-scipio",
+      "n": 6,
+      "text": "Er selbst segelt zurück nach Italien und will Hannibal dort erwarten, wenn der aus den Alpen herabsteigt.",
+      "verdict": "supported",
+      "reason": "Livy 21.32 [2], [5]: he goes back to Genoa to meet Hannibal as he comes down from the Alps. Polybius 3.49 [4]: he sailed back to Italy, hurrying to be ahead of the enemy at the Alpine crossing."
+    },
+    {
+      "beat": "zu-spaet-alpen",
+      "n": 1,
+      "text": "Falls er herabsteigt.",
+      "verdict": "supported",
+      "reason": "It continues the previous sentence and only expresses the open outcome; it states no fact."
+    },
+    {
+      "beat": "zu-spaet-alpen",
+      "n": 2,
+      "text": "Denn vor Hannibal liegen jetzt die Alpen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.47 [1], [5] and Livy 21.31 [2], [9]: after the Rhone he marches inland and makes for the Alps, which he has yet to cross."
+    },
+    {
+      "beat": "zu-spaet-alpen",
+      "n": 3,
+      "text": "Leicht wird das nicht, haben ihm Boten gesagt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34 [6]: the messengers reported that the crossing of the Alps was laborious and very difficult. The sentence puts it more mildly, and the perfect tense fits an earlier report."
+    },
+    {
+      "beat": "zu-spaet-alpen",
+      "n": 4,
+      "text": "Aber unmöglich ist es nicht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34 [6]: the messengers said it was, however, not impossible. In context the sentence continues their report."
+    },
+    {
+      "beat": "zu-spaet-alpen",
+      "n": 5,
+      "text": "Haben sie recht?",
+      "verdict": "supported",
+      "reason": "A question that makes no claim."
+    }
+  ]
+}
