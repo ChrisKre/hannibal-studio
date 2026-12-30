@@ -1,8 +1,8 @@
 {
   "event": "hannibal-meets-scipio",
-  "hash": "68d3492029cb61f16e636ebe170e6d14b8d9e4215a355ac0034914dcd9e2fe06",
+  "hash": "c3c2ec2ceccb6fabd5d90ae506e7453947779b68db9fbcd14672dd4a38dd7daf",
   "verdict": "supported",
-  "reason": "Polybius 15.6-8 and Livy 30.30 tell of the meeting and Hoyos c14.6 accepts it as real; the year 202 is marked guessed and nothing contradicts it.",
+  "reason": "Polybius 15.6 and Livy 30.30 tell the meeting; the guessed year 202 fits Mastering the West c11.3, which puts it one day before the battle.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-30"
 }

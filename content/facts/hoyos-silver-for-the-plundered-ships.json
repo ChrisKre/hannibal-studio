@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says that during the three-month armistice after Zama Carthage had to pay 25,000 pounds of silver for having plundered the Roman transports, a matter that plainly still rankled with Scipio",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c11.4"
+    }
+  ],
+  "hook": "The bill for the plundered ships",
+  "status": "compared",
+  "compared": {
+    "hash": "afcc061403f844cb80200785899381b56eb10d0e221cd449afe106adfc17f8d8"
+  }
+}

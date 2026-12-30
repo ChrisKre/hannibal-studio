@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos calls it surreal logic that Rome accused Carthage in the Sardinian crisis of having mistreated or even murdered Italian traders arrested in 240, since that case had been settled in friendship",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c6.3"
+    }
+  ],
+  "hook": "Rome digs up a quarrel that had long been settled",
+  "status": "compared",
+  "compared": {
+    "hash": "e3e38afe6d35c765d6b33abb7391221935257c706be8dd8f1f9673163067e712"
+  }
+}

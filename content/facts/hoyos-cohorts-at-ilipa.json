@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says that at Ilipa the Roman foot moved in cohorts for the first recorded time: units put together from one maniple of each of the three lines",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c10.2"
+    }
+  ],
+  "hook": "At Ilipa a new kind of unit appears",
+  "status": "compared",
+  "compared": {
+    "hash": "2ad2f029f5da8baa6c44f3088296eac25614337e85255c083822c6ecffc09b5e"
+  }
+}

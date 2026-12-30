@@ -1,0 +1,17 @@
+{
+  "claim": "Hoyos holds that the Marcus Fabius who led the embassy to Carthage was almost certainly Marcus Fabius Buteo, consul in 245 and the most senior living senator",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c6.10"
+    }
+  ],
+  "hook": "Which Fabius holds war and peace in his toga?",
+  "status": "compared",
+  "disputed_by": [
+    "livy-five-old-envoys"
+  ],
+  "compared": {
+    "hash": "0d6a30bf31b52ad6d39dbebdac025d126add83dfe4b41d8e97cd491890917006"
+  }
+}

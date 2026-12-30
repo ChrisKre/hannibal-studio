@@ -1,0 +1,17 @@
+{
+  "claim": "Hoyos finds the picture of Masinissa as a hot-blooded youth in the story of Sophoniba improbable: he was thirty-seven",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c11.2"
+    }
+  ],
+  "hook": "How young was the king who fell in love?",
+  "status": "compared",
+  "disputed_by": [
+    "livy-gala-sides-with-carthage"
+  ],
+  "compared": {
+    "hash": "6ae27b90df2fd02fd509be43a6313205888d7a92178b3ae0e3d937543f590a43"
+  }
+}

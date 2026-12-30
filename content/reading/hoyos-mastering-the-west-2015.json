@@ -220,6 +220,372 @@
       ],
       "covered": [],
       "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "intro": {
+      "date": "2026-12-30",
+      "hash": "32bafab68fb9854ae51f647cad59da0493c5d1ec1cac648df0bfcc7a673d1108",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c1.0": {
+      "date": "2026-12-30",
+      "hash": "ba0c91bb969b39920e51ea573f8058a0a1cc8ee2c9c859879c9616b4e4a0e6af",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c1.2": {
+      "date": "2026-12-30",
+      "hash": "ab779ab0a07e4501cd2230799e85d6dc316a5c84561fd6b0e05f2bd60cb57354",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c1.3": {
+      "date": "2026-12-30",
+      "hash": "15671cee297d372dfba6a8c5b64cc7fc0a50d177ec84ea14bcccfcf756c4ee97",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c2.1": {
+      "date": "2026-12-30",
+      "hash": "04a61d518e2b920b7b46dda66373990ae4654815928384a4aee87c0fdcc3f468",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c2.2": {
+      "date": "2026-12-30",
+      "hash": "790d3a7994aaddad2fe2b1956f1126aafeef23608c8ce515d9551a7d6e36d5db",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c2.3": {
+      "date": "2026-12-30",
+      "hash": "e3306222175307d66865947ade317fc1b541ac980c93c858d8d6368a8ecb7756",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c3.1": {
+      "date": "2026-12-30",
+      "hash": "419687dbe03f79d3fa7fcd8c4daf9a1e589e1a81ed2257005692c061cad120c8",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c3.2": {
+      "date": "2026-12-30",
+      "hash": "61d6e106c6f03645c2429ba1fedef9185260c95ee8591315891518db1e589e0d",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c3.3": {
+      "date": "2026-12-30",
+      "hash": "20049f7f685ca247bf98c21f95bd44de213e1db96e47be90a70510abe638377e",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c3.4": {
+      "date": "2026-12-30",
+      "hash": "680493389f9023daf9435171b2d4af2d8eb2d5fc09682ea522346c11f5896b54",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c3.5": {
+      "date": "2026-12-30",
+      "hash": "844f985a2abb99af731713f1f81e4600f85a5fe21c40c58dd8d4b0b02b3a0d38",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c3.6": {
+      "date": "2026-12-30",
+      "hash": "bd2de2b2134773093bb0616099cff9fe8c2c271dbbfeff11854722a6e6f4a26f",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c3.7": {
+      "date": "2026-12-30",
+      "hash": "0adfb30974b517919ae7f23dd31a9e49b54e9f0426471c356a94648a414a14f8",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c4.1": {
+      "date": "2026-12-30",
+      "hash": "6798994962e8ddaafc1eafc9837fd2ca647b1f59be52e21fc1e0486beb49ba95",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c4.2": {
+      "date": "2026-12-30",
+      "hash": "d2d839b470ed5d9c0bb325c305e546939162f0f2502aa7ae2b70146060a807d1",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c4.3": {
+      "date": "2026-12-30",
+      "hash": "9f6c2cdd46c74af6c3a7cdf6a792e3d239d88ecc301db6bd3d765a3aefafa673",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c4.4": {
+      "date": "2026-12-30",
+      "hash": "0f0e8f181a8c3d8225e25ae84399c3ebc40c8abc239afa6d560b3efe4b580ef4",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c4.5": {
+      "date": "2026-12-30",
+      "hash": "a8e5997fd88f0d779e6b5fd4f3f7a0d592cd4e4d5f7fa87de90d89608b415131",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c5.1": {
+      "date": "2026-12-30",
+      "hash": "d3faff1c355250e190cc4186ce74aca93b96f8e4bbf84ffc82ac049718478093",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c5.2": {
+      "date": "2026-12-30",
+      "hash": "7dbb8bf95b95ff11bf6768ef399c19abc6a5492fbfb5e3604de3fc40df88b489",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c5.3": {
+      "date": "2026-12-30",
+      "hash": "9b5ba37bd471587479f8d17f77f407f01820d09acdf745677216028fad941cf0",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c6.1": {
+      "date": "2026-12-30",
+      "hash": "b0b97df6a591850358225028b3c538ddd5dcded465abee3cdeac5532e2479204",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c6.2": {
+      "date": "2026-12-30",
+      "hash": "fdbff8de617704e0944e8afdc4a5737a5d9a818bfa7eec1f613e54151e13d45c",
+      "facts": [
+        "hoyos-forty-thousand-at-the-saw",
+        "hoyos-hamilcar-resigned-to-avoid-trial"
+      ],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c6.3": {
+      "date": "2026-12-30",
+      "hash": "494ca7221aaa74b5a3ac8d35bc1b3a6bd112008b15a8aafc9d6eca21c1eed7b7",
+      "facts": [
+        "hoyos-surreal-charge-about-the-traders"
+      ],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c6.4": {
+      "date": "2026-12-30",
+      "hash": "7361d8ed66e7bd63a25728d992921c034da30d5d6bf86ea084bee268b57e6895",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c6.5": {
+      "date": "2026-12-30",
+      "hash": "7a9f746636f7489206bc025aebdd20e199ff11a1d8cadc4978cb7beb582cb5cd",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c6.6": {
+      "date": "2026-12-30",
+      "hash": "232b9986fdbf04713c8a1e9ac4674e30d94919603af8aaec70daf174c46b1677",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c6.7": {
+      "date": "2026-12-30",
+      "hash": "7e945a269193eb9ba48337143c3214ac4f2e0939d02fe1cd9424389cdf700a7c",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c6.8": {
+      "date": "2026-12-30",
+      "hash": "94e8ce5978a42454b61962d4297187ea84ccbeafecf071df5832d6fcd77366f5",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c6.9": {
+      "date": "2026-12-30",
+      "hash": "96ece796bdfc29ea36f32921eb5169a074e64ea0e6391d0e2bd1685b17c7d600",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c6.10": {
+      "date": "2026-12-30",
+      "hash": "fcc6f1992b2f55b70fa6955db7df883fe3702c918b7c55bb29cfea559d9f40dd",
+      "facts": [
+        "hoyos-buteo-led-the-embassy"
+      ],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c7.1": {
+      "date": "2026-12-30",
+      "hash": "bbccde8546b0b5f2ddbd728dc098dc5c46beba3cbfc9c40a5e98284a25504e59",
+      "facts": [
+        "hoyos-carthage-starts-with-more-men"
+      ],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c7.2": {
+      "date": "2026-12-30",
+      "hash": "8bdcbab384cec3d7c7c44010b1aac6601c2aec7108aef798b8512f7309760ab3",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c10.2": {
+      "date": "2026-12-30",
+      "hash": "c4a2714a84cf549ff94d4a3c8962753f8a8fb695dac0f6eef0da5aeda2bbfdf8",
+      "facts": [
+        "hoyos-cohorts-at-ilipa",
+        "hoyos-gap-at-ilipa-was-a-huge-risk"
+      ],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c10.5": {
+      "date": "2026-12-30",
+      "hash": "54859e0936eb560eba5d783ba604dd6ba36a95d5ebd112b8c9914662974dea4b",
+      "facts": [
+        "hoyos-freed-captives-at-the-metaurus",
+        "hoyos-neros-men-rode-on-wagons"
+      ],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c11.1": {
+      "date": "2026-12-30",
+      "hash": "f5e01bc5eafe53794d8dcd65fd8e46ab42de7da1a107fdfa2384d3209d3a19a6",
+      "facts": [
+        "hoyos-appian-on-sophonibas-betrothal"
+      ],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c11.2": {
+      "date": "2026-12-30",
+      "hash": "39f284b7a146dcc94def36a835b8a2087a165d15a77345a8361b38651d7a7015",
+      "facts": [
+        "hoyos-masinissa-was-no-youth",
+        "hoyos-sophonibas-death-suited-both"
+      ],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c11.3": {
+      "date": "2026-12-30",
+      "hash": "f203e7de43502e1d3526085913b0aa7e88fb35259c60126513c82b1cd69e0e55",
+      "facts": [
+        "hoyos-generals-met-out-of-curiosity"
+      ],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c11.4": {
+      "date": "2026-12-30",
+      "hash": "c42d30ff764c17b7d99ebe477f96c86a4481bd66d5e2856ed1323a769fa89e94",
+      "facts": [
+        "hoyos-hannibal-static-at-zama",
+        "hoyos-silver-for-the-plundered-ships",
+        "hoyos-zama-on-19-october"
+      ],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c11.5": {
+      "date": "2026-12-30",
+      "hash": "70619922be7d9b67263913b606bf592bbc92091343c7e813ad002b0edf7816b0",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c12.1": {
+      "date": "2026-12-30",
+      "hash": "1114c865a2654718ed1da8747ce3b280caf97caa4342fe0389aab8b04a7ac901",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c12.2": {
+      "date": "2026-12-30",
+      "hash": "fb9abe4b1b715fbc6d3ca81b6255d2e100e5e3d16e2c29c16b4ee26177851263",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c12.3": {
+      "date": "2026-12-30",
+      "hash": "34a81e504904452988c01502963b9d363fca56ae57c6e205b8d572e33580e4ab",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c12.4": {
+      "date": "2026-12-30",
+      "hash": "18b92a21966f91231de06dacf1b7c32e939903e349077e3c7e84847d1e4def06",
+      "facts": [
+        "hoyos-bad-silver-in-199",
+        "hoyos-hannibal-quarter",
+        "hoyos-rome-refuses-the-whole-sum"
+      ],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c12.5": {
+      "date": "2026-12-30",
+      "hash": "34f3713bf620264c92d3b0791405e864d6c8b15ca4b9035a63ac08974d8c87c0",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "c12.6": {
+      "date": "2026-12-30",
+      "hash": "8ae9c5d25bce88d4acf4d9a04928be40f6ee559d032cbfb582bb1b4af5e13d53",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
+    },
+    "concl": {
+      "date": "2026-12-30",
+      "hash": "806b2997e6ee516eec72aeac16490c060469009efac80420ca68c1e34b6137a7",
+      "facts": [],
+      "covered": [],
+      "note": "Read whole and compared with the finished scripts (#552); facts only for what no fact said yet."
     }
   }
 }

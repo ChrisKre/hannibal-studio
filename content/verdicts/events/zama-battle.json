@@ -1,8 +1,8 @@
 {
   "event": "zama-battle",
-  "hash": "0c6d362c5b14d4c66f10ae41bdf5131c32dc1bdf05fe5a33e35855600c6386f1",
+  "hash": "137ee0f26c518a49cbcefd5f2c671964b4d02af8dfd26974718025ad1451b4df",
   "verdict": "supported",
-  "reason": "Polybius 15.12, 15.14 and 15.15 and Livy 30.33 and 30.35 put Hannibal, Scipio and Masinissa on the field in person, with the elephants in front. Place and year are marked as guesses, and the modern pages agree with the Zama region and 202.",
+  "reason": "Polybius 15.12, 15.14 and 15.15 with Livy 30.33 and 30.35 put all three men on the field; the guessed place and year fit Hannibal's Dynasty c14.6 (Zama region) and c14.5 (autumn 202).",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-30"
 }

@@ -1,8 +1,8 @@
 {
   "event": "hannibal-reforms-carthage",
-  "hash": "38d7a14d10f393a963a3f33b786f7f790a206b4d07833c8b9ff32f2347ca70cb",
+  "hash": "15ee4c8a0a6ecb2fb48ac099eaa782c0ca27aeb78a66c8fac136ae5727a1d47b",
   "verdict": "supported",
-  "reason": "Livy 33.46 has Hannibal in office at Carthage, attacking the judges before the people and limiting their term, and 33.47 with Hoyos c16.3 covers the finances; the guessed 196 fits Hoyos c16.1.",
+  "reason": "Livy 33.46 sets the law on judges at Carthage with Hannibal acting in person, 33.47 adds the finances, and Hannibal's Dynasty c16.1 favours 196.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-30"
 }

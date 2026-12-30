@@ -1,8 +1,8 @@
 {
   "event": "metaurus-battle",
-  "hash": "f4b8ec2d924a51ccaa76638ebe0614825c14f4e3b8e547fb0713a9e6e4a0a2cc",
+  "hash": "a2fafefd05f39e187b80a1532150cd089d5745571216d2ac21fd379343122eb2",
   "verdict": "supported",
-  "reason": "Polybius 11.2 and Livy 27.49.4 have Hasdrubal die fighting, Polybius 11.1 and Livy 27.48 put Claudius in the battle, and p241 and Hoyos c12.5 name the Metaurus; the guessed 207 is not contradicted.",
+  "reason": "Livy 27.48-49 and Polybius 11.1-2 give the battle, Claudius's flank attack and Hasdrubal's death; the guessed 207 matches Hoyos c10.5.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-30"
 }

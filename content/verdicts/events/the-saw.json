@@ -1,8 +1,8 @@
 {
   "event": "the-saw",
-  "hash": "4e98581a1ee7312a5d50caa149b8391a40b2890d72ad9dd38832ef95afd1459c",
+  "hash": "cd8011f60a7de120be0da5f5ea73da01e2d51d5832e59979973bac8330f67100",
   "verdict": "supported",
-  "reason": "1.85 gives the destruction near the Saw with Hamilcar and Spendius both present; the guessed 238 agrees with Hoyos c3.5.",
+  "reason": "Polybius 1.85 puts Hamilcar and Spendius at the parley and the slaughter near the Saw, with Tunes as the hoped-for source of relief; the guessed 238 agrees with both Hoyos passages.",
   "by": "fact-verifier",
-  "date": "2026-12-29"
+  "date": "2026-12-30"
 }

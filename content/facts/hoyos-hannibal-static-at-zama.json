@@ -1,0 +1,17 @@
+{
+  "claim": "Against Polybius's praise Hoyos judges Hannibal's generalship in the Zama campaign much inferior to his best years: none of the measures that Polybius praises worked, and in the battle he stayed painfully static; he had almost certainly had time to swing his veterans round the flanks and strike",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c11.4"
+    }
+  ],
+  "hook": "Did Hannibal fight badly at Zama?",
+  "status": "compared",
+  "disputed_by": [
+    "polybius-does-not-blame-hannibal"
+  ],
+  "compared": {
+    "hash": "863d57d9b417952dd33e7b0bf0e8f041c6216db9c3abacfd1c836b478d88a8e3"
+  }
+}

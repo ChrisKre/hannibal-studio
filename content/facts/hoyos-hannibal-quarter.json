@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos describes a new quarter of homes and shops built early in the second century on the slope of the Byrsa hill at Carthage, perhaps thanks to Hannibal's reforms, which is why it is nicknamed the Hannibal quarter; it was destroyed in 146, and Roman rubble preserved it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c12.4"
+    }
+  ],
+  "hook": "Houses in Carthage that still bear Hannibal's name",
+  "status": "compared",
+  "compared": {
+    "hash": "a4efb846b0a8e42e465b484c4625e7d79a61f4001c327fe521403c429dba4705"
+  }
+}

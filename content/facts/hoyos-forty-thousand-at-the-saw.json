@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says that Polybius's figure of 40,000 rebels slaughtered at the Saw may be exaggerated, but that the number was no doubt large",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c6.2"
+    }
+  ],
+  "hook": "Forty thousand dead at the Saw: can the number be right?",
+  "status": "compared",
+  "compared": {
+    "hash": "255d4cd7227f6a6c7343b1483d3fbdd407654055e97068dbcc8216575b079881"
+  }
+}

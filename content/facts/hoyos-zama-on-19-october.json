@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says the battle of Zama was fought on 19 October, if the eclipse of the sun that Zonaras mentions can be trusted",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c11.4"
+    }
+  ],
+  "hook": "Can an eclipse of the sun date the battle of Zama?",
+  "status": "compared",
+  "compared": {
+    "hash": "5d0a6be1ea42d9a196aab2f265c03cd13eb241e0a5c0ea10feca430870c56f5f"
+  }
+}

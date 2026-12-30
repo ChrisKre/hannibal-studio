@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos reckons that Carthage began the war of 218 with 122,600 men on foot and horse, over half as many again as Rome, but with far fewer ships fit for sea; both sides, he says, were thinking of a short war with one decisive blow",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c7.1"
+    }
+  ],
+  "hook": "Both sides plan for a short war",
+  "status": "compared",
+  "compared": {
+    "hash": "7df4ea4856d55a5a8d2d117a1a713e5dbc9ac94d381b1acd2063efc6acd1fb2d"
+  }
+}

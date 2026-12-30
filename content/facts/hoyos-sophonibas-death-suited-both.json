@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says the outline of the Sophoniba story may be true, but that the reality was more ruthless: Scipio would not risk Masinissa marrying into a leading family of Carthage, and to see his wife led off to Italy would have humiliated the new ally, so her death suited them both",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c11.2"
+    }
+  ],
+  "hook": "Behind the love story, a cold calculation",
+  "status": "compared",
+  "compared": {
+    "hash": "64ae04a81dd95d0fdbec144ae288c3da0193ad80d7423e4b88109eb8838087d3"
+  }
+}

@@ -15,5 +15,8 @@
   "status": "compared",
   "compared": {
     "hash": "99145c3225a4b183a8156a9e6581e8b0dd2736c9cd29363823d58c3c4235d10d"
-  }
+  },
+  "disputed_by": [
+    "hoyos-hannibal-static-at-zama"
+  ]
 }

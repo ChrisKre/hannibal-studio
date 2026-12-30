@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says Rome refused in 191 to take the whole rest of the war debt at once, for political reasons: the yearly payments and the hostages showed usefully who had won the war",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c12.4"
+    }
+  ],
+  "hook": "Carthage wants to pay everything at once, and Rome says no",
+  "status": "compared",
+  "compared": {
+    "hash": "cbae61f77e96a7a7203ac54f9d73cd33889b96f962925b0256d7bf9a642ebd14"
+  }
+}
