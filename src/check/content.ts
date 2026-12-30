@@ -10,9 +10,10 @@ import { basename, dirname, join, relative, resolve, sep } from "node:path";
 import { checkContext } from "./context.ts";
 import { checkDocs } from "./docs.ts";
 import { checkEpisodes } from "./episodes.ts";
-import { type Brief, castProblems, replyProblems } from "../scene/brief.ts";
+import { type Brief, castProblems, ideaProblems, type PlanIdea, replyProblems } from "../scene/brief.ts";
 import { realmTrackProblems } from "../scene/realm-track.ts";
 import { readStage } from "../map/ground-pack.ts";
+import { filmBankProblems } from "../scene/banks.ts";
 import { placementProblems } from "../scene/stand-check.ts";
 import { nearFights, paceProblems, paceSpans } from "../scene/pace-check.ts";
 import { marchProblems } from "../scene/intents.ts";
@@ -592,7 +593,11 @@ export function checkProject(root: string, only?: string[]): Issue[] {
   // The sound catalogue (#323): a licence that allows monetized videos, files as they were hashed, the owner's releases.
   if (!wanted || wanted.some((w) => /^content\/(sounds|releases)\//.test(w))) out.push(...soundProblems(p.root));
   const factIds = new Set(p.ids("facts"));
+  // The open ideas of the series plan, which every storyboard answers (#844). A plan that is no JSON is reported by checkSeriesPlan.
+  let ideas: PlanIdea[] | undefined;
+  try { ideas = p.read<{ ideas?: PlanIdea[] }>("series", "plan")?.ideas; } catch { ideas = undefined; }
   each<Brief>("briefs", (id, b) => [
+    ...ideaProblems(b, ideas).map((text) => ({ level: "error" as const, where: `briefs/${id}`, text })),
     ...replyProblems(b).map((text) => ({ level: "error" as const, where: `briefs/${id}`, text })),
     // Its cast lists against the element catalogue and the counter rule (#185).
     ...castProblems(b, (f) => factIds.has(f)).map((x) => ({ ...x, where: `briefs/${id}` })),
@@ -630,6 +635,16 @@ export function checkProject(root: string, only?: string[]): Issue[] {
   }
   // Troops at a pace the eye can follow (the owner's feedback on film cut 1, 9 Dec 2026): needs no built stage.
   if (!wanted || wanted.some((w) => /^content\/(scenes|scripts)\//.test(w))) {
+    // Two scenes of one film say the same bank where it cuts from one to the other (src/scene/banks.ts).
+    const films = Map.groupBy(p.ids("scenes").flatMap((id) => {
+      try {
+        const s = loadScene(p.root, id);
+        return s.file.rivers?.length && s.file.on_screen?.length ? [{ id, s }] : [];
+      } catch {
+        return []; // Said below.
+      }
+    }), ({ s }) => s.file.script);
+    for (const [film, scenes] of films) for (const text of filmBankProblems(scenes)) out.push({ level: "error", where: `scripts/${film}`, text });
     for (const id of p.ids("scenes")) {
       try {
         const s = loadScene(p.root, id);

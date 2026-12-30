@@ -1,0 +1,4023 @@
+{
+  "format": 1,
+  "script": "krieg-in-der-toga-b",
+  "episode": "krieg-in-der-toga",
+  "version": 1,
+  "fidelity": "board",
+  "changes": [
+    {
+      "version": 1,
+      "what": "First storyboard of episode 3: nine scenes, eight cuts, two maps and one drawn hall. The map in days (#807) has its place at the beat plan-weg. The pictures are sketches.",
+      "answers": []
+    }
+  ],
+  "approved": null,
+  "ideas": [
+    {
+      "id": "map-in-days",
+      "state": "used",
+      "beats": [
+        "plan-weg"
+      ]
+    },
+    {
+      "id": "strength-squares-across-episodes",
+      "state": "used",
+      "beats": [
+        "ebro-heer",
+        "marsch-hanno",
+        "marsch-list",
+        "marsch-zahl"
+      ]
+    }
+  ],
+  "header": {
+    "stages": [
+      {
+        "stage": "po-plain",
+        "beats": "Scene 1, auftakt-wald to auftakt-wald",
+        "why": "The opening: an ambush, and nobody says yet where."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 2, auftakt-fern to auftakt-fern",
+        "why": "How far away Hannibal still is, and why this helps him."
+      },
+      {
+        "stage": "drawn",
+        "beats": "Scene 3, titel to toga-krieg",
+        "why": "The question, two treaties, the fold of the toga."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 4, plan-rom to winter-boten",
+        "why": "The plans of both sides as lines on one map, and the map in days."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 5, winter-heim to winter-rede",
+        "why": "What he prepares in the winter."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 6, werber-spanien to marsch-zahl",
+        "why": "Rome's envoys look for friends; then the army takes the same way."
+      },
+      {
+        "stage": "po-plain",
+        "beats": "Scene 7, po-staedte to po-dorf",
+        "why": "The revolt at the Po, back to the wood of the opening."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 8, rom-legionen to rom-zeit",
+        "why": "Rome's plan breaks."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 9, gallien-angst to see-ende",
+        "why": "Two armies reach the Rhone, and only one knows it."
+      }
+    ],
+    "theme": "Block style, signs in the medieval book. The drawn hall is the one that ends episode 2.",
+    "light": "The low sun. Given by a source: the night of the dream. Everything else is assumed and marked on its card. The year passes: winter, late spring, late summer.",
+    "counters": "Small men everywhere. The Gauls of the Po, of the south and the peoples of Spain all wear blue, and each people carries its name.",
+    "standards": "Hannibal's banner leads the wide maps. New persons: Hasdrubal the brother, Hanno, Lucius Manlius, Scipio.",
+    "effects": "No fight decides this episode. The ambush is seen once as a shock (opening) and once as a trap the viewer knows (scene 7).",
+    "needs": [
+      "The map that bends from kilometres into days (#807)",
+      "A drawn council hall",
+      "Thick woods with men hidden in them; a road close up",
+      "The ground of the Po plain (built for the sketches, not yet in the studio)",
+      "Plans, fears and a dream shown paler than what happens; a planned line that bends; a dotted ring for what somebody believes",
+      "Coins on the map",
+      "A strength column for Hannibal's army that shrinks and returns in later episodes",
+      "Seasons: snow that melts, ripe fields",
+      "Portraits or letters for Hasdrubal, Hanno, Manlius",
+      "A colour for the Iberian peoples",
+      "A drawn picture laid faintly over the map"
+    ],
+    "open": [
+      "Where the wood lay is not known; ours lies between Mutina and the village",
+      "The map in days shows about 12 days by ship: reckoned by us, not told by a source",
+      "Fixed views of the wide map: three",
+      "Where the Volciani and Bargusii lived is only roughly known"
+    ]
+  },
+  "beats": [
+    {
+      "id": "auftakt-wald",
+      "made_from": "6960290c4b73",
+      "stage": "po-plain",
+      "camera": {
+        "start": "Scene 1. A road through a wood near Mutina, 9 km wide",
+        "end": "The same: the camera stands still",
+        "why": "The opening shows an ambush before anybody is named; the same wood comes back in scene 7"
+      },
+      "happens": "A straight road between two dark woods. A long red column goes in, close together, nobody ahead of it. The trees on both sides are full of blue; then blue comes out on both sides at once, and the column breaks into pieces. Its head reaches the open ground.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "legion",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move",
+            "die"
+          ],
+          "where": "Along the road, from west to east",
+          "facts": [
+            "manlius-ambushed-in-the-woods"
+          ]
+        },
+        {
+          "id": "boier",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "appear",
+            "move",
+            "fight"
+          ],
+          "where": "In the trees on both sides of the road",
+          "facts": [
+            "manlius-ambushed-in-the-woods"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The attack takes 15 seconds; the whole fight is told in scene 7",
+        "Cannot be drawn yet: thick woods in which men stand hidden and come out",
+        "Cannot be drawn yet: a road close up"
+      ],
+      "words": [],
+      "sound": "Marching feet, birds; then the birds stop",
+      "sources": [
+        {
+          "element": "legion: Along the road, from west to east",
+          "tag": "fact",
+          "facts": [
+            "manlius-ambushed-in-the-woods"
+          ]
+        },
+        {
+          "element": "boier: In the trees on both sides of the road",
+          "tag": "fact",
+          "facts": [
+            "manlius-ambushed-in-the-woods"
+          ]
+        },
+        {
+          "element": "Where the wood lay, the road and its bend",
+          "tag": "invented",
+          "why": "The sources name only Mutina and the village at the Po; ours lies between the two"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "auftakt-fern",
+      "made_from": "3a5b11bce0aa",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. View A, 2,000 km wide: from Gades to Rome and Carthage",
+        "end": "The same: the camera stands still",
+        "why": "One wide view for the whole war: it returns in scenes 4 and 8"
+      },
+      "happens": "The wide map. A few blue blocks by the Po; behind them the white wall of the Alps; and far away in the west, small, Hannibal's banner. The light goes from the wood to him.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "boier",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "appear"
+          ],
+          "where": "In the plain of the Po",
+          "facts": [
+            "boii-revolt-polybius"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "appear"
+          ],
+          "where": "Far in the west, small",
+          "facts": [
+            "goldsworthy-meant-to-go-on"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Label: 'Po'",
+        "Label: 'Alpen'"
+      ],
+      "sources": [
+        {
+          "element": "boier: In the plain of the Po",
+          "tag": "fact",
+          "facts": [
+            "boii-revolt-polybius"
+          ]
+        },
+        {
+          "element": "hannibal: Far in the west, small",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-meant-to-go-on"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "titel",
+      "made_from": "136601a9be26",
+      "stage": "drawn",
+      "camera": {
+        "start": "Scene 3. A drawn scene: the council hall of Carthage, where episode 2 ended",
+        "end": "Draws back from the cloth until the hall is seen",
+        "why": "From the cloth the picture draws back into the hall: no cut"
+      },
+      "happens": "The folds of a white toga fill the picture. The title stands on them.",
+      "layers": [
+        "drawn picture"
+      ],
+      "units": [
+        "Folds of white cloth"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "no hour",
+        "sure": "assumed",
+        "why": "A title, not a moment."
+      },
+      "effects": [
+        "Weather: indoors",
+        "Cannot be drawn yet: drawn scenes: the studio has no scene type for them yet"
+      ],
+      "words": [
+        "Title: 'Folge 3: Krieg in der Toga'"
+      ],
+      "sources": [
+        {
+          "element": "The toga",
+          "tag": "fact",
+          "facts": [
+            "toga-peace-or-war"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "toga-frage",
+      "made_from": "6a00fa8201c3",
+      "stage": "drawn",
+      "camera": {
+        "start": "Scene 3. A drawn scene: the council hall of Carthage, where episode 2 ended",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The picture has drawn back: five men in white before the crowded benches of the council. The oldest has asked his question; nobody answers yet.",
+      "layers": [
+        "drawn picture"
+      ],
+      "units": [
+        "Five Romans in togas, the oldest in front",
+        "The council of Carthage on its benches"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: indoors",
+        "Cannot be drawn yet: drawn scenes: the studio has no scene type for them yet"
+      ],
+      "words": [
+        "Date plate: 'Ende des Winters 218 v. Chr.'",
+        "Speech bubble: 'Hat Hannibal das in eurem Auftrag getan?' Roms Gesandte, nach Livius 21.18"
+      ],
+      "sound": "Murmur",
+      "sources": [
+        {
+          "element": "Five older men and their question",
+          "tag": "fact",
+          "facts": [
+            "livy-five-old-envoys"
+          ]
+        },
+        {
+          "element": "Hall, benches, clothes, everybody's looks",
+          "tag": "invented",
+          "why": "No source describes them; the same hall as at the end of episode 2"
+        },
+        {
+          "element": "Who led them is disputed; he gets no name",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-who-led-the-last-embassy"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "toga-antwort",
+      "made_from": "3e875ee85794",
+      "stage": "drawn",
+      "camera": {
+        "start": "Scene 3. A drawn scene: the council hall of Carthage, where episode 2 ended",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "One man rises on the benches. He holds a treaty, reads a line, and reads it out again.",
+      "layers": [
+        "drawn picture"
+      ],
+      "units": [
+        "A Carthaginian who stands, with a scroll",
+        "The council",
+        "The five Romans"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: indoors",
+        "Cannot be drawn yet: drawn scenes: the studio has no scene type for them yet"
+      ],
+      "words": [
+        "Speech bubble: 'Das geht nur uns etwas an!' Ein Karthager, nach Livius 21.18"
+      ],
+      "sources": [
+        {
+          "element": "The treaty read out",
+          "tag": "fact",
+          "facts": [
+            "polybius-carthage-pleads-the-treaty"
+          ]
+        },
+        {
+          "element": "Hall, benches, clothes, everybody's looks",
+          "tag": "invented",
+          "why": "No source describes them; the same hall as at the end of episode 2"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "toga-ebro",
+      "made_from": "0a3735d77768",
+      "stage": "drawn",
+      "camera": {
+        "start": "Scene 3. A drawn scene: the council hall of Carthage, where episode 2 ended",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Two scrolls on a table. The first lies open; a hand pushes the second one aside, unread.",
+      "layers": [
+        "drawn picture"
+      ],
+      "units": [
+        "Two scrolls",
+        "A hand"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: indoors",
+        "Cannot be drawn yet: drawn scenes: the studio has no scene type for them yet"
+      ],
+      "words": [
+        "On the scrolls: 'Vertrag nach dem letzten Krieg', 'Ebro-Vertrag'"
+      ],
+      "sources": [
+        {
+          "element": "They pass over the second treaty",
+          "tag": "fact",
+          "facts": [
+            "polybius-carthage-pleads-the-treaty"
+          ]
+        },
+        {
+          "element": "What it forbids",
+          "tag": "fact",
+          "facts": [
+            "ebro-treaty-polybius"
+          ]
+        },
+        {
+          "element": "Table, hand, scrolls",
+          "tag": "invented",
+          "why": "A picture for words; nobody describes it"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "toga-krieg",
+      "made_from": "a87ec9fda6f4",
+      "stage": "drawn",
+      "camera": {
+        "start": "Scene 3. A drawn scene: the council hall of Carthage, where episode 2 ended",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The hand on the fold of the toga. It opens, the cloth falls. Behind him the whole hall is on its feet, arms in the air.",
+      "layers": [
+        "drawn picture"
+      ],
+      "units": [
+        "The oldest envoy",
+        "The council, standing"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: indoors",
+        "Two seconds without a voice before the hand opens",
+        "Cannot be drawn yet: drawn scenes: the studio has no scene type for them yet"
+      ],
+      "words": [],
+      "sound": "Silence, then a shout from many throats",
+      "sources": [
+        {
+          "element": "Fold, choice and shout",
+          "tag": "fact",
+          "facts": [
+            "toga-peace-or-war"
+          ]
+        },
+        {
+          "element": "Hall, benches, clothes, everybody's looks",
+          "tag": "invented",
+          "why": "No source describes them; the same hall as at the end of episode 2"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "plan-rom",
+      "made_from": "b0c0f5144865",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. View A, 2,000 km wide: from Gades to Rome and Carthage, as in scene 2",
+        "end": "The same: the camera stands still",
+        "why": "Six beats of plans in one still picture: everybody's idea of the war is a line on the same map"
+      },
+      "happens": "Two dashed lines leave Rome: one across the sea to Spain, one over Sicily towards Carthage. Red ships gather at the Italian coast, twice as many as the green ones at Carthage.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "nach-spanien",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Rome to Spain",
+          "facts": [
+            "scipio-consul"
+          ]
+        },
+        {
+          "id": "nach-afrika",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Rome over Sicily to Africa",
+          "facts": [
+            "scipio-consul"
+          ]
+        },
+        {
+          "id": "rom",
+          "element": "ship",
+          "side": "rome",
+          "count": 4,
+          "do": [
+            "appear"
+          ],
+          "where": "On the Italian coast",
+          "facts": [
+            "hoyos-why-invade-italy"
+          ]
+        },
+        {
+          "id": "karthago",
+          "element": "ship",
+          "side": "carthage",
+          "count": 2,
+          "do": [
+            "appear"
+          ],
+          "where": "Off Carthage",
+          "facts": [
+            "hoyos-why-invade-italy"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Label on the plan: 'Scipio nach Spanien'",
+        "Label on the plan: 'Afrika'"
+      ],
+      "sources": [
+        {
+          "element": "nach-spanien: From Rome to Spain",
+          "tag": "fact",
+          "facts": [
+            "scipio-consul"
+          ]
+        },
+        {
+          "element": "nach-afrika: From Rome over Sicily to Africa",
+          "tag": "fact",
+          "facts": [
+            "scipio-consul"
+          ]
+        },
+        {
+          "element": "rom: On the Italian coast",
+          "tag": "fact",
+          "facts": [
+            "hoyos-why-invade-italy"
+          ]
+        },
+        {
+          "element": "karthago: Off Carthage",
+          "tag": "fact",
+          "facts": [
+            "hoyos-why-invade-italy"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "plan-bleiben",
+      "made_from": "9e668bca6eea",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. View A, 2,000 km wide: from Gades to Rome and Carthage, as in scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Hannibal stands at New Carthage. At the other end of the map red ships close in on Carthage from the sea, and the light over the city sinks. It is his thought: when it ends, the ships are gone.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At New Carthage",
+          "facts": [
+            "hoyos-why-invade-italy"
+          ]
+        },
+        {
+          "id": "angst",
+          "element": "ship",
+          "side": "rome",
+          "count": 3,
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Before Carthage",
+          "facts": [
+            "hoyos-why-invade-italy"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a fear shown paler than what happens"
+      ],
+      "words": [
+        "Label on the plan: 'Karthago aushungern'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: At New Carthage",
+          "tag": "fact",
+          "facts": [
+            "hoyos-why-invade-italy"
+          ]
+        },
+        {
+          "element": "angst: Before Carthage",
+          "tag": "fact",
+          "facts": [
+            "hoyos-why-invade-italy"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "plan-maenner",
+      "made_from": "6d84fc23467d",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. View A, 2,000 km wide: from Gades to Rome and Carthage, as in scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Three red blocks fall on the coast of Spain. Behind them, in Italy, twice as many already stand, and then twice as many again.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "gefallen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "appear",
+            "die"
+          ],
+          "where": "On the coast of Spain",
+          "facts": [
+            "hoyos-why-invade-italy"
+          ]
+        },
+        {
+          "id": "neue",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "appear"
+          ],
+          "where": "Round Rome",
+          "facts": [
+            "hoyos-why-invade-italy"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At New Carthage",
+          "facts": [
+            "hoyos-why-invade-italy"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a possibility shown paler than what happens"
+      ],
+      "words": [
+        "Label: 'Immer neue Heere'"
+      ],
+      "sources": [
+        {
+          "element": "gefallen: On the coast of Spain",
+          "tag": "fact",
+          "facts": [
+            "hoyos-why-invade-italy"
+          ]
+        },
+        {
+          "element": "neue: Round Rome",
+          "tag": "fact",
+          "facts": [
+            "hoyos-why-invade-italy"
+          ]
+        },
+        {
+          "element": "hannibal: At New Carthage",
+          "tag": "fact",
+          "facts": [
+            "hoyos-why-invade-italy"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "plan-bund",
+      "made_from": "124ad0183db2",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. View A, 2,000 km wide: from Gades to Rome and Carthage, as in scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Italy lights up: Rome, and round it the towns of its allies. One of them grows pale, then a second one.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "bund",
+          "element": "realm.plate",
+          "side": "rome",
+          "do": [
+            "appear"
+          ],
+          "where": "The land of Rome's allies in Italy",
+          "facts": [
+            "hoyos-why-invade-italy"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At New Carthage, he thinks",
+          "facts": [
+            "hoyos-why-invade-italy"
+          ]
+        },
+        {
+          "id": "gedanke",
+          "element": "sign.thought",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside him",
+          "facts": [
+            "hoyos-why-invade-italy"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: allied towns that change sides one by one"
+      ],
+      "words": [
+        "Thought cloud: 'Wechseln einige die Seite?' Hannibals Plan, Deutung nach Hoyos"
+      ],
+      "sources": [
+        {
+          "element": "bund: The land of Rome's allies in Italy",
+          "tag": "fact",
+          "facts": [
+            "hoyos-why-invade-italy"
+          ]
+        },
+        {
+          "element": "hannibal: At New Carthage, he thinks",
+          "tag": "fact",
+          "facts": [
+            "hoyos-why-invade-italy"
+          ]
+        },
+        {
+          "element": "gedanke: Beside him",
+          "tag": "fact",
+          "facts": [
+            "hoyos-why-invade-italy"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "plan-weg",
+      "made_from": "9c65ba4736bb",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. View A, 2,000 km wide: from Gades to Rome and Carthage, as in scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The map bends from kilometres into days. First by ship: Italy jumps close to New Carthage. Then red ships fill the sea and close it, and the map bends again, over land: Ebro, Pyrenees, southern Gaul, Alps light up one after the other, and Italy drifts far away. At the end the map stands as before.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At New Carthage, he stays where he is",
+          "facts": [
+            "lazenby-by-sea-would-have-been-easiest"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "Ebro, Pyrenees, southern Gaul, Alps",
+          "facts": [
+            "pass-hard-not-impossible"
+          ]
+        },
+        {
+          "id": "flotte",
+          "element": "ship",
+          "side": "rome",
+          "count": 8,
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "All over the sea between Spain and Italy",
+          "tag": "assumed",
+          "why": "That he feared the fleet is a guess: the script says 'probably'"
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The bending needs about 20 seconds; the beat lasts 18, so the picture runs on a little after the voice",
+        "The picture on this card is the lab's test and has the lab's look; in the film it is our map",
+        "Cannot be drawn yet: the map that bends from kilometres into days (#807; the owner said 'build it' on 30 December 2026)"
+      ],
+      "words": [
+        "Label: 'Italien: rund 12 Tage', gerechnet nach Polybios 3.41",
+        "Label: 'Italien: fünf Monate', Polybios 3.56",
+        "Label: 'Ebro'",
+        "Label: 'Pyrenäen'",
+        "Label: 'Alpen'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: At New Carthage, he stays where he is",
+          "tag": "fact",
+          "facts": [
+            "lazenby-by-sea-would-have-been-easiest"
+          ]
+        },
+        {
+          "element": "weg: Ebro, Pyrenees, southern Gaul, Alps",
+          "tag": "fact",
+          "facts": [
+            "pass-hard-not-impossible"
+          ]
+        },
+        {
+          "element": "flotte: All over the sea between Spain and Italy",
+          "tag": "assumed",
+          "why": "That he feared the fleet is a guess: the script says 'probably'"
+        },
+        {
+          "element": "Five months for the whole march",
+          "tag": "fact",
+          "facts": [
+            "fifteen-days-over-the-alps"
+          ]
+        },
+        {
+          "element": "Pisa to the Rhone on the fifth day",
+          "tag": "fact",
+          "facts": [
+            "scipio-lands-at-massalia"
+          ]
+        },
+        {
+          "element": "About 12 days by ship",
+          "tag": "assumed",
+          "why": "Reckoned from Scipio's voyage; that an army with horses and elephants sails as fast is a guess, and so is the landing at Genoa. The card in the film must say 'gerechnet'"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "winter-boten",
+      "made_from": "90138bf41b88",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. View A, 2,000 km wide: from Gades to Rome and Carthage, as in scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Small green riders leave New Carthage, pass the Pyrenees and the Rhone and disappear into the white of the Alps. Beyond, in the plain of the Po, lights wait.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "boten",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fade"
+          ],
+          "where": "From New Carthage to the Alps",
+          "facts": [
+            "messengers-to-the-celts"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At New Carthage",
+          "facts": [
+            "messengers-to-the-celts"
+          ]
+        },
+        {
+          "id": "frage",
+          "element": "sign.question",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the Alps",
+          "facts": [
+            "pass-hard-not-impossible"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: snow and fog that hide riders"
+      ],
+      "words": [
+        "Big question: 'Kommt ein Heer über die Alpen?'",
+        "Label: 'Kelten am Po'"
+      ],
+      "sources": [
+        {
+          "element": "boten: From New Carthage to the Alps",
+          "tag": "fact",
+          "facts": [
+            "messengers-to-the-celts"
+          ]
+        },
+        {
+          "element": "hannibal: At New Carthage",
+          "tag": "fact",
+          "facts": [
+            "messengers-to-the-celts"
+          ]
+        },
+        {
+          "element": "frage: At the Alps",
+          "tag": "fact",
+          "facts": [
+            "pass-hard-not-impossible"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "winter-heim",
+      "made_from": "b7ef32c01085",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 5. View C, 1,150 km wide: Spain and the strait to Africa",
+        "end": "The same: the camera stands still",
+        "why": "Closer to Spain, for everything he prepares: six beats, one picture"
+      },
+      "happens": "Snow on the hills of Spain. From the camp at New Carthage blocks go out in all directions. Then the snow goes, and they come back on the same ways.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "spanier",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From New Carthage into the inland and back",
+          "facts": [
+            "gades-vows-to-hercules"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At New Carthage",
+          "facts": [
+            "gades-vows-to-hercules"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: snow on the hills, then it melts; assumed",
+        "Cannot be drawn yet: snow that goes from the hills",
+        "Cannot be drawn yet: the year that passes in the light"
+      ],
+      "words": [
+        "Date plate: 'Winter 219 / 218 v. Chr.'"
+      ],
+      "sources": [
+        {
+          "element": "spanier: From New Carthage into the inland and back",
+          "tag": "fact",
+          "facts": [
+            "gades-vows-to-hercules"
+          ]
+        },
+        {
+          "element": "hannibal: At New Carthage",
+          "tag": "fact",
+          "facts": [
+            "gades-vows-to-hercules"
+          ]
+        },
+        {
+          "element": "Snow",
+          "tag": "assumed",
+          "why": "Winter is told, snow is not"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "winter-tausch",
+      "made_from": "0c3ab1b50151",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 5. View C, 1,150 km wide: Spain and the strait to Africa",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Two lines of ships pass each other on the sea between Spain and Africa: one with Spaniards to the south, one with Africans to the north.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "nach-afrika",
+          "element": "ship",
+          "side": "carthage",
+          "count": 2,
+          "do": [
+            "move",
+            "land"
+          ],
+          "where": "From Spain to Africa",
+          "facts": [
+            "africa-spain-troop-exchange"
+          ]
+        },
+        {
+          "id": "nach-spanien",
+          "element": "ship",
+          "side": "carthage",
+          "count": 2,
+          "do": [
+            "move",
+            "land"
+          ],
+          "where": "From Africa to Spain",
+          "facts": [
+            "africa-spain-troop-exchange"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At New Carthage",
+          "facts": [
+            "africa-spain-troop-exchange"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Number: 'Fast 16.000'"
+      ],
+      "sources": [
+        {
+          "element": "nach-afrika: From Spain to Africa",
+          "tag": "fact",
+          "facts": [
+            "africa-spain-troop-exchange"
+          ]
+        },
+        {
+          "element": "nach-spanien: From Africa to Spain",
+          "tag": "fact",
+          "facts": [
+            "africa-spain-troop-exchange"
+          ]
+        },
+        {
+          "element": "hannibal: At New Carthage",
+          "tag": "fact",
+          "facts": [
+            "africa-spain-troop-exchange"
+          ]
+        },
+        {
+          "element": "Where they cross",
+          "tag": "invented",
+          "why": "No source names the harbours"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "winter-bruder",
+      "made_from": "dc573077f546",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 5. View C, 1,150 km wide: Spain and the strait to Africa",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "A second banner stands up beside Hannibal's: his brother. Foot, a few ships and twenty-one grey shapes gather behind it. A bronze tablet shows the numbers.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Steps aside to the west",
+          "facts": [
+            "hasdrubal-21-elephants"
+          ]
+        },
+        {
+          "id": "fussvolk",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Behind Hasdrubal's banner",
+          "facts": [
+            "hasdrubal-21-elephants"
+          ]
+        },
+        {
+          "id": "elefanten",
+          "element": "elephant",
+          "side": "carthage",
+          "count": 3,
+          "do": [
+            "move"
+          ],
+          "where": "Beside them",
+          "facts": [
+            "hasdrubal-21-elephants"
+          ]
+        },
+        {
+          "id": "flotte",
+          "element": "ship",
+          "side": "carthage",
+          "count": 2,
+          "do": [
+            "move"
+          ],
+          "where": "Off New Carthage",
+          "facts": [
+            "hasdrubal-21-elephants"
+          ]
+        },
+        {
+          "id": "tafel",
+          "element": "sign.source",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside them",
+          "facts": [
+            "lacinium-bronze-tablet"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a portrait and a banner for Hasdrubal",
+        "Cannot be drawn yet: the tablet as a sign of bronze"
+      ],
+      "words": [
+        "Card for a new person: 'Hasdrubal, Hannibals Bruder'",
+        "Card with source: '21 Elefanten, mehr als 12.000 Mann zu Fuß', nach Hannibals Bronzetafel, Polybios 3.33"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Steps aside to the west",
+          "tag": "fact",
+          "facts": [
+            "hasdrubal-21-elephants"
+          ]
+        },
+        {
+          "element": "fussvolk: Behind Hasdrubal's banner",
+          "tag": "fact",
+          "facts": [
+            "hasdrubal-21-elephants"
+          ]
+        },
+        {
+          "element": "elefanten: Beside them",
+          "tag": "fact",
+          "facts": [
+            "hasdrubal-21-elephants"
+          ]
+        },
+        {
+          "element": "flotte: Off New Carthage",
+          "tag": "fact",
+          "facts": [
+            "hasdrubal-21-elephants"
+          ]
+        },
+        {
+          "element": "tafel: Beside them",
+          "tag": "fact",
+          "facts": [
+            "lacinium-bronze-tablet"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "winter-gades",
+      "made_from": "45ab1096797b",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 5. View C, 1,150 km wide: Spain and the strait to Africa",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Hannibal's banner travels along the south coast to the ocean, to Gades. A fire burns on an altar there. For a moment the boy's hand of episode 1 lies over the picture.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "From New Carthage to Gades",
+          "facts": [
+            "gades-vows-to-hercules"
+          ]
+        },
+        {
+          "id": "opferfeuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "At Gades",
+          "facts": [
+            "gades-vows-to-hercules"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "A look back: the drawn hand on the altar from episode 1, two seconds, faint",
+        "Cannot be drawn yet: a drawn picture laid faintly over the map"
+      ],
+      "words": [
+        "City name: 'Gades'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: From New Carthage to Gades",
+          "tag": "fact",
+          "facts": [
+            "gades-vows-to-hercules"
+          ]
+        },
+        {
+          "element": "opferfeuer: At Gades",
+          "tag": "fact",
+          "facts": [
+            "gades-vows-to-hercules"
+          ]
+        },
+        {
+          "element": "The oath of the boy",
+          "tag": "fact",
+          "facts": [
+            "oath-at-the-altar"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "winter-antwort",
+      "made_from": "a5feb8e96bd9",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 5. View C, 1,150 km wide: Spain and the strait to Africa",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Green riders come down from the north to New Carthage and stop before Hannibal's banner. They say what they have seen.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "boten",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From the north to New Carthage",
+          "facts": [
+            "pass-hard-not-impossible"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Before New Carthage",
+          "facts": [
+            "pass-hard-not-impossible"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the riders",
+          "facts": [
+            "pass-hard-not-impossible"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "No source gives the hour; morning stands for the coming spring."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Speech bubble: 'Mühsam und schwierig. Aber nicht unmöglich!' Die Boten, nach Polybios 3.34"
+      ],
+      "sources": [
+        {
+          "element": "boten: From the north to New Carthage",
+          "tag": "fact",
+          "facts": [
+            "pass-hard-not-impossible"
+          ]
+        },
+        {
+          "element": "hannibal: Before New Carthage",
+          "tag": "fact",
+          "facts": [
+            "pass-hard-not-impossible"
+          ]
+        },
+        {
+          "element": "worte: Beside the riders",
+          "tag": "fact",
+          "facts": [
+            "pass-hard-not-impossible"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "winter-rede",
+      "made_from": "cbe377e0105a",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 5. View C, 1,150 km wide: Spain and the strait to Africa",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The whole army stands round Hannibal's banner, block beside block. He speaks; then arms go up, one block after the other.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "In a half circle round him",
+          "facts": [
+            "pass-hard-not-impossible"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "In the middle",
+          "facts": [
+            "pass-hard-not-impossible"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the speaker",
+          "facts": [
+            "pass-hard-not-impossible"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a crowd that cheers"
+      ],
+      "words": [
+        "Speech bubble: 'Die Römer wollen, dass ihr mich ausliefert!' Hannibal, nach Polybios 3.34"
+      ],
+      "sound": "One voice, then thousands",
+      "sources": [
+        {
+          "element": "heer: In a half circle round him",
+          "tag": "fact",
+          "facts": [
+            "pass-hard-not-impossible"
+          ]
+        },
+        {
+          "element": "hannibal: In the middle",
+          "tag": "fact",
+          "facts": [
+            "pass-hard-not-impossible"
+          ]
+        },
+        {
+          "element": "worte: Beside the speaker",
+          "tag": "fact",
+          "facts": [
+            "pass-hard-not-impossible"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "werber-spanien",
+      "made_from": "2895cb1f970d",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 6. View B, 900 km wide: from the Ebro to the Rhone and the Alps",
+        "end": "The same: the camera stands still",
+        "why": "One view from the Ebro to the Rhone for the envoys and then for the army: thirteen beats without a cut"
+      },
+      "happens": "A red ship lands in the north-east of Spain. A small white group goes ashore; the land of the first people lights up, then that of the second.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "gesandte",
+          "element": "ship",
+          "side": "rome",
+          "count": 1,
+          "do": [
+            "move",
+            "land"
+          ],
+          "where": "From the south to the coast north of the Ebro",
+          "facts": [
+            "livy-bargusii-tired-of-punic-rule"
+          ]
+        },
+        {
+          "id": "bargusier",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "appear"
+          ],
+          "where": "In their land",
+          "facts": [
+            "livy-bargusii-tired-of-punic-rule"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: peoples whose land lights up without a border"
+      ],
+      "words": [
+        "Label: 'Roms Gesandte'",
+        "Label: 'Bargusier'",
+        "Label: 'Volkianer'"
+      ],
+      "sources": [
+        {
+          "element": "gesandte: From the south to the coast north of the Ebro",
+          "tag": "fact",
+          "facts": [
+            "livy-bargusii-tired-of-punic-rule"
+          ]
+        },
+        {
+          "element": "bargusier: In their land",
+          "tag": "fact",
+          "facts": [
+            "livy-bargusii-tired-of-punic-rule"
+          ]
+        },
+        {
+          "element": "The peoples of Spain in the blue of the Gauls",
+          "tag": "assumed",
+          "why": "They have no colour of their own yet"
+        },
+        {
+          "element": "Where these peoples lived",
+          "tag": "assumed",
+          "why": "Only roughly known; the names stand without a border"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "werber-volkianer",
+      "made_from": "236efbfc616c",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 6. View B, 900 km wide: from the Ebro to the Rhone and the Alps",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "A ring of blue blocks round the small white group. An old man answers, and points to the south, where smoke still stands.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "volkianer",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "Round the envoys",
+          "facts": [
+            "volciani-turn-rome-away"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the ring",
+          "facts": [
+            "volciani-turn-rome-away"
+          ]
+        },
+        {
+          "id": "rauch",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At Saguntum, at the lower edge",
+          "tag": "invented",
+          "why": "The smoke reminds of episode 2; months have passed"
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Speech bubble: 'Sucht Freunde, wo man Sagunt nicht kennt!' Der Älteste der Volkianer, nach Livius 21.19"
+      ],
+      "sources": [
+        {
+          "element": "volkianer: Round the envoys",
+          "tag": "fact",
+          "facts": [
+            "volciani-turn-rome-away"
+          ]
+        },
+        {
+          "element": "worte: Over the ring",
+          "tag": "fact",
+          "facts": [
+            "volciani-turn-rome-away"
+          ]
+        },
+        {
+          "element": "rauch: At Saguntum, at the lower edge",
+          "tag": "invented",
+          "why": "The smoke reminds of episode 2; months have passed"
+        },
+        {
+          "element": "The peoples of Spain in the blue of the Gauls",
+          "tag": "assumed",
+          "why": "They have no colour of their own yet"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "werber-gallien",
+      "made_from": "5bbb62753faa",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 6. View B, 900 km wide: from the Ebro to the Rhone and the Alps",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "In Spain one light after the other goes out. The white group walks on over the Pyrenees into the middle of an armed crowd, and the crowd bends with laughter.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "gallier",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "In southern Gaul, with their weapons",
+          "facts": [
+            "livy-gauls-laugh-at-the-envoys"
+          ]
+        },
+        {
+          "id": "lachen",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the crowd",
+          "facts": [
+            "livy-gauls-laugh-at-the-envoys"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: men who laugh; lights that go out over a land"
+      ],
+      "words": [
+        "Word on the map: 'Gelächter'"
+      ],
+      "sound": "Laughter that does not stop",
+      "sources": [
+        {
+          "element": "gallier: In southern Gaul, with their weapons",
+          "tag": "fact",
+          "facts": [
+            "livy-gauls-laugh-at-the-envoys"
+          ]
+        },
+        {
+          "element": "lachen: Over the crowd",
+          "tag": "fact",
+          "facts": [
+            "livy-gauls-laugh-at-the-envoys"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "werber-massilia",
+      "made_from": "54ee8cb6f785",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 6. View B, 900 km wide: from the Ebro to the Rhone and the Alps",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The ship reaches Massilia. From there a line of small gold heaps leads away along the coast and up to the Rhone: Hannibal's gold was here first.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "gesandte",
+          "element": "ship",
+          "side": "rome",
+          "count": 1,
+          "do": [
+            "move",
+            "land"
+          ],
+          "where": "At Massilia",
+          "facts": [
+            "livy-massilia-knows-of-the-gold"
+          ]
+        },
+        {
+          "id": "gold",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Along the way to the Rhone",
+          "facts": [
+            "livy-massilia-knows-of-the-gold"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: coins on the map"
+      ],
+      "words": [
+        "City name: 'Massilia'",
+        "Word on the map: 'Gold für die Fürsten'"
+      ],
+      "sources": [
+        {
+          "element": "gesandte: At Massilia",
+          "tag": "fact",
+          "facts": [
+            "livy-massilia-knows-of-the-gold"
+          ]
+        },
+        {
+          "element": "gold: Along the way to the Rhone",
+          "tag": "fact",
+          "facts": [
+            "livy-massilia-knows-of-the-gold"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "werber-heim",
+      "made_from": "2f357ade0a6f",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 6. View B, 900 km wide: from the Ebro to the Rhone and the Alps",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The red ship leaves for Italy, out of the picture. Behind it the line of the Ebro lights up and breaks.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "gesandte",
+          "element": "ship",
+          "side": "rome",
+          "count": 1,
+          "do": [
+            "move",
+            "fade"
+          ],
+          "where": "From Massilia to the east",
+          "facts": [
+            "livy-massilia-knows-of-the-gold"
+          ]
+        },
+        {
+          "id": "frage",
+          "element": "sign.question",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the sea",
+          "facts": [
+            "livy-massilia-knows-of-the-gold"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Name: 'Ebro'",
+        "Big question: 'Hat er den Ebro schon überschritten?'"
+      ],
+      "sources": [
+        {
+          "element": "gesandte: From Massilia to the east",
+          "tag": "fact",
+          "facts": [
+            "livy-massilia-knows-of-the-gold"
+          ]
+        },
+        {
+          "element": "frage: Over the sea",
+          "tag": "fact",
+          "facts": [
+            "livy-massilia-knows-of-the-gold"
+          ]
+        },
+        {
+          "element": "The Ebro of the treaty",
+          "tag": "fact",
+          "facts": [
+            "ebro-treaty-polybius"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ebro-heer",
+      "made_from": "902ead55dc99",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 6. View B, 900 km wide: from the Ebro to the Rhone and the Alps",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "From the south a green column comes up the coast, longer than any before it. At the river it stops.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "From the south to the Ebro",
+          "facts": [
+            "army-at-the-ebro"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Behind the banner, along the coast",
+          "facts": [
+            "army-at-the-ebro"
+          ]
+        },
+        {
+          "id": "zahl",
+          "element": "sign.number",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the column",
+          "facts": [
+            "army-at-the-ebro"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The strength column of Hannibal's army stands beside the number for the first time: full height, 90,000 foot",
+        "Cannot be drawn yet: a strength column beside a banner that shrinks"
+      ],
+      "words": [
+        "Date plate: 'Spätes Frühjahr 218 v. Chr.'",
+        "Number: '90.000 zu Fuß, 12.000 Reiter'",
+        "Name: 'Ebro'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: From the south to the Ebro",
+          "tag": "fact",
+          "facts": [
+            "army-at-the-ebro"
+          ]
+        },
+        {
+          "element": "heer: Behind the banner, along the coast",
+          "tag": "fact",
+          "facts": [
+            "army-at-the-ebro"
+          ]
+        },
+        {
+          "element": "zahl: Beside the column",
+          "tag": "fact",
+          "facts": [
+            "army-at-the-ebro"
+          ]
+        },
+        {
+          "element": "Late spring",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-late-spring"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ebro-traum",
+      "made_from": "6e6a7ee5d2e4",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 6. View B, 900 km wide: from the Ebro to the Rhone and the Alps",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Night. Fires at the river. A small light goes ahead, over the Ebro to the north. Behind the banner the woods bend and break along a winding line, and a storm follows it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At the Ebro",
+          "facts": [
+            "livy-dream-at-the-ebro"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "In the camp",
+          "tag": "invented",
+          "why": "Camp fires, ours"
+        },
+        {
+          "id": "traum",
+          "element": "sign.thought",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside him",
+          "facts": [
+            "livy-dream-at-the-ebro"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "livy-dream-at-the-ebro"
+        ]
+      },
+      "effects": [
+        "Weather: in the dream: thunder and rain (livy-dream-at-the-ebro)",
+        "The dream is paler than the night around it: a story, not an event",
+        "Cannot be drawn yet: a trail of broken trees that grows (only its trace is seen, never a snake)",
+        "Cannot be drawn yet: lightning"
+      ],
+      "words": [
+        "Thought cloud: 'Dreh dich nicht um!' Hannibals Traum, nach Livius 21.22"
+      ],
+      "sound": "Wood that breaks, thunder",
+      "sources": [
+        {
+          "element": "hannibal: At the Ebro",
+          "tag": "fact",
+          "facts": [
+            "livy-dream-at-the-ebro"
+          ]
+        },
+        {
+          "element": "feuer: In the camp",
+          "tag": "invented",
+          "why": "Camp fires, ours"
+        },
+        {
+          "element": "traum: Beside him",
+          "tag": "fact",
+          "facts": [
+            "livy-dream-at-the-ebro"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ebro-deutung",
+      "made_from": "cba648224cac",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 6. View B, 900 km wide: from the Ebro to the Rhone and the Alps",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The storm fades into a clear morning. Nothing is broken. The army goes over the river in three columns.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Over the Ebro",
+          "facts": [
+            "livy-three-columns"
+          ]
+        },
+        {
+          "id": "kolonnen",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Over the river at three places",
+          "facts": [
+            "livy-three-columns"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "No source gives the hour; it follows the night of the dream."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: columns that cross a river on the wide map without walking through water"
+      ],
+      "words": [
+        "Label: 'Drei Kolonnen'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Over the Ebro",
+          "tag": "fact",
+          "facts": [
+            "livy-three-columns"
+          ]
+        },
+        {
+          "element": "kolonnen: Over the river at three places",
+          "tag": "fact",
+          "facts": [
+            "livy-three-columns"
+          ]
+        },
+        {
+          "element": "Polybius on such stories",
+          "tag": "fact",
+          "facts": [
+            "polybius-no-divine-guide"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "marsch-tempo",
+      "made_from": "5349e6fa0dae",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 6. View B, 900 km wide: from the Ebro to the Rhone and the Alps",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Three green columns push up the valleys at once. Blue blocks stand in their way, four times; four times they give way, and each time some green stays behind.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "kolonnen",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Into the valleys between Ebro and Pyrenees",
+          "facts": [
+            "polybius-four-tribes"
+          ]
+        },
+        {
+          "id": "voelker",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "appear",
+            "fight",
+            "rout"
+          ],
+          "where": "In four places",
+          "facts": [
+            "polybius-four-tribes"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "With the middle column",
+          "facts": [
+            "polybius-four-tribes"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Four short fights, together 15 seconds: none of them decides anything"
+      ],
+      "words": [
+        "Label: 'Etwa ein Monat'"
+      ],
+      "sources": [
+        {
+          "element": "kolonnen: Into the valleys between Ebro and Pyrenees",
+          "tag": "fact",
+          "facts": [
+            "polybius-four-tribes"
+          ]
+        },
+        {
+          "element": "voelker: In four places",
+          "tag": "fact",
+          "facts": [
+            "polybius-four-tribes"
+          ]
+        },
+        {
+          "element": "hannibal: With the middle column",
+          "tag": "fact",
+          "facts": [
+            "polybius-four-tribes"
+          ]
+        },
+        {
+          "element": "About a month",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-month-beyond-the-ebro"
+          ]
+        },
+        {
+          "element": "The peoples of Spain in the blue of the Gauls",
+          "tag": "assumed",
+          "why": "They have no colour of their own yet"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "marsch-hanno",
+      "made_from": "2d5741c935c8",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 6. View B, 900 km wide: from the Ebro to the Rhone and the Alps",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "At the foot of the mountains one green block stays behind, with a park of carts. The rest goes on, narrower and lighter.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hanno",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "At the foot of the Pyrenees",
+          "facts": [
+            "hanno-rules-north-of-the-ebro"
+          ]
+        },
+        {
+          "id": "gepaeck",
+          "element": "trek",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "To Hanno's camp",
+          "facts": [
+            "baggage-left-with-hanno"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Towards the pass",
+          "facts": [
+            "army-over-the-pyrenees"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a letter or portrait for Hanno",
+        "The strength column grows shorter by the 11,000 who stay"
+      ],
+      "words": [
+        "Card for a person: 'Hanno'",
+        "Number: '11.000 bleiben'"
+      ],
+      "sources": [
+        {
+          "element": "hanno: At the foot of the Pyrenees",
+          "tag": "fact",
+          "facts": [
+            "hanno-rules-north-of-the-ebro"
+          ]
+        },
+        {
+          "element": "gepaeck: To Hanno's camp",
+          "tag": "fact",
+          "facts": [
+            "baggage-left-with-hanno"
+          ]
+        },
+        {
+          "element": "hannibal: Towards the pass",
+          "tag": "fact",
+          "facts": [
+            "army-over-the-pyrenees"
+          ]
+        },
+        {
+          "element": "10,000 foot and 1,000 horse",
+          "tag": "fact",
+          "facts": [
+            "polybius-sent-home-by-design"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "marsch-umkehr",
+      "made_from": "b21c0d3308ec",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 6. View B, 900 km wide: from the Ebro to the Rhone and the Alps",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The column climbs to the pass. A piece of it turns round and walks down against the stream, and the men who meet it stop and look.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "On the pass",
+          "facts": [
+            "carpetani-turn-back"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Up to the pass",
+          "facts": [
+            "carpetani-turn-back"
+          ]
+        },
+        {
+          "id": "karpetaner",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "turn",
+            "move"
+          ],
+          "where": "Away from the pass, to the south-west",
+          "facts": [
+            "carpetani-turn-back"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Number: '3.000 kehren um'",
+        "Name of the people: 'Karpetaner'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: On the pass",
+          "tag": "fact",
+          "facts": [
+            "carpetani-turn-back"
+          ]
+        },
+        {
+          "element": "heer: Up to the pass",
+          "tag": "fact",
+          "facts": [
+            "carpetani-turn-back"
+          ]
+        },
+        {
+          "element": "karpetaner: Away from the pass, to the south-west",
+          "tag": "fact",
+          "facts": [
+            "carpetani-turn-back"
+          ]
+        },
+        {
+          "element": "They wear green here",
+          "tag": "assumed",
+          "why": "They march in Hannibal's army; at the Tagus they were blue (episode 2)"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "marsch-list",
+      "made_from": "203fdc818775",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 6. View B, 900 km wide: from the Ebro to the Rhone and the Alps",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "More green blocks leave the column, in good order. Two plates beside the road, two writers, two numbers.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "heimkehrer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From the pass to the south-west",
+          "facts": [
+            "livy-seven-thousand-sent-home"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "On the pass",
+          "facts": [
+            "livy-seven-thousand-sent-home"
+          ]
+        },
+        {
+          "id": "zwei",
+          "element": "sign.source",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the sea",
+          "facts": [
+            "livy-seven-thousand-sent-home"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The strength column loses the men who are sent home"
+      ],
+      "words": [
+        "Card with source: 'Livius: mehr als 7.000 heimgeschickt. Polybios: 11.000, aus freien Stücken.' Livius 21.23, Polybios 3.35"
+      ],
+      "sources": [
+        {
+          "element": "heimkehrer: From the pass to the south-west",
+          "tag": "fact",
+          "facts": [
+            "livy-seven-thousand-sent-home"
+          ]
+        },
+        {
+          "element": "hannibal: On the pass",
+          "tag": "fact",
+          "facts": [
+            "livy-seven-thousand-sent-home"
+          ]
+        },
+        {
+          "element": "zwei: Over the sea",
+          "tag": "fact",
+          "facts": [
+            "livy-seven-thousand-sent-home"
+          ]
+        },
+        {
+          "element": "The other version",
+          "tag": "fact",
+          "facts": [
+            "polybius-sent-home-by-design"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "marsch-zahl",
+      "made_from": "01754901f1b2",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 6. View B, 900 km wide: from the Ebro to the Rhone and the Alps",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The way from the Ebro to the pass lies there once more. At the river stands the whole army; at the pass what is left of it. The missing ones stay on the way as pale outlines.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "am-ebro",
+          "element": "sign.number",
+          "do": [
+            "appear"
+          ],
+          "where": "At the Ebro",
+          "facts": [
+            "army-at-the-ebro"
+          ]
+        },
+        {
+          "id": "am-pass",
+          "element": "sign.number",
+          "do": [
+            "appear"
+          ],
+          "where": "At the pass",
+          "facts": [
+            "army-over-the-pyrenees"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "On the pass",
+          "facts": [
+            "army-over-the-pyrenees"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: men who stay as pale outlines",
+        "Two strength columns side by side: 90,000 at the Ebro, 50,000 at the pass; episode 4 goes on with the second"
+      ],
+      "words": [
+        "Number: '90.000'",
+        "Number: '50.000'"
+      ],
+      "sources": [
+        {
+          "element": "am-ebro: At the Ebro",
+          "tag": "fact",
+          "facts": [
+            "army-at-the-ebro"
+          ]
+        },
+        {
+          "element": "am-pass: At the pass",
+          "tag": "fact",
+          "facts": [
+            "army-over-the-pyrenees"
+          ]
+        },
+        {
+          "element": "hannibal: On the pass",
+          "tag": "fact",
+          "facts": [
+            "army-over-the-pyrenees"
+          ]
+        },
+        {
+          "element": "About 20,000 missing",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-twenty-thousand-lost"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "po-staedte",
+      "made_from": "6c08ad5fc7b1",
+      "stage": "po-plain",
+      "camera": {
+        "start": "Scene 7. The plain of the Po, 110 km wide, then down once to the wood of the opening",
+        "end": "The same: the camera stands still",
+        "why": "From the plain down to one road: what happens in the open and what happens in the wood"
+      },
+      "happens": "The wide green plain of the Po. Two square towns rise, one on each side of the river, red on foreign ground. Carts bring settlers.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "placentia",
+          "element": "camp",
+          "side": "rome",
+          "do": [
+            "appear"
+          ],
+          "where": "South of the Po",
+          "facts": [
+            "colonies-placentia-cremona"
+          ]
+        },
+        {
+          "id": "cremona",
+          "element": "camp",
+          "side": "rome",
+          "do": [
+            "appear"
+          ],
+          "where": "North of the Po",
+          "facts": [
+            "colonies-placentia-cremona"
+          ]
+        },
+        {
+          "id": "siedler",
+          "element": "trek",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "To Placentia",
+          "facts": [
+            "colonies-placentia-cremona"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: towns that are being built"
+      ],
+      "words": [
+        "City name: 'Placentia'",
+        "City name: 'Cremona'",
+        "Name: 'Po'"
+      ],
+      "sources": [
+        {
+          "element": "placentia: South of the Po",
+          "tag": "fact",
+          "facts": [
+            "colonies-placentia-cremona"
+          ]
+        },
+        {
+          "element": "cremona: North of the Po",
+          "tag": "fact",
+          "facts": [
+            "colonies-placentia-cremona"
+          ]
+        },
+        {
+          "element": "siedler: To Placentia",
+          "tag": "fact",
+          "facts": [
+            "colonies-placentia-cremona"
+          ]
+        },
+        {
+          "element": "The course of the Po",
+          "tag": "assumed",
+          "why": "Today's; the river has moved since"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "po-boier",
+      "made_from": "93e692a7020d",
+      "stage": "po-plain",
+      "camera": {
+        "start": "Scene 7. The plain of the Po, 110 km wide, then down once to the wood of the opening",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "In the south-east the land of the Boii lights up. A small track comes over the edge of the picture from the north-west. Then the second people lights up, north of the river, and both begin to move.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "boier",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "appear",
+            "move"
+          ],
+          "where": "In the south-east, round Mutina",
+          "facts": [
+            "boii-revolt-polybius"
+          ]
+        },
+        {
+          "id": "insubrer",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "appear",
+            "move"
+          ],
+          "where": "North of the Po",
+          "facts": [
+            "boii-revolt-polybius"
+          ]
+        },
+        {
+          "id": "placentia",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "South of the Po",
+          "facts": [
+            "colonies-placentia-cremona"
+          ]
+        },
+        {
+          "id": "cremona",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "North of the Po",
+          "facts": [
+            "colonies-placentia-cremona"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Name of the people: 'Boier'",
+        "Name of the people: 'Insubrer'"
+      ],
+      "sources": [
+        {
+          "element": "boier: In the south-east, round Mutina",
+          "tag": "fact",
+          "facts": [
+            "boii-revolt-polybius"
+          ]
+        },
+        {
+          "element": "insubrer: North of the Po",
+          "tag": "fact",
+          "facts": [
+            "boii-revolt-polybius"
+          ]
+        },
+        {
+          "element": "placentia: South of the Po",
+          "tag": "fact",
+          "facts": [
+            "colonies-placentia-cremona"
+          ]
+        },
+        {
+          "element": "cremona: North of the Po",
+          "tag": "fact",
+          "facts": [
+            "colonies-placentia-cremona"
+          ]
+        },
+        {
+          "element": "Livy: because of the new towns",
+          "tag": "fact",
+          "facts": [
+            "livy-boii-revolt-over-colonies"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "po-mutina",
+      "made_from": "ea9670072726",
+      "stage": "po-plain",
+      "camera": {
+        "start": "Scene 7. The plain of the Po, 110 km wide, then down once to the wood of the opening",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Red carts hurry over the fields to Mutina. The ring closes round the town. Later three small figures come out to talk, and the ring closes round them.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "mutina",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "In the south-east",
+          "facts": [
+            "boii-seize-the-land-commissioners"
+          ]
+        },
+        {
+          "id": "siedler",
+          "element": "trek",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "From the fields into Mutina",
+          "facts": [
+            "boii-seize-the-land-commissioners"
+          ]
+        },
+        {
+          "id": "boier",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "Round the town",
+          "facts": [
+            "boii-seize-the-land-commissioners"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: single persons close up",
+        "Cannot be drawn yet: a town close up"
+      ],
+      "words": [
+        "City name: 'Mutina'"
+      ],
+      "sources": [
+        {
+          "element": "mutina: In the south-east",
+          "tag": "fact",
+          "facts": [
+            "boii-seize-the-land-commissioners"
+          ]
+        },
+        {
+          "element": "siedler: From the fields into Mutina",
+          "tag": "fact",
+          "facts": [
+            "boii-seize-the-land-commissioners"
+          ]
+        },
+        {
+          "element": "boier: Round the town",
+          "tag": "fact",
+          "facts": [
+            "boii-seize-the-land-commissioners"
+          ]
+        },
+        {
+          "element": "Other version of who was seized",
+          "tag": "fact",
+          "facts": [
+            "livy-boii-revolt-over-colonies"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "po-wald",
+      "made_from": "1ca6b9d45116",
+      "stage": "po-plain",
+      "camera": {
+        "start": "Scene 7. The plain of the Po, 110 km wide, then down once to the wood of the opening",
+        "end": "Goes down once to the wood of the opening, 9 km wide",
+        "why": "The dive before the fight; the picture of the opening from the same place"
+      },
+      "happens": "Down to the road of the opening. This time it has a name. The same red column goes in under the trees, and this time the viewer knows what stands there.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "legion",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "On the road towards Mutina",
+          "facts": [
+            "manlius-ambushed-in-the-woods"
+          ]
+        },
+        {
+          "id": "boier",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [],
+          "where": "In the trees",
+          "facts": [
+            "manlius-ambushed-in-the-woods"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "It stops one second before the attack; the attack itself was the opening"
+      ],
+      "words": [
+        "Label: 'Nach Mutina'",
+        "Card for a person: 'Lucius Manlius, Prätor'"
+      ],
+      "sound": "The same birds as in the opening",
+      "sources": [
+        {
+          "element": "legion: On the road towards Mutina",
+          "tag": "fact",
+          "facts": [
+            "manlius-ambushed-in-the-woods"
+          ]
+        },
+        {
+          "element": "boier: In the trees",
+          "tag": "fact",
+          "facts": [
+            "manlius-ambushed-in-the-woods"
+          ]
+        },
+        {
+          "element": "Where the wood lay, the road and its bend",
+          "tag": "invented",
+          "why": "The sources name only Mutina and the village at the Po; ours lies between the two"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "po-dorf",
+      "made_from": "20ab6b8c6d66",
+      "stage": "po-plain",
+      "camera": {
+        "start": "Scene 7. The plain of the Po, 110 km wide, then down once to the wood of the opening",
+        "end": "Follows the fleeing men to the west and stands over the village, 9 km wide",
+        "why": "The camera goes with them because the ring is the point"
+      },
+      "happens": "What is left of the red column runs out of the wood, is caught once more, and reaches a village. A few red blocks stand there; round them the blue ring gets thicker.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "legion",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "rout",
+            "move"
+          ],
+          "where": "From the wood to the village",
+          "facts": [
+            "manlius-ambushed-in-the-woods"
+          ]
+        },
+        {
+          "id": "dorf",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "Tannetum, near the Po",
+          "facts": [
+            "manlius-ambushed-in-the-woods"
+          ]
+        },
+        {
+          "id": "gallier",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "appear",
+            "move"
+          ],
+          "where": "Round the village, more and more",
+          "facts": [
+            "manlius-ambushed-in-the-woods"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "The fight at the end of the column: 15 to 20 seconds"
+      ],
+      "words": [
+        "Name: 'Tannetum'"
+      ],
+      "sources": [
+        {
+          "element": "legion: From the wood to the village",
+          "tag": "fact",
+          "facts": [
+            "manlius-ambushed-in-the-woods"
+          ]
+        },
+        {
+          "element": "dorf: Tannetum, near the Po",
+          "tag": "fact",
+          "facts": [
+            "manlius-ambushed-in-the-woods"
+          ]
+        },
+        {
+          "element": "gallier: Round the village, more and more",
+          "tag": "fact",
+          "facts": [
+            "manlius-ambushed-in-the-woods"
+          ]
+        },
+        {
+          "element": "Help by the river from other Gauls",
+          "tag": "fact",
+          "facts": [
+            "brixian-gauls-aid-romans"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rom-legionen",
+      "made_from": "be42ebd75d84",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 8. View A, 2,000 km wide: from Gades to Rome and Carthage, as in scene 2",
+        "end": "The same: the camera stands still",
+        "why": "The same view as the plans of scene 4: the viewer sees which line has changed"
+      },
+      "happens": "The dashed line from Rome to Spain is back. It stops, bends, and runs north to the Po; the red blocks that stood ready for Spain march along it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "From Rome to the Po",
+          "facts": [
+            "scipios-legions-sent-to-the-rescue"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Rome north to the Po",
+          "facts": [
+            "scipios-legions-sent-to-the-rescue"
+          ]
+        },
+        {
+          "id": "boier",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [],
+          "where": "At the Po",
+          "facts": [
+            "scipios-legions-sent-to-the-rescue"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a planned line that bends"
+      ],
+      "words": [
+        "Word on the map: 'An den Po statt nach Spanien'"
+      ],
+      "sources": [
+        {
+          "element": "legionen: From Rome to the Po",
+          "tag": "fact",
+          "facts": [
+            "scipios-legions-sent-to-the-rescue"
+          ]
+        },
+        {
+          "element": "weg: From Rome north to the Po",
+          "tag": "fact",
+          "facts": [
+            "scipios-legions-sent-to-the-rescue"
+          ]
+        },
+        {
+          "element": "boier: At the Po",
+          "tag": "fact",
+          "facts": [
+            "scipios-legions-sent-to-the-rescue"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rom-zeit",
+      "made_from": "ab3a62458cdc",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 8. View A, 2,000 km wide: from Gades to Rome and Carthage, as in scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "A camp by Rome, half empty; new blocks come in one by one. At the same time, far in the west, the green column goes on over the mountains.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "Beside Rome",
+          "facts": [
+            "scipios-legions-sent-to-the-rescue"
+          ]
+        },
+        {
+          "id": "neue",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "appear",
+            "move"
+          ],
+          "where": "Into the camp",
+          "facts": [
+            "scipios-legions-sent-to-the-rescue"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Over the Pyrenees",
+          "facts": [
+            "goldsworthy-meant-to-go-on"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Word on the map: 'Neue Truppen ausheben'"
+      ],
+      "sound": "A slow drum in the west",
+      "sources": [
+        {
+          "element": "lager: Beside Rome",
+          "tag": "fact",
+          "facts": [
+            "scipios-legions-sent-to-the-rescue"
+          ]
+        },
+        {
+          "element": "neue: Into the camp",
+          "tag": "fact",
+          "facts": [
+            "scipios-legions-sent-to-the-rescue"
+          ]
+        },
+        {
+          "element": "hannibal: Over the Pyrenees",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-meant-to-go-on"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "gallien-angst",
+      "made_from": "87fd5789ea37",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 9. View B, 900 km wide: from the Ebro to the Rhone and the Alps, as in scene 6",
+        "end": "The same: the camera stands still",
+        "why": "The view of the march again: it ends at the Rhone, where episode 4 begins"
+      },
+      "happens": "Hannibal's column comes down from the Pyrenees to the sea. Before it blue blocks gather round a town.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Down from the pass",
+          "facts": [
+            "livy-gifts-open-the-way-at-ruscino"
+          ]
+        },
+        {
+          "id": "staemme",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "appear",
+            "move"
+          ],
+          "where": "Round Ruscino",
+          "facts": [
+            "livy-gifts-open-the-way-at-ruscino"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "City name: 'Ruscino'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Down from the pass",
+          "tag": "fact",
+          "facts": [
+            "livy-gifts-open-the-way-at-ruscino"
+          ]
+        },
+        {
+          "element": "staemme: Round Ruscino",
+          "tag": "fact",
+          "facts": [
+            "livy-gifts-open-the-way-at-ruscino"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "gallien-gast",
+      "made_from": "b3c5ece83d24",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 9. View B, 900 km wide: from the Ebro to the Rhone and the Alps, as in scene 6",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "He sends words instead of men. The chiefs ride into his camp; then the blue blocks step apart, and the green column goes through the lane.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "At Ruscino",
+          "facts": [
+            "livy-gifts-open-the-way-at-ruscino"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the speaker",
+          "facts": [
+            "livy-gifts-open-the-way-at-ruscino"
+          ]
+        },
+        {
+          "id": "fuersten",
+          "element": "counter.horse",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "Into his camp",
+          "facts": [
+            "livy-gifts-open-the-way-at-ruscino"
+          ]
+        },
+        {
+          "id": "staemme",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "To both sides of the road",
+          "facts": [
+            "livy-gifts-open-the-way-at-ruscino"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: gifts that change hands"
+      ],
+      "words": [
+        "Speech bubble: 'Ich komme als Gast, nicht als Feind!' Hannibal, nach Livius 21.24"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: At Ruscino",
+          "tag": "fact",
+          "facts": [
+            "livy-gifts-open-the-way-at-ruscino"
+          ]
+        },
+        {
+          "element": "worte: Beside the speaker",
+          "tag": "fact",
+          "facts": [
+            "livy-gifts-open-the-way-at-ruscino"
+          ]
+        },
+        {
+          "element": "fuersten: Into his camp",
+          "tag": "fact",
+          "facts": [
+            "livy-gifts-open-the-way-at-ruscino"
+          ]
+        },
+        {
+          "element": "staemme: To both sides of the road",
+          "tag": "fact",
+          "facts": [
+            "livy-gifts-open-the-way-at-ruscino"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "gallien-ernte",
+      "made_from": "6558be1cc278",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 9. View B, 900 km wide: from the Ebro to the Rhone and the Alps, as in scene 6",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Yellow fields on both sides of the way. The column is narrow and fast; nothing stops it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Along the coast towards the Rhone",
+          "facts": [
+            "goldsworthy-living-off-the-harvest"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Behind him",
+          "facts": [
+            "goldsworthy-living-off-the-harvest"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "Late summer comes from a source, the hour does not."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: ripe fields beside the way"
+      ],
+      "words": [
+        "Date plate: 'Spätsommer 218 v. Chr.'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Along the coast towards the Rhone",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-living-off-the-harvest"
+          ]
+        },
+        {
+          "element": "heer: Behind him",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-living-off-the-harvest"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "see-konsul",
+      "made_from": "bc35f80d5841",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 9. View B, 900 km wide: from the Ebro to the Rhone and the Alps, as in scene 6",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "From the east a long line of red ships comes along the coast and lands at the mouth of the Rhone. A dotted ring appears over the Pyrenees: there Scipio believes Hannibal to be.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "flotte",
+          "element": "ship",
+          "side": "rome",
+          "count": 6,
+          "do": [
+            "move",
+            "land"
+          ],
+          "where": "Along the coast to the mouth of the Rhone",
+          "facts": [
+            "scipio-lands-at-massalia"
+          ]
+        },
+        {
+          "id": "glaube",
+          "element": "sign.question",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the Pyrenees",
+          "facts": [
+            "scipio-thinks-hannibal-far"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The place of the banner is not shown in this beat",
+        "Cannot be drawn yet: a dotted ring for what somebody only believes"
+      ],
+      "words": [
+        "City name: 'Massilia'",
+        "Number: '60 Kriegsschiffe'",
+        "Question in the ring: 'Hannibal?'"
+      ],
+      "sources": [
+        {
+          "element": "flotte: Along the coast to the mouth of the Rhone",
+          "tag": "fact",
+          "facts": [
+            "scipio-lands-at-massalia"
+          ]
+        },
+        {
+          "element": "glaube: Over the Pyrenees",
+          "tag": "fact",
+          "facts": [
+            "scipio-thinks-hannibal-far"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "see-ende",
+      "made_from": "21db7fd5af84",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 9. View B, 900 km wide: from the Ebro to the Rhone and the Alps, as in scene 6",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The ring over the Pyrenees is empty and goes out. The light runs along the way to the Rhone: there the green banner already stands on the bank, close to the red camp at the river's mouth. On the far side, block beside block, a people in arms.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "appear"
+          ],
+          "where": "At the Rhone, on the west bank",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        },
+        {
+          "id": "volker",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "appear"
+          ],
+          "where": "On the east bank",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        },
+        {
+          "id": "scipio",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "At the mouth of the Rhone",
+          "facts": [
+            "scipio-lands-at-massalia"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "The last picture stands three seconds; episode 4 begins at this bank"
+      ],
+      "words": [
+        "Name of the people: 'Volker'",
+        "Label: 'Scipio'",
+        "Label: 'Rhone'"
+      ],
+      "sound": "The river, nothing else",
+      "sources": [
+        {
+          "element": "hannibal: At the Rhone, on the west bank",
+          "tag": "fact",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        },
+        {
+          "element": "volker: On the east bank",
+          "tag": "fact",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        },
+        {
+          "element": "scipio: At the mouth of the Rhone",
+          "tag": "fact",
+          "facts": [
+            "scipio-lands-at-massalia"
+          ]
+        }
+      ],
+      "changed_in": 1
+    }
+  ]
+}

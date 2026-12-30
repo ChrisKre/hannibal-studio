@@ -737,6 +737,9 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
     const mid = on.height(n.x, n.y);
     // Come up to a rampart, it draws out along it: each file becomes two or three, so that nobody passes another.
     const wall = on.map ? null : manning(bare, ramparts, CLOSE.unit * u0, n.x, n.y);
+    // On its way down again it closes up: the way back to his place in the square is a way too.
+    const was0 = wall && wall.spread > 0 && wall.spread < 1 ? was(track, Math.max(0, t - 0.5), [n.x, n.y], t) : null;
+    const leaves = !!was0 && (manning(bare, ramparts, CLOSE.unit * u0, ...was0)?.spread ?? 0) > wall!.spread;
     const order = columnOrder(p.ranks, p.files, files);
     // While the column forms or closes up a block goes less or farther than its unit: its men step by their own way.
     const walks = (dx: number, row: number, far: number) => {
@@ -773,9 +776,12 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
           y += (cy - y) * column;
           hd = h + Math.atan2(Math.sin(c.h - h), Math.cos(c.h - h)) * column;
         }
+        /** What a man goes along the rampart to his place on it, besides the way of his unit. */
+        let aside = 0;
         if (wall) {
           const slot = f * p.ranks + r;
           const c = wall.place(Math.floor(slot / 2), slot % 2, Math.ceil((p.ranks * p.files) / 2), Math.min(p.gap[1]!, 1.14 * p.block[1]!) * k0);
+          aside = Math.abs((c.x - x) * Math.sin(h) + (c.y - y) * Math.cos(h)) * (leaves ? 2 - wall.spread : wall.spread);
           x += (c.x - x) * wall.spread;
           y += (c.y - y) * wall.spread;
           hd = turned(hd, c.h, wall.spread);
@@ -787,7 +793,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
         const part: Block["part"] = p.each || !on.map ? [0, 0, 1, 1] : [(p.ranks - 1 - r) / p.ranks, f / p.files, 1 / p.ranks, 1 / p.files];
         // On the campaign map a unit covers whole mountains: it stays nearly level; only a column follows the land.
         block({ x, y, z: 0, h: hd, pitch: 0.09 * Math.cos(w) * wild, ...seen(n.alpha) }, [size[0]!, size[1]!, tall], n.side, p.mark as MarkSign, part);
-        if (!on.map) acts(n.element === "counter.horse" ? "rider" : "man", k, id, { rank: r, ...walks(dx, order[k]![0], gone(track, Math.max(0, t - later), at)), war: n.engage ?? 0 });
+        if (!on.map) acts(n.element === "counter.horse" ? "rider" : "man", k, id, { rank: r, ...walks(dx, order[k]![0], gone(track, Math.max(0, t - later), at) + aside), war: n.engage ?? 0 });
         const b = blocks[blocks.length - 1]!;
         if (!on.map && !p.each) b.front = r === 0 ? 1 : Math.max(column, wall?.spread ?? 0);
         // Its height follows once every block has found its place.
@@ -914,7 +920,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
         const tall = man * { armed: 1, man: 0.97, woman: 0.9, child: 0.62 }[q.kind];
         const [L, high] = [0.42 * tall, 0.78 * tall];
         block({ x: q.x, y: q.y, z: on.height(q.x, q.y) + q.up + high / 2 + 0.06 * tall * q.go * Math.max(0, Math.sin(7 * t + 6 * H(q.id, id))), h: q.h }, [L * q.shown, L * q.shown, high * q.shown], n.side, "none");
-        acts("man", q.id, id, { tall, up: q.up, shown: q.shown, go: q.go, war: q.war, ...(q.kind === "armed" ? {} : { folk: q.kind }) });
+        acts("man", q.id, id, { tall, up: q.up, shown: q.shown, go: q.go, war: q.war, ...(q.walked === undefined ? {} : { walked: q.walked }), ...(q.kind === "armed" ? {} : { folk: q.kind }) });
       }
     } else {
       /** The army on the march is a column; it draws out and closes up again over some seconds, never at once. */

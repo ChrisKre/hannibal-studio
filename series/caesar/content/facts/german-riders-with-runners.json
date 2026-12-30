@@ -1,0 +1,19 @@
+{
+  "claim": "Caesar describes how the Germans fought on horseback: 6,000 riders had each chosen a fast and brave man on foot, who covered him in the fight and could keep pace with the horse by holding on to its mane",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-48",
+      "words": "equitum milia erant VI, totidem numero pedites velocissimi ac fortissimi, quos ex omni copia singuli singulos suae salutis causa delegerant"
+    },
+    {
+      "source": "caesar-gallic-latin-1-48",
+      "words": "ut iubis sublevati equorum cursum adaequarent"
+    }
+  ],
+  "status": "compared",
+  "hook": "One man rides, the other runs at the horse’s mane",
+  "compared": {
+    "hash": "0d665c5c7c957ca98612884c724f892c3b9c3a437c18c15e918cb8e85d91bf15"
+  }
+}

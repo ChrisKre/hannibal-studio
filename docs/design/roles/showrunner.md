@@ -15,7 +15,7 @@ The head writer of a documentary series. The screenwriter looks at one episode; 
 
 ## What you do
 
-1. **A series plan before each script.** Everything goes into `content/series/plan.json` ([format](../../features/series-story/formats.md#series-plan-contentseriesplanjson)); you are its one writer. For each firm episode (`content/production.json` and the next three) that has none, and for the episode due next, before the screenwriter starts:
+1. **A series plan before each script.** Everything goes into `content/series/plan.json` ([format](../../features/series-story/formats.md#series-plan-contentseriesplanjson)); you are its one writer, except for `ideas`: others add theirs, and you keep them. For each firm episode (`content/production.json` and the next three) that has none, and for the episode due next, before the screenwriter starts:
    - its blocks and their minutes in `parts` (cold open, title card, recap, cliffhanger and the others in the [building blocks](../../features/series-story/README.md#the-building-blocks)), chosen for this episode, never a template;
    - what the recap must carry from earlier episodes, and the cliffhanger it picks up;
    - who is introduced here, and who is only re-identified;

@@ -49,7 +49,7 @@ function ring(out: Camps, x0: number, y0: number, facing: number, size: number, 
     const near = fell >= 0 && Math.abs(a) < 1.15;
     const hit = near && H(i, id + 50) < 0.93 ? Math.min(1, Math.max(0, (fell - 3.5 * H(i, id + 51) - 1.5 * Math.abs(a)) / 0.9)) : 0;
     // People and oxen there draw back to the open side.
-    const flee = near ? ease((fell - 1.5 * Math.abs(a)) / 8) : 0;
+    const flee = near ? ease((fell - 1.5 * Math.abs(a)) / 10) : 0;
     const [ox, away] = [spot(a, R - (on.siege ? 9.5 : 4) * man - 3 * H(i, id + 53) * man), spot(Math.PI + 0.7 * a, (0.45 + 0.4 * H(i, id + 57)) * R)];
     // Wheels shake under blows.
     const shake = siege && !hit ? 0.03 * siege.war * Math.sin(9 * t + 5 * i) * Math.max(0, 1 - 1.2 * Math.abs(a)) : 0;
@@ -69,9 +69,12 @@ function ring(out: Camps, x0: number, y0: number, facing: number, size: number, 
       const [x2, y2] = spot(Math.PI + 0.5 * a, (0.25 + 0.5 * H(m, id + 56)) * R);
       const [x, y] = [x1 + (x2 - x1) * flee, y1 + (y2 - y1) * flee];
       const runs = flee > 0 && flee < 1;
+      // He turns to his way as he sets off and back once he is there, over the first and the last part of it.
+      const goes = ease(Math.min(1, 8 * flee, 8 * (1 - flee)));
+      const [rest, way] = [front + b, Math.atan2(-(y2 - y1), x2 - x1)];
       (out.folk ??= []).push({
-        x, y, h: runs ? Math.atan2(-(y2 - y1), x2 - x1) : front + b, up: high * man * (1 - Math.min(1, 6 * flee)), kind, id: m,
-        shown: alpha * up, go: runs ? 1 : 0, war: kind === "armed" && !runs ? siege?.war ?? 0 : 0,
+        x, y, h: rest + goes * Math.atan2(Math.sin(way - rest), Math.cos(way - rest)), up: high * man * (1 - Math.min(1, 6 * flee)), kind, id: m,
+        shown: alpha * up, go: goes, walked: flee * Math.hypot(x2 - x1, y2 - y1), war: kind === "armed" && !runs ? siege?.war ?? 0 : 0,
       });
     }
   }

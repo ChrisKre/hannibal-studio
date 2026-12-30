@@ -25,6 +25,10 @@ An episode is due when its script is at `draft` or later and it has no brief, it
 
 Read: the script (text and `see` of every beat), the episode file (parts, tone), the facts behind each beat (`npm run find`, `npm run uses`), the style guide, the stages that exist (`data/map/`), and every open comment.
 
+### The open ideas
+
+[The first step](../../features/storyboard-and-elements/README.md#the-first-step-the-open-ideas): every open idea for the episode gets a card or a reason why not.
+
 ### Write the header first
 
 The episode's visual reference, chosen only from style.md: stages and extents, theme and palette, light rungs and where each hour comes from, the units with their kinds and sides, who is a portrait and who a round piece, the effects used and how often, the open looks it touches. Then **`needs`**: everything the ground lacks, one `lane:map` issue each, linked from the header.

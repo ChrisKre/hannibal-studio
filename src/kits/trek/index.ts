@@ -92,18 +92,27 @@ function train(out: Camps, on: Site, id: number, alpha: number, long: number, wa
   const { H, man } = on;
   const way = on.way!;
   /** The place `s` behind the head and `side` to the right of the way there; beside water it closes up to the middle. */
-  const at = (s: number, side: number, half: number) => {
+  const spot = (s: number, side: number, half: number) => {
     const [p, a, b] = [way.back(s), way.back(Math.max(0, s - half)), way.back(s + half)];
-    const h = Math.hypot(a.x - b.x, a.y - b.y) > 1e-3 * man ? Math.atan2(-(a.y - b.y), a.x - b.x) : p.h;
+    const chord = Math.hypot(a.x - b.x, a.y - b.y);
+    const h = chord > 1e-3 * man ? Math.atan2(-(a.y - b.y), a.x - b.x) : p.h;
+    // Where the way bends all draw in towards it, the more the sharper: who walks outside would have to run, and where the
+    // train turns back he would be on its other side at once.
+    const q = side * ease(Math.min(1, chord / (Math.min(s, half) + half)));
     const to = (q: number): Pair => [p.x + q * Math.sin(h), p.y + q * Math.cos(h)];
-    const free = on.shore ? ease(on.shore(...to(side)) / (1.5 * man)) : 1;
-    const [x, y] = to(side * free);
+    const free = on.shore ? ease(on.shore(...to(q)) / (1.5 * man)) : 1;
+    const [x, y] = to(q * free);
     return { x, y, h };
+  };
+  /** The same, and he looks where he himself goes. */
+  const at = (s: number, side: number, half: number) => {
+    const [p, a, b] = [spot(s, side, half), spot(Math.max(0, s - man), side, half), spot(s + man, side, half)];
+    return Math.hypot(a.x - b.x, a.y - b.y) > 0.05 * man ? { ...p, h: Math.atan2(-(a.y - b.y), a.x - b.x) } : p;
   };
   const n = wagons ? Math.floor(long / TRAIN.wagon) : 0;
   const carts = Array.from({ length: n }, (_, i) => ({ s: (i + 0.75 + 0.34 * (H(i, id + 40) - 0.5) * 2 * (i ? 1 : 0.3)) * TRAIN.wagon, side: ((i + id) % 2 ? 1 : -1) * 2.4 * H(i, id + 41) }));
   carts.forEach((q, i) => {
-    const p = at(q.s * man, q.side * man, 2.6 * man);
+    const p = at(q.s * man, q.side * man, 3.5 * man);
     wagon(out, { ...p, id: i + 17 * id, shown: alpha, go: way.go, team: 1 }, on);
   });
   const many = Math.round((TRAIN.people * long) / TRAIN.long);
@@ -120,7 +129,7 @@ function train(out: Camps, on: Site, id: number, alpha: number, long: number, wa
     }
     const sway = 0.12 * Math.sin(0.9 * on.t + 6 * H(i, 46)) * way.go;
     const kind = KINDS[(i + id) % KINDS.length]!;
-    const p = at(Math.max(0, s) * man, (side + sway) * man, 3.5 * man);
+    const p = at(Math.max(0, s) * man, (side + sway) * man, 5 * man);
     (out.folk ??= []).push({ ...p, up: 0, kind, id: i, shown: alpha, go: way.go, war: 0 });
   }
 }

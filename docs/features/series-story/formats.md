@@ -4,7 +4,7 @@ What this feature is and what holds: [README](README.md). The files stand here i
 
 ## Series plan: `content/series/plan.json`
 
-The showrunner's plan for the series as one story ([#232](https://github.com/ChrisKre/hannibal-studio/issues/232); decided by the owner on 8 Dec 2026, [decisions](../../decisions.md); [role](../../design/roles/showrunner.md)). One file; **the showrunner is its one writer**. The screenwriter reads an episode's part of it before writing beats; the Episode pages show it ([#233](https://github.com/ChrisKre/hannibal-studio/issues/233)); `npm run check` judges it ([#234](https://github.com/ChrisKre/hannibal-studio/issues/234)). It writes no beats and no claims: every entry names the facts it would rest on, or says what is missing in `gap`.
+The showrunner's plan for the series as one story ([#232](https://github.com/ChrisKre/hannibal-studio/issues/232); decided by the owner on 8 Dec 2026, [decisions](../../decisions.md); [role](../../design/roles/showrunner.md)). One file; **the showrunner is its one writer**, except for `ideas`, which anyone may add to. The screenwriter reads an episode's part of it before writing beats; the Episode pages show it ([#233](https://github.com/ChrisKre/hannibal-studio/issues/233)); `npm run check` judges it ([#234](https://github.com/ChrisKre/hannibal-studio/issues/234)). It writes no beats and no claims: every entry names the facts it would rest on, or says what is missing in `gap`.
 
 ```json
 {
@@ -15,7 +15,7 @@ The showrunner's plan for the series as one story ([#232](https://github.com/Chr
   "episodes": { "ueber-die-alpen": { "blocks": [
     { "id": "recap", "kind": "recap", "minutes": 1.25, "what": "…", "facts": ["…"], "recalls": ["krieg-in-der-toga"],
       "part": "wie-er-herkam", "new_part": true, "entity": "…", "arc": "…", "gap": "…" } ] } },
-  "ideas": [{ "id": "…", "what": "…", "episodes": ["…"], "facts": ["…"], "state": "open" }],
+  "ideas": [{ "id": "…", "what": "…", "episodes": ["…"], "facts": ["…"], "state": "open", "issue": 807 }],
   "research": [{ "id": "sempronius", "ask": "…", "for": ["ticinus", "trebia"], "passage": "Polybius 3.68-3.71" }],
   "replies": [{ "comment": "COMMENT-ID", "state": "answered", "why": "…", "changed_in": "hand-2" }]
 }
@@ -25,6 +25,7 @@ The showrunner's plan for the series as one story ([#232](https://github.com/Chr
 - **Block kinds**: `cold-open`, `title`, `series-opening` (episode 1, instead of a recap), `recap`, `introduction`, `setup`, `callback`, `flashback`, `meanwhile`, `cliffhanger`. `minutes` on frame blocks (cold open, title, recap, cliffhanger); blocks inside a part have none and count against the part. `part` names the episode's part where it has `parts`; `new_part` marks a part the plan asks for and the outline does not have yet (the showrunner proposes it; the outline changes in a pull request the owner approves).
 - `recalls` names earlier episodes a recap or callback draws on; `arc` ties a block to an arc; `entity` to the person introduced.
 - **Introductions**: `keep` true for a name the viewer must keep (at most three new ones an episode, [series brief](../../series-brief.md)), false for one said once. `entity` where the entity exists, else `name` and a `gap`.
+- **Ideas** wait for their episodes. `state` is `open`, `partly told`, `told` or `dropped`; `issue` where an issue describes it, as for the ideas of the [lab](../../lab/ideas.md). The storyboard of each episode an `open` idea names [answers it](../storyboard-and-elements/README.md#the-first-step-the-open-ideas). It becomes `told` when its episodes tell it.
 - **Replies** answer the owner's comments, one per comment: `answered` (with `changed_in`, the run that changed it), `declined` (with `why`) or `open`.
 - `research` lists the facts the plan needs and does not have, for research stories in the episode's milestone.
 

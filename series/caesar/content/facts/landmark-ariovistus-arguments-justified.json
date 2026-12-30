@@ -1,0 +1,17 @@
+{
+  "claim": "The notes of the Landmark edition say that Ariovistus was in the right by the customs between states of the time when he claimed the victor’s right, and that on the whole what he argues at the talk seems justified too",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p32"
+    },
+    {
+      "source": "landmark-caesar-2017-p41"
+    }
+  ],
+  "status": "compared",
+  "hook": "By the rules of the time the enemy had good arguments",
+  "compared": {
+    "hash": "f17efd9d9c48e9f7b689e3a46b069581ce02c1b1b887324f4b9364feee2e7226"
+  }
+}

@@ -231,7 +231,8 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 
 | Look | What it is | Name |
 |---|---|---|
-| **Medieval book** | Parchment, red titles, a gold first letter. **The default: every film uses it unless another look is kept for it** ([decided](../../decisions.md#the-campaign-map)) | `book` |
+| **Ribbon** | Speech on a parchment ribbon out of the speaker, a thought on a dark veil, headings in dark ink. **The default: every film uses it unless another look is kept for it** ([decided](../../decisions.md#the-campaign-map)) | `ribbon` |
+| Medieval book | Parchment, red titles, a gold first letter; the default until 30 December | `book` |
 | Carved stone | Grey tuff with red letters; the default for an hour on 29 December | `stone` |
 | Studio | Dark plates with a bronze line, as the captions; the default until 29 December | `studio` |
 | Stone and book | Facts on stone, words and sources in the book | `stone-and-book` |
@@ -243,6 +244,14 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 | Dark stone | The carved stone in black lava | `lava` |
 | Rich book | Ivy, gold and a speech scroll in the margins of the page | `codex` |
 | Dark book | The rich book on black parchment with gold letters | `night` |
+
+![The Rhône film's signs, before in the medieval book and now on the ribbon](evidence/ribbon.jpg)
+
+**The ribbon** unrolls from the banner, folds back for each further line and carries the source small on its last fold. It moves in the wind, from west to east, and is blown away when its sentence ends. It needs about a second and a half to be read out in full, so a sign of less than three seconds is too short for it. The wind and the way it folds are invented.
+
+**Date, place and caption** stand on a strip of the same parchment, which hardly moves: a date runs out to the right, a caption opens from its middle. Dates keep the letters of the names on the map.
+
+![A date and a caption, before on a dark plate and now on a strip of parchment](evidence/strip.jpg)
 
 ![The eight further looks, four signs each](evidence/more-sign-styles.jpg)
 
