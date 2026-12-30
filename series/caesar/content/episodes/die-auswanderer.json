@@ -38,8 +38,8 @@
     {
       "id": "das-feuer",
       "title": "Das Feuer",
-      "minutes": 1,
-      "tells": "Ein Volk zündet seine eigenen Häuser an, zwölf Städte und vierhundert Dörfer. Niemand soll zurückkönnen, so erklärt es Caesar. Mehl nimmt jeder nur für drei Monate mit. Ab jetzt läuft die Zeit.",
+      "minutes": 0.5,
+      "tells": "Ein Volk zündet seine eigenen Städte und Dörfer an, damit, so erklärt es Caesar, alle zu jeder Gefahr bereit sind. Mehl nimmt jeder nur für drei Monate mit. Ab jetzt läuft die Zeit.",
       "events": [
         "helvetii-decide-to-leave",
         "orgetorix-dies",
@@ -66,11 +66,12 @@
     {
       "id": "die-bruecke",
       "title": "Die Brücke",
-      "minutes": 1.5,
-      "tells": "Der leichte Weg führt durch römisches Land, über die Rhone. Caesar jagt von Rom nach Genf und lässt die Brücke abreißen. Die Helvetier bitten: Lasst uns durch, wir tun niemandem etwas. Caesar will nicht. Er hat aber nur eine Legion. Er sagt, er denke darüber nach. Kommt am 13. April wieder.",
+      "minutes": 3,
+      "tells": "Der Plan der Helvetier: Ihr Land ist ihnen zu eng, eingeschlossen von Rhein, Jura, See und Rhone. Zwei Jahre Vorbereitung sind angesetzt. Nur zwei Wege führen hinaus: ein sehr schmaler am Jura und ein leichter durch die römische Provinz. Caesar eilt nach Genf und lässt die Brücke abreißen. Er hat dort nur eine Legion und hebt neue Soldaten aus. Die Helvetier bitten um den Durchzug und versprechen, niemandem zu schaden. Caesars Plan: Er will Nein sagen, braucht aber Zeit für seine Soldaten. Also verlangt er Bedenkzeit bis zum 13. April. Bei Dio macht er ihnen sogar Hoffnung. Während sie warten, wächst drüben ein Wall mit Graben vom See bis zum Jura, neunzehn römische Meilen weit. Am 13. April sagt er Nein, und der Wall steht. Die Helvetier versuchen es mit Flößen und durch die Furten, bei Tag und öfter in der Nacht, und geben auf.",
       "events": [
         "helvetii-set-their-meeting-day",
-        "caesar-at-geneva"
+        "caesar-at-geneva",
+        "rhone-crossing-fails"
       ],
       "questions": [
         {
@@ -81,19 +82,7 @@
             "helvetii-ask-to-pass",
             "caesar-plays-for-time"
           ]
-        }
-      ]
-    },
-    {
-      "id": "die-mauer",
-      "title": "Die Mauer",
-      "minutes": 1.5,
-      "tells": "Auf der einen Seite wartet ein ganzes Volk auf Antwort. Auf der anderen wachsen Wall und Graben, fast fünf Meter hoch, neunzehn römische Meilen weit. Am 13. April kommen die Boten wieder, und Caesar sagt Nein. Sie versuchen es mit Flößen und durch die Furten, meistens nachts. Es kommt keiner durch, und sie geben auf.",
-      "events": [
-        "caesar-at-geneva",
-        "rhone-crossing-fails"
-      ],
-      "questions": [
+        },
         {
           "ask": "Kommen sie über die Rhone?",
           "facts": [
@@ -108,8 +97,8 @@
     {
       "id": "die-grenze",
       "title": "Die Grenze",
-      "minutes": 2,
-      "tells": "Der Häduer Dumnorix hat eine Helvetierin zur Frau und öffnet ihnen den schmalen Weg. Jetzt müssen sie nicht mehr durch Caesars Provinz. Caesar holt trotzdem fünf Legionen über die Alpen. Labienus hält solange die Mauer. Caesars Grund: Solche Nachbarn seien eine Gefahr für die Provinz, und Roms Freunde rufen um Hilfe. Rückblende: ein Mann, den seine Gläubiger nicht abreisen lassen. Und Gallien, das er sich ausgesucht hat, weil es Triumphe verspricht, sagt Sueton.",
+      "minutes": 1.75,
+      "tells": "Dumnorix, ein Häduer mit einer Helvetierin zur Frau, öffnet ihnen den schmalen Weg. Er will König werden und möglichst viele Stämme an sich binden. Jetzt müssen sie nicht mehr durch die römische Provinz. Gerade jetzt holt Caesar fünf Legionen über die Alpen. Labienus hält solange den Wall. Caesars Grund: Ein so feindliches Volk wäre ein gefährlicher Nachbar der Provinz, und Roms Freunde rufen um Hilfe. Nach Sueton sucht er Triumphe. Vor Spanien hielten ihn noch seine Gläubiger fest.",
       "events": [
         "dumnorix-wins-the-sequani",
         "caesar-goes-after-them",
@@ -135,10 +124,11 @@
     {
       "id": "der-fluss",
       "title": "Der Fluss",
-      "minutes": 2,
-      "tells": "Seit zwanzig Tagen setzen sie über, auf Flößen. Drei Viertel sind drüben. Das letzte Viertel steht noch am Ufer, mit allem Gepäck. In der Nacht brechen drei Legionen auf und überfallen sie. Wer kann, flieht in den Wald. Es sind die Tiguriner. Zur Zeit der Väter haben sie einen römischen Konsul getötet, und in derselben Schlacht den Großvater von Caesars Schwiegervater.",
+      "minutes": 2.5,
+      "tells": "Seit zwanzig Tagen setzen die Helvetier über. Drei Viertel sind drüben, das letzte Viertel ist allein. Nach Mitternacht brechen drei Legionen auf und überfallen es. Wer kann, flieht in den Wald. Erst jetzt erfährt der Zuschauer, wer da lag: die Tiguriner, die einst einen Konsul getötet und sein Heer unter das Joch geschickt haben. Auch der Großvater von Caesars Schwiegervater fiel damals. Caesar ist an einem Tag über dem Fluss, und erschrocken schicken die Helvetier Divico, der sie im alten Krieg geführt hat. Sein Angebot: Frieden, und sie ziehen dorthin, wo Caesar sie haben will. Seine Warnung: Denk daran, wie es Rom damals erging. Caesar verlangt Geiseln. Divico: Wir nehmen Geiseln, wir geben keine. Er geht.",
       "events": [
-        "saone-attack"
+        "saone-attack",
+        "divico-meets-caesar"
       ],
       "questions": [
         {
@@ -150,18 +140,7 @@
             "plutarch-labienus-at-the-saone",
             "appian-labienus-at-the-saone"
           ]
-        }
-      ]
-    },
-    {
-      "id": "der-alte-mann",
-      "title": "Der alte Mann",
-      "minutes": 1.25,
-      "tells": "Divico hat die Helvetier im alten Krieg geführt. Er bietet Frieden: Sag uns, wo wir leben sollen. Und er erinnert Caesar daran, wie es Rom im alten Krieg erging. Caesar verlangt Geiseln. Divico: Wir nehmen Geiseln, wir geben keine. Er geht.",
-      "events": [
-        "divico-meets-caesar"
-      ],
-      "questions": [
+        },
         {
           "ask": "Warum scheitert der Frieden?",
           "facts": [
@@ -175,8 +154,8 @@
     {
       "id": "das-brot",
       "title": "Das Brot",
-      "minutes": 1.75,
-      "tells": "Fünfzehn Tage lang, nie mehr als sechs Meilen Abstand. Caesar greift nicht an. Sein Getreide liegt auf Schiffen, und die Helvetier ziehen vom Fluss weg. Er braucht das Korn der Häduer. Es kommt nicht. Morgen, sagen sie, morgen. Einer hält es zurück und verrät dem Feind, was im Lager geplant wird, erfährt Caesar. Es ist Dumnorix, und er führt Reiter in Caesars Heer. Sein Bruder Diviciacus weint und bittet für ihn. Caesar verzeiht und lässt ihn bewachen.",
+      "minutes": 1.5,
+      "tells": "Caesars Reiter, viertausend Mann, werden nach seinen Angaben von fünfhundert geschlagen. Er greift nicht an und folgt nur, etwa fünfzehn Tage lang, mit höchstens sechs Meilen Abstand. Das Getreide auf den Feldern ist nicht reif, und die Schiffe mit dem Vorrat helfen nicht, weil die Helvetier den Fluss verlassen. Er braucht das Getreide der Häduer, und sie vertrösten ihn Tag für Tag. Dumnorix hält es zurück, erfährt Caesar. In einem halben Satz: Seinem Bruder zuliebe bleibt er ohne Strafe.",
       "events": [
         "fifteen-days-march",
         "dumnorix-found-out"
@@ -198,7 +177,7 @@
       "id": "der-berg",
       "title": "Der Berg",
       "minutes": 2,
-      "tells": "Labienus steigt in der Nacht mit zwei Legionen auf den Gipfel. Caesar kommt von vorn. Im ersten Licht ist die Falle zu, und im Lager hat es keiner gemerkt. Considius kommt im Galopp: Oben stehen Gallier!. Caesar weicht zurück. Labienus wartet oben, wie befohlen, auf ein Heer, das nicht kommt. Unten bricht das Lager auf und zieht davon.",
+      "tells": "Caesars Plan: Labienus steigt mit zwei Legionen auf den Gipfel und wartet, bis er Caesars Truppen nahe am Lager sieht. Dann soll der Angriff von allen Seiten zugleich kommen. Im ersten Licht ist die Falle fast zu. Die Helvetier haben nichts bemerkt. Considius meldet, oben stehe der Feind. Caesar weicht auf einen Hügel aus. Labienus wartet oben, wie befohlen. Unten brechen die Helvetier ihr Lager ab und ziehen davon. Spät am Tag erfährt Caesar, dass oben die eigenen Leute standen. In seinem Buch trägt Considius die Schuld.",
       "events": [
         "the-lost-morning"
       ],
@@ -215,8 +194,8 @@
     {
       "id": "die-wende",
       "title": "Die Wende",
-      "minutes": 1,
-      "tells": "Was tust du? Weiter hinterher mit Brot für zwei Tage, oder abdrehen und sie laufen lassen?. Caesar dreht ab nach Bibracte, in die reichste Stadt der Häduer. Entlaufene verraten es. Die Helvetier könnten jetzt gehen, aber sie drehen um.",
+      "minutes": 3,
+      "tells": "Caesars Wahl: Weiter hinterher und bald ohne Getreide, oder abdrehen und den Feind ziehen lassen. Er entscheidet sich für das Brot und dreht ab nach Bibracte, in die reichste Stadt der Häduer. Entlaufene bringen den Helvetiern die Nachricht. Jetzt haben sie die Wahl. Sie kehren um und greifen an. Caesar nennt zwei mögliche Gründe: Sie halten seinen Abzug für Angst, oder sie hoffen, ihn vom Getreide abzuschneiden. Was auf dem Spiel steht: Hinter den Helvetiern liegt ein verbranntes Land, und an den Wagen sind ihre Familien. Caesar steht außerhalb seiner Provinz und braucht Getreide. Caesars Aufstellung: Die Reiter sollen den Feind aufhalten. Vier erfahrene Legionen stehen in drei Linien am Hang, die zwei neuen und die Hilfstruppen oben beim Gepäck. Die Aufstellung der Helvetier: Sie bringen ihre Wagen an einen Ort, werfen die Reiter zurück und rücken in dichter Schlachtreihe den Hang hinauf. Warum das so ist, nur als Vermutung: Der Hang gibt den Speeren Wucht, den neuen Legionen traut Caesar wohl noch wenig zu, und die dichte Reihe soll wohl durchbrechen.",
       "events": [
         "caesar-turns-to-bibracte"
       ],
@@ -225,7 +204,8 @@
           "ask": "Wer jagt hier wen?",
           "facts": [
             "two-days-of-bread-left",
-            "helvetii-turn-and-follow"
+            "helvetii-turn-and-follow",
+            "roman-line-on-the-slope"
           ]
         }
       ]
@@ -233,8 +213,8 @@
     {
       "id": "der-hang",
       "title": "Der Hang",
-      "minutes": 2,
-      "tells": "Vier erfahrene Legionen am Hang, die zwei neuen ganz oben. Caesar schickt sein Pferd weg, dann alle anderen. Hier reitet keiner davon. Die Speere nageln die Schilde aneinander. Viele Gallier werfen sie weg und kämpfen ohne Schutz. Die Helvetier weichen auf den nächsten Hügel, und die Römer gehen nach. Da kommt das Ende des Zuges an, fünfzehntausend Mann nach Caesars Zählung, und fällt ihnen in die Seite. Die Römer kämpfen nach zwei Seiten zugleich.",
+      "minutes": 3.25,
+      "tells": "Die Mitte: Speere von oben heften die Schilde aneinander. Viele werfen sie weg und kämpfen ohne Schutz. Die dichte Reihe zerbricht, die Helvetier weichen auf eine Anhöhe, die Römer folgen. Der Sieg scheint nah. Die offene Seite: Erst jetzt kommt das Ende des Zuges an, Boier und Tulinger, nach Caesars Zählung fünfzehntausend Mann, und greift die Römer von der Seite an. Als die Helvetier auf der Anhöhe das sehen, greifen sie wieder an. Caesars Heer droht umfasst zu werden. Die Rettung sind die drei Linien: Zwei halten nach vorn, die dritte dreht sich zur Seite.",
       "events": [
         "battle-near-bibracte"
       ],
@@ -255,8 +235,8 @@
     {
       "id": "die-wagen",
       "title": "Die Wagen",
-      "minutes": 1.5,
-      "tells": "Die letzte Stellung ist ein Wall aus Wagen. Speere kommen zwischen den Rädern hervor. In diesen Wagen sind sie mit allem losgezogen, was sie hatten. Bei Plutarch kämpfen hier auch Frauen und Kinder, und sie sterben mit. Caesar schreibt an dieser Stelle davon kein Wort. Er nennt auch keine Zahl der eigenen Toten. Nur, dass sein Heer drei Tage nicht weiterkann.",
+      "minutes": 1.25,
+      "tells": "Die Wagen stehen wie ein Wall. Geschosse kommen von oben und zwischen den Rädern hindurch. Bei Plutarch kämpfen hier auch die Frauen und Kinder und sterben mit. Caesar schreibt davon kein Wort, und er nennt auch keine Zahl der eigenen Toten. Nur, dass sein Heer drei Tage nicht folgen kann.",
       "events": [
         "battle-near-bibracte"
       ],
@@ -275,10 +255,12 @@
     {
       "id": "die-liste",
       "title": "Die Liste",
-      "minutes": 1.5,
-      "tells": "Ohne Brot kommen sie nicht weit. Sie werfen sich Caesar vor die Füße, und er verlangt wieder Geiseln. Im Lager liegen Listen in griechischer Schrift, Name für Name. Caesar nennt 368.000 Menschen, die losgezogen sind. Nach Hause kommen 110.000. Nicht alle, die fehlen, sind tot: Die Boier bleiben bei den Häduern. Sechstausend fliehen, und Caesar behandelt sie „als Feinde“. Was das heißt, schreibt er nicht. Die anderen müssen wieder aufbauen, was sie selbst verbrannt haben.",
+      "minutes": 1.75,
+      "tells": "Ohne Hilfe müssen sie aufgeben, und jetzt bekommt Caesar die Geiseln, die Divico verweigert hat. In ihrem Lager liegen Listen: 368.000 Menschen, nennt Caesar. Gezählt werden bei der Heimkehr 110.000. Nicht alle, die fehlen, sind tot: Die Boier bleiben bei den Häduern. Sechstausend fliehen und werden „als Feinde“ behandelt. Die anderen müssen aufbauen, was sie selbst verbrannt haben. Caesar will das Land nicht leer lassen, weil sonst die Germanen kämen. Warum dieser Krieg? Drei Antworten, und eine steht im Buch des Siegers, dem schon Asinius Pollio nicht ganz traute. Die neue Gefahr: Anführer aus fast ganz Gallien bitten um Hilfe gegen Ariovist, einen König der Germanen, der ihnen das Land nimmt.",
       "events": [
-        "helvetii-give-up"
+        "helvetii-give-up",
+        "gauls-come-to-caesar",
+        "ariovistus-named-friend"
       ],
       "questions": [
         {
@@ -297,19 +279,7 @@
             "dio-gaul-was-quiet",
             "suetonius-gaul-for-triumphs"
           ]
-        }
-      ]
-    },
-    {
-      "id": "der-naechste",
-      "title": "Der Nächste",
-      "minutes": 0.75,
-      "tells": "Die Anführer Galliens kommen, um zu gratulieren. Dann liegen sie weinend vor ihm. Ein König der Germanen sitzt in ihrem Land: Ariovist. Hilft Caesar nicht, sagt Diviciacus, dann müssen alle Gallier auswandern wie die Helvetier.",
-      "events": [
-        "gauls-come-to-caesar",
-        "ariovistus-named-friend"
-      ],
-      "questions": [
+        },
         {
           "ask": "Was wollen die Gallier von Caesar?",
           "facts": [
