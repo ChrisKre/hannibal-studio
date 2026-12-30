@@ -10,9 +10,9 @@
 
 | No. | Idea | Field | Effort | Risk | State |
 |---|---|---|---|---|---|
-| 1 | [What the general could see](#1-what-the-general-could-see) | Storytelling, maps | M | Low | **Tested** 30 Dec 2026, waits for the owner |
-| 2 | [A map measured in days](#2-a-map-measured-in-days) | Maps | M, a film L | Medium | **Tested** 30 Dec 2026, waits for the owner |
-| 3 | [The war as music](#3-the-war-as-music) | Sound | S | High | **Tested** 30 Dec 2026, waits for the owner |
+| 1 | [What the general could see](#1-what-the-general-could-see) | Storytelling, maps | M | Low | **Picked** 30 Dec 2026, issue #803 |
+| 2 | [A map measured in days](#2-a-map-measured-in-days) | Maps | M | Medium | **Picked** 30 Dec 2026 for Hannibal episode 3, issue #807 |
+| 3 | [The war as music](#3-the-war-as-music) | Sound | S | High | **Dropped** 30 Dec 2026 |
 | 4 | [The news arrives late](#4-the-news-arrives-late) | Storytelling | M | Medium | New |
 | 5 | [Solve the pass yourself](#5-solve-the-pass-yourself) | Storytelling | M | Medium | New |
 | 6 | [Bet before you know](#6-bet-before-you-know) | Storytelling | S | Low | New |
@@ -56,17 +56,14 @@
 - **New?** Maps by travel time exist, as studies and web pages, ORBIS among them. I found none in a film on real terrain that changes with the season.
 - **Effort:** M as an effect, L as a film. **Risk:** medium: truth hangs on the speeds. **Licence:** roads [Itiner-e](https://zenodo.org/records/17122148), CC BY 4.0; heights Terrain Tiles, free with credits.
 
-### 3. The war as music
+**Second round, for Hannibal.** The owner wants it only where the Hannibal series can use it. Episode 3 asks why Hannibal marches over land, and its beat `plan-weg` says: "Am einfachsten wäre das mit Schiffen, denn es ginge schneller."
 
-![216 BC and 204 BC](evidence/war.jpg)
+![In kilometres, in days by ship, in days over land](evidence/hannibal-days.jpg)
 
-- **In one sentence:** every event of our collection from 218 to 201 BC sounds once, in story order: 384 events in one minute.
-- **Why a viewer would care:** he hears Cannae and the cities falling away before anyone explains it. An opening, a trailer or a short.
-- **Reuse:** events, places and who holds which city, straight from the database. No one else has that.
-- **Rules:** the event chooses the instrument, north and south the height of the tone, west and east the side, and the more cities Carthage holds the darker the chord underneath.
-- **What the test showed:** the year of Cannae stands out with 70 events. But **it is partly the sources that sound, not the war:** a year is dense when Livy tells much of it and we have read it. The clip says so.
-- **Unproven:** whether it is good to listen to. An agent made it and measured it, and cannot hear it. 266 of the 384 events have no place yet and only tick.
-- **Effort:** S. **Risk:** high: it may be a toy. **Licence:** every tone is made by our code.
+- **What the clip shows:** by ship Italy jumps close to New Carthage, about 12 days. Then Rome's ships fill the sea, and Italy lies five months away. A green ring keeps the 12 days in view. The voice speaks the sentences of the script as they are.
+- **Where the numbers come from:** Scipio's fleet came from Pisa to the mouth of the Rhone on the fifth day (Polybius 3.41, fact `scipio-lands-at-massalia`): some 480 km along the coast, so about 100 km a day. The whole march took five months (Polybius 3.56, fact `fifteen-days-over-the-alps`); the second map is set so that the plain of the Po lies there.
+- **Still a guess:** that a large army with horses and elephants would sail as fast as Scipio's sixty ships; the day of loading; where Hannibal would have landed (Genoa here). The two maps compare sailing without a fight with a march full of fights: without them the model needs about two months at 20 km a day. The crossing of the Rhone and the pass are disputed.
+- **Repaired:** no coast folds over itself any more. The price: some places are drawn up to a day too far out in the first map, and Pisa a week in the second.
 
 ## New
 
@@ -160,4 +157,19 @@
 
 ## Dropped
 
-None yet. What the owner drops stays here with his reason, so that it does not come back.
+What the owner drops stays here, so that it does not come back.
+
+### 3. The war as music
+
+Dropped by the owner on 30 December 2026, after the clip. No reason given.
+
+![216 BC and 204 BC](evidence/war.jpg)
+
+- **In one sentence:** every event of our collection from 218 to 201 BC sounds once, in story order: 384 events in one minute.
+- **Why a viewer would care:** he hears Cannae and the cities falling away before anyone explains it. An opening, a trailer or a short.
+- **Reuse:** events, places and who holds which city, straight from the database. No one else has that.
+- **Rules:** the event chooses the instrument, north and south the height of the tone, west and east the side, and the more cities Carthage holds the darker the chord underneath.
+- **What the test showed:** the year of Cannae stands out with 70 events. But **it is partly the sources that sound, not the war:** a year is dense when Livy tells much of it and we have read it. The clip says so.
+- **Unproven:** whether it is good to listen to. An agent made it and measured it, and cannot hear it. 266 of the 384 events have no place yet and only tick.
+- **Effort:** S. **Risk:** high: it may be a toy. **Licence:** every tone is made by our code.
+
