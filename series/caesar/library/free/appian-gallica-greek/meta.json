@@ -1,0 +1,32 @@
+{
+  "author": "Appian",
+  "title": "Roman History: The Gallic History (fragments)",
+  "translator": "none (Greek text)",
+  "edition": "ed. Ludwig Mendelssohn, Teubner, Leipzig, 1879. Perseus Digital Library, canonical-greekLit tlg0551.tlg005.perseus-grc2",
+  "language": "grc",
+  "licence": "Greek text of 1879: public domain. Perseus encoding: CC BY-SA 4.0. Credit the Perseus Digital Library with a link to https://www.perseus.tufts.edu/ and to the GitHub source file.",
+  "url": "https://www.perseus.tufts.edu/",
+  "download": {
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/8375d5b7f542fd28790d05895c380d9c2620ca9d/data/tlg0551/tlg005/tlg0551.tlg005.perseus-grc2.xml",
+    "format": "perseus-tei",
+    "unit": "fragment",
+    "book": 0,
+    "chapters": [
+      1,
+      1
+    ],
+    "more": [
+      {
+        "book": 0,
+        "chapters": [
+          15,
+          21
+        ]
+      }
+    ],
+    "sha256": "9d88ae327900f4dfd869229fb0f4d92a29d9bf35aa60dc59615d3333d5e02ad7"
+  },
+  "notes": [
+    "Only the fragments on Caesar's war: 1 and 15-21."
+  ]
+}

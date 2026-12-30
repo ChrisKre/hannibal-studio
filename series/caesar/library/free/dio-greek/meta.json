@@ -1,0 +1,38 @@
+{
+  "author": "Cassius Dio",
+  "title": "Roman History, books 38-40",
+  "translator": "none (Greek text)",
+  "edition": "Greek text of the Loeb edition by Earnest Cary, 1914. Perseus Digital Library, canonical-greekLit tlg0385.tlg001.perseus-grc2",
+  "language": "grc",
+  "licence": "Greek text of 1914: public domain. Cary's English translation is not used: the year of Cary's death was not found. Perseus encoding: CC BY-SA 4.0. Credit the Perseus Digital Library with a link to https://www.perseus.tufts.edu/ and to the GitHub source file.",
+  "url": "https://www.perseus.tufts.edu/",
+  "download": {
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/8375d5b7f542fd28790d05895c380d9c2620ca9d/data/tlg0385/tlg001/tlg0385.tlg001.perseus-grc2.xml",
+    "format": "perseus-tei",
+    "book": 38,
+    "chapters": [
+      1,
+      50
+    ],
+    "more": [
+      {
+        "book": 39,
+        "chapters": [
+          1,
+          65
+        ]
+      },
+      {
+        "book": 40,
+        "chapters": [
+          1,
+          66
+        ]
+      }
+    ],
+    "sha256": "7a9e007cf019304fdd13473095763192df4487c8be060226fa44b505bfb3f383"
+  },
+  "notes": [
+    "The English translation by H. B. Foster (died 1906) is in dio-foster."
+  ]
+}

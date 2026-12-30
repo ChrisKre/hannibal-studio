@@ -22,6 +22,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Questionable is a fact with a rival, one that rests on a single modern book, one the verifier ever doubted, one read by text recognition, and an interpretation. [6 Dec][6g]
 - A modern historian's view is told as his reading. [6 Dec][6g]
 - Ancient writers are named aloud only where they disagree; all sources stand on the page of sources. [29 Dec][29w]
+- **Caesar series: Caesar is witness of his own war.** Places, marches and units are told plainly; motives, blame, praise and the numbers of enemies and dead always with his name. His silences are told, and later writers who agree are no proof. This goes before the rule above in that series. [30 Dec][30e]
 - Drafts may use facts that are not approved, and invented test content, marked everywhere. A published film may not. [6 Dec][6a] [6 Dec][6f]
 - Events stand above facts and carry who, where and when. An ancient place on today's map is a claim of its own, with how sure it is. [7 Dec][7a]
 - Facts are small files in git; the index for questions is rebuilt from them. [7 Dec][7a] [5 Dec][5a]
@@ -179,6 +180,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 [30c]: decisions/2026-12.md#30-december-2026-1102-the-place-names-episode-is-told-with-road-signs-at-night
 [30b]: decisions/2026-12.md#30-december-2026-1029-the-data-series-chooses-its-look-per-video
 [30a]: decisions/2026-12.md#30-december-2026-0716-hannibals-folders-stay-where-they-are
+[30e]: decisions/2026-12.md#30-december-2026-1109-five-rules-for-caesar-as-witness-of-his-own-war
 [28n]: decisions/2026-12.md#28-december-2026-2334-commanders-on-the-map-over-time
 [29size]: decisions/2026-12.md#29-december-2026-2218-one-man-stands-for-500
 [29march]: decisions/2026-12.md#29-december-2026-2018-armies-march-as-one-column
