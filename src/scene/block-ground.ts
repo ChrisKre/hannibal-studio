@@ -228,17 +228,27 @@ function riverField(stage: Stage, rivers: Rivers): NonNullable<BlockGround["map"
       const len = dx * dx + dy * dy || 1;
       const [i0, i1] = [Math.min(ax, bx), Math.max(ax, bx)].map((x) => Math.floor((x - west) / cell)) as [number, number];
       const [j0, j1] = [Math.max(ay, by), Math.min(ay, by)].map((y) => Math.floor((north - y) / cell)) as [number, number];
-      for (let j = Math.max(0, j0 - reach); j <= Math.min(h - 1, j1 + reach); j++)
-        for (let i = Math.max(0, i0 - reach); i <= Math.min(w - 1, i1 + reach); i++) {
-          const [x, y] = [west + (i + 0.5) * cell, north - (j + 0.5) * cell];
-          const u = clamp(((x - ax) * dx + (y - ay) * dy) / len);
-          const d = Math.hypot(x - ax - u * dx, y - ay - u * dy);
+      const wide = 5000 * s;
+      const [iFrom, iTo, jTo] = [Math.max(0, i0 - reach), Math.min(w - 1, i1 + reach), Math.min(h - 1, j1 + reach)];
+      for (let j = Math.max(0, j0 - reach); j <= jTo; j++) {
+        const y = north - (j + 0.5) * cell;
+        for (let i = iFrom; i <= iTo; i++) {
+          const x = west + (i + 0.5) * cell;
+          const t = ((x - ax) * dx + (y - ay) * dy) / len;
+          const u = t < 0 ? 0 : t > 1 ? 1 : t;
+          const ex = x - ax - u * dx;
+          const ey = y - ay - u * dy;
           const o = j * w + i;
-          if (d - 5000 * s >= best[o]!) continue;
-          best[o] = d - 5000 * s;
+          // Most cells already have a nearer river: ruled out without the root, which is most of the work on a large stage.
+          const most = best[o]! + wide;
+          if (most <= 0 || ex * ex + ey * ey > most * most * 1.000001) continue;
+          const d = Math.hypot(ex, ey);
+          if (d - wide >= best[o]!) continue;
+          best[o] = d - wide;
           river[o] = d;
           size[o] = s;
         }
+      }
     }
   return { river, size };
 }
