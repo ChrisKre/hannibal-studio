@@ -1,4 +1,7 @@
 {
   "kind": "people",
-  "name": "the Iberians"
+  "name": "the Iberians",
+  "facts": [
+    "goldsworthy-spanish-swords"
+  ]
 }

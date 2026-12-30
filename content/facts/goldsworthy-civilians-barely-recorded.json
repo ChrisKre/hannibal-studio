@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says many civilians were massacred when an army stormed a town, and that others were killed by raiding bands or enslaved; the evidence is poor, but he assumes that very many more died of hunger or disease",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p12"
+    }
+  ],
+  "when": "264-146 BC",
+  "hook": "The dead of these wars were not only soldiers",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "a98769a79e160afe4527230143d7a5c2e517c28a38d2b69d10acbb159a418b09"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "claim": "Goldsworthy says the highest officers of Carthage in the third century were two suffetes, elected each year, who held supreme civil and religious power but did not command armies; generals were appointed separately, by whom is not clear, and usually kept their command until replaced or for a whole war",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p30"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p35"
+    }
+  ],
+  "when": "3rd century BC",
+  "hook": "Carthage kept its highest office apart from command in war",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "914abb4383c5b52c5844f00b78683a24fe019341880b6a0069f1ce594bb69752"
+  }
+}

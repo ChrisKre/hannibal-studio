@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy shows how Livy could misread Polybius: at Cynoscephalae in 197 Polybius has the Macedonians lower their pikes to fight, but Livy misunderstood the Greek and has them drop the pikes and draw their swords",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p22"
+    }
+  ],
+  "when": "197 BC",
+  "hook": "A mistake in translation changed how a battle was told",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "80c4d2816808f69ec685c98cf8775a8f2b033214cefea305615fd8fdc157c412"
+  }
+}

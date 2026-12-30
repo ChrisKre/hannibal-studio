@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy warns that the numbers in even the most reliable sources must be treated with caution, because numbers, Roman numerals above all, were among the easiest things to get wrong when manuscripts were copied by hand over the centuries",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p24"
+    }
+  ],
+  "when": "antiquity",
+  "hook": "A copyist's slip can change the size of an army",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "11ba8d938837acd966b77d170b9acb4498e8b5da3902a0a5091ab3889e6a9fe0"
+  }
+}

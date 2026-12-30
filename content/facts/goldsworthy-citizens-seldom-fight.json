@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Carthage, with its very small citizen body, early gave up relying on citizens for most of its armies, because it did not want to risk heavy losses among them; they had to serve only against a direct threat to the city itself, and then fought poorly, probably from lack of experience",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p31"
+    }
+  ],
+  "when": "before 264 BC and after",
+  "hook": "Why Carthage let others do most of its fighting",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "378ad013a963cac99da2aef52a9cc395f0540d572cabb2174934e9b7a44491c8"
+  }
+}

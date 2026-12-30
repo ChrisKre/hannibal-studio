@@ -1,0 +1,19 @@
+{
+  "claim": "Goldsworthy says Polybius' closeness to Scipio Aemilianus led him to paint the part played by Aemilianus' relatives very favourably, among them Scipio Africanus, Africanus' father and Aemilius Paullus, the consul killed at Cannae",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p20"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p21"
+    }
+  ],
+  "when": "2nd century BC",
+  "hook": "One of our best witnesses was a friend of the family",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "98f70426a519910e67fc3a5d422e86dd99487c7b5b5548636aac7c730d9095be"
+  }
+}

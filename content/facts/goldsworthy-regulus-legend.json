@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy counts Regulus among the figures so quickly surrounded by myth that the truth is hard to know: tales told that Carthage bound the captured Roman by oath and sent him to Rome to urge peace, that he advised the Senate to fight on, and that he went back to Africa and was tortured to death",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p13"
+    }
+  ],
+  "when": "after 255 BC",
+  "hook": "A Roman hero story that may be a legend",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "16210c8ee35a7edeecd7ca6dbbe83bd2e9cf1c6f1d59fa45e79b3c53d2d1b333"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the Spanish heavy foot carried a long body shield, a heavy throwing spear and a sword, either the short thrusting one that became the model for the Roman gladius or the curved, slashing falcata",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p32"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "The Romans took the pattern of their sword from Spain",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "104ebf656fa3d83c35ff3684aab1744ff384a7545744a84d4ef7c515d1902e9c"
+  }
+}
