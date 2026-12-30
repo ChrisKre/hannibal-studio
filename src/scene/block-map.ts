@@ -258,7 +258,7 @@ export function townsBetween(a: readonly TownStand[], b: readonly TownStand[], u
   ];
 }
 
-/** The houses of a small town, on the land itself; the ground under them is coloured by src/web/blocks.ts. Which stand where is invented, the same for a town each time. */
+/** The houses of a small town, on the land itself; the ground under them is coloured by src/web/block-land.ts. Which stand where is invented, the same for a town each time. */
 export function townParts(on: Footing, t: TownStand): Part[] {
   const T = MAP.town;
   const seed = [...t.id].reduce((n, c) => (n * 31 + c.charCodeAt(0)) % 9973, 7);

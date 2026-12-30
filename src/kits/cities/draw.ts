@@ -58,7 +58,7 @@ export interface CityTools {
   /** A material of the studio with this change, without ink: houses this small would be nothing but lines. */
   toon: (more: (q: Shader) => void) => T.Material;
   noise: string;
-  /** The ground's uniforms: noise, holes, and the towns' ground and light (src/web/blocks.ts). */
+  /** The ground's uniforms: noise, holes, and the towns' ground and light (src/web/block-land.ts). */
   U: Uniforms;
 }
 interface Standing {
@@ -212,7 +212,7 @@ export class CityModels {
     o.setColorAt(0, new T.Color());
     o.castShadow = o.receiveShadow = true;
     o.frustumCulled = false;
-    // A fixed sphere keeps the order in which three.js draws (see `many` in src/web/blocks.ts).
+    // A fixed sphere keeps the order in which three.js draws (see `many` in src/web/block-material.ts).
     o.boundingSphere = new T.Sphere();
     this.o.scene.add(o);
     this.shapes.set(shape, o);
