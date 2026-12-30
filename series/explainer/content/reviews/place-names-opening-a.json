@@ -1,0 +1,148 @@
+{
+  "script": "place-names-opening-a",
+  "hash": "310d9be9e2ce5670f0ce53526839038e3a1f69ffbcf32c701ac8c85cd42b311e",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "tor-elf",
+      "n": 1,
+      "text": "Jeden Abend um elf geht an diesem Dorf das Tor zu.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [8]: from 23 Uhr the gate stayed closed; the passage describes this as the standing rule, which carries 'jeden Abend'."
+    },
+    {
+      "beat": "tor-elf",
+      "n": 2,
+      "text": "Es bleibt zu, bis es hell wird.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [8]: the gate stayed closed 'bis zum Morgengrauen'."
+    },
+    {
+      "beat": "tor-zaun",
+      "n": 1,
+      "text": "Dahinter leben rund hundertfünfzig Menschen, an der Elbe, eingeschlossen von einem Zaun.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [8]: 'Die rund 150 Bewohner waren nun vollständig eingeschlossen' after the second fence; [1] and [2] place the village on the bank of the Elbe."
+    },
+    {
+      "beat": "tor-zaun",
+      "n": 2,
+      "text": "Wer nach Hause will, muss seinen Ausweis zeigen.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [8]: residents could enter only 'unter Vorlage ihres Personalausweises'; [1] says papers had to be shown every time."
+    },
+    {
+      "beat": "raum-genug",
+      "n": 1,
+      "text": "Am 8.",
+      "verdict": "supported",
+      "reason": "Fragment of the date completed by the next sentence; rueterberg-planet-wissen [10] gives 8 November 1989 for the meeting."
+    },
+    {
+      "beat": "raum-genug",
+      "n": 2,
+      "text": "November 1989 wollen sie sich das nicht länger gefallen lassen.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [10] gives the date, [12] says 'Man wollte sich nicht länger bevormunden lassen'; the wording is a paraphrase with the same meaning."
+    },
+    {
+      "beat": "raum-offizier",
+      "n": 1,
+      "text": "Neunzig von ihnen kommen zu einer Versammlung.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [10]: '90 Rüterberger' sat down together at the approved Versammlung."
+    },
+    {
+      "beat": "raum-offizier",
+      "n": 2,
+      "text": "Mit ihnen ein höherer Offizier der Grenztruppen und der Chef der Polizei im Kreis.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [10] names 'ein höherer Offizier der Grenztruppen und der Leiter des Volkspolizeikreisamtes'. The representative of the Rat des Kreises is left out, but the sentence does not claim a complete list."
+    },
+    {
+      "beat": "raum-papier",
+      "n": 1,
+      "text": "Dann verteilt ein Mann ein Blatt Papier.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [11]: during the meeting Rasenberger 'verteilte ... ein Papier'. 'Dann' is read as 'in the course of the meeting', 'Blatt Papier' as a plain rendering of 'Papier'."
+    },
+    {
+      "beat": "raum-papier",
+      "n": 2,
+      "text": "Er heißt Hans Rasenberger, er leitet den Dorfklub, und auf dem Blatt steht, was aus diesem Dorf werden soll.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [9] names Hans Rasenberger as 'Leiter des Dorfklubs'; [11] says the paper held his proposal to take early Swiss democracy as the model for Rüterberg, with its own laws."
+    },
+    {
+      "beat": "raum-morgen",
+      "n": 1,
+      "text": "Keiner hier ahnt, was morgen in Berlin passiert.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [12]: 'nicht ahnend, dass bereits am nächsten Tag in Berlin die deutsch-deutsche Grenze geöffnet werden sollte'."
+    },
+    {
+      "beat": "schild-spaeter",
+      "n": 1,
+      "text": "Wie das ausgeht, erzählen wir noch.",
+      "verdict": "supported",
+      "reason": "Pure transition that announces a later part of the story; it states no historical fact."
+    },
+    {
+      "beat": "schild-spaeter",
+      "n": 2,
+      "text": "Aber vorher müssen wir uns das Schild ansehen, das an diesem Dorf steht.",
+      "verdict": "supported",
+      "reason": "Transition that directs attention to the village sign. It presupposes only that the village has a sign and says nothing about its text, date or history; the beat has no passage for the sign itself."
+    },
+    {
+      "beat": "schild-1938",
+      "n": 1,
+      "text": "Denn Rüterberg heißt das Dorf erst seit 1938.",
+      "verdict": "supported",
+      "reason": "lietz-68 [3]: the name was changed to Rüterberg on 9.9.1938."
+    },
+    {
+      "beat": "schild-1938",
+      "n": 2,
+      "text": "Davor hieß es Wendisch Wehningen.",
+      "verdict": "supported",
+      "reason": "lietz-68 [3]: 'Bis 1938 gab es den Ortsnamen Wendisch Wehningen'."
+    },
+    {
+      "beat": "schild-1938",
+      "n": 3,
+      "text": "Dieser Name ist verschwunden, und niemand hat ihn zurückgeholt.",
+      "verdict": "supported",
+      "reason": "lietz-68 [3]: 'der Name Wendisch Wehningen wurde nicht wieder eingeführt'; 'niemand hat ihn zurückgeholt' says the same."
+    },
+    {
+      "beat": "schild-tausende",
+      "n": 1,
+      "text": "Und er ist nicht der einzige.",
+      "verdict": "supported",
+      "reason": "lietz-48 [6]: thousands of place names were removed, including nine changes in Mecklenburg."
+    },
+    {
+      "beat": "schild-tausende",
+      "n": 2,
+      "text": "Im Osten des Deutschen Reichs verschwinden damals Tausende Ortsnamen.",
+      "verdict": "supported",
+      "reason": "lietz-48 [6]: in the 'östlichen Ländern und Provinzen des Deutschen Reiches' 'Tausende Ortsnamen' fell victim; [3] places the mass renaming in the 1930s."
+    },
+    {
+      "beat": "schild-tausende",
+      "n": 3,
+      "text": "Und mancher Landrat wird ermahnt, das unbedingt geheim zu halten.",
+      "verdict": "supported",
+      "reason": "lietz-53 [3] and [4]: the Regierungspräsident in Frankfurt (Oder) wrote to the Landräte of his district on 24.9.1937 that the measures were 'unbedingt geheim zu halten'. 'Mancher Landrat' fits, as the letter went to one district only."
+    },
+    {
+      "beat": "schild-frage",
+      "n": 1,
+      "text": "Wer hat Angst vor einem Ortsschild?",
+      "verdict": "supported",
+      "reason": "It is phrased as an open question and states no historical fact as true."
+    }
+  ]
+}

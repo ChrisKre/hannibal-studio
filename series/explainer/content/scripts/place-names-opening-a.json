@@ -1,0 +1,84 @@
+{
+  "title": "Vorspann A: Die Nacht in Rüterberg",
+  "language": "de",
+  "beats": [
+    {
+      "id": "tor-elf",
+      "text": "Jeden Abend um elf geht an diesem Dorf das Tor zu. Es bleibt zu, bis es hell wird.",
+      "see": "Night. A metal gate in a high fence, a lamp, the gate falls shut. Sound: river, a dog far off, then metal on metal",
+      "facts": [
+        "rueterberg-fenced-in"
+      ]
+    },
+    {
+      "id": "tor-zaun",
+      "text": "Dahinter leben rund hundertfünfzig Menschen, an der Elbe, eingeschlossen von einem Zaun. Wer nach Hause will, muss seinen Ausweis zeigen.",
+      "see": "The fence, the watchtower, lit windows behind the wire; a hand holds out an identity card. Sound: boots on gravel",
+      "facts": [
+        "rueterberg-fenced-in"
+      ]
+    },
+    {
+      "id": "raum-genug",
+      "text": "Am 8. November 1989 wollen sie sich das nicht länger gefallen lassen.",
+      "see": "The date, typed. Sound: chairs scrape, voices grow",
+      "facts": [
+        "village-republic",
+        "rueterberg-meeting"
+      ]
+    },
+    {
+      "id": "raum-offizier",
+      "text": "Neunzig von ihnen kommen zu einer Versammlung. Mit ihnen ein höherer Offizier der Grenztruppen und der Chef der Polizei im Kreis.",
+      "see": "A village hall from behind, heads and shoulders; two uniform caps on a table. Sound: the voices stop",
+      "facts": [
+        "rueterberg-meeting"
+      ]
+    },
+    {
+      "id": "raum-papier",
+      "text": "Dann verteilt ein Mann ein Blatt Papier. Er heißt Hans Rasenberger, er leitet den Dorfklub, und auf dem Blatt steht, was aus diesem Dorf werden soll.",
+      "see": "A sheet goes from hand to hand; then the real Hans Rasenberger. We never see what the sheet says. Sound: only paper",
+      "facts": [
+        "rueterberg-meeting"
+      ]
+    },
+    {
+      "id": "raum-morgen",
+      "text": "Keiner hier ahnt, was morgen in Berlin passiert.",
+      "see": "The hall in silence, a clock. Two seconds without speech. Sound: the clock",
+      "facts": [
+        "rueterberg-meeting"
+      ]
+    },
+    {
+      "id": "schild-spaeter",
+      "text": "Wie das ausgeht, erzählen wir noch. Aber vorher müssen wir uns das Schild ansehen, das an diesem Dorf steht.",
+      "see": "The camera leaves the hall and stops at the yellow village sign in the dark. Sound: wind",
+      "without_fact": "transition"
+    },
+    {
+      "id": "schild-1938",
+      "text": "Denn Rüterberg heißt das Dorf erst seit 1938. Davor hieß es Wendisch Wehningen. Dieser Name ist verschwunden, und niemand hat ihn zurückgeholt.",
+      "see": "The sign: under the name Rüterberg an older one shines through, Wendisch Wehningen, and goes out. Sound: a lamp dies",
+      "facts": [
+        "rueterberg-was-wendisch-wehningen"
+      ]
+    },
+    {
+      "id": "schild-tausende",
+      "text": "Und er ist nicht der einzige. Im Osten des Deutschen Reichs verschwinden damals Tausende Ortsnamen. Und mancher Landrat wird ermahnt, das unbedingt geheim zu halten.",
+      "see": "From the one sign up to the night map; lamp after lamp goes out. Sound: switches, faster and faster, then nothing",
+      "facts": [
+        "renamed-in-the-reich",
+        "renaming-kept-secret"
+      ]
+    },
+    {
+      "id": "schild-frage",
+      "text": "Wer hat Angst vor einem Ortsschild?",
+      "see": "One sign alone in the dark. Three seconds without speech, then the title",
+      "without_fact": "question"
+    }
+  ]
+}
