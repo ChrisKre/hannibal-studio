@@ -1,0 +1,22 @@
+{
+  "author": "Strabo",
+  "title": "Geography, book 4 (Gaul, Britain, the Alps)",
+  "translator": "H. C. Hamilton and W. Falconer",
+  "edition": "The Geography of Strabo, vol. I, Henry G. Bohn, London, 1854. Perseus Digital Library, canonical-greekLit tlg0099.tlg001.perseus-eng4",
+  "language": "en",
+  "licence": "Public domain: published 1854-1857. William Falconer died in 1885 (Penn Online Books Page). The year of Hamilton's death was not looked up; the edition is more than 165 years old. Perseus encoding: CC BY-SA 4.0. Credit the Perseus Digital Library with a link to https://www.perseus.tufts.edu/ and to the GitHub source file.",
+  "url": "https://www.perseus.tufts.edu/",
+  "download": {
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/6d5136fa5a7b50578a054e2217be0cab6badc935/data/tlg0099/tlg001/tlg0099.tlg001.perseus-eng4.xml",
+    "format": "perseus-tei",
+    "book": 4,
+    "chapters": [
+      1,
+      6
+    ],
+    "sha256": "2cbb3f2fc0337d82649258b8d3ea00169970e4ea8d7b89b4b84363f8bfd282dd"
+  },
+  "notes": [
+    "An old translation: check every weighty word against the Greek. The Perseus file has scanning mistakes, such as \"NE3T\" for \"Next\" in 4.3. Jones's newer one (Loeb, 1923) is in the Hannibal library for 4.6 only."
+  ]
+}

@@ -7,7 +7,7 @@ import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "nod
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { afterEach, test } from "node:test";
-import { lacusCurtius, perseusTei } from "../src/library/extract.ts";
+import { gutenbergDio, lacusCurtius, perseusTei } from "../src/library/extract.ts";
 import { cachePath, rebuild } from "../src/library/fetch.ts";
 
 const made: string[] = [];
@@ -74,6 +74,13 @@ test("Perseus TEI: letters, with the book in the number or above it, and fragmen
   const fragments = div("fragment", "IX", "<p>Nine.</p>") + div("fragment", "XVIII", "<p>Eighteen.</p>") + div("fragment", "XXI", "<p>More.</p>");
   assert.deepEqual([...perseusTei(fragments, 0, 9, 18, "fragment")], [[9, "Nine.\n"], [18, "Eighteen.\n"]]);
   assert.equal(perseusTei(fragments, 0, 9, 18).size, 0);
+});
+
+test("Gutenberg's Dio: chapters by book, without dates, footnote numbers and the contents before the next book", () => {
+  const txt = "(_BOOK 38, X_.)\r\n\r\n[B.C. 59 (_a.u._ 695)]\r\n\r\n[-1-] Fictus[29] went\r\nhome. [-2-]He _slept_.\r\n\r\nDIO'S ROMAN HISTORY\r\n\r\n39\r\n\r\nHow it goes on (chapters 1-2).\r\n\r\n(_BOOK 39, X_.)\r\n\r\n[-1-] He woke.\r\n\r\n*** END OF THE EBOOK";
+  assert.deepEqual([...gutenbergDio(txt, 38, 1, 9)], [[1, "Fictus went home.\n"], [2, "He slept.\n"]]);
+  assert.deepEqual([...gutenbergDio(txt, 39, 1, 9)], [[1, "He woke.\n"]]);
+  assert.equal(gutenbergDio(txt, 40, 1, 9).size, 0);
 });
 
 test("a free document is rebuilt from its recorded download, and a changed download is refused", async () => {

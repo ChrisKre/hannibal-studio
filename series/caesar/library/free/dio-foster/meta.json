@@ -1,0 +1,39 @@
+{
+  "author": "Cassius Dio",
+  "title": "Roman History, books 38-40",
+  "translator": "Herbert Baldwin Foster",
+  "edition": "Dio's Rome, vol. II, Pafraets Book Company, Troy, New York, 1905. Project Gutenberg eBook 11607",
+  "language": "en",
+  "licence": "Public domain: published 1905, H. B. Foster died in 1906 (Penn Online Books Page), more than 70 years ago. Project Gutenberg marks the eBook as free of copyright in the US.",
+  "url": "https://www.gutenberg.org/ebooks/11607",
+  "download": {
+    "url": "https://www.gutenberg.org/cache/epub/11607/pg11607.txt",
+    "format": "gutenberg-dio",
+    "book": 38,
+    "chapters": [
+      1,
+      50
+    ],
+    "more": [
+      {
+        "book": 39,
+        "chapters": [
+          1,
+          65
+        ]
+      },
+      {
+        "book": 40,
+        "chapters": [
+          1,
+          66
+        ]
+      }
+    ],
+    "sha256": "0ecf07a86390fe3c976197dd621601079d95070f65de93ddaf1118336e2d28c1"
+  },
+  "notes": [
+    "Foster follows Boissevain's chapter numbers, like the Greek text in dio-greek, so passages carry the same names.",
+    "Footnotes and the dates in the margin are left out."
+  ]
+}

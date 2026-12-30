@@ -140,3 +140,29 @@ export function perseusTei(xml: string, book: number, from: number, to: number, 
   }
   return out;
 }
+
+/**
+ * H. B. Foster's Cassius Dio at Project Gutenberg, in plain text (`Dio's Rome`): books start at `(_BOOK 38, …`, chapters at
+ * `[-1-]`, often in the middle of a paragraph. Dates in the margin, footnote numbers and the contents before each book are
+ * the translator's or the publisher's and are dropped.
+ */
+export function gutenbergDio(txt: string, book: number, from: number, to: number): Chapters {
+  const out: Chapters = new Map();
+  const text = txt.replace(/\r\n/g, "\n");
+  const start = new RegExp(`^\\(_BOOK ${book}, [^\\n]*$`, "m").exec(text);
+  if (!start) return out;
+  const rest = text.slice(start.index + start[0].length);
+  const end = rest.search(/^\s*DIO'S ROMAN HISTORY\s*$|^\(_BOOK \d|^FOOTNOTES|^\[Footnote|^\*\*\* END OF/m);
+  const body = end < 0 ? rest : rest.slice(0, end);
+  const marks = [...body.matchAll(/\[-(\d+)-\]/g)];
+  for (const [i, m] of marks.entries()) {
+    const n = Number(m[1]);
+    if (n < from || n > to) continue;
+    const words = body
+      .slice(m.index! + m[0].length, marks[i + 1]?.index ?? body.length)
+      .replace(/\[(?:\d+|B\.C\.[^\]]*|_sic_)\]/g, "")
+      .replace(/_/g, "");
+    out.set(n, tidy(words));
+  }
+  return out;
+}
