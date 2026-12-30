@@ -13,6 +13,9 @@
   ],
   "hook": "Rome looks at Messana and sees a bridge to Italy",
   "status": "compared",
+  "disputed_by": [
+    "hoyos-neither-side-wanted-the-first-war"
+  ],
   "compared": {
     "hash": "2ecd2bcde5c650e50399daf233bdd4a0c670cdbebdd066b9a56f20368638d91b"
   }

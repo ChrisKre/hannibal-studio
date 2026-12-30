@@ -14,7 +14,8 @@
   "hook": "Livy writes Saguntum's liberty into the treaty itself",
   "status": "compared",
   "disputed_by": [
-    "ebro-treaty-polybius"
+    "ebro-treaty-polybius",
+    "goldsworthy-saguntum-far-south-of-the-ebro"
   ],
   "compared": {
     "hash": "6583e227d38feb7e6eb925791a6656fbbc5a120cba657507224177dd07f9ce25"

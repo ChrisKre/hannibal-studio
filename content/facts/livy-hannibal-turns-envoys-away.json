@@ -13,6 +13,10 @@
   ],
   "hook": "Rome's envoys land, and Hannibal has no time for them",
   "status": "compared",
+  "disputed_by": [
+    "goldsworthy-second-embassy-rejected",
+    "hoyos-embassy-moved-into-the-siege"
+  ],
   "compared": {
     "hash": "48c0302cd58aaf89a0479b6085e52dbdb464992108095731873ae89ca62d0e0d"
   }

@@ -8,6 +8,9 @@
   ],
   "hook": "Hoyos: two powers stumble into a war neither had planned",
   "status": "compared",
+  "disputed_by": [
+    "polybius-rome-fears-a-bridge-to-italy"
+  ],
   "compared": {
     "hash": "041f2052f8353110a88598fd52da57ac9e0022335c585ccc66e02998536d823f"
   }

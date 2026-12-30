@@ -8,6 +8,9 @@
   ],
   "hook": "Which Fabius carried war in the folds of his toga?",
   "status": "compared",
+  "disputed_by": [
+    "livy-five-old-envoys"
+  ],
   "compared": {
     "hash": "014d762089937b83836c9a0340ad4bcf22a81ab04eefc0a02c6b236df07aa543"
   }

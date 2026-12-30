@@ -21,6 +21,9 @@
   ],
   "hook": "Rome wants to settle Illyria first, and Hannibal is quicker",
   "status": "compared",
+  "disputed_by": [
+    "hoyos-senate-deadlocked"
+  ],
   "compared": {
     "hash": "68a34ea7454bcdaa913e1dd014593974fa0c067f4ff709345d7fc9a032fa4fb4"
   }
