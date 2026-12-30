@@ -1,0 +1,8 @@
+{
+  "event": "carthage-pays-with-bad-silver",
+  "hash": "ffdf704b854ceb918c3d7a01a8d8ed181ca87138365a7fc4e6861e98bb76d8d7",
+  "verdict": "supported",
+  "reason": "Mastering the West c12.4 states the year 199 and has the silver delivered to Rome, where the envoys borrowed to cover the shortfall.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

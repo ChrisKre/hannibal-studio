@@ -1,0 +1,14 @@
+{
+  "claim": "Livy adds that 4,000 Roman captives were freed from Hasdrubal's camp after the Metaurus; Hoyos cannot see where Hasdrubal could have captured so many, since he had taken no towns and fought no battle before, and thinks it may be propaganda",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c10.5"
+    }
+  ],
+  "hook": "Where did Hasdrubal's prisoners come from?",
+  "status": "compared",
+  "compared": {
+    "hash": "459b2daa506f16b6a0cd62b19014d2f7f08eebdea40a137be0999689d57873b0"
+  }
+}

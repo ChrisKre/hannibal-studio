@@ -1,8 +1,8 @@
 {
   "event": "sardinia-ceded",
-  "hash": "2a69075b750941a9b6fc5d310aab119f0193d7fca9233611bb16bad1edee427d",
+  "hash": "5ff8c5366b1c578fcce6e3e070b2674a02f950326a394e616d891c295daa69c6",
   "verdict": "supported",
-  "reason": "Greek 1.88 [8]-[12] and Shuckburgh 3.27 name Sardinia as the island given up. The guessed 238-237 fits 3.27 ('at the end of the Mercenary war'), and Hoyos c4.1 places it just after the war ended in early 237.",
+  "reason": "Polybius 1.88 (Greek and English) and 3.27 give the Roman war vote and the surrender of Sardinia; the guessed 238-237 fits both Hoyos passages.",
   "by": "fact-verifier",
-  "date": "2026-12-08"
+  "date": "2026-12-30"
 }

@@ -1,8 +1,8 @@
 {
   "event": "sophoniba-dies",
-  "hash": "9fb386fad0a552126c406b838c6cb5bb382f10fc34c6c1bd02e48290e230cbdf",
+  "hash": "4e029b46e08535ee915953922687d2a063baa1d486b869ef93f9b3efb5ace05e",
   "verdict": "supported",
-  "reason": "Livy 30.12.20-21 tells the marriage and 30.15.4-8 the poison sent and drunk; the year is marked guessed and nothing contradicts it.",
+  "reason": "Livy 30.12 tells the wedding and 30.15 the poison; the guessed year 203 fits the sequence in Mastering the West c11.2.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-30"
 }

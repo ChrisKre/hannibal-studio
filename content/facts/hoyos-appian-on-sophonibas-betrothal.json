@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos reports Appian's story that Sophoniba was first betrothed to Masinissa and that Carthage married her to Syphax while father and bridegroom were in Spain; he grants that the betrothal may be right but not the secret marriage, because Livy has her father arrange it in 204",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c11.1"
+    }
+  ],
+  "hook": "Had Sophoniba been promised to Masinissa before?",
+  "status": "compared",
+  "compared": {
+    "hash": "c02b228fbb1e88e7c5bb4bddd05f2638405e0c5a94b6a1e477a8eab49c4e1320"
+  }
+}

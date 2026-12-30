@@ -1,0 +1,17 @@
+{
+  "claim": "Hoyos calls Scipio's manoeuvres at Ilipa hugely risky: gaps opened between his wings and his centre and grew wider, and if Hasdrubal had sent cavalry and elephants into them he might have destroyed the Romans; but Hasdrubal did nothing",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c10.2"
+    }
+  ],
+  "hook": "For a while Scipio's line stands open",
+  "status": "compared",
+  "disputed_by": [
+    "goldsworthy-hasdrubal-had-no-good-answer"
+  ],
+  "compared": {
+    "hash": "70a175ddcf2509f22d39c3f610e86389d77bf66110c0fc0b38d6a1d6e722aa40"
+  }
+}

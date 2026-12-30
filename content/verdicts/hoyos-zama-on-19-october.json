@@ -1,0 +1,8 @@
+{
+  "fact": "hoyos-zama-on-19-october",
+  "hash": "7e7f28e3abc5cc73eb824ad162c22e37866e4cff342b953e9dc7d1a6709ae839",
+  "verdict": "supported",
+  "reason": "Mastering the West c11.4 gives this date under the same condition, that Zonaras's eclipse is reliable.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

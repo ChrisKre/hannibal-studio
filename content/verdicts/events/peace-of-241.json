@@ -1,8 +1,8 @@
 {
   "event": "peace-of-241",
-  "hash": "8d7f0e9148d84eb1abb1b11ee142fcfd7c61855f453b3f8ed8b9e4b49456d413",
+  "hash": "004ee17ca17c008bfe11c27148e3cd1d7aeccd2ab219d51ff353ce5ccd74da1a",
   "verdict": "supported",
-  "reason": "Polybius 1.62 (Greek and English) has Barcas, leading the forces in Sicily, treat with Lutatius, with Carthage to quit the island and spare Hiero; no passage puts Hiero there in person, so the `there` list is complete, and the guessed 241 fits Hoyos c1.5.",
+  "reason": "Polybius 1.62 gives the Lutatius treaty with its Sicilian withdrawal and Hiero clause and has Barcas, commander of the troops on the island, open the talks; 2.1 confirms the evacuation, no passage puts Hiero himself on the scene, and the guessed year 241 fits Hoyos c1.5 and c6.2.",
   "by": "fact-verifier",
-  "date": "2026-12-29"
+  "date": "2026-12-30"
 }

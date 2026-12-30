@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos thinks that Hamilcar's resignation in 241 was probably the price for not being put on trial by embittered opponents; before that he had kept the mercenaries loyal with lavish promises",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c6.2"
+    }
+  ],
+  "hook": "Did Hamilcar really go of his own free will?",
+  "status": "compared",
+  "compared": {
+    "hash": "5335c6cbfa19de432c23853c794c8c6b8c59ecbe4379b07b9b3b2443dbe77afd"
+  }
+}

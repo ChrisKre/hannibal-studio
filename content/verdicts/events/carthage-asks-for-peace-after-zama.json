@@ -1,8 +1,8 @@
 {
   "event": "carthage-asks-for-peace-after-zama",
-  "hash": "c618c67e72ca17068e1b7c22437d969ec319045f35109f7652d7de847ff12306",
+  "hash": "b069f74d86f8bee455b46fc59883202207dd5423e638337b3a8bb03c2b71c0e5",
   "verdict": "supported",
-  "reason": "Livy 30.36.4-9 has ten envoys and later thirty come to Scipio after the battle, and Hoyos c15.1 also has the thirty; the guessed year 202 is not contradicted.",
+  "reason": "Livy 30.36 tells of the envoys sent to Scipio after the battle, and the guessed year 202 fits Mastering the West c11.4.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-30"
 }

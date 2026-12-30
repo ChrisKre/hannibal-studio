@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos believes that Hannibal and Scipio really met before the battle; what Hannibal offered held nothing to tempt the Romans, and the main reason for the meeting, he thinks, was probably curiosity, to form a picture of the other man",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c11.3"
+    }
+  ],
+  "hook": "Two generals who want to see each other",
+  "status": "compared",
+  "compared": {
+    "hash": "589730359a8388780b0b503ff1f3e4c09f72f1aef541c838b821efe9b652c73a"
+  }
+}

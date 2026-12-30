@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says that when Carthage sent its yearly payment to Rome in 199, fifty of the two hundred talents of silver proved to be mixed with base metal, and that the embarrassed envoys had to borrow from Roman moneylenders to make up the sum",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-mastering-the-west-2015-c12.4"
+    }
+  ],
+  "hook": "A quarter of the silver is not good",
+  "status": "compared",
+  "compared": {
+    "hash": "58936637aa858c153ec1e18fd3d7b6c95ec5c4989ebec3361c94d7f500448760"
+  }
+}
