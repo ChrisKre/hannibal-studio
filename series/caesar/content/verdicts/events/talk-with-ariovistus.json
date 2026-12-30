@@ -1,8 +1,8 @@
 {
   "event": "talk-with-ariovistus",
-  "hash": "f2d0e3e413a7fa7f08b2027bd41181a3091caed60fcf30285128b4f3cf8265c7",
+  "hash": "3607a37b9616f03d3fb9f31ad75f74c29670cf46e9208db921e0b8ecdc0eb748",
   "verdict": "supported",
-  "reason": "1.43 [1]-[4] puts both men on the mound in the plain; the guessed date fits before the new moon on p46.",
+  "reason": "1.43 [1]-[4] puts both men at the mound in the great plain, about equally far from both camps, and 1.46 ends the talk there. The guessed August to September span fits page 46, which places the later fighting shortly before a new moon in late September.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

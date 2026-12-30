@@ -1,0 +1,27 @@
+{
+  "claim": "In Caesar’s account Ariovistus replied that by the right of war the victors rule the defeated as they please, and that the Romans did the same; nobody had ever fought him without coming to ruin; let Caesar come when he liked, and he would learn what the undefeated Germans could do, who had not been under a roof for fourteen years",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-36",
+      "words": "ius esse belli ut qui vicissent iis quos vicissent quem ad modum vellent imperarent"
+    },
+    {
+      "source": "caesar-gallic-latin-1-36",
+      "words": "Item populum Romanum victis non ad alterius praescriptum, sed ad suum arbitrium imperare consuesse"
+    },
+    {
+      "source": "caesar-gallic-latin-1-36",
+      "words": "neminem secum sine sua pernicie contendisse"
+    },
+    {
+      "source": "caesar-gallic-latin-1-36",
+      "words": "intellecturum quid invicti Germani, exercitatissimi in armis, qui inter annos XIIII tectum non subissent, virtute possent"
+    }
+  ],
+  "status": "compared",
+  "hook": "He claims the same right as Rome",
+  "compared": {
+    "hash": "f6e2fed186897733873587b1002bc1dbdc783e4c31a7f07b2f8dd2cb8b5bb77f"
+  }
+}

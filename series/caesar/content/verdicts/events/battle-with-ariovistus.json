@@ -1,8 +1,8 @@
 {
   "event": "battle-with-ariovistus",
-  "hash": "193182fa827ad90c0e00ac1b6e69d26be82c3513774172fc8c39b3216dfa2217",
+  "hash": "7f2b79935c469e3e9082ef07b75d8fa9cf39dba1ee32defd6e0bac258bd818cc",
   "verdict": "supported",
-  "reason": "1.52-1.53 put all three there; page 45 describes the camps' ground. Page 46 dates the coming new moon to late September, fitting the guessed month.",
+  "reason": "1.51-1.53 put the battle at the German camp, with Caesar opening it on the right wing, Crassus sending the third line and Ariovistus among those who fled. The September date is a marked guess and fits page 46, which sets the new moon late in that month, a few days after the questioning of the captives.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

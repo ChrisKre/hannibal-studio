@@ -1,0 +1,27 @@
+{
+  "claim": "Both sides ran at each other so fast that there was no room left to throw the javelins; the Romans dropped them and fought with swords; the Germans closed into a phalanx, and Caesar writes that quite a few of his soldiers jumped on to it, tore the shields away with their hands and struck from above",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-52",
+      "words": "hostes repente celeriterque procurrerunt, ut spatium pila in hostes coiciendi non daretur"
+    },
+    {
+      "source": "caesar-gallic-latin-1-52",
+      "words": "Relictis pilis comminus gladiis pugnatum est. At Germani celeriter ex consuetudine sua phalange facta impetus gladiorum exceperunt"
+    },
+    {
+      "source": "caesar-gallic-latin-1-52",
+      "words": "complures nostri qui in phalanga insilirent et scuta manibus revellerent et desuper vulnerarent"
+    },
+    {
+      "source": "caesar-gallic-latin-1-25",
+      "words": "pilis missis facile hostium phalangem perfregerunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "The weapon that broke the last phalanx is not even thrown",
+  "compared": {
+    "hash": "1562f5b5814fb661eb5714899e8d8c5a5bf953e09cbceaa45ada3ee42f741bc3"
+  }
+}
