@@ -10,7 +10,8 @@ import { join } from "node:path";
 import { checkProject, type Issue } from "../check/content.ts";
 import { loadScene, sceneStills } from "../scene/command.ts";
 import { readStage } from "../map/ground-pack.ts";
-import { placementProblems } from "../scene/stand-check.ts";
+import { menProblems, menSpans } from "../scene/men-check.ts";
+import { checkGround, placementProblems } from "../scene/stand-check.ts";
 import { momentOf, type SceneFile } from "../scene/model.ts";
 import { paceProblems, paceSpans } from "../scene/pace-check.ts";
 import { type Entry, type Outcome, Studio } from "./journal.ts";
@@ -141,7 +142,7 @@ export interface Readiness {
 
 /**
  * Whether the agent may hand a scene to the owner (#300): the project's check for it, pace, ground (which needs the
- * built stage: a scene whose ground was not looked at is not ready), one empire in one colour, and whether its brief is
+ * built stage: a scene whose ground was not looked at is not ready), every single man (men-check.ts), one empire in one colour, and whether its brief is
  * approved. The agent fixes every blocker itself first.
  */
 export function readiness(root: string, scene: string): Readiness {
@@ -157,6 +158,11 @@ export function readiness(root: string, scene: string): Readiness {
   out.blockers.push(...checked!.errors.map((e) => `check: ${e}`));
   const [quick] = quickProblems(root, [scene]);
   for (const e of quick!.errors) if (!out.blockers.includes(`check: ${e}`)) out.blockers.push(e);
+  // Man by man takes a while, so only a scene that is sound otherwise is measured.
+  if (readStage(root, file.stage) && !out.blockers.length) {
+    const s = loadScene(root, scene);
+    out.blockers.push(...menProblems(s, menSpans(s, checkGround(root, file.stage).on)));
+  }
   if (!readStage(root, file.stage)) out.blockers.push(`ground not checked: stage ${file.stage} is not built here (npm run map -- build ${file.stage})`);
   const briefFile = join(root, "content", "briefs", `${file.script}.json`);
   if (!existsSync(briefFile)) out.notes.push(`no brief content/briefs/${file.script}.json: the scene was not made from an approved storyboard`);

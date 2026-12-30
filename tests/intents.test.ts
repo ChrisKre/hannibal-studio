@@ -249,3 +249,16 @@ test("A picture set by hand is reached at the second it was set in: the move the
   assert.deepEqual(arriving(camera, beats, 5, 2), { at: 5, seconds: 3 });
   assert.deepEqual(arriving([], beats, 4, 2), { at: 4, seconds: 0 }, "nothing to come from");
 });
+
+test("A group that stays in the picture and gets another facing turns over some seconds; the same facing gives no key (#800)", () => {
+  const f = scene({ groups: [{ ...foot("x"), element: "boat" } as Group], intents: [
+    { id: "da", do: "hold", group: "x", from: "a", at: [0, 0], facing: 90, fade: 0 },
+    { id: "dreht", do: "hold", group: "x", from: "b", facing: 270 },
+  ] as Intent[] });
+  const facing = (t: number) => marks(f, t)[0]!.facing;
+  assert.equal(facing(9.9), 90);
+  let most = 0;
+  for (let t = 9.9; t < 15; t += 0.1) most = Math.max(most, Math.abs(((facing(t + 0.1) - facing(t) + 540) % 360) - 180) / 0.1);
+  assert.ok(most > 0 && most < 150, `turns ${most} degrees a second`);
+  assert.equal(((facing(15) % 360) + 360) % 360, 270);
+});

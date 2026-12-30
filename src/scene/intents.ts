@@ -166,7 +166,9 @@ export function compileIntents(intents: Intent[], groups: Group[], ctx: IntentCo
       }
       if (!st.pts && !x.via?.length) throw new Error(`${where}: the group stands nowhere yet; say where (start or at)`);
       if (x.facing !== undefined && x.do !== "cross") {
-        key({ at: x.from, facing: x.facing });
+        // One that is in the picture and stays in its place turns; only one that comes or is put elsewhere looks there at once.
+        const turns = st.facing !== null && st.facing !== x.facing && st.alpha > 0 && first === undefined;
+        if (st.facing !== x.facing) key({ at: x.from, ...(turns ? { seconds: turnFor(st.facing!, x.facing, Math.max(0.5, b > a ? b - a : TURN)) } : {}), facing: x.facing });
         st.facing = x.facing;
       }
       const target = x.alpha ?? 1;

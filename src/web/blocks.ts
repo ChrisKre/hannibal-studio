@@ -23,7 +23,7 @@ import { Effects } from "./block-effects.ts";
 import { Finish, fineness } from "./block-finish.ts";
 import { Land } from "./block-land.ts";
 import { Light } from "./block-light.ts";
-import { F, many, noiseSheet, shade, two } from "./block-material.ts";
+import { F, fades, many, noiseSheet, shade, two } from "./block-material.ts";
 import { setWeather } from "./block-weather.ts";
 import { Woods } from "./block-woods.ts";
 import { boatShape, markAt, markSheet, PLAIN, raftShape, shipShape, sideColour, tuskShape } from "./block-shapes.ts";
@@ -103,9 +103,9 @@ export class BlockRenderer {
     this.land = new Land(this.scene, g, this.on, nz);
     this.light = new Light(this.scene, this.land.fill, nz, !!g.map);
 
-    const wood = two(new T.MeshToonMaterial({ vertexColors: true, gradientMap: shade }));
+    const wood = two(new T.MeshToonMaterial({ vertexColors: true, gradientMap: shade }), fades);
     this.woods = new Woods(this.scene, g, this.on, nz);
-    this.props = { canoe: many(this.scene, boatShape(), wood, 400), raft: many(this.scene, raftShape(), wood, 200), ship: many(this.scene, shipShape(), wood, 100), tusk: many(this.scene, tuskShape(), wood, 400) };
+    this.props = { canoe: many(this.scene, boatShape(), wood, 400, true), raft: many(this.scene, raftShape(), wood, 200, true), ship: many(this.scene, shipShape(), wood, 100, true), tusk: many(this.scene, tuskShape(), wood, 400, true) };
     this.effects = new Effects(this.scene, this.on, nz);
     if (g.map) this.cities = this.land.cities();
 
@@ -127,9 +127,10 @@ export class BlockRenderer {
         .replace("#include <map_fragment>", TOP_FS)
         .replace("#include <color_fragment>", "if(top<.5){\n#include <color_fragment>\n}")
         .replace("#include <emissivemap_fragment>", "totalEmissiveRadiance+=mk*.16;");
+      fades(q);
     }, !!g.map);
     const sheet = markSheet(!!g.map);
-    this.blocks = many(this.scene, cube, mat, MAX_BLOCKS);
+    this.blocks = many(this.scene, cube, mat, MAX_BLOCKS, true);
     this.blocks.setColorAt(0, new T.Color());
 
     this.finish = new Finish(nz);
@@ -140,7 +141,7 @@ export class BlockRenderer {
   /** Draws the troops in the plan's look and gives back what stays a block. */
   private troops(p: Plan): Block[] {
     if (p.troops !== "blocks" && !this.figures.has(p.troops)) {
-      this.figures.set(p.troops, new TroopFigures(p.troops, (g, n) => many(this.scene, g, two(new T.MeshToonMaterial({ vertexColors: true, gradientMap: shade, side: T.DoubleSide }), undefined, false), n)));
+      this.figures.set(p.troops, new TroopFigures(p.troops, (g, n) => many(this.scene, g, two(new T.MeshToonMaterial({ vertexColors: true, gradientMap: shade, side: T.DoubleSide }), fades, false), n, true)));
     }
     let rest = p.blocks;
     for (const [look, f] of this.figures) {
@@ -302,14 +303,19 @@ export class BlockRenderer {
       return qa;
     };
     const n: Record<string, number> = { canoe: 0, raft: 0, ship: 0, tusk: 0 };
-    for (const q of props) this.props[q.kind].setMatrixAt(n[q.kind]!++, M.compose(P.set(q.x, q.z, -q.y), turn(q), S.setScalar(q.s)));
+    const seen = (o: T.InstancedMesh, i: number, q: Block | Prop) => ((o.geometry.attributes.there!.array as Float32Array)[i] = (q.there ?? 1) * ("act" in q ? (q.act?.shown ?? 1) : 1));
+    for (const q of props) {
+      seen(this.props[q.kind], n[q.kind]!, q);
+      this.props[q.kind].setMatrixAt(n[q.kind]!++, M.compose(P.set(q.x, q.z, -q.y), turn(q), S.setScalar(q.s)));
+    }
     for (const [k, o] of Object.entries(this.props)) {
       o.count = n[k]!;
-      o.instanceMatrix.needsUpdate = true;
+      o.instanceMatrix.needsUpdate = o.geometry.attributes.there!.needsUpdate = true;
     }
     const shown = Math.min(list.length, MAX_BLOCKS);
     for (let i = 0; i < shown; i++) {
       const q = list[i]!;
+      seen(this.blocks, i, q);
       this.blocks.setMatrixAt(i, M.compose(P.set(q.x, q.z, -q.y), turn(q), S.set(q.L, q.H, q.W)));
       this.blocks.setColorAt(i, q.guard ? col.set(style.pieces["block.commander"].guard_rim) : col.set(sideColour(q.side)).multiplyScalar(1.5 * (1 - 0.45 * (q.fallen ?? 0))));
       this.marks.array.set(markAt(q.side, q.mark, q.part), i * 4);
@@ -319,6 +325,6 @@ export class BlockRenderer {
     this.blocks.count = shown;
     this.blocks.instanceMatrix.needsUpdate = true;
     this.blocks.instanceColor!.needsUpdate = true;
-    this.marks.needsUpdate = this.fallen.needsUpdate = this.own.needsUpdate = true;
+    this.blocks.geometry.attributes.there!.needsUpdate = this.marks.needsUpdate = this.fallen.needsUpdate = this.own.needsUpdate = true;
   }
 }
