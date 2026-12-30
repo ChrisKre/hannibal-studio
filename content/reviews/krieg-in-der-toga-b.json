@@ -1,0 +1,1030 @@
+{
+  "script": "krieg-in-der-toga-b",
+  "hash": "6cef76bd3955d6388a207dd47664482dfec162aab9a8f18153260a803c6245e9",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "auftakt-wald",
+      "n": 1,
+      "text": "In der Ebene des Po, im Norden Italiens, marschiert ein römisches Heer auf einer Straße in den Wald hinein.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [2], [9], [13]"
+    },
+    {
+      "beat": "auftakt-wald",
+      "n": 2,
+      "text": "Sein Befehlshaber hat es eilig, und niemand ist vorausgegangen, um den Weg zu erkunden.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [8]-[9], Polybius 3.40"
+    },
+    {
+      "beat": "auftakt-wald",
+      "n": 3,
+      "text": "Dann brechen von allen Seiten gallische Krieger zwischen den Bäumen hervor, und viele Römer sterben, bevor der Rest ins offene Land entkommt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40, Livy 21.25 [9]"
+    },
+    {
+      "beat": "auftakt-fern",
+      "n": 1,
+      "text": "Rom ist seit kurzem im Krieg mit Karthago, aber diese Angreifer sind keine Karthager.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40"
+    },
+    {
+      "beat": "auftakt-fern",
+      "n": 2,
+      "text": "Hannibal ist noch weit weg, auf der anderen Seite der Alpen.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [1]-[2], Polybius 3.40"
+    },
+    {
+      "beat": "auftakt-fern",
+      "n": 3,
+      "text": "Und doch hilft ihm dieser Überfall, denn er bringt den Plan durcheinander, mit dem Rom diesen Krieg führen will.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40, Livy 21.26, Goldsworthy p159"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge drei: Krieg in der Toga.",
+      "verdict": "supported",
+      "reason": "title only"
+    },
+    {
+      "beat": "toga-frage",
+      "n": 1,
+      "text": "Einige Monate vorher, gegen Ende des Winters, stehen fünf ältere Männer aus Rom vor dem Rat von Karthago.",
+      "verdict": "supported",
+      "reason": "Livy 21.18 [1], Goldsworthy p145"
+    },
+    {
+      "beat": "toga-frage",
+      "n": 2,
+      "text": "Hannibal hat Sagunt zerstört, eine Stadt unter Roms Schutz.",
+      "verdict": "supported",
+      "reason": "Polybius 3.30, 3.15, Goldsworthy p145"
+    },
+    {
+      "beat": "toga-frage",
+      "n": 3,
+      "text": "Nun wollen sie wissen, ob er das im Auftrag seiner Stadt getan hat.",
+      "verdict": "supported",
+      "reason": "Livy 21.18 [1]"
+    },
+    {
+      "beat": "toga-antwort",
+      "n": 1,
+      "text": "Die Karthager halten schon die Frage für falsch.",
+      "verdict": "supported",
+      "reason": "Livy 21.18 [6]"
+    },
+    {
+      "beat": "toga-antwort",
+      "n": 2,
+      "text": "Wer Hannibal einen Befehl gegeben hat, gehe nur sie selbst etwas an.",
+      "verdict": "supported",
+      "reason": "Livy 21.18 [7]"
+    },
+    {
+      "beat": "toga-antwort",
+      "n": 3,
+      "text": "Es komme allein darauf an, ob er Sagunt angreifen durfte, und in dem Vertrag, der den letzten Krieg beendet hat, sei Sagunt nicht geschützt.",
+      "verdict": "supported",
+      "reason": "Livy 21.18 [6]-[9], Polybius 3.21"
+    },
+    {
+      "beat": "toga-ebro",
+      "n": 1,
+      "text": "Dann gibt es noch einen zweiten Vertrag, nach dem kein karthagisches Heer den Fluss Ebro überschreiten darf.",
+      "verdict": "supported",
+      "reason": "Polybius 2.13, 3.27"
+    },
+    {
+      "beat": "toga-ebro",
+      "n": 2,
+      "text": "Von ihm wollen die Karthager überhaupt nichts hören, denn den habe Hannibals Vorgänger geschlossen, ohne sie zu fragen.",
+      "verdict": "supported",
+      "reason": "Livy 21.18 [11]-[12], Polybius 3.21"
+    },
+    {
+      "beat": "toga-ebro",
+      "n": 3,
+      "text": "Rom selbst habe schließlich auch einmal einen Vertrag verworfen, weil sein Volk ihm nicht zugestimmt hatte.",
+      "verdict": "supported",
+      "reason": "Livy 21.18 [10], Polybius 3.21"
+    },
+    {
+      "beat": "toga-krieg",
+      "n": 1,
+      "text": "Auf diese Gründe geht der älteste der Gesandten nicht mehr ein.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33"
+    },
+    {
+      "beat": "toga-krieg",
+      "n": 2,
+      "text": "In der Falte seiner Toga, sagt er, trage er den Frieden und den Krieg, und sie sollten bestimmen, was davon er hierlässt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33"
+    },
+    {
+      "beat": "toga-krieg",
+      "n": 3,
+      "text": "Das Oberhaupt der Stadt antwortet, das könne er selbst entscheiden.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33"
+    },
+    {
+      "beat": "toga-krieg",
+      "n": 4,
+      "text": "Er wählt den Krieg.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33"
+    },
+    {
+      "beat": "toga-krieg",
+      "n": 5,
+      "text": "Da rufen viele im Saal, dass sie den Krieg annehmen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33"
+    },
+    {
+      "beat": "plan-rom",
+      "n": 1,
+      "text": "Wie Rom diesen Krieg führen will, steht bald fest.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40, Livy 21.17 [1]"
+    },
+    {
+      "beat": "plan-rom",
+      "n": 2,
+      "text": "Publius Scipio, einer der beiden Konsuln, soll mit seinen Legionen nach Spanien, wo Hannibal steht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40, Livy 21.17"
+    },
+    {
+      "beat": "plan-rom",
+      "n": 3,
+      "text": "Der andere Konsul soll über Sizilien nach Afrika übersetzen und Karthago selbst bedrohen.",
+      "verdict": "supported",
+      "reason": "Livy 21.17 [6], Polybius 3.41"
+    },
+    {
+      "beat": "plan-rom",
+      "n": 4,
+      "text": "Zur See ist Rom weit überlegen, denn es hat ungefähr doppelt so viele große Kriegsschiffe.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.2, Livy 21.17 [3]"
+    },
+    {
+      "beat": "plan-bleiben",
+      "n": 1,
+      "text": "Hannibal kann sich ausrechnen, was ihm droht.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.2"
+    },
+    {
+      "beat": "plan-bleiben",
+      "n": 2,
+      "text": "Bleibt er in Spanien, dann schlägt er dort wohl jedes römische Heer.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.2"
+    },
+    {
+      "beat": "plan-bleiben",
+      "n": 3,
+      "text": "Aber während er in Spanien siegt, können die Römer in Afrika landen, Karthago einschließen und die Stadt aushungern.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.2"
+    },
+    {
+      "beat": "plan-maenner",
+      "n": 1,
+      "text": "Selbst wenn er jeden Angriff abwehrt, ist der Krieg damit nicht zu Ende.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.2"
+    },
+    {
+      "beat": "plan-maenner",
+      "n": 2,
+      "text": "Roms Vorrat an Männern ist fast unerschöpflich, und so kann es immer neue Heere schicken, bis Karthago keine Kraft mehr hat.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.2"
+    },
+    {
+      "beat": "plan-maenner",
+      "n": 3,
+      "text": "Beenden kann Hannibal diesen Krieg nur, wenn er ihn zu den Römern trägt.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.2"
+    },
+    {
+      "beat": "plan-bund",
+      "n": 1,
+      "text": "In Italien ist Rom von Verbündeten umgeben, und viele von ihnen hat es einst mit Gewalt zu Verbündeten gemacht.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.2"
+    },
+    {
+      "beat": "plan-bund",
+      "n": 2,
+      "text": "Schlägt Hannibal die Römer vor deren Augen und behandelt er sie selbst gut, dann wechseln vielleicht einige die Seite.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.2"
+    },
+    {
+      "beat": "plan-bund",
+      "n": 3,
+      "text": "Mit jedem von ihnen würde Rom schwächer und Hannibal stärker.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.2"
+    },
+    {
+      "beat": "plan-weg",
+      "n": 1,
+      "text": "Also will er nach Italien, und zwar über Land.",
+      "verdict": "supported",
+      "reason": "Livy 21.21 [10]"
+    },
+    {
+      "beat": "plan-weg",
+      "n": 2,
+      "text": "Auf diesem Weg liegen der Ebro, die Pyrenäen, das ganze südliche Gallien und zuletzt die Alpen.",
+      "verdict": "supported",
+      "reason": "Livy 21.21 [10], Polybius 3.34, 3.40, 3.41"
+    },
+    {
+      "beat": "plan-weg",
+      "n": 3,
+      "text": "So will jede der beiden Seiten den Krieg ins Land der anderen tragen.",
+      "verdict": "supported",
+      "reason": "Livy 21.17 [6], 21.21 [10], Polybius 3.41"
+    },
+    {
+      "beat": "winter-boten",
+      "n": 1,
+      "text": "Aber kommt ein ganzes Heer überhaupt über die Alpen?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "winter-boten",
+      "n": 2,
+      "text": "Schon vor der Kriegserklärung hat Hannibal Boten zu den Kelten geschickt, die in den Bergen und in der reichen Ebene am Po leben.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34, Hoyos c8.2"
+    },
+    {
+      "beat": "winter-boten",
+      "n": 3,
+      "text": "Die Kelten am Po hassen die Römer, denn ihr eigener Krieg gegen Rom liegt erst wenige Jahre zurück.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34, Hoyos c8.2"
+    },
+    {
+      "beat": "winter-boten",
+      "n": 4,
+      "text": "Hannibal verspricht ihnen alles, was sie wollen, weil er ohne sie in Italien nicht kämpfen zu können glaubt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34"
+    },
+    {
+      "beat": "winter-heim",
+      "n": 1,
+      "text": "Im Winter lässt er seine spanischen Soldaten nach Hause gehen.",
+      "verdict": "supported",
+      "reason": "Livy 21.21 [5]-[8]"
+    },
+    {
+      "beat": "winter-heim",
+      "n": 2,
+      "text": "Der nächste Feldzug werde sie weit weg führen, sagt er ihnen, und niemand wisse, wann sie ihre Familien wiedersehen.",
+      "verdict": "supported",
+      "reason": "Livy 21.21 [5]"
+    },
+    {
+      "beat": "winter-heim",
+      "n": 3,
+      "text": "Als der Frühling beginnt, kehren sie ausgeruht zurück.",
+      "verdict": "supported",
+      "reason": "Livy 21.21 [8]"
+    },
+    {
+      "beat": "winter-tausch",
+      "n": 1,
+      "text": "Dann sichert er, was er zurücklassen muss, denn die Römer könnten auch in Afrika landen.",
+      "verdict": "supported",
+      "reason": "Livy 21.21 [10]"
+    },
+    {
+      "beat": "winter-tausch",
+      "n": 2,
+      "text": "Fast sechzehntausend Spanier schickt er dorthin, und dafür holt er Afrikaner nach Spanien.",
+      "verdict": "supported",
+      "reason": "Livy 21.21 [11]-[12], Polybius 3.33"
+    },
+    {
+      "beat": "winter-tausch",
+      "n": 3,
+      "text": "Fern von der Heimat, so die Überlegung, bleiben beide treu.",
+      "verdict": "supported",
+      "reason": "Livy 21.21 [11], Polybius 3.33"
+    },
+    {
+      "beat": "winter-bruder",
+      "n": 1,
+      "text": "Spanien selbst vertraut er seinem Bruder Hasdrubal an, der genauso heißt wie der ermordete Vorgänger.",
+      "verdict": "supported",
+      "reason": "Livy 21.22, Polybius 3.33, 2.36"
+    },
+    {
+      "beat": "winter-bruder",
+      "n": 2,
+      "text": "Er bekommt mehr als zwölftausend Mann zu Fuß, eine kleine Flotte und einundzwanzig Elefanten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33, Livy 21.22"
+    },
+    {
+      "beat": "winter-bruder",
+      "n": 3,
+      "text": "Das wissen wir so genau, weil Hannibal die Zahlen später in Italien auf eine Bronzetafel schreiben ließ.",
+      "verdict": "supported",
+      "reason": "Polybius 3.33"
+    },
+    {
+      "beat": "winter-bruder",
+      "n": 4,
+      "text": "Wohl schon jetzt ist geplant, dass der Bruder eines Tages mit frischen Truppen nachkommt.",
+      "verdict": "supported",
+      "reason": "Hoyos c8.2, marked as a guess"
+    },
+    {
+      "beat": "winter-gades",
+      "n": 1,
+      "text": "Bevor er aufbricht, reist Hannibal nach Gades, dem heutigen Cádiz, und löst ein, was er dem Gott Herkules gelobt hat.",
+      "verdict": "supported",
+      "reason": "Livy 21.21 [9]"
+    },
+    {
+      "beat": "winter-gades",
+      "n": 2,
+      "text": "Als Neunjähriger hat er an einem Altar geschworen, niemals ein Freund der Römer zu sein.",
+      "verdict": "supported",
+      "reason": "Polybius 3.11"
+    },
+    {
+      "beat": "winter-gades",
+      "n": 3,
+      "text": "Jetzt steht der Krieg gegen sie bevor, und er verspricht dem Gott neue Gaben, wenn auch dieses Unternehmen gelingt.",
+      "verdict": "supported",
+      "reason": "Livy 21.21 [9]"
+    },
+    {
+      "beat": "winter-antwort",
+      "n": 1,
+      "text": "Endlich kommen die Boten aus den Alpen zurück.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34"
+    },
+    {
+      "beat": "winter-antwort",
+      "n": 2,
+      "text": "Die Kelten sind bereit und warten auf ihn.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34"
+    },
+    {
+      "beat": "winter-antwort",
+      "n": 3,
+      "text": "Der Weg über die Alpen sei mühsam und schwierig, melden sie, aber nicht unmöglich.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34"
+    },
+    {
+      "beat": "winter-rede",
+      "n": 1,
+      "text": "Jetzt sagt Hannibal seinem Heer offen, dass es gegen Rom geht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34"
+    },
+    {
+      "beat": "winter-rede",
+      "n": 2,
+      "text": "Die Römer hätten verlangt, dass man ihn ausliefert und alle seine Offiziere dazu.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34"
+    },
+    {
+      "beat": "winter-rede",
+      "n": 3,
+      "text": "Er erzählt von dem fruchtbaren Land, in das er sie führen will, und von den Freunden, die dort auf sie warten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34"
+    },
+    {
+      "beat": "winter-rede",
+      "n": 4,
+      "text": "Als er sieht, wie begeistert die Männer sind, nennt er ihnen den Tag des Aufbruchs.",
+      "verdict": "supported",
+      "reason": "Polybius 3.34"
+    },
+    {
+      "beat": "werber-spanien",
+      "n": 1,
+      "text": "Noch bevor Hannibal aufbricht, sucht auch Rom Verbündete.",
+      "verdict": "supported",
+      "reason": "Livy 21.19 [6], 21.22 [1]"
+    },
+    {
+      "beat": "werber-spanien",
+      "n": 2,
+      "text": "Die fünf Gesandten sind von Karthago gleich nach Spanien weitergefahren, und zuerst nehmen die Bargusier sie freundlich auf, weil sie genug von der Herrschaft Karthagos haben.",
+      "verdict": "supported",
+      "reason": "Livy 21.18 [1], 21.19 [6]-[7]"
+    },
+    {
+      "beat": "werber-spanien",
+      "n": 3,
+      "text": "Danach kommen sie zum Volk der Volkianer.",
+      "verdict": "supported",
+      "reason": "Livy 21.19 [8]"
+    },
+    {
+      "beat": "werber-volkianer",
+      "n": 1,
+      "text": "Dort antwortet ihnen der Älteste im Rat und fragt, ob sie sich nicht schämen.",
+      "verdict": "supported",
+      "reason": "Livy 21.19 [8]-[9]"
+    },
+    {
+      "beat": "werber-volkianer",
+      "n": 2,
+      "text": "Die Karthager hätten in Sagunt einen Feind vernichtet, Rom aber habe dort einen Verbündeten verraten, und das sei schlimmer.",
+      "verdict": "supported",
+      "reason": "Livy 21.19 [9]"
+    },
+    {
+      "beat": "werber-volkianer",
+      "n": 3,
+      "text": "Freunde sollten die Römer suchen, wo noch niemand von Sagunt gehört hat.",
+      "verdict": "supported",
+      "reason": "Livy 21.19 [10]"
+    },
+    {
+      "beat": "werber-gallien",
+      "n": 1,
+      "text": "Diese Antwort spricht sich in ganz Spanien herum, und von da an hört Rom in keinem Rat mehr ein freundlicheres Wort.",
+      "verdict": "supported",
+      "reason": "Livy 21.19 [8], [11]"
+    },
+    {
+      "beat": "werber-gallien",
+      "n": 2,
+      "text": "Also ziehen die Gesandten nach Gallien weiter und bitten dort, Hannibal nicht durchzulassen.",
+      "verdict": "supported",
+      "reason": "Livy 21.19 [11], 21.20 [2]"
+    },
+    {
+      "beat": "werber-gallien",
+      "n": 3,
+      "text": "Da bricht ein solches Gelächter aus, dass die Alten ihre jungen Männer kaum beruhigen können.",
+      "verdict": "supported",
+      "reason": "Livy 21.20 [3]"
+    },
+    {
+      "beat": "werber-gallien",
+      "n": 4,
+      "text": "Niemand will den Krieg ins eigene Land holen, nur damit er Italien verschont.",
+      "verdict": "supported",
+      "reason": "Livy 21.20 [4]"
+    },
+    {
+      "beat": "werber-massilia",
+      "n": 1,
+      "text": "Erst in Massilia, dem heutigen Marseille, treffen sie wieder auf Freunde, und dort erfahren sie, dass Hannibal ihnen zuvorgekommen ist.",
+      "verdict": "supported",
+      "reason": "Livy 21.20 [7]-[8]"
+    },
+    {
+      "beat": "werber-massilia",
+      "n": 2,
+      "text": "Er hat die Gallier längst für sich gewonnen.",
+      "verdict": "supported",
+      "reason": "Livy 21.20 [8]"
+    },
+    {
+      "beat": "werber-massilia",
+      "n": 3,
+      "text": "Ganz sicher kann aber auch Hannibal nicht sein, denn sie bleiben nur zahm, solange ihre Fürsten immer wieder Gold bekommen.",
+      "verdict": "supported",
+      "reason": "Livy 21.20 [8]"
+    },
+    {
+      "beat": "werber-heim",
+      "n": 1,
+      "text": "Als die Gesandten wieder in Rom sind, wartet die ganze Stadt auf den Krieg.",
+      "verdict": "supported",
+      "reason": "Livy 21.20 [9]"
+    },
+    {
+      "beat": "werber-heim",
+      "n": 2,
+      "text": "Dort heißt es, Hannibal habe den Ebro schon überschritten.",
+      "verdict": "supported",
+      "reason": "Livy 21.20 [9]"
+    },
+    {
+      "beat": "ebro-heer",
+      "n": 1,
+      "text": "Begonnen hat dieser Marsch im späten Frühjahr.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p158"
+    },
+    {
+      "beat": "ebro-heer",
+      "n": 2,
+      "text": "Von Neukarthago aus ist Hannibal an der Küste entlang nach Norden gezogen, bis er am Ebro steht, an der Grenze aus dem Vertrag.",
+      "verdict": "supported",
+      "reason": "Livy 21.22 [5], Polybius 2.13"
+    },
+    {
+      "beat": "ebro-heer",
+      "n": 3,
+      "text": "Neunzigtausend Mann zu Fuß und zwölftausend Reiter folgen ihm.",
+      "verdict": "supported",
+      "reason": "Livy 21.23, Polybius 3.35"
+    },
+    {
+      "beat": "ebro-traum",
+      "n": 1,
+      "text": "Später erzählt man sich, dass er hier einen Traum hat.",
+      "verdict": "supported",
+      "reason": "Livy 21.22 [6]"
+    },
+    {
+      "beat": "ebro-traum",
+      "n": 2,
+      "text": "Ein junger Mann, der aussieht wie ein Gott, will ihn im Auftrag Jupiters nach Italien führen, und Hannibal darf sich dabei nicht umdrehen.",
+      "verdict": "supported",
+      "reason": "Livy 21.22 [6]-[7]"
+    },
+    {
+      "beat": "ebro-traum",
+      "n": 3,
+      "text": "Eine Weile gehorcht er, dann ist die Neugier stärker.",
+      "verdict": "supported",
+      "reason": "Livy 21.22 [7]"
+    },
+    {
+      "beat": "ebro-traum",
+      "n": 4,
+      "text": "Hinter ihm wälzt sich eine riesige Schlange durchs Land und reißt Bäume und Büsche nieder, und ihr folgt mit Donner ein Unwetter.",
+      "verdict": "supported",
+      "reason": "Livy 21.22 [8]"
+    },
+    {
+      "beat": "ebro-deutung",
+      "n": 1,
+      "text": "Das sei die Verwüstung Italiens, sagt der Führer, und Hannibal solle weitergehen und nicht länger fragen.",
+      "verdict": "supported",
+      "reason": "Livy 21.22 [9]"
+    },
+    {
+      "beat": "ebro-deutung",
+      "n": 2,
+      "text": "Polybius hält von solchen Geschichten nichts.",
+      "verdict": "supported",
+      "reason": "Polybius 3.47-48"
+    },
+    {
+      "beat": "ebro-deutung",
+      "n": 3,
+      "text": "Um über die Alpen zu kommen, brauchte Hannibal keinen Gott, sondern Führer, die das Land kannten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.48"
+    },
+    {
+      "beat": "marsch-tempo",
+      "n": 1,
+      "text": "Zwischen dem Ebro und den Pyrenäen leben Völker, die sich ihm nicht freiwillig unterwerfen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.35, Goldsworthy p158"
+    },
+    {
+      "beat": "marsch-tempo",
+      "n": 2,
+      "text": "Für einen langen Feldzug hat er keine Zeit, wenn er noch in diesem Jahr nach Italien kommen will.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p158"
+    },
+    {
+      "beat": "marsch-tempo",
+      "n": 3,
+      "text": "Also treibt er seine Männer hart an und lässt Städte im Sturm nehmen, auch wenn das viele von ihnen das Leben kostet.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p158, Polybius 3.35"
+    },
+    {
+      "beat": "marsch-tempo",
+      "n": 4,
+      "text": "Nach vielleicht einem Monat sind mindestens vier Völker eingeschüchtert.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p158"
+    },
+    {
+      "beat": "marsch-hanno",
+      "n": 1,
+      "text": "Wirklich sicher ist das Land damit nicht.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p158"
+    },
+    {
+      "beat": "marsch-hanno",
+      "n": 2,
+      "text": "Elftausend Mann bleiben deshalb hier, und ihr Befehlshaber soll besonders auf die Bargusier achten, die Roms Gesandte so freundlich empfangen haben.",
+      "verdict": "supported",
+      "reason": "Polybius 3.35, Livy 21.19 [7]"
+    },
+    {
+      "beat": "marsch-hanno",
+      "n": 3,
+      "text": "Auch das schwere Gepäck lässt Hannibal zurück, damit das Heer schneller vorankommt.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p159, Polybius 3.35"
+    },
+    {
+      "beat": "marsch-umkehr",
+      "n": 1,
+      "text": "Auf dem Weg über die Pyrenäen machen plötzlich dreitausend Mann kehrt.",
+      "verdict": "supported",
+      "reason": "Livy 21.23 [4]"
+    },
+    {
+      "beat": "marsch-umkehr",
+      "n": 2,
+      "text": "Es sind Karpetaner, Männer aus dem Volk, das Hannibal am Tajo geschlagen hat.",
+      "verdict": "supported",
+      "reason": "Livy 21.23 [4], 21.5, Polybius 3.14"
+    },
+    {
+      "beat": "marsch-umkehr",
+      "n": 3,
+      "text": "Weniger der Krieg schreckt sie als der lange Weg und die Alpen, die sie für unüberwindlich halten.",
+      "verdict": "supported",
+      "reason": "Livy 21.23 [4]"
+    },
+    {
+      "beat": "marsch-umkehr",
+      "n": 4,
+      "text": "Holt er sie mit Gewalt zurück, dann könnte das auch die anderen gegen ihn aufbringen.",
+      "verdict": "supported",
+      "reason": "Livy 21.23 [5]"
+    },
+    {
+      "beat": "marsch-list",
+      "n": 1,
+      "text": "Livius erzählt, wie Hannibal sich mit einer List hilft.",
+      "verdict": "supported",
+      "reason": "Livy 21.23 [5]-[6]"
+    },
+    {
+      "beat": "marsch-list",
+      "n": 2,
+      "text": "Er tut so, als hätte er die Karpetaner selbst entlassen, und schickt noch mehr als siebentausend andere nach Hause, die ebenfalls genug haben.",
+      "verdict": "supported",
+      "reason": "Livy 21.23 [5]-[6]"
+    },
+    {
+      "beat": "marsch-list",
+      "n": 3,
+      "text": "Bei Polybius dagegen zwingt ihn niemand dazu.",
+      "verdict": "supported",
+      "reason": "Polybius 3.35"
+    },
+    {
+      "beat": "marsch-list",
+      "n": 4,
+      "text": "Hannibal lässt dort von sich aus elftausend Mann heimkehren, damit er in Spanien Freunde hat und alle anderen hoffen, eines Tages auch nach Hause zu dürfen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.35"
+    },
+    {
+      "beat": "marsch-zahl",
+      "n": 1,
+      "text": "Mit neunzigtausend Mann zu Fuß ist Hannibal über den Ebro gegangen, mit fünfzigtausend verlässt er die Pyrenäen.",
+      "verdict": "supported",
+      "reason": "Livy 21.23, Polybius 3.35"
+    },
+    {
+      "beat": "marsch-zahl",
+      "n": 2,
+      "text": "Selbst wenn man alle abzieht, die zurückbleiben sollten oder heimgehen durften, fehlen noch immer etwa zwanzigtausend.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p159"
+    },
+    {
+      "beat": "marsch-zahl",
+      "n": 3,
+      "text": "Einige sind gefallen, die meisten sind wohl zurückgeblieben oder davongelaufen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p159"
+    },
+    {
+      "beat": "marsch-zahl",
+      "n": 4,
+      "text": "Wer jetzt noch dabei ist, der ist durch die ständigen Kämpfe hart geworden.",
+      "verdict": "supported",
+      "reason": "Polybius 3.35"
+    },
+    {
+      "beat": "po-staedte",
+      "n": 1,
+      "text": "Währenddessen beginnt der Krieg in Italien, ohne dass ein Karthager dort ist.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [1]-[2], Polybius 3.40"
+    },
+    {
+      "beat": "po-staedte",
+      "n": 2,
+      "text": "In der Ebene am Po gründet Rom zwei Städte, Placentia und Cremona, und treibt den Bau ihrer Mauern voran.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40"
+    },
+    {
+      "beat": "po-staedte",
+      "n": 3,
+      "text": "In jede sollen sechstausend Siedler ziehen, und die Ebene, in der sie Land bekommen, gehört den Galliern.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40, Livy 21.25 [2]"
+    },
+    {
+      "beat": "po-boier",
+      "n": 1,
+      "text": "Eines dieser gallischen Völker sind die Boier.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40"
+    },
+    {
+      "beat": "po-boier",
+      "n": 2,
+      "text": "Als ihr Krieg gegen Rom zu Ende ging, mussten sie Geiseln geben, und nun warten sie seit langem auf eine Gelegenheit.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40"
+    },
+    {
+      "beat": "po-boier",
+      "n": 3,
+      "text": "Bei Livius bringen vor allem die neuen Städte sie zum Aufstand, bei Polybius ist es die Nachricht, dass Hannibal kommt.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [2], Polybius 3.40"
+    },
+    {
+      "beat": "po-boier",
+      "n": 4,
+      "text": "Sie schlagen los, obwohl Rom noch immer ihre Geiseln hat, und die Insubrer ziehen mit.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40"
+    },
+    {
+      "beat": "po-mutina",
+      "n": 1,
+      "text": "Die Siedler fliehen in die Stadt Mutina, und mit ihnen drei hohe Beamte, die das Land verteilen sollten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40, Livy 21.25 [3]"
+    },
+    {
+      "beat": "po-mutina",
+      "n": 2,
+      "text": "Vor der Stadt kommt es zu einem Gespräch, für das die Boier den Römern Sicherheit versprechen.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [7], Polybius 3.40"
+    },
+    {
+      "beat": "po-mutina",
+      "n": 3,
+      "text": "Doch sie brechen ihr Wort.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40, Livy 21.25 [7]"
+    },
+    {
+      "beat": "po-mutina",
+      "n": 4,
+      "text": "Bei Polybius sind es die drei Beamten, die sie festnehmen, und gegen sie wollen die Boier ihre eigenen Geiseln eintauschen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40"
+    },
+    {
+      "beat": "po-wald",
+      "n": 1,
+      "text": "Als der Prätor Lucius Manlius davon hört, packt ihn der Zorn.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [8]"
+    },
+    {
+      "beat": "po-wald",
+      "n": 2,
+      "text": "Er bricht sofort mit seinem Heer nach Mutina auf und lässt die Straße nicht erkunden.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [8]-[9], Polybius 3.40"
+    },
+    {
+      "beat": "po-wald",
+      "n": 3,
+      "text": "So führt er seine Männer auf jene Straße in den Wald, an der die Boier schon auf ihn warten.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [9], Polybius 3.40"
+    },
+    {
+      "beat": "po-dorf",
+      "n": 1,
+      "text": "Nach schweren Verlusten kämpft sich der Rest mit Mühe ins offene Land durch.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [9], Polybius 3.40"
+    },
+    {
+      "beat": "po-dorf",
+      "n": 2,
+      "text": "Bei Livius führt die Straße danach noch einmal durch Wald, und die Gallier fallen über das Ende der Kolonne her.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [11]-[12]"
+    },
+    {
+      "beat": "po-dorf",
+      "n": 3,
+      "text": "Am Ende sitzen die Überlebenden in einem Dorf am Po fest, und die Zahl der Feinde ringsum wächst jeden Tag.",
+      "verdict": "supported",
+      "reason": "Livy 21.25 [13]-[14], Polybius 3.40"
+    },
+    {
+      "beat": "rom-legionen",
+      "n": 1,
+      "text": "In Rom ist man gerade dabei, die Legionen für Spanien aufzustellen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40"
+    },
+    {
+      "beat": "rom-legionen",
+      "n": 2,
+      "text": "Nun kommt die Nachricht, dass eine ganze Legion eingeschlossen ist, und zwar in Italien.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40"
+    },
+    {
+      "beat": "rom-legionen",
+      "n": 3,
+      "text": "Der Senat zögert nicht lange.",
+      "verdict": "supported",
+      "reason": "Livy 21.26 [1]-[2], Polybius 3.40"
+    },
+    {
+      "beat": "rom-legionen",
+      "n": 4,
+      "text": "Truppen, die für den Kampf gegen Hannibal bestimmt waren, marschieren jetzt an den Po.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40"
+    },
+    {
+      "beat": "rom-zeit",
+      "n": 1,
+      "text": "Scipio, der nach Spanien soll, fehlen damit seine Männer, und er muss neue ausheben.",
+      "verdict": "supported",
+      "reason": "Polybius 3.40, Livy 21.26 [3]"
+    },
+    {
+      "beat": "rom-zeit",
+      "n": 2,
+      "text": "Das kostet ihn Zeit, und solange er in Italien wartet, marschiert Hannibal.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p159, Polybius 3.41"
+    },
+    {
+      "beat": "gallien-angst",
+      "n": 1,
+      "text": "Auch Hannibal hat es jetzt mit Galliern zu tun, die zu den Waffen greifen.",
+      "verdict": "supported",
+      "reason": "Livy 21.24 [2]"
+    },
+    {
+      "beat": "gallien-angst",
+      "n": 2,
+      "text": "Sie haben gehört, dass er die Völker in Spanien unterworfen und dort Truppen zurückgelassen hat, und fürchten, dass es ihnen ebenso ergeht.",
+      "verdict": "supported",
+      "reason": "Livy 21.24 [2]"
+    },
+    {
+      "beat": "gallien-angst",
+      "n": 3,
+      "text": "Bei der Stadt Ruscino sammeln sich mehrere Stämme, bereit zum Kampf.",
+      "verdict": "supported",
+      "reason": "Livy 21.24 [2]"
+    },
+    {
+      "beat": "gallien-gast",
+      "n": 1,
+      "text": "Einen Kampf fürchtet Hannibal weniger als den Zeitverlust.",
+      "verdict": "supported",
+      "reason": "Livy 21.24 [3]"
+    },
+    {
+      "beat": "gallien-gast",
+      "n": 2,
+      "text": "Er lässt den Fürsten sagen, dass er als Gast gekommen sei und nicht als Feind.",
+      "verdict": "supported",
+      "reason": "Livy 21.24 [3]-[4]"
+    },
+    {
+      "beat": "gallien-gast",
+      "n": 3,
+      "text": "Sein Schwert werde er erst in Italien ziehen, wenn sie ihn ließen.",
+      "verdict": "supported",
+      "reason": "Livy 21.24 [4]"
+    },
+    {
+      "beat": "gallien-gast",
+      "n": 4,
+      "text": "Die Fürsten kommen in sein Lager, nehmen seine Geschenke gern an und lassen das ganze Heer in Frieden vorbeiziehen.",
+      "verdict": "supported",
+      "reason": "Livy 21.24 [5]"
+    },
+    {
+      "beat": "gallien-ernte",
+      "n": 1,
+      "text": "Es ist Spätsommer, und das Korn am Weg ist reif oder schon geerntet.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p159"
+    },
+    {
+      "beat": "gallien-ernte",
+      "n": 2,
+      "text": "Das Heer kann von dem Land leben, durch das es zieht, und muss weniger mittragen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p159"
+    },
+    {
+      "beat": "gallien-ernte",
+      "n": 3,
+      "text": "Sein schweres Gepäck hat es in Spanien gelassen, und so kommt es schnell voran.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p159, Polybius 3.35, 3.41"
+    },
+    {
+      "beat": "see-konsul",
+      "n": 1,
+      "text": "Endlich hat auch Scipio genug Männer und segelt mit sechzig Kriegsschiffen nach Westen, immer an der Küste entlang.",
+      "verdict": "supported",
+      "reason": "Livy 21.26 [3], Polybius 3.41"
+    },
+    {
+      "beat": "see-konsul",
+      "n": 2,
+      "text": "In der Nähe von Massilia geht er an der Mündung der Rhone an Land.",
+      "verdict": "supported",
+      "reason": "Polybius 3.41, Livy 21.26 [4]"
+    },
+    {
+      "beat": "see-konsul",
+      "n": 3,
+      "text": "Er hat gehört, dass Hannibal in den Pyrenäen ist.",
+      "verdict": "supported",
+      "reason": "Polybius 3.41"
+    },
+    {
+      "beat": "see-konsul",
+      "n": 4,
+      "text": "Weil das Gelände dort schwierig ist und viele Stämme dazwischen leben, glaubt er ihn noch weit weg.",
+      "verdict": "supported",
+      "reason": "Polybius 3.41"
+    },
+    {
+      "beat": "see-ende",
+      "n": 1,
+      "text": "Doch Hannibal ist nicht mehr in den Pyrenäen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.41"
+    },
+    {
+      "beat": "see-ende",
+      "n": 2,
+      "text": "Er steht schon an der Rhone, nur wenige Tagesmärsche nördlich von den Römern.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42, Goldsworthy p159"
+    },
+    {
+      "beat": "see-ende",
+      "n": 3,
+      "text": "Viele Gallier hat er unterwegs mit Geschenken für sich gewonnen.",
+      "verdict": "supported",
+      "reason": "Livy 21.24 [5], 21.26 [6], Goldsworthy p159"
+    },
+    {
+      "beat": "see-ende",
+      "n": 4,
+      "text": "Jetzt liegt der Strom vor ihm, und drüben wartet ein Volk in Waffen, das ihn nicht herüberlassen will.",
+      "verdict": "supported",
+      "reason": "Livy 21.26 [6], Polybius 3.42"
+    }
+  ]
+}
