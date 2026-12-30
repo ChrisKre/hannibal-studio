@@ -56,6 +56,8 @@ export interface SignNow {
   of?: Side;
   at?: Pair;
   first?: Pair;
+  /** Two corners of the ground its group's men stand on as drawn, where they stand beside the group's own place. */
+  men?: [Pair, Pair];
   /** Its whole way as a curve, and how much of it is gone, 0 to 1. */
   way?: Pair[];
   gone?: number;

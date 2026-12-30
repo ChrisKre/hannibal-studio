@@ -1847,7 +1847,7 @@
       "on": {
         "group": "numidier"
       },
-      "beside": "below",
+      "beside": "left",
       "facts": [
         "first-skirmish-at-the-rhone"
       ]
