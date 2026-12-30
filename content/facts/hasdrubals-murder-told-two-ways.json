@@ -13,6 +13,9 @@
   ],
   "hook": "By night at home, or in the open? Two stories of one murder",
   "status": "compared",
+  "disputed_by": [
+    "livy-hasdrubal-murdered"
+  ],
   "compared": {
     "hash": "80861327eb03c535aa8c11e878b5bc6c32264985a9fde95048e482a1764f64a8"
   }

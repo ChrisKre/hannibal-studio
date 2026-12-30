@@ -21,6 +21,9 @@
   ],
   "hook": "Hamilcar falls in battle, brave to the point of recklessness",
   "status": "compared",
+  "disputed_by": [
+    "hoyos-hamilcar-drowns-saving-his-sons"
+  ],
   "compared": {
     "hash": "827b135f40fcd819f0d964f8246fa9cabcf2d722070dd5884bbe9f8a9ace8e2f"
   }
