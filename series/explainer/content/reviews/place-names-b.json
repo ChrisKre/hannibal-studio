@@ -1,0 +1,1772 @@
+{
+  "script": "place-names-b",
+  "hash": "d67196090231ede866009d1daf9b9466bc60ce10210142c88b89aeec79c5d1c2",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "tor-elf",
+      "n": 1,
+      "text": "Jeden Abend um elf geht an diesem Dorf das Tor zu.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [8]"
+    },
+    {
+      "beat": "tor-elf",
+      "n": 2,
+      "text": "Es bleibt zu, bis es hell wird.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [8]"
+    },
+    {
+      "beat": "tor-zaun",
+      "n": 1,
+      "text": "Dahinter leben rund hundertfünfzig Menschen, an der Elbe, eingeschlossen von einem Zaun.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [1], [8]"
+    },
+    {
+      "beat": "tor-zaun",
+      "n": 2,
+      "text": "Wer nach Hause will, muss seinen Ausweis zeigen.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [1], [8]"
+    },
+    {
+      "beat": "raum-genug",
+      "n": 1,
+      "text": "Am 8.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [10]"
+    },
+    {
+      "beat": "raum-genug",
+      "n": 2,
+      "text": "November 1989 wollen sie sich das nicht länger gefallen lassen.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [10], [12]"
+    },
+    {
+      "beat": "raum-offizier",
+      "n": 1,
+      "text": "Neunzig von ihnen kommen zu einer Versammlung.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [10]"
+    },
+    {
+      "beat": "raum-offizier",
+      "n": 2,
+      "text": "Mit ihnen ein höherer Offizier der Grenztruppen und der Chef der Polizei im Kreis.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [10]"
+    },
+    {
+      "beat": "raum-papier",
+      "n": 1,
+      "text": "Dann verteilt ein Mann ein Blatt Papier.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [11]"
+    },
+    {
+      "beat": "raum-papier",
+      "n": 2,
+      "text": "Er heißt Hans Rasenberger, er leitet den Dorfklub, und auf dem Blatt steht, was aus diesem Dorf werden soll.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [9], [11]"
+    },
+    {
+      "beat": "raum-morgen",
+      "n": 1,
+      "text": "Keiner hier ahnt, was morgen in Berlin passiert.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [12]"
+    },
+    {
+      "beat": "schild-spaeter",
+      "n": 1,
+      "text": "Wie das ausgeht, erzählen wir noch.",
+      "verdict": "supported",
+      "reason": "transition"
+    },
+    {
+      "beat": "schild-spaeter",
+      "n": 2,
+      "text": "Aber vorher müssen wir uns das Schild ansehen, das an diesem Dorf steht.",
+      "verdict": "supported",
+      "reason": "transition"
+    },
+    {
+      "beat": "schild-1938",
+      "n": 1,
+      "text": "Denn Rüterberg heißt das Dorf erst seit 1938.",
+      "verdict": "supported",
+      "reason": "lietz-68 [3]"
+    },
+    {
+      "beat": "schild-1938",
+      "n": 2,
+      "text": "Davor hieß es Wendisch Wehningen.",
+      "verdict": "supported",
+      "reason": "lietz-68 [3]"
+    },
+    {
+      "beat": "schild-1938",
+      "n": 3,
+      "text": "Dieser Name ist verschwunden, und niemand hat ihn zurückgeholt.",
+      "verdict": "supported",
+      "reason": "lietz-68 [3]"
+    },
+    {
+      "beat": "schild-tausende",
+      "n": 1,
+      "text": "Und er ist nicht der einzige.",
+      "verdict": "supported",
+      "reason": "lietz-48 [6]"
+    },
+    {
+      "beat": "schild-tausende",
+      "n": 2,
+      "text": "Im Osten des Deutschen Reichs verschwinden damals Tausende Ortsnamen.",
+      "verdict": "supported",
+      "reason": "lietz-48 [6]"
+    },
+    {
+      "beat": "schild-tausende",
+      "n": 3,
+      "text": "Und mancher Landrat wird ermahnt, das unbedingt geheim zu halten.",
+      "verdict": "supported",
+      "reason": "lietz-53 [3], [4]"
+    },
+    {
+      "beat": "schild-frage",
+      "n": 1,
+      "text": "Wer hat Angst vor einem Ortsschild?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "brief-stuertz",
+      "n": 1,
+      "text": "Eine Spur führt nach Brandenburg.",
+      "verdict": "supported",
+      "reason": "lietz-51 [3]"
+    },
+    {
+      "beat": "brief-stuertz",
+      "n": 2,
+      "text": "Am 14.",
+      "verdict": "supported",
+      "reason": "lietz-51 [3]"
+    },
+    {
+      "beat": "brief-stuertz",
+      "n": 3,
+      "text": "Juni 1937 verschickt dort ein Mann einen geheimen Brief.",
+      "verdict": "supported",
+      "reason": "lietz-51 [3]"
+    },
+    {
+      "beat": "brief-stuertz",
+      "n": 4,
+      "text": "Er heißt Emil Stürtz, und er ist der Gauleiter der Provinz.",
+      "verdict": "supported",
+      "reason": "lietz-51 [3]"
+    },
+    {
+      "beat": "brief-verschwinden",
+      "n": 1,
+      "text": "Aus „nationalpolitischen Gründen“, schreibt er, sollen bestimmte Namen „nach und nach verschwinden“.",
+      "verdict": "supported",
+      "reason": "lietz-51 [4]"
+    },
+    {
+      "beat": "brief-verschwinden",
+      "n": 2,
+      "text": "Er meint keine Menschen.",
+      "verdict": "supported",
+      "reason": "lietz-51 [4]"
+    },
+    {
+      "beat": "brief-verschwinden",
+      "n": 3,
+      "text": "Er meint Dörfer, Flüsse und Bäche mit wendischen Namen.",
+      "verdict": "supported",
+      "reason": "lietz-51 [4]"
+    },
+    {
+      "beat": "brief-wendisch",
+      "n": 1,
+      "text": "Wendisch, so heißen damals die Sorben und ihre slawische Sprache.",
+      "verdict": "supported",
+      "reason": "lietz-51 [3]; atlas-ortsnamen-2 [1]"
+    },
+    {
+      "beat": "brief-wendisch",
+      "n": 2,
+      "text": "Und dieses Wort stand auch auf dem Schild von Rüterberg.",
+      "verdict": "supported",
+      "reason": "lietz-68 [3]"
+    },
+    {
+      "beat": "brief-listen",
+      "n": 1,
+      "text": "Jeder Landrat soll aufschreiben, welche solchen Namen es in seinem Kreis noch gibt.",
+      "verdict": "supported",
+      "reason": "lietz-51 [3]; lietz-52 [1]"
+    },
+    {
+      "beat": "brief-listen",
+      "n": 2,
+      "text": "Das Verzeichnis soll „erschöpfend“ sein.",
+      "verdict": "supported",
+      "reason": "lietz-52 [1]"
+    },
+    {
+      "beat": "brief-antwort",
+      "n": 1,
+      "text": "Acht Wochen später antwortet der Landrat aus dem Osthavelland.",
+      "verdict": "supported",
+      "reason": "lietz-74 [16]; lietz-54 [5]"
+    },
+    {
+      "beat": "brief-antwort",
+      "n": 2,
+      "text": "Er nennt Bötzow, Karpzow und Kartzow.",
+      "verdict": "supported",
+      "reason": "lietz-74 [16]"
+    },
+    {
+      "beat": "brief-antwort",
+      "n": 3,
+      "text": "Diese Namen enden auf o, w, schreibt er, also sind sie wohl slawisch.",
+      "verdict": "supported",
+      "reason": "lietz-54 [5]"
+    },
+    {
+      "beat": "brief-antwort",
+      "n": 4,
+      "text": "Und dann kommt noch ein Satz: „Ich halte aber eine Änderung nicht für notwendig.“",
+      "verdict": "supported",
+      "reason": "lietz-54 [5]"
+    },
+    {
+      "beat": "brief-frage",
+      "n": 1,
+      "text": "Zwei Buchstaben, und schon steht ein Dorf auf einer Liste.",
+      "verdict": "supported",
+      "reason": "question (lead-in, recaps the previous beat)"
+    },
+    {
+      "beat": "brief-frage",
+      "n": 2,
+      "text": "Was verraten sie?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "spur-karte",
+      "n": 1,
+      "text": "Machen wir das Licht an.",
+      "verdict": "supported",
+      "reason": "transition"
+    },
+    {
+      "beat": "spur-karte",
+      "n": 2,
+      "text": "Jeder Punkt hier ist ein deutscher Ort, von der Großstadt bis zum Weiler.",
+      "verdict": "supported",
+      "reason": "ortsnamen-gezaehlt [1]"
+    },
+    {
+      "beat": "spur-karte",
+      "n": 3,
+      "text": "Es sind fast neunzigtausend.",
+      "verdict": "supported",
+      "reason": "ortsnamen-gezaehlt [1]"
+    },
+    {
+      "beat": "spur-suche",
+      "n": 1,
+      "text": "Und jetzt lassen wir nur die an, die auf -ow enden, so wie die Dörfer auf der Liste.",
+      "verdict": "supported",
+      "reason": "ortsnamen-gezaehlt [2], [3]; lietz-74 [16]"
+    },
+    {
+      "beat": "spur-suche",
+      "n": 2,
+      "text": "Dazu nehmen wir -itz, wie in Chemnitz oder in Görlitz, denn beide Endungen bilden zusammen ein einziges Gebiet.",
+      "verdict": "supported",
+      "reason": "atlas-ortsnamen-2 [1]; ortsnamen-gezaehlt [14]"
+    },
+    {
+      "beat": "spur-licht",
+      "n": 1,
+      "text": "Gut dreitausend Orte leuchten.",
+      "verdict": "supported",
+      "reason": "ortsnamen-gezaehlt [3]"
+    },
+    {
+      "beat": "spur-hinsehen",
+      "n": 1,
+      "text": "Schau jetzt nicht dahin, wo es hell ist.",
+      "verdict": "supported",
+      "reason": "transition"
+    },
+    {
+      "beat": "spur-hinsehen",
+      "n": 2,
+      "text": "Schau dahin, wo es aufhört.",
+      "verdict": "supported",
+      "reason": "transition"
+    },
+    {
+      "beat": "spur-kante",
+      "n": 1,
+      "text": "Da läuft eine Kante mitten durchs Land, von Ostholstein über das Wendland und die Altmark bis hinunter in die Oberpfalz.",
+      "verdict": "supported",
+      "reason": "atlas-ortsnamen-2 [1]"
+    },
+    {
+      "beat": "spur-nur-namen",
+      "n": 1,
+      "text": "Wir haben sie nicht eingezeichnet.",
+      "verdict": "supported",
+      "reason": "label"
+    },
+    {
+      "beat": "spur-nur-namen",
+      "n": 2,
+      "text": "Da stehen nur Namen.",
+      "verdict": "supported",
+      "reason": "label"
+    },
+    {
+      "beat": "spur-zweifel",
+      "n": 1,
+      "text": "Oder täuscht uns das Bild?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "spur-zweifel",
+      "n": 2,
+      "text": "Vielleicht gibt es im Osten einfach mehr Orte.",
+      "verdict": "supported",
+      "reason": "marked guess"
+    },
+    {
+      "beat": "spur-strich",
+      "n": 1,
+      "text": "Wir ziehen einen geraden Strich von Nord nach Süd, am elften Längengrad.",
+      "verdict": "supported",
+      "reason": "label"
+    },
+    {
+      "beat": "spur-probe",
+      "n": 1,
+      "text": "Von allen Orten liegt knapp die Hälfte östlich davon.",
+      "verdict": "supported",
+      "reason": "ortsnamen-gezaehlt [3]"
+    },
+    {
+      "beat": "spur-probe",
+      "n": 2,
+      "text": "Von den leuchtenden sind es fünfundneunzig von hundert.",
+      "verdict": "supported",
+      "reason": "ortsnamen-gezaehlt [3]"
+    },
+    {
+      "beat": "spur-ddr",
+      "n": 1,
+      "text": "Mit der Grenze der DDR hat das nichts zu tun.",
+      "verdict": "supported",
+      "reason": "atlas-ortsnamen-2 [1]: follows from the medieval origin of names and line; the GDR is not named there"
+    },
+    {
+      "beat": "spur-ddr",
+      "n": 2,
+      "text": "Solche Namen stammen aus dem frühen und hohen Mittelalter.",
+      "verdict": "supported",
+      "reason": "atlas-ortsnamen-2 [1]"
+    },
+    {
+      "beat": "spur-ausreisser",
+      "n": 1,
+      "text": "Ein paar Lichter stehen auch im Westen, 144 sind es.",
+      "verdict": "supported",
+      "reason": "ortsnamen-gezaehlt [3]"
+    },
+    {
+      "beat": "spur-ausreisser",
+      "n": 2,
+      "text": "Titz in Nordrhein-Westfalen gehört dazu, und Schlitz in Hessen.",
+      "verdict": "supported",
+      "reason": "ortsnamen-gezaehlt [11]"
+    },
+    {
+      "beat": "spur-merken",
+      "n": 1,
+      "text": "Ein einzelner Name beweist also noch nichts.",
+      "verdict": "supported",
+      "reason": "label"
+    },
+    {
+      "beat": "spur-merken",
+      "n": 2,
+      "text": "Aber Tausende, die fast alle in dieselbe Richtung zeigen, sind eine Spur.",
+      "verdict": "supported",
+      "reason": "label"
+    },
+    {
+      "beat": "spur-haken",
+      "n": 1,
+      "text": "Wer hat sie hinterlassen?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "schild-umdrehen",
+      "n": 1,
+      "text": "Dafür drehen wir ein Schild um.",
+      "verdict": "supported",
+      "reason": "transition"
+    },
+    {
+      "beat": "schild-boehlitz",
+      "n": 1,
+      "text": "Das hier ist Böhlitz, bei Wurzen.",
+      "verdict": "supported",
+      "reason": "wenzel-quezici-398 [1]"
+    },
+    {
+      "beat": "schild-boehlitz",
+      "n": 2,
+      "text": "Im Jahr 1222 wird der Name so geschrieben: Buliz.",
+      "verdict": "supported",
+      "reason": "wenzel-quezici-398 [1]"
+    },
+    {
+      "beat": "schild-boehlitz",
+      "n": 3,
+      "text": "Der Namenforscher Wenzel liest darin ein altes sorbisches Wort, nämlich Bulici, und das heißt: die Leute des Bula.",
+      "verdict": "supported",
+      "reason": "wenzel-quezici-398 [1]"
+    },
+    {
+      "beat": "schild-bula",
+      "n": 1,
+      "text": "Bula klingt nach einem Spitznamen.",
+      "verdict": "supported",
+      "reason": "wenzel-quezici-398 [1] (ÜberN)"
+    },
+    {
+      "beat": "schild-bula",
+      "n": 2,
+      "text": "Wenzel stellt ihn zu sorbischen Wörtern, die „kullern“ bedeuten oder einen runden Gegenstand.",
+      "verdict": "supported",
+      "reason": "wenzel-quezici-398 [1]"
+    },
+    {
+      "beat": "schild-bula-rund",
+      "n": 1,
+      "text": "Vielleicht war Bula also ein runder Mann, aber das ist nur unsere Vermutung.",
+      "verdict": "supported",
+      "reason": "marked guess"
+    },
+    {
+      "beat": "schild-bula-rund",
+      "n": 2,
+      "text": "Und wenn Wenzel recht hat, steht sein Name noch heute am Ortseingang.",
+      "verdict": "supported",
+      "reason": "marked guess"
+    },
+    {
+      "beat": "schild-leute",
+      "n": 1,
+      "text": "Namen, die so gebaut sind, gehören im altsorbischen Gebiet zu den ältesten slawischen Ortsnamen.",
+      "verdict": "supported",
+      "reason": "wenzel-geographie-328 [1]"
+    },
+    {
+      "beat": "schild-leute",
+      "n": 2,
+      "text": "Vorne steht ein Mensch, und hinten hängt eine Endung, die seine Leute meint.",
+      "verdict": "supported",
+      "reason": "wenzel-geographie-328 [1]; wenzel-quezici-398 [1]"
+    },
+    {
+      "beat": "schild-bobritz",
+      "n": 1,
+      "text": "Und manchmal streitet die Forschung über einen einzigen Namen.",
+      "verdict": "supported",
+      "reason": "wenzel-quezici-397 [1]"
+    },
+    {
+      "beat": "schild-bobritz",
+      "n": 2,
+      "text": "Südlich von Eilenburg lag einmal ein Ort, der Bobritz hieß.",
+      "verdict": "supported",
+      "reason": "wenzel-quezici-397 [1]"
+    },
+    {
+      "beat": "schild-bobritz",
+      "n": 3,
+      "text": "Steckt darin eine Gegend voller Biber?",
+      "verdict": "supported",
+      "reason": "wenzel-quezici-397 [1]"
+    },
+    {
+      "beat": "schild-bobritz",
+      "n": 4,
+      "text": "Oder ein Mann, der Bobr hieß, und seine Leute?",
+      "verdict": "supported",
+      "reason": "wenzel-quezici-397 [1]"
+    },
+    {
+      "beat": "schild-indizien",
+      "n": 1,
+      "text": "Für die Biber spricht, dass ein Fluss in der Nähe ist.",
+      "verdict": "supported",
+      "reason": "wenzel-quezici-397 [1]"
+    },
+    {
+      "beat": "schild-indizien",
+      "n": 2,
+      "text": "Für den Mann sprechen die Nachbarorte, denn dort stecken auch Leute im Namen.",
+      "verdict": "supported",
+      "reason": "wenzel-quezici-397 [1]"
+    },
+    {
+      "beat": "schild-indizien",
+      "n": 3,
+      "text": "Wenzel neigt zu dem Mann, entschieden ist es aber nicht.",
+      "verdict": "supported",
+      "reason": "wenzel-quezici-397 [1]"
+    },
+    {
+      "beat": "schild-biber",
+      "n": 1,
+      "text": "Vergiss den Biber nicht, er kommt noch einmal wieder.",
+      "verdict": "supported",
+      "reason": "transition"
+    },
+    {
+      "beat": "schild-linie",
+      "n": 1,
+      "text": "In der zweiten Hälfte des ersten Jahrtausends wandern Slawen hier ein.",
+      "verdict": "supported",
+      "reason": "wenzel-quezici-406 [1]"
+    },
+    {
+      "beat": "schild-linie",
+      "n": 2,
+      "text": "Etwa seit dem achten Jahrhundert bildet sich eine Sprachgrenze heraus, östlich davon slawisch, westlich germanisch.",
+      "verdict": "supported",
+      "reason": "atlas-ortsnamen-2 [1]"
+    },
+    {
+      "beat": "schild-kante",
+      "n": 1,
+      "text": "Und genau sie ist unsere Kante.",
+      "verdict": "supported",
+      "reason": "atlas-ortsnamen-2 [1]"
+    },
+    {
+      "beat": "schild-saum",
+      "n": 1,
+      "text": "Eine Mauer war sie nie.",
+      "verdict": "supported",
+      "reason": "atlas-ortsnamen-2 [1]"
+    },
+    {
+      "beat": "schild-saum",
+      "n": 2,
+      "text": "Man muss sie sich eher als Saum vorstellen, in dem sorbische und fränkische Dörfer dicht nebeneinander lagen.",
+      "verdict": "supported",
+      "reason": "atlas-ortsnamen-2 [1]"
+    },
+    {
+      "beat": "schild-nachbarn",
+      "n": 1,
+      "text": "Wer dort ins Nachbardorf ging, hörte vielleicht schon nach einem kurzen Weg die andere Sprache.",
+      "verdict": "supported",
+      "reason": "marked guess"
+    },
+    {
+      "beat": "schild-wehningen",
+      "n": 1,
+      "text": "Nur wenige Kilometer von dem Dorf an der Elbe gibt es einen zweiten Ort mit fast demselben Namen.",
+      "verdict": "supported",
+      "reason": "lietz-68 [3]; rueterberg-planet-wissen [2]"
+    },
+    {
+      "beat": "schild-wehningen",
+      "n": 2,
+      "text": "Der eine heißt Junker Wehningen, der andere Wendisch Wehningen.",
+      "verdict": "supported",
+      "reason": "lietz-68 [3]"
+    },
+    {
+      "beat": "schild-verstummt",
+      "n": 1,
+      "text": "Dann verstummt die slawische Sprache, nicht an einem Tag, sondern über Jahrhunderte.",
+      "verdict": "supported",
+      "reason": "atlas-ortsnamen-2 [1]"
+    },
+    {
+      "beat": "schild-verstummt",
+      "n": 2,
+      "text": "Nur in der Lausitz haben die Sorben ihre Sprachen bis heute bewahrt.",
+      "verdict": "supported",
+      "reason": "atlas-ortsnamen-2 [1]"
+    },
+    {
+      "beat": "schild-uebrig",
+      "n": 1,
+      "text": "Vielerorts sind also nur die Schilder noch da.",
+      "verdict": "supported",
+      "reason": "label"
+    },
+    {
+      "beat": "schild-westen",
+      "n": 1,
+      "text": "Und nicht nur im Osten steht so etwas am Ortseingang.",
+      "verdict": "supported",
+      "reason": "atlas-ortsnamen-8 [1]; atlas-ortsnamen-7 [1]"
+    },
+    {
+      "beat": "schild-westen",
+      "n": 2,
+      "text": "Wo ein Ort im Rheinland auf -rath endet oder anderswo auf -rode, da war fast immer einmal Wald.",
+      "verdict": "supported",
+      "reason": "atlas-ortsnamen-8 [1]"
+    },
+    {
+      "beat": "schild-westen",
+      "n": 3,
+      "text": "Und in Schleswig-Holstein endet mancher Ort auf -by, weil dort Menschen Dänisch sprachen.",
+      "verdict": "supported",
+      "reason": "atlas-ortsnamen-7 [1]"
+    },
+    {
+      "beat": "schild-falle",
+      "n": 1,
+      "text": "Aber darin steckt eine Falle.",
+      "verdict": "supported",
+      "reason": "atlas-ortsnamen-8 [1]"
+    },
+    {
+      "beat": "schild-falle",
+      "n": 2,
+      "text": "Früher hat man aus den Endungen ganze Völker gelesen, aus -ingen die Alemannen und aus -heim die Franken.",
+      "verdict": "supported",
+      "reason": "atlas-ortsnamen-8 [1]"
+    },
+    {
+      "beat": "schild-falle",
+      "n": 3,
+      "text": "Die heutige Forschung lehnt das ab.",
+      "verdict": "supported",
+      "reason": "atlas-ortsnamen-8 [1]"
+    },
+    {
+      "beat": "schild-stammbaum",
+      "n": 1,
+      "text": "Eine Endung ist eine Spur, sie ist kein Stammbaum.",
+      "verdict": "supported",
+      "reason": "label"
+    },
+    {
+      "beat": "schild-stammbaum",
+      "n": 2,
+      "text": "Unsere Karte zählt Namen und keine Vorfahren.",
+      "verdict": "supported",
+      "reason": "label"
+    },
+    {
+      "beat": "schild-haken",
+      "n": 1,
+      "text": "Doch was passiert, wenn jemand aus der Karte trotzdem einen Stammbaum machen will?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "angriff-zurueck",
+      "n": 1,
+      "text": "Zurück ins Jahr 1937.",
+      "verdict": "supported",
+      "reason": "transition"
+    },
+    {
+      "beat": "angriff-zurueck",
+      "n": 2,
+      "text": "Zurück zum Brief von Emil Stürtz.",
+      "verdict": "supported",
+      "reason": "transition"
+    },
+    {
+      "beat": "angriff-boden",
+      "n": 1,
+      "text": "Die Nationalsozialisten haben ein festes Bild vom Osten, er soll „urgermanischer Boden“ sein.",
+      "verdict": "supported",
+      "reason": "lietz-47 [3]"
+    },
+    {
+      "beat": "angriff-boden",
+      "n": 2,
+      "text": "Nur stehen dort Tausende Ortsnamen, die etwas anderes erzählen, weil sie an slawische und baltische Siedler erinnern.",
+      "verdict": "supported",
+      "reason": "lietz-47 [3]"
+    },
+    {
+      "beat": "angriff-zweck",
+      "n": 1,
+      "text": "Das Historische Ortsverzeichnis von Sachsen beschreibt den Zweck ähnlich.",
+      "verdict": "supported",
+      "reason": "saxony-directory-renamings [3]"
+    },
+    {
+      "beat": "angriff-zweck",
+      "n": 2,
+      "text": "Die neuen Namen sollten die slawischen tilgen, damit es so aussieht, als hätten in Sachsen durchgehend Deutsche gesiedelt.",
+      "verdict": "supported",
+      "reason": "saxony-directory-renamings [3], [8]"
+    },
+    {
+      "beat": "angriff-sorben",
+      "n": 1,
+      "text": "Dabei leben in der Lausitz noch immer Menschen, die Sorbisch sprechen.",
+      "verdict": "supported",
+      "reason": "atlas-ortsnamen-2 [1]; lietz-51 [1], [3]"
+    },
+    {
+      "beat": "angriff-sorben",
+      "n": 2,
+      "text": "Im März 1937 wird die sorbische Organisation Domowina verboten, die Sprache wird aus der Öffentlichkeit verbannt, und sogar das Wort „wendisch“ soll niemand mehr benutzen.",
+      "verdict": "supported",
+      "reason": "lietz-51 [3]"
+    },
+    {
+      "beat": "angriff-geheim",
+      "n": 1,
+      "text": "Laut sagen soll man von den neuen Ortsnamen nichts.",
+      "verdict": "supported",
+      "reason": "lietz-53 [3], [4]"
+    },
+    {
+      "beat": "angriff-geheim",
+      "n": 2,
+      "text": "Man will die Leute nicht verärgern, weil sie an ihrer Heimat hängen.",
+      "verdict": "supported",
+      "reason": "lietz-53 [3]"
+    },
+    {
+      "beat": "angriff-naundorf",
+      "n": 1,
+      "text": "Dass es dabei nicht um Ordnung geht, sieht man an einem kleinen Vergleich.",
+      "verdict": "supported",
+      "reason": "saxony-directory-renamings [5]"
+    },
+    {
+      "beat": "angriff-naundorf",
+      "n": 2,
+      "text": "In Sachsen gibt es über dreißig Orte namens Naundorf, und kein einziger davon wird umbenannt.",
+      "verdict": "supported",
+      "reason": "saxony-directory-renamings [5]"
+    },
+    {
+      "beat": "angriff-naundorf",
+      "n": 3,
+      "text": "Aber ein einzelnes Gut, das Jüdenhain heißt, verliert seinen Namen.",
+      "verdict": "supported",
+      "reason": "saxony-directory-renamings [5]"
+    },
+    {
+      "beat": "angriff-wehrmacht",
+      "n": 1,
+      "text": "Sogar die Wehrmacht hat Bedenken, denn sie braucht Karten, die noch zu gebrauchen sind.",
+      "verdict": "supported",
+      "reason": "saxony-directory-renamings [5]"
+    },
+    {
+      "beat": "angriff-wehrmacht",
+      "n": 2,
+      "text": "Auch diese Bedenken werden zurückgestellt.",
+      "verdict": "supported",
+      "reason": "saxony-directory-renamings [5]"
+    },
+    {
+      "beat": "angriff-lichter",
+      "n": 1,
+      "text": "Dann gehen die Lichter aus.",
+      "verdict": "supported",
+      "reason": "transition"
+    },
+    {
+      "beat": "angriff-osten",
+      "n": 1,
+      "text": "In Ostpreußen trifft es fast dreitausend Gemeinden und Ortsteile.",
+      "verdict": "supported",
+      "reason": "lietz-48 [6]"
+    },
+    {
+      "beat": "angriff-osten",
+      "n": 2,
+      "text": "In Schlesien verlieren rund achtzehnhundert Ortschaften ihren Namen.",
+      "verdict": "supported",
+      "reason": "lietz-48 [6]"
+    },
+    {
+      "beat": "angriff-146",
+      "n": 1,
+      "text": "Weiter westlich, auf dem Gebiet der späteren DDR, zählt der Forscher Gero Lietz 146 Änderungen.",
+      "verdict": "supported",
+      "reason": "lietz-49 [2]"
+    },
+    {
+      "beat": "angriff-146",
+      "n": 2,
+      "text": "Ein anderes Verzeichnis kommt allein für Sachsen auf rund hundert statt 79, allerdings in anderen Grenzen.",
+      "verdict": "supported",
+      "reason": "saxony-directory-renamings [2], [4]; lietz-49 [3]"
+    },
+    {
+      "beat": "angriff-wie",
+      "n": 1,
+      "text": "Aber wie nimmt man einem Dorf eigentlich seinen Namen?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "werkstatt-druck",
+      "n": 1,
+      "text": "Auf dem Papier geht alles seinen Gang.",
+      "verdict": "supported",
+      "reason": "lietz-52 [3]"
+    },
+    {
+      "beat": "werkstatt-druck",
+      "n": 2,
+      "text": "Der Bürgermeister stellt einen Antrag, und die Gemeinderäte werden angehört.",
+      "verdict": "supported",
+      "reason": "lietz-52 [3]"
+    },
+    {
+      "beat": "werkstatt-druck",
+      "n": 3,
+      "text": "Aber in einem Schreiben vom September 1937 heißt es, der Landrat solle seinen Einfluss nutzen, damit Bedenken rechtzeitig verschwinden, und zwar gemeinsam mit dem Kreisleiter der Partei.",
+      "verdict": "supported",
+      "reason": "lietz-52 [3]; lietz-53 [1], [2]; lietz-74 [12], [13]"
+    },
+    {
+      "beat": "werkstatt-auswahl",
+      "n": 1,
+      "text": "Zum Beispiel so.",
+      "verdict": "supported",
+      "reason": "transition"
+    },
+    {
+      "beat": "werkstatt-auswahl",
+      "n": 2,
+      "text": "Im Herbst 1937 braucht das Dorf Dobristroh im Kreis Calau einen neuen Namen, und im Gespräch sind Hirschfeld, Hirschgrube, Braunheide und Braunfelde.",
+      "verdict": "supported",
+      "reason": "lietz-57 [2] (four of the seven names listed)"
+    },
+    {
+      "beat": "werkstatt-unauffaellig",
+      "n": 1,
+      "text": "Das klingt alles ganz normal, und das ist auch die Absicht.",
+      "verdict": "supported",
+      "reason": "lietz-60 [3]"
+    },
+    {
+      "beat": "werkstatt-unauffaellig",
+      "n": 2,
+      "text": "Die neuen Namen sollen wirken, als wären sie schon immer da gewesen.",
+      "verdict": "supported",
+      "reason": "lietz-60 [3]"
+    },
+    {
+      "beat": "werkstatt-freienhufen",
+      "n": 1,
+      "text": "Am Ende heißt das Dorf Freienhufen, und der Ortschronist schreibt dazu ein Gedicht.",
+      "verdict": "supported",
+      "reason": "lietz-57 [2]"
+    },
+    {
+      "beat": "werkstatt-freienhufen",
+      "n": 2,
+      "text": "Der fremde alte Name, heißt es darin, „ließ die Seele kalt und leer“.",
+      "verdict": "supported",
+      "reason": "lietz-57 [2]"
+    },
+    {
+      "beat": "werkstatt-nachbarn",
+      "n": 1,
+      "text": "Ob die Nachbarn das auch so empfanden, haben wir nicht herausgefunden.",
+      "verdict": "supported",
+      "reason": "openly marked as not known"
+    },
+    {
+      "beat": "werkstatt-luppa",
+      "n": 1,
+      "text": "Und manchmal wird es absurd.",
+      "verdict": "supported",
+      "reason": "transition"
+    },
+    {
+      "beat": "werkstatt-luppa",
+      "n": 2,
+      "text": "Wendischluppa wird in den Nachbarort Deutschluppa eingemeindet, und dann wird der wendische Name gestrichen.",
+      "verdict": "supported",
+      "reason": "saxony-directory-renamings [5]"
+    },
+    {
+      "beat": "werkstatt-luppa",
+      "n": 3,
+      "text": "Doch wenn ein Ort Deutschluppa heißt, muss es ja noch ein anderes Luppa geben, ein nicht deutsches.",
+      "verdict": "supported",
+      "reason": "saxony-directory-renamings [5]"
+    },
+    {
+      "beat": "werkstatt-luppa",
+      "n": 4,
+      "text": "Also streicht man auch das „Deutsch“, und übrig bleibt Luppa.",
+      "verdict": "supported",
+      "reason": "saxony-directory-renamings [5]"
+    },
+    {
+      "beat": "werkstatt-gero",
+      "n": 1,
+      "text": "Selten ist die Botschaft so offen wie hier: Aus Byhleguhre wird Geroburg.",
+      "verdict": "supported",
+      "reason": "lietz-60 [3]; lietz-59 [7]"
+    },
+    {
+      "beat": "werkstatt-gero",
+      "n": 2,
+      "text": "Der Name erinnert an Markgraf Gero, der im Jahr 940 den Bund der Wenden zerschlug.",
+      "verdict": "supported",
+      "reason": "lietz-59 [7]"
+    },
+    {
+      "beat": "werkstatt-gero",
+      "n": 3,
+      "text": "Das Dorf trägt also jetzt den Namen des Siegers.",
+      "verdict": "supported",
+      "reason": "lietz-59 [7]"
+    },
+    {
+      "beat": "werkstatt-nowawes",
+      "n": 1,
+      "text": "Und dann ist da Nowawes.",
+      "verdict": "supported",
+      "reason": "transition"
+    },
+    {
+      "beat": "werkstatt-nowawes",
+      "n": 2,
+      "text": "Hier haben sich im achtzehnten Jahrhundert Siedler aus Böhmen niedergelassen, und der Name kommt aus dem Tschechischen, wo er Neuendorf bedeutet.",
+      "verdict": "supported",
+      "reason": "kalesse-nowawes-67 [1]"
+    },
+    {
+      "beat": "werkstatt-nowawes",
+      "n": 3,
+      "text": "Seit dem 1.",
+      "verdict": "supported",
+      "reason": "lietz-59 [3]"
+    },
+    {
+      "beat": "werkstatt-nowawes",
+      "n": 4,
+      "text": "April 1938 heißt die Stadt Babelsberg.",
+      "verdict": "supported",
+      "reason": "lietz-59 [3]"
+    },
+    {
+      "beat": "werkstatt-biber",
+      "n": 1,
+      "text": "Nur ist Babelsberg selbst ein slawischer Name, und er bedeutet so viel wie Biberberg.",
+      "verdict": "supported",
+      "reason": "lietz-59 [3]"
+    },
+    {
+      "beat": "werkstatt-da-ist-er",
+      "n": 1,
+      "text": "Da ist er wieder.",
+      "verdict": "supported",
+      "reason": "transition"
+    },
+    {
+      "beat": "werkstatt-sturtzimil",
+      "n": 1,
+      "text": "Und Emil Stürtz, der die Umbenennungen so eifrig vorantreibt?",
+      "verdict": "supported",
+      "reason": "lietz-51 [3]"
+    },
+    {
+      "beat": "werkstatt-sturtzimil",
+      "n": 2,
+      "text": "Er soll früher selbst anders geheißen haben, nämlich Sturtzimil.",
+      "verdict": "supported",
+      "reason": "klee-613 [1]; lietz-51 [3]"
+    },
+    {
+      "beat": "werkstatt-sturtzimil",
+      "n": 3,
+      "text": "So steht es im Personenlexikon von Ernst Klee, auf Seite 613.",
+      "verdict": "supported",
+      "reason": "klee-613 [1]; lietz-51 [3]"
+    },
+    {
+      "beat": "werkstatt-eine-quelle",
+      "n": 1,
+      "text": "Das ist unsere einzige Spur, eine zweite Quelle haben wir nicht gefunden.",
+      "verdict": "supported",
+      "reason": "openly marked limit of the research"
+    },
+    {
+      "beat": "werkstatt-eine-quelle",
+      "n": 2,
+      "text": "Wenn sie stimmt, dann geschah mit den Dörfern wohl dasselbe wie vorher mit seinem eigenen Namen.",
+      "verdict": "supported",
+      "reason": "marked guess"
+    },
+    {
+      "beat": "werkstatt-rueterberg",
+      "n": 1,
+      "text": "Auch außerhalb von Brandenburg geht es weiter.",
+      "verdict": "supported",
+      "reason": "lietz-68 [3]"
+    },
+    {
+      "beat": "werkstatt-rueterberg",
+      "n": 2,
+      "text": "Am 9.",
+      "verdict": "supported",
+      "reason": "lietz-68 [3]"
+    },
+    {
+      "beat": "werkstatt-rueterberg",
+      "n": 3,
+      "text": "September 1938 ist in Mecklenburg das Dorf an der Elbe an der Reihe.",
+      "verdict": "supported",
+      "reason": "lietz-68 [3]"
+    },
+    {
+      "beat": "werkstatt-rueterberg",
+      "n": 4,
+      "text": "Aus Wendisch Wehningen wird Rüterberg.",
+      "verdict": "supported",
+      "reason": "lietz-68 [3]"
+    },
+    {
+      "beat": "werkstatt-haken",
+      "n": 1,
+      "text": "Hat denn niemand Nein gesagt?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "nein-thueringen",
+      "n": 1,
+      "text": "Doch.",
+      "verdict": "supported",
+      "reason": "lietz-55 [3]"
+    },
+    {
+      "beat": "nein-thueringen",
+      "n": 2,
+      "text": "Schau nach Thüringen, wo der Gauleiter schon seit 1936 auf neue Namen drängt.",
+      "verdict": "supported",
+      "reason": "lietz-55 [3]"
+    },
+    {
+      "beat": "nein-thueringen",
+      "n": 3,
+      "text": "Am Ende wird dort aus solchen Gründen kein einziger Ort umbenannt.",
+      "verdict": "supported",
+      "reason": "lietz-55 [3]"
+    },
+    {
+      "beat": "nein-gutachten",
+      "n": 1,
+      "text": "Zwei Beamte haben das verhindert, der Direktor der Staatsarchive und ein Landrat.",
+      "verdict": "supported",
+      "reason": "lietz-55 [3]"
+    },
+    {
+      "beat": "nein-gutachten",
+      "n": 2,
+      "text": "Ihr Mittel waren Gutachten und Berichte, und die waren äußerst diplomatisch und geschickt formuliert.",
+      "verdict": "supported",
+      "reason": "lietz-55 [3]"
+    },
+    {
+      "beat": "nein-kleid",
+      "n": 1,
+      "text": "In Merseburg schreibt der Regierungspräsident Robert Sommer im März 1939 einen Brief.",
+      "verdict": "supported",
+      "reason": "lietz-55 [4]"
+    },
+    {
+      "beat": "nein-kleid",
+      "n": 2,
+      "text": "Ein Name, findet er, darf nicht „wie ein altes Kleid“ gewechselt werden.",
+      "verdict": "supported",
+      "reason": "lietz-56 [1]"
+    },
+    {
+      "beat": "nein-kleid",
+      "n": 3,
+      "text": "Wer nur rein germanische Namen gelten lässt, müsste in der Mitte und im Osten des Reichs weit mehr als die Hälfte ändern, sogar Berlin.",
+      "verdict": "supported",
+      "reason": "lietz-56 [1]"
+    },
+    {
+      "beat": "nein-karte",
+      "n": 1,
+      "text": "Wenn man die Namen immer wieder ändert, dann stehen spätere Generationen eines Tages verständnislos vor einer alten Karte, weil sie mit ihr keine Erinnerung mehr verbindet.",
+      "verdict": "supported",
+      "reason": "lietz-56 [1]"
+    },
+    {
+      "beat": "nein-guentersmark",
+      "n": 1,
+      "text": "Kurz darauf verlieren zwei Gemeinden bei Delitzsch ihre Namen, Güntheritz und Rackwitz.",
+      "verdict": "supported",
+      "reason": "lietz-75 [1]; lietz-60 [5]"
+    },
+    {
+      "beat": "nein-guentersmark",
+      "n": 2,
+      "text": "Seit dem 1.",
+      "verdict": "supported",
+      "reason": "lietz-75 [1]"
+    },
+    {
+      "beat": "nein-guentersmark",
+      "n": 3,
+      "text": "April 1939 heißen sie zusammen Güntersmark.",
+      "verdict": "supported",
+      "reason": "lietz-75 [1]"
+    },
+    {
+      "beat": "nein-guentersmark",
+      "n": 4,
+      "text": "Doch es gibt Proteste, auch Sommer setzt sich ein, und neununddreißig Tage später ist Güntersmark wieder verschwunden.",
+      "verdict": "supported",
+      "reason": "lietz-60 [5]; lietz-55 [4]; lietz-75 [1]"
+    },
+    {
+      "beat": "nein-saultitz",
+      "n": 1,
+      "text": "In Saultitz bei Meißen wehren sich die Leute selbst. 1937 wird ihr Ortsname gestrichen, aber sie sind so widerspenstig, dass er im November 1938 zurückkommt.",
+      "verdict": "supported",
+      "reason": "saxony-directory-renamings [7]; lietz-75 [6]"
+    },
+    {
+      "beat": "nein-helden",
+      "n": 1,
+      "text": "Waren die Beamten also Helden?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "nein-helden",
+      "n": 2,
+      "text": "Vorsicht, denn im selben Brief schreibt Sommer, in „völkisch gefährdeten Gebieten“ könne man einzelne Namen durchaus ändern, wenn auch mit größter Vorsicht.",
+      "verdict": "supported",
+      "reason": "lietz-56 [1]"
+    },
+    {
+      "beat": "nein-landraete",
+      "n": 1,
+      "text": "Und die Landräte in Brandenburg, die nichts ändern wollten, so wie der im Osthavelland?",
+      "verdict": "supported",
+      "reason": "lietz-54 [3], [5]"
+    },
+    {
+      "beat": "nein-landraete",
+      "n": 2,
+      "text": "Bei etlichen findet Lietz Zurückhaltung und Desinteresse.",
+      "verdict": "supported",
+      "reason": "lietz-54 [3]"
+    },
+    {
+      "beat": "nein-landraete",
+      "n": 3,
+      "text": "Ob sie die Pläne absichtlich scheitern ließen, bleibt offen.",
+      "verdict": "supported",
+      "reason": "lietz-54 [3]"
+    },
+    {
+      "beat": "nein-schulterzucken",
+      "n": 1,
+      "text": "Vielleicht hat manchen Namen also kein Mut gerettet, sondern ein Schulterzucken.",
+      "verdict": "supported",
+      "reason": "marked guess"
+    },
+    {
+      "beat": "danach-stuertz",
+      "n": 1,
+      "text": "Und der Mann, der den Brief geschrieben hat?",
+      "verdict": "supported",
+      "reason": "lietz-51 [3]"
+    },
+    {
+      "beat": "danach-stuertz",
+      "n": 2,
+      "text": "Emil Stürtz wird im April 1945 als vermisst gemeldet, zwölf Jahre später erklärt man ihn für tot.",
+      "verdict": "supported",
+      "reason": "klee-613 [1]"
+    },
+    {
+      "beat": "danach-frage",
+      "n": 1,
+      "text": "Jetzt könnten die Dörfer ihre Namen zurückholen.",
+      "verdict": "supported",
+      "reason": "question (lead-in)"
+    },
+    {
+      "beat": "danach-frage",
+      "n": 2,
+      "text": "Aber tun sie das auch?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "danach-quote",
+      "n": 1,
+      "text": "In Sachsen meistens ja, denn dort kehren von hundert geänderten Namen fast achtzig zurück.",
+      "verdict": "supported",
+      "reason": "lietz-49 [3]"
+    },
+    {
+      "beat": "danach-quote",
+      "n": 2,
+      "text": "In Brandenburg, dem Land von Emil Stürtz, ist es nur ungefähr jeder vierte.",
+      "verdict": "supported",
+      "reason": "lietz-49 [3]"
+    },
+    {
+      "beat": "danach-warum",
+      "n": 1,
+      "text": "In Sachsen beschließt es meistens der Landtag.",
+      "verdict": "supported",
+      "reason": "lietz-62 [1]"
+    },
+    {
+      "beat": "danach-warum",
+      "n": 2,
+      "text": "In Brandenburg geschieht es meist stillschweigend, wenn überhaupt, und so heißt Geroburg einfach wieder Byhleguhre, ohne dass es dazu einen amtlichen Beschluss gibt.",
+      "verdict": "supported",
+      "reason": "lietz-62 [4]"
+    },
+    {
+      "beat": "danach-siegel",
+      "n": 1,
+      "text": "Manchmal hängt es dort am Zufall, zum Beispiel daran, ob das alte Siegel noch da ist.",
+      "verdict": "supported",
+      "reason": "lietz-67 [1]"
+    },
+    {
+      "beat": "danach-neue",
+      "n": 1,
+      "text": "Und viele Menschen sind selbst neu hier.",
+      "verdict": "supported",
+      "reason": "lietz-67 [1]"
+    },
+    {
+      "beat": "danach-neue",
+      "n": 2,
+      "text": "Sie sind aus dem Osten geflohen oder vertrieben worden, und mit den alten Ortsnamen verbindet sie nichts.",
+      "verdict": "supported",
+      "reason": "lietz-67 [1]"
+    },
+    {
+      "beat": "danach-fuenfzehn",
+      "n": 1,
+      "text": "Dann gibt es Orte, die gar nicht zurückwollen.",
+      "verdict": "supported",
+      "reason": "lietz-62 [1]"
+    },
+    {
+      "beat": "danach-fuenfzehn",
+      "n": 2,
+      "text": "Fünfzehn Gemeinden im Kreis Weißwasser-Görlitz sprechen sich klar für den neuen Namen aus, und Horka zum Beispiel möchte lieber Wehrkirch bleiben.",
+      "verdict": "supported",
+      "reason": "lietz-62 [1]"
+    },
+    {
+      "beat": "danach-fuenfzehn",
+      "n": 3,
+      "text": "Die Behörden in Dresden ignorieren das, und so heißt es wieder Horka.",
+      "verdict": "supported",
+      "reason": "lietz-62 [1]"
+    },
+    {
+      "beat": "danach-wem",
+      "n": 1,
+      "text": "Wem gehört ein Ortsname?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "danach-wem",
+      "n": 2,
+      "text": "Denen, die ihn einmal gegeben haben?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "danach-wem",
+      "n": 3,
+      "text": "Denen, die heute dort wohnen?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "danach-wem",
+      "n": 4,
+      "text": "Oder dem Staat?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "danach-junker",
+      "n": 1,
+      "text": "Und die neuen Behörden stören sich an anderen Wörtern.",
+      "verdict": "supported",
+      "reason": "lietz-68 [3]"
+    },
+    {
+      "beat": "danach-junker",
+      "n": 2,
+      "text": "Junker Wehningen, der Nachbar des Dorfes an der Elbe, verliert 1947 das „Junker“, weil nichts mehr an die alten Herren erinnern soll.",
+      "verdict": "supported",
+      "reason": "lietz-68 [3]"
+    },
+    {
+      "beat": "danach-wendisch",
+      "n": 1,
+      "text": "Dass Rüterberg nicht mehr ausdrücklich an die slawische Vergangenheit erinnert, stört die Behörden offenbar nicht.",
+      "verdict": "supported",
+      "reason": "lietz-68 [3]"
+    },
+    {
+      "beat": "danach-adlig",
+      "n": 1,
+      "text": "Drei Jahre später trifft es das Wort „adlig“.",
+      "verdict": "supported",
+      "reason": "lietz-67 [4]; lietz-68 [1]"
+    },
+    {
+      "beat": "danach-adlig",
+      "n": 2,
+      "text": "Aus Adlig Dubrau wird 1950 einfach Dubrau.",
+      "verdict": "supported",
+      "reason": "lietz-67 [4]; lietz-68 [1]"
+    },
+    {
+      "beat": "danach-karl-marx",
+      "n": 1,
+      "text": "Und dann geht das größte Licht auf -itz aus.",
+      "verdict": "supported",
+      "reason": "ortsnamen-gezaehlt [14]; chemnitz-bundesregierung [5]"
+    },
+    {
+      "beat": "danach-karl-marx",
+      "n": 2,
+      "text": "Am 10.",
+      "verdict": "supported",
+      "reason": "chemnitz-bundesregierung [5]"
+    },
+    {
+      "beat": "danach-karl-marx",
+      "n": 3,
+      "text": "Mai 1953 verkündet Ministerpräsident Otto Grotewohl: „Von nun an trägt diese Stadt den stolzen und verpflichtenden Namen Karl-Marx-Stadt.“ Vorher hieß sie Chemnitz.",
+      "verdict": "supported",
+      "reason": "chemnitz-bundesregierung [2], [5]"
+    },
+    {
+      "beat": "danach-krockow",
+      "n": 1,
+      "text": "Christian Graf von Krockow hat dafür eine Erklärung.",
+      "verdict": "supported",
+      "reason": "lietz-48 [1]"
+    },
+    {
+      "beat": "danach-krockow",
+      "n": 2,
+      "text": "Je gewalttätiger und darum kurzlebiger ein Regime, „desto größer sein Drang zum Taufen und Umtaufen“.",
+      "verdict": "supported",
+      "reason": "lietz-48 [1]"
+    },
+    {
+      "beat": "danach-krockow",
+      "n": 3,
+      "text": "Als könnten Namen es vor dem Umsturz schützen.",
+      "verdict": "supported",
+      "reason": "lietz-48 [1]"
+    },
+    {
+      "beat": "danach-haken",
+      "n": 1,
+      "text": "Und das Dorf an der Elbe?",
+      "verdict": "supported",
+      "reason": "transition"
+    },
+    {
+      "beat": "danach-haken",
+      "n": 2,
+      "text": "Dorthin müssen wir jetzt zurück.",
+      "verdict": "supported",
+      "reason": "transition"
+    },
+    {
+      "beat": "zaun-grenze",
+      "n": 1,
+      "text": "Nach Kriegsende wird Rüterberg über Nacht zum Grenzdorf.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [3], [4]"
+    },
+    {
+      "beat": "zaun-grenze",
+      "n": 2,
+      "text": "Auf drei Seiten liegt die britische Zone.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [4]"
+    },
+    {
+      "beat": "zaun-1952",
+      "n": 1,
+      "text": "Ab 1952 wird schärfer kontrolliert.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [5]"
+    },
+    {
+      "beat": "zaun-1952",
+      "n": 2,
+      "text": "Mehrere Familien müssen ihre Häuser räumen und werden umgesiedelt, und am Ufer wächst ein Zaun.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [5]"
+    },
+    {
+      "beat": "zaun-1967",
+      "n": 1,
+      "text": "1967 kommt der zweite Zaun, und jetzt ist das Dorf ganz eingeschlossen.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [8]"
+    },
+    {
+      "beat": "zaun-1967",
+      "n": 2,
+      "text": "Wer hier wohnt, muss am Tor den Ausweis zeigen.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [8]"
+    },
+    {
+      "beat": "zaun-1967",
+      "n": 3,
+      "text": "Ab 23 Uhr bleibt es zu, bis zum Morgengrauen.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [8]"
+    },
+    {
+      "beat": "zaun-1988",
+      "n": 1,
+      "text": "1988 bekommt Rüterberg noch einmal einen neuen Zaun, einen stabileren.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [8]"
+    },
+    {
+      "beat": "zaun-1988",
+      "n": 2,
+      "text": "Für die Leute im Dorf ist das eine Provokation.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [9]"
+    },
+    {
+      "beat": "zaun-kosten",
+      "n": 1,
+      "text": "Rund elf Millionen Mark soll er gekostet haben, für ein Dorf mit etwa hundertfünfzig Menschen.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [8], [18]"
+    },
+    {
+      "beat": "zaun-antrag",
+      "n": 1,
+      "text": "Und so beantragt Hans Rasenberger im Oktober 1989 in Ost-Berlin eine Einwohnerversammlung.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [9]"
+    },
+    {
+      "beat": "zaun-antrag",
+      "n": 2,
+      "text": "Sie wird bewilligt, für den 8.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [10]"
+    },
+    {
+      "beat": "zaun-antrag",
+      "n": 3,
+      "text": "November.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [10]"
+    },
+    {
+      "beat": "blatt-raum",
+      "n": 1,
+      "text": "Da sind wir wieder.",
+      "verdict": "supported",
+      "reason": "transition"
+    },
+    {
+      "beat": "blatt-raum",
+      "n": 2,
+      "text": "Neunzig Rüterberger, ein Offizier, ein Polizeichef und ein Blatt Papier.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [10], [11]"
+    },
+    {
+      "beat": "blatt-schweiz",
+      "n": 1,
+      "text": "Rasenberger hat sich schon vor Jahren mit der Schweiz und ihren Dorfgemeinschaften beschäftigt.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [11]"
+    },
+    {
+      "beat": "blatt-schweiz",
+      "n": 2,
+      "text": "Und nun steht auf dem Blatt, dass Rüterberg sich seine eigenen Gesetze geben soll.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [11]"
+    },
+    {
+      "beat": "blatt-warten",
+      "n": 1,
+      "text": "Und dann entscheiden sie.",
+      "verdict": "supported",
+      "reason": "transition"
+    },
+    {
+      "beat": "blatt-ja",
+      "n": 1,
+      "text": "Alle stimmen zu.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [12]"
+    },
+    {
+      "beat": "blatt-republik",
+      "n": 1,
+      "text": "Sie wollen sich nicht länger bevormunden lassen.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [12]"
+    },
+    {
+      "beat": "blatt-republik",
+      "n": 2,
+      "text": "Ihr Dorf ist jetzt eine Dorfrepublik.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [12]"
+    },
+    {
+      "beat": "blatt-mauer",
+      "n": 1,
+      "text": "Und schon am nächsten Tag öffnet sich in Berlin die Grenze.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [12]"
+    },
+    {
+      "beat": "blatt-noch-zu",
+      "n": 1,
+      "text": "Nur am Dorftor geht die Kontrolle noch mehrere Tage weiter.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [13]"
+    },
+    {
+      "beat": "blatt-noch-zu",
+      "n": 2,
+      "text": "Wer in der DDR lebt, darf jetzt in den Westen reisen, aber immer noch nicht nach Rüterberg.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [13]"
+    },
+    {
+      "beat": "blatt-wachen",
+      "n": 1,
+      "text": "Irgendwann werden die Wachen klammheimlich abgezogen, und dann ist auch das Tor verschwunden.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [13]"
+    },
+    {
+      "beat": "blatt-titel",
+      "n": 1,
+      "text": "Seit 1991 darf das Dorf seinen Titel offiziell tragen.",
+      "verdict": "supported",
+      "reason": "lietz-76 [5]; rueterberg-planet-wissen [14]"
+    },
+    {
+      "beat": "blatt-titel",
+      "n": 2,
+      "text": "Und den hat sich diesmal kein Gauleiter ausgedacht und kein Ministerpräsident, sondern das Dorf selbst.",
+      "verdict": "supported",
+      "reason": "rueterberg-planet-wissen [11], [12]"
+    },
+    {
+      "beat": "blatt-chemnitz",
+      "n": 1,
+      "text": "Im Frühjahr 1990 werden auch die Karl-Marx-Städter gefragt.",
+      "verdict": "supported",
+      "reason": "chemnitz-bundesregierung [2], [4]"
+    },
+    {
+      "beat": "blatt-chemnitz",
+      "n": 2,
+      "text": "Sechsundsiebzig Prozent stimmen für den alten Namen, und das größte Licht auf -itz geht wieder an: Chemnitz.",
+      "verdict": "supported",
+      "reason": "chemnitz-bundesregierung [2], [4]; ortsnamen-gezaehlt [14]"
+    },
+    {
+      "beat": "ende-65",
+      "n": 1,
+      "text": "Und die übrigen?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "ende-65",
+      "n": 2,
+      "text": "Von den 146 Änderungen aus der NS-Zeit galten 2004 noch immer 65, also fast jede zweite.",
+      "verdict": "supported",
+      "reason": "lietz-50 [2] (146 minus 81)"
+    },
+    {
+      "beat": "ende-rueterberg",
+      "n": 1,
+      "text": "Rüterberg ist eine davon.",
+      "verdict": "supported",
+      "reason": "lietz-68 [3]; lietz-50 [2]"
+    },
+    {
+      "beat": "ende-rueterberg",
+      "n": 2,
+      "text": "Wendisch Wehningen hat niemand wieder eingeführt.",
+      "verdict": "supported",
+      "reason": "lietz-68 [3]"
+    },
+    {
+      "beat": "ende-kein-antrag",
+      "n": 1,
+      "text": "Nach 1989, schreibt Lietz, gab es keinen einzigen Antrag, eine davon rückgängig zu machen.",
+      "verdict": "supported",
+      "reason": "lietz-60 [5]"
+    },
+    {
+      "beat": "ende-kein-antrag",
+      "n": 2,
+      "text": "Er hat das im Jahr 2004 geschrieben.",
+      "verdict": "supported",
+      "reason": "lietz-60 (year in the document id)"
+    },
+    {
+      "beat": "ende-stand",
+      "n": 1,
+      "text": "Vielleicht hat sich seitdem etwas geändert, das haben wir nicht geprüft.",
+      "verdict": "supported",
+      "reason": "marked guess"
+    },
+    {
+      "beat": "ende-zuhause",
+      "n": 1,
+      "text": "Und vermutlich denkt in Freienhufen kaum jemand an 1937, wenn er am Ortsschild vorbeifährt.",
+      "verdict": "supported",
+      "reason": "marked guess"
+    },
+    {
+      "beat": "ende-zuhause",
+      "n": 2,
+      "text": "Es ist wohl einfach der Name von zu Hause.",
+      "verdict": "supported",
+      "reason": "marked guess"
+    },
+    {
+      "beat": "ende-strasse",
+      "n": 1,
+      "text": "Ganz weg ist der alte Name trotzdem nicht, denn seit 1992 gibt es in Freienhufen eine Dobristroher Straße.",
+      "verdict": "supported",
+      "reason": "lietz-68 [5]"
+    },
+    {
+      "beat": "ende-liste",
+      "n": 1,
+      "text": "Und die Liste aus dem Osthavelland?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "ende-liste",
+      "n": 2,
+      "text": "Bötzow steht heute noch auf der Karte, und Kartzow auch.",
+      "verdict": "supported",
+      "reason": "ortsnamen-gezaehlt [12]; lietz-74 [16]"
+    },
+    {
+      "beat": "ende-antwort",
+      "n": 1,
+      "text": "Wer hat also Angst vor einem Ortsschild?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "ende-antwort",
+      "n": 2,
+      "text": "Vielleicht jeder, der behaupten will, dass vor ihm niemand da war.",
+      "verdict": "supported",
+      "reason": "marked guess"
+    },
+    {
+      "beat": "ende-antwort",
+      "n": 3,
+      "text": "Denn das Schild widerspricht ihm, ganz still, jeden Tag.",
+      "verdict": "supported",
+      "reason": "marked guess (continues sentence 2)"
+    },
+    {
+      "beat": "ende-bula",
+      "n": 1,
+      "text": "Bula hat uns wohl nicht mehr hinterlassen als einen Namen, und vielleicht ist nicht einmal der ganz sicher.",
+      "verdict": "supported",
+      "reason": "marked guess"
+    },
+    {
+      "beat": "ende-bula",
+      "n": 2,
+      "text": "Aber nach so langer Zeit ist das schon viel.",
+      "verdict": "supported",
+      "reason": "marked guess (comment on sentence 1)"
+    },
+    {
+      "beat": "ende-du",
+      "n": 1,
+      "text": "Und jetzt du.",
+      "verdict": "supported",
+      "reason": "transition"
+    },
+    {
+      "beat": "ende-du",
+      "n": 2,
+      "text": "Achte einmal auf das nächste Ortsschild, an dem du vorbeikommst, und zwar nicht auf den ganzen Namen, sondern nur auf die letzten Buchstaben.",
+      "verdict": "supported",
+      "reason": "transition"
+    },
+    {
+      "beat": "ende-schluss",
+      "n": 1,
+      "text": "Wie endet dein Ort?",
+      "verdict": "supported",
+      "reason": "question"
+    }
+  ]
+}

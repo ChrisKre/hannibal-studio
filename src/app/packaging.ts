@@ -16,7 +16,7 @@ import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { CHROME_FLAGS, chromePath } from "../map/stills.ts";
 import { sceneStills } from "../scene/command.ts";
-import { copiedRun, type Fact, openRivals, Project, type Review, type Script, scriptHash, sentences, type Source } from "../check/content.ts";
+import { copiedRun, type Fact, openRivals, Project, type Review, reviewState, type Script, scriptHash, sentences, type Source } from "../check/content.ts";
 import type { Episode } from "../check/episodes.ts";
 
 export interface TitleOption {
@@ -203,13 +203,13 @@ export function sourcesData(p: Project, id: string): SourcesData {
   const draft: string[] = [];
   const withheld: string[] = [];
   if (!review) draft.push("the fact-checker has not read the script");
-  else if (!current) draft.push("the script changed since the fact-checker read it");
+  else if (!current && reviewState(p, e.script) === "lapsed") draft.push("the script changed since the fact-checker read it");
   const unverified = new Set<string>();
   const beats = s.beats.map((b): SourcedBeat => {
     const facts = (b.facts ?? []).map((fid): SourcedFact => {
       const f = p.read<Fact>("facts", fid);
       if (!f) throw new Error(`The script names "${fid}", which is not a fact.`);
-      if (!p.isVerified(fid)) unverified.add(fid);
+      if (!p.isVerified(fid) && !p.notJudgedHere(fid)) unverified.add(fid);
       let claim = f.claim;
       const citations = (f.sources ?? []).map((ref) => {
         const src = p.read<Source>("sources", ref.source);

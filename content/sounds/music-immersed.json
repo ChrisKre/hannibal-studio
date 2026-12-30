@@ -1,0 +1,27 @@
+{
+  "id": "music-immersed",
+  "kind": "music",
+  "what": "Piano and strings, minimal and calm",
+  "stands_for": "quiet after the turn: a gate opens, a name stays",
+  "status": "proposal",
+  "version": 1,
+  "mood": "calming, mystical, relaxed, somber",
+  "tempo": 64,
+  "for": [
+    "place-names-a"
+  ],
+  "file": "music-immersed.mp3",
+  "source": {
+    "site": "incompetech.com (Kevin MacLeod)",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Immersed.mp3",
+    "author": "Kevin MacLeod",
+    "title": "Immersed",
+    "fetched": "2026-12-30"
+  },
+  "licence": "cc-by-4.0",
+  "credit": "\"Immersed\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/",
+  "note": "Instruments: Piano, Strings. 00:04:09 long. Proposed for the film on place names (#757).",
+  "sha256": "870fa4f642816b2207cf74e48c36cbbbd147df99be24f08f29aa26ac0597a44b",
+  "seconds": 249
+}

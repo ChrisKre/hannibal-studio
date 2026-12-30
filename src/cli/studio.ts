@@ -11,7 +11,7 @@ import { spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { createInterface } from "node:readline/promises";
-import { beatSources, checkFact, checkProject, copiedFromPrivate, type Fact, type Issue, privateLibrary, Project, type Review, type Script, scriptHash, sentences, type Source, VERDICTS } from "../check/content.ts";
+import { beatSources, checkFact, checkProject, copiedFromPrivate, type Fact, type Issue, privateLibrary, Project, type Review, reviewState, type Script, scriptHash, sentences, type Source, VERDICTS } from "../check/content.ts";
 import { missingIssue, type PullRequest } from "../check/names-issue.ts";
 import { type ChangedFile, classify, type ReadFile } from "../check/size.ts";
 import { rebuild } from "../library/fetch.ts";
@@ -20,7 +20,7 @@ import { lightArg, needsThree, scene, sceneSite } from "../scene/command.ts";
 import { preview } from "../scene/preview.ts";
 import { studioCommand } from "../studio/cli.ts";
 import { coverage, nextToRead, readQueue } from "../check/reading.ts";
-import { type Entity, type Event, eventCopiedFromPrivate, eventHash, eventSources, eventVerdictOf } from "../check/context.ts";
+import { type Entity, type Event, eventCopiedFromPrivate, eventHash, eventNotJudgedHere, eventSources, eventVerdictOf } from "../check/context.ts";
 import { find, timeline, uses } from "../check/query.ts";
 import { type Episode, episodeNeeds } from "../check/episodes.ts";
 import { PAGE_URL, writePages } from "../app/pages.ts";
@@ -36,7 +36,7 @@ import { voice } from "../voice/command.ts";
 import { planText, proposals } from "../check/proposals.ts";
 import { episodeEventFacts, factsWithoutEvent, readUnlinked, staleness, staleText } from "../check/outline.ts";
 import { openSeriesComments, readSeriesPlan, SERIES_PLAN, type SeriesPlan } from "../check/series.ts";
-import { readBeatSheet, sheetState, type BeatSheet } from "../check/beatsheet.ts";
+import { readBeatSheet, storyState, type BeatSheet } from "../check/beatsheet.ts";
 
 
 function report(issues: Issue[]): number {
@@ -59,6 +59,8 @@ function section(file: string, heading: string): string | undefined {
 }
 
 function status(): number {
+  const lib = privateLibrary();
+  console.log(lib && existsSync(lib) ? `Private library: found, ${lib}` : `Private library: missing${lib ? `, HANNIBAL_LIBRARY names ${lib}` : " (HANNIBAL_LIBRARY is not set)"}. What rests on the owner's books is not judged here`);
   const plan = join(ROOT, "docs", "plan.md");
   const step = existsSync(plan) ? readFileSync(plan, "utf8").match(/^\*\*Current step:\*\*\s*(.+)$/m)?.[1] : undefined;
   console.log(`Current step: ${step ?? "(docs/plan.md names none)"}`);
@@ -71,7 +73,7 @@ function status(): number {
   for (const id of facts) {
     const f = p.read<Fact>("facts", id)!;
     const v = p.verdictOf(id)?.verdict;
-    const s = v === "supported" ? "verified" : v ? `compared, verifier says ${v}` : f.status === "compared" ? "compared, not yet verified" : String(f.status);
+    const s = v === "supported" ? "verified" : v ? `compared, verifier says ${v}` : p.notJudgedHere(id) ? "judged by the verifier, not judged here (library missing)" : f.status === "compared" ? "compared, not yet verified" : String(f.status);
     by.set(s, [...(by.get(s) ?? []), id]);
   }
   const checked = facts.filter((id) => p.isChecked(id)).length;
@@ -81,7 +83,8 @@ function status(): number {
   if (events.length) {
     const judged = events.filter((id) => eventVerdictOf(p, id)?.verdict === "supported").length;
     const told = events.filter((id) => (p.read<Event>("events", id)!.facts ?? []).some((f) => p.isVerified(f))).length;
-    console.log(`\nEvents: ${events.length}, told by a verified fact: ${told}, place and time verified: ${judged}; entities: ${p.ids("entities").length}`);
+    const unseen = events.filter((id) => eventNotJudgedHere(p, id)).length;
+    console.log(`\nEvents: ${events.length}, told by a verified fact: ${told}, place and time verified: ${judged}${unseen ? `, not judged here (library missing): ${unseen}` : ""}; entities: ${p.ids("entities").length}`);
   }
   try {
     const without = factsWithoutEvent(p);
@@ -100,9 +103,9 @@ function status(): number {
     console.log(`\nScripts:`);
     for (const id of scripts) {
       const r = p.read<Review>("reviews", id);
-      const current = r && r.hash === scriptHash(p, p.read<Script>("scripts", id)!);
+      const state = reviewState(p, id);
       const n = (v: string) => r!.sentences.filter((x) => x.verdict === v).length;
-      console.log(`  ${id}: ${!r ? "not reviewed by the fact-checker" : !current ? "review has lapsed" : `reviewed, ${n("supported")} sentences supported, ${n("partly")} partly, ${n("unsupported")} unsupported`}`);
+      console.log(`  ${id}: ${state === "none" ? "not reviewed by the fact-checker" : state === "lapsed" ? "review has lapsed" : state === "unseen" ? "reviewed, not judged here (library missing)" : `reviewed, ${n("supported")} sentences supported, ${n("partly")} partly, ${n("unsupported")} unsupported`}`);
     }
   }
   const episodes = p.ids("episodes");
@@ -127,8 +130,8 @@ function status(): number {
       const e = p.read<Episode>("episodes", id)!;
       const n = `Episode ${e.number} (${e.title})`;
       const sheet = sheetOf(id);
-      const state = sheetState(sheet);
-      if (state === "waiting" || state === "changed") waiting.push(`${n}: the story, beat sheet version ${sheet!.version} (content/beatsheets/${id}.json)`);
+      const state = storyState(sheet, e.script);
+      if (state === "waiting" || state === "changed") waiting.push(`${n}: the story, ${e.script ? `script ${e.script} with ` : ""}beat sheet version ${sheet!.version}`);
       const brief = typeof e.brief === "string" ? p.read<{ version?: number; approved?: { version: number } | null }>("briefs", e.brief) : undefined;
       if (brief && brief.approved?.version !== brief.version) waiting.push(`${n}: the storyboard, version ${brief.version ?? "?"} (Episode pages, Storyboard tab)`);
       const { next, needs } = episodeNeeds(p, e);
@@ -144,8 +147,8 @@ function status(): number {
       const open = comments.get(id) ?? 0;
       console.log(`       series plan: ${plan?.episodes?.[id]?.blocks?.length ? "yes" : "none"}${open ? `; ${open} series comment${open === 1 ? "" : "s"} of the owner open` : ""}`);
       const sheet = sheetOf(id);
-      const state = sheetState(sheet);
-      if (sheet) console.log(`       beat sheet: version ${sheet.version}, ${state === "approved" ? "approved" : state === "changed" ? `changed since you approved version ${sheet.approved!.version}` : "waits for the owner's yes"}`);
+      const state = storyState(sheet, e.script);
+      if (sheet) console.log(`       story: beat sheet version ${sheet.version}, ${state === "approved" ? "approved" : state === "changed" ? `changed since you said yes to version ${sheet.approved!.version}` : state === "planned" ? "no script yet" : `its script ${e.script} waits for the owner's yes`}`);
       for (const st of staleness(p, e)) console.log(`       stale: ${staleText(st)}`);
     }
   }
@@ -170,9 +173,16 @@ function packet(args: string[]): number {
   const unverified = args.includes("--unverified");
   const named = args.filter((a) => !a.startsWith("--"));
   for (const id of named) if (!p.read<Fact>("facts", id) && !p.read<Event>("events", id)) return fail(`There is no fact or event called "${id}".`);
-  const ids = unverified ? p.ids("facts").filter((id) => p.read<Fact>("facts", id)!.status === "compared" && !p.verdictOf(id)) : named.filter((id) => p.read<Fact>("facts", id));
+  const wanted = unverified ? p.ids("facts").filter((id) => p.read<Fact>("facts", id)!.status === "compared" && !p.verdictOf(id)) : named.filter((id) => p.read<Fact>("facts", id));
+  const ids = wanted.filter((id) => !p.factUnseen(id));
   // An event's place and time are judged when every fact it names has its passages here.
   const eventIds = unverified ? p.ids("events").filter((id) => !eventVerdictOf(p, id) && eventHash(p, p.read<Event>("events", id)!)) : named.filter((id) => !p.read<Fact>("facts", id));
+  const left = wanted.length - ids.length;
+  if (left) {
+    const missing = `The private library is missing (HANNIBAL_LIBRARY): ${left} of ${wanted.length} facts rest on the owner's books and cannot be packed here.`;
+    if (!unverified || !(ids.length || eventIds.length)) return fail(missing);
+    console.error(missing);
+  }
   const passages: Record<string, { document: string; passage: string; language: string; access: "free" | "private"; text: string }> = {};
   const addPassage = (s: string) => {
     const src = p.read<Source>("sources", s)!;
@@ -290,6 +300,8 @@ function scriptPacket(arg: string | undefined): number {
   const p = new Project(ROOT);
   const s = arg.endsWith(".json") && existsSync(arg) ? (JSON.parse(readFileSync(arg, "utf8")) as Script) : p.read<Script>("scripts", arg);
   if (!s) return fail(`There is no script called "${arg}".`);
+  const unseen = new Set(s.beats.flatMap((b) => p.unseen(beatSources(p, b)))).size;
+  if (unseen) return fail(`The private library is missing (HANNIBAL_LIBRARY): ${unseen} passages of this script are in the owner's books, so it cannot be packed here.`);
   const hash = scriptHash(p, s);
   if (!hash) return fail("A fact this script names is missing, or one of its passages has no text: there is nothing to check against.");
   const passages: Record<string, { document: string; passage: string; language: string; text: string }> = {};

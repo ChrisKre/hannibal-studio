@@ -8,7 +8,7 @@
  *              with neither facts nor `without_fact`; an id used twice; an approval of a version that does not exist
  *   warnings   a block that is a protocol (no "but" and no "therefore"); a block without a hook; a disputed fact whose
  *              block does not say how the disagreement is told; a countdown without a clock; the same archetype as the
- *              episode before; a script written while the sheet is not approved as it is now
+ *              episode before; a sheet, or the script the owner heard with it, changed for another since his yes
  *
  * It judges only what the sheet names. Whether a link's facts carry what it says is the fact-checker's work, once the
  * script tells it; whether the sheet is exciting is the owner's.
@@ -45,8 +45,8 @@ export interface BeatSheet {
   /** The language its words are written in: the episode's, so the owner judges them as they will sound. */
   language?: string;
   covers?: string;
-  /** Set only in a pull request the owner approves: the version he said yes to. */
-  approved?: { version: number; at: string } | null;
+  /** Set only in the pull request the owner merges as his yes to the Story: the version, and the script he heard with it. Without `script` the yes is from before 30 Dec 2026, to the sheet alone. */
+  approved?: { version: number; script?: string; at: string } | null;
   archetype: string;
   why?: string;
   stakes?: string;
@@ -60,11 +60,14 @@ export function readBeatSheet(p: Project, episode: string): BeatSheet | undefine
   return p.read<BeatSheet>("beatsheets", episode);
 }
 
-/** Where a sheet stands for the owner: none, waiting for his yes (new, or changed since), or approved as it is. */
-export function sheetState(s: BeatSheet | undefined): "none" | "waiting" | "changed" | "approved" {
+/**
+ * Where an episode's story, its sheet with the script written from it, stands for the owner (one yes for both, 30 Dec 2026):
+ * none; planned, a sheet nobody has written a script from; waiting for his yes; changed since it; or approved as it is.
+ */
+export function storyState(s: BeatSheet | undefined, script: string | undefined): "none" | "planned" | "waiting" | "changed" | "approved" {
   if (!s) return "none";
-  if (!s.approved) return "waiting";
-  return s.approved.version === s.version ? "approved" : "changed";
+  if (!s.approved) return script ? "waiting" : "planned";
+  return s.approved.version === s.version && (!s.approved.script || s.approved.script === script) ? "approved" : "changed";
 }
 
 const list = (v: unknown): string[] => (Array.isArray(v) ? v.filter((x): x is string => typeof x === "string") : []);
@@ -160,10 +163,9 @@ export function checkBeatSheets(p: Project): Issue[] {
       needFacts(`viewer_knows ${i + 1}`, k.facts);
       if (k.until !== undefined && !ids.has(k.until)) error(`viewer_knows ${i + 1} lasts until block "${k.until}", which the sheet does not have`);
     }
-    // The script is written from the approved sheet. One written before, or a sheet changed since, is said so.
-    const state = sheetState(s);
-    if (e && typeof e.script === "string" && state !== "approved" && e.status !== "locked" && e.status !== "published")
-      warn(state === "changed" ? `changed since the owner approved version ${s.approved!.version}; the script follows version ${s.version} only after his yes` : `is not approved by the owner yet; the script "${e.script}" is rewritten from it after his yes`);
+    // What waits for a first yes is no fault: `status` lists it. A story that is no longer the one he said yes to is.
+    if (e && s.approved && e.status !== "locked" && e.status !== "published" && storyState(s, typeof e.script === "string" ? e.script : undefined) === "changed")
+      warn(`the owner said yes to version ${s.approved.version}${s.approved.script ? ` with the script "${s.approved.script}"` : ""}; the sheet is at version ${s.version}${e.script ? `, the script is "${e.script}"` : ""}, and needs his yes again`);
   }
   // Two episodes in a row told the same way.
   const byNumber = new Map([...episodes].map(([id, e]) => [e.number, id]));

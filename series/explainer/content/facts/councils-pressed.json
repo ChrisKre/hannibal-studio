@@ -1,0 +1,28 @@
+{
+  "claim": "On 7 September 1937 the Regierungspräsident in Potsdam told the Landrat in Beeskow to send in formal applications from the mayors by the 25th, with the record of the councillors' hearing, and to have objections removed in good time. A second letter told the Landrat of Teltow to use his personal influence, together with the district leader of the NSDAP, to dispel the councillors' objections in good time",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-52",
+      "words": "entsprechende förmliche Anträge der Bürgermeister mir bis zum 25. d. M. spätestens vorzulegen"
+    },
+    {
+      "source": "lietz-53",
+      "words": "daß etwaige Bedenken gegen die Umbenennung durch Aufklärung möglichst rechtzeitig beseitigt werden"
+    },
+    {
+      "source": "lietz-53",
+      "words": "in dieser Richtung ihren persönlichen Einfluß im Benehmen mit dem Kreisleiter aufzubieten und rechtzeitig durch Aufklärung Bedenken der Gemeinderäte zu zerstreuen"
+    },
+    {
+      "source": "lietz-74",
+      "words": "Schreiben des Regierungspräsidenten an den Landrat in Beeskow vom 7.9.1937"
+    }
+  ],
+  "when": "7 September 1937",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e854b22820a8a0eb1c5f887ec7169899c5a5aaff7fecc291b6020e7e7e82513d"
+  }
+}

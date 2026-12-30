@@ -8,7 +8,7 @@
  */
 import { type Beat, type Fact, Project, type Script } from "./content.ts";
 import { type Episode, episodeFacts } from "./episodes.ts";
-import { dateKey, dateSpan, daySpan, type Entity, entityFactId, type Event, eventFacts, eventVerdictOf, parseDate, readSite } from "./context.ts";
+import { dateKey, dateSpan, daySpan, type Entity, entityFactId, type Event, eventFacts, eventNotJudgedHere, eventVerdictOf, parseDate, readSite } from "./context.ts";
 
 export interface Query {
   place?: string;
@@ -158,7 +158,7 @@ export class Index {
     const f = this.p.read<Fact>("facts", id);
     if (!f) return "missing";
     const v = this.p.verdictOf(id)?.verdict;
-    const s = v === "supported" ? "verified" : v ? `verifier: ${v}` : f.status;
+    const s = v === "supported" ? "verified" : v ? `verifier: ${v}` : this.p.notJudgedHere(id) ? `${f.status}, not judged here (library missing)` : f.status;
     return this.p.isChecked(id) ? `${s}, checked` : s;
   }
 
@@ -181,7 +181,7 @@ export class Index {
       before: e.before ?? [],
       disputed_by: e.disputed_by ?? [],
       topics: e.topics ?? [],
-      verifier: eventVerdictOf(this.p, id)?.verdict ?? null,
+      verifier: eventVerdictOf(this.p, id)?.verdict ?? (eventNotJudgedHere(this.p, id) ? "not judged here (library missing)" : null),
       facts: (e.facts ?? []).map(fact),
       reckoned_from: eventFacts(e).filter((f) => !(e.facts ?? []).includes(f)).map(fact),
     };
@@ -294,7 +294,8 @@ export function timeline(root: string, args: string[]): number {
     const e = ix.events.get(id)!;
     const n = (e.facts ?? []).length;
     const v = (e.facts ?? []).filter((f) => ix.p.isVerified(f)).length;
-    console.log(`${whenLine(e).padEnd(44)} ${id}: ${e.title}  [${n} facts, ${v} verified]`);
+    const u = (e.facts ?? []).filter((f) => ix.p.notJudgedHere(f)).length;
+    console.log(`${whenLine(e).padEnd(44)} ${id}: ${e.title}  [${n} facts, ${v} verified${u ? `, ${u} not judged here` : ""}]`);
   }
   return 0;
 }

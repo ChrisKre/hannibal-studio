@@ -26,7 +26,7 @@ Single-threaded, fixed order, no clock or randomness in any output. Two builds g
 
 ## The small map
 
-`data/map/STAGE.ground.br` (`src/map/ground-pack.ts`, 40 to 220 kB) says of every cell of a stage whether it is sea, lake, river or higher than 1,500 m, with the river lines and the stage's named places. `map build` writes it, and a test compares its `from` with the sha256 of `relief.bin` in `STAGE.build.json`. With it the check of [who stands where](../scenes/formats.md#scenes-contentscenesidjson) gives the same answer on GitHub, where no stage is built. It exists for `campaign`, `rhone` and `rhone-crossing`; the Alps stage gets one with its next build.
+`data/map/STAGE.ground.br` (`src/map/ground-pack.ts`, 40 to 220 kB) says of every cell of a stage whether it is sea, lake, river or higher than 1,500 m, with the river lines and the stage's named places. `map build` writes it, and a test compares its `from` with the sha256 of `relief.bin` in `STAGE.build.json`. With it the check of [who stands where](../scenes/formats.md#scenes-contentscenesidjson) gives the same answer on GitHub, where no stage is built. All four Hannibal stages have one.
 
 ## What is what
 
@@ -106,8 +106,9 @@ Fields of `data/map/STAGE.json`. Hannibal's stages use `lakes` (each with its re
 | `lakes`: `[{ name, lon, lat }]` | Only these lakes are water; every other lake or reservoir of the mask becomes level ground. A point that hits no lake is refused. Without the list the mask's lakes keep their flag, and a campaign map draws every one as water at the sea's height |
 | `drawn.lakes` | On a campaign map the lakes lie at their own height, a little under their shore |
 | `drawn.rivers` | How many times larger than they are the rivers count when a campaign map draws them. The drawing shows a river from 7,300 km² of land above it on near pictures and from 20,000 on the widest; `3` divides both by three. Where a river runs never changes |
-| `drawn.heights` | How high a campaign map raises the land, as a share of what it does otherwise. Snow stays on the same mountains |
+| `drawn.heights` | How high the land is raised, as a share of what it is otherwise. On a campaign map snow stays on the same mountains. Close ground (cells up to 100 m) is raised three times life, so `0.53` is 1.6 times; it then also gets the rock and light of the high mountains |
 | `drawn.woods`: `{ size, from }` | The invented woods: km from one clump to the next (80 otherwise), and how high the noise must stand for one (0.52 otherwise; more is less wood). They keep off the rivers |
+| `drawn.open`: `[{ x, y, r }]` | Close ground only: open country, without the invented woods and groves, about `r` metres round each place (stage metres), with an uneven edge. For a field where the lines must be seen |
 
 **North of 50 N** the dataset's pixels are 1.5 arc seconds wide and 1 high. A stage that reaches there needs `thin` as a multiple of three, so that a block of pixels stays square.
 
@@ -152,7 +153,7 @@ The owner's rule (7 December 2026): whatever the map shows that no fact backs is
 | The ground's colours (meadow, rock, the tint by height) | Chosen. They claim nothing about what grew there | [Style guide](../../style.md), `data/block-style.json` |
 | Cities: hill, walls, houses, temples, harbour, the posts of a siege | **Invented.** The city stands far larger than life, so its middle may lie inland of its true spot | `data/city-plans.json`, `src/kits/cities/index.ts` |
 | Fields and roads close around a city | **Invented**, scattered by each city's number. The roads are no known roads | [campaign map](../campaign-map/README.md#cities) |
-| Woods and groves | **Invented**, placed by noise. Open: [#145](https://github.com/ChrisKre/hannibal-studio/issues/145) | [renderer](../renderer/README.md#what-no-fact-backs) |
+| Woods and groves, and where a stage keeps them away (`drawn.open`) | **Invented**, placed by noise. Open: [#145](https://github.com/ChrisKre/hannibal-studio/issues/145) | [renderer](../renderer/README.md#what-no-fact-backs) |
 | Ink edges, the grain of rock and grass, leaves, dark hollows, heights raised | Decoration; the heights are raised so that hills read ([style guide](../../style.md)) | [renderer](../renderer/README.md#what-no-fact-backs) |
 | The light: day, evening, golden hour, the sun in the west | Chosen mood. No fact gives an hour, except where a scene's night rests on one. Open: [#146](https://github.com/ChrisKre/hannibal-studio/issues/146) | `light` in `data/block-style.json` |
 | The sea's colour, paler towards the shore | Decoration; says nothing of depth | [The Rhône stage](#the-rhône-stage) |

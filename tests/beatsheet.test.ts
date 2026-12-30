@@ -8,7 +8,7 @@ import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { afterEach, test } from "node:test";
 import { Project } from "../src/check/content.ts";
-import { checkBeatSheets, sheetState, type BeatSheet } from "../src/check/beatsheet.ts";
+import { checkBeatSheets, storyState, type BeatSheet } from "../src/check/beatsheet.ts";
 import { classify } from "../src/check/size.ts";
 
 const made: string[] = [];
@@ -92,14 +92,36 @@ test("warnings: a protocol, a block without a hook, a countdown without a clock,
   for (const want of [/no "but" and no "therefore"/, /ends on no hook/, /countdown without a clock/, /as the episode before it/]) assert.match(all, want);
 });
 
-test("the owner's yes: a script waits for the sheet as it is now, and a change to a sheet is a big pull request", () => {
-  assert.equal(sheetState(undefined), "none");
-  assert.equal(sheetState(sound()), "waiting");
-  assert.equal(sheetState(sound({ version: 2, approved: { version: 1, at: "x" } })), "changed");
-  assert.equal(sheetState(sound({ approved: { version: 1, at: "x" } })), "approved");
+test("the owner's yes: one for the sheet and its script together, and it lapses when either is another one", () => {
+  const yes = (script?: string) => ({ version: 1, at: "2026-12-30", ...(script ? { script } : {}) });
+  assert.equal(storyState(undefined, "b-s"), "none");
+  assert.equal(storyState(sound(), undefined), "planned");
+  assert.equal(storyState(sound(), "b-s"), "waiting");
+  assert.equal(storyState(sound({ approved: yes("b-s") }), "b-s"), "approved");
+  assert.equal(storyState(sound({ approved: yes("b-s") }), "b-t"), "changed");
+  assert.equal(storyState(sound({ version: 2, approved: yes("b-s") }), "b-s"), "changed");
+  assert.equal(storyState(sound({ approved: yes() }), "b-s"), "approved", "a yes to the sheet alone, from before");
   const told = sound();
   told.blocks![0].disputed = { facts: ["king-dies"], how: "Two tellings." };
-  assert.match(texts(project({ b: told }, { script: "b-s", status: "draft" }), "warning").join("\n"), /not approved by the owner yet/);
-  assert.deepEqual(texts(project({ b: { ...told, approved: { version: 1, at: "2026-12-17" } } }, { script: "b-s", status: "draft" }), "warning"), []);
-  assert.equal(classify([{ filename: "content/beatsheets/b.json", status: "modified", additions: 1, deletions: 1 }]).size, "big");
+  const warnings = (over: Partial<BeatSheet>) => texts(project({ b: { ...told, ...over } }, { script: "b-s", status: "draft" }), "warning");
+  assert.deepEqual(warnings({}), [], "waiting for a first yes is no fault");
+  assert.deepEqual(warnings({ approved: yes("b-s") }), []);
+  assert.match(warnings({ approved: yes("b-old") }).join(), /said yes to version 1 with the script "b-old".*needs his yes again/);
+  assert.match(warnings({ version: 2, approved: yes("b-s") }).join(), /at version 2/);
+});
+
+test("the size rule: a beat sheet merges itself until the owner's yes is on it", () => {
+  const size = (base: object | undefined, head: object | undefined, over = {}, name = "content/beatsheets/b.json") =>
+    classify([{ filename: name, status: base ? "modified" : "added", additions: 1, deletions: 1, ...over }], (_, side) => ((side === "base" ? base : head) ? JSON.stringify(side === "base" ? base : head) : undefined)).size;
+  const yes = { version: 1, at: "x" };
+  assert.equal(size(undefined, { version: 1 }), "small");
+  assert.equal(size({ version: 1 }, { version: 2 }), "small");
+  assert.equal(size({ version: 1 }, { version: 2 }, {}, "series/goats/content/beatsheets/b.json"), "small");
+  assert.equal(size({ version: 1 }, { version: 1, approved: yes }), "big", "his yes");
+  assert.equal(size({ version: 1, approved: yes }, { version: 2, approved: yes }), "big", "a story he said yes to");
+  assert.equal(size({ version: 1, approved: yes }, { version: 2 }), "big", "his yes taken away");
+  assert.equal(size({ version: 1 }, undefined, { status: "removed" }), "big");
+  assert.equal(size({ version: 1 }, { version: 1 }, { status: "renamed", previous_filename: "content/beatsheets/a.json" }), "big");
+  assert.equal(size({ version: 1 }, undefined), "big", "unreadable");
+  assert.equal(classify([{ filename: "content/beatsheets/b.json", status: "modified", additions: 1, deletions: 1 }]).size, "big", "without the files");
 });

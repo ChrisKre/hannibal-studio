@@ -1,0 +1,100 @@
+{
+  "about": "The presumed field of the battle against the Helvetii, close: the ground of views 11 and 12 of episode 1. THE PLACE IS DISPUTED: the notes of the Landmark edition put it north-west of Toulon-sur-Arroux (fact landmark-battlefield-near-toulon), Goldsworthy says it cannot be located (fact goldsworthy-battlefield-not-located). The owner chose to show it there as presumed. Every number here is a choice, not a measurement; the build records what came out in battlefield.build.json.",
+  "projection": {
+    "kind": "transverse mercator, WGS 84",
+    "lon0": 4.107,
+    "lat0": 46.708,
+    "k0": 1,
+    "why": "Conformal, centred on the stage: the scale error is under 0.001 %."
+  },
+  "stage": {
+    "west": -8000,
+    "east": 8000,
+    "south": -4500,
+    "north": 4500,
+    "cell": 10,
+    "why": "16 by 9 km: the two hills lie in the middle, the pictures are 4 to 5.6 km wide. The cell of 10 m is finer than the measured heights (30 m): it keeps banks and slopes smooth close up and adds no detail."
+  },
+  "water": {
+    "west": -30000,
+    "east": 60000,
+    "south": -15000,
+    "north": 75000,
+    "cell": 60,
+    "riverKm2": 500,
+    "plain": {
+      "radius": 600,
+      "relief": 30,
+      "km2": 500
+    },
+    "tiles": [
+      "N46_00_E003_00",
+      "N46_00_E004_00",
+      "N47_00_E003_00",
+      "N47_00_E004_00"
+    ],
+    "thin": 1,
+    "why": "Computed at 60 m over the four tiles that hold the land above Toulon-sur-Arroux. Only the Arroux is drawn (500 km²): brooks would be drawn some 30 m wide, across the field between the hills, and no source names one."
+  },
+  "lakes": [],
+  "lakesWhy": "No lake here belongs to the story: what the mask calls lakes are ponds and pits under one square kilometre. They are level ground.",
+  "tiles": [
+    "N46_00_E003_00",
+    "N46_00_E004_00"
+  ],
+  "drawn": {
+    "open": [
+      {
+        "x": -1100,
+        "y": 50,
+        "r": 1000
+      },
+      {
+        "x": 0,
+        "y": 200,
+        "r": 1000
+      },
+      {
+        "x": 900,
+        "y": 300,
+        "r": 1000
+      }
+    ],
+    "why": "The woods are invented, and by chance the densest stood on the slope and in the valley where the lines meet. The field between the two hills is kept open, or neither the hills nor the lines could be seen. No source says what grew there."
+  },
+  "marks": [
+    {
+      "id": "battle-near-bibracte",
+      "label": "Schlachtfeld, vermutet",
+      "lon": 4.1024,
+      "lat": 46.7103,
+      "grade": "chosen",
+      "why": "The same guess as on gaul-east, whose mark lies about 1 km further north: the area is the owner's choice (30 December 2026) after the notes of the Landmark edition. The spot is the studio's reading of today's ground: a long hill in the west for the Roman lines, a second one some 1.6 km east of them, as Caesar tells of a hill about a mile away (fact boii-and-tulingi-in-the-flank)."
+    }
+  ],
+  "shots": {
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 13000
+    },
+    "battle": {
+      "x": 0,
+      "y": 0,
+      "width": 5600
+    },
+    "night": {
+      "x": 1100,
+      "y": 200,
+      "width": 4000
+    }
+  },
+  "relief": {
+    "azimuth": 315,
+    "altitude": 45,
+    "flat": 160,
+    "top": 700,
+    "fine": true,
+    "why": "Light from the north-west, as on the other stages. top is above the highest ground of the stage (about 504 m). fine: keeps what a whole byte would round away, or the gentle slopes the troops stand on come in steps."
+  }
+}
