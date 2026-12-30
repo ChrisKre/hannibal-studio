@@ -8,6 +8,7 @@ const half = (y, w) => ({ w: 958, h: 1080, view: { x: 20, y, width: w } }), cell
 const FILMS = {
   march: { from: 0, to: 12, panels: [["march-today", "Today"], ["march", "New, 25 blocks"], ["march-large", "New, 9 large blocks"]].map(([name, label], i) => ({ name, label, x: 0, y: i * 361, w: 1920, h: 358, view: { x: -45, y: 4, width: 620 } })) },
   fight: { from: 1, to: 42, panels: [{ ...half(-45, 520), name: "today", label: "Today", x: 0, y: 0 }, { ...half(-45, 520), name: "fight", label: "New", x: 962, y: 0 }] },
+  right: { from: 1, to: 42, panels: [{ ...half(-45, 520), name: "fight-large", label: "New", x: 962, y: 0 }] },
   size: { from: 9, to: 33, panels: [{ ...half(-45, 605), name: "fight", label: "25 blocks a unit", x: 0, y: 0 }, { ...half(-45, 605), name: "fight-large", label: "9 blocks a unit", x: 962, y: 0 }] },
   kinds: { from: 0, to: 14, panels: [cell("foot", "Foot", 0), cell("gauls", "Gauls", 1), cell("legion", "Legion", 2), cell("horse", "Heavy horse", 3), cell("numidians", "Numidian horse", 4), cell("elephants", "Elephants", 5)] },
   ring: { from: 0, to: 22, panels: [{ name: "ring", label: "", x: 0, y: 0, w: 1920, h: 1080, view: { x: 10, y: 0, width: 640 } }] },
