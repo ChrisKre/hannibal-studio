@@ -1,0 +1,3683 @@
+{
+  "format": 1,
+  "script": "alpenuebergang-a",
+  "episode": "ueber-die-alpen",
+  "version": 1,
+  "fidelity": "board",
+  "changes": [
+    {
+      "version": 1,
+      "what": "First storyboard of the Alps half: seven scenes, six cuts, two maps. The pictures are sketches on the real ground; snow in them was added for the sketch only.",
+      "answers": []
+    }
+  ],
+  "approved": null,
+  "header": {
+    "stages": [
+      {
+        "stage": "campaign",
+        "beats": "Scene 1, insel-brueder to weg-berge",
+        "why": "The Island, the brothers, ten days along the river. It takes over from the last picture of the Rhône half."
+      },
+      {
+        "stage": "alps",
+        "beats": "Scene 2, erste-plan to erste-stadt",
+        "why": "The first trap: one valley from the plan to the captured town, by day, night and morning."
+      },
+      {
+        "stage": "alps",
+        "beats": "Scene 3, zweite-zweige to zweite-elefanten",
+        "why": "The second trap: one gorge from the branches to the climb."
+      },
+      {
+        "stage": "alps",
+        "beats": "Scene 4, gipfel-lager to gipfel-blick",
+        "why": "The pass. Its last picture opens over the plain, the only camera move of this half."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 5, gipfel-pass to gipfel-scipio",
+        "why": "Which pass, and Scipio lands: both in the view of scene 1."
+      },
+      {
+        "stage": "alps",
+        "beats": "Scene 6, abstieg-schnee to abstieg-elefanten",
+        "why": "One slope from the first fall to the last elephant."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 7, ebene-tage to ebene-ende",
+        "why": "The plain, the count, both armies in one picture, again in the view of scene 1."
+      }
+    ],
+    "theme": "Block style, the troops as small men from beginning to end, signs in the medieval book",
+    "light": "Follows the hour. Given by a source: the night of the first trap, the daybreak after it, the night at the white rock, the morning after. Everything else is assumed and marked on its card.",
+    "counters": "Small men everywhere. On the wide map one stands for 500: 92 at the Rhône, 52 in Italy. Close up the number of men says nothing.",
+    "standards": "Hannibal and Scipio as banners on the wide map, Hannibal as a portrait close up.",
+    "effects": "Night twice for real and once for Livy's tale; snow from the pass to the end of the descent; two fights that decide something, 30 to 45 seconds each.",
+    "needs": [
+      "Snow: on the peaks around the pass, growing downwards, on the slope of the descent, and falling",
+      "Pack animals and horses without riders; animals and men that fall beside a path",
+      "Rocks that roll down a slope, stones thrown by hand",
+      "A small town close up, dark, lit and taken",
+      "A slope torn away, and a path that grows along it",
+      "No trees above the tree line on the Alps stage (`drawn.open` in data/map/alps.json can do it)",
+      "A tale shown paler than what is certain; missing men as outlines; several possible ways side by side"
+    ],
+    "open": [
+      "The wide view (540 km) is new: the Rhône half ends in a view that cuts off the Island and Pisa. The film's three views become four.",
+      "Every close place is our choice: no source names the valley, the gorge, the rock or the slope",
+      "The slope of the descent is shown 6 km wide. The rule of 15 km is kept for the pass itself"
+    ]
+  },
+  "beats": [
+    {
+      "id": "insel-brueder",
+      "made_from": "c3efb4459efd",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 1. The Alps from the Rhône to Pisa, 540 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Hannibal's army comes up from the south and halts below a green triangle between two rivers. In it two small Gallic armies stand face to face.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "heer",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From the Rhône up to the point of the triangle",
+          "facts": [
+            "island-four-days"
+          ]
+        },
+        {
+          "id": "aelterer",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [],
+          "where": "In the triangle, the southern band",
+          "facts": [
+            "polybius-elder-brother"
+          ]
+        },
+        {
+          "id": "juengerer",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "In the triangle, comes down from the north",
+          "facts": [
+            "polybius-elder-brother"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear. The white peaks belong to the look of the campaign map and claim no weather"
+      ],
+      "words": [
+        "Name of the land: 'Die Insel'",
+        "Label: 'Der Ältere'",
+        "Label: 'Der Jüngere'"
+      ],
+      "sources": [
+        {
+          "element": "heer: From the Rhône up to the point of the triangle",
+          "tag": "fact",
+          "facts": [
+            "island-four-days"
+          ]
+        },
+        {
+          "element": "aelterer: In the triangle, the southern band",
+          "tag": "fact",
+          "facts": [
+            "polybius-elder-brother"
+          ]
+        },
+        {
+          "element": "juengerer: In the triangle, comes down from the north",
+          "tag": "fact",
+          "facts": [
+            "polybius-elder-brother"
+          ]
+        },
+        {
+          "element": "The Island where the Isère meets the Rhône",
+          "tag": "assumed",
+          "why": "Its place is disputed (goldsworthy-island-contested); the studio's spot follows one proposal."
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "insel-lohn",
+      "made_from": "51253b56bc54",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 1. The Alps from the Rhône to Pisa, 540 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The older brother and Hannibal move together, the younger one's band breaks up and leaves northwards. A label counts the reward. Then the older brother's men fall in behind Hannibal's column.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "heer",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From the triangle towards the mountains",
+          "facts": [
+            "polybius-elder-brother"
+          ]
+        },
+        {
+          "id": "aelterer",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "Behind the last men of the column",
+          "facts": [
+            "polybius-elder-brother"
+          ]
+        },
+        {
+          "id": "juengerer",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move",
+            "fade"
+          ],
+          "where": "North, out of the triangle",
+          "facts": [
+            "polybius-elder-brother"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear. The white peaks belong to the look of the campaign map and claim no weather"
+      ],
+      "words": [
+        "Label: 'Stiefel, Korn, Waffen'"
+      ],
+      "sources": [
+        {
+          "element": "heer: From the triangle towards the mountains",
+          "tag": "fact",
+          "facts": [
+            "polybius-elder-brother"
+          ]
+        },
+        {
+          "element": "aelterer: Behind the last men of the column",
+          "tag": "fact",
+          "facts": [
+            "polybius-elder-brother"
+          ]
+        },
+        {
+          "element": "juengerer: North, out of the triangle",
+          "tag": "fact",
+          "facts": [
+            "polybius-elder-brother"
+          ]
+        },
+        {
+          "element": "The younger brother's way out",
+          "tag": "invented",
+          "why": "No source says where he went"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "weg-fuehrer",
+      "made_from": "b83fca564598",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 1. The Alps from the Rhône to Pisa, 540 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The column halts before the wall of the mountains. A card says what Polybius says. Then three small Gallic bands cross the mountains, one after another, and fade: they were here before him.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "heer",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [],
+          "where": "Before the first mountains",
+          "facts": [
+            "polybius-no-divine-guide"
+          ]
+        },
+        {
+          "id": "frueher",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move",
+            "fade"
+          ],
+          "where": "Over the mountains to the plain of the Po, pale",
+          "facts": [
+            "celts-crossed-the-alps-before"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear. The white peaks belong to the look of the campaign map and claim no weather"
+      ],
+      "words": [
+        "Card with source: 'Kein Gott zeigte ihm den Weg. Er hatte Führer.' Polybios 3.48"
+      ],
+      "sources": [
+        {
+          "element": "heer: Before the first mountains",
+          "tag": "fact",
+          "facts": [
+            "polybius-no-divine-guide"
+          ]
+        },
+        {
+          "element": "frueher: Over the mountains to the plain of the Po, pale",
+          "tag": "fact",
+          "facts": [
+            "celts-crossed-the-alps-before"
+          ]
+        },
+        {
+          "element": "The ways of the earlier Celtic armies",
+          "tag": "invented",
+          "why": "Polybius says that they crossed, not where"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "weg-fluss",
+      "made_from": "ad8737ae7a83",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 1. The Alps from the Rhône to Pisa, 540 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Ten days along a river: the column follows it, riders at its side, the older brother's men behind. On the heights a small band of Allobroges stands still and keeps away.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "heer",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Along the river, up to the foot of the mountains",
+          "facts": [
+            "river-not-named"
+          ]
+        },
+        {
+          "id": "aelterer",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "Behind the column",
+          "facts": [
+            "allobroges-wait-for-the-escort"
+          ]
+        },
+        {
+          "id": "allobroger",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [],
+          "where": "On the heights beside the way",
+          "facts": [
+            "allobroges-wait-for-the-escort"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear. The white peaks belong to the look of the campaign map and claim no weather"
+      ],
+      "words": [
+        "Date plate, counting: 'Tag 1' to 'Tag 10'",
+        "Label: 'Allobroger'"
+      ],
+      "sources": [
+        {
+          "element": "heer: Along the river, up to the foot of the mountains",
+          "tag": "fact",
+          "facts": [
+            "river-not-named"
+          ]
+        },
+        {
+          "element": "aelterer: Behind the column",
+          "tag": "fact",
+          "facts": [
+            "allobroges-wait-for-the-escort"
+          ]
+        },
+        {
+          "element": "allobroger: On the heights beside the way",
+          "tag": "fact",
+          "facts": [
+            "allobroges-wait-for-the-escort"
+          ]
+        },
+        {
+          "element": "The river is the Isère",
+          "tag": "assumed",
+          "why": "Polybius does not name it (river-not-named); the script does not either, so no name stands on the map."
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "weg-berge",
+      "made_from": "c5d8d7c85d35",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 1. The Alps from the Rhône to Pisa, 540 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The older brother's men turn round and go home. Hannibal's column stands alone and small before the white wall, and the band on the heights grows.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "heer",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Into the first valley",
+          "facts": [
+            "allobroges-wait-for-the-escort"
+          ]
+        },
+        {
+          "id": "aelterer",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move",
+            "fade"
+          ],
+          "where": "Back down the river",
+          "facts": [
+            "allobroges-wait-for-the-escort"
+          ]
+        },
+        {
+          "id": "allobroger",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [],
+          "where": "On the heights ahead",
+          "facts": [
+            "allobroges-wait-for-the-escort"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "The low sun makes the mountains look high; no source gives the hour."
+      },
+      "effects": [
+        "Weather: clear, snow on the peaks (Livy's view of the mountains)"
+      ],
+      "words": [
+        "Label stays: 'Allobroger'"
+      ],
+      "sound": "Wind",
+      "sources": [
+        {
+          "element": "heer: Into the first valley",
+          "tag": "fact",
+          "facts": [
+            "allobroges-wait-for-the-escort"
+          ]
+        },
+        {
+          "element": "aelterer: Back down the river",
+          "tag": "fact",
+          "facts": [
+            "allobroges-wait-for-the-escort"
+          ]
+        },
+        {
+          "element": "allobroger: On the heights ahead",
+          "tag": "fact",
+          "facts": [
+            "allobroges-wait-for-the-escort"
+          ]
+        },
+        {
+          "element": "Snow almost up to the sky",
+          "tag": "fact",
+          "facts": [
+            "livy-mountains-up-close"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "erste-plan",
+      "made_from": "98515e22aefe",
+      "stage": "alps",
+      "camera": {
+        "start": "Scene 2. The valley of the first trap, 7 km wide",
+        "end": "The same: the camera stands still",
+        "why": "The one real cut of this part: from the wide map into the valley where men meet"
+      },
+      "happens": "Cut into a steep valley. Allobroges stand on the shoulder above the path, over the whole narrow stretch. The head of the column comes up, stops. Two scouts go ahead.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "posten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "appear"
+          ],
+          "where": "On the slope above the path",
+          "facts": [
+            "allobroges-hold-the-road"
+          ]
+        },
+        {
+          "id": "zug",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "On the path at the river, stops before the narrow stretch",
+          "facts": [
+            "allobroges-hold-the-road"
+          ]
+        },
+        {
+          "id": "spaeher",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "A handful, up the slope through the wood",
+          "facts": [
+            "posts-empty-at-night"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "daytime",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear, cold",
+        "Cannot be drawn yet: single scouts: the smallest group close up is a unit"
+      ],
+      "words": [
+        "Label: 'Allobroger'"
+      ],
+      "sources": [
+        {
+          "element": "posten: On the slope above the path",
+          "tag": "fact",
+          "facts": [
+            "allobroges-hold-the-road"
+          ]
+        },
+        {
+          "element": "zug: On the path at the river, stops before the narrow stretch",
+          "tag": "fact",
+          "facts": [
+            "allobroges-hold-the-road"
+          ]
+        },
+        {
+          "element": "spaeher: A handful, up the slope through the wood",
+          "tag": "fact",
+          "facts": [
+            "posts-empty-at-night"
+          ]
+        },
+        {
+          "element": "Valley, path and posts",
+          "tag": "invented",
+          "why": "The place is not known. It is our choice, on the one route the studio draws (Col Clapier)."
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "erste-luecke",
+      "made_from": "7ad96151dc1b",
+      "stage": "alps",
+      "camera": {
+        "start": "Scene 2. The valley of the first trap, 7 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Evening: the posts leave the slope and go home to the town, where the first lights come on. Hannibal's men move up in the open and pitch camp in sight of them.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "posten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "From the slope down to the town",
+          "facts": [
+            "posts-empty-at-night"
+          ]
+        },
+        {
+          "id": "zug",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Up to the narrow stretch, openly",
+          "facts": [
+            "heights-taken-at-night"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "At the river, before the narrow stretch",
+          "facts": [
+            "heights-taken-at-night"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "dusk",
+        "sure": "assumed",
+        "why": "Polybius has them guard by day and go home at night (posts-empty-at-night); dusk is what lies between."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a small town close up, with lights; only a camp can be drawn there"
+      ],
+      "words": [
+        "Label: 'Stadt'"
+      ],
+      "sources": [
+        {
+          "element": "posten: From the slope down to the town",
+          "tag": "fact",
+          "facts": [
+            "posts-empty-at-night"
+          ]
+        },
+        {
+          "element": "zug: Up to the narrow stretch, openly",
+          "tag": "fact",
+          "facts": [
+            "heights-taken-at-night"
+          ]
+        },
+        {
+          "element": "lager: At the river, before the narrow stretch",
+          "tag": "fact",
+          "facts": [
+            "heights-taken-at-night"
+          ]
+        },
+        {
+          "element": "The place of the town",
+          "tag": "invented",
+          "why": "The place is not known. It is our choice, on the one route the studio draws (Col Clapier)."
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "erste-nacht",
+      "made_from": "6eb6da63ba00",
+      "stage": "alps",
+      "camera": {
+        "start": "Scene 2. The valley of the first trap, 7 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Night. Many fires in the camp below. A thin line of men climbs along the dark slope, from one empty post to the next, and stays there.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "At the river",
+          "facts": [
+            "heights-taken-at-night"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "In the camp",
+          "facts": [
+            "heights-taken-at-night"
+          ]
+        },
+        {
+          "id": "leichte",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Up the slope, into the empty posts",
+          "facts": [
+            "heights-taken-at-night"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "With the climbing men",
+          "facts": [
+            "heights-taken-at-night"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "heights-taken-at-night"
+        ]
+      },
+      "effects": [
+        "Weather: clear, moonlight",
+        "Cannot be drawn yet: light that comes from the camp fires and shines on men and slope (light workshop)"
+      ],
+      "words": [],
+      "sound": "Fires crackling, steps on stone",
+      "sources": [
+        {
+          "element": "lager: At the river",
+          "tag": "fact",
+          "facts": [
+            "heights-taken-at-night"
+          ]
+        },
+        {
+          "element": "feuer: In the camp",
+          "tag": "fact",
+          "facts": [
+            "heights-taken-at-night"
+          ]
+        },
+        {
+          "element": "leichte: Up the slope, into the empty posts",
+          "tag": "fact",
+          "facts": [
+            "heights-taken-at-night"
+          ]
+        },
+        {
+          "element": "hannibal: With the climbing men",
+          "tag": "fact",
+          "facts": [
+            "heights-taken-at-night"
+          ]
+        },
+        {
+          "element": "The town's lights far off",
+          "tag": "fact",
+          "facts": [
+            "posts-empty-at-night"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "erste-morgen",
+      "made_from": "9d71ca208165",
+      "stage": "alps",
+      "camera": {
+        "start": "Scene 2. The valley of the first trap, 7 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "First light. Hannibal's men stand above, where the Allobroges stood yesterday. The Allobroges come out of the town, see it and stop. Below, the long column of animals and riders creeps through the narrow stretch.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "oben",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "On the slope, in the posts",
+          "facts": [
+            "heights-taken-at-night"
+          ]
+        },
+        {
+          "id": "zug",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "On the narrow path between slope and river",
+          "facts": [
+            "column-attacked"
+          ]
+        },
+        {
+          "id": "allobroger",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "From the town to the edge of the valley, stop",
+          "facts": [
+            "column-attacked"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "sunrise",
+        "sure": "fact",
+        "facts": [
+          "column-attacked"
+        ]
+      },
+      "effects": [
+        "Weather: clear, a little mist in the valley (assumed, for the depth)",
+        "Cannot be drawn yet: pack animals: a column shows men only (#600)",
+        "Cannot be drawn yet: mist"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "oben: On the slope, in the posts",
+          "tag": "fact",
+          "facts": [
+            "heights-taken-at-night"
+          ]
+        },
+        {
+          "element": "zug: On the narrow path between slope and river",
+          "tag": "fact",
+          "facts": [
+            "column-attacked"
+          ]
+        },
+        {
+          "element": "allobroger: From the town to the edge of the valley, stop",
+          "tag": "fact",
+          "facts": [
+            "column-attacked"
+          ]
+        },
+        {
+          "element": "Mist in the valley",
+          "tag": "assumed",
+          "why": "No source mentions it; leave it out if in doubt."
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "erste-pfad",
+      "made_from": "0d7ff0de9aa1",
+      "stage": "alps",
+      "camera": {
+        "start": "Scene 2. The valley of the first trap, 7 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "They attack at several places at once. The column breaks up. Animals run into each other, single ones go over the edge with their loads.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "zug",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight",
+            "fall"
+          ],
+          "where": "On the narrow path",
+          "facts": [
+            "column-attacked",
+            "animals-over-the-edge"
+          ]
+        },
+        {
+          "id": "allobroger",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Onto the path, at three places",
+          "facts": [
+            "column-attacked"
+          ]
+        },
+        {
+          "id": "oben",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "Still above, does nothing",
+          "facts": [
+            "livy-hannibal-holds-back-first"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "early morning",
+        "sure": "assumed",
+        "why": "The attack follows the daybreak in Polybius."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: pack animals and wounded horses that panic",
+        "Cannot be drawn yet: animals and loads that fall beside the path",
+        "Cannot be drawn yet: a path that looks narrow, with a steep drop"
+      ],
+      "words": [],
+      "sound": "Shouting, animals",
+      "sources": [
+        {
+          "element": "zug: On the narrow path",
+          "tag": "fact",
+          "facts": [
+            "column-attacked",
+            "animals-over-the-edge"
+          ]
+        },
+        {
+          "element": "allobroger: Onto the path, at three places",
+          "tag": "fact",
+          "facts": [
+            "column-attacked"
+          ]
+        },
+        {
+          "element": "oben: Still above, does nothing",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-holds-back-first"
+          ]
+        },
+        {
+          "element": "The ground kills more than the enemy",
+          "tag": "fact",
+          "facts": [
+            "ground-killed-more"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "erste-zoegern",
+      "made_from": "991f86efdc89",
+      "stage": "alps",
+      "camera": {
+        "start": "Scene 2. The valley of the first trap, 7 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The light stays on Hannibal, alone above with his men. Below, the column is about to tear in two.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "On the slope above the middle of the fight",
+          "facts": [
+            "livy-hannibal-holds-back-first"
+          ]
+        },
+        {
+          "id": "oben",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "Beside him",
+          "facts": [
+            "livy-hannibal-holds-back-first"
+          ]
+        },
+        {
+          "id": "zug",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "fight"
+          ],
+          "where": "On the path, a gap opens in the middle",
+          "facts": [
+            "livy-hannibal-holds-back-first"
+          ]
+        },
+        {
+          "id": "allobroger",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "fight"
+          ],
+          "where": "On the path",
+          "facts": [
+            "column-attacked"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "early morning",
+        "sure": "assumed",
+        "why": "The attack follows the daybreak in Polybius."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Thought cloud: 'Ohne den Tross ist das Heer verloren.' Hannibal, bei Polybios"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: On the slope above the middle of the fight",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-holds-back-first"
+          ]
+        },
+        {
+          "element": "oben: Beside him",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-holds-back-first"
+          ]
+        },
+        {
+          "element": "zug: On the path, a gap opens in the middle",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-holds-back-first"
+          ]
+        },
+        {
+          "element": "allobroger: On the path",
+          "tag": "fact",
+          "facts": [
+            "column-attacked"
+          ]
+        },
+        {
+          "element": "What he reckons",
+          "tag": "fact",
+          "facts": [
+            "hannibal-cannot-lose-the-pack-train"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "erste-sturm",
+      "made_from": "dc442ecb5d4f",
+      "stage": "alps",
+      "camera": {
+        "start": "Scene 2. The valley of the first trap, 7 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Everything above moves at once: his men run down the slope into the flank of the Allobroges.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "oben",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Down the slope onto the path",
+          "facts": [
+            "hannibal-charges-down"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "With them",
+          "facts": [
+            "hannibal-charges-down"
+          ]
+        },
+        {
+          "id": "allobroger",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "fight"
+          ],
+          "where": "On the path",
+          "facts": [
+            "hannibal-charges-down"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "early morning",
+        "sure": "assumed",
+        "why": "The attack follows the daybreak in Polybius."
+      },
+      "effects": [
+        "Weather: clear",
+        "The picture goes on after the three words: the charge takes 6 to 8 seconds without a voice"
+      ],
+      "words": [],
+      "sound": "Breath held, then the charge",
+      "sources": [
+        {
+          "element": "oben: Down the slope onto the path",
+          "tag": "fact",
+          "facts": [
+            "hannibal-charges-down"
+          ]
+        },
+        {
+          "element": "hannibal: With them",
+          "tag": "fact",
+          "facts": [
+            "hannibal-charges-down"
+          ]
+        },
+        {
+          "element": "allobroger: On the path",
+          "tag": "fact",
+          "facts": [
+            "hannibal-charges-down"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "erste-sieg",
+      "made_from": "83a757043ed7",
+      "stage": "alps",
+      "camera": {
+        "start": "Scene 2. The valley of the first trap, 7 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The fight on the path, slow and heavy. Men fall on both sides. The Allobroges break and flee along the valley to their town. Then the column closes its gap and creeps on.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "oben",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "fight",
+            "die"
+          ],
+          "where": "On the path",
+          "facts": [
+            "hannibal-charges-down"
+          ]
+        },
+        {
+          "id": "allobroger",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "fight",
+            "die",
+            "rout"
+          ],
+          "where": "From the path back to the town",
+          "facts": [
+            "allobroges-routed"
+          ]
+        },
+        {
+          "id": "zug",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Goes on along the path",
+          "facts": [
+            "allobroges-routed"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "The attack follows the daybreak in Polybius."
+      },
+      "effects": [
+        "Weather: clear",
+        "A fight that decides something: 30 to 45 seconds, longer than its words"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "oben: On the path",
+          "tag": "fact",
+          "facts": [
+            "hannibal-charges-down"
+          ]
+        },
+        {
+          "element": "allobroger: From the path back to the town",
+          "tag": "fact",
+          "facts": [
+            "allobroges-routed"
+          ]
+        },
+        {
+          "element": "zug: Goes on along the path",
+          "tag": "fact",
+          "facts": [
+            "allobroges-routed"
+          ]
+        },
+        {
+          "element": "Who falls and which way they flee",
+          "tag": "invented",
+          "why": "The sources give heavy losses on both sides, no numbers"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "erste-stadt",
+      "made_from": "4d8f0587e22e",
+      "stage": "alps",
+      "camera": {
+        "start": "Scene 2. The valley of the first trap, 7 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Hannibal leads his men up to the town and takes it. The column comes in behind. Of the next peoples only their fear is told, nothing more is drawn.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "sieger",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From the path up to the town",
+          "facts": [
+            "town-taken"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "At their head",
+          "facts": [
+            "town-taken"
+          ]
+        },
+        {
+          "id": "zug",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Up the path",
+          "facts": [
+            "town-taken"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "the same day",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a small town close up that changes hands"
+      ],
+      "words": [
+        "Label: 'Stadt'",
+        "Label: 'Korn und Vieh für 2 bis 3 Tage'"
+      ],
+      "sources": [
+        {
+          "element": "sieger: From the path up to the town",
+          "tag": "fact",
+          "facts": [
+            "town-taken"
+          ]
+        },
+        {
+          "element": "hannibal: At their head",
+          "tag": "fact",
+          "facts": [
+            "town-taken"
+          ]
+        },
+        {
+          "element": "zug: Up the path",
+          "tag": "fact",
+          "facts": [
+            "town-taken"
+          ]
+        },
+        {
+          "element": "Why nobody else dares",
+          "tag": "fact",
+          "facts": [
+            "captured-town-frightens-the-next-peoples"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "zweite-zweige",
+      "made_from": "c587494ff50f",
+      "stage": "alps",
+      "camera": {
+        "start": "Scene 3. The gorge of the second trap, 5.8 km wide",
+        "end": "The same: the camera stands still",
+        "why": "The second and last close valley before the pass"
+      },
+      "happens": "Cut to a higher, narrower valley, some days later. The column marches. A group of people comes towards its head and stops before Hannibal.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "zug",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "On the valley floor",
+          "facts": [
+            "rest-day-at-the-town"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "At the head of the column",
+          "facts": [
+            "envoys-with-branches"
+          ]
+        },
+        {
+          "id": "boten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "From up the valley, a small group",
+          "facts": [
+            "envoys-with-branches"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "daytime",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: branches and wreaths in their hands"
+      ],
+      "words": [
+        "Speech bubble: 'Wir wollen weder Unrecht tun noch Unrecht leiden.' Die Gesandten, bei Polybios"
+      ],
+      "sources": [
+        {
+          "element": "zug: On the valley floor",
+          "tag": "fact",
+          "facts": [
+            "rest-day-at-the-town"
+          ]
+        },
+        {
+          "element": "hannibal: At the head of the column",
+          "tag": "fact",
+          "facts": [
+            "envoys-with-branches"
+          ]
+        },
+        {
+          "element": "boten: From up the valley, a small group",
+          "tag": "fact",
+          "facts": [
+            "envoys-with-branches"
+          ]
+        },
+        {
+          "element": "The gorge",
+          "tag": "invented",
+          "why": "The gorge is not known; ours is a real valley below the Col Clapier, chosen by us."
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "zweite-abwaegen",
+      "made_from": "f7d9240a0071",
+      "stage": "alps",
+      "camera": {
+        "start": "Scene 3. The gorge of the second trap, 5.8 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The column has halted. Hannibal and the envoys face each other, he waits long. Then cattle and hostages pass into his camp, and the envoys go to the head of the column.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "do": [],
+          "where": "Before his camp",
+          "facts": [
+            "hannibal-weighs-the-envoys-offer"
+          ]
+        },
+        {
+          "id": "boten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "Before him, then to the head of the column",
+          "facts": [
+            "hostages-and-guides"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "Beside the way",
+          "tag": "assumed",
+          "why": "That he camped during the talks is not said"
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the doubt."
+      },
+      "effects": [
+        "Weather: clear, clouds come up (assumed)",
+        "Cannot be drawn yet: cattle"
+      ],
+      "words": [
+        "Thought cloud: 'Sag ich Nein, habe ich sicher neue Feinde.' Hannibal, bei Polybios"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Before his camp",
+          "tag": "fact",
+          "facts": [
+            "hannibal-weighs-the-envoys-offer"
+          ]
+        },
+        {
+          "element": "boten: Before him, then to the head of the column",
+          "tag": "fact",
+          "facts": [
+            "hostages-and-guides"
+          ]
+        },
+        {
+          "element": "lager: Beside the way",
+          "tag": "assumed",
+          "why": "That he camped during the talks is not said"
+        },
+        {
+          "element": "Clouds",
+          "tag": "assumed",
+          "why": "For the mood only; no source"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "zweite-ordnung",
+      "made_from": "806e695d7bbd",
+      "stage": "alps",
+      "camera": {
+        "start": "Scene 3. The gorge of the second trap, 5.8 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The column takes a new order before our eyes: riders and elephants go to the front, the heavy foot falls back and closes the end.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "To the front",
+          "facts": [
+            "baggage-in-front"
+          ]
+        },
+        {
+          "id": "elefanten",
+          "element": "elephant",
+          "side": "carthage",
+          "count": 2,
+          "do": [
+            "move"
+          ],
+          "where": "Behind the riders",
+          "facts": [
+            "livy-column-order"
+          ]
+        },
+        {
+          "id": "fuss",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "To the end, in close order",
+          "facts": [
+            "baggage-in-front"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "The march goes on the next morning; no source gives the hour."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: the pack train as a piece of its own (#600)"
+      ],
+      "words": [
+        "Label: 'Reiter'",
+        "Label: 'Schweres Fußvolk'"
+      ],
+      "sources": [
+        {
+          "element": "reiter: To the front",
+          "tag": "fact",
+          "facts": [
+            "baggage-in-front"
+          ]
+        },
+        {
+          "element": "elefanten: Behind the riders",
+          "tag": "fact",
+          "facts": [
+            "livy-column-order"
+          ]
+        },
+        {
+          "element": "fuss: To the end, in close order",
+          "tag": "fact",
+          "facts": [
+            "baggage-in-front"
+          ]
+        },
+        {
+          "element": "Elephants in front",
+          "tag": "fact",
+          "facts": [
+            "livy-column-order"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "zweite-schlucht",
+      "made_from": "c026ce26b976",
+      "stage": "alps",
+      "camera": {
+        "start": "Scene 3. The gorge of the second trap, 5.8 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The slopes come alive. Warriors rise above the column, rocks roll down on it, and others strike it from behind.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hang",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "appear",
+            "move"
+          ],
+          "where": "On the slope above, along the column",
+          "facts": [
+            "rocks-rolled"
+          ]
+        },
+        {
+          "id": "hinten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Up the valley, into the end of the column",
+          "facts": [
+            "gorge-ambush"
+          ]
+        },
+        {
+          "id": "fuss",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "turn",
+            "fight"
+          ],
+          "where": "At the end of the column, turns round",
+          "facts": [
+            "baggage-in-front"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Ahead in the gorge",
+          "facts": [
+            "baggage-in-front"
+          ]
+        },
+        {
+          "id": "elefanten",
+          "element": "elephant",
+          "side": "carthage",
+          "count": 3,
+          "do": [
+            "move"
+          ],
+          "where": "In the middle",
+          "facts": [
+            "elephants-kept-them-off"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "afternoon",
+        "sure": "assumed",
+        "why": "Night falls after the fight (night-at-the-white-rock); the afternoon is reckoned back from it."
+      },
+      "effects": [
+        "Weather: dull, no sun",
+        "Cannot be drawn yet: rocks that roll down a slope",
+        "Cannot be drawn yet: a gorge that looks steep and narrow from high above"
+      ],
+      "words": [],
+      "sound": "Rocks falling, a horn",
+      "sources": [
+        {
+          "element": "hang: On the slope above, along the column",
+          "tag": "fact",
+          "facts": [
+            "rocks-rolled"
+          ]
+        },
+        {
+          "element": "hinten: Up the valley, into the end of the column",
+          "tag": "fact",
+          "facts": [
+            "gorge-ambush"
+          ]
+        },
+        {
+          "element": "fuss: At the end of the column, turns round",
+          "tag": "fact",
+          "facts": [
+            "baggage-in-front"
+          ]
+        },
+        {
+          "element": "reiter: Ahead in the gorge",
+          "tag": "fact",
+          "facts": [
+            "baggage-in-front"
+          ]
+        },
+        {
+          "element": "elefanten: In the middle",
+          "tag": "fact",
+          "facts": [
+            "elephants-kept-them-off"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "zweite-kampf",
+      "made_from": "c20fb03b04a6",
+      "stage": "alps",
+      "camera": {
+        "start": "Scene 3. The gorge of the second trap, 5.8 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "At the end of the column the heavy foot stands and holds. Above, the attackers keep pace with the column and go on throwing. Along the whole gorge men and animals fall.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "fuss",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "fight",
+            "die"
+          ],
+          "where": "At the end, holds the valley floor",
+          "facts": [
+            "column-order-saves-the-army"
+          ]
+        },
+        {
+          "id": "hinten",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "fight",
+            "die"
+          ],
+          "where": "Against the end",
+          "facts": [
+            "gorge-ambush"
+          ]
+        },
+        {
+          "id": "hang",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "Along the slope, level with the column",
+          "facts": [
+            "rocks-rolled"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Pushes on up the gorge",
+          "facts": [
+            "losses-in-the-gorge"
+          ]
+        },
+        {
+          "id": "elefanten",
+          "element": "elephant",
+          "side": "carthage",
+          "count": 3,
+          "do": [
+            "move"
+          ],
+          "where": "In the middle, nobody comes near",
+          "facts": [
+            "elephants-kept-them-off"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "late afternoon",
+        "sure": "assumed",
+        "why": "Reckoned back from the night that follows."
+      },
+      "effects": [
+        "Weather: dull, no sun",
+        "The second fight that decides something: 30 to 45 seconds",
+        "Cannot be drawn yet: stones thrown by hand (volleys of javelins and arrows exist since #804, stones do not)",
+        "Cannot be drawn yet: rocks that roll down a slope"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "fuss: At the end, holds the valley floor",
+          "tag": "fact",
+          "facts": [
+            "column-order-saves-the-army"
+          ]
+        },
+        {
+          "element": "hinten: Against the end",
+          "tag": "fact",
+          "facts": [
+            "gorge-ambush"
+          ]
+        },
+        {
+          "element": "hang: Along the slope, level with the column",
+          "tag": "fact",
+          "facts": [
+            "rocks-rolled"
+          ]
+        },
+        {
+          "element": "reiter: Pushes on up the gorge",
+          "tag": "fact",
+          "facts": [
+            "losses-in-the-gorge"
+          ]
+        },
+        {
+          "element": "elefanten: In the middle, nobody comes near",
+          "tag": "fact",
+          "facts": [
+            "elephants-kept-them-off"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "zweite-nacht",
+      "made_from": "d437ae9326d7",
+      "stage": "alps",
+      "camera": {
+        "start": "Scene 3. The gorge of the second trap, 5.8 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Night. Half the army stands close round a pale rock, Hannibal with it. Far ahead the riders and animals creep out of the gorge, a line without lights.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "fels",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "Round the rock beside the way",
+          "facts": [
+            "night-at-the-white-rock"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "do": [],
+          "where": "At the rock",
+          "facts": [
+            "night-at-the-white-rock"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Up the gorge, away from him",
+          "facts": [
+            "night-at-the-white-rock"
+          ]
+        },
+        {
+          "id": "elefanten",
+          "element": "elephant",
+          "side": "carthage",
+          "count": 3,
+          "do": [
+            "move"
+          ],
+          "where": "Behind the riders",
+          "tag": "invented",
+          "why": "Where the elephants were that night is not said"
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "night-at-the-white-rock"
+        ]
+      },
+      "effects": [
+        "Weather: clear, moonlight on the pale rock",
+        "Cannot be drawn yet: a pale rock as a landmark"
+      ],
+      "words": [
+        "Label: 'Weißer Fels'"
+      ],
+      "sound": "Wind, single stones",
+      "sources": [
+        {
+          "element": "fels: Round the rock beside the way",
+          "tag": "fact",
+          "facts": [
+            "night-at-the-white-rock"
+          ]
+        },
+        {
+          "element": "hannibal: At the rock",
+          "tag": "fact",
+          "facts": [
+            "night-at-the-white-rock"
+          ]
+        },
+        {
+          "element": "reiter: Up the gorge, away from him",
+          "tag": "fact",
+          "facts": [
+            "night-at-the-white-rock"
+          ]
+        },
+        {
+          "element": "elefanten: Behind the riders",
+          "tag": "invented",
+          "why": "Where the elephants were that night is not said"
+        },
+        {
+          "element": "The place of the rock",
+          "tag": "invented",
+          "why": "The gorge is not known; ours is a real valley below the Col Clapier, chosen by us."
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "zweite-morgen",
+      "made_from": "ab03fc7ea4d5",
+      "stage": "alps",
+      "camera": {
+        "start": "Scene 3. The gorge of the second trap, 5.8 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Morning light falls into the gorge. The slopes are empty. The two halves of the army move towards each other.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "fels",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From the rock up the valley",
+          "facts": [
+            "summit-reached"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "At their head",
+          "facts": [
+            "summit-reached"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [],
+          "where": "Waits ahead",
+          "facts": [
+            "summit-reached"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "fact",
+        "facts": [
+          "summit-reached"
+        ]
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "fels: From the rock up the valley",
+          "tag": "fact",
+          "facts": [
+            "summit-reached"
+          ]
+        },
+        {
+          "element": "hannibal: At their head",
+          "tag": "fact",
+          "facts": [
+            "summit-reached"
+          ]
+        },
+        {
+          "element": "reiter: Waits ahead",
+          "tag": "fact",
+          "facts": [
+            "summit-reached"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "zweite-elefanten",
+      "made_from": "04376a804628",
+      "stage": "alps",
+      "camera": {
+        "start": "Scene 3. The gorge of the second trap, 5.8 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The army is one column again and climbs. A small band dashes at its end and is gone. Round the elephants everything stays empty.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "At the head",
+          "facts": [
+            "summit-reached"
+          ]
+        },
+        {
+          "id": "elefanten",
+          "element": "elephant",
+          "side": "carthage",
+          "count": 4,
+          "do": [
+            "move"
+          ],
+          "where": "In the middle, with room round them",
+          "facts": [
+            "elephants-kept-them-off"
+          ]
+        },
+        {
+          "id": "fuss",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Behind them",
+          "facts": [
+            "summit-reached"
+          ]
+        },
+        {
+          "id": "raub",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move",
+            "fade"
+          ],
+          "where": "At the end of the column, for a moment",
+          "facts": [
+            "elephants-kept-them-off",
+            "summit-reached"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "daytime",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clouds, first snowflakes high up (assumed)",
+        "Cannot be drawn yet: falling snow"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "reiter: At the head",
+          "tag": "fact",
+          "facts": [
+            "summit-reached"
+          ]
+        },
+        {
+          "element": "elefanten: In the middle, with room round them",
+          "tag": "fact",
+          "facts": [
+            "elephants-kept-them-off"
+          ]
+        },
+        {
+          "element": "fuss: Behind them",
+          "tag": "fact",
+          "facts": [
+            "summit-reached"
+          ]
+        },
+        {
+          "element": "raub: At the end of the column, for a moment",
+          "tag": "fact",
+          "facts": [
+            "elephants-kept-them-off",
+            "summit-reached"
+          ]
+        },
+        {
+          "element": "First flakes",
+          "tag": "assumed",
+          "why": "Snow lies on the heights at the summit (snow-lying-on-summit); when it began is not said"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "gipfel-lager",
+      "made_from": "4a3db9445749",
+      "stage": "alps",
+      "camera": {
+        "start": "Scene 4. The pass with its peaks, 16 km wide",
+        "end": "The same: the camera stands still",
+        "why": "Wide enough for the pass (16 km; the rule says no closer than 15)"
+      },
+      "happens": "Cut to the pass, a bare saddle between white peaks. The camp stands in it. Up the way they came, single horses come after the army and into the camp.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "On the saddle",
+          "facts": [
+            "nine-days-up"
+          ]
+        },
+        {
+          "id": "nachzuegler",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Up the valley to the camp",
+          "facts": [
+            "strays-return"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "daytime, day 9",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear and cold, snow on the peaks around, none on the pass",
+        "Cannot be drawn yet: snow close up: a scene that asks for it does not open",
+        "Cannot be drawn yet: horses without riders"
+      ],
+      "words": [
+        "Date plate: 'Tag 9'",
+        "Route label: 'eine mögliche Route: Col Clapier'"
+      ],
+      "sound": "Wind",
+      "sources": [
+        {
+          "element": "lager: On the saddle",
+          "tag": "fact",
+          "facts": [
+            "nine-days-up"
+          ]
+        },
+        {
+          "element": "nachzuegler: Up the valley to the camp",
+          "tag": "fact",
+          "facts": [
+            "strays-return"
+          ]
+        },
+        {
+          "element": "Snow on the peaks, not on the pass",
+          "tag": "fact",
+          "facts": [
+            "snow-lying-on-summit"
+          ]
+        },
+        {
+          "element": "The pass is the Col Clapier",
+          "tag": "assumed",
+          "why": "Disputed; the label and the next scene say so"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "gipfel-schnee",
+      "made_from": "e30fa062b588",
+      "stage": "alps",
+      "camera": {
+        "start": "Scene 4. The pass with its peaks, 16 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The light goes. The snow line comes down the slopes towards the camp, where a few fires burn.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "On the saddle",
+          "facts": [
+            "nine-days-up"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "In the camp",
+          "tag": "invented",
+          "why": "Fires at the summit are not mentioned"
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour."
+      },
+      "effects": [
+        "Weather: snowfall on the heights, wind",
+        "Cannot be drawn yet: snow that grows downwards",
+        "Cannot be drawn yet: falling snow"
+      ],
+      "words": [
+        "Date plate: 'Anfang November?'"
+      ],
+      "sources": [
+        {
+          "element": "lager: On the saddle",
+          "tag": "fact",
+          "facts": [
+            "nine-days-up"
+          ]
+        },
+        {
+          "element": "feuer: In the camp",
+          "tag": "invented",
+          "why": "Fires at the summit are not mentioned"
+        },
+        {
+          "element": "Snow gathers on the heights",
+          "tag": "fact",
+          "facts": [
+            "snow-lying-on-summit"
+          ]
+        },
+        {
+          "element": "It snows while the army camps there, says Livy",
+          "tag": "fact",
+          "facts": [
+            "livy-snowfall-on-summit"
+          ]
+        },
+        {
+          "element": "The time of year",
+          "tag": "fact",
+          "facts": [
+            "lazenby-summit-early-november"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "gipfel-blick",
+      "made_from": "79b55126cd9b",
+      "stage": "alps",
+      "camera": {
+        "start": "Scene 4. The pass with its peaks, 16 km wide",
+        "end": "The Alps and the plain, 84 km wide",
+        "why": "The only camera move of this half. It is the moment itself: he shows them Italy"
+      },
+      "happens": "Morning. The view opens eastwards in one slow move: the mountains fall away and the plain of the Po lies there in the sun. At the edge a sign points to Rome.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "On the saddle, at the left edge at the end",
+          "facts": [
+            "view-of-italy"
+          ]
+        },
+        {
+          "id": "ebene",
+          "element": "label",
+          "do": [
+            "appear"
+          ],
+          "where": "Over the plain of the Po",
+          "facts": [
+            "view-of-italy"
+          ]
+        },
+        {
+          "id": "rom",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "At the right edge, south-east",
+          "facts": [
+            "view-of-italy"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "Livy has the army leave the summit at dawn (livy-view-on-the-march); Polybius gives no hour."
+      },
+      "effects": [
+        "Weather: clear, far view, haze over the plain"
+      ],
+      "words": [
+        "Label: 'Ebene des Po'",
+        "Arrow with a word: 'Rom'"
+      ],
+      "sources": [
+        {
+          "element": "lager: On the saddle, at the left edge at the end",
+          "tag": "fact",
+          "facts": [
+            "view-of-italy"
+          ]
+        },
+        {
+          "element": "ebene: Over the plain of the Po",
+          "tag": "fact",
+          "facts": [
+            "view-of-italy"
+          ]
+        },
+        {
+          "element": "rom: At the right edge, south-east",
+          "tag": "fact",
+          "facts": [
+            "view-of-italy"
+          ]
+        },
+        {
+          "element": "Whether the plain can be seen at all is disputed; the next beat says so",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-view-uncertain",
+            "hoyos-no-pass-shows-the-plain"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "gipfel-pass",
+      "made_from": "2b94e584bb0f",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 5. The Alps from the Rhône to Pisa, 540 km wide",
+        "end": "The same: the camera stands still",
+        "why": "The same view as at the beginning"
+      },
+      "happens": "Back on the wide map. Three passes light up one after another with their names, and all three go out again.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "clapier",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the pass",
+          "facts": [
+            "lazenby-col-de-clapier"
+          ]
+        },
+        {
+          "id": "montgenevre",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the pass",
+          "facts": [
+            "hoyos-montgenevre-or-larche"
+          ]
+        },
+        {
+          "id": "traversette",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the pass",
+          "facts": [
+            "torr-traversette"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "no hour",
+        "sure": "assumed",
+        "why": "A question of today's scholars, not a moment of the march."
+      },
+      "effects": [
+        "Weather: clear. The white peaks belong to the look of the campaign map and claim no weather",
+        "Cannot be drawn yet: several possible ways side by side (a tool of the campaign map, not built)"
+      ],
+      "words": [
+        "Label: 'Col de Clapier'",
+        "Label: 'Montgenèvre'",
+        "Label: 'Col de la Traversette'"
+      ],
+      "sources": [
+        {
+          "element": "clapier: At the pass",
+          "tag": "fact",
+          "facts": [
+            "lazenby-col-de-clapier"
+          ]
+        },
+        {
+          "element": "montgenevre: At the pass",
+          "tag": "fact",
+          "facts": [
+            "hoyos-montgenevre-or-larche"
+          ]
+        },
+        {
+          "element": "traversette: At the pass",
+          "tag": "fact",
+          "facts": [
+            "torr-traversette"
+          ]
+        },
+        {
+          "element": "Nobody knows which",
+          "tag": "fact",
+          "facts": [
+            "hoyos-pass-will-stay-debated"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "gipfel-scipio",
+      "made_from": "01411e54a688",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 5. The Alps from the Rhône to Pisa, 540 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "In the same picture, on the coast at the lower right, a ship lands. Scipio's banner goes north, over the mountains to the Po, takes over the legions there and camps.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiff",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "land"
+          ],
+          "where": "On the coast near Pisa",
+          "facts": [
+            "scipio-waits-on-the-po"
+          ]
+        },
+        {
+          "id": "scipio",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "From Pisa through Etruria to the plain of the Po",
+          "facts": [
+            "scipio-waits-on-the-po"
+          ]
+        },
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "In the plain, join him",
+          "facts": [
+            "scipio-waits-on-the-po"
+          ]
+        },
+        {
+          "id": "lager-rom",
+          "element": "camp",
+          "side": "rome",
+          "do": [
+            "appear"
+          ],
+          "where": "In the plain of the Po",
+          "facts": [
+            "scipio-waits-on-the-po"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "no hour",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear. The white peaks belong to the look of the campaign map and claim no weather"
+      ],
+      "words": [
+        "Banner: 'Scipio'"
+      ],
+      "sound": "Waves, very short",
+      "sources": [
+        {
+          "element": "schiff: On the coast near Pisa",
+          "tag": "fact",
+          "facts": [
+            "scipio-waits-on-the-po"
+          ]
+        },
+        {
+          "element": "scipio: From Pisa through Etruria to the plain of the Po",
+          "tag": "fact",
+          "facts": [
+            "scipio-waits-on-the-po"
+          ]
+        },
+        {
+          "element": "legionen: In the plain, join him",
+          "tag": "fact",
+          "facts": [
+            "scipio-waits-on-the-po"
+          ]
+        },
+        {
+          "element": "lager-rom: In the plain of the Po",
+          "tag": "fact",
+          "facts": [
+            "scipio-waits-on-the-po"
+          ]
+        },
+        {
+          "element": "His exact way and the place of the camp",
+          "tag": "invented",
+          "why": "Polybius names Pisa, Etruria and the plain of the Po"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "abstieg-schnee",
+      "made_from": "8d459b345ac2",
+      "stage": "alps",
+      "camera": {
+        "start": "Scene 6. The slope below the pass, 6 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Cut to a steep white slope. The column feels its way down along it. Here and there one slips, falls and is gone. Nobody attacks.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "zug",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fall"
+          ],
+          "where": "Along the slope, downwards",
+          "facts": [
+            "descent-nearly-as-costly"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "Livy has the army set off at dawn (livy-view-on-the-march)."
+      },
+      "effects": [
+        "Weather: overcast, snow on the ground, light snowfall",
+        "Cannot be drawn yet: snow close up",
+        "Cannot be drawn yet: men and animals that fall beside a path",
+        "Cannot be drawn yet: falling snow",
+        "Cannot be drawn yet: no trees above the tree line: the invented woods grow up to 2,500 m (the stage file can keep places open)"
+      ],
+      "words": [],
+      "sound": "Wind, steps in snow",
+      "sources": [
+        {
+          "element": "zug: Along the slope, downwards",
+          "tag": "fact",
+          "facts": [
+            "descent-nearly-as-costly"
+          ]
+        },
+        {
+          "element": "The slope",
+          "tag": "invented",
+          "why": "Where the way broke off is not known; the slope is ours, on the Italian side below the Col Clapier."
+        },
+        {
+          "element": "Snow on the path",
+          "tag": "fact",
+          "facts": [
+            "descent-nearly-as-costly",
+            "goldsworthy-snow-on-path"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "abstieg-ende",
+      "made_from": "d7e1f4e414db",
+      "stage": "alps",
+      "camera": {
+        "start": "Scene 6. The slope below the pass, 6 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The head of the column stops. Before it the slope is torn away: bare rock, no path. Behind, the others close up and stand.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "zug",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Up to the edge of the landslide, stops",
+          "facts": [
+            "landslip-blocks-the-path"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "daytime",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: overcast, no wind",
+        "Two seconds of silence after 'Der Weg ist weg.'",
+        "Cannot be drawn yet: a slope torn away by a landslide, about 300 m wide"
+      ],
+      "words": [],
+      "sound": "Silence",
+      "sources": [
+        {
+          "element": "zug: Up to the edge of the landslide, stops",
+          "tag": "fact",
+          "facts": [
+            "landslip-blocks-the-path"
+          ]
+        },
+        {
+          "element": "The landslide",
+          "tag": "fact",
+          "facts": [
+            "landslip-blocks-the-path",
+            "livy-landslip-thousand-feet"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "abstieg-umweg",
+      "made_from": "eb4a3530392e",
+      "stage": "alps",
+      "camera": {
+        "start": "Scene 6. The slope below the pass, 6 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "A part of the men tries the way round, higher up across the snow. They slide down the slope. Animals break through and stick fast.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "umweg",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Above the gap, across the snow",
+          "facts": [
+            "new-snow-on-old"
+          ]
+        },
+        {
+          "id": "zug",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [],
+          "where": "Waits before the gap",
+          "facts": [
+            "landslip-blocks-the-path"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "daytime",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: overcast, fresh snow",
+        "Cannot be drawn yet: men who slide down a slope",
+        "Cannot be drawn yet: pack animals stuck in the snow"
+      ],
+      "words": [
+        "Number: 'fast 300 Meter'"
+      ],
+      "sources": [
+        {
+          "element": "umweg: Above the gap, across the snow",
+          "tag": "fact",
+          "facts": [
+            "new-snow-on-old"
+          ]
+        },
+        {
+          "element": "zug: Waits before the gap",
+          "tag": "fact",
+          "facts": [
+            "landslip-blocks-the-path"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "abstieg-bau",
+      "made_from": "001cbe5ca04d",
+      "stage": "alps",
+      "camera": {
+        "start": "Scene 6. The slope below the pass, 6 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "On the ridge a camp stands on cleared ground. From both sides men work along the slope, and the line of the path grows until it closes. Horses cross it and go down to green ground.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "On the ridge near the pass",
+          "facts": [
+            "path-rebuilt"
+          ]
+        },
+        {
+          "id": "arbeiter",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "At both ends of the gap, towards each other",
+          "facts": [
+            "path-rebuilt"
+          ]
+        },
+        {
+          "id": "pferde",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Over the new path, down to the valley",
+          "facts": [
+            "path-rebuilt"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "daytime",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clearer, snow above, none below",
+        "Cannot be drawn yet: a path that grows along a slope",
+        "Cannot be drawn yet: ground cleared of snow",
+        "Cannot be drawn yet: horses without riders, grazing below the snow"
+      ],
+      "words": [
+        "Date plate: 'Nach 1 Tag'"
+      ],
+      "sound": "Picks on stone",
+      "sources": [
+        {
+          "element": "lager: On the ridge near the pass",
+          "tag": "fact",
+          "facts": [
+            "path-rebuilt"
+          ]
+        },
+        {
+          "element": "arbeiter: At both ends of the gap, towards each other",
+          "tag": "fact",
+          "facts": [
+            "path-rebuilt"
+          ]
+        },
+        {
+          "element": "pferde: Over the new path, down to the valley",
+          "tag": "fact",
+          "facts": [
+            "path-rebuilt"
+          ]
+        },
+        {
+          "element": "Work from both ends",
+          "tag": "invented",
+          "why": "Polybius says only that the path along the cliff was built up"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "abstieg-essig",
+      "made_from": "22dbe63da968",
+      "stage": "alps",
+      "camera": {
+        "start": "Scene 6. The slope below the pass, 6 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Night. A great fire burns against the rock in the gap, paler than everything real. A card says who tells it. Then it goes out.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "feuer",
+          "element": "blaze",
+          "side": "neutral",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "In the gap, against the rock",
+          "facts": [
+            "livy-fire-and-vinegar"
+          ]
+        },
+        {
+          "id": "arbeiter",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "Beside it",
+          "facts": [
+            "livy-fire-and-vinegar"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "assumed",
+        "why": "Livy gives no hour. Night sets the tale apart from what is certain."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a way to show a tale paler than what is certain"
+      ],
+      "words": [
+        "Card with source: 'Feuer und Essig sprengen den Fels.' Livius 21.37"
+      ],
+      "sound": "Fire, hissing",
+      "sources": [
+        {
+          "element": "feuer: In the gap, against the rock",
+          "tag": "fact",
+          "facts": [
+            "livy-fire-and-vinegar"
+          ]
+        },
+        {
+          "element": "arbeiter: Beside it",
+          "tag": "fact",
+          "facts": [
+            "livy-fire-and-vinegar"
+          ]
+        },
+        {
+          "element": "Doubted and defended",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-vinegar-maybe-invented",
+            "hoyos-no-rock-to-split",
+            "lazenby-vinegar-doubted-without-need"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "abstieg-elefanten",
+      "made_from": "55323a769e34",
+      "stage": "alps",
+      "camera": {
+        "start": "Scene 6. The slope below the pass, 6 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The path grows wider. The elephants have waited, thin and still. Then they go over it, one after another, very slowly.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "elefanten",
+          "element": "elephant",
+          "side": "carthage",
+          "count": 5,
+          "do": [
+            "move"
+          ],
+          "where": "Before the gap, then over the new path one by one",
+          "facts": [
+            "path-rebuilt"
+          ]
+        },
+        {
+          "id": "numidier",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [],
+          "where": "At work on the far side of the gap",
+          "facts": [
+            "path-rebuilt"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "On the ridge",
+          "facts": [
+            "path-rebuilt"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening of the third day",
+        "sure": "assumed",
+        "why": "The third day is Polybius's; the hour is not given."
+      },
+      "effects": [
+        "Weather: clear, cold, long shadows on the snow",
+        "Cannot be drawn yet: Numidians on foot at work: riders stand in for them"
+      ],
+      "words": [
+        "Date plate: 'Nach 3 Tagen'"
+      ],
+      "sources": [
+        {
+          "element": "elefanten: Before the gap, then over the new path one by one",
+          "tag": "fact",
+          "facts": [
+            "path-rebuilt"
+          ]
+        },
+        {
+          "element": "numidier: At work on the far side of the gap",
+          "tag": "fact",
+          "facts": [
+            "path-rebuilt"
+          ]
+        },
+        {
+          "element": "lager: On the ridge",
+          "tag": "fact",
+          "facts": [
+            "path-rebuilt"
+          ]
+        },
+        {
+          "element": "Five elephants",
+          "tag": "invented",
+          "why": "A count of marks is never a number; all 37 would not fit the path in one picture"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ebene-tage",
+      "made_from": "656b0a496d58",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 7. The Alps from the Rhône to Pisa, 540 km wide",
+        "end": "The same: the camera stands still",
+        "why": "The same view as at the beginning, so that the viewer can compare"
+      },
+      "happens": "The wide map for the last time. Hannibal's column comes out of the white mountains onto the green plain. It is visibly shorter than at the Island.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "heer",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Out of the mountains to their foot, in the plain",
+          "facts": [
+            "third-day-to-the-plain"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "daytime",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear. The white peaks belong to the look of the campaign map and claim no weather"
+      ],
+      "words": [
+        "Date plate: '15 Tage?'",
+        "Label: 'Oder drei bis vier Wochen?'"
+      ],
+      "sources": [
+        {
+          "element": "heer: Out of the mountains to their foot, in the plain",
+          "tag": "fact",
+          "facts": [
+            "third-day-to-the-plain"
+          ]
+        },
+        {
+          "element": "Two ways to count the days",
+          "tag": "fact",
+          "facts": [
+            "days-add-up-past-fifteen",
+            "goldsworthy-fifteen-days-unclear",
+            "lazenby-fifteen-days-from-the-gorge"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ebene-elefanten",
+      "made_from": "58ada4e98217",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 7. The Alps from the Rhône to Pisa, 540 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The map darkens a little and one number stands in the picture, with a question mark.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "zahl",
+          "element": "sign.number",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "In the middle of the plain",
+          "facts": [
+            "hoyos-all-elephants-came-through"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [],
+          "where": "At the foot of the mountains",
+          "facts": [
+            "third-day-to-the-plain"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "daytime",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear. The white peaks belong to the look of the campaign map and claim no weather"
+      ],
+      "words": [
+        "Big number: '37' with 'Elefanten. Alle?'"
+      ],
+      "sources": [
+        {
+          "element": "zahl: In the middle of the plain",
+          "tag": "fact",
+          "facts": [
+            "hoyos-all-elephants-came-through"
+          ]
+        },
+        {
+          "element": "heer: At the foot of the mountains",
+          "tag": "fact",
+          "facts": [
+            "third-day-to-the-plain"
+          ]
+        },
+        {
+          "element": "Polybius does not count them here",
+          "tag": "fact",
+          "facts": [
+            "elephants-in-italy-not-counted"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ebene-zahl",
+      "made_from": "f6d31354fd52",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 7. The Alps from the Rhône to Pisa, 540 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Two lines, one under the other: what he had at the Rhône, what he has now. Beside the army the missing men stand for a moment as empty outlines, then they fade.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "heer",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [],
+          "where": "At the foot of the mountains, 52 small men for 26,000",
+          "facts": [
+            "army-reaches-italy"
+          ]
+        },
+        {
+          "id": "damals",
+          "element": "label",
+          "do": [
+            "appear"
+          ],
+          "where": "Under the army, first line",
+          "facts": [
+            "army-at-the-rhone"
+          ]
+        },
+        {
+          "id": "jetzt",
+          "element": "label",
+          "do": [
+            "appear"
+          ],
+          "where": "Under it, second line",
+          "facts": [
+            "army-reaches-italy"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "daytime",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear. The white peaks belong to the look of the campaign map and claim no weather",
+        "Cannot be drawn yet: the missing men as outlines (the tool 'field of losses', not built)"
+      ],
+      "words": [
+        "'An der Rhône: 38.000 zu Fuß · 8.000 Reiter'",
+        "'In Italien: 20.000 zu Fuß · 6.000 Reiter'"
+      ],
+      "sources": [
+        {
+          "element": "heer: At the foot of the mountains, 52 small men for 26,000",
+          "tag": "fact",
+          "facts": [
+            "army-reaches-italy"
+          ]
+        },
+        {
+          "element": "damals: Under the army, first line",
+          "tag": "fact",
+          "facts": [
+            "army-at-the-rhone"
+          ]
+        },
+        {
+          "element": "jetzt: Under it, second line",
+          "tag": "fact",
+          "facts": [
+            "army-reaches-italy"
+          ]
+        },
+        {
+          "element": "Many probably ran away",
+          "tag": "fact",
+          "facts": [
+            "hoyos-many-deserted",
+            "goldsworthy-few-battle-losses"
+          ]
+        },
+        {
+          "element": "Other ancient numbers",
+          "tag": "fact",
+          "facts": [
+            "livy-army-reaches-italy"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ebene-ende",
+      "made_from": "bfe16accda70",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 7. The Alps from the Rhône to Pisa, 540 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Evening over the plain. On its western edge Hannibal's small army, in its middle Scipio's camp, nothing between them. The episode ends on this picture.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "heer",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [],
+          "where": "At the foot of the mountains, camped",
+          "facts": [
+            "army-recovers-at-the-foot"
+          ]
+        },
+        {
+          "id": "scipio",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "In the plain of the Po, comes a little closer",
+          "facts": [
+            "scipio-waits-on-the-po"
+          ]
+        },
+        {
+          "id": "lager-rom",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "In the plain of the Po",
+          "facts": [
+            "scipio-waits-on-the-po"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; the last light closes the episode."
+      },
+      "effects": [
+        "Weather: clear. The white peaks belong to the look of the campaign map and claim no weather"
+      ],
+      "words": [
+        "Banner: 'Hannibal'",
+        "Banner: 'Scipio'"
+      ],
+      "sources": [
+        {
+          "element": "heer: At the foot of the mountains, camped",
+          "tag": "fact",
+          "facts": [
+            "army-recovers-at-the-foot"
+          ]
+        },
+        {
+          "element": "scipio: In the plain of the Po, comes a little closer",
+          "tag": "fact",
+          "facts": [
+            "scipio-waits-on-the-po"
+          ]
+        },
+        {
+          "element": "lager-rom: In the plain of the Po",
+          "tag": "fact",
+          "facts": [
+            "scipio-waits-on-the-po"
+          ]
+        },
+        {
+          "element": "How far apart they stand",
+          "tag": "invented",
+          "why": "No source gives the distance"
+        }
+      ],
+      "changed_in": 1
+    }
+  ]
+}
