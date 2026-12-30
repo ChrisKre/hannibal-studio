@@ -62,9 +62,10 @@ export const lightQuery = (light?: string | null) => (light && LIGHTS.includes(l
 
 const read = <T>(file: string): T => JSON.parse(readFileSync(file, "utf8")) as T;
 
-export function loadScene(root: string, name: string): Scene {
-  const file = join(root, "content", "scenes", `${name}.json`);
-  if (!existsSync(file)) throw new Error(`no scene content/scenes/${name}.json`);
+/** `folder`: `sketches` for a scene of a storyboard (src/scene/sketches.ts). */
+export function loadScene(root: string, name: string, folder: "scenes" | "sketches" = "scenes"): Scene {
+  const file = join(root, "content", folder, `${name}.json`);
+  if (!existsSync(file)) throw new Error(`no scene content/${folder}/${name}.json`);
   const scene = read<SceneFile>(file);
   const script = read<Script>(join(root, "content", "scripts", `${scene.script}.json`));
   // Named places may be the stage's marks and places: from the built stage, or else from its small map in git.

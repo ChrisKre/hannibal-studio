@@ -26,6 +26,12 @@ export type Side = string;
 /** The sides of the series, in the order pictures and lists show them. */
 export const OWNERS: readonly Side[] = series.sides.map((s) => s.id);
 export const SIDES: readonly Side[] = [...OWNERS, "neutral"];
+/**
+ * How the series draws its troops where a scene does not say (`troops` of data/series.json): blocks or small men. A scene's own
+ * `troops` wins, and so does `--troops` on a storyboard. A series that says nothing has blocks.
+ */
+export const TROOP_LOOK = ((series as { troops?: string }).troops ?? "blocks") as "blocks" | "men";
+if (!["blocks", "men"].includes(TROOP_LOOK)) throw new Error(`data/series.json: troops "${TROOP_LOOK}" is neither "blocks" nor "men"`);
 /** The sides that may own an element: every side of the series, unless its settings name fewer or `neutral` too. */
 export const mayOwn = (element: string): Side[] => [...((series.may_own as Record<string, string | string[]>)[element] ?? OWNERS)];
 /** What is drawn for a side: its foot soldiers as blocks (data/block-style.json, `pieces`) and as men, its camp, and the sign on its commanders' poles. */

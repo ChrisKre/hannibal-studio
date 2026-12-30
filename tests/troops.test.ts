@@ -40,12 +40,13 @@ const file = (troops?: TroopsKey[]): SceneFile => ({
   }],
   ...(troops ? { troops } : {}),
 }) as unknown as SceneFile;
-const load = (troops?: TroopsKey[]) => resolve(file(troops), script, null);
+/** As blocks until `troops` says otherwise, whatever look the series has (tests/sketches.test.ts tests that). */
+const load = (troops: TroopsKey[] = []) => resolve(file([{ at: "0", look: "blocks" }, ...troops]), script, null);
 const plain: Footing = { height: () => 0, shore: () => 5000 };
 const seconds = [0.4, 2, 4.2, 6.9];
 const sum = (a: Float32Array) => a.reduce((x, v) => x + v, 0);
 
-test("Troops: blocks unless the scene says otherwise; a look holds from its second until the next one", () => {
+test("Troops: a look holds from its second until the next one", () => {
   assert.equal(momentOf(load(), 3).troops, "blocks");
   const s = load([{ at: "eins +1", look: "mass" }, { at: "zwei", look: "men" }, { at: "zwei +2", look: "blocks" }]);
   assert.deepEqual([0.9, 1, 3.4, 3.5, 5.4, 5.5].map((t) => momentOf(s, t).troops), ["blocks", "mass", "mass", "men", "men", "blocks"]);
