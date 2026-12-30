@@ -35,7 +35,7 @@ tab.on("pageerror", (e) => console.log("ERROR", e.message));
 await tab.goto(`http://127.0.0.1:${server.address().port}/`);
 await tab.waitForFunction("window.ok", null, { timeout: 120000 });
 for (let i = 0; i < jobs.length; i += 2) {
-  const url = await tab.evaluate((js) => (0, eval)(js).toDataURL("image/jpeg", 0.92), jobs[i + 1]);
+  const url = await tab.evaluate(async (js) => (await (0, eval)(js)).toDataURL("image/jpeg", 0.92), jobs[i + 1]);
   writeFileSync(jobs[i], Buffer.from(url.split(",")[1], "base64"));
   console.log(jobs[i]);
 }
