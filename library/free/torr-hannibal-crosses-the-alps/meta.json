@@ -1,0 +1,23 @@
+{
+  "author": "Cecil Torr",
+  "translator": "none (English original)",
+  "title": "Hannibal Crosses the Alps",
+  "edition": "Cambridge University Press, 1924 (Project Gutenberg eBook 61406)",
+  "language": "en",
+  "licence": "Public domain. US: the Project Gutenberg eBook states it is not protected by US copyright. EU: Torr died on 20 December 1928 (Wikidata), more than 70 years ago.",
+  "url": "https://www.gutenberg.org/ebooks/61406",
+  "download": {
+    "url": "https://www.gutenberg.org/ebooks/61406.txt.utf-8",
+    "format": "gutenberg-numbered",
+    "book": 0,
+    "chapters": [
+      1,
+      72
+    ],
+    "sha256": "fcbefd4e7f90587faac04208f4d8b40dc1806ad4f65150f0ccfb2b88084c04be"
+  },
+  "notes": [
+    "Modern scholarship of 1924, in English: Torr's own argument for the Col de la Traversette. Cited by his numbered paragraphs.",
+    "Taken in on 30 Dec 2026 for which pass and for the count of fifteen days (#131, #132)."
+  ]
+}

@@ -12,7 +12,9 @@
     "goldsworthy-no-garrisons-in-gaul",
     "goldsworthy-accept-the-numbers",
     "goldsworthy-spanish-forty-percent",
-    "goldsworthy-cavalry-cared-for"
+    "goldsworthy-cavalry-cared-for",
+    "elephants-in-italy-not-counted",
+    "hoyos-elephants-came-through"
   ],
   "who": [
     "carthaginian-army"
@@ -29,7 +31,7 @@
       "campaign": "alps",
       "day": 15,
       "of": 15,
-      "sure": "stated"
+      "sure": "guessed"
     },
     "from": [
       "fifteen-days-over-the-alps"

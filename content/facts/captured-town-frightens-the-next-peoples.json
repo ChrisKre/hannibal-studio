@@ -1,0 +1,16 @@
+{
+  "claim": "By taking the Allobroges' town Hannibal struck such fear into the next peoples that none of those living near the ascent was likely to dare to attack him lightly",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-51",
+      "words": "he struck such terror into the next tribes that none of those in the neighbourhood of the ascent were likely to venture to molest him"
+    }
+  ],
+  "hook": "The captured town is a warning to the next valley",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "a62bb67338b7e0cf4b2e070e2bd7ec296426594ecba91234d814621c34f9007e"
+  }
+}

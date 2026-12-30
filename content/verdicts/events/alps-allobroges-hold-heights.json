@@ -1,8 +1,8 @@
 {
   "event": "alps-allobroges-hold-heights",
-  "hash": "330348326185e5f26eea522c4920d74e5adf7f9cfeaa9d03562d23b476d9a398",
+  "hash": "3530ac91c2840babeaa58e0085c8a6e36906675b04818f223cf2094870e791ef",
   "verdict": "supported",
-  "reason": "Polybius 3.50.3: the Allobrogian chieftains occupied advantageous positions on the road of the ascent. No time is claimed.",
+  "reason": "Polybius 3.50 [3], [5] and [9] put the Allobroges in advantageous posts on the road of ascent; that these lay on high ground over the path is said by Goldsworthy p163. No time is claimed.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-30"
 }

@@ -1,8 +1,8 @@
 {
   "event": "alps-crossing",
-  "hash": "a06fb588c20c1d8b4b493bf18e251cda9553d48d2a0796a5fdf9f00496abadb4",
+  "hash": "d0421eaeff6e5d995819021f016d09a2a6ee567489a7d1e4b4d00563c087e6af",
   "verdict": "supported",
-  "reason": "Greek and Paton 3.56 [3] give fifteen days for the crossing, and Livy 21.38 [1] has the Alps crossed on the fifteenth day, so days 1-15 of 15 are stated. The guessed date of October to November 218 is not contradicted: Polybius 3.54 [1] and Livy 21.35 [6] put the summit near the setting of the Pleiades, and Goldsworthy p163 places the start of the ascent around the beginning of November.",
+  "reason": "Polybius 3.56.3 (English and Greek) states fifteen days for the crossing of the Alps, and Livy 21.38.1 has the Alps passed on the fifteenth day. The date is marked guessed and nothing contradicts it: Goldsworthy p163 puts the start of the ascent near the opening of November 218, and Polybius 3.54.1 and Livy 21.35.6 place the summit near the setting of the Pleiades.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-30"
 }

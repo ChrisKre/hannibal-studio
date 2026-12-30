@@ -1,0 +1,27 @@
+{
+  "author": "William Bainbridge and Stefano Cracolici",
+  "translator": "none (English original)",
+  "title": "Tall talks about elephants: Hannibal's crossing through disciplines",
+  "edition": "Historical Research 99 (2026), pages 151-178, https://doi.org/10.1093/hisres/htaf020. File of the University of Hertfordshire's research archive",
+  "language": "en",
+  "licence": "Creative Commons Attribution 4.0 (CC BY 4.0), stated on the article's first page. Copyright the authors, 2025. Credit the authors, the journal and the DOI. Changed here: notes, note numbers and running heads are left out.",
+  "url": "https://doi.org/10.1093/hisres/htaf020",
+  "download": {
+    "url": "https://uhra.herts.ac.uk/id/eprint/26638/1/htaf020.pdf",
+    "format": "pdf-article",
+    "book": 0,
+    "chapters": [
+      151,
+      178
+    ],
+    "pdf": {
+      "first": 151,
+      "size": 10.3
+    },
+    "sha256": "e8c4bd5b0e3ae89b14597019b35843dbdf6494939840a00997a0a0a221a91996"
+  },
+  "notes": [
+    "A history of the argument about Hannibal's pass: it names who proposed which pass and does not settle it. Cited by printed page.",
+    "The long quotations are set in smaller type and may be missing from the passages; the cited sentences are the authors' own."
+  ]
+}

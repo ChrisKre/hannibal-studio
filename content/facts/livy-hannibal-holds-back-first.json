@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says Hannibal at first stood still for a little while and held his men back, so as not to add to the confusion on the path; only when he saw the column being broken in two, and the danger of losing its baggage, did he charge down",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-foster-21-33",
+      "words": "Hannibal halted for a little while and held back his men, so as not to augment the terror and confusion"
+    },
+    {
+      "source": "livy-foster-21-33",
+      "words": "when he saw that the column was being broken in two, and there was danger lest he might have got his army over to no avail, if it were stripped of its baggage, he charged down from the higher ground"
+    },
+    {
+      "source": "livy-latin-21-33",
+      "words": "stetit parumper tamen Hannibal ac suos continuit, ne tumultum ac trepidationem augeret"
+    }
+  ],
+  "hook": "He watches from above and does not move, until the column begins to break",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "10a16f395f479939e4f40a5bff6905c94ca785ae875037d40a022cc102a2254f"
+  }
+}
