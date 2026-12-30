@@ -1,0 +1,974 @@
+{
+  "script": "trebia-b",
+  "hash": "b60487a677aa09beade405471c58f87ad54546b8468e3749a1105c37dcf31848",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "auftakt-fluss",
+      "n": 1,
+      "text": "An einem Wintermorgen waten rund vierzigtausend Römer und Verbündete durch einen eiskalten Fluss im Norden Italiens.",
+      "verdict": "supported",
+      "reason": "Polybius 3.72, 3.71"
+    },
+    {
+      "beat": "auftakt-fluss",
+      "n": 2,
+      "text": "Es schneit, das Wasser reicht den Männern bis zur Brust, und gegessen hat an diesem Tag noch kaum einer.",
+      "verdict": "supported",
+      "reason": "Polybius 3.72, Livy 21.54"
+    },
+    {
+      "beat": "auftakt-fluss",
+      "n": 3,
+      "text": "Als sie ans Ufer steigen, können sie ihre Waffen kaum noch halten.",
+      "verdict": "supported",
+      "reason": "Livy 21.54 [9]"
+    },
+    {
+      "beat": "auftakt-ebene",
+      "n": 1,
+      "text": "Vor ihnen liegt eine Ebene, flach und ohne Bäume, auf der es scheinbar keinen Platz für einen Hinterhalt gibt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.71 [1]-[3]"
+    },
+    {
+      "beat": "auftakt-ebene",
+      "n": 2,
+      "text": "Dort steht Hannibals Heer, satt und an seinen Feuern gewärmt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.72, Livy 21.55 [1]"
+    },
+    {
+      "beat": "auftakt-ebene",
+      "n": 3,
+      "text": "Der römische Konsul Sempronius ist trotzdem sicher, dass er heute gewinnt, denn er hat mehr Soldaten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.72 [2], Goldsworthy p179"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge sechs: Trebia.",
+      "verdict": "supported",
+      "reason": "title only"
+    },
+    {
+      "beat": "konsul-ankunft",
+      "n": 1,
+      "text": "Kurz vorher lagern an der Trebia zwei römische Konsuln nebeneinander.",
+      "verdict": "supported",
+      "reason": "Polybius 3.68 [5], [14]"
+    },
+    {
+      "beat": "konsul-ankunft",
+      "n": 2,
+      "text": "Scipio liegt verwundet in seinem Zelt, seit ihn Hannibals Reiter in der Ebene am Po geschlagen haben.",
+      "verdict": "supported",
+      "reason": "Polybius 3.65-66, 3.70 [2], Livy 21.53"
+    },
+    {
+      "beat": "konsul-ankunft",
+      "n": 3,
+      "text": "Sempronius ist mit seinem Heer gekommen, um ihm zu helfen, und nun kann er fast allein bestimmen, wie es weitergeht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.68, 3.70 [2]"
+    },
+    {
+      "beat": "konsul-lage",
+      "n": 1,
+      "text": "Für Rom steht an diesem Fluss sehr viel auf dem Spiel.",
+      "verdict": "supported",
+      "reason": "Livy 21.52 [1]"
+    },
+    {
+      "beat": "konsul-lage",
+      "n": 2,
+      "text": "Hier stehen die Heere beider Konsuln, und wenn sie Hannibal nicht aufhalten, gibt es nach Livius keine andere Hoffnung mehr.",
+      "verdict": "supported",
+      "reason": "Livy 21.52 [1]"
+    },
+    {
+      "beat": "konsul-lage",
+      "n": 3,
+      "text": "Aber auch Hannibal darf nicht stillstehen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.70 [10]-[11]"
+    },
+    {
+      "beat": "konsul-lage",
+      "n": 4,
+      "text": "Er ist fremd in diesem Land, und er muss seinen Verbündeten immer wieder neue Hoffnung machen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.70 [11]"
+    },
+    {
+      "beat": "beute-kelten",
+      "n": 1,
+      "text": "Zwischen der Trebia und dem Po leben Kelten, die es sich mit keiner Seite verderben wollen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.69 [5], Livy 21.52 [3]"
+    },
+    {
+      "beat": "beute-kelten",
+      "n": 2,
+      "text": "Sie haben sich mit Hannibal verständigt, und trotzdem schicken sie Boten zu den Römern.",
+      "verdict": "supported",
+      "reason": "Polybius 3.69 [5]"
+    },
+    {
+      "beat": "beute-kelten",
+      "n": 3,
+      "text": "Als Hannibal davon erfährt, lässt er ihr Land von zweitausend Mann zu Fuß und etwa tausend Reitern plündern.",
+      "verdict": "supported",
+      "reason": "Polybius 3.69 [5]-[6], Livy 21.52 [5]"
+    },
+    {
+      "beat": "beute-hilfe",
+      "n": 1,
+      "text": "Die Kelten bitten die Römer um Hilfe.",
+      "verdict": "supported",
+      "reason": "Polybius 3.69 [7], Livy 21.52 [6]"
+    },
+    {
+      "beat": "beute-hilfe",
+      "n": 2,
+      "text": "Scipio traut ihnen nicht, weil erst vor kurzem die Boier von Rom abgefallen sind.",
+      "verdict": "supported",
+      "reason": "Livy 21.52 [7]"
+    },
+    {
+      "beat": "beute-hilfe",
+      "n": 3,
+      "text": "Sempronius dagegen will zeigen, dass Rom seine Freunde verteidigt, und auf eine Gelegenheit zum Kampf hat er ohnehin gewartet.",
+      "verdict": "supported",
+      "reason": "Livy 21.52 [8], Polybius 3.69 [8]"
+    },
+    {
+      "beat": "beute-hilfe",
+      "n": 4,
+      "text": "Noch während Scipio zögert, schickt er den größten Teil seiner Reiter und tausend Speerwerfer über den Fluss.",
+      "verdict": "supported",
+      "reason": "Livy 21.52 [9], Polybius 3.69 [8]-[9]"
+    },
+    {
+      "beat": "beute-jagd",
+      "n": 1,
+      "text": "Hannibals Männer sind verstreut und schwer mit Beute beladen, und die Römer jagen sie bis vor das karthagische Lager.",
+      "verdict": "supported",
+      "reason": "Livy 21.52 [10], Polybius 3.69 [9]"
+    },
+    {
+      "beat": "beute-jagd",
+      "n": 2,
+      "text": "Von dort kommt Verstärkung heraus, und nun müssen die Römer fliehen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.69 [10], Livy 21.52 [10]"
+    },
+    {
+      "beat": "beute-jagd",
+      "n": 3,
+      "text": "Da schickt Sempronius bei Polybius alle seine Reiter und Speerwerfer hinterher, und wieder weichen Hannibals Leute zurück.",
+      "verdict": "supported",
+      "reason": "Polybius 3.69 [11]"
+    },
+    {
+      "beat": "beute-halt",
+      "n": 1,
+      "text": "Jetzt könnte daraus eine große Schlacht werden, aber Hannibal lässt es nicht zu.",
+      "verdict": "supported",
+      "reason": "Polybius 3.69 [12]-[13]"
+    },
+    {
+      "beat": "beute-halt",
+      "n": 2,
+      "text": "Er hält seine Leute vor dem Lager an und verbietet ihnen, den Feind noch einmal anzugreifen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.69 [13]"
+    },
+    {
+      "beat": "beute-halt",
+      "n": 3,
+      "text": "Eine entscheidende Schlacht will er nicht durch Zufall beginnen, sondern nur nach einem Plan.",
+      "verdict": "supported",
+      "reason": "Polybius 3.69 [12]"
+    },
+    {
+      "beat": "beute-halt",
+      "n": 4,
+      "text": "Die Römer reiten zurück und fühlen sich als Sieger.",
+      "verdict": "supported",
+      "reason": "Polybius 3.69 [13]-[14], Livy 21.52 [11]"
+    },
+    {
+      "beat": "rat-freude",
+      "n": 1,
+      "text": "Sempronius ist außer sich vor Freude.",
+      "verdict": "supported",
+      "reason": "Polybius 3.70 [1], Livy 21.53 [1]"
+    },
+    {
+      "beat": "rat-freude",
+      "n": 2,
+      "text": "Scipio hat mit seinen Reitern gegen Hannibal verloren, und er hat mit seinen gewonnen.",
+      "verdict": "supported",
+      "reason": "Livy 21.53 [1], 21.52 [2]"
+    },
+    {
+      "beat": "rat-freude",
+      "n": 3,
+      "text": "Nun will er so bald wie möglich die große Schlacht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.70 [1], Livy 21.53"
+    },
+    {
+      "beat": "rat-scipio",
+      "n": 1,
+      "text": "Scipio rät ihm vom Krankenbett aus davon ab.",
+      "verdict": "supported",
+      "reason": "Polybius 3.70 [3]-[6], Livy 21.53 [6]"
+    },
+    {
+      "beat": "rat-scipio",
+      "n": 2,
+      "text": "Die Soldaten sind neu im Dienst, und ein Winter voller Übungen würde sie besser machen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.70 [4], [10], Livy 21.53 [9]"
+    },
+    {
+      "beat": "rat-scipio",
+      "n": 3,
+      "text": "Außerdem würden die Kelten Hannibal wohl bald verlassen, wenn er den ganzen Winter nichts erreicht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.70 [4]"
+    },
+    {
+      "beat": "rat-scipio",
+      "n": 4,
+      "text": "Und bis dahin wäre auch Scipios Wunde verheilt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.70 [5]"
+    },
+    {
+      "beat": "rat-gruende",
+      "n": 1,
+      "text": "Doch auch Sempronius hat gute Gründe.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p176"
+    },
+    {
+      "beat": "rat-gruende",
+      "n": 2,
+      "text": "Er hat mehr Soldaten als Hannibal, und er verteidigt das eigene Land, also sieht es nach Schwäche aus, wenn er der Schlacht ausweicht.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p176, p179"
+    },
+    {
+      "beat": "rat-gruende",
+      "n": 3,
+      "text": "Beide Heere könnten auch kaum den ganzen Winter so weit im Norden zusammenbleiben.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p176"
+    },
+    {
+      "beat": "rat-gruende",
+      "n": 4,
+      "text": "Und ein Sieg würde Hannibal seine neuen Verbündeten viel schneller nehmen als ein ruhiger Winter.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p176"
+    },
+    {
+      "beat": "rat-ruhm",
+      "n": 1,
+      "text": "Dazu kommt der Ehrgeiz.",
+      "verdict": "supported",
+      "reason": "Polybius 3.70 [7]"
+    },
+    {
+      "beat": "rat-ruhm",
+      "n": 2,
+      "text": "Bald treten in Rom neue Konsuln ihr Amt an, und dann ist seine Zeit vorbei.",
+      "verdict": "supported",
+      "reason": "Polybius 3.70 [7], Livy 21.53 [6]"
+    },
+    {
+      "beat": "rat-ruhm",
+      "n": 3,
+      "text": "Wenn er aber vorher siegt, solange Scipio krank ist, gehört der Ruhm ihm allein.",
+      "verdict": "supported",
+      "reason": "Livy 21.53 [6], Polybius 3.70 [7]"
+    },
+    {
+      "beat": "rat-zweifel",
+      "n": 1,
+      "text": "Ob Scipio ihn wirklich gewarnt hat, ist unsicher.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p175"
+    },
+    {
+      "beat": "rat-zweifel",
+      "n": 2,
+      "text": "Polybius erzählt es so, aber er stand der Familie Scipio nahe.",
+      "verdict": "supported",
+      "reason": "Polybius 3.70 [3]-[6], Goldsworthy p175"
+    },
+    {
+      "beat": "rat-zweifel",
+      "n": 3,
+      "text": "Vielleicht hat die Familie diese Geschichte nach der Schlacht selbst verbreitet.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p175"
+    },
+    {
+      "beat": "plan-eile",
+      "n": 1,
+      "text": "Hannibal denkt über die Lage fast genauso wie Scipio, und gerade deshalb hat er es eilig.",
+      "verdict": "supported",
+      "reason": "Polybius 3.70 [9]"
+    },
+    {
+      "beat": "plan-eile",
+      "n": 2,
+      "text": "Noch sind die Kelten begeistert, noch sind die römischen Soldaten ungeübt, und noch kann Scipio nicht kämpfen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.70 [9]-[10], Livy 21.53 [9]"
+    },
+    {
+      "beat": "plan-eile",
+      "n": 3,
+      "text": "Und er weiß inzwischen, wie ungeduldig Sempronius ist.",
+      "verdict": "supported",
+      "reason": "Livy 21.53 [8], Polybius 3.70 [12]"
+    },
+    {
+      "beat": "plan-reiter",
+      "n": 1,
+      "text": "Er will also dieselbe Schlacht wie Sempronius, nur soll sie dort stattfinden, wo er es bestimmt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.70 [9], Goldsworthy p176"
+    },
+    {
+      "beat": "plan-reiter",
+      "n": 2,
+      "text": "Zu Fuß sind die Römer stärker, aber Hannibal hat mehr als doppelt so viele Reiter, und in einer offenen Ebene ist das ein Vorteil.",
+      "verdict": "supported",
+      "reason": "Polybius 3.72 [8]-[13], Goldsworthy p179, Livy 21.47 [1]"
+    },
+    {
+      "beat": "plan-reiter",
+      "n": 3,
+      "text": "Eine solche Ebene liegt auf seiner Seite des Flusses.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p176, Polybius 3.72 [7]-[8]"
+    },
+    {
+      "beat": "plan-bach",
+      "n": 1,
+      "text": "In dieser Ebene hat Hannibal einen Bach entdeckt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.71 [1], Livy 21.54 [1]"
+    },
+    {
+      "beat": "plan-bach",
+      "n": 2,
+      "text": "Seine Ufer sind hoch und so dicht mit Dornen und Gestrüpp bewachsen, dass sich dort sogar Reiter verstecken können.",
+      "verdict": "supported",
+      "reason": "Livy 21.54 [1], Polybius 3.71 [1], [4]"
+    },
+    {
+      "beat": "plan-bach",
+      "n": 3,
+      "text": "In Wäldern rechnen die Römer immer mit einem Hinterhalt, weil die Kelten sie dort so oft überfallen haben.",
+      "verdict": "supported",
+      "reason": "Polybius 3.71 [2]"
+    },
+    {
+      "beat": "plan-bach",
+      "n": 4,
+      "text": "Aber wo es keine Bäume gibt, fühlen sie sich sicher.",
+      "verdict": "supported",
+      "reason": "Polybius 3.71 [2]-[3]"
+    },
+    {
+      "beat": "plan-mago",
+      "n": 1,
+      "text": "Am Abend lässt er seinen jungen Bruder Mago rufen, der den Krieg von klein auf gelernt hat.",
+      "verdict": "supported",
+      "reason": "Polybius 3.71 [6]"
+    },
+    {
+      "beat": "plan-mago",
+      "n": 2,
+      "text": "Für den Hinterhalt gibt er ihm die stärksten Männer des Heeres, zuerst hundert Reiter und hundert Mann zu Fuß.",
+      "verdict": "supported",
+      "reason": "Polybius 3.71 [6]-[7]"
+    },
+    {
+      "beat": "plan-mago",
+      "n": 3,
+      "text": "Jeder von ihnen holt sich dann die Tapfersten aus seiner Einheit dazu, und so werden es zweitausend.",
+      "verdict": "supported",
+      "reason": "Polybius 3.71 [8]-[9], Livy 21.54 [3]-[4]"
+    },
+    {
+      "beat": "plan-nacht",
+      "n": 1,
+      "text": "In der Nacht führt man sie zu dem Bach, und dort verschwinden sie zwischen den Ufern.",
+      "verdict": "supported",
+      "reason": "Polybius 3.71 [9], Livy 21.54 [1]"
+    },
+    {
+      "beat": "plan-nacht",
+      "n": 2,
+      "text": "Es regnet, und die Trebia beginnt zu steigen.",
+      "verdict": "supported",
+      "reason": "Livy 21.54 [9], Polybius 3.72"
+    },
+    {
+      "beat": "morgen-numider",
+      "n": 1,
+      "text": "Es ist die Zeit um den kürzesten Tag des Jahres.",
+      "verdict": "supported",
+      "reason": "Polybius 3.72 [3], Livy 21.54 [7]"
+    },
+    {
+      "beat": "morgen-numider",
+      "n": 2,
+      "text": "Kaum wird es hell, reiten Hannibals Numider über den Fluss bis an das römische Lager und werfen ihre Speere auf die Wachen.",
+      "verdict": "supported",
+      "reason": "Livy 21.54 [4], Polybius 3.71 [10]"
+    },
+    {
+      "beat": "morgen-numider",
+      "n": 3,
+      "text": "Hannibal schickt sie so früh, damit die Römer herauskommen, bevor sie gegessen haben.",
+      "verdict": "supported",
+      "reason": "Polybius 3.71 [10]"
+    },
+    {
+      "beat": "morgen-befehl",
+      "n": 1,
+      "text": "Sempronius lässt sofort alle seine Reiter hinaus, dann sechstausend Speerwerfer und schließlich das ganze Heer.",
+      "verdict": "supported",
+      "reason": "Polybius 3.72 [1]-[2], Livy 21.54 [6]"
+    },
+    {
+      "beat": "morgen-befehl",
+      "n": 2,
+      "text": "Fast niemand hat gegessen, und niemand hat sich gegen die Kälte geschützt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.72 [3], Livy 21.54 [8]"
+    },
+    {
+      "beat": "morgen-befehl",
+      "n": 3,
+      "text": "Trotzdem ziehen die Männer zuerst voller Eifer los.",
+      "verdict": "supported",
+      "reason": "Polybius 3.72 [3]"
+    },
+    {
+      "beat": "morgen-lockt",
+      "n": 1,
+      "text": "Die Numider weichen aus, kehren plötzlich um, greifen an und weichen wieder aus.",
+      "verdict": "supported",
+      "reason": "Polybius 3.72 [10], Livy 21.54 [4]"
+    },
+    {
+      "beat": "morgen-lockt",
+      "n": 2,
+      "text": "So kommt das römische Heer immer näher an den Fluss und schließlich hinüber.",
+      "verdict": "supported",
+      "reason": "Livy 21.54 [4], [9]"
+    },
+    {
+      "beat": "morgen-lockt",
+      "n": 3,
+      "text": "Der Regen der Nacht hat ihn anschwellen lassen, und das Wasser geht den Männern bis zur Brust.",
+      "verdict": "supported",
+      "reason": "Polybius 3.72 [4], Livy 21.54 [9]"
+    },
+    {
+      "beat": "morgen-kaelte",
+      "n": 1,
+      "text": "Am anderen Ufer sind sie so steif gefroren, dass sie kaum noch ihre Waffen halten können.",
+      "verdict": "supported",
+      "reason": "Livy 21.54 [9]"
+    },
+    {
+      "beat": "morgen-kaelte",
+      "n": 2,
+      "text": "Und je länger der Tag dauert, desto schwächer werden sie vor Müdigkeit und Hunger.",
+      "verdict": "supported",
+      "reason": "Livy 21.54 [9], Polybius 3.72 [5]"
+    },
+    {
+      "beat": "morgen-feuer",
+      "n": 1,
+      "text": "In Hannibals Lager haben die Soldaten inzwischen in Ruhe gegessen.",
+      "verdict": "supported",
+      "reason": "Livy 21.55 [1], Polybius 3.72 [6]"
+    },
+    {
+      "beat": "morgen-feuer",
+      "n": 2,
+      "text": "Vor den Zelten brennen Feuer, und dort reiben sie sich mit Öl ein, damit ihre Glieder beweglich bleiben.",
+      "verdict": "supported",
+      "reason": "Livy 21.55 [1]"
+    },
+    {
+      "beat": "morgen-feuer",
+      "n": 3,
+      "text": "Erst als die Römer den Fluss hinter sich haben, führt Hannibal sein Heer hinaus.",
+      "verdict": "supported",
+      "reason": "Polybius 3.72 [7], Livy 21.55 [1]"
+    },
+    {
+      "beat": "morgen-tajo",
+      "n": 1,
+      "text": "Am Tajo in Spanien hat Hannibal seine Feinde angegriffen, während sie noch im Wasser waren.",
+      "verdict": "supported",
+      "reason": "Polybius 3.14"
+    },
+    {
+      "beat": "morgen-tajo",
+      "n": 2,
+      "text": "Die Römer lässt er ungestört herüberkommen, und nun haben sie den Fluss im Rücken.",
+      "verdict": "supported",
+      "reason": "Polybius 3.72 [7], 3.74, Livy 21.55 [1]"
+    },
+    {
+      "beat": "linie-roemer",
+      "n": 1,
+      "text": "Auf der Ebene stellen sich die Heere auf.",
+      "verdict": "supported",
+      "reason": "Polybius 3.72 [8], [11]"
+    },
+    {
+      "beat": "linie-roemer",
+      "n": 2,
+      "text": "Die Römer haben bei Polybius etwa sechsunddreißigtausend Mann zu Fuß und bei Livius noch etwas mehr.",
+      "verdict": "supported",
+      "reason": "Polybius 3.72 [11], Livy 21.55 [4]"
+    },
+    {
+      "beat": "linie-roemer",
+      "n": 3,
+      "text": "An den beiden Seiten stehen ihre Reiter, viertausend Mann.",
+      "verdict": "supported",
+      "reason": "Polybius 3.72 [13]"
+    },
+    {
+      "beat": "linie-hannibal",
+      "n": 1,
+      "text": "Hannibal hat zwanzigtausend Mann in einer langen Reihe und davor achttausend mit Speeren und Schleudern.",
+      "verdict": "supported",
+      "reason": "Polybius 3.72 [7]-[8]"
+    },
+    {
+      "beat": "linie-hannibal",
+      "n": 2,
+      "text": "Aber an den Seiten stehen mehr als zehntausend Reiter, und auch die Elefanten sind dort verteilt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.72 [9], Livy 21.55 [2]"
+    },
+    {
+      "beat": "linie-vormarsch",
+      "n": 1,
+      "text": "Sempronius lässt sein Heer langsam und in guter Ordnung vorrücken.",
+      "verdict": "supported",
+      "reason": "Polybius 3.72, Goldsworthy p179"
+    },
+    {
+      "beat": "linie-vormarsch",
+      "n": 2,
+      "text": "Hannibal wartet wohl mit Absicht und lässt ihn kommen, denn je weiter die Römer gehen, desto näher kommen sie dem Bach.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p179, marked as a guess"
+    },
+    {
+      "beat": "linie-vormarsch",
+      "n": 3,
+      "text": "Sie ziehen an ihm vorbei, und keiner bemerkt etwas.",
+      "verdict": "supported",
+      "reason": "Livy 21.55 [9]"
+    },
+    {
+      "beat": "kampf-leichte",
+      "n": 1,
+      "text": "Zuerst treffen die leichten Truppen aufeinander.",
+      "verdict": "supported",
+      "reason": "Polybius 3.73 [1]"
+    },
+    {
+      "beat": "kampf-leichte",
+      "n": 2,
+      "text": "Die römischen Speerwerfer sind seit Tagesanbruch auf den Beinen und haben die meisten Speere schon auf die Numider geworfen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.73 [3]"
+    },
+    {
+      "beat": "kampf-leichte",
+      "n": 3,
+      "text": "Die übrigen sind von der Nässe unbrauchbar geworden, und so sind sie hier von Anfang an im Nachteil.",
+      "verdict": "supported",
+      "reason": "Polybius 3.73 [2]-[3]"
+    },
+    {
+      "beat": "kampf-reiter",
+      "n": 1,
+      "text": "Dann greifen Hannibals Reiter auf beiden Seiten zugleich an.",
+      "verdict": "supported",
+      "reason": "Polybius 3.73 [6]"
+    },
+    {
+      "beat": "kampf-reiter",
+      "n": 2,
+      "text": "Sie sind ausgeruht und weit in der Überzahl, und bei Livius scheuen die Pferde der Römer auch noch vor den Elefanten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.73 [6], Livy 21.55 [6]-[7]"
+    },
+    {
+      "beat": "kampf-reiter",
+      "n": 3,
+      "text": "Die römischen Reiter fliehen, und das Fußvolk steht an beiden Seiten ohne Schutz da.",
+      "verdict": "supported",
+      "reason": "Polybius 3.73 [7], Livy 21.55 [7]"
+    },
+    {
+      "beat": "kampf-mitte",
+      "n": 1,
+      "text": "Doch in der Mitte halten die Legionen stand, obwohl sie hungrig und durchgefroren sind.",
+      "verdict": "supported",
+      "reason": "Polybius 3.73 [8], Livy 21.55 [8]-[10]"
+    },
+    {
+      "beat": "kampf-mitte",
+      "n": 2,
+      "text": "Bei Livius treiben Speerwerfer sogar die Elefanten zurück und stechen sie unter dem Schwanz, wo die Haut am weichsten ist.",
+      "verdict": "supported",
+      "reason": "Livy 21.55 [11]"
+    },
+    {
+      "beat": "kampf-mitte",
+      "n": 3,
+      "text": "Lange ist nicht zu erkennen, wer hier gewinnt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.73 [8], Goldsworthy p179"
+    },
+    {
+      "beat": "kampf-mago",
+      "n": 1,
+      "text": "Da brechen hinter den Römern zweitausend Mann aus dem Gestrüpp hervor.",
+      "verdict": "supported",
+      "reason": "Polybius 3.71 [1], [9], 3.74 [1], Livy 21.55 [9]"
+    },
+    {
+      "beat": "kampf-mago",
+      "n": 2,
+      "text": "Es ist Mago.",
+      "verdict": "supported",
+      "reason": "Livy 21.55 [9]"
+    },
+    {
+      "beat": "kampf-mago",
+      "n": 3,
+      "text": "Er hat gewartet, bis die römische Schlachtreihe an ihm vorbei war, und nun fällt er über die hintersten Reihen her.",
+      "verdict": "supported",
+      "reason": "Livy 21.55 [9], Polybius 3.71 [9], 3.74 [3]"
+    },
+    {
+      "beat": "kampf-mago",
+      "n": 4,
+      "text": "Unter den Römern brechen Verwirrung und Schrecken aus.",
+      "verdict": "supported",
+      "reason": "Livy 21.55 [9], Polybius 3.74 [1]"
+    },
+    {
+      "beat": "kampf-fluegel",
+      "n": 1,
+      "text": "Jetzt brechen die römischen Flügel zusammen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.74 [2]"
+    },
+    {
+      "beat": "kampf-fluegel",
+      "n": 2,
+      "text": "Von vorn drängen die Elefanten, von den Seiten die leichten Truppen, und so laufen die Männer zurück zu dem Fluss, durch den sie am Morgen gekommen sind.",
+      "verdict": "supported",
+      "reason": "Polybius 3.74 [2], 3.72, 3.73 [3]"
+    },
+    {
+      "beat": "kampf-durchbruch",
+      "n": 1,
+      "text": "Nur die vordersten Reihen in der Mitte kämpfen sich weiter nach vorn.",
+      "verdict": "supported",
+      "reason": "Polybius 3.74 [3]-[4]"
+    },
+    {
+      "beat": "kampf-durchbruch",
+      "n": 2,
+      "text": "Sie schlagen sich mitten durch die Kelten und einen Teil der Afrikaner, und etwa zehntausend Mann kommen auf der anderen Seite heraus.",
+      "verdict": "supported",
+      "reason": "Polybius 3.74 [4], [6], Livy 21.56 [1]"
+    },
+    {
+      "beat": "kampf-durchbruch",
+      "n": 3,
+      "text": "Ihren Kameraden können sie nicht mehr helfen, denn der Fluss, der Regen und Hannibals Reiter versperren ihnen den Weg.",
+      "verdict": "supported",
+      "reason": "Polybius 3.74 [5]"
+    },
+    {
+      "beat": "kampf-durchbruch",
+      "n": 4,
+      "text": "Also schließen sie die Reihen und marschieren nach Placentia.",
+      "verdict": "supported",
+      "reason": "Polybius 3.74 [6], Livy 21.56 [2]"
+    },
+    {
+      "beat": "kampf-ufer",
+      "n": 1,
+      "text": "Von den anderen sterben die meisten am Ufer der Trebia, unter den Elefanten und den Reitern.",
+      "verdict": "supported",
+      "reason": "Polybius 3.74"
+    },
+    {
+      "beat": "kampf-ufer",
+      "n": 2,
+      "text": "Manche springen in den Fluss und werden von den Strudeln verschluckt, und manche zögern am Ufer, bis die Verfolger sie einholen.",
+      "verdict": "supported",
+      "reason": "Livy 21.56 [3]"
+    },
+    {
+      "beat": "nacht-sieg",
+      "n": 1,
+      "text": "Hannibal hat gewonnen, und von seinen eigenen Leuten sind vor allem Kelten gefallen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.74"
+    },
+    {
+      "beat": "nacht-sieg",
+      "n": 2,
+      "text": "Doch der Regen wird zu Schnee, und die Kälte tötet nach der Schlacht noch viele Männer, viele Pferde und fast alle Elefanten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.74"
+    },
+    {
+      "beat": "nacht-floesse",
+      "n": 1,
+      "text": "In der folgenden Nacht setzen bei Livius die Römer, die noch im Lager sind, auf Flößen über die Trebia.",
+      "verdict": "supported",
+      "reason": "Livy 21.56 [7]"
+    },
+    {
+      "beat": "nacht-floesse",
+      "n": 2,
+      "text": "Scipio führt sie leise nach Placentia.",
+      "verdict": "supported",
+      "reason": "Livy 21.56 [7]"
+    },
+    {
+      "beat": "nacht-floesse",
+      "n": 3,
+      "text": "Die Karthager hören im Regen nichts, oder sie sind so müde, dass sie nur so tun.",
+      "verdict": "supported",
+      "reason": "Livy 21.56 [7]"
+    },
+    {
+      "beat": "rom-brief",
+      "n": 1,
+      "text": "Sempronius schickt Boten nach Rom.",
+      "verdict": "supported",
+      "reason": "Polybius 3.75 [1]"
+    },
+    {
+      "beat": "rom-brief",
+      "n": 2,
+      "text": "Es habe eine Schlacht gegeben, lässt er melden, aber der Sturm habe ihm den Sieg genommen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.75 [1]"
+    },
+    {
+      "beat": "rom-brief",
+      "n": 3,
+      "text": "Zuerst glaubt man ihm.",
+      "verdict": "supported",
+      "reason": "Polybius 3.75 [2]"
+    },
+    {
+      "beat": "rom-wahrheit",
+      "n": 1,
+      "text": "Aber bald erfährt Rom, was wirklich geschehen ist.",
+      "verdict": "supported",
+      "reason": "Polybius 3.75 [2]-[3]"
+    },
+    {
+      "beat": "rom-wahrheit",
+      "n": 2,
+      "text": "Das geschlagene Heer hat sich in die Städte zurückgezogen, seine Vorräte kommen vom Meer über den Po, und die Kelten sind alle zu Hannibal übergegangen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.75 [2]-[3]"
+    },
+    {
+      "beat": "rom-wahrheit",
+      "n": 3,
+      "text": "Bei Livius glauben die Menschen, dass er nun auch ihre Stadt angreifen wird.",
+      "verdict": "supported",
+      "reason": "Livy 21.57 [1]"
+    },
+    {
+      "beat": "rom-ruestung",
+      "n": 1,
+      "text": "Doch Rom gibt nicht auf.",
+      "verdict": "supported",
+      "reason": "Polybius 3.75 [4]-[8]"
+    },
+    {
+      "beat": "rom-ruestung",
+      "n": 2,
+      "text": "Es stellt neue Legionen auf, rüstet sechzig Kriegsschiffe aus und wählt zwei neue Konsuln, Gnaeus Servilius und Gaius Flaminius.",
+      "verdict": "supported",
+      "reason": "Polybius 3.75 [4]-[5], Livy 21.57 [4]"
+    },
+    {
+      "beat": "rom-ruestung",
+      "n": 3,
+      "text": "Sie sollen auf zwei verschiedenen Wegen in den Krieg ziehen, und ihre Vorräte werden schon vorausgeschickt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.75 [6]"
+    },
+    {
+      "beat": "winter-gefangene",
+      "n": 1,
+      "text": "Hannibal verbringt den Winter bei den Kelten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.77 [3]"
+    },
+    {
+      "beat": "winter-gefangene",
+      "n": 2,
+      "text": "Die gefangenen Römer lässt er bewachen, aber ihre Verbündeten aus Italien behandelt er freundlich.",
+      "verdict": "supported",
+      "reason": "Polybius 3.77 [3]-[4], [6]"
+    },
+    {
+      "beat": "winter-gefangene",
+      "n": 3,
+      "text": "Er ruft sie zusammen und sagt ihnen, dass er nicht gegen sie kämpft, sondern für sie, gegen Rom.",
+      "verdict": "supported",
+      "reason": "Polybius 3.77 [4]"
+    },
+    {
+      "beat": "winter-gefangene",
+      "n": 4,
+      "text": "Dann schickt er sie ohne Lösegeld nach Hause.",
+      "verdict": "supported",
+      "reason": "Polybius 3.77 [7]"
+    },
+    {
+      "beat": "winter-verbuendete",
+      "n": 1,
+      "text": "Damit will er die Verbündeten von Rom abbringen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.77 [7]"
+    },
+    {
+      "beat": "winter-verbuendete",
+      "n": 2,
+      "text": "An der Trebia waren sie mehr als die Hälfte der römischen Fußsoldaten, und wenn sie sich von Rom abwenden, fehlen Rom wohl bald die Männer für seine Heere.",
+      "verdict": "supported",
+      "reason": "Polybius 3.72 [11], the consequence marked as a guess"
+    },
+    {
+      "beat": "winter-peruecken",
+      "n": 1,
+      "text": "Den Kelten, bei denen er lebt, traut Hannibal allerdings selbst nicht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.78, Livy 22.1 [3]"
+    },
+    {
+      "beat": "winter-peruecken",
+      "n": 2,
+      "text": "Er fürchtet, dass sie ihn umbringen wollen, und lässt sich Perücken machen, für junge Männer und für alte, dazu die passenden Kleider.",
+      "verdict": "supported",
+      "reason": "Polybius 3.78"
+    },
+    {
+      "beat": "winter-peruecken",
+      "n": 3,
+      "text": "So verkleidet er sich immer wieder neu, und selbst Vertraute erkennen ihn kaum noch.",
+      "verdict": "supported",
+      "reason": "Polybius 3.78"
+    },
+    {
+      "beat": "winter-unruhe",
+      "n": 1,
+      "text": "Die Kelten haben einen Grund, unzufrieden zu sein, denn der Krieg bleibt in ihrem eigenen Land.",
+      "verdict": "supported",
+      "reason": "Polybius 3.78, Livy 22.1 [2]"
+    },
+    {
+      "beat": "winter-unruhe",
+      "n": 2,
+      "text": "Sie wollen endlich in das Land des Feindes, und sie hoffen dort auf Beute.",
+      "verdict": "supported",
+      "reason": "Polybius 3.78, Livy 22.1 [2]"
+    },
+    {
+      "beat": "winter-unruhe",
+      "n": 3,
+      "text": "Hannibal muss sie bald dorthin führen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.78"
+    },
+    {
+      "beat": "ende-elefanten",
+      "n": 1,
+      "text": "Von den siebenunddreißig Elefanten, mit denen Hannibal an der Rhone stand, lebt jetzt nur noch ein einziger.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42, 3.74, 3.79, Livy 22.2 [10]"
+    },
+    {
+      "beat": "ende-elefanten",
+      "n": 2,
+      "text": "Bei Polybius sind die anderen nach der Schlacht erfroren, während Livius sieben von ihnen erst in einem Sturm auf dem Apennin sterben lässt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.74, Livy 21.58 [11]"
+    },
+    {
+      "beat": "ende-wege",
+      "n": 1,
+      "text": "Als es Frühling wird, erkundigt sich Hannibal nach den Wegen nach Etrurien.",
+      "verdict": "supported",
+      "reason": "Polybius 3.78"
+    },
+    {
+      "beat": "ende-wege",
+      "n": 2,
+      "text": "Die meisten sind lang, und die Römer kennen sie gut.",
+      "verdict": "supported",
+      "reason": "Polybius 3.78"
+    },
+    {
+      "beat": "ende-wege",
+      "n": 3,
+      "text": "Aber es gibt einen kurzen Weg, auf dem Flaminius ihn nicht erwartet.",
+      "verdict": "supported",
+      "reason": "Polybius 3.78"
+    },
+    {
+      "beat": "ende-sumpf",
+      "n": 1,
+      "text": "Als die Soldaten hören, wohin dieser Weg führt, bekommen sie Angst, denn er geht mitten durch die Sümpfe.",
+      "verdict": "supported",
+      "reason": "Polybius 3.78"
+    },
+    {
+      "beat": "ende-sumpf",
+      "n": 2,
+      "text": "Aber Hannibal hat sich schon entschieden.",
+      "verdict": "supported",
+      "reason": "Polybius 3.78, Livy 22.2 [2]"
+    }
+  ]
+}

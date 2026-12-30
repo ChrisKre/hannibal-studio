@@ -1,15 +1,15 @@
 {
   "episode": "ticinus",
-  "version": 1,
-  "date": "2026-12-29",
+  "version": 2,
+  "date": "2026-12-30",
   "language": "de",
-  "covers": "Die ganze Folge 5 in elf Szenen. Entstanden zusammen mit dem ersten Skriptentwurf (ticinus-a), weil der Owner am 29. Dezember gebeten hat, die Folgen der Reihe nach zu schreiben und sie danach gemeinsam zu verfeinern.",
+  "covers": "Die ganze Folge 5 in elf Szenen, neu gebaut nach den zehn Regeln des Erzählers. Entstanden zusammen mit dem Skript ticinus-b.",
   "archetype": "duel",
   "why": "Zum ersten Mal stehen sich Hannibal und ein römischer Feldherr gegenüber, und beide halten den anderen für unmöglich. Wir sehen sie abwechselnd: dieselbe Überraschung, dieselbe Rede, derselbe Ritt am selben Tag. Den Unterschied machen die Reiter, und am Ende ein Sohn.",
   "stakes": "Wem die Kelten der Ebene glauben. Ohne sie ist Hannibals kleines Heer verloren. Und das Leben des Konsuls.",
   "viewer_knows": [
     {
-      "what": "Der Konsul wird verwundet und umringt. Das sehen wir zuerst, bevor wir wissen, wie es dazu kam.",
+      "what": "Der Konsul ist verwundet und umringt. Das sehen wir zuerst, bevor wir wissen, wie es dazu kam.",
       "facts": [
         "son-saves-father"
       ],
@@ -23,10 +23,9 @@
       "until": "der-staub"
     },
     {
-      "what": "NICHT sagen: dass der Vater später in Spanien fällt und dass der Sohn den Krieg beendet. Den zweiten Konsul stellt erst Folge 6 mit Namen vor.",
+      "what": "NICHT sagen: dass der Vater später in Spanien fällt und dass der Sohn den Krieg beendet.",
       "facts": [
-        "scipio-chosen-for-spain",
-        "sempronius-recalled"
+        "scipio-chosen-for-spain"
       ]
     }
   ],
@@ -36,67 +35,58 @@
   ],
   "blocks": [
     {
-      "id": "der-junge",
-      "place": "Am Rand eines Reiterkampfs",
+      "id": "der-konsul-im-ring",
+      "place": "In der Ebene des Po",
       "chain": [
         {
           "link": "start",
-          "what": "Ein Achtzehnjähriger sieht seinen Vater umringt",
+          "what": "Ein verwundeter Konsul ist umringt, und die Reiter in der Nähe rühren sich nicht",
           "facts": [
-            "son-saves-father"
+            "son-saves-father",
+            "ticinus-cavalry-battle"
           ]
         },
         {
           "link": "but",
-          "what": "Seine Reiter wagen es nicht",
+          "what": "An ihrer Spitze steht sein Sohn",
           "facts": [
             "son-saves-father"
           ]
         }
       ],
-      "disputed": {
-        "facts": [
-          "son-saves-father"
-        ],
-        "how": "Hier wird die bekannte Fassung gezeigt. Die Szene \"Der Sohn\" stellt sie infrage und nennt den Sklaven aus Ligurien."
-      },
       "hook": {
-        "what": "Und keiner reitet los",
+        "what": "Der Junge ist achtzehn und zum ersten Mal im Krieg",
         "facts": [
           "son-saves-father"
         ]
       }
     },
     {
-      "id": "wie-wilde-tiere",
+      "id": "fuss-der-alpen",
       "place": "Am Fuß der Alpen",
       "chain": [
         {
           "link": "start",
-          "what": "Zwanzigtausend Mann zu Fuß sind übrig, halb verhungert",
+          "what": "Hannibals Heer kommt halb verhungert und klein in Italien an",
           "facts": [
             "army-recovers-at-the-foot",
-            "army-reaches-italy"
+            "goldsworthy-ascent-november"
           ]
         },
         {
           "link": "therefore",
-          "what": "Hannibal braucht Freunde und Essen",
+          "what": "Es braucht Ruhe und Essen, und die Stadt der Tauriner fällt",
           "facts": [
+            "taurini-town-taken",
             "goldsworthy-taurini-town-food"
           ]
         },
         {
           "link": "but",
-          "what": "Die Tauriner trauen ihm nicht",
+          "what": "Zwischen Hannibal und den Kelten steht ein römisches Heer",
           "facts": [
-            "taurini-town-taken"
-          ]
-        },
-        {
-          "link": "therefore",
-          "what": "In drei Tagen fällt ihre Stadt",
-          "facts": [
+            "celts-held-back-by-rome",
+            "messengers-to-the-celts",
             "taurini-town-taken"
           ]
         }
@@ -105,172 +95,184 @@
         "facts": [
           "army-reaches-italy"
         ],
-        "how": "Gesagt wird, dass andere viel größere Zahlen nennen, und dass diese von Hannibals eigener Säule stammt."
+        "how": "Es werden nur die Zahlen genannt, die Hannibal selbst aufschreiben ließ."
       },
       "hook": {
-        "what": "Zwischen ihm und den Kelten steht schon ein römisches Heer",
+        "what": "Ohne die Kelten bleibt das Heer klein",
         "facts": [
-          "celts-held-back-by-rome"
+          "celts-held-back-by-rome",
+          "messengers-to-the-celts"
         ]
       }
     },
     {
       "id": "das-staunen",
-      "place": "Am Po, dann in Rom",
+      "place": "In beiden Lagern und in Rom",
       "chain": [
         {
           "link": "start",
-          "what": "Hannibal glaubt nicht, dass Scipio schon hier ist",
+          "what": "Hannibal glaubt nicht, dass Scipio schon am Po ist",
           "facts": [
             "hannibal-and-scipio-astonished"
           ]
         },
         {
           "link": "meanwhile",
-          "what": "Scipio glaubt nicht, dass Hannibal noch lebt",
+          "what": "Scipio glaubt nicht, dass Hannibal die Alpen überlebt hat",
           "facts": [
             "hannibal-and-scipio-astonished"
           ]
         },
         {
           "link": "therefore",
-          "what": "Rom ruft den zweiten Konsul zurück",
+          "what": "Rom ruft den zweiten Konsul aus Sizilien",
           "facts": [
-            "sempronius-recalled"
+            "sempronius-recalled",
+            "hannibal-and-scipio-astonished",
+            "scipio-consul"
           ]
         }
       ],
       "hook": {
-        "what": "Bis er kommt, muss Scipio allein zurechtkommen",
+        "what": "Bis dahin ist Scipio allein",
         "facts": [
-          "sempronius-recalled"
+          "sempronius-recalled",
+          "hannibal-and-scipio-astonished"
         ]
       }
     },
     {
-      "id": "die-ketten",
-      "place": "In einem Ring aus Soldaten",
+      "id": "zwei-plaene",
+      "place": "Am Ticinus",
       "chain": [
         {
           "link": "start",
-          "what": "Hannibal lässt Gefangene in Ketten vorführen",
+          "what": "Scipio sucht die Schlacht und baut eine Brücke",
           "facts": [
-            "prisoners-duel-before-the-army"
-          ]
-        },
-        {
-          "link": "but",
-          "what": "Alle wollen kämpfen, auch auf den Tod",
-          "facts": [
-            "prisoners-duel-before-the-army"
-          ]
-        },
-        {
-          "link": "therefore",
-          "what": "Das seid ihr, sagt er seinen Soldaten",
-          "facts": [
-            "hannibal-win-or-die"
-          ]
-        },
-        {
-          "link": "therefore",
-          "what": "Er schwört ihnen ihren Lohn",
-          "facts": [
-            "livy-hannibal-swears-on-a-lamb",
-            "oath-at-the-altar"
-          ]
-        }
-      ],
-      "hook": {
-        "what": "Der Stein fällt auf das Lamm",
-        "facts": [
-          "livy-hannibal-swears-on-a-lamb"
-        ]
-      }
-    },
-    {
-      "id": "die-schatten",
-      "place": "Im römischen Lager",
-      "chain": [
-        {
-          "link": "meanwhile",
-          "what": "Scipio macht den Gegner klein",
-          "facts": [
+            "scipio-waits-on-the-po",
+            "goldsworthy-ticinus-bridge",
             "livy-scipio-mocks-the-shadows-of-men"
           ]
         },
         {
-          "link": "but",
-          "what": "Ein Wolf und ein Bienenschwarm machen den Männern Angst",
+          "link": "meanwhile",
+          "what": "Hannibal braucht eine Tat, die den Kelten Mut macht",
           "facts": [
-            "livy-wolf-and-bees-in-the-camp"
+            "celts-held-back-by-rome",
+            "army-reaches-italy",
+            "army-recovers-at-the-foot"
           ]
         }
       ],
       "hook": {
-        "what": "Dann reitet er los",
+        "what": "Beide rücken vor",
         "facts": [
-          "livy-wolf-and-bees-in-the-camp"
+          "celts-held-back-by-rome",
+          "army-reaches-italy"
+        ]
+      }
+    },
+    {
+      "id": "die-gefangenen",
+      "place": "In Hannibals Lager und in Scipios Lager",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Gefangene sollen auf Leben und Tod kämpfen, und alle wollen",
+          "facts": [
+            "prisoners-duel-before-the-army"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hannibal zeigt seinen Männern, dass ihre Lage dieselbe ist",
+          "facts": [
+            "hannibal-win-or-die",
+            "prisoners-duel-before-the-army"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Scipio nennt die Feinde Schatten von Männern",
+          "facts": [
+            "livy-scipio-mocks-the-shadows-of-men"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Scipio fürchtet nur, dass die Alpen Hannibal schon besiegt haben",
+        "facts": [
+          "livy-scipio-mocks-the-shadows-of-men"
         ]
       }
     },
     {
       "id": "der-staub",
-      "place": "Auf der Ebene am Po",
+      "place": "In der Ebene am Ticinus",
       "chain": [
         {
           "link": "start",
-          "what": "Beide Feldherren wollen nur nachsehen und sehen den Staub des anderen",
+          "what": "Beide reiten hinaus, um den anderen anzusehen",
           "facts": [
+            "ticinus-cavalry-battle",
+            "livy-wolf-and-bees-in-the-camp"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Reiter prallen aufeinander, und lange gewinnt keiner",
+          "facts": [
+            "ticinus-numidians-behind",
             "ticinus-cavalry-battle"
           ]
         },
         {
-          "link": "therefore",
-          "what": "Sie stürmen sofort los",
-          "facts": [
-            "ticinus-numidians-behind"
-          ]
-        },
-        {
           "link": "but",
-          "what": "Während vorne keiner gewinnt, sind die Numider herumgeritten",
-          "facts": [
-            "ticinus-numidians-behind"
-          ]
-        },
-        {
-          "link": "therefore",
-          "what": "Die Front bricht, der Konsul ist verwundet",
+          "what": "Die Numider tauchen hinter den Römern auf",
           "facts": [
             "ticinus-numidians-behind",
-            "scipio-wounded-at-the-padus"
+            "ticinus-cavalry-battle"
           ]
         }
       ],
-      "hook": {
-        "what": "Der Konsul ist verwundet, um ihn nur ein Teil seiner Reiter",
+      "disputed": {
         "facts": [
           "ticinus-numidians-behind"
+        ],
+        "how": "Dass die meisten Reiter in alle Richtungen fliehen, wird als Fassung des Polybius erzählt."
+      },
+      "hook": {
+        "what": "Der Konsul ist verwundet, und ein Teil steht noch um ihn",
+        "facts": [
+          "ticinus-numidians-behind",
+          "scipio-wounded-at-the-padus"
         ]
       }
     },
     {
       "id": "der-sohn",
-      "place": "Mitten im Reiterkampf",
+      "place": "Am Rand des Gefechts",
       "chain": [
         {
           "link": "start",
-          "what": "Der Junge reitet allein, und die anderen müssen mit",
+          "what": "Die Schwadron zögert noch immer",
+          "facts": [
+            "son-saves-father"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Der Junge reitet allein los, und die anderen müssen mit",
           "facts": [
             "son-saves-father"
           ]
         },
         {
           "link": "but",
-          "what": "Vielleicht war es ein Sklave",
+          "what": "Ein anderer Schreiber sagt, es war ein Sklave",
           "facts": [
-            "livy-coelius-ligurian-slave"
+            "livy-coelius-ligurian-slave",
+            "son-saves-father"
           ]
         }
       ],
@@ -279,161 +281,172 @@
           "son-saves-father",
           "livy-coelius-ligurian-slave"
         ],
-        "how": "Erst die bekannte Geschichte, dann Coelius mit dem Sklaven, dann Livius, dem der Sohn lieber wäre. Es wird nicht entschieden."
+        "how": "Beide Fassungen werden genannt, mit dem Urteil des Livius. Es wird nicht entschieden."
       },
       "hook": {
-        "what": "Wie der Sklave hieß, sagt er nicht",
+        "what": "Diesem Sohn wird Rom den Krieg in Spanien anvertrauen",
         "facts": [
-          "livy-coelius-ligurian-slave"
+          "son-saves-father",
+          "scipio-chosen-for-spain"
         ]
       }
     },
     {
       "id": "die-bruecke",
-      "place": "Zwischen Ticinus und Po",
+      "place": "Am Po",
       "chain": [
         {
-          "link": "start",
-          "what": "Der Konsul flieht in der Nacht über den Po",
+          "link": "therefore",
+          "what": "Scipio zieht in der Nacht über den Po zurück",
           "facts": [
             "livy-ticinus-lesson",
-            "livy-six-hundred-at-the-po"
+            "livy-six-hundred-at-the-po",
+            "colonies-placentia-cremona"
           ]
         },
         {
           "link": "but",
-          "what": "Hannibal kommt an der zerstörten Brücke nicht weiter",
+          "what": "Hannibal kommt zu spät an die Brücke",
           "facts": [
-            "livy-six-hundred-at-the-po"
+            "livy-six-hundred-at-the-po",
+            "polybius-six-hundred-at-the-first-river",
+            "hannibal-bridges-the-po"
           ]
         },
         {
           "link": "therefore",
-          "what": "Er baut sich eine eigene",
+          "what": "Die Kelten kommen zu ihm",
           "facts": [
-            "hannibal-bridges-the-po"
+            "celts-join-after-the-first-fight",
+            "celts-held-back-by-rome"
           ]
         }
       ],
       "disputed": {
         "facts": [
           "livy-six-hundred-at-the-po",
-          "polybius-six-hundred-at-the-first-river",
-          "hannibal-bridges-the-po",
-          "livy-coelius-elephants-in-the-po"
+          "polybius-six-hundred-at-the-first-river"
         ],
-        "how": "Welche Brücke es war, steht bei Livius und Polybius verschieden, beide werden genannt. Die Elefanten im Strom gehören Coelius, und Livius' Zweifel folgt sofort."
+        "how": "An welchem Fluss die sechshundert gefangen werden, ist umstritten. Gesagt wird nur: an einer Brücke."
       },
       "hook": {
-        "what": "Ein einziger Sieg hat gereicht, und die Kelten kommen",
+        "what": "Der Reiterkampf bringt ihm, worauf er gehofft hat",
         "facts": [
-          "celts-join-after-the-first-fight"
+          "celts-join-after-the-first-fight",
+          "celts-held-back-by-rome"
         ]
       }
     },
     {
-      "id": "die-nacht",
-      "place": "In den Lagern bei Placentia",
+      "id": "der-verrat",
+      "place": "Im römischen Lager bei Placentia",
       "chain": [
         {
           "link": "start",
-          "what": "Scipio nimmt die Schlacht nicht an, und die Kelten in seinem Lager sehen es",
+          "what": "Scipio nimmt die Schlacht nicht an",
           "facts": [
-            "scipio-at-placentia-refuses-battle"
+            "scipio-at-placentia-refuses-battle",
+            "celts-desert-from-the-roman-camp"
           ]
         },
         {
-          "link": "therefore",
-          "what": "In der Nacht töten sie ihre Nachbarn und laufen über",
+          "link": "but",
+          "what": "In seinem Lager warten Kelten, bis alles schläft",
           "facts": [
             "celts-desert-from-the-roman-camp"
           ]
         },
         {
           "link": "therefore",
-          "what": "Die Boier bringen die drei Herren aus Folge 3",
+          "what": "Hannibal schickt sie nach Hause, damit ihre Völker folgen",
           "facts": [
-            "boii-ally-with-hannibal"
+            "celts-desert-from-the-roman-camp"
           ]
         }
       ],
       "hook": {
-        "what": "Sie schwören einander Freundschaft",
+        "what": "Auch die Boier verbünden sich mit ihm",
         "facts": [
-          "boii-ally-with-hannibal"
+          "boii-ally-with-hannibal",
+          "boii-seize-the-land-commissioners"
         ]
       }
     },
     {
-      "id": "das-leere-lager",
-      "place": "Zwischen Placentia und der Trebia",
+      "id": "die-trebia",
+      "place": "An der Trebia und bei Clastidium",
       "chain": [
         {
-          "link": "start",
-          "what": "Scipio zieht noch einmal bei Nacht ab",
+          "link": "therefore",
+          "what": "Scipio bricht heimlich zu den Hügeln auf",
           "facts": [
             "scipio-moves-to-the-trebia"
           ]
         },
         {
           "link": "but",
-          "what": "Diesmal merkt Hannibal es",
-          "facts": [
-            "scipio-moves-to-the-trebia"
-          ]
-        },
-        {
-          "link": "but",
-          "what": "Die Numider halten am leeren Lager",
+          "what": "Die Numider halten sich im leeren Lager auf",
           "facts": [
             "scipio-moves-to-the-trebia"
           ]
         },
         {
           "link": "therefore",
-          "what": "Hannibal holt sich statt der Römer ihr Getreide",
+          "what": "Scipio entkommt, und Hannibal kauft ein Kornlager",
           "facts": [
-            "clastidium-betrayed"
+            "clastidium-betrayed",
+            "scipio-moves-to-the-trebia"
           ]
         }
       ],
-      "hook": {
-        "what": "Es soll sich herumsprechen, dass er milde ist",
+      "disputed": {
         "facts": [
-          "clastidium-betrayed"
+          "scipio-moves-to-the-trebia"
+        ],
+        "how": "Ob das Lager durchsucht oder angezündet wird, steht mit beiden Namen da."
+      },
+      "hook": {
+        "what": "Das Heer hat wieder Getreide",
+        "facts": [
+          "clastidium-betrayed",
+          "scipio-moves-to-the-trebia"
         ]
       }
     },
     {
-      "id": "die-ebene",
-      "place": "In Rom, dann an der Trebia",
+      "id": "rom-und-das-schlachtfeld",
+      "place": "Rom und die Ebene an der Trebia",
       "chain": [
         {
           "link": "meanwhile",
-          "what": "Rom redet sich die Niederlage schön",
+          "what": "Rom sucht Ausreden und bejubelt das zweite Heer",
           "facts": [
             "rome-explains-the-first-defeat-away"
           ]
         },
         {
           "link": "therefore",
-          "what": "Der zweite Konsul soll nur auftauchen, dann ist alles entschieden",
+          "what": "Beide Konsuln stehen vereint an der Trebia",
           "facts": [
-            "rome-explains-the-first-defeat-away",
-            "sempronius-men-march-forty-days"
+            "sempronius-men-march-forty-days",
+            "goldsworthy-camp-near-rivergaro",
+            "scipio-moves-to-the-trebia"
           ]
         },
         {
           "link": "but",
-          "what": "Hannibal sieht sich schon den Boden an",
+          "what": "Hannibal ist schon auf der Ebene unterwegs",
           "facts": [
-            "goldsworthy-camp-near-rivergaro"
+            "sempronius-men-march-forty-days",
+            "goldsworthy-camp-near-rivergaro",
+            "scipio-moves-to-the-trebia"
           ]
         }
       ],
       "hook": {
-        "what": "Cliffhanger: Zwei Heere gegen Hannibal, und er sucht den Platz aus",
+        "what": "Er sucht das Schlachtfeld aus",
         "facts": [
+          "sempronius-men-march-forty-days",
           "goldsworthy-camp-near-rivergaro"
         ]
       }

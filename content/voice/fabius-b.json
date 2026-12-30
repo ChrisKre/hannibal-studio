@@ -1,0 +1,247 @@
+{
+  "script": "fabius-b",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats fabius-b, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/fabius-b/ (outside git).",
+  "beats": [
+    {
+      "id": "auftakt-pass",
+      "text": "In der Nacht halten viertausend römische Soldaten einen engen Pass in den Bergen Kampaniens. Unter ihnen in der Ebene lagert Hannibal mit seinem Heer, und durch diesen Pass will er wieder hinaus. Es sieht so aus, als hätte Rom ihn endlich gefangen.",
+      "spoken": "In der Nacht halten viertausend römische Soldaten einen engen Pass in den Bergen Kampaniens. Unter ihnen in der Ebene lagert Hannibal mit seinem Heer, und durch diesen Pass will er wieder hinaus. Es sieht so aus, als hätte Rom ihn endlich gefangen.",
+      "seconds": 12.092
+    },
+    {
+      "id": "auftakt-feuer",
+      "text": "Dann sehen die Wachen Feuer auf den Höhen, und Feuer auch direkt über ihnen. Sie glauben, dass sie umzingelt sind, und laufen davon. Aber oben im Dunkeln steht etwas vor ihnen, das kein Mensch ist, und es sieht aus, als würde es Feuer speien.",
+      "spoken": "Dann sehen die Wachen Feuer auf den Höhen, und Feuer auch direkt über ihnen. Sie glauben, dass sie umzingelt sind, und laufen davon. Aber oben im Dunkeln steht etwas vor ihnen, das kein Mensch ist, und es sieht aus, als würde es Feuer speien.",
+      "seconds": 12.299
+    },
+    {
+      "id": "titel",
+      "text": "Folge acht: Der Zauderer.",
+      "spoken": "Folge acht: Der Zauderer.",
+      "seconds": 1.679
+    },
+    {
+      "id": "rom-lage",
+      "text": "Vorher hat Hannibal am Trasimenischen See ein ganzes römisches Heer vernichtet. Der Konsul Flaminius ist tot, und auch der zweite Konsul hat seine Reiter verloren. In Rom stellt man sich darauf ein, dass man bald um die eigene Stadt kämpfen muss. Die Mauern sollen verstärkt und die Brücken über die Flüsse abgerissen werden.",
+      "spoken": "Vorher hat Hannibal am Trasimenischen See ein ganzes römisches Heer vernichtet. Der Konsul Flaminius ist tot, und auch der zweite Konsul hat seine Reiter verloren. In Rom stellt man sich darauf ein, dass man bald um die eigene Stadt kämpfen muss. Die Mauern sollen verstärkt und die Brücken über die Flüsse abgerissen werden.",
+      "seconds": 16.492
+    },
+    {
+      "id": "rom-diktator",
+      "text": "In dieser Not greift Rom zu einem Mittel, das es lange nicht mehr benutzt hat. Ein einziger Mann bekommt für sechs Monate den Befehl über alles, ein Diktator. Gewählt wird Quintus Fabius Maximus, etwa achtundfünfzig Jahre alt und schon zweimal Konsul. Sein Stellvertreter ist Marcus Minucius, und besonders nahe stehen sich die beiden offenbar nicht.",
+      "spoken": "In dieser Not greift Rom zu einem Mittel, das es lange nicht mehr benutzt hat. Ein einziger Mann bekommt für sechs Monate den Befehl über alles, ein Diktator. Gewählt wird Quintus Fabius Maximus, etwa achtundfünfzig Jahre alt und schon zweimal Konsul. Sein Stellvertreter ist Marcus Minucius, und besonders nahe stehen sich die beiden offenbar nicht.",
+      "seconds": 18.725
+    },
+    {
+      "id": "rom-goetter",
+      "text": "Fabius gibt den Römern zuerst eine Erklärung für ihr Unglück. Schlimmer als der Leichtsinn des Flaminius sei gewesen, dass er die Götter missachtet habe. Das lässt sich wiedergutmachen, mit Gebeten, Opfern und dem Versprechen neuer Tempel. So schöpft die Stadt wieder Mut, und Fabius stellt sein Heer auf.",
+      "spoken": "Fabius gibt den Römern zuerst eine Erklärung für ihr Unglück. Schlimmer als der Leichtsinn des Flaminius sei gewesen, dass er die Götter missachtet habe. Das lässt sich wiedergutmachen, mit Gebeten, Opfern und dem Versprechen neuer Tempel. So schöpft die Stadt wieder Mut, und Fabius stellt sein Heer auf.",
+      "seconds": 15.079
+    },
+    {
+      "id": "meer-rast",
+      "text": "Hannibal aber zieht nicht nach Rom. Er marschiert an die Adria, in ein reiches Land, und lässt sein Heer ausruhen. Der Winter und die Sümpfe haben Männer und Pferde krank gemacht, und so werden die Pferde dort in altem Wein gebadet, bis ihre Haut wieder heilt.",
+      "spoken": "Hannibal aber zieht nicht nach Rom. Er marschiert an die Adria, in ein reiches Land, und lässt sein Heer ausruhen. Der Winter und die Sümpfe haben Männer und Pferde krank gemacht, und so werden die Pferde dort in altem Wein gebadet, bis ihre Haut wieder heilt.",
+      "seconds": 12.988
+    },
+    {
+      "id": "meer-boten",
+      "text": "Seinen Libyern gibt er römische Waffen, die er von den Toten der Schlachten hat. Und weil er zum ersten Mal in Italien am Meer steht, kann er nun Boten nach Karthago schicken. Dort jubelt man und verspricht Hilfe, doch bei ihm kommt davon nur wenig an.",
+      "spoken": "Seinen Libyern gibt er römische Waffen, die er von den Toten der Schlachten hat. Und weil er zum ersten Mal in Italien am Meer steht, kann er nun Boten nach Karthago schicken. Dort jubelt man und verspricht Hilfe, doch bei ihm kommt davon nur wenig an.",
+      "seconds": 12.072
+    },
+    {
+      "id": "plan-angebot",
+      "text": "In Apulien, im Südosten Italiens, trifft er auf Fabius. Sofort führt er sein Heer vor das römische Lager und bietet die Schlacht an. Er wartet, aber aus dem Lager kommt niemand.",
+      "spoken": "In Apulien, im Südosten Italiens, trifft er auf Fabius. Sofort führt er sein Heer vor das römische Lager und bietet die Schlacht an. Er wartet, aber aus dem Lager kommt niemand.",
+      "seconds": 9.65
+    },
+    {
+      "id": "plan-gruende",
+      "text": "Fabius hat seine Gründe. Mindestens die Hälfte seiner Soldaten ist noch unerfahren, während Hannibals Männer seit ihrer Jugend im Krieg sind und Rom schon zweimal besiegt haben. In einer großen Schlacht sind sie ihm überlegen. Aber Rom hat zwei Dinge, die Hannibal fehlen, nämlich Vorräte und Männer fast ohne Ende.",
+      "spoken": "Fabius hat seine Gründe. Mindestens die Hälfte seiner Soldaten ist noch unerfahren, während Hannibals Männer seit ihrer Jugend im Krieg sind und Rom schon zweimal besiegt haben. In einer großen Schlacht sind sie ihm überlegen. Aber Rom hat zwei Dinge, die Hannibal fehlen, nämlich Vorräte und Männer fast ohne Ende.",
+      "seconds": 16.033
+    },
+    {
+      "id": "plan-hunger",
+      "text": "Hannibals Heer muss sich aus dem Land ernähren, durch das es zieht. Deshalb folgt ihm Fabius auf den Höhen, nie zu nah und nie zu weit weg, und fängt die Männer ab, die sich auf der Suche nach Beute vom Lager entfernen. Wo Hannibal durchziehen will, sollen die Bewohner ihre Häuser verbrennen und ihre Ernte vernichten.",
+      "spoken": "Hannibals Heer muss sich aus dem Land ernähren, durch das es zieht. Deshalb folgt ihm Fabius auf den Höhen, nie zu nah und nie zu weit weg, und fängt die Männer ab, die sich auf der Suche nach Beute vom Lager entfernen. Wo Hannibal durchziehen will, sollen die Bewohner ihre Häuser verbrennen und ihre Ernte vernichten.",
+      "seconds": 15.321
+    },
+    {
+      "id": "plan-minucius",
+      "text": "Viele Römer verstehen diesen Krieg nicht, denn sie sind es gewohnt anzugreifen. Auch Minucius gehört zu ihnen, und er spricht es immer lauter aus. Fabius sei nicht vorsichtig, sagt er, sondern feige.",
+      "spoken": "Viele Römer verstehen diesen Krieg nicht, denn sie sind es gewohnt anzugreifen. Auch Minucius gehört zu ihnen, und er spricht es immer lauter aus. Fabius sei nicht vorsichtig, sagt er, sondern feige.",
+      "seconds": 10.348
+    },
+    {
+      "id": "plan-probe",
+      "text": "Hannibal dagegen macht sich heimlich Sorgen, so erzählt es Livius, weil Rom endlich einen klugen Feldherrn geschickt hat. Er versucht trotzdem, ihn zu reizen. Er verwüstet vor den Augen des Fabius die Felder der römischen Verbündeten, verschwindet dann plötzlich und lauert hinter einer Biegung der Straße. Doch Fabius kommt nicht herunter.",
+      "spoken": "Hannibal dagegen macht sich heimlich Sorgen, so erzählt es Livius, weil Rom endlich einen klugen Feldherrn geschickt hat. Er versucht trotzdem, ihn zu reizen. Er verwüstet vor den Augen des Fabius die Felder der römischen Verbündeten, verschwindet dann plötzlich und lauert hinter einer Biegung der Straße. Doch Fabius kommt nicht herunter.",
+      "seconds": 16.97
+    },
+    {
+      "id": "ebene-ziel",
+      "text": "Also greift Hannibal nach etwas, das Rom nicht einfach aufgeben kann. Er zieht in die Ebene bei Capua, in das reiche Land der Falerner, wo römische Bürger ihre Höfe haben und ein berühmter Wein wächst. Entweder kämpft Fabius nun, oder alle Städte Italiens sehen, dass Rom sein eigenes Land nicht mehr schützen kann.",
+      "spoken": "Also greift Hannibal nach etwas, das Rom nicht einfach aufgeben kann. Er zieht in die Ebene bei Capua, in das reiche Land der Falerner, wo römische Bürger ihre Höfe haben und ein berühmter Wein wächst. Entweder kämpft Fabius nun, oder alle Städte Italiens sehen, dass Rom sein eigenes Land nicht mehr schützen kann.",
+      "seconds": 16.913
+    },
+    {
+      "id": "ebene-casinum",
+      "text": "Bei Livius ist Hannibal in dieser Ebene allerdings nur durch einen Irrtum. Er will nach Casinum, spricht den Namen aber so aus, dass sein Führer Casilinum versteht und das Heer in die falsche Gegend bringt. Dafür lässt Hannibal den Führer auspeitschen und ans Kreuz schlagen.",
+      "spoken": "Bei Livius ist Hannibal in dieser Ebene allerdings nur durch einen Irrtum. Er will nach Casinum, spricht den Namen aber so aus, dass sein Führer Casilinum versteht und das Heer in die falsche Gegend bringt. Dafür lässt Hannibal den Führer auspeitschen und ans Kreuz schlagen.",
+      "seconds": 14.035
+    },
+    {
+      "id": "ebene-brand",
+      "text": "Maharbal zieht mit den Reitern durch die Ebene, und bald brennen die Höfe. Auf den Bergen darüber steht das römische Heer und sieht zu. Minucius fragt laut, ob das Heer hergekommen ist, um zuzusehen, wie Roms Verbündete erschlagen werden. Dürften die Soldaten jetzt wählen, so sagt man in seiner Nähe, dann wäre Minucius ihr Feldherr.",
+      "spoken": "Maharbal zieht mit den Reitern durch die Ebene, und bald brennen die Höfe. Auf den Bergen darüber steht das römische Heer und sieht zu. Minucius fragt laut, ob das Heer hergekommen ist, um zuzusehen, wie Roms Verbündete erschlagen werden. Dürften die Soldaten jetzt wählen, so sagt man in seiner Nähe, dann wäre Minucius ihr Feldherr.",
+      "seconds": 16.837
+    },
+    {
+      "id": "ebene-treu",
+      "text": "Aber die Verbündeten bleiben Rom treu. Zwei Schlachten sind verloren, und nun brennt auch noch dieses reiche Land, und trotzdem läuft keine einzige Stadt zu Hannibal über.",
+      "spoken": "Aber die Verbündeten bleiben Rom treu. Zwei Schlachten sind verloren, und nun brennt auch noch dieses reiche Land, und trotzdem läuft keine einzige Stadt zu Hannibal über.",
+      "seconds": 8.597
+    },
+    {
+      "id": "falle-pass",
+      "text": "Gegen Ende des Sommers muss er aus der Ebene wieder hinaus. Er hat riesige Beute gemacht, aber hier wachsen vor allem Obst und Wein, und das ernährt sein Heer nicht den ganzen Winter. Und er will durch denselben Pass zurück, durch den er gekommen ist.",
+      "spoken": "Gegen Ende des Sommers muss er aus der Ebene wieder hinaus. Er hat riesige Beute gemacht, aber hier wachsen vor allem Obst und Wein, und das ernährt sein Heer nicht den ganzen Winter. Und er will durch denselben Pass zurück, durch den er gekommen ist.",
+      "seconds": 11.376
+    },
+    {
+      "id": "falle-fabius",
+      "text": "Genau das hat Fabius erwartet. Viertausend seiner Männer besetzen den Pass, und mit dem übrigen Heer lagert er auf einem Hügel davor. Am nächsten Tag will er Hannibal die Beute abnehmen, und er hofft sogar, dass er hier den ganzen Krieg beenden kann.",
+      "spoken": "Genau das hat Fabius erwartet. Viertausend seiner Männer besetzen den Pass, und mit dem übrigen Heer lagert er auf einem Hügel davor. Am nächsten Tag will er Hannibal die Beute abnehmen, und er hofft sogar, dass er hier den ganzen Krieg beenden kann.",
+      "seconds": 12.018
+    },
+    {
+      "id": "falle-ochsen",
+      "text": "Aber Hannibal errät, was Fabius vorhat, und denkt sich eine List aus, die den Wachen im Pass Angst machen soll. Er befiehlt, so viel trockenes Holz zu sammeln wie möglich und aus der Beute zweitausend starke Ochsen herauszusuchen. Danach sollen die Männer essen und früh schlafen gehen.",
+      "spoken": "Aber Hannibal errät, was Fabius vorhat, und denkt sich eine List aus, die den Wachen im Pass Angst machen soll. Er befiehlt, so viel trockenes Holz zu sammeln wie möglich und aus der Beute zweitausend starke Ochsen herauszusuchen. Danach sollen die Männer essen und früh schlafen gehen.",
+      "seconds": 14.926
+    },
+    {
+      "id": "falle-nacht",
+      "text": "In der Nacht binden sie den Tieren das Holz an die Hörner, zünden es an und treiben die Herde auf einen Bergrücken neben dem Pass. Als die Hitze die Haut erreicht, rennen die Ochsen wie wahnsinnig los. Es sieht aus, als stünden der Wald und der ganze Berg in Flammen.",
+      "spoken": "In der Nacht binden sie den Tieren das Holz an die Hörner, zünden es an und treiben die Herde auf einen Bergrücken neben dem Pass. Als die Hitze die Haut erreicht, rennen die Ochsen wie wahnsinnig los. Es sieht aus, als stünden der Wald und der ganze Berg in Flammen.",
+      "seconds": 12.409
+    },
+    {
+      "id": "falle-wachen",
+      "text": "Das sind die Feuer, die die Wachen im Pass sehen. Bei Polybius laufen sie den Lichtern entgegen, weil sie dort den Feind vermuten. Livius lässt sie vor den Lichtern fliehen, bis sie im Dunkeln auf die Ochsen mit den brennenden Hörnern stoßen. So oder so halten sie den Pass nicht mehr.",
+      "spoken": "Das sind die Feuer, die die Wachen im Pass sehen. Bei Polybius laufen sie den Lichtern entgegen, weil sie dort den Feind vermuten. Livius lässt sie vor den Lichtern fliehen, bis sie im Dunkeln auf die Ochsen mit den brennenden Hörnern stoßen. So oder so halten sie den Pass nicht mehr.",
+      "seconds": 14.2
+    },
+    {
+      "id": "falle-durch",
+      "text": "Unten im Dunkeln führt Hannibal sein Heer hindurch, zuerst die schweren Truppen, dann die Reiter und die Beute. Fabius versteht nicht, was dort oben geschieht, und vermutet eine List. Eine große Schlacht will er noch immer nicht wagen, und so bleibt er im Lager. Als es hell wird, ist Hannibal entkommen.",
+      "spoken": "Unten im Dunkeln führt Hannibal sein Heer hindurch, zuerst die schweren Truppen, dann die Reiter und die Beute. Fabius versteht nicht, was dort oben geschieht, und vermutet eine List. Eine große Schlacht will er noch immer nicht wagen, und so bleibt er im Lager. Als es hell wird, ist Hannibal entkommen.",
+      "seconds": 14.149
+    },
+    {
+      "id": "spott-rom",
+      "text": "In Rom ist man empört, weil Fabius den Feind aus einer solchen Falle entkommen ließ. Soldaten und Offiziere nennen ihn spöttisch Hannibals Paedagogus. So heißt der Sklave, der hinter einem Kind zur Schule hergeht.",
+      "spoken": "In Rom ist man empört, weil Fabius den Feind aus einer solchen Falle entkommen ließ. Soldaten und Offiziere nennen ihn spöttisch Hannibals Paedagogus. So heißt der Sklave, der hinter einem Kind zur Schule hergeht.",
+      "seconds": 11.389
+    },
+    {
+      "id": "spott-gut",
+      "text": "Hannibal macht die Wut auf ihn noch größer. Überläufer zeigen ihm ein Landgut, das Fabius gehört. Er lässt ringsum alles verwüsten und nur dieses eine Gut verschonen, damit es aussieht, als hätten die beiden ein geheimes Abkommen.",
+      "spoken": "Hannibal macht die Wut auf ihn noch größer. Überläufer zeigen ihm ein Landgut, das Fabius gehört. Er lässt ringsum alles verwüsten und nur dieses eine Gut verschonen, damit es aussieht, als hätten die beiden ein geheimes Abkommen.",
+      "seconds": 12.059
+    },
+    {
+      "id": "spott-verkauf",
+      "text": "Fabius lässt genau dieses Land verkaufen, denn er braucht Silber. Er hat mit Hannibal Gefangene ausgetauscht und schuldet ihm noch Geld für zweihundertsiebenundvierzig Römer, aber der Senat zögert mit der Zahlung. Nun bezahlt Fabius die Männer selbst.",
+      "spoken": "Fabius lässt genau dieses Land verkaufen, denn er braucht Silber. Er hat mit Hannibal Gefangene ausgetauscht und schuldet ihm noch Geld für zweihundertsiebenundvierzig Römer, aber der Senat zögert mit der Zahlung. Nun bezahlt Fabius die Männer selbst.",
+      "seconds": 12.426
+    },
+    {
+      "id": "geronium-arzt",
+      "text": "Wenig später muss Fabius nach Rom, um dort zu opfern, und solange führt Minucius das Heer. Fabius bittet ihn beinahe, vorsichtig zu bleiben, denn auch ein Arzt, sagt er, erreicht durch Ruhe manchmal mehr als durch Eingreifen. Aber Minucius denkt schon an den Angriff.",
+      "spoken": "Wenig später muss Fabius nach Rom, um dort zu opfern, und solange führt Minucius das Heer. Fabius bittet ihn beinahe, vorsichtig zu bleiben, denn auch ein Arzt, sagt er, erreicht durch Ruhe manchmal mehr als durch Eingreifen. Aber Minucius denkt schon an den Angriff.",
+      "seconds": 13.66
+    },
+    {
+      "id": "geronium-sieg",
+      "text": "Hannibal hat sein Winterlager bei der Stadt Geronium, und zwei Drittel seiner Männer sind draußen und sammeln Getreide. Diese Stunde passt Minucius ab. Seine Reiter fallen über die Männer auf den Feldern her, und an Hannibals vorderem Lager reißen die Römer schon an den Pfählen der Befestigung.",
+      "spoken": "Hannibal hat sein Winterlager bei der Stadt Geronium, und zwei Drittel seiner Männer sind draußen und sammeln Getreide. Diese Stunde passt Minucius ab. Seine Reiter fallen über die Männer auf den Feldern her, und an Hannibals vorderem Lager reißen die Römer schon an den Pfählen der Befestigung.",
+      "seconds": 14.362
+    },
+    {
+      "id": "geronium-knapp",
+      "text": "Nur mit Mühe kann Hannibal den Wall halten, bis viertausend seiner Leute von den Feldern zu Hilfe kommen. Minucius zieht sich zurück, aber er hat viele Feinde getötet. In Rom wird daraus ein großer Sieg, und alle Welt lobt den Mann, der endlich kämpft.",
+      "spoken": "Nur mit Mühe kann Hannibal den Wall halten, bis viertausend seiner Leute von den Feldern zu Hilfe kommen. Minucius zieht sich zurück, aber er hat viele Feinde getötet. In Rom wird daraus ein großer Sieg, und alle Welt lobt den Mann, der endlich kämpft.",
+      "seconds": 12.804
+    },
+    {
+      "id": "geronium-gleich",
+      "text": "So geschieht etwas, das es in Rom noch nie gegeben hat. Minucius bekommt dieselbe Macht wie Fabius. Nun hat ein Krieg zwei Feldherren, die sich nicht einig sind, und sie teilen das Heer. Jeder schlägt sein eigenes Lager auf.",
+      "spoken": "So geschieht etwas, das es in Rom noch nie gegeben hat. Minucius bekommt dieselbe Macht wie Fabius. Nun hat ein Krieg zwei Feldherren, die sich nicht einig sind, und sie teilen das Heer. Jeder schlägt sein eigenes Lager auf.",
+      "seconds": 11.226
+    },
+    {
+      "id": "huegel-plan",
+      "text": "Hannibal weiß durch Gefangene von diesem Streit, und er kennt den Ehrgeiz des Minucius. Zwischen seinem Lager und dem des Minucius liegt ein Hügel in einem kahlen Tal, ohne Bäume und ohne Gestrüpp. Niemand rechnet dort mit einem Hinterhalt. Aber im Boden gibt es Mulden, und in der Nacht lässt Hannibal dort etwa fünftausend Mann verschwinden.",
+      "spoken": "Hannibal weiß durch Gefangene von diesem Streit, und er kennt den Ehrgeiz des Minucius. Zwischen seinem Lager und dem des Minucius liegt ein Hügel in einem kahlen Tal, ohne Bäume und ohne Gestrüpp. Niemand rechnet dort mit einem Hinterhalt. Aber im Boden gibt es Mulden, und in der Nacht lässt Hannibal dort etwa fünftausend Mann verschwinden.",
+      "seconds": 17.347
+    },
+    {
+      "id": "huegel-angriff",
+      "text": "Am Morgen besetzen ein paar seiner Leute den Hügel, gut sichtbar für die Römer. Minucius schickt sofort die leichten Truppen gegen sie, dann die Reiter, und schließlich kommt er selbst mit den Legionen. An der Trebia hat Hannibal auch Sempronius Schritt für Schritt aus dem Lager gelockt.",
+      "spoken": "Am Morgen besetzen ein paar seiner Leute den Hügel, gut sichtbar für die Römer. Minucius schickt sofort die leichten Truppen gegen sie, dann die Reiter, und schließlich kommt er selbst mit den Legionen. An der Trebia hat Hannibal auch Sempronius Schritt für Schritt aus dem Lager gelockt.",
+      "seconds": 13.07
+    },
+    {
+      "id": "huegel-falle",
+      "text": "Als alle kämpfen, springen die Versteckten aus den Mulden. Sie greifen von beiden Seiten und von hinten an, und im römischen Heer bricht Panik aus. Nach der Trebia und dem Trasimenischen See droht Rom hier die nächste schwere Niederlage.",
+      "spoken": "Als alle kämpfen, springen die Versteckten aus den Mulden. Sie greifen von beiden Seiten und von hinten an, und im römischen Heer bricht Panik aus. Nach der Trebia und dem Trasimenischen See droht Rom hier die nächste schwere Niederlage.",
+      "seconds": 12.329
+    },
+    {
+      "id": "huegel-fabius",
+      "text": "Aus dem anderen Lager sieht Fabius, wie die Reihen zerbrechen. Für Vorwürfe sei später Zeit, sagt er, und führt sein Heer hinaus. Hinter seiner geordneten Linie sammeln sich die Fliehenden, und Hannibal lässt zum Rückzug blasen.",
+      "spoken": "Aus dem anderen Lager sieht Fabius, wie die Reihen zerbrechen. Für Vorwürfe sei später Zeit, sagt er, und führt sein Heer hinaus. Hinter seiner geordneten Linie sammeln sich die Fliehenden, und Hannibal lässt zum Rückzug blasen.",
+      "seconds": 11.835
+    },
+    {
+      "id": "huegel-wolke",
+      "text": "Auf dem Rückweg soll Hannibal gesagt haben, dass die Wolke, die so lange auf den Bergen hing, nun doch einen Sturm gebracht hat.",
+      "spoken": "Auf dem Rückweg soll Hannibal gesagt haben, dass die Wolke, die so lange auf den Bergen hing, nun doch einen Sturm gebracht hat.",
+      "seconds": 5.779
+    },
+    {
+      "id": "vater-gruss",
+      "text": "Minucius ruft seine Soldaten zusammen. Wer nicht selbst weiß, was zu tun ist, sagt er, der muss wenigstens auf guten Rat hören. Dann führt er sie hinüber in das Lager des Fabius und nennt ihn vor allen Vater. Aus zwei Heeren wird wieder eines, und es gehorcht Fabius.",
+      "spoken": "Minucius ruft seine Soldaten zusammen. Wer nicht selbst weiß, was zu tun ist, sagt er, der muss wenigstens auf guten Rat hören. Dann führt er sie hinüber in das Lager des Fabius und nennt ihn vor allen Vater. Aus zwei Heeren wird wieder eines, und es gehorcht Fabius.",
+      "seconds": 14.355
+    },
+    {
+      "id": "ende-name",
+      "text": "Jetzt lobt ganz Rom den Mann, den Minucius einen Feigling genannt hat. Sein Beiname ist Cunctator, der Zauderer. Aber gerade sein Zaudern hat Rom die Zeit verschafft, sich von zwei Niederlagen zu erholen.",
+      "spoken": "Jetzt lobt ganz Rom den Mann, den Minucius einen Feigling genannt hat. Sein Beiname ist Cunctator, der Zauderer. Aber gerade sein Zaudern hat Rom die Zeit verschafft, sich von zwei Niederlagen zu erholen.",
+      "seconds": 10.401
+    },
+    {
+      "id": "ende-hunger",
+      "text": "Nach sechs Monaten endet das Amt des Fabius, und die Konsuln übernehmen das Heer. Servilius und sein neuer Kollege führen den Krieg genauso weiter. Bei Livius werden Hannibals Vorräte nun so knapp, dass er nach Gallien zurückgehen würde, wenn das nicht wie eine Flucht aussähe.",
+      "spoken": "Nach sechs Monaten endet das Amt des Fabius, und die Konsuln übernehmen das Heer. Servilius und sein neuer Kollege führen den Krieg genauso weiter. Bei Livius werden Hannibals Vorräte nun so knapp, dass er nach Gallien zurückgehen würde, wenn das nicht wie eine Flucht aussähe.",
+      "seconds": 13.351
+    },
+    {
+      "id": "ende-acht",
+      "text": "Vielleicht könnte Rom diesen Krieg mit Geduld gewinnen, doch der Senat will nicht länger warten. Für das nächste Jahr stellt er bei Polybius acht Legionen auf, so viele wie noch nie zuvor. Und ihr Befehl lautet, Hannibal zur Schlacht zu stellen.",
+      "spoken": "Vielleicht könnte Rom diesen Krieg mit Geduld gewinnen, doch der Senat will nicht länger warten. Für das nächste Jahr stellt er bei Polybius acht Legionen auf, so viele wie noch nie zuvor. Und ihr Befehl lautet, Hannibal zur Schlacht zu stellen.",
+      "seconds": 12.017
+    }
+  ]
+}

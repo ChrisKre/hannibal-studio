@@ -77,7 +77,7 @@ Measured on 25 December, on the painted look that is gone: one map tile took 690
 ```
 node --test tests/blocks.test.ts                                    # half a minute, needs Chrome
 npm run scene -- stills rhone-am-fluss                          # needs the built stage
-npm run film -- rhone-uebergang-c --from 118 --to 120 --size 3840x2160 # needs the built stages
+npm run film -- rhone-uebergang-d --from 118 --to 120 --size 3840x2160 # needs the built stages
 ```
 
 Make it again when `src/web/blocks.ts`, `src/scene/blocks.ts`, `src/scene/block-ground.ts` or `finish` in `data/block-style.json` changes. The trial: `scratch/block-trial/` and its [private page](https://claude.ai/artifact/NBR2vQjkKMiFdEC9EbzGsD).
