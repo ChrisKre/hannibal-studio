@@ -35,11 +35,11 @@ Single-threaded, fixed order, no clock or randomness in any output. Two builds g
 | **Measured** | Heights (GLO-30, a surface model: forests and buildings included), the water body mask | As good as GLO-30. Not compared with reference heights here |
 | **Derived** | Rivers, the saddle, light | Follow from the heights by the rules above. Rivers are today's drainage |
 | **Chosen** | Extent, projection, cell sizes, river threshold, the plain rule, light direction, lake handling | In `data/map/alps.json`, each with its reason. The owner may change any |
-| **Unknown, shown as unknown** | Ground under lakes and reservoirs | Painted as level ground at today's surface, never as water, unless the stage [lists the lake](#what-a-stage-may-say-of-its-own) |
+| **Unknown, shown as unknown** | Ground under lakes and reservoirs | Level ground at today's surface. Water only where the stage [lists the lake](#what-a-stage-may-say-of-its-own) |
 
 ## Honest ground
 
-- **Lakes and reservoirs.** GLO-30 flattens water surfaces (handbook 5.0, p. 8), so the floor under the Lac du Mont-Cenis, a 20th-century reservoir next to Col Clapier, is unknown. Every lake of the water body mask (value 2) is painted as level ground at its surface height, and no river is drawn across it. The mask cannot tell a reservoir from a natural lake: the lakes of Avigliana are painted as ground too.
+- **Lakes and reservoirs.** GLO-30 flattens water surfaces (handbook 5.0, p. 8), so the floor under the Lac du Mont-Cenis, a 20th-century reservoir next to Col Clapier, is unknown. Every lake of the water body mask (value 2) is level ground at its surface height unless the stage lists it as natural, and no river is drawn across it. The mask cannot tell a reservoir from a natural lake, so the stage file does: here the two lakes of Avigliana.
 - **Rivers on the plain.** Where the land within 1 km varies by less than 60 m, the surface model cannot tell where water runs, and rivers there have moved since 218 BC. Only rivers with at least 250 km² above them are drawn there.
 - **The river is today's.** Close views show the real banks from the water body mask, wide views a smoothed line ([decisions](../../decisions.md), 8 Dec 2026). Both are today's Rhône, dammed and straightened; no fact in the library says how it looked in 218 BC. Ideas nobody has decided: water that moves, light on the water, sand and gravel banks.
 - **No names.** No river or place is named on the map. Polybius names no river here.
@@ -54,7 +54,7 @@ Single-threaded, fixed order, no clock or randomness in any output. Two builds g
 - **Why so wide.** The facts place the crossing only as "about four days' march from the sea" where the river runs in one stream, Hanno's crossing 200 stades upstream at an island, and the Island four days' march above the crossing. No fact identifies any of them with a place, so the stage holds the whole stretch and marks none. A view is sharp down to about 80 m a layout unit, a picture some 100 km wide. A close view of the crossing has a stage of its own, at a place the studio reckoned: [the crossing stage](#the-crossing-stage).
 - **Thinned tiles.** The stage reads 35 tiles (2–9 E, 43–48 N). Each 3 by 3 block of GLO-30 pixels becomes its mean height (`thin` in the stage file), about 90 m: enough for 80 m cells, and the tiles need not all be held at full detail. The water value of a block is that of its middle pixel.
 - **Water on the whole catchment.** Rivers are computed at 120 m over all 35 tiles, so the Rhône arrives with the Saône, Lake Geneva's outflow, the Isère and the Durance: 95,694 km² at the sea in this build. About 15 km of the Saône's head beyond 48 N is left out. Rivers are drawn from 400 km² of land above; on flat land only from 3,000 km².
-- **Today's ground, not 218 BC's.** The lower Rhône is embanked and dammed today and its delta has grown seaward since antiquity; the coast, the lagoons and the harbour moles near Fos are the water body mask's, as they are now. The drawn river is where water would run over today's surface. Nothing on this stage says where the river's arms, islands or banks lay in 218 BC. Lagoons that the mask calls lakes (the Étang de Vaccarès, the Étang de Thau) are painted as level ground like every lake; the Étang de Berre is sea in the mask.
+- **Today's ground, not 218 BC's.** The lower Rhône is embanked and dammed today and its delta has grown seaward since antiquity; the coast, the lagoons and the harbour moles near Fos are the water body mask's, as they are now. The drawn river is where water would run over today's surface. Nothing on this stage says where the river's arms, islands or banks lay in 218 BC. Lagoons that the mask calls lakes (the Étang de Vaccarès, the Étang de Thau) are water from 1 km² on; the Étang de Berre is sea in the mask.
 - **The sea** is new with this stage: the mask's sea cells, paler towards the shore. No river is drawn across it.
 - **No places.** No label is on this stage. Names are on the campaign stage so far ([place names](#place-names)).
 
@@ -91,7 +91,7 @@ Stills: `npm run map -- stills rhone-crossing [stage|crossing|hanno]`.
 - **Heights.** The same GLO-30 tiles as every stage, 318 of them (34 to 47 N, 12 W to 19 E), each 15 by 15 block of pixels as its mean height, about 450 m. The dataset holds no tile where there is only sea: the stage file lists those 130 one-degree squares under `sea` (each answered "not found" on 7 December 2026), and the build reads them as sea at height 0, as the dataset's own readme says to.
 - **Projection.** Transverse Mercator like the other stages, so shapes are true; over 2,400 km it stretches towards the east and west edges. With a scale of 0.992 on the middle meridian (4 E) distances are 0.8 % short in the middle and about 1 % long at the edges. A distance measured on this stage is good to about 1 %.
 - **Rivers** are computed at 1 km on the stage itself and drawn from 8,000 km² of land above: the great rivers only. The line is where water would run over the thinned surface of today, good to a few kilometres on flat land, and no more the river of 218 BC than on the other stages. A river that rises outside the stage is drawn with only the land on the stage above it.
-- **Today's coast.** The sea is the water body mask's of today: harbours, moles, the grown deltas of the Rhône, the Ebro and the Po, and the silted bays (at Carthage and at the Tiber's mouth, for example) are as they are now. Lakes and lagoons are level ground, as everywhere.
+- **Today's coast.** The sea is the water body mask's of today: harbours, moles, the grown deltas of the Rhône, the Ebro and the Po, and the silted bays (at Carthage and at the Tiber's mouth, for example) are as they are now. Natural lakes from about 10 km² and lagoons from about 8 km² are water, by the list in the stage file. Water that is gone today (the Fucine Lake, the lagoon of New Carthage) is not in the data: a picture that needs it has to draw it.
 - **Woods are invented here too**, by the same rule as everywhere (below a height, off steep ground, by noise). At this scale they cover whole countries and read as a statement about the land, which they are not ([#145](https://github.com/ChrisKre/hannibal-studio/issues/145)).
 - **Not on it:** borders, territories, roads, routes of the march, names of rivers, mountains, peoples or regions. Each needs data or facts the studio does not have yet.
 
@@ -99,7 +99,7 @@ Stills: `npm run map -- stills campaign [stage|march|italy]`.
 
 ## What a stage may say of its own
 
-Fields of `data/map/STAGE.json` for a stage that needs something else than Hannibal's. Without them everything comes out as it did. First used by [Caesar's maps](../../../series/caesar/knowledge/map.md).
+Fields of `data/map/STAGE.json`. Hannibal's stages use `lakes` (each with its reason in `lakesWhy`), and `campaign` also `drawn.lakes`; the others so far only [Caesar's maps](../../../series/caesar/knowledge/map.md).
 
 | Field | What it does |
 |---|---|
@@ -141,8 +141,8 @@ The owner's rule (7 December 2026): whatever the map shows that no fact backs is
 | Realm borders of blocks, their number and height | Decoration of the block style | [renderer](../renderer/README.md#the-campaign-map) |
 | The river's banks in close views | **Today's** river from the water body mask: dammed and straightened since antiquity; in 218 BC the lower Rhône was likely wider and braided in places, and no fact says how it looked at the crossing | [The crossing stage](#the-crossing-stage) |
 | The coast and the Rhône's delta | Today's. The delta has grown since antiquity | [The Rhône stage](#the-rhône-stage) |
-| Lakes, reservoirs and lagoons as level ground | Unknown, shown as unknown | [Honest ground](#honest-ground) |
-| Which lakes are water (Caesar's maps), and their shores | Chosen: large natural lakes, with **today's** shores; those under the Jura were moved in the 19th century | `lakes` in the stage file |
+| Reservoirs and all lakes not listed as level ground | Unknown, shown as unknown | [Honest ground](#honest-ground) |
+| Which lakes and lagoons are water, and their shores | Chosen: natural ones, with **today's** shores (Lake Trasimene's of 217 BC is disputed); those under the Jura were moved in the 19th century | `lakes` in the stage file |
 | How large rivers, how high land and how dense woods are drawn on a stage of its own | Chosen by eye | `drawn` in the stage file, with its `why` |
 | Extent, projection, cell size, thinning of each stage | Chosen | Each stage file |
 | The pass and the route over it (Col Clapier) | One theory. The saddle is found in the heights; the route is a least-cost path | [Honest ground](#honest-ground), [routes](../../routes.md), the label on screen |

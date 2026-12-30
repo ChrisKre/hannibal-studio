@@ -32,6 +32,11 @@
     "minDepth": 50,
     "why": "The pass is not taken from any list: it is the saddle in the measured heights nearest the start among those whose two sides both fall at least minDepth metres within radius metres. (First tried: the most pronounced saddle within 1500 m. That picked a notch in a ridge at 2871 m on the edge of the disk, because the col's northern side, a high basin, falls only 49 m within 1500 m.)"
   },
+  "lakes": [
+    { "name": "Lago Grande di Avigliana", "lon": 7.387, "lat": 45.0658 },
+    { "name": "Lago Piccolo di Avigliana", "lon": 7.3915, "lat": 45.0547 }
+  ],
+  "lakesWhy": "The two natural lakes of Avigliana. Not the reservoir on the Mont-Cenis (6 km²), of the 20th century: the smaller natural lake that lay there is not in the data. The owner's choice of 30 December 2026: only natural lakes and lagoons are water. Which are natural is general knowledge, no source is cited.",
   "relief": {
     "fine": true,
     "azimuth": 315,

@@ -30,7 +30,7 @@ From one stage to the next a film cuts or blends; a zoom without a cut is not bu
 | **Measured** | Heights and water of today (Copernicus GLO-30) |
 | **Derived** | Rivers, the pass, light: worked out from the heights by fixed rules |
 | **Chosen** | Extent, sharpness, which rivers are drawn. Each stage file gives the reason |
-| **Unknown, shown as unknown** | The ground under lakes and reservoirs: drawn as level ground, never as water. Caesar's maps list the natural lakes that are water |
+| **Unknown, shown as unknown** | The ground under lakes and reservoirs: drawn as level ground. Only the natural lakes and lagoons a stage lists are water |
 
 ## Rules
 

@@ -8,7 +8,7 @@
       "max": 4012.8
     }
   },
-  "config": "c99e9065792e6fc9b04871a476461f73753d39e2419a627f340155ba56e90b56",
+  "config": "44bd29e8640ecf6114a1fa576d09b9e3618d932904107b851f38ec82ed5625d1",
   "inputs": {
     "dem/N43_00_E002_00": "a8c8d52fb2727dcb100eb2a8d975b617aa83ed5f03bf37e65d43fd411701e0c5",
     "wbm/N43_00_E002_00": "9309711597cd3fca027d21b92dddc2d922f47f3f1df28ba82555b2adb6f1b83a",
@@ -82,54 +82,60 @@
     "wbm/N47_00_E008_00": "1328848b7f9312f17666b7be3f92c7f891c2383df94505cd062fc45548fdbd3c"
   },
   "code": {
-    "build.ts": "44f5604f36b8b7077c6069aec4000024841123ed7734229a32187e99206329c0",
+    "build.ts": "42086a5a8c65318d60fa28540e86e1b06378b937435b71aa723f36f990b6e5cd",
     "hydrology.ts": "bc4bbdf39acfad87295be7027876a5d2f63c3a3ff0fff5fc93a0518c52eed2a6",
     "projection.ts": "56c2b93c2b990a42efe38fe4b7792fac3eba9f96f2fbd7d6bcd444a26e693e89",
     "tiff.ts": "af21d1d985f0b12da3f536409637622c5e46e5a1d47287b363693658043ab55e"
   },
   "outputs": {
-    "relief.bin": "508d2f584693f7839b062b02b63b54388b64d56dbe2dd876643151ad0284b619",
+    "relief.bin": "031f439438977f7f024a23103604f97726e7b4a2a7449a6f9e62c60b948161ac",
     "rivers.json": "c7f71a5fa1e8c08345676dd52d00ae702465d5cf9558646110444319533b5064",
-    "stage.json": "a4578ae9f7cf0f73c3aa94bf18d947a8d5d4ac4c1b687d972ed0fe9ad4b02bfc"
+    "stage.json": "5d50a1b31ec65eefcc9fda405c7cff222dc15631c13482a89ffa7fcb420c5766"
   },
   "lakes": {
-    "note": "Water body mask value 2 (lake), connected, at least 0.05 km². Painted as level ground at the surface height, never as water; no river is drawn across them.",
+    "note": "Water body mask value 2 (lake), connected, at least 0.05 km². The heights hold their surface; no river is drawn across them. `water`: drawn as a lake; every other one is level ground.",
     "list": [
       {
         "lon": 4.5417,
         "lat": 43.5208,
         "km2": 101.61,
-        "surface": 0
+        "surface": 0,
+        "water": "Étang de Vaccarès"
       },
       {
         "lon": 3.6117,
         "lat": 43.3967,
         "km2": 70.91,
-        "surface": 0
+        "surface": 0,
+        "water": "Étang de Thau"
       },
       {
         "lon": 4.2474,
         "lat": 43.5021,
         "km2": 53.84,
-        "surface": -1
+        "surface": -1,
+        "water": "Étang der westlichen Camargue"
       },
       {
         "lon": 4.6184,
         "lat": 43.3996,
         "km2": 46.83,
-        "surface": 0
+        "surface": 0,
+        "water": "Étang der Camargue"
       },
       {
         "lon": 4.0351,
         "lat": 43.5798,
         "km2": 35.17,
-        "surface": -1
+        "surface": -1,
+        "water": "Étang de Mauguio"
       },
       {
         "lon": 3.8386,
         "lat": 43.4926,
         "km2": 31.92,
-        "surface": -1
+        "surface": -1,
+        "water": "Étangs bei Vic und Pérols"
       },
       {
         "lon": 6.3387,
@@ -147,13 +153,15 @@
         "lon": 4.7667,
         "lat": 43.3657,
         "km2": 16.7,
-        "surface": -1
+        "surface": -1,
+        "water": "Étang der Camargue"
       },
       {
         "lon": 4.2865,
         "lat": 43.5386,
         "km2": 13.54,
-        "surface": -1
+        "surface": -1,
+        "water": "Étang der westlichen Camargue"
       },
       {
         "lon": 2.7522,
@@ -171,19 +179,22 @@
         "lon": 3.9331,
         "lat": 43.5451,
         "km2": 8.9,
-        "surface": -1
+        "surface": -1,
+        "water": "Étang der westlichen Camargue"
       },
       {
         "lon": 4.578,
         "lat": 43.4716,
         "km2": 7.89,
-        "surface": 0
+        "surface": 0,
+        "water": "Étang der Camargue"
       },
       {
         "lon": 4.304,
         "lat": 43.6205,
         "km2": 7.21,
-        "surface": -1
+        "surface": -1,
+        "water": "Étang der westlichen Camargue"
       },
       {
         "lon": 3.3659,
@@ -195,19 +206,22 @@
         "lon": 4.1625,
         "lat": 43.5296,
         "km2": 7.01,
-        "surface": -1
+        "surface": -1,
+        "water": "Étang der westlichen Camargue"
       },
       {
         "lon": 4.3584,
         "lat": 43.6221,
         "km2": 5.98,
-        "surface": -2
+        "surface": -2,
+        "water": "Étang der westlichen Camargue"
       },
       {
         "lon": 5.1769,
         "lat": 43.4127,
         "km2": 5.48,
-        "surface": -1
+        "surface": -1,
+        "water": "Étang de Bolmon"
       },
       {
         "lon": 3.1048,
@@ -219,25 +233,29 @@
         "lon": 4.699,
         "lat": 43.3705,
         "km2": 5,
-        "surface": 0
+        "surface": 0,
+        "water": "Étang der Camargue"
       },
       {
         "lon": 4.5171,
         "lat": 43.5955,
         "km2": 4.12,
-        "surface": -1
+        "surface": -1,
+        "water": "Étang der Camargue"
       },
       {
         "lon": 4.3348,
         "lat": 43.5122,
         "km2": 4.04,
-        "surface": -1
+        "surface": -1,
+        "water": "Étang der westlichen Camargue"
       },
       {
         "lon": 4.4338,
         "lat": 43.5106,
         "km2": 3.76,
-        "surface": -1
+        "surface": -1,
+        "water": "Étang der westlichen Camargue"
       },
       {
         "lon": 2.6352,
@@ -249,13 +267,15 @@
         "lon": 4.3439,
         "lat": 43.4822,
         "km2": 3.52,
-        "surface": -1
+        "surface": -1,
+        "water": "Étang der westlichen Camargue"
       },
       {
         "lon": 4.9684,
         "lat": 43.465,
         "km2": 3.51,
-        "surface": -10
+        "surface": -10,
+        "water": "Étang de Lavalduc"
       },
       {
         "lon": 6.8069,
@@ -273,7 +293,8 @@
         "lon": 3.224,
         "lat": 43.2561,
         "km2": 3.05,
-        "surface": -2
+        "surface": -2,
+        "water": "Étang bei Vendres"
       },
       {
         "lon": 5.932,
@@ -285,7 +306,8 @@
         "lon": 4.4636,
         "lat": 43.5468,
         "km2": 2.89,
-        "surface": -1
+        "surface": -1,
+        "water": "Étang der Camargue"
       },
       {
         "lon": 5.9488,
@@ -303,25 +325,29 @@
         "lon": 4.6772,
         "lat": 43.3658,
         "km2": 2.64,
-        "surface": -1
+        "surface": -1,
+        "water": "Étang der Camargue"
       },
       {
         "lon": 4.9539,
         "lat": 43.4412,
         "km2": 2.25,
-        "surface": -1
+        "surface": -1,
+        "water": "Étang bei Fos und Berre"
       },
       {
         "lon": 4.6253,
         "lat": 43.4896,
         "km2": 2.06,
-        "surface": -2
+        "surface": -2,
+        "water": "Étang der Camargue"
       },
       {
         "lon": 4.99,
         "lat": 43.5254,
         "km2": 2.03,
-        "surface": 1
+        "surface": 1,
+        "water": "Étang bei Fos und Berre"
       },
       {
         "lon": 2.6636,
@@ -339,7 +365,8 @@
         "lon": 5.1474,
         "lat": 43.4747,
         "km2": 1.87,
-        "surface": -1
+        "surface": -1,
+        "water": "Étang bei Fos und Berre"
       },
       {
         "lon": 2.6953,
@@ -351,7 +378,8 @@
         "lon": 4.4143,
         "lat": 43.4896,
         "km2": 1.65,
-        "surface": -1
+        "surface": -1,
+        "water": "Étang der westlichen Camargue"
       },
       {
         "lon": 2.7389,
@@ -363,13 +391,15 @@
         "lon": 4.8132,
         "lat": 43.3533,
         "km2": 1.64,
-        "surface": -1
+        "surface": -1,
+        "water": "Étang der Camargue"
       },
       {
         "lon": 4.414,
         "lat": 43.4589,
         "km2": 1.63,
-        "surface": -1
+        "surface": -1,
+        "water": "Étang der westlichen Camargue"
       },
       {
         "lon": 2.682,
@@ -381,19 +411,22 @@
         "lon": 3.5178,
         "lat": 43.3241,
         "km2": 1.46,
-        "surface": -1
+        "surface": -1,
+        "water": "Étang bei Agde"
       },
       {
         "lon": 4.6752,
         "lat": 43.3534,
         "km2": 1.45,
-        "surface": 0
+        "surface": 0,
+        "water": "Étang der Camargue"
       },
       {
         "lon": 4.6791,
         "lat": 43.3899,
         "km2": 1.41,
-        "surface": -1
+        "surface": -1,
+        "water": "Étang der Camargue"
       },
       {
         "lon": 2.5255,
@@ -405,13 +438,15 @@
         "lon": 3.2255,
         "lat": 43.2339,
         "km2": 1.34,
-        "surface": -2
+        "surface": -2,
+        "water": "Étang bei Vendres"
       },
       {
         "lon": 4.4432,
         "lat": 43.5538,
         "km2": 1.33,
-        "surface": -1
+        "surface": -1,
+        "water": "Étang der westlichen Camargue"
       },
       {
         "lon": 5.7399,
@@ -423,7 +458,8 @@
         "lon": 5.7771,
         "lat": 45.0108,
         "km2": 1.25,
-        "surface": 908
+        "surface": 908,
+        "water": "Lac de Laffrey"
       },
       {
         "lon": 3.9209,
@@ -435,13 +471,15 @@
         "lon": 4.3753,
         "lat": 43.4603,
         "km2": 1.19,
-        "surface": 0
+        "surface": 0,
+        "water": "Étang der westlichen Camargue"
       },
       {
         "lon": 4.4347,
         "lat": 43.4849,
         "km2": 1.14,
-        "surface": -1
+        "surface": -1,
+        "water": "Étang der westlichen Camargue"
       },
       {
         "lon": 6.2522,
@@ -459,19 +497,22 @@
         "lon": 4.7232,
         "lat": 43.3761,
         "km2": 1.08,
-        "surface": -1
+        "surface": -1,
+        "water": "Étang der Camargue"
       },
       {
         "lon": 4.7906,
         "lat": 43.5912,
         "km2": 1.04,
-        "surface": 11
+        "surface": 11,
+        "water": "Étang des Aulnes"
       },
       {
         "lon": 4.9733,
         "lat": 43.4429,
         "km2": 1.02,
-        "surface": -8
+        "surface": -8,
+        "water": "Étang d’Engrenier"
       },
       {
         "lon": 4.9143,
@@ -2986,19 +3027,19 @@
   },
   "measured": {
     "milliseconds": {
-      "read inputs": 2,
-      "decode tiles": 41881,
-      "resample water grid": 12888,
-      "flood, directions, upstream area": 13223,
-      "local relief": 3400,
-      "river lines": 263,
-      "resample stage": 8443,
-      "relief": 1696,
+      "read inputs": 1,
+      "decode tiles": 42329,
+      "resample water grid": 11175,
+      "flood, directions, upstream area": 17746,
+      "local relief": 2753,
+      "river lines": 342,
+      "resample stage": 8096,
+      "relief": 2253,
       "lakes": 97,
       "saddle": 0,
-      "comparison with the mask": 43,
-      "hashes": 218,
-      "total": 82238
+      "comparison with the mask": 40,
+      "hashes": 204,
+      "total": 94070
     },
     "waterCells": 18858000,
     "stageCells": 12110400

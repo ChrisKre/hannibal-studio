@@ -177,10 +177,10 @@ test("Stand check: a second the check forgives can be drawn: a man passing a dit
   const root = join(import.meta.dirname, "..");
   const film = loadScene(root, "rhone-feldzug");
   const script = JSON.parse(readFileSync(join(root, `content/scripts/${film.file.script}.json`), "utf8")) as Script;
-  // An army leaves the river mouth past an arm of the river, on the Rhône stage; one of these seconds catches men in the ditch.
+  // An army marches past an arm of the Durance, on the Rhône stage; one of these seconds catches men in it. (Before #746 it was a basin at the Rhône's mouth.)
   const place = (x: number, y: number): [Pair, Pair] => [[x, y], [x, y]];
-  const army = { id: "rom", element: "counter.foot", side: "rome", count: 1, basis: "invented", keys: [{ at: "entscheidung-abzug", line: place(-50, -83300), alpha: 1 }, { at: "entscheidung-abzug +6.73", seconds: 0.98, line: place(-300, -82900) }, { at: "entscheidung-abzug +8.17", seconds: 5.3, line: place(-1300, -79000) }] } as unknown as Group;
-  const file = { format: film.file.format, title: "Ditch", script: film.file.script, stage: "rhone", status: "draft", timing: film.file.timing, camera: [{ at: "entscheidung-abzug", look: [-6000, -62000], width_km: 80 }], groups: [army], texts: [], on_screen: [{ from: "entscheidung-abzug", to: "entscheidung-abzug.end", why: "test" }] } as unknown as SceneFile;
+  const army = { id: "rom", element: "counter.foot", side: "rome", count: 1, basis: "invented", keys: [{ at: "entscheidung-abzug", line: place(24950, -35300), alpha: 1 }, { at: "entscheidung-abzug +6.73", seconds: 0.98, line: place(24700, -34900) }, { at: "entscheidung-abzug +8.17", seconds: 5.3, line: place(23700, -31000) }] } as unknown as Group;
+  const file = { format: film.file.format, title: "Ditch", script: film.file.script, stage: "rhone", status: "draft", timing: film.file.timing, camera: [{ at: "entscheidung-abzug", look: [19000, -14000], width_km: 80 }], groups: [army], texts: [], on_screen: [{ from: "entscheidung-abzug", to: "entscheidung-abzug.end", why: "test" }] } as unknown as SceneFile;
   const s = resolve(file, script, null, Object.fromEntries(film.beats.map((b) => [b.id, b.end - b.start])));
   const from = s.beats.find((b) => b.id === "entscheidung-abzug")!;
   const seconds = Array.from({ length: Math.floor((from.end - from.start) * 4) }, (_, i) => from.start + i / 4);

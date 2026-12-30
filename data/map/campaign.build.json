@@ -8,7 +8,7 @@
       "max": 4625.3
     }
   },
-  "config": "b5f9e6bd4ffb4e43c776b256643267bdab2ce7c94f047874688a5f7112a8b7d6",
+  "config": "f42460460cf5d0c15ac2261ad0f0546ee842f91d29ccf0d254ac55ab10a539ad",
   "inputs": {
     "dem/N34_00_E000_00": "167444ba316222f546a620f96a141527c2d3f84513917ef04e56d5b4dfac6d80",
     "wbm/N34_00_E000_00": "9f2c6f5503317fe76ce143849931aa9ea8e92ecc70e6d677cd56203db1bbfafa",
@@ -657,18 +657,18 @@
     "site/carthage": "c86aab6135ae675671a8ac405c331296c5e1f1c4f0f454d59d8b45e5b4f9d21d"
   },
   "code": {
-    "build.ts": "44f5604f36b8b7077c6069aec4000024841123ed7734229a32187e99206329c0",
+    "build.ts": "42086a5a8c65318d60fa28540e86e1b06378b937435b71aa723f36f990b6e5cd",
     "hydrology.ts": "bc4bbdf39acfad87295be7027876a5d2f63c3a3ff0fff5fc93a0518c52eed2a6",
     "projection.ts": "56c2b93c2b990a42efe38fe4b7792fac3eba9f96f2fbd7d6bcd444a26e693e89",
     "tiff.ts": "af21d1d985f0b12da3f536409637622c5e46e5a1d47287b363693658043ab55e"
   },
   "outputs": {
-    "relief.bin": "619403c8eb590a3ba90ad4e1a2351133f41fa6882f5f8310a98577a110acfa8e",
+    "relief.bin": "88130e898c6e1922a35e2ba17f58dbf45fe6c9b3c1ed677309c151e7643c637a",
     "rivers.json": "ae58f6a132e7f5c4bbed5c8efccc90718193028cf0ce245344dc98c6432a88a2",
-    "stage.json": "9cbd8147fa7fe27a8ab5be5164dfcc954981b70359093eafb118c27f129f07c5"
+    "stage.json": "4025b354a6390705a8a3fe5026a1bbda4b1cd112fef61dde8894aaef74045c8d"
   },
   "lakes": {
-    "note": "Water body mask value 2 (lake), connected, at least 0.05 km². Painted as level ground at the surface height, never as water; no river is drawn across them.",
+    "note": "Water body mask value 2 (lake), connected, at least 0.05 km². The heights hold their surface; no river is drawn across them. `water`: drawn as a lake; every other one is level ground.",
     "list": [
       {
         "lon": 4.814,
@@ -680,13 +680,15 @@
         "lon": 6.5279,
         "lat": 46.4182,
         "km2": 573.25,
-        "surface": 369
+        "surface": 369,
+        "water": "Genfersee"
       },
       {
         "lon": 10.6726,
         "lat": 45.6062,
         "km2": 361.25,
-        "surface": 66
+        "surface": 66,
+        "water": "Gardasee"
       },
       {
         "lon": 10.4487,
@@ -710,13 +712,15 @@
         "lon": 8.6513,
         "lat": 45.966,
         "km2": 213.25,
-        "surface": 195
+        "surface": 195,
+        "water": "Lago Maggiore"
       },
       {
         "lon": 6.8576,
         "lat": 46.9038,
         "km2": 209.75,
-        "surface": 429
+        "surface": 429,
+        "water": "Neuenburgersee"
       },
       {
         "lon": 7.1349,
@@ -734,7 +738,8 @@
         "lon": 4.5874,
         "lat": 43.4658,
         "km2": 190.75,
-        "surface": 0
+        "surface": 0,
+        "water": "Étang de Vaccarès"
       },
       {
         "lon": -7.396,
@@ -746,13 +751,15 @@
         "lon": 9.2581,
         "lat": 45.9973,
         "km2": 146.25,
-        "surface": 204
+        "surface": 204,
+        "water": "Comer See"
       },
       {
         "lon": 12.1061,
         "lat": 43.1408,
         "km2": 122.5,
-        "surface": 255
+        "surface": 255,
+        "water": "Trasimenischer See"
       },
       {
         "lon": -5.2181,
@@ -764,31 +771,36 @@
         "lon": 12.172,
         "lat": 44.6104,
         "km2": 114,
-        "surface": -2
+        "surface": -2,
+        "water": "Valli di Comacchio"
       },
       {
         "lon": 11.9354,
         "lat": 42.5936,
         "km2": 113.75,
-        "surface": 305
+        "surface": 305,
+        "water": "Bolsenasee"
       },
       {
         "lon": 8.4728,
         "lat": 46.9862,
         "km2": 97.5,
-        "surface": 440
+        "surface": 440,
+        "water": "Vierwaldstättersee"
       },
       {
         "lon": 9.665,
         "lat": 37.1588,
         "km2": 91.5,
-        "surface": 1
+        "surface": 1,
+        "water": "Ichkeul-See"
       },
       {
         "lon": 3.9395,
         "lat": 43.5389,
         "km2": 78.25,
-        "surface": -1
+        "surface": -1,
+        "water": "Étangs bei Mauguio"
       },
       {
         "lon": -5.1187,
@@ -800,37 +812,43 @@
         "lon": 4.2478,
         "lat": 43.512,
         "km2": 72,
-        "surface": -1
+        "surface": -1,
+        "water": "Étangs westlich der Rhône"
       },
       {
         "lon": 3.6127,
         "lat": 43.3972,
         "km2": 67.25,
-        "surface": 0
+        "surface": 0,
+        "water": "Étang de Thau"
       },
       {
         "lon": 15.7472,
         "lat": 41.8799,
         "km2": 65.5,
-        "surface": 1
+        "surface": 1,
+        "water": "Lago di Varano"
       },
       {
         "lon": 3.0247,
         "lat": 43.0797,
         "km2": 65.25,
-        "surface": 0
+        "surface": 0,
+        "water": "Étang de Bages-Sigean"
       },
       {
         "lon": 10.0594,
         "lat": 45.7232,
         "km2": 61.25,
-        "surface": 191
+        "surface": 191,
+        "water": "Iseosee"
       },
       {
         "lon": -1.1125,
         "lat": 45.1357,
         "km2": 56.5,
-        "surface": 13
+        "surface": 13,
+        "water": "Lac d’Hourtin et de Carcans"
       },
       {
         "lon": -6.2511,
@@ -842,13 +860,15 @@
         "lon": 12.2328,
         "lat": 42.1217,
         "km2": 55.75,
-        "surface": 161
+        "surface": 161,
+        "water": "Braccianosee"
       },
       {
         "lon": -1.1548,
         "lat": 44.4846,
         "km2": 55.5,
-        "surface": 20
+        "surface": 20,
+        "water": "Étang de Cazaux et de Sanguinet"
       },
       {
         "lon": 5.8092,
@@ -860,7 +880,8 @@
         "lon": 3.0018,
         "lat": 42.8528,
         "km2": 54,
-        "surface": 0
+        "surface": 0,
+        "water": "Étang de Salses-Leucate"
       },
       {
         "lon": 6.8318,
@@ -878,7 +899,8 @@
         "lon": 12.3626,
         "lat": 45.0189,
         "km2": 51.75,
-        "surface": -2
+        "surface": -2,
+        "water": "Lagunen im Po-Delta"
       },
       {
         "lon": 6.9589,
@@ -890,7 +912,8 @@
         "lon": 7.7215,
         "lat": 46.6923,
         "km2": 48.75,
-        "surface": 563
+        "surface": 563,
+        "water": "Thunersee"
       },
       {
         "lon": 10.9556,
@@ -902,13 +925,15 @@
         "lon": 8.9838,
         "lat": 45.9773,
         "km2": 46.5,
-        "surface": 280
+        "surface": 280,
+        "water": "Luganersee"
       },
       {
         "lon": 15.426,
         "lat": 41.8848,
         "km2": 44.5,
-        "surface": -2
+        "surface": -2,
+        "water": "Lago di Lesina"
       },
       {
         "lon": -2.2216,
@@ -920,7 +945,8 @@
         "lon": 5.8636,
         "lat": 45.7265,
         "km2": 43.75,
-        "surface": 234
+        "surface": 234,
+        "water": "Lac du Bourget"
       },
       {
         "lon": -3.9325,
@@ -938,7 +964,8 @@
         "lon": 16.0449,
         "lat": 41.4007,
         "km2": 41.25,
-        "surface": -1
+        "surface": -1,
+        "water": "Lagune von Salapia, heute Salinen"
       },
       {
         "lon": 9.3689,
@@ -974,7 +1001,8 @@
         "lon": -1.1653,
         "lat": 44.3507,
         "km2": 33.25,
-        "surface": 20
+        "surface": 20,
+        "water": "Étang de Biscarrosse et de Parentis"
       },
       {
         "lon": -5.4106,
@@ -986,7 +1014,8 @@
         "lon": 12.5497,
         "lat": 45.5365,
         "km2": 31.75,
-        "surface": 0
+        "surface": 0,
+        "water": "Lagune von Venedig, Norden"
       },
       {
         "lon": -4.9362,
@@ -998,19 +1027,22 @@
         "lon": 10.2406,
         "lat": 36.9167,
         "km2": 30.25,
-        "surface": 0
+        "surface": 0,
+        "water": "Sebkha Ariana, einst Bucht bei Karthago"
       },
       {
         "lon": 7.9715,
         "lat": 46.7255,
         "km2": 30,
-        "surface": 575
+        "surface": 575,
+        "water": "Brienzersee"
       },
       {
         "lon": 15.5691,
         "lat": 43.9003,
         "km2": 30,
-        "surface": 1
+        "surface": 1,
+        "water": "Vrana-See (Dalmatien)"
       },
       {
         "lon": -6.1244,
@@ -1034,7 +1066,8 @@
         "lon": 6.1796,
         "lat": 45.8548,
         "km2": 26.25,
-        "surface": 449
+        "surface": 449,
+        "water": "Lac d’Annecy"
       },
       {
         "lon": -0.3077,
@@ -1058,31 +1091,36 @@
         "lon": 7.1362,
         "lat": 47.0606,
         "km2": 25,
-        "surface": 431
+        "surface": 431,
+        "water": "Bielersee"
       },
       {
         "lon": -0.3558,
         "lat": 39.3343,
         "km2": 23.75,
-        "surface": 0
+        "surface": 0,
+        "water": "Albufera von Valencia"
       },
       {
         "lon": 9.0327,
         "lat": 39.2026,
         "km2": 23.75,
-        "surface": 0
+        "surface": 0,
+        "water": "Lagune von Santa Gilla"
       },
       {
         "lon": 11.2178,
         "lat": 42.4436,
         "km2": 23.5,
-        "surface": -1
+        "surface": -1,
+        "water": "Lagune von Orbetello"
       },
       {
         "lon": 7.0822,
         "lat": 46.9308,
         "km2": 23,
-        "surface": 430
+        "surface": 430,
+        "water": "Murtensee"
       },
       {
         "lon": -6.2364,
@@ -1142,19 +1180,22 @@
         "lon": 14.1534,
         "lat": 46.6207,
         "km2": 20.25,
-        "surface": 444
+        "surface": 444,
+        "water": "Wörthersee"
       },
       {
         "lon": 12.1619,
         "lat": 45.3373,
         "km2": 20.25,
-        "surface": -1
+        "surface": -1,
+        "water": "Lagune von Venedig, Mitte"
       },
       {
         "lon": 8.4906,
         "lat": 39.9483,
         "km2": 20,
-        "surface": -2
+        "surface": -2,
+        "water": "Stagno di Cabras"
       },
       {
         "lon": 1.019,
@@ -1178,7 +1219,8 @@
         "lon": -1.1203,
         "lat": 44.9717,
         "km2": 17.75,
-        "surface": 13
+        "surface": 13,
+        "water": "Lac de Lacanau"
       },
       {
         "lon": 8.9131,
@@ -1190,19 +1232,22 @@
         "lon": 8.4022,
         "lat": 45.8142,
         "km2": 17.25,
-        "surface": 294
+        "surface": 294,
+        "water": "Ortasee"
       },
       {
         "lon": -0.7236,
         "lat": 37.9977,
         "km2": 17.25,
-        "surface": -4
+        "surface": -4,
+        "water": "Laguna de Torrevieja"
       },
       {
         "lon": 12.2217,
         "lat": 44.7869,
         "km2": 17,
-        "surface": -2
+        "surface": -2,
+        "water": "Lagune nördlich von Comacchio"
       },
       {
         "lon": -2.8797,
@@ -1322,13 +1367,15 @@
         "lon": 8.7434,
         "lat": 45.8115,
         "km2": 13.25,
-        "surface": 238
+        "surface": 238,
+        "water": "Lago di Varese"
       },
       {
         "lon": 12.2888,
         "lat": 45.1074,
         "km2": 13.25,
-        "surface": 0
+        "surface": 0,
+        "water": "Lagune von Venedig, Süden"
       },
       {
         "lon": 17.5264,
@@ -1346,13 +1393,15 @@
         "lon": 9.4827,
         "lat": 42.5961,
         "km2": 13.25,
-        "surface": 0
+        "surface": 0,
+        "water": "Étang de Biguglia"
       },
       {
         "lon": 8.4973,
         "lat": 36.8576,
         "km2": 13,
-        "surface": 1
+        "surface": 1,
+        "water": "Lac Tonga"
       },
       {
         "lon": 5.6802,
@@ -1364,7 +1413,8 @@
         "lon": 10.321,
         "lat": 43.8423,
         "km2": 12.75,
-        "surface": -1
+        "surface": -1,
+        "water": "Lago di Massaciuccoli"
       },
       {
         "lon": -5.2971,
@@ -1400,13 +1450,15 @@
         "lon": 12.1752,
         "lat": 42.318,
         "km2": 12.25,
-        "surface": 511
+        "surface": 511,
+        "water": "Lago di Vico"
       },
       {
         "lon": -0.6167,
         "lat": 38.1864,
         "km2": 12.25,
-        "surface": -1
+        "surface": -1,
+        "water": "Lagune von Santa Pola, heute Salinen"
       },
       {
         "lon": -7.1771,
@@ -1490,7 +1542,8 @@
         "lon": 15.8688,
         "lat": 43.8119,
         "km2": 10,
-        "surface": 1
+        "surface": 1,
+        "water": "Prokljan-See"
       },
       {
         "lon": 2.7579,
@@ -1508,7 +1561,8 @@
         "lon": 8.528,
         "lat": 39.7053,
         "km2": 10,
-        "surface": 1
+        "surface": 1,
+        "water": "Lagune von Marceddì"
       },
       {
         "lon": 7.4022,
@@ -1568,7 +1622,8 @@
         "lon": 12.2483,
         "lat": 44.4996,
         "km2": 9.25,
-        "surface": 0
+        "surface": 0,
+        "water": "Pialasse bei Ravenna"
       },
       {
         "lon": -4.3091,
@@ -1766,7 +1821,8 @@
         "lon": -0.6874,
         "lat": 38.0346,
         "km2": 8,
-        "surface": -2
+        "surface": -2,
+        "water": "Laguna de la Mata"
       },
       {
         "lon": -6.9941,
@@ -1778,7 +1834,8 @@
         "lon": 8.324,
         "lat": 36.8936,
         "km2": 8,
-        "surface": 1
+        "surface": 1,
+        "water": "Lac El Mellah"
       },
       {
         "lon": 8.0619,
@@ -46462,18 +46519,18 @@
   "measured": {
     "milliseconds": {
       "read inputs": 1,
-      "decode tiles": 365660,
-      "resample water grid": 2551,
-      "flood, directions, upstream area": 1055,
-      "local relief": 435,
-      "river lines": 94,
-      "resample stage": 9528,
-      "relief": 1672,
-      "lakes": 91,
+      "decode tiles": 337317,
+      "resample water grid": 2004,
+      "flood, directions, upstream area": 1071,
+      "local relief": 311,
+      "river lines": 84,
+      "resample stage": 8716,
+      "relief": 1390,
+      "lakes": 86,
       "saddle": 0,
-      "comparison with the mask": 36,
-      "hashes": 202,
-      "total": 381395
+      "comparison with the mask": 31,
+      "hashes": 244,
+      "total": 360231
     },
     "waterCells": 3240000,
     "stageCells": 12960000
