@@ -1,6 +1,6 @@
 # Round 3 of the lab: witnesses, shadows and a war that runs backwards
 
-**Open.** Shown to the owner on 30 December 2026, not answered yet. Nothing here is decided, and no page may build on it. The owner asked for ideas out of the gaps in the series plan and the timeline. The list of all ideas is [ideas](ideas.md); the smaller finds of this round stand there already, these three move there with his answers.
+**Answered.** The owner on 30 December 2026: "I like all the ideas. However the animations are not good yet." The Hannibal project makes the pictures itself: issues #877 (witnesses), #878 (shadow) and #879 (backwards), each with what the lab would draw differently. The clips show the thought and are no model for the look; the lab makes no further version. The ideas came out of the gaps in the series plan and the timeline. The list of all ideas is [ideas](ideas.md).
 
 | Idea | Serves | Effort (guess) | Recommended |
 |---|---|---|---|
