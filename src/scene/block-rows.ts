@@ -20,16 +20,19 @@ const ALL = POINTS.reduce((a, p) => a + p[2], 0);
 
 /** The height of the land without its bumps. `L` is a block's length in metres. */
 export function wideHeight(on: Footing, x: number, y: number, L: number): number {
+  // A rampart is no hill: rows keep the shape of the land under it.
+  const land = on.bare ?? on;
   let sum = 0;
-  for (const [a, b, w] of POINTS) sum += w * on.height(x + a * AROUND * L, y + b * AROUND * L);
+  for (const [a, b, w] of POINTS) sum += w * land.height(x + a * AROUND * L, y + b * AROUND * L);
   return sum / ALL;
 }
 
 /** Where a block that belongs at x, y stands (its y), so that its row looks straight; never into the water. */
 export function inRow(on: Footing, x: number, y: number, L: number): number {
   const want = y + UP * wideHeight(on, x, y, L);
+  const land = on.bare ?? on;
   let at = y;
-  for (let i = 0; i < 8; i++) at += 0.6 * (want - at - UP * on.height(x, at));
+  for (let i = 0; i < 8; i++) at += 0.6 * (want - at - UP * land.height(x, at));
   const most = Math.min(MOST * L, 0.8 * Math.max(0, on.shore(x, y)));
   return most > 0 ? y + most * Math.tanh((at - y) / most) : y;
 }

@@ -140,6 +140,11 @@ export interface Ground {
   mpu: number;
   height(x: number, y: number): number;
   i: number;
+  /** How much smaller things are on wide pictures, and how many layout units one of the troops' own units is. */
+  size?: number;
+  unit?: number;
+  /** Metres to the water's edge, less than 0 on the water. */
+  shore?(x: number, y: number): number;
 }
 /** What an effect puts on the ground at one second: pieces, soil, flames, smoke and glow, which the renderer lights and hides behind hills. */
 export type Stand<Now> = (out: Camps, now: Now, ground: Ground) => void;
@@ -154,8 +159,6 @@ export interface Site extends Omit<Ground, "i"> {
   marks: readonly Mark[];
   /** How tall a man stands in this picture, in metres of the ground. */
   man: number;
-  /** Metres to the water's edge, less than 0 on the water. */
-  shore?(x: number, y: number): number;
   /** For what `moves`: the place and heading so many metres back along the way it came, and how much it goes, 0 to 1. */
   way?: { back(s: number): { x: number; y: number; h: number }; go: number };
   /** How far it has come together, 0 to 1 (the group's `gathers`). */

@@ -153,7 +153,7 @@ These are readings; the research goes through the usual steps before a film uses
 
 ## Positions
 
-*Decided on 28 December; heights and the narrow way are built, rampart and wall are not.* **A position is raised ground:** a piece of land that the scene adds, with a top one can stand on. Units use it with the movements that exist.
+*Decided on 28 December; heights, the narrow way and the rampart are built; the wall, and storming either, are not.* **A position is raised ground:** a piece of land that the scene adds, with a top one can stand on. Units use it with the movements that exist.
 
 | Position | Needed by (episodes) | How it is made |
 |---|---|---|
@@ -184,6 +184,29 @@ These are readings; the research goes through the usual steps before a film uses
 ![Wide map: an army in the open, two in camp](evidence/camps-wide.jpg)
 
 **Order of building:** rampart and wall as pieces of land, in the scene file and the check; the ground of Saguntum from free height data; a section of wall that falls at a second of the scene; ladder, ram, tower and throwers one by one.
+
+### A rampart in a scene
+
+Scene list `ramparts`, on close ground only ([#788](https://github.com/ChrisKre/hannibal-studio/issues/788)):
+
+`{ side, points, from, to, grow?, gaps?, forts?, size?, facts | assume }`
+
+| Field | What it says |
+|---|---|
+| `points` | Two places or more: the line of its crest, corners rounded. **The ditch lies to the right** of whoever goes along it |
+| `side` | Whose it is. Only the roofs of its forts have the side's colour |
+| `grow` | Seconds it takes to rise from the first place to the last; without it, it stands at once |
+| `gaps` | `[{ from, to, at?, seconds?, trace? }]`, `from` and `to` as shares of the length, 0 to 1. Without `at` the stretch is open from the start (a gate); with it the bank sinks away there within `seconds` (2). `trace`: a thin dashed line stays |
+| `forts` | Where small forts stand on it, as shares of the length |
+| `size` | How large its section is, 1 unless said |
+
+- **Troops need no word for it.** A unit of foot or horse whose place comes near the crest draws out along it in two ranks; it closes up again when it leaves. Put its place on the line, clear of forts and gaps: nothing checks that. A fire, a person or a train stands on it too.
+- **It leaves water free:** where its line crosses a river there is no bank.
+- **Its section keeps its size on the picture,** as units do, while a battle keeps its metres. So a battle on a rampart fits it only at the width where both agree; nobody has drawn one yet.
+- **Refused:** a line without a fact or `assume`, fewer than two places, a gap outside 0 to 1, more time to grow than it stands, a campaign map.
+- **Invented:** its section, its stakes, how forts look and, unless a fact says so, where it runs.
+
+![Soldiers come up from behind and spread along it: a test](evidence/rampart-climb.jpg)
 
 ### What the sources give for structures
 

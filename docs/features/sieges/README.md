@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | **State** | The look is decided with Saguntum as the example. **Not built in the studio, and no fact backs its walls, towers or engines yet** |
-| **Still open** | Walled towns as a stage ([#144](https://github.com/ChrisKre/hannibal-studio/issues/144)); ramparts and walls that troops can stand on: decided, not built ([encounters](../encounters/README.md#decided-not-built-yet)); the colours of Syracuse and Massalia, once they matter |
+| **Still open** | Walled towns as a stage ([#144](https://github.com/ChrisKre/hannibal-studio/issues/144)); walls that troops can stand on: decided, not built; a rampart is built ([encounters](../encounters/README.md#decided-not-built-yet)); the colours of Syracuse and Massalia, once they matter |
 | **Decided in** | [decisions](../../decisions.md#battles) |
 
 ## What the viewer sees

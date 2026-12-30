@@ -4,10 +4,12 @@ import { isFire } from "./fire/index.ts";
 import { standGrowth } from "./growth/ground.ts";
 import { groupKit, KITS } from "./index.ts";
 import type { Camps, Ground, Site, Stand } from "./kit.ts";
+import { standRampart } from "./rampart/ground.ts";
 import { standSmoke } from "./smoke/ground.ts";
 
 const STAND: Record<string, Stand<any>> = {
   growth: standGrowth,
+  ramparts: standRampart,
   smoke: standSmoke,
 };
 
