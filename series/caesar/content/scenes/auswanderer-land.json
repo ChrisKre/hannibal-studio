@@ -1,0 +1,1109 @@
+{
+  "format": 1,
+  "title": "Das Land der Helvetier: Brand, Aufbruch, die zwei Wege",
+  "script": "die-auswanderer-a",
+  "stage": "gaul-east",
+  "status": "draft",
+  "timing": {
+    "words_per_minute": 130,
+    "pause": 0.6,
+    "tail": 1.5,
+    "voice": true,
+    "how": "Each beat lasts its speech (content/voice/die-auswanderer-a.json) plus a pause of 0.6 s."
+  },
+  "places": {
+    "am-ufer": {
+      "at": [
+        -17000,
+        -37000
+      ],
+      "why": "The bank of the Rhône by Geneva, north of the river: Caesar names the bank, the spot is chosen."
+    }
+  },
+  "camera": [
+    {
+      "at": "feuer-haeuser",
+      "look": [
+        45000,
+        14000
+      ],
+      "width_km": 350
+    }
+  ],
+  "time": [
+    {
+      "at": "feuer-haeuser",
+      "light": "night",
+      "hour": "Nacht",
+      "assume": "Dark, so that the fires carry the story. Caesar gives no hour."
+    },
+    {
+      "at": "feuer-mehl",
+      "seconds": 5,
+      "light": "evening",
+      "hour": "Abend",
+      "assume": "The light goes with the mood; no source gives an hour."
+    },
+    {
+      "at": "titel",
+      "seconds": 1.5,
+      "light": "night",
+      "hour": "Nacht",
+      "assume": "Dark behind the title."
+    },
+    {
+      "at": "bruecke-grund",
+      "seconds": 2.5,
+      "light": "day",
+      "hour": "Tag, zwei Jahre vorher",
+      "assume": "Daylight says that we go back in time."
+    }
+  ],
+  "troops": [
+    {
+      "at": "feuer-haeuser",
+      "look": "men"
+    }
+  ],
+  "rivers": [
+    {
+      "id": "rhone",
+      "name": "Rhône",
+      "through": [
+        -30000,
+        -47000
+      ]
+    },
+    {
+      "id": "rhein",
+      "name": "Rhein",
+      "through": [
+        106000,
+        109000
+      ],
+      "either": "Inside or at the edge of the land of the Helvetii; no sentence says who stands on which bank here, and the roads are invented."
+    },
+    {
+      "id": "aare",
+      "name": "Aare",
+      "through": [
+        100000,
+        71000
+      ],
+      "either": "Inside or at the edge of the land of the Helvetii; no sentence says who stands on which bank here, and the roads are invented."
+    },
+    {
+      "id": "saane",
+      "name": "Saane",
+      "through": [
+        58000,
+        27000
+      ],
+      "either": "Inside or at the edge of the land of the Helvetii; no sentence says who stands on which bank here, and the roads are invented."
+    },
+    {
+      "id": "aare-oben",
+      "name": "Aare",
+      "through": [
+        86000,
+        34000
+      ],
+      "either": "Inside or at the edge of the land of the Helvetii; no sentence says who stands on which bank here, and the roads are invented."
+    },
+    {
+      "id": "reuss",
+      "name": "Reuss",
+      "through": [
+        151000,
+        72000
+      ],
+      "either": "Inside or at the edge of the land of the Helvetii; no sentence says who stands on which bank here, and the roads are invented."
+    },
+    {
+      "id": "limmat",
+      "name": "Limmat",
+      "through": [
+        150000,
+        95000
+      ],
+      "either": "Inside or at the edge of the land of the Helvetii; no sentence says who stands on which bank here, and the roads are invented."
+    },
+    {
+      "id": "rhein-oben",
+      "name": "Rhein",
+      "through": [
+        150000,
+        112000
+      ],
+      "either": "Inside or at the edge of the land of the Helvetii; no sentence says who stands on which bank here, and the roads are invented."
+    },
+    {
+      "id": "rhein-ost",
+      "name": "Rhein",
+      "through": [
+        178000,
+        113000
+      ],
+      "either": "Inside or at the edge of the land of the Helvetii; no sentence says who stands on which bank here, and the roads are invented."
+    },
+    {
+      "id": "arve",
+      "name": "Arve",
+      "through": [
+        -10000,
+        -49000
+      ],
+      "either": "Inside or at the edge of the land of the Helvetii; no sentence says who stands on which bank here, and the roads are invented."
+    },
+    {
+      "id": "rhone-oben",
+      "name": "Rhône",
+      "through": [
+        45000,
+        -35000
+      ],
+      "either": "Inside or at the edge of the land of the Helvetii; no sentence says who stands on which bank here, and the roads are invented."
+    },
+    {
+      "id": "bodensee",
+      "name": "Rhein",
+      "through": [
+        207000,
+        123000
+      ],
+      "either": "Inside or at the edge of the land of the Helvetii; no sentence says who stands on which bank here, and the roads are invented."
+    },
+    {
+      "id": "quelle",
+      "name": "Rhein",
+      "through": [
+        139500,
+        115000
+      ],
+      "either": "Inside or at the edge of the land of the Helvetii; no sentence says who stands on which bank here, and the roads are invented."
+    },
+    {
+      "id": "zihl",
+      "name": "Zihl",
+      "through": [
+        48000,
+        46000
+      ],
+      "either": "Inside or at the edge of the land of the Helvetii; no sentence says who stands on which bank here, and the roads are invented."
+    }
+  ],
+  "groups": [
+    {
+      "id": "brand-1",
+      "element": "blaze",
+      "side": "neutral",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "helvetii-burn-their-homes",
+        "helvetii-shut-in"
+      ],
+      "keys": [],
+      "note": "Towns and villages the Helvetii set alight themselves. Caesar counts about twelve towns and four hundred villages; where they lay and how many are drawn is invented."
+    },
+    {
+      "id": "brand-2",
+      "element": "blaze",
+      "side": "neutral",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "helvetii-burn-their-homes",
+        "helvetii-shut-in"
+      ],
+      "keys": [],
+      "note": "Towns and villages the Helvetii set alight themselves. Caesar counts about twelve towns and four hundred villages; where they lay and how many are drawn is invented."
+    },
+    {
+      "id": "brand-3",
+      "element": "blaze",
+      "side": "neutral",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "helvetii-burn-their-homes",
+        "helvetii-shut-in"
+      ],
+      "keys": [],
+      "note": "Towns and villages the Helvetii set alight themselves. Caesar counts about twelve towns and four hundred villages; where they lay and how many are drawn is invented."
+    },
+    {
+      "id": "brand-4",
+      "element": "blaze",
+      "side": "neutral",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "helvetii-burn-their-homes",
+        "helvetii-shut-in"
+      ],
+      "keys": [],
+      "note": "Towns and villages the Helvetii set alight themselves. Caesar counts about twelve towns and four hundred villages; where they lay and how many are drawn is invented."
+    },
+    {
+      "id": "brand-5",
+      "element": "blaze",
+      "side": "neutral",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "helvetii-burn-their-homes",
+        "helvetii-shut-in"
+      ],
+      "keys": [],
+      "note": "Towns and villages the Helvetii set alight themselves. Caesar counts about twelve towns and four hundred villages; where they lay and how many are drawn is invented."
+    },
+    {
+      "id": "brand-6",
+      "element": "blaze",
+      "side": "neutral",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "helvetii-burn-their-homes",
+        "helvetii-shut-in"
+      ],
+      "keys": [],
+      "note": "Towns and villages the Helvetii set alight themselves. Caesar counts about twelve towns and four hundred villages; where they lay and how many are drawn is invented."
+    },
+    {
+      "id": "brand-7",
+      "element": "blaze",
+      "side": "neutral",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "helvetii-burn-their-homes",
+        "helvetii-shut-in"
+      ],
+      "keys": [],
+      "note": "Towns and villages the Helvetii set alight themselves. Caesar counts about twelve towns and four hundred villages; where they lay and how many are drawn is invented."
+    },
+    {
+      "id": "zug-vorn",
+      "element": "trek",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-burn-their-homes",
+        "meeting-day-at-the-rhone"
+      ],
+      "keys": [],
+      "note": "The people with its wagons on the way to the Rhône. How many trains there were and which roads they took is invented.",
+      "size": 0.5,
+      "for": "helvetii",
+      "banks": [
+        {
+          "at": "feuer-haeuser",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "meeting-day-at-the-rhone",
+            "helvetii-shut-in"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "feuer-haeuser",
+          "to": "titel.end",
+          "in": "mountains",
+          "why": "Between Lake Geneva and the Jura the strip is narrower than the train, which is drawn far larger than life: its edge laps onto the slope."
+        }
+      ]
+    },
+    {
+      "id": "zug-mitte",
+      "element": "trek",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-burn-their-homes",
+        "meeting-day-at-the-rhone"
+      ],
+      "keys": [],
+      "note": "The people with its wagons on the way to the Rhône. How many trains there were and which roads they took is invented.",
+      "size": 0.5,
+      "for": "helvetii",
+      "afloat": [
+        {
+          "from": "feuer-haeuser",
+          "to": "titel.end",
+          "why": "They cross the Aare and the Saane on their way; nobody tells how."
+        }
+      ],
+      "stands": [
+        {
+          "from": "feuer-haeuser",
+          "to": "titel.end",
+          "in": "river",
+          "why": "They cross the Aare and the Saane on their way; nobody tells how."
+        }
+      ]
+    },
+    {
+      "id": "zug-hinten",
+      "element": "trek",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-burn-their-homes",
+        "meeting-day-at-the-rhone"
+      ],
+      "keys": [],
+      "note": "The people with its wagons on the way to the Rhône. How many trains there were and which roads they took is invented.",
+      "size": 0.5,
+      "for": "helvetii",
+      "stands": [
+        {
+          "from": "feuer-haeuser",
+          "to": "titel.end",
+          "in": "river",
+          "why": "Its last people walk along the Aare."
+        }
+      ]
+    },
+    {
+      "id": "wagen-1",
+      "element": "trek",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-prepare-two-years"
+      ],
+      "keys": [],
+      "note": "Two years earlier: wagons and draught animals gather in the middle of their land. Where is invented.",
+      "size": 0.4,
+      "for": "helvetii"
+    },
+    {
+      "id": "wagen-2",
+      "element": "trek",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-prepare-two-years"
+      ],
+      "keys": [],
+      "note": "Two years earlier: wagons and draught animals gather in the middle of their land. Where is invented.",
+      "size": 0.4,
+      "for": "helvetii"
+    }
+  ],
+  "intents": [
+    {
+      "id": "brand-1-brennt",
+      "do": "hold",
+      "group": "brand-1",
+      "from": "feuer-haeuser +0.6",
+      "at": {
+        "points": [
+          [
+            168000,
+            103000
+          ],
+          [
+            150000,
+            96000
+          ],
+          [
+            158000,
+            78000
+          ]
+        ]
+      },
+      "fade": 1.6,
+      "facts": [
+        "helvetii-burn-their-homes",
+        "helvetii-shut-in"
+      ],
+      "assume": "The order of the fires is invented.",
+      "vanish": {
+        "at": "bruecke-grund",
+        "seconds": 1.5
+      }
+    },
+    {
+      "id": "brand-2-brennt",
+      "do": "hold",
+      "group": "brand-2",
+      "from": "feuer-haeuser +2.85",
+      "at": {
+        "points": [
+          [
+            137000,
+            95000
+          ],
+          [
+            128000,
+            80000
+          ],
+          [
+            140000,
+            62000
+          ]
+        ]
+      },
+      "fade": 1.6,
+      "facts": [
+        "helvetii-burn-their-homes",
+        "helvetii-shut-in"
+      ],
+      "assume": "The order of the fires is invented.",
+      "vanish": {
+        "at": "bruecke-grund",
+        "seconds": 1.5
+      }
+    },
+    {
+      "id": "brand-3-brennt",
+      "do": "hold",
+      "group": "brand-3",
+      "from": "feuer-haeuser +5.11",
+      "at": {
+        "points": [
+          [
+            113000,
+            78000
+          ],
+          [
+            104000,
+            62000
+          ],
+          [
+            118000,
+            48000
+          ]
+        ]
+      },
+      "fade": 1.6,
+      "facts": [
+        "helvetii-burn-their-homes",
+        "helvetii-shut-in"
+      ],
+      "assume": "The order of the fires is invented.",
+      "vanish": {
+        "at": "bruecke-grund",
+        "seconds": 1.5
+      }
+    },
+    {
+      "id": "brand-4-brennt",
+      "do": "hold",
+      "group": "brand-4",
+      "from": "feuer-haeuser +7.36",
+      "at": {
+        "points": [
+          [
+            93000,
+            60000
+          ],
+          [
+            88000,
+            44000
+          ],
+          [
+            72000,
+            50000
+          ]
+        ]
+      },
+      "fade": 1.6,
+      "facts": [
+        "helvetii-burn-their-homes",
+        "helvetii-shut-in"
+      ],
+      "assume": "The order of the fires is invented.",
+      "vanish": {
+        "at": "bruecke-grund",
+        "seconds": 1.5
+      }
+    },
+    {
+      "id": "brand-5-brennt",
+      "do": "hold",
+      "group": "brand-5",
+      "from": "feuer-haeuser +9.61",
+      "at": {
+        "points": [
+          [
+            78000,
+            33000
+          ],
+          [
+            62000,
+            24000
+          ],
+          [
+            47000,
+            18000
+          ]
+        ]
+      },
+      "fade": 1.6,
+      "facts": [
+        "helvetii-burn-their-homes",
+        "helvetii-shut-in"
+      ],
+      "assume": "The order of the fires is invented.",
+      "vanish": {
+        "at": "bruecke-grund",
+        "seconds": 1.5
+      }
+    },
+    {
+      "id": "brand-6-brennt",
+      "do": "hold",
+      "group": "brand-6",
+      "from": "feuer-haeuser +11.87",
+      "at": {
+        "points": [
+          [
+            38000,
+            8000
+          ],
+          [
+            27000,
+            18000
+          ],
+          [
+            24000,
+            -1000
+          ]
+        ]
+      },
+      "fade": 1.6,
+      "facts": [
+        "helvetii-burn-their-homes",
+        "helvetii-shut-in"
+      ],
+      "assume": "The order of the fires is invented.",
+      "vanish": {
+        "at": "bruecke-grund",
+        "seconds": 1.5
+      }
+    },
+    {
+      "id": "brand-7-brennt",
+      "do": "hold",
+      "group": "brand-7",
+      "from": "feuer-haeuser +14.12",
+      "at": {
+        "points": [
+          [
+            10000,
+            6000
+          ],
+          [
+            -2000,
+            -12000
+          ],
+          [
+            -16000,
+            -21000
+          ]
+        ]
+      },
+      "fade": 1.6,
+      "facts": [
+        "helvetii-burn-their-homes",
+        "helvetii-shut-in"
+      ],
+      "assume": "The order of the fires is invented.",
+      "vanish": {
+        "at": "bruecke-grund",
+        "seconds": 1.5
+      }
+    },
+    {
+      "id": "zug-vorn-zieht",
+      "do": "march",
+      "group": "zug-vorn",
+      "from": "feuer-haeuser +1.2",
+      "to": "feuer-mehl +12.67",
+      "start": [
+        41000,
+        13000
+      ],
+      "via": [
+        [
+          31000,
+          7000
+        ],
+        [
+          16000,
+          2000
+        ],
+        [
+          2000,
+          -4000
+        ],
+        [
+          -12000,
+          -12000
+        ],
+        [
+          -26000,
+          -26000
+        ],
+        [
+          -33000,
+          -37000
+        ]
+      ],
+      "facts": [
+        "helvetii-burn-their-homes",
+        "meeting-day-at-the-rhone"
+      ],
+      "assume": "The roads are invented.",
+      "vanish": {
+        "at": "titel +1.37",
+        "seconds": 1.2
+      }
+    },
+    {
+      "id": "zug-mitte-zieht",
+      "do": "march",
+      "group": "zug-mitte",
+      "from": "feuer-haeuser +2.4",
+      "to": "feuer-mehl +12.67",
+      "start": [
+        99000,
+        50000
+      ],
+      "via": [
+        [
+          89000,
+          46000
+        ],
+        [
+          76000,
+          37000
+        ],
+        [
+          64000,
+          30000
+        ],
+        [
+          50000,
+          20000
+        ]
+      ],
+      "facts": [
+        "helvetii-burn-their-homes",
+        "meeting-day-at-the-rhone"
+      ],
+      "assume": "The roads are invented.",
+      "vanish": {
+        "at": "titel +1.37",
+        "seconds": 1.2
+      }
+    },
+    {
+      "id": "zug-hinten-zieht",
+      "do": "march",
+      "group": "zug-hinten",
+      "from": "feuer-haeuser +3.6",
+      "to": "feuer-mehl +12.67",
+      "start": [
+        132000,
+        75000
+      ],
+      "via": [
+        [
+          118000,
+          65000
+        ],
+        [
+          108000,
+          58000
+        ],
+        [
+          102000,
+          54000
+        ]
+      ],
+      "facts": [
+        "helvetii-burn-their-homes",
+        "meeting-day-at-the-rhone"
+      ],
+      "assume": "The roads are invented.",
+      "vanish": {
+        "at": "titel +1.37",
+        "seconds": 1.2
+      }
+    },
+    {
+      "id": "wagen-1-sammeln",
+      "do": "march",
+      "group": "wagen-1",
+      "from": "bruecke-grund +10.68",
+      "to": "bruecke-grund +24.4",
+      "start": [
+        122000,
+        62000
+      ],
+      "via": [
+        [
+          106000,
+          56000
+        ],
+        [
+          92000,
+          49000
+        ]
+      ],
+      "fade": 1.5,
+      "facts": [
+        "helvetii-prepare-two-years"
+      ],
+      "vanish": {
+        "at": "bruecke-weg",
+        "seconds": 1.5
+      }
+    },
+    {
+      "id": "wagen-2-sammeln",
+      "do": "march",
+      "group": "wagen-2",
+      "from": "bruecke-grund +10.68",
+      "to": "bruecke-grund +24.4",
+      "start": [
+        33000,
+        10000
+      ],
+      "via": [
+        [
+          41000,
+          15000
+        ],
+        [
+          49000,
+          19000
+        ]
+      ],
+      "fade": 1.5,
+      "facts": [
+        "helvetii-prepare-two-years"
+      ],
+      "vanish": {
+        "at": "bruecke-weg",
+        "seconds": 1.5
+      }
+    }
+  ],
+  "texts": [
+    {
+      "text": "Mehl für drei Monate",
+      "kind": "counter",
+      "from": "feuer-mehl +0.76",
+      "to": "feuer-mehl +5.07",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "flour-for-three-months"
+      ]
+    },
+    {
+      "text": "28. März 58 v. Chr.",
+      "kind": "counter",
+      "from": "feuer-mehl +5.45",
+      "to": "feuer-mehl.end",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "meeting-day-at-the-rhone"
+      ]
+    },
+    {
+      "text": "Römische Provinz",
+      "kind": "label",
+      "from": "feuer-mehl +11.15",
+      "to": "feuer-mehl.end",
+      "on": [
+        3000,
+        -66000
+      ],
+      "facts": [
+        "two-ways-out"
+      ]
+    },
+    {
+      "text": "Caesar · Folge 1: Die Auswanderer",
+      "kind": "caption",
+      "from": "titel +0.17",
+      "to": "titel.end",
+      "screen": [
+        0.5,
+        0.5
+      ],
+      "without_fact": "label"
+    },
+    {
+      "text": "Helvetier",
+      "kind": "label",
+      "from": "bruecke-grund +1.53",
+      "to": "bruecke-grund.end",
+      "on": [
+        105000,
+        28000
+      ],
+      "without_fact": "label"
+    },
+    {
+      "text": "Zwei Jahre Vorbereitung",
+      "kind": "counter",
+      "from": "bruecke-grund +16.78",
+      "to": "bruecke-grund.end",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "helvetii-prepare-two-years"
+      ]
+    }
+  ],
+  "falls": [],
+  "flashes": [],
+  "arrows": [],
+  "moods": [],
+  "on_screen": [
+    {
+      "from": "feuer-haeuser",
+      "to": "bruecke-caesar",
+      "why": "View 1 of the storyboard: the land of the Helvetii in one unmoving picture, from the fires to the two ways out."
+    }
+  ],
+  "realms": [
+    {
+      "at": "feuer-mehl +8.23",
+      "seconds": 2,
+      "after": "helvetii-burn-their-towns"
+    },
+    {
+      "at": "titel",
+      "seconds": 1,
+      "year": null
+    },
+    {
+      "at": "bruecke-grund +0.76",
+      "seconds": 2,
+      "after": "helvetii-burn-their-towns"
+    }
+  ],
+  "spotlights": [
+    {
+      "on": [
+        "province"
+      ],
+      "from": "feuer-mehl +11.4",
+      "to": "feuer-mehl.end",
+      "seconds": 0.8
+    },
+    {
+      "on": [
+        "helvetii"
+      ],
+      "from": "bruecke-grund +3.81",
+      "to": "bruecke-grund +17.54",
+      "seconds": 1
+    },
+    {
+      "on": [
+        "province"
+      ],
+      "from": "bruecke-weg +17.3",
+      "to": "bruecke-weg.end",
+      "seconds": 0.8
+    }
+  ],
+  "highlights": [
+    {
+      "points": [
+        [
+          89556,
+          107412
+        ],
+        [
+          120434,
+          106855
+        ],
+        [
+          165437,
+          113519
+        ],
+        [
+          210313,
+          121644
+        ]
+      ],
+      "from": "bruecke-grund +5.95",
+      "to": "bruecke-grund +17.54",
+      "seconds": 1.6,
+      "why": "The voice names what shuts the land in: the Rhine."
+    },
+    {
+      "points": [
+        [
+          -19758,
+          -44209
+        ],
+        [
+          15296,
+          11136
+        ],
+        [
+          45548,
+          55759
+        ],
+        [
+          89556,
+          107412
+        ]
+      ],
+      "from": "bruecke-grund +7.32",
+      "to": "bruecke-grund +17.54",
+      "seconds": 1.6,
+      "why": "The voice names what shuts the land in: the Jura, along its reading as a border."
+    },
+    {
+      "points": [
+        [
+          -19758,
+          -44209
+        ],
+        [
+          -15412,
+          -34440
+        ],
+        [
+          -5383,
+          -22230
+        ],
+        [
+          7683,
+          -16669
+        ],
+        [
+          23050,
+          -16630
+        ],
+        [
+          34594,
+          -19911
+        ]
+      ],
+      "from": "bruecke-grund +8.54",
+      "to": "bruecke-grund +17.54",
+      "seconds": 1.6,
+      "why": "The voice names what shuts the land in: Lake Geneva."
+    },
+    {
+      "points": [
+        [
+          -19758,
+          -44209
+        ],
+        [
+          -30890,
+          -47721
+        ],
+        [
+          -39428,
+          -54341
+        ]
+      ],
+      "from": "bruecke-grund +10.07",
+      "to": "bruecke-grund +17.54",
+      "seconds": 1.6,
+      "why": "The voice names what shuts the land in: the Rhône."
+    }
+  ],
+  "signs": [
+    {
+      "id": "weg-am-jura",
+      "sign": "plan",
+      "from": "bruecke-weg +2.47",
+      "to": "bruecke-weg.end",
+      "way": [
+        [
+          -14000,
+          -34000
+        ],
+        [
+          -24000,
+          -43000
+        ],
+        [
+          -38000,
+          -52000
+        ],
+        [
+          -52000,
+          -50000
+        ],
+        [
+          -75000,
+          -46000
+        ],
+        [
+          -100000,
+          -38000
+        ]
+      ],
+      "words": "Schmal, am Jura",
+      "of": "helvetii",
+      "beside": "above",
+      "facts": [
+        "two-ways-out"
+      ],
+      "assume": "The line follows the gorge below Geneva; beyond it, it is only a direction."
+    },
+    {
+      "id": "weg-durch-die-provinz",
+      "sign": "plan",
+      "from": "bruecke-weg +10.71",
+      "to": "bruecke-weg.end",
+      "way": [
+        [
+          -14000,
+          -34000
+        ],
+        [
+          -19000,
+          -46000
+        ],
+        [
+          -22000,
+          -58000
+        ],
+        [
+          -28000,
+          -72000
+        ]
+      ],
+      "words": "Leicht, durch die Provinz",
+      "of": "helvetii",
+      "beside": "right",
+      "facts": [
+        "two-ways-out"
+      ],
+      "assume": "Only a direction: no source gives the road."
+    }
+  ]
+}
