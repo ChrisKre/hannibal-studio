@@ -1,0 +1,2898 @@
+{
+  "format": 1,
+  "script": "die-auswanderer-a",
+  "episode": "die-auswanderer",
+  "version": 1,
+  "fidelity": "board",
+  "changes": [
+    {
+      "version": 1,
+      "what": "Erstes Storyboard, nach der Skriptfassung mit den beiden Zusätzen (#723)",
+      "answers": []
+    }
+  ],
+  "approved": null,
+  "header": {
+    "stages": [
+      {
+        "stage": "gaul",
+        "beats": "bruecke-caesar, grenze-legionen, grenze-warum, grenze-triumph",
+        "why": "Die weite Karte: Rom, Aquileia, Genf und die Santonen in einem Bild"
+      },
+      {
+        "stage": "gaul-east",
+        "beats": "feuer-haeuser, feuer-mehl, titel, bruecke-grund, bruecke-weg, bruecke-nein, grenze-dumnorix, grenze-rhone, fluss-angebot, fluss-geiseln, brot-abstand, brot-schiffe, brot-morgen, wende-wahl, wende-verrat, wende-einsatz, wagen-ueberlebende, liste-namen, liste-fehlen, liste-aufbau, liste-warum, liste-ariovist, liste-freund",
+        "why": "Die mittlere Karte vom Rhein bis hinter Bibracte, für den Zug und die Verfolgung"
+      },
+      {
+        "stage": "Naher Grund (noch nicht gebaut)",
+        "beats": "bruecke-bitte, bruecke-wall, bruecke-zeit, bruecke-antwort, bruecke-nacht, bruecke-schmal, fluss-saone, fluss-ueberfall, fluss-rache, fluss-labienus, fluss-bruecke, brot-berg, berg-plan, berg-licht, berg-considius, berg-wahrheit, berg-brot, wende-jaeger, wende-plan-caesar, wende-plan-helvetier, wende-pferd, hang-speere, hang-schwerter, hang-flanke, hang-zwei, hang-abend, hang-weichen, wagen-wall, wagen-familien, wagen-schweigen, liste-ergeben",
+        "why": "Rhone bei Genf, Saône, der Berg des verlorenen Morgens, das Schlachtfeld und die Übergabe"
+      }
+    ],
+    "theme": "Blockstil. Rom rot, Gallier blau, Verbündete gestreift. Die Skizzen zeigen Blöcke; im Film stehen dort kleine Männer.",
+    "light": "Nacht und Glut für Brand und Wagenburg, Tag für die Karte, tiefe Sonne für Wendepunkte.",
+    "counters": "Eine Zahl von Blöcken ist nie eine Zahl von Männern. Nur in liste-namen steht eine Figur für 1000 Menschen, und das Bild sagt es.",
+    "standards": "Caesar und Labienus tragen ein Banner mit Buchstaben, bis ihre Bilder entschieden sind. Gallische Anführer sind runde Steine.",
+    "effects": "Feuer, Rauch, fliegende Geschosse. Keine Verlustzahlen, niemand fällt sichtbar in wagen-familien.",
+    "needs": [
+      "Weite und mittlere Karte: entstehen in der Aufgabe zur Karte von Gallien (#727). Der Genfer See muss als Wasser zu lesen sein.",
+      "Grenze der Provinz: feuer-mehl, grenze-rhone, bruecke-caesar. Nicht im ersten Schritt der Karte.",
+      "Naher Grund: bruecke-bitte, bruecke-wall, bruecke-zeit, bruecke-antwort, bruecke-nacht, bruecke-schmal, fluss-saone, fluss-ueberfall, fluss-rache, fluss-labienus, fluss-bruecke, brot-berg, berg-plan, berg-licht, berg-considius, berg-wahrheit, berg-brot, wende-jaeger, wende-plan-caesar, wende-plan-helvetier, wende-pferd, hang-speere, hang-schwerter, hang-flanke, hang-zwei, hang-abend, hang-weichen, wagen-wall, wagen-familien, wagen-schweigen, liste-ergeben",
+      "Volk unterwegs mit Wagen, auch als Wagenburg: feuer-haeuser, feuer-mehl, bruecke-grund, bruecke-bitte, bruecke-wall, bruecke-zeit, bruecke-antwort, bruecke-nacht, bruecke-schmal, grenze-legionen, grenze-warum, fluss-saone, fluss-ueberfall, fluss-rache, fluss-bruecke, fluss-angebot, fluss-geiseln, brot-abstand, brot-schiffe, brot-berg, berg-plan, berg-licht, berg-considius, wende-wahl, wende-verrat, wende-einsatz, wende-jaeger, wende-plan-helvetier, hang-schwerter, hang-flanke, hang-weichen, wagen-wall, wagen-familien, wagen-schweigen, wagen-ueberlebende, liste-ergeben, liste-fehlen, liste-aufbau, liste-ariovist",
+      "Seiten und Banner für Caesars Reihe: feuer-mehl, bruecke-grund, bruecke-weg, bruecke-caesar, bruecke-bitte, bruecke-nein, bruecke-wall, bruecke-zeit, bruecke-antwort, bruecke-nacht, bruecke-schmal, grenze-dumnorix, grenze-legionen, grenze-warum, grenze-triumph, grenze-rhone, fluss-ueberfall, fluss-rache, fluss-labienus, fluss-bruecke, fluss-angebot, fluss-geiseln, brot-abstand, brot-morgen, berg-plan, berg-licht, berg-considius, berg-wahrheit, berg-brot, wende-wahl, wende-verrat, wende-einsatz, wende-plan-caesar, wende-plan-helvetier, wende-pferd, wagen-wall, liste-ergeben, liste-fehlen, liste-ariovist, liste-freund",
+      "Wall, auf dem Truppen stehen (#526): bruecke-wall, bruecke-zeit, bruecke-antwort, bruecke-nacht, bruecke-schmal",
+      "Fliegende Geschosse: bruecke-nacht, hang-speere, wagen-wall",
+      "Brotzeichen mit Balken: feuer-mehl, bruecke-zeit, brot-schiffe, brot-morgen, berg-brot, wende-wahl"
+    ],
+    "open": [
+      "Häduer in Blau mit roten Streifen, damit man sie von den anderen Galliern unterscheidet",
+      "Drei Namen mit D: Divico (Dv), Dumnorix (Du), Diviciacus (Di)",
+      "Gesichter von Caesar und Labienus",
+      "Titelkarte der Reihe",
+      "Ort des Berges am verlorenen Morgen: kein Buch nennt ihn, gezeichnet ist ein Beispielgelände",
+      "Schlachtfeld: vermutet nordwestlich von Toulon-sur-Arroux; Aufstellung im Gelände ist unsere Wahl",
+      "liste-namen weicht vom Skript ab: drei Mengen nebeneinander statt einer, die schrumpft"
+    ]
+  },
+  "beats": [
+    {
+      "id": "feuer-haeuser",
+      "made_from": "3ab6f80502fd",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "300 km breit",
+        "end": "unverändert",
+        "why": "Steht still. Die Feuer wandern durchs Bild, nicht die Kamera."
+      },
+      "happens": "Etwa zwanzig Feuer gehen nacheinander an, vom Rhein bis zum Genfer See. Zwischen ihnen fädelt sich ein Zug aus Wagen und Menschen auf und rollt nach Südwesten. Kein Wagen dreht um.",
+      "layers": [
+        "Grund",
+        "Volk und Wagen"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "Nacht",
+        "sure": "assumed",
+        "why": "Dunkel, damit Feuer und Glut die Geschichte tragen"
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Feuer in den Orten",
+          "tag": "fact",
+          "facts": [
+            "helvetii-burn-their-homes"
+          ]
+        },
+        {
+          "element": "Lage und Zahl der Feuer",
+          "tag": "invented",
+          "why": "Kein Schriftsteller nennt die Orte. Grabungen belegen die Brände nur an wenigen Stellen"
+        },
+        {
+          "element": "Land zwischen Rhein und Genfer See",
+          "tag": "fact",
+          "facts": [
+            "helvetii-shut-in"
+          ]
+        },
+        {
+          "element": "Nacht",
+          "tag": "assumed",
+          "why": "Damit das Feuer trägt. Caesar nennt keine Tageszeit"
+        },
+        {
+          "element": "Reihenfolge der Brände",
+          "tag": "invented",
+          "why": "Nur für das Bild"
+        }
+      ]
+    },
+    {
+      "id": "feuer-mehl",
+      "made_from": "89521a38fa5a",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "200 km breit",
+        "end": "unverändert",
+        "why": "Steht still. Der Schritt vom blauen Volk zum roten Land ist die Bewegung."
+      },
+      "happens": "Zwei Züge laufen auf Genf zu und halten am Ufer. Das Brotzeichen erscheint voll. Dann leuchtet jenseits der Rhone das Land rot auf, und eine Grenze zieht sich den Fluss entlang.",
+      "layers": [
+        "Grund",
+        "Volk und Wagen",
+        "Banner, Seiten und Grenzen",
+        "Brotzeichen"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abendlicht",
+        "sure": "assumed",
+        "why": "Das Licht sinkt mit der Stimmung"
+      },
+      "effects": [],
+      "words": [
+        "Mehl, für drei Monate",
+        "28. März, 58 v. Chr.",
+        "Römische Provinz"
+      ],
+      "sources": [
+        {
+          "element": "Brotzeichen",
+          "tag": "fact",
+          "facts": [
+            "flour-for-three-months"
+          ]
+        },
+        {
+          "element": "Tag und Treffpunkt",
+          "tag": "fact",
+          "facts": [
+            "meeting-day-at-the-rhone"
+          ]
+        },
+        {
+          "element": "Provinz jenseits der Rhone",
+          "tag": "fact",
+          "facts": [
+            "two-ways-out"
+          ]
+        },
+        {
+          "element": "Verlauf der Grenze",
+          "tag": "assumed",
+          "why": "Die Quellen nennen den Fluss, keine Linie. Deshalb gestrichelt"
+        },
+        {
+          "element": "Wege der Züge",
+          "tag": "invented",
+          "why": "Nur für das Bild"
+        }
+      ]
+    },
+    {
+      "id": "titel",
+      "made_from": "99b39a123bde",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "420 km breit",
+        "end": "unverändert",
+        "why": "Steht still."
+      },
+      "happens": "Das Bild wird dunkel, nur die Glut bleibt. Der Titel steht darüber.",
+      "layers": [
+        "Grund"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "Nacht",
+        "sure": "assumed",
+        "why": "Dunkel, damit Feuer und Glut die Geschichte tragen"
+      },
+      "effects": [],
+      "words": [
+        "Caesar",
+        "Folge 1",
+        "Die Auswanderer"
+      ],
+      "sources": [
+        {
+          "element": "Glut",
+          "tag": "fact",
+          "facts": [
+            "helvetii-burn-their-homes"
+          ]
+        },
+        {
+          "element": "Titelkarte",
+          "tag": "invented",
+          "why": "Gestaltung der Reihe, noch nicht entschieden"
+        }
+      ]
+    },
+    {
+      "id": "bruecke-grund",
+      "made_from": "74ea539c8491",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "300 km breit",
+        "end": "unverändert",
+        "why": "Steht still, damit der Ring aus Wasser und Bergen sich schließen kann."
+      },
+      "happens": "Rückblende: Das Land ist heil. Rhein, Jura, See und Rhone leuchten nacheinander auf und schließen das blaue Land ein. Wagen und Zugtiere sammeln sich in seiner Mitte.",
+      "layers": [
+        "Grund",
+        "Volk und Wagen",
+        "Banner, Seiten und Grenzen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Tageslicht, solange die Handlung nichts anderes verlangt"
+      },
+      "effects": [],
+      "words": [
+        "Helvetier",
+        "Zwei Jahre Vorbereitung"
+      ],
+      "sources": [
+        {
+          "element": "Ring aus Rhein, Jura, See und Rhone",
+          "tag": "fact",
+          "facts": [
+            "helvetii-shut-in"
+          ]
+        },
+        {
+          "element": "Wagen, Zugtiere, zwei Jahre",
+          "tag": "fact",
+          "facts": [
+            "helvetii-prepare-two-years"
+          ]
+        },
+        {
+          "element": "Umriss des Landes",
+          "tag": "assumed",
+          "why": "Lesart nach Caesars Beschreibung, gestrichelt"
+        },
+        {
+          "element": "Städte und Dörfer",
+          "tag": "invented",
+          "why": "Ihre Lage nennt niemand"
+        }
+      ]
+    },
+    {
+      "id": "bruecke-weg",
+      "made_from": "294ba76d7d9b",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "190 km breit",
+        "end": "unverändert",
+        "why": "Steht still. Dünn gegen breit ist der ganze Gedanke."
+      },
+      "happens": "Zwei Wege zeichnen sich. Der eine ist dünn und zwängt sich zwischen Jura und Fluss, der andere ist breit und läuft über die Rhone ins rote Land. Am Fluss blinken die flachen Stellen auf.",
+      "layers": [
+        "Grund",
+        "Banner, Seiten und Grenzen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Tageslicht, solange die Handlung nichts anderes verlangt"
+      },
+      "effects": [],
+      "words": [
+        "Genf",
+        "Römische Provinz"
+      ],
+      "sources": [
+        {
+          "element": "Zwei Wege, einer schmal, einer leicht",
+          "tag": "fact",
+          "facts": [
+            "two-ways-out"
+          ]
+        },
+        {
+          "element": "Verlauf der Wege",
+          "tag": "assumed",
+          "why": "Der schmale folgt der Schlucht unterhalb von Genf, der breite ist nur eine Richtung"
+        },
+        {
+          "element": "Lage der Furten",
+          "tag": "invented",
+          "why": "Caesar sagt nur, dass es welche gibt"
+        }
+      ]
+    },
+    {
+      "id": "bruecke-caesar",
+      "made_from": "478b173d4545",
+      "stage": "gaul",
+      "camera": {
+        "start": "1080 km breit",
+        "end": "unverändert",
+        "why": "Steht still. Rom und Genf sind zugleich im Bild, damit die Strecke zu sehen ist. Schnitt auf die fallende Brücke am nahen Boden."
+      },
+      "happens": "Caesars Banner eilt von Rom an der Küste entlang nach Genf. Dort fällt die Brücke. Am Fluss steht eine einzige Legion, und aus der ganzen Provinz setzen sich kleine Gruppen in Bewegung.",
+      "layers": [
+        "Grund",
+        "Banner, Seiten und Grenzen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Tageslicht, solange die Handlung nichts anderes verlangt"
+      },
+      "effects": [],
+      "words": [
+        "Rom",
+        "Genf",
+        "Eine Legion"
+      ],
+      "sources": [
+        {
+          "element": "Eile nach Genf, Brücke, eine Legion, Aushebung",
+          "tag": "fact",
+          "facts": [
+            "caesar-breaks-the-bridge-at-geneva"
+          ]
+        },
+        {
+          "element": "Weg an der Küste",
+          "tag": "assumed",
+          "why": "Caesar nennt den Weg nicht"
+        },
+        {
+          "element": "Zahl der Gruppen",
+          "tag": "invented",
+          "why": "Keine Quelle nennt sie"
+        }
+      ]
+    },
+    {
+      "id": "bruecke-bitte",
+      "made_from": "341bf03b2cd6",
+      "stage": "Rhone bei Genf",
+      "camera": {
+        "start": "10 km breit",
+        "end": "Nah heran, weil hier zum ersten Mal Menschen einander gegenüberstehen.",
+        "why": "Nah heran, weil hier zum ersten Mal Menschen einander gegenüberstehen."
+      },
+      "happens": "Drei Gesandte kommen am Rest der Brücke vorbei über den Fluss und bleiben vor Caesars Banner stehen. Drüben wartet dicht gedrängt das Volk.",
+      "layers": [
+        "Grund",
+        "Banner, Seiten und Grenzen",
+        "Volk und Wagen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Tageslicht, solange die Handlung nichts anderes verlangt"
+      },
+      "effects": [],
+      "words": [
+        "Dürfen wir hindurch?",
+        "Wir schaden niemandem"
+      ],
+      "sources": [
+        {
+          "element": "Gesandte und ihre Bitte",
+          "tag": "fact",
+          "facts": [
+            "helvetii-ask-to-pass"
+          ]
+        },
+        {
+          "element": "Sprechblase",
+          "tag": "fact",
+          "facts": [
+            "helvetii-ask-to-pass"
+          ]
+        },
+        {
+          "element": "Zahl der Gesandten",
+          "tag": "invented",
+          "why": "Drei Figuren stehen für alle"
+        },
+        {
+          "element": "Ort des Treffens",
+          "tag": "assumed",
+          "why": "Bei Genf, weil Caesar dort ist"
+        }
+      ]
+    },
+    {
+      "id": "bruecke-nein",
+      "made_from": "564239e42d85",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "175 km breit",
+        "end": "unverändert",
+        "why": "Steht still. Schnitt vom nahen Gespräch auf die Karte, die Caesars Grund zeigt."
+      },
+      "happens": "Die Gesandten gehen zurück. Erst jetzt sehen wir, was sie nicht sehen: Weit hinter Caesar sind seine neuen Soldaten noch auf der Straße.",
+      "layers": [
+        "Grund",
+        "Banner, Seiten und Grenzen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Tageslicht, solange die Handlung nichts anderes verlangt"
+      },
+      "effects": [],
+      "words": [
+        "13. April",
+        "Kommt dann wieder"
+      ],
+      "sources": [
+        {
+          "element": "Bedenkzeit bis zum 13. April",
+          "tag": "fact",
+          "facts": [
+            "caesar-plays-for-time"
+          ]
+        },
+        {
+          "element": "Hoffnung, die er ihnen macht",
+          "tag": "fact",
+          "facts": [
+            "dio-caesar-raises-hopes"
+          ]
+        },
+        {
+          "element": "Weg der neuen Soldaten",
+          "tag": "invented",
+          "why": "Nur die Aushebung ist belegt"
+        }
+      ]
+    },
+    {
+      "id": "bruecke-wall",
+      "made_from": "f3436ef7c77a",
+      "stage": "Rhone bei Genf",
+      "camera": {
+        "start": "26 km breit",
+        "end": "Steht so hoch, dass See und Jura zugleich im Bild sind.",
+        "why": "Der Wall läuft durch das ganze Bild."
+      },
+      "happens": "Vom See her wächst am südlichen Ufer der Wall, Stück um Stück, bis zum Jura. Kleine Festungen setzen sich darauf. Am anderen Ufer wartet das Volk.",
+      "layers": [
+        "Grund",
+        "Wall und Graben",
+        "Volk und Wagen",
+        "Banner, Seiten und Grenzen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Tageslicht, solange die Handlung nichts anderes verlangt"
+      },
+      "effects": [],
+      "words": [
+        "28 Kilometer",
+        "Helvetier",
+        "Caesar"
+      ],
+      "sources": [
+        {
+          "element": "Wall, Graben, Wachen, Festungen, Länge",
+          "tag": "fact",
+          "facts": [
+            "wall-from-the-lake-to-the-jura"
+          ]
+        },
+        {
+          "element": "Genauer Verlauf",
+          "tag": "assumed",
+          "why": "Am südlichen Ufer gezeichnet, durchgehend wie bei Caesar. Das Bild sagt es"
+        },
+        {
+          "element": "Zahl der Festungen",
+          "tag": "invented",
+          "why": "Caesar nennt keine Zahl"
+        },
+        {
+          "element": "28 Kilometer",
+          "tag": "reckoned",
+          "why": "Neunzehn römische Meilen"
+        }
+      ]
+    },
+    {
+      "id": "bruecke-zeit",
+      "made_from": "1daf7e5958a9",
+      "stage": "Rhone bei Genf",
+      "camera": {
+        "start": "17 km breit",
+        "end": "Langsam näher an den Fluss: links wird es voller, rechts wird es weniger.",
+        "why": "Langsam näher an den Fluss: links wird es voller, rechts wird es weniger."
+      },
+      "happens": "Von Süden kommen neue Soldaten an den Wall und füllen die Lücken. Drüben brennen Kochfeuer, und das Brotzeichen verliert sein erstes Stück.",
+      "layers": [
+        "Grund",
+        "Wall und Graben",
+        "Volk und Wagen",
+        "Brotzeichen",
+        "Banner, Seiten und Grenzen"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abendlicht",
+        "sure": "assumed",
+        "why": "Das Licht sinkt mit der Stimmung"
+      },
+      "effects": [],
+      "words": [
+        "Mehl (Balken sinkt, ohne Zahl)"
+      ],
+      "sources": [
+        {
+          "element": "Neue Soldaten stoßen dazu",
+          "tag": "fact",
+          "facts": [
+            "caesar-plays-for-time",
+            "wall-from-the-lake-to-the-jura"
+          ]
+        },
+        {
+          "element": "Sinkendes Mehl",
+          "tag": "assumed",
+          "why": "Vermutung, der Text sagt „vermutlich“. Deshalb keine Zahl am Balken"
+        },
+        {
+          "element": "Kochfeuer",
+          "tag": "invented",
+          "why": "Nur für das Bild"
+        }
+      ]
+    },
+    {
+      "id": "bruecke-antwort",
+      "made_from": "b131d0175f6d",
+      "stage": "Rhone bei Genf",
+      "camera": {
+        "start": "9 km breit",
+        "end": "unverändert",
+        "why": "Derselbe Blick wie bei der Bitte. Neu ist nur der Wall."
+      },
+      "happens": "Die Gesandten kommen wieder. Diesmal steht hinter Caesar der fertige Wall. Sie bleiben kurz stehen und kehren um.",
+      "layers": [
+        "Grund",
+        "Wall und Graben",
+        "Banner, Seiten und Grenzen",
+        "Volk und Wagen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Tageslicht, solange die Handlung nichts anderes verlangt"
+      },
+      "effects": [],
+      "words": [
+        "13. April"
+      ],
+      "sources": [
+        {
+          "element": "Rückkehr und Nein",
+          "tag": "fact",
+          "facts": [
+            "helvetii-fail-at-the-rhone",
+            "caesar-plays-for-time"
+          ]
+        },
+        {
+          "element": "Wall",
+          "tag": "fact",
+          "facts": [
+            "wall-from-the-lake-to-the-jura"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bruecke-nacht",
+      "made_from": "e0ca292d2255",
+      "stage": "Rhone bei Genf",
+      "camera": {
+        "start": "7 km breit",
+        "end": "Bleibt auf der Seite des Walls und lässt die Flöße auf uns zukommen.",
+        "why": "Bleibt auf der Seite des Walls und lässt die Flöße auf uns zukommen."
+      },
+      "happens": "Flöße und Watende kommen über den dunklen Fluss. Auf dem Wall laufen die Soldaten zusammen, Geschosse fliegen. Ein Floß nach dem anderen dreht ab, bis der Fluss leer ist.",
+      "layers": [
+        "Grund",
+        "Wall und Graben",
+        "Geschosse",
+        "Volk und Wagen",
+        "Banner, Seiten und Grenzen"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "Nacht",
+        "sure": "fact",
+        "facts": [
+          "helvetii-fail-at-the-rhone"
+        ]
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Boote, Flöße, Furten, Nacht, Geschosse",
+          "tag": "fact",
+          "facts": [
+            "helvetii-fail-at-the-rhone"
+          ]
+        },
+        {
+          "element": "Stelle im Fluss",
+          "tag": "invented",
+          "why": "Caesar nennt keine"
+        },
+        {
+          "element": "Fackeln",
+          "tag": "invented",
+          "why": "Damit man den Wall sieht"
+        },
+        {
+          "element": "Zahl der Flöße",
+          "tag": "invented",
+          "why": "Caesar sagt nur, dass es mehrere sind"
+        }
+      ]
+    },
+    {
+      "id": "bruecke-schmal",
+      "made_from": "4e2ab10ac0f8",
+      "stage": "Rhone bei Genf",
+      "camera": {
+        "start": "13 km breit",
+        "end": "Gleitet flussabwärts vom Wall bis dorthin, wo Berg und Fluss sich fast berühren.",
+        "why": "Gleitet flussabwärts vom Wall bis dorthin, wo Berg und Fluss sich fast berühren."
+      },
+      "happens": "Der breite Weg über den Fluss erlischt. Übrig bleibt der dünne am Fuß des Jura. Über ihm steht eine Handvoll Bewaffneter, und der Zug hält an.",
+      "layers": [
+        "Grund",
+        "Wall und Graben",
+        "Volk und Wagen",
+        "Banner, Seiten und Grenzen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Tageslicht, solange die Handlung nichts anderes verlangt"
+      },
+      "effects": [],
+      "words": [
+        "Sequaner",
+        "Jura"
+      ],
+      "sources": [
+        {
+          "element": "Schmaler Weg unter dem hohen Berg",
+          "tag": "fact",
+          "facts": [
+            "two-ways-out"
+          ]
+        },
+        {
+          "element": "Zustimmung der Sequaner nötig",
+          "tag": "fact",
+          "facts": [
+            "dumnorix-opens-the-narrow-way"
+          ]
+        },
+        {
+          "element": "Bewaffnete auf dem Berg",
+          "tag": "reckoned",
+          "why": "Caesar sagt, wenige könnten den Weg sperren. Das Bild zeigt diese Möglichkeit und keinen Kampf"
+        }
+      ]
+    },
+    {
+      "id": "grenze-dumnorix",
+      "made_from": "3b042e8fc64a",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "260 km breit",
+        "end": "unverändert",
+        "why": "Steht still. Vier Völker müssen gleichzeitig zu sehen sein."
+      },
+      "happens": "Dumnorix kommt aus dem Land der Häduer und stellt sich zwischen die beiden Völker. Eine Linie geht zu den Sequanern, eine zu den Helvetiern. Dann leuchtet der schmale Weg auf.",
+      "layers": [
+        "Grund",
+        "Banner, Seiten und Grenzen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Tageslicht, solange die Handlung nichts anderes verlangt"
+      },
+      "effects": [],
+      "words": [
+        "Häduer",
+        "Sequaner",
+        "Helvetier",
+        "Dumnorix"
+      ],
+      "sources": [
+        {
+          "element": "Vermittlung und Abmachung",
+          "tag": "fact",
+          "facts": [
+            "dumnorix-opens-the-narrow-way"
+          ]
+        },
+        {
+          "element": "Gebiete der Völker",
+          "tag": "assumed",
+          "why": "Lesart ohne antike Karte, gestrichelt. Das Bild sagt es"
+        }
+      ]
+    },
+    {
+      "id": "grenze-legionen",
+      "made_from": "46107f07a5b3",
+      "stage": "gaul",
+      "camera": {
+        "start": "860 km breit",
+        "end": "unverändert",
+        "why": "Steht still. Zwei Bewegungen zugleich: Das Volk zieht weg, und das Heer kommt."
+      },
+      "happens": "Links rollen die Wagen am Ende des Walls vorbei nach Westen, Labienus bleibt zurück. Rechts sammeln sich fünf Legionen und schieben sich über die Alpen. Kleine Trupps auf den Höhen weichen.",
+      "layers": [
+        "Grund",
+        "Banner, Seiten und Grenzen",
+        "Volk und Wagen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Tageslicht, solange die Handlung nichts anderes verlangt"
+      },
+      "effects": [],
+      "words": [
+        "Fünf Legionen, drei alte, zwei neue",
+        "Aquileia",
+        "Labienus"
+      ],
+      "sources": [
+        {
+          "element": "Fünf Legionen, Aquileia, Labienus am Wall, Bergvölker",
+          "tag": "fact",
+          "facts": [
+            "caesar-brings-five-legions"
+          ]
+        },
+        {
+          "element": "Weg durch die Alpen",
+          "tag": "assumed",
+          "why": "Caesar spricht nur vom kürzesten Weg. Das Bild sagt es"
+        },
+        {
+          "element": "Weg der Helvetier",
+          "tag": "fact",
+          "facts": [
+            "two-ways-out",
+            "dumnorix-opens-the-narrow-way"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grenze-warum",
+      "made_from": "b2f3a9caeef0",
+      "stage": "gaul",
+      "camera": {
+        "start": "740 km breit",
+        "end": "unverändert",
+        "why": "Steht still. Der Plan reicht von Genf bis zum Atlantik."
+      },
+      "happens": "Eine gestrichelte Linie zieht sich nach Westen bis zu den Santonen, nahe an der Provinz vorbei. Im Land der Häduer brennen Felder, und von dort läuft ein Bote zu Caesar.",
+      "layers": [
+        "Grund",
+        "Banner, Seiten und Grenzen",
+        "Volk und Wagen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Tageslicht, solange die Handlung nichts anderes verlangt"
+      },
+      "effects": [],
+      "words": [
+        "Santonen",
+        "Häduer",
+        "Provinz"
+      ],
+      "sources": [
+        {
+          "element": "Ziel und Caesars Grund",
+          "tag": "fact",
+          "facts": [
+            "caesars-reason-to-stop-them"
+          ]
+        },
+        {
+          "element": "Klage der Häduer, verwüstete Felder",
+          "tag": "fact",
+          "facts": [
+            "aedui-call-for-help"
+          ]
+        },
+        {
+          "element": "Verlauf des Plans",
+          "tag": "assumed",
+          "why": "Belegt ist nur das Ziel"
+        },
+        {
+          "element": "Lage der Feuer",
+          "tag": "invented",
+          "why": "Nur für das Bild"
+        },
+        {
+          "element": "Häduer in Blau mit roten Streifen",
+          "tag": "reckoned",
+          "why": "Regel der Karte: Verbündete tragen Streifen"
+        }
+      ]
+    },
+    {
+      "id": "grenze-triumph",
+      "made_from": "dabb69f92a62",
+      "stage": "gaul",
+      "camera": {
+        "start": "950 km breit",
+        "end": "unverändert",
+        "why": "Steht still. Das Licht springt von Rom nach Gallien."
+      },
+      "happens": "Alles wird dunkel bis auf Italien. Ein Ring kleiner Figuren hält Caesar fest. Crassus tritt dazu, und der Ring öffnet sich. Dann beginnt weit oben im ruhigen Gallien ein Fleck zu glühen.",
+      "layers": [
+        "Grund",
+        "Banner, Seiten und Grenzen"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abendlicht",
+        "sure": "assumed",
+        "why": "Das Licht sinkt mit der Stimmung"
+      },
+      "effects": [],
+      "words": [
+        "Gläubiger",
+        "Crassus",
+        "Gallien"
+      ],
+      "sources": [
+        {
+          "element": "Gläubiger und Crassus",
+          "tag": "fact",
+          "facts": [
+            "caesar-in-debt-before-spain"
+          ]
+        },
+        {
+          "element": "Gallien wegen der Triumphe",
+          "tag": "fact",
+          "facts": [
+            "suetonius-gaul-for-triumphs"
+          ]
+        },
+        {
+          "element": "Ruhiges Gallien",
+          "tag": "fact",
+          "facts": [
+            "dio-gaul-was-quiet"
+          ]
+        },
+        {
+          "element": "Ring aus Figuren",
+          "tag": "invented",
+          "why": "Ein Zeichen für die Schulden"
+        }
+      ]
+    },
+    {
+      "id": "grenze-rhone",
+      "made_from": "a0e08dac38f5",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "150 km breit",
+        "end": "unverändert",
+        "why": "Steht still. Der Augenblick gehört der Linie."
+      },
+      "happens": "Sechs Legionen überqueren den Fluss. Als die erste die rote Linie überschreitet, erlischt das Rot hinter ihr.",
+      "layers": [
+        "Grund",
+        "Banner, Seiten und Grenzen"
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "Tiefe Sonne",
+        "sure": "assumed",
+        "why": "Betont einen Wendepunkt"
+      },
+      "effects": [],
+      "words": [
+        "Römische Provinz",
+        "Rhône"
+      ],
+      "sources": [
+        {
+          "element": "Übergang aus der Provinz",
+          "tag": "fact",
+          "facts": [
+            "caesar-leaves-his-province"
+          ]
+        },
+        {
+          "element": "Sechs Legionen",
+          "tag": "reckoned",
+          "why": "Eine am Wall und fünf aus Italien"
+        },
+        {
+          "element": "Stelle des Übergangs",
+          "tag": "assumed",
+          "why": "Nicht überliefert. Das Bild sagt es"
+        },
+        {
+          "element": "Goldenes Licht",
+          "tag": "assumed",
+          "why": "Betont den Wendepunkt"
+        }
+      ]
+    },
+    {
+      "id": "fluss-saone",
+      "made_from": "873c777bf462",
+      "stage": "Saône",
+      "camera": {
+        "start": "7 km breit",
+        "end": "unverändert",
+        "why": "Steht still, so langsam wie der Fluss."
+      },
+      "happens": "Flöße und zusammengebundene Kähne pendeln über den trägen Fluss. Die meisten Wagen stehen schon drüben, das letzte Viertel wartet noch.",
+      "layers": [
+        "Grund",
+        "Volk und Wagen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Tageslicht, solange die Handlung nichts anderes verlangt"
+      },
+      "effects": [],
+      "words": [
+        "Zwanzig Tage",
+        "Saône"
+      ],
+      "sources": [
+        {
+          "element": "Zwanzig Tage, Flöße, Kähne",
+          "tag": "fact",
+          "facts": [
+            "saone-bridged-in-a-day"
+          ]
+        },
+        {
+          "element": "Drei Viertel drüben",
+          "tag": "fact",
+          "facts": [
+            "saone-attack-on-the-last-quarter"
+          ]
+        },
+        {
+          "element": "Stelle am Fluss",
+          "tag": "assumed",
+          "why": "Nicht überliefert. Das Bild sagt es"
+        }
+      ]
+    },
+    {
+      "id": "fluss-ueberfall",
+      "made_from": "e34b903159f5",
+      "stage": "Saône",
+      "camera": {
+        "start": "7 km breit",
+        "end": "unverändert",
+        "why": "Gleicher Blick wie eben. Beide Ufer bleiben im Bild."
+      },
+      "happens": "Drei Legionen kommen aus dem Dunkel und treffen auf das wartende Viertel. Wer kann, läuft in den Wald. Am anderen Ufer steht das übrige Volk und kann nichts tun. Noch steht kein Name im Bild.",
+      "layers": [
+        "Grund",
+        "Volk und Wagen",
+        "Banner, Seiten und Grenzen"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "Nacht",
+        "sure": "fact",
+        "facts": [
+          "saone-attack-on-the-last-quarter"
+        ]
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Drei Legionen, Aufbruch nach Mitternacht, Überfall, Flucht in die Wälder",
+          "tag": "fact",
+          "facts": [
+            "saone-attack-on-the-last-quarter"
+          ]
+        },
+        {
+          "element": "Dunkelheit beim Angriff",
+          "tag": "assumed",
+          "why": "Belegt ist nur der Aufbruch nach Mitternacht"
+        },
+        {
+          "element": "Lagerfeuer",
+          "tag": "invented",
+          "why": "Nur für das Bild"
+        }
+      ]
+    },
+    {
+      "id": "fluss-rache",
+      "made_from": "68062486c46f",
+      "stage": "Rückblick",
+      "camera": {
+        "start": "4 km breit",
+        "end": "Nah heran und wieder zurück, ein einziger Atemzug.",
+        "why": "Nah heran und wieder zurück, ein einziger Atemzug."
+      },
+      "happens": "Das Bild wird braun wie eine Erinnerung. Der Konsul fällt, römische Soldaten gehen gebückt unter dem Joch hindurch. Jetzt erscheint der Name: die Tiguriner. Dann sind wir wieder am Fluss.",
+      "layers": [
+        "Grund",
+        "Volk und Wagen",
+        "Banner, Seiten und Grenzen"
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "Tiefe Sonne",
+        "sure": "assumed",
+        "why": "Betont einen Wendepunkt"
+      },
+      "effects": [],
+      "words": [
+        "Die Tiguriner",
+        "Der Konsul",
+        "Das Joch"
+      ],
+      "sources": [
+        {
+          "element": "Konsul, Joch, Großvater des Schwiegervaters",
+          "tag": "fact",
+          "facts": [
+            "tigurini-and-the-old-defeat"
+          ]
+        },
+        {
+          "element": "Ort und Gelände",
+          "tag": "invented",
+          "why": "Wird nicht gezeigt. Das Bild sagt es"
+        },
+        {
+          "element": "Brauner Rand",
+          "tag": "invented",
+          "why": "Zeichen für einen Rückblick"
+        }
+      ]
+    },
+    {
+      "id": "fluss-labienus",
+      "made_from": "122f8832573b",
+      "stage": "Saône",
+      "camera": {
+        "start": "4.6 km breit",
+        "end": "Näher als vorhin.",
+        "why": "Nur das Banner wechselt."
+      },
+      "happens": "Derselbe Angriff noch einmal. Doch Caesars Banner wird dunkel, und neben ihm richtet sich das von Labienus auf.",
+      "layers": [
+        "Grund",
+        "Banner, Seiten und Grenzen"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "Nacht",
+        "sure": "fact",
+        "facts": [
+          "saone-attack-on-the-last-quarter"
+        ]
+      },
+      "effects": [],
+      "words": [
+        "Caesar, in seinem eigenen Buch",
+        "Labienus, bei Plutarch und Appian"
+      ],
+      "sources": [
+        {
+          "element": "Labienus als Sieger",
+          "tag": "fact",
+          "facts": [
+            "plutarch-labienus-at-the-saone",
+            "appian-labienus-at-the-saone"
+          ]
+        },
+        {
+          "element": "Caesars eigene Fassung",
+          "tag": "fact",
+          "facts": [
+            "saone-attack-on-the-last-quarter"
+          ]
+        },
+        {
+          "element": "Banner",
+          "tag": "invented",
+          "why": "Aussehen und Zeichen sind geraten"
+        }
+      ]
+    },
+    {
+      "id": "fluss-bruecke",
+      "made_from": "5a42bff38801",
+      "stage": "Saône",
+      "camera": {
+        "start": "7 km breit",
+        "end": "unverändert",
+        "why": "Steht still. Zwei Bewegungen laufen aufeinander zu."
+      },
+      "happens": "Eine Brücke wächst über den Fluss, und die Legionen marschieren hinüber. Aus dem Zug der Wagen löst sich eine kleine Gruppe mit einem alten Mann an der Spitze und kommt ihnen entgegen.",
+      "layers": [
+        "Grund",
+        "Volk und Wagen",
+        "Banner, Seiten und Grenzen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Tageslicht, solange die Handlung nichts anderes verlangt"
+      },
+      "effects": [],
+      "words": [
+        "Ein Tag, statt zwanzig",
+        "Divico"
+      ],
+      "sources": [
+        {
+          "element": "Brücke an einem Tag",
+          "tag": "fact",
+          "facts": [
+            "saone-bridged-in-a-day"
+          ]
+        },
+        {
+          "element": "Divico an der Spitze der Gesandten",
+          "tag": "fact",
+          "facts": [
+            "divico-offers-peace"
+          ]
+        },
+        {
+          "element": "Hohes Alter",
+          "tag": "reckoned",
+          "why": "Er führte schon den alten Krieg. Der Text sagt „wohl“"
+        },
+        {
+          "element": "Bauart der Brücke",
+          "tag": "invented",
+          "why": "Caesar beschreibt sie nicht"
+        }
+      ]
+    },
+    {
+      "id": "fluss-angebot",
+      "made_from": "eaf5212dd8ed",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "165 km breit",
+        "end": "unverändert",
+        "why": "Steht still. Das Licht ist das Angebot, die Reihe die Drohung."
+      },
+      "happens": "Divico steht vor Caesar. Im Westen leuchtet ein leeres Stück Land auf, und der Zug dreht sich dorthin. Dann erlischt es, und hinter Divico treten Krieger in eine Reihe.",
+      "layers": [
+        "Grund",
+        "Banner, Seiten und Grenzen",
+        "Volk und Wagen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Tageslicht, solange die Handlung nichts anderes verlangt"
+      },
+      "effects": [],
+      "words": [
+        "Sag uns, wohin"
+      ],
+      "sources": [
+        {
+          "element": "Angebot und Warnung",
+          "tag": "fact",
+          "facts": [
+            "divico-offers-peace",
+            "tigurini-and-the-old-defeat"
+          ]
+        },
+        {
+          "element": "Leuchtendes Land",
+          "tag": "invented",
+          "why": "Zeichen für das Angebot, kein Ort. Das Bild sagt es"
+        }
+      ]
+    },
+    {
+      "id": "fluss-geiseln",
+      "made_from": "1d8e5262061a",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "150 km breit",
+        "end": "unverändert",
+        "why": "Steht still, bis beide Züge laufen."
+      },
+      "happens": "Divico dreht sich um und geht. Der Wagenzug setzt sich in Bewegung, und mit Abstand folgt ihm die römische Kolonne.",
+      "layers": [
+        "Grund",
+        "Banner, Seiten und Grenzen",
+        "Volk und Wagen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Tageslicht, solange die Handlung nichts anderes verlangt"
+      },
+      "effects": [],
+      "words": [
+        "Geiseln?",
+        "Wir nehmen sie, wir geben keine"
+      ],
+      "sources": [
+        {
+          "element": "Forderung und Antwort",
+          "tag": "fact",
+          "facts": [
+            "divico-gives-no-hostages"
+          ]
+        },
+        {
+          "element": "Caesar folgt",
+          "tag": "fact",
+          "facts": [
+            "fifteen-days-behind-them"
+          ]
+        },
+        {
+          "element": "Sprechblase",
+          "tag": "fact",
+          "facts": [
+            "divico-gives-no-hostages"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brot-abstand",
+      "made_from": "27206413a31a",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "150 km breit",
+        "end": "unverändert",
+        "why": "Steht still. Die gleiche Lücke ist nur zu sehen, wenn sich sonst nichts bewegt."
+      },
+      "happens": "Eine große Reiterschar jagt den Wagen nach und wird von einer kleinen zurückgeworfen. Danach kriechen zwei Züge über das Land, und die Lücke zwischen ihnen bleibt immer gleich.",
+      "layers": [
+        "Grund",
+        "Volk und Wagen",
+        "Banner, Seiten und Grenzen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Tageslicht, solange die Handlung nichts anderes verlangt"
+      },
+      "effects": [],
+      "words": [
+        "500 gegen 4000, nach Caesar",
+        "Höchstens 9 km"
+      ],
+      "sources": [
+        {
+          "element": "Reitergefecht und Zahlen",
+          "tag": "fact",
+          "facts": [
+            "five-hundred-riders-beat-four-thousand"
+          ]
+        },
+        {
+          "element": "Fünfzehn Tage und Abstand",
+          "tag": "fact",
+          "facts": [
+            "fifteen-days-behind-them"
+          ]
+        },
+        {
+          "element": "Weg der beiden Züge",
+          "tag": "assumed",
+          "why": "Keine Quelle beschreibt ihn"
+        },
+        {
+          "element": "Lücke im Bild",
+          "tag": "reckoned",
+          "why": "Größer gezeichnet als neun Kilometer, damit man sie sieht"
+        },
+        {
+          "element": "9 Kilometer",
+          "tag": "reckoned",
+          "why": "Sechs römische Meilen"
+        }
+      ]
+    },
+    {
+      "id": "brot-schiffe",
+      "made_from": "04835945ec3a",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "150 km breit",
+        "end": "unverändert",
+        "why": "Steht still. Fluss und Züge laufen auseinander."
+      },
+      "happens": "Schiffe mit Getreide kommen die Saône herauf. Doch beide Züge biegen vom Fluss ab, und die Schiffe bleiben zurück. Die Felder am Weg sind noch grün.",
+      "layers": [
+        "Grund",
+        "Volk und Wagen",
+        "Brotzeichen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Tageslicht, solange die Handlung nichts anderes verlangt"
+      },
+      "effects": [],
+      "words": [
+        "Getreide (Balken, ohne Zahl)"
+      ],
+      "sources": [
+        {
+          "element": "Schiffe, unreifes Korn, Abkehr vom Fluss",
+          "tag": "fact",
+          "facts": [
+            "roman-grain-runs-short"
+          ]
+        },
+        {
+          "element": "Zahl der Schiffe",
+          "tag": "invented",
+          "why": "Keine Quelle nennt sie"
+        },
+        {
+          "element": "Lage der Felder",
+          "tag": "invented",
+          "why": "Nur für das Bild"
+        }
+      ]
+    },
+    {
+      "id": "brot-morgen",
+      "made_from": "704ca7cc1a82",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "150 km breit",
+        "end": "unverändert",
+        "why": "Steht still. Die Linie macht die Entdeckung."
+      },
+      "happens": "Die Straße zum römischen Lager bleibt leer, und der Balken sinkt. Eine rote Linie läuft vom fehlenden Getreide zu Dumnorix, und der steht mitten in Caesars eigener Reiterei. Diviciacus tritt vor ihn.",
+      "layers": [
+        "Grund",
+        "Banner, Seiten und Grenzen",
+        "Brotzeichen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Tageslicht, solange die Handlung nichts anderes verlangt"
+      },
+      "effects": [],
+      "words": [
+        "Getreide",
+        "Dumnorix",
+        "Diviciacus",
+        "Bibracte"
+      ],
+      "sources": [
+        {
+          "element": "Vertröstung",
+          "tag": "fact",
+          "facts": [
+            "roman-grain-runs-short"
+          ]
+        },
+        {
+          "element": "Dumnorix hält das Getreide zurück, führt die Reiter",
+          "tag": "fact",
+          "facts": [
+            "dumnorix-holds-back-the-grain"
+          ]
+        },
+        {
+          "element": "Bitte des Bruders",
+          "tag": "fact",
+          "facts": [
+            "caesar-spares-dumnorix"
+          ]
+        },
+        {
+          "element": "Straße von Bibracte",
+          "tag": "invented",
+          "why": "Caesar sagt nicht, woher das Getreide kommen sollte"
+        }
+      ]
+    },
+    {
+      "id": "brot-berg",
+      "made_from": "954673a5c3b3",
+      "stage": "Berg",
+      "camera": {
+        "start": "7.6 km breit",
+        "end": "Hebt sich vom Lager zum Gipfel.",
+        "why": "Hebt sich vom Lager zum Gipfel."
+      },
+      "happens": "Im Abendlicht liegt das Lager der Helvetier am Fuß eines Berges. Der Gipfel ist leer. Ein Weg leuchtet auf, der von hinten hinaufführt.",
+      "layers": [
+        "Grund",
+        "Volk und Wagen"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abendlicht",
+        "sure": "assumed",
+        "why": "Das Licht sinkt mit der Stimmung"
+      },
+      "effects": [],
+      "words": [
+        "Acht Meilen, bis zum Lager"
+      ],
+      "sources": [
+        {
+          "element": "Lager, Berg, acht Meilen",
+          "tag": "fact",
+          "facts": [
+            "labienus-takes-the-hill"
+          ]
+        },
+        {
+          "element": "Gelände",
+          "tag": "invented",
+          "why": "Kein Buch nennt den Berg. Das Bild sagt es"
+        },
+        {
+          "element": "Abend",
+          "tag": "assumed",
+          "why": "Der Aufbruch folgt nach Mitternacht"
+        }
+      ]
+    },
+    {
+      "id": "berg-plan",
+      "made_from": "4c9b93498822",
+      "stage": "Berg",
+      "camera": {
+        "start": "7.6 km breit",
+        "end": "unverändert",
+        "why": "Steht still. Der Zuschauer sieht beide Arme der Zange, das Lager sieht keinen."
+      },
+      "happens": "Labienus steigt mit zwei Legionen auf den Gipfel. Erst später setzt sich unten Caesars Kolonne in Bewegung, mit Considius ein Stück voraus. Die Lagerfeuer brennen ruhig weiter.",
+      "layers": [
+        "Grund",
+        "Banner, Seiten und Grenzen",
+        "Volk und Wagen"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "Nacht",
+        "sure": "fact",
+        "facts": [
+          "labienus-takes-the-hill"
+        ]
+      },
+      "effects": [],
+      "words": [
+        "Labienus",
+        "Caesar",
+        "Considius"
+      ],
+      "sources": [
+        {
+          "element": "Zeiten, zwei Legionen, Befehl",
+          "tag": "fact",
+          "facts": [
+            "labienus-takes-the-hill"
+          ]
+        },
+        {
+          "element": "Considius voraus",
+          "tag": "fact",
+          "facts": [
+            "considius-false-report"
+          ]
+        },
+        {
+          "element": "Weg hinauf",
+          "tag": "invented",
+          "why": "Belegt sind nur Führer, die ihn kannten"
+        },
+        {
+          "element": "Gelände",
+          "tag": "invented",
+          "why": "Das Bild sagt es"
+        }
+      ]
+    },
+    {
+      "id": "berg-licht",
+      "made_from": "dec9cd57d243",
+      "stage": "Berg",
+      "camera": {
+        "start": "7.6 km breit",
+        "end": "unverändert",
+        "why": "Steht still und wartet. Eine stille Sekunde ohne Stimme."
+      },
+      "happens": "Die Sonne kommt. Auf dem Gipfel stehen Legionen, auf der Straße stehen Legionen, dazwischen schläft das Lager. Zwei gestrichelte Pfeile zeigen den Schlag, der jetzt kommen soll.",
+      "layers": [
+        "Grund",
+        "Banner, Seiten und Grenzen",
+        "Volk und Wagen"
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "Tiefe Sonne",
+        "sure": "fact",
+        "facts": [
+          "labienus-takes-the-hill"
+        ]
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Erstes Licht, Labienus oben, anderthalb Meilen, nichts bemerkt",
+          "tag": "fact",
+          "facts": [
+            "labienus-takes-the-hill"
+          ]
+        },
+        {
+          "element": "Vier Legionen bei Caesar",
+          "tag": "reckoned",
+          "why": "Sechs Legionen, zwei davon oben"
+        },
+        {
+          "element": "Pfeile",
+          "tag": "reckoned",
+          "why": "Plan nach Caesars Befehl, deshalb gestrichelt"
+        }
+      ]
+    },
+    {
+      "id": "berg-considius",
+      "made_from": "78a0833c4f51",
+      "stage": "Berg",
+      "camera": {
+        "start": "7.6 km breit",
+        "end": "unverändert",
+        "why": "Steht still. Der Zuschauer weiß es besser als Caesar: Oben wehen römische Zeichen."
+      },
+      "happens": "Considius jagt zurück. Caesars Heer schwenkt auf einen Hügel und stellt sich auf. Oben rührt sich Labienus nicht. Unten rollen die Wagen aus dem Lager davon.",
+      "layers": [
+        "Grund",
+        "Banner, Seiten und Grenzen",
+        "Volk und Wagen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "fact",
+        "facts": [
+          "considius-false-report"
+        ]
+      },
+      "effects": [],
+      "words": [
+        "Der Feind ist oben!"
+      ],
+      "sources": [
+        {
+          "element": "Meldung, Ausweichen, Warten, Abzug",
+          "tag": "fact",
+          "facts": [
+            "considius-false-report"
+          ]
+        },
+        {
+          "element": "Sprechblase",
+          "tag": "fact",
+          "facts": [
+            "considius-false-report"
+          ]
+        },
+        {
+          "element": "Lage des Hügels",
+          "tag": "invented",
+          "why": "Beispielgelände"
+        }
+      ]
+    },
+    {
+      "id": "berg-wahrheit",
+      "made_from": "13f12d9e9054",
+      "stage": "Berg",
+      "camera": {
+        "start": "7.6 km breit",
+        "end": "Zieht langsam zurück, bis die Lücke zwischen beiden das Bild füllt.",
+        "why": "Zieht langsam zurück, bis die Lücke zwischen beiden das Bild füllt."
+      },
+      "happens": "Der Lagerplatz ist leer und raucht noch. Eine Linie geht endlich von Caesar zum Gipfel hinauf. Dann bleibt das Licht auf zwei Stellen stehen: hier das haltende Heer, dort allein die zwei Legionen.",
+      "layers": [
+        "Grund",
+        "Banner, Seiten und Grenzen"
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "Tiefe Sonne",
+        "sure": "assumed",
+        "why": "Betont einen Wendepunkt"
+      },
+      "effects": [],
+      "words": [
+        "verlassen",
+        "allein"
+      ],
+      "sources": [
+        {
+          "element": "Späte Aufklärung",
+          "tag": "fact",
+          "facts": [
+            "considius-false-report"
+          ]
+        },
+        {
+          "element": "Caesars Anteil, ungeschützte Legionen",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-caesar-shares-the-blame"
+          ]
+        },
+        {
+          "element": "Rauch im leeren Lager",
+          "tag": "invented",
+          "why": "Nur für das Bild"
+        },
+        {
+          "element": "Spätes Licht",
+          "tag": "fact",
+          "facts": [
+            "considius-false-report"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "berg-brot",
+      "made_from": "d72e6339bcfe",
+      "stage": "Berg",
+      "camera": {
+        "start": "4.2 km breit",
+        "end": "Nah am Lager.",
+        "why": "Kurz, eine einzige Aussage."
+      },
+      "happens": "Ein kleiner Haufen Säcke wird aus dem Lager getragen. Der Balken fällt auf einen schmalen Rest.",
+      "layers": [
+        "Grund",
+        "Brotzeichen",
+        "Banner, Seiten und Grenzen"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abendlicht",
+        "sure": "assumed",
+        "why": "Das Licht sinkt mit der Stimmung"
+      },
+      "effects": [],
+      "words": [
+        "Getreide, noch zwei Tage"
+      ],
+      "sources": [
+        {
+          "element": "Zwei Tage",
+          "tag": "fact",
+          "facts": [
+            "two-days-of-bread-left"
+          ]
+        },
+        {
+          "element": "Säcke und Lager",
+          "tag": "invented",
+          "why": "Nur für das Bild"
+        }
+      ]
+    },
+    {
+      "id": "wende-wahl",
+      "made_from": "b3e43da84da1",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "94 km breit",
+        "end": "unverändert",
+        "why": "Steht still. Der einzige Stillstand der Kolonne im ganzen Film."
+      },
+      "happens": "Die Kolonne steht an einer Gabelung. Links ziehen die Wagen davon, rechts leuchtet der Weg nach Bibracte. Eine stille Sekunde, dann schwenkt die Spitze nach Bibracte.",
+      "layers": [
+        "Grund",
+        "Volk und Wagen",
+        "Banner, Seiten und Grenzen",
+        "Brotzeichen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Tageslicht, solange die Handlung nichts anderes verlangt"
+      },
+      "effects": [],
+      "words": [
+        "18 Meilen, bis Bibracte",
+        "Getreide"
+      ],
+      "sources": [
+        {
+          "element": "Entfernung, Bibracte, Entscheidung",
+          "tag": "fact",
+          "facts": [
+            "two-days-of-bread-left"
+          ]
+        },
+        {
+          "element": "Verfolgung bis hierher",
+          "tag": "fact",
+          "facts": [
+            "fifteen-days-behind-them"
+          ]
+        },
+        {
+          "element": "Punkt der Gabelung",
+          "tag": "assumed",
+          "why": "Geschätzt. Das Bild sagt es"
+        }
+      ]
+    },
+    {
+      "id": "wende-verrat",
+      "made_from": "83025a214f81",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "80 km breit",
+        "end": "unverändert",
+        "why": "Steht still. Die Umkehr füllt das Bild."
+      },
+      "happens": "Drei kleine Figuren lösen sich von den Römern und laufen zu den Wagen. Deren Spitze hält an, dreht in weitem Bogen und kommt zurück.",
+      "layers": [
+        "Grund",
+        "Volk und Wagen",
+        "Banner, Seiten und Grenzen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Tageslicht, solange die Handlung nichts anderes verlangt"
+      },
+      "effects": [],
+      "words": [
+        "Entlaufene"
+      ],
+      "sources": [
+        {
+          "element": "Entlaufene, geänderter Plan, Umkehr",
+          "tag": "fact",
+          "facts": [
+            "helvetii-turn-and-follow"
+          ]
+        },
+        {
+          "element": "Zahl der Entlaufenen",
+          "tag": "invented",
+          "why": "Keine Quelle nennt sie"
+        }
+      ]
+    },
+    {
+      "id": "wende-einsatz",
+      "made_from": "ef283c82282b",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "330 km breit",
+        "end": "unverändert",
+        "why": "Steht still und weit, damit der Rückweg der Helvetier ganz zu sehen ist."
+      },
+      "happens": "Hinter den Römern liegt der Weg nach Bibracte. Hinter den Helvetiern stehen ihre Wagen mit den Familien, und weit im Osten liegt schwarz das verbrannte Land.",
+      "layers": [
+        "Grund",
+        "Banner, Seiten und Grenzen",
+        "Volk und Wagen"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abendlicht",
+        "sure": "assumed",
+        "why": "Das Licht sinkt mit der Stimmung"
+      },
+      "effects": [],
+      "words": [
+        "Bibracte",
+        "Verbranntes Land"
+      ],
+      "sources": [
+        {
+          "element": "Römer außerhalb der Provinz, zwei neue Legionen",
+          "tag": "fact",
+          "facts": [
+            "caesar-leaves-his-province",
+            "roman-line-on-the-slope"
+          ]
+        },
+        {
+          "element": "Verbrannte Häuser",
+          "tag": "fact",
+          "facts": [
+            "helvetii-burn-their-homes"
+          ]
+        },
+        {
+          "element": "Familien an den Wagen",
+          "tag": "fact",
+          "facts": [
+            "plutarch-women-and-children-at-the-wagons"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wende-jaeger",
+      "made_from": "3c47eda5b796",
+      "stage": "Schlachtfeld",
+      "camera": {
+        "start": "5.6 km breit",
+        "end": "Gleitet von der Spitze der Kolonne zu ihrem Ende, dorthin, wo es gefährlich wird.",
+        "why": "Gleitet von der Spitze der Kolonne zu ihrem Ende, dorthin, wo es gefährlich wird."
+      },
+      "happens": "Krieger und Reiter stoßen auf das Ende der römischen Kolonne. Hinter ihnen rollen alle Wagen heran.",
+      "layers": [
+        "Grund",
+        "Volk und Wagen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Tageslicht, solange die Handlung nichts anderes verlangt"
+      },
+      "effects": [],
+      "words": [
+        "Nachhut"
+      ],
+      "sources": [
+        {
+          "element": "Angriff auf die Nachhut",
+          "tag": "fact",
+          "facts": [
+            "helvetii-turn-and-follow"
+          ]
+        },
+        {
+          "element": "Wagen folgen",
+          "tag": "fact",
+          "facts": [
+            "roman-line-on-the-slope"
+          ]
+        },
+        {
+          "element": "Ort",
+          "tag": "assumed",
+          "facts": [
+            "landmark-battlefield-near-toulon"
+          ],
+          "why": "Vermuteter Ort nordwestlich von Toulon-sur-Arroux; das Bild sagt „vermutlich“"
+        },
+        {
+          "element": "Richtung des Angriffs",
+          "tag": "invented",
+          "why": "Kein Schriftsteller nennt sie"
+        }
+      ]
+    },
+    {
+      "id": "wende-plan-caesar",
+      "made_from": "11d21f4c83b7",
+      "stage": "Schlachtfeld",
+      "camera": {
+        "start": "5.2 km breit",
+        "end": "unverändert",
+        "why": "Steht still. Schritt für Schritt baut sich der Plan auf."
+      },
+      "happens": "Die Reiter gehen nach vorn. Vier Legionen ziehen sich am Hang in drei Linien auseinander, zwei weitere füllen oben den Kamm um das Gepäck.",
+      "layers": [
+        "Grund",
+        "Banner, Seiten und Grenzen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "fact",
+        "facts": [
+          "battle-until-deep-night"
+        ]
+      },
+      "effects": [],
+      "words": [
+        "Vier alte Legionen",
+        "Zwei neue",
+        "Gepäck"
+      ],
+      "sources": [
+        {
+          "element": "Aufstellung",
+          "tag": "fact",
+          "facts": [
+            "roman-line-on-the-slope"
+          ]
+        },
+        {
+          "element": "Misstrauen gegen die neuen",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-new-legions-not-yet-trusted"
+          ]
+        },
+        {
+          "element": "Hügel und Richtung",
+          "tag": "assumed",
+          "why": "Ort vermutet, Hang unsere Wahl. Das Bild sagt es"
+        }
+      ]
+    },
+    {
+      "id": "wende-plan-helvetier",
+      "made_from": "8a933356e511",
+      "stage": "Schlachtfeld",
+      "camera": {
+        "start": "5.2 km breit",
+        "end": "unverändert",
+        "why": "Derselbe Blick, jetzt von der anderen Seite des Bildes her gefüllt."
+      },
+      "happens": "Gegenüber fahren die Wagen zu einem Ring zusammen. Caesars Reiter werden zur Seite gedrängt. Eine dichte Masse schließt sich und steigt den Hang hinauf.",
+      "layers": [
+        "Grund",
+        "Volk und Wagen",
+        "Banner, Seiten und Grenzen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "fact",
+        "facts": [
+          "battle-until-deep-night"
+        ]
+      },
+      "effects": [],
+      "words": [
+        "Wagen"
+      ],
+      "sources": [
+        {
+          "element": "Wagen an einem Ort, dichte Reihe, Reiter geworfen",
+          "tag": "fact",
+          "facts": [
+            "roman-line-on-the-slope"
+          ]
+        },
+        {
+          "element": "Halbkreis der Wagen",
+          "tag": "invented",
+          "why": "Caesar sagt nur, dass sie an einem Ort standen"
+        },
+        {
+          "element": "Familien bei den Wagen",
+          "tag": "fact",
+          "facts": [
+            "plutarch-women-and-children-at-the-wagons"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wende-pferd",
+      "made_from": "5171ef04a075",
+      "stage": "Schlachtfeld",
+      "camera": {
+        "start": "4 km breit",
+        "end": "So nah wie erlaubt.",
+        "why": "Eine stille Geste vor dem Lärm."
+      },
+      "happens": "Zuerst wird Caesars Pferd über den Kamm geführt, dann alle anderen. Caesars Banner bleibt vorn bei den Männern.",
+      "layers": [
+        "Grund",
+        "Banner, Seiten und Grenzen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "fact",
+        "facts": [
+          "battle-until-deep-night"
+        ]
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Pferde weggeschickt",
+          "tag": "fact",
+          "facts": [
+            "caesar-sends-the-horses-away"
+          ]
+        },
+        {
+          "element": "Zahl der Pferde",
+          "tag": "invented",
+          "why": "Einige stehen für alle"
+        }
+      ]
+    },
+    {
+      "id": "hang-speere",
+      "made_from": "74403d5dc381",
+      "stage": "Schlachtfeld",
+      "camera": {
+        "start": "4 km breit",
+        "end": "Fährt mit den Speeren den Hang hinunter.",
+        "why": "Fährt mit den Speeren den Hang hinunter."
+      },
+      "happens": "Ein Schwarm Speere fliegt hangabwärts in die dichte Reihe. Schilde hängen paarweise zusammen. Männer schütteln den Arm und lassen den Schild fallen. In der Reihe öffnen sich Lücken.",
+      "layers": [
+        "Grund",
+        "Geschosse"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "fact",
+        "facts": [
+          "battle-until-deep-night"
+        ]
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Speere von oben, geheftete Schilde, verbogenes Eisen",
+          "tag": "fact",
+          "facts": [
+            "javelins-pin-the-shields"
+          ]
+        },
+        {
+          "element": "Schilde im Bild",
+          "tag": "invented",
+          "why": "Sind erst zu sehen, wenn die Truppen Schilde tragen"
+        }
+      ]
+    },
+    {
+      "id": "hang-schwerter",
+      "made_from": "3bd995127990",
+      "stage": "Schlachtfeld",
+      "camera": {
+        "start": "5.2 km breit",
+        "end": "Geht mit den Legionen hangabwärts.",
+        "why": "So merkt man erst spät, wie weit sie von oben weg sind."
+      },
+      "happens": "Die Reihe zerbricht. Die Römer laufen in die Lücken, der Hang hinter ihnen wird leer. Die Helvetier weichen auf die Anhöhe gegenüber.",
+      "layers": [
+        "Grund",
+        "Volk und Wagen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "fact",
+        "facts": [
+          "battle-until-deep-night"
+        ]
+      },
+      "effects": [],
+      "words": [
+        "Anhöhe"
+      ],
+      "sources": [
+        {
+          "element": "Zusammenbruch, Schwerter",
+          "tag": "fact",
+          "facts": [
+            "javelins-pin-the-shields"
+          ]
+        },
+        {
+          "element": "Rückzug auf eine Anhöhe, eine Meile",
+          "tag": "fact",
+          "facts": [
+            "boii-and-tulingi-in-the-flank"
+          ]
+        },
+        {
+          "element": "Welche Anhöhe",
+          "tag": "assumed",
+          "why": "Passender Hügel im vermuteten Gelände"
+        }
+      ]
+    },
+    {
+      "id": "hang-flanke",
+      "made_from": "e438a1c2a411",
+      "stage": "Schlachtfeld",
+      "camera": {
+        "start": "5.2 km breit",
+        "end": "Schwenkt kurz auf die leere Straße, bevor dort jemand auftaucht.",
+        "why": "Schwenkt kurz auf die leere Straße, bevor dort jemand auftaucht."
+      },
+      "happens": "Von unten kommt eine frische Masse ins Bild, die vorher nirgends zu sehen war. Ohne zu halten läuft sie den Römern in die Seite und beginnt, sich um sie zu legen.",
+      "layers": [
+        "Grund",
+        "Volk und Wagen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "fact",
+        "facts": [
+          "battle-until-deep-night"
+        ]
+      },
+      "effects": [],
+      "words": [
+        "Boier und Tulinger"
+      ],
+      "sources": [
+        {
+          "element": "Angriff aus dem Marsch, offene Seite",
+          "tag": "fact",
+          "facts": [
+            "boii-and-tulingi-in-the-flank"
+          ]
+        },
+        {
+          "element": "Seite im Bild",
+          "tag": "reckoned",
+          "why": "Offen ist die rechte Seite der Römer, hier im Süden"
+        }
+      ]
+    },
+    {
+      "id": "hang-zwei",
+      "made_from": "628f87ce46bb",
+      "stage": "Schlachtfeld",
+      "camera": {
+        "start": "5.2 km breit",
+        "end": "unverändert",
+        "why": "Steht still und hoch. Die Drehung der dritten Linie ist der Wendepunkt der Schlacht."
+      },
+      "happens": "Auch die Helvetier kommen wieder von der Anhöhe herunter. Das römische Heer teilt sich: Zwei Linien halten nach vorn, die dritte löst sich und dreht sich zur Seite.",
+      "layers": [
+        "Grund"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "fact",
+        "facts": [
+          "battle-until-deep-night"
+        ]
+      },
+      "effects": [],
+      "words": [
+        "Erste und zweite Linie",
+        "Dritte Linie",
+        "Boier und Tulinger"
+      ],
+      "sources": [
+        {
+          "element": "Zwei Fronten, dritte Linie schwenkt",
+          "tag": "fact",
+          "facts": [
+            "boii-and-tulingi-in-the-flank"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hang-abend",
+      "made_from": "097181c26a4b",
+      "stage": "Schlachtfeld",
+      "camera": {
+        "start": "5.6 km breit",
+        "end": "Zieht langsam auf, bis der stille Kamm mit im Bild ist.",
+        "why": "Zieht langsam auf, bis der stille Kamm mit im Bild ist."
+      },
+      "happens": "Das Licht sinkt über zwei Kämpfen zugleich. Die Reihen werden dünner, doch keine weicht. Oben auf dem Kamm stehen die beiden neuen Legionen und rühren sich nicht.",
+      "layers": [
+        "Grund"
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "Tiefe Sonne",
+        "sure": "fact",
+        "facts": [
+          "battle-until-deep-night"
+        ]
+      },
+      "effects": [],
+      "words": [
+        "Mittag bis Abend",
+        "Zwei neue Legionen"
+      ],
+      "sources": [
+        {
+          "element": "Dauer, niemand flieht",
+          "tag": "fact",
+          "facts": [
+            "battle-until-deep-night"
+          ]
+        },
+        {
+          "element": "Neue Legionen auf dem Kamm",
+          "tag": "fact",
+          "facts": [
+            "roman-line-on-the-slope"
+          ]
+        },
+        {
+          "element": "Stillstand der neuen Legionen",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-new-legions-only-watched"
+          ]
+        },
+        {
+          "element": "Dünnere Reihen",
+          "tag": "invented",
+          "why": "Keine gezählten Verluste"
+        }
+      ]
+    },
+    {
+      "id": "hang-weichen",
+      "made_from": "72fd63a81a6d",
+      "stage": "Schlachtfeld",
+      "camera": {
+        "start": "5.2 km breit",
+        "end": "Folgt der zweiten Gruppe zu den Wagen und nimmt uns in die Nacht mit.",
+        "why": "Folgt der zweiten Gruppe zu den Wagen und nimmt uns in die Nacht mit."
+      },
+      "happens": "Die beiden Massen treiben auseinander, die eine die Anhöhe hinauf, die andere zu den Wagen.",
+      "layers": [
+        "Grund",
+        "Volk und Wagen"
+      ],
+      "time": {
+        "light": "burning",
+        "hour": "Glühender Abendhimmel",
+        "sure": "fact",
+        "facts": [
+          "battle-until-deep-night"
+        ]
+      },
+      "effects": [],
+      "words": [
+        "Anhöhe",
+        "Wagen"
+      ],
+      "sources": [
+        {
+          "element": "Rückzug in zwei Richtungen",
+          "tag": "fact",
+          "facts": [
+            "battle-until-deep-night"
+          ]
+        },
+        {
+          "element": "Wer wohin ging",
+          "tag": "fact",
+          "facts": [
+            "battle-until-deep-night"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wagen-wall",
+      "made_from": "2e875bdd8a0e",
+      "stage": "Schlachtfeld",
+      "camera": {
+        "start": "4 km breit",
+        "end": "Bleibt vor den Wagen, auf der Seite der Angreifer.",
+        "why": "Bleibt vor den Wagen, auf der Seite der Angreifer."
+      },
+      "happens": "Die Wagen stehen wie ein Wall im Dunkeln. Von oben und zwischen den Rädern kommen Speere. Die Römer laufen an, weichen, laufen wieder an. Endlich sind sie drin, und zwei Gefangene werden weggeführt.",
+      "layers": [
+        "Grund",
+        "Volk und Wagen",
+        "Geschosse",
+        "Banner, Seiten und Grenzen"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "Nacht",
+        "sure": "fact",
+        "facts": [
+          "battle-until-deep-night"
+        ]
+      },
+      "effects": [],
+      "words": [],
+      "sources": [
+        {
+          "element": "Wagenwall, Speere, Kampf bis tief in die Nacht, Gefangene",
+          "tag": "fact",
+          "facts": [
+            "battle-until-deep-night"
+          ]
+        },
+        {
+          "element": "Orgetorix",
+          "tag": "fact",
+          "facts": [
+            "orgetorix-dies-before-the-march",
+            "helvetii-shut-in"
+          ]
+        },
+        {
+          "element": "Feuer",
+          "tag": "invented",
+          "why": "Damit man in der Nacht etwas sieht"
+        }
+      ]
+    },
+    {
+      "id": "wagen-familien",
+      "made_from": "4c26138bb399",
+      "stage": "Schlachtfeld",
+      "camera": {
+        "start": "4 km breit",
+        "end": "unverändert",
+        "why": "Steht still. Keine Effekte, kein Zoom."
+      },
+      "happens": "Zwischen den Männern stehen kleinere Figuren auf den Wagen. Ein Licht nach dem anderen geht aus. Niemand wird fallend gezeigt.",
+      "layers": [
+        "Grund",
+        "Volk und Wagen"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "Nacht",
+        "sure": "fact",
+        "facts": [
+          "plutarch-women-and-children-at-the-wagons"
+        ]
+      },
+      "effects": [],
+      "words": [
+        "Bei Plutarch"
+      ],
+      "sources": [
+        {
+          "element": "Frauen und Kinder kämpfen und sterben",
+          "tag": "fact",
+          "facts": [
+            "plutarch-women-and-children-at-the-wagons"
+          ]
+        },
+        {
+          "element": "Erlöschende Lichter",
+          "tag": "invented",
+          "why": "Zeichen für die Toten"
+        }
+      ]
+    },
+    {
+      "id": "wagen-schweigen",
+      "made_from": "c6b8bdf5bdae",
+      "stage": "Schlachtfeld",
+      "camera": {
+        "start": "4 km breit",
+        "end": "Gleitet über die Gräber.",
+        "why": "Lange Pause vor dem nächsten Satz."
+      },
+      "happens": "Morgen. Zerbrochene Wagen, dazwischen Rauch. Reihe um Reihe wird ein Grab ausgehoben. Das Lager bleibt stehen.",
+      "layers": [
+        "Grund",
+        "Volk und Wagen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Tageslicht, solange die Handlung nichts anderes verlangt"
+      },
+      "effects": [],
+      "words": [
+        "Drei Tage"
+      ],
+      "sources": [
+        {
+          "element": "Drei Tage für Wunden und Tote",
+          "tag": "fact",
+          "facts": [
+            "caesar-on-the-night-of-the-wagons"
+          ]
+        },
+        {
+          "element": "Zahl der Gräber",
+          "tag": "invented",
+          "why": "Caesar nennt keine Zahl"
+        },
+        {
+          "element": "Gräben mit Asche und Knochen",
+          "tag": "fact",
+          "facts": [
+            "landmark-finds-on-the-battlefield"
+          ]
+        },
+        {
+          "element": "Einzelne Gräber im Bild",
+          "tag": "invented",
+          "why": "Gefunden wurden mehrere Gräben mit Verbranntem. So soll es der Film zeigen"
+        }
+      ]
+    },
+    {
+      "id": "wagen-ueberlebende",
+      "made_from": "a9cf7a7595ab",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "150 km breit",
+        "end": "unverändert",
+        "why": "Steht still. Der Zug braucht das ganze Bild."
+      },
+      "happens": "Ein langer Zug von Menschen, ohne Wagen, geht durch die Nacht nach Norden. Hinter ihm verglimmt das Schlachtfeld.",
+      "layers": [
+        "Grund",
+        "Volk und Wagen"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "Nacht",
+        "sure": "fact",
+        "facts": [
+          "survivors-march-through-the-night"
+        ]
+      },
+      "effects": [],
+      "words": [
+        "130 000, nach Caesar",
+        "Schlachtfeld"
+      ],
+      "sources": [
+        {
+          "element": "Zahl, Marsch durch die Nacht",
+          "tag": "fact",
+          "facts": [
+            "survivors-march-through-the-night"
+          ]
+        },
+        {
+          "element": "Richtung Norden",
+          "tag": "reckoned",
+          "why": "Am vierten Tag sind sie bei den Lingonen"
+        },
+        {
+          "element": "Genauer Weg",
+          "tag": "invented",
+          "why": "Nicht überliefert"
+        }
+      ]
+    },
+    {
+      "id": "liste-ergeben",
+      "made_from": "0193d5f79d97",
+      "stage": "Übergabe",
+      "camera": {
+        "start": "4 km breit",
+        "end": "Der Aufbau spiegelt Divicos Auftritt, nur steht jetzt niemand mehr aufrecht.",
+        "why": "Der Aufbau spiegelt Divicos Auftritt, nur steht jetzt niemand mehr aufrecht."
+      },
+      "happens": "Gesandte knien vor Caesar. Waffen türmen sich auf. Dann gehen Menschen einzeln zu ihm hinüber: die Geiseln, die Divico verweigert hat.",
+      "layers": [
+        "Grund",
+        "Volk und Wagen",
+        "Banner, Seiten und Grenzen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Tageslicht, solange die Handlung nichts anderes verlangt"
+      },
+      "effects": [],
+      "words": [
+        "Geiseln",
+        "Waffen"
+      ],
+      "sources": [
+        {
+          "element": "Bitte, Waffen, Geiseln",
+          "tag": "fact",
+          "facts": [
+            "helvetii-surrender"
+          ]
+        },
+        {
+          "element": "Vergleich mit Divico",
+          "tag": "fact",
+          "facts": [
+            "divico-gives-no-hostages"
+          ]
+        },
+        {
+          "element": "Ort",
+          "tag": "invented",
+          "why": "Nicht genau bekannt. Das Bild sagt es"
+        }
+      ]
+    },
+    {
+      "id": "liste-namen",
+      "made_from": "a1746ec7d03e",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "330 km breit",
+        "end": "unverändert",
+        "why": "Steht still. Abweichung vom Skript: Dort schrumpft eine einzige Menge zweimal. Das sähe aus wie Tote, dabei sind es drei verschiedene Angaben."
+      },
+      "happens": "Tafeln mit Namen klappen auf. Daneben stehen drei Mengen, eine für jeden Schriftsteller. Rechts, hinter einem Strich, die kleine Menge, die heimkehrt. Dann wird aus der ersten Menge ein Heer aus Bewaffneten, bis Kinder, Alte und Frauen neben ihnen wieder auftauchen.",
+      "layers": [
+        "Grund"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abendlicht",
+        "sure": "assumed",
+        "why": "Das Licht sinkt mit der Stimmung"
+      },
+      "effects": [],
+      "words": [
+        "368 000 Caesar",
+        "300 000 Plutarch",
+        "200 000 Appian",
+        "110 000 kehren heim",
+        "Ein Volk oder Söldner?",
+        "92 000 können Waffen tragen"
+      ],
+      "sources": [
+        {
+          "element": "Listen und Caesars Zahlen",
+          "tag": "fact",
+          "facts": [
+            "caesar-368000-on-the-lists"
+          ]
+        },
+        {
+          "element": "Plutarchs Zahl",
+          "tag": "fact",
+          "facts": [
+            "plutarch-300000-helvetii"
+          ]
+        },
+        {
+          "element": "Appians Zahl",
+          "tag": "fact",
+          "facts": [
+            "appian-200000-helvetii"
+          ]
+        },
+        {
+          "element": "Heimkehrer",
+          "tag": "fact",
+          "facts": [
+            "caesar-110000-went-home"
+          ]
+        },
+        {
+          "element": "Söldner",
+          "tag": "fact",
+          "facts": [
+            "landmark-walser-mercenaries-not-a-people"
+          ]
+        },
+        {
+          "element": "Größe der Mengen",
+          "tag": "reckoned",
+          "why": "Eine Figur für 1000 Menschen"
+        }
+      ]
+    },
+    {
+      "id": "liste-fehlen",
+      "made_from": "d60a5b1f80ff",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "330 km breit",
+        "end": "unverändert",
+        "why": "Steht still. Das Verschwinden bekommt eine Pause."
+      },
+      "happens": "Bei den Häduern gehen kleine Lichter an: Die Boier bleiben. Im Norden läuft eine Gruppe auf den Rhein zu, wird zurückgeholt und ist dann nicht mehr da. Die Stelle bleibt leer.",
+      "layers": [
+        "Grund",
+        "Banner, Seiten und Grenzen",
+        "Volk und Wagen"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abendlicht",
+        "sure": "assumed",
+        "why": "Das Licht sinkt mit der Stimmung"
+      },
+      "effects": [],
+      "words": [
+        "Boier",
+        "6000",
+        "Häduer"
+      ],
+      "sources": [
+        {
+          "element": "Boier bei den Häduern",
+          "tag": "fact",
+          "facts": [
+            "boii-stay-with-the-aedui"
+          ]
+        },
+        {
+          "element": "Sechstausend, Flucht, Rückkehr",
+          "tag": "fact",
+          "facts": [
+            "six-thousand-flee-by-night"
+          ]
+        },
+        {
+          "element": "Lage der Dörfer und Fluchtweg",
+          "tag": "invented",
+          "why": "Nicht überliefert"
+        },
+        {
+          "element": "Leere Stelle",
+          "tag": "reckoned",
+          "why": "Caesar sagt nur „als Feinde“. Das Bild deutet nichts hinein"
+        }
+      ]
+    },
+    {
+      "id": "liste-aufbau",
+      "made_from": "c4fd63103287",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "270 km breit",
+        "end": "Genau der Ausschnitt der ersten Einstellung.",
+        "why": "Genau der Ausschnitt der ersten Einstellung."
+      },
+      "happens": "Wir sind wieder im Bild vom Anfang, nur ist jetzt alles schwarz. Menschen kommen an, der erste Balken steht. Drüben am Rhein tauchen fremde Gestalten auf.",
+      "layers": [
+        "Grund",
+        "Volk und Wagen"
+      ],
+      "time": {
+        "light": "day",
+        "hour": "Tag",
+        "sure": "assumed",
+        "why": "Tageslicht, solange die Handlung nichts anderes verlangt"
+      },
+      "effects": [],
+      "words": [
+        "Germanen",
+        "Rhein"
+      ],
+      "sources": [
+        {
+          "element": "Rückkehr und Wiederaufbau",
+          "tag": "fact",
+          "facts": [
+            "sent-home-to-rebuild"
+          ]
+        },
+        {
+          "element": "Verbrannte Orte",
+          "tag": "fact",
+          "facts": [
+            "helvetii-burn-their-homes"
+          ]
+        },
+        {
+          "element": "Germanen am Ufer",
+          "tag": "reckoned",
+          "why": "Zeigt Caesars Befürchtung, kein Ereignis"
+        },
+        {
+          "element": "Lage der Orte",
+          "tag": "invented",
+          "why": "Das Bild sagt es"
+        }
+      ]
+    },
+    {
+      "id": "liste-warum",
+      "made_from": "f1cd8a40a337",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "360 km breit",
+        "end": "unverändert",
+        "why": "Steht still."
+      },
+      "happens": "Caesars Buch liegt offen auf der Karte des Feldzugs. Drei Zettel legen sich daneben, einer für jede Erklärung. Am Ende fällt ein Schatten auf das Buch.",
+      "layers": [
+        "Grund"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abendlicht",
+        "sure": "assumed",
+        "why": "Das Licht sinkt mit der Stimmung"
+      },
+      "effects": [],
+      "words": [
+        "Gefahr, Caesar",
+        "Triumph, Sueton",
+        "Von selbst, Cassius Dio"
+      ],
+      "sources": [
+        {
+          "element": "Gefahr",
+          "tag": "fact",
+          "facts": [
+            "caesars-reason-to-stop-them"
+          ]
+        },
+        {
+          "element": "Triumph",
+          "tag": "fact",
+          "facts": [
+            "suetonius-gaul-for-triumphs"
+          ]
+        },
+        {
+          "element": "Von selbst",
+          "tag": "fact",
+          "facts": [
+            "dio-gaul-was-quiet"
+          ]
+        },
+        {
+          "element": "Zweifel des Pollio",
+          "tag": "fact",
+          "facts": [
+            "pollio-doubts-caesars-book"
+          ]
+        },
+        {
+          "element": "Buch",
+          "tag": "invented",
+          "why": "Ein Zeichen, kein antikes Buch"
+        }
+      ]
+    },
+    {
+      "id": "liste-ariovist",
+      "made_from": "568ec6fbe8b3",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "290 km breit",
+        "end": "unverändert",
+        "why": "Steht still. Das Dunkel wandert."
+      },
+      "happens": "Anführer sammeln sich um Caesar. Im Land der Sequaner wird ein Drittel dunkel, dann beginnt das nächste. Überall in Gallien tauchen Wagenzüge auf wie der vom Anfang.",
+      "layers": [
+        "Grund",
+        "Banner, Seiten und Grenzen",
+        "Volk und Wagen"
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "Abendlicht",
+        "sure": "assumed",
+        "why": "Das Licht sinkt mit der Stimmung"
+      },
+      "effects": [],
+      "words": [
+        "Ariovist",
+        "Sequaner"
+      ],
+      "sources": [
+        {
+          "element": "Glückwünsche, Bitte, Drittel des Landes, Drohung",
+          "tag": "fact",
+          "facts": [
+            "gauls-warn-of-ariovistus"
+          ]
+        },
+        {
+          "element": "Welches Drittel",
+          "tag": "assumed",
+          "why": "Lesart. Das Bild sagt es"
+        },
+        {
+          "element": "Wagenzüge in ganz Gallien",
+          "tag": "reckoned",
+          "why": "Zeigt die Befürchtung der Gallier, kein Ereignis"
+        }
+      ]
+    },
+    {
+      "id": "liste-freund",
+      "made_from": "e040392a5aa4",
+      "stage": "gaul-east",
+      "camera": {
+        "start": "150 km breit",
+        "end": "Fährt als einzige Karteneinstellung ganz nah heran.",
+        "why": "Letztes Bild der Folge."
+      },
+      "happens": "Der Stein des Ariovist dreht sich. An ihm hängt ein römisches Zeichen. Schnitt ins Schwarze.",
+      "layers": [
+        "Grund",
+        "Banner, Seiten und Grenzen"
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "Tiefe Sonne",
+        "sure": "assumed",
+        "why": "Betont einen Wendepunkt"
+      },
+      "effects": [],
+      "words": [
+        "Freund Roms, ernannt, als Caesar Konsul war"
+      ],
+      "sources": [
+        {
+          "element": "Titel „Freund“ im Jahr von Caesars Konsulat",
+          "tag": "fact",
+          "facts": [
+            "ariovistus-friend-under-caesar"
+          ]
+        },
+        {
+          "element": "Zeichen am Stein",
+          "tag": "invented",
+          "why": "Aussehen erfunden"
+        }
+      ]
+    }
+  ]
+}
