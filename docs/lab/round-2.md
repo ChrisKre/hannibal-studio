@@ -1,6 +1,6 @@
 # Round 2 of the lab: rain, a star, the ring at Cannae
 
-**Open.** Nothing here is built, and no page may build on it. The list of all ideas is [ideas](ideas.md), numbers 20 to 22. The owner's answers of 30 December 2026 stand in the last column.
+**Open.** Nothing here is built, and no page may build on it. The list of all ideas is [ideas](ideas.md), numbers 21 to 23. The owner's answers of 30 December 2026 stand in the last column.
 
 | Idea | Serves | Effort (guess) | The owner's answer |
 |---|---|---|---|
