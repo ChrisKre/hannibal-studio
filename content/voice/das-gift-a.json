@@ -1,0 +1,277 @@
+{
+  "script": "das-gift-a",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats das-gift-a, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/das-gift-a/ (outside git).",
+  "beats": [
+    {
+      "id": "auftakt-haus",
+      "text": "Ein Landhaus in Bithynien, im Reich des Königs Prusias. Es hat sieben Ausgänge, einige davon sind versteckt, und der Mann, der sie anlegen ließ, ist vierundsechzig Jahre alt. An diesem Tag meldet man ihm, dass Soldaten des Königs im Vorhof stehen. Er läuft nicht zum Tor, sondern geht zu der Hintertür, die am besten versteckt ist.",
+      "spoken": "Ein Landhaus in Bithynien, im Reich des Königs Prusias. Es hat sieben Ausgänge, einige davon sind versteckt, und der Mann, der sie anlegen ließ, ist vierundsechzig Jahre alt. An diesem Tag meldet man ihm, dass Soldaten des Königs im Vorhof stehen. Er läuft nicht zum Tor, sondern geht zu der Hintertür, die am besten versteckt ist.",
+      "seconds": 17.203
+    },
+    {
+      "id": "auftakt-tuer",
+      "text": "Doch auch dort stehen Soldaten. Der Mann ist Hannibal, und seit der Schlacht bei Zama sind fast zwanzig Jahre vergangen. In dieser Zeit hat er in Karthago die Mächtigen herausgefordert, ist geflohen und hat Königen gedient. Und eine Geschichte hat er erzählt, ohne die wir ihn nicht verstehen würden.",
+      "spoken": "Doch auch dort stehen Soldaten. Der Mann ist Hannibal, und seit der Schlacht bei Zama sind fast zwanzig Jahre vergangen. In dieser Zeit hat er in Karthago die Mächtigen herausgefordert, ist geflohen und hat Königen gedient. Und eine Geschichte hat er erzählt, ohne die wir ihn nicht verstehen würden.",
+      "seconds": 14.065
+    },
+    {
+      "id": "titel",
+      "text": "Folge dreißig: Das Gift.",
+      "spoken": "Folge dreißig: Das Gift.",
+      "seconds": 1.753
+    },
+    {
+      "id": "amt-oliven",
+      "text": "Achtzehn Jahre früher hat Karthago nur noch zehn Kriegsschiffe. Zweihundert Talente Silber muss es jedes Jahr nach Rom schicken, und das fünfzig Jahre lang. Einen Prozess wegen der Niederlage macht man Hannibal offenbar nicht. Man erzählt sogar, dass er die letzten Soldaten Olivenbäume pflanzen ließ, damit sie im Frieden nicht auf dumme Gedanken kommen.",
+      "spoken": "Achtzehn Jahre früher hat Karthago nur noch zehn Kriegsschiffe. Zweihundert Talente Silber muss es jedes Jahr nach Rom schicken, und das fünfzig Jahre lang. Einen Prozess wegen der Niederlage macht man Hannibal offenbar nicht. Man erzählt sogar, dass er die letzten Soldaten Olivenbäume pflanzen ließ, damit sie im Frieden nicht auf dumme Gedanken kommen.",
+      "seconds": 17.997
+    },
+    {
+      "id": "amt-kassen",
+      "text": "Nach ein paar Jahren fehlt das Geld für Rom. Die mächtigen Männer der Stadt schlagen vor, eine Steuer von allen Bürgern zu erheben. Da lässt sich Hannibal in eines der höchsten Ämter wählen, und er bestellt als Erstes den Beamten zu sich, der die Kasse verwaltet. Der Mann kommt nicht.",
+      "spoken": "Nach ein paar Jahren fehlt das Geld für Rom. Die mächtigen Männer der Stadt schlagen vor, eine Steuer von allen Bürgern zu erheben. Da lässt sich Hannibal in eines der höchsten Ämter wählen, und er bestellt als Erstes den Beamten zu sich, der die Kasse verwaltet. Der Mann kommt nicht.",
+      "seconds": 13.029
+    },
+    {
+      "id": "amt-richter",
+      "text": "Er glaubt, dass er sich das leisten kann. Bald wird er in den Stand der Richter aufsteigen, und die Richter Karthagos behalten ihr Amt auf Lebenszeit. Ihnen gehören praktisch der Besitz, der Ruf und das Leben jedes Bürgers. Wer einen von ihnen beleidigt, hat alle gegen sich.",
+      "spoken": "Er glaubt, dass er sich das leisten kann. Bald wird er in den Stand der Richter aufsteigen, und die Richter Karthagos behalten ihr Amt auf Lebenszeit. Ihnen gehören praktisch der Besitz, der Ruf und das Leben jedes Bürgers. Wer einen von ihnen beleidigt, hat alle gegen sich.",
+      "seconds": 13.841
+    },
+    {
+      "id": "amt-gesetz",
+      "text": "Hannibal lässt den Beamten verhaften und stellt ihn vor das Volk. Dann klagt er nicht nur ihn an, sondern gleich den ganzen Stand der Richter. Als er merkt, wie gern ihm die einfachen Leute zuhören, schlägt er gleich ein Gesetz vor. Richter werden von nun an jedes Jahr gewählt, und niemand darf es zweimal hintereinander sein.",
+      "spoken": "Hannibal lässt den Beamten verhaften und stellt ihn vor das Volk. Dann klagt er nicht nur ihn an, sondern gleich den ganzen Stand der Richter. Als er merkt, wie gern ihm die einfachen Leute zuhören, schlägt er gleich ein Gesetz vor. Richter werden von nun an jedes Jahr gewählt, und niemand darf es zweimal hintereinander sein.",
+      "seconds": 15.925
+    },
+    {
+      "id": "amt-bilanz",
+      "text": "Danach nimmt er sich die Bücher vor und lässt ausrechnen, was die Stadt an Steuern und Zöllen einnimmt, was sie braucht und was unterwegs verschwindet. Das Ergebnis trägt er wieder dem Volk vor. Wenn man nur eintreibt, was die Großen gestohlen haben, braucht niemand eine neue Steuer, und Rom bekommt trotzdem sein Geld.",
+      "spoken": "Danach nimmt er sich die Bücher vor und lässt ausrechnen, was die Stadt an Steuern und Zöllen einnimmt, was sie braucht und was unterwegs verschwindet. Das Ergebnis trägt er wieder dem Volk vor. Wenn man nur eintreibt, was die Großen gestohlen haben, braucht niemand eine neue Steuer, und Rom bekommt trotzdem sein Geld.",
+      "seconds": 16.944
+    },
+    {
+      "id": "amt-rechnung",
+      "text": "Er behält recht, denn nur fünf Jahre später kann Karthago den Römern anbieten, die gesamte restliche Summe auf einmal zu bezahlen, achttausend Talente. Daran hat er wohl seinen Anteil, doch da lebt er schon nicht mehr hier.",
+      "spoken": "Er behält recht, denn nur fünf Jahre später kann Karthago den Römern anbieten, die gesamte restliche Summe auf einmal zu bezahlen, achttausend Talente. Daran hat er wohl seinen Anteil, doch da lebt er schon nicht mehr hier.",
+      "seconds": 10.682
+    },
+    {
+      "id": "amt-briefe",
+      "text": "Denn die Männer, denen er das gestohlene Geld weggenommen hat, tun, als hätte er sie bestohlen. Sie schreiben an ihre Freunde in Rom, einen Brief nach dem anderen. Hannibal steht heimlich in Verbindung mit König Antiochos, behaupten sie, und plant mit ihm einen neuen Krieg.",
+      "spoken": "Denn die Männer, denen er das gestohlene Geld weggenommen hat, tun, als hätte er sie bestohlen. Sie schreiben an ihre Freunde in Rom, einen Brief nach dem anderen. Hannibal steht heimlich in Verbindung mit König Antiochos, behaupten sie, und plant mit ihm einen neuen Krieg.",
+      "seconds": 13.7
+    },
+    {
+      "id": "amt-luege",
+      "text": "Vermutlich ist das gelogen, denn als Hannibal später wirklich zu diesem König flieht, weiß er nicht einmal, in welcher Stadt der sich gerade aufhält. In Rom glauben es viele trotzdem gern. Doch ausgerechnet der Mann, der ihn besiegt hat, stellt sich lange vor ihn, Scipio Africanus.",
+      "spoken": "Vermutlich ist das gelogen, denn als Hannibal später wirklich zu diesem König flieht, weiß er nicht einmal, in welcher Stadt der sich gerade aufhält. In Rom glauben es viele trotzdem gern. Doch ausgerechnet der Mann, der ihn besiegt hat, stellt sich lange vor ihn, Scipio Africanus.",
+      "seconds": 13.962
+    },
+    {
+      "id": "amt-scipio",
+      "text": "Es ist unter der Würde Roms, sagt er, sich in den Streit der Parteien in Karthago einzumischen. Sie haben diesen Mann auf dem Schlachtfeld besiegt, und das muss genügen, denn sie sind nicht seine Ankläger vor Gericht. Eine Zeit lang kann er sie damit aufhalten, aber dann schickt der Senat doch drei Gesandte nach Afrika.",
+      "spoken": "Es ist unter der Würde Roms, sagt er, sich in den Streit der Parteien in Karthago einzumischen. Sie haben diesen Mann auf dem Schlachtfeld besiegt, und das muss genügen, denn sie sind nicht seine Ankläger vor Gericht. Eine Zeit lang kann er sie damit aufhalten, aber dann schickt der Senat doch drei Gesandte nach Afrika.",
+      "seconds": 15.047
+    },
+    {
+      "id": "flucht-gesandte",
+      "text": "Im Sommer des Jahres hundertfünfundneunzig treffen sie in Karthago ein. Sie sollen den Streit mit Masinissa schlichten, sagen sie jedem, der fragt, und die meisten nehmen es ihnen ab. Hannibal aber durchschaut sie, und er hat alles vorbereitet.",
+      "spoken": "Im Sommer des Jahres hundertfünfundneunzig treffen sie in Karthago ein. Sie sollen den Streit mit Masinissa schlichten, sagen sie jedem, der fragt, und die meisten nehmen es ihnen ab. Hannibal aber durchschaut sie, und er hat alles vorbereitet.",
+      "seconds": 12.763
+    },
+    {
+      "id": "flucht-tor",
+      "text": "An diesem Tag zeigt er sich noch auf dem Marktplatz. Als es dunkel wird, geht er, wie er ist, mit zwei Begleitern zu einem der Stadttore. Die beiden ahnen nichts, aber draußen stehen schon Pferde bereit.",
+      "spoken": "An diesem Tag zeigt er sich noch auf dem Marktplatz. Als es dunkel wird, geht er, wie er ist, mit zwei Begleitern zu einem der Stadttore. Die beiden ahnen nichts, aber draußen stehen schon Pferde bereit.",
+      "seconds": 10.322
+    },
+    {
+      "id": "flucht-nacht",
+      "text": "Die ganze Nacht reiten sie. Am Morgen erreichen sie eine Burg am Meer, die ihm gehört, und davor liegt ein Schiff mit Rudermannschaft. So verlässt Hannibal zum zweiten Mal in seinem Leben Afrika. Livius schreibt, dass er dabei öfter über das Unglück seiner Heimat klagte als über sein eigenes.",
+      "spoken": "Die ganze Nacht reiten sie. Am Morgen erreichen sie eine Burg am Meer, die ihm gehört, und davor liegt ein Schiff mit Rudermannschaft. So verlässt Hannibal zum zweiten Mal in seinem Leben Afrika. Livius schreibt, dass er dabei öfter über das Unglück seiner Heimat klagte als über sein eigenes.",
+      "seconds": 15.037
+    },
+    {
+      "id": "flucht-insel",
+      "text": "Am selben Tag legt er an der Insel Kerkina an, und dort wird es gefährlich. Im Hafen liegen mehrere phönizische Handelsschiffe, und die Leute laufen zusammen, um ihn zu begrüßen. Er sei als Gesandter nach Tyros unterwegs, lässt er ausrichten. Aber wenn eines dieser Schiffe in der Nacht nach Afrika ausläuft, erfährt man dort, wo er ist.",
+      "spoken": "Am selben Tag legt er an der Insel Kerkina an, und dort wird es gefährlich. Im Hafen liegen mehrere phönizische Handelsschiffe, und die Leute laufen zusammen, um ihn zu begrüßen. Er sei als Gesandter nach Tyros unterwegs, lässt er ausrichten. Aber wenn eines dieser Schiffe in der Nacht nach Afrika ausläuft, erfährt man dort, wo er ist.",
+      "seconds": 18.197
+    },
+    {
+      "id": "flucht-segel",
+      "text": "Also lädt er alle zu einem Fest ein, die Kapitäne und die Kaufleute. Es ist Hochsommer, und die Tafel steht in der Sonne. Man könnte doch, schlägt er vor, die Segel und die Rahen von den Schiffen holen und daraus ein Schattendach bauen, und die Leute tun es.",
+      "spoken": "Also lädt er alle zu einem Fest ein, die Kapitäne und die Kaufleute. Es ist Hochsommer, und die Tafel steht in der Sonne. Man könnte doch, schlägt er vor, die Segel und die Rahen von den Schiffen holen und daraus ein Schattendach bauen, und die Leute tun es.",
+      "seconds": 12.641
+    },
+    {
+      "id": "flucht-wein",
+      "text": "Sie trinken bis tief in die Nacht. In der Nacht fährt Hannibal davon, und die Schiffe, die ihn verraten könnten, haben keine Segel mehr. Mit schweren Köpfen brauchen die Seeleute am nächsten Tag Stunden, bis alles wieder an seinem Platz hängt.",
+      "spoken": "Sie trinken bis tief in die Nacht. In der Nacht fährt Hannibal davon, und die Schiffe, die ihn verraten könnten, haben keine Segel mehr. Mit schweren Köpfen brauchen die Seeleute am nächsten Tag Stunden, bis alles wieder an seinem Platz hängt.",
+      "seconds": 11.647
+    },
+    {
+      "id": "flucht-haus",
+      "text": "In Karthago drängen sich inzwischen die Leute vor seiner Tür wie an jedem Tag. Dann spricht sich herum, dass er verschwunden ist. Die einen glauben, er sei geflohen, die anderen, die Römer hätten ihn umgebracht. Der Rat tut, was Rom hören will, er erklärt Hannibal zum Verbannten, zieht seinen Besitz ein und lässt sogar sein Haus abreißen.",
+      "spoken": "In Karthago drängen sich inzwischen die Leute vor seiner Tür wie an jedem Tag. Dann spricht sich herum, dass er verschwunden ist. Die einen glauben, er sei geflohen, die anderen, die Römer hätten ihn umgebracht. Der Rat tut, was Rom hören will, er erklärt Hannibal zum Verbannten, zieht seinen Besitz ein und lässt sogar sein Haus abreißen.",
+      "seconds": 16.771
+    },
+    {
+      "id": "koenig-tyros",
+      "text": "In Tyros empfängt man ihn wie einen Sohn, der nach Hause kommt. Von hier waren einst die Menschen ausgezogen, die Karthago gründeten. Er reist weiter zu König Antiochos, verpasst ihn in Antiochia und holt ihn in Ephesos ein. Der König überlegt noch, ob er einen Krieg gegen Rom wagen soll. Nun steht der Mann vor ihm, der weiß, wie man das macht.",
+      "spoken": "In Tyros empfängt man ihn wie einen Sohn, der nach Hause kommt. Von hier waren einst die Menschen ausgezogen, die Karthago gründeten. Er reist weiter zu König Antiochos, verpasst ihn in Antiochia und holt ihn in Ephesos ein. Der König überlegt noch, ob er einen Krieg gegen Rom wagen soll. Nun steht der Mann vor ihm, der weiß, wie man das macht.",
+      "seconds": 18.505
+    },
+    {
+      "id": "koenig-plan",
+      "text": "Hannibals Rat ist immer derselbe. Man muss die Römer in Italien angreifen, denn solange sie die Kraft Italiens ungestört woanders einsetzen können, ist ihnen kein König der Welt gewachsen. Er verlangt hundert Kriegsschiffe und elftausend Mann, und damit will er zuerst nach Karthago fahren und die Stadt zum Krieg bewegen. Zögert sie, dann will er in Italien landen, während der König in Griechenland bereitsteht.",
+      "spoken": "Hannibals Rat ist immer derselbe. Man muss die Römer in Italien angreifen, denn solange sie die Kraft Italiens ungestört woanders einsetzen können, ist ihnen kein König der Welt gewachsen. Er verlangt hundert Kriegsschiffe und elftausend Mann, und damit will er zuerst nach Karthago fahren und die Stadt zum Krieg bewegen. Zögert sie, dann will er in Italien landen, während der König in Griechenland bereitsteht.",
+      "seconds": 20.752
+    },
+    {
+      "id": "koenig-zweifel",
+      "text": "Es ist der Plan seiner Jugend, nur viel kleiner. Mit mehr als doppelt so vielen Männern war er einst nach Italien gekommen, und selbst das hatte nicht gereicht. Italien hat inzwischen weder die Kraft noch die Lust, sich noch einmal zu erheben. Wahrscheinlich hätte er mit diesem Heer nichts mehr ausgerichtet, und vielleicht ahnt der König das.",
+      "spoken": "Es ist der Plan seiner Jugend, nur viel kleiner. Mit mehr als doppelt so vielen Männern war er einst nach Italien gekommen, und selbst das hatte nicht gereicht. Italien hat inzwischen weder die Kraft noch die Lust, sich noch einmal zu erheben. Wahrscheinlich hätte er mit diesem Heer nichts mehr ausgerichtet, und vielleicht ahnt der König das.",
+      "seconds": 15.393
+    },
+    {
+      "id": "koenig-ariston",
+      "text": "Trotzdem schickt Hannibal einen Mann aus Tyros nach Karthago. Einen Brief gibt er ihm nicht mit, nur Namen und geheime Zeichen. Aber auch seine Gegner merken bald, was der Fremde will. Man verhört ihn und streitet darüber, was mit ihm geschehen soll. Da hängt er am Abend eine Tafel über den Sitz der Beamten, und in der Nacht fährt er davon.",
+      "spoken": "Trotzdem schickt Hannibal einen Mann aus Tyros nach Karthago. Einen Brief gibt er ihm nicht mit, nur Namen und geheime Zeichen. Aber auch seine Gegner merken bald, was der Fremde will. Man verhört ihn und streitet darüber, was mit ihm geschehen soll. Da hängt er am Abend eine Tafel über den Sitz der Beamten, und in der Nacht fährt er davon.",
+      "seconds": 17.244
+    },
+    {
+      "id": "koenig-tafel",
+      "text": "Er sei gar nicht zu einzelnen Leuten geschickt worden, steht darauf, sondern zum ganzen Rat. Jetzt ist der ganze Rat verdächtig. Karthago streitet, und Masinissa nutzt es sofort aus. Er fällt in einen fruchtbaren Küstenstreifen ein, der Karthago gehört. Rom schickt zwar Scipio, um zu schlichten, aber der lässt den Streit offen, und das passt den Römern gut.",
+      "spoken": "Er sei gar nicht zu einzelnen Leuten geschickt worden, steht darauf, sondern zum ganzen Rat. Jetzt ist der ganze Rat verdächtig. Karthago streitet, und Masinissa nutzt es sofort aus. Er fällt in einen fruchtbaren Küstenstreifen ein, der Karthago gehört. Rom schickt zwar Scipio, um zu schlichten, aber der lässt den Streit offen, und das passt den Römern gut.",
+      "seconds": 17.79
+    },
+    {
+      "id": "koenig-ephesos",
+      "text": "Bald wird Hannibal dem König von einem Schwur erzählen müssen. Der Anlass sind Gespräche in Ephesos. Ein römischer Gesandter besucht ihn dort auffallend oft, redet freundlich mit ihm und will ihm die Angst vor Rom nehmen. Es kommt nichts dabei heraus, außer dass der König seinem Gast nicht mehr traut.",
+      "spoken": "Bald wird Hannibal dem König von einem Schwur erzählen müssen. Der Anlass sind Gespräche in Ephesos. Ein römischer Gesandter besucht ihn dort auffallend oft, redet freundlich mit ihm und will ihm die Angst vor Rom nehmen. Es kommt nichts dabei heraus, außer dass der König seinem Gast nicht mehr traut.",
+      "seconds": 14.975
+    },
+    {
+      "id": "koenig-groesste",
+      "text": "Einer erzählt sogar, dass Scipio selbst dabei war und ihn gefragt hat, wer der größte Feldherr aller Zeiten sei. Alexander, sagt Hannibal, und danach Pyrrhos, und an dritter Stelle ohne Zweifel er selbst. Da lacht Scipio und fragt, was er denn sagen würde, wenn er ihn besiegt hätte. Dann, antwortet Hannibal, stünde er noch vor Alexander.",
+      "spoken": "Einer erzählt sogar, dass Scipio selbst dabei war und ihn gefragt hat, wer der größte Feldherr aller Zeiten sei. Alexander, sagt Hannibal, und danach Pyrrhos, und an dritter Stelle ohne Zweifel er selbst. Da lacht Scipio und fragt, was er denn sagen würde, wenn er ihn besiegt hätte. Dann, antwortet Hannibal, stünde er noch vor Alexander.",
+      "seconds": 18.113
+    },
+    {
+      "id": "koenig-groesste-zwei",
+      "text": "Livius weiß das nur aus einem anderen Buch, und vermutlich ist es zu schön, um wahr zu sein. Doch ein großes Lob steckt darin, denn diese Antwort stellt Scipio außerhalb jeder Reihe.",
+      "spoken": "Livius weiß das nur aus einem anderen Buch, und vermutlich ist es zu schön, um wahr zu sein. Doch ein großes Lob steckt darin, denn diese Antwort stellt Scipio außerhalb jeder Reihe.",
+      "seconds": 9.655
+    },
+    {
+      "id": "schwur-frage",
+      "text": "Als der Kriegsrat tagt, ruft man Hannibal nicht dazu. Eine Zeit lang schweigt er, dann geht er zum König und fragt ihn, was er ihm vorwirft. Er hört es sich an, und dann erzählt er von einem Altar.",
+      "spoken": "Als der Kriegsrat tagt, ruft man Hannibal nicht dazu. Eine Zeit lang schweigt er, dann geht er zum König und fragt ihn, was er ihm vorwirft. Er hört es sich an, und dann erzählt er von einem Altar.",
+      "seconds": 10.289
+    },
+    {
+      "id": "schwur-altar",
+      "text": "Sein Vater hatte geopfert und war im Begriff, nach Spanien aufzubrechen. Er fragte den Jungen, ob er mitkommen wolle, führte ihn an den Altar und ließ ihn die Hand auf das Opfertier legen. Dort schwor Hannibal, niemals ein Freund der Römer zu sein. Er war neun Jahre alt.",
+      "spoken": "Sein Vater hatte geopfert und war im Begriff, nach Spanien aufzubrechen. Er fragte den Jungen, ob er mitkommen wolle, führte ihn an den Altar und ließ ihn die Hand auf das Opfertier legen. Dort schwor Hannibal, niemals ein Freund der Römer zu sein. Er war neun Jahre alt.",
+      "seconds": 13.883
+    },
+    {
+      "id": "schwur-satz",
+      "text": "Sechsunddreißig Jahre lang hat er deswegen Krieg geführt, sagt er dem König. Wegen dieses Schwurs hat man ihn im Frieden aus seiner Heimat gejagt, und wegen dieses Schwurs ist er hier. Er hasst die Römer, und sie hassen ihn. Wenn Antiochos also an Krieg denkt, dann soll er ihn zu seinen besten Freunden zählen. Will er Frieden, dann soll er einen anderen fragen.",
+      "spoken": "Sechsunddreißig Jahre lang hat er deswegen Krieg geführt, sagt er dem König. Wegen dieses Schwurs hat man ihn im Frieden aus seiner Heimat gejagt, und wegen dieses Schwurs ist er hier. Er hasst die Römer, und sie hassen ihn. Wenn Antiochos also an Krieg denkt, dann soll er ihn zu seinen besten Freunden zählen. Will er Frieden, dann soll er einen anderen fragen.",
+      "seconds": 17.137
+    },
+    {
+      "id": "schwur-zweifel",
+      "text": "Der König glaubt ihm. Ob wir es dürfen, ist schwerer zu sagen, denn wir kennen die Geschichte nur von ihm selbst, und er war damals ein Verbannter, der dringend einen Freund brauchte. Aber sein ganzes Leben sieht so aus, als hätte er diesen Schwur geleistet.",
+      "spoken": "Der König glaubt ihm. Ob wir es dürfen, ist schwerer zu sagen, denn wir kennen die Geschichte nur von ihm selbst, und er war damals ein Verbannter, der dringend einen Freund brauchte. Aber sein ganzes Leben sieht so aus, als hätte er diesen Schwur geleistet.",
+      "seconds": 11.458
+    },
+    {
+      "id": "osten-rat",
+      "text": "Der Krieg kommt, und der König führt ihn auf seine Weise. Er landet in Griechenland und fragt Hannibal erst, als er schon mittendrin ist. Man muss Philipp von Makedonien gewinnen, sagt der, oder ihn wenigstens zu Hause beschäftigen. Hätte man auf ihn gehört, dann würden die Römer jetzt erfahren, dass Hannibal in Italien steht. Alle finden die Rede großartig, und nichts davon geschieht.",
+      "spoken": "Der Krieg kommt, und der König führt ihn auf seine Weise. Er landet in Griechenland und fragt Hannibal erst, als er schon mittendrin ist. Man muss Philipp von Makedonien gewinnen, sagt der, oder ihn wenigstens zu Hause beschäftigen. Hätte man auf ihn gehört, dann würden die Römer jetzt erfahren, dass Hannibal in Italien steht. Alle finden die Rede großartig, und nichts davon geschieht.",
+      "seconds": 19.237
+    },
+    {
+      "id": "osten-pracht",
+      "text": "Eine Anekdote, die wohl erst später entstanden ist, erzählt, wie der König ihm sein prächtig geschmücktes Heer zeigt. Ob das wohl genug sei für die Römer, fragt er stolz. Es wird ihnen reichen, sagt Hannibal, auch wenn sie noch so gierig sind.",
+      "spoken": "Eine Anekdote, die wohl erst später entstanden ist, erzählt, wie der König ihm sein prächtig geschmücktes Heer zeigt. Ob das wohl genug sei für die Römer, fragt er stolz. Es wird ihnen reichen, sagt Hannibal, auch wenn sie noch so gierig sind.",
+      "seconds": 11.901
+    },
+    {
+      "id": "osten-side",
+      "text": "Schließlich gibt man dem größten Feldherrn seiner Zeit eine Flotte. Vor Side trifft er auf die Schiffe von Rhodos, deren Mannschaften auf dem Meer geübter sind. Hannibal bedrängt ihren Anführer hart, doch auf dem anderen Flügel verlieren die Leute des Königs, die Sieger eilen herbei, und er muss fliehen.",
+      "spoken": "Schließlich gibt man dem größten Feldherrn seiner Zeit eine Flotte. Vor Side trifft er auf die Schiffe von Rhodos, deren Mannschaften auf dem Meer geübter sind. Hannibal bedrängt ihren Anführer hart, doch auf dem anderen Flügel verlieren die Leute des Königs, die Sieger eilen herbei, und er muss fliehen.",
+      "seconds": 14.669
+    },
+    {
+      "id": "osten-flucht",
+      "text": "Als der König Frieden schließt, verlangen die Römer, dass er ihnen Hannibal ausliefert. Der muss sich eine neue Zuflucht suchen und taucht, so heißt es, auf Kreta auf, wo die Leute gefährlich neugierig auf sein Vermögen sind. Deshalb gibt er schwere Krüge mit Gold und Silber in einen Tempel.",
+      "spoken": "Als der König Frieden schließt, verlangen die Römer, dass er ihnen Hannibal ausliefert. Der muss sich eine neue Zuflucht suchen und taucht, so heißt es, auf Kreta auf, wo die Leute gefährlich neugierig auf sein Vermögen sind. Deshalb gibt er schwere Krüge mit Gold und Silber in einen Tempel.",
+      "seconds": 15.125
+    },
+    {
+      "id": "osten-krug",
+      "text": "Erst als er abgereist ist, greifen die Kreter hinein. Unter einer dünnen Schicht Kostbarkeiten liegt Blei. Auch diese Geschichte kann erfunden sein, sie passt aber zu dem Mann, der einst Ochsen mit brennenden Hörnern auf einen Bergrücken treiben ließ.",
+      "spoken": "Erst als er abgereist ist, greifen die Kreter hinein. Unter einer dünnen Schicht Kostbarkeiten liegt Blei. Auch diese Geschichte kann erfunden sein, sie passt aber zu dem Mann, der einst Ochsen mit brennenden Hörnern auf einen Bergrücken treiben ließ.",
+      "seconds": 12.359
+    },
+    {
+      "id": "osten-schlangen",
+      "text": "Sein letzter Gastgeber ist Prusias, der König von Bithynien. Der führt einen kleinen Krieg gegen König Eumenes von Pergamon und lässt Hannibal noch einmal eine Flotte führen. Diesmal gewinnt er, denn er lässt Tonkrüge auf die feindlichen Decks schleudern, und als sie zerbrechen, kriechen Giftschlangen heraus.",
+      "spoken": "Sein letzter Gastgeber ist Prusias, der König von Bithynien. Der führt einen kleinen Krieg gegen König Eumenes von Pergamon und lässt Hannibal noch einmal eine Flotte führen. Diesmal gewinnt er, denn er lässt Tonkrüge auf die feindlichen Decks schleudern, und als sie zerbrechen, kriechen Giftschlangen heraus.",
+      "seconds": 15.572
+    },
+    {
+      "id": "ende-gesandter",
+      "text": "Im Winter kommt ein römischer Gesandter an den Hof des Prusias, und er heißt Flamininus. Vielleicht wirft er dem König vor, dass er den schlimmsten Feind Roms bei sich wohnen lässt. Vielleicht hat Prusias auch von selbst die Idee, wie er den Römern einen Gefallen tun kann, das lässt Livius offen.",
+      "spoken": "Im Winter kommt ein römischer Gesandter an den Hof des Prusias, und er heißt Flamininus. Vielleicht wirft er dem König vor, dass er den schlimmsten Feind Roms bei sich wohnen lässt. Vielleicht hat Prusias auch von selbst die Idee, wie er den Römern einen Gefallen tun kann, das lässt Livius offen.",
+      "seconds": 13.486
+    },
+    {
+      "id": "ende-ausgaenge",
+      "text": "Hannibal hat mit so etwas gerechnet, denn Königen traut er wenig, und diesen einen kennt er. Deshalb hat er die sieben Gänge angelegt. Aber vor einem König bleibt in seinem eigenen Land nicht viel verborgen, und als die Soldaten kommen, stehen sie an jedem einzelnen.",
+      "spoken": "Hannibal hat mit so etwas gerechnet, denn Königen traut er wenig, und diesen einen kennt er. Deshalb hat er die sieben Gänge angelegt. Aber vor einem König bleibt in seinem eigenen Land nicht viel verborgen, und als die Soldaten kommen, stehen sie an jedem einzelnen.",
+      "seconds": 12.658
+    },
+    {
+      "id": "ende-gift",
+      "text": "Er geht zurück in das Haus und lässt sich das Gift bringen, das er seit Langem bereithält. Bei Livius hat er noch etwas zu sagen. Befreien wir die Römer von ihrer langen Sorge, wenn sie schon nicht warten können, bis ein alter Mann von selbst stirbt.",
+      "spoken": "Er geht zurück in das Haus und lässt sich das Gift bringen, das er seit Langem bereithält. Bei Livius hat er noch etwas zu sagen. Befreien wir die Römer von ihrer langen Sorge, wenn sie schon nicht warten können, bis ein alter Mann von selbst stirbt.",
+      "seconds": 12.69
+    },
+    {
+      "id": "ende-rom",
+      "text": "Die Väter dieser Römer, sagt er, haben sogar ihren Feind Pyrrhos vor einem Giftmord gewarnt, obwohl er mit einem Heer in Italien stand. Ihre Söhne aber schicken einen Gesandten, der einen Gastgeber zum Mord an seinem Gast überreden soll. Dann verflucht er Prusias und trinkt.",
+      "spoken": "Die Väter dieser Römer, sagt er, haben sogar ihren Feind Pyrrhos vor einem Giftmord gewarnt, obwohl er mit einem Heer in Italien stand. Ihre Söhne aber schicken einen Gesandten, der einen Gastgeber zum Mord an seinem Gast überreden soll. Dann verflucht er Prusias und trinkt.",
+      "seconds": 13.368
+    },
+    {
+      "id": "ende-scipio",
+      "text": "Auch Scipio ist nicht zu Hause gestorben. In Rom hatte man ihn angeklagt, worauf er fortging und wollte nicht einmal dort begraben werden. Manche schreiben, er sei im selben Jahr gestorben wie Hannibal, doch Livius rechnet nach und widerspricht.",
+      "spoken": "Auch Scipio ist nicht zu Hause gestorben. In Rom hatte man ihn angeklagt, worauf er fortging und wollte nicht einmal dort begraben werden. Manche schreiben, er sei im selben Jahr gestorben wie Hannibal, doch Livius rechnet nach und widerspricht.",
+      "seconds": 12.441
+    },
+    {
+      "id": "ende-grab",
+      "text": "Hannibal begrub man in der Nähe seines Hauses. Viel später ließ ein römischer Kaiser das Grab in weißem Marmor erneuern. Es war Septimius Severus, und er kam aus Afrika wie Hannibal.",
+      "spoken": "Hannibal begrub man in der Nähe seines Hauses. Viel später ließ ein römischer Kaiser das Grab in weißem Marmor erneuern. Es war Septimius Severus, und er kam aus Afrika wie Hannibal.",
+      "seconds": 10.588
+    },
+    {
+      "id": "ende-frage",
+      "text": "Karthago hat ihn verbannt und sein Haus abgerissen, und Rom hat sich noch vor dem alten Mann gefürchtet. Er hatte geschworen, niemals ein Freund der Römer zu sein. Diesen Schwur hat er gehalten.",
+      "spoken": "Karthago hat ihn verbannt und sein Haus abgerissen, und Rom hat sich noch vor dem alten Mann gefürchtet. Er hatte geschworen, niemals ein Freund der Römer zu sein. Diesen Schwur hat er gehalten.",
+      "seconds": 9.016
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "script": "lacinium-a",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats lacinium-a, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/lacinium-a/ (outside git).",
+  "beats": [
+    {
+      "id": "auftakt-kap",
+      "text": "Im Süden Italiens steht ein Tempel der Juno, und in diesem Sommer lagert in seiner Nähe ein Heer. Sein Feldherr lässt dort einen Altar errichten, und auf den Altar kommt eine gewaltige Inschrift, einmal auf Punisch und einmal auf Griechisch.",
+      "spoken": "Im Süden Italiens steht ein Tempel der Juno, und in diesem Sommer lagert in seiner Nähe ein Heer. Sein Feldherr lässt dort einen Altar errichten, und auf den Altar kommt eine gewaltige Inschrift, einmal auf Punisch und einmal auf Griechisch.",
+      "seconds": 11.257
+    },
+    {
+      "id": "auftakt-zahlen",
+      "text": "Der Mann, der sie schreiben lässt, ist Hannibal. Er erzählt darin seine eigenen Taten, und das in großen Worten. Doch einem späteren Leser fallen vor allem die Zahlen auf. Eine davon verrät, wie viele Männer ihm nach dem Marsch über die Alpen noch geblieben sind.",
+      "spoken": "Der Mann, der sie schreiben lässt, ist Hannibal. Er erzählt darin seine eigenen Taten, und das in großen Worten. Doch einem späteren Leser fallen vor allem die Zahlen auf. Eine davon verrät, wie viele Männer ihm nach dem Marsch über die Alpen noch geblieben sind.",
+      "seconds": 12.371
+    },
+    {
+      "id": "titel",
+      "text": "Folge vierundzwanzig: Hannibals eigener Bericht.",
+      "spoken": "Folge vierundzwanzig: Hannibals eigener Bericht.",
+      "seconds": 2.885
+    },
+    {
+      "id": "lage-winkel",
+      "text": "Der Krieg geht in sein vierzehntes Jahr. Hannibals Bruder Hasdrubal ist in Italien mit seinem ganzen Heer untergegangen. Danach hat Hannibal fast alles aufgegeben, was er in Italien gewonnen hatte. Er hält nur noch Bruttium, die Spitze des Stiefels, und dort reicht das Getreide kaum für seine Männer.",
+      "spoken": "Der Krieg geht in sein vierzehntes Jahr. Hannibals Bruder Hasdrubal ist in Italien mit seinem ganzen Heer untergegangen. Danach hat Hannibal fast alles aufgegeben, was er in Italien gewonnen hatte. Er hält nur noch Bruttium, die Spitze des Stiefels, und dort reicht das Getreide kaum für seine Männer.",
+      "seconds": 14.685
+    },
+    {
+      "id": "lage-heer",
+      "text": "Aus Karthago kommt nichts, und Hannibals Soldaten stammen aus vielen Völkern und haben weder Sprache noch Götter noch Gesetze gemeinsam, und oft fehlen ihnen Sold und Brot. Trotzdem hat es in all den Jahren unter ihm keine einzige Meuterei gegeben. Selbst der Römer Livius fragt sich, ob Hannibal im Unglück nicht noch mehr zu bewundern ist als im Glück.",
+      "spoken": "Aus Karthago kommt nichts, und Hannibals Soldaten stammen aus vielen Völkern und haben weder Sprache noch Götter noch Gesetze gemeinsam, und oft fehlen ihnen Sold und Brot. Trotzdem hat es in all den Jahren unter ihm keine einzige Meuterei gegeben. Selbst der Römer Livius fragt sich, ob Hannibal im Unglück nicht noch mehr zu bewundern ist als im Glück.",
+      "seconds": 17.979
+    },
+    {
+      "id": "lage-furcht",
+      "text": "Auch die Römer wissen, wen sie vor sich haben. Um ihn herum bricht alles zusammen, aber solange er stillhält, reizen sie ihn nicht. Er sitzt in einem Winkel Italiens, und noch immer traut sich niemand, ihn dort herauszuholen.",
+      "spoken": "Auch die Römer wissen, wen sie vor sich haben. Um ihn herum bricht alles zusammen, aber solange er stillhält, reizen sie ihn nicht. Er sitzt in einem Winkel Italiens, und noch immer traut sich niemand, ihn dort herauszuholen.",
+      "seconds": 10.643
+    },
+    {
+      "id": "senat-sagunt",
+      "text": "In Rom empfängt der Senat währenddessen Gäste aus Spanien. Es sind zehn Gesandte aus Sagunt, der Stadt, um die dieser Krieg begonnen hat. Rom hat sie ihren Bewohnern zurückgegeben und im ganzen Land nach denen suchen lassen, die in die Sklaverei verkauft worden waren. Nun bringen die Überlebenden eine goldene Krone zum Dank.",
+      "spoken": "In Rom empfängt der Senat währenddessen Gäste aus Spanien. Es sind zehn Gesandte aus Sagunt, der Stadt, um die dieser Krieg begonnen hat. Rom hat sie ihren Bewohnern zurückgegeben und im ganzen Land nach denen suchen lassen, die in die Sklaverei verkauft worden waren. Nun bringen die Überlebenden eine goldene Krone zum Dank.",
+      "seconds": 16.023
+    },
+    {
+      "id": "senat-scipio",
+      "text": "Hereingeführt hat sie der neue Konsul. Publius Scipio hat die Karthager aus Spanien vertrieben, und er sagt offen, dass er nicht nur zum Konsul gewählt worden ist, um den Krieg zu führen, sondern um ihn zu beenden. Dafür will er mit einem Heer nach Afrika. Wenn der Senat dagegen ist, droht er, wird er eben das Volk fragen.",
+      "spoken": "Hereingeführt hat sie der neue Konsul. Publius Scipio hat die Karthager aus Spanien vertrieben, und er sagt offen, dass er nicht nur zum Konsul gewählt worden ist, um den Krieg zu führen, sondern um ihn zu beenden. Dafür will er mit einem Heer nach Afrika. Wenn der Senat dagegen ist, droht er, wird er eben das Volk fragen.",
+      "seconds": 15.881
+    },
+    {
+      "id": "senat-fabius",
+      "text": "Den führenden Männern im Senat gefällt das nicht, und die anderen murren nur. Dann bekommt Quintus Fabius Maximus das Wort. Nach schweren Niederlagen hat er einst jede Schlacht gegen Hannibal verweigert. Er sei des Lebens müde, sagt er, und beneide niemanden mehr um Ruhm. Er habe Hannibal am Sieg gehindert, damit andere ihn jetzt besiegen können.",
+      "spoken": "Den führenden Männern im Senat gefällt das nicht, und die anderen murren nur. Dann bekommt Quintus Fabius Maximus das Wort. Nach schweren Niederlagen hat er einst jede Schlacht gegen Hannibal verweigert. Er sei des Lebens müde, sagt er, und beneide niemanden mehr um Ruhm. Er habe Hannibal am Sieg gehindert, damit andere ihn jetzt besiegen können.",
+      "seconds": 18.274
+    },
+    {
+      "id": "fabius-italien",
+      "text": "Dann zerlegt er den Plan, Punkt für Punkt. Zuerst muss man das eigene Land verteidigen und danach das fremde angreifen, und in Italien muss Frieden sein, bevor in Afrika Krieg ist. In der Staatskasse ist nicht genug Geld für zwei Heere in zwei Ländern. Und wer soll Rom retten, wenn Hannibal noch einmal siegt und vor die Stadt zieht, während der beste Feldherr auf der anderen Seite des Meeres steht?",
+      "spoken": "Dann zerlegt er den Plan, Punkt für Punkt. Zuerst muss man das eigene Land verteidigen und danach das fremde angreifen, und in Italien muss Frieden sein, bevor in Afrika Krieg ist. In der Staatskasse ist nicht genug Geld für zwei Heere in zwei Ländern. Und wer soll Rom retten, wenn Hannibal noch einmal siegt und vor die Stadt zieht, während der beste Feldherr auf der anderen Seite des Meeres steht?",
+      "seconds": 19.862
+    },
+    {
+      "id": "fabius-afrika",
+      "text": "In Afrika, sagt Fabius, gibt es keinen Hafen, der eine römische Flotte aufnimmt, und keinen König, der auf Roms Seite steht. Auf Syphax und Masinissa soll sich Scipio nicht verlassen. Die beiden Fürsten der Numidier streiten miteinander, solange kein fremdes Heer in der Nähe ist. Sehen sie aber römische Waffen, dann halten sie zusammen wie Nachbarn, die einen Brand löschen.",
+      "spoken": "In Afrika, sagt Fabius, gibt es keinen Hafen, der eine römische Flotte aufnimmt, und keinen König, der auf Roms Seite steht. Auf Syphax und Masinissa soll sich Scipio nicht verlassen. Die beiden Fürsten der Numidier streiten miteinander, solange kein fremdes Heer in der Nähe ist. Sehen sie aber römische Waffen, dann halten sie zusammen wie Nachbarn, die einen Brand löschen.",
+      "seconds": 18.629
+    },
+    {
+      "id": "fabius-vater",
+      "text": "Am Ende trifft er ihn dort, wo es wehtut. Auch Scipios Vater und Onkel haben sich in einem fremden Land auf fremde Verbündete verlassen, und beide sind innerhalb von dreißig Tagen gefallen. Der Vater hat Spanien damals sogar verlassen, um Italien gegen Hannibal zu verteidigen. Der Sohn will Italien verlassen, solange Hannibal noch da ist.",
+      "spoken": "Am Ende trifft er ihn dort, wo es wehtut. Auch Scipios Vater und Onkel haben sich in einem fremden Land auf fremde Verbündete verlassen, und beide sind innerhalb von dreißig Tagen gefallen. Der Vater hat Spanien damals sogar verlassen, um Italien gegen Hannibal zu verteidigen. Der Sohn will Italien verlassen, solange Hannibal noch da ist.",
+      "seconds": 17.774
+    },
+    {
+      "id": "scipio-antwort",
+      "text": "Für Scipio aber hat Hannibal selbst gezeigt, wie man es macht. Wer den Krieg ins Land des Gegners trägt, der findet dort Schwächen, die man von Weitem nicht sieht. Nach Cannae sind viele Völker Italiens von Rom abgefallen. Wie sollen dann erst die Untertanen Karthagos treu bleiben, die unter harten Herren leben?",
+      "spoken": "Für Scipio aber hat Hannibal selbst gezeigt, wie man es macht. Wer den Krieg ins Land des Gegners trägt, der findet dort Schwächen, die man von Weitem nicht sieht. Nach Cannae sind viele Völker Italiens von Rom abgefallen. Wie sollen dann erst die Untertanen Karthagos treu bleiben, die unter harten Herren leben?",
+      "seconds": 16.022
+    },
+    {
+      "id": "scipio-ziel",
+      "text": "Vor allem will er Hannibal gar nicht entkommen. Er will ihn haben, aber an einem anderen Ort. Lieber zieht er Hannibal hinter sich her, sagt er, als sich von ihm in Italien festhalten zu lassen. Dann muss Hannibal in seinem eigenen Land kämpfen, und der Preis ist Karthago und nicht ein paar halb verfallene Festungen in Bruttium.",
+      "spoken": "Vor allem will er Hannibal gar nicht entkommen. Er will ihn haben, aber an einem anderen Ort. Lieber zieht er Hannibal hinter sich her, sagt er, als sich von ihm in Italien festhalten zu lassen. Dann muss Hannibal in seinem eigenen Land kämpfen, und der Preis ist Karthago und nicht ein paar halb verfallene Festungen in Bruttium.",
+      "seconds": 16.333
+    },
+    {
+      "id": "scipio-beschluss",
+      "text": "Der Senat ist verärgert, weil Scipio ihm mit dem Volk droht. Trotzdem findet sich ein Mittelweg. Scipio bekommt Sizilien und dreißig Kriegsschiffe, und wenn es dem Staat nützt, darf er nach Afrika übersetzen. Soldaten ausheben darf er nicht, sondern nur mitnehmen, wer freiwillig kommt.",
+      "spoken": "Der Senat ist verärgert, weil Scipio ihm mit dem Volk droht. Trotzdem findet sich ein Mittelweg. Scipio bekommt Sizilien und dreißig Kriegsschiffe, und wenn es dem Staat nützt, darf er nach Afrika übersetzen. Soldaten ausheben darf er nicht, sondern nur mitnehmen, wer freiwillig kommt.",
+      "seconds": 14.949
+    },
+    {
+      "id": "flotte-holz",
+      "text": "Zu den dreißig Schiffen lässt Scipio noch einmal so viele bauen. Er hat versprochen, dass die neue Flotte den Staat nichts kostet, und so kommt die Hilfe von den Verbündeten. Die Städte Etruriens schicken, was sie haben, Eisen, Segeltuch, Getreide, Schilde und Helme. Schon am fünfundvierzigsten Tag, nachdem das Holz aus den Wäldern gekommen ist, schwimmen die Schiffe.",
+      "spoken": "Zu den dreißig Schiffen lässt Scipio noch einmal so viele bauen. Er hat versprochen, dass die neue Flotte den Staat nichts kostet, und so kommt die Hilfe von den Verbündeten. Die Städte Etruriens schicken, was sie haben, Eisen, Segeltuch, Getreide, Schilde und Helme. Schon am fünfundvierzigsten Tag, nachdem das Holz aus den Wäldern gekommen ist, schwimmen die Schiffe.",
+      "seconds": 18.307
+    },
+    {
+      "id": "flotte-verbannte",
+      "text": "Mit ungefähr siebentausend Freiwilligen fährt er nach Sizilien. Dort wartet schon ein Heer, und darin stehen die Überlebenden von Cannae, die man zur Strafe auf die Insel verbannt hat. Seit mehr als zehn Jahren stehen sie unter Waffen, und kaum jemand in Roms Heeren hat so viel Erfahrung.",
+      "spoken": "Mit ungefähr siebentausend Freiwilligen fährt er nach Sizilien. Dort wartet schon ein Heer, und darin stehen die Überlebenden von Cannae, die man zur Strafe auf die Insel verbannt hat. Seit mehr als zehn Jahren stehen sie unter Waffen, und kaum jemand in Roms Heeren hat so viel Erfahrung.",
+      "seconds": 14.527
+    },
+    {
+      "id": "flotte-pferde",
+      "text": "Scipio braucht auch Reiter, und sie sollen den Staat nichts kosten. Deshalb befiehlt er dreihundert jungen Männern aus den reichsten Familien Siziliens, sich mit Pferd und Waffen zu melden. Als sie dastehen, fragt er freundlich, ob jemand lieber zu Hause bleiben möchte, und einer traut sich und sagt ja.",
+      "spoken": "Scipio braucht auch Reiter, und sie sollen den Staat nichts kosten. Deshalb befiehlt er dreihundert jungen Männern aus den reichsten Familien Siziliens, sich mit Pferd und Waffen zu melden. Als sie dastehen, fragt er freundlich, ob jemand lieber zu Hause bleiben möchte, und einer traut sich und sagt ja.",
+      "seconds": 15.556
+    },
+    {
+      "id": "flotte-tausch",
+      "text": "Er darf gehen, wenn er seine Ausrüstung einem Römer überlässt und ihn ausbildet. Der Mann, der sie bekommt, steht schon bereit. Da wollen plötzlich alle anderen auch, und Scipio hat dreihundert ausgerüstete Reiter, die den Staat nichts gekostet haben.",
+      "spoken": "Er darf gehen, wenn er seine Ausrüstung einem Römer überlässt und ihn ausbildet. Der Mann, der sie bekommt, steht schon bereit. Da wollen plötzlich alle anderen auch, und Scipio hat dreihundert ausgerüstete Reiter, die den Staat nichts gekostet haben.",
+      "seconds": 13.001
+    },
+    {
+      "id": "flotte-syrakus",
+      "text": "Aus den Legionen sucht er sich die Männer heraus, die am längsten gedient haben, und am liebsten nimmt er die, die unter Marcellus vor Syrakus gelegen haben. In der langen Belagerung haben sie gelernt, wie man Städte stürmt. Scipio denkt schon an Karthago. Aber bis alles bereit ist, vergeht fast ein Jahr, und in dieser Zeit könnte der alte Fabius noch recht behalten.",
+      "spoken": "Aus den Legionen sucht er sich die Männer heraus, die am längsten gedient haben, und am liebsten nimmt er die, die unter Marcellus vor Syrakus gelegen haben. In der langen Belagerung haben sie gelernt, wie man Städte stürmt. Scipio denkt schon an Karthago. Aber bis alles bereit ist, vergeht fast ein Jahr, und in dieser Zeit könnte der alte Fabius noch recht behalten.",
+      "seconds": 18.521
+    },
+    {
+      "id": "mago-genua",
+      "text": "Noch im selben Sommer sieht es ganz danach aus. Mago, Hannibals letzter Bruder, hat auf einer Insel vor Spanien überwintert und taucht nun mit einer Flotte vor Norditalien auf. Er hat vierzehntausend Mann an Bord, und weil an dieser Küste keine Truppen stehen, nimmt er Genua im ersten Anlauf.",
+      "spoken": "Noch im selben Sommer sieht es ganz danach aus. Mago, Hannibals letzter Bruder, hat auf einer Insel vor Spanien überwintert und taucht nun mit einer Flotte vor Norditalien auf. Er hat vierzehntausend Mann an Bord, und weil an dieser Küste keine Truppen stehen, nimmt er Genua im ersten Anlauf.",
+      "seconds": 15.115
+    },
+    {
+      "id": "mago-furcht",
+      "text": "Im Senat hat man das schon einmal erlebt. Vor zwei Jahren kam Hasdrubal aus dem Norden, und in Rom brach Panik aus. Jetzt steht wieder ein Bruder Hannibals dort, jeden Tag laufen ihm Gallier zu, und es scheint derselbe Krieg zu sein, nur mit einem anderen Feldherrn. Eilig werden Truppen nach Norden verlegt.",
+      "spoken": "Im Senat hat man das schon einmal erlebt. Vor zwei Jahren kam Hasdrubal aus dem Norden, und in Rom brach Panik aus. Jetzt steht wieder ein Bruder Hannibals dort, jeden Tag laufen ihm Gallier zu, und es scheint derselbe Krieg zu sein, nur mit einem anderen Feldherrn. Eilig werden Truppen nach Norden verlegt.",
+      "seconds": 15.284
+    },
+    {
+      "id": "mago-weit",
+      "text": "Doch Mago ist am falschen Ende des Landes. Zwischen ihm und Hannibal liegen neunhundert Kilometer und mehrere römische Heere. Wäre er in Bruttium gelandet, dann hätte schon ein Teil seiner Männer Hannibal mehr geholfen als das ganze Heer in Ligurien. Wahrscheinlich sollte er dort landen, wo ihn niemand erwartet.",
+      "spoken": "Doch Mago ist am falschen Ende des Landes. Zwischen ihm und Hannibal liegen neunhundert Kilometer und mehrere römische Heere. Wäre er in Bruttium gelandet, dann hätte schon ein Teil seiner Männer Hannibal mehr geholfen als das ganze Heer in Ligurien. Wahrscheinlich sollte er dort landen, wo ihn niemand erwartet.",
+      "seconds": 15.861
+    },
+    {
+      "id": "mago-gallier",
+      "text": "Auch die Gallier sind vorsichtig geworden. Sie würden ihm gern helfen, sagen sie, aber ein römisches Heer steht in ihrem Land und ein zweites gleich nebenan in Etrurien. So muss Mago seine Soldaten heimlich anwerben.",
+      "spoken": "Auch die Gallier sind vorsichtig geworden. Sie würden ihm gern helfen, sagen sie, aber ein römisches Heer steht in ihrem Land und ein zweites gleich nebenan in Etrurien. So muss Mago seine Soldaten heimlich anwerben.",
+      "seconds": 10.358
+    },
+    {
+      "id": "laelius-hippo",
+      "text": "Währenddessen schickt Scipio einen Teil der Flotte voraus. Sein Offizier Laelius landet nachts an der Küste Afrikas und plündert ein Land, in dem niemand mit Krieg gerechnet hat. Boten rennen nach Karthago und melden, Scipio selbst sei da, mit der römischen Flotte.",
+      "spoken": "Währenddessen schickt Scipio einen Teil der Flotte voraus. Sein Offizier Laelius landet nachts an der Küste Afrikas und plündert ein Land, in dem niemand mit Krieg gerechnet hat. Boten rennen nach Karthago und melden, Scipio selbst sei da, mit der römischen Flotte.",
+      "seconds": 14.089
+    },
+    {
+      "id": "laelius-karthago",
+      "text": "In der Stadt bricht Panik aus. Einst stand Karthagos Heer vor den Mauern Roms, und jetzt droht der eigenen Stadt die Belagerung. Hastig heben die Karthager Truppen aus, schaffen Getreide in die Stadt und rüsten Schiffe, bis die Nachricht kommt, dass es nur Laelius ist und nur ein Überfall. Von einem Vorschlag, um Frieden zu bitten, ist nichts überliefert.",
+      "spoken": "In der Stadt bricht Panik aus. Einst stand Karthagos Heer vor den Mauern Roms, und jetzt droht der eigenen Stadt die Belagerung. Hastig heben die Karthager Truppen aus, schaffen Getreide in die Stadt und rüsten Schiffe, bis die Nachricht kommt, dass es nur Laelius ist und nur ein Überfall. Von einem Vorschlag, um Frieden zu bitten, ist nichts überliefert.",
+      "seconds": 17.738
+    },
+    {
+      "id": "laelius-masinissa",
+      "text": "Zu Laelius kommt ein Mann mit ein paar Reitern. Es ist Masinissa, der Scipio in Spanien seine Hilfe versprochen hat. Inzwischen hat man ihn aus seinem eigenen Reich vertrieben, und er ist ungeduldig. Warum Scipio so lange braucht, will er wissen. Jetzt ist Karthago erschüttert, und jetzt hat Syphax noch mit seinen Nachbarn zu tun. Wenn man dem König Zeit lässt, wird er den Römern nicht treu bleiben.",
+      "spoken": "Zu Laelius kommt ein Mann mit ein paar Reitern. Es ist Masinissa, der Scipio in Spanien seine Hilfe versprochen hat. Inzwischen hat man ihn aus seinem eigenen Reich vertrieben, und er ist ungeduldig. Warum Scipio so lange braucht, will er wissen. Jetzt ist Karthago erschüttert, und jetzt hat Syphax noch mit seinen Nachbarn zu tun. Wenn man dem König Zeit lässt, wird er den Römern nicht treu bleiben.",
+      "seconds": 19.366
+    },
+    {
+      "id": "laelius-brueder",
+      "text": "Karthago nutzt die Zeit, so gut es kann. Scipio soll in Italien so viel zu tun bekommen, dass er zu Hause bleibt. Also schickt es Mago noch fünfundzwanzig Kriegsschiffe, mehr als sechstausend Mann und sieben Elefanten, damit er auf Rom marschiert und zu seinem Bruder stößt. Und König Philipp von Makedonien verspricht es viel Geld, wenn er endlich nach Italien oder Sizilien kommt.",
+      "spoken": "Karthago nutzt die Zeit, so gut es kann. Scipio soll in Italien so viel zu tun bekommen, dass er zu Hause bleibt. Also schickt es Mago noch fünfundzwanzig Kriegsschiffe, mehr als sechstausend Mann und sieben Elefanten, damit er auf Rom marschiert und zu seinem Bruder stößt. Und König Philipp von Makedonien verspricht es viel Geld, wenn er endlich nach Italien oder Sizilien kommt.",
+      "seconds": 19.653
+    },
+    {
+      "id": "laelius-philipp",
+      "text": "Doch Philipp kommt nicht. Er schließt in diesem Jahr Frieden mit Rom, und die Römer stimmen gern zu, weil sie vor dem Feldzug in Afrika alle anderen Kriege loswerden wollen. Damit fällt ein Verbündeter weg, der Hannibal ohnehin schon seit Jahren nichts mehr genützt hat.",
+      "spoken": "Doch Philipp kommt nicht. Er schließt in diesem Jahr Frieden mit Rom, und die Römer stimmen gern zu, weil sie vor dem Feldzug in Afrika alle anderen Kriege loswerden wollen. Damit fällt ein Verbündeter weg, der Hannibal ohnehin schon seit Jahren nichts mehr genützt hat.",
+      "seconds": 12.269
+    },
+    {
+      "id": "locri-handwerker",
+      "text": "Dann verschafft ein Zufall Scipio eine Gelegenheit. An der Küste von Bruttium liegt Locri, eine Stadt, die zu Hannibal hält und zwei Burgen hat. Römische Plünderer nehmen vor ihren Mauern ein paar Handwerker gefangen, die in einer dieser Burgen für die Karthager arbeiten. Wenn man sie freikauft, sagen die Gefangenen, können sie die Burg öffnen.",
+      "spoken": "Dann verschafft ein Zufall Scipio eine Gelegenheit. An der Küste von Bruttium liegt Locri, eine Stadt, die zu Hannibal hält und zwei Burgen hat. Römische Plünderer nehmen vor ihren Mauern ein paar Handwerker gefangen, die in einer dieser Burgen für die Karthager arbeiten. Wenn man sie freikauft, sagen die Gefangenen, können sie die Burg öffnen.",
+      "seconds": 17.636
+    },
+    {
+      "id": "locri-leitern",
+      "text": "Scipio greift zu, dreitausend Mann rücken aus Regium heran, und um Mitternacht lassen die Handwerker von oben Leitern herunter. Als die Wachen aufwachen, sind die Römer schon in der Burg. Die Karthager flüchten in die andere, und nun sitzt auf jedem der beiden Hügel ein Feind, und dazwischen liegt die Stadt.",
+      "spoken": "Scipio greift zu, dreitausend Mann rücken aus Regium heran, und um Mitternacht lassen die Handwerker von oben Leitern herunter. Als die Wachen aufwachen, sind die Römer schon in der Burg. Die Karthager flüchten in die andere, und nun sitzt auf jedem der beiden Hügel ein Feind, und dazwischen liegt die Stadt.",
+      "seconds": 14.961
+    },
+    {
+      "id": "locri-hannibal",
+      "text": "Hannibal rückt selbst heran und lässt der Burg ausrichten, dass sie bei Tagesanbruch angreifen soll, während er von der anderen Seite die Stadt stürmt. Doch als es hell wird, fehlen ihm die Leitern. Also reitet er mit einigen Numidiern an der Mauer entlang, um eine schwache Stelle zu suchen.",
+      "spoken": "Hannibal rückt selbst heran und lässt der Burg ausrichten, dass sie bei Tagesanbruch angreifen soll, während er von der anderen Seite die Stadt stürmt. Doch als es hell wird, fehlen ihm die Leitern. Also reitet er mit einigen Numidiern an der Mauer entlang, um eine schwache Stelle zu suchen.",
+      "seconds": 14.386
+    },
+    {
+      "id": "locri-bolzen",
+      "text": "Plötzlich bricht der Mann neben ihm zusammen, getroffen vom Geschoss einer Wurfmaschine. Hätte es Hannibal getroffen, wäre der Krieg womöglich vorbei gewesen. Er lässt zum Rückzug blasen und baut sein Lager außerhalb der Schussweite auf.",
+      "spoken": "Plötzlich bricht der Mann neben ihm zusammen, getroffen vom Geschoss einer Wurfmaschine. Hätte es Hannibal getroffen, wäre der Krieg womöglich vorbei gewesen. Er lässt zum Rückzug blasen und baut sein Lager außerhalb der Schussweite auf.",
+      "seconds": 12.074
+    },
+    {
+      "id": "locri-schiffe",
+      "text": "Hannibal weiß noch nicht, wer unterwegs ist. In Messina hat Scipio gehört, dass sein Gegner auf Locri marschiert. Der Konsul wartet nur ab, bis die Strömung in der Meerenge dreht, und kommt noch am selben Tag mit der Flotte nach Locri. Vor Sonnenuntergang sind seine Männer in der Stadt, und Hannibal erfährt es nicht.",
+      "spoken": "Hannibal weiß noch nicht, wer unterwegs ist. In Messina hat Scipio gehört, dass sein Gegner auf Locri marschiert. Der Konsul wartet nur ab, bis die Strömung in der Meerenge dreht, und kommt noch am selben Tag mit der Flotte nach Locri. Vor Sonnenuntergang sind seine Männer in der Stadt, und Hannibal erfährt es nicht.",
+      "seconds": 15.713
+    },
+    {
+      "id": "locri-tor",
+      "text": "Am nächsten Morgen sind die Leitern fertig, und Hannibal führt sein Heer gegen die Mauer. Da geht das Tor auf, und die Römer stürmen ihm entgegen. Drinnen steht der Konsul selbst, und Hannibal weiß es noch immer nicht.",
+      "spoken": "Am nächsten Morgen sind die Leitern fertig, und Hannibal führt sein Heer gegen die Mauer. Da geht das Tor auf, und die Römer stürmen ihm entgegen. Drinnen steht der Konsul selbst, und Hannibal weiß es noch immer nicht.",
+      "seconds": 10.227
+    },
+    {
+      "id": "locri-nacht",
+      "text": "Etwa zweihundert Karthager fallen, die übrigen führt Hannibal ins Lager zurück. Als er hört, dass der Konsul selbst in der Stadt ist, bricht er in der Nacht auf. Er ist wahrscheinlich in der Überzahl, und Scipio hat nur ein paar tausend Mann bei sich. Nie wieder ist sein gefährlichster Gegner so schwach in seiner Reichweite. Hannibal lässt ihn stehen.",
+      "spoken": "Etwa zweihundert Karthager fallen, die übrigen führt Hannibal ins Lager zurück. Als er hört, dass der Konsul selbst in der Stadt ist, bricht er in der Nacht auf. Er ist wahrscheinlich in der Überzahl, und Scipio hat nur ein paar tausend Mann bei sich. Nie wieder ist sein gefährlichster Gegner so schwach in seiner Reichweite. Hannibal lässt ihn stehen.",
+      "seconds": 17.498
+    },
+    {
+      "id": "locri-pleminius",
+      "text": "Auch für Scipio nimmt die Sache kein gutes Ende. Er kehrt nach Sizilien zurück und überlässt die Stadt einem Offizier namens Pleminius. Der plündert mit seinen Leuten schlimmer als die Karthager zuvor und vergreift sich sogar am Schatz eines uralten Heiligtums. Weil Scipio ihn trotzdem im Amt lässt, hat Fabius bald eine neue Waffe gegen ihn.",
+      "spoken": "Auch für Scipio nimmt die Sache kein gutes Ende. Er kehrt nach Sizilien zurück und überlässt die Stadt einem Offizier namens Pleminius. Der plündert mit seinen Leuten schlimmer als die Karthager zuvor und vergreift sich sogar am Schatz eines uralten Heiligtums. Weil Scipio ihn trotzdem im Amt lässt, hat Fabius bald eine neue Waffe gegen ihn.",
+      "seconds": 17.844
+    },
+    {
+      "id": "lacinium-seuche",
+      "text": "Für Hannibal wird dieser Sommer bitter. In Bruttium bricht eine Seuche aus, die Römer und Karthager trifft, und seine Männer leiden dazu noch Hunger. Etwa achtzig karthagische Frachtschiffe werden vor Sardinien abgefangen, und nach einem Bericht hatten sie Getreide für ihn an Bord. Ein anderer sagt, es sei nur Beute gewesen.",
+      "spoken": "Für Hannibal wird dieser Sommer bitter. In Bruttium bricht eine Seuche aus, die Römer und Karthager trifft, und seine Männer leiden dazu noch Hunger. Etwa achtzig karthagische Frachtschiffe werden vor Sardinien abgefangen, und nach einem Bericht hatten sie Getreide für ihn an Bord. Ein anderer sagt, es sei nur Beute gewesen.",
+      "seconds": 15.906
+    },
+    {
+      "id": "lacinium-altar",
+      "text": "So verbringt er die Monate bei dem Tempel am Kap Lacinium, und dort lässt er aufschreiben, was er getan hat. Er wählt zwei Sprachen, Punisch und Griechisch. Vermutlich schreibt er für Menschen, die er nie sehen wird.",
+      "spoken": "So verbringt er die Monate bei dem Tempel am Kap Lacinium, und dort lässt er aufschreiben, was er getan hat. Er wählt zwei Sprachen, Punisch und Griechisch. Vermutlich schreibt er für Menschen, die er nie sehen wird.",
+      "seconds": 11.258
+    },
+    {
+      "id": "lacinium-polybius",
+      "text": "Einer von ihnen ist Polybius. Der Grieche schreibt die Geschichte dieses Krieges und findet am Kap eine Bronzetafel, die Hannibal hat beschriften lassen. Darauf steht genau, welche Truppen er einst in Spanien und Afrika zurückgelassen hat, bis zum letzten Reiter und bis zum letzten Elefanten, einundzwanzig an der Zahl.",
+      "spoken": "Einer von ihnen ist Polybius. Der Grieche schreibt die Geschichte dieses Krieges und findet am Kap eine Bronzetafel, die Hannibal hat beschriften lassen. Darauf steht genau, welche Truppen er einst in Spanien und Afrika zurückgelassen hat, bis zum letzten Reiter und bis zum letzten Elefanten, einundzwanzig an der Zahl.",
+      "seconds": 15.967
+    },
+    {
+      "id": "lacinium-glauben",
+      "text": "So genaue Zahlen wirken fast verdächtig, wie bei jemandem, der etwas vortäuschen will, und Polybius weiß das. Er hält die Tafel trotzdem für völlig zuverlässig, weil sie von dem Mann selbst stammt, der diese Truppen befehligt hat. Deshalb übernimmt er die Zahlen, und deshalb kennen wir sie noch heute.",
+      "spoken": "So genaue Zahlen wirken fast verdächtig, wie bei jemandem, der etwas vortäuschen will, und Polybius weiß das. Er hält die Tafel trotzdem für völlig zuverlässig, weil sie von dem Mann selbst stammt, der diese Truppen befehligt hat. Deshalb übernimmt er die Zahlen, und deshalb kennen wir sie noch heute.",
+      "seconds": 15.326
+    },
+    {
+      "id": "lacinium-alpen",
+      "text": "Auch die wichtigste Zahl steht dort. Als Hannibal von den Alpen herunterkam, hatte er noch zwölftausend Libyer, achttausend Iberer und höchstens sechstausend Reiter. An der Rhône waren es vorher noch ungefähr sechsundvierzigtausend Mann gewesen. Fast die Hälfte war in den Bergen geblieben, und er hat das Ergebnis selbst in Metall geschrieben.",
+      "spoken": "Auch die wichtigste Zahl steht dort. Als Hannibal von den Alpen herunterkam, hatte er noch zwölftausend Libyer, achttausend Iberer und höchstens sechstausend Reiter. An der Rhône waren es vorher noch ungefähr sechsundvierzigtausend Mann gewesen. Fast die Hälfte war in den Bergen geblieben, und er hat das Ergebnis selbst in Metall geschrieben.",
+      "seconds": 17.289
+    },
+    {
+      "id": "lacinium-schwur",
+      "text": "Noch etwas wissen wir nur von ihm selbst. Als Junge, so wird er Jahre später einem König erzählen, der ihm nicht mehr traut, habe er an einem Altar geschworen, niemals ein Freund der Römer zu sein. Zahlen kann man nachrechnen, aber ob es den Schwur wirklich gab, weiß nur er.",
+      "spoken": "Noch etwas wissen wir nur von ihm selbst. Als Junge, so wird er Jahre später einem König erzählen, der ihm nicht mehr traut, habe er an einem Altar geschworen, niemals ein Freund der Römer zu sein. Zahlen kann man nachrechnen, aber ob es den Schwur wirklich gab, weiß nur er.",
+      "seconds": 12.527
+    },
+    {
+      "id": "ende-stein",
+      "text": "In Rom sucht man währenddessen Hilfe bei den Göttern. In den heiligen Büchern findet man einen Spruch, nach dem ein Feind aus Italien vertrieben werden kann, wenn die große Mutter der Götter aus Asien nach Rom kommt. Gesandte holen ihren heiligen Stein bei einem König im Osten, und die Frauen Roms reichen ihn von Hand zu Hand durch die Stadt. Viele hoffen, dass der Krieg bald zu Ende geht.",
+      "spoken": "In Rom sucht man währenddessen Hilfe bei den Göttern. In den heiligen Büchern findet man einen Spruch, nach dem ein Feind aus Italien vertrieben werden kann, wenn die große Mutter der Götter aus Asien nach Rom kommt. Gesandte holen ihren heiligen Stein bei einem König im Osten, und die Frauen Roms reichen ihn von Hand zu Hand durch die Stadt. Viele hoffen, dass der Krieg bald zu Ende geht.",
+      "seconds": 18.133
+    },
+    {
+      "id": "ende-afrika",
+      "text": "In Italien aber hält Hannibal noch immer Bruttium, im Norden sammelt Mago seine Truppen, und Scipio hat auf Sizilien ein Heer aus Freiwilligen und Verbannten. Damit will er in ein Land fahren, in dem es nach den Worten des Fabius keinen Hafen für ihn gibt. Einen mächtigen Freund glaubt er dort zu haben, den König Syphax. Und Syphax heiratet gerade die Tochter des Karthagers Hasdrubal.",
+      "spoken": "In Italien aber hält Hannibal noch immer Bruttium, im Norden sammelt Mago seine Truppen, und Scipio hat auf Sizilien ein Heer aus Freiwilligen und Verbannten. Damit will er in ein Land fahren, in dem es nach den Worten des Fabius keinen Hafen für ihn gibt. Einen mächtigen Freund glaubt er dort zu haben, den König Syphax. Und Syphax heiratet gerade die Tochter des Karthagers Hasdrubal.",
+      "seconds": 19.252
+    }
+  ]
+}
