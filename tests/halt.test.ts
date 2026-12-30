@@ -39,6 +39,7 @@ test("Halt: the ditch is dug before the stakes, both leave the gates open, and t
   assert.ok(Math.max(...p.dug.map((q) => q.to)) < Math.min(...p.stakes.map((q) => q.at)));
   for (const q of p.dug) assert.ok(q.to - q.from >= 1, "every stretch of the ditch gets dug");
   assert.ok(Math.max(...p.stakes.map((q) => q.at)) <= now.done);
+  assert.ok(new Set(p.lit).size === 6, "no more lights than the renderer has lamps");
   for (const q of p.tents) assert.ok(q.down + 2.2 < now.to && q.up < now.done);
   const gate = (Math.PI / 180) * (90 - 50);
   assert.ok(p.stakes.every((q) => Math.abs(q.a - gate) > 0.05));

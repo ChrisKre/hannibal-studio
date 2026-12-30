@@ -91,12 +91,15 @@ export const standHalt: Stand<HaltNow> = (out, now, ground) => {
     const [x, y] = at(q.x, q.y);
     const z = height(x, y);
     const id = 700 + 31 * i + 7 * ground.i;
-    if (burns > 0.02) flames(out, H, t, x, y, z + 0.1 * k, 0.62 * k * burns, id, burns);
+    if (burns > 0.02) {
+      const lamps = out.glows.length;
+      flames(out, H, t, x, y, z + 0.1 * k, 0.62 * k * burns, id, burns);
+      if (!p.lit.includes(i)) out.glows.length = lamps;
+    }
     // Thin smoke; it stands a little longer than the fire.
     const smokes = ease((t - q.from - 0.5) / 3) * (1 - ease((t - q.to - 1) / 5));
     if (smokes > 0.02) column(out.smoke, H, t, x, y, z + 0.9 * k, 0.55 * k, 6.5 * k, id, 0.34 * smokes);
   }
-
   const tilt = 0.35;
   for (const q of p.arms)
     if (t >= q.from && t < q.to) {

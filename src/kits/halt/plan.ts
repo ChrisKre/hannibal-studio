@@ -60,10 +60,23 @@ export interface Dug {
   from: number;
   to: number;
 }
+/**
+ * As many lamps as the renderer has (`lamps.most` in data/block-style.json). It lights the ground round the strongest fires; with
+ * more fires than lamps their light would jump from one to another, so these stay the same, as far apart as can be.
+ */
+const LAMPS = 6;
+function litOf(fires: readonly Fire[]): number[] {
+  const lit = [0];
+  const free = (i: number) => Math.min(...lit.map((j) => Math.hypot(fires[i]!.x - fires[j]!.x, fires[i]!.y - fires[j]!.y)));
+  while (lit.length < Math.min(LAMPS, fires.length)) lit.push(fires.map((_, i) => i).reduce((a, b) => (free(b) > free(a) ? b : a)));
+  return lit;
+}
 export interface Plan {
   ways: Way[];
   tents: Tent[];
   fires: Fire[];
+  /** Which fires light the ground round them. */
+  lit: number[];
   dug: Dug[];
   stakes: { a: number; at: number; j: number }[];
   /** Wood on the ground, from when to when. */
@@ -338,7 +351,7 @@ export function planOf(now: HaltNow, before: readonly Soldier[], after: Readonly
   }).filter((q) => free(q.a)) : [];
   const many = Math.round((TAU * R) / 0.62);
   const stakes = now.palisade ? Array.from({ length: many }, (_, j) => ({ a: (j / many) * TAU - Math.PI, j, at: dug + 1.4 + (D - dug - 1.6) * (0.15 + 0.85 * H(j, 73)) })).filter((q) => free(q.a)) : [];
-  return { ways, tents, fires, dug: ditch, stakes, logs, arms, chief };
+  return { ways, tents, fires, lit: litOf(fires), dug: ditch, stakes, logs, arms, chief };
 }
 
 export interface Seen {
