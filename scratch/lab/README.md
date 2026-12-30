@@ -10,7 +10,8 @@ Prototypes of the innovation lab ([ideas](../../docs/lab/ideas.md)). Throw-away 
 | `sound/` | 3, the war as music | `prep.ts` reads the events, `score.py` makes the sound, `page.html` the picture |
 | `troops/` | 18, troops man by man | `sim.ts` is the fight (five layers), `scene.ts` its invented order, `today.ts` the same order through the studio's code, `bake.ts` writes and measures both, `check.ts` tries other dials; `column.ts` does the same for a column over the Col Clapier on the heights `ground.ts` cuts out; `view.ts` draws, `site.ts` lays out a folder to film |
 | `arms/` | 19, horse, arrows, spears, elephants | `world.ts` works out the bodies (feet and dials from `troops/`), `scenes.ts` holds the invented orders, `check.ts` measures them (`node arms/check.ts 7,8,99` for three versions), `draw.ts` draws, `films.ts` says what each clip shows, `site.ts` lays out a folder to film |
-| `entrance/` | 30, the long shadow | `stage.ts` cuts the plain west of the Ticino out of the Copernicus tiles, `page.ts` is the scene in the studio's own renderer, `figure.ts` the shape that throws the shadow, `sound.py` the noises, `film.ts` the runner (a browser of its own for each worker: pages of one browser wait for one another) |
+| `west/`, `witness/`, `shadow/`, `rewind/` | [Round 3](../../docs/lab/round-3.md) | `west/` makes the relief and the data of the western Mediterranean and counts who tells which event; the other three make the clips |
+| `entrance/` | 31, the long shadow | `stage.ts` cuts the plain west of the Ticino out of the Copernicus tiles, `page.ts` is the scene in the studio's own renderer, `figure.ts` the shape that throws the shadow, `sound.py` the noises, `film.ts` the runner (a browser of its own for each worker: pages of one browser wait for one another) |
 | `film.mjs`, `say.ts` | | Films a page that has `draw(second)`; speaks lines with the studio's own voice |
 
 Python needs `numpy scipy pillow tifffile imagecodecs`; `film.mjs` needs Playwright (`NODE_PATH=$(npm root -g)`).
@@ -29,7 +30,7 @@ node troops/bake.ts FIGHT && node troops/check.ts && node troops/site.ts FIGHT t
 node troops/ground.ts TER COLUMN && LAND=COLUMN node troops/column.ts COLUMN && node troops/site.ts COLUMN COLUMN/../column.json && node film.mjs COLUMN column.mp4 58
 # 19: FILM is horse (27 seconds), close (8), missiles (34), spear (20) or elephants (24)
 node arms/check.ts && node arms/site.ts DIR FILM && node film.mjs DIR FILM.mp4 27
-# 30: needs the parchment ribbon of pull request 843 (work on its branch until it is merged) and `npm ci`. The tiles N45_00_E008 (DEM and its WBM mask) from https://copernicus-dem-30m.s3.amazonaws.com
+# 31: needs the parchment ribbon of pull request 843 (work on its branch until it is merged) and `npm ci`. The tiles N45_00_E008 (DEM and its WBM mask) from https://copernicus-dem-30m.s3.amazonaws.com
 cp entrance/scipio-africanus-near.jpg ../../data/portraits/ && cp entrance/scipio-africanus-near.jpg ../../data/portraits/scipio-africanus-far.jpg   # do not commit these two: his face is not decided
 node entrance/stage.ts DEM.tif WBM.tif && node entrance/film.ts entrance.mp4 0 49 4 ss=1      # 'only=card&ss=1' draws it without the shadow
 node say.ts voice.wav 49 "1.0|Vor der Schwadron ..." && python entrance/sound.py voice.wav mix.wav      # the sentences of `sohn-ritt` and `sohn-name` at 1, 7, 11.5, 20.5, 29, 35 and 41 seconds

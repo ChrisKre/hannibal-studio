@@ -33,7 +33,14 @@
 | 21 | [The rain before the battle](round-2.md#the-rain-before-the-battle) | Maps | M | Low | **Picked** 30 Dec 2026 for Hannibal episode 6, issue #842 |
 | 22 | [The star over the pass](round-2.md#the-star-that-dates-the-pass) | Storytelling | S | Medium | **Picked** 30 Dec 2026, only as an easter egg in Hannibal episode 4, issue #851 |
 | 23 | [The ring at Cannae](round-2.md#the-ring-at-cannae) | Storytelling | M | Medium | Tested; second version made after the owner's answer, waits for him |
-| 30 | [The long shadow: an entrance for a new person](#30-the-long-shadow) | Storytelling | M | Low | Tested, waits for the owner |
+| 24 | [Put out the witnesses](round-3.md#put-out-the-witnesses) | Storytelling | S to M | Low | Tested for Hannibal episode 24, waits for the owner |
+| 25 | [What is not certain casts no shadow](round-3.md#what-is-not-certain-casts-no-shadow) | Storytelling | S to M | Medium | Tested for Hannibal episode 11, waits for the owner |
+| 26 | [The shadows of Cannae at Zama](#26-the-shadows-of-cannae-at-zama) | Storytelling | M | High | New |
+| 27 | [Seven years at one gate](#27-seven-years-at-one-gate) | Storytelling | M | Medium | New |
+| 28 | [The men of Cannae carry a sign](#28-the-men-of-cannae-carry-a-sign) | Storytelling | S | Low | New |
+| 29 | [Weigh the bad silver](#29-weigh-the-bad-silver) | Storytelling | S | Low | New |
+| 30 | [The war runs backwards](round-3.md#the-war-runs-backwards) | Storytelling | S to M | Low | Tested for Hannibal episode 15, waits for the owner |
+| 31 | [The long shadow: an entrance for a new person](#31-the-long-shadow) | Storytelling | M | Low | Tested, waits for the owner |
 
 ## Tested
 
@@ -119,7 +126,7 @@
 - **Mind:** fights are seen at least 4 km wide ([decisions](../decisions.md#battles)), so most of this shows only in the short close moments.
 - **Effort:** a guess: two or three pull requests for horse, one for javelins, since the [volleys](../features/encounters/formats.md#javelins-and-arrows) exist, two for elephants, after [#835](https://github.com/ChrisKre/hannibal-studio/issues/835). **Risk:** medium. **Licence:** our own code.
 
-### 30. The long shadow
+### 31. The long shadow
 
 ![The rider's evening shadow is a commander's, just before his name](evidence/entrance.jpg)
 
@@ -130,6 +137,7 @@
 - **What the test showed:** a cut-out shape that is not drawn, only throws its shadow, stands at his feet under the studio's low sun. So the shadow lies over ground and men by itself. It is no animated figure: only the hem of the cloak moves.
 - **Holds:** the rescue in Polybius 10.3 (`son-saves-father`), disputed by the slave of Coelius (`livy-coelius-ligurian-slave`); the command in Spain in Livy 26.18 (`scipio-chosen-for-spain`).
 - **Invented:** the place of the fight (plain west of the Ticino, heights smoothed), the evening, the direction of the sun, numbers and order of the men, the clothes of the shadow. His portrait is cut from his banner picture; a face of his own needs the owner's yes.
+- **Clashes with** idea 25, [what is not certain casts no shadow](round-3.md#what-is-not-certain-casts-no-shadow): there a doubted story loses its shadow, here a disputed one gets a huge one. Only one of the two can hold in the series, unless this shadow goes when the script names the doubt (`sohn-sklave`).
 - **Needs:** the parchment ribbon ([#843](https://github.com/ChrisKre/hannibal-studio/pull/843)), and a way for the engine to throw a shadow from a cut-out shape.
 - **Effort:** a guess: M. **Risk:** low. **Licence:** Copernicus GLO-30, free with its credit; everything else is our own.
 
@@ -222,6 +230,28 @@
 - **In one sentence:** the North Sea runs dry, people live there, and it fills again: from Doggerland to the lost town of Rungholt.
 - **Why:** a country nobody has seen, off the German coast. **Reuse:** the terrain engine, peoples on the move, night and fog.
 - **Data:** seabed heights and [submerged landscapes of EMODnet](https://emodnet.ec.europa.eu/en/submerged-landscapes-european-seas). **Effort:** L. **Risk:** medium: the ground itself rose and sank, so lowering today's sea is wrong. **Unproven:** the licence (the page names none), and a reconstruction we may use. Television has told Doggerland; the new part would be the moving map.
+
+### 26. The shadows of Cannae at Zama
+
+- **In one sentence:** when the horsemen come back at Zama, the long shadows on the ground move as the armies moved at Cannae, with the sides exchanged.
+- **Serves:** episode 28, where the plan has the callback "horsemen strike from behind, as at Cannae". The viewer would feel it before he is told.
+- **Effort:** M, after the Cannae film, whose fight it takes. **Risk:** high: it may only confuse, and it breaks the rule of the [shadow idea of round 3](round-3.md#what-is-not-certain-casts-no-shadow), that a shadow means "this happened here". Only one of the two can be built.
+
+### 27. Seven years at one gate
+
+- **In one sentence:** one fixed view of Capua from 217 to 211 BC, from the inside: who comes in through the gate, who holds the wall, and who is left at the end.
+- **Serves:** episode 17, which punishes the city; the viewer would have lived there first. **Reuse:** twelve events of ours happen at Capua, more than at any other town that changes sides (Tarentum has four, Locri three).
+- **Effort:** M. **Risk:** medium: episodes 11, 14 and 16 tell parts of it already.
+
+### 28. The men of Cannae carry a sign
+
+- **In one sentence:** the survivors whom Rome banishes stay a shade paler than all other Romans, from episode 11 on, until they may go home in episode 29.
+- **Serves:** the arc `die-maenner-von-cannae` over six episodes, the longest callback of the series. **Effort:** S: a second shade for one unit. **Risk:** low. **Unproven:** whether anyone notices it over months between two films.
+
+### 29. Weigh the bad silver
+
+- **In one sentence:** Carthage's payment of 199 BC lies on a scale, and a quarter of it is base metal.
+- **Serves:** episode 29 or 30, which so far do not tell it: it shows why Hannibal later looks into the books. **Rests on:** `hoyos-bad-silver-in-199`: fifty of two hundred talents, one modern book. **Effort:** S. **Risk:** low.
 
 ## Dropped
 
