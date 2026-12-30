@@ -1,0 +1,441 @@
+{
+  "episode": "der-weg-nach-cannae",
+  "version": 1,
+  "date": "2026-12-30",
+  "language": "de",
+  "covers": "Die ganze Folge 9 in elf Szenen. Entstanden zusammen mit dem ersten Skriptentwurf (der-weg-nach-cannae-a), weil der Owner am 29. Dezember gebeten hat, die Folgen der Reihe nach zu schreiben und sie danach gemeinsam zu verfeinern.",
+  "archetype": "countdown",
+  "why": "Alle wissen, dass die Schlacht kommt. Die Spannung liegt darin, wer an welchem Tag das Sagen hat, und wie viele Tage noch bleiben.",
+  "stakes": "Acht Legionen, das größte Heer, das Rom bis dahin aufgestellt hat.",
+  "viewer_knows": [
+    {
+      "what": "Das leere Lager ist eine Falle. Wer hinter den Hügeln liegt, erfahren wir erst mit den zwei Sklaven.",
+      "facts": [
+        "livy-statilius-smells-a-trap",
+        "livy-hannibal-leaves-his-camp-full"
+      ],
+      "until": "das-silber"
+    },
+    {
+      "what": "Das Kommando wechselt jeden Tag. Von da an zählt der Zuschauer mit.",
+      "facts": [
+        "alternate-days-command"
+      ],
+      "until": "der-letzte-tag"
+    },
+    {
+      "what": "NICHT sagen: wie die Schlacht ausgeht und wer von den beiden Konsuln sie überlebt.",
+      "facts": [
+        "goldsworthy-varro-scapegoat"
+      ]
+    }
+  ],
+  "arcs": [
+    "der-mann-der-wartete"
+  ],
+  "clock": {
+    "what": "Erst das Getreide: Hannibals Vorrat reicht kaum zehn Tage. Dann die Tage der Konsuln, die sich im Kommando abwechseln: Varro rückt vor, Paullus baut zwei Lager, Paullus bleibt im Lager, und morgen ist Varro dran.",
+    "facts": [
+      "hannibal-ten-days-corn",
+      "alternate-days-command",
+      "two-camps-on-the-aufidus",
+      "hannibal-offers-battle-216"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "das-leere-lager",
+      "place": "In Hannibals Lager",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Drei Reiter in einem Lager ohne Menschen",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Auf dem Weg liegt Silber, und die Soldaten wollen herein",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Warum will Rom jetzt doch die Schlacht?",
+        "facts": [
+          "senate-orders-battle"
+        ]
+      }
+    },
+    {
+      "id": "der-winter",
+      "place": "Bei Geronium und in Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die Heere liegen sich gegenüber",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Der Krieg frisst Roms Geld auf",
+          "facts": [
+            "livy-naples-golden-bowls"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Verbündeten schicken Gold, Getreide und eine Siegesgöttin",
+          "facts": [
+            "livy-naples-golden-bowls",
+            "livy-hiero-sends-help-216"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Einen Sieg könnten sie gebrauchen",
+        "facts": [
+          "livy-hiero-sends-help-216"
+        ]
+      }
+    },
+    {
+      "id": "die-wahl",
+      "place": "In Rom, bei der Wahl",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ein Volkstribun hetzt gegen die Adligen",
+          "facts": [
+            "livy-herennius-blames-the-nobles"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Varro wird gewählt, als Einziger",
+          "facts": [
+            "varro-alone-elected"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Adligen stellen ihm Paullus zur Seite",
+          "facts": [
+            "paullus-a-match"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "livy-varro-backs-the-bill",
+          "goldsworthy-butcher-invective"
+        ],
+        "how": "Der Metzger wird als Gerede erzählt, und Goldsworthy sagt mit Namen, dass er darauf nichts gibt."
+      },
+      "hook": {
+        "what": "Er wird Varros Kollege, und zugleich sein Gegner",
+        "facts": [
+          "paullus-a-match"
+        ]
+      }
+    },
+    {
+      "id": "acht-legionen",
+      "place": "Vor den Toren Roms",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Der Senat stellt acht Legionen auf und befiehlt die Schlacht",
+          "facts": [
+            "eight-legions",
+            "senate-orders-battle"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Soldaten schwören, Verbündete wollen Rache",
+          "facts": [
+            "livy-soldiers-bound-by-oath",
+            "goldsworthy-army-eager-216"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Varro verspricht zu viel, und Paullus sagt es",
+          "facts": [
+            "livy-varro-promises-a-quick-end"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "eight-legions",
+          "livy-levy-uncertain"
+        ],
+        "how": "Das Skript folgt Polybius und Goldsworthy und sagt, dass Livius auch andere Zahlen gelesen hat."
+      },
+      "hook": {
+        "what": "Wie kann jemand in der Toga wissen, was er in der Rüstung tun muss?",
+        "facts": [
+          "livy-varro-promises-a-quick-end"
+        ]
+      }
+    },
+    {
+      "id": "der-rat",
+      "place": "Beim Aufbruch aus Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Fabius warnt Paullus vor Varro",
+          "facts": [
+            "livy-fabius-advises-paullus"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Paullus weiß, wie schwer das wird",
+          "facts": [
+            "livy-paullus-fears-the-voters"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "livy-fabius-advises-paullus",
+          "goldsworthy-paullus-not-fabian"
+        ],
+        "how": "Erzählt als Livius' Geschichte. Danach Goldsworthy mit Namen, der keinen guten Grund sieht, das zu glauben."
+      },
+      "hook": {
+        "what": "Ein anderer Ort wird berühmter sein als der Trasimenische See",
+        "facts": [
+          "livy-fabius-advises-paullus"
+        ]
+      }
+    },
+    {
+      "id": "das-grosse-heer",
+      "place": "Bei Geronium",
+      "chain": [
+        {
+          "link": "start",
+          "what": "So viele Römer standen noch nie vor Hannibal",
+          "facts": [
+            "eight-legions",
+            "livy-two-camps-at-geronium"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Er freut sich, denn sein Getreide geht aus",
+          "facts": [
+            "hannibal-ten-days-corn"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Der erste Zusammenstoß entzweit die Konsuln",
+          "facts": [
+            "livy-skirmish-1700"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "livy-two-camps-at-geronium",
+          "hannibal-ten-days-corn",
+          "livy-skirmish-1700",
+          "eight-legions"
+        ],
+        "how": "Livius steht mit Namen da. Dass Polybius die Konsuln erst später zum Heer kommen lässt und dass Goldsworthy an der Not zweifelt, sagen zwei Beats nach dem leeren Lager."
+      },
+      "hook": {
+        "what": "Varro: Heute hätten wir den Krieg beenden können!",
+        "facts": [
+          "livy-skirmish-1700"
+        ]
+      }
+    },
+    {
+      "id": "das-silber",
+      "place": "Zwischen den beiden Lagern",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibals Lager ist leer",
+          "facts": [
+            "livy-hannibal-leaves-his-camp-full"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Feuer brennen nur auf einer Seite",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Soldaten hören nur das Wort Silber",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Varro steht schon im Tor, als die Zeichen ihn aufhalten",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Hinter den Hügeln liegt das ganze Heer",
+        "facts": [
+          "livy-chickens-and-two-slaves"
+        ]
+      }
+    },
+    {
+      "id": "der-hunger",
+      "place": "In Hannibals Lager",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibals Männer wollen Sold und Brot",
+          "facts": [
+            "livy-hannibal-marches-to-cannae"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er zieht dorthin, wo das Korn früher reif wird, und nimmt Cannae",
+          "facts": [
+            "livy-hannibal-marches-to-cannae",
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Wann die Konsuln dazukamen, ist nicht sicher",
+          "facts": [
+            "goldsworthy-consuls-arrive-late"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "hannibal-ten-days-corn",
+          "livy-hannibal-thinks-of-gaul",
+          "goldsworthy-flight-doubted",
+          "livy-two-camps-at-geronium",
+          "goldsworthy-consuls-arrive-late"
+        ],
+        "how": "Die Not wird als Gerücht erzählt, dann Goldsworthys Zweifel. Bei der Reihenfolge steht Livius neben Polybius, beide mit Namen."
+      },
+      "hook": {
+        "what": "Die Stadt heißt Cannae",
+        "facts": [
+          "hannibal-seizes-cannae"
+        ]
+      }
+    },
+    {
+      "id": "die-ebene",
+      "place": "In der Ebene am Aufidus",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Paullus will hier nicht kämpfen, Varro schon",
+          "facts": [
+            "aemilius-fears-the-plain"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Es kommt darauf an, wer heute befiehlt",
+          "facts": [
+            "alternate-days-command"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Als Paullus wieder dran ist, kann er nicht mehr zurück",
+          "facts": [
+            "two-camps-on-the-aufidus"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Zwischen den Lagern fließt der Aufidus",
+        "facts": [
+          "two-camps-on-the-aufidus"
+        ]
+      }
+    },
+    {
+      "id": "zwei-staedte",
+      "place": "In Hannibals Lager und in Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal zeigt seinen Männern die Ebene",
+          "facts": [
+            "hannibal-speaks-before-cannae"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "In Rom haben sie Angst und beten",
+          "facts": [
+            "polybius-rome-prays-before-cannae"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Gewinnt noch diese eine",
+        "facts": [
+          "hannibal-speaks-before-cannae"
+        ]
+      }
+    },
+    {
+      "id": "der-letzte-tag",
+      "place": "Am Fluss",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal bietet die Schlacht an, Paullus bleibt im Lager",
+          "facts": [
+            "hannibal-offers-battle-216"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Numidier jagen die Römer vom Wasser",
+          "facts": [
+            "numidians-raid-the-watering"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Soldaten ertragen das Warten kaum noch",
+          "facts": [
+            "polybius-soldiers-chafe-at-waiting"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Cliffhanger: Morgen ist Varro dran",
+        "facts": [
+          "alternate-days-command"
+        ]
+      }
+    }
+  ]
+}
