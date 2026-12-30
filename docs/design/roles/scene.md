@@ -44,7 +44,7 @@ For each beat in script order, as the brief's format says: stage and extent, cam
 
 ### Stills and the page
 
-Draw stills of each beat on the stage as it is (`board`), or from a rough scene at the beats' seconds (`animatic`): `npm run scene -- stills`. Raise `version`, write `changes` with `replies`: every comment of the owner's round, by its id, `answered` or `declined` with why (every must-change is one of the two). Set `changed_in` on the cards you redrew and `kept` on the ones he said to keep, and leave kept cards alone unless their beat changed. Publish the stills with the episode page's Storyboard tab (patch mode, so the earlier version's stills stay), then tell him: `npm run storyboard -- note BRIEF`, posted where he reads it.
+Draw stills of each beat on the stage as it is (`board`), from sketches: `npm run storyboard -- draw SCRIPT` ([how](../../features/storyboard-and-elements/README.md#how-a-cards-picture-is-drawn)); or from a rough scene at the beats' seconds (`animatic`): `npm run scene -- stills`. Raise `version`, write `changes` with `replies`: every comment of the owner's round, by its id, `answered` or `declined` with why (every must-change is one of the two). Set `changed_in` on the cards you redrew and `kept` on the ones he said to keep, and leave kept cards alone unless their beat changed. Publish the stills with the episode page's Storyboard tab (patch mode, so the earlier version's stills stay), then tell him: `npm run storyboard -- note BRIEF`, posted where he reads it.
 
 ### Reading the owner's boxes
 
