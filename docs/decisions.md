@@ -12,7 +12,8 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - The series has 30 episodes as a working draft, not as a final list. [7 Dec][7c] [7 Dec][7e]
 - The Caesar series tells the war in Gaul and the civil war, 58 to 44 BC, in two seasons of 12 and 10 episodes ([outline](../series/caesar/knowledge/outline.md)). The first works on its own; titles may still change. [30 Dec][30d] [30 Dec][30f]
 - Each episode is its own story with its own shape, never the same shape twice in a row. It has a title card and ends on a cliffhanger, without a preview. [8 Dec][8g] [17 Dec][17a]
-- **Scripts are told after the model of HistoryMarche:** a [narrator who sees the whole field](storytelling.md#the-narrator), both plans with their reasons, long sentences for the reasons and short ones at the turn. Tried on Cannae first. The Caesar series follows it too; the map explainers do not, their style is open. [30 Dec][30g]
+- **Scripts are told after the model of HistoryMarche:** a [narrator who sees the whole field](storytelling.md#the-narrator), both plans with their reasons, long sentences for the reasons and short ones at the turn. Tried on Cannae first. The Caesar series follows it too. [30 Dec][30g]
+- **Each type of series has its own storytelling blueprint.** This one is for war series; the map explainers work out theirs. [30 Dec][30g]
 - Rival theories may appear when they make the story better, always said as theories. [15 Dec][15a]
 
 ## Truth
