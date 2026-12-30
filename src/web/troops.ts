@@ -7,6 +7,7 @@
 import * as T from "three";
 import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
 import style from "../../data/block-style.json" with { type: "json" };
+import type { Busy } from "../kits/kit.ts";
 import type { Footing } from "../scene/block-ground.ts";
 import { type Act, type Block, H, soldierId } from "../scene/blocks.ts";
 import { type Figure, figures } from "../scene/figures.ts";
@@ -58,6 +59,8 @@ function man(gaul: boolean, bare: boolean) {
     ...shieldShape(gaul),
     // The second colour of a people that has one: a broad bar over the shield, a belt round the shirt.
     bands: mergeGeometries([[0.18, 0.52]].map(([r, y]) => at(new T.CylinderGeometry(r!, r!, 0.1, 10).scale(0.8, 1, 1.16), 0, y!, 0, W)))!,
+    // What he works with, by its middle: a handle with an iron at its end.
+    tool: mergeGeometries([at(new T.CylinderGeometry(0.02, 0.022, 0.78, 5), 0.3, 0, 0, WOOD, [0, 0, -Math.PI / 2]), at(new T.BoxGeometry(0.15, 0.05, 0.17), 0.72, 0, 0, IRON)])!,
     arm: gaul
       ? mergeGeometries([at(new T.BoxGeometry(0.46, 0.02, 0.055), 0.28, 0, 0, "#8f9698"), at(new T.BoxGeometry(0.05, 0.05, 0.16), 0.05, 0, 0, BRONZE)])!
       : mergeGeometries([at(new T.CylinderGeometry(0.016, 0.02, 1.35, 5), 0.2, 0, 0, WOOD, [0, 0, -Math.PI / 2]), at(new T.ConeGeometry(0.04, 0.17, 5), 0.95, 0, 0, "#d5d9da", [0, 0, -Math.PI / 2])])!,
@@ -158,13 +161,13 @@ export class TroopFigures {
     return this.B.multiplyMatrices(base, this.A.makeRotationFromEuler(this.E.set(0, ry, rz)).setPosition(x, y, z));
   }
   /** Draws the blocks that say what they do, and gives back the others. `bare`: the men without a shield (`Soldier.id`). */
-  draw(list: readonly Block[], on: Footing, t: number, bare?: ReadonlySet<string>): Block[] {
+  draw(list: readonly Block[], on: Footing, t: number, bare?: ReadonlySet<string>, busy?: ReadonlyMap<string, Busy>): Block[] {
     for (const k of Object.keys(this.m)) this.n[k] = 0;
     const rest: Block[] = [];
     const mine: Block[] = [];
     for (const q of list) (q.act && C[q.side] ? mine : rest).push(q);
     if (this.look === "mass") for (const q of mine) (this.there = q.there ?? 1), this.mass(q, q.act!, on, t);
-    else for (const f of figures(mine, t)) this.figure(f, on, t, bare);
+    else for (const f of figures(mine, t, busy)) this.figure(f, on, t, bare);
     for (const [k, o] of Object.entries(this.m)) {
       o.count = this.n[k]!;
       o.instanceMatrix.needsUpdate = o.instanceColor!.needsUpdate = o.geometry.attributes.there!.needsUpdate = true;
@@ -238,15 +241,20 @@ export class TroopFigures {
     // Dark green is lost on grass at any distance.
     const light = (act.tall && on.map ? style.campaign.men.light : 1) * menLight(q.side);
     const s = f.step * Math.PI;
+    // At work he bends to it and comes up again, each in his own time; at the fire he sits.
+    const [job, at_it] = f.busy ? [f.busy.work, f.busy.busy] : ["stand", 0];
+    const beat = Math.sin(t * (job === "hammer" ? 5.2 : 3.4) * (0.85 + 0.3 * H(k, 30)) + 9 * H(k, 31));
+    const stoop = at_it * ({ dig: 0.42 + 0.26 * beat, hammer: 0.12 + 0.14 * beat, pull: -0.16 + 0.12 * beat, bend: 0.6, sit: 0.1, carry: 0, stand: 0 } as const)[job];
+    const sits = job === "sit" ? at_it : 0;
     // Stepping back, the legs go the other way.
     const swing = Math.sin(s * gait) * 0.62 * go;
     // A horse nods at a walk; at a gallop it rocks, and its legs reach further.
     const bob = Math.abs(Math.cos(rides ? s / 2 : s)) * (0.035 + 0.03 * fast) * go * T0;
     const side = H(k, 9) < 0.5 ? -1 : 1;
-    const lean = (rides ? 0.3 : 1) * (-0.1 * go - 0.2 * flee) - 0.22 * cut + (rides ? Math.sin(s / 2) * (0.03 + 0.1 * fast) * go : 0);
+    const lean = (rides ? 0.3 : 1) * (-0.1 * go - 0.2 * flee) - 0.22 * cut - stoop + (rides ? Math.sin(s / 2) * (0.03 + 0.1 * fast) * go : 0);
     const z = boat || alone ? q.z - q.H / 2 : on.height(x, y) + (act.up ?? 0);
     // He falls to a side, as one piece, and lies in the grass.
-    this.M.compose(this.P.set(x, z + bob + low * 0.1 * T0, -y), this.Q.setFromEuler(this.E.set(low * side * 1.5, -h, lean * (1 - low))), this.S.setScalar(T0));
+    this.M.compose(this.P.set(x, z + bob + low * 0.1 * T0 - 0.33 * sits * T0, -y), this.Q.setFromEuler(this.E.set(low * side * 1.5, -h, lean * (1 - low))), this.S.setScalar(T0));
     const dark = light * (1 - 0.6 * low) * (0.9 + 0.25 * H(k, 13));
     const base = this.M.clone();
     let seat = base;
@@ -269,9 +277,13 @@ export class TroopFigures {
     this.put(`${kind}.body`, seat, null, 1.0 * dark);
     if (c.stripe) this.put(`${kind}.bands`, seat, c.stripe, 2.1 * dark);
     this.put(`${kind}.cloth`, seat, c.top, 1.75 * dark);
-    this.put(`${kind}.left`, this.joint(seat, 0, 0.45, 0, rides ? 0.5 : swing), null, dark);
-    this.put(`${kind}.right`, this.joint(seat, 0, 0.45, 0, rides ? 0.5 : -swing), null, dark);
+    this.put(`${kind}.left`, this.joint(seat, 0, 0.45, 0, rides ? 0.5 : swing + 1.35 * sits), null, dark);
+    this.put(`${kind}.right`, this.joint(seat, 0, 0.45, 0, rides ? 0.5 : -swing + 1.35 * sits), null, dark);
     // Marching: shield at the side, spear up. At blows: shield before him, spear levelled.
+    if (f.busy && !f.busy.armed) {
+      if (at_it > 0.05 && (job === "dig" || job === "hammer")) this.put(`${kind}.tool`, this.joint(seat, 0.12, 0.62, 0.12, job === "dig" ? -0.75 + 0.45 * beat : 0.35 - 0.95 * beat), null, 1.2 * dark);
+      return;
+    }
     if (!bare?.size || !bare.has(soldierId(q, k))) {
       const sh2 = this.joint(seat, 0.1 + 0.12 * war, 0.6, -0.2 + 0.1 * war, 0, 0.5 * (1 - war)).clone();
       this.put(`${kind}.shield`, sh2, c.top, SHIELD_LIGHT.shield * dark);
