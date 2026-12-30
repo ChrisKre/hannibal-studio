@@ -89,7 +89,7 @@ async function variant(off: string): Promise<void> {
     });
     await new Promise<void>((ok) => server.listen(0, "127.0.0.1", ok));
     const profile = mkdtempSync(join(tmpdir(), "card-probe-chrome-"));
-    const query = new URLSearchParams({ scene: opt("scene", "rhone-uebergang"), first: String(from * 30), count: String(frames), passes: String(passes), w: String(w), h: String(h), off });
+    const query = new URLSearchParams({ scene: opt("scene", "rhone-feldzug"), first: String(from * 30), count: String(frames), passes: String(passes), w: String(w), h: String(h), off });
     const chrome = spawn(chromePath(), [...flags, `--user-data-dir=${profile}`, "--window-size=800,600", `http://127.0.0.1:${(server.address() as AddressInfo).port}/?${query}`], { stdio: "ignore" });
     const timer = setTimeout(() => fail(new Error("no end within 15 minutes")), 900000);
     try {

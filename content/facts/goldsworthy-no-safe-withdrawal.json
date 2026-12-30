@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says that before Cannae it was genuinely difficult for the Romans to withdraw in the face of the enemy: they would have been vulnerable crossing the open plain, a retreat would have lowered the spirit of the eager soldiers, and feeding so many men was made far worse by the loss of the supplies at Cannae, so that a longer campaign would have forced the consuls to divide their forces",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p202"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Goldsworthy on why the consuls could not simply turn back",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "7110c3fd574fe4608f399a249870fa5c7dfc2db51a1010b4d823abff5665914f"
+  }
+}

@@ -4,7 +4,7 @@ What the files hold and what `npm run check` enforces. In plain words: the [fron
 
 ## Briefs: `content/briefs/ID.json`
 
-The visual brief, the storyboard of one script ([#113](https://github.com/ChrisKre/hannibal-studio/issues/113), [the storyboard](README.md)); first written for the Rhône pilot (`rhone-uebergang-b`). Types in `src/scene/brief.ts`.
+The visual brief, the storyboard of one script ([#113](https://github.com/ChrisKre/hannibal-studio/issues/113), [the storyboard](README.md)); first written for the Rhône pilot (its last one, version 11, is in git at `af27255f`). Types in `src/scene/brief.ts`.
 
 | Field | Says |
 |---|---|

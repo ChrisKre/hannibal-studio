@@ -385,7 +385,7 @@ async function previewWith(args: string[]): Promise<number> {
   try {
     const { light, rest } = lightArg(args);
     needsThree(sceneSite(ROOT, ""));
-    return await preview(ROOT, rest.find((a) => !a.startsWith("--")) ?? "rhone-uebergang-nah", { open: !rest.includes("--no-open") && process.env.npm_config_open !== "", light });
+    return await preview(ROOT, rest.find((a) => !a.startsWith("--")) ?? "rhone-am-fluss", { open: !rest.includes("--no-open") && process.env.npm_config_open !== "", light });
   } catch (e) {
     return fail((e as Error).message);
   }

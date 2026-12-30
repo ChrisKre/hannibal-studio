@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says the five hundred who had come through the lagoon ran as fast as they could to the gate where the fighting was; eyes and ears were so fixed on the fight there that no one noticed New Carthage had been taken behind them until missiles fell on their backs",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-46",
+      "words": "nemo ante ab tergo senserit captam urbem quam tela in aversos inciderunt"
+    },
+    {
+      "source": "livy-latin-26-46",
+      "words": "pergunt inde quanto maximo cursu poterant"
+    }
+  ],
+  "when": "209 BC",
+  "hook": "The defenders notice only when missiles hit them in the back",
+  "status": "compared",
+  "compared": {
+    "hash": "7d7f1a273cdefa1f9e80dd0f11c921a0b7ad8949cb0cc96d3d9354b0496c8913"
+  }
+}

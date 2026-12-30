@@ -1,0 +1,169 @@
+{
+  "script": "der-junge-scipio-a",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats der-junge-scipio-a, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/der-junge-scipio-a/ (outside git).",
+  "beats": [
+    {
+      "id": "stille-feld",
+      "text": "Die Bürger von Rom stehen auf einem Feld, und auf einmal ist es ganz still. Eben haben sie noch gejubelt. Sie haben einen Mann gewählt, und alle haben für ihn gestimmt. Jetzt fragen sie sich: Was haben wir da getan?",
+      "spoken": "Die Bürger von Rom stehen auf einem Feld, und auf einmal ist es ganz still. Eben haben sie noch gejubelt. Sie haben einen Mann gewählt, und alle haben für ihn gestimmt. Jetzt fragen sie sich: Was haben wir da getan?",
+      "seconds": 9.709
+    },
+    {
+      "id": "titel",
+      "text": "Folge achtzehn: Der junge Scipio.",
+      "spoken": "Folge achtzehn: Der junge Scipio.",
+      "seconds": 2.229
+    },
+    {
+      "id": "wahl-keiner",
+      "text": "Kurz vorher wollte noch keiner. Rom braucht einen Feldherrn für Spanien, und die mächtigen Männer schauen einander an. Da steigt einer auf eine Stelle, wo ihn alle sehen können. Ich mache es!",
+      "spoken": "Kurz vorher wollte noch keiner. Rom braucht einen Feldherrn für Spanien, und die mächtigen Männer schauen einander an. Da steigt einer auf eine Stelle, wo ihn alle sehen können. Ich mache es!",
+      "seconds": 9.488
+    },
+    {
+      "id": "wahl-name",
+      "text": "Er ist ungefähr vierundzwanzig. Er heißt Publius Cornelius Scipio, genau wie sein Vater. Sein Vater ist in Spanien gefallen. Sein Onkel auch.",
+      "spoken": "Er ist ungefähr vierundzwanzig. Er heißt Publius Cornelius Scipio, genau wie sein Vater. Sein Vater ist in Spanien gefallen. Sein Onkel auch.",
+      "seconds": 8.069
+    },
+    {
+      "id": "mut-po",
+      "text": "Du kennst ihn. Mit achtzehn war er auf seinem ersten Feldzug, am Po. Er sah seinen Vater mitten unter den Feinden, verwundet. Seine Reiter trauten sich nicht hin. Also ritt er allein los. So hat es sein Freund Laelius erzählt.",
+      "spoken": "Du kennst ihn. Mit achtzehn war er auf seinem ersten Feldzug, am Po. Er sah seinen Vater mitten unter den Feinden, verwundet. Seine Reiter trauten sich nicht hin. Also ritt er allein los. So hat es sein Freund Laelius erzählt.",
+      "seconds": 11.641
+    },
+    {
+      "id": "mut-schwert",
+      "text": "Nach Cannae wollten junge Adlige aus Italien fliehen. Da hat er sein Schwert gezogen und sie schwören lassen, dass sie Rom nicht im Stich lassen.",
+      "spoken": "Nach Cannae wollten junge Adlige aus Italien fliehen. Da hat er sein Schwert gezogen und sie schwören lassen, dass sie Rom nicht im Stich lassen.",
+      "seconds": 6.594
+    },
+    {
+      "id": "amt-zu-jung",
+      "text": "Mut hat er also. Und um Antworten ist er auch nicht verlegen. Einmal wollte er ein Amt haben, das bekommt man erst in einem bestimmten Alter. Du bist zu jung!, hieß es. Wenn mich alle Bürger wollen, sagte er, dann bin ich alt genug. So erzählt es Livius.",
+      "spoken": "Mut hat er also. Und um Antworten ist er auch nicht verlegen. Einmal wollte er ein Amt haben, das bekommt man erst in einem bestimmten Alter. Du bist zu jung!, hieß es. Wenn mich alle Bürger wollen, sagte er, dann bin ich alt genug. So erzählt es Livius.",
+      "seconds": 13.272
+    },
+    {
+      "id": "traum-mutter",
+      "text": "Bei Polybius geht es um dasselbe Amt, aber die Geschichte ist eine andere. Scipio hat einen Bruder, Lucius, und der will gewählt werden. Allein schafft er das wohl nicht. Da sagt Scipio zu seiner Mutter: Ich habe geträumt, zweimal schon. Lucius und ich kommen nach Hause, beide gewählt. Und du stehst in der Tür und küsst uns.",
+      "spoken": "Bei Polybius geht es um dasselbe Amt, aber die Geschichte ist eine andere. Scipio hat einen Bruder, Lucius, und der will gewählt werden. Allein schafft er das wohl nicht. Da sagt Scipio zu seiner Mutter: Ich habe geträumt, zweimal schon. Lucius und ich kommen nach Hause, beide gewählt. Und du stehst in der Tür und küsst uns.",
+      "seconds": 16.13
+    },
+    {
+      "id": "traum-toga",
+      "text": "Ach, wenn ich das nur erleben dürfte, sagt sie. Sollen wir es versuchen?, fragt er. Ja, sagt sie, und hält es für einen Scherz. Am Wahltag geht er aus dem Haus, bevor sie wach ist, in der weißen Toga der Bewerber. Er stellt sich neben seinen Bruder. Und beide werden gewählt.",
+      "spoken": "Ach, wenn ich das nur erleben dürfte, sagt sie. Sollen wir es versuchen?, fragt er. Ja, sagt sie, und hält es für einen Scherz. Am Wahltag geht er aus dem Haus, bevor sie wach ist, in der weißen Toga der Bewerber. Er stellt sich neben seinen Bruder. Und beide werden gewählt.",
+      "seconds": 14.388
+    },
+    {
+      "id": "traum-tuer",
+      "text": "Die Mutter läuft zur Tür und küsst sie, genau wie im Traum. Nur eins noch. Den Traum hat es nie gegeben.",
+      "spoken": "Die Mutter läuft zur Tür und küsst sie, genau wie im Traum. Nur eins noch. Den Traum hat es nie gegeben.",
+      "seconds": 5.821
+    },
+    {
+      "id": "tempel-allein",
+      "text": "Jeden Tag geht Scipio zuerst hinauf zum Kapitol. Er setzt sich in den Tempel, meistens allein, und bleibt eine Weile. Vorher beginnt er nichts. Die Leute reden darüber. Spricht er da mit den Göttern?",
+      "spoken": "Jeden Tag geht Scipio zuerst hinauf zum Kapitol. Er setzt sich in den Tempel, meistens allein, und bleibt eine Weile. Vorher beginnt er nichts. Die Leute reden darüber. Spricht er da mit den Göttern?",
+      "seconds": 9.875
+    },
+    {
+      "id": "tempel-schlange",
+      "text": "Manche erzählen sogar, sein Vater war gar kein Mensch. Eine riesige Schlange soll es gewesen sein, im Schlafzimmer seiner Mutter. Livius hält das für Unsinn. Scipio selbst sagt nicht ja. Aber er sagt auch nicht nein.",
+      "spoken": "Manche erzählen sogar, sein Vater war gar kein Mensch. Eine riesige Schlange soll es gewesen sein, im Schlafzimmer seiner Mutter. Livius hält das für Unsinn. Scipio selbst sagt nicht ja. Aber er sagt auch nicht nein.",
+      "seconds": 11.155
+    },
+    {
+      "id": "tempel-rechnen",
+      "text": "Glaubt er denn selbst daran? Livius weiß es nicht. Polybius ist sich sicher: Dieser Mann rechnet. Seine Soldaten sollen denken, dass der Plan von den Göttern kommt. Dann haben sie mehr Mut.",
+      "spoken": "Glaubt er denn selbst daran? Livius weiß es nicht. Polybius ist sich sicher: Dieser Mann rechnet. Seine Soldaten sollen denken, dass der Plan von den Göttern kommt. Dann haben sie mehr Mut.",
+      "seconds": 9.85
+    },
+    {
+      "id": "wahl-du",
+      "text": "Dieser Mann steht jetzt da oben, und du stehst unten auf dem Feld. Er ist jung, und ein ganz hohes Amt hatte er noch nie. In Spanien sind zwei Feldherren gestorben, sein Vater und sein Onkel. Aber sonst meldet sich keiner. Was tust du?",
+      "spoken": "Dieser Mann steht jetzt da oben, und du stehst unten auf dem Feld. Er ist jung, und ein ganz hohes Amt hatte er noch nie. In Spanien sind zwei Feldherren gestorben, sein Vater und sein Onkel. Aber sonst meldet sich keiner. Was tust du?",
+      "seconds": 12.115
+    },
+    {
+      "id": "wahl-jubel",
+      "text": "Alle stimmen für ihn, ohne Ausnahme. Und dann kommt die Stille vom Anfang. Er ist so jung! Und seine Familie trägt Trauer. Manchen graut es. Wir schicken ihn dorthin, wo sein Vater und sein Onkel begraben sind!",
+      "spoken": "Alle stimmen für ihn, ohne Ausnahme. Und dann kommt die Stille vom Anfang. Er ist so jung! Und seine Familie trägt Trauer. Manchen graut es. Wir schicken ihn dorthin, wo sein Vater und sein Onkel begraben sind!",
+      "seconds": 10.914
+    },
+    {
+      "id": "wahl-rede",
+      "text": "Scipio merkt, dass sie Angst bekommen. Er ruft sie noch einmal zusammen und redet, über sein Alter und über den Krieg. Er redet so, dass sie wieder Feuer fangen.",
+      "spoken": "Scipio merkt, dass sie Angst bekommen. Er ruft sie noch einmal zusammen und redet, über sein Alter und über den Krieg. Er redet so, dass sie wieder Feuer fangen.",
+      "seconds": 8.048
+    },
+    {
+      "id": "warum-nie",
+      "text": "So etwas hat es noch nie gegeben, sagt der Historiker Adrian Goldsworthy. Andere Männer, die so ein Heer bekamen, waren vorher schon einmal in einem hohen Amt. Scipio war dafür viel zu jung. Vielleicht, meint Goldsworthy, war alles längst entschieden, und das Volk sollte nur noch zustimmen.",
+      "spoken": "So etwas hat es noch nie gegeben, sagt der Historiker Adrian Goldsworthy. Andere Männer, die so ein Heer bekamen, waren vorher schon einmal in einem hohen Amt. Scipio war dafür viel zu jung. Vielleicht, meint Goldsworthy, war alles längst entschieden, und das Volk sollte nur noch zustimmen.",
+      "seconds": 14.362
+    },
+    {
+      "id": "warum-er",
+      "text": "Warum also er? Vielleicht wegen seines Namens. In Spanien folgen die Leute eher einem Mann als einem Staat. Und den Namen Scipio kennen sie dort gut. Wer früher seinem Vater gefolgt ist, der folgt vielleicht auch ihm.",
+      "spoken": "Warum also er? Vielleicht wegen seines Namens. In Spanien folgen die Leute eher einem Mann als einem Staat. Und den Namen Scipio kennen sie dort gut. Wer früher seinem Vater gefolgt ist, der folgt vielleicht auch ihm.",
+      "seconds": 11.401
+    },
+    {
+      "id": "nero-schlucht",
+      "text": "In Spanien hat vor ihm ein anderer das Heer geführt. Er heißt Nero. Nein, nicht der Kaiser. Und dieser Nero hat etwas geschafft. Hasdrubal, Hannibals Bruder, sitzt in einer Schlucht in der Falle.",
+      "spoken": "In Spanien hat vor ihm ein anderer das Heer geführt. Er heißt Nero. Nein, nicht der Kaiser. Und dieser Nero hat etwas geschafft. Hasdrubal, Hannibals Bruder, sitzt in einer Schlucht in der Falle.",
+      "seconds": 10.389
+    },
+    {
+      "id": "nero-reden",
+      "text": "Lass mich heraus, bietet Hasdrubal an, dann verlasse ich Spanien mit meinem ganzen Heer. Nero freut sich. Sie setzen sich zusammen und reden über die Einzelheiten. Den ganzen Tag. Am nächsten Tag weiter. Und am übernächsten.",
+      "spoken": "Lass mich heraus, bietet Hasdrubal an, dann verlasse ich Spanien mit meinem ganzen Heer. Nero freut sich. Sie setzen sich zusammen und reden über die Einzelheiten. Den ganzen Tag. Am nächsten Tag weiter. Und am übernächsten.",
+      "seconds": 11.93
+    },
+    {
+      "id": "nero-nacht",
+      "text": "Nachts schleichen Hasdrubals Soldaten davon, auf schmalen Pfaden, ganz leise. Nacht für Nacht. Bald ist fast das ganze Fußvolk weg. Dann kommt ein Morgen mit dichtem Nebel. Hasdrubal lässt ausrichten: Heute leider nicht, heute ist bei uns ein heiliger Tag. Natürlich, sagt Nero.",
+      "spoken": "Nachts schleichen Hasdrubals Soldaten davon, auf schmalen Pfaden, ganz leise. Nacht für Nacht. Bald ist fast das ganze Fußvolk weg. Dann kommt ein Morgen mit dichtem Nebel. Hasdrubal lässt ausrichten: Heute leider nicht, heute ist bei uns ein heiliger Tag. Natürlich, sagt Nero.",
+      "seconds": 14.912
+    },
+    {
+      "id": "nero-nebel",
+      "text": "Als die Sonne den Nebel vertreibt, ist das Lager leer. Merk dir die beiden, Nero und Hasdrubal.",
+      "spoken": "Als die Sonne den Nebel vertreibt, ist das Lager leer. Merk dir die beiden, Nero und Hasdrubal.",
+      "seconds": 5.408
+    },
+    {
+      "id": "spanien-fahrt",
+      "text": "Jetzt also Scipio. Mit dreißig Schiffen und elftausend Mann fährt er an der Küste entlang nach Spanien. Das letzte Stück geht er zu Fuß. Aus der ganzen Provinz kommen Gesandte, die ihn sehen wollen.",
+      "spoken": "Jetzt also Scipio. Mit dreißig Schiffen und elftausend Mann fährt er an der Küste entlang nach Spanien. Das letzte Stück geht er zu Fuß. Aus der ganzen Provinz kommen Gesandte, die ihn sehen wollen.",
+      "seconds": 10.312
+    },
+    {
+      "id": "spanien-marcius",
+      "text": "Er lobt die Soldaten, die nach dem Tod seines Vaters durchgehalten haben. Und Marcius, den sie selbst zum Feldherrn gewählt haben? Auf den könnte er neidisch sein. Aber er behält ihn bei sich und behandelt ihn mit großer Ehre.",
+      "spoken": "Er lobt die Soldaten, die nach dem Tod seines Vaters durchgehalten haben. Und Marcius, den sie selbst zum Feldherrn gewählt haben? Auf den könnte er neidisch sein. Aber er behält ihn bei sich und behandelt ihn mit großer Ehre.",
+      "seconds": 11.667
+    },
+    {
+      "id": "plan-zahlen",
+      "text": "Dann rechnet er. Drei Heere hat Karthago in Spanien, und schon ein einziges davon ist ungefähr so stark wie seins. Greift er eines an, kommen vielleicht die anderen dazu. Dann endet er wie sein Vater und sein Onkel. Also greift er keines von ihnen an.",
+      "spoken": "Dann rechnet er. Drei Heere hat Karthago in Spanien, und schon ein einziges davon ist ungefähr so stark wie seins. Greift er eines an, kommen vielleicht die anderen dazu. Dann endet er wie sein Vater und sein Onkel. Also greift er keines von ihnen an.",
+      "seconds": 12.853
+    },
+    {
+      "id": "plan-fischer",
+      "text": "Er hat etwas ganz anderes vor. Den ganzen Winter bereitet er es vor, und er verrät es nur einem, Laelius. Und er redet mit Fischern. Sie sollen ihm von einer Lagune erzählen. Wie tief ist das Wasser dort? Nicht tief, sagen sie. An den meisten Stellen kann man durchgehen.",
+      "spoken": "Er hat etwas ganz anderes vor. Den ganzen Winter bereitet er es vor, und er verrät es nur einem, Laelius. Und er redet mit Fischern. Sie sollen ihm von einer Lagune erzählen. Wie tief ist das Wasser dort? Nicht tief, sagen sie. An den meisten Stellen kann man durchgehen.",
+      "seconds": 14.785
+    }
+  ]
+}

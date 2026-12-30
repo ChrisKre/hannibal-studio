@@ -1,0 +1,8 @@
+{
+  "fact": "goldsworthy-no-safe-withdrawal",
+  "hash": "1e3b7a163dc7c2392f573a373ceb0542dee6623e48130303e83d57d8c1a1e84f",
+  "verdict": "supported",
+  "reason": "p202 calls the difficulty of withdrawal real and gives each reason in the claim: exposure on the plain, harm to the morale of a keen army, the supply problem worsened by the loss at Cannae, and the need to split the forces if the campaign dragged on.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}
