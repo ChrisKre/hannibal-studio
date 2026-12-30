@@ -1,10 +1,13 @@
 {
-  "claim": "According to Klee, as Lietz reports, Emil Stürtz, one of the keenest advocates of the renamings, had formerly borne the name Sturtzimil",
+  "claim": "Emil Stürtz, one of the keenest advocates of the renamings, had formerly borne the name Sturtzimil, according to Ernst Klee's lexicon of persons, which Lietz cites for it",
   "kind": "person",
   "sources": [
     {
       "source": "lietz-51",
       "words": "Einer der eifrigsten Verfechter der Umbenennungen"
+    },
+    {
+      "source": "klee-613"
     },
     {
       "source": "lietz-51",
@@ -15,6 +18,6 @@
   "status": "compared",
   "disputed_by": [],
   "compared": {
-    "hash": "27c408bef120ad12bd03ace308645559d43ff51127ab092306629ca974569baa"
+    "hash": "93d313731cbdddf60b1ab7504c4467956864b32f0f6f1ef9484e2931c4c9086e"
   }
 }
