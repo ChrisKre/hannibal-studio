@@ -245,6 +245,8 @@ const KEEP = 500;
 const KM = 1000;
 const MAX_BLOCKS = 6000;
 const MAX_PARTS = 2000;
+/** Boxes also build whole cities (src/kits/growth/). */
+const MAX_BOXES = 8000;
 const MAX_PUFFS = 3000;
 const MAX_DUST = 6000;
 const MAX_TREES = 100000;
@@ -424,7 +426,7 @@ export class BlockRenderer {
     this.thin = [0, 1, 2, 3].map((k) => this.many(treeShape(k, false), leaf, MAX_TREES / 4));
     this.props = { canoe: this.many(boatShape(), wood, 400), raft: this.many(raftShape(), wood, 200), ship: this.many(shipShape(), wood, 100), tusk: this.many(tuskShape(), wood, 400) };
     const plain = two(new T.MeshToonMaterial({ vertexColors: true, gradientMap: shade, side: T.DoubleSide }));
-    const part = (k: Part["shape"]) => this.many(partShape(k), plain, MAX_PARTS);
+    const part = (k: Part["shape"]) => this.many(partShape(k), plain, k === "box" ? MAX_BOXES : MAX_PARTS);
     this.parts = { stake: part("stake"), pole: part("pole"), tent: part("tent"), box: part("box") };
     for (const q of Object.values(this.parts)) q.setColorAt(0, new T.Color());
     this.smoke = this.puffs(SMOKE_FS, "5.6", false, nz);
@@ -998,7 +1000,7 @@ export class BlockRenderer {
     const [M, P, S, Y, qa, qb, up, col] = [new T.Matrix4(), new T.Vector3(), new T.Vector3(), new T.Vector3(0, 1, 0), new T.Quaternion(), new T.Quaternion(), new T.Vector3(), new T.Color()];
     const n = { stake: 0, pole: 0, tent: 0, box: 0 };
     for (const q of c.parts) {
-      if (n[q.shape] === MAX_PARTS) throw new Error("too many camps in one picture");
+      if (n[q.shape] === (q.shape === "box" ? MAX_BOXES : MAX_PARTS)) throw new Error("too many camps in one picture");
       if (q.up) qa.setFromUnitVectors(Y, up.set(...q.up));
       else qa.identity();
       const o = this.parts[q.shape];

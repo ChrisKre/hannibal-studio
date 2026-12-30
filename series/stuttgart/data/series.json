@@ -1,0 +1,17 @@
+{
+  "id": "stuttgart",
+  "title": "Wie Stuttgart wuchs",
+  "sides": [],
+  "others_look_like": "",
+  "realms": [],
+  "may_own": { "paddock": ["neutral"] },
+  "campaign": "",
+  "german": {
+    "sides": {},
+    "whose": {},
+    "people": {},
+    "pieces": {},
+    "on_the_map": {}
+  },
+  "cities": []
+}

@@ -1,0 +1,15 @@
+{
+  "claim": "The union with Cannstatt in 1905 gave Stuttgart access to the Neckar",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "stadtgeschichte"
+    }
+  ],
+  "when": "1905",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "29380f6b6888eb05ff18a28e39f47938347f7987c14627fd37764d15721c8388"
+  }
+}

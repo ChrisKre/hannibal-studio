@@ -1,0 +1,183 @@
+{
+  "script": "stuttgart-a",
+  "hash": "867c0a861f5987c4ae4ecf5f0b76a9ab7c5a667c43aca69b2cd4564a59c87d02",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "weniger-menschen",
+      "n": 1,
+      "text": "In Stuttgart leben heute weniger Menschen als 1962.",
+      "verdict": "supported",
+      "reason": "zensus-2022 gives 610.459 people on 15 May 2022, dreizler-2006 gives around 640 000 in 1962; 'heute' rests on the 2022 count."
+    },
+    {
+      "beat": "weniger-menschen",
+      "n": 2,
+      "text": "Und trotzdem ist in und um die Stadt immer mehr Land bebaut worden.",
+      "verdict": "supported",
+      "reason": "ghsl-measured [3] shows built-up surface in and around Stuttgart rising at every step from 1975 to 2020, and dreizler-2006 describes further settlement growth after 1962."
+    },
+    {
+      "beat": "die-frage",
+      "n": 1,
+      "text": "Wie passt das zusammen?",
+      "verdict": "supported",
+      "reason": "It is a genuine question and states no historical fact."
+    },
+    {
+      "beat": "das-gestuet",
+      "n": 1,
+      "text": "Am Anfang stehen hier Pferde.",
+      "verdict": "supported",
+      "reason": "stadtgeschichte puts a horse stud at the start of the settlement; the passage only reports this ('soll'), and the next sentence supplies that hedge ('heißt es')."
+    },
+    {
+      "beat": "das-gestuet",
+      "n": 2,
+      "text": "Um 950, heißt es, legt ein Herzog ein Gestüt an.",
+      "verdict": "supported",
+      "reason": "stadtgeschichte says Herzog Liudolf von Schwaben 'soll um 950 ein Pferdegestüt angelegt haben', and 'heißt es' keeps the hedge."
+    },
+    {
+      "beat": "das-gestuet",
+      "n": 3,
+      "text": "Daher der Name.",
+      "verdict": "supported",
+      "reason": "stadtgeschichte says the stud gave the developing settlement its name and coat of arms."
+    },
+    {
+      "beat": "der-kessel",
+      "n": 1,
+      "text": "1852 leben auf dem Gebiet der heutigen Stadt fünfzigtausend Menschen.",
+      "verdict": "supported",
+      "reason": "dreizler-2006 says about 50 000 people lived in today's city area in 1852; the script drops only the 'etwa' of a round number."
+    },
+    {
+      "beat": "der-kessel",
+      "n": 2,
+      "text": "Stuttgart selbst liegt vor allem da, wo heute die Mitte ist.",
+      "verdict": "supported",
+      "reason": "dreizler-2006 says the settled area lay 'größtenteils im Stadtbezirk Mitte'."
+    },
+    {
+      "beat": "der-kessel",
+      "n": 3,
+      "text": "Rundherum sind kleine Gemeinden.",
+      "verdict": "supported",
+      "reason": "dreizler-2006 describes 'relativ kleine, eigenständige Gemeinden' in today's outer districts."
+    },
+    {
+      "beat": "die-haenge",
+      "n": 1,
+      "text": "Dann kommt die Industrie.",
+      "verdict": "supported",
+      "reason": "dreizler-2006 places industrialisation in the phase up to 1900, after the 1852 starting point."
+    },
+    {
+      "beat": "die-haenge",
+      "n": 2,
+      "text": "Um 1900 sind es über hundertsiebzigtausend.",
+      "verdict": "supported",
+      "reason": "dreizler-2006 gives growth to over 176 000 by 1900, which is over 170 000."
+    },
+    {
+      "beat": "die-haenge",
+      "n": 3,
+      "text": "Der Kessel wird zu eng.",
+      "verdict": "supported",
+      "reason": "dreizler-2006 says the 'Talkessel' could not meet the large demand for land."
+    },
+    {
+      "beat": "die-haenge",
+      "n": 4,
+      "text": "Also klettert die Stadt die Hänge hinauf.",
+      "verdict": "supported",
+      "reason": "dreizler-2006 says that for this reason the surrounding 'Halbhöhenlagen' also changed strongly, which the script tells as a vivid image."
+    },
+    {
+      "beat": "der-neckar",
+      "n": 1,
+      "text": "1905 kommt Cannstatt dazu.",
+      "verdict": "supported",
+      "reason": "stadtgeschichte dates the union with Cannstatt to 1905."
+    },
+    {
+      "beat": "der-neckar",
+      "n": 2,
+      "text": "Jetzt reicht Stuttgart bis an den Neckar.",
+      "verdict": "supported",
+      "reason": "stadtgeschichte says the union with Cannstatt opened access to the Neckar in 1905."
+    },
+    {
+      "beat": "die-nachbarn",
+      "n": 1,
+      "text": "Dann ein Nachbar nach dem anderen, die letzten unter Zwang.",
+      "verdict": "supported",
+      "reason": "stadtgeschichte reports incorporations of neighbouring municipalities, ending with the 'Zwangseingemeindungen in der NS-Zeit'."
+    },
+    {
+      "beat": "die-nachbarn",
+      "n": 2,
+      "text": "Am Ende ist das Stadtgebiet siebenmal so groß.",
+      "verdict": "supported",
+      "reason": "stadtgeschichte gives growth from just under 3.000 to over 21.000 hectares, about sevenfold."
+    },
+    {
+      "beat": "der-gipfel",
+      "n": 1,
+      "text": "1962: sechshundertvierzigtausend Menschen.",
+      "verdict": "supported",
+      "reason": "dreizler-2006 gives around 640 000 inhabitants in 1962."
+    },
+    {
+      "beat": "der-gipfel",
+      "n": 2,
+      "text": "Mehr waren es nie.",
+      "verdict": "supported",
+      "reason": "dreizler-2006 calls 1962 the city's 'Bevölkerungsmaximum', though this beat's only passage dates from 2006 and cannot itself speak for later years."
+    },
+    {
+      "beat": "der-gipfel",
+      "n": 3,
+      "text": "Dann kommt das Auto, und viele ziehen hinaus ins Umland.",
+      "verdict": "supported",
+      "reason": "dreizler-2006 says rising motorisation after 1962 led to suburbanisation with migration losses to the 'Umland'."
+    },
+    {
+      "beat": "von-oben",
+      "n": 1,
+      "text": "Gemessen aus dem All: Das ist 1975.",
+      "verdict": "supported",
+      "reason": "ghsl-measured [2] says the data are derived from satellite pictures, and [3] includes 1975."
+    },
+    {
+      "beat": "von-oben",
+      "n": 2,
+      "text": "Und das ist 2020.",
+      "verdict": "supported",
+      "reason": "ghsl-measured [3] includes 2020, and [2] says only the years 2025 and 2030 are projections."
+    },
+    {
+      "beat": "von-oben",
+      "n": 3,
+      "text": "Über ein Viertel mehr bebaute Fläche, in und um Stuttgart.",
+      "verdict": "supported",
+      "reason": "ghsl-measured [4] gives 28 percent growth from 1975 to 2020, and [1] confirms the area is in and around Stuttgart."
+    },
+    {
+      "beat": "schluss",
+      "n": 1,
+      "text": "Weniger Menschen.",
+      "verdict": "supported",
+      "reason": "zensus-2022 (610.459) is below the 1962 figure in dreizler-2006 (around 640 000)."
+    },
+    {
+      "beat": "schluss",
+      "n": 2,
+      "text": "Mehr Stadt.",
+      "verdict": "supported",
+      "reason": "ghsl-measured [4] shows 28 percent more built-up surface, which is how 'Mehr Stadt' reads after the preceding beat."
+    }
+  ]
+}

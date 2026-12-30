@@ -1,0 +1,428 @@
+{
+  "format": 1,
+  "title": "Wie Stuttgart wuchs: eine Minute",
+  "script": "stuttgart-a",
+  "stage": "stuttgart",
+  "status": "draft",
+  "timing": {
+    "words_per_minute": 130,
+    "pause": 0.6,
+    "tail": 2.5,
+    "voice": true,
+    "how": "Each beat lasts its speech (content/voice/stuttgart-a.json) plus a pause of 0.6 s."
+  },
+  "places": {
+    "stadt": {
+      "at": [
+        600,
+        -300
+      ],
+      "why": "The middle of the city of today, for the wide view."
+    },
+    "kessel": {
+      "at": [
+        -600,
+        -700
+      ],
+      "why": "The floor of the basin: the middle of what was settled by 1850 in the district Mitte (data/map/stuttgart.growth.json)."
+    },
+    "neckar": {
+      "at": [
+        4300,
+        900
+      ],
+      "why": "On the river as the stage draws it, beside the name of Cannstatt."
+    },
+    "cannstatt": {
+      "at": [
+        2481,
+        2747
+      ],
+      "why": "The old core of Cannstatt (data/map/stuttgart.growth.json)."
+    }
+  },
+  "camera": [
+    {
+      "at": "weniger-menschen",
+      "look": "stadt",
+      "width_km": 24
+    },
+    {
+      "at": "das-gestuet",
+      "seconds": 4.5,
+      "look": "kessel",
+      "width_km": 5.5
+    },
+    {
+      "at": "der-kessel",
+      "seconds": 4,
+      "look": "kessel",
+      "width_km": 11
+    },
+    {
+      "at": "die-haenge +2",
+      "seconds": 6,
+      "look": "kessel",
+      "width_km": 14
+    },
+    {
+      "at": "der-neckar",
+      "seconds": 3,
+      "look": [
+        900,
+        900
+      ],
+      "width_km": 15
+    },
+    {
+      "at": "die-nachbarn",
+      "seconds": 6,
+      "look": "stadt",
+      "width_km": 25
+    }
+  ],
+  "time": [
+    {
+      "at": "weniger-menschen",
+      "light": "day",
+      "hour": "",
+      "assume": "The picture claims no hour; day light shows the hills best."
+    }
+  ],
+  "groups": [
+    {
+      "id": "gestuet",
+      "element": "paddock",
+      "side": "neutral",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "stud-farm"
+      ],
+      "note": "The number of horses, the fence and the exact place are invented.",
+      "keys": [
+        {
+          "at": "das-gestuet +0.8",
+          "seconds": 1.2,
+          "points": [
+            "kessel"
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "der-kessel -0.4",
+          "seconds": 0.8,
+          "alpha": 0
+        }
+      ]
+    }
+  ],
+  "growth": [
+    {
+      "from": "weniger-menschen",
+      "to": "schluss.end +10",
+      "data": "stuttgart",
+      "on": "stadt",
+      "facts": [
+        "fifty-thousand-in-1852",
+        "full-basin-in-1900",
+        "area-times-seven",
+        "built-land-1975-2020"
+      ],
+      "assume": "Where a house stood before 1975, and how the towns around grew until then. Each block stands for 2 hectares of buildings. How the city's districts filled by 1850, 1900 and 1960 follows figures of the city (data/map/stuttgart.growth.json).",
+      "years": [
+        {
+          "at": "weniger-menschen",
+          "year": 1962
+        },
+        {
+          "at": "weniger-menschen +2.4",
+          "seconds": 5,
+          "year": 2020
+        },
+        {
+          "at": "die-frage",
+          "seconds": 2,
+          "year": 950
+        },
+        {
+          "at": "der-kessel",
+          "seconds": 3.5,
+          "year": 1852
+        },
+        {
+          "at": "die-haenge",
+          "seconds": 9,
+          "year": 1900
+        },
+        {
+          "at": "der-neckar +0.5",
+          "seconds": 1.5,
+          "year": 1905
+        },
+        {
+          "at": "die-nachbarn",
+          "seconds": 6.5,
+          "year": 1942
+        },
+        {
+          "at": "der-gipfel -0.4",
+          "seconds": 1.4,
+          "year": 1962
+        },
+        {
+          "at": "der-gipfel +4",
+          "seconds": 4,
+          "year": 1975
+        },
+        {
+          "at": "von-oben +4.2",
+          "seconds": 4.5,
+          "year": 2020
+        }
+      ],
+      "lit": [
+        {
+          "at": "von-oben",
+          "after": 1975
+        }
+      ]
+    }
+  ],
+  "highlights": [],
+  "texts": [
+    {
+      "text": "heute",
+      "kind": "counter",
+      "from": "weniger-menschen +2.4",
+      "to": "die-frage",
+      "screen": [
+        0.07,
+        0.12
+      ],
+      "facts": [
+        "census-2022"
+      ]
+    },
+    {
+      "text": "Stuttgart",
+      "kind": "label",
+      "from": "weniger-menschen +0.6",
+      "to": "die-frage",
+      "facts": [
+        "census-2022"
+      ],
+      "on": "kessel"
+    },
+    {
+      "text": "um 950",
+      "kind": "counter",
+      "from": "das-gestuet +0.6",
+      "to": "das-gestuet.end",
+      "screen": [
+        0.07,
+        0.12
+      ],
+      "facts": [
+        "stud-farm"
+      ]
+    },
+    {
+      "text": "1852",
+      "kind": "counter",
+      "from": "der-kessel +0.3",
+      "to": "der-kessel.end",
+      "screen": [
+        0.07,
+        0.12
+      ],
+      "facts": [
+        "fifty-thousand-in-1852"
+      ]
+    },
+    {
+      "text": "50.000 Menschen",
+      "kind": "caption",
+      "from": "der-kessel +1.5",
+      "to": "der-kessel.end",
+      "screen": [
+        0.13,
+        0.19
+      ],
+      "facts": [
+        "fifty-thousand-in-1852"
+      ]
+    },
+    {
+      "text": "1900",
+      "kind": "counter",
+      "from": "die-haenge +2",
+      "to": "die-haenge.end",
+      "screen": [
+        0.07,
+        0.12
+      ],
+      "facts": [
+        "full-basin-in-1900"
+      ]
+    },
+    {
+      "text": "über 176.000 Menschen",
+      "kind": "caption",
+      "from": "die-haenge +3.5",
+      "to": "die-haenge.end",
+      "screen": [
+        0.15,
+        0.19
+      ],
+      "facts": [
+        "full-basin-in-1900"
+      ]
+    },
+    {
+      "text": "1905",
+      "kind": "counter",
+      "from": "der-neckar +0.2",
+      "to": "der-neckar.end",
+      "screen": [
+        0.07,
+        0.12
+      ],
+      "facts": [
+        "cannstatt-1905"
+      ]
+    },
+    {
+      "text": "Cannstatt",
+      "kind": "label",
+      "from": "der-neckar",
+      "to": "die-nachbarn +2",
+      "facts": [
+        "cannstatt-1905"
+      ],
+      "on": "cannstatt"
+    },
+    {
+      "text": "Stuttgart",
+      "kind": "label",
+      "from": "der-neckar",
+      "to": "die-nachbarn +2",
+      "facts": [
+        "cannstatt-1905"
+      ],
+      "on": "kessel"
+    },
+    {
+      "text": "Neckar",
+      "kind": "label",
+      "from": "der-neckar +1.5",
+      "to": "die-nachbarn +2",
+      "facts": [
+        "cannstatt-1905"
+      ],
+      "on": "neckar"
+    },
+    {
+      "text": "1942",
+      "kind": "counter",
+      "from": "die-nachbarn +5.5",
+      "to": "die-nachbarn.end",
+      "screen": [
+        0.07,
+        0.12
+      ],
+      "facts": [
+        "area-times-seven"
+      ]
+    },
+    {
+      "text": "1962",
+      "kind": "counter",
+      "from": "der-gipfel",
+      "to": "der-gipfel +4",
+      "screen": [
+        0.07,
+        0.12
+      ],
+      "facts": [
+        "peak-in-1962"
+      ]
+    },
+    {
+      "text": "640.000 Menschen",
+      "kind": "caption",
+      "from": "der-gipfel +0.6",
+      "to": "der-gipfel +4",
+      "screen": [
+        0.135,
+        0.19
+      ],
+      "facts": [
+        "peak-in-1962"
+      ]
+    },
+    {
+      "text": "1975",
+      "kind": "counter",
+      "from": "von-oben",
+      "to": "von-oben +4.2",
+      "screen": [
+        0.07,
+        0.12
+      ],
+      "facts": [
+        "built-land-1975-2020"
+      ]
+    },
+    {
+      "text": "2020",
+      "kind": "counter",
+      "from": "von-oben +5.2",
+      "to": "schluss",
+      "screen": [
+        0.07,
+        0.12
+      ],
+      "facts": [
+        "built-land-1975-2020"
+      ]
+    },
+    {
+      "text": "in und um Stuttgart: +28 %",
+      "kind": "caption",
+      "from": "von-oben +8",
+      "to": "schluss",
+      "screen": [
+        0.165,
+        0.19
+      ],
+      "facts": [
+        "built-land-1975-2020"
+      ]
+    },
+    {
+      "text": "1 Block = 2 Hektar Gebäude · Lage vor 1975 geschätzt",
+      "kind": "caption",
+      "from": "der-kessel",
+      "to": "der-gipfel.end",
+      "screen": [
+        0.5,
+        0.94
+      ],
+      "without_fact": "label"
+    },
+    {
+      "text": "Daten: GHSL, Europäische Kommission",
+      "kind": "caption",
+      "from": "von-oben",
+      "to": "schluss.end",
+      "screen": [
+        0.5,
+        0.94
+      ],
+      "facts": [
+        "built-land-1975-2020"
+      ]
+    }
+  ]
+}

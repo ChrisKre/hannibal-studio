@@ -1,0 +1,8 @@
+{
+  "fact": "area-times-seven",
+  "hash": "3dd6f6a07d230fa8366b76fe485e5d6500cfd7f22565544ff0942cea51f012a6",
+  "verdict": "supported",
+  "reason": "The early 20th century section of the city's web page describes growth by incorporating neighbours and gives both area figures. It places the larger one after the forced incorporations of the Nazi period, which makes these the last step of the growth described.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

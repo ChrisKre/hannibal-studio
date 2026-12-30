@@ -1,0 +1,8 @@
+{
+  "fact": "census-2022",
+  "hash": "68637e886340bc26e791a8130b5173a5d01751cd8f167dbf35e72659a814e499",
+  "verdict": "supported",
+  "reason": "The city's census page gives exactly this number of residents for the census reference day, 15 May 2022.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

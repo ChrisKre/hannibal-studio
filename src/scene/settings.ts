@@ -3,7 +3,9 @@
  * The rest of the code asks here and names no series itself; tests/series-names.test.ts watches that. Pure data, so the
  * pages and Node read the same.
  */
+import type { Growth } from "../map/growth.ts";
 import sharedPlans from "../../data/city-plans.json" with { type: "json" };
+import sharedGrowth from "../../data/growth.json" with { type: "json" };
 import sharedSeries from "../../data/series.json" with { type: "json" };
 
 /** A settings file of the series a command works on (src/cli/series.ts), or this repository's own. The server gives a page the right one already. */
@@ -15,6 +17,7 @@ function own<T>(file: string, shared: T): T {
   return existsSync(f) ? (JSON.parse(readFileSync(f, "utf8")) as T) : shared;
 }
 const plans = own("city-plans.json", sharedPlans);
+const growth = own("growth.json", sharedGrowth as unknown as Record<string, Growth>);
 const series = own("series.json", sharedSeries);
 
 /** Whose something can be: a side of the series, or `neutral`, which is nobody's. */
@@ -63,6 +66,8 @@ export interface CityPlan {
   flat?: boolean;
 }
 export const CITY_PLANS: Readonly<Record<string, CityPlan>> = plans.cities;
+/** How the built-up land of a stage grew, by its name (src/map/growth.ts). */
+export const GROWTH: Readonly<Record<string, Growth>> = growth;
 /** The cities the map over time always names. */
 export const CAPITALS: readonly string[] = CITIES.filter((c) => c.rank === 1).map((c) => c.id);
 export const CITY_IDS: readonly string[] = CITIES.map((c) => c.id);

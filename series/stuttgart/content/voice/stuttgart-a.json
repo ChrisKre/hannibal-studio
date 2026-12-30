@@ -1,0 +1,73 @@
+{
+  "script": "stuttgart-a",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats stuttgart-a, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/stuttgart-a/ (outside git).",
+  "beats": [
+    {
+      "id": "weniger-menschen",
+      "text": "In Stuttgart leben heute weniger Menschen als 1962. Und trotzdem ist in und um die Stadt immer mehr Land bebaut worden.",
+      "spoken": "In Stuttgart leben heute weniger Menschen als 1962. Und trotzdem ist in und um die Stadt immer mehr Land bebaut worden.",
+      "seconds": 9.033
+    },
+    {
+      "id": "die-frage",
+      "text": "Wie passt das zusammen?",
+      "spoken": "Wie passt das zusammen?",
+      "seconds": 1.312
+    },
+    {
+      "id": "das-gestuet",
+      "text": "Am Anfang stehen hier Pferde. Um 950, heißt es, legt ein Herzog ein Gestüt an. Daher der Name.",
+      "spoken": "Am Anfang stehen hier Pferde. Um 950, heißt es, legt ein Herzog ein Gestüt an. Daher der Name.",
+      "seconds": 6.376
+    },
+    {
+      "id": "der-kessel",
+      "text": "1852 leben auf dem Gebiet der heutigen Stadt fünfzigtausend Menschen. Stuttgart selbst liegt vor allem da, wo heute die Mitte ist. Rundherum sind kleine Gemeinden.",
+      "spoken": "1852 leben auf dem Gebiet der heutigen Stadt fünfzigtausend Menschen. Stuttgart selbst liegt vor allem da, wo heute die Mitte ist. Rundherum sind kleine Gemeinden.",
+      "seconds": 10.925
+    },
+    {
+      "id": "die-haenge",
+      "text": "Dann kommt die Industrie. Um 1900 sind es über hundertsiebzigtausend. Der Kessel wird zu eng. Also klettert die Stadt die Hänge hinauf.",
+      "spoken": "Dann kommt die Industrie. Um 1900 sind es über hundertsiebzigtausend. Der Kessel wird zu eng. Also klettert die Stadt die Hänge hinauf.",
+      "seconds": 7.976
+    },
+    {
+      "id": "der-neckar",
+      "text": "1905 kommt Cannstatt dazu. Jetzt reicht Stuttgart bis an den Neckar.",
+      "spoken": "1905 kommt Cannstatt dazu. Jetzt reicht Stuttgart bis an den Neckar.",
+      "seconds": 5.085
+    },
+    {
+      "id": "die-nachbarn",
+      "text": "Dann ein Nachbar nach dem anderen, die letzten unter Zwang. Am Ende ist das Stadtgebiet siebenmal so groß.",
+      "spoken": "Dann ein Nachbar nach dem anderen, die letzten unter Zwang. Am Ende ist das Stadtgebiet siebenmal so groß.",
+      "seconds": 5.526
+    },
+    {
+      "id": "der-gipfel",
+      "text": "1962: sechshundertvierzigtausend Menschen. Mehr waren es nie. Dann kommt das Auto, und viele ziehen hinaus ins Umland.",
+      "spoken": "1962: sechshundertvierzigtausend Menschen. Mehr waren es nie. Dann kommt das Auto, und viele ziehen hinaus ins Umland.",
+      "seconds": 8.818
+    },
+    {
+      "id": "von-oben",
+      "text": "Gemessen aus dem All: Das ist 1975. Und das ist 2020. Über ein Viertel mehr bebaute Fläche, in und um Stuttgart.",
+      "spoken": "Gemessen aus dem All: Das ist 1975. Und das ist 2020. Über ein Viertel mehr bebaute Fläche, in und um Stuttgart.",
+      "seconds": 9.123
+    },
+    {
+      "id": "schluss",
+      "text": "Weniger Menschen. Mehr Stadt.",
+      "spoken": "Weniger Menschen. Mehr Stadt.",
+      "seconds": 1.904
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "title": "Wie Stuttgart wuchs: eine Minute, erste Fassung",
+  "language": "de",
+  "beats": [
+    {
+      "id": "weniger-menschen",
+      "text": "In Stuttgart leben heute weniger Menschen als 1962. Und trotzdem ist in und um die Stadt immer mehr Land bebaut worden.",
+      "see": "The land around Stuttgart from above, houses as small blocks; more blocks rise at the edges while a counter of people falls",
+      "facts": [
+        "census-2022",
+        "peak-in-1962",
+        "built-land-1975-2020"
+      ]
+    },
+    {
+      "id": "die-frage",
+      "text": "Wie passt das zusammen?",
+      "see": "All the blocks sink back into the ground until the basin is empty",
+      "without_fact": "question"
+    },
+    {
+      "id": "das-gestuet",
+      "text": "Am Anfang stehen hier Pferde. Um 950, heißt es, legt ein Herzog ein Gestüt an. Daher der Name.",
+      "see": "A fenced meadow with a few horses appears in the empty basin, then the name",
+      "facts": [
+        "stud-farm"
+      ]
+    },
+    {
+      "id": "der-kessel",
+      "text": "1852 leben auf dem Gebiet der heutigen Stadt fünfzigtausend Menschen. Stuttgart selbst liegt vor allem da, wo heute die Mitte ist. Rundherum sind kleine Gemeinden.",
+      "see": "The first small cluster of blocks fills the floor of the basin; the slopes stay bare",
+      "facts": [
+        "fifty-thousand-in-1852"
+      ]
+    },
+    {
+      "id": "die-haenge",
+      "text": "Dann kommt die Industrie. Um 1900 sind es über hundertsiebzigtausend. Der Kessel wird zu eng. Also klettert die Stadt die Hänge hinauf.",
+      "see": "Blocks crowd the floor, then climb the slopes row by row",
+      "facts": [
+        "full-basin-in-1900"
+      ]
+    },
+    {
+      "id": "der-neckar",
+      "text": "1905 kommt Cannstatt dazu. Jetzt reicht Stuttgart bis an den Neckar.",
+      "see": "The city's edge jumps over the rim to the river, and the Neckar lights up",
+      "facts": [
+        "cannstatt-1905"
+      ]
+    },
+    {
+      "id": "die-nachbarn",
+      "text": "Dann ein Nachbar nach dem anderen, die letzten unter Zwang. Am Ende ist das Stadtgebiet siebenmal so groß.",
+      "see": "One neighbouring place after the other takes the city's colour; the old small area stays outlined inside the new one",
+      "facts": [
+        "area-times-seven"
+      ]
+    },
+    {
+      "id": "der-gipfel",
+      "text": "1962: sechshundertvierzigtausend Menschen. Mehr waren es nie. Dann kommt das Auto, und viele ziehen hinaus ins Umland.",
+      "see": "The counter stops at 640,000; small marks run out along the roads to the places around",
+      "facts": [
+        "peak-in-1962"
+      ]
+    },
+    {
+      "id": "von-oben",
+      "text": "Gemessen aus dem All: Das ist 1975. Und das ist 2020. Über ein Viertel mehr bebaute Fläche, in und um Stuttgart.",
+      "see": "The measured built-up land of 1975 lies on the map; the land added up to 2020 lights up in a second colour",
+      "facts": [
+        "built-land-1975-2020"
+      ]
+    },
+    {
+      "id": "schluss",
+      "text": "Weniger Menschen. Mehr Stadt.",
+      "see": "The counter of people and the counter of built land stand side by side, one down, one up",
+      "facts": [
+        "census-2022",
+        "peak-in-1962",
+        "built-land-1975-2020"
+      ]
+    }
+  ]
+}

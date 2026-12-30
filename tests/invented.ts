@@ -36,7 +36,7 @@ export function inventedProject(made: string[]): string {
   made.push(dir);
   for (const d of ["src", "node_modules"]) symlinkSync(join(ROOT, d), join(dir, d), "junction");
   mkdirSync(join(dir, "data"));
-  for (const f of ["block-style.json", "battle-tempo.json", "series.json", "city-plans.json"]) copyFileSync(join(ROOT, "data", f), join(dir, "data", f));
+  for (const f of ["block-style.json", "battle-tempo.json", "series.json", "city-plans.json", "growth.json"]) copyFileSync(join(ROOT, "data", f), join(dir, "data", f));
   const step = 1 / 1200;
   const [width, height] = [360, 240];
   const z = new Float32Array(width * height).map((_, c) => {

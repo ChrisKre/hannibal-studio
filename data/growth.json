@@ -1,0 +1,4 @@
+{"example":{"hectares":2,"since":1975,"places":[{"id":"town","joins":1220},{"id":"village","joins":1905}],"blocks":[
+[0,0,1,0],
+[120,0,2,0],
+[600,300,1950,1]]}}

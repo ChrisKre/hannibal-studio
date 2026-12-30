@@ -19,9 +19,10 @@ const DIR = join(import.meta.dirname, "..", "src", "kits");
 const told = { at: (w: string) => Number(w), place: (p: unknown) => p as [number, number], marks: (g: string): [number, number][] => [[g.length, 0]] };
 /** Folders the engine calls by name, and those of what a scene places as a group. */
 const BY_NAME = ["signs", "cities", "banner", "trail", "wake"];
-const GROUPS = ["camp", "fire"];
+const GROUPS = ["camp", "fire", "paddock"];
 /** One entry of each, from second 1; whoever adds an effect adds its entry here. */
 const ENTRY: Record<string, object> = {
+  growth: { from: "1", to: "9", data: "example", on: [0, 0], years: [{ at: "1", year: 1 }, { at: "2", seconds: 2, year: 1960 }], assume: "test" },
   fog: { side: "rome", points: [[0, 0], [0, 90], [90, 90], [90, 0]], from: "1", to: "9", opens: [0, 0], assume: "test" },
   flashes: { at: "1", on: [10, 20] },
   arrows: { at: "1", from: [0, 0], to: [10, 20], grow: 2 },

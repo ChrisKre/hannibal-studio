@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **State** | Built, not yet used by a second series: one collection of effects, settings for each series, and a folder of its own for each new one |
+| **State** | Built, and tried by a second series, the one-minute explainer `series/stuttgart/`: one collection of effects, settings for each series, and a folder of its own for each new one |
 | **Still open** | [proposal.md](proposal.md): the steps to the first second series |
 | **Decided in** | [decisions](../../decisions.md#the-studios-code) ([#627](https://github.com/ChrisKre/hannibal-studio/issues/627)) |
 
@@ -32,9 +32,9 @@ An effect is a folder in `src/kits/`. The engine knows none by name: the scene f
 
 **To add one:** make the folder, add its line to both lists, and an example entry to `tests/kits.test.ts`. So two series that add effects at the same time meet in those lines only. Troops belong to the renderer.
 
-In it so far: `strike` (scene list `flashes`), `arrow` (`arrows`), `highlight` (`highlights`), `smoke` (`smoke`), `fog` (`fog`), `volley` (`volleys`; its scenes are refused until the block look draws it, #435).
+In it so far: `growth` (`growth`: [built-up land that rises year by year](#a-city-that-grows)), `strike` (scene list `flashes`), `arrow` (`arrows`), `highlight` (`highlights`), `smoke` (`smoke`), `fog` (`fog`), `volley` (`volleys`; its scenes are refused until the block look draws it, #435).
 
-**What a scene places as a group** (scene list `groups`) but is no troops has a contract of its own, `GroupKit` in `kit.ts`: its entries in the catalogue, its German names, how far trees keep clear, whether it can burn, and what it puts on the ground. To add one, make the folder and add it to `GROUP_KITS` in `index.ts`. In it so far: `camp`, and `fire` (`fire`, `blaze` with smoke). A fire inside a camp or a city sets that alight.
+**What a scene places as a group** (scene list `groups`) but is no troops has a contract of its own, `GroupKit` in `kit.ts`: its entries in the catalogue, its German names, how far trees keep clear, whether it can burn, and what it puts on the ground. To add one, make the folder and add it to `GROUP_KITS` in `index.ts`. In it so far: `paddock` (a fenced meadow with horses), `camp`, and `fire` (`fire`, `blaze` with smoke). A fire inside a camp or a city sets that alight.
 
 **The signs** (scene list `signs`, folder `src/kits/signs/`) are in the collection, but they are one system and not single effects: they share a style, a shade and the room round their places, and the check looks at all of them together. So the engine calls them by name. `index.ts` says what a sign is and when it is refused, `elements.ts` holds the catalogue and the German names, `draw.ts` draws, `look.ts` reads the style, `sheets.ts` paints stone, book and the other materials.
 
@@ -44,6 +44,15 @@ In it so far: `strike` (scene list `flashes`), `arrow` (`arrows`), `highlight` (
 
 **The trail** (folder `src/kits/trail/`) has no list in a scene file: it comes with every army that marches. `index.ts` works out how bare the ground is from the ways walked, `ground.ts` colours the map's ground with it. **The wake** behind ships (`src/kits/wake/`) comes by itself in the same way: `index.ts` lays the dashes, `draw.ts` draws them.
 
+## A city that grows
+
+The effect `growth` raises one block for so many hectares of buildings, each in its year. `npm run map -- growth STAGE` works the blocks out:
+
+- **From 1975 on** from satellite pictures (GHS-BUILT-S of the European Commission, free with its name). It reads only the stage's window of the world file from the web, and prints the sum in a box, so a fact can rest on it.
+- **Before 1975** from what the choices file says: how much land each district had settled by which year, and when it joined the city. Inside a district the land nearest the old core is taken as the oldest. That is a guess, and the film says so.
+
+The choices stand in `data/map/STAGE.growth.json`, the blocks in `data/growth.json`. In a scene: `"growth": [{ "from", "to", "data": "STAGE", "on": PLACE, "years": [{ "at", "seconds", "year" }], "lit": [{ "at", "after": 1975 }], "facts", "assume" }]`. The year runs forwards or backwards. What belongs to the city in that year is red, the rest pale, and `lit` lets what was built after a year stand out. First used by `series/stuttgart/`.
+
 ## The folder of a series
 
 **Hannibal lives in the repository's own folders** (`content/`, `data/`, `library/`). Every other series lives in `series/NAME/`, with the same folders inside. It exists as soon as `series/NAME/data/series.json` does.
@@ -51,7 +60,7 @@ In it so far: `strike` (scene list `flashes`), `arrow` (`arrows`), `highlight` (
 | What | Where it comes from |
 |---|---|
 | Facts, scripts, scenes, maps, built stages | Only from the series' own folder |
-| `data/series.json`, `data/city-plans.json` | The series' own file; without one, Hannibal's |
+| `data/series.json`, `data/city-plans.json`, `data/growth.json` | The series' own file; without one, Hannibal's |
 | Code, effects, `data/block-style.json`, portraits | Shared |
 
 **To work in it,** add `--series NAME` to any command: `npm run studio -- --series NAME`. Without it a command means Hannibal. `npm run check` checks every series, each by its own settings.

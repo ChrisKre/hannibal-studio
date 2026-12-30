@@ -1,0 +1,15 @@
+{
+  "claim": "At the census of 15 May 2022 Stuttgart had 610,459 inhabitants",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "zensus-2022"
+    }
+  ],
+  "when": "15 May 2022",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "b0a631bd4322fdf0d876ad20fe14200d646db3f3dddb98c72e6363d9ffa5a0e1"
+  }
+}

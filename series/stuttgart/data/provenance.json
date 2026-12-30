@@ -1,0 +1,102 @@
+{
+  "about": "Every input of this series' maps, as in the repository's own data/provenance.json: where it came from, its sha256 and its licence.",
+  "datasets": {
+    "copernicus-glo30": {
+      "name": "Copernicus DEM GLO-30 Public (COP-DEM_GLO-30-DGED), as Cloud Optimized GeoTIFFs in the AWS Open Data bucket copernicus-dem-30m",
+      "about": "A Digital Surface Model (buildings, infrastructure and vegetation included) at 1 arc second. In the bucket the shared east and south row and column of each tile are removed (readme: https://copernicus-dem-30m.s3.amazonaws.com/readme.html). DEFLATE with the floating point predictor (3), 1024-pixel tiles. WBM is the Water Body Mask of the same tile.",
+      "licence": {
+        "name": "Licence for Copernicus DEM instance COP-DEM-GLO-30-F Global 30m Full, Free & Open (Licence for the use of the Copernicus WorldDEM-30)",
+        "file": "licence/copernicus-glo30"
+      },
+      "attribution": [
+        "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+        "The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30"
+      ],
+      "notes": [
+        "Both notices are copied from the licence PDF (licence/copernicus-glo30), Article 6 (b) and (c). (b) applies because the map adapts the data; (c) is required in any notice covering distribution to the public. Article 6 (d): do not suggest endorsement by the provider or the Copernicus programme.",
+        "Water Body Mask values, from the Product Handbook 5.0 (doc/copernicus-dem-handbook-5.0), Table 8, p. 21: 0 no water, 1 ocean, 2 lake, 3 river. Page 8: the DEM 'is derived from an edited DSM named WorldDEM, i.e. flattening of water bodies and consistent flow of rivers has been included'. So heights on water pixels are edited surfaces, not ground: under a reservoir the ancient valley floor is unknown.",
+        "Article 4 grants reproduction, distribution, communication to the public, and adaptation, free of charge (Article 5), without limit in time. Nothing in it excludes commercial use."
+      ],
+      "files": [
+        {
+          "id": "licence/copernicus-glo30",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N45_00_E006_00_DEM/INFO/eula_F.pdf",
+          "sha256": "32049914c37f14e7d53b48d13d74a49e77c030236e2acc7a0df426f9344feba2",
+          "bytes": 117522
+        },
+        {
+          "id": "dem/N47_00_E008_00",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N47_00_E008_00_DEM/Copernicus_DSM_COG_10_N47_00_E008_00_DEM.tif",
+          "sha256": "4e2917429d65e049a4f1ddee2093f7fc50f11d22d0fd7cee85f5c8334186d7fe",
+          "bytes": 41746914
+        },
+        {
+          "id": "wbm/N47_00_E008_00",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N47_00_E008_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N47_00_E008_00_WBM.tif",
+          "sha256": "1328848b7f9312f17666b7be3f92c7f891c2383df94505cd062fc45548fdbd3c",
+          "bytes": 99194
+        },
+        {
+          "id": "dem/N47_00_E009_00",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N47_00_E009_00_DEM/Copernicus_DSM_COG_10_N47_00_E009_00_DEM.tif",
+          "sha256": "ca0b7567f5e12b8c814500bcf434855fb2a1084248bb80d3c80a91169887817c",
+          "bytes": 39943901
+        },
+        {
+          "id": "wbm/N47_00_E009_00",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N47_00_E009_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N47_00_E009_00_WBM.tif",
+          "sha256": "398b92b0f471234fc0623018561d83a069001ca62203cb82246d58a2c1fa0609",
+          "bytes": 82719
+        },
+        {
+          "id": "dem/N47_00_E010_00",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N47_00_E010_00_DEM/Copernicus_DSM_COG_10_N47_00_E010_00_DEM.tif",
+          "sha256": "81da8ebbaa01e294ebf5dac218c66db6ba9c6b6ebe6a45c19f112e339dddaa16",
+          "bytes": 41739228
+        },
+        {
+          "id": "wbm/N47_00_E010_00",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N47_00_E010_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N47_00_E010_00_WBM.tif",
+          "sha256": "a66626e6a96f52d54b6b606d5e17e900714859f1f3afcbf2e818c2d775605f27",
+          "bytes": 73612
+        },
+        {
+          "id": "dem/N48_00_E008_00",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N48_00_E008_00_DEM/Copernicus_DSM_COG_10_N48_00_E008_00_DEM.tif",
+          "sha256": "f674b08626841ee3e1edec7a2bd9dc9e0e12ff189b754113ac514f7ef6c3d546",
+          "bytes": 43681348
+        },
+        {
+          "id": "wbm/N48_00_E008_00",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N48_00_E008_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N48_00_E008_00_WBM.tif",
+          "sha256": "eaa78d1a49099870648b2e65dc399e0a0828885ef5111122d827009006ce4f6a",
+          "bytes": 50518
+        },
+        {
+          "id": "dem/N48_00_E009_00",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N48_00_E009_00_DEM/Copernicus_DSM_COG_10_N48_00_E009_00_DEM.tif",
+          "sha256": "4330a081f09d12b8e3ad0660d6e4104f982f5994fc3898cb245d2d85327aaaa0",
+          "bytes": 42478894
+        },
+        {
+          "id": "wbm/N48_00_E009_00",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N48_00_E009_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N48_00_E009_00_WBM.tif",
+          "sha256": "eedeef2c996dede7e59d7580ff0f2882722c83819f64d50e9d9f98bacf758d94",
+          "bytes": 49702
+        },
+        {
+          "id": "dem/N48_00_E010_00",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N48_00_E010_00_DEM/Copernicus_DSM_COG_10_N48_00_E010_00_DEM.tif",
+          "sha256": "385d439240bebb2e50b942d3390d09ad0b1569b2092c3a912888cd832f8489bb",
+          "bytes": 41457966
+        },
+        {
+          "id": "wbm/N48_00_E010_00",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N48_00_E010_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N48_00_E010_00_WBM.tif",
+          "sha256": "a1d6f3502259a4e580bb6d227b8db30fa948b8f7954b851196b76a3b048d9430",
+          "bytes": 99292
+        }
+      ]
+    }
+  }
+}

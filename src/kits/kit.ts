@@ -143,6 +143,8 @@ export interface GroupKit {
   german: Record<string, [string, string]>;
   /** How far round its place no tree stands, in metres, where it is wider than a unit. */
   clear?: number;
+  /** How far round its place the land is open, in metres: no tree in the whole circle. */
+  open?: number;
   /** It can burn: how far it reaches, in metres. A fire within sets it alight and is not drawn by itself. */
   burns?(site: Pick<Site, "mpu" | "size">): number;
   stand(out: Camps, mark: Mark, site: Site): void;
