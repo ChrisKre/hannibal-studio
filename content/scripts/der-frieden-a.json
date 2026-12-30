@@ -130,21 +130,24 @@
     },
     {
       "id": "preis-masinissa",
-      "text": "Gleich nebenan regiert Masinissa. Karthago soll ihm alles zurückgeben, was ihm oder seinen Vorfahren je gehört hat, Häuser, Land und Städte innerhalb von Grenzen, die man noch festlegen wird. Was das genau ist, darüber wird man noch Jahre später streiten.",
+      "text": "Gleich nebenan regiert Masinissa. Karthago soll ihm alles zurückgeben, was ihm oder seinen Vorfahren je gehört hat, Häuser, Land und Städte innerhalb fester Grenzen. Wo diese Grenzen verlaufen, darüber wird man noch Jahre später streiten. Bei Polybius zieht Karthago dabei vor dem Senat in Rom immer den Kürzeren. Mit Recht hat das nichts zu tun, schreibt er, sondern mit dem Vorteil der Römer.",
       "see": "The border between Carthage and Numidia on the map: the line is not drawn through but dotted; on the far side riders look over",
       "facts": [
         "polybius-masinissas-claim-in-the-peace",
         "peace-terms-201",
         "livy-masinissa-gets-cirta",
-        "livy-masinissa-takes-the-emporia"
+        "livy-masinissa-takes-the-emporia",
+        "polybius-masinissa-gets-the-emporia"
       ]
     },
     {
       "id": "rat-gisgo",
-      "text": "Als die Gesandten diese Bedingungen nach Hause bringen, steht ein Mann auf und spricht dagegen. Bei Livius hört ihm eine Menge zu, die keine Ruhe gibt und für den Krieg doch nicht taugt. Weit kommt er nicht.",
+      "text": "Als die Gesandten diese Bedingungen nach Hause bringen, steht ein Mann auf und spricht dagegen. Livius nennt ihn Gisgo. Vielleicht ist es sogar derselbe, der vor Cannae so unruhig auf die vielen Römer blickte und über dessen Namen dann alle lachten. Bei Livius hört ihm eine Menge zu, die keine Ruhe gibt und für den Krieg doch nicht taugt. Weit kommt er nicht.",
       "see": "A crowded assembly; a man on the platform, one hand raised; heads nod",
       "facts": [
-        "hannibal-pulls-a-speaker-down"
+        "hannibal-pulls-a-speaker-down",
+        "lazenby-perhaps-the-same-gisgo",
+        "hoyos-nobody-is-called-gisco"
       ]
     },
     {
@@ -239,11 +242,12 @@
     },
     {
       "id": "vollzug-flotte",
-      "text": "Und dann bringt man die Schiffe hinaus aufs Meer, und auf Scipios Befehl werden sie verbrannt. Mit diesem Feuer endet Karthagos Macht zur See.",
+      "text": "Und dann bringt man die Schiffe hinaus aufs Meer, und auf Scipios Befehl werden sie verbrannt. Manche schreiben von fünfhundert Schiffen. Wenn das auch nur ungefähr stimmt, hätte diese Flotte im Krieg viel mehr tun können. Mit diesem Feuer endet Karthagos Macht zur See.",
       "see": "The opening picture again, now from the water: the first torch, the first sail; behind the flames the white city",
       "facts": [
         "livy-carthages-fleet-burns",
-        "hoyos-why-the-peace-was-not-worse"
+        "hoyos-why-the-peace-was-not-worse",
+        "lazenby-burned-fleet-shows-what-was-possible"
       ]
     },
     {

@@ -1,6 +1,6 @@
 {
   "script": "fabius-und-marcellus-b",
-  "hash": "be054cf1c2b9b71f0abb2adbfbd21c10337ad72716a4d858bff678d667dcda95",
+  "hash": "a3522e2cb64618db1b56c6183e65d54161326d5102e8c7b6a7e2ccd23d1bd22f",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -51,14 +51,28 @@
       "n": 1,
       "text": "Ein Jahr zuvor, im Jahr 209 vor Christus, glauben viele Senatoren in Rom, dass es mit ihrer Herrschaft zu Ende geht.",
       "verdict": "supported",
-      "reason": "Livy 27.9 [14], Goldsworthy p238"
+      "reason": "Livy 27.9.14 says a great part of the senators declared the empire finished (magna pars actum de imperio), and Goldsworthy p238 dates it to 209"
     },
     {
       "beat": "lage-zwoelf",
       "n": 2,
       "text": "Zwölf ihrer dreißig Kolonien haben erklärt, dass sie weder Soldaten noch Geld mehr haben, und nun fürchtet man, dass alle anderen es genauso machen werden.",
       "verdict": "supported",
-      "reason": "Livy 27.9 [7], [13], [14], Goldsworthy p238"
+      "reason": "Livy 27.9.7 and 27.9.13 give twelve of thirty colonies with neither soldiers nor money, and 27.9.14 gives the fear that other colonies and allies would do the same"
+    },
+    {
+      "beat": "lage-zwoelf",
+      "n": 3,
+      "text": "Dabei liegen viele von den zwölf nahe bei Rom, weit weg von den Kämpfen.",
+      "verdict": "supported",
+      "reason": "Lazenby p174 says the disloyal colonies included many of the inner ring, remote from the fighting"
+    },
+    {
+      "beat": "lage-zwoelf",
+      "n": 4,
+      "text": "Was werden erst die sagen, die näher am Krieg sind?",
+      "verdict": "supported",
+      "reason": "An open question that voices the fear of Livy 27.9.14 and states no fact, though the comparison with colonies nearer the war is not in Livy and Lazenby p174 says those stayed loyal"
     },
     {
       "beat": "lage-achtzehn",
@@ -674,21 +688,35 @@
       "n": 1,
       "text": "Die Römer töten Karthager und Tarentiner, bewaffnet oder nicht.",
       "verdict": "supported",
-      "reason": "supported in the second check, no objection"
+      "reason": "Livy 27.16.6 says armed and unarmed, Carthaginians and Tarentines, were killed without distinction"
     },
     {
       "beat": "tarent-toeten",
       "n": 2,
-      "text": "Sie töten auch viele Bruttier, vielleicht aus Versehen, vielleicht aus altem Hass, und vielleicht, damit es aussieht, als wäre Tarent im Kampf erobert worden und nicht durch Verrat.",
+      "text": "Auch Karthalo stirbt, der Befehlshaber der Besatzung.",
       "verdict": "supported",
-      "reason": "supported in the second check, no objection"
+      "reason": "Livy 27.16.4-5 says Carthalo, prefect of the Carthaginian garrison, was killed"
     },
     {
       "beat": "tarent-toeten",
       "n": 3,
+      "text": "Seine Familie war mit der des Fabius befreundet, und er wollte sich gerade zu ihm retten.",
+      "verdict": "supported",
+      "reason": "Livy 27.16.5 gives the guest-friendship of their fathers, Hoyos c1.1 the friendship of the families, and Hoyos c10.4 that he was killed trying to reach the consul for safety"
+    },
+    {
+      "beat": "tarent-toeten",
+      "n": 4,
+      "text": "Sie töten auch viele Bruttier, vielleicht aus Versehen, vielleicht aus altem Hass, und vielleicht, damit es aussieht, als wäre Tarent im Kampf erobert worden und nicht durch Verrat.",
+      "verdict": "supported",
+      "reason": "Livy 27.16.6 gives many Bruttians killed and the same three alternatives of mistake, old grudge, or making it look like capture by force instead of betrayal"
+    },
+    {
+      "beat": "tarent-toeten",
+      "n": 5,
       "text": "Dreißigtausend Sklaven sollen sie dort erbeutet haben.",
       "verdict": "supported",
-      "reason": "supported in the second check, no objection"
+      "reason": "Livy 27.16.7 says thirty thousand slaves are said to have been captured, and the script keeps the hearsay with sollen"
     },
     {
       "beat": "tarent-goetter",
@@ -1136,21 +1164,28 @@
       "n": 1,
       "text": "Rom hat an einem Tag einen Konsul verloren, und auch der andere wird an seinen Wunden sterben.",
       "verdict": "supported",
-      "reason": "Goldsworthy p237, Hoyos c12.3"
+      "reason": "Goldsworthy p237 has Marcellus killed and his colleague mortally wounded in the same ambush, and Lazenby p180 has Crispinus dead of his wounds by the end of the year"
     },
     {
       "beat": "ende-bilanz",
       "n": 2,
-      "text": "Gewonnen hat Hannibal damit wenig.",
+      "text": "Dass beide Konsuln im Krieg umkommen, hat es in Rom noch nie gegeben.",
       "verdict": "supported",
-      "reason": "Hoyos c12.3"
+      "reason": "Lazenby p180 reports from Livy 27.33.7 that this was the first time both consuls had been killed in war, and no passage of the beat disagrees"
     },
     {
       "beat": "ende-bilanz",
       "n": 3,
+      "text": "Gewonnen hat Hannibal damit wenig.",
+      "verdict": "supported",
+      "reason": "Hoyos c12.3 says the coup gained little"
+    },
+    {
+      "beat": "ende-bilanz",
+      "n": 4,
       "text": "Die beiden Konsuln hatten eine Schlacht gewollt, die er gut hätte gewinnen können, und nun achtet Crispinus darauf, nicht mehr zu kämpfen.",
       "verdict": "supported",
-      "reason": "Hoyos c12.3"
+      "reason": "Hoyos c12.3 says the consuls were reportedly keen on a battle he might well have won, and that Crispinus now took care to avoid fighting"
     },
     {
       "beat": "ende-bruder",

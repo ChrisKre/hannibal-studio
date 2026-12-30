@@ -89,15 +89,15 @@
     },
     {
       "id": "preis-masinissa",
-      "text": "Gleich nebenan regiert Masinissa. Karthago soll ihm alles zurückgeben, was ihm oder seinen Vorfahren je gehört hat, Häuser, Land und Städte innerhalb von Grenzen, die man noch festlegen wird. Was das genau ist, darüber wird man noch Jahre später streiten.",
-      "spoken": "Gleich nebenan regiert Masinissa. Karthago soll ihm alles zurückgeben, was ihm oder seinen Vorfahren je gehört hat, Häuser, Land und Städte innerhalb von Grenzen, die man noch festlegen wird. Was das genau ist, darüber wird man noch Jahre später streiten.",
-      "seconds": 13.27
+      "text": "Gleich nebenan regiert Masinissa. Karthago soll ihm alles zurückgeben, was ihm oder seinen Vorfahren je gehört hat, Häuser, Land und Städte innerhalb fester Grenzen. Wo diese Grenzen verlaufen, darüber wird man noch Jahre später streiten. Bei Polybius zieht Karthago dabei vor dem Senat in Rom immer den Kürzeren. Mit Recht hat das nichts zu tun, schreibt er, sondern mit dem Vorteil der Römer.",
+      "spoken": "Gleich nebenan regiert Masinissa. Karthago soll ihm alles zurückgeben, was ihm oder seinen Vorfahren je gehört hat, Häuser, Land und Städte innerhalb fester Grenzen. Wo diese Grenzen verlaufen, darüber wird man noch Jahre später streiten. Bei Polybius zieht Karthago dabei vor dem Senat in Rom immer den Kürzeren. Mit Recht hat das nichts zu tun, schreibt er, sondern mit dem Vorteil der Römer.",
+      "seconds": 20.783
     },
     {
       "id": "rat-gisgo",
-      "text": "Als die Gesandten diese Bedingungen nach Hause bringen, steht ein Mann auf und spricht dagegen. Bei Livius hört ihm eine Menge zu, die keine Ruhe gibt und für den Krieg doch nicht taugt. Weit kommt er nicht.",
-      "spoken": "Als die Gesandten diese Bedingungen nach Hause bringen, steht ein Mann auf und spricht dagegen. Bei Livius hört ihm eine Menge zu, die keine Ruhe gibt und für den Krieg doch nicht taugt. Weit kommt er nicht.",
-      "seconds": 10.332
+      "text": "Als die Gesandten diese Bedingungen nach Hause bringen, steht ein Mann auf und spricht dagegen. Livius nennt ihn Gisgo. Vielleicht ist es sogar derselbe, der vor Cannae so unruhig auf die vielen Römer blickte und über dessen Namen dann alle lachten. Bei Livius hört ihm eine Menge zu, die keine Ruhe gibt und für den Krieg doch nicht taugt. Weit kommt er nicht.",
+      "spoken": "Als die Gesandten diese Bedingungen nach Hause bringen, steht ein Mann auf und spricht dagegen. Livius nennt ihn Gisgo. Vielleicht ist es sogar derselbe, der vor Cannae so unruhig auf die vielen Römer blickte und über dessen Namen dann alle lachten. Bei Livius hört ihm eine Menge zu, die keine Ruhe gibt und für den Krieg doch nicht taugt. Weit kommt er nicht.",
+      "seconds": 18.195
     },
     {
       "id": "rat-griff",
@@ -161,9 +161,9 @@
     },
     {
       "id": "vollzug-flotte",
-      "text": "Und dann bringt man die Schiffe hinaus aufs Meer, und auf Scipios Befehl werden sie verbrannt. Mit diesem Feuer endet Karthagos Macht zur See.",
-      "spoken": "Und dann bringt man die Schiffe hinaus aufs Meer, und auf Scipios Befehl werden sie verbrannt. Mit diesem Feuer endet Karthagos Macht zur See.",
-      "seconds": 7.463
+      "text": "Und dann bringt man die Schiffe hinaus aufs Meer, und auf Scipios Befehl werden sie verbrannt. Manche schreiben von fünfhundert Schiffen. Wenn das auch nur ungefähr stimmt, hätte diese Flotte im Krieg viel mehr tun können. Mit diesem Feuer endet Karthagos Macht zur See.",
+      "spoken": "Und dann bringt man die Schiffe hinaus aufs Meer, und auf Scipios Befehl werden sie verbrannt. Manche schreiben von fünfhundert Schiffen. Wenn das auch nur ungefähr stimmt, hätte diese Flotte im Krieg viel mehr tun können. Mit diesem Feuer endet Karthagos Macht zur See.",
+      "seconds": 13.169
     },
     {
       "id": "vollzug-hanno",

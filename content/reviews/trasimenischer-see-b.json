@@ -1,6 +1,6 @@
 {
   "script": "trasimenischer-see-b",
-  "hash": "511ce24935d838ee8c0635da5fcea97f6394d66aaf51d6f43e6dee290cffadc1",
+  "hash": "f850b88a35a5d7156ae1391908dbd8f7acd4fdc244dc91004979b38dba698639",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -170,49 +170,77 @@
       "n": 1,
       "text": "Rom hat zwei Heere, die ihn aufhalten sollen.",
       "verdict": "supported",
-      "reason": "Polybius 3.77 [1]-[2]"
+      "reason": "Polybius 3.77.1-2 and Hoyos 2015 c7.5 place the two consuls' armies at Arretium and Ariminum to meet him"
     },
     {
       "beat": "konsul-heere",
       "n": 2,
       "text": "Flaminius lagert vor den Mauern von Arretium, und der andere Konsul, Gnaeus Servilius, steht auf der anderen Seite des Gebirges bei Ariminum.",
       "verdict": "supported",
-      "reason": "Polybius 3.77 [1]-[2], Livy 22.3 [1]"
+      "reason": "Livy 22.3.1 puts the Roman army around the walls of Arretium, Polybius 3.77.2 puts Servilius at Ariminum, and Goldsworthy p185 puts his forces east of the Apennines"
     },
     {
       "beat": "konsul-heere",
       "n": 3,
       "text": "Flaminius allein hat deutlich weniger Soldaten als Hannibal.",
       "verdict": "supported",
-      "reason": "Goldsworthy p185"
+      "reason": "Goldsworthy p185 says Flaminius' soldiers on their own were significantly outnumbered, and Hoyos 2015 c7.5 gives 25,000 against more than 50,000"
     },
     {
       "beat": "konsul-heere",
       "n": 4,
       "text": "Für die Römer kommt es also darauf an, dass die beiden Heere zusammenfinden, bevor es zur Schlacht kommt.",
       "verdict": "supported",
-      "reason": "Livy 22.3 [8], Goldsworthy p185"
+      "reason": "Livy 22.3.8 has the council urging him to await his colleague and act with joined armies, and Goldsworthy p185 expects the other army to try to join him. Hoyos adds that Flaminius himself was confident of winning alone"
+    },
+    {
+      "beat": "konsul-heere",
+      "n": 5,
+      "text": "Vermutlich haben die beiden Konsuln das auch gemeinsam so geplant.",
+      "verdict": "supported",
+      "reason": "Hoyos 2015 c7.5 says the consuls cooperated in a joint strategy and may have meant to converge against him, and \"vermutlich\" marks the guess"
+    },
+    {
+      "beat": "konsul-heere",
+      "n": 6,
+      "text": "An einem von ihnen muss Hannibal vorbei, und dabei könnte er zwischen beide geraten.",
+      "verdict": "supported",
+      "reason": "Hoyos 2015 c7.5 says Hannibal had to evade one or the other and could be caught between both"
     },
     {
       "beat": "konsul-rom",
       "n": 1,
       "text": "In Rom sind viele Senatoren wütend auf Flaminius.",
       "verdict": "supported",
-      "reason": "Livy 22.1 [5]"
+      "reason": "Livy 22.1.5 says the indignation against Flaminius was rekindled when the consul consulted the senate, though Livy gives no number for viele"
     },
     {
       "beat": "konsul-rom",
       "n": 2,
       "text": "Ein Konsul muss dort zuerst Gelübde ablegen und die Götter befragen, bevor er in den Krieg zieht, und Flaminius ist ohne all das abgereist.",
       "verdict": "supported",
-      "reason": "Livy 22.1 [5]-[7]"
+      "reason": "Livy 22.1.5-7 lists the vows, sacrifice and auspices a magistrate takes from home and says Flaminius lacks them"
     },
     {
       "beat": "konsul-rom",
       "n": 3,
       "text": "Zwei Konsuln habe man gewählt, sagen sie, aber man habe nur einen.",
       "verdict": "supported",
-      "reason": "Livy 22.1 [5]"
+      "reason": "Livy 22.1.5 says exactly this, that they had created two consuls and had one"
+    },
+    {
+      "beat": "konsul-rom",
+      "n": 4,
+      "text": "Ganz allein steht Flaminius trotzdem wohl nicht.",
+      "verdict": "supported",
+      "reason": "Lazenby p59 doubts the tradition of a lonely figure at odds with his fellow senators, and wohl marks the guess"
+    },
+    {
+      "beat": "konsul-rom",
+      "n": 5,
+      "text": "Er hat vermutlich mächtige Freunde im Senat, auch wenn sich später vielleicht keiner mehr daran erinnern will.",
+      "verdict": "supported",
+      "reason": "Lazenby p59 assumes he had the backing of powerful elements in the Senate which they were perhaps later glad to deny"
     },
     {
       "beat": "konsul-zeichen",
@@ -320,6 +348,34 @@
       "reason": "Polybius 3.80 [4]"
     },
     {
+      "beat": "plan-flotte",
+      "n": 1,
+      "text": "Vielleicht hat Hannibal noch einen zweiten Plan.",
+      "verdict": "supported",
+      "reason": "Hoyos 2015 c7.5 says he may have had something bolder in mind, and \"vielleicht\" keeps the hedge"
+    },
+    {
+      "beat": "plan-flotte",
+      "n": 2,
+      "text": "Siebzig karthagische Schiffe fahren in diesem Jahr an die Küste bei Pisa, weil sie ihn dort zu treffen hoffen.",
+      "verdict": "supported",
+      "reason": "Hoyos 2015 c7.5 says seventy Punic ships arrived at the coast near Pisae in 217 expecting to link up with him"
+    },
+    {
+      "beat": "plan-flotte",
+      "n": 3,
+      "text": "Möglich, dass er Rom vom Land und vom Meer aus zugleich angreifen wollte.",
+      "verdict": "supported",
+      "reason": "Hoyos 2015 c7.5 suggests perhaps a strike at Rome by land and water, and \"möglich\" keeps the hedge"
+    },
+    {
+      "beat": "plan-flotte",
+      "n": 4,
+      "text": "Doch zuerst muss er an den römischen Heeren vorbei.",
+      "verdict": "supported",
+      "reason": "Hoyos 2015 c7.5 says he would have to try to evade one or the other consul to march south"
+    },
+    {
       "beat": "rauch-zug",
       "n": 1,
       "text": "Mitten durch Etrurien zieht nun Hannibals Heer, plündert das Land und brennt es nieder.",
@@ -359,21 +415,35 @@
       "n": 1,
       "text": "Flaminius tut jedenfalls nur, was wohl jeder römische Feldherr dieser Zeit getan hätte.",
       "verdict": "supported",
-      "reason": "Goldsworthy p185"
+      "reason": "Goldsworthy p185 says any other Roman commander of this period would have acted the same way"
     },
     {
       "beat": "rauch-grund",
       "n": 2,
       "text": "Vor seinen Augen brennt das Land von Roms Verbündeten, und niemand stellt sich Hannibal in den Weg.",
       "verdict": "supported",
-      "reason": "Livy 22.3 [6]-[7]"
+      "reason": "Livy 22.3.6-7 has fire and devastation of the allies' property almost before his eyes and the Carthaginian roaming with nobody opposing him"
     },
     {
       "beat": "rauch-grund",
       "n": 3,
       "text": "Wenn wir hier sitzen bleiben, spottet Flaminius, dann kann er ja ungestört bis vor die Mauern von Rom ziehen.",
       "verdict": "supported",
-      "reason": "Livy 22.3 [10]"
+      "reason": "Livy 22.3.10 has this sarcastic speech about sitting before Arretium while Hannibal burns his way to the walls of Rome"
+    },
+    {
+      "beat": "rauch-grund",
+      "n": 4,
+      "text": "Vielleicht glaubt er sogar, dass es Hannibal ist, der in eine Falle läuft.",
+      "verdict": "supported",
+      "reason": "Lazenby p65 says Flaminius may have thought it was Hannibal who was marching into a trap"
+    },
+    {
+      "beat": "rauch-grund",
+      "n": 5,
+      "text": "Acht Jahre zuvor haben zwei römische Heere die Gallier zwischen sich genommen, und jetzt stehen wieder zwei bereit.",
+      "verdict": "supported",
+      "reason": "Lazenby p65 says that eight years before the Gauls at Telamon were caught between two Roman armies, and compares the armies of Flaminius and Servilius"
     },
     {
       "beat": "rauch-pferd",

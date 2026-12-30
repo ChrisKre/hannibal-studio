@@ -1,6 +1,6 @@
 {
   "script": "fabius-b",
-  "hash": "a0f315c32e4206cb3d5512ce5d77d5ada6b5436eb96021830d1391d1be949eb0",
+  "hash": "361cc29229aca34aaada6b8e90e01b374fd5cbaf6b8d134068657121c95f2cb5",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -142,21 +142,35 @@
       "n": 1,
       "text": "Hannibal aber zieht nicht nach Rom.",
       "verdict": "supported",
-      "reason": "Polybius 3.86 [8]"
+      "reason": "Polybius 3.86 says he rejected the idea of approaching Rome for the present, and Hoyos c7.6 says he decided instead to march to the Adriatic"
     },
     {
       "beat": "meer-rast",
       "n": 2,
-      "text": "Er marschiert an die Adria, in ein reiches Land, und lässt sein Heer ausruhen.",
+      "text": "Er marschiert an die Adria, und unterwegs lässt er alle erwachsenen Männer töten, denen sein Heer begegnet.",
       "verdict": "supported",
-      "reason": "Polybius 3.86 [8]-[9], 3.87 [1]"
+      "reason": "Hoyos c7.6 says that by his order they slaughtered all the adult men they came across, and Polybius 3.86 has the order to kill all adults on the road to the Adriatic"
     },
     {
       "beat": "meer-rast",
       "n": 3,
+      "text": "Römer sind wohl nur wenige darunter.",
+      "verdict": "supported",
+      "reason": "Hoyos c7.6 says few can have been Romans in those parts, and \"wohl\" marks the inference"
+    },
+    {
+      "beat": "meer-rast",
+      "n": 4,
+      "text": "Dann erreicht er ein reiches Land und lässt sein Heer ausruhen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.87 has him camp by the Adriatic in a very rich district and take great pains to refresh his men"
+    },
+    {
+      "beat": "meer-rast",
+      "n": 5,
       "text": "Der Winter und die Sümpfe haben Männer und Pferde krank gemacht, und so werden die Pferde dort in altem Wein gebadet, bis ihre Haut wieder heilt.",
       "verdict": "supported",
-      "reason": "Polybius 3.87 [2], 3.88 [1]"
+      "reason": "Polybius 3.87 blames the winter in Gaul and the march through the marshes for the sickness of horses and men, and 3.88 (Greek section 1) has the horses bathed in old wine and cured of the scab"
     },
     {
       "beat": "meer-boten",
@@ -828,21 +842,28 @@
       "n": 1,
       "text": "Jetzt lobt ganz Rom den Mann, den Minucius einen Feigling genannt hat.",
       "verdict": "supported",
-      "reason": "Livy 22.30 [7], 22.12 [12]"
+      "reason": "Livy 22.30.7 says that at Rome everyone praised Maximus to the skies, and 22.12.12 has the master of the horse call him sluggish and timid"
     },
     {
       "beat": "ende-name",
       "n": 2,
       "text": "Sein Beiname ist Cunctator, der Zauderer.",
       "verdict": "supported",
-      "reason": "Goldsworthy p196"
+      "reason": "Goldsworthy p196 gives the nickname Cunctator, the delayer"
     },
     {
       "beat": "ende-name",
       "n": 3,
-      "text": "Aber gerade sein Zaudern hat Rom die Zeit verschafft, sich von zwei Niederlagen zu erholen.",
+      "text": "Als er das Kommando übernahm, hätte Rom den ganzen Krieg beinahe an einem einzigen Vormittag verlieren können.",
       "verdict": "supported",
-      "reason": "Goldsworthy p196"
+      "reason": "Lazenby p73 says Fabius took over at a time when the war could almost have been lost in a morning"
+    },
+    {
+      "beat": "ende-name",
+      "n": 4,
+      "text": "Gerade sein Zaudern hat Rom die Zeit verschafft, sich von zwei Niederlagen zu erholen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p196 says his dictatorship gave the Romans a breathing space to recover from Trebia and Trasimene, and Lazenby p73 ties that breathing space to his refusal to be drawn"
     },
     {
       "beat": "ende-hunger",

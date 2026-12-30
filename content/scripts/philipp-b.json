@@ -53,6 +53,14 @@
       ]
     },
     {
+      "id": "koenig-umkehr",
+      "text": "Der römischen Flotte ist er bisher allerdings ausgewichen. Schon einmal war er mit seinen Schiffen unterwegs und hatte Apollonia fast erreicht. Da hörte er ein Gerücht über römische Kriegsschiffe und kehrte eilig um. Später stellte sich heraus, dass es nur zehn waren.",
+      "see": "The eastern coast; a crowd of Philip's small ships close to Apollonia; all at once every bow turns round; far off, across the sea, ten Roman ships",
+      "facts": [
+        "lazenby-ten-ships-turned-philip-back"
+      ]
+    },
+    {
       "id": "koenig-hannibal",
       "text": "Auch für Hannibal ist dieses Bündnis viel wert. Greift Philipp die Römer in Illyrien an, dann haben sie noch eine Front mehr, und das zu einer Zeit, in der sie ohnehin um ihr Überleben kämpfen. Nach Cannae glauben offenbar auch Könige nicht mehr an Rom.",
       "see": "A second line of pressure on the map: from the east an arrow points at the Roman towns on the coast",
@@ -365,12 +373,13 @@
     },
     {
       "id": "fluss-bilanz",
-      "text": "Vielleicht war der römische Erfolg kleiner, als Livius ihn schildert, aber Philipps Angriff ist gescheitert. Laevinus bleibt mit seiner Flotte an der Küste. Hannibal hat den König nie um Hilfe gebeten, und so bleibt der große Vertrag ohne Folgen. Makedonien wird in späteren Jahren trotzdem teuer dafür bezahlen.",
+      "text": "Vielleicht war der römische Erfolg kleiner, als Livius ihn schildert, aber Philipps Angriff ist gescheitert. Laevinus bleibt mit seiner Flotte an der Küste. Hannibal hat den König nie um Hilfe gebeten. Ein Heer unter einem so ehrgeizigen König hätte er in Italien wohl auch nicht gern gesehen. So hat der große Vertrag keinem von beiden etwas gebracht. Makedonien wird in späteren Jahren trotzdem teuer dafür bezahlen.",
       "see": "Campaign map: the red fleet lies along the eastern coast; the planned route across the sea, drawn in light, goes out",
       "facts": [
         "goldsworthy-livy-may-exaggerate-apollonia",
         "livy-philip-burns-his-ships",
-        "hoyos-philip-never-asked"
+        "hoyos-philip-never-asked",
+        "hoyos-philip-not-wanted-in-italy"
       ]
     },
     {

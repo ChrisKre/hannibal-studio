@@ -1,6 +1,6 @@
 {
   "script": "der-schwur-b",
-  "hash": "098a54f6709e5d953a5d5f5839c081f2dbd97cb55d56ee050c4019db0504e0a7",
+  "hash": "13a190f035e179135f726951eb0bdd1b1045791abee1399b1ab42742f6cf9c33",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -441,23 +441,37 @@
     {
       "beat": "friede-abzug",
       "n": 1,
-      "text": "Nach vierundzwanzig Jahren ist der Krieg vorbei.",
+      "text": "Nach mehr als zwanzig Jahren ist der Krieg vorbei.",
       "verdict": "supported",
-      "reason": "Pol. 1.63 twenty-four years"
+      "reason": "Polybius 1.63 says the war ended after twenty-four years, which is more than twenty"
     },
     {
       "beat": "friede-abzug",
       "n": 2,
-      "text": "Hamilkar, der sich weiter für unbesiegt hält, führt seine Männer vom Eryx herunter und legt das Kommando nieder.",
+      "text": "Auf dem Meer war es wohl der größte der ganzen Antike.",
       "verdict": "supported",
-      "reason": "Pol. 3.9 regarded himself as unconquered, 1.66"
+      "reason": "Lazenby p19 calls the struggle at sea the greatest naval war in ancient history, and \"wohl\" softens it"
     },
     {
       "beat": "friede-abzug",
       "n": 3,
+      "text": "Hamilkar, der sich weiter für unbesiegt hält, führt seine Männer vom Eryx herunter und legt das Kommando nieder.",
+      "verdict": "supported",
+      "reason": "Polybius 3.9 says he regarded himself as unconquered, and 1.66 says he withdrew the troops from Eryx to Lilybaeum and at once laid down his command"
+    },
+    {
+      "beat": "friede-abzug",
+      "n": 4,
+      "text": "Vermutlich ist das der Preis dafür, dass ihn seine Gegner in Karthago nicht vor Gericht stellen.",
+      "verdict": "supported",
+      "reason": "Hoyos 2015 c6.2 calls the resignation probably the price for avoiding prosecution by embittered opponents, and \"vermutlich\" keeps the hedge"
+    },
+    {
+      "beat": "friede-abzug",
+      "n": 5,
       "text": "Zurück bleiben ein Heer, das auf seinen Sold wartet, und eine Stadt, die kaum noch Geld hat.",
       "verdict": "supported",
-      "reason": "Pol. 1.66 pay still due, finances at a low ebb"
+      "reason": "Polybius 1.66 has the troops owed their pay and the finances at a low ebb, and Hoyos 2015 c6.2 says several years' pay was owed"
     },
     {
       "beat": "sold-gesko",

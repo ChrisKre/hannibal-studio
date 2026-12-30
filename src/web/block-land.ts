@@ -257,7 +257,7 @@ export class Land {
       q.vertexShader = q.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 wp;").replace("#include <begin_vertex>", "#include <begin_vertex>\nwp=position;");
       q.fragmentShader = q.fragmentShader.replace("#include <common>", `#include <common>\nvarying vec3 wp;${holes}`).replace("#include <map_fragment>", "hole(wp.xz);");
     };
-    // three.js tells programs apart by the text of the change alone, which is the same for every material of `two`.
+    // The land with holes and without is changed by the same text, so each needs a key of its own.
     const keyed = <M extends T.Material>(m: M, key: string): M => ((m.customProgramCacheKey = () => key), m);
     return new CityModels({
       scene: this.scene, on: this.on, U: this.U, noise: NOISE,

@@ -105,11 +105,12 @@
     },
     {
       "id": "rat-gruende",
-      "text": "Doch auch Sempronius hat gute Gründe. Er hat mehr Soldaten als Hannibal, und er verteidigt das eigene Land, also sieht es nach Schwäche aus, wenn er der Schlacht ausweicht. Beide Heere könnten auch kaum den ganzen Winter so weit im Norden zusammenbleiben. Und ein Sieg würde Hannibal seine neuen Verbündeten viel schneller nehmen als ein ruhiger Winter.",
+      "text": "Doch auch Sempronius hat gute Gründe. Er hat mehr Soldaten als Hannibal, und er verteidigt das eigene Land, also sieht es nach Schwäche aus, wenn er der Schlacht ausweicht. Beide Heere könnten auch kaum den ganzen Winter so weit im Norden zusammenbleiben. Und ein Sieg würde Hannibal seine neuen Verbündeten viel schneller nehmen als ein ruhiger Winter. Vermutlich wollen außer Scipio ohnehin alle Römer diese eine große Schlacht.",
       "see": "The same map from the other side: the red block is the bigger one; one by one the Celtic lights would go out",
       "facts": [
         "goldsworthy-sempronius-reasonable",
-        "goldsworthy-trebia-odds"
+        "goldsworthy-trebia-odds",
+        "hoyos-everyone-wanted-the-trebia"
       ]
     },
     {
@@ -406,14 +407,15 @@
     },
     {
       "id": "ende-elefanten",
-      "text": "Von den siebenunddreißig Elefanten, mit denen Hannibal an der Rhone stand, lebt jetzt nur noch ein einziger. Bei Polybius sind die anderen nach der Schlacht erfroren, während Livius sieben von ihnen erst in einem Sturm auf dem Apennin sterben lässt. Dieser Sturm ist aber vielleicht erst später erfunden worden.",
+      "text": "Von den siebenunddreißig Elefanten, mit denen Hannibal an der Rhone stand, lebt jetzt nur noch ein einziger. Bei Polybius sind die anderen nach der Schlacht erfroren, während Livius sieben von ihnen erst in einem Sturm auf dem Apennin sterben lässt. Dieser Sturm ist aber vielleicht erst später erfunden worden. In nur zwei von Hannibals großen Schlachten haben überhaupt Elefanten gekämpft, hier an der Trebia und später bei Zama.",
       "see": "Thirty-seven outlines in a row; one after another goes out, until one stands alone",
       "facts": [
         "elephants-thirty-seven",
         "elephants-die-after-trebia",
         "livy-elephants-after-the-trebia",
         "hannibal-loses-an-eye",
-        "hoyos-winter-attacks-look-invented"
+        "hoyos-winter-attacks-look-invented",
+        "lazenby-elephants-in-two-battles-only"
       ],
       "says_disputed": true
     },

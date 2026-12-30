@@ -1,6 +1,6 @@
 {
   "script": "ticinus-b",
-  "hash": "d83b5642f760ca7061638252abab26a084d04ffd29e77db81ea6c47ffeb65b0c",
+  "hash": "d12d952fd12403d8531162f9721fba6908d4f86cab7e59d8d002133fd0fcd028",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
@@ -65,14 +65,35 @@
       "n": 1,
       "text": "Mit etwa fünfzigtausend Mann zu Fuß ist er aus den Pyrenäen gekommen.",
       "verdict": "supported",
-      "reason": "Polybius 3.35 [7]"
+      "reason": "Polybius 3.35.7 says he led fifty thousand foot through the Pyrenees"
     },
     {
       "beat": "alpen-zahl",
       "n": 2,
-      "text": "Jetzt sind es noch zwanzigtausend, dazu höchstens sechstausend Reiter, und mit diesem kleinen Heer will er Rom in Italien besiegen.",
+      "text": "Jetzt sind es noch zwanzigtausend, dazu höchstens sechstausend Reiter.",
       "verdict": "supported",
-      "reason": "Polybius 3.56 [4], 3.63"
+      "reason": "Polybius 3.56.4 gives 12000 African and 8000 Iberian foot and not more than 6000 horse"
+    },
+    {
+      "beat": "alpen-zahl",
+      "n": 3,
+      "text": "Dass so viele im Kampf gefallen sind, ist kaum zu glauben.",
+      "verdict": "supported",
+      "reason": "Hoyos c7.4 calls it incredible that he can have lost so many men in those few days of fighting"
+    },
+    {
+      "beat": "alpen-zahl",
+      "n": 4,
+      "text": "Vermutlich sind viele davongelaufen, und zwar eher hier unten in der Ebene als oben in den Bergen.",
+      "verdict": "supported",
+      "reason": "Hoyos c7.4 says fresh desertions were very probable, not so much in the mountains as after the army reached the plain"
+    },
+    {
+      "beat": "alpen-zahl",
+      "n": 5,
+      "text": "Mit diesem kleinen Heer will er Rom in Italien besiegen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.63 has Hannibal tell this army that it must conquer the Romans and may become master of the wealth of Rome, and the numbers in 3.56.4 carry the word klein"
     },
     {
       "beat": "alpen-tauriner",
@@ -100,21 +121,28 @@
       "n": 1,
       "text": "Hannibal schließt ihre wichtigste Stadt ein und nimmt sie nach drei Tagen.",
       "verdict": "supported",
-      "reason": "Polybius 3.60 [9]"
+      "reason": "Polybius 3.60.9 says he encamped around their weightiest city and took it in three days"
     },
     {
       "beat": "alpen-stadt",
       "n": 2,
       "text": "Wer sich gewehrt hat, wird getötet, und die Vorräte für den Winter bekommt vermutlich sein Heer.",
       "verdict": "supported",
-      "reason": "Polybius 3.60 [10], Goldsworthy p168"
+      "reason": "Polybius 3.60.10 says he slaughtered those who had opposed him, and Goldsworthy p168 says winter food usually gathered in such settlements was seized for the army, which vermutlich marks as a guess"
     },
     {
       "beat": "alpen-stadt",
       "n": 3,
-      "text": "Die Nachbarn erschrecken darüber so sehr, dass sie sich ihm ergeben.",
+      "text": "Wahrscheinlich soll das die Nachbarn erschrecken, solange sein eigenes Heer noch schwach ist.",
       "verdict": "supported",
-      "reason": "Polybius 3.60 [10]"
+      "reason": "Goldsworthy p168 calls it calculated ruthlessness to overawe the tribes, and Lazenby p49 says it lessened the chance of attack while his forces were still weak"
+    },
+    {
+      "beat": "alpen-stadt",
+      "n": 4,
+      "text": "Und es wirkt, denn sie ergeben sich ihm.",
+      "verdict": "supported",
+      "reason": "Polybius 3.60.10 says the neighbouring tribes were so frightened that all came at once and submitted"
     },
     {
       "beat": "alpen-kelten",

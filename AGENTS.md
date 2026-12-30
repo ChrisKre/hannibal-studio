@@ -29,7 +29,7 @@ Node 22.18 or later runs the TypeScript directly; `npm ci` installs the packages
 - Work in this order: source text, fact, beat sheet, script, scene. If a script needs more than a fact says, go back to the source. Never widen a fact to fit.
 - A fact names its passage and the words that support it. Words from texts under copyright stay in the private library (`HANNIBAL_LIBRARY`), outside git.
 - `compared` and `checked` are refused without a source text. Both store a hash of claim, words and passage, and lapse when any changes.
-- **Only the owner sets `checked`.** Never write `content/checks/`, never run `sign` or `release`, never set a status to `checked`.
+- **Only the owner sets `checked`.** Never write `content/checks/` or `content/releases/`, never run `sign` or `release`, never set a status to `checked`.
 - **Only the `fact-verifier` agent judges facts** (`verified`). It gets `npm run packet` and nothing else; its report goes in through `npm run verdict`. Never write a verdict yourself, never verify a fact you wrote in the same context.
 - **Only the `fact-checker` agent judges scripts**, sentence by sentence. It gets `npm run script-packet` and nothing else; its report goes in through `npm run review`. Never write a review yourself, never check a script you wrote in the same context. Test it only on errors it has not been tuned against (`tests/planted/`).
 - Fix what agents can fix (narrow, research again, write a rival). Raise to the owner **only contradictions**: sources that disagree on something a video needs, or a dispute the agents cannot settle. Raise them as GitHub issues labelled `contradiction`, quoting both passages.
@@ -46,6 +46,7 @@ Node 22.18 or later runs the TypeScript directly; `npm ci` installs the packages
 - Test against held-out data, never against data used for fitting. Tests use temporary folders and free ports.
 - Rendering: fixed encoder threads; layout at 720 units on the short side; Chrome with `--font-render-hinting=none --disable-lcd-text`, GPU off (only `film --card` uses it); frames leave the browser as Blobs.
 - Never skip hooks (`--no-verify`).
+- **No hook runs in a project's cloud thread.** The guard that refuses forbidden edits and commands, the check after each edit and the status at the start work only on the owner's PC and in sessions outside a project. So keep the rules yourself, and run `npm run check -- FILE` after you change a content file.
 
 ## Working in parallel
 
@@ -53,7 +54,7 @@ Details in [lanes](docs/lanes.md).
 
 - **Work starts on the owner's word.** When he says "do it" in a chat, find the issue (story, bug, contradiction, chore) or create it, and begin. Never start a story nobody asked for. **Every pull request links its issue.** Milestones are videos.
 - **Lanes are labels** (Library, Research, Script, Map, Scene, Studio app, Export, Harness): they show which area is touched and who is asked about it. A thread may touch several; it says so on its issue, and keeps out of files another open pull request changes.
-- **Branch, commit and open a pull request** with the template filled in. Never push to `main`, never merge (the shell guard refuses both). A `small` pull request merges itself when the check passes; a big one waits for the owner ([size rule](docs/lanes.md#workflow)).
+- **Branch, commit and open a pull request** with the template filled in. Never push to `main`, never merge. A `small` pull request merges itself when the check passes; a big one waits for the owner ([size rule](docs/lanes.md#workflow)).
 - **The repo is the source of truth.** An issue that decides or teaches something closes only through a pull request that writes the outcome into a file: a decision as one line in [decisions](docs/decisions.md) and a section in its [log](docs/decisions/2026-12.md), status into the [plan](docs/plan.md).
 - **Open ideas are `discussion` issues**, mirrored in a page marked open. Add findings there; never decide one, build on it or treat it as a rule.
 - **Shared files have one writer** ([which](docs/lanes.md#shared-files)). Do not edit `docs/handover.md` or the "Built" part of `docs/plan.md` unless your pull request ends a plan step or the owner asks.

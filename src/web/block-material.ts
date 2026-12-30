@@ -47,7 +47,9 @@ export const two = <M extends T.Material>(m: M, more?: (q: Shader) => void, inke
       .replace("#include <opaque_fragment>", `#include <opaque_fragment>\noutN = vec4(${m instanceof T.MeshBasicMaterial ? ".5,.5,1." : "normalize(normal) * .5 + .5"}, ${inked ? "1." : ".5"});`);
     more?.(q);
   };
-  m.customProgramCacheKey = () => `${inked} ${more}`;
+  // three.js tells programs apart by the text of onBeforeCompile alone, which is the same for every material here: without
+  // a key of its own, what has no ink got the program of what has.
+  m.customProgramCacheKey = () => `${inked} ${more ?? ""}`;
   return m;
 };
 /** A number of data/block-style.json as GLSL. */
