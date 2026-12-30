@@ -145,3 +145,10 @@ HANNIBAL_ROOT=/tmp/javelins node scratch/javelins/stills.ts OUT [NAME…]
 **Nor did they with pinned shields** ([#823](https://github.com/ChrisKre/hannibal-studio/issues/823)). Twenty-five stills with the code before and after are the same to the byte: five of Hannibal's scene `rhone-am-fluss` (the same seconds), eighteen of `scratch/people-and-wagons`, and `hang` and `nah` above, whose volleys pin nothing.
 
 **What it costs:** the plan of a picture with 110 javelins in a battle of 8 units takes about 22 ms instead of 13 while the camera moves (Node, this machine, without the drawing). With 130 that pin shields it takes about 30 ms, also long after they lie there.
+
+## An army makes camp
+
+[halt.jpg](halt.jpg) shows seconds 32, 47, 64 and 88 of the trial `scratch/halt/clip.ts` ([#898](https://github.com/ChrisKre/hannibal-studio/issues/898)): four bodies of foot and one of horse by the Rhône. Its command stands in the file; it needs the stage `rhone-crossing` built.
+
+- **Every man was measured** four times a second over the 112 seconds (`men-check.ts`): nobody jumps, whirls, slides or stands in the water.
+- **Pictures without a halt did not change.** Seconds 20, 60, 140 and 300 of Hannibal's scene `rhone-am-fluss`, drawn with the code before and after, are the same to the byte.

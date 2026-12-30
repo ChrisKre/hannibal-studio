@@ -58,7 +58,7 @@ At sea the same holds: a few ships, a dashed wake behind them. The wake comes by
 - **Nobody stands where nobody can stand:** not in the water, not in a river, not on a city, not in another army, and in high mountains only on the march. Where the place does not work the men stand on the nearest good land, at most as far as their camp is wide; the banner stays at the true place. **On a picture under 460 km wide a camp lies on one bank,** the one its place is on: across the river it would look as if the army had crossed already. On tight land they stand closer, then one man stands for more soldiers. Where even that fails, the studio draws nothing and says why ([the rule](formats.md#where-an-army-stands)).
 - **When the number falls,** the lost fall behind one after another, tip over and are gone after two seconds; those who leave walk to their place.
 - **An army whose number no source gives** is shown as one band of 17 men (a plain slab only where a scene draws blocks); their number says nothing. No number stands at its banner. And fewer than 1,000 men are a handful of five, whose size says nothing.
-- **A scene without it** keeps its counted blocks; a commander can stand with those too. How to write it: [scenes](../scenes/formats.md#scenes-contentscenesidjson), `men`, `orders`, `leader`, `troops`.
+- **In the look `blocks`** an army is shown as counted blocks; which look a series has stands in [its settings](../shared-studio/README.md#settings-of-a-series). A commander can stand with those too. How to write it: [scenes](../scenes/formats.md#scenes-contentscenesidjson), `men`, `orders`, `leader`, `troops`.
 
 **What is a guess:** the banner, its signs and the face on it: no fact describes any of them; the bands, how many there are, and the riders' ways. That an army spread out has a base: Livy lets Hannibal's cross the Ebro in three columns (`livy-three-columns`), and it lived largely by foraging, Goldsworthy argues (`goldsworthy-no-long-halts`). The evidence lens says so.
 
@@ -258,6 +258,10 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 **The ribbon** leaves the top of the pole and runs over the flag, or to the left where the scene wants it there; where the picture has no room above, it stands beside the flag. It unrolls, folds back for each further line and carries the source small on its last fold. It moves in the wind, from west to east, and is blown away when its sentence ends. It needs about a second and a half to be read out in full, so a sign of less than three seconds is too short for it. The wind and the way it folds are invented.
 
 ![Speech from the top of the pole, to the right over the flag and to the left](evidence/ribbon-pole.jpg)
+
+**A sign of a unit without a commander points at its men** where the picture draws them, and never covers them. They stand up to 8 km beside the unit's place in the scene file; where a commander leads, that place belongs to his banner.
+
+![Signs before, beside the men, and now, on them](evidence/signs-on-men.jpg)
 
 **Date, place and caption** stand on a strip of the same parchment, which hardly moves: a date runs out to the right, a caption opens from its middle. Dates keep the letters of the names on the map.
 

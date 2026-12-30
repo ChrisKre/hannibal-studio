@@ -11,10 +11,12 @@ import { gather } from "../kits/banner/gather.ts";
 import { bannerFoot, COMMANDERS, type LeaderStand, leaderWide, swingOf } from "../kits/banner/index.ts";
 import { standGroup, standKits } from "../kits/ground.ts";
 import { groupKit } from "../kits/index.ts";
+import { haltClears } from "../kits/halt/plan.ts";
 import { manning, raisedOn, rampartPlaces } from "../kits/rampart/ground.ts";
 import { courseOf, type RampartNow } from "../kits/rampart/index.ts";
 import type { Camps, Soldier } from "../kits/kit.ts";
 import { clearOf, type Trod, trailGround } from "../kits/trail/index.ts";
+import { onGroup, type SignNow } from "../kits/signs/index.ts";
 import { type Dash, wakeOf } from "../kits/wake/index.ts";
 import { type Air, airOf, type WeatherNow } from "../kits/weather/index.ts";
 import { CLOSE, type Footing, MAP_CELL, TILT } from "./block-ground.ts";
@@ -25,7 +27,7 @@ import { figures } from "./figures.ts";
 import { sizeOfMen } from "./men.ts";
 import { type Around, leaderAt, type Marching, movedOf, standing, trodOf, type Walker, walkers } from "./host.ts";
 import { type Hinder, HINDERS } from "./placing.ts";
-import { type Group, type Mark, type Moment, momentOf, type Pair, place, type Scene, type SceneFile, timeOf, type View, type Troops } from "./model.ts";
+import { type Group, type Mark, type Moment, momentOf, type Pair, place, type Scene, type SceneFile, showsAlive, timeOf, type View, type Troops } from "./model.ts";
 import { COLOURS, lookOfSide, OTHERS } from "./settings.ts";
 import { shownSpans } from "./shown.ts";
 import { onTheirWay, takeOver, type TakeOver } from "./take-over.ts";
@@ -202,6 +204,8 @@ interface Track {
   anew?: number[];
   /** Metres it had gone at each step, without its cuts (`gone`). */
   gone?: number[];
+  /** Its men make camp (`halts`): it keeps looking the way it came, however long it stands. */
+  camps?: boolean;
 }
 type Tracks = Map<string, Track>;
 const STEP = 0.25;
@@ -228,6 +232,7 @@ export function tracks(scene: Scene): Tracks {
     }
   }
   for (const [key, L] of all) L.cuts = cutsOf(scene, key, L.p);
+  for (const g of (scene.file.halts ?? []).flatMap((h) => [...h.groups, ...(h.patrol ?? [])])) for (const [key, L] of all) if (key.startsWith(`${g}/`)) L.camps = true;
   kept.set(scene, all);
   return all;
 }
@@ -338,7 +343,7 @@ function wants(L: Track, i: number, on: Footing): number {
   if (known !== undefined) return known;
   const [p, w] = [L.p[i]!, L.was[i]!];
   const h = ((w.facing - 90) * Math.PI) / 180;
-  const way = behind(L, i * STEP, p, 40 * w.mpu);
+  const way = behind(L, i * STEP, p, 40 * w.mpu, Infinity, L.camps ? Infinity : 60);
   const from = along(way, 12 * w.mpu, h);
   const come = way.slice(1).reduce((d, q, k) => d + Math.hypot(q[0] - way[k]![0], q[1] - way[k]![1]), 0);
   const e = 200;
@@ -442,6 +447,12 @@ export function clearings(scene: Scene): Pair[] {
   // As wide as a rampart is in the widest picture of the scene.
   const far = Math.max(...scene.file.camera.map((k) => k.width_km)) / 1.28;
   for (const r of scene.file.ramparts ?? []) for (const p of rampartPlaces({ course: courseOf(r.points.map((q) => place(scene.route, q, scene.named))) }, CLOSE.unit * far * sizeAt(far) * (r.size ?? 1))) add(p);
+  const man = manOf(PIECES["block.foot"]!.block[0]! * CLOSE.unit * far * sizeAt(far));
+  for (const h of scene.file.halts ?? []) {
+    const [x, y] = place(scene.route, h.on, scene.named);
+    const tall = man * (scene.file.groups.find((g) => g.id === h.groups[0])?.size ?? 1);
+    for (const [a, b] of haltClears(h.reach ?? 24)) add([x + a * tall, y + b * tall]);
+  }
   const wide = new Map(scene.file.groups.map((g) => [g.id, groupKit(g.element)?.clear]));
   const open = new Map(scene.file.groups.map((g) => [g.id, groupKit(g.element)?.open]));
   for (const [key, L] of tracks(scene))
@@ -598,7 +609,7 @@ function fighting(scene: Scene, on: Footing, t: number, troops: Troops): Block[]
     if (!take) {
       const m = momentOf(scene, from - 1e-3);
       // What flies from man to man asks for this very list: it is left out here.
-      const before = planAt(scene, on, from - 1e-3, undefined, { ...m, effects: { ...m.effects, volleys: [] } }, "troops");
+      const before = planAt(scene, on, from - 1e-3, undefined, { ...m, effects: { ...m.effects, volleys: [], halts: [] } }, "troops");
       kept.of.set(key, (take = takeOver(from, before.blocks.filter(its), battleBlocks(scene, on, from, troops).filter(its))));
     }
     const own = onTheirWay(take, list.filter(its), t, on);
@@ -640,10 +651,44 @@ function soldiersAt(scene: Scene, bare: Footing, group: string, t: number, v: Vi
     const m = momentOf(scene, T);
     const on = raisedOn(bare, m.effects.ramparts as RampartNow[], CLOSE.unit * v.mpu * sizeAt(v.mpu));
     const own = (q: Block) => q.of.startsWith(`${group}/`);
-    const blocks = fights ? fighting(scene, on, T, "men") : planAt(scene, bare, T, v, { ...m, marks: m.marks.filter((q) => q.group === group), leaders: [], effects: { ...m.effects, volleys: [] } }, "marks").blocks;
+    const blocks = fights ? fighting(scene, on, T, "men") : planAt(scene, bare, T, v, { ...m, marks: m.marks.filter((q) => q.group === group), leaders: [], effects: { ...m.effects, volleys: [], halts: [] } }, "marks").blocks;
     all.set(key, (men = soldiersOf(blocks.filter(own), on, T)));
   }
   return men;
+}
+
+/** Where a group's men stand as the picture draws them: from the south-west corner to the north-east one. Null for whoever stands on his mark itself. */
+export function groupStand(scene: Scene, bare: Footing, group: string, t: number, v: View): [Pair, Pair] | null {
+  if (!bare.map || !scene.file.groups.find((g) => g.id === group)?.men) return null;
+  const m = momentOf(scene, t);
+  // Also while they fade in, or a sign that comes with them would jump.
+  const marks = m.marks.filter((q) => q.group === group).map((q) => ({ ...q, alpha: 1 }));
+  const men = planAt(scene, bare, t, v, { ...m, marks, leaders: [] }, "marks").blocks.filter((q) => q.of.startsWith(`${group}/`) && q.side !== "trodden" && (q.act?.shown ?? 1) > 0.5 && !q.fallen);
+  if (!men.length) return null;
+  const [x, y] = [men.map((q) => q.x), men.map((q) => q.y)];
+  return [[Math.min(...x), Math.min(...y)], [Math.max(...x), Math.max(...y)]];
+}
+const came = new WeakMap<Scene, Map<string, Pair | null>>();
+/**
+ * The signs of a second, those of a group on its men as drawn (#905): on the campaign map they leave the group's own place free for a
+ * commander's banner, so a pin there points beside them. `led`: groups whose banner is in the picture; their signs hang on it.
+ */
+export function signsOnMen(scene: Scene, bare: Footing, m: Moment, v: View, led: (group: string) => boolean): SignNow[] {
+  return m.signs.map((n) => {
+    const group = onGroup(n.sign.on);
+    const men = group !== null && !led(group) ? groupStand(scene, bare, group, m.t, v) : null;
+    if (!men) return n;
+    const middle = ([a, b]: [Pair, Pair]): Pair => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+    let all = came.get(scene);
+    if (!all) came.set(scene, (all = new Map()));
+    let first = all.get(n.sign.id);
+    if (first === undefined) {
+      const t = timeOf(n.sign.from, scene.beats);
+      const then = groupStand(scene, bare, group!, t, cameraAt(scene, t));
+      all.set(n.sign.id, (first = then && middle(then)));
+    }
+    return { ...n, at: middle(men), first: first ?? middle(men), men };
+  });
 }
 
 /** What the scene's own camera sees at a second, kept: a volley asks for each of its javelins. */
@@ -1004,7 +1049,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
   if (on.map) leaders.splice(0, leaders.length, ...gather(leaders, 1280 * mpu, Math.sin(TILT), (x, y, side) => bannerFoot(on, x, y, side)));
   const night = Math.min(1, Math.max(0, ...m.moods.filter((q) => q.mood === "night").map((q) => q.strength)));
   // Dust and trodden ground belong to a scene that shows its troops alive, also in the seconds it draws them as blocks.
-  const alive = !on.map && what === "all" && (m.troops !== "blocks" || scene.file.troops.some((k) => k.look !== "blocks"));
+  const alive = !on.map && what === "all" && (m.troops !== "blocks" || showsAlive(scene.file.troops));
   for (const l of on.map ? m.leaders ?? [] : []) {
     const side = leaderWide(l.large) * 1280 * mpu;
     leaders.push({ ...l, z: bannerFoot(on, l.x, l.y, side), side });

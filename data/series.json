@@ -2,6 +2,7 @@
   "about": "What is Hannibal's own in the studio, named once (docs/features/shared-studio/README.md). The code in src/ names no country, no person and no city of a series; it reads them here. Colours, portraits and banners are still in data/block-style.json.",
   "id": "hannibal",
   "title": "Hannibal",
+  "troops": "men",
   "sides": [
     { "id": "carthage", "foot": "block.foot", "men": "spearman", "camp": "palisade", "sign": "crescent" },
     { "id": "rome", "foot": "block.legion", "men": "legionary", "camp": "square", "sign": "eagle" },
@@ -20,6 +21,13 @@
     "elephant": ["carthage"]
   },
   "campaign": "hannibal",
+  "cards": {
+    "side": "carthage",
+    "stage": "campaign",
+    "year": 218,
+    "wide": { "look": [60000, -20000], "width_km": 1750 },
+    "near": { "look": [60000, 260000], "width_km": 760 }
+  },
   "map_over_time": {
     "stage": "campaign",
     "year": 218,

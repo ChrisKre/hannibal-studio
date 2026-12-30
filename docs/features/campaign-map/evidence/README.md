@@ -72,6 +72,8 @@ Make it again when `src/scene/block-map.ts`, `src/scene/counts.ts`, `src/kits/ci
 
 `ribbon-pole.jpg` (30 December): two thoughts of the scene `rhone-feldzug`, shown as speech in a copy made for this picture only.
 
+`signs-on-men.jpg` (30 December): signs of the scene `rhone-feldzug` at 95, 179, 249, 282 and 427 s, left on the place of their group, right on its men as drawn ([#905](https://github.com/ChrisKre/hannibal-studio/issues/905)). At 427 s the sign also stands on the other side.
+
 `strip.jpg` (30 December): a date and a caption put into a copy of the scene `rhone-feldzug` for this picture only, left with `"sign_style": "studio"`, right the default.
 
 `sign-styles.jpg` (29 December): the same scene at 140.7, 66.6, 29.5 and 194.6 s, cut out of the stills; from left to right `--signs stone`, `--signs book`, `--signs stone-and-book`.

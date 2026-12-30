@@ -14,9 +14,9 @@ What this feature is and what holds: [README](README.md). Here are the commands 
 
 In the folder: the film (H.264, AAC), `untertitel.de.srt`, `beschreibung.txt`, `mix.md` (the sound, measured) and `check.md` (title and thumbnail picked, what is missing, the chapters). `--no-picture` makes all but the film, in about two minutes. It uploads nothing; that stays the owner's step.
 
-- **One clock.** The [cards](#cards-npm-run-film----cards-episode-card-333) are put into the script's clock, and picture, sound, subtitles and chapters all follow it. The intro comes after the cold open, a chapter card before each part the script tells, the end screen after the last beat. The title card is left out where a part with `"block": "title"` has a beat: that beat shows the title itself.
+- **One clock.** The [cards](#cards-npm-run-film----cards-episode-card-333) are put into the script's clock, and picture, sound, subtitles and chapters all follow it. The title card comes after the cold open, a chapter card before each part the script tells, the end screen after the last beat.
 - **Where a part starts** says its first section in [`content/music/SCRIPT.json`](../voice-and-sound/formats.md#music-per-part-contentmusicscriptjson-325). A part without one gets no card and no chapter, and `check.md` names it.
-- **Sound under a card.** The intro brings the next part's music; under a chapter card the last part's plays on, because many tracks begin too softly for three seconds. Voice and single sounds wait, ambience runs through. The mix is measured with the cards in it.
+- **Sound under a card.** The title card brings the next part's music; under a chapter card the last part's plays on, because many tracks begin too softly for four seconds. Voice and single sounds wait, ambience runs through. The mix is measured with the cards in it.
 - **Subtitles** take the script's words and the seconds at which each sentence is heard: at most two lines of 42 characters. A long sentence is split, each piece as long as its share of the letters, so inside a sentence the times are reckoned, not heard.
 - **Chapters** are the parts' titles, the first at 00:00. `check.md` says when [YouTube's rules](https://support.google.com/youtube/answer/9884579) are broken (at least three, each 10 s or longer).
 - **The description** holds the episode's question, the line to the sources page, the chapters, and the credit of every sound that is heard, of the voice, and of the data under every map that is seen.
@@ -37,14 +37,16 @@ In the folder: the film (H.264, AAC), `untertitel.de.srt`, `beschreibung.txt`, `
 
 ## Cards: `npm run film -- cards EPISODE [CARD…]` (#333)
 
-Every episode opens and ends the same way, made from its episode file and the series outline alone (`src/scene/cards.ts`, drawn by `src/web/cards.ts`). A card is a short scene on the campaign stage: the scenes' renderer draws the map (in blocks, without the cities' names behind large letters, the realms of 218 BC, a slow camera move), and the card's words stand on top in the theme's letters. It claims nothing: the words are the episode's own number, title and part titles.
+Every episode opens and ends the same way, made from its episode file and the series' settings alone (`src/scene/cards.ts`, drawn by `src/web/cards.ts`). A card is a page of one medieval book, the scorched chronicle: the scenes' renderer draws the map in blocks, and `src/kits/book/` lays the page over it (`relief.ts` letters, spears, thorns and shields; `shader.ts` skin, ink, candle and fire; `pages.ts` where everything stands). It claims nothing: the words are the episode's own number, title and part titles, the spears and shields are ornament. Cards are laid out for 16:9.
 
 | Card | Length | What it shows |
 |---|---|---|
-| `intro` | 6 s | The intro sting of every episode: take C (the owner's pick, 16 Dec, for now). `film -- cards EPISODE intro-a intro-b intro-c` draws the three takes to compare: (a) HANNIBAL in gold closing up, a gold rule drawing under it; (b) a sheet unrolling with the name in ink; (c) the golden light, the rule first, the letters rising one by one |
-| `title` | 5 s | "Folge N" over the episode's title in gold |
-| `chapter-PART` | 3 s | A sheet in the lower left: "Kapitel N" and the part's title, for every part but the cold open and the title |
-| `end` | 20 s | "Nächste Folge", the next episode's title and number (by `number` in `content/episodes/`) in the upper left; the boxes YouTube's end-screen elements take stay free (`END_FREE`: two videos on the right, subscribe at the lower left; our layout, placed by hand in YouTube Studio) |
+| `title` | 8 s | The map fills the picture; a burnt page closes in round it, spears fly in and frame it, then the shield, the series' name, "Folge N" and the title. From second 6 on a fire eats the page from the place where the story begins, and the camera goes down to it |
+| `chapter-PART` | 4 s | "Kapitel N" and the part's title over a spear; beside them the land in ink, into which the colours run. For every part but the cold open and the title |
+| `end` | 20 s | "Nächste Folge" and the next episode's title (by `number` in `content/episodes/`); the boxes YouTube's end-screen elements take stay free, two videos in the frame of spears, subscribe in the ring at the lower left (`END_FREE`: our layout, placed by hand in YouTube Studio) |
+
+- **What a series says**: `cards` in its [`data/series.json`](../shared-studio/README.md#settings-of-a-series). A series without it has no cards, and the command says so.
+- **What an episode may say**, each optional: `"opens": { "look": [x, y], "width_km": 430 }`, the land its title opens and its chapters show, in metres on the cards' stage; on a part `"opens"` for a chapter's own land, and `"page": "black"` for gold on black. The black page is for a part that tells of a night, a death or the fall of a city, and for nothing else.
 
 Each card goes to `renders/films/cards-EPISODE/CARD.mp4` with its report. [`master`](#the-finished-film-npm-run-master-327) places them between the shots.
 

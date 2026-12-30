@@ -1,6 +1,6 @@
 /**
  * `npm run master -- EPISODE [--upload] [--no-picture] [--card] [--workers N] [--size WxH]`
- *      the finished film of an episode in one go (#327): its scenes with the intro, the chapter cards and the end screen
+ *      the finished film of an episode in one go (#327): its scenes with the title card, the chapter cards and the end screen
  *      between them, the mix on the same clock, subtitles, chapters and the description, into renders/master/.
  *
  * Without `--upload` it is a **review cut**, possible at any time: small, DRAFT on every frame, with the list of what

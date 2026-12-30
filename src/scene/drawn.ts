@@ -42,8 +42,11 @@ export function markOf(s: Scene, on: Parameters<typeof planAt>[1], t: number): s
   for (const l of p.leaders) lines.push([l.of, l.person, l.number, ...[l.x, l.y, l.z, l.side, l.alpha].map(n6)].join());
   return sha(lines.join("\n"), LENGTH);
 }
-/** The scene as it was written: file, beats and their lengths. When these change, its picture is meant to. */
-const writtenOf = (s: Scene) => sha(JSON.stringify([s.file, s.beats]), 16);
+/**
+ * The scene as it was written: file, beats and their lengths. When these change, its picture is meant to. Empty lists are left
+ * out: every scene has one for each effect of the collection, so a new effect would change every record.
+ */
+const writtenOf = (s: Scene) => sha(JSON.stringify([Object.fromEntries(Object.entries(s.file).filter(([, v]) => !Array.isArray(v) || v.length)), s.beats]), 16);
 
 export function drawnNow(root: string, s: Scene): Drawn {
   const { on } = checkGround(root, s.file.stage);

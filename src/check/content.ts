@@ -14,11 +14,13 @@ import { type Brief, castProblems, ideaProblems, type PlanIdea, replyProblems } 
 import { realmTrackProblems } from "../scene/realm-track.ts";
 import { readStage } from "../map/ground-pack.ts";
 import { filmBankProblems } from "../scene/banks.ts";
+import { boardProblems, boardsBefore, isWide, readStops, stopFiles, stopProblems, stopsContext } from "../scene/stops.ts";
 import { placementProblems } from "../scene/stand-check.ts";
 import { nearFights, paceProblems, paceSpans } from "../scene/pace-check.ts";
 import { marchProblems } from "../scene/intents.ts";
 import { loadScene } from "../scene/command.ts";
 import { place, type Pos, type SceneFile, timeOf } from "../scene/model.ts";
+import { TROOP_LOOK } from "../scene/settings.ts";
 import { releaseProblems } from "../scene/release.ts";
 import { soundProblems } from "../sound/catalogue.ts";
 import { noteFileProblems } from "../studio/notes.ts";
@@ -623,6 +625,12 @@ export function checkProject(root: string, only?: string[]): Issue[] {
   if (!wanted || wanted.some((w) => /^content\/notes\//.test(w))) out.push(...noteFileProblems(p.root));
   // Hand edits keep their evidence (#254): a locked thing says what backs it.
   if (!wanted || wanted.some((w) => /^content\/scenes\//.test(w))) each<SceneFile>("scenes", (id, f) => handEditProblems(f).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));
+  // The series says how its troops look (#899); a scene that says otherwise is a trial, and must not slip into a film.
+  if (!wanted || wanted.some((w) => /^(content\/scenes\/|data\/series\.json)/.test(w)))
+    each<SceneFile>("scenes", (id, f) => {
+      const other = [...new Set((f.troops ?? []).map((k) => k.look).filter((l) => l !== TROOP_LOOK))];
+      return other.length ? [{ level: "warning", where: `scenes/${id}`, text: `shows its troops as ${other.join(", ")}, its series as ${TROOP_LOOK} ("troops" in data/series.json): take the line out before it goes into a film` }] : [];
+    });
   // The signs of one film are in one style (#616).
   if (!wanted || wanted.some((w) => /^content\/scenes\//.test(w))) {
     const styles = new Map<string, Map<string, string>>();
@@ -661,6 +669,28 @@ export function checkProject(root: string, only?: string[]): Issue[] {
         out.push(...marchProblems(s.file.intents, s.file.groups, ctx).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));
       } catch {
         // A scene that does not load is named by the scene checks above.
+      }
+    }
+  }
+  // Where every army stops, and what the film before handed over (#894): each new or changed storyboard says it.
+  if (!wanted || wanted.some((w) => /^(content\/(stops|briefs|sketches|scenes|scripts|events|entities|facts)|data\/(map|sites))\//.test(w))) {
+    const before = boardsBefore(p.root);
+    for (const id of p.ids("briefs")) {
+      try {
+        for (const text of boardProblems(id, p.read<Brief>("briefs", id)!, readStops(p.root, id), before, (s) => isWide(p.root, s))) out.push({ level: "error", where: `briefs/${id}`, text });
+      } catch {
+        // A brief or a file of stops that is no JSON is named by its own check.
+      }
+    }
+    const world = stopFiles(p.root).length ? readWorld(p.root) : null;
+    for (const id of stopFiles(p.root)) {
+      const where = `stops/${id}`;
+      try {
+        const f = readStops(p.root, id)!;
+        if (f.script !== id) out.push({ level: "error", where, text: `"script" is the file's name, ${id}` });
+        for (const text of stopProblems(f, stopsContext(p.root, f.stage, { world: world!, fact: (x) => factIds.has(x), scene: (x, folder) => loadScene(p.root, x, folder) }))) out.push({ level: "error", where, text });
+      } catch (e) {
+        out.push({ level: "error", where, text: `cannot be read: ${(e as Error).message}` });
       }
     }
   }

@@ -57,12 +57,28 @@ A version with the owner's yes is not reopened: a later idea waits for the next 
 - **A film needs every element released.** A storyboard may use drafts.
 - **An approved cast that changes is reported** and goes back to you.
 
+## How a card's picture is drawn
+
+**With the film's own code, in every series that has the block style.** Then the board shows what the film will show: the same ground, light, banners, signs and men.
+
+1. The map: `npm run map -- fetch`, then `npm run map -- build STAGE`. A ground the studio lacks is defined and built as a stage of the series, not for the sketch alone.
+2. Where every army stops on the wide maps, before any picture: `content/stops/SCRIPT.json` ([format](../scenes/formats.md#stops)). `npm run scene -- stops SCRIPT` draws the maps you see with the board; the check holds the pictures against them.
+3. A sketch for each map or view, in the series' `content/sketches/`: an ordinary scene file with the camera, the groups and the signs ([format](formats.md#sketches-contentsketchesidjson)). It goes into the pull request with the brief, so that the board can be drawn again when the look changes. It names no look for its troops.
+4. `npm run storyboard -- draw SCRIPT [BEAT…]` draws a picture for each beat into `renders/boards/`, where the episode pages take it. Add `--series NAME` for a series of its own.
+
+**The series decides between men and blocks,** not the scene: `troops` in [its settings](../shared-studio/README.md#settings-of-a-series). To try the other look, add `--troops blocks` or `men` to the command, or use the picker in the scene editor, which leaves the film as it is. What goes into a film or an approved board has the look of its series.
+
+**What the studio cannot draw yet,** such as a walled city close up, may still come from the [older kit](../../../scratch/blocks/README.md). The card says so under `effects`, and the header lists it under `needs`.
+
+**A board that was drawn with the kit** stays valid for its story. Its pictures are drawn again with its next version.
+
 ## How it is made
 
 | Step | Command | Code | Format |
 |---|---|---|---|
 | The storyboard's file | written by the scene designer | `src/scene/brief.ts` | [Briefs](formats.md#briefs-contentbriefsidjson), [cast lists](formats.md#cast-lists) |
 | List the open ideas | `npm run storyboard -- ideas EPISODE` | `src/scene/brief.ts` | [Briefs](formats.md#briefs-contentbriefsidjson) |
+| Draw the pictures | `npm run storyboard -- draw SCRIPT [BEAT…]` | `src/scene/sketches.ts` | [Sketches](formats.md#sketches-contentsketchesidjson) |
 | Find and check the places | `npm run place -- BRIEF` | `src/scene/placement.ts` | [Cast lists](formats.md#cast-lists) |
 | Print the catalogue | `npm run elements` | `src/scene/elements.ts` | [Elements](formats.md#elements) |
 | Draw each element alone | `npm run elements -- canvas` | `src/scene/canvas.ts` | [Elements](formats.md#elements) |

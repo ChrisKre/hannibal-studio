@@ -28,6 +28,18 @@ Single-threaded, fixed order, no clock or randomness in any output. Two builds g
 
 `data/map/STAGE.ground.br` (`src/map/ground-pack.ts`, 40 to 220 kB) says of every cell of a stage whether it is sea, lake, river or higher than 1,500 m, with the river lines and the stage's named places. `map build` writes it, and a test compares its `from` with the sha256 of `relief.bin` in `STAGE.build.json`. With it the check of [who stands where](../scenes/formats.md#scenes-contentscenesidjson) gives the same answer on GitHub, where no stage is built. All four Hannibal stages have one.
 
+## The map of the land
+
+`data/map/STAGE.land.br` (`src/map/land.ts`, about 130 kB) says of every square kilometre of a series' widest map (`campaign`; Caesar's `gaul`) what land lies there, for the check of [the armies' stops](../scenes/formats.md#stops). `npm run map -- land STAGE` works it out from the built stage; a test compares its `from` with the build record. The limits are chosen, and looked at on places we know: Valence, the plain of the Po, the Vercors, the Mont Cenis.
+
+| Land | When |
+|---|---|
+| `water` | Most of the square is sea or lake. Rivers are lines, not water, here |
+| `high` | Most of it lies above 1,500 m |
+| `steep` | The middle slope within 1.5 km is above 14 % |
+| `valley` | Gentler, and within 7 km the land rises 450 m or more on two sides that face each other |
+| `hills`, `plain` | Middle slope above, or up to, 2.5 % |
+
 ## What is what
 
 | | Examples | How sure |

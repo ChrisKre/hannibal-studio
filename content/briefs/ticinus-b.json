@@ -2,18 +2,23 @@
   "format": 1,
   "script": "ticinus-b",
   "episode": "ticinus",
-  "version": 1,
+  "version": 2,
   "fidelity": "board",
   "changes": [
     {
       "version": 1,
       "what": "First storyboard of episode 5: eight scenes, seven cuts, two maps, nothing drawn. The pictures are sketches.",
       "answers": []
+    },
+    {
+      "version": 2,
+      "what": "The young Scipio enters with the shadow of a commander (#875, the owner: 'Build it, only for him'). Two cards change: sohn-name (its picture is the test of the lab, not our field) and sohn-sklave.",
+      "answers": []
     }
   ],
   "approved": {
-    "version": 1,
-    "at": "2026-12-30T21:04:53Z"
+    "version": 2,
+    "at": "2026-12-30T22:59:08Z"
   },
   "ideas": [
     {
@@ -21,6 +26,14 @@
       "state": "used",
       "beats": [
         "alpen-zahl"
+      ]
+    },
+    {
+      "id": "long-shadow-of-young-scipio",
+      "state": "used",
+      "beats": [
+        "sohn-name",
+        "sohn-sklave"
       ]
     }
   ],
@@ -73,8 +86,9 @@
     "standards": "Hannibal and Scipio face each other as portraits for the first time. The young Scipio stays unnamed until the beat sohn-name.",
     "effects": "One fight that decides something: the cavalry battle, 75 to 90 seconds, longer than its words. The opening is its middle, seen without names.",
     "needs": [
+      "The shadow of a commander, thrown over ground and men by a man who is smaller (#875); men that lose their shadow",
       "The ground between Ticinus and Trebia (built for the sketches, not yet in the studio); episode 6 needs it as well",
-      "A portrait of the young Scipio; a portrait or letter for Sempronius",
+      "A face of his own for the young Scipio (so far cut from his banner picture)",
       "Riders who get off and fight on foot; riders who go round a line through dust",
       "Men in chains, a fight of two single men, single persons close up",
       "A bridge of boats that is built, walked on and drifts away",
@@ -2905,7 +2919,7 @@
         "end": "The same: the camera stands still",
         "why": "One place, one view, no cut inside the scene"
       },
-      "happens": "Evening before the red camp. Father and son stand side by side before the lines. The son's name appears, and it is the father's.",
+      "happens": "Evening before the red camp. Father and son stand side by side. The voice says that the father is saved; the shadow at the boy's feet begins to grow, over the grass, over the lines of men, until a commander with cloak and spear lies there. When the voice says 'Scipio', the boy becomes a portrait and the ribbon with his name opens.",
       "layers": [
         "ground",
         "rivers",
@@ -2966,12 +2980,14 @@
       },
       "effects": [
         "Weather: clear",
+        "Idea #875: the shadow starts in the first sentence, is whole before the name, and stands still while the voice speaks of Spain",
         "He gets the sign that he will carry from episode 18 on",
-        "Cannot be drawn yet: a portrait of the young Scipio (he leads later episodes)"
+        "Cannot be drawn yet: a shadow of a commander, thrown over ground and men by a man who is smaller (#875)"
       ],
       "words": [
-        "Card for a new person: 'Publius Cornelius Scipio, der Sohn'"
+        "Name ribbon: 'Publius Cornelius Scipio', below it 'der Sohn, achtzehn Jahre alt'"
       ],
+      "sound": "Wind; no trumpet",
       "sources": [
         {
           "element": "scipio: Before the lines",
@@ -3005,9 +3021,21 @@
           "element": "The field",
           "tag": "invented",
           "why": "No source names it; ours lies between the Ticinus and the Po, west of the bridge"
+        },
+        {
+          "element": "What he will become: the command in Spain",
+          "tag": "fact",
+          "facts": [
+            "scipio-chosen-for-spain"
+          ]
+        },
+        {
+          "element": "The shadow, its cloak and spear",
+          "tag": "invented",
+          "why": "It stands for his later fame, not for a fact of this day; only he gets one"
         }
       ],
-      "changed_in": 1
+      "changed_in": 2
     },
     {
       "id": "sohn-sklave",
@@ -3018,7 +3046,7 @@
         "end": "The same: the camera stands still",
         "why": "One place, one view, no cut inside the scene"
       },
-      "happens": "The same ride again, pale, like something told. But the rider at its head has no name now. A card names the two tellers.",
+      "happens": "The voice says that it is not certain. The great shadow goes, from the head down to the feet, and the boy's own shadow with it; he stands there like a paper figure. Then the same ride again, pale, like something told, and the rider at its head has no name and no shadow. A card names the two tellers.",
       "layers": [
         "ground",
         "rivers",
@@ -3070,7 +3098,9 @@
       },
       "effects": [
         "Weather: clear",
-        "Cannot be drawn yet: a rival telling shown paler than what happens"
+        "A shadow stands for what is certain; what is doubted loses it",
+        "Cannot be drawn yet: a rival telling shown paler than what happens",
+        "Cannot be drawn yet: men and things that lose their shadow"
       ],
       "words": [
         "Card with source: 'Polybios: der Sohn. Coelius: ein Sklave aus Ligurien.' Livius 21.46"
@@ -3101,9 +3131,16 @@
           "element": "The field",
           "tag": "invented",
           "why": "No source names it; ours lies between the Ticinus and the Po, west of the bridge"
+        },
+        {
+          "element": "The rescue as Polybius tells it",
+          "tag": "fact",
+          "facts": [
+            "son-saves-father"
+          ]
         }
       ],
-      "changed_in": 1
+      "changed_in": 2
     },
     {
       "id": "rueckzug-nacht",

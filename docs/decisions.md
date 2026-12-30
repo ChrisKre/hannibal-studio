@@ -52,11 +52,13 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 
 - **Few long scenes, few cuts.** A cut only where the story changes its place, few maps, and the same place always from the same view. [29 Dec][29y]
 - **A scene says on which bank of a river each army stands,** by its facts or openly as a guess, and is refused where the picture differs. [30 Dec](decisions/2026-12-30-which-bank.md)
+- **Every new or changed storyboard says where each army stops on the wide map, and the next film takes it over there.** The owner sees a map of all stops. [30 Dec](decisions/2026-12-30-where-every-army-stops.md)
 - **Nobody walks on or through a river:** boats, rafts or swimming that is drawn. Troops move slowly. [29 Dec][29y]
 - **There is one look, the block style:** a dark, serious 3D ground seen from high above, without a tilted camera, finished with thin ink lines and soft depth. Rules and numbers: [style guide](style.md), `data/block-style.json`. [26 Dec][26b] [26 Dec][26h] [25 Dec][25b]
 - **The series of data-driven map explainers has no fixed look:** the video idea comes first, then its map, from the [six styles tried](design/map-styles.md) or a new one. The block style is Hannibal's. [30 Dec][30b]
 - **The episode on place names is told with road signs at night:** a dark country in which each place in -ow or -itz glows as a yellow place sign. [30 Dec][30c]
-- Every picture is drawn with the kit in `scratch/blocks/`. Pages about looks that are out are deleted, the page of old elements too. [26 Dec][26e] [30 Dec](decisions/2026-12-30-everything-legacy-goes.md)
+- **Every picture of a war series is drawn with the film's own code, storyboards too,** never with a sketch tool of its own. **The series sets how its troops look,** small men for Hannibal and Caesar; a scene changes that only to try something out. [30 Dec](decisions/2026-12-30-one-code-for-every-picture.md)
+- Pages about looks that are out are deleted, the page of old elements too. [26 Dec][26e] [30 Dec](decisions/2026-12-30-everything-legacy-goes.md)
 - **One empire has one colour everywhere:** Carthage dark green, Rome red, Saguntum violet. [8 Dec][8j] [26 Dec][26b]
 - A block means troops, a round piece means one person, a portrait square means a main character. Hannibal rides with eight small guards, four on wide maps; the guard is a guess and marked as one. There are no standards, but for the commander's banner on the campaign map. [26 Dec][26b] [27 Dec][27b] [29 Dec][29a]
 - The light follows the hour that the story names; without a source for the hour it is marked as a guess. [7 Dec][7f]
@@ -135,7 +137,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - The studio makes the German voice. [5 Dec][5c]
 - Music is free music for now, with the credit in the description. Sound starts sparse. [15 Dec][15c]
 - Subtitles are a German file beside the video, not in the picture. [15 Dec][15c]
-- Every episode opens with intro C, for now. [16 Dec][16a]
+- **Every card that fills the picture is a page of one book, the scorched chronicle:** burnt parchment with ink, spears, thorns and battered shields; black pages with gold only for nights, deaths and the fall of a city. Every episode opens with its title card. [30 Dec](decisions/2026-12-30-scorched-chronicle.md)
 - Films aim at 4K with 30 pictures a second. [7 Dec][7g]
 - **The same files give the same film** on the same setup. A picture follows from the scene file and its second; only a fight may be worked out from its first second. Films may be drawn with the graphics card (`--card`); a pixel may then differ now and then by one step of 255. [28 Dec][28c] [26 Dec][26g] [27 Dec][27b] [5 Dec][5c]
 - Each video's public sources page lives on GitHub Pages, in a repository of its own. [15 Dec][15d]
@@ -248,7 +250,6 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 [30yes]: decisions/2026-12.md#30-december-2026-1627-one-yes-for-beat-sheet-and-script
 [17b]: decisions/2026-12.md#17-december-2026-the-routines-follow-the-new-steps
 [17a]: decisions/2026-12.md#17-december-2026-a-beat-sheet-before-the-script-and-four-yeses-per-episode
-[16a]: decisions/2026-12.md#16-december-2026-the-intro-sting
 [15d]: decisions/2026-12.md#15-december-2026-where-the-sources-pages-live
 [30disputed]: decisions/2026-12.md#30-december-2026-1757-disputed-facts-are-settled-before-the-release
 [15c]: decisions/2026-12.md#15-december-2026-the-finished-film-without-davinci

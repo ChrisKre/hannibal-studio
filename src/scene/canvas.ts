@@ -35,6 +35,7 @@ const HEIGHT_PX = 720;
 /** Elements the canvas cannot draw yet, and why. */
 export const NO_CANVAS: Record<string, string> = {
   volley: "it flies from one body of troops to another: its picture is docs/features/encounters/evidence/volley-slope.jpg",
+  halt: "its men come, build and go for over a minute: its picture is docs/features/encounters/evidence/halt.jpg",
   growth: "it shows what a series' own data hold (data/growth.json): its picture is a still of that series",
   "realm.name": "the map writes no realm names: the cities carry theirs",
   "day-scroll": "the scroll is drawn from the scene's texts in a later slice",
@@ -108,6 +109,8 @@ export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills
     places: {},
     time: [{ at: "far", light: "evening", hour: "canvas", assume: "The look's own light, which claims nothing" }],
     camera: ZOOMS.map((z) => ({ at: z.id, look: CANVAS_AT, width_km: z.km })),
+    // The catalogue shows the pieces of the block style, whatever look the series has.
+    troops: [{ at: "0", look: "blocks" }],
     groups: [], texts: [], moods: [], falls: [], fights: [],
   } as unknown as SceneFile;
   const s = scene as unknown as Record<string, unknown[]>;

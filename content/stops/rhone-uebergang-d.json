@@ -1,0 +1,293 @@
+{
+  "format": 1,
+  "script": "rhone-uebergang-d",
+  "stage": "campaign",
+  "begins": "The films before the Rhône have no stops yet: their storyboards are older than the rule.",
+  "covers": [
+    "zu-spaet-scipio",
+    "zu-spaet-brueder",
+    "zu-spaet-alpen"
+  ],
+  "rivers": [
+    {
+      "id": "rhone",
+      "name": "Rhône",
+      "through": [
+        4.68,
+        43.83
+      ]
+    },
+    {
+      "id": "durance",
+      "name": "Durance",
+      "through": [
+        4.98,
+        43.88
+      ],
+      "either": "No sentence of the film speaks of the Durance, and no fact says on which side of it a camp stood."
+    }
+  ],
+  "stops": [
+    {
+      "id": "heer-unterwegs",
+      "army": "carthaginian-army",
+      "on": {
+        "scene": "rhone-feldzug",
+        "group": "heer",
+        "at": "zu-spaet-scipio +0.05"
+      },
+      "event": "rhone-scipio-too-late",
+      "place": {
+        "near": "rhone-crossing-place",
+        "east_km": 11,
+        "north_km": 71
+      },
+      "banks": [
+        {
+          "river": "rhone",
+          "bank": "left"
+        }
+      ],
+      "ground": "hills",
+      "doing": "march",
+      "facts": [
+        "march-away-from-the-sea",
+        "scipio-three-days-late"
+      ],
+      "assume": "No source says where the army was on its way up the river; the place is chosen."
+    },
+    {
+      "id": "scipio-leeres-lager",
+      "army": "publius-scipio",
+      "on": {
+        "scene": "rhone-feldzug",
+        "group": "scipio",
+        "at": "zu-spaet-scipio +7"
+      },
+      "event": "rhone-scipio-too-late",
+      "place": {
+        "near": "rhone-crossing-place",
+        "east_km": 17,
+        "north_km": -1
+      },
+      "ground": "hills",
+      "doing": "halt",
+      "facts": [
+        "scipio-three-days-late"
+      ],
+      "assume": "The camp lay by the river; the wide map draws it beside the water, where the men have room."
+    },
+    {
+      "id": "schiffe-warten",
+      "army": "publius-scipio",
+      "part": "the waiting ships",
+      "on": {
+        "scene": "rhone-feldzug",
+        "group": "schiffe",
+        "at": "zu-spaet-scipio +7"
+      },
+      "event": "rhone-scipio-too-late",
+      "place": {
+        "near": "rhone-mouth",
+        "east_km": -8,
+        "north_km": -5
+      },
+      "ground": "water",
+      "doing": "aboard",
+      "facts": [
+        "scipio-three-days-late"
+      ],
+      "assume": "Off the mouth of the river where he landed; no source says where the ships lay."
+    },
+    {
+      "id": "heer-dritter-tag",
+      "army": "carthaginian-army",
+      "on": {
+        "scene": "rhone-feldzug",
+        "group": "heer",
+        "at": "zu-spaet-scipio.end -0.1"
+      },
+      "event": "march-to-the-island",
+      "place": {
+        "near": "the-island",
+        "east_km": -3,
+        "north_km": -48
+      },
+      "banks": [
+        {
+          "river": "rhone",
+          "bank": "left"
+        }
+      ],
+      "ground": "hills",
+      "doing": "march",
+      "facts": [
+        "march-away-from-the-sea"
+      ],
+      "assume": "No source says where the army was on its way up the river; the place is chosen.",
+      "came": {
+        "how": "march",
+        "facts": [
+          "march-away-from-the-sea"
+        ]
+      }
+    },
+    {
+      "id": "gnaeus-legt-ab",
+      "army": "gnaeus-scipio",
+      "on": {
+        "scene": "rhone-feldzug",
+        "group": "schiffe-west",
+        "at": "zu-spaet-brueder.end -0.1"
+      },
+      "event": "gnaeus-goes-to-spain",
+      "place": {
+        "near": "massalia",
+        "east_km": -114,
+        "north_km": -15
+      },
+      "ground": "water",
+      "doing": "aboard",
+      "facts": [
+        "gnaeus-sent-to-iberia"
+      ],
+      "assume": "The course of the fleet is chosen."
+    },
+    {
+      "id": "scipio-legt-ab",
+      "army": "publius-scipio",
+      "on": {
+        "scene": "rhone-feldzug",
+        "group": "schiffe-ost",
+        "at": "zu-spaet-brueder.end -0.1"
+      },
+      "event": "gnaeus-goes-to-spain",
+      "place": {
+        "near": "massalia",
+        "east_km": -22,
+        "north_km": -17
+      },
+      "ground": "water",
+      "doing": "aboard",
+      "facts": [
+        "gnaeus-sent-to-iberia"
+      ],
+      "assume": "The course of the ships is chosen.",
+      "came": {
+        "how": "march",
+        "facts": [
+          "scipio-three-days-late",
+          "gnaeus-sent-to-iberia"
+        ]
+      }
+    },
+    {
+      "id": "heer-weiter",
+      "army": "carthaginian-army",
+      "on": {
+        "scene": "rhone-feldzug",
+        "group": "heer",
+        "at": "zu-spaet-brueder.end -0.1"
+      },
+      "event": "march-to-the-island",
+      "place": {
+        "near": "the-island",
+        "east_km": 6,
+        "north_km": -33
+      },
+      "ground": "hills",
+      "doing": "march",
+      "facts": [
+        "march-away-from-the-sea"
+      ],
+      "assume": "No source says where the army was on its way up the river; the place is chosen.",
+      "came": {
+        "how": "march",
+        "facts": [
+          "march-away-from-the-sea"
+        ]
+      }
+    },
+    {
+      "id": "gnaeus-westwaerts",
+      "army": "gnaeus-scipio",
+      "on": {
+        "scene": "rhone-feldzug",
+        "group": "schiffe-west",
+        "at": "zu-spaet-alpen.end +1"
+      },
+      "event": "gnaeus-goes-to-spain",
+      "place": {
+        "near": "massalia",
+        "east_km": -127,
+        "north_km": -17
+      },
+      "ground": "water",
+      "doing": "aboard",
+      "facts": [
+        "gnaeus-sent-to-iberia"
+      ],
+      "assume": "The course of the fleet is chosen.",
+      "came": {
+        "how": "voyage",
+        "facts": [
+          "gnaeus-sent-to-iberia"
+        ]
+      }
+    },
+    {
+      "id": "scipio-ostwaerts",
+      "army": "publius-scipio",
+      "on": {
+        "scene": "rhone-feldzug",
+        "group": "schiffe-ost",
+        "at": "zu-spaet-alpen.end +1"
+      },
+      "event": "gnaeus-goes-to-spain",
+      "place": {
+        "near": "massalia",
+        "east_km": 33,
+        "north_km": -34
+      },
+      "ground": "water",
+      "doing": "aboard",
+      "facts": [
+        "gnaeus-sent-to-iberia"
+      ],
+      "assume": "The course of the ships is chosen.",
+      "came": {
+        "how": "voyage",
+        "facts": [
+          "gnaeus-sent-to-iberia"
+        ]
+      }
+    },
+    {
+      "id": "heer-letztes-bild",
+      "army": "carthaginian-army",
+      "on": {
+        "scene": "rhone-feldzug",
+        "group": "heer",
+        "at": "zu-spaet-alpen.end +1"
+      },
+      "event": "march-to-the-island",
+      "place": {
+        "near": "the-island",
+        "east_km": 18,
+        "north_km": -18
+      },
+      "ground": "hills",
+      "doing": "march",
+      "facts": [
+        "march-away-from-the-sea"
+      ],
+      "assume": "The last picture has the army still on its way, about a day short of the Island and some 20 km east of the river. No source says where the army was on its way up the river; the place is chosen.",
+      "came": {
+        "how": "march",
+        "facts": [
+          "march-away-from-the-sea"
+        ]
+      }
+    }
+  ]
+}

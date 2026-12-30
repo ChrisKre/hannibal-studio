@@ -7,6 +7,7 @@ import { momentOf, resolve, type SceneFile, type Script } from "../src/scene/mod
 import { curve, numbersIn, partOf, type Sign, sentenceTimes, signProblems, SIGNS } from "../src/kits/signs/index.ts";
 import { applyOp } from "../src/studio/ops.ts";
 import { look, painterOf, SIGN_FONTS, SIGN_STYLE, SIGN_STYLES } from "../src/kits/signs/look.ts";
+import { groupStand, signsOnMen } from "../src/scene/blocks.ts";
 import { boxBeside, offPole } from "../src/kits/signs/draw.ts";
 import { hang } from "../src/kits/signs/strip.ts";
 import { tells, TOLD } from "../src/kits/signs/told.ts";
@@ -260,4 +261,27 @@ test("what a commander says leaves the top of his pole, over his flag, and stand
   assert.equal(put(now("below"), [600, 300]), null, "the scene wants it below");
   // It came where there was no room, and stays beside the banner though its army has walked on.
   assert.equal(put(now(undefined, [1000, 500]), [600, 300]), null);
+});
+
+test("a sign of a unit without a commander hangs on its men as drawn; the banner keeps the signs of an army that has one", () => {
+  const long = { id: "s", title: "S", language: "de", words_per_minute: 120, beats: [{ id: "eins", text: Array(40).fill("Wort").join(" ") }] } as unknown as Script;
+  const f = {
+    ...sceneFile, stage: "campaign", script: "s", timing: { words_per_minute: 120, pause: 0, tail: 0, how: "test" },
+    camera: [{ at: "eins", look: [0, 0], width_km: 205 }], places: {}, texts: [], troops: [{ at: "eins", look: "men" }], intents: [],
+    groups: [{ id: "reiter", element: "counter.horse", side: "rome", count: 1, basis: "invented", facts: ["ein-fakt"], men: [{ at: "eins", few: true, facts: ["ein-fakt"] }], keys: [{ at: "eins", line: [[0, 0], [0, 0]], alpha: 1 }, { at: "eins +5", seconds: 5, line: [[30000, 0], [30000, 0]] }] }],
+    signs: [{ id: "a", sign: "word", from: "eins +1", to: "eins +12", words: "Reiter", on: { group: "reiter" }, assume: "test" }],
+  } as unknown as SceneFile;
+  const s = resolve(f, long, null);
+  const flat: Footing = { map: true, height: () => 0, shore: () => 12800 };
+  for (const t of [2, 7, 11]) {
+    const m = momentOf(s, t);
+    const [n] = signsOnMen(s, flat, m, m.view, () => false);
+    const men = groupStand(s, flat, "reiter", t, m.view)!;
+    assert.deepEqual(n!.men, men);
+    for (const i of [0, 1] as const) assert.ok(n!.at![i] >= men[0][i] && n!.at![i] <= men[1][i], `${t} s: among its men`);
+    assert.ok(Math.hypot(n!.at![0] - m.signs[0]!.at![0], n!.at![1] - m.signs[0]!.at![1]) > 1000, `${t} s: they stand beside the unit's place`);
+    assert.deepEqual(signsOnMen(s, flat, m, m.view, () => true), m.signs, "beside the banner");
+  }
+  const first = (t: number) => ((m) => signsOnMen(s, flat, m, m.view, () => false)[0]!.first)(momentOf(s, t));
+  assert.deepEqual(first(2), first(11), "it keeps the side it came on");
 });

@@ -4,6 +4,7 @@
   "title": "Caesar",
   "pages": "https://claude.ai/artifact/BXRDJu4yThH4QgKJgv7yXu",
   "nightly": true,
+  "troops": "men",
   "sides": [
     { "id": "rome", "foot": "block.legion", "men": "legionary", "camp": "square", "sign": "eagle" },
     { "id": "helvetii", "foot": "block.gauls", "men": "swordsman", "camp": "palisade", "sign": "boar", "colours": { "of": "gauls" } },
@@ -41,12 +42,19 @@
   "may_own": {
     "about": "Which sides an element of the catalogue may belong to, where not every side may have it. `neutral` is nobody's.",
     "elephant": [],
-    "trek": ["helvetii"],
-    "people": ["helvetii", "aedui"],
-    "wagon-ring": ["helvetii"],
-    "boat": ["rome", "helvetii", "aedui", "neutral"]
+    "trek": ["helvetii", "gauls", "germans"],
+    "people": ["helvetii", "aedui", "gauls", "germans"],
+    "wagon-ring": ["helvetii", "germans"],
+    "boat": ["rome", "helvetii", "aedui", "germans", "neutral"]
   },
   "campaign": "caesar",
+  "cards": {
+    "side": "rome",
+    "stage": "gaul",
+    "year": 60,
+    "wide": { "look": [40000, -20000], "width_km": 1250 },
+    "near": { "look": [80000, 0], "width_km": 640 }
+  },
   "map_over_time": {
     "stage": "gaul",
     "year": 58,
