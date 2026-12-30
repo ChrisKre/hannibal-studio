@@ -1,0 +1,1184 @@
+{
+  "script": "neukarthago-a",
+  "hash": "d14a8113c87fa14cafddea10b2b8fc41912bfc4c6eef2fe219ed5dacb9b5dac5",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "lagune-warten",
+      "n": 1,
+      "text": "Fünfhundert Römer stehen an einer Lagune.",
+      "verdict": "supported",
+      "reason": "Polybius 10.14, 500 at the lagoon"
+    },
+    {
+      "beat": "lagune-warten",
+      "n": 2,
+      "text": "Sie haben Leitern dabei.",
+      "verdict": "supported",
+      "reason": "10.14, with ladders"
+    },
+    {
+      "beat": "lagune-warten",
+      "n": 3,
+      "text": "Drüben am Tor stürmen ihre Kameraden schon die Mauer.",
+      "verdict": "supported",
+      "reason": "10.14, assault at gate and isthmus"
+    },
+    {
+      "beat": "lagune-warten",
+      "n": 4,
+      "text": "Aber die Fünfhundert warten.",
+      "verdict": "supported",
+      "reason": "10.14, held ready"
+    },
+    {
+      "beat": "lagune-warten",
+      "n": 5,
+      "text": "Denn gleich soll das Wasser sinken.",
+      "verdict": "supported",
+      "reason": "10.14, the ebb expected"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge neunzehn: Neukarthago.",
+      "verdict": "supported",
+      "reason": "a label"
+    },
+    {
+      "beat": "winter-freund",
+      "n": 1,
+      "text": "Den ganzen Winter kennt nur einer Scipios Plan.",
+      "verdict": "supported",
+      "reason": "Polybius 10.8-10.9, the only man in the secret"
+    },
+    {
+      "beat": "winter-freund",
+      "n": 2,
+      "text": "Laelius, sein Freund, seit sie Kinder waren.",
+      "verdict": "supported",
+      "reason": "10.3, from boyhood"
+    },
+    {
+      "beat": "winter-freund",
+      "n": 3,
+      "text": "Er führt die Flotte.",
+      "verdict": "supported",
+      "reason": "10.9, in command of the fleet"
+    },
+    {
+      "beat": "winter-ziel",
+      "n": 1,
+      "text": "Das Ziel ist eine Stadt in Spanien, am Meer: Neukarthago.",
+      "verdict": "supported",
+      "reason": "Polybius 10.8"
+    },
+    {
+      "beat": "winter-ziel",
+      "n": 2,
+      "text": "Von dort ist Hannibal losgezogen, als der Krieg anfing.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p158"
+    },
+    {
+      "beat": "winter-ziel",
+      "n": 3,
+      "text": "Dort liegen Geld und Waffen der Karthager.",
+      "verdict": "supported",
+      "reason": "10.8, bulk of money and war material"
+    },
+    {
+      "beat": "winter-ziel",
+      "n": 4,
+      "text": "Und dort sitzen die Geiseln, aus ganz Spanien.",
+      "verdict": "supported",
+      "reason": "10.8, hostages from the whole of Iberia"
+    },
+    {
+      "beat": "winter-ziel",
+      "n": 5,
+      "text": "Drei Heere hat Karthago im Land.",
+      "verdict": "supported",
+      "reason": "10.7, divided into three"
+    },
+    {
+      "beat": "winter-ziel",
+      "n": 6,
+      "text": "Aber jedes ist mindestens zehn Tagesmärsche weit weg.",
+      "verdict": "supported",
+      "reason": "10.7, none less than ten days"
+    },
+    {
+      "beat": "winter-tausend",
+      "n": 1,
+      "text": "Wer passt auf das alles auf?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "winter-tausend",
+      "n": 2,
+      "text": "Tausend Mann.",
+      "verdict": "supported",
+      "reason": "Polybius 10.8, a thousand"
+    },
+    {
+      "beat": "winter-tausend",
+      "n": 3,
+      "text": "Wer soll denn hier schon angreifen?",
+      "verdict": "supported",
+      "reason": "10.8, no one would suppose it"
+    },
+    {
+      "beat": "marsch-wohin",
+      "n": 1,
+      "text": "Im Frühling zieht das Heer los, fünfundzwanzigtausend Mann zu Fuß.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p273, Polybius 10.9"
+    },
+    {
+      "beat": "marsch-wohin",
+      "n": 2,
+      "text": "Wohin?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "marsch-wohin",
+      "n": 3,
+      "text": "Keine Ahnung.",
+      "verdict": "supported",
+      "reason": "Livy 26.42 [5]"
+    },
+    {
+      "beat": "marsch-wohin",
+      "n": 4,
+      "text": "Das verrät ihnen niemand.",
+      "verdict": "supported",
+      "reason": "26.42 [5]"
+    },
+    {
+      "beat": "marsch-wohin",
+      "n": 5,
+      "text": "Laelius fährt mit den Schiffen an der Küste entlang.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p273"
+    },
+    {
+      "beat": "marsch-wohin",
+      "n": 6,
+      "text": "Und auf einmal stehen sie vor den Mauern, und im selben Moment kommt die Flotte in den Hafen.",
+      "verdict": "supported",
+      "reason": "Livy 26.42 [5]-[6], simul terra marique"
+    },
+    {
+      "beat": "marsch-sieben",
+      "n": 1,
+      "text": "Sieben Tage haben sie gebraucht.",
+      "verdict": "supported",
+      "reason": "Polybius 10.9, Livy 26.42 [6]"
+    },
+    {
+      "beat": "marsch-sieben",
+      "n": 2,
+      "text": "Von wo aus, das sagt Polybius nicht.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p273"
+    },
+    {
+      "beat": "marsch-sieben",
+      "n": 3,
+      "text": "Livius sagt: vom Ebro.",
+      "verdict": "supported",
+      "reason": "Livy 26.42 [6], ab Hibero"
+    },
+    {
+      "beat": "marsch-sieben",
+      "n": 4,
+      "text": "Der Historiker Adrian Goldsworthy wundert sich.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p273, seems a very short time"
+    },
+    {
+      "beat": "marsch-sieben",
+      "n": 5,
+      "text": "Wer nördlich vom Ebro loszieht, für den sind sieben Tage sehr wenig.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p273, anywhere north of the Ebro"
+    },
+    {
+      "beat": "stadt-insel",
+      "n": 1,
+      "text": "Sieh dir die Stadt an.",
+      "verdict": "supported",
+      "reason": "address"
+    },
+    {
+      "beat": "stadt-insel",
+      "n": 2,
+      "text": "Sie liegt auf einem Hügel, und fast rundherum ist Wasser.",
+      "verdict": "supported",
+      "reason": "Livy 26.42 [8]"
+    },
+    {
+      "beat": "stadt-insel",
+      "n": 3,
+      "text": "Auf zwei Seiten das Meer.",
+      "verdict": "supported",
+      "reason": "26.42 [8], east and south"
+    },
+    {
+      "beat": "stadt-insel",
+      "n": 4,
+      "text": "Auf der dritten die Lagune.",
+      "verdict": "supported",
+      "reason": "26.42 [8], stagnum"
+    },
+    {
+      "beat": "stadt-insel",
+      "n": 5,
+      "text": "Nur ein schmaler Streifen Land führt zu ihr hin.",
+      "verdict": "supported",
+      "reason": "26.42 [9], the ridge"
+    },
+    {
+      "beat": "traum-krone",
+      "n": 1,
+      "text": "Scipio ruft seine Leute zusammen.",
+      "verdict": "supported",
+      "reason": "Polybius 10.11, a meeting"
+    },
+    {
+      "beat": "traum-krone",
+      "n": 2,
+      "text": "Wer zuerst oben auf der Mauer steht, bekommt eine Krone aus Gold.",
+      "verdict": "supported",
+      "reason": "10.11, crowns of gold"
+    },
+    {
+      "beat": "traum-krone",
+      "n": 3,
+      "text": "Und noch etwas, sagt er.",
+      "verdict": "supported",
+      "reason": "10.11, and finally"
+    },
+    {
+      "beat": "traum-krone",
+      "n": 4,
+      "text": "Im Traum war der Gott des Meeres bei mir.",
+      "verdict": "supported",
+      "reason": "10.11, Poseidon in his sleep"
+    },
+    {
+      "beat": "traum-krone",
+      "n": 5,
+      "text": "Der Plan ist von ihm.",
+      "verdict": "supported",
+      "reason": "10.11, suggested his plan"
+    },
+    {
+      "beat": "traum-krone",
+      "n": 6,
+      "text": "Und wenn wir kämpfen, dann hilft er uns, und jeder wird es sehen.",
+      "verdict": "supported",
+      "reason": "10.11, made manifest to all"
+    },
+    {
+      "beat": "traum-schon-wieder",
+      "n": 1,
+      "text": "Schon wieder ein Traum!",
+      "verdict": "supported",
+      "reason": "Polybius 10.4, 10.11"
+    },
+    {
+      "beat": "traum-schon-wieder",
+      "n": 2,
+      "text": "Den letzten hat er seiner Mutter erzählt, und den hat es nie gegeben, sagt Polybius.",
+      "verdict": "supported",
+      "reason": "10.4-10.5, no dream at all"
+    },
+    {
+      "beat": "traum-schon-wieder",
+      "n": 3,
+      "text": "Und du weißt ja, wer ihm von dem Wasser erzählt hat.",
+      "verdict": "supported",
+      "reason": "look back"
+    },
+    {
+      "beat": "traum-schon-wieder",
+      "n": 4,
+      "text": "Ein paar Fischer.",
+      "verdict": "supported",
+      "reason": "10.8, certain fishermen"
+    },
+    {
+      "beat": "tor-ausfall",
+      "n": 1,
+      "text": "Am nächsten Morgen blasen die Trompeten zum Angriff.",
+      "verdict": "supported",
+      "reason": "Polybius 10.12"
+    },
+    {
+      "beat": "tor-ausfall",
+      "n": 2,
+      "text": "Da geht das Tor auf, und zweitausend Männer rennen heraus!",
+      "verdict": "supported",
+      "reason": "10.12, about two thousand"
+    },
+    {
+      "beat": "tor-ausfall",
+      "n": 3,
+      "text": "Es sind Leute aus der Stadt.",
+      "verdict": "supported",
+      "reason": "10.12, armed townsfolk"
+    },
+    {
+      "beat": "tor-ausfall",
+      "n": 4,
+      "text": "Mit dem Krieg haben sie sonst nichts zu tun.",
+      "verdict": "supported",
+      "reason": "10.8, far removed from warfare"
+    },
+    {
+      "beat": "tor-ausfall",
+      "n": 5,
+      "text": "Man hat ihnen gegeben, was an Waffen da war.",
+      "verdict": "supported",
+      "reason": "10.12, such arms as there were"
+    },
+    {
+      "beat": "tor-ausfall",
+      "n": 6,
+      "text": "Und sie kämpfen gut.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p273, fought well"
+    },
+    {
+      "beat": "tor-gedraenge",
+      "n": 1,
+      "text": "Eine Zeit lang weiß keiner, wer gewinnt.",
+      "verdict": "supported",
+      "reason": "Polybius 10.12, undecided for a time"
+    },
+    {
+      "beat": "tor-gedraenge",
+      "n": 2,
+      "text": "Aber die Römer kämpfen gleich vor ihrem Lager, und von dort kommen immer neue Männer.",
+      "verdict": "supported",
+      "reason": "10.12, supports close at hand"
+    },
+    {
+      "beat": "tor-gedraenge",
+      "n": 3,
+      "text": "Die Leute aus der Stadt drehen um und rennen zurück.",
+      "verdict": "supported",
+      "reason": "10.12, turned to flight"
+    },
+    {
+      "beat": "tor-gedraenge",
+      "n": 4,
+      "text": "Alle durch dieses eine Tor.",
+      "verdict": "supported",
+      "reason": "10.12, one gate"
+    },
+    {
+      "beat": "tor-gedraenge",
+      "n": 5,
+      "text": "Dort im Gedränge sterben mehr von ihnen als im Kampf.",
+      "verdict": "supported",
+      "reason": "10.12, the greater number trampled"
+    },
+    {
+      "beat": "leitern-hoch",
+      "n": 1,
+      "text": "Jetzt die Leitern!",
+      "verdict": "supported",
+      "reason": "Polybius 10.13"
+    },
+    {
+      "beat": "leitern-hoch",
+      "n": 2,
+      "text": "Aber die Mauer ist furchtbar hoch.",
+      "verdict": "supported",
+      "reason": "10.13, height of the walls"
+    },
+    {
+      "beat": "leitern-hoch",
+      "n": 3,
+      "text": "Und je länger eine Leiter ist, desto schwächer ist sie.",
+      "verdict": "supported",
+      "reason": "Livy 26.45 [2], infirmiores"
+    },
+    {
+      "beat": "leitern-hoch",
+      "n": 4,
+      "text": "Zu viele klettern zugleich, und das Holz bricht.",
+      "verdict": "supported",
+      "reason": "10.13, Livy 26.45 [3]"
+    },
+    {
+      "beat": "leitern-hoch",
+      "n": 5,
+      "text": "Manchen wird schwindlig, so hoch ist es, und sie stürzen.",
+      "verdict": "supported",
+      "reason": "10.13, giddy"
+    },
+    {
+      "beat": "leitern-hoch",
+      "n": 6,
+      "text": "Und von der Mauer fliegen Balken herunter.",
+      "verdict": "supported",
+      "reason": "10.13, beams"
+    },
+    {
+      "beat": "leitern-schilde",
+      "n": 1,
+      "text": "Scipio läuft herum, wo gekämpft wird.",
+      "verdict": "supported",
+      "reason": "Polybius 10.13, throwing himself into the struggle"
+    },
+    {
+      "beat": "leitern-schilde",
+      "n": 2,
+      "text": "Drei Männer halten große Schilde vor ihn.",
+      "verdict": "supported",
+      "reason": "Polybius 10.13, three men with shields"
+    },
+    {
+      "beat": "leitern-schilde",
+      "n": 3,
+      "text": "So sieht er, was los ist.",
+      "verdict": "supported",
+      "reason": "10.13, saw what was happening"
+    },
+    {
+      "beat": "leitern-schilde",
+      "n": 4,
+      "text": "Und alle sehen ihn.",
+      "verdict": "supported",
+      "reason": "10.13, in view of all"
+    },
+    {
+      "beat": "leitern-ruf",
+      "n": 1,
+      "text": "Aber keiner kommt hinüber.",
+      "verdict": "supported",
+      "reason": "Livy 26.45 [3]-[5]"
+    },
+    {
+      "beat": "leitern-ruf",
+      "n": 2,
+      "text": "Die Männer sind am Ende.",
+      "verdict": "supported",
+      "reason": "Polybius 10.13, worn out"
+    },
+    {
+      "beat": "leitern-ruf",
+      "n": 3,
+      "text": "Scipio lässt zum Rückzug blasen.",
+      "verdict": "supported",
+      "reason": "10.13, sounded a recall"
+    },
+    {
+      "beat": "leitern-ruf",
+      "n": 4,
+      "text": "Drinnen jubeln sie.",
+      "verdict": "supported",
+      "reason": "10.14, in high spirits"
+    },
+    {
+      "beat": "leitern-ruf",
+      "n": 5,
+      "text": "Geschafft!",
+      "verdict": "supported",
+      "reason": "10.14, as they thought repulsed"
+    },
+    {
+      "beat": "mago-du",
+      "n": 1,
+      "text": "Stell dir vor, du bist jetzt der Kommandant da drinnen.",
+      "verdict": "supported",
+      "reason": "address"
+    },
+    {
+      "beat": "mago-du",
+      "n": 2,
+      "text": "Du heißt Mago.",
+      "verdict": "supported",
+      "reason": "Polybius 10.12"
+    },
+    {
+      "beat": "mago-du",
+      "n": 3,
+      "text": "Nein, nicht der Mago, den du kennst, noch einer.",
+      "verdict": "supported",
+      "reason": "10.7, another Mago far away"
+    },
+    {
+      "beat": "mago-du",
+      "n": 4,
+      "text": "Kaum bist du froh, da kommen die Römer wieder.",
+      "verdict": "supported",
+      "reason": "10.14, Livy 26.45 [6]"
+    },
+    {
+      "beat": "mago-du",
+      "n": 5,
+      "text": "Es sind frische Leute, und sie haben noch mehr Leitern.",
+      "verdict": "supported",
+      "reason": "10.14, more ladders"
+    },
+    {
+      "beat": "mago-du",
+      "n": 6,
+      "text": "Deine Männer haben kaum noch etwas zum Werfen.",
+      "verdict": "supported",
+      "reason": "10.14, missiles falling short"
+    },
+    {
+      "beat": "mago-du",
+      "n": 7,
+      "text": "An der Lagune steht niemand.",
+      "verdict": "supported",
+      "reason": "10.14, Livy 26.46 [2]"
+    },
+    {
+      "beat": "mago-du",
+      "n": 8,
+      "text": "Wozu auch?",
+      "verdict": "supported",
+      "reason": "10.14, never expected it"
+    },
+    {
+      "beat": "mago-du",
+      "n": 9,
+      "text": "Da ist ja Wasser.",
+      "verdict": "supported",
+      "reason": "Livy 26.46 [2]"
+    },
+    {
+      "beat": "mago-du",
+      "n": 10,
+      "text": "Was tust du?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "mago-tor",
+      "n": 1,
+      "text": "Mago tut, was wohl jeder tun würde.",
+      "verdict": "supported",
+      "reason": "a guess marked as one"
+    },
+    {
+      "beat": "mago-tor",
+      "n": 2,
+      "text": "Er schaut dorthin, wo gekämpft wird.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p276, Livy 26.46 [2], [4]"
+    },
+    {
+      "beat": "mago-tor",
+      "n": 3,
+      "text": "Und genau das will Scipio.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p276"
+    },
+    {
+      "beat": "mago-tor",
+      "n": 4,
+      "text": "Denn drüben warten die Fünfhundert.",
+      "verdict": "supported",
+      "reason": "Polybius 10.14, 500 with ladders"
+    },
+    {
+      "beat": "ebbe-los",
+      "n": 1,
+      "text": "Und jetzt sinkt das Wasser.",
+      "verdict": "supported",
+      "reason": "Polybius 10.14, the ebb began"
+    },
+    {
+      "beat": "ebbe-los",
+      "n": 2,
+      "text": "Es strömt aus der Lagune hinaus ins Meer, so viel und mit solcher Kraft, dass man es kaum glauben kann.",
+      "verdict": "supported",
+      "reason": "10.14, incredible mass of water into the sea"
+    },
+    {
+      "beat": "ebbe-los",
+      "n": 3,
+      "text": "Hinein!, ruft Scipio den Fünfhundert zu.",
+      "verdict": "supported",
+      "reason": "10.14, ordered to step in"
+    },
+    {
+      "beat": "ebbe-los",
+      "n": 4,
+      "text": "Habt keine Angst!",
+      "verdict": "supported",
+      "reason": "10.14, to fear nothing"
+    },
+    {
+      "beat": "ebbe-los",
+      "n": 5,
+      "text": "Sie laufen los, durch den Sumpf, um die Wette.",
+      "verdict": "supported",
+      "reason": "10.14, racing across the marsh"
+    },
+    {
+      "beat": "ebbe-gott",
+      "n": 1,
+      "text": "Die anderen sehen, wie ihre Kameraden mitten durch die Lagune laufen.",
+      "verdict": "supported",
+      "reason": "Polybius 10.14, the army saw them"
+    },
+    {
+      "beat": "ebbe-gott",
+      "n": 2,
+      "text": "Der Gott!",
+      "verdict": "supported",
+      "reason": "10.14, reminded of Poseidon"
+    },
+    {
+      "beat": "ebbe-gott",
+      "n": 3,
+      "text": "Er hat es versprochen!",
+      "verdict": "supported",
+      "reason": "10.14, 10.11, the promise"
+    },
+    {
+      "beat": "ebbe-gott",
+      "n": 4,
+      "text": "Sie drängen sich dicht zusammen, rennen an das Tor und schlagen mit Äxten darauf ein.",
+      "verdict": "supported",
+      "reason": "10.14, closed up, axes at the gate"
+    },
+    {
+      "beat": "ebbe-wind",
+      "n": 1,
+      "text": "Bei Livius hat auch der Wind geholfen.",
+      "verdict": "supported",
+      "reason": "Livy 26.45 [8], acer septentrio"
+    },
+    {
+      "beat": "ebbe-wind",
+      "n": 2,
+      "text": "Manchen reicht das Wasser bis zum Bauch, anderen nur bis ans Knie.",
+      "verdict": "supported",
+      "reason": "26.45 [8], umbilico, genua"
+    },
+    {
+      "beat": "ebbe-wind",
+      "n": 3,
+      "text": "War es die Ebbe?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "ebbe-wind",
+      "n": 4,
+      "text": "War es der Wind?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "ebbe-wind",
+      "n": 5,
+      "text": "Kam es jeden Tag?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "ebbe-wind",
+      "n": 6,
+      "text": "Ganz klären wird man das wohl nie, sagt Goldsworthy.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p276"
+    },
+    {
+      "beat": "mauer-leer",
+      "n": 1,
+      "text": "Die Fünfhundert sind an der Mauer.",
+      "verdict": "supported",
+      "reason": "Polybius 10.14"
+    },
+    {
+      "beat": "mauer-leer",
+      "n": 2,
+      "text": "Oben steht keiner.",
+      "verdict": "supported",
+      "reason": "10.14, battlements unguarded"
+    },
+    {
+      "beat": "mauer-leer",
+      "n": 3,
+      "text": "Sie stellen ihre Leitern auf.",
+      "verdict": "supported",
+      "reason": "10.14"
+    },
+    {
+      "beat": "mauer-leer",
+      "n": 4,
+      "text": "Sie klettern hinauf, und keiner hält sie auf.",
+      "verdict": "supported",
+      "reason": "10.14, without striking a blow"
+    },
+    {
+      "beat": "mauer-ruecken",
+      "n": 1,
+      "text": "Jetzt schnell zum Tor.",
+      "verdict": "supported",
+      "reason": "Livy 26.46 [3]"
+    },
+    {
+      "beat": "mauer-ruecken",
+      "n": 2,
+      "text": "Dort sehen alle nur den Kampf, und es ist so laut, dass sie nichts anderes hören.",
+      "verdict": "supported",
+      "reason": "26.46 [4], Polybius 10.14"
+    },
+    {
+      "beat": "mauer-ruecken",
+      "n": 3,
+      "text": "Bei Livius merken die Verteidiger es erst, als ihnen Geschosse in den Rücken fliegen.",
+      "verdict": "supported",
+      "reason": "Livy 26.46 [5]"
+    },
+    {
+      "beat": "mauer-ruecken",
+      "n": 4,
+      "text": "Von innen und von außen schlagen die Römer auf das Tor ein.",
+      "verdict": "supported",
+      "reason": "26.46 [6], intus forisque"
+    },
+    {
+      "beat": "mauer-ruecken",
+      "n": 5,
+      "text": "Dann bricht es.",
+      "verdict": "supported",
+      "reason": "26.46 [6]"
+    },
+    {
+      "beat": "befehl-hund",
+      "n": 1,
+      "text": "Da gibt Scipio einen Befehl.",
+      "verdict": "supported",
+      "reason": "Polybius 10.15"
+    },
+    {
+      "beat": "befehl-hund",
+      "n": 2,
+      "text": "Tötet jeden, der euch begegnet, und verschont keinen.",
+      "verdict": "supported",
+      "reason": "10.15, to spare nothing"
+    },
+    {
+      "beat": "befehl-hund",
+      "n": 3,
+      "text": "So machen es die Römer, schreibt Polybius, wohl um Angst zu verbreiten.",
+      "verdict": "supported",
+      "reason": "10.15, Roman custom, I suppose terror"
+    },
+    {
+      "beat": "befehl-hund",
+      "n": 4,
+      "text": "In solchen Städten sieht man danach sogar zerteilte Hunde.",
+      "verdict": "supported",
+      "reason": "10.15, dogs cloven"
+    },
+    {
+      "beat": "befehl-ende",
+      "n": 1,
+      "text": "Es sterben sehr viele Menschen.",
+      "verdict": "supported",
+      "reason": "Polybius 10.15, exceedingly great"
+    },
+    {
+      "beat": "befehl-ende",
+      "n": 2,
+      "text": "Selbst für die Antike war das grausam, sagt Goldsworthy.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p275"
+    },
+    {
+      "beat": "befehl-ende",
+      "n": 3,
+      "text": "Erst als Mago die Burg übergibt, kommt das Signal.",
+      "verdict": "supported",
+      "reason": "10.15, Mago surrendered"
+    },
+    {
+      "beat": "befehl-ende",
+      "n": 4,
+      "text": "Aufhören.",
+      "verdict": "supported",
+      "reason": "10.15, signal to stop"
+    },
+    {
+      "beat": "krone-zwei",
+      "n": 1,
+      "text": "Am nächsten Tag ruft Scipio seine Leute zusammen.",
+      "verdict": "supported",
+      "reason": "Livy 26.48 [3], postero die"
+    },
+    {
+      "beat": "krone-zwei",
+      "n": 2,
+      "text": "Wer bekommt nun die Krone?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "krone-zwei",
+      "n": 3,
+      "text": "Zwei Männer melden sich, einer vom Heer und einer von der Flotte.",
+      "verdict": "supported",
+      "reason": "26.48 [6]"
+    },
+    {
+      "beat": "krone-zwei",
+      "n": 4,
+      "text": "Ich war zuerst oben!",
+      "verdict": "supported",
+      "reason": "26.48 [5]-[6]"
+    },
+    {
+      "beat": "krone-zwei",
+      "n": 5,
+      "text": "Nein, ich!",
+      "verdict": "supported",
+      "reason": "26.48 [6], [8]"
+    },
+    {
+      "beat": "krone-zwei",
+      "n": 6,
+      "text": "Soldaten und Seeleute gehen fast aufeinander los.",
+      "verdict": "supported",
+      "reason": "26.48 [8], [11]"
+    },
+    {
+      "beat": "krone-zwei",
+      "n": 7,
+      "text": "Und Scipio?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "krone-zwei",
+      "n": 8,
+      "text": "Er sagt: Ihr wart genau gleichzeitig oben.",
+      "verdict": "supported",
+      "reason": "26.48 [13], pariter"
+    },
+    {
+      "beat": "krone-zwei",
+      "n": 9,
+      "text": "Und jeder bekommt eine.",
+      "verdict": "supported",
+      "reason": "26.48 [13]"
+    },
+    {
+      "beat": "geiseln-buerger",
+      "n": 1,
+      "text": "Fast zehntausend Gefangene stehen vor ihm.",
+      "verdict": "supported",
+      "reason": "Polybius 10.17, near ten thousand"
+    },
+    {
+      "beat": "geiseln-buerger",
+      "n": 2,
+      "text": "Derselbe Mann, der befohlen hat, keinen zu verschonen, lässt die Bürger jetzt nach Hause gehen.",
+      "verdict": "supported",
+      "reason": "10.15, to spare nothing, and 10.17, to their own houses"
+    },
+    {
+      "beat": "geiseln-buerger",
+      "n": 3,
+      "text": "Damit haben sie nicht gerechnet, und sie weinen vor Freude.",
+      "verdict": "supported",
+      "reason": "10.17, tears of joy"
+    },
+    {
+      "beat": "geiseln-buerger",
+      "n": 4,
+      "text": "Die Handwerker gehören jetzt Rom.",
+      "verdict": "supported",
+      "reason": "10.17, public slaves of Rome"
+    },
+    {
+      "beat": "geiseln-buerger",
+      "n": 5,
+      "text": "Wenn ihr gut arbeitet, sagt Scipio, seid ihr nach dem Krieg frei.",
+      "verdict": "supported",
+      "reason": "10.17, promised freedom"
+    },
+    {
+      "beat": "geiseln-kinder",
+      "n": 1,
+      "text": "Und die Geiseln?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "geiseln-kinder",
+      "n": 2,
+      "text": "Erinnerst du dich an die Kinder in Sagunt?",
+      "verdict": "supported",
+      "reason": "look back"
+    },
+    {
+      "beat": "geiseln-kinder",
+      "n": 3,
+      "text": "Hier in Neukarthago sind es mehr als dreihundert Geiseln, und wieder sind Kinder dabei.",
+      "verdict": "supported",
+      "reason": "Polybius 10.18, more than three hundred"
+    },
+    {
+      "beat": "geiseln-kinder",
+      "n": 4,
+      "text": "Scipio ruft sie zu sich, eins nach dem anderen, und streicht ihnen über den Kopf.",
+      "verdict": "supported",
+      "reason": "10.18, one by one"
+    },
+    {
+      "beat": "geiseln-kinder",
+      "n": 5,
+      "text": "Bald seht ihr eure Eltern wieder.",
+      "verdict": "supported",
+      "reason": "10.18, in a few days"
+    },
+    {
+      "beat": "geiseln-kinder",
+      "n": 6,
+      "text": "Die Mädchen bekommen Ohrringe und Armbänder.",
+      "verdict": "supported",
+      "reason": "10.18, ear-rings and bracelets"
+    },
+    {
+      "beat": "geiseln-frau",
+      "n": 1,
+      "text": "Eine alte Frau fällt vor ihm auf die Knie.",
+      "verdict": "supported",
+      "reason": "Polybius 10.18, fell at his feet"
+    },
+    {
+      "beat": "geiseln-frau",
+      "n": 2,
+      "text": "Beschütze uns besser, als die Karthager es getan haben!",
+      "verdict": "supported",
+      "reason": "10.18, better than the Carthaginians"
+    },
+    {
+      "beat": "geiseln-frau",
+      "n": 3,
+      "text": "Was fehlt euch denn?, fragt er.",
+      "verdict": "supported",
+      "reason": "10.18, in what respect"
+    },
+    {
+      "beat": "geiseln-frau",
+      "n": 4,
+      "text": "Sie schweigt.",
+      "verdict": "supported",
+      "reason": "10.18, perfect silence"
+    },
+    {
+      "beat": "geiseln-frau",
+      "n": 5,
+      "text": "Er denkt, die Wächter haben ihnen zu wenig gegeben.",
+      "verdict": "supported",
+      "reason": "10.18, their guardians had neglected them"
+    },
+    {
+      "beat": "geiseln-frau",
+      "n": 6,
+      "text": "Du verstehst mich falsch, sagt sie.",
+      "verdict": "supported",
+      "reason": "10.18, you mistake my meaning"
+    },
+    {
+      "beat": "geiseln-frau",
+      "n": 7,
+      "text": "Da begreift er.",
+      "verdict": "supported",
+      "reason": "10.18, began to understand"
+    },
+    {
+      "beat": "geiseln-frau",
+      "n": 8,
+      "text": "Er sieht die jungen Mädchen, und ihm kommen die Tränen.",
+      "verdict": "supported",
+      "reason": "10.18, tears"
+    },
+    {
+      "beat": "geiseln-frau",
+      "n": 9,
+      "text": "Ich passe auf sie auf, sagt er, wie auf meine Schwestern.",
+      "verdict": "supported",
+      "reason": "10.18, sisters and daughters"
+    },
+    {
+      "beat": "geiseln-braut",
+      "n": 1,
+      "text": "Junge Römer bringen ihm eine Gefangene, ein sehr schönes Mädchen, als Geschenk.",
+      "verdict": "supported",
+      "reason": "Polybius 10.19"
+    },
+    {
+      "beat": "geiseln-braut",
+      "n": 2,
+      "text": "Bei Polybius gibt er sie ihrem Vater zurück.",
+      "verdict": "supported",
+      "reason": "10.19, to her father"
+    },
+    {
+      "beat": "geiseln-braut",
+      "n": 3,
+      "text": "Bei Livius gibt er sie dem Mann zurück, mit dem sie verlobt ist, und dazu das Gold, das ihre Eltern für sie zahlen wollten.",
+      "verdict": "supported",
+      "reason": "Livy 26.50 [2], [10]-[12]"
+    },
+    {
+      "beat": "geiseln-braut",
+      "n": 4,
+      "text": "Er will nur eins dafür: Sei ein Freund von Rom.",
+      "verdict": "supported",
+      "reason": "26.50 [7], amicus populo Romano"
+    },
+    {
+      "beat": "geiseln-braut",
+      "n": 5,
+      "text": "Ein paar Tage später ist der Mann wieder da.",
+      "verdict": "supported",
+      "reason": "26.50 [14]"
+    },
+    {
+      "beat": "geiseln-braut",
+      "n": 6,
+      "text": "Mit tausendvierhundert Reitern.",
+      "verdict": "supported",
+      "reason": "26.50 [14], mille et quadringentis"
+    },
+    {
+      "beat": "brief-philipp",
+      "n": 1,
+      "text": "War es nun der Gott, oder war es Scipio?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "brief-philipp",
+      "n": 2,
+      "text": "Die Götter und das Glück, sagen die Geschichtsschreiber.",
+      "verdict": "supported",
+      "reason": "Polybius 10.9, gods and Fortune"
+    },
+    {
+      "beat": "brief-philipp",
+      "n": 3,
+      "text": "Aber Scipio hat selbst einen Brief darüber geschrieben.",
+      "verdict": "supported",
+      "reason": "10.9, a letter"
+    },
+    {
+      "beat": "brief-philipp",
+      "n": 4,
+      "text": "Und darin steht: Ich habe es mir vorher genau überlegt.",
+      "verdict": "supported",
+      "reason": "10.9, deliberate calculations"
+    },
+    {
+      "beat": "nachricht-klein",
+      "n": 1,
+      "text": "Karthagos Feldherren sagen erst einmal gar nichts.",
+      "verdict": "supported",
+      "reason": "Livy 26.51 [11]"
+    },
+    {
+      "beat": "nachricht-klein",
+      "n": 2,
+      "text": "Dann sagen sie: Ach, eine einzige Stadt, an einem Tag weggeschnappt, fast wie gestohlen.",
+      "verdict": "supported",
+      "reason": "26.51 [11]-[12], prope furto"
+    },
+    {
+      "beat": "nachricht-klein",
+      "n": 3,
+      "text": "Dabei wissen sie genau, was sie verloren haben.",
+      "verdict": "supported",
+      "reason": "26.51 [14], haudquaquam ignari"
+    },
+    {
+      "beat": "nachricht-rom",
+      "n": 1,
+      "text": "Laelius fährt mit der guten Nachricht nach Rom.",
+      "verdict": "supported",
+      "reason": "Polybius 10.19"
+    },
+    {
+      "beat": "nachricht-rom",
+      "n": 2,
+      "text": "Und Rom kann sie brauchen.",
+      "verdict": "supported",
+      "reason": "10.19, despair about Iberia"
+    },
+    {
+      "beat": "nachricht-rom",
+      "n": 3,
+      "text": "Denn in Italien murren die Verbündeten.",
+      "verdict": "supported",
+      "reason": "Livy 27.9 [2], fremitus"
+    },
+    {
+      "beat": "nachricht-rom",
+      "n": 4,
+      "text": "Seit zehn Jahren geben wir Männer und Geld!",
+      "verdict": "supported",
+      "reason": "27.9 [2], decimum annum"
+    },
+    {
+      "beat": "nachricht-rom",
+      "n": 5,
+      "text": "Und dann stehen Gesandte vor den Konsuln, aus zwölf Städten, die Rom selbst gegründet hat.",
+      "verdict": "supported",
+      "reason": "27.9 [7], [10]-[11]"
+    },
+    {
+      "beat": "nachricht-rom",
+      "n": 6,
+      "text": "Wir haben keine Männer mehr, sagen sie.",
+      "verdict": "supported",
+      "reason": "27.9 [7], [13]"
+    },
+    {
+      "beat": "nachricht-rom",
+      "n": 7,
+      "text": "Und Geld auch nicht.",
+      "verdict": "supported",
+      "reason": "27.9 [7], [13]"
+    },
+    {
+      "beat": "nachricht-ende",
+      "n": 1,
+      "text": "Zwölf Städte sagen Nein.",
+      "verdict": "supported",
+      "reason": "Livy 27.9 [7]"
+    },
+    {
+      "beat": "nachricht-ende",
+      "n": 2,
+      "text": "Und die Senatoren bekommen Angst.",
+      "verdict": "supported",
+      "reason": "27.9 [14], pavor"
+    },
+    {
+      "beat": "nachricht-ende",
+      "n": 3,
+      "text": "Wenn das alle machen, dann ist Rom am Ende.",
+      "verdict": "supported",
+      "reason": "27.9 [14], idem alias colonias"
+    }
+  ]
+}

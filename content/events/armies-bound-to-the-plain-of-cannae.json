@@ -1,0 +1,22 @@
+{
+  "title": "Leading the army away from the plain of Cannae would be dangerous for the Romans",
+  "facts": [
+    "goldsworthy-no-safe-withdrawal",
+    "goldsworthy-army-new-to-its-size",
+    "goldsworthy-no-new-libyans-or-spaniards"
+  ],
+  "who": [
+    "romans",
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "before": [
+    "cannae-battle"
+  ]
+}

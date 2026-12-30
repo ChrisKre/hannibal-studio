@@ -1,0 +1,19 @@
+{
+  "claim": "Goldsworthy says that at Cannae Hasdrubal let his cavalry pursue the fleeing Roman horse only a short way along the river and soon rallied them; it was always hard to reform riders once they had scattered in pursuit, and he counts it a tribute to Hasdrubal's ability and his men's discipline, though the narrow plain probably helped",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p211"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p212"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Hasdrubal got his riders back in order, which was always hard, Goldsworthy says",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "f093b27cadbf2a0360f0c5332677f81cb32b068414650da4a9efd9bb715bc9fa"
+  }
+}
