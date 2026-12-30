@@ -1,0 +1,21 @@
+{
+  "title": "Rome gives Masinissa the rich coast of Carthage",
+  "facts": [
+    "polybius-masinissa-gets-the-emporia",
+    "walbank-emporia-quarrel-dated-too-early"
+  ],
+  "who": [
+    "masinissa"
+  ],
+  "when": {
+    "date": {
+      "from": "167",
+      "to": "161",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "masinissa-takes-the-emporia",
+    "hannibal-dies"
+  ]
+}

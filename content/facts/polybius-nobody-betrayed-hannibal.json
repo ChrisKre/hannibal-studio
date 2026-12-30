@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius counts it as the strongest proof that Hannibal was born to lead that in seventeen years of war, with men of many different peoples, he was never the object of a conspiracy nor deserted by those who had joined him",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-23-13",
+      "words": "the strongest proof of his having been a born ruler of men"
+    },
+    {
+      "source": "polybius-shuckburgh-23-13",
+      "words": "seventeen years engaged in actual warfare"
+    },
+    {
+      "source": "polybius-shuckburgh-23-13",
+      "words": "to employ innumerable men of different nationalities"
+    },
+    {
+      "source": "polybius-shuckburgh-23-13",
+      "words": "he was never made the object of a conspiracy by any of them, nor deserted by any of those who had joined him"
+    }
+  ],
+  "hook": "Seventeen years, and nobody betrays him",
+  "status": "compared",
+  "compared": {
+    "hash": "faf1dabf5c53998410e9a6c4f4de6110691bd7d49f13c91ac7a95c7b2af28016"
+  }
+}

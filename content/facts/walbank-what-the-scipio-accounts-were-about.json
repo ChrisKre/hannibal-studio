@@ -1,0 +1,14 @@
+{
+  "claim": "Walbank says the quarrel over the accounts seems to have been about whether the 500 talents that Antiochus paid in advance were public money or booty, as Scipio claimed, and not yet about misuse of the money",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p245"
+    }
+  ],
+  "hook": "Whose money was it, Rome's or Scipio's?",
+  "status": "compared",
+  "compared": {
+    "hash": "cf69f32fad7461255c1355ccf2a282ddde2b2c8541e73d69916fad3023360b4e"
+  }
+}

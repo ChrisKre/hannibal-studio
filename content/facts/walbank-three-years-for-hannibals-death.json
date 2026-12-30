@@ -1,0 +1,14 @@
+{
+  "claim": "Walbank notes that Nepos already found three different years for Hannibal's death, which we count as 183, 182 and 181; Walbank calls the last clearly wrong",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p237"
+    }
+  ],
+  "hook": "In which year did Hannibal die?",
+  "status": "compared",
+  "compared": {
+    "hash": "b1c32364530d2445a80578c5b35fca3c7bd009c95d818814b6d4a067c5e06fa7"
+  }
+}

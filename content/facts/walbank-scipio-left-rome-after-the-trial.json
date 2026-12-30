@@ -1,0 +1,14 @@
+{
+  "claim": "Walbank calls Polybius's story that the crowd went away and left the accuser alone obviously exaggerated; the result was less favourable to him than the anecdote suggests, for he withdrew to Liternum at once and died there soon after, probably in summer 183",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p244"
+    }
+  ],
+  "hook": "Did Scipio really win his trial?",
+  "status": "compared",
+  "compared": {
+    "hash": "1b203510e6a2adb0d909fb5b4f38faf87581ca7df549e7fc2b1fa5f3ac897da8"
+  }
+}

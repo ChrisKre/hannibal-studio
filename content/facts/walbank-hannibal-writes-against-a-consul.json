@@ -1,0 +1,14 @@
+{
+  "claim": "Nepos names writings by Hannibal on what Gnaeus Manlius Vulso did in Asia; Walbank says they were probably a political pamphlet meant to win the Rhodians over against Rome",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p140"
+    }
+  ],
+  "hook": "Hannibal takes up the pen against Rome",
+  "status": "compared",
+  "compared": {
+    "hash": "0cf34bc44bffa986025e4543cc1440e46f3b3e47e88a5d6f7836c16daf982e8e"
+  }
+}

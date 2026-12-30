@@ -1,0 +1,14 @@
+{
+  "claim": "Walbank says that the Rhodian Eudamus beat Hannibal in the sea battle of Side although Hannibal had the larger numbers: 37 larger ships, seven of them of the biggest kinds, against 32 quadriremes and 4 triremes",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p102"
+    }
+  ],
+  "hook": "Hannibal has the bigger ships and still loses",
+  "status": "compared",
+  "compared": {
+    "hash": "6df377f56440a9b25771bde83b0dcba86185755e080020cd0191b183b032fd93"
+  }
+}

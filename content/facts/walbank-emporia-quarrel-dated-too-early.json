@@ -1,0 +1,17 @@
+{
+  "claim": "Walbank thinks Livy's source mixed up some other friction of the year 193 with the quarrel over the Emporia, which belongs to the 160s, and moved material from the later date to 193",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p491"
+    }
+  ],
+  "hook": "Did Masinissa take the rich coast thirty years later?",
+  "status": "compared",
+  "disputed_by": [
+    "livy-masinissa-takes-the-emporia"
+  ],
+  "compared": {
+    "hash": "1c2660f8249fe482c930c4d61cdefbabfacf3b86f417727f4338e3f239bc4514"
+  }
+}

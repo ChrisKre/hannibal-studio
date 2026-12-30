@@ -1,0 +1,20 @@
+{
+  "claim": "Walbank reckons that Scipio died before October 183 and Hannibal late in 183 or early in 182, so that Polybius could count both deaths and Philopoemen's in one Olympic year; Livy put Scipio's death earlier",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p238"
+    },
+    {
+      "source": "walbank-polybius-3-1979-p239"
+    }
+  ],
+  "hook": "Did Scipio and Hannibal die only months apart?",
+  "status": "compared",
+  "disputed_by": [
+    "livy-hannibal-and-scipio-same-year-disputed"
+  ],
+  "compared": {
+    "hash": "fa6aea34461bff570e917a7ae485965545e78b740e3d7d7c131f1df60ce81c7f"
+  }
+}

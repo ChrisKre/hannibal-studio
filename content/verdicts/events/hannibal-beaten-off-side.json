@@ -1,8 +1,8 @@
 {
   "event": "hannibal-beaten-off-side",
-  "hash": "3e7c52f8959d2d61133b828464c2839881935d8d417b29ec2497c8325aeafcb5",
+  "hash": "a274b2b94761def97c778e81d82452ad9c56e165ef0523aa12c745f23324c650",
   "verdict": "supported",
-  "reason": "Livy 37.23-24 gives the Rhodian victory over Hannibal; neither chapter names a year, but nothing in them contradicts the guessed 190.",
+  "reason": "Livy 37.23-24 tells how the Rhodian fleet put Hannibal's squadron to flight off Side, and Walbank p102 sets that battle under 190, so the guessed year fits.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-30"
 }
