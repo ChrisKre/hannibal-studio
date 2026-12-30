@@ -133,6 +133,18 @@ export interface BriefReply {
   /** Required for `declined`: why the designer did not follow it. */
   why?: string;
 }
+/** How a storyboard answers one open idea of the series plan for its episode (#844). */
+export interface BriefIdea {
+  /** The idea's id in `ideas` of content/series/plan.json. */
+  id: string;
+  state: "used" | "declined";
+  /** Required for `used`: the cards that show it. */
+  beats?: string[];
+  /** Required for `declined`: why not, in a sentence the owner reads. */
+  why?: string;
+}
+/** An idea of the series plan, as far as a storyboard needs it. */
+export interface PlanIdea { id: string; what?: string; episodes?: string[]; state?: string; issue?: number }
 export interface Brief {
   format: 1;
   script: string;
@@ -143,8 +155,41 @@ export interface Brief {
   /** Per version: what changed, the issues it answers, and the owner's comments it answers one by one (#158). */
   changes: { version: number; what: string; answers: number[]; replies?: BriefReply[] }[];
   approved: { version: number; at: string } | null;
+  /** An answer to every open idea for the episode. */
+  ideas?: BriefIdea[];
   header: { stages: { stage: string; beats: string; why: string }[]; theme: string; light: string; counters: string; standards: string; effects: string; needs: string[]; open: string[] };
   beats: BriefBeat[];
+}
+
+/** The ideas a storyboard of this episode has to answer: those that name it and are `open` (or have no state). */
+export function openIdeas(ideas: PlanIdea[] | undefined, episode: string): PlanIdea[] {
+  return (ideas ?? []).filter((x) => (x.episodes ?? []).includes(episode) && (x.state ?? "open") === "open");
+}
+
+/**
+ * What is wrong with a brief's answers to the open ideas (#844). A version the owner said yes to is left alone: an idea
+ * that comes later is answered by the next version.
+ */
+export function ideaProblems(b: Brief, ideas: PlanIdea[] | undefined): string[] {
+  if (b.approved?.version === b.version) return [];
+  const out: string[] = [];
+  const seen = new Set<string>();
+  const beats = new Set(b.beats.map((x) => x.id));
+  for (const a of b.ideas ?? []) {
+    const at = `idea ${a.id}`;
+    if (seen.has(a.id)) out.push(`${at}: is answered twice`);
+    seen.add(a.id);
+    if (!(ideas ?? []).some((x) => x.id === a.id)) out.push(`${at}: is not in the series plan`);
+    if (a.state === "used") {
+      if (!a.beats?.length) out.push(`${at}: is used without naming the cards that show it ("beats")`);
+      for (const x of a.beats ?? []) if (!beats.has(x)) out.push(`${at}: names card "${x}", which this storyboard does not have`);
+    } else if (a.state === "declined") {
+      if (!a.why?.trim()) out.push(`${at}: is declined without saying why`);
+    } else out.push(`${at}: has the state "${a.state}" (used or declined)`);
+  }
+  for (const x of openIdeas(ideas, b.episode))
+    if (!seen.has(x.id)) out.push(`leaves the open idea ${x.id}${x.issue ? ` (#${x.issue})` : ""} unanswered: use it on a card, or say why not, in "ideas" (npm run storyboard -- ideas ${b.episode})`);
+  return out;
 }
 
 /** What a card was drawn from: the beat's words, what it should show and what it rests on. */

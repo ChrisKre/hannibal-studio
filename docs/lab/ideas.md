@@ -1,6 +1,6 @@
 # Ideas of the innovation lab
 
-**Open.** Nothing here is decided, and no page may build on it. The lab looks for what this studio could do that nobody on YouTube does yet; the owner says "build it", "explore further" or "drop it". A picked idea becomes an issue for the project that owns the area. How new rounds would run: [weekly run](weekly-run.md).
+**Open.** Nothing here is decided, and no page may build on it. The lab looks for what this studio could do that nobody on YouTube does yet; the owner says "build it", "explore further" or "drop it". A picked idea becomes an issue for the project that owns the area. If it is for an episode, the pull request that marks it picked also enters it in `ideas` of that series' plan, so that [its storyboard has to answer it](../features/storyboard-and-elements/README.md#the-first-step-the-open-ideas). How new rounds would run: [weekly run](weekly-run.md).
 
 **Before adding one:** search this page, [decisions](../decisions.md), the [ideas of the map explainers](../../series/explainer/knowledge/ideas.md) and the open lists of [effects](../features/effects/proposal.md) and [data animations](../features/data-animations/proposal.md). No idea comes twice.
 

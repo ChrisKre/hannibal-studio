@@ -8,7 +8,7 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
-import { type Brief, beatHash, replyProblems } from "../src/scene/brief.ts";
+import { type Brief, beatHash, ideaProblems, replyProblems } from "../src/scene/brief.ts";
 import { BOXES, type Comment, note, pageNotes, rounds, type StoreDocs } from "../src/scene/feedback.ts";
 import { boardsOf, pagesData, stillPath } from "../src/app/pages.ts";
 import { Project } from "../src/check/content.ts";
@@ -181,4 +181,29 @@ test("Pins: the board gives each picture its camera, or none when the scene cann
   } finally {
     rmSync(root, { recursive: true, force: true });
   }
+});
+
+test("Ideas (#844): a storyboard answers every open idea for its episode, until the owner has said yes", () => {
+  const ideas = [
+    { id: "bell", episodes: ["ep"], state: "open", issue: 7 },
+    { id: "kite", episodes: ["ep", "other"] },
+    { id: "done", episodes: ["ep"], state: "told" },
+    { id: "far", episodes: ["other"], state: "open" },
+  ];
+  const left = ideaProblems(brief(), ideas);
+  assert.equal(left.length, 2);
+  assert.match(left[0]!, /open idea bell \(#7\) unanswered/);
+  assert.match(left[1]!, /open idea kite unanswered/);
+  const good = brief({ ideas: [{ id: "bell", state: "used", beats: ["b1"] }, { id: "kite", state: "declined", why: "It hides the ford." }] });
+  assert.deepEqual(ideaProblems(good, ideas), []);
+  assert.match(note(good, "Episode 1, Eins", URL), /Idea used: bell \(b1\)\nIdea not used: kite\. It hides the ford\./);
+  assert.deepEqual(ideaProblems(brief({ ideas: [{ id: "bell", state: "used", beats: ["zz"] }, { id: "kite", state: "declined" }, { id: "ghost", state: "used" }] }), ideas), [
+    'idea bell: names card "zz", which this storyboard does not have',
+    "idea kite: is declined without saying why",
+    "idea ghost: is not in the series plan",
+    'idea ghost: is used without naming the cards that show it ("beats")',
+  ]);
+  assert.deepEqual(ideaProblems(brief({ approved: { version: 3, at: "x" } }), ideas), [], "a version with the owner's yes stays closed");
+  assert.equal(ideaProblems(brief({ approved: { version: 2, at: "x" } }), ideas).length, 2, "the version after it is open again");
+  assert.deepEqual(ideaProblems(brief(), undefined), [], "a series without a plan has nothing to answer");
 });

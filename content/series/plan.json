@@ -5513,6 +5513,46 @@
         "italian-captives-freed"
       ],
       "state": "open"
+    },
+    {
+      "id": "map-in-days",
+      "what": "The map bends from kilometres into days: by ship Italy jumps close, over land it drifts five months away. For the beat plan-weg. Chris on 30 Dec 2026, after the clip: build it",
+      "episodes": [
+        "krieg-in-der-toga"
+      ],
+      "facts": [
+        "fifteen-days-over-the-alps",
+        "scipio-lands-at-massalia",
+        "lazenby-by-sea-would-have-been-easiest",
+        "polybius-march-distances"
+      ],
+      "state": "open",
+      "issue": 807
+    },
+    {
+      "id": "rain-before-the-trebia",
+      "what": "The rain of the night runs down the valleys to the ford, so that the viewer sees the danger coming while the Romans do not. For the beats plan-nacht and morgen-lockt. Chris on 30 Dec 2026, after the clip: he really likes it",
+      "episodes": [
+        "trebia"
+      ],
+      "facts": [
+        "trebia-mid-winter"
+      ],
+      "state": "open",
+      "issue": 842
+    },
+    {
+      "id": "what-the-general-could-see",
+      "what": "The map lights only the ground Flaminius could see from where he stood. The lab's test speaks for the mist, not the hills, as what hid the army. Chris on 30 Dec 2026, after the clip: build it. The effect itself is for Arts_Effects",
+      "episodes": [
+        "trasimenischer-see"
+      ],
+      "facts": [
+        "livy-mist-thicker-on-plain",
+        "goldsworthy-trasimene-site-unknown"
+      ],
+      "state": "open",
+      "issue": 803
     }
   ],
   "research": [
