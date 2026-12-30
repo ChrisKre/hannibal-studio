@@ -1,0 +1,8 @@
+{
+  "event": "morini-submit",
+  "hash": "20b01f386869f0dbf23c1e016c158dc2cc0871aef6ca57710014ec6b57c07857",
+  "verdict": "supported",
+  "reason": "4.38.1-2, the day after 4.37; guessed September is uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

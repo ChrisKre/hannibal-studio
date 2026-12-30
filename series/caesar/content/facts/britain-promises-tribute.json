@@ -1,0 +1,31 @@
+{
+  "claim": "Cassivellaunus gave up; Caesar demanded hostages, fixed what Britain was to pay Rome every year, forbade him to harm the Trinobantes and sailed back to Gaul with many captives, because he wanted to spend the winter there",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-5-22",
+      "words": "cum constituisset hiemare in continenti propter repentinos Galliae motus"
+    },
+    {
+      "source": "caesar-gallic-latin-5-22",
+      "words": "quid in annos singulos vectigalis populo Romano Britannia penderet constituit"
+    },
+    {
+      "source": "caesar-gallic-latin-5-22",
+      "words": "ne Mandubracio neu Trinobantibus noceat"
+    },
+    {
+      "source": "caesar-gallic-latin-5-23",
+      "words": "captivorum magnum numerum habebat"
+    },
+    {
+      "source": "caesar-gallic-latin-5-23",
+      "words": "omnesque incolumes naves perduxit"
+    }
+  ],
+  "status": "compared",
+  "hook": "A yearly sum is fixed, and the army goes home",
+  "compared": {
+    "hash": "1ca9470bb80f188940203ae8c51540687a50aec9534b71ed9fb0125c0bc981b0"
+  }
+}

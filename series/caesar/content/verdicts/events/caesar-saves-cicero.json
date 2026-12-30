@@ -1,0 +1,8 @@
+{
+  "event": "caesar-saves-cicero",
+  "hash": "115e6fe6ba0f96a4fc8f21c6a170eb97a99c786c489a98169f3bab2f62d0ec39",
+  "verdict": "supported",
+  "reason": "5.52 Caesar reaches Cicero the same day, praises him there; guessed 54 uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

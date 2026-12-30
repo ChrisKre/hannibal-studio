@@ -1,0 +1,31 @@
+{
+  "claim": "Caesar left the troops in the land of the Arverni to young Brutus, hurried to Vienna and rode with fresh cavalry day and night through the land of the Aedui to the Lingones, where two legions wintered; from there he called in all the others",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-9",
+      "words": "Brutum adulescentem his copiis praeficit"
+    },
+    {
+      "source": "caesar-gallic-latin-7-9",
+      "words": "Viennam pervenit"
+    },
+    {
+      "source": "caesar-gallic-latin-7-9",
+      "words": "neque diurno neque nocturno itinere intermisso per fines Aeduorum in Lingones contendit, ubi duae legiones hiemabant"
+    },
+    {
+      "source": "caesar-gallic-latin-7-9",
+      "words": "priusque omnes in unum locum cogit quam de eius adventu Arvernis nuntiari posset"
+    },
+    {
+      "source": "caesar-gallic-latin-7-8",
+      "words": "ad fines Arvernorum pervenit"
+    }
+  ],
+  "status": "compared",
+  "hook": "He is back with his legions before the Arverni can hear of it",
+  "compared": {
+    "hash": "152f5620b6361ee7ad1314615ee93e173019ae873245eac137628844d1435696"
+  }
+}

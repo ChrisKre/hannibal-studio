@@ -1,0 +1,27 @@
+{
+  "claim": "Hirtius tells openly that Labienus had tried to have Commius killed at a pretended talk: Volusenus seized his hand as agreed, but the centurion only wounded his head, and Commius is said to have sworn never to come before the eyes of a Roman again",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-8-23",
+      "words": "qui eum per simulationem colloqui curaret interficiendum"
+    },
+    {
+      "source": "caesar-gallic-latin-8-23",
+      "words": "manum Commi Volusenus arripuisset"
+    },
+    {
+      "source": "caesar-gallic-latin-8-23",
+      "words": "graviter tamen primo ictu gladio caput percussit"
+    },
+    {
+      "source": "caesar-gallic-latin-8-23",
+      "words": "numquam in conspectum cuiusquam Romani venire"
+    }
+  ],
+  "status": "compared",
+  "hook": "The handshake is the signal",
+  "compared": {
+    "hash": "93ed50f091b01b7a8402e5e6751c37b57e783d4906bd2fc008246503f200df2a"
+  }
+}

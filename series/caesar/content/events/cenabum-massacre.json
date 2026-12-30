@@ -1,0 +1,45 @@
+{
+  "title": "The Carnutes kill the Romans at Cenabum",
+  "facts": [
+    "gauls-meet-in-the-woods",
+    "carnutes-strike-at-cenabum",
+    "news-shouted-across-the-fields"
+  ],
+  "who": [
+    "carnutes"
+  ],
+  "where": {
+    "place": "cenabum",
+    "sure": "stated",
+    "from": [
+      "carnutes-strike-at-cenabum"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "52",
+      "to": "52",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "acco-dies"
+  ],
+  "changes": [
+    {
+      "area": "centre",
+      "holder": "gauls",
+      "kind": "ruled",
+      "facts": [
+        "carnutes-strike-at-cenabum"
+      ]
+    },
+    {
+      "place": "cenabum",
+      "holder": "gauls",
+      "facts": [
+        "carnutes-strike-at-cenabum"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "suessiones-surrender-noviodunum",
+  "hash": "0c618ac170d4a8d53ccb5ce5d52601c13a768ac5ef7d1a603d72df91af029ead",
+  "verdict": "supported",
+  "reason": "2.12 [2]-[5] gives failed assault, ditch, wall, unseen works and surrender; 2.13 [1] hostages, Galba's two sons and the weapons.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

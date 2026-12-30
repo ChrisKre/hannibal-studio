@@ -1,0 +1,8 @@
+{
+  "event": "aedui-leave-rome",
+  "hash": "ea1774c97b5447e80c3142b3903e657239cdaa0180573e40ff8f14155db561eb",
+  "verdict": "supported",
+  "reason": "7.55.1-7 places it at Noviodunum; guessed year is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

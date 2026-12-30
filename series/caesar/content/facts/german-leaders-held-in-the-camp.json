@@ -1,0 +1,23 @@
+{
+  "claim": "The next morning all the leaders and elders of the Germans came to Caesar’s camp to excuse the fight; he says he was glad they had put themselves in his hands, had them held and led his whole army against their people",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-4-13",
+      "words": "omnibus principibus maioribusque natu adhibitis, ad eum in castra venerunt"
+    },
+    {
+      "source": "caesar-gallic-latin-4-13",
+      "words": "sui purgandi causa"
+    },
+    {
+      "source": "caesar-gallic-latin-4-13",
+      "words": "Quos sibi Caesar oblatos gavisus illos retineri iussit; ipse omnes copias castris eduxit"
+    }
+  ],
+  "status": "compared",
+  "hook": "They come to excuse themselves and are held",
+  "compared": {
+    "hash": "e0c5e8edaeae67f74e6da5760fcb7c3cc3dfcb6f8aefc47fa7b9d21310346112"
+  }
+}

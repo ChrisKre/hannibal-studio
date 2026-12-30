@@ -1,0 +1,56 @@
+{
+  "title": "The sea battle against the Veneti",
+  "facts": [
+    "hooks-cut-the-ropes",
+    "wind-drops-on-the-veneti",
+    "army-watches-the-sea-battle",
+    "veneti-council-killed",
+    "goldsworthy-not-all-veneti-sold"
+  ],
+  "who": [
+    "decimus-brutus",
+    "caesar",
+    "veneti"
+  ],
+  "where": {
+    "place": "veneti-sea-battle",
+    "sure": "stated",
+    "from": [
+      "hooks-cut-the-ropes"
+    ]
+  },
+  "there": [
+    {
+      "who": "decimus-brutus",
+      "from": [
+        "hooks-cut-the-ropes"
+      ]
+    },
+    {
+      "who": "caesar",
+      "from": [
+        "army-watches-the-sea-battle"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "56",
+      "to": "56",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "army-splits-up"
+  ],
+  "changes": [
+    {
+      "area": "aremorica",
+      "holder": "rome",
+      "kind": "ruled",
+      "facts": [
+        "veneti-council-killed"
+      ]
+    }
+  ]
+}

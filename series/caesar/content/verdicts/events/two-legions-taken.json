@@ -1,0 +1,8 @@
+{
+  "event": "two-legions-taken",
+  "hash": "8d00ff7fee362d66aa8ab8b54c41dad094a5956b95ddd511d28f42f024ce65fb",
+  "verdict": "supported",
+  "reason": "8.54.1-3 and 8.55.1 give the event; guessed year 50 is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

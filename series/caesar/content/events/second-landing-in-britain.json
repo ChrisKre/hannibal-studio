@@ -1,0 +1,37 @@
+{
+  "title": "The second landing in Britain",
+  "facts": [
+    "more-than-800-ships",
+    "storm-breaks-forty-ships"
+  ],
+  "who": [
+    "caesar",
+    "britons"
+  ],
+  "where": {
+    "place": "landing-in-britain",
+    "sure": "guessed",
+    "from": [
+      "more-than-800-ships",
+      "landmark-landing-near-walmer-and-deal"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "more-than-800-ships"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "54-07",
+      "to": "54-07",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "dumnorix-dies"
+  ]
+}

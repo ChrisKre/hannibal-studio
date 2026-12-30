@@ -1,0 +1,8 @@
+{
+  "event": "caesar-winters-at-bibracte",
+  "hash": "e516269237b397417b520fdaecd5bb90f8c19f3905f9a03b897ed62ff9977275",
+  "verdict": "supported",
+  "reason": "7.90 [1], [7] and 8.2 [1] give Aedui, Bibracte, Caesar; guessed year uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

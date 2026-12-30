@@ -1,0 +1,10 @@
+{
+  "kind": "place",
+  "name": "the battlefield on the Sabis",
+  "names": {
+    "caesar": "flumen Sabis"
+  },
+  "facts": [
+    "landmark-sabis-is-the-sambre"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "title": "The battle against Ariovistus",
+  "facts": [
+    "ariovistus-cuts-off-the-grain",
+    "women-say-wait-for-the-new-moon",
+    "landmark-new-moon-of-september-58",
+    "battle-against-ariovistus",
+    "ariovistus-escapes-in-a-boat",
+    "plutarch-80000-dead-germans"
+  ],
+  "who": [
+    "caesar",
+    "ariovistus",
+    "publius-crassus"
+  ],
+  "where": {
+    "place": "ariovistus-battlefield",
+    "sure": "stated",
+    "from": [
+      "battle-against-ariovistus",
+      "landmark-ariovistus-near-belfort"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "battle-against-ariovistus"
+      ]
+    },
+    {
+      "who": "ariovistus",
+      "from": [
+        "ariovistus-cuts-off-the-grain",
+        "ariovistus-escapes-in-a-boat"
+      ]
+    },
+    {
+      "who": "publius-crassus",
+      "from": [
+        "battle-against-ariovistus"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "58-09",
+      "to": "58-09",
+      "sure": "guessed"
+    },
+    "from": [
+      "women-say-wait-for-the-new-moon",
+      "landmark-new-moon-of-september-58"
+    ]
+  },
+  "after": [
+    "talk-with-ariovistus"
+  ]
+}

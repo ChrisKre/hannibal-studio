@@ -1,5 +1,5 @@
 {
-  "about": "What belongs to the Caesar series alone (docs/features/shared-studio/README.md). `colours` of a side: `of` says whose colours of data/block-style.json it takes, `stripe` whose colour runs through them in stripes. The Aedui are Gauls too, so they keep the blue and get Rome's red in stripes: the look of the storyboard of Die Auswanderer. No source gives any people a colour. `leaders`: who can lead an army on the map, whose side they are on and the letter on their cloth (python3 scratch/blocks/portrait.py --series caesar paints it).",
+  "about": "What belongs to the Caesar series alone (docs/features/shared-studio/README.md). `colours` of a side: `of` says whose colours of data/block-style.json it takes, `stripe` whose colour runs through them in stripes. The Aedui are Gauls too, so they keep the blue and get Rome's red in stripes: the look of the storyboard of Die Auswanderer. `gauls` are all the other peoples of Gaul, `germans` those from beyond the Rhine: their green is borrowed so that they are not taken for Gauls. No source gives any people a colour. `leaders`: who can lead an army on the map, whose side they are on and the letter on their cloth (python3 scratch/blocks/portrait.py --series caesar paints it).",
   "id": "caesar",
   "title": "Caesar",
   "pages": "https://claude.ai/artifact/BXRDJu4yThH4QgKJgv7yXu",
@@ -7,7 +7,9 @@
   "sides": [
     { "id": "rome", "foot": "block.legion", "men": "legionary", "camp": "square", "sign": "eagle" },
     { "id": "helvetii", "foot": "block.gauls", "men": "swordsman", "camp": "palisade", "sign": "boar", "colours": { "of": "gauls" } },
-    { "id": "aedui", "foot": "block.gauls", "men": "swordsman", "camp": "palisade", "sign": "boar", "colours": { "of": "gauls", "stripe": "rome" } }
+    { "id": "aedui", "foot": "block.gauls", "men": "swordsman", "camp": "palisade", "sign": "boar", "colours": { "of": "gauls", "stripe": "rome" } },
+    { "id": "gauls", "foot": "block.gauls", "men": "swordsman", "camp": "palisade", "sign": "boar" },
+    { "id": "germans", "foot": "block.gauls", "men": "swordsman", "camp": "palisade", "sign": "boar", "colours": { "of": "carthage" } }
   ],
   "others_look_like": "gauls",
   "leaders": {
@@ -16,7 +18,24 @@
     "orgetorix": { "name": "Orgetorix", "side": "helvetii", "letter": "O" },
     "divico": { "name": "Divico", "side": "helvetii", "letter": "Dv" },
     "dumnorix": { "name": "Dumnorix", "side": "aedui", "letter": "Du" },
-    "diviciacus": { "name": "Diviciacus", "side": "aedui", "letter": "Di" }
+    "diviciacus": { "name": "Diviciacus", "side": "aedui", "letter": "Di" },
+    "publius-crassus": { "name": "Publius Crassus", "side": "rome", "letter": "PC" },
+    "galba": { "name": "Galba", "side": "rome", "letter": "G" },
+    "sabinus": { "name": "Sabinus", "side": "rome", "letter": "S" },
+    "cotta": { "name": "Cotta", "side": "rome", "letter": "Co" },
+    "quintus-cicero": { "name": "Quintus Cicero", "side": "rome", "letter": "QC" },
+    "decimus-brutus": { "name": "Decimus Brutus", "side": "rome", "letter": "DB" },
+    "pompey": { "name": "Pompeius", "side": "rome", "letter": "P" },
+    "marcus-crassus": { "name": "Marcus Crassus", "side": "rome", "letter": "MC" },
+    "ariovistus": { "name": "Ariovist", "side": "germans", "letter": "A" },
+    "ambiorix": { "name": "Ambiorix", "side": "gauls", "letter": "Am" },
+    "indutiomarus": { "name": "Indutiomarus", "side": "gauls", "letter": "I" },
+    "acco": { "name": "Acco", "side": "gauls", "letter": "Ac" },
+    "vercingetorix": { "name": "Vercingetorix", "side": "gauls", "letter": "V" },
+    "vercassivellaunus": { "name": "Vercassivellaunus", "side": "gauls", "letter": "Vc" },
+    "camulogenus": { "name": "Camulogenus", "side": "gauls", "letter": "Ca" },
+    "lucterius": { "name": "Lucterius", "side": "gauls", "letter": "Lu" },
+    "drappes": { "name": "Drappes", "side": "gauls", "letter": "Dr" }
   },
   "realms": ["gauls", "rome"],
   "may_own": {
@@ -36,10 +55,10 @@
   },
   "cities": [{ "id": "rome", "rank": 1, "reach": 18 }],
   "german": {
-    "sides": { "rome": "Römer", "helvetii": "Helvetier", "aedui": "Häduer" },
+    "sides": { "rome": "Römer", "helvetii": "Helvetier", "aedui": "Häduer", "gauls": "Gallier", "germans": "Germanen" },
     "whose": { "caesar": "Caesars", "labienus": "des Labienus", "helvetii": "der Helvetier", "aedui": "der Häduer", "dumnorix": "des Dumnorix" },
-    "people": { "caesar": "Caesar", "labienus": "Labienus", "orgetorix": "Orgetorix", "divico": "Divico", "dumnorix": "Dumnorix", "diviciacus": "Diviciacus" },
+    "people": { "caesar": "Caesar", "labienus": "Labienus", "orgetorix": "Orgetorix", "divico": "Divico", "dumnorix": "Dumnorix", "diviciacus": "Diviciacus", "publius-crassus": "Publius Crassus", "galba": "Galba", "sabinus": "Sabinus", "cotta": "Cotta", "quintus-cicero": "Quintus Cicero", "decimus-brutus": "Decimus Brutus", "pompey": "Pompeius", "marcus-crassus": "Marcus Crassus", "ariovistus": "Ariovist", "ambiorix": "Ambiorix", "indutiomarus": "Indutiomarus", "acco": "Acco", "vercingetorix": "Vercingetorix", "vercassivellaunus": "Vercassivellaunus", "camulogenus": "Camulogenus", "lucterius": "Lucterius", "drappes": "Drappes" },
     "pieces": { "block.foot": "Fußvolk", "block.light": "Leichtes Fußvolk", "block.slingers": "Schleuderer", "block.horse": "Reiter", "block.legion": "Legionäre", "block.gauls": "Gallisches Fußvolk" },
-    "on_the_map": { "rome": "Rom", "geneva": "Genf", "caesar": "Caesar", "labienus": "Labienus", "considius": "Considius" }
+    "on_the_map": { "rome": "Rom", "gauls": "Freie Gallier", "geneva": "Genf", "caesar": "Caesar", "labienus": "Labienus", "considius": "Considius" }
   }
 }

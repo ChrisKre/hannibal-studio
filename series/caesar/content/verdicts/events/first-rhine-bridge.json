@@ -1,0 +1,8 @@
+{
+  "event": "first-rhine-bridge",
+  "hash": "a20e1c8fb236d9920ea5732b353d09bc1dcc3accbb5a36ecd6c932993faccad4",
+  "verdict": "supported",
+  "reason": "4.17-18 give bridge, crossing and Caesar; year guessed, uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

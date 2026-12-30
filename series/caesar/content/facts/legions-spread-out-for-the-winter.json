@@ -1,0 +1,23 @@
+{
+  "claim": "After a dry summer grain was short in Gaul; after a council at Samarobriva Caesar therefore had to spread his legions over many peoples for the winter instead of keeping them together",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-5-24",
+      "words": "concilioque Gallorum Samarobrivae peracto"
+    },
+    {
+      "source": "caesar-gallic-latin-5-24",
+      "words": "frumentum in Gallia propter siccitates angustius provenerat"
+    },
+    {
+      "source": "caesar-gallic-latin-5-24",
+      "words": "legionesque in plures civitates distribuere"
+    }
+  ],
+  "status": "compared",
+  "hook": "A bad harvest pulls the army apart",
+  "compared": {
+    "hash": "beecdf9c7bcc329548e02ef7a965de96c4839397a1f541adb8b6c2b6ed6081db"
+  }
+}

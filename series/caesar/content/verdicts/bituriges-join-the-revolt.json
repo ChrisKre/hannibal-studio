@@ -1,0 +1,8 @@
+{
+  "fact": "bituriges-join-the-revolt",
+  "hash": "c6beea831cc6f6398de7b68241668fc3c5a89995f056f0b706f8b4a7c409a99a",
+  "verdict": "supported",
+  "reason": "7.5.1-7 says every step, including the halt at the Loire.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

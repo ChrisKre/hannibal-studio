@@ -1,0 +1,23 @@
+{
+  "claim": "Caesar passes on what the Remi told him of the men each people had promised for the war: 60,000 from the Bellovaci, 50,000 each from the Suessiones and the Nervii, and smaller numbers from the rest",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-2-4",
+      "words": "De numero eorum omnia se habere explorata Remi dicebant"
+    },
+    {
+      "source": "caesar-gallic-latin-2-4",
+      "words": "pollicitos ex eo numero electa milia LX"
+    },
+    {
+      "source": "caesar-gallic-latin-2-4",
+      "words": "polliceri milia armata L; totidem Nervios"
+    }
+  ],
+  "status": "compared",
+  "hook": "The size of the enemy army comes from the mouth of his neighbours",
+  "compared": {
+    "hash": "a4297545190d84d9dc3dab23912beda29dc4796bbdc34c32b3975923ecd0cc63"
+  }
+}

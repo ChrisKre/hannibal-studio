@@ -1,0 +1,31 @@
+{
+  "claim": "Vercingetorix, a young Arvernian whose father had been killed because he wanted to be king, was thrown out of Gergovia by his uncle and other leaders; he gathered men in the countryside, drove out his opponents and was called king by his own",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-4",
+      "words": "ab civitate erat interfectus"
+    },
+    {
+      "source": "caesar-gallic-latin-7-4",
+      "words": "Prohibetur ab Gobannitione, patruo suo, reliquisque principibus"
+    },
+    {
+      "source": "caesar-gallic-latin-7-4",
+      "words": "expellitur ex oppido Gergovia"
+    },
+    {
+      "source": "caesar-gallic-latin-7-4",
+      "words": "adversarios suos a quibus paulo ante erat eiectus expellit ex civitate"
+    },
+    {
+      "source": "caesar-gallic-latin-7-4",
+      "words": "Rex ab suis appellatur"
+    }
+  ],
+  "status": "compared",
+  "hook": "The town throws him out, and he comes back with an army",
+  "compared": {
+    "hash": "5ade57811fef726f1eb38f21381ed398496b6ecc18545ea47c2288f651c8d688"
+  }
+}

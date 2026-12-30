@@ -1,0 +1,23 @@
+{
+  "claim": "Indutiomarus of the Treveri rode up to the camp of Labienus day after day; one evening, when his men were scattered, Labienus let all his cavalry out with orders to go for him alone, and he was killed in a ford and his head brought to the camp",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-5-57",
+      "words": "prope cotidie cum omni equitatu Indutiomarus sub castris eius vagabatur"
+    },
+    {
+      "source": "caesar-gallic-latin-5-58",
+      "words": "unum omnes peterent Indutiomarum"
+    },
+    {
+      "source": "caesar-gallic-latin-5-58",
+      "words": "in ipso fluminis vado deprehensus Indutiomarus interficitur, caputque eius refertur in castra"
+    }
+  ],
+  "status": "compared",
+  "hook": "A whole cavalry has one target",
+  "compared": {
+    "hash": "cd136d67fb5074c5f2c13fc0db40567610e9a3dddcb311e44c3b527fee201fa1"
+  }
+}

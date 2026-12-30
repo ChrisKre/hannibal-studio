@@ -1,0 +1,27 @@
+{
+  "claim": "Caesar shut Vercingetorix in at Alesia with a line of eleven miles and 23 forts; when it was done he built a second line of fourteen miles facing outwards, against the army that was to come and help the town",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-69",
+      "words": "XI milia passuum tenebat"
+    },
+    {
+      "source": "caesar-gallic-latin-7-69",
+      "words": "castella viginti tria facta"
+    },
+    {
+      "source": "caesar-gallic-latin-7-74",
+      "words": "quattuordecim milia passuum complexus pares eiusdem generis munitiones, diversas ab his, contra exteriorem hostem perfecit"
+    },
+    {
+      "source": "caesar-gallic-latin-7-71",
+      "words": "His rationibus auxilia Galliae exspectare et bellum parat administrare"
+    }
+  ],
+  "status": "compared",
+  "hook": "The besieger locks himself in",
+  "compared": {
+    "hash": "173e9374fb3bddd3ca6ce6a6e421c6c808b46057b26c4fbcaa5245cee2228a29"
+  }
+}

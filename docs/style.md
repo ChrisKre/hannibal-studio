@@ -10,11 +10,11 @@ Each row says where it stands:
 
 ## The target
 
-**Decided** (owner, 30 December 2026, [decisions](decisions.md#the-look)): this is where the picture of every war series is going. **It is not built yet**: the studio still draws what the rest of this page describes, and the workshops of [#773](https://github.com/ChrisKre/hannibal-studio/issues/773) lead there.
+**Decided** (owner, 30 December 2026, [decisions](decisions.md#the-look)): this is where the picture of every war series is going, one workshop after the other ([#773](https://github.com/ChrisKre/hannibal-studio/issues/773)). **The light is built and is the default** in every war series, Hannibal and Caesar alike: no scene and no series has to set anything ([Light](#light)). Still to come: ground and trees, river, smoke and fire, signs, cities and camps as in this picture.
 
 ![The target: low warm sun on the fight at the Rhône, long shadows, dark land around it, one column of smoke](style/target.jpg)
 
-A trial of the renderer drew it from the Rhône scene, second 351; the three signs were added for the trial. Still weak in it: the elephants in the dark, and the blue of the Gauls, which the warm light turns grey. The trial's code is in commit `52afba4e`, a starting point for the workshops.
+A trial of the renderer drew it from the Rhône scene, second 351; the three signs were added for the trial. The trial's code is in commit `52afba4e`, a starting point for the workshops to come.
 
 ## The block style
 
@@ -29,12 +29,14 @@ A trial of the renderer drew it from the Rhône scene, second 351; the three sig
 
 ![The campaign map: realms, cities and the army at the decided sizes](style/map-wide.jpg)
 ![The same map closer: roads, villages, ships, the army on the road](style/map-near.jpg)
-![Close ground: the Rhône crossing from its real scene file](features/renderer/evidence/trial-crossing.jpg)
+![Close ground in the low sun: the fight at the Rhône, from the film's own scene file](style/crossing.jpg)
 ![A siege: Saguntum](style/siege.jpg)
+
+Only the picture of the close ground and the [four lights](#light) show today's light. The others on this page are older: they hold for shapes, sizes and colours.
 
 ### Ink plus depth
 
-**Decided** (owner, 26 December 2026: "ink + depth! That's it!"): how the surface of everything is finished. It replaces the first finish of the block style, which the Rhône crossing above still shows. The owner said yes to the reference pictures on this page the same evening ("Yes, this is the look"). The kit draws them; the numbers are under `finish` in `data/block-style.json`. The studio draws it too, except stones on walls ([how](features/renderer/README.md), [the steps](features/renderer/proposal.md)).
+**Decided** (owner, 26 December 2026: "ink + depth! That's it!"): how the surface of everything is finished. It replaces the first finish of the block style. The owner said yes to the reference pictures on this page the same evening ("Yes, this is the look"). The kit draws them; the numbers are under `finish` in `data/block-style.json`. The studio draws it too, except stones on walls ([how](features/renderer/README.md), [the steps](features/renderer/proposal.md)).
 
 | Part | Finish |
 |---|---|
@@ -47,7 +49,6 @@ A trial of the renderer drew it from the Rhône scene, second 351; the three sig
 | Blocks, marks, sizes, colours, camera, dark mood | Unchanged |
 
 ![Mountains: snow, rock and grass on the measured heights](style/mountains.jpg)
-![Day, evening, golden hour and night on the same wood](style/lights.jpg)
 ![Fire and smoke: Saguntum falls](style/fire.jpg)
 ![Camps close up, whole and burning: an uneven palisade for Carthage and the Gauls, a square with ditch and streets for Rome](style/camp.jpg)
 
@@ -126,7 +127,6 @@ Not decided by the owner. The recommendations are the agent's; nothing here is a
 | Question | Recommendation |
 |---|---|
 | How do elephants look among small men? | As small animals with a driver, on land, on a raft and in the river: drawn so in the nine-scene Rhône film (29 December), because troops there are small men throughout. Blocks with tusks stay in films drawn with blocks |
-| Does the [ladder of four lights](#light) stay? | Keep it: the trial already draws day, evening, golden hour and night |
 | Do the hatched fields stay? | Drop them: they are flat paint and compete with the ink edges |
 | How much do units grow when the camera comes near? | The renderer draws a unit 4 % of the picture's width up to 6 km across and 2 % from 18 km, evenly in between: a proposal (`close` in `data/block-style.json`) |
 | How are the characters drawn, in the portrait square and in adventure scenes? | **Open again** (owner, 26 Dec: he wants to try more styles, "something anime looking"). Since then a picture tool draws them after a sheet he chose, "not bad as a start" ([how](features/adventure-scenes/README.md#how-a-character-is-made)); the look of each person waits for his yes. Hannibal's and the elder Scipio's pieces on the map are made from those pictures ("good for now", 27 Dec). Worked on in [#446](https://github.com/ChrisKre/hannibal-studio/issues/446) |
@@ -138,27 +138,34 @@ The look has two levels (decided). The **house style** is the same in every camp
 
 | House style, shared | Campaign theme, set once per campaign |
 |---|---|
-| Kinds of pieces and what each means | Light: the ladder's sun positions and colour grade, the night colour |
-| Marks on the blocks and how units move | Palette: ground, rock, woods, rivers, the sides' colours |
-| Dates, source cards, tags, time track | Material of blocks and captions |
-| Effects and camera rules | Lettering |
-| Layout sizes and margins | Ornament: portrait frame |
+| Light: the low sun, the four lights, night, weather | Palette: ground, rock, woods, rivers, the sides' colours |
+| Kinds of pieces and what each means | Material of blocks and captions |
+| Marks on the blocks and how units move | Lettering |
+| Dates, source cards, tags, time track | Ornament: portrait frame |
+| Effects and camera rules | |
+| Layout sizes and margins | |
 
 ## Light
 
-Open whether it stays; recommended to stay, and the kit draws it.
+**Low sun: decided** (owner, 30 December 2026: "I want this to be used from now on (Caesar and Hannibal project)"). The sun stands low in every hour, shadows are long, and the middle of the picture lies in the sun while clouds shade the land around it. So the eye lands on the story first. On the campaign map and among mountains the sun stands a little higher and the shade is weaker, or it would cover the story.
 
-Decided: a theme has a **ladder of four lights**, and a scene's time track picks the rung. Evening is the default when a scene names no time. The light follows the hour the script names and moves continuously when time is fast-forwarded ([#146](https://github.com/ChrisKre/hannibal-studio/issues/146)). Each hour names its fact or is marked as an assumption; the time plate shows in the preview and is hidden in the film.
+Decided: there is a **ladder of four lights**, and a scene's time track picks the rung. Evening is the default when a scene names no time. The light follows the hour the script names and moves continuously when time is fast-forwarded ([#146](https://github.com/ChrisKre/hannibal-studio/issues/146)). Each hour names its fact or is marked as an assumption; the time plate shows in the preview and is hidden in the film.
 
 | Light | Use |
 |---|---|
-| Day | Plain explaining |
-| Evening (default) | Most scenes |
-| Golden hour | Key moments |
-| Night | Where a fact gives night |
+| Day | Warm, low sun. Plain explaining, most battles |
+| Evening (default) | Lower and redder, darker land |
+| Golden hour | The strongest sun. Key moments |
+| Night | Moonlight: dark, but every side stays readable. Water is dark. **Fire is the only warm light** and lights the land, men and smoke round it. Where a fact gives night |
 | Burning (evening with fire, sieges) | Proposal |
 
-The numbers are proposals, in `data/block-style.json`.
+![Day, evening, golden hour and night on the same wood](style/lights.jpg)
+
+**Weather** lies over any hour: a grey sky, rain, storm, snow, mist ([how](features/effects/README.md#weather)). It names its fact, like the hour.
+
+**The sides keep their colours in every light:** men, border blocks and cities stand in whiter light than the land, because a yellow sun turns blue grey.
+
+The numbers are in `data/block-style.json`, under `lights` and `air`, once for all series. The kit for sketches takes the sun from there too, but has no shade of clouds, no weather and no lamps.
 
 ## Lettering
 

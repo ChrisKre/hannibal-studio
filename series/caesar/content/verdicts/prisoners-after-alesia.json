@@ -1,0 +1,8 @@
+{
+  "fact": "prisoners-after-alesia",
+  "hash": "4074ea52de23865c90ac6834c9d2cc965410eb85e39d627a04b1765b3982197b",
+  "verdict": "supported",
+  "reason": "7.89 [5], 7.90 [1]-[7], 8.2 [1]: prisoners, 20,000 returned, Bibracte, \"pridie Kal. Ianuarias\".",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

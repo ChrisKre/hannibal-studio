@@ -1,0 +1,27 @@
+{
+  "claim": "Labienus let the Treveri hear that he would withdraw, and broke camp with noise like a man in flight; when they had crossed the river to catch him, his men turned round and beat them, and a few days later the people submitted",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-6-7",
+      "words": "fugae similem profectionem effecit"
+    },
+    {
+      "source": "caesar-gallic-latin-6-8",
+      "words": "ut omnes citra flumen eliceret"
+    },
+    {
+      "source": "caesar-gallic-latin-6-8",
+      "words": "primo concursu in fugam coniecti proximas silvas petierunt"
+    },
+    {
+      "source": "caesar-gallic-latin-6-8",
+      "words": "paucis post diebus civitatem recepit"
+    }
+  ],
+  "status": "compared",
+  "hook": "He flees so loudly that they must follow",
+  "compared": {
+    "hash": "526a004ff96f2dea3f354217273f1737c06f40dd6b09e8cdf164a8e2f5fc2e1e"
+  }
+}

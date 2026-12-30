@@ -1,0 +1,31 @@
+{
+  "claim": "Caesar camped on the Aisne, with a marsh between him and the Belgae, and neither side would cross it first; when the Belgae tried to ford the river behind his camp, his horsemen, archers and slingers drove them back with heavy loss",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-2-5",
+      "words": "flumen Axonam, quod est in extremis Remorum finibus, exercitum traducere maturavit atque ibi castra posuit"
+    },
+    {
+      "source": "caesar-gallic-latin-2-9",
+      "words": "Palus erat non magna inter nostrum atque hostium exercitum"
+    },
+    {
+      "source": "caesar-gallic-latin-2-9",
+      "words": "neutri transeundi initium faciunt"
+    },
+    {
+      "source": "caesar-gallic-latin-2-10",
+      "words": "omnem equitatum et levis armaturae Numidas, funditores sagittariosque pontem traducit"
+    },
+    {
+      "source": "caesar-gallic-latin-2-10",
+      "words": "magnum eorum numerum occiderunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "Two armies wait for the other to make the mistake",
+  "compared": {
+    "hash": "53fb4edb84e31063a911ac1da756eb548985682b826ad75ed2d9d8b60411a54f"
+  }
+}

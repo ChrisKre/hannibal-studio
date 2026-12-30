@@ -1,0 +1,22 @@
+{
+  "title": "Caesar slips across the Allier",
+  "facts": [
+    "caesar-divides-the-army",
+    "bridge-behind-vercingetorix"
+  ],
+  "who": [
+    "caesar",
+    "vercingetorix",
+    "labienus"
+  ],
+  "when": {
+    "date": {
+      "from": "52",
+      "to": "52",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "siege-of-avaricum"
+  ]
+}

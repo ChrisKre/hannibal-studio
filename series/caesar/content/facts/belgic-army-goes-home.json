@@ -1,0 +1,35 @@
+{
+  "claim": "Short of grain, and hearing that the Aedui were near the land of the Bellovaci, the Belgae decided to go home, each people to its own land; they left at night in such disorder that it looked like flight, and Labienus and the cavalry killed many of them on the way",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-2-10",
+      "words": "ipsos res frumentaria deficere coepit"
+    },
+    {
+      "source": "caesar-gallic-latin-2-10",
+      "words": "optimum esse domum suam quemque reverti"
+    },
+    {
+      "source": "caesar-gallic-latin-2-10",
+      "words": "Diviciacum atque Haeduos finibus Bellovacorum adpropinquare cognoverant"
+    },
+    {
+      "source": "caesar-gallic-latin-2-11",
+      "words": "fecerunt ut consimilis fugae profectio videretur"
+    },
+    {
+      "source": "caesar-gallic-latin-2-11",
+      "words": "T. Labienum legatum cum legionibus tribus subsequi iussit"
+    },
+    {
+      "source": "caesar-gallic-latin-2-11",
+      "words": "magnam multitudinem eorum fugientium conciderunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "The great army breaks up without a great battle",
+  "compared": {
+    "hash": "1f3e9f178c236469c225ebc0d740185be603f4c77346bd484e8cfba10ba148e9"
+  }
+}

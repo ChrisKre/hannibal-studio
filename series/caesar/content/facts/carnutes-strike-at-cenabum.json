@@ -1,0 +1,27 @@
+{
+  "claim": "The Carnutes offered to begin the war; on the agreed day they rushed to Cenabum and killed the Romans who traded there, among them Gaius Fufius Cita, who ran the grain supply for Caesar",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-2",
+      "words": "principesque ex omnibus bellum facturos pollicentur"
+    },
+    {
+      "source": "caesar-gallic-latin-7-3",
+      "words": "Cenabum signo dato concurrunt civesque Romanos, qui negotiandi causa ibi constiterant"
+    },
+    {
+      "source": "caesar-gallic-latin-7-3",
+      "words": "Gaium Fufium Citam"
+    },
+    {
+      "source": "caesar-gallic-latin-7-3",
+      "words": "interficiunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "The first blow falls on traders",
+  "compared": {
+    "hash": "80a31cb4e97f647bdc531d5183a78b1bc0522f05014ce0be92baa0ed3df12464"
+  }
+}

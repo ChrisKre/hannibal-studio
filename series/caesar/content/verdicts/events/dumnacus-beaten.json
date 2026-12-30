@@ -1,0 +1,8 @@
+{
+  "event": "dumnacus-beaten",
+  "hash": "e751775b8ac0c98d00ae45a1abf5de6575f1b293bb0c052b7af699ddc3a80dee",
+  "verdict": "supported",
+  "reason": "8.27.5, 8.29.4 and 8.31.4 give defeat and submissions; guessed 51 uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

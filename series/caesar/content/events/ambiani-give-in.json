@@ -1,0 +1,47 @@
+{
+  "title": "The Ambiani surrender",
+  "facts": [
+    "ambiani-surrender"
+  ],
+  "who": [
+    "caesar",
+    "ambiani"
+  ],
+  "where": {
+    "place": "land-of-the-ambiani",
+    "sure": "stated",
+    "from": [
+      "ambiani-surrender"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "ambiani-surrender"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "57",
+      "to": "57",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "bellovaci-give-in"
+  ],
+  "changes": [
+    {
+      "area": "belgae",
+      "holder": "rome",
+      "kind": "ruled",
+      "facts": [
+        "suessiones-surrender-noviodunum",
+        "bellovaci-surrender",
+        "ambiani-surrender"
+      ]
+    }
+  ]
+}

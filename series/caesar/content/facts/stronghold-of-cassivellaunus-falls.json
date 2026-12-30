@@ -1,0 +1,35 @@
+{
+  "claim": "The Trinobantes and five more peoples went over to Caesar, and he learned where the stronghold of Cassivellaunus lay between woods and swamps; the legions attacked it from two sides and took it with a great herd of cattle",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-5-20",
+      "words": "Trinobantes"
+    },
+    {
+      "source": "caesar-gallic-latin-5-20",
+      "words": "legatos ad Caesarem mittunt pollicenturque sese ei dedituros"
+    },
+    {
+      "source": "caesar-gallic-latin-5-21",
+      "words": "Cenimagni, Segontiaci, Ancalites, Bibroci, Cassi legationibus missis sese Caesari dedunt"
+    },
+    {
+      "source": "caesar-gallic-latin-5-21",
+      "words": "non longe ex eo loco oppidum Cassivellauni abesse silvis paludibusque munitum"
+    },
+    {
+      "source": "caesar-gallic-latin-5-21",
+      "words": "duabus ex partibus oppugnare contendit"
+    },
+    {
+      "source": "caesar-gallic-latin-5-21",
+      "words": "Magnus ibi numerus pecoris repertus"
+    }
+  ],
+  "status": "compared",
+  "hook": "His neighbours change sides",
+  "compared": {
+    "hash": "8f37e574d725083245dbc14a72ce18d470b91299eff28b1fffb577ea28c4c099"
+  }
+}

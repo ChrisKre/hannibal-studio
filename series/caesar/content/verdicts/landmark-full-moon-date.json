@@ -1,0 +1,8 @@
+{
+  "fact": "landmark-full-moon-date",
+  "hash": "21cc839fd5a4e0698ec9b889b535fd69f2f10bde488ca984639c99da504cf777",
+  "verdict": "supported",
+  "reason": "p127, note 4.29a, calls the date precise and gives 30/31 August in the solar calendar.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

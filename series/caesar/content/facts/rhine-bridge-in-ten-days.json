@@ -1,0 +1,23 @@
+{
+  "claim": "Caesar found it neither safe nor worthy of himself and Rome to cross the Rhine in boats; within ten days of the first timber being brought up a bridge stood, and the army crossed",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-4-16",
+      "words": "Navium magnam copiam ad transportandum exercitum pollicebantur"
+    },
+    {
+      "source": "caesar-gallic-latin-4-17",
+      "words": "navibus transire neque satis tutum esse arbitrabatur neque suae neque populi Romani dignitatis esse statuebat"
+    },
+    {
+      "source": "caesar-gallic-latin-4-18",
+      "words": "Diebus X, quibus materia coepta erat comportari, omni opere effecto exercitus traducitur"
+    }
+  ],
+  "status": "compared",
+  "hook": "The Ubii offer him ships, he builds a bridge instead",
+  "compared": {
+    "hash": "b2ce5ef325f292a3c67675a194b6d5f0a9e2087ad9cff900572df7f472920055"
+  }
+}

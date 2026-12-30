@@ -1,0 +1,10 @@
+{
+  "kind": "place",
+  "name": "Caesar’s landing place in Britain",
+  "names": {
+    "caesar": "apertum ac planum litus"
+  },
+  "facts": [
+    "landmark-landing-near-walmer-and-deal"
+  ]
+}

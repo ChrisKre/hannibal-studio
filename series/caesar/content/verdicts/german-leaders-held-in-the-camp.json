@@ -1,0 +1,8 @@
+{
+  "fact": "german-leaders-held-in-the-camp",
+  "hash": "9cd65046afe430b90d18fd498f5139ba08ac56016c0273cdd18cbbd12250314d",
+  "verdict": "supported",
+  "reason": "4.13.4-6 says every part.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

@@ -1,0 +1,8 @@
+{
+  "event": "sabinus-beats-viridovix",
+  "hash": "44fabb3ea12bb7b367b2dc5704dc38af09c0dac45676328ee474b6893e73e900",
+  "verdict": "supported",
+  "reason": "3.17.1, 3.17.5 and 3.19 give camp and Sabinus; Viridovix is not put there.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

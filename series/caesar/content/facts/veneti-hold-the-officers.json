@@ -1,0 +1,27 @@
+{
+  "claim": "The Veneti, whose many ships made them the leading people of the ocean coast, held back two Roman officers who had come for grain, hoping to get their hostages back from Crassus; their neighbours did the same with two more",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-3-7",
+      "words": "praefectos tribunosque militum complures in finitimas civitates frumenti causa dimisit"
+    },
+    {
+      "source": "caesar-gallic-latin-3-8",
+      "words": "quod et naves habent Veneti plurimas"
+    },
+    {
+      "source": "caesar-gallic-latin-3-8",
+      "words": "initium retinendi Silii atque Velanii, quod per eos suos se obsides, quos Crasso dedissent, recuperaturos existimabant"
+    },
+    {
+      "source": "caesar-gallic-latin-3-8",
+      "words": "Trebium Terrasidiumque retinent"
+    }
+  ],
+  "status": "compared",
+  "hook": "Hostages against hostages",
+  "compared": {
+    "hash": "7296c2a0709648b8bd8d0e4ba8c2ea4602f7d3fce8839987f7b492f9dc59dc98"
+  }
+}

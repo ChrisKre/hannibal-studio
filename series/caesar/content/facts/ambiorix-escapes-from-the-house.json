@@ -1,0 +1,27 @@
+{
+  "claim": "The cavalry of Basilus came upon Ambiorix by surprise at a house in the woods with only a few riders; his companions held them off in the narrow space until one of them put him on a horse and the forest hid him",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-6-30",
+      "words": "quo in loco cum paucis equitibus esse dicebatur"
+    },
+    {
+      "source": "caesar-gallic-latin-6-30",
+      "words": "in ipsum incautum etiam atque imparatum incideret"
+    },
+    {
+      "source": "caesar-gallic-latin-6-30",
+      "words": "illum in equum quidam ex suis intulit: fugientem silvae texerunt"
+    },
+    {
+      "source": "caesar-gallic-latin-6-30",
+      "words": "Multum cum in omnibus rebus tum in re militari potest fortuna"
+    }
+  ],
+  "status": "compared",
+  "hook": "Caesar gives the credit to luck",
+  "compared": {
+    "hash": "8a97fd92e7591f290d0d1971dccd671c88ed09a45308dd02e9253ed2f620743f"
+  }
+}

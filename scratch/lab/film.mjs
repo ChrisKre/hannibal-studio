@@ -3,10 +3,10 @@ import { createServer } from "node:http"; import { readFileSync, existsSync, wri
 const { chromium } = createRequire(import.meta.url)("playwright");
 const [dir, out, secs, workers = "4"] = process.argv.slice(2), at = secs === "--at" ? process.argv[5].split(",").map(Number) : null;
 const fonts = new URL("../../src/web/fonts/", import.meta.url).pathname;
-const srv = createServer((q, r) => { const p = decodeURIComponent(q.url.split("?")[0]).replace(/\.\./g, ""), f = p.startsWith("/fonts/") ? join(fonts, p.slice(7)) : join(dir, p); if (!existsSync(f)) return r.writeHead(404).end(); r.writeHead(200, { "content-type": f.endsWith("html") ? "text/html" : "application/octet-stream" }).end(readFileSync(f)); }).listen(0);
+const srv = createServer((q, r) => { const p = decodeURIComponent(q.url.split("?")[0]).replace(/\.\./g, ""), f = p.startsWith("/fonts/") ? join(fonts, p.slice(7)) : join(dir, p); if (!existsSync(f)) return r.writeHead(404).end(); r.writeHead(200, { "content-type": f.endsWith("html") ? "text/html" : f.endsWith(".js") ? "text/javascript" : "application/octet-stream" }).end(readFileSync(f)); }).listen(0);
 await new Promise((r) => srv.once("listening", r)); const url = `http://127.0.0.1:${srv.address().port}/page.html`;
 const browser = await chromium.launch({ args: ["--font-render-hinting=none", "--disable-lcd-text", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"] });
-const open = async () => { const p = await browser.newPage({ viewport: { width: 1920, height: 1080 } }); p.on("pageerror", (e) => console.error(String(e))); p.on("console", (m) => m.type() === "error" && console.error(m.text())); await p.goto(url); return p; };
+const open = async () => { const p = await browser.newPage({ viewport: { width: 1920, height: 1080 } }); p.on("pageerror", (e) => console.error(String(e))); p.on("console", (m) => m.type() === "error" && console.error(m.text())); await p.goto(url); await p.waitForFunction(() => window.draw); return p; };
 const shot = async (p, t) => { await p.evaluate((x) => window.draw(x), t); return p.screenshot({ type: "jpeg", quality: 95 }); };
 if (at) { const p = await open(); for (const t of at) writeFileSync(join(out, `at-${t}.jpg`), await shot(p, t)); }
 else {

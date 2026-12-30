@@ -1,0 +1,23 @@
+{
+  "claim": "Caesar, who was far away, had warships built on the Loire and rowers brought from the Roman province, and went to the army as soon as the season allowed",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-3-9",
+      "words": "quod ipse aberat longius, naves interim longas aedificari in flumine Ligeri"
+    },
+    {
+      "source": "caesar-gallic-latin-3-9",
+      "words": "remiges ex provincia institui"
+    },
+    {
+      "source": "caesar-gallic-latin-3-9",
+      "words": "cum primum per anni tempus potuit, ad exercitum contendit"
+    }
+  ],
+  "status": "compared",
+  "hook": "To reach the Veneti, Rome needs a fleet on the ocean",
+  "compared": {
+    "hash": "f212a504b550129284122c8d5c03a80f51a8a284bffdb3df4dbca7e686363b80"
+  }
+}

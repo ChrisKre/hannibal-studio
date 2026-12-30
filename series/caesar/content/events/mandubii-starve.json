@@ -1,0 +1,36 @@
+{
+  "title": "The people of Alesia stand between the lines",
+  "facts": [
+    "mandubii-between-the-lines"
+  ],
+  "who": [
+    "mandubii",
+    "caesar"
+  ],
+  "where": {
+    "place": "alesia",
+    "sure": "stated",
+    "from": [
+      "mandubii-between-the-lines",
+      "alesia-on-mont-auxois"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "mandubii-between-the-lines"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "52",
+      "to": "52",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "gaul-raises-an-army"
+  ]
+}

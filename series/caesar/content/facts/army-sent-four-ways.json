@@ -1,0 +1,35 @@
+{
+  "claim": "Caesar split his army: Labienus went with cavalry to the Treveri near the Rhine, Publius Crassus with twelve cohorts to Aquitania, Sabinus with three legions against the Venelli, Coriosolites and Lexovii, and Decimus Brutus got the fleet against the Veneti, where Caesar himself marched with the foot",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-3-11",
+      "words": "T. Labienum legatum in Treveros, qui proximi flumini Rheno sunt, cum equitatu mittit"
+    },
+    {
+      "source": "caesar-gallic-latin-3-11",
+      "words": "P. Crassum cum cohortibus legionariis XII"
+    },
+    {
+      "source": "caesar-gallic-latin-3-11",
+      "words": "in Aquitaniam proficisci iubet"
+    },
+    {
+      "source": "caesar-gallic-latin-3-11",
+      "words": "Q. Titurium Sabinum legatum cum legionibus tribus in Venellos"
+    },
+    {
+      "source": "caesar-gallic-latin-3-11",
+      "words": "D. Brutum adulescentem classi"
+    },
+    {
+      "source": "caesar-gallic-latin-3-11",
+      "words": "Ipse eo pedestribus copiis contendit"
+    }
+  ],
+  "status": "compared",
+  "hook": "Four commanders, sent into four parts of Gaul",
+  "compared": {
+    "hash": "dc0b9f4f702647e261118d3b3b2c09191bb659fac67e9c463dde56f219594f17"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "claim": "The place of the lost camp, Atuatuca, is not known exactly; Goldsworthy names the area of Liège or Tongeren as a possibility",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p299"
+    },
+    {
+      "source": "caesar-gallic-latin-6-32",
+      "words": "ubi Titurius atque Aurunculeius hiemandi causa consederant"
+    }
+  ],
+  "status": "compared",
+  "hook": "Nobody can show the lost camp on a map",
+  "compared": {
+    "hash": "4dd789ea8cb9b6c97dd8ecccbf419b3cfa891e18a4602ab2a7195323df9d60fb"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "claim": "Beyond the Rhine Caesar burned the villages and cut the grain of the Sugambri, who had fled into the forests; after eighteen days in all he went back to Gaul and tore down the bridge",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-4-18",
+      "words": "seque in solitudinem ac silvas abdiderant"
+    },
+    {
+      "source": "caesar-gallic-latin-4-19",
+      "words": "omnibus vicis aedificiisque incensis frumentisque succisis"
+    },
+    {
+      "source": "caesar-gallic-latin-4-19",
+      "words": "hic Romanorum adventum expectare atque ibi decertare constituisse"
+    },
+    {
+      "source": "caesar-gallic-latin-4-19",
+      "words": "diebus omnino XVIII trans Rhenum consumptis"
+    },
+    {
+      "source": "caesar-gallic-latin-4-19",
+      "words": "se in Galliam recepit pontemque rescidit"
+    }
+  ],
+  "status": "compared",
+  "hook": "The Suebi wait for a battle that he does not give them",
+  "compared": {
+    "hash": "d4b3801034f8a1e083175371ce80008f950490052a0c5bbfc6424d1ca5589726"
+  }
+}

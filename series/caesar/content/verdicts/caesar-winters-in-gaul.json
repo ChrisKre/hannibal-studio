@@ -1,0 +1,8 @@
+{
+  "fact": "caesar-winters-in-gaul",
+  "hash": "6841e5e8f1542e1b0f1f4903fd88bbf8f3d0acd969b7b45f2be32421b5847e94",
+  "verdict": "supported",
+  "reason": "5.53.3-4 gives whole winter, three legions, Samarobriva and the war talk.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

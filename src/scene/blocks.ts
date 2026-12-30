@@ -15,6 +15,7 @@ import { courseOf, type RampartNow } from "../kits/rampart/index.ts";
 import type { Camps, Soldier } from "../kits/kit.ts";
 import { clearOf, type Trod, trailGround } from "../kits/trail/index.ts";
 import { type Dash, wakeOf } from "../kits/wake/index.ts";
+import { type Air, airOf, type WeatherNow } from "../kits/weather/index.ts";
 import { CLOSE, type Footing, MAP_CELL } from "./block-ground.ts";
 import { inRow, level } from "./block-rows.ts";
 import { army, lengthOf, menAt, type Pose, staying } from "./counts.ts";
@@ -127,6 +128,8 @@ export interface Plan {
   t: number;
   view: View;
   light: { rung: string; next: string; mix: number; night: number };
+  /** The weather of the second. */
+  air: Air;
   blocks: Block[];
   props: Prop[];
   portraits: Portrait[];
@@ -496,15 +499,19 @@ function wayOf(scene: Scene, group: Group, n: Mark, wide: number, on: Footing): 
   };
 }
 
+/** Which man of the picture it is: `k` counts him within his unit (men.ts). */
+export const soldierId = (q: Block, k: number): string => `${q.of} ${q.act!.unit} ${k}`;
 /** Where the men of these blocks stand, in every look of the troops. */
 export function soldiersOf(blocks: readonly Block[], on: Footing, t: number): Soldier[] {
   return blocks.flatMap((q) => {
     // Women, children and men with bundles neither throw nor are thrown at; a portrait's guard and a sail do nothing.
     if (!q.act || q.act.folk || q.act.kind === "horse" || q.act.shown < 0.5) return [];
-    const { kind, unit, id, up = 0, fled = -1 } = q.act;
-    if (kind === "elephant") return [{ id: `${q.of} ${unit} ${id}`, x: q.x, y: q.y, z: q.z - q.H / 2, tall: q.H, low: 0, flees: false }];
+    const { kind, id, up = 0, fled = -1 } = q.act;
+    if (kind === "elephant") return [{ id: soldierId(q, id), x: q.x, y: q.y, z: q.z - q.H / 2, tall: q.H, low: 0, flees: false, h: q.h, side: q.side }];
     const { tall } = sizeOfMen(q);
-    return menOf(q, t).map((n) => ({ id: `${q.of} ${unit} ${n.k}`, x: n.x, y: n.y, z: kind === "crew" ? q.z - q.H / 2 : on.height(n.x, n.y) + up, tall, low: n.low, flees: fled > 0 }));
+    // A rider holds it a horse's back higher; who sits in a boat keeps his.
+    const arm = kind === "man" ? { arm: 0.6 } : kind === "rider" ? { arm: 1.02 } : {};
+    return menOf(q, t).map((n) => ({ id: soldierId(q, n.k), x: n.x, y: n.y, z: kind === "crew" ? q.z - q.H / 2 : on.height(n.x, n.y) + up, tall, low: n.low, flees: fled > 0, h: n.h, side: q.side, ...arm }));
   });
 }
 /** Men worked out for other seconds than the picture's, by scene and ground: a volley asks for the same few again and again. */
@@ -528,6 +535,16 @@ function soldiersAt(scene: Scene, bare: Footing, group: string, t: number, v: Vi
     all.set(key, (men = soldiersOf(blocks.filter(own), on, T)));
   }
   return men;
+}
+
+/** What the scene's own camera sees at a second, kept: a volley asks for each of its javelins. */
+const cameras = new WeakMap<Scene, Map<number, View>>();
+function cameraAt(scene: Scene, t: number): View {
+  let all = cameras.get(scene);
+  if (!all) cameras.set(scene, (all = new Map()));
+  let v = all.get(t);
+  if (!v) all.set(t, (v = momentOf(scene, Math.min(scene.seconds, Math.max(0, t))).view));
+  return v;
 }
 
 /** One second of the scene. `view` is the scene's camera unless the editor's free view replaces it. `bodies`: only the blocks its marks stand for, without battles and dust. */
@@ -829,7 +846,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
   const b = style.campaign.count.share * 1280 * mpu;
   blocks.push(...counted.map((q): Block => ({ ...q, z: q.z - q.H / 2 + (pale.size[1]! * b) / 2, L: q.L + (pale.size[0]! - 1) * b, W: q.W + (pale.size[0]! - 1) * b, H: pale.size[1]! * b, side: "trodden", mark: "none", part: [0, 0, 1, 1] })));
   if (!bodies) blocks.push(...battleBlocks(scene, on, t, m.troops));
-  standKits(camps, m.effects, { H, t, mpu, size: sizeAt(mpu), unit: CLOSE.unit, height: on.height, shore: on.shore, soldiers: (group, T) => soldiersAt(scene, bare, group, T, v) });
+  standKits(camps, m.effects, { H, t, mpu, size: sizeAt(mpu), unit: CLOSE.unit, height: on.height, shore: on.shore, soldiers: (group, T) => soldiersAt(scene, bare, group, T, v), chosen: (group, T) => soldiersAt(scene, bare, group, T, cameraAt(scene, T)) });
   for (const q of horses) {
     // A swimming horse is led by a line from the nearest canoe (docs/features/storyboard-and-elements/formats.md, element "horse").
     const b = canoes.sort((i, j) => Math.hypot(i.x - q.x, i.y - q.y) - Math.hypot(j.x - q.x, j.y - q.y))[0];
@@ -856,5 +873,5 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
     }
     walking.push(...list.men.filter((_, n) => n % 3 === 0).map((w): Pair => [w.x, w.y]));
   }
-  return { t, view: v, troops: m.troops, dust: alive ? dustAt(scene, bare, t) : [], trodden: alive ? trodden(scene, bare, t) : trods.length ? trailGround(trods, [v.x, v.y], 1280 * mpu) : null, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, portraits, leaders, armies, camps, ...(ramparts.length ? { raised: { list: ramparts, u: CLOSE.unit * u0 } } : {}), flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named)), ...counted.map((q): Pair => [q.x, q.y]), ...walking, ...clearOf(trods)] };
+  return { t, view: v, troops: m.troops, dust: alive ? dustAt(scene, bare, t) : [], trodden: alive ? trodden(scene, bare, t) : trods.length ? trailGround(trods, [v.x, v.y], 1280 * mpu) : null, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, air: airOf((m.effects.weather ?? []) as WeatherNow[], t), blocks, props, portraits, leaders, armies, camps, ...(ramparts.length ? { raised: { list: ramparts, u: CLOSE.unit * u0 } } : {}), flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named)), ...counted.map((q): Pair => [q.x, q.y]), ...walking, ...clearOf(trods)] };
 }

@@ -1,0 +1,37 @@
+{
+  "title": "The stronghold of Cassivellaunus falls",
+  "facts": [
+    "stronghold-of-cassivellaunus-falls",
+    "landmark-stronghold-at-wheathampstead"
+  ],
+  "who": [
+    "caesar",
+    "cassivellaunus",
+    "trinobantes"
+  ],
+  "where": {
+    "place": "stronghold-of-cassivellaunus",
+    "sure": "stated",
+    "from": [
+      "stronghold-of-cassivellaunus-falls"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "stronghold-of-cassivellaunus-falls"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "54",
+      "to": "54",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "thames-crossing-forced"
+  ]
+}

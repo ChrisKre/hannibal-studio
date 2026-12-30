@@ -1,0 +1,32 @@
+{
+  "title": "The Remi side with Caesar",
+  "facts": [
+    "remi-side-with-rome",
+    "remi-count-the-belgae"
+  ],
+  "who": [
+    "remi",
+    "caesar",
+    "belgae"
+  ],
+  "when": {
+    "date": {
+      "from": "57",
+      "to": "57",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "belgae-unite-against-rome"
+  ],
+  "changes": [
+    {
+      "area": "remi",
+      "holder": "rome",
+      "kind": "allied",
+      "facts": [
+        "remi-side-with-rome"
+      ]
+    }
+  ]
+}

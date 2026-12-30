@@ -1,0 +1,19 @@
+{
+  "claim": "Plutarch, naming the writer Tanusius, tells that when the Senate voted celebrations for this victory, Cato moved that Caesar should be handed over to the Germans because the truce had been broken",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "plutarch-caesar-greek-22",
+      "words": "Τανύσιος δὲ λέγει Κάτωνα"
+    },
+    {
+      "source": "plutarch-caesar-greek-22",
+      "words": "ἐκδοτέον ἐστὶ τὸν Καίσαρα τοῖς βαρβάροις"
+    }
+  ],
+  "status": "compared",
+  "hook": "In Rome a senator asks for Caesar, for the enemy",
+  "compared": {
+    "hash": "2663eeab44c52ca27b4510075653db5201c8c60483cfbc4e87b2c83bd0fc49e2"
+  }
+}

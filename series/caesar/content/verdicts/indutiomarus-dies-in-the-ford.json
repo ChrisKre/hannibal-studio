@@ -1,0 +1,8 @@
+{
+  "fact": "indutiomarus-dies-in-the-ford",
+  "hash": "8e86b4fb0385cf095ff19f8fca8fb5ce7cef409811bc5aede4531f4e6fa2e786",
+  "verdict": "supported",
+  "reason": "5.57.3 near-daily rides; 5.58.3-6 evening sortie, order, ford and head.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

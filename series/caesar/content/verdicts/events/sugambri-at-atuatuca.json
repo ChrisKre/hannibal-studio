@@ -1,0 +1,8 @@
+{
+  "event": "sugambri-at-atuatuca",
+  "hash": "67809ac43ecd084dac078312e3452da61334a42324f72bfa7d87bd470c743545",
+  "verdict": "supported",
+  "reason": "6.35.10, 6.36.1 and 6.37 give place and Cicero; year guessed, uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

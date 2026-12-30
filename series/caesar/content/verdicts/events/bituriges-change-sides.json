@@ -1,0 +1,8 @@
+{
+  "event": "bituriges-change-sides",
+  "hash": "5359a1b581777e442969b878b7d25ae4f397054b47fc83dea4e2aa66d42a4d3b",
+  "verdict": "supported",
+  "reason": "7.5.1-7 tells it of these peoples; guessed year is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

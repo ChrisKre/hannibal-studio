@@ -1,0 +1,36 @@
+{
+  "title": "The Suessiones surrender at Noviodunum",
+  "facts": [
+    "suessiones-surrender-noviodunum",
+    "landmark-noviodunum-near-soissons"
+  ],
+  "who": [
+    "caesar",
+    "suessiones"
+  ],
+  "where": {
+    "place": "noviodunum",
+    "sure": "stated",
+    "from": [
+      "suessiones-surrender-noviodunum"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "suessiones-surrender-noviodunum"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "57",
+      "to": "57",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "stand-off-on-the-aisne"
+  ]
+}

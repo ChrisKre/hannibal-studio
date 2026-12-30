@@ -1,0 +1,8 @@
+{
+  "event": "crossing-the-allier",
+  "hash": "e24f7ef0465b3070f778834b21117885d53cb84c8269abec9b04b1926317a09d",
+  "verdict": "supported",
+  "reason": "7.35.2-5 tells the crossing; 7.34.2 Labienus's separate command; year guessed.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

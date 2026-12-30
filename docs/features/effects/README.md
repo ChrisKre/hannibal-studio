@@ -19,13 +19,14 @@ An effect follows from its second and a few numbers (where, when, how strong) al
 | Burning camp | a `fire` or `blaze` that stands in a `camp` | The camp's tents burn and char |
 | Smoke signal | `smoke` | A column that keeps its height on the picture and thins at the end |
 | Strike | `flashes` | A burst of light and a ring that widens |
-| Javelins and arrows | `volleys` | They leave the men who throw, fly in an arc and stay stuck in shields and ground ([format](../encounters/formats.md#javelins-and-arrows)) |
+| Javelins and arrows | `volleys` | They leave the men who throw, fly in an arc and stay stuck in shields and ground; with `pins` they nail shields together, which the men throw away ([format](../encounters/formats.md#javelins-and-arrows)) |
 | Fight | `fights` | Two units close up and push; the losing one is driven back and loosens |
 | Movement | `arrows` | An arched arrow that grows |
 | Highlight | `highlights` | A warm glow runs along a line, such as a river |
 | Fog | `fog` | Dark banks close over the land one side knows nothing of, drift, and tear open again |
+| Weather | `weather` | Rain, a storm with lightning, snow that falls and lies, or mist. The light and the ground change with it ([below](#weather)) |
 | Spotlight | `spotlights`, campaign map only | One realm's land stays lit, the rest goes dark |
-| Night, danger, relief | `moods` | Moonlight; the edges darken; a warm light |
+| Night, danger, relief | `moods` | Moonlight, in which fires light what stands round them; the edges darken; a warm light |
 
 ![Camps whole and burning](../renderer/evidence/camps.jpg)
 
@@ -33,9 +34,29 @@ Strike, movement, highlight and fog stand in the [shared collection](../shared-s
 
 How fast flames and smoke go stands once, under `fire` in `data/block-style.json`.
 
-**In the scene format, but not drawn in blocks:** falls beside a mountain path (`falls`, they need a `route`), snow (`snow`), realms that gain ground (`grows`). A scene that uses one does not open, and the studio says why.
+**In the scene format, but not drawn in blocks:** falls beside a mountain path (`falls`, they need a `route`), a snow line on the heights (`snow`; snow over the whole picture is `weather`), realms that gain ground (`grows`). A scene that uses one does not open, and the studio says why.
 
-**Camps.** Rome's `camp` is a square with ditch and streets, everyone else's an uneven palisade. A `fire` or `blaze` inside a camp sets its tents alight, as strongly as it is shown itself; no word in the scene file is needed. Code: `src/kits/camp/` and `src/kits/fire/`.
+## Weather
+
+![Rain, a storm at night, snow and mist over the same camps](evidence/weather.jpg)
+
+Each entry of `weather` is one kind over the whole picture, with its strength and how long it comes and goes ([fields](../scenes/formats.md#scenes-contentscenesidjson)). Rain at noon and rain at night are two different pictures, because the light of the hour stays below it.
+
+| Kind | What changes |
+|---|---|
+| `clouds` | A dull sky without sun: soft shadows, grey light, nothing falls |
+| `rain` | The sky closes, the shadows go soft; drops, rings where they strike; wet, darker ground with puddles |
+| `storm` | Rain, and lightning: at most one stroke in five seconds, with one weaker echo |
+| `snow` | Flakes; with `lies` the ground and the trees whiten, in drifts first. Troops stay in their colours |
+| `mist` | Pale banks that lie low, thin out with height and drift |
+
+**Mist is weather, fog is not knowing.** `fog` covers what one side does not know and hides armies and names; `mist` claims that it was misty. What is invented: the shape of every cloud, bank and puddle, and the wind.
+
+Code: `src/kits/weather/` says what there is at a second, `src/web/block-weather.ts` draws what is in the air, `block-light.ts` the light, `block-land.ts` the ground.
+
+## Camps
+
+Rome's `camp` is a square with ditch and streets, everyone else's an uneven palisade. A `fire` or `blaze` inside a camp sets its tents alight, as strongly as it is shown itself; no word in the scene file is needed. Code: `src/kits/camp/` and `src/kits/fire/`.
 
 ## Effects make claims
 

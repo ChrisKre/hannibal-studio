@@ -1,0 +1,23 @@
+{
+  "claim": "With the winter not yet over Caesar fell upon the land of the Nervii with four legions, took a great number of people and cattle, laid the fields waste and forced them to surrender",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-6-3",
+      "words": "nondum hieme confecta proximis quattuor coactis legionibus de improviso in fines Nerviorum contendit"
+    },
+    {
+      "source": "caesar-gallic-latin-6-3",
+      "words": "magno pecoris atque hominum numero capto"
+    },
+    {
+      "source": "caesar-gallic-latin-6-3",
+      "words": "vastatisque agris in deditionem venire atque obsides sibi dare coegit"
+    }
+  ],
+  "status": "compared",
+  "hook": "He does not wait for spring",
+  "compared": {
+    "hash": "855ee723e1041a8c5688cd4e7e41f8602a7250e3c25211300c1323819b6f2e49"
+  }
+}

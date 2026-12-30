@@ -1,10 +1,10 @@
 /**
- * Test pictures of volleys, drawn by the studio itself: javelins on the slope, at the ring of wagons, at the Rhône.
+ * Test pictures of volleys, drawn by the studio itself: javelins on the slope, shields nailed together and thrown away, at the ring of wagons, at the Rhône.
  *
  *   HANNIBAL_ROOT=/tmp/javelins node scratch/javelins/stills.ts OUT [NAME…]      (AT=6.2,7 other seconds, SMALL=1 quicker)
  *
  * Needs the stages built (`npm run map -- build battlefield --series caesar`, and `rhone-geneva`). Where anyone stands, how many
- * and who falls are guesses, to show that the studio can draw the storyboard cards `hang-speere`, `wagen-wall` and the night on the Rhône; nothing here is a scene of the episode.
+ * and who falls are guesses, to show that the studio can draw the storyboard cards `hang-speere` with its shields, `wagen-wall` and the night on the Rhône; nothing here is a scene of the episode.
  */
 import { copyFileSync, existsSync, mkdirSync, symlinkSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
@@ -35,6 +35,26 @@ const SCENES: Record<string, { file: object; at: number[] }> = {
       }],
       volleys: [{ at: "a +2.6", shooters: "rom", target: "helv", count: 110, over: 1.6, stuck: 9, ...PILA }],
     }),
+  },
+  // The same with the shields: nailed together in pairs, shaken, thrown away before the lines meet.
+  schilde: {
+    at: [5.6, 7, 9, 12, 18],
+    file: view("battlefield", [-750, 50], 4, "day", [group("rom", "counter.foot", "rome", [-1300, 50], 90), group("helv", "counter.foot", "helvetii", [-650, 50], 270)], {
+      battles: [{
+        id: "hang", from: "a", at: [-1000, 50], ahead: 90, version: 1, assume: GUESS,
+        units: [...row("r", "rom", [-430, -145, 145, 430], -190, 0), ...row("h", "helv", [-430, -145, 145, 430], 260, 180)],
+        steps: [], meet: [{ units: ["r0", "r1", "r2", "r3"], on: ["h0", "h1", "h2", "h3"], contact: "a +15" }],
+      }],
+      volleys: [{ at: "a +2.6", shooters: "rom", target: "helv", count: 130, over: 1.6, stuck: 7, pins: 0.75, holds: 3.5, ...PILA }],
+    }),
+  },
+  // From near, a side with round shields and one with a stripe; the men then walk off and leave the shields.
+  "schilde-nah": {
+    at: [5.4, 6.5, 8, 11, 16],
+    file: view("battlefield", [-800, 50], 1.6, "day", [
+      group("r", "counter.foot", "rome", [-1150, 50], 90),
+      { ...group("h", "counter.foot", "aedui", [-700, 50], 270), keys: [{ at: "a", line: one([-700, 50]), alpha: 1, facing: 270 }, { at: "a +11", seconds: 9, line: one([-450, 50]), facing: 270 }] },
+    ], { volleys: [{ at: "a +1.8", shooters: "r", target: "h", count: 60, pins: 0.8, ...PILA }] }),
   },
   // `wagen-wall`: from the wagons and from between their wheels.
   wagen: {

@@ -1,0 +1,8 @@
+{
+  "fact": "vercingetorix-is-called-king",
+  "hash": "3916e72c8ff92fcfa08e530b00cf9162decad8b57b47f2765ed6239f7abd6fd8",
+  "verdict": "supported",
+  "reason": "7.4.1-5 gives father, expulsion, recruiting, return and the title of king.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

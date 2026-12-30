@@ -1,0 +1,14 @@
+{
+  "name": "Durocortorum",
+  "point": [
+    4.0332,
+    49.25395
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "108945",
+    "url": "https://pleiades.stoa.org/places/108945",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

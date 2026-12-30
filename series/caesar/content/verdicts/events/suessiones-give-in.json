@@ -1,0 +1,8 @@
+{
+  "event": "suessiones-give-in",
+  "hash": "b84ba4497c64cf53f06e72bd52dcd665de62defccc0014e5be9adaf40c865b29",
+  "verdict": "supported",
+  "reason": "2.12 [1]-[5] and 2.13 [1] put Caesar and the surrender at Noviodunum; the guessed year is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

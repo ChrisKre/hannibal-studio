@@ -1,0 +1,23 @@
+{
+  "claim": "Caesar writes that prisoners told him why Ariovistus would not fight: the women of the Germans had found by lots that they could not win if they fought before the new moon",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-50",
+      "words": "matres familiae eorum sortibus et vaticinationibus declararent utrum proelium committi ex usu esset necne"
+    },
+    {
+      "source": "caesar-gallic-latin-1-50",
+      "words": "non esse fas Germanos superare, si ante novam lunam proelio contendissent"
+    },
+    {
+      "source": "caesar-gallic-latin-1-51",
+      "words": "Postridie eius diei"
+    }
+  ],
+  "status": "compared",
+  "hook": "Caesar attacks the very next day",
+  "compared": {
+    "hash": "cd0e309bb881966620f90e4287267a5a6f17bb28cdf2021b0ac7ff36d3d2cde6"
+  }
+}

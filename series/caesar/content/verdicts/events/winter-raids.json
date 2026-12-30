@@ -1,0 +1,8 @@
+{
+  "event": "winter-raids",
+  "hash": "6fd3d51be7997c8465a815d507bac079688ad752efad4605409144269a3d9102",
+  "verdict": "supported",
+  "reason": "8.2.1 starts the day before 1 January; 8.3-8.5 give both raids; guessed 52-51 fits.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

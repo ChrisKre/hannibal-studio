@@ -84,3 +84,77 @@ test("Volley: refused on a campaign map, drawn close up, and the lens says that 
   assert.equal(notInBlocks(s.file, 10), null);
   assert.equal(lensOf(s, 4).find((x) => x.id === "volleys/0")?.sure, "assumed");
 });
+
+/** A volley that pins, long enough after it for every shield to lie. */
+const PINS = { pins: 1, holds: 2 };
+const lies = (s: S) => last(s) + 2 * 1.3 + 1.5;
+
+test("Pinned shields: two hang on one javelin, then lie on the ground, and their men have none", () => {
+  const s = scene(PINS);
+  assert.equal(planAt(s, flat, 3).camps.shields, undefined);
+  const [held, down] = [planAt(s, flat, last(s) + 0.2).camps, planAt(s, flat, lies(s)).camps];
+  assert.ok(down.bare!.size > 20, String(down.bare!.size));
+  assert.equal(down.shields!.length, down.bare!.size, "one shield for each man without");
+  assert.equal(held.bare!.size, down.bare!.size);
+  assert.ok(held.shields!.some((q) => q.z > 0.3 * q.tall), "first they hold them up");
+  assert.ok(down.shields!.every((q) => q.z < 0.15 * q.tall && q.out[2] > 0.9 && q.side === "gauls"), "then they lie flat");
+  const g = men(s, "g", lies(s));
+  assert.ok([...down.bare!].every((id) => g.some((m) => m.id === id)), "all of them men of the group");
+  // Far later, when every other javelin is gone, they lie as they lay.
+  assert.deepEqual(planAt(s, flat, lies(s) + 15).camps.shields, down.shields);
+});
+
+test("Pinned shields: they stay behind when the men go on, and nothing jumps on the way down", () => {
+  const s = scene(PINS, [PAIR[0]!, group("g", "counter.foot", "gauls", [400, 0], 270, [1600, 0])]);
+  const [a, b] = [planAt(s, flat, lies(s)).camps.shields!, planAt(s, flat, lies(s) + 6).camps.shields!];
+  assert.deepEqual(a, b);
+  const from = Math.floor(last(s) * 30);
+  for (let f = from; f < from + 5 * 30; f++) {
+    const [p, q] = [planAt(s, flat, f / 30).camps.shields!, planAt(s, flat, (f + 1) / 30).camps.shields!];
+    if (p.length === q.length) p.forEach((o, i) => assert.ok(Math.hypot(o.x - q[i]!.x, o.y - q[i]!.y, o.z - q[i]!.z) < 0.35 * o.tall, `second ${f / 30}, shield ${i}`));
+  }
+});
+
+test("Pinned shields: nobody loses his twice, whichever volley the scene names first", () => {
+  const one = (at: string) => ({ at, shooters: "r", target: "g", weapon: "javelin", count: 60, assume: "test", ...PINS });
+  const s = scene({}, PAIR, { volleys: [one("a +6"), one("a +2")] });
+  const early = planAt(s, flat, 5.9).camps.bare!;
+  const end = planAt(s, flat, 20).camps;
+  assert.ok(early.size > 20 && end.bare!.size > early.size);
+  assert.ok([...early].every((id) => end.bare!.has(id)), "who has thrown it away stays without");
+  assert.equal(end.shields!.length, end.bare!.size);
+});
+
+test("Pinned shields: the same men, however wide the picture is", () => {
+  const zoom = (width_km: number) => ({ camera: [{ at: "a", look: [0, 0], width_km: 4 }, { at: "a", seconds: 14, look: [0, 0], width_km }] });
+  const s = scene(PINS, PAIR, zoom(6));
+  const [a, b] = [planAt(s, flat, lies(s)).camps.bare!, planAt(s, flat, 30).camps.bare!];
+  assert.ok(a.size > 20);
+  assert.deepEqual([...a].sort(), [...b].sort());
+});
+
+test("Pinned shields: any side, riders and a ring of wagons too; a boat keeps its own", () => {
+  const bare = (groups: object[], more: object = {}) => planAt(scene({ ...PINS, ...more }, groups), flat, 12).camps;
+  const horse = bare([PAIR[0]!, group("g", "counter.horse", "carthage", [400, 0], 270)]);
+  assert.ok(horse.bare!.size > 0 && horse.shields!.every((q) => q.side === "carthage"));
+  assert.ok(bare([PAIR[1]!, group("r", "wagon-ring", "gauls", [-400, 0], 90)], { shooters: "g", target: "r" }).bare!.size > 0);
+  assert.equal(bare([PAIR[0]!, group("g", "boat", "gauls", [400, 0], 270)]).bare, undefined);
+});
+
+test("Pinned shields: refused for arrows, onto a place and beyond a share", () => {
+  assert.throws(() => scene({ pins: 1.5 }), /share from 0 to 1/);
+  assert.throws(() => scene({ pins: 1, weapon: "arrow" }), /no shields/);
+  assert.throws(() => scene({ pins: 1, target: undefined, on: [0, 0] }), /target/);
+  assert.throws(() => scene({ holds: 0 }), /above 0/);
+});
+
+test("Volley: a javelin keeps its man when another volley of the scene ends", () => {
+  const one = (at: string, more: object) => ({ at, shooters: "r", target: "g", weapon: "javelin", count: 10, assume: "test", ...more });
+  const later = one("a +8", { stuck: 20 });
+  const s = scene({}, PAIR, { volleys: [one("a +2", { stuck: 6 }), later] });
+  const [a, b] = [planAt(s, flat, 12.4).camps.parts, planAt(s, flat, 20).camps.parts];
+  const at = (l: typeof a) => l.filter((q) => q.shape === "pole").map((q) => `${q.x.toFixed(3)} ${q.y.toFixed(3)}`);
+  assert.equal((momentOf(s, 20).effects.volleys as VolleyNow[]).length, 1);
+  // The first volley is gone; those of the second in the ground stand where they stood.
+  assert.ok(at(b).filter((p) => at(a).includes(p)).length >= 3);
+});

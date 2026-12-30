@@ -1,0 +1,47 @@
+{
+  "title": "Caesar and the Belgae face each other on the Aisne",
+  "facts": [
+    "bibrax-holds-out",
+    "belgae-fail-at-the-aisne",
+    "belgic-army-goes-home",
+    "landmark-camp-at-berry-au-bac"
+  ],
+  "who": [
+    "caesar",
+    "belgae",
+    "remi",
+    "labienus"
+  ],
+  "where": {
+    "place": "camp-on-the-aisne",
+    "sure": "stated",
+    "from": [
+      "belgae-fail-at-the-aisne",
+      "landmark-camp-at-berry-au-bac"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "belgae-fail-at-the-aisne"
+      ]
+    },
+    {
+      "who": "labienus",
+      "from": [
+        "belgic-army-goes-home"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "57",
+      "to": "57",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "remi-go-over-to-caesar"
+  ]
+}

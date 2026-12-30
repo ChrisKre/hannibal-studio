@@ -1,0 +1,19 @@
+{
+  "title": "The towns of northern Italy cheer Caesar",
+  "facts": [
+    "italian-towns-cheer-caesar"
+  ],
+  "who": [
+    "caesar"
+  ],
+  "when": {
+    "date": {
+      "from": "50",
+      "to": "50",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "quiet-winter"
+  ]
+}

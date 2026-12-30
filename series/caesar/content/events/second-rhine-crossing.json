@@ -1,0 +1,38 @@
+{
+  "title": "Caesar crosses the Rhine again",
+  "facts": [
+    "second-bridge-over-the-rhine",
+    "tower-at-the-end-of-the-bridge",
+    "landmark-second-bridge-near-urmitz"
+  ],
+  "who": [
+    "caesar",
+    "suebi"
+  ],
+  "where": {
+    "place": "second-rhine-bridge",
+    "sure": "stated",
+    "from": [
+      "second-bridge-over-the-rhine"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "second-bridge-over-the-rhine"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "53",
+      "to": "53",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "menapii-submit",
+    "labienus-beats-the-treveri"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Caesar takes Avaricum",
+  "facts": [
+    "hunger-before-avaricum",
+    "ramp-at-avaricum",
+    "one-after-another-into-the-bolt",
+    "avaricum-is-stormed"
+  ],
+  "who": [
+    "caesar",
+    "bituriges",
+    "vercingetorix"
+  ],
+  "where": {
+    "place": "avaricum",
+    "sure": "stated",
+    "from": [
+      "ramp-at-avaricum",
+      "avaricum-is-stormed"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "hunger-before-avaricum",
+        "one-after-another-into-the-bolt"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "52",
+      "to": "52",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "towns-of-the-bituriges-burn"
+  ],
+  "changes": [
+    {
+      "place": "avaricum",
+      "holder": "rome",
+      "facts": [
+        "avaricum-is-stormed"
+      ]
+    }
+  ]
+}

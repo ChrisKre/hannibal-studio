@@ -1,0 +1,8 @@
+{
+  "fact": "correus-will-not-give-in",
+  "hash": "5de8b1b29dcb7f146a2dae51ca1dd37cdbb1d8ca6a2b682f977ce733cfb31c49",
+  "verdict": "supported",
+  "reason": "8.17.1-2 ambush known; 8.19.8 refuses flight and surrender, draws missiles; 8.23.1 hostages.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

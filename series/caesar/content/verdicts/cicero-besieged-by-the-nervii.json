@@ -1,0 +1,8 @@
+{
+  "fact": "cicero-besieged-by-the-nervii",
+  "hash": "f2cc0a3bf63b1194d88547f152cd753f96cad46c059f1ecae34273358cd3656a",
+  "verdict": "supported",
+  "reason": "5.38, 5.39.1-3 and 5.40.2, 5.40.7 say every part.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

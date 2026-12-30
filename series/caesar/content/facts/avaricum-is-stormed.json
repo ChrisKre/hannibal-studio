@@ -1,0 +1,23 @@
+{
+  "claim": "In a heavy rain the legions climbed the wall of Avaricum; they spared neither the old nor women nor children, and according to Caesar hardly 800 of about 40,000 people reached Vercingetorix",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-27",
+      "words": "magno coorto imbre"
+    },
+    {
+      "source": "caesar-gallic-latin-7-28",
+      "words": "Sic et Cenabi caede et labore operis incitati non aetate confectis, non mulieribus, non infantibus pepercerunt"
+    },
+    {
+      "source": "caesar-gallic-latin-7-28",
+      "words": "qui fuit circiter milium XL, vix DCCC"
+    }
+  ],
+  "status": "compared",
+  "hook": "Caesar explains the killing with the murders at Cenabum",
+  "compared": {
+    "hash": "edf1184fcf5abab2caa75146aa47b983216b6fdd1d43d996dd82ca7dc3679fc4"
+  }
+}

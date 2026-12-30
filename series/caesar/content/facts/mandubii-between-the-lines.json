@@ -1,0 +1,27 @@
+{
+  "claim": "When the grain in Alesia ran out, the Mandubii, whose town it was, were forced to leave with women and children; they begged the Romans in tears to take them as slaves for food, but Caesar had guards posted and let nobody in",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-7-77",
+      "words": "consumpto omni frumento"
+    },
+    {
+      "source": "caesar-gallic-latin-7-78",
+      "words": "Mandubii, qui eos oppido receperant, cum liberis atque uxoribus exire coguntur"
+    },
+    {
+      "source": "caesar-gallic-latin-7-78",
+      "words": "ut se in servitutem receptos cibo iuvarent"
+    },
+    {
+      "source": "caesar-gallic-latin-7-78",
+      "words": "recipi prohibebat"
+    }
+  ],
+  "status": "compared",
+  "hook": "Even as slaves nobody takes them",
+  "compared": {
+    "hash": "caef504faf15081577331f2e8f50d64519f21a0e2d9802a66b537da04a9c5391"
+  }
+}

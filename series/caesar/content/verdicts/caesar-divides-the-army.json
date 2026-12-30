@@ -1,0 +1,8 @@
+{
+  "fact": "caesar-divides-the-army",
+  "hash": "265fb548bbb07fd8ab8509c0b74499dcdaed49447977b80d5b00698319aa81ea",
+  "verdict": "supported",
+  "reason": "7.34.1-2 gives four legions to Labienus, six along the Elaver to Gergovia.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

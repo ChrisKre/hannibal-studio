@@ -1,0 +1,17 @@
+{
+  "claim": "Uxellodunum is probably the Puy d’Issolud; the Landmark edition reports tunnels found there that may date from the siege",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p291"
+    },
+    {
+      "source": "landmark-caesar-2017-p295"
+    }
+  ],
+  "status": "compared",
+  "hook": "The tunnels may still be there",
+  "compared": {
+    "hash": "530b90e6ac565e2e2ad712a8870d2f8832590959c455d9af4975ecf9c2b89faf"
+  }
+}

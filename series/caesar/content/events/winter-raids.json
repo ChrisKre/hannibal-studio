@@ -1,0 +1,22 @@
+{
+  "title": "Caesar strikes in winter at the Bituriges and Carnutes",
+  "facts": [
+    "bituriges-surprised-in-winter",
+    "carnutes-hunted-in-winter"
+  ],
+  "who": [
+    "caesar",
+    "bituriges",
+    "carnutes"
+  ],
+  "when": {
+    "date": {
+      "from": "52",
+      "to": "51",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "caesar-winters-at-bibracte"
+  ]
+}

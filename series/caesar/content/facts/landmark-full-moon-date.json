@@ -1,0 +1,14 @@
+{
+  "claim": "The full moon gives a firm date: the Landmark edition puts it in the night from 30 to 31 August of our calendar",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "landmark-caesar-2017-p127"
+    }
+  ],
+  "status": "compared",
+  "hook": "The moon dates the war to the day",
+  "compared": {
+    "hash": "5c409cb60c69559869a96ac4124a53f9ab2d1706dd5654e4f852333a23b1cdad"
+  }
+}

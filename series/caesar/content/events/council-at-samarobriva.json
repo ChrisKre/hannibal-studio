@@ -1,0 +1,35 @@
+{
+  "title": "Council at Samarobriva: the legions spread out",
+  "facts": [
+    "legions-spread-out-for-the-winter",
+    "landmark-samarobriva-is-amiens"
+  ],
+  "who": [
+    "caesar"
+  ],
+  "where": {
+    "place": "samarobriva",
+    "sure": "stated",
+    "from": [
+      "legions-spread-out-for-the-winter"
+    ]
+  },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "legions-spread-out-for-the-winter"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "54",
+      "to": "54",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "britain-submits"
+  ]
+}
