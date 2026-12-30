@@ -15,7 +15,7 @@ const CAMP_WIDE = 112;
 const CLOTH = ["#a8987a", "#9a8b6e", "#b3a384", "#8c7d62"];
 const [WOOD, POLE, EARTH, DITCH] = ["#6b4a2e", "#4a3524", "#6d5c40", "#1d1812"];
 
-/** How far the palisade stands from the middle, in the direction `a`. src/web/blocks.ts has the same line in GLSL. */
+/** How far the palisade stands from the middle, in the direction `a`. src/web/block-land.ts has the same line in GLSL. */
 const round = (a: number) => 53 * (1 + 0.045 * Math.sin(a * 2 + 1.2) + 0.03 * Math.sin(a * 5 + 1));
 
 interface Tent {

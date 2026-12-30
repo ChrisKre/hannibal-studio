@@ -228,3 +228,14 @@ test("Editor in Chrome: a look is tried on without touching the file, then kept 
   await p.until("the picker back on the film", () => p.value<boolean>(`document.querySelector("#troops").value === "" && ${button}.hidden`));
   p.close();
 });
+
+test("Trodden ground: what lies under water stays water", () => {
+  const s = load([{ at: "eins", look: "men" }]);
+  const dry = trodden(s, plain, 6)!;
+  const middle = dry.at[0];
+  const wet = trodden(s, { ...plain, shore: (x: number) => x - middle }, 6)!;
+  const half = (w: Float32Array, west: boolean) => sum(w.filter((_, i) => i % dry.n < dry.n / 2 === west));
+  assert.ok(half(dry.worn, true) > 0 && half(dry.worn, false) > 0, "both halves are trodden while all is land");
+  assert.equal(half(wet.worn, true), 0);
+  assert.ok(half(wet.worn, false) > 0);
+});
