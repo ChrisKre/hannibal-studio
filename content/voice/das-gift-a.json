@@ -149,9 +149,9 @@
     },
     {
       "id": "koenig-tafel",
-      "text": "Er sei gar nicht zu einzelnen Leuten geschickt worden, steht darauf, sondern zum ganzen Rat. Jetzt ist der ganze Rat verdächtig. Karthago streitet, und Masinissa nutzt es sofort aus. Er fällt in einen fruchtbaren Küstenstreifen ein, der Karthago gehört. Rom schickt zwar Scipio, um zu schlichten, aber der lässt den Streit offen, und das passt den Römern gut.",
-      "spoken": "Er sei gar nicht zu einzelnen Leuten geschickt worden, steht darauf, sondern zum ganzen Rat. Jetzt ist der ganze Rat verdächtig. Karthago streitet, und Masinissa nutzt es sofort aus. Er fällt in einen fruchtbaren Küstenstreifen ein, der Karthago gehört. Rom schickt zwar Scipio, um zu schlichten, aber der lässt den Streit offen, und das passt den Römern gut.",
-      "seconds": 17.79
+      "text": "Er sei gar nicht zu einzelnen Leuten geschickt worden, steht darauf, sondern zum ganzen Rat. Jetzt ist der ganze Rat verdächtig. Karthago streitet, und Masinissa nutzt es sofort aus. Er fällt in einen fruchtbaren Küstenstreifen ein, der Karthago gehört. So erzählt es Livius, doch vielleicht geschah dieser Überfall in Wahrheit erst etwa dreißig Jahre später. Rom schickt zwar Scipio, um zu schlichten, aber der lässt den Streit offen, und das passt den Römern gut.",
+      "spoken": "Er sei gar nicht zu einzelnen Leuten geschickt worden, steht darauf, sondern zum ganzen Rat. Jetzt ist der ganze Rat verdächtig. Karthago streitet, und Masinissa nutzt es sofort aus. Er fällt in einen fruchtbaren Küstenstreifen ein, der Karthago gehört. So erzählt es Livius, doch vielleicht geschah dieser Überfall in Wahrheit erst etwa dreißig Jahre später. Rom schickt zwar Scipio, um zu schlichten, aber der lässt den Streit offen, und das passt den Römern gut.",
+      "seconds": 23.209
     },
     {
       "id": "koenig-ephesos",
@@ -257,9 +257,9 @@
     },
     {
       "id": "ende-scipio",
-      "text": "Auch Scipio ist nicht zu Hause gestorben. In Rom hatte man ihn angeklagt, worauf er fortging und wollte nicht einmal dort begraben werden. Manche schreiben, er sei im selben Jahr gestorben wie Hannibal, doch Livius rechnet nach und widerspricht.",
-      "spoken": "Auch Scipio ist nicht zu Hause gestorben. In Rom hatte man ihn angeklagt, worauf er fortging und wollte nicht einmal dort begraben werden. Manche schreiben, er sei im selben Jahr gestorben wie Hannibal, doch Livius rechnet nach und widerspricht.",
-      "seconds": 12.441
+      "text": "Auch Scipio ist nicht zu Hause gestorben. Weil man ihn in Rom angeklagt hatte, war er fortgegangen, und er wollte nicht einmal dort begraben werden. Manche schreiben, er sei im selben Jahr gestorben wie Hannibal. Livius widerspricht, doch vielleicht lagen zwischen den beiden wirklich nur ein paar Monate.",
+      "spoken": "Auch Scipio ist nicht zu Hause gestorben. Weil man ihn in Rom angeklagt hatte, war er fortgegangen, und er wollte nicht einmal dort begraben werden. Manche schreiben, er sei im selben Jahr gestorben wie Hannibal. Livius widerspricht, doch vielleicht lagen zwischen den beiden wirklich nur ein paar Monate.",
+      "seconds": 14.391
     },
     {
       "id": "ende-grab",
