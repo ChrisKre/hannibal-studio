@@ -171,10 +171,10 @@ The numbers are in `data/block-style.json`, under `lights` and `air`, once for a
 
 | Use | Typeface | Size | Standing |
 |---|---|---|---|
-| Names, dates, region names | Cinzel 700, capitals | Date scroll 17, labels 14, region names 30 at half strength | Typeface decided; sizes proposals |
+| Names, dates, region names | Cinzel 700, capitals | Date 19 on a strip of parchment, labels 14, region names 30 at half strength | Typeface decided; sizes proposals |
 | Card headings | Cinzel 700, letter-spaced | 12 | Proposal |
 | Card text | Alegreya 700 and italic | 16 | Proposal |
-| Captions | Alegreya Sans 500 | 19 | Proposal |
+| Captions | Fondamento, dark ink on a strip of parchment | 23 | Follows the [ribbon](decisions/2026-12-30-speech-on-a-ribbon.md); a film with another sign style keeps the dark plate and Alegreya Sans |
 
 Labels on the map are cream (`#fbf6e8`) with a dark soft shadow.
 

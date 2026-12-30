@@ -10,4 +10,4 @@ The owner had written: "I don't like the speeche bubbles. You are the designer!"
 
 Not chosen, and deleted: words alone on a darkened map; words on a cloth in the side's colour. The medieval book and every other look stay available for a single film.
 
-Open: he also wrote, "Maybe we also need some special scenes to introduce new characters. If it fits the story." He gave that workshop to his project "Innovator". Where the ribbon leaves the banner follows once the new banners are chosen. Date, chapter and caption are not in this style yet.
+Open: he also wrote, "Maybe we also need some special scenes to introduce new characters. If it fits the story." He gave that workshop to his project "Innovator". Where the ribbon leaves the banner follows once the new banners are chosen. Chapter and title cards are designed separately.

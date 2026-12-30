@@ -18,6 +18,7 @@ import { BlockRenderer } from "./blocks.ts";
 import { drawKits } from "../kits/draw.ts";
 import { credit } from "./ground.ts";
 import { look, SIGN_FONTS } from "../kits/signs/look.ts";
+import { strip } from "../kits/signs/told.ts";
 import { drawSigns, type SignShown } from "../kits/signs/draw.ts";
 import { drawWakes } from "../kits/wake/draw.ts";
 import { CAMPAIGN, COLOURS } from "../scene/settings.ts";
@@ -242,7 +243,7 @@ export class BlockView {
     }
     if (this.r.on.map && this.named) this.names(ctx, cities, towns, u, heads.map((q) => q.box));
     this.water(ctx, plan, u);
-    this.over(ctx, m, u);
+    this.over(ctx, m, u, this.signs ?? scene.file.sign_style);
     // A sign of a group with a commander stands beside his banner.
     const banners = heads.filter((h) => h.l.alpha > 0.3).map((h) => ({ of: h.l.of, x: h.box[0], y: h.box[1], w: h.box[2] - h.box[0], h: h.box[3] - h.box[1] }));
     this.signsShown = drawSigns(ctx, m.signs ?? [], u, (p) => this.px(p), ({ sign }) => banners.find((h) => h.of.startsWith(`${onGroup(sign.on)}/`)) ?? null, m.spot?.strength, (of, kind) => look(of, this.signs ?? scene.file.sign_style, undefined, kind), banners, () => ({ ink: this.whole(), shows: [[0, 0], [w, 0], [w, h], [0, h]].map(([a, b]) => {
@@ -461,9 +462,11 @@ export class BlockView {
   }
 
   /** Effects and words. */
-  private over(ctx: Ctx, m: Moment, u: number): void {
+  private over(ctx: Ctx, m: Moment, u: number, style?: string): void {
     const [w, h] = [ctx.canvas.width, ctx.canvas.height];
     drawKits(ctx, m.effects, { px: (p) => this.px(p), u, t: m.t, ink: INK.name, halo: INK.halo });
+    const signs = look(undefined, style);
+    const told = signs.told === "ribbon";
     for (const s of m.texts) {
       if (s.alpha <= 0) continue;
       ctx.save();
@@ -482,6 +485,9 @@ export class BlockView {
         ctx.strokeText(s.text.toUpperCase(), x, y);
         ctx.fillStyle = INK.name;
         ctx.fillText(s.text.toUpperCase(), x, y);
+      } else if (s.screen && told) {
+        ctx.globalAlpha = 1;
+        strip(ctx, signs, s.text, s.kind === "counter", [s.screen[0] * w, s.screen[1] * h], u, s.alpha, m.t);
       } else if (s.screen) {
         const day = s.kind === "counter";
         ctx.font = day ? `700 ${20 * u}px Cinzel` : `500 ${25 * u}px "Alegreya Sans"`;

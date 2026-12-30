@@ -249,6 +249,10 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 
 **The ribbon** unrolls from the banner, folds back for each further line and carries the source small on its last fold. It moves in the wind, from west to east, and is blown away when its sentence ends. It needs about a second and a half to be read out in full, so a sign of less than three seconds is too short for it. The wind and the way it folds are invented.
 
+**Date, place and caption** stand on a strip of the same parchment, which hardly moves: a date runs out to the right, a caption opens from its middle. Dates keep the letters of the names on the map.
+
+![A date and a caption, before on a dark plate and now on a strip of parchment](evidence/strip.jpg)
+
 ![The eight further looks, four signs each](evidence/more-sign-styles.jpg)
 
 **The owner decides what the finished video shows,** on the studio page (`npm run studio`), in a scene that has signs:

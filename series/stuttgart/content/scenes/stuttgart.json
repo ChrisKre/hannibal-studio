@@ -4,6 +4,7 @@
   "script": "stuttgart-a",
   "stage": "stuttgart",
   "status": "draft",
+  "sign_style": "studio",
   "timing": {
     "words_per_minute": 130,
     "pause": 0.6,
