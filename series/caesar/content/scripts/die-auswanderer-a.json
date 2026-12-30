@@ -4,11 +4,12 @@
   "beats": [
     {
       "id": "feuer-haeuser",
-      "text": "Zwischen dem Rhein und dem Genfer See brennen etwa zwölf Städte und rund vierhundert Dörfer, und die Bewohner haben das Feuer selbst gelegt. Die Helvetier schneiden sich den Rückweg ab, damit, so erklärt es Caesar, alle eher bereit sind, jede Gefahr auf sich zu nehmen.",
+      "text": "Zwischen dem Rhein und dem Genfer See brennen nach Caesars Zählung etwa zwölf Städte und rund vierhundert Dörfer, und die Bewohner haben das Feuer selbst gelegt. Die Helvetier schneiden sich den Rückweg ab, damit, so erklärt es Caesar, alle eher bereit sind, jede Gefahr auf sich zu nehmen.",
       "see": "Towns and villages burn one after another between the Rhine and Lake Geneva; people and loaded wagons leave and do not turn back",
       "facts": [
         "helvetii-burn-their-homes",
-        "helvetii-shut-in"
+        "helvetii-shut-in",
+        "goldsworthy-burning-perhaps-exaggerated"
       ]
     },
     {
@@ -72,12 +73,15 @@
     },
     {
       "id": "bruecke-wall",
-      "text": "Während die Helvetier auf dem einen Ufer der Rhone auf seine Antwort warten, wächst auf dem anderen ein Wall, sechzehn Fuß hoch, also fast fünf Meter, und dazu ein Graben. Die Sperre reicht vom Genfer See bis zum Jura, rund achtundzwanzig Kilometer weit, und wird mit Wachen und kleinen Festungen gesichert.",
-      "see": "The wall and ditch grow piece by piece from the lake to the Jura; guard posts and small forts appear along it; the people wait across the river",
+      "text": "Während die Helvetier auf dem einen Ufer der Rhone auf seine Antwort warten, wächst auf dem anderen ein Wall, sechzehn Fuß hoch, also fast fünf Meter, und dazu ein Graben. Die Sperre reicht vom Genfer See bis zum Jura, rund achtundzwanzig Kilometer weit, und wird mit Wachen und kleinen Festungen gesichert. Lückenlos ist sie aber wohl nicht. Befestigt werden vermutlich nur die Stellen, an denen man leicht hinüberkommt.",
+      "see": "The wall and ditch grow piece by piece from the lake to the Jura; guard posts and small forts appear along it; gaps stay open where the bank is hard to climb; the people wait across the river",
       "facts": [
         "wall-from-the-lake-to-the-jura",
-        "caesar-plays-for-time"
-      ]
+        "caesar-plays-for-time",
+        "landmark-wall-not-continuous",
+        "goldsworthy-wall-perhaps-with-gaps"
+      ],
+      "says_disputed": true
     },
     {
       "id": "bruecke-zeit",
@@ -156,10 +160,11 @@
     },
     {
       "id": "grenze-rhone",
-      "text": "Was immer ihn treibt, er führt sein Heer über die Rhone. Hier endet seine Provinz.",
+      "text": "Was immer ihn treibt, er führt sein Heer über die Rhone. Hier endet seine Provinz. Ohne Erlaubnis des Senats darf er sie mit seinem Heer nicht verlassen.",
       "see": "The legions cross the Rhône and step over the lit border of the province",
       "facts": [
-        "caesar-leaves-his-province"
+        "caesar-leaves-his-province",
+        "landmark-crossing-the-rhone-was-forbidden"
       ]
     },
     {
@@ -174,12 +179,13 @@
     },
     {
       "id": "fluss-ueberfall",
-      "text": "Das letzte Viertel ist damit allein, denn von drüben kann ihm niemand mehr helfen. Nach Mitternacht bricht Caesar mit drei Legionen auf und überfällt Menschen, die weder kampfbereit sind noch mit einem Angriff rechnen. Einen großen Teil von ihnen lässt er niedermachen, die übrigen fliehen und verstecken sich in den nächsten Wäldern.",
+      "text": "Das letzte Viertel ist damit allein, denn von drüben kann ihm niemand mehr helfen. Nach Mitternacht bricht Caesar mit drei Legionen auf und überfällt Menschen, die weder kampfbereit sind noch mit einem Angriff rechnen. Einen großen Teil von ihnen lässt er niedermachen, die übrigen fliehen und verstecken sich in den nächsten Wäldern. Dabei hat Caesar sie vorher nicht einmal aufgefordert, die Freunde Roms in Ruhe zu lassen.",
       "see": "Three legions leave their camp in the dark; they fall on the people at the bank; the rest run for the woods while the others stand helpless across the water",
       "facts": [
         "saone-attack-on-the-last-quarter",
         "saone-bridged-in-a-day",
-        "divico-offers-peace"
+        "divico-offers-peace",
+        "landmark-attack-without-a-warning"
       ],
       "says_disputed": true
     },
