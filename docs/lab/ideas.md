@@ -30,6 +30,9 @@
 | 18 | [Troops worked out man by man](#18-troops-worked-out-man-by-man) | Animation | M to L | Medium | **Picked** 30 Dec 2026, issue #835; other weapons and horse are explored further |
 | 19 | [Hannibal as an animated figure](#19-hannibal-as-an-animated-figure) | Animation | M | High | **Dropped** 30 Dec 2026 |
 | 20 | [Horse, arrows, spears, elephants](#20-horse-arrows-spears-elephants) | Animation | M to L | Medium | **Picked** 30 Dec 2026: horse, javelins, elephants, issue #862; formations are explored further |
+| 21 | [The rain before the battle](round-2.md#the-rain-before-the-battle) | Maps | M | Low | **Picked** 30 Dec 2026 for Hannibal episode 6, issue #842 |
+| 22 | [The star over the pass](round-2.md#the-star-that-dates-the-pass) | Storytelling | S | Medium | **Picked** 30 Dec 2026, only as an easter egg in Hannibal episode 4, issue #851 |
+| 23 | [The ring at Cannae](round-2.md#the-ring-at-cannae) | Storytelling | M | Medium | Tested; second version made after the owner's answer, waits for him |
 
 ## Tested
 
