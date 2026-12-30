@@ -1429,6 +1429,7 @@
           -120000
         ]
       ],
+      "beside": "right",
       "of": "gauls",
       "facts": [
         "pass-hard-not-impossible"
