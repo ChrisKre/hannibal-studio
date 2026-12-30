@@ -34,14 +34,14 @@ const MEN: Men[] = [{ at: "a", foot: 40000, horse: 6000, assume: "test" }];
 const LOSE: Men[] = [{ at: "a", foot: 40000, horse: 6000, elephants: true, assume: "test" }, { at: "a +8", seconds: 3, foot: 30000, horse: 5000, elephants: true, assume: "test", leave: [{ foot: 5000, to: "hanno", stay: true, why: "test" }] }];
 const all = (["column", "loose", "closed"] as const).map((order) => ({ orders: [{ at: "a", order }] }));
 
-test("Men on the map: one for 500, in every order; a handful for few; a plain slab where nobody knows", () => {
+test("Men on the map: one for 500, in every order; a handful for few; a band where nobody knows how many", () => {
   for (const o of all) {
     const m = men(army(MEN, o), 1).filter((q) => !q.pack);
     assert.deepEqual([m.filter((q) => !q.horse).length, m.filter((q) => q.horse).length], [80, 12]);
   }
   assert.equal(men(army([{ at: "a", few: true, assume: "test" }]), 1).length, 5);
-  const slab = planAt(army([{ at: "a", unknown: true, assume: "test" }]), open, 1).blocks.filter((b) => b.side !== "trodden");
-  assert.deepEqual([slab.length, slab[0]!.act], [1, undefined]);
+  const some = men(army([{ at: "a", unknown: true, assume: "test" }]), 1).filter((q) => !q.pack);
+  assert.deepEqual([some.length, some.filter((q) => q.horse).length], [17, 0], "an army of small men even without a number (decided 29 Dec 2026, 20:55)");
   const p = planAt(army(MEN), open, 1);
   assert.equal(p.blocks.filter((b) => b.act?.tall && b.act.kind !== "horse").length, 92);
   assert.ok(p.units.length < 200, "woods keep clear of some of them, not of all");

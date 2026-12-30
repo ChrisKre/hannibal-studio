@@ -145,6 +145,14 @@ test("Block plan: elephants swim in the river and not on a raft; a swimming hors
   assert.ok(way.some((p) => p[0] < 60) && way.some((p) => p[0] > 540));
 });
 
+test("Block plan: among small men an elephant is an animal, on land and on a raft; among blocks it keeps its tusks", () => {
+  for (const [look, act, tusks] of [["men", "elephant", 0], ["blocks", undefined, 2]] as const) {
+    const s = scene(group("e", "elephant", "carthage", stand(1000, 0)));
+    const plan = planAt({ ...s, file: { ...s.file, troops: [{ at: 0, look }] } } as typeof s, plain, 1);
+    assert.deepEqual([plan.blocks.find((b) => b.mark === "tusk")!.act?.kind, plan.props.filter((p) => p.kind === "tusk").length], [act, tusks]);
+  }
+});
+
 test("Block plan: a ship carries its side's stripe and leaves a wake; the wide stage round a crossing is drawn", () => {
   const s = scene(group("s", "ship", "rome", stand(1000, 0)));
   const p = planAt(s, plain, 1);

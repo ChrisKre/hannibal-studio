@@ -1098,16 +1098,7 @@
         {
           "at": "rom",
           "unknown": true,
-          "facts": [
-            "scipio-lands-at-massalia"
-          ],
-          "undefined": {
-            "at": "die-frage-der-folge",
-            "unknown": true,
-            "facts": [
-              "scipio-lands-at-massalia"
-            ]
-          }
+          "assume": "The number of Scipio's men is not told here; one band of men stands for them, and no number is shown."
         }
       ],
       "leader": {

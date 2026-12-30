@@ -39,6 +39,8 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 
 ## The look
 
+- **Few long scenes, few cuts.** A cut only where the story changes its place, few maps, and the same place always from the same view. [29 Dec][29y]
+- **Nobody walks on or through a river:** boats, rafts or swimming that is drawn. Troops move slowly. [29 Dec][29y]
 - **There is one look, the block style:** a dark, serious 3D ground seen from high above, without a tilted camera, finished with thin ink lines and soft depth. Rules and numbers: [style guide](style.md), `data/block-style.json`. [26 Dec][26b] [26 Dec][26h] [25 Dec][25b]
 - Every picture is drawn with the kit in `scratch/blocks/`. Pages about looks that are out are deleted; the one exception is the page of old elements, which nobody takes as a model. [26 Dec][26e] [27 Dec][27a]
 - **One empire has one colour everywhere:** Carthage dark green, Rome red, Saguntum violet. [8 Dec][8j] [26 Dec][26b]
@@ -75,7 +77,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 
 - **Fights are slow and heavy.** The tempo is that of the test clip, in one small file. A fight that decides something gets 30 to 90 seconds, a skirmish 15 to 20, and a beat may last longer than its words. [27 Dec][27a] [27 Dec][27b]
 - **Fights are seen from a distance,** not close up: the picture is at least 4 km wide. [28 Dec][28b] A short closer moment in real men is the exception, and the owner judges each one. [28 Dec][28l]
-- **One fight for all looks.** Blocks for marches and maps, living mass for large fights from 4 km, real men for short closer moments. [28 Dec][28l]
+- **A film shows its troops in one way from beginning to end: as small men,** also where nobody gives their number. The studio keeps blocks and the living mass as looks. [29 Dec][29y] [28 Dec][28l]
 - Men may leave their block's square: they turn, step back, fall and flee one by one. Where the unit stands and how many blocks fall stays. [28 Dec][28l]
 - In a battle a block has no fixed number of men. Only the ratio between the two sides is right. [27 Dec][27a]
 - **A fight is written as a short order:** who meets whom, from which side, when they first touch, who breaks when. The studio works out the steps; what is set by hand wins. [28 Dec][28f]
@@ -85,7 +87,6 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - What a unit has lost it lacks in its next fight. Tiredness is not shown. [28 Dec][28f]
 - A fallen block tips over and lies there, dark, until the scene ends. [27 Dec][27c]
 - In close pictures the front row of a unit carries its sign, in a marching column every block. [28 Dec][28i]
-- Blocks stay the main look. A close scene may draw its troops as a living mass or as small men instead, from any second on. [28 Dec][28k]
 - A position is raised ground: troops stand on ramparts and walls as on a hill. An unbroken wall is stormed only with ladders, a ram or a tower that a source names. [28 Dec][28a]
 - Shields and weapons show only in the front rank and only close up. A formation needs a source for that army: tight lines at the Rhône and Cannae, a tight group with shields in front at the gate of New Carthage in 209 BC. [27 Dec][27c] [28 Dec][28d]
 - Archers and other kinds of troops stay out until a video needs them and a source is found. [26 Dec][26b]
@@ -155,6 +156,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Each feature gets one folder in `docs/features/`: what is true, the formats, what is open, and the evidence. [27 Dec][27d]
 - The owner has about 8 hours a week. His time goes to taste and truth. [5 Dec][5c] [15 Dec][15c]
 
+[29y]: decisions/2026-12.md#29-december-2026-2055-a-calmer-film-one-kind-of-unit
 [29w]: decisions/2026-12.md#29-december-2026-1752-the-narrator-is-a-storyteller
 [29r]: decisions/2026-12.md#29-december-2026-1800-one-shared-studio-a-folder-per-series
 [29a]: decisions/2026-12.md#29-december-2026-0009-a-banner-for-every-commander
@@ -175,7 +177,6 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 [29march]: decisions/2026-12.md#29-december-2026-2018-armies-march-as-one-column
 [28m]: decisions/2026-12.md#28-december-2026-2319-the-commander-stands-on-the-map-his-men-are-small-and-go-loose
 [28l]: decisions/2026-12.md#28-december-2026-2131-how-single-men-move-and-which-look-does-what
-[28k]: decisions/2026-12.md#28-december-2026-2128-three-looks-for-troops
 [28j]: decisions/2026-12.md#28-december-2026-1953-small-towns-as-a-few-houses
 [28i]: decisions/2026-12.md#28-december-2026-1924-the-front-row-carries-the-sign
 [28h]: decisions/2026-12.md#28-december-2026-1743-the-books-are-read-in-the-order-of-the-war

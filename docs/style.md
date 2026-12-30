@@ -52,7 +52,7 @@ The camps are the owner's pick of 26 December. Their plan, size and number of te
 | A dark, serious 3D ground seen from high above, with ink edges, one low sun and real shadows. The camera does not tilt | Decided |
 | **Block = troops, round piece = one person, portrait square = a main character** | Decided |
 | A unit is one thing made of solid blocks. In close pictures the front row carries the unit's mark, in a marching column every block (28 Dec); on the campaign map the mark lies once across the whole army (27 Dec). One unit is one body the sources name | Decided |
-| Blocks are the main look. A close scene may show its troops as a living mass or as small men ([three looks](features/renderer/README.md#three-looks-for-troops)) | Decided 28 Dec |
+| A film shows its troops in one way from beginning to end, as small men ([decided](decisions.md#the-look)); blocks and the living mass stay as looks of the studio ([three looks](features/renderer/README.md#three-looks-for-troops)) | Decided 29 Dec |
 | **On the campaign map 1 block stands for 1,000 men** ([#502](https://github.com/ChrisKre/hannibal-studio/issues/502), `src/scene/counts.ts`). **In battle scenes a block has no fixed value:** only the ratio between the two armies is right, and a fallen block is not a counted loss. Where no source tells losses, blocks are pushed and do not fall | Decided 27 Dec |
 | Fights are slow and heavy: about 30 to 90 seconds each. True walking and fighting speed only very close up ([#501](https://github.com/ChrisKre/hannibal-studio/issues/501)) | Decided 27 Dec, the numbers wait for the tempo clip |
 | **Fights are seen from a distance:** the picture is at least 4 km wide. The check refuses less (`nearest_km` in `data/battle-tempo.json`); the width itself stands in the scene file, `width_km` of each camera key. A short closer moment in real men needs the owner's yes, written in the camera key as `nearer` | Decided 28 Dec |
@@ -116,7 +116,7 @@ Not decided by the owner. The recommendations are the agent's; nothing here is a
 
 | Question | Recommendation |
 |---|---|
-| How do elephants look on a raft? | On land, blocks with tusks. The trial shows one large block with tusks on the raft too; a modelled animal is the other way |
+| How do elephants look among small men? | As small animals with a driver, on land, on a raft and in the river: drawn so in the nine-scene Rhône film (29 December), because troops there are small men throughout. Blocks with tusks stay in films drawn with blocks |
 | Does the [ladder of four lights](#light) stay? | Keep it: the trial already draws day, evening, golden hour and night |
 | Do the hatched fields stay? | Drop them: they are flat paint and compete with the ink edges |
 | How much do units grow when the camera comes near? | The renderer draws a unit 4 % of the picture's width up to 6 km across and 2 % from 18 km, evenly in between: a proposal (`close` in `data/block-style.json`) |
