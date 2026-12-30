@@ -4,6 +4,8 @@
   "type": "module",
   "dependencies": {
     "@fontsource/archivo-black": "^5.0.0",
+    "@duckdb/node-api": "2.0.1-r.2",
+    "@fontsource/barlow-semi-condensed": "^5.0.0",
     "@fontsource/fraunces": "^5.0.0",
     "@fontsource/space-grotesk": "^5.0.0",
     "@fontsource/inter-tight": "^5.0.0",
