@@ -88,6 +88,35 @@ Holds for every battle with a `version` (`src/scene/lead.ts`). Units on a march 
 - **A unit keeps what it has lost** within a battle. From one battle to the next the number of `blocks` is still written by hand.
 - **Cost:** the big fight at the Rhône takes about 9 seconds to work out instead of 2.5, once per change.
 
+## Blocks with weight
+
+Holds for a scene whose `troops` are `blocks` from its first second to its last (`src/scene/block-moves.ts`). The scene file needs no new word: the same order gives this movement there, and the old one everywhere else.
+
+| When a unit | Its blocks |
+|---|---|
+| Marches | Are lifted, brought forward and set down. The next rank follows about a quarter of a stride later, so a wave runs through the unit. Moved faster than 1.8 strides a second it steps lower, or it would flicker |
+| Is struck first | Jump and tilt; the blow runs on from neighbour to neighbour and grows weaker. Horse strikes hardest |
+| Gives ground | Go back in shoves of about half a block, each within 0.65 seconds, instead of sliding. How far and until when comes from `give` |
+| Presses, or gives way | Lean in, or tilt back; most in the front rank |
+| Is pressed from three sides or more | Close up by 8 in 100 |
+| Loses one | It tips over its own edge, away from the nearest foe, and lies on its side without its sign. Horse goes over sideways |
+| Breaks | Run one after another, from the rear and from the end that breaks first |
+
+| Kind | Its own way | Rests on |
+|---|---|---|
+| Gauls | Each steps at his own beat; they run over the last 9 lengths at 1.6 lengths a second | A drawing choice |
+| Legion | Its groups step in turn; the gaps shut one after another within about 2 seconds of the first touch | That gaps close in the fight is [the rule above](#what-a-unit-is); how they shut is a drawing choice |
+| Heavy horse | Rocks as it gallops | A drawing choice |
+| Numidians | Ride in a ring before their foe instead of standing at him | That they circle and never close up is [the rule above](#what-a-unit-is); the ring is a drawing choice |
+| Elephants | Give way to nobody. Sent through a unit (`march` to a place behind it), they push its blocks aside; the ground shakes the ones nearby | A drawing choice. Who falls says `lose` alone |
+
+- **The usual losses are reckoned for a whole side and rounded once,** then shared out. A written number stays as it is written.
+- **Units on their way are as large as in the fight,** in a scene that has a battle.
+- **Nobody stands in another:** whoever is shaken into his neighbour pushes him on. `tests/block-moves.test.ts` measures it, and that nobody jumps.
+- **Not tried:** steep slopes, brooks, walls, light troops that throw and fall back. Javelins of the Numidians are written as a [volley](#javelins-and-arrows).
+
+![An invented fight on the real ground at the Rhône](evidence/weight.jpg)
+
 ## Single men
 
 Holds for the look `men` (`src/scene/men.ts`); how a scene names its look: [renderer](../renderer/README.md). **The fight is worked out by blocks, whatever the look.** Each man then follows the way of his own block, with a delay of his own.
