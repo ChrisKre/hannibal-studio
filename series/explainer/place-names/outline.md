@@ -1,6 +1,6 @@
 # Outline: Warum heißt dein Ort so?
 
-**Open, not decided.** The order is worked out in the [beat sheet](beatsheet.md). The first map explainer, chosen by the owner on 30 December 2026. This is the step before a beat sheet: what the film could show, in which order, and what it rests on. The title is a working title.
+**Open, not decided.** The [beat sheet](beatsheet.md) has gone further since: 26 minutes instead of nine steps, with the history of single villages. The first map explainer, chosen by the owner on 30 December 2026. This is the step before a beat sheet: what the film could show, in which order, and what it rests on. The title is a working title.
 
 ## The film in one sentence
 
@@ -48,7 +48,7 @@ Two states, kept apart. Nothing here is a fact yet; the research steps of the st
 
 - Walter Wenzel, [Der Slawengau Quezici im Licht der Ortsnamen](https://journals.qucosa.de/ni/article/download/542/531/523), Namenkundliche Informationen 105/106 (2015), pages 405 and 406. Names on -(ov)ici are the older type and mean "people of ...", those on -ov are possessive and belong to the younger types. It covers one district near Leipzig.
 - Walter Wenzel, [Namengeographie, Namenstratigraphie und Siedlungsgeschichte](https://namenkundliche-informationen.de/ni/article/download/614/603/595), Namenkundliche Informationen. The same order of age for the whole Old Sorbian area, so not for Mecklenburg.
-- Gero Lietz, [Dobristroh oder Freienhufen, Horka oder Wehrkirch?](https://namenkundliche-informationen.de/ni/article/view/362), Namenkundliche Informationen (2004), pages 45 to 77, CC BY 3.0 DE. The summary and pages 45 to 56 were read. In Saxony nearly 80 % of the old names came back, in Brandenburg most did not.
+- Gero Lietz, [Dobristroh oder Freienhufen, Horka oder Wehrkirch?](https://namenkundliche-informationen.de/ni/article/view/362), Namenkundliche Informationen (2004), pages 45 to 77, CC BY 3.0 DE. All of it was read, as a scan. In Saxony nearly 80 % of the old names came back, in Brandenburg most did not.
 
 **Read only through a tool that sums up pages.** The files could not be downloaded, so nothing may be quoted:
 
