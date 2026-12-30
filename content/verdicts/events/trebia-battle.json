@@ -1,8 +1,8 @@
 {
   "event": "trebia-battle",
-  "hash": "d6662792f7371c63859356a5a9c5eb9b36e23cc601cec436e36333de2a36838e",
+  "hash": "bd7813d13da72843ada767dd79da0dcb5de92441f8827aa70a146bde3c6ba364",
   "verdict": "supported",
-  "reason": "Polybius 3.72 and 3.74 fix the fight at the river, with the elephants on the wings, and Polybius 3.72 and Livy 21.54-55 have Hannibal leading in person; midwinter fits the guessed December.",
+  "reason": "Polybius 3.72 and 3.74 set the fighting by the Trebia with Hannibal himself leading out his army and elephants in the line; the December 218 date is marked as a guess and fits the winter solstice season in 3.72.3 and the 217 consuls still awaiting office on Lazenby p58.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-30"
 }
