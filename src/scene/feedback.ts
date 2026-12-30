@@ -5,11 +5,12 @@
  * version is up.
  *
  *   npm run storyboard -- round FILE   the issues one feedback round becomes (FILE: the episode's store documents)
+ *   npm run storyboard -- ideas EPISODE   the open ideas its storyboard has to answer (#844)
  *   npm run storyboard -- note BRIEF   the message for the owner when version N of a brief is published
  */
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { type Brief } from "./brief.ts";
+import { type Brief, openIdeas, type PlanIdea } from "./brief.ts";
 
 export type Lane = "scene" | "map" | "script" | "research" | "export";
 export interface Box {
@@ -281,6 +282,7 @@ export function note(b: Brief, title: string, pageUrl: string): string {
     ...declined,
     t.changed.length ? `Changed cards: ${t.changed.join(", ")}.` : "No card changed.",
     last ? `What changed: ${last.what}` : "",
+    ...(b.ideas ?? []).map((x) => x.state === "used" ? `Idea used: ${x.id} (${(x.beats ?? []).join(", ")})${x.why ? `, ${x.why}` : ""}` : `Idea not used: ${x.id}. ${x.why ?? "No reason given."}`),
     `Open it: ${pageUrl}#${b.episode}/storyboard`,
   ].filter(Boolean).join("\n");
 }
@@ -310,11 +312,21 @@ export async function storyboardCommand(root: string, args: string[], pageUrl: s
     console.log(note(b, e.number ? `Episode ${e.number}, ${e.title}` : b.episode, pageUrl));
     return 0;
   }
+  if (what === "ideas" && arg) {
+    const file = (...at: string[]) => join(root, "content", ...at);
+    if (!existsSync(file("episodes", `${arg}.json`))) { console.error(`no episode "${arg}" in content/episodes/`); return 1; }
+    const plan = existsSync(file("series", "plan.json")) ? (JSON.parse(readFileSync(file("series", "plan.json"), "utf8")) as { ideas?: PlanIdea[] }) : {};
+    const open = openIdeas(plan.ideas, arg);
+    console.log(open.length ? `${open.length} open idea${open.length === 1 ? "" : "s"} for ${arg}. The storyboard answers each in "ideas": used (with its cards) or declined (with why).` : `No open idea for ${arg} in the series plan.`);
+    for (const x of open) console.log(`\n${x.id}${x.issue ? ` (#${x.issue})` : ""}\n  ${x.what ?? ""}`);
+    console.log("\nLook at the open lane:scene issues for this episode too; an idea that is missing here goes into the plan first.");
+    return 0;
+  }
   if (what === "lessons" && arg) {
     const { lessons } = await import("../studio/corrections.ts");
     console.log(lessons(root, arg));
     return 0;
   }
-  console.error("Usage: npm run storyboard -- round STORE.json | note BRIEF | lessons BRIEF | series STORE.json");
+  console.error("Usage: npm run storyboard -- round STORE.json | note BRIEF | ideas EPISODE | lessons BRIEF | series STORE.json");
   return 1;
 }

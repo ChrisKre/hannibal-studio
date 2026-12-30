@@ -42,6 +42,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - New facts never change a story silently. Only an outline's events and gaps may change without the owner, and the episode in production and the next three are firm. [7 Dec][7c] [17 Dec][17b]
 - An episode's status is `outline`, `draft`, `review`, `locked` or `published`. `review` comes with the owner's yes to the Film; the last two are his. [7 Dec][7b] [26 Dec][26f]
 - A storyboard starts from a list of what each beat shows and comes in versions. The owner comments card by card, and each new version answers every comment. [8 Dec][8d] [7 Dec][7g] [8 Dec][8b]
+- **Every storyboard uses each open idea for its episode, or says why not,** in every series. [30 Dec](decisions/2026-12-30-storyboards-answer-ideas.md)
 - All the owner's comments on the pages are picked up, wherever he leaves them. [8 Dec][8c]
 - **The agent makes the whole scene first; the owner corrects it and may add single things.** What he changed by hand is locked. [15 Dec][15a] [25 Dec][25a]
 - **The Rhône half of episode 4 is `rhone-uebergang-d`,** nine long scenes on two maps, told by the narrator; the older versions are deleted. [30 Dec][30film] [30 Dec][30rhone]

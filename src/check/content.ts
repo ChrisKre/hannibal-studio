@@ -10,7 +10,7 @@ import { basename, dirname, join, relative, resolve, sep } from "node:path";
 import { checkContext } from "./context.ts";
 import { checkDocs } from "./docs.ts";
 import { checkEpisodes } from "./episodes.ts";
-import { type Brief, castProblems, replyProblems } from "../scene/brief.ts";
+import { type Brief, castProblems, ideaProblems, type PlanIdea, replyProblems } from "../scene/brief.ts";
 import { realmTrackProblems } from "../scene/realm-track.ts";
 import { readStage } from "../map/ground-pack.ts";
 import { placementProblems } from "../scene/stand-check.ts";
@@ -592,7 +592,11 @@ export function checkProject(root: string, only?: string[]): Issue[] {
   // The sound catalogue (#323): a licence that allows monetized videos, files as they were hashed, the owner's releases.
   if (!wanted || wanted.some((w) => /^content\/(sounds|releases)\//.test(w))) out.push(...soundProblems(p.root));
   const factIds = new Set(p.ids("facts"));
+  // The open ideas of the series plan, which every storyboard answers (#844). A plan that is no JSON is reported by checkSeriesPlan.
+  let ideas: PlanIdea[] | undefined;
+  try { ideas = p.read<{ ideas?: PlanIdea[] }>("series", "plan")?.ideas; } catch { ideas = undefined; }
   each<Brief>("briefs", (id, b) => [
+    ...ideaProblems(b, ideas).map((text) => ({ level: "error" as const, where: `briefs/${id}`, text })),
     ...replyProblems(b).map((text) => ({ level: "error" as const, where: `briefs/${id}`, text })),
     // Its cast lists against the element catalogue and the counter rule (#185).
     ...castProblems(b, (f) => factIds.has(f)).map((x) => ({ ...x, where: `briefs/${id}` })),
