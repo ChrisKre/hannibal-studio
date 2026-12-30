@@ -59,7 +59,7 @@ Datasets by their id: [datasets.md](datasets.md).
 
 ## Shortlist
 
-The ten best, in the order recommended on 30 December 2026: **30, 3, 13, 41, 1, 37, 32, 35, 40, 6**. The owner chooses the first episode. A page with a picture of each: [Ten film ideas](https://claude.ai/artifact/XJ3sQALB9m4nwJVMV3j4b2).
+The ten best, in the order recommended on 30 December 2026: **30, 3, 13, 41, 1, 37, 32, 35, 40, 6**. The owner chose 30 as the first episode. A page with a picture of each: [Ten film ideas](https://claude.ai/artifact/XJ3sQALB9m4nwJVMV3j4b2).
 
 The second count changed three of them: 3 and 6 had to be reworded, 35 was wrong. **Lesson: work a number out again, a second way and by someone who has not seen it, before it is shown.**
 
