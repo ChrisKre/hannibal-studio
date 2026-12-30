@@ -237,7 +237,7 @@ function factView(p: Project, id: string): FactView {
   const f = p.read<Fact>("facts", id);
   if (!f) return { id, claim: "(no such fact)", kind: "?", status: "missing", questionable: [], rivals: [], sources: [] };
   const v = p.verdictOf(id)?.verdict;
-  const status = p.isChecked(id) ? "checked" : v === "supported" ? "verified" : v ? `verifier: ${v}` : f.status === "compared" ? "compared" : String(f.status);
+  const status = p.isChecked(id) ? "checked" : v === "supported" ? "verified" : v ? `verifier: ${v}` : p.notJudgedHere(id) ? "not judged here" : String(f.status);
   const sources = (f.sources ?? []).map((s) => {
     const src = p.read<Source>("sources", s.source);
     return src ? `${src.document} ${src.passage}` : s.source;

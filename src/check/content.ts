@@ -243,6 +243,16 @@ export class Project {
     return this.verdictHash(f, id) === v.hash ? v : undefined;
   }
 
+  /** A fact on one of the owner's books, where this check cannot see them. */
+  factUnseen(id: string): boolean {
+    return this.unseen((this.read<Fact>("facts", id)?.sources ?? []).map((s) => s.source)).length > 0;
+  }
+
+  /** The verifier has judged the fact, but whether that still holds shows only where the private library is (#377). */
+  notJudgedHere(id: string): boolean {
+    return this.read<Fact>("facts", id)?.status === "compared" && this.read<Verdict>("verdicts", id) !== undefined && this.factUnseen(id);
+  }
+
   /** Verified: compared by the researcher, and found supported by the independent verifier, for the fact as it is now. */
   isVerified(id: string): boolean {
     return this.verdictOf(id)?.verdict === "supported";
@@ -311,7 +321,7 @@ export function checkFact(p: Project, id: string, f: Fact): Issue[] {
   const unseen = p.unseen(sources.filter((s) => isObj(s) && typeof s.source === "string").map((s) => s.source));
   if (f.status === "compared" && unseen.length) {
     // GitHub cannot see the owner's books. The full check runs where the library is: in the owner's sessions and hooks.
-    warn(`comparable only where the private library is (HANNIBAL_LIBRARY): ${unseen.join(", ")}. Not checked here`);
+    // checkProject says how many these are, in one line.
   } else if (f.status === "compared") {
     if (!sources.length) err('"compared" needs at least one source');
     for (const s of sources) {
@@ -451,12 +461,20 @@ export interface Review {
   sentences: { beat: string; n: number; text: string; verdict: (typeof VERDICTS)[number]; reason: string }[];
 }
 
+/** How a script stands with the fact-checker. "unseen": reviewed, but whether that still holds shows only where the private library is. */
+export function reviewState(p: Project, id: string): "none" | "current" | "lapsed" | "unseen" {
+  const s = p.read<Script>("scripts", id);
+  const r = p.read<Review>("reviews", id);
+  if (!s || !r) return "none";
+  if ((s.beats ?? []).some((b) => p.unseen(beatSources(p, b)).length)) return "unseen";
+  return scriptHash(p, s) === r.hash ? "current" : "lapsed";
+}
+
 export function checkReview(p: Project, id: string, r: Review): Issue[] {
   const where = `reviews/${id}`;
   const s = p.read<Script>("scripts", id);
   if (!s) return [{ level: "error", where, text: `there is no script called "${id}"` }];
-  const seen = !(s.beats ?? []).some((b) => p.unseen(beatSources(p, b)).length);
-  if (seen && scriptHash(p, s) !== r.hash) return [{ level: "warning", where, text: "review has lapsed: the script or its passages changed. The fact-checker must read it again" }];
+  if (reviewState(p, id) === "lapsed") return [{ level: "warning", where, text: "review has lapsed: the script or its passages changed. The fact-checker must read it again" }];
   const out: Issue[] = [];
   for (const x of r.sentences ?? []) {
     const at = `${where}/${x.beat}#${x.n}`;
@@ -497,7 +515,7 @@ export function checkScript(p: Project, id: string, s: Script): Issue[] {
         continue;
       }
       if (f.status !== "compared") out.push({ level: "warning", where: w, text: `rests on "${fid}", which is ${f.status}, not compared` });
-      else if (!p.isVerified(fid)) out.push({ level: "warning", where: w, text: `rests on "${fid}", which the verifier has not found supported yet` });
+      else if (!p.isVerified(fid) && !(p.notJudgedHere(fid) && p.read<Verdict>("verdicts", fid)!.verdict === "supported")) out.push({ level: "warning", where: w, text: `rests on "${fid}", which the verifier has not found supported yet` });
       if (openRivals(f).length && !b.says_disputed)
         out.push({ level: "warning", where: w, text: `uses the disputed fact "${fid}" without saying so. Say it, then set "says_disputed": true` });
     }
@@ -542,6 +560,8 @@ export function checkProject(root: string, only?: string[]): Issue[] {
     return o;
   });
   each<Fact>("facts", (id, f) => checkFact(p, id, f));
+  const unseen = p.ids("facts").filter((id) => want("facts", id) && !out.some((i) => i.where === `facts/${id}` && i.text.startsWith("is not valid JSON")) && p.read<Fact>("facts", id)!.status === "compared" && p.factUnseen(id));
+  if (unseen.length) out.push({ level: "warning", where: "facts", text: `${unseen.length} not judged here: they rest on the owner's books, and the private library is missing (HANNIBAL_LIBRARY)` });
   each<Check>("checks", (id, c) => checkCheck(p, id, c));
   each<Verdict>("verdicts", (id, v) => checkVerdict(p, id, v));
   each<Script>("scripts", (id, s) => checkScript(p, id, s));
