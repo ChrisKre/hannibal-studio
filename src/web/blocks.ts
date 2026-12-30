@@ -144,7 +144,7 @@ export class BlockRenderer {
     }
     let rest = p.blocks;
     for (const [look, f] of this.figures) {
-      if (look === p.troops) rest = f.draw(p.blocks, p.raised ? raisedOn(this.on, p.raised.list, p.raised.u) : this.on, p.t);
+      if (look === p.troops) rest = f.draw(p.blocks, p.raised ? raisedOn(this.on, p.raised.list, p.raised.u) : this.on, p.t, p.camps.bare);
       else f.clear();
     }
     return rest;

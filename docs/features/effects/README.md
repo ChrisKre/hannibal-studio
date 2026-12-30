@@ -19,7 +19,7 @@ An effect follows from its second and a few numbers (where, when, how strong) al
 | Burning camp | a `fire` or `blaze` that stands in a `camp` | The camp's tents burn and char |
 | Smoke signal | `smoke` | A column that keeps its height on the picture and thins at the end |
 | Strike | `flashes` | A burst of light and a ring that widens |
-| Javelins and arrows | `volleys` | They leave the men who throw, fly in an arc and stay stuck in shields and ground ([format](../encounters/formats.md#javelins-and-arrows)) |
+| Javelins and arrows | `volleys` | They leave the men who throw, fly in an arc and stay stuck in shields and ground; with `pins` they nail shields together, which the men throw away ([format](../encounters/formats.md#javelins-and-arrows)) |
 | Fight | `fights` | Two units close up and push; the losing one is driven back and loosens |
 | Movement | `arrows` | An arched arrow that grows |
 | Highlight | `highlights` | A warm glow runs along a line, such as a river |

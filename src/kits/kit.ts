@@ -121,6 +121,18 @@ export interface Folk {
   go: number;
   war: number;
 }
+/** A shield that is on nobody's arm: carried off its place, falling, or on the ground. The renderer draws it as those of its side look, in every look of the troops. */
+export interface Shield {
+  side: string;
+  x: number;
+  y: number;
+  z: number;
+  /** Which way its outside looks, and its long side: east, north, up. */
+  out: [number, number, number];
+  long: [number, number, number];
+  /** How tall the man is whose shield it is, in metres. */
+  tall: number;
+}
 /** What effects, camps and cities put on the ground: pieces, trodden soil, flames, smoke and the glow of fires. */
 export interface Camps {
   parts: Part[];
@@ -129,6 +141,9 @@ export interface Camps {
   smoke: Puff[];
   glows: Glow[];
   folk?: Folk[];
+  shields?: Shield[];
+  /** The men (`Soldier.id`) who carry no shield of their own now: it hangs on another, or he has thrown it away. */
+  bare?: Set<string>;
 }
 
 /** One man where he stands at a second, for an effect that leaves troops or meets them. */
@@ -144,6 +159,11 @@ export interface Soldier {
   low: number;
   /** He runs from the fight. */
   flees: boolean;
+  /** Where he looks, clockwise from east in radians, and whose he is. */
+  h: number;
+  side: string;
+  /** How high he carries his shield above his feet, in his own heights; none for who has no shield. */
+  arm?: number;
 }
 
 /** Where an effect stands: `H` gives the same number for the same block, `mpu` metres per layout unit, `i` its place in the list. */
@@ -160,6 +180,10 @@ export interface Ground {
   shore?(x: number, y: number): number;
   /** The men of a group at any second, in the size of this picture; those of a people on the move and its wagons without women and children. */
   soldiers?(group: string, t: number): Soldier[];
+  /** The same men where the scene's own camera sees them at that second: who is chosen among them stays chosen, however the picture zooms. */
+  chosen?(group: string, t: number): Soldier[];
+  /** All entries of this effect that show now, this one among them. */
+  all?: readonly unknown[];
 }
 /** What an effect puts on the ground at one second: pieces, soil, flames, smoke and glow, which the renderer lights and hides behind hills. */
 export type Stand<Now> = (out: Camps, now: Now, ground: Ground) => void;
