@@ -118,19 +118,22 @@ test("draft needs a script; it may rest on unverified facts", () => {
   assert.deepEqual(t.errors(), []);
 });
 
-test("a film with a disputed fact told as plain cannot reach review", () => {
+test("a disputed fact told as plain holds back the release, not the film", () => {
   const t = project();
   const s = t.read("content/scripts/s.json");
   delete s.beats[1].says_disputed;
   t.put("content/scripts/s.json", s);
-  t.episode({ status: "draft", script: "s" });
-  assert.deepEqual(t.errors(), []);
-  assert.doesNotMatch(checkProject(t.root).map((i) => i.text).join("\n"), /ready for review/);
-  t.episode({ status: "review", script: "s" });
-  assert.match(t.errors()[0].text, /lacks 2 disputed facts in the script told as disputed, or marked with a reason/);
+  const open = /2 disputed facts in the script told as disputed, or marked with a reason/;
+  const texts = () => t.errors().map((i) => i.text).join("\n");
+  for (const status of ["draft", "review"]) {
+    t.episode({ status, script: "s" });
+    assert.deepEqual(t.errors(), [], status);
+  }
+  t.episode({ status: "locked", script: "s" });
+  assert.match(texts(), open);
   s.beats[1].dispute_not_told = { "town-falls": "Said in the beat itself.", "glass-town": "Said in the beat itself." };
   t.put("content/scripts/s.json", s);
-  assert.deepEqual(t.errors(), []);
+  assert.doesNotMatch(texts(), open);
 });
 
 test("review needs a current review without unsupported sentences; draft says when it is due", () => {

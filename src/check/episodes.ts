@@ -139,12 +139,13 @@ function needsFor(p: Project, e: Episode, status: string): string[] {
     const r = currentReview(p, e.script!);
     const beatsUnseen = script.beats.some((b) => p.unseen((b.facts ?? []).flatMap((f) => (p.read<Fact>("facts", f)?.sources ?? []).map((s) => s.source))).length);
     if (!r && !beatsUnseen) out.push(p.read<Review>("reviews", e.script!) ? "a new review by the fact-checker: the script or its passages changed" : "a review by the fact-checker");
-    const plain = script.beats.flatMap((b) => toldAsPlain(p, b)).length;
-    if (plain) out.push(`${plain} disputed fact${plain > 1 ? "s" : ""} in the script told as disputed, or marked with a reason (npm run check -- content/scripts/${e.script}.json)`);
     const bad = r?.sentences.filter((x) => x.verdict === "unsupported") ?? [];
     if (bad.length) out.push(`${bad.length} unsupported sentence${bad.length > 1 ? "s" : ""} rewritten (${bad.map((x) => `${x.beat} #${x.n}`).join(", ")})`);
   }
   if (at === 3) {
+    // Only before release: while an episode is being developed, a disputed fact is a warning and holds nothing back.
+    const plain = (script?.beats ?? []).flatMap((b) => toldAsPlain(p, b)).length;
+    if (plain) out.push(`${plain} disputed fact${plain > 1 ? "s" : ""} in the script told as disputed, or marked with a reason (npm run check -- content/scripts/${e.script}.json)`);
     const used = episodeFacts(p, e);
     const unseen = new Set(unseenFacts(p, used));
     const q = used.filter((f) => !unseen.has(f) && questionable(p, f).length && !p.isChecked(f));
