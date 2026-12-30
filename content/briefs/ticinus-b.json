@@ -11,7 +11,10 @@
       "answers": []
     }
   ],
-  "approved": null,
+  "approved": {
+    "version": 1,
+    "at": "2026-12-30T21:04:53Z"
+  },
   "ideas": [
     {
       "id": "strength-squares-across-episodes",
