@@ -1,0 +1,1107 @@
+{
+  "script": "syphax-und-masinissa-a",
+  "hash": "e82fa23e875f13884da93480430401d45a1287c44131591224042f7fad8d21e1",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "auftakt-flucht",
+      "n": 1,
+      "text": "Fünf Reiter jagen über eine Ebene in Afrika, und die Verfolger sind schon dicht bei ihnen.",
+      "verdict": "supported",
+      "reason": "Livy 29.32 [6]-[7]"
+    },
+    {
+      "beat": "auftakt-flucht",
+      "n": 2,
+      "text": "Einer der fünf ist verwundet.",
+      "verdict": "supported",
+      "reason": "Livy 29.32 [6]"
+    },
+    {
+      "beat": "auftakt-flucht",
+      "n": 3,
+      "text": "Es ist ein König ohne Reich, und von seinen Männern sind ihm nur diese vier geblieben.",
+      "verdict": "supported",
+      "reason": "Livy 29.32 [6], [12]"
+    },
+    {
+      "beat": "auftakt-flucht",
+      "n": 4,
+      "text": "Dann versperrt ihnen ein breiter Fluss den Weg.",
+      "verdict": "supported",
+      "reason": "Livy 29.32 [8]"
+    },
+    {
+      "beat": "auftakt-fluss",
+      "n": 1,
+      "text": "Sie treiben die Pferde ins Wasser, ohne zu zögern.",
+      "verdict": "supported",
+      "reason": "Livy 29.32 [8]"
+    },
+    {
+      "beat": "auftakt-fluss",
+      "n": 2,
+      "text": "Die Strömung reißt sie schräg flussabwärts, und vor den Augen der Verfolger gehen zwei von ihnen im Strudel unter.",
+      "verdict": "supported",
+      "reason": "Livy 29.32 [8]-[9]"
+    },
+    {
+      "beat": "auftakt-fluss",
+      "n": 3,
+      "text": "Die anderen sieht niemand mehr auftauchen.",
+      "verdict": "supported",
+      "reason": "Livy 29.32 [9]"
+    },
+    {
+      "beat": "auftakt-fluss",
+      "n": 4,
+      "text": "Also kehrt der Feind um und meldet seinem König, dass Masinissa tot ist.",
+      "verdict": "supported",
+      "reason": "Livy 29.32 [10]"
+    },
+    {
+      "beat": "auftakt-jubel",
+      "n": 1,
+      "text": "In Karthago hört man die Nachricht mit Freude, und bald kennt sie ganz Afrika.",
+      "verdict": "supported",
+      "reason": "Livy 29.32 [10]"
+    },
+    {
+      "beat": "auftakt-jubel",
+      "n": 2,
+      "text": "Doch zwischen den Büschen am anderen Ufer zieht sich ein Mann an Land, der noch gebraucht wird.",
+      "verdict": "supported",
+      "reason": "Livy 29.32 [9]"
+    },
+    {
+      "beat": "auftakt-jubel",
+      "n": 3,
+      "text": "In der letzten Schlacht dieses Krieges wird es auf seine Reiter ankommen.",
+      "verdict": "supported",
+      "reason": "Polybius 15.14, Livy 30.35 [1]-[2], [11]"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge sechsundzwanzig: Die Könige Numidiens.",
+      "verdict": "supported",
+      "reason": "title only"
+    },
+    {
+      "beat": "reiche-karte",
+      "n": 1,
+      "text": "Wer dieser Mann ist, versteht man erst, wenn man einige Jahre zurückgeht.",
+      "verdict": "supported",
+      "reason": "Transition, claims nothing"
+    },
+    {
+      "beat": "reiche-karte",
+      "n": 2,
+      "text": "In Numidien regieren damals zwei Könige.",
+      "verdict": "supported",
+      "reason": "Hoyos c5.3, Livy 24.48 [2], [13]"
+    },
+    {
+      "beat": "reiche-karte",
+      "n": 3,
+      "text": "Im Westen herrscht Syphax über das größere Reich, mit Menschen und Pferden im Überfluss.",
+      "verdict": "supported",
+      "reason": "Hoyos c5.3, Livy 24.48 [7], 30.11 [3]"
+    },
+    {
+      "beat": "reiche-karte",
+      "n": 4,
+      "text": "Im Osten leben die Massylier, das Volk, aus dem Masinissa kommt.",
+      "verdict": "supported",
+      "reason": "Hoyos c5.3, Livy 30.11 [1]"
+    },
+    {
+      "beat": "reiche-syphax",
+      "n": 1,
+      "text": "Syphax hatte sich mit Karthago verfeindet, und die beiden Scipionen, die damals in Spanien kämpften, schickten ihm drei Offiziere.",
+      "verdict": "supported",
+      "reason": "Livy 24.48 [1]-[3]"
+    },
+    {
+      "beat": "reiche-syphax",
+      "n": 2,
+      "text": "Im Gespräch mit ihnen merkte der König, wie wenig er vom Krieg zu Fuß verstand.",
+      "verdict": "supported",
+      "reason": "Livy 24.48 [4]-[5]"
+    },
+    {
+      "beat": "reiche-syphax",
+      "n": 3,
+      "text": "Sein Land war voll von Männern, aber sobald sie vom Pferd stiegen, waren sie nur noch ein Haufen.",
+      "verdict": "supported",
+      "reason": "Livy 24.48 [5]-[7]"
+    },
+    {
+      "beat": "reiche-syphax",
+      "n": 4,
+      "text": "Also bat er, dass einer der Römer bei ihm blieb.",
+      "verdict": "supported",
+      "reason": "Livy 24.48 [5]"
+    },
+    {
+      "beat": "reiche-drill",
+      "n": 1,
+      "text": "Der Mann hieß Quintus Statorius, und er brachte den jungen Numidiern bei, ihren Feldzeichen zu folgen und in der Reihe zu bleiben.",
+      "verdict": "supported",
+      "reason": "Livy 24.48 [9], [11]"
+    },
+    {
+      "beat": "reiche-drill",
+      "n": 2,
+      "text": "Bald darauf besiegte Syphax die Karthager in offener Schlacht.",
+      "verdict": "supported",
+      "reason": "Livy 24.48 [12]"
+    },
+    {
+      "beat": "reiche-drill",
+      "n": 3,
+      "text": "Rom hatte sich einen starken Freund gemacht, und es wird diese Reihen wiedersehen.",
+      "verdict": "supported",
+      "reason": "Livy 24.48 [13], 30.11 [4]"
+    },
+    {
+      "beat": "reiche-junge",
+      "n": 1,
+      "text": "Karthago verbündete sich daraufhin mit dem König der Massylier.",
+      "verdict": "supported",
+      "reason": "Livy 24.48 [13], 24.49 [2]-[4]"
+    },
+    {
+      "beat": "reiche-junge",
+      "n": 2,
+      "text": "Dessen Sohn war siebzehn Jahre alt und wollte den Krieg selbst führen, und der Vater gab nach.",
+      "verdict": "supported",
+      "reason": "Livy 24.49 [1], [4]"
+    },
+    {
+      "beat": "reiche-junge",
+      "n": 3,
+      "text": "Es war Masinissa.",
+      "verdict": "supported",
+      "reason": "Livy 24.49 [1]"
+    },
+    {
+      "beat": "reiche-junge",
+      "n": 4,
+      "text": "Zusammen mit den Karthagern schlug er Syphax so gründlich, dass der ältere König mit nur wenigen Reitern bis ans Ende Afrikas floh.",
+      "verdict": "supported",
+      "reason": "Livy 24.49 [4]-[5]"
+    },
+    {
+      "beat": "reiche-spanien",
+      "n": 1,
+      "text": "Auch in Spanien kämpfte Masinissa für Karthago.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [2]-[3]"
+    },
+    {
+      "beat": "reiche-spanien",
+      "n": 2,
+      "text": "Tag und Nacht hetzten seine Reiter das Heer des Publius Scipio, bis die Römer sich kaum noch aus dem Lager wagten.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [3]-[6]"
+    },
+    {
+      "beat": "reiche-spanien",
+      "n": 3,
+      "text": "Der alte Scipio kam aus diesem Feldzug nicht zurück.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [11], 26.18 [7]"
+    },
+    {
+      "beat": "reiche-spanien",
+      "n": 4,
+      "text": "Und genau diesem Reiterführer hat sein Sohn später heimlich die Hand gegeben.",
+      "verdict": "supported",
+      "reason": "Livy 28.35 [1]-[4], [12]-[13], 26.18 [7]"
+    },
+    {
+      "beat": "erbe-tod",
+      "n": 1,
+      "text": "Zu Hause hatte Masinissa inzwischen alles verloren.",
+      "verdict": "supported",
+      "reason": "Livy 29.29 [5]-[11]"
+    },
+    {
+      "beat": "erbe-tod",
+      "n": 2,
+      "text": "Während er in Spanien für Karthago kämpfte, starb sein Vater.",
+      "verdict": "supported",
+      "reason": "Livy 29.29 [6]"
+    },
+    {
+      "beat": "erbe-tod",
+      "n": 3,
+      "text": "Der Thron ging an einen alten Onkel, dann an dessen Sohn, und dann riss ein Rivale der Familie die Macht an sich und machte einen Jungen zum König.",
+      "verdict": "supported",
+      "reason": "Livy 29.29 [6]-[11]"
+    },
+    {
+      "beat": "erbe-heimweg",
+      "n": 1,
+      "text": "Masinissa setzt nach Mauretanien über und bittet den König dort so lange, bis der ihm viertausend Mann leiht, allerdings nur als Begleitung bis zur Grenze.",
+      "verdict": "supported",
+      "reason": "Livy 29.30 [1]-[4]"
+    },
+    {
+      "beat": "erbe-heimweg",
+      "n": 2,
+      "text": "Dort sammeln sich ungefähr fünfhundert Numidier um ihn.",
+      "verdict": "supported",
+      "reason": "Livy 29.30 [3]"
+    },
+    {
+      "beat": "erbe-heimweg",
+      "n": 3,
+      "text": "Es sind weniger, als er gehofft hat, und die Geliehenen muss er nach Hause schicken.",
+      "verdict": "supported",
+      "reason": "Livy 29.30 [4]"
+    },
+    {
+      "beat": "erbe-sieg",
+      "n": 1,
+      "text": "Er greift trotzdem an.",
+      "verdict": "supported",
+      "reason": "Livy 29.30 [5]-[6]"
+    },
+    {
+      "beat": "erbe-sieg",
+      "n": 2,
+      "text": "Schon nach dem ersten kleinen Erfolg strömen ihm die alten Soldaten seines Vaters zu, und mit ihnen besiegt er ein deutlich größeres Heer.",
+      "verdict": "supported",
+      "reason": "Livy 29.30 [7]-[9]"
+    },
+    {
+      "beat": "erbe-sieg",
+      "n": 3,
+      "text": "Dem Rivalen verzeiht er, seinen jungen Verwandten holt er an den Hof zurück.",
+      "verdict": "supported",
+      "reason": "Livy 29.30 [10]-[13]"
+    },
+    {
+      "beat": "erbe-sieg",
+      "n": 4,
+      "text": "Nun ist Masinissa König der Massylier.",
+      "verdict": "supported",
+      "reason": "Livy 29.30 [10]"
+    },
+    {
+      "beat": "erbe-warnung",
+      "n": 1,
+      "text": "Syphax hätte das vielleicht hingenommen, denn ihm war es ziemlich gleich, wer im Nachbarreich regierte.",
+      "verdict": "supported",
+      "reason": "Livy 29.31 [1]"
+    },
+    {
+      "beat": "erbe-warnung",
+      "n": 2,
+      "text": "Aber an seinem Hof sitzt gerade der Karthager Hasdrubal, der Masinissa aus Spanien kennt.",
+      "verdict": "supported",
+      "reason": "Livy 29.31 [1], [3]"
+    },
+    {
+      "beat": "erbe-warnung",
+      "n": 3,
+      "text": "Diese Flamme, warnt er, muss man ersticken, solange sie klein ist.",
+      "verdict": "supported",
+      "reason": "Livy 29.31 [3]-[4]"
+    },
+    {
+      "beat": "erbe-niederlage",
+      "n": 1,
+      "text": "Also marschiert Syphax, und diesmal ist er der Stärkere.",
+      "verdict": "supported",
+      "reason": "Livy 29.31 [6]-[7]"
+    },
+    {
+      "beat": "erbe-niederlage",
+      "n": 2,
+      "text": "Schon im ersten Kampf wird Masinissa geschlagen, und mit ein paar Reitern entkommt er auf einen Berg.",
+      "verdict": "supported",
+      "reason": "Livy 29.31 [7]"
+    },
+    {
+      "beat": "erbe-niederlage",
+      "n": 3,
+      "text": "Einige Familien folgen ihm mit ihren Zelten und Herden, aber sein übriges Volk unterwirft sich dem Sieger.",
+      "verdict": "supported",
+      "reason": "Livy 29.31 [8]"
+    },
+    {
+      "beat": "raeuber-berg",
+      "n": 1,
+      "text": "Aus dem König wird ein Räuber.",
+      "verdict": "supported",
+      "reason": "Livy 29.31 [7], [10], [12]"
+    },
+    {
+      "beat": "raeuber-berg",
+      "n": 2,
+      "text": "Der Berg hat Wasser und Gras, und für Menschen, die von Milch und Fleisch leben, ist das genug.",
+      "verdict": "supported",
+      "reason": "Livy 29.31 [9]"
+    },
+    {
+      "beat": "raeuber-berg",
+      "n": 3,
+      "text": "Erst nachts und dann ganz offen gehen seine Leute auf Raubzug, am liebsten bei den Karthagern, denn dort gibt es mehr zu holen.",
+      "verdict": "supported",
+      "reason": "Livy 29.31 [10]"
+    },
+    {
+      "beat": "raeuber-kueste",
+      "n": 1,
+      "text": "Bald sind sie so frech, dass sie ihre Beute an der Küste an Händler verkaufen, die eigens dafür mit Schiffen kommen.",
+      "verdict": "supported",
+      "reason": "Livy 29.31 [11]"
+    },
+    {
+      "beat": "raeuber-kueste",
+      "n": 2,
+      "text": "Karthago verliert dabei mehr Menschen als in manchem richtigen Krieg und beschwert sich bei Syphax.",
+      "verdict": "supported",
+      "reason": "Livy 29.31 [11]-[12]"
+    },
+    {
+      "beat": "raeuber-kueste",
+      "n": 3,
+      "text": "Doch der findet es unter der Würde eines Königs, einem Räuber durch die Berge nachzulaufen, und schickt nur einen seiner Offiziere.",
+      "verdict": "supported",
+      "reason": "Livy 29.31 [12], 29.32 [1]"
+    },
+    {
+      "beat": "raeuber-tal",
+      "n": 1,
+      "text": "Der Mann versteht sein Handwerk.",
+      "verdict": "supported",
+      "reason": "Livy 29.32 [1]"
+    },
+    {
+      "beat": "raeuber-tal",
+      "n": 2,
+      "text": "Er überrascht die Räuber, treibt sie auf den Gipfel und sperrt sie in ein enges Tal, dessen beide Ausgänge er besetzt.",
+      "verdict": "supported",
+      "reason": "Livy 29.32 [2]-[4]"
+    },
+    {
+      "beat": "raeuber-tal",
+      "n": 3,
+      "text": "Masinissa findet einen gewundenen Bergpfad, den seine Verfolger nicht kennen, und kommt mit fünfzig Reitern heraus.",
+      "verdict": "supported",
+      "reason": "Livy 29.32 [5]"
+    },
+    {
+      "beat": "raeuber-tal",
+      "n": 4,
+      "text": "Doch in der Ebene holt man ihn ein, nur vier Männer bleiben ihm, und vor ihnen liegt der Fluss.",
+      "verdict": "supported",
+      "reason": "Livy 29.32 [6]-[8]"
+    },
+    {
+      "beat": "raeuber-hoehle",
+      "n": 1,
+      "text": "Tagelang liegt der Totgeglaubte in einer Höhle und legt Kräuter auf seine Wunde, während seine zwei letzten Begleiter für ihn stehlen gehen.",
+      "verdict": "supported",
+      "reason": "Livy 29.32 [11]"
+    },
+    {
+      "beat": "raeuber-hoehle",
+      "n": 2,
+      "text": "Sobald er wieder reiten kann, macht er sich auf den Weg zurück.",
+      "verdict": "supported",
+      "reason": "Livy 29.32 [12]"
+    },
+    {
+      "beat": "raeuber-hoehle",
+      "n": 3,
+      "text": "Mit nicht mehr als vierzig Mann erscheint er unter seinem Volk und sagt, wer er ist.",
+      "verdict": "supported",
+      "reason": "Livy 29.32 [12]"
+    },
+    {
+      "beat": "raeuber-rueckkehr",
+      "n": 1,
+      "text": "Die Leute hatten ihn für tot gehalten, und nun steht er vor ihnen.",
+      "verdict": "supported",
+      "reason": "Livy 29.32 [13]"
+    },
+    {
+      "beat": "raeuber-rueckkehr",
+      "n": 2,
+      "text": "Innerhalb weniger Tage hat er sechstausend Mann zu Fuß und viertausend zu Pferd.",
+      "verdict": "supported",
+      "reason": "Livy 29.32 [13]"
+    },
+    {
+      "beat": "raeuber-rueckkehr",
+      "n": 3,
+      "text": "Er holt sich sein Reich zurück, plündert auch noch beim Nachbarn und stellt sich dann an einem günstigen Platz in den Bergen auf.",
+      "verdict": "supported",
+      "reason": "Livy 29.32 [14]"
+    },
+    {
+      "beat": "raeuber-vermina",
+      "n": 1,
+      "text": "Diesmal kommt der König selbst und greift von vorn an, den Hang hinauf.",
+      "verdict": "supported",
+      "reason": "Livy 29.33 [1]-[3]"
+    },
+    {
+      "beat": "raeuber-vermina",
+      "n": 2,
+      "text": "In der Nacht hat er aber seinen Sohn mit einem zweiten Heer losgeschickt, und der fällt den Massyliern nun in den Rücken.",
+      "verdict": "supported",
+      "reason": "Livy 29.33 [1]-[2], [5]"
+    },
+    {
+      "beat": "raeuber-vermina",
+      "n": 3,
+      "text": "Masinissa ist eingeschlossen, und sein Heer geht unter.",
+      "verdict": "supported",
+      "reason": "Livy 29.33 [5]-[6]"
+    },
+    {
+      "beat": "raeuber-vermina",
+      "n": 4,
+      "text": "Er sammelt zweihundert Reiter um sich, teilt sie in drei Gruppen, nennt ihnen einen Treffpunkt und lässt sie losreiten.",
+      "verdict": "supported",
+      "reason": "Livy 29.33 [6]"
+    },
+    {
+      "beat": "raeuber-syrte",
+      "n": 1,
+      "text": "Nur seine Gruppe kommt durch.",
+      "verdict": "supported",
+      "reason": "Livy 29.33 [7]"
+    },
+    {
+      "beat": "raeuber-syrte",
+      "n": 2,
+      "text": "Der Sohn des Königs bleibt ihm auf den Fersen, doch Masinissa wechselt so lange den Weg, bis der Verfolger aufgibt.",
+      "verdict": "supported",
+      "reason": "Livy 29.33 [8]"
+    },
+    {
+      "beat": "raeuber-syrte",
+      "n": 3,
+      "text": "Mit sechzig Mann erreicht er die Küste an der Kleinen Syrte, und dort bleibt er, bis die Römer nach Afrika kommen.",
+      "verdict": "supported",
+      "reason": "Livy 29.33 [8]-[9]"
+    },
+    {
+      "beat": "ehe-tafel",
+      "n": 1,
+      "text": "Inzwischen warben Rom und Karthago um Syphax.",
+      "verdict": "supported",
+      "reason": "Livy 28.17 [4]-[8], 28.18 [1]"
+    },
+    {
+      "beat": "ehe-tafel",
+      "n": 2,
+      "text": "Scipio und Hasdrubal hatten am selben Tag an seinem Tisch gelegen, und am Ende schloss der König ein Bündnis mit Scipio.",
+      "verdict": "supported",
+      "reason": "Livy 28.18 [1], [4]-[5], [12]"
+    },
+    {
+      "beat": "ehe-sophoniba",
+      "n": 1,
+      "text": "Aber Hasdrubal hatte etwas, das Scipio nicht bieten konnte.",
+      "verdict": "supported",
+      "reason": "Hoyos c13.1, unique inducement"
+    },
+    {
+      "beat": "ehe-sophoniba",
+      "n": 2,
+      "text": "Er gab Syphax seine Tochter Sophoniba zur Frau und beeilte sich mit der Hochzeit, solange der König verliebt war.",
+      "verdict": "supported",
+      "reason": "Livy 29.23 [4], Hoyos c13.1 for name"
+    },
+    {
+      "beat": "ehe-sophoniba",
+      "n": 3,
+      "text": "Vermutlich hat Syphax auch gerechnet und Karthago in Afrika für die bessere Wette gehalten, und seitdem kämpft er gegen Rom.",
+      "verdict": "supported",
+      "reason": "Hoyos c13.1, Polybius 14.7, Livy 30.7 [11]-[13]"
+    },
+    {
+      "beat": "ehe-jetzt",
+      "n": 1,
+      "text": "Nun hat Syphax erst sein Lager im Feuer und dann auch noch eine Schlacht verloren.",
+      "verdict": "supported",
+      "reason": "Polybius 14.4, 14.8, Livy 30.8 [7]-[9]"
+    },
+    {
+      "beat": "ehe-jetzt",
+      "n": 2,
+      "text": "Er ist nach Hause geflohen, und nach ungefähr fünfzehn Tagen sind Laelius und Masinissa in Numidien angekommen.",
+      "verdict": "supported",
+      "reason": "Polybius 14.8, Livy 30.11 [1]"
+    },
+    {
+      "beat": "ehe-jetzt",
+      "n": 3,
+      "text": "Die Massylier nehmen ihren König mit offenen Armen auf, und die Besatzungen des Syphax müssen abziehen.",
+      "verdict": "supported",
+      "reason": "Livy 30.11 [1]-[2]"
+    },
+    {
+      "beat": "schlacht-heer",
+      "n": 1,
+      "text": "Syphax könnte jetzt in seinem alten Reich bleiben und abwarten.",
+      "verdict": "supported",
+      "reason": "Livy 30.11 [2]"
+    },
+    {
+      "beat": "schlacht-heer",
+      "n": 2,
+      "text": "Doch seine Frau und sein Schwiegervater drängen ihn, und Menschen und Pferde hat er genug.",
+      "verdict": "supported",
+      "reason": "Livy 30.11 [3]"
+    },
+    {
+      "beat": "schlacht-heer",
+      "n": 3,
+      "text": "Er verteilt Waffen an alle, die kämpfen können, und ordnet sie so, wie er es einst von den Römern gelernt hat.",
+      "verdict": "supported",
+      "reason": "Livy 30.11 [4], 24.48 [11]"
+    },
+    {
+      "beat": "schlacht-schwaeche",
+      "n": 1,
+      "text": "Das Heer ist so groß wie das vorige, aber fast alle darin sind Anfänger.",
+      "verdict": "supported",
+      "reason": "Livy 30.11 [5]"
+    },
+    {
+      "beat": "schlacht-schwaeche",
+      "n": 2,
+      "text": "Hinter den Reitern von Laelius und Masinissa rücken schon die Legionen an.",
+      "verdict": "supported",
+      "reason": "Livy 30.11 [1], [10]"
+    },
+    {
+      "beat": "schlacht-schwaeche",
+      "n": 3,
+      "text": "Allerdings müssen diese Reiter erst einmal so lange durchhalten.",
+      "verdict": "supported",
+      "reason": "Livy 30.11 [8]-[10]"
+    },
+    {
+      "beat": "schlacht-beginn",
+      "n": 1,
+      "text": "Es fängt klein an.",
+      "verdict": "supported",
+      "reason": "Livy 30.11 [6], [8]"
+    },
+    {
+      "beat": "schlacht-beginn",
+      "n": 2,
+      "text": "Ein paar Reiter wagen sich vor, um den Gegner auszuspähen, und werden mit Speeren vertrieben.",
+      "verdict": "supported",
+      "reason": "Livy 30.11 [6]"
+    },
+    {
+      "beat": "schlacht-beginn",
+      "n": 3,
+      "text": "Beide Seiten schicken Hilfe, die Verlierer kommen aus Zorn zurück und die Sieger aus Zuversicht.",
+      "verdict": "supported",
+      "reason": "Livy 30.11 [6]-[7]"
+    },
+    {
+      "beat": "schlacht-beginn",
+      "n": 4,
+      "text": "Am Ende kämpft die ganze Reiterei auf beiden Seiten.",
+      "verdict": "supported",
+      "reason": "Livy 30.11 [8]"
+    },
+    {
+      "beat": "schlacht-druck",
+      "n": 1,
+      "text": "Und zuerst sieht es so aus, als würde die Menge entscheiden.",
+      "verdict": "supported",
+      "reason": "Livy 30.11 [8]"
+    },
+    {
+      "beat": "schlacht-druck",
+      "n": 2,
+      "text": "Welle auf Welle schickt Syphax nach vorn, so viele Reiter, dass man sie kaum noch aufhalten kann.",
+      "verdict": "supported",
+      "reason": "Livy 30.11 [8]"
+    },
+    {
+      "beat": "schlacht-luecken",
+      "n": 1,
+      "text": "Da öffnen sich zwischen den Reitern Lücken, und in den Lücken steht plötzlich römisches Fußvolk.",
+      "verdict": "supported",
+      "reason": "Livy 30.11 [9]"
+    },
+    {
+      "beat": "schlacht-luecken",
+      "n": 2,
+      "text": "So etwas haben die Numidier noch nicht erlebt, und ihr Ansturm wird langsamer, stockt und steht.",
+      "verdict": "supported",
+      "reason": "Livy 30.11 [9]-[10]"
+    },
+    {
+      "beat": "schlacht-flucht",
+      "n": 1,
+      "text": "Jetzt fassen auch die Reiter der Römer wieder Mut und greifen an.",
+      "verdict": "supported",
+      "reason": "Livy 30.11 [10]"
+    },
+    {
+      "beat": "schlacht-flucht",
+      "n": 2,
+      "text": "Hinter ihnen tauchen die Feldzeichen der Legionen auf, und das genügt.",
+      "verdict": "supported",
+      "reason": "Livy 30.11 [10]-[11]"
+    },
+    {
+      "beat": "schlacht-flucht",
+      "n": 3,
+      "text": "Die Männer des Syphax denken an ihre früheren Niederlagen, oder sie erschrecken vor dem, was sie sehen, und sie warten den Angriff nicht ab.",
+      "verdict": "supported",
+      "reason": "Livy 30.11 [11]"
+    },
+    {
+      "beat": "schlacht-fang",
+      "n": 1,
+      "text": "Syphax reitet nach vorn, dicht an den Feind heran.",
+      "verdict": "supported",
+      "reason": "Livy 30.12 [1]"
+    },
+    {
+      "beat": "schlacht-fang",
+      "n": 2,
+      "text": "Er hofft, dass seine Leute sich schämen, wenn sie ihren König in Gefahr sehen.",
+      "verdict": "supported",
+      "reason": "Livy 30.12 [1]"
+    },
+    {
+      "beat": "schlacht-fang",
+      "n": 3,
+      "text": "Doch sein Pferd wird schwer verwundet und wirft ihn ab, und er wird überwältigt.",
+      "verdict": "supported",
+      "reason": "Livy 30.12 [1]"
+    },
+    {
+      "beat": "schlacht-fang",
+      "n": 4,
+      "text": "Man schleppt ihn lebend vor Laelius, und niemanden freut dieser Anblick mehr als Masinissa.",
+      "verdict": "supported",
+      "reason": "Livy 30.12 [1]-[2]"
+    },
+    {
+      "beat": "cirta-bitte",
+      "n": 1,
+      "text": "Nach langer Zeit hat Masinissa das Reich seiner Väter zurück.",
+      "verdict": "supported",
+      "reason": "Livy 30.12 [6]"
+    },
+    {
+      "beat": "cirta-bitte",
+      "n": 2,
+      "text": "Man könnte jetzt feiern, und Masinissa sagt selbst, dass er nichts lieber täte, als in Ruhe durch sein wiedergewonnenes Land zu reiten.",
+      "verdict": "supported",
+      "reason": "Livy 30.12 [6]"
+    },
+    {
+      "beat": "cirta-bitte",
+      "n": 3,
+      "text": "Aber auch wer Glück hat, sagt er, darf keine Zeit verlieren.",
+      "verdict": "supported",
+      "reason": "Livy 30.12 [6]"
+    },
+    {
+      "beat": "cirta-bitte",
+      "n": 4,
+      "text": "Er bittet Laelius um die Reiter und um den Gefangenen.",
+      "verdict": "supported",
+      "reason": "Livy 30.12 [7]"
+    },
+    {
+      "beat": "cirta-mauer",
+      "n": 1,
+      "text": "Die Hauptstadt des Syphax heißt Cirta, und als Masinissa davor erscheint, wissen die führenden Männer noch nicht, was mit ihrem König geschehen ist.",
+      "verdict": "supported",
+      "reason": "Livy 30.12 [5], [8]"
+    },
+    {
+      "beat": "cirta-mauer",
+      "n": 2,
+      "text": "Er ruft die angesehensten Bürger heraus, er redet ihnen zu und er droht, und nichts davon hilft.",
+      "verdict": "supported",
+      "reason": "Livy 30.12 [8]"
+    },
+    {
+      "beat": "cirta-mauer",
+      "n": 3,
+      "text": "Dann lässt er ihnen ihren König zeigen, in Ketten.",
+      "verdict": "supported",
+      "reason": "Livy 30.12 [8]"
+    },
+    {
+      "beat": "cirta-tor",
+      "n": 1,
+      "text": "Auf den Mauern beginnt ein Weinen.",
+      "verdict": "supported",
+      "reason": "Livy 30.12 [9]"
+    },
+    {
+      "beat": "cirta-tor",
+      "n": 2,
+      "text": "Die einen laufen von ihren Posten weg, die anderen überlegen, wie sie sich mit dem Sieger gut stellen können, und das Tor geht auf.",
+      "verdict": "supported",
+      "reason": "Livy 30.12 [9]"
+    },
+    {
+      "beat": "cirta-tor",
+      "n": 3,
+      "text": "Masinissa lässt die Ausgänge besetzen, damit niemand entkommt, und er selbst reitet im Galopp zum Palast.",
+      "verdict": "supported",
+      "reason": "Livy 30.12 [10]"
+    },
+    {
+      "beat": "cirta-schwelle",
+      "n": 1,
+      "text": "Am Eingang kommt ihm Sophoniba entgegen.",
+      "verdict": "supported",
+      "reason": "Livy 30.12 [11]"
+    },
+    {
+      "beat": "cirta-schwelle",
+      "n": 2,
+      "text": "Sie sieht mehrere bewaffnete Männer und erkennt an Waffen und Kleidung, welcher von ihnen der König ist.",
+      "verdict": "supported",
+      "reason": "Livy 30.12 [11]"
+    },
+    {
+      "beat": "cirta-schwelle",
+      "n": 3,
+      "text": "Vor ihm fällt sie auf die Knie, eine junge und sehr schöne Frau.",
+      "verdict": "supported",
+      "reason": "Livy 30.12 [11], [17]"
+    },
+    {
+      "beat": "cirta-bitten",
+      "n": 1,
+      "text": "Bei Livius sagt sie, dass die Götter ihn zum Herrn über ihr Leben gemacht haben und dass sie sich einem Mann aus Numidien lieber anvertraut als einem Fremden.",
+      "verdict": "supported",
+      "reason": "Livy 30.12 [12], [15]"
+    },
+    {
+      "beat": "cirta-bitten",
+      "n": 2,
+      "text": "Nur eines soll er ihr versprechen: Kein Römer darf über sie bestimmen.",
+      "verdict": "supported",
+      "reason": "Livy 30.12 [14], [17]"
+    },
+    {
+      "beat": "cirta-bitten",
+      "n": 3,
+      "text": "Und wenn es keinen anderen Weg gibt, dann soll er sie töten.",
+      "verdict": "supported",
+      "reason": "Livy 30.12 [16]"
+    },
+    {
+      "beat": "cirta-hand",
+      "n": 1,
+      "text": "Masinissa gibt ihr die Hand darauf.",
+      "verdict": "supported",
+      "reason": "Livy 30.12 [18]"
+    },
+    {
+      "beat": "cirta-hand",
+      "n": 2,
+      "text": "Erst danach denkt er darüber nach, wie er das halten soll, denn Laelius ist schon auf dem Weg hierher, und für die Römer ist sie eine Gefangene.",
+      "verdict": "supported",
+      "reason": "Livy 30.12 [7], [19]-[20], 30.14 [9]"
+    },
+    {
+      "beat": "cirta-hand",
+      "n": 3,
+      "text": "Er findet nur einen Ausweg, und noch am selben Tag heiratet er sie.",
+      "verdict": "supported",
+      "reason": "Livy 30.12 [19]-[20]"
+    },
+    {
+      "beat": "cirta-laelius",
+      "n": 1,
+      "text": "Als Laelius eintrifft, ist die Hochzeit vorbei, und er ist so verärgert, dass er die Braut sofort zu den anderen Gefangenen stecken will.",
+      "verdict": "supported",
+      "reason": "Livy 30.12 [21]"
+    },
+    {
+      "beat": "cirta-laelius",
+      "n": 2,
+      "text": "Masinissa bittet ihn, die Entscheidung Scipio zu überlassen.",
+      "verdict": "supported",
+      "reason": "Livy 30.12 [22]"
+    },
+    {
+      "beat": "cirta-laelius",
+      "n": 3,
+      "text": "Laelius lässt sich darauf ein und schickt Syphax voraus ins Lager.",
+      "verdict": "supported",
+      "reason": "Livy 30.12 [21]-[22]"
+    },
+    {
+      "beat": "lager-ketten",
+      "n": 1,
+      "text": "Im Lager laufen die Soldaten zusammen, als wäre es ein Triumphzug.",
+      "verdict": "supported",
+      "reason": "Livy 30.13 [1]"
+    },
+    {
+      "beat": "lager-ketten",
+      "n": 2,
+      "text": "Vorn geht Syphax in Ketten, hinter ihm die Vornehmen seines Volkes.",
+      "verdict": "supported",
+      "reason": "Livy 30.13 [2]"
+    },
+    {
+      "beat": "lager-ketten",
+      "n": 3,
+      "text": "Für diesen Mann, erzählen sie einander, ist Scipio mit zwei Schiffen nach Afrika gefahren, denn zwei Großmächte haben um ihn geworben.",
+      "verdict": "supported",
+      "reason": "Livy 30.13 [3]-[6]"
+    },
+    {
+      "beat": "lager-frage",
+      "n": 1,
+      "text": "Auch Scipio hat nicht vergessen, dass er an seinem Tisch gesessen hat.",
+      "verdict": "supported",
+      "reason": "Livy 30.13 [8], 28.18 [4]-[5]"
+    },
+    {
+      "beat": "lager-frage",
+      "n": 2,
+      "text": "Er fragt ihn, warum er das Bündnis gebrochen hat.",
+      "verdict": "supported",
+      "reason": "Livy 30.13 [8]-[9]"
+    },
+    {
+      "beat": "lager-frage",
+      "n": 3,
+      "text": "Syphax gibt zu, dass es Wahnsinn war, aber der Wahnsinn hat nicht mit dem Krieg begonnen, sagt er.",
+      "verdict": "supported",
+      "reason": "Livy 30.13 [10]"
+    },
+    {
+      "beat": "lager-frage",
+      "n": 4,
+      "text": "Er begann an dem Tag, an dem eine Karthagerin in sein Haus kam.",
+      "verdict": "supported",
+      "reason": "Livy 30.13 [11]"
+    },
+    {
+      "beat": "lager-gift",
+      "n": 1,
+      "text": "Mit den Fackeln dieser Hochzeit hat auch sein Palast zu brennen begonnen, so lässt Livius ihn reden, und sie selbst hat ihm die Waffen gegen seinen Gast angelegt.",
+      "verdict": "supported",
+      "reason": "Livy 30.13 [12]"
+    },
+    {
+      "beat": "lager-gift",
+      "n": 2,
+      "text": "Nur einen Trost hat er noch, denn dieselbe Frau sitzt jetzt im Haus seines schlimmsten Feindes.",
+      "verdict": "supported",
+      "reason": "Livy 30.13 [13]"
+    },
+    {
+      "beat": "lager-gift",
+      "n": 3,
+      "text": "Und Masinissa, sagt er, ist nicht klüger als er, sondern nur jünger.",
+      "verdict": "supported",
+      "reason": "Livy 30.13 [14]"
+    },
+    {
+      "beat": "lager-sorge",
+      "n": 1,
+      "text": "Man kann das für die Eifersucht eines Besiegten halten, aber Scipio nimmt es ernst.",
+      "verdict": "supported",
+      "reason": "Livy 30.14 [1]"
+    },
+    {
+      "beat": "lager-sorge",
+      "n": 2,
+      "text": "Diese Frau, so heißt es, hat den Römern schon einen König abspenstig gemacht, und nun ist sie mit dem nächsten verheiratet.",
+      "verdict": "supported",
+      "reason": "Livy 30.14 [2], [10]"
+    },
+    {
+      "beat": "lager-gespraech",
+      "n": 1,
+      "text": "Als Masinissa ins Lager kommt, lobt Scipio ihn zuerst vor allen Offizieren, und dann nimmt er ihn beiseite.",
+      "verdict": "supported",
+      "reason": "Livy 30.14 [3]-[4]"
+    },
+    {
+      "beat": "lager-gespraech",
+      "n": 2,
+      "text": "Er spricht davon, dass einem jungen Mann die eigenen Leidenschaften gefährlicher werden können als der Feind.",
+      "verdict": "supported",
+      "reason": "Livy 30.14 [6]"
+    },
+    {
+      "beat": "lager-gespraech",
+      "n": 3,
+      "text": "Syphax ist unter römischer Führung besiegt worden, und deshalb gehört alles, was sein war, dem römischen Volk.",
+      "verdict": "supported",
+      "reason": "Livy 30.14 [8]-[9]"
+    },
+    {
+      "beat": "lager-gespraech",
+      "n": 4,
+      "text": "Auch seine Frau.",
+      "verdict": "supported",
+      "reason": "Livy 30.14 [9]"
+    },
+    {
+      "beat": "lager-traenen",
+      "n": 1,
+      "text": "Masinissa wird rot, und dann kommen ihm die Tränen.",
+      "verdict": "supported",
+      "reason": "Livy 30.15 [1]"
+    },
+    {
+      "beat": "lager-traenen",
+      "n": 2,
+      "text": "Er wird gehorchen, sagt er, und er bittet nur darum, dass man an sein Versprechen denkt, soweit das möglich ist.",
+      "verdict": "supported",
+      "reason": "Livy 30.15 [1]-[2]"
+    },
+    {
+      "beat": "lager-traenen",
+      "n": 3,
+      "text": "Danach geht er in sein Zelt und schickt alle hinaus, und wer draußen steht, hört ihn lange stöhnen.",
+      "verdict": "supported",
+      "reason": "Livy 30.15 [2]-[4]"
+    },
+    {
+      "beat": "lager-becher",
+      "n": 1,
+      "text": "Könige haben in dieser Zeit für den Notfall Gift bei sich.",
+      "verdict": "supported",
+      "reason": "Livy 30.15 [4]"
+    },
+    {
+      "beat": "lager-becher",
+      "n": 2,
+      "text": "Schließlich ruft Masinissa den Diener, der es verwahrt, und lässt einen Becher mischen.",
+      "verdict": "supported",
+      "reason": "Livy 30.15 [4]-[5]"
+    },
+    {
+      "beat": "lager-becher",
+      "n": 3,
+      "text": "Sophoniba soll wissen, dass er sein erstes Versprechen gern gehalten hätte, das eines Ehemanns.",
+      "verdict": "supported",
+      "reason": "Livy 30.15 [5]"
+    },
+    {
+      "beat": "lager-becher",
+      "n": 4,
+      "text": "Nun hält er das zweite, denn sie wird den Römern nicht lebend in die Hände fallen.",
+      "verdict": "supported",
+      "reason": "Livy 30.15 [5]"
+    },
+    {
+      "beat": "lager-tod",
+      "n": 1,
+      "text": "Sie nimmt den Becher aus der Hand des Dieners.",
+      "verdict": "supported",
+      "reason": "Livy 30.15 [6]-[8]"
+    },
+    {
+      "beat": "lager-tod",
+      "n": 2,
+      "text": "Dieses Hochzeitsgeschenk nimmt sie an, sagt sie bei Livius, wenn ihr Mann ihr kein besseres geben kann.",
+      "verdict": "supported",
+      "reason": "Livy 30.15 [7]"
+    },
+    {
+      "beat": "lager-tod",
+      "n": 3,
+      "text": "Er soll aber wissen, dass sie leichter gestorben wäre, hätte sie nicht noch so kurz vorher geheiratet.",
+      "verdict": "supported",
+      "reason": "Livy 30.15 [7]"
+    },
+    {
+      "beat": "lager-tod",
+      "n": 4,
+      "text": "Dann trinkt sie den Becher aus, ohne ein Zeichen von Furcht.",
+      "verdict": "supported",
+      "reason": "Livy 30.15 [8]"
+    },
+    {
+      "beat": "lager-preis",
+      "n": 1,
+      "text": "Scipio erschrickt, als er davon hört, denn er weiß nicht, was Masinissa jetzt noch anstellen könnte.",
+      "verdict": "supported",
+      "reason": "Livy 30.15 [9]"
+    },
+    {
+      "beat": "lager-preis",
+      "n": 2,
+      "text": "Er tröstet ihn und tadelt ihn ein wenig.",
+      "verdict": "supported",
+      "reason": "Livy 30.15 [9]-[10]"
+    },
+    {
+      "beat": "lager-preis",
+      "n": 3,
+      "text": "Am nächsten Tag nennt er ihn vor dem ganzen Heer zum ersten Mal einen König und gibt ihm einen goldenen Kelch, ein Zepter aus Elfenbein und das Gewand, das in Rom ein Feldherr beim Triumph trägt.",
+      "verdict": "supported",
+      "reason": "Livy 30.15 [11]-[12]"
+    },
+    {
+      "beat": "lager-preis",
+      "n": 4,
+      "text": "Von nun an darf Masinissa auf ganz Numidien hoffen.",
+      "verdict": "supported",
+      "reason": "Livy 30.15 [14]"
+    },
+    {
+      "beat": "ende-aelteste",
+      "n": 1,
+      "text": "Nun kommen dreißig Männer aus dem engsten Rat Karthagos in Scipios Lager, werfen sich vor ihm auf den Boden und schieben die Schuld auf Hannibal und seine Anhänger.",
+      "verdict": "supported",
+      "reason": "Livy 30.16 [3]-[5]"
+    },
+    {
+      "beat": "ende-aelteste",
+      "n": 2,
+      "text": "Scipio nennt seine Bedingungen, und obwohl sie hart sind, nehmen die Karthager jede einzelne davon an.",
+      "verdict": "supported",
+      "reason": "Livy 30.16 [10]-[14]"
+    },
+    {
+      "beat": "ende-zeit",
+      "n": 1,
+      "text": "Doch sie sagen nur ja, weil sie Zeit brauchen, denn andere Gesandte sind längst unterwegs nach Italien.",
+      "verdict": "supported",
+      "reason": "Livy 30.16 [14], Polybius 14.9, 14.10"
+    },
+    {
+      "beat": "ende-zeit",
+      "n": 2,
+      "text": "Dort steht der Mann, auf den sie noch hoffen.",
+      "verdict": "supported",
+      "reason": "Livy 30.16 [14], Polybius 14.9"
+    },
+    {
+      "beat": "ende-zeit",
+      "n": 3,
+      "text": "Es ist derselbe, dem sie hier gerade die Schuld gegeben haben.",
+      "verdict": "supported",
+      "reason": "Livy 30.16 [5], [14]"
+    }
+  ]
+}

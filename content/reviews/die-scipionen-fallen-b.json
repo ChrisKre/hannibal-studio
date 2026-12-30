@@ -1,0 +1,1219 @@
+{
+  "script": "die-scipionen-fallen-b",
+  "hash": "39097db55b8acc521454dc7dbc819ec5cf1645a358db49cefea6ed8961489a91",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "auftakt-huegel",
+      "n": 1,
+      "text": "In Spanien steht am Abend ein römisches Heer auf einem kahlen Hügel.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [1]-[2], [5]"
+    },
+    {
+      "beat": "auftakt-huegel",
+      "n": 2,
+      "text": "Es braucht einen Wall, und zwar schnell.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [4]-[5]"
+    },
+    {
+      "beat": "auftakt-huegel",
+      "n": 3,
+      "text": "Doch hier oben wächst nicht einmal ein Strauch, aus dem man Pfähle schneiden könnte, und der Boden ist so rau, dass sich kein Graben ausheben lässt.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [5]"
+    },
+    {
+      "beat": "auftakt-saettel",
+      "n": 1,
+      "text": "Da nehmen die Soldaten den Lasttieren die Sättel ab und stapeln sie ringsum aufeinander, mitsamt den Lasten, die daran hängen.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [7]"
+    },
+    {
+      "beat": "auftakt-saettel",
+      "n": 2,
+      "text": "Wo die Sättel nicht reichen, werfen sie anderes Gepäck dazu.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [7]"
+    },
+    {
+      "beat": "auftakt-saettel",
+      "n": 3,
+      "text": "Unten rücken drei Heere heran.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [4]"
+    },
+    {
+      "beat": "auftakt-saettel",
+      "n": 4,
+      "text": "Und der Feldherr oben auf dem Hügel ahnt, dass sein Bruder ihm nicht mehr helfen kann.",
+      "verdict": "supported",
+      "reason": "Livy 25.35 [4]-[6]"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge fünfzehn: Die Scipionen fallen.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [11], 25.36 [13]-[14]"
+    },
+    {
+      "beat": "rhone-heer",
+      "n": 1,
+      "text": "Der Mann auf dem Hügel heißt Gnaeus Scipio, und er ist seit sieben Jahren in Spanien.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [14]"
+    },
+    {
+      "beat": "rhone-heer",
+      "n": 2,
+      "text": "Im Jahr 218 vor Christus war sein Bruder Publius Konsul und wollte an der Rhone gegen Hannibal kämpfen, aber er kam etwa drei Tage zu spät.",
+      "verdict": "supported",
+      "reason": "Livy 21.32 [1], Goldsworthy p162, p270"
+    },
+    {
+      "beat": "rhone-heer",
+      "n": 3,
+      "text": "Da traf er eine Entscheidung, die lange nachwirkt.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p162"
+    },
+    {
+      "beat": "rhone-heer",
+      "n": 4,
+      "text": "Er selbst fuhr nach Italien zurück, und sein Heer schickte er unter Gnaeus weiter nach Spanien.",
+      "verdict": "supported",
+      "reason": "Polybius 3.49 [4], Goldsworthy p162"
+    },
+    {
+      "beat": "rhone-warum",
+      "n": 1,
+      "text": "Spanien ist reich an Vorräten und an Männern.",
+      "verdict": "supported",
+      "reason": "Polybius 3.97, supplies and recruits"
+    },
+    {
+      "beat": "rhone-warum",
+      "n": 2,
+      "text": "In Rom fürchtet man, dass Karthago ihm von dort Soldaten und Geld nach Italien schickt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.97, Senate's anxiety"
+    },
+    {
+      "beat": "rhone-warum",
+      "n": 3,
+      "text": "Diesen Weg sollen die beiden Brüder versperren.",
+      "verdict": "supported",
+      "reason": "Polybius 3.97, Goldsworthy p253"
+    },
+    {
+      "beat": "ebro-flotte",
+      "n": 1,
+      "text": "Auf der anderen Seite steht Hasdrubal, Hannibals Bruder.",
+      "verdict": "supported",
+      "reason": "Polybius 3.95, Hoyos c11.3"
+    },
+    {
+      "beat": "ebro-flotte",
+      "n": 2,
+      "text": "Er ist nicht der Reiterführer, der bei Cannae den Römern in den Rücken fiel, der hieß nur genauso.",
+      "verdict": "supported",
+      "reason": "Polybius 3.116, Hoyos c11.3"
+    },
+    {
+      "beat": "ebro-flotte",
+      "n": 3,
+      "text": "Dieser Hasdrubal führt in Spanien den Befehl, seit sein Bruder über die Pyrenäen gezogen ist.",
+      "verdict": "supported",
+      "reason": "Hoyos c11.3"
+    },
+    {
+      "beat": "ebro-flotte",
+      "n": 4,
+      "text": "Im Jahr 217 zieht er mit seinem Heer am Ufer entlang zum Ebro, und neben ihm fahren vierzig Kriegsschiffe.",
+      "verdict": "supported",
+      "reason": "Polybius 3.95, Hoyos c11.3"
+    },
+    {
+      "beat": "ebro-schlacht",
+      "n": 1,
+      "text": "Gnaeus wagt es nicht, sich diesem Heer an Land zu stellen.",
+      "verdict": "supported",
+      "reason": "Livy 22.19 [4], Polybius 3.95"
+    },
+    {
+      "beat": "ebro-schlacht",
+      "n": 2,
+      "text": "Also nimmt er seine besten Soldaten an Bord und greift mit fünfunddreißig Schiffen die Flotte an der Flussmündung an.",
+      "verdict": "supported",
+      "reason": "Polybius 3.95, Livy 22.19 [4]-[5]"
+    },
+    {
+      "beat": "ebro-schlacht",
+      "n": 3,
+      "text": "Hasdrubal hat seine Truppen am Strand aufgestellt, um den Mannschaften Mut zu machen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.96"
+    },
+    {
+      "beat": "ebro-schlacht",
+      "n": 4,
+      "text": "Er erreicht das Gegenteil, denn als es ernst wird, steuern die Ruderer dorthin, wo sie sich sicher fühlen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.96"
+    },
+    {
+      "beat": "ebro-schlacht",
+      "n": 5,
+      "text": "Sie setzen die Schiffe auf den Sand und laufen zu ihrem Heer.",
+      "verdict": "supported",
+      "reason": "Polybius 3.96, Livy 22.19 [11]-[12]"
+    },
+    {
+      "beat": "ebro-beute",
+      "n": 1,
+      "text": "Vor den Augen des ganzen Heeres ziehen die Römer fünfundzwanzig Schiffe vom Strand und nehmen sie mit.",
+      "verdict": "supported",
+      "reason": "Livy 22.20 [1]-[2], Polybius 3.96"
+    },
+    {
+      "beat": "ebro-beute",
+      "n": 2,
+      "text": "Seit diesem Tag gehört ihnen das Meer vor der Küste.",
+      "verdict": "supported",
+      "reason": "Livy 22.20 [3], Polybius 3.96"
+    },
+    {
+      "beat": "ebro-beute",
+      "n": 3,
+      "text": "Rom hält den Krieg in Spanien nun für sehr wichtig und schickt auch Publius mit einer Flotte nach Spanien.",
+      "verdict": "supported",
+      "reason": "Polybius 3.97 [1]-[4]"
+    },
+    {
+      "beat": "ebro-beute",
+      "n": 4,
+      "text": "Die Brüder sind wieder zusammen, und gemeinsam gehen sie über den Ebro.",
+      "verdict": "supported",
+      "reason": "Polybius 3.97 [4]-[5]"
+    },
+    {
+      "beat": "geiseln-sagunt",
+      "n": 1,
+      "text": "Vor ihnen liegt Sagunt, die Stadt, um die dieser Krieg begonnen hat.",
+      "verdict": "supported",
+      "reason": "Livy 22.22 [4], 24.42 [9]"
+    },
+    {
+      "beat": "geiseln-sagunt",
+      "n": 2,
+      "text": "Hinter ihren Mauern hält Karthago einen besonderen Schatz fest, nämlich die Söhne mächtiger Spanier, die Hannibal vor seinem Aufbruch als Geiseln genommen hat.",
+      "verdict": "supported",
+      "reason": "Polybius 3.98, Livy 22.22 [4]"
+    },
+    {
+      "beat": "geiseln-sagunt",
+      "n": 3,
+      "text": "Solange sie dort sitzen, müssen ihre Väter gehorchen.",
+      "verdict": "supported",
+      "reason": "Livy 22.22 [5]"
+    },
+    {
+      "beat": "geiseln-abilyx",
+      "n": 1,
+      "text": "Das sieht auch Abilyx, ein angesehener Spanier, der als treuer Freund Karthagos gilt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.98"
+    },
+    {
+      "beat": "geiseln-abilyx",
+      "n": 2,
+      "text": "Er glaubt, dass die Römer gewinnen werden, und er will rechtzeitig auf ihrer Seite stehen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.98"
+    },
+    {
+      "beat": "geiseln-abilyx",
+      "n": 3,
+      "text": "Also geht er zu Bostar, dem karthagischen Befehlshaber, und gibt ihm einen Rat.",
+      "verdict": "supported",
+      "reason": "Polybius 3.98, Livy 22.22 [9]"
+    },
+    {
+      "beat": "geiseln-abilyx",
+      "n": 4,
+      "text": "Mit Angst könne Karthago die Spanier nicht mehr halten, sagt er.",
+      "verdict": "supported",
+      "reason": "Polybius 3.98, Livy 22.22 [11]"
+    },
+    {
+      "beat": "geiseln-abilyx",
+      "n": 5,
+      "text": "Wenn man aber die Jungen jetzt nach Hause schicke, dann würden die Väter dankbar sein.",
+      "verdict": "supported",
+      "reason": "Polybius 3.98, Livy 22.22 [12]-[13]"
+    },
+    {
+      "beat": "geiseln-nacht",
+      "n": 1,
+      "text": "Bostar ist ein gutmütiger Mann, der Rat klingt klug, und in der Nacht übergibt er ihm die Kinder.",
+      "verdict": "supported",
+      "reason": "Polybius 3.98, 3.99"
+    },
+    {
+      "beat": "geiseln-nacht",
+      "n": 2,
+      "text": "Abilyx führt sie aus dem Lager und bringt sie geradewegs zu den Römern, mit denen er alles verabredet hat.",
+      "verdict": "supported",
+      "reason": "Polybius 3.99"
+    },
+    {
+      "beat": "geiseln-nacht",
+      "n": 3,
+      "text": "Danach zieht er mit den Jungen von Stadt zu Stadt und gibt sie ihren Eltern zurück.",
+      "verdict": "supported",
+      "reason": "Polybius 3.99, Livy 22.22 [13]-[18]"
+    },
+    {
+      "beat": "geiseln-nacht",
+      "n": 4,
+      "text": "Den Dank, den Karthago ernten wollte, bekommt nun Rom, auch wenn Sagunt vorerst in karthagischer Hand bleibt.",
+      "verdict": "supported",
+      "reason": "Livy 22.22 [19], 24.42 [9], Polybius 3.98"
+    },
+    {
+      "beat": "befehl-karthago",
+      "n": 1,
+      "text": "Dann siegt Hannibal bei Cannae, und Hasdrubal bekommt aus Karthago den Befehl, so schnell wie möglich mit seinem Heer nach Italien zu ziehen.",
+      "verdict": "supported",
+      "reason": "Livy 23.27 [9], Goldsworthy p250"
+    },
+    {
+      "beat": "befehl-karthago",
+      "n": 2,
+      "text": "Es ist genau das, was man in Rom befürchtet.",
+      "verdict": "supported",
+      "reason": "Polybius 3.97, Senate's anxiety"
+    },
+    {
+      "beat": "befehl-brief",
+      "n": 1,
+      "text": "Hasdrubal warnt seine Regierung.",
+      "verdict": "supported",
+      "reason": "Livy 23.27 [10]"
+    },
+    {
+      "beat": "befehl-brief",
+      "n": 2,
+      "text": "Schon das Gerücht von seinem Abmarsch habe ihm geschadet, schreibt er, denn seither neigen fast alle Spanier den Römern zu.",
+      "verdict": "supported",
+      "reason": "Livy 23.27 [9]-[10]"
+    },
+    {
+      "beat": "befehl-brief",
+      "n": 3,
+      "text": "Noch ehe er über den Ebro sei, werde Spanien verloren sein.",
+      "verdict": "supported",
+      "reason": "Livy 23.27 [10]"
+    },
+    {
+      "beat": "befehl-brief",
+      "n": 4,
+      "text": "Doch Karthago bleibt dabei.",
+      "verdict": "supported",
+      "reason": "Livy 23.28 [1]"
+    },
+    {
+      "beat": "befehl-brief",
+      "n": 5,
+      "text": "Ein anderer Feldherr soll das Land halten, und Hasdrubal treibt Geld für den weiten Weg ein und marschiert los.",
+      "verdict": "supported",
+      "reason": "Livy 23.28 [2], [5]-[6]"
+    },
+    {
+      "beat": "hibera-einsatz",
+      "n": 1,
+      "text": "Die Scipionen wissen, was auf dem Spiel steht.",
+      "verdict": "supported",
+      "reason": "Livy 23.28 [8]"
+    },
+    {
+      "beat": "hibera-einsatz",
+      "n": 2,
+      "text": "Allein gegen Hannibal hält Italien kaum noch stand.",
+      "verdict": "supported",
+      "reason": "Livy 23.28 [8], as their view"
+    },
+    {
+      "beat": "hibera-einsatz",
+      "n": 3,
+      "text": "Kommt auch noch Hasdrubal mit den Truppen aus Spanien, dann ist Rom am Ende.",
+      "verdict": "supported",
+      "reason": "Livy 23.28 [8], as their view"
+    },
+    {
+      "beat": "hibera-einsatz",
+      "n": 4,
+      "text": "Deshalb vereinigen die Brüder ihre Truppen und stellen sich ihm südlich des Ebro bei der Stadt Hibera in den Weg.",
+      "verdict": "supported",
+      "reason": "Livy 23.28 [7]-[9], Goldsworthy p250"
+    },
+    {
+      "beat": "hibera-reihen",
+      "n": 1,
+      "text": "Einige Tage lang liegen sich die Lager gegenüber, dann rücken beide Heere am selben Tag aus.",
+      "verdict": "supported",
+      "reason": "Livy 23.29 [1]-[2], Goldsworthy p250"
+    },
+    {
+      "beat": "hibera-reihen",
+      "n": 2,
+      "text": "Sie sind ungefähr gleich stark.",
+      "verdict": "supported",
+      "reason": "Livy 23.29 [6], Goldsworthy p250"
+    },
+    {
+      "beat": "hibera-reihen",
+      "n": 3,
+      "text": "An die Flügel stellt Hasdrubal Karthager und Libyer, und in die Mitte stellt er die Spanier.",
+      "verdict": "supported",
+      "reason": "Livy 23.29 [4]"
+    },
+    {
+      "beat": "hibera-reihen",
+      "n": 4,
+      "text": "Das sieht ein wenig aus wie bei Cannae.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p250, comparison with Cannae"
+    },
+    {
+      "beat": "hibera-reihen",
+      "n": 5,
+      "text": "Doch dort war die Mitte mit Absicht dünn, und hier steht sie dicht.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p250, solid centre"
+    },
+    {
+      "beat": "hibera-spanier",
+      "n": 1,
+      "text": "Doch diese Spanier wollen gar nicht siegen.",
+      "verdict": "supported",
+      "reason": "Livy 23.29 [8]"
+    },
+    {
+      "beat": "hibera-spanier",
+      "n": 2,
+      "text": "Wenn sie heute siegen, dann müssen sie mit ihm nach Italien ziehen, und wenn sie verlieren, dürfen sie in Spanien bleiben.",
+      "verdict": "supported",
+      "reason": "Livy 23.29 [8]"
+    },
+    {
+      "beat": "hibera-spanier",
+      "n": 3,
+      "text": "Den Römern drüben haben ihre Feldherren das Gegenteil eingeschärft, nämlich dass sie hier, so fern der Heimat, um Rom selbst kämpfen.",
+      "verdict": "supported",
+      "reason": "Livy 23.29 [7]"
+    },
+    {
+      "beat": "hibera-bruch",
+      "n": 1,
+      "text": "Kaum sind die ersten Speere geflogen, weicht die Mitte zurück, und als die Römer nachstoßen, läuft sie davon.",
+      "verdict": "supported",
+      "reason": "Livy 23.29 [9]"
+    },
+    {
+      "beat": "hibera-bruch",
+      "n": 2,
+      "text": "Die Flügel greifen hart an und bedrängen die Römer von beiden Seiten.",
+      "verdict": "supported",
+      "reason": "Livy 23.29 [10]"
+    },
+    {
+      "beat": "hibera-bruch",
+      "n": 3,
+      "text": "Aber in der Lücke zwischen ihnen steht jetzt das ganze römische Heer, und das wendet sich nach links und nach rechts.",
+      "verdict": "supported",
+      "reason": "Livy 23.29 [11-12], Goldsworthy p250"
+    },
+    {
+      "beat": "hibera-bruch",
+      "n": 4,
+      "text": "Hasdrubal harrt bis zuletzt aus und entkommt mit wenigen Begleitern.",
+      "verdict": "supported",
+      "reason": "Livy 23.29 [15]"
+    },
+    {
+      "beat": "hibera-rom",
+      "n": 1,
+      "text": "Als der Bericht in Rom eintrifft, freut man sich dort weniger über den Sieg als darüber, dass Hasdrubal nicht kommt.",
+      "verdict": "supported",
+      "reason": "Livy 23.29 [17]"
+    },
+    {
+      "beat": "hibera-rom",
+      "n": 2,
+      "text": "Den Befehl aus Karthago kann er vorerst nicht ausführen, und Hannibal muss in Italien ohne seinen Bruder auskommen.",
+      "verdict": "supported",
+      "reason": "Livy 23.29 [16], 23.27 [9]"
+    },
+    {
+      "beat": "sagunt-heim",
+      "n": 1,
+      "text": "In den nächsten Jahren geht es für die Brüder gut voran.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p251, Livy 24.42 [9]"
+    },
+    {
+      "beat": "sagunt-heim",
+      "n": 2,
+      "text": "Irgendwann schämen sie sich dafür, dass ausgerechnet Sagunt, die Stadt, um die dieser Krieg begonnen hat, noch immer dem Feind gehört.",
+      "verdict": "supported",
+      "reason": "Livy 24.42 [9]"
+    },
+    {
+      "beat": "sagunt-heim",
+      "n": 3,
+      "text": "Nun vertreiben sie die Besatzung, und wer von den alten Bewohnern noch lebt, bekommt seine Stadt zurück.",
+      "verdict": "supported",
+      "reason": "Livy 24.42 [10]"
+    },
+    {
+      "beat": "afrika-syphax",
+      "n": 1,
+      "text": "Doch in Afrika wächst schon die nächste Gefahr für sie heran.",
+      "verdict": "supported",
+      "reason": "Livy 24.49 [1]-[4], 25.34 [1]-[3]"
+    },
+    {
+      "beat": "afrika-syphax",
+      "n": 2,
+      "text": "Dort haben die Scipionen einen König der Numider auf ihre Seite gezogen, und Karthago sucht sich darauf einen anderen.",
+      "verdict": "supported",
+      "reason": "Livy 24.48 [2]-[3], [13]"
+    },
+    {
+      "beat": "afrika-syphax",
+      "n": 3,
+      "text": "Dieser hat einen Sohn von siebzehn Jahren, der unbedingt in den Krieg ziehen will und zusammen mit den Karthagern die Freunde Roms in einer großen Schlacht besiegt.",
+      "verdict": "supported",
+      "reason": "Livy 24.49 [1], [4]"
+    },
+    {
+      "beat": "afrika-syphax",
+      "n": 4,
+      "text": "Der Junge heißt Masinissa.",
+      "verdict": "supported",
+      "reason": "Livy 24.49 [1]"
+    },
+    {
+      "beat": "afrika-syphax",
+      "n": 5,
+      "text": "Einige Zeit später steht er mit seinen Reitern in Spanien.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [2]-[3]"
+    },
+    {
+      "beat": "plan-lage",
+      "n": 1,
+      "text": "So kommt das Jahr 211, in dem die Brüder den Krieg in Spanien beenden wollen.",
+      "verdict": "supported",
+      "reason": "Livy 25.32 [2], Goldsworthy p251"
+    },
+    {
+      "beat": "plan-lage",
+      "n": 2,
+      "text": "Bisher, so sehen sie es selbst, haben sie vor allem Hasdrubal aufgehalten.",
+      "verdict": "supported",
+      "reason": "Livy 25.32 [2]"
+    },
+    {
+      "beat": "plan-lage",
+      "n": 3,
+      "text": "Jetzt haben sie zwanzigtausend spanische Krieger angeworben, die Keltiberer, und fühlen sich stark genug für mehr.",
+      "verdict": "supported",
+      "reason": "Livy 25.32 [3], Goldsworthy p251"
+    },
+    {
+      "beat": "plan-lage",
+      "n": 4,
+      "text": "Gegen sie stehen drei Heere, und das nächste führt Hannibals Bruder Hasdrubal.",
+      "verdict": "supported",
+      "reason": "Livy 25.32 [3], [5], Hoyos c11.3"
+    },
+    {
+      "beat": "plan-lage",
+      "n": 5,
+      "text": "Die beiden anderen lagern zusammen, etwa fünf Tagesmärsche entfernt.",
+      "verdict": "supported",
+      "reason": "Livy 25.32 [4], Goldsworthy p251"
+    },
+    {
+      "beat": "plan-lage",
+      "n": 6,
+      "text": "Das eine führt Mago, auch er ein Bruder Hannibals, und das andere der Sohn des Gisgo, der auch Hasdrubal heißt.",
+      "verdict": "supported",
+      "reason": "Livy 25.32 [4], Hoyos c11.3"
+    },
+    {
+      "beat": "plan-entscheidung",
+      "n": 1,
+      "text": "Hasdrubal allein glauben sie leicht schlagen zu können.",
+      "verdict": "supported",
+      "reason": "Livy 25.32 [6]"
+    },
+    {
+      "beat": "plan-entscheidung",
+      "n": 2,
+      "text": "Aber dann, so fürchten sie, ziehen sich die anderen beiden in Wälder und Berge zurück, und der Krieg nimmt kein Ende.",
+      "verdict": "supported",
+      "reason": "Livy 25.32 [6]"
+    },
+    {
+      "beat": "plan-entscheidung",
+      "n": 3,
+      "text": "Also wollen sie alle drei auf einmal treffen.",
+      "verdict": "supported",
+      "reason": "Livy 25.32 [7]"
+    },
+    {
+      "beat": "plan-entscheidung",
+      "n": 4,
+      "text": "Publius nimmt zwei Drittel der alten Truppen und zieht gegen Mago und Gisgos Sohn.",
+      "verdict": "supported",
+      "reason": "Livy 25.32 [7]-[8], [10]"
+    },
+    {
+      "beat": "plan-entscheidung",
+      "n": 5,
+      "text": "Gnaeus bleibt mit einem Drittel und den Keltiberern an einem Fluss, und am anderen Ufer lagert Hasdrubal.",
+      "verdict": "supported",
+      "reason": "Livy 25.32 [8]-[10]"
+    },
+    {
+      "beat": "plan-entscheidung",
+      "n": 6,
+      "text": "Alles hängt nun daran, dass diese Verbündeten bleiben.",
+      "verdict": "supported",
+      "reason": "Livy 25.33 [1], [8]"
+    },
+    {
+      "beat": "geld-blick",
+      "n": 1,
+      "text": "Vom anderen Ufer aus sieht Hasdrubal, wie wenige Römer in diesem Lager sind.",
+      "verdict": "supported",
+      "reason": "Livy 25.32 [9], 25.33 [1]"
+    },
+    {
+      "beat": "geld-blick",
+      "n": 2,
+      "text": "Er führt seit vielen Jahren in Spanien Krieg und kennt die Menschen hier.",
+      "verdict": "supported",
+      "reason": "Livy 25.33 [2], 25.32 [5]"
+    },
+    {
+      "beat": "geld-blick",
+      "n": 3,
+      "text": "In beiden Lagern dienen Spanier, die einander verstehen.",
+      "verdict": "supported",
+      "reason": "Livy 25.33 [3]"
+    },
+    {
+      "beat": "geld-blick",
+      "n": 4,
+      "text": "Über sie nimmt er heimlich Verbindung zu den Anführern der Keltiberer auf.",
+      "verdict": "supported",
+      "reason": "Livy 25.33 [3]"
+    },
+    {
+      "beat": "geld-angebot",
+      "n": 1,
+      "text": "Er verlangt nicht, dass sie ihre Waffen gegen die Römer erheben, denn das hätten sie wohl abgelehnt.",
+      "verdict": "supported",
+      "reason": "Livy 25.33 [4]"
+    },
+    {
+      "beat": "geld-angebot",
+      "n": 2,
+      "text": "Sie sollen einfach nach Hause gehen, und dafür zahlt er ihnen so viel, wie sonst ein ganzer Krieg einbringt.",
+      "verdict": "supported",
+      "reason": "Livy 25.33 [3-4]"
+    },
+    {
+      "beat": "geld-angebot",
+      "n": 3,
+      "text": "Sie dürfen ihre Familien und ihre Höfe wiedersehen und werden dafür auch noch belohnt.",
+      "verdict": "supported",
+      "reason": "Livy 25.33 [4]"
+    },
+    {
+      "beat": "geld-angebot",
+      "n": 4,
+      "text": "Und die paar Römer könnten sie nicht einmal mit Gewalt zurückhalten.",
+      "verdict": "supported",
+      "reason": "Livy 25.33 [5]"
+    },
+    {
+      "beat": "geld-abmarsch",
+      "n": 1,
+      "text": "Eines Tages nehmen die Keltiberer ihre Feldzeichen auf und marschieren ab.",
+      "verdict": "supported",
+      "reason": "Livy 25.33 [7]"
+    },
+    {
+      "beat": "geld-abmarsch",
+      "n": 2,
+      "text": "Die Römer beschwören sie zu bleiben, doch sie antworten nur, dass bei ihnen zu Hause Krieg ist.",
+      "verdict": "supported",
+      "reason": "Livy 25.33 [7]"
+    },
+    {
+      "beat": "geld-abmarsch",
+      "n": 3,
+      "text": "So hat Hasdrubal ein Heer von zwanzigtausend Mann besiegt, ohne einen Speer zu werfen.",
+      "verdict": "supported",
+      "reason": "Livy 25.32 [3], 25.33 [3-7], figurative"
+    },
+    {
+      "beat": "geld-abmarsch",
+      "n": 4,
+      "text": "Gnaeus ist jetzt zu schwach für eine Schlacht, und zu seinem Bruder kommt er nicht mehr durch.",
+      "verdict": "supported",
+      "reason": "Livy 25.33 [8]"
+    },
+    {
+      "beat": "geld-abmarsch",
+      "n": 5,
+      "text": "Er kann nur noch zurückweichen, und Hasdrubal geht über den Fluss und folgt ihm.",
+      "verdict": "supported",
+      "reason": "Livy 25.33 [9]"
+    },
+    {
+      "beat": "publius-reiter",
+      "n": 1,
+      "text": "In denselben Tagen kämpft Publius schon um sein eigenes Leben.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [1]"
+    },
+    {
+      "beat": "publius-reiter",
+      "n": 2,
+      "text": "Als er sich den beiden Heeren nähert, kommt ihm Masinissa entgegen.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [3]"
+    },
+    {
+      "beat": "publius-reiter",
+      "n": 3,
+      "text": "Tag und Nacht umkreisen die Numidier die Römer.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [3]-[5]"
+    },
+    {
+      "beat": "publius-reiter",
+      "n": 4,
+      "text": "Wer Holz oder Futter holt, wird abgefangen, und oft reiten sie mitten in die Wachposten hinein.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [4]"
+    },
+    {
+      "beat": "publius-reiter",
+      "n": 5,
+      "text": "Bald sitzt Publius in seinem Lager fest wie in einer belagerten Stadt.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [6]"
+    },
+    {
+      "beat": "publius-entschluss",
+      "n": 1,
+      "text": "Dann hört er, dass ein Fürst namens Indibilis den Karthagern noch siebentausendfünfhundert Krieger bringt.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [6]"
+    },
+    {
+      "beat": "publius-entschluss",
+      "n": 2,
+      "text": "Wenn sie eintreffen, wird der Ring um ihn noch enger.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [6]"
+    },
+    {
+      "beat": "publius-entschluss",
+      "n": 3,
+      "text": "Publius gilt als vorsichtiger Feldherr.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [7]"
+    },
+    {
+      "beat": "publius-entschluss",
+      "n": 4,
+      "text": "Doch jetzt fasst er einen gefährlichen Entschluss und will Indibilis in der Nacht entgegenziehen, um ihn zu schlagen, bevor er die anderen erreicht.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [6]-[7]"
+    },
+    {
+      "beat": "publius-nacht",
+      "n": 1,
+      "text": "Um Mitternacht verlässt er das Lager und lässt dort nur eine kleine Besatzung unter Fonteius zurück.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [8]"
+    },
+    {
+      "beat": "publius-nacht",
+      "n": 2,
+      "text": "Er trifft wirklich auf die Krieger des Indibilis.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [8]"
+    },
+    {
+      "beat": "publius-nacht",
+      "n": 3,
+      "text": "Aus dem Marsch heraus beginnt der Kampf, ohne feste Reihen, und die Römer haben die Oberhand.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [9]"
+    },
+    {
+      "beat": "publius-nacht",
+      "n": 4,
+      "text": "Publius glaubt, dass Masinissa seinen Abmarsch nicht bemerkt hat.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [9]"
+    },
+    {
+      "beat": "publius-ring",
+      "n": 1,
+      "text": "Er irrt sich.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [9]"
+    },
+    {
+      "beat": "publius-ring",
+      "n": 2,
+      "text": "Plötzlich sind die numidischen Reiter auf beiden Seiten da.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [9]"
+    },
+    {
+      "beat": "publius-ring",
+      "n": 3,
+      "text": "Während die Römer sich noch gegen sie wenden, erscheinen in ihrem Rücken auch noch die beiden karthagischen Heere, die ihnen gefolgt sind.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [10]"
+    },
+    {
+      "beat": "publius-ring",
+      "n": 4,
+      "text": "Nun kommen die Feinde von allen Seiten, und niemand weiß, wo man durchbrechen soll.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [10]"
+    },
+    {
+      "beat": "publius-tod",
+      "n": 1,
+      "text": "Publius reitet dorthin, wo es am schlimmsten ist, und feuert seine Männer an.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [11]"
+    },
+    {
+      "beat": "publius-tod",
+      "n": 2,
+      "text": "Da trifft ihn eine Lanze in die rechte Seite, und er sinkt tot vom Pferd.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [11]"
+    },
+    {
+      "beat": "publius-tod",
+      "n": 3,
+      "text": "Jubelnd laufen die Feinde die Linie entlang und rufen, dass der römische Feldherr gefallen ist.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [11]"
+    },
+    {
+      "beat": "publius-tod",
+      "n": 4,
+      "text": "Damit ist die Schlacht entschieden.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [12]-[13]"
+    },
+    {
+      "beat": "publius-tod",
+      "n": 5,
+      "text": "Auf der Flucht sterben fast noch mehr Römer als im Kampf, und nur der Einbruch der Nacht rettet die letzten.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [14]"
+    },
+    {
+      "beat": "publius-sohn",
+      "n": 1,
+      "text": "Am Fluss Ticinus war Publius schon einmal von Feinden umringt.",
+      "verdict": "supported",
+      "reason": "Polybius 10.3, Goldsworthy p270"
+    },
+    {
+      "beat": "publius-sohn",
+      "n": 2,
+      "text": "Damals, so erzählt man, ritt sein achtzehnjähriger Sohn mitten hinein und rettete ihn.",
+      "verdict": "supported",
+      "reason": "Polybius 10.3, Laelius's account"
+    },
+    {
+      "beat": "publius-sohn",
+      "n": 3,
+      "text": "Diesmal ist er verloren.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [10]-[11]"
+    },
+    {
+      "beat": "gnaeus-stille",
+      "n": 1,
+      "text": "Die Sieger ruhen sich kaum aus.",
+      "verdict": "supported",
+      "reason": "Livy 25.35 [1]"
+    },
+    {
+      "beat": "gnaeus-stille",
+      "n": 2,
+      "text": "In Eilmärschen ziehen sie zu Hasdrubal, denn mit drei Heeren zusammen können sie den Krieg in Spanien beenden.",
+      "verdict": "supported",
+      "reason": "Livy 25.35 [1], [5]"
+    },
+    {
+      "beat": "gnaeus-stille",
+      "n": 3,
+      "text": "Im Lager des Gnaeus ist noch kein Bote angekommen.",
+      "verdict": "supported",
+      "reason": "Livy 25.35 [3]"
+    },
+    {
+      "beat": "gnaeus-stille",
+      "n": 4,
+      "text": "Trotzdem liegt dort eine bedrückte Stille über den Männern, als wüssten sie schon Bescheid.",
+      "verdict": "supported",
+      "reason": "Livy 25.35 [3]"
+    },
+    {
+      "beat": "gnaeus-rechnung",
+      "n": 1,
+      "text": "Dann sieht Gnaeus, dass die Feinde vor ihm viel zahlreicher geworden sind.",
+      "verdict": "supported",
+      "reason": "Livy 25.35 [4]"
+    },
+    {
+      "beat": "gnaeus-rechnung",
+      "n": 2,
+      "text": "Er rechnet nach, und die Rechnung lässt ihm wenig Hoffnung.",
+      "verdict": "supported",
+      "reason": "Livy 25.35 [4]"
+    },
+    {
+      "beat": "gnaeus-rechnung",
+      "n": 3,
+      "text": "Mago und Gisgos Sohn können nur hier sein, wenn sie gegen Publius nichts mehr zu tun haben.",
+      "verdict": "supported",
+      "reason": "Livy 25.35 [5]"
+    },
+    {
+      "beat": "gnaeus-rechnung",
+      "n": 4,
+      "text": "Hätte sein Bruder noch ein Heer, dann hätte er sie aufgehalten oder wäre ihnen gefolgt.",
+      "verdict": "supported",
+      "reason": "Livy 25.35 [6]"
+    },
+    {
+      "beat": "gnaeus-flucht",
+      "n": 1,
+      "text": "In einer Nacht zieht er unbemerkt ab und gewinnt einen Vorsprung.",
+      "verdict": "supported",
+      "reason": "Livy 25.35 [7]"
+    },
+    {
+      "beat": "gnaeus-flucht",
+      "n": 2,
+      "text": "Als es hell wird, entdecken die Feinde das leere Lager und schicken die Numidier voraus.",
+      "verdict": "supported",
+      "reason": "Livy 25.35 [8]"
+    },
+    {
+      "beat": "gnaeus-flucht",
+      "n": 3,
+      "text": "Noch vor dem Abend sind sie da, greifen von hinten an und dann von den Seiten, und jedes Mal muss das Heer anhalten und sich wehren.",
+      "verdict": "supported",
+      "reason": "Livy 25.35 [8]"
+    },
+    {
+      "beat": "gnaeus-flucht",
+      "n": 4,
+      "text": "Gnaeus drängt zur Eile, denn mit jedem Halt kommt das feindliche Fußvolk näher.",
+      "verdict": "supported",
+      "reason": "Livy 25.35 [9]"
+    },
+    {
+      "beat": "huegel-ring",
+      "n": 1,
+      "text": "Als es dunkel wird, führt er sie auf den Hügel.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [1]-[2]"
+    },
+    {
+      "beat": "huegel-ring",
+      "n": 2,
+      "text": "Es ist der höchste in der Gegend, doch er steigt nur sanft an.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [2], [7]"
+    },
+    {
+      "beat": "huegel-ring",
+      "n": 3,
+      "text": "Das Gepäck und die Reiter nehmen sie in die Mitte, und solange nur die Numidier angreifen, können sie sich halten.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [3]"
+    },
+    {
+      "beat": "huegel-ring",
+      "n": 4,
+      "text": "Dann rücken die drei Heere an, und nun müssen die Sättel sie schützen.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [4], [7]"
+    },
+    {
+      "beat": "huegel-staunen",
+      "n": 1,
+      "text": "Die Karthager steigen den Hang hinauf und bleiben verblüfft stehen, denn so etwas haben sie noch nie gesehen.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [8]"
+    },
+    {
+      "beat": "huegel-staunen",
+      "n": 2,
+      "text": "Dieses Spielzeug, rufen ihre Anführer, würde kaum Frauen und Kinder aufhalten.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [9]"
+    },
+    {
+      "beat": "huegel-staunen",
+      "n": 3,
+      "text": "Doch der Wall ist zäher, als er aussieht.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [10]"
+    },
+    {
+      "beat": "huegel-staunen",
+      "n": 4,
+      "text": "Die Sättel sind mit ihren Lasten ineinander verkeilt, und es ist schwer, darüberzuspringen oder sie wegzuziehen.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [7], [10]"
+    },
+    {
+      "beat": "huegel-ende",
+      "n": 1,
+      "text": "So hält ein Wall aus Sätteln drei Heere auf.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [7]-[10]"
+    },
+    {
+      "beat": "huegel-ende",
+      "n": 2,
+      "text": "Dann aber ist an einer Stelle eine Lücke, bald an mehreren, und die Feinde strömen von allen Seiten hinein.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [11]"
+    },
+    {
+      "beat": "huegel-ende",
+      "n": 3,
+      "text": "Viele Römer entkommen in die Wälder und schlagen sich zu dem Lager durch, in dem Fonteius mit der Besatzung des Publius wartet.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [12]"
+    },
+    {
+      "beat": "huegel-turm",
+      "n": 1,
+      "text": "Gnaeus ist nicht unter ihnen.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [12]-[14]"
+    },
+    {
+      "beat": "huegel-turm",
+      "n": 2,
+      "text": "Manche berichten, dass er gleich beim ersten Ansturm auf dem Hügel fiel.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [13]"
+    },
+    {
+      "beat": "huegel-turm",
+      "n": 3,
+      "text": "Andere sagen, er habe sich mit wenigen Begleitern in einen nahen Turm gerettet.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [13]"
+    },
+    {
+      "beat": "huegel-turm",
+      "n": 4,
+      "text": "Als die Feinde die Tür nicht aufbrechen konnten, hätten sie Feuer davor gelegt.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [13]"
+    },
+    {
+      "beat": "huegel-turm",
+      "n": 5,
+      "text": "Sein Tod fällt auf den neunundzwanzigsten Tag nach dem seines Bruders.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [14]"
+    },
+    {
+      "beat": "folge-trauer",
+      "n": 1,
+      "text": "In weniger als einem Monat sind zwei römische Heere untergegangen, und viele Verbündete fallen wieder von Rom ab.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p253"
+    },
+    {
+      "beat": "folge-trauer",
+      "n": 2,
+      "text": "Trotzdem trauert man in ganz Spanien um die beiden Brüder, und um Gnaeus am meisten, weil er als Erster dort war und die Menschen gerecht behandelt hat.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [14], [16]"
+    },
+    {
+      "beat": "folge-trauer",
+      "n": 3,
+      "text": "Solange die beiden lebten, ist aus Spanien kein zweites Heer zu Hannibal gekommen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p253, Hoyos c11.3"
+    },
+    {
+      "beat": "marcius-wahl",
+      "n": 1,
+      "text": "Von den beiden Heeren sind nur Reste übrig, die sich nördlich des Ebro sammeln.",
+      "verdict": "supported",
+      "reason": "Hoyos c11.4, Livy 25.37 [4]-[5]"
+    },
+    {
+      "beat": "marcius-wahl",
+      "n": 2,
+      "text": "Weil sie keinen Feldherrn mehr haben, wählen die Soldaten selbst einen.",
+      "verdict": "supported",
+      "reason": "Livy 25.37 [5]-[6]"
+    },
+    {
+      "beat": "marcius-wahl",
+      "n": 3,
+      "text": "Ihre Stimmen bekommt Lucius Marcius, ein junger Ritter, der sein Handwerk bei Gnaeus gelernt hat.",
+      "verdict": "supported",
+      "reason": "Livy 25.37 [2]-[3], [6]"
+    },
+    {
+      "beat": "marcius-zorn",
+      "n": 1,
+      "text": "Als Gisgos Sohn anrückt, um auch sie zu vernichten, brechen die Männer in Tränen aus und rufen nach ihren toten Feldherren.",
+      "verdict": "supported",
+      "reason": "Livy 25.37 [8]-[9]"
+    },
+    {
+      "beat": "marcius-zorn",
+      "n": 2,
+      "text": "Marcius redet ihnen zu und schimpft, aber es hilft nichts.",
+      "verdict": "supported",
+      "reason": "Livy 25.37 [10]"
+    },
+    {
+      "beat": "marcius-zorn",
+      "n": 3,
+      "text": "Dann hören sie dicht vor dem Wall die Trompeten der Feinde, und aus der Trauer wird Wut.",
+      "verdict": "supported",
+      "reason": "Livy 25.37 [11]"
+    },
+    {
+      "beat": "marcius-zorn",
+      "n": 4,
+      "text": "Sie stürzen aus den Toren und jagen die überraschten Karthager davon.",
+      "verdict": "supported",
+      "reason": "Livy 25.37 [11]-[13]"
+    },
+    {
+      "beat": "marcius-streit",
+      "n": 1,
+      "text": "Was man später von großen Siegen des Marcius erzählt, ist wohl stark übertrieben.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p253, Hoyos c11.4"
+    },
+    {
+      "beat": "marcius-streit",
+      "n": 2,
+      "text": "Aber nördlich des Ebro können sich die Römer halten.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p253, Hoyos c11.4"
+    },
+    {
+      "beat": "marcius-streit",
+      "n": 3,
+      "text": "Das liegt auch an den Siegern, denn die drei Feldherren zerstreiten sich, und jeder geht seine eigenen Wege.",
+      "verdict": "supported",
+      "reason": "Hoyos c11.4"
+    },
+    {
+      "beat": "ende-sohn",
+      "n": 1,
+      "text": "Rom braucht nun einen neuen Mann für Spanien.",
+      "verdict": "supported",
+      "reason": "Livy 26.2 [5]"
+    },
+    {
+      "beat": "ende-sohn",
+      "n": 2,
+      "text": "Der Sohn, der einst am Ticinus seinen Vater gerettet haben soll, hat in einem Monat den Vater und den Onkel verloren.",
+      "verdict": "supported",
+      "reason": "Polybius 10.3, Livy 25.36 [14]"
+    },
+    {
+      "beat": "ende-sohn",
+      "n": 3,
+      "text": "Es ist derselbe Scipio, der nach Cannae das Schwert zog, als andere junge Adlige Italien schon verlassen wollten.",
+      "verdict": "supported",
+      "reason": "Livy 22.53 [5]-[9]"
+    },
+    {
+      "beat": "ende-capua",
+      "n": 1,
+      "text": "Hannibal selbst will in Italien seine Verbündeten in Capua retten, das von den Römern belagert wird.",
+      "verdict": "supported",
+      "reason": "Polybius 9.4 and 9.5"
+    },
+    {
+      "beat": "ende-capua",
+      "n": 2,
+      "text": "Aber er kommt an ihren Wällen und Gräben nicht vorbei.",
+      "verdict": "supported",
+      "reason": "Polybius 9.4, palisade and fosse"
+    },
+    {
+      "beat": "ende-capua",
+      "n": 3,
+      "text": "Am fünften Tag nach seiner Ankunft lässt er seine Männer zu Abend essen wie immer, und die Wachfeuer brennen.",
+      "verdict": "supported",
+      "reason": "Polybius 9.5, fifth day, supper, fires"
+    },
+    {
+      "beat": "ende-feuer",
+      "n": 1,
+      "text": "Doch an diesen Feuern sitzt bald niemand mehr.",
+      "verdict": "supported",
+      "reason": "Polybius 9.5"
+    },
+    {
+      "beat": "ende-feuer",
+      "n": 2,
+      "text": "Hannibal ist in der Dunkelheit losgezogen, und er marschiert schnell und ohne Pause.",
+      "verdict": "supported",
+      "reason": "Polybius 9.5"
+    },
+    {
+      "beat": "ende-feuer",
+      "n": 3,
+      "text": "In den römischen Lagern vor Capua hat es keiner bemerkt.",
+      "verdict": "supported",
+      "reason": "Polybius 9.5"
+    }
+  ]
+}

@@ -1,0 +1,476 @@
+{
+  "episode": "lacinium",
+  "version": 1,
+  "date": "2026-12-30",
+  "language": "de",
+  "covers": "Die ganze Folge 24 in elf Szenen, gebaut nach den zehn Regeln des Erzählers. Entstanden zusammen mit dem Skript lacinium-a.",
+  "archetype": "political-thriller",
+  "why": "Der Kampf dieser Folge findet im Senat statt. Dazwischen stehen sich Hannibal und Scipio zum ersten Mal als Feldherren gegenüber, und einer von beiden erfährt es zu spät.",
+  "stakes": "Darf Scipio den Krieg nach Afrika tragen? Wenn nicht, bleibt Hannibal in Italien stehen. Wenn ja, steht Rom ohne seinen besten Feldherrn da.",
+  "viewer_knows": [
+    {
+      "what": "Scipio ist schon in Locri. Hannibal weiß es nicht.",
+      "facts": [
+        "livy-locri-retaken",
+        "livy-a-bolt-beside-hannibal"
+      ],
+      "until": "locri"
+    },
+    {
+      "what": "Hannibals Inschrift enthält Zahlen. Woher wir sie kennen, wird erst im vorletzten Block gesagt.",
+      "facts": [
+        "lacinium-altar-livy",
+        "lacinium-bronze-tablet"
+      ],
+      "until": "die-tafel"
+    }
+  ],
+  "arcs": [
+    "hannibal-erzaehlt-selbst",
+    "was-aus-sagunt-wird",
+    "der-mann-der-wartete",
+    "scipio-waechst",
+    "hannibals-brueder"
+  ],
+  "blocks": [
+    {
+      "id": "der-altar",
+      "place": "Am Kap Lacinium",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ein Feldherr lässt einen Altar mit einer Inschrift errichten",
+          "facts": [
+            "lacinium-altar-livy"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Nicht die großen Worte zählen, sondern die Zahlen",
+          "facts": [
+            "lacinium-altar-livy",
+            "lacinium-bronze-tablet",
+            "army-reaches-italy"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "army-reaches-italy"
+        ],
+        "how": "Hier wird keine Zahl genannt, nur dass Hannibals eigene Zahl überliefert ist."
+      },
+      "hook": {
+        "what": "Eine Zahl verrät, was die Alpen gekostet haben",
+        "facts": [
+          "lacinium-altar-livy",
+          "lacinium-bronze-tablet"
+        ]
+      }
+    },
+    {
+      "id": "der-winkel",
+      "place": "Bruttium",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal hat fast alles verloren",
+          "facts": [
+            "livy-hannibal-left-with-bruttium",
+            "livy-scipio-gets-sicily-with-leave-to-cross",
+            "hasdrubal-dies-fighting"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Sein Heer meutert nicht",
+          "facts": [
+            "livy-no-mutiny-under-hannibal",
+            "livy-hannibal-left-with-bruttium"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Niemand in Rom traut sich an ihn heran",
+          "facts": [
+            "livy-hannibal-left-with-bruttium",
+            "livy-no-mutiny-under-hannibal"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "hasdrubal-dies-fighting"
+        ],
+        "how": "Gesagt wird nur, dass Hasdrubal mit seinem Heer unterging. Wie er starb, bleibt offen."
+      },
+      "hook": {
+        "what": "Wie bekommt man ihn aus Italien heraus?",
+        "facts": [
+          "livy-hannibal-left-with-bruttium",
+          "livy-no-mutiny-under-hannibal"
+        ]
+      }
+    },
+    {
+      "id": "fabius-gegen-scipio",
+      "place": "Im Senat von Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Überlebende aus Sagunt danken Rom mit einer goldenen Krone",
+          "facts": [
+            "livy-saguntum-thanks-rome",
+            "livy-saguntum-given-back"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Scipio will den Krieg in Afrika beenden, notfalls gegen den Senat",
+          "facts": [
+            "livy-saguntum-thanks-rome",
+            "livy-fabius-kept-hannibal-from-winning",
+            "livy-scipio-gets-sicily-with-leave-to-cross"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Fabius zerlegt den Plan",
+          "facts": [
+            "livy-fabius-against-the-africa-plan",
+            "hoyos-hannibal-lets-scipio-go-at-locri"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Scipio will Hannibal hinter sich herziehen",
+          "facts": [
+            "livy-scipio-will-drag-hannibal-to-africa"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Er darf fahren, aber keine Soldaten ausheben",
+        "facts": [
+          "livy-scipio-gets-sicily-with-leave-to-cross",
+          "livy-etruscan-towns-equip-the-fleet"
+        ]
+      }
+    },
+    {
+      "id": "das-heer-aus-nichts",
+      "place": "Italien und Sizilien",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Schiffe kommen aus Spenden der Verbündeten",
+          "facts": [
+            "livy-etruscan-towns-equip-the-fleet",
+            "livy-fleet-built-in-forty-five-days",
+            "livy-scipio-gets-sicily-with-leave-to-cross"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Freiwillige und die Verbannten von Cannae werden sein Heer",
+          "facts": [
+            "livy-seven-thousand-volunteers",
+            "goldsworthy-a-year-to-get-ready",
+            "goldsworthy-survivors-sent-to-sicily"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Es fehlen Reiter",
+          "facts": [
+            "livy-sicilians-hand-over-their-horses"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Dreihundert reiche Sizilianer rüsten sie aus",
+          "facts": [
+            "livy-sicilians-hand-over-their-horses"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Fast ein Jahr vergeht, und Fabius könnte recht behalten",
+        "facts": [
+          "livy-scipio-picks-the-men-of-syracuse",
+          "goldsworthy-a-year-to-get-ready"
+        ]
+      }
+    },
+    {
+      "id": "mago",
+      "place": "Genua und Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibals letzter Bruder landet im Norden",
+          "facts": [
+            "mago-lands-in-italy",
+            "livy-mago-takes-genoa",
+            "hoyos-mago-too-far-away"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Rom fürchtet einen zweiten Hasdrubal",
+          "facts": [
+            "livy-mago-takes-genoa",
+            "goldsworthy-panic-of-207"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Er steht am falschen Ende des Landes",
+          "facts": [
+            "hoyos-mago-too-far-away",
+            "livy-gauls-help-mago-in-secret"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Er sammelt heimlich Gallier",
+        "facts": [
+          "livy-gauls-help-mago-in-secret"
+        ]
+      }
+    },
+    {
+      "id": "laelius",
+      "place": "Vor Karthago",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Laelius plündert an der Küste",
+          "facts": [
+            "livy-laelius-raid-panics-carthage"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Karthago gerät in Panik",
+          "facts": [
+            "livy-laelius-raid-panics-carthage",
+            "livy-carthage-reinforces-mago",
+            "hoyos-nobody-at-carthage-asks-for-peace"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Masinissa drängt zur Eile",
+          "facts": [
+            "livy-masinissa-urges-haste",
+            "livy-masinissa-meets-scipio"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Karthago schickt Mago Verstärkung und Philipp Geld",
+          "facts": [
+            "livy-carthage-reinforces-mago"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Syphax wird nicht treu bleiben, warnt Masinissa",
+        "facts": [
+          "livy-masinissa-urges-haste",
+          "livy-masinissa-meets-scipio"
+        ]
+      }
+    },
+    {
+      "id": "locri",
+      "place": "Locri",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Handwerker öffnen den Römern eine Burg",
+          "facts": [
+            "livy-craftsmen-open-the-citadel-of-locri",
+            "livy-locri-retaken"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hannibal kommt selbst",
+          "facts": [
+            "livy-locri-retaken",
+            "livy-a-bolt-beside-hannibal"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Scipio fährt mit der Flotte heran",
+          "facts": [
+            "livy-locri-retaken",
+            "livy-a-bolt-beside-hannibal"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Das Tor geht auf, und die Römer stürmen heraus",
+          "facts": [
+            "livy-a-bolt-beside-hannibal",
+            "livy-locri-retaken",
+            "hoyos-hannibal-lets-scipio-go-at-locri"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Hannibal hat seinen gefährlichsten Gegner vor sich und zieht ab",
+        "facts": [
+          "livy-locri-retaken",
+          "livy-a-bolt-beside-hannibal"
+        ]
+      }
+    },
+    {
+      "id": "pleminius",
+      "place": "Locri",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Scipio lässt einen Offizier in der Stadt",
+          "facts": [
+            "livy-pleminius-worse-than-the-enemy",
+            "livy-pleminius-and-the-silver-cup",
+            "livy-locri-retaken"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Der plündert schlimmer als die Karthager",
+          "facts": [
+            "livy-pleminius-worse-than-the-enemy",
+            "livy-pleminius-and-the-silver-cup",
+            "livy-locri-retaken"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Fabius hat eine neue Waffe",
+        "facts": [
+          "livy-pleminius-worse-than-the-enemy",
+          "livy-pleminius-and-the-silver-cup"
+        ]
+      }
+    },
+    {
+      "id": "die-tafel",
+      "place": "Am Kap Lacinium",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Seuche und Hunger halten Hannibal fest",
+          "facts": [
+            "livy-plague-and-hunger-in-bruttium",
+            "livy-eighty-ships-taken-off-sardinia"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er lässt aufschreiben, was er getan hat",
+          "facts": [
+            "lacinium-altar-livy",
+            "livy-plague-and-hunger-in-bruttium"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Polybius findet die Bronzetafel und glaubt ihr",
+          "facts": [
+            "lacinium-bronze-tablet"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Zahlen zeigen, was die Alpen gekostet haben",
+          "facts": [
+            "army-reaches-italy",
+            "army-at-the-rhone",
+            "lacinium-bronze-tablet"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "army-reaches-italy",
+          "army-at-the-rhone"
+        ],
+        "how": "Die Zahlen stehen ausdrücklich als Hannibals eigene Angabe auf der Tafel, die Polybius gelesen hat. Die viel höheren Zahlen anderer werden nicht erzählt."
+      },
+      "hook": {
+        "what": "Ob es den Schwur gab, weiß nur er",
+        "facts": [
+          "oath-at-the-altar",
+          "lacinium-bronze-tablet"
+        ]
+      }
+    },
+    {
+      "id": "der-stein",
+      "place": "Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Rom holt die große Mutter der Götter",
+          "facts": [
+            "livy-stone-that-will-drive-out-hannibal",
+            "livy-goddess-carried-through-rome"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Viele hoffen auf das Ende des Krieges",
+          "facts": [
+            "livy-stone-that-will-drive-out-hannibal",
+            "livy-goddess-carried-through-rome"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Ein Orakel verspricht, dass der Feind Italien verlässt",
+        "facts": [
+          "livy-stone-that-will-drive-out-hannibal",
+          "livy-goddess-carried-through-rome"
+        ]
+      }
+    },
+    {
+      "id": "die-hochzeit",
+      "place": "Italien, Sizilien, Numidien",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal, Mago und Scipio stehen bereit",
+          "facts": [
+            "livy-mago-takes-genoa",
+            "livy-hannibal-left-with-bruttium",
+            "livy-seven-thousand-volunteers"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Scipios Freund Syphax heiratet die Tochter Hasdrubals",
+          "facts": [
+            "livy-mago-takes-genoa",
+            "livy-hannibal-left-with-bruttium",
+            "livy-seven-thousand-volunteers"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Hat Scipio in Afrika noch einen Freund?",
+        "facts": [
+          "livy-mago-takes-genoa",
+          "livy-hannibal-left-with-bruttium"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "title": "Hannibals eigener Bericht: nach den zehn Regeln",
+  "language": "de",
+  "beats": [
+    {
+      "id": "auftakt-kap",
+      "text": "Im Süden Italiens steht ein Tempel der Juno, und in diesem Sommer lagert in seiner Nähe ein Heer. Sein Feldherr lässt dort einen Altar errichten, und auf den Altar kommt eine gewaltige Inschrift, einmal auf Punisch und einmal auf Griechisch.",
+      "see": "A headland at noon, columns above the sea; masons at work on a block; two scripts grow side by side",
+      "facts": [
+        "lacinium-altar-livy"
+      ]
+    },
+    {
+      "id": "auftakt-zahlen",
+      "text": "Der Mann, der sie schreiben lässt, ist Hannibal. Er erzählt darin seine eigenen Taten, und das in großen Worten. Doch einem späteren Leser fallen vor allem die Zahlen auf. Eine davon verrät, wie viele Männer ihm nach dem Marsch über die Alpen noch geblieben sind.",
+      "see": "Hannibal's shadow falls across the letters; the picture closes in on a row of numbers, still unreadable",
+      "facts": [
+        "lacinium-altar-livy",
+        "lacinium-bronze-tablet",
+        "army-reaches-italy",
+        "army-at-the-rhone"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge vierundzwanzig: Hannibals eigener Bericht.",
+      "see": "The title over the headland and the sea",
+      "facts": [
+        "lacinium-altar-livy"
+      ]
+    },
+    {
+      "id": "lage-winkel",
+      "text": "Der Krieg geht in sein vierzehntes Jahr. Hannibals Bruder Hasdrubal ist in Italien mit seinem ganzen Heer untergegangen. Danach hat Hannibal fast alles aufgegeben, was er in Italien gewonnen hatte. Er hält nur noch Bruttium, die Spitze des Stiefels, und dort reicht das Getreide kaum für seine Männer.",
+      "see": "Campaign map, still: Italy in red; one dark patch in the toe; around it the ghost of all he once held fades",
+      "facts": [
+        "livy-hannibal-left-with-bruttium",
+        "livy-scipio-gets-sicily-with-leave-to-cross",
+        "hasdrubal-dies-fighting",
+        "livy-saguntum-thanks-rome",
+        "livy-carthage-driven-from-spain"
+      ]
+    },
+    {
+      "id": "lage-heer",
+      "text": "Aus Karthago kommt nichts, und Hannibals Soldaten stammen aus vielen Völkern und haben weder Sprache noch Götter noch Gesetze gemeinsam, und oft fehlen ihnen Sold und Brot. Trotzdem hat es in all den Jahren unter ihm keine einzige Meuterei gegeben. Selbst der Römer Livius fragt sich, ob Hannibal im Unglück nicht noch mehr zu bewundern ist als im Glück.",
+      "see": "The camp in Bruttium: many kinds of tents and shields, one man walking between the fires",
+      "facts": [
+        "livy-no-mutiny-under-hannibal",
+        "livy-hannibal-left-with-bruttium"
+      ]
+    },
+    {
+      "id": "lage-furcht",
+      "text": "Auch die Römer wissen, wen sie vor sich haben. Um ihn herum bricht alles zusammen, aber solange er stillhält, reizen sie ihn nicht. Er sitzt in einem Winkel Italiens, und noch immer traut sich niemand, ihn dort herauszuholen.",
+      "see": "Red camps in a wide half circle around the dark patch; none of them moves closer",
+      "facts": [
+        "livy-hannibal-left-with-bruttium",
+        "livy-no-mutiny-under-hannibal"
+      ]
+    },
+    {
+      "id": "senat-sagunt",
+      "text": "In Rom empfängt der Senat währenddessen Gäste aus Spanien. Es sind zehn Gesandte aus Sagunt, der Stadt, um die dieser Krieg begonnen hat. Rom hat sie ihren Bewohnern zurückgegeben und im ganzen Land nach denen suchen lassen, die in die Sklaverei verkauft worden waren. Nun bringen die Überlebenden eine goldene Krone zum Dank.",
+      "see": "The Senate house: ten men in foreign dress; an old one holds up a crown; behind them for a moment the walls of Saguntum",
+      "facts": [
+        "livy-saguntum-thanks-rome",
+        "livy-saguntum-given-back"
+      ]
+    },
+    {
+      "id": "senat-scipio",
+      "text": "Hereingeführt hat sie der neue Konsul. Publius Scipio hat die Karthager aus Spanien vertrieben, und er sagt offen, dass er nicht nur zum Konsul gewählt worden ist, um den Krieg zu führen, sondern um ihn zu beenden. Dafür will er mit einem Heer nach Afrika. Wenn der Senat dagegen ist, droht er, wird er eben das Volk fragen.",
+      "see": "Scipio steps from the group of envoys into the centre; a line on the floor map runs from Sicily to Carthage",
+      "facts": [
+        "livy-saguntum-thanks-rome",
+        "livy-fabius-kept-hannibal-from-winning",
+        "livy-scipio-gets-sicily-with-leave-to-cross",
+        "livy-carthage-driven-from-spain"
+      ]
+    },
+    {
+      "id": "senat-fabius",
+      "text": "Den führenden Männern im Senat gefällt das nicht, und die anderen murren nur. Dann bekommt Quintus Fabius Maximus das Wort. Nach schweren Niederlagen hat er einst jede Schlacht gegen Hannibal verweigert. Er sei des Lebens müde, sagt er, und beneide niemanden mehr um Ruhm. Er habe Hannibal am Sieg gehindert, damit andere ihn jetzt besiegen können.",
+      "see": "An old man rises from the front bench; the murmuring stops; Hannibal's ghost on the hills, unfought",
+      "facts": [
+        "livy-fabius-kept-hannibal-from-winning",
+        "fabius-refuses-battle"
+      ]
+    },
+    {
+      "id": "fabius-italien",
+      "text": "Dann zerlegt er den Plan, Punkt für Punkt. Zuerst muss man das eigene Land verteidigen und danach das fremde angreifen, und in Italien muss Frieden sein, bevor in Afrika Krieg ist. In der Staatskasse ist nicht genug Geld für zwei Heere in zwei Ländern. Und wer soll Rom retten, wenn Hannibal noch einmal siegt und vor die Stadt zieht, während der beste Feldherr auf der anderen Seite des Meeres steht?",
+      "see": "The map behind him: one army's worth of coins split into two small heaps; the dark banner steps out of Bruttium towards Rome",
+      "facts": [
+        "livy-fabius-against-the-africa-plan",
+        "hoyos-hannibal-lets-scipio-go-at-locri"
+      ]
+    },
+    {
+      "id": "fabius-afrika",
+      "text": "In Afrika, sagt Fabius, gibt es keinen Hafen, der eine römische Flotte aufnimmt, und keinen König, der auf Roms Seite steht. Auf Syphax und Masinissa soll sich Scipio nicht verlassen. Die beiden Fürsten der Numidier streiten miteinander, solange kein fremdes Heer in der Nähe ist. Sehen sie aber römische Waffen, dann halten sie zusammen wie Nachbarn, die einen Brand löschen.",
+      "see": "The African coast, every harbour shut; two Numidian banners facing each other turn round together towards the sea",
+      "facts": [
+        "livy-fabius-warns-of-the-numidian-kings"
+      ]
+    },
+    {
+      "id": "fabius-vater",
+      "text": "Am Ende trifft er ihn dort, wo es wehtut. Auch Scipios Vater und Onkel haben sich in einem fremden Land auf fremde Verbündete verlassen, und beide sind innerhalb von dreißig Tagen gefallen. Der Vater hat Spanien damals sogar verlassen, um Italien gegen Hannibal zu verteidigen. Der Sohn will Italien verlassen, solange Hannibal noch da ist.",
+      "see": "Two marks in Spain; the path of the father from the Rhône back to Italy; beside it the son's path leading away",
+      "facts": [
+        "livy-fabius-against-the-africa-plan",
+        "livy-fabius-warns-of-the-numidian-kings"
+      ]
+    },
+    {
+      "id": "scipio-antwort",
+      "text": "Für Scipio aber hat Hannibal selbst gezeigt, wie man es macht. Wer den Krieg ins Land des Gegners trägt, der findet dort Schwächen, die man von Weitem nicht sieht. Nach Cannae sind viele Völker Italiens von Rom abgefallen. Wie sollen dann erst die Untertanen Karthagos treu bleiben, die unter harten Herren leben?",
+      "see": "Hannibal's old route from Spain over the Alps glows; then the same line, mirrored, from Sicily to Africa",
+      "facts": [
+        "livy-scipio-will-drag-hannibal-to-africa",
+        "livy-let-africa-burn-in-turn"
+      ]
+    },
+    {
+      "id": "scipio-ziel",
+      "text": "Vor allem will er Hannibal gar nicht entkommen. Er will ihn haben, aber an einem anderen Ort. Lieber zieht er Hannibal hinter sich her, sagt er, als sich von ihm in Italien festhalten zu lassen. Dann muss Hannibal in seinem eigenen Land kämpfen, und der Preis ist Karthago und nicht ein paar halb verfallene Festungen in Bruttium.",
+      "see": "Scipio's banner crosses the sea; after a moment the dark patch in Bruttium loosens and is pulled after it",
+      "facts": [
+        "livy-scipio-will-drag-hannibal-to-africa"
+      ]
+    },
+    {
+      "id": "scipio-beschluss",
+      "text": "Der Senat ist verärgert, weil Scipio ihm mit dem Volk droht. Trotzdem findet sich ein Mittelweg. Scipio bekommt Sizilien und dreißig Kriegsschiffe, und wenn es dem Staat nützt, darf er nach Afrika übersetzen. Soldaten ausheben darf er nicht, sondern nur mitnehmen, wer freiwillig kommt.",
+      "see": "Hands go up, not all of them; a small stack of ships is pushed across the table; the place for soldiers stays empty",
+      "facts": [
+        "livy-scipio-gets-sicily-with-leave-to-cross",
+        "livy-etruscan-towns-equip-the-fleet"
+      ]
+    },
+    {
+      "id": "flotte-holz",
+      "text": "Zu den dreißig Schiffen lässt Scipio noch einmal so viele bauen. Er hat versprochen, dass die neue Flotte den Staat nichts kostet, und so kommt die Hilfe von den Verbündeten. Die Städte Etruriens schicken, was sie haben, Eisen, Segeltuch, Getreide, Schilde und Helme. Schon am fünfundvierzigsten Tag, nachdem das Holz aus den Wäldern gekommen ist, schwimmen die Schiffe.",
+      "see": "Etruria: one town after another lights up and sends its goods to the coast; trunks, ribs, planks, hulls in fast steps",
+      "facts": [
+        "livy-etruscan-towns-equip-the-fleet",
+        "livy-fleet-built-in-forty-five-days",
+        "livy-scipio-gets-sicily-with-leave-to-cross"
+      ]
+    },
+    {
+      "id": "flotte-verbannte",
+      "text": "Mit ungefähr siebentausend Freiwilligen fährt er nach Sizilien. Dort wartet schon ein Heer, und darin stehen die Überlebenden von Cannae, die man zur Strafe auf die Insel verbannt hat. Seit mehr als zehn Jahren stehen sie unter Waffen, und kaum jemand in Roms Heeren hat so viel Erfahrung.",
+      "see": "Sicily: thirty ships put in; on the hills an old camp, grey shields, men who look up",
+      "facts": [
+        "livy-seven-thousand-volunteers",
+        "goldsworthy-a-year-to-get-ready",
+        "goldsworthy-survivors-sent-to-sicily",
+        "livy-men-of-cannae-go-to-africa",
+        "livy-cannae-men-ask-to-fight"
+      ]
+    },
+    {
+      "id": "flotte-pferde",
+      "text": "Scipio braucht auch Reiter, und sie sollen den Staat nichts kosten. Deshalb befiehlt er dreihundert jungen Männern aus den reichsten Familien Siziliens, sich mit Pferd und Waffen zu melden. Als sie dastehen, fragt er freundlich, ob jemand lieber zu Hause bleiben möchte, und einer traut sich und sagt ja.",
+      "see": "A yard: three hundred fine horses, worried young faces; opposite them three hundred men without weapons, who do not know why they are there",
+      "facts": [
+        "livy-sicilians-hand-over-their-horses"
+      ]
+    },
+    {
+      "id": "flotte-tausch",
+      "text": "Er darf gehen, wenn er seine Ausrüstung einem Römer überlässt und ihn ausbildet. Der Mann, der sie bekommt, steht schon bereit. Da wollen plötzlich alle anderen auch, und Scipio hat dreihundert ausgerüstete Reiter, die den Staat nichts gekostet haben.",
+      "see": "One pair changes places, reins from hand to hand; then the whole row, like dominoes",
+      "facts": [
+        "livy-sicilians-hand-over-their-horses"
+      ]
+    },
+    {
+      "id": "flotte-syrakus",
+      "text": "Aus den Legionen sucht er sich die Männer heraus, die am längsten gedient haben, und am liebsten nimmt er die, die unter Marcellus vor Syrakus gelegen haben. In der langen Belagerung haben sie gelernt, wie man Städte stürmt. Scipio denkt schon an Karthago. Aber bis alles bereit ist, vergeht fast ein Jahr, und in dieser Zeit könnte der alte Fabius noch recht behalten.",
+      "see": "Veterans step out of the line one by one; behind them the walls of Syracuse, then for a moment the walls of a larger city",
+      "facts": [
+        "livy-scipio-picks-the-men-of-syracuse",
+        "goldsworthy-a-year-to-get-ready",
+        "livy-fabius-against-the-africa-plan"
+      ]
+    },
+    {
+      "id": "mago-genua",
+      "text": "Noch im selben Sommer sieht es ganz danach aus. Mago, Hannibals letzter Bruder, hat auf einer Insel vor Spanien überwintert und taucht nun mit einer Flotte vor Norditalien auf. Er hat vierzehntausend Mann an Bord, und weil an dieser Küste keine Truppen stehen, nimmt er Genua im ersten Anlauf.",
+      "see": "Campaign map: from the Balearic Islands a fleet crosses to the Ligurian coast; Genoa changes colour",
+      "facts": [
+        "mago-lands-in-italy",
+        "livy-mago-takes-genoa",
+        "hoyos-mago-too-far-away"
+      ]
+    },
+    {
+      "id": "mago-furcht",
+      "text": "Im Senat hat man das schon einmal erlebt. Vor zwei Jahren kam Hasdrubal aus dem Norden, und in Rom brach Panik aus. Jetzt steht wieder ein Bruder Hannibals dort, jeden Tag laufen ihm Gallier zu, und es scheint derselbe Krieg zu sein, nur mit einem anderen Feldherrn. Eilig werden Truppen nach Norden verlegt.",
+      "see": "The old route of Hasdrubal glows beside the new landing; red blocks hurry to Ariminum and Arretium",
+      "facts": [
+        "livy-mago-takes-genoa",
+        "goldsworthy-panic-of-207"
+      ]
+    },
+    {
+      "id": "mago-weit",
+      "text": "Doch Mago ist am falschen Ende des Landes. Zwischen ihm und Hannibal liegen neunhundert Kilometer und mehrere römische Heere. Wäre er in Bruttium gelandet, dann hätte schon ein Teil seiner Männer Hannibal mehr geholfen als das ganze Heer in Ligurien. Wahrscheinlich sollte er dort landen, wo ihn niemand erwartet.",
+      "see": "A long line down the length of Italy between the two brothers; red camps sit on it like knots",
+      "facts": [
+        "hoyos-mago-too-far-away",
+        "livy-gauls-help-mago-in-secret"
+      ]
+    },
+    {
+      "id": "mago-gallier",
+      "text": "Auch die Gallier sind vorsichtig geworden. Sie würden ihm gern helfen, sagen sie, aber ein römisches Heer steht in ihrem Land und ein zweites gleich nebenan in Etrurien. So muss Mago seine Soldaten heimlich anwerben.",
+      "see": "Night in the Po valley: single men slip along hedges to the coast; two red camp fires on the horizon",
+      "facts": [
+        "livy-gauls-help-mago-in-secret"
+      ]
+    },
+    {
+      "id": "laelius-hippo",
+      "text": "Währenddessen schickt Scipio einen Teil der Flotte voraus. Sein Offizier Laelius landet nachts an der Küste Afrikas und plündert ein Land, in dem niemand mit Krieg gerechnet hat. Boten rennen nach Karthago und melden, Scipio selbst sei da, mit der römischen Flotte.",
+      "see": "A dark African beach; torches fan out inland; three riders race along the coast road to Carthage",
+      "facts": [
+        "livy-laelius-raid-panics-carthage"
+      ]
+    },
+    {
+      "id": "laelius-karthago",
+      "text": "In der Stadt bricht Panik aus. Einst stand Karthagos Heer vor den Mauern Roms, und jetzt droht der eigenen Stadt die Belagerung. Hastig heben die Karthager Truppen aus, schaffen Getreide in die Stadt und rüsten Schiffe, bis die Nachricht kommt, dass es nur Laelius ist und nur ein Überfall. Von einem Vorschlag, um Frieden zu bitten, ist nichts überliefert.",
+      "see": "Carthage: gates, carts, hammers; a messenger; the hammers slow down and do not stop",
+      "facts": [
+        "livy-laelius-raid-panics-carthage",
+        "livy-carthage-reinforces-mago",
+        "hoyos-nobody-at-carthage-asks-for-peace"
+      ]
+    },
+    {
+      "id": "laelius-masinissa",
+      "text": "Zu Laelius kommt ein Mann mit ein paar Reitern. Es ist Masinissa, der Scipio in Spanien seine Hilfe versprochen hat. Inzwischen hat man ihn aus seinem eigenen Reich vertrieben, und er ist ungeduldig. Warum Scipio so lange braucht, will er wissen. Jetzt ist Karthago erschüttert, und jetzt hat Syphax noch mit seinen Nachbarn zu tun. Wenn man dem König Zeit lässt, wird er den Römern nicht treu bleiben.",
+      "see": "The beach at dawn, loot going aboard; a handful of riders on tired horses; Masinissa points at the empty road to Carthage",
+      "facts": [
+        "livy-masinissa-urges-haste",
+        "livy-masinissa-meets-scipio"
+      ]
+    },
+    {
+      "id": "laelius-brueder",
+      "text": "Karthago nutzt die Zeit, so gut es kann. Scipio soll in Italien so viel zu tun bekommen, dass er zu Hause bleibt. Also schickt es Mago noch fünfundzwanzig Kriegsschiffe, mehr als sechstausend Mann und sieben Elefanten, damit er auf Rom marschiert und zu seinem Bruder stößt. Und König Philipp von Makedonien verspricht es viel Geld, wenn er endlich nach Italien oder Sizilien kommt.",
+      "see": "From Carthage arrows go north to Genoa and north-east to Macedon; none goes to Bruttium",
+      "facts": [
+        "livy-carthage-reinforces-mago"
+      ]
+    },
+    {
+      "id": "laelius-philipp",
+      "text": "Doch Philipp kommt nicht. Er schließt in diesem Jahr Frieden mit Rom, und die Römer stimmen gern zu, weil sie vor dem Feldzug in Afrika alle anderen Kriege loswerden wollen. Damit fällt ein Verbündeter weg, der Hannibal ohnehin schon seit Jahren nichts mehr genützt hat.",
+      "see": "Macedon's banner and a red one across a table; the link from Macedon to Bruttium goes out",
+      "facts": [
+        "livy-peace-with-philip",
+        "livy-carthage-reinforces-mago",
+        "hoyos-philip-no-use-after-214"
+      ]
+    },
+    {
+      "id": "locri-handwerker",
+      "text": "Dann verschafft ein Zufall Scipio eine Gelegenheit. An der Küste von Bruttium liegt Locri, eine Stadt, die zu Hannibal hält und zwei Burgen hat. Römische Plünderer nehmen vor ihren Mauern ein paar Handwerker gefangen, die in einer dieser Burgen für die Karthager arbeiten. Wenn man sie freikauft, sagen die Gefangenen, können sie die Burg öffnen.",
+      "see": "The toe of Italy: a town on the coast between two hills with towers; outside the wall a few men with tools, surrounded by riders",
+      "facts": [
+        "livy-craftsmen-open-the-citadel-of-locri",
+        "livy-locri-retaken"
+      ]
+    },
+    {
+      "id": "locri-leitern",
+      "text": "Scipio greift zu, dreitausend Mann rücken aus Regium heran, und um Mitternacht lassen die Handwerker von oben Leitern herunter. Als die Wachen aufwachen, sind die Römer schon in der Burg. Die Karthager flüchten in die andere, und nun sitzt auf jedem der beiden Hügel ein Feind, und dazwischen liegt die Stadt.",
+      "see": "Ropes and ladders down a dark wall; then dawn: one tower red, the other dark, the frightened town between them",
+      "facts": [
+        "livy-craftsmen-open-the-citadel-of-locri",
+        "livy-locri-retaken"
+      ]
+    },
+    {
+      "id": "locri-hannibal",
+      "text": "Hannibal rückt selbst heran und lässt der Burg ausrichten, dass sie bei Tagesanbruch angreifen soll, während er von der anderen Seite die Stadt stürmt. Doch als es hell wird, fehlen ihm die Leitern. Also reitet er mit einigen Numidiern an der Mauer entlang, um eine schwache Stelle zu suchen.",
+      "see": "Hannibal's column comes down the coast; first light; he rides slowly along the wall and looks up",
+      "facts": [
+        "livy-locri-retaken",
+        "livy-a-bolt-beside-hannibal"
+      ]
+    },
+    {
+      "id": "locri-bolzen",
+      "text": "Plötzlich bricht der Mann neben ihm zusammen, getroffen vom Geschoss einer Wurfmaschine. Hätte es Hannibal getroffen, wäre der Krieg womöglich vorbei gewesen. Er lässt zum Rückzug blasen und baut sein Lager außerhalb der Schussweite auf.",
+      "see": "A bolt crosses the picture; the rider beside him falls; Hannibal turns his horse",
+      "facts": [
+        "livy-a-bolt-beside-hannibal"
+      ]
+    },
+    {
+      "id": "locri-schiffe",
+      "text": "Hannibal weiß noch nicht, wer unterwegs ist. In Messina hat Scipio gehört, dass sein Gegner auf Locri marschiert. Der Konsul wartet nur ab, bis die Strömung in der Meerenge dreht, und kommt noch am selben Tag mit der Flotte nach Locri. Vor Sonnenuntergang sind seine Männer in der Stadt, und Hannibal erfährt es nicht.",
+      "see": "The strait of Messina: the current arrow turns; ships slide out; evening, red shields file through the harbour gate, out of sight of the dark camp",
+      "facts": [
+        "livy-locri-retaken",
+        "livy-a-bolt-beside-hannibal"
+      ]
+    },
+    {
+      "id": "locri-tor",
+      "text": "Am nächsten Morgen sind die Leitern fertig, und Hannibal führt sein Heer gegen die Mauer. Da geht das Tor auf, und die Römer stürmen ihm entgegen. Drinnen steht der Konsul selbst, und Hannibal weiß es noch immer nicht.",
+      "see": "Ladders move forward; the gate swings open; red pours out; for a second the two banners in one picture",
+      "facts": [
+        "livy-a-bolt-beside-hannibal",
+        "livy-locri-retaken",
+        "hoyos-hannibal-lets-scipio-go-at-locri"
+      ]
+    },
+    {
+      "id": "locri-nacht",
+      "text": "Etwa zweihundert Karthager fallen, die übrigen führt Hannibal ins Lager zurück. Als er hört, dass der Konsul selbst in der Stadt ist, bricht er in der Nacht auf. Er ist wahrscheinlich in der Überzahl, und Scipio hat nur ein paar tausend Mann bei sich. Nie wieder ist sein gefährlichster Gegner so schwach in seiner Reichweite. Hannibal lässt ihn stehen.",
+      "see": "Night: the dark column leaves northwards along the coast; behind it the second citadel burns; Scipio's banner alone on the wall",
+      "facts": [
+        "livy-locri-retaken",
+        "livy-a-bolt-beside-hannibal",
+        "hoyos-hannibal-lets-scipio-go-at-locri"
+      ]
+    },
+    {
+      "id": "locri-pleminius",
+      "text": "Auch für Scipio nimmt die Sache kein gutes Ende. Er kehrt nach Sizilien zurück und überlässt die Stadt einem Offizier namens Pleminius. Der plündert mit seinen Leuten schlimmer als die Karthager zuvor und vergreift sich sogar am Schatz eines uralten Heiligtums. Weil Scipio ihn trotzdem im Amt lässt, hat Fabius bald eine neue Waffe gegen ihn.",
+      "see": "The ships leave; in Locri doors are broken in; chests are carried from a temple; an old man in Rome unrolls a letter",
+      "facts": [
+        "livy-pleminius-worse-than-the-enemy",
+        "livy-pleminius-and-the-silver-cup",
+        "livy-locri-retaken",
+        "livy-fabius-wants-scipio-recalled"
+      ]
+    },
+    {
+      "id": "lacinium-seuche",
+      "text": "Für Hannibal wird dieser Sommer bitter. In Bruttium bricht eine Seuche aus, die Römer und Karthager trifft, und seine Männer leiden dazu noch Hunger. Etwa achtzig karthagische Frachtschiffe werden vor Sardinien abgefangen, und nach einem Bericht hatten sie Getreide für ihn an Bord. Ein anderer sagt, es sei nur Beute gewesen.",
+      "see": "Smoke and stretchers in both camps; far out at sea a cluster of fat sails turns red one by one",
+      "facts": [
+        "livy-plague-and-hunger-in-bruttium",
+        "livy-eighty-ships-taken-off-sardinia"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "lacinium-altar",
+      "text": "So verbringt er die Monate bei dem Tempel am Kap Lacinium, und dort lässt er aufschreiben, was er getan hat. Er wählt zwei Sprachen, Punisch und Griechisch. Vermutlich schreibt er für Menschen, die er nie sehen wird.",
+      "see": "Back at the headland: the block stands now; Hannibal watches as the last line is cut; beyond him the empty sea",
+      "facts": [
+        "lacinium-altar-livy",
+        "livy-plague-and-hunger-in-bruttium"
+      ]
+    },
+    {
+      "id": "lacinium-polybius",
+      "text": "Einer von ihnen ist Polybius. Der Grieche schreibt die Geschichte dieses Krieges und findet am Kap eine Bronzetafel, die Hannibal hat beschriften lassen. Darauf steht genau, welche Truppen er einst in Spanien und Afrika zurückgelassen hat, bis zum letzten Reiter und bis zum letzten Elefanten, einundzwanzig an der Zahl.",
+      "see": "Years later: another man in a Greek cloak stands before the bronze, a wax tablet in hand, and copies; the numbers become readable",
+      "facts": [
+        "lacinium-bronze-tablet"
+      ]
+    },
+    {
+      "id": "lacinium-glauben",
+      "text": "So genaue Zahlen wirken fast verdächtig, wie bei jemandem, der etwas vortäuschen will, und Polybius weiß das. Er hält die Tafel trotzdem für völlig zuverlässig, weil sie von dem Mann selbst stammt, der diese Truppen befehligt hat. Deshalb übernimmt er die Zahlen, und deshalb kennen wir sie noch heute.",
+      "see": "The numbers rise from the bronze and settle on the map: squares of men in Spain, in Africa, in Carthage",
+      "facts": [
+        "lacinium-bronze-tablet"
+      ]
+    },
+    {
+      "id": "lacinium-alpen",
+      "text": "Auch die wichtigste Zahl steht dort. Als Hannibal von den Alpen herunterkam, hatte er noch zwölftausend Libyer, achttausend Iberer und höchstens sechstausend Reiter. An der Rhône waren es vorher noch ungefähr sechsundvierzigtausend Mann gewesen. Fast die Hälfte war in den Bergen geblieben, und er hat das Ergebnis selbst in Metall geschrieben.",
+      "see": "The Alps once more, seen from above; the squares of the army before and after the pass, side by side",
+      "facts": [
+        "army-reaches-italy",
+        "army-at-the-rhone",
+        "lacinium-bronze-tablet"
+      ]
+    },
+    {
+      "id": "lacinium-schwur",
+      "text": "Noch etwas wissen wir nur von ihm selbst. Als Junge, so wird er Jahre später einem König erzählen, der ihm nicht mehr traut, habe er an einem Altar geschworen, niemals ein Freund der Römer zu sein. Zahlen kann man nachrechnen, aber ob es den Schwur wirklich gab, weiß nur er.",
+      "see": "The altar at Lacinium dissolves into another, smaller fire and a child's hand; then the bronze again",
+      "facts": [
+        "oath-at-the-altar",
+        "lacinium-bronze-tablet"
+      ]
+    },
+    {
+      "id": "ende-stein",
+      "text": "In Rom sucht man währenddessen Hilfe bei den Göttern. In den heiligen Büchern findet man einen Spruch, nach dem ein Feind aus Italien vertrieben werden kann, wenn die große Mutter der Götter aus Asien nach Rom kommt. Gesandte holen ihren heiligen Stein bei einem König im Osten, und die Frauen Roms reichen ihn von Hand zu Hand durch die Stadt. Viele hoffen, dass der Krieg bald zu Ende geht.",
+      "see": "Priests bend over old scrolls; ships cross the Aegean; a dark stone in a cloth is handed over",
+      "facts": [
+        "livy-stone-that-will-drive-out-hannibal",
+        "livy-goddess-carried-through-rome"
+      ]
+    },
+    {
+      "id": "ende-afrika",
+      "text": "In Italien aber hält Hannibal noch immer Bruttium, im Norden sammelt Mago seine Truppen, und Scipio hat auf Sizilien ein Heer aus Freiwilligen und Verbannten. Damit will er in ein Land fahren, in dem es nach den Worten des Fabius keinen Hafen für ihn gibt. Einen mächtigen Freund glaubt er dort zu haben, den König Syphax. Und Syphax heiratet gerade die Tochter des Karthagers Hasdrubal.",
+      "see": "Campaign map: three banners, Liguria, Bruttium, Sicily; Scipio's ships gather at the western tip; in Numidia a wedding torch is lit",
+      "facts": [
+        "livy-mago-takes-genoa",
+        "livy-hannibal-left-with-bruttium",
+        "livy-seven-thousand-volunteers",
+        "livy-fabius-warns-of-the-numidian-kings",
+        "livy-syphax-marries-hasdrubals-daughter",
+        "livy-scipio-picks-the-men-of-syracuse",
+        "goldsworthy-survivors-sent-to-sicily",
+        "livy-enemies-on-one-couch"
+      ]
+    }
+  ]
+}

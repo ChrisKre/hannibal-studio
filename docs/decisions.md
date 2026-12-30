@@ -12,8 +12,8 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - The series has 30 episodes as a working draft, not as a final list. [7 Dec][7c] [7 Dec][7e]
 - The Caesar series tells the war in Gaul and the civil war, 58 to 44 BC, in two seasons of 12 and 10 episodes ([outline](../series/caesar/knowledge/outline.md)). The first works on its own; titles may still change. [30 Dec][30d] [30 Dec][30f]
 - Each episode is its own story with its own shape, never the same shape twice in a row. It has a title card and ends on a cliffhanger, without a preview. [8 Dec][8g] [17 Dec][17a]
-- **Scripts are told after the model of HistoryMarche:** a [narrator who sees the whole field](storytelling.md#the-narrator), both plans with their reasons, long sentences for the reasons and short ones at the turn. Tried on Cannae first. The Caesar series follows it too. [30 Dec][30g]
-- **Each type of series has its own storytelling blueprint.** This one is for war series; the map explainers work out theirs. [30 Dec][30g]
+- **Scripts are told after the model of HistoryMarche:** a [narrator who sees the whole field](storytelling.md#the-narrator), both plans with their reasons, long sentences for the reasons and short ones at the turn. Tried on Cannae; all other episodes are retold in order, beginning with episode 1. The Caesar series follows it too. [30 Dec][30g] [30 Dec][30h]
+- **Each type of series has its own storytelling blueprint.** This one is for war series. A map film is told as [an investigation](../series/explainer/knowledge/storytelling.md): one question that returns, the trace before its explanation, and our own doubts. [30 Dec][30g] [30 Dec][30blueprint]
 - Rival theories may appear when they make the story better, always said as theories. [15 Dec][15a]
 
 ## Truth
@@ -38,7 +38,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - A storyboard starts from a list of what each beat shows and comes in versions. The owner comments card by card, and each new version answers every comment. [8 Dec][8d] [7 Dec][7g] [8 Dec][8b]
 - All the owner's comments on the pages are picked up, wherever he leaves them. [8 Dec][8c]
 - **The agent makes the whole scene first; the owner corrects it and may add single things.** What he changed by hand is locked. [15 Dec][15a] [25 Dec][25a]
-- The script of episode 4's Rhône half was refined first; its scenes, voice and music are redone from it. [26 Dec][26a] [22 Dec][22a]
+- **The Rhône half of episode 4 is `rhone-uebergang-d`,** nine long scenes on two maps, told by the narrator; the older versions are deleted. [30 Dec][30film] [30 Dec][30rhone]
 
 ## The look
 
@@ -65,9 +65,9 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - A realm's colour is strongest at the border and fades inwards. The border is a row of small blocks: closed is firm, gaps are a reading, wide gaps are disputed. Allies are striped. [26 Dec][26c]
 - A city's size shows its historical importance and changes only when a fact says so. The story decides whether it is hidden, visible, named, lit or large, and can never change who holds it. [27 Dec][27a] [28 Dec][28a]
 - A city changes only through an event of the story that names its fact. [28 Dec][28a]
-- **Cities stand on their hill, in the land:** a rise of the same rock and grass as the map, walls that follow the coast, houses of one size, the holder's colour in the soil and on the chief roof; also a city that lay flat gets a low rise. Eight have plans of their own; a town that matters to an episode may get one of four general pieces. [29 Dec][29y] [28 Dec][28a]
-- **A city appears, lights up at night, is besieged and burns, and changes hands,** only when the story and a fact need it. [29 Dec][29y]
-- All other towns are a few small houses on the land itself, without a plate, the soil round them in their holder's colour. Without a fact about the holder the soil is plain earth. [29 Dec][29y] [28 Dec][28j]
+- **Cities stand on their hill, in the land:** a rise of the same rock and grass as the map, walls that follow the coast, houses of one size, the holder's colour in the soil and on the chief roof; also a city that lay flat gets a low rise. Eight have plans of their own; a town that matters to an episode may get one of four general pieces. [29 Dec][29hill] [28 Dec][28a]
+- **A city appears, lights up at night, is besieged and burns, and changes hands,** only when the story and a fact need it. [29 Dec][29hill]
+- All other towns are a few small houses on the land itself, without a plate, the soil round them in their holder's colour. Without a fact about the holder the soil is plain earth. [29 Dec][29hill] [28 Dec][28j]
 - A camp is a bank round its army. [28 Dec][28a]
 - The map shows roads, towns, ports, ships and a mine when the story needs them. What no fact backs is marked as invented. [26 Dec][26c]
 - The story lights the map: a spotlight, fog, and battle scars that stay. [26 Dec][26c]
@@ -172,12 +172,14 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 [29t]: decisions/2026-12.md#29-december-2026-1211-one-sign-per-sentence
 [29m]: decisions/2026-12.md#29-december-2026-1952-the-wide-moments-play-on-the-campaign-map
 [29z]: decisions/2026-12.md#29-december-2026-1909-the-medieval-book-is-the-standard
-[29y]: decisions/2026-12.md#29-december-2026-2121-cities-on-their-hill-in-the-land
+[29hill]: decisions/2026-12.md#29-december-2026-2121-cities-on-their-hill-in-the-land
 [29x]: decisions/2026-12.md#29-december-2026-1809-nobody-stands-where-nobody-can-stand
 [29v]: decisions/2026-12.md#29-december-2026-1734-what-a-speech-bubble-may-say
 [29u]: decisions/2026-12.md#29-december-2026-1726-carved-stone-and-the-medieval-book
 [29s]: decisions/2026-12.md#29-december-2026-1654-build-the-map-tools-in-a-look-that-can-be-switched
 [29m]: decisions/2026-12.md#29-december-2026-midday-men-beside-their-commander-on-the-map-over-time
+[30h]: decisions/2026-12.md#30-december-2026-1252-all-episodes-are-told-in-the-new-style
+[30blueprint]: decisions/2026-12.md#30-december-2026-1235-map-films-are-told-as-an-investigation
 [30g]: decisions/2026-12.md#30-december-2026-1211-scripts-are-told-after-the-model-of-historymarche
 [30f]: decisions/2026-12.md#30-december-2026-1120-the-caesar-series-has-22-episodes
 [30d]: decisions/2026-12.md#30-december-2026-1103-the-caesar-series-tells-gaul-and-the-civil-war
@@ -188,6 +190,8 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 [30n]: decisions/2026-12.md#30-december-2026-1051-the-first-map-explainer-is-about-place-names
 [30e]: decisions/2026-12.md#30-december-2026-1109-five-rules-for-caesar-as-witness-of-his-own-war
 [28n]: decisions/2026-12.md#28-december-2026-2334-commanders-on-the-map-over-time
+[30rhone]: decisions/2026-12.md#30-december-2026-1322-the-new-rhone-script-is-good
+[30film]: decisions/2026-12.md#30-december-2026-1009-the-nine-scene-film-is-good
 [29size]: decisions/2026-12.md#29-december-2026-2218-one-man-stands-for-500
 [29march]: decisions/2026-12.md#29-december-2026-2018-armies-march-as-one-column
 [28m]: decisions/2026-12.md#28-december-2026-2319-the-commander-stands-on-the-map-his-men-are-small-and-go-loose
@@ -214,7 +218,6 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 [26e]: decisions/2026-12.md#26-december-2026-one-map-one-set-of-pieces
 [26c]: decisions/2026-12.md#26-december-2026-the-campaign-map-in-blocks
 [26b]: decisions/2026-12.md#26-december-2026-the-look-is-dark-3d-ground-with-units-of-blocks
-[26a]: decisions/2026-12.md#26-december-2026-the-rhône-halfs-script-now-its-scenes-in-blocks-later
 [25c]: decisions/2026-12.md#25-december-2026-a-map-from-above-with-adventure-moments-in-a-dark-anime-look
 [25b]: decisions/2026-12.md#25-december-2026-the-map-is-seen-from-high-above
 [25a]: decisions/2026-12.md#25-december-2026-what-the-scene-editor-is-for

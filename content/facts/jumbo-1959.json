@@ -1,0 +1,20 @@
+{
+  "claim": "In July 1959 a group from Britain set out to lead the elephant Jumbo over the Col de Clapier; halfway the trail proved too dangerous, and they crossed by the road over the Mont Cenis instead",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "bainbridge-cracolici-tall-talks-2026-p169",
+      "words": "In July 1959 they set out from Montmélian with the ambitious goal of guiding Jumbo back to Turin over the Col de Clapier. Unfortunately, halfway along, the trail proved too treacherous for safe passage, and, with Jumbo’s safety in mind, the team decided to cross the Alps via the road over the Col du Mont Cenis"
+    },
+    {
+      "source": "bainbridge-cracolici-tall-talks-2026-p169",
+      "words": "British Alpine Hannibal Expedition"
+    }
+  ],
+  "hook": "In 1959 an elephant tried it again",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "3a0a7f6aab806cf0e3bd01eb31b4c6a6d0f1eee160671fa6628c53f87ea2c26b"
+  }
+}

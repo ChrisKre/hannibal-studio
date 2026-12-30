@@ -1,0 +1,27 @@
+{
+  "claim": "Torr reckons that Polybius's days do fit into fifteen: the summit on the ninth, camp there on the tenth and eleventh, the landslip on the twelfth, and the infantry in the plain on the fifteenth, while the cavalry stayed behind to repair the track for the elephants",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "torr-hannibal-crosses-the-alps-53",
+      "words": "the infantry went on and reached the plain in three days’ march from there"
+    },
+    {
+      "source": "torr-hannibal-crosses-the-alps-53",
+      "words": "reached the summit on the ninth day, camped there for two days, that is, the tenth and eleventh, came to the landslip the next day, that is the twelfth, and reached the plain on the third day from there, that is, the fifteenth day"
+    },
+    {
+      "source": "torr-hannibal-crosses-the-alps-53",
+      "words": "The cavalry were left behind to repair the track for the elephants"
+    }
+  ],
+  "hook": "One way to make the days fit: the men on foot go on, and the elephants wait",
+  "status": "compared",
+  "disputed_by": [
+    "days-add-up-past-fifteen",
+    "goldsworthy-fifteen-days-unclear"
+  ],
+  "compared": {
+    "hash": "068d21f8f9e18ec6b8c2691b15abcdce03c84e088e019c04ef835391ab63b12e"
+  }
+}

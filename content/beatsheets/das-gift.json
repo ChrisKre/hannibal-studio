@@ -1,0 +1,419 @@
+{
+  "episode": "das-gift",
+  "version": 1,
+  "date": "2026-12-30",
+  "language": "de",
+  "covers": "Die ganze Folge 30 in zehn Szenen, gebaut nach den zehn Regeln des Erzählers. Entstanden zusammen mit dem Skript das-gift-a.",
+  "archetype": "political-thriller",
+  "why": "Der Zuschauer weiß von Anfang an, dass alle Ausgänge besetzt sind. Die Folge erzählt, wie Hannibal in dieses Haus gekommen ist.",
+  "stakes": "Hannibal kämpft nicht mehr um ein Land, sondern darum, nicht in die Hände der Römer zu fallen.",
+  "viewer_knows": [
+    {
+      "what": "Vor der versteckten Hintertür stehen Soldaten.",
+      "facts": [
+        "livy-seven-ways-out",
+        "hoyos-hannibal-dies-at-sixty-four"
+      ],
+      "until": "die-sieben-ausgaenge"
+    },
+    {
+      "what": "Die Gesandten in Karthago kommen seinetwegen. Hannibal weiß es auch.",
+      "facts": [
+        "livy-hannibal-flees-carthage",
+        "hoyos-hannibal-in-office-in-196"
+      ],
+      "until": "die-flucht"
+    }
+  ],
+  "arcs": [
+    "vom-schwur-zum-gift",
+    "scipio-waechst",
+    "karthago-zu-hause",
+    "zwei-koenige-in-numidien"
+  ],
+  "blocks": [
+    {
+      "id": "die-hintertuer",
+      "place": "Ein Landhaus in Bithynien",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Soldaten stehen im Vorhof",
+          "facts": [
+            "livy-seven-ways-out",
+            "hoyos-hannibal-dies-at-sixty-four"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Der alte Mann geht zur Hintertür",
+          "facts": [
+            "livy-seven-ways-out",
+            "hoyos-hannibal-dies-at-sixty-four"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Auch dort stehen Soldaten",
+          "facts": [
+            "livy-seven-ways-out",
+            "hoyos-hannibal-dies-at-sixty-four",
+            "livy-hannibal-tells-the-king-of-his-oath"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Eine Geschichte hat er erzählt, ohne die wir ihn nicht verstehen würden",
+        "facts": [
+          "livy-seven-ways-out",
+          "hoyos-hannibal-dies-at-sixty-four"
+        ]
+      }
+    },
+    {
+      "id": "die-kassen",
+      "place": "Karthago",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Das Geld für Rom fehlt",
+          "facts": [
+            "livy-hannibal-breaks-the-judges",
+            "livy-hannibal-finds-the-stolen-money",
+            "hoyos-hannibal-in-office-in-196"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hannibal lässt sich wählen und legt sich mit den Richtern an",
+          "facts": [
+            "livy-hannibal-breaks-the-judges"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er findet das gestohlene Geld",
+          "facts": [
+            "livy-hannibal-finds-the-stolen-money"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Seine Feinde schreiben nach Rom",
+          "facts": [
+            "livy-hannibals-enemies-write-to-rome",
+            "livy-hannibal-finds-the-stolen-money"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Sogar Scipio kann es nicht aufhalten",
+        "facts": [
+          "livy-scipio-speaks-for-hannibal"
+        ]
+      }
+    },
+    {
+      "id": "die-flucht",
+      "place": "Karthago und die Insel Kerkina",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Drei Römer kommen unter einem Vorwand",
+          "facts": [
+            "livy-hannibal-flees-carthage",
+            "hoyos-hannibal-in-office-in-196",
+            "livy-scipio-speaks-for-hannibal"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hannibal hat alles vorbereitet",
+          "facts": [
+            "livy-hannibal-flees-carthage"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Im Hafen von Kerkina erkennt man ihn",
+          "facts": [
+            "livy-hannibal-borrows-the-sails"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er lässt aus den Segeln ein Schattendach bauen",
+          "facts": [
+            "livy-hannibal-borrows-the-sails"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Karthago verbannt ihn und reißt sein Haus ab",
+        "facts": [
+          "livy-carthage-misses-hannibal",
+          "hoyos-carthage-tears-down-his-house"
+        ]
+      }
+    },
+    {
+      "id": "der-koenig",
+      "place": "Ephesos, Karthago",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal rät König Antiochos zum Krieg in Italien",
+          "facts": [
+            "livy-hannibals-plan-for-antiochus"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Es ist der Plan seiner Jugend, nur viel kleiner",
+          "facts": [
+            "hoyos-plan-for-italy-hopeless",
+            "livy-hannibals-plan-for-antiochus"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Sein Bote bringt Karthago nur Streit",
+          "facts": [
+            "livy-aristos-notice",
+            "livy-masinissa-takes-the-emporia"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Gespräche mit Römern machen ihn verdächtig",
+          "facts": [
+            "livy-talks-with-villius",
+            "livy-hannibal-tells-the-king-of-his-oath"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Bald wird er von einem Schwur erzählen müssen",
+        "facts": [
+          "livy-talks-with-villius",
+          "livy-hannibal-tells-the-king-of-his-oath"
+        ]
+      }
+    },
+    {
+      "id": "der-groesste",
+      "place": "Ephesos",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Scipio soll ihn nach dem größten Feldherrn gefragt haben",
+          "facts": [
+            "livy-hannibal-names-the-greatest-generals"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Vermutlich ist das zu schön, um wahr zu sein",
+          "facts": [
+            "livy-hannibal-names-the-greatest-generals"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Scipio steht außerhalb jeder Reihe",
+        "facts": [
+          "livy-hannibal-names-the-greatest-generals"
+        ]
+      }
+    },
+    {
+      "id": "der-schwur",
+      "place": "Beim König",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Der Kriegsrat tagt ohne Hannibal",
+          "facts": [
+            "livy-hannibal-tells-the-king-of-his-oath"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er erzählt vom Altar",
+          "facts": [
+            "oath-at-the-altar",
+            "livy-hannibal-tells-the-king-of-his-oath"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Der König glaubt ihm",
+          "facts": [
+            "livy-hannibal-tells-the-king-of-his-oath"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Wir kennen die Geschichte nur von ihm selbst",
+          "facts": [
+            "livy-hannibal-tells-the-king-of-his-oath",
+            "oath-at-the-altar"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Sein Leben sieht so aus, als hätte er geschworen",
+        "facts": [
+          "livy-hannibal-tells-the-king-of-his-oath",
+          "oath-at-the-altar"
+        ]
+      }
+    },
+    {
+      "id": "der-falsche-krieg",
+      "place": "Griechenland und das Meer vor Side",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Der König führt den Krieg auf seine Weise",
+          "facts": [
+            "livy-win-philip-hannibal-advises",
+            "hoyos-the-joke-about-the-rich-army"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Er hört nicht auf Hannibal",
+          "facts": [
+            "livy-win-philip-hannibal-advises",
+            "hoyos-the-joke-about-the-rich-army"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hannibal kämpft zur See und verliert",
+          "facts": [
+            "livy-hannibal-loses-at-sea",
+            "hoyos-lead-in-the-gold-jars"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Rom verlangt seine Auslieferung",
+        "facts": [
+          "hoyos-lead-in-the-gold-jars",
+          "hoyos-plan-for-italy-hopeless"
+        ]
+      }
+    },
+    {
+      "id": "die-letzten-listen",
+      "place": "Kreta und Bithynien",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Auf Kreta ist man neugierig auf sein Vermögen",
+          "facts": [
+            "hoyos-lead-in-the-gold-jars",
+            "hoyos-plan-for-italy-hopeless"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er täuscht die Kreter mit Krügen voller Blei",
+          "facts": [
+            "hoyos-lead-in-the-gold-jars",
+            "oxen-with-torches"
+          ]
+        },
+        {
+          "link": "then",
+          "what": "Für Prusias gewinnt er mit Schlangen eine Seeschlacht",
+          "facts": [
+            "hoyos-snakes-in-clay-pots"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Prusias ist sein letzter Gastgeber",
+        "facts": [
+          "hoyos-snakes-in-clay-pots"
+        ]
+      }
+    },
+    {
+      "id": "die-sieben-ausgaenge",
+      "place": "Das Landhaus in Bithynien",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ein römischer Gesandter kommt zu Prusias",
+          "facts": [
+            "livy-whose-idea-was-hannibals-death",
+            "hoyos-hannibal-dies-at-sixty-four",
+            "livy-hannibals-last-words"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "An jedem der sieben Ausgänge stehen Soldaten",
+          "facts": [
+            "livy-seven-ways-out",
+            "livy-whose-idea-was-hannibals-death"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hannibal nimmt das Gift",
+          "facts": [
+            "hannibal-takes-poison",
+            "livy-hannibals-last-words"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Seine letzten Worte klagen die Römer an",
+          "facts": [
+            "livy-hannibals-last-words"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Rom fürchtete sich noch vor einem alten Mann",
+        "facts": [
+          "hoyos-carthage-tears-down-his-house",
+          "livy-hannibal-tells-the-king-of-his-oath"
+        ]
+      }
+    },
+    {
+      "id": "was-bleibt",
+      "place": "Rom, Bithynien",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Auch Scipio stirbt fern von Rom",
+          "facts": [
+            "livy-hannibal-and-scipio-same-year-disputed",
+            "livy-hannibals-last-words"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Ein Kaiser aus Afrika erneuert Hannibals Grab",
+          "facts": [
+            "hoyos-hannibal-dies-at-sixty-four",
+            "oath-at-the-altar"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Den Schwur hat er gehalten",
+        "facts": [
+          "hoyos-carthage-tears-down-his-house",
+          "livy-hannibal-tells-the-king-of-his-oath"
+        ]
+      }
+    }
+  ]
+}

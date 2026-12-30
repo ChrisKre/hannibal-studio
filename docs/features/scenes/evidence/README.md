@@ -23,9 +23,9 @@ Tests run on 28 December 2026 from commit `8091a43`, in the cloud container. No 
 
 ```
 node --test tests/scene.test.ts tests/intents.test.ts tests/pace.test.ts tests/ground-check.test.ts tests/battle.test.ts    # 4 seconds
-npm run scene -- times rhone-uebergang
-npm run scene -- pace rhone-uebergang
-npm run scene -- ground rhone-uebergang      # needs the built stage
+npm run scene -- times rhone-feldzug
+npm run scene -- pace rhone-feldzug
+npm run scene -- ground rhone-feldzug      # needs the built stage
 ```
 
 Make it again when `src/scene/model.ts`, `intents.ts`, `battle.ts`, `pace-check.ts`, `ground-check.ts` or `data/battle-tempo.json` changes.

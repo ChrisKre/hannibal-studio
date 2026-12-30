@@ -1,0 +1,20 @@
+{
+  "claim": "Hannibal came to the rescue of the column with the men who had held the heights at night, because he reckoned that even those who escaped the fight could not be saved if the pack-train was destroyed",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-51",
+      "words": "reflecting that there would be no chance of safety even for those who escaped from the battle if the pack-train were destroyed, took with him the men who had occupied the heights at night and hastened to render assistance"
+    },
+    {
+      "source": "polybius-greek-3-51",
+      "words": "ὡς οὐδὲ τοῖς διαφυγοῦσι τὸν κίνδυνον ἔστι σωτηρία τοῦ σκευοφόρου διαφθαρέντος"
+    }
+  ],
+  "hook": "Without the pack animals even the survivors are lost",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "c08db8c004ba662b90b599b45a08065c054c8bd4a2339573ee6c06b70100259f"
+  }
+}

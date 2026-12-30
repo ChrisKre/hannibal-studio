@@ -2,7 +2,7 @@
   "number": 13,
   "title": "Archimedes",
   "status": "draft",
-  "script": "syrakus-a",
+  "script": "syrakus-b",
   "span": {
     "from": "214",
     "to": "212"

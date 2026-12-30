@@ -1,0 +1,295 @@
+{
+  "script": "afrika-a",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats afrika-a, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/afrika-a/ (outside git).",
+  "beats": [
+    {
+      "id": "auftakt-becher",
+      "text": "In einem Winterlager in Afrika haben einige Männer noch spät in der Nacht getrunken. Plötzlich wird es draußen hell, und sie laufen hinaus, den Becher noch in der Hand, und sehen, dass die Hütten am Rand des Lagers brennen. Sie halten es für ein Unglück.",
+      "spoken": "In einem Winterlager in Afrika haben einige Männer noch spät in der Nacht getrunken. Plötzlich wird es draußen hell, und sie laufen hinaus, den Becher noch in der Hand, und sehen, dass die Hütten am Rand des Lagers brennen. Sie halten es für ein Unglück.",
+      "seconds": 12.429
+    },
+    {
+      "id": "auftakt-frieden",
+      "text": "An einen Angriff denkt hier niemand, denn Gesandte sind hin und her gegangen, und der Friede war schon zum Greifen nah. Doch einige der Diener, die mit den Gesandten kamen, waren keine Diener.",
+      "spoken": "An einen Angriff denkt hier niemand, denn Gesandte sind hin und her gegangen, und der Friede war schon zum Greifen nah. Doch einige der Diener, die mit den Gesandten kamen, waren keine Diener.",
+      "seconds": 8.549
+    },
+    {
+      "id": "titel",
+      "text": "Folge fünfundzwanzig: Zwei Lager in einer Nacht.",
+      "spoken": "Folge fünfundzwanzig: Zwei Lager in einer Nacht.",
+      "seconds": 2.612
+    },
+    {
+      "id": "sizilien-klage",
+      "text": "Im Jahr zuvor sitzt Publius Scipio noch auf Sizilien und bereitet den Angriff auf Karthago vor. Zwei Dinge hat er sich erkämpft, die Erlaubnis zur Überfahrt und ein Heer. Beides könnte er jetzt verlieren. In Rom werfen sich Gesandte vor den Konsuln auf den Boden, in Lumpen und mit Ölzweigen in der Hand. Sie kommen aus Locri in Süditalien, und Scipios Offizier hat ihre Stadt schlimmer ausgeplündert als die Karthager.",
+      "spoken": "Im Jahr zuvor sitzt Publius Scipio noch auf Sizilien und bereitet den Angriff auf Karthago vor. Zwei Dinge hat er sich erkämpft, die Erlaubnis zur Überfahrt und ein Heer. Beides könnte er jetzt verlieren. In Rom werfen sich Gesandte vor den Konsuln auf den Boden, in Lumpen und mit Ölzweigen in der Hand. Sie kommen aus Locri in Süditalien, und Scipios Offizier hat ihre Stadt schlimmer ausgeplündert als die Karthager.",
+      "seconds": 22.155
+    },
+    {
+      "id": "sizilien-fabius",
+      "text": "Der alte Fabius war von Anfang an gegen diesen Feldzug. Jetzt verlangt er, dass man Scipio zurückruft und ihm das Kommando nimmt. Man erzählt sich auch, dass der Feldherr in Syrakus in griechischem Mantel und Sandalen spazieren geht und Bücher liest, statt an Karthago zu denken.",
+      "spoken": "Der alte Fabius war von Anfang an gegen diesen Feldzug. Jetzt verlangt er, dass man Scipio zurückruft und ihm das Kommando nimmt. Man erzählt sich auch, dass der Feldherr in Syrakus in griechischem Mantel und Sandalen spazieren geht und Bücher liest, statt an Karthago zu denken.",
+      "seconds": 15.374
+    },
+    {
+      "id": "sizilien-parade",
+      "text": "Eine Kommission reist nach Sizilien. Scipio verteidigt sich nicht mit Worten, sondern lässt sein Heer vor ihr Manöver ausführen und die Flotte im Hafen eine Seeschlacht spielen. Dann führt er sie durch seine Waffenkammern und Kornspeicher. Am Ende fordern ihn die Männer auf, so bald wie möglich überzusetzen.",
+      "spoken": "Eine Kommission reist nach Sizilien. Scipio verteidigt sich nicht mit Worten, sondern lässt sein Heer vor ihr Manöver ausführen und die Flotte im Hafen eine Seeschlacht spielen. Dann führt er sie durch seine Waffenkammern und Kornspeicher. Am Ende fordern ihn die Männer auf, so bald wie möglich überzusetzen.",
+      "seconds": 15.428
+    },
+    {
+      "id": "sizilien-braut",
+      "text": "Zur gleichen Zeit braut sich in Afrika etwas zusammen. Scipios Hoffnung dort ist Syphax, der König, bei dem er einst zu Abend gegessen und ein Bündnis geschlossen hat. Doch damals lag noch jemand mit am Tisch. Hasdrubal, der Sohn des Gisgo, hat dem König seine Tochter Sophoniba zur Frau gegeben, und Syphax ist hingerissen von ihr.",
+      "spoken": "Zur gleichen Zeit braut sich in Afrika etwas zusammen. Scipios Hoffnung dort ist Syphax, der König, bei dem er einst zu Abend gegessen und ein Bündnis geschlossen hat. Doch damals lag noch jemand mit am Tisch. Hasdrubal, der Sohn des Gisgo, hat dem König seine Tochter Sophoniba zur Frau gegeben, und Syphax ist hingerissen von ihr.",
+      "seconds": 17.761
+    },
+    {
+      "id": "sizilien-warnung",
+      "text": "Weil Hasdrubal weiß, wie schnell der König seine Meinung ändert, lässt er ihn gleich Gesandte nach Sizilien schicken, solange die Liebe frisch ist. Scipio soll nicht auf alte Versprechen bauen, richten sie aus. Wenn er mit einem Heer nach Afrika kommt, muss Syphax für das Land kämpfen, in dem er geboren ist, und für das Land seiner Frau.",
+      "spoken": "Weil Hasdrubal weiß, wie schnell der König seine Meinung ändert, lässt er ihn gleich Gesandte nach Sizilien schicken, solange die Liebe frisch ist. Scipio soll nicht auf alte Versprechen bauen, richten sie aus. Wenn er mit einem Heer nach Afrika kommt, muss Syphax für das Land kämpfen, in dem er geboren ist, und für das Land seiner Frau.",
+      "seconds": 15.51
+    },
+    {
+      "id": "sizilien-luege",
+      "text": "Damit ist der wichtigste Verbündete weg, bevor der Feldzug begonnen hat. Noch weiß es das Heer nicht, aber die Boten des Königs sind in Syrakus gesehen worden. Scipio schickt sie eilig fort und tritt vor seine Männer. Auch Syphax, erzählt er ihnen, will nur wissen, warum sie noch immer nicht in Afrika sind.",
+      "spoken": "Damit ist der wichtigste Verbündete weg, bevor der Feldzug begonnen hat. Noch weiß es das Heer nicht, aber die Boten des Königs sind in Syrakus gesehen worden. Scipio schickt sie eilig fort und tritt vor seine Männer. Auch Syphax, erzählt er ihnen, will nur wissen, warum sie noch immer nicht in Afrika sind.",
+      "seconds": 16.064
+    },
+    {
+      "id": "ueberfahrt-cannae",
+      "text": "In Lilybaeum auf Sizilien sammelt er sein Heer. Sein Kern sind die Legionen von Cannae, die seit ihrer Niederlage verbannt sind und nicht nach Hause dürfen. Scipio weiß, dass sie nicht aus Feigheit verloren haben. Er mustert Mann für Mann, und nur wer zu alt oder zu schwach ist, bleibt zurück.",
+      "spoken": "In Lilybaeum auf Sizilien sammelt er sein Heer. Sein Kern sind die Legionen von Cannae, die seit ihrer Niederlage verbannt sind und nicht nach Hause dürfen. Scipio weiß, dass sie nicht aus Feigheit verloren haben. Er mustert Mann für Mann, und nur wer zu alt oder zu schwach ist, bleibt zurück.",
+      "seconds": 14.189
+    },
+    {
+      "id": "ueberfahrt-zahl",
+      "text": "Wie viele es am Ende sind, weiß niemand genau. Livius findet Zahlen zwischen zwölftausend und fünfunddreißigtausend und will sich nicht entscheiden. Wahrscheinlich sind es zwischen fünfundzwanzigtausend und dreißigtausend, und Reiter hat er nur wenige, weil sich Pferde so schlecht über das Meer bringen lassen.",
+      "spoken": "Wie viele es am Ende sind, weiß niemand genau. Livius findet Zahlen zwischen zwölftausend und fünfunddreißigtausend und will sich nicht entscheiden. Wahrscheinlich sind es zwischen fünfundzwanzigtausend und dreißigtausend, und Reiter hat er nur wenige, weil sich Pferde so schlecht über das Meer bringen lassen.",
+      "seconds": 15.332
+    },
+    {
+      "id": "ueberfahrt-licht",
+      "text": "Vierhundert Frachtschiffe legen ab, und nur vierzig Kriegsschiffe schützen sie. Nachts trägt jedes Kriegsschiff ein Licht und jeder Frachter zwei, und auf dem Schiff des Feldherrn brennen drei.",
+      "spoken": "Vierhundert Frachtschiffe legen ab, und nur vierzig Kriegsschiffe schützen sie. Nachts trägt jedes Kriegsschiff ein Licht und jeder Frachter zwei, und auf dem Schiff des Feldherrn brennen drei.",
+      "seconds": 9.887
+    },
+    {
+      "id": "ueberfahrt-nebel",
+      "text": "Dann kommt Nebel auf, so dicht, dass die Schiffe einander beinahe rammen. Am Morgen reißt er auf, der Steuermann sieht schon das Land, dann verschwindet alles wieder. Die ganze Flotte wirft Anker und wartet.",
+      "spoken": "Dann kommt Nebel auf, so dicht, dass die Schiffe einander beinahe rammen. Am Morgen reißt er auf, der Steuermann sieht schon das Land, dann verschwindet alles wieder. Die ganze Flotte wirft Anker und wartet.",
+      "seconds": 9.802
+    },
+    {
+      "id": "ueberfahrt-kap",
+      "text": "Erst am nächsten Tag vertreibt der Wind den Nebel, und Afrika liegt vor ihnen. Scipio fragt nach dem Namen des nächsten Kaps. Man nennt es das Kap des Schönen, und er sagt, dass ihm dieses Vorzeichen gefällt. Dort landet er, und keine karthagische Flotte hat ihn aufgehalten.",
+      "spoken": "Erst am nächsten Tag vertreibt der Wind den Nebel, und Afrika liegt vor ihnen. Scipio fragt nach dem Namen des nächsten Kaps. Man nennt es das Kap des Schönen, und er sagt, dass ihm dieses Vorzeichen gefällt. Dort landet er, und keine karthagische Flotte hat ihn aufgehalten.",
+      "seconds": 13.89
+    },
+    {
+      "id": "afrika-strassen",
+      "text": "Auf dem Land fliehen die Menschen. Männer, Frauen und Kinder füllen die Straßen und treiben ihr Vieh vor sich her, als würde ganz Afrika verlassen. Karthago schließt die Tore und besetzt die Mauern. Seit fast fünfzig Jahren hat man hier kein römisches Heer mehr gesehen, nur Schiffe, die plündern und wieder verschwinden.",
+      "spoken": "Auf dem Land fliehen die Menschen. Männer, Frauen und Kinder füllen die Straßen und treiben ihr Vieh vor sich her, als würde ganz Afrika verlassen. Karthago schließt die Tore und besetzt die Mauern. Seit fast fünfzig Jahren hat man hier kein römisches Heer mehr gesehen, nur Schiffe, die plündern und wieder verschwinden.",
+      "seconds": 16.469
+    },
+    {
+      "id": "afrika-masinissa",
+      "text": "Bald nach der Landung kommt Masinissa zu Scipio. Er war der beste Reiterführer Karthagos, bis er heimlich die Seite wechselte. Inzwischen hat Syphax ihm sein Königreich weggenommen und beherrscht ganz Numidien. Er bringt wahrscheinlich nur zweihundert Reiter mit, denn er ist selbst ein Mann auf der Flucht.",
+      "spoken": "Bald nach der Landung kommt Masinissa zu Scipio. Er war der beste Reiterführer Karthagos, bis er heimlich die Seite wechselte. Inzwischen hat Syphax ihm sein Königreich weggenommen und beherrscht ganz Numidien. Er bringt wahrscheinlich nur zweihundert Reiter mit, denn er ist selbst ein Mann auf der Flucht.",
+      "seconds": 15.298
+    },
+    {
+      "id": "afrika-salaeca",
+      "text": "Aber auch wenige Numidier können viel ausrichten, wenn der Richtige sie führt. Viertausend karthagische Reiter sitzen in einer Stadt in der Nähe. Masinissa reitet bis vor das Tor, lässt sich angreifen und weicht zurück, Schritt für Schritt, bis zu den Hügeln, hinter denen Scipio mit der römischen Reiterei wartet. Der Feldherr des Feindes und tausend seiner Männer kommen nicht mehr zurück.",
+      "spoken": "Aber auch wenige Numidier können viel ausrichten, wenn der Richtige sie führt. Viertausend karthagische Reiter sitzen in einer Stadt in der Nähe. Masinissa reitet bis vor das Tor, lässt sich angreifen und weicht zurück, Schritt für Schritt, bis zu den Hügeln, hinter denen Scipio mit der römischen Reiterei wartet. Der Feldherr des Feindes und tausend seiner Männer kommen nicht mehr zurück.",
+      "seconds": 18.333
+    },
+    {
+      "id": "afrika-utica",
+      "text": "Für den weiteren Krieg will Scipio einen festen Stützpunkt haben, und dafür hat er sich Utica ausgesucht. Vierzig Tage lang greift er die Stadt von Land und vom Meer an, mit allen Maschinen, die er hat. Utica hält stand, und dann kommen Hasdrubal und Syphax mit ihren Heeren.",
+      "spoken": "Für den weiteren Krieg will Scipio einen festen Stützpunkt haben, und dafür hat er sich Utica ausgesucht. Vierzig Tage lang greift er die Stadt von Land und vom Meer an, mit allen Maschinen, die er hat. Utica hält stand, und dann kommen Hasdrubal und Syphax mit ihren Heeren.",
+      "seconds": 13.914
+    },
+    {
+      "id": "afrika-kap",
+      "text": "Scipio muss abziehen und baut sein Winterlager auf einer schmalen Landzunge im Meer. Hinter ihm liegt Wasser, vor ihm stehen zwei feindliche Heere, und im Winter wird kaum ein Schiff ihm Verstärkung bringen. Bei Polybius sind es zusammen mehr als neunzigtausend Mann. So viele hätte man wohl nicht den ganzen Winter ernähren können, aber in der Überzahl sind sie wahrscheinlich deutlich.",
+      "spoken": "Scipio muss abziehen und baut sein Winterlager auf einer schmalen Landzunge im Meer. Hinter ihm liegt Wasser, vor ihm stehen zwei feindliche Heere, und im Winter wird kaum ein Schiff ihm Verstärkung bringen. Bei Polybius sind es zusammen mehr als neunzigtausend Mann. So viele hätte man wohl nicht den ganzen Winter ernähren können, aber in der Überzahl sind sie wahrscheinlich deutlich.",
+      "seconds": 18.778
+    },
+    {
+      "id": "afrika-hannibal",
+      "text": "Währenddessen sitzt Hannibal in Italien, kämpft bei Kroton gegen einen Konsul und kommt nicht vom Fleck. Warum er nicht nach Hause fährt, ist schwer zu verstehen, vielleicht will Hasdrubal in Afrika das Kommando für sich selbst haben.",
+      "spoken": "Währenddessen sitzt Hannibal in Italien, kämpft bei Kroton gegen einen Konsul und kommt nicht vom Fleck. Warum er nicht nach Hause fährt, ist schwer zu verstehen, vielleicht will Hasdrubal in Afrika das Kommando für sich selbst haben.",
+      "seconds": 11.384
+    },
+    {
+      "id": "winter-angebot",
+      "text": "Im Winter belagert Scipio weiter Utica. Da macht Syphax einen Vorschlag. Die Karthager sollen Italien verlassen und die Römer Afrika, und was dazwischen liegt, behält jeder so, wie er es jetzt hat. Spanien wäre dann römisch, und der Krieg vorbei.",
+      "spoken": "Im Winter belagert Scipio weiter Utica. Da macht Syphax einen Vorschlag. Die Karthager sollen Italien verlassen und die Römer Afrika, und was dazwischen liegt, behält jeder so, wie er es jetzt hat. Spanien wäre dann römisch, und der Krieg vorbei.",
+      "seconds": 13.305
+    },
+    {
+      "id": "winter-hoffnung",
+      "text": "Scipio lehnt ab, aber er lässt das Gespräch nicht abreißen, weil er hofft, dass Syphax seiner Frau irgendwann überdrüssig wird und zu ihm zurückkehrt. Denn eine offene Schlacht will er bei so vielen Gegnern lieber vermeiden. Also gehen seine Boten weiter in den Lagern ein und aus.",
+      "spoken": "Scipio lehnt ab, aber er lässt das Gespräch nicht abreißen, weil er hofft, dass Syphax seiner Frau irgendwann überdrüssig wird und zu ihm zurückkehrt. Denn eine offene Schlacht will er bei so vielen Gegnern lieber vermeiden. Also gehen seine Boten weiter in den Lagern ein und aus.",
+      "seconds": 13.642
+    },
+    {
+      "id": "winter-huetten",
+      "text": "Eines Tages erzählen ihm seine Boten, wie die Feinde wohnen. Die Karthager haben sich Hütten aus Holz und Zweigen gebaut, ohne ein bisschen Erde darauf. Die Numidier schlafen unter Schilf und Laub, und viele liegen sogar außerhalb des Grabens.",
+      "spoken": "Eines Tages erzählen ihm seine Boten, wie die Feinde wohnen. Die Karthager haben sich Hütten aus Holz und Zweigen gebaut, ohne ein bisschen Erde darauf. Die Numidier schlafen unter Schilf und Laub, und viele liegen sogar außerhalb des Grabens.",
+      "seconds": 12.143
+    },
+    {
+      "id": "winter-diener",
+      "text": "Da ändert Scipio seinen Ton und lässt Syphax andeuten, dass man sich vielleicht doch einig werden könnte. Der König ist begeistert, und nun kommen die Gesandten öfter und bleiben manchmal mehrere Tage. Jedes Mal sind ein paar schmutzige Diener dabei, um die sich niemand kümmert, während die Herren verhandeln.",
+      "spoken": "Da ändert Scipio seinen Ton und lässt Syphax andeuten, dass man sich vielleicht doch einig werden könnte. Der König ist begeistert, und nun kommen die Gesandten öfter und bleiben manchmal mehrere Tage. Jedes Mal sind ein paar schmutzige Diener dabei, um die sich niemand kümmert, während die Herren verhandeln.",
+      "seconds": 15.216
+    },
+    {
+      "id": "winter-spaeher",
+      "text": "In Wirklichkeit sind es erfahrene Offiziere. Sie merken sich, wo die Eingänge sind, wo die Wachen stehen und wann sie abgelöst werden, und jedes Mal kommen andere mit, damit möglichst viele das Lager kennen. Am Ende weiß Scipio über die beiden Lager wahrscheinlich mehr als mancher, der darin schläft.",
+      "spoken": "In Wirklichkeit sind es erfahrene Offiziere. Sie merken sich, wo die Eingänge sind, wo die Wachen stehen und wann sie abgelöst werden, und jedes Mal kommen andere mit, damit möglichst viele das Lager kennen. Am Ende weiß Scipio über die beiden Lager wahrscheinlich mehr als mancher, der darin schläft.",
+      "seconds": 15.225
+    },
+    {
+      "id": "winter-falle",
+      "text": "Dann lässt er Syphax fragen, ob auch Karthago einverstanden ist, und seine Gesandten sollen erst zurückkehren, wenn sie eine Antwort haben. Jetzt glaubt der König, dass es ernst ist. Seine neu angekommenen Truppen lagern inzwischen vor dem Graben. Hasdrubal stimmt zu, und voller Freude schickt Syphax die Nachricht zu Scipio.",
+      "spoken": "Dann lässt er Syphax fragen, ob auch Karthago einverstanden ist, und seine Gesandten sollen erst zurückkehren, wenn sie eine Antwort haben. Jetzt glaubt der König, dass es ernst ist. Seine neu angekommenen Truppen lagern inzwischen vor dem Graben. Hasdrubal stimmt zu, und voller Freude schickt Syphax die Nachricht zu Scipio.",
+      "seconds": 16.71
+    },
+    {
+      "id": "winter-rat",
+      "text": "Scipio antwortet, dass er selbst diesen Frieden sehr gern hätte. Leider sei sein Kriegsrat dagegen. Damit sind die Verhandlungen für Scipio beendet, und niemand soll ihm vorwerfen können, er habe einen Waffenstillstand gebrochen. Ob das nach den Regeln seiner Zeit genügt hat, ist fraglich. Die Männer in den Hütten ahnen jedenfalls nichts.",
+      "spoken": "Scipio antwortet, dass er selbst diesen Frieden sehr gern hätte. Leider sei sein Kriegsrat dagegen. Damit sind die Verhandlungen für Scipio beendet, und niemand soll ihm vorwerfen können, er habe einen Waffenstillstand gebrochen. Ob das nach den Regeln seiner Zeit genügt hat, ist fraglich. Die Männer in den Hütten ahnen jedenfalls nichts.",
+      "seconds": 16.533
+    },
+    {
+      "id": "nacht-tarnung",
+      "text": "Auch seine eigenen Soldaten wissen nicht, was er vorhat. Er lässt Schiffe mit Belagerungsmaschinen ins Wasser ziehen und den Hügel über Utica besetzen, und er kündigt einen Angriff auf die Stadt an. In Wahrheit sollen die Männer auf dem Hügel nur verhindern, dass die Besatzung sein schwach bewachtes Lager überfällt.",
+      "spoken": "Auch seine eigenen Soldaten wissen nicht, was er vorhat. Er lässt Schiffe mit Belagerungsmaschinen ins Wasser ziehen und den Hügel über Utica besetzen, und er kündigt einen Angriff auf die Stadt an. In Wahrheit sollen die Männer auf dem Hügel nur verhindern, dass die Besatzung sein schwach bewachtes Lager überfällt.",
+      "seconds": 15.726
+    },
+    {
+      "id": "nacht-marsch",
+      "text": "Um die Mittagszeit ruft er seine Offiziere zusammen und sagt es ihnen. Als am Abend wie immer die Trompeten blasen, legt sich niemand schlafen. Die Legionen marschieren aus dem Tor. Bis zum Feind sind es etwa zwölf Kilometer, und Masinissa, der das Land kennt, hat geholfen, den Weg zu finden.",
+      "spoken": "Um die Mittagszeit ruft er seine Offiziere zusammen und sagt es ihnen. Als am Abend wie immer die Trompeten blasen, legt sich niemand schlafen. Die Legionen marschieren aus dem Tor. Bis zum Feind sind es etwa zwölf Kilometer, und Masinissa, der das Land kennt, hat geholfen, den Weg zu finden.",
+      "seconds": 15.658
+    },
+    {
+      "id": "nacht-teilung",
+      "text": "Lange vor Sonnenaufgang sind sie da, und Scipio teilt das Heer. Laelius und Masinissa sollen das Lager des Syphax angreifen, er selbst übernimmt das andere, in dem Hasdrubal liegt. Aber er wartet noch, bis das erste Lager brennt.",
+      "spoken": "Lange vor Sonnenaufgang sind sie da, und Scipio teilt das Heer. Laelius und Masinissa sollen das Lager des Syphax angreifen, er selbst übernimmt das andere, in dem Hasdrubal liegt. Aber er wartet noch, bis das erste Lager brennt.",
+      "seconds": 12.056
+    },
+    {
+      "id": "nacht-schilf",
+      "text": "Die ersten Fackeln fliegen in die Hütten am Rand. Das Schilf brennt sofort, und weil alles so eng steht, springt das Feuer von einer Reihe zur nächsten und ist nicht mehr aufzuhalten. Die Männer kommen aus dem Bett oder vom Trinken, sie haben keine Waffen dabei, und keiner von ihnen denkt an einen Feind, nicht einmal der König.",
+      "spoken": "Die ersten Fackeln fliegen in die Hütten am Rand. Das Schilf brennt sofort, und weil alles so eng steht, springt das Feuer von einer Reihe zur nächsten und ist nicht mehr aufzuhalten. Die Männer kommen aus dem Bett oder vom Trinken, sie haben keine Waffen dabei, und keiner von ihnen denkt an einen Feind, nicht einmal der König.",
+      "seconds": 14.825
+    },
+    {
+      "id": "nacht-ausgang",
+      "text": "An den Ausgängen drängen sie sich, viele werden niedergetreten, viele verbrennen. Und wer es hinaus schafft, kommt genau dort an, wo Masinissa steht. Er hat sich überlegt, welche Wege sie nehmen würden. Sie sterben, ohne zu begreifen, was ihnen geschieht.",
+      "spoken": "An den Ausgängen drängen sie sich, viele werden niedergetreten, viele verbrennen. Und wer es hinaus schafft, kommt genau dort an, wo Masinissa steht. Er hat sich überlegt, welche Wege sie nehmen würden. Sie sterben, ohne zu begreifen, was ihnen geschieht.",
+      "seconds": 13.165
+    },
+    {
+      "id": "nacht-zuschauer",
+      "text": "Zwei Kilometer weiter sehen die Karthager den roten Himmel. Auch sie glauben an einen Unfall, und einige rennen los, um ihren Freunden löschen zu helfen. Alle anderen laufen vor das Tor, so wie sie sind, ohne Waffen, und starren in die Flammen. Durch die Dunkelheit rückt Scipio mit der Hälfte seiner Römer langsam heran.",
+      "spoken": "Zwei Kilometer weiter sehen die Karthager den roten Himmel. Auch sie glauben an einen Unfall, und einige rennen los, um ihren Freunden löschen zu helfen. Alle anderen laufen vor das Tor, so wie sie sind, ohne Waffen, und starren in die Flammen. Durch die Dunkelheit rückt Scipio mit der Hälfte seiner Römer langsam heran.",
+      "seconds": 16.219
+    },
+    {
+      "id": "nacht-schlag",
+      "text": "Auf diesen Augenblick hat er gewartet. Seine Männer fallen über die Zuschauer her, stürmen das Lager und werfen ihre Fackeln hinein. Auch Holz und Zweige brennen, und das Feuer breitet sich rasch aus. Die Gassen sind voll von Pferden, Lasttieren und Menschen, und niemand kann mehr eine Abwehr ordnen.",
+      "spoken": "Auf diesen Augenblick hat er gewartet. Seine Männer fallen über die Zuschauer her, stürmen das Lager und werfen ihre Fackeln hinein. Auch Holz und Zweige brennen, und das Feuer breitet sich rasch aus. Die Gassen sind voll von Pferden, Lasttieren und Menschen, und niemand kann mehr eine Abwehr ordnen.",
+      "seconds": 15.709
+    },
+    {
+      "id": "nacht-hasdrubal",
+      "text": "Hasdrubal begreift, was geschieht, denn wenn zwei Lager in derselben Nacht brennen, ist das kein Unglück. Er versucht gar nicht mehr, etwas zu retten, und flieht mit ein paar Reitern. Auch Syphax entkommt, aber beide Lager und beide Heere sind vernichtet.",
+      "spoken": "Hasdrubal begreift, was geschieht, denn wenn zwei Lager in derselben Nacht brennen, ist das kein Unglück. Er versucht gar nicht mehr, etwas zu retten, und flieht mit ein paar Reitern. Auch Syphax entkommt, aber beide Lager und beide Heere sind vernichtet.",
+      "seconds": 12.798
+    },
+    {
+      "id": "nacht-zahl",
+      "text": "Vierzigtausend Tote zählt Livius, und auch wenn das übertrieben sein sollte, gibt es das Heer nicht mehr. Für Polybius ist diese Nacht die glänzendste und kühnste Tat, die Scipio je gelungen ist. Er schreibt aber auch, dass man sich ihr Grauen nicht vorstellen kann und dass es alles übertraf, was bis dahin überliefert war.",
+      "spoken": "Vierzigtausend Tote zählt Livius, und auch wenn das übertrieben sein sollte, gibt es das Heer nicht mehr. Für Polybius ist diese Nacht die glänzendste und kühnste Tat, die Scipio je gelungen ist. Er schreibt aber auch, dass man sich ihr Grauen nicht vorstellen kann und dass es alles übertraf, was bis dahin überliefert war.",
+      "seconds": 16.408
+    },
+    {
+      "id": "nacht-preis",
+      "text": "Ob Scipio den Frieden, den Syphax ihm anbot, hätte annehmen sollen, darüber kann man streiten. Vielleicht hat er den Ruhm gewollt, diesen Krieg nicht nur zu beenden, sondern zu gewinnen.",
+      "spoken": "Ob Scipio den Frieden, den Syphax ihm anbot, hätte annehmen sollen, darüber kann man streiten. Vielleicht hat er den Ruhm gewollt, diesen Krieg nicht nur zu beenden, sondern zu gewinnen.",
+      "seconds": 9.139
+    },
+    {
+      "id": "ebenen-rat",
+      "text": "In Karthago rechnet man damit, dass Scipio nun vor der Stadt erscheint. Im Rat wollen die einen Hannibal zurückholen und die anderen um Frieden bitten. Doch beide verlieren die Abstimmung. Karthago stellt ein neues Heer auf und bittet Syphax, im Krieg zu bleiben.",
+      "spoken": "In Karthago rechnet man damit, dass Scipio nun vor der Stadt erscheint. Im Rat wollen die einen Hannibal zurückholen und die anderen um Frieden bitten. Doch beide verlieren die Abstimmung. Karthago stellt ein neues Heer auf und bittet Syphax, im Krieg zu bleiben.",
+      "seconds": 13.139
+    },
+    {
+      "id": "ebenen-frau",
+      "text": "Syphax ist eigentlich schon auf dem Heimweg. Da fleht ihn seine Frau unter Tränen an, ihren Vater und ihre Heimat nicht im Stich zu lassen, und er bleibt. Außerdem sind viertausend Keltiberer aus Spanien gelandet, angeworbene Söldner. In Karthago macht das Gerücht zehntausend daraus, die niemand aufhalten kann, und plötzlich wollen wieder alle kämpfen.",
+      "spoken": "Syphax ist eigentlich schon auf dem Heimweg. Da fleht ihn seine Frau unter Tränen an, ihren Vater und ihre Heimat nicht im Stich zu lassen, und er bleibt. Außerdem sind viertausend Keltiberer aus Spanien gelandet, angeworbene Söldner. In Karthago macht das Gerücht zehntausend daraus, die niemand aufhalten kann, und plötzlich wollen wieder alle kämpfen.",
+      "seconds": 18.188
+    },
+    {
+      "id": "ebenen-marsch",
+      "text": "In dreißig Tagen steht ein neues Heer von mindestens dreißigtausend Mann auf den Großen Ebenen. Scipio erfährt davon, lässt vor Utica nur einen Teil seiner Leute zurück und ist am fünften Tag da.",
+      "spoken": "In dreißig Tagen steht ein neues Heer von mindestens dreißigtausend Mann auf den Großen Ebenen. Scipio erfährt davon, lässt vor Utica nur einen Teil seiner Leute zurück und ist am fünften Tag da.",
+      "seconds": 10.573
+    },
+    {
+      "id": "ebenen-fluegel",
+      "text": "Schon beim ersten Angriff brechen beide Flügel der Karthager zusammen, der eine unter den Reitern aus Italien, der andere unter Masinissa. Nach Polybius sind sie schon zu oft geschlagen worden, nach Livius haben sie zu wenig Übung. Nur in der Mitte bleiben die viertausend Keltiberer stehen, obwohl sie jetzt allein sind.",
+      "spoken": "Schon beim ersten Angriff brechen beide Flügel der Karthager zusammen, der eine unter den Reitern aus Italien, der andere unter Masinissa. Nach Polybius sind sie schon zu oft geschlagen worden, nach Livius haben sie zu wenig Übung. Nur in der Mitte bleiben die viertausend Keltiberer stehen, obwohl sie jetzt allein sind.",
+      "seconds": 16.011
+    },
+    {
+      "id": "ebenen-keltiberer",
+      "text": "Sie haben keine Wahl, denn sie kennen das Land nicht und wissen nicht, wohin sie fliehen sollen. Gnade können sie auch nicht erwarten, weil Scipio ihrem Volk in Spanien nie etwas getan hat und sie trotzdem gegen ihn gekommen sind. Er schickt seine hinteren Reihen links und rechts um sie herum. Sie sterben fast alle auf der Stelle, und während die Römer mit ihnen beschäftigt sind, entkommen Hasdrubal und Syphax noch einmal.",
+      "spoken": "Sie haben keine Wahl, denn sie kennen das Land nicht und wissen nicht, wohin sie fliehen sollen. Gnade können sie auch nicht erwarten, weil Scipio ihrem Volk in Spanien nie etwas getan hat und sie trotzdem gegen ihn gekommen sind. Er schickt seine hinteren Reihen links und rechts um sie herum. Sie sterben fast alle auf der Stelle, und während die Römer mit ihnen beschäftigt sind, entkommen Hasdrubal und Syphax noch einmal.",
+      "seconds": 20.497
+    },
+    {
+      "id": "tunis-staedte",
+      "text": "Nun gibt es in Afrika kein Heer mehr, das Scipio aufhalten könnte. Eine Stadt nach der anderen kommt in seine Hand, die einen ergeben sich aus Furcht, und die anderen nimmt er mit Gewalt. Karthagos Untertanen sind ohnehin bereit, die Seite zu wechseln, denn der lange Krieg in Spanien hat sie viel Geld gekostet. Scipio zieht bis nach Tunes, und von hier kann er Karthago sehen, und Karthago sieht ihn.",
+      "spoken": "Nun gibt es in Afrika kein Heer mehr, das Scipio aufhalten könnte. Eine Stadt nach der anderen kommt in seine Hand, die einen ergeben sich aus Furcht, und die anderen nimmt er mit Gewalt. Karthagos Untertanen sind ohnehin bereit, die Seite zu wechseln, denn der lange Krieg in Spanien hat sie viel Geld gekostet. Scipio zieht bis nach Tunes, und von hier kann er Karthago sehen, und Karthago sieht ihn.",
+      "seconds": 19.946
+    },
+    {
+      "id": "tunis-beschluss",
+      "text": "Im Rat der Stadt werden jetzt alle Vorschläge auf einmal angenommen. Man rüstet sich für eine Belagerung, man denkt über Friedensbedingungen nach, und man schickt die Flotte gegen Scipios Schiffe vor Utica. Und ohne Zeit zu verlieren, segeln Gesandte nach Italien, denn sie sollen Hannibal nach Hause holen.",
+      "spoken": "Im Rat der Stadt werden jetzt alle Vorschläge auf einmal angenommen. Man rüstet sich für eine Belagerung, man denkt über Friedensbedingungen nach, und man schickt die Flotte gegen Scipios Schiffe vor Utica. Und ohne Zeit zu verlieren, segeln Gesandte nach Italien, denn sie sollen Hannibal nach Hause holen.",
+      "seconds": 15.289
+    },
+    {
+      "id": "tunis-flotte",
+      "text": "Während Scipio noch sein Lager baut, sieht er die karthagische Flotte auslaufen. Seine Schiffe vor Utica sind mit Belagerungsmaschinen beladen und können nicht kämpfen. Er eilt zurück, lässt die Frachter in drei oder vier Reihen vor die Kriegsschiffe legen und mit Masten und Tauen zu einer Mauer zusammenbinden.",
+      "spoken": "Während Scipio noch sein Lager baut, sieht er die karthagische Flotte auslaufen. Seine Schiffe vor Utica sind mit Belagerungsmaschinen beladen und können nicht kämpfen. Er eilt zurück, lässt die Frachter in drei oder vier Reihen vor die Kriegsschiffe legen und mit Masten und Tauen zu einer Mauer zusammenbinden.",
+      "seconds": 16.272
+    },
+    {
+      "id": "tunis-zeit",
+      "text": "Dass ihm die Zeit dazu reicht, verdankt er den Karthagern. Sie fahren so langsam, dass sie erst am nächsten Tag angreifen. Mit eisernen Haken reißen sie schließlich etwa sechzig Frachter aus der Mauer und schleppen sie nach Hause. In der Stadt jubelt man darüber, als wäre es ein großer Sieg, denn es ist seit Langem der erste.",
+      "spoken": "Dass ihm die Zeit dazu reicht, verdankt er den Karthagern. Sie fahren so langsam, dass sie erst am nächsten Tag angreifen. Mit eisernen Haken reißen sie schließlich etwa sechzig Frachter aus der Mauer und schleppen sie nach Hause. In der Stadt jubelt man darüber, als wäre es ein großer Sieg, denn es ist seit Langem der erste.",
+      "seconds": 15.356
+    },
+    {
+      "id": "tunis-ende",
+      "text": "Syphax ist entkommen und hat noch immer sein ganzes Reich. Laelius und Masinissa sind ihm schon auf den Fersen. Für Laelius ist es ein Befehl. Masinissa aber hat an diesen König einst sein eigenes Reich verloren, und an der Seite des Syphax steht Sophoniba.",
+      "spoken": "Syphax ist entkommen und hat noch immer sein ganzes Reich. Laelius und Masinissa sind ihm schon auf den Fersen. Für Laelius ist es ein Befehl. Masinissa aber hat an diesen König einst sein eigenes Reich verloren, und an der Seite des Syphax steht Sophoniba.",
+      "seconds": 14.241
+    }
+  ]
+}

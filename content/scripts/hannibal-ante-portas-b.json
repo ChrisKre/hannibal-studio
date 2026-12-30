@@ -1,0 +1,466 @@
+{
+  "title": "Hannibal vor den Toren: zweite Fassung, nach den zehn Regeln",
+  "language": "de",
+  "beats": [
+    {
+      "id": "auftakt-bote",
+      "text": "Ein Bote aus der Stadt Fregellae ist einen Tag und eine Nacht ohne Pause unterwegs gewesen, und was er nach Rom bringt, versetzt die ganze Stadt in Schrecken. Hannibal kommt. Die Menschen laufen durch die Straßen, und zu dem, was sie gehört haben, erfinden sie noch etwas dazu.",
+      "see": "A lone messenger on a night road; behind him the lamps of a small town, ahead the dark city",
+      "facts": [
+        "livy-women-sweep-the-altars"
+      ]
+    },
+    {
+      "id": "auftakt-frauen",
+      "text": "Die Männer besetzen die Mauern. Die Frauen eilen zu den Tempeln, fegen mit ihrem offenen Haar die Altäre und bitten die Götter auf den Knien, sie und ihre Kinder vor dem Feind zu retten.",
+      "see": "Men run up to the walls; women kneel in a temple, their loose hair on the stone",
+      "facts": [
+        "livy-women-sweep-the-altars",
+        "polybius-legions-by-chance-in-rome"
+      ]
+    },
+    {
+      "id": "auftakt-verdacht",
+      "text": "In der Stadt haben sie einen schlimmen Verdacht. So nah würde Hannibal sich nicht heranwagen, wenn die römischen Heere vor Capua nicht vernichtet wären. Doch diese Heere sind nicht vernichtet. Capua wird noch immer belagert, und genau deshalb kommt er.",
+      "see": "The wall by night; far to the south a ring of small fires, whole and unbroken",
+      "facts": [
+        "polybius-legions-by-chance-in-rome",
+        "livy-women-sweep-the-altars",
+        "polybius-rome-as-a-lever-for-capua",
+        "polybius-capua-siege-goes-on"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge sechzehn: Hannibal vor den Toren.",
+      "see": "The title over the walls of Rome",
+      "facts": [
+        "hannibal-near-rome"
+      ]
+    },
+    {
+      "id": "lage-jahr",
+      "text": "Im Jahr 211 vor Christus, fünf Jahre nach dem Sieg von Cannae, muss Hannibal sich zwischen zwei Orten entscheiden. Tarent im Süden Italiens gehört ihm, aber in der Burg der Stadt sitzen noch immer Römer. Und Capua, das nach Cannae zu ihm übergegangen ist, wird von den Römern belagert.",
+      "see": "Campaign map, still: Hannibal's banner in the far south; the citadel of Tarentum and the ring round Capua light up one after the other",
+      "facts": [
+        "hoyos-march-on-rome-too-late",
+        "rome-hail-and-the-sold-field",
+        "goldsworthy-cannae-2-august",
+        "livy-capua-held-by-marriages",
+        "capua-treaty",
+        "goldsworthy-navius-no-reform",
+        "livy-capua-clashes-bronze"
+      ]
+    },
+    {
+      "id": "lage-wahl",
+      "text": "Er will beides, die Burg und Capua, und er entscheidet sich für Capua. Denn auf diese Stadt sehen jetzt alle, seine Verbündeten ebenso wie seine Feinde. An ihr werden sie ablesen, wie es einer Stadt ergeht, die Rom verlassen hat.",
+      "see": "Thin lines run from towns all over Italy to Capua and stop there, as if they were looking",
+      "facts": [
+        "livy-capua-clashes-bronze"
+      ]
+    },
+    {
+      "id": "lage-ring",
+      "text": "Vor Capua liegen drei römische Heere mit zusammen sechs Legionen. Sie haben einen doppelten Graben und einen doppelten Wall um die Stadt gezogen, damit niemand hinaus- und niemand hineinkommt. Ihr Getreide wird auf dem Fluss Volturnus herangebracht, den sie mit befestigten Posten sichern. So können sie lange an einem Ort bleiben, und statt die Stadt zu stürmen, schneiden sie sie von allem ab.",
+      "see": "Two ditches and two ramparts close round the city; boats with grain come up the river to the Roman camps",
+      "facts": [
+        "livy-capua-ringed-by-three-armies",
+        "goldsworthy-navius-no-reform",
+        "livy-capua-double-ring",
+        "livy-capua-starved"
+      ]
+    },
+    {
+      "id": "lage-hunger",
+      "text": "In der Stadt ist er längst angekommen. Die Römer haben die Leute von Capua daran gehindert, ihre Felder zu bestellen, und jetzt halten die Sklaven und die einfachen Menschen die Not nicht mehr aus. Durch die Wachen kommt kaum noch jemand. Nur ein Numidier schafft es, nachts mitten durch das römische Lager zu gehen, mit einem Brief für Hannibal.",
+      "see": "Unsown fields inside the ring; at night one rider slips between the Roman tents",
+      "facts": [
+        "livy-capua-starved",
+        "livy-capua-sends-too-few-wagons"
+      ]
+    },
+    {
+      "id": "angriff-tal",
+      "text": "Hannibal lässt einen großen Teil seines Trosses und alle schwer Bewaffneten im Land der Bruttier zurück, damit er schnell vorankommt. Mit ausgesuchten Fußsoldaten und Reitern eilt er nach Kampanien, und dreiunddreißig Elefanten halten mit ihm Schritt. In einem verborgenen Tal hinter dem Berg Tifata, der über Capua aufragt, schlägt er sein Lager auf. Von dort lässt er der Stadt sagen, wann er angreifen wird, damit sie zur selben Zeit aus allen Toren hervorbricht.",
+      "see": "The army leaves its wagons behind; thirty-three elephants file into a hidden valley behind the mountain",
+      "facts": [
+        "livy-capua-clashes-bronze"
+      ]
+    },
+    {
+      "id": "angriff-wall",
+      "text": "Die Römer kommen ihm nicht entgegen. Sie fürchten seine Reiter, die sie in den früheren Schlachten besiegt haben, und sie wissen, dass Pferde ihnen hinter einem Wall nichts anhaben können. Eine offene Schlacht bekommt Hannibal also nicht.",
+      "see": "Hannibal's horsemen ride up to the rampart; behind it the Romans stand still",
+      "facts": [
+        "polybius-no-fodder-before-capua"
+      ]
+    },
+    {
+      "id": "angriff-zwei",
+      "text": "Der Angriff kommt von zwei Seiten zugleich. Von außen stürmt Hannibal heran, und aus der Stadt brechen die Männer von Capua hervor, gemeinsam mit der karthagischen Besatzung. Die Römer teilen ihre Truppen auf, damit keine Stelle ohne Schutz bleibt. Appius Claudius steht gegen Capua, Quintus Fulvius gegen Hannibal.",
+      "see": "The attack from above: dark blocks from outside, smaller ones pouring out of all the gates, the red ring between them",
+      "facts": [
+        "livy-capua-clashes-bronze"
+      ]
+    },
+    {
+      "id": "angriff-bronze",
+      "text": "Auf der Mauer von Capua steht, wer nicht kämpfen kann. Sie schlagen auf Bronze, wie man es sonst in stillen Nächten tut, wenn sich der Mond verfinstert, und ihr Lärm ist so gewaltig, dass er selbst die Kämpfenden ablenkt.",
+      "see": "The wall of Capua full of people beating on bronze; heads turn in the lines below",
+      "facts": [
+        "livy-capua-clashes-bronze"
+      ]
+    },
+    {
+      "id": "angriff-legion",
+      "text": "Appius hält die Männer aus Capua ohne große Mühe vom Wall fern. Auf der anderen Seite aber wird es gefährlich, weil dort die sechste Legion zurückweicht. Durch die Lücke dringt eine Kohorte Spanier mit drei Elefanten bis an den Wall. Entweder brechen sie jetzt in das Lager ein, oder die Römer schneiden sie von ihren eigenen Leuten ab.",
+      "see": "One red block gives way; a narrow dark wedge with three elephants runs up to the rampart",
+      "facts": [
+        "livy-capua-clashes-bronze",
+        "livy-navius-carries-the-standard"
+      ]
+    },
+    {
+      "id": "angriff-navius",
+      "text": "Fulvius schickt seine besten Zenturionen gegen sie. Einer von ihnen heißt Navius, ein Mann von riesigem Wuchs. Er nimmt dem Fahnenträger das Feldzeichen ab und droht, es mitten unter die Feinde zu werfen, wenn seine Soldaten ihm nicht folgen. Von allen Seiten fliegen Speere auf ihn, doch weder die Geschosse noch die Menge der Feinde können ihn aufhalten.",
+      "see": "A huge man with a standard walks alone into a rain of spears",
+      "facts": [
+        "livy-navius-carries-the-standard"
+      ]
+    },
+    {
+      "id": "angriff-elefanten",
+      "text": "Die Elefanten sterben oben auf dem Wall. Ihre Körper füllen den Graben, und die Feinde können über sie hinweggehen wie über eine Brücke. Auf den toten Tieren beginnt ein furchtbares Gemetzel, und als Hannibal sieht, dass seine Spanier fallen und das Lager trotzdem hält, bricht er den Angriff ab.",
+      "see": "The elephants fall on the rampart, their bodies fill the ditch, men climb over them",
+      "facts": [
+        "livy-bridge-of-dead-elephants",
+        "livy-navius-carries-the-standard"
+      ]
+    },
+    {
+      "id": "angriff-ende",
+      "text": "Auch die Männer aus Capua sind inzwischen bis an ihr Tor zurückgedrängt. Dort trifft ein Speer Appius Claudius unter der linken Schulter in die Brust, und der Vorstoß der Römer endet. Fulvius könnte Hannibal nun verfolgen, aber er ruft seine Legionen zurück. Ihm genügt es, dass Capua und Hannibal jetzt beide wissen, wie wenig er für diese Stadt tun kann.",
+      "see": "Before the gate a Roman general is hit; the dark blocks draw off behind a line of horsemen, and nobody follows",
+      "facts": [
+        "livy-bridge-of-dead-elephants"
+      ]
+    },
+    {
+      "id": "angriff-andere",
+      "text": "Andere erzählen diesen Kampf eher als Schrecken denn als Schlacht. Bei ihnen brechen Numidier und Spanier überraschend in das Lager ein, und die Elefanten trampeln die Zelte nieder. Männer, die Hannibal geschickt hat, rufen auf Lateinisch, das Lager sei verloren, und die Konsuln hätten die Flucht in die Berge befohlen. Doch die List wird schnell durchschaut. In beiden Erzählungen bleibt der Ring geschlossen.",
+      "see": "The same place told again by night: elephants among falling tents, mules tearing loose, voices calling from the dark",
+      "facts": [
+        "livy-more-fright-than-fight-at-capua",
+        "livy-bridge-of-dead-elephants"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "not-futter",
+      "text": "Jetzt wird für Hannibal ausgerechnet das zur Last, was ihn stark macht. Seine Pferde brauchen Futter, aber die Römer haben ringsum alle Weiden vernichtet. Mit den Reitern kann er nicht bleiben, und ohne sie wagt er es nicht, noch einmal ein befestigtes Lager anzugreifen. Außerdem fürchtet er die neuen Konsuln, die heranrücken und ihm den Nachschub abschneiden könnten.",
+      "see": "The land round the camp is burnt bare; horses search the ground; two new banners appear at the edge of the map",
+      "facts": [
+        "polybius-no-fodder-before-capua"
+      ]
+    },
+    {
+      "id": "not-gehen",
+      "text": "Doch einfach abziehen kann er auch nicht. Er fürchtet, dass Capua sich für aufgegeben hält, sobald er fort ist, und sich den Römern sofort ergibt.",
+      "see": "Faces on the wall of Capua look towards his tents",
+      "facts": [
+        "polybius-campfires-left-burning",
+        "livy-hannibal-admits-the-missed-chance"
+      ]
+    },
+    {
+      "id": "idee-rom",
+      "text": "Also gibt er den offenen Angriff auf und fasst einen anderen Plan. Er wird auf Rom marschieren.",
+      "see": "The map draws back from the ring; far in the north-west one point begins to glow",
+      "facts": [
+        "polybius-rome-as-a-lever-for-capua",
+        "livy-hannibal-admits-the-missed-chance"
+      ]
+    },
+    {
+      "id": "idee-rechnung",
+      "text": "Wenn er plötzlich vor der Stadt steht, gelingt ihm im ersten Schrecken vielleicht sogar etwas gegen Rom selbst. Gelingt es nicht, dann müssen die Feldherren vor Capua ihrer Heimat zu Hilfe eilen. Ziehen sie alle ab, ist Capua frei. Teilen sie ihr Heer, dann werden beide Hälften schwächer, und er kann sie einzeln schlagen. Ob Capua frei wird, hängt also daran, dass sie sich bewegen.",
+      "see": "On the still map the ring splits into arrows: all leave, or half leave; one small ring stays grey",
+      "facts": [
+        "polybius-rome-as-a-lever-for-capua",
+        "livy-hannibal-admits-the-missed-chance"
+      ]
+    },
+    {
+      "id": "idee-cannae",
+      "text": "Nach Rom hat er schon immer gewollt. Nach der Schlacht von Cannae hat ihn sein Reiterführer Maharbal gedrängt, sofort loszureiten, und Hannibal hat sich Zeit zum Nachdenken genommen. Viele murren, dass er damals die Gelegenheit verpasst hat, und er selbst streitet es nicht ab. Jetzt holt er den Marsch nach, fünf Jahre später und mit römischen Heeren in ganz Italien.",
+      "see": "The field of Cannae in the evening for a moment, one horseman pointing north-west; then the present again, red banners all over Italy",
+      "facts": [
+        "livy-hannibal-admits-the-missed-chance",
+        "maharbal-know-how-to-conquer",
+        "livy-senate-debates-leaving-capua",
+        "hoyos-march-on-rome-too-late"
+      ]
+    },
+    {
+      "id": "abzug-brief",
+      "text": "Zuerst muss Capua davon erfahren. Einer von Hannibals Afrikanern läuft zum Schein zu den Römern über und schleicht sich aus ihrem Lager in die Stadt. Der Brief, den er bei sich trägt, erklärt den Plan und bittet die Belagerten um Geduld. Nur ein paar Tage noch, dann werde der Ring sich auflösen.",
+      "see": "A man with empty hands walks up to the Roman gate; later the same man drops from a wall into Capua",
+      "facts": [
+        "polybius-campfires-left-burning",
+        "livy-hannibal-admits-the-missed-chance"
+      ]
+    },
+    {
+      "id": "abzug-nacht",
+      "text": "Auf dem Volturnus lässt Hannibal so viele Boote sammeln, dass das ganze Heer in einer einzigen Nacht übersetzen kann, und seine Männer bereiten Essen für zehn Tage vor. Am Ende des fünften Tages nach seiner Ankunft nehmen sie wie gewohnt ihr Abendessen ein. Die Wachfeuer lassen sie brennen. Als es hell wird, ist das Heer auf der anderen Seite des Flusses, und das Lager ist leer.",
+      "see": "Supper at the fires; then the fires alone; on the river boat after boat in the dark",
+      "facts": [
+        "polybius-campfires-left-burning",
+        "livy-hannibal-admits-the-missed-chance"
+      ]
+    },
+    {
+      "id": "weg-zwei",
+      "text": "Bei Polybius ahnt in Rom niemand etwas. Hannibal zieht in großer Eile durch das Land der Samniten, und während die Stadt noch an nichts anderes denkt als an Capua, ist er schon fast vor ihren Mauern. Bei Livius dagegen haben Überläufer den Plan verraten, bevor er überhaupt aufgebrochen ist, und Fulvius hat den Senat gewarnt.",
+      "see": "Two lines leave Capua: one through the mountains, unseen; beside the other a red messenger already rides ahead",
+      "facts": [
+        "polybius-campfires-left-burning",
+        "livy-senate-debates-leaving-capua"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "senat-asina",
+      "text": "Der Senat tritt in höchster Eile zusammen, und der erste Vorschlag ist genau der, auf den Hannibal hofft. Publius Cornelius Asina will alle Feldherren und alle Heere aus ganz Italien zurückholen, um die Stadt zu schützen, ohne Rücksicht auf Capua.",
+      "see": "The senate house by lamplight; on a map every red banner in Italy turns towards Rome",
+      "facts": [
+        "livy-senate-debates-leaving-capua",
+        "livy-hannibal-admits-the-missed-chance"
+      ]
+    },
+    {
+      "id": "senat-fabius",
+      "text": "Fabius widerspricht. Es ist derselbe Fabius, der Hannibal schon früher die Schlacht verweigert hat. Nach dem Sieg von Cannae, sagt er, hat Hannibal es nicht gewagt, vor die Stadt zu ziehen. Nun hat man ihn sogar vor Capua zurückgeschlagen, und da soll er hoffen, Rom zu erobern. Er kommt nicht, um Rom zu belagern, er kommt, um Capua zu befreien. Und es wäre eine Schande, sich von seinen Drohungen dort wegtreiben zu lassen.",
+      "see": "An old man rises; the banners on the map stop",
+      "facts": [
+        "livy-senate-debates-leaving-capua",
+        "fabius-refuses-battle"
+      ]
+    },
+    {
+      "id": "senat-beschluss",
+      "text": "Am Ende setzt sich ein Mittelweg durch. Der Senat überlässt die Entscheidung den Feldherren vor Capua, weil nur sie wissen, wie viele Männer der Ring braucht. Wenn einer von ihnen mit einem Teil des Heeres kommen kann, ohne dass die Belagerung darunter leidet, dann soll er kommen.",
+      "see": "A sealed letter goes south; on the map one small part loosens from the ring, the ring stays shut",
+      "facts": [
+        "livy-senate-debates-leaving-capua"
+      ]
+    },
+    {
+      "id": "rennen-fulvius",
+      "text": "Weil Appius noch an seiner Wunde leidet, übernimmt Fulvius den Marsch. Aus allen drei Heeren wählt er ungefähr fünfzehntausend Fußsoldaten und tausend Reiter aus. Schon am Volturnus sitzt er fest, weil Hannibal die Boote verbrannt hat und weil es kaum Holz gibt, aus dem man Flöße bauen könnte.",
+      "see": "Fulvius' column at the river; burnt boats, men dragging the last beams for rafts",
+      "facts": [
+        "livy-senate-debates-leaving-capua",
+        "livy-routes-to-rome-disagree"
+      ]
+    },
+    {
+      "id": "rennen-strasse",
+      "text": "Doch danach ist sein Weg frei. Er hat den Städten an der Via Appia Boten vorausgeschickt, und so steht an der Straße überall Essen für seine Soldaten bereit. Sie treiben einander zur Eile an, weil sie wissen, dass sie ihre Heimat verteidigen werden.",
+      "see": "The column on the Appian Way; food stands ready at the roadside in every town",
+      "facts": [
+        "livy-routes-to-rome-disagree",
+        "livy-senate-debates-leaving-capua"
+      ]
+    },
+    {
+      "id": "rennen-hannibal",
+      "text": "Hannibal zieht, so erzählt es Livius, zur selben Zeit auf der Via Latina heran, und er lässt sich unterwegs Zeit zum Plündern, hier einen Tag und dort zwei. Am Fluss Liris haben die Leute von Fregellae die Brücke abgebrochen, um ihn aufzuhalten, und dafür verwüstet er ihr Land besonders schwer. Von hier kommt der Bote, der Rom in Schrecken versetzt.",
+      "see": "The other road: smoke over fields, a broken bridge, the messenger from the first picture sets out",
+      "facts": [
+        "livy-routes-to-rome-disagree",
+        "livy-women-sweep-the-altars"
+      ]
+    },
+    {
+      "id": "rom-wachen",
+      "text": "In Rom steht nun auf der Burg, auf dem Kapitol und rings auf den Mauern eine Wache. Der Senat hält sich auf dem Forum bereit, falls die Beamten seinen Rat brauchen. Mitten in diese Unruhe kommt die Nachricht, dass Fulvius mit einem Heer aus Capua unterwegs ist.",
+      "see": "Guards on the citadel, the Capitol and the walls; senators sitting in the open forum",
+      "facts": [
+        "livy-women-sweep-the-altars",
+        "livy-routes-to-rome-disagree"
+      ]
+    },
+    {
+      "id": "rom-lager",
+      "text": "Hannibal rückt unterdessen immer näher. Seine Numidier reiten voraus, und unter den Fliehenden töten oder fangen sie Menschen jeden Alters. Bei Livius lagert er zuerst acht Meilen vor Rom und dann am Fluss Anio, nur noch drei Meilen von der Stadt entfernt.",
+      "see": "Riders sweep over the fields, people run with carts; camp after camp, each closer to the walls",
+      "facts": [
+        "livy-routes-to-rome-disagree",
+        "hannibal-near-rome"
+      ]
+    },
+    {
+      "id": "rom-fulvius",
+      "text": "Doch jetzt zieht auch Fulvius ein. Er führt seine Soldaten quer durch Rom und schlägt auf der anderen Seite sein Lager auf, zwischen dem Esquilinischen und dem Collinischen Tor.",
+      "see": "Fulvius' men march in at one gate, cross the whole city, and pitch their tents before two others",
+      "facts": [
+        "hannibal-near-rome",
+        "livy-numidians-ride-through-rome"
+      ]
+    },
+    {
+      "id": "tor-ritt",
+      "text": "Auf eben dieses Collinische Tor reitet Hannibal zu, mit zweitausend Reitern. So dicht er kann, reitet er an der Mauer entlang, bis zum Tempel des Herkules, und betrachtet in aller Ruhe die Stadt. So nah war er ihr noch nie, und er wird sie nie wieder sehen.",
+      "see": "Hannibal, small under the great wall, rides along it at a walk with two thousand horsemen",
+      "facts": [
+        "hannibal-near-rome",
+        "hoyos-march-on-rome-too-late",
+        "livy-numidians-ride-through-rome"
+      ]
+    },
+    {
+      "id": "tor-reiter",
+      "text": "Fulvius findet es unerträglich, dass der Feind sich das so gemächlich erlaubt, und schickt seine Reiter hinaus. Die Konsuln wollen ihm helfen. In der Stadt haben sie zwölfhundert Numidier, die zu den Römern übergelaufen sind, und für einen Kampf zwischen Gärten, Gräbern und Hohlwegen gibt es keine besseren Leute. Nur stehen sie auf dem Aventin, und ihr Weg führt mitten durch Rom.",
+      "see": "Roman horsemen burst out of the gate; on the hill opposite, Numidian riders form up",
+      "facts": [
+        "hannibal-near-rome",
+        "livy-numidians-ride-through-rome"
+      ]
+    },
+    {
+      "id": "tor-steine",
+      "text": "Vom Kapitol aus sehen einige, wie numidische Reiter den Hügel herunterkommen, und sie schreien, der Aventin sei gefallen. In Panik flüchten die Menschen in ihre Häuser und auf die Dächer, und von dort werfen sie Steine und Speere auf ihre eigenen Leute. Niemand kann den Irrtum aufklären, weil die Straßen voller Bauern und Vieh sind, die vor Hannibal in die Stadt geflohen sind. Draußen vor der Mauer siegen die römischen Reiter trotzdem.",
+      "see": "Numidians ride down the hill inside the city; roof tiles and stones rain on them from the houses",
+      "facts": [
+        "livy-numidians-ride-through-rome",
+        "hannibal-near-rome"
+      ]
+    },
+    {
+      "id": "schlacht-hagel",
+      "text": "Am nächsten Tag geht Hannibal über den Anio und stellt sein ganzes Heer auf. Auch Fulvius und die Konsuln weichen nicht aus, und wer diese Schlacht gewinnt, dem fällt Rom zu. Da bricht ein Unwetter los, Regen und Hagel, so heftig, dass die Männer kaum noch ihre Waffen halten können, und beide Heere kehren in ihre Lager zurück. Am Tag darauf stehen sie wieder dort, und wieder treibt ein Unwetter sie auseinander. Kaum sind sie in den Lagern, wird der Himmel klar und still.",
+      "see": "Two armies in line before the walls; hail blots them out; empty field; the same again, then sudden sun",
+      "facts": [
+        "rome-hail-and-the-sold-field",
+        "livy-will-and-luck-before-rome"
+      ]
+    },
+    {
+      "id": "schlacht-satz",
+      "text": "Die Karthager sehen darin ein Zeichen der Götter. Und Hannibal soll gesagt haben, einmal fehle ihm der Wille, Rom zu erobern, und einmal das Glück.",
+      "see": "Hannibal alone before his tent, the city bright in the sun",
+      "facts": [
+        "rome-hail-and-the-sold-field",
+        "livy-will-and-luck-before-rome"
+      ]
+    },
+    {
+      "id": "schlacht-zufall",
+      "text": "Bei Polybius rettet kein Unwetter die Stadt und auch kein Heer aus Capua, sondern ein Zufall. Hannibal will Rom am nächsten Tag angreifen, und seine Männer machen sich Hoffnung auf den Sieg. Aber genau für diesen Tag haben die Konsuln ein neu ausgehobenes Heer in die Stadt bestellt, und für ein zweites werden gerade die Männer gemustert. Sie führen alle zusammen vor die Mauer. Als die Karthager diese geordneten Reihen sehen, geben sie den Angriff auf und plündern stattdessen das Land.",
+      "see": "The same field told differently: from every street men with weapons stream to the gate and form a line",
+      "facts": [
+        "polybius-legions-by-chance-in-rome",
+        "polybius-capua-siege-goes-on"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "schlacht-spanien",
+      "text": "Dann nehmen zwei Nachrichten Hannibal noch mehr von seiner Hoffnung. Während er mit einem Heer vor den Mauern liegt, sind römische Soldaten abmarschiert, und zwar nicht gegen ihn. Sie gehen als Verstärkung nach Spanien.",
+      "see": "Behind the city a column with flags marches away from the enemy, towards the sea",
+      "facts": [
+        "livy-will-and-luck-before-rome",
+        "rome-hail-and-the-sold-field"
+      ]
+    },
+    {
+      "id": "schlacht-feld",
+      "text": "Die andere Nachricht ist kleiner, aber sie macht ihn wütend. In Rom hat jemand das Feld gekauft, auf dem er gerade lagert, und der Preis ist seinetwegen nicht gesunken. Da ruft Hannibal einen Herold und lässt die Läden der Geldwechsler am römischen Forum zum Verkauf ausrufen.",
+      "see": "His own tents on a field; a buyer's hand on a contract; then a herald in the camp calling out shops",
+      "facts": [
+        "rome-hail-and-the-sold-field",
+        "livy-banks-of-rome-for-sale"
+      ]
+    },
+    {
+      "id": "rueck-gruende",
+      "text": "Vor Tagesanbruch bricht er sein Lager ab. Beute hat er mehr als genug, und dass er Rom erobern könnte, glaubt er nicht mehr. Und nach seiner Rechnung ist jetzt die Zeit gekommen, auf die er gewartet hat. Appius muss inzwischen wissen, dass Rom in Gefahr ist. Also zieht er wohl schon heran, mit dem ganzen Heer oder doch mit dem größten Teil.",
+      "see": "Before dawn the tents come down; on the still map a red arrow, drawn thin, leaves Capua for Rome",
+      "facts": [
+        "polybius-why-hannibal-left-rome"
+      ]
+    },
+    {
+      "id": "rueck-fluss",
+      "text": "Über den Anio führt keine Brücke mehr, weil die Römer sie abgebrochen haben. Hannibals Heer muss durch eine Furt, und dabei greifen sie es an. Sie nehmen ihm den größten Teil der Beute wieder ab und töten ungefähr dreihundert Mann. Dann folgen sie ihm über die Hügel, weil sie glauben, dass er in Angst davonläuft.",
+      "see": "Broken bridges over the Anio; an army wades, red blocks strike it in the water",
+      "facts": [
+        "polybius-why-hannibal-left-rome",
+        "polybius-hannibal-turns-on-his-pursuers"
+      ]
+    },
+    {
+      "id": "rueck-irrtum",
+      "text": "Er läuft nicht davon. Er eilt einem Heer entgegen, das gar nicht unterwegs ist.",
+      "see": "His banner hurries along; the thin red arrow he is marching to meet fades from the map",
+      "facts": [
+        "polybius-why-hannibal-left-rome",
+        "polybius-hannibal-turns-on-his-pursuers"
+      ]
+    },
+    {
+      "id": "rueck-ring",
+      "text": "Am Ende des fünften Tages erfährt er, dass Appius die Belagerung nie aufgegeben hat. Die Römer haben ihre Stadt geschützt und Capua trotzdem nicht losgelassen. Ob Capua frei wird, hing daran, dass sie sich bewegen, und der Ring steht noch immer.",
+      "see": "The map jumps to Capua: the ring, whole, every fire in its place",
+      "facts": [
+        "polybius-hannibal-turns-on-his-pursuers",
+        "polybius-capua-siege-goes-on",
+        "polybius-admires-both-sides"
+      ]
+    },
+    {
+      "id": "rueck-nacht",
+      "text": "Hannibal bleibt stehen und lässt seine Verfolger herankommen. Noch vor Tagesanbruch überfällt er ihr Lager, tötet viele und jagt die anderen hinaus. Erst als es hell wird und sie auf einem steilen Hügel in fester Stellung stehen, lässt er von ihnen ab.",
+      "see": "Night attack on a camp, tents thrown over; at first light red ranks on a steep hill",
+      "facts": [
+        "polybius-hannibal-turns-on-his-pursuers"
+      ]
+    },
+    {
+      "id": "ende-regium",
+      "text": "Nach Capua kehrt er nicht zurück. Er zieht durch ganz Süditalien und taucht so unerwartet vor der Stadt Regium auf, dass er sie um ein Haar erobert. Doch auch dort bleibt ihm nur, wen er draußen auf dem Land gefangen nimmt.",
+      "see": "The banner crosses the whole of southern Italy to the strait; a town gate shuts just in time",
+      "facts": [
+        "polybius-regium-almost-taken",
+        "livy-garrison-accuses-hannibal"
+      ]
+    },
+    {
+      "id": "ende-sprichwort",
+      "text": "Für den Marsch auf Rom war es wohl fünf oder sechs Jahre zu spät. Aber den Schrecken vergessen die Römer nie, und ein Ruf aus diesen Tagen wird bei ihnen zum Sprichwort: Hannibal vor den Toren.",
+      "see": "The walls of Rome, the field before them empty; an old woman, a child, a hand pointing at the gate",
+      "facts": [
+        "hoyos-march-on-rome-too-late",
+        "hoyos-the-cry-hannibal-at-the-gates"
+      ]
+    },
+    {
+      "id": "ende-capua",
+      "text": "In Capua sehen sie zuerst, dass Fulvius zurück ist. Dann wundern sie sich, dass Hannibal nicht zurückkommt, und schließlich hören sie aus Gesprächen, dass er sie aufgegeben hat. Die Offiziere seiner eigenen Besatzung schreiben ihm einen zornigen Brief. Die Römer, heißt es darin, sind treuere Feinde, als die Karthager Freunde sind.",
+      "see": "Capua's wall; Fulvius' banner comes back into the ring, the road behind it stays empty",
+      "facts": [
+        "livy-garrison-accuses-hannibal"
+      ]
+    },
+    {
+      "id": "ende-gnade",
+      "text": "Währenddessen machen die Römer ein Angebot. Wer bis zu einem bestimmten Tag herüberkommt, dem soll nichts geschehen. Aber niemand kommt. Die Leute von Capua haben sich zu viel zuschulden kommen lassen, um noch an Gnade zu glauben, und der Ring um ihre Stadt ist so fest wie zuvor.",
+      "see": "A Roman herald before the gate; the gate stays shut",
+      "facts": [
+        "livy-garrison-accuses-hannibal"
+      ]
+    }
+  ]
+}

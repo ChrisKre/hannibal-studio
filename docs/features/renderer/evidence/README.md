@@ -2,6 +2,8 @@
 
 Tests run on 27 December 2026 in the cloud container, without a graphics card. The measurements are older; each says when and where.
 
+**The scenes named `rhone-uebergang…` on this page are deleted** (30 December 2026, the film is told in two new ones). To make a picture again, take them from git at `af27255f`.
+
 | What must hold | Shown by | Result |
 |---|---|---|
 | The same second gives the same bytes, twice and in two runs | `tests/blocks.test.ts` in headless Chrome | ✔ |
@@ -74,8 +76,8 @@ Measured on 25 December, on the painted look that is gone: one map tile took 690
 
 ```
 node --test tests/blocks.test.ts                                    # half a minute, needs Chrome
-npm run scene -- stills rhone-uebergang-nah                          # needs the built stage
-npm run film -- rhone-uebergang-b --from 118 --to 120 --size 3840x2160 # needs the built stages
+npm run scene -- stills rhone-am-fluss                          # needs the built stage
+npm run film -- rhone-uebergang-d --from 118 --to 120 --size 3840x2160 # needs the built stages
 ```
 
 Make it again when `src/web/blocks.ts`, `src/scene/blocks.ts`, `src/scene/block-ground.ts` or `finish` in `data/block-style.json` changes. The trial: `scratch/block-trial/` and its [private page](https://claude.ai/artifact/NBR2vQjkKMiFdEC9EbzGsD).

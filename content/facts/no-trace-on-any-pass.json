@@ -1,0 +1,16 @@
+{
+  "claim": "Lazenby wrote in 1998 that no elephant bones had been found on an Alpine pass, with a Carthaginian coin of 218 BC beside them, to prove which pass Hannibal used",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "bainbridge-cracolici-tall-talks-2026-p152",
+      "words": "So far no elephant bones have been found on an Alpine pass, with a Punic coin of 218 B.C. conveniently to hand, to prove at long last which pass Hannibal used"
+    }
+  ],
+  "hook": "No bone and no coin has settled it",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "06316394ac5cc4c43158db75025304aa58860932f41a114b8838a4a65c1b44c8"
+  }
+}

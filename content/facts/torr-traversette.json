@@ -1,0 +1,30 @@
+{
+  "claim": "Torr thought it most likely, without claiming certainty, that Hannibal left the Durance, went up the valley of the Guil and crossed by the Col de la Traversette; of the southern passes only this one, he says, has a wide view of the plain of the Po",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "torr-hannibal-crosses-the-alps-71",
+      "words": "no certainty can be attained, but I think the balance of probability inclines to some such route as I suggest"
+    },
+    {
+      "source": "torr-hannibal-crosses-the-alps-30",
+      "words": "gone up the Guil valley to Abriès and across the Col de la Traversette to Saluzzo"
+    },
+    {
+      "source": "torr-hannibal-crosses-the-alps-69",
+      "words": "There is such a view from the Col de la Traversette, but not from the summit of the Mont Genèvre pass or from the Col d’Argentière; or in fact from any other pass southward of the Little Mont Cenis and the adjacent Col du Clapier"
+    },
+    {
+      "source": "torr-hannibal-crosses-the-alps-71",
+      "words": "Leaving the Durance at Mont Dauphin, he went up the valley of the Guil"
+    }
+  ],
+  "hook": "One scholar looks for the pass by its view",
+  "status": "compared",
+  "disputed_by": [
+    "perrin-clapier-view-and-camp"
+  ],
+  "compared": {
+    "hash": "d912256d5181aa5de482a031154d019ec304c7180585fd6d7b8de179e390cafd"
+  }
+}

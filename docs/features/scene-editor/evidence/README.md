@@ -2,6 +2,8 @@
 
 The tests exist for each part. **What is missing is the proof that counts: the owner has not corrected a real scene with it.** An agent has, [on a copy](#one-real-scene-corrected-by-an-agent). No session has reached the repository, and `content/corrections/` holds no correction made by hand.
 
+**The scenes named `rhone-uebergang…` on this page are deleted** (30 December 2026, the film is told in two new ones). To make a picture again, take them from git at `af27255f`.
+
 | What must hold | Shown by | Result |
 |---|---|---|
 | A still from the editor is the film's still, byte for byte | `tests/studio.test.ts` | ✔ |

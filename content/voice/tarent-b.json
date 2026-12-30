@@ -1,0 +1,241 @@
+{
+  "script": "tarent-b",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats tarent-b, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/tarent-b/ (outside git).",
+  "beats": [
+    {
+      "id": "auftakt-pfiff",
+      "text": "Es ist Nacht, als vor der Stadtmauer von Tarent jemand pfeift. Der Wächter im Torturm kennt dieses Zeichen. Draußen steht Philemenus, ein leidenschaftlicher Jäger aus der Stadt, und er bringt heute etwas besonders Schweres. Der Wächter geht hinunter und schließt die kleine Pforte auf.",
+      "spoken": "Es ist Nacht, als vor der Stadtmauer von Tarent jemand pfeift. Der Wächter im Torturm kennt dieses Zeichen. Draußen steht Philemenus, ein leidenschaftlicher Jäger aus der Stadt, und er bringt heute etwas besonders Schweres. Der Wächter geht hinunter und schließt die kleine Pforte auf.",
+      "seconds": 14.198
+    },
+    {
+      "id": "auftakt-eber",
+      "text": "Vier Männer tragen auf einer Bahre einen toten Eber herein. Der Wächter beugt sich über das Tier und betastet es. Bisher hat er von der Beute immer seinen Teil bekommen. In diesem Augenblick stechen die Jäger ihn nieder. Wer hinter ihnen draußen vor der Pforte wartet, erfährt er nicht mehr.",
+      "spoken": "Vier Männer tragen auf einer Bahre einen toten Eber herein. Der Wächter beugt sich über das Tier und betastet es. Bisher hat er von der Beute immer seinen Teil bekommen. In diesem Augenblick stechen die Jäger ihn nieder. Wer hinter ihnen draußen vor der Pforte wartet, erfährt er nicht mehr.",
+      "seconds": 14.009
+    },
+    {
+      "id": "titel",
+      "text": "Folge vierzehn: Tarent bei Nacht.",
+      "spoken": "Folge vierzehn: Tarent bei Nacht.",
+      "seconds": 2.071
+    },
+    {
+      "id": "hafen-warum",
+      "text": "Hannibal braucht eine Stadt mit einem Hafen, damit ihm Verstärkung über das Meer kommen kann. In Neapel und in Cumae ist er gescheitert, doch es gibt noch Tarent. Die Stadt ist reich und berühmt, und ihr Hafen liegt Makedonien gegenüber. Wenn König Philipp doch noch nach Italien kommt, dann soll er hier landen.",
+      "spoken": "Hannibal braucht eine Stadt mit einem Hafen, damit ihm Verstärkung über das Meer kommen kann. In Neapel und in Cumae ist er gescheitert, doch es gibt noch Tarent. Die Stadt ist reich und berühmt, und ihr Hafen liegt Makedonien gegenüber. Wenn König Philipp doch noch nach Italien kommt, dann soll er hier landen.",
+      "seconds": 15.742
+    },
+    {
+      "id": "hafen-fuenf",
+      "text": "Im Jahr 214 vor Christus kommen fünf junge Adlige aus Tarent zu ihm. Er hatte sie am Trasimenischen See und bei Cannae gefangen genommen und freundlich nach Hause geschickt, und nun wollen sie sich erkenntlich zeigen. Ein großer Teil der Jugend sei für ihn, versichern sie, und das Volk folge der Jugend. Sobald man von der Mauer aus seine Fahnen sehe, werde Tarent sich ergeben.",
+      "spoken": "Im Jahr 214 vor Christus kommen fünf junge Adlige aus Tarent zu ihm. Er hatte sie am Trasimenischen See und bei Cannae gefangen genommen und freundlich nach Hause geschickt, und nun wollen sie sich erkenntlich zeigen. Ein großer Teil der Jugend sei für ihn, versichern sie, und das Volk folge der Jugend. Sobald man von der Mauer aus seine Fahnen sehe, werde Tarent sich ergeben.",
+      "seconds": 20.052
+    },
+    {
+      "id": "hafen-vergeblich",
+      "text": "Hannibal marschiert hin und verbietet seinen Leuten, dort auch nur einen Halm anzurühren. Aber drei Tage vor ihm ist ein römischer Offizier eingetroffen. Er hat die jungen Männer der Stadt bewaffnet und lässt die Tore Tag und Nacht bewachen. Niemand kommt heraus, und kein Bote bringt eine Nachricht. Nach ein paar Tagen zieht Hannibal ab, ohne etwas zu zerstören, denn aufgegeben hat er Tarent nicht.",
+      "spoken": "Hannibal marschiert hin und verbietet seinen Leuten, dort auch nur einen Halm anzurühren. Aber drei Tage vor ihm ist ein römischer Offizier eingetroffen. Er hat die jungen Männer der Stadt bewaffnet und lässt die Tore Tag und Nacht bewachen. Niemand kommt heraus, und kein Bote bringt eine Nachricht. Nach ein paar Tagen zieht Hannibal ab, ohne etwas zu zerstören, denn aufgegeben hat er Tarent nicht.",
+      "seconds": 19.844
+    },
+    {
+      "id": "benevent-versprechen",
+      "text": "Im selben Jahr verliert er ein ganzes Heer, ohne dabei zu sein. Hanno, einer seiner Feldherren, trifft bei Benevent auf Gracchus. In dessen Legionen dienen Sklaven, die sich freiwillig gemeldet haben und nun schon im zweiten Jahr auf ihre Freiheit warten. Vor der Schlacht verspricht Gracchus jedem die Freiheit, der ihm den Kopf eines Feindes bringt.",
+      "spoken": "Im selben Jahr verliert er ein ganzes Heer, ohne dabei zu sein. Hanno, einer seiner Feldherren, trifft bei Benevent auf Gracchus. In dessen Legionen dienen Sklaven, die sich freiwillig gemeldet haben und nun schon im zweiten Jahr auf ihre Freiheit warten. Vor der Schlacht verspricht Gracchus jedem die Freiheit, der ihm den Kopf eines Feindes bringt.",
+      "seconds": 17.486
+    },
+    {
+      "id": "benevent-koepfe",
+      "text": "Dieses Versprechen bremst seine eigenen Leute. Die Tapfersten töten einen Gegner und bleiben dann mitten im Gedränge stehen, um ihm den Kopf abzuschneiden. Danach tragen sie ihn in der rechten Hand, in die das Schwert gehört, und deshalb befiehlt Gracchus, die Köpfe wegzuwerfen. Als auch das noch nicht reicht, ruft er ihnen zu, dass keiner von ihnen frei wird, wenn der Feind heute nicht geschlagen ist.",
+      "spoken": "Dieses Versprechen bremst seine eigenen Leute. Die Tapfersten töten einen Gegner und bleiben dann mitten im Gedränge stehen, um ihm den Kopf abzuschneiden. Danach tragen sie ihn in der rechten Hand, in die das Schwert gehört, und deshalb befiehlt Gracchus, die Köpfe wegzuwerfen. Als auch das noch nicht reicht, ruft er ihnen zu, dass keiner von ihnen frei wird, wenn der Feind heute nicht geschlagen ist.",
+      "seconds": 18.845
+    },
+    {
+      "id": "benevent-sieg",
+      "text": "Darauf stürmen sie mit solcher Gewalt los, dass Hannos Linie zerbricht, und dringen zusammen mit den Fliehenden in sein Lager ein, bis von achtzehntausend Mann nicht einmal zweitausend übrig sind. Gracchus lässt seine Sklaven frei, und Hannibal hat ein Heer weniger. Er kann eben immer nur an einem Ort sein.",
+      "spoken": "Darauf stürmen sie mit solcher Gewalt los, dass Hannos Linie zerbricht, und dringen zusammen mit den Fliehenden in sein Lager ein, bis von achtzehntausend Mann nicht einmal zweitausend übrig sind. Gracchus lässt seine Sklaven frei, und Hannibal hat ein Heer weniger. Er kann eben immer nur an einem Ort sein.",
+      "seconds": 14.373
+    },
+    {
+      "id": "geiseln",
+      "text": "Dass Tarent abfallen könnte, fürchtet man in Rom schon lange, wo Geiseln aus Tarent und aus Thurii festgehalten werden. Ein Mann aus Tarent namens Phileas besticht zwei Wächter und führt die Geiseln in der Nacht aus Rom hinaus, doch unterwegs holt man sie ein. Zur Strafe werden alle ausgepeitscht und von einem Felsen gestürzt.",
+      "spoken": "Dass Tarent abfallen könnte, fürchtet man in Rom schon lange, wo Geiseln aus Tarent und aus Thurii festgehalten werden. Ein Mann aus Tarent namens Phileas besticht zwei Wächter und führt die Geiseln in der Nacht aus Rom hinaus, doch unterwegs holt man sie ein. Zur Strafe werden alle ausgepeitscht und von einem Felsen gestürzt.",
+      "seconds": 16.642
+    },
+    {
+      "id": "schwur",
+      "text": "In Tarent packt die Menschen der Zorn, und manche haben unter den Toten einen Verwandten oder einen Freund. Etwa dreizehn junge Adlige verschwören sich, und an ihrer Spitze stehen Nikon und Philemenus, der Mann mit dem Eber. Weil sie zuerst mit Hannibal sprechen wollen, verlassen sie eines Nachts die Stadt, angeblich zur Jagd, und gehen zu seinem Lager.",
+      "spoken": "In Tarent packt die Menschen der Zorn, und manche haben unter den Toten einen Verwandten oder einen Freund. Etwa dreizehn junge Adlige verschwören sich, und an ihrer Spitze stehen Nikon und Philemenus, der Mann mit dem Eber. Weil sie zuerst mit Hannibal sprechen wollen, verlassen sie eines Nachts die Stadt, angeblich zur Jagd, und gehen zu seinem Lager.",
+      "seconds": 17.078
+    },
+    {
+      "id": "lager-verhaftet",
+      "text": "Noch vor Tagesanbruch verstecken sich die anderen in einem Wald an der Straße, und nur Nikon und Philemenus gehen weiter. Die Wachen packen sie, doch wer sie sind und woher sie kommen, sagen sie nicht. Sie verlangen nur, mit dem Feldherrn zu sprechen, und als sie vor ihm stehen, bitten sie darum, mit ihm allein zu sein.",
+      "spoken": "Noch vor Tagesanbruch verstecken sich die anderen in einem Wald an der Straße, und nur Nikon und Philemenus gehen weiter. Die Wachen packen sie, doch wer sie sind und woher sie kommen, sagen sie nicht. Sie verlangen nur, mit dem Feldherrn zu sprechen, und als sie vor ihm stehen, bitten sie darum, mit ihm allein zu sein.",
+      "seconds": 15.404
+    },
+    {
+      "id": "lager-rinder",
+      "text": "Hannibal lobt sie und bittet sie, bald wiederzukommen, denn erst will er prüfen, ob ihre Geschichte stimmt. Auf dem Rückweg, sagt er, sollen sie die ersten Rinder mitnehmen, die am Morgen auf die Weide getrieben werden, und keiner werde sie daran hindern. In Tarent sieht das nach einem gelungenen Raubzug aus. Die jungen Männer verkaufen einen Teil der Beute, geben mit dem Rest ein Festessen, und man glaubt ihnen.",
+      "spoken": "Hannibal lobt sie und bittet sie, bald wiederzukommen, denn erst will er prüfen, ob ihre Geschichte stimmt. Auf dem Rückweg, sagt er, sollen sie die ersten Rinder mitnehmen, die am Morgen auf die Weide getrieben werden, und keiner werde sie daran hindern. In Tarent sieht das nach einem gelungenen Raubzug aus. Die jungen Männer verkaufen einen Teil der Beute, geben mit dem Rest ein Festessen, und man glaubt ihnen.",
+      "seconds": 19.346
+    },
+    {
+      "id": "vertrag",
+      "text": "Beim nächsten Treffen werden sie sich einig. Tarent soll frei sein und nach eigenen Gesetzen leben, und an Karthago muss es nichts zahlen. Nur die Häuser der Römer darf Hannibal plündern. Nun braucht er noch einen Weg durch die Mauer, und den soll Philemenus ihm öffnen.",
+      "spoken": "Beim nächsten Treffen werden sie sich einig. Tarent soll frei sein und nach eigenen Gesetzen leben, und an Karthago muss es nichts zahlen. Nur die Häuser der Römer darf Hannibal plündern. Nun braucht er noch einen Weg durch die Mauer, und den soll Philemenus ihm öffnen.",
+      "seconds": 13.772
+    },
+    {
+      "id": "jagd",
+      "text": "Philemenus gilt als ein Mann, der nichts im Kopf hat außer der Jagd. Immer wieder zieht er in der Nacht hinaus, weil er am Tag angeblich die Feinde fürchtet. Nie kommt er mit leeren Händen zurück. Einen Teil des Wildes fängt er selbst, und einen Teil bekommt er von Hannibal. Die Beute teilt er mit dem römischen Kommandanten und mit den Wächtern am Tor, und bald genügt ein Pfiff, damit sie ihm öffnen.",
+      "spoken": "Philemenus gilt als ein Mann, der nichts im Kopf hat außer der Jagd. Immer wieder zieht er in der Nacht hinaus, weil er am Tag angeblich die Feinde fürchtet. Nie kommt er mit leeren Händen zurück. Einen Teil des Wildes fängt er selbst, und einen Teil bekommt er von Hannibal. Die Beute teilt er mit dem römischen Kommandanten und mit den Wächtern am Tor, und bald genügt ein Pfiff, damit sie ihm öffnen.",
+      "seconds": 19.664
+    },
+    {
+      "id": "krank",
+      "text": "Hannibal lagert drei Tagesmärsche entfernt und bewegt sich nicht. Damit die Römer keinen Verdacht schöpfen, lässt er verbreiten, er sei krank, und sie gewöhnen sich daran. In der Stadt suchen die Verschwörer inzwischen einen Tag aus, an dem der römische Kommandant schon früh mit seinen Freunden feiern will.",
+      "spoken": "Hannibal lagert drei Tagesmärsche entfernt und bewegt sich nicht. Damit die Römer keinen Verdacht schöpfen, lässt er verbreiten, er sei krank, und sie gewöhnen sich daran. In der Stadt suchen die Verschwörer inzwischen einen Tag aus, an dem der römische Kommandant schon früh mit seinen Freunden feiern will.",
+      "seconds": 14.694
+    },
+    {
+      "id": "marsch-auswahl",
+      "text": "Als es so weit ist, bricht Hannibal vor Tagesanbruch mit zehntausend Mann auf, den schnellsten und mutigsten, die er hat. In Tarent darf niemand erfahren, dass er kommt. Achtzig numidische Reiter schwärmen weit vor ihnen aus und fangen jeden ab, dem sie begegnen. Entkommt ihnen doch einer, dann soll er in der Stadt nur von ein paar plündernden Numidiern erzählen.",
+      "spoken": "Als es so weit ist, bricht Hannibal vor Tagesanbruch mit zehntausend Mann auf, den schnellsten und mutigsten, die er hat. In Tarent darf niemand erfahren, dass er kommt. Achtzig numidische Reiter schwärmen weit vor ihnen aus und fangen jeden ab, dem sie begegnen. Entkommt ihnen doch einer, dann soll er in der Stadt nur von ein paar plündernden Numidiern erzählen.",
+      "seconds": 17.383
+    },
+    {
+      "id": "marsch-schlucht",
+      "text": "Unterwegs lässt er in einer Schlucht halten, tief unten an einem Fluss, wo sie keiner sehen kann. Er ruft seine Offiziere zusammen, sagt ihnen aber nicht, wohin es geht. Auf sie warte der größte Preis, um den sie je gekämpft haben. Als es dunkel ist, marschieren sie weiter.",
+      "spoken": "Unterwegs lässt er in einer Schlucht halten, tief unten an einem Fluss, wo sie keiner sehen kann. Er ruft seine Offiziere zusammen, sagt ihnen aber nicht, wohin es geht. Auf sie warte der größte Preis, um den sie je gekämpft haben. Als es dunkel ist, marschieren sie weiter.",
+      "seconds": 14.007
+    },
+    {
+      "id": "fest-nachricht",
+      "text": "In Tarent ist das Gelage in vollem Gange, als gegen Sonnenuntergang die Meldung kommt, dass Numidier durch das Land streifen. Der Kommandant denkt an Plünderer, wie er es soll. Er befiehlt, dass die Hälfte der Reiter gegen sie ausrücken soll, und denkt sich weiter nichts dabei. Von zehntausend Mann in einer Schlucht hat ihm keiner etwas gesagt.",
+      "spoken": "In Tarent ist das Gelage in vollem Gange, als gegen Sonnenuntergang die Meldung kommt, dass Numidier durch das Land streifen. Der Kommandant denkt an Plünderer, wie er es soll. Er befiehlt, dass die Hälfte der Reiter gegen sie ausrücken soll, und denkt sich weiter nichts dabei. Von zehntausend Mann in einer Schlucht hat ihm keiner etwas gesagt.",
+      "seconds": 16.411
+    },
+    {
+      "id": "fest-heimweg",
+      "text": "Auf dem Heimweg begegnen ihm junge Leute, die offenbar auch gefeiert haben. Sie torkeln und lachen, er lacht mit, und sie begleiten ihn sogar bis vor seine Tür. Vergnügt und ohne jede Sorge legt er sich ins Bett. Die jungen Leute sind die Verschwörer, die ihren Rausch nur gespielt haben, und nun verteilen sie sich um den Marktplatz und um sein Haus. Wenn jemand etwas bemerkt, dann geht die Meldung zuerst hierher.",
+      "spoken": "Auf dem Heimweg begegnen ihm junge Leute, die offenbar auch gefeiert haben. Sie torkeln und lachen, er lacht mit, und sie begleiten ihn sogar bis vor seine Tür. Vergnügt und ohne jede Sorge legt er sich ins Bett. Die jungen Leute sind die Verschwörer, die ihren Rausch nur gespielt haben, und nun verteilen sie sich um den Marktplatz und um sein Haus. Wenn jemand etwas bemerkt, dann geht die Meldung zuerst hierher.",
+      "seconds": 20.698
+    },
+    {
+      "id": "feuer-zeichen",
+      "text": "Dann gehen junge Verschwörer in den Osten der Stadt, zu den Gräbern innerhalb der Mauer. Es sind viele, weil man in Tarent einem alten Orakel folgt und die Toten innerhalb der Stadt begräbt. Zwischen den Steinen warten sie und schauen hinaus. Dann leuchtet draußen auf einem Grab ein Feuer auf. Sie zünden ihr eigenes an, und das Feuer da draußen geht wieder aus. Hannibal ist da.",
+      "spoken": "Dann gehen junge Verschwörer in den Osten der Stadt, zu den Gräbern innerhalb der Mauer. Es sind viele, weil man in Tarent einem alten Orakel folgt und die Toten innerhalb der Stadt begräbt. Zwischen den Steinen warten sie und schauen hinaus. Dann leuchtet draußen auf einem Grab ein Feuer auf. Sie zünden ihr eigenes an, und das Feuer da draußen geht wieder aus. Hannibal ist da.",
+      "seconds": 20.003
+    },
+    {
+      "id": "feuer-tor",
+      "text": "Jetzt laufen sie zum Tor. Bis Hannibal dort ankommt, müssen die Wächter tot sein, und er marschiert schon langsam heran. Sie überwältigen die Wachen und schlagen die Riegel durch. Als die Torflügel aufschwingen, ist Hannibal gerade zur Stelle und muss nicht einmal anhalten.",
+      "spoken": "Jetzt laufen sie zum Tor. Bis Hannibal dort ankommt, müssen die Wächter tot sein, und er marschiert schon langsam heran. Sie überwältigen die Wachen und schlagen die Riegel durch. Als die Torflügel aufschwingen, ist Hannibal gerade zur Stelle und muss nicht einmal anhalten.",
+      "seconds": 13.666
+    },
+    {
+      "id": "eber-tor",
+      "text": "Währenddessen steht Philemenus vor einem anderen Tor in der Nähe und pfeift. Hannibal verlässt sich nicht gern auf einen einzigen Weg, darum hat er ihm außer dem Eber noch tausend Libyer mitgegeben. Sie sind es, die der Wächter nicht mehr gesehen hat. Dreißig von ihnen schlüpfen durch die Pforte und machen das große Tor auf. Wenig später treffen beide Züge am Marktplatz zusammen.",
+      "spoken": "Währenddessen steht Philemenus vor einem anderen Tor in der Nähe und pfeift. Hannibal verlässt sich nicht gern auf einen einzigen Weg, darum hat er ihm außer dem Eber noch tausend Libyer mitgegeben. Sie sind es, die der Wächter nicht mehr gesehen hat. Dreißig von ihnen schlüpfen durch die Pforte und machen das große Tor auf. Wenig später treffen beide Züge am Marktplatz zusammen.",
+      "seconds": 19.077
+    },
+    {
+      "id": "gassen-trompete",
+      "text": "Hannibal schickt drei Trupps Gallier in die Straßen, die zum Markt führen. Jeder Römer soll getötet werden und kein Tarentiner. Damit die Römer auch wirklich herauskommen, haben die Verschwörer römische Trompeten besorgt. Aus dem Theater bläst es Alarm. Die Soldaten greifen zu den Waffen und laufen wie gewohnt zur Burg, ungeordnet und in kleinen Gruppen, und so laufen viele von ihnen dem Feind genau in die Schwerter.",
+      "spoken": "Hannibal schickt drei Trupps Gallier in die Straßen, die zum Markt führen. Jeder Römer soll getötet werden und kein Tarentiner. Damit die Römer auch wirklich herauskommen, haben die Verschwörer römische Trompeten besorgt. Aus dem Theater bläst es Alarm. Die Soldaten greifen zu den Waffen und laufen wie gewohnt zur Burg, ungeordnet und in kleinen Gruppen, und so laufen viele von ihnen dem Feind genau in die Schwerter.",
+      "seconds": 20.507
+    },
+    {
+      "id": "gassen-boot",
+      "text": "Auch der Kommandant wacht auf. Er ist zu betrunken, um noch irgendetwas zu befehlen, und das weiß er selbst. Mit seinen Dienern rennt er zum Hafen, springt in ein Boot und rettet sich in die Burg. Dort, direkt an der Hafeneinfahrt, sammeln sich die Römer, die noch leben.",
+      "spoken": "Auch der Kommandant wacht auf. Er ist zu betrunken, um noch irgendetwas zu befehlen, und das weiß er selbst. Mit seinen Dienern rennt er zum Hafen, springt in ein Boot und rettet sich in die Burg. Dort, direkt an der Hafeneinfahrt, sammeln sich die Römer, die noch leben.",
+      "seconds": 13.381
+    },
+    {
+      "id": "morgen",
+      "text": "Als es hell wird, trauen sich die Tarentiner noch nicht aus dem Haus. Die Trompeten waren römisch, geplündert hat keiner, also denken sie, es sei eine Sache unter Römern gewesen. Dann sehen sie die Toten auf der Straße und Gallier, die ihnen die Rüstungen ausziehen. Hannibal ruft sie auf den Marktplatz, und sie jubeln ihm zu, vor allem aus Erleichterung.",
+      "spoken": "Als es hell wird, trauen sich die Tarentiner noch nicht aus dem Haus. Die Trompeten waren römisch, geplündert hat keiner, also denken sie, es sei eine Sache unter Römern gewesen. Dann sehen sie die Toten auf der Straße und Gallier, die ihnen die Rüstungen ausziehen. Hannibal ruft sie auf den Marktplatz, und sie jubeln ihm zu, vor allem aus Erleichterung.",
+      "seconds": 17.651
+    },
+    {
+      "id": "inschrift",
+      "text": "Er schickt sie nach Hause, und jeder soll an seine Tür schreiben, dass hier ein Tarentiner wohnt. Wer das an ein Haus schreibt, in dem ein Römer lebt, der wird mit dem Tod bestraft. Danach gehen seine Männer durch die Straßen und plündern jedes Haus, an dem nichts steht.",
+      "spoken": "Er schickt sie nach Hause, und jeder soll an seine Tür schreiben, dass hier ein Tarentiner wohnt. Wer das an ein Haus schreibt, in dem ein Römer lebt, der wird mit dem Tod bestraft. Danach gehen seine Männer durch die Straßen und plündern jedes Haus, an dem nichts steht.",
+      "seconds": 12.674
+    },
+    {
+      "id": "burg-falle",
+      "text": "Die Stadt Tarent gehört jetzt Hannibal. Nur die Burg fehlt ihm noch. Er beginnt eine Befestigung zwischen der Stadt und der Burg und wartet darauf, dass die Römer ihn dabei stören. Als sie herausstürmen, lässt er seine Leute ein Stück zurückweichen, bis die meisten Gegner über ihren eigenen Graben gekommen sind. Dann gibt er das Zeichen, und die Römer stürzen auf der Flucht in den Graben zurück.",
+      "spoken": "Die Stadt Tarent gehört jetzt Hannibal. Nur die Burg fehlt ihm noch. Er beginnt eine Befestigung zwischen der Stadt und der Burg und wartet darauf, dass die Römer ihn dabei stören. Als sie herausstürmen, lässt er seine Leute ein Stück zurückweichen, bis die meisten Gegner über ihren eigenen Graben gekommen sind. Dann gibt er das Zeichen, und die Römer stürzen auf der Flucht in den Graben zurück.",
+      "seconds": 19.48
+    },
+    {
+      "id": "burg-maschinen",
+      "text": "Er lässt Belagerungsmaschinen bauen. Doch über das Meer bekommen die Römer Verstärkung, und mit ihr brechen sie nachts aus und zerstören alles. Weil ihre Burg die Einfahrt des Hafens beherrscht, kommt für sie immer neuer Nachschub, während die Schiffe der Stadt im inneren Hafen gefangen liegen und eher den Belagerern der Hunger droht.",
+      "spoken": "Er lässt Belagerungsmaschinen bauen. Doch über das Meer bekommen die Römer Verstärkung, und mit ihr brechen sie nachts aus und zerstören alles. Weil ihre Burg die Einfahrt des Hafens beherrscht, kommt für sie immer neuer Nachschub, während die Schiffe der Stadt im inneren Hafen gefangen liegen und eher den Belagerern der Hunger droht.",
+      "seconds": 15.801
+    },
+    {
+      "id": "burg-schiffe",
+      "text": "Die Tarentiner sehen keinen Ausweg, solange aus Karthago keine Flotte kommt. Hannibal sagt ihnen, dass es auch ohne Karthago geht. Vom Hafen führt eine Straße durch die Stadt bis zum offenen Meer. Er lässt Wagen zusammenbinden und die Schiffe darauf heben. Und so rollt eine Kriegsflotte durch Tarent, gezogen von Menschen und Tieren.",
+      "spoken": "Die Tarentiner sehen keinen Ausweg, solange aus Karthago keine Flotte kommt. Hannibal sagt ihnen, dass es auch ohne Karthago geht. Vom Hafen führt eine Straße durch die Stadt bis zum offenen Meer. Er lässt Wagen zusammenbinden und die Schiffe darauf heben. Und so rollt eine Kriegsflotte durch Tarent, gezogen von Menschen und Tieren.",
+      "seconds": 17.303
+    },
+    {
+      "id": "burg-bilanz",
+      "text": "Wenige Tage später liegen die Schiffe vor der Burg und schneiden ihr die Zufuhr ab. Hannibal hat nun die Stadt am Meer, die er so dringend haben wollte. Aber über der Hafeneinfahrt sitzen immer noch die Römer, und an ihnen müsste jede Flotte aus Makedonien vorbei.",
+      "spoken": "Wenige Tage später liegen die Schiffe vor der Burg und schneiden ihr die Zufuhr ab. Hannibal hat nun die Stadt am Meer, die er so dringend haben wollte. Aber über der Hafeneinfahrt sitzen immer noch die Römer, und an ihnen müsste jede Flotte aus Makedonien vorbei.",
+      "seconds": 12.706
+    },
+    {
+      "id": "capua-hunger",
+      "text": "Während er in Tarent beschäftigt ist, wächst die Gefahr für seine Verbündeten in Capua. Sie hungern, weil die römischen Heere niemanden haben säen lassen. Hanno bringt Getreide in ein Lager bei Benevent und fordert die Capuaner auf, jeden Wagen zu schicken, den sie auftreiben können. Es kommen etwas mehr als vierhundert. Nicht einmal der Hunger, soll Hanno geschimpft haben, bringt diese Leute auf die Beine.",
+      "spoken": "Während er in Tarent beschäftigt ist, wächst die Gefahr für seine Verbündeten in Capua. Sie hungern, weil die römischen Heere niemanden haben säen lassen. Hanno bringt Getreide in ein Lager bei Benevent und fordert die Capuaner auf, jeden Wagen zu schicken, den sie auftreiben können. Es kommen etwas mehr als vierhundert. Nicht einmal der Hunger, soll Hanno geschimpft haben, bringt diese Leute auf die Beine.",
+      "seconds": 19.544
+    },
+    {
+      "id": "capua-lager",
+      "text": "Er setzt einen neuen Tag fest, und bis dahin haben die Römer davon erfahren. Vor Sonnenaufgang greift Konsul Fulvius das Lager an. Es liegt steil am Berg, und er verliert so viele Männer, dass er den Sturm schon abbrechen will. Da wirft der Anführer einer verbündeten Kohorte seine Fahne über den Wall, mitten unter die Feinde, und seine Männer dringen ihr nach. Das Lager fällt, und mit ihm das Getreide für Capua.",
+      "spoken": "Er setzt einen neuen Tag fest, und bis dahin haben die Römer davon erfahren. Vor Sonnenaufgang greift Konsul Fulvius das Lager an. Es liegt steil am Berg, und er verliert so viele Männer, dass er den Sturm schon abbrechen will. Da wirft der Anführer einer verbündeten Kohorte seine Fahne über den Wall, mitten unter die Feinde, und seine Männer dringen ihr nach. Das Lager fällt, und mit ihm das Getreide für Capua.",
+      "seconds": 20.326
+    },
+    {
+      "id": "gracchus-tal",
+      "text": "Danach verliert Rom den Mann, der die Sklaven zu Siegern gemacht hat. Gracchus steht in Lukanien, und ein Einheimischer namens Flavus, sein Gastfreund, lockt ihn mit einer guten Nachricht aus dem Lager. Die abtrünnigen Lukaner wollten zu Rom zurück, behauptet er, aber sie wollten es von Gracchus selbst hören. Mit wenigen Reitern folgt er ihm in ein Tal, und auf den Hängen warten Hannibals Truppen.",
+      "spoken": "Danach verliert Rom den Mann, der die Sklaven zu Siegern gemacht hat. Gracchus steht in Lukanien, und ein Einheimischer namens Flavus, sein Gastfreund, lockt ihn mit einer guten Nachricht aus dem Lager. Die abtrünnigen Lukaner wollten zu Rom zurück, behauptet er, aber sie wollten es von Gracchus selbst hören. Mit wenigen Reitern folgt er ihm in ein Tal, und auf den Hängen warten Hannibals Truppen.",
+      "seconds": 20.22
+    },
+    {
+      "id": "gracchus-tod",
+      "text": "Als die Speere von allen Seiten kommen, springt Gracchus vom Pferd. Weil er keinen Schild mitgenommen hat, wickelt er sich den Mantel um den linken Arm und geht auf den Verräter los, und dabei stirbt er. Andere erzählen, dass man ihn beim Baden an einem Fluss überraschte.",
+      "spoken": "Als die Speere von allen Seiten kommen, springt Gracchus vom Pferd. Weil er keinen Schild mitgenommen hat, wickelt er sich den Mantel um den linken Arm und geht auf den Verräter los, und dabei stirbt er. Andere erzählen, dass man ihn beim Baden an einem Fluss überraschte.",
+      "seconds": 13.08
+    },
+    {
+      "id": "gracchus-feuer",
+      "text": "Hannibal, so heißt es meistens, lässt dem toten Feind vor dem eigenen Lager einen Scheiterhaufen errichten. Sein ganzes Heer zieht in Waffen daran vorbei, und er selbst erweist ihm jede Ehre. Die Männer, die Gracchus befreit hat, verlassen ihre Fahnen, als hätte sein Tod sie aus dem Dienst entlassen. Rom muss sie in den Dörfern und Marktflecken suchen lassen.",
+      "spoken": "Hannibal, so heißt es meistens, lässt dem toten Feind vor dem eigenen Lager einen Scheiterhaufen errichten. Sein ganzes Heer zieht in Waffen daran vorbei, und er selbst erweist ihm jede Ehre. Die Männer, die Gracchus befreit hat, verlassen ihre Fahnen, als hätte sein Tod sie aus dem Dienst entlassen. Rom muss sie in den Dörfern und Marktflecken suchen lassen.",
+      "seconds": 17.868
+    },
+    {
+      "id": "ende-capua",
+      "text": "Dann schließen drei römische Heere einen Ring aus Graben und Wall um Capua. Gerade noch rechtzeitig schlagen sich Boten zu Hannibal durch und flehen ihn an, die Stadt nicht aufzugeben. Er antwortet stolz, die Konsuln würden seine Ankunft nicht aushalten. Die Boten kommen kaum noch hinein, so weit ist der Ring schon geschlossen.",
+      "spoken": "Dann schließen drei römische Heere einen Ring aus Graben und Wall um Capua. Gerade noch rechtzeitig schlagen sich Boten zu Hannibal durch und flehen ihn an, die Stadt nicht aufzugeben. Er antwortet stolz, die Konsuln würden seine Ankunft nicht aushalten. Die Boten kommen kaum noch hinein, so weit ist der Ring schon geschlossen.",
+      "seconds": 16.227
+    },
+    {
+      "id": "ende-spanien",
+      "text": "Italien ist nicht der einzige Schauplatz dieses Krieges. Weit im Westen wollen zwei römische Brüder den Kampf um Spanien endlich zu Ende bringen, Publius und Gnaeus Scipio. Vor ihnen stehen drei feindliche Heere. Im Vertrauen auf zwanzigtausend neue Verbündete teilen die Brüder ihre eigenen Truppen auf. Es wird ihr letzter Feldzug.",
+      "spoken": "Italien ist nicht der einzige Schauplatz dieses Krieges. Weit im Westen wollen zwei römische Brüder den Kampf um Spanien endlich zu Ende bringen, Publius und Gnaeus Scipio. Vor ihnen stehen drei feindliche Heere. Im Vertrauen auf zwanzigtausend neue Verbündete teilen die Brüder ihre eigenen Truppen auf. Es wird ihr letzter Feldzug.",
+      "seconds": 18.604
+    }
+  ]
+}

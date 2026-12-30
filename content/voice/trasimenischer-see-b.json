@@ -1,0 +1,265 @@
+{
+  "script": "trasimenischer-see-b",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats trasimenischer-see-b, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/trasimenischer-see-b/ (outside git).",
+  "beats": [
+    {
+      "id": "auftakt-huegel",
+      "text": "Auf einer Anhöhe am Trasimenischen See stehen etwa sechstausend römische Soldaten im dichten Nebel. Sie haben sich durch die Feinde nach vorn gekämpft, und jetzt hören sie unter sich Schreie und Waffen. Irgendwo dort unten ist ihr Konsul mit dem Rest des Heeres, aber zu sehen ist nichts.",
+      "spoken": "Auf einer Anhöhe am Trasimenischen See stehen etwa sechstausend römische Soldaten im dichten Nebel. Sie haben sich durch die Feinde nach vorn gekämpft, und jetzt hören sie unter sich Schreie und Waffen. Irgendwo dort unten ist ihr Konsul mit dem Rest des Heeres, aber zu sehen ist nichts.",
+      "seconds": 14.653
+    },
+    {
+      "id": "auftakt-sonne",
+      "text": "Dann wird es wärmer, und der Nebel löst sich auf. Jetzt können sie sehen, was geschehen ist.",
+      "spoken": "Dann wird es wärmer, und der Nebel löst sich auf. Jetzt können sie sehen, was geschehen ist.",
+      "seconds": 4.68
+    },
+    {
+      "id": "titel",
+      "text": "Folge sieben: Nebel am Trasimenischen See.",
+      "spoken": "Folge sieben: Nebel am Trasimenischen See.",
+      "seconds": 2.417
+    },
+    {
+      "id": "sumpf-weg",
+      "text": "Im Frühjahr will Hannibal nach Etrurien. Dort sind die Felder reich genug, um sein Heer zu ernähren, und dort bedroht er Rom unmittelbarer als im Norden. Aber der Konsul Gaius Flaminius lagert bereits mit einem Heer in Etrurien, bei der Stadt Arretium, und die bequemen Wege dorthin sind den Römern gut bekannt. Also nimmt Hannibal den kurzen Weg durch die Sümpfe am Arno, die in diesem Jahr noch höher unter Wasser stehen als sonst.",
+      "spoken": "Im Frühjahr will Hannibal nach Etrurien. Dort sind die Felder reich genug, um sein Heer zu ernähren, und dort bedroht er Rom unmittelbarer als im Norden. Aber der Konsul Gaius Flaminius lagert bereits mit einem Heer in Etrurien, bei der Stadt Arretium, und die bequemen Wege dorthin sind den Römern gut bekannt. Also nimmt Hannibal den kurzen Weg durch die Sümpfe am Arno, die in diesem Jahr noch höher unter Wasser stehen als sonst.",
+      "seconds": 21.693
+    },
+    {
+      "id": "sumpf-ordnung",
+      "text": "Vorn gehen seine besten Soldaten, die Libyer und die Iberer, zusammen mit dem Gepäck. Ihnen folgen die Kelten, und am Ende kommen die Reiter und sein Bruder Mago. Er soll dafür sorgen, dass keiner der Kelten umkehrt.",
+      "spoken": "Vorn gehen seine besten Soldaten, die Libyer und die Iberer, zusammen mit dem Gepäck. Ihnen folgen die Kelten, und am Ende kommen die Reiter und sein Bruder Mago. Er soll dafür sorgen, dass keiner der Kelten umkehrt.",
+      "seconds": 11.41
+    },
+    {
+      "id": "sumpf-marsch",
+      "text": "Bei Polybius kommen die Ersten mit einiger Mühe voran, weil vor ihnen noch niemand den Boden zertreten hat. Die Kelten dagegen versinken in tiefem Schlamm, und umkehren können sie nicht, weil hinter ihnen die Reiter kommen. Vier Tage und drei Nächte dauert der Marsch durch das Wasser, und Schlaf ist kaum möglich. Um sich kurz auszuruhen, legen sich die Männer auf ihr Gepäck oder auf die Körper der toten Lasttiere.",
+      "spoken": "Bei Polybius kommen die Ersten mit einiger Mühe voran, weil vor ihnen noch niemand den Boden zertreten hat. Die Kelten dagegen versinken in tiefem Schlamm, und umkehren können sie nicht, weil hinter ihnen die Reiter kommen. Vier Tage und drei Nächte dauert der Marsch durch das Wasser, und Schlaf ist kaum möglich. Um sich kurz auszuruhen, legen sich die Männer auf ihr Gepäck oder auf die Körper der toten Lasttiere.",
+      "seconds": 20.494
+    },
+    {
+      "id": "sumpf-auge",
+      "text": "Hannibal sitzt auf dem einzigen Elefanten, der noch lebt. Seine Augen haben sich entzündet, und die Schmerzen sind schrecklich. Um sie behandeln zu lassen, müsste er anhalten, doch in diesem Sumpf ist das nicht möglich. So verliert er auf einem Auge die Sehkraft.",
+      "spoken": "Hannibal sitzt auf dem einzigen Elefanten, der noch lebt. Seine Augen haben sich entzündet, und die Schmerzen sind schrecklich. Um sie behandeln zu lassen, müsste er anhalten, doch in diesem Sumpf ist das nicht möglich. So verliert er auf einem Auge die Sehkraft.",
+      "seconds": 13.061
+    },
+    {
+      "id": "sumpf-ziel",
+      "text": "Dieser Weg hat ihn viele Männer, viele Tiere und ein Auge gekostet. Aber er ist in Etrurien angekommen, auf einem Weg, mit dem niemand gerechnet hat, und Flaminius ist nicht mehr weit.",
+      "spoken": "Dieser Weg hat ihn viele Männer, viele Tiere und ein Auge gekostet. Aber er ist in Etrurien angekommen, auf einem Weg, mit dem niemand gerechnet hat, und Flaminius ist nicht mehr weit.",
+      "seconds": 8.888
+    },
+    {
+      "id": "konsul-heere",
+      "text": "Rom hat zwei Heere, die ihn aufhalten sollen. Flaminius lagert vor den Mauern von Arretium, und der andere Konsul, Gnaeus Servilius, steht auf der anderen Seite des Gebirges bei Ariminum. Flaminius allein hat deutlich weniger Soldaten als Hannibal. Für die Römer kommt es also darauf an, dass die beiden Heere zusammenfinden, bevor es zur Schlacht kommt.",
+      "spoken": "Rom hat zwei Heere, die ihn aufhalten sollen. Flaminius lagert vor den Mauern von Arretium, und der andere Konsul, Gnaeus Servilius, steht auf der anderen Seite des Gebirges bei Ariminum. Flaminius allein hat deutlich weniger Soldaten als Hannibal. Für die Römer kommt es also darauf an, dass die beiden Heere zusammenfinden, bevor es zur Schlacht kommt.",
+      "seconds": 18.382
+    },
+    {
+      "id": "konsul-rom",
+      "text": "In Rom sind viele Senatoren wütend auf Flaminius. Ein Konsul muss dort zuerst Gelübde ablegen und die Götter befragen, bevor er in den Krieg zieht, und Flaminius ist ohne all das abgereist. Zwei Konsuln habe man gewählt, sagen sie, aber man habe nur einen.",
+      "spoken": "In Rom sind viele Senatoren wütend auf Flaminius. Ein Konsul muss dort zuerst Gelübde ablegen und die Götter befragen, bevor er in den Krieg zieht, und Flaminius ist ohne all das abgereist. Zwei Konsuln habe man gewählt, sagen sie, aber man habe nur einen.",
+      "seconds": 14.182
+    },
+    {
+      "id": "konsul-zeichen",
+      "text": "Zur selben Zeit treffen Meldungen von schlimmen Vorzeichen ein. Zwei Schilde sollen Blut geschwitzt haben, und am hellen Tag sollen zwei Monde aufgegangen sein. In einer Stadt ist ein Orakeltäfelchen herausgefallen, und darauf steht, dass Mars seinen Speer schüttelt.",
+      "spoken": "Zur selben Zeit treffen Meldungen von schlimmen Vorzeichen ein. Zwei Schilde sollen Blut geschwitzt haben, und am hellen Tag sollen zwei Monde aufgegangen sein. In einer Stadt ist ein Orakeltäfelchen herausgefallen, und darauf steht, dass Mars seinen Speer schüttelt.",
+      "seconds": 13.846
+    },
+    {
+      "id": "plan-fragen",
+      "text": "Hannibal lässt sein Heer neben den Sümpfen ausruhen und zieht Erkundigungen ein. Er fragt nach den Wegen und danach, wo sein Heer zu essen findet. Und er will wissen, was für ein Mann Flaminius ist.",
+      "spoken": "Hannibal lässt sein Heer neben den Sümpfen ausruhen und zieht Erkundigungen ein. Er fragt nach den Wegen und danach, wo sein Heer zu essen findet. Und er will wissen, was für ein Mann Flaminius ist.",
+      "seconds": 10.593
+    },
+    {
+      "id": "plan-antwort",
+      "text": "Dieser Konsul, so hört er, kann die Menge begeistern, versteht aber wenig vom Krieg und ist sich seines Erfolges zu sicher. Jeder Kämpfer sucht die Stelle, an der sein Gegner schlecht geschützt ist. Hannibal hat sie jetzt gefunden, und es ist keine Lücke in einer Rüstung, sondern der Charakter des Konsuls.",
+      "spoken": "Dieser Konsul, so hört er, kann die Menge begeistern, versteht aber wenig vom Krieg und ist sich seines Erfolges zu sicher. Jeder Kämpfer sucht die Stelle, an der sein Gegner schlecht geschützt ist. Hannibal hat sie jetzt gefunden, und es ist keine Lücke in einer Rüstung, sondern der Charakter des Konsuls.",
+      "seconds": 15.376
+    },
+    {
+      "id": "plan-hunger",
+      "text": "Direkt vor Arretium kann er nicht lange auf eine Schlacht warten. Sein Heer lebt nur von dem, was es im Land findet, und an einem Ort sind die Vorräte schnell aufgebraucht. Er muss also weiterziehen, und er will, dass Flaminius ihm folgt.",
+      "spoken": "Direkt vor Arretium kann er nicht lange auf eine Schlacht warten. Sein Heer lebt nur von dem, was es im Land findet, und an einem Ort sind die Vorräte schnell aufgebraucht. Er muss also weiterziehen, und er will, dass Flaminius ihm folgt.",
+      "seconds": 11.745
+    },
+    {
+      "id": "plan-koeder",
+      "text": "Deshalb zieht er an dem römischen Heer einfach vorbei und verwüstet das Land dahinter. Er rechnet damit, dass Flaminius das nicht aushält, weil er den Spott des Volkes fürchtet und den Sieg für sich allein haben will. Dann läuft er ihm nach, ohne auf Servilius zu warten.",
+      "spoken": "Deshalb zieht er an dem römischen Heer einfach vorbei und verwüstet das Land dahinter. Er rechnet damit, dass Flaminius das nicht aushält, weil er den Spott des Volkes fürchtet und den Sieg für sich allein haben will. Dann läuft er ihm nach, ohne auf Servilius zu warten.",
+      "seconds": 12.485
+    },
+    {
+      "id": "rauch-zug",
+      "text": "Mitten durch Etrurien zieht nun Hannibals Heer, plündert das Land und brennt es nieder. Der Konsul soll es sehen. In allen Richtungen steigt Rauch auf.",
+      "spoken": "Mitten durch Etrurien zieht nun Hannibals Heer, plündert das Land und brennt es nieder. Der Konsul soll es sehen. In allen Richtungen steigt Rauch auf.",
+      "seconds": 8.103
+    },
+    {
+      "id": "rauch-rat",
+      "text": "Bei Polybius und Livius raten ihm seine Offiziere, auf Servilius zu warten. Vielleicht wurde das aber erst später erzählt, damit ein einziger Mann die Schuld an allem trägt.",
+      "spoken": "Bei Polybius und Livius raten ihm seine Offiziere, auf Servilius zu warten. Vielleicht wurde das aber erst später erzählt, damit ein einziger Mann die Schuld an allem trägt.",
+      "seconds": 9.248
+    },
+    {
+      "id": "rauch-grund",
+      "text": "Flaminius tut jedenfalls nur, was wohl jeder römische Feldherr dieser Zeit getan hätte. Vor seinen Augen brennt das Land von Roms Verbündeten, und niemand stellt sich Hannibal in den Weg. Wenn wir hier sitzen bleiben, spottet Flaminius, dann kann er ja ungestört bis vor die Mauern von Rom ziehen.",
+      "spoken": "Flaminius tut jedenfalls nur, was wohl jeder römische Feldherr dieser Zeit getan hätte. Vor seinen Augen brennt das Land von Roms Verbündeten, und niemand stellt sich Hannibal in den Weg. Wenn wir hier sitzen bleiben, spottet Flaminius, dann kann er ja ungestört bis vor die Mauern von Rom ziehen.",
+      "seconds": 14.378
+    },
+    {
+      "id": "rauch-pferd",
+      "text": "Er befiehlt den Aufbruch und springt auf sein Pferd, doch es stürzt und wirft ihn ab. Dann meldet man ihm auch noch, dass ein Feldzeichen so fest im Boden steckt, dass der Träger es nicht herausziehen kann. Sie sollen es eben ausgraben, antwortet Flaminius.",
+      "spoken": "Er befiehlt den Aufbruch und springt auf sein Pferd, doch es stürzt und wirft ihn ab. Dann meldet man ihm auch noch, dass ein Feldzeichen so fest im Boden steckt, dass der Träger es nicht herausziehen kann. Sie sollen es eben ausgraben, antwortet Flaminius.",
+      "seconds": 12.448
+    },
+    {
+      "id": "rauch-ketten",
+      "text": "Die Offiziere sind über diese Zeichen erschrocken, aber die Soldaten folgen ihm voller Zuversicht. Hinter dem Heer gehen Leute ohne Waffen her, die auf Beute hoffen, und bei Polybius sind es sogar mehr als die Soldaten selbst. Sie tragen Ketten und Fesseln bei sich, vermutlich für die Gefangenen, die sie erwarten.",
+      "spoken": "Die Offiziere sind über diese Zeichen erschrocken, aber die Soldaten folgen ihm voller Zuversicht. Hinter dem Heer gehen Leute ohne Waffen her, die auf Beute hoffen, und bei Polybius sind es sogar mehr als die Soldaten selbst. Sie tragen Ketten und Fesseln bei sich, vermutlich für die Gefangenen, die sie erwarten.",
+      "seconds": 16.094
+    },
+    {
+      "id": "see-ort",
+      "text": "Hannibal ist inzwischen am Trasimenischen See. An einer Stelle reichen die Berge dort fast bis ans Wasser, und dazwischen bleibt nur ein schmaler Durchgang. Dahinter wird das Land breiter, eine Ebene am Ufer, und über ihr erheben sich Hügel.",
+      "spoken": "Hannibal ist inzwischen am Trasimenischen See. An einer Stelle reichen die Berge dort fast bis ans Wasser, und dazwischen bleibt nur ein schmaler Durchgang. Dahinter wird das Land breiter, eine Ebene am Ufer, und über ihr erheben sich Hügel.",
+      "seconds": 11.796
+    },
+    {
+      "id": "see-falle",
+      "text": "Wer hier hineinmarschiert, ist zwischen dem See und den Bergen eingeschlossen, sobald jemand den Durchgang hinter ihm versperrt.",
+      "spoken": "Wer hier hineinmarschiert, ist zwischen dem See und den Bergen eingeschlossen, sobald jemand den Durchgang hinter ihm versperrt.",
+      "seconds": 6.079
+    },
+    {
+      "id": "see-nacht",
+      "text": "Am Ende der Ebene schlägt Hannibal auf einem Hügel sein Lager auf, so offen, dass jeder es sehen kann. Dort bleibt er mit den Libyern und den Iberern. Alle anderen führt man in der Nacht um die Berge herum, bis sie verborgen hinter den Hügeln stehen. Seine Reiter warten dort, wo die Römer hereinkommen.",
+      "spoken": "Am Ende der Ebene schlägt Hannibal auf einem Hügel sein Lager auf, so offen, dass jeder es sehen kann. Dort bleibt er mit den Libyern und den Iberern. Alle anderen führt man in der Nacht um die Berge herum, bis sie verborgen hinter den Hügeln stehen. Seine Reiter warten dort, wo die Römer hereinkommen.",
+      "seconds": 15.377
+    },
+    {
+      "id": "see-stille",
+      "text": "Das ist schwieriger, als es klingt. Männer aus vielen Völkern müssen im Dunkeln den richtigen Platz finden, ohne sich zu verirren und ohne dass der Feind etwas bemerkt. Und am Morgen darf keiner von ihnen zu früh angreifen.",
+      "spoken": "Das ist schwieriger, als es klingt. Männer aus vielen Völkern müssen im Dunkeln den richtigen Platz finden, ohne sich zu verirren und ohne dass der Feind etwas bemerkt. Und am Morgen darf keiner von ihnen zu früh angreifen.",
+      "seconds": 11.893
+    },
+    {
+      "id": "see-flaminius",
+      "text": "Am Abend ist auch Flaminius am See und schlägt am Ufer sein Lager auf. Er schickt keine Kundschafter voraus, aber darauf achten römische Heere in dieser Zeit selten. Am nächsten Tag will er Hannibal einholen.",
+      "spoken": "Am Abend ist auch Flaminius am See und schlägt am Ufer sein Lager auf. Er schickt keine Kundschafter voraus, aber darauf achten römische Heere in dieser Zeit selten. Am nächsten Tag will er Hannibal einholen.",
+      "seconds": 11.193
+    },
+    {
+      "id": "morgen-nebel",
+      "text": "Beim ersten Licht lässt Flaminius das Heer aufbrechen, am Ufer entlang und durch die enge Stelle. Vom See ist Nebel aufgestiegen, und er liegt unten auf der Ebene dichter als oben auf den Hügeln. So können Hannibals Männer einander sehen, während die Römer durch das Weiß marschieren.",
+      "spoken": "Beim ersten Licht lässt Flaminius das Heer aufbrechen, am Ufer entlang und durch die enge Stelle. Vom See ist Nebel aufgestiegen, und er liegt unten auf der Ebene dichter als oben auf den Hügeln. So können Hannibals Männer einander sehen, während die Römer durch das Weiß marschieren.",
+      "seconds": 14.17
+    },
+    {
+      "id": "morgen-warten",
+      "text": "Der Konsul bemerkt nur die Feinde, die vor ihm stehen. Hannibal dagegen wartet, bis der größte Teil der Römer in der Ebene ist und die vordersten schon nahe an ihn herangekommen sind. Dann gibt er das Zeichen.",
+      "spoken": "Der Konsul bemerkt nur die Feinde, die vor ihm stehen. Hannibal dagegen wartet, bis der größte Teil der Römer in der Ebene ist und die vordersten schon nahe an ihn herangekommen sind. Dann gibt er das Zeichen.",
+      "seconds": 10.484
+    },
+    {
+      "id": "kampf-schrei",
+      "text": "Von allen Seiten zugleich stürmen seine Männer die Hänge hinunter. Die Römer hören das Geschrei, bevor sie den Feind richtig sehen, und daran merken sie, dass sie umzingelt sind. Manche werden angegriffen, bevor sie ihr Schwert ziehen können.",
+      "spoken": "Von allen Seiten zugleich stürmen seine Männer die Hänge hinunter. Die Römer hören das Geschrei, bevor sie den Feind richtig sehen, und daran merken sie, dass sie umzingelt sind. Manche werden angegriffen, bevor sie ihr Schwert ziehen können.",
+      "seconds": 11.791
+    },
+    {
+      "id": "kampf-chaos",
+      "text": "Im Nebel helfen den Männern die Ohren mehr als die Augen. Die Offiziere können nicht eingreifen, weil sie nicht erkennen, was um sie herum geschieht, und kaum ein Soldat steht noch bei seiner eigenen Einheit. Sie kämpfen in Gruppen, die der Zufall zusammengewürfelt hat.",
+      "spoken": "Im Nebel helfen den Männern die Ohren mehr als die Augen. Die Offiziere können nicht eingreifen, weil sie nicht erkennen, was um sie herum geschieht, und kaum ein Soldat steht noch bei seiner eigenen Einheit. Sie kämpfen in Gruppen, die der Zufall zusammengewürfelt hat.",
+      "seconds": 12.499
+    },
+    {
+      "id": "kampf-beben",
+      "text": "Während die Männer am See kämpfen, erschüttert ein Erdbeben Italien, und in vielen Städten stürzen große Teile ein. Livius erzählt, dass in der Schlacht kein Einziger davon etwas bemerkt.",
+      "spoken": "Während die Männer am See kämpfen, erschüttert ein Erdbeben Italien, und in vielen Städten stürzen große Teile ein. Livius erzählt, dass in der Schlacht kein Einziger davon etwas bemerkt.",
+      "seconds": 9.769
+    },
+    {
+      "id": "kampf-konsul",
+      "text": "Bei Polybius ist Flaminius verzweifelt. Bei Livius bleibt er unerschrocken und eilt immer dorthin, wo seine Leute in Not sind. Fast drei Stunden dauert die Schlacht, und am härtesten wird rings um den Konsul gekämpft.",
+      "spoken": "Bei Polybius ist Flaminius verzweifelt. Bei Livius bleibt er unerschrocken und eilt immer dorthin, wo seine Leute in Not sind. Fast drei Stunden dauert die Schlacht, und am härtesten wird rings um den Konsul gekämpft.",
+      "seconds": 11.75
+    },
+    {
+      "id": "kampf-ducarius",
+      "text": "Seine Rüstung verrät ihn den Feinden, und einer kennt auch sein Gesicht. Es ist Ducarius, ein Reiter vom Volk der Insubrer, gegen das Flaminius früher Krieg geführt hat. Er treibt sein Pferd mitten durch das Gedränge, tötet den Waffenträger des Konsuls und durchbohrt dann Flaminius selbst mit der Lanze.",
+      "spoken": "Seine Rüstung verrät ihn den Feinden, und einer kennt auch sein Gesicht. Es ist Ducarius, ein Reiter vom Volk der Insubrer, gegen das Flaminius früher Krieg geführt hat. Er treibt sein Pferd mitten durch das Gedränge, tötet den Waffenträger des Konsuls und durchbohrt dann Flaminius selbst mit der Lanze.",
+      "seconds": 14.739
+    },
+    {
+      "id": "kampf-flucht",
+      "text": "Viele Römer werden in den See gedrängt. Einige wollen in ihrer Rüstung davonschwimmen und ertrinken. Viele waten so weit hinaus, wie sie noch stehen können, und auch in das Wasser folgen ihnen Hannibals Reiter. Sie heben die Hände und bitten um ihr Leben, aber es hilft ihnen nicht.",
+      "spoken": "Viele Römer werden in den See gedrängt. Einige wollen in ihrer Rüstung davonschwimmen und ertrinken. Viele waten so weit hinaus, wie sie noch stehen können, und auch in das Wasser folgen ihnen Hannibals Reiter. Sie heben die Hände und bitten um ihr Leben, aber es hilft ihnen nicht.",
+      "seconds": 13.271
+    },
+    {
+      "id": "sonne-sicht",
+      "text": "Auf der Anhöhe hören die sechstausend Römer das alles und wissen nicht, wer gewinnt. Erst als die Sonne den Nebel auflöst, liegt die Ebene klar vor ihnen. Ihr Heer gibt es nicht mehr.",
+      "spoken": "Auf der Anhöhe hören die sechstausend Römer das alles und wissen nicht, wer gewinnt. Erst als die Sonne den Nebel auflöst, liegt die Ebene klar vor ihnen. Ihr Heer gibt es nicht mehr.",
+      "seconds": 9.166
+    },
+    {
+      "id": "sonne-maharbal",
+      "text": "Sie ziehen ab, so schnell sie können. Aber Hannibal schickt ihnen Maharbal hinterher, der schon vor Sagunt für ihn die Belagerung geführt hat. Er umstellt sie und verspricht ihnen das Leben, wenn sie die Waffen abgeben, und sie geben auf.",
+      "spoken": "Sie ziehen ab, so schnell sie können. Aber Hannibal schickt ihnen Maharbal hinterher, der schon vor Sagunt für ihn die Belagerung geführt hat. Er umstellt sie und verspricht ihnen das Leben, wenn sie die Waffen abgeben, und sie geben auf.",
+      "seconds": 11.112
+    },
+    {
+      "id": "sonne-ketten",
+      "text": "Doch bei Polybius erklärt Hannibal den Gefangenen, dass Maharbal ihnen ohne seine Erlaubnis gar nichts versprechen durfte. Bei Livius lässt er sie alle in Ketten legen. Ketten hatte auch der Zug dabei, der voller Hoffnung hinter dem römischen Heer hergegangen war.",
+      "spoken": "Doch bei Polybius erklärt Hannibal den Gefangenen, dass Maharbal ihnen ohne seine Erlaubnis gar nichts versprechen durfte. Bei Livius lässt er sie alle in Ketten legen. Ketten hatte auch der Zug dabei, der voller Hoffnung hinter dem römischen Heer hergegangen war.",
+      "seconds": 12.934
+    },
+    {
+      "id": "folge-zahl",
+      "text": "Etwa fünfzehntausend Römer sind tot, darunter der Konsul, und bei Polybius sind noch mehr gefangen. Hannibal hat nach Polybius fünfzehnhundert Männer verloren und nach Livius zweitausendfünfhundert.",
+      "spoken": "Etwa fünfzehntausend Römer sind tot, darunter der Konsul, und bei Polybius sind noch mehr gefangen. Hannibal hat nach Polybius fünfzehnhundert Männer verloren und nach Livius zweitausendfünfhundert.",
+      "seconds": 11.492
+    },
+    {
+      "id": "folge-verbuendete",
+      "text": "Hannibal lässt nach der Leiche des Flaminius suchen, um ihn zu begraben, aber man findet sie nicht. Die gefangenen Römer behält er. Ihre Verbündeten schickt er wie im Winter ohne Lösegeld nach Hause, und wieder sagt er ihnen, dass er nicht gegen Italien kämpft, sondern für Italien und gegen Rom.",
+      "spoken": "Hannibal lässt nach der Leiche des Flaminius suchen, um ihn zu begraben, aber man findet sie nicht. Die gefangenen Römer behält er. Ihre Verbündeten schickt er wie im Winter ohne Lösegeld nach Hause, und wieder sagt er ihnen, dass er nicht gegen Italien kämpft, sondern für Italien und gegen Rom.",
+      "seconds": 14.663
+    },
+    {
+      "id": "rom-geruecht",
+      "text": "In Rom kommt die erste Nachricht von der Niederlage an. Erschrocken laufen die Menschen auf dem Forum zusammen. Frauen gehen durch die Straßen und fragen jeden, dem sie begegnen, was mit dem Heer geschehen ist.",
+      "spoken": "In Rom kommt die erste Nachricht von der Niederlage an. Erschrocken laufen die Menschen auf dem Forum zusammen. Frauen gehen durch die Straßen und fragen jeden, dem sie begegnen, was mit dem Heer geschehen ist.",
+      "seconds": 10.152
+    },
+    {
+      "id": "rom-praetor",
+      "text": "Nach der Trebia hat ein Konsul seine Niederlage noch auf den Sturm geschoben. Dieses Mal lässt sich nichts mehr beschönigen. Kurz vor Sonnenuntergang tritt ein Prätor vor die Menge und sagt nur einen Satz: Wir sind in einer großen Schlacht besiegt worden.",
+      "spoken": "Nach der Trebia hat ein Konsul seine Niederlage noch auf den Sturm geschoben. Dieses Mal lässt sich nichts mehr beschönigen. Kurz vor Sonnenuntergang tritt ein Prätor vor die Menge und sagt nur einen Satz: Wir sind in einer großen Schlacht besiegt worden.",
+      "seconds": 12.19
+    },
+    {
+      "id": "rom-servilius",
+      "text": "Noch hat Rom den anderen Konsul. Servilius wollte Flaminius helfen und hat ihm viertausend Reiter vorausgeschickt. Doch die Nachricht vom See ist erst drei Tage alt, als die Stadt erfährt, was aus diesen Reitern geworden ist. Maharbal hat fast die Hälfte von ihnen getötet und am nächsten Tag alle anderen gefangen genommen.",
+      "spoken": "Noch hat Rom den anderen Konsul. Servilius wollte Flaminius helfen und hat ihm viertausend Reiter vorausgeschickt. Doch die Nachricht vom See ist erst drei Tage alt, als die Stadt erfährt, was aus diesen Reitern geworden ist. Maharbal hat fast die Hälfte von ihnen getötet und am nächsten Tag alle anderen gefangen genommen.",
+      "seconds": 17.18
+    },
+    {
+      "id": "rom-offen",
+      "text": "Ohne diese Reiter ist auch das zweite Heer für Hannibal kaum noch eine Gefahr. Er berät mit seinem Bruder und seinen Freunden, wo er als Nächstes angreift, und er ist sich jetzt sicher, dass er am Ende siegt. In Rom muss es so aussehen, als könnte ihn kaum noch etwas aufhalten.",
+      "spoken": "Ohne diese Reiter ist auch das zweite Heer für Hannibal kaum noch eine Gefahr. Er berät mit seinem Bruder und seinen Freunden, wo er als Nächstes angreift, und er ist sich jetzt sicher, dass er am Ende siegt. In Rom muss es so aussehen, als könnte ihn kaum noch etwas aufhalten.",
+      "seconds": 13.671
+    }
+  ]
+}

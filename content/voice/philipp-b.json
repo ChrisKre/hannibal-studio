@@ -1,0 +1,277 @@
+{
+  "script": "philipp-b",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats philipp-b, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/philipp-b/ (outside git).",
+  "beats": [
+    {
+      "id": "auftakt-zelt",
+      "text": "In einem römischen Lager in Apulien steht ein Fremder vor dem Prätor Valerius Laevinus. Er heißt Xenophanes, und römische Posten haben ihn mit seinen Begleitern aufgegriffen, als sie quer durch Italien nach Kampanien wollten. Er ist auf dem Weg zu Hannibal, denn sein König will sich mit ihm gegen Rom verbünden. Davon darf der Prätor nichts erfahren.",
+      "spoken": "In einem römischen Lager in Apulien steht ein Fremder vor dem Prätor Valerius Laevinus. Er heißt Xenophanes, und römische Posten haben ihn mit seinen Begleitern aufgegriffen, als sie quer durch Italien nach Kampanien wollten. Er ist auf dem Weg zu Hannibal, denn sein König will sich mit ihm gegen Rom verbünden. Davon darf der Prätor nichts erfahren.",
+      "seconds": 17.645
+    },
+    {
+      "id": "auftakt-luege",
+      "text": "Doch Xenophanes bleibt ruhig. König Philipp habe ihn geschickt, sagt er, um Freundschaft mit dem römischen Volk zu schließen, und er habe Aufträge für die Konsuln und den Senat. Dem Prätor sind gerade die alten Verbündeten davongelaufen, und nun kommt der Gesandte eines so berühmten Königs und bietet ihm einen neuen an. Er freut sich so sehr, dass er ihm glaubt.",
+      "spoken": "Doch Xenophanes bleibt ruhig. König Philipp habe ihn geschickt, sagt er, um Freundschaft mit dem römischen Volk zu schließen, und er habe Aufträge für die Konsuln und den Senat. Dem Prätor sind gerade die alten Verbündeten davongelaufen, und nun kommt der Gesandte eines so berühmten Königs und bietet ihm einen neuen an. Er freut sich so sehr, dass er ihm glaubt.",
+      "seconds": 18.715
+    },
+    {
+      "id": "auftakt-weg",
+      "text": "Er behandelt die Feinde wie Gäste und gibt ihnen sogar Begleiter mit, die ihnen sorgfältig die Wege zeigen und erklären, welche Orte die Römer halten und welche der Feind. So kommt Xenophanes durch alle römischen Posten nach Kampanien, und von dort geht er auf dem kürzesten Weg in Hannibals Lager.",
+      "spoken": "Er behandelt die Feinde wie Gäste und gibt ihnen sogar Begleiter mit, die ihnen sorgfältig die Wege zeigen und erklären, welche Orte die Römer halten und welche der Feind. So kommt Xenophanes durch alle römischen Posten nach Kampanien, und von dort geht er auf dem kürzesten Weg in Hannibals Lager.",
+      "seconds": 15.418
+    },
+    {
+      "id": "titel",
+      "text": "Folge zwölf: Ein König im Osten.",
+      "spoken": "Folge zwölf: Ein König im Osten.",
+      "seconds": 2.309
+    },
+    {
+      "id": "koenig-warten",
+      "text": "Dieser König ist Philipp von Makedonien, und nur das Ionische Meer trennt sein Reich von Italien. Als er hörte, dass Hannibal über die Alpen gekommen war, freute er sich über den Krieg zwischen Rom und Karthago. Er wusste aber nicht, wem er den Sieg wünschen sollte, weil noch offen war, wer von beiden stärker ist. Erst nach Hannibals drittem Sieg hat er sich entschieden.",
+      "spoken": "Dieser König ist Philipp von Makedonien, und nur das Ionische Meer trennt sein Reich von Italien. Als er hörte, dass Hannibal über die Alpen gekommen war, freute er sich über den Krieg zwischen Rom und Karthago. Er wusste aber nicht, wem er den Sieg wünschen sollte, weil noch offen war, wer von beiden stärker ist. Erst nach Hannibals drittem Sieg hat er sich entschieden.",
+      "seconds": 18.551
+    },
+    {
+      "id": "koenig-ziel",
+      "text": "Philipp will Rom nicht vernichten. Ihm geht es vor allem um Illyrien, die Küste auf seiner Seite des Meeres, denn dort sitzen Verbündete der Römer, und er will die Römer von dort vertreiben. Solange sie in Italien um ihr Leben kämpfen, ist die Gelegenheit günstig.",
+      "spoken": "Philipp will Rom nicht vernichten. Ihm geht es vor allem um Illyrien, die Küste auf seiner Seite des Meeres, denn dort sitzen Verbündete der Römer, und er will die Römer von dort vertreiben. Solange sie in Italien um ihr Leben kämpfen, ist die Gelegenheit günstig.",
+      "seconds": 12.757
+    },
+    {
+      "id": "koenig-hannibal",
+      "text": "Auch für Hannibal ist dieses Bündnis viel wert. Greift Philipp die Römer in Illyrien an, dann haben sie noch eine Front mehr, und das zu einer Zeit, in der sie ohnehin um ihr Überleben kämpfen. Nach Cannae glauben offenbar auch Könige nicht mehr an Rom.",
+      "spoken": "Auch für Hannibal ist dieses Bündnis viel wert. Greift Philipp die Römer in Illyrien an, dann haben sie noch eine Front mehr, und das zu einer Zeit, in der sie ohnehin um ihr Überleben kämpfen. Nach Cannae glauben offenbar auch Könige nicht mehr an Rom.",
+      "seconds": 12.037
+    },
+    {
+      "id": "eid-schwur",
+      "text": "Xenophanes und Hannibal beschwören das Bündnis, und die Karthager in Hannibals Heer schwören mit. Sie rufen Zeus an, Hera und Apollon, die Sonne, den Mond und die Erde, die Flüsse und die Häfen und alle Götter, die über Karthago und über Makedonien herrschen. Als Junge hat Hannibal geschworen, niemals ein Freund der Römer zu sein. Nun schwört er, wessen Freund er sein will.",
+      "spoken": "Xenophanes und Hannibal beschwören das Bündnis, und die Karthager in Hannibals Heer schwören mit. Sie rufen Zeus an, Hera und Apollon, die Sonne, den Mond und die Erde, die Flüsse und die Häfen und alle Götter, die über Karthago und über Makedonien herrschen. Als Junge hat Hannibal geschworen, niemals ein Freund der Römer zu sein. Nun schwört er, wessen Freund er sein will.",
+      "seconds": 20.166
+    },
+    {
+      "id": "eid-livius",
+      "text": "Aber was haben die beiden mit Rom vor? Bei Livius soll die Stadt am Ende Hannibal und Karthago gehören. Philipp kommt mit einer großen Flotte nach Italien, vielleicht mit zweihundert Schiffen, und hilft, Italien zu unterwerfen. Danach soll es in Griechenland weitergehen, mit einem Krieg für den König.",
+      "spoken": "Aber was haben die beiden mit Rom vor? Bei Livius soll die Stadt am Ende Hannibal und Karthago gehören. Philipp kommt mit einer großen Flotte nach Italien, vielleicht mit zweihundert Schiffen, und hilft, Italien zu unterwerfen. Danach soll es in Griechenland weitergehen, mit einem Krieg für den König.",
+      "seconds": 15.272
+    },
+    {
+      "id": "eid-polybius",
+      "text": "Polybius aber gibt den Text des Vertrages wieder, und darin steht etwas anderes. Dort kann Hannibal nach dem Sieg mit Rom Frieden schließen. Die Römer dürfen Philipp dann nicht angreifen und müssen eine Reihe von Orten auf seiner Seite des Meeres aufgeben. Und falls sie später doch wieder Krieg anfangen, helfen die beiden einander.",
+      "spoken": "Polybius aber gibt den Text des Vertrages wieder, und darin steht etwas anderes. Dort kann Hannibal nach dem Sieg mit Rom Frieden schließen. Die Römer dürfen Philipp dann nicht angreifen und müssen eine Reihe von Orten auf seiner Seite des Meeres aufgeben. Und falls sie später doch wieder Krieg anfangen, helfen die beiden einander.",
+      "seconds": 16.87
+    },
+    {
+      "id": "eid-spur",
+      "text": "Wer so etwas unterschreibt, der rechnet damit, dass es Rom nach dem Krieg noch gibt und dass es noch kämpfen kann. Wahrscheinlich wollte Hannibal die Stadt also gar nicht zerstören, sondern klein halten, mit Verbündeten rings um sie herum.",
+      "spoken": "Wer so etwas unterschreibt, der rechnet damit, dass es Rom nach dem Krieg noch gibt und dass es noch kämpfen kann. Wahrscheinlich wollte Hannibal die Stadt also gar nicht zerstören, sondern klein halten, mit Verbündeten rings um sie herum.",
+      "seconds": 10.667
+    },
+    {
+      "id": "meer-abfahrt",
+      "text": "Noch gilt der Vertrag aber nicht ganz, denn der König muss ihn selbst bestätigen. Hannibal schickt deshalb drei eigene Gesandte mit. An der Küste beim Tempel der Juno liegt ein Schiff versteckt, und mit ihm fahren sie alle zusammen los. Als sie das offene Meer erreicht haben, werden sie von einer römischen Flotte entdeckt.",
+      "spoken": "Noch gilt der Vertrag aber nicht ganz, denn der König muss ihn selbst bestätigen. Hannibal schickt deshalb drei eigene Gesandte mit. An der Küste beim Tempel der Juno liegt ein Schiff versteckt, und mit ihm fahren sie alle zusammen los. Als sie das offene Meer erreicht haben, werden sie von einer römischen Flotte entdeckt.",
+      "seconds": 15.174
+    },
+    {
+      "id": "meer-jagd",
+      "text": "Schnelle römische Boote nehmen die Verfolgung auf. Zuerst versuchen Philipps Leute zu fliehen, doch als sie merken, dass die anderen schneller sind, ergeben sie sich. Man bringt sie zum Befehlshaber der Flotte, und der will wissen, wer sie sind, woher sie kommen und wohin sie wollen.",
+      "spoken": "Schnelle römische Boote nehmen die Verfolgung auf. Zuerst versuchen Philipps Leute zu fliehen, doch als sie merken, dass die anderen schneller sind, ergeben sie sich. Man bringt sie zum Befehlshaber der Flotte, und der will wissen, wer sie sind, woher sie kommen und wohin sie wollen.",
+      "seconds": 13.18
+    },
+    {
+      "id": "meer-luege",
+      "text": "Xenophanes versucht es noch einmal mit der Lüge, die schon einmal geholfen hat. König Philipp habe ihn zu den Römern gesandt, und bis zum Prätor Laevinus sei er auch gekommen, nur durch Kampanien habe er es nicht geschafft, weil dort überall Feinde standen. Ein Teil davon ist sogar wahr.",
+      "spoken": "Xenophanes versucht es noch einmal mit der Lüge, die schon einmal geholfen hat. König Philipp habe ihn zu den Römern gesandt, und bis zum Prätor Laevinus sei er auch gekommen, nur durch Kampanien habe er es nicht geschafft, weil dort überall Feinde standen. Ein Teil davon ist sogar wahr.",
+      "seconds": 13.03
+    },
+    {
+      "id": "meer-kleider",
+      "text": "Aber diesmal stehen Hannibals Gesandte neben ihm. Ihre Kleidung und ihr Auftreten machen den Römer misstrauisch, und als er sie etwas fragt, verraten sie sich durch ihre Sprache. Nun nimmt man ihre Begleiter beiseite und jagt ihnen Angst ein. Und dann findet man einen Brief von Hannibal an Philipp und den Vertrag.",
+      "spoken": "Aber diesmal stehen Hannibals Gesandte neben ihm. Ihre Kleidung und ihr Auftreten machen den Römer misstrauisch, und als er sie etwas fragt, verraten sie sich durch ihre Sprache. Nun nimmt man ihre Begleiter beiseite und jagt ihnen Angst ein. Und dann findet man einen Brief von Hannibal an Philipp und den Vertrag.",
+      "seconds": 16.097
+    },
+    {
+      "id": "meer-rom",
+      "text": "Alles soll so schnell wie möglich nach Rom. Fünf der schnellsten Schiffe bringen die Gefangenen um fast ganz Italien herum, und jeder Gesandte sitzt auf einem anderen, damit sie sich nicht absprechen können. Der König in Makedonien weiß von alledem nichts.",
+      "spoken": "Alles soll so schnell wie möglich nach Rom. Fünf der schnellsten Schiffe bringen die Gefangenen um fast ganz Italien herum, und jeder Gesandte sitzt auf einem anderen, damit sie sich nicht absprechen können. Der König in Makedonien weiß von alledem nichts.",
+      "seconds": 11.544
+    },
+    {
+      "id": "cumae-plan",
+      "text": "Währenddessen geht in Kampanien der Kampf um die Küste weiter. Hannibal lagert auf einem Berg über Capua. Eine Stadt am Meer hätte er sehr gern, aber Neapel hat er nicht bekommen. Seine neuen Verbündeten, die Capuaner, haben es auf die Küstenstadt Cumae abgesehen, die zu Rom hält. Überreden lässt sie sich nicht. Also denken sich die Capuaner eine Falle aus.",
+      "spoken": "Währenddessen geht in Kampanien der Kampf um die Küste weiter. Hannibal lagert auf einem Berg über Capua. Eine Stadt am Meer hätte er sehr gern, aber Neapel hat er nicht bekommen. Seine neuen Verbündeten, die Capuaner, haben es auf die Küstenstadt Cumae abgesehen, die zu Rom hält. Überreden lässt sie sich nicht. Also denken sich die Capuaner eine Falle aus.",
+      "seconds": 18.411
+    },
+    {
+      "id": "cumae-einladung",
+      "text": "In der Nähe von Cumae feiern die Capuaner ein Opferfest, zu dem ihr ganzer Rat zusammenkommt. Dazu laden sie den ganzen Rat der Stadt ein, um über eine gemeinsame Zukunft zu sprechen. Vor den Römern und den Karthagern müsse sich niemand fürchten, sagen sie, denn ihre eigenen Soldaten werden das Fest beschützen. In Wahrheit liegen vierzehntausend Bewaffnete in der Nähe versteckt.",
+      "spoken": "In der Nähe von Cumae feiern die Capuaner ein Opferfest, zu dem ihr ganzer Rat zusammenkommt. Dazu laden sie den ganzen Rat der Stadt ein, um über eine gemeinsame Zukunft zu sprechen. Vor den Römern und den Karthagern müsse sich niemand fürchten, sagen sie, denn ihre eigenen Soldaten werden das Fest beschützen. In Wahrheit liegen vierzehntausend Bewaffnete in der Nähe versteckt.",
+      "seconds": 19.166
+    },
+    {
+      "id": "cumae-verrat",
+      "text": "Die Ratsherren von Cumae ahnen die Falle, aber sie sagen nicht ab. So merken die Capuaner nicht, dass man sie durchschaut hat. Sie berichten alles dem römischen Konsul, der bei Liternum sein Lager hat. Er heißt Tiberius Sempronius Gracchus.",
+      "spoken": "Die Ratsherren von Cumae ahnen die Falle, aber sie sagen nicht ab. So merken die Capuaner nicht, dass man sie durchschaut hat. Sie berichten alles dem römischen Konsul, der bei Liternum sein Lager hat. Er heißt Tiberius Sempronius Gracchus.",
+      "seconds": 11.878
+    },
+    {
+      "id": "gracchus-sklaven",
+      "text": "Gracchus führt ein ungewöhnliches Heer. Viele seiner Soldaten sind Rekruten, und die meisten von ihnen waren vor kurzem noch Sklaven, die sich nach Cannae freiwillig gemeldet haben. Immer wieder lässt er sie üben, den Feldzeichen zu folgen und in der Schlacht ihren Platz zu finden. Und er verbietet allen, einem anderen seine Herkunft vorzuwerfen. Bald ist fast vergessen, wer von ihnen früher ein Sklave war und wer nicht.",
+      "spoken": "Gracchus führt ein ungewöhnliches Heer. Viele seiner Soldaten sind Rekruten, und die meisten von ihnen waren vor kurzem noch Sklaven, die sich nach Cannae freiwillig gemeldet haben. Immer wieder lässt er sie üben, den Feldzeichen zu folgen und in der Schlacht ihren Platz zu finden. Und er verbietet allen, einem anderen seine Herkunft vorzuwerfen. Bald ist fast vergessen, wer von ihnen früher ein Sklave war und wer nicht.",
+      "seconds": 20.635
+    },
+    {
+      "id": "gracchus-nacht",
+      "text": "Das Fest wird in der Nacht gefeiert, und darauf baut Gracchus seinen Plan. Er zieht vorher nach Cumae, das nur drei Meilen vom Festplatz entfernt liegt, und stellt Wachen an die Tore, damit niemand etwas verraten kann. Am Nachmittag schickt er seine Soldaten schlafen, und als es dunkel ist, führt er sie schweigend hinaus.",
+      "spoken": "Das Fest wird in der Nacht gefeiert, und darauf baut Gracchus seinen Plan. Er zieht vorher nach Cumae, das nur drei Meilen vom Festplatz entfernt liegt, und stellt Wachen an die Tore, damit niemand etwas verraten kann. Am Nachmittag schickt er seine Soldaten schlafen, und als es dunkel ist, führt er sie schweigend hinaus.",
+      "seconds": 15.347
+    },
+    {
+      "id": "gracchus-angriff",
+      "text": "Um Mitternacht stehen sie vor dem Lager der Capuaner. Deren Anführer hat sich mehr um das Opfer und um seine Falle gekümmert als um Wall und Wachen. Durch alle Tore zugleich dringen die Römer ein. Manche Capuaner überraschen sie im Schlaf, andere kommen gerade ohne Waffen vom Fest zurück. Mehr als zweitausend sterben, und ihr Anführer ist unter ihnen.",
+      "spoken": "Um Mitternacht stehen sie vor dem Lager der Capuaner. Deren Anführer hat sich mehr um das Opfer und um seine Falle gekümmert als um Wall und Wachen. Durch alle Tore zugleich dringen die Römer ein. Manche Capuaner überraschen sie im Schlaf, andere kommen gerade ohne Waffen vom Fest zurück. Mehr als zweitausend sterben, und ihr Anführer ist unter ihnen.",
+      "seconds": 18.404
+    },
+    {
+      "id": "gracchus-zurueck",
+      "text": "Gracchus verliert keine hundert Mann. Er zieht sich sofort nach Cumae zurück, weil er Hannibal fürchtet, und er hat recht damit. Als Hannibal von dem Unglück hört, eilt er mit seinen Truppen herbei, denn er erwartet ein Heer von Rekruten und Sklaven, das übermütig die Beute zusammenträgt. Er findet nur noch die Toten.",
+      "spoken": "Gracchus verliert keine hundert Mann. Er zieht sich sofort nach Cumae zurück, weil er Hannibal fürchtet, und er hat recht damit. Als Hannibal von dem Unglück hört, eilt er mit seinen Truppen herbei, denn er erwartet ein Heer von Rekruten und Sklaven, das übermütig die Beute zusammenträgt. Er findet nur noch die Toten.",
+      "seconds": 15.369
+    },
+    {
+      "id": "turm-hannibal",
+      "text": "Am nächsten Tag kommt er mit allem zurück, was man für eine Belagerung braucht. Wenn er schon Neapel nicht hat, dann will er wenigstens Cumae. Gracchus vertraut seinen neuen Soldaten noch nicht ganz, aber er lässt die Stadt nicht im Stich, die ihn um Schutz bittet. Hilfe bekommt er nicht. Der zweite Konsul ist Fabius, und er steht mit seinem Heer hinter dem Fluss Volturnus und wagt nicht, ihn zu überschreiten, weil die Vorzeichen schlecht sind.",
+      "spoken": "Am nächsten Tag kommt er mit allem zurück, was man für eine Belagerung braucht. Wenn er schon Neapel nicht hat, dann will er wenigstens Cumae. Gracchus vertraut seinen neuen Soldaten noch nicht ganz, aber er lässt die Stadt nicht im Stich, die ihn um Schutz bittet. Hilfe bekommt er nicht. Der zweite Konsul ist Fabius, und er steht mit seinem Heer hinter dem Fluss Volturnus und wagt nicht, ihn zu überschreiten, weil die Vorzeichen schlecht sind.",
+      "seconds": 20.125
+    },
+    {
+      "id": "turm-bau",
+      "text": "Hannibal lässt einen riesigen hölzernen Turm an die Stadt heranschieben. Gracchus antwortet mit einem eigenen Turm, und weil er ihn oben auf die hohe Mauer baut, überragt er den Turm der Angreifer. Von dort werfen die Verteidiger Steine und Speere, doch Hannibals Turm kommt trotzdem immer näher, bis er direkt an der Mauer steht.",
+      "spoken": "Hannibal lässt einen riesigen hölzernen Turm an die Stadt heranschieben. Gracchus antwortet mit einem eigenen Turm, und weil er ihn oben auf die hohe Mauer baut, überragt er den Turm der Angreifer. Von dort werfen die Verteidiger Steine und Speere, doch Hannibals Turm kommt trotzdem immer näher, bis er direkt an der Mauer steht.",
+      "seconds": 17.004
+    },
+    {
+      "id": "turm-feuer",
+      "text": "Jetzt schleudern die Römer auf einmal so viele brennende Fackeln hinüber, wie sie nur können, und der Turm brennt. Die Männer darin stürzen sich in ihrer Angst hinunter. Im selben Augenblick öffnen sich zwei Tore, und die Soldaten, die gestern noch Rekruten waren, treiben Hannibals Leute bis in ihr Lager zurück.",
+      "spoken": "Jetzt schleudern die Römer auf einmal so viele brennende Fackeln hinüber, wie sie nur können, und der Turm brennt. Die Männer darin stürzen sich in ihrer Angst hinunter. Im selben Augenblick öffnen sich zwei Tore, und die Soldaten, die gestern noch Rekruten waren, treiben Hannibals Leute bis in ihr Lager zurück.",
+      "seconds": 15.619
+    },
+    {
+      "id": "turm-abzug",
+      "text": "Etwa tausenddreihundert Karthager fallen, denn mit einem Ausfall hatte keiner von ihnen gerechnet. Am Tag darauf stellt Hannibal sein Heer zur Schlacht auf und hofft, dass der Erfolg den Konsul leichtsinnig macht. Aber Gracchus bleibt hinter der Mauer. Da zieht Hannibal ab, und einen Hafen hat er immer noch nicht.",
+      "spoken": "Etwa tausenddreihundert Karthager fallen, denn mit einem Ausfall hatte keiner von ihnen gerechnet. Am Tag darauf stellt Hannibal sein Heer zur Schlacht auf und hofft, dass der Erfolg den Konsul leichtsinnig macht. Aber Gracchus bleibt hinter der Mauer. Da zieht Hannibal ab, und einen Hafen hat er immer noch nicht.",
+      "seconds": 15.296
+    },
+    {
+      "id": "brief-schiffe",
+      "text": "In diesen Tagen segeln fünf Schiffe an Cumae vorbei. Vom Ufer aus kann niemand erkennen, ob es Freunde sind oder Feinde, und Gracchus schickt ihnen eigene Schiffe entgegen. Es sind die fünf mit den gefangenen Gesandten. So hält auf einmal der Konsul, der eben erst Hannibal abgewehrt hat, dessen Brief an König Philipp in der Hand.",
+      "spoken": "In diesen Tagen segeln fünf Schiffe an Cumae vorbei. Vom Ufer aus kann niemand erkennen, ob es Freunde sind oder Feinde, und Gracchus schickt ihnen eigene Schiffe entgegen. Es sind die fünf mit den gefangenen Gesandten. So hält auf einmal der Konsul, der eben erst Hannibal abgewehrt hat, dessen Brief an König Philipp in der Hand.",
+      "seconds": 16.743
+    },
+    {
+      "id": "brief-senat",
+      "text": "Er liest alles, versiegelt es wieder und schickt es nach Rom. Im Senat ist die Sorge groß. Den Krieg gegen Karthago hält die Stadt schon kaum aus, und nun droht noch einer gegen Makedonien. Aber die Senatoren verlieren den Mut nicht. Sofort beraten sie, wie sie den Krieg zu Philipp tragen können, bevor er ihn nach Italien bringt.",
+      "spoken": "Er liest alles, versiegelt es wieder und schickt es nach Rom. Im Senat ist die Sorge groß. Den Krieg gegen Karthago hält die Stadt schon kaum aus, und nun droht noch einer gegen Makedonien. Aber die Senatoren verlieren den Mut nicht. Sofort beraten sie, wie sie den Krieg zu Philipp tragen können, bevor er ihn nach Italien bringt.",
+      "seconds": 17.399
+    },
+    {
+      "id": "brief-flotte",
+      "text": "Im Herbst 215 vor Christus übernimmt Laevinus den Schutz der Küste, derselbe Mann, der den Gesandten so freundlich den Weg gezeigt hatte. Fünfundfünfzig Schiffe sollen die Küste bewachen und herausfinden, was der König vorhat. Bestätigt sich der Verdacht, dann soll er mit ihnen übersetzen und Philipp in seinem eigenen Reich festhalten.",
+      "spoken": "Im Herbst 215 vor Christus übernimmt Laevinus den Schutz der Küste, derselbe Mann, der den Gesandten so freundlich den Weg gezeigt hatte. Fünfundfünfzig Schiffe sollen die Küste bewachen und herausfinden, was der König vorhat. Bestätigt sich der Verdacht, dann soll er mit ihnen übersetzen und Philipp in seinem eigenen Reich festhalten.",
+      "seconds": 17.646
+    },
+    {
+      "id": "brief-koenig",
+      "text": "Philipp erfährt von alledem erst, als eines der Schiffe auf der Fahrt entkommt und zu ihm zurückkehrt. Seine Gesandten sind in römischer Hand, und was sie mit Hannibal vereinbart haben, weiß er nicht. Er muss neue schicken. Diesmal kommen sie hin und auch wieder zurück, doch inzwischen ist der Sommer vorbei. So lange hat ein einziges gefangenes Schiff den Krieg im Osten aufgehalten.",
+      "spoken": "Philipp erfährt von alledem erst, als eines der Schiffe auf der Fahrt entkommt und zu ihm zurückkehrt. Seine Gesandten sind in römischer Hand, und was sie mit Hannibal vereinbart haben, weiß er nicht. Er muss neue schicken. Diesmal kommen sie hin und auch wieder zurück, doch inzwischen ist der Sommer vorbei. So lange hat ein einziges gefangenes Schiff den Krieg im Osten aufgehalten.",
+      "seconds": 17.527
+    },
+    {
+      "id": "hilfe-mago",
+      "text": "Auch aus Karthago wartet Hannibal auf Hilfe. Dort steht sein Bruder Mago bereit, mit zwölftausend Mann zu Fuß, fünfzehnhundert Reitern, zwanzig Elefanten und sehr viel Silber. Sechzig Kriegsschiffe sollen ihn nach Italien bringen. Doch bevor er ablegt, kommt eine Nachricht aus Spanien. Dort steht es schlecht, und fast alle Völker laufen zu den Römern über.",
+      "spoken": "Auch aus Karthago wartet Hannibal auf Hilfe. Dort steht sein Bruder Mago bereit, mit zwölftausend Mann zu Fuß, fünfzehnhundert Reitern, zwanzig Elefanten und sehr viel Silber. Sechzig Kriegsschiffe sollen ihn nach Italien bringen. Doch bevor er ablegt, kommt eine Nachricht aus Spanien. Dort steht es schlecht, und fast alle Völker laufen zu den Römern über.",
+      "seconds": 18.961
+    },
+    {
+      "id": "hilfe-spanien",
+      "text": "Italien muss jetzt warten. Mago segelt mit seinem ganzen Heer nach Westen statt nach Norden. Hannibal bekommt nur ein einziges Mal größere Verstärkung aus der Heimat, wohl die viertausend Numidier und die vierzig Elefanten, die der Rat nach Cannae bewilligt hatte. Seine Lücken muss er wahrscheinlich vor allem mit Männern aus Italien füllen.",
+      "spoken": "Italien muss jetzt warten. Mago segelt mit seinem ganzen Heer nach Westen statt nach Norden. Hannibal bekommt nur ein einziges Mal größere Verstärkung aus der Heimat, wohl die viertausend Numidier und die vierzig Elefanten, die der Rat nach Cannae bewilligt hatte. Seine Lücken muss er wahrscheinlich vor allem mit Männern aus Italien füllen.",
+      "seconds": 16.058
+    },
+    {
+      "id": "hilfe-samniten",
+      "text": "Seine neuen Verbündeten verlangen dafür Schutz. Von Nola aus verwüstet Marcellus das Land der Samniten so gründlich, dass sie Gesandte zu Hannibal schicken. Man könnte glauben, sagen sie, Marcellus habe bei Cannae gesiegt und nicht er. Ihre jungen Männer könnten die Heimat verteidigen, aber die dienen alle in Hannibals Heer.",
+      "spoken": "Seine neuen Verbündeten verlangen dafür Schutz. Von Nola aus verwüstet Marcellus das Land der Samniten so gründlich, dass sie Gesandte zu Hannibal schicken. Man könnte glauben, sagen sie, Marcellus habe bei Cannae gesiegt und nicht er. Ihre jungen Männer könnten die Heimat verteidigen, aber die dienen alle in Hannibals Heer.",
+      "seconds": 16.345
+    },
+    {
+      "id": "hilfe-nola",
+      "text": "Hannibal zieht noch einmal vor Nola, und noch einmal kommt er nicht hinein, auch wenn umstritten ist, ob Marcellus ihn dabei wirklich geschlagen hat. Zwei Tage danach verlassen ihn zweihundertzweiundsiebzig Reiter aus Numidien und Spanien und gehen zu den Römern über.",
+      "spoken": "Hannibal zieht noch einmal vor Nola, und noch einmal kommt er nicht hinein, auch wenn umstritten ist, ob Marcellus ihn dabei wirklich geschlagen hat. Zwei Tage danach verlassen ihn zweihundertzweiundsiebzig Reiter aus Numidien und Spanien und gehen zu den Römern über.",
+      "seconds": 13.484
+    },
+    {
+      "id": "fluss-angriff",
+      "text": "Im Jahr 214 schlägt Philipp endlich los. Er will die Römer aus Illyrien vertreiben, und dort halten Städte an der Küste zu ihnen. Mit hundertzwanzig kleinen Schiffen fährt er zuerst einen Fluss hinauf gegen Apollonia. Als das zu lange dauert, überfällt er bei Nacht das schwach befestigte Orikon und nimmt es ein. Laevinus fährt sofort mit seiner Flotte hinüber und holt die Stadt zurück.",
+      "spoken": "Im Jahr 214 schlägt Philipp endlich los. Er will die Römer aus Illyrien vertreiben, und dort halten Städte an der Küste zu ihnen. Mit hundertzwanzig kleinen Schiffen fährt er zuerst einen Fluss hinauf gegen Apollonia. Als das zu lange dauert, überfällt er bei Nacht das schwach befestigte Orikon und nimmt es ein. Laevinus fährt sofort mit seiner Flotte hinüber und holt die Stadt zurück.",
+      "seconds": 20.84
+    },
+    {
+      "id": "fluss-stadt",
+      "text": "Nun bitten auch die Belagerten in Apollonia um Hilfe. Zweitausend ausgewählte Männer setzt Laevinus an der Flussmündung an Land. Weit weg vom Fluss marschieren sie auf einem Weg, den Philipps Leute nicht bewachen, und in der Nacht gelangen sie in die Stadt, ohne dass ein einziger Feind es bemerkt.",
+      "spoken": "Nun bitten auch die Belagerten in Apollonia um Hilfe. Zweitausend ausgewählte Männer setzt Laevinus an der Flussmündung an Land. Weit weg vom Fluss marschieren sie auf einem Weg, den Philipps Leute nicht bewachen, und in der Nacht gelangen sie in die Stadt, ohne dass ein einziger Feind es bemerkt.",
+      "seconds": 14.122
+    },
+    {
+      "id": "fluss-ruhe",
+      "text": "Einen Tag lang bleiben sie still. Ihr Befehlshaber mustert die jungen Männer und die Waffen der Stadt, und seine Späher sehen sich das Lager des Königs an. Philipp ahnt nicht, dass die Römer da sind.",
+      "spoken": "Einen Tag lang bleiben sie still. Ihr Befehlshaber mustert die jungen Männer und die Waffen der Stadt, und seine Späher sehen sich das Lager des Königs an. Philipp ahnt nicht, dass die Römer da sind.",
+      "seconds": 9.515
+    },
+    {
+      "id": "fluss-lager",
+      "text": "In der nächsten Nacht verlassen sie lautlos die Stadt. Das Lager steht offen, und kaum jemand passt auf. Tausend Männer sind schon hinter dem Wall, bevor irgendjemand sie bemerkt, und hätten sie nicht angefangen zu töten, so heißt es, dann wären sie bis zum Zelt des Königs gekommen. Erst als am Tor die Ersten sterben, wacht das Lager auf.",
+      "spoken": "In der nächsten Nacht verlassen sie lautlos die Stadt. Das Lager steht offen, und kaum jemand passt auf. Tausend Männer sind schon hinter dem Wall, bevor irgendjemand sie bemerkt, und hätten sie nicht angefangen zu töten, so heißt es, dann wären sie bis zum Zelt des Königs gekommen. Erst als am Tor die Ersten sterben, wacht das Lager auf.",
+      "seconds": 15.897
+    },
+    {
+      "id": "fluss-koenig",
+      "text": "Dann bricht Panik aus. Niemand greift zur Waffe, und auch der König rennt so, wie er aus dem Schlaf gefahren ist, fast nackt durch die Nacht zum Fluss und zu seinen Schiffen. Hinter ihm drängt die Menge nach. Fast dreitausend seiner Männer werden getötet oder gefangen.",
+      "spoken": "Dann bricht Panik aus. Niemand greift zur Waffe, und auch der König rennt so, wie er aus dem Schlaf gefahren ist, fast nackt durch die Nacht zum Fluss und zu seinen Schiffen. Hinter ihm drängt die Menge nach. Fast dreitausend seiner Männer werden getötet oder gefangen.",
+      "seconds": 12.527
+    },
+    {
+      "id": "fluss-feuer",
+      "text": "Auf den Schiffen ist er in Sicherheit, aber er kommt mit ihnen nicht mehr weg, denn Laevinus sperrt mit seiner Flotte die Mündung. Eine Schlacht traut Philipp sich nicht zu, weder auf dem Wasser noch an Land. Er lässt die Schiffe ans Ufer ziehen und verbrennen. Dann geht er mit einem Heer, das zum großen Teil keine Waffen mehr hat, zu Fuß nach Hause.",
+      "spoken": "Auf den Schiffen ist er in Sicherheit, aber er kommt mit ihnen nicht mehr weg, denn Laevinus sperrt mit seiner Flotte die Mündung. Eine Schlacht traut Philipp sich nicht zu, weder auf dem Wasser noch an Land. Er lässt die Schiffe ans Ufer ziehen und verbrennen. Dann geht er mit einem Heer, das zum großen Teil keine Waffen mehr hat, zu Fuß nach Hause.",
+      "seconds": 15.146
+    },
+    {
+      "id": "fluss-bilanz",
+      "text": "Vielleicht war der römische Erfolg kleiner, als Livius ihn schildert, aber Philipps Angriff ist gescheitert. Laevinus bleibt mit seiner Flotte an der Küste. Hannibal hat den König nie um Hilfe gebeten, und so bleibt der große Vertrag ohne Folgen. Makedonien wird in späteren Jahren trotzdem teuer dafür bezahlen.",
+      "spoken": "Vielleicht war der römische Erfolg kleiner, als Livius ihn schildert, aber Philipps Angriff ist gescheitert. Laevinus bleibt mit seiner Flotte an der Küste. Hannibal hat den König nie um Hilfe gebeten, und so bleibt der große Vertrag ohne Folgen. Makedonien wird in späteren Jahren trotzdem teuer dafür bezahlen.",
+      "seconds": 16.057
+    },
+    {
+      "id": "hieron-treue",
+      "text": "Währenddessen ändert sich noch an einem anderen Ort alles für Rom. Auf Sizilien, in Syrakus, liegt König Hieron im Sterben. Er ist fast neunzig Jahre alt, und fünfzig Jahre lang hat er zu Rom gehalten. Nach der Niederlage am Trasimenischen See schickte er Getreide, Bogenschützen und eine goldene Siegesgöttin.",
+      "spoken": "Währenddessen ändert sich noch an einem anderen Ort alles für Rom. Auf Sizilien, in Syrakus, liegt König Hieron im Sterben. Er ist fast neunzig Jahre alt, und fünfzig Jahre lang hat er zu Rom gehalten. Nach der Niederlage am Trasimenischen See schickte er Getreide, Bogenschützen und eine goldene Siegesgöttin.",
+      "seconds": 17.158
+    },
+    {
+      "id": "hieron-enkel",
+      "text": "Auf dem Sterbebett bittet er die Vormünder seines Enkels, dieses Bündnis nicht zu brechen. Dann stirbt er, und der neue König wird dem Volk gezeigt. Er ist ungefähr fünfzehn Jahre alt. Ein paar bestellte Leute jubeln, und alle anderen haben Angst, als hätten sie ihren Vater verloren. Er heißt Hieronymus. Schon bald schickt er Gesandte zu Hannibal, und mit ihnen kommen zwei Brüder zurück, die in Hannibals Heer gedient haben.",
+      "spoken": "Auf dem Sterbebett bittet er die Vormünder seines Enkels, dieses Bündnis nicht zu brechen. Dann stirbt er, und der neue König wird dem Volk gezeigt. Er ist ungefähr fünfzehn Jahre alt. Ein paar bestellte Leute jubeln, und alle anderen haben Angst, als hätten sie ihren Vater verloren. Er heißt Hieronymus. Schon bald schickt er Gesandte zu Hannibal, und mit ihnen kommen zwei Brüder zurück, die in Hannibals Heer gedient haben.",
+      "seconds": 20.887
+    }
+  ]
+}

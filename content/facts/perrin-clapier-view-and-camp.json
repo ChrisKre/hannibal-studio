@@ -1,0 +1,22 @@
+{
+  "claim": "Colonel Perrin argued for the Col de Clapier, which offers a view of the plain of the Po and a plateau where an army could have camped; other French officers followed him",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "bainbridge-cracolici-tall-talks-2026-p160",
+      "words": "I do not regard Colonel Perrin, with his Col du Clapier, as a serious rival"
+    },
+    {
+      "source": "bainbridge-cracolici-tall-talks-2026-p160",
+      "words": "the Col de Clapier not only offered that view but also provided a plateau where Hannibal could have camped his army. Perrin’s solution was endorsed by captain Jean Colin and later by general Paul Azan, gaining widespread approval"
+    }
+  ],
+  "hook": "A soldier looks for a pass where an army can camp",
+  "status": "compared",
+  "disputed_by": [
+    "torr-traversette"
+  ],
+  "compared": {
+    "hash": "a230008a4e2ea4947f935c473f3e346814034356a037b2ecb11e7126d126fc2a"
+  }
+}

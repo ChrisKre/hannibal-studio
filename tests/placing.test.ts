@@ -175,14 +175,14 @@ test("Small map of a stage: the same flags, names and high land as the built one
 
 test("Stand check: a second the check forgives can be drawn: a man passing a ditch does not stop a film", () => {
   const root = join(import.meta.dirname, "..");
-  const film = loadScene(root, "rhone-uebergang-karte");
+  const film = loadScene(root, "rhone-feldzug");
   const script = JSON.parse(readFileSync(join(root, `content/scripts/${film.file.script}.json`), "utf8")) as Script;
   // An army leaves the river mouth past an arm of the river, on the Rhône stage; one of these seconds catches men in the ditch.
   const place = (x: number, y: number): [Pair, Pair] => [[x, y], [x, y]];
-  const army = { id: "rom", element: "counter.foot", side: "rome", count: 1, basis: "invented", keys: [{ at: "scipio-kommt", line: place(-50, -83300), alpha: 1 }, { at: "scipio-kommt +7.13", seconds: 1, line: place(-300, -82900) }, { at: "scipio-kommt +8.66", seconds: 5.4, line: place(-1300, -79000) }] } as unknown as Group;
-  const file = { format: film.file.format, title: "Ditch", script: film.file.script, stage: "rhone", status: "draft", timing: film.file.timing, camera: [{ at: "scipio-kommt", look: [-6000, -62000], width_km: 80 }], groups: [army], texts: [], on_screen: [{ from: "scipio-kommt", to: "scipio-kommt.end", why: "test" }] } as unknown as SceneFile;
+  const army = { id: "rom", element: "counter.foot", side: "rome", count: 1, basis: "invented", keys: [{ at: "entscheidung-abzug", line: place(-50, -83300), alpha: 1 }, { at: "entscheidung-abzug +6.73", seconds: 0.98, line: place(-300, -82900) }, { at: "entscheidung-abzug +8.17", seconds: 5.3, line: place(-1300, -79000) }] } as unknown as Group;
+  const file = { format: film.file.format, title: "Ditch", script: film.file.script, stage: "rhone", status: "draft", timing: film.file.timing, camera: [{ at: "entscheidung-abzug", look: [-6000, -62000], width_km: 80 }], groups: [army], texts: [], on_screen: [{ from: "entscheidung-abzug", to: "entscheidung-abzug.end", why: "test" }] } as unknown as SceneFile;
   const s = resolve(file, script, null, Object.fromEntries(film.beats.map((b) => [b.id, b.end - b.start])));
-  const from = s.beats.find((b) => b.id === "scipio-kommt")!;
+  const from = s.beats.find((b) => b.id === "entscheidung-abzug")!;
   const seconds = Array.from({ length: Math.floor((from.end - from.start) * 4) }, (_, i) => from.start + i / 4);
   assert.ok(placementProblems(root, s, seconds).problems.length, "one second alone is a fault");
   assert.doesNotThrow(() => needsRoom(root, "ditch", s, seconds));

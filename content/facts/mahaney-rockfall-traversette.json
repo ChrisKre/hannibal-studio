@@ -1,0 +1,28 @@
+{
+  "claim": "William Mahaney and his team found a rockfall near the Col de la Traversette and took it for the one Polybius describes; the geographers Matthias and Sabine Kuhle answered that Polybius's word means ground that has broken away, not rocks blocking the path",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "bainbridge-cracolici-tall-talks-2026-p174",
+      "words": "He and his team located such a ‘landslide’ around the Col de la Traversette"
+    },
+    {
+      "source": "bainbridge-cracolici-tall-talks-2026-p174",
+      "words": "which they believed confirm Polybius’ description of the event"
+    },
+    {
+      "source": "bainbridge-cracolici-tall-talks-2026-p174",
+      "words": "They argued that the geological phenomenon implied by that word is not a ‘landslide’"
+    },
+    {
+      "source": "bainbridge-cracolici-tall-talks-2026-p175",
+      "words": "Instead, he faced a steep escarpment or funnel-shaped erosional landform"
+    }
+  ],
+  "hook": "Was the path blocked, or was it gone?",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "cd42e33a275ecab1dbb683df4a67282dff3ec98d890280b1da8584dcf4150b6e"
+  }
+}

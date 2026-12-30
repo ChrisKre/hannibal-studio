@@ -1,0 +1,392 @@
+{
+  "title": "Nebel am Trasimenischen See: zweite Fassung, nach den zehn Regeln",
+  "language": "de",
+  "beats": [
+    {
+      "id": "auftakt-huegel",
+      "text": "Auf einer Anhöhe am Trasimenischen See stehen etwa sechstausend römische Soldaten im dichten Nebel. Sie haben sich durch die Feinde nach vorn gekämpft, und jetzt hören sie unter sich Schreie und Waffen. Irgendwo dort unten ist ihr Konsul mit dem Rest des Heeres, aber zu sehen ist nichts.",
+      "see": "White fog to every edge; out of it rises one hill with a crowd of red blocks, all turned to look back",
+      "facts": [
+        "livy-six-thousand-surrender",
+        "polybius-six-thousand-surrender",
+        "trasimene-ambush"
+      ]
+    },
+    {
+      "id": "auftakt-sonne",
+      "text": "Dann wird es wärmer, und der Nebel löst sich auf. Jetzt können sie sehen, was geschehen ist.",
+      "see": "The fog grows thin; the first dark shapes on the plain; cut before they are clear",
+      "facts": [
+        "livy-six-thousand-surrender",
+        "polybius-six-thousand-surrender"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge sieben: Nebel am Trasimenischen See.",
+      "see": "The title over the lake in the mist",
+      "facts": [
+        "trasimene-ambush"
+      ]
+    },
+    {
+      "id": "sumpf-weg",
+      "text": "Im Frühjahr will Hannibal nach Etrurien. Dort sind die Felder reich genug, um sein Heer zu ernähren, und dort bedroht er Rom unmittelbarer als im Norden. Aber der Konsul Gaius Flaminius lagert bereits mit einem Heer in Etrurien, bei der Stadt Arretium, und die bequemen Wege dorthin sind den Römern gut bekannt. Also nimmt Hannibal den kurzen Weg durch die Sümpfe am Arno, die in diesem Jahr noch höher unter Wasser stehen als sonst.",
+      "see": "The mountains from above; behind them golden fields and a red block before a town; the green arrow leaves the roads and goes into blue",
+      "facts": [
+        "hannibal-takes-the-marsh-road",
+        "goldsworthy-porretta-pass",
+        "livy-hannibal-provokes-flaminius"
+      ]
+    },
+    {
+      "id": "sumpf-ordnung",
+      "text": "Vorn gehen seine besten Soldaten, die Libyer und die Iberer, zusammen mit dem Gepäck. Ihnen folgen die Kelten, und am Ende kommen die Reiter und sein Bruder Mago. Er soll dafür sorgen, dass keiner der Kelten umkehrt.",
+      "see": "The column in three parts wades in: dark, bright, and behind them the riders like a gate",
+      "facts": [
+        "marsh-marching-order"
+      ]
+    },
+    {
+      "id": "sumpf-marsch",
+      "text": "Bei Polybius kommen die Ersten mit einiger Mühe voran, weil vor ihnen noch niemand den Boden zertreten hat. Die Kelten dagegen versinken in tiefem Schlamm, und umkehren können sie nicht, weil hinter ihnen die Reiter kommen. Vier Tage und drei Nächte dauert der Marsch durch das Wasser, und Schlaf ist kaum möglich. Um sich kurz auszuruhen, legen sich die Männer auf ihr Gepäck oder auf die Körper der toten Lasttiere.",
+      "see": "Mud up to the knees; the middle of the column breaks up; at night small heaps rise from the water, on each a sleeping man",
+      "facts": [
+        "marsh-marching-order",
+        "marsh-four-days-three-nights"
+      ]
+    },
+    {
+      "id": "sumpf-auge",
+      "text": "Hannibal sitzt auf dem einzigen Elefanten, der noch lebt. Seine Augen haben sich entzündet, und die Schmerzen sind schrecklich. Um sie behandeln zu lassen, müsste er anhalten, doch in diesem Sumpf ist das nicht möglich. So verliert er auf einem Auge die Sehkraft.",
+      "see": "One great dark shape above the water; the rider holds a hand before his face",
+      "facts": [
+        "hannibal-loses-an-eye"
+      ]
+    },
+    {
+      "id": "sumpf-ziel",
+      "text": "Dieser Weg hat ihn viele Männer, viele Tiere und ein Auge gekostet. Aber er ist in Etrurien angekommen, auf einem Weg, mit dem niemand gerechnet hat, und Flaminius ist nicht mehr weit.",
+      "see": "The head of the column climbs on to dry ground; on the horizon the walls of Arretium",
+      "facts": [
+        "marsh-four-days-three-nights",
+        "hannibal-loses-an-eye",
+        "polybius-hannibal-studies-flaminius",
+        "goldsworthy-porretta-pass"
+      ]
+    },
+    {
+      "id": "konsul-heere",
+      "text": "Rom hat zwei Heere, die ihn aufhalten sollen. Flaminius lagert vor den Mauern von Arretium, und der andere Konsul, Gnaeus Servilius, steht auf der anderen Seite des Gebirges bei Ariminum. Flaminius allein hat deutlich weniger Soldaten als Hannibal. Für die Römer kommt es also darauf an, dass die beiden Heere zusammenfinden, bevor es zur Schlacht kommt.",
+      "see": "Italy cut by the mountains: a red block to the left, a red block to the right, the green one coming down the left side",
+      "facts": [
+        "allies-freed-in-winter-quarters",
+        "livy-hannibal-provokes-flaminius",
+        "goldsworthy-council-warning-doubted"
+      ]
+    },
+    {
+      "id": "konsul-rom",
+      "text": "In Rom sind viele Senatoren wütend auf Flaminius. Ein Konsul muss dort zuerst Gelübde ablegen und die Götter befragen, bevor er in den Krieg zieht, und Flaminius ist ohne all das abgereist. Zwei Konsuln habe man gewählt, sagen sie, aber man habe nur einen.",
+      "see": "The Capitol: one consul at the altar, beside him an empty place",
+      "facts": [
+        "livy-flaminius-without-auspices"
+      ]
+    },
+    {
+      "id": "konsul-zeichen",
+      "text": "Zur selben Zeit treffen Meldungen von schlimmen Vorzeichen ein. Zwei Schilde sollen Blut geschwitzt haben, und am hellen Tag sollen zwei Monde aufgegangen sein. In einer Stadt ist ein Orakeltäfelchen herausgefallen, und darauf steht, dass Mars seinen Speer schüttelt.",
+      "see": "Lights flicker at places all over Italy: a shield, two moons, a small wooden tablet",
+      "facts": [
+        "livy-prodigies-217"
+      ]
+    },
+    {
+      "id": "plan-fragen",
+      "text": "Hannibal lässt sein Heer neben den Sümpfen ausruhen und zieht Erkundigungen ein. Er fragt nach den Wegen und danach, wo sein Heer zu essen findet. Und er will wissen, was für ein Mann Flaminius ist.",
+      "see": "The green camp at the edge of the water; riders go out and come back; Hannibal listens, a cloth over one eye",
+      "facts": [
+        "livy-hannibal-provokes-flaminius",
+        "polybius-hannibal-studies-flaminius"
+      ]
+    },
+    {
+      "id": "plan-antwort",
+      "text": "Dieser Konsul, so hört er, kann die Menge begeistern, versteht aber wenig vom Krieg und ist sich seines Erfolges zu sicher. Jeder Kämpfer sucht die Stelle, an der sein Gegner schlecht geschützt ist. Hannibal hat sie jetzt gefunden, und es ist keine Lücke in einer Rüstung, sondern der Charakter des Konsuls.",
+      "see": "The red banner of Flaminius comes close; behind it the cheering crowd of the Forum",
+      "facts": [
+        "polybius-hannibal-studies-flaminius"
+      ]
+    },
+    {
+      "id": "plan-hunger",
+      "text": "Direkt vor Arretium kann er nicht lange auf eine Schlacht warten. Sein Heer lebt nur von dem, was es im Land findet, und an einem Ort sind die Vorräte schnell aufgebraucht. Er muss also weiterziehen, und er will, dass Flaminius ihm folgt.",
+      "see": "Round the green camp the golden fields turn grey, ring after ring",
+      "facts": [
+        "goldsworthy-council-warning-doubted",
+        "livy-hannibal-provokes-flaminius"
+      ]
+    },
+    {
+      "id": "plan-koeder",
+      "text": "Deshalb zieht er an dem römischen Heer einfach vorbei und verwüstet das Land dahinter. Er rechnet damit, dass Flaminius das nicht aushält, weil er den Spott des Volkes fürchtet und den Sieg für sich allein haben will. Dann läuft er ihm nach, ohne auf Servilius zu warten.",
+      "see": "The green arrow bends round the red block and goes on south; behind it a thin red dotted line, not yet drawn to the end",
+      "facts": [
+        "polybius-hannibal-studies-flaminius",
+        "livy-hannibal-provokes-flaminius"
+      ]
+    },
+    {
+      "id": "rauch-zug",
+      "text": "Mitten durch Etrurien zieht nun Hannibals Heer, plündert das Land und brennt es nieder. Der Konsul soll es sehen. In allen Richtungen steigt Rauch auf.",
+      "see": "Column after column of smoke, from Arretium to the horizon; on the wall a single figure",
+      "facts": [
+        "livy-hannibal-provokes-flaminius",
+        "livy-council-advises-waiting",
+        "trasimene-ambush"
+      ]
+    },
+    {
+      "id": "rauch-rat",
+      "text": "Bei Polybius und Livius raten ihm seine Offiziere, auf Servilius zu warten. Vielleicht wurde das aber erst später erzählt, damit ein einziger Mann die Schuld an allem trägt.",
+      "see": "The council in the tent, hands raised; then the picture turns pale like an old drawing",
+      "facts": [
+        "livy-council-advises-waiting",
+        "goldsworthy-council-warning-doubted",
+        "trasimene-ambush"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "rauch-grund",
+      "text": "Flaminius tut jedenfalls nur, was wohl jeder römische Feldherr dieser Zeit getan hätte. Vor seinen Augen brennt das Land von Roms Verbündeten, und niemand stellt sich Hannibal in den Weg. Wenn wir hier sitzen bleiben, spottet Flaminius, dann kann er ja ungestört bis vor die Mauern von Rom ziehen.",
+      "see": "Refugees with carts on the road to the camp; Flaminius points past them at the smoke",
+      "facts": [
+        "goldsworthy-council-warning-doubted",
+        "livy-council-advises-waiting"
+      ]
+    },
+    {
+      "id": "rauch-pferd",
+      "text": "Er befiehlt den Aufbruch und springt auf sein Pferd, doch es stürzt und wirft ihn ab. Dann meldet man ihm auch noch, dass ein Feldzeichen so fest im Boden steckt, dass der Träger es nicht herausziehen kann. Sie sollen es eben ausgraben, antwortet Flaminius.",
+      "see": "A horse goes down before the lines; a soldier pulls with both hands at a pole that will not move",
+      "facts": [
+        "livy-flaminius-omens"
+      ]
+    },
+    {
+      "id": "rauch-ketten",
+      "text": "Die Offiziere sind über diese Zeichen erschrocken, aber die Soldaten folgen ihm voller Zuversicht. Hinter dem Heer gehen Leute ohne Waffen her, die auf Beute hoffen, und bei Polybius sind es sogar mehr als die Soldaten selbst. Sie tragen Ketten und Fesseln bei sich, vermutlich für die Gefangenen, die sie erwarten.",
+      "see": "The red column marches out; behind it a long loose crowd, iron glints on their shoulders",
+      "facts": [
+        "livy-flaminius-omens",
+        "polybius-chains-for-the-prisoners"
+      ]
+    },
+    {
+      "id": "see-ort",
+      "text": "Hannibal ist inzwischen am Trasimenischen See. An einer Stelle reichen die Berge dort fast bis ans Wasser, und dazwischen bleibt nur ein schmaler Durchgang. Dahinter wird das Land breiter, eine Ebene am Ufer, und über ihr erheben sich Hügel.",
+      "see": "The camera follows the shore: rock and water come together, then the land opens like a bowl",
+      "facts": [
+        "livy-trasimene-defile",
+        "polybius-trasimene-dispositions"
+      ]
+    },
+    {
+      "id": "see-falle",
+      "text": "Wer hier hineinmarschiert, ist zwischen dem See und den Bergen eingeschlossen, sobald jemand den Durchgang hinter ihm versperrt.",
+      "see": "A dotted line goes in through the narrow place; behind it a green bar slides shut",
+      "facts": [
+        "livy-trasimene-dispositions",
+        "polybius-trasimene-dispositions"
+      ]
+    },
+    {
+      "id": "see-nacht",
+      "text": "Am Ende der Ebene schlägt Hannibal auf einem Hügel sein Lager auf, so offen, dass jeder es sehen kann. Dort bleibt er mit den Libyern und den Iberern. Alle anderen führt man in der Nacht um die Berge herum, bis sie verborgen hinter den Hügeln stehen. Seine Reiter warten dort, wo die Römer hereinkommen.",
+      "see": "Fires on the far hill for all to see; in the dark long lines wind round behind the hills and go still",
+      "facts": [
+        "livy-trasimene-dispositions",
+        "polybius-trasimene-dispositions"
+      ]
+    },
+    {
+      "id": "see-stille",
+      "text": "Das ist schwieriger, als es klingt. Männer aus vielen Völkern müssen im Dunkeln den richtigen Platz finden, ohne sich zu verirren und ohne dass der Feind etwas bemerkt. Und am Morgen darf keiner von ihnen zu früh angreifen.",
+      "see": "Close along the hidden lines: Celts, slingers, riders with a hand over the horse's mouth",
+      "facts": [
+        "goldsworthy-trasimene-site-unknown",
+        "goldsworthy-trasimene-rare-feat"
+      ]
+    },
+    {
+      "id": "see-flaminius",
+      "text": "Am Abend ist auch Flaminius am See und schlägt am Ufer sein Lager auf. Er schickt keine Kundschafter voraus, aber darauf achten römische Heere in dieser Zeit selten. Am nächsten Tag will er Hannibal einholen.",
+      "see": "A red camp at the water, small lights; between it and the dark hills only the narrow place",
+      "facts": [
+        "flaminius-enters-at-dawn",
+        "goldsworthy-trasimene-site-unknown"
+      ]
+    },
+    {
+      "id": "morgen-nebel",
+      "text": "Beim ersten Licht lässt Flaminius das Heer aufbrechen, am Ufer entlang und durch die enge Stelle. Vom See ist Nebel aufgestiegen, und er liegt unten auf der Ebene dichter als oben auf den Hügeln. So können Hannibals Männer einander sehen, während die Römer durch das Weiß marschieren.",
+      "see": "From above: the hilltops stand in clear air, full of men; below them a red column goes into the white",
+      "facts": [
+        "flaminius-enters-at-dawn",
+        "livy-mist-thicker-on-plain"
+      ]
+    },
+    {
+      "id": "morgen-warten",
+      "text": "Der Konsul bemerkt nur die Feinde, die vor ihm stehen. Hannibal dagegen wartet, bis der größte Teil der Römer in der Ebene ist und die vordersten schon nahe an ihn herangekommen sind. Dann gibt er das Zeichen.",
+      "see": "The last red blocks pass the narrow place; a hand on the far hill goes up",
+      "facts": [
+        "flaminius-enters-at-dawn",
+        "trasimene-ambush"
+      ]
+    },
+    {
+      "id": "kampf-schrei",
+      "text": "Von allen Seiten zugleich stürmen seine Männer die Hänge hinunter. Die Römer hören das Geschrei, bevor sie den Feind richtig sehen, und daran merken sie, dass sie umzingelt sind. Manche werden angegriffen, bevor sie ihr Schwert ziehen können.",
+      "see": "Green pours down every slope into the fog and is gone in it; the red column stops",
+      "facts": [
+        "livy-mist-thicker-on-plain",
+        "trasimene-ambush"
+      ]
+    },
+    {
+      "id": "kampf-chaos",
+      "text": "Im Nebel helfen den Männern die Ohren mehr als die Augen. Die Offiziere können nicht eingreifen, weil sie nicht erkennen, was um sie herum geschieht, und kaum ein Soldat steht noch bei seiner eigenen Einheit. Sie kämpfen in Gruppen, die der Zufall zusammengewürfelt hat.",
+      "see": "Inside the fog: heads turn left and right, shapes run past, small knots of men back to back",
+      "facts": [
+        "livy-earthquake-unfelt",
+        "trasimene-ambush"
+      ]
+    },
+    {
+      "id": "kampf-beben",
+      "text": "Während die Männer am See kämpfen, erschüttert ein Erdbeben Italien, und in vielen Städten stürzen große Teile ein. Livius erzählt, dass in der Schlacht kein Einziger davon etwas bemerkt.",
+      "see": "The ground shakes the whole map; walls fall in far towns; at the lake nobody lifts his head",
+      "facts": [
+        "livy-earthquake-unfelt"
+      ]
+    },
+    {
+      "id": "kampf-konsul",
+      "text": "Bei Polybius ist Flaminius verzweifelt. Bei Livius bleibt er unerschrocken und eilt immer dorthin, wo seine Leute in Not sind. Fast drei Stunden dauert die Schlacht, und am härtesten wird rings um den Konsul gekämpft.",
+      "see": "One round red piece moves from knot to knot, and wherever it goes the fight grows thicker",
+      "facts": [
+        "trasimene-ambush",
+        "livy-ducarius-kills-flaminius",
+        "livy-earthquake-unfelt"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "kampf-ducarius",
+      "text": "Seine Rüstung verrät ihn den Feinden, und einer kennt auch sein Gesicht. Es ist Ducarius, ein Reiter vom Volk der Insubrer, gegen das Flaminius früher Krieg geführt hat. Er treibt sein Pferd mitten durch das Gedränge, tötet den Waffenträger des Konsuls und durchbohrt dann Flaminius selbst mit der Lanze.",
+      "see": "A single rider breaks out of the fog straight at the round red piece",
+      "facts": [
+        "livy-ducarius-kills-flaminius"
+      ]
+    },
+    {
+      "id": "kampf-flucht",
+      "text": "Viele Römer werden in den See gedrängt. Einige wollen in ihrer Rüstung davonschwimmen und ertrinken. Viele waten so weit hinaus, wie sie noch stehen können, und auch in das Wasser folgen ihnen Hannibals Reiter. Sie heben die Hände und bitten um ihr Leben, aber es hilft ihnen nicht.",
+      "see": "The shore; heads on the grey water, more and more of them; then horses wade in",
+      "facts": [
+        "livy-ducarius-kills-flaminius",
+        "trasimene-lake-drownings"
+      ]
+    },
+    {
+      "id": "sonne-sicht",
+      "text": "Auf der Anhöhe hören die sechstausend Römer das alles und wissen nicht, wer gewinnt. Erst als die Sonne den Nebel auflöst, liegt die Ebene klar vor ihnen. Ihr Heer gibt es nicht mehr.",
+      "see": "The opening again; this time the fog goes, and the plain is still",
+      "facts": [
+        "livy-six-thousand-surrender",
+        "polybius-six-thousand-surrender"
+      ]
+    },
+    {
+      "id": "sonne-maharbal",
+      "text": "Sie ziehen ab, so schnell sie können. Aber Hannibal schickt ihnen Maharbal hinterher, der schon vor Sagunt für ihn die Belagerung geführt hat. Er umstellt sie und verspricht ihnen das Leben, wenn sie die Waffen abgeben, und sie geben auf.",
+      "see": "The red crowd hurries off over the hills; a green ring closes round it; weapons fall on a heap",
+      "facts": [
+        "polybius-six-thousand-surrender",
+        "livy-six-thousand-surrender",
+        "livy-hannibal-leaves-maharbal"
+      ]
+    },
+    {
+      "id": "sonne-ketten",
+      "text": "Doch bei Polybius erklärt Hannibal den Gefangenen, dass Maharbal ihnen ohne seine Erlaubnis gar nichts versprechen durfte. Bei Livius lässt er sie alle in Ketten legen. Ketten hatte auch der Zug dabei, der voller Hoffnung hinter dem römischen Heer hergegangen war.",
+      "see": "Iron on the ground, dropped by the crowd that followed the army; a hand picks it up",
+      "facts": [
+        "polybius-six-thousand-surrender",
+        "livy-six-thousand-surrender",
+        "polybius-chains-for-the-prisoners"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "folge-zahl",
+      "text": "Etwa fünfzehntausend Römer sind tot, darunter der Konsul, und bei Polybius sind noch mehr gefangen. Hannibal hat nach Polybius fünfzehnhundert Männer verloren und nach Livius zweitausendfünfhundert.",
+      "see": "The squares: a whole red field goes dark; on the green side only a few",
+      "facts": [
+        "livy-trasimene-losses",
+        "trasimene-hannibal-losses",
+        "polybius-six-thousand-surrender",
+        "trasimene-ambush"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "folge-verbuendete",
+      "text": "Hannibal lässt nach der Leiche des Flaminius suchen, um ihn zu begraben, aber man findet sie nicht. Die gefangenen Römer behält er. Ihre Verbündeten schickt er wie im Winter ohne Lösegeld nach Hause, und wieder sagt er ihnen, dass er nicht gegen Italien kämpft, sondern für Italien und gegen Rom.",
+      "see": "Again a crowd walks home in all directions; behind them men with torches search among the dead",
+      "facts": [
+        "italian-captives-freed",
+        "allies-freed-in-winter-quarters"
+      ]
+    },
+    {
+      "id": "rom-geruecht",
+      "text": "In Rom kommt die erste Nachricht von der Niederlage an. Erschrocken laufen die Menschen auf dem Forum zusammen. Frauen gehen durch die Straßen und fragen jeden, dem sie begegnen, was mit dem Heer geschehen ist.",
+      "see": "The Forum fills from all streets; faces turn to every newcomer",
+      "facts": [
+        "livy-women-at-the-gates"
+      ]
+    },
+    {
+      "id": "rom-praetor",
+      "text": "Nach der Trebia hat ein Konsul seine Niederlage noch auf den Sturm geschoben. Dieses Mal lässt sich nichts mehr beschönigen. Kurz vor Sonnenuntergang tritt ein Prätor vor die Menge und sagt nur einen Satz: Wir sind in einer großen Schlacht besiegt worden.",
+      "see": "One man on the speaker's platform in the low light; the whole square stands still",
+      "facts": [
+        "praetor-great-battle",
+        "livy-women-at-the-gates",
+        "sempronius-blames-the-storm"
+      ]
+    },
+    {
+      "id": "rom-servilius",
+      "text": "Noch hat Rom den anderen Konsul. Servilius wollte Flaminius helfen und hat ihm viertausend Reiter vorausgeschickt. Doch die Nachricht vom See ist erst drei Tage alt, als die Stadt erfährt, was aus diesen Reitern geworden ist. Maharbal hat fast die Hälfte von ihnen getötet und am nächsten Tag alle anderen gefangen genommen.",
+      "see": "From the right side of the mountains a red arrow, thin and fast; a green one meets it and it breaks off",
+      "facts": [
+        "centenius-cavalry-taken",
+        "centenius-news-three-days"
+      ]
+    },
+    {
+      "id": "rom-offen",
+      "text": "Ohne diese Reiter ist auch das zweite Heer für Hannibal kaum noch eine Gefahr. Er berät mit seinem Bruder und seinen Freunden, wo er als Nächstes angreift, und er ist sich jetzt sicher, dass er am Ende siegt. In Rom muss es so aussehen, als könnte ihn kaum noch etwas aufhalten.",
+      "see": "The road from the lake to Rome, empty; at its upper end a group round a map, and one of them looks south",
+      "facts": [
+        "goldsworthy-trasimene-rare-feat",
+        "trasimene-hannibal-losses",
+        "goldsworthy-pomponius-announces"
+      ]
+    }
+  ]
+}

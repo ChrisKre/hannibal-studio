@@ -1,0 +1,363 @@
+{
+  "title": "Der Preis: nach den zehn Regeln",
+  "language": "de",
+  "beats": [
+    {
+      "id": "auftakt-feuer",
+      "text": "Auf dem offenen Meer vor Karthago brennen Schiffe. Einige Schriftsteller nennen fünfhundert, und es ist die Flotte der Stadt selbst. Die Menschen sehen das Feuer und trauern, als stünde Karthago in Flammen.",
+      "see": "Dusk at sea; a long row of hulls burns from bow to stern, masts fall; on the city walls, small and dark, thousands of people",
+      "facts": [
+        "livy-carthages-fleet-burns",
+        "hoyos-why-the-peace-was-not-worse"
+      ]
+    },
+    {
+      "id": "auftakt-einer",
+      "text": "Kein Sturm hat das getan und keine Seeschlacht. Die Karthager haben ihre Schiffe selbst übergeben, und einer ihrer eigenen Leute hat ihnen dazu geraten. Er steht wohl auch irgendwo dort oben in der Menge. Es ist Hannibal, und er hat diesen Frieden durchgesetzt.",
+      "see": "The camera moves along the faces on the wall, lit from the sea, and stops behind a man in a plain cloak",
+      "facts": [
+        "livy-carthages-fleet-burns",
+        "hannibal-pulls-a-speaker-down",
+        "hoyos-why-the-peace-was-not-worse",
+        "peace-terms-201"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge neunundzwanzig: Der Preis.",
+      "see": "The title over the burning line on the water",
+      "facts": [
+        "livy-carthages-fleet-burns"
+      ]
+    },
+    {
+      "id": "angst-hafen",
+      "text": "Begonnen hat es kurz nach der Schlacht bei Zama. Scipio lässt seine Legionen über Land auf Karthago marschieren und fährt selbst mit der Flotte vor den Hafen. Hannibals Heer ist geschlagen, mehr als zwanzigtausend Mann sind tot, und nur wenige sind entkommen.",
+      "see": "Campaign map: a red arrow by land and one by sea close on the city; inside the walls the camp grounds are empty",
+      "facts": [
+        "livy-ship-with-olive-branches",
+        "zama-losses",
+        "hannibal-escapes-to-adrumetum"
+      ]
+    },
+    {
+      "id": "angst-oelzweige",
+      "text": "Da kommt den Römern ein einzelnes Schiff entgegen, geschmückt mit Wollbinden und Ölzweigen, den Zeichen der Bittenden. An Bord sind zehn der ersten Männer Karthagos, und Hannibal selbst hat geraten, sie zu schicken. Sie strecken Scipio die Zweige entgegen und flehen ihn an, und er sagt ihnen nur, dass sie nach Tunes kommen sollen.",
+      "see": "A ship hung with branches glides toward a wall of Roman bows; ten men stretch out their arms; one Roman officer points along the coast",
+      "facts": [
+        "livy-ship-with-olive-branches"
+      ]
+    },
+    {
+      "id": "angst-kriegsrat",
+      "text": "In Scipios Kriegsrat ist der Zorn groß, denn diese Stadt hat die Waffenruhe gebrochen. Dort wird ernsthaft darüber beraten, ob man Karthago zerstören soll.",
+      "see": "A tent at Tunes; officers talk over each other around a plan of the city; one sweeps his arm across it",
+      "facts": [
+        "livy-why-carthage-is-spared",
+        "carthage-attacks-scipios-envoys"
+      ]
+    },
+    {
+      "id": "angst-mauern",
+      "text": "Zwei Dinge retten die Stadt. Das eine sind ihre Mauern, an denen schon andere Feinde gescheitert sind und die auch Scipio lange aufhalten würden. Das andere ist, dass Scipio die Zeit fehlt. Er muss fürchten, dass ein Nachfolger aus Rom kommt und den Ruhm für einen Krieg erntet, den er gewonnen hat.",
+      "see": "The triple wall of Carthage from the attacker's side, very high; cut to Rome: a man tries on the red cloak of a general",
+      "facts": [
+        "livy-why-carthage-is-spared",
+        "hoyos-why-the-peace-was-not-worse",
+        "livy-a-consul-wants-the-glory"
+      ]
+    },
+    {
+      "id": "angst-dritter",
+      "text": "Und vielleicht gibt es noch einen dritten Grund. Hannibal ist in der Stadt, und wer Karthago belagert, der bekommt es mit dem Mann zu tun, der aus seinen letzten Bürgern noch ein Heer machen könnte. Scipio entscheidet sich für den Frieden.",
+      "see": "At night on the wall a single figure walks from tower to tower; in the Roman tent the plan of the city is rolled up",
+      "facts": [
+        "hoyos-why-the-peace-was-not-worse",
+        "livy-why-carthage-is-spared"
+      ]
+    },
+    {
+      "id": "preis-frei",
+      "text": "Dreißig Gesandte hören sich seine Bedingungen an, und er beginnt mit dem, was die Stadt behalten darf. Karthago behält seine Gesetze und das Land in Afrika, das ihm vor dem Krieg gehörte. Kein römischer Soldat wird in der Stadt stehen, aber dann nennt Scipio den Preis.",
+      "see": "Thirty men on their knees before a chair; a clerk reads; on the map the African land of the city lights up and stays lit",
+      "facts": [
+        "polybius-carthage-keeps-its-laws",
+        "peace-terms-201",
+        "hoyos-why-the-peace-was-not-worse"
+      ]
+    },
+    {
+      "id": "preis-schiffe",
+      "text": "Karthago gibt alle Kriegsschiffe bis auf zehn ab. Als man das letzte Mal über Frieden sprach, hatte Scipio der Stadt noch zwanzig lassen wollen.",
+      "see": "The round war harbour full of ships; one berth after another goes dark until ten are left",
+      "facts": [
+        "peace-terms-201",
+        "livy-scipios-peace-terms-of-203"
+      ]
+    },
+    {
+      "id": "preis-elefanten",
+      "text": "Dazu kommen alle Elefanten, und neue dürfen sie nicht mehr abrichten. Mit siebenunddreißig dieser Tiere stand Hannibal einst am Ufer der Rhone, und nichts machte ihm beim Übergang so viel Mühe wie sie. Später starben fast alle in Regen und Schnee. Bei Zama hatte er mehr als achtzig, und einige rannten durch die Gassen einfach an den Römern vorbei. Nun muss Karthago auch die letzten abgeben.",
+      "see": "Keepers lead elephants out of the vaulted stables in the wall; for a moment one of them stands on a raft on a green river, then in falling snow",
+      "facts": [
+        "peace-terms-201",
+        "elephants-thirty-seven",
+        "elephants-die-after-trebia",
+        "polybius-elephants-run-down-the-lanes",
+        "hannibal-pulls-a-speaker-down",
+        "polybius-hannibals-order-at-zama"
+      ]
+    },
+    {
+      "id": "preis-geld",
+      "text": "Zehntausend Talente Silber sind in fünfzig Jahren zu zahlen, und das ist gut dreimal so viel, wie Karthago nach dem ersten Krieg schuldete. Hundert junge Männer muss es als Geiseln stellen, und keiner davon darf jünger als vierzehn sein. Ein Kind, das in diesem Jahr geboren wird, ist fünfzig, wenn die letzte Rate bezahlt ist.",
+      "see": "Silver bars stacked in a counting house; a calendar of fifty rows; a line of boys and young men says goodbye at a quay",
+      "facts": [
+        "peace-terms-201",
+        "polybius-carthage-keeps-its-laws",
+        "polybius-rome-makes-the-peace-harder"
+      ]
+    },
+    {
+      "id": "preis-krieg",
+      "text": "Dann geht es um künftige Kriege. Außerhalb Afrikas darf Karthago nie wieder einen führen, und in Afrika nur, wenn Rom es erlaubt. Selbst vor der eigenen Haustür entscheidet also Rom, ob die Stadt kämpfen darf.",
+      "see": "The word is read; one of the envoys looks up while the others still nod; on the map a ring closes around the city's land",
+      "facts": [
+        "peace-terms-201"
+      ]
+    },
+    {
+      "id": "preis-masinissa",
+      "text": "Gleich nebenan regiert Masinissa. Karthago soll ihm alles zurückgeben, was ihm oder seinen Vorfahren je gehört hat, Häuser, Land und Städte innerhalb von Grenzen, die man noch festlegen wird. Was das genau ist, darüber wird man noch Jahre später streiten.",
+      "see": "The border between Carthage and Numidia on the map: the line is not drawn through but dotted; on the far side riders look over",
+      "facts": [
+        "polybius-masinissas-claim-in-the-peace",
+        "peace-terms-201",
+        "livy-masinissa-gets-cirta",
+        "livy-masinissa-takes-the-emporia"
+      ]
+    },
+    {
+      "id": "rat-gisgo",
+      "text": "Als die Gesandten diese Bedingungen nach Hause bringen, steht ein Mann auf und spricht dagegen. Bei Livius hört ihm eine Menge zu, die keine Ruhe gibt und für den Krieg doch nicht taugt. Weit kommt er nicht.",
+      "see": "A crowded assembly; a man on the platform, one hand raised; heads nod",
+      "facts": [
+        "hannibal-pulls-a-speaker-down"
+      ]
+    },
+    {
+      "id": "rat-griff",
+      "text": "Hannibal packt ihn und zerrt ihn mit eigenen Händen herunter. Da beginnt das Murren, denn so etwas ist man in einer freien Stadt nicht gewohnt.",
+      "see": "A strong hand closes on a sleeve; the speaker stumbles down the steps; the whole hall rises from its benches",
+      "facts": [
+        "hannibal-pulls-a-speaker-down"
+      ]
+    },
+    {
+      "id": "rat-entschuldigung",
+      "text": "Hannibal entschuldigt sich. Mit neun Jahren, erklärt er bei Livius, hat er die Stadt verlassen, und erst nach sechsunddreißig Jahren ist er zurückgekommen. Den Krieg hat er gelernt, aber wie man sich unter Bürgern benimmt, das müssen sie ihm erst beibringen.",
+      "see": "He stands alone below the platform, palms open; behind him, grey, a boy of nine beside his father at an altar",
+      "facts": [
+        "hannibal-pulls-a-speaker-down",
+        "oath-at-the-altar"
+      ]
+    },
+    {
+      "id": "rat-rede",
+      "text": "Danach redet er für den Frieden, und er redet lange. Vor ein paar Tagen, sagt er bei Polybius, hätte niemand in diesem Saal gewagt, auf solche Bedingungen zu hoffen. Wer noch bei Verstand ist, soll den Göttern dafür danken und beten, dass Rom es sich nicht anders überlegt. Und sie stimmen zu.",
+      "see": "He speaks, counting on his fingers; the benches fall silent row by row; hands go up",
+      "facts": [
+        "hannibal-pulls-a-speaker-down"
+      ]
+    },
+    {
+      "id": "rat-hamilkar",
+      "text": "Vor vierzig Jahren hat schon einmal ein Karthager einen Krieg gegen Rom beenden müssen, der verloren war. Es war Hannibals Vater. Hamilkar schloss den Frieden, und danach quälte ihn der Verlust von Sizilien und Sardinien. Nun ist es der Sohn, der zum Frieden rät.",
+      "see": "Two men side by side across forty years, father and son, each with the same tablet in his hand",
+      "facts": [
+        "polybius-hamilcar-has-to-make-peace",
+        "oath-at-the-altar",
+        "livy-hamilcar-galled-by-sicily-and-sardinia",
+        "livy-war-ends-in-its-seventeenth-year",
+        "hannibal-pulls-a-speaker-down"
+      ]
+    },
+    {
+      "id": "rom-konsul",
+      "text": "Jetzt fehlt noch Rom. Dort brennt der neue Konsul Gnaeus Lentulus darauf, nach Afrika zu gehen. Entweder gewinnt er dort einen leichten Sieg oder er unterschreibt einen berühmten Frieden, und beides wäre ihm recht. Solange er den Auftrag nicht bekommt, lässt er über nichts anderes beraten.",
+      "see": "The Senate house; a man in a new purple border stands in the doorway with crossed arms; behind him petitioners wait",
+      "facts": [
+        "livy-a-consul-wants-the-glory"
+      ]
+    },
+    {
+      "id": "rom-gesandte",
+      "text": "Nach Rom kommen auch die Gesandten Karthagos, und es sind die angesehensten Männer der Stadt. Einer von ihnen ist Hasdrubal Haedus, ein Gegner von Hannibals Partei, und er schiebt die Schuld am Krieg auf die Gier von wenigen. Hätte man auf ihn und auf Hanno gehört, sagt er, dann würde Karthago heute Frieden gewähren und nicht darum bitten.",
+      "see": "White-haired men in foreign robes before the benches; one speaks calmly; a flashback of old Hanno alone among seated senators",
+      "facts": [
+        "livy-by-the-same-gods",
+        "livy-hanno-warns-carthage"
+      ]
+    },
+    {
+      "id": "rom-goetter",
+      "text": "Viele Senatoren sind gerührt, einer aber springt auf und ruft, bei welchen Göttern sie diesen Vertrag denn beschwören wollen, nachdem sie die Götter des letzten betrogen haben. Hasdrubal antwortet, bei denselben, denn die haben ja gezeigt, wie hart sie Vertragsbrüche bestrafen. So erzählt man es sich jedenfalls in Rom.",
+      "see": "A shout from the back benches; every head turns to the old Carthaginian; he waits a breath and answers; a murmur, almost a laugh",
+      "facts": [
+        "livy-by-the-same-gods"
+      ]
+    },
+    {
+      "id": "rom-volk",
+      "text": "Lentulus legt trotzdem Einspruch ein, und da fragt man das Volk, und alle Stimmbezirke Roms sind für den Frieden. Scipio soll ihn schließen, und Scipio soll das Heer nach Hause bringen. Der Krieg ist in seinem siebzehnten Jahr, und nun soll er enden.",
+      "see": "Voters file through wooden lanes, tablets drop into baskets; thirty-five times the same sign; an old woman sits beside an empty chair",
+      "facts": [
+        "livy-a-consul-wants-the-glory",
+        "livy-war-ends-in-its-seventeenth-year",
+        "cannae-dead-livy"
+      ]
+    },
+    {
+      "id": "vollzug-uebergabe",
+      "text": "Dann kommt der Tag, an dem Karthago bezahlt. Die Tore gehen auf, und heraus kommen viertausend römische Gefangene. Einer davon ist ein Senator, und er wird Scipio für den Rest seines Lebens als den Mann verehren, der ihn befreit hat, und in seinem Triumphzug mit der Mütze der freigelassenen Sklaven hinter ihm hergehen.",
+      "see": "A gate; thin men come out, blinking, some hold each other up; an older one with a felt cap kisses the ground",
+      "facts": [
+        "livy-fate-of-the-deserters",
+        "livy-the-name-africanus",
+        "livy-the-name-africanus"
+      ]
+    },
+    {
+      "id": "vollzug-ueberlaeufer",
+      "text": "Nicht alle freuen sich über das offene Tor. Karthago muss auch die Überläufer ausliefern, Männer, die in all den Jahren die Seite gewechselt haben. Die aus den latinischen Städten werden enthauptet, und die Römer unter ihnen nagelt Scipio ans Kreuz.",
+      "see": "A second group comes out of the gate, hands tied, silent; two paths part; on a rise beside the road men set up beams",
+      "facts": [
+        "livy-fate-of-the-deserters"
+      ]
+    },
+    {
+      "id": "vollzug-flotte",
+      "text": "Und dann bringt man die Schiffe hinaus aufs Meer, und auf Scipios Befehl werden sie verbrannt. Mit diesem Feuer endet Karthagos Macht zur See.",
+      "see": "The opening picture again, now from the water: the first torch, the first sail; behind the flames the white city",
+      "facts": [
+        "livy-carthages-fleet-burns",
+        "hoyos-why-the-peace-was-not-worse"
+      ]
+    },
+    {
+      "id": "vollzug-hanno",
+      "text": "Als das alles anfing, hatte der alte Hanno im Rat gewarnt, die Trümmer von Sagunt würden eines Tages auf ihre eigenen Köpfe fallen. Damals hat ihm fast niemand recht gegeben.",
+      "see": "The sinking hulls; over them for a moment the smoking ruins of a Spanish town on a hill",
+      "facts": [
+        "livy-hanno-warns-carthage",
+        "livy-carthages-fleet-burns"
+      ]
+    },
+    {
+      "id": "lachen-rat",
+      "text": "Bald darauf wird das erste Geld fällig, doch die Kassen sind nach dem langen Krieg leer. Also muss es von den Bürgern kommen, und im Rat wird geklagt und geweint. Mitten darin sitzt Hannibal, und er lacht. Hasdrubal Haedus fährt ihn an, dass ausgerechnet er über ihre Tränen lacht, dem sie das alles verdanken.",
+      "see": "Council benches; rich men with wet faces and open account rolls; one man leans back, mouth open, laughing without a sound",
+      "facts": [
+        "livy-hannibal-laughs"
+      ]
+    },
+    {
+      "id": "lachen-antwort",
+      "text": "Wenn man in sein Herz sehen könnte, antwortet er, dann sähe man dort einen Menschen, der vor Kummer fast den Verstand verliert. Weinen hätten sie sollen, als man ihnen die Waffen nahm und die Schiffe verbrannte. Erst jetzt, wo jeder in den eigenen Beutel greifen muss, weinen sie, als trügen sie Karthago zu Grabe.",
+      "see": "Close on his face, the laugh gone; behind him the same people on the wall, dry-eyed, the fire in their pupils",
+      "facts": [
+        "livy-hannibal-laughs"
+      ]
+    },
+    {
+      "id": "lachen-zweifel",
+      "text": "Livius gibt das als Erzählung weiter, und wahrscheinlich hat sie jemand erfunden. Das erste Geld wurde wohl erst zwei Jahre später bezahlt. Aber um das Geld wird es in Karthago noch Streit geben, denn einige der ersten Männer stehlen es aus der Staatskasse, und den Bürgern droht eine schwere Steuer.",
+      "see": "The council hall fades to a drawing on papyrus; then a street: tax collectors at a small workshop, a covered cart enters a rich man's gate",
+      "facts": [
+        "hoyos-the-laugh-is-probably-invented",
+        "livy-hannibal-laughs",
+        "livy-hannibal-finds-the-stolen-money"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "gewinner-masinissa",
+      "text": "In Afrika hat das größte Los ein anderer gezogen. Vor versammeltem Heer übergibt Scipio Masinissa das Reich seines Vaters und dazu Cirta und weiteres Land, das Syphax gehört hat. Einst lag dieser Mann mit einer Wunde in einer Höhle, und man hielt ihn für tot.",
+      "see": "An army in a square; a king in a purple robe takes a sealed tablet; the two Numidian realms on the map melt into one",
+      "facts": [
+        "livy-masinissa-gets-cirta",
+        "polybius-masinissas-claim-in-the-peace",
+        "livy-masinissa-swims-for-his-life"
+      ]
+    },
+    {
+      "id": "gewinner-heimweg",
+      "text": "Dann fährt Scipio nach Hause, auf Sizilien geht er an Land und zieht durch ein Italien, das sich über den Frieden genauso freut wie über den Sieg. Aus den Städten kommen sie ihm entgegen, und an den Straßen stehen die Bauern. In diesem Land hat es eine ganze Jugend lang keinen Sommer ohne fremde Heere gegeben.",
+      "see": "A long road north through Italy; people on both sides, children on shoulders; behind them fields half wild, a burnt farm with a new roof",
+      "facts": [
+        "livy-scipios-road-to-rome",
+        "livy-war-ends-in-its-seventeenth-year",
+        "livy-rome-forgets-to-give-thanks"
+      ]
+    },
+    {
+      "id": "gewinner-triumph",
+      "text": "In Rom feiern sie ihm einen Triumph, wie ihn noch niemand gesehen hat. Hundertdreiundzwanzigtausend Pfund Silber trägt man in die Schatzkammer, und jeder seiner Soldaten bekommt vierhundert Kupfermünzen. Auch verbannte Männer von Cannae hatte er mit nach Afrika genommen. Nach Italien sollten sie nicht zurück, solange dort ein Feind stand, und nun steht dort keiner mehr.",
+      "see": "The triumph on the Sacred Way: silver, elephants, laurel; among the marching veterans old men look up at the roofs as if counting them",
+      "facts": [
+        "livy-scipios-road-to-rome",
+        "livy-men-of-cannae-go-to-africa",
+        "livy-cannae-men-ask-to-fight",
+        "livy-rome-forgets-to-give-thanks"
+      ]
+    },
+    {
+      "id": "gewinner-syphax",
+      "text": "Einen berühmten Gefangenen sucht die Menge vergeblich, denn König Syphax, so schreibt Livius, ist kurz vorher in Tibur gestorben. Nach Polybius dagegen hat man ihn im Triumphzug mitgeführt.",
+      "see": "The place before the chariot: once empty, once with a big man in chains; then a grave by a road in the hills",
+      "facts": [
+        "livy-syphax-in-the-triumph-disputed",
+        "livy-enemies-on-one-couch"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "gewinner-name",
+      "text": "Scipio bekommt einen neuen Namen, und ob ihn zuerst die Soldaten gerufen haben, das Volk oder ein paar schmeichelnde Freunde, das hat schon Livius nicht mehr herausgefunden. Er heißt jetzt Africanus, und kein römischer Feldherr vor ihm hat den Namen eines Volkes getragen, das er besiegt hat.",
+      "see": "The crowd's mouths form one word; it is cut into stone letter by letter",
+      "facts": [
+        "livy-the-name-africanus"
+      ]
+    },
+    {
+      "id": "gewinner-rechnung",
+      "text": "Rom hat für diesen Frieden mit ganzen Heeren bezahlt, und der nächste Krieg zeichnet sich schon ab. Im Osten sitzt König Philipp von Makedonien, der nach Cannae auf Hannibals Sieg gewettet hat. Rom hat ihm bereits ausrichten lassen, dass er seinen Krieg haben kann, wenn er so weitermacht.",
+      "see": "Campaign map: the whole west in one colour; the camera turns east over the Adriatic; legions board ships again",
+      "facts": [
+        "livy-philip-waited-for-a-winner",
+        "macedonians-at-zama-disputed",
+        "hannibal-offers-what-the-war-was-about",
+        "livy-war-ends-in-its-seventeenth-year"
+      ]
+    },
+    {
+      "id": "ende-lebt",
+      "text": "Einer ist übrig geblieben. In den Verträgen steht nichts über ihn, und niemand hat ihn ausgeliefert. Hannibal lebt in Karthago, ein Mann von mehr als fünfundvierzig Jahren, der den Krieg gelernt hat, in einer Stadt, die ohne Roms Erlaubnis keinen mehr führen darf.",
+      "see": "A house in Carthage; a man at a window looks at a harbour with ten ships",
+      "facts": [
+        "peace-terms-201",
+        "hannibal-pulls-a-speaker-down",
+        "livy-hannibals-enemies-write-to-rome"
+      ]
+    },
+    {
+      "id": "ende-briefe",
+      "text": "Feinde hat er auch hier. Unter ihnen sind Männer, die das Geld der Stadt für sich behalten. Eines Tages wird er ihnen in die Bücher schauen. Und dann werden sie Briefe schreiben, an gute Freunde in Rom.",
+      "see": "Night; one window with a lamp where a man reads account rolls; across the street another lamp, a pen, a seal pressed into wax",
+      "facts": [
+        "livy-hannibals-enemies-write-to-rome",
+        "livy-hannibal-finds-the-stolen-money"
+      ]
+    }
+  ]
+}

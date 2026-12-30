@@ -1,0 +1,24 @@
+{
+  "documents": {
+    "goldsworthy-caesar-2006": {
+      "author": "Adrian Goldsworthy",
+      "title": "Caesar",
+      "year": 2006
+    },
+    "landmark-caesar-2017": {
+      "author": "Kurt A. Raaflaub (editor and translator)",
+      "title": "The Landmark Julius Caesar",
+      "year": 2017
+    },
+    "morstein-marx-roman-people-2021": {
+      "author": "Robert Morstein-Marx",
+      "title": "Julius Caesar and the Roman People",
+      "year": 2021
+    },
+    "strauss-death-of-caesar-2015": {
+      "author": "Barry Strauss",
+      "title": "The Death of Caesar",
+      "year": 2015
+    }
+  }
+}

@@ -1,0 +1,1121 @@
+{
+  "script": "afrika-a",
+  "hash": "0972d89e598404ece823e9aebb6f5ff1ba3389192f1fe2fcbf3bb7c467e08f5d",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "auftakt-becher",
+      "n": 1,
+      "text": "In einem Winterlager in Afrika haben einige Männer noch spät in der Nacht getrunken.",
+      "verdict": "supported",
+      "reason": "Polybius 14.4, winter camp 14.1"
+    },
+    {
+      "beat": "auftakt-becher",
+      "n": 2,
+      "text": "Plötzlich wird es draußen hell, und sie laufen hinaus, den Becher noch in der Hand, und sehen, dass die Hütten am Rand des Lagers brennen.",
+      "verdict": "supported",
+      "reason": "Polybius 14.4, first row of huts, cup"
+    },
+    {
+      "beat": "auftakt-becher",
+      "n": 3,
+      "text": "Sie halten es für ein Unglück.",
+      "verdict": "supported",
+      "reason": "Polybius 14.4, thought accidental"
+    },
+    {
+      "beat": "auftakt-frieden",
+      "n": 1,
+      "text": "An einen Angriff denkt hier niemand, denn Gesandte sind hin und her gegangen, und der Friede war schon zum Greifen nah.",
+      "verdict": "supported",
+      "reason": "Polybius 14.2 and 14.4"
+    },
+    {
+      "beat": "auftakt-frieden",
+      "n": 2,
+      "text": "Doch einige der Diener, die mit den Gesandten kamen, waren keine Diener.",
+      "verdict": "supported",
+      "reason": "Polybius 14.1, Livy 30.4 [1]"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge fünfundzwanzig: Zwei Lager in einer Nacht.",
+      "verdict": "supported",
+      "reason": "title only"
+    },
+    {
+      "beat": "sizilien-klage",
+      "n": 1,
+      "text": "Im Jahr zuvor sitzt Publius Scipio noch auf Sizilien und bereitet den Angriff auf Karthago vor.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p288, Livy 28.45 [8]"
+    },
+    {
+      "beat": "sizilien-klage",
+      "n": 2,
+      "text": "Zwei Dinge hat er sich erkämpft, die Erlaubnis zur Überfahrt und ein Heer.",
+      "verdict": "supported",
+      "reason": "Livy 28.45 [8], [13], Goldsworthy p287"
+    },
+    {
+      "beat": "sizilien-klage",
+      "n": 3,
+      "text": "Beides könnte er jetzt verlieren.",
+      "verdict": "supported",
+      "reason": "Livy 29.19 [6]"
+    },
+    {
+      "beat": "sizilien-klage",
+      "n": 4,
+      "text": "In Rom werfen sich Gesandte vor den Konsuln auf den Boden, in Lumpen und mit Ölzweigen in der Hand.",
+      "verdict": "supported",
+      "reason": "Livy 29.16 [6]"
+    },
+    {
+      "beat": "sizilien-klage",
+      "n": 5,
+      "text": "Sie kommen aus Locri in Süditalien, und Scipios Offizier hat ihre Stadt schlimmer ausgeplündert als die Karthager.",
+      "verdict": "supported",
+      "reason": "Livy 29.16 [7], 29.8 [7]-[9]"
+    },
+    {
+      "beat": "sizilien-fabius",
+      "n": 1,
+      "text": "Der alte Fabius war von Anfang an gegen diesen Feldzug.",
+      "verdict": "supported",
+      "reason": "Livy 28.41 [8]-[9]"
+    },
+    {
+      "beat": "sizilien-fabius",
+      "n": 2,
+      "text": "Jetzt verlangt er, dass man Scipio zurückruft und ihm das Kommando nimmt.",
+      "verdict": "supported",
+      "reason": "Livy 29.19 [6]"
+    },
+    {
+      "beat": "sizilien-fabius",
+      "n": 3,
+      "text": "Man erzählt sich auch, dass der Feldherr in Syrakus in griechischem Mantel und Sandalen spazieren geht und Bücher liest, statt an Karthago zu denken.",
+      "verdict": "supported",
+      "reason": "Livy 29.19 [11]-[13]"
+    },
+    {
+      "beat": "sizilien-parade",
+      "n": 1,
+      "text": "Eine Kommission reist nach Sizilien.",
+      "verdict": "supported",
+      "reason": "Livy 29.22 [1]-[3]"
+    },
+    {
+      "beat": "sizilien-parade",
+      "n": 2,
+      "text": "Scipio verteidigt sich nicht mit Worten, sondern lässt sein Heer vor ihr Manöver ausführen und die Flotte im Hafen eine Seeschlacht spielen.",
+      "verdict": "supported",
+      "reason": "Livy 29.22 [1]-[2]"
+    },
+    {
+      "beat": "sizilien-parade",
+      "n": 3,
+      "text": "Dann führt er sie durch seine Waffenkammern und Kornspeicher.",
+      "verdict": "supported",
+      "reason": "Livy 29.22 [3]"
+    },
+    {
+      "beat": "sizilien-parade",
+      "n": 4,
+      "text": "Am Ende fordern ihn die Männer auf, so bald wie möglich überzusetzen.",
+      "verdict": "supported",
+      "reason": "Livy 29.22 [5]"
+    },
+    {
+      "beat": "sizilien-braut",
+      "n": 1,
+      "text": "Zur gleichen Zeit braut sich in Afrika etwas zusammen.",
+      "verdict": "supported",
+      "reason": "Livy 29.23 [1]-[2]"
+    },
+    {
+      "beat": "sizilien-braut",
+      "n": 2,
+      "text": "Scipios Hoffnung dort ist Syphax, der König, bei dem er einst zu Abend gegessen und ein Bündnis geschlossen hat.",
+      "verdict": "supported",
+      "reason": "Livy 28.18 [4], [12], 29.23 [2]"
+    },
+    {
+      "beat": "sizilien-braut",
+      "n": 3,
+      "text": "Doch damals lag noch jemand mit am Tisch.",
+      "verdict": "supported",
+      "reason": "Livy 28.18 [5]"
+    },
+    {
+      "beat": "sizilien-braut",
+      "n": 4,
+      "text": "Hasdrubal, der Sohn des Gisgo, hat dem König seine Tochter Sophoniba zur Frau gegeben, und Syphax ist hingerissen von ihr.",
+      "verdict": "supported",
+      "reason": "Livy 29.23 [3]-[7], Goldsworthy p292"
+    },
+    {
+      "beat": "sizilien-warnung",
+      "n": 1,
+      "text": "Weil Hasdrubal weiß, wie schnell der König seine Meinung ändert, lässt er ihn gleich Gesandte nach Sizilien schicken, solange die Liebe frisch ist.",
+      "verdict": "supported",
+      "reason": "Livy 29.23 [6]-[7]"
+    },
+    {
+      "beat": "sizilien-warnung",
+      "n": 2,
+      "text": "Scipio soll nicht auf alte Versprechen bauen, richten sie aus.",
+      "verdict": "supported",
+      "reason": "Livy 29.23 [7]"
+    },
+    {
+      "beat": "sizilien-warnung",
+      "n": 3,
+      "text": "Wenn er mit einem Heer nach Afrika kommt, muss Syphax für das Land kämpfen, in dem er geboren ist, und für das Land seiner Frau.",
+      "verdict": "supported",
+      "reason": "Livy 29.23 [10]"
+    },
+    {
+      "beat": "sizilien-luege",
+      "n": 1,
+      "text": "Damit ist der wichtigste Verbündete weg, bevor der Feldzug begonnen hat.",
+      "verdict": "supported",
+      "reason": "Livy 29.24 [2], 29.23 [2]"
+    },
+    {
+      "beat": "sizilien-luege",
+      "n": 2,
+      "text": "Noch weiß es das Heer nicht, aber die Boten des Königs sind in Syrakus gesehen worden.",
+      "verdict": "supported",
+      "reason": "Livy 29.24 [4]"
+    },
+    {
+      "beat": "sizilien-luege",
+      "n": 3,
+      "text": "Scipio schickt sie eilig fort und tritt vor seine Männer.",
+      "verdict": "supported",
+      "reason": "Livy 29.24 [2], [5]"
+    },
+    {
+      "beat": "sizilien-luege",
+      "n": 4,
+      "text": "Auch Syphax, erzählt er ihnen, will nur wissen, warum sie noch immer nicht in Afrika sind.",
+      "verdict": "supported",
+      "reason": "Livy 29.24 [6]"
+    },
+    {
+      "beat": "ueberfahrt-cannae",
+      "n": 1,
+      "text": "In Lilybaeum auf Sizilien sammelt er sein Heer.",
+      "verdict": "supported",
+      "reason": "Livy 29.24 [10]"
+    },
+    {
+      "beat": "ueberfahrt-cannae",
+      "n": 2,
+      "text": "Sein Kern sind die Legionen von Cannae, die seit ihrer Niederlage verbannt sind und nicht nach Hause dürfen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p287, p218"
+    },
+    {
+      "beat": "ueberfahrt-cannae",
+      "n": 3,
+      "text": "Scipio weiß, dass sie nicht aus Feigheit verloren haben.",
+      "verdict": "supported",
+      "reason": "Livy 29.24 [12]"
+    },
+    {
+      "beat": "ueberfahrt-cannae",
+      "n": 4,
+      "text": "Er mustert Mann für Mann, und nur wer zu alt oder zu schwach ist, bleibt zurück.",
+      "verdict": "supported",
+      "reason": "Livy 29.24 [13], Goldsworthy p287"
+    },
+    {
+      "beat": "ueberfahrt-zahl",
+      "n": 1,
+      "text": "Wie viele es am Ende sind, weiß niemand genau.",
+      "verdict": "supported",
+      "reason": "Livy 29.25 [1], Goldsworthy p287"
+    },
+    {
+      "beat": "ueberfahrt-zahl",
+      "n": 2,
+      "text": "Livius findet Zahlen zwischen zwölftausend und fünfunddreißigtausend und will sich nicht entscheiden.",
+      "verdict": "supported",
+      "reason": "Livy 29.25 [2]-[3]"
+    },
+    {
+      "beat": "ueberfahrt-zahl",
+      "n": 3,
+      "text": "Wahrscheinlich sind es zwischen fünfundzwanzigtausend und dreißigtausend, und Reiter hat er nur wenige, weil sich Pferde so schlecht über das Meer bringen lassen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p287-p288"
+    },
+    {
+      "beat": "ueberfahrt-licht",
+      "n": 1,
+      "text": "Vierhundert Frachtschiffe legen ab, und nur vierzig Kriegsschiffe schützen sie.",
+      "verdict": "supported",
+      "reason": "Livy 29.26 [3], 29.25 [10]"
+    },
+    {
+      "beat": "ueberfahrt-licht",
+      "n": 2,
+      "text": "Nachts trägt jedes Kriegsschiff ein Licht und jeder Frachter zwei, und auf dem Schiff des Feldherrn brennen drei.",
+      "verdict": "supported",
+      "reason": "Livy 29.25 [11]"
+    },
+    {
+      "beat": "ueberfahrt-nebel",
+      "n": 1,
+      "text": "Dann kommt Nebel auf, so dicht, dass die Schiffe einander beinahe rammen.",
+      "verdict": "supported",
+      "reason": "Livy 29.27 [6]"
+    },
+    {
+      "beat": "ueberfahrt-nebel",
+      "n": 2,
+      "text": "Am Morgen reißt er auf, der Steuermann sieht schon das Land, dann verschwindet alles wieder.",
+      "verdict": "supported",
+      "reason": "Livy 29.27 [7]-[8], [10]"
+    },
+    {
+      "beat": "ueberfahrt-nebel",
+      "n": 3,
+      "text": "Die ganze Flotte wirft Anker und wartet.",
+      "verdict": "supported",
+      "reason": "Livy 29.27 [11]"
+    },
+    {
+      "beat": "ueberfahrt-kap",
+      "n": 1,
+      "text": "Erst am nächsten Tag vertreibt der Wind den Nebel, und Afrika liegt vor ihnen.",
+      "verdict": "supported",
+      "reason": "Livy 29.27 [12]"
+    },
+    {
+      "beat": "ueberfahrt-kap",
+      "n": 2,
+      "text": "Scipio fragt nach dem Namen des nächsten Kaps.",
+      "verdict": "supported",
+      "reason": "Livy 29.27 [12]"
+    },
+    {
+      "beat": "ueberfahrt-kap",
+      "n": 3,
+      "text": "Man nennt es das Kap des Schönen, und er sagt, dass ihm dieses Vorzeichen gefällt.",
+      "verdict": "supported",
+      "reason": "Livy 29.27 [12]"
+    },
+    {
+      "beat": "ueberfahrt-kap",
+      "n": 4,
+      "text": "Dort landet er, und keine karthagische Flotte hat ihn aufgehalten.",
+      "verdict": "supported",
+      "reason": "Livy 29.27 [13], Hoyos c13.3"
+    },
+    {
+      "beat": "afrika-strassen",
+      "n": 1,
+      "text": "Auf dem Land fliehen die Menschen.",
+      "verdict": "supported",
+      "reason": "Livy 29.28 [2]-[3]"
+    },
+    {
+      "beat": "afrika-strassen",
+      "n": 2,
+      "text": "Männer, Frauen und Kinder füllen die Straßen und treiben ihr Vieh vor sich her, als würde ganz Afrika verlassen.",
+      "verdict": "supported",
+      "reason": "Livy 29.28 [3]"
+    },
+    {
+      "beat": "afrika-strassen",
+      "n": 3,
+      "text": "Karthago schließt die Tore und besetzt die Mauern.",
+      "verdict": "supported",
+      "reason": "Livy 29.28 [8]"
+    },
+    {
+      "beat": "afrika-strassen",
+      "n": 4,
+      "text": "Seit fast fünfzig Jahren hat man hier kein römisches Heer mehr gesehen, nur Schiffe, die plündern und wieder verschwinden.",
+      "verdict": "supported",
+      "reason": "Livy 29.28 [5]-[6]"
+    },
+    {
+      "beat": "afrika-masinissa",
+      "n": 1,
+      "text": "Bald nach der Landung kommt Masinissa zu Scipio.",
+      "verdict": "supported",
+      "reason": "Livy 29.29 [4]"
+    },
+    {
+      "beat": "afrika-masinissa",
+      "n": 2,
+      "text": "Er war der beste Reiterführer Karthagos, bis er heimlich die Seite wechselte.",
+      "verdict": "supported",
+      "reason": "Livy 28.35 [2], [9]-[13]"
+    },
+    {
+      "beat": "afrika-masinissa",
+      "n": 3,
+      "text": "Inzwischen hat Syphax ihm sein Königreich weggenommen und beherrscht ganz Numidien.",
+      "verdict": "supported",
+      "reason": "Hoyos c13.1"
+    },
+    {
+      "beat": "afrika-masinissa",
+      "n": 4,
+      "text": "Er bringt wahrscheinlich nur zweihundert Reiter mit, denn er ist selbst ein Mann auf der Flucht.",
+      "verdict": "supported",
+      "reason": "Livy 29.29 [4], 29.33 [10]"
+    },
+    {
+      "beat": "afrika-salaeca",
+      "n": 1,
+      "text": "Aber auch wenige Numidier können viel ausrichten, wenn der Richtige sie führt.",
+      "verdict": "supported",
+      "reason": "Livy 29.34 [5], [13]-[15]"
+    },
+    {
+      "beat": "afrika-salaeca",
+      "n": 2,
+      "text": "Viertausend karthagische Reiter sitzen in einer Stadt in der Nähe.",
+      "verdict": "supported",
+      "reason": "Livy 29.34 [6]"
+    },
+    {
+      "beat": "afrika-salaeca",
+      "n": 3,
+      "text": "Masinissa reitet bis vor das Tor, lässt sich angreifen und weicht zurück, Schritt für Schritt, bis zu den Hügeln, hinter denen Scipio mit der römischen Reiterei wartet.",
+      "verdict": "supported",
+      "reason": "Livy 29.34 [8]-[13]"
+    },
+    {
+      "beat": "afrika-salaeca",
+      "n": 4,
+      "text": "Der Feldherr des Feindes und tausend seiner Männer kommen nicht mehr zurück.",
+      "verdict": "supported",
+      "reason": "Livy 29.34 [15]"
+    },
+    {
+      "beat": "afrika-utica",
+      "n": 1,
+      "text": "Für den weiteren Krieg will Scipio einen festen Stützpunkt haben, und dafür hat er sich Utica ausgesucht.",
+      "verdict": "supported",
+      "reason": "Livy 29.35 [6]"
+    },
+    {
+      "beat": "afrika-utica",
+      "n": 2,
+      "text": "Vierzig Tage lang greift er die Stadt von Land und vom Meer an, mit allen Maschinen, die er hat.",
+      "verdict": "supported",
+      "reason": "Livy 29.35 [7]-[8], [12]"
+    },
+    {
+      "beat": "afrika-utica",
+      "n": 3,
+      "text": "Utica hält stand, und dann kommen Hasdrubal und Syphax mit ihren Heeren.",
+      "verdict": "supported",
+      "reason": "Livy 29.35 [10]-[12]"
+    },
+    {
+      "beat": "afrika-kap",
+      "n": 1,
+      "text": "Scipio muss abziehen und baut sein Winterlager auf einer schmalen Landzunge im Meer.",
+      "verdict": "supported",
+      "reason": "Livy 29.35 [12]-[13]"
+    },
+    {
+      "beat": "afrika-kap",
+      "n": 2,
+      "text": "Hinter ihm liegt Wasser, vor ihm stehen zwei feindliche Heere, und im Winter wird kaum ein Schiff ihm Verstärkung bringen.",
+      "verdict": "supported",
+      "reason": "Hoyos c13.3, Livy 29.35 [13]"
+    },
+    {
+      "beat": "afrika-kap",
+      "n": 3,
+      "text": "Bei Polybius sind es zusammen mehr als neunzigtausend Mann.",
+      "verdict": "supported",
+      "reason": "Polybius 14.1 [14]"
+    },
+    {
+      "beat": "afrika-kap",
+      "n": 4,
+      "text": "So viele hätte man wohl nicht den ganzen Winter ernähren können, aber in der Überzahl sind sie wahrscheinlich deutlich.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p292-p293"
+    },
+    {
+      "beat": "afrika-hannibal",
+      "n": 1,
+      "text": "Währenddessen sitzt Hannibal in Italien, kämpft bei Kroton gegen einen Konsul und kommt nicht vom Fleck.",
+      "verdict": "supported",
+      "reason": "Livy 29.36 [4]-[9], Hoyos c13.3"
+    },
+    {
+      "beat": "afrika-hannibal",
+      "n": 2,
+      "text": "Warum er nicht nach Hause fährt, ist schwer zu verstehen, vielleicht will Hasdrubal in Afrika das Kommando für sich selbst haben.",
+      "verdict": "supported",
+      "reason": "Hoyos c13.3"
+    },
+    {
+      "beat": "winter-angebot",
+      "n": 1,
+      "text": "Im Winter belagert Scipio weiter Utica.",
+      "verdict": "supported",
+      "reason": "Polybius 14.1, Goldsworthy p292"
+    },
+    {
+      "beat": "winter-angebot",
+      "n": 2,
+      "text": "Da macht Syphax einen Vorschlag.",
+      "verdict": "supported",
+      "reason": "Polybius 14.1, Goldsworthy p293"
+    },
+    {
+      "beat": "winter-angebot",
+      "n": 3,
+      "text": "Die Karthager sollen Italien verlassen und die Römer Afrika, und was dazwischen liegt, behält jeder so, wie er es jetzt hat.",
+      "verdict": "supported",
+      "reason": "Polybius 14.1"
+    },
+    {
+      "beat": "winter-angebot",
+      "n": 4,
+      "text": "Spanien wäre dann römisch, und der Krieg vorbei.",
+      "verdict": "supported",
+      "reason": "Hoyos c13.3"
+    },
+    {
+      "beat": "winter-hoffnung",
+      "n": 1,
+      "text": "Scipio lehnt ab, aber er lässt das Gespräch nicht abreißen, weil er hofft, dass Syphax seiner Frau irgendwann überdrüssig wird und zu ihm zurückkehrt.",
+      "verdict": "supported",
+      "reason": "Polybius 14.1"
+    },
+    {
+      "beat": "winter-hoffnung",
+      "n": 2,
+      "text": "Denn eine offene Schlacht will er bei so vielen Gegnern lieber vermeiden.",
+      "verdict": "supported",
+      "reason": "Polybius 14.1"
+    },
+    {
+      "beat": "winter-hoffnung",
+      "n": 3,
+      "text": "Also gehen seine Boten weiter in den Lagern ein und aus.",
+      "verdict": "supported",
+      "reason": "Polybius 14.1"
+    },
+    {
+      "beat": "winter-huetten",
+      "n": 1,
+      "text": "Eines Tages erzählen ihm seine Boten, wie die Feinde wohnen.",
+      "verdict": "supported",
+      "reason": "Polybius 14.1 [6]"
+    },
+    {
+      "beat": "winter-huetten",
+      "n": 2,
+      "text": "Die Karthager haben sich Hütten aus Holz und Zweigen gebaut, ohne ein bisschen Erde darauf.",
+      "verdict": "supported",
+      "reason": "Polybius 14.1 [6]"
+    },
+    {
+      "beat": "winter-huetten",
+      "n": 3,
+      "text": "Die Numidier schlafen unter Schilf und Laub, und viele liegen sogar außerhalb des Grabens.",
+      "verdict": "supported",
+      "reason": "Polybius 14.1 [7], Livy 30.3 [9]"
+    },
+    {
+      "beat": "winter-diener",
+      "n": 1,
+      "text": "Da ändert Scipio seinen Ton und lässt Syphax andeuten, dass man sich vielleicht doch einig werden könnte.",
+      "verdict": "supported",
+      "reason": "Polybius 14.1, hint through the envoys"
+    },
+    {
+      "beat": "winter-diener",
+      "n": 2,
+      "text": "Der König ist begeistert, und nun kommen die Gesandten öfter und bleiben manchmal mehrere Tage.",
+      "verdict": "supported",
+      "reason": "Polybius 14.1, Livy 30.4 [3]"
+    },
+    {
+      "beat": "winter-diener",
+      "n": 3,
+      "text": "Jedes Mal sind ein paar schmutzige Diener dabei, um die sich niemand kümmert, während die Herren verhandeln.",
+      "verdict": "supported",
+      "reason": "Polybius 14.1, Livy 30.4 [1]-[2]"
+    },
+    {
+      "beat": "winter-spaeher",
+      "n": 1,
+      "text": "In Wirklichkeit sind es erfahrene Offiziere.",
+      "verdict": "supported",
+      "reason": "Livy 30.4 [1], Polybius 14.1 [13]"
+    },
+    {
+      "beat": "winter-spaeher",
+      "n": 2,
+      "text": "Sie merken sich, wo die Eingänge sind, wo die Wachen stehen und wann sie abgelöst werden, und jedes Mal kommen andere mit, damit möglichst viele das Lager kennen.",
+      "verdict": "supported",
+      "reason": "Livy 30.4 [2]-[3]"
+    },
+    {
+      "beat": "winter-spaeher",
+      "n": 3,
+      "text": "Am Ende weiß Scipio über die beiden Lager wahrscheinlich mehr als mancher, der darin schläft.",
+      "verdict": "supported",
+      "reason": "Livy 30.4 [2]-[3], marked as a guess"
+    },
+    {
+      "beat": "winter-falle",
+      "n": 1,
+      "text": "Dann lässt er Syphax fragen, ob auch Karthago einverstanden ist, und seine Gesandten sollen erst zurückkehren, wenn sie eine Antwort haben.",
+      "verdict": "supported",
+      "reason": "Polybius 14.2"
+    },
+    {
+      "beat": "winter-falle",
+      "n": 2,
+      "text": "Jetzt glaubt der König, dass es ernst ist.",
+      "verdict": "supported",
+      "reason": "Polybius 14.2"
+    },
+    {
+      "beat": "winter-falle",
+      "n": 3,
+      "text": "Seine neu angekommenen Truppen lagern inzwischen vor dem Graben.",
+      "verdict": "supported",
+      "reason": "Polybius 14.2"
+    },
+    {
+      "beat": "winter-falle",
+      "n": 4,
+      "text": "Hasdrubal stimmt zu, und voller Freude schickt Syphax die Nachricht zu Scipio.",
+      "verdict": "supported",
+      "reason": "Polybius 14.2, Livy 30.4 [6]"
+    },
+    {
+      "beat": "winter-rat",
+      "n": 1,
+      "text": "Scipio antwortet, dass er selbst diesen Frieden sehr gern hätte.",
+      "verdict": "supported",
+      "reason": "Polybius 14.2"
+    },
+    {
+      "beat": "winter-rat",
+      "n": 2,
+      "text": "Leider sei sein Kriegsrat dagegen.",
+      "verdict": "supported",
+      "reason": "Polybius 14.2"
+    },
+    {
+      "beat": "winter-rat",
+      "n": 3,
+      "text": "Damit sind die Verhandlungen für Scipio beendet, und niemand soll ihm vorwerfen können, er habe einen Waffenstillstand gebrochen.",
+      "verdict": "supported",
+      "reason": "Polybius 14.2"
+    },
+    {
+      "beat": "winter-rat",
+      "n": 4,
+      "text": "Ob das nach den Regeln seiner Zeit genügt hat, ist fraglich.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p294"
+    },
+    {
+      "beat": "winter-rat",
+      "n": 5,
+      "text": "Die Männer in den Hütten ahnen jedenfalls nichts.",
+      "verdict": "supported",
+      "reason": "Polybius 14.4"
+    },
+    {
+      "beat": "nacht-tarnung",
+      "n": 1,
+      "text": "Auch seine eigenen Soldaten wissen nicht, was er vorhat.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p293"
+    },
+    {
+      "beat": "nacht-tarnung",
+      "n": 2,
+      "text": "Er lässt Schiffe mit Belagerungsmaschinen ins Wasser ziehen und den Hügel über Utica besetzen, und er kündigt einen Angriff auf die Stadt an.",
+      "verdict": "supported",
+      "reason": "Polybius 14.2, Livy 30.4 [10]-[11], Goldsworthy p293"
+    },
+    {
+      "beat": "nacht-tarnung",
+      "n": 3,
+      "text": "In Wahrheit sollen die Männer auf dem Hügel nur verhindern, dass die Besatzung sein schwach bewachtes Lager überfällt.",
+      "verdict": "supported",
+      "reason": "Polybius 14.2, Livy 30.4 [12]"
+    },
+    {
+      "beat": "nacht-marsch",
+      "n": 1,
+      "text": "Um die Mittagszeit ruft er seine Offiziere zusammen und sagt es ihnen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p293"
+    },
+    {
+      "beat": "nacht-marsch",
+      "n": 2,
+      "text": "Als am Abend wie immer die Trompeten blasen, legt sich niemand schlafen.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p293"
+    },
+    {
+      "beat": "nacht-marsch",
+      "n": 3,
+      "text": "Die Legionen marschieren aus dem Tor.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p293, Polybius 14.4"
+    },
+    {
+      "beat": "nacht-marsch",
+      "n": 4,
+      "text": "Bis zum Feind sind es etwa zwölf Kilometer, und Masinissa, der das Land kennt, hat geholfen, den Weg zu finden.",
+      "verdict": "supported",
+      "reason": "Polybius 14.4, Goldsworthy p293"
+    },
+    {
+      "beat": "nacht-teilung",
+      "n": 1,
+      "text": "Lange vor Sonnenaufgang sind sie da, und Scipio teilt das Heer.",
+      "verdict": "supported",
+      "reason": "Polybius 14.4"
+    },
+    {
+      "beat": "nacht-teilung",
+      "n": 2,
+      "text": "Laelius und Masinissa sollen das Lager des Syphax angreifen, er selbst übernimmt das andere, in dem Hasdrubal liegt.",
+      "verdict": "supported",
+      "reason": "Polybius 14.4"
+    },
+    {
+      "beat": "nacht-teilung",
+      "n": 3,
+      "text": "Aber er wartet noch, bis das erste Lager brennt.",
+      "verdict": "supported",
+      "reason": "Polybius 14.4"
+    },
+    {
+      "beat": "nacht-schilf",
+      "n": 1,
+      "text": "Die ersten Fackeln fliegen in die Hütten am Rand.",
+      "verdict": "supported",
+      "reason": "Polybius 14.4, first row set alight"
+    },
+    {
+      "beat": "nacht-schilf",
+      "n": 2,
+      "text": "Das Schilf brennt sofort, und weil alles so eng steht, springt das Feuer von einer Reihe zur nächsten und ist nicht mehr aufzuhalten.",
+      "verdict": "supported",
+      "reason": "Polybius 14.4, reeds in 14.1 [15]"
+    },
+    {
+      "beat": "nacht-schilf",
+      "n": 3,
+      "text": "Die Männer kommen aus dem Bett oder vom Trinken, sie haben keine Waffen dabei, und keiner von ihnen denkt an einen Feind, nicht einmal der König.",
+      "verdict": "supported",
+      "reason": "Polybius 14.4, without arms in 14.5"
+    },
+    {
+      "beat": "nacht-ausgang",
+      "n": 1,
+      "text": "An den Ausgängen drängen sie sich, viele werden niedergetreten, viele verbrennen.",
+      "verdict": "supported",
+      "reason": "Polybius 14.4"
+    },
+    {
+      "beat": "nacht-ausgang",
+      "n": 2,
+      "text": "Und wer es hinaus schafft, kommt genau dort an, wo Masinissa steht.",
+      "verdict": "supported",
+      "reason": "Polybius 14.4"
+    },
+    {
+      "beat": "nacht-ausgang",
+      "n": 3,
+      "text": "Er hat sich überlegt, welche Wege sie nehmen würden.",
+      "verdict": "supported",
+      "reason": "Polybius 14.4"
+    },
+    {
+      "beat": "nacht-ausgang",
+      "n": 4,
+      "text": "Sie sterben, ohne zu begreifen, was ihnen geschieht.",
+      "verdict": "supported",
+      "reason": "Polybius 14.4"
+    },
+    {
+      "beat": "nacht-zuschauer",
+      "n": 1,
+      "text": "Zwei Kilometer weiter sehen die Karthager den roten Himmel.",
+      "verdict": "supported",
+      "reason": "Polybius 14.5, 14.1 [14]"
+    },
+    {
+      "beat": "nacht-zuschauer",
+      "n": 2,
+      "text": "Auch sie glauben an einen Unfall, und einige rennen los, um ihren Freunden löschen zu helfen.",
+      "verdict": "supported",
+      "reason": "Polybius 14.5"
+    },
+    {
+      "beat": "nacht-zuschauer",
+      "n": 3,
+      "text": "Alle anderen laufen vor das Tor, so wie sie sind, ohne Waffen, und starren in die Flammen.",
+      "verdict": "supported",
+      "reason": "Polybius 14.5"
+    },
+    {
+      "beat": "nacht-zuschauer",
+      "n": 4,
+      "text": "Durch die Dunkelheit rückt Scipio mit der Hälfte seiner Römer langsam heran.",
+      "verdict": "supported",
+      "reason": "Polybius 14.4"
+    },
+    {
+      "beat": "nacht-schlag",
+      "n": 1,
+      "text": "Auf diesen Augenblick hat er gewartet.",
+      "verdict": "supported",
+      "reason": "Polybius 14.5 (succeeded to his best wishes)"
+    },
+    {
+      "beat": "nacht-schlag",
+      "n": 2,
+      "text": "Seine Männer fallen über die Zuschauer her, stürmen das Lager und werfen ihre Fackeln hinein.",
+      "verdict": "supported",
+      "reason": "Polybius 14.5, Livy 30.6 [4]-[5]"
+    },
+    {
+      "beat": "nacht-schlag",
+      "n": 3,
+      "text": "Auch Holz und Zweige brennen, und das Feuer breitet sich rasch aus.",
+      "verdict": "supported",
+      "reason": "Polybius 14.5, 14.1 [6], Livy 30.6 [5]"
+    },
+    {
+      "beat": "nacht-schlag",
+      "n": 4,
+      "text": "Die Gassen sind voll von Pferden, Lasttieren und Menschen, und niemand kann mehr eine Abwehr ordnen.",
+      "verdict": "supported",
+      "reason": "Polybius 14.5"
+    },
+    {
+      "beat": "nacht-hasdrubal",
+      "n": 1,
+      "text": "Hasdrubal begreift, was geschieht, denn wenn zwei Lager in derselben Nacht brennen, ist das kein Unglück.",
+      "verdict": "supported",
+      "reason": "Polybius 14.5"
+    },
+    {
+      "beat": "nacht-hasdrubal",
+      "n": 2,
+      "text": "Er versucht gar nicht mehr, etwas zu retten, und flieht mit ein paar Reitern.",
+      "verdict": "supported",
+      "reason": "Polybius 14.5"
+    },
+    {
+      "beat": "nacht-hasdrubal",
+      "n": 3,
+      "text": "Auch Syphax entkommt, aber beide Lager und beide Heere sind vernichtet.",
+      "verdict": "supported",
+      "reason": "Polybius 14.5, Livy 30.6 [6]-[7]"
+    },
+    {
+      "beat": "nacht-zahl",
+      "n": 1,
+      "text": "Vierzigtausend Tote zählt Livius, und auch wenn das übertrieben sein sollte, gibt es das Heer nicht mehr.",
+      "verdict": "supported",
+      "reason": "Livy 30.6 [6]-[8]"
+    },
+    {
+      "beat": "nacht-zahl",
+      "n": 2,
+      "text": "Für Polybius ist diese Nacht die glänzendste und kühnste Tat, die Scipio je gelungen ist.",
+      "verdict": "supported",
+      "reason": "Polybius 14.5, end"
+    },
+    {
+      "beat": "nacht-zahl",
+      "n": 3,
+      "text": "Er schreibt aber auch, dass man sich ihr Grauen nicht vorstellen kann und dass es alles übertraf, was bis dahin überliefert war.",
+      "verdict": "supported",
+      "reason": "Polybius 14.5"
+    },
+    {
+      "beat": "nacht-preis",
+      "n": 1,
+      "text": "Ob Scipio den Frieden, den Syphax ihm anbot, hätte annehmen sollen, darüber kann man streiten.",
+      "verdict": "supported",
+      "reason": "Hoyos c13.4"
+    },
+    {
+      "beat": "nacht-preis",
+      "n": 2,
+      "text": "Vielleicht hat er den Ruhm gewollt, diesen Krieg nicht nur zu beenden, sondern zu gewinnen.",
+      "verdict": "supported",
+      "reason": "Hoyos c13.4"
+    },
+    {
+      "beat": "ebenen-rat",
+      "n": 1,
+      "text": "In Karthago rechnet man damit, dass Scipio nun vor der Stadt erscheint.",
+      "verdict": "supported",
+      "reason": "Livy 30.7 [4], Polybius 14.6"
+    },
+    {
+      "beat": "ebenen-rat",
+      "n": 2,
+      "text": "Im Rat wollen die einen Hannibal zurückholen und die anderen um Frieden bitten.",
+      "verdict": "supported",
+      "reason": "Polybius 14.6, Livy 30.7 [6]"
+    },
+    {
+      "beat": "ebenen-rat",
+      "n": 3,
+      "text": "Doch beide verlieren die Abstimmung.",
+      "verdict": "supported",
+      "reason": "Polybius 14.6, Livy 30.7 [7]"
+    },
+    {
+      "beat": "ebenen-rat",
+      "n": 4,
+      "text": "Karthago stellt ein neues Heer auf und bittet Syphax, im Krieg zu bleiben.",
+      "verdict": "supported",
+      "reason": "Polybius 14.6, Livy 30.7 [7]-[8]"
+    },
+    {
+      "beat": "ebenen-frau",
+      "n": 1,
+      "text": "Syphax ist eigentlich schon auf dem Heimweg.",
+      "verdict": "supported",
+      "reason": "Polybius 14.7"
+    },
+    {
+      "beat": "ebenen-frau",
+      "n": 2,
+      "text": "Da fleht ihn seine Frau unter Tränen an, ihren Vater und ihre Heimat nicht im Stich zu lassen, und er bleibt.",
+      "verdict": "supported",
+      "reason": "Livy 30.7 [8]-[9], Polybius 14.7"
+    },
+    {
+      "beat": "ebenen-frau",
+      "n": 3,
+      "text": "Außerdem sind viertausend Keltiberer aus Spanien gelandet, angeworbene Söldner.",
+      "verdict": "supported",
+      "reason": "Polybius 14.7, Livy 30.7 [10]"
+    },
+    {
+      "beat": "ebenen-frau",
+      "n": 4,
+      "text": "In Karthago macht das Gerücht zehntausend daraus, die niemand aufhalten kann, und plötzlich wollen wieder alle kämpfen.",
+      "verdict": "supported",
+      "reason": "Polybius 14.7"
+    },
+    {
+      "beat": "ebenen-marsch",
+      "n": 1,
+      "text": "In dreißig Tagen steht ein neues Heer von mindestens dreißigtausend Mann auf den Großen Ebenen.",
+      "verdict": "supported",
+      "reason": "Polybius 14.7"
+    },
+    {
+      "beat": "ebenen-marsch",
+      "n": 2,
+      "text": "Scipio erfährt davon, lässt vor Utica nur einen Teil seiner Leute zurück und ist am fünften Tag da.",
+      "verdict": "supported",
+      "reason": "Polybius 14.8"
+    },
+    {
+      "beat": "ebenen-fluegel",
+      "n": 1,
+      "text": "Schon beim ersten Angriff brechen beide Flügel der Karthager zusammen, der eine unter den Reitern aus Italien, der andere unter Masinissa.",
+      "verdict": "supported",
+      "reason": "Polybius 14.8, Livy 30.8 [5]-[7]"
+    },
+    {
+      "beat": "ebenen-fluegel",
+      "n": 2,
+      "text": "Nach Polybius sind sie schon zu oft geschlagen worden, nach Livius haben sie zu wenig Übung.",
+      "verdict": "supported",
+      "reason": "Polybius 14.8, Livy 30.8 [7]"
+    },
+    {
+      "beat": "ebenen-fluegel",
+      "n": 3,
+      "text": "Nur in der Mitte bleiben die viertausend Keltiberer stehen, obwohl sie jetzt allein sind.",
+      "verdict": "supported",
+      "reason": "Livy 30.8 [8], 30.7 [10], Polybius 14.8"
+    },
+    {
+      "beat": "ebenen-keltiberer",
+      "n": 1,
+      "text": "Sie haben keine Wahl, denn sie kennen das Land nicht und wissen nicht, wohin sie fliehen sollen.",
+      "verdict": "supported",
+      "reason": "Polybius 14.8, Livy 30.8 [8]"
+    },
+    {
+      "beat": "ebenen-keltiberer",
+      "n": 2,
+      "text": "Gnade können sie auch nicht erwarten, weil Scipio ihrem Volk in Spanien nie etwas getan hat und sie trotzdem gegen ihn gekommen sind.",
+      "verdict": "supported",
+      "reason": "Polybius 14.8, Livy 30.8 [8]"
+    },
+    {
+      "beat": "ebenen-keltiberer",
+      "n": 3,
+      "text": "Er schickt seine hinteren Reihen links und rechts um sie herum.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p296, Polybius 14.8"
+    },
+    {
+      "beat": "ebenen-keltiberer",
+      "n": 4,
+      "text": "Sie sterben fast alle auf der Stelle, und während die Römer mit ihnen beschäftigt sind, entkommen Hasdrubal und Syphax noch einmal.",
+      "verdict": "supported",
+      "reason": "Polybius 14.8, Livy 30.8 [9]"
+    },
+    {
+      "beat": "tunis-staedte",
+      "n": 1,
+      "text": "Nun gibt es in Afrika kein Heer mehr, das Scipio aufhalten könnte.",
+      "verdict": "supported",
+      "reason": "Polybius 14.10"
+    },
+    {
+      "beat": "tunis-staedte",
+      "n": 2,
+      "text": "Eine Stadt nach der anderen kommt in seine Hand, die einen ergeben sich aus Furcht, und die anderen nimmt er mit Gewalt.",
+      "verdict": "supported",
+      "reason": "Polybius 14.9, Livy 30.9 [2]"
+    },
+    {
+      "beat": "tunis-staedte",
+      "n": 3,
+      "text": "Karthagos Untertanen sind ohnehin bereit, die Seite zu wechseln, denn der lange Krieg in Spanien hat sie viel Geld gekostet.",
+      "verdict": "supported",
+      "reason": "Polybius 14.9"
+    },
+    {
+      "beat": "tunis-staedte",
+      "n": 4,
+      "text": "Scipio zieht bis nach Tunes, und von hier kann er Karthago sehen, und Karthago sieht ihn.",
+      "verdict": "supported",
+      "reason": "Polybius 14.10, Livy 30.9 [10]-[12]"
+    },
+    {
+      "beat": "tunis-beschluss",
+      "n": 1,
+      "text": "Im Rat der Stadt werden jetzt alle Vorschläge auf einmal angenommen.",
+      "verdict": "supported",
+      "reason": "Polybius 14.9"
+    },
+    {
+      "beat": "tunis-beschluss",
+      "n": 2,
+      "text": "Man rüstet sich für eine Belagerung, man denkt über Friedensbedingungen nach, und man schickt die Flotte gegen Scipios Schiffe vor Utica.",
+      "verdict": "supported",
+      "reason": "Polybius 14.9-14.10, Livy 30.9 [4]-[7]"
+    },
+    {
+      "beat": "tunis-beschluss",
+      "n": 3,
+      "text": "Und ohne Zeit zu verlieren, segeln Gesandte nach Italien, denn sie sollen Hannibal nach Hause holen.",
+      "verdict": "supported",
+      "reason": "Polybius 14.10, Livy 30.9 [9]"
+    },
+    {
+      "beat": "tunis-flotte",
+      "n": 1,
+      "text": "Während Scipio noch sein Lager baut, sieht er die karthagische Flotte auslaufen.",
+      "verdict": "supported",
+      "reason": "Polybius 14.10, Livy 30.10 [1]"
+    },
+    {
+      "beat": "tunis-flotte",
+      "n": 2,
+      "text": "Seine Schiffe vor Utica sind mit Belagerungsmaschinen beladen und können nicht kämpfen.",
+      "verdict": "supported",
+      "reason": "Polybius 14.10, Livy 30.10 [2]-[3]"
+    },
+    {
+      "beat": "tunis-flotte",
+      "n": 3,
+      "text": "Er eilt zurück, lässt die Frachter in drei oder vier Reihen vor die Kriegsschiffe legen und mit Masten und Tauen zu einer Mauer zusammenbinden.",
+      "verdict": "supported",
+      "reason": "Polybius 14.10, Livy 30.10 [4]-[5]"
+    },
+    {
+      "beat": "tunis-zeit",
+      "n": 1,
+      "text": "Dass ihm die Zeit dazu reicht, verdankt er den Karthagern.",
+      "verdict": "supported",
+      "reason": "Livy 30.10 [8], [21]"
+    },
+    {
+      "beat": "tunis-zeit",
+      "n": 2,
+      "text": "Sie fahren so langsam, dass sie erst am nächsten Tag angreifen.",
+      "verdict": "supported",
+      "reason": "Livy 30.10 [9]-[11]"
+    },
+    {
+      "beat": "tunis-zeit",
+      "n": 3,
+      "text": "Mit eisernen Haken reißen sie schließlich etwa sechzig Frachter aus der Mauer und schleppen sie nach Hause.",
+      "verdict": "supported",
+      "reason": "Livy 30.10 [16]-[20]"
+    },
+    {
+      "beat": "tunis-zeit",
+      "n": 4,
+      "text": "In der Stadt jubelt man darüber, als wäre es ein großer Sieg, denn es ist seit Langem der erste.",
+      "verdict": "supported",
+      "reason": "Livy 30.10 [20]"
+    },
+    {
+      "beat": "tunis-ende",
+      "n": 1,
+      "text": "Syphax ist entkommen und hat noch immer sein ganzes Reich.",
+      "verdict": "supported",
+      "reason": "Polybius 14.8, Hoyos c13.1"
+    },
+    {
+      "beat": "tunis-ende",
+      "n": 2,
+      "text": "Laelius und Masinissa sind ihm schon auf den Fersen.",
+      "verdict": "supported",
+      "reason": "Polybius 14.9"
+    },
+    {
+      "beat": "tunis-ende",
+      "n": 3,
+      "text": "Für Laelius ist es ein Befehl.",
+      "verdict": "supported",
+      "reason": "Polybius 14.9"
+    },
+    {
+      "beat": "tunis-ende",
+      "n": 4,
+      "text": "Masinissa aber hat an diesen König einst sein eigenes Reich verloren, und an der Seite des Syphax steht Sophoniba.",
+      "verdict": "supported",
+      "reason": "Hoyos c13.1, Polybius 14.7"
+    }
+  ]
+}

@@ -1,7 +1,8 @@
 {
   "number": 29,
   "title": "Der Preis",
-  "status": "outline",
+  "status": "draft",
+  "script": "der-frieden-a",
   "span": {
     "from": "202",
     "to": "201"
@@ -34,6 +35,26 @@
   ],
   "seen": {
     "outline": [
+      "hannibal-pulls-a-speaker-down",
+      "hoyos-the-laugh-is-probably-invented",
+      "hoyos-why-the-peace-was-not-worse",
+      "livy-a-consul-wants-the-glory",
+      "livy-by-the-same-gods",
+      "livy-carthages-fleet-burns",
+      "livy-fate-of-the-deserters",
+      "livy-hannibal-laughs",
+      "livy-masinissa-gets-cirta",
+      "livy-scipios-road-to-rome",
+      "livy-ship-with-olive-branches",
+      "livy-syphax-in-the-triumph-disputed",
+      "livy-the-name-africanus",
+      "livy-war-ends-in-its-seventeenth-year",
+      "livy-why-carthage-is-spared",
+      "peace-terms-201",
+      "polybius-carthage-keeps-its-laws",
+      "polybius-masinissas-claim-in-the-peace"
+    ],
+    "script": [
       "hannibal-pulls-a-speaker-down",
       "hoyos-the-laugh-is-probably-invented",
       "hoyos-why-the-peace-was-not-worse",

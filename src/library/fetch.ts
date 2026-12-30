@@ -5,17 +5,19 @@
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
-import { type Chapters, type Unit, gutenbergDio, lacusCurtius, perseusTei } from "./extract.ts";
+import { type Chapters, type Unit, articlePages, gutenbergDio, gutenbergNumbered, lacusCurtius, perseusTei } from "./extract.ts";
 
 export interface Download {
   url: string;
   sha256?: string;
-  format: "lacuscurtius" | "perseus-tei" | "gutenberg-dio";
+  format: "lacuscurtius" | "perseus-tei" | "gutenberg-dio" | "gutenberg-numbered" | "pdf-article";
   /** The book of `chapters`; 0 for a work without books (Appian's Iberica), whose passages are named by chapter alone. */
   book: number;
   chapters: [number, number];
   /** Perseus only: what `chapters` counts where the work has no chapters: `letter` (Cicero) or `fragment` (Appian's Gallic History). */
   unit?: Unit;
+  /** PDF articles only: the printed page of the first PDF page, and the height of the body's type, which sets it apart from the notes. */
+  pdf?: { first: number; size: number };
   /** More stretches of the same download, each a book and a range of its chapters (#107: Polybius 3, 7–11, 14–15). */
   more?: { book: number; chapters: [number, number] }[];
 }
@@ -34,12 +36,20 @@ export interface Meta {
 const sha256 = (b: Buffer | string) => createHash("sha256").update(b).digest("hex");
 
 /** Same URL, same file in the cache. Downloads are data, never run. */
-export const cachePath = (root: string, url: string): string => join(root, "data", "cache", "downloads", `${sha256(url).slice(0, 16)}.${url.endsWith(".xml") ? "xml" : "html"}`);
+export const cachePath = (root: string, url: string): string => join(root, "data", "cache", "downloads", `${sha256(url).slice(0, 16)}.${/\.(xml|pdf)$/.exec(url)?.[1] ?? "html"}`);
 
 export function extract(d: Download, body: string, book = d.book, chapters = d.chapters): Chapters {
   const [from, to] = chapters;
   if (d.format === "gutenberg-dio") return gutenbergDio(body, book, from, to);
+  if (d.format === "gutenberg-numbered") return gutenbergNumbered(body, from, to);
   return d.format === "lacuscurtius" ? lacusCurtius(body, from, to) : perseusTei(body, book, from, to, d.unit);
+}
+
+/** An article's pages, read from its PDF. pdfjs is loaded only here: the other formats work without the packages. */
+async function article(d: Download, file: string, [from, to]: [number, number]): Promise<Chapters> {
+  if (!d.pdf) throw new Error(`${d.url}: a pdf-article needs "pdf": { "first", "size" }`);
+  const { pdfLayout } = await import("./pdf.ts");
+  return articlePages(await pdfLayout(file), d.pdf.first, d.pdf.size, from, to);
 }
 
 /** A passage is named book.chapter, or chapter alone in a work without books (book 0). */
@@ -70,10 +80,10 @@ export async function rebuild(root: string, doc: string, opts: { offline?: boole
   const text = bytes.toString("utf8");
   const passages = new Map<string, string>();
   for (const { book, chapters: [from, to] } of stretches(d)) {
-    const chapters = extract(d, text, book, [from, to]);
+    const chapters = d.format === "pdf-article" ? await article(d, file, [from, to]) : extract(d, text, book, [from, to]);
     const missing = Array.from({ length: to - from + 1 }, (_, i) => from + i).filter((n) => !chapters.get(n)?.trim());
     if (missing.length) throw new Error(`${doc}: chapters ${missing.map((n) => (d.more?.length ? `${book}.${n}` : n)).join(", ")} were not found in the download`);
-    for (const [n, t] of chapters) passages.set(passageId(book, n), t);
+    for (const [n, t] of chapters) passages.set(`${d.format === "pdf-article" ? "p" : ""}${passageId(book, n)}`, t);
   }
   // Passages are only ever what the download gives: old ones that it no longer gives are removed.
   for (const f of readdirSync(dir)) if (f.endsWith(".txt")) rmSync(join(dir, f));

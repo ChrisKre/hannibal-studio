@@ -35,7 +35,7 @@ Built in [#335](https://github.com/ChrisKre/hannibal-studio/issues/335) ([decisi
 ```json
 "packaging": {
   "titles": [{ "id": "a", "text": "37 Elefanten, ein Fluss voller Feinde", "facts": ["elephants-thirty-seven"], "why": "…" }],
-  "thumbnails": [{ "id": "a", "scene": "rhone-uebergang-nah", "at": 458, "light": "golden", "focus": [0.5, 0.5], "zoom": 2, "words": "37 Elefanten", "line": "über die Rhône", "facts": ["elephants-thirty-seven"], "why": "…" }],
+  "thumbnails": [{ "id": "a", "scene": "rhone-am-fluss", "at": 458, "light": "golden", "focus": [0.5, 0.5], "zoom": 2, "words": "37 Elefanten", "line": "über die Rhône", "facts": ["elephants-thirty-seven"], "why": "…" }],
   "picked": { "title": "a", "thumbnail": "b" },
   "sources_url": "https://…"
 }

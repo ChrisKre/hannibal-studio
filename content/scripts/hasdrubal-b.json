@@ -1,0 +1,418 @@
+{
+  "title": "Der zweite Bruder: zweite Fassung, nach den zehn Regeln",
+  "language": "de",
+  "beats": [
+    {
+      "id": "auftakt-signal",
+      "text": "Bei der Stadt Sena lässt Hasdrubal, der Bruder Hannibals, zwei römische Lager beobachten. Seine Späher sollen nachsehen, ob ein Wall größer geworden ist, und zählen, wie oft die Trompete ihr Signal gibt. Kein Lager ist gewachsen. Aber in dem des Prätors erklingt das Signal einmal und in dem des Konsuls zweimal.",
+      "see": "Two Roman camps at dusk near a small coast town; scouts lie in the grass and listen; a trumpet, then a second one",
+      "facts": [
+        "livy-one-trumpet-too-many",
+        "livy-camp-that-does-not-grow"
+      ]
+    },
+    {
+      "id": "auftakt-konsul",
+      "text": "Hasdrubal kennt die Römer lange genug, um zu wissen, was das heißt. Dort sind jetzt zwei Konsuln. Der zweite müsste am anderen Ende Italiens stehen und Hannibal bewachen, und wenn er stattdessen hier ist, dann muss seinem Bruder etwas Schlimmes zugestoßen sein.",
+      "see": "On the map a red banner in the south, facing Hannibal; it fades, and the same banner stands in the north",
+      "facts": [
+        "livy-one-trumpet-too-many",
+        "livy-enemies-made-to-work-together"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge zweiundzwanzig: Der zweite Bruder.",
+      "see": "The title over the two camps",
+      "facts": [
+        "livy-one-trumpet-too-many"
+      ]
+    },
+    {
+      "id": "lage-warnung",
+      "text": "Begonnen hat es einige Monate früher, mit einer Warnung aus Massilia. Hasdrubal ist in Gallien, melden die Gesandten, und weil er viel Gold für Söldner mitbringt, geraten die Gallier in Aufregung. Nur der Winter hält ihn noch auf. Im Frühjahr 207 vor Christus will er über die Alpen nach Italien.",
+      "see": "Campaign map, still, winter: a dark banner in Gaul, the white wall of the Alps, a rider from Massilia on the coast road",
+      "facts": [
+        "livy-massilia-warns-of-hasdrubal",
+        "goldsworthy-panic-of-207"
+      ]
+    },
+    {
+      "id": "lage-hasdrubal",
+      "text": "Es ist der Mann, der Scipio bei Baecula entkommen ist. Hannibal hatte seinen Bruder einst in Spanien zurückgelassen, und dort war er noch, als bei Cannae ein anderer Mann namens Hasdrubal die Reiter geführt hat. Jetzt kommt der Bruder selbst.",
+      "see": "For a moment Baecula, a column that leaves a lost hill; then the field of Cannae with another rider of the same name",
+      "facts": [
+        "hasdrubal-21-elephants",
+        "baecula-hasdrubal-escapes",
+        "hasdrubal-turns-on-the-rear",
+        "livy-hibera-keeps-hasdrubal-out",
+        "livy-hasdrubal-ordered-to-italy"
+      ]
+    },
+    {
+      "id": "lage-angst",
+      "text": "In Rom bricht Panik aus. Seit zehn Jahren steht Hannibal unbesiegt im Land, zwölf Kolonien haben ihre Hilfe verweigert, und erst im Vorjahr hat man zwei Konsuln begraben. Wenn sich nun die beiden Brüder vereinigen, droht ein neues Cannae, und niemand weiß, ob die Stadt das noch einmal übersteht.",
+      "see": "Rome from above; on the map a dark banner in the far south and one in the far north, the city between them",
+      "facts": [
+        "goldsworthy-panic-of-207",
+        "livy-glory-or-revenge",
+        "livy-twelve-colonies-refuse"
+      ]
+    },
+    {
+      "id": "lage-plan",
+      "text": "Deshalb schickt der Senat die beiden neuen Konsuln an die beiden Enden Italiens. Der eine soll im Süden Hannibal festhalten, damit er seinem Bruder nicht entgegenziehen kann, der andere soll Hasdrubal abfangen, sobald er von den Alpen herunterkommt.",
+      "see": "Two red banners leave Rome in opposite directions, one to each end of Italy",
+      "facts": [
+        "livy-enemies-made-to-work-together",
+        "livy-sea-colonies-must-serve"
+      ]
+    },
+    {
+      "id": "konsuln-livius",
+      "text": "Einer von ihnen ist Gaius Claudius Nero, ein tüchtiger Mann, nur vielen zu hitzig. Darum sucht der Senat ihm einen besonnenen Kollegen und kommt auf Marcus Livius. Den hatte das Volk nach seinem ersten Konsulat verurteilt, und er war darüber so verbittert, dass er jahrelang auf dem Land blieb. Als man ihn in die Stadt zurückholte, trug er alte Kleider, langes Haar und einen langen Bart.",
+      "see": "A man with long hair and beard in a worn cloak walks into the senate house; heads turn",
+      "facts": [
+        "livy-salinator-does-not-want-to-be-consul"
+      ]
+    },
+    {
+      "id": "konsuln-weigerung",
+      "text": "Livius will nicht. Wenn sie ihn für einen guten Mann halten, sagt er, dann hätten sie ihn nicht verurteilen dürfen, und wenn er schuldig war, dann dürften sie ihm kein zweites Konsulat anvertrauen. Sie wählen ihn trotzdem.",
+      "see": "The candidate turns his back on the crowd; senators talk at him from all sides",
+      "facts": [
+        "livy-salinator-does-not-want-to-be-consul"
+      ]
+    },
+    {
+      "id": "konsuln-feinde",
+      "text": "Dazu kommt, dass er und Nero verfeindet sind. Livius findet, sie bräuchten sich nicht zu versöhnen, weil jeder sich mehr anstrengt, wenn er fürchten muss, dass der andere auf seine Kosten groß wird. Erst der alte Fabius und der Senat bringen sie dazu, ihren Streit zu begraben. Als Fabius ihn dann mahnt, nicht zu kämpfen, bevor er den Feind kennt, soll Livius geantwortet haben, er greife an, sobald er ihn sieht. Entweder gewinne er Ruhm oder die Freude, dass seine Mitbürger besiegt werden.",
+      "see": "Two men in the senate who do not look at each other; an old man between them",
+      "facts": [
+        "livy-enemies-made-to-work-together",
+        "livy-glory-or-revenge"
+      ]
+    },
+    {
+      "id": "alpen-hasdrubal",
+      "text": "Hasdrubal kommt schneller über die Alpen, als irgendjemand erwartet hat. Als Hannibal hier durchzog, fürchteten die Bergvölker noch um ihre Festungen und ihr Vieh. Inzwischen haben sie begriffen, dass dieser Krieg zwei fernen Mächten gehört und ihre Täler nur der Weg dorthin sind. Sie nehmen Hasdrubal freundlich auf, und manche ziehen sogar mit ihm. Vielleicht hilft auch sein Gold.",
+      "see": "The pass, this time with a road; mountain people stand at the wayside and wave the column through",
+      "facts": [
+        "hasdrubal-crosses-the-alps",
+        "goldsworthy-gold-may-have-eased-the-way"
+      ]
+    },
+    {
+      "id": "alpen-hannibal",
+      "text": "Hannibal ahnt davon nichts. Er weiß zwar, dass sein Bruder in diesem Sommer kommt, aber er selbst hat für den Weg über Rhône und Alpen fünf Monate gebraucht, und deshalb bricht er langsamer aus seinem Winterlager auf.",
+      "see": "Hannibal in winter quarters far in the south; behind him, faded, his own army in the snow",
+      "facts": [
+        "hasdrubal-crosses-the-alps"
+      ]
+    },
+    {
+      "id": "alpen-placentia",
+      "text": "Dann verliert Hasdrubal die Zeit wieder, die er gewonnen hat. In der Ebene liegt Placentia, eine berühmte Kolonie der Römer, und er glaubt, dass ihr Fall alle anderen in Schrecken versetzen würde. Er belagert sie vergeblich. Auch Hannibal hat es jetzt nicht mehr eilig. Er weiß, wie lange eine Belagerung dauert, und an genau dieser Stadt ist er einst selbst gescheitert.",
+      "see": "The dark column stops before the walls of a town on the great river, and the days run past",
+      "facts": [
+        "hasdrubal-crosses-the-alps",
+        "livy-hasdrubal-besieges-placentia"
+      ]
+    },
+    {
+      "id": "sued-grumentum",
+      "text": "Als Hannibal schließlich nach Lukanien zieht, stellt Nero sich ihm bei Grumentum in den Weg. Er benutzt eine List, die auch von Hannibal sein könnte. In der Nacht schickt er einige Kohorten hinter die kahlen Hügel, wo niemand einen Hinterhalt vermutet, und mitten in der Schlacht fallen sie Hannibals Männern in die Flanke. Mehr als achttausend von ihnen sollen gefallen sein.",
+      "see": "Bare hills beside a battlefield; red cohorts rise from behind the ridge and run down into Hannibal's flank",
+      "facts": [
+        "livy-nero-uses-hannibals-trick"
+      ]
+    },
+    {
+      "id": "sued-kreise",
+      "text": "Hannibal schleicht sich davon, während in seinem Lager die Feuer brennen und ein paar Numidier sich auf dem Wall zeigen, als wäre es noch voll. Doch Nero bleibt ihm auf der Spur. Hannibal zieht durch den Süden Italiens hin und her, ohne sich von ihm lösen zu können, und bei Canusium macht er halt. Eine Nachricht von seinem Bruder hat ihn nicht erreicht.",
+      "see": "Many fires, a few riders on a rampart; then the dark banner wanders over the south in loops, a red one always behind it",
+      "facts": [
+        "livy-numidians-at-the-empty-camp",
+        "livy-nero-uses-hannibals-trick",
+        "hoyos-hannibal-goes-in-circles"
+      ]
+    },
+    {
+      "id": "brief-reiter",
+      "text": "Dabei ist eine unterwegs. Hasdrubal hat die Belagerung aufgegeben und sechs Reiter mit einem Brief losgeschickt, vier Gallier und zwei Numidier. Mitten durch die Feinde reiten sie fast durch ganz Italien. Doch Hannibal bleibt nicht an einem Ort. Auf der Suche nach ihm verirren sie sich, und bei Tarent laufen sie Römern in die Arme, die auf den Feldern Futter holen.",
+      "see": "Six riders, four Gauls and two Numidians, cross the whole map of Italy from the river Po to the southern sea",
+      "facts": [
+        "livy-six-riders-with-a-letter",
+        "hoyos-hannibal-goes-in-circles"
+      ]
+    },
+    {
+      "id": "brief-nero",
+      "text": "Unter Androhung der Folter geben sie zu, dass sie einen Brief für Hannibal haben. Mit unversehrtem Siegel wird er zu Nero gebracht. In Umbrien will Hasdrubal seinen Bruder treffen, und durch Umbrien führt eine Straße nach Rom.",
+      "see": "A sealed letter on a Roman table; an interpreter reads aloud; on the map a point in Umbria lights up, and from it a road to Rome",
+      "facts": [
+        "livy-six-riders-with-a-letter",
+        "livy-nero-leaves-his-province",
+        "goldsworthy-meeting-place-unknown",
+        "hoyos-aim-was-rome"
+      ]
+    },
+    {
+      "id": "nero-entschluss",
+      "text": "Nero weiß nun etwas, das Hannibal nicht weiß. Seine Aufgabe ist es, im Süden zu bleiben, denn der Senat hat jedem Konsul seinen Feind zugeteilt. Aber er findet, dass dies nicht die Zeit ist, sich an solche Grenzen zu halten. Er will heimlich nach Norden marschieren, ausgerechnet zu Livius, und mit ihm zusammen Hasdrubal schlagen.",
+      "see": "Nero looks from the letter to Hannibal's camp fires, then north",
+      "facts": [
+        "livy-nero-leaves-his-province",
+        "livy-enemies-made-to-work-together"
+      ]
+    },
+    {
+      "id": "nero-wagnis",
+      "text": "Alles hängt daran, dass Hannibal nichts merkt. Sonst kann er mit seinem ganzen Heer hinter Nero herziehen oder das Lager überfallen, das ohne Feldherrn und ohne seine besten Männer zurückbleibt.",
+      "see": "The still map: the thinned red camp before Hannibal; a dark arrow swallows it, then the picture winds back",
+      "facts": [
+        "livy-rome-waits-to-judge-nero",
+        "livy-nero-refuses-to-rest"
+      ]
+    },
+    {
+      "id": "nero-aufbruch",
+      "text": "Sechstausend Fußsoldaten und tausend Reiter sucht er aus. Er sagt ihnen, sie würden eine Stadt in Lukanien überfallen, und in der Nacht marschieren sie los. Dann biegt er nach Picenum ab, in Richtung Norden. Erst als der Feind weit genug hinter ihnen liegt, verrät er seinen Soldaten, wohin es wirklich geht.",
+      "see": "Night; seven thousand men march out of the gate towards a small town; then the head of the column swings north",
+      "facts": [
+        "livy-nero-leaves-his-province",
+        "livy-crowds-line-neros-road"
+      ]
+    },
+    {
+      "id": "nero-strasse",
+      "text": "Vor ihnen liegen ungefähr vierhundert Kilometer. Boten sind vorausgeritten, damit an der Straße überall Essen bereitsteht und Wagen für alle, die nicht mehr können. Die Männer tragen fast nichts bei sich außer ihren Waffen. Überall stehen Menschen von den Feldern am Weg, beten für sie und bieten ihnen an, was sie haben. Sie nehmen nur, was sie brauchen, und marschieren bei Tag und bei Nacht.",
+      "see": "A road between fields, people on both sides with bread and water; the column does not stop",
+      "facts": [
+        "livy-crowds-line-neros-road",
+        "goldsworthy-neros-march-250-miles",
+        "livy-nero-leaves-his-province",
+        "livy-camp-that-does-not-grow"
+      ]
+    },
+    {
+      "id": "nero-rom",
+      "text": "In Rom weiß man nicht, ob man diesen Konsul loben oder tadeln soll. Früher war nur ein Hannibal in Italien, sagen die Leute, und jetzt sind es beinahe zwei. Und gegen den zweiten zieht nun ausgerechnet Nero, den Hasdrubal in Spanien mit falschen Friedensgesprächen hereingelegt hat wie ein Kind.",
+      "see": "The forum, heads together; two shadows of the same man, one from the north, one from the south",
+      "facts": [
+        "livy-rome-waits-to-judge-nero",
+        "livy-hasdrubal-more-than-hannibal"
+      ]
+    },
+    {
+      "id": "lager-nacht",
+      "text": "Hasdrubals Lager liegt nur fünfhundert Schritte neben dem des Livius. Deshalb wartet Nero hinter den Bergen, bis es dunkel ist, und führt seine Leute dann lautlos hinein. Jeder kommt im Zelt eines Mannes unter, der denselben Rang hat wie er. So braucht niemand ein neues Zelt aufzustellen, und von außen sieht alles aus wie vorher.",
+      "see": "Behind a mountain men wait for the dark; then they slip between the tents, and each flap closes behind two shadows",
+      "facts": [
+        "livy-camp-that-does-not-grow"
+      ]
+    },
+    {
+      "id": "lager-rat",
+      "text": "Am nächsten Tag wollen viele im Kriegsrat die Schlacht verschieben, bis Neros müde Männer sich erholt haben. Nero beschwört sie, das nicht zu tun. Sein Plan sei sicher gewesen, weil er schnell war, und erst durch Zögern werde er leichtsinnig. Noch schläft Hannibal, und noch weiß Hasdrubal nicht, gegen wie viele er kämpft. Er setzt sich durch, und die Römer rücken sofort zur Schlacht aus.",
+      "see": "Council of war by lamplight; tired men asleep outside; Nero stands while the others sit",
+      "facts": [
+        "livy-nero-refuses-to-rest"
+      ]
+    },
+    {
+      "id": "lager-schilde",
+      "text": "Auch Hasdrubals Heer steht schon vor dem Lager. Er selbst reitet ein Stück voraus, und da fallen ihm alte Schilde auf, die er vorher nicht gesehen hat, und Pferde, die auffallend mager sind. Er lässt zum Rückzug blasen und schickt seine Späher aus, und mit ihnen kommt die Nachricht von den zwei Signalen.",
+      "see": "Hasdrubal rides out in front of his line and stops; old shields, thin horses in the Roman ranks",
+      "facts": [
+        "livy-one-trumpet-too-many"
+      ]
+    },
+    {
+      "id": "lager-irrtum",
+      "text": "Aber wie der zweite Konsul von Hannibal fortgekommen ist, kann er sich nicht erklären. Dass Hannibal sich so hat täuschen lassen, kommt ihm nicht in den Sinn. Manchmal fürchtet er, dass sein Brief abgefangen wurde. Aber eher glaubt er, dass sein Bruder schwer geschlagen ist, und er fürchtet, dass er selbst zu spät gekommen ist. In der ersten Nachtwache lässt er die Feuer löschen und zieht sich leise zurück.",
+      "see": "Fires are put out one after another; a column forms without a sound",
+      "facts": [
+        "livy-one-trumpet-too-many",
+        "livy-hasdrubal-lost-at-the-river"
+      ]
+    },
+    {
+      "id": "fluss-nacht",
+      "text": "Er will an den Fluss Metaurus und hinüber. Doch in der Dunkelheit fehlen ihm plötzlich die Führer. Bei Livius sind sie davongelaufen, vielleicht hat sich das Heer aber auch einfach verirrt. Die Männer ziehen kreuz und quer über die Felder, und manche legen sich todmüde irgendwo hin und schlafen ein.",
+      "see": "Dark fields, a column that frays; two guides are no longer there; men sit down and fall asleep",
+      "facts": [
+        "livy-hasdrubal-lost-at-the-river",
+        "goldsworthy-guides-perhaps-just-lost"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "fluss-ufer",
+      "text": "Hasdrubal führt sie am Ufer entlang und hofft, bei Tageslicht einen Übergang zu finden. Aber der Fluss macht eine Biegung nach der anderen, und je weiter sie sich vom Meer entfernen, desto höher werden die Ufer. Eine Furt findet er nicht. Und mit jeder Stunde, die er sucht, kommen die Römer näher.",
+      "see": "First light on a winding river; the banks grow higher with every bend",
+      "facts": [
+        "livy-hasdrubal-lost-at-the-river"
+      ]
+    },
+    {
+      "id": "schlacht-stellung",
+      "text": "Es ist wohl der zweiundzwanzigste Juni. Zuerst holt ihn Nero mit den Reitern ein, dann kommen die Leichtbewaffneten. Hasdrubal will auf einem Hügel über dem Fluss ein Lager bauen, doch da ist auch Livius mit dem ganzen Fußvolk da, fertig aufgestellt zum Kampf. Die Römer sind vermutlich deutlich in der Überzahl.",
+      "see": "A hill above the river, half a camp; from three directions red blocks arrive",
+      "facts": [
+        "nero-marches-around-the-battle",
+        "hoyos-battle-of-22-june",
+        "goldsworthy-guides-perhaps-just-lost",
+        "goldsworthy-metaurus-army-sizes-guessed"
+      ]
+    },
+    {
+      "id": "schlacht-plan",
+      "text": "Hasdrubal muss kämpfen, und er macht das Beste daraus. Auf den linken Flügel stellt er die Gallier, denen er wenig zutraut, und zwischen ihnen und dem Feind liegt ein Hügel. Die Elefanten kommen nach vorn. Mit den Spaniern, seinen altgedienten Soldaten, will er den linken Flügel der Römer angreifen, und er ist entschlossen, an diesem Tag zu siegen oder zu sterben.",
+      "see": "The dark line forms: Gauls behind a hill on the left, elephants in front, Hasdrubal among his Spaniards",
+      "facts": [
+        "nero-marches-around-the-battle",
+        "hasdrubal-dies-fighting",
+        "metaurus-elephants-harm-both-sides"
+      ]
+    },
+    {
+      "id": "schlacht-elefanten",
+      "text": "Dort stößt er auf Livius, und auf beiden Seiten wird furchtbar gestorben. Zuerst bringen die Elefanten die vordersten Römer durcheinander. Aber als der Kampf heftiger wird und das Geschrei zunimmt, sind sie nicht mehr zu lenken und irren zwischen den Linien umher, wie Schiffe ohne Steuer.",
+      "see": "Two lines crash together; elephants break in, then turn, then drift between the armies",
+      "facts": [
+        "nero-marches-around-the-battle",
+        "metaurus-elephants-harm-both-sides"
+      ]
+    },
+    {
+      "id": "schlacht-meissel",
+      "text": "Ihre Führer haben für diesen Fall einen Meißel und einen Hammer dabei. Wenn ein Tier auf die eigenen Leute losgeht, schlagen sie ihm den Meißel zwischen den Ohren in den Nacken. So sollen an diesem Tag mehr Elefanten durch ihre eigenen Führer gestorben sein als durch den Feind.",
+      "see": "A driver's hand takes a chisel and a hammer from his belt; the picture turns away to the sky",
+      "facts": [
+        "livy-chisel-and-mallet"
+      ]
+    },
+    {
+      "id": "schlacht-nero",
+      "text": "Nero steht währenddessen am rechten Ende der römischen Linie, und bei ihm geschieht nichts. Der Hügel vor den Galliern ist nicht zu nehmen. Wozu sind wir dann so weit und so schnell marschiert, ruft er seinen Männern zu.",
+      "see": "At the other end of the field red ranks stand before a steep hill; Nero looks left, where the dust is",
+      "facts": [
+        "nero-marches-around-the-battle"
+      ]
+    },
+    {
+      "id": "schlacht-marsch",
+      "text": "Dann tut er noch einmal, was niemand von ihm erwartet, und verlässt seinen Platz. Er nimmt mehrere Kohorten vom rechten Flügel, führt sie hinter dem ganzen römischen Heer vorbei und taucht am anderen Ende der Schlacht wieder auf, direkt neben Hasdrubals Spaniern. Kaum haben sie ihn an ihrer Seite bemerkt, da kämpft er schon in ihrem Rücken.",
+      "see": "From above: a red column peels off the right end, runs behind the whole army and comes out at the other end",
+      "facts": [
+        "nero-marches-around-the-battle"
+      ]
+    },
+    {
+      "id": "schlacht-ende",
+      "text": "Bis dahin war offen, wer gewinnt. Jetzt werden die Spanier von vorn, von der Seite und von hinten angegriffen, und die meisten von ihnen fallen dort, wo sie stehen. Bei den Galliern gibt es kaum noch Widerstand. Viele sind in der Nacht zurückgeblieben, und die übrigen sind so erschöpft, dass sie kaum ihre Waffen tragen können.",
+      "see": "The Spanish block is pressed from three sides and shrinks; on the hill Gauls lean on their shields",
+      "facts": [
+        "nero-marches-around-the-battle",
+        "hasdrubal-dies-fighting"
+      ]
+    },
+    {
+      "id": "tod-hasdrubal",
+      "text": "Solange es noch Hoffnung gab, hat Hasdrubal seine Müden angetrieben und die Fliehenden zurückgeholt. Als alles verloren ist, will er sein Heer nicht überleben. Er gibt seinem Pferd die Sporen, reitet mitten in eine römische Kohorte und fällt im Kampf. Einer anderen Überlieferung nach hat er sich selbst getötet.",
+      "see": "One horseman, small, rides alone into a red block; the block closes",
+      "facts": [
+        "hasdrubal-dies-fighting",
+        "livy-chisel-and-mallet",
+        "polybius-hasdrubal-thought-of-defeat",
+        "goldsworthy-hasdrubal-another-end"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "tod-zahlen",
+      "text": "Livius zählt sechsundfünfzigtausend tote Feinde und nennt den Tag eine Vergeltung für Cannae. Glaubhafter sind die Zahlen des Polybius, mindestens zehntausend Tote auf der einen Seite und zweitausend auf der anderen. Als man dem Konsul Livius am nächsten Tag meldet, dass Reste des Heeres führerlos abziehen und leicht zu vernichten wären, lässt er sie gehen. Einige sollen übrig bleiben, um von dieser Niederlage zu erzählen.",
+      "see": "The river in the evening; a few hundred men walk off over a ridge without a banner, and nobody follows",
+      "facts": [
+        "metaurus-dead-disputed",
+        "goldsworthy-ten-thousand-more-likely",
+        "livy-let-some-carry-the-news"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "rom-warten",
+      "text": "In Rom ist seit Neros Aufbruch Tag für Tag kein Senator aus dem Rathaus gegangen, und das Volk steht von Sonnenaufgang bis Sonnenuntergang auf dem Forum. Als die Nachricht vom Sieg kommt, können die Menschen sie zuerst nicht glauben.",
+      "see": "The forum from sunrise to sunset, always the same crowd; two dusty riders push through",
+      "facts": [
+        "rome-cannot-believe-the-metaurus"
+      ]
+    },
+    {
+      "id": "rom-frieden",
+      "text": "Dann laufen sie den Gesandten des Heeres bis zur Milvischen Brücke entgegen. Und von diesem Tag an trauen sie sich wieder, zu kaufen und zu verkaufen, Geld zu verleihen und Schulden zu bezahlen, als wäre schon Frieden.",
+      "see": "People stream out over a bridge towards three envoys; later a market, coins, a hand that shakes on a loan",
+      "facts": [
+        "hasdrubal-head-thrown",
+        "livy-business-as-in-peace"
+      ]
+    },
+    {
+      "id": "kopf-rueckweg",
+      "text": "Nero ist da schon wieder unterwegs. Noch in der Nacht nach der Schlacht kehrt er um, und am sechsten Tag soll er in seinem Lager im Süden gewesen sein, was für eine so weite Strecke kaum zu glauben ist. Hannibal hat nicht bemerkt, dass er nach Norden marschiert war.",
+      "see": "The same road back, by night, without a crowd; far in the south Hannibal's camp fires burn as before",
+      "facts": [
+        "livy-nero-back-in-six-days",
+        "hoyos-neros-fifteen-days-too-short",
+        "hoyos-hannibal-goes-in-circles"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "kopf-wurf",
+      "text": "Er erfährt es auf andere Weise. Die Römer werfen etwas vor seine Vorposten. Es ist der Kopf seines Bruders.",
+      "see": "Hannibal's outpost at dawn; something rolls over the ground and lies still; the guards bend down, the picture does not show it",
+      "facts": [
+        "hasdrubal-head-thrown"
+      ]
+    },
+    {
+      "id": "kopf-schicksal",
+      "text": "Nero hat ihn sorgfältig aufbewahrt und mitgebracht. Hannibal dagegen hat Paullus nach Cannae und Marcellus im Jahr zuvor ehrenvoll begraben lassen. Zwei gefangene Afrikaner, die Nero freilässt, müssen ihm berichten, wie alles gekommen ist. Er erkenne das Schicksal Karthagos, soll Hannibal gesagt haben.",
+      "see": "Hannibal alone, his back to us; behind him two freed prisoners who have finished speaking",
+      "facts": [
+        "hasdrubal-head-thrown",
+        "livy-hannibal-sees-carthages-fortune",
+        "hoyos-buried-enemies-and-a-thrown-head"
+      ]
+    },
+    {
+      "id": "ende-triumph",
+      "text": "In Rom feiern die beiden Konsuln, die einmal Feinde waren, zusammen einen einzigen Triumph. Livius fährt im Wagen, und Nero reitet ohne seine Soldaten, weil sie noch immer Hannibal bewachen. Aber die Leute auf der Straße reden vor allem von Nero.",
+      "see": "A triumph: one man in a chariot with his soldiers behind him, one on horseback alone, and all heads turn to the rider",
+      "facts": [
+        "livy-nero-rides-behind-the-chariot",
+        "livy-enemies-made-to-work-together"
+      ]
+    },
+    {
+      "id": "ende-bruttium",
+      "text": "Hannibal kann den Krieg in Italien nicht mehr gewinnen. Er zieht alle seine Truppen bei den Bruttiern zusammen, im letzten Winkel des Landes, und nimmt die Einwohner von Metapont mit. Die Römer folgen ihm, aber eine Schlacht suchen auch sie nicht.",
+      "see": "The dark banner withdraws into the toe of Italy; the map behind it turns red",
+      "facts": [
+        "livy-metapontines-moved-to-bruttium",
+        "hasdrubal-head-thrown",
+        "hoyos-buried-enemies-and-a-thrown-head"
+      ]
+    },
+    {
+      "id": "ende-spanien",
+      "text": "In Spanien aber ist noch nichts entschieden. Dort sammelt gegen Scipio der andere Hasdrubal, der Sohn Gisgos, ein Heer von mehr als fünfzigtausend Mann, und diesmal weicht er der Schlacht nicht mehr aus.",
+      "see": "The map glides west: Scipio's red banner in the north of Spain, and against it an army that grows and grows",
+      "facts": [
+        "goldsworthy-baecula-perhaps-exaggerated"
+      ]
+    }
+  ]
+}

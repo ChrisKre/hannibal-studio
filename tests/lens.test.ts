@@ -66,7 +66,7 @@ test("Lens: the film never draws it", () => {
 
 test("Lens: every real scene sorts without error", async () => {
   const { loadScene } = await import("../src/scene/command.ts");
-  for (const name of ["rhone-uebergang", "rhone-uebergang-karte", "rhone-uebergang-nah"]) {
+  for (const name of ["rhone-am-fluss", "rhone-feldzug"]) {
     let s;
     try {
       s = loadScene(REPO, name);
