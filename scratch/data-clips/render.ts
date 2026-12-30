@@ -22,6 +22,7 @@ const SETS: Record<string, { code: string[]; data: string; list: string }> = {
 };
 SETS.opening = { code: ["names.ts", "names-night.ts", "spoken.ts", "parts.ts", "opening.ts"], data: "opening-data.json", list: "OPENING" };
 SETS.returns = { ...SETS.opening, code: [...SETS.opening.code, "returns.ts"], list: "RETURNS" };
+SETS.film = { code: [...SETS.returns.code, "film-letter.ts", "film-maps.ts", "film.ts"], data: "film-data.json", list: "FILM" };
 for (let n = 1; n <= 12; n++) SETS[`scene${n}`] = { code: ["names.ts", "names-night.ts", "spoken.ts", ...(n === 2 ? [] : ["parts.ts"]), `scene${n}.ts`], data: `scene${n}-data.json`, list: `SCENE${n}` };
 const SET = SETS[process.env.SET ?? "clips"];
 const args = process.argv.slice(2), at = args.indexOf("--at");
