@@ -1,0 +1,410 @@
+{
+  "episode": "tarent",
+  "version": 1,
+  "date": "2026-12-30",
+  "language": "de",
+  "covers": "Die ganze Folge 14 in zehn Szenen. Entstanden zusammen mit dem ersten Skriptentwurf (tarent-a), weil der Owner am 29. Dezember gebeten hat, die Folgen der Reihe nach zu schreiben und sie danach gemeinsam zu verfeinern.",
+  "archetype": "trap",
+  "why": "Der Zuschauer weiß von der ersten Minute an, dass der Jäger am Tor lügt. Der Wächter weiß es nicht. Am Ende schnappt die Falle auch für den zu, der sie gestellt hat: Hannibal hat die Stadt, aber die Römer sitzen an der Einfahrt zum Hafen.",
+  "stakes": "Ein Hafen, in dem König Philipp landen könnte.",
+  "viewer_knows": [
+    {
+      "what": "Hinter dem Wildschwein stehen tausend Mann.",
+      "facts": [
+        "polybius-boar-at-the-gate"
+      ],
+      "until": "die-nacht"
+    },
+    {
+      "what": "Hannibal ist nicht krank.",
+      "facts": [
+        "polybius-hannibal-plays-ill"
+      ],
+      "until": "die-nacht"
+    },
+    {
+      "what": "NICHT sagen: wie es den beiden Scipionen ergeht und wie Capua endet.",
+      "facts": [
+        "livy-scipios-divide-their-army"
+      ]
+    }
+  ],
+  "arcs": [
+    "wer-die-seite-wechselt",
+    "wie-man-feinde-begraebt"
+  ],
+  "blocks": [
+    {
+      "id": "das-wildschwein",
+      "place": "An einem Tor von Tarent",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ein Mann pfeift, und der Wächter macht auf",
+          "facts": [
+            "polybius-philemenus-the-hunter"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Draußen im Dunkeln stehen tausend Männer",
+          "facts": [
+            "polybius-boar-at-the-gate"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Wie sind sie bis hierher gekommen?",
+        "facts": [
+          "polybius-boar-at-the-gate"
+        ]
+      }
+    },
+    {
+      "id": "das-versprechen",
+      "place": "Am Averner See und vor Tarent",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Fünf frühere Gefangene bieten Hannibal ihre Stadt an",
+          "facts": [
+            "livy-five-young-tarentines"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er marschiert nach Tarent",
+          "facts": [
+            "livy-tarentum-a-port-for-philip"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Keiner öffnet ihm",
+          "facts": [
+            "livy-hannibal-spares-the-land-of-tarentum"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Kein Besuch, kein Bote, kein Brief",
+        "facts": [
+          "livy-hannibal-spares-the-land-of-tarentum"
+        ]
+      }
+    },
+    {
+      "id": "die-koepfe",
+      "place": "Bei Benevent",
+      "chain": [
+        {
+          "link": "meanwhile",
+          "what": "Gracchus verspricht seinen Sklavensoldaten die Freiheit für einen Kopf",
+          "facts": [
+            "livy-freedom-for-a-head"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Köpfe halten die Schlacht auf",
+          "facts": [
+            "livy-heads-stall-the-battle"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er lässt sie wegwerfen, und sie siegen",
+          "facts": [
+            "livy-hanno-loses-his-army-at-beneventum"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Alle sind frei, und viertausend essen im Stehen",
+          "facts": [
+            "livy-slow-fighters-eat-standing"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Wem gehören diese Männer jetzt? Rom oder Gracchus?",
+        "facts": [
+          "livy-feast-of-the-freed"
+        ]
+      }
+    },
+    {
+      "id": "der-vater",
+      "place": "Im Lager des Konsuls",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Der alte Fabius reitet an den Liktoren vorbei",
+          "facts": [
+            "livy-fabius-dismounts-for-his-son"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Sein Sohn lässt ihn absteigen",
+          "facts": [
+            "livy-fabius-dismounts-for-his-son"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Er wollte nur wissen, ob der Sohn weiß, dass er Konsul ist",
+        "facts": [
+          "livy-fabius-dismounts-for-his-son"
+        ]
+      }
+    },
+    {
+      "id": "die-geiseln",
+      "place": "In Rom und in Tarent",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Geiseln aus Tarent fliehen aus Rom",
+          "facts": [
+            "livy-tarentine-hostages-killed"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Sie werden gefasst und vom Felsen gestürzt",
+          "facts": [
+            "livy-tarentine-hostages-killed"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "In Tarent tun sich junge Männer zusammen",
+          "facts": [
+            "polybius-conspirators-seized-at-the-camp"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Einer von ihnen ist der Jäger",
+        "facts": [
+          "polybius-philemenus-the-hunter"
+        ]
+      }
+    },
+    {
+      "id": "der-jaeger",
+      "place": "In Hannibals Lager und am Tor",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Zwei Männer lassen sich zu Hannibal bringen",
+          "facts": [
+            "polybius-conspirators-seized-at-the-camp"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "In Tarent darf keiner etwas merken",
+          "facts": [
+            "polybius-cattle-raid-by-agreement"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Philemenus gewöhnt die Wachen an seinen Pfiff",
+          "facts": [
+            "polybius-philemenus-the-hunter"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Hannibal spielt den Kranken",
+          "facts": [
+            "polybius-hannibal-plays-ill"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Bald muss er nur noch pfeifen",
+        "facts": [
+          "polybius-philemenus-the-hunter"
+        ]
+      }
+    },
+    {
+      "id": "die-nacht",
+      "place": "In Tarent",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Der Kommandant feiert ein Fest",
+          "facts": [
+            "polybius-livius-goes-to-bed-drunk"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hinter achtzig Reitern kommen zehntausend Mann",
+          "facts": [
+            "polybius-hannibal-plays-ill"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Zwei Feuer brennen, und das erste Tor geht auf",
+          "facts": [
+            "polybius-fires-among-the-tombs"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Ein Pfiff, und das zweite Tor geht auf",
+          "facts": [
+            "polybius-boar-at-the-gate"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Trompeten im Theater sind falsch",
+          "facts": [
+            "polybius-roman-bugles-in-the-theatre"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Livius rettet sich in die Burg",
+        "facts": [
+          "polybius-livius-escapes-by-boat"
+        ]
+      }
+    },
+    {
+      "id": "die-burg",
+      "place": "Auf dem Marktplatz und vor der Burg",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal verspricht den Tarentinern Schutz",
+          "facts": [
+            "polybius-names-on-the-doors"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Burg bleibt römisch",
+          "facts": [
+            "livy-besiegers-nearer-to-hunger"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "In einer Nacht sind seine Maschinen zerstört",
+          "facts": [
+            "polybius-siege-engines-destroyed-by-night"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er lässt eine Flotte durch die Stadt rollen",
+          "facts": [
+            "polybius-ships-on-wheels"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "hannibal-takes-tarentum",
+          "livy-tarentum-year-disputed"
+        ],
+        "how": "Umstritten ist nur, in welchem Jahr Tarent gefallen ist. Das Skript sagt, dass sich schon die alten Schriftsteller darüber nicht einig waren."
+      },
+      "hook": {
+        "what": "Er hat den Hafen, aber der Feind sitzt an der Einfahrt",
+        "facts": [
+          "livy-besiegers-nearer-to-hunger"
+        ]
+      }
+    },
+    {
+      "id": "gracchus",
+      "place": "In Lukanien",
+      "chain": [
+        {
+          "link": "meanwhile",
+          "what": "Gracchus reitet mit einem Gastfreund in ein Tal",
+          "facts": [
+            "livy-gracchus-ambushed-in-lucania"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Dort wartet der Feind",
+          "facts": [
+            "livy-gracchus-ambushed-in-lucania"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hannibal ehrt den toten Feind",
+          "facts": [
+            "livy-hannibal-buries-gracchus"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Befreiten gehen einfach",
+          "facts": [
+            "livy-freed-slaves-go-home"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "livy-gracchus-ambushed-in-lucania",
+          "livy-gracchus-killed-while-washing"
+        ],
+        "how": "Das Skript erzählt beide Tode nacheinander und sagt, dass Livius nicht weiß, welcher stimmt."
+      },
+      "hook": {
+        "what": "Rom muss seine Soldaten suchen lassen",
+        "facts": [
+          "livy-freed-slaves-go-home"
+        ]
+      }
+    },
+    {
+      "id": "die-brueder",
+      "place": "Vor Capua und in Spanien",
+      "chain": [
+        {
+          "link": "meanwhile",
+          "what": "Drei Heere schließen einen Ring um Capua",
+          "facts": [
+            "livy-capua-ringed-by-three-armies"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "In Spanien teilen zwei Brüder ihr Heer",
+          "facts": [
+            "livy-scipios-divide-their-army"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Sie brauchen dafür neue Verbündete",
+          "facts": [
+            "livy-scipios-divide-their-army"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Cliffhanger: Kann man sich auf die Keltiberer verlassen?",
+        "facts": [
+          "livy-scipios-divide-their-army"
+        ]
+      }
+    }
+  ]
+}

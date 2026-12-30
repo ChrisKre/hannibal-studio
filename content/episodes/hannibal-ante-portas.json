@@ -1,7 +1,7 @@
 {
   "number": 16,
   "title": "Hannibal vor den Toren",
-  "status": "outline",
+  "status": "draft",
   "span": {
     "from": "211",
     "to": "211"
@@ -9,8 +9,10 @@
   "question": "Warum zieht Hannibal erst Jahre nach Cannae vor Rom, und warum wieder ab?",
   "events": [
     "hannibal-attacks-the-siege-lines",
+    "hannibal-thinks-of-rome-before-capua",
     "hannibal-leaves-capua-for-rome",
     "hannibal-at-the-gates",
+    "rome-remembers-hannibal-at-the-gates",
     "hannibal-turns-away-from-rome"
   ],
   "threads": [
@@ -32,9 +34,38 @@
     "outline": [
       "hannibal-near-rome",
       "hoyos-march-on-rome-too-late",
+      "hoyos-the-cry-hannibal-at-the-gates",
       "livy-banks-of-rome-for-sale",
       "livy-bridge-of-dead-elephants",
       "livy-capua-clashes-bronze",
+      "livy-hannibal-admits-the-missed-chance",
+      "livy-more-fright-than-fight-at-capua",
+      "livy-navius-carries-the-standard",
+      "livy-numidians-ride-through-rome",
+      "livy-routes-to-rome-disagree",
+      "livy-senate-debates-leaving-capua",
+      "livy-temple-of-feronia-plundered",
+      "livy-will-and-luck-before-rome",
+      "livy-women-sweep-the-altars",
+      "polybius-admires-both-sides",
+      "polybius-campfires-left-burning",
+      "polybius-capua-siege-goes-on",
+      "polybius-hannibal-turns-on-his-pursuers",
+      "polybius-legions-by-chance-in-rome",
+      "polybius-no-fodder-before-capua",
+      "polybius-regium-almost-taken",
+      "polybius-rome-as-a-lever-for-capua",
+      "polybius-why-hannibal-left-rome",
+      "rome-hail-and-the-sold-field"
+    ],
+    "script": [
+      "hannibal-near-rome",
+      "hoyos-march-on-rome-too-late",
+      "hoyos-the-cry-hannibal-at-the-gates",
+      "livy-banks-of-rome-for-sale",
+      "livy-bridge-of-dead-elephants",
+      "livy-capua-clashes-bronze",
+      "livy-hannibal-admits-the-missed-chance",
       "livy-more-fright-than-fight-at-capua",
       "livy-navius-carries-the-standard",
       "livy-numidians-ride-through-rome",
@@ -54,5 +85,6 @@
       "polybius-why-hannibal-left-rome",
       "rome-hail-and-the-sold-field"
     ]
-  }
+  },
+  "script": "hannibal-ante-portas-a"
 }

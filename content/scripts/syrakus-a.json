@@ -1,0 +1,365 @@
+{
+  "title": "Archimedes: erste Fassung",
+  "language": "de",
+  "beats": [
+    {
+      "id": "hand-packt",
+      "text": "Ein römisches Kriegsschiff fährt auf eine Stadtmauer zu. Da kommt eine Hand über die Mauer. Sie ist aus Eisen und hängt an einer Kette. Und sie packt das Schiff vorn am Bug.",
+      "see": "Grey water, a high wall straight out of the sea; a chain rattles down, iron fingers close on wood",
+      "facts": [
+        "polybius-iron-hand"
+      ]
+    },
+    {
+      "id": "hand-laesst-los",
+      "text": "Drinnen drückt ein Mann einen Hebel nach unten. Der Bug steigt aus dem Wasser, höher und höher, bis das ganze Schiff auf dem Heck steht. Und dann lässt die Hand los.",
+      "see": "The ship stands upright, men slide down the deck; for one moment everything is still; the fingers open",
+      "facts": [
+        "polybius-iron-hand"
+      ]
+    },
+    {
+      "id": "hand-alter-mann",
+      "text": "Die Römer sind mit einer Flotte und einem Heer gekommen. Aber hinter dieser Mauer lebt ein alter Mann. Wenn nur der nicht da wäre, sagen sie, dann hätten wir die Stadt.",
+      "see": "The splash, then the view climbs over the wall: a small old man with sand on his hands bends over a drawing",
+      "facts": [
+        "polybius-only-one-old-man"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge dreizehn: Archimedes.",
+      "see": "The title in lines and circles, drawn with a stick into sand",
+      "facts": [
+        "livy-one-man-in-syracuse"
+      ]
+    },
+    {
+      "id": "junge-purpur",
+      "text": "Die Stadt heißt Syrakus und liegt auf Sizilien. Als der alte König Hieron stirbt, ist sie noch mit Rom verbündet. Dann kommt sein Enkel Hieronymus auf den Thron, ungefähr fünfzehn Jahre alt. Der Großvater hat sich angezogen wie jeder andere auch. Der Junge trägt Purpur und eine Krone, erzählt Livius, und manchmal fährt er mit vier weißen Pferden.",
+      "see": "Back in time: the square in black from the last episode; the crown that is too big; then four white horses scatter the crowd",
+      "facts": [
+        "livy-hieronymus-dressed-as-a-king",
+        "livy-hiero-asks-for-loyalty"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "junge-cannae",
+      "text": "Römische Gesandte kommen. Sie wollen das alte Bündnis erneuern. Und der Junge fragt sie: Wie war das eigentlich bei Cannae? Hannibals Leute erzählen da Sachen, die kann man ja kaum glauben!",
+      "see": "The boy lounges on the throne, courtiers hide their grins; the Romans stand very straight",
+      "facts": [
+        "livy-hieronymus-asks-about-cannae"
+      ]
+    },
+    {
+      "id": "junge-brueder",
+      "text": "Zu Hannibals Leuten gehören zwei Brüder, Hippokrates und Epikydes. Sie haben in seinem Heer gedient. Hippokrates erzählt dem jungen König von Hannibals Märschen und Schlachten. Keiner hat mehr Recht auf Sizilien als du, sagt er. Bald hört der Junge auf keinen anderen mehr als auf die beiden.",
+      "see": "Two men with soldiers' faces in fine cloaks, one on each side of the throne; the boy's eyes shine; behind them the old advisers leave the room",
+      "facts": [
+        "polybius-hippocrates-and-epicydes",
+        "polybius-hieronymus-wants-all-sicily"
+      ]
+    },
+    {
+      "id": "junge-seite",
+      "text": "Sein Großvater hat fünfzig Jahre lang zu Rom gehalten. Der Junge verbündet sich mit Karthago.",
+      "see": "On the map the city over the sea changes from red to green, all at once",
+      "facts": [
+        "livy-hiero-asks-for-loyalty",
+        "livy-hieronymus-joins-hannibal"
+      ]
+    },
+    {
+      "id": "gasse-knoten",
+      "text": "Mit seinem Heer zieht er in die Stadt Leontinoi. Dort geht er durch eine enge Gasse, und seine Leibwache läuft hinter ihm. Da bleibt einer der Wächter stehen. Der Knoten an seinem Schuh sitzt wohl zu fest. Er hebt den Fuß und fummelt daran herum, und alle hinter ihm müssen warten.",
+      "see": "A narrow lane, sun only high up on the walls; a foot, a knot, fingers that take far too long; ahead the purple cloak walks on alone",
+      "facts": [
+        "livy-dinomenes-and-the-shoe",
+        "livy-hieronymus-killed"
+      ]
+    },
+    {
+      "id": "gasse-mord",
+      "text": "Mit dem Schuh ist alles in Ordnung. Der Wächter gehört zu den Verschwörern. Und die anderen warten in einem leeren Haus an der Gasse. So stirbt der junge König. Nach dem Tod seines Großvaters hat er noch dreizehn Monate gelebt, schreibt Polybius.",
+      "see": "A door opens in the shadow; the guard lets go of the knot; a crown rolls over the stones",
+      "facts": [
+        "livy-dinomenes-and-the-shoe",
+        "polybius-hieronymus-only-a-boy"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "luege-frieden",
+      "text": "In Syrakus streiten sie lange, was jetzt werden soll. Und dann entscheiden sie sich: Frieden mit Rom.",
+      "see": "A full assembly, hands up, hands down; at last an olive branch on the speaker's stand",
+      "facts": [
+        "livy-syracuse-votes-for-peace"
+      ]
+    },
+    {
+      "id": "luege-leontinoi",
+      "text": "Kurz darauf nehmen die Römer Leontinoi ein. Ihr Feldherr heißt Marcellus. Du kennst ihn aus Nola. Er lässt ungefähr zweitausend Überläufer hinrichten. Sonst rührt er nach dem Sturm keinen an, schreibt Livius. Doch den Soldaten aus Syrakus erzählt man etwas anderes: Alle Männer sind tot!",
+      "see": "Smoke over a hill town, Marcellus in front of it; then a road, a messenger who runs, and with every man he passes the story gets bigger",
+      "facts": [
+        "livy-false-news-from-leontini",
+        "livy-marcellus-sallies-from-nola"
+      ]
+    },
+    {
+      "id": "luege-kreter",
+      "text": "Als das Heer von Syrakus weiterzieht, kommen ihm zwei Männer entgegen, mit Ölzweigen in den Händen. Es sind die beiden Brüder, Hippokrates und Epikydes. Ganz vorn im Heer gehen sechshundert Kreter. Die hat Hannibal am Trasimenischen See gefangen und wieder laufen lassen. Habt keine Angst, rufen die Kreter. Was euch passiert, passiert auch uns.",
+      "see": "Dust, two figures with branches; the first rank stops; for a moment the mist over the lake and a hand that opens a chain; then the Cretans close around the two",
+      "facts": [
+        "livy-cretans-shelter-the-brothers",
+        "italian-captives-freed",
+        "polybius-hippocrates-and-epicydes"
+      ]
+    },
+    {
+      "id": "luege-brief",
+      "text": "Hippokrates liest den Soldaten einen Brief vor. Abgefangen!, behauptet er. Syrakus schreibt darin an Marcellus: Gut, dass du in Leontinoi keinen verschont hast. Und jetzt befreie uns auch von unseren Söldnern. Das hören auch die Söldner. Nur: Den Brief hat Hippokrates selbst geschrieben.",
+      "see": "A scroll held high, faces that harden one after the other; close on his fingers: there is still ink on them",
+      "facts": [
+        "livy-forged-letter-to-marcellus"
+      ]
+    },
+    {
+      "id": "luege-tor",
+      "text": "Mit lautem Geschrei rennen sie zu den Waffen. Bald stehen sie vor den Toren von Syrakus. Drinnen glauben viele auch, was man sich über Leontinoi erzählt. Sie brechen das Tor auf, von innen und von außen. Am nächsten Tag haben die beiden Brüder in der Stadt das Sagen. Und mit Rom ist Krieg.",
+      "see": "Fists and beams on both sides of one gate; it bursts; night, then a morning with two men on the steps",
+      "facts": [
+        "livy-syracuse-gates-broken-open",
+        "livy-forged-letter-to-marcellus",
+        "livy-siege-of-syracuse-begins",
+        "polybius-hippocrates-and-epicydes"
+      ]
+    },
+    {
+      "id": "plan-fuenf-tage",
+      "text": "Marcellus kommt mit der Flotte, und ein zweiter Feldherr kommt über Land. Fünf Tage, rechnen die Römer, dann sind wir mit den Vorbereitungen so weit, dass wir im Vorteil sind. Mit Archimedes rechnen sie nicht.",
+      "see": "Sails fill the bay, on the hills tents; a hand scratches five lines into a tent pole",
+      "facts": [
+        "polybius-five-days-for-syracuse"
+      ]
+    },
+    {
+      "id": "plan-archimedes",
+      "text": "Archimedes beobachtet den Himmel und die Sterne. Vor allem aber erfindet er Maschinen. Viele Jahre lang hat König Hieron die Geschütze für die Mauern bezahlt, und Archimedes hat sie entworfen. Für jede Entfernung steht das passende da.",
+      "see": "Night on a roof, an old man looks up; then by day along the wall: small engines, big ones, huge ones, all under cloth",
+      "facts": [
+        "livy-one-man-in-syracuse",
+        "polybius-beams-over-the-wall"
+      ]
+    },
+    {
+      "id": "plan-harfe",
+      "text": "Marcellus hat auch etwas gebaut. Er bindet immer zwei Schiffe aneinander. Darauf liegt eine lange Leiter, mit Geländer und Dach. Mit Seilen zieht man sie hoch, bis sie an der Mauer lehnt. Das sieht aus wie eine Harfe, und so heißt sie auch.",
+      "see": "Two hulls tied side by side, the ladder lies on them; ropes tighten, it rises, and against the sun it is a harp",
+      "facts": [
+        "polybius-harp-ships"
+      ]
+    },
+    {
+      "id": "sturm-weit",
+      "text": "Marcellus greift an, mit sechzig Schiffen. Sie sind noch weit draußen, da fallen schon die ersten Steine. Sie kommen näher, und die Steine fliegen über sie weg. Da schießen die kleineren Geschütze.",
+      "see": "The cloths fly off the engines; white columns of water between the ships; then a hail of smaller ones, closer and closer",
+      "facts": [
+        "polybius-beams-over-the-wall",
+        "polybius-harp-ships"
+      ]
+    },
+    {
+      "id": "sturm-nacht",
+      "text": "Marcellus versucht es bei Nacht. Seine Schiffe schleichen sich bis dicht an die Mauer. So nah, dass kein Katapult sie mehr treffen kann. Aber in der Mauer sind Löcher, kaum größer als eine Handfläche. Und dahinter stehen Schützen.",
+      "see": "Black hulls glide over black water; the wall right above; a man breathes out; then a hundred small holes, and in every hole an eye",
+      "facts": [
+        "archimedes-engines",
+        "polybius-beams-over-the-wall"
+      ]
+    },
+    {
+      "id": "sturm-harfen",
+      "text": "Jetzt die Harfen! Vier Mann stehen oben auf jeder Leiter. Plötzlich schwenken lange Balken über die Mauer. Sie lassen riesige Steine fallen und Klumpen aus Blei. Die Leitern zersplittern.",
+      "see": "The ladder rises, four men on top; a shadow swings over them; they look up; wood bursts",
+      "facts": [
+        "polybius-beams-over-the-wall",
+        "polybius-harp-ships"
+      ]
+    },
+    {
+      "id": "sturm-du",
+      "text": "Und dann kommt die eiserne Hand. Stell dir vor, du stehst auf dem Deck. Vor dir packt etwas zu. Der Boden wird schräg, dann steil. Woran hältst du dich fest?",
+      "see": "From your eyes: a chain, iron on the prow, then the horizon tips; shields, oars, men slide past you",
+      "facts": [
+        "polybius-iron-hand"
+      ]
+    },
+    {
+      "id": "sturm-faellt",
+      "text": "Die Hand lässt los. Manche Schiffe fallen auf die Seite, und manche kippen ganz um. Die meisten tauchen vorn tief ein und nehmen eine Menge Wasser auf.",
+      "see": "Three ships, three falls; foam; heads come up between broken oars",
+      "facts": [
+        "polybius-iron-hand"
+      ]
+    },
+    {
+      "id": "sturm-witz",
+      "text": "Marcellus ist am Verzweifeln. Aber einen Witz macht er noch. Archimedes schöpft mit meinen Schiffen das Meer aus, sagt er. Und meine Harfen hat er hinausgeworfen, weil sie nicht eingeladen waren.",
+      "see": "Marcellus, soaked, on a deck full of water; his officers do not know whether they may laugh",
+      "facts": [
+        "polybius-marcellus-jokes"
+      ]
+    },
+    {
+      "id": "sturm-spiegel",
+      "text": "Klingt das mit der eisernen Hand erfunden? Polybius schreibt es keine hundert Jahre später auf. Und er glaubt daran. Es gibt noch eine andere Geschichte. Mit einem Spiegel soll Archimedes ein Schiff angezündet haben. Aber das behaupten erst viel spätere Quellen, sagt der Historiker Adrian Goldsworthy.",
+      "see": "The claw drawn as an old plan; then a bright mirror, a burning sail; the picture turns pale and is wiped away like chalk",
+      "facts": [
+        "goldsworthy-archimedes-mirror-late"
+      ]
+    },
+    {
+      "id": "hunger-alter",
+      "text": "Danach wagen die Römer keinen Sturm mehr. Nicht, solange der alte Mann da ist. Jetzt soll der Hunger die Stadt besiegen.",
+      "see": "The ships lie far out in a half circle; on the wall the old man, a dot, draws again",
+      "facts": [
+        "polybius-only-one-old-man"
+      ]
+    },
+    {
+      "id": "hunger-henna",
+      "text": "Inzwischen ist auch Karthago auf Sizilien gelandet, mit einem großen Heer. In der Stadt Henna, mitten auf der Insel, sitzen römische Soldaten. Ihr Kommandant fürchtet, dass die Bürger ihn verraten. Sie versammeln sich im Theater, ohne Waffen. Er gibt ein Zeichen mit seiner Toga. Und seine Soldaten fangen an zu töten.",
+      "see": "Elephants on a beach; then a round theatre in the morning light, families on the steps; a fold of white cloth is lifted; the picture stops there",
+      "facts": [
+        "livy-himilco-takes-agrigentum",
+        "livy-pinarius-strikes-at-henna",
+        "livy-henna-turns-sicily"
+      ]
+    },
+    {
+      "id": "hunger-folge",
+      "text": "Marcellus verurteilt das nicht. Er hofft, dass die Angst die anderen Städte treu macht. Aber es kommt umgekehrt. Städte, die noch gezögert haben, gehen jetzt zu Karthago.",
+      "see": "The empty theatre; on the map one town after the other turns from red to green, like doors that shut",
+      "facts": [
+        "livy-henna-turns-sicily"
+      ]
+    },
+    {
+      "id": "maenner-bitte",
+      "text": "Und noch jemand ist auf Sizilien. Du kennst sie. Es sind die Männer, die Cannae überlebt haben und zur Strafe nicht nach Hause dürfen. Sie schicken ein paar von sich zu Marcellus. Gib uns das Gefährlichste, was du hast, bitten sie. Wir wollen kämpfen! Und dann knien sie vor ihm nieder.",
+      "see": "A winter camp, men with grey in their beards and old armour; one speaks, then all of them go down on their knees",
+      "facts": [
+        "livy-cannae-men-ask-to-fight",
+        "goldsworthy-survivors-sent-to-sicily"
+      ]
+    },
+    {
+      "id": "maenner-antwort",
+      "text": "Marcellus fragt in Rom nach. Der Senat antwortet: Sie haben ihre Kameraden bei Cannae im Stich gelassen. Wir sehen keinen Grund, ihnen den Staat anzuvertrauen. Mach, was du für richtig hältst. Aber solange der Feind in Italien steht, kommt von denen keiner zurück.",
+      "see": "A cold hall far away, a voice reads without looking up; then the kneeling men again; nobody gets up",
+      "facts": [
+        "livy-cannae-men-ask-to-fight"
+      ]
+    },
+    {
+      "id": "mauer-zaehlen",
+      "text": "Vor Syrakus treffen sich Römer und Syrakuser und verhandeln über einen Gefangenen. Einer der Römer schaut dabei auf die Mauer. Und er fängt an, die Steine zu zählen. Wie hoch ist einer? Wie viele liegen übereinander? Er rechnet. Die Mauer ist niedriger, als alle geglaubt haben.",
+      "see": "Men argue at a table; behind them one looks past everybody; his lips move, his finger taps; stone, stone, stone",
+      "facts": [
+        "livy-counting-the-stones-of-syracuse"
+      ]
+    },
+    {
+      "id": "mauer-wein",
+      "text": "Dann läuft einer aus der Stadt zu den Römern über. Drei Tage lang feiern sie da drin ein Fest für die Göttin Diana, erzählt er. Zu essen gibt es nicht viel. Aber Wein gibt es reichlich, für das ganze Volk.",
+      "see": "A tired man warms his hands at a Roman fire; behind him over the wall lamps, drums, singing",
+      "facts": [
+        "livy-feast-of-diana-at-syracuse"
+      ]
+    },
+    {
+      "id": "mauer-nacht",
+      "text": "In der Nacht tragen sie Leitern an die Mauer. Leise klettern ungefähr tausend Männer hinauf. In den Türmen sind viele Wächter betrunken. Die einen schlafen, die anderen trinken noch. Als es hell wird, bricht das Tor, und Marcellus zieht ein.",
+      "see": "Hands on rungs, breath, no word; a tower room, a cup rolls; first light on a gate that falls inwards",
+      "facts": [
+        "livy-feast-of-diana-at-syracuse"
+      ]
+    },
+    {
+      "id": "traenen",
+      "text": "Marcellus steht oben und schaut auf Syrakus hinunter. Es ist vielleicht die schönste Stadt dieser Zeit. Und da soll er geweint haben. Aus Freude, weil er es geschafft hat, und weil diese Stadt einmal so berühmt war. Dann denkt er daran, dass all das in einer Stunde brennen kann.",
+      "see": "Morning over roofs, temples, two harbours; Marcellus takes off his helmet; behind him the soldiers already pick up torches",
+      "facts": [
+        "livy-marcellus-weeps-over-syracuse"
+      ]
+    },
+    {
+      "id": "ende-seuche",
+      "text": "Ganz hat er sie noch nicht. Der innere Teil hält sich, und Karthagos Heer kommt zu Hilfe. Da bricht im Herbst, in der Hitze, eine Seuche aus. Sie trifft beide Lager. Vom Heer aus Karthago bleibt nichts übrig. Auch Hippokrates stirbt.",
+      "see": "A smaller wall inside the great one; tents in shimmering air; first a cough, then rows of empty tents",
+      "facts": [
+        "livy-plague-at-syracuse",
+        "livy-moericus-opens-the-gate"
+      ]
+    },
+    {
+      "id": "ende-flotte",
+      "text": "Dann kommt Karthagos Flotte, mit hundertdreißig Kriegsschiffen. Das sind mehr, als Marcellus hat. Er fährt ihr trotzdem entgegen. Und die große Flotte dreht ab und segelt davon. Warum? Das weiß nicht einmal Livius.",
+      "see": "Two lines of ships off a cape, a calm sea; the Roman one moves; the bigger one turns, sail after sail, and gets smaller",
+      "facts": [
+        "livy-bomilcar-sails-past-syracuse"
+      ]
+    },
+    {
+      "id": "ende-tor",
+      "text": "Am Ende hilft den Römern ein Verräter. Einer der Kommandanten in der Stadt, ein Spanier, lässt vor Sonnenaufgang römische Soldaten durch ein Tor. Syrakus ist gefallen. Marcellus gibt die Stadt zur Plünderung frei.",
+      "see": "A small gate at a spring, a man with a lamp, a nod; then boots; then the sun, and doors break",
+      "facts": [
+        "livy-moericus-opens-the-gate",
+        "livy-syracuse-plundered"
+      ]
+    },
+    {
+      "id": "staub-kreise",
+      "text": "Überall rennen Soldaten durch die Straßen und suchen Beute. Mittendrin ist ein alter Mann ganz in seine Gedanken versunken. Er hat Figuren in den Staub gezeichnet und schaut sie an.",
+      "see": "Noise, smoke, running legs; then it gets quiet: a courtyard, a stick, a circle, an old hand",
+      "facts": [
+        "archimedes-killed",
+        "polybius-only-one-old-man"
+      ]
+    },
+    {
+      "id": "staub-soldat",
+      "text": "Ein Soldat bringt ihn um. Er hat keine Ahnung, wer das ist. Es ist Archimedes.",
+      "see": "A shadow falls across the circle; the stick lies there; sandals step over the lines",
+      "facts": [
+        "archimedes-killed"
+      ]
+    },
+    {
+      "id": "staub-marcellus",
+      "text": "Marcellus trifft das schwer. Er kümmert sich um das Begräbnis. Und er lässt nach den Verwandten suchen. Wer zu Archimedes gehört, der steht jetzt unter Schutz.",
+      "see": "Marcellus alone in the courtyard; he walks around the circle so as not to step on it",
+      "facts": [
+        "livy-marcellus-honours-archimedes"
+      ]
+    },
+    {
+      "id": "kunst-rom",
+      "text": "Die Statuen und die Bilder von Syrakus nimmt er mit nach Rom. Damit fängt etwas an, sagt Livius. Die Römer bewundern jetzt die Kunst der Griechen. Und sie gewöhnen sich daran, sie zu rauben.",
+      "see": "Marble faces wrapped in straw on a cart; in Rome a crowd stares, a hand touches a stone cheek",
+      "facts": [
+        "livy-syracusan-art-goes-to-rome"
+      ]
+    },
+    {
+      "id": "tarent-angebot",
+      "text": "Und Hannibal? Dafür gehen wir noch einmal zurück. Da stehen eines Tages fünf junge Männer vor ihm. Sie kommen aus Tarent, einer reichen Hafenstadt. Hannibal hatte sie gefangen genommen und freundlich nach Hause geschickt. Jetzt bieten sie ihm ihre Stadt an. Komm nur so nah heran, dass man deine Fahnen sieht, sagen sie. Dann gehört Tarent dir.",
+      "see": "A lake in a crater, five young men in good cloaks in front of Hannibal; behind them on the map a harbour like a closed hand",
+      "facts": [
+        "livy-five-young-tarentines"
+      ]
+    }
+  ]
+}

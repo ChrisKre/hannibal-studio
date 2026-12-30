@@ -1,0 +1,338 @@
+{
+  "title": "Die Scipionen fallen: erste Fassung",
+  "language": "de",
+  "beats": [
+    {
+      "id": "sattel-huegel",
+      "text": "Ein kahler Hügel in Spanien, kurz vor der Nacht. Oben sitzt ein römisches Heer in der Falle. Es braucht eine Mauer, und zwar schnell. Aber hier wächst kein Strauch. Und graben kann man in diesem rauen Boden auch nicht.",
+      "see": "A bald hump of stone in the last light; a pick strikes and rings; men look at their empty hands",
+      "facts": [
+        "livy-wall-of-packsaddles"
+      ]
+    },
+    {
+      "id": "sattel-mauer",
+      "text": "Also nehmen sie die Sättel der Lasttiere und stapeln sie aufeinander. Dazu Bündel und Säcke, alles durcheinander. Hinter dieser Mauer steht ihr Feldherr, Gnaeus Scipio. Er ahnt, dass sein Bruder geschlagen ist. Gesagt hat es ihm keiner.",
+      "see": "Saddle on saddle, a crooked wall grows; an elderly man stands behind it and does not look at the enemy but at the empty road",
+      "facts": [
+        "livy-wall-of-packsaddles",
+        "livy-gnaeus-guesses-the-worst"
+      ]
+    },
+    {
+      "id": "titel",
+      "text": "Folge fünfzehn: Die Scipionen fallen.",
+      "see": "The title scratched into a leather saddle",
+      "facts": [
+        "livy-wall-of-packsaddles"
+      ]
+    },
+    {
+      "id": "rhone-zu-spaet",
+      "text": "Wie kommt ein römisches Heer hierher? Das hat sieben Jahre früher angefangen, an der Rhone. Der Konsul Publius Scipio wollte Hannibal aufhalten und kam ungefähr drei Tage zu spät. Er selbst fuhr zurück nach Italien. Aber den größten Teil seines Heeres schickte er weiter nach Spanien, mit seinem Bruder Gnaeus.",
+      "see": "Quick, as a memory: cold fireplaces on a river bank; two brothers at two ships, one points left, the other right",
+      "facts": [
+        "scipio-three-days-late",
+        "gnaeus-sent-to-iberia",
+        "scipio-brothers-killed"
+      ]
+    },
+    {
+      "id": "rhone-warum",
+      "text": "Hannibal zieht nach Italien, und Rom schickt ein Heer in die andere Richtung? Das klingt verrückt. Aber wer Spanien hat, der hat Soldaten und Vorräte. Und wenn Karthago dort gewinnt, dann schickt es Hannibal Männer und Geld nach Italien. Davor hat der Senat Angst.",
+      "see": "The map: from Spain a broad green stream of men and wagons starts towards the Alps; a small red block sets itself in the way",
+      "facts": [
+        "polybius-senate-fears-help-from-spain"
+      ]
+    },
+    {
+      "id": "ebro-schiffe",
+      "text": "An der Mündung des Ebro trifft Gnaeus auf die Flotte von Karthago, vierzig Schiffe gegen seine fünfunddreißig. Die Karthager fliehen bald, setzen ihre Schiffe auf den Strand und rennen. Fünfundzwanzig nehmen die Römer einfach mit. Jetzt schickt Rom auch Publius nach Spanien. Die Brüder sind wieder zusammen.",
+      "see": "Morning light on a wide river mouth; keels crunch into sand, men jump over the bows; then sails on the horizon, and on the beach Gnaeus shades his eyes and starts to run",
+      "facts": [
+        "ebro-mouth-sea-battle",
+        "polybius-publius-scipio-twenty-ships"
+      ]
+    },
+    {
+      "id": "kinder-abilyx",
+      "text": "In Sagunt hält Karthago Kinder fest. Es sind die Söhne mächtiger Spanier. Solange sie hier sind, bleiben ihre Väter brav. Eines Tages kommt ein Spanier zum Kommandanten. Er heißt Abilyx. Schick die Jungen nach Hause, sagt er. Dann werden ihre Väter dir danken! Der Kommandant ist ein gutmütiger Mann.",
+      "see": "A courtyard full of boys behind a gate; a friendly man with open hands; the commander nods slowly",
+      "facts": [
+        "abilyx-frees-the-hostages"
+      ]
+    },
+    {
+      "id": "kinder-nacht",
+      "text": "In der Nacht holt Abilyx die Kinder ab. Und bringt sie zu den Römern. Das hat er heimlich mit ihnen ausgemacht. Dann zieht er von Stadt zu Stadt und gibt die Jungen ihren Eltern zurück. Und jeder soll wissen: Das habt ihr den Römern zu verdanken.",
+      "see": "A line of small figures under a dark sky; torches, a red cloak kneels down to a boy; then a door in the hills flies open",
+      "facts": [
+        "abilyx-frees-the-hostages"
+      ]
+    },
+    {
+      "id": "befehl-brief",
+      "text": "In Spanien befiehlt Hasdrubal, Hannibals Bruder. Eines Tages kommt ein Befehl aus Karthago. Du gehst nach Italien! Hasdrubal schreibt zurück: Bevor ich über den Ebro bin, gehört Spanien den Römern.",
+      "see": "A seal breaks; a man with Hannibal's eyes reads, puts the letter down and looks at the map for a long time",
+      "facts": [
+        "livy-hasdrubal-ordered-to-italy",
+        "livy-three-generals-confer"
+      ]
+    },
+    {
+      "id": "befehl-hibera",
+      "text": "Karthago bleibt dabei. Also zieht Hasdrubal los. Aber die beiden Brüder stellen sich ihm in den Weg, nicht weit vom Ebro. In der Mitte seiner Reihe stehen Spanier. Und die wollen gar nicht gewinnen! Denn dann müssten sie mit nach Italien. Kaum fliegen die ersten Speere, laufen sie davon.",
+      "see": "Two lines on a plain; in the green middle men look over their shoulders, towards home; the first spears fall short, and the middle is empty",
+      "facts": [
+        "livy-hibera-the-centre-gives-way",
+        "livy-hasdrubal-ordered-to-italy"
+      ]
+    },
+    {
+      "id": "befehl-rom",
+      "text": "Hasdrubal verliert sein Heer. In Rom freuen sie sich, aber weniger über den Sieg. Vor allem freuen sie sich, dass er nicht kommt.",
+      "see": "A street in Rome, people embrace; the view climbs over the roofs to the Alps, where nobody comes down",
+      "facts": [
+        "livy-hibera-keeps-hasdrubal-out"
+      ]
+    },
+    {
+      "id": "sagunt-heim",
+      "text": "Erinnerst du dich an Sagunt? Wegen dieser Stadt hat der Krieg angefangen, und noch immer gehört sie dem Feind. Irgendwann schämen sich die Römer dafür. Sie vertreiben die Besatzung. Und wer von den alten Bewohnern noch lebt, darf nach Hause.",
+      "see": "The burnt walls from episode two, grass on them; a few people with bundles stop in front of a doorway without a door",
+      "facts": [
+        "livy-saguntum-given-back",
+        "saguntum-return-year-open"
+      ]
+    },
+    {
+      "id": "masinissa-siebzehn",
+      "text": "Drüben in Afrika suchen beide Seiten Freunde. Rom findet einen König. Karthago findet einen anderen, und der hat einen Sohn von siebzehn Jahren. Der Junge will unbedingt das Heer führen. Und er gewinnt. Er heißt Masinissa. Merk dir den Namen.",
+      "see": "The coast of Africa; a boy on a horse without a saddle, behind him thousands; he laughs and is gone in the dust",
+      "facts": [
+        "livy-gala-sides-with-carthage",
+        "livy-masinissa-beats-syphax",
+        "livy-scipios-send-centurions-to-syphax"
+      ]
+    },
+    {
+      "id": "plan-teilen",
+      "text": "Damit sind wir bei dem Plan vom Ende der letzten Folge. Zwanzigtausend Keltiberer haben die Brüder angeworben. Jetzt wollen sie den Krieg in Spanien beenden, mit einem Schlag. Publius nimmt den größeren Teil des Heeres und zieht gegen zwei Feinde auf einmal. Gnaeus bekommt den Rest und die Keltiberer. Ihm gegenüber, hinter einem Fluss, steht Hasdrubal.",
+      "see": "The tent, the pebbles, the river from the last episode; the brothers clasp arms; one of them rides, the other watches the dust",
+      "facts": [
+        "livy-scipios-divide-their-army",
+        "livy-celtiberians-first-hired-soldiers"
+      ]
+    },
+    {
+      "id": "geld-hasdrubal",
+      "text": "Hasdrubal sieht, wie wenige Römer da drüben sind. Alles hängt an den Keltiberern. Er kennt die Leute hier, er kämpft seit vielen Jahren in diesem Land. Und Spanier gibt es in beiden Lagern. Heimlich redet er mit ihren Anführern.",
+      "see": "Night at the river; a man wades across with his hands empty; two men who speak the same language sit down at one fire",
+      "facts": [
+        "livy-hasdrubal-buys-the-celtiberians"
+      ]
+    },
+    {
+      "id": "geld-du",
+      "text": "Stell dir vor, du bist einer von ihnen. Man bietet dir so viel Geld, wie du für einen ganzen Krieg bekommst. Dafür musst du nicht gegen die Römer kämpfen. Du musst nur nach Hause gehen. Was tust du?",
+      "see": "From your eyes: a heavy bag on a blanket; behind the fire the Roman tents, behind them the mountains of home",
+      "facts": [
+        "livy-hasdrubal-buys-the-celtiberians"
+      ]
+    },
+    {
+      "id": "geld-abmarsch",
+      "text": "Die Keltiberer nehmen das Geld. Plötzlich heben sie ihre Feldzeichen auf und gehen. Bleibt doch!, bitten die Römer. Warum geht ihr? Bei uns zu Hause ist Krieg, sagen sie. Gnaeus kann sie nicht halten. Und ohne sie ist er zu schwach. Er muss zurück.",
+      "see": "Twenty thousand backs; Romans run alongside, pull at sleeves; the valley empties, and one small red camp is left",
+      "facts": [
+        "livy-hasdrubal-buys-the-celtiberians"
+      ]
+    },
+    {
+      "id": "publius-reiter",
+      "text": "In denselben Tagen sitzt Publius in seinem Lager und kommt kaum noch heraus. Wer Holz holt, wird überfallen. Tag und Nacht sind Reiter am Wall. Oft reiten sie mitten in die Wachposten hinein. Ihr Anführer ist Masinissa.",
+      "see": "Hoofbeats all around, never where you look; a bundle of wood lies on the path, nobody beside it; the laughing boy from Africa",
+      "facts": [
+        "livy-masinissa-hunts-publius"
+      ]
+    },
+    {
+      "id": "publius-mitternacht",
+      "text": "Dann hört Publius: Ein gewisser Indibilis ist unterwegs zu den Karthagern, mit siebentausendfünfhundert Kriegern. Wenn der auch noch kommt, sitzt er ganz fest. Publius ist ein vorsichtiger Mann. Aber jetzt wagt er alles. Um Mitternacht zieht er hinaus, den Kriegern entgegen.",
+      "see": "A lamp is blown out; a gate opens without a sound; a long column under the moon; behind it, on a hill, one rider turns his horse",
+      "facts": [
+        "livy-publius-falls-in-a-night-march",
+        "livy-masinissa-hunts-publius"
+      ]
+    },
+    {
+      "id": "publius-kampf",
+      "text": "Sie stoßen aufeinander, und die Römer sind im Vorteil. Plötzlich tauchen links und rechts Masinissas Reiter auf. Und dann kommen von hinten auch noch die Karthager.",
+      "see": "Tight, no overview: shields to the front; hoofs left, hoofs right; then heads turn around, slowly",
+      "facts": [
+        "livy-publius-falls-in-a-night-march"
+      ]
+    },
+    {
+      "id": "publius-tod",
+      "text": "Publius reitet dahin, wo es am schlimmsten ist. Er feuert seine Männer an. Eine Lanze trifft ihn in die rechte Seite. Er rutscht vom Pferd. Der Feldherr ist tot!, brüllen die Feinde über das ganze Feld. Jetzt fliehen die Römer. Wäre es nicht Nacht geworden, dann wäre keiner davongekommen.",
+      "see": "A red cloak in the thickest crowd; a horse without a rider; the shout runs along the line like fire in grass; then dusk",
+      "facts": [
+        "livy-publius-falls-in-a-night-march",
+        "scipio-brothers-killed"
+      ]
+    },
+    {
+      "id": "publius-ticinus",
+      "text": "So stirbt der Konsul von der Rhone. Damals am Po hat ihn sein Sohn gerettet, erzählt man. Diesmal nicht.",
+      "see": "Mud, a broken lance; for a second the boy of the Ticinus rides across the picture, then only the empty field",
+      "facts": [
+        "son-saves-father",
+        "ticinus-cavalry-battle",
+        "gnaeus-sent-to-iberia",
+        "livy-publius-falls-in-a-night-march"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "stille-lager",
+      "text": "In Gnaeus' Lager weiß man davon nichts. Aber es ist seltsam still. Man ahnt etwas, und man spricht nicht darüber.",
+      "see": "Men around a fire, nobody eats; somebody starts a sentence and stops",
+      "facts": [
+        "livy-gnaeus-guesses-the-worst"
+      ]
+    },
+    {
+      "id": "stille-rechnung",
+      "text": "Dann stehen drüben auf einmal drei Heere statt einem. Gegen zwei davon ist doch Publius gezogen! Gnaeus rechnet nach. Warum hat mein Bruder sie nicht aufgehalten? Warum ist er ihnen nicht gefolgt? Es gibt eigentlich nur eine Antwort.",
+      "see": "On the far bank one camp, then a second, then a third; Gnaeus counts the fires; close: his lips move",
+      "facts": [
+        "livy-gnaeus-guesses-the-worst",
+        "livy-wall-of-packsaddles",
+        "livy-scipios-divide-their-army"
+      ]
+    },
+    {
+      "id": "stille-flucht",
+      "text": "In einer Nacht zieht Gnaeus mit seinem Heer davon. Am Morgen merken es die Feinde. Bevor es wieder Nacht wird, sind ihre Reiter da. Sie greifen von hinten an und von der Seite. Immer wieder muss das Heer stehen bleiben und sich wehren.",
+      "see": "A sleeping camp with no one in it; dust behind the column; the column stops, starts, stops again, slower each time",
+      "facts": [
+        "livy-gnaeus-guesses-the-worst",
+        "livy-wall-of-packsaddles"
+      ]
+    },
+    {
+      "id": "ende-huegel",
+      "text": "So kommen sie auf den kahlen Hügel. Kein Strauch, kein Graben. Drei Heere kommen auf sie zu. Und oben stapeln Männer Sättel.",
+      "see": "The first picture again, now from below, through the eyes of the enemy: a hill, and on it a wall that looks like a joke",
+      "facts": [
+        "livy-wall-of-packsaddles"
+      ]
+    },
+    {
+      "id": "ende-staunen",
+      "text": "Die Feinde steigen herauf und bleiben stehen. Was ist das denn? Ihre Anführer brüllen: Worauf wartet ihr? Damit hält man nicht einmal Kinder auf!",
+      "see": "Soldiers with open mouths before a wall of saddles; one of them pokes a sack with his spear",
+      "facts": [
+        "livy-wall-of-packsaddles"
+      ]
+    },
+    {
+      "id": "ende-stangen",
+      "text": "Aber so leicht ist es nicht. Die Sättel liegen dicht an dicht, mit Gepäck darüber. Sie müssen die Mauer mit Stangen auseinanderschieben. Eine Lücke. Noch eine. Dann sind sie überall.",
+      "see": "Poles, shoulders, a saddle slides, then another; light falls through the gap; then many gaps",
+      "facts": [
+        "livy-wall-of-packsaddles"
+      ]
+    },
+    {
+      "id": "ende-turm",
+      "text": "Manche sagen, Gnaeus ist gleich dort gefallen. Andere sagen, er hat sich mit wenigen Männern in einen Turm gerettet. Die Tür war nicht aufzubrechen. Also haben die Feinde Feuer gelegt.",
+      "see": "Two pictures side by side: a man behind saddles; a tower against the night sky, light under the door that is not a lamp",
+      "facts": [
+        "livy-two-stories-of-gnaeus-death"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "ende-tage",
+      "text": "Am neunundzwanzigsten Tag nach dem Tod seines Bruders ist auch Gnaeus tot.",
+      "see": "The empty road from the beginning; the evening goes, no one comes",
+      "facts": [
+        "scipio-brothers-killed"
+      ]
+    },
+    {
+      "id": "trauer-spanien",
+      "text": "In ganz Spanien trauern die Menschen um die beiden Römer. Am meisten um Gnaeus, denn der war als Erster da. Er war gerecht zu ihnen, schreibt Livius.",
+      "see": "A village in the hills; a young man who was once a boy with a torch in his face lays down a branch",
+      "facts": [
+        "livy-spain-mourns-the-scipios"
+      ]
+    },
+    {
+      "id": "trauer-antwort",
+      "text": "Wozu also das Ganze? Jahrelang haben zwei Brüder in Spanien gekämpft, und aus Spanien kam kein zweites Heer nach Italien. Rom hat das ziemlich wenig gekostet, sagt der Historiker Adrian Goldsworthy. Karthago aber hat es viel gekostet. Livius setzt den Tod der beiden ins Jahr 212. Heute sagt man eher 211.",
+      "see": "The map from the beginning: the green stream has run up against the red block for years; now the block falls over, and the stream lies there, still",
+      "facts": [
+        "goldsworthy-why-spain-mattered",
+        "scholars-scipios-fell-in-211"
+      ]
+    },
+    {
+      "id": "marcius-wahl",
+      "text": "Was von den beiden Heeren übrig ist, sammelt sich nördlich des Ebro. Einen Feldherrn haben sie nicht mehr. Also wählen sie einen, und zwar die Soldaten selbst. Er heißt Marcius, und er ist noch jung.",
+      "see": "Men with bandages file past and each drops a pebble; a young rider looks up, more frightened than proud",
+      "facts": [
+        "livy-soldiers-elect-marcius"
+      ]
+    },
+    {
+      "id": "marcius-traenen",
+      "text": "Als der Feind kommt, weinen sie. Manche werfen sich auf den Boden und rufen nach ihren toten Feldherren. Dann hören sie die Trompeten, ganz nah am Wall. Und auf einmal werden sie wütend. Sie rennen aus den Toren, und der Feind läuft davon.",
+      "see": "Faces in the dirt; a trumpet; one man wipes his eyes and reaches for his sword; the gate bursts open from inside",
+      "facts": [
+        "livy-tears-turn-to-rage"
+      ]
+    },
+    {
+      "id": "marcius-flamme",
+      "text": "Über Marcius erzählt man sich später Wunder. Beim Reden soll ihm eine Flamme aus dem Kopf geschlagen sein, und er hat es nicht gemerkt. Seine großen Siege sind wohl erfunden, meint der Historiker Dexter Hoyos. Aber eins stimmt. Von dort oben bekommt Karthago die Römer nicht mehr weg. Auch deshalb, weil die Sieger sich streiten und jeder seiner eigenen Wege geht.",
+      "see": "The young man speaks, a flame dances on his hair, the front row leans back; then the map: one thin red strip above the river stays",
+      "facts": [
+        "livy-marcius-flame-and-shield",
+        "scholars-doubt-marcius-victories",
+        "hoyos-victors-quarrel-in-spain"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "marcius-sohn",
+      "text": "Und der junge Scipio, der nach Cannae das Schwert gezogen hat? Der hat jetzt keinen Vater mehr und keinen Onkel.",
+      "see": "Rome, a house with a dark doorway; a young man alone in the courtyard, we see him only from behind",
+      "facts": [
+        "livy-scipio-draws-his-sword",
+        "goldsworthy-scipios-name-in-spain",
+        "scipio-brothers-killed"
+      ]
+    },
+    {
+      "id": "feuer-capua",
+      "text": "Und Hannibal? Der steht jetzt vor Capua. Er ist gekommen, um die Stadt zu retten. Aber den Ring der Römer bricht er nicht auf. Am fünften Tag essen seine Männer zu Abend wie immer.",
+      "see": "The ring from the last episode, and outside it a second camp; smoke of supper; Hannibal does not eat",
+      "facts": [
+        "polybius-no-fodder-before-capua",
+        "polybius-rome-as-a-lever-for-capua",
+        "polybius-campfires-left-burning"
+      ]
+    },
+    {
+      "id": "feuer-leer",
+      "text": "Es wird Nacht. In Hannibals Lager brennen die Feuer. Aber an den Feuern sitzt keiner mehr. Hannibal ist mit seinem Heer losgezogen, und die Römer haben nichts gemerkt. Wohin?",
+      "see": "Fires in the dark, seen from the Roman wall; the view flies closer, between them, fire after fire, and there is nobody",
+      "facts": [
+        "polybius-campfires-left-burning"
+      ]
+    }
+  ]
+}

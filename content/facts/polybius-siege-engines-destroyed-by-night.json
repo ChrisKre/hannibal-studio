@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says Hannibal had engines ready to storm the citadel of Tarentum when Roman reinforcements reached it by sea from Metapontum; they sallied out by night and destroyed all his engines, and he gave up the idea of a storm",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-8-36",
+      "words": "a reinforcement throwing itself into the citadel by sea from Metapontium"
+    },
+    {
+      "source": "polybius-shuckburgh-8-36",
+      "words": "sallied out by night and attacked the works, and destroyed all Hannibal’s apparatus and engines"
+    }
+  ],
+  "hook": "In one night all his engines are gone",
+  "status": "compared",
+  "compared": {
+    "hash": "776c8d0560824734d881dd1a1e86524b2f28d9332e25349126b819da7866541a"
+  }
+}

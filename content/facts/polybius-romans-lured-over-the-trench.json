@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says that when Hannibal began a palisade against the citadel of Tarentum the Romans came out to attack it; he resisted just enough to draw most of them over their trench and then charged, and more of them died by falling into the trench than in the fighting",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-8-34",
+      "words": "offering just enough resistance to induce the rest to come out"
+    },
+    {
+      "source": "polybius-shuckburgh-8-34",
+      "words": "the larger number were forced over the edge of the trench and were killed by the fall over its steep bank"
+    }
+  ],
+  "hook": "Hannibal holds back until most of the Romans are across the trench",
+  "status": "compared",
+  "compared": {
+    "hash": "2d37e534d06aa74d92faa6303726de7bcdcbdad10a96243c243e8f2e534527a2"
+  }
+}

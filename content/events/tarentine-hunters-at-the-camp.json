@@ -1,0 +1,20 @@
+{
+  "title": "Two conspirators from Tarentum are seized at Hannibal's camp",
+  "facts": [
+    "polybius-conspirators-seized-at-the-camp"
+  ],
+  "who": [
+    "hannibal",
+    "tarentines"
+  ],
+  "when": {
+    "date": {
+      "from": "213",
+      "to": "212",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-waits-before-tarentum"
+  ]
+}
