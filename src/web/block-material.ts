@@ -47,6 +47,7 @@ export const two = <M extends T.Material>(m: M, more?: (q: Shader) => void, inke
       .replace("#include <opaque_fragment>", `#include <opaque_fragment>\noutN = vec4(${m instanceof T.MeshBasicMaterial ? ".5,.5,1." : "normalize(normal) * .5 + .5"}, ${inked ? "1." : ".5"});`);
     more?.(q);
   };
+  m.customProgramCacheKey = () => `${inked} ${more}`;
   return m;
 };
 /** A number of data/block-style.json as GLSL. */

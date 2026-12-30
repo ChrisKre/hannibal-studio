@@ -10,6 +10,7 @@
  * three.js draws in the order in which materials were made. So the order in the constructor is part of the picture.
  */
 import * as T from "three";
+import { DIR } from "./target.ts";
 import style from "../../data/block-style.json" with { type: "json" };
 import { type BlockGround, type Footing, footing, held, TILT } from "../scene/block-ground.ts";
 import type { Block, Plan, Portrait, Prop } from "../scene/blocks.ts";
@@ -266,21 +267,21 @@ export class BlockRenderer {
     else this.woods.show(box, mpu);
     this.cities?.draw(o.cities ?? [], dir, p.light.night, box);
 
-    this.light.shadows(dir, [x, y, y0], wide, reach, o.shadow ?? 3072, !!this.g.map);
+    this.light.shadows(dir, [x, y, y0], wide, reach, o.shadow ?? (DIR ? 6144 : 3072), !!this.g.map);
     this.R.shadowMap.needsUpdate = true;
 
     this.edge.value = this.g.map ? 0 : (style.blocks.edge.width * rt.height) / 1080;
     this.place(this.troops(p), p.props);
     this.effects.dust(p.dust);
     this.land.trodden(p.trodden);
-    this.effects.draw(p.camps, hour.bright);
+    this.effects.draw(p.camps, hour.bright, dir);
     this.land.soil(p.camps.soil);
     this.showPortraits(p.portraits);
     this.banners.draw(p.leaders, p.t);
     this.R.setSize(w, h, false);
     this.R.setRenderTarget(rt);
     this.R.render(this.scene, cam);
-    this.finish.draw(this.R, cam, w, h, sub, hour);
+    this.finish.draw(this.R, cam, w, h, sub, hour, this.land.U, p.t);
   }
 
   private place(list: Block[], props: Prop[]): void {
