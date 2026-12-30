@@ -71,7 +71,7 @@ The owner approved the [storyboard](../../../series/explainer/place-names/storyb
 
 ### A drawn scene: nine cases, one sign
 
-Scene 8, "Die Werkstatt der Namen", 2:27 minutes: nothing in it comes from a dataset but the map at its end. Code: `scene8.ts` in [scratch/data-clips](../../../scratch/data-clips/README.md). The owner has not judged it yet.
+Scene 8, "Die Werkstatt der Namen", 2:27 minutes: nothing in it comes from a dataset but the map at its end. Code: `scene8.ts` in [scratch/data-clips](../../../scratch/data-clips/README.md). The owner approved it in motion on 30 December 2026 and asked for all the other scenes. Since then it names Klee's lexicon.
 
 ![Frames of the scene](evidence/place-names-scene-8.jpg)
 
@@ -81,6 +81,20 @@ Scene 8, "Die Werkstatt der Namen", 2:27 minutes: nothing in it comes from a dat
 - **What only looks real is named in the picture.** Rust, moss, sword and houses are invented, and a line under the picture says so. A name rests on one trace: a question mark stands beside it.
 - **A slower voice:** speed 0.7 instead of 0.8 gives about 167 words a minute instead of 207 while it speaks, and 127 with the pauses. At that pace the whole script would run about 25 minutes, reckoned from this scene.
 - **A date splits a sentence.** "1. April" was read as the end of one. `voice.ts` now writes such dates out.
+
+### The whole film as a rough cut
+
+All twelve scenes of the [storyboard](../../../series/explainer/place-names/storyboard.md), drawn outside the engine on the spoken text, 24 minutes, no music and no sounds. Code: `parts.ts` and `scene1.ts` to `scene12.ts` in [scratch/data-clips](../../../scratch/data-clips/README.md). The owner has not judged it yet.
+
+![One frame from every scene](evidence/place-names-rough-cut.jpg)
+
+- **Few parts carry the film.** Sign, post, road, paper, figure, map with lamps, flight down to the villages, rows of small signs, stamp, brush, switch: with these in one file a new scene is about 80 lines. If the engine is to draw such films, these are what it needs first.
+- **Paper needs a rule.** Only words from a source are readable on a drawn letter; every other line is a grey bar. Otherwise the picture invents a quotation.
+- **A number needs a body.** 146 against 4,700 is seen at once as two fields of small signs, and "95 of 100" as a row that fills up.
+- **Lamps that stand for a number are not places.** East Prussia and Silesia show as many lamps as names were lost, strewn evenly, and the picture says so.
+- **Real names on drawn maps can mislead.** Where a drawing strikes out names, the line under it says that the choice is invented.
+
+**Stand-ins in this cut:** the borders of 1937 (map by NordNordWest, CC BY-SA 3.0; whether we want its licence is open), the 146 renamed places as rows and not at their spots (the list is missing), the fence of Rüterberg as an oval, the -au names not counted. The edge and the endings of scene 6 are counted once only.
 
 ## What the clips taught
 

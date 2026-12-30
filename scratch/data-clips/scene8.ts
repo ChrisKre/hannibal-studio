@@ -6,50 +6,12 @@
 import { clamp, ease, H, mix, seg, W } from "./kit.ts";
 import type { Clip, Ctx, P } from "./kit.ts";
 import { at, both, proj } from "./names.ts";
-import { board, FACE, finish, kindOf, night, PALE, placeSign, sheet, shine, SOURCES, tones, write, YELLOW } from "./names-night.ts";
+import { FACE, kindOf, night, PALE, placeSign, sheet, shine, SOURCES, write, YELLOW } from "./names-night.ts";
 import { off, on, span, spoken } from "./spoken.ts";
+import {  along, blend, brush, brushTool, dying, figure, GIVEN, GONE, INK, label, lifted, LIT, MID, plate, road, scene, SHEET, swimmer, wide } from "./parts.ts";
+import type { Case } from "./parts.ts";
 declare const d3: any;
 declare const DATA: any;
-
-type Look = typeof YELLOW;
-const GONE: Look = { lamp: "#3a4350", plate: "#1c232d", ink: "#66758a" }, GIVEN: Look = { lamp: "#d8dde4", plate: "#d8dde4", ink: "#14130c" }, SHEET = "#e9e1cf", INK = "#2c2822", LIT = "#ffffff", MID = 960;
-const blend = (a: Look, b: Look, k: number): Look => ({ lamp: d3.interpolateRgb(a.lamp, b.lamp)(k), plate: d3.interpolateRgb(a.plate, b.plate)(k), ink: d3.interpolateRgb(a.ink, b.ink)(k) });
-const wide = (s: string, size: number, pen = sheet(8, 8)) => { pen.font = `600 ${size}px ${FACE}`; return pen.measureText(s).width; };
-/** A lamp that dies: 1, a few flickers, 0. */
-const dying = (t: number, a: number) => (t < a ? 0 : t > a + 0.7 ? 1 : [0.7, 0.1, 0.8, 0.3, 0.9, 0.5, 1][Math.floor((t - a) * 10)]);
-
-/** A sign whose plate keeps its size, whatever is written on it. */
-function plate(l: Ctx, s: string, cx: number, cy: number, w: number, size: number, tone: Look, o: { left?: boolean; screws?: number[] } = {}) {
-  const h = size * 1.55; board(l, cx - w / 2, cy - h / 2, w, h, tone, size * 0.075);
-  l.font = `600 ${size}px ${FACE}`; l.textBaseline = "alphabetic"; l.textAlign = o.left ? "left" : "center"; l.fillStyle = tone.ink; l.fillText(s, o.left ? cx - w / 2 + size * 0.475 : cx, cy + size * 0.34);
-}
-function pole(g: Ctx, x: number, top: number) { g.fillStyle = "#2a323d"; g.fillRect(x - 10, top, 20, 930 - top); g.fillStyle = "#46536a"; g.fillRect(x - 10, top, 5, 930 - top); }
-/** The verge of a country road at night, with its two reflector posts. */
-function road(g: Ctx, poles: [number, number][]) {
-  g.fillStyle = "#07090d"; g.fillRect(0, 0, W, H); const s = g.createLinearGradient(0, 560, 0, 930); s.addColorStop(0, "rgba(28,38,54,0)"); s.addColorStop(1, "rgba(28,38,54,0.75)"); g.fillStyle = s; g.fillRect(0, 560, W, 370);
-  g.fillStyle = "#0c1118"; g.beginPath(); g.moveTo(0, 930); for (let x = 0; x <= W; x += 24) g.lineTo(x, 838 - 26 * Math.sin(x / 170) - 18 * Math.sin(x / 61 + 1) - 9 * Math.sin(x / 17)); g.lineTo(W, 930); g.fill();
-  for (const [x, top] of poles) pole(g, x, top);
-  g.fillStyle = "#10161c"; g.fillRect(0, 926, W, 154); g.strokeStyle = "#1c2720"; g.lineWidth = 3; g.beginPath(); for (let x = 4; x < W; x += 11) { const k = Math.sin(x * 12.9) * 0.5 + 0.5; g.moveTo(x, 930); g.lineTo(x + 5 * (k - 0.5), 918 - 14 * k); } g.stroke();
-  for (const x of [150, 1770]) { g.fillStyle = "#59636f"; g.beginPath(); g.moveTo(x - 13, 935); g.lineTo(x - 11, 806); g.lineTo(x + 11, 796); g.lineTo(x + 13, 935); g.fill(); g.fillStyle = "#242c36"; g.fillRect(x - 12, 822, 24, 34); g.fillStyle = "#d8dde4"; g.fillRect(x - 5, 828, 10, 22); }
-}
-/** Strokes of a wide brush over a field, laid one under the other. `k` is how much of the way is done; the tip comes back. */
-function brush(l: Ctx, x: number, y: number, w: number, h: number, k: number, color: string): P {
-  const rows = 4, th = h / rows, n = clamp(k) * rows, end = (r: number) => (r % 2 ? 0 : 1); let tip: P = [x, y + th / 2];
-  l.save(); l.strokeStyle = color; l.lineCap = "round"; l.lineWidth = th * 1.3;
-  for (let r = 0; r < rows && r < n; r++) { const q = Math.min(1, n - r), a = x + (1 - end(r)) * w, b = mix(a, x + end(r) * w, q), yy = y + th * (r + 0.5); l.beginPath(); l.moveTo(a, yy); l.quadraticCurveTo((a + b) / 2, yy + 3, b, yy - 2); l.stroke(); tip = [b, yy]; }
-  l.restore(); return tip;
-}
-function brushTool(g: Ctx, [x, y]: P, color: string, alpha = 1) { if (alpha <= 0) return; g.save(); g.globalAlpha = alpha; g.translate(x, y); g.rotate(0.55); g.fillStyle = color; g.fillRect(-24, -6, 48, 34); g.fillStyle = "#8b95a3"; g.fillRect(-26, 26, 52, 20); g.fillStyle = "#6b4a2b"; g.beginPath(); g.roundRect(-11, 44, 22, 170, 9); g.fill(); g.restore(); }
-/** A sheet lifted along a fold: what lies before the fold stays flat, what lies behind it is laid over, back side up. `n` points to the free side. */
-function lifted(l: Ctx, x: number, y: number, w: number, h: number, n: P, d: number, front: (l: Ctx) => void, back = "#9aa3ae") {
-  const far = 4000, m: P = [-n[1], n[0]], o: P = [n[0] * d, n[1] * d], half = (s: number) => { l.beginPath(); l.moveTo(o[0] + m[0] * far, o[1] + m[1] * far); l.lineTo(o[0] - m[0] * far, o[1] - m[1] * far); l.lineTo(o[0] - m[0] * far + n[0] * s * far, o[1] - m[1] * far + n[1] * s * far); l.lineTo(o[0] + m[0] * far + n[0] * s * far, o[1] + m[1] * far + n[1] * s * far); l.closePath(); };
-  l.save(); half(-1); l.clip(); front(l); l.restore();
-  l.save(); half(-1); l.clip(); l.transform(1 - 2 * n[0] * n[0], -2 * n[0] * n[1], -2 * n[0] * n[1], 1 - 2 * n[1] * n[1], 2 * d * n[0], 2 * d * n[1]);
-  const s = l.createLinearGradient(o[0], o[1], o[0] + n[0] * 260, o[1] + n[1] * 260); s.addColorStop(0, "#68727e"); s.addColorStop(0.35, back); s.addColorStop(1, "#aeb6c0"); l.fillStyle = s; l.beginPath(); l.roundRect(x, y, w, h, h * 0.16); l.fill(); l.restore();
-}
-/** Words in front of the post, with the night behind them. */
-function label(g: Ctx, s: string, y: number, size: number, o: { color?: string; weight?: number; alpha: number }) { if (o.alpha <= 0) return; g.save(); g.globalAlpha = o.alpha; g.font = `${o.weight ?? 500} ${size}px ${FACE}`; g.textAlign = "center"; g.textBaseline = "alphabetic"; g.lineJoin = "round"; g.strokeStyle = "#0b0f16"; g.lineWidth = size * 0.55; g.strokeText(s, MID, y + size * 0.34); g.restore(); write(g, s, MID, y, size, { ...o, align: "center" }); }
-const along = (s: string, k: number) => s.slice(0, Math.round(s.length * clamp(k)));
 
 // Dobristroh: the proposals rattle through like departures, and the board stops at the one that was taken.
 const CELLS = 11, CW = 92, CH = 132, WORDS: [number, string][] = [[0, ""], ...["Hirschfeld", "Hirschgrube", "Braunheide", "Braunfelde"].map((w) => [spoken("werkstatt-auswahl", 2, w) - 0.25, w.toUpperCase()] as [number, string]), [spoken("werkstatt-freienhufen", 1, "Freienhufen") - 0.5, "FREIENHUFEN"]];
@@ -136,12 +98,6 @@ function gero(g: Ctx, t: number) {
 }
 
 // Nowawes: pasted over with Babelsberg, but the paste does not hold.
-function swimmer(g: Ctx, x: number, y: number, s: number, c: string, flap = 0) {
-  g.save(); g.translate(x, y); g.scale(s, s); g.fillStyle = c; g.beginPath(); g.ellipse(0, 0, 95, 52, -0.08, 0, 7); g.fill(); g.beginPath(); g.ellipse(104, -34, 44, 36, 0, 0, 7); g.fill(); g.beginPath(); g.ellipse(144, -24, 22, 18, 0, 0, 7); g.fill(); g.beginPath(); g.arc(84, -66, 13, 0, 7); g.fill();
-  g.save(); g.translate(-84, 8); g.rotate(0.12 + flap); g.beginPath(); g.ellipse(-68, 0, 72, 22, 0, 0, 7); g.fill(); g.strokeStyle = "#07090d"; g.globalAlpha *= 0.35; g.lineWidth = 3; for (const q of [-105, -80, -55]) { g.beginPath(); g.moveTo(q, -14); g.lineTo(q + 16, 14); g.stroke(); } g.restore();
-  g.fillStyle = "#07090d"; g.beginPath(); g.arc(114, -44, 5.5, 0, 7); g.fill(); g.beginPath(); g.arc(163, -28, 6, 0, 7); g.fill(); g.fillStyle = "#ffffff"; g.fillRect(143, -10, 9, 17); g.fillRect(154, -10, 9, 17); g.restore();
-}
-const figure = (g: Ctx, x: number, y: number, s: number) => { g.fillStyle = PALE; g.beginPath(); g.arc(x, y - 62 * s, 15 * s, 0, 7); g.fill(); g.beginPath(); g.roundRect(x - 21 * s, y - 43 * s, 42 * s, 62 * s, [20 * s, 20 * s, 4, 4]); g.fill(); };
 function nowawes(g: Ctx, t: number) {
   const b = "werkstatt-nowawes", v = "werkstatt-biber", d = "werkstatt-da-ist-er", y = 400, s = 170, w = wide("Babelsberg", s) + s * 0.95, h = s * 1.55, x = MID - w / 2, settle = seg(t, spoken(b, 2, "Siedler") - 0.3, off(b, 2)), leave = 1 - seg(t, on(v), on(v) + 1), wet = seg(t, on(d) - 1.2, on(d) - 0.2);
   const stick = clamp((t - spoken(b, 3, "heißt") + 0.6) / 1.5), loose = seg(t, spoken(v, 1, "slawischer"), spoken(v, 1, "slawischer") + 0.8) * 0.16 + seg(t, spoken(v, 1, "Biberberg"), spoken(v, 1, "Biberberg") + 0.7) * 0.14 + seg(t, on(d) - 0.7, on(d) + 0.3) * 0.34, bob = Math.sin(t * 6) * 0.012 * clamp(loose * 6);
@@ -172,7 +128,7 @@ function stuertz(g: Ctx, t: number) {
   if (out < 1) { g.save(); g.globalAlpha = inn * (1 - out); g.translate(MID, 470); g.rotate(-0.02); g.shadowColor = "#000"; g.shadowBlur = 50; g.fillStyle = SHEET; g.fillRect(-740, -220, 1480, 440); g.shadowBlur = 0; g.font = `700 150px "Courier New", "Liberation Mono", monospace`; g.textAlign = "left"; const cw = g.measureText("m").width, x = -cw * mix(5.5, 7.5, swap);
     g.fillStyle = INK; [..."Emil St"].forEach((c, i) => g.fillText(c, x + i * cw, 45)); g.globalAlpha *= 1 - swap; g.fillText("ü", x + 7 * cw, 45); g.globalAlpha = inn * (1 - out) * swap; g.fillStyle = "#9c2f24"; g.fillText("u", x + 7 * cw, 45); g.globalAlpha = inn * (1 - out); g.fillStyle = INK; [..."rtz"].forEach((c, i) => g.fillText(c, x + (8 + i) * cw, 45)); g.fillStyle = "#9c2f24"; [...along("imil", grow)].forEach((c, i) => g.fillText(c, x + (11 + i) * cw, 45)); if (grow < 1 && swap > 0.9 && Math.floor(t * 4) % 2 === 0) g.fillRect(x + (11 + Math.round(4 * grow)) * cw, 62, cw * 0.9, 8);
     g.restore(); }
-  write(g, "nach Klee, zitiert bei Lietz", MID, 800, 40, { align: "center", alpha: span(t, on(b, 3) + 0.2, on(q, 2) - 0.4, 0.4, 0.4) }); write(g, "Eine einzige Spur.", MID, 880, 56, { align: "center", color: LIT, weight: 600, alpha: span(t, on(q) + 0.2, on(q, 2) - 0.4, 0.4, 0.4) });
+  write(g, "Klee, Das Personenlexikon zum Dritten Reich, Seite 613", MID, 800, 40, { align: "center", alpha: span(t, on(b, 3) + 0.2, on(q, 2) - 0.4, 0.4, 0.4) }); write(g, "Eine einzige Spur.", MID, 880, 56, { align: "center", color: LIT, weight: 600, alpha: span(t, on(q) + 0.2, on(q, 2) - 0.4, 0.4, 0.4) });
   const two = seg(t, on(q, 2), on(q, 2) + 0.6), last = seg(t, spoken(q, 2, "dasselbe") - 0.3, spoken(q, 2, "dasselbe") + 0.4);
   if (two) { shine(g, (l) => { l.globalAlpha = two; placeSign(l, "Sturtzimil", MID, 280, 130, blend(YELLOW, GONE, last * 0.85)); l.globalAlpha = last; placeSign(l, "Stürtz", MID, 720, 130, GIVEN); }, 40, 0.26, 0); write(g, "?", MID, 500, 190, { align: "center", color: LIT, weight: 600, alpha: two }); write(g, "wenn die Spur stimmt", MID, 890, 38, { align: "center", alpha: last }); }
 }
@@ -185,18 +141,8 @@ function hook(g: Ctx, t: number) {
   write(g, "Hat denn niemand", 88, 480, 84, { color: LIT, weight: 600, alpha: seg(t, on("werkstatt-haken"), on("werkstatt-haken") + 0.5) }); write(g, "Nein gesagt?", 88, 575, 84, { color: LIT, weight: 600, alpha: seg(t, spoken("werkstatt-haken", 1, "Nein") - 0.2, spoken("werkstatt-haken", 1, "Nein") + 0.3) });
 }
 
-const CASES: { from: number; draw: (g: Ctx, t: number) => void; words: string }[] = [
+const CASES: Case[] = [
   { from: 0, draw: dobristroh, words: "Vorschläge und Gedicht nach Lietz. Schilder und Zettel gezeichnet." }, { from: on("werkstatt-bluno"), draw: bluno, words: "Schild gezeichnet." }, { from: on("werkstatt-luppa"), draw: luppa, words: "Nach dem Historischen Ortsverzeichnis von Sachsen. Schilder gezeichnet." }, { from: on("werkstatt-wiesa"), draw: wiesa, words: "Nach dem Historischen Ortsverzeichnis von Sachsen. Schild gezeichnet." },
   { from: on("werkstatt-gero"), draw: gero, words: "Schilder und Schwert gezeichnet." }, { from: on("werkstatt-nowawes"), draw: nowawes, words: "Schild, Häuser und Biber gezeichnet." }, { from: on("werkstatt-sturtzimil"), draw: stuertz, words: "Blatt und Schilder gezeichnet." }, { from: on("werkstatt-haken"), draw: hook, words: SOURCES },
 ];
-const PASS = 1.1;
-/** The light of a car passes from left to right; behind it stands the next sign. */
-function passing(g: Ctx, x: number) { g.save(); g.globalCompositeOperation = "lighter"; const s = g.createLinearGradient(x - 420, 0, x + 300, 0); s.addColorStop(0, "rgba(255,244,214,0)"); s.addColorStop(0.55, "rgba(255,244,214,0.42)"); s.addColorStop(0.62, "rgba(255,250,235,0.6)"); s.addColorStop(1, "rgba(255,244,214,0)"); g.fillStyle = s; g.fillRect(x - 420, 0, 720, H); g.restore(); }
-const works: Clip = { id: "szene-8", seconds: DATA.voice.seconds, make: () => (g, t) => {
-  tones.apart = true; const n = CASES.findIndex((c, i) => t < (CASES[i + 1]?.from ?? 1e9) - 0.2), next = CASES[n + 1], a = next ? next.from - 0.2 - PASS : 1e9, k = clamp((t - a) / PASS);
-  CASES[n].draw(g, t);
-  if (k > 0) { const x = mix(-300, W + 420, k); g.save(); g.beginPath(); g.rect(0, 0, Math.max(0, x), H); g.clip(); next.draw(g, t); g.restore(); passing(g, x); }
-  finish(g, k > 0.5 ? next.words : CASES[n].words);
-  const fade = Math.max(1 - seg(t, 0, 0.8), seg(t, DATA.voice.seconds - 0.8, DATA.voice.seconds - 0.1)); if (fade) { g.fillStyle = `rgba(7,9,13,${fade})`; g.fillRect(0, 0, W, H); }
-} };
-export const SCENE8: Clip[] = [works];
+export const SCENE8: Clip[] = [scene("szene-8", CASES)];

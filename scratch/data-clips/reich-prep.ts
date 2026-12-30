@@ -1,0 +1,19 @@
+/** The German Reich in its borders of 1937, for scene 7: outline, and evenly strewn points in East Prussia and Silesia.
+ * From the location map by NordNordWest, Wikimedia Commons, CC BY-SA 3.0 (File:German Empire 1937 adm location map.svg), saved as .cache/reich-1937.svg.
+ * The points stand for a number of renamed places. They are not the places. Writes .cache/reich-1937.json. */
+import { readFileSync, writeFileSync } from "node:fs";
+import { createRequire } from "node:module";
+const { chromium } = createRequire(import.meta.url)("playwright");
+const here = new URL(".cache/", import.meta.url), svg = readFileSync(new URL("reich-1937.svg", here), "utf8").replace(/^[\s\S]*?(?=<svg)/, "");
+const browser = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME } : {}), page = await browser.newPage(); await page.setContent(svg);
+const out = await page.evaluate(() => {
+  const VW = 1424.931, VH = 1133.484, Z = 2, geo = (x: number, y: number) => [5.5 + (x / VW) * 17.7, 56 - (y / VH) * 8.8].map((v) => Math.round(v * 1e4) / 1e4), px = (lo: number, la: number) => [((lo - 5.5) / 17.7) * VW, ((56 - la) / 8.8) * VH];
+  const land = [...document.querySelectorAll('[fill="#FFFFEA"]')] as SVGPathElement[], rings = (list: SVGGeometryElement[]) => list.flatMap((p) => (p.getAttribute("d") ?? `M${p.getAttribute("points")!.trim()}Z`).split(/(?=M)/).map((d) => { const q = document.createElementNS("http://www.w3.org/2000/svg", "path"); q.setAttribute("d", d); const n = q.getTotalLength(), r: number[][] = []; for (let s = 0; s < n; s += 2.5) { const c = q.getPointAtLength(s); r.push(geo(c.x, c.y)); } return r; })).filter((r) => r.length > 12), outline = rings(land), water = rings([...document.querySelectorAll('[fill="#C7EDFF"]')] as SVGGeometryElement[]);
+  const c = document.createElement("canvas"); c.width = VW * Z; c.height = VH * Z; const g = c.getContext("2d")!; g.scale(Z, Z); g.fillStyle = "#fff"; for (const r of outline) { g.beginPath(); r.forEach(([lo, la], i) => { const [x, y] = px(lo, la); i ? g.lineTo(x, y) : g.moveTo(x, y); }); g.closePath(); g.fill(); }
+  g.fillStyle = "#000"; for (const r of water) { g.beginPath(); r.forEach(([lo, la], i) => { const [x, y] = px(lo, la); i ? g.lineTo(x, y) : g.moveTo(x, y); }); g.fill(); }
+  g.strokeStyle = "#000"; g.lineWidth = 1.6; for (const e of document.querySelectorAll('[stroke="#646464"]')) { const pts = e.getAttribute("points"); if (pts) { const v = pts.trim().split(/[\s,]+/).map(Number); g.beginPath(); for (let i = 0; i < v.length; i += 2) i ? g.lineTo(v[i], v[i + 1]) : g.moveTo(v[i], v[i + 1]); if (e.tagName === "polygon") g.closePath(); g.stroke(); } else g.stroke(new Path2D(e.getAttribute("d")!)); }
+  const img = g.getImageData(0, 0, c.width, c.height).data, CW = c.width, CH = c.height, flood = (seeds: number[][]) => { const seen = new Uint8Array(CW * CH), st = seeds.map(([lo, la]) => { const [x, y] = px(lo, la); return Math.round(y * Z) * CW + Math.round(x * Z); }), got: number[] = []; while (st.length) { const i = st.pop()!; if (seen[i] || img[i * 4] < 128) continue; seen[i] = 1; got.push(i); st.push(i + 1, i - 1, i + CW, i - CW); } return got; };
+  let s = 11; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647, strew = (cells: number[], n: number) => Array.from({ length: n }, () => { const i = cells[Math.floor(rnd() * cells.length)]; return geo((i % CW) / Z, Math.floor(i / CW) / Z); });
+  const op = flood([[20.7, 54.6], [22.2, 54.5], [20.6, 53.7], [19.2, 53.8]]), si = flood([[17.0, 51.2], [15.9, 51.3], [17.9, 50.7], [15.2, 51.2]]); return { outline, water, op: strew(op, 2900), si: strew(si, 1800), sizes: [op.length, si.length] };
+});
+await browser.close(); console.log(out.outline.map((r) => r.length), out.water.length, out.sizes); writeFileSync(new URL("reich-1937.json", here), JSON.stringify({ outline: out.outline, water: out.water, eastPrussia: out.op, silesia: out.si }));
