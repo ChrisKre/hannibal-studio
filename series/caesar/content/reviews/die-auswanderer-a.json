@@ -1,13 +1,13 @@
 {
   "script": "die-auswanderer-a",
-  "hash": "fef25c23ad81265267f18dfe3fe8faa32da181668fe6cf66c5c284960fc87c41",
+  "hash": "b76a34a4a89cd2306af189e65ea92083289f8e66572e497fbf816676448680b8",
   "by": "fact-checker",
   "date": "2026-12-30",
   "sentences": [
     {
       "beat": "feuer-haeuser",
       "n": 1,
-      "text": "Zwischen dem Rhein und dem Genfer See brennen etwa zwölf Städte und rund vierhundert Dörfer, und die Bewohner haben das Feuer selbst gelegt.",
+      "text": "Zwischen dem Rhein und dem Genfer See brennen nach Caesars Zählung etwa zwölf Städte und rund vierhundert Dörfer, und die Bewohner haben das Feuer selbst gelegt.",
       "verdict": "supported",
       "reason": "Caesar 1.5 [2]; 1.2 [3]"
     },
@@ -30,42 +30,42 @@
       "n": 2,
       "text": "Am achtundzwanzigsten März des Jahres achtundfünfzig vor Christus wollen sie sich alle am Ufer der Rhone sammeln.",
       "verdict": "supported",
-      "reason": "Caesar 1.6 [3]"
+      "reason": "Caesar 1.6 [3]; year and date also in McDevitte 1.6"
     },
     {
       "beat": "feuer-mehl",
       "n": 3,
       "text": "Auf der anderen Seite herrscht Rom.",
       "verdict": "supported",
-      "reason": "Caesar 1.6 [2]"
+      "reason": "Caesar 1.6 [2]-[3]"
     },
     {
       "beat": "titel",
       "n": 1,
       "text": "Caesar.",
       "verdict": "supported",
-      "reason": "Label; claims nothing."
+      "reason": "label"
     },
     {
       "beat": "titel",
       "n": 2,
       "text": "Folge eins: Die Auswanderer.",
       "verdict": "supported",
-      "reason": "Label; claims nothing that needs a passage."
+      "reason": "label"
     },
     {
       "beat": "bruecke-grund",
       "n": 1,
       "text": "Die Helvetier fliehen nicht, sie folgen einem Plan.",
       "verdict": "supported",
-      "reason": "Caesar 1.3 [1]-[2]; 1.2 [1]"
+      "reason": "Caesar 1.3 [1]-[2]"
     },
     {
       "beat": "bruecke-grund",
       "n": 2,
       "text": "Ihr Land ist eingeschlossen vom Rhein, vom Jura, vom Genfer See und von der Rhone, und für ein so großes und kriegerisches Volk halten sie es für zu eng.",
       "verdict": "supported",
-      "reason": "Caesar 1.2 [3], [5]-[6]"
+      "reason": "Caesar 1.2 [3], [6]"
     },
     {
       "beat": "bruecke-grund",
@@ -114,14 +114,14 @@
       "n": 3,
       "text": "Doch in der ganzen Provinz steht nur eine einzige Legion, und deshalb lässt er dort so viele Soldaten ausheben wie nur möglich.",
       "verdict": "supported",
-      "reason": "Caesar 1.7 [2]; the single legion stands there as the explanation of the levy."
+      "reason": "Caesar 1.7 [2]"
     },
     {
       "beat": "bruecke-bitte",
       "n": 1,
       "text": "Währenddessen schicken die Helvetier ihre vornehmsten Männer zu ihm.",
       "verdict": "supported",
-      "reason": "Caesar 1.7 [3]"
+      "reason": "Caesar 1.7 [3], [5]"
     },
     {
       "beat": "bruecke-bitte",
@@ -149,21 +149,35 @@
       "n": 3,
       "text": "Er verlangt Bedenkzeit, bestellt die Gesandten für den dreizehnten April wieder zu sich und macht ihnen wohl sogar ein wenig Hoffnung.",
       "verdict": "supported",
-      "reason": "Caesar 1.7 [5]; the hope, marked with \"wohl\", Dio 38.31 [4]"
+      "reason": "Caesar 1.7 [5]; the hope: Dio 38.31 [4], marked with \"wohl\""
     },
     {
       "beat": "bruecke-wall",
       "n": 1,
       "text": "Während die Helvetier auf dem einen Ufer der Rhone auf seine Antwort warten, wächst auf dem anderen ein Wall, sechzehn Fuß hoch, also fast fünf Meter, und dazu ein Graben.",
       "verdict": "supported",
-      "reason": "Caesar 1.8 [1]; 1.7 [5]"
+      "reason": "Caesar 1.8 [1]; 1.7 [5]; Roman bank: Goldsworthy p210"
     },
     {
       "beat": "bruecke-wall",
       "n": 2,
       "text": "Die Sperre reicht vom Genfer See bis zum Jura, rund achtundzwanzig Kilometer weit, und wird mit Wachen und kleinen Festungen gesichert.",
       "verdict": "supported",
-      "reason": "Caesar 1.8 [1]-[2]; 19 Roman miles are about 28 km."
+      "reason": "Caesar 1.8 [1]-[2]"
+    },
+    {
+      "beat": "bruecke-wall",
+      "n": 3,
+      "text": "Lückenlos ist sie aber wohl nicht.",
+      "verdict": "supported",
+      "reason": "guess, rests on Landmark p9 (note 1.8a) and Goldsworthy p210"
+    },
+    {
+      "beat": "bruecke-wall",
+      "n": 4,
+      "text": "Befestigt werden vermutlich nur die Stellen, an denen man leicht hinüberkommt.",
+      "verdict": "supported",
+      "reason": "guess, rests on Landmark p9 (note 1.8a)"
     },
     {
       "beat": "bruecke-zeit",
@@ -177,7 +191,7 @@
       "n": 2,
       "text": "Bei den Helvetiern dagegen zehrt das Warten vermutlich schon an dem Mehl, das nur drei Monate reichen soll.",
       "verdict": "supported",
-      "reason": "Caesar 1.5 [3] for the three months; the rest is marked as a guess (\"vermutlich\")."
+      "reason": "guess, rests on Caesar 1.5 [3]"
     },
     {
       "beat": "bruecke-antwort",
@@ -254,7 +268,7 @@
       "n": 1,
       "text": "Von nun an führt ihr Weg nicht mehr durch die römische Provinz.",
       "verdict": "supported",
-      "reason": "Caesar 1.9 [1], [4]; 1.10 [1]"
+      "reason": "Caesar 1.9 [4]; 1.10 [1]; 1.6 [1]-[2]"
     },
     {
       "beat": "grenze-legionen",
@@ -303,7 +317,7 @@
       "n": 2,
       "text": "Als er einst nach Spanien aufbrechen sollte, ließen ihn seine Gläubiger nicht fort, bis der reiche Crassus für ihn bürgte.",
       "verdict": "supported",
-      "reason": "Plutarch 11 [1]"
+      "reason": "Plutarch 11 [1] (the Greek has the creditors harassing him as he leaves, and only after the surety does he go)"
     },
     {
       "beat": "grenze-triumph",
@@ -317,7 +331,7 @@
       "n": 4,
       "text": "Bei Cassius Dio dagegen ist in Gallien alles ruhig, und der Krieg kommt von selbst.",
       "verdict": "supported",
-      "reason": "Dio 38.31 [1]; the same section adds that war was what Caesar most desired, which the sentence leaves out but does not deny."
+      "reason": "Dio 38.31 [1] (the same section adds that making war was his greatest wish, which the sentence leaves out)"
     },
     {
       "beat": "grenze-rhone",
@@ -331,7 +345,14 @@
       "n": 2,
       "text": "Hier endet seine Provinz.",
       "verdict": "supported",
-      "reason": "Caesar 1.10 [4]"
+      "reason": "Caesar 1.10 [4]; Landmark p11 (note 1.10j)"
+    },
+    {
+      "beat": "grenze-rhone",
+      "n": 3,
+      "text": "Ohne Erlaubnis des Senats darf er sie mit seinem Heer nicht verlassen.",
+      "verdict": "supported",
+      "reason": "Landmark p11 (note 1.10j)"
     },
     {
       "beat": "fluss-saone",
@@ -352,14 +373,14 @@
       "n": 1,
       "text": "Das letzte Viertel ist damit allein, denn von drüben kann ihm niemand mehr helfen.",
       "verdict": "supported",
-      "reason": "Caesar 1.13 [4]; 1.12 [2]"
+      "reason": "Caesar 1.12 [2]; 1.13 [4]"
     },
     {
       "beat": "fluss-ueberfall",
       "n": 2,
       "text": "Nach Mitternacht bricht Caesar mit drei Legionen auf und überfällt Menschen, die weder kampfbereit sind noch mit einem Angriff rechnen.",
-      "verdict": "supported",
-      "reason": "Caesar 1.12 [2]-[3]; the third watch begins at midnight."
+      "verdict": "partly",
+      "reason": "Time, three legions and unprepared victims are in Caesar 1.12 [2]-[3]. But that Caesar himself led the attack is told as plain fact, while Landmark p13 (note 1.12f), a passage of this beat, reports that Appian and Plutarch give it to Labienus; the sentence does not say it is Caesar's version (the script does so only two beats later, in fluss-labienus)."
     },
     {
       "beat": "fluss-ueberfall",
@@ -367,6 +388,13 @@
       "text": "Einen großen Teil von ihnen lässt er niedermachen, die übrigen fliehen und verstecken sich in den nächsten Wäldern.",
       "verdict": "supported",
       "reason": "Caesar 1.12 [3]"
+    },
+    {
+      "beat": "fluss-ueberfall",
+      "n": 4,
+      "text": "Dabei hat Caesar sie vorher nicht einmal aufgefordert, die Freunde Roms in Ruhe zu lassen.",
+      "verdict": "supported",
+      "reason": "Landmark p13 (note 1.12e)"
     },
     {
       "beat": "fluss-rache",
@@ -394,14 +422,14 @@
       "n": 1,
       "text": "Bei Plutarch und Appian aber hat diesen Sieg ein anderer errungen, nämlich Labienus, der Offizier vom Wall.",
       "verdict": "supported",
-      "reason": "Plutarch 18 [2]; Appian 1 and 15; Caesar 1.10 [3] for the wall"
+      "reason": "Plutarch 18 [2]; Appian 1 and 15; the wall: Caesar 1.10 [3]"
     },
     {
       "beat": "fluss-labienus",
       "n": 2,
       "text": "Caesar selbst erwähnt ihn an dieser Stelle mit keinem Wort.",
       "verdict": "supported",
-      "reason": "Caesar 1.12 [1]-[7]; Labienus is not named there."
+      "reason": "Caesar 1.12 [1]-[7] (Labienus is not named)"
     },
     {
       "beat": "fluss-bruecke",
@@ -422,7 +450,7 @@
       "n": 3,
       "text": "An ihrer Spitze steht Divico, der sie schon im Krieg gegen jenen Konsul angeführt hat und inzwischen wohl ein alter Mann ist.",
       "verdict": "supported",
-      "reason": "Caesar 1.13 [2]; 1.12 [5]; his age is marked as a guess (\"wohl\")."
+      "reason": "Caesar 1.13 [2]; his age is a guess, rests on Caesar 1.12 [5]"
     },
     {
       "beat": "fluss-angebot",
@@ -436,7 +464,7 @@
       "n": 2,
       "text": "Setzt er den Krieg aber fort, dann soll er daran denken, wie es Rom damals ergangen ist.",
       "verdict": "supported",
-      "reason": "Caesar 1.13 [4]"
+      "reason": "Caesar 1.13 [4]-[5]"
     },
     {
       "beat": "fluss-geiseln",
@@ -485,21 +513,21 @@
       "n": 3,
       "text": "Etwa fünfzehn Tage lang ziehen die beiden Heere hintereinander her, und nie liegen mehr als fünf oder sechs römische Meilen zwischen ihnen, also höchstens neun Kilometer.",
       "verdict": "supported",
-      "reason": "Caesar 1.15 [3]; six Roman miles are just under 9 km."
+      "reason": "Caesar 1.15 [3]"
     },
     {
       "beat": "brot-schiffe",
       "n": 1,
       "text": "Doch im römischen Lager wird das Getreide knapp.",
       "verdict": "supported",
-      "reason": "Caesar 1.16 [1]-[3], [5]-[6]"
+      "reason": "Caesar 1.16 [1], [5]-[6]"
     },
     {
       "beat": "brot-schiffe",
       "n": 2,
       "text": "Auf den Feldern ist es noch nicht reif, weil es in diesem Land lange kalt bleibt.",
       "verdict": "supported",
-      "reason": "Caesar 1.16 [2]; \"lange kalt\" read as cold that has delayed the ripening, which is what the section says."
+      "reason": "Caesar 1.16 [2]"
     },
     {
       "beat": "brot-schiffe",
@@ -513,14 +541,14 @@
       "n": 1,
       "text": "Also ist er auf die Häduer angewiesen, die ihm Getreide versprochen haben und ihn Tag für Tag vertrösten.",
       "verdict": "supported",
-      "reason": "Caesar 1.16 [1], [4], [6]"
+      "reason": "Caesar 1.16 [1], [4]-[6]"
     },
     {
       "beat": "brot-morgen",
       "n": 2,
       "text": "Dahinter steckt, so erfährt Caesar, auch Dumnorix, der den Helvetiern den Weg am Jura geöffnet hat und jetzt die Reiter der Häduer in Caesars eigenem Heer befehligt.",
       "verdict": "supported",
-      "reason": "Caesar 1.17 [1]-[2]; 1.18 [1]-[3], [10]; 1.9 [4]"
+      "reason": "Caesar 1.17 [1]-[2]; 1.18 [1]-[3], [10]; 1.9 [3]-[4]"
     },
     {
       "beat": "brot-morgen",
@@ -534,7 +562,7 @@
       "n": 1,
       "text": "Da melden die Späher, dass die Helvetier acht Meilen entfernt am Fuß eines Berges lagern, der sich leicht besteigen lässt.",
       "verdict": "supported",
-      "reason": "Caesar 1.21 [1]-[2]"
+      "reason": "Caesar 1.21 [1]-[2] (the easy ascent comes from a second party sent to look)"
     },
     {
       "beat": "brot-berg",
@@ -548,7 +576,7 @@
       "n": 1,
       "text": "Nach Mitternacht steigt Labienus mit zwei Legionen und Führern, die den Weg kennen, auf den Gipfel.",
       "verdict": "supported",
-      "reason": "Caesar 1.21 [2]; 1.22 [1]"
+      "reason": "Caesar 1.21 [2]"
     },
     {
       "beat": "berg-plan",
@@ -562,7 +590,7 @@
       "n": 3,
       "text": "Caesar selbst folgt den Helvetiern noch vor Tagesanbruch auf dem Weg, den sie genommen haben, und schickt Publius Considius voraus, der als besonders erfahrener Soldat gilt.",
       "verdict": "supported",
-      "reason": "Caesar 1.21 [3]-[4]; the fourth watch is the last before dawn."
+      "reason": "Caesar 1.21 [3]-[4]"
     },
     {
       "beat": "berg-licht",
@@ -625,21 +653,21 @@
       "n": 2,
       "text": "Considius habe aus Angst gemeldet, was er gar nicht gesehen hatte, schreibt Caesar, und so trägt in seinem Buch ein anderer die Schuld an diesem Morgen.",
       "verdict": "supported",
-      "reason": "Caesar 1.22 [4]; Goldsworthy p. 219"
+      "reason": "Caesar 1.22 [4]; Goldsworthy p219"
     },
     {
       "beat": "berg-wahrheit",
       "n": 3,
       "text": "Doch angehalten hat das Heer Caesar selbst, und die Meldung hat er wohl viel zu spät prüfen lassen.",
       "verdict": "supported",
-      "reason": "Caesar 1.22 [3]-[4]; Goldsworthy p. 219"
+      "reason": "Caesar 1.22 [3]-[4]; Goldsworthy p219"
     },
     {
       "beat": "berg-wahrheit",
       "n": 4,
       "text": "So lange stehen Labienus und seine zwei Legionen ungeschützt auf dem Berg.",
       "verdict": "supported",
-      "reason": "Goldsworthy p. 219; Caesar 1.21 [2]; 1.22 [3]-[4]"
+      "reason": "Caesar 1.22 [3]-[4]; Goldsworthy p219"
     },
     {
       "beat": "berg-brot",
@@ -653,21 +681,21 @@
       "n": 1,
       "text": "Damit steht Caesar vor einer Entscheidung, bei der er in jedem Fall etwas verliert.",
       "verdict": "supported",
-      "reason": "Caesar 1.23 [1]; 1.16 [3]; sums up the two options that follow."
+      "reason": "Caesar 1.23 [1]; 1.16 [3]"
     },
     {
       "beat": "wende-wahl",
       "n": 2,
       "text": "Folgt er den Helvetiern weiter, dann haben seine Legionen bald nichts mehr zu essen.",
       "verdict": "supported",
-      "reason": "Caesar 1.23 [1]; 1.16 [2]-[3]"
+      "reason": "Caesar 1.23 [1]"
     },
     {
       "beat": "wende-wahl",
       "n": 3,
       "text": "Dreht er ab, dann gibt er den Feind auf, dem er seit etwa fünfzehn Tagen folgt und den er nicht ziehen lassen wollte.",
       "verdict": "supported",
-      "reason": "Caesar 1.23 [1]; 1.15 [3]; 1.16 [3]"
+      "reason": "Caesar 1.15 [3]; 1.16 [3]; 1.23 [1]"
     },
     {
       "beat": "wende-wahl",
@@ -723,7 +751,7 @@
       "n": 1,
       "text": "Für beide Seiten steht nun wohl alles auf dem Spiel.",
       "verdict": "supported",
-      "reason": "Marked as a guess (\"wohl\"); rests on Caesar 1.23 [1] and 1.5 [2]-[3]"
+      "reason": "guess, rests on Caesar 1.23 [1], 1.5 [2]-[3]"
     },
     {
       "beat": "wende-einsatz",
@@ -737,14 +765,14 @@
       "n": 3,
       "text": "Die Helvetier haben ihre Häuser verbrannt, und bei ihren Wagen sind auch ihre Frauen und Kinder.",
       "verdict": "supported",
-      "reason": "Caesar 1.5 [2]; Plutarch 18 [3] for the women and children at the wagons, which no passage of the beat contradicts"
+      "reason": "Caesar 1.5 [2]; 1.24 [4]; women and children: Plutarch 18 [3]"
     },
     {
       "beat": "wende-jaeger",
       "n": 1,
       "text": "Bis eben war Caesar der Jäger, doch jetzt fallen die Helvetier über seine Nachhut her, und hinter ihnen rollen ihre Wagen heran.",
       "verdict": "supported",
-      "reason": "Caesar 1.23 [3]; 1.15 [3]; 1.24 [4]"
+      "reason": "Caesar 1.15 [3]; 1.23 [3]; 1.24 [4]"
     },
     {
       "beat": "wende-plan-caesar",
@@ -758,14 +786,14 @@
       "n": 2,
       "text": "Die vier erfahrenen stellt er auf halber Höhe in drei Linien auf, wo ihnen wohl der Hang helfen soll, weil sie ihre Speere von oben werfen können.",
       "verdict": "supported",
-      "reason": "Caesar 1.24 [2]; 1.25 [2]; the intention is marked with \"wohl\"."
+      "reason": "Caesar 1.24 [2]; purpose is a guess, rests on Caesar 1.25 [2]"
     },
     {
       "beat": "wende-plan-caesar",
       "n": 3,
       "text": "Den beiden neuen Legionen traut er vermutlich noch nicht viel zu.",
       "verdict": "supported",
-      "reason": "Marked as a guess (\"vermutlich\"); rests on Caesar 1.24 [2]"
+      "reason": "guess, rests on Caesar 1.24 [2]-[3]"
     },
     {
       "beat": "wende-plan-caesar",
@@ -793,7 +821,7 @@
       "n": 3,
       "text": "Ihr Plan ist es wohl, die römische Linie mit der Wucht einer dichten Masse zu durchbrechen.",
       "verdict": "supported",
-      "reason": "Marked as a guess (\"wohl\"); rests on Caesar 1.24 [4]"
+      "reason": "guess, rests on Caesar 1.24 [4]"
     },
     {
       "beat": "wende-plan-helvetier",
@@ -821,7 +849,7 @@
       "n": 2,
       "text": "Oft durchschlägt ein einziger Speer mehrere Schilde und heftet sie aneinander, und weil sich das Eisen dabei verbiegt, lässt es sich nicht mehr herausziehen.",
       "verdict": "supported",
-      "reason": "Caesar 1.25 [3]; \"oft\" is not a word of the text, but the great hindrance [3] and the many men affected [4] carry it."
+      "reason": "Caesar 1.25 [3]"
     },
     {
       "beat": "hang-speere",
@@ -863,7 +891,7 @@
       "n": 4,
       "text": "Der Sieg scheint zum Greifen nah.",
       "verdict": "supported",
-      "reason": "Caesar 1.25 [5]-[7]; the Helvetii are there called beaten and driven back."
+      "reason": "Caesar 1.25 [5]-[7]"
     },
     {
       "beat": "hang-flanke",
@@ -912,7 +940,7 @@
       "n": 3,
       "text": "Wenden sich alle gegen die neuen Angreifer, dann haben sie vermutlich bald die Helvetier im Rücken.",
       "verdict": "supported",
-      "reason": "Marked as a guess (\"vermutlich\"); rests on Caesar 1.25 [6]"
+      "reason": "guess, rests on Caesar 1.25 [6]-[7]"
     },
     {
       "beat": "hang-zwei",
@@ -926,7 +954,7 @@
       "n": 5,
       "text": "Die ersten beiden halten vorn die Helvetier auf, die schon geschlagen schienen, während die dritte sich zur Seite wendet und die Boier und Tulinger abfängt.",
       "verdict": "supported",
-      "reason": "Caesar 1.25 [6]-[7]"
+      "reason": "Caesar 1.25 [7]"
     },
     {
       "beat": "hang-abend",
@@ -940,14 +968,14 @@
       "n": 2,
       "text": "Vom Mittag bis zum Abend dauert er, und Caesar zollt seinen Gegnern Respekt: In dieser ganzen Zeit, schreibt er, habe niemand einen von ihnen fliehen sehen.",
       "verdict": "supported",
-      "reason": "Caesar 1.26 [2]; the seventh hour begins at midday."
+      "reason": "Caesar 1.26 [2]"
     },
     {
       "beat": "hang-abend",
       "n": 3,
       "text": "Was die beiden neuen Legionen oben auf dem Kamm in diesen Stunden tun, erwähnt er nicht.",
       "verdict": "supported",
-      "reason": "Caesar 1.24 [2]-[3]; 1.25 and 1.26 do not mention them during the fight."
+      "reason": "Caesar 1.24 [2]-[3]; 1.25 [1]-[7]; 1.26 [1]-[6] (nothing further is said of them)"
     },
     {
       "beat": "hang-weichen",
@@ -996,7 +1024,7 @@
       "n": 5,
       "text": "Unter den Gefangenen sind eine Tochter und ein Sohn des Orgetorix, der die Helvetier einst zum Auszug überredet hat und noch vor dem Aufbruch gestorben ist.",
       "verdict": "supported",
-      "reason": "Caesar 1.26 [4]; 1.2 [1]; 1.3 [2]; 1.4 [1]-[3]; that he died before the departure follows from the order of 1.3 and 1.4, where the people are still at home."
+      "reason": "Caesar 1.26 [4]; 1.2 [1]; 1.3 [2]; 1.4 [3]"
     },
     {
       "beat": "wagen-familien",
@@ -1010,14 +1038,14 @@
       "n": 1,
       "text": "Caesar schreibt davon kein Wort.",
       "verdict": "supported",
-      "reason": "Caesar 1.26 [1]-[6]; women and children fighting are not mentioned."
+      "reason": "Caesar 1.26 [1]-[6] (not mentioned)"
     },
     {
       "beat": "wagen-schweigen",
       "n": 2,
       "text": "Er sagt auch nicht, wie viele seiner eigenen Männer gefallen sind.",
       "verdict": "supported",
-      "reason": "Caesar 1.26 [5]; Roman dead are mentioned, without a number."
+      "reason": "Caesar 1.26 [1]-[6] (no number given)"
     },
     {
       "beat": "wagen-schweigen",
@@ -1087,14 +1115,14 @@
       "n": 4,
       "text": "Ob hier wirklich ein ganzes Volk unterwegs war, ist umstritten.",
       "verdict": "supported",
-      "reason": "Landmark p. 26, note 1.29b, sets Walser's view against Caesar's account; Caesar 1.29 [1]"
+      "reason": "Landmark p26 (note 1.29b); Caesar 1.29 [1]"
     },
     {
       "beat": "liste-namen",
       "n": 5,
       "text": "Der Forscher Walser hält den Zug für eine sehr große Schar von Söldnern.",
       "verdict": "supported",
-      "reason": "Landmark p. 26, note 1.29b"
+      "reason": "Landmark p26 (note 1.29b)"
     },
     {
       "beat": "liste-namen",
@@ -1122,7 +1150,7 @@
       "n": 3,
       "text": "Was das bedeutet, schreibt er nicht.",
       "verdict": "supported",
-      "reason": "Caesar 1.28 [1]; no explanation is given there."
+      "reason": "Caesar 1.28 [1] (not explained)"
     },
     {
       "beat": "liste-aufbau",
@@ -1143,7 +1171,7 @@
       "n": 1,
       "text": "Warum dieser Krieg geführt wurde, bleibt umstritten.",
       "verdict": "supported",
-      "reason": "Caesar 1.10 [2], Suetonius 22 [1] and Dio 38.31 [1] give differing accounts."
+      "reason": "Caesar 1.10 [2]; Suetonius 22 [1]; Dio 38.31 [1]"
     },
     {
       "beat": "liste-warum",
@@ -1157,14 +1185,14 @@
       "n": 3,
       "text": "Von der Gefahr aber erzählt der Sieger selbst, und schon der Römer Asinius Pollio fand, dass Caesar es in seinen Büchern mit der Wahrheit nicht genau genug nahm.",
       "verdict": "supported",
-      "reason": "Suetonius 56 [4]; Caesar 1.10 [2]"
+      "reason": "Caesar 1.10 [2]; Suetonius 56 [4]"
     },
     {
       "beat": "liste-ariovist",
       "n": 1,
       "text": "Nach dem Sieg gratulieren ihm Anführer aus fast ganz Gallien, und bald darauf bitten dieselben Männer ihn heimlich um Hilfe.",
       "verdict": "supported",
-      "reason": "Caesar 1.30 [1]; 1.31 [1]-[2], [14]"
+      "reason": "Caesar 1.30 [1]; 1.31 [1]-[2]"
     },
     {
       "beat": "liste-ariovist",
