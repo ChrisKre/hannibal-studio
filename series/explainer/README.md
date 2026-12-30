@@ -8,6 +8,7 @@ The reasons stand in [decisions](../../docs/decisions.md).
 
 - **Length:** 20 to 40 minutes. An idea is tested against this before it gets a beat sheet: does its real material carry 20 minutes without filler?
 - **Look:** none is fixed. The idea comes first, then its map, from the [six styles](../../docs/design/map-styles.md) or a new one.
+- **Storytelling:** an investigation with one question that returns, after [ten rules](knowledge/storytelling.md).
 - **Truth:** the studio's [evidence rules](../../docs/evidence.md) hold here too. A number is worked out twice, the second time by someone who has not seen the first.
 
 ## What is here

@@ -1,0 +1,277 @@
+{
+  "script": "krieg-in-der-toga-b",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats krieg-in-der-toga-b, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/krieg-in-der-toga-b/ (outside git).",
+  "beats": [
+    {
+      "id": "auftakt-wald",
+      "text": "In der Ebene des Po, im Norden Italiens, marschiert ein römisches Heer auf einer Straße in den Wald hinein. Sein Befehlshaber hat es eilig, und niemand ist vorausgegangen, um den Weg zu erkunden. Dann brechen von allen Seiten gallische Krieger zwischen den Bäumen hervor, und viele Römer sterben, bevor der Rest ins offene Land entkommt.",
+      "spoken": "In der Ebene des Po, im Norden Italiens, marschiert ein römisches Heer auf einer Straße in den Wald hinein. Sein Befehlshaber hat es eilig, und niemand ist vorausgegangen, um den Weg zu erkunden. Dann brechen von allen Seiten gallische Krieger zwischen den Bäumen hervor, und viele Römer sterben, bevor der Rest ins offene Land entkommt.",
+      "seconds": 16.843
+    },
+    {
+      "id": "auftakt-fern",
+      "text": "Rom ist seit kurzem im Krieg mit Karthago, aber diese Angreifer sind keine Karthager. Hannibal ist noch weit weg, auf der anderen Seite der Alpen. Und doch hilft ihm dieser Überfall, denn er bringt den Plan durcheinander, mit dem Rom diesen Krieg führen will.",
+      "spoken": "Rom ist seit kurzem im Krieg mit Karthago, aber diese Angreifer sind keine Karthager. Hannibal ist noch weit weg, auf der anderen Seite der Alpen. Und doch hilft ihm dieser Überfall, denn er bringt den Plan durcheinander, mit dem Rom diesen Krieg führen will.",
+      "seconds": 13.078
+    },
+    {
+      "id": "titel",
+      "text": "Folge drei: Krieg in der Toga.",
+      "spoken": "Folge drei: Krieg in der Toga.",
+      "seconds": 1.873
+    },
+    {
+      "id": "toga-frage",
+      "text": "Einige Monate vorher, gegen Ende des Winters, stehen fünf ältere Männer aus Rom vor dem Rat von Karthago. Hannibal hat Sagunt zerstört, eine Stadt unter Roms Schutz. Nun wollen sie wissen, ob er das im Auftrag seiner Stadt getan hat.",
+      "spoken": "Einige Monate vorher, gegen Ende des Winters, stehen fünf ältere Männer aus Rom vor dem Rat von Karthago. Hannibal hat Sagunt zerstört, eine Stadt unter Roms Schutz. Nun wollen sie wissen, ob er das im Auftrag seiner Stadt getan hat.",
+      "seconds": 12.344
+    },
+    {
+      "id": "toga-antwort",
+      "text": "Die Karthager halten schon die Frage für falsch. Wer Hannibal einen Befehl gegeben hat, gehe nur sie selbst etwas an. Es komme allein darauf an, ob er Sagunt angreifen durfte, und in dem Vertrag, der den letzten Krieg beendet hat, sei Sagunt nicht geschützt.",
+      "spoken": "Die Karthager halten schon die Frage für falsch. Wer Hannibal einen Befehl gegeben hat, gehe nur sie selbst etwas an. Es komme allein darauf an, ob er Sagunt angreifen durfte, und in dem Vertrag, der den letzten Krieg beendet hat, sei Sagunt nicht geschützt.",
+      "seconds": 13.47
+    },
+    {
+      "id": "toga-ebro",
+      "text": "Dann gibt es noch einen zweiten Vertrag, nach dem kein karthagisches Heer den Fluss Ebro überschreiten darf. Von ihm wollen die Karthager überhaupt nichts hören, denn den habe Hannibals Vorgänger geschlossen, ohne sie zu fragen. Rom selbst habe schließlich auch einmal einen Vertrag verworfen, weil sein Volk ihm nicht zugestimmt hatte.",
+      "spoken": "Dann gibt es noch einen zweiten Vertrag, nach dem kein karthagisches Heer den Fluss Ebro überschreiten darf. Von ihm wollen die Karthager überhaupt nichts hören, denn den habe Hannibals Vorgänger geschlossen, ohne sie zu fragen. Rom selbst habe schließlich auch einmal einen Vertrag verworfen, weil sein Volk ihm nicht zugestimmt hatte.",
+      "seconds": 15.818
+    },
+    {
+      "id": "toga-krieg",
+      "text": "Auf diese Gründe geht der älteste der Gesandten nicht mehr ein. In der Falte seiner Toga, sagt er, trage er den Frieden und den Krieg, und sie sollten bestimmen, was davon er hierlässt. Das Oberhaupt der Stadt antwortet, das könne er selbst entscheiden. Er wählt den Krieg. Da rufen viele im Saal, dass sie den Krieg annehmen.",
+      "spoken": "Auf diese Gründe geht der älteste der Gesandten nicht mehr ein. In der Falte seiner Toga, sagt er, trage er den Frieden und den Krieg, und sie sollten bestimmen, was davon er hierlässt. Das Oberhaupt der Stadt antwortet, das könne er selbst entscheiden. Er wählt den Krieg. Da rufen viele im Saal, dass sie den Krieg annehmen.",
+      "seconds": 16.195
+    },
+    {
+      "id": "plan-rom",
+      "text": "Wie Rom diesen Krieg führen will, steht bald fest. Publius Scipio, einer der beiden Konsuln, soll mit seinen Legionen nach Spanien, wo Hannibal steht. Der andere Konsul soll über Sizilien nach Afrika übersetzen und Karthago selbst bedrohen. Zur See ist Rom weit überlegen, denn es hat ungefähr doppelt so viele große Kriegsschiffe.",
+      "spoken": "Wie Rom diesen Krieg führen will, steht bald fest. Publius Scipio, einer der beiden Konsuln, soll mit seinen Legionen nach Spanien, wo Hannibal steht. Der andere Konsul soll über Sizilien nach Afrika übersetzen und Karthago selbst bedrohen. Zur See ist Rom weit überlegen, denn es hat ungefähr doppelt so viele große Kriegsschiffe.",
+      "seconds": 17.737
+    },
+    {
+      "id": "plan-bleiben",
+      "text": "Hannibal kann sich ausrechnen, was ihm droht. Bleibt er in Spanien, dann schlägt er dort wohl jedes römische Heer. Aber während er in Spanien siegt, können die Römer in Afrika landen, Karthago einschließen und die Stadt aushungern.",
+      "spoken": "Hannibal kann sich ausrechnen, was ihm droht. Bleibt er in Spanien, dann schlägt er dort wohl jedes römische Heer. Aber während er in Spanien siegt, können die Römer in Afrika landen, Karthago einschließen und die Stadt aushungern.",
+      "seconds": 11.874
+    },
+    {
+      "id": "plan-maenner",
+      "text": "Selbst wenn er jeden Angriff abwehrt, ist der Krieg damit nicht zu Ende. Roms Vorrat an Männern ist fast unerschöpflich, und so kann es immer neue Heere schicken, bis Karthago keine Kraft mehr hat. Beenden kann Hannibal diesen Krieg nur, wenn er ihn zu den Römern trägt.",
+      "spoken": "Selbst wenn er jeden Angriff abwehrt, ist der Krieg damit nicht zu Ende. Roms Vorrat an Männern ist fast unerschöpflich, und so kann es immer neue Heere schicken, bis Karthago keine Kraft mehr hat. Beenden kann Hannibal diesen Krieg nur, wenn er ihn zu den Römern trägt.",
+      "seconds": 12.836
+    },
+    {
+      "id": "plan-bund",
+      "text": "In Italien ist Rom von Verbündeten umgeben, und viele von ihnen hat es einst mit Gewalt zu Verbündeten gemacht. Schlägt Hannibal die Römer vor deren Augen und behandelt er sie selbst gut, dann wechseln vielleicht einige die Seite. Mit jedem von ihnen würde Rom schwächer und Hannibal stärker.",
+      "spoken": "In Italien ist Rom von Verbündeten umgeben, und viele von ihnen hat es einst mit Gewalt zu Verbündeten gemacht. Schlägt Hannibal die Römer vor deren Augen und behandelt er sie selbst gut, dann wechseln vielleicht einige die Seite. Mit jedem von ihnen würde Rom schwächer und Hannibal stärker.",
+      "seconds": 14.599
+    },
+    {
+      "id": "plan-weg",
+      "text": "Also will er nach Italien, und zwar über Land. Auf diesem Weg liegen der Ebro, die Pyrenäen, das ganze südliche Gallien und zuletzt die Alpen. So will jede der beiden Seiten den Krieg ins Land der anderen tragen.",
+      "spoken": "Also will er nach Italien, und zwar über Land. Auf diesem Weg liegen der Ebro, die Pyrenäen, das ganze südliche Gallien und zuletzt die Alpen. So will jede der beiden Seiten den Krieg ins Land der anderen tragen.",
+      "seconds": 11.422
+    },
+    {
+      "id": "winter-boten",
+      "text": "Aber kommt ein ganzes Heer überhaupt über die Alpen? Schon vor der Kriegserklärung hat Hannibal Boten zu den Kelten geschickt, die in den Bergen und in der reichen Ebene am Po leben. Die Kelten am Po hassen die Römer, denn ihr eigener Krieg gegen Rom liegt erst wenige Jahre zurück. Hannibal verspricht ihnen alles, was sie wollen, weil er ohne sie in Italien nicht kämpfen zu können glaubt.",
+      "spoken": "Aber kommt ein ganzes Heer überhaupt über die Alpen? Schon vor der Kriegserklärung hat Hannibal Boten zu den Kelten geschickt, die in den Bergen und in der reichen Ebene am Po leben. Die Kelten am Po hassen die Römer, denn ihr eigener Krieg gegen Rom liegt erst wenige Jahre zurück. Hannibal verspricht ihnen alles, was sie wollen, weil er ohne sie in Italien nicht kämpfen zu können glaubt.",
+      "seconds": 18.172
+    },
+    {
+      "id": "winter-heim",
+      "text": "Im Winter lässt er seine spanischen Soldaten nach Hause gehen. Der nächste Feldzug werde sie weit weg führen, sagt er ihnen, und niemand wisse, wann sie ihre Familien wiedersehen. Als der Frühling beginnt, kehren sie ausgeruht zurück.",
+      "spoken": "Im Winter lässt er seine spanischen Soldaten nach Hause gehen. Der nächste Feldzug werde sie weit weg führen, sagt er ihnen, und niemand wisse, wann sie ihre Familien wiedersehen. Als der Frühling beginnt, kehren sie ausgeruht zurück.",
+      "seconds": 11.951
+    },
+    {
+      "id": "winter-tausch",
+      "text": "Dann sichert er, was er zurücklassen muss, denn die Römer könnten auch in Afrika landen. Fast sechzehntausend Spanier schickt er dorthin, und dafür holt er Afrikaner nach Spanien. Fern von der Heimat, so die Überlegung, bleiben beide treu.",
+      "spoken": "Dann sichert er, was er zurücklassen muss, denn die Römer könnten auch in Afrika landen. Fast sechzehntausend Spanier schickt er dorthin, und dafür holt er Afrikaner nach Spanien. Fern von der Heimat, so die Überlegung, bleiben beide treu.",
+      "seconds": 12.504
+    },
+    {
+      "id": "winter-bruder",
+      "text": "Spanien selbst vertraut er seinem Bruder Hasdrubal an, der genauso heißt wie der ermordete Vorgänger. Er bekommt mehr als zwölftausend Mann zu Fuß, eine kleine Flotte und einundzwanzig Elefanten. Das wissen wir so genau, weil Hannibal die Zahlen später in Italien auf eine Bronzetafel schreiben ließ. Wohl schon jetzt ist geplant, dass der Bruder eines Tages mit frischen Truppen nachkommt.",
+      "spoken": "Spanien selbst vertraut er seinem Bruder Hasdrubal an, der genauso heißt wie der ermordete Vorgänger. Er bekommt mehr als zwölftausend Mann zu Fuß, eine kleine Flotte und einundzwanzig Elefanten. Das wissen wir so genau, weil Hannibal die Zahlen später in Italien auf eine Bronzetafel schreiben ließ. Wohl schon jetzt ist geplant, dass der Bruder eines Tages mit frischen Truppen nachkommt.",
+      "seconds": 19.63
+    },
+    {
+      "id": "winter-gades",
+      "text": "Bevor er aufbricht, reist Hannibal nach Gades, dem heutigen Cádiz, und löst ein, was er dem Gott Herkules gelobt hat. Als Neunjähriger hat er an einem Altar geschworen, niemals ein Freund der Römer zu sein. Jetzt steht der Krieg gegen sie bevor, und er verspricht dem Gott neue Gaben, wenn auch dieses Unternehmen gelingt.",
+      "spoken": "Bevor er aufbricht, reist Hannibal nach Gades, dem heutigen Cádiz, und löst ein, was er dem Gott Herkules gelobt hat. Als Neunjähriger hat er an einem Altar geschworen, niemals ein Freund der Römer zu sein. Jetzt steht der Krieg gegen sie bevor, und er verspricht dem Gott neue Gaben, wenn auch dieses Unternehmen gelingt.",
+      "seconds": 16.348
+    },
+    {
+      "id": "winter-antwort",
+      "text": "Endlich kommen die Boten aus den Alpen zurück. Die Kelten sind bereit und warten auf ihn. Der Weg über die Alpen sei mühsam und schwierig, melden sie, aber nicht unmöglich.",
+      "spoken": "Endlich kommen die Boten aus den Alpen zurück. Die Kelten sind bereit und warten auf ihn. Der Weg über die Alpen sei mühsam und schwierig, melden sie, aber nicht unmöglich.",
+      "seconds": 8.557
+    },
+    {
+      "id": "winter-rede",
+      "text": "Jetzt sagt Hannibal seinem Heer offen, dass es gegen Rom geht. Die Römer hätten verlangt, dass man ihn ausliefert und alle seine Offiziere dazu. Er erzählt von dem fruchtbaren Land, in das er sie führen will, und von den Freunden, die dort auf sie warten. Als er sieht, wie begeistert die Männer sind, nennt er ihnen den Tag des Aufbruchs.",
+      "spoken": "Jetzt sagt Hannibal seinem Heer offen, dass es gegen Rom geht. Die Römer hätten verlangt, dass man ihn ausliefert und alle seine Offiziere dazu. Er erzählt von dem fruchtbaren Land, in das er sie führen will, und von den Freunden, die dort auf sie warten. Als er sieht, wie begeistert die Männer sind, nennt er ihnen den Tag des Aufbruchs.",
+      "seconds": 16.953
+    },
+    {
+      "id": "werber-spanien",
+      "text": "Noch bevor Hannibal aufbricht, sucht auch Rom Verbündete. Die fünf Gesandten sind von Karthago gleich nach Spanien weitergefahren, und zuerst nehmen die Bargusier sie freundlich auf, weil sie genug von der Herrschaft Karthagos haben. Danach kommen sie zum Volk der Volkianer.",
+      "spoken": "Noch bevor Hannibal aufbricht, sucht auch Rom Verbündete. Die fünf Gesandten sind von Karthago gleich nach Spanien weitergefahren, und zuerst nehmen die Bargusier sie freundlich auf, weil sie genug von der Herrschaft Karthagos haben. Danach kommen sie zum Volk der Volkianer.",
+      "seconds": 13.311
+    },
+    {
+      "id": "werber-volkianer",
+      "text": "Dort antwortet ihnen der Älteste im Rat und fragt, ob sie sich nicht schämen. Die Karthager hätten in Sagunt einen Feind vernichtet, Rom aber habe dort einen Verbündeten verraten, und das sei schlimmer. Freunde sollten die Römer suchen, wo noch niemand von Sagunt gehört hat.",
+      "spoken": "Dort antwortet ihnen der Älteste im Rat und fragt, ob sie sich nicht schämen. Die Karthager hätten in Sagunt einen Feind vernichtet, Rom aber habe dort einen Verbündeten verraten, und das sei schlimmer. Freunde sollten die Römer suchen, wo noch niemand von Sagunt gehört hat.",
+      "seconds": 13.179
+    },
+    {
+      "id": "werber-gallien",
+      "text": "Diese Antwort spricht sich in ganz Spanien herum, und von da an hört Rom in keinem Rat mehr ein freundlicheres Wort. Also ziehen die Gesandten nach Gallien weiter und bitten dort, Hannibal nicht durchzulassen. Da bricht ein solches Gelächter aus, dass die Alten ihre jungen Männer kaum beruhigen können. Niemand will den Krieg ins eigene Land holen, nur damit er Italien verschont.",
+      "spoken": "Diese Antwort spricht sich in ganz Spanien herum, und von da an hört Rom in keinem Rat mehr ein freundlicheres Wort. Also ziehen die Gesandten nach Gallien weiter und bitten dort, Hannibal nicht durchzulassen. Da bricht ein solches Gelächter aus, dass die Alten ihre jungen Männer kaum beruhigen können. Niemand will den Krieg ins eigene Land holen, nur damit er Italien verschont.",
+      "seconds": 18.259
+    },
+    {
+      "id": "werber-massilia",
+      "text": "Erst in Massilia, dem heutigen Marseille, treffen sie wieder auf Freunde, und dort erfahren sie, dass Hannibal ihnen zuvorgekommen ist. Er hat die Gallier längst für sich gewonnen. Ganz sicher kann aber auch Hannibal nicht sein, denn sie bleiben nur zahm, solange ihre Fürsten immer wieder Gold bekommen.",
+      "spoken": "Erst in Massilia, dem heutigen Marseille, treffen sie wieder auf Freunde, und dort erfahren sie, dass Hannibal ihnen zuvorgekommen ist. Er hat die Gallier längst für sich gewonnen. Ganz sicher kann aber auch Hannibal nicht sein, denn sie bleiben nur zahm, solange ihre Fürsten immer wieder Gold bekommen.",
+      "seconds": 13.878
+    },
+    {
+      "id": "werber-heim",
+      "text": "Als die Gesandten wieder in Rom sind, wartet die ganze Stadt auf den Krieg. Dort heißt es, Hannibal habe den Ebro schon überschritten.",
+      "spoken": "Als die Gesandten wieder in Rom sind, wartet die ganze Stadt auf den Krieg. Dort heißt es, Hannibal habe den Ebro schon überschritten.",
+      "seconds": 6.328
+    },
+    {
+      "id": "ebro-heer",
+      "text": "Begonnen hat dieser Marsch im späten Frühjahr. Von Neukarthago aus ist Hannibal an der Küste entlang nach Norden gezogen, bis er am Ebro steht, an der Grenze aus dem Vertrag. Neunzigtausend Mann zu Fuß und zwölftausend Reiter folgen ihm.",
+      "spoken": "Begonnen hat dieser Marsch im späten Frühjahr. Von Neukarthago aus ist Hannibal an der Küste entlang nach Norden gezogen, bis er am Ebro steht, an der Grenze aus dem Vertrag. Neunzigtausend Mann zu Fuß und zwölftausend Reiter folgen ihm.",
+      "seconds": 13.074
+    },
+    {
+      "id": "ebro-traum",
+      "text": "Später erzählt man sich, dass er hier einen Traum hat. Ein junger Mann, der aussieht wie ein Gott, will ihn im Auftrag Jupiters nach Italien führen, und Hannibal darf sich dabei nicht umdrehen. Eine Weile gehorcht er, dann ist die Neugier stärker. Hinter ihm wälzt sich eine riesige Schlange durchs Land und reißt Bäume und Büsche nieder, und ihr folgt mit Donner ein Unwetter.",
+      "spoken": "Später erzählt man sich, dass er hier einen Traum hat. Ein junger Mann, der aussieht wie ein Gott, will ihn im Auftrag Jupiters nach Italien führen, und Hannibal darf sich dabei nicht umdrehen. Eine Weile gehorcht er, dann ist die Neugier stärker. Hinter ihm wälzt sich eine riesige Schlange durchs Land und reißt Bäume und Büsche nieder, und ihr folgt mit Donner ein Unwetter.",
+      "seconds": 18.017
+    },
+    {
+      "id": "ebro-deutung",
+      "text": "Das sei die Verwüstung Italiens, sagt der Führer, und Hannibal solle weitergehen und nicht länger fragen. Polybius hält von solchen Geschichten nichts. Um über die Alpen zu kommen, brauchte Hannibal keinen Gott, sondern Führer, die das Land kannten.",
+      "spoken": "Das sei die Verwüstung Italiens, sagt der Führer, und Hannibal solle weitergehen und nicht länger fragen. Polybius hält von solchen Geschichten nichts. Um über die Alpen zu kommen, brauchte Hannibal keinen Gott, sondern Führer, die das Land kannten.",
+      "seconds": 12.472
+    },
+    {
+      "id": "marsch-tempo",
+      "text": "Zwischen dem Ebro und den Pyrenäen leben Völker, die sich ihm nicht freiwillig unterwerfen. Für einen langen Feldzug hat er keine Zeit, wenn er noch in diesem Jahr nach Italien kommen will. Also treibt er seine Männer hart an und lässt Städte im Sturm nehmen, auch wenn das viele von ihnen das Leben kostet. Nach vielleicht einem Monat sind mindestens vier Völker eingeschüchtert.",
+      "spoken": "Zwischen dem Ebro und den Pyrenäen leben Völker, die sich ihm nicht freiwillig unterwerfen. Für einen langen Feldzug hat er keine Zeit, wenn er noch in diesem Jahr nach Italien kommen will. Also treibt er seine Männer hart an und lässt Städte im Sturm nehmen, auch wenn das viele von ihnen das Leben kostet. Nach vielleicht einem Monat sind mindestens vier Völker eingeschüchtert.",
+      "seconds": 17.901
+    },
+    {
+      "id": "marsch-hanno",
+      "text": "Wirklich sicher ist das Land damit nicht. Elftausend Mann bleiben deshalb hier, und ihr Befehlshaber soll besonders auf die Bargusier achten, die Roms Gesandte so freundlich empfangen haben. Auch das schwere Gepäck lässt Hannibal zurück, damit das Heer schneller vorankommt.",
+      "spoken": "Wirklich sicher ist das Land damit nicht. Elftausend Mann bleiben deshalb hier, und ihr Befehlshaber soll besonders auf die Bargusier achten, die Roms Gesandte so freundlich empfangen haben. Auch das schwere Gepäck lässt Hannibal zurück, damit das Heer schneller vorankommt.",
+      "seconds": 13.387
+    },
+    {
+      "id": "marsch-umkehr",
+      "text": "Auf dem Weg über die Pyrenäen machen plötzlich dreitausend Mann kehrt. Es sind Karpetaner, Männer aus dem Volk, das Hannibal am Tajo geschlagen hat. Weniger der Krieg schreckt sie als der lange Weg und die Alpen, die sie für unüberwindlich halten. Holt er sie mit Gewalt zurück, dann könnte das auch die anderen gegen ihn aufbringen.",
+      "spoken": "Auf dem Weg über die Pyrenäen machen plötzlich dreitausend Mann kehrt. Es sind Karpetaner, Männer aus dem Volk, das Hannibal am Tajo geschlagen hat. Weniger der Krieg schreckt sie als der lange Weg und die Alpen, die sie für unüberwindlich halten. Holt er sie mit Gewalt zurück, dann könnte das auch die anderen gegen ihn aufbringen.",
+      "seconds": 15.579
+    },
+    {
+      "id": "marsch-list",
+      "text": "Livius erzählt, wie Hannibal sich mit einer List hilft. Er tut so, als hätte er die Karpetaner selbst entlassen, und schickt noch mehr als siebentausend andere nach Hause, die ebenfalls genug haben. Bei Polybius dagegen zwingt ihn niemand dazu. Hannibal lässt dort von sich aus elftausend Mann heimkehren, damit er in Spanien Freunde hat und alle anderen hoffen, eines Tages auch nach Hause zu dürfen.",
+      "spoken": "Livius erzählt, wie Hannibal sich mit einer List hilft. Er tut so, als hätte er die Karpetaner selbst entlassen, und schickt noch mehr als siebentausend andere nach Hause, die ebenfalls genug haben. Bei Polybius dagegen zwingt ihn niemand dazu. Hannibal lässt dort von sich aus elftausend Mann heimkehren, damit er in Spanien Freunde hat und alle anderen hoffen, eines Tages auch nach Hause zu dürfen.",
+      "seconds": 19.608
+    },
+    {
+      "id": "marsch-zahl",
+      "text": "Mit neunzigtausend Mann zu Fuß ist Hannibal über den Ebro gegangen, mit fünfzigtausend verlässt er die Pyrenäen. Selbst wenn man alle abzieht, die zurückbleiben sollten oder heimgehen durften, fehlen noch immer etwa zwanzigtausend. Einige sind gefallen, die meisten sind wohl zurückgeblieben oder davongelaufen. Wer jetzt noch dabei ist, der ist durch die ständigen Kämpfe hart geworden.",
+      "spoken": "Mit neunzigtausend Mann zu Fuß ist Hannibal über den Ebro gegangen, mit fünfzigtausend verlässt er die Pyrenäen. Selbst wenn man alle abzieht, die zurückbleiben sollten oder heimgehen durften, fehlen noch immer etwa zwanzigtausend. Einige sind gefallen, die meisten sind wohl zurückgeblieben oder davongelaufen. Wer jetzt noch dabei ist, der ist durch die ständigen Kämpfe hart geworden.",
+      "seconds": 19.889
+    },
+    {
+      "id": "po-staedte",
+      "text": "Währenddessen beginnt der Krieg in Italien, ohne dass ein Karthager dort ist. In der Ebene am Po gründet Rom zwei Städte, Placentia und Cremona, und treibt den Bau ihrer Mauern voran. In jede sollen sechstausend Siedler ziehen, und die Ebene, in der sie Land bekommen, gehört den Galliern.",
+      "spoken": "Währenddessen beginnt der Krieg in Italien, ohne dass ein Karthager dort ist. In der Ebene am Po gründet Rom zwei Städte, Placentia und Cremona, und treibt den Bau ihrer Mauern voran. In jede sollen sechstausend Siedler ziehen, und die Ebene, in der sie Land bekommen, gehört den Galliern.",
+      "seconds": 14.988
+    },
+    {
+      "id": "po-boier",
+      "text": "Eines dieser gallischen Völker sind die Boier. Als ihr Krieg gegen Rom zu Ende ging, mussten sie Geiseln geben, und nun warten sie seit langem auf eine Gelegenheit. Bei Livius bringen vor allem die neuen Städte sie zum Aufstand, bei Polybius ist es die Nachricht, dass Hannibal kommt. Sie schlagen los, obwohl Rom noch immer ihre Geiseln hat, und die Insubrer ziehen mit.",
+      "spoken": "Eines dieser gallischen Völker sind die Boier. Als ihr Krieg gegen Rom zu Ende ging, mussten sie Geiseln geben, und nun warten sie seit langem auf eine Gelegenheit. Bei Livius bringen vor allem die neuen Städte sie zum Aufstand, bei Polybius ist es die Nachricht, dass Hannibal kommt. Sie schlagen los, obwohl Rom noch immer ihre Geiseln hat, und die Insubrer ziehen mit.",
+      "seconds": 17.762
+    },
+    {
+      "id": "po-mutina",
+      "text": "Die Siedler fliehen in die Stadt Mutina, und mit ihnen drei hohe Beamte, die das Land verteilen sollten. Vor der Stadt kommt es zu einem Gespräch, für das die Boier den Römern Sicherheit versprechen. Doch sie brechen ihr Wort. Bei Polybius sind es die drei Beamten, die sie festnehmen, und gegen sie wollen die Boier ihre eigenen Geiseln eintauschen.",
+      "spoken": "Die Siedler fliehen in die Stadt Mutina, und mit ihnen drei hohe Beamte, die das Land verteilen sollten. Vor der Stadt kommt es zu einem Gespräch, für das die Boier den Römern Sicherheit versprechen. Doch sie brechen ihr Wort. Bei Polybius sind es die drei Beamten, die sie festnehmen, und gegen sie wollen die Boier ihre eigenen Geiseln eintauschen.",
+      "seconds": 17.121
+    },
+    {
+      "id": "po-wald",
+      "text": "Als der Prätor Lucius Manlius davon hört, packt ihn der Zorn. Er bricht sofort mit seinem Heer nach Mutina auf und lässt die Straße nicht erkunden. So führt er seine Männer auf jene Straße in den Wald, an der die Boier schon auf ihn warten.",
+      "spoken": "Als der Prätor Lucius Manlius davon hört, packt ihn der Zorn. Er bricht sofort mit seinem Heer nach Mutina auf und lässt die Straße nicht erkunden. So führt er seine Männer auf jene Straße in den Wald, an der die Boier schon auf ihn warten.",
+      "seconds": 11.379
+    },
+    {
+      "id": "po-dorf",
+      "text": "Nach schweren Verlusten kämpft sich der Rest mit Mühe ins offene Land durch. Bei Livius führt die Straße danach noch einmal durch Wald, und die Gallier fallen über das Ende der Kolonne her. Am Ende sitzen die Überlebenden in einem Dorf am Po fest, und die Zahl der Feinde ringsum wächst jeden Tag.",
+      "spoken": "Nach schweren Verlusten kämpft sich der Rest mit Mühe ins offene Land durch. Bei Livius führt die Straße danach noch einmal durch Wald, und die Gallier fallen über das Ende der Kolonne her. Am Ende sitzen die Überlebenden in einem Dorf am Po fest, und die Zahl der Feinde ringsum wächst jeden Tag.",
+      "seconds": 15.098
+    },
+    {
+      "id": "rom-legionen",
+      "text": "In Rom ist man gerade dabei, die Legionen für Spanien aufzustellen. Nun kommt die Nachricht, dass eine ganze Legion eingeschlossen ist, und zwar in Italien. Der Senat zögert nicht lange. Truppen, die für den Kampf gegen Hannibal bestimmt waren, marschieren jetzt an den Po.",
+      "spoken": "In Rom ist man gerade dabei, die Legionen für Spanien aufzustellen. Nun kommt die Nachricht, dass eine ganze Legion eingeschlossen ist, und zwar in Italien. Der Senat zögert nicht lange. Truppen, die für den Kampf gegen Hannibal bestimmt waren, marschieren jetzt an den Po.",
+      "seconds": 14.368
+    },
+    {
+      "id": "rom-zeit",
+      "text": "Scipio, der nach Spanien soll, fehlen damit seine Männer, und er muss neue ausheben. Das kostet ihn Zeit, und solange er in Italien wartet, marschiert Hannibal.",
+      "spoken": "Scipio, der nach Spanien soll, fehlen damit seine Männer, und er muss neue ausheben. Das kostet ihn Zeit, und solange er in Italien wartet, marschiert Hannibal.",
+      "seconds": 7.959
+    },
+    {
+      "id": "gallien-angst",
+      "text": "Auch Hannibal hat es jetzt mit Galliern zu tun, die zu den Waffen greifen. Sie haben gehört, dass er die Völker in Spanien unterworfen und dort Truppen zurückgelassen hat, und fürchten, dass es ihnen ebenso ergeht. Bei der Stadt Ruscino sammeln sich mehrere Stämme, bereit zum Kampf.",
+      "spoken": "Auch Hannibal hat es jetzt mit Galliern zu tun, die zu den Waffen greifen. Sie haben gehört, dass er die Völker in Spanien unterworfen und dort Truppen zurückgelassen hat, und fürchten, dass es ihnen ebenso ergeht. Bei der Stadt Ruscino sammeln sich mehrere Stämme, bereit zum Kampf.",
+      "seconds": 13.775
+    },
+    {
+      "id": "gallien-gast",
+      "text": "Einen Kampf fürchtet Hannibal weniger als den Zeitverlust. Er lässt den Fürsten sagen, dass er als Gast gekommen sei und nicht als Feind. Sein Schwert werde er erst in Italien ziehen, wenn sie ihn ließen. Die Fürsten kommen in sein Lager, nehmen seine Geschenke gern an und lassen das ganze Heer in Frieden vorbeiziehen.",
+      "spoken": "Einen Kampf fürchtet Hannibal weniger als den Zeitverlust. Er lässt den Fürsten sagen, dass er als Gast gekommen sei und nicht als Feind. Sein Schwert werde er erst in Italien ziehen, wenn sie ihn ließen. Die Fürsten kommen in sein Lager, nehmen seine Geschenke gern an und lassen das ganze Heer in Frieden vorbeiziehen.",
+      "seconds": 15.688
+    },
+    {
+      "id": "gallien-ernte",
+      "text": "Es ist Spätsommer, und das Korn am Weg ist reif oder schon geerntet. Das Heer kann von dem Land leben, durch das es zieht, und muss weniger mittragen. Sein schweres Gepäck hat es in Spanien gelassen, und so kommt es schnell voran.",
+      "spoken": "Es ist Spätsommer, und das Korn am Weg ist reif oder schon geerntet. Das Heer kann von dem Land leben, durch das es zieht, und muss weniger mittragen. Sein schweres Gepäck hat es in Spanien gelassen, und so kommt es schnell voran.",
+      "seconds": 11.585
+    },
+    {
+      "id": "see-konsul",
+      "text": "Endlich hat auch Scipio genug Männer und segelt mit sechzig Kriegsschiffen nach Westen, immer an der Küste entlang. In der Nähe von Massilia geht er an der Mündung der Rhone an Land. Er hat gehört, dass Hannibal in den Pyrenäen ist. Weil das Gelände dort schwierig ist und viele Stämme dazwischen leben, glaubt er ihn noch weit weg.",
+      "spoken": "Endlich hat auch Scipio genug Männer und segelt mit sechzig Kriegsschiffen nach Westen, immer an der Küste entlang. In der Nähe von Massilia geht er an der Mündung der Rhone an Land. Er hat gehört, dass Hannibal in den Pyrenäen ist. Weil das Gelände dort schwierig ist und viele Stämme dazwischen leben, glaubt er ihn noch weit weg.",
+      "seconds": 16.88
+    },
+    {
+      "id": "see-ende",
+      "text": "Doch Hannibal ist nicht mehr in den Pyrenäen. Er steht schon an der Rhone, nur wenige Tagesmärsche nördlich von den Römern. Viele Gallier hat er unterwegs mit Geschenken für sich gewonnen. Jetzt liegt der Strom vor ihm, und drüben wartet ein Volk in Waffen, das ihn nicht herüberlassen will.",
+      "spoken": "Doch Hannibal ist nicht mehr in den Pyrenäen. Er steht schon an der Rhone, nur wenige Tagesmärsche nördlich von den Römern. Viele Gallier hat er unterwegs mit Geschenken für sich gewonnen. Jetzt liegt der Strom vor ihm, und drüben wartet ein Volk in Waffen, das ihn nicht herüberlassen will.",
+      "seconds": 14.112
+    }
+  ]
+}
