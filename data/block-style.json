@@ -4,10 +4,11 @@
   "sides": {
     "carthage": { "top": "#1f4a2c", "side": "#0f2616", "mark": "#e6d6ac" },
     "gauls": { "top": "#2a5876", "side": "#132a3a", "mark": "#d9dcc8" },
+    "rebels": { "top": "#a8641c", "side": "#4f2c0c", "mark": "#f0dfb6" },
     "rome": { "top": "#8f2a22", "side": "#45130f", "mark": "#ecd9b4" },
     "saguntum": { "top": "#5d3f74", "side": "#2c1d3a", "mark": "#eadfc4" }
   },
-  "men_light": { "about": "how much lighter than its blocks a side's small men are: dark green is lost on grass", "carthage": 1.7 },
+  "men_light": { "about": "how much lighter than its blocks a side's small men are: dark green is lost on grass", "carthage": 1.7, "rebels": 1.25 },
   "lights": {
     "day": { "dir": [-0.55, 0.78, 0.36], "sun": [5.6, 5.1, 4.3], "sky": [1.35, 1.5, 1.75], "earth": [0.45, 0.42, 0.4], "tint": [1, 1, 1], "lift": 1 },
     "evening": { "dir": [-0.72, 0.5, 0.32], "sun": [4.9, 3.8, 2.7], "sky": [0.85, 1, 1.35], "earth": [0.3, 0.26, 0.36], "tint": [1, 0.98, 0.98], "lift": 0.95 },

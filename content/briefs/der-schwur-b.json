@@ -1,0 +1,7003 @@
+{
+  "format": 1,
+  "script": "der-schwur-b",
+  "episode": "der-schwur",
+  "version": 1,
+  "fidelity": "board",
+  "changes": [
+    {
+      "version": 1,
+      "what": "First storyboard of episode 1: fourteen scenes, thirteen cuts, three maps and one drawn place. The pictures are sketches on the real ground; the seven drawn pictures are silhouettes only.",
+      "answers": []
+    }
+  ],
+  "approved": null,
+  "header": {
+    "stages": [
+      {
+        "stage": "drawn",
+        "beats": "Scene 1, auftakt-gast to auftakt-vater",
+        "why": "The exile at the king's court and the oath: persons, not places. The only drawn scene, it returns once."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 2, titel to meer-karthago",
+        "why": "The war for Sicily and why both sides are worn out."
+      },
+      {
+        "stage": "west-sicily",
+        "beats": "Scene 3, berg-hamilkar to berg-hercte",
+        "why": "Hamilcar lands and holds the first mountain."
+      },
+      {
+        "stage": "west-sicily",
+        "beats": "Scene 4, berg-eryx to friede-waffen",
+        "why": "Eryx, the fleet, the sea battle, the peace: eleven beats in one picture."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 5, friede-preis to sold-sprachen",
+        "why": "What the peace costs, and how the unpaid army becomes an enemy."
+      },
+      {
+        "stage": "carthage",
+        "beats": "Scene 6, sold-geiseln to sold-satz",
+        "why": "The camp beside the city: the pay, the word, the break."
+      },
+      {
+        "stage": "carthage",
+        "beats": "Scene 7, sold-libyen to fluss-sperre",
+        "why": "The whole revolt, and Carthage locked in."
+      },
+      {
+        "stage": "carthage",
+        "beats": "Scene 8, fluss-wind to fluss-ergebnis",
+        "why": "The river: the wind, the night crossing, the battle."
+      },
+      {
+        "stage": "carthage",
+        "beats": "Scene 9, gnade-berge to gnade-graben",
+        "why": "One plain from the trap to the trench."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 10, saege-tief to saege-hilfe",
+        "why": "The lowest point, from far away."
+      },
+      {
+        "stage": "carthage",
+        "beats": "Scene 11, saege-hunger to saege-ende",
+        "why": "One ridge from the hunger to the end."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 12, saege-sieg to raub-vater",
+        "why": "The victory, and Sardinia lost without a fight."
+      },
+      {
+        "stage": "drawn",
+        "beats": "Scene 13, schwur-opfer to schwur-zeuge",
+        "why": "The oath again, now that we know why."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 14, spanien-reich to wahl-marsch",
+        "why": "Spain: the father's death, the brother-in-law, the son, Saguntum."
+      }
+    ],
+    "theme": "Block style, the troops as small men from beginning to end, signs in the medieval book. The opening and the oath are drawn, like a dark anime.",
+    "light": "Follows the hour. Given by a source: the daybreak before the sea battle, the night at the river mouth, Hannibal among the guards at night, the winter of Hamilcar's death (the season only). Everything else is assumed and marked on its card.",
+    "counters": "Small men everywhere. A new side in ochre for the mercenaries and rebels: they begin green, as Carthage's soldiers, and change colour when they march on the city. Numbers stand as signs, never as a count of men.",
+    "standards": "Hamilcar leads the episode as a portrait close up and as a banner on the wide map; Hasdrubal follows, then Hannibal. Hannibal's face is not shown before his name falls.",
+    "effects": "One sea battle and one land battle that decide something, 40 to 90 seconds each; three short fights. Nothing of the killings at the trench and at the Saw is shown.",
+    "needs": [
+      "Drawn scenes: the scene type, and pictures of Antiochos, the old Hannibal, Hamilcar and the boy",
+      "Two new pieces of ground: around Carthage, and western Sicily (built for the sketches, not yet in the studio)",
+      "The coast and the river near Utica as they were: today's river reaches the sea elsewhere, and Utica lies inland",
+      "Ships that fight, sink and change hands; a rough sea; wind that can be seen",
+      "Cities and towns close up: Carthage, Utica, Hippo, Eryx",
+      "Land, towns and ships in the rebels' colour; land that spreads from a place",
+      "Coins; a road that glows and goes out; a number that counts up",
+      "A sandbar that rises across a river mouth",
+      "A plan or a fear shown paler than what happens",
+      "Stones thrown by hand; single persons close up",
+      "A portrait or a letter for Hamilcar and Hasdrubal",
+      "A colour for the Iberians"
+    ],
+    "open": [
+      "Is the king's hall drawn, or does the episode begin on the map? The map does not reach Antiochos' court; we propose drawn.",
+      "Which mountain was Hercte? Two are named near Palermo; a fact is needed before the scene is built",
+      "The plain of the three camps, the trench, the Saw, the bridge and the passes: no source names the places, all are our choice",
+      "Three fixed views of the wide map, as the rule allows, and seven close views"
+    ]
+  },
+  "beats": [
+    {
+      "id": "auftakt-gast",
+      "made_from": "595ad0251e30",
+      "stage": "drawn",
+      "camera": {
+        "start": "Scene 1. A drawn scene: the king's hall and the altar",
+        "end": "The same: the camera stands still",
+        "why": "The only drawn place of the episode; it returns once, before Spain"
+      },
+      "happens": "A king's hall far in the east, lamplight. An old man in a dark green cloak stands alone, seen from behind. The courtiers keep a step away from him, the king looks past him.",
+      "layers": [
+        "drawn picture"
+      ],
+      "units": [
+        "The exile, from behind",
+        "King Antiochos on his throne",
+        "Three or four courtiers"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; lamplight sets the frame apart from the map."
+      },
+      "effects": [
+        "Weather: indoors",
+        "Cannot be drawn yet: drawn scenes: the studio has no scene type for them yet",
+        "Cannot be drawn yet: a drawn king Antiochos, an old Hannibal"
+      ],
+      "words": [],
+      "sound": "Low voices, a lamp",
+      "sources": [
+        {
+          "element": "Hannibal at the court of Antiochos, distrusted",
+          "tag": "fact",
+          "facts": [
+            "oath-at-the-altar",
+            "livy-hannibal-tells-the-king-of-his-oath"
+          ]
+        },
+        {
+          "element": "Hall, clothes, throne, everybody's looks",
+          "tag": "invented",
+          "why": "No source describes them; the exile's face stays hidden until he is named"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "auftakt-verdacht",
+      "made_from": "4fbd0ea8ec7e",
+      "stage": "drawn",
+      "camera": {
+        "start": "Scene 1. A drawn scene: the king's hall and the altar",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Two Roman envoys enter and bow to the exile, a little too deeply. The king's hand closes on the arm of the throne. The exile speaks, nobody listens.",
+      "layers": [
+        "drawn picture"
+      ],
+      "units": [
+        "Two Roman envoys in togas",
+        "The exile",
+        "The king, watching"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; lamplight sets the frame apart from the map."
+      },
+      "effects": [
+        "Weather: indoors",
+        "Cannot be drawn yet: drawn scenes: the studio has no scene type for them yet"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "The envoys pay him court to make the king suspicious",
+          "tag": "fact",
+          "facts": [
+            "oath-at-the-altar"
+          ]
+        },
+        {
+          "element": "Hall, clothes, throne, everybody's looks",
+          "tag": "invented",
+          "why": "No source describes them; the exile's face stays hidden until he is named"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "auftakt-schwur",
+      "made_from": "cdd555299bd4",
+      "stage": "drawn",
+      "camera": {
+        "start": "Scene 1. A drawn scene: the king's hall and the altar",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The lamp becomes an altar fire. Close: a child's hand, led by a large one, comes to rest on the living animal. On the last sentence the old man's face, for the first time.",
+      "layers": [
+        "drawn picture"
+      ],
+      "units": [
+        "The boy's hand",
+        "His father's hand",
+        "The victim, alive"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour of the sacrifice; the fire carries the picture."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: drawn scenes: the studio has no scene type for them yet"
+      ],
+      "words": [],
+      "sound": "Fire",
+      "sources": [
+        {
+          "element": "Hand on the victim, the words of the oath",
+          "tag": "fact",
+          "facts": [
+            "oath-at-the-altar"
+          ]
+        },
+        {
+          "element": "Which animal it was",
+          "tag": "invented",
+          "why": "The sources say only 'victim'; we show a ram"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "auftakt-vater",
+      "made_from": "75bba97250e5",
+      "stage": "drawn",
+      "camera": {
+        "start": "Scene 1. A drawn scene: the king's hall and the altar",
+        "end": "The fire goes out; cut to the map",
+        "why": "A drawn scene never shows the map, so it ends before the map begins"
+      },
+      "happens": "Father and son stand before the fire, seen from behind. The fire burns down to a small light, and the light becomes a lamp on the dark sea: the map begins there.",
+      "layers": [
+        "drawn picture"
+      ],
+      "units": [
+        "Hamilcar",
+        "Hannibal, nine years old"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "As before."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: drawn scenes: the studio has no scene type for them yet"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "The father never lost a battle and still had to ask for peace",
+          "tag": "fact",
+          "facts": [
+            "best-general-of-the-first-war",
+            "polybius-hamilcar-has-to-make-peace"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "titel",
+      "made_from": "0e2cd0dfda14",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. View A, 1,120 km wide: Carthage, Sardinia, Sicily, Rome",
+        "end": "The same: the camera stands still",
+        "why": "The first wide view; the story comes back to it twice"
+      },
+      "happens": "The sea between Carthage and Rome, dark. The title stands in it; then the light comes up over both cities.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "titel",
+          "element": "sign.question",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "In the middle of the sea",
+          "tag": "assumed",
+          "why": "The episode's title, no claim"
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "no hour",
+        "sure": "assumed",
+        "why": "A title, not a moment."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Title: 'Folge 1: Der Schwur'"
+      ],
+      "sources": [
+        {
+          "element": "titel: In the middle of the sea",
+          "tag": "assumed",
+          "why": "The episode's title, no claim"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "meer-kampf",
+      "made_from": "040b2541aff9",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. View A, 1,120 km wide: Carthage, Sardinia, Sicily, Rome",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Carthage lights up in green, Rome in red. Ships of both sides cross towards Sicily, which lies between them and belongs to neither.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "k",
+          "element": "ship",
+          "side": "carthage",
+          "count": 2,
+          "do": [
+            "move"
+          ],
+          "where": "From Carthage towards western Sicily",
+          "facts": [
+            "polybius-rome-fears-a-bridge-to-italy"
+          ]
+        },
+        {
+          "id": "r",
+          "element": "ship",
+          "side": "rome",
+          "count": 2,
+          "do": [
+            "move"
+          ],
+          "where": "From the Tiber southwards",
+          "facts": [
+            "polybius-rome-fears-a-bridge-to-italy"
+          ]
+        },
+        {
+          "id": "sizilien",
+          "element": "sign.region",
+          "do": [
+            "appear"
+          ],
+          "where": "On the island",
+          "facts": [
+            "polybius-rome-fears-a-bridge-to-italy"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Date plate: '247 v. Chr.'",
+        "Name of the land: 'Sizilien'"
+      ],
+      "sources": [
+        {
+          "element": "k: From Carthage towards western Sicily",
+          "tag": "fact",
+          "facts": [
+            "polybius-rome-fears-a-bridge-to-italy"
+          ]
+        },
+        {
+          "element": "r: From the Tiber southwards",
+          "tag": "fact",
+          "facts": [
+            "polybius-rome-fears-a-bridge-to-italy"
+          ]
+        },
+        {
+          "element": "sizilien: On the island",
+          "tag": "fact",
+          "facts": [
+            "polybius-rome-fears-a-bridge-to-italy"
+          ]
+        },
+        {
+          "element": "Seventeen years of war",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-on-the-mountain"
+          ]
+        },
+        {
+          "element": "Who holds what on Sicily in 247",
+          "tag": "assumed",
+          "why": "The map leaves the island without a colour; only Syracuse in the east is Rome's ally"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "meer-rom",
+      "made_from": "1a8cfac62f1b",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. View A, 1,120 km wide: Carthage, Sardinia, Sicily, Rome",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "South of Sicily a long line of Roman ships sails into a squall. One after another goes under. A small group is left and turns for home, and the sea is empty.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "r",
+          "element": "ship",
+          "side": "rome",
+          "count": 3,
+          "do": [
+            "move",
+            "fade"
+          ],
+          "where": "Off the south coast near Camarina",
+          "facts": [
+            "polybius-storm-off-camarina"
+          ]
+        },
+        {
+          "id": "zahl",
+          "element": "sign.number",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside them, over the sea",
+          "facts": [
+            "polybius-storm-off-camarina"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: storm off Camarina (polybius-storm-off-camarina), else clear",
+        "Cannot be drawn yet: storm and high waves on the campaign map",
+        "Cannot be drawn yet: ships that sink"
+      ],
+      "words": [
+        "Date plate: '247 v. Chr.'",
+        "Big number: '80 von 364 Schiffen'"
+      ],
+      "sound": "Wind, once",
+      "sources": [
+        {
+          "element": "r: Off the south coast near Camarina",
+          "tag": "fact",
+          "facts": [
+            "polybius-storm-off-camarina"
+          ]
+        },
+        {
+          "element": "zahl: Beside them, over the sea",
+          "tag": "fact",
+          "facts": [
+            "polybius-storm-off-camarina"
+          ]
+        },
+        {
+          "element": "Fifty thousand citizens fewer",
+          "tag": "fact",
+          "facts": [
+            "hoyos-fifty-thousand-citizens-fewer"
+          ]
+        },
+        {
+          "element": "The storm was in 255",
+          "tag": "assumed",
+          "why": "It is a look back: the plate stays on 247, the number carries it"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "meer-karthago",
+      "made_from": "bc50c75ea677",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. View A, 1,120 km wide: Carthage, Sardinia, Sicily, Rome",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Before Carthage a fleet lies at anchor, row beside row. One ship sets out, turns round and comes back.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "k",
+          "element": "ship",
+          "side": "carthage",
+          "count": 5,
+          "do": [
+            "move"
+          ],
+          "where": "In the sea before Carthage, only one of them moves",
+          "facts": [
+            "hoyos-carthage-runs-out-of-money"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Date plate: '247 v. Chr.'"
+      ],
+      "sources": [
+        {
+          "element": "k: In the sea before Carthage, only one of them moves",
+          "tag": "fact",
+          "facts": [
+            "hoyos-carthage-runs-out-of-money"
+          ]
+        },
+        {
+          "element": "Unpaid soldiers mutiny on Sicily; the fleet is laid up",
+          "tag": "fact",
+          "facts": [
+            "hoyos-carthage-runs-out-of-money"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "berg-hamilkar",
+      "made_from": "63bfd15aa12d",
+      "stage": "west-sicily",
+      "camera": {
+        "start": "Scene 3. Western Sicily, 142 km wide",
+        "end": "The same: the camera stands still",
+        "why": "Two views of one map; the closer one comes back for the whole sea war"
+      },
+      "happens": "Three ships come in from the north. A single green banner lands on a coast full of red posts and stops on a mountain by the sea.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "carthage",
+          "count": 3,
+          "do": [
+            "move",
+            "land"
+          ],
+          "where": "From the open sea to the north coast",
+          "facts": [
+            "polybius-hamilcar-on-the-mountain"
+          ]
+        },
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [
+            "appear",
+            "move"
+          ],
+          "where": "From the shore up the mountain",
+          "facts": [
+            "polybius-hamilcar-on-the-mountain"
+          ]
+        },
+        {
+          "id": "posten",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "At Panormus, before the Eryx, inland",
+          "facts": [
+            "polybius-hamilcar-on-the-mountain"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a portrait of Hamilcar; the sketch shows an H"
+      ],
+      "words": [
+        "Card for a new person: 'Hamilkar', then 'Hannibals Vater', then 'Barkas: wohl „Blitz“'",
+        "Label: 'Panormus'"
+      ],
+      "sources": [
+        {
+          "element": "schiffe: From the open sea to the north coast",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-on-the-mountain"
+          ]
+        },
+        {
+          "element": "hamilkar: From the shore up the mountain",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-on-the-mountain"
+          ]
+        },
+        {
+          "element": "posten: At Panormus, before the Eryx, inland",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-on-the-mountain"
+          ]
+        },
+        {
+          "element": "Where the Roman posts stand inland",
+          "tag": "invented",
+          "why": "The sources say only that he sat in the midst of the enemy"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "berg-hercte",
+      "made_from": "679e75f526d7",
+      "stage": "west-sicily",
+      "camera": {
+        "start": "Scene 3. Western Sicily, 142 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The mountain with its sheer sides and green top. Three thin ways light up one after another. Below him a Roman camp grows, very close. Ships leave his harbour northwards and come back.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [],
+          "where": "On the mountain",
+          "facts": [
+            "polybius-hamilcar-on-the-mountain"
+          ]
+        },
+        {
+          "id": "leute",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "On the slope, down to the camp and back",
+          "facts": [
+            "polybius-hamilcar-on-the-mountain"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "rome",
+          "do": [
+            "appear"
+          ],
+          "where": "Between the mountain and Panormus",
+          "facts": [
+            "polybius-hamilcar-on-the-mountain"
+          ]
+        },
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "carthage",
+          "count": 3,
+          "do": [
+            "move"
+          ],
+          "where": "From the harbour out to the north-east",
+          "facts": [
+            "polybius-hamilcar-on-the-mountain"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Skirmishes at the camp, 6 to 8 seconds, nobody breaks"
+      ],
+      "words": [
+        "Label: 'Hercte'",
+        "Label: 'Nur drei Wege'",
+        "Label: 'Nach Cumae'"
+      ],
+      "sources": [
+        {
+          "element": "hamilkar: On the mountain",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-on-the-mountain"
+          ]
+        },
+        {
+          "element": "leute: On the slope, down to the camp and back",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-on-the-mountain"
+          ]
+        },
+        {
+          "element": "lager: Between the mountain and Panormus",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-on-the-mountain"
+          ]
+        },
+        {
+          "element": "schiffe: From the harbour out to the north-east",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-on-the-mountain"
+          ]
+        },
+        {
+          "element": "Which mountain Hercte was",
+          "tag": "assumed",
+          "why": "Scholars name two near Palermo. The sketch follows the higher one in the west; the choice needs a fact before the scene is built"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "berg-eryx",
+      "made_from": "fdcbe58454ed",
+      "stage": "west-sicily",
+      "camera": {
+        "start": "Scene 4. Eryx and the islands before it, 63 km wide",
+        "end": "The same: the camera stands still",
+        "why": "From here to the peace everything happens in this one picture: the mountain on the right, the islands on the left"
+      },
+      "happens": "Cut closer, to the Eryx: red on the summit, red at the foot. By night the green banner climbs in between and stays. Both sides push at each other, up and down, and nobody gives way.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "oben",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "fight"
+          ],
+          "where": "On the summit",
+          "facts": [
+            "polybius-hamilcar-at-eryx"
+          ]
+        },
+        {
+          "id": "unten",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "fight"
+          ],
+          "where": "At the foot, towards Drepana",
+          "facts": [
+            "polybius-hamilcar-at-eryx"
+          ]
+        },
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [
+            "move"
+          ],
+          "where": "Into the town, halfway up",
+          "facts": [
+            "polybius-hamilcar-at-eryx"
+          ]
+        },
+        {
+          "id": "leute",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Beside him",
+          "facts": [
+            "polybius-hamilcar-at-eryx"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: the town of Eryx close up"
+      ],
+      "words": [
+        "Label: 'Eryx'",
+        "Label: 'Drepana'"
+      ],
+      "sources": [
+        {
+          "element": "oben: On the summit",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-at-eryx"
+          ]
+        },
+        {
+          "element": "unten: At the foot, towards Drepana",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-at-eryx"
+          ]
+        },
+        {
+          "element": "hamilkar: Into the town, halfway up",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-at-eryx"
+          ]
+        },
+        {
+          "element": "leute: Beside him",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-at-eryx"
+          ]
+        },
+        {
+          "element": "That he came by night",
+          "tag": "invented",
+          "why": "No source says so in the passages we have; leave it out if in doubt"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "berg-strasse",
+      "made_from": "936a9413dd54",
+      "stage": "west-sicily",
+      "camera": {
+        "start": "Scene 4. Eryx and the islands before it, 63 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "One road glows from the sea up to the green banner. Small ships put in at its lower end. The light on the road trembles.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "carthage",
+          "count": 3,
+          "do": [
+            "move",
+            "land"
+          ],
+          "where": "To the coast north of the Eryx",
+          "facts": [
+            "polybius-hamilcar-at-eryx"
+          ]
+        },
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [],
+          "where": "In the town",
+          "facts": [
+            "polybius-hamilcar-at-eryx"
+          ]
+        },
+        {
+          "id": "oben",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "On the summit",
+          "facts": [
+            "polybius-hamilcar-at-eryx"
+          ]
+        },
+        {
+          "id": "unten",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "At the foot",
+          "facts": [
+            "polybius-hamilcar-at-eryx"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a road that glows along its way (highlights do it for rivers)"
+      ],
+      "words": [
+        "Label: 'Die einzige Straße'"
+      ],
+      "sources": [
+        {
+          "element": "schiffe: To the coast north of the Eryx",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-at-eryx"
+          ]
+        },
+        {
+          "element": "hamilkar: In the town",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-at-eryx"
+          ]
+        },
+        {
+          "element": "oben: On the summit",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-at-eryx"
+          ]
+        },
+        {
+          "element": "unten: At the foot",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-at-eryx"
+          ]
+        },
+        {
+          "element": "Where the road ran",
+          "tag": "invented",
+          "why": "Polybius says one road and one landing place, not where"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "flotte-buerger",
+      "made_from": "8031b340c6cd",
+      "stage": "west-sicily",
+      "camera": {
+        "start": "Scene 4. Eryx and the islands before it, 63 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The picture stays on the besieged mountain. Over the empty sea stands one number, and coins drop beside it, one stack for each ship. At its end the first red sails come in at the upper edge.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "zahl",
+          "element": "sign.number",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the open sea",
+          "facts": [
+            "polybius-citizens-pay-for-a-fleet"
+          ]
+        },
+        {
+          "id": "rom",
+          "element": "ship",
+          "side": "rome",
+          "count": 2,
+          "do": [
+            "appear",
+            "move"
+          ],
+          "where": "At the upper edge, at the very end",
+          "facts": [
+            "polybius-citizens-pay-for-a-fleet"
+          ]
+        },
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [],
+          "where": "In the town",
+          "facts": [
+            "polybius-hamilcar-at-eryx"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: coins (a tool of the campaign map, not built)"
+      ],
+      "words": [
+        "Big number: '200 neue Schiffe'",
+        "Label: 'Bezahlt von Bürgern'"
+      ],
+      "sources": [
+        {
+          "element": "zahl: Over the open sea",
+          "tag": "fact",
+          "facts": [
+            "polybius-citizens-pay-for-a-fleet"
+          ]
+        },
+        {
+          "element": "rom: At the upper edge, at the very end",
+          "tag": "fact",
+          "facts": [
+            "polybius-citizens-pay-for-a-fleet"
+          ]
+        },
+        {
+          "element": "hamilkar: In the town",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-at-eryx"
+          ]
+        },
+        {
+          "element": "Rome itself is not shown",
+          "tag": "assumed",
+          "why": "A cut to Rome and back for 20 seconds would cost two cuts"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "flotte-lutatius",
+      "made_from": "dea9a2b8a39d",
+      "stage": "west-sicily",
+      "camera": {
+        "start": "Scene 4. Eryx and the islands before it, 63 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Red ships fill the harbours of the west. In front of Drepana they row out and back in time, again and again.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "rom",
+          "element": "ship",
+          "side": "rome",
+          "count": 6,
+          "do": [
+            "move"
+          ],
+          "where": "Before Drepana and along the coast",
+          "facts": [
+            "polybius-citizens-pay-for-a-fleet"
+          ]
+        },
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [],
+          "where": "In the town, now cut off",
+          "facts": [
+            "polybius-hamilcar-at-eryx"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Card for a new person: 'Lutatius'"
+      ],
+      "sound": "Oars, in time",
+      "sources": [
+        {
+          "element": "rom: Before Drepana and along the coast",
+          "tag": "fact",
+          "facts": [
+            "polybius-citizens-pay-for-a-fleet"
+          ]
+        },
+        {
+          "element": "hamilkar: In the town, now cut off",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-at-eryx"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "flotte-plan",
+      "made_from": "f4e0ed57ad49",
+      "stage": "west-sicily",
+      "camera": {
+        "start": "Scene 4. Eryx and the islands before it, 63 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Four heavy green ships reach the westernmost island and wait. A dashed line grows from them in a wide curve, past the red ships, to the foot of the Eryx.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "karthago",
+          "element": "ship",
+          "side": "carthage",
+          "count": 4,
+          "do": [
+            "move"
+          ],
+          "where": "At the island farthest west",
+          "facts": [
+            "polybius-aegates"
+          ]
+        },
+        {
+          "id": "rom",
+          "element": "ship",
+          "side": "rome",
+          "count": 3,
+          "do": [],
+          "where": "Before the coast",
+          "facts": [
+            "polybius-aegates"
+          ]
+        },
+        {
+          "id": "plan",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From the island to the Eryx",
+          "facts": [
+            "polybius-aegates"
+          ]
+        },
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [],
+          "where": "In the town",
+          "facts": [
+            "polybius-aegates"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Label on the plan: 'Zum Eryx'"
+      ],
+      "sources": [
+        {
+          "element": "karthago: At the island farthest west",
+          "tag": "fact",
+          "facts": [
+            "polybius-aegates"
+          ]
+        },
+        {
+          "element": "rom: Before the coast",
+          "tag": "fact",
+          "facts": [
+            "polybius-aegates"
+          ]
+        },
+        {
+          "element": "plan: From the island to the Eryx",
+          "tag": "fact",
+          "facts": [
+            "polybius-aegates"
+          ]
+        },
+        {
+          "element": "hamilkar: In the town",
+          "tag": "fact",
+          "facts": [
+            "polybius-aegates"
+          ]
+        },
+        {
+          "element": "The curve of their way",
+          "tag": "invented",
+          "why": "The sources give the plan, not the course"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "flotte-wetter",
+      "made_from": "b879210b1871",
+      "stage": "west-sicily",
+      "camera": {
+        "start": "Scene 4. Eryx and the islands before it, 63 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "First light. The wind blows from the west, streaks of foam run across the picture. The green sails fill and come on; the red ships lie with their bows into the wind and do not move.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "karthago",
+          "element": "ship",
+          "side": "carthage",
+          "count": 4,
+          "do": [
+            "move"
+          ],
+          "where": "From the island eastwards",
+          "facts": [
+            "polybius-aegates"
+          ]
+        },
+        {
+          "id": "rom",
+          "element": "ship",
+          "side": "rome",
+          "count": 3,
+          "do": [],
+          "where": "Between the islands and the Eryx",
+          "facts": [
+            "polybius-aegates"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "daybreak",
+        "sure": "fact",
+        "facts": [
+          "polybius-aegates"
+        ]
+      },
+      "effects": [
+        "Weather: strong west wind, rough sea (polybius-aegates)",
+        "Cannot be drawn yet: rough sea, foam, wind to see"
+      ],
+      "words": [
+        "Label: 'Wind'"
+      ],
+      "sound": "Wind, waves",
+      "sources": [
+        {
+          "element": "karthago: From the island eastwards",
+          "tag": "fact",
+          "facts": [
+            "polybius-aegates"
+          ]
+        },
+        {
+          "element": "rom: Between the islands and the Eryx",
+          "tag": "fact",
+          "facts": [
+            "polybius-aegates"
+          ]
+        },
+        {
+          "element": "The wind comes from the west",
+          "tag": "assumed",
+          "why": "Polybius says from the enemy's stern; they sail eastwards"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "flotte-wahl",
+      "made_from": "b9590c4ab429",
+      "stage": "west-sicily",
+      "camera": {
+        "start": "Scene 4. Eryx and the islands before it, 63 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The red ships wait. A thought stands over them: now against the storm, or later against Hamilcar. On 'fährt er los' the whole red line moves at once.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "rom",
+          "element": "ship",
+          "side": "rome",
+          "count": 3,
+          "do": [
+            "move"
+          ],
+          "where": "Before the Eryx, then westwards",
+          "facts": [
+            "polybius-aegates"
+          ]
+        },
+        {
+          "id": "karthago",
+          "element": "ship",
+          "side": "carthage",
+          "count": 4,
+          "do": [
+            "move"
+          ],
+          "where": "Under full sail, eastwards",
+          "facts": [
+            "polybius-aegates"
+          ]
+        },
+        {
+          "id": "gedanke",
+          "element": "sign.thought",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the Roman ships",
+          "facts": [
+            "polybius-aegates"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "early morning",
+        "sure": "fact",
+        "facts": [
+          "polybius-aegates"
+        ]
+      },
+      "effects": [
+        "Weather: strong west wind, rough sea (polybius-aegates)",
+        "Cannot be drawn yet: rough sea, foam, wind to see"
+      ],
+      "words": [
+        "Thought cloud: 'Jetzt gegen den Sturm, oder später gegen Hamilkar?' Lutatius, nach Polybios 1.60"
+      ],
+      "sources": [
+        {
+          "element": "rom: Before the Eryx, then westwards",
+          "tag": "fact",
+          "facts": [
+            "polybius-aegates"
+          ]
+        },
+        {
+          "element": "karthago: Under full sail, eastwards",
+          "tag": "fact",
+          "facts": [
+            "polybius-aegates"
+          ]
+        },
+        {
+          "element": "gedanke: Over the Roman ships",
+          "tag": "fact",
+          "facts": [
+            "polybius-aegates"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "flotte-schlacht",
+      "made_from": "e6129e4181b0",
+      "stage": "west-sicily",
+      "camera": {
+        "start": "Scene 4. Eryx and the islands before it, 63 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The red ships form one long line and close the way. The green masts come down. Ship meets ship; the heavy ones hardly turn, some go under, others change to red. Then the wind turns and the rest escapes westwards.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "rom",
+          "element": "ship",
+          "side": "rome",
+          "count": 5,
+          "do": [
+            "move"
+          ],
+          "where": "One line across the way, north to south",
+          "facts": [
+            "polybius-aegates"
+          ]
+        },
+        {
+          "id": "karthago",
+          "element": "ship",
+          "side": "carthage",
+          "count": 5,
+          "do": [
+            "move",
+            "fade"
+          ],
+          "where": "Against the line, then back to the west",
+          "facts": [
+            "polybius-aegates"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "It follows the daybreak in Polybius."
+      },
+      "effects": [
+        "Weather: strong west wind; it turns at the end (polybius-aegates)",
+        "The fight that decides the war: 40 to 60 seconds, longer than its words",
+        "Cannot be drawn yet: ships that fight, sink and change hands; today a ship can only move",
+        "Cannot be drawn yet: masts that are lowered",
+        "Cannot be drawn yet: rough sea"
+      ],
+      "words": [
+        "Label: '50 versenkt'",
+        "Label: '70 erobert'"
+      ],
+      "sound": "Wood on wood, wind",
+      "sources": [
+        {
+          "element": "rom: One line across the way, north to south",
+          "tag": "fact",
+          "facts": [
+            "polybius-aegates"
+          ]
+        },
+        {
+          "element": "karthago: Against the line, then back to the west",
+          "tag": "fact",
+          "facts": [
+            "polybius-aegates"
+          ]
+        },
+        {
+          "element": "Number and order of the ships",
+          "tag": "invented",
+          "why": "Ten drawn for hundreds; a count of ships is never a number"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "friede-hamilkar",
+      "made_from": "b36e4305b7d8",
+      "stage": "west-sicily",
+      "camera": {
+        "start": "Scene 4. Eryx and the islands before it, 63 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The light on the road goes out, from the sea upwards. Red ships lie where the supplies used to land. One small group leaves the green banner and walks down.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [],
+          "where": "In the town",
+          "facts": [
+            "polybius-hamilcar-has-to-make-peace"
+          ]
+        },
+        {
+          "id": "leute",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "Beside him",
+          "facts": [
+            "polybius-hamilcar-has-to-make-peace"
+          ]
+        },
+        {
+          "id": "bote",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Down to the Roman camp",
+          "facts": [
+            "polybius-hamilcar-has-to-make-peace"
+          ]
+        },
+        {
+          "id": "rom",
+          "element": "ship",
+          "side": "rome",
+          "count": 3,
+          "do": [],
+          "where": "At the landing place",
+          "facts": [
+            "polybius-hamilcar-has-to-make-peace"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a road whose light goes out"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "hamilkar: In the town",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-has-to-make-peace"
+          ]
+        },
+        {
+          "element": "leute: Beside him",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-has-to-make-peace"
+          ]
+        },
+        {
+          "element": "bote: Down to the Roman camp",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-has-to-make-peace"
+          ]
+        },
+        {
+          "element": "rom: At the landing place",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-has-to-make-peace"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "friede-waffen",
+      "made_from": "459ff1455faf",
+      "stage": "west-sicily",
+      "camera": {
+        "start": "Scene 4. Eryx and the islands before it, 63 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The two commanders between their lines. A demand, an answer. The men behind Hamilcar keep their shields up, and the Roman line does not move.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [
+            "move"
+          ],
+          "where": "From the town down towards the plain",
+          "facts": [
+            "hoyos-hamilcar-keeps-his-weapons"
+          ]
+        },
+        {
+          "id": "leute",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "Behind him",
+          "facts": [
+            "hoyos-hamilcar-keeps-his-weapons"
+          ]
+        },
+        {
+          "id": "lutatius",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "Opposite him",
+          "facts": [
+            "polybius-hamilcar-has-to-make-peace"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Speech bubble: 'Ich schließe Frieden. Ich ergebe mich nicht.' Hamilkar, nach Hoyos"
+      ],
+      "sources": [
+        {
+          "element": "hamilkar: From the town down towards the plain",
+          "tag": "fact",
+          "facts": [
+            "hoyos-hamilcar-keeps-his-weapons"
+          ]
+        },
+        {
+          "element": "leute: Behind him",
+          "tag": "fact",
+          "facts": [
+            "hoyos-hamilcar-keeps-his-weapons"
+          ]
+        },
+        {
+          "element": "lutatius: Opposite him",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-has-to-make-peace"
+          ]
+        },
+        {
+          "element": "Where they met, and that they met in person",
+          "tag": "invented",
+          "why": "The sources give the terms, not the meeting"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "friede-preis",
+      "made_from": "f1373d53a619",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 5. View B, 680 km wide: Carthage's land and Sicily",
+        "end": "The same: the camera stands still",
+        "why": "Cut to the wide map: what the peace costs, and what it leaves behind"
+      },
+      "happens": "Sicily turns red, from west to east. Then the small islands between Sicily and Italy. A number grows from 2,200 to 3,200.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "sizilien",
+          "element": "realm.plate",
+          "side": "rome",
+          "do": [
+            "appear",
+            "grow"
+          ],
+          "where": "The island",
+          "facts": [
+            "polybius-rome-makes-the-peace-harder"
+          ]
+        },
+        {
+          "id": "zahl",
+          "element": "sign.number",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the sea",
+          "facts": [
+            "polybius-rome-makes-the-peace-harder"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a number that counts up",
+        "Cannot be drawn yet: land that changes hands from one side to the other"
+      ],
+      "words": [
+        "Date plate: '241 v. Chr.'",
+        "Big number: '3.200 Talente Silber'",
+        "Label: 'In 10 statt 20 Jahren'"
+      ],
+      "sources": [
+        {
+          "element": "sizilien: The island",
+          "tag": "fact",
+          "facts": [
+            "polybius-rome-makes-the-peace-harder"
+          ]
+        },
+        {
+          "element": "zahl: Over the sea",
+          "tag": "fact",
+          "facts": [
+            "polybius-rome-makes-the-peace-harder"
+          ]
+        },
+        {
+          "element": "3,200 talents",
+          "tag": "reckoned",
+          "why": "2,200 and a thousand more; the sources give both parts, not the sum"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "friede-abzug",
+      "made_from": "3023168dbd28",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 5. View B, 680 km wide: Carthage's land and Sicily",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The column comes down from the Eryx and marches to Lilybaeum. There the banner is lowered and gone. The men stay on the shore.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "heer",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From the Eryx to Lilybaeum",
+          "facts": [
+            "polybius-gesco-ships-them-in-parts"
+          ]
+        },
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [
+            "move",
+            "fade"
+          ],
+          "where": "At its head, gone at the end",
+          "facts": [
+            "polybius-gesco-ships-them-in-parts",
+            "hoyos-hamilcar-resigned-to-avoid-trial"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Label: 'Lilybaeum'"
+      ],
+      "sources": [
+        {
+          "element": "heer: From the Eryx to Lilybaeum",
+          "tag": "fact",
+          "facts": [
+            "polybius-gesco-ships-them-in-parts"
+          ]
+        },
+        {
+          "element": "hamilkar: At its head, gone at the end",
+          "tag": "fact",
+          "facts": [
+            "polybius-gesco-ships-them-in-parts",
+            "hoyos-hamilcar-resigned-to-avoid-trial"
+          ]
+        },
+        {
+          "element": "Withdrawn to Lilybaeum, command laid down",
+          "tag": "fact",
+          "facts": [
+            "polybius-gesco-ships-them-in-parts"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sold-gesko",
+      "made_from": "0a0a5b8f5d89",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 5. View B, 680 km wide: Carthage's land and Sicily",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Three ships leave one after another, with room between them. Each lands at Carthage alone; the group gets its pay and goes its way before the next one comes.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "k",
+          "element": "ship",
+          "side": "carthage",
+          "count": 3,
+          "do": [
+            "move",
+            "land"
+          ],
+          "where": "From Lilybaeum to Carthage, one after another",
+          "facts": [
+            "polybius-gesco-ships-them-in-parts"
+          ]
+        },
+        {
+          "id": "rest",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "At Lilybaeum, waiting",
+          "facts": [
+            "polybius-gesco-ships-them-in-parts"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a plan shown paler than what happens"
+      ],
+      "words": [
+        "Card for a new person: 'Gesko'"
+      ],
+      "sources": [
+        {
+          "element": "k: From Lilybaeum to Carthage, one after another",
+          "tag": "fact",
+          "facts": [
+            "polybius-gesco-ships-them-in-parts"
+          ]
+        },
+        {
+          "element": "rest: At Lilybaeum, waiting",
+          "tag": "fact",
+          "facts": [
+            "polybius-gesco-ships-them-in-parts"
+          ]
+        },
+        {
+          "element": "The pay and the leaving",
+          "tag": "assumed",
+          "why": "It is Gesco's plan, not what happened; shown pale"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sold-stadt",
+      "made_from": "08857ade84a3",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 5. View B, 680 km wide: Carthage's land and Sicily",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Nobody leaves. The groups pile up at Carthage until they are one mass. Then a long column with carts, women and children moves inland to Sicca.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "soeldner",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From Carthage south-west to Sicca",
+          "facts": [
+            "polybius-sicca-and-the-sums"
+          ]
+        },
+        {
+          "id": "familien",
+          "element": "trek",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "At its end",
+          "facts": [
+            "polybius-mercenaries-blame-hamilcar"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Label: 'Sicca'"
+      ],
+      "sources": [
+        {
+          "element": "soeldner: From Carthage south-west to Sicca",
+          "tag": "fact",
+          "facts": [
+            "polybius-sicca-and-the-sums"
+          ]
+        },
+        {
+          "element": "familien: At its end",
+          "tag": "fact",
+          "facts": [
+            "polybius-mercenaries-blame-hamilcar"
+          ]
+        },
+        {
+          "element": "Baggage, wives and children go with them",
+          "tag": "fact",
+          "facts": [
+            "polybius-mercenaries-blame-hamilcar"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sold-rechnung",
+      "made_from": "d5889616c86e",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 5. View B, 680 km wide: Carthage's land and Sicily",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The camp at Sicca. A thought grows over it, larger with every sentence. A small group arrives from Carthage and says the wrong thing; the camp stirs.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "soeldner",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "At Sicca",
+          "facts": [
+            "polybius-sicca-and-the-sums"
+          ]
+        },
+        {
+          "id": "hanno",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From Carthage to the camp",
+          "facts": [
+            "polybius-hanno-asks-for-a-discount"
+          ]
+        },
+        {
+          "id": "gedanke",
+          "element": "sign.thought",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the camp",
+          "facts": [
+            "polybius-sicca-and-the-sums"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Thought cloud: 'Uns steht viel mehr zu!' Die Söldner, nach Polybios 1.66"
+      ],
+      "sources": [
+        {
+          "element": "soeldner: At Sicca",
+          "tag": "fact",
+          "facts": [
+            "polybius-sicca-and-the-sums"
+          ]
+        },
+        {
+          "element": "hanno: From Carthage to the camp",
+          "tag": "fact",
+          "facts": [
+            "polybius-hanno-asks-for-a-discount"
+          ]
+        },
+        {
+          "element": "gedanke: Over the camp",
+          "tag": "fact",
+          "facts": [
+            "polybius-sicca-and-the-sums"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sold-sprachen",
+      "made_from": "efecc0db228f",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 5. View B, 680 km wide: Carthage's land and Sicily",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The camp turns from green to ochre: it is nobody's army any more. It breaks up and marches on the capital. At Tunes, right beside Carthage, it stops.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "aufstand",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "appear",
+            "move"
+          ],
+          "where": "From Sicca to Tunes",
+          "facts": [
+            "polybius-hanno-asks-for-a-discount"
+          ]
+        },
+        {
+          "id": "zahl",
+          "element": "sign.number",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the sea at the right",
+          "facts": [
+            "polybius-hanno-asks-for-a-discount"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Label: 'Tunes'",
+        "Big number: 'Mehr als 20.000'"
+      ],
+      "sound": "Many voices, then steps",
+      "sources": [
+        {
+          "element": "aufstand: From Sicca to Tunes",
+          "tag": "fact",
+          "facts": [
+            "polybius-hanno-asks-for-a-discount"
+          ]
+        },
+        {
+          "element": "zahl: Over the sea at the right",
+          "tag": "fact",
+          "facts": [
+            "polybius-hanno-asks-for-a-discount"
+          ]
+        },
+        {
+          "element": "Ochre for the mercenaries and rebels",
+          "tag": "invented",
+          "why": "A colour of ours, so that nobody takes them for Romans or Gauls"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sold-geiseln",
+      "made_from": "1ff097972f53",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 6. Tunes, the lagoon and Carthage, 27 km wide",
+        "end": "The same: the camera stands still",
+        "why": "Down to the place itself: the camp and the city can see each other"
+      },
+      "happens": "The camp at Tunes, across the lagoon the city. Carts go out from the gate to the camp. Each time they have been unloaded, the camp comes a little closer.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "rebels",
+          "do": [],
+          "where": "At Tunes, beside the lagoon",
+          "facts": [
+            "polybius-hanno-asks-for-a-discount"
+          ]
+        },
+        {
+          "id": "menge",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "move"
+          ],
+          "where": "Before the camp, towards the city",
+          "facts": [
+            "polybius-mercenaries-blame-hamilcar"
+          ]
+        },
+        {
+          "id": "wagen",
+          "element": "trek",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From the city along the north shore of the lagoon",
+          "facts": [
+            "polybius-mercenaries-blame-hamilcar"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: Carthage close up, with its walls"
+      ],
+      "words": [
+        "Label: 'Karthago'",
+        "Label: 'Tunes'"
+      ],
+      "sources": [
+        {
+          "element": "lager: At Tunes, beside the lagoon",
+          "tag": "fact",
+          "facts": [
+            "polybius-hanno-asks-for-a-discount"
+          ]
+        },
+        {
+          "element": "menge: Before the camp, towards the city",
+          "tag": "fact",
+          "facts": [
+            "polybius-mercenaries-blame-hamilcar"
+          ]
+        },
+        {
+          "element": "wagen: From the city along the north shore of the lagoon",
+          "tag": "fact",
+          "facts": [
+            "polybius-mercenaries-blame-hamilcar"
+          ]
+        },
+        {
+          "element": "Carthage's wall is a simple bank",
+          "tag": "assumed",
+          "why": "The studio cannot draw the city close up yet"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sold-richter",
+      "made_from": "3627d595675d",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 6. Tunes, the lagoon and Carthage, 27 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Gesco's ship crosses the lagoon and lands before the camp. His small green group sets up its tables. One band after another steps forward, is paid and steps aside.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiff",
+          "element": "ship",
+          "side": "carthage",
+          "count": 1,
+          "do": [
+            "move",
+            "land"
+          ],
+          "where": "Over the lagoon to Tunes",
+          "facts": [
+            "polybius-mercenaries-blame-hamilcar"
+          ]
+        },
+        {
+          "id": "gesko",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "On the shore before the camp",
+          "facts": [
+            "polybius-spendius-and-mathos"
+          ]
+        },
+        {
+          "id": "menge",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "move"
+          ],
+          "where": "In bands, one after another",
+          "facts": [
+            "polybius-spendius-and-mathos"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: coins"
+      ],
+      "words": [
+        "Label: 'Gesko'"
+      ],
+      "sources": [
+        {
+          "element": "schiff: Over the lagoon to Tunes",
+          "tag": "fact",
+          "facts": [
+            "polybius-mercenaries-blame-hamilcar"
+          ]
+        },
+        {
+          "element": "gesko: On the shore before the camp",
+          "tag": "fact",
+          "facts": [
+            "polybius-spendius-and-mathos"
+          ]
+        },
+        {
+          "element": "menge: In bands, one after another",
+          "tag": "fact",
+          "facts": [
+            "polybius-spendius-and-mathos"
+          ]
+        },
+        {
+          "element": "Carthage's wall is a simple bank",
+          "tag": "assumed",
+          "why": "The studio cannot draw the city close up yet"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sold-zwei",
+      "made_from": "ff982895aded",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 6. Tunes, the lagoon and Carthage, 27 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The bands queue for their money. One group does not. The light finds it at the edge of the camp, and two names appear over it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "zwei",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "appear"
+          ],
+          "where": "At the edge, away from the others",
+          "facts": [
+            "polybius-spendius-and-mathos"
+          ]
+        },
+        {
+          "id": "gesko",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "On the shore",
+          "facts": [
+            "polybius-spendius-and-mathos"
+          ]
+        },
+        {
+          "id": "menge",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "move"
+          ],
+          "where": "Before him",
+          "facts": [
+            "polybius-spendius-and-mathos"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: single persons on close ground who are not commanders"
+      ],
+      "words": [
+        "Card for a new person: 'Spendius', then 'Entlaufener Sklave'",
+        "Card for a new person: 'Mathos', then 'Libyer'"
+      ],
+      "sources": [
+        {
+          "element": "zwei: At the edge, away from the others",
+          "tag": "fact",
+          "facts": [
+            "polybius-spendius-and-mathos"
+          ]
+        },
+        {
+          "element": "gesko: On the shore",
+          "tag": "fact",
+          "facts": [
+            "polybius-spendius-and-mathos"
+          ]
+        },
+        {
+          "element": "menge: Before him",
+          "tag": "fact",
+          "facts": [
+            "polybius-spendius-and-mathos"
+          ]
+        },
+        {
+          "element": "That they stand apart",
+          "tag": "invented",
+          "why": "A picture for the thought; the sources only give their reasons"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sold-wirf",
+      "made_from": "088d6497afab",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 6. Tunes, the lagoon and Carthage, 27 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The bands close into a ring. A single figure steps into the middle. One word stands over it, and the figure is down.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "menge",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "move"
+          ],
+          "where": "A ring before the camp",
+          "facts": [
+            "polybius-the-word-throw"
+          ]
+        },
+        {
+          "id": "redner",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "move",
+            "fade"
+          ],
+          "where": "Into the ring",
+          "facts": [
+            "polybius-the-word-throw"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the ring",
+          "facts": [
+            "polybius-the-word-throw"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: stones thrown by hand"
+      ],
+      "words": [
+        "Speech bubble: 'Wirf!' Polybios 1.69"
+      ],
+      "sound": "One shout, then stones",
+      "sources": [
+        {
+          "element": "menge: A ring before the camp",
+          "tag": "fact",
+          "facts": [
+            "polybius-the-word-throw"
+          ]
+        },
+        {
+          "element": "redner: Into the ring",
+          "tag": "fact",
+          "facts": [
+            "polybius-the-word-throw"
+          ]
+        },
+        {
+          "element": "wort: Over the ring",
+          "tag": "fact",
+          "facts": [
+            "polybius-the-word-throw"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sold-satz",
+      "made_from": "dd8a15815615",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 6. Tunes, the lagoon and Carthage, 27 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "One sentence from Gesco. A second of silence. Then the ring closes round the small green group from all sides, and the green is gone.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "gesko",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "fade"
+          ],
+          "where": "On the shore, encircled",
+          "facts": [
+            "polybius-gesco-in-chains"
+          ]
+        },
+        {
+          "id": "menge",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "move"
+          ],
+          "where": "From four sides onto him",
+          "facts": [
+            "polybius-gesco-in-chains"
+          ]
+        },
+        {
+          "id": "satz",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Gesco",
+          "facts": [
+            "polybius-gesco-in-chains"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "A second of silence after the sentence"
+      ],
+      "words": [
+        "Speech bubble: 'Holt euren Sold doch bei eurem Feldherrn Mathos!' Gesko, nach Polybios 1.70"
+      ],
+      "sources": [
+        {
+          "element": "gesko: On the shore, encircled",
+          "tag": "fact",
+          "facts": [
+            "polybius-gesco-in-chains"
+          ]
+        },
+        {
+          "element": "menge: From four sides onto him",
+          "tag": "fact",
+          "facts": [
+            "polybius-gesco-in-chains"
+          ]
+        },
+        {
+          "element": "satz: Beside Gesco",
+          "tag": "fact",
+          "facts": [
+            "polybius-gesco-in-chains"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sold-libyen",
+      "made_from": "0a77923a6ac5",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 7. From Hippo to Tunes, 124 km wide",
+        "end": "The same: the camera stands still",
+        "why": "The map of the whole revolt: three towns and one river"
+      },
+      "happens": "The picture opens to the whole land round Carthage. From every side bands in ochre come to the camp at Tunes, one from each town.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "banden",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "appear",
+            "move"
+          ],
+          "where": "From the west and the south to Tunes",
+          "facts": [
+            "polybius-libya-rises"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "rebels",
+          "do": [],
+          "where": "At Tunes",
+          "facts": [
+            "polybius-gesco-in-chains"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Label: 'Utica'",
+        "Label: 'Hippo'",
+        "Label: 'Karthago'"
+      ],
+      "sources": [
+        {
+          "element": "banden: From the west and the south to Tunes",
+          "tag": "fact",
+          "facts": [
+            "polybius-libya-rises"
+          ]
+        },
+        {
+          "element": "lager: At Tunes",
+          "tag": "fact",
+          "facts": [
+            "polybius-gesco-in-chains"
+          ]
+        },
+        {
+          "element": "From where the bands come",
+          "tag": "invented",
+          "why": "Polybius says nearly all the towns of Libya and names none here"
+        },
+        {
+          "element": "Carthage's wall is a simple bank",
+          "tag": "assumed",
+          "why": "The studio cannot draw the city close up yet"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sold-lage",
+      "made_from": "b9c027ecde71",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 7. From Hippo to Tunes, 124 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Three camps: at Tunes, before Utica, before Hippo. Rings close round the two towns. Between Carthage and the rest of Africa no green is left.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "rebels",
+          "count": 3,
+          "do": [
+            "appear"
+          ],
+          "where": "At Tunes, before Utica, before Hippo",
+          "facts": [
+            "polybius-carthage-cut-off"
+          ]
+        },
+        {
+          "id": "ring",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "move"
+          ],
+          "where": "Round Utica and Hippo, and across the isthmus",
+          "facts": [
+            "polybius-carthage-cut-off"
+          ]
+        },
+        {
+          "id": "zahl",
+          "element": "sign.number",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the left",
+          "facts": [
+            "polybius-carthage-cut-off"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: towns close up that are besieged"
+      ],
+      "words": [
+        "Big number: 'Bis zu 70.000 Libyer'"
+      ],
+      "sources": [
+        {
+          "element": "lager: At Tunes, before Utica, before Hippo",
+          "tag": "fact",
+          "facts": [
+            "polybius-carthage-cut-off"
+          ]
+        },
+        {
+          "element": "ring: Round Utica and Hippo, and across the isthmus",
+          "tag": "fact",
+          "facts": [
+            "polybius-carthage-cut-off"
+          ]
+        },
+        {
+          "element": "zahl: At the left",
+          "tag": "fact",
+          "facts": [
+            "polybius-carthage-cut-off"
+          ]
+        },
+        {
+          "element": "Carthage's wall is a simple bank",
+          "tag": "assumed",
+          "why": "The studio cannot draw the city close up yet"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "fluss-hanno",
+      "made_from": "4e4e4a32f029",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 7. From Hippo to Tunes, 124 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Before Utica elephants break into the camp, the ochre bands run up the hill. The green stops and stands about. Then the bands come back down, and the green is swept away.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "elefanten",
+          "element": "elephant",
+          "side": "carthage",
+          "count": 3,
+          "do": [
+            "move"
+          ],
+          "where": "Into the camp before Utica",
+          "facts": [
+            "polybius-hanno-celebrates-too-early"
+          ]
+        },
+        {
+          "id": "hanno",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move",
+            "rout"
+          ],
+          "where": "Behind them, then back towards Carthage",
+          "facts": [
+            "polybius-hanno-celebrates-too-early"
+          ]
+        },
+        {
+          "id": "aufstand",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "rout",
+            "move",
+            "fight"
+          ],
+          "where": "Up the hill west of the camp and down again",
+          "facts": [
+            "polybius-hanno-celebrates-too-early"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "rebels",
+          "do": [],
+          "where": "Before Utica",
+          "facts": [
+            "polybius-hanno-celebrates-too-early"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "A skirmish of 15 to 20 seconds in two waves"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "elefanten: Into the camp before Utica",
+          "tag": "fact",
+          "facts": [
+            "polybius-hanno-celebrates-too-early"
+          ]
+        },
+        {
+          "element": "hanno: Behind them, then back towards Carthage",
+          "tag": "fact",
+          "facts": [
+            "polybius-hanno-celebrates-too-early"
+          ]
+        },
+        {
+          "element": "aufstand: Up the hill west of the camp and down again",
+          "tag": "fact",
+          "facts": [
+            "polybius-hanno-celebrates-too-early"
+          ]
+        },
+        {
+          "element": "lager: Before Utica",
+          "tag": "fact",
+          "facts": [
+            "polybius-hanno-celebrates-too-early"
+          ]
+        },
+        {
+          "element": "Where they ran to",
+          "tag": "invented",
+          "why": "Our choice: the nearest rise"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "fluss-auftrag",
+      "made_from": "9ccb80828f5d",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 7. From Hippo to Tunes, 124 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "In Carthage the banner goes up again. Behind it gathers what the city still has: a few bands, a few elephants. All round, ochre.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [
+            "appear"
+          ],
+          "where": "Inside the isthmus",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "Behind him",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        },
+        {
+          "id": "elefanten",
+          "element": "elephant",
+          "side": "carthage",
+          "count": 2,
+          "do": [
+            "appear"
+          ],
+          "where": "Beside them",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        },
+        {
+          "id": "posten",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [],
+          "where": "On the hills before the isthmus",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Label: '10.000 Mann, 70 Elefanten'"
+      ],
+      "sources": [
+        {
+          "element": "hamilkar: Inside the isthmus",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        },
+        {
+          "element": "heer: Behind him",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        },
+        {
+          "element": "elefanten: Beside them",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        },
+        {
+          "element": "posten: On the hills before the isthmus",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        },
+        {
+          "element": "Carthage's wall is a simple bank",
+          "tag": "assumed",
+          "why": "The studio cannot draw the city close up yet"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "fluss-sperre",
+      "made_from": "0ac2b3005cde",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 7. From Hippo to Tunes, 124 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The locks light up one by one: the posts on the hills, the river, the one bridge with a town around it. Hamilcar's banner stands before them.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "posten",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "appear"
+          ],
+          "where": "On three passes of the hills",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        },
+        {
+          "id": "bruecke",
+          "element": "camp",
+          "side": "rebels",
+          "do": [
+            "appear"
+          ],
+          "where": "At the bridge",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        },
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [],
+          "where": "Inside the isthmus",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The river glows along its course while the voice names it"
+      ],
+      "words": [
+        "Label: 'Makaras'",
+        "Label: 'Brücke'"
+      ],
+      "sources": [
+        {
+          "element": "posten: On three passes of the hills",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        },
+        {
+          "element": "bruecke: At the bridge",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        },
+        {
+          "element": "hamilkar: Inside the isthmus",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        },
+        {
+          "element": "Which passes, and where the bridge was",
+          "tag": "invented",
+          "why": "The sources name neither place"
+        },
+        {
+          "element": "Carthage's wall is a simple bank",
+          "tag": "assumed",
+          "why": "The studio cannot draw the city close up yet"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "fluss-wind",
+      "made_from": "54ac311ef755",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 8. The mouth of the Makaras and the bridge, 26 km wide",
+        "end": "The same: the camera stands still",
+        "why": "Cut to the river: from the wind to the victory everything happens in this one picture, 26 km wide"
+      },
+      "happens": "The river's mouth at the right, the bridge at the left. Hamilcar stands alone on the shore. The wind turns, and a pale bar rises across the water.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [
+            "move"
+          ],
+          "where": "On the south bank at the mouth",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        },
+        {
+          "id": "bruecke",
+          "element": "camp",
+          "side": "rebels",
+          "do": [],
+          "where": "At the bridge, 15 km upstream",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: wind from the sea (which direction is not said)",
+        "Cannot be drawn yet: a sandbar that rises across a river mouth",
+        "Cannot be drawn yet: wind to see"
+      ],
+      "words": [
+        "Label: 'Mündung'",
+        "Label: 'Brücke'",
+        "Label: 'Utica'"
+      ],
+      "sound": "Wind, reeds",
+      "sources": [
+        {
+          "element": "hamilkar: On the south bank at the mouth",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        },
+        {
+          "element": "bruecke: At the bridge, 15 km upstream",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        },
+        {
+          "element": "Course and mouth of the river",
+          "tag": "invented",
+          "why": "Today the Medjerda reaches the sea elsewhere. For the sketch we led it to the bay south of Utica"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "fluss-nacht",
+      "made_from": "977f2d71fdda",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 8. The mouth of the Makaras and the bridge, 26 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Night. A long file of men and elephants wades over the bar, slowly, without a light. In the first grey the whole army stands on the other side.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "heer",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From the south bank over the bar to the north bank",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        },
+        {
+          "id": "elefanten",
+          "element": "elephant",
+          "side": "carthage",
+          "count": 2,
+          "do": [
+            "cross"
+          ],
+          "where": "At the head",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        },
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [
+            "move"
+          ],
+          "where": "On the far side, waits for the last",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night until daybreak",
+        "sure": "fact",
+        "facts": [
+          "polybius-hamilcar-through-the-river-mouth"
+        ]
+      },
+      "effects": [
+        "Weather: clear, moonlight, wind",
+        "Cannot be drawn yet: men who wade over a bar: the one place where they may walk through the river, because the source says so"
+      ],
+      "words": [],
+      "sound": "Water, steps in mud",
+      "sources": [
+        {
+          "element": "heer: From the south bank over the bar to the north bank",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        },
+        {
+          "element": "elefanten: At the head",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        },
+        {
+          "element": "hamilkar: On the far side, waits for the last",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        },
+        {
+          "element": "Course and mouth of the river",
+          "tag": "invented",
+          "why": "Today the Medjerda reaches the sea elsewhere. For the sketch we led it to the bay south of Utica"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "fluss-zange",
+      "made_from": "8590b7643015",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 8. The mouth of the Makaras and the bridge, 26 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Day. His column marches up the river to the bridge, elephants ahead. Two ochre forces come at it, one from the bridge, one from Utica, like jaws.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "elefanten",
+          "element": "elephant",
+          "side": "carthage",
+          "count": 2,
+          "do": [
+            "move"
+          ],
+          "where": "At the head of the column",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Behind them",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "id": "fuss",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "At the end",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [
+            "move"
+          ],
+          "where": "Beside the foot",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "id": "bruecke",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "move"
+          ],
+          "where": "From the bridge",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "id": "utica",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "move"
+          ],
+          "where": "From Utica, the larger one",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "the same day",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Label: '10.000'",
+        "Label: 'Mehr als 15.000'"
+      ],
+      "sources": [
+        {
+          "element": "elefanten: At the head of the column",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "element": "reiter: Behind them",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "element": "fuss: At the end",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "element": "hamilkar: Beside the foot",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "element": "bruecke: From the bridge",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "element": "utica: From Utica, the larger one",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "element": "Course and mouth of the river",
+          "tag": "invented",
+          "why": "Today the Medjerda reaches the sea elsewhere. For the sketch we led it to the bay south of Utica"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "fluss-kehrt",
+      "made_from": "3e984147371c",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 8. The mouth of the Makaras and the bridge, 26 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The head of the column turns round and runs back. The two ochre forces see it, lose their order and stream after it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "elefanten",
+          "element": "elephant",
+          "side": "carthage",
+          "count": 2,
+          "do": [
+            "move"
+          ],
+          "where": "Back along the column",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "turn",
+            "move"
+          ],
+          "where": "Back, too",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "id": "fuss",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "At the end, not moving yet",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "id": "aufstand",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "move"
+          ],
+          "where": "After them, out of order",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "the same day",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: units that lose their order while they run"
+      ],
+      "words": [],
+      "sound": "Running, shouting",
+      "sources": [
+        {
+          "element": "elefanten: Back along the column",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "element": "reiter: Back, too",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "element": "fuss: At the end, not moving yet",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "element": "aufstand: After them, out of order",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "fluss-linie",
+      "made_from": "9e21d9a335fa",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 8. The mouth of the Makaras and the bridge, 26 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Behind the running men stands a closed green line. The riders swing in beside it. The ochre wave stops, turns, runs into its own people. Then riders and elephants go in.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "fuss",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "turn",
+            "move",
+            "fight"
+          ],
+          "where": "One line across the plain",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "turn",
+            "move",
+            "fight"
+          ],
+          "where": "At its end, then into the pursuit",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "id": "elefanten",
+          "element": "elephant",
+          "side": "carthage",
+          "count": 2,
+          "do": [
+            "move"
+          ],
+          "where": "At the other end, then forward",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [],
+          "where": "Behind the line",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "id": "aufstand",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "move",
+            "turn",
+            "rout",
+            "die"
+          ],
+          "where": "Onto the line and back",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "the same day",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The first battle of the series that is won by a plan: 60 to 90 seconds, longer than its words",
+        "Cannot be drawn yet: elephants that charge into a crowd"
+      ],
+      "words": [],
+      "sound": "Silence when the line appears, then the clash",
+      "sources": [
+        {
+          "element": "fuss: One line across the plain",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "element": "reiter: At its end, then into the pursuit",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "element": "elefanten: At the other end, then forward",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "element": "hamilkar: Behind the line",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "element": "aufstand: Onto the line and back",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "element": "Which end the riders and which the elephants took",
+          "tag": "invented",
+          "why": "Polybius puts the riders beside the heavy foot, no more"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "fluss-ergebnis",
+      "made_from": "bcdb0452f02a",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 8. The mouth of the Makaras and the bridge, 26 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The town at the bridge turns green. The camp before Utica is gone. On the hills at the upper left ochre bands gather and look down.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "bruecke",
+          "element": "camp",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "At the bridge",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From the field to the bridge",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [
+            "move"
+          ],
+          "where": "With them",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "id": "aufstand",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "move"
+          ],
+          "where": "Up into the hills",
+          "facts": [
+            "polybius-naravas-comes-unarmed"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Label: '6.000 tot, 2.000 gefangen'"
+      ],
+      "sources": [
+        {
+          "element": "bruecke: At the bridge",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "element": "heer: From the field to the bridge",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "element": "hamilkar: With them",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "element": "aufstand: Up into the hills",
+          "tag": "fact",
+          "facts": [
+            "polybius-naravas-comes-unarmed"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "gnade-berge",
+      "made_from": "b1f9452f8b87",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 9. A plain between hills, 19 km wide",
+        "end": "The same: the camera stands still",
+        "why": "The plain between the hills is not known; ours lies south-west of Utica. Everything from the trap to the trench stays in this picture"
+      },
+      "happens": "Hamilcar's camp in a plain ringed by hills. An ochre camp appears before it, then one behind it, then one at its side.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "In the middle of the plain",
+          "facts": [
+            "polybius-naravas-comes-unarmed"
+          ]
+        },
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [],
+          "where": "Before it",
+          "facts": [
+            "polybius-naravas-comes-unarmed"
+          ]
+        },
+        {
+          "id": "libyer",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "appear"
+          ],
+          "where": "In front, in the east",
+          "facts": [
+            "polybius-naravas-comes-unarmed"
+          ]
+        },
+        {
+          "id": "numider",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "appear"
+          ],
+          "where": "Behind, in the west",
+          "facts": [
+            "polybius-naravas-comes-unarmed"
+          ]
+        },
+        {
+          "id": "spendius",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "appear"
+          ],
+          "where": "At his side, in the south",
+          "facts": [
+            "polybius-naravas-comes-unarmed"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Label: 'Libyer'",
+        "Label: 'Numider'",
+        "Label: 'Spendius'"
+      ],
+      "sources": [
+        {
+          "element": "lager: In the middle of the plain",
+          "tag": "fact",
+          "facts": [
+            "polybius-naravas-comes-unarmed"
+          ]
+        },
+        {
+          "element": "hamilkar: Before it",
+          "tag": "fact",
+          "facts": [
+            "polybius-naravas-comes-unarmed"
+          ]
+        },
+        {
+          "element": "libyer: In front, in the east",
+          "tag": "fact",
+          "facts": [
+            "polybius-naravas-comes-unarmed"
+          ]
+        },
+        {
+          "element": "numider: Behind, in the west",
+          "tag": "fact",
+          "facts": [
+            "polybius-naravas-comes-unarmed"
+          ]
+        },
+        {
+          "element": "spendius: At his side, in the south",
+          "tag": "fact",
+          "facts": [
+            "polybius-naravas-comes-unarmed"
+          ]
+        },
+        {
+          "element": "The plain",
+          "tag": "invented",
+          "why": "Polybius says a plain with mountains all round, no name"
+        },
+        {
+          "element": "Which camp lies in which direction",
+          "tag": "invented",
+          "why": "Front, rear and flank are given, not north and south"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "gnade-naravas",
+      "made_from": "689559875b33",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 9. A plain between hills, 19 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "A small band of riders leaves the camp behind him and stops before his gate. One rides on alone, leaves his horse, and walks in.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "numider",
+          "element": "counter.horse",
+          "side": "rebels",
+          "do": [],
+          "where": "Their camp in the west",
+          "facts": [
+            "polybius-naravas-comes-unarmed"
+          ]
+        },
+        {
+          "id": "naravas",
+          "element": "counter.horse",
+          "side": "rebels",
+          "do": [
+            "move"
+          ],
+          "where": "From there to Hamilcar's gate",
+          "facts": [
+            "polybius-naravas-comes-unarmed"
+          ]
+        },
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [],
+          "where": "In his camp",
+          "facts": [
+            "polybius-naravas-comes-unarmed"
+          ]
+        },
+        {
+          "id": "andere",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [],
+          "where": "In the east and the south, waiting",
+          "facts": [
+            "polybius-naravas-comes-unarmed"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a single person on foot close up"
+      ],
+      "words": [
+        "Card for a new person: 'Naravas', then 'Vornehmer Numider'"
+      ],
+      "sound": "Hoofs, then quiet",
+      "sources": [
+        {
+          "element": "numider: Their camp in the west",
+          "tag": "fact",
+          "facts": [
+            "polybius-naravas-comes-unarmed"
+          ]
+        },
+        {
+          "element": "naravas: From there to Hamilcar's gate",
+          "tag": "fact",
+          "facts": [
+            "polybius-naravas-comes-unarmed"
+          ]
+        },
+        {
+          "element": "hamilkar: In his camp",
+          "tag": "fact",
+          "facts": [
+            "polybius-naravas-comes-unarmed"
+          ]
+        },
+        {
+          "element": "andere: In the east and the south, waiting",
+          "tag": "fact",
+          "facts": [
+            "polybius-naravas-comes-unarmed"
+          ]
+        },
+        {
+          "element": "The plain",
+          "tag": "invented",
+          "why": "Polybius says a plain with mountains all round, no name"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "gnade-schlacht",
+      "made_from": "2dd56b610a03",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 9. A plain between hills, 19 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The riders in the west turn from ochre to green. Hamilcar comes out of the camp. The two sides meet in the plain; the riders strike from the side and Spendius' men break.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "From the west into the flank",
+          "facts": [
+            "polybius-hamilcar-lets-prisoners-go"
+          ]
+        },
+        {
+          "id": "fuss",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Out of the camp to the south",
+          "facts": [
+            "polybius-hamilcar-lets-prisoners-go"
+          ]
+        },
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [
+            "move"
+          ],
+          "where": "Behind them",
+          "facts": [
+            "polybius-hamilcar-lets-prisoners-go"
+          ]
+        },
+        {
+          "id": "aufstand",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "move",
+            "fight",
+            "rout",
+            "die"
+          ],
+          "where": "Down from the hill, then back",
+          "facts": [
+            "polybius-hamilcar-lets-prisoners-go"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "A fight of 15 to 20 seconds; the voice hurries past it"
+      ],
+      "words": [
+        "Label: '2.000 Reiter'"
+      ],
+      "sources": [
+        {
+          "element": "reiter: From the west into the flank",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-lets-prisoners-go"
+          ]
+        },
+        {
+          "element": "fuss: Out of the camp to the south",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-lets-prisoners-go"
+          ]
+        },
+        {
+          "element": "hamilkar: Behind them",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-lets-prisoners-go"
+          ]
+        },
+        {
+          "element": "aufstand: Down from the hill, then back",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-lets-prisoners-go"
+          ]
+        },
+        {
+          "element": "The plain",
+          "tag": "invented",
+          "why": "Polybius says a plain with mountains all round, no name"
+        },
+        {
+          "element": "That the riders hit the flank",
+          "tag": "invented",
+          "why": "Polybius praises them, he does not say how they fought"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "gnade-freiheit",
+      "made_from": "19dbdfc363f7",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 9. A plain between hills, 19 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The prisoners sit in two rows before the camp. They stand up. Some walk over and turn green, others walk away over the hills.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "gefangene",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "move"
+          ],
+          "where": "Before the camp, then away to the north-east",
+          "facts": [
+            "polybius-hamilcar-lets-prisoners-go"
+          ]
+        },
+        {
+          "id": "neue",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "appear",
+            "move"
+          ],
+          "where": "From the rows into the camp",
+          "facts": [
+            "polybius-hamilcar-lets-prisoners-go"
+          ]
+        },
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [],
+          "where": "Before them",
+          "facts": [
+            "polybius-hamilcar-lets-prisoners-go"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "gefangene: Before the camp, then away to the north-east",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-lets-prisoners-go"
+          ]
+        },
+        {
+          "element": "neue: From the rows into the camp",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-lets-prisoners-go"
+          ]
+        },
+        {
+          "element": "hamilkar: Before them",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-lets-prisoners-go"
+          ]
+        },
+        {
+          "element": "The plain",
+          "tag": "invented",
+          "why": "Polybius says a plain with mountains all round, no name"
+        },
+        {
+          "element": "How many stayed",
+          "tag": "invented",
+          "why": "No source says"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "gnade-angst",
+      "made_from": "25c68de08d6e",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 9. A plain between hills, 19 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Night. Fires in the rebels' camp on the slope. A small group slips out of it, towards home. In the camp one light stays awake.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "rebels",
+          "do": [],
+          "where": "On the southern slope",
+          "facts": [
+            "polybius-mercy-frightens-the-leaders"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "In both camps",
+          "tag": "invented",
+          "why": "Fires are ours"
+        },
+        {
+          "id": "weg",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "move",
+            "fade"
+          ],
+          "where": "Out of the camp to the west",
+          "tag": "assumed",
+          "why": "The leaders only fear it; shown pale"
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "assumed",
+        "why": "No source gives the hour; night suits the fear."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: something feared, shown paler than what happens"
+      ],
+      "words": [
+        "Label: 'Spendius und Mathos'"
+      ],
+      "sources": [
+        {
+          "element": "lager: On the southern slope",
+          "tag": "fact",
+          "facts": [
+            "polybius-mercy-frightens-the-leaders"
+          ]
+        },
+        {
+          "element": "feuer: In both camps",
+          "tag": "invented",
+          "why": "Fires are ours"
+        },
+        {
+          "element": "weg: Out of the camp to the west",
+          "tag": "assumed",
+          "why": "The leaders only fear it; shown pale"
+        },
+        {
+          "element": "That the rebels' camp lies in the same plain",
+          "tag": "invented",
+          "why": "Polybius does not say where it stood; it saves a cut"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "gnade-briefe",
+      "made_from": "549029074779",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 9. A plain between hills, 19 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "A letter runs along the slope into the camp, then a second one. The bands gather in a ring.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "brief",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "From the south-east into the camp",
+          "facts": [
+            "polybius-mercy-frightens-the-leaders"
+          ]
+        },
+        {
+          "id": "menge",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "move"
+          ],
+          "where": "Before the camp",
+          "facts": [
+            "polybius-mercy-frightens-the-leaders"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "rebels",
+          "do": [],
+          "where": "On the slope",
+          "facts": [
+            "polybius-mercy-frightens-the-leaders"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Letter: 'Vorsicht, Verräter!'",
+        "Label: 'Autaritus'"
+      ],
+      "sources": [
+        {
+          "element": "brief: From the south-east into the camp",
+          "tag": "fact",
+          "facts": [
+            "polybius-mercy-frightens-the-leaders"
+          ]
+        },
+        {
+          "element": "menge: Before the camp",
+          "tag": "fact",
+          "facts": [
+            "polybius-mercy-frightens-the-leaders"
+          ]
+        },
+        {
+          "element": "lager: On the slope",
+          "tag": "fact",
+          "facts": [
+            "polybius-mercy-frightens-the-leaders"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "gnade-wort",
+      "made_from": "416f7ca59aa9",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 9. A plain between hills, 19 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Several small groups step into the ring at once. The word from Tunes comes back, in the same bubble, and the ring closes over them.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "menge",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "move"
+          ],
+          "where": "The ring before the camp",
+          "facts": [
+            "polybius-gesco-killed"
+          ]
+        },
+        {
+          "id": "fuersprecher",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "move",
+            "fade"
+          ],
+          "where": "Into the ring",
+          "facts": [
+            "polybius-gesco-killed"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the ring",
+          "facts": [
+            "polybius-the-word-throw"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: stones thrown by hand"
+      ],
+      "words": [
+        "Speech bubble: 'Wirf!' Polybios 1.80"
+      ],
+      "sound": "The same shout as in Tunes, then stones",
+      "sources": [
+        {
+          "element": "menge: The ring before the camp",
+          "tag": "fact",
+          "facts": [
+            "polybius-gesco-killed"
+          ]
+        },
+        {
+          "element": "fuersprecher: Into the ring",
+          "tag": "fact",
+          "facts": [
+            "polybius-gesco-killed"
+          ]
+        },
+        {
+          "element": "wort: Over the ring",
+          "tag": "fact",
+          "facts": [
+            "polybius-the-word-throw"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "gnade-graben",
+      "made_from": "08b627e80f4a",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 9. A plain between hills, 19 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "A small green file is led out of the camp to a dark line in the ground. The picture stays on the empty gate. When we look again there is only the line.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "gefangene",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fade"
+          ],
+          "where": "From the camp a short way outside",
+          "facts": [
+            "polybius-gesco-killed"
+          ]
+        },
+        {
+          "id": "waechter",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "move"
+          ],
+          "where": "Beside them",
+          "facts": [
+            "polybius-gesco-killed"
+          ]
+        },
+        {
+          "id": "graben",
+          "element": "rampart",
+          "side": "rebels",
+          "do": [
+            "grow"
+          ],
+          "where": "A short trench outside the camp",
+          "facts": [
+            "polybius-gesco-killed"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "dusk",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Nothing of the killing is shown",
+        "Four seconds without a voice at the end",
+        "Cannot be drawn yet: a trench without a bank"
+      ],
+      "words": [],
+      "sound": "Everything stops",
+      "sources": [
+        {
+          "element": "gefangene: From the camp a short way outside",
+          "tag": "fact",
+          "facts": [
+            "polybius-gesco-killed"
+          ]
+        },
+        {
+          "element": "waechter: Beside them",
+          "tag": "fact",
+          "facts": [
+            "polybius-gesco-killed"
+          ]
+        },
+        {
+          "element": "graben: A short trench outside the camp",
+          "tag": "fact",
+          "facts": [
+            "polybius-gesco-killed"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "saege-tief",
+      "made_from": "e89319a413d2",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 10. View A, as in scene 2",
+        "end": "The same: the camera stands still",
+        "why": "The same view as in scene 2: the viewer sees what is missing"
+      },
+      "happens": "Back on the wide map. A squall takes the supply ships. Utica and Hippo go out and turn ochre. Sardinia turns ochre too, and the ring closes round Carthage.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "nachschub",
+          "element": "ship",
+          "side": "carthage",
+          "count": 2,
+          "do": [
+            "move",
+            "fade"
+          ],
+          "where": "East of Carthage, from the south",
+          "facts": [
+            "polybius-utica-and-hippo-turn"
+          ]
+        },
+        {
+          "id": "aufstand",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "move"
+          ],
+          "where": "Round Carthage",
+          "facts": [
+            "polybius-utica-and-hippo-turn"
+          ]
+        },
+        {
+          "id": "sardinien",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "appear"
+          ],
+          "where": "On Sardinia",
+          "facts": [
+            "polybius-sardinia-lost-to-its-garrison"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: a storm at sea (polybius-utica-and-hippo-turn)",
+        "Cannot be drawn yet: storm on the campaign map",
+        "Cannot be drawn yet: land and towns in the rebels' colour"
+      ],
+      "words": [
+        "Label: 'Utica'",
+        "Label: 'Sardinien'"
+      ],
+      "sound": "Wind, once",
+      "sources": [
+        {
+          "element": "nachschub: East of Carthage, from the south",
+          "tag": "fact",
+          "facts": [
+            "polybius-utica-and-hippo-turn"
+          ]
+        },
+        {
+          "element": "aufstand: Round Carthage",
+          "tag": "fact",
+          "facts": [
+            "polybius-utica-and-hippo-turn"
+          ]
+        },
+        {
+          "element": "sardinien: On Sardinia",
+          "tag": "fact",
+          "facts": [
+            "polybius-sardinia-lost-to-its-garrison"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "saege-hilfe",
+      "made_from": "778a99ae4740",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 10. View A, as in scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Red merchant ships come down from Italy and put in at Carthage, past the ring. From Sardinia a boat goes to Italy and comes back empty-handed.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "haendler",
+          "element": "ship",
+          "side": "rome",
+          "count": 3,
+          "do": [
+            "move",
+            "land"
+          ],
+          "where": "From Italy to Carthage",
+          "facts": [
+            "polybius-hiero-and-rome-help-carthage"
+          ]
+        },
+        {
+          "id": "meuterer",
+          "element": "ship",
+          "side": "rome",
+          "count": 1,
+          "do": [
+            "move"
+          ],
+          "where": "Between Sardinia and Italy, there and back",
+          "facts": [
+            "polybius-hiero-and-rome-help-carthage"
+          ]
+        },
+        {
+          "id": "aufstand",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [],
+          "where": "Round Carthage",
+          "facts": [
+            "polybius-hiero-and-rome-help-carthage"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: ships in the rebels' colour"
+      ],
+      "words": [
+        "Label: 'Rom hilft'"
+      ],
+      "sources": [
+        {
+          "element": "haendler: From Italy to Carthage",
+          "tag": "fact",
+          "facts": [
+            "polybius-hiero-and-rome-help-carthage"
+          ]
+        },
+        {
+          "element": "meuterer: Between Sardinia and Italy, there and back",
+          "tag": "fact",
+          "facts": [
+            "polybius-hiero-and-rome-help-carthage"
+          ]
+        },
+        {
+          "element": "aufstand: Round Carthage",
+          "tag": "fact",
+          "facts": [
+            "polybius-hiero-and-rome-help-carthage"
+          ]
+        },
+        {
+          "element": "The mutineers' boat",
+          "tag": "assumed",
+          "why": "The studio has ships of Carthage and Rome only; it needs one in ochre"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "saege-hunger",
+      "made_from": "edba5740921f",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 11. A jagged ridge, 12 km wide",
+        "end": "The same: the camera stands still",
+        "why": "The place called the Saw is not known; ours is a jagged ridge south-west of Carthage. The hunger, the trap and the end stay in this picture"
+      },
+      "happens": "Cut to a jagged ridge. The rebels march along the slopes. One band after another is cut off and gone, now left, now right, and Hamilcar is always somewhere else.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [
+            "move"
+          ],
+          "where": "In the plain before the ridge",
+          "facts": [
+            "polybius-hamilcar-starves-them-out"
+          ]
+        },
+        {
+          "id": "fuss",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "appear",
+            "move",
+            "fight"
+          ],
+          "where": "Round single bands",
+          "facts": [
+            "polybius-hamilcar-starves-them-out"
+          ]
+        },
+        {
+          "id": "naravas",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "At both ends",
+          "facts": [
+            "polybius-hamilcar-starves-them-out"
+          ]
+        },
+        {
+          "id": "aufstand",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "move",
+            "fade"
+          ],
+          "where": "Along the slopes, in fewer and fewer bands",
+          "facts": [
+            "polybius-hamilcar-starves-them-out"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Moves like a board game: stop, go, stop; 12 to 15 seconds"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "hamilkar: In the plain before the ridge",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-starves-them-out"
+          ]
+        },
+        {
+          "element": "fuss: Round single bands",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-starves-them-out"
+          ]
+        },
+        {
+          "element": "naravas: At both ends",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-starves-them-out"
+          ]
+        },
+        {
+          "element": "aufstand: Along the slopes, in fewer and fewer bands",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-starves-them-out"
+          ]
+        },
+        {
+          "element": "The ridge",
+          "tag": "invented",
+          "why": "Polybius says the place was named after its shape, not where it lay"
+        },
+        {
+          "element": "The end of the siege of Carthage",
+          "tag": "assumed",
+          "why": "Only told; it would cost two more cuts"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "saege-falle",
+      "made_from": "471cc5f3003c",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 11. A jagged ridge, 12 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "A trench and a palisade grow round the rebels until they meet. Inside the fires grow fewer. A dashed line from Tunes begins at the edge and does not grow any further.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "ring",
+          "element": "rampart",
+          "side": "carthage",
+          "do": [
+            "grow",
+            "hold"
+          ],
+          "where": "Round the ridge",
+          "facts": [
+            "polybius-hamilcar-starves-them-out"
+          ]
+        },
+        {
+          "id": "aufstand",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [],
+          "where": "Inside",
+          "facts": [
+            "polybius-hamilcar-starves-them-out"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Inside, going out one by one",
+          "tag": "invented",
+          "why": "The fires stand for the food that runs out"
+        },
+        {
+          "id": "wachen",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "Outside, on four sides",
+          "facts": [
+            "polybius-hamilcar-starves-them-out"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Label on the plan: 'Hilfe aus Tunes?'"
+      ],
+      "sound": "It gets quieter and quieter",
+      "sources": [
+        {
+          "element": "ring: Round the ridge",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-starves-them-out"
+          ]
+        },
+        {
+          "element": "aufstand: Inside",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-starves-them-out"
+          ]
+        },
+        {
+          "element": "feuer: Inside, going out one by one",
+          "tag": "invented",
+          "why": "The fires stand for the food that runs out"
+        },
+        {
+          "element": "wachen: Outside, on four sides",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-starves-them-out"
+          ]
+        },
+        {
+          "element": "The ridge",
+          "tag": "invented",
+          "why": "Polybius says the place was named after its shape, not where it lay"
+        },
+        {
+          "element": "What they eat in the end is told, not shown",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-starves-them-out"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "saege-zehn",
+      "made_from": "91a168f881e7",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 11. A jagged ridge, 12 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Ten men come out of the ring to Hamilcar's tent. One sentence stands there. The ten do not go back.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "zehn",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "move"
+          ],
+          "where": "From the ring to Hamilcar's camp in the west",
+          "facts": [
+            "polybius-ten-men-at-the-saw"
+          ]
+        },
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [],
+          "where": "Before his camp",
+          "facts": [
+            "polybius-ten-men-at-the-saw"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "Behind him",
+          "facts": [
+            "polybius-ten-men-at-the-saw"
+          ]
+        },
+        {
+          "id": "ring",
+          "element": "rampart",
+          "side": "carthage",
+          "do": [
+            "hold"
+          ],
+          "where": "Round the ridge",
+          "facts": [
+            "polybius-ten-men-at-the-saw"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "A second of silence after the sentence",
+        "Cannot be drawn yet: ten single men close up"
+      ],
+      "words": [
+        "Speech bubble: 'Dann nehme ich euch zehn.' Hamilkar, nach Polybios 1.85"
+      ],
+      "sources": [
+        {
+          "element": "zehn: From the ring to Hamilcar's camp in the west",
+          "tag": "fact",
+          "facts": [
+            "polybius-ten-men-at-the-saw"
+          ]
+        },
+        {
+          "element": "hamilkar: Before his camp",
+          "tag": "fact",
+          "facts": [
+            "polybius-ten-men-at-the-saw"
+          ]
+        },
+        {
+          "element": "lager: Behind him",
+          "tag": "fact",
+          "facts": [
+            "polybius-ten-men-at-the-saw"
+          ]
+        },
+        {
+          "element": "ring: Round the ridge",
+          "tag": "fact",
+          "facts": [
+            "polybius-ten-men-at-the-saw"
+          ]
+        },
+        {
+          "element": "The ridge",
+          "tag": "invented",
+          "why": "Polybius says the place was named after its shape, not where it lay"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "saege-ende",
+      "made_from": "d57f26345d28",
+      "stage": "carthage",
+      "camera": {
+        "start": "Scene 11. A jagged ridge, 12 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The men inside stir and run for the palisade. Elephants step out all round it, a closed ring. The light goes. The jagged ridge stays, and its name.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "elefanten",
+          "element": "elephant",
+          "side": "carthage",
+          "count": 7,
+          "do": [
+            "move"
+          ],
+          "where": "A ring round the palisade",
+          "facts": [
+            "polybius-ten-men-at-the-saw"
+          ]
+        },
+        {
+          "id": "aufstand",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "move",
+            "fade"
+          ],
+          "where": "Inside, towards the palisade",
+          "facts": [
+            "polybius-ten-men-at-the-saw"
+          ]
+        },
+        {
+          "id": "fuss",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Behind the elephants",
+          "facts": [
+            "polybius-ten-men-at-the-saw"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "nightfall",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "The killing is not shown: the light goes while the ring closes"
+      ],
+      "words": [
+        "Label: 'Die Säge'",
+        "Card with source: 'Mehr als 40.000 Tote. Vielleicht zu hoch.' Polybios 1.85, Hoyos"
+      ],
+      "sound": "Drums, then nothing",
+      "sources": [
+        {
+          "element": "elefanten: A ring round the palisade",
+          "tag": "fact",
+          "facts": [
+            "polybius-ten-men-at-the-saw"
+          ]
+        },
+        {
+          "element": "aufstand: Inside, towards the palisade",
+          "tag": "fact",
+          "facts": [
+            "polybius-ten-men-at-the-saw"
+          ]
+        },
+        {
+          "element": "fuss: Behind the elephants",
+          "tag": "fact",
+          "facts": [
+            "polybius-ten-men-at-the-saw"
+          ]
+        },
+        {
+          "element": "The ridge",
+          "tag": "invented",
+          "why": "Polybius says the place was named after its shape, not where it lay"
+        },
+        {
+          "element": "The number may be too high",
+          "tag": "fact",
+          "facts": [
+            "hoyos-forty-thousand-at-the-saw"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "saege-sieg",
+      "made_from": "b7e0b9179c1f",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 12. View A, as in scene 2",
+        "end": "The same: the camera stands still",
+        "why": "The same view for the third time"
+      },
+      "happens": "The wide map again. Round Carthage the land turns green, town by town, back to the old border. Only Sardinia stays grey.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "libyen",
+          "element": "realm.plate",
+          "side": "carthage",
+          "do": [
+            "grow"
+          ],
+          "where": "From Carthage outwards",
+          "facts": [
+            "carthage-masters-libya-again"
+          ]
+        },
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [
+            "move"
+          ],
+          "where": "Before Carthage",
+          "facts": [
+            "polybius-hamilcar-and-hanno-reconciled"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: land that spreads from a place"
+      ],
+      "words": [
+        "Label: '3 Jahre und 4 Monate'"
+      ],
+      "sources": [
+        {
+          "element": "libyen: From Carthage outwards",
+          "tag": "fact",
+          "facts": [
+            "carthage-masters-libya-again"
+          ]
+        },
+        {
+          "element": "hamilkar: Before Carthage",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-and-hanno-reconciled"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "raub-rom",
+      "made_from": "9fbd77490fa6",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 12. View A, as in scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Ships gather before Carthage and turn towards Sardinia. From Rome a dashed line grows, first to the island, then on to Carthage. The ships stop.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "flotte",
+          "element": "ship",
+          "side": "carthage",
+          "count": 2,
+          "do": [
+            "move"
+          ],
+          "where": "Before Carthage, bows to the north-west",
+          "facts": [
+            "sardinia-given-up"
+          ]
+        },
+        {
+          "id": "drohung",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Rome over Sardinia to Carthage",
+          "facts": [
+            "sardinia-given-up"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Label on the plan: 'Krieg gegen Karthago'"
+      ],
+      "sources": [
+        {
+          "element": "flotte: Before Carthage, bows to the north-west",
+          "tag": "fact",
+          "facts": [
+            "sardinia-given-up"
+          ]
+        },
+        {
+          "element": "drohung: From Rome over Sardinia to Carthage",
+          "tag": "fact",
+          "facts": [
+            "sardinia-given-up"
+          ]
+        },
+        {
+          "element": "The way of the Roman fleet",
+          "tag": "invented",
+          "why": "No fleet sailed; the line is a threat"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "raub-opfer",
+      "made_from": "d914f251df85",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 12. View A, as in scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Sardinia turns red without a fight. The green ships go back into harbour. One number stands over the sea.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "sardinien",
+          "element": "realm.plate",
+          "side": "rome",
+          "do": [
+            "appear",
+            "grow"
+          ],
+          "where": "The island",
+          "facts": [
+            "sardinia-given-up"
+          ]
+        },
+        {
+          "id": "rom",
+          "element": "ship",
+          "side": "rome",
+          "count": 2,
+          "do": [
+            "land"
+          ],
+          "where": "On its east coast",
+          "facts": [
+            "sardinia-given-up"
+          ]
+        },
+        {
+          "id": "zahl",
+          "element": "sign.number",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the sea",
+          "facts": [
+            "sardinia-given-up"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: coins"
+      ],
+      "words": [
+        "Big number: '1.200 Talente Silber'"
+      ],
+      "sources": [
+        {
+          "element": "sardinien: The island",
+          "tag": "fact",
+          "facts": [
+            "sardinia-given-up"
+          ]
+        },
+        {
+          "element": "rom: On its east coast",
+          "tag": "fact",
+          "facts": [
+            "sardinia-given-up"
+          ]
+        },
+        {
+          "element": "zahl: Over the sea",
+          "tag": "fact",
+          "facts": [
+            "sardinia-given-up"
+          ]
+        },
+        {
+          "element": "The most important cause, says Polybius",
+          "tag": "fact",
+          "facts": [
+            "polybius-three-causes"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "raub-vater",
+      "made_from": "e30023e89e83",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 12. View A, as in scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Evening light. Hamilcar's banner outside Carthage. Behind him the two red islands. He turns, and a dashed line runs from him westwards out of the picture.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [
+            "move"
+          ],
+          "where": "South-west of Carthage",
+          "facts": [
+            "livy-hamilcar-galled-by-sicily-and-sardinia"
+          ]
+        },
+        {
+          "id": "plan",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "Along the coast to the west",
+          "facts": [
+            "hamilcar-made-iberians-subjects"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Name of the land: 'Sizilien'",
+        "Name of the land: 'Sardinien'",
+        "Label on the plan: 'Nach Spanien'"
+      ],
+      "sources": [
+        {
+          "element": "hamilkar: South-west of Carthage",
+          "tag": "fact",
+          "facts": [
+            "livy-hamilcar-galled-by-sicily-and-sardinia"
+          ]
+        },
+        {
+          "element": "plan: Along the coast to the west",
+          "tag": "fact",
+          "facts": [
+            "hamilcar-made-iberians-subjects"
+          ]
+        },
+        {
+          "element": "Sicily given up too soon, Sardinia taken by fraud: his view",
+          "tag": "fact",
+          "facts": [
+            "livy-hamilcar-galled-by-sicily-and-sardinia"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "schwur-opfer",
+      "made_from": "c38229e5b765",
+      "stage": "drawn",
+      "camera": {
+        "start": "Scene 13. The altar and the king's hall, as in scene 1",
+        "end": "The same: the camera stands still",
+        "why": "The viewer comes back to the first picture and now knows what the father has lost"
+      },
+      "happens": "The altar from the beginning. This time we see all of it: priests and officers step back one by one, until two figures are left before the fire.",
+      "layers": [
+        "drawn picture"
+      ],
+      "units": [
+        "Hamilcar",
+        "Hannibal, nine years old",
+        "Priests and officers, stepping back",
+        "The victim, alive"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "The same light as in the opening, so that everybody knows the place again."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: drawn scenes: the studio has no scene type for them yet",
+        "Cannot be drawn yet: Hamilcar and the nine-year-old boy as drawn figures"
+      ],
+      "words": [],
+      "sound": "Fire, steps",
+      "sources": [
+        {
+          "element": "The others are sent back a little",
+          "tag": "fact",
+          "facts": [
+            "oath-at-the-altar"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "schwur-hand",
+      "made_from": "7a81be4d7a82",
+      "stage": "drawn",
+      "camera": {
+        "start": "Scene 13. The altar and the king's hall, as in scene 1",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The father bends down, a question; the boy's face, all eagerness. Then the same picture as in the opening, exactly: the large hand, the small one, the animal.",
+      "layers": [
+        "drawn picture"
+      ],
+      "units": [
+        "The father's hand round the boy's",
+        "The boy's hand on the animal"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "As before."
+      },
+      "effects": [
+        "Weather: clear",
+        "Three seconds without a voice on the hands",
+        "Cannot be drawn yet: drawn scenes: the studio has no scene type for them yet"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "The question, the begging, the right hand, the oath",
+          "tag": "fact",
+          "facts": [
+            "oath-at-the-altar"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "schwur-zeuge",
+      "made_from": "a0c7e4ec4907",
+      "stage": "drawn",
+      "camera": {
+        "start": "Scene 13. The altar and the king's hall, as in scene 1",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The fire is a lamp again. The old man holds out his open hand, as if something lay in it. The king leans forward.",
+      "layers": [
+        "drawn picture"
+      ],
+      "units": [
+        "The old Hannibal, now from the front",
+        "King Antiochos, leaning forward"
+      ],
+      "time": {
+        "light": "night",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; lamplight sets the frame apart from the map."
+      },
+      "effects": [
+        "Weather: indoors",
+        "Cannot be drawn yet: drawn scenes: the studio has no scene type for them yet"
+      ],
+      "words": [],
+      "sources": [
+        {
+          "element": "Told to Antiochos, who believes him",
+          "tag": "fact",
+          "facts": [
+            "oath-at-the-altar",
+            "livy-hannibal-tells-the-king-of-his-oath"
+          ]
+        },
+        {
+          "element": "Hall, clothes, throne, everybody's looks",
+          "tag": "invented",
+          "why": "No source describes them; the exile's face stays hidden until he is named"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "spanien-reich",
+      "made_from": "304e76bb8d7f",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 14. View C, 1,640 km wide: from the Pillars of Hercules to Carthage",
+        "end": "The same: the camera stands still",
+        "why": "One view for the rest of the episode, from Gibraltar to Carthage"
+      },
+      "happens": "A new map: Spain. Hamilcar's column comes in at the Pillars of Hercules and moves east. Behind it the south turns green. The harbours stay empty.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [
+            "move"
+          ],
+          "where": "From the Pillars eastwards",
+          "facts": [
+            "polybius-hamilcar-crosses-with-his-son"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Behind him",
+          "facts": [
+            "hamilcar-made-iberians-subjects"
+          ]
+        },
+        {
+          "id": "spanien",
+          "element": "realm.plate",
+          "side": "carthage",
+          "do": [
+            "grow"
+          ],
+          "where": "From the south coast inland",
+          "facts": [
+            "hamilcar-made-iberians-subjects"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: land that spreads behind an army"
+      ],
+      "words": [
+        "Date plate: '237 v. Chr.'",
+        "Label: 'Säulen des Herkules'"
+      ],
+      "sources": [
+        {
+          "element": "hamilkar: From the Pillars eastwards",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-crosses-with-his-son"
+          ]
+        },
+        {
+          "element": "heer: Behind him",
+          "tag": "fact",
+          "facts": [
+            "hamilcar-made-iberians-subjects"
+          ]
+        },
+        {
+          "element": "spanien: From the south coast inland",
+          "tag": "fact",
+          "facts": [
+            "hamilcar-made-iberians-subjects"
+          ]
+        },
+        {
+          "element": "No fleet, so perhaps no plan against Italy",
+          "tag": "fact",
+          "facts": [
+            "hoyos-no-barcid-war-plan"
+          ]
+        },
+        {
+          "element": "How far the green reaches",
+          "tag": "assumed",
+          "why": "The studio's border for Spain is that of 218; Hamilcar held less"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "spanien-falle",
+      "made_from": "4c4b0429bfa9",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 14. View C, 1,640 km wide: from the Pillars of Hercules to Carthage",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Winter light. A thin green ring round a town, most of the army has gone to the coast. A blue army comes as a friend, right up to the ring. Then it attacks.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [],
+          "where": "Before the town, in the uplands of the south-east",
+          "facts": [
+            "hoyos-hamilcar-drowns-saving-his-sons"
+          ]
+        },
+        {
+          "id": "iberer",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "From the north-east",
+          "facts": [
+            "hoyos-hamilcar-drowns-saving-his-sons"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening, winter",
+        "sure": "assumed",
+        "why": "Hoyos puts it in December or January (hoyos-hamilcar-died-in-winter); no source gives the hour."
+      },
+      "effects": [
+        "Weather: cold, clear",
+        "Cannot be drawn yet: the Iberians have no colour of their own; the sketch shows them in the Gauls' blue"
+      ],
+      "words": [
+        "Date plate: 'Winter 229 / 228'"
+      ],
+      "sources": [
+        {
+          "element": "hamilkar: Before the town, in the uplands of the south-east",
+          "tag": "fact",
+          "facts": [
+            "hoyos-hamilcar-drowns-saving-his-sons"
+          ]
+        },
+        {
+          "element": "iberer: From the north-east",
+          "tag": "fact",
+          "facts": [
+            "hoyos-hamilcar-drowns-saving-his-sons"
+          ]
+        },
+        {
+          "element": "The season",
+          "tag": "fact",
+          "facts": [
+            "hoyos-hamilcar-died-in-winter"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "spanien-fluss",
+      "made_from": "79f8a6f98d13",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 14. View C, 1,640 km wide: from the Pillars of Hercules to Carthage",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Two ways part. A handful of men goes south, unseen. Hamilcar's banner goes west and pulls the blue army after it. At a river the banner stops, tilts and is gone.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hamilkar",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hamilcar",
+          "do": [
+            "move",
+            "fade"
+          ],
+          "where": "West to the river",
+          "facts": [
+            "hoyos-hamilcar-drowns-saving-his-sons"
+          ]
+        },
+        {
+          "id": "soehne",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "South, to the coast",
+          "facts": [
+            "hoyos-hamilcar-drowns-saving-his-sons"
+          ]
+        },
+        {
+          "id": "iberer",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "Behind Hamilcar",
+          "facts": [
+            "hoyos-hamilcar-drowns-saving-his-sons"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening, winter",
+        "sure": "assumed",
+        "why": "As before."
+      },
+      "effects": [
+        "Weather: cold; the river in flood (hoyos-hamilcar-drowns-saving-his-sons)",
+        "Three seconds without a voice after the banner is gone",
+        "Cannot be drawn yet: a river in flood"
+      ],
+      "words": [
+        "Label: 'Die Söhne'"
+      ],
+      "sound": "Water",
+      "sources": [
+        {
+          "element": "hamilkar: West to the river",
+          "tag": "fact",
+          "facts": [
+            "hoyos-hamilcar-drowns-saving-his-sons"
+          ]
+        },
+        {
+          "element": "soehne: South, to the coast",
+          "tag": "fact",
+          "facts": [
+            "hoyos-hamilcar-drowns-saving-his-sons"
+          ]
+        },
+        {
+          "element": "iberer: Behind Hamilcar",
+          "tag": "fact",
+          "facts": [
+            "hoyos-hamilcar-drowns-saving-his-sons"
+          ]
+        },
+        {
+          "element": "Both ways",
+          "tag": "invented",
+          "why": "Only 'another road' and 'a wide river' are given"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "spanien-polybius",
+      "made_from": "059ded4b15cd",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 14. View C, 1,640 km wide: from the Pillars of Hercules to Carthage",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The army stands without a banner. A card tells the other version. Nothing else moves but the men coming together.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Where the banner was",
+          "facts": [
+            "polybius-hamilcar-dies-fighting"
+          ]
+        },
+        {
+          "id": "karte",
+          "element": "sign.source",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the land at the right",
+          "facts": [
+            "polybius-hamilcar-dies-fighting"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening, winter",
+        "sure": "assumed",
+        "why": "As before."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Card with source: 'Er fiel mitten in der Schlacht.' Polybios 2.1"
+      ],
+      "sources": [
+        {
+          "element": "heer: Where the banner was",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-dies-fighting"
+          ]
+        },
+        {
+          "element": "karte: Over the land at the right",
+          "tag": "fact",
+          "facts": [
+            "polybius-hamilcar-dies-fighting"
+          ]
+        },
+        {
+          "element": "Two versions",
+          "tag": "fact",
+          "facts": [
+            "hamilcars-death-disputed"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ebro-schwager",
+      "made_from": "de73a197aa0b",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 14. View C, 1,640 km wide: from the Pillars of Hercules to Carthage",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "A new banner. Small blue groups come to it from all sides, stop, and stay. On the coast a city rises on its hills.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hasdrubal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hasdrubal-the-fair",
+          "do": [
+            "appear"
+          ],
+          "where": "In the south-east",
+          "facts": [
+            "livy-hasdrubal-wins-by-friendship"
+          ]
+        },
+        {
+          "id": "haeuptlinge",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move"
+          ],
+          "where": "From north and west to him",
+          "facts": [
+            "livy-hasdrubal-wins-by-friendship"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a banner with his portrait or letter"
+      ],
+      "words": [
+        "Card for a new person: 'Hasdrubal', then 'Hamilkars Schwiegersohn'",
+        "Date plate: 'Um 227 v. Chr.'",
+        "City name: 'Neukarthago'"
+      ],
+      "sources": [
+        {
+          "element": "hasdrubal: In the south-east",
+          "tag": "fact",
+          "facts": [
+            "livy-hasdrubal-wins-by-friendship"
+          ]
+        },
+        {
+          "element": "haeuptlinge: From north and west to him",
+          "tag": "fact",
+          "facts": [
+            "livy-hasdrubal-wins-by-friendship"
+          ]
+        },
+        {
+          "element": "The city appears",
+          "tag": "fact",
+          "facts": [
+            "hoyos-new-carthage-founded"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ebro-vertrag",
+      "made_from": "059672256e58",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 14. View C, 1,640 km wide: from the Pillars of Hercules to Carthage",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "A Roman ship lands at New Carthage. A worry stands over it. Then the river Ebro lights up from its mouth inland: up to here and no further.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "gesandte",
+          "element": "ship",
+          "side": "rome",
+          "count": 1,
+          "do": [
+            "land"
+          ],
+          "where": "At New Carthage",
+          "facts": [
+            "ebro-treaty-polybius"
+          ]
+        },
+        {
+          "id": "sorge",
+          "element": "sign.thought",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the ship",
+          "facts": [
+            "polybius-new-carthage-worries-rome"
+          ]
+        },
+        {
+          "id": "hasdrubal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hasdrubal-the-fair",
+          "do": [],
+          "where": "Beside the city",
+          "facts": [
+            "ebro-treaty-polybius"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The river glows along its course"
+      ],
+      "words": [
+        "Thought cloud: 'Und wenn die Kelten angreifen?' Rom, nach Polybios 2.13",
+        "Name: 'Ebro'"
+      ],
+      "sources": [
+        {
+          "element": "gesandte: At New Carthage",
+          "tag": "fact",
+          "facts": [
+            "ebro-treaty-polybius"
+          ]
+        },
+        {
+          "element": "sorge: Over the ship",
+          "tag": "fact",
+          "facts": [
+            "polybius-new-carthage-worries-rome"
+          ]
+        },
+        {
+          "element": "hasdrubal: Beside the city",
+          "tag": "fact",
+          "facts": [
+            "ebro-treaty-polybius"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ebro-hanno",
+      "made_from": "34b699772693",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 14. View C, 1,640 km wide: from the Pillars of Hercules to Carthage",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Carthage grows large at the right edge. A warning hangs over it. Then one small ship leaves the harbour for Spain, with a light on board.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiff",
+          "element": "ship",
+          "side": "carthage",
+          "count": 1,
+          "do": [
+            "move"
+          ],
+          "where": "From Carthage westwards",
+          "facts": [
+            "livy-hanno-against-the-young-hannibal"
+          ]
+        },
+        {
+          "id": "hanno",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over Carthage",
+          "facts": [
+            "livy-hanno-against-the-young-hannibal"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a light on a ship"
+      ],
+      "words": [
+        "Speech bubble: 'Aus diesem kleinen Feuer wird ein gewaltiger Brand.' Hanno, nach Livius 21.3"
+      ],
+      "sources": [
+        {
+          "element": "schiff: From Carthage westwards",
+          "tag": "fact",
+          "facts": [
+            "livy-hanno-against-the-young-hannibal"
+          ]
+        },
+        {
+          "element": "hanno: Over Carthage",
+          "tag": "fact",
+          "facts": [
+            "livy-hanno-against-the-young-hannibal"
+          ]
+        },
+        {
+          "element": "The ship",
+          "tag": "assumed",
+          "why": "Livy says that he was sent, not how"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "wahl-soldat",
+      "made_from": "1016878208c7",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 14. View C, 1,640 km wide: from the Pillars of Hercules to Carthage",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Night. The camp in Spain, small fires. A new banner comes up beside the men, and for the first time it says: Hannibal.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "appear"
+          ],
+          "where": "In the camp north of New Carthage",
+          "facts": [
+            "livy-hannibal-the-soldier"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Gathers round him",
+          "facts": [
+            "livy-hamilcar-given-back"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "livy-hannibal-the-soldier"
+        ]
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Banner: 'Hannibal'"
+      ],
+      "sound": "Fires, quiet voices",
+      "sources": [
+        {
+          "element": "hannibal: In the camp north of New Carthage",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-the-soldier"
+          ]
+        },
+        {
+          "element": "heer: Gathers round him",
+          "tag": "fact",
+          "facts": [
+            "livy-hamilcar-given-back"
+          ]
+        },
+        {
+          "element": "Where the camp stood",
+          "tag": "invented",
+          "why": "No source says"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "wahl-mord",
+      "made_from": "f361b30053e5",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 14. View C, 1,640 km wide: from the Pillars of Hercules to Carthage",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "In New Carthage a light goes out and Hasdrubal's banner with it. The army closes round the young man's banner until it stands large.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hasdrubal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hasdrubal-the-fair",
+          "do": [
+            "fade"
+          ],
+          "where": "In New Carthage",
+          "facts": [
+            "hasdrubals-murder-told-two-ways"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Before the army",
+          "facts": [
+            "army-elects-hannibal"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Closes round him",
+          "facts": [
+            "army-elects-hannibal"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Date plate: '221 v. Chr.'",
+        "Label: 'Einstimmig gewählt'"
+      ],
+      "sources": [
+        {
+          "element": "hasdrubal: In New Carthage",
+          "tag": "fact",
+          "facts": [
+            "hasdrubals-murder-told-two-ways"
+          ]
+        },
+        {
+          "element": "hannibal: Before the army",
+          "tag": "fact",
+          "facts": [
+            "army-elects-hannibal"
+          ]
+        },
+        {
+          "element": "heer: Closes round him",
+          "tag": "fact",
+          "facts": [
+            "army-elects-hannibal"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "wahl-sagunt",
+      "made_from": "12a230fcad37",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 14. View C, 1,640 km wide: from the Pillars of Hercules to Carthage",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The green fills everything south of the Ebro. One violet point is left on the coast. Hannibal's banner passes it, and keeps its distance.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "From the inland past Saguntum",
+          "facts": [
+            "livy-all-south-of-ebro-punic"
+          ]
+        },
+        {
+          "id": "spanien",
+          "element": "realm.plate",
+          "side": "carthage",
+          "do": [
+            "grow"
+          ],
+          "where": "Up to the Ebro",
+          "facts": [
+            "livy-all-south-of-ebro-punic"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "City name, large: 'Sagunt'",
+        "Name: 'Ebro'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: From the inland past Saguntum",
+          "tag": "fact",
+          "facts": [
+            "livy-all-south-of-ebro-punic"
+          ]
+        },
+        {
+          "element": "spanien: Up to the Ebro",
+          "tag": "fact",
+          "facts": [
+            "livy-all-south-of-ebro-punic"
+          ]
+        },
+        {
+          "element": "Two opinions on his plan",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-first-day-of-command",
+            "polybius-hannibal-spared-saguntum-at-first"
+          ]
+        },
+        {
+          "element": "Under Rome's protection",
+          "tag": "fact",
+          "facts": [
+            "saguntum-in-romes-faith"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "wahl-marsch",
+      "made_from": "ea1a2455c9e0",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 14. View C, 1,640 km wide: from the Pillars of Hercules to Carthage",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The column leaves New Carthage and goes straight up the coast to Saguntum. Tents go up before the walls. The last picture: the small violet city, the army before it, and beyond the sea the edge of Italy, red.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "From New Carthage to Saguntum",
+          "facts": [
+            "saguntum-besieged"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Behind him, camps before the city",
+          "facts": [
+            "saguntum-besieged"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; the last light closes the episode."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "City name: 'Sagunt'"
+      ],
+      "sound": "Steps, then only the sea",
+      "sources": [
+        {
+          "element": "hannibal: From New Carthage to Saguntum",
+          "tag": "fact",
+          "facts": [
+            "saguntum-besieged"
+          ]
+        },
+        {
+          "element": "heer: Behind him, camps before the city",
+          "tag": "fact",
+          "facts": [
+            "saguntum-besieged"
+          ]
+        },
+        {
+          "element": "Straight from New Carthage",
+          "tag": "fact",
+          "facts": [
+            "saguntum-besieged"
+          ]
+        }
+      ],
+      "changed_in": 1
+    }
+  ]
+}
