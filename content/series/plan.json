@@ -5553,6 +5553,19 @@
       ],
       "state": "open",
       "issue": 803
+    },
+    {
+      "id": "star-over-the-pass",
+      "what": "An easter egg of a few seconds in a night or summit beat that exists, such as gipfel-schnee, never a scene of its own: the real sky of 218 BC over the Col Clapier, with the Pleiades low over the mountains. It proves no date and no pass, so neither the voice nor the screen may claim one. The Alps storyboard is approved; this is for its next version. Chris on 30 Dec 2026, after the clip: more as an easter egg or short scene",
+      "episodes": [
+        "ueber-die-alpen"
+      ],
+      "facts": [
+        "pleiades-setting",
+        "pleiades-calendar-open"
+      ],
+      "state": "open",
+      "issue": 851
     }
   ],
   "research": [
