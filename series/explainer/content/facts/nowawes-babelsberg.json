@@ -1,0 +1,16 @@
+{
+  "claim": "The town of Nowawes has been called Babelsberg since 1 April 1938",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-59",
+      "words": "in die Stadtgemeinde Nowawes eingegliedert, die seit 1.4.1938 Babelsberg heißt"
+    }
+  ],
+  "when": "1 April 1938",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "3b6f216059620ba63386264dc7b84a19faaaa96ce002b33775108cb8504c6ab3"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "claim": "The name Babelsberg, given to Nowawes in 1938, is itself of Slavic origin and means about \"beaver mountain\", according to Lietz",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-59",
+      "words": "der Name Babelsberg durchaus auch slawischer Herkunft ist und so viel wie ‚Biberberg"
+    }
+  ],
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "195a6314618efaabf06fc63ba8394b61cfc7b0aa8980012583c01008776b2e43"
+  }
+}

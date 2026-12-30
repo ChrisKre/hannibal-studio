@@ -1,0 +1,19 @@
+{
+  "title": "Caesar takes Gaul as his province",
+  "facts": [
+    "suetonius-gaul-for-triumphs"
+  ],
+  "who": [
+    "caesar"
+  ],
+  "when": {
+    "date": {
+      "from": "59",
+      "to": "59",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "caesar-leaves-for-spain-in-debt"
+  ]
+}

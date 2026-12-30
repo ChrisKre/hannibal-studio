@@ -1,0 +1,24 @@
+{
+  "claim": "15 communities of the district of Weißwasser-Görlitz, among them Horka, which had been renamed Wehrkirch, spoke out clearly against getting the old name back. The Saxon authorities in Dresden ignored such views",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-62",
+      "words": "Insgesamt 15 Gemeinden des Kreises Weißwasser-Görlitz hatten sich klar gegen eine Rückbenennung und für den „neudeutschen“ Namen ausgesprochen"
+    },
+    {
+      "source": "lietz-62",
+      "words": "Kreba, Podrosche, Skerbersdorf, Stannewisch, Horka"
+    },
+    {
+      "source": "lietz-62",
+      "words": "wurde von den Dresdner Landesbehörden sogar eine Reihe gegenteiliger Auffassungen betroffener Gemeinden ignoriert"
+    }
+  ],
+  "when": "about 1947",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "d15a7527ad18b197b04fa2ec23934fc833cef08c24802fc75febf1dc28b27e1a"
+  }
+}

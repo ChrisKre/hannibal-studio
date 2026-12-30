@@ -1,0 +1,23 @@
+{
+  "claim": "Caesar writes that the people caught at the Saône were the Tigurini, the canton that within the memory of the Romans’ fathers had killed the consul Lucius Cassius and sent his army under the yoke; in the same battle they had killed Lucius Piso, grandfather of Caesar’s father-in-law, so that he avenged a private wrong as well",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-12",
+      "words": "Is pagus appellabatur Tigurinus"
+    },
+    {
+      "source": "caesar-gallic-latin-1-12",
+      "words": "patrum nostrorum memoria L. Cassium consulem interfecerat et eius exercitum sub iugum miserat"
+    },
+    {
+      "source": "caesar-gallic-latin-1-12",
+      "words": "non solum publicas, sed etiam privatas iniurias ultus est, quod eius soceri L. Pisonis avum"
+    }
+  ],
+  "status": "compared",
+  "hook": "Rome’s old disgrace, and a death in his wife’s family",
+  "compared": {
+    "hash": "89872139b421bebd03d1d763d1c3c8d3173de7ff7a48ea520ed8aae5fbd84ce6"
+  }
+}

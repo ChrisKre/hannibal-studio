@@ -1,0 +1,22 @@
+{
+  "claim": "Plutarch says it was not Caesar himself who crushed the Tigurini at the Saône, but Labienus, sent by him",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "plutarch-caesar-greek-18",
+      "words": "Τιγυρίνους μὲν οὐκ αὐτός, ἀλλὰ Λαβιηνὸς πεμφθεὶς ὑπʼ αὐτοῦ περὶ τὸν Ἄραρα ποταμὸν συνέτριψεν"
+    },
+    {
+      "source": "plutarch-caesar-perrin-18",
+      "words": "not by Caesar himself, but by Labienus, his deputy"
+    }
+  ],
+  "status": "compared",
+  "hook": "Who won at the Saône? Caesar says: I did",
+  "disputed_by": [
+    "saone-attack-on-the-last-quarter"
+  ],
+  "compared": {
+    "hash": "413ac63a52c37b7e430e4f65aa677b2e470c6254705b185176dd321e695f3843"
+  }
+}

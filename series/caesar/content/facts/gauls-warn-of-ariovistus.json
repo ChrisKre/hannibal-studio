@@ -1,0 +1,27 @@
+{
+  "claim": "Caesar writes that after the war leading men from almost all Gaul came to congratulate him, and later threw themselves at his feet in tears; Diviciacus told him that Ariovistus, king of the Germans, had taken a third of the land of the Sequani, and that if Caesar did not help, all the Gauls would have to do what the Helvetii had done and leave their homes",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-30",
+      "words": "totius fere Galliae legati, principes civitatum, ad Caesarem gratulatum convenerunt"
+    },
+    {
+      "source": "caesar-gallic-latin-1-31",
+      "words": "omnes flentes Caesari ad pedes proiecerunt"
+    },
+    {
+      "source": "caesar-gallic-latin-1-31",
+      "words": "Ariovistus, rex Germanorum, in eorum finibus consedisset tertiamque partem agri Sequani"
+    },
+    {
+      "source": "caesar-gallic-latin-1-31",
+      "words": "omnibus Gallis idem esse faciendum quod Helvetii fecerint, ut domo emigrent"
+    }
+  ],
+  "status": "compared",
+  "hook": "The next people on the road could be all of Gaul",
+  "compared": {
+    "hash": "c31d711fbd5f120e63391ab4eb8177936b47ea4e108856af6591d6a6bae9e28e"
+  }
+}

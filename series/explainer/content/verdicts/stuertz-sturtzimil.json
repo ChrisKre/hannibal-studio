@@ -1,0 +1,8 @@
+{
+  "fact": "stuertz-sturtzimil",
+  "hash": "7b685ea4147c9933b8a10a4b622bf8ba4bbe86b8ff1da31bdca56cb2ac62acdc",
+  "verdict": "supported",
+  "reason": "Section [3] calls Emil Stürtz \"einer der eifrigsten Verfechter der Umbenennungen\" and reports, citing Klee, that he previously bore the name Sturtzimil.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

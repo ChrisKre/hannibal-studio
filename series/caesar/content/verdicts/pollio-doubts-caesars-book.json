@@ -1,0 +1,8 @@
+{
+  "fact": "pollio-doubts-caesars-book",
+  "hash": "46685d9ecee06a421d3ff1a14e2fc648cf5d8ba4837a668119ae8f1048e14035",
+  "verdict": "supported",
+  "reason": "Suetonius 56 [4]: Pollio thought them composed 'parum diligenter parumque integra ueritate', since Caesar rashly believed accounts of what others did and gave his own deeds wrongly, on purpose or through a lapse of memory.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

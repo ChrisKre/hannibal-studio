@@ -1,0 +1,24 @@
+{
+  "title": "Caesar turns to Bibracte, and the Helvetii follow",
+  "facts": [
+    "two-days-of-bread-left",
+    "helvetii-turn-and-follow"
+  ],
+  "who": [
+    "caesar",
+    "helvetii"
+  ],
+  "when": {
+    "date": {
+      "from": "58",
+      "to": "58",
+      "sure": "guessed"
+    },
+    "from": [
+      "meeting-day-at-the-rhone"
+    ]
+  },
+  "after": [
+    "the-lost-morning"
+  ]
+}

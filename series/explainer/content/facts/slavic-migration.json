@@ -1,0 +1,16 @@
+{
+  "claim": "Wenzel dates the Slavic migration to the second half of the first millennium after Christ",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "wenzel-quezici-406",
+      "words": "während der slawischen Migration in der zweiten Hälfte des 1. Jahrtausends n.Chr."
+    }
+  ],
+  "when": "second half of the first millennium",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "95c53f485049f9a4227483ed6293e375ec01296183b2f7f8ad5f9609fba6b51d"
+  }
+}

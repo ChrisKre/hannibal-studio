@@ -1,0 +1,8 @@
+{
+  "fact": "caesar-368000-on-the-lists",
+  "hash": "41d1fc9d18681ae536f5908e5b5b2f8f48d27a044c8ebc33fce4dfe72e0ce282",
+  "verdict": "supported",
+  "reason": "1.29 [1] gives lists in Greek letters found in the Helvetian camp, a count by name of those who had left home and could bear arms, and separately children, old men and women; [2] gives about 92,000 able to bear arms and [3] a total of about 368,000.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

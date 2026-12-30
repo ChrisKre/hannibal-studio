@@ -1,0 +1,23 @@
+{
+  "claim": "Caesar writes that his cavalry, about four thousand, followed the enemy’s rear too eagerly, and that five hundred horsemen of the Helvetii drove them back",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-15",
+      "words": "ad numerum quattuor milium"
+    },
+    {
+      "source": "caesar-gallic-latin-1-15",
+      "words": "cupidius novissimum agmen insecuti"
+    },
+    {
+      "source": "caesar-gallic-latin-1-15",
+      "words": "quingentis equitibus tantam multitudinem equitum propulerant"
+    }
+  ],
+  "status": "compared",
+  "hook": "Eight to one, and the one wins",
+  "compared": {
+    "hash": "5b5fd60f047bb6b48715d4272e71d879fdead55cc24893da3fa621263ba4c4b5"
+  }
+}

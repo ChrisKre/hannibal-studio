@@ -1,0 +1,8 @@
+{
+  "fact": "flour-for-three-months",
+  "hash": "864504fcc12b3cb6e9c4942631d0573051007a502ef0a116ae97f81204fa6b65",
+  "verdict": "supported",
+  "reason": "1.5 [3]: 'trium mensum molita cibaria sibi quemque domo efferre iubent'. The hook only spells out that the supply was limited.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

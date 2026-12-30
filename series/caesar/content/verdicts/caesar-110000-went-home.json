@@ -1,0 +1,8 @@
+{
+  "fact": "caesar-110000-went-home",
+  "hash": "d5b52728fef18d5ee719f6f155a83f5604c6da28ac8a64b4b3d466ec25f2dea4",
+  "verdict": "supported",
+  "reason": "1.29 [3]: a count of those who returned home, held as Caesar had ordered, found 110,000. The same section gives the total of 368,000 and draws no difference.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

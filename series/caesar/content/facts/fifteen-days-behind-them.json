@@ -1,0 +1,23 @@
+{
+  "claim": "For about fifteen days the Romans marched behind the Helvetii, with no more than five or six miles between the enemy’s rear and the Roman van, and Caesar kept his men from battle",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-15",
+      "words": "Ita dies circiter XV iter fecerunt"
+    },
+    {
+      "source": "caesar-gallic-latin-1-15",
+      "words": "non amplius quinis aut senis milibus passuum interesset"
+    },
+    {
+      "source": "caesar-gallic-latin-1-15",
+      "words": "Caesar suos a proelio continebat"
+    }
+  ],
+  "status": "compared",
+  "hook": "Two columns, fifteen days, never more than six miles apart",
+  "compared": {
+    "hash": "8bed174919b363e0000b64c32b6de45c4a45675c62d81580e14879ce5a0a701a"
+  }
+}

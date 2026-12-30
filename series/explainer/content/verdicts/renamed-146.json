@@ -1,0 +1,8 @@
+{
+  "fact": "renamed-146",
+  "hash": "c447b80d3419035a732020af52ee8a3b1d6572ae054e0afd048f88df61c6eb7d",
+  "verdict": "supported",
+  "reason": "Section [2] gives 146 ideologically motivated changes between 1936 and 1939; the table in [3] gives 79, 54, 9, 4 and 0 by the borders before 1952, which add up to 146.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

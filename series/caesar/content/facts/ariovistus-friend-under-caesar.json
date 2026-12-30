@@ -1,0 +1,15 @@
+{
+  "claim": "In Caesar’s own consulship the senate had given Ariovistus the titles of king and friend",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-35",
+      "words": "cum in consulatu suo rex atque amicus a senatu appellatus esset"
+    }
+  ],
+  "status": "compared",
+  "hook": "The new enemy is an official friend of Rome, since the year Caesar was consul",
+  "compared": {
+    "hash": "c1e53bc5293290fbf3c3e07453c629e5e4be6627e1871f4c0758bef5cc5d9c5c"
+  }
+}

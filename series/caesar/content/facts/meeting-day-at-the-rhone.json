@@ -1,0 +1,23 @@
+{
+  "claim": "The Helvetii set a day on which all were to gather on the bank of the Rhône, by the Roman calendar the fifth day before the Kalends of April, 28 March, in the consulship of Piso and Gabinius (58 BC)",
+  "kind": "date",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-6",
+      "words": "diem dicunt, qua die ad ripam Rhodani omnes conveniant"
+    },
+    {
+      "source": "caesar-gallic-latin-1-6",
+      "words": "a. d. V. Kal. Apr. L. Pisone, A. Gabinio consulibus"
+    },
+    {
+      "source": "caesar-gallic-mcdevitte-1-6",
+      "words": "28th of March"
+    }
+  ],
+  "status": "compared",
+  "hook": "A whole people has one appointment",
+  "compared": {
+    "hash": "296fa9a80a66ac1277d226753d1340f43b188a0215082fc53c79fe224f49428f"
+  }
+}

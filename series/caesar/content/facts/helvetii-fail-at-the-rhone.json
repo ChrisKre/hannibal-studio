@@ -1,0 +1,27 @@
+{
+  "claim": "On the appointed day Caesar refused the envoys; the Helvetii then tried to cross the Rhône with boats tied together, many rafts and by the fords, sometimes by day and more often by night, were driven back by the works, the soldiers and their missiles, and gave up",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-8",
+      "words": "negat se more et exemplo populi Romani posse iter ulli per provinciam dare"
+    },
+    {
+      "source": "caesar-gallic-latin-1-8",
+      "words": "navibus iunctis ratibusque compluribus factis, alii vadis Rhodani"
+    },
+    {
+      "source": "caesar-gallic-latin-1-8",
+      "words": "non numquam interdiu, saepius noctu"
+    },
+    {
+      "source": "caesar-gallic-latin-1-8",
+      "words": "operis munitione et militum concursu et telis repulsi, hoc conatu destiterunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "They try it at night, on rafts",
+  "compared": {
+    "hash": "2258a540bbf6fc45cee4515efc59f103ce7e236ba0337c38fb2657cfaf4368e6"
+  }
+}

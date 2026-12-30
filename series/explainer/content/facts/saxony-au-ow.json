@@ -1,0 +1,16 @@
+{
+  "claim": "In Saxony 208 listed places end in -au and 44 in -ow",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "ortsnamen-gezaehlt",
+      "words": "Saxony: 44 places end in -ow, 208 in -au"
+    }
+  ],
+  "when": "today",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "80bd225ce18dd91e79b280f3350b163ec3d3459e312f81df0b5f5613a0100ef2"
+  }
+}

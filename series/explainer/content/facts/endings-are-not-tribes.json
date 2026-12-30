@@ -1,0 +1,14 @@
+{
+  "claim": "The older ethnic reading, -ingen for Alemannic and -heim for Old Frankish areas, is rejected by research today",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "atlas-ortsnamen-8"
+    }
+  ],
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "dc667f8f0906c4eaab26950b47920e3c51d8e9a6e49be4d4d43e843ed5681403"
+  }
+}

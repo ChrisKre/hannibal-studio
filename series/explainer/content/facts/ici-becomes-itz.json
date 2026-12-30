@@ -1,0 +1,20 @@
+{
+  "claim": "The place Böhlitz near Wurzen, written Buliz in 1222, goes back to Old Sorbian *Bulici in Wenzel's reading: an -ici that is -itz today",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "wenzel-quezici-398",
+      "words": "Böhlitz, nö. Wurzen, 1222 Wernerus de Buliz"
+    },
+    {
+      "source": "wenzel-quezici-398",
+      "words": "dürfte allein aso. *Bulici zutreffen"
+    }
+  ],
+  "when": "1378 to today",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "8e03fc636216aab2597d303d954608d284024c644d6f61134cfa4d7de7f928c3"
+  }
+}

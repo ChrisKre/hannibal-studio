@@ -1,0 +1,24 @@
+{
+  "claim": "Lietz prints \"Zeestrow\" among the names from Osthavelland. In today's list of places in Brandenburg there is a Zeestow but no Zeestrow. Whether a misprint for Zeestow lies behind it is not settled by these texts",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "lietz-74",
+      "words": "Zeestrow"
+    },
+    {
+      "source": "ortsnamen-gezaehlt",
+      "words": "Zeestow (12.96 east, 52.57 north)"
+    },
+    {
+      "source": "ortsnamen-gezaehlt",
+      "words": "No entry is named Karpzow alone, Zeestrow"
+    }
+  ],
+  "when": "1937 and today",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "b0d001cb68adfa0c2c604a47cd65d67383cc1b9ea48f8f2aad515009ef5093d9"
+  }
+}

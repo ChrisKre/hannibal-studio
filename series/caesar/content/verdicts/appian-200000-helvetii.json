@@ -1,0 +1,8 @@
+{
+  "fact": "appian-200000-helvetii",
+  "hash": "acf0d403e44b55f37950c9412ed75ce5ea03a53a7e476d7498d561bc92a0d11c",
+  "verdict": "supported",
+  "reason": "Appian 1 gives Helvetii and Tigurini as 'ἀμφὶ τὰς εἴκοσι μυριάδας', about 200,000. That it is a third number follows from Caesar 1.29 and Plutarch 18, both in the packet though not named by this fact.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

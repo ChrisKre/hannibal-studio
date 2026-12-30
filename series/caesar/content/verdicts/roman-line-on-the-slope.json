@@ -1,0 +1,8 @@
+{
+  "fact": "roman-line-on-the-slope",
+  "hash": "c945c3a8c53ca5ab1da0b77e1105addd928094f5e0f09ae49f5123318129f92c",
+  "verdict": "supported",
+  "reason": "1.24 [2]-[4] gives the triple line of four veteran legions halfway up, the two newest legions and all auxiliaries on the ridge, the baggage in one place, and the Helvetii following with all their wagons and advancing in close order on the first line.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

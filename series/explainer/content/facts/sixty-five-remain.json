@@ -1,0 +1,20 @@
+{
+  "claim": "By 2004, 81 of the 146 decisions in the area of the later GDR had been undone. About 45 percent of the changes, 65 of 146, were still in force",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "lietz-50",
+      "words": "sind bis zum heutigen Tage 81 Entscheidungen rückgängig gemacht worden"
+    },
+    {
+      "source": "lietz-50",
+      "words": "ca. 45 % der in der NS-Zeit verfügten Änderungen bis heute in Kraft sind"
+    }
+  ],
+  "when": "as of 2004",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "1ccd31f63edaae7fda2fed43b067387bd7ead1bb4e125f56a6ec0bed685741f6"
+  }
+}

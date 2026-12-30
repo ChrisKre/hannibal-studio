@@ -1,0 +1,28 @@
+{
+  "claim": "On 8 March 1939 Robert Sommer, Regierungspräsident in Merseburg, wrote that a name must not be changed at will like an old dress. He did accept that single names could be changed on national political grounds in what he called ethnically endangered areas",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-55",
+      "words": "Schreiben an den Oberpräsidenten in Magdeburg vom 8.3.1939"
+    },
+    {
+      "source": "lietz-55",
+      "words": "der Regierungspräsident in Merseburg, Dr. Robert Sommer"
+    },
+    {
+      "source": "lietz-56",
+      "words": "daß ein Name wie ein altes Kleid je nach Belieben oder einer vorübergehenden Strömung gewechselt werden kann"
+    },
+    {
+      "source": "lietz-56",
+      "words": "wenn aus nationalpolitischen Gründen in völkisch gefährdeten Gebieten einzelne Namen von durchaus fremdartigem Klang"
+    }
+  ],
+  "when": "8 March 1939",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "7c209717d091d12aab03fc1285604786e1270a5c90ecc359933b0e3bb742fba9"
+  }
+}

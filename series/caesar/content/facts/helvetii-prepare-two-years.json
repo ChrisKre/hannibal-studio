@@ -1,0 +1,19 @@
+{
+  "claim": "The Helvetii bought up as many draught animals and wagons as they could, sowed as much grain as possible, reckoned two years enough to get ready, and fixed their departure by law for the third year",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-3",
+      "words": "iumentorum et carrorum quam maximum numerum coemere, sementes quam maximas facere"
+    },
+    {
+      "source": "caesar-gallic-latin-1-3",
+      "words": "biennium sibi satis esse duxerunt; in tertium annum profectionem lege confirmant"
+    }
+  ],
+  "status": "compared",
+  "hook": "Nobody runs away here: the departure is a law, planned years ahead",
+  "compared": {
+    "hash": "97f0b8413368bf8e17b8119ed6eaf7349e0f703172a94cf673d72bd257032a7a"
+  }
+}

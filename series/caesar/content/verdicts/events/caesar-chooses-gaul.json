@@ -1,0 +1,8 @@
+{
+  "event": "caesar-chooses-gaul",
+  "hash": "37816393bdbabb0d01e1ee413aca823c68b3aaee0c0a91e4126bda21fc2dc1c0",
+  "verdict": "supported",
+  "reason": "Suetonius 22 [1] tells the choice and grant of the Gallic provinces. The year 59 is marked as guessed and nothing in the passages contradicts it.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

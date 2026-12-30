@@ -1,0 +1,8 @@
+{
+  "kind": "person",
+  "name": "Gaius Julius Caesar",
+  "names": {
+    "caesar": "Caesar",
+    "plutarch": "Καῖσαρ"
+  }
+}

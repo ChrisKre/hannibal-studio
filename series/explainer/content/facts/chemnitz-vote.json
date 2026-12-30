@@ -1,0 +1,15 @@
+{
+  "claim": "In a vote whose count on 23 April 1990 gave 76.1 percent for the old name, the people of Karl-Marx-Stadt chose Chemnitz. The city council decided the renaming on 1 June 1990",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "chemnitz-bundesregierung"
+    }
+  ],
+  "when": "April 1990",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "0c8446a61a984af6d98525c2b95f404fd2b3bcb5fb8917b69aeff67592a2f11a"
+  }
+}
