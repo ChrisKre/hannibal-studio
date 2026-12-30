@@ -1,7 +1,8 @@
 {
   "number": 18,
   "title": "Der junge Scipio",
-  "status": "outline",
+  "status": "draft",
+  "script": "der-junge-scipio-a",
   "span": {
     "from": "211",
     "to": "210"
@@ -31,6 +32,23 @@
   ],
   "seen": {
     "outline": [
+      "goldsworthy-scipio-command-without-precedent",
+      "goldsworthy-scipio-election-strange",
+      "goldsworthy-scipios-army-in-spain",
+      "goldsworthy-scipios-name-in-spain",
+      "livy-hasdrubal-talks-his-way-out",
+      "livy-nobody-dares-take-spain",
+      "livy-rome-worries-about-its-choice",
+      "livy-scipio-alone-on-the-capitol",
+      "livy-scipio-and-the-snake",
+      "livy-scipio-honours-marcius",
+      "livy-scipio-lands-at-emporiae",
+      "livy-scipio-old-enough",
+      "polybius-scipio-calculates",
+      "polybius-scipio-elected-with-his-brother",
+      "scipio-chosen-for-spain"
+    ],
+    "script": [
       "goldsworthy-scipio-command-without-precedent",
       "goldsworthy-scipio-election-strange",
       "goldsworthy-scipios-army-in-spain",
