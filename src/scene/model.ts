@@ -12,6 +12,7 @@ import style from "../../data/block-style.json" with { type: "json" };
 import { elementOf } from "./elements.ts";
 import { groupKit, type KitLists, KITS } from "../kits/index.ts";
 import { ease, type Kit, type Told } from "../kits/kit.ts";
+import { checkPages, onPage, page as pageKit } from "../kits/pages/index.ts";
 import { type Battle, checkBattles, inBattle } from "./battle.ts";
 import { checkMen, type Men } from "./counts.ts";
 import type { LeaderStand } from "../kits/banner/index.ts";
@@ -116,15 +117,6 @@ export interface GroupKey extends Change {
   /** Set by the compiler, never in a file: the intent this key was made from (src/scene/intents.ts). A key without it is a hand key. */
   intent?: string;
 }
-export interface PaleKey extends Change {
-  /** 0: it happens. 1: it does not. */
-  strength: number;
-  why: string;
-  /** Trial: how far the page reaches round it, in km. */
-  page_km?: number;
-  /** Where the page lies, if not under the thing itself: then it stays there while the thing moves on it. */
-  page_on?: Pos;
-}
 export interface Group extends Lockable {
   id: string;
   /** What is drawn: an element of the catalogue (src/scene/elements.ts, `npm run elements`). */
@@ -154,11 +146,6 @@ export interface Group extends Lockable {
   banks?: BankKey[];
   /** For a ring of wagons: from when to when its wagons drive together; without it they stand. */
   gathers?: { from: string; to: string };
-  /**
-   * When it is not really there, but planned, feared, remembered or only told: from a key on it is drawn pale over the
-   * land, without weight or shadow (src/web/block-pale.ts). `why` says whose plan, fear, memory or tale it is.
-   */
-  pale?: PaleKey[];
   /** Hand keys. A group its intents move needs none: keys here override the compiled motion only where they are set. */
   keys: GroupKey[];
 }
@@ -627,6 +614,7 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
   checkHosts(file.groups, beats);
   checkBanks(file, beats);
   checkSigns(scene);
+  checkPages(file.pages, (w) => timeOf(w, beats), { groups: file.groups, fighting: [...file.falls.map((x) => x.group), ...file.fights.flatMap((x) => [x.a, x.b]), ...file.battles.flatMap((b) => b.units.map((u) => u.group))] });
   for (const { list, x, told, kit } of kitEntries(scene)) {
     const [from, to] = kit.times.map((k) => told.at(x[k]));
     if (to !== undefined && to <= from!) throw new Error(`${list} "${x[kit.times[0]]}": "${kit.times[1]}" comes before "${kit.times[0]}"`);
@@ -672,10 +660,8 @@ export interface Mark {
   element: string;
   side: Side;
   index: number;
-  /** How far it is not really there, 0 to 1, and how wide a page of the book opens round it, in metres. */
-  pale?: number;
-  page?: number;
-  pageOn?: Pair;
+  /** Not really there: how much of it is on a page of the book, 0 to 1, and how much still on the land (src/kits/pages/index.ts). */
+  page?: { page: number; land: number };
   x: number;
   y: number;
   alpha: number;
@@ -874,16 +860,17 @@ export function momentOf(s: Scene, t: number): Moment {
   }
 
   const marks: Mark[] = [];
+  const told: Told = { at, place: (p) => place(s.route, p, s.named) };
   for (const g of f.groups) {
     // In a battle its blocks stand in for its marks (src/scene/battle.ts).
     if (f.battles.length && inBattle(s, g.id, t)) continue;
     const now = groupAt(s, g, t);
-    let pale = 0;
-    fold(g.pale ?? [], s.beats, t, (k, u) => (pale = lerp(pale, k.strength, u)));
+    const page = f.pages.length ? onPage(f.pages, g.id, t, at, (x) => pageKit.now(x, t, told, 0)?.open ?? 0) : null;
+    if (page && page.page + page.land < 0.001) continue;
     now.forEach((m, i) => {
       const fall = f.falls.find((x) => x.group === g.id && x.mark === i);
       if (!fall || t < at(fall.at)) {
-        if (m.alpha > 0.001) marks.push({ ...(pale > 0.001 ? { pale, page: (g.pale![0]!.page_km ?? 0) * 1000, ...(g.pale![0]!.page_on ? { pageOn: place(s.route, g.pale![0]!.page_on!, s.named) } : {}) } : {}), group: g.id, element: g.element!, side: g.side!, index: i, x: m.x, y: m.y, alpha: m.alpha, falling: 0, facing: m.facing, ...(g.size ? { size: g.size } : {}), ...(g.element === "counter.hero" ? { person: g.for! } : {}) });
+        if (m.alpha > 0.001) marks.push({ ...(page?.page ? { page } : {}), group: g.id, element: g.element!, side: g.side!, index: i, x: m.x, y: m.y, alpha: m.alpha, falling: 0, facing: m.facing, ...(g.size ? { size: g.size } : {}), ...(g.element === "counter.hero" ? { person: g.for! } : {}) });
         return;
       }
       // Over the edge: from where it stood when it fell, down the lower side of the route, and gone.

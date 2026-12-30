@@ -259,7 +259,7 @@ export function stopProblems(f: Stops, c: StopsContext): string[] {
     }
     const t = beat.end - 0.1;
     if (!shownSpans(sc).some(([a, b]) => t >= a && t <= b)) continue;
-    for (const g of new Set(momentOf(sc, t).marks.filter((n) => n.alpha > 0.3).map((n) => n.group))) {
+    for (const g of new Set(momentOf(sc, t).marks.filter((n) => n.alpha > 0.3 && !n.page).map((n) => n.group))) {
       const of = sc.file.groups.find((q) => q.id === g)!;
       const has = f.stops.some((s) => s.on && "scene" in s.on && s.on.scene === name && s.on.group === g && timeOf(s.on.at, sc.beats) > beat.start - 1e-6 && timeOf(s.on.at, sc.beats) <= beat.end + 1 + 1e-6);
       if (TROOPS.test(of.element ?? "") && !has) out.push(`scene ${name}, beat ${id}: ${g} is in the picture at its end and has no stop`);

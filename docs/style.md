@@ -167,6 +167,21 @@ Decided: there is a **ladder of four lights**, and a scene's time track picks th
 
 The numbers are in `data/block-style.json`, under `lights` and `air`, once for all series. The kit for sketches takes the sun from there too, but has no shade of clouds, no weather and no lamps.
 
+## What is not really happening
+
+**A plan, a fear, a memory, a doubtful or a rival story and men who are missing stand on a page:** the land turns into scorched parchment, woods and towns into ink, and the figures on it keep the colour of their side ([decided](decisions/2026-12-30-a-page-for-what-does-not-happen.md); [how](features/effects/README.md#a-page)).
+
+![Hannibal fears a landing in Africa: a page lies round Carthage](features/effects/evidence/page.jpg)
+
+| Sign | Says |
+|---|---|
+| A page on the map | This is not happening now. The real land stays visible round it |
+| A dark veil with words | Somebody thinks this. It may stand beside a page: the thought in words, the fear as a picture |
+| A card | The film speaks to the viewer. It fills the picture |
+| A dashed line | A way somebody means to go. It needs no page |
+
+**Rules:** one page at a time; never over a whole battle; real land on at least three sides; no frame and no heading; the voice says whose plan or memory it is.
+
 ## Lettering
 
 | Use | Typeface | Size | Standing |

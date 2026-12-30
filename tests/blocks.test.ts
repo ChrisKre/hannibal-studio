@@ -389,8 +389,10 @@ function project(): string {
 
 test("Blocks in Chrome: the same second gives the same bytes twice and in two runs; what cannot be drawn is refused", { skip: !hasChrome() && "Chrome not found" }, async () => {
   const dir = project();
+  const it = JSON.parse(readFileSync(join(dir, "content", "scenes", "s.json"), "utf8")) as SceneFile;
+  writeFileSync(join(dir, "content", "scenes", "seite.json"), JSON.stringify({ ...it, groups: [...it.groups, group("g", "counter.foot", "rome", stand(-900, 0))], pages: [{ from: "eins +1", to: "zwei +4", on: [[-900, 0]], km: 0.8, groups: ["g"], why: "test" }] }));
   const still = (out: string, times: number[], name = "s", light?: string) => sceneStills(dir, name, times, { w: 640, h: 360 }, join(dir, out), light);
-  const [one, two, gold, face, no] = await Promise.all([still("one", [2, 7, 2]), still("two", [7, 2]), still("gold", [2], "s", "golden"), still("face", [2, 7, 2], "portraet"), still("no", [1], "schnee").then(() => "", (e: Error) => e.message)]);
+  const [one, two, gold, face, page, no] = await Promise.all([still("one", [2, 7, 2]), still("two", [7, 2]), still("gold", [2], "s", "golden"), still("face", [2, 7, 2], "portraet"), still("page", [0.5, 7, 0.5, 7], "seite"), still("no", [1], "schnee").then(() => "", (e: Error) => e.message)]);
   assert.equal(one[0], one[2]);
   assert.deepEqual([...one.slice(0, 2)].sort(), [...two].sort());
   assert.notEqual(one[0]!.split(" ")[1], one[1]!.split(" ")[1]);
@@ -399,6 +401,9 @@ test("Blocks in Chrome: the same second gives the same bytes twice and in two ru
   assert.match(one[0]!, /^s-blocks-2s000\.png /);
   assert.match(no, /blocks draw no snow yet/);
   assert.equal(face[0], face[2], "the portrait: the same second drawn twice");
+  assert.deepEqual(page.slice(0, 2), page.slice(2), "a page leaves nothing behind");
+  assert.equal(page[0]!.split(" ")[1], (await still("bare", [0.5]))[0]!.split(" ")[1], "before it opens nothing of it is seen");
+  assert.notEqual(page[1]!.split(" ")[1], one[1]!.split(" ")[1]);
 });
 
 test("Editor in Chrome: a unit is taken where it is drawn; a scene blocks cannot draw is listed with the reason", { skip: !hasChrome() && "Chrome not found" }, async () => {

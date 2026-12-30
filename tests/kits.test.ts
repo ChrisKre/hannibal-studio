@@ -31,6 +31,7 @@ const ENTRY: Record<string, object> = {
   volleys: { at: "1", shooters: "a", target: "foe", assume: "test" },
   highlights: { from: "1", to: "5", points: [[0, 0], [10, 20]], why: "test" },
   weather: { kind: "rain", from: "1", to: "10", assume: "test" },
+  pages: { from: "1", to: "9", on: [[0, 0], [10, 20]], km: 1, groups: ["a"], why: "test" },
 };
 
 test("Collection: every folder is in the list, with a picture, and no two share a list", () => {

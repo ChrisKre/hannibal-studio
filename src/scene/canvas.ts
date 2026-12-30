@@ -36,6 +36,7 @@ const HEIGHT_PX = 720;
 export const NO_CANVAS: Record<string, string> = {
   volley: "it flies from one body of troops to another: its picture is docs/features/encounters/evidence/volley-slope.jpg",
   growth: "it shows what a series' own data hold (data/growth.json): its picture is a still of that series",
+  page: "it shows who stands on it: its picture is docs/features/effects/evidence/page.jpg",
   "realm.name": "the map writes no realm names: the cities carry theirs",
   "day-scroll": "the scroll is drawn from the scene's texts in a later slice",
 };

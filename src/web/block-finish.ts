@@ -7,7 +7,7 @@ import type { Troops } from "../scene/model.ts";
 import type { Hour } from "./block-light.ts";
 import { F, FINISH, NOISE } from "./block-material.ts";
 import { WEATHER_GLSL, weatherUniforms } from "./block-weather.ts";
-import { PALE_GLSL, paleUniforms } from "./block-pale.ts";
+import { PAGE_GLSL, pageUniforms } from "./block-page.ts";
 import style from "../../data/block-style.json" with { type: "json" };
 
 const GRADE = style.air.grade;
@@ -38,7 +38,7 @@ vec3 nn(vec2 q){return soft(N,q)*2.-1.;}
 float ink(vec2 q){return texelFetch(N,at(q),0).a;}
 float grit(uvec2 p){uint h=p.x*1597334677u^p.y*3812015801u;h=(h^(h>>15u))*2246822519u;h^=h>>13u;return float(h&65535u)/65535.;}
 ${WEATHER_GLSL}
-${PALE_GLSL}
+${PAGE_GLSL}
 vec3 finish(vec2 q){vec2 v=q/size;float w=max(1.,floor(lw*${F(FINISH.ink.width)}*(.7+.75*n1(q/(46.*lw)))+.5));vec2 e=vec2(w);
 float d=z(q),a=z(q+vec2(e.x,0.)),b=z(q-vec2(e.x,0.)),c=z(q+vec2(0.,e.y)),f=z(q-vec2(0.,e.y));
 float dd=(abs(a+b-2.*d)+abs(c+f-2.*d))/mpp;float E=smoothstep(2.2,6.,dd/w);
@@ -50,7 +50,7 @@ o=mix(o,vec3(.010,.008,.016),E*${F(FINISH.ink.strength)});if(wx.x+wx.y+wx.z>.001
 // Bright fire rolls off softly instead of turning white.
 o*=1.12;o=o*(1.+o*.10)/(1.+o*.66);o=pow(clamp(o,0.,1.),vec3(1./2.2));
 float L=dot(o,vec3(.3,.59,.11));o=mix(vec3(L),o,mix(${GRADE.saturation.map(F)},smoothstep(.04,.30,L)));o=mix(o*vec3(${GRADE.dark.map(F)}),o*vec3(${GRADE.light.map(F)}),smoothstep(.10,.52,L));o=mix(o,o*o*(3.-2.*o),${F(GRADE.contrast)});
-if(paleLook>0)o=paleOver(o,q,d);
+if(pageMany>0)o=pageOver(o,q);
 vec2 r=(v-.5)*vec2(1.25,1.1);o*=1.-${F(GRADE.edge)}*smoothstep(.34,.92,length(r));return o;}
 void main(){vec3 o=vec3(0.);for(int j=0;j<sub;j++)for(int i=0;i<sub;i++)o+=finish((floor(gl_FragCoord.xy)+(vec2(float(i),float(j))+.5)/float(sub))*ss);
 o/=float(sub*sub);o+=(grit(uvec2(gl_FragCoord.xy))-.5)*.018;gl_FragColor=vec4(o,1.);}`;
@@ -79,7 +79,7 @@ export class Finish {
 
   constructor(nz: T.Texture) {
     this.post = new T.ShaderMaterial({
-      uniforms: { nz: { value: nz }, C: { value: null }, N: { value: null }, A: { value: null }, D: { value: null }, size: { value: new T.Vector2() }, near: { value: 1 }, far: { value: 2 }, lw: { value: 1 }, mpp: { value: 1 }, lift: { value: 1 }, ss: { value: new T.Vector2() }, sub: { value: 1 }, tint: { value: new T.Vector3(1, 1, 1) }, ...weatherUniforms(), ...paleUniforms() },
+      uniforms: { nz: { value: nz }, C: { value: null }, N: { value: null }, A: { value: null }, D: { value: null }, size: { value: new T.Vector2() }, near: { value: 1 }, far: { value: 2 }, lw: { value: 1 }, mpp: { value: 1 }, lift: { value: 1 }, ss: { value: new T.Vector2() }, sub: { value: 1 }, tint: { value: new T.Vector3(1, 1, 1) }, ...weatherUniforms(), ...pageUniforms() },
       vertexShader: "void main(){gl_Position=vec4(position.xy,0.,1.);}",
       fragmentShader: POST_FS,
       depthTest: false,

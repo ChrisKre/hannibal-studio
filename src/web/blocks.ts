@@ -24,7 +24,7 @@ import { Finish, fineness } from "./block-finish.ts";
 import { Land } from "./block-land.ts";
 import { type Hour, Light } from "./block-light.ts";
 import { F, fades, many, noiseSheet, shade, two } from "./block-material.ts";
-import { Pale, type PaleSpot } from "./block-pale.ts";
+import { Pages, type PageShown } from "./block-page.ts";
 import { setWeather } from "./block-weather.ts";
 import { Woods } from "./block-woods.ts";
 import { boatShape, markAt, markSheet, PLAIN, raftShape, shipShape, sideColour, tuskShape } from "./block-shapes.ts";
@@ -77,9 +77,7 @@ export class BlockRenderer {
   /** Who leads an army on the campaign map; the page writes names round them. */
   readonly banners: Banners;
   private readonly cities: CityModels | null = null;
-  private readonly pale = new Pale();
-  /** Trial: 1 pale bodies, 2 outlines, 3 a page of the book. */
-  paleLook = 1;
+  private readonly pages = new Pages();
   private readonly cam = new T.OrthographicCamera(-1, 1, 1, -1, 10, 1);
   readonly drawer: string;
   private size = [1, 1];
@@ -241,11 +239,12 @@ export class BlockRenderer {
   /** Gives the graphics memory back; nothing can be drawn afterwards. */
   close(): void {
     this.finish.close();
+    this.pages.close();
     this.R.dispose();
     this.R.forceContextLoss();
   }
   /** Draws the plan into this.canvas, w × h pixels. `ss`: how many times finer it is drawn before it is made smaller. */
-  draw(p: Plan, w: number, h: number, o: { ss?: number; shadow?: number; cities?: CityStand[]; clear?: [number, number, number][]; pale?: Plan; spots?: PaleSpot[]; again?: boolean } = {}): void {
+  draw(p: Plan, w: number, h: number, o: { ss?: number; shadow?: number; cities?: CityStand[]; clear?: [number, number, number][]; page?: { plan: Plan; shown: PageShown } | null } = {}): void {
     const [ss, sub] = fineness(p.troops, o.ss ?? 1.5, h);
     const rt = this.finish.open(w, h, ss);
     this.aim(p.view, w, h);
@@ -255,10 +254,6 @@ export class BlockRenderer {
     const y0 = this.land.floor(x, y);
 
     const hour = this.light.set(p.light, p.air);
-    if (o.again) {
-      this.pale.set(this.finish.post.uniforms, o.pale ? this.paleLook : 0, o.spots ?? [], p.t, hour.night, w, h, ss);
-      return this.finish.draw(this.R, cam, w, h, sub, hour);
-    }
     const { dir } = hour;
     this.land.look(p.t, mpu, p.air.rain, hour.night);
     this.light.air(cam, rt.width, rt.height, wide, p.t, p.air);
@@ -293,19 +288,18 @@ export class BlockRenderer {
     this.R.render(this.scene, cam);
     const low = p.air.mist > 0 ? this.land.lowest(box) : 0;
     setWeather(this.finish.post.uniforms, p.air, hour.haze, cam, { x, y, mpu, low, deep: this.g.map ? 9000 : 90 }, p.t, !!this.g.map);
-    if (o.pale) this.drawPale(o.pale, hour, rt.width, rt.height);
-    this.pale.set(this.finish.post.uniforms, o.pale ? this.paleLook : 0, o.spots ?? [], p.t, hour.night, w, h, ss);
+    if (o.page) this.drawAlone(o.page.plan, hour, rt.width, rt.height);
+    this.pages.set(this.finish.post.uniforms, o.page?.shown ?? null, hour.night, h, ss);
     this.finish.draw(this.R, cam, w, h, sub, hour);
   }
 
-  /** What is not really there, alone and seen by the same camera, into a picture of its own. */
-  private drawPale(p: Plan, hour: Hour, w: number, h: number): void {
+  /** Who is on a page, alone and seen by the same camera, into a picture of its own. */
+  private drawAlone(p: Plan, hour: Hour, w: number, h: number): void {
     this.place(this.troops(p), p.props);
     this.effects.draw(p.camps, hour, []);
     this.showPortraits(p.portraits);
-    this.banners.draw(p.leaders, p.t, p.air.wind, 0);
-    const keep = new Set<T.Object3D>([this.blocks, ...Object.values(this.props), ...[...this.figures.values()].flatMap((f) => f.meshes), ...this.effects.things, ...this.plates.values(), ...this.banners.things]);
-    this.pale.draw(this.R, this.scene, this.cam, keep, w, h);
+    const keep = new Set<T.Object3D>([this.blocks, ...Object.values(this.props), ...[...this.figures.values()].flatMap((f) => f.meshes), ...this.effects.things, ...this.plates.values()]);
+    this.pages.draw(this.R, this.scene, this.cam, keep, w, h);
   }
 
   private place(list: Block[], props: Prop[]): void {

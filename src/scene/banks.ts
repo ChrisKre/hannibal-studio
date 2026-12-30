@@ -262,7 +262,7 @@ export function filmBankProblems(scenes: readonly { id: string; s: Scene }[]): s
   const spans = scenes.flatMap(({ id, s }) => (s.file.on_screen ?? []).map((q) => ({ id, s, from: timeOf(q.from, s.beats), to: timeOf(q.to, s.beats) }))).sort((a, b) => a.from - b.from);
   const stand = (s: Scene, t: number) => {
     const all = new Map<string, Set<Bank>>();
-    const there = new Set(momentOf(s, t).marks.filter((n) => n.alpha > 0.3).map((n) => n.group));
+    const there = new Set(momentOf(s, t).marks.filter((n) => n.alpha > 0.3 && !n.page).map((n) => n.group));
     for (const g of s.file.groups) for (const r of s.file.rivers ?? []) {
       const k = there.has(g.id) && g.for ? bankAt(s, g, r.id, t) : null;
       if (k) all.set(`${g.for} ${r.name}`, (all.get(`${g.for} ${r.name}`) ?? new Set()).add(k.bank));

@@ -69,7 +69,7 @@ const LIGHTS_FRAGMENT = T.ShaderChunk.lights_fragment_begin
   .replace(/#endif\s*#if defined\( RE_IndirectSpecular \)/, "irradiance *= mix(airS.yzw, vec3(1.), airUp);\n#endif\n#if defined( RE_IndirectSpecular )");
 
 export type Shader = { uniforms: Record<string, { value: unknown }>; vertexShader: string; fragmentShader: string };
-/** Every material writes its colour and its normal in one pass: the ink needs both, and drawing twice costs twice. `inked`: false for what has edges of its own. `thing`: what stands on the land and stays itself where the land turns into a page (block-pale.ts). */
+/** Every material writes its colour and its normal in one pass: the ink needs both, and drawing twice costs twice. `inked`: false for what has edges of its own. `thing`: what stands on the land and stays itself where the land turns into a page (block-page.ts). */
 export const two = <M extends T.Material>(m: M, more?: (q: Shader) => void, inked = true, thing = false): M => {
   m.onBeforeCompile = (q: Shader) => {
     const lit = !(m instanceof T.MeshBasicMaterial);
@@ -104,19 +104,19 @@ export const shade = (() => {
   return t;
 })();
 
+/** 1 while what is on a page is drawn alone (block-page.ts): then how much of a thing is seen goes into its picture as a share, not as a grain. */
+export const ALONE = { alone: { value: 0 } };
 /**
  * What comes or goes is seen a little at a time, in its place and at its own size: of a thing that is half there every
  * second pixel is drawn, evenly spread, and the finer picture they are taken from makes one even veil of them.
  */
-/** 1 while what is not really there is drawn (block-pale.ts): then how much of a thing is seen goes into its picture as a share, not as a grain. */
-export const PALE = { paleOn: { value: 0 } };
 export const fades = (q: Shader) => {
-  Object.assign(q.uniforms, PALE);
+  Object.assign(q.uniforms, ALONE);
   q.vertexShader = q.vertexShader.replace("#include <common>", "#include <common>\nattribute float there;varying float seen;").replace("#include <begin_vertex>", "#include <begin_vertex>\nseen=there;");
   q.fragmentShader = q.fragmentShader
-    .replace("#include <common>", "#include <common>\nvarying float seen;uniform float paleOn;float half2(vec2 a){a=floor(a);return fract(a.x/2.+a.y*a.y*.75);}")
-    .replace("#include <clipping_planes_fragment>", "#include <clipping_planes_fragment>\nif(paleOn<.5&&seen<.999&&half2(.5*gl_FragCoord.xy)*.25+half2(gl_FragCoord.xy)+.03125>=seen)discard;")
-    .replace(/outN = vec4\(.*\);/, (s) => `${s}\nif(paleOn>.5)outN.a=seen;`);
+    .replace("#include <common>", "#include <common>\nvarying float seen;uniform float alone;float half2(vec2 a){a=floor(a);return fract(a.x/2.+a.y*a.y*.75);}")
+    .replace("#include <clipping_planes_fragment>", "#include <clipping_planes_fragment>\nif(alone<.5&&seen<.999&&half2(.5*gl_FragCoord.xy)*.25+half2(gl_FragCoord.xy)+.03125>=seen)discard;")
+    .replace(/outN = vec4\(.*\);/, (s) => `${s}\nif(alone>.5)outN.a=seen;`);
 };
 
 /** So many of one shape, none shown yet. `fading`: each has a share of itself to be seen (`fades`), its shadow too. */

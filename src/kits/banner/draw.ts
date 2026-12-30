@@ -353,10 +353,6 @@ export class Banners {
     return { low: shared * (up + 0.7 * s), left: s * BANNER.left, right: s * Math.max(BANNER.right, STRIP.x + strip), tall: up + s * mix(BANNER.tall, POLE, shared), top: up + s * POLE };
   }
 
-  /** The banners made so far. */
-  get things(): T.Object3D[] {
-    return [...this.made.values()].map((b) => b.o);
-  }
   /** `wind`: how hard it blows (`Air.wind`); `night`: 0 to 1, in the moon's light a banner is darker and cooler, but still readable. */
   draw(list: readonly LeaderStand[], t: number, wind: number, night: number): void {
     for (const m of this.mats) m.color.setRGB(1 - 0.45 * night, 1 - 0.4 * night, 1 - 0.28 * night);
