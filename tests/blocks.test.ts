@@ -15,8 +15,10 @@ import { type Block, clearings, notInBlocks, planAt, sizeAt } from "../src/scene
 import { sceneStills } from "../src/scene/command.ts";
 import { resolve, type Scene, type SceneFile, type Script } from "../src/scene/model.ts";
 import { sceneList, startStudio } from "../src/studio/serve.ts";
+import { two } from "../src/web/block-material.ts";
 import type { Rivers, Stage } from "../src/web/ground.ts";
 import { drive } from "./drive.ts";
+import { MeshToonMaterial } from "three";
 
 const ROOT = join(import.meta.dirname, "..");
 const made: string[] = [];
@@ -482,4 +484,10 @@ test("Rivers: a gap closes to the piece that drains more; not through a lake, no
   assert.deepEqual(ends([upper, lower], (_, y) => y > 44000 && y < 48000), [[0, 50000], [0, 0]]);
   assert.deepEqual(ends([upper, line(lower.points, [8000, 8100])]), [[0, 50000], [0, 0]]);
   assert.deepEqual(ends([upper, line([[0, 30000], [0, 0]], [9200, 9900])]), [[0, 50000], [0, 0]]);
+});
+
+test("Block picture: what is drawn without ink never shares the shader of what has ink, so men stay without it", () => {
+  const key = (inked: boolean) => two(new MeshToonMaterial(), undefined, inked).customProgramCacheKey();
+  assert.notEqual(key(false), key(true));
+  assert.equal(key(false), key(false));
 });
