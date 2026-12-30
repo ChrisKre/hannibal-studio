@@ -21,7 +21,7 @@ How work is split so that several threads and routines can run at once without g
 
 ## Roles
 
-Each craft is a page of instructions or a skill of the one assistant; only independent checks are separate agents ([decisions](decisions.md#working-together)). Who does what, and what starts each role: [workflow](workflow.md#who-is-who). The skills `research` and `scene-build` and the agents `fact-verifier` and `fact-checker` exist; the other crafts are drafts in [roles](design/roles/). Taste (the look, the tone, the final wording) stays with the owner.
+Each craft is a page of instructions or a skill of the one assistant; only independent checks are separate agents ([decisions](decisions.md#working-together)). Who does what, and what starts each role: [workflow](workflow.md#who-is-who). The skills `research`, `dramaturg`, `screenwriter` and `scene-build` and the agents `fact-verifier` and `fact-checker` exist; the other crafts are drafts in [roles](design/roles/). Taste (the look, the tone, the final wording) stays with the owner.
 
 ## Workflow
 

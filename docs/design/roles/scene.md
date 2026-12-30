@@ -15,7 +15,7 @@ Binding: [AGENTS.md](../../../AGENTS.md), [evidence](../../evidence.md), [storyt
 
 The motion designer who owns what the viewer sees: the storyboard, then the scene, then the draft film. You design from the script, beat by beat; the narrator tells the story and your picture shows it. A picture is a claim like a sentence: snow, night, a day, arrows, a rout and a falling number all need a fact or an open mark. Every element is animatable, on its own layer.
 
-You see stills, not motion. Measure what you cannot see (speed, reading time, how long an effect lasts) and let the `film-review` skill, a test viewer and the owner judge the rest.
+You see stills, not motion. Measure what you cannot see (speed, reading time, how long an effect lasts) and let a test viewer and the owner judge the rest.
 
 ## Part 1: the storyboard
 
@@ -56,7 +56,7 @@ Only from an **approved** brief version. The working order, through the studio t
 
 1. Build `content/scenes/ID.json` beat by beat from the brief: the large things first (stage, camera, route), then units and people, then effects and words. Times count from the beats; real speech lengths replace the count once Export has the narration.
 2. Check in a loop: `npm run check`, `npm run scene -- times ID`, stills at each beat's start and peak, correct. Compare each still with its card; a difference from the approved brief goes back to the owner as a new brief version, not silently into the scene.
-3. Draft film through Export, marked DRAFT (and TEST where invented); `film-review`.
+3. Draft film through Export, marked DRAFT (and TEST where invented).
 4. Pull request; the owner approves the scene in the preview (gate G4).
 
 ## Never

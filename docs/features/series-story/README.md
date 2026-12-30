@@ -68,8 +68,8 @@ Cold open, title, recap and cliffhanger together take about 2 to 4 of the 20 min
 | Step | Command | Role | Format |
 |---|---|---|---|
 | Plan the series | `npm run check` | [Showrunner](../../design/roles/showrunner.md), Saturdays | [Series plan](formats.md#series-plan-contentseriesplanjson) |
-| Plan an episode | `npm run check` | [Dramaturg](../../design/roles/dramaturg.md), Saturdays | [Beat sheets](formats.md#beat-sheets-contentbeatsheetsepisodejson) |
-| Write the script | `npm run check` | [Screenwriter](../../design/roles/script.md), by hand | [Scripts](formats.md#scripts-contentscriptsidjson) |
+| Plan an episode | `npm run check` | [Dramaturg](../../../.claude/skills/dramaturg/SKILL.md), Saturdays | [Beat sheets](formats.md#beat-sheets-contentbeatsheetsepisodejson) |
+| Write the script | `npm run check` | [Screenwriter](../../../.claude/skills/screenwriter/SKILL.md), by hand | [Scripts](formats.md#scripts-contentscriptsidjson) |
 | Check it | `npm run script-packet`, `npm run review` | The `fact-checker` agent | [Reviews](formats.md#reviews-contentreviewsscriptjson) |
 | Follow new facts | `npm run proposals`, `npm run seen` | The Propose run | [Episodes](formats.md#episodes-contentepisodesidjson) |
 
