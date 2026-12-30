@@ -415,6 +415,12 @@ export function eventVerdictOf(p: Project, id: string): EventVerdict | undefined
   return e && v && eventHash(p, e) === v.hash ? v : undefined;
 }
 
+/** The verifier has judged the event, but whether that still holds shows only where the private library is (#377). */
+export function eventNotJudgedHere(p: Project, id: string): boolean {
+  const e = p.read<Event>("events", id);
+  return e !== undefined && p.read<EventVerdict>(join("verdicts", "events"), id) !== undefined && p.unseen(eventSources(p, e)).length > 0;
+}
+
 /** The sources behind an event, each once: every source of every fact it names. */
 export function eventSources(p: Project, e: Event): string[] {
   const out: string[] = [];
