@@ -1,0 +1,31 @@
+{
+  "claim": "Caesar writes that the Helvetii were laying waste the fields of the Aedui, that the Aedui, the Ambarri and the Allobroges beyond the Rhône turned to him for help, and that he therefore decided not to wait until the Helvetii reached the Santones",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-11",
+      "words": "in Haeduorum fines pervenerant eorumque agros populabantur"
+    },
+    {
+      "source": "caesar-gallic-latin-1-11",
+      "words": "legatos ad Caesarem mittunt rogatum auxilium"
+    },
+    {
+      "source": "caesar-gallic-latin-1-11",
+      "words": "Haedui Ambarri"
+    },
+    {
+      "source": "caesar-gallic-latin-1-11",
+      "words": "fuga se ad Caesarem recipiunt"
+    },
+    {
+      "source": "caesar-gallic-latin-1-11",
+      "words": "non expectandum sibi statuit dum, omnibus, fortunis sociorum consumptis, in Santonos Helvetii pervenirent"
+    }
+  ],
+  "status": "compared",
+  "hook": "Rome’s friends call, and Caesar has his reason",
+  "compared": {
+    "hash": "8dd1626a553a0d1a2f10d9b110ab8f303830caefbd07c16ad45d6edddd0b2509"
+  }
+}

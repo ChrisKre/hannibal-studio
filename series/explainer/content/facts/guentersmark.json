@@ -1,0 +1,20 @@
+{
+  "claim": "On 1 April 1939 the merged communities of Güntheritz and Rackwitz in the district of Delitzsch lost their names and became Güntersmark. After protests the Oberpräsident in Magdeburg withdrew the name on 10 May 1939",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-75",
+      "words": "Der zum 1.4.1939 in Kraft getretene Gemeindename Güntersmark (für die zusammengeschlossenen Gemeinden Güntheritz und Rackwitz, die ihre Namen verloren) wurde bereits am 10.5.1939 vom Oberpräsidenten in Magdeburg wieder zurückgenommen"
+    },
+    {
+      "source": "lietz-60",
+      "words": "auf Grund von Protesten erfolgten (vgl. Güntheritz/Güntersmark, Kr. Delitzsch, 1939)"
+    }
+  ],
+  "when": "1 April to 10 May 1939",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "eeef53946422f4388e541425006dcf529d3bde2bd28aabb4019d7f85c30d0a53"
+  }
+}

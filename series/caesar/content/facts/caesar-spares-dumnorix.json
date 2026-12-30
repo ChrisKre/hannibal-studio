@@ -1,0 +1,19 @@
+{
+  "claim": "Caesar writes that Diviciacus begged him in tears to spare his brother Dumnorix, and that Caesar forgave Dumnorix for his brother’s sake but had him watched",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-20",
+      "words": "Diviciacus multis cum lacrimis Caesarem complexus obsecrare coepit ne quid gravius in fratrem statueret"
+    },
+    {
+      "source": "caesar-gallic-latin-1-20",
+      "words": "praeterita se Diviciaco fratri condonare dicit. Dumnorigi custodes ponit"
+    }
+  ],
+  "status": "compared",
+  "hook": "A pardon with guards attached",
+  "compared": {
+    "hash": "854e737c09149c01d05159247e37d42ddf23ad07d36ad224e5eccf4bcafe6897"
+  }
+}

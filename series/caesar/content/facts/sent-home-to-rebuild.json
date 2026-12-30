@@ -1,0 +1,23 @@
+{
+  "claim": "Caesar ordered the Helvetii, Tulingi and Latobrigi back to the lands they had come from and told them to rebuild the towns and villages they had burned; because they had nothing to eat at home, the Allobroges had to give them grain. He writes that he did not want the land to stand empty, or the Germans might cross the Rhine and become neighbours of the province",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-28",
+      "words": "in fines suos, unde erant profecti, reverti iussit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-28",
+      "words": "Allobrogibus imperavit ut iis frumenti copiam facerent; ipsos oppida vicosque, quos incenderant, restituere iussit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-28",
+      "words": "noluit eum locum unde Helvetii discesserant vacare"
+    }
+  ],
+  "status": "compared",
+  "hook": "They must rebuild with their own hands what they burned with their own hands",
+  "compared": {
+    "hash": "370b5c54514bc2a6eb844987a0ea3c10b4259b4a0ed09968ef76496e47721094"
+  }
+}

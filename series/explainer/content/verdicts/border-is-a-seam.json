@@ -1,0 +1,8 @@
+{
+  "fact": "border-is-a-seam",
+  "hash": "69e66dec410b2824bc2bd859d4312d5f17b4c43cc93d8502825c285fb5329b7f",
+  "verdict": "supported",
+  "reason": "Atlas p2 [1] says the line has to be understood as a seam, with Sorbian and Frankish settlements close beside each other.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

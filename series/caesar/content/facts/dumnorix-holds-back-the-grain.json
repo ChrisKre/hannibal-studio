@@ -1,0 +1,27 @@
+{
+  "claim": "Caesar writes that the Aeduan magistrate Liscus told him powerful men were keeping the people from delivering the grain and passing his plans to the enemy; Caesar understood that Dumnorix was meant, and found out that Dumnorix, who led the Aeduan cavalry on his side, had been the first to flee in the lost cavalry fight",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-17",
+      "words": "multitudinem deterrere, ne frumentum conferant quod debeant"
+    },
+    {
+      "source": "caesar-gallic-latin-1-17",
+      "words": "nostra consilia quaeque in castris gerantur hostibus enuntiari"
+    },
+    {
+      "source": "caesar-gallic-latin-1-18",
+      "words": "Dumnorigem, Diviciaci fratrem, designari sentiebat"
+    },
+    {
+      "source": "caesar-gallic-latin-1-18",
+      "words": "initium eius fugae factum a Dumnorige atque eius equitibus (nam equitatui, quem auxilio Caesari Haedui miserant, Dumnorix praeerat)"
+    }
+  ],
+  "status": "compared",
+  "hook": "The man Caesar suspects leads riders in Caesar’s own cavalry",
+  "compared": {
+    "hash": "7289f90744acf0f219fff42781d2912e2450dc37e636c42775edc6b228d39eac"
+  }
+}

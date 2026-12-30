@@ -1,0 +1,15 @@
+{
+  "claim": "Place names in -ingen are typical of the Germanic settlement from about the 4th century and are strikingly dense in the Alemannic and Swabian southwest. In the Bavarian area the matching ending is -ing",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "atlas-ortsnamen-8"
+    }
+  ],
+  "when": "from about the 4th century",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "f0ad8e65bf1e06fbf3f438994f695528b17e14305240b6999166b550acdae22b"
+  }
+}

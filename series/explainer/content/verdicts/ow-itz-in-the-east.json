@@ -1,0 +1,8 @@
+{
+  "fact": "ow-itz-in-the-east",
+  "hash": "43acba2e2bed07c56debf2adaa3472f962267b92b23bff5545f525c6bec993a1",
+  "verdict": "supported",
+  "reason": "Counts [3]: 2,927 of 3,071, 95.3 percent, lie east of 11 degrees; for all 89,330 places it is 48.2 percent.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

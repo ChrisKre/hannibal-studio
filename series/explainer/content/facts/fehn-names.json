@@ -1,0 +1,15 @@
+{
+  "claim": "Fehn is a Low German word for bog. The settlements in -fehn lie in a small area in East Frisia and the Emsland, and most of them date only from the 19th century. Bogs were drained there by canals on which the peat could be carried away",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "atlas-ortsnamen-3"
+    }
+  ],
+  "when": "mostly the 19th century",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "37e47749e300dd9f9d28756301aedfd215f9719abc71811a4e51de567c67ce37"
+  }
+}

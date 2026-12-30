@@ -1,0 +1,31 @@
+{
+  "claim": "Caesar drew up his four veteran legions in three lines halfway up a hill, with the two newly raised legions and all the auxiliaries on the ridge above them and the baggage gathered in one place; the Helvetii followed with all their wagons and advanced up against the first line in close order",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-24",
+      "words": "in colle medio triplicem aciem instruxit legionum quattuor veteranarum"
+    },
+    {
+      "source": "caesar-gallic-latin-1-24",
+      "words": "in summo iugo duas legiones quas in Gallia citeriore proxime conscripserat et omnia auxilia conlocavit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-24",
+      "words": "impedimenta sarcinasque in unum locum conferri"
+    },
+    {
+      "source": "caesar-gallic-latin-1-24",
+      "words": "Helvetii cum omnibus suis carris secuti"
+    },
+    {
+      "source": "caesar-gallic-latin-1-24",
+      "words": "confertissima acie, reiecto nostro equitatu, phalange facta sub primam nostram aciem successerunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "Six legions on one slope, the newest on top, and below them a people with its wagons",
+  "compared": {
+    "hash": "e55dec58fe951b7d75996b10c91647914fa383ef258c9959c90a2492d082ae8f"
+  }
+}

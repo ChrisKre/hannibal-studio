@@ -1,0 +1,15 @@
+{
+  "claim": "According to the Leibniz-Institut für Länderkunde, the western edge of the -ow and -itz area is also called the Elbe-Saale line. It formed from about the 8th century as a language border between a Slavic settlement area in the east and a Germanic one in the west",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "atlas-ortsnamen-2"
+    }
+  ],
+  "when": "from about the 8th century",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "f55c57869daf9a52d3cb06e749e3727e00850ca13286cb172f1645b34f6792cd"
+  }
+}

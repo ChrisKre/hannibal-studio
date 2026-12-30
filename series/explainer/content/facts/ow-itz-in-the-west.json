@@ -1,0 +1,24 @@
+{
+  "claim": "Names ending in -ow or -itz also exist west of 11 degrees longitude, 144 in the list: for example Ihlow in Lower Saxony, Titz in North Rhine-Westphalia, Bitz in Baden-Württemberg and Schlitz in Hesse",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "ortsnamen-gezaehlt",
+      "words": "West of it lie 144"
+    },
+    {
+      "source": "ortsnamen-gezaehlt",
+      "words": "One in Lower Saxony (7.41 east, 53.40 north)"
+    },
+    {
+      "source": "ortsnamen-gezaehlt",
+      "words": "Titz in North Rhine-Westphalia (6.43 east, 51.01 north), Bitz in Baden-Württemberg (9.09 east, 48.24 north), Schlitz in Hesse"
+    }
+  ],
+  "when": "today",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "edca5391e5304ef6d902473dd1a49ff27d0f5d4156c6bb62682b4040e81cb322"
+  }
+}

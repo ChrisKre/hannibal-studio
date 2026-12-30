@@ -1,0 +1,15 @@
+{
+  "claim": "Before the battle Caesar had first his own horse and then all the others taken out of sight; he writes that he did it to make the danger equal for all and take away the hope of flight",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-25",
+      "words": "primum suo, deinde omnium ex conspectu remotis equis, ut aequato omnium periculo spem fugae tolleret"
+    }
+  ],
+  "status": "compared",
+  "hook": "Nobody will ride away from this, himself included",
+  "compared": {
+    "hash": "a36e35b5db10862d2746755bfb70fbb9103a8b2a7cd16e5b0b7805b134cf36bb"
+  }
+}

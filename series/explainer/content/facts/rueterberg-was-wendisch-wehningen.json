@@ -1,0 +1,20 @@
+{
+  "claim": "Wendisch Wehningen in Mecklenburg was renamed Rüterberg on 9 September 1938. The old name was not brought back",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-68",
+      "words": "Bis 1938 gab es den Ortsnamen Wendisch Wehningen, am 9.9.1938 abgeändert in Rüterberg"
+    },
+    {
+      "source": "lietz-68",
+      "words": "denn der Name Wendisch Wehningen wurde nicht wieder eingeführt"
+    }
+  ],
+  "when": "9 September 1938",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "b2e76fe04002579b0ac2dc4beb9fc7c36163fd75092f41886616f5c323766ac5"
+  }
+}

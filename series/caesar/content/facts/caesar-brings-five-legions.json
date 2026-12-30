@@ -1,0 +1,27 @@
+{
+  "claim": "Caesar left Labienus in command of the wall, hurried to Italy, raised two legions there, fetched three from their winter quarters near Aquileia, and with these five took the shortest road over the Alps, where mountain peoples tried to stop him and were beaten",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-10",
+      "words": "ei munitioni quam fecerat T. Labienum legatum praeficit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-10",
+      "words": "duasque ibi legiones conscribit et tres, quae circum Aquileiam hiemabant, ex hibernis educit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-10",
+      "words": "cum his quinque legionibus ire contendit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-10",
+      "words": "itinere exercitum prohibere conantur. Compluribus his proeliis pulsis"
+    }
+  ],
+  "status": "compared",
+  "hook": "For what comes next he fetches five legions",
+  "compared": {
+    "hash": "571a0b8bf576efac7d898a9d83345d4695279d4c9a45bf9cd688b1c1ec0e69c3"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "leben-counted",
+  "hash": "f2b548a8089acb048152848c1f8b2eaa9c95aaf3ceb5bb2586b2f27cf5054b06",
+  "verdict": "supported",
+  "reason": "Section [7] gives 253 places, 125 in Saxony-Anhalt and 83 in Thuringia, 82 percent together; the arithmetic holds (208 of 253).",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

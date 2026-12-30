@@ -1,0 +1,23 @@
+{
+  "claim": "With his legion and the soldiers gathered from the province Caesar built a wall sixteen feet high and a ditch over nineteen Roman miles, from Lake Geneva to the Jura, with guard posts and small forts",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-8",
+      "words": "a lacu Lemanno, qui in flumen Rhodanum influit, ad montem Iuram"
+    },
+    {
+      "source": "caesar-gallic-latin-1-8",
+      "words": "milia passuum XVIIII murum in altitudinem pedum sedecim fossamque perducit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-8",
+      "words": "praesidia disponit, castella communit"
+    }
+  ],
+  "status": "compared",
+  "hook": "While they wait for his answer, he builds it in their way",
+  "compared": {
+    "hash": "ec22aace6a442e5fd2c41b5c2f47e687b300b1838bd6f25eb1a857a1443264b2"
+  }
+}

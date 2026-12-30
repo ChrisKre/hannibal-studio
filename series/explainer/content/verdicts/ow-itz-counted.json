@@ -1,0 +1,8 @@
+{
+  "fact": "ow-itz-counted",
+  "hash": "f2936e50ecb63eb8d032834a9c651a4fbaa728d079a1f8af3f726e8420582b0c",
+  "verdict": "supported",
+  "reason": "Counts [3] gives -ow 1,285, -itz 1,786, together 3,071; [2] says a name can end in these letters for another reason.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

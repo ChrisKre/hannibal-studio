@@ -1,0 +1,31 @@
+{
+  "title": "The Helvetii fail to cross the Rhône",
+  "facts": [
+    "helvetii-fail-at-the-rhone"
+  ],
+  "who": [
+    "helvetii",
+    "caesar"
+  ],
+  "where": {
+    "place": "rhone",
+    "sure": "stated",
+    "from": [
+      "helvetii-fail-at-the-rhone"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "58-04",
+      "to": "58-05",
+      "sure": "guessed"
+    },
+    "from": [
+      "caesar-plays-for-time",
+      "meeting-day-at-the-rhone"
+    ]
+  },
+  "after": [
+    "caesar-at-geneva"
+  ]
+}

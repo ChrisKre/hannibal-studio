@@ -1,0 +1,15 @@
+{
+  "claim": "In spring 1967 a second fence was put up around Rüterberg on the Elbe, and its roughly 150 people were completely enclosed. They could enter only through a guarded gate with their identity card, and from 11 at night until dawn it stayed shut",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "rueterberg-planet-wissen"
+    }
+  ],
+  "when": "from spring 1967",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "a9de21b9016cd49b6c4e9fd16d7a80f498e83539b25845720be9d9cbe1f749cf"
+  }
+}

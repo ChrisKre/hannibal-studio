@@ -1,0 +1,8 @@
+{
+  "fact": "by-counted",
+  "hash": "08aeb4d10310d725ff06ea7f96a812c420d00085ddd552ee30b6eb96bbd09301",
+  "verdict": "supported",
+  "reason": "Section [9]: \"-by: 74, of them 67 in Schleswig-Holstein.\"",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

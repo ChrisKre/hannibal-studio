@@ -1,0 +1,14 @@
+{
+  "claim": "The ending -by in the north of Schleswig-Holstein is a trace of the Danish-speaking population. It means farm or small village, and its area reaches over almost all of Scandinavia",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "atlas-ortsnamen-7"
+    }
+  ],
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "1132521fbd5a7b75da84af29da7d532244b69e75a6b6dc1aa2209555935cc707"
+  }
+}

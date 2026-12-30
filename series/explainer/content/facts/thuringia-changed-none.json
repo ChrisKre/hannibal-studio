@@ -1,0 +1,24 @@
+{
+  "claim": "Thuringia was the only state in the area of the later GDR without ideologically motivated changes of place names in the Nazi period, although its Gauleiter Fritz Sauckel had pushed for them since 1936. Skilfully worded opinions and reports by Willy Flach, director of the Thuringian state archives, and Kurt Wagner, Landrat of the district of Altenburg, prevented them",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-55",
+      "words": "bereits seit 1936 für die Änderung slawischer Ortsnamen stark gemacht hatte"
+    },
+    {
+      "source": "lietz-55",
+      "words": "durch diplomatisch äußerst geschickt formulierte Gutachten und Berichte des Direktors der Thüringischen Staatsarchive, Dr. Willy Flach, sowie des Landrats des Kreises Altenburg, Kurt Wagner, verhindert werden"
+    },
+    {
+      "source": "lietz-55",
+      "words": "als das einzige Land im Untersuchungsgebiet da, in dem es während der NS-Zeit keine ideologisch motivierten Ortsnamenänderungen gab"
+    }
+  ],
+  "when": "1936-1945",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "c4e77f09aa58f41e8146d7fc4d75ed1d697b1e3720b6f339c6203a7eba42d2c8"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "claim": "The Rauraci, Tulingi and Latobrigi, neighbours of the Helvetii, burned their towns and villages too and set out with them, and the Boii joined them as allies",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-5",
+      "words": "Persuadent Rauracis et Tulingis et Latobrigis finitimis, uti eodem usi consilio oppidis suis vicisque exustis una cum iis proficiscantur"
+    },
+    {
+      "source": "caesar-gallic-latin-1-5",
+      "words": "Boiosque"
+    },
+    {
+      "source": "caesar-gallic-latin-1-5",
+      "words": "receptos ad se socios sibi adsciscunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "It is not one people on the road but five",
+  "compared": {
+    "hash": "198899e9c564e7ee2ad6c92d72956ca88a3b0ac20f4b1bfb95e31d3d8fa1f1fd"
+  }
+}

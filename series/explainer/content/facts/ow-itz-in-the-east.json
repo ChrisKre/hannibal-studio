@@ -1,0 +1,16 @@
+{
+  "claim": "95.3 percent of the listed places ending in -ow or -itz lie east of 11 degrees longitude. Of all listed places in Germany it is 48.2 percent",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "ortsnamen-gezaehlt",
+      "words": "East of 11 degrees longitude lie 2,927 of the 3,071, 95.3 percent; of all 89,330 places it is 48.2 percent"
+    }
+  ],
+  "when": "today",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "2252067bfbca84998208dc3ab922bfbe9989bfc1d1ac6f69797ada7290f5f460"
+  }
+}

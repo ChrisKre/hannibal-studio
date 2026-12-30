@@ -1,0 +1,19 @@
+{
+  "claim": "The people of Saultitz in the district of Meißen resisted the loss of their village name so stubbornly that it was cancelled. On 11 November 1938 the name, struck out a year before, was brought back",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "saxony-directory-renamings"
+    },
+    {
+      "source": "lietz-75",
+      "words": "im Kreis Meißen, wo am 11.11.1938 der ein Jahr zuvor ersatzlos gestrichene"
+    }
+  ],
+  "when": "1937 to 11 November 1938",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "a96a0be0101d0065367c382943b8d87e7ebd7933ddb1312f9ccc9836ebc70053"
+  }
+}

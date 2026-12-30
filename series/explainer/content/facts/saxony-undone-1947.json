@@ -1,0 +1,15 @@
+{
+  "claim": "A large part of the renamings in Saxony was undone in 1947, but some remained: Krischa is still called Buchholz, a name from the Nazi period",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "saxony-directory-renamings"
+    }
+  ],
+  "when": "1947",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e416cebdd9ebfeb8748c9084de30c146745f4b0e8df7b7f599ce1e5e20d7c96c"
+  }
+}

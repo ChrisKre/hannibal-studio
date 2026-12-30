@@ -1,0 +1,35 @@
+{
+  "claim": "Caesar writes that lists in Greek letters were found in the camp, naming those who had left home, and he gives the total as about 368,000 people, about 92,000 of them able to bear arms, with children, old men and women listed separately",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-29",
+      "words": "tabulae repertae sunt litteris Graecis confectae et ad Caesarem relatae"
+    },
+    {
+      "source": "caesar-gallic-latin-1-29",
+      "words": "nominatim ratio confecta erat"
+    },
+    {
+      "source": "caesar-gallic-latin-1-29",
+      "words": "item separatim, quot pueri, senes mulieresque"
+    },
+    {
+      "source": "caesar-gallic-latin-1-29",
+      "words": "qui arma ferre possent ad milia nonaginta duo"
+    },
+    {
+      "source": "caesar-gallic-latin-1-29",
+      "words": "Summa omnium fuerunt ad milia CCCLXVIII"
+    }
+  ],
+  "status": "compared",
+  "hook": "A list with names on it, found in the camp",
+  "disputed_by": [
+    "plutarch-300000-helvetii",
+    "appian-200000-helvetii"
+  ],
+  "compared": {
+    "hash": "2bb9b3f71c54816a8f74e7b02b742f2152484b8238ea6eee6cb909acf9225a18"
+  }
+}

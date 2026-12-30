@@ -1,0 +1,8 @@
+{
+  "fact": "ow-itz-in-the-west",
+  "hash": "247ea85a4ac1e41a7294e99c82ce7952cec79242d35f6495e9badcd4cd600cd6",
+  "verdict": "supported",
+  "reason": "Counts [3] gives 144 west of 11 degrees; [10] puts an Ihlow in Lower Saxony at 7.41 east, and [11] gives Titz, Bitz and Schlitz with their states.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

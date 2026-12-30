@@ -1,0 +1,27 @@
+{
+  "claim": "Caesar writes that he did not think the request should be granted, but told the envoys he would take time to consider and that they should come back on the Ides of April, so that time would pass until his soldiers had gathered",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-7",
+      "words": "concedendum non putabat"
+    },
+    {
+      "source": "caesar-gallic-latin-1-7",
+      "words": "ut spatium intercedere posset dum milites quos imperaverat convenirent"
+    },
+    {
+      "source": "caesar-gallic-latin-1-7",
+      "words": "diem se ad deliberandum sumpturum"
+    },
+    {
+      "source": "caesar-gallic-latin-1-7",
+      "words": "ad Id. April. reverterentur"
+    }
+  ],
+  "status": "compared",
+  "hook": "He tells us himself that his \"I will think about it\" was a trick",
+  "compared": {
+    "hash": "57adb18459082ec6bfdc0fa6c30b2ab604c055ce82b89d58008fd8b288b857c4"
+  }
+}

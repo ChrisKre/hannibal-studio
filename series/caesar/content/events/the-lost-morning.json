@@ -1,0 +1,26 @@
+{
+  "title": "Labienus on the hill, and Considius’ false report",
+  "facts": [
+    "labienus-takes-the-hill",
+    "considius-false-report"
+  ],
+  "who": [
+    "labienus",
+    "caesar",
+    "considius",
+    "helvetii"
+  ],
+  "when": {
+    "date": {
+      "from": "58",
+      "to": "58",
+      "sure": "guessed"
+    },
+    "from": [
+      "meeting-day-at-the-rhone"
+    ]
+  },
+  "after": [
+    "dumnorix-found-out"
+  ]
+}

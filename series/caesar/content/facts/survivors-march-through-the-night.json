@@ -1,0 +1,19 @@
+{
+  "claim": "Caesar writes that about 130,000 people survived the battle and marched the whole night without a break; on the fourth day they reached the land of the Lingones",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-26",
+      "words": "circiter hominum milia CXXX superfuerunt eaque tota nocte continenter ierunt"
+    },
+    {
+      "source": "caesar-gallic-latin-1-26",
+      "words": "in fines Lingonum die quarto pervenerunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "Whoever is still alive walks on, all night",
+  "compared": {
+    "hash": "8b73348ab492cdc0fc4a766ab7fe95a0dafca7e6cf0f1cf82d8d1649465fdc30"
+  }
+}

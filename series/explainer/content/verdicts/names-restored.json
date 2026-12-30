@@ -1,0 +1,8 @@
+{
+  "fact": "names-restored",
+  "hash": "78dc84d4eb1b394399ed1d6ed8db53539d73af1fbaa3809c472ddb2e4ff2ed7a",
+  "verdict": "supported",
+  "reason": "The table in lietz-49 [3] gives Saxony 79 changed, 62 changed back, 78.5%, and Brandenburg 54 changed, 14 changed back, 26%.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

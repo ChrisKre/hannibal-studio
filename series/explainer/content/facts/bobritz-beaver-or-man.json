@@ -1,0 +1,28 @@
+{
+  "claim": "What the vanished place Bobritz south of Eilenburg was named after is disputed: a settlement in an area rich in beavers, or the people of a man called Bobr. Wenzel leans towards the people of Bobr",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "wenzel-quezici-397",
+      "words": "‘Siedlung in biberreicher Gegend’"
+    },
+    {
+      "source": "wenzel-quezici-397",
+      "words": "‘Leute des Bobr’, denn Bobr ist ein häufiger slaw. ZuN"
+    },
+    {
+      "source": "wenzel-quezici-397",
+      "words": "†Bobritz, s. Eilenburg, 1394 Babirwitz"
+    },
+    {
+      "source": "wenzel-quezici-397",
+      "words": "Für aso. *Bobrovici zeugen u.a. die benachbarten patronymischen ON"
+    }
+  ],
+  "when": "first written 1394",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "15533ef760bd8e8bdac2d06870b57c6f5ff2febc6ba2b4f0948ba0b5e4f4342a"
+  }
+}

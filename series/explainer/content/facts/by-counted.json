@@ -1,0 +1,16 @@
+{
+  "claim": "Of 74 listed places ending in -by, 67 lie in Schleswig-Holstein",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "ortsnamen-gezaehlt",
+      "words": "-by: 74, of them 67 in Schleswig-Holstein"
+    }
+  ],
+  "when": "today",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "ae9a02ca586058d0e464f8fb993f95360ecdd101ab255d7b586d2f1f657670d9"
+  }
+}

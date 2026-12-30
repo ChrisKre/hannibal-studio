@@ -137,6 +137,8 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 ## The studio's code
 
 - **One repository for several series:** a shared engine, editor and collection of effects, and a folder per new series (`series/NAME/`); Hannibal stays in the repository's own folders. Each series has a Claude project of its own. Being tried, step by step. [29 Dec][29r] [30 Dec][30a]
+- **A map explainer aims at 20 to 40 minutes.** [30 Dec][30l]
+- **The first map explainer** is about German place names, starting with -ow and -itz. [30 Dec][30n]
 - One language: TypeScript on Node. Rust or another language only after a measurement. [5 Dec][5c] [26 Dec][26g]
 - One renderer (three.js 0.170.0) draws the editor, the stills and the film. [26 Dec][26g]
 - No feature without a video that needs it now. New editor features come from use in a film. [26 Dec][26f]
@@ -183,6 +185,8 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 [30c]: decisions/2026-12.md#30-december-2026-1102-the-place-names-episode-is-told-with-road-signs-at-night
 [30b]: decisions/2026-12.md#30-december-2026-1029-the-data-series-chooses-its-look-per-video
 [30a]: decisions/2026-12.md#30-december-2026-0716-hannibals-folders-stay-where-they-are
+[30l]: decisions/2026-12.md#30-december-2026-1111-map-explainers-last-20-to-40-minutes
+[30n]: decisions/2026-12.md#30-december-2026-1051-the-first-map-explainer-is-about-place-names
 [30e]: decisions/2026-12.md#30-december-2026-1109-five-rules-for-caesar-as-witness-of-his-own-war
 [28n]: decisions/2026-12.md#28-december-2026-2334-commanders-on-the-map-over-time
 [29size]: decisions/2026-12.md#29-december-2026-2218-one-man-stands-for-500

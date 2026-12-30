@@ -1,0 +1,16 @@
+{
+  "claim": "The reason given for the name Freienhufen was that the village had never had a fixed manorial estate",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-57",
+      "words": "mit der Begründung, der Ort habe nie festen Rittergutbesitz gehabt"
+    }
+  ],
+  "when": "1937",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "f028b3bce13ff41518f0fbb277282b9f0a231aaa6ff305b9bb4a7c72855a306a"
+  }
+}

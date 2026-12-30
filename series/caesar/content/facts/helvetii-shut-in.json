@@ -1,0 +1,27 @@
+{
+  "claim": "Caesar writes that Orgetorix, the noblest and richest man of the Helvetii, persuaded them to leave their country with everything they had, and that they felt shut in by the Rhine, the Jura, Lake Geneva and the Rhône",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-2",
+      "words": "civitati persuasit ut de finibus suis cum omnibus copiis exirent"
+    },
+    {
+      "source": "caesar-gallic-latin-1-2",
+      "words": "longe nobilissimus fuit et ditissimus Orgetorix"
+    },
+    {
+      "source": "caesar-gallic-latin-1-2",
+      "words": "undique loci natura Helvetii continentur"
+    },
+    {
+      "source": "caesar-gallic-latin-1-2",
+      "words": "angustos se fines habere arbitrabantur"
+    }
+  ],
+  "status": "compared",
+  "hook": "A people decides to leave its own country",
+  "compared": {
+    "hash": "d38eb953bf866aa270c3559ae4cb8de1a14b6a4365bda43924725a0beff013c4"
+  }
+}

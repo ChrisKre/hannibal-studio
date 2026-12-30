@@ -1,0 +1,8 @@
+{
+  "fact": "zeestrow-or-zeestow",
+  "hash": "1502f34a3838df478b537ace52200119c0fd40a64dbb7df52a271b21e63e479e",
+  "verdict": "supported",
+  "reason": "p74 [16] prints \"Zeestrow\"; counts [12] has Zeestow in Brandenburg and no entry named Zeestrow. Neither passage settles whether it is a misprint.",
+  "by": "fact-verifier",
+  "date": "2026-12-30"
+}

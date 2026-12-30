@@ -1,0 +1,27 @@
+{
+  "claim": "The battle lasted from the seventh hour until evening, and Caesar writes that in all that time nobody could see an enemy with his back turned; at the wagons, set up as a rampart, they fought until deep in the night, with spears thrown down from above and thrust out between wagons and wheels, until the Romans took the camp",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-26",
+      "words": "cum ab hora septima ad vesperum pugnatum sit, aversum hostem videre nemo potuit"
+    },
+    {
+      "source": "caesar-gallic-latin-1-26",
+      "words": "Ad multam noctem etiam ad impedimenta pugnatum est, propterea quod pro vallo carros obiecerunt"
+    },
+    {
+      "source": "caesar-gallic-latin-1-26",
+      "words": "inter carros rotasque mataras ac tragulas subiciebant"
+    },
+    {
+      "source": "caesar-gallic-latin-1-26",
+      "words": "impedimentis castrisque nostri potiti sunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "Caesar’s own praise for his enemy: nobody saw one of them run",
+  "compared": {
+    "hash": "01a081dba3031612080d963fa6039f390251f230f6b57c8729076c8b44ca8072"
+  }
+}

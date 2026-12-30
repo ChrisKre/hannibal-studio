@@ -1,0 +1,32 @@
+{
+  "claim": "In a secret letter of 14 June 1937 Emil Stürtz, Gauleiter and Oberpräsident of the Province of Brandenburg, wrote that it was urgently desired that the Wendish names of places, parts of places, rivers and streams, as far as could be justified, should disappear little by little and be replaced by purely German ones",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-51",
+      "words": "der Oberpräsident und Gauleiter der Provinz Brandenburg, Emil Stürtz"
+    },
+    {
+      "source": "lietz-51",
+      "words": "In einem geheimen Schreiben zur Ortsnamenfrage vom 14.6.1937"
+    },
+    {
+      "source": "lietz-51",
+      "words": "ist es dringend erwünscht, daß, soweit irgendwie vertretbar, die bestehenden wendischen Namen und Bezeichnungen für Ortschaften, Ortsteile, Flüsse und Bäche"
+    },
+    {
+      "source": "lietz-51",
+      "words": "nach und nach verschwinden und durch rein deut"
+    },
+    {
+      "source": "lietz-52",
+      "words": "sche Namen und Bezeichnungen ersetzt werden"
+    }
+  ],
+  "when": "14 June 1937",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "85fe5d82e9cff5ce849b3d7845fcd584fbbd0df8cdf75174fd8f91f14a8fcc85"
+  }
+}

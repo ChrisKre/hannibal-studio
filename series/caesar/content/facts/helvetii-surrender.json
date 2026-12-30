@@ -1,0 +1,27 @@
+{
+  "claim": "Caesar forbade the Lingones to help the Helvetii with grain or anything else; for want of everything the Helvetii sent envoys, who threw themselves at his feet and begged in tears for peace, and he demanded hostages, their weapons and the slaves who had run away to them",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-26",
+      "words": "ne eos frumento neve alia re iuvarent"
+    },
+    {
+      "source": "caesar-gallic-latin-1-27",
+      "words": "omnium rerum inopia adducti legatos de deditione ad eum miserunt"
+    },
+    {
+      "source": "caesar-gallic-latin-1-27",
+      "words": "seque ad pedes proiecissent suppliciterque locuti flentes pacem petissent"
+    },
+    {
+      "source": "caesar-gallic-latin-1-27",
+      "words": "obsides, arma, servos qui ad eos perfugissent, poposcit"
+    }
+  ],
+  "status": "compared",
+  "hook": "Want ends it, not the battle alone. And now Caesar gets his hostages",
+  "compared": {
+    "hash": "cb14808889a4f4e4400d9d77b6cfe2f7ab04250b489612965bc5e5bba9156607"
+  }
+}

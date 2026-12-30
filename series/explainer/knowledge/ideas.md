@@ -1,8 +1,8 @@
 # Ideas
 
-41 ideas whose point was found in the opened data, 6 that failed, 7 not checked yet. State of 30 December 2026.
+46 ideas whose point was found in the opened data, 7 that failed, 7 not checked yet. State of 30 December 2026.
 
-**What "checked" means here:** an assistant opened the dataset and worked the number out once. Nobody has worked it out a second time, and none of it is a fact in the sense of [evidence](../../../docs/evidence.md) yet. Reasons are guesses unless a source is named.
+**What "checked" means here:** an assistant opened the dataset and worked the number out once. Only the ten on the [shortlist](#shortlist) were worked out a second time, by a second agent that did not see the first number. None of it is a fact in the sense of [evidence](../../../docs/evidence.md) yet. Reasons are guesses unless a source is named.
 
 **How sure** is our judgement, not a test. *high*: we expect the point to survive small changes in how it is counted. *medium*: true in this data, with a weakness that the film must say. *low*: fun, but thin.
 
@@ -15,7 +15,7 @@ Datasets by their id: [datasets.md](datasets.md).
 | 3 | Your city has moved south | Climate | ghcn-daily | medium |
 | 4 | Weekend rain is a feeling | Climate | ghcn-daily | medium |
 | 5 | The last frost comes 6 days earlier | Nature | ghcn-daily | high |
-| 6 | Half of humanity on the area of Spain | People | ghs-pop | medium |
+| 6 | Half of humanity on one percent of the land | People | ghs-pop | medium |
 | 7 | Java has more people than Russia | People | ghs-pop, owid-co2 (population) | medium |
 | 8 | Two thirds of Canada live south of Paris | People | ghs-pop | high |
 | 9 | Egypt is a line | People | ghs-pop | high |
@@ -51,6 +51,17 @@ Datasets by their id: [datasets.md](datasets.md).
 | 39 | Bolivia plays with the thin air | Sport | football | medium |
 | 40 | In Kashgar noon is at three | Time | natural-earth | high |
 | 41 | Former enemies became twins | History | wikidata | medium |
+| 42 | Where the vegetables grow, the men are | Work | eurostat-grid, overture-landuse | medium |
+| 43 | Spain looks empty and lives crowded | People | eurostat-grid | high |
+| 44 | The countryside is male, the city female | People | eurostat-grid | high |
+| 45 | A foreign town in the woods | History | eurostat-grid | medium |
+| 46 | Poland's island of children | People | eurostat-grid | medium |
+
+## Shortlist
+
+The ten best, in the order recommended on 30 December 2026: **30, 3, 13, 41, 1, 37, 32, 35, 40, 6**. The owner chose 30 as the first episode. A page with a picture of each: [Ten film ideas](https://claude.ai/artifact/XJ3sQALB9m4nwJVMV3j4b2).
+
+The second count changed three of them: 3 and 6 had to be reworded, 35 was wrong. **Lesson: work a number out again, a second way and by someone who has not seen it, before it is shown.**
 
 ## The ideas
 
@@ -59,7 +70,7 @@ Datasets by their id: [datasets.md](datasets.md).
 - **Point:** In 1961 to 1990 snow lay on all three Christmas days in 29 % of years at an average German station, in 1996 to 2025 in 15 %.
 - **Data:** ghcn-daily. 177 German stations.
 - **Map:** Dots of all stations; each flips from white to grey as the years run.
-- **Sure:** high. **Could be wrong:** Stations sit where they were kept, more in hills than people live. Lost in 173 of 177 stations.
+- **Sure:** high. **Could be wrong:** Stations sit where they were kept, more in hills than people live. Lost in 173 of 177 stations. **Second count:** 29.5 and 15.2 % with 217 stations; only stations under 300 m 17.7 and 7.4 %; at 3 cm 22.9 and 12.3 %.
 
 ### 2. Jena measures heat since 1824
 
@@ -70,10 +81,10 @@ Datasets by their id: [datasets.md](datasets.md).
 
 ### 3. Your city has moved south
 
-- **Point:** Berlin of 2006 to 2025 has the temperatures that Basel and Dijon had in 1961 to 1990; Munich and Stuttgart those of Dijon.
-- **Data:** ghcn-daily. 5 German cities against 26 stations in Europe.
+- **Point:** Berlin of 1996 to 2025 has the monthly temperatures that the Upper Rhine had in 1961 to 1990.
+- **Data:** ghcn-daily. Berlin against about 540 stations.
 - **Map:** Cities slide along lines to their old twin.
-- **Sure:** medium. **Could be wrong:** Only temperature, no rain. The twin depends on which stations are compared.
+- **Sure:** medium. **Could be wrong:** Only temperature, no rain. Name the region, not one town. **Second count:** 466 stations, Mainz first (0.33 °C apart), then Gernsheim; the first count has Gernsheim first (0.38 °C). An earlier version with 26 stations said Basel and Dijon: too few to compare. Munich, Stuttgart, Hamburg and Cologne were counted once.
 
 ### 4. Weekend rain is a feeling
 
@@ -89,12 +100,12 @@ Datasets by their id: [datasets.md](datasets.md).
 - **Map:** A frost line that withdraws up the hills.
 - **Sure:** high. **Could be wrong:** Average hides single late frosts, which still kill blossom. Earlier at 133 of 163 stations.
 
-### 6. Half of humanity on the area of Spain
+### 6. Half of humanity on one percent of the land
 
-- **Point:** Half of all people live on 484,000 km², about 0.4 % of the land without Antarctica.
+- **Point:** Half of all people live on about 1 % of the land.
 - **Data:** ghs-pop. World, 2020.
 - **Map:** The world empties until only the full half is left, then the pieces slide together.
-- **Sure:** medium. **Could be wrong:** Depends on the 1 km cells and on the model. Spain (about 506,000 km²) is from memory.
+- **Sure:** medium. **Could be wrong:** The area depends on the cell size: 484,000 km² with cells of 1 km, 1.69 million with 10 km. Always name the cell size. **Second count:** 514,000 and 1.85 million km² in equal-area cells. The comparison with Spain is withdrawn.
 
 ### 7. Java has more people than Russia
 
@@ -143,7 +154,7 @@ Datasets by their id: [datasets.md](datasets.md).
 - **Point:** In 1995 the median age was 39.5 in East and West; in 2023 it was 47.6 and 44.3.
 - **Data:** inkar-gerda. 400 districts, 1995 to 2023.
 - **Map:** A border that is invisible in 1995 and appears by itself.
-- **Sure:** high. **Could be wrong:** Middle district of each side. Berlin counts as West here. The usual reason, young people leaving, needs a source.
+- **Sure:** high. **Could be wrong:** Middle district of each side. Berlin counts as West here. **Second count:** mean of the districts, without Berlin, 39.5 and 39.5, then 47.4 and 44.3. Not settled: whether the table gives a mean or a median age. The usual reason, young people leaving, needs a source.
 
 ### 14. Young districts are the ones with many foreigners
 
@@ -262,7 +273,7 @@ Datasets by their id: [datasets.md](datasets.md).
 - **Point:** 95 % of German places ending in -ow or -itz lie east of 11° east, against 48 % of all places.
 - **Data:** overture-divisions. About 3,000 places.
 - **Map:** Names light up; an old border draws itself.
-- **Sure:** high. **Could be wrong:** That these endings are Slavic needs a linguistic source.
+- **Sure:** high. **Could be wrong:** That these endings are Slavic needs a linguistic source, and some are not. **Second count:** 95.3 % of 3,071 places; 95.2 % without hamlets.
 
 ### 31. The Danes left -by
 
@@ -276,7 +287,7 @@ Datasets by their id: [datasets.md](datasets.md).
 - **Point:** 110 of 230 languages say a form of "cha", 84 a form of "te".
 - **Data:** wals. World.
 - **Map:** Two waves run out of China, one over land, one over sea.
-- **Sure:** medium. **Could be wrong:** The routes are the atlas authors' reading, not in the numbers. Portuguese says cha though it came by ship.
+- **Sure:** medium. **Could be wrong:** The routes are the atlas authors' reading, not in the numbers. Portuguese says cha though it came by ship. **Second count:** the same.
 
 ### 33. Our ü is rare
 
@@ -294,10 +305,10 @@ Datasets by their id: [datasets.md](datasets.md).
 
 ### 35. Where languages die
 
-- **Point:** 80 % of Australia's languages are extinct, 7 % of Africa's.
+- **Point:** 64 % of Australia's rated languages are extinct, 6 % of Africa's.
 - **Data:** glottolog. World.
 - **Map:** Points that go out.
-- **Sure:** high. **Could be wrong:** Extinct as listed by Glottolog, 8,687 languages with a rating.
+- **Sure:** high. **Could be wrong:** Extinct as listed by Glottolog, which includes languages being revived. 8,246 languages with a rating, without dialects. **Second count:** corrected the first (80 and 7 %), which could not be repeated.
 
 ### 36. Africa sings its words
 
@@ -311,7 +322,7 @@ Datasets by their id: [datasets.md](datasets.md).
 - **Point:** Yet 71 % of all finds with a known place come from there, and none from a large part of the Amazon.
 - **Data:** meteorites. World, to 2013.
 - **Map:** First the finds, then where people look.
-- **Sure:** high. **Could be wrong:** Almost a third of the finds have no usable place. A film about how looking makes data.
+- **Sure:** high. **Could be wrong:** Almost a third of the finds have no usable place; counting them too, it is at least 50 %. **Second count:** the same 71.1 % of 31,091; none of those seen falling fell there. A film about how looking makes data.
 
 ### 38. Earthquakes draw the volcanoes
 
@@ -332,14 +343,49 @@ Datasets by their id: [datasets.md](datasets.md).
 - **Point:** All China uses one time, so in Kashgar the sun stands highest almost three hours after noon.
 - **Data:** natural-earth. World cities over 200,000.
 - **Map:** Sun and clock run over the map and drift apart.
-- **Sure:** high. **Could be wrong:** Worked out from longitude only; many people there use a local time of their own (from memory).
+- **Sure:** high. **Could be wrong:** Worked out from longitude only; many people there use a local time of their own (from memory). **Second count:** the same, 14:56, moving between 14:40 and 15:10 over the year.
 
 ### 41. Former enemies became twins
 
-- **Point:** Wikidata lists 1,434 town partnerships between Germany and France, 501 with Poland and 384 with the United Kingdom.
+- **Point:** Wikidata lists 1,466 town partnerships between Germany and France, 534 with Poland and 451 with Italy.
 - **Data:** wikidata. Germany, 30 December 2026.
 - **Map:** Threads tie the two countries together until the border disappears under them.
-- **Sure:** medium. **Could be wrong:** Counts what volunteers entered, about 1,300 German places. Only these three countries were compared. A shorter list of cities only gave the opposite result.
+- **Sure:** medium. **Could be wrong:** Counts what volunteers entered, about 1,300 German places. First among the 14 countries compared. **Second count:** the same (16 countries); German municipalities only 1,381, 496 and 436. A shorter list of cities only gave the opposite result.
+
+### 42. Where the vegetables grow, the men are
+
+- **Point:** Rural square kilometres with at least 20 ha of greenhouses have 112.5 men per 100 women, those with under 5 ha 98.4.
+- **Data:** eurostat-grid, overture-landuse. Nine countries, 2021.
+- **Map:** Spots with many more men light up in Spain, Italy, Portugal and Greece; then the greenhouses appear under them.
+- **Sure:** medium. **Could be wrong:** Strong in Spain (130 against 103), no effect in Germany, France, Poland and the Netherlands. Greenhouses are unevenly mapped, Portugal rests on 451 people. That it is migrant farm labour is a guess.
+
+### 43. Spain looks empty and lives crowded
+
+- **Point:** The middle Spaniard lives in a square kilometre with 6,304 people, the middle German with 1,946.
+- **Data:** eurostat-grid. 2021.
+- **Map:** Spain goes dark, then a few towers rise.
+- **Sure:** high. **Could be wrong:** Countries place people into cells differently. Spain stays first of ten countries with cells of 2 and 5 km. Not compared with ghs-pop.
+
+### 44. The countryside is male, the city female
+
+- **Point:** In 28 of 29 countries, areas with few people have more men per woman than the big cities.
+- **Data:** eurostat-grid. 2021.
+- **Map:** Female islands in a male sea.
+- **Sure:** high. **Could be wrong:** Age is mixed in. A modest surprise.
+
+### 45. A foreign town in the woods
+
+- **Point:** In one square of 20 km in the north-east of Lithuania 48 % of the people were born abroad.
+- **Data:** eurostat-grid. 2021.
+- **Map:** A dark country with one bright dot.
+- **Sure:** medium. **Could be wrong:** Only one square size tried. The town (Visaginas) and the reason (a Soviet nuclear plant) are from memory.
+
+### 46. Poland's island of children
+
+- **Point:** West of Gdańsk 23.8 % of the people are under 15, in Poland 15.6 %.
+- **Data:** eurostat-grid. 2021.
+- **Map:** One glowing patch.
+- **Sure:** medium. **Could be wrong:** First also with squares of 10 and 40 km. The reason is open; suburbs may play in.
 
 ## Did not hold
 
@@ -350,6 +396,7 @@ Kept so that nobody proposes them again.
 - **Home advantage in football is dying.** Not in this data: 63 % of the points in the 1970s, 62 % in the 2020s.
 - **Switzerland has the most railway stations.** An artefact of the list, which counts bus stops.
 - **Germany is the land of castles.** The list takes only castles with an article and a photo.
+- **In north-west Spain 40 % moved within a year.** The census grid says so; not believed, probably a fault in its columns.
 - **Doctors go where the old people are.** No link (rank correlation -0.12).
 
 ## Not checked

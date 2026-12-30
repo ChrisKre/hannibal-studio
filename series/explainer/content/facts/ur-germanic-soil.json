@@ -1,0 +1,20 @@
+{
+  "claim": "According to Lietz, the traces of Slavic and Baltic settlement in thousands of official place names did not fit the picture of \"ur-Germanic soil in the East\", and were to be removed as far as possible",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lietz-47",
+      "words": "Diese Zeugnisse slawischer und baltischer Besiedlung passten nicht in das „reinrassige“ Bild vom „urgermanischen Boden im Osten“ und sollten im Rahmen der Möglichkeiten beseitigt werden"
+    },
+    {
+      "source": "lietz-47",
+      "words": "in Tausenden von amtlichen Ortsnamen"
+    }
+  ],
+  "when": "1933 to 1945",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "17d414cc0c71b088c756719bf33f60433e3f0b15c4db38c26dd1f666ca0eb6ac"
+  }
+}

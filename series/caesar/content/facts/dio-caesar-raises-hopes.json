@@ -1,0 +1,31 @@
+{
+  "claim": "Cassius Dio says Caesar neither trusted the Helvetii nor meant to let them pass, but was not yet well prepared, and so said he would consult his officers and answer on a set day, and even held out some hope that he would let them through; meanwhile he fortified the most important points with ditch and wall",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "dio-foster-38-31",
+      "words": "he offered some little hope of his granting them the passage"
+    },
+    {
+      "source": "dio-greek-38-31",
+      "words": "μήτε ἐπίστευεν αὐτοῖς μήτε προχωρῆσαί ποι ἐπιτρέψειν ἔμελλεν"
+    },
+    {
+      "source": "dio-greek-38-31",
+      "words": "οὐδέπω καλῶς παρεσκεύαστο"
+    },
+    {
+      "source": "dio-greek-38-31",
+      "words": "τι καὶ ἐλπίδος, ὡς καὶ ἐπιτρέψων σφίσι τὴν δίοδον, ὑπετείνατο"
+    },
+    {
+      "source": "dio-greek-38-31",
+      "words": "τὰ ἐπικαιρότατα διετάφρευσε καὶ ἀπετείχισεν"
+    }
+  ],
+  "status": "compared",
+  "hook": "In Dio he even lets them hope",
+  "compared": {
+    "hash": "9149c2110a58da0c726ce030b41cb3ca74523daa4c4a170dbe290b153ec486f8"
+  }
+}

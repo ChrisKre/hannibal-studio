@@ -1,0 +1,16 @@
+{
+  "claim": "All 38 listed places ending in -fehn lie in Lower Saxony",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "ortsnamen-gezaehlt",
+      "words": "-fehn: 38, all in Lower Saxony"
+    }
+  ],
+  "when": "today",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "75c43493dad52c5279536f51081469fb22b54f5e9386247fda26e45e93ff347d"
+  }
+}

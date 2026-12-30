@@ -1,0 +1,15 @@
+{
+  "claim": "Caesar led the army from the land of the Allobroges to the Segusiavi, whom he himself calls the first people outside the province, across the Rhône",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "caesar-gallic-latin-1-10",
+      "words": "ab Allobrogibus in Segusiavos exercitum ducit. Hi sunt extra provinciam trans Rhodanum primi"
+    }
+  ],
+  "status": "compared",
+  "hook": "He says it himself, in passing: this is no longer his province",
+  "compared": {
+    "hash": "4780c2b2a5f536b9ae74852416fe995e61b0cd81c0c64169c98e64ccdca1a1bf"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "claim": "Of the 79 names changed in Saxony, 62 were changed back, 78.5 percent. In Brandenburg it was 14 of 54, 26 percent",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "lietz-49",
+      "words": "Zahl der Rückbenennungen: Sachsen 62 (Land Sachsen: 13, ehem. Schlesien: 49); Brandenburg 14"
+    },
+    {
+      "source": "lietz-49",
+      "words": "Sachsen 78,5% (Land Sachsen: 65 %, ehem. Schlesien: 83 %); Brandenburg 26%"
+    },
+    {
+      "source": "lietz-49",
+      "words": "Sachsen 79 (Land Sachsen: 20, Prov. Schlesien: 59); Brandenburg 54"
+    }
+  ],
+  "when": "1945 to 2004",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "16a80b4666b1709da2dede39df81bf094f81bf84dadd82e0f7fb074fac38c426"
+  }
+}

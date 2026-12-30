@@ -1,0 +1,16 @@
+{
+  "claim": "In the Old Sorbian language area, place names with the suffix -ov are possessive, formed from the name of a person, and follow later than those with -ici",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "wenzel-geographie-328",
+      "words": "Ihnen folgen, zeitlich mehr oder weniger deutlich gestaffelt, die possessivischen, also von PersN abgeleiteten OrtsN mit den Suffixen -jь, -in und -ov"
+    }
+  ],
+  "when": "the time of the Slavic settlement",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "d249b7a8e25fd5f64db318e5687b36f93e3bb1b1ceb3d585a20f1f7d6f2a1c93"
+  }
+}

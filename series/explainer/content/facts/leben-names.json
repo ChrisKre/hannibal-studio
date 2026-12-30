@@ -1,0 +1,15 @@
+{
+  "claim": "Place names in -leben belong to the Germanic settlement from about the 5th century and are concentrated in the Magdeburger Börde and the Thuringian Basin, where fertile loess soils gave good conditions. The word means something left to someone",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "atlas-ortsnamen-8"
+    }
+  ],
+  "when": "from about the 5th century",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "9ad01cb1c01a98aa4b9521c2ed77b62c48e9c9e596df4635da8c9e690cd1f3a7"
+  }
+}
