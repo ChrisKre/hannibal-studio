@@ -1,0 +1,9 @@
+{
+  "fact": "rain-swells-the-trebia-in-the-night",
+  "hash": "5135614180e0fff021c07aa298a7ee4d4809750ba268325b34c4d552858872f3",
+  "verdict": "supported",
+  "reason": "Polybius 3.72.4 (Greek) has night rain above the camps, the swollen river and infantry barely crossing at chest depth; Livy 21.54.9 gives the same depth and cause, and 21.54.4 starts the action at dawn.",
+  "by": "fact-verifier",
+  "date": "2026-12-30",
+  "doubted": true
+}

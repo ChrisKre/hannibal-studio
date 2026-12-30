@@ -5,12 +5,19 @@
  */
 import { DT, newFeet, walkOn, type Man as Walker } from "../troops/sim.ts";
 export { DT };
-export type Arm = "sword" | "spear" | "javelin" | "bow" | "sling";
+export type Arm = "sword" | "spear" | "javelin" | "bow" | "sling" | "rock";
+/** What a formation is to the simulation; which army may use which stands in ../forms/sheet.ts, with its passage. */
+export interface Form { room: [number, number]; shields: "wall" | "roof" | "ring"; /** The wall comes apart when this share of the front has lost its shield. */ breaks?: number }
 export interface Order {
   id: string; side: 0 | 1 | 2; foe: 0 | 1 | 2; kind: 0 | 1 | 2; files: number; ranks: number; at: [number, number]; h: number;
   /** Room for each, across and in depth. */ room: [number, number]; arm: Arm; shield: 0 | 1 | 2; ammo?: number;
   /** stand: keeps its place. attack: walks up and fights. throw: runs forward `dist`, throws, runs back at `until`. ride: charges at `charges`. drive: elephants. */
-  plan: "stand" | "attack" | "throw" | "ride" | "drive";
+  plan: "stand" | "attack" | "throw" | "ride" | "drive" | "ring" | "mob";
+  form?: Form; /** Formed only when the foe is this near (m), or from this second (roof, ring). */ late?: number;
+  /** Javelins before the swords: at how many metres, how many ranks; `none`: no time, they are dropped. */ volley?: { at: number; ranks: number; none?: boolean };
+  /** Stands this much higher (m), on a rampart. */ z?: number; /** Walks this far (m) and stays. */ stop?: number;
+  /** How many leap onto the wall of shields. */ leap?: number;
+  /** Ring: marches this many abreast before; which files run out, from when to when. Mob: from which bearing to which it surrounds. */ column?: number; sally?: [number, number, number, number][]; arc?: [number, number];
   go?: number; pace?: number; dist?: number; until?: number; charges?: number[]; wheel?: 1 | -1; every?: number;
   /** Metres back from its place where it ends up after throwing; metres forward where riders gather for the next charge. */ home?: number; rally?: number;
   /** Men who fall at most, and between which seconds they may; whom it hits follows from the blows. */ lose?: [number, number, number];
@@ -22,20 +29,23 @@ export interface Body {
   id: number; u: Unit; side: number; kind: 0 | 1 | 2; x: number; y: number; vx: number; vy: number; h: number; own: number[]; file: number; rank: number;
   // On foot
   feet: Walker["feet"]; phase: number; guard: number; cover: number; ax: number; ay: number;
-  act: "" | "stab" | "guard" | "reel" | "throw" | "rear"; a0: number; aT: number; hit: boolean; next: number; foe: Body | null; rush: number;
+  act: "" | "stab" | "guard" | "reel" | "throw" | "rear" | "leap" | "tug"; a0: number; aT: number; hit: boolean; next: number; foe: Body | null; rush: number;
   ammo: number; fear: number; flees: number; dead: number; down: number; low: number; fall: number; load: number;
   // On four legs
   v: number; w: number; roll: number; hoofs: Hoof[]; job: "wait" | "go" | "shy" | "away" | "in"; hd: number; vd: number; hits: number; turned: number; turn: number; charge: number; free: number; side0: number;
+  /** Second he lost his shield; how far it is over his head; where it points (-1 left, 1 right); second a javelin pinned it. */ bare: number; roof: number; edge: number; pin: number; bear: number;
 }
-export interface Unit { o: Order; men: Body[]; x: number; y: number; v: number; lost: number; broke: number; met: number }
-export interface Missile { x: number; y: number; z: number; vx: number; vy: number; vz: number; arm: Arm; by: Body; t0: number; is: "fly" | "ground" | "stuck" | "gone"; on?: Body; shield?: boolean; a?: number; b?: number; dh?: number; t1: number }
+export interface Unit { o: Order; men: Body[]; x: number; y: number; v: number; lost: number; broke: number; met: number; /** 1: in open order, 0: closed up. */ loose: number; formed: number; open: number; gap: number; stage: 0 | 1 | 2; t1: number; cx: number; cy: number }
+export interface Missile { x: number; y: number; z: number; vx: number; vy: number; vz: number; arm: Arm; by: Body; t0: number; is: "fly" | "ground" | "stuck" | "gone"; on?: Body; shield?: boolean; a?: number; b?: number; dh?: number; t1: number; roof?: boolean }
+export interface Prop { x: number; y: number; h: number; t: number; side: number }
+/** What he has in his hand now. */ export const armOf = (m: Body): Arm => (m.u.o.volley && m.ammo > 0 && m.u.stage < 2 ? "javelin" : m.u.o.arm);
 
 const TAU = Math.PI * 2, G = 9.81;
 const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
 const ease = (v: number) => clamp(v) ** 2 * (3 - 2 * clamp(v));
 export const wrap = (a: number) => Math.atan2(Math.sin(a), Math.cos(a));
 /** How fast it leaves the hand (m/s) and how well it is aimed (radians). Javelin: thrown replicas, Milks and others 2019. Arrow and stone: assumed. */
-const FLY = { javelin: [17.5, 0.035, 0.55], bow: [45, 0.012, 0.72], sling: [34, 0.02, 0.7] } as Record<Arm, [number, number, number]>;
+const FLY = { javelin: [17.5, 0.035, 0.55], bow: [45, 0.012, 0.72], sling: [34, 0.02, 0.7], rock: [13, 0.05, 0.55] } as Record<Arm, [number, number, number]>;
 /** Four legs. push, brake (m/s²); grip: sideways (m/s²), 0.6 g is the most measured on polo ponies, riders here use less; turn: fastest on the spot. */
 const LEGS = {
   1: { push: 2.6, brake: 4.6, grip: 4.6, turn: 2.0, mass: 480, r: 0.36, at: [0.85, 0, -0.85], hip: [0.52, 0.15], lift: 0.22 },
@@ -46,16 +56,16 @@ const gait = (kind: number, v: number): [number[], number] => kind === 2 ? [[0, 
 const stride = (kind: number, v: number) => (kind === 2 ? 1.3 + 0.5 * v : 1.15 + 0.55 * v);
 
 export class World {
-  t = 0; units: Unit[] = []; men: Body[] = []; mounts: Body[] = []; flying: Missile[] = [];
-  count = { thrown: 0, shield: 0, body: 0, ground: 0, refused: 0, through: 0, knocked: 0, stopped: 0, inside: 0, stabs: 0 };
+  t = 0; units: Unit[] = []; men: Body[] = []; mounts: Body[] = []; flying: Missile[] = []; props: Prop[] = [];
+  count = { thrown: 0, shield: 0, body: 0, ground: 0, refused: 0, through: 0, knocked: 0, stopped: 0, inside: 0, stabs: 0, roof: 0, pinned: 0, dropped: 0, torn: 0 };
   private s: number; private grid = new Map<number, Body[]>(); private tick = 0;
   constructor(orders: Order[], seed = 7) {
     this.s = seed * 7919 + 13;
     for (const o of orders) {
-      const u: Unit = { o, men: [], x: o.at[0], y: o.at[1], v: 0, lost: 0, broke: Infinity, met: Infinity }; this.units.push(u);
+      const u: Unit = { o, men: [], x: o.at[0], y: o.at[1], v: 0, lost: 0, broke: Infinity, met: Infinity, loose: o.form && o.late === undefined ? 0 : 1, formed: o.form && o.late === undefined ? 0 : Infinity, open: Infinity, gap: 99, stage: 0, t1: 0, cx: o.at[0], cy: o.at[1] }; this.units.push(u);
       for (let r = 0; r < o.ranks; r++) for (let f = 0; f < o.files; f++) {
         const own = Array.from({ length: 8 }, () => this.r());
-        const m = { id: this.men.length, u, side: o.side, kind: o.kind, vx: 0, vy: 0, h: o.h + (own[0]! - 0.5) * 0.25, own, file: f, rank: r, phase: this.r() * TAU, guard: 0, cover: 0, ax: 0, ay: 0, act: "", a0: 0, aT: 1, hit: false, next: 0, foe: null, rush: -9, ammo: o.ammo ?? 0, fear: 0, flees: Infinity, dead: Infinity, down: Infinity, low: 0, fall: 0, load: 0, v: 0, w: 0, roll: 0, hoofs: [], job: "wait", hd: o.h, vd: 0, hits: 0, turned: Infinity, turn: o.wheel ?? 1, charge: -1, free: o.kind ? 99 : 0, side0: 0, sx: 0, sy: 0, px: 0, py: 0 } as unknown as Body;
+        const m = { id: this.men.length, u, side: o.side, kind: o.kind, vx: 0, vy: 0, h: o.h + (own[0]! - 0.5) * 0.25, own, file: f, rank: r, phase: this.r() * TAU, guard: 0, cover: 0, ax: 0, ay: 0, act: "", a0: 0, aT: 1, hit: false, next: 0, foe: null, rush: -9, ammo: o.ammo ?? 0, fear: 0, flees: Infinity, dead: Infinity, down: Infinity, low: 0, fall: 0, load: 0, v: 0, w: 0, roll: 0, hoofs: [], job: "wait", hd: o.h, vd: 0, hits: 0, turned: Infinity, turn: o.wheel ?? 1, charge: -1, free: o.kind ? 99 : 0, side0: 0, sx: 0, sy: 0, px: 0, py: 0, bare: Infinity, roof: 0, edge: 0, pin: Infinity, bear: 0 } as unknown as Body;
         [m.x, m.y] = this.slot(m); m.feet = newFeet(m.x, m.y, m.h);
         if (m.kind) { const L = LEGS[m.kind]; m.hoofs = [[-1, 1], [1, 1], [-1, -1], [1, -1]].map(([a, b]) => { const [x, y] = this.hip(m, a! * L.hip[0], b! * L.hip[1], m.h); return { x, y, z: 0, fx: x, fy: y, up: false, u: 0 }; }); m.phase = this.r(); this.mounts.push(m); }
         u.men.push(m); this.men.push(m);
@@ -66,9 +76,10 @@ export class World {
   private n(): number { return (this.r() + this.r() + this.r() - 1.5) * 1.6; }
   private hip(m: Body, a: number, b: number, h: number): [number, number] { return [m.x + Math.cos(h) * a - Math.sin(h) * b, m.y + Math.sin(h) * a + Math.cos(h) * b]; }
   /** A man's place in his unit; the looser the unit stands, the less exactly. */
-  slot(m: Body, ahead = 0): [number, number] {
-    const { o } = m.u, [c, q] = [Math.cos(o.h), Math.sin(o.h)], loose = o.room[0] - 0.8;
-    const side = (m.file - (o.files - 1) / 2) * o.room[0] + (m.own[1]! - 0.5) * 0.35 * loose, back = m.rank * o.room[1] + (m.own[2]! - 0.5) * 0.45 * loose - ahead;
+  slot(m: Body, ahead = 0, rank = m.rank): [number, number] {
+    const { o } = m.u, [c, q] = [Math.cos(o.h), Math.sin(o.h)], f = o.form, l = m.u.loose, room = f ? [f.room[0] + l * (o.room[0] - f.room[0]), f.room[1] + l * (o.room[1] - f.room[1])] : o.room, loose = f ? Math.max(0, room[0]! - 0.8) : room[0]! - 0.8;
+    if (o.column && m.u.formed === Infinity) { const i = m.u.men.length ? m.id - m.u.men[0]!.id : m.rank * o.files + m.file, k = o.column, a = (i % k - (k - 1) / 2) * 1.05, b = Math.floor(i / k) * 1.35; return [m.u.x - b * c + a * q, m.u.y - b * q - a * c]; }
+    const side = (m.file - (o.files - 1) / 2) * room[0]! + (m.own[1]! - 0.5) * 0.35 * loose, back = rank * room[1]! + (m.own[2]! - 0.5) * 0.45 * loose - ahead;
     return [m.u.x - back * c + side * q, m.u.y - back * q - side * c];
   }
   up(m: Body): boolean { return m.dead > this.t && m.low < 0.3; }
@@ -89,9 +100,66 @@ export class World {
     this.tick++; this.t = this.tick * DT;
   }
   private captain(u: Unit): void {
-    const { o } = u, t = this.t; if (o.plan !== "attack" || u.met < Infinity || t < (o.go ?? 0)) return;
+    const { o } = u, t = this.t; if (o.form || o.volley || o.plan === "mob") this.shape(u);
+    if ((o.stop !== undefined && Math.hypot(u.x - o.at[0], u.y - o.at[1]) > o.stop - 0.4 * u.v) || (u.stage === 1) || (o.plan === "ring" && u.formed < Infinity)) { u.v = Math.max(0, u.v - 1.6 * DT); u.x += Math.cos(o.h) * u.v * DT; u.y += Math.sin(o.h) * u.v * DT; return; }
+    if (u.stage === 2 && u.met === Infinity && t > (o.go ?? 0)) { u.v += (2.9 - u.v) * 1.1 * DT; u.x += Math.cos(o.h) * u.v * DT; u.y += Math.sin(o.h) * u.v * DT; return; }
+    if ((o.plan !== "attack" && o.plan !== "ring") || u.met < Infinity || t < (o.go ?? 0)) return;
     u.v += (o.pace! - u.v) * 1.2 * DT; u.x += Math.cos(o.h) * u.v * DT; u.y += Math.sin(o.h) * u.v * DT;
   }
+  /** Closes up, opens, throws, forms the ring: what a unit does as one. */
+  private shape(u: Unit): void {
+    const { t } = this, { o } = u, [c, q] = [Math.cos(o.h), Math.sin(o.h)];
+    if (this.tick % 6 === 0) { u.gap = 99; const front = Math.max(...u.men.filter((m) => this.up(m)).map((m) => (m.x - u.x) * c + (m.y - u.y) * q)); for (const p of this.men) if (p.side === o.foe && !p.u.o.z && this.up(p) && p.flees > t) u.gap = Math.min(u.gap, (p.x - u.x) * c + (p.y - u.y) * q - front); }
+    if (o.volley && t > (o.go ?? 0)) {
+      if (u.stage === 0 && u.gap < o.volley.at) { u.stage = o.volley.none ? 2 : 1; u.t1 = t; }
+      if (u.stage === 1 && (t > u.t1 + 5 || (t > u.t1 + 1.5 && !u.men.some((m) => this.up(m) && m.rank < o.volley!.ranks && (m.ammo > 0 || m.act === "throw"))))) { u.stage = 2; u.t1 = t; }
+      // Whoever still has a javelin lets it fall and draws the sword.
+      if (u.stage === 2) for (const m of u.men) if (m.ammo > 0 && t > u.t1 + 0.6 * m.own[3]!) { m.ammo = 0; const a = m.h + 1.2 * (m.own[5]! - 0.5); this.flying.push({ x: m.x + 0.5 * Math.sin(m.h), y: m.y - 0.5 * Math.cos(m.h), z: 0, vx: Math.cos(a), vy: Math.sin(a), vz: 0, arm: "javelin", by: m, t0: t, is: "ground", t1: t }); }
+    }
+    if (!o.form) return;
+    if (u.formed === Infinity && (o.form.shields === "wall" ? u.gap < o.late! : t > o.late!)) { u.formed = t; if (o.form.shields === "ring") this.assign(u); }
+    if (o.form.breaks && u.open === Infinity && this.tick % 6 === 0) { const front = u.men.filter((m) => this.up(m) && this.ahead(m) === 0); if (front.length && front.filter((m) => m.bare <= t).length / front.length >= o.form.breaks) u.open = t; }
+    const to = u.formed <= t && u.open > t ? 0 : 1; u.loose += clamp(to - u.loose, -DT / 2.2, DT / 4);
+  }
+  /** How many of his file still stand before him. */
+  ahead(m: Body): number { let n = 0; for (const p of m.u.men) if (p.file === m.file && p.rank < m.rank && p.dead > this.t) n++; return n; }
+  /** Out of the column each goes to a place of the ring near him: places are swapped as long as that saves way. */
+  private assign(u: Unit): void {
+    const { o } = u, L = (Math.ceil(u.men.length / o.column!) - 1) * 1.35 * 0.5; u.cx = u.x - Math.cos(o.h) * L; u.cy = u.y - Math.sin(o.h) * L;
+    const spot = (m: Body, f: number, r: number) => { const [x, y] = this.round(u, f, r); return Math.hypot(x - m.x, y - m.y) ** 2; };
+    for (let k = 0; k < 12; k++) for (const a of u.men) for (const b of u.men) if (a.id < b.id && spot(a, b.file, b.rank) + spot(b, a.file, a.rank) < spot(a, a.file, a.rank) + spot(b, b.file, b.rank) - 1e-6) [a.file, a.rank, b.file, b.rank] = [b.file, b.rank, a.file, a.rank];
+  }
+  private round(u: Unit, file: number, rank: number): [number, number, number] { const { o } = u, a = (file / o.files) * TAU, R = (o.files * o.form!.room[0]) / TAU - rank * o.form!.room[1]; return [u.cx + R * Math.cos(a), u.cy + R * Math.sin(a), a]; }
+  /** Those in the ring, those who run out of it, and the crowd around them. */
+  private around(m: Body): [number, number, number, number, number, boolean] {
+    const { t } = this, { u } = m, { o } = u, k = m.own;
+    if (o.plan === "ring") {
+      if (u.formed === Infinity) { const [x, y] = this.slot(m); return [(x - m.x) * 1.5 + u.v * Math.cos(o.h), (y - m.y) * 1.5 + u.v * Math.sin(o.h), o.h, 2.2, 0, false]; }
+      const r = this.ahead(m); let [x, y, a] = this.round(u, m.file, r); let fast = 2.6;
+      const out = o.sally?.find(([f0, f1, t0, t1]) => m.file >= f0 && m.file <= f1 && t > t0 + 0.7 * k[3]! && t < t1 + 0.8 * k[4]!);
+      if (out) { a = ((out[0] + out[1]) / 2 / o.files) * TAU; const w = (m.file - (out[0] + out[1]) / 2) * 1.25, d = 19 - r * 1.5; [x, y] = [u.cx + Math.cos(a) * d - Math.sin(a) * w, u.cy + Math.sin(a) * d + Math.cos(a) * w]; fast = 3.6; const f = m.foe; if (f) { const d2 = Math.hypot(f.x - m.x, f.y - m.y); if (d2 < 3) [x, y] = [f.x, f.y]; this.blow(m, f, d2, 1.75); } }
+      const [dx, dy] = [x - m.x, y - m.y], d = Math.hypot(dx, dy), g = Math.min(1.6, fast / Math.max(d, 0.1)); return [d > 0.12 ? dx * g : 0, d > 0.12 ? dy * g : 0, d > 2.5 ? Math.atan2(dy, dx) : a, fast, 1, false];
+    }
+    const ring = this.units.find((w) => w.o.plan === "ring")!, [cx, cy] = ring.formed < Infinity ? [ring.cx, ring.cy] : [ring.x - 9 * Math.cos(ring.o.h), ring.y - 9 * Math.sin(ring.o.h)];
+    if (t < (o.go ?? 0) + 1.2 * k[3]!) return [0, 0, Math.atan2(cy - m.y, cx - m.x), 1, 0, false];
+    if (!u.t1) { u.t1 = t; const [a0, a1] = o.arc!, mid = (a0 + a1) / 2, on = u.men.map((p) => [mid + wrap(Math.atan2(p.y - cy, p.x - cx) - mid), p] as const).sort((a, b) => a[0] - b[0]); on.forEach(([, p], i) => (p.bear = a0 + ((a1 - a0) * (i + 0.5)) / on.length)); }
+    // Whoever runs at him he gives way to, and comes back when the other turns round.
+    let [near, who]: [number, Body | null] = [9.5, null]; for (const p of ring.men) if (this.up(p)) { const d = Math.hypot(p.x - m.x, p.y - m.y); if (d < near) [near, who] = [d, p]; }
+    if (who && (who as Body).vx * (m.x - (who as Body).x) + (who as Body).vy * (m.y - (who as Body).y) > 0.6 * near) { const a = Math.atan2(m.y - (who as Body).y, m.x - (who as Body).x) + 0.5 * (k[5]! - 0.5); return [Math.cos(a) * 4.1, Math.sin(a) * 4.1, a, 4.3, 0, false]; }
+    const have = Math.atan2(m.y - cy, m.x - cx), turn = wrap(m.bear - have), a = have + clamp(turn, -0.45, 0.45), dart = m.act === "throw" ? 2.4 * Math.sin(Math.PI * clamp((t - m.a0) / m.aT)) : 0.9 * Math.sin(t * (0.5 + 0.4 * k[6]!) + 6 * k[7]!), R = o.dist! + 7 * k[0]! + (Math.abs(turn) > 0.5 ? 3 : 0) - dart;
+    const [dx, dy] = [cx + R * Math.cos(a) - m.x, cy + R * Math.sin(a) - m.y], d = Math.hypot(dx, dy), g = Math.min(1.5, 3.4 / Math.max(d, 0.1)); return [d > 0.3 ? dx * g : 0, d > 0.3 ? dy * g : 0, d > 4 ? Math.atan2(dy, dx) : have + Math.PI, 3.6, 0.3, d < 3.5];
+  }
+  /** In a wall of shields he keeps his place and strikes at what comes to it. */
+  private wall(m: Body, foe: Body | null, fd: number): [number, number, number, number] {
+    const r = this.ahead(m), [x, y] = this.slot(m, 0, r); if (r === 0 && m.act !== "tug") this.blow(m, foe, fd, 1.75);
+    return [(x - m.x) * 2.6, (y - m.y) * 2.6, foe && r === 0 && fd < 3 ? m.u.o.h + clamp(wrap(Math.atan2(foe.y - m.y, foe.x - m.x) - m.u.o.h), -0.35, 0.35) : m.u.o.h, r < 2 ? 1 : 0.3];
+  }
+  /** His shield is gone: it lies where it fell, with what stuck in it. */
+  private lose(m: Body, dir: number, far: number): void {
+    m.bare = this.t; const [x, y] = [m.x + Math.cos(dir) * far, m.y + Math.sin(dir) * far]; this.props.push({ x, y, h: dir + m.own[5]! * 2, t: this.t, side: m.side });
+    for (const f of this.flying) if (f.is === "stuck" && f.on === m && f.shield) { f.is = "ground"; f.x = x; f.y = y; f.z = 0; }
+  }
+
   /** Ten times a second: who stands before whom, what rides at whom, how fear runs. */
   private eyes(): void {
     const { t } = this, dt = 6 * DT;
@@ -100,9 +168,11 @@ export class World {
       let [best, at]: [Body | null, number] = [null, 8]; let run = 0, all = 0;
       this.near(m.x, m.y, 8, (q, d) => {
         if (q.side === m.side) { if (d < 3 && q !== m && q.u === m.u) { all++; if (q.flees <= t) run++; } return; }
+        if (!!q.u.o.z !== !!m.u.o.z) return;
         const c = d * (q === m.foe ? 0.75 : 1) * (q.flees <= t ? 1.6 : 1) + Math.abs(q.y - m.y) * 0.5; if (c < at && q.side === m.u.o.foe) [best, at] = [q, c]; });
       m.foe = best; const { o } = m.u;
       if (best && o.plan === "attack" && Math.hypot((best as Body).x - m.x, (best as Body).y - m.y) < 4) m.u.met = Math.min(m.u.met, t);
+      if (o.leap && best && t > m.u.met + 2 && this.count.torn < o.leap && m.rank === 0 && !m.act && (best as Body).u.o.form && (best as Body).u.open > t && (best as Body).bare > t && Math.hypot((best as Body).x - m.x, (best as Body).y - m.y) < 2.1 && this.r() < 0.05) this.do(m, "leap", 1.9);
       if (o.breaks) {
         if (m.u.broke === Infinity) { for (const h of this.mounts) if (h.side !== m.side && h.job === "go" && Math.hypot(h.x - m.x, h.y - m.y) < o.breaks.near) m.u.broke = t; }
         else {
@@ -140,7 +210,13 @@ export class World {
     if (t >= m.flees) {
       const v = (3.4 + 1.5 * k[0]!) * ease((t - m.flees) / 0.9), a = o.h + Math.PI + (k[5]! - 0.5) * 0.9;
       [wx, wy, look, most, top] = [Math.cos(a) * v, Math.sin(a) * v, a, 5.2, 4.8];
-    } else if (o.plan === "attack" && u.met < Infinity) { [wx, wy, look, guard] = this.duel(m, foe, fd); top = m.rush > t ? 5.5 : 3.6; most = 3; }
+    } else if (o.plan === "ring" || o.plan === "mob") { let may: boolean; [wx, wy, look, most, guard, may] = this.around(m); top = 5; if (o.plan === "mob") this.shoot(m, may); }
+    else if (m.act === "leap" && foe) {
+      const p = (t - m.a0) / m.aT, e = fd - (p < 0.72 ? 0.8 : 1.8); [wx, wy, look, guard, most, top] = [((foe.x - m.x) / fd) * e * 3, ((foe.y - m.y) / fd) * e * 3, Math.atan2(foe.y - m.y, foe.x - m.x), 1, 3.2, 9];
+      if (!m.hit && p > 0.5) { m.hit = true; if (foe.bare > t && fd < 1.5) { this.count.torn++; this.lose(foe, look + Math.PI / 2, 1.1); this.hurt(foe, look, 0.7); } }
+    }
+    else if (o.plan === "attack" && u.met < Infinity && o.form?.shields === "wall" && u.open > t && u.formed <= t) { [wx, wy, look, guard] = this.wall(m, foe, fd); top = 5; most = 2.6; }
+    else if (o.plan === "attack" && u.met < Infinity) { [wx, wy, look, guard] = this.duel(m, foe, fd); top = m.rush > t ? 5.5 : 3.6; most = 3; }
     else {
       const out = o.plan === "throw" && t > (o.go ?? 0) + 0.6 * k[3]! && t < o.until! + 0.8 * k[4]! && (m.ammo > 0 || m.act !== "");
       let [x, y] = this.slot(m, out ? o.dist! : o.plan === "throw" && t > (o.go ?? 0) + 3 ? -(o.home ?? 0) : 0); const err = Math.hypot(x - m.x, y - m.y);
@@ -153,7 +229,9 @@ export class World {
       const rider = this.mounts.reduce((d, h) => (h.side !== m.side && h.dead > t && (h.job === "go" || h.job === "shy" || (h.job === "away" && h.v > 1 && Math.hypot(h.x - m.x, h.y - m.y) < 13)) ? Math.min(d, Math.hypot(h.x - m.x, h.y - m.y)) : d), 99);
       if (o.plan === "stand" && rider < 26 - 5 * k[3]!) { guard = 1; look = o.h + 0.1 * (k[6]! - 0.5); const press = 0.22 * m.rank * ease((24 - rider) / 14), flinch = m.rank === 0 ? 0.55 * k[4]! * ease((9 - rider) / 5) : 0; wx = (x + c * (press - flinch) - m.x) * 2.4; wy = (y + q * (press - flinch) - m.y) * 2.4; }
       else if (fd < 4) guard = 0.8;
-      this.shoot(m, out || o.plan === "stand");
+      if (o.form && u.formed <= t && u.open > t) guard = o.form.shields === "wall" && m.rank > 1 ? 0.3 : 1; if (o.form?.shields === "roof" && err < 2) look = o.h;
+      if (u.stage === 2) most = 3.6;
+      this.shoot(m, out || o.plan === "stand" || (u.stage === 1 && m.rank < o.volley!.ranks));
       if (m.act === "throw") look = Math.atan2(m.hoofs.length ? 0 : (this.aim(m)?.y ?? m.y + q) - m.y, (this.aim(m)?.x ?? m.x + c) - m.x);
     }
     // An elephant is stepped aside for, by anybody; a horse only by those who are not in a closed line.
@@ -172,6 +250,9 @@ export class World {
     m.guard += (guard - m.guard) * 3 * DT;
     // Something is in the air and will come down here: the shield goes up, late when he sees it late.
     let cover = 0; if (o.shield && t < m.flees && this.tick % 3 === 0) { for (const f of this.flying) if (f.is === "fly" && f.by.side !== m.side) { const T = f.vz < 0 || f.arm === "bow" ? Math.hypot(f.x - m.x, f.y - m.y) / Math.hypot(f.vx, f.vy) : 9; if (T < (f.arm === "sling" ? 0.35 : 0.9) + 0.4 * k[3]! && Math.hypot(f.x + f.vx * T - m.x, f.y + f.vy * T - m.y) < 2.6) { cover = 1; break; } } if (cover) m.side0 = t + 0.7; }
+    if (o.form?.shields === "roof") { const on = u.formed + 0.12 * m.rank + 0.7 * k[4]! < t; m.edge = m.rank === 0 ? 0 : m.file === 0 ? -1 : m.file === o.files - 1 ? 1 : 0; const up = on && m.rank > 0; m.roof += ((up ? 1 : 0) - m.roof) * 3.5 * DT; if (on) m.side0 = m.edge || !m.rank ? t + 0.2 : 0; }
+    // A javelin in the shield: he tugs at it, and many let the shield go (Caesar, Gallic War 1.25).
+    if (m.pin < t && m.bare > t) { if (m.act !== "tug" && t < m.pin + 1) this.do(m, "tug", 1.6 + 2.6 * k[2]!); if (t > m.pin + 1 && m.act !== "tug") { if (this.r() < 0.8) { this.count.dropped++; this.lose(m, o.h + (k[1]! < 0.5 ? 0.6 : -0.6), 0.75); } m.pin = Infinity; } }
     m.cover += ((t < m.side0 ? 1 : 0) - m.cover) * 7 * DT;
   }
   /** Man against man. Who has the longer reach keeps the other at its end; who has the shorter must get past the point, and is safe from it only close up. */
@@ -213,59 +294,66 @@ export class World {
   }
   /** He falls only if the order still wants a man by now; otherwise the shield takes it, or he reels. */
   private hurt(m: Body, from: number, bad: number): boolean {
-    const l = m.u.o.lose, due = l ? l[0] * clamp((this.t - l[1]) / (l[2] - l[1])) : 0;
+    if (m.bare <= this.t) bad += 0.2; const l = m.u.o.lose, due = l ? l[0] * clamp((this.t - l[1]) / (l[2] - l[1])) : 0;
     if (m.u.lost + 0.5 < due && this.r() < 0.35 + bad + 0.3 * (due - m.u.lost - 1)) { m.u.lost++; m.dead = this.t; m.fall = from + this.n() * 0.4; m.act = ""; return true; }
     // Who is about to strike himself mostly still does.
-    if (!m.kind && m.act !== "throw" && (m.act !== "stab" || m.hit || this.r() < 0.35)) this.do(m, this.r() < bad ? "reel" : "guard", 0.5 + 0.25 * this.r()); return false;
+    if (!m.kind && m.act !== "throw" && m.act !== "leap" && m.act !== "tug" && (m.act !== "stab" || m.hit || this.r() < 0.35)) this.do(m, this.r() < bad ? "reel" : "guard", 0.5 + 0.25 * this.r()); return false;
   }
   private aim(m: Body): Body | null { return m.foe && m.foe.u.o.side === m.u.o.foe && m.hd === m.foe.id ? m.foe : this.men[m.hd] ?? null; }
   /** Pick someone within range, go back with the arm, let go. */
   private shoot(m: Body, may: boolean): void {
-    const { t } = this, { o } = m.u; if (!(o.arm in FLY)) return; const [v0, spread, when] = FLY[o.arm]!;
+    const { t } = this, { o } = m.u, arm = armOf(m), h = o.plan === "mob" ? m.h : o.h; if (!(arm in FLY)) return; const [v0, spread, when] = FLY[arm]!;
     if (m.act === "throw") {
-      if (!m.hit && t > m.a0 + when * m.aT) { m.hit = true; m.ammo--; const q = this.aim(m); if (q) this.launch(m, q, v0 * (0.94 + 0.12 * this.r()), spread); }
+      if (!m.hit && t > m.a0 + when * m.aT) { m.hit = true; m.ammo--; const q = this.aim(m); if (q) this.launch(m, q, v0 * (0.94 + 0.12 * this.r()), o.plan === "mob" ? 2.6 * spread : spread); }
       return;
     }
     if (m.act || !may || m.ammo <= 0 || t < (o.go ?? 0) + 0.8 || t < m.next || Math.hypot(m.vx, m.vy) > 1.2) return;
     const R = Math.min(120, 0.86 * v0 * v0 / G), c: Body[] = []; let best: Body | null = null, at = R;
-    for (const q of this.men) if (q.side === o.foe && this.up(q) && (q.kind || q.flees > t)) { const d = Math.hypot(q.x - m.x, q.y - m.y); if (d < R && Math.abs(wrap(Math.atan2(q.y - m.y, q.x - m.x) - o.h)) < 0.7) { c.push(q); const e = d - (q.kind === 2 ? 14 : 0) + 2.5 * Math.abs(q.y - m.y) + (q.kind ? 0 : 5 * this.r()); if (e < at) [best, at] = [q, e]; } }
+    for (const q of this.men) if (q.side === o.foe && this.up(q) && (q.kind || q.flees > t)) { const d = Math.hypot(q.x - m.x, q.y - m.y); if (d < R && Math.abs(wrap(Math.atan2(q.y - m.y, q.x - m.x) - h)) < 0.7) { c.push(q); const e = d - (q.kind === 2 ? 14 : 0) + (o.plan === "mob" ? 0 : o.z ? 0.6 : 2.5) * Math.abs(q.y - m.y) + (q.kind ? 0 : 5 * this.r()); if (e < at) [best, at] = [q, e]; } }
     if (!c.length || !best) return;
     // At close range the man before him; from far off anybody in the mass.
-    m.hd = (o.arm === "javelin" ? best : c[Math.floor(this.r() * c.length)]!).id;
-    this.do(m, "throw", o.arm === "javelin" ? 1 : o.arm === "bow" ? 2 + 0.5 * m.own[2]! : 1.7 + 0.4 * m.own[2]!); m.next = t + (o.every ?? 3) * (0.75 + 0.5 * this.r());
+    m.hd = (arm === "javelin" || arm === "rock" ? best : c[Math.floor(this.r() * c.length)]!).id;
+    this.do(m, "throw", arm === "javelin" || arm === "rock" ? 1 : o.arm === "bow" ? 2 + 0.5 * m.own[2]! : 1.7 + 0.4 * m.own[2]!); m.next = t + (o.every ?? 3) * (0.75 + 0.5 * this.r());
   }
   private launch(m: Body, q: Body, v0: number, spread: number): void {
-    const z = m.kind ? 2.1 : 1.75, high = q.kind === 2 ? 1.9 : q.kind ? 1.4 : 1.05; let T = 0.5, d = 0, a = 0; const own = m.kind ? m.v * 0.6 : 0; v0 += own;
+    const z = (m.kind ? 2.1 : 1.75) + (m.u.o.z ?? 0), high = q.kind === 2 ? 1.9 : q.kind ? 1.4 : 1.05; let T = 0.5, d = 0, a = 0; const own = m.kind ? m.v * 0.6 : 0; v0 += own;
     for (let i = 0; i < 4; i++) { const [x, y] = [q.x + q.vx * T - m.x, q.y + q.vy * T - m.y]; d = Math.hypot(x, y); a = Math.atan2(y, x); const s = clamp((G * d - 0) / (v0 * v0), 0, 1); const el = 0.5 * Math.asin(s) - 0.5 * Math.atan2(z - high, d); T = d / (v0 * Math.cos(el)); }
-    const el = 0.5 * Math.asin(clamp((G * d) / (v0 * v0))) - 0.5 * Math.atan2(z - high, d) * 1 + this.n() * spread, h = a + this.n() * spread;
+    const el = (m.u.o.z ? Math.atan2(high - z, d) + (0.5 * G * d) / (v0 * v0) : 0.5 * Math.asin(clamp((G * d) / (v0 * v0))) - 0.5 * Math.atan2(z - high, d) * 1) + this.n() * spread, h = a + this.n() * spread;
     this.count.thrown++;
-    this.flying.push({ x: m.x + 0.5 * Math.cos(h), y: m.y + 0.5 * Math.sin(h), z, vx: v0 * Math.cos(el) * Math.cos(h), vy: v0 * Math.cos(el) * Math.sin(h), vz: v0 * Math.sin(el), arm: m.kind ? "javelin" : m.u.o.arm, by: m, t0: this.t, is: "fly", t1: 0 });
+    this.flying.push({ x: m.x + 0.5 * Math.cos(h), y: m.y + 0.5 * Math.sin(h), z, vx: v0 * Math.cos(el) * Math.cos(h), vy: v0 * Math.cos(el) * Math.sin(h), vz: v0 * Math.sin(el), arm: m.kind ? "javelin" : armOf(m), by: m, t0: this.t, is: "fly", t1: 0 });
   }
   /** A thrown thing falls as a stone falls, and strikes what is there: a shield, a man, the ground. */
   private fly(): void {
     const { t } = this;
     for (const f of this.flying) {
+      // Who stands long under missiles knocks off what sticks in his shield.
+      if (f.is === "stuck" && f.shield && f.on!.u.o.form && f.on!.u.o.form.shields !== "wall" && t > f.t1 + 3 + 7 * f.on!.own[2]! && !f.roof) { const m = f.on!, a = m.h + f.b! * 2; f.is = "ground"; f.x = m.x + 0.8 * Math.cos(a); f.y = m.y + 0.8 * Math.sin(a); f.z = 0; }
       if (f.is !== "fly") continue;
       const [x, y, z] = [f.x, f.y, f.z]; f.vz -= G * DT; f.x += f.vx * DT; f.y += f.vy * DT; f.z += f.vz * DT;
-      const v = Math.hypot(f.vx, f.vy), dir = Math.atan2(f.vy, f.vx); let [hit, at]: [Body | null, number] = [null, 2], inShield = false;
+      const v = Math.hypot(f.vx, f.vy), dir = Math.atan2(f.vy, f.vx); let [hit, at]: [Body | null, number] = [null, 2], inShield = false, onRoof = false;
       const test = (m: Body) => {
         if (m === f.by || m.side === f.by.side || !this.up(m)) return;
         const [rx, ry] = [m.x - x, m.y - y], [dx, dy] = [f.x - x, f.y - y], u = clamp((rx * dx + ry * dy) / (dx * dx + dy * dy)), side = Math.abs(rx * dy - ry * dx) / Math.hypot(dx, dy), h = z + (f.z - z) * u, far = Math.hypot(rx - dx * u, ry - dy * u);
         if (m.kind) { if (far < (m.kind === 2 ? 1.0 : 0.55) && h < (m.kind === 2 ? 2.6 : 2.1) && u < at) [hit, at, inShield] = [m, u, false]; return; }
-        const big = m.u.o.shield, face = Math.cos(wrap(dir + Math.PI - m.h)), up = 0.3 * m.cover;
+        if (m.roof > 0.6 && z > 1.88 && f.z <= 1.88) { const s = (z - 1.88) / (z - f.z), [ex, ey] = [x + dx * s - m.x, y + dy * s - m.y], [ch, sh] = [Math.cos(m.h), Math.sin(m.h)]; if (Math.abs(ex * ch + ey * sh - 0.5) < 0.58 && Math.abs(ey * ch - ex * sh + 0.12 * m.edge) < 0.36 && s < at) { [hit, at, inShield] = [m, s, true]; onRoof = true; } if (!m.edge) return; }
+        const big = m.bare <= t ? 0 : m.u.o.shield, face = Math.cos(wrap(dir + Math.PI - m.h + (m.roof > 0.6 ? (m.edge * Math.PI) / 2 : 0))), up = 0.3 * m.cover;
         if (far > 0.75) return;
-        const wide = big === 2 ? 0.42 : 0.3, inS = big > 0 && m.flees > t && face > 0.3 && side < wide && h > (big === 2 ? 0.3 : 0.6) + up && h < (big === 2 ? 1.42 : 1.35) + up;
-        if ((inS || (side < 0.23 && h < 1.72)) && u < at) [hit, at, inShield] = [m, u, inS];
+        const wide = big === 2 ? 0.42 : 0.3, inS = big > 0 && !(m.roof > 0.6 && !m.edge) && m.flees > t && face > 0.3 && side < wide && h > (big === 2 ? 0.3 : 0.6) + up && h < (big === 2 ? 1.42 : 1.35) + up;
+        if ((inS || (side < 0.23 && h < 1.72)) && u < at) { [hit, at, inShield] = [m, u, inS]; onRoof = false; }
       };
       this.near(f.x, f.y, 1.6, test); for (const m of this.mounts) if (Math.hypot(m.x - f.x, m.y - f.y) < 2.4) test(m);
       if (hit) {
         const m = hit as Body, d = wrap(dir - m.h); [f.is, f.on, f.shield, f.t1, f.dh] = ["stuck", m, inShield, t, d]; const back = inShield ? 0.42 : m.kind ? 0.3 : 0.12;
         [f.a, f.b] = inShield ? [back, clamp(-(f.x - m.x) * Math.sin(m.h) + (f.y - m.y) * Math.cos(m.h), -0.25, 0.25)] : [(m.kind ? clamp((f.x - m.x) * Math.cos(m.h) + (f.y - m.y) * Math.sin(m.h), -1, 1) : 0.05), m.kind ? Math.sign(wrap(dir + Math.PI - m.h)) * (m.kind === 2 ? 0.6 : 0.28) : 0];
         f.z = z + (f.z - z) * at; if (f.arm === "sling") { f.is = "gone"; }
+        if (onRoof) { f.roof = true; this.count.roof++; [f.a, f.b] = [clamp((f.x - m.x) * Math.cos(m.h) + (f.y - m.y) * Math.sin(m.h), 0, 1), clamp(-(f.x - m.x) * Math.sin(m.h) + (f.y - m.y) * Math.cos(m.h), -0.3, 0.3)]; }
+        // Where the shields lie over one another, one javelin holds two of them.
+        const w = m.u; if (inShield && f.arm === "javelin" && w.o.form?.shields === "wall" && w.formed <= t && w.open > t) { if (m.pin === Infinity) m.pin = t + 0.3; const q = Math.abs(f.b!) > 0.08 ? w.men.find((p) => p !== m && this.up(p) && p.bare > t && p.pin === Infinity && Math.hypot(p.x - m.x, p.y - m.y) < 0.95 && Math.sign(-(p.x - m.x) * Math.sin(m.h) + (p.y - m.y) * Math.cos(m.h)) === Math.sign(f.b!) && Math.abs((p.x - m.x) * Math.cos(m.h) + (p.y - m.y) * Math.sin(m.h)) < 0.45) : undefined; if (q) { q.pin = t + 0.3; this.count.pinned++; } }
         const p = (f.arm === "javelin" ? 0.9 : 0.35) / (m.kind ? 9 : 1); m.vx += Math.cos(dir) * p; m.vy += Math.sin(dir) * p;
         // A javelin that strikes a shield squarely can go through it, when the order still wants a man.
-        const deep = inShield && !m.kind && this.r() < (f.arm === "javelin" ? 0.5 : 0.2) && this.hurt(m, dir, 0.1); if (deep) { this.count.shield++; f.shield = false; [f.a, f.b] = [0.1, 0]; }
+        const deep = inShield && !m.kind && this.r() < (f.arm === "javelin" ? 0.5 : 0.2) && !onRoof && this.hurt(m, dir, 0.1); if (deep) { this.count.shield++; f.shield = false; [f.a, f.b] = [0.1, 0]; }
         else if (inShield) { this.count.shield++; if (f.arm !== "sling") m.load++; if (!m.act) this.do(m, "guard", 0.45); } else { this.count.body++; m.hits++; if (this.hurt(m, dir, 0.7) || m.kind) f.shield = false; else f.is = "gone"; }
+        if (f.arm === "rock") { f.is = "ground"; f.x -= Math.cos(dir) * 0.6; f.y -= Math.sin(dir) * 0.6; f.z = 0; }
       } else if (f.z <= 0) { this.count.ground++; f.is = "ground"; f.z = 0; f.t1 = t; f.dh = dir; f.a = Math.atan2(f.vz, v); }
     }
   }

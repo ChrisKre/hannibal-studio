@@ -65,10 +65,49 @@ What is seen, second by second, for one script on one stage. `src/scene/model.ts
 | **Sound cues** `sounds` (#324): which sound plays when. Elements bring default sounds; a cue replaces, adds or silences one | [Voice and sound](../voice-and-sound/formats.md#sound-cues-in-a-scene) |
 | **Cities** `cities` ([#521](https://github.com/ChrisKre/hannibal-studio/issues/521)), campaign map only: `[{ at, seconds, show: { "*": "hidden", "saguntum": "large" } }]`. Each city with a model becomes `hidden`, `visible`, `named`, `lit` (in warm light, the rest darker) or `large`; each step has all of the one before. `*` means all the others. It stays so until a later key names it; a scene without `cities` names all. Out of `hidden` it rises over `seconds`: hill, houses, name. A group `fire` or `blaze` that stands in a city sets it alight. It says what the viewer sees, never who holds a city | A city without a model, an unknown word, an empty `show`, a key before the one above it |
 | **An army's order and leader** `orders`, `leader` on a group with `men` ([#417](https://github.com/ChrisKre/hannibal-studio/issues/417), `src/scene/host.ts`). `orders: [{ at, order }]`, `column`, `loose` or `closed`, how its small men go; a column until the first entry (`src/scene/column.ts`), each change over four seconds. `leader: { person, keys?, number? }`, campaign map only: whose banner stands at the army's head and goes with it, with the name and the number of men (everyone in `portraits.people` or `banner.letters` of `data/block-style.json`) (`number: false` leaves the number out); `keys: [{ at, seconds?, show }]`, `large` (from the start), `small` or `hidden` ([what it looks like](../campaign-map/README.md#the-army-and-its-commander)) | Either without `men`; a person without a banner, on the other side, or already in the scene; entries out of order; a leader in a close scene |
-| **Look of the troops** `troops` ([#551](https://github.com/ChrisKre/hannibal-studio/issues/551)): `[{ at, look }]`, `look` one of `blocks`, `mass` (a living mass), `men`. It holds from its second until the next entry, as a cut; a scene without it draws blocks. On a campaign map `men` draws every army that says its `men` as small men, one for 500. Only the drawing changes, never what happens ([the looks](../renderer/README.md#three-looks-for-troops)) | An unknown look, an entry before the one above it; `mass` on a campaign map |
+| **Look of the troops** `troops` ([#551](https://github.com/ChrisKre/hannibal-studio/issues/551)): `[{ at, look }]`, `look` one of `blocks`, `mass` (a living mass), `men`. It holds from its second until the next entry, as a cut. **Leave it out:** the scene then has the look of its series ([`troops` in `data/series.json`](../shared-studio/README.md#settings-of-a-series)). It is there to try another look. On a campaign map `men` draws every army that says its `men` as small men, one for 500. Only the drawing changes, never what happens ([the looks](../renderer/README.md#three-looks-for-troops)) | An unknown look, an entry before the one above it; `mass` on a campaign map |
 | **Spotlight** `spotlights`: `{ on, from, to, seconds }`: the world greys and darkens and the plates of `on` (area ids or the realm file's sides) lift, their shadows falling further, while the voice names them; it falls and lifts over `seconds` (1 unless said). A mood: it claims nothing | A name that is neither an area nor a side |
 
-`npm run scene -- stills SCENE T… --size 1280x720` draws smaller pictures, for the storyboard.
+`npm run scene -- stills SCENE T… --size 1280x720` draws smaller pictures. A storyboard's pictures come from [sketches](../storyboard-and-elements/formats.md#sketches-contentsketchesidjson).
+
+## Stops
+
+**A trial, not yet a rule** ([#894](https://github.com/ChrisKre/hannibal-studio/issues/894), [what is open](proposal.md#where-every-army-stops)). `content/stops/SCRIPT.json` says where every army stops on the campaign map; `src/scene/stops.ts` reads and checks it. Only a script that has such a file is looked at. It works from the storyboard on, before a scene exists.
+
+```json
+{ "format": 1, "script": "alpenuebergang-a", "stage": "campaign", "after": "rhone-uebergang-d",
+  "covers": ["insel-brueder"],
+  "rivers": [{ "id": "rhone", "name": "Rhône", "through": [4.68, 43.83] }],
+  "stops": [{
+    "id": "heer-an-der-insel", "army": "carthaginian-army",
+    "on": { "card": "insel-brueder", "cast": "heer" }, "event": "march-to-the-island",
+    "place": { "near": "the-island", "east_km": 5, "north_km": -6 },
+    "banks": [{ "river": "rhone", "bank": "left" }],
+    "ground": "plain", "doing": "halt",
+    "facts": ["island-four-days"], "assume": "Where the Island lay is disputed …",
+    "came": { "how": "march", "days": 1, "facts": ["island-four-days"] } }] }
+```
+
+| Field | Meaning |
+|---|---|
+| `after` | The script of the film before. Its last stop of each army is where this film begins |
+| `covers` | The cards or beats that are looked at: everybody in them has a stop |
+| `rivers` | The large rivers near a stop, each with a place in or beside it as `[lon, lat]`; `either` says why the bank does not matter |
+| `army`, `part` | Whose stop it is: the scene's `for`, an entity, or a name the sources give. A `part` stands somewhere else, such as waiting ships; it is not handed over |
+| `on` | The card and the entry of its cast, or `{ "scene", "group", "at" }`: a second of a scene and its group |
+| `event` | The event of the story it belongs to, for the order in time |
+| `place` | `near` a named place, so many km east and north of it (below zero: west and south); or `{ "river", "up_km", "off_km" }`: so far up a river from the end of its drawn line, beside it on the bank named in `banks` |
+| `ground` | `water`, `plain`, `hills`, `valley`, `steep` or `high`, as [the map of the land](../map-and-terrain/formats.md#the-map-of-the-land) has it |
+| `doing` | `camp`, `halt`, `march`, `wait`, `guard`, `watch`, `fight` or `aboard` |
+| `facts`, `assume` | What it rests on, and what of it is a guess. A place from `data/map/spots.json` is always one |
+| `why` | Why it stands on steep slopes or in high mountains |
+| `came` | How it got there from its last stop: `how` is `march`, `voyage` or `time` (a jump in time), with `days` where they are known, and `facts` or `assume` |
+| `passing` | Who is on a card and never stands (`card`, `cast`, `why`) |
+| `leaves` | Armies of the film before that this one does not show, and why |
+
+**`npm run check` refuses:** a stop without place, ground, `doing`, or facts and guess; other ground than the map has; men in the water; steep slopes and high mountains without `why`; a large river within 12 km without its bank, or on the wrong one; an army more than 10 km from its last stop, in this film or the one before, without `came`; more than 50 km a day; an event before that of the last stop; an army of the film before that is neither here nor in `leaves`; an entry on a covered card without a stop; and a scene that draws the army more than 10 km from its stop.
+
+**What it cannot know:** whether a sensible place is the true one, and what a storyboard's picture shows, for that is drawn by hand from the words. So `npm run scene -- stops SCRIPT` prints the stops as a table and draws them on one map per army that is handed over (`renders/stops/`, `src/scene/stops-map.ts`), guesses marked, for the owner's eye.
 
 ## Battles, block by block
 

@@ -110,7 +110,7 @@ export async function drawInChrome(site: Site, outDir: string, query: string, ti
       if (req.method === "POST") {
         const data = await body(req);
         const name = path.slice(5);
-        if (path.startsWith("/out/") && /^[\w-]+(\.\d+)?\.png$/.test(name)) {
+        if (path.startsWith("/out/") && /^[\w-]+(\.\d+)?\.(png|jpg)$/.test(name)) {
           mkdirSync(outDir, { recursive: true });
           writeFileSync(join(outDir, name), data);
           written.push(`${name} ${createHash("sha256").update(data).digest("hex").slice(0, 16)}`);
@@ -129,13 +129,16 @@ export async function drawInChrome(site: Site, outDir: string, query: string, ti
   const port = (server.address() as AddressInfo).port;
   const profile = mkdtempSync(join(tmpdir(), "studio-chrome-"));
   const chrome = spawn(chromePath(), [...CHROME_FLAGS, `--user-data-dir=${profile}`, "--window-size=800,600", `http://127.0.0.1:${port}/?${query}`], { stdio: "ignore" });
+  // A browser that cannot start, or dies on the way, says so at once.
+  const gone = new Promise<void>((ok) => chrome.once("exit", () => ok()).once("error", () => ok()));
+  void gone.then(() => fail(new Error("Chrome closed before the pictures were done")));
   const timer = setTimeout(() => fail(new Error(`no pictures within ${timeoutMs / 1000} s`)), timeoutMs);
   try {
     await finished;
   } finally {
     clearTimeout(timer);
     chrome.kill();
-    await new Promise((ok) => chrome.once("exit", ok).once("error", ok));
+    await gone;
     server.close();
     try {
       rmSync(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 });

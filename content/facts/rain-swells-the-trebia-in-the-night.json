@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius says that rain fell in the night before the battle in the country above the camps and made the Trebia rise, so that the Roman foot soldiers could only just wade through, wet up to the chest; Livy too says that rain in the night had raised the water to the men's chests",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-72",
+      "words": "crossed the Trebia, swollen by the floods which the rain of the previous night had brought down from the high ground above the camp"
+    },
+    {
+      "source": "polybius-greek-3-72",
+      "words": "προσαναβεβηκότος τῷ ῥεύματι διὰ τὸν ἐν τῇ νυκτὶ γενόμενον ἐν τοῖς ὑπὲρ τὰ στρατόπεδα τόποις ὄμβρον"
+    },
+    {
+      "source": "polybius-greek-3-72",
+      "words": "μόλις ἕως τῶν μασθῶν οἱ πεζοὶ βαπτιζόμενοι διέβαινον"
+    },
+    {
+      "source": "livy-spillan-21-54",
+      "words": "it was swollen by rain in the night as high as their breasts"
+    },
+    {
+      "source": "livy-latin-21-54",
+      "words": "erat pectoribus tenus aucta nocturno imbri"
+    }
+  ],
+  "hook": "It rains above the camps at night, and in the morning the river is up to their chests",
+  "status": "compared",
+  "compared": {
+    "hash": "e154a1e632f96db382df65c262ba6e77f802ecf8b5f074a4c03b06f28e0e6be1"
+  }
+}

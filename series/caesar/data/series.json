@@ -4,6 +4,7 @@
   "title": "Caesar",
   "pages": "https://claude.ai/artifact/BXRDJu4yThH4QgKJgv7yXu",
   "nightly": true,
+  "troops": "men",
   "sides": [
     { "id": "rome", "foot": "block.legion", "men": "legionary", "camp": "square", "sign": "eagle" },
     { "id": "helvetii", "foot": "block.gauls", "men": "swordsman", "camp": "palisade", "sign": "boar", "colours": { "of": "gauls" } },

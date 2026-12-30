@@ -56,7 +56,8 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - **There is one look, the block style:** a dark, serious 3D ground seen from high above, without a tilted camera, finished with thin ink lines and soft depth. Rules and numbers: [style guide](style.md), `data/block-style.json`. [26 Dec][26b] [26 Dec][26h] [25 Dec][25b]
 - **The series of data-driven map explainers has no fixed look:** the video idea comes first, then its map, from the [six styles tried](design/map-styles.md) or a new one. The block style is Hannibal's. [30 Dec][30b]
 - **The episode on place names is told with road signs at night:** a dark country in which each place in -ow or -itz glows as a yellow place sign. [30 Dec][30c]
-- Every picture is drawn with the kit in `scratch/blocks/`. Pages about looks that are out are deleted, the page of old elements too. [26 Dec][26e] [30 Dec](decisions/2026-12-30-everything-legacy-goes.md)
+- **Every picture of a war series is drawn with the film's own code, storyboards too,** never with a sketch tool of its own. **The series sets how its troops look,** small men for Hannibal and Caesar; a scene changes that only to try something out. [30 Dec](decisions/2026-12-30-one-code-for-every-picture.md)
+- Pages about looks that are out are deleted, the page of old elements too. [26 Dec][26e] [30 Dec](decisions/2026-12-30-everything-legacy-goes.md)
 - **One empire has one colour everywhere:** Carthage dark green, Rome red, Saguntum violet. [8 Dec][8j] [26 Dec][26b]
 - A block means troops, a round piece means one person, a portrait square means a main character. Hannibal rides with eight small guards, four on wide maps; the guard is a guess and marked as one. There are no standards, but for the commander's banner on the campaign map. [26 Dec][26b] [27 Dec][27b] [29 Dec][29a]
 - The light follows the hour that the story names; without a source for the hour it is marked as a guess. [7 Dec][7f]
@@ -69,6 +70,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 
 - **Shown as blocks, one stands for 1,000 men,** and every block is 0.5 % of the picture's width. Horse are longer blocks, elephants one block with tusks, fewer than 1,000 men one small piece with the number in words, an unknown number a plain slab. [27 Dec][27a] [27 Dec][27c]
 - **Who leads an army on the campaign map is a standard flown from the side of a pole,** its cloth moving in a west wind and answering the march, large while the story is about him: every commander has one, with a portrait or, until one is drawn, a letter. The sign on the pole and the end of the cloth tell the side: an eagle and a straight end with a fringe for Rome, a disc in a crescent and three points for Carthage. Portraits are for Hannibal, both Scipios, Fabius, Marcellus and Hasdrubal. [30 Dec](decisions/2026-12-30-side-flown-standard.md)
+- **Commanders of one side at one place share one pole,** the first one's flag on top and the others as pennants below; the poles of enemies step and lean apart. No flag turns against the wind. [30 Dec](decisions/2026-12-30-one-pole-per-side.md)
 - **His men are small, one for 500.** They march as one column, unit behind unit, at a calm pace, and arrive with him; a scene can ask for loose bands or a closed square. The army told about is shown whole, the others small and quiet. [28 Dec][28m], [29 Dec][29march], [22:18][29size]
 - **The map over time shows the commanders** at the place of the last event that has them there in person. [28 Dec][28n]
 - **Men stand beside them there only where a checked fact counts them**, one for 1,000, or for more where land is tight. [29 Dec][29m] [29 Dec][29x]
@@ -106,6 +108,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - In close pictures the front row of a unit carries its sign, in a marching column every block. [28 Dec][28i]
 - A position is raised ground: troops stand on ramparts and walls as on a hill. An unbroken wall is stormed only with ladders, a ram or a tower that a source names. [28 Dec][28a]
 - Shields and weapons show only in the front rank and only close up. A formation needs a source for that army: tight lines at the Rhône and Cannae, a tight group with shields in front at the gate of New Carthage in 209 BC. [27 Dec][27c] [28 Dec][28d]
+- **Each series has its own sheet of formations,** with the passage for each; what the sheet does not name is not shown. Shields overhead may be shown in the Caesar series, not at New Carthage. [30 Dec](decisions/2026-12-30-formations-per-series.md)
 - Archers and other kinds of troops stay out until a video needs them and a source is found. [26 Dec][26b]
 - A siege looks like the picture of Saguntum: a walled city on its real hill, units on the walls, a wall that breaks open, six siege pieces. [26 Dec][26b]
 - Camps close up: an uneven palisade for Carthage and the Gauls, a square with ditch and streets for Rome. [26 Dec][26h]

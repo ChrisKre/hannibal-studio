@@ -18,14 +18,14 @@ A trial of the renderer drew it from the Rhône scene, second 351; the three sig
 
 ## The block style
 
-**One set of numbers, one drawing kit.** Colours, light, camera, sizes and marks are in `data/block-style.json`. Every new picture in this look is drawn with the kit in `scratch/blocks/` ([how](../scratch/blocks/README.md)), which takes its numbers from there. Nobody starts a map, a ground or a set of troops of their own; what is missing is added to the kit.
+**One set of numbers, one drawing code.** Colours, light, camera, sizes and marks are in `data/block-style.json`. Every new picture in this look, a storyboard's too, is drawn with the film's own code ([how](features/storyboard-and-elements/README.md#how-a-cards-picture-is-drawn)). Nobody starts a map, a ground or a set of troops of their own; what is missing is added to the studio. The older kit in `scratch/blocks/` knows only blocks and is kept for [the few things the studio cannot draw yet](../scratch/blocks/README.md).
 
 | The one | Shows | Drawn by |
 |---|---|---|
-| Campaign map | From the whole western Mediterranean to one coast, about 300 km | `scratch/blocks/campaign/`; rules in [campaign map](features/campaign-map/README.md) |
-| Close ground | A river crossing, a march, a battle, on measured heights | `scratch/block-trial/` for the Rhône; [the renderer's trial](features/renderer/evidence/README.md) |
-| Siege | A walled city on its real hill | `scratch/blocks/saguntum/`; [sieges](features/sieges/README.md) |
-| Set of troops and people | The pieces below | `scratch/blocks/troops.js`; rules in [encounters](features/encounters/formats.md#what-a-unit-is) |
+| Campaign map | From the whole western Mediterranean to one coast, about 300 km | [The renderer](features/renderer/README.md#the-campaign-map); rules in [campaign map](features/campaign-map/README.md) |
+| Close ground | A river crossing, a march, a battle, on measured heights | [The renderer](features/renderer/README.md) |
+| Siege | A walled city on its real hill | `scratch/blocks/saguntum/`, until the studio can; [sieges](features/sieges/README.md) |
+| Set of troops and people | The pieces below | [The renderer](features/renderer/README.md#three-looks-for-troops); rules in [encounters](features/encounters/formats.md#what-a-unit-is) |
 
 ![The campaign map: realms, cities and the army at the decided sizes](style/map-wide.jpg)
 ![The same map closer: roads, villages, ships, the army on the road](style/map-near.jpg)
@@ -72,7 +72,7 @@ The camps are the owner's pick of 26 December. Their plan, size and number of te
 | Hiding: the blocks go dark and flat and trees or rocks cover them; a dashed line shows the viewer where they are | Decided |
 | A block stands on the real height, leans with the wide shape of the land and not with every bump, so that a unit keeps straight rows ([#531](https://github.com/ChrisKre/hannibal-studio/issues/531)); it sinks when it swims, leaves a trodden trail and shares the sun. A narrow path makes two files | Decided |
 | On the campaign map a unit stays closed and small, and one unit stands for the whole army. The kinds of troops appear when the camera is near | Decided |
-| **Who leads an army on the campaign map is a standard flown from the side of a pole:** his portrait on the side's colour, or the first letter of his name, over a strip of parchment with name and number; an eagle and a straight end with a fringe for Rome, a disc in a crescent and three points for Carthage; its cloth flies in a west wind; with small men round it, one for 500, marching as one column ([how](features/campaign-map/README.md#the-army-and-its-commander)). Banner, face, wind and bands are a guess | Decided 28 to 30 Dec |
+| **Who leads an army on the campaign map is a standard flown from the side of a pole:** his portrait on the side's colour, or the first letter of his name, over a strip of parchment with name and number; an eagle and a straight end with a fringe for Rome, a disc in a crescent and three points for Carthage; its cloth flies in a west wind; several of one side at one place share a pole; with small men round it, one for 500, marching as one column ([how](features/campaign-map/README.md#the-army-and-its-commander)). Banner, face, wind and bands are a guess | Decided 28 to 30 Dec |
 | Sizes on the wide campaign map, as shares of the picture's width: Rome and Carthage about 5 %, half as tall again as true to scale; every block of an army 0.5 %, one for 1,000 men; a small man 0.85 % tall; the cloth of a commander's banner 5.8 % high and twice as long, 3.4 % beside others | Decided 27 and 28 Dec; the banner's size is ours |
 | An army on the campaign map stands on pale trodden ground, clear of trees, so that it shows on land of its own colour | Built 27 Dec, waits for the owner |
 | A fallen block tips over and lies dark and flat until the scene ends | Decided 27 Dec (#510) |
