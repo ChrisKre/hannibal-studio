@@ -26,6 +26,7 @@ import { Light } from "./block-light.ts";
 import { F, fades, many, noiseSheet, shade, two } from "./block-material.ts";
 import { setWeather } from "./block-weather.ts";
 import { Woods } from "./block-woods.ts";
+import { type Front, type Make, Pieces } from "./block-pieces.ts";
 import { boatShape, markAt, markSheet, PLAIN, raftShape, shipShape, sideColour, tuskShape } from "./block-shapes.ts";
 
 /** A block's top: its sign as far as it carries one, and one edge that is smoothed and equally wide everywhere (own: sign, gold rim). */
@@ -79,6 +80,7 @@ export class BlockRenderer {
   private readonly cam = new T.OrthographicCamera(-1, 1, 1, -1, 10, 1);
   readonly drawer: string;
   private size = [1, 1];
+  private readonly noise: T.Texture;
 
   constructor(g: BlockGround) {
     this.g = g;
@@ -96,7 +98,7 @@ export class BlockRenderer {
     this.R.outputColorSpace = T.LinearSRGBColorSpace;
     this.scene.background = new T.Color(0x05060a);
 
-    const nz = noiseSheet();
+    const nz = (this.noise = noiseSheet());
     this.land = new Land(this.scene, g, this.on, nz);
     this.light = new Light(this.scene, this.land.fill, nz, !!g.map);
 
@@ -133,6 +135,9 @@ export class BlockRenderer {
     this.finish = new Finish(nz);
   }
 
+  /** TRIAL: blocks as carved pieces of this make instead of cubes; null draws them as ever. */
+  make: { make: Make; front: Front } | null = null;
+  private readonly pieces = new Map<string, Pieces>();
   /** The figures of each look, made when a picture first asks for them. */
   private readonly figures = new Map<Troops, TroopFigures>();
   /** Draws the troops in the plan's look and gives back what stays a block. */
@@ -308,6 +313,14 @@ export class BlockRenderer {
     for (const [k, o] of Object.entries(this.props)) {
       o.count = n[k]!;
       o.instanceMatrix.needsUpdate = o.geometry.attributes.there!.needsUpdate = true;
+    }
+    for (const o of this.pieces.values()) o.draw([], turn);
+    if (this.make && !this.g.map) {
+      const key = `${this.make.make} ${this.make.front}`;
+      let o = this.pieces.get(key);
+      if (!o) this.pieces.set(key, (o = new Pieces(this.scene, this.noise, this.make.make, this.make.front)));
+      o.draw(list, turn);
+      list = [];
     }
     const shown = Math.min(list.length, MAX_BLOCKS);
     for (let i = 0; i < shown; i++) {
