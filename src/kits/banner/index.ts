@@ -28,6 +28,34 @@ export interface LeaderStand {
   alpha: number;
   large: number;
   go: number;
+  /** How far what hangs loose lags behind the pole, to the east and to the north, about -1 to 1 (`swingOf`). */
+  swing?: Pair;
+}
+/**
+ * How far something loose lags behind its pole now, worked out from the way of the last four seconds alone: it stays back when the
+ * army sets off, swings past when it halts, and comes to rest. `was` gives the place `ago` seconds before, `wide` the picture's width.
+ */
+export function swingOf(was: (ago: number) => Pair, wide: number): Pair {
+  const [step, full] = [0.05, 0.014 * wide];
+  const v = (ago: number): Pair => {
+    const [a, b] = [was(ago + 0.15), was(ago - 0.15 < 0 ? 0 : ago - 0.15)];
+    const s = ago < 0.15 ? ago + 0.15 : 0.3;
+    const [x, y] = [(b[0] - a[0]) / s / full, (b[1] - a[1]) / s / full];
+    const m = Math.max(1, Math.hypot(x, y) / 1.5);
+    return [x / m, y / m];
+  };
+  let last = v(4);
+  const [p, q]: [number, number][] = [[0, 0], [0, 0]];
+  const [w, damp, push, drag] = [3.1, 0.2, 1.5, 0.16];
+  for (let ago = 4 - step; ago > -1e-9; ago -= step) {
+    const now = v(Math.max(0, ago));
+    for (const k of [0, 1] as const) {
+      q[k] += -push * (now[k] - last[k]) - step * (w * w * (p[k] + drag * now[k]) + 2 * damp * w * q[k]);
+      p[k] += step * q[k];
+    }
+    last = now;
+  }
+  return p;
 }
 /** How wide the cloth of a leader's banner is, as a share of the picture's width: `large` from 0 (beside others) to 1 (the story is about him). */
 export const leaderWide = (large: number): number => L.small + (L.large - L.small) * large;

@@ -88,7 +88,7 @@
     },
     "border": 0.055, "seam": 0.016, "seam_colour": "#e2b258", "brightness": 1.35, "fold": 0.1, "letter": "#f3dfae",
     "wood": "#6d4526", "gold": "#b98434", "fringe": ["#b57f2c", "#d9a645"], "plate": "#1b120d", "edge": "#cfa050", "name": "#fbeec8", "line": "#e3bd74",
-    "plate_height": 0.5, "plate_small": 1.45, "lean_degrees": 25.8, "wind": { "still": 0.35, "march": 1 }, "sway": 0.016,
+    "look": "today", "plate_height": 0.5, "plate_small": 1.45, "lean_degrees": 25.8, "wind": { "still": 0.35, "march": 1 }, "sway": 0.016,
     "letters": {
       "fabius": { "name": "Fabius", "side": "rome" },
       "marcellus": { "name": "Marcellus", "side": "rome" },

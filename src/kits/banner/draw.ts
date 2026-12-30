@@ -33,6 +33,20 @@ export interface Paints {
   /** A lit colour, and a picture that keeps its own light. */
   toon: (colour: string) => T.Material;
   flat: (map: T.Texture) => T.Material;
+  /** A surface that brings its own light in its points' colours, with or without a picture. */
+  painted: (map?: T.Texture) => T.Material;
+}
+
+/** The outline of a side's sign, about its middle. */
+export function signShapes(side: string): T.Shape[] {
+  const look = lookOfSide(side).sign;
+  if (look === "eagle") return [new T.Shape([...[...HEAD, ...WING, [0, -0.52] as const].map(([x, y]) => new T.Vector2(x, y)), ...WING.map(([x, y]) => new T.Vector2(-x, y)).reverse(), new T.Vector2(-0.09, 0.4)])];
+  if (look === "boar") return [new T.Shape(BOAR.map(([x, y]) => new T.Vector2(x, y)).reverse())];
+  const [crescent, disc] = [new T.Shape(), new T.Shape()];
+  crescent.absarc(0, 0, 0.27, Math.PI * 0.94, Math.PI * 2.06, false);
+  crescent.absarc(0, 0.12, 0.235, Math.PI * 1.98, Math.PI * 1.02, true);
+  disc.absarc(0, 0.12, 0.12, 0, 2 * Math.PI, false);
+  return [crescent, disc];
 }
 
 export class Banners {
@@ -101,16 +115,9 @@ export class Banners {
   /** What stands on the pole: an eagle, a boar, or a disc in a crescent, as the settings give the side. */
   private static sign(side: string): T.BufferGeometry[] {
     const solid = (s: T.Shape, y: number, k = 1) => new T.ExtrudeGeometry(s, { depth: 0.05, bevelThickness: 0.02, bevelSize: 0.015, bevelSegments: 2, curveSegments: 20 }).scale(k, k, 1).translate(0, y, -0.02);
-    if (lookOfSide(side).sign === "eagle") {
-      const left = WING.map(([x, y]) => new T.Vector2(-x, y)).reverse();
-      return [solid(new T.Shape([...[...HEAD, ...WING, [0, -0.52] as const].map(([x, y]) => new T.Vector2(x, y)), ...left, new T.Vector2(-0.09, 0.4)]), POLE + 0.32, 0.6)];
-    }
-    if (lookOfSide(side).sign === "boar") return [solid(new T.Shape(BOAR.map(([x, y]) => new T.Vector2(x, y)).reverse()), POLE + 0.3, 0.62)];
-    const [crescent, disc] = [new T.Shape(), new T.Shape()];
-    crescent.absarc(0, 0, 0.27, Math.PI * 0.94, Math.PI * 2.06, false);
-    crescent.absarc(0, 0.12, 0.235, Math.PI * 1.98, Math.PI * 1.02, true);
-    disc.absarc(0, 0, 0.12, 0, 2 * Math.PI, false);
-    return [solid(crescent, POLE + 0.3), solid(disc, POLE + 0.42)];
+    const [one, two] = signShapes(side) as [T.Shape, T.Shape?];
+    if (two) return [solid(one, POLE + 0.3), solid(two, POLE + 0.3)];
+    return [solid(one, POLE + (lookOfSide(side).sign === "eagle" ? 0.32 : 0.3), lookOfSide(side).sign === "eagle" ? 0.6 : 0.62)];
   }
 
   /** The dark plate with its bronze edge: the name, and under it the number of men where there is one. */
@@ -161,7 +168,7 @@ export class Banners {
     return { half: l.side * l.alpha * Math.max(BANNER.half, (p.wide * k) / 2), tall: l.side * l.alpha * Math.max(BANNER.tall, PLATE + p.tall * k) };
   }
 
-  draw(list: readonly LeaderStand[], t: number): void {
+  draw(list: readonly LeaderStand[], t: number, _wind = 0): void {
     for (const b of this.made.values()) b.o.visible = false;
     for (const l of list) {
       const b = this.made.get(l.person);
