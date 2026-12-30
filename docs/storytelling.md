@@ -48,9 +48,9 @@ The files are described in [content.md](content.md). A script is a file in `cont
 
 ## The narrator
 
-The voice of the series, after the channel [HistoryMarche](https://www.youtube.com/@HistoryMarche) (owner, 30 Dec 2026, [decision](decisions/2026-12.md#30-december-2026-1211-scripts-are-told-after-the-model-of-historymarche)). It is tried on episode 10, Cannae, first; the other scripts follow once the owner likes it. We learn how they build a story. The sentences are always ours.
+The voice of the war series, Hannibal and Caesar, after the channel [HistoryMarche](https://www.youtube.com/@HistoryMarche) (owner, 30 Dec 2026, [decision](decisions/2026-12.md#30-december-2026-1211-scripts-are-told-after-the-model-of-historymarche)). It is tried on episode 10, Cannae, first; the other scripts follow once the owner likes it. We learn how they build a story. The sentences are always ours.
 
-**The Caesar series follows the same ten rules** (owner, 30 Dec 2026), from the beat sheet on. Its rules for [Caesar as witness](decisions/2026-12.md#30-december-2026-1109-five-rules-for-caesar-as-witness-of-his-own-war) go first where the two meet: his motives, blame and numbers keep his name.
+**The Caesar series follows the same ten rules** (owner, 30 Dec 2026), from the beat sheet on. Its rules for [Caesar as witness](decisions/2026-12.md#30-december-2026-1109-five-rules-for-caesar-as-witness-of-his-own-war) go first where the two meet: his motives, blame and numbers keep his name. **The map explainers do not follow these rules:** they probably need a style of their own, which is open.
 
 1. **Every move is a chain:** situation, what the commander wants, what stands in the way, his decision and its reason, how it goes, what it changes. Without a link the viewer only gets events.
 2. **Say what is at stake before anything happens:** what one defeat would cost him.
