@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby says Scipio's fear that a successor would take the credit has been challenged, but would only have been human; the main reason for peace, he thinks, was undoubtedly how hard and costly it would have been to take Carthage",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p228"
+    }
+  ],
+  "hook": "Why does Scipio not take Carthage?",
+  "status": "compared",
+  "compared": {
+    "hash": "e82e7baebf29e837b48d469474e5d6cb3b8abae7ed67150f115b591904b26ec8"
+  }
+}

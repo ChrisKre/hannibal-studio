@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby says the defeat of Vermina, on the first day of the Saturnalia, 12 December 202 by the Roman calendar, proved to be the last battle of the Second Punic War",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p227"
+    }
+  ],
+  "hook": "The last battle of the war was not Zama",
+  "status": "compared",
+  "compared": {
+    "hash": "688c3b48ff8dfb25030c7dab35a9f73fb641736de9c1a68c120e5cac6786cbb0"
+  }
+}

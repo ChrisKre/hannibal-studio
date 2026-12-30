@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby reckons that at Zama Scipio had fewer foot soldiers than Hannibal, 29,000 against 36,000, but many more horsemen, 6,100 against 4,000",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p221"
+    }
+  ],
+  "hook": "Fewer men on foot, more on horseback",
+  "status": "compared",
+  "compared": {
+    "hash": "ae2b1f9dc041b0d9cbcc0291a89fe40e282b4239c0287ef3b54b7c5aecfbba9c"
+  }
+}

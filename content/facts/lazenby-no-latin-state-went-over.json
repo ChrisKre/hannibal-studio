@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby says that not a single Latin state ever went over to Hannibal, and that probably a majority even of the other allies refused to join him, although his whole plan had rested on the hope that they would",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p234"
+    }
+  ],
+  "hook": "The hope on which Hannibal built everything",
+  "status": "compared",
+  "compared": {
+    "hash": "d93e80c8c6af907f7aeee4ab478f0d2d95dc2188b7a826b4e7d176195cc42d7f"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "Lazenby reads Polybius's account of Zama to say that Scipio won by the better organization and fighting quality of his troops and not by better tactics; it might have gone very differently if Hannibal had matched his cavalry and had not had to rely on hastily raised levies for a third of his foot soldiers",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "lazenby-hannibals-war-1998-p226"
+    }
+  ],
+  "hook": "Did the better general win at Zama?",
+  "status": "compared",
+  "compared": {
+    "hash": "596e7452e2a59b18111fae73fe298c63712219d014fe88d02e18bf2222a7c9f6"
+  }
+}
