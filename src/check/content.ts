@@ -411,6 +411,8 @@ export interface Beat {
   facts?: string[];
   without_fact?: string;
   says_disputed?: boolean;
+  /** Disputed facts whose dispute this beat need not tell, each with the reason: the viewer hears nothing of the disputed part here. */
+  dispute_not_told?: Record<string, string>;
   /** Longer than its words (#510): its seconds, and when each sentence begins. */
   pace?: { seconds: number; sentences: number[] };
 }
@@ -418,6 +420,15 @@ export interface Script {
   title: string;
   language?: string;
   beats: Beat[];
+}
+
+/** The disputed facts a beat tells as plain: no ruling of the owner, no `says_disputed`, no reason why nothing needs saying. */
+export function toldAsPlain(p: Project, b: Beat): string[] {
+  if (b.says_disputed) return [];
+  return (b.facts ?? []).filter((id) => {
+    const f = p.read<Fact>("facts", id);
+    return f !== undefined && openRivals(f).length > 0 && !(isObj(b.dispute_not_told) && b.dispute_not_told[id]);
+  });
 }
 
 /** The sentences of a beat, as the fact-checker judges them: split after . ! ? before a capital letter or a quote. */
@@ -516,10 +527,18 @@ export function checkScript(p: Project, id: string, s: Script): Issue[] {
       }
       if (f.status !== "compared") out.push({ level: "warning", where: w, text: `rests on "${fid}", which is ${f.status}, not compared` });
       else if (!p.isVerified(fid) && !(p.notJudgedHere(fid) && p.read<Verdict>("verdicts", fid)!.verdict === "supported")) out.push({ level: "warning", where: w, text: `rests on "${fid}", which the verifier has not found supported yet` });
-      if (openRivals(f).length && !b.says_disputed)
-        out.push({ level: "warning", where: w, text: `uses the disputed fact "${fid}" without saying so. Say it, then set "says_disputed": true` });
     }
+    if (b.dispute_not_told !== undefined && !isObj(b.dispute_not_told)) out.push({ level: "error", where: w, text: '"dispute_not_told" must be { "FACT": "why the disputed part is not told here" }' });
+    else
+      for (const [fid, why] of Object.entries(b.dispute_not_told ?? {})) {
+        const f = facts.includes(fid) ? p.read<Fact>("facts", fid) : undefined;
+        if (!f || !openRivals(f).length) out.push({ level: "error", where: w, text: `"dispute_not_told" names "${fid}", which is not a disputed fact of this beat` });
+        else if (typeof why !== "string" || !why.trim()) out.push({ level: "error", where: w, text: `"dispute_not_told" gives no reason for "${fid}"` });
+      }
   }
+  const plain = s.beats.flatMap((b) => toldAsPlain(p, b).map((f) => `${b.id} (${f})`));
+  if (plain.length)
+    out.push({ level: "warning", where: `scripts/${id}`, text: `uses ${plain.length} disputed fact${plain.length > 1 ? "s" : ""} without saying so: ${plain.join(", ")}. Say that the sources differ and set "says_disputed", or give the reason in "dispute_not_told"` });
   return out;
 }
 

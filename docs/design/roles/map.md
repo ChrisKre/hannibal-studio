@@ -34,7 +34,7 @@ If a need is unclear, ask on the issue. If it needs a look style.md does not hav
 
 1. `npm run map -- fetch | build | route | stills` for the stage; stills at the extents the brief names, in each light rung it uses.
 2. `npm run check` and `npm test`; tests on held-out data, in temporary folders.
-3. Pull request with the template: the issue it closes, what is measured and what is invented, the stills, and what the scene designer can now place there. A change to the look code (`src/web/blocks.ts`, `data/block-style.json`) is big and waits for the owner.
+3. Pull request with the template: the issue it closes, what is measured and what is invented, the stills, and what the scene designer can now place there. A change to the look code (`src/web/block-*.ts`, `src/web/blocks.ts`, `data/block-style.json`) is big and waits for the owner.
 4. Tell the scene designer's issue or the brief's needs list that the ground is there.
 
 ## Never

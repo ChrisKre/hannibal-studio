@@ -26,6 +26,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - **When a new book has been read, the owner sees what it changes, one list per episode.** Wrong or disputed sentences are corrected at once and shown beside the old ones; story changes wait for his yes; an episode being filmed changes only for a real mistake. [How](workflow.md#when-a-new-book-changes-a-finished-script). [30 Dec][30book]
 - **Caesar series: Caesar is witness of his own war.** Places, marches and units are told plainly; motives, blame, praise and the numbers of enemies and dead always with his name. His silences are told, and later writers who agree are no proof. This goes before the rule above in that series. [30 Dec][30e]
 - Caesar series: the battle near Bibracte is shown north-west of Toulon-sur-Arroux, and the film says that the place is presumed. [30 Dec][30bib]
+- **A disputed fact told as plain holds back the release, never the work before it.** By then the beat says that the writers differ, or gives a [reason](features/series-story/formats.md#scripts-contentscriptsidjson) why nothing needs saying there. [30 Dec][30disputed]
 - Drafts may use facts that are not approved, and invented test content, marked everywhere. A published film may not. [6 Dec][6a] [6 Dec][6f]
 - Events stand above facts and carry who, where and when. An ancient place on today's map is a claim of its own, with how sure it is. [7 Dec][7a]
 - Facts are small files in git; the index for questions is rebuilt from them. [7 Dec][7a] [5 Dec][5a]
@@ -55,7 +56,8 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - **One empire has one colour everywhere:** Carthage dark green, Rome red, Saguntum violet. [8 Dec][8j] [26 Dec][26b]
 - A block means troops, a round piece means one person, a portrait square means a main character. Hannibal rides with eight small guards, four on wide maps; the guard is a guess and marked as one. There are no standards, but for the commander's banner on the campaign map. [26 Dec][26b] [27 Dec][27b] [29 Dec][29a]
 - The light follows the hour that the story names; without a source for the hour it is marked as a guess. [7 Dec][7f]
-- The lettering is Cinzel. [7 Dec][7f]
+- **The book style covers everything that tells:** signs, date, chapter and caption. Its headings are easy to read and in dark ink, because red belongs to Rome. Names on the map stay in Cinzel. The other sign styles stay available. [30 Dec][30look] [7 Dec][7f]
+- **Light is worked on first,** then terrain and trees, water, the signs and cards, fire and fog, cities and camps: every colour is judged in the light. [30 Dec][30look]
 
 ## The campaign map
 
@@ -182,6 +184,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 [29u]: decisions/2026-12.md#29-december-2026-1726-carved-stone-and-the-medieval-book
 [29s]: decisions/2026-12.md#29-december-2026-1654-build-the-map-tools-in-a-look-that-can-be-switched
 [29m]: decisions/2026-12.md#29-december-2026-midday-men-beside-their-commander-on-the-map-over-time
+[30look]: decisions/2026-12.md#30-december-2026-1751-one-hand-for-the-whole-picture-light-first
 [30h]: decisions/2026-12.md#30-december-2026-1252-all-episodes-are-told-in-the-new-style
 [30blueprint]: decisions/2026-12.md#30-december-2026-1235-map-films-are-told-as-an-investigation
 [30g]: decisions/2026-12.md#30-december-2026-1211-scripts-are-told-after-the-model-of-historymarche
@@ -235,6 +238,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 [17a]: decisions/2026-12.md#17-december-2026-a-beat-sheet-before-the-script-and-four-yeses-per-episode
 [16a]: decisions/2026-12.md#16-december-2026-the-intro-sting
 [15d]: decisions/2026-12.md#15-december-2026-where-the-sources-pages-live
+[30disputed]: decisions/2026-12.md#30-december-2026-1757-disputed-facts-are-settled-before-the-release
 [15c]: decisions/2026-12.md#15-december-2026-the-finished-film-without-davinci
 [15a]: decisions/2026-12.md#15-december-2026-the-studio-thought-big
 [8j]: decisions/2026-12.md#8-december-2026-one-empire-one-colour

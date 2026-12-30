@@ -159,7 +159,7 @@ export function blockGround(stage: Stage, relief: Uint8Array, rivers: Rivers): B
     sea[i] = relief[4 * i + 2]! & 4 ? 1 : 0;
   }
   const shore = shoreOf(stage, relief, rivers);
-  const g: BlockGround = { west: stage.box.west, north: stage.box.north, w, h, cell, z, shore, raise: raiseOf(z, cell) * (map ? 1 : (stage.drawn?.heights ?? 1)), ...(map && stage.drawn ? { drawn: stage.drawn } : {}), ...(!map && stage.drawn?.open ? { open: stage.drawn.open } : {}), wood: new Float32Array(0), ...(map ? { map: riverField(stage, rivers) } : {}) };
+  const g: BlockGround = { west: stage.box.west, north: stage.box.north, w, h, cell, z, shore, raise: raiseOf(z, cell) * (map ? 1 : (stage.drawn?.heights ?? 1)), ...(map && stage.drawn ? { drawn: stage.drawn } : {}), ...(!map && stage.drawn?.open ? { open: stage.drawn.open } : {}), wood: new Float32Array(0), ...(map ? { map: riverField(stage, joinedRivers(rivers, (x, y) => (relief[4 * (Math.floor((stage.box.north - y) / cell) * w + Math.floor((x - stage.box.west) / cell)) + 2]! & 5) !== 0)) } : {}) };
   const T = woodland(g, lake, sea);
   const [ww, wh] = [Math.ceil(w / WOOD_STEP), Math.ceil(h / WOOD_STEP)];
   g.wood = new Float32Array(ww * wh);
@@ -179,6 +179,36 @@ export function raiseOf(z: Float32Array, cell: number): number {
   let top = 0;
   for (const v of z) if (v > top) top = v;
   return top > CLOSE.mountains.from_m && cell <= CLOSE.mountains.cells_to_m ? CLOSE.mountains.heights : CLOSE.heights;
+}
+
+/** A river runs on over a gap in its line of at most this many metres. */
+const RIVER_GAP = 16_000;
+/** So short a gap closes also beside a lagoon or on the shore: at a river's mouth the cells of both mix. */
+const SHORT_GAP = 4000;
+/**
+ * The river lines without gaps. The build draws no river where the water mask holds a lake or the sea, so a reservoir or a
+ * wide mouth breaks one into pieces. A piece that ends on land runs on to the nearest place of another that drains as much
+ * land or more, but not through one of the lakes the stage draws: there the river ends at the shore. Only for the
+ * campaign map's picture; the build and what is worked out from it stay as they are.
+ */
+export function joinedRivers(rivers: Rivers, wet: (x: number, y: number) => boolean = () => false): Rivers {
+  const lines = rivers.lines.map((l, k) => {
+    const [x, y] = l.points.at(-1)!;
+    const own = l.km2.at(-1)!;
+    let [best, near] = [null as { p: [number, number]; km2: number } | null, RIVER_GAP];
+    rivers.lines.forEach((m, j) => {
+      if (j !== k) m.points.forEach((p, i) => {
+        const d = Math.hypot(p[0] - x, p[1] - y);
+        if (m.km2[i]! >= own && d < near) [best, near] = [{ p: [p[0], p[1]], km2: m.km2[i]! }, d];
+      });
+    });
+    const to = best as { p: [number, number]; km2: number } | null;
+    if (!to || near === 0) return l;
+    const steps = Math.ceil(near / 500);
+    if (near > SHORT_GAP) for (let i = 1; i < steps; i++) if (wet(x + ((to.p[0] - x) * i) / steps, y + ((to.p[1] - y) * i) / steps)) return l;
+    return { ...l, points: [...l.points, to.p], km2: [...l.km2, to.km2] };
+  });
+  return { ...rivers, lines };
 }
 
 /** Every river line as a field: how far the nearest one is and how large. Where two meet, the larger one's bed wins. */
