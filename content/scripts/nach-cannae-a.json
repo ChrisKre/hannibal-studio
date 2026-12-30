@@ -1,0 +1,389 @@
+{
+  "title": "Nach Cannae: erste Fassung",
+  "language": "de",
+  "beats": [
+    {
+      "id": "abend-gedraenge",
+      "text": "Die Schlacht von Cannae ist vorbei. Alle drängen sich um Hannibal und gratulieren ihm. Ruh dich aus, sagen sie. Und gönn auch deinen Männern Ruhe. Sie sind erschöpft.",
+      "see": "Torches in the dusk, a crowd of tired, laughing faces; Hannibal in the middle, dust on his cloak",
+      "facts": [
+        "maharbal-know-how-to-conquer"
+      ]
+    },
+    {
+      "id": "abend-maharbal",
+      "text": "Nur einer will nichts von Ausruhen hören. Er heißt Maharbal, so wie der Mann, der in Sagunt ein Stück der Mauer eingerissen hat. In fünf Tagen, sagt er, isst du als Sieger auf dem Kapitol! Ich reite mit den Reitern voraus. Die Römer sollen erst merken, dass ich komme, wenn ich schon da bin.",
+      "see": "Maharbal pushes through the crowd, still in armour; behind him a horse that nobody has unsaddled",
+      "facts": [
+        "maharbal-know-how-to-conquer",
+        "livy-hannibal-leaves-maharbal"
+      ]
+    },
+    {
+      "id": "abend-satz",
+      "text": "Hannibal lobt ihn. Aber er braucht Zeit zum Nachdenken. Da sagt Maharbal: Siegen kannst du, Hannibal. Mit einem Sieg etwas anfangen kannst du nicht.",
+      "see": "The laughter stops; Hannibal and Maharbal look at each other; one torch goes out",
+      "facts": [
+        "maharbal-know-how-to-conquer"
+      ]
+    },
+    {
+      "id": "abend-zweifel",
+      "text": "So erzählt es Livius. Wahrscheinlich ist die Szene erfunden, meint der Historiker Adrian Goldsworthy. Aber die Frage bleibt. Warum marschiert Hannibal nicht nach Rom?",
+      "see": "The camera rises out of the torchlight; the map, the plain, the long road to the north-west, empty",
+      "facts": [
+        "maharbal-know-how-to-conquer",
+        "goldsworthy-maharbal-scene-doubted",
+        "goldsworthy-march-on-rome-open"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "titel",
+      "text": "Folge elf: Nach Cannae.",
+      "see": "The title over the empty road",
+      "facts": [
+        "goldsworthy-most-serious-crisis"
+      ]
+    },
+    {
+      "id": "feld-morgen",
+      "text": "Am nächsten Morgen gehen die Sieger über das Feld. Selbst ihnen graut es. Unter einem toten Römer ziehen sie einen Numidier hervor, und der lebt noch. Seine Nase und seine Ohren sind zerfetzt. Der Römer konnte keine Waffe mehr halten. Da hat er mit den Zähnen weitergekämpft.",
+      "see": "Cold early light, men who walk slowly and do not speak; hands lift a body aside; only faces of the living are shown",
+      "facts": [
+        "livy-field-the-next-day"
+      ]
+    },
+    {
+      "id": "feld-konsul",
+      "text": "Am Trasimenischen See hat Hannibal nach dem toten Konsul suchen lassen und ihn nicht gefunden. Diesmal sucht er wieder einen, Paullus. Und diesmal findet er ihn und lässt ihn begraben. Jedenfalls schreiben das einige, sagt Livius.",
+      "see": "For a moment the mist over the lake; then the stone from the last episode, men with a stretcher; a fire, a red cloak folded on a shield",
+      "facts": [
+        "livy-hannibal-buries-his-dead",
+        "goldsworthy-flaminius-body",
+        "goldsworthy-paullus-buried"
+      ]
+    },
+    {
+      "id": "schwert-fluestern",
+      "text": "In der Stadt Canusium sitzen Tausende, die entkommen sind. Und in einem Haus reden ein paar junge Adlige miteinander. Nur weg aus Italien, sagen sie. Mit dem Schiff, zu irgendeinem König.",
+      "see": "A dim room, young men in torn, expensive cloaks; one draws a coast and a ship with his finger in spilled wine",
+      "facts": [
+        "livy-young-scipio-at-canusium",
+        "livy-scipio-draws-his-sword",
+        "livy-varro-gathers-the-survivors"
+      ]
+    },
+    {
+      "id": "schwert-schwur",
+      "text": "Da kommt einer herein, der ist noch sehr jung. Er zieht sein Schwert und hält es über ihre Köpfe. Ich schwöre, dass ich Rom nicht im Stich lasse! Und dass ich keinen anderen gehen lasse! Und jetzt schwört ihr!",
+      "see": "The door, light from outside, a blade; the young men jump up and stop",
+      "facts": [
+        "livy-scipio-draws-his-sword"
+      ]
+    },
+    {
+      "id": "schwert-name",
+      "text": "Sie erschrecken, als stünde Hannibal vor ihnen. Und sie schwören. Den Jungen mit dem Schwert kennst du schon. Auf seinem ersten Feldzug soll er seinen Vater gerettet haben. Es ist Publius Scipio.",
+      "see": "Hands go up, one after the other; the face behind the sword: the boy from the river, two years older",
+      "facts": [
+        "livy-scipio-draws-his-sword",
+        "son-saves-father"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "rom-angst",
+      "text": "In Rom wissen sie von alldem nichts. Sie haben gehört, dass beide Konsuln tot sind und das ganze Heer vernichtet ist. Als Nächstes, da sind sie sicher, kommt Hannibal. Fast in jedem Haus wird geweint, um die Toten und um die Lebenden. Denn keiner weiß, wer noch lebt.",
+      "see": "Rome at noon, shutters closed; sounds from behind the doors; on the wall a single guard who looks south",
+      "facts": [
+        "livy-rome-believes-all-lost",
+        "livy-fabius-calms-rome-after-cannae"
+      ]
+    },
+    {
+      "id": "rom-fabius",
+      "text": "Fabius hat einen Plan. Schickt Reiter auf die großen Straßen, sagt er. Sie sollen jeden fragen, den sie treffen. Wer lebt noch? Wo ist Hannibal, und was hat er vor? Und stellt Wachen an die Tore, damit keiner die Stadt verlässt.",
+      "see": "Fabius in the half-empty senate house, old, upright; riders leave through a gate, and behind them it closes",
+      "facts": [
+        "livy-fabius-calms-rome-after-cannae"
+      ]
+    },
+    {
+      "id": "rom-brief",
+      "text": "Dann kommt ein Brief von Varro, dem Konsul, der überlebt hat. Paullus ist tot, schreibt er, und das Heer gibt es nicht mehr. Ungefähr zehntausend Mann hat er noch beisammen. Und Hannibal? Der sitzt in Cannae und feilscht um den Preis seiner Gefangenen.",
+      "see": "A seal breaks; the voice of the letter; Hannibal at a table, before him a row of prisoners and a clerk who counts",
+      "facts": [
+        "livy-varros-letter-from-canusium"
+      ]
+    },
+    {
+      "id": "rom-trauer",
+      "text": "Jetzt erst erfahren sie in jedem Haus, wer fehlt. Es gibt keine verheiratete Frau mehr, die nicht trauert, schreibt Livius. Der Senat gibt ihnen dreißig Tage. Dann muss Schluss sein mit dem Weinen.",
+      "see": "From door to door goes a man with a list; black cloth in one window, in the next, in all of them",
+      "facts": [
+        "livy-mourning-limited-to-thirty-days",
+        "livy-varros-letter-from-canusium"
+      ]
+    },
+    {
+      "id": "rom-opfer",
+      "text": "Die Angst bringt sie zu etwas Furchtbarem. Sie schlagen in ihren heiligen Büchern nach. Dann werden auf dem Rindermarkt vier Menschen lebendig begraben, ein Gallier und eine Gallierin, ein Grieche und eine Griechin. Das war kein römischer Brauch, schreibt Livius.",
+      "see": "A square, a stone slab, a silent crowd that looks at the ground; the picture ends before anything happens",
+      "facts": [
+        "livy-vestals-and-buried-alive"
+      ]
+    },
+    {
+      "id": "rom-sklaven",
+      "text": "Und dann rüsten sie wieder. Sie holen Siebzehnjährige, und sogar noch Jüngere. Sie lassen neue Waffen machen, und sie holen alte aus den Tempeln, Beute aus früheren Kriegen. Der Staat kauft sogar achttausend Sklaven. Jeden Einzelnen fragen sie: Willst du für uns kämpfen?",
+      "see": "A boy under a helmet that is too large; Gallic shields come down from a temple wall; a slave before a table, a long silence, he nods",
+      "facts": [
+        "livy-slaves-armed-after-cannae"
+      ]
+    },
+    {
+      "id": "preis-frieden",
+      "text": "Hannibal wartet inzwischen wohl auf etwas ganz anderes. Nach den Regeln seiner Zeit hat er den Krieg gewonnen, sagt Goldsworthy. Jetzt muss Rom nur noch um Frieden bitten.",
+      "see": "Hannibal's camp, very calm; a table, two chairs, one of them empty",
+      "facts": [
+        "goldsworthy-carthalo-hints-at-peace"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "preis-boten",
+      "text": "Zu den gefangenen Römern ist er auf einmal freundlich. Ich will euch nicht vernichten, sagt er. Ich kämpfe um Ehre und um Macht. Zehn von ihnen dürfen nach Rom, um das Lösegeld für alle zu holen. Sie müssen schwören, dass sie wiederkommen. Und er gibt ihnen Carthalo mit, einen vornehmen Karthager. Falls die Römer über Frieden reden wollen.",
+      "see": "Ten men without weapons raise their hands; beside them a man in a fine cloak mounts; a small group on a long road",
+      "facts": [
+        "livy-hannibal-offers-ransom"
+      ]
+    },
+    {
+      "id": "preis-carthalo",
+      "text": "Aber Carthalo wird gar nicht erst vorgelassen. Ein Bote geht ihm entgegen. Verlass das römische Land, sagt er. Noch heute, bevor es Nacht wird.",
+      "see": "A single Roman official in the middle of the road; he does not even greet; Carthalo looks at the sun, then turns his horse",
+      "facts": [
+        "livy-carthalo-turned-away"
+      ]
+    },
+    {
+      "id": "preis-wahl",
+      "text": "Die Gefangenen aber stehen jetzt in Rom. Draußen strecken Menschen die Hände aus. Gebt uns unsere Kinder wieder! Unsere Brüder! Auch viele Senatoren haben Verwandte unter den Gefangenen. Du sitzt im Senat. Gerade habt ihr Sklaven gekauft, weil euch die Männer fehlen. Was tust du?",
+      "see": "The doors of the senate house; hands, faces, women among the men in the square; inside, rows of white togas with many gaps",
+      "facts": [
+        "livy-senate-refuses-the-ransom",
+        "livy-slaves-armed-after-cannae"
+      ]
+    },
+    {
+      "id": "preis-manlius",
+      "text": "Dann spricht Manlius Torquatus, ein harter Mann. Siebentausend wart ihr in dem Lager, sagt er. Einer hat euch gerufen, fast die ganze Nacht. Sechshundert sind ihm gefolgt und durchgekommen. Und ihr? Ihr habt in den Zelten auf den Morgen gewartet.",
+      "see": "An old, dry voice; for a moment the wedge of shields from the last episode, and behind it, in the tents, the others who look away",
+      "facts": [
+        "livy-senate-refuses-the-ransom",
+        "livy-tuditanus-breaks-out",
+        "livy-fugitives-to-the-camps"
+      ]
+    },
+    {
+      "id": "preis-nein",
+      "text": "Rom kauft sie nicht frei. Es geht auch ums Geld, denn die Sklaven waren teuer. Dabei hätten die Gefangenen sogar weniger gekostet, sagt Livius.",
+      "see": "A scale: on one side eight thousand slaves, on the other the prisoners; the lighter side is taken away",
+      "facts": [
+        "livy-senate-refuses-the-ransom",
+        "livy-slaves-armed-after-cannae"
+      ]
+    },
+    {
+      "id": "preis-abschied",
+      "text": "Weinend bringen die Leute die Gesandten zum Tor. Einer aber, so erzählen es Polybius und Livius, will sich drücken. Er ist nach dem Schwur noch einmal kurz ins Lager zurückgelaufen, als hätte er etwas vergessen. Damit, meint er, hat er sein Wort gehalten. Der Senat lässt ihn festnehmen und zu Hannibal zurückbringen. Livius kennt auch eine andere Fassung, da waren es zehn, und sie durften bleiben.",
+      "see": "Nine men walk out through the gate; the tenth sits at his own table; a knock at the door",
+      "facts": [
+        "livy-senate-refuses-the-ransom",
+        "livy-prisoner-who-went-home",
+        "polybius-ten-envoys-of-the-prisoners"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "preis-schreck",
+      "text": "Hannibal hat die größte Schlacht seines Lebens gewonnen. Aber als er diese Antwort hört, sagt Polybius, da ist sein Schrecken größer als vorher seine Freude.",
+      "see": "The table with the two chairs; the second one is still empty; Hannibal stands before it",
+      "facts": [
+        "polybius-hannibal-struck-by-rome",
+        "goldsworthy-cannae-2-august"
+      ]
+    },
+    {
+      "id": "frage-weg",
+      "text": "Hätte er also doch marschieren sollen? In fünf Tagen nach Rom, das schaffen wohl nicht einmal Reiter, sagt Goldsworthy. Der Historiker Dexter Hoyos rechnet anders. In drei Wochen, sagt er, hätte das ganze Heer dort sein können, und dann hätte Hannibal die Stadt einschließen können.",
+      "see": "The road from the beginning; a small fast piece runs along it and gets tired; then a large slow one, day by day, until it stands before the city",
+      "facts": [
+        "goldsworthy-rome-too-far-for-cavalry",
+        "hoyos-army-to-rome-in-three-weeks",
+        "hoyos-blockade-would-have-worked"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "frage-offen",
+      "text": "Hätte Rom dann gekämpft? Oder hätte es doch um Frieden gebeten? Darauf, meint Goldsworthy, gibt es keine Antwort.",
+      "see": "The piece before the city dissolves; the road is empty again, evening light on it",
+      "facts": [
+        "goldsworthy-march-on-rome-open"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "heim-varro",
+      "text": "Und Varro kommt nach Hause. In Karthago hätte man so einen Feldherrn bestraft, und zwar schwer, meint Livius. In Rom gehen ihm die Leute in Scharen entgegen. Sie danken ihm, weil er den Staat nicht aufgegeben hat.",
+      "see": "A tired rider before the city; he sees the crowd and stops; then the first ones take off their caps",
+      "facts": [
+        "livy-senate-refuses-the-ransom",
+        "goldsworthy-varro-thanked"
+      ]
+    },
+    {
+      "id": "heim-sizilien",
+      "text": "Seine Soldaten dürfen nicht nach Hause. Wer bei Cannae entkommen ist, muss nach Sizilien. Zurück darf er erst, wenn der Krieg vorbei ist. Merk dir diese Männer.",
+      "see": "Two legions in silence on the ships; one looks back at the coast; the harbour behind them is empty",
+      "facts": [
+        "goldsworthy-survivors-sent-to-sicily"
+      ]
+    },
+    {
+      "id": "capua-jetzt",
+      "text": "Rom bittet nicht um Frieden. Aber jetzt fangen Roms Verbündete an zu zweifeln. Erinnerst du dich an Capua? Drei Reiter haben Hannibal diese Stadt versprochen. Jetzt gehört sie zu ihm.",
+      "see": "The map of Italy, all in one colour; then one city in the south changes, and it is a large one",
+      "facts": [
+        "livy-peoples-who-went-over",
+        "capua-treaty",
+        "livy-three-campanian-horsemen",
+        "livy-senate-refuses-the-ransom"
+      ]
+    },
+    {
+      "id": "capua-fest",
+      "text": "Als er kommt, läuft ihm die Stadt entgegen, mit Frauen und Kindern. In einem reichen Haus gibt es ein Festmahl, schon am hellen Tag. Nur ein junger Mann feiert nicht mit. Er ist krank, sagt er. Als die Sonne untergeht, steht er mit seinem Vater draußen im Garten.",
+      "see": "Garlands, hands, a child on somebody's shoulders; then lamps, silver, laughter; a young face that does not laugh",
+      "facts": [
+        "livy-capua-comes-out-to-see-hannibal",
+        "livy-young-calavius-and-the-sword"
+      ]
+    },
+    {
+      "id": "capua-schwert",
+      "text": "Dort schlägt er die Toga zurück. Darunter trägt er ein Schwert. Heute Abend, sagt er, töte ich Hannibal.",
+      "see": "A garden in the dusk, the noise of the feast behind the wall; steel under white cloth",
+      "facts": [
+        "livy-young-calavius-and-the-sword"
+      ]
+    },
+    {
+      "id": "capua-vater",
+      "text": "Der Vater fleht ihn an. Dann musst du zuerst mich durchbohren! Dem Sohn kommen die Tränen. Er wirft das Schwert über die Gartenmauer. Und dann geht er zurück an den Tisch, als wäre nichts gewesen. So erzählt es Livius.",
+      "see": "The old man with open arms before the lit door; the sword flies in a high arc into the dark; it clatters on the road outside",
+      "facts": [
+        "livy-young-calavius-and-the-sword"
+      ]
+    },
+    {
+      "id": "capua-freiheit",
+      "text": "Am nächsten Tag verspricht Hannibal der Stadt: Capua wird bald die Hauptstadt von ganz Italien. Und dann lässt er einen Bürger in Ketten legen, der gegen ihn geredet hat. Da habt ihr eure Freiheit!, ruft der Mann in die Menge. Sie ziehen ihm ein Tuch über den Kopf.",
+      "see": "Hannibal before the town councillors, applause; then the same square, chains; a voice that is suddenly muffled",
+      "facts": [
+        "livy-hannibal-promises-capua-italy",
+        "livy-decius-magius-taken-away"
+      ]
+    },
+    {
+      "id": "sueden-karte",
+      "text": "Capua ist nicht die einzige Stadt. Nach und nach fällt ein großer Teil von Süditalien an Hannibal. Aber die meisten Verbündeten bleiben bei Rom. Und die neuen Freunde muss er jetzt auch beschützen.",
+      "see": "The map: patches light up in the south, more and more; between them others stay red; Hannibal's one banner runs from patch to patch",
+      "facts": [
+        "goldsworthy-most-allies-stay",
+        "goldsworthy-war-of-towns"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "nola-tore",
+      "text": "Auch Nola will er haben. Aber dort sind römische Soldaten in der Stadt. Er steht vor geschlossenen Toren, und auf der Mauer ist kein einziger Bewaffneter. Die haben Angst, denkt er. Er lässt alles holen, was man zum Stürmen braucht.",
+      "see": "Three gates in the sun, an empty wall, a bird on the battlements; men run for ladders",
+      "facts": [
+        "livy-marcellus-sallies-from-nola"
+      ]
+    },
+    {
+      "id": "nola-marcellus",
+      "text": "Da fliegt das mittlere Tor auf. Heraus kommen die Römer, erst das Fußvolk, dann die Reiter. Dann gehen auch die beiden anderen Tore auf. Der Mann, der sich das ausgedacht hat, heißt Marcellus.",
+      "see": "The gate from inside: a dark passage full of men who hold their breath; then light; behind them Marcellus, broad, calm",
+      "facts": [
+        "livy-marcellus-sallies-from-nola"
+      ]
+    },
+    {
+      "id": "nola-livius",
+      "text": "Wie viele Feinde dort gefallen sind, da will sich Livius nicht festlegen. Aber der Tag war wichtig. Gegen Hannibal nicht zu verlieren, sagt er, das war damals schwerer, als ihn später zu besiegen.",
+      "see": "Hannibal's men draw back, in good order; on the wall now heads appear, one by one, and somebody begins to shout",
+      "facts": [
+        "livy-nola-losses-doubted"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "ringe-haufen",
+      "text": "Übers Meer, nach Karthago. Hannibals Bruder Mago ist da und berichtet dem Rat. Im Eingang lässt er etwas auf den Boden schütten. Goldene Ringe, ein ganzer Haufen. Römische Ringe. Nur die vornehmsten Reiter tragen so etwas, erklärt er.",
+      "see": "The sea, a harbour, a white city; then a sack is turned over; gold runs over the stone; a ring rolls away and falls over at an old man's foot",
+      "facts": [
+        "mago-pours-the-rings",
+        "livy-hanno-asks-mago",
+        "polybius-hanno-on-the-right"
+      ]
+    },
+    {
+      "id": "ringe-hanno",
+      "text": "Mago braucht Soldaten, Geld und Getreide. Und alle sind begeistert. Na, Hanno?, ruft einer. Tut dir der Krieg immer noch leid? Es ist der Hanno, der schon wegen Sagunt gewarnt hat. Und Hanno sagt: Ja.",
+      "see": "Laughter, heads turn; the old man looks at the ring at his foot; he does not pick it up",
+      "facts": [
+        "mago-pours-the-rings",
+        "livy-hanno-asks-mago",
+        "livy-hanno-warns-carthage"
+      ]
+    },
+    {
+      "id": "ringe-fragen",
+      "text": "Dann fragt er zurück. Ist auch nur ein einziges Volk der Latiner zu uns gekommen? Nein, sagt Mago. Ein einziger römischer Bürger? Nein. Hat Rom um Frieden gebeten? Nein.",
+      "see": "Only the two faces, close; with each no it gets quieter in the hall; the heap of gold in between",
+      "facts": [
+        "livy-hanno-asks-mago"
+      ]
+    },
+    {
+      "id": "ringe-krieg",
+      "text": "Dann haben wir noch genau denselben Krieg wie an dem Tag, als Hannibal nach Italien kam. Kaum einer hört auf ihn. Karthago verspricht Reiter und Elefanten. Aber eilig hat es damit keiner.",
+      "see": "Hands go up all around Hanno, he sits; in the harbour elephants stand beside empty ships and wait",
+      "facts": [
+        "livy-hanno-asks-mago",
+        "livy-carthage-votes-reinforcements"
+      ]
+    },
+    {
+      "id": "koenig-schiff",
+      "text": "Einer verfolgt das alles von der anderen Seite des Meeres. Es ist Philipp, der König von Makedonien. Dreimal hat Hannibal jetzt gesiegt. Da schickt Philipp Gesandte zu ihm. Sie machen einen Bogen um die Häfen, in denen römische Schiffe liegen. Aber dann laufen sie römischen Wachen in die Arme.",
+      "see": "A new coast on the map, a king at a window; a ship by night; then a road, a cordon of spears",
+      "facts": [
+        "livy-xenophanes-fools-the-praetor"
+      ]
+    },
+    {
+      "id": "koenig-ende",
+      "text": "Man bringt sie zum Prätor. Ihr Anführer bleibt ganz ruhig. Der König schickt uns, sagt er, wir wollen Freunde der Römer werden. Der Prätor freut sich. Endlich mal einer, der zu uns kommt! Er gibt ihnen sogar Begleiter mit. Die zeigen ihnen genau, wo der Feind steht. Und genau da wollen sie hin.",
+      "see": "A Roman tent, wine is poured, smiles; then the group on the road, a polite Roman guide points ahead: over there, watch out; the leader thanks him and rides exactly there",
+      "facts": [
+        "livy-xenophanes-fools-the-praetor"
+      ]
+    }
+  ]
+}
