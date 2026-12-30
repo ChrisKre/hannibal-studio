@@ -1,6 +1,6 @@
 # Caesar: the outline
 
-**A proposal, waiting for the owner.** 22 episodes in two seasons, 58 to 44 BC. The scope is decided ("Gaul and the civil war", owner, 30 December 2026, [#697](https://github.com/ChrisKre/hannibal-studio/issues/697)); this page cuts it into episodes. Titles and questions are in German, as in the series, and all are working titles.
+**The list of 22 episodes in two seasons, 58 to 44 BC, is approved** (owner, 30 December 2026, [decisions](../../../docs/decisions.md#the-channel)). Titles are working titles and may change. The big question, the threads and the shapes are still proposals. Titles and questions are in German, as in the series.
 
 **What it rests on.** The passages named below were looked up in free English translations. That makes them pointers, not facts: nothing here is `compared` or `verified`, and nothing may go into a script from this page. Dates by year are the usual modern ones.
 
