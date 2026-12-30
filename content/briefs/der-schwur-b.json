@@ -11,10 +11,7 @@
       "answers": []
     }
   ],
-  "approved": {
-    "version": 1,
-    "at": "2026-12-30T20:00:21Z"
-  },
+  "approved": null,
   "header": {
     "stages": [
       {
