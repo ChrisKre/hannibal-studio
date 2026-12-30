@@ -1,0 +1,40 @@
+{
+  "author": "Cicero",
+  "title": "Letters to Atticus: 4.14-16, 4.18, 7.1-9",
+  "translator": "Evelyn S. Shuckburgh",
+  "edition": "The Letters of Cicero, George Bell and Sons, London, 1908-1909. Perseus Digital Library, canonical-latinLit phi0474.phi057.perseus-eng2",
+  "language": "en",
+  "licence": "Public domain: published 1908-1909, Evelyn S. Shuckburgh died in 1906 (VIAF), more than 70 years ago. Perseus encoding: CC BY-SA 4.0. Credit the Perseus Digital Library with a link to https://www.perseus.tufts.edu/ and to the GitHub source file.",
+  "url": "https://www.perseus.tufts.edu/",
+  "download": {
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi057/phi0474.phi057.perseus-eng2.xml",
+    "format": "perseus-tei",
+    "unit": "letter",
+    "book": 4,
+    "chapters": [
+      14,
+      16
+    ],
+    "more": [
+      {
+        "book": 4,
+        "chapters": [
+          18,
+          18
+        ]
+      },
+      {
+        "book": 7,
+        "chapters": [
+          1,
+          9
+        ]
+      }
+    ],
+    "sha256": "379d53ce1520cbaebc1990eb115dbba853f82ed9bb2f950ff58de04d0ce58fc5"
+  },
+  "notes": [
+    "Book 4: the year of the second crossing to Britain. 7.1-9: the last weeks before the civil war.",
+    "The line with place, date and address at the top comes from the editor or translator, and the date is often an estimate: never cite it as Cicero's words. The English file numbers a few letters differently from the Latin one; compare by content, not by number alone."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says that when Hannibal gave up on breaking the siege of Capua and wondered where to go, he felt the urge to make for Rome itself, which he had always wanted; others grumbled that he had let the chance slip after Cannae, and he himself did not hide it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-7",
+      "words": "subiit animum impetus caput ipsum belli Romam petendi"
+    },
+    {
+      "source": "livy-latin-26-7",
+      "words": "praetermissam occasionem post Cannensem pugnam et alii volgo fremebant et ipse non dissimulabat"
+    }
+  ],
+  "when": "211 BC",
+  "hook": "Hannibal does not hide that he missed his chance after Cannae",
+  "status": "compared",
+  "compared": {
+    "hash": "11323a061443f841ab828d06c11c520aee8596062e02d8b13771210e0f24540e"
+  }
+}

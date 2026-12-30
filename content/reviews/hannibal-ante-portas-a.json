@@ -1,0 +1,1205 @@
+{
+  "script": "hannibal-ante-portas-a",
+  "hash": "fcd7aa290a08b9b504a80490580ae95baa45698509d61f4435e4b53ee40f2d7e",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "reiter-mauer",
+      "n": 1,
+      "text": "Ein Mann reitet vor der Stadtmauer von Rom entlang.",
+      "verdict": "supported",
+      "reason": "Livy 26.10 [3], from the Colline gate to the temple of Hercules"
+    },
+    {
+      "beat": "reiter-mauer",
+      "n": 2,
+      "text": "Ganz gemütlich, als hätte er alle Zeit der Welt.",
+      "verdict": "supported",
+      "reason": "26.10 [4], freely and at his ease"
+    },
+    {
+      "beat": "reiter-mauer",
+      "n": 3,
+      "text": "Hinter ihm reiten zweitausend Mann.",
+      "verdict": "supported",
+      "reason": "26.10 [3], two thousand horse"
+    },
+    {
+      "beat": "reiter-mauer",
+      "n": 4,
+      "text": "Er sieht sich die Stadt an, so nah er nur kann.",
+      "verdict": "supported",
+      "reason": "26.10 [3], as near a view as he could"
+    },
+    {
+      "beat": "reiter-name",
+      "n": 1,
+      "text": "Es ist Hannibal.",
+      "verdict": "supported",
+      "reason": "Livy 26.10 [3]"
+    },
+    {
+      "beat": "reiter-name",
+      "n": 2,
+      "text": "So nah war er noch nie.",
+      "verdict": "supported",
+      "reason": "Polybius 9.6, never so close before"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge sechzehn: Hannibal vor den Toren.",
+      "verdict": "supported",
+      "reason": "Livy 26.10 [3], a label"
+    },
+    {
+      "beat": "maharbal-abend",
+      "n": 1,
+      "text": "Erinnerst du dich an den Abend nach Cannae?",
+      "verdict": "supported",
+      "reason": "question and look back"
+    },
+    {
+      "beat": "maharbal-abend",
+      "n": 2,
+      "text": "Lass uns nach Rom reiten!, hat Maharbal gesagt.",
+      "verdict": "supported",
+      "reason": "Livy 22.51 [2], paraphrase"
+    },
+    {
+      "beat": "maharbal-abend",
+      "n": 3,
+      "text": "Hannibal wollte erst nachdenken.",
+      "verdict": "supported",
+      "reason": "22.51 [3], time to ponder"
+    },
+    {
+      "beat": "maharbal-abend",
+      "n": 4,
+      "text": "Seitdem sind Jahre vergangen.",
+      "verdict": "supported",
+      "reason": "Hoyos c11.2, five or six years"
+    },
+    {
+      "beat": "maharbal-abend",
+      "n": 5,
+      "text": "Warum kommt er erst jetzt?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "ring-blicke",
+      "n": 1,
+      "text": "Die Antwort liegt in einer anderen Stadt, in Capua.",
+      "verdict": "supported",
+      "reason": "Livy 26.5 [1]-[2], a lead-in"
+    },
+    {
+      "beat": "ring-blicke",
+      "n": 2,
+      "text": "Sie ist zu Hannibal übergelaufen, und jetzt haben drei römische Heere einen Ring um sie gezogen.",
+      "verdict": "supported",
+      "reason": "Livy 23.7, 25.22 [8], [16]"
+    },
+    {
+      "beat": "ring-blicke",
+      "n": 3,
+      "text": "Alle schauen hin, Freunde und Feinde.",
+      "verdict": "supported",
+      "reason": "26.5 [2], omnium sociorum hostiumque animos"
+    },
+    {
+      "beat": "ring-blicke",
+      "n": 4,
+      "text": "Was passiert mit einer Stadt, die auf Hannibal vertraut?",
+      "verdict": "supported",
+      "reason": "question, 26.5 [2]"
+    },
+    {
+      "beat": "ring-laerm",
+      "n": 1,
+      "text": "Hannibal greift an.",
+      "verdict": "supported",
+      "reason": "Livy 26.5 [5]-[6]"
+    },
+    {
+      "beat": "ring-laerm",
+      "n": 2,
+      "text": "Er kommt von außen, die Leute von Capua kommen von innen.",
+      "verdict": "supported",
+      "reason": "26.5 [5]-[6]"
+    },
+    {
+      "beat": "ring-laerm",
+      "n": 3,
+      "text": "Oben auf der Stadtmauer steht eine Menge, die nicht kämpfen kann, und schlägt auf Bronze.",
+      "verdict": "supported",
+      "reason": "26.5 [9], inbellis multitudo"
+    },
+    {
+      "beat": "ring-laerm",
+      "n": 4,
+      "text": "Sonst macht man das, wenn der Mond sich verfinstert.",
+      "verdict": "supported",
+      "reason": "26.5 [9], in defectu lunae"
+    },
+    {
+      "beat": "ring-laerm",
+      "n": 5,
+      "text": "Es ist so laut, dass sich sogar mitten im Kampf die Köpfe drehen.",
+      "verdict": "supported",
+      "reason": "26.5 [9], averteret pugnantium animos"
+    },
+    {
+      "beat": "ring-navius",
+      "n": 1,
+      "text": "Spanier brechen durch, mit drei Elefanten, bis an den Wall.",
+      "verdict": "supported",
+      "reason": "Livy 26.5 [11]"
+    },
+    {
+      "beat": "ring-navius",
+      "n": 2,
+      "text": "Da reißt ein römischer Offizier seinem Fahnenträger das Feldzeichen aus der Hand.",
+      "verdict": "supported",
+      "reason": "26.5 [12], [15], signum ademptum"
+    },
+    {
+      "beat": "ring-navius",
+      "n": 3,
+      "text": "Er heißt Navius und ist ein Riese.",
+      "verdict": "supported",
+      "reason": "26.5 [16], ingens corpus"
+    },
+    {
+      "beat": "ring-navius",
+      "n": 4,
+      "text": "Das werfe ich mitten unter die Feinde, droht er, wenn ihr nicht mitkommt!",
+      "verdict": "supported",
+      "reason": "26.5 [15], minitans"
+    },
+    {
+      "beat": "ring-navius",
+      "n": 5,
+      "text": "Von allen Seiten fliegen Speere auf ihn.",
+      "verdict": "supported",
+      "reason": "26.5 [17], tragulae"
+    },
+    {
+      "beat": "ring-navius",
+      "n": 6,
+      "text": "Er geht weiter.",
+      "verdict": "supported",
+      "reason": "26.5 [17], nothing could stop him"
+    },
+    {
+      "beat": "ring-bruecke",
+      "n": 1,
+      "text": "Die Elefanten sterben oben auf dem Wall.",
+      "verdict": "supported",
+      "reason": "Livy 26.6 [1], in ipso vallo"
+    },
+    {
+      "beat": "ring-bruecke",
+      "n": 2,
+      "text": "Ihre Körper füllen den Graben, und die Feinde gehen darüber wie über eine Brücke.",
+      "verdict": "supported",
+      "reason": "26.6 [2], aggere aut ponte"
+    },
+    {
+      "beat": "ring-schreck",
+      "n": 1,
+      "text": "Das Lager ist verloren!, ruft jemand auf Lateinisch.",
+      "verdict": "supported",
+      "reason": "Livy 26.6 [11], gnari Latinae linguae"
+    },
+    {
+      "beat": "ring-schreck",
+      "n": 2,
+      "text": "Befehl der Konsuln, rettet euch in die Berge!",
+      "verdict": "supported",
+      "reason": "26.6 [11], consulum verbis"
+    },
+    {
+      "beat": "ring-schreck",
+      "n": 3,
+      "text": "Aber die Rufer hat Hannibal geschickt.",
+      "verdict": "supported",
+      "reason": "26.6 [11], inmissis ab Hannibale"
+    },
+    {
+      "beat": "ring-schreck",
+      "n": 4,
+      "text": "So erzählen es andere, und bei denen war es mehr Schreck als Schlacht.",
+      "verdict": "supported",
+      "reason": "26.6 [9], plus pavoris quam certaminis"
+    },
+    {
+      "beat": "ring-schreck",
+      "n": 5,
+      "text": "Elefanten trampeln durch das Lager, Zelte fallen um, Lasttiere reißen sich los.",
+      "verdict": "supported",
+      "reason": "26.6 [10], tents down and pack animals loose"
+    },
+    {
+      "beat": "ring-gras",
+      "n": 1,
+      "text": "So oder so, der Ring hält.",
+      "verdict": "supported",
+      "reason": "Polybius 9.4, no raising of the siege by open attack"
+    },
+    {
+      "beat": "ring-gras",
+      "n": 2,
+      "text": "Auf freiem Feld fürchten die Römer Hannibals Reiter.",
+      "verdict": "supported",
+      "reason": "9.4, fear of the horse"
+    },
+    {
+      "beat": "ring-gras",
+      "n": 3,
+      "text": "Hinter ihrem Wall nicht.",
+      "verdict": "supported",
+      "reason": "9.4, not hurt behind the entrenchment"
+    },
+    {
+      "beat": "ring-gras",
+      "n": 4,
+      "text": "Und ringsum haben sie alle Weiden vernichtet.",
+      "verdict": "supported",
+      "reason": "9.4, pastures destroyed"
+    },
+    {
+      "beat": "ring-gras",
+      "n": 5,
+      "text": "Seine Pferde finden nichts mehr zu fressen.",
+      "verdict": "supported",
+      "reason": "9.4, no fodder"
+    },
+    {
+      "beat": "ring-du",
+      "n": 1,
+      "text": "Du bist Hannibal.",
+      "verdict": "supported",
+      "reason": "address"
+    },
+    {
+      "beat": "ring-du",
+      "n": 2,
+      "text": "Den Ring kannst du nicht aufbrechen.",
+      "verdict": "supported",
+      "reason": "Polybius 9.4"
+    },
+    {
+      "beat": "ring-du",
+      "n": 3,
+      "text": "Hierbleiben kannst du auch nicht.",
+      "verdict": "supported",
+      "reason": "9.4, could not remain with the cavalry"
+    },
+    {
+      "beat": "ring-du",
+      "n": 4,
+      "text": "Und wenn du gehst, dann glaubt Capua, du hast die Stadt aufgegeben.",
+      "verdict": "supported",
+      "reason": "9.5, his fear for the Capuans"
+    },
+    {
+      "beat": "ring-du",
+      "n": 5,
+      "text": "Was tust du?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "plan-hebel",
+      "n": 1,
+      "text": "Er sucht sich etwas, das den Römern noch wichtiger ist als Capua.",
+      "verdict": "supported",
+      "reason": "Polybius 9.4, to the relief of the native town"
+    },
+    {
+      "beat": "plan-hebel",
+      "n": 2,
+      "text": "Rom.",
+      "verdict": "supported",
+      "reason": "9.4"
+    },
+    {
+      "beat": "plan-hebel",
+      "n": 3,
+      "text": "Wenn er plötzlich dort steht, bricht Panik aus, und vielleicht gelingt ihm etwas gegen die Stadt.",
+      "verdict": "supported",
+      "reason": "9.4, alarm and perhaps something against the city"
+    },
+    {
+      "beat": "plan-hebel",
+      "n": 4,
+      "text": "Wenn nicht, dann müssen die Römer von Capua weg, um Rom zu retten.",
+      "verdict": "supported",
+      "reason": "9.4, raise the siege"
+    },
+    {
+      "beat": "plan-hebel",
+      "n": 5,
+      "text": "Oder sie teilen ihr Heer.",
+      "verdict": "supported",
+      "reason": "9.4, or divide the forces"
+    },
+    {
+      "beat": "plan-hebel",
+      "n": 6,
+      "text": "Dann hat er es leichter.",
+      "verdict": "supported",
+      "reason": "9.4, easier to conquer in detail"
+    },
+    {
+      "beat": "plan-chance",
+      "n": 1,
+      "text": "Nach Rom wollte er schon immer.",
+      "verdict": "supported",
+      "reason": "Livy 26.7 [3], semper cupitae"
+    },
+    {
+      "beat": "plan-chance",
+      "n": 2,
+      "text": "Nach Cannae hat er die Gelegenheit verpasst, darüber murren viele.",
+      "verdict": "supported",
+      "reason": "26.7 [3], alii volgo fremebant"
+    },
+    {
+      "beat": "plan-chance",
+      "n": 3,
+      "text": "Und er selbst leugnet es nicht.",
+      "verdict": "supported",
+      "reason": "26.7 [3], ipse non dissimulabat"
+    },
+    {
+      "beat": "plan-brief",
+      "n": 1,
+      "text": "Aber was sollen sie in Capua denken, wenn er plötzlich weg ist?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "plan-brief",
+      "n": 2,
+      "text": "Er schreibt ihnen einen Brief.",
+      "verdict": "supported",
+      "reason": "Polybius 9.5, Livy 26.7 [6]-[7]"
+    },
+    {
+      "beat": "plan-brief",
+      "n": 3,
+      "text": "Verliert nicht den Mut!",
+      "verdict": "supported",
+      "reason": "26.7 [8], ne desponderent animos"
+    },
+    {
+      "beat": "plan-brief",
+      "n": 4,
+      "text": "Haltet noch ein paar Tage durch, dann seid ihr frei!",
+      "verdict": "supported",
+      "reason": "26.7 [8], paucos dies"
+    },
+    {
+      "beat": "plan-brief",
+      "n": 5,
+      "text": "Ein Mann aus Afrika läuft damit zu den Römern über.",
+      "verdict": "supported",
+      "reason": "Polybius 9.5 a Libyan, Livy 26.7 [6] a Numidian"
+    },
+    {
+      "beat": "plan-brief",
+      "n": 6,
+      "text": "Zum Schein.",
+      "verdict": "supported",
+      "reason": "26.7 [6], specie transfugae"
+    },
+    {
+      "beat": "plan-brief",
+      "n": 7,
+      "text": "Und von dort schleicht er in die Stadt.",
+      "verdict": "supported",
+      "reason": "26.7 [6], clam Capuam pervadat"
+    },
+    {
+      "beat": "plan-feuer",
+      "n": 1,
+      "text": "Den Rest kennst du.",
+      "verdict": "supported",
+      "reason": "look back"
+    },
+    {
+      "beat": "plan-feuer",
+      "n": 2,
+      "text": "Abendessen wie immer, die Feuer brennen, und keiner sitzt mehr daran.",
+      "verdict": "supported",
+      "reason": "Polybius 9.5, supper as usual and fires left burning"
+    },
+    {
+      "beat": "rom-ueberraschung",
+      "n": 1,
+      "text": "Hat ihn jemand gesehen?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "rom-ueberraschung",
+      "n": 2,
+      "text": "Niemand, erzählt Polybius.",
+      "verdict": "supported",
+      "reason": "Polybius 9.5, none knew"
+    },
+    {
+      "beat": "rom-ueberraschung",
+      "n": 3,
+      "text": "Schnell und ohne Pause zieht Hannibal durch das Land der Samniten.",
+      "verdict": "supported",
+      "reason": "9.5, through Samnium without stopping"
+    },
+    {
+      "beat": "rom-ueberraschung",
+      "n": 4,
+      "text": "In Rom denken alle noch an Capua, da ist er schon fast vor der Stadt.",
+      "verdict": "supported",
+      "reason": "9.5, thoughts occupied with Capua"
+    },
+    {
+      "beat": "rom-senat",
+      "n": 1,
+      "text": "Livius erzählt es anders.",
+      "verdict": "supported",
+      "reason": "Livy 26.8 [1]-[2]"
+    },
+    {
+      "beat": "rom-senat",
+      "n": 2,
+      "text": "Überläufer haben ihn längst verraten.",
+      "verdict": "supported",
+      "reason": "26.8 [1], ex transfugis"
+    },
+    {
+      "beat": "rom-senat",
+      "n": 3,
+      "text": "Der Senat kommt sofort zusammen.",
+      "verdict": "supported",
+      "reason": "26.8 [2], extemplo"
+    },
+    {
+      "beat": "rom-senat",
+      "n": 4,
+      "text": "Holt alle Heere zurück, ruft einer, alle, aus ganz Italien!",
+      "verdict": "supported",
+      "reason": "26.8 [2], ex tota Italia"
+    },
+    {
+      "beat": "rom-senat",
+      "n": 5,
+      "text": "Vergesst Capua!",
+      "verdict": "supported",
+      "reason": "26.8 [2], neque Capuae memor"
+    },
+    {
+      "beat": "rom-fabius",
+      "n": 1,
+      "text": "Dann redet Fabius.",
+      "verdict": "supported",
+      "reason": "Livy 26.8 [3]"
+    },
+    {
+      "beat": "rom-fabius",
+      "n": 2,
+      "text": "Du kennst ihn, das ist der Mann, der warten kann.",
+      "verdict": "supported",
+      "reason": "look back"
+    },
+    {
+      "beat": "rom-fabius",
+      "n": 3,
+      "text": "Hannibal will doch gar nicht Rom, sagt er.",
+      "verdict": "supported",
+      "reason": "26.8 [5], non ad Romam obsidendam"
+    },
+    {
+      "beat": "rom-fabius",
+      "n": 4,
+      "text": "Er will, dass wir von Capua weglaufen!",
+      "verdict": "supported",
+      "reason": "26.8 [3], [5]"
+    },
+    {
+      "beat": "rom-fabius",
+      "n": 5,
+      "text": "Nach Cannae hat er sich nicht hergetraut.",
+      "verdict": "supported",
+      "reason": "26.8 [4], ausus non esset"
+    },
+    {
+      "beat": "rom-fabius",
+      "n": 6,
+      "text": "Und jetzt, wo er vor Capua gescheitert ist, soll er Rom nehmen?",
+      "verdict": "supported",
+      "reason": "26.8 [4], a Capua repulsum"
+    },
+    {
+      "beat": "rennen-fulvius",
+      "n": 1,
+      "text": "Der Senat überlässt es den Feldherren vor Capua.",
+      "verdict": "supported",
+      "reason": "Livy 26.8 [6]-[8]"
+    },
+    {
+      "beat": "rennen-fulvius",
+      "n": 2,
+      "text": "Einer von ihnen heißt Fulvius.",
+      "verdict": "supported",
+      "reason": "26.8 [8]-[9]"
+    },
+    {
+      "beat": "rennen-fulvius",
+      "n": 3,
+      "text": "Er sucht sich ungefähr fünfzehntausend Fußsoldaten aus, dazu tausend Reiter, und marschiert los.",
+      "verdict": "supported",
+      "reason": "26.8 [9], about 15,000 foot and 1,000 horse"
+    },
+    {
+      "beat": "rennen-fulvius",
+      "n": 4,
+      "text": "Die anderen bleiben am Ring.",
+      "verdict": "supported",
+      "reason": "26.8 [7]-[9], the rest keeps up the siege"
+    },
+    {
+      "beat": "rennen-fluss",
+      "n": 1,
+      "text": "Schon am Fluss bei Capua sitzt er fest.",
+      "verdict": "supported",
+      "reason": "Livy 26.9 [4]"
+    },
+    {
+      "beat": "rennen-fluss",
+      "n": 2,
+      "text": "Hannibal hat hinter sich die Boote verbrannt.",
+      "verdict": "supported",
+      "reason": "26.9 [4], boats burnt"
+    },
+    {
+      "beat": "rennen-fluss",
+      "n": 3,
+      "text": "Fulvius muss Flöße bauen, und Holz gibt es kaum.",
+      "verdict": "supported",
+      "reason": "26.9 [4], little timber"
+    },
+    {
+      "beat": "rennen-fluss",
+      "n": 4,
+      "text": "Danach geht es schnell.",
+      "verdict": "supported",
+      "reason": "26.9 [5], expeditum iter"
+    },
+    {
+      "beat": "rennen-fluss",
+      "n": 5,
+      "text": "Das Essen für seine Soldaten steht schon an der Straße.",
+      "verdict": "supported",
+      "reason": "26.9 [5], 26.8 [11], supplies along the road"
+    },
+    {
+      "beat": "rennen-fluss",
+      "n": 6,
+      "text": "Schneller!, rufen sie sich zu.",
+      "verdict": "supported",
+      "reason": "26.9 [5], alius alium"
+    },
+    {
+      "beat": "rennen-fluss",
+      "n": 7,
+      "text": "Wir verteidigen unsere Heimat!",
+      "verdict": "supported",
+      "reason": "26.9 [5], patriam"
+    },
+    {
+      "beat": "angst-bote",
+      "n": 1,
+      "text": "Einer ist schneller als Fulvius und schneller als Hannibal, ein Bote.",
+      "verdict": "supported",
+      "reason": "Livy 26.9 [6], [10]-[12]"
+    },
+    {
+      "beat": "angst-bote",
+      "n": 2,
+      "text": "Er war einen Tag und eine Nacht unterwegs, ohne Pause.",
+      "verdict": "supported",
+      "reason": "26.9 [6], day and night"
+    },
+    {
+      "beat": "angst-bote",
+      "n": 3,
+      "text": "Hannibal kommt!",
+      "verdict": "supported",
+      "reason": "26.9 [6]"
+    },
+    {
+      "beat": "angst-bote",
+      "n": 4,
+      "text": "Die Leute rennen durch die Straßen und erfinden noch etwas dazu.",
+      "verdict": "supported",
+      "reason": "26.9 [6], adfingentium vana auditis"
+    },
+    {
+      "beat": "angst-frauen",
+      "n": 1,
+      "text": "Frauen laufen zu den Tempeln und fegen mit ihrem offenen Haar den Boden und die Altäre.",
+      "verdict": "supported",
+      "reason": "Livy 26.9 [7] the altars, Polybius 9.6 the floors"
+    },
+    {
+      "beat": "angst-frauen",
+      "n": 2,
+      "text": "Rettet unsere Stadt!, beten sie.",
+      "verdict": "supported",
+      "reason": "26.9 [8]"
+    },
+    {
+      "beat": "angst-frauen",
+      "n": 3,
+      "text": "Rettet unsere Kinder!",
+      "verdict": "supported",
+      "reason": "26.9 [8], liberos parvos"
+    },
+    {
+      "beat": "angst-gedanke",
+      "n": 1,
+      "text": "In der Stadt haben sie einen schlimmen Verdacht.",
+      "verdict": "supported",
+      "reason": "Polybius 9.6"
+    },
+    {
+      "beat": "angst-gedanke",
+      "n": 2,
+      "text": "So nah kommt er doch nur, wenn unser Heer vor Capua tot ist.",
+      "verdict": "supported",
+      "reason": "9.6, armies at Capua destroyed"
+    },
+    {
+      "beat": "tor-lager",
+      "n": 1,
+      "text": "Und Hannibal kommt näher.",
+      "verdict": "supported",
+      "reason": "Livy 26.9 [11]-[13]"
+    },
+    {
+      "beat": "tor-lager",
+      "n": 2,
+      "text": "Seine Numider reiten voraus.",
+      "verdict": "supported",
+      "reason": "26.9 [13], praecedentibus Numidis"
+    },
+    {
+      "beat": "tor-lager",
+      "n": 3,
+      "text": "Vor ihnen fliehen die Leute, und viele holen sie ein.",
+      "verdict": "supported",
+      "reason": "26.9 [13], many killed and captured in flight"
+    },
+    {
+      "beat": "tor-lager",
+      "n": 4,
+      "text": "Dann baut er sein Lager auf, an einem Fluss, drei Meilen vor der Stadt.",
+      "verdict": "supported",
+      "reason": "26.10 [3], the Anio, three miles"
+    },
+    {
+      "beat": "tor-spaziergang",
+      "n": 1,
+      "text": "Von dort reitet er los und sieht sich in aller Ruhe die Mauer an.",
+      "verdict": "supported",
+      "reason": "Livy 26.10 [3]-[4]"
+    },
+    {
+      "beat": "tor-spaziergang",
+      "n": 2,
+      "text": "Fulvius ist inzwischen in Rom, zumindest bei Livius.",
+      "verdict": "supported",
+      "reason": "26.10 [1], given with his name"
+    },
+    {
+      "beat": "tor-spaziergang",
+      "n": 3,
+      "text": "Dass der da draußen so gemütlich spazieren reitet, kann er nicht mit ansehen.",
+      "verdict": "supported",
+      "reason": "26.10 [4], indignum visum"
+    },
+    {
+      "beat": "tor-spaziergang",
+      "n": 4,
+      "text": "Er schickt seine Reiter hinaus.",
+      "verdict": "supported",
+      "reason": "26.10 [4], immisit equites"
+    },
+    {
+      "beat": "tor-numider",
+      "n": 1,
+      "text": "Der Feind ist auf dem Aventin!",
+      "verdict": "supported",
+      "reason": "Livy 26.10 [6], captum Aventinum"
+    },
+    {
+      "beat": "tor-numider",
+      "n": 2,
+      "text": "Das ist ein Hügel in der Stadt.",
+      "verdict": "supported",
+      "reason": "26.10 [5]-[6], clivo Publicio"
+    },
+    {
+      "beat": "tor-numider",
+      "n": 3,
+      "text": "Von oben sehen sie Numider herunterreiten, und Numider sind doch Hannibals Leute.",
+      "verdict": "supported",
+      "reason": "26.10 [6]-[7], pro hostibus"
+    },
+    {
+      "beat": "tor-numider",
+      "n": 4,
+      "text": "Aber diese hier sind zu den Römern übergelaufen.",
+      "verdict": "supported",
+      "reason": "26.10 [5], transfugas"
+    },
+    {
+      "beat": "tor-numider",
+      "n": 5,
+      "text": "Sie sollen draußen helfen, und der Weg dorthin geht quer durch die Stadt.",
+      "verdict": "supported",
+      "reason": "26.10 [5], media urbe"
+    },
+    {
+      "beat": "tor-steine",
+      "n": 1,
+      "text": "Die Leute flüchten in die Häuser und werfen Steine auf ihre eigenen Reiter.",
+      "verdict": "supported",
+      "reason": "Livy 26.10 [7]"
+    },
+    {
+      "beat": "tor-steine",
+      "n": 2,
+      "text": "Und keiner kann es aufklären, denn die Straßen sind voller Bauern mit ihrem Vieh.",
+      "verdict": "supported",
+      "reason": "26.10 [8], refertis itineribus"
+    },
+    {
+      "beat": "tor-steine",
+      "n": 3,
+      "text": "Draußen gewinnen die Römer trotzdem.",
+      "verdict": "supported",
+      "reason": "26.10 [9], equestre proelium secundum"
+    },
+    {
+      "beat": "heere-zufall",
+      "n": 1,
+      "text": "Warum greift Hannibal die Stadt nicht an?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "heere-zufall",
+      "n": 2,
+      "text": "Hier erzählen die beiden zwei ganz verschiedene Geschichten.",
+      "verdict": "supported",
+      "reason": "Polybius 9.6 against Livy 26.11 [1]-[6]"
+    },
+    {
+      "beat": "heere-zufall",
+      "n": 3,
+      "text": "Bei Polybius kommt gar kein Heer aus Capua.",
+      "verdict": "supported",
+      "reason": "Polybius 9.7, 9.9"
+    },
+    {
+      "beat": "heere-zufall",
+      "n": 4,
+      "text": "Rom hat einfach Glück.",
+      "verdict": "supported",
+      "reason": "9.6, extraordinary coincidence"
+    },
+    {
+      "beat": "heere-zufall",
+      "n": 5,
+      "text": "Ausgerechnet an diesem Tag müssen dort neue Soldaten antreten, mit ihren Waffen.",
+      "verdict": "supported",
+      "reason": "9.6, armed on that very day"
+    },
+    {
+      "beat": "heere-zufall",
+      "n": 6,
+      "text": "Auf einmal ist die Stadt voller Männer.",
+      "verdict": "supported",
+      "reason": "9.6, a large number of men"
+    },
+    {
+      "beat": "heere-zufall",
+      "n": 7,
+      "text": "Die Konsuln führen sie vor die Mauer.",
+      "verdict": "supported",
+      "reason": "9.6, led outside the walls"
+    },
+    {
+      "beat": "heere-hagel",
+      "n": 1,
+      "text": "Bei Livius stehen sich beide Heere gegenüber, und wer gewinnt, bekommt Rom.",
+      "verdict": "supported",
+      "reason": "Livy 26.11 [1]-[2]"
+    },
+    {
+      "beat": "heere-hagel",
+      "n": 2,
+      "text": "Dann bricht ein Unwetter los, Regen und Hagel.",
+      "verdict": "supported",
+      "reason": "26.11 [2], imber grandine mixtus"
+    },
+    {
+      "beat": "heere-hagel",
+      "n": 3,
+      "text": "Sie können kaum noch ihre Waffen festhalten.",
+      "verdict": "supported",
+      "reason": "26.11 [2], vix armis retentis"
+    },
+    {
+      "beat": "heere-hagel",
+      "n": 4,
+      "text": "Am nächsten Tag stehen sie wieder da.",
+      "verdict": "supported",
+      "reason": "26.11 [3]"
+    },
+    {
+      "beat": "heere-hagel",
+      "n": 5,
+      "text": "Und wieder das Unwetter.",
+      "verdict": "supported",
+      "reason": "26.11 [3], eadem tempestas"
+    },
+    {
+      "beat": "heere-hagel",
+      "n": 6,
+      "text": "Kaum sind alle im Lager, wird der Himmel klar.",
+      "verdict": "supported",
+      "reason": "26.11 [3], mira serenitas"
+    },
+    {
+      "beat": "heere-satz",
+      "n": 1,
+      "text": "Einmal fehlt mir der Wille, soll Hannibal gesagt haben, und einmal fehlt mir das Glück.",
+      "verdict": "supported",
+      "reason": "Livy 26.11 [4], fertur"
+    },
+    {
+      "beat": "feld-spanien",
+      "n": 1,
+      "text": "Und Rom?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "feld-spanien",
+      "n": 2,
+      "text": "Rom schickt Soldaten los, während er vor den Mauern steht.",
+      "verdict": "supported",
+      "reason": "Livy 26.11 [5]"
+    },
+    {
+      "beat": "feld-spanien",
+      "n": 3,
+      "text": "Nicht gegen ihn.",
+      "verdict": "supported",
+      "reason": "26.11 [5], not against him"
+    },
+    {
+      "beat": "feld-spanien",
+      "n": 4,
+      "text": "Nach Spanien.",
+      "verdict": "supported",
+      "reason": "26.11 [5], in supplementum Hispaniae"
+    },
+    {
+      "beat": "feld-kauf",
+      "n": 1,
+      "text": "Dann erfährt er noch etwas.",
+      "verdict": "supported",
+      "reason": "Livy 26.11 [5]-[6]"
+    },
+    {
+      "beat": "feld-kauf",
+      "n": 2,
+      "text": "In Rom hat jemand ein Feld gekauft, zum vollen Preis.",
+      "verdict": "supported",
+      "reason": "26.11 [6]-[7], full price"
+    },
+    {
+      "beat": "feld-kauf",
+      "n": 3,
+      "text": "Es ist das Feld, auf dem Hannibal gerade sein Lager hat.",
+      "verdict": "supported",
+      "reason": "26.11 [6], where he had his camp"
+    },
+    {
+      "beat": "feld-ausrufer",
+      "n": 1,
+      "text": "Das macht ihn wütend.",
+      "verdict": "supported",
+      "reason": "Livy 26.11 [7], indignum visum"
+    },
+    {
+      "beat": "feld-ausrufer",
+      "n": 2,
+      "text": "Er holt einen Ausrufer und verkauft auch etwas, das ihm nicht gehört.",
+      "verdict": "supported",
+      "reason": "26.11 [7], vocato praecone"
+    },
+    {
+      "beat": "feld-ausrufer",
+      "n": 3,
+      "text": "Die Läden der Geldwechsler, mitten in Rom!",
+      "verdict": "supported",
+      "reason": "26.11 [7], tabernas argentarias"
+    },
+    {
+      "beat": "antwort-ruf",
+      "n": 1,
+      "text": "Noch in der Dunkelheit zieht er ab.",
+      "verdict": "supported",
+      "reason": "Polybius 9.7, before daylight"
+    },
+    {
+      "beat": "antwort-ruf",
+      "n": 2,
+      "text": "Er wird Rom nie wieder sehen.",
+      "verdict": "supported",
+      "reason": "Hoyos c11.2, the only time"
+    },
+    {
+      "beat": "antwort-ruf",
+      "n": 3,
+      "text": "Fünf oder sechs Jahre zu spät ist er gekommen, meint der Historiker Dexter Hoyos.",
+      "verdict": "supported",
+      "reason": "c11.2, five if not six years too late"
+    },
+    {
+      "beat": "antwort-ruf",
+      "n": 4,
+      "text": "Aber den Schreck vergessen die Römer nicht.",
+      "verdict": "supported",
+      "reason": "c11.2, lasting memory of alarm"
+    },
+    {
+      "beat": "antwort-ruf",
+      "n": 5,
+      "text": "Er wird zum Sprichwort: Hannibal vor den Toren!",
+      "verdict": "supported",
+      "reason": "c11.2, the proverbial cry"
+    },
+    {
+      "beat": "abzug-gruende",
+      "n": 1,
+      "text": "Die Stadt bekommt er nicht, das weiß er jetzt.",
+      "verdict": "supported",
+      "reason": "Polybius 9.7, given up hope of taking Rome"
+    },
+    {
+      "beat": "abzug-gruende",
+      "n": 2,
+      "text": "Beute hat er mehr als genug.",
+      "verdict": "supported",
+      "reason": "9.7, enormous booty"
+    },
+    {
+      "beat": "abzug-gruende",
+      "n": 3,
+      "text": "Und er rechnet: Inzwischen muss es in Capua angekommen sein.",
+      "verdict": "supported",
+      "reason": "9.7, he reckoned the news had arrived"
+    },
+    {
+      "beat": "abzug-gruende",
+      "n": 4,
+      "text": "Rom ist in Gefahr!",
+      "verdict": "supported",
+      "reason": "9.7, the danger to Rome"
+    },
+    {
+      "beat": "abzug-gruende",
+      "n": 5,
+      "text": "Jetzt sind die Römer dort bestimmt aufgebrochen, alle oder doch die meisten.",
+      "verdict": "supported",
+      "reason": "9.7, whole force or the greater part"
+    },
+    {
+      "beat": "abzug-nachricht",
+      "n": 1,
+      "text": "Er marschiert ihnen entgegen, und zwar schnell.",
+      "verdict": "supported",
+      "reason": "Polybius 9.7, at a rapid pace"
+    },
+    {
+      "beat": "abzug-nachricht",
+      "n": 2,
+      "text": "Einen Tag.",
+      "verdict": "supported",
+      "reason": "count to the fifth day"
+    },
+    {
+      "beat": "abzug-nachricht",
+      "n": 3,
+      "text": "Zwei.",
+      "verdict": "supported",
+      "reason": "count"
+    },
+    {
+      "beat": "abzug-nachricht",
+      "n": 4,
+      "text": "Drei.",
+      "verdict": "supported",
+      "reason": "count"
+    },
+    {
+      "beat": "abzug-nachricht",
+      "n": 5,
+      "text": "Vier.",
+      "verdict": "supported",
+      "reason": "count"
+    },
+    {
+      "beat": "abzug-nachricht",
+      "n": 6,
+      "text": "Am fünften Tag kommt die Nachricht.",
+      "verdict": "supported",
+      "reason": "9.7, end of the fifth day"
+    },
+    {
+      "beat": "abzug-nachricht",
+      "n": 7,
+      "text": "Vor Capua hat sich nichts bewegt.",
+      "verdict": "supported",
+      "reason": "9.7, Appius had not left"
+    },
+    {
+      "beat": "abzug-nachricht",
+      "n": 8,
+      "text": "Der Ring ist noch da.",
+      "verdict": "supported",
+      "reason": "9.7, the siege goes on"
+    },
+    {
+      "beat": "abzug-wut",
+      "n": 1,
+      "text": "Er bleibt stehen.",
+      "verdict": "supported",
+      "reason": "Polybius 9.7, he halted"
+    },
+    {
+      "beat": "abzug-wut",
+      "n": 2,
+      "text": "Hinter ihm sind Römer, die ihn verfolgen.",
+      "verdict": "supported",
+      "reason": "9.7, they followed"
+    },
+    {
+      "beat": "abzug-wut",
+      "n": 3,
+      "text": "Noch in der Dunkelheit überfällt er ihr Lager und tötet viele von ihnen.",
+      "verdict": "supported",
+      "reason": "9.7, attack before daylight"
+    },
+    {
+      "beat": "abzug-wut",
+      "n": 4,
+      "text": "Und Capua?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "capua-sueden",
+      "n": 1,
+      "text": "Dort warten sie auf ihn.",
+      "verdict": "supported",
+      "reason": "Livy 26.12 [3], 26.7 [7]-[8]"
+    },
+    {
+      "beat": "capua-sueden",
+      "n": 2,
+      "text": "Nur noch ein paar Tage, hat er geschrieben.",
+      "verdict": "supported",
+      "reason": "26.7 [8], paucos dies"
+    },
+    {
+      "beat": "capua-sueden",
+      "n": 3,
+      "text": "Aber Hannibal geht nicht zurück.",
+      "verdict": "supported",
+      "reason": "26.12 [1]-[3]"
+    },
+    {
+      "beat": "capua-sueden",
+      "n": 4,
+      "text": "Er zieht weit in den Süden, bis ans Meer, und überfällt die Stadt Regium.",
+      "verdict": "supported",
+      "reason": "26.12 [2], Polybius 9.7, surprise attack on Regium"
+    },
+    {
+      "beat": "capua-brief",
+      "n": 1,
+      "text": "In Capua merken sie, dass Fulvius zurück ist.",
+      "verdict": "supported",
+      "reason": "Livy 26.12 [3], adventum Flacci"
+    },
+    {
+      "beat": "capua-brief",
+      "n": 2,
+      "text": "Nur Hannibal kommt nicht.",
+      "verdict": "supported",
+      "reason": "26.12 [3]"
+    },
+    {
+      "beat": "capua-brief",
+      "n": 3,
+      "text": "Da schreiben ihm seine eigenen Offiziere aus der Stadt.",
+      "verdict": "supported",
+      "reason": "26.12 [10]-[11]"
+    },
+    {
+      "beat": "capua-brief",
+      "n": 4,
+      "text": "Du hast uns verraten!",
+      "verdict": "supported",
+      "reason": "26.12 [11], proditos"
+    },
+    {
+      "beat": "capua-brief",
+      "n": 5,
+      "text": "Die Römer sind treuere Feinde, als du ein Freund bist!",
+      "verdict": "supported",
+      "reason": "26.12 [13], constantiorem inimicum"
+    },
+    {
+      "beat": "capua-frage",
+      "n": 1,
+      "text": "Draußen steht der Ring, so eng wie zuvor.",
+      "verdict": "supported",
+      "reason": "Livy 26.12 [3], nihilo segnius obsessa"
+    },
+    {
+      "beat": "capua-frage",
+      "n": 2,
+      "text": "Und drinnen sitzt eine Stadt, die Rom verraten hat.",
+      "verdict": "supported",
+      "reason": "26.12 [6], 23.7 [6]"
+    },
+    {
+      "beat": "capua-frage",
+      "n": 3,
+      "text": "Was machen die Römer mit ihr?",
+      "verdict": "supported",
+      "reason": "question"
+    }
+  ]
+}

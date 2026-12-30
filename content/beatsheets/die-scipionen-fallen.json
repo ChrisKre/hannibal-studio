@@ -1,0 +1,445 @@
+{
+  "episode": "die-scipionen-fallen",
+  "version": 1,
+  "date": "2026-12-30",
+  "language": "de",
+  "covers": "Die ganze Folge 15 in zwölf Szenen. Entstanden zusammen mit dem ersten Skriptentwurf (die-scipionen-fallen-a), weil der Owner am 29. Dezember gebeten hat, die Folgen der Reihe nach zu schreiben und sie danach gemeinsam zu verfeinern.",
+  "archetype": "countdown",
+  "why": "Zwischen dem Tod des einen Bruders und dem Tod des anderen liegen neunundzwanzig Tage. Der Zuschauer sieht den ersten sterben und weiß, was Gnaeus nur ahnt.",
+  "clock": {
+    "what": "Neunundzwanzig Tage: vom Tod des Publius bis zum Tod des Gnaeus.",
+    "facts": [
+      "scipio-brothers-killed"
+    ]
+  },
+  "stakes": "Ob ein zweites Heer aus Spanien zu Hannibal nach Italien kommt.",
+  "viewer_knows": [
+    {
+      "what": "Publius ist tot.",
+      "facts": [
+        "livy-publius-falls-in-a-night-march"
+      ],
+      "until": "das-ende"
+    },
+    {
+      "what": "Die Keltiberer sind gekauft, der Krieg zu Hause ist ein Vorwand.",
+      "facts": [
+        "livy-hasdrubal-buys-the-celtiberians"
+      ]
+    },
+    {
+      "what": "NICHT sagen: dass der junge Scipio nach Spanien geht und dass Masinissa die Seite wechselt.",
+      "facts": [
+        "scipio-chosen-for-spain"
+      ]
+    }
+  ],
+  "arcs": [
+    "die-zweite-front",
+    "hannibals-brueder",
+    "was-aus-sagunt-wird",
+    "der-konsul-der-zu-spaet-kam"
+  ],
+  "blocks": [
+    {
+      "id": "die-saettel",
+      "place": "Auf einem kahlen Hügel in Spanien",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ein Heer sitzt auf einem Hügel fest",
+          "facts": [
+            "livy-wall-of-packsaddles"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Der Boden ist zu hart zum Graben",
+          "facts": [
+            "livy-wall-of-packsaddles"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Sie bauen eine Mauer aus Sätteln",
+          "facts": [
+            "livy-wall-of-packsaddles"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Er ahnt, dass sein Bruder geschlagen ist",
+        "facts": [
+          "livy-gnaeus-guesses-the-worst"
+        ]
+      }
+    },
+    {
+      "id": "die-rhone",
+      "place": "An der Rhone",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ein Konsul kommt drei Tage zu spät",
+          "facts": [
+            "scipio-three-days-late"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Sein Heer schickt er trotzdem nach Spanien",
+          "facts": [
+            "gnaeus-sent-to-iberia"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Dort soll es Hannibals Nachschub aufhalten",
+          "facts": [
+            "polybius-senate-fears-help-from-spain"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Was kann ein Heer am falschen Ende der Welt ausrichten?",
+        "facts": [
+          "polybius-senate-fears-help-from-spain"
+        ]
+      }
+    },
+    {
+      "id": "die-brueder",
+      "place": "Am Ebro und in Sagunt",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Gnaeus schlägt eine Flotte am Ebro",
+          "facts": [
+            "ebro-mouth-sea-battle"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Rom schickt ihm seinen Bruder",
+          "facts": [
+            "polybius-publius-scipio-twenty-ships"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Karthago hält die Söhne der Spanier fest",
+          "facts": [
+            "abilyx-frees-the-hostages"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Ein Spanier spielt sie den Römern zu",
+          "facts": [
+            "abilyx-frees-the-hostages"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "polybius-publius-scipio-twenty-ships"
+        ],
+        "how": "Umstritten ist nur die Zahl der Schiffe, und die nennt das Skript nicht."
+      },
+      "hook": {
+        "what": "Die Römer bringen die Kinder nach Hause",
+        "facts": [
+          "abilyx-frees-the-hostages"
+        ]
+      }
+    },
+    {
+      "id": "der-befehl",
+      "place": "In Hasdrubals Lager und bei Hibera",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hasdrubal soll nach Italien",
+          "facts": [
+            "livy-hasdrubal-ordered-to-italy"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Seine Spanier wollen gar nicht gewinnen",
+          "facts": [
+            "livy-hibera-the-centre-gives-way"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er kommt nicht",
+          "facts": [
+            "livy-hibera-keeps-hasdrubal-out"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "In Rom freuen sie sich vor allem, dass er nicht kommt",
+        "facts": [
+          "livy-hibera-keeps-hasdrubal-out"
+        ]
+      }
+    },
+    {
+      "id": "die-freunde",
+      "place": "In Sagunt und in Afrika",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Rom gibt Sagunt seinen Bewohnern zurück",
+          "facts": [
+            "livy-saguntum-given-back"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "In Afrika findet Karthago einen jungen Freund",
+          "facts": [
+            "livy-gala-sides-with-carthage"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Merk dir den Namen Masinissa",
+        "facts": [
+          "livy-masinissa-beats-syphax"
+        ]
+      }
+    },
+    {
+      "id": "der-plan",
+      "place": "Im Lager der Brüder",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die Brüder teilen ihr Heer",
+          "facts": [
+            "livy-scipios-divide-their-army"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Gegenüber steht einer, der Spanien besser kennt",
+          "facts": [
+            "livy-hasdrubal-buys-the-celtiberians"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Alles hängt an den Keltiberern",
+        "facts": [
+          "livy-hasdrubal-buys-the-celtiberians"
+        ]
+      }
+    },
+    {
+      "id": "das-geld",
+      "place": "Am Fluss bei Amtorgis",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hasdrubal bietet den Keltiberern Geld fürs Nachhausegehen",
+          "facts": [
+            "livy-hasdrubal-buys-the-celtiberians"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Zwanzigtausend Mann packen ihre Feldzeichen ein",
+          "facts": [
+            "livy-hasdrubal-buys-the-celtiberians"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Ohne sie ist Gnaeus zu schwach",
+        "facts": [
+          "livy-hasdrubal-buys-the-celtiberians"
+        ]
+      }
+    },
+    {
+      "id": "publius",
+      "place": "In Publius' Lager und auf einem Feld in der Nacht",
+      "chain": [
+        {
+          "link": "meanwhile",
+          "what": "Masinissas Reiter sperren Publius ein",
+          "facts": [
+            "livy-masinissa-hunts-publius"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er schleicht um Mitternacht hinaus",
+          "facts": [
+            "livy-publius-falls-in-a-night-march"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Von drei Seiten kommt der Feind",
+          "facts": [
+            "livy-publius-falls-in-a-night-march"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "son-saves-father"
+        ],
+        "how": "Umstritten ist, wer den Konsul am Ticinus gerettet hat (Folge 5). Das Skript sagt hier nur: erzählt man."
+      },
+      "hook": {
+        "what": "Diesmal nicht",
+        "facts": [
+          "son-saves-father"
+        ]
+      }
+    },
+    {
+      "id": "die-stille",
+      "place": "In Gnaeus' Lager",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Es ist still, und keiner sagt warum",
+          "facts": [
+            "livy-gnaeus-guesses-the-worst"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Drüben stehen auf einmal drei Heere",
+          "facts": [
+            "livy-gnaeus-guesses-the-worst"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Gnaeus rechnet nach und flieht",
+          "facts": [
+            "livy-gnaeus-guesses-the-worst"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Es gibt nur eine Antwort",
+        "facts": [
+          "livy-gnaeus-guesses-the-worst"
+        ]
+      }
+    },
+    {
+      "id": "das-ende",
+      "place": "Wieder auf dem Hügel",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die Feinde staunen über die Mauer",
+          "facts": [
+            "livy-wall-of-packsaddles"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Mit Stangen kommen sie hindurch",
+          "facts": [
+            "livy-wall-of-packsaddles"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Gnaeus stirbt neunundzwanzig Tage nach seinem Bruder",
+          "facts": [
+            "scipio-brothers-killed"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "In Spanien trauern sie um ihn",
+          "facts": [
+            "livy-spain-mourns-the-scipios"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Wozu also das Ganze?",
+        "facts": [
+          "goldsworthy-why-spain-mattered"
+        ]
+      }
+    },
+    {
+      "id": "marcius",
+      "place": "Nördlich des Ebro",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die Reste wählen sich selbst einen Feldherrn",
+          "facts": [
+            "livy-soldiers-elect-marcius"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Aus Tränen wird Wut",
+          "facts": [
+            "livy-tears-turn-to-rage"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Sieger streiten sich",
+          "facts": [
+            "hoyos-victors-quarrel-in-spain"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "scholars-doubt-marcius-victories"
+        ],
+        "how": "Die großen Siege des Marcius nennt das Skript mit Hoyos' Namen wohl erfunden und erzählt sie nicht."
+      },
+      "hook": {
+        "what": "Einer in Rom hat Vater und Onkel verloren",
+        "facts": [
+          "goldsworthy-scipios-name-in-spain"
+        ]
+      }
+    },
+    {
+      "id": "die-feuer",
+      "place": "Vor Capua",
+      "chain": [
+        {
+          "link": "meanwhile",
+          "what": "Hannibal kommt an den Ring um Capua nicht heran",
+          "facts": [
+            "polybius-no-fodder-before-capua"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er lässt die Feuer brennen und verschwindet",
+          "facts": [
+            "polybius-campfires-left-burning"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Cliffhanger: Wohin ist Hannibal?",
+        "facts": [
+          "polybius-campfires-left-burning"
+        ]
+      }
+    }
+  ]
+}

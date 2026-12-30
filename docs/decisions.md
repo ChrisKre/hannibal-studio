@@ -10,6 +10,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - The focus is on battles and strategy. [7 Dec][7c]
 - An episode lasts 20 to 25 minutes. The Alps video is one 20-minute episode, from the Rhône to the plain of the Po. [7 Dec][7e] [27 Dec][27a]
 - The series has 30 episodes as a working draft, not as a final list. [7 Dec][7c] [7 Dec][7e]
+- The Caesar series tells the war in Gaul and the civil war, 58 to 44 BC, in two seasons of 12 and 10 episodes ([outline](../series/caesar/knowledge/outline.md)). The first works on its own; titles may still change. [30 Dec][30d] [30 Dec][30f]
 - Each episode is its own story with its own shape, never the same shape twice in a row. It has a title card and ends on a cliffhanger, without a preview. [8 Dec][8g] [17 Dec][17a]
 - **The narrator is a storyteller, close to the people.** Fights get a thriller's pace, and once per episode the viewer is asked "Was tust du?". [29 Dec][29w] [5 Dec][5e]
 - Rival theories may appear when they make the story better, always said as theories. [15 Dec][15a]
@@ -21,6 +22,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Questionable is a fact with a rival, one that rests on a single modern book, one the verifier ever doubted, one read by text recognition, and an interpretation. [6 Dec][6g]
 - A modern historian's view is told as his reading. [6 Dec][6g]
 - Ancient writers are named aloud only where they disagree; all sources stand on the page of sources. [29 Dec][29w]
+- **Caesar series: Caesar is witness of his own war.** Places, marches and units are told plainly; motives, blame, praise and the numbers of enemies and dead always with his name. His silences are told, and later writers who agree are no proof. This goes before the rule above in that series. [30 Dec][30e]
 - Drafts may use facts that are not approved, and invented test content, marked everywhere. A published film may not. [6 Dec][6a] [6 Dec][6f]
 - Events stand above facts and carry who, where and when. An ancient place on today's map is a claim of its own, with how sure it is. [7 Dec][7a]
 - Facts are small files in git; the index for questions is rebuilt from them. [7 Dec][7a] [5 Dec][5a]
@@ -35,13 +37,15 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - A storyboard starts from a list of what each beat shows and comes in versions. The owner comments card by card, and each new version answers every comment. [8 Dec][8d] [7 Dec][7g] [8 Dec][8b]
 - All the owner's comments on the pages are picked up, wherever he leaves them. [8 Dec][8c]
 - **The agent makes the whole scene first; the owner corrects it and may add single things.** What he changed by hand is locked. [15 Dec][15a] [25 Dec][25a]
-- **The Rhône half of episode 4 is `rhone-uebergang-c`,** nine long scenes on two maps; the older versions are deleted. [30 Dec][30b]
+- **The Rhône half of episode 4 is `rhone-uebergang-c`,** nine long scenes on two maps; the older versions are deleted. [30 Dec][30film]
 
 ## The look
 
 - **Few long scenes, few cuts.** A cut only where the story changes its place, few maps, and the same place always from the same view. [29 Dec][29y]
 - **Nobody walks on or through a river:** boats, rafts or swimming that is drawn. Troops move slowly. [29 Dec][29y]
 - **There is one look, the block style:** a dark, serious 3D ground seen from high above, without a tilted camera, finished with thin ink lines and soft depth. Rules and numbers: [style guide](style.md), `data/block-style.json`. [26 Dec][26b] [26 Dec][26h] [25 Dec][25b]
+- **The series of data-driven map explainers has no fixed look:** the video idea comes first, then its map, from the [six styles tried](design/map-styles.md) or a new one. The block style is Hannibal's. [30 Dec][30b]
+- **The episode on place names is told with road signs at night:** a dark country in which each place in -ow or -itz glows as a yellow place sign. [30 Dec][30c]
 - Every picture is drawn with the kit in `scratch/blocks/`. Pages about looks that are out are deleted; the one exception is the page of old elements, which nobody takes as a model. [26 Dec][26e] [27 Dec][27a]
 - **One empire has one colour everywhere:** Carthage dark green, Rome red, Saguntum violet. [8 Dec][8j] [26 Dec][26b]
 - A block means troops, a round piece means one person, a portrait square means a main character. Hannibal rides with eight small guards, four on wide maps; the guard is a guess and marked as one. There are no standards, but for the commander's banner on the campaign map. [26 Dec][26b] [27 Dec][27b] [29 Dec][29a]
@@ -171,8 +175,13 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 [29u]: decisions/2026-12.md#29-december-2026-1726-carved-stone-and-the-medieval-book
 [29s]: decisions/2026-12.md#29-december-2026-1654-build-the-map-tools-in-a-look-that-can-be-switched
 [29m]: decisions/2026-12.md#29-december-2026-midday-men-beside-their-commander-on-the-map-over-time
+[30f]: decisions/2026-12.md#30-december-2026-1120-the-caesar-series-has-22-episodes
+[30d]: decisions/2026-12.md#30-december-2026-1103-the-caesar-series-tells-gaul-and-the-civil-war
+[30c]: decisions/2026-12.md#30-december-2026-1102-the-place-names-episode-is-told-with-road-signs-at-night
+[30b]: decisions/2026-12.md#30-december-2026-1029-the-data-series-chooses-its-look-per-video
 [30a]: decisions/2026-12.md#30-december-2026-0716-hannibals-folders-stay-where-they-are
-[30b]: decisions/2026-12.md#30-december-2026-1009-the-nine-scene-film-is-good
+[30film]: decisions/2026-12.md#30-december-2026-1009-the-nine-scene-film-is-good
+[30e]: decisions/2026-12.md#30-december-2026-1109-five-rules-for-caesar-as-witness-of-his-own-war
 [28n]: decisions/2026-12.md#28-december-2026-2334-commanders-on-the-map-over-time
 [29size]: decisions/2026-12.md#29-december-2026-2218-one-man-stands-for-500
 [29march]: decisions/2026-12.md#29-december-2026-2018-armies-march-as-one-column

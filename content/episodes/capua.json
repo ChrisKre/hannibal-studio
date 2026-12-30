@@ -1,7 +1,8 @@
 {
   "number": 17,
   "title": "Capuas Strafe",
-  "status": "outline",
+  "status": "draft",
+  "script": "capua-a",
   "span": {
     "from": "211",
     "to": "211"
@@ -31,6 +32,27 @@
   ],
   "seen": {
     "outline": [
+      "capua-surrenders",
+      "goldsworthy-navius-no-reform",
+      "goldsworthy-twenty-five-legions",
+      "livy-campanians-moved-away",
+      "livy-capua-city-without-a-state",
+      "livy-capua-double-ring",
+      "livy-capua-leaders-punished",
+      "livy-capua-ringed-by-three-armies",
+      "livy-capua-starved",
+      "livy-foot-soldiers-on-horseback",
+      "livy-fulvius-keeps-the-letter-closed",
+      "livy-garrison-accuses-hannibal",
+      "livy-gold-and-silver-of-capua",
+      "livy-last-banquet-of-capua",
+      "livy-last-magistrate-of-capua",
+      "livy-letter-carriers-lose-their-hands",
+      "livy-taurea-executed-in-another-version",
+      "livy-taurea-stabs-himself",
+      "livy-two-women-loyal-in-capua"
+    ],
+    "script": [
       "capua-surrenders",
       "goldsworthy-navius-no-reform",
       "goldsworthy-twenty-five-legions",

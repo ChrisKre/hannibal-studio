@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says Philemenus and Nicon left the other conspirators in a wood by the road and went up to Hannibal's camp; the sentries seized them, and they would not say who they were or where they came from, only that they wished to speak with the general",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-8-26",
+      "words": "while the rest crouched down on a certain wooded spot by the side of the road, Philemenus and Nicon went up to the camp"
+    },
+    {
+      "source": "polybius-shuckburgh-8-26",
+      "words": "without saying a word as to where they came from or who they were"
+    }
+  ],
+  "hook": "Seized by the sentries, two men say only that they want to see the general",
+  "status": "compared",
+  "compared": {
+    "hash": "bf40ba57c9fa6ff87ef1b440425649d987fc6cb6292ce29bcc4f5d018d48283e"
+  }
+}
