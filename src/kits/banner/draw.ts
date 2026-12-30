@@ -304,9 +304,9 @@ export class Banners {
     const font = (x: Ctx, size: number, weight: number) => { x.font = `${weight} ${size}px Cinzel`; (x as Ctx & { letterSpacing: string }).letterSpacing = `${0.045 * size}px`; };
     font(m, 92, 800);
     let wide = m.measureText(name).width;
-    font(m, 50, 700);
+    font(m, 66, 800);
     if (line) wide = Math.max(wide, m.measureText(line).width);
-    const [w, h, e] = [Math.ceil(wide + 190), line ? 196 : 146, 58];
+    const [w, h, e] = [Math.ceil(wide + 190), line ? 214 : 146, 58];
     const [c, x] = canvas(w, h);
     const sag = 7;
     // The two ends lie folded behind the strip and hang a little lower.
@@ -326,7 +326,7 @@ export class Banners {
     x.restore(); edge(x);
     x.textAlign = "center";
     font(x, 92, 800); x.fillStyle = B.ink; x.fillText(name, w / 2 + 2, 97);
-    font(x, 50, 700); x.fillStyle = B.line; if (line) x.fillText(line, w / 2 + 1, 152);
+    font(x, 66, 800); x.fillStyle = B.line; if (line) x.fillText(line, w / 2 + 1, 166);
     const tall = (B.strip_height * h) / 196;
     p = { mat: this.painted(this.sheet(c)), wide: (tall * w) / h, tall };
     this.strips.set(key, p);
