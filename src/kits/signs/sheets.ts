@@ -124,7 +124,7 @@ const GRAINS: Record<string, (x: number, y: number) => RGB> = {
 const [GW, GH] = [900, 640];
 const grains = new Map<string, HTMLCanvasElement>();
 /** One sheet of each grain; a sign cuts its piece out of it. */
-function grain(name: string): HTMLCanvasElement {
+export function grain(name: string): HTMLCanvasElement {
   let c = grains.get(name);
   if (c) return c;
   const f = GRAINS[name];

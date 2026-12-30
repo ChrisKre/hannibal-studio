@@ -7,6 +7,7 @@ import style from "../../../data/block-style.json" with { type: "json" };
 import { COLOURS } from "../../scene/settings.ts";
 import { partOf, type SignKind, type SignNow } from "./index.ts";
 import { type Box, type Ctx, letters, look, type Look, painterOf, type Role, type Surface, surface } from "./look.ts";
+import { tells } from "./told.ts";
 import { dust, mosaic, patches, sheet, type Sheet } from "./sheets.ts";
 
 type Side = "left" | "right" | "above" | "below";
@@ -206,12 +207,41 @@ export function drawSigns(ctx: Ctx, signs: readonly SignNow[], u: number, px: (p
     ctx.textBaseline = "alphabetic";
     const at = n.at ? px(n.at) : undefined;
     const spot: Point | undefined = n.sign.screen ? [n.sign.screen[0] * W, n.sign.screen[1] * H] : undefined;
+    const tell = tells(l, n.sign.sign);
+    if (tell) {
+      // It comes and goes by its own way, not by fading.
+      ctx.globalAlpha /= alpha;
+      const stand = n.way ? goes(ctx, n, u, px, behind) : n.span ? measure(ctx, n, u, px, behind) : stands(n);
+      const side = n.of && n.of !== "neutral" ? COLOURS[n.of]?.top : undefined;
+      const box = tell({
+        ctx, l, n, u, seed: seed(n.sign.id), ...(side ? { side } : {}),
+        put(size, order, gap, aside) {
+          const q = { w: size.w * u, h: size.h * u };
+          const margin = (MARGIN + 6) * u;
+          const p = spot ?? [W / 2, 0.47 * H];
+          if (!at) return { ...q, x: Math.max(margin, Math.min(W - margin - q.w, p[0] - q.w / 2)), y: Math.max(margin, Math.min(H - margin - q.h, p[1] - q.h / 2)), on: "right", tip: null };
+          return beside(n, q, at, stand, n.sign.beside ? [n.sign.beside] : order, gap * u, px, W, H, margin, aside);
+        },
+      });
+      ctx.restore();
+      out.push({ id: n.sign.id, box: { x: box.x, y: box.y, w: box.w, h: box.h }, ...(at ? { at } : {}) });
+      continue;
+    }
     const bare = n.sign.sign === "region" || (["number", "question"].includes(n.sign.sign) && !l.plates?.includes(n.sign.sign));
     const box = bare ? free(ctx, l, n, u, at ?? spot ?? [W / 2, 0.47 * H], W) : card(ctx, l, n, u, at, spot ?? [W / 2, 0.47 * H], n.way ? goes(ctx, n, u, px, behind) : n.span ? measure(ctx, n, u, px, behind) : stands(n), px, W, H, n.sign.sign === "inset" ? chart?.() : undefined);
     ctx.restore();
     out.push({ id: n.sign.id, box, ...(at ? { at } : {}) });
   }
   return out;
+}
+
+/** The box of a sign beside its place, and the point it hangs on. Its side and place follow from where it came; from then on it goes with its army. */
+function beside(n: SignNow, size: { w: number; h: number }, at: Point, stand: Box | null, order: readonly Side[], gap: number, px: (p: readonly [number, number]) => Point, W: number, H: number, margin: number, aside: number): Box & { on: Side; tip: Point } {
+  const came = px(n.first ?? n.at!);
+  const by = stand ?? { x: at[0], y: at[1], w: 0, h: 0 };
+  const q = boxBeside(size, { ...by, x: by.x + came[0] - at[0], y: by.y + came[1] - at[1] }, order, gap, W, H, margin, aside);
+  const b = { ...size, x: q.x + at[0] - came[0], y: q.y + at[1] - came[1] };
+  return { ...b, on: q.side, tip: stand ? edge(stand, b, q.side) : at };
 }
 
 /** The way of a letter or a plan, as far as it is gone, and what stands at its head. Returns that, for the words to keep clear of. */

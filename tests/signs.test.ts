@@ -8,6 +8,8 @@ import { curve, numbersIn, partOf, type Sign, sentenceTimes, signProblems, SIGNS
 import { applyOp } from "../src/studio/ops.ts";
 import { look, painterOf, SIGN_FONTS, SIGN_STYLE, SIGN_STYLES } from "../src/kits/signs/look.ts";
 import { boxBeside } from "../src/kits/signs/draw.ts";
+import { hang } from "../src/kits/signs/strip.ts";
+import { tells, TOLD } from "../src/kits/signs/told.ts";
 import { wholeMap } from "../src/kits/signs/whole.ts";
 import type { Footing } from "../src/scene/block-ground.ts";
 import { startStudio } from "../src/studio/serve.ts";
@@ -224,4 +226,22 @@ test("Editor in Chrome: a style of signs is tried on without touching a file, th
   await p.until("the style in both scenes", () => kept().join() === "book,book");
   await p.until("the picker back on the film", () => p.value<boolean>(`document.querySelector("#signs").value === "" && ${button}.hidden && ${first} === "Zeichen wie im Film (Buch)"`));
   p.close();
+});
+
+test("Signs: the trials without a plate draw every sign but a land's name and the small map; every other style keeps its plates", () => {
+  for (const id of Object.keys(SIGN_STYLES)) for (const kind of SIGNS) {
+    const l = look("carthage", id, undefined, kind);
+    assert.equal(tells(l, kind) !== undefined, l.told !== undefined && kind !== "region" && kind !== "inset", `${id} ${kind}`);
+    if (l.told) assert.ok(l.told in TOLD, `${id}: ${l.told}`);
+  }
+  assert.equal(look(undefined).told, undefined, "the default is unchanged until the owner has picked");
+});
+
+test("Signs: a ribbon in the wind follows from its second alone and never strays far from its place", () => {
+  const wave = { held: 1.4, free: 3.6, long: 330, pass: 3.4, bend: 5 };
+  for (let t = 0; t < 20; t += 0.37) for (let x = 0; x <= 400; x += 25) {
+    const y = hang(wave, 0, 400, t, 5)(x);
+    assert.equal(y, hang(wave, 0, 400, t, 5)(x));
+    assert.ok(Math.abs(y) < 12, `${t} s, ${x}: ${y}`);
+  }
 });
