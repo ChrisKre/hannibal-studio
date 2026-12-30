@@ -614,7 +614,7 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
   checkHosts(file.groups, beats);
   checkBanks(file, beats);
   checkSigns(scene);
-  checkPages(file.pages, (w) => timeOf(w, beats), { groups: file.groups, fighting: [...file.falls.map((x) => x.group), ...file.fights.flatMap((x) => [x.a, x.b]), ...file.battles.flatMap((b) => b.units.map((u) => u.group))] });
+  checkPages(file.pages, (w) => timeOf(w, beats), { groups: file.groups, fighting: [...file.falls.map((x) => x.group), ...file.fights.flatMap((x) => [x.a, x.b]), ...file.battles.flatMap((b) => b.units.map((u) => u.group)), ...(file.halts ?? []).flatMap((x) => x.groups)] });
   for (const { list, x, told, kit } of kitEntries(scene)) {
     const [from, to] = kit.times.map((k) => told.at(x[k]));
     if (to !== undefined && to <= from!) throw new Error(`${list} "${x[kit.times[0]]}": "${kit.times[1]}" comes before "${kit.times[0]}"`);

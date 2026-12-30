@@ -11,6 +11,7 @@ import { gather } from "../kits/banner/gather.ts";
 import { bannerFoot, COMMANDERS, type LeaderStand, leaderWide, swingOf } from "../kits/banner/index.ts";
 import { standGroup, standKits } from "../kits/ground.ts";
 import { groupKit } from "../kits/index.ts";
+import { haltClears } from "../kits/halt/plan.ts";
 import { manning, raisedOn, rampartPlaces } from "../kits/rampart/ground.ts";
 import { courseOf, type RampartNow } from "../kits/rampart/index.ts";
 import type { Camps, Soldier } from "../kits/kit.ts";
@@ -203,6 +204,8 @@ interface Track {
   anew?: number[];
   /** Metres it had gone at each step, without its cuts (`gone`). */
   gone?: number[];
+  /** Its men make camp (`halts`): it keeps looking the way it came, however long it stands. */
+  camps?: boolean;
 }
 type Tracks = Map<string, Track>;
 const STEP = 0.25;
@@ -229,6 +232,7 @@ export function tracks(scene: Scene): Tracks {
     }
   }
   for (const [key, L] of all) L.cuts = cutsOf(scene, key, L.p);
+  for (const g of (scene.file.halts ?? []).flatMap((h) => [...h.groups, ...(h.patrol ?? [])])) for (const [key, L] of all) if (key.startsWith(`${g}/`)) L.camps = true;
   kept.set(scene, all);
   return all;
 }
@@ -339,7 +343,7 @@ function wants(L: Track, i: number, on: Footing): number {
   if (known !== undefined) return known;
   const [p, w] = [L.p[i]!, L.was[i]!];
   const h = ((w.facing - 90) * Math.PI) / 180;
-  const way = behind(L, i * STEP, p, 40 * w.mpu);
+  const way = behind(L, i * STEP, p, 40 * w.mpu, Infinity, L.camps ? Infinity : 60);
   const from = along(way, 12 * w.mpu, h);
   const come = way.slice(1).reduce((d, q, k) => d + Math.hypot(q[0] - way[k]![0], q[1] - way[k]![1]), 0);
   const e = 200;
@@ -443,6 +447,12 @@ export function clearings(scene: Scene): Pair[] {
   // As wide as a rampart is in the widest picture of the scene.
   const far = Math.max(...scene.file.camera.map((k) => k.width_km)) / 1.28;
   for (const r of scene.file.ramparts ?? []) for (const p of rampartPlaces({ course: courseOf(r.points.map((q) => place(scene.route, q, scene.named))) }, CLOSE.unit * far * sizeAt(far) * (r.size ?? 1))) add(p);
+  const man = manOf(PIECES["block.foot"]!.block[0]! * CLOSE.unit * far * sizeAt(far));
+  for (const h of scene.file.halts ?? []) {
+    const [x, y] = place(scene.route, h.on, scene.named);
+    const tall = man * (scene.file.groups.find((g) => g.id === h.groups[0])?.size ?? 1);
+    for (const [a, b] of haltClears(h.reach ?? 24)) add([x + a * tall, y + b * tall]);
+  }
   const wide = new Map(scene.file.groups.map((g) => [g.id, groupKit(g.element)?.clear]));
   const open = new Map(scene.file.groups.map((g) => [g.id, groupKit(g.element)?.open]));
   // Who is only ever on a page fells no tree.
@@ -601,7 +611,7 @@ function fighting(scene: Scene, on: Footing, t: number, troops: Troops): Block[]
     if (!take) {
       const m = momentOf(scene, from - 1e-3);
       // What flies from man to man asks for this very list: it is left out here.
-      const before = planAt(scene, on, from - 1e-3, undefined, { ...m, effects: { ...m.effects, volleys: [] } }, "troops");
+      const before = planAt(scene, on, from - 1e-3, undefined, { ...m, effects: { ...m.effects, volleys: [], halts: [] } }, "troops");
       kept.of.set(key, (take = takeOver(from, before.blocks.filter(its), battleBlocks(scene, on, from, troops).filter(its))));
     }
     const own = onTheirWay(take, list.filter(its), t, on);
@@ -643,7 +653,7 @@ function soldiersAt(scene: Scene, bare: Footing, group: string, t: number, v: Vi
     const m = momentOf(scene, T);
     const on = raisedOn(bare, m.effects.ramparts as RampartNow[], CLOSE.unit * v.mpu * sizeAt(v.mpu));
     const own = (q: Block) => q.of.startsWith(`${group}/`);
-    const blocks = fights ? fighting(scene, on, T, "men") : planAt(scene, bare, T, v, { ...m, marks: m.marks.filter((q) => q.group === group), leaders: [], effects: { ...m.effects, volleys: [] } }, "marks").blocks;
+    const blocks = fights ? fighting(scene, on, T, "men") : planAt(scene, bare, T, v, { ...m, marks: m.marks.filter((q) => q.group === group), leaders: [], effects: { ...m.effects, volleys: [], halts: [] } }, "marks").blocks;
     all.set(key, (men = soldiersOf(blocks.filter(own), on, T)));
   }
   return men;

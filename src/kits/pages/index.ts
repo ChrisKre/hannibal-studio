@@ -90,7 +90,7 @@ export function onPage(list: readonly Page[], group: string, t: number, at: (whe
   // The page takes him before it is wide, or his shadow would lie on it; once taken he does not come back, also when it closes.
   return { page: u, land: now.takes ? Math.max(0, 1 - (t - at(now.from)) / Math.max(0.01, 0.4 * (now.opens ?? TURNS))) : 0 };
 }
-/** What one page cannot say about itself: pages follow each other, and nobody on one leads an army, fights or falls. */
+/** What one page cannot say about itself: pages follow each other, and nobody on one leads an army, fights, falls or makes camp. */
 export function checkPages(list: readonly Page[], at: (when: string) => number, f: { groups: readonly { id: string; leader?: unknown }[]; fighting: readonly string[] }): void {
   const all = [...list].sort((a, b) => at(a.from) - at(b.from));
   for (const [i, x] of all.entries()) {
@@ -98,7 +98,7 @@ export function checkPages(list: readonly Page[], at: (when: string) => number, 
     if (i && at(all[i - 1]!.to) > at(x.from)) throw new Error(`${it}: the page before it ("${all[i - 1]!.from}") is still open; one page at a time`);
     for (const id of x.groups) {
       if (f.groups.find((g) => g.id === id)?.leader) throw new Error(`${it}: ${id} has a commander with a banner, and a banner stands only where it is real; take a group without "leader"`);
-      if (f.fighting.includes(id)) throw new Error(`${it}: ${id} fights or falls in this scene; what happens and what does not are two groups`);
+      if (f.fighting.includes(id)) throw new Error(`${it}: ${id} fights, falls or makes camp in this scene; what happens and what does not are two groups`);
     }
   }
 }

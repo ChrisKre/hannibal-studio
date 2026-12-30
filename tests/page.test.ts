@@ -48,7 +48,7 @@ test("Refused: a page without a reason, two at once, a banner on it, somebody on
   assert.doesNotThrow(() => scene([{}, { from: "a +10", to: "a +15" }]));
   assert.throws(() => scene([{ to: "a +4" }]), /longer to open/);
   assert.throws(() => scene([{}], [group("real", 0), group("plan", 0, { side: "carthage", men: [{ at: "a", foot: 5000, assume: "test" }], leader: { person: "hannibal" } })]), /banner/);
-  assert.throws(() => scene([{}], undefined, { falls: [{ at: "a +5", group: "plan", mark: 0 }] }), /fights or falls/);
+  assert.throws(() => scene([{}], undefined, { falls: [{ at: "a +5", group: "plan", mark: 0 }] }), /fights, falls or makes camp/);
 });
 
 test("Who is on a page may stand where somebody real stands; two real units may not", () => {
