@@ -13,7 +13,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - The Caesar series tells the war in Gaul and the civil war, 58 to 44 BC, in two seasons of 12 and 10 episodes ([outline](../series/caesar/knowledge/outline.md)). The first works on its own; titles may still change. [30 Dec][30d] [30 Dec][30f]
 - Each episode is its own story with its own shape, never the same shape twice in a row. It has a title card and ends on a cliffhanger, without a preview. [8 Dec][8g] [17 Dec][17a]
 - **Scripts are told after the model of HistoryMarche:** a [narrator who sees the whole field](storytelling.md#the-narrator), both plans with their reasons, long sentences for the reasons and short ones at the turn. Tried on Cannae; all other episodes are retold in order, beginning with episode 1. The Caesar series follows it too. [30 Dec][30g] [30 Dec][30h]
-- **Each type of series has its own storytelling blueprint.** This one is for war series; the map explainers work out theirs. [30 Dec][30g]
+- **Each type of series has its own storytelling blueprint.** This one is for war series. A map film is told as [an investigation](../series/explainer/knowledge/storytelling.md): one question that returns, the trace before its explanation, and our own doubts. [30 Dec][30g] [30 Dec][30blueprint]
 - Rival theories may appear when they make the story better, always said as theories. [15 Dec][15a]
 
 ## Truth
@@ -179,6 +179,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 [29s]: decisions/2026-12.md#29-december-2026-1654-build-the-map-tools-in-a-look-that-can-be-switched
 [29m]: decisions/2026-12.md#29-december-2026-midday-men-beside-their-commander-on-the-map-over-time
 [30h]: decisions/2026-12.md#30-december-2026-1252-all-episodes-are-told-in-the-new-style
+[30blueprint]: decisions/2026-12.md#30-december-2026-1235-map-films-are-told-as-an-investigation
 [30g]: decisions/2026-12.md#30-december-2026-1211-scripts-are-told-after-the-model-of-historymarche
 [30f]: decisions/2026-12.md#30-december-2026-1120-the-caesar-series-has-22-episodes
 [30d]: decisions/2026-12.md#30-december-2026-1103-the-caesar-series-tells-gaul-and-the-civil-war
