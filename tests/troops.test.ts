@@ -239,3 +239,9 @@ test("Trodden ground: what lies under water stays water", () => {
   assert.equal(half(wet.worn, true), 0);
   assert.ok(half(wet.worn, false) > 0);
 });
+
+test("Dust: none rises from the water", () => {
+  const s = load([{ at: "eins", look: "men" }]);
+  assert.ok(dustAt(s, plain, 6.9).length > 0);
+  assert.equal(dustAt(s, { ...plain, shore: () => -20 }, 6.9).length, 0);
+});

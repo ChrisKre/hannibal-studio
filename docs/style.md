@@ -116,6 +116,7 @@ One colour per empire, on troops, realms and names alike. The canvas "Blocks in 
 | Gauls | `#2a5876` | `#132a3a` | `#d9dcc8` |
 | Rome | `#8f2a22` | `#45130f` | `#ecd9b4` |
 | Saguntum | `#5d3f74`, violet (decided 26 Dec 2026) | `#2c1d3a` | `#eadfc4` |
+| Rebels | `#a8641c`, ochre: the mercenaries and Libyans of 241 to 238 BC (proposed with the storyboard of episode 1, not decided) | `#4f2c0c` | `#f0dfb6` |
 
 Captions in the trial stand on a dark plate (`rgba(8, 8, 13, 0.78)`) with a bronze line on top (`#8a6a3a`) and light text (`#e6d6ac`): a proposal, instead of the parchment sheets.
 

@@ -27,7 +27,8 @@
 | 15 | [Germany in train minutes](#15-germany-in-train-minutes) | Datasets | M | Low | New, needs 2 |
 | 16 | [Can that be true?](#16-can-that-be-true) | New series | L | Medium | New, needs 1 |
 | 17 | [The drowned land](#17-the-drowned-land) | New series | L | Medium | New |
-| 18 | [Troops worked out man by man](#18-troops-worked-out-man-by-man) | Animation | M to L | Medium | **Tested** 30 Dec 2026, waits for the owner |
+| 18 | [Troops worked out man by man](#18-troops-worked-out-man-by-man) | Animation | M to L | Medium | **Picked** 30 Dec 2026, issue #835; other weapons and horse are explored further |
+| 19 | [Hannibal as an animated figure](#19-hannibal-as-an-animated-figure) | Animation | M | High | **Dropped** 30 Dec 2026 |
 
 ## Tested
 
@@ -72,6 +73,7 @@
 
 - **In one sentence:** each man has his own weight, feet, opponent and fear, and the scene's order still says who breaks, when, and how many fall.
 - **Asked by the owner** on 30 December 2026 ([#820](https://github.com/ChrisKre/hannibal-studio/issues/820)): troops clump, are too static, fight monotonously, break physical law and are hard to keep together, on the campaign map and in battle.
+- **The owner's answer,** 30 December 2026: build it ([#835](https://github.com/ChrisKre/hannibal-studio/issues/835)), and explore horse against foot and other weapons in the lab as well.
 - **The cause found:** a fight is worked out by squares of four men (`src/scene/battle.ts`), and the men are hung on them afterwards (`src/scene/men.ts`, `src/web/troops.ts`). So men have no room of their own, legs swing by a formula and not by the ground, and a blow meets nobody.
 - **How the trial works:** five layers, in fixed steps from one number, so the same order gives the same fight. The captain (waits for those behind, wheels no faster than the outer file walks), the man (aims at where his place will be, looks ahead, limited force), the feet (stay where they are put), the blows (a giver and a taker; one shared front line that bends), fear (runs from man to man from the second the order names).
 - **Measured,** 576 men, 48 seconds, the same order through both:
@@ -117,7 +119,7 @@
 - **In one sentence:** Hannibal shows his men the plain of the Po from the pass; we work out from which passes it can be seen.
 - **Why:** a famous scene, tested in front of the viewer.
 - **Reuse:** the code of idea 1, heights, the facts `goldsworthy-view-uncertain` and `livy-hannibal-looks-back-at-italy`.
-- **Effort:** S. **Risk:** medium: scholars use this argument already, so read them first. **Unproven:** everything; not reckoned yet.
+- **Effort:** S. **Risk:** medium: scholars use this argument already, so read them first. **First reckoning** (one quick look at 30 m, not checked again): in clear air the plain, more than 25 km away, can be seen from standing height at points 160 to 380 m from the saddle of the Col Clapier. Hoyos says no pass an army could use has such a view (fact `hoyos-no-pass-shows-the-plain`). The other passes are not reckoned.
 
 ### 8. Draw only what is expensive once
 
@@ -197,3 +199,17 @@ Dropped by the owner on 30 December 2026, after the clip. No reason given.
 - **Unproven:** whether it is good to listen to. An agent made it and measured it, and cannot hear it. 266 of the 384 events have no place yet and only tick.
 - **Effort:** S. **Risk:** high: it may be a toy. **Licence:** every tone is made by our code.
 
+### 19. Hannibal as an animated figure
+
+Dropped by the owner on 30 December 2026, after the films: "This animation is not good. I think we won't follow this approach." He had asked how close scripts and data come to Disney or a real anime (issue [#817](https://github.com/ChrisKre/hannibal-studio/issues/817)). This says nothing about the [adventure scenes](../features/adventure-scenes/README.md), which are made another way.
+
+![First try, a 3D figure](evidence/animation-anime.jpg)
+![Second try, drawn line by line](evidence/animation-drawn.jpg)
+
+- **In one sentence:** figures drawn and moved by code alone, without a picture tool, a video model or a bought model.
+- **What was made:** a 3D figure with ink lines (the owner: "awful"), a close shot of a face drawn line by line, and a sculpted head that sneezes, in the manner of a feature film.
+- **What the test showed:** code manages a face from the front, light, weather and hair in the wind. It does not manage walking, fighting, hands or turning; every new angle or person is hours of work.
+- **The owner's doubts, never answered:** do the characters stay the same, is it a style break, and would such a scene add something to the whole video?
+- **For the next prototype:** first show what it adds to a real scene of a film, and judge it at full size beside the target.
+- **Not tried:** Google's video model; the account had no credit. **Cost:** nothing was spent.
+- **The code** is deleted; it stands in git at commit `7ea0fd29`, under `scratch/lab/animation/`.

@@ -97,8 +97,9 @@ What colours and letters cannot do is a new function: in `PAINTS` or `EDGES` of 
 
 One rule for scenes, trials and the map over time (`src/scene/placing.ts`, used by `src/scene/host.ts`; decided in [decisions](../../decisions.md)). The army's spot is where the scene or the event puts it, and the banner stays there. All lengths go with the picture's width.
 
-1. **A man cannot stand** nearer to the water than 0.6 % of the picture's width (6.4 km at most), higher than 1,500 m in a halt, on a city's model, or among the men of another army that he does not fight.
+1. **A man cannot stand** nearer to the water than 0.6 % of the picture's width (6.4 km at most), in the bed of a river as the picture draws it or 0.4 % beside it, higher than 1,500 m in a halt, on a city's model, or among the men of another army that he does not fight.
 2. **The whole army moves** to the nearest place where every man can stand, at most as far as its camp is wide. A column's camp and a loose one take the shape of the land; it never crosses water.
+   **It lies on one bank:** no river may run between the army's spot and any of its men. This holds on pictures under 460 km wide, for every river that is drawn there; on wider ones a river is a thread and a camp covers whole valleys. On the march the army crosses rivers. A scene in which half an army is over says `stands`, `in` `river`, with why.
 3. **On tight land** the men stand closer (88 %, then 76 % of the usual distance), then one man stands for 2, 4 or 8 times as many soldiers. On the map over time that measure is the same for all armies in the picture.
 4. **Else there is no room.** The check, stills and films refuse the scene and say so; the panel of the map over time says it too.
 
