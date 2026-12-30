@@ -12,7 +12,7 @@ import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFi
 import { spawnSync } from "node:child_process";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { checkProject, type Fact, type Issue, Project, type Review, type Script, scriptHash, sentences, type Source } from "../check/content.ts";
+import { checkProject, type Fact, type Issue, Project, type Review, type Script, scriptHash, sentences, type Source, toldAsPlain } from "../check/content.ts";
 import { type Entity, type Event } from "../check/context.ts";
 import { type Episode, episodeFacts, episodeNeeds, questionable } from "../check/episodes.ts";
 import { episodeEventFacts, staleness, staleText } from "../check/outline.ts";
@@ -288,7 +288,7 @@ export function pagesData(p: Project, built: string, issues: Issue[] = checkProj
         beats: s.beats.map((b) => {
           const warnings: string[] = [];
           const named = b.facts ?? [];
-          if (named.some((f) => (p.read<Fact>("facts", f)?.disputed_by ?? []).length) && !b.says_disputed) warnings.push("uses a disputed fact without saying so");
+          if (toldAsPlain(p, b).length) warnings.push("uses a disputed fact without saying so");
           if (b.without_fact === "guess") warnings.push("a guess: the video must say so");
           return {
             id: b.id,

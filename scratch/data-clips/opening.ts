@@ -49,7 +49,7 @@ function tower(g: Ctx, x: number, y: number, s: number, lamp: number, aim: numbe
 
 // 1. The gate falls shut, and one window after the other goes dark.
 const SHUT = 4.5;
-function gateShut(g: Ctx, t: number) {
+export function gateShut(g: Ctx, t: number) {
   const hit = t - SHUT, shake = hit > 0 ? 13 * Math.exp(-hit * 6) * Math.sin(hit * 62) : 0, z = mix(1.02, 1.3, ease(t / 9.5)), k = clamp((t - 0.4) / (SHUT - 0.4)), open = 1 - k * k * (1.9 - 0.9 * k), back = hit > 0 ? 0.035 * Math.exp(-hit * 5) * Math.abs(Math.sin(hit * 17)) : 0;
   cam(g, z, 960 + shake * 0.5, mix(520, 560, ease(t / 9)) + shake, () => {
     sky(g, [1185, 130]); trees(g, 640, 2, 130, "#0c131e"); village(g, 742, (o) => 1 - seg(t, 5.2 + o * 2.6, 5.32 + o * 2.6)); fog(g, 480, t * 22, 0.9);
@@ -101,25 +101,25 @@ function date_(g: Ctx, t: number) {
   }); lens(g, t, 0.75);
 }
 // 5. The room, seen from behind; then the men with the caps.
-const heads = d3.range(4).flatMap((r: number) => d3.range(17 - r * 3).map((i: number) => ({ r, x: (i - (16 - r * 3) / 2) * (132 + r * 58) + (rnd(i, r) - 0.5) * 46, hat: rnd(i, r + 5) > 0.8 ? 2 : 0, n: rnd(i, r + 9), y: (rnd(i, r + 2) - 0.5) * 26 })));
-function room(g: Ctx, t: number, dx: number, z: number, lamp: number) {
+export const heads = d3.range(4).flatMap((r: number) => d3.range(17 - r * 3).map((i: number) => ({ r, x: (i - (16 - r * 3) / 2) * (132 + r * 58) + (rnd(i, r) - 0.5) * 46, hat: rnd(i, r + 5) > 0.8 ? 2 : 0, n: rnd(i, r + 9), y: (rnd(i, r + 2) - 0.5) * 26 })));
+export function room(g: Ctx, t: number, dx: number, z: number, lamp: number) {
   g.fillStyle = "#0b0806"; g.fillRect(0, 0, W, H); const lx = 960 + lamp - dx * 0.2; glow(g, lx, 330, 1050, "255,190,104", 0.75); g.fillStyle = "rgba(255,206,140,.14)"; g.fillRect(-10, 640, W + 20, 6);
   g.fillStyle = "#120c08"; g.fillRect(960 - 330 - dx * 0.22, 610, 660, 150); g.strokeStyle = "#1c140d"; g.lineWidth = 5; g.beginPath(); g.moveTo(960 - dx * 0.2, -20); g.lineTo(lx, 200); g.stroke(); g.fillStyle = "#1e150d"; g.beginPath(); g.moveTo(lx - 92, 250); g.lineTo(lx - 28, 192); g.lineTo(lx + 28, 192); g.lineTo(lx + 92, 250); g.fill(); g.fillStyle = "#fff0c8"; g.beginPath(); g.ellipse(lx, 252, 86, 13, 0, 0, 7); g.fill();
   for (let r = 0; r < 4; r++) { const par = 0.35 + r * 0.32, s = (0.95 + r * 0.52) * mix(1, z, 0.3 + r * 0.25), y = 960 + r * 170 * z, c = ["#2a1c11", "#1d130b", "#120b06", "#070403"][r]; for (const q of heads) if (q.r === r) { g.fillStyle = c; const x = 960 + q.x * mix(1, z, 0.5 + r * 0.2) - dx * par + 4 * Math.sin(t * (0.5 + q.n) + q.n * 9); person(g, x, y + q.y * s, s, { hat: q.hat }); g.strokeStyle = `rgba(255,190,110,${0.42 - r * 0.09})`; g.lineWidth = 3; g.beginPath(); g.ellipse(x, y + q.y * s - 305 * s, (q.hat ? 33 : 25) * s, (q.hat ? 36 : 31) * s, 0, Math.PI * 1.12, Math.PI * 1.88); g.stroke(); } }
 }
 function hall(g: Ctx, t: number) { const s = t - 26, l = 34 * Math.sin(s * 1.1) * Math.exp(-s * 0.1); room(g, t, s * 26, 1 + s * 0.035, l); lens(g, t); }
-function officers(g: Ctx, t: number) {
+export function officers(g: Ctx, t: number) {
   const s = t - on("raum-offizier", 2) + 0.15, l = 24 * Math.sin(s * 1.1 + 2), two = seg(t, spoken("raum-offizier", 2, "Chef") - 0.5, spoken("raum-offizier", 2, "Chef") + 0.5); g.save(); g.filter = "blur(7px)"; room(g, t, -120 - s * 14, 1.05, l); g.restore();
   const p = (x: number, z: number, a: number) => { g.save(); g.globalAlpha = a; g.fillStyle = "#050302"; person(g, x, 1500, z, { cap: true }); g.strokeStyle = "rgba(255,196,120,.62)"; g.lineWidth = 4; g.beginPath(); g.moveTo(x - 40 * z, 1500 - 340 * z); g.quadraticCurveTo(x - 6 * z, 1500 - 347 * z, x + 27 * z, 1500 - 363 * z); g.quadraticCurveTo(x + 43 * z, 1500 - 366 * z, x + 41 * z, 1500 - 352 * z); g.stroke(); g.restore(); }; p(mix(1500, 1395, ease(s / 4)), 3.5, 1); if (two) p(mix(140, 500, two), 3.05, 1); lens(g, t, 0.8);
 }
 // 6. A sheet of paper goes from hand to hand. What it says stays unsaid.
-function sheetOf(g: Ctx, x: number, y: number, s: number, turn: number) { g.save(); g.translate(x, y); g.rotate(turn); g.scale(s, s); g.shadowColor = "rgba(255,214,150,.55)"; g.shadowBlur = 60; g.fillStyle = "#efe6d0"; g.fillRect(-105, -148, 210, 296); g.shadowBlur = 0; g.fillStyle = "rgba(90,78,58,.42)"; for (let i = 0; i < 11; i++) g.fillRect(-80, -112 + i * 21, 160 - 60 * rnd(i, 3), 6); g.restore(); }
+export function sheetOf(g: Ctx, x: number, y: number, s: number, turn: number) { g.save(); g.translate(x, y); g.rotate(turn); g.scale(s, s); g.shadowColor = "rgba(255,214,150,.55)"; g.shadowBlur = 60; g.fillStyle = "#efe6d0"; g.fillRect(-105, -148, 210, 296); g.shadowBlur = 0; g.fillStyle = "rgba(90,78,58,.42)"; for (let i = 0; i < 11; i++) g.fillRect(-80, -112 + i * 21, 160 - 60 * rnd(i, 3), 6); g.restore(); }
 function hand_(g: Ctx, x: number, y: number, side: number, s: number) { g.save(); g.translate(x, y); g.scale(side * s, s); g.fillStyle = "#1a110a"; g.beginPath(); g.moveTo(0, -20); g.bezierCurveTo(60, -52, 130, -44, 190, -14); g.lineTo(640, 150); g.lineTo(560, 340); g.lineTo(150, 78); g.bezierCurveTo(90, 70, 40, 60, 14, 26); g.fill(); g.beginPath(); g.roundRect(-34, -14, 120, 34, 17); g.fill(); g.strokeStyle = "rgba(255,196,120,.42)"; g.lineWidth = 4; g.beginPath(); g.moveTo(0, -20); g.bezierCurveTo(60, -52, 130, -44, 190, -14); g.lineTo(640, 150); g.stroke(); g.restore(); }
 function passing_(g: Ctx, t: number) {
   const s = t - 36.1; g.save(); g.filter = "blur(10px)"; room(g, t, 60 + s * 40, 1.1, 14 * Math.sin(s)); g.restore(); const k = seg(s, 0.7, 1.7), x = mix(700, 1180, k), y = 620 - 60 * Math.sin(Math.PI * k);
   sheetOf(g, x, y, 1.55, mix(-0.16, 0.13, k)); hand_(g, mix(700, 610, k) - 150 - 260 * seg(s, 1.7, 2.3), 700 + 30 * k, -1, 1); hand_(g, mix(1500, 1330, seg(s, 0.3, 1.1)) + (k ? (x - 1180) * 0.4 * k : 0), 700, 1, 1); lens(g, t);
 }
-function leader(g: Ctx, t: number) {
+export function leader(g: Ctx, t: number) {
   const s = t - on("raum-papier", 2), x = 1180 - s * 9; g.fillStyle = "#0b0806"; g.fillRect(0, 0, W, H); glow(g, 1180, 330, 1150, "255,190,104", 0.95); cam(g, mix(1, 1.13, s / 7), 1060, 500, () => { g.fillStyle = "#060403"; person(g, x, 1420, 3.1); sheetOf(g, x - 250, 700, 0.95, -0.12 + 0.02 * Math.sin(s * 2)); g.fillStyle = "#060403"; g.save(); g.translate(x - 130, 760); g.rotate(-0.32); g.beginPath(); g.roundRect(-120, -34, 300, 74, 36); g.fill(); g.restore(); });
   for (let i = 0; i < 7; i++) { g.fillStyle = "#040302"; person(g, -60 + i * 330 - s * 34, 1520 + (i % 2) * 40, 2.3, { hat: i % 3 === 1 ? 2 : 0 }); } lens(g, t);
   write(g, "Hans Rasenberger", 96, 940, 54, { color: "#ffffff", weight: 600, alpha: span(t, spoken("raum-papier", 2, "Hans"), 42.6, 0.4, 0.4) });

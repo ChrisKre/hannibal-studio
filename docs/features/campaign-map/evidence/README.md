@@ -73,3 +73,5 @@ Make it again when `src/scene/block-map.ts`, `src/scene/counts.ts`, `src/kits/ci
 `more-sign-styles.jpg` (29 December): the same scene and seconds, one row a look: `bronze`, `papyrus`, `wax`, `floor`, `sides`, `lava`, `codex`, `night`.
 
 `where-armies-stand.jpg` (29 December): `npm run studio`, then `/?map=cannae-battle` in a window of 1720 by 1000, once before and once after the placing rule ([#631](https://github.com/ChrisKre/hannibal-studio/issues/631)). The rule itself: `node --test tests/placing.test.ts` (3 seconds).
+
+`rhone-three-fixes.jpg` (30 December, [#773](https://github.com/ChrisKre/hannibal-studio/issues/773)): before and after, from `npm run scene -- stills rhone-am-fluss 556` and `npm run scene -- stills rhone-feldzug 73 162`: no trodden ground on the water, the letter's label beside Hannibal's banner, the Rhône without gaps.

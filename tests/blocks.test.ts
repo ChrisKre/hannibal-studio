@@ -10,13 +10,15 @@ import { afterEach, test } from "node:test";
 import { chromePath } from "../src/map/stills.ts";
 import type { Projection } from "../src/geo/projection.ts";
 import { borderBlocks, citiesOf, landUnder, MAP, realmsOf } from "../src/scene/block-map.ts";
-import { blockGround, distance, type Footing, footing, heights, held, isOpen, TILT } from "../src/scene/block-ground.ts";
+import { blockGround, distance, type Footing, footing, heights, held, isOpen, TILT, joinedRivers } from "../src/scene/block-ground.ts";
 import { type Block, clearings, notInBlocks, planAt, sizeAt } from "../src/scene/blocks.ts";
 import { sceneStills } from "../src/scene/command.ts";
 import { resolve, type Scene, type SceneFile, type Script } from "../src/scene/model.ts";
 import { sceneList, startStudio } from "../src/studio/serve.ts";
+import { two } from "../src/web/block-material.ts";
 import type { Rivers, Stage } from "../src/web/ground.ts";
 import { drive } from "./drive.ts";
+import { MeshToonMaterial } from "three";
 
 const ROOT = join(import.meta.dirname, "..");
 const made: string[] = [];
@@ -465,10 +467,27 @@ test("Smoke: a signal starts from nothing, rises without a jump and thins away",
 });
 
 test("Block picture: the last passes read whole pixels only, so a card that rounds a hair differently draws the same picture", () => {
-  const code = readFileSync(join(import.meta.dirname, "..", "src", "web", "blocks.ts"), "utf8");
+  const code = readFileSync(join(import.meta.dirname, "..", "src", "web", "block-finish.ts"), "utf8");
   for (const name of ["HOLLOW_FS", "POST_FS"]) {
     const shader = new RegExp(`const ${name} = \`([^\`]+)\``).exec(code)![1]!;
     assert.match(shader, /gl_FragCoord/);
     assert.doesNotMatch(shader, /varying|texture2D|fract\(\s*sin/, name);
   }
+});
+
+test("Rivers: a gap closes to the piece that drains more; not through a lake, not to a smaller one, not over a long way", () => {
+  const line = (points: [number, number][], km2: number[]) => ({ points, km2 });
+  const upper = line([[0, 60000], [0, 50000]], [9000, 9100]);
+  const lower = line([[0, 42000], [0, 0]], [9200, 9900]);
+  const ends = (lines: ReturnType<typeof line>[], wet?: (x: number, y: number) => boolean) => joinedRivers({ km2Min: 8000, lines } as Rivers, wet).lines.map((l) => l.points.at(-1));
+  assert.deepEqual(ends([upper, lower]), [[0, 42000], [0, 0]]);
+  assert.deepEqual(ends([upper, lower], (_, y) => y > 44000 && y < 48000), [[0, 50000], [0, 0]]);
+  assert.deepEqual(ends([upper, line(lower.points, [8000, 8100])]), [[0, 50000], [0, 0]]);
+  assert.deepEqual(ends([upper, line([[0, 30000], [0, 0]], [9200, 9900])]), [[0, 50000], [0, 0]]);
+});
+
+test("Block picture: what is drawn without ink never shares the shader of what has ink, so men stay without it", () => {
+  const key = (inked: boolean) => two(new MeshToonMaterial(), undefined, inked).customProgramCacheKey();
+  assert.notEqual(key(false), key(true));
+  assert.equal(key(false), key(false));
 });

@@ -11,6 +11,9 @@ python3 returns-sound.py NOISES PICTURES OUT                        # the five r
 python3 music-samples.py SCENES OUT                                 # five pieces of music under the rough cut, to choose by ear
 python3 cut.py RAW SCENE.mp4 OUT --sound                            # scene 11, old picture, with music and noises
 python3 cut.py RAW SCENE.mp4 OUT                                    # and a second film, with footage
+python3 film-voice.py VOICE.wav VOICE.json OUT                      # the pauses the pictures need, put into the spoken script
+python3 film-sound.py VOICE.wav VOICE.json NOISES OUT.wav           # the sound of the whole film after the opening
+python3 film-sound.py VOICE.wav VOICE.json NOISES OUT.wav --only 7  # one chapter again
 ```
 
 The pictures of the opening are drawn in [data-clips](../data-clips/README.md): `node opening-prep.ts`, then `SET=opening node render.ts`. The five returns: `SET=returns node render.ts`.
@@ -18,6 +21,7 @@ The pictures of the opening are drawn in [data-clips](../data-clips/README.md): 
 | File | Holds |
 |---|---|
 | `mix.py` | Lays beds under a voice; they step back while someone speaks. `LEVEL` brings the quiet recordings to a common height |
+| `film-sound.py`, `film-voice.py` | What sounds when in the film, hung on the spoken words; each piece of music is measured and brought to one height. Measured, not yet heard by anyone |
 | `opening-sound.py` | What sounds when in the opening |
 | `returns-sound.py`, `music-samples.py` | The sound of the returns; the music samples ([what they are for](../../series/explainer/place-names/pictures-and-sound.md)) |
 | `noises.py` | A gate, a creak, a clock, a key, a lamp going out, a low breath: all made by the script, so nobody else's rights are in them |

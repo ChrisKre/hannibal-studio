@@ -1,0 +1,84 @@
+/**
+ * What every part of the block picture draws with: the noise sheet, the soft light on things, one way to write colour and
+ * normal for the ink, and one way to draw many of a shape. Who changes this file changes the ground, the woods, the effects
+ * and the blocks at once.
+ */
+import * as T from "three";
+import style from "../../data/block-style.json" with { type: "json" };
+import { H } from "../scene/blocks.ts";
+
+export const clamp = (u: number) => Math.max(0, Math.min(1, u));
+export const mix = (a: number, b: number, u: number) => a + (b - a) * u;
+
+// ---------- noise, worked out once into a sheet that repeats every 64 steps; per pixel it took most of a picture's time
+export const NOISE = `uniform sampler2D nz;float n1(vec2 p){return texture2D(nz,p/64.).g;}float fb(vec2 p){return texture2D(nz,p/64.).r;}`;
+export function noiseSheet(): T.DataTexture {
+  const N = 1024;
+  const cell = (i: number, j: number) => H((i & 63) + 0.5, (j & 63) + 7.5);
+  const v = (x: number, y: number) => {
+    const [i, j] = [Math.floor(x), Math.floor(y)];
+    const [f, g] = [x - i, y - j].map((q) => q * q * (3 - 2 * q)) as [number, number];
+    return (cell(i, j) * (1 - f) + cell(i + 1, j) * f) * (1 - g) + (cell(i, j + 1) * (1 - f) + cell(i + 1, j + 1) * f) * g;
+  };
+  const px = new Uint8Array(N * N * 4);
+  for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) {
+    const [a, b] = [(x / N) * 64, (y / N) * 64];
+    const n = v(a, b);
+    const o = 4 * (y * N + x);
+    px[o] = 255 * (0.5 * n + 0.28 * v(a * 2 + 3, b * 2 + 3) + 0.15 * v(a * 4 + 7, b * 4 + 7) + 0.07 * v(a * 8 + 1, b * 8 + 1));
+    px[o + 1] = 255 * n;
+    px[o + 3] = 255;
+  }
+  const t = new T.DataTexture(px, N, N);
+  t.wrapS = t.wrapT = T.RepeatWrapping;
+  t.magFilter = T.LinearFilter;
+  t.minFilter = T.LinearMipmapLinearFilter;
+  t.generateMipmaps = true;
+  t.needsUpdate = true;
+  return t;
+}
+
+export type Shader = { uniforms: Record<string, { value: unknown }>; vertexShader: string; fragmentShader: string };
+/** Every material writes its colour and its normal in one pass: the ink needs both, and drawing twice costs twice. `inked`: false for what has edges of its own. */
+export const two = <M extends T.Material>(m: M, more?: (q: Shader) => void, inked = true): M => {
+  m.onBeforeCompile = (q: Shader) => {
+    q.fragmentShader = q.fragmentShader
+      .replace("#include <common>", "layout(location = 1) out highp vec4 outN;\n#include <common>")
+      .replace("#include <opaque_fragment>", `#include <opaque_fragment>\noutN = vec4(${m instanceof T.MeshBasicMaterial ? ".5,.5,1." : "normalize(normal) * .5 + .5"}, ${inked ? "1." : ".5"});`);
+    more?.(q);
+  };
+  // three.js tells programs apart by the text of onBeforeCompile alone, which is the same for every material here: without
+  // a key of its own, what has no ink got the program of what has.
+  m.customProgramCacheKey = () => `${inked} ${more ?? ""}`;
+  return m;
+};
+/** A number of data/block-style.json as GLSL. */
+export const F = (v: number) => v.toFixed(4);
+export const FINISH = style.finish;
+/** Soft light on things: 64 shades from the darkest up, in place of a few hard steps. */
+export const shade = (() => {
+  const { darkest, curve } = FINISH.shade;
+  const n = 64;
+  const a = new Uint8Array(n * 4);
+  for (let i = 0; i < n; i++) {
+    const v = 255 * (darkest + (1 - darkest) * (i / (n - 1)) ** curve);
+    a.set([v, v, v, 255], i * 4);
+  }
+  const t = new T.DataTexture(a, n, 1);
+  t.minFilter = t.magFilter = T.LinearFilter;
+  t.needsUpdate = true;
+  return t;
+})();
+
+/** So many of one shape, none shown yet. */
+export function many(scene: T.Scene, geo: T.BufferGeometry, mat: T.Material, n: number): T.InstancedMesh {
+  const o = new T.InstancedMesh(geo, mat, n);
+  o.castShadow = o.receiveShadow = true;
+  o.frustumCulled = false;
+  o.count = 0;
+  // three.js sorts what it draws by this sphere and reckons it once, from the things in the first picture. A fixed one
+  // keeps the order, and with it the pixels where two trees meet, the same whatever was drawn before.
+  o.boundingSphere = new T.Sphere();
+  scene.add(o);
+  return o;
+}

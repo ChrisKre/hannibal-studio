@@ -69,7 +69,7 @@ export const COLOURS: Readonly<Record<string, SideColours>> = {
 export const menLight = (side: Side): number => COLOURS[side]?.light ?? light[side] ?? 1;
 /** Who leads armies in a series that names its own leaders; none where it leaves them to data/block-style.json. */
 export const LEADERS = (series as { leaders?: Record<string, { name: string; side: Side; letter?: string }> }).leaders;
-/** The two sides whose realms the campaign map colours, in the order of the ground's drawing (src/web/blocks.ts). */
+/** The two sides whose realms the campaign map colours, in the order of the ground's drawing (src/web/block-land.ts). */
 export const REALMS = series.realms as [Side, Side];
 /** The realm file a scene means when it names none (data/map/realms/ID.json). */
 export const CAMPAIGN: string = series.campaign;
