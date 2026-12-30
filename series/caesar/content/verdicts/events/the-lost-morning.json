@@ -1,8 +1,8 @@
 {
   "event": "the-lost-morning",
-  "hash": "eaefad411d832a381d16074766fd09d5dd1e6347913a1ca8b07a7427bfb89953",
+  "hash": "cbc4448e0f8cf825972ca9cfe63ba322b6baf188035af996d7e4dd68ebf7989e",
   "verdict": "supported",
-  "reason": "Caesar 1.21-1.22 has Labienus hold the summit, Considius report wrongly that the enemy held it, Caesar draw back and the Helvetii move on. The guessed year 58 fits the consular date in 1.6 and is not contradicted.",
+  "reason": "Caesar 1.21-1.22 gives the hill, puts Labienus himself on its top, and tells of the false report by Considius, while placing Caesar elsewhere and Considius only riding up to him. The year 58 is marked as a guess; it fits the consuls named in 1.6, and no passage contradicts it.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

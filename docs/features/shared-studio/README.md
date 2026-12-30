@@ -102,6 +102,7 @@ The same rules hold in every folder: the owner's checks, releases, verdicts and 
 | `realms` | The two sides whose land the campaign map colours; empty for none |
 | `may_own` | Which sides an element may belong to, where not every side may have it |
 | `campaign` | The realm file a scene means when it names none |
+| `map_over_time` | The [map over time](../campaign-map/README.md#the-map-over-time): its `stage`, the `year` its picture begins with, the closer view of its button (`near`: `label`, `x`, `y` in stage metres, `mpu` metres a unit), and what the exported page says about itself to search (`about`). Without it the series has no such page |
 | `german` | What the editor and the map over time say instead of ids: sides, people, whose a unit is, troops, places |
 | `cities` | The cities with a model, their rank (1: always named on the map over time) and how far their walls reach |
 

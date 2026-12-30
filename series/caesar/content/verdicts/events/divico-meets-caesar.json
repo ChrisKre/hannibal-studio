@@ -1,8 +1,8 @@
 {
   "event": "divico-meets-caesar",
-  "hash": "3658446ba2903dd1d81b0ad3de58329290c8cb4a2958d51c30bc5dd5b54253dc",
+  "hash": "dadb444d598d60f544be27fd9904be5d2efdf8d829d2766a228c2fb3077e0f78",
   "verdict": "supported",
-  "reason": "Caesar 1.13 and 1.14 report the exchange between Divico and Caesar; nothing contradicts the guessed year 58.",
+  "reason": "Caesar 1.13 [2]-[3] and 1.14 [1], [7] have Divico and Caesar speak in person, after Caesar bridged and crossed the Arar. No passage names the meeting place; the crossing is marked guessed and nothing contradicts it, nor the guessed year 58.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

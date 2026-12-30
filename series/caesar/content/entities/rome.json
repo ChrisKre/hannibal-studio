@@ -1,0 +1,8 @@
+{
+  "kind": "place",
+  "name": "Rome",
+  "begins": {
+    "holder": "rome",
+    "assume": "Rome itself."
+  }
+}

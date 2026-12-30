@@ -18,6 +18,12 @@
     "elephant": ["carthage"]
   },
   "campaign": "hannibal",
+  "map_over_time": {
+    "stage": "campaign",
+    "year": 218,
+    "near": { "label": "Italien", "x": 1000000, "y": -80000, "mpu": 830 },
+    "about": "An interactive map of the western Mediterranean during the Second Punic War. A slider moves through the events of the story; realms change colour and cities appear. A click on a city or area shows who holds it, since when and by which source. The owner can choose what is visible and leave notes. Painted block style, German."
+  },
   "cities": [
     { "id": "rome", "rank": 1, "reach": 18 },
     { "id": "carthage", "rank": 1, "reach": 18 },

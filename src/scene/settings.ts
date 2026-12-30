@@ -73,6 +73,15 @@ export const LEADERS = (series as { leaders?: Record<string, { name: string; sid
 export const REALMS = series.realms as [Side, Side];
 /** The realm file a scene means when it names none (data/map/realms/ID.json). */
 export const CAMPAIGN: string = series.campaign;
+/** The map over time (src/web/world.ts): its stage, the year its picture begins with, the closer view its button leads to, and what the exported page says about itself. */
+export interface MapOverTime {
+  stage: string;
+  year: number;
+  near: { label: string; x: number; y: number; mpu: number };
+  about: string;
+}
+/** None: the series has no map over time. */
+export const MAP_OVER_TIME = (series as { map_over_time?: MapOverTime }).map_over_time;
 export interface City {
   id: string;
   /** 1: the largest, a realm's own city; 2 and 3: smaller. */

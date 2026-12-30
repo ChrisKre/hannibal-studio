@@ -15,12 +15,28 @@
     "tigurini"
   ],
   "where": {
-    "place": "saone",
+    "place": "saone-crossing",
     "sure": "stated",
     "from": [
       "saone-attack-on-the-last-quarter"
     ]
   },
+  "there": [
+    {
+      "who": "caesar",
+      "from": [
+        "saone-attack-on-the-last-quarter",
+        "landmark-who-won-at-the-saone"
+      ]
+    },
+    {
+      "who": "labienus",
+      "from": [
+        "plutarch-labienus-at-the-saone",
+        "appian-labienus-at-the-saone"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "58",
