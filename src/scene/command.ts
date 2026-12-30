@@ -163,7 +163,7 @@ export async function scene(root: string, args: string[]): Promise<number> {
       const f = readStops(root, name);
       if (!f) throw new Error(`no stops content/stops/${name}.json`);
       const fact = (id: string) => existsSync(join(root, "content", "facts", `${id}.json`));
-      const c = stopsContext(root, f.stage, { world: readWorld(root), fact, scene: (id) => loadScene(root, id) });
+      const c = stopsContext(root, f.stage, { world: readWorld(root), fact, scene: (id, folder) => loadScene(root, id, folder) });
       for (const l of stopsTable(f, c)) console.log(l);
       const entity = (id: string) => {
         const file = join(root, "content", "entities", `${id}.json`);

@@ -30,7 +30,7 @@ Single-threaded, fixed order, no clock or randomness in any output. Two builds g
 
 ## The map of the land
 
-`data/map/campaign.land.br` (`src/map/land.ts`, about 130 kB) says of every square kilometre of the campaign map what land lies there, for the check of [the armies' stops](../scenes/formats.md#stops). `npm run map -- land campaign` works it out from the built stage; a test compares its `from` with the build record. The limits are chosen, and looked at on places we know: Valence, the plain of the Po, the Vercors, the Mont Cenis.
+`data/map/STAGE.land.br` (`src/map/land.ts`, about 130 kB) says of every square kilometre of a series' widest map (`campaign`; Caesar's `gaul`) what land lies there, for the check of [the armies' stops](../scenes/formats.md#stops). `npm run map -- land STAGE` works it out from the built stage; a test compares its `from` with the build record. The limits are chosen, and looked at on places we know: Valence, the plain of the Po, the Vercors, the Mont Cenis.
 
 | Land | When |
 |---|---|

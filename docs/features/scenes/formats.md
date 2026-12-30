@@ -73,7 +73,9 @@ What is seen, second by second, for one script on one stage. `src/scene/model.ts
 
 ## Stops
 
-**A trial, not yet a rule** ([#894](https://github.com/ChrisKre/hannibal-studio/issues/894), [what is open](proposal.md#where-every-army-stops)). `content/stops/SCRIPT.json` says where every army stops on the campaign map; `src/scene/stops.ts` reads and checks it. Only a script that has such a file is looked at. It works from the storyboard on, before a scene exists.
+**Every new or changed storyboard has one** ([30 Dec](../../decisions/2026-12-30-where-every-army-stops.md)). `content/stops/SCRIPT.json` says where every army stops on the wide maps (cells above 100 m); `src/scene/stops.ts` reads and checks it. It is written with the storyboard and committed with it.
+
+![Hannibal's army from the last picture of the Rhône film (0) into the Alps half; the numbers are the stops of the file](evidence/stops.jpg)
 
 ```json
 { "format": 1, "script": "alpenuebergang-a", "stage": "campaign", "after": "rhone-uebergang-d",
@@ -91,11 +93,12 @@ What is seen, second by second, for one script on one stage. `src/scene/model.ts
 
 | Field | Meaning |
 |---|---|
-| `after` | The script of the film before. Its last stop of each army is where this film begins |
+| `stage` | The widest map of the script (`campaign`, `gaul`). Cards on another wide map are told on it too |
+| `after`, `begins` | `after`: the script of the film before; its last stop of each army is where this film begins. Without it, `begins` says why nothing is taken over |
 | `covers` | The cards or beats that are looked at: everybody in them has a stop |
 | `rivers` | The large rivers near a stop, each with a place in or beside it as `[lon, lat]`; `either` says why the bank does not matter |
 | `army`, `part` | Whose stop it is: the scene's `for`, an entity, or a name the sources give. A `part` stands somewhere else, such as waiting ships; it is not handed over |
-| `on` | The card and the entry of its cast, or `{ "scene", "group", "at" }`: a second of a scene and its group |
+| `on` | The card and the entry of its cast (`cast` is left out where the card has none), or `{ "scene", "group", "at" }`: a second of a scene and its group |
 | `event` | The event of the story it belongs to, for the order in time |
 | `place` | `near` a named place, so many km east and north of it (below zero: west and south); or `{ "river", "up_km", "off_km" }`: so far up a river from the end of its drawn line, beside it on the bank named in `banks` |
 | `ground` | `water`, `plain`, `hills`, `valley`, `steep` or `high`, as [the map of the land](../map-and-terrain/formats.md#the-map-of-the-land) has it |
@@ -103,12 +106,12 @@ What is seen, second by second, for one script on one stage. `src/scene/model.ts
 | `facts`, `assume` | What it rests on, and what of it is a guess. A place from `data/map/spots.json` is always one |
 | `why` | Why it stands on steep slopes or in high mountains |
 | `came` | How it got there from its last stop: `how` is `march`, `voyage` or `time` (a jump in time), with `days` where they are known, and `facts` or `assume` |
-| `passing` | Who is on a card and never stands (`card`, `cast`, `why`) |
+| `passing` | Who is on a card and never stands (`card`, `cast`, `why`); on a card without a cast, why nobody stands there |
 | `leaves` | Armies of the film before that this one does not show, and why |
 
-**`npm run check` refuses:** a stop without place, ground, `doing`, or facts and guess; other ground than the map has; men in the water; steep slopes and high mountains without `why`; a large river within 12 km without its bank, or on the wrong one; an army more than 10 km from its last stop, in this film or the one before, without `came`; more than 50 km a day; an event before that of the last stop; an army of the film before that is neither here nor in `leaves`; an entry on a covered card without a stop; and a scene that draws the army more than 10 km from its stop.
+**`npm run check` refuses:** a storyboard with a wide card that is not in `covers`, unless it is from before the rule and unchanged (`data/stops-before.json`: `boardHash` of its wide cards; nothing is added there); a stop without place, ground, `doing`, or facts and guess; other ground than the map has; men in the water; steep slopes and high mountains without `why`; a large river within 12 km without its bank, or on the wrong one; an army more than 10 km from its last stop, in this film or the one before, without `came`; more than 50 km a day; an event before that of the last stop; an army of the film before that is neither here nor in `leaves`; an entry on a covered card without a stop; a scene that draws the army more than 10 km from its stop; and a card whose picture has an army elsewhere than at its stop or on the way there, or not at all. That picture is the scene at the end of the beat, or else the [sketch](../storyboard-and-elements/formats.md#sketches-contentsketchesidjson) at its second; the army is known by the group's `for`.
 
-**What it cannot know:** whether a sensible place is the true one, and what a storyboard's picture shows, for that is drawn by hand from the words. So `npm run scene -- stops SCRIPT` prints the stops as a table and draws them on one map per army that is handed over (`renders/stops/`, `src/scene/stops-map.ts`), guesses marked, for the owner's eye.
+**What it cannot know:** whether a sensible place is the true one, and what a picture shows that was drawn without a sketch. So `npm run scene -- stops SCRIPT` prints the stops as a table and draws them on one map per army that is handed over (`renders/stops/`, `src/scene/stops-map.ts`), guesses marked, for the owner's eye.
 
 ## Battles, block by block
 

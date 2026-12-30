@@ -16,6 +16,10 @@ The visual brief, the storyboard of one script ([#113](https://github.com/ChrisK
 
 The episode page shows it as the **Storyboard** tab: the header, then a card per beat with its still, a tick and comments (`on: "board:BEAT"`, and `"board"` for the whole board). `npm run pages -- OUT` copies each card's still from `renders/scenes/SCENE/` to `OUT/stills/EPISODE/vVERSION/BEAT.png` when it has been drawn. A card without a finished scene takes a picture [drawn from a sketch](README.md#how-a-cards-picture-is-drawn), `renders/boards/BRIEF/vVERSION/BEAT.jpg` or `.png` (a second one is `BEAT-2`). Publish with `publish_files` in patch mode so the earlier versions' stills stay, because a card with `changed_in` equal to the version shows the previous version's still beside its own. `npm run check` refuses a decline without `why` and a `changed_in` that is not a version (`replyProblems`). Not built yet: the rest of the brief's check and the size rule's treatment of `content/briefs/` as big (#113).
 
+### Where the armies stop
+
+A new or changed storyboard with cards on a wide map comes with `content/stops/SCRIPT.json`, and `npm run check` refuses it without ([format](../scenes/formats.md#stops)). `npm run scene -- stops SCRIPT` draws the maps the owner sees with the board.
+
 ### Cast lists
 
 A card's `cast` lists everything on screen in its beat, one entry per thing (#185). The owner approves the cast as text before any still is drawn.
@@ -44,7 +48,7 @@ The pictures of a storyboard whose scenes are not built yet, in every series (`s
 | **Two pictures of a beat** | The second, also from another sketch (sketches go by name), becomes `BEAT-2`; a third is refused |
 | **Drawing** | `npm run storyboard -- draw SCRIPT [BEAT…]`, for a series of its own with `--series NAME`: 1280 x 720, into `renders/boards/SCRIPT/vVERSION/BEAT.jpg`. The version is the brief's, or `--version N`. At the end it names the beats no sketch shows |
 | **Troops** | The look of [the series](../shared-studio/README.md#settings-of-a-series). `--troops blocks` or `men` tries the other one and leaves the files alone |
-| **Not refused** | Troops that stand where nobody can stand: a sketch places them roughly. The command prints it as a note, and the scene built later has to repair it. `npm run check` and `npm test` do not look at sketches |
+| **Not refused** | Troops that stand where nobody can stand: a sketch places them roughly. The command prints it as a note, and the scene built later has to repair it. `npm run check` looks only at whether each army is near its [stop](../scenes/formats.md#stops) on a wide map; give each army's group its `for` |
 | **Not possible yet** | A walled town close up, with its walls, houses, rams, sheds and siege tower. Those pictures alone still come from `scratch/blocks/saguntum`, with the studio's small men, and go into the same folder by hand |
 
 ## Elements
