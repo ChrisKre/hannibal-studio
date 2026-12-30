@@ -1,0 +1,241 @@
+{
+  "script": "die-scipionen-fallen-a",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats die-scipionen-fallen-a, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/die-scipionen-fallen-a/ (outside git).",
+  "beats": [
+    {
+      "id": "sattel-huegel",
+      "text": "Ein kahler Hügel in Spanien, kurz vor der Nacht. Oben sitzt ein römisches Heer in der Falle. Es braucht eine Mauer, und zwar schnell. Aber hier wächst kein Strauch. Und graben kann man in diesem rauen Boden auch nicht.",
+      "spoken": "Ein kahler Hügel in Spanien, kurz vor der Nacht. Oben sitzt ein römisches Heer in der Falle. Es braucht eine Mauer, und zwar schnell. Aber hier wächst kein Strauch. Und graben kann man in diesem rauen Boden auch nicht.",
+      "seconds": 10.449
+    },
+    {
+      "id": "sattel-mauer",
+      "text": "Also nehmen sie die Sättel der Lasttiere und stapeln sie aufeinander. Dazu Bündel und Säcke, alles durcheinander. Hinter dieser Mauer steht ihr Feldherr, Gnaeus Scipio. Er ahnt, dass sein Bruder geschlagen ist. Gesagt hat es ihm keiner.",
+      "spoken": "Also nehmen sie die Sättel der Lasttiere und stapeln sie aufeinander. Dazu Bündel und Säcke, alles durcheinander. Hinter dieser Mauer steht ihr Feldherr, Gnaeus Scipio. Er ahnt, dass sein Bruder geschlagen ist. Gesagt hat es ihm keiner.",
+      "seconds": 12.293
+    },
+    {
+      "id": "titel",
+      "text": "Folge fünfzehn: Die Scipionen fallen.",
+      "spoken": "Folge fünfzehn: Die Scipionen fallen.",
+      "seconds": 2.319
+    },
+    {
+      "id": "rhone-zu-spaet",
+      "text": "Wie kommt ein römisches Heer hierher? Das hat sieben Jahre früher angefangen, an der Rhone. Der Konsul Publius Scipio wollte Hannibal aufhalten und kam ungefähr drei Tage zu spät. Er selbst fuhr zurück nach Italien. Aber den größten Teil seines Heeres schickte er weiter nach Spanien, mit seinem Bruder Gnaeus.",
+      "spoken": "Wie kommt ein römisches Heer hierher? Das hat sieben Jahre früher angefangen, an der Rhone. Der Konsul Publius Scipio wollte Hannibal aufhalten und kam ungefähr drei Tage zu spät. Er selbst fuhr zurück nach Italien. Aber den größten Teil seines Heeres schickte er weiter nach Spanien, mit seinem Bruder Gnaeus.",
+      "seconds": 15.677
+    },
+    {
+      "id": "rhone-warum",
+      "text": "Hannibal zieht nach Italien, und Rom schickt ein Heer in die andere Richtung? Das klingt verrückt. Aber wer Spanien hat, der hat Soldaten und Vorräte. Und wenn Karthago dort gewinnt, dann schickt es Hannibal Männer und Geld nach Italien. Davor hat der Senat Angst.",
+      "spoken": "Hannibal zieht nach Italien, und Rom schickt ein Heer in die andere Richtung? Das klingt verrückt. Aber wer Spanien hat, der hat Soldaten und Vorräte. Und wenn Karthago dort gewinnt, dann schickt es Hannibal Männer und Geld nach Italien. Davor hat der Senat Angst.",
+      "seconds": 13.076
+    },
+    {
+      "id": "ebro-schiffe",
+      "text": "An der Mündung des Ebro trifft Gnaeus auf die Flotte von Karthago, vierzig Schiffe gegen seine fünfunddreißig. Die Karthager fliehen bald, setzen ihre Schiffe auf den Strand und rennen. Fünfundzwanzig nehmen die Römer einfach mit. Jetzt schickt Rom auch Publius nach Spanien. Die Brüder sind wieder zusammen.",
+      "spoken": "An der Mündung des Ebro trifft Gnaeus auf die Flotte von Karthago, vierzig Schiffe gegen seine fünfunddreißig. Die Karthager fliehen bald, setzen ihre Schiffe auf den Strand und rennen. Fünfundzwanzig nehmen die Römer einfach mit. Jetzt schickt Rom auch Publius nach Spanien. Die Brüder sind wieder zusammen.",
+      "seconds": 15.795
+    },
+    {
+      "id": "kinder-abilyx",
+      "text": "In Sagunt hält Karthago Kinder fest. Es sind die Söhne mächtiger Spanier. Solange sie hier sind, bleiben ihre Väter brav. Eines Tages kommt ein Spanier zum Kommandanten. Er heißt Abilyx. Schick die Jungen nach Hause, sagt er. Dann werden ihre Väter dir danken! Der Kommandant ist ein gutmütiger Mann.",
+      "spoken": "In Sagunt hält Karthago Kinder fest. Es sind die Söhne mächtiger Spanier. Solange sie hier sind, bleiben ihre Väter brav. Eines Tages kommt ein Spanier zum Kommandanten. Er heißt Abilyx. Schick die Jungen nach Hause, sagt er. Dann werden ihre Väter dir danken! Der Kommandant ist ein gutmütiger Mann.",
+      "seconds": 16.341
+    },
+    {
+      "id": "kinder-nacht",
+      "text": "In der Nacht holt Abilyx die Kinder ab. Und bringt sie zu den Römern. Das hat er heimlich mit ihnen ausgemacht. Dann zieht er von Stadt zu Stadt und gibt die Jungen ihren Eltern zurück. Und jeder soll wissen: Das habt ihr den Römern zu verdanken.",
+      "spoken": "In der Nacht holt Abilyx die Kinder ab. Und bringt sie zu den Römern. Das hat er heimlich mit ihnen ausgemacht. Dann zieht er von Stadt zu Stadt und gibt die Jungen ihren Eltern zurück. Und jeder soll wissen: Das habt ihr den Römern zu verdanken.",
+      "seconds": 11.278
+    },
+    {
+      "id": "befehl-brief",
+      "text": "In Spanien befiehlt Hasdrubal, Hannibals Bruder. Eines Tages kommt ein Befehl aus Karthago. Du gehst nach Italien! Hasdrubal schreibt zurück: Bevor ich über den Ebro bin, gehört Spanien den Römern.",
+      "spoken": "In Spanien befiehlt Hasdrubal, Hannibals Bruder. Eines Tages kommt ein Befehl aus Karthago. Du gehst nach Italien! Hasdrubal schreibt zurück: Bevor ich über den Ebro bin, gehört Spanien den Römern.",
+      "seconds": 10.466
+    },
+    {
+      "id": "befehl-hibera",
+      "text": "Karthago bleibt dabei. Also zieht Hasdrubal los. Aber die beiden Brüder stellen sich ihm in den Weg, nicht weit vom Ebro. In der Mitte seiner Reihe stehen Spanier. Und die wollen gar nicht gewinnen! Denn dann müssten sie mit nach Italien. Kaum fliegen die ersten Speere, laufen sie davon.",
+      "spoken": "Karthago bleibt dabei. Also zieht Hasdrubal los. Aber die beiden Brüder stellen sich ihm in den Weg, nicht weit vom Ebro. In der Mitte seiner Reihe stehen Spanier. Und die wollen gar nicht gewinnen! Denn dann müssten sie mit nach Italien. Kaum fliegen die ersten Speere, laufen sie davon.",
+      "seconds": 14.189
+    },
+    {
+      "id": "befehl-rom",
+      "text": "Hasdrubal verliert sein Heer. In Rom freuen sie sich, aber weniger über den Sieg. Vor allem freuen sie sich, dass er nicht kommt.",
+      "spoken": "Hasdrubal verliert sein Heer. In Rom freuen sie sich, aber weniger über den Sieg. Vor allem freuen sie sich, dass er nicht kommt.",
+      "seconds": 6.282
+    },
+    {
+      "id": "sagunt-heim",
+      "text": "Erinnerst du dich an Sagunt? Wegen dieser Stadt hat der Krieg angefangen, und noch immer gehört sie dem Feind. Irgendwann schämen sich die Römer dafür. Sie vertreiben die Besatzung. Und wer von den alten Bewohnern noch lebt, darf nach Hause.",
+      "spoken": "Erinnerst du dich an Sagunt? Wegen dieser Stadt hat der Krieg angefangen, und noch immer gehört sie dem Feind. Irgendwann schämen sich die Römer dafür. Sie vertreiben die Besatzung. Und wer von den alten Bewohnern noch lebt, darf nach Hause.",
+      "seconds": 11.348
+    },
+    {
+      "id": "masinissa-siebzehn",
+      "text": "Drüben in Afrika suchen beide Seiten Freunde. Rom findet einen König. Karthago findet einen anderen, und der hat einen Sohn von siebzehn Jahren. Der Junge will unbedingt das Heer führen. Und er gewinnt. Er heißt Masinissa. Merk dir den Namen.",
+      "spoken": "Drüben in Afrika suchen beide Seiten Freunde. Rom findet einen König. Karthago findet einen anderen, und der hat einen Sohn von siebzehn Jahren. Der Junge will unbedingt das Heer führen. Und er gewinnt. Er heißt Masinissa. Merk dir den Namen.",
+      "seconds": 13.108
+    },
+    {
+      "id": "plan-teilen",
+      "text": "Damit sind wir bei dem Plan vom Ende der letzten Folge. Zwanzigtausend Keltiberer haben die Brüder angeworben. Jetzt wollen sie den Krieg in Spanien beenden, mit einem Schlag. Publius nimmt den größeren Teil des Heeres und zieht gegen zwei Feinde auf einmal. Gnaeus bekommt den Rest und die Keltiberer. Ihm gegenüber, hinter einem Fluss, steht Hasdrubal.",
+      "spoken": "Damit sind wir bei dem Plan vom Ende der letzten Folge. Zwanzigtausend Keltiberer haben die Brüder angeworben. Jetzt wollen sie den Krieg in Spanien beenden, mit einem Schlag. Publius nimmt den größeren Teil des Heeres und zieht gegen zwei Feinde auf einmal. Gnaeus bekommt den Rest und die Keltiberer. Ihm gegenüber, hinter einem Fluss, steht Hasdrubal.",
+      "seconds": 18.65
+    },
+    {
+      "id": "geld-hasdrubal",
+      "text": "Hasdrubal sieht, wie wenige Römer da drüben sind. Alles hängt an den Keltiberern. Er kennt die Leute hier, er kämpft seit vielen Jahren in diesem Land. Und Spanier gibt es in beiden Lagern. Heimlich redet er mit ihren Anführern.",
+      "spoken": "Hasdrubal sieht, wie wenige Römer da drüben sind. Alles hängt an den Keltiberern. Er kennt die Leute hier, er kämpft seit vielen Jahren in diesem Land. Und Spanier gibt es in beiden Lagern. Heimlich redet er mit ihren Anführern.",
+      "seconds": 11.749
+    },
+    {
+      "id": "geld-du",
+      "text": "Stell dir vor, du bist einer von ihnen. Man bietet dir so viel Geld, wie du für einen ganzen Krieg bekommst. Dafür musst du nicht gegen die Römer kämpfen. Du musst nur nach Hause gehen. Was tust du?",
+      "spoken": "Stell dir vor, du bist einer von ihnen. Man bietet dir so viel Geld, wie du für einen ganzen Krieg bekommst. Dafür musst du nicht gegen die Römer kämpfen. Du musst nur nach Hause gehen. Was tust du?",
+      "seconds": 9.26
+    },
+    {
+      "id": "geld-abmarsch",
+      "text": "Die Keltiberer nehmen das Geld. Plötzlich heben sie ihre Feldzeichen auf und gehen. Bleibt doch!, bitten die Römer. Warum geht ihr? Bei uns zu Hause ist Krieg, sagen sie. Gnaeus kann sie nicht halten. Und ohne sie ist er zu schwach. Er muss zurück.",
+      "spoken": "Die Keltiberer nehmen das Geld. Plötzlich heben sie ihre Feldzeichen auf und gehen. Bleibt doch!, bitten die Römer. Warum geht ihr? Bei uns zu Hause ist Krieg, sagen sie. Gnaeus kann sie nicht halten. Und ohne sie ist er zu schwach. Er muss zurück.",
+      "seconds": 12.98
+    },
+    {
+      "id": "publius-reiter",
+      "text": "In denselben Tagen sitzt Publius in seinem Lager und kommt kaum noch heraus. Wer Holz holt, wird überfallen. Tag und Nacht sind Reiter am Wall. Oft reiten sie mitten in die Wachposten hinein. Ihr Anführer ist Masinissa.",
+      "spoken": "In denselben Tagen sitzt Publius in seinem Lager und kommt kaum noch heraus. Wer Holz holt, wird überfallen. Tag und Nacht sind Reiter am Wall. Oft reiten sie mitten in die Wachposten hinein. Ihr Anführer ist Masinissa.",
+      "seconds": 12.23
+    },
+    {
+      "id": "publius-mitternacht",
+      "text": "Dann hört Publius: Ein gewisser Indibilis ist unterwegs zu den Karthagern, mit siebentausendfünfhundert Kriegern. Wenn der auch noch kommt, sitzt er ganz fest. Publius ist ein vorsichtiger Mann. Aber jetzt wagt er alles. Um Mitternacht zieht er hinaus, den Kriegern entgegen.",
+      "spoken": "Dann hört Publius: Ein gewisser Indibilis ist unterwegs zu den Karthagern, mit siebentausendfünfhundert Kriegern. Wenn der auch noch kommt, sitzt er ganz fest. Publius ist ein vorsichtiger Mann. Aber jetzt wagt er alles. Um Mitternacht zieht er hinaus, den Kriegern entgegen.",
+      "seconds": 14.295
+    },
+    {
+      "id": "publius-kampf",
+      "text": "Sie stoßen aufeinander, und die Römer sind im Vorteil. Plötzlich tauchen links und rechts Masinissas Reiter auf. Und dann kommen von hinten auch noch die Karthager.",
+      "spoken": "Sie stoßen aufeinander, und die Römer sind im Vorteil. Plötzlich tauchen links und rechts Masinissas Reiter auf. Und dann kommen von hinten auch noch die Karthager.",
+      "seconds": 8.439
+    },
+    {
+      "id": "publius-tod",
+      "text": "Publius reitet dahin, wo es am schlimmsten ist. Er feuert seine Männer an. Eine Lanze trifft ihn in die rechte Seite. Er rutscht vom Pferd. Der Feldherr ist tot!, brüllen die Feinde über das ganze Feld. Jetzt fliehen die Römer. Wäre es nicht Nacht geworden, dann wäre keiner davongekommen.",
+      "spoken": "Publius reitet dahin, wo es am schlimmsten ist. Er feuert seine Männer an. Eine Lanze trifft ihn in die rechte Seite. Er rutscht vom Pferd. Der Feldherr ist tot!, brüllen die Feinde über das ganze Feld. Jetzt fliehen die Römer. Wäre es nicht Nacht geworden, dann wäre keiner davongekommen.",
+      "seconds": 14.963
+    },
+    {
+      "id": "publius-ticinus",
+      "text": "So stirbt der Konsul von der Rhone. Damals am Po hat ihn sein Sohn gerettet, erzählt man. Diesmal nicht.",
+      "spoken": "So stirbt der Konsul von der Rhone. Damals am Po hat ihn sein Sohn gerettet, erzählt man. Diesmal nicht.",
+      "seconds": 5.456
+    },
+    {
+      "id": "stille-lager",
+      "text": "In Gnaeus' Lager weiß man davon nichts. Aber es ist seltsam still. Man ahnt etwas, und man spricht nicht darüber.",
+      "spoken": "In Gnaeus' Lager weiß man davon nichts. Aber es ist seltsam still. Man ahnt etwas, und man spricht nicht darüber.",
+      "seconds": 5.821
+    },
+    {
+      "id": "stille-rechnung",
+      "text": "Dann stehen drüben auf einmal drei Heere statt einem. Gegen zwei davon ist doch Publius gezogen! Gnaeus rechnet nach. Warum hat mein Bruder sie nicht aufgehalten? Warum ist er ihnen nicht gefolgt? Es gibt eigentlich nur eine Antwort.",
+      "spoken": "Dann stehen drüben auf einmal drei Heere statt einem. Gegen zwei davon ist doch Publius gezogen! Gnaeus rechnet nach. Warum hat mein Bruder sie nicht aufgehalten? Warum ist er ihnen nicht gefolgt? Es gibt eigentlich nur eine Antwort.",
+      "seconds": 11.909
+    },
+    {
+      "id": "stille-flucht",
+      "text": "In einer Nacht zieht Gnaeus mit seinem Heer davon. Am Morgen merken es die Feinde. Bevor es wieder Nacht wird, sind ihre Reiter da. Sie greifen von hinten an und von der Seite. Immer wieder muss das Heer stehen bleiben und sich wehren.",
+      "spoken": "In einer Nacht zieht Gnaeus mit seinem Heer davon. Am Morgen merken es die Feinde. Bevor es wieder Nacht wird, sind ihre Reiter da. Sie greifen von hinten an und von der Seite. Immer wieder muss das Heer stehen bleiben und sich wehren.",
+      "seconds": 12.179
+    },
+    {
+      "id": "ende-huegel",
+      "text": "So kommen sie auf den kahlen Hügel. Kein Strauch, kein Graben. Drei Heere kommen auf sie zu. Und oben stapeln Männer Sättel.",
+      "spoken": "So kommen sie auf den kahlen Hügel. Kein Strauch, kein Graben. Drei Heere kommen auf sie zu. Und oben stapeln Männer Sättel.",
+      "seconds": 6.577
+    },
+    {
+      "id": "ende-staunen",
+      "text": "Die Feinde steigen herauf und bleiben stehen. Was ist das denn? Ihre Anführer brüllen: Worauf wartet ihr? Damit hält man nicht einmal Kinder auf!",
+      "spoken": "Die Feinde steigen herauf und bleiben stehen. Was ist das denn? Ihre Anführer brüllen: Worauf wartet ihr? Damit hält man nicht einmal Kinder auf!",
+      "seconds": 7.597
+    },
+    {
+      "id": "ende-stangen",
+      "text": "Aber so leicht ist es nicht. Die Sättel liegen dicht an dicht, mit Gepäck darüber. Sie müssen die Mauer mit Stangen auseinanderschieben. Eine Lücke. Noch eine. Dann sind sie überall.",
+      "spoken": "Aber so leicht ist es nicht. Die Sättel liegen dicht an dicht, mit Gepäck darüber. Sie müssen die Mauer mit Stangen auseinanderschieben. Eine Lücke. Noch eine. Dann sind sie überall.",
+      "seconds": 8.94
+    },
+    {
+      "id": "ende-turm",
+      "text": "Manche sagen, Gnaeus ist gleich dort gefallen. Andere sagen, er hat sich mit wenigen Männern in einen Turm gerettet. Die Tür war nicht aufzubrechen. Also haben die Feinde Feuer gelegt.",
+      "spoken": "Manche sagen, Gnaeus ist gleich dort gefallen. Andere sagen, er hat sich mit wenigen Männern in einen Turm gerettet. Die Tür war nicht aufzubrechen. Also haben die Feinde Feuer gelegt.",
+      "seconds": 9.156
+    },
+    {
+      "id": "ende-tage",
+      "text": "Am neunundzwanzigsten Tag nach dem Tod seines Bruders ist auch Gnaeus tot.",
+      "spoken": "Am neunundzwanzigsten Tag nach dem Tod seines Bruders ist auch Gnaeus tot.",
+      "seconds": 3.971
+    },
+    {
+      "id": "trauer-spanien",
+      "text": "In ganz Spanien trauern die Menschen um die beiden Römer. Am meisten um Gnaeus, denn der war als Erster da. Er war gerecht zu ihnen, schreibt Livius.",
+      "spoken": "In ganz Spanien trauern die Menschen um die beiden Römer. Am meisten um Gnaeus, denn der war als Erster da. Er war gerecht zu ihnen, schreibt Livius.",
+      "seconds": 8.115
+    },
+    {
+      "id": "trauer-antwort",
+      "text": "Wozu also das Ganze? Jahrelang haben zwei Brüder in Spanien gekämpft, und aus Spanien kam kein zweites Heer nach Italien. Rom hat das ziemlich wenig gekostet, sagt der Historiker Adrian Goldsworthy. Karthago aber hat es viel gekostet. Livius setzt den Tod der beiden ins Jahr 212. Heute sagt man eher 211.",
+      "spoken": "Wozu also das Ganze? Jahrelang haben zwei Brüder in Spanien gekämpft, und aus Spanien kam kein zweites Heer nach Italien. Rom hat das ziemlich wenig gekostet, sagt der Historiker Adrian Goldsworthy. Karthago aber hat es viel gekostet. Livius setzt den Tod der beiden ins Jahr 212. Heute sagt man eher 211.",
+      "seconds": 18.386
+    },
+    {
+      "id": "marcius-wahl",
+      "text": "Was von den beiden Heeren übrig ist, sammelt sich nördlich des Ebro. Einen Feldherrn haben sie nicht mehr. Also wählen sie einen, und zwar die Soldaten selbst. Er heißt Marcius, und er ist noch jung.",
+      "spoken": "Was von den beiden Heeren übrig ist, sammelt sich nördlich des Ebro. Einen Feldherrn haben sie nicht mehr. Also wählen sie einen, und zwar die Soldaten selbst. Er heißt Marcius, und er ist noch jung.",
+      "seconds": 9.945
+    },
+    {
+      "id": "marcius-traenen",
+      "text": "Als der Feind kommt, weinen sie. Manche werfen sich auf den Boden und rufen nach ihren toten Feldherren. Dann hören sie die Trompeten, ganz nah am Wall. Und auf einmal werden sie wütend. Sie rennen aus den Toren, und der Feind läuft davon.",
+      "spoken": "Als der Feind kommt, weinen sie. Manche werfen sich auf den Boden und rufen nach ihren toten Feldherren. Dann hören sie die Trompeten, ganz nah am Wall. Und auf einmal werden sie wütend. Sie rennen aus den Toren, und der Feind läuft davon.",
+      "seconds": 11.72
+    },
+    {
+      "id": "marcius-flamme",
+      "text": "Über Marcius erzählt man sich später Wunder. Beim Reden soll ihm eine Flamme aus dem Kopf geschlagen sein, und er hat es nicht gemerkt. Seine großen Siege sind wohl erfunden, meint der Historiker Dexter Hoyos. Aber eins stimmt. Von dort oben bekommt Karthago die Römer nicht mehr weg. Auch deshalb, weil die Sieger sich streiten und jeder seiner eigenen Wege geht.",
+      "spoken": "Über Marcius erzählt man sich später Wunder. Beim Reden soll ihm eine Flamme aus dem Kopf geschlagen sein, und er hat es nicht gemerkt. Seine großen Siege sind wohl erfunden, meint der Historiker Dexter Hoyos. Aber eins stimmt. Von dort oben bekommt Karthago die Römer nicht mehr weg. Auch deshalb, weil die Sieger sich streiten und jeder seiner eigenen Wege geht.",
+      "seconds": 18.235
+    },
+    {
+      "id": "marcius-sohn",
+      "text": "Und der junge Scipio, der nach Cannae das Schwert gezogen hat? Der hat jetzt keinen Vater mehr und keinen Onkel.",
+      "spoken": "Und der junge Scipio, der nach Cannae das Schwert gezogen hat? Der hat jetzt keinen Vater mehr und keinen Onkel.",
+      "seconds": 5.712
+    },
+    {
+      "id": "feuer-capua",
+      "text": "Und Hannibal? Der steht jetzt vor Capua. Er ist gekommen, um die Stadt zu retten. Aber den Ring der Römer bricht er nicht auf. Am fünften Tag essen seine Männer zu Abend wie immer.",
+      "spoken": "Und Hannibal? Der steht jetzt vor Capua. Er ist gekommen, um die Stadt zu retten. Aber den Ring der Römer bricht er nicht auf. Am fünften Tag essen seine Männer zu Abend wie immer.",
+      "seconds": 8.607
+    },
+    {
+      "id": "feuer-leer",
+      "text": "Es wird Nacht. In Hannibals Lager brennen die Feuer. Aber an den Feuern sitzt keiner mehr. Hannibal ist mit seinem Heer losgezogen, und die Römer haben nichts gemerkt. Wohin?",
+      "spoken": "Es wird Nacht. In Hannibals Lager brennen die Feuer. Aber an den Feuern sitzt keiner mehr. Hannibal ist mit seinem Heer losgezogen, und die Römer haben nichts gemerkt. Wohin?",
+      "seconds": 8.976
+    }
+  ]
+}

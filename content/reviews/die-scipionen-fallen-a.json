@@ -1,0 +1,1275 @@
+{
+  "script": "die-scipionen-fallen-a",
+  "hash": "07e8fc4b1014ce8f1ec08251276326ce99101e6cfb00e0764e42a880e438c663",
+  "by": "fact-checker",
+  "date": "2026-12-30",
+  "sentences": [
+    {
+      "beat": "sattel-huegel",
+      "n": 1,
+      "text": "Ein kahler Hügel in Spanien, kurz vor der Nacht.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [1]-[2], [5], bare hill, night near"
+    },
+    {
+      "beat": "sattel-huegel",
+      "n": 2,
+      "text": "Oben sitzt ein römisches Heer in der Falle.",
+      "verdict": "supported",
+      "reason": "25.36 [2]-[4], surrounded, three armies arrive"
+    },
+    {
+      "beat": "sattel-huegel",
+      "n": 3,
+      "text": "Es braucht eine Mauer, und zwar schnell.",
+      "verdict": "supported",
+      "reason": "25.36 [4]-[5]"
+    },
+    {
+      "beat": "sattel-huegel",
+      "n": 4,
+      "text": "Aber hier wächst kein Strauch.",
+      "verdict": "supported",
+      "reason": "25.36 [5], nec virgulta"
+    },
+    {
+      "beat": "sattel-huegel",
+      "n": 5,
+      "text": "Und graben kann man in diesem rauen Boden auch nicht.",
+      "verdict": "supported",
+      "reason": "25.36 [5], asperi soli, no earth fit for a ditch"
+    },
+    {
+      "beat": "sattel-mauer",
+      "n": 1,
+      "text": "Also nehmen sie die Sättel der Lasttiere und stapeln sie aufeinander.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [7], clitellas struentes"
+    },
+    {
+      "beat": "sattel-mauer",
+      "n": 2,
+      "text": "Dazu Bündel und Säcke, alles durcheinander.",
+      "verdict": "supported",
+      "reason": "25.36 [7], baggage of every kind"
+    },
+    {
+      "beat": "sattel-mauer",
+      "n": 3,
+      "text": "Hinter dieser Mauer steht ihr Feldherr, Gnaeus Scipio.",
+      "verdict": "supported",
+      "reason": "25.36 [2], [9]"
+    },
+    {
+      "beat": "sattel-mauer",
+      "n": 4,
+      "text": "Er ahnt, dass sein Bruder geschlagen ist.",
+      "verdict": "supported",
+      "reason": "25.35 [4]-[6], suspected the defeat"
+    },
+    {
+      "beat": "sattel-mauer",
+      "n": 5,
+      "text": "Gesagt hat es ihm keiner.",
+      "verdict": "supported",
+      "reason": "25.35 [3], no news had come"
+    },
+    {
+      "beat": "titel",
+      "n": 1,
+      "text": "Folge fünfzehn: Die Scipionen fallen.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [13]-[14], the episode number is a label"
+    },
+    {
+      "beat": "rhone-zu-spaet",
+      "n": 1,
+      "text": "Wie kommt ein römisches Heer hierher?",
+      "verdict": "supported",
+      "reason": "question, claims nothing"
+    },
+    {
+      "beat": "rhone-zu-spaet",
+      "n": 2,
+      "text": "Das hat sieben Jahre früher angefangen, an der Rhone.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [14], in the eighth year after coming to Spain"
+    },
+    {
+      "beat": "rhone-zu-spaet",
+      "n": 3,
+      "text": "Der Konsul Publius Scipio wollte Hannibal aufhalten und kam ungefähr drei Tage zu spät.",
+      "verdict": "supported",
+      "reason": "Livy 21.32 [1], Polybius 3.49, about three days"
+    },
+    {
+      "beat": "rhone-zu-spaet",
+      "n": 4,
+      "text": "Er selbst fuhr zurück nach Italien.",
+      "verdict": "supported",
+      "reason": "Polybius 3.49 [4], Livy 21.32 [5]"
+    },
+    {
+      "beat": "rhone-zu-spaet",
+      "n": 5,
+      "text": "Aber den größten Teil seines Heeres schickte er weiter nach Spanien, mit seinem Bruder Gnaeus.",
+      "verdict": "supported",
+      "reason": "Livy 21.32 [3], with the largest part of the army"
+    },
+    {
+      "beat": "rhone-warum",
+      "n": 1,
+      "text": "Hannibal zieht nach Italien, und Rom schickt ein Heer in die andere Richtung?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "rhone-warum",
+      "n": 2,
+      "text": "Das klingt verrückt.",
+      "verdict": "supported",
+      "reason": "comment, claims nothing"
+    },
+    {
+      "beat": "rhone-warum",
+      "n": 3,
+      "text": "Aber wer Spanien hat, der hat Soldaten und Vorräte.",
+      "verdict": "supported",
+      "reason": "Polybius 3.97, abundant supplies and recruits"
+    },
+    {
+      "beat": "rhone-warum",
+      "n": 4,
+      "text": "Und wenn Karthago dort gewinnt, dann schickt es Hannibal Männer und Geld nach Italien.",
+      "verdict": "supported",
+      "reason": "3.97, troops and money to Hannibal"
+    },
+    {
+      "beat": "rhone-warum",
+      "n": 5,
+      "text": "Davor hat der Senat Angst.",
+      "verdict": "supported",
+      "reason": "3.97, their great anxiety"
+    },
+    {
+      "beat": "ebro-schiffe",
+      "n": 1,
+      "text": "An der Mündung des Ebro trifft Gnaeus auf die Flotte von Karthago, vierzig Schiffe gegen seine fünfunddreißig.",
+      "verdict": "supported",
+      "reason": "Polybius 3.95, Livy 22.19"
+    },
+    {
+      "beat": "ebro-schiffe",
+      "n": 2,
+      "text": "Die Karthager fliehen bald, setzen ihre Schiffe auf den Strand und rennen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.96, Livy 22.19 [11]-[12]"
+    },
+    {
+      "beat": "ebro-schiffe",
+      "n": 3,
+      "text": "Fünfundzwanzig nehmen die Römer einfach mit.",
+      "verdict": "supported",
+      "reason": "Polybius 3.96, Livy 22.20 [2]"
+    },
+    {
+      "beat": "ebro-schiffe",
+      "n": 4,
+      "text": "Jetzt schickt Rom auch Publius nach Spanien.",
+      "verdict": "supported",
+      "reason": "Polybius 3.97"
+    },
+    {
+      "beat": "ebro-schiffe",
+      "n": 5,
+      "text": "Die Brüder sind wieder zusammen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.97, joined his brother"
+    },
+    {
+      "beat": "kinder-abilyx",
+      "n": 1,
+      "text": "In Sagunt hält Karthago Kinder fest.",
+      "verdict": "supported",
+      "reason": "Polybius 3.98, Livy 22.22 [4]"
+    },
+    {
+      "beat": "kinder-abilyx",
+      "n": 2,
+      "text": "Es sind die Söhne mächtiger Spanier.",
+      "verdict": "supported",
+      "reason": "Polybius 3.98, sons of their leading men"
+    },
+    {
+      "beat": "kinder-abilyx",
+      "n": 3,
+      "text": "Solange sie hier sind, bleiben ihre Väter brav.",
+      "verdict": "supported",
+      "reason": "Livy 22.22 [5]"
+    },
+    {
+      "beat": "kinder-abilyx",
+      "n": 4,
+      "text": "Eines Tages kommt ein Spanier zum Kommandanten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.98, Livy 22.22 [6], [9]"
+    },
+    {
+      "beat": "kinder-abilyx",
+      "n": 5,
+      "text": "Er heißt Abilyx.",
+      "verdict": "supported",
+      "reason": "Polybius 3.98"
+    },
+    {
+      "beat": "kinder-abilyx",
+      "n": 6,
+      "text": "Schick die Jungen nach Hause, sagt er.",
+      "verdict": "supported",
+      "reason": "Livy 22.22 [12]"
+    },
+    {
+      "beat": "kinder-abilyx",
+      "n": 7,
+      "text": "Dann werden ihre Väter dir danken!",
+      "verdict": "supported",
+      "reason": "Polybius 3.98, gratitude of the parents"
+    },
+    {
+      "beat": "kinder-abilyx",
+      "n": 8,
+      "text": "Der Kommandant ist ein gutmütiger Mann.",
+      "verdict": "supported",
+      "reason": "Polybius 3.98, guileless and gentle"
+    },
+    {
+      "beat": "kinder-nacht",
+      "n": 1,
+      "text": "In der Nacht holt Abilyx die Kinder ab.",
+      "verdict": "supported",
+      "reason": "Polybius 3.99, Livy 22.22 [17]"
+    },
+    {
+      "beat": "kinder-nacht",
+      "n": 2,
+      "text": "Und bringt sie zu den Römern.",
+      "verdict": "supported",
+      "reason": "Polybius 3.99"
+    },
+    {
+      "beat": "kinder-nacht",
+      "n": 3,
+      "text": "Das hat er heimlich mit ihnen ausgemacht.",
+      "verdict": "supported",
+      "reason": "Polybius 3.99, day, hour and place agreed"
+    },
+    {
+      "beat": "kinder-nacht",
+      "n": 4,
+      "text": "Dann zieht er von Stadt zu Stadt und gibt die Jungen ihren Eltern zurück.",
+      "verdict": "supported",
+      "reason": "3.99, from city to city"
+    },
+    {
+      "beat": "kinder-nacht",
+      "n": 5,
+      "text": "Und jeder soll wissen: Das habt ihr den Römern zu verdanken.",
+      "verdict": "supported",
+      "reason": "3.99, visible proof of Roman mildness"
+    },
+    {
+      "beat": "befehl-brief",
+      "n": 1,
+      "text": "In Spanien befiehlt Hasdrubal, Hannibals Bruder.",
+      "verdict": "supported",
+      "reason": "Livy 23.27 [9]-[11], Polybius 10.37, brother of Hannibal"
+    },
+    {
+      "beat": "befehl-brief",
+      "n": 2,
+      "text": "Eines Tages kommt ein Befehl aus Karthago.",
+      "verdict": "supported",
+      "reason": "Livy 23.27 [9]"
+    },
+    {
+      "beat": "befehl-brief",
+      "n": 3,
+      "text": "Du gehst nach Italien!",
+      "verdict": "supported",
+      "reason": "23.27 [9], in Italiam"
+    },
+    {
+      "beat": "befehl-brief",
+      "n": 4,
+      "text": "Hasdrubal schreibt zurück: Bevor ich über den Ebro bin, gehört Spanien den Römern.",
+      "verdict": "supported",
+      "reason": "23.27 [10]"
+    },
+    {
+      "beat": "befehl-hibera",
+      "n": 1,
+      "text": "Karthago bleibt dabei.",
+      "verdict": "supported",
+      "reason": "Livy 23.28 [1], nothing changed"
+    },
+    {
+      "beat": "befehl-hibera",
+      "n": 2,
+      "text": "Also zieht Hasdrubal los.",
+      "verdict": "supported",
+      "reason": "23.28 [5]-[6]"
+    },
+    {
+      "beat": "befehl-hibera",
+      "n": 3,
+      "text": "Aber die beiden Brüder stellen sich ihm in den Weg, nicht weit vom Ebro.",
+      "verdict": "supported",
+      "reason": "23.28 [7]-[12], 23.29 [1]"
+    },
+    {
+      "beat": "befehl-hibera",
+      "n": 4,
+      "text": "In der Mitte seiner Reihe stehen Spanier.",
+      "verdict": "supported",
+      "reason": "23.29 [4]"
+    },
+    {
+      "beat": "befehl-hibera",
+      "n": 5,
+      "text": "Und die wollen gar nicht gewinnen!",
+      "verdict": "supported",
+      "reason": "23.29 [8]"
+    },
+    {
+      "beat": "befehl-hibera",
+      "n": 6,
+      "text": "Denn dann müssten sie mit nach Italien.",
+      "verdict": "supported",
+      "reason": "23.29 [8], in Italiam trahi"
+    },
+    {
+      "beat": "befehl-hibera",
+      "n": 7,
+      "text": "Kaum fliegen die ersten Speere, laufen sie davon.",
+      "verdict": "supported",
+      "reason": "23.29 [9]"
+    },
+    {
+      "beat": "befehl-rom",
+      "n": 1,
+      "text": "Hasdrubal verliert sein Heer.",
+      "verdict": "supported",
+      "reason": "Livy 23.29 [13]-[16]"
+    },
+    {
+      "beat": "befehl-rom",
+      "n": 2,
+      "text": "In Rom freuen sie sich, aber weniger über den Sieg.",
+      "verdict": "supported",
+      "reason": "23.29 [17], non tam victoria"
+    },
+    {
+      "beat": "befehl-rom",
+      "n": 3,
+      "text": "Vor allem freuen sie sich, dass er nicht kommt.",
+      "verdict": "supported",
+      "reason": "23.29 [17], kept from crossing to Italy"
+    },
+    {
+      "beat": "sagunt-heim",
+      "n": 1,
+      "text": "Erinnerst du dich an Sagunt?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "sagunt-heim",
+      "n": 2,
+      "text": "Wegen dieser Stadt hat der Krieg angefangen, und noch immer gehört sie dem Feind.",
+      "verdict": "supported",
+      "reason": "Livy 24.42 [9], causa belli, in enemy hands"
+    },
+    {
+      "beat": "sagunt-heim",
+      "n": 3,
+      "text": "Irgendwann schämen sich die Römer dafür.",
+      "verdict": "supported",
+      "reason": "24.42 [9], verecundia"
+    },
+    {
+      "beat": "sagunt-heim",
+      "n": 4,
+      "text": "Sie vertreiben die Besatzung.",
+      "verdict": "supported",
+      "reason": "24.42 [10], garrison driven out"
+    },
+    {
+      "beat": "sagunt-heim",
+      "n": 5,
+      "text": "Und wer von den alten Bewohnern noch lebt, darf nach Hause.",
+      "verdict": "supported",
+      "reason": "24.42 [10], old inhabitants restored"
+    },
+    {
+      "beat": "masinissa-siebzehn",
+      "n": 1,
+      "text": "Drüben in Afrika suchen beide Seiten Freunde.",
+      "verdict": "supported",
+      "reason": "Livy 24.48 [1], [3], [13]"
+    },
+    {
+      "beat": "masinissa-siebzehn",
+      "n": 2,
+      "text": "Rom findet einen König.",
+      "verdict": "supported",
+      "reason": "24.48, Syphax"
+    },
+    {
+      "beat": "masinissa-siebzehn",
+      "n": 3,
+      "text": "Karthago findet einen anderen, und der hat einen Sohn von siebzehn Jahren.",
+      "verdict": "supported",
+      "reason": "24.48 [13], 24.49 [1]-[4], Gala and his son aged seventeen"
+    },
+    {
+      "beat": "masinissa-siebzehn",
+      "n": 4,
+      "text": "Der Junge will unbedingt das Heer führen.",
+      "verdict": "supported",
+      "reason": "24.49 [4], demanded the war for himself"
+    },
+    {
+      "beat": "masinissa-siebzehn",
+      "n": 5,
+      "text": "Und er gewinnt.",
+      "verdict": "supported",
+      "reason": "24.49 [4]"
+    },
+    {
+      "beat": "masinissa-siebzehn",
+      "n": 6,
+      "text": "Er heißt Masinissa.",
+      "verdict": "supported",
+      "reason": "24.49 [1]"
+    },
+    {
+      "beat": "masinissa-siebzehn",
+      "n": 7,
+      "text": "Merk dir den Namen.",
+      "verdict": "supported",
+      "reason": "address, claims nothing"
+    },
+    {
+      "beat": "plan-teilen",
+      "n": 1,
+      "text": "Damit sind wir bei dem Plan vom Ende der letzten Folge.",
+      "verdict": "supported",
+      "reason": "look back"
+    },
+    {
+      "beat": "plan-teilen",
+      "n": 2,
+      "text": "Zwanzigtausend Keltiberer haben die Brüder angeworben.",
+      "verdict": "supported",
+      "reason": "Livy 25.32 [3], 24.49 [7]"
+    },
+    {
+      "beat": "plan-teilen",
+      "n": 3,
+      "text": "Jetzt wollen sie den Krieg in Spanien beenden, mit einem Schlag.",
+      "verdict": "supported",
+      "reason": "25.32 [2], [7]"
+    },
+    {
+      "beat": "plan-teilen",
+      "n": 4,
+      "text": "Publius nimmt den größeren Teil des Heeres und zieht gegen zwei Feinde auf einmal.",
+      "verdict": "supported",
+      "reason": "25.32 [7], two thirds against Mago and Hasdrubal"
+    },
+    {
+      "beat": "plan-teilen",
+      "n": 5,
+      "text": "Gnaeus bekommt den Rest und die Keltiberer.",
+      "verdict": "supported",
+      "reason": "25.32 [8]"
+    },
+    {
+      "beat": "plan-teilen",
+      "n": 6,
+      "text": "Ihm gegenüber, hinter einem Fluss, steht Hasdrubal.",
+      "verdict": "supported",
+      "reason": "25.32 [8]-[10], a river between"
+    },
+    {
+      "beat": "geld-hasdrubal",
+      "n": 1,
+      "text": "Hasdrubal sieht, wie wenige Römer da drüben sind.",
+      "verdict": "supported",
+      "reason": "Livy 25.33 [1], small Roman army"
+    },
+    {
+      "beat": "geld-hasdrubal",
+      "n": 2,
+      "text": "Alles hängt an den Keltiberern.",
+      "verdict": "supported",
+      "reason": "25.33 [1], all hope in the Celtiberians"
+    },
+    {
+      "beat": "geld-hasdrubal",
+      "n": 3,
+      "text": "Er kennt die Leute hier, er kämpft seit vielen Jahren in diesem Land.",
+      "verdict": "supported",
+      "reason": "25.33 [2], so many years"
+    },
+    {
+      "beat": "geld-hasdrubal",
+      "n": 4,
+      "text": "Und Spanier gibt es in beiden Lagern.",
+      "verdict": "supported",
+      "reason": "25.33 [3], both camps full of Spaniards"
+    },
+    {
+      "beat": "geld-hasdrubal",
+      "n": 5,
+      "text": "Heimlich redet er mit ihren Anführern.",
+      "verdict": "supported",
+      "reason": "25.33 [3], secret talks with their leaders"
+    },
+    {
+      "beat": "geld-du",
+      "n": 1,
+      "text": "Stell dir vor, du bist einer von ihnen.",
+      "verdict": "supported",
+      "reason": "address, claims nothing"
+    },
+    {
+      "beat": "geld-du",
+      "n": 2,
+      "text": "Man bietet dir so viel Geld, wie du für einen ganzen Krieg bekommst.",
+      "verdict": "supported",
+      "reason": "Livy 25.33 [4], pay enough for a war"
+    },
+    {
+      "beat": "geld-du",
+      "n": 3,
+      "text": "Dafür musst du nicht gegen die Römer kämpfen.",
+      "verdict": "supported",
+      "reason": "25.33 [4], not asked to turn arms on the Romans"
+    },
+    {
+      "beat": "geld-du",
+      "n": 4,
+      "text": "Du musst nur nach Hause gehen.",
+      "verdict": "supported",
+      "reason": "25.33 [3]-[4]"
+    },
+    {
+      "beat": "geld-du",
+      "n": 5,
+      "text": "Was tust du?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "geld-abmarsch",
+      "n": 1,
+      "text": "Die Keltiberer nehmen das Geld.",
+      "verdict": "supported",
+      "reason": "Livy 25.33 [3]-[5]"
+    },
+    {
+      "beat": "geld-abmarsch",
+      "n": 2,
+      "text": "Plötzlich heben sie ihre Feldzeichen auf und gehen.",
+      "verdict": "supported",
+      "reason": "25.33 [7], signis repente sublatis"
+    },
+    {
+      "beat": "geld-abmarsch",
+      "n": 3,
+      "text": "Bleibt doch!, bitten die Römer.",
+      "verdict": "supported",
+      "reason": "25.33 [7], begged them to stay"
+    },
+    {
+      "beat": "geld-abmarsch",
+      "n": 4,
+      "text": "Warum geht ihr?",
+      "verdict": "supported",
+      "reason": "25.33 [7], asked the reason"
+    },
+    {
+      "beat": "geld-abmarsch",
+      "n": 5,
+      "text": "Bei uns zu Hause ist Krieg, sagen sie.",
+      "verdict": "supported",
+      "reason": "25.33 [7], a war at home"
+    },
+    {
+      "beat": "geld-abmarsch",
+      "n": 6,
+      "text": "Gnaeus kann sie nicht halten.",
+      "verdict": "supported",
+      "reason": "25.33 [8]"
+    },
+    {
+      "beat": "geld-abmarsch",
+      "n": 7,
+      "text": "Und ohne sie ist er zu schwach.",
+      "verdict": "supported",
+      "reason": "25.33 [8]"
+    },
+    {
+      "beat": "geld-abmarsch",
+      "n": 8,
+      "text": "Er muss zurück.",
+      "verdict": "supported",
+      "reason": "25.33 [9]"
+    },
+    {
+      "beat": "publius-reiter",
+      "n": 1,
+      "text": "In denselben Tagen sitzt Publius in seinem Lager und kommt kaum noch heraus.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [1], [6]"
+    },
+    {
+      "beat": "publius-reiter",
+      "n": 2,
+      "text": "Wer Holz holt, wird überfallen.",
+      "verdict": "supported",
+      "reason": "25.34 [4]"
+    },
+    {
+      "beat": "publius-reiter",
+      "n": 3,
+      "text": "Tag und Nacht sind Reiter am Wall.",
+      "verdict": "supported",
+      "reason": "25.34 [3]-[5]"
+    },
+    {
+      "beat": "publius-reiter",
+      "n": 4,
+      "text": "Oft reiten sie mitten in die Wachposten hinein.",
+      "verdict": "supported",
+      "reason": "25.34 [4], often into the midst of the outposts"
+    },
+    {
+      "beat": "publius-reiter",
+      "n": 5,
+      "text": "Ihr Anführer ist Masinissa.",
+      "verdict": "supported",
+      "reason": "25.34 [2]-[3]"
+    },
+    {
+      "beat": "publius-mitternacht",
+      "n": 1,
+      "text": "Dann hört Publius: Ein gewisser Indibilis ist unterwegs zu den Karthagern, mit siebentausendfünfhundert Kriegern.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [6], Indibilis with 7,500"
+    },
+    {
+      "beat": "publius-mitternacht",
+      "n": 2,
+      "text": "Wenn der auch noch kommt, sitzt er ganz fest.",
+      "verdict": "supported",
+      "reason": "25.34 [6], a tighter siege if he joined them"
+    },
+    {
+      "beat": "publius-mitternacht",
+      "n": 3,
+      "text": "Publius ist ein vorsichtiger Mann.",
+      "verdict": "supported",
+      "reason": "25.34 [7], cautus et providens"
+    },
+    {
+      "beat": "publius-mitternacht",
+      "n": 4,
+      "text": "Aber jetzt wagt er alles.",
+      "verdict": "supported",
+      "reason": "25.34 [7], temerarium consilium"
+    },
+    {
+      "beat": "publius-mitternacht",
+      "n": 5,
+      "text": "Um Mitternacht zieht er hinaus, den Kriegern entgegen.",
+      "verdict": "supported",
+      "reason": "25.34 [7]-[8], at midnight to meet him"
+    },
+    {
+      "beat": "publius-kampf",
+      "n": 1,
+      "text": "Sie stoßen aufeinander, und die Römer sind im Vorteil.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [8]-[9], superior Romanus"
+    },
+    {
+      "beat": "publius-kampf",
+      "n": 2,
+      "text": "Plötzlich tauchen links und rechts Masinissas Reiter auf.",
+      "verdict": "supported",
+      "reason": "25.34 [9], Numidians on both flanks"
+    },
+    {
+      "beat": "publius-kampf",
+      "n": 3,
+      "text": "Und dann kommen von hinten auch noch die Karthager.",
+      "verdict": "supported",
+      "reason": "25.34 [10], the Carthaginian generals from behind"
+    },
+    {
+      "beat": "publius-tod",
+      "n": 1,
+      "text": "Publius reitet dahin, wo es am schlimmsten ist.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [11], where the need was greatest"
+    },
+    {
+      "beat": "publius-tod",
+      "n": 2,
+      "text": "Er feuert seine Männer an.",
+      "verdict": "supported",
+      "reason": "25.34 [11], hortantique"
+    },
+    {
+      "beat": "publius-tod",
+      "n": 3,
+      "text": "Eine Lanze trifft ihn in die rechte Seite.",
+      "verdict": "supported",
+      "reason": "25.34 [11], right side, lance"
+    },
+    {
+      "beat": "publius-tod",
+      "n": 4,
+      "text": "Er rutscht vom Pferd.",
+      "verdict": "supported",
+      "reason": "25.34 [11], from his horse"
+    },
+    {
+      "beat": "publius-tod",
+      "n": 5,
+      "text": "Der Feldherr ist tot!, brüllen die Feinde über das ganze Feld.",
+      "verdict": "supported",
+      "reason": "25.34 [11], cry through the whole line"
+    },
+    {
+      "beat": "publius-tod",
+      "n": 6,
+      "text": "Jetzt fliehen die Römer.",
+      "verdict": "supported",
+      "reason": "25.34 [13]"
+    },
+    {
+      "beat": "publius-tod",
+      "n": 7,
+      "text": "Wäre es nicht Nacht geworden, dann wäre keiner davongekommen.",
+      "verdict": "supported",
+      "reason": "25.34 [14], none would have survived but for the night"
+    },
+    {
+      "beat": "publius-ticinus",
+      "n": 1,
+      "text": "So stirbt der Konsul von der Rhone.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [11], Polybius 3.49, look back"
+    },
+    {
+      "beat": "publius-ticinus",
+      "n": 2,
+      "text": "Damals am Po hat ihn sein Sohn gerettet, erzählt man.",
+      "verdict": "supported",
+      "reason": "Polybius 10.3, near the Padus, told by Laelius"
+    },
+    {
+      "beat": "publius-ticinus",
+      "n": 3,
+      "text": "Diesmal nicht.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [11], he falls and no rescue is told"
+    },
+    {
+      "beat": "stille-lager",
+      "n": 1,
+      "text": "In Gnaeus' Lager weiß man davon nichts.",
+      "verdict": "supported",
+      "reason": "Livy 25.35 [3], no news yet"
+    },
+    {
+      "beat": "stille-lager",
+      "n": 2,
+      "text": "Aber es ist seltsam still.",
+      "verdict": "supported",
+      "reason": "25.35 [3], maestum silentium"
+    },
+    {
+      "beat": "stille-lager",
+      "n": 3,
+      "text": "Man ahnt etwas, und man spricht nicht darüber.",
+      "verdict": "supported",
+      "reason": "25.35 [3], tacita divinatio"
+    },
+    {
+      "beat": "stille-rechnung",
+      "n": 1,
+      "text": "Dann stehen drüben auf einmal drei Heere statt einem.",
+      "verdict": "supported",
+      "reason": "Livy 25.35 [2]-[5], 25.36 [4], 25.32 [3]-[5]"
+    },
+    {
+      "beat": "stille-rechnung",
+      "n": 2,
+      "text": "Gegen zwei davon ist doch Publius gezogen!",
+      "verdict": "supported",
+      "reason": "25.32 [7]"
+    },
+    {
+      "beat": "stille-rechnung",
+      "n": 3,
+      "text": "Gnaeus rechnet nach.",
+      "verdict": "supported",
+      "reason": "25.35 [4]"
+    },
+    {
+      "beat": "stille-rechnung",
+      "n": 4,
+      "text": "Warum hat mein Bruder sie nicht aufgehalten?",
+      "verdict": "supported",
+      "reason": "25.35 [6]"
+    },
+    {
+      "beat": "stille-rechnung",
+      "n": 5,
+      "text": "Warum ist er ihnen nicht gefolgt?",
+      "verdict": "supported",
+      "reason": "25.35 [6]"
+    },
+    {
+      "beat": "stille-rechnung",
+      "n": 6,
+      "text": "Es gibt eigentlich nur eine Antwort.",
+      "verdict": "supported",
+      "reason": "25.35 [5]"
+    },
+    {
+      "beat": "stille-flucht",
+      "n": 1,
+      "text": "In einer Nacht zieht Gnaeus mit seinem Heer davon.",
+      "verdict": "supported",
+      "reason": "Livy 25.35 [7]"
+    },
+    {
+      "beat": "stille-flucht",
+      "n": 2,
+      "text": "Am Morgen merken es die Feinde.",
+      "verdict": "supported",
+      "reason": "25.35 [8]"
+    },
+    {
+      "beat": "stille-flucht",
+      "n": 3,
+      "text": "Bevor es wieder Nacht wird, sind ihre Reiter da.",
+      "verdict": "supported",
+      "reason": "25.35 [8], before night the Numidians"
+    },
+    {
+      "beat": "stille-flucht",
+      "n": 4,
+      "text": "Sie greifen von hinten an und von der Seite.",
+      "verdict": "supported",
+      "reason": "25.35 [8], from behind and on the flanks"
+    },
+    {
+      "beat": "stille-flucht",
+      "n": 5,
+      "text": "Immer wieder muss das Heer stehen bleiben und sich wehren.",
+      "verdict": "supported",
+      "reason": "25.35 [8], 25.36 [1]"
+    },
+    {
+      "beat": "ende-huegel",
+      "n": 1,
+      "text": "So kommen sie auf den kahlen Hügel.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [2], [5]"
+    },
+    {
+      "beat": "ende-huegel",
+      "n": 2,
+      "text": "Kein Strauch, kein Graben.",
+      "verdict": "supported",
+      "reason": "25.36 [5]"
+    },
+    {
+      "beat": "ende-huegel",
+      "n": 3,
+      "text": "Drei Heere kommen auf sie zu.",
+      "verdict": "supported",
+      "reason": "25.36 [4], three generals with three armies"
+    },
+    {
+      "beat": "ende-huegel",
+      "n": 4,
+      "text": "Und oben stapeln Männer Sättel.",
+      "verdict": "supported",
+      "reason": "25.36 [7]"
+    },
+    {
+      "beat": "ende-staunen",
+      "n": 1,
+      "text": "Die Feinde steigen herauf und bleiben stehen.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [8]"
+    },
+    {
+      "beat": "ende-staunen",
+      "n": 2,
+      "text": "Was ist das denn?",
+      "verdict": "supported",
+      "reason": "25.36 [8], as if by a wonder"
+    },
+    {
+      "beat": "ende-staunen",
+      "n": 3,
+      "text": "Ihre Anführer brüllen: Worauf wartet ihr?",
+      "verdict": "supported",
+      "reason": "25.36 [9], quid starent"
+    },
+    {
+      "beat": "ende-staunen",
+      "n": 4,
+      "text": "Damit hält man nicht einmal Kinder auf!",
+      "verdict": "supported",
+      "reason": "25.36 [9], hardly enough to delay women or children"
+    },
+    {
+      "beat": "ende-stangen",
+      "n": 1,
+      "text": "Aber so leicht ist es nicht.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [10]"
+    },
+    {
+      "beat": "ende-stangen",
+      "n": 2,
+      "text": "Die Sättel liegen dicht an dicht, mit Gepäck darüber.",
+      "verdict": "supported",
+      "reason": "25.36 [10], packed tight, buried under baggage"
+    },
+    {
+      "beat": "ende-stangen",
+      "n": 3,
+      "text": "Sie müssen die Mauer mit Stangen auseinanderschieben.",
+      "verdict": "supported",
+      "reason": "25.36 [11], trudibus"
+    },
+    {
+      "beat": "ende-stangen",
+      "n": 4,
+      "text": "Eine Lücke.",
+      "verdict": "supported",
+      "reason": "25.36 [11]"
+    },
+    {
+      "beat": "ende-stangen",
+      "n": 5,
+      "text": "Noch eine.",
+      "verdict": "supported",
+      "reason": "25.36 [11], in several places"
+    },
+    {
+      "beat": "ende-stangen",
+      "n": 6,
+      "text": "Dann sind sie überall.",
+      "verdict": "supported",
+      "reason": "25.36 [11], taken on every side"
+    },
+    {
+      "beat": "ende-turm",
+      "n": 1,
+      "text": "Manche sagen, Gnaeus ist gleich dort gefallen.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [13], on the hill in the first attack"
+    },
+    {
+      "beat": "ende-turm",
+      "n": 2,
+      "text": "Andere sagen, er hat sich mit wenigen Männern in einen Turm gerettet.",
+      "verdict": "supported",
+      "reason": "25.36 [13], to a tower near the camp"
+    },
+    {
+      "beat": "ende-turm",
+      "n": 3,
+      "text": "Die Tür war nicht aufzubrechen.",
+      "verdict": "supported",
+      "reason": "25.36 [13], doors could not be forced"
+    },
+    {
+      "beat": "ende-turm",
+      "n": 4,
+      "text": "Also haben die Feinde Feuer gelegt.",
+      "verdict": "supported",
+      "reason": "25.36 [13], surrounded with fire"
+    },
+    {
+      "beat": "ende-tage",
+      "n": 1,
+      "text": "Am neunundzwanzigsten Tag nach dem Tod seines Bruders ist auch Gnaeus tot.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [14], on the twenty-ninth day after his brother's death"
+    },
+    {
+      "beat": "trauer-spanien",
+      "n": 1,
+      "text": "In ganz Spanien trauern die Menschen um die beiden Römer.",
+      "verdict": "supported",
+      "reason": "Livy 25.36 [14], [16]"
+    },
+    {
+      "beat": "trauer-spanien",
+      "n": 2,
+      "text": "Am meisten um Gnaeus, denn der war als Erster da.",
+      "verdict": "supported",
+      "reason": "25.36 [16], Gnaeum magis"
+    },
+    {
+      "beat": "trauer-spanien",
+      "n": 3,
+      "text": "Er war gerecht zu ihnen, schreibt Livius.",
+      "verdict": "supported",
+      "reason": "25.36 [16], specimen iustitiae"
+    },
+    {
+      "beat": "trauer-antwort",
+      "n": 1,
+      "text": "Wozu also das Ganze?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "trauer-antwort",
+      "n": 2,
+      "text": "Jahrelang haben zwei Brüder in Spanien gekämpft, und aus Spanien kam kein zweites Heer nach Italien.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p253, Hoyos c11.4, no second invasion"
+    },
+    {
+      "beat": "trauer-antwort",
+      "n": 3,
+      "text": "Rom hat das ziemlich wenig gekostet, sagt der Historiker Adrian Goldsworthy.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p253, relatively little cost"
+    },
+    {
+      "beat": "trauer-antwort",
+      "n": 4,
+      "text": "Karthago aber hat es viel gekostet.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p253, a disproportionate share of the enemy's means"
+    },
+    {
+      "beat": "trauer-antwort",
+      "n": 5,
+      "text": "Livius setzt den Tod der beiden ins Jahr 212.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p251, Hoyos c11.4"
+    },
+    {
+      "beat": "trauer-antwort",
+      "n": 6,
+      "text": "Heute sagt man eher 211.",
+      "verdict": "supported",
+      "reason": "Goldsworthy p251, Hoyos c11.4"
+    },
+    {
+      "beat": "marcius-wahl",
+      "n": 1,
+      "text": "Was von den beiden Heeren übrig ist, sammelt sich nördlich des Ebro.",
+      "verdict": "supported",
+      "reason": "Livy 25.37 [4]-[5], [16]"
+    },
+    {
+      "beat": "marcius-wahl",
+      "n": 2,
+      "text": "Einen Feldherrn haben sie nicht mehr.",
+      "verdict": "supported",
+      "reason": "25.37 [5], [9]"
+    },
+    {
+      "beat": "marcius-wahl",
+      "n": 3,
+      "text": "Also wählen sie einen, und zwar die Soldaten selbst.",
+      "verdict": "supported",
+      "reason": "25.37 [5]-[6], elected by the soldiers"
+    },
+    {
+      "beat": "marcius-wahl",
+      "n": 4,
+      "text": "Er heißt Marcius, und er ist noch jung.",
+      "verdict": "supported",
+      "reason": "25.37 [2], impiger iuvenis"
+    },
+    {
+      "beat": "marcius-traenen",
+      "n": 1,
+      "text": "Als der Feind kommt, weinen sie.",
+      "verdict": "supported",
+      "reason": "Livy 25.37 [8]-[9], flere omnes"
+    },
+    {
+      "beat": "marcius-traenen",
+      "n": 2,
+      "text": "Manche werfen sich auf den Boden und rufen nach ihren toten Feldherren.",
+      "verdict": "supported",
+      "reason": "25.37 [9], alii strati humi"
+    },
+    {
+      "beat": "marcius-traenen",
+      "n": 3,
+      "text": "Dann hören sie die Trompeten, ganz nah am Wall.",
+      "verdict": "supported",
+      "reason": "25.37 [11]"
+    },
+    {
+      "beat": "marcius-traenen",
+      "n": 4,
+      "text": "Und auf einmal werden sie wütend.",
+      "verdict": "supported",
+      "reason": "25.37 [11], in iram luctu"
+    },
+    {
+      "beat": "marcius-traenen",
+      "n": 5,
+      "text": "Sie rennen aus den Toren, und der Feind läuft davon.",
+      "verdict": "supported",
+      "reason": "25.37 [11], [13], terga vertunt"
+    },
+    {
+      "beat": "marcius-flamme",
+      "n": 1,
+      "text": "Über Marcius erzählt man sich später Wunder.",
+      "verdict": "supported",
+      "reason": "Livy 25.39 [16], miracula addunt"
+    },
+    {
+      "beat": "marcius-flamme",
+      "n": 2,
+      "text": "Beim Reden soll ihm eine Flamme aus dem Kopf geschlagen sein, und er hat es nicht gemerkt.",
+      "verdict": "supported",
+      "reason": "25.39 [16], a flame from his head without his feeling it"
+    },
+    {
+      "beat": "marcius-flamme",
+      "n": 3,
+      "text": "Seine großen Siege sind wohl erfunden, meint der Historiker Dexter Hoyos.",
+      "verdict": "supported",
+      "reason": "Hoyos c11.4, the victories in the pursuit"
+    },
+    {
+      "beat": "marcius-flamme",
+      "n": 4,
+      "text": "Aber eins stimmt.",
+      "verdict": "supported",
+      "reason": "transition"
+    },
+    {
+      "beat": "marcius-flamme",
+      "n": 5,
+      "text": "Von dort oben bekommt Karthago die Römer nicht mehr weg.",
+      "verdict": "supported",
+      "reason": "Hoyos c11.4, not dislodged from beyond the Ebro"
+    },
+    {
+      "beat": "marcius-flamme",
+      "n": 6,
+      "text": "Auch deshalb, weil die Sieger sich streiten und jeder seiner eigenen Wege geht.",
+      "verdict": "supported",
+      "reason": "Hoyos c11.4, the quarrel as one of two reasons"
+    },
+    {
+      "beat": "marcius-sohn",
+      "n": 1,
+      "text": "Und der junge Scipio, der nach Cannae das Schwert gezogen hat?",
+      "verdict": "supported",
+      "reason": "question, Livy 22.53 [6]-[9], Goldsworthy p270"
+    },
+    {
+      "beat": "marcius-sohn",
+      "n": 2,
+      "text": "Der hat jetzt keinen Vater mehr und keinen Onkel.",
+      "verdict": "supported",
+      "reason": "Livy 25.34 [11], 25.36 [13]-[14], Goldsworthy p270"
+    },
+    {
+      "beat": "feuer-capua",
+      "n": 1,
+      "text": "Und Hannibal?",
+      "verdict": "supported",
+      "reason": "question"
+    },
+    {
+      "beat": "feuer-capua",
+      "n": 2,
+      "text": "Der steht jetzt vor Capua.",
+      "verdict": "supported",
+      "reason": "Polybius 9.5, 9.4"
+    },
+    {
+      "beat": "feuer-capua",
+      "n": 3,
+      "text": "Er ist gekommen, um die Stadt zu retten.",
+      "verdict": "supported",
+      "reason": "9.4, aims to raise the siege"
+    },
+    {
+      "beat": "feuer-capua",
+      "n": 4,
+      "text": "Aber den Ring der Römer bricht er nicht auf.",
+      "verdict": "supported",
+      "reason": "9.4, not possible by open attack"
+    },
+    {
+      "beat": "feuer-capua",
+      "n": 5,
+      "text": "Am fünften Tag essen seine Männer zu Abend wie immer.",
+      "verdict": "supported",
+      "reason": "9.5, end of the fifth day, supper as usual"
+    },
+    {
+      "beat": "feuer-leer",
+      "n": 1,
+      "text": "Es wird Nacht.",
+      "verdict": "supported",
+      "reason": "Polybius 9.5, end of the day, watch-fires"
+    },
+    {
+      "beat": "feuer-leer",
+      "n": 2,
+      "text": "In Hannibals Lager brennen die Feuer.",
+      "verdict": "supported",
+      "reason": "9.5, fires left burning"
+    },
+    {
+      "beat": "feuer-leer",
+      "n": 3,
+      "text": "Aber an den Feuern sitzt keiner mehr.",
+      "verdict": "supported",
+      "reason": "9.5, the army has started"
+    },
+    {
+      "beat": "feuer-leer",
+      "n": 4,
+      "text": "Hannibal ist mit seinem Heer losgezogen, und die Römer haben nichts gemerkt.",
+      "verdict": "supported",
+      "reason": "9.5, none of the enemy knew"
+    },
+    {
+      "beat": "feuer-leer",
+      "n": 5,
+      "text": "Wohin?",
+      "verdict": "supported",
+      "reason": "question"
+    }
+  ]
+}

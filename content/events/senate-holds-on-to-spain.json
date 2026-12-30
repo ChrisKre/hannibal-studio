@@ -1,0 +1,22 @@
+{
+  "title": "The senate decides to hold on to the war in Spain",
+  "facts": [
+    "polybius-senate-fears-help-from-spain"
+  ],
+  "who": [
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "ebro-sea-battle"
+  ],
+  "before": [
+    "publius-scipio-joins-gnaeus"
+  ]
+}
