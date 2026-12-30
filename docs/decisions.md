@@ -24,6 +24,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - A modern historian's view is told as a guess ("wohl", "vermutlich"); he is named aloud only where the dispute is itself the story. [30 Dec][30g]
 - Ancient writers are named aloud only where they disagree; all sources stand on the page of sources. [29 Dec][29w]
 - **Caesar series: Caesar is witness of his own war.** Places, marches and units are told plainly; motives, blame, praise and the numbers of enemies and dead always with his name. His silences are told, and later writers who agree are no proof. This goes before the rule above in that series. [30 Dec][30e]
+- Caesar series: the battle near Bibracte is shown north-west of Toulon-sur-Arroux, and the film says that the place is presumed. [30 Dec][30bib]
 - Drafts may use facts that are not approved, and invented test content, marked everywhere. A published film may not. [6 Dec][6a] [6 Dec][6f]
 - Events stand above facts and carry who, where and when. An ancient place on today's map is a claim of its own, with how sure it is. [7 Dec][7a]
 - Facts are small files in git; the index for questions is rebuilt from them. [7 Dec][7a] [5 Dec][5a]
@@ -181,6 +182,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 [30h]: decisions/2026-12.md#30-december-2026-1252-all-episodes-are-told-in-the-new-style
 [30blueprint]: decisions/2026-12.md#30-december-2026-1235-map-films-are-told-as-an-investigation
 [30g]: decisions/2026-12.md#30-december-2026-1211-scripts-are-told-after-the-model-of-historymarche
+[30bib]: decisions/2026-12.md#30-december-2026-1429-the-battle-near-bibracte-is-shown-near-toulon-sur-arroux
 [30f]: decisions/2026-12.md#30-december-2026-1120-the-caesar-series-has-22-episodes
 [30d]: decisions/2026-12.md#30-december-2026-1103-the-caesar-series-tells-gaul-and-the-civil-war
 [30c]: decisions/2026-12.md#30-december-2026-1102-the-place-names-episode-is-told-with-road-signs-at-night

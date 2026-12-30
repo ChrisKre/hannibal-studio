@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy thinks that of the four legions Caesar had with him on the morning of the failed attack, two were most likely the newly raised Eleventh and Twelfth",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p218"
+    }
+  ],
+  "status": "compared",
+  "hook": "Half of the legions with Caesar that morning may never have fought a battle",
+  "compared": {
+    "hash": "c88b170fef621f6f3b9f2682442465cf837415bf60f256129a354c2d2d2156c3"
+  }
+}

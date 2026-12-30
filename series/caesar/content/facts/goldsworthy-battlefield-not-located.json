@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy says it has proved impossible to locate the place of this battle, so that nothing certain can be said about its ground",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p220"
+    }
+  ],
+  "status": "compared",
+  "hook": "Caesar describes the slope, but Goldsworthy holds that nobody can point to it",
+  "disputed_by": [
+    "landmark-battlefield-near-toulon"
+  ],
+  "compared": {
+    "hash": "669681e8184fdcddda1b816afdc6384c6d186be03e11499cda075c231ce42fc2"
+  }
+}

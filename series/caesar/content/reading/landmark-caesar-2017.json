@@ -1,0 +1,109 @@
+{
+  "document": "landmark-caesar-2017",
+  "passages": {
+    "p18": {
+      "date": "2026-12-30",
+      "hash": "e9e03302adfbe629b90852a76cb799d91ec877292d7e996014c9b1386e39b4da",
+      "facts": [],
+      "covered": [
+        "caesar-spares-dumnorix",
+        "labienus-takes-the-hill"
+      ],
+      "note": "Caesar 1.20-21 with notes"
+    },
+    "p19": {
+      "date": "2026-12-30",
+      "hash": "8092a7e33b68f5da3ded4e927399c28201c7e9ed170b6deff1e7b2e738909c25",
+      "facts": [
+        "landmark-bibracte-is-mont-beuvray",
+        "landmark-considius-gallic-troops",
+        "landmark-considius-centurion"
+      ],
+      "covered": [
+        "considius-false-report",
+        "two-days-of-bread-left",
+        "helvetii-turn-and-follow"
+      ],
+      "note": "Caesar 1.21-23 with notes"
+    },
+    "p20": {
+      "date": "2026-12-30",
+      "hash": "d3480a8c6034b4b13c13cc26427b66784b8039dbf560a192f3dd8b3947993942",
+      "facts": [
+        "landmark-battlefield-near-toulon",
+        "landmark-finds-on-the-battlefield"
+      ],
+      "covered": [
+        "roman-line-on-the-slope"
+      ],
+      "note": "Caesar 1.24 with notes and Map 1.23. The map is a lead, not a fact. Note 1.24a names Holmes 1911, 624-31 and Veith 1906, 81-84, 508"
+    },
+    "p21": {
+      "date": "2026-12-30",
+      "hash": "50c4b1ea087d3f5939f13ac68de804722bd060c1601b9c9d37ddf7fa5e12e31b",
+      "facts": [],
+      "covered": [],
+      "note": "Figure only: Bibracte"
+    },
+    "p22": {
+      "date": "2026-12-30",
+      "hash": "d8127f2911632afcbb332821fb35078e54263341e47da4d8111942b2c84af691",
+      "facts": [],
+      "covered": [
+        "caesar-sends-the-horses-away",
+        "plutarch-the-horse-for-the-pursuit",
+        "javelins-pin-the-shields",
+        "boii-and-tulingi-in-the-flank"
+      ],
+      "note": "Caesar 1.24-25 with notes"
+    },
+    "p23": {
+      "date": "2026-12-30",
+      "hash": "148b83c83155a780a8e4a744f2e72fcc04e1fffbc0259d23d58dd62660a60e3f",
+      "facts": [],
+      "covered": [],
+      "note": "Diagram 1.25 of the battle: a lead, not a fact"
+    },
+    "p24": {
+      "date": "2026-12-30",
+      "hash": "60901458b68186d1076201e316b7313852dcd85d114839fde9a9dd9b781a9f1f",
+      "facts": [],
+      "covered": [
+        "boii-and-tulingi-in-the-flank",
+        "battle-until-deep-night"
+      ],
+      "note": "Caesar 1.25-26 with notes"
+    },
+    "p25": {
+      "date": "2026-12-30",
+      "hash": "da6198868ba59c9a896957156407a12c8b626fb4a90f601ccd2a8ce5f16a7009",
+      "facts": [
+        "historians-roman-losses-heavy"
+      ],
+      "covered": [
+        "battle-until-deep-night",
+        "survivors-march-through-the-night",
+        "caesar-on-the-night-of-the-wagons",
+        "helvetii-surrender",
+        "six-thousand-flee-by-night"
+      ],
+      "note": "Caesar 1.26-27 with notes"
+    },
+    "p26": {
+      "date": "2026-12-30",
+      "hash": "0a5dd177c7d5a893bf9d246f9fdbc7addda4caf85c797894658a9ee43a720b78",
+      "facts": [
+        "landmark-walser-mercenaries-not-a-people",
+        "landmark-burned-villages-in-the-ground",
+        "landmark-lists-on-wood-or-wax"
+      ],
+      "covered": [
+        "six-thousand-flee-by-night",
+        "sent-home-to-rebuild",
+        "boii-stay-with-the-aedui",
+        "caesar-368000-on-the-lists"
+      ],
+      "note": "Caesar 1.28-29 with notes"
+    }
+  }
+}

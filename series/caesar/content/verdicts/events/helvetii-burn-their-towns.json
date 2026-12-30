@@ -1,8 +1,8 @@
 {
   "event": "helvetii-burn-their-towns",
-  "hash": "924f34e6fd4fa046fc45c1e4f1f829b9884cfa1706a849ab17a79812777828fd",
+  "hash": "9c5629be18e2f474e76f3d6094928fcfd2f5bd123e5072aaf9bc65639852a47a",
   "verdict": "supported",
-  "reason": "1.5 [2]-[3] tells the burning and, in the same step, the Boii joining as allies (not that the Boii burned anything). The year 58 is marked as guessed and fits the gathering day in 1.6.",
+  "reason": "Latin 1.5 [2] says the Helvetii set fire to all their towns (\"oppida sua omnia ... incendunt\"), and page 26 confirms they had burned them. The year 58 BC is marked as guessed; 1.6 [3] sets the muster on the Rhone for 28 March in the consulship of Piso and Gabinius once preparations were complete, and nothing in the passages contradicts that year for the burning.",
   "by": "fact-verifier",
   "date": "2026-12-30"
 }

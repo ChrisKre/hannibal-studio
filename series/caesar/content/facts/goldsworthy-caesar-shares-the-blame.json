@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says Caesar put the blame for the failed attack on Considius, which was not wholly unreasonable, but that Caesar himself had given the orders, had halted the main force on a false report and had taken very long to check it, while the two legions with Labienus were left exposed",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-caesar-2006-p219"
+    }
+  ],
+  "status": "compared",
+  "hook": "Caesar’s book blames one man for the lost morning; a historian also blames Caesar",
+  "compared": {
+    "hash": "91538c7bf943c9bb96801b04a84fb9550e46183b0b88221224035883618ff681"
+  }
+}
