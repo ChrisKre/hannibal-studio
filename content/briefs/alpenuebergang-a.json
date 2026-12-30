@@ -816,8 +816,7 @@
         ]
       },
       "effects": [
-        "Weather: clear, moonlight",
-        "Cannot be drawn yet: light that comes from the camp fires and shines on men and slope (light workshop)"
+        "Weather: clear, moonlight"
       ],
       "words": [],
       "sound": "Fires crackling, steps on stone",
@@ -923,8 +922,7 @@
       },
       "effects": [
         "Weather: clear, a little mist in the valley (assumed, for the depth)",
-        "Cannot be drawn yet: pack animals: a column shows men only (#600)",
-        "Cannot be drawn yet: mist"
+        "Cannot be drawn yet: pack animals: a column shows men only (#600)"
       ],
       "words": [],
       "sources": [
@@ -2311,8 +2309,7 @@
         "why": "No source gives the hour; day claims nothing."
       },
       "effects": [
-        "Weather: clouds, first snowflakes high up (assumed)",
-        "Cannot be drawn yet: falling snow"
+        "Weather: clouds, first snowflakes high up (assumed)"
       ],
       "words": [],
       "sources": [
@@ -2404,7 +2401,6 @@
       },
       "effects": [
         "Weather: clear and cold, snow on the peaks around, none on the pass",
-        "Cannot be drawn yet: snow close up: a scene that asks for it does not open",
         "Cannot be drawn yet: horses without riders"
       ],
       "words": [
@@ -2490,8 +2486,7 @@
       },
       "effects": [
         "Weather: snowfall on the heights, wind",
-        "Cannot be drawn yet: snow that grows downwards",
-        "Cannot be drawn yet: falling snow"
+        "Cannot be drawn yet: snow that grows downwards"
       ],
       "words": [
         "Date plate: 'Anfang November?'"
@@ -2891,9 +2886,7 @@
       },
       "effects": [
         "Weather: overcast, snow on the ground, light snowfall",
-        "Cannot be drawn yet: snow close up",
         "Cannot be drawn yet: men and animals that fall beside a path",
-        "Cannot be drawn yet: falling snow",
         "Cannot be drawn yet: no trees above the tree line: the invented woods grow up to 2,500 m (the stage file can keep places open)"
       ],
       "words": [],
