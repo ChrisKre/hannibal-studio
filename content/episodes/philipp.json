@@ -2,6 +2,7 @@
   "number": 12,
   "title": "Ein König im Osten",
   "status": "draft",
+  "opens": { "look": [845756, 154971], "width_km": 520 },
   "script": "philipp-b",
   "span": {
     "from": "215",
