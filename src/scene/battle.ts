@@ -66,7 +66,7 @@ export type BattleStep = StepOf &
     | { /** The last ranks turn round and become a unit of their own, to fight behind the first. */ do: "split"; ranks: number; as: string[] }
     | { /** Gives ground (or gains it, below 0) by this many blocks until then; whoever fights it follows. */ do: "give"; lengths: number; until: string }
     | { /** So many blocks of these units fall, one here, one there, until then. */ do: "lose"; blocks: number; until: string; /** Where along the front they fall most, -1 left end to 1 right end. */ spot?: number }
-    | { /** Breaks: each block runs for itself, along the way whose first place is nearest. */ do: "flee"; ways: Pair[][]; /** The end that breaks first. */ spot?: number }
+    | { /** Breaks: each block runs for itself, along the way whose first place is nearest. */ do: "flee"; ways: Pair[][]; /** The end that breaks first. */ spot?: number; /** How much faster than usual they run, 1 to 1.6. */ haste?: number }
     | { /** Steps ashore from the marks of these groups, one block after the other from each, and forms up at `form`. */ do: "land"; from: string[]; form: Pair[]; facing?: number }
   );
 export type Side = "left" | "right" | "rear";
@@ -150,10 +150,11 @@ export function checkBattles(list: readonly Battle[], groups: readonly Group[], 
         at({ route: s.route });
         if (s.units.length > 1) throw new Error(`${what}: along the route one unit marches at a time; give each a step of its own`);
       }
-      const chosen = ["side", "spot", "bends", "crowd"].find((k) => k in s);
+      const chosen = ["side", "spot", "bends", "crowd", "haste"].find((k) => k in s);
       if (chosen && b.version === undefined) throw new Error(`${what}: "${chosen}" needs a battle with a version`);
       if (s.do === "march" && s.bends !== undefined && (!BENDS.includes(s.bends) || !s.to || s.column)) throw new Error(`${what}: units that march to places (to), not in a column, take the bends in one of these ways: ${BENDS.join(", ")}`);
       if (s.do === "attack" && s.side !== undefined && !["left", "right", "rear"].includes(s.side)) throw new Error(`${what}: a side is left, right or rear; without one it goes at the front`);
+      if (s.do === "flee" && s.haste !== undefined && !(s.haste >= 1 && s.haste <= 1.6)) throw new Error(`${what}: "haste" goes from 1 to 1.6`);
       if (s.do === "flee" && !s.ways?.every((w) => w.length)) throw new Error(`${what}: say which ways lead out (ways)`);
       if (s.do === "attack") {
         if (!s.on?.length) throw new Error(`${what}: name its foes (on)`);
@@ -261,6 +262,8 @@ interface Unit {
   settle?: (Follow & { t: number }) | undefined;
   /** Since when it stands crowded, without rows. */
   crowd?: number | undefined;
+  /** How much faster than usual it flees. */
+  haste?: number;
   /** It keeps its front whatever way it goes. */
   keeps?: boolean;
   id: string;
@@ -819,7 +822,7 @@ export function workOut(s: Scene, b: Battle, stop = Infinity, runs: Runs = []): 
       deaths.sort((p, r) => p.t - r.t);
     } else if (q.do === "flee") {
       for (const u of us) {
-        [u.broke, u.on, u.path, u.give] = [t, null, [], []];
+        [u.broke, u.on, u.path, u.give, u.haste] = [t, null, [], [], q.haste ?? 1];
         for (const m of u.files.flat()) {
           if (m.died < Infinity) continue;
           const ways = q.ways.map((w) => w.map(here));
@@ -1096,7 +1099,7 @@ export function workOut(s: Scene, b: Battle, stop = Infinity, runs: Runs = []): 
             let to = m.way[m.leg]!;
             if (Math.hypot(to[0] - m.x, to[1] - m.y) < 1.5 * L && m.leg < m.way.length - 1) to = m.way[++m.leg]!;
             [tx, ty] = to;
-            most = pace.flee * (0.85 + 0.3 * R(m.id, 13));
+            most = (u.haste ?? 1) * pace.flee * (0.85 + 0.3 * R(m.id, 13));
           }
           const [ex, ey] = [tx - m.x, ty - m.y];
           const e = Math.hypot(ex, ey);

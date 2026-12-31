@@ -81,9 +81,10 @@ const G = ["g1", "g2", "g3"];
 /** Where they stand again when it is over, and the battle gives them back to their groups: their line on the far bank, at 5 km. */
 const again = (of: string): Pair => local(ahead(home[of]!.mid, home[of]!.looks, home[of]!.deep));
 /** The landed ones go a little inland first and turn there: turning at the edge would swing their rear ranks through the water. */
-const close = (id: string, of: string, i: number) => ({ at: `uebergang-flucht +${((id[0] === "v" ? 3 : 7) + 0.1 * i).toFixed(1)}`, units: [id], do: "march", to: [...(id[0] === "v" ? [local(ahead(home[of]!.mid, home[of]!.looks, -330))] : []), again(of)], facing: r(home[of]!.looks) - 129, bends: "each" });
+const close = (id: string, of: string, i: number) => ({ at: `uebergang-flucht +${((id[0] === "v" ? 6 : 8.5) + 0.1 * i).toFixed(1)}`, units: [id], do: "march", to: [...(id[0] === "v" ? [local(ahead(home[of]!.mid, home[of]!.looks, -330))] : []), again(of)], facing: r(home[of]!.looks) - 129, bends: "each" });
 const battle = {
-  ...sketch.battles[0], from: "uebergang-boote +0.5", until: "uebergang-lager +0.3", facts: ["gauls-caught-from-behind", "shouting-on-both-banks"], assume: why,
+  ...sketch.battles[0], from: "uebergang-boote +0.5", until: "uebergang-lager +0.3", facts: ["gauls-caught-from-behind", "shouting-on-both-banks"],
+  assume: `${why} That the Volcae break out through the middle of Hanno's men and run south in one stream is a guess too; Livy 21.28 only says they forced a way where it seemed open and scattered to their villages.`,
   units: [...front, ...bodies, ...hannos, ...landed],
   steps: [
     { at: "uebergang-boote +1", units: ["h1", "h2", "h3"], do: "march", to: [local(NEAR[1]!)], facing: 127 },
@@ -96,12 +97,18 @@ const battle = {
     { at: "uebergang-kampf +9", units: G, do: "march", to: [[0, 430]], facing: 180, bends: "front" },
     crowd("uebergang-kampf +10.3", ["t1", "t2", "t3"], [[-700, 700]], { bends: "front" }),
     { ...sketch.battles[0].steps[0] },
+    // The ring breaks in its middle.
+    { at: "uebergang-kampf +38.4", units: ["h1", "h2"], do: "march", to: [[-440, 760]], facing: 180, bends: "front", pace: "charge" },
+    { at: "uebergang-kampf +38.5", units: ["h3"], do: "march", to: [[470, 760]], facing: 180, bends: "front", pace: "charge" },
     // The victors close up again.
     ...[1, 2, 3].map((k, i) => close(`v${k}`, `vorn-${k}`, i)), ...[1, 2, 3].map((k, i) => close(`h${k}`, `hanno-${k}`, i + 3)),
   ],
-  // One way out, between Hanno's men and the landed ones, towards their villages.
-  ends: [{ units: [...G, "t1", "t2", "t3", "gr"], at: "uebergang-flucht +1.22", how: "flee", ways: [[[620, 560], [900, 1500], [700, 3600]]] }],
-  losses: { g1: 9, g2: 8, g3: 8, v1: 0, v2: 0, v3: 0, h1: 0, h2: 0, h3: 0 },
+  // One way out: they push Hanno's units apart in the middle and pour through, down the track and out of the picture towards their villages.
+  ends: [
+    { units: [...G, "gr"], at: "uebergang-kampf +39.9", how: "flee", haste: 1.6, ways: [[[60, 830], [120, 1250], [420, 1900], [800, 2900]]] },
+    { units: ["t1", "t2", "t3"], at: "uebergang-kampf +40.4", how: "flee", haste: 1.6, ways: [[[-420, 1250], [250, 1700], [800, 2900]]] },
+  ],
+  losses: { g1: 5, g2: 5, g3: 4, v1: 0, v2: 0, v3: 0, h1: 0, h2: 0, h3: 0 },
 };
 
 // ---- Who stands where, before and after ------------------------------------------------------------------------------------
@@ -115,7 +122,7 @@ const hanno = SIDES.map((k, i) => ({
   id: `hanno-${i + 1}`, element: "counter.foot", side: "carthage", count: 1, blocks: 3, ranks: 1, basis: "invented", for: "hanno", facts: sure,
   note: `Hanno's men, the back row of h-front-${k}. No source says how many they were: a guess of the studio (#977).`,
   banks: [left("right", sure), left("crossing", ["hanno-crosses-at-an-island"], "umweg-insel +13"), left("left", ["hanno-crosses-at-an-island"], "umweg-geteilt")],
-  ...(i === 1 ? { swims: true } : {}), // The Spaniards swim, the others go on rafts.
+  over: i === 1 ? "swims" : "rafts", // The Spaniards swim, the others go on rafts.
   stands: [{ from: back, to: "uebergang-lager +6", in: "others", why: "They close up behind the men who landed." }],
   keys: [
     { at: START, seconds: 0, points: [at(wide[`hanno-${i + 1}`]!.mid)], facing: r(wide[`hanno-${i + 1}`]!.looks), alpha: 1 },
@@ -124,9 +131,7 @@ const hanno = SIDES.map((k, i) => ({
   ],
 }));
 /** At the island: where Hanno's units wait on the near bank and rest on the far one. */
-const ISLAND: Record<string, Pair[]> = { wait: [[7350, 13500], [7350, 12450], [7050, 11500]], rest: [[8800, 13500], [8850, 12450], [8750, 11500]],
-  // Two rafts for each of the two units that do not swim.
-  edge: [[8010, 13850], [8010, 13150], [8020, 11800], [8000, 11150]] };
+const ISLAND: Record<string, Pair[]> = { wait: [[7760, 13400], [7820, 12700], [7620, 12000]], rest: [[8300, 13380], [8350, 12700], [8320, 12000]] };
 const go = (g: string, id: string, from: string, to: string, start: Pair, via: Pair[], more: object = {}) => ({ id: `${g}-${id}`, do: "march", group: g, from, to, start, via, assume: why, facts: sure, ...more });
 const plus = (cue: string, s: number) => cue.replace(/[+-][\d.]+$/, (n) => (Number(n) + s < 0 ? "-" : "+") + Math.abs(Number(n) + s).toFixed(2));
 const ways = hanno.flatMap(({ id, keys }, i) => {
@@ -135,17 +140,13 @@ const ways = hanno.flatMap(({ id, keys }, i) => {
   return [
     // By night out of the back rows, one unit after the other, up the river and out of the picture.
     go(id, "geht", plus("falle-hanno +5.4", late), plus("falle-hanno +26.4", late), s, [ahead(s, wide["h-front-mitte"]!.looks, -700), [-9900, -10300], [-10700, -7600], [-10500, -6300], [-10100, -4800]], { vanish: { at: plus("falle-hanno +25.6", late), seconds: 0.8 } }),
-    go(id, "hinauf", plus("umweg-insel +2", 0.9 * late), plus("umweg-insel +8.6", 0.9 * late), [-10100, -5200], [[-10000, -2200], [-9500, -1400]], { fade: 0.6, vanish: { at: plus("umweg-insel +7.6", 0.9 * late), seconds: 1 } }),
-    go(id, "zur-insel", plus("umweg-insel +8.7", late), plus("umweg-insel +12.4", late), at([ISLAND.wait[i]![0] - 2300, ISLAND.wait[i]![1] - 1500]), [ISLAND.wait[i]!], { fade: 1, facts: ["hanno-crosses-at-an-island"] }),
-    { ...go(id, "setzt-ueber", plus("umweg-insel +13.6", late), plus("umweg-insel +19.8", late), ISLAND.wait[i]!, [ISLAND.wait[i]!, ISLAND.rest[i]!]), do: "cross", facts: ["hanno-crosses-at-an-island"], how: "On rafts, and the Spaniards swimming on skins and shields.", vanish: { at: "umweg-geteilt +0.5", seconds: 1.5 } },
+    go(id, "hinauf", plus("umweg-insel +2", 0.9 * i), plus("umweg-insel +8.7", 1.1 * i), [-10100, -5200], [[-10000, -2200], [-9500, -1400]], { fade: 0.6, vanish: { at: plus("umweg-insel +7.4", 0.75 * i), seconds: 1 } }),
+    go(id, "zur-insel", plus("umweg-insel +8.8", 1.2 * i), plus("umweg-insel +12.6", 1.2 * i), at([ISLAND.wait[i]![0] - 700, ISLAND.wait[i]![1] - 500]), [ISLAND.wait[i]!], { fade: 1, facts: ["hanno-crosses-at-an-island"] }),
+    { ...go(id, "setzt-ueber", plus("umweg-insel +12.9", 1.2 * i), plus("umweg-insel +18.7", 1.2 * i), ISLAND.wait[i]!, [ISLAND.wait[i]!, ISLAND.rest[i]!]), do: "cross", facts: ["hanno-crosses-at-an-island"], how: "On rafts, and the Spaniards swimming on skins and shields.", vanish: { at: "umweg-geteilt +0.5", seconds: 1.5 } },
     // The fifth night, down the far bank, east of the wood; on the way down of the camera he halts outside its picture.
     go(id, "kommt", "uebergang-rauch +0.3", "uebergang-rauch +10.5", at([HID[i]![0] + 900, HID[i]![1] + 2700]), [at([HID[i]![0] + 300, HID[i]![1] + 1400]), HID[i]!], { facts: ["crossing-on-the-fifth-night"], fade: 1.2 }),
   ];
 });
-/** The two rafts wait on the near bank and carry the first and the last unit over. */
-const rafts = [
-  { id: "floesse-da", do: "hold", group: "floesse-insel", from: "umweg-insel +12.4", at: { points: ISLAND.edge }, facing: 90, fade: 1, vanish: { at: "umweg-insel +23.77", seconds: 1 }, assume: why, facts: ["hanno-crosses-at-an-island"] },
-];
 const vorn = SIDES.map((k, i) => ({
   id: `vorn-${i + 1}`, element: "counter.foot", side: "carthage", count: 1, blocks: 9, basis: "invented", for: "carthaginian-army", facts: ["gauls-caught-from-behind"],
   note: "The first men over the river: those of the front, and the late ones who filled its rows. How many is a guess.",
@@ -167,8 +168,9 @@ const own = [
   across(group("stab")),
 ];
 const names = new Set(own.map((g) => g.id));
-const out = /^(gallier|hanno|hanno-zug|vorn|v-lauf-.|v-reiter-flieht|d-.*)$/;
-const kept = sketch.groups.filter((g: Any) => !names.has(g.id) && !out.test(g.id)).map((g: Any) => (g.id === "elefanten" ? { ...g, size: 3 } : g.id === "floesse-insel" ? { ...g, count: 4, size: 0.8, stands: [{ from: "umweg-insel +11", to: "umweg-geteilt", in: "others", why: "The rafts lie side by side." }] } : g));
+const out = /^(gallier|hanno|hanno-zug|vorn|v-lauf-.|v-reiter-flieht|floesse-insel|d-.*)$/;
+const kept = sketch.groups.filter((g: Any) => !names.has(g.id) && !out.test(g.id)).map((g: Any) => (g.id === "elefanten" ? { ...g, size: 3 } : g));
+const near16 = (keys: Any[]) => keys.flatMap((k) => (k.at === "umweg-insel +0.2" ? [k, { at: "umweg-insel +8.5", seconds: 4.5, look: [8300, 12400], width_km: 16 }, { at: "umweg-insel +19", seconds: 4.5, look: k.look, width_km: k.width_km }] : [k]));
 const scene = {
   ...sketch, title: "Trial river (#977)", pictures: undefined, pages: undefined, sounds: undefined,
   groups: [...own, ...kept],
@@ -176,11 +178,12 @@ const scene = {
     { ...FRONTS[0], until: Object.fromEntries([...horse.map((g) => [g.id, over]), ...hanno.map((g, i) => [g.id, plus("falle-hanno +5.4", 1.7 * i)])]) }, FRONTS[1],
     { ...FAR, from: "uebergang-flucht +8" },
   ],
-  intents: [...sketch.intents.filter((i: Any) => !out.test(i.group) && i.group !== "floesse-insel" && !["stab-setzt-ueber", "stab-drueben"].includes(i.id)), ...ways, ...rafts,
+  intents: [...sketch.intents.filter((i: Any) => !out.test(i.group) && i.group !== "floesse-insel" && !["stab-setzt-ueber", "stab-drueben"].includes(i.id)), ...ways,
     cross("h-reiter-nord", at(wide["h-reiter-nord"]!.mid), at(wide["v-reiter"]!.mid)), cross("h-reiter-sued", at(wide["h-reiter-sued"]!.mid), SOUTH), cross("stab", [-8300, -11300], [-4350, -11600])],
   battles: [battle],
   // The way down takes 9.5 seconds instead of 5.6: the fronts close up in it, and faster nobody can follow them (pace check).
-  camera: sketch.camera.map((k: Any) => (k.at === "uebergang-rauch +12.5" ? { ...k, at: "uebergang-rauch +10", seconds: 9.5 }  : k.at === "uebergang-lager +0.3" ? { ...k, seconds: 9.7 } : k)),
+  // At the island one calm move in and one out, 6 seconds at 16 km between them: Studio_Lead's trial; the final points stand in the scene of #975.
+  camera: near16(sketch.camera).map((k: Any) => (k.at === "uebergang-rauch +12.5" ? { ...k, at: "uebergang-rauch +10", seconds: 9.5 }  : k.at === "uebergang-lager +0.3" ? { ...k, seconds: 9.7 } : k)),
   troops: [sketch.troops[0], sketch.troops[1], { at: "uebergang-lager +4", look: "blocks", seconds: 1.8 }],
 };
 writeFileSync(join(root, "content", "scenes", "trial-river.json"), JSON.stringify(scene, null, 1));

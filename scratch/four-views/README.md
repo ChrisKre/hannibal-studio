@@ -32,7 +32,9 @@ The banner of the commander is large on the far view, smaller close up, and stan
 | `river-hand-over.mp4` | The way down to 5 km and the second in which the fight takes over from the fronts, 10 seconds |
 | `river-men-to-blocks.mp4` | The way up after the fight: men turn back into blocks, 10 seconds |
 | `river-03-…` to `river-11-….jpg` | Stills of the river scene, numbered by its steps |
-| `island-16km.jpg` | Hanno's crossing seen from nearer, for comparison with `river-04-island-50km.jpg` |
+| `river-04-island.mp4` | Hanno's men cross on rafts and swimming, from 50 to 16 km, 10 seconds |
+| `river-04-island.jpg` | The same, cut out of one picture and enlarged |
+| `river-10-flight.mp4` | The ring breaks and the Volcae flee, 10 seconds |
 | `standoff-50km-blocks.jpg`, `bank-15km.jpg`, `slope-15km.jpg` | First pass: at 50 km, at the river's edge, on the steepest ground near there |
 | `far-400km-today.jpg`, `far-400km-trial.jpg` | The ground round the army on the far view, today and on trial |
 | `turning-before.jpg`, `turning-after.jpg` | The finished scene `rhone-am-fluss` at 291 s, before and after the repair: its three units at the bank stand up to three degrees otherwise |
@@ -87,12 +89,17 @@ He stands there small from the beginning. A key `{ "at": …, "show": "large", "
 
 - `lines`: `groups` may hold lists, whose groups stand behind each other as rows of one unit. `from`: the units come into the line then. `until`: they leave it then and go by their own keys, for all or by group.
 - a battle's `march` with `crowd: true`: men run without order, each for himself, and press forward where they stand. It needs a battle with a `version`.
-- a group's `swims: true`: its blocks lie low in the water, each with a ring.
+- a group's `over`: how it crosses water. `"rafts"`: each block goes on a raft; `"swims"`: a block comes apart into its swimmers and closes up again on the far bank.
+- `haste` on an end of the battle or a `flee` step, 1 to 1.6: they run faster, to be out of the picture in time. The last ones fade with the fallen.
 - a leader's `stays`: from then on he stands where he stood, while his unit goes.
 - `troops` with `look: "blocks"` and `seconds`: men turn back into blocks, which rise round them.
 - `size` also counts for elephants and rafts.
 
-**What is weak.** At 50 km Hanno's three units and their rafts can be told apart, but the swimmers cannot: the river is six units wide there. At 16 km the crossing can be followed (`island-16km.jpg`), yet a swimming block is still a block. Swimmers need real men at about 3 km, or a small picture of their own. Between his way up to the island and the fifth night Hanno fades out and in; both times he is far from the camera's middle.
+**The island** (`river-04-island.mp4`). At 50 km neither rafts nor swimmers can be recognised: the river is six units wide there. So the camera goes to 16 km for six seconds, one calm move in and one out. That is a trial Studio_Lead agreed to; Chris has not judged it.
+
+**The flight** (`river-10-flight.mp4`). They push Hanno's units apart in the middle and pour through the gap, down towards their villages, for about 14 seconds. Livy 21.28 says that they forced a way through where it seemed most open and scattered to their villages (the fact `gauls-caught-from-behind` holds the second half). **That this place is the middle of Hanno's men, and that they run in one stream to the south, is a guess of the studio;** Livy's "scattered" speaks for several ways.
+
+**What is weak.** After the fight the units stand crooked for about three seconds before they are in line. Between his way up the river and the island, and again until the fifth night, Hanno fades out and in.
 
 ## Make it again
 
