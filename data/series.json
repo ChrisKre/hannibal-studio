@@ -8,6 +8,7 @@
     { "id": "rome", "foot": "block.legion", "men": "legionary", "camp": "square", "sign": "eagle" },
     { "id": "gauls", "foot": "block.gauls", "men": "swordsman", "camp": "palisade", "sign": "crescent" },
     { "id": "macedon", "foot": "block.foot", "men": "spearman", "camp": "palisade", "sign": "crescent" },
+    { "id": "syracuse", "foot": "block.foot", "men": "spearman", "camp": "palisade", "sign": "crescent" },
     { "id": "rebels", "foot": "block.gauls", "men": "swordsman", "camp": "palisade", "sign": "crescent" },
     { "id": "saguntum", "foot": "block.foot", "men": "spearman", "camp": "palisade", "sign": "crescent" }
   ],
@@ -48,7 +49,7 @@
   ],
   "german": {
     "about": "What people read instead of ids. `sides`: a side's people. `whose`: whose a unit is (`for` of a group), after what it is: \"Fußvolk der Volker\". `people`: a portrait's name. `pieces`: the troops of data/block-style.json. `on_the_map`: names on the page of the map over time, where the entity's own name does not do.",
-    "sides": { "carthage": "Karthager", "rome": "Römer", "gauls": "Gallier", "rebels": "Aufständische", "macedon": "Makedonen", "saguntum": "Saguntiner" },
+    "sides": { "carthage": "Karthager", "rome": "Römer", "gauls": "Gallier", "rebels": "Aufständische", "macedon": "Makedonen", "syracuse": "Syrakusaner", "saguntum": "Saguntiner" },
     "whose": {
       "hannibal": "Hannibals",
       "hanno": "Hannos",

@@ -2,6 +2,7 @@
   "number": 13,
   "title": "Archimedes",
   "status": "draft",
+  "opens": { "look": [900000, -330000], "width_km": 430 },
   "script": "syrakus-b",
   "span": {
     "from": "214",
