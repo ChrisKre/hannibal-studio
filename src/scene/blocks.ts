@@ -8,7 +8,7 @@ import style from "../../data/block-style.json" with { type: "json" };
 import tempo from "../../data/battle-tempo.json" with { type: "json" };
 import { leaning, stride, weighty } from "./block-moves.ts";
 import { battleBlocks, inBattle, LENGTH, siegeOf, wallOf, battlePlaces } from "./battle.ts";
-import { campReach, type CountryNow, countryOf, standCamp, standVillages } from "./country.ts";
+import { type CountryNow, countryOf, standCamp, standVillages } from "./country.ts";
 import { type Dust, dustAt, type Trodden, trodden } from "./dust.ts";
 import { gather } from "../kits/banner/gather.ts";
 import { bannerFoot, COMMANDERS, type LeaderStand, leaderWide, swingOf } from "../kits/banner/index.ts";
@@ -892,7 +892,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
 
   /** On trial an army on the march is a chain of small blocks on its track, wagons between them. */
   const chain = (n: Mark, g: Group, id: number, go: number) => {
-    const at = m.marks.filter((q) => q.element === "camp").map((q) => ({ x: q.x, y: q.y, r: campReach(mpu) })).sort((p, q) => Math.hypot(p.x - n.x, p.y - n.y) - Math.hypot(q.x - n.x, q.y - n.y))[0] ?? null;
+    const at = m.marks.filter((q) => q.element === "camp").map((q) => ({ x: q.x, y: q.y, r: VIEWS.camp.half_m })).sort((p, q) => Math.hypot(p.x - n.x, p.y - n.y) - Math.hypot(q.x - n.x, q.y - n.y))[0] ?? null;
     const size = VIEWS.chain.block.map((q) => q * CLOSE.unit * u1);
     for (const w of chainAt(country!.tracks[g.chain!.track]!, [n.x, n.y], unitOnTrial(pieceOf(n.element, n.side), "blocks", g).count, g.chain!.wagon_after, mpu, at)) {
       const shown = w.shown * n.alpha;

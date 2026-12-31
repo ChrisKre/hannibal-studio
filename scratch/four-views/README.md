@@ -28,7 +28,7 @@ The banner of the commander is large on the far view, smaller close up, and stan
 | `far-400km-today.jpg`, `far-400km-trial.jpg` | The ground round the army on the far view, today and on trial |
 | `turning-before.jpg`, `turning-after.jpg` | The finished scene `rhone-am-fluss` at 291 s, before and after the repair: its three units at the bank stand up to three degrees otherwise |
 
-In the new pictures the camps are 800 m across, as [#976](https://github.com/ChrisKre/hannibal-studio/issues/976) announced them. The code on this branch still draws them larger on wide pictures, until that pull request is in.
+The pictures `fronts-*`, `chain-15km.jpg` and `camp-9km.jpg` are drawn with this branch and [PR 985](https://github.com/ChrisKre/hannibal-studio/pull/985) together, which brings the brighter light, the camp of 800 m and the wood behind it. The clip and `way-down.jpg` are drawn without PR 985, only with its size of the camp. Until it is merged this branch alone draws the camps larger on wide pictures.
 
 ## Who stands where
 

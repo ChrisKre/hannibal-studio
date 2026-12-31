@@ -9,7 +9,6 @@ import { courseOf } from "../kits/rampart/index.ts";
 import { type Site, type Camps, ease } from "../kits/kit.ts";
 import { wagon } from "../kits/trek/index.ts";
 import { CLOSE } from "./block-ground.ts";
-import { campReach } from "./country.ts";
 import { type Group, type Mark, type Pair, place, type Pos, type Scene, type SceneFile } from "./model.ts";
 import { pieceOf } from "./pieces.ts";
 import { onTrial, unitOnTrial, unitSize, VIEWS } from "./troop-views.ts";
@@ -103,7 +102,7 @@ export function arrange(s: Scene, marks: Mark[], mpu: number): void {
     const g = s.file.groups.find((q) => q.id === m.group)!;
     const c = g.inside && marks.find((q) => q.group === g.inside!.camp);
     if (!c) continue;
-    const r = campReach(mpu);
+    const r = VIEWS.camp.half_m;
     [m.x, m.y] = [c.x + g.inside!.at[0] * r, c.y + g.inside!.at[1] * r];
     // As large as its fellows, and never half as wide as the camp reaches: there are tents beside it.
     const { deep, wide } = sizeOfUnit(g);
