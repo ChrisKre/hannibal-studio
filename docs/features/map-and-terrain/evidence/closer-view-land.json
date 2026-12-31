@@ -50,6 +50,20 @@
         "points": [
           "volcae-camp",
           [
+            -5250,
+            -12250
+          ],
+          [
+            -5560,
+            -11960
+          ]
+        ],
+        "assume": "Guess of the studio for the reference piece (#976): no source says where."
+      },
+      {
+        "points": [
+          "volcae-camp",
+          [
             -3300,
             -14800
           ],
@@ -79,6 +93,34 @@
           -12960
         ],
         "r": 2600
+      }
+    ],
+    "woods": [
+      {
+        "points": [
+          [
+            -4440,
+            -11730
+          ],
+          [
+            -4090,
+            -11970
+          ],
+          [
+            -3850,
+            -12360
+          ],
+          [
+            -3790,
+            -12810
+          ],
+          [
+            -3940,
+            -13290
+          ]
+        ],
+        "wide": 430,
+        "assume": "Guess of the studio for the reference piece (#976): a camp with its back against a wood. No source says so."
       }
     ]
   }

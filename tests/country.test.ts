@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import type { BlockGround, Footing } from "../src/scene/block-ground.ts";
 import { planAt } from "../src/scene/blocks.ts";
-import { campReach, countryOf, growCountry, type LandFile, towardsMap, trackHalf, treesAt, villageReach } from "../src/scene/country.ts";
+import { brightAt, countryOf, growCountry, LAND as SIZES, type LandFile, towardsMap, trackHalf, treesAt } from "../src/scene/country.ts";
 import { place, resolve, type SceneFile, type Script } from "../src/scene/model.ts";
 
 const on: Footing = { height: () => 0, shore: () => 3000 };
@@ -41,11 +41,32 @@ test("What a source does not say is marked, or the scene is refused", () => {
 });
 
 test("From 4 to 60 km every size runs evenly, and trees cover the same share of the land", () => {
-  for (const f of [campReach, villageReach, trackHalf, towardsMap, (m: number) => treesAt(m).size, (m: number) => treesAt(m).dense])
+  for (const f of [trackHalf, (m: number) => brightAt(m, false).lift, (m: number) => brightAt(m, false).edge, towardsMap, (m: number) => treesAt(m).size, (m: number) => treesAt(m).dense])
     for (let m = 3; m < 48; m *= 1.01) assert.ok(Math.abs(f(m * 1.01) - f(m)) <= 0.05 * Math.max(f(m), 0.3), `${f} at ${m}`);
   for (const m of [3.5, 12, 24, 40]) assert.ok(Math.abs(treesAt(m).size ** 2 * treesAt(m).dense - treesAt(3.5).size ** 2) < 1e-6);
   assert.equal(treesAt(3.5).dense, 1, "close up every tree of today's wood");
   assert.equal(towardsMap(3.5), 0, "and today's colours");
+});
+
+test("A camp and a village keep their size on the ground, and the battle its light", () => {
+  for (const km of [5, 24, 50]) {
+    const p = planAt(scene(LAND, km), on, 1);
+    assert.equal(p.country!.camps[0]!.r, SIZES.camp.half);
+    assert.equal(p.country!.villages[0]!.r, SIZES.village.half);
+  }
+  assert.deepEqual(brightAt(3.9, false), { lift: 1, shade: 0, edge: 1 });
+  const [a, b] = [brightAt(18.75, false), brightAt(39, false)];
+  assert.ok(a.shade === b.shade && a.edge === b.edge, "every campaign view has the same corners");
+});
+
+test("A wood stands where a scene asks for one, also where the land is kept open", () => {
+  const [w, h] = [200, 200];
+  const g: BlockGround = { west: -10000, north: 10000, w, h, cell: 100, z: new Float32Array(w * h), raise: 3, wood: new Float32Array(50 * 50), shore: new Float32Array(w * h).fill(9000) };
+  const s = scene({ ...LAND, open: [{ at: [0, 0], r: 20000 }], woods: [{ points: [[-4000, 4000], [4000, 4000]], wide: 900, assume: "test" }] });
+  const { wood } = growCountry(g, countryOf(s, (p) => place(null, p, s.named))!);
+  assert.equal(wood[15 * 50 + 25], 1);
+  assert.equal(wood[35 * 50 + 25], 0);
+  assert.throws(() => scene({ assume: "x", woods: [{ points: [[0, 0], [1, 1]], wide: 9 }] }), /wood/);
 });
 
 test("The wood along water is added, and not where a view close up shows the land already", () => {

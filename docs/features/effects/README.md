@@ -23,6 +23,7 @@ An effect follows from its second and a few numbers (where, when, how strong) al
 | Making camp | `halts` | Close up, on a wide battlefield and on the campaign map: men leave their ranks, dig, fetch wood, raise tents, rest by fires and fall in again; ditch and palisade stay ([format](../encounters/formats.md#an-army-makes-camp)) |
 | Fight | `fights` | Two units close up and push; the losing one is driven back and loosens |
 | Movement | `arrows` | An arched arrow that grows |
+| A planned way | `plans` | A strip of scorched parchment with dashes grows to an arrowhead; a trial ([picture](../map-and-terrain/evidence/hanno-way.jpg)) |
 | Highlight | `highlights` | A warm glow runs along a line, such as a river |
 | Fog | `fog` | Dark banks close over the land one side knows nothing of, drift, and tear open again |
 | Weather | `weather` | Rain, a storm with lightning, snow that falls and lies, or mist. The light and the ground change with it ([below](#weather)) |

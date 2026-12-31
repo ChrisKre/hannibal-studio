@@ -7,6 +7,7 @@ import * as T from "three";
 import style from "../../data/block-style.json" with { type: "json" };
 import type { Glow } from "../kits/kit.ts";
 import type { Plan } from "../scene/blocks.ts";
+import { brightAt } from "../scene/country.ts";
 import { AIR, mix } from "./block-material.ts";
 
 type Rung = { dir: number[]; sun: number[]; sky: number[]; earth: number[]; tint: number[]; lift: number };
@@ -20,6 +21,8 @@ export interface Hour {
   dir: T.Vector3;
   tint: Three;
   lift: number;
+  /** How much of the picture's dark edge is left, 1 all of it. */
+  edge: number;
   /** How bright it is beside an evening, 1. */
   bright: number;
   night: number;
@@ -79,6 +82,8 @@ export class Light {
 
   /** How far close ground is on its way to the campaign map's light, 0 to 1 (src/scene/country.ts). */
   towards = 0;
+  /** How the campaign views of a scene with a `land` are lit (src/scene/country.ts), else null. */
+  campaign: ReturnType<typeof brightAt> | null = null;
   /** Two rungs mixed, night over them, then the weather. */
   set(light: Plan["light"], air: Plan["air"]): Hour {
     const { sun, sky } = this;
@@ -99,7 +104,9 @@ export class Light {
     // How bright the hour is, for what has no light of its own.
     const e = [...LIGHTS.evening!.sun, ...LIGHTS.evening!.sky].reduce((q, v) => q + v, 0);
     const haze = k.map((v, i) => (0.115 * v + 0.012 * s[i]!) * (1 - 0.45 * light.night)) as Three;
-    return { dir, tint: m3("tint"), lift: mix(mix(a.lift, b.lift, light.mix), n.lift, light.night), bright: [...s, ...k].reduce((q, v) => q + v, 0) / e, night: light.night, haze };
+    // A night stays a night.
+    const lit = 1 - light.night;
+    return { dir, tint: m3("tint"), lift: mix(mix(a.lift, b.lift, light.mix), n.lift, light.night) * mix(1, this.campaign?.lift ?? 1, lit), edge: mix(1, this.campaign?.edge ?? 1, lit), bright: [...s, ...k].reduce((q, v) => q + v, 0) / e, night: light.night, haze };
   }
 
   /** The clouds' shade and lying snow, for a picture of w × h pixels, `wide` metres across, seen by this camera. */
@@ -112,7 +119,7 @@ export class Light {
     AIR.airP.value.set(one, 2 * one, g % 1, -SHADE.drift * t);
     AIR.airF.value.set(w, h, this.map ? SHADE.map_middle : mix(1, SHADE.map_middle, this.towards), 0);
     // Under a closed sky there is no bright patch and no dark one: the light itself is weak already.
-    const even = air.cloud;
+    const even = Math.max(air.cloud, this.campaign?.shade ?? 0);
     const [q, r] = [mix(SHADE.sun, SHADE.map_sun, this.map ? 1 : this.towards), SHADE.sky.map((v, i) => mix(v, SHADE.map_sky[i]!, this.map ? 1 : this.towards))];
     AIR.airS.value.set(mix(q, 1, even), ...(r.map((v) => mix(v, 1, 0.75 * even)) as Three));
     AIR.airW.value = air.lies;

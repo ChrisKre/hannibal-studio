@@ -264,7 +264,7 @@ export class BlockView {
     }
     if (this.r.on.map && this.named) this.names(ctx, cities, towns, u, heads.map((q) => q.box));
     this.water(ctx, plan, u);
-    drawKits(ctx, m.effects, { px: (p) => this.px(p), u, t: m.t, ink: INK.name, halo: INK.halo });
+    drawKits(ctx, m.effects, { px: (p) => this.px(p), u, t: m.t, ink: INK.name, halo: INK.halo, night: plan.light.night });
     const cut = (m.effects.cuts as CutNow[])[0];
     const said = cut ? this.cut(ctx, scene, m, plan, cut, view, asked === m.view, u) : [];
     this.over(ctx, said.length ? { ...m, texts: [...m.texts, ...said] } : m, u, this.signs ?? scene.file.sign_style);

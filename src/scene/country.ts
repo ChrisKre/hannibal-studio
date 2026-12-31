@@ -22,6 +22,8 @@ export interface LandFile {
   assume: string;
   tracks?: { points: Pos[]; facts?: string[]; assume?: string }[];
   villages?: { at: Pos; facts?: string[]; assume?: string }[];
+  /** Woods along a line, `wide` metres to each side of it, such as the wood a camp leans on. They grow inside `open` too. */
+  woods?: { points: Pos[]; wide: number; facts?: string[]; assume?: string }[];
   /** Where a view close up shows the land already: within so many metres no wood is added to today's. */
   open?: { at: Pos; r: number }[];
 }
@@ -30,6 +32,7 @@ export interface Country {
   key: string;
   tracks: Pair[][];
   villages: Pair[];
+  woods: { line: Pair[]; wide: number }[];
   open: { at: Pair; r: number }[];
 }
 /** What of it a picture shows. */
@@ -40,9 +43,10 @@ export interface CountryNow {
 
 export function checkLand(land: LandFile): void {
   if (!land.assume?.trim()) throw new Error('land: say in "assume" what of it is a guess');
-  for (const [what, list] of [["track", land.tracks], ["village", land.villages]] as const)
+  for (const [what, list] of [["track", land.tracks], ["village", land.villages], ["wood", land.woods]] as const)
     for (const x of list ?? []) if (!x.facts?.length && !x.assume?.trim()) throw new Error(`land: a ${what} names its facts, or says in "assume" that it is a guess`);
   if (land.tracks?.some((x) => !(x.points?.length > 1))) throw new Error("land: a track goes through at least two places");
+  if (land.woods?.some((x) => !(x.points?.length > 1) || !(x.wide > 0))) throw new Error("land: a wood goes through at least two places and says how `wide` it is, in metres");
 }
 
 const known = new WeakMap<object, Country>();
@@ -54,7 +58,8 @@ export function countryOf(scene: Scene, place: (p: Pos) => Pair): Country | null
     const tracks = (land.tracks ?? []).map((x) => wander(courseOf(x.points.map(place)).at));
     const villages = (land.villages ?? []).map((x) => place(x.at));
     const open = (land.open ?? []).map((x) => ({ at: place(x.at), r: x.r }));
-    known.set(land, (c = { tracks, villages, open, key: JSON.stringify([tracks.map((t) => t.map((p) => p.map(Math.round))), villages, open]) }));
+    const woods = (land.woods ?? []).map((x) => ({ line: courseOf(x.points.map(place)).at as Pair[], wide: x.wide }));
+    known.set(land, (c = { tracks, villages, woods, open, key: JSON.stringify([tracks.map((t) => t.map((p) => p.map(Math.round))), villages, woods, open]) }));
   }
   return c;
 }
@@ -76,8 +81,19 @@ export const TRACK_FAR = 255;
  * Whether today's woods and groves stand here too: in some stretches of some kilometres, and wherever a view close up shows the
  * land already. Between them lies open country, so that a wide picture is no even speckle and the wood along the river leads the eye.
  */
-export const wooded = (c: Country, x: number, y: number): boolean =>
-  fbm(x, y, LAND.woods.stretch, 351) + 0.1 * (fbm(x, y, 700, 357) - 0.5) > LAND.woods.from || c.open.some((q) => Math.hypot(x - q.at[0], y - q.at[1]) < q.r);
+export const wooded = (c: Country, x: number, y: number): boolean => {
+  if (c.open.some((q) => Math.hypot(x - q.at[0], y - q.at[1]) < q.r)) return true;
+  const [X, Y] = bent(c, x, y);
+  return fbm(X, Y, LAND.woods.stretch, 351) + 0.1 * (fbm(x, y, 700, 357) - 0.5) > LAND.woods.from;
+};
+/** The noise that places the woods has straight edges along its grid; asked at places that sway, it has none. Today's woods stay in `open`. */
+function bent(c: Country, x: number, y: number): Pair {
+  const [far, near] = LAND.woods.bend as [number, number];
+  let k = 2;
+  for (const q of c.open) k *= smooth(clamp((Math.hypot(x - q.at[0], y - q.at[1]) / q.r - 1) / 0.3));
+  if (k === 0) return [x, y];
+  return [x + k * (far * (fbm(x, y, 2300, 361) - 0.5) + near * (fbm(x, y, 420, 363) - 0.5)), y + k * (far * (fbm(x, y, 2300, 362) - 0.5) + near * (fbm(x, y, 420, 364) - 0.5))];
+}
 
 /** The land's own woods, cell by cell as `BlockGround.wood`, and metres to the nearest track, by the ground's cells. */
 export function growCountry(g: BlockGround, c: Country): { wood: Float32Array; track: Uint8Array } {
@@ -90,10 +106,16 @@ export function growCountry(g: BlockGround, c: Country): { wood: Float32Array; t
     const d = between(g.shore, g.w, g.h, g.west, g.north, g.cell, x, y);
     if (d < 0) continue;
     // Along the water a belt whose depth changes, with openings; away from it the woods there are, a little fuller.
-    const belt = d < 2 * far ? clamp((mix(near, far, clamp((fbm(x, y, 2600, 311) - 0.25) / 0.45)) - d) / 90) * clamp((fbm(x, y, 1500, 317) - LAND.woods.gaps) / 0.05) : 0;
+    // Short and long stretches differ, or the belt reads as a hedge: here a deep wood, there a thin row, there open bank.
+    const ragged = 380 * (fbm(x, y, 260, 313) - 0.5);
+    const deep = clamp((0.62 * fbm(x, y, 1500, 311) + 0.38 * fbm(x, y, 5200, 312) - 0.36) / 0.3);
+    const belt = d < 2 * far ? clamp((mix(near, far, deep * deep) + ragged - d) / 90) * clamp((fbm(x, y, 1100, 317) + 0.5 * (fbm(x, y, 6100, 318) - 0.5) - LAND.woods.gaps) / 0.05) : 0;
     let v = belt;
     for (const q of c.open) v *= smooth(clamp((Math.hypot(x - q.at[0], y - q.at[1]) / q.r - 0.8 - 0.3 * (fbm(x, y, 500, 91) - 0.5)) / 0.25));
-    wood[o] = Math.max(wooded(c, x, y) ? wood[o]! : 0, v);
+    const [X, Y] = bent(c, x, y);
+    const own = X === x && Y === y ? wood[o]! : between(g.wood, ww, wh, g.west, g.north, WOOD_STEP * g.cell, X, Y);
+    for (const q of c.woods) v = Math.max(v, clamp((q.wide * mix(0.75, 1.25, fbm(x, y, 800, 371)) + ragged - away(q.line, x, y)) / 90));
+    wood[o] = Math.max(wooded(c, x, y) ? own : 0, v);
   }
   const track = new Uint8Array(g.w * g.h).fill(TRACK_FAR);
   const reach = Math.ceil(TRACK_FAR / g.cell);
@@ -124,20 +146,33 @@ export function growCountry(g: BlockGround, c: Country): { wood: Float32Array; t
   return { wood, track };
 }
 
+function away(line: readonly Pair[], x: number, y: number): number {
+  let best = Infinity;
+  for (let i = 0; i + 1 < line.length; i++) {
+    const [[ax, ay], [bx, by]] = [line[i]!, line[i + 1]!];
+    const [dx, dy] = [bx - ax, by - ay];
+    const u = clamp(((x - ax) * dx + (y - ay) * dy) / (dx * dx + dy * dy || 1));
+    best = Math.min(best, Math.hypot(x - ax - u * dx, y - ay - u * dy));
+  }
+  return best;
+}
+
 /** How far a picture this wide is on the way from close ground to the campaign map's colours, 0 to 1. */
 export const towardsMap = (mpu: number): number => smooth(clamp(Math.log(mpu / LAND.tone.from_mpu) / Math.log(LAND.tone.to_mpu / LAND.tone.from_mpu)));
 /** Half the width a track is drawn with, in metres. */
 export const trackHalf = (mpu: number): number => Math.max(LAND.track.least, LAND.track.half * mpu);
-/** A size in layout units that runs evenly from picture to picture between the widths named, in metres. */
-function sized(table: readonly (readonly number[])[], mpu: number): number {
-  const at = Math.log(mpu);
-  let i = 0;
-  while (i < table.length - 2 && mpu > table[i + 1]![0]!) i++;
-  const [[a, x], [b, y]] = [table[i] as [number, number], table[i + 1] as [number, number]];
-  return mix(x, y, smooth(clamp((at - Math.log(a)) / (Math.log(b) - Math.log(a))))) * mpu;
+/** A value between two widths of the picture: `[at close, at wide]`, evenly by the zoom. */
+const between2 = ([a, b]: readonly number[], mpu: number): number => mix(a!, b!, clamp(Math.log(mpu / LAND.near_mpu) / Math.log(LAND.wide_mpu / LAND.near_mpu)));
+/**
+ * The light of the campaign views: how much brighter the finished picture is, how much of the clouds' shade is gone, and how much of
+ * the dark edge is left. From `wide_mpu` on all of it, so that every campaign view is as bright; from there down to the battle evenly less.
+ */
+export function brightAt(mpu: number, map: boolean): { lift: number; shade: number; edge: number } {
+  const B = LAND.bright;
+  const lift = map ? B.lift_map : mix(B.lift[0]!, B.lift[1]!, clamp(Math.log(mpu / LAND.wide_mpu) / Math.log(39 / LAND.wide_mpu)));
+  const u = map ? 1 : clamp(Math.log(mpu / LAND.near_mpu) / Math.log(LAND.wide_mpu / LAND.near_mpu));
+  return { lift: mix(1, lift, u), shade: B.shade * u, edge: mix(1, B.edge, u) };
 }
-export const campReach = (mpu: number): number => sized(LAND.camp.half, mpu);
-export const villageReach = (mpu: number): number => sized(LAND.village.half, mpu);
 
 /** Trees: how large one stands on a picture so wide, and which share of them, so that a wood covers the same land at every width. */
 export function treesAt(mpu: number): { size: number; dense: number } {
@@ -167,7 +202,7 @@ function gatesOf(c: Country, x: number, y: number, r: number): number[] {
 
 /** One camp: a low bank with stakes, a gate where each track comes in, paths, and tents in rings round their fires. Nobody is in it. */
 export function standCamp(out: Camps, now: CountryNow, c: Country, n: Mark, on: Footing, H: H, t: number, mpu: number, marks: readonly Mark[], id: number, night: number): void {
-  const full = campReach(mpu);
+  const full = LAND.camp.half;
   const r = full * n.alpha;
   const square = lookOfSide(n.side).camp === "square";
   const seed = 6 * H(Math.round(n.x), 7);
@@ -176,7 +211,7 @@ export function standCamp(out: Camps, now: CountryNow, c: Country, n: Mark, on: 
   const C = LAND.camp;
   const burn = burnAt(marks, n.x, n.y, full);
   // Pieces are measured in shares of the camp; what stands on a wide picture is a little larger, or it is lost.
-  const k = (r / 100) * mix(1, 1.18, towardsMap(mpu));
+  const k = (r / 100) * between2(C.pieces, mpu);
   const put = (shape: Part["shape"], x: number, y: number, up: number, [L, high, W]: readonly [number, number, number], colour: string, shade = 1, h = 0, lean?: Part["up"]) => {
     const [X, Y] = [n.x + x * r, n.y + y * r];
     out.parts.push({ shape, x: X, y: Y, z: on.height(X, Y) + up * k, h: -h, ...(lean ? { up: lean } : {}), L: L * k, H: high * k, W: W * k, colour, shade });
@@ -191,7 +226,7 @@ export function standCamp(out: Camps, now: CountryNow, c: Country, n: Mark, on: 
     const b = a + 0.02;
     const f = edge(b, seed, square);
     const along = Math.atan2(Math.sin(b) * f - y, Math.cos(b) * f - x);
-    if (i % 2 === 0) put("box", x, y, 0.8, [9.2, 3.4, 4.6], C.earth, 0.85 + 0.3 * H(i, 3), along);
+    if (i % 2 === 0) put("box", x, y, 0.8, [(9.2 * r) / (100 * k), 3.4, 4.6], C.earth, 0.85 + 0.3 * H(i, 3), along);
     const tall = 5.4 + 2.2 * H(i, 2);
     put("stake", x * 1.005, y * 1.005, tall / 2 + 1.2, [1.9, tall, 1.9], C.wood, 0.8 + 0.5 * H(i, 4), 0, [0.16 * Math.cos(a), 0.97, -0.16 * Math.sin(a)]);
   }
@@ -200,14 +235,14 @@ export function standCamp(out: Camps, now: CountryNow, c: Country, n: Mark, on: 
     const e = edge(g, seed, square);
     const post = (s: number): [number, number] => [Math.cos(g + s * wide) * e, Math.sin(g + s * wide) * e];
     for (const s of [-1, 1]) put("box", ...post(s), 6, [4.4, 13, 4.4], C.wood, 1.1, g);
-    put("box", Math.cos(g) * e, Math.sin(g) * e, 12.6, [2.6, 2.4, 2 * wide * 100 * e], C.wood, 1.25, g);
+    put("box", Math.cos(g) * e, Math.sin(g) * e, 12.6, [2.6, 2.4, (2 * wide * e * r) / k], C.wood, 1.25, g);
   }
   // Tents: small groups of two short rows, a fire between them, each group turned its own way; clear of the paths and of the middle.
   const camps: (readonly [number, number, number])[] = [];
   for (let i = 0; camps.length < C.groups && i < 1500; i++) {
     const [a, q] = [H(i, 41) * TAU, Math.sqrt(mix(0.11, 0.66, H(i, 42)))];
     const [x, y] = [Math.cos(a) * q, Math.sin(a) * q];
-    if (gates.some((g) => off(a, g) < Math.PI / 2 && Math.abs(Math.sin(a - g)) * q < 0.2) || camps.some((o) => Math.hypot(o[0] - x, o[1] - y) < 0.31)) continue;
+    if (gates.some((g) => off(a, g) < Math.PI / 2 && Math.abs(Math.sin(a - g)) * q < 0.2) || camps.some((o) => Math.hypot(o[0] - x, o[1] - y) < C.apart)) continue;
     camps.push([x, y, square ? 0 : a + (H(i, 47) - 0.5) * 1.1]);
   }
   camps.forEach(([x, y, turn], i) => {
@@ -252,17 +287,17 @@ export function standCamp(out: Camps, now: CountryNow, c: Country, n: Mark, on: 
 export function standVillages(out: Camps, now: CountryNow, c: Country, on: Footing, H: H, t: number, mpu: number): void {
   const V = LAND.village;
   c.villages.forEach(([x, y], v) => {
-    const r = villageReach(mpu);
+    const r = V.half;
     const seed = 6 * H(v, 81);
     now.villages.push({ x, y, r, seed });
-    const k = r / 100;
+    const k = (r / 100) * between2(V.pieces, mpu);
     const put = (shape: Part["shape"], px: number, py: number, up: number, [L, high, W]: readonly [number, number, number], colour: string, shade: number, h: number) =>
       out.parts.push({ shape, x: px, y: py, z: on.height(px, py) + up * k, h: -h, L: L * k, H: high * k, W: W * k, colour, shade });
     const homes: Pair[] = [];
     for (let i = 0; homes.length < V.houses && i < 400; i++) {
       const [a, q] = [H(i, 82 + v) * TAU, 0.74 * Math.sqrt(H(i, 83 + v))];
       const p: Pair = [Math.cos(a) * q, Math.sin(a) * q * 0.8];
-      if (homes.some((o) => Math.hypot(o[0] - p[0], o[1] - p[1]) < 0.25)) continue;
+      if (homes.some((o) => Math.hypot(o[0] - p[0], o[1] - p[1]) < 0.22)) continue;
       homes.push(p);
       const [X, Y] = [x + p[0] * r, y + p[1] * r];
       const big = homes.length === 1 ? 1.35 : 0.85 + 0.35 * H(i, 84);

@@ -205,8 +205,8 @@ export class Woods {
         const [x, y, k] = [A[q]!, A[q + 1]!, A[q + 6]!];
         let s = size * A[q + 4]! * smooth(there) * (A[q + 10] ? smooth(clamp((mpu - 9) / 9)) : 1);
         if (A[q + 8]! < TRACK_FAR) s *= clamp((A[q + 8]! - half - 6) / (0.45 * size));
-        // A unit is drawn larger than life on a wide picture, and so is the open ground along its way: in every second of the scene the same.
-        s *= clamp((A[q + 9]! - LAND.woods.troops * mpu) / (0.6 * size));
+        // As wide on every picture, or the bank would be open from far off and wooded from near.
+        s *= clamp((A[q + 9]! - LAND.woods.troops) / (0.6 * size));
         for (const [cx, cy, cr] of clear) if (Math.abs(x - cx) < 1.3 * cr && Math.abs(y - cy) < 1.3 * cr) s *= clamp((Math.hypot(x - cx, y - cy) / cr - 1) / 0.25);
         if (s < 0.05 * size || n[k]! >= MAX_TREES / 4) continue;
         const o = set[k]!;
