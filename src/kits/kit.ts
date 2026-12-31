@@ -33,7 +33,7 @@ export interface Kit<Entry extends Lockable = any, Now = any> {
   /** Every place an entry names; each must be known. When `held`, the editor shows a handle in their middle that can be dragged. */
   places(x: Entry): Pos[];
   held: boolean;
-  /** It lies over the whole picture and has no picture in draw.ts or ground.ts: weather, which the renderer draws with the light, and the pages of the book. */
+  /** It lies over the whole picture and has no picture in draw.ts or ground.ts: weather, which the renderer draws with the light, the pages of the book, and the land cut open. */
   whole?: boolean;
   /** Part of a fight: the timeline lists it with the fights, not with the signs. */
   of_a_fight?: boolean;

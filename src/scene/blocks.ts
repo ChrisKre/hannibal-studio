@@ -175,6 +175,7 @@ const DRAWS = new Set(["boat", "raft", "ship", "elephant", "horse", "counter.foo
 export function notInBlocks(file: SceneFile, cell: number): string | null {
   if (cell > MAP_CELL && file.troops?.some((k) => k.look === "mass")) return "on a campaign map troops are blocks or men, never a mass (#551, #417)";
   if (cell > MAP_CELL && file.ramparts?.length) return "a rampart stands on close ground only: on a campaign map nobody would see it (#526)";
+  if (cell > MAP_CELL && file.cuts?.length) return "the land is cut open on close ground only: a campaign map has no slope to show (#942)";
   if (cell > MAP_CELL && file.volleys?.length) return "a volley flies on close ground only: on a campaign map nobody would see it";
   if (cell <= MAP_CELL && file.groups.some((g) => g.leader)) return "a \"leader\" stands on the campaign map only; close up a person is a counter.hero (#417)";
   const missing = [...new Set(file.groups.map((g) => g.element).filter((e): e is string => !!e && !DRAWS.has(e) && !groupKit(e)))];

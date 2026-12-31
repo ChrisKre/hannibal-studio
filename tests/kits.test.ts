@@ -33,6 +33,7 @@ const ENTRY: Record<string, object> = {
   halts: { groups: ["a"], on: [0, 0], from: "1", done: "20", sleep: "24", wake: "28", to: "43", wood: [[90, 0]], gates: [50], palisade: true, assume: "test" },
   weather: { kind: "rain", from: "1", to: "10", assume: "test" },
   pages: { from: "1", to: "9", on: [[0, 0], [10, 20]], km: 1, groups: ["a"], why: "test" },
+  cuts: { from: "1", to: "9", on: [10, 20], opens: 2, why: "test" },
   leaves: { id: "a", page: "question", from: "1", to: "10", words: "Wohin?" },
 };
 

@@ -9,6 +9,7 @@ import type { Element } from "../scene/elements.ts";
 import { type Arrow, arrow } from "./arrow/index.ts";
 import { type Leaf, leaves } from "./book/index.ts";
 import { camp } from "./camp/index.ts";
+import { type Cut, cut } from "./cuts/index.ts";
 import { fire } from "./fire/index.ts";
 import { type Fog, fog } from "./fog/index.ts";
 import { type Growing, growth } from "./growth/index.ts";
@@ -25,7 +26,7 @@ import { type Volley, volley } from "./volley/index.ts";
 import { type Weather, weather } from "./weather/index.ts";
 import { wagonRing } from "./wagon-ring/index.ts";
 
-export const KITS: readonly Kit[] = [growth, halt, rampart, smoke, fog, strike, arrow, highlight, volley, weather, page, leaves];
+export const KITS: readonly Kit[] = [growth, halt, rampart, smoke, fog, strike, arrow, highlight, volley, weather, page, cut, leaves];
 /** What a scene places as a group and is no troops: one line for each folder. */
 export const GROUP_KITS: readonly GroupKit[] = [camp, fire, paddock, trek, wagonRing];
 /** The one an element belongs to. */
@@ -43,6 +44,7 @@ export interface KitLists {
   volleys?: Volley[];
   weather?: Weather[];
   pages?: Page[];
+  cuts?: Cut[];
   leaves?: Leaf[];
 }
 /** What several of each are called in German, by their list. */

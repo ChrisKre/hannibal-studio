@@ -400,8 +400,9 @@ test("Blocks in Chrome: the same second gives the same bytes twice and in two ru
   const dir = project();
   const it = JSON.parse(readFileSync(join(dir, "content", "scenes", "s.json"), "utf8")) as SceneFile;
   writeFileSync(join(dir, "content", "scenes", "seite.json"), JSON.stringify({ ...it, groups: [...it.groups, group("g", "counter.foot", "rome", stand(-900, 0))], pages: [{ from: "eins +1", to: "zwei +4", on: [[-900, 0]], km: 0.8, groups: ["g"], why: "test" }] }));
+  writeFileSync(join(dir, "content", "scenes", "schnitt.json"), JSON.stringify({ ...it, cuts: [{ from: "eins +1", to: "zwei +2", on: [0, 0], opens: 2, closes: 1, why: "test" }] }));
   const still = (out: string, times: number[], name = "s", light?: string) => sceneStills(dir, name, times, { w: 640, h: 360 }, join(dir, out), light);
-  const [one, two, gold, face, page, no] = await Promise.all([still("one", [2, 7, 2]), still("two", [7, 2]), still("gold", [2], "s", "golden"), still("face", [2, 7, 2], "portraet"), still("page", [0.5, 7, 0.5, 7], "seite"), still("no", [1], "schnee").then(() => "", (e: Error) => e.message)]);
+  const [one, two, gold, face, page, open, no] = await Promise.all([still("one", [2, 7, 2]), still("two", [7, 2]), still("gold", [2], "s", "golden"), still("face", [2, 7, 2], "portraet"), still("page", [0.5, 7, 0.5, 7], "seite"), still("open", [0.5, 7, 13, 7], "schnitt"), still("no", [1], "schnee").then(() => "", (e: Error) => e.message)]);
   assert.equal(one[0], one[2]);
   assert.deepEqual([...one.slice(0, 2)].sort(), [...two].sort());
   assert.notEqual(one[0]!.split(" ")[1], one[1]!.split(" ")[1]);
@@ -413,6 +414,10 @@ test("Blocks in Chrome: the same second gives the same bytes twice and in two ru
   assert.deepEqual(page.slice(0, 2), page.slice(2), "a page leaves nothing behind");
   assert.equal(page[0]!.split(" ")[1], (await still("bare", [0.5]))[0]!.split(" ")[1], "before it opens nothing of it is seen");
   assert.notEqual(page[1]!.split(" ")[1], one[1]!.split(" ")[1]);
+  assert.equal(open[1], open[3], "the land cut open: the same second drawn twice");
+  assert.notEqual(open[1]!.split(" ")[1], one[1]!.split(" ")[1]);
+  assert.equal(open[0]!.split(" ")[1], page[0]!.split(" ")[1], "before it opens nothing of it is seen");
+  assert.equal(open[2]!.split(" ")[1], (await still("bare", [13]))[0]!.split(" ")[1], "once it has closed the land is whole");
 });
 
 test("Editor in Chrome: a unit is taken where it is drawn; a scene blocks cannot draw is listed with the reason", { skip: !hasChrome() && "Chrome not found" }, async () => {

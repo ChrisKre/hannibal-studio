@@ -12,6 +12,7 @@ import style from "../../data/block-style.json" with { type: "json" };
 import { elementOf } from "./elements.ts";
 import { groupKit, type KitLists, KITS } from "../kits/index.ts";
 import { ease, type Kit, type Told } from "../kits/kit.ts";
+import { checkCuts } from "../kits/cuts/index.ts";
 import { checkPages, onPage, page as pageKit } from "../kits/pages/index.ts";
 import { type Battle, checkBattles, inBattle } from "./battle.ts";
 import { checkMen, type Men } from "./counts.ts";
@@ -645,6 +646,7 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
   for (const x of file.texts) if (x.on) at(x.on);
   for (const x of file.moods) if (x.on) at(x.on);
   for (const p of file.near) at(p);
+  if (file.cuts.length) checkCuts(file.cuts, { at: (w) => timeOf(w, beats), y: (p) => at(p)[1], view: (t) => momentOf(scene, t).view, pages: file.pages });
   return scene;
 }
 
