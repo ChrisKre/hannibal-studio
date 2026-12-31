@@ -68,6 +68,19 @@ scene("50km", { ...standoff, camera: [view([1500, -1200], 50)] });
 scene("battle", { ...standoff, camera: [view([-6500, -12500], 5)], troops: [{ at: 0, look: "men" }] });
 // The dive: the blocks stand, the camera sinks from 24 to 5 km, and at about 12 km they turn into their men.
 scene("dive", { ...standoff, camera: [CLOSE, { ...view([-6500, -12500], 4.5, "eins +1", 6) }], troops: [{ at: 0, look: "blocks" }, { at: "eins +2.6", look: "men", seconds: 2.4 }] });
+// The commander named: from second 1 on he grows for 2.5 seconds. The same at 24 and at 5 km.
+const named = units.map((u) => (u.id === "h-front-mitte" ? { ...u, leader: { person: "hannibal", keys: [{ at: "eins +1", show: "large", seconds: 2.5 }] } } : u));
+scene("named", { ...standoff, groups: [...named, ...inside, chain, ...camps] });
+scene("named-5km", { ...standoff, groups: [...named, ...inside, chain, ...camps], camera: [view([-6500, -12500], 5)], troops: [{ at: 0, look: "men" }] });
+// The same with Hanno's planned way (#976): it starts at the northern horsemen. The land as in docs/features/map-and-terrain/evidence/hanno-way.json.
+const way = { side: "carthage", until: "eins.end", closes: 0.2, facts: ["hanno-sent-on-the-third-night", "livy-hanno-orders", "hanno-crosses-at-an-island"], assume: "The exact line is a guess of the studio (#976)." };
+scene("plan", { ...standoff, groups: [...named, ...inside, chain, ...camps], plans: [
+  { ...way, at: "eins +4", grow: 2, points: [[-6750, -9750], [-6880, -8700], [-7450, -7000], [-8000, -4400], [-8100, -1800]], why: "Hannibal's plan: Hanno goes up the river at night and crosses far above." },
+  { ...way, at: "eins +6", grow: 2, points: [[2600, -1000], [-300, -5600], [-1300, -9500], [-1500, -12600], [-2600, -14100], [-4700, -13950]], why: "Hannibal's plan: Hanno comes back on the far bank, behind the Volcae." },
+], texts: [{ text: "Hanno", kind: "label", from: "eins +4.5", to: "eins.end", on: [-9000, -5950], facts: ["hanno-sent-on-the-third-night"] }] });
+// Hanno behind the Volcae: his three units on the places of the fight in #975, his name over the middle one.
+const hanno = ([[-4833, -13185], [-4760, -13476], [-4686, -13767]] as P[]).map((at, i) => ({ ...group({ id: `hanno-${i + 1}`, el: "foot", at, face: 256 }, "carthage"), for: "hanno", facts: ["gauls-caught-from-behind"], banks: [{ at: "eins", river: "rhone", bank: "left", facts: ["gauls-caught-from-behind"] }], ...(i === 1 ? { leader: { person: "hanno" } } : {}) }));
+scene("hanno", { ...standoff, groups: [...units, ...inside, chain, ...hanno, ...camps], camera: [view([-6500, -12500], 5)], troops: [{ at: 0, look: "men" }] });
 // The chain closer by, on its track.
 scene("march", { lines, groups: [...units, ...inside, chain, ...camps], camera: [view([-13800, -12700], 15)] });
 scene("camp", { lines, groups: [...units, ...inside, chain, ...camps], camera: [view([-5200, -12900], 9)] });
