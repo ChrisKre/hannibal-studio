@@ -1,8 +1,8 @@
 {
   "event": "mutiny-at-sucro",
-  "hash": "1db3e41501b61fa0782568d4fb5451675d211e1b91b3527dfef49a037331736a",
+  "hash": "4ceb409e7ed081f9f741253b83944dd44e076299fc2af6d19f96a835d01c525d",
   "verdict": "supported",
-  "reason": "Livy 28.24.1 and 28.24.5-13 give the illness and the mutiny in the camp at Sucro, as does Goldsworthy p284; the guessed 206 is uncontradicted.",
+  "reason": "Livy 28.24 [1] and [5]-[13] tells of Scipio's grave illness and the mutiny in the camp at Sucro, and 28.29 [12] of its end. Nothing in the passages contradicts the guessed year 206.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

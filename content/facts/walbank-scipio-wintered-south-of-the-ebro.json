@@ -1,0 +1,21 @@
+{
+  "claim": "Walbank reports that Gauthier counts Scipio's seven days to New Carthage from the region of the Júcar, and to do so assumes that Scipio had crossed the Ebro the autumn before and wintered further south",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p779"
+    },
+    {
+      "source": "walbank-polybius-3-1979-p780"
+    },
+    {
+      "source": "polybius-shuckburgh-10-9",
+      "words": "arriving at New Carthage on the seventh day he pitched his camp on the north of the town"
+    }
+  ],
+  "status": "compared",
+  "hook": "Seven days to New Carthage: did Scipio start much closer?",
+  "compared": {
+    "hash": "cc75800e1a76b463a9398fc117bbca8d1c26f06abf298f6259bb9150c2243cc4"
+  }
+}

@@ -1,8 +1,8 @@
 {
   "event": "baecula-battle",
-  "hash": "bfe73e3bec9852cd8a9e2fccf60e7d97877a2d6ded33e940d7bed911c5d481a2",
+  "hash": "761ca38c25519af4c70382c9941ce983103ee408f117f99b376513aa9e45c941",
   "verdict": "supported",
-  "reason": "Polybius 10.38-39 puts both generals in person at the battle near Baecula, with Hasdrubal withdrawing towards the Tagus; the guessed 209-208 covers the 208 of Goldsworthy p277 and Hoyos c12.2.",
+  "reason": "Polybius 10.38-39 and Livy 27.18-19 put the fight at or near Baecula, with Scipio leading half the army and Hasdrubal retreating towards the Tagus with money, elephants and fugitives. The guessed date 209-208 is not contradicted: Goldsworthy p277 and Hoyos c12.2 date it to 208.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

@@ -19,7 +19,9 @@
   "hook": "In Livy, the treaty shares out Italy and Greece",
   "status": "compared",
   "disputed_by": [
-    "polybius-philip-treaty-after-victory"
+    "polybius-philip-treaty-after-victory",
+    "hoyos-livy-changes-the-treaty",
+    "lazenby-livys-treaty-less-reliable"
   ],
   "compared": {
     "hash": "cd88723dd53a20a50c97d146e93b95c5411114d5357689d88007d4150bc794c9"

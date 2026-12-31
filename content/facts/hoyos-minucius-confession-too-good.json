@@ -10,5 +10,9 @@
   "status": "compared",
   "compared": {
     "hash": "607489b4a89ffd19108011fdfddd73e6125b71271c9ac8fb5df0b44741681eb9"
-  }
+  },
+  "disputed_by": [
+    "livy-minucius-learns-to-obey",
+    "livy-minucius-hails-father"
+  ]
 }

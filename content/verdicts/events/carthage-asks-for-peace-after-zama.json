@@ -1,8 +1,8 @@
 {
   "event": "carthage-asks-for-peace-after-zama",
-  "hash": "b069f74d86f8bee455b46fc59883202207dd5423e638337b3a8bb03c2b71c0e5",
+  "hash": "1cb6e62b38eae889371dbae43d0594c31f87bd7c45f824a8a21c6e5925a0dc19",
   "verdict": "supported",
-  "reason": "Livy 30.36 tells of the envoys sent to Scipio after the battle, and the guessed year 202 fits Mastering the West c11.4.",
+  "reason": "Livy 30.36 [4]-[6] has ten envoys sent 'ad petendam pacem' to Scipio after the battle, and [9] has thirty more at Tynes. Hoyos 2015 c11.4 puts the battle in October and is consistent with the guessed 202.",
   "by": "fact-verifier",
-  "date": "2026-12-30"
+  "date": "2026-12-31"
 }

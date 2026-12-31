@@ -1,8 +1,8 @@
 {
   "event": "scipio-takes-command-in-spain",
-  "hash": "914ebd0030d8b7efcb9334c7362980a11b32af70a301f2cd7e598451def2ba52",
+  "hash": "bb91d333f7af52bb9f2eec3b92fc4902486ab8250433a9524c2041e3562302c9",
   "verdict": "supported",
-  "reason": "Livy 26.18 shows Scipio standing as candidate in person and elected at Rome after Capua's recovery, and Hoyos c10.1 puts it late in 210, inside the guessed span.",
+  "reason": "Livy 26.18 [2] and [6]-[9] sets the election at Rome on the Campus Martius and has Scipio stand up there in person and receive the command for Spain. The guessed date 211-210 is contradicted by no passage.",
   "by": "fact-verifier",
-  "date": "2026-12-30"
+  "date": "2026-12-31"
 }

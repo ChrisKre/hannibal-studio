@@ -14,7 +14,9 @@
   "when": "216 BC",
   "hook": "Open plain, enemy horse: Paullus sees the danger, Varro does not",
   "status": "compared",
-  "disputed_by": [],
+  "disputed_by": [
+    "lazenby-consuls-in-agreement"
+  ],
   "compared": {
     "hash": "1c90c7ceb245532be29f82db222bcac5db8bb3849cbc8d9f3416f26220d9811e"
   }

@@ -1,0 +1,14 @@
+{
+  "claim": "Walbank says it is now clear that the denarius, a coin worth ten asses, was introduced around 211, during the Second Punic War, and not in 187",
+  "kind": "date",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p760"
+    }
+  ],
+  "status": "compared",
+  "hook": "A Roman coin that comes out of the war against Hannibal",
+  "compared": {
+    "hash": "aaa7c81a4ee0cade440f2737296e4dc901796352a494f93c73305e79e0c18777"
+  }
+}

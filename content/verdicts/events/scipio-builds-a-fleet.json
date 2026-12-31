@@ -1,8 +1,8 @@
 {
   "event": "scipio-builds-a-fleet",
-  "hash": "7131bcf5e5ada7245333663c1a7036fa939c7ffc9b9c51af8c971d7a1b877c8e",
+  "hash": "8cdde18f479fae6fb880dbc989f8c929447c33f7efabfc81de8f779ec074e9fe",
   "verdict": "supported",
-  "reason": "28.45.13-21 tells of the volunteers and the shipbuilding, 28.46.1 of the departure for Sicily with about 7,000 volunteers; 205 BC is marked guessed and nothing contradicts it.",
+  "reason": "Livy 28.45 [13]-[21] tells of the volunteers and the building of thirty ships, and 28.46 [1] of the departure for Sicily with about seven thousand volunteers. The guessed year 205 is contradicted by no passage and fits Lazenby p195.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

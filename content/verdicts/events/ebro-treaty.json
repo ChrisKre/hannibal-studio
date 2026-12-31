@@ -1,8 +1,8 @@
 {
   "event": "ebro-treaty",
-  "hash": "3a4e880de0fac527c6485518adb9b841f7673b8b8f092f95bbad2bab6a111725",
+  "hash": "faa797da369a7d49d517e2c65e3fe5b2c0776f9e20af75f09311a92be1896e11",
   "verdict": "supported",
-  "reason": "Polybius 2.13 and 3.27 and Livy 21.2 tell the treaty with Hasdrubal; the guessed place and span fit them, and the modern dates (226 on p143, early 225 in c6.5) fall inside the span.",
+  "reason": "Polybius 2.13.7 and 3.27 and Livy 21.2.7 give the treaty with Hasdrubal; the guessed place fits Polybius 3.27 ('Hasdrubal in Iberia'), and the guessed span holds the dates in Goldsworthy p143 (226) and Hoyos c6.5 (225).",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

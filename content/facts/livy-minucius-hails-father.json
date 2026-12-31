@@ -18,7 +18,9 @@
   "when": "217 BC",
   "hook": "In Livy, the rival calls Fabius 'father' before the whole army",
   "status": "compared",
-  "disputed_by": [],
+  "disputed_by": [
+    "hoyos-minucius-confession-too-good"
+  ],
   "compared": {
     "hash": "78289b05e0f1e76f26d2decfca0350b566e99ad8b2e16c4ef95316ef9c502880"
   }

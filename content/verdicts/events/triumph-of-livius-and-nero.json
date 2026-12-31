@@ -1,8 +1,8 @@
 {
   "event": "triumph-of-livius-and-nero",
-  "hash": "469f119edd716e360070d5218aa19e117c20971e7ad65a15fccb7d2320f67b91",
+  "hash": "80d66d09ef52cb8d37070ec8180aa8722a7eeb9d6b00f7b46a337f69891e378b",
   "verdict": "supported",
-  "reason": "Livy 28.9 [9]-[11] gives the joint triumph of both consuls; 207 BC is marked guessed and nothing contradicts it.",
+  "reason": "Livy 28.9 [9]-[11] says the two consuls agreed not to separate their triumph and calls it 'consociatus triumphus'. Livy 28.9 [1] and Lazenby p191 put it at the end of the summer, consistent with the guessed 207.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }
