@@ -1,8 +1,8 @@
 {
   "event": "scipio-at-the-walls-of-new-carthage",
-  "hash": "2a5a593a9dbdb64d8572b75145b06ab90ec12bacc471bea434ef2fa30bfc5eab",
+  "hash": "d20f268dc8e06b4b1e0485911c2fb41275166ac18aec19f2b81c0ff4a1a76da2",
   "verdict": "supported",
-  "reason": "Polybius 10.9 and 10.11 give the camp and the speech, Livy 26.42 brings Laelius's fleet in together with the army, and Hoyos c10.1 fits the guessed year 209.",
+  "reason": "Polybius 10.9 and 10.11 give the camp by the town and the speech, Livy 26.42 [5]-[6] has Laelius's fleet and Scipio's army arrive together, and Goldsworthy p271 and Hoyos c10.1 fit the guessed year 209.",
   "by": "fact-verifier",
-  "date": "2026-12-30"
+  "date": "2026-12-31"
 }

@@ -1,8 +1,8 @@
 {
   "event": "over-the-ebro",
-  "hash": "054fb279d43a8a72bb38f0e56ec0bc1ed6c305ab0ba1957088b2d79fb637e947",
+  "hash": "1ce7ac5744d2b1673517e613cf2e7db5e54b65ff836fa9d114678f071a55138a",
   "verdict": "supported",
-  "reason": "Polybius 3.35 and Livy 21.23 have Hannibal lead the army over the Ebro and on through the Pyrenees; the guessed 218 fits Goldsworthy p158.",
+  "reason": "Polybius 3.35.2 and 3.35.7 and Livy 21.23.1-4 have Hannibal himself lead the army over the Ebro in Spain and on through the Pyrenees; the guessed year 218 fits Goldsworthy p158.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

@@ -15,7 +15,8 @@
   "hook": "Rome doubles its army: eight legions, never seen before",
   "status": "compared",
   "disputed_by": [
-    "livy-levy-uncertain"
+    "livy-levy-uncertain",
+    "walbank-four-strong-legions-at-cannae"
   ],
   "compared": {
     "hash": "9dd887ee72f354de7eeab21c675f9e9db07dced62a71792168a0183673ef8791"

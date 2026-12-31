@@ -1,0 +1,14 @@
+{
+  "claim": "Walbank reports the view of Meister that the historian whom Polybius attacks in 3.47-48 is Silenus, who tried to present the crossing of the Ebro and the attack on Italy as the will of the gods",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p768"
+    }
+  ],
+  "status": "compared",
+  "hook": "A historian who explains Hannibal's attack on Italy by the will of the gods",
+  "compared": {
+    "hash": "bfd414e4330318df2e51deb35db271a7395afd6ecb77dbac84bb7b8a11622f5c"
+  }
+}
