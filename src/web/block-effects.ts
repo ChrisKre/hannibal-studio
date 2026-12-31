@@ -74,6 +74,10 @@ export class Effects {
     return o;
   }
 
+  /** What stands on the ground and burns there, without the shade it throws. */
+  get things(): T.InstancedMesh[] {
+    return [...Object.values(this.parts), this.smoke, this.flames];
+  }
   /** Dust over the fight. */
   dust(list: Plan["dust"]): void {
     if (list.length > MAX_DUST) throw new Error(`too much dust: ${list.length} puffs, at most ${MAX_DUST}`);

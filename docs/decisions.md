@@ -66,6 +66,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - **The book style covers everything that tells:** signs, date, chapter and caption. Its headings are easy to read and in dark ink, because red belongs to Rome. Names on the map stay in Cinzel. The other sign styles stay available. [30 Dec][30look] [7 Dec][7f]
 - **The low sun, its dark nights and its weather are the light of every war series from now on,** Hannibal and Caesar, without a setting: [style guide](style.md#light). [30 Dec](decisions/2026-12-30-low-sun-is-the-default.md)
 - **The target look of every war series is the low sun:** warm light on the fight, long shadows, dark land around it, on a richer ground, river, smoke and fire ([picture](style.md#the-target)). The workshops work towards it. [30 Dec][30target]
+- **What is only planned, feared, remembered or told is shown on a page:** the land there turns into the parchment of the scorched chronicle, and the figures on it keep the colour of their side. [30 Dec](decisions/2026-12-30-a-page-for-what-does-not-happen.md)
 - **Light is worked on first,** then terrain and trees, water, the signs and cards, fire and fog, cities and camps: every colour is judged in the light. [30 Dec][30look]
 
 ## The campaign map

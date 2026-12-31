@@ -456,8 +456,10 @@ export function clearings(scene: Scene): Pair[] {
   }
   const wide = new Map(scene.file.groups.map((g) => [g.id, groupKit(g.element)?.clear]));
   const open = new Map(scene.file.groups.map((g) => [g.id, groupKit(g.element)?.open]));
+  // Who is only ever on a page fells no tree.
+  const unreal = new Set((scene.file.pages ?? []).filter((x) => !x.takes).flatMap((x) => x.groups));
   for (const [key, L] of tracks(scene))
-    for (const p of L.p) {
+    for (const p of unreal.has(key.slice(0, key.lastIndexOf("/"))) ? [] : L.p) {
       if (!p) continue;
       add(p);
       const o = open.get(key.slice(0, key.lastIndexOf("/"))) ?? 0;
@@ -680,7 +682,7 @@ export function signsOnMen(scene: Scene, bare: Footing, m: Moment, v: View, led:
 
 /** What the scene's own camera sees at a second, kept: a volley asks for each of its javelins. */
 const cameras = new WeakMap<Scene, Map<number, View>>();
-function cameraAt(scene: Scene, t: number): View {
+export function cameraAt(scene: Scene, t: number): View {
   let all = cameras.get(scene);
   if (!all) cameras.set(scene, (all = new Map()));
   let v = all.get(t);

@@ -22,8 +22,9 @@ import { TroopFigures } from "./troops.ts";
 import { Effects } from "./block-effects.ts";
 import { Finish, fineness } from "./block-finish.ts";
 import { Land } from "./block-land.ts";
-import { Light } from "./block-light.ts";
+import { type Hour, Light } from "./block-light.ts";
 import { F, fades, many, noiseSheet, shade, two } from "./block-material.ts";
+import { Pages, type PageShown } from "./block-page.ts";
 import { setWeather } from "./block-weather.ts";
 import { Woods } from "./block-woods.ts";
 import { Pieces } from "./block-pieces.ts";
@@ -77,6 +78,7 @@ export class BlockRenderer {
   /** Who leads an army on the campaign map; the page writes names round them. */
   readonly banners: Banners;
   private readonly cities: CityModels | null = null;
+  private readonly pages = new Pages();
   private readonly cam = new T.OrthographicCamera(-1, 1, 1, -1, 10, 1);
   readonly drawer: string;
   private size = [1, 1];
@@ -90,7 +92,7 @@ export class BlockRenderer {
     const gl = this.R.getContext() as WebGL2RenderingContext;
     this.card = !drawsOnProcessor(gl);
     this.drawer = drawerOf(gl);
-    this.banners = new Banners(this.scene, (map?: T.Texture) => two(new T.MeshBasicMaterial({ ...(map ? { map } : {}), vertexColors: true, side: T.DoubleSide, alphaTest: 0.5 })));
+    this.banners = new Banners(this.scene, (map?: T.Texture) => two(new T.MeshBasicMaterial({ ...(map ? { map } : {}), vertexColors: true, side: T.DoubleSide, alphaTest: 0.5 }), undefined, true, true));
     this.R.shadowMap.enabled = true;
     this.R.shadowMap.type = T.PCFShadowMap;
     this.R.shadowMap.autoUpdate = false;
@@ -102,7 +104,7 @@ export class BlockRenderer {
     this.land = new Land(this.scene, g, this.on, nz);
     this.light = new Light(this.scene, this.land.fill, nz, !!g.map);
 
-    const wood = two(new T.MeshToonMaterial({ vertexColors: true, gradientMap: shade }), fades);
+    const wood = two(new T.MeshToonMaterial({ vertexColors: true, gradientMap: shade }), fades, true, true);
     this.woods = new Woods(this.scene, g, this.on, nz);
     this.props = { canoe: many(this.scene, boatShape(), wood, 400, true), raft: many(this.scene, raftShape(), wood, 200, true), ship: many(this.scene, shipShape(), wood, 100, true), tusk: many(this.scene, tuskShape(), wood, 400, true) };
     this.effects = new Effects(this.scene, this.on, nz);
@@ -127,7 +129,7 @@ export class BlockRenderer {
         .replace("#include <color_fragment>", "if(top<.5){\n#include <color_fragment>\n}")
         .replace("#include <emissivemap_fragment>", "totalEmissiveRadiance+=mk*.16;");
       fades(q);
-    }, !!g.map);
+    }, !!g.map, true);
     const sheet = markSheet(!!g.map);
     this.blocks = many(this.scene, cube, mat, MAX_BLOCKS, true);
     this.blocks.setColorAt(0, new T.Color());
@@ -211,10 +213,10 @@ export class BlockRenderer {
       if (this.plates.has(key)) return;
       map.colorSpace = T.SRGBColorSpace;
       map.anisotropy = 8;
-      const toon = (color: string) => two(new T.MeshToonMaterial({ color, gradientMap: shade }));
+      const toon = (color: string) => two(new T.MeshToonMaterial({ color, gradientMap: shade }), undefined, true, true);
       const gold = toon(p.gold);
       // One unit wide. The plate leans back round its lower edge, so that the slanted camera looks at it nearly straight.
-      const plate = new T.Mesh(new T.BoxGeometry(1, 1, p.thick).translate(0, 0.5, 0), [gold, gold, gold, gold, two(new T.MeshBasicMaterial({ map })), gold]);
+      const plate = new T.Mesh(new T.BoxGeometry(1, 1, p.thick).translate(0, 0.5, 0), [gold, gold, gold, gold, two(new T.MeshBasicMaterial({ map }), undefined, true, true), gold]);
       plate.position.set(0, p.lift, p.forward);
       plate.rotation.x = (-p.tilt_degrees * Math.PI) / 180;
       const [w, h, d] = p.foot as [number, number, number];
@@ -241,11 +243,12 @@ export class BlockRenderer {
   /** Gives the graphics memory back; nothing can be drawn afterwards. */
   close(): void {
     this.finish.close();
+    this.pages.close();
     this.R.dispose();
     this.R.forceContextLoss();
   }
   /** Draws the plan into this.canvas, w × h pixels. `ss`: how many times finer it is drawn before it is made smaller. */
-  draw(p: Plan, w: number, h: number, o: { ss?: number; shadow?: number; cities?: CityStand[]; clear?: [number, number, number][] } = {}): void {
+  draw(p: Plan, w: number, h: number, o: { ss?: number; shadow?: number; cities?: CityStand[]; clear?: [number, number, number][]; page?: { plan: Plan; shown: PageShown } | null } = {}): void {
     const [ss, sub] = fineness(p.troops, o.ss ?? 1.5, h);
     const rt = this.finish.open(w, h, ss);
     this.aim(p.view, w, h);
@@ -289,7 +292,18 @@ export class BlockRenderer {
     this.R.render(this.scene, cam);
     const low = p.air.mist > 0 ? this.land.lowest(box) : 0;
     setWeather(this.finish.post.uniforms, p.air, hour.haze, cam, { x, y, mpu, low, deep: this.g.map ? 9000 : 90 }, p.t, !!this.g.map);
+    if (o.page) this.drawAlone(o.page.plan, hour, rt.width, rt.height);
+    this.pages.set(this.finish.post.uniforms, o.page?.shown ?? null, hour.night, h, ss);
     this.finish.draw(this.R, cam, w, h, sub, hour);
+  }
+
+  /** Who is on a page, alone and seen by the same camera, into a picture of its own. */
+  private drawAlone(p: Plan, hour: Hour, w: number, h: number): void {
+    this.place(this.troops(p), p.props, p.troops === "blocks" && !this.g.map);
+    this.effects.draw(p.camps, hour, []);
+    this.showPortraits(p.portraits);
+    const keep = new Set<T.Object3D>([this.blocks, ...(this.pieces?.things ?? []), ...Object.values(this.props), ...[...this.figures.values()].flatMap((f) => f.meshes), ...this.effects.things, ...this.plates.values()]);
+    this.pages.draw(this.R, this.scene, this.cam, keep, w, h);
   }
 
   private place(list: Block[], props: Prop[], cut: boolean): void {
