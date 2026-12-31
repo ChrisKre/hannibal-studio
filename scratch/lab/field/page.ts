@@ -132,7 +132,8 @@ r.plant([...r.on.map ? [] : (() => { const p: [number, number][] = []; for (let 
     drawFrame(ctx, assets, scene, m, u);
     for (const [text, x, y, a, b] of F.names) { const p = view.px([x, y]); words(ctx, text, p[0], p[1], 16, sm(t, a, a + 0.8) * (1 - sm(t, b, b + 0.8))); }
     if (F.kind === "sun") { const h = hoursAt(t), k = Math.min(11, Math.floor(h)); strip(`${ORD[k]} Stunde`, F.file.stage === "ilipa" ? (k < 1 ? "Rom hat gegessen, Hasdrubals Heer nicht" : `Hasdrubals Heer: ${k} ${k === 1 ? "Stunde" : "Stunden"} ohne Essen`) : "Kampf seit der siebten Stunde", 34 * u, H - 84 * u, sm(t, 1, 2), true); }
-    if (F.kind === "horn" && F.sound === "gergovia") strip("Schall läuft 340 Meter in der Sekunde", "Hell: zu hören. Dunkel: verschluckt", 34 * u, H - 92 * u, sm(t, 8, 9) * (1 - sm(t, 21, 22)));
+    // Whose ears the sound of the film has: the loudness of the call follows the loss reckoned at that place (call.py).
+    for (const [a, b, text] of F.hears ?? []) strip(text, "Hell: zu hören. Dunkel: verschluckt", 34 * u, H - 92 * u, sm(t, a, a + 0.6) * (1 - sm(t, b, b + 0.6)));
   }
   const dark = Math.max(1 - sm(t, 0, 0.7), sm(t, F.seconds - 0.8, F.seconds - 0.1)); if (dark > 0 && F.open?.[1] !== 0.1 && !q0.has("nofade")) { ctx.fillStyle = `rgba(4,4,8,${dark})`; ctx.fillRect(0, 0, W, H); }
   return canvas.toDataURL("image/jpeg", 0.95).split(",")[1];
