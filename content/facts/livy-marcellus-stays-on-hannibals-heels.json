@@ -23,5 +23,8 @@
   "status": "compared",
   "compared": {
     "hash": "cf62c6742393ecf4d516e4148897c0c0ced3a6884f6302614a3959e42fa28c10"
-  }
+  },
+  "disputed_by": [
+    "lazenby-numistro-perhaps-hannibals-win"
+  ]
 }

@@ -10,5 +10,8 @@
   "status": "compared",
   "compared": {
     "hash": "4529cf558d23371afc19ad4b41150312656e956e7d73d1eec42bd14f6b60a263"
-  }
+  },
+  "disputed_by": [
+    "livy-nobody-dares-take-spain"
+  ]
 }

@@ -1,8 +1,8 @@
 {
   "event": "battle-of-numistro",
-  "hash": "71490f9a22bf53ba9e7c52eec96fbad5493562ce0cc319f52ccbad9e3ff8d409",
+  "hash": "53fc869b6c3437bf83da98c2066df2741634660d83222460822f82f2e9e0ebec",
   "verdict": "supported",
-  "reason": "Livy 27.2 tells of the battle between Marcellus and Hannibal at Numistro, and Hoyos c10.4 and c12.1 place it in 210.",
+  "reason": "Livy 27.2 [4]-[8] tells of Marcellus and Hannibal fighting at Numistro until night. The guessed year 210 agrees with both Hoyos passages.",
   "by": "fact-verifier",
-  "date": "2026-12-30"
+  "date": "2026-12-31"
 }

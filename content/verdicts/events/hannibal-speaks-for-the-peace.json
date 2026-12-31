@@ -1,8 +1,8 @@
 {
   "event": "hannibal-speaks-for-the-peace",
-  "hash": "689017e2be7a73464638f5289696b176814d198f0c0a3178c643abd4f9c4fab2",
+  "hash": "17869d69747a8eb254113d77eba08965425bc9fb35500e19091c7c1eb55ec28b",
   "verdict": "supported",
-  "reason": "Polybius 15.19 has the senate accept on his advice and Livy 30.37.7-10 has him argue for the peace; neither gives a year, and the guessed 202 is not contradicted.",
+  "reason": "Polybius 15.19 says Hannibal pulled down the opposing speaker and that on his advice \"they resolved to sign the treaty\"; Livy 30.37 [7]-[10] has the same scene. The guessed year 202 is not contradicted; Lazenby p230 puts the end of the consular year, in March 201, after it.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

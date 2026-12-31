@@ -13,5 +13,8 @@
   "status": "compared",
   "compared": {
     "hash": "96e3f78a47dd2bad2b0128f2bb2a56e1d592a2b675a11294b7558fd9f26806f6"
-  }
+  },
+  "disputed_by": [
+    "aemilius-fears-the-plain"
+  ]
 }

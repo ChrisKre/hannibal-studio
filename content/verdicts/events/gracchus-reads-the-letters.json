@@ -1,0 +1,8 @@
+{
+  "event": "gracchus-reads-the-letters",
+  "hash": "3ce3d559e065ef7f4cff75d0d428495a680fee9e045e8e6db2d64cb99582c854",
+  "verdict": "supported",
+  "reason": "Livy 23.38 [2]-[4] has the ships put in at Cumae, where the consul Gracchus is, and has him read through the letters of Philip and Hannibal. Nothing contradicts the guessed year 215.",
+  "by": "fact-verifier",
+  "date": "2026-12-31"
+}

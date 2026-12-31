@@ -26,7 +26,8 @@
   "hook": "Polybius: forty days on foot from Lilybaeum in Sicily to Ariminum",
   "status": "compared",
   "disputed_by": [
-    "livy-sempronius-by-sea"
+    "livy-sempronius-by-sea",
+    "lazenby-forty-days-too-short"
   ],
   "compared": {
     "hash": "7c6b28fe5aac9e9b495311bd4f4b1933925eeaeea5ddb8daa477924c2982ca7c"
