@@ -85,19 +85,23 @@ export const numberOf = (k: Pick<Men, "foot" | "horse">): string => {
   const n = (k.foot ?? 0) + (k.horse ?? 0);
   return n ? `${n.toLocaleString("de-DE")} Mann` : "";
 };
-export function leaderAt(s: Scene, group: Group, n: Mark, t: number, wide: number, on: Footing, speed = 0): LeaderStand | null {
-  const who = group.leader;
-  if (!who) return null;
-  // Shown and large, each 0 to 1.
-  let [up, large] = [1, 1];
+/** How far a leader is shown and how large he is at a second, each 0 to 1. `first`: how large he is before his first key. */
+export function shownAt(who: Leader, beats: BeatTime[], t: number, first: 0 | 1): { up: number; large: number } {
+  let [up, large] = [1, first as number];
   for (const k of who.keys ?? []) {
-    const at = timeOf(k.at, s.beats);
+    const at = timeOf(k.at, beats);
     if (at > t) break;
     const u = k.seconds === 0 ? 1 : ease((t - at) / (k.seconds ?? 1));
     // Out of nothing he comes in the size he will have.
     if (k.show !== "hidden") large = mix(up < 0.01 ? (k.show === "large" ? 1 : 0) : large, k.show === "large" ? 1 : 0, u);
     up = mix(up, k.show === "hidden" ? 0 : 1, u);
   }
+  return { up, large };
+}
+export function leaderAt(s: Scene, group: Group, n: Mark, t: number, wide: number, on: Footing, speed = 0): LeaderStand | null {
+  const who = group.leader;
+  if (!who) return null;
+  const { up, large } = shownAt(who, s.beats, t, 1);
   const alpha = up * n.alpha;
   if (alpha < 0.02) return null;
   const holds = numbersOf(s, group.id);

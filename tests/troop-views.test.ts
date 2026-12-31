@@ -71,6 +71,17 @@ test("Trial: the banner is planted where the scene says, and stays there while t
   assert.ok(behind.x < -300, "a unit that looks east has it to the west");
 });
 
+test("Trial: the commander grows when he is named, in one calm movement from one foot, and never jumps", () => {
+  const leader = { person: "hannibal", keys: [{ at: "eins +4", show: "large", seconds: 2.5 }] };
+  const s = scene(file([unit("a", [0, 0], { ...nine, leader })], { views: "trial" }));
+  const seen = Array.from({ length: 121 }, (_, i) => planAt(s, land, 3 + i / 30).leaders[0]!);
+  assert.ok(Math.abs(seen.at(-1)!.side / seen[0]!.side - 2) < 0.01, "twice as large");
+  for (const [i, l] of seen.entries()) {
+    assert.ok(l.x === seen[0]!.x && l.y === seen[0]!.y, "his pole stays");
+    if (i) assert.ok(l.side >= seen[i - 1]!.side && l.side - seen[i - 1]!.side < 0.03 * seen[0]!.side, `calm at frame ${i}`);
+  }
+});
+
 test("Trial: a line stands closed at every width, faces ahead, and nobody in it is left behind on the way down", () => {
   const men = (n: number) => ({ men: [{ at: "eins", foot: n, assume: "invented" }] });
   const groups = [unit("a", [0, 0], men(9000)), unit("b", [0, 0], men(9000)), unit("c", [0, 0], { blocks: 8, ranks: 2 })];
