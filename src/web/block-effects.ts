@@ -21,7 +21,7 @@ const DUST_FS = `${PUFF_FS}float l=clamp(.55+2.2*(n-texture(nz,q+vec2(-.012,.014
 /** Dust lies flat, low over the ground: the men stand out of it. */
 const DUST_VS = "in vec3 own;out vec2 u;out vec3 k;void main(){u=uv*2.-1.;k=own;gl_Position=projectionMatrix*modelViewMatrix*instanceMatrix*vec4(position.x*SIZE,0.,-position.y*SIZE,1.);}";
 const FLAME_FS = `${PUFF_FS}vec3 c=mix(vec3(.75,.10,.015),vec3(1.9,.95,.28),a*a);oc=vec4(c*a*.45,0.);}`;
-const SMOKE_FS = `${PUFF_FS}float l=clamp(.5+2.6*(n-texture(nz,q+vec2(-.012,.014)).r)+.28*(u.y-u.x),0.,1.);oc=vec4(mix(vec3(.022,.020,.026),vec3(.175,.150,.140),l)*pale*a*.8+vec3(.62,.21,.045)*k.z*(.35+.9*l)*a*.8,a*.8);}`;
+const SMOKE_FS = `${PUFF_FS}float l=clamp(.5+2.6*(n-texture(nz,q+vec2(-.012,.014)).r)+.28*(u.y-u.x),0.,1.);oc=vec4(mix(vec3(.022,.020,.026),vec3(.175,.150,.140),l)*pale*a*.8+(k.z<0.?mix(vec3(.10,.098,.10),vec3(.40,.375,.35),l)*pale*a*.8:vec3(.62,.21,.045)*k.z*(.35+.9*l)*a*.8),a*.8);}`;
 const SHADOW_FS = `${PUFF_FS}oc=vec4(vec3(.010,.013,.022)*a*.30,a*.30);}`;
 
 const MAX_PARTS = 2000;
@@ -164,7 +164,8 @@ export class Effects {
       list.forEach((q, i) => {
         o.setMatrixAt(i, M.compose(P.set(q.x, q.z, -q.y), qa.identity(), S.setScalar(q.s)));
         const warm = lamps.reduce((k, l) => k + (l.k * l.r * l.r) / (l.r * l.r + 9 * ((q.x - l.x) ** 2 + (q.y - l.y) ** 2 + (q.z - l.z) ** 2)), 0);
-        own.array.set([q.id, q.alpha, warm], i * 3);
+        // A pale puff says so by a number below nothing: it catches no fire's light.
+        own.array.set([q.id, q.alpha, q.pale ? -1 : warm], i * 3);
       });
       o.count = list.length;
       o.instanceMatrix.needsUpdate = own.needsUpdate = true;

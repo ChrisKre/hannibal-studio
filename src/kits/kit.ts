@@ -99,6 +99,8 @@ export interface Puff {
   s: number;
   id: number;
   alpha: number;
+  /** Pale smoke, as from damp wood and leaves: a sign meant to be seen. */
+  pale?: true;
 }
 export interface Glow {
   x: number;
