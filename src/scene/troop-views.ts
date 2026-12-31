@@ -36,7 +36,8 @@ export function changing(s: Scene, t: number): number | null {
 }
 
 /** How many blocks a unit has: one for 1,000 men where it says its number, else the unit of its kind. */
-function gridOf(p: Piece, thousands: number | null): { files: number; ranks: number; count: number } {
+function gridOf(p: Piece, thousands: number | null, deep?: number): { files: number; ranks: number; count: number } {
+  if (deep) return { files: Math.ceil((thousands ?? p.files * p.ranks) / deep), ranks: deep, count: thousands ?? p.files * p.ranks };
   if (!thousands) return { files: p.files, ranks: p.ranks, count: p.files * p.ranks };
   const files = Math.min(thousands, Math.max(p.files, Math.ceil(thousands / p.ranks)));
   return { files, ranks: Math.ceil(thousands / files), count: thousands };
@@ -46,19 +47,20 @@ const kept = new Map<string, Piece & { count: number }>();
  * The make of a unit on trial: its large blocks, or its men on the very same ground, a man's block being smaller. So each man
  * stands inside the block he comes from. `kind`: the kind of piece (pieces.ts).
  */
-export function unitOnTrial(kind: string, look: "blocks" | "men", men: Group["men"]): Piece & { count: number } {
-  const n = men?.length ? Math.max(1, Math.round(((men[0]!.foot ?? 0) + (men[0]!.horse ?? 0)) / 1000)) : null;
-  const key = `${kind} ${look} ${n}`;
+export function unitOnTrial(kind: string, look: "blocks" | "men", g: Pick<Group, "men" | "blocks" | "ranks">): Piece & { count: number } {
+  const men = g.men;
+  const n = g.blocks ?? (men?.length ? Math.max(1, Math.round(((men[0]!.foot ?? 0) + (men[0]!.horse ?? 0)) / 1000)) : null);
+  const key = `${kind} ${look} ${n} ${g.ranks}`;
   let out = kept.get(key);
   if (out) return out;
   const [small, large] = [PIECES[kind]!, PIECES[`${kind}.large`]!];
-  const g = gridOf(large, n);
-  if (look === "blocks") out = { ...large, ...g };
+  const grid = gridOf(large, n, g.ranks);
+  if (look === "blocks") out = { ...large, ...grid };
   else {
-    const files = Math.max(1, Math.round((g.files * small.files) / large.files));
-    const ranks = Math.max(1, Math.round((g.ranks * small.ranks) / large.ranks));
+    const files = Math.max(1, Math.round((grid.files * small.files) / large.files));
+    const ranks = Math.max(1, Math.round((grid.ranks * small.ranks) / large.ranks));
     // As long and as wide as the blocks together.
-    const [deep, wide] = [(g.ranks - 1) * large.gap[0]! + large.block[0]!, (g.files - 1) * large.gap[1]! + large.block[1]!];
+    const [deep, wide] = [(grid.ranks - 1) * large.gap[0]! + large.block[0]!, (grid.files - 1) * large.gap[1]! + large.block[1]!];
     out = { ...small, files, ranks, count: files * ranks, gap: [deep / ranks, wide / files] };
   }
   kept.set(key, out);
@@ -102,7 +104,8 @@ export function bannerClose(s: Scene, g: Group, n: Mark, h: number, deep: number
   const alpha = up * n.alpha;
   if (alpha < 0.02) return null;
   const side = VIEWS.banner * wide;
-  const back = 0.5 * deep + 0.35 * side;
+  // Behind a line it stands clear of the troops beside its unit, for the cloth flies over them.
+  const back = 0.5 * deep + (s.file.lines?.some((l) => l.groups.includes(g.id)) ? 1.2 : 0.35) * side;
   const [x, y] = g.leader.place ? place(s.route, g.leader.place, s.named) : [n.x - Math.cos(h) * back, n.y + Math.sin(h) * back];
   return { of: `${n.group}/${n.index}`, person: g.leader.person, name: COMMANDERS[g.leader.person]!.name, number: "", x, y, z: bannerFoot(on, x, y, side), side, alpha, large: 0, go: 0 };
 }

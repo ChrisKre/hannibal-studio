@@ -79,6 +79,8 @@
   "views": {
     "about": "On trial, not decided (#977): only for a scene that says views: trial (src/scene/troop-views.ts). size: units on close ground against their size in the battle, the same on the screen out to hold_km; change: how much later the last rank of a unit turns from block to men than the first; banner: the width of the commander's cloth on close ground, a share of the picture's width; open_m: how far round a unit that stands no tree grows; ground: what an army of blocks on the campaign map stands on, in place of campaign.trodden",
     "size": 0.92, "hold_km": 26, "change": { "stagger": 0.35, "low": 0.45 }, "banner": 0.026, "open_m": 320,
+    "line": { "about": "units side by side as one front: the gap between two and how far the front rank stands back from its course, in units of a piece; how far round each no tree grows, in metres", "gap": 9, "back": 17, "open_m": 560 },
+    "chain": { "about": "an army on the march: one block for 1,000 men [length, width, height], a wagon with its oxen, the gap from link to link, all in units of a piece", "block": [22, 18, 14], "wagon": 34, "gap": 7 },
     "ground": { "size": [1.42, 0.1], "top": "#4d4027", "side": "#33291a", "mark": "#4d4027" }
   },
   "pieces": {

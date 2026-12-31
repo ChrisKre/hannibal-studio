@@ -8,7 +8,7 @@ import style from "../../data/block-style.json" with { type: "json" };
 import tempo from "../../data/battle-tempo.json" with { type: "json" };
 import { leaning, stride, weighty } from "./block-moves.ts";
 import { battleBlocks, inBattle, LENGTH, siegeOf, wallOf, battlePlaces } from "./battle.ts";
-import { type CountryNow, countryOf, standCamp, standVillages } from "./country.ts";
+import { campReach, type CountryNow, countryOf, standCamp, standVillages } from "./country.ts";
 import { type Dust, dustAt, type Trodden, trodden } from "./dust.ts";
 import { gather } from "../kits/banner/gather.ts";
 import { bannerFoot, COMMANDERS, type LeaderStand, leaderWide, swingOf } from "../kits/banner/index.ts";
@@ -35,6 +35,7 @@ import { kindOfPiece, madeFor, pieceOf, PIECES } from "./pieces.ts";
 import { COLOURS, OTHERS } from "./settings.ts";
 import { shownSpans } from "./shown.ts";
 import { onTheirWay, takeOver, type TakeOver } from "./take-over.ts";
+import { arranged, cart, chainAt } from "./troop-lines.ts";
 import { bannerClose, changing, onTrial, sinks, unitOnTrial, unitSize, VIEWS } from "./troop-views.ts";
 
 /** A number between 0 and 1 that follows from its place in the list alone. */
@@ -469,6 +470,8 @@ export function clearings(scene: Scene): Pair[] {
   // Who is only ever on a page fells no tree.
   const unreal = new Set((scene.file.pages ?? []).filter((x) => !x.takes).flatMap((x) => x.groups));
   if (stood) for (const g of scene.file.groups) if (g.leader?.place) add(place(scene.route, g.leader.place, scene.named));
+  // A line steps together on the way down: the ground of its widest picture stays open.
+  const lined = new Set((stood ? scene.file.lines ?? [] : []).flatMap((l) => l.groups));
   let last: Pair | null = null;
   for (const [key, L] of tracks(scene))
     for (const p of unreal.has(key.slice(0, key.lastIndexOf("/"))) ? [] : L.p) {
@@ -476,7 +479,7 @@ export function clearings(scene: Scene): Pair[] {
       add(p);
       const still = stood?.has(key.slice(0, key.lastIndexOf("/"))) && last && Math.hypot(p[0] - last[0], p[1] - last[1]) < 0.5;
       last = p;
-      const o = still ? VIEWS.open_m : open.get(key.slice(0, key.lastIndexOf("/"))) ?? 0;
+      const o = lined.has(key.slice(0, key.lastIndexOf("/"))) ? VIEWS.line.open_m : still ? VIEWS.open_m : open.get(key.slice(0, key.lastIndexOf("/"))) ?? 0;
       for (let a = -o; a < o; a += 120) for (let b = -o; b < o; b += 120) if (Math.hypot(a, b) < o) add([p[0] + a, p[1] + b]);
       const r = wide.get(key.slice(0, key.lastIndexOf("/")));
       if (r) for (let i = 0; i < 8; i++) add([p[0] + r * Math.cos((i * Math.PI) / 4), p[1] + r * Math.sin((i * Math.PI) / 4)]);
@@ -775,7 +778,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
   /** On trial units on close ground have a make and a size of their own, and blocks may be turning into men (troop-views.ts). */
   const trial = !on.map && onTrial(scene.file);
   const change = trial ? changing(scene, t) : null;
-  const pieceAt = (n: Mark, look: "blocks" | "men") => (trial ? unitOnTrial(pieceOf(n.element, n.side), look, scene.file.groups.find((q) => q.id === n.group)?.men) : PIECES[made(n)]!);
+  const pieceAt = (n: Mark, look: "blocks" | "men") => (trial ? unitOnTrial(pieceOf(n.element, n.side), look, scene.file.groups.find((q) => q.id === n.group) ?? {}) : PIECES[made(n)]!);
   const u1 = trial ? mpu * unitSize(mpu) : u0;
   /** A unit standing in its square, or stretched into two files along the way it came (`column` 0 to 1). */
   const unit = (n: Mark, id: number, h: number, speed: number, column: number, way: Pair[], columnWas = column, look: "blocks" | "men" = m.troops === "blocks" ? "blocks" : "men") => {
@@ -887,6 +890,23 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
     }
   };
 
+  /** On trial an army on the march is a chain of small blocks on its track, wagons between them. */
+  const chain = (n: Mark, g: Group, id: number, go: number) => {
+    const at = m.marks.filter((q) => q.element === "camp").map((q) => ({ x: q.x, y: q.y, r: campReach(mpu) })).sort((p, q) => Math.hypot(p.x - n.x, p.y - n.y) - Math.hypot(q.x - n.x, q.y - n.y))[0] ?? null;
+    const size = VIEWS.chain.block.map((q) => q * CLOSE.unit * u1);
+    for (const w of chainAt(country!.tracks[g.chain!.track]!, [n.x, n.y], unitOnTrial(pieceOf(n.element, n.side), "blocks", g).count, g.chain!.wagon_after, mpu, at)) {
+      const shown = w.shown * n.alpha;
+      if (shown <= 0.02) continue;
+      walking.push([w.x, w.y]);
+      if (w.wagon) {
+        cart(camps, { ...w, shown }, 31 * id, go, mpu, { H, t, mpu, size: sizeAt(mpu), height: on.height, map: false, id, side: sideOf(n.side), marks: m.marks });
+        continue;
+      }
+      const hop = Math.max(0, Math.sin(6 * t + 6 * H(w.i, id))) * 1.6 * CLOSE.unit * u1 * go;
+      block({ x: w.x, y: w.y, z: on.height(w.x, w.y) + (size[2]! * shown) / 2 + hop, h: w.h, up: level(on, w.x, w.y, size[0]!).up }, size.map((q) => q * shown), n.side, PIECES[pieceOf(n.element, n.side)]!.mark as MarkSign);
+      blocks[blocks.length - 1]!.front = 1;
+    }
+  };
   for (const n of m.marks) {
     if (n.alpha <= 0.02) continue;
     const [a, there] = [n.alpha, seen(n.alpha)];
@@ -1053,10 +1073,14 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
         props.push(...all.props);
         continue;
       }
+      if (trial && g.chain) {
+        chain(n, g, id, Math.min(1, speed / (6 * mpu)));
+        continue;
+      }
       const p = pieceAt(n, m.troops === "blocks" ? "blocks" : "men");
       const long = (on.map ? style.campaign.column.larger : 1) * (Math.ceil((p.ranks * p.files) / 2) + 1) * p.gap[0]! * CLOSE.unit * u1;
       const way = behind(track, t, [n.x, n.y], Math.max(long, 40 * mpu), FORM.moved + FORM.over + 1);
-      const hd = headingOf(track, t, on, h);
+      const hd = trial && arranged(scene.file, n.group) ? h : headingOf(track, t, on, h);
       unit(n, id, hd, speed, columnAt(t, [n.x, n.y]), way, columnAt(t - 0.25, old));
       if (change !== null) {
         // The blocks these men stand in are no neighbours of theirs: nobody makes room for them.

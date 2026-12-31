@@ -4,6 +4,7 @@ import { test } from "node:test";
 import type { Footing } from "../src/scene/block-ground.ts";
 import { type Block, notInBlocks, planAt } from "../src/scene/blocks.ts";
 import { resolve, type Scene, type SceneFile, type Script } from "../src/scene/model.ts";
+import { chainAt } from "../src/scene/troop-lines.ts";
 import { sinks, unitSize } from "../src/scene/troop-views.ts";
 
 const script: Script = { title: "Invented", beats: [{ id: "eins", text: Array(20).fill("Wort").join(" "), see: "…" }] } as Script;
@@ -68,4 +69,47 @@ test("Trial: the banner is planted where the scene says, and stays there while t
   }
   const behind = planAt(scene(file([unit("a", [0, 0], { ...nine, leader: { person: "hannibal" } })], { views: "trial" })), land, 1).leaders[0]!;
   assert.ok(behind.x < -300, "a unit that looks east has it to the west");
+});
+
+test("Trial: a line stands closed at every width, faces ahead, and nobody in it is left behind on the way down", () => {
+  const men = (n: number) => ({ men: [{ at: "eins", foot: n, assume: "invented" }] });
+  const groups = [unit("a", [0, 0], men(9000)), unit("b", [0, 0], men(9000)), unit("c", [0, 0], { blocks: 8, ranks: 2 })];
+  // A front that bends towards the foe in the east.
+  const lines = [{ groups: ["a", "b", "c"], front: [[-1500, 6000], [0, 2000], [0, -2000], [-1500, -6000]], middle: [0, 0], faces: [5000, 0], assume: "invented" }];
+  const s = scene(file(groups, { views: "trial", lines, camera: [{ at: "eins", look: [0, 0], width_km: 24 }, { at: "eins +1", seconds: 6, look: [0, 0], width_km: 5 }] }));
+  for (const t of [0, 3, 5, 9]) {
+    const p = planAt(s, land, t);
+    const mpu = p.view.mpu;
+    const of = (id: string) => p.blocks.filter((b) => b.of === `${id}/0`);
+    const [a, b, c] = ["a", "b", "c"].map(of) as [Block[], Block[], Block[]];
+    assert.deepEqual([a.length, b.length, c.length], [9, 9, 8]);
+    // From left to right as they look: from north to south.
+    const y = (L: Block[]) => L.reduce((n, q) => n + q.y, 0) / L.length;
+    assert.ok(y(a) > y(b) && y(b) > y(c));
+    const least = (L: Block[], M: Block[]) => Math.min(...L.flatMap((q) => M.map((r) => Math.hypot(q.x - r.x, q.y - r.y) - (q.L + r.L) / 2))) / mpu;
+    // In layout units: no gap a unit could stand in, and none in another.
+    for (const [L, M] of [[a, b], [b, c]] as const) assert.ok(least(L, M) > -2 && least(L, M) < 14, `at ${t} s ${least(L, M).toFixed(1)}`);
+    for (const q of b) assert.ok(Math.abs(Math.sin(q.h)) < 0.3 && Math.cos(q.h) > 0, `at ${t} s it looks ${q.h.toFixed(2)}`);
+  }
+});
+
+test("Trial: a line, a chain and troops in a camp are refused without the trial's word or half told", () => {
+  const line = { groups: ["a"], front: [[0, 0], [0, 100]], middle: [0, 50], faces: [100, 50], assume: "invented" };
+  assert.throws(() => scene(file([unit("a", [0, 0])], { lines: [line] })), /on trial only/);
+  assert.throws(() => scene(file([unit("a", [0, 0], { blocks: 2 })])), /on trial only/);
+  assert.throws(() => scene(file([unit("a", [0, 0])], { views: "trial", lines: [{ ...line, assume: "" }] })), /guess/);
+  assert.throws(() => scene(file([unit("a", [0, 0])], { views: "trial", lines: [line, line] })), /two lines/);
+  assert.throws(() => scene(file([unit("a", [0, 0], { inside: { camp: "x", at: [0, 0] } })], { views: "trial" })), /no camp/);
+});
+
+test("Trial: a chain follows its track, one block for 1,000 men and a wagon after every four, and goes in at the camp's gate", () => {
+  const track: [number, number][] = [[-20000, 0], [-10000, 0], [-10000, 8000]];
+  const links = chainAt(track, [-10000, 1500], 11, 4, 18.75, null);
+  assert.equal(links.filter((w) => !w.wagon).length, 11);
+  assert.equal(links.filter((w) => w.wagon).length, 2);
+  assert.ok(links.every((w) => Math.abs(w.y) < 1 || Math.abs(w.x + 10000) < 1), "on the track");
+  for (let i = 1; i < links.length; i++) assert.ok(Math.hypot(links[i]!.x - links[i - 1]!.x, links[i]!.y - links[i - 1]!.y) > 200, "nobody in another");
+  const gone = chainAt(track, [-10000, 8000], 11, 4, 18.75, { x: -10000, y: 8000, r: 700 });
+  assert.equal(gone[0]!.shown, 0);
+  assert.equal(gone.at(-1)!.shown, 1);
 });

@@ -24,6 +24,7 @@ import { compileIntents, type Intent } from "./intents.ts";
 import { CAMPAIGN, CITY_IDS, type Side, SIDES, TROOP_LOOK } from "./settings.ts";
 import { checkSigns, type Sign, type SignNow, signsAt } from "../kits/signs/index.ts";
 import type { Then } from "./block-map.ts";
+import { arrange, type Chain, checkLines, type InCamp, type TroopLine } from "./troop-lines.ts";
 import { checkViews, onTrial } from "./troop-views.ts";
 
 export type { Intent } from "./intents.ts";
@@ -149,6 +150,11 @@ export interface Group extends Lockable {
   banks?: BankKey[];
   /** For a ring of wagons: from when to when its wagons drive together; without it they stand. */
   gathers?: { from: string; to: string };
+  /** On trial (troop-lines.ts): it stands inside a camp; it marches as a chain on a track; how many blocks stand for a unit whose number nobody gives; in how many ranks. */
+  inside?: InCamp;
+  chain?: Chain;
+  blocks?: number;
+  ranks?: number;
   /** Hand keys. A group its intents move needs none: keys here override the compiled motion only where they are set. */
   keys: GroupKey[];
 }
@@ -359,6 +365,8 @@ export interface SceneFile extends Lockable, KitLists {
   troops?: TroopsKey[];
   /** On trial and off without it (#977, src/scene/troop-views.ts): blocks on both campaign views, men in the battle. */
   views?: "trial";
+  /** On trial (troop-lines.ts): units that stand as one closed line at every width of the picture. */
+  lines?: TroopLine[];
   /** Sound cues pinned to beats (#324); the elements' default cues come on top (src/sound/cues.ts). */
   sounds?: Cue[];
   /**
@@ -623,6 +631,7 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
   checkMen(file.groups, beats, (p) => place(route, p, named));
   checkHosts(file.groups, beats, onTrial(file));
   checkViews(file, beats);
+  checkLines(file);
   checkBanks(file, beats);
   checkSigns(scene);
   checkPages(file.pages, (w) => timeOf(w, beats), { groups: file.groups, fighting: [...file.falls.map((x) => x.group), ...file.fights.flatMap((x) => [x.a, x.b]), ...file.battles.flatMap((b) => b.units.map((u) => u.group)), ...(file.halts ?? []).flatMap((x) => x.groups)] });
@@ -897,6 +906,7 @@ export function momentOf(s: Scene, t: number): Moment {
     });
   }
 
+  arrange(s, marks, view.mpu);
   fightMarks(s, t, marks);
   const effects: Moment["effects"] = Object.fromEntries(KITS.map((k) => [k.list, []]));
   for (const { list, i, x, told, kit } of kitEntries(s)) {
