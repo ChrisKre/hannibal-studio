@@ -2,6 +2,7 @@
   "number": 14,
   "title": "Tarent bei Nacht",
   "status": "draft",
+  "opens": { "look": [1050000, 30000], "width_km": 420 },
   "script": "tarent-b",
   "span": {
     "from": "213",

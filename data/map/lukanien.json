@@ -1,0 +1,53 @@
+{
+ "about": "A valley in Lucania, for episode 14: the place where Gracchus died is not known, this one stands for it. Made for the storyboard.",
+ "projection": {
+  "kind": "transverse mercator, WGS 84",
+  "lon0": 15.6,
+  "lat0": 40.45,
+  "k0": 1,
+  "why": "Conformal, centred on the stage."
+ },
+ "stage": {
+  "west": -12000,
+  "east": 12000,
+  "south": -6800,
+  "north": 6800,
+  "cell": 16,
+  "why": "24 by 13.5 km, 16:9"
+ },
+ "water": {
+  "west": -12000,
+  "east": 12000,
+  "south": -6800,
+  "north": 6800,
+  "cell": 100,
+  "riverKm2": 40,
+  "plain": {
+   "radius": 1200,
+   "relief": 60,
+   "km2": 40
+  },
+  "thin": 3,
+  "why": "The streams of the place",
+  "tiles": [
+   "N40_00_E015_00"
+  ]
+ },
+ "tiles": [
+  "N40_00_E015_00"
+ ],
+ "relief": {
+  "azimuth": 315,
+  "altitude": 45,
+  "flat": 160,
+  "top": 1500,
+  "why": "Light from the north-west, as on the other stages."
+ },
+ "shots": {
+  "a": {
+   "x": 0,
+   "y": 0,
+   "width": 14400.0
+  }
+ }
+}

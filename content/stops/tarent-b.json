@@ -1,0 +1,194 @@
+{
+ "format": 1,
+ "script": "tarent-b",
+ "stage": "campaign",
+ "begins": "The episode goes back to 214 BC, more than two years before the end of episode 13, so it cannot take over its last stops. Hannibal stands near Capua, where episode 12 has him.",
+ "covers": [
+  "hafen-warum",
+  "hafen-fuenf",
+  "hafen-vergeblich",
+  "geiseln",
+  "krank",
+  "marsch-auswahl",
+  "ende-spanien"
+ ],
+ "rivers": [],
+ "stops": [
+  {
+   "id": "hafen-warum-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "hafen-warum",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-waits-before-tarentum",
+   "place": {
+    "near": "capua",
+    "east_km": 16,
+    "north_km": -14
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "livy-tarentum-a-port-for-philip"
+   ],
+   "assume": "Near Capua; the exact place is ours."
+  },
+  {
+   "id": "hafen-fuenf-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "hafen-fuenf",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-waits-before-tarentum",
+   "place": {
+    "near": "capua",
+    "east_km": 16,
+    "north_km": -14
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "livy-five-young-tarentines"
+   ],
+   "assume": "Near Capua; the exact place is ours."
+  },
+  {
+   "id": "hafen-vergeblich-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "hafen-vergeblich",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-waits-before-tarentum",
+   "place": {
+    "near": "tarentum",
+    "east_km": -24,
+    "north_km": 16
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "livy-hannibal-spares-the-land-of-tarentum"
+   ],
+   "assume": "Livy: his camp could be seen from the town; the exact place is ours.",
+   "came": {
+    "how": "march",
+    "facts": [
+     "livy-hannibal-spares-the-land-of-tarentum"
+    ],
+    "assume": "The course of the march is not told; the source gives where it leads."
+   }
+  },
+  {
+   "id": "krank-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "krank",
+    "cast": "hannibal"
+   },
+   "event": "tarentum-taken-by-night",
+   "place": {
+    "near": "tarentum",
+    "east_km": -74,
+    "north_km": 33
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "polybius-hannibal-plays-ill"
+   ],
+   "assume": "Polybius: three days' march from the town; the place is ours.",
+   "came": {
+    "how": "time",
+    "assume": "More than a year lies between; where he stood meanwhile is not told here."
+   }
+  },
+  {
+   "id": "marsch-auswahl-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "marsch-auswahl",
+    "cast": "hannibal"
+   },
+   "event": "tarentum-taken-by-night",
+   "place": {
+    "near": "tarentum",
+    "east_km": -52,
+    "north_km": 22
+   },
+   "ground": "plain",
+   "doing": "march",
+   "facts": [
+    "polybius-hannibal-plays-ill"
+   ],
+   "assume": "On the road to the town; the course is ours.",
+   "came": {
+    "how": "march",
+    "facts": [
+     "polybius-hannibal-plays-ill"
+    ],
+    "assume": "The course of the march is ours."
+   }
+  },
+  {
+   "id": "ende-spanien-gnaeus",
+   "army": "gnaeus-scipio",
+   "on": {
+    "card": "ende-spanien",
+    "cast": "gnaeus"
+   },
+   "event": "scipios-divide-their-army",
+   "place": {
+    "near": "new-carthage",
+    "east_km": -73,
+    "north_km": 324
+   },
+   "ground": "hills",
+   "doing": "march",
+   "facts": [
+    "livy-scipios-divide-their-army"
+   ],
+   "assume": "Livy names no place for the parting; ours lies south of the Ebro."
+  },
+  {
+   "id": "ende-spanien-publius",
+   "army": "publius-scipio",
+   "on": {
+    "card": "ende-spanien",
+    "cast": "publius"
+   },
+   "event": "scipios-divide-their-army",
+   "place": {
+    "near": "new-carthage",
+    "east_km": 77,
+    "north_km": 244
+   },
+   "ground": "hills",
+   "doing": "march",
+   "facts": [
+    "livy-scipios-divide-their-army"
+   ],
+   "assume": "Livy names no place for the parting; ours lies south of the Ebro."
+  }
+ ],
+ "passing": [
+  {
+   "card": "hafen-warum",
+   "cast": "schiffe",
+   "why": "Ships that stand for help that has not come."
+  },
+  {
+   "card": "marsch-auswahl",
+   "cast": "numider",
+   "why": "Eighty riders sent ahead; the army has its own stop."
+  },
+  {
+   "card": "ende-spanien",
+   "cast": "heere",
+   "why": "Three Carthaginian armies that episode 15 tells apart; here they are one picture."
+  }
+ ],
+ "leaves": []
+}

@@ -1,0 +1,4639 @@
+{
+  "format": 1,
+  "script": "tarent-b",
+  "episode": "tarent",
+  "version": 1,
+  "fidelity": "board",
+  "changes": [
+    {
+      "version": 1,
+      "what": "First storyboard of episode 14: eleven scenes, ten cuts, six maps, nothing drawn. The whole night of Tarentum plays in one place.",
+      "answers": []
+    }
+  ],
+  "approved": null,
+  "ideas": [
+    {
+      "id": "koepfe-und-haende",
+      "state": "used",
+      "beats": [
+        "benevent-koepfe"
+      ]
+    }
+  ],
+  "header": {
+    "stages": [
+      {
+        "stage": "tarent",
+        "beats": "Scene 1, auftakt-pfiff to titel",
+        "why": "The gate and the whistle."
+      },
+      {
+        "stage": "adria",
+        "beats": "Scene 2, hafen-warum to hafen-vergeblich",
+        "why": "Why he wants this town, and the first try."
+      },
+      {
+        "stage": "benevent",
+        "beats": "Scene 3, benevent-versprechen to benevent-sieg",
+        "why": "He cannot be everywhere: Hanno loses an army."
+      },
+      {
+        "stage": "adria",
+        "beats": "Scene 4, geiseln",
+        "why": "What turns Tarentum against Rome."
+      },
+      {
+        "stage": "tarent",
+        "beats": "Scene 5, schwur to jagd",
+        "why": "The plan, between the gate and the camp."
+      },
+      {
+        "stage": "adria",
+        "beats": "Scene 6, krank to marsch-auswahl",
+        "why": "Three days' distance."
+      },
+      {
+        "stage": "tarent",
+        "beats": "Scene 7, marsch-schlucht to burg-bilanz",
+        "why": "The night, the morning and the citadel."
+      },
+      {
+        "stage": "benevent",
+        "beats": "Scene 8, capua-hunger to capua-lager",
+        "why": "What goes wrong meanwhile."
+      },
+      {
+        "stage": "lukanien",
+        "beats": "Scene 9, gracchus-tal to gracchus-feuer",
+        "why": "The end of Gracchus."
+      },
+      {
+        "stage": "kampanien",
+        "beats": "Scene 10, ende-capua",
+        "why": "The ring round Capua."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 11, ende-spanien",
+        "why": "To Spain."
+      }
+    ],
+    "theme": "Block style, signs in the medieval book. No drawn scene; the boar at the gate, the feast and the ships on wheels could be shown in real men, if the owner wants them.",
+    "light": "The night of Tarentum is given by the source, from the evening in the ravine to the morning on the market. Everything else says on its card whether it is given or assumed.",
+    "counters": "Small men everywhere. Limestone men are Greeks, here Tarentines. Gauls are blue, as always. Flavus the Lucanian is a single man in the colour of the rebels.",
+    "standards": "Hannibal, Philemenus, Livius, Hanno, Gracchus, Fulvius and the two Scipios.",
+    "effects": "One fight of 40 to 60 seconds near Beneventum. Everything at Tarentum is short: 15 to 25 seconds, in the dark.",
+    "needs": [
+      "A city close up: houses, graves, a theatre, gates that open",
+      "A ship on wagons, pulled by men and mules",
+      "Cattle, a boar on a litter, hunters with dogs",
+      "People without shields",
+      "Portraits of Philemenus, Livius, Hanno, Fulvius and Gnaeus Scipio"
+    ],
+    "open": [
+      "The walls, gates and the market of Tarentum are our reading; a map of the ancient town from a book would be better before the scenes are built",
+      "The valley where Gracchus died is not known; ours lies in Lucania",
+      "The ground of Tarentum, Beneventum and Lucania is new, with this pull request; the coast is today's"
+    ]
+  },
+  "beats": [
+    {
+      "id": "auftakt-pfiff",
+      "made_from": "d998f12cd89b",
+      "stage": "tarent",
+      "camera": {
+        "start": "Scene 1. A gate in the wall of Tarentum, 1.6 km wide; at the end the whole city and its harbour, 10 km",
+        "end": "The same: the camera stands still",
+        "why": "The whole trick in one place: a gate and a man who is known there"
+      },
+      "happens": "Night. A dark city wall with a gap where the gate is, and one fire behind it. Outside, in the dark, stands a single figure. One word, and by the fire six red shields get up.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "philemenus",
+          "element": "counter.hero",
+          "side": "greeks",
+          "for": "philemenus",
+          "do": [],
+          "where": "Outside the gate",
+          "facts": [
+            "polybius-philemenus-the-hunter"
+          ]
+        },
+        {
+          "id": "wache",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "turn"
+          ],
+          "where": "Behind the gate, at the fire",
+          "facts": [
+            "polybius-philemenus-the-hunter"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "Behind the gate",
+          "tag": "assumed",
+          "why": "A guard at night has a fire"
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside him",
+          "facts": [
+            "polybius-philemenus-the-hunter"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "polybius-philemenus-the-hunter"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "The first sound of the episode is the whistle, before the narrator speaks",
+        "Cannot be drawn yet: a small door in a gate"
+      ],
+      "words": [
+        "Word on the map: 'Ein Pfiff'"
+      ],
+      "sound": "One whistle; a bolt",
+      "sources": [
+        {
+          "element": "philemenus: Outside the gate",
+          "tag": "fact",
+          "facts": [
+            "polybius-philemenus-the-hunter"
+          ]
+        },
+        {
+          "element": "wache: Behind the gate, at the fire",
+          "tag": "fact",
+          "facts": [
+            "polybius-philemenus-the-hunter"
+          ]
+        },
+        {
+          "element": "feuer: Behind the gate",
+          "tag": "assumed",
+          "why": "A guard at night has a fire"
+        },
+        {
+          "element": "wort: Beside him",
+          "tag": "fact",
+          "facts": [
+            "polybius-philemenus-the-hunter"
+          ]
+        },
+        {
+          "element": "The walls, the gates and the market",
+          "tag": "invented",
+          "why": "Drawn on today's ground after the course that is usually given; no passage we have gives the line"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "auftakt-eber",
+      "made_from": "c9115bc716b0",
+      "stage": "tarent",
+      "camera": {
+        "start": "Scene 1. A gate in the wall of Tarentum, 1.6 km wide; at the end the whole city and its harbour, 10 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The figure stands in the gate now, close to the guards. Only then the light widens a little to the right: behind him, in the dark, a thousand green shields stand and do not move.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "philemenus",
+          "element": "counter.hero",
+          "side": "greeks",
+          "for": "philemenus",
+          "do": [
+            "move"
+          ],
+          "where": "In the gate",
+          "facts": [
+            "polybius-boar-at-the-gate"
+          ]
+        },
+        {
+          "id": "wache",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "die"
+          ],
+          "where": "At the fire, bent forward",
+          "facts": [
+            "polybius-boar-at-the-gate"
+          ]
+        },
+        {
+          "id": "libyer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "Outside, in the dark",
+          "facts": [
+            "polybius-boar-at-the-gate"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "Behind the gate",
+          "tag": "assumed",
+          "why": "A guard at night has a fire"
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the men in the dark",
+          "facts": [
+            "polybius-boar-at-the-gate"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "polybius-philemenus-the-hunter"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "The viewer sees the thousand men before the guard does; he never does",
+        "Cannot be drawn yet: four hunters with a boar on a litter"
+      ],
+      "words": [
+        "Word on the map: 'Tausend Mann im Dunkel'"
+      ],
+      "sound": "Heavy steps, then nothing",
+      "sources": [
+        {
+          "element": "philemenus: In the gate",
+          "tag": "fact",
+          "facts": [
+            "polybius-boar-at-the-gate"
+          ]
+        },
+        {
+          "element": "wache: At the fire, bent forward",
+          "tag": "fact",
+          "facts": [
+            "polybius-boar-at-the-gate"
+          ]
+        },
+        {
+          "element": "libyer: Outside, in the dark",
+          "tag": "fact",
+          "facts": [
+            "polybius-boar-at-the-gate"
+          ]
+        },
+        {
+          "element": "feuer: Behind the gate",
+          "tag": "assumed",
+          "why": "A guard at night has a fire"
+        },
+        {
+          "element": "wort: Over the men in the dark",
+          "tag": "fact",
+          "facts": [
+            "polybius-boar-at-the-gate"
+          ]
+        },
+        {
+          "element": "The walls, the gates and the market",
+          "tag": "invented",
+          "why": "Drawn on today's ground after the course that is usually given; no passage we have gives the line"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "titel",
+      "made_from": "f5b578765818",
+      "stage": "tarent",
+      "camera": {
+        "start": "Scene 1. A gate in the wall of Tarentum, 1.6 km wide; at the end the whole city and its harbour, 10 km",
+        "end": "The same: the camera stands still",
+        "why": "The title page of the series, 8 seconds"
+      },
+      "happens": "The scorched page of the chronicle. In its window: the heel of Italy and the sea around it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "titel",
+          "element": "sign.question",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "On the page",
+          "tag": "assumed",
+          "why": "The episode's title, no claim"
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "no hour",
+        "sure": "assumed",
+        "why": "A title, not a moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Drawn by the studio's own title card; the fire opens over the view of the next scene"
+      ],
+      "words": [
+        "Title: 'Folge 14: Tarent bei Nacht'"
+      ],
+      "sources": [
+        {
+          "element": "titel: On the page",
+          "tag": "assumed",
+          "why": "The episode's title, no claim"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "hafen-warum",
+      "made_from": "09e1c2dad27b",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 2. Southern Italy, 820 km wide; at the end the heel of Italy, 330 km",
+        "end": "The same: the camera stands still",
+        "why": "Why this town: a harbour, and where it lies"
+      },
+      "happens": "Southern Italy from above. Hannibal's banner stands near Capua, far from any harbour. At the other end of the land a town by the water lights up, and off its bay three green ships wait.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Near Capua",
+          "facts": [
+            "livy-tarentum-a-port-for-philip"
+          ]
+        },
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "In the gulf, waiting",
+          "facts": [
+            "livy-tarentum-a-port-for-philip"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Tarentum",
+          "facts": [
+            "livy-tarentum-a-port-for-philip"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The ships are a wish: pale, on the scorched page (#928)"
+      ],
+      "words": [
+        "Word on the map: 'Ein Hafen für die Verstärkung'",
+        "City name: 'Tarent'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Near Capua",
+          "tag": "fact",
+          "facts": [
+            "livy-tarentum-a-port-for-philip"
+          ]
+        },
+        {
+          "element": "schiffe: In the gulf, waiting",
+          "tag": "fact",
+          "facts": [
+            "livy-tarentum-a-port-for-philip"
+          ]
+        },
+        {
+          "element": "wort: Beside Tarentum",
+          "tag": "fact",
+          "facts": [
+            "livy-tarentum-a-port-for-philip"
+          ]
+        },
+        {
+          "element": "The ships in the gulf",
+          "tag": "invented",
+          "why": "They stand for help that has not come"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "hafen-fuenf",
+      "made_from": "1754d4a7978b",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 2. Southern Italy, 820 km wide; at the end the heel of Italy, 330 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Five small limestone men set out from Tarentum. Their line crosses the mountains and ends at Hannibal's banner.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Near Capua, small",
+          "facts": [
+            "livy-five-young-tarentines"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Tarentum to Hannibal's camp",
+          "facts": [
+            "livy-five-young-tarentines"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "They were his prisoners and he sent them home: the kindness of episode 7 pays now"
+      ],
+      "words": [
+        "Word at the way: 'Fünf junge Adlige kommen zu ihm'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Near Capua, small",
+          "tag": "fact",
+          "facts": [
+            "livy-five-young-tarentines"
+          ]
+        },
+        {
+          "element": "weg: From Tarentum to Hannibal's camp",
+          "tag": "fact",
+          "facts": [
+            "livy-five-young-tarentines"
+          ]
+        },
+        {
+          "element": "The course of the way",
+          "tag": "invented",
+          "why": "No source describes it"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "hafen-vergeblich",
+      "made_from": "832812972a16",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 2. Southern Italy, 820 km wide; at the end the heel of Italy, 330 km",
+        "end": "Closes once from 820 to 330 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Closer: the heel of Italy. The green banner stands before Tarentum. Nothing burns, nobody comes out. The banner waits, and then it goes away again.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "North-west of the town",
+          "facts": [
+            "livy-hannibal-spares-the-land-of-tarentum"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the town",
+          "facts": [
+            "livy-hannibal-spares-the-land-of-tarentum"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "No smoke over the fields: he spares them"
+      ],
+      "words": [
+        "Word on the map: 'Drei Tage zu spät'"
+      ],
+      "sound": "Wind in standing corn",
+      "sources": [
+        {
+          "element": "hannibal: North-west of the town",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-spares-the-land-of-tarentum"
+          ]
+        },
+        {
+          "element": "wort: Beside the town",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-spares-the-land-of-tarentum"
+          ]
+        },
+        {
+          "element": "Where exactly",
+          "tag": "invented",
+          "why": "Livy says only that the camp could be seen from the walls"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "benevent-versprechen",
+      "made_from": "ab553748bcbd",
+      "stage": "benevent",
+      "camera": {
+        "start": "Scene 3. The plain near Beneventum, 6 km wide; the fight, 3.6 km",
+        "end": "The same: the camera stands still",
+        "why": "One field, from the promise to the end"
+      },
+      "happens": "A plain by a river, wooded hills round it. On the left red blocks, on the right green ones. The red banner goes along its own front and stops in the middle.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "tiberius-gracchus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "tiberius-gracchus",
+          "do": [
+            "move"
+          ],
+          "where": "Before his front",
+          "facts": [
+            "livy-freedom-for-a-head"
+          ]
+        },
+        {
+          "id": "hanno",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hanno",
+          "do": [],
+          "where": "Behind his line",
+          "facts": [
+            "livy-hanno-loses-his-army-at-beneventum"
+          ]
+        },
+        {
+          "id": "sklaven",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "West side",
+          "facts": [
+            "livy-freedom-for-a-head"
+          ]
+        },
+        {
+          "id": "hannos",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "East side",
+          "facts": [
+            "livy-hanno-loses-his-army-at-beneventum"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the speaker",
+          "facts": [
+            "livy-freedom-for-a-head"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Speech bubble: 'Freiheit für den Kopf eines Feindes!' Gracchus, nach Livius 24.14"
+      ],
+      "sources": [
+        {
+          "element": "tiberius-gracchus: Before his front",
+          "tag": "fact",
+          "facts": [
+            "livy-freedom-for-a-head"
+          ]
+        },
+        {
+          "element": "hanno: Behind his line",
+          "tag": "fact",
+          "facts": [
+            "livy-hanno-loses-his-army-at-beneventum"
+          ]
+        },
+        {
+          "element": "sklaven: West side",
+          "tag": "fact",
+          "facts": [
+            "livy-freedom-for-a-head"
+          ]
+        },
+        {
+          "element": "hannos: East side",
+          "tag": "fact",
+          "facts": [
+            "livy-hanno-loses-his-army-at-beneventum"
+          ]
+        },
+        {
+          "element": "worte: Beside the speaker",
+          "tag": "fact",
+          "facts": [
+            "livy-freedom-for-a-head"
+          ]
+        },
+        {
+          "element": "The battlefield",
+          "tag": "invented",
+          "why": "Livy: about three miles from Beneventum, by the river Calor; the spot is ours"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "benevent-koepfe",
+      "made_from": "1b50f371e0d1",
+      "stage": "benevent",
+      "camera": {
+        "start": "Scene 3. The plain near Beneventum, 6 km wide; the fight, 3.6 km",
+        "end": "Closes once from 6 to 3.6 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Close on the front. The lines are locked. In the red line gaps open: men have stopped, bent down, and stand with one hand full. The banner behind them shouts, and the line closes up.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "tiberius-gracchus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "tiberius-gracchus",
+          "do": [],
+          "where": "Behind the line",
+          "facts": [
+            "livy-heads-stall-the-battle"
+          ]
+        },
+        {
+          "id": "hanno",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hanno",
+          "do": [],
+          "where": "Behind his line",
+          "facts": [
+            "livy-hanno-loses-his-army-at-beneventum"
+          ]
+        },
+        {
+          "id": "sklaven",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "fight"
+          ],
+          "where": "In the middle, in contact",
+          "facts": [
+            "livy-heads-stall-the-battle"
+          ]
+        },
+        {
+          "id": "hannos",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "fight"
+          ],
+          "where": "Opposite",
+          "facts": [
+            "livy-heads-stall-the-battle"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the front",
+          "facts": [
+            "livy-heads-stall-the-battle"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The heads are only spoken, never shown; what is seen is the gaps in the line"
+      ],
+      "words": [
+        "Word on the map: 'In der Hand kein Schwert, sondern ein Kopf'"
+      ],
+      "sound": "The noise drops where the men stop",
+      "sources": [
+        {
+          "element": "tiberius-gracchus: Behind the line",
+          "tag": "fact",
+          "facts": [
+            "livy-heads-stall-the-battle"
+          ]
+        },
+        {
+          "element": "hanno: Behind his line",
+          "tag": "fact",
+          "facts": [
+            "livy-hanno-loses-his-army-at-beneventum"
+          ]
+        },
+        {
+          "element": "sklaven: In the middle, in contact",
+          "tag": "fact",
+          "facts": [
+            "livy-heads-stall-the-battle"
+          ]
+        },
+        {
+          "element": "hannos: Opposite",
+          "tag": "fact",
+          "facts": [
+            "livy-heads-stall-the-battle"
+          ]
+        },
+        {
+          "element": "wort: Over the front",
+          "tag": "fact",
+          "facts": [
+            "livy-heads-stall-the-battle"
+          ]
+        },
+        {
+          "element": "The battlefield",
+          "tag": "invented",
+          "why": "Livy: about three miles from Beneventum, by the river Calor; the spot is ours"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "benevent-sieg",
+      "made_from": "5e1dc05b4654",
+      "stage": "benevent",
+      "camera": {
+        "start": "Scene 3. The plain near Beneventum, 6 km wide; the fight, 3.6 km",
+        "end": "Opens once from 3.6 to 6 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The green line cracks in the middle. Everything runs to the camp on the right, and the red blocks run in with them through the same gate. Of the green crowd a handful is left.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "tiberius-gracchus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "tiberius-gracchus",
+          "do": [
+            "move"
+          ],
+          "where": "Follows",
+          "facts": [
+            "livy-hanno-loses-his-army-at-beneventum"
+          ]
+        },
+        {
+          "id": "sklaven",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Through the gate",
+          "facts": [
+            "livy-hanno-loses-his-army-at-beneventum"
+          ]
+        },
+        {
+          "id": "hannos",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "rout",
+            "die"
+          ],
+          "where": "Into their camp",
+          "facts": [
+            "livy-hanno-loses-his-army-at-beneventum"
+          ]
+        },
+        {
+          "id": "wall",
+          "element": "rampart",
+          "side": "carthage",
+          "do": [],
+          "where": "Round Hanno's camp",
+          "facts": [
+            "livy-hanno-loses-his-army-at-beneventum"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the camp",
+          "facts": [
+            "livy-hanno-loses-his-army-at-beneventum"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "At the end the red men throw their arms up: they are free",
+        "The battle lasts 40 to 60 seconds over two cards"
+      ],
+      "words": [
+        "Word on the map: 'Von 18.000 keine 2.000'"
+      ],
+      "sound": "One long shout",
+      "sources": [
+        {
+          "element": "tiberius-gracchus: Follows",
+          "tag": "fact",
+          "facts": [
+            "livy-hanno-loses-his-army-at-beneventum"
+          ]
+        },
+        {
+          "element": "sklaven: Through the gate",
+          "tag": "fact",
+          "facts": [
+            "livy-hanno-loses-his-army-at-beneventum"
+          ]
+        },
+        {
+          "element": "hannos: Into their camp",
+          "tag": "fact",
+          "facts": [
+            "livy-hanno-loses-his-army-at-beneventum"
+          ]
+        },
+        {
+          "element": "wall: Round Hanno's camp",
+          "tag": "fact",
+          "facts": [
+            "livy-hanno-loses-his-army-at-beneventum"
+          ]
+        },
+        {
+          "element": "wort: Over the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-hanno-loses-his-army-at-beneventum"
+          ]
+        },
+        {
+          "element": "The battlefield",
+          "tag": "invented",
+          "why": "Livy: about three miles from Beneventum, by the river Calor; the spot is ours"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "geiseln",
+      "made_from": "5276fd1c65dc",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 4. Southern Italy, 820 km wide, as in scene 2",
+        "end": "The same: the camera stands still",
+        "why": "Two towns, one deed: Rome acts, Tarentum answers"
+      },
+      "happens": "The wide map again, evening. A small limestone line leaves Rome to the south. It gets as far as Tarracina. There it stops, and it goes back.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Rome to Tarracina",
+          "facts": [
+            "livy-tarentine-hostages-killed"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "livy-tarentine-hostages-killed"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "The rock is not shown; the line goes back to Rome and goes out"
+      ],
+      "words": [
+        "Word at the way: 'Bis Tarracina, weiter nicht'",
+        "Label: 'Tarracina'"
+      ],
+      "sound": "A door; steps; nothing",
+      "sources": [
+        {
+          "element": "weg: From Rome to Tarracina",
+          "tag": "fact",
+          "facts": [
+            "livy-tarentine-hostages-killed"
+          ]
+        },
+        {
+          "element": "The course of the flight",
+          "tag": "invented",
+          "why": "Only the end, Tarracina, is given"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "schwur",
+      "made_from": "902bdf4e1426",
+      "stage": "tarent",
+      "camera": {
+        "start": "Scene 5. The gate, 4 km wide; Hannibal's camp, 3 km; the hunter's gate, 1.6 km",
+        "end": "The same: the camera stands still",
+        "why": "From the gate to the camp and back: the way they will go many times"
+      },
+      "happens": "Night over Tarentum. Two small groups go out through the gate, one of them round a small banner. The guards let them pass.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "philemenus",
+          "element": "counter.hero",
+          "side": "greeks",
+          "for": "philemenus",
+          "do": [
+            "move"
+          ],
+          "where": "Before the gate",
+          "facts": [
+            "tarentum-terms-with-hannibal"
+          ]
+        },
+        {
+          "id": "verschworene",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [
+            "move"
+          ],
+          "where": "Through the gate",
+          "facts": [
+            "tarentum-terms-with-hannibal"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over them",
+          "facts": [
+            "tarentum-terms-with-hannibal"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "tarentum-terms-with-hannibal"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: houses, graves and streets inside the walls of Tarentum",
+        "Cannot be drawn yet: hunters with dogs and nets"
+      ],
+      "words": [
+        "Word on the map: 'Angeblich zur Jagd'",
+        "Name on the banner: 'Philemenos'"
+      ],
+      "sources": [
+        {
+          "element": "philemenus: Before the gate",
+          "tag": "fact",
+          "facts": [
+            "tarentum-terms-with-hannibal"
+          ]
+        },
+        {
+          "element": "verschworene: Through the gate",
+          "tag": "fact",
+          "facts": [
+            "tarentum-terms-with-hannibal"
+          ]
+        },
+        {
+          "element": "wort: Over them",
+          "tag": "fact",
+          "facts": [
+            "tarentum-terms-with-hannibal"
+          ]
+        },
+        {
+          "element": "The walls, the gates and the market",
+          "tag": "invented",
+          "why": "Drawn on today's ground after the course that is usually given; no passage we have gives the line"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "lager-verhaftet",
+      "made_from": "953e0c64b1dc",
+      "stage": "tarent",
+      "camera": {
+        "start": "Scene 5. The gate, 4 km wide; Hannibal's camp, 3 km; the hunter's gate, 1.6 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "First light. A green camp on a rise beside a stream. In the wood by the road a handful of men stay hidden, two go on. Green guards close in from both sides.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "In the camp",
+          "facts": [
+            "polybius-conspirators-seized-at-the-camp"
+          ]
+        },
+        {
+          "id": "zwei",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [
+            "move"
+          ],
+          "where": "Before the camp's opening",
+          "facts": [
+            "polybius-conspirators-seized-at-the-camp"
+          ]
+        },
+        {
+          "id": "versteck",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [],
+          "where": "In the wood by the road",
+          "facts": [
+            "polybius-conspirators-seized-at-the-camp"
+          ]
+        },
+        {
+          "id": "wachen",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Left and right of the two",
+          "facts": [
+            "polybius-conspirators-seized-at-the-camp"
+          ]
+        },
+        {
+          "id": "wall",
+          "element": "rampart",
+          "side": "carthage",
+          "do": [],
+          "where": "Round the camp",
+          "tag": "assumed",
+          "why": "Hannibal's camp; its form is ours"
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the two",
+          "facts": [
+            "polybius-conspirators-seized-at-the-camp"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "before dawn",
+        "sure": "fact",
+        "facts": [
+          "polybius-conspirators-seized-at-the-camp"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "They are in his hands, and they have asked for it"
+      ],
+      "words": [
+        "Word on the map: 'Zwei wollen zum Feldherrn'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: In the camp",
+          "tag": "fact",
+          "facts": [
+            "polybius-conspirators-seized-at-the-camp"
+          ]
+        },
+        {
+          "element": "zwei: Before the camp's opening",
+          "tag": "fact",
+          "facts": [
+            "polybius-conspirators-seized-at-the-camp"
+          ]
+        },
+        {
+          "element": "versteck: In the wood by the road",
+          "tag": "fact",
+          "facts": [
+            "polybius-conspirators-seized-at-the-camp"
+          ]
+        },
+        {
+          "element": "wachen: Left and right of the two",
+          "tag": "fact",
+          "facts": [
+            "polybius-conspirators-seized-at-the-camp"
+          ]
+        },
+        {
+          "element": "wall: Round the camp",
+          "tag": "assumed",
+          "why": "Hannibal's camp; its form is ours"
+        },
+        {
+          "element": "wort: Beside the two",
+          "tag": "fact",
+          "facts": [
+            "polybius-conspirators-seized-at-the-camp"
+          ]
+        },
+        {
+          "element": "Where exactly",
+          "tag": "invented",
+          "why": "Polybius names no distance for this camp"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "lager-rinder",
+      "made_from": "24331ac4b97b",
+      "stage": "tarent",
+      "camera": {
+        "start": "Scene 5. The gate, 4 km wide; Hannibal's camp, 3 km; the hunter's gate, 1.6 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Day. The two leave the camp. Before them the first cattle come down to the pasture. The guards look the other way.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "In the camp",
+          "facts": [
+            "polybius-cattle-raid-by-agreement"
+          ]
+        },
+        {
+          "id": "zwei",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [
+            "move"
+          ],
+          "where": "On the way out",
+          "facts": [
+            "polybius-cattle-raid-by-agreement"
+          ]
+        },
+        {
+          "id": "wall",
+          "element": "rampart",
+          "side": "carthage",
+          "do": [],
+          "where": "Round the camp",
+          "tag": "assumed",
+          "why": "Hannibal's camp; its form is ours"
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the speaker",
+          "facts": [
+            "polybius-cattle-raid-by-agreement"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "morning",
+        "sure": "fact",
+        "facts": [
+          "polybius-cattle-raid-by-agreement"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "The cattle are the disguise: the town sees booty and asks nothing",
+        "Cannot be drawn yet: cattle on the way to pasture"
+      ],
+      "words": [
+        "Speech bubble: 'Nehmt die ersten Rinder mit!' Hannibal, nach Polybius 8.26"
+      ],
+      "sound": "Cattle bells",
+      "sources": [
+        {
+          "element": "hannibal: In the camp",
+          "tag": "fact",
+          "facts": [
+            "polybius-cattle-raid-by-agreement"
+          ]
+        },
+        {
+          "element": "zwei: On the way out",
+          "tag": "fact",
+          "facts": [
+            "polybius-cattle-raid-by-agreement"
+          ]
+        },
+        {
+          "element": "wall: Round the camp",
+          "tag": "assumed",
+          "why": "Hannibal's camp; its form is ours"
+        },
+        {
+          "element": "worte: Beside the speaker",
+          "tag": "fact",
+          "facts": [
+            "polybius-cattle-raid-by-agreement"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "vertrag",
+      "made_from": "3d07617e9336",
+      "stage": "tarent",
+      "camera": {
+        "start": "Scene 5. The gate, 4 km wide; Hannibal's camp, 3 km; the hunter's gate, 1.6 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Night. The camp is dark but for one fire, and two banners stand at it, close. The treaty appears beside them.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At the fire",
+          "facts": [
+            "tarentum-terms-with-hannibal"
+          ]
+        },
+        {
+          "id": "philemenus",
+          "element": "counter.hero",
+          "side": "greeks",
+          "for": "philemenus",
+          "do": [],
+          "where": "Opposite him",
+          "facts": [
+            "tarentum-terms-with-hannibal"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "Between them",
+          "tag": "assumed",
+          "why": "They meet at night"
+        },
+        {
+          "id": "wall",
+          "element": "rampart",
+          "side": "carthage",
+          "do": [],
+          "where": "Round the camp",
+          "tag": "assumed",
+          "why": "Hannibal's camp; its form is ours"
+        },
+        {
+          "id": "brief",
+          "element": "sign.source",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the left",
+          "facts": [
+            "tarentum-terms-with-hannibal"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "The second sentence of the treaty comes one breath later"
+      ],
+      "words": [
+        "Page: 'Tarent bleibt frei und zahlt nichts. Die Häuser der Römer gehören Hannibal.' Der Vertrag, nach Polybius 8.27"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: At the fire",
+          "tag": "fact",
+          "facts": [
+            "tarentum-terms-with-hannibal"
+          ]
+        },
+        {
+          "element": "philemenus: Opposite him",
+          "tag": "fact",
+          "facts": [
+            "tarentum-terms-with-hannibal"
+          ]
+        },
+        {
+          "element": "feuer: Between them",
+          "tag": "assumed",
+          "why": "They meet at night"
+        },
+        {
+          "element": "wall: Round the camp",
+          "tag": "assumed",
+          "why": "Hannibal's camp; its form is ours"
+        },
+        {
+          "element": "brief: At the left",
+          "tag": "fact",
+          "facts": [
+            "tarentum-terms-with-hannibal"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "jagd",
+      "made_from": "7cad6f65e6df",
+      "stage": "tarent",
+      "camera": {
+        "start": "Scene 5. The gate, 4 km wide; Hannibal's camp, 3 km; the hunter's gate, 1.6 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The gate from the beginning, at night, with its fire. The hunter's banner comes in, goes out, comes in again. Each time the guards get up more slowly.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "philemenus",
+          "element": "counter.hero",
+          "side": "greeks",
+          "for": "philemenus",
+          "do": [
+            "move"
+          ],
+          "where": "At the gate, there and back",
+          "facts": [
+            "polybius-philemenus-the-hunter"
+          ]
+        },
+        {
+          "id": "jaeger",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [
+            "move"
+          ],
+          "where": "Behind him",
+          "facts": [
+            "polybius-philemenus-the-hunter"
+          ]
+        },
+        {
+          "id": "wache",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "At the fire",
+          "facts": [
+            "polybius-philemenus-the-hunter"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "Behind the gate",
+          "tag": "assumed",
+          "why": "A guard at night has a fire"
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over him",
+          "facts": [
+            "polybius-philemenus-the-hunter"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "polybius-philemenus-the-hunter"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "Same view as the first picture of the episode: now the viewer knows what the whistle means",
+        "Cannot be drawn yet: game: a deer, hares"
+      ],
+      "words": [
+        "Word on the map: 'Jede Nacht ein Stück Wild'"
+      ],
+      "sound": "The whistle, three times",
+      "sources": [
+        {
+          "element": "philemenus: At the gate, there and back",
+          "tag": "fact",
+          "facts": [
+            "polybius-philemenus-the-hunter"
+          ]
+        },
+        {
+          "element": "jaeger: Behind him",
+          "tag": "fact",
+          "facts": [
+            "polybius-philemenus-the-hunter"
+          ]
+        },
+        {
+          "element": "wache: At the fire",
+          "tag": "fact",
+          "facts": [
+            "polybius-philemenus-the-hunter"
+          ]
+        },
+        {
+          "element": "feuer: Behind the gate",
+          "tag": "assumed",
+          "why": "A guard at night has a fire"
+        },
+        {
+          "element": "wort: Over him",
+          "tag": "fact",
+          "facts": [
+            "polybius-philemenus-the-hunter"
+          ]
+        },
+        {
+          "element": "The walls, the gates and the market",
+          "tag": "invented",
+          "why": "Drawn on today's ground after the course that is usually given; no passage we have gives the line"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "krank",
+      "made_from": "3a5cc50cb64f",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 6. The heel of Italy, 330 km wide, as in scene 2",
+        "end": "The same: the camera stands still",
+        "why": "The distance: three days, and what fills it"
+      },
+      "happens": "The heel of Italy. Hannibal's banner stands in the hills, three days from Tarentum, and does not move. The light over the map changes from day to night to day.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "In the hills, north-west of the town",
+          "facts": [
+            "polybius-hannibal-plays-ill"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside him",
+          "facts": [
+            "polybius-hannibal-plays-ill"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Nothing happens, and that is the trick"
+      ],
+      "words": [
+        "Word on the map: 'Angeblich krank'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: In the hills, north-west of the town",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibal-plays-ill"
+          ]
+        },
+        {
+          "element": "wort: Beside him",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibal-plays-ill"
+          ]
+        },
+        {
+          "element": "Where the camp lies",
+          "tag": "assumed",
+          "why": "Polybius says three days' march; the place is ours"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "marsch-auswahl",
+      "made_from": "0fdcb0b7b130",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 6. The heel of Italy, 330 km wide, as in scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Early light. The banner starts towards the town. Far ahead of it small groups of riders fan out over the hills, and behind them the road is empty.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "On the road, half way",
+          "facts": [
+            "polybius-hannibal-plays-ill"
+          ]
+        },
+        {
+          "id": "numider",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Ahead, spread out",
+          "facts": [
+            "polybius-hannibal-plays-ill"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the riders",
+          "facts": [
+            "polybius-hannibal-plays-ill"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "before dawn",
+        "sure": "fact",
+        "facts": [
+          "polybius-hannibal-plays-ill"
+        ]
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Word on the map: 'Es soll wie ein Beutezug aussehen'"
+      ],
+      "sound": "Hooves, few and quick",
+      "sources": [
+        {
+          "element": "hannibal: On the road, half way",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibal-plays-ill"
+          ]
+        },
+        {
+          "element": "numider: Ahead, spread out",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibal-plays-ill"
+          ]
+        },
+        {
+          "element": "wort: At the riders",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibal-plays-ill"
+          ]
+        },
+        {
+          "element": "The course of the march",
+          "tag": "invented",
+          "why": "No source describes it"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "marsch-schlucht",
+      "made_from": "bdd73fc5b1a1",
+      "stage": "tarent",
+      "camera": {
+        "start": "Scene 7. The ravine, 6 km wide; the city, 2.6 to 4 km; the citadel, 3.4 km",
+        "end": "The same: the camera stands still",
+        "why": "From the ravine to the citadel on one ground: one night and the days after it"
+      },
+      "happens": "Evening light on the plateau, but the ravine is already dark. In it stands a long green line and does not move. Above, on the edge, the land lies empty.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At the head",
+          "facts": [
+            "polybius-hannibal-plays-ill"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "In the ravine, one behind the other",
+          "facts": [
+            "polybius-hannibal-plays-ill"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the line",
+          "facts": [
+            "polybius-hannibal-plays-ill"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "fact",
+        "facts": [
+          "polybius-hannibal-plays-ill"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "The picture holds still for four seconds: ten thousand men and only the water"
+      ],
+      "words": [
+        "Word on the map: 'Zehntausend Mann, kein Laut'"
+      ],
+      "sound": "Water; one cough",
+      "sources": [
+        {
+          "element": "hannibal: At the head",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibal-plays-ill"
+          ]
+        },
+        {
+          "element": "heer: In the ravine, one behind the other",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibal-plays-ill"
+          ]
+        },
+        {
+          "element": "wort: Beside the line",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibal-plays-ill"
+          ]
+        },
+        {
+          "element": "Which ravine",
+          "tag": "assumed",
+          "why": "Polybius names a river with a steep bank, about 120 stades off; ours lies north-west of the town"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "fest-nachricht",
+      "made_from": "f0fc40d08aa5",
+      "stage": "tarent",
+      "camera": {
+        "start": "Scene 7. The ravine, 6 km wide; the city, 2.6 to 4 km; the citadel, 3.4 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Inside the walls, the last sun. Two fires by the market and a red banner between them. One rider comes from the east, stops, and is sent away again.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "livius-of-tarentum",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "livius-of-tarentum",
+          "do": [],
+          "where": "At the feast",
+          "facts": [
+            "polybius-livius-goes-to-bed-drunk"
+          ]
+        },
+        {
+          "id": "gaeste",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "Round him",
+          "facts": [
+            "polybius-livius-goes-to-bed-drunk"
+          ]
+        },
+        {
+          "id": "bote",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "From the east gate",
+          "facts": [
+            "polybius-livius-goes-to-bed-drunk"
+          ]
+        },
+        {
+          "id": "fackeln",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "Left and right of him",
+          "tag": "assumed",
+          "why": "A feast in the evening"
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the banner",
+          "facts": [
+            "polybius-livius-goes-to-bed-drunk"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "sunset",
+        "sure": "fact",
+        "facts": [
+          "polybius-livius-goes-to-bed-drunk"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "The answer is what Hannibal wanted him to think",
+        "Cannot be drawn yet: houses, graves and streets inside the walls of Tarentum",
+        "Cannot be drawn yet: a feast: couches, cups, flute players"
+      ],
+      "words": [
+        "Word on the map: 'Nur ein paar Plünderer?'",
+        "Name on the banner: 'Livius'"
+      ],
+      "sound": "Flutes, laughter",
+      "sources": [
+        {
+          "element": "livius-of-tarentum: At the feast",
+          "tag": "fact",
+          "facts": [
+            "polybius-livius-goes-to-bed-drunk"
+          ]
+        },
+        {
+          "element": "gaeste: Round him",
+          "tag": "fact",
+          "facts": [
+            "polybius-livius-goes-to-bed-drunk"
+          ]
+        },
+        {
+          "element": "bote: From the east gate",
+          "tag": "fact",
+          "facts": [
+            "polybius-livius-goes-to-bed-drunk"
+          ]
+        },
+        {
+          "element": "fackeln: Left and right of him",
+          "tag": "assumed",
+          "why": "A feast in the evening"
+        },
+        {
+          "element": "wort: Over the banner",
+          "tag": "fact",
+          "facts": [
+            "polybius-livius-goes-to-bed-drunk"
+          ]
+        },
+        {
+          "element": "The walls, the gates and the market",
+          "tag": "invented",
+          "why": "Drawn on today's ground after the course that is usually given; no passage we have gives the line"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "fest-heimweg",
+      "made_from": "6cc6cb5bc5c1",
+      "stage": "tarent",
+      "camera": {
+        "start": "Scene 7. The ravine, 6 km wide; the city, 2.6 to 4 km; the citadel, 3.4 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Night in the lanes. The red banner goes home, slowly, not in a straight line. Three small groups come towards it, go along with it, and stop when it stops. Its light goes out. They stay.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "livius-of-tarentum",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "livius-of-tarentum",
+          "do": [
+            "move",
+            "fade"
+          ],
+          "where": "On his way home",
+          "facts": [
+            "polybius-livius-goes-to-bed-drunk"
+          ]
+        },
+        {
+          "id": "junge",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [
+            "move"
+          ],
+          "where": "Round him, then round his house",
+          "facts": [
+            "polybius-livius-goes-to-bed-drunk"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "fade"
+          ],
+          "where": "At his door",
+          "tag": "assumed",
+          "why": "A light at the door"
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the young men",
+          "facts": [
+            "polybius-livius-goes-to-bed-drunk"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "polybius-livius-goes-to-bed-drunk"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "When the light is out, the three groups stop swaying at the same moment",
+        "Cannot be drawn yet: houses, graves and streets inside the walls of Tarentum"
+      ],
+      "words": [
+        "Word on the map: 'Der Rausch ist gespielt'"
+      ],
+      "sound": "Laughter that breaks off",
+      "sources": [
+        {
+          "element": "livius-of-tarentum: On his way home",
+          "tag": "fact",
+          "facts": [
+            "polybius-livius-goes-to-bed-drunk"
+          ]
+        },
+        {
+          "element": "junge: Round him, then round his house",
+          "tag": "fact",
+          "facts": [
+            "polybius-livius-goes-to-bed-drunk"
+          ]
+        },
+        {
+          "element": "feuer: At his door",
+          "tag": "assumed",
+          "why": "A light at the door"
+        },
+        {
+          "element": "wort: Beside the young men",
+          "tag": "fact",
+          "facts": [
+            "polybius-livius-goes-to-bed-drunk"
+          ]
+        },
+        {
+          "element": "The walls, the gates and the market",
+          "tag": "invented",
+          "why": "Drawn on today's ground after the course that is usually given; no passage we have gives the line"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "feuer-zeichen",
+      "made_from": "67613affd743",
+      "stage": "tarent",
+      "camera": {
+        "start": "Scene 7. The ravine, 6 km wide; the city, 2.6 to 4 km; the citadel, 3.4 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The east side of the town, with the wall and its gate. Inside, among the graves, a few men lie in the dark. Far out a fire lights up. Theirs answers. Then the one outside goes out.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "verschworene",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [],
+          "where": "Among the graves inside the wall",
+          "facts": [
+            "polybius-fires-among-the-tombs"
+          ]
+        },
+        {
+          "id": "feuer-draussen",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "On a tomb, east of the town",
+          "facts": [
+            "polybius-fires-among-the-tombs"
+          ]
+        },
+        {
+          "id": "feuer-drinnen",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "Among the graves inside",
+          "facts": [
+            "polybius-fires-among-the-tombs"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the fire outside",
+          "facts": [
+            "polybius-fires-among-the-tombs"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "assumed",
+        "why": "The same night as the whistle at the gate."
+      },
+      "effects": [
+        "Weather: clear",
+        "Three signs without a word: fire, answer, dark. The narrator is silent for them",
+        "Cannot be drawn yet: old graves and gravestones"
+      ],
+      "words": [
+        "Word on the map: 'Hannibal ist da'"
+      ],
+      "sound": "Wind; a flame catches",
+      "sources": [
+        {
+          "element": "verschworene: Among the graves inside the wall",
+          "tag": "fact",
+          "facts": [
+            "polybius-fires-among-the-tombs"
+          ]
+        },
+        {
+          "element": "feuer-draussen: On a tomb, east of the town",
+          "tag": "fact",
+          "facts": [
+            "polybius-fires-among-the-tombs"
+          ]
+        },
+        {
+          "element": "feuer-drinnen: Among the graves inside",
+          "tag": "fact",
+          "facts": [
+            "polybius-fires-among-the-tombs"
+          ]
+        },
+        {
+          "element": "wort: Over the fire outside",
+          "tag": "fact",
+          "facts": [
+            "polybius-fires-among-the-tombs"
+          ]
+        },
+        {
+          "element": "The walls, the gates and the market",
+          "tag": "invented",
+          "why": "Drawn on today's ground after the course that is usually given; no passage we have gives the line"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "feuer-tor",
+      "made_from": "6ef6d7bb11f1",
+      "stage": "tarent",
+      "camera": {
+        "start": "Scene 7. The ravine, 6 km wide; the city, 2.6 to 4 km; the citadel, 3.4 km",
+        "end": "Closes once from 4 to 2.6 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The gate. From inside two small groups run at it. From outside a green column comes on at a steady pace, and it does not slow down. The gate swings open when the first rank reaches it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Beside the first ranks",
+          "facts": [
+            "polybius-fires-among-the-tombs"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "On the road, through the gate",
+          "facts": [
+            "polybius-fires-among-the-tombs"
+          ]
+        },
+        {
+          "id": "verschworene",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [
+            "move"
+          ],
+          "where": "At the gate, from inside",
+          "facts": [
+            "polybius-fires-among-the-tombs"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the column",
+          "facts": [
+            "polybius-fires-among-the-tombs"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "assumed",
+        "why": "The same night as the whistle at the gate."
+      },
+      "effects": [
+        "Weather: clear",
+        "The pace of the column never changes: that is the tension",
+        "Cannot be drawn yet: a gate that opens"
+      ],
+      "words": [
+        "Word on the map: 'Er muss nicht einmal anhalten'"
+      ],
+      "sound": "Steps, always the same; the bolt",
+      "sources": [
+        {
+          "element": "hannibal: Beside the first ranks",
+          "tag": "fact",
+          "facts": [
+            "polybius-fires-among-the-tombs"
+          ]
+        },
+        {
+          "element": "heer: On the road, through the gate",
+          "tag": "fact",
+          "facts": [
+            "polybius-fires-among-the-tombs"
+          ]
+        },
+        {
+          "element": "verschworene: At the gate, from inside",
+          "tag": "fact",
+          "facts": [
+            "polybius-fires-among-the-tombs"
+          ]
+        },
+        {
+          "element": "wort: Over the column",
+          "tag": "fact",
+          "facts": [
+            "polybius-fires-among-the-tombs"
+          ]
+        },
+        {
+          "element": "The walls, the gates and the market",
+          "tag": "invented",
+          "why": "Drawn on today's ground after the course that is usually given; no passage we have gives the line"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "eber-tor",
+      "made_from": "86f1bd67904b",
+      "stage": "tarent",
+      "camera": {
+        "start": "Scene 7. The ravine, 6 km wide; the city, 2.6 to 4 km; the citadel, 3.4 km",
+        "end": "Opens once from 2.6 to 3.6 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The view opens to both gates. While one column is in, thirty men slip through the other, and the thousand follow. The two green lines move towards each other in the dark streets.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "philemenus",
+          "element": "counter.hero",
+          "side": "greeks",
+          "for": "philemenus",
+          "do": [
+            "move"
+          ],
+          "where": "Inside the second gate",
+          "facts": [
+            "polybius-boar-at-the-gate"
+          ]
+        },
+        {
+          "id": "libyer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Through the second gate",
+          "facts": [
+            "polybius-boar-at-the-gate"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From the first gate towards the market",
+          "facts": [
+            "polybius-boar-at-the-gate"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the second gate",
+          "facts": [
+            "polybius-boar-at-the-gate"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "assumed",
+        "why": "The same night as the whistle at the gate."
+      },
+      "effects": [
+        "Weather: clear",
+        "The boar and the whistle from the first card are now used up",
+        "Cannot be drawn yet: houses, graves and streets inside the walls of Tarentum"
+      ],
+      "words": [
+        "Word on the map: 'Und noch tausend Libyer'"
+      ],
+      "sources": [
+        {
+          "element": "philemenus: Inside the second gate",
+          "tag": "fact",
+          "facts": [
+            "polybius-boar-at-the-gate"
+          ]
+        },
+        {
+          "element": "libyer: Through the second gate",
+          "tag": "fact",
+          "facts": [
+            "polybius-boar-at-the-gate"
+          ]
+        },
+        {
+          "element": "heer: From the first gate towards the market",
+          "tag": "fact",
+          "facts": [
+            "polybius-boar-at-the-gate"
+          ]
+        },
+        {
+          "element": "wort: Beside the second gate",
+          "tag": "fact",
+          "facts": [
+            "polybius-boar-at-the-gate"
+          ]
+        },
+        {
+          "element": "The walls, the gates and the market",
+          "tag": "invented",
+          "why": "Drawn on today's ground after the course that is usually given; no passage we have gives the line"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "gassen-trompete",
+      "made_from": "03305ab8385d",
+      "stage": "tarent",
+      "camera": {
+        "start": "Scene 7. The ravine, 6 km wide; the city, 2.6 to 4 km; the citadel, 3.4 km",
+        "end": "Moves once to the market, 3 km wide",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The town in the dark, three blue groups in the streets to the market. From the theatre a ring of sound spreads. Red men come out in twos and threes, run towards the citadel, and run into the blue.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At the market",
+          "facts": [
+            "polybius-roman-bugles-in-the-theatre"
+          ]
+        },
+        {
+          "id": "gallier",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "In three streets",
+          "facts": [
+            "polybius-roman-bugles-in-the-theatre"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "appear",
+            "move",
+            "die"
+          ],
+          "where": "Out of the houses, towards the citadel",
+          "facts": [
+            "polybius-roman-bugles-in-the-theatre"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Under the market",
+          "facts": [
+            "polybius-roman-bugles-in-the-theatre"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "assumed",
+        "why": "The same night as the whistle at the gate."
+      },
+      "effects": [
+        "Weather: clear",
+        "Short and in pieces, 15 to 20 seconds; no big fight",
+        "Cannot be drawn yet: a ring for a sound that spreads",
+        "Cannot be drawn yet: houses, graves and streets inside the walls of Tarentum"
+      ],
+      "words": [
+        "Word on the map: 'Römische Trompeten, falscher Alarm'"
+      ],
+      "sound": "The Roman alarm, blown a little wrong",
+      "sources": [
+        {
+          "element": "hannibal: At the market",
+          "tag": "fact",
+          "facts": [
+            "polybius-roman-bugles-in-the-theatre"
+          ]
+        },
+        {
+          "element": "gallier: In three streets",
+          "tag": "fact",
+          "facts": [
+            "polybius-roman-bugles-in-the-theatre"
+          ]
+        },
+        {
+          "element": "roemer: Out of the houses, towards the citadel",
+          "tag": "fact",
+          "facts": [
+            "polybius-roman-bugles-in-the-theatre"
+          ]
+        },
+        {
+          "element": "wort: Under the market",
+          "tag": "fact",
+          "facts": [
+            "polybius-roman-bugles-in-the-theatre"
+          ]
+        },
+        {
+          "element": "The walls, the gates and the market",
+          "tag": "invented",
+          "why": "Drawn on today's ground after the course that is usually given; no passage we have gives the line"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "gassen-boot",
+      "made_from": "1123c8b47460",
+      "stage": "tarent",
+      "camera": {
+        "start": "Scene 7. The ravine, 6 km wide; the city, 2.6 to 4 km; the citadel, 3.4 km",
+        "end": "Moves once to the citadel, 3.4 km wide",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The narrow head of land with the citadel, black water left and right. One small boat crosses the harbour. On the rock red men gather, few, close together.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "boot",
+          "element": "boat",
+          "side": "neutral",
+          "do": [
+            "move"
+          ],
+          "where": "Over the inner harbour to the citadel",
+          "facts": [
+            "polybius-livius-escapes-by-boat"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "On the citadel",
+          "facts": [
+            "hannibal-takes-tarentum"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the boat",
+          "facts": [
+            "polybius-livius-escapes-by-boat"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "assumed",
+        "why": "The same night as the whistle at the gate."
+      },
+      "effects": [
+        "Weather: clear",
+        "The drunk man is the only one who makes it out in time"
+      ],
+      "words": [
+        "Word on the map: 'Der Kommandant flieht'",
+        "Label: 'Burg'"
+      ],
+      "sound": "Oars, out of time",
+      "sources": [
+        {
+          "element": "boot: Over the inner harbour to the citadel",
+          "tag": "fact",
+          "facts": [
+            "polybius-livius-escapes-by-boat"
+          ]
+        },
+        {
+          "element": "roemer: On the citadel",
+          "tag": "fact",
+          "facts": [
+            "hannibal-takes-tarentum"
+          ]
+        },
+        {
+          "element": "wort: Beside the boat",
+          "tag": "fact",
+          "facts": [
+            "polybius-livius-escapes-by-boat"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "Where exactly",
+          "tag": "invented",
+          "why": "The harbour side of the crossing is our reading"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "morgen",
+      "made_from": "c2e7c26dbab4",
+      "stage": "tarent",
+      "camera": {
+        "start": "Scene 7. The ravine, 6 km wide; the city, 2.6 to 4 km; the citadel, 3.4 km",
+        "end": "Moves once back to the market, 3 km wide",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Golden morning over the market. Hannibal's banner in the middle, empty ground round it. Limestone groups come out of the streets, one by one, and at last they raise their arms.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "On the market",
+          "facts": [
+            "hannibal-takes-tarentum"
+          ]
+        },
+        {
+          "id": "tarentiner",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [
+            "move"
+          ],
+          "where": "From all sides to the market",
+          "facts": [
+            "hannibal-takes-tarentum"
+          ]
+        },
+        {
+          "id": "gallier",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [],
+          "where": "At the edge",
+          "facts": [
+            "polybius-roman-bugles-in-the-theatre"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the crowd",
+          "facts": [
+            "hannibal-takes-tarentum"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "fact",
+        "facts": [
+          "hannibal-takes-tarentum"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "First light after nine dark cards",
+        "Cannot be drawn yet: houses, graves and streets inside the walls of Tarentum"
+      ],
+      "words": [
+        "Word on the map: 'Sie jubeln vor Erleichterung'"
+      ],
+      "sound": "Silence, then one cheer, then many",
+      "sources": [
+        {
+          "element": "hannibal: On the market",
+          "tag": "fact",
+          "facts": [
+            "hannibal-takes-tarentum"
+          ]
+        },
+        {
+          "element": "tarentiner: From all sides to the market",
+          "tag": "fact",
+          "facts": [
+            "hannibal-takes-tarentum"
+          ]
+        },
+        {
+          "element": "gallier: At the edge",
+          "tag": "fact",
+          "facts": [
+            "polybius-roman-bugles-in-the-theatre"
+          ]
+        },
+        {
+          "element": "wort: Over the crowd",
+          "tag": "fact",
+          "facts": [
+            "hannibal-takes-tarentum"
+          ]
+        },
+        {
+          "element": "The walls, the gates and the market",
+          "tag": "invented",
+          "why": "Drawn on today's ground after the course that is usually given; no passage we have gives the line"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "inschrift",
+      "made_from": "a03a35f70043",
+      "stage": "tarent",
+      "camera": {
+        "start": "Scene 7. The ravine, 6 km wide; the city, 2.6 to 4 km; the citadel, 3.4 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The crowd goes home. Small green groups walk from street to street. Where a limestone group stands, they pass by; where none stands, they stop.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At the market",
+          "facts": [
+            "polybius-names-on-the-doors"
+          ]
+        },
+        {
+          "id": "suchtrupps",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From house to house",
+          "facts": [
+            "polybius-names-on-the-doors"
+          ]
+        },
+        {
+          "id": "tarentiner",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [
+            "move"
+          ],
+          "where": "Before their doors",
+          "facts": [
+            "polybius-names-on-the-doors"
+          ]
+        },
+        {
+          "id": "brief",
+          "element": "sign.source",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the right",
+          "facts": [
+            "polybius-names-on-the-doors"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "The same morning."
+      },
+      "effects": [
+        "Weather: clear",
+        "Three words on a door are worth a house",
+        "Cannot be drawn yet: houses, graves and streets inside the walls of Tarentum",
+        "Cannot be drawn yet: a line of writing on a door"
+      ],
+      "words": [
+        "Page: 'Hier wohnt ein Tarentiner.' An den Türen, nach Polybius 8.31"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: At the market",
+          "tag": "fact",
+          "facts": [
+            "polybius-names-on-the-doors"
+          ]
+        },
+        {
+          "element": "suchtrupps: From house to house",
+          "tag": "fact",
+          "facts": [
+            "polybius-names-on-the-doors"
+          ]
+        },
+        {
+          "element": "tarentiner: Before their doors",
+          "tag": "fact",
+          "facts": [
+            "polybius-names-on-the-doors"
+          ]
+        },
+        {
+          "element": "brief: At the right",
+          "tag": "fact",
+          "facts": [
+            "polybius-names-on-the-doors"
+          ]
+        },
+        {
+          "element": "The walls, the gates and the market",
+          "tag": "invented",
+          "why": "Drawn on today's ground after the course that is usually given; no passage we have gives the line"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "burg-falle",
+      "made_from": "cf0f004ec586",
+      "stage": "tarent",
+      "camera": {
+        "start": "Scene 7. The ravine, 6 km wide; the city, 2.6 to 4 km; the citadel, 3.4 km",
+        "end": "Moves once to the citadel, 3.4 km wide",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The neck of land below the citadel, a trench across it. Red men come over it against a green line, and the green line gives way, step by step. Then a second green block closes in from the side.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Behind the line",
+          "facts": [
+            "polybius-romans-lured-over-the-trench"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move",
+            "fight",
+            "rout"
+          ],
+          "where": "Over their own trench, then back into it",
+          "facts": [
+            "polybius-romans-lured-over-the-trench"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Back, then forward",
+          "facts": [
+            "polybius-romans-lured-over-the-trench"
+          ]
+        },
+        {
+          "id": "graben",
+          "element": "rampart",
+          "side": "rome",
+          "do": [],
+          "where": "Across the neck of land",
+          "facts": [
+            "polybius-romans-lured-over-the-trench"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the fight",
+          "facts": [
+            "polybius-romans-lured-over-the-trench"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "20 seconds of fighting; the trench does the rest"
+      ],
+      "words": [
+        "Word on the map: 'Der Rückzug ist eine Falle'"
+      ],
+      "sound": "A horn; earth",
+      "sources": [
+        {
+          "element": "hannibal: Behind the line",
+          "tag": "fact",
+          "facts": [
+            "polybius-romans-lured-over-the-trench"
+          ]
+        },
+        {
+          "element": "roemer: Over their own trench, then back into it",
+          "tag": "fact",
+          "facts": [
+            "polybius-romans-lured-over-the-trench"
+          ]
+        },
+        {
+          "element": "heer: Back, then forward",
+          "tag": "fact",
+          "facts": [
+            "polybius-romans-lured-over-the-trench"
+          ]
+        },
+        {
+          "element": "graben: Across the neck of land",
+          "tag": "fact",
+          "facts": [
+            "polybius-romans-lured-over-the-trench"
+          ]
+        },
+        {
+          "element": "wort: Over the fight",
+          "tag": "fact",
+          "facts": [
+            "polybius-romans-lured-over-the-trench"
+          ]
+        },
+        {
+          "element": "Where the trench runs",
+          "tag": "invented",
+          "why": "Drawn at today's canal; the source gives no spot"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "burg-maschinen",
+      "made_from": "86cc79d15628",
+      "stage": "tarent",
+      "camera": {
+        "start": "Scene 7. The ravine, 6 km wide; the city, 2.6 to 4 km; the citadel, 3.4 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The same place at night. A red ship lies at the rock. The red men are over the trench once more, and where the green machines stood two fires burn.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Out of the citadel",
+          "facts": [
+            "polybius-siege-engines-destroyed-by-night"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "Where the engines stood",
+          "facts": [
+            "polybius-siege-engines-destroyed-by-night"
+          ]
+        },
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "At the citadel, from the open sea",
+          "facts": [
+            "polybius-siege-engines-destroyed-by-night"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the fire",
+          "facts": [
+            "polybius-siege-engines-destroyed-by-night"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "polybius-siege-engines-destroyed-by-night"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "After the green luck of the night the first red success",
+        "Cannot be drawn yet: siege engines, whole and burning"
+      ],
+      "words": [
+        "Word on the map: 'In einer Nacht zerstört'"
+      ],
+      "sound": "Fire; a cheer in Latin",
+      "sources": [
+        {
+          "element": "roemer: Out of the citadel",
+          "tag": "fact",
+          "facts": [
+            "polybius-siege-engines-destroyed-by-night"
+          ]
+        },
+        {
+          "element": "feuer: Where the engines stood",
+          "tag": "fact",
+          "facts": [
+            "polybius-siege-engines-destroyed-by-night"
+          ]
+        },
+        {
+          "element": "schiffe: At the citadel, from the open sea",
+          "tag": "fact",
+          "facts": [
+            "polybius-siege-engines-destroyed-by-night"
+          ]
+        },
+        {
+          "element": "wort: Over the fire",
+          "tag": "fact",
+          "facts": [
+            "polybius-siege-engines-destroyed-by-night"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "burg-schiffe",
+      "made_from": "ee83d6ad9c6d",
+      "stage": "tarent",
+      "camera": {
+        "start": "Scene 7. The ravine, 6 km wide; the city, 2.6 to 4 km; the citadel, 3.4 km",
+        "end": "Closes once from 3.4 to 1.7 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Day. Between two waters a green hill, and on it, on dry land, three ships in a row. Before each of them men pull. They move no faster than an ox.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Beside the road",
+          "facts": [
+            "polybius-ships-on-wheels"
+          ]
+        },
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "On the street across the town",
+          "facts": [
+            "polybius-ships-on-wheels"
+          ]
+        },
+        {
+          "id": "zieher",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [
+            "move"
+          ],
+          "where": "Before and beside the ships",
+          "facts": [
+            "polybius-ships-on-wheels"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the first ship",
+          "facts": [
+            "polybius-ships-on-wheels"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The one picture of the episode that nobody expects: hold it long",
+        "A ship on land breaks the studio's rule for ships; the scene has to say that they stand on wagons",
+        "Cannot be drawn yet: a ship on two wagons, drawn by men and mules",
+        "Cannot be drawn yet: houses, graves and streets inside the walls of Tarentum"
+      ],
+      "words": [
+        "Word on the map: 'Schiffe auf Rädern'"
+      ],
+      "sound": "Wheels, ropes, one voice that counts",
+      "sources": [
+        {
+          "element": "hannibal: Beside the road",
+          "tag": "fact",
+          "facts": [
+            "polybius-ships-on-wheels"
+          ]
+        },
+        {
+          "element": "schiffe: On the street across the town",
+          "tag": "fact",
+          "facts": [
+            "polybius-ships-on-wheels"
+          ]
+        },
+        {
+          "element": "zieher: Before and beside the ships",
+          "tag": "fact",
+          "facts": [
+            "polybius-ships-on-wheels"
+          ]
+        },
+        {
+          "element": "wort: Over the first ship",
+          "tag": "fact",
+          "facts": [
+            "polybius-ships-on-wheels"
+          ]
+        },
+        {
+          "element": "The walls, the gates and the market",
+          "tag": "invented",
+          "why": "Drawn on today's ground after the course that is usually given; no passage we have gives the line"
+        },
+        {
+          "element": "The colour of the sails",
+          "tag": "assumed",
+          "why": "They are ships of Tarentum in Hannibal's service"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "burg-bilanz",
+      "made_from": "83ec06291434",
+      "stage": "tarent",
+      "camera": {
+        "start": "Scene 7. The ravine, 6 km wide; the city, 2.6 to 4 km; the citadel, 3.4 km",
+        "end": "Opens once from 1.7 to 5 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Evening. The ships lie before the citadel, on the open sea. The rock is still red. The banner in the town looks at it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "In the town",
+          "facts": [
+            "polybius-ships-on-wheels"
+          ]
+        },
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Before the citadel, on the sea side",
+          "facts": [
+            "polybius-ships-on-wheels"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "On the citadel",
+          "facts": [
+            "livy-besiegers-nearer-to-hunger"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the citadel",
+          "facts": [
+            "livy-besiegers-nearer-to-hunger"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "He wanted a harbour and has a town; both are in the picture"
+      ],
+      "words": [
+        "Word on the map: 'Die Burg bleibt römisch'",
+        "Label: 'Burg'"
+      ],
+      "sound": "Waves",
+      "sources": [
+        {
+          "element": "hannibal: In the town",
+          "tag": "fact",
+          "facts": [
+            "polybius-ships-on-wheels"
+          ]
+        },
+        {
+          "element": "schiffe: Before the citadel, on the sea side",
+          "tag": "fact",
+          "facts": [
+            "polybius-ships-on-wheels"
+          ]
+        },
+        {
+          "element": "roemer: On the citadel",
+          "tag": "fact",
+          "facts": [
+            "livy-besiegers-nearer-to-hunger"
+          ]
+        },
+        {
+          "element": "wort: Over the citadel",
+          "tag": "fact",
+          "facts": [
+            "livy-besiegers-nearer-to-hunger"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "capua-hunger",
+      "made_from": "c2ea509f02fd",
+      "stage": "benevent",
+      "camera": {
+        "start": "Scene 8. Hanno's camp near Beneventum, 5 km wide",
+        "end": "The same: the camera stands still",
+        "why": "The other end of the war: what Tarentum costs him"
+      },
+      "happens": "A green camp on a hill near Beneventum. From the south-west a thin file of wagons comes up, and it is over far too soon.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hanno",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hanno",
+          "do": [],
+          "where": "In the camp",
+          "facts": [
+            "livy-capua-sends-too-few-wagons"
+          ]
+        },
+        {
+          "id": "wagen",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "On the road up to the camp",
+          "facts": [
+            "livy-capua-sends-too-few-wagons"
+          ]
+        },
+        {
+          "id": "wachen",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "In the camp",
+          "facts": [
+            "livy-capua-sends-too-few-wagons"
+          ]
+        },
+        {
+          "id": "wall",
+          "element": "rampart",
+          "side": "carthage",
+          "do": [],
+          "where": "Round the camp",
+          "facts": [
+            "livy-capua-sends-too-few-wagons"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the wagons",
+          "facts": [
+            "livy-capua-sends-too-few-wagons"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The file ends, and the road behind it stays empty for two seconds",
+        "Cannot be drawn yet: wagons, empty and loaded"
+      ],
+      "words": [
+        "Word on the map: 'Nur 400 Wagen'"
+      ],
+      "sound": "Few wheels",
+      "sources": [
+        {
+          "element": "hanno: In the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-capua-sends-too-few-wagons"
+          ]
+        },
+        {
+          "element": "wagen: On the road up to the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-capua-sends-too-few-wagons"
+          ]
+        },
+        {
+          "element": "wachen: In the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-capua-sends-too-few-wagons"
+          ]
+        },
+        {
+          "element": "wall: Round the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-capua-sends-too-few-wagons"
+          ]
+        },
+        {
+          "element": "wort: At the wagons",
+          "tag": "fact",
+          "facts": [
+            "livy-capua-sends-too-few-wagons"
+          ]
+        },
+        {
+          "element": "The camp's hill",
+          "tag": "invented",
+          "why": "Livy: high ground, three miles from Beneventum; the hill is ours"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "capua-lager",
+      "made_from": "9b999ef5bc57",
+      "stage": "benevent",
+      "camera": {
+        "start": "Scene 8. Hanno's camp near Beneventum, 5 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "First light. Red blocks climb the slope, stop, slide back. One cohort does not. Its standard is already on the other side of the wall.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "fulvius-flaccus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "fulvius-flaccus",
+          "do": [],
+          "where": "Below the slope",
+          "facts": [
+            "livy-paelignians-throw-the-banner"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Up the slope",
+          "facts": [
+            "livy-paelignians-throw-the-banner"
+          ]
+        },
+        {
+          "id": "wachen",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "fight",
+            "die"
+          ],
+          "where": "Behind the wall",
+          "facts": [
+            "livy-paelignians-throw-the-banner"
+          ]
+        },
+        {
+          "id": "wall",
+          "element": "rampart",
+          "side": "carthage",
+          "do": [],
+          "where": "Round the camp",
+          "facts": [
+            "livy-capua-sends-too-few-wagons"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Where the wall is crossed",
+          "facts": [
+            "livy-paelignians-throw-the-banner"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "sunrise",
+        "sure": "fact",
+        "facts": [
+          "livy-paelignians-throw-the-banner"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "The flight of the standard is the only fast movement; 25 seconds in all",
+        "Cannot be drawn yet: a standard that flies in an arc",
+        "Cannot be drawn yet: a wall that men climb"
+      ],
+      "words": [
+        "Word on the map: 'Eine Fahne fliegt über den Wall'"
+      ],
+      "sound": "A shout, a second of silence, a roar",
+      "sources": [
+        {
+          "element": "fulvius-flaccus: Below the slope",
+          "tag": "fact",
+          "facts": [
+            "livy-paelignians-throw-the-banner"
+          ]
+        },
+        {
+          "element": "roemer: Up the slope",
+          "tag": "fact",
+          "facts": [
+            "livy-paelignians-throw-the-banner"
+          ]
+        },
+        {
+          "element": "wachen: Behind the wall",
+          "tag": "fact",
+          "facts": [
+            "livy-paelignians-throw-the-banner"
+          ]
+        },
+        {
+          "element": "wall: Round the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-capua-sends-too-few-wagons"
+          ]
+        },
+        {
+          "element": "wort: Where the wall is crossed",
+          "tag": "fact",
+          "facts": [
+            "livy-paelignians-throw-the-banner"
+          ]
+        },
+        {
+          "element": "The camp's hill",
+          "tag": "invented",
+          "why": "Livy: high ground, three miles from Beneventum; the hill is ours"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "gracchus-tal",
+      "made_from": "4dcc6e9bbace",
+      "stage": "lukanien",
+      "camera": {
+        "start": "Scene 9. A valley in Lucania, 3.6 km wide; Hannibal's camp ground, 4 km",
+        "end": "The same: the camera stands still",
+        "why": "A place of its own: the trap needs slopes"
+      },
+      "happens": "A narrow valley between bare slopes. A red banner and a few riders follow one man into it. On the slopes left and right green men stand above them, and only we see them.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "tiberius-gracchus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "tiberius-gracchus",
+          "do": [
+            "move"
+          ],
+          "where": "In the valley",
+          "facts": [
+            "livy-gracchus-ambushed-in-lucania"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Behind him",
+          "facts": [
+            "livy-gracchus-ambushed-in-lucania"
+          ]
+        },
+        {
+          "id": "flavus",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "move"
+          ],
+          "where": "Ahead of him",
+          "facts": [
+            "livy-gracchus-ambushed-in-lucania"
+          ]
+        },
+        {
+          "id": "hinterhalt",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "On the slopes, both sides",
+          "facts": [
+            "livy-gracchus-ambushed-in-lucania"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the guide",
+          "facts": [
+            "livy-gracchus-ambushed-in-lucania"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The men on the slopes are there from the start, in the shadow; the light finds them one second before Gracchus does"
+      ],
+      "words": [
+        "Word on the map: 'Komm mit, nur wenige Reiter'",
+        "Label: 'Flavus'"
+      ],
+      "sound": "Hooves, slower",
+      "sources": [
+        {
+          "element": "tiberius-gracchus: In the valley",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-ambushed-in-lucania"
+          ]
+        },
+        {
+          "element": "reiter: Behind him",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-ambushed-in-lucania"
+          ]
+        },
+        {
+          "element": "flavus: Ahead of him",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-ambushed-in-lucania"
+          ]
+        },
+        {
+          "element": "hinterhalt: On the slopes, both sides",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-ambushed-in-lucania"
+          ]
+        },
+        {
+          "element": "wort: Beside the guide",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-ambushed-in-lucania"
+          ]
+        },
+        {
+          "element": "Which valley",
+          "tag": "assumed",
+          "why": "Livy names a place in Lucania that is not known; ours lies near the upper Tanager"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "gracchus-tod",
+      "made_from": "36923d6b11cc",
+      "stage": "lukanien",
+      "camera": {
+        "start": "Scene 9. A valley in Lucania, 3.6 km wide; Hannibal's camp ground, 4 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The slopes come down. The red riders get fewer. The banner turns, not back, but towards the man who led it here. Then it falls.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "tiberius-gracchus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "tiberius-gracchus",
+          "do": [
+            "move",
+            "fade"
+          ],
+          "where": "In the middle, on foot",
+          "facts": [
+            "livy-gracchus-ambushed-in-lucania"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "die"
+          ],
+          "where": "Round him",
+          "facts": [
+            "livy-gracchus-ambushed-in-lucania"
+          ]
+        },
+        {
+          "id": "flavus",
+          "element": "counter.foot",
+          "side": "rebels",
+          "do": [
+            "move"
+          ],
+          "where": "At the far end",
+          "facts": [
+            "livy-gracchus-ambushed-in-lucania"
+          ]
+        },
+        {
+          "id": "hinterhalt",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "From both sides",
+          "facts": [
+            "livy-gracchus-ambushed-in-lucania"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over him",
+          "facts": [
+            "livy-gracchus-ambushed-in-lucania"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "For the other story the picture turns into a scorched page for one sentence (#928); it is not acted out",
+        "Cannot be drawn yet: a man on foot with a cloak round his arm"
+      ],
+      "words": [
+        "Word on the map: 'Ein Mantel statt eines Schildes'",
+        "Label: 'Flavus'"
+      ],
+      "sound": "Javelins; then the narrator alone",
+      "sources": [
+        {
+          "element": "tiberius-gracchus: In the middle, on foot",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-ambushed-in-lucania"
+          ]
+        },
+        {
+          "element": "reiter: Round him",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-ambushed-in-lucania"
+          ]
+        },
+        {
+          "element": "flavus: At the far end",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-ambushed-in-lucania"
+          ]
+        },
+        {
+          "element": "hinterhalt: From both sides",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-ambushed-in-lucania"
+          ]
+        },
+        {
+          "element": "wort: Over him",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-ambushed-in-lucania"
+          ]
+        },
+        {
+          "element": "Which valley",
+          "tag": "assumed",
+          "why": "Livy names a place in Lucania that is not known; ours lies near the upper Tanager"
+        },
+        {
+          "element": "The other story, at a river",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-killed-while-washing"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "gracchus-feuer",
+      "made_from": "be14dc54a6c9",
+      "stage": "lukanien",
+      "camera": {
+        "start": "Scene 9. A valley in Lucania, 3.6 km wide; Hannibal's camp ground, 4 km",
+        "end": "Moves once to the open ground, 4 km wide",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Open ground before Hannibal's camp. A pyre burns. Green blocks go past it, one after another, and each slows down when it is level with the fire.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At the pyre",
+          "facts": [
+            "livy-hannibal-buries-gracchus"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "Before the camp",
+          "facts": [
+            "livy-hannibal-buries-gracchus"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "In a long line past the fire",
+          "facts": [
+            "livy-hannibal-buries-gracchus"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the fire",
+          "facts": [
+            "livy-hannibal-buries-gracchus"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "As in episode 13, a general honours the man he has beaten",
+        "The green stands still; the smoke does not"
+      ],
+      "words": [
+        "Word on the map: 'Ehre für den toten Feind'"
+      ],
+      "sound": "Shields struck together, in time",
+      "sources": [
+        {
+          "element": "hannibal: At the pyre",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-buries-gracchus"
+          ]
+        },
+        {
+          "element": "feuer: Before the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-buries-gracchus"
+          ]
+        },
+        {
+          "element": "heer: In a long line past the fire",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-buries-gracchus"
+          ]
+        },
+        {
+          "element": "wort: Beside the fire",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-buries-gracchus"
+          ]
+        },
+        {
+          "element": "Where the pyre stood",
+          "tag": "invented",
+          "why": "Livy says before the camp; its place is not known"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ende-capua",
+      "made_from": "ff3bb63fdc59",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 10. Capua and the ring round it, 11 km wide",
+        "end": "The same: the camera stands still",
+        "why": "The ring has to be seen from above"
+      },
+      "happens": "Capua from above, evening. Three pieces of red wall lie round the city and grow towards each other. Through the last gap a few riders come back in, and behind them it closes.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "ring",
+          "element": "rampart",
+          "side": "rome",
+          "do": [
+            "grow"
+          ],
+          "where": "Round the city, in three pieces",
+          "facts": [
+            "livy-capua-ringed-by-three-armies"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "West, east and south of the city",
+          "facts": [
+            "livy-capua-ringed-by-three-armies"
+          ]
+        },
+        {
+          "id": "boten",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "At the last gap",
+          "facts": [
+            "livy-capua-ringed-by-three-armies"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the gap",
+          "facts": [
+            "livy-capua-ringed-by-three-armies"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "The three pieces are one per army; the wall opens again as a threat in episode 16"
+      ],
+      "words": [
+        "Word on the map: 'Durch die letzte Lücke'",
+        "City name: 'Capua'"
+      ],
+      "sound": "Spades",
+      "sources": [
+        {
+          "element": "ring: Round the city, in three pieces",
+          "tag": "fact",
+          "facts": [
+            "livy-capua-ringed-by-three-armies"
+          ]
+        },
+        {
+          "element": "lager: West, east and south of the city",
+          "tag": "fact",
+          "facts": [
+            "livy-capua-ringed-by-three-armies"
+          ]
+        },
+        {
+          "element": "boten: At the last gap",
+          "tag": "fact",
+          "facts": [
+            "livy-capua-ringed-by-three-armies"
+          ]
+        },
+        {
+          "element": "wort: At the gap",
+          "tag": "fact",
+          "facts": [
+            "livy-capua-ringed-by-three-armies"
+          ]
+        },
+        {
+          "element": "Course of the ring and places of the camps",
+          "tag": "invented",
+          "why": "Livy says only three armies on different sides, a ditch and a wall"
+        },
+        {
+          "element": "The city wall",
+          "tag": "invented",
+          "why": "A simple ring"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ende-spanien",
+      "made_from": "9596181bd9a5",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 11. Spain and the sea east of it, 1,100 km wide",
+        "end": "The same: the camera stands still",
+        "why": "The end opens the next episode"
+      },
+      "happens": "The wide map, far in the west. Two red banners stand side by side in Spain. Further south three green groups. The two banners move apart.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "gnaeus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "gnaeus-scipio",
+          "do": [
+            "move"
+          ],
+          "where": "Inland",
+          "facts": [
+            "livy-scipios-divide-their-army"
+          ]
+        },
+        {
+          "id": "publius",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "publius-scipio",
+          "do": [
+            "move"
+          ],
+          "where": "Nearer the coast",
+          "facts": [
+            "livy-scipios-divide-their-army"
+          ]
+        },
+        {
+          "id": "heere",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "South of them, in three groups",
+          "facts": [
+            "livy-three-generals-confer"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the second banner",
+          "facts": [
+            "livy-scipios-divide-their-army"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "The gap between the two banners is the last thing the viewer sees"
+      ],
+      "words": [
+        "Word on the map: 'Zwei Brüder gegen drei Heere'"
+      ],
+      "sound": "A single low tone",
+      "sources": [
+        {
+          "element": "gnaeus: Inland",
+          "tag": "fact",
+          "facts": [
+            "livy-scipios-divide-their-army"
+          ]
+        },
+        {
+          "element": "publius: Nearer the coast",
+          "tag": "fact",
+          "facts": [
+            "livy-scipios-divide-their-army"
+          ]
+        },
+        {
+          "element": "heere: South of them, in three groups",
+          "tag": "fact",
+          "facts": [
+            "livy-three-generals-confer"
+          ]
+        },
+        {
+          "element": "wort: Beside the second banner",
+          "tag": "fact",
+          "facts": [
+            "livy-scipios-divide-their-army"
+          ]
+        },
+        {
+          "element": "Where the armies stand",
+          "tag": "invented",
+          "why": "The sources give few places"
+        }
+      ],
+      "changed_in": 1
+    }
+  ]
+}
