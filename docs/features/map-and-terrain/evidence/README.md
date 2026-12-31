@@ -13,6 +13,10 @@ Tests run on 27 December 2026 in the cloud container. No stage was built again f
 | The heights are right | | **Not compared with reference heights here** |
 | The route over Col Clapier follows a real path | | **Not compared with any mapped path** |
 
+## The land of a closer campaign view
+
+A trial of 31 December 2026 ([#976](https://github.com/ChrisKre/hannibal-studio/issues/976)), off unless a scene names `land`; the owner has not judged it. Before and after on the trial scene of #975 with [these entries](closer-view-land.json): [24 km](closer-view-24km.jpg), [50 km](closer-view-50km.jpg), [4.5 km](closer-view-4km.jpg), and [both drawings of one place at 72 km](closer-view-colours.jpg). Tests: `tests/country.test.ts`.
+
 **Known limits:** heights are stored in one byte, about 0.6 m off on average on the crossing and 9 m at most ([#408](https://github.com/ChrisKre/hannibal-studio/issues/408)).
 
 ## Make it again
