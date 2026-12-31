@@ -74,6 +74,13 @@
         12783
       ],
       "why": "The stage's mark `hanno`: 200 stades up the river, reckoned from Polybius (hanno-crosses-at-an-island). No source names the island."
+    },
+    "hannibal-banner": {
+      "at": [
+        -7950,
+        -11650
+      ],
+      "why": "Guess of the studio, for the reference piece (#975): where Hannibal's banner stands, behind the middle of the bank (#977). Nothing is drawn there yet."
     }
   },
   "pictures": [
@@ -105,8 +112,8 @@
       "at": "uebergang-rauch",
       "seconds": 0,
       "look": [
-        -6080,
-        -12960
+        -6500,
+        -12500
       ],
       "width_km": 4.5
     }
@@ -128,55 +135,18 @@
         6525
       ],
       "either": "A side arm of today's river near the reckoned island; no source tells of it."
+    },
+    {
+      "id": "gardon",
+      "name": "Gardon",
+      "through": [
+        -24180,
+        5145
+      ],
+      "either": "A side river upstream of the camps. No unit crosses it, and no source of this script names it."
     }
   ],
   "groups": [
-    {
-      "id": "stand-karthago",
-      "element": "counter.foot",
-      "side": "carthage",
-      "count": 5,
-      "basis": "source",
-      "facts": [
-        "hanno-sent-on-the-third-night"
-      ],
-      "keys": [],
-      "for": "carthaginian-army",
-      "note": "Hannibal's army in the view of the whole standoff. Where the units stand is a guess until #977 names the positions.",
-      "banks": [
-        {
-          "at": "falle-volcae",
-          "river": "rhone",
-          "bank": "right",
-          "facts": [
-            "hanno-sent-on-the-third-night"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "stand-volcae",
-      "element": "counter.foot",
-      "side": "gauls",
-      "count": 3,
-      "basis": "source",
-      "facts": [
-        "volcae-hold-the-far-bank"
-      ],
-      "keys": [],
-      "for": "volcae",
-      "note": "The Volcae hold the far bank. No source counts them. Where the units stand is a guess until #977 names the positions.",
-      "banks": [
-        {
-          "at": "falle-volcae",
-          "river": "rhone",
-          "bank": "left",
-          "facts": [
-            "volcae-hold-the-far-bank"
-          ]
-        }
-      ]
-    },
     {
       "id": "lager-hannibal",
       "element": "camp",
@@ -271,6 +241,259 @@
           "facts": [
             "hanno-sent-on-the-third-night",
             "livy-hanno-orders"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h-ufer-nord",
+      "element": "counter.foot",
+      "side": "carthage",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "army-at-the-rhone"
+      ],
+      "keys": [],
+      "for": "carthaginian-army",
+      "note": "9,000 men of Hannibal's army (#977). At the boats, opposite the Volcae: goes over first.",
+      "banks": [
+        {
+          "at": "falle-volcae",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "hanno-sent-on-the-third-night"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h-ufer-sued",
+      "element": "counter.foot",
+      "side": "carthage",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "army-at-the-rhone"
+      ],
+      "keys": [],
+      "for": "carthaginian-army",
+      "note": "9,000 men of Hannibal's army (#977). Beside it, holds the rest of the landing place.",
+      "banks": [
+        {
+          "at": "falle-volcae",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "hanno-sent-on-the-third-night"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h-reserve-nord",
+      "element": "counter.foot",
+      "side": "carthage",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "army-at-the-rhone"
+      ],
+      "keys": [],
+      "for": "carthaginian-army",
+      "note": "9,000 men of Hannibal's army (#977). Reserve, out of reach of the bank; Hanno's men leave from here.",
+      "banks": [
+        {
+          "at": "falle-volcae",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "hanno-sent-on-the-third-night"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h-reserve-sued",
+      "element": "counter.foot",
+      "side": "carthage",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "army-at-the-rhone"
+      ],
+      "keys": [],
+      "for": "carthaginian-army",
+      "note": "9,000 men of Hannibal's army (#977). Reserve, across the track to the camp.",
+      "banks": [
+        {
+          "at": "falle-volcae",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "hanno-sent-on-the-third-night"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h-reiter",
+      "element": "counter.horse",
+      "side": "carthage",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "army-at-the-rhone"
+      ],
+      "keys": [],
+      "for": "carthaginian-army",
+      "note": "8,000 men of Hannibal's army (#977). Open land downstream, looks south: guards the road from the sea.",
+      "banks": [
+        {
+          "at": "falle-volcae",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "hanno-sent-on-the-third-night"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h-wache-nord",
+      "element": "counter.foot",
+      "side": "carthage",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "army-at-the-rhone"
+      ],
+      "keys": [],
+      "for": "carthaginian-army",
+      "note": "1,000 men of Hannibal's army (#977). Guard on the river, upstream.",
+      "banks": [
+        {
+          "at": "falle-volcae",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "hanno-sent-on-the-third-night"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h-wache-sued",
+      "element": "counter.foot",
+      "side": "carthage",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "army-at-the-rhone"
+      ],
+      "keys": [],
+      "for": "carthaginian-army",
+      "note": "1,000 men of Hannibal's army (#977). Guard on the river, downstream.",
+      "banks": [
+        {
+          "at": "falle-volcae",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "hanno-sent-on-the-third-night"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-ufer-mitte",
+      "element": "counter.foot",
+      "side": "gauls",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ],
+      "keys": [],
+      "for": "volcae",
+      "note": "The Volcae: no source counts them (#977). Holds the bank below their camp, opposite the landing place.",
+      "banks": [
+        {
+          "at": "falle-volcae",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-ufer-sued",
+      "element": "counter.foot",
+      "side": "gauls",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ],
+      "keys": [],
+      "for": "volcae",
+      "note": "The Volcae: no source counts them (#977). Holds the bank beside it.",
+      "banks": [
+        {
+          "at": "falle-volcae",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-reserve",
+      "element": "counter.foot",
+      "side": "gauls",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ],
+      "keys": [],
+      "for": "volcae",
+      "note": "The Volcae: no source counts them (#977). Reserve behind their camp.",
+      "banks": [
+        {
+          "at": "falle-volcae",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-reiter",
+      "element": "counter.horse",
+      "side": "gauls",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ],
+      "keys": [],
+      "for": "volcae",
+      "note": "The Volcae: no source counts them (#977). Watches the bank upstream.",
+      "banks": [
+        {
+          "at": "falle-volcae",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "volcae-hold-the-far-bank"
           ]
         }
       ]
@@ -1541,70 +1764,6 @@
       "fade": 0
     },
     {
-      "id": "stand-karthago-steht",
-      "do": "hold",
-      "group": "stand-karthago",
-      "from": "falle-volcae",
-      "at": {
-        "points": [
-          [
-            -6900,
-            -11600
-          ],
-          [
-            -7630,
-            -12825
-          ],
-          [
-            -8650,
-            -14130
-          ],
-          [
-            -9300,
-            -10875
-          ],
-          [
-            -10300,
-            -12420
-          ]
-        ]
-      },
-      "fade": 0,
-      "vanish": {
-        "at": "uebergang-rauch",
-        "seconds": 0
-      },
-      "assume": "The places are the picture's."
-    },
-    {
-      "id": "stand-volcae-steht",
-      "do": "hold",
-      "group": "stand-volcae",
-      "from": "falle-volcae",
-      "at": {
-        "points": [
-          [
-            -4400,
-            -11200
-          ],
-          [
-            -5850,
-            -13350
-          ],
-          [
-            -6350,
-            -14900
-          ]
-        ]
-      },
-      "fade": 0,
-      "vanish": {
-        "at": "uebergang-rauch",
-        "seconds": 0
-      },
-      "assume": "The places are the picture's."
-    },
-    {
       "id": "lager-hannibal-steht",
       "do": "camp",
       "group": "lager-hannibal",
@@ -1672,6 +1831,248 @@
         "hanno-sent-on-the-third-night",
         "livy-hanno-orders"
       ]
+    },
+    {
+      "id": "h-ufer-nord-steht",
+      "do": "march",
+      "group": "h-ufer-nord",
+      "from": "falle-volcae -3",
+      "to": "falle-volcae -0.1",
+      "start": [
+        -7067,
+        -12056
+      ],
+      "via": [
+        [
+          -6950,
+          -12150
+        ]
+      ],
+      "vanish": {
+        "at": "uebergang-rauch",
+        "seconds": 0
+      },
+      "assume": "The place, the division into bank, reserve and guards, and where the horse stands are ours. The steps before the scene begins only turn the unit to where it looks."
+    },
+    {
+      "id": "h-ufer-sued-steht",
+      "do": "march",
+      "group": "h-ufer-sued",
+      "from": "falle-volcae -3",
+      "to": "falle-volcae -0.1",
+      "start": [
+        -8017,
+        -13256
+      ],
+      "via": [
+        [
+          -7900,
+          -13350
+        ]
+      ],
+      "vanish": {
+        "at": "uebergang-rauch",
+        "seconds": 0
+      },
+      "assume": "The place, the division into bank, reserve and guards, and where the horse stands are ours. The steps before the scene begins only turn the unit to where it looks."
+    },
+    {
+      "id": "h-reserve-nord-steht",
+      "do": "march",
+      "group": "h-reserve-nord",
+      "from": "falle-volcae -3",
+      "to": "falle-volcae -0.1",
+      "start": [
+        -9117,
+        -12506
+      ],
+      "via": [
+        [
+          -9000,
+          -12600
+        ]
+      ],
+      "vanish": {
+        "at": "uebergang-rauch",
+        "seconds": 0
+      },
+      "assume": "The place, the division into bank, reserve and guards, and where the horse stands are ours. The steps before the scene begins only turn the unit to where it looks."
+    },
+    {
+      "id": "h-reserve-sued-steht",
+      "do": "march",
+      "group": "h-reserve-sued",
+      "from": "falle-volcae -3",
+      "to": "falle-volcae -0.1",
+      "start": [
+        -10017,
+        -13806
+      ],
+      "via": [
+        [
+          -9900,
+          -13900
+        ]
+      ],
+      "vanish": {
+        "at": "uebergang-rauch",
+        "seconds": 0
+      },
+      "assume": "The place, the division into bank, reserve and guards, and where the horse stands are ours. The steps before the scene begins only turn the unit to where it looks."
+    },
+    {
+      "id": "h-reiter-steht",
+      "do": "march",
+      "group": "h-reiter",
+      "from": "falle-volcae -3",
+      "to": "falle-volcae -0.1",
+      "start": [
+        -10000,
+        -15750
+      ],
+      "via": [
+        [
+          -10000,
+          -15900
+        ]
+      ],
+      "vanish": {
+        "at": "uebergang-rauch",
+        "seconds": 0
+      },
+      "assume": "The place, the division into bank, reserve and guards, and where the horse stands are ours. The steps before the scene begins only turn the unit to where it looks."
+    },
+    {
+      "id": "h-wache-nord-steht",
+      "do": "march",
+      "group": "h-wache-nord",
+      "from": "falle-volcae -3",
+      "to": "falle-volcae -0.1",
+      "start": [
+        -6598,
+        -10274
+      ],
+      "via": [
+        [
+          -6450,
+          -10300
+        ]
+      ],
+      "vanish": {
+        "at": "uebergang-rauch",
+        "seconds": 0
+      },
+      "assume": "The place, the division into bank, reserve and guards, and where the horse stands are ours. The steps before the scene begins only turn the unit to where it looks."
+    },
+    {
+      "id": "h-wache-sued-steht",
+      "do": "march",
+      "group": "h-wache-sued",
+      "from": "falle-volcae -3",
+      "to": "falle-volcae -0.1",
+      "start": [
+        -8867,
+        -14806
+      ],
+      "via": [
+        [
+          -8750,
+          -14900
+        ]
+      ],
+      "vanish": {
+        "at": "uebergang-rauch",
+        "seconds": 0
+      },
+      "assume": "The place, the division into bank, reserve and guards, and where the horse stands are ours. The steps before the scene begins only turn the unit to where it looks."
+    },
+    {
+      "id": "v-ufer-mitte-steht",
+      "do": "march",
+      "group": "v-ufer-mitte",
+      "from": "falle-volcae -3",
+      "to": "falle-volcae -0.1",
+      "start": [
+        -5483,
+        -13444
+      ],
+      "via": [
+        [
+          -5600,
+          -13350
+        ]
+      ],
+      "vanish": {
+        "at": "uebergang-rauch",
+        "seconds": 0
+      },
+      "assume": "The place, the division into bank, reserve and guards, and where the horse stands are ours. The steps before the scene begins only turn the unit to where it looks."
+    },
+    {
+      "id": "v-ufer-sued-steht",
+      "do": "march",
+      "group": "v-ufer-sued",
+      "from": "falle-volcae -3",
+      "to": "falle-volcae -0.1",
+      "start": [
+        -5683,
+        -14844
+      ],
+      "via": [
+        [
+          -5800,
+          -14750
+        ]
+      ],
+      "vanish": {
+        "at": "uebergang-rauch",
+        "seconds": 0
+      },
+      "assume": "The place, the division into bank, reserve and guards, and where the horse stands are ours. The steps before the scene begins only turn the unit to where it looks."
+    },
+    {
+      "id": "v-reserve-steht",
+      "do": "march",
+      "group": "v-reserve",
+      "from": "falle-volcae -3",
+      "to": "falle-volcae -0.1",
+      "start": [
+        -3383,
+        -13394
+      ],
+      "via": [
+        [
+          -3500,
+          -13300
+        ]
+      ],
+      "vanish": {
+        "at": "uebergang-rauch",
+        "seconds": 0
+      },
+      "assume": "The place, the division into bank, reserve and guards, and where the horse stands are ours. The steps before the scene begins only turn the unit to where it looks."
+    },
+    {
+      "id": "v-reiter-steht",
+      "do": "march",
+      "group": "v-reiter",
+      "from": "falle-volcae -3",
+      "to": "falle-volcae -0.1",
+      "start": [
+        -4552,
+        -11226
+      ],
+      "via": [
+        [
+          -4700,
+          -11200
+        ]
+      ],
+      "vanish": {
+        "at": "uebergang-rauch",
+        "seconds": 0
+      },
+      "assume": "The place, the division into bank, reserve and guards, and where the horse stands are ours. The steps before the scene begins only turn the unit to where it looks."
     }
   ],
   "battles": [
@@ -1971,8 +2372,8 @@
       "from": "falle-volcae +1",
       "to": "falle-hanno",
       "on": [
-        -2900,
-        -13900
+        -2300,
+        -14500
       ],
       "facts": [
         "volcae-hold-the-far-bank"
