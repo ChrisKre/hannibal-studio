@@ -30,6 +30,27 @@
       "facts": [
         "livy-last-towns-in-bruttium"
       ]
+    },
+    {
+      "place": "croton",
+      "holder": "rome",
+      "facts": [
+        "livy-last-towns-in-bruttium"
+      ]
+    },
+    {
+      "place": "petelia",
+      "holder": "rome",
+      "facts": [
+        "livy-last-towns-in-bruttium"
+      ]
+    },
+    {
+      "place": "thurii",
+      "holder": "rome",
+      "facts": [
+        "livy-last-towns-in-bruttium"
+      ]
     }
   ]
 }

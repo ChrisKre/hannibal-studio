@@ -125,7 +125,7 @@ export interface CardView {
   look: readonly number[];
   width_km: number;
 }
-/** The series' cards (src/scene/cards.ts): whose shield and spears they carry, the stage and year of the map behind them, the view every card begins with, and where a title opens whose episode names no place. */
+/** The series' cards (src/scene/cards.ts): whose shield and spears they carry, the stage of the map behind them and its year for an episode without a span, the view every card begins with, and where a title opens whose episode names no place. */
 export interface CardSettings {
   side: Side;
   stage: string;

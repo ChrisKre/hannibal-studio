@@ -29,5 +29,14 @@
   ],
   "topics": [
     "allegiance"
+  ],
+  "changes": [
+    {
+      "area": "spain-east",
+      "holder": "rome",
+      "facts": [
+        "livy-spain-divided-207"
+      ]
+    }
   ]
 }
