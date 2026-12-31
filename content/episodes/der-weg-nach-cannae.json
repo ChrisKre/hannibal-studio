@@ -2,6 +2,7 @@
   "number": 9,
   "title": "Der Weg nach Cannae",
   "status": "draft",
+  "opens": { "look": [845756, 154971], "width_km": 520 },
   "script": "der-weg-nach-cannae-b",
   "span": {
     "from": "216",

@@ -1,0 +1,66 @@
+{
+ "about": "The plain of the Aufidus with the hill of Cannae, for episode 9. Made for the storyboard; the battle of episode 10 may ask for finer ground. The river has moved since antiquity; it is drawn where it runs today.",
+ "projection": {
+  "kind": "transverse mercator, WGS 84",
+  "lon0": 16.13,
+  "lat0": 41.3,
+  "k0": 1,
+  "why": "Conformal, centred on the stage."
+ },
+ "stage": {
+  "west": -27000,
+  "east": 27000,
+  "south": -15300,
+  "north": 15300,
+  "cell": 15,
+  "why": "54 by 31 km"
+ },
+ "water": {
+  "west": -45000,
+  "east": 45000,
+  "south": -45000,
+  "north": 45000,
+  "cell": 150,
+  "riverKm2": 200,
+  "plain": {
+   "radius": 1200,
+   "relief": 60,
+   "km2": 300
+  },
+  "tiles": [
+   "N40_00_E015_00",
+   "N40_00_E016_00",
+   "N41_00_E015_00",
+   "N41_00_E016_00"
+  ],
+  "thin": 3,
+  "why": "Rivers of the plain and the hills, wide enough to be seen"
+ },
+ "tiles": [
+  "N41_00_E015_00",
+  "N41_00_E016_00"
+ ],
+ "relief": {
+  "azimuth": 315,
+  "altitude": 45,
+  "flat": 160,
+  "top": 1300,
+  "why": "Light from the north-west, as on the other stages."
+ },
+ "shots": {
+  "a": {
+   "x": 0,
+   "y": 0,
+   "width": 30000
+  }
+ },
+ "drawn": {
+  "open": [
+   {
+    "x": -4000,
+    "y": 3000,
+    "r": 15000
+   }
+  ]
+ }
+}

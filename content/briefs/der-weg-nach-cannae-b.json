@@ -1,0 +1,5338 @@
+{
+  "format": 1,
+  "script": "der-weg-nach-cannae-b",
+  "episode": "der-weg-nach-cannae",
+  "version": 1,
+  "fidelity": "board",
+  "changes": [
+    {
+      "version": 1,
+      "what": "First storyboard of episode 9: seven scenes, six cuts, three maps, nothing drawn. The pictures are sketches made with the studio's own men, light and signs; the title uses the new scorched page.",
+      "answers": []
+    }
+  ],
+  "approved": null,
+  "header": {
+    "stages": [
+      {
+        "stage": "geronium",
+        "beats": "Scene 1, auftakt-lager to auftakt-tor",
+        "why": "The opening: a camp with fires, tents and silver, and nobody in it."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 2, titel to falle-wann",
+        "why": "Why Rome stops waiting: the winter, the election, the largest army it ever had."
+      },
+      {
+        "stage": "geronium",
+        "beats": "Scene 3, falle-lage to hunger-murren",
+        "why": "Livy's story of the empty camp, and what it is worth."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 4, hunger-wahl to hunger-marsch",
+        "why": "Hunger sends Hannibal south."
+      },
+      {
+        "stage": "cannae",
+        "beats": "Scene 5, cannae-burg to cannae-folge",
+        "why": "He takes the grain, and with it the ground he wants."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 6, befehl-frage to befehl-rede",
+        "why": "The Senate orders the battle."
+      },
+      {
+        "stage": "cannae",
+        "beats": "Scene 7, ende-ebene to ende-wechsel",
+        "why": "Both armies in one picture, and the wrong day comes."
+      }
+    ],
+    "theme": "Block style, signs in the medieval book. No drawn scene.",
+    "light": "Given by a source: the night in which Hannibal leaves his camp, the morning on which it is found empty, and the night of his march south. Everything else is assumed and marked on its card.",
+    "counters": "Small men everywhere. The eight legions are eight groups; Hannibal's army is about half as many.",
+    "standards": "Hannibal, Fabius, Varro and Paullus, each with his own banner. The gap between Varro and Paullus is the clock of the episode: small at wahl-paullus, open at falle-gefecht, widest at ende-wechsel.",
+    "effects": "Nothing here is a decisive fight. The skirmish of falle-gefecht stays under 20 seconds; the weight lies on the silent night of falle-plan and on the crowd at the gate.",
+    "needs": [
+      "The ground of Cannae (built for the sketches, with this pull request)",
+      "A doubted telling and a memory shown paler than what happens: most of scene 3 is Livy's story alone",
+      "A camp that is large when the camera is near, with open tents; silver on its paths",
+      "The strength of both armies as columns, and one that grows shorter on its way",
+      "Ripe fields that turn golden; ground that is eaten bare",
+      "The ruined town of Cannae with its citadel; sacks and carts of grain",
+      "Men who lie down behind a crest; two single men who run",
+      "Signs for gold and for the command"
+    ],
+    "open": [
+      "Where Geronium lay is disputed; camps and hills are placed by us, as in episode 8",
+      "The Aufidus is drawn where it runs today; where it ran in 216 BC is a question for episode 10",
+      "On which side of the river the first Roman camp lay is assumed here and settled with the battle of episode 10",
+      "The title page shows the middle of Italy because the episode now says where its map opens"
+    ]
+  },
+  "beats": [
+    {
+      "id": "auftakt-lager",
+      "made_from": "da18d11dcdee",
+      "stage": "geronium",
+      "camera": {
+        "start": "Scene 1. The hills of Geronium",
+        "end": "The same: the camera stands still",
+        "why": "Close to the ground, 3.6 km wide; falle-statilius comes back to this very picture"
+      },
+      "happens": "First light over a camp in the hills. Its fires burn, its tents stand open, something glints on the paths. We wait for somebody to step out of a tent. Nobody does.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "At Geronium",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "On one side of the camp only",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "fact",
+        "facts": [
+          "livy-statilius-smells-a-trap"
+        ]
+      },
+      "effects": [
+        "Weather: clear, thin mist in the valley",
+        "No name, no sign, no man: the fires on one side are already there to be seen",
+        "Told as Livy's story from the first picture on",
+        "Cannot be drawn yet: a camp as large as the ground asks when the camera is near, with open tents",
+        "Cannot be drawn yet: silver on the paths"
+      ],
+      "words": [],
+      "sound": "A tent flap in the wind, a fire, nothing else",
+      "sources": [
+        {
+          "element": "lager: At Geronium",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "feuer: On one side of the camp only",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "The ground of Geronium",
+          "tag": "assumed",
+          "why": "The exact place is disputed; camps, valley and hills are placed by us, on the ground of episode 8"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "auftakt-tor",
+      "made_from": "b9dc88a97201",
+      "stage": "geronium",
+      "camera": {
+        "start": "Scene 1. The hills of Geronium",
+        "end": "Opens once from 3.6 to 12 km, slowly, and stands",
+        "why": "The empty camp has to be seen before the men who want it"
+      },
+      "happens": "The camera goes up. Across the valley stands a red camp, and its men press towards one gate, all towards the silent camp. Beyond it there are only low hills.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "At Geronium",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "On the side towards the Romans",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "lager-rom",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "South-west, across the valley",
+          "facts": [
+            "livy-two-camps-at-geronium"
+          ]
+        },
+        {
+          "id": "lager-rom-zwei",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "North-west",
+          "facts": [
+            "livy-two-camps-at-geronium"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move",
+            "turn"
+          ],
+          "where": "At the gate of the nearer camp",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the silent camp",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "fact",
+        "facts": [
+          "livy-statilius-smells-a-trap"
+        ]
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Word on the map: 'Wo ist Hannibal?'",
+        "City name: 'Geronium'"
+      ],
+      "sound": "Many voices, one gate that creaks",
+      "sources": [
+        {
+          "element": "lager: At Geronium",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "feuer: On the side towards the Romans",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "lager-rom: South-west, across the valley",
+          "tag": "fact",
+          "facts": [
+            "livy-two-camps-at-geronium"
+          ]
+        },
+        {
+          "element": "lager-rom-zwei: North-west",
+          "tag": "fact",
+          "facts": [
+            "livy-two-camps-at-geronium"
+          ]
+        },
+        {
+          "element": "roemer: At the gate of the nearer camp",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "wort: Over the silent camp",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "The ground of Geronium",
+          "tag": "assumed",
+          "why": "The exact place is disputed; camps, valley and hills are placed by us, on the ground of episode 8"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "titel",
+      "made_from": "a44e9014b4f6",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. The middle of Italy, 520 km wide: from Rome to Cannae",
+        "end": "The same: the camera stands still",
+        "why": "The new title page of the series, 8 seconds; behind it the first wide view, from here seventeen beats without a cut"
+      },
+      "happens": "The scorched page of the chronicle, and in its window the middle of Italy from high above. The title burns itself into the page.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "titel",
+          "element": "sign.question",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "On the page",
+          "tag": "assumed",
+          "why": "The episode's title, no claim"
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "no hour",
+        "sure": "assumed",
+        "why": "A title, not a moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Drawn by the studio's own title card; the fire opens over the middle of Italy"
+      ],
+      "words": [
+        "Title: 'Folge 9: Der Weg nach Cannae'"
+      ],
+      "sources": [
+        {
+          "element": "titel: On the page",
+          "tag": "assumed",
+          "why": "The episode's title, no claim"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "winter-lage",
+      "made_from": "9ba1d4a65a2f",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. The middle of Italy, 520 km wide: from Rome to Cannae",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Winter light. Hannibal's banner stands in the hills of Apulia, and a red army stands opposite. Nothing moves, on either side.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "appear"
+          ],
+          "where": "At Geronium",
+          "facts": [
+            "hannibal-digs-in-at-geronium"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "appear"
+          ],
+          "where": "Opposite him, to the west",
+          "facts": [
+            "livy-naples-golden-bowls"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Four seconds in which nothing happens"
+      ],
+      "words": [
+        "Label: 'Das Heer Roms'",
+        "City name: 'Geronium'"
+      ],
+      "sound": "Wind",
+      "sources": [
+        {
+          "element": "hannibal: At Geronium",
+          "tag": "fact",
+          "facts": [
+            "hannibal-digs-in-at-geronium"
+          ]
+        },
+        {
+          "element": "roemer: Opposite him, to the west",
+          "tag": "fact",
+          "facts": [
+            "livy-naples-golden-bowls"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "winter-fabius",
+      "made_from": "3d389fca3d10",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. The middle of Italy, 520 km wide: from Rome to Cannae",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Behind the red army the road to Rome lights up, piece by piece, and new men come along it. Behind Hannibal nothing lights up.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Geronium",
+          "facts": [
+            "hannibal-digs-in-at-geronium"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "Opposite him",
+          "facts": [
+            "fabius-refuses-battle"
+          ]
+        },
+        {
+          "id": "nachschub",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "appear",
+            "move"
+          ],
+          "where": "On the road from Rome to the army",
+          "facts": [
+            "fabius-refuses-battle"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the road",
+          "facts": [
+            "fabius-refuses-battle"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Word on the map: 'Vorräte und Menschen'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: At Geronium",
+          "tag": "fact",
+          "facts": [
+            "hannibal-digs-in-at-geronium"
+          ]
+        },
+        {
+          "element": "roemer: Opposite him",
+          "tag": "fact",
+          "facts": [
+            "fabius-refuses-battle"
+          ]
+        },
+        {
+          "element": "nachschub: On the road from Rome to the army",
+          "tag": "fact",
+          "facts": [
+            "fabius-refuses-battle"
+          ]
+        },
+        {
+          "element": "wort: Beside the road",
+          "tag": "fact",
+          "facts": [
+            "fabius-refuses-battle"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "The course of the road",
+          "tag": "invented",
+          "why": "It shows a direction, not one march"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "winter-konsuln",
+      "made_from": "4e715567f5e5",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. The middle of Italy, 520 km wide: from Rome to Cannae",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Small green groups leave the camp for grain. On each one a red group closes in. Fewer come back than went out.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Geronium",
+          "facts": [
+            "livy-naples-golden-bowls"
+          ]
+        },
+        {
+          "id": "sucher",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move",
+            "die"
+          ],
+          "where": "Out from the camp",
+          "facts": [
+            "livy-naples-golden-bowls"
+          ]
+        },
+        {
+          "id": "jaeger",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "From the hills down on them",
+          "facts": [
+            "livy-naples-golden-bowls"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "Opposite him",
+          "facts": [
+            "livy-naples-golden-bowls"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Label: 'Wer Korn holt, wird überfallen'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: At Geronium",
+          "tag": "fact",
+          "facts": [
+            "livy-naples-golden-bowls"
+          ]
+        },
+        {
+          "element": "sucher: Out from the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-naples-golden-bowls"
+          ]
+        },
+        {
+          "element": "jaeger: From the hills down on them",
+          "tag": "fact",
+          "facts": [
+            "livy-naples-golden-bowls"
+          ]
+        },
+        {
+          "element": "roemer: Opposite him",
+          "tag": "fact",
+          "facts": [
+            "livy-naples-golden-bowls"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "Where the foragers were caught",
+          "tag": "invented",
+          "why": "Livy names no place"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "winter-zeit",
+      "made_from": "7791e9c0c549",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. The middle of Italy, 520 km wide: from Rome to Cannae",
+        "end": "Opens once to 1,650 km and stays wide for the next beat",
+        "why": "Only this view holds the whole way, and the next beat needs Syracuse"
+      },
+      "happens": "The picture opens to the whole west of the sea. A way grows from the Ebro over the Alps to Apulia, and a row of men walks along it. Three groups start; one arrives.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Geronium",
+          "facts": [
+            "livy-fabius-advises-paullus"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From the Ebro over the Alps to Geronium",
+          "facts": [
+            "livy-fabius-advises-paullus"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At its end",
+          "facts": [
+            "livy-fabius-advises-paullus"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The same row of men as in the Alps, so that the loss is remembered, not explained",
+        "Cannot be drawn yet: a column that grows shorter on its way (the strength column of episode 4)"
+      ],
+      "words": [
+        "Word at the way: 'Kaum noch ein Drittel'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: At Geronium",
+          "tag": "fact",
+          "facts": [
+            "livy-fabius-advises-paullus"
+          ]
+        },
+        {
+          "element": "weg: From the Ebro over the Alps to Geronium",
+          "tag": "fact",
+          "facts": [
+            "livy-fabius-advises-paullus"
+          ]
+        },
+        {
+          "element": "wort: At its end",
+          "tag": "fact",
+          "facts": [
+            "livy-fabius-advises-paullus"
+          ]
+        },
+        {
+          "element": "The figure is what Fabius says in Livy",
+          "tag": "fact",
+          "facts": [
+            "livy-fabius-advises-paullus"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rom-gold",
+      "made_from": "f3c1a45cdf4d",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. The middle of Italy, 520 km wide: from Rome to Cannae",
+        "end": "The view of winter-zeit; at the end it closes to the middle of Italy again",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "In the south, on Sicily, ships leave Syracuse with grain and archers, and in the first one something golden stands. They sail up the coast to the mouth of the Tiber. From Naples a second, smaller light goes to Rome.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "appear",
+            "move"
+          ],
+          "where": "From Syracuse up the coast to Ostia",
+          "facts": [
+            "livy-hiero-sends-help-216"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Syracuse to Ostia",
+          "facts": [
+            "livy-hiero-sends-help-216"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Geronium, small",
+          "facts": [
+            "hannibal-digs-in-at-geronium"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the way",
+          "facts": [
+            "livy-hiero-sends-help-216"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: gold as a sign: forty bowls, a statue of Victory"
+      ],
+      "words": [
+        "Word at the way: 'Korn, Schützen und Gold'",
+        "City names: 'Neapel', 'Syrakus'"
+      ],
+      "sources": [
+        {
+          "element": "schiffe: From Syracuse up the coast to Ostia",
+          "tag": "fact",
+          "facts": [
+            "livy-hiero-sends-help-216"
+          ]
+        },
+        {
+          "element": "weg: From Syracuse to Ostia",
+          "tag": "fact",
+          "facts": [
+            "livy-hiero-sends-help-216"
+          ]
+        },
+        {
+          "element": "hannibal: At Geronium, small",
+          "tag": "fact",
+          "facts": [
+            "hannibal-digs-in-at-geronium"
+          ]
+        },
+        {
+          "element": "wort: Beside the way",
+          "tag": "fact",
+          "facts": [
+            "livy-hiero-sends-help-216"
+          ]
+        },
+        {
+          "element": "Forty golden bowls from Naples",
+          "tag": "fact",
+          "facts": [
+            "livy-naples-golden-bowls"
+          ]
+        },
+        {
+          "element": "Number and course of the ships",
+          "tag": "invented",
+          "why": "Livy gives the gifts, not the route"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rom-felder",
+      "made_from": "537db5748e3f",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. The middle of Italy, 520 km wide: from Rome to Cannae",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "A trail of smoke lies over the lands of the allies, from the Adriatic to Campania. In the red army men turn towards it, more and more of them.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "Over the lands Hannibal has crossed",
+          "facts": [
+            "goldsworthy-army-eager-216"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Geronium",
+          "facts": [
+            "goldsworthy-army-eager-216"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "turn"
+          ],
+          "where": "Opposite him",
+          "facts": [
+            "goldsworthy-army-eager-216"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Label: 'Die Felder der Verbündeten'"
+      ],
+      "sources": [
+        {
+          "element": "feuer: Over the lands Hannibal has crossed",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-army-eager-216"
+          ]
+        },
+        {
+          "element": "hannibal: At Geronium",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-army-eager-216"
+          ]
+        },
+        {
+          "element": "roemer: Opposite him",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-army-eager-216"
+          ]
+        },
+        {
+          "element": "Which fields burn",
+          "tag": "invented",
+          "why": "We show the trail of episode 8"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "wahl-rede",
+      "made_from": "050ba184d60d",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. The middle of Italy, 520 km wide: from Rome to Cannae",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The light goes to Rome. A ribbon of words grows over the city, larger with every word.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Geronium, small",
+          "facts": [
+            "livy-herennius-blames-the-nobles"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Rome",
+          "facts": [
+            "livy-herennius-blames-the-nobles"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Speech bubble: 'Die Adligen haben Hannibal nach Italien geholt!' Ein Volkstribun, nach Livius 22.34"
+      ],
+      "sound": "A crowd that begins to murmur, then to shout",
+      "sources": [
+        {
+          "element": "hannibal: At Geronium, small",
+          "tag": "fact",
+          "facts": [
+            "livy-herennius-blames-the-nobles"
+          ]
+        },
+        {
+          "element": "worte: Beside Rome",
+          "tag": "fact",
+          "facts": [
+            "livy-herennius-blames-the-nobles"
+          ]
+        },
+        {
+          "element": "He says it before the people",
+          "tag": "fact",
+          "facts": [
+            "livy-herennius-blames-the-nobles"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "wahl-varro",
+      "made_from": "4ebda5b6b54f",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. The middle of Italy, 520 km wide: from Rome to Cannae",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Six small banners stand before Rome. Five sink. One stays, and it rises: Varro.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "terentius-varro",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "terentius-varro",
+          "do": [
+            "appear"
+          ],
+          "where": "Beside Rome",
+          "facts": [
+            "varro-alone-elected"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Geronium, small",
+          "facts": [
+            "varro-alone-elected"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Below his banner",
+          "facts": [
+            "varro-alone-elected"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The tale of the butcher's son is only spoken, never shown",
+        "Cannot be drawn yet: small banners without a name, which sink"
+      ],
+      "words": [
+        "Word on the map: 'Einer von sechs'"
+      ],
+      "sources": [
+        {
+          "element": "terentius-varro: Beside Rome",
+          "tag": "fact",
+          "facts": [
+            "varro-alone-elected"
+          ]
+        },
+        {
+          "element": "hannibal: At Geronium, small",
+          "tag": "fact",
+          "facts": [
+            "varro-alone-elected"
+          ]
+        },
+        {
+          "element": "wort: Below his banner",
+          "tag": "fact",
+          "facts": [
+            "varro-alone-elected"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "wahl-paullus",
+      "made_from": "1699c72bdd2d",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. The middle of Italy, 520 km wide: from Rome to Cannae",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "A second banner is carried out of the city. It stops, goes half back, comes again: Paullus. It stands beside Varro's, close, not turned away.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "terentius-varro",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "terentius-varro",
+          "do": [],
+          "where": "Beside Rome",
+          "facts": [
+            "paullus-a-match"
+          ]
+        },
+        {
+          "id": "aemilius-paullus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "aemilius-paullus",
+          "do": [
+            "appear"
+          ],
+          "where": "Beside Varro",
+          "facts": [
+            "paullus-a-match"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Geronium, small",
+          "facts": [
+            "paullus-a-match"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Below both",
+          "facts": [
+            "goldsworthy-paullus-not-fabian"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The gap between the two banners is the clock of this episode: here it is small"
+      ],
+      "words": [
+        "Word on the map: 'Wohl keine Gegner'"
+      ],
+      "sources": [
+        {
+          "element": "terentius-varro: Beside Rome",
+          "tag": "fact",
+          "facts": [
+            "paullus-a-match"
+          ]
+        },
+        {
+          "element": "aemilius-paullus: Beside Varro",
+          "tag": "fact",
+          "facts": [
+            "paullus-a-match"
+          ]
+        },
+        {
+          "element": "hannibal: At Geronium, small",
+          "tag": "fact",
+          "facts": [
+            "paullus-a-match"
+          ]
+        },
+        {
+          "element": "wort: Below both",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-paullus-not-fabian"
+          ]
+        },
+        {
+          "element": "Varro himself held his colleague's election",
+          "tag": "fact",
+          "facts": [
+            "varro-alone-elected"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "heer-zahl",
+      "made_from": "465adc3bf43c",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. The middle of Italy, 520 km wide: from Rome to Cannae",
+        "end": "The same: the camera stands still",
+        "why": "The last picture of episode 8, now counted out"
+      },
+      "happens": "Two red groups step out of Rome, then four. A pause. Then eight, and beside them the allies. Far away stands Hannibal's army, half as many, but with the longer row of horse.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "appear"
+          ],
+          "where": "South-east of Rome, eight groups",
+          "facts": [
+            "eight-legions"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Geronium",
+          "facts": [
+            "goldsworthy-armies-216"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Below them",
+          "facts": [
+            "eight-legions"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: the strength of both armies as two columns side by side"
+      ],
+      "words": [
+        "Word on the map: 'Acht Legionen'"
+      ],
+      "sound": "Steps, two, four, eight times, each louder",
+      "sources": [
+        {
+          "element": "legionen: South-east of Rome, eight groups",
+          "tag": "fact",
+          "facts": [
+            "eight-legions"
+          ]
+        },
+        {
+          "element": "hannibal: At Geronium",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-armies-216"
+          ]
+        },
+        {
+          "element": "wort: Below them",
+          "tag": "fact",
+          "facts": [
+            "eight-legions"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "Eighty thousand foot and six thousand horse against forty and ten thousand",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-armies-216"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "heer-sinn",
+      "made_from": "b36ace80d457",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. The middle of Italy, 520 km wide: from Rome to Cannae",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Round the eight groups the green land turns grey, ring after ring, as if they ate it. They turn to the south: they have to go on.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "turn"
+          ],
+          "where": "South-east of Rome",
+          "facts": [
+            "eight-legions"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Geronium",
+          "facts": [
+            "goldsworthy-armies-216"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: ground that is eaten bare"
+      ],
+      "words": [
+        "Label: 'Zu viele, um nur zu warten'"
+      ],
+      "sources": [
+        {
+          "element": "legionen: South-east of Rome",
+          "tag": "fact",
+          "facts": [
+            "eight-legions"
+          ]
+        },
+        {
+          "element": "hannibal: At Geronium",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-armies-216"
+          ]
+        },
+        {
+          "element": "Too many to feed in one place for long",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-armies-216"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "heer-einsatz",
+      "made_from": "63be4b94dfdc",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. The middle of Italy, 520 km wide: from Rome to Cannae",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The light draws in on the eight groups. Everything behind them, up to the gates of Rome, lies in the dark, and it is empty.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "South-east of Rome",
+          "facts": [
+            "eight-legions"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Geronium, small",
+          "facts": [
+            "aemilius-nearly-double"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Below them",
+          "facts": [
+            "aemilius-nearly-double"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "The dark behind them is the stake; nobody says so"
+      ],
+      "words": [
+        "Word on the map: 'Alles auf eine Schlacht'"
+      ],
+      "sources": [
+        {
+          "element": "legionen: South-east of Rome",
+          "tag": "fact",
+          "facts": [
+            "eight-legions"
+          ]
+        },
+        {
+          "element": "hannibal: At Geronium, small",
+          "tag": "fact",
+          "facts": [
+            "aemilius-nearly-double"
+          ]
+        },
+        {
+          "element": "wort: Below them",
+          "tag": "fact",
+          "facts": [
+            "aemilius-nearly-double"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "heer-auszug",
+      "made_from": "71b1315fedab",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. The middle of Italy, 520 km wide: from Rome to Cannae",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Low sun. The eight groups stand still, all turned to one side. Below them the words of their oath appear, line by line. Then the first group begins to walk.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "turn",
+            "move"
+          ],
+          "where": "South-east of Rome",
+          "facts": [
+            "livy-soldiers-bound-by-oath"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Geronium, small",
+          "facts": [
+            "livy-soldiers-bound-by-oath"
+          ]
+        },
+        {
+          "id": "karte",
+          "element": "sign.source",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the lower edge",
+          "facts": [
+            "livy-soldiers-bound-by-oath"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "At Cannae (episode 10) the same oath decides who stays"
+      ],
+      "words": [
+        "Card with source: 'Nicht fliehen. Nicht aus der Reihe treten.' Der Eid, nach Livius 22.38"
+      ],
+      "sound": "One voice, then thousands",
+      "sources": [
+        {
+          "element": "legionen: South-east of Rome",
+          "tag": "fact",
+          "facts": [
+            "livy-soldiers-bound-by-oath"
+          ]
+        },
+        {
+          "element": "hannibal: At Geronium, small",
+          "tag": "fact",
+          "facts": [
+            "livy-soldiers-bound-by-oath"
+          ]
+        },
+        {
+          "element": "karte: At the lower edge",
+          "tag": "fact",
+          "facts": [
+            "livy-soldiers-bound-by-oath"
+          ]
+        },
+        {
+          "element": "Minucius and many senators among them",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-army-eager-216"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rat-varro",
+      "made_from": "ddcebd579254",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. The middle of Italy, 520 km wide: from Rome to Cannae",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Two banners before Rome. Varro's ribbon is large, and the voices round it cheer. Paullus stands behind him, small, and the voices are silent.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "terentius-varro",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "terentius-varro",
+          "do": [],
+          "where": "Before Rome",
+          "facts": [
+            "livy-varro-promises-a-quick-end"
+          ]
+        },
+        {
+          "id": "aemilius-paullus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "aemilius-paullus",
+          "do": [],
+          "where": "Behind him, small",
+          "facts": [
+            "livy-varro-promises-a-quick-end"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Geronium, small",
+          "facts": [
+            "livy-varro-promises-a-quick-end"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Varro",
+          "facts": [
+            "livy-varro-promises-a-quick-end"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Speech bubble: 'Ich beende den Krieg an dem Tag, an dem ich den Feind sehe.' Varro, nach Livius 22.38"
+      ],
+      "sound": "Cheers; then the same place without them",
+      "sources": [
+        {
+          "element": "terentius-varro: Before Rome",
+          "tag": "fact",
+          "facts": [
+            "livy-varro-promises-a-quick-end"
+          ]
+        },
+        {
+          "element": "aemilius-paullus: Behind him, small",
+          "tag": "fact",
+          "facts": [
+            "livy-varro-promises-a-quick-end"
+          ]
+        },
+        {
+          "element": "hannibal: At Geronium, small",
+          "tag": "fact",
+          "facts": [
+            "livy-varro-promises-a-quick-end"
+          ]
+        },
+        {
+          "element": "worte: Beside Varro",
+          "tag": "fact",
+          "facts": [
+            "livy-varro-promises-a-quick-end"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rat-fabius",
+      "made_from": "097fc9c22af0",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. The middle of Italy, 520 km wide: from Rome to Cannae",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "An old banner steps in the way: Fabius. In the north the lake of the last defeat glimmers. He speaks, and one looks at the lake.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "fabius",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "fabius",
+          "do": [
+            "appear"
+          ],
+          "where": "Beside Rome",
+          "facts": [
+            "livy-fabius-advises-paullus"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Geronium, small",
+          "facts": [
+            "livy-fabius-advises-paullus"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Fabius",
+          "facts": [
+            "livy-fabius-advises-paullus"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The glimmer on the lake is the red of episode 7"
+      ],
+      "words": [
+        "Speech bubble: 'Wir können ihn besiegen, wenn wir stillsitzen.' Fabius, nach Livius 22.39",
+        "Name: 'Trasimenischer See'"
+      ],
+      "sources": [
+        {
+          "element": "fabius: Beside Rome",
+          "tag": "fact",
+          "facts": [
+            "livy-fabius-advises-paullus"
+          ]
+        },
+        {
+          "element": "hannibal: At Geronium, small",
+          "tag": "fact",
+          "facts": [
+            "livy-fabius-advises-paullus"
+          ]
+        },
+        {
+          "element": "worte: Beside Fabius",
+          "tag": "fact",
+          "facts": [
+            "livy-fabius-advises-paullus"
+          ]
+        },
+        {
+          "element": "The talk itself",
+          "tag": "assumed",
+          "why": "Livy says 'it is told'; the words are his"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rat-antwort",
+      "made_from": "20c477a74ea9",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. The middle of Italy, 520 km wide: from Rome to Cannae",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Paullus' banner goes out of the city along the road, and Fabius' stays behind and grows small. The light on the road goes out behind him.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "aemilius-paullus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "aemilius-paullus",
+          "do": [
+            "move"
+          ],
+          "where": "From Rome to the south-east",
+          "facts": [
+            "livy-paullus-fears-the-voters"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Geronium, small",
+          "facts": [
+            "livy-paullus-fears-the-voters"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Paullus",
+          "facts": [
+            "livy-paullus-fears-the-voters"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Speech bubble: 'Lieber die Waffen der Feinde als die Stimmen zorniger Bürger.' Paullus, nach Livius 22.40"
+      ],
+      "sound": "Hooves on stone; a gate",
+      "sources": [
+        {
+          "element": "aemilius-paullus: From Rome to the south-east",
+          "tag": "fact",
+          "facts": [
+            "livy-paullus-fears-the-voters"
+          ]
+        },
+        {
+          "element": "hannibal: At Geronium, small",
+          "tag": "fact",
+          "facts": [
+            "livy-paullus-fears-the-voters"
+          ]
+        },
+        {
+          "element": "worte: Beside Paullus",
+          "tag": "fact",
+          "facts": [
+            "livy-paullus-fears-the-voters"
+          ]
+        },
+        {
+          "element": "Whether he thought so is doubted",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-paullus-not-fabian"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "falle-wann",
+      "made_from": "718293ecb850",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. The middle of Italy, 520 km wide: from Rome to Cannae",
+        "end": "The same: the camera stands still",
+        "why": "The viewer has to know that the next eleven beats are one man's story"
+      },
+      "happens": "Two dotted ways grow out of Rome at the same moment. One ends at Geronium, the other goes on to the south. A name stands at each.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Rome to Geronium: Livy",
+          "facts": [
+            "livy-two-camps-at-geronium"
+          ]
+        },
+        {
+          "id": "weg-zwei",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Rome past Capua towards Cannae: Polybius",
+          "facts": [
+            "goldsworthy-consuls-arrive-late"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Geronium, small",
+          "facts": [
+            "livy-two-camps-at-geronium"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Livy's way stays lit, the other pales; it lights up again at befehl-frage"
+      ],
+      "words": [
+        "Name at the way: 'Livius'",
+        "Name at the way: 'Polybios'"
+      ],
+      "sources": [
+        {
+          "element": "weg: From Rome to Geronium: Livy",
+          "tag": "fact",
+          "facts": [
+            "livy-two-camps-at-geronium"
+          ]
+        },
+        {
+          "element": "weg-zwei: From Rome past Capua towards Cannae: Polybius",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-consuls-arrive-late"
+          ]
+        },
+        {
+          "element": "hannibal: At Geronium, small",
+          "tag": "fact",
+          "facts": [
+            "livy-two-camps-at-geronium"
+          ]
+        },
+        {
+          "element": "The course of both ways",
+          "tag": "invented",
+          "why": "The sources differ on when and where, not on roads"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "falle-lage",
+      "made_from": "b799e8ae5834",
+      "stage": "geronium",
+      "camera": {
+        "start": "Scene 3. The hills of Geronium, 12 km wide",
+        "end": "The same: the camera stands still",
+        "why": "A cut down to the ground: Livy's story needs a valley and two camps"
+      },
+      "happens": "The hills again. Across the valley a second red camp grows beside the first. In Hannibal's camp lies little grain, and he looks at the new enemies and is glad.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "At Geronium",
+          "facts": [
+            "hannibal-ten-days-corn"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Before his camp",
+          "facts": [
+            "livy-hannibal-leaves-his-camp-full"
+          ]
+        },
+        {
+          "id": "lager-rom",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "South-west, across the valley",
+          "facts": [
+            "livy-two-camps-at-geronium"
+          ]
+        },
+        {
+          "id": "lager-rom-zwei",
+          "element": "camp",
+          "side": "rome",
+          "do": [
+            "appear"
+          ],
+          "where": "North-west",
+          "facts": [
+            "livy-two-camps-at-geronium"
+          ]
+        },
+        {
+          "id": "bauleute",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "At the new rampart",
+          "facts": [
+            "livy-two-camps-at-geronium"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over his camp",
+          "facts": [
+            "hannibal-ten-days-corn"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: Livy's story is doubted (goldsworthy-consuls-arrive-late): the paler look for doubted tellings, once it exists",
+        "Cannot be drawn yet: empty storage pits"
+      ],
+      "words": [
+        "Word on the map: 'Korn für kaum zehn Tage'",
+        "City name: 'Geronium'"
+      ],
+      "sources": [
+        {
+          "element": "lager: At Geronium",
+          "tag": "fact",
+          "facts": [
+            "hannibal-ten-days-corn"
+          ]
+        },
+        {
+          "element": "hannibal: Before his camp",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-leaves-his-camp-full"
+          ]
+        },
+        {
+          "element": "lager-rom: South-west, across the valley",
+          "tag": "fact",
+          "facts": [
+            "livy-two-camps-at-geronium"
+          ]
+        },
+        {
+          "element": "lager-rom-zwei: North-west",
+          "tag": "fact",
+          "facts": [
+            "livy-two-camps-at-geronium"
+          ]
+        },
+        {
+          "element": "bauleute: At the new rampart",
+          "tag": "fact",
+          "facts": [
+            "livy-two-camps-at-geronium"
+          ]
+        },
+        {
+          "element": "wort: Over his camp",
+          "tag": "fact",
+          "facts": [
+            "hannibal-ten-days-corn"
+          ]
+        },
+        {
+          "element": "The ground of Geronium",
+          "tag": "assumed",
+          "why": "The exact place is disputed; camps, valley and hills are placed by us, on the ground of episode 8"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "falle-gefecht",
+      "made_from": "abef3f21622a",
+      "stage": "geronium",
+      "camera": {
+        "start": "Scene 3. The hills of Geronium, 12 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Green men on their way to plunder run into red ones, without order on either side. The green ones flee, the red ones follow. Then one banner stands across their way: Paullus. The other, Varro's, storms up behind him.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "pluenderer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "rout",
+            "die"
+          ],
+          "where": "In the valley",
+          "facts": [
+            "livy-skirmish-1700"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "rout"
+          ],
+          "where": "Beside them",
+          "facts": [
+            "livy-skirmish-1700"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Behind them",
+          "facts": [
+            "livy-skirmish-1700"
+          ]
+        },
+        {
+          "id": "aemilius-paullus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "aemilius-paullus",
+          "do": [
+            "move"
+          ],
+          "where": "Before his own men",
+          "facts": [
+            "livy-skirmish-1700"
+          ]
+        },
+        {
+          "id": "terentius-varro",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "terentius-varro",
+          "do": [
+            "move"
+          ],
+          "where": "Behind him",
+          "facts": [
+            "livy-skirmish-1700"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "At Geronium",
+          "facts": [
+            "livy-skirmish-1700"
+          ]
+        },
+        {
+          "id": "lager-rom",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "South-west, across the valley",
+          "facts": [
+            "livy-skirmish-1700"
+          ]
+        },
+        {
+          "id": "lager-rom-zwei",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "North-west",
+          "facts": [
+            "livy-skirmish-1700"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the fight",
+          "facts": [
+            "livy-skirmish-1700"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "A skirmish of 15 to 20 seconds",
+        "The gap between the two banners opens here"
+      ],
+      "words": [
+        "Word on the map: '1.700 gegen 100 Tote'"
+      ],
+      "sound": "Shouts of joy that break off",
+      "sources": [
+        {
+          "element": "pluenderer: In the valley",
+          "tag": "fact",
+          "facts": [
+            "livy-skirmish-1700"
+          ]
+        },
+        {
+          "element": "reiter: Beside them",
+          "tag": "fact",
+          "facts": [
+            "livy-skirmish-1700"
+          ]
+        },
+        {
+          "element": "roemer: Behind them",
+          "tag": "fact",
+          "facts": [
+            "livy-skirmish-1700"
+          ]
+        },
+        {
+          "element": "aemilius-paullus: Before his own men",
+          "tag": "fact",
+          "facts": [
+            "livy-skirmish-1700"
+          ]
+        },
+        {
+          "element": "terentius-varro: Behind him",
+          "tag": "fact",
+          "facts": [
+            "livy-skirmish-1700"
+          ]
+        },
+        {
+          "element": "lager: At Geronium",
+          "tag": "fact",
+          "facts": [
+            "livy-skirmish-1700"
+          ]
+        },
+        {
+          "element": "lager-rom: South-west, across the valley",
+          "tag": "fact",
+          "facts": [
+            "livy-skirmish-1700"
+          ]
+        },
+        {
+          "element": "lager-rom-zwei: North-west",
+          "tag": "fact",
+          "facts": [
+            "livy-skirmish-1700"
+          ]
+        },
+        {
+          "element": "wort: Over the fight",
+          "tag": "fact",
+          "facts": [
+            "livy-skirmish-1700"
+          ]
+        },
+        {
+          "element": "The ground of Geronium",
+          "tag": "assumed",
+          "why": "The exact place is disputed; camps, valley and hills are placed by us, on the ground of episode 8"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "falle-plan",
+      "made_from": "923e95b5d6d8",
+      "stage": "geronium",
+      "camera": {
+        "start": "Scene 3. The hills of Geronium, 12 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Night. Between tents and wagons the whole army goes out of its own camp, without a word, with nothing but weapons. The fires stay lit behind it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Out of the camp, behind the hills in the south-east",
+          "facts": [
+            "livy-hannibal-leaves-his-camp-full"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Beside the column",
+          "facts": [
+            "livy-hannibal-leaves-his-camp-full"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "At Geronium",
+          "facts": [
+            "livy-hannibal-leaves-his-camp-full"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "On the side towards the Romans",
+          "facts": [
+            "livy-hannibal-leaves-his-camp-full"
+          ]
+        },
+        {
+          "id": "lager-rom",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "South-west, across the valley",
+          "facts": [
+            "livy-hannibal-leaves-his-camp-full"
+          ]
+        },
+        {
+          "id": "lager-rom-zwei",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "North-west",
+          "facts": [
+            "livy-hannibal-leaves-his-camp-full"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "livy-hannibal-leaves-his-camp-full"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "Hardly any words: the viewer now knows more than the Romans",
+        "Cannot be drawn yet: Livy's story is doubted (goldsworthy-consuls-arrive-late): the paler look for doubted tellings, once it exists"
+      ],
+      "words": [],
+      "sound": "Thousands of steps on grass",
+      "sources": [
+        {
+          "element": "heer: Out of the camp, behind the hills in the south-east",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-leaves-his-camp-full"
+          ]
+        },
+        {
+          "element": "hannibal: Beside the column",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-leaves-his-camp-full"
+          ]
+        },
+        {
+          "element": "lager: At Geronium",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-leaves-his-camp-full"
+          ]
+        },
+        {
+          "element": "feuer: On the side towards the Romans",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-leaves-his-camp-full"
+          ]
+        },
+        {
+          "element": "lager-rom: South-west, across the valley",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-leaves-his-camp-full"
+          ]
+        },
+        {
+          "element": "lager-rom-zwei: North-west",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-leaves-his-camp-full"
+          ]
+        },
+        {
+          "element": "The ground of Geronium",
+          "tag": "assumed",
+          "why": "The exact place is disputed; camps, valley and hills are placed by us, on the ground of episode 8"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "falle-morgen",
+      "made_from": "7a57f3ff26f7",
+      "stage": "geronium",
+      "camera": {
+        "start": "Scene 3. The hills of Geronium, 12 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The light of the opening. The outposts are gone. A few red men go up to the silent rampart, look, and run back. Before the consuls' tents a crowd grows.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "At Geronium",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "On the side towards the Romans",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "spaeher",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Up to the rampart and back",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "menge",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Before the consuls' tents",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "terentius-varro",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "terentius-varro",
+          "do": [],
+          "where": "Beside the crowd",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "aemilius-paullus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "aemilius-paullus",
+          "do": [],
+          "where": "In the other camp",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "lager-rom",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "South-west, across the valley",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "lager-rom-zwei",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "North-west",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the crowd",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "fact",
+        "facts": [
+          "livy-statilius-smells-a-trap"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "The crowd is the danger, not the empty camp"
+      ],
+      "words": [
+        "Speech bubble: 'Der Feind ist geflohen!' Die Soldaten, nach Livius 22.42"
+      ],
+      "sources": [
+        {
+          "element": "lager: At Geronium",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "feuer: On the side towards the Romans",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "spaeher: Up to the rampart and back",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "menge: Before the consuls' tents",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "terentius-varro: Beside the crowd",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "aemilius-paullus: In the other camp",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "lager-rom: South-west, across the valley",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "lager-rom-zwei: North-west",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "worte: Over the crowd",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "The ground of Geronium",
+          "tag": "assumed",
+          "why": "The exact place is disputed; camps, valley and hills are placed by us, on the ground of episode 8"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "One consul in each camp",
+          "tag": "assumed",
+          "why": "Livy names two camps, not who lay in which"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "falle-statilius",
+      "made_from": "ba402a31340d",
+      "stage": "geronium",
+      "camera": {
+        "start": "Scene 3. The hills of Geronium, 12 km wide",
+        "end": "Goes down once to the view of auftakt-lager, 3.6 km wide",
+        "why": "The viewer now walks into the picture of the first second"
+      },
+      "happens": "The picture of the opening, close. Riders come out of the shadow and stop before the ditch. Three go on, in between the tents.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "At Geronium",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "On the side towards the Romans",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "appear",
+            "move"
+          ],
+          "where": "Before the ditch",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the riders",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "fact",
+        "facts": [
+          "livy-statilius-smells-a-trap"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a camp with room for riders between its tents"
+      ],
+      "words": [
+        "Word on the map: 'Marius Statilius'"
+      ],
+      "sound": "Three horses at a walk",
+      "sources": [
+        {
+          "element": "lager: At Geronium",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "feuer: On the side towards the Romans",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "reiter: Before the ditch",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "wort: Beside the riders",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "The ground of Geronium",
+          "tag": "assumed",
+          "why": "The exact place is disputed; camps, valley and hills are placed by us, on the ground of episode 8"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "falle-bericht",
+      "made_from": "87e66df86f32",
+      "stage": "geronium",
+      "camera": {
+        "start": "Scene 3. The hills of Geronium, 12 km wide",
+        "end": "The same; at the end it goes up to the 12 km view and stays there",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The light goes round the camp: fires on this side, darkness on that. On the paths silver, and it leads inward, like grain before a snare. The riders turn round.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "At Geronium",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "On the side towards the Romans",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "turn",
+            "move"
+          ],
+          "where": "Back from the camp",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the fires",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "What stood in the first picture of the episode is explained here",
+        "Cannot be drawn yet: silver on the paths"
+      ],
+      "words": [
+        "Word on the map: 'Feuer nur auf dieser Seite'"
+      ],
+      "sources": [
+        {
+          "element": "lager: At Geronium",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "feuer: On the side towards the Romans",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "reiter: Back from the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "wort: Over the fires",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "The ground of Geronium",
+          "tag": "assumed",
+          "why": "The exact place is disputed; camps, valley and hills are placed by us, on the ground of episode 8"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "falle-silber",
+      "made_from": "da20941160b3",
+      "stage": "geronium",
+      "camera": {
+        "start": "Scene 3. The hills of Geronium, 12 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The riders are hardly back when the whole crowd surges to the gate. Varro's banner goes up, and it goes ahead.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "menge",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "At the gate",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [],
+          "where": "Before them",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "terentius-varro",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "terentius-varro",
+          "do": [
+            "move"
+          ],
+          "where": "At the gate, then ahead",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "aemilius-paullus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "aemilius-paullus",
+          "do": [],
+          "where": "In the other camp",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "At Geronium",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "On the side towards the Romans",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "lager-rom",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "South-west, across the valley",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "lager-rom-zwei",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "North-west",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "No sign: the raised banner is the answer"
+      ],
+      "words": [],
+      "sound": "One word goes through the crowd: silver",
+      "sources": [
+        {
+          "element": "menge: At the gate",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "reiter: Before them",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "terentius-varro: At the gate, then ahead",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "aemilius-paullus: In the other camp",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "lager: At Geronium",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "feuer: On the side towards the Romans",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "lager-rom: South-west, across the valley",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "lager-rom-zwei: North-west",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "The ground of Geronium",
+          "tag": "assumed",
+          "why": "The exact place is disputed; camps, valley and hills are placed by us, on the ground of episode 8"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "falle-huehner",
+      "made_from": "7210b455ac5f",
+      "stage": "geronium",
+      "camera": {
+        "start": "Scene 3. The hills of Geronium, 12 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Half of the column is out of the gate. From the other camp a way grows towards Varro and stops him. For a moment the lake in the fog stands in the sky, pale. His banner turns round.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "menge",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Out of the gate",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "id": "terentius-varro",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "terentius-varro",
+          "do": [
+            "move"
+          ],
+          "where": "At their head, then back",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "id": "aemilius-paullus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "aemilius-paullus",
+          "do": [],
+          "where": "In the other camp",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Paullus to Varro",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "At Geronium",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "On the side towards the Romans",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "lager-rom",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "South-west, across the valley",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "id": "lager-rom-zwei",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "North-west",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The messenger from the plan is one man, not a troop",
+        "Cannot be drawn yet: a memory shown paler: the fog over the lake of episode 7"
+      ],
+      "words": [
+        "Word at the way: 'Das Vorzeichen ist schlecht'"
+      ],
+      "sources": [
+        {
+          "element": "menge: Out of the gate",
+          "tag": "fact",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "element": "terentius-varro: At their head, then back",
+          "tag": "fact",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "element": "aemilius-paullus: In the other camp",
+          "tag": "fact",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "element": "weg: From Paullus to Varro",
+          "tag": "fact",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "element": "lager: At Geronium",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "feuer: On the side towards the Romans",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "lager-rom: South-west, across the valley",
+          "tag": "fact",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "element": "lager-rom-zwei: North-west",
+          "tag": "fact",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "element": "The ground of Geronium",
+          "tag": "assumed",
+          "why": "The exact place is disputed; camps, valley and hills are placed by us, on the ground of episode 8"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "Flaminius mocked such signs, and fell",
+          "tag": "fact",
+          "facts": [
+            "livy-flaminius-omens",
+            "livy-ducarius-kills-flaminius"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "falle-ungehorsam",
+      "made_from": "8c378d1cd512",
+      "stage": "geronium",
+      "camera": {
+        "start": "Scene 3. The hills of Geronium, 12 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Varro's banner goes back into the camp. The men do not. Behind them stand two commanders without an army.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "menge",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "On the way to the silent camp",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "id": "terentius-varro",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "terentius-varro",
+          "do": [
+            "move"
+          ],
+          "where": "Back at his camp",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "id": "aemilius-paullus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "aemilius-paullus",
+          "do": [],
+          "where": "In the other camp",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "At Geronium",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "On the side towards the Romans",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "lager-rom",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "South-west, across the valley",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "id": "lager-rom-zwei",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "North-west",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The distance between the banner and the men grows for five seconds, without a sign"
+      ],
+      "words": [],
+      "sound": "Trumpets call back; nobody listens",
+      "sources": [
+        {
+          "element": "menge: On the way to the silent camp",
+          "tag": "fact",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "element": "terentius-varro: Back at his camp",
+          "tag": "fact",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "element": "aemilius-paullus: In the other camp",
+          "tag": "fact",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "element": "lager: At Geronium",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "feuer: On the side towards the Romans",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "lager-rom: South-west, across the valley",
+          "tag": "fact",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "element": "lager-rom-zwei: North-west",
+          "tag": "fact",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "element": "The ground of Geronium",
+          "tag": "assumed",
+          "why": "The exact place is disputed; camps, valley and hills are placed by us, on the ground of episode 8"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "falle-sklaven",
+      "made_from": "04e4a3981efd",
+      "stage": "geronium",
+      "camera": {
+        "start": "Scene 3. The hills of Geronium, 12 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Two small figures run in from the hills. The light runs back along their way, over the crest, and behind it they lie, rank beside rank: the whole army of Hannibal.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From the hills in the south-east to the Roman camp",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "Behind the crest, on one side",
+          "facts": [
+            "livy-hannibal-leaves-his-camp-full"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "Behind the crest, on the other side",
+          "facts": [
+            "livy-hannibal-leaves-his-camp-full"
+          ]
+        },
+        {
+          "id": "menge",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "turn"
+          ],
+          "where": "Halted before the camp",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "id": "terentius-varro",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "terentius-varro",
+          "do": [],
+          "where": "At his camp",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "id": "aemilius-paullus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "aemilius-paullus",
+          "do": [],
+          "where": "In the other camp",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "At Geronium",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "On the side towards the Romans",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "id": "lager-rom",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "South-west, across the valley",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "id": "lager-rom-zwei",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "North-west",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The hidden army is shown only now, although falle-plan showed it leaving",
+        "Cannot be drawn yet: men who lie down",
+        "Cannot be drawn yet: two single men who run"
+      ],
+      "words": [
+        "Word at the way: 'Zwei Sklaven kommen heim'"
+      ],
+      "sound": "Two men out of breath; then silence",
+      "sources": [
+        {
+          "element": "weg: From the hills in the south-east to the Roman camp",
+          "tag": "fact",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "element": "heer: Behind the crest, on one side",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-leaves-his-camp-full"
+          ]
+        },
+        {
+          "element": "reiter: Behind the crest, on the other side",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-leaves-his-camp-full"
+          ]
+        },
+        {
+          "element": "menge: Halted before the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "element": "terentius-varro: At his camp",
+          "tag": "fact",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "element": "aemilius-paullus: In the other camp",
+          "tag": "fact",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "element": "lager: At Geronium",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "feuer: On the side towards the Romans",
+          "tag": "fact",
+          "facts": [
+            "livy-statilius-smells-a-trap"
+          ]
+        },
+        {
+          "element": "lager-rom: South-west, across the valley",
+          "tag": "fact",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "element": "lager-rom-zwei: North-west",
+          "tag": "fact",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "element": "The ground of Geronium",
+          "tag": "assumed",
+          "why": "The exact place is disputed; camps, valley and hills are placed by us, on the ground of episode 8"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "falle-deutung",
+      "made_from": "3b731f6136c7",
+      "stage": "geronium",
+      "camera": {
+        "start": "Scene 3. The hills of Geronium, 12 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Evening. The hills are empty again, and the picture grows pale. The two banners stand far apart. A card says what the story is for.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "terentius-varro",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "terentius-varro",
+          "do": [],
+          "where": "In one camp",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "id": "aemilius-paullus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "aemilius-paullus",
+          "do": [],
+          "where": "In the other",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "At Geronium",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "id": "lager-rom",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "South-west, across the valley",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "id": "lager-rom-zwei",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "North-west",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "id": "karte",
+          "element": "sign.source",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the lower edge",
+          "facts": [
+            "goldsworthy-butcher-invective",
+            "aemilius-fears-the-plain"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: Livy's story is doubted (goldsworthy-consuls-arrive-late): the paler look for doubted tellings, once it exists"
+      ],
+      "words": [
+        "Card with source: 'Wohl erfunden: Livius zeigt den leichtsinnigen Volksführer.' Livius 22.42; Goldsworthy"
+      ],
+      "sources": [
+        {
+          "element": "terentius-varro: In one camp",
+          "tag": "fact",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "element": "aemilius-paullus: In the other",
+          "tag": "fact",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "element": "lager: At Geronium",
+          "tag": "fact",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "element": "lager-rom: South-west, across the valley",
+          "tag": "fact",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "element": "lager-rom-zwei: North-west",
+          "tag": "fact",
+          "facts": [
+            "livy-chickens-and-two-slaves"
+          ]
+        },
+        {
+          "element": "karte: At the lower edge",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-butcher-invective",
+            "aemilius-fears-the-plain"
+          ]
+        },
+        {
+          "element": "In Polybius they quarrel about when and where",
+          "tag": "fact",
+          "facts": [
+            "aemilius-fears-the-plain"
+          ]
+        },
+        {
+          "element": "The consuls came later",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-consuls-arrive-late"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "hunger-murren",
+      "made_from": "72af0c55c696",
+      "stage": "geronium",
+      "camera": {
+        "start": "Scene 3. The hills of Geronium, 12 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Before one tent in the green camp men crowd together, and the cooking fires go out one after another. A thin way leads to the north, breaks off, and fades.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move",
+            "turn"
+          ],
+          "where": "Round his tent",
+          "facts": [
+            "livy-hannibal-marches-to-cannae"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Before them",
+          "facts": [
+            "livy-hannibal-marches-to-cannae"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From the camp to the north; it breaks off",
+          "facts": [
+            "livy-hannibal-thinks-of-gaul"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "At Geronium",
+          "facts": [
+            "livy-hannibal-marches-to-cannae"
+          ]
+        },
+        {
+          "id": "lager-rom",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "South-west, across the valley",
+          "facts": [
+            "livy-two-camps-at-geronium"
+          ]
+        },
+        {
+          "id": "lager-rom-zwei",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "North-west",
+          "facts": [
+            "livy-two-camps-at-geronium"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "The way is never walked; it has a question mark"
+      ],
+      "words": [
+        "Word at the way: 'Flucht nach Gallien?'"
+      ],
+      "sound": "Many voices, one of them close",
+      "sources": [
+        {
+          "element": "heer: Round his tent",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-marches-to-cannae"
+          ]
+        },
+        {
+          "element": "hannibal: Before them",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-marches-to-cannae"
+          ]
+        },
+        {
+          "element": "weg: From the camp to the north; it breaks off",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-thinks-of-gaul"
+          ]
+        },
+        {
+          "element": "lager: At Geronium",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-marches-to-cannae"
+          ]
+        },
+        {
+          "element": "lager-rom: South-west, across the valley",
+          "tag": "fact",
+          "facts": [
+            "livy-two-camps-at-geronium"
+          ]
+        },
+        {
+          "element": "lager-rom-zwei: North-west",
+          "tag": "fact",
+          "facts": [
+            "livy-two-camps-at-geronium"
+          ]
+        },
+        {
+          "element": "The ground of Geronium",
+          "tag": "assumed",
+          "why": "The exact place is disputed; camps, valley and hills are placed by us, on the ground of episode 8"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "The flight is doubted",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-flight-doubted"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "hunger-wahl",
+      "made_from": "ca982bdab2d1",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. The middle of Italy, as in scene 2",
+        "end": "The same: the camera stands still",
+        "why": "A cut, because the way out lies 110 km away"
+      },
+      "happens": "The map again. From the warm south the fields turn golden, slowly, up the coast. In the gold a small place lights up.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Geronium",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "Opposite him",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Cannae",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: early summer",
+        "The name Cannae is not said yet; it comes at the end of the next scene",
+        "Cannot be drawn yet: fields that turn from green to gold"
+      ],
+      "words": [
+        "Word on the map: 'Korn und Schlacht'",
+        "Label: 'Hier wird früher geerntet'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: At Geronium",
+          "tag": "fact",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "element": "roemer: Opposite him",
+          "tag": "fact",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "element": "wort: Beside Cannae",
+          "tag": "fact",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "hunger-marsch",
+      "made_from": "10e763d7932d",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. The middle of Italy, as in scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Night. The fires in the camp burn as before. But this time the column does not stop behind the hills. It goes on and on to the south, and the red army stands still.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "From Geronium towards the south",
+          "facts": [
+            "livy-hannibal-marches-to-cannae"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "At Geronium",
+          "facts": [
+            "livy-hannibal-marches-to-cannae"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Geronium to the plain of the Aufidus",
+          "facts": [
+            "livy-hannibal-marches-to-cannae"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "Still opposite the empty camp",
+          "facts": [
+            "livy-hannibal-marches-to-cannae"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "livy-hannibal-marches-to-cannae"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "The same trick twice: the first time a snare, now a head start"
+      ],
+      "words": [
+        "Word at the way: 'Nach Süden'"
+      ],
+      "sound": "The steps of falle-plan, longer",
+      "sources": [
+        {
+          "element": "hannibal: From Geronium towards the south",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-marches-to-cannae"
+          ]
+        },
+        {
+          "element": "feuer: At Geronium",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-marches-to-cannae"
+          ]
+        },
+        {
+          "element": "weg: From Geronium to the plain of the Aufidus",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-marches-to-cannae"
+          ]
+        },
+        {
+          "element": "roemer: Still opposite the empty camp",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-marches-to-cannae"
+          ]
+        },
+        {
+          "element": "The course of the march",
+          "tag": "invented",
+          "why": "The sources give start and end"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "cannae-burg",
+      "made_from": "9826366da792",
+      "stage": "cannae",
+      "camera": {
+        "start": "Scene 5. The plain of the Aufidus with the hill of Cannae, 12 km wide",
+        "end": "The same: the camera stands still",
+        "why": "The first look at the ground of the next episode"
+      },
+      "happens": "A low hill in an endless plain, broken walls on it. The green column comes up to it from the west. There is no fight; it goes up and stays. Only now the name appears.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From the west up to the hill",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Beside the column",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the hill",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear, summer",
+        "Cannot be drawn yet: the ruined town with its citadel on the hill",
+        "Cannot be drawn yet: sacks and carts with grain"
+      ],
+      "words": [
+        "Word on the map: 'Das Getreide der Römer'",
+        "City name: 'Cannae'"
+      ],
+      "sound": "Wind over a wide plain, crickets",
+      "sources": [
+        {
+          "element": "heer: From the west up to the hill",
+          "tag": "fact",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "element": "hannibal: Beside the column",
+          "tag": "fact",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "element": "wort: Beside the hill",
+          "tag": "fact",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "The river",
+          "tag": "assumed",
+          "why": "The Aufidus is drawn where it runs today; it has moved since antiquity"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "cannae-folge",
+      "made_from": "061ccce0fbd3",
+      "stage": "cannae",
+      "camera": {
+        "start": "Scene 5. The plain of the Aufidus with the hill of Cannae, 12 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "From the hill horsemen go out, to three sides, and nothing stops them: no wood, no wall, no hill. The light follows them over the empty land.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "On the hill",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Down into the plain, to three sides",
+          "facts": [
+            "aemilius-fears-the-plain"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Below the hill",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the plain",
+          "facts": [
+            "aemilius-fears-the-plain"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear, summer",
+        "The horsemen show the size of the plain, before anybody says it"
+      ],
+      "words": [
+        "Word on the map: 'Flach und kahl'",
+        "City name: 'Cannae'"
+      ],
+      "sources": [
+        {
+          "element": "heer: On the hill",
+          "tag": "fact",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "element": "reiter: Down into the plain, to three sides",
+          "tag": "fact",
+          "facts": [
+            "aemilius-fears-the-plain"
+          ]
+        },
+        {
+          "element": "hannibal: Below the hill",
+          "tag": "fact",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "element": "wort: Over the plain",
+          "tag": "fact",
+          "facts": [
+            "aemilius-fears-the-plain"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "befehl-frage",
+      "made_from": "5861a1f0a8d3",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 6. The middle of Italy, as in scene 2",
+        "end": "The same: the camera stands still",
+        "why": "A cut to the wide view: the question goes to Rome"
+      },
+      "happens": "Smoke spreads round Cannae. From the red army a messenger rides to Rome, then the next, then the next. No answer comes back.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From the army to Rome, three times",
+          "facts": [
+            "romans-ask-instructions"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "In Apulia, away from Cannae",
+          "facts": [
+            "romans-ask-instructions"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Cannae",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "Round Cannae",
+          "facts": [
+            "romans-ask-instructions"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Polybius' way from falle-wann is lit again"
+      ],
+      "words": [
+        "Word at the way: 'Was sollen wir tun?'"
+      ],
+      "sources": [
+        {
+          "element": "weg: From the army to Rome, three times",
+          "tag": "fact",
+          "facts": [
+            "romans-ask-instructions"
+          ]
+        },
+        {
+          "element": "roemer: In Apulia, away from Cannae",
+          "tag": "fact",
+          "facts": [
+            "romans-ask-instructions"
+          ]
+        },
+        {
+          "element": "hannibal: At Cannae",
+          "tag": "fact",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "element": "feuer: Round Cannae",
+          "tag": "fact",
+          "facts": [
+            "romans-ask-instructions"
+          ]
+        },
+        {
+          "element": "The consuls are not there yet",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-consuls-arrive-late"
+          ]
+        },
+        {
+          "element": "Where the army stood and how the messengers rode",
+          "tag": "invented",
+          "why": "Polybius gives no place"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "befehl-senat",
+      "made_from": "215f7225c087",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 6. The middle of Italy, as in scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The answer comes out of Rome, and it is an army. Two banners go ahead, side by side, down the road to the south.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "aemilius-paullus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "aemilius-paullus",
+          "do": [
+            "move"
+          ],
+          "where": "At the head of the new legions",
+          "facts": [
+            "senate-orders-battle"
+          ]
+        },
+        {
+          "id": "terentius-varro",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "terentius-varro",
+          "do": [
+            "move"
+          ],
+          "where": "Beside him",
+          "facts": [
+            "senate-orders-battle"
+          ]
+        },
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Behind them",
+          "facts": [
+            "senate-orders-battle"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "In Apulia, waiting",
+          "facts": [
+            "senate-orders-battle"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Cannae",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Rome",
+          "facts": [
+            "senate-orders-battle"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Word on the map: 'Der Senat will die Schlacht'"
+      ],
+      "sources": [
+        {
+          "element": "aemilius-paullus: At the head of the new legions",
+          "tag": "fact",
+          "facts": [
+            "senate-orders-battle"
+          ]
+        },
+        {
+          "element": "terentius-varro: Beside him",
+          "tag": "fact",
+          "facts": [
+            "senate-orders-battle"
+          ]
+        },
+        {
+          "element": "legionen: Behind them",
+          "tag": "fact",
+          "facts": [
+            "senate-orders-battle"
+          ]
+        },
+        {
+          "element": "roemer: In Apulia, waiting",
+          "tag": "fact",
+          "facts": [
+            "senate-orders-battle"
+          ]
+        },
+        {
+          "element": "hannibal: At Cannae",
+          "tag": "fact",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "element": "wort: Beside Rome",
+          "tag": "fact",
+          "facts": [
+            "senate-orders-battle"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "The course of the march",
+          "tag": "invented",
+          "why": "No source describes it"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "befehl-rede",
+      "made_from": "326f511d21c6",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 6. The middle of Italy, as in scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The eight groups stand together for the first time, close to the enemy, and they fill the land. Paullus' banner stands before them.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "West of Luceria, eight groups",
+          "facts": [
+            "aemilius-nearly-double"
+          ]
+        },
+        {
+          "id": "aemilius-paullus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "aemilius-paullus",
+          "do": [],
+          "where": "Before them",
+          "facts": [
+            "aemilius-nearly-double"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Cannae, small",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Paullus",
+          "facts": [
+            "aemilius-nearly-double"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "The size of the red block against the small green one is the picture"
+      ],
+      "words": [
+        "Speech bubble: 'Wir sind fast doppelt so viele wie sie.' Paullus, nach Polybios 3.109"
+      ],
+      "sound": "A shout from eighty thousand",
+      "sources": [
+        {
+          "element": "legionen: West of Luceria, eight groups",
+          "tag": "fact",
+          "facts": [
+            "aemilius-nearly-double"
+          ]
+        },
+        {
+          "element": "aemilius-paullus: Before them",
+          "tag": "fact",
+          "facts": [
+            "aemilius-nearly-double"
+          ]
+        },
+        {
+          "element": "hannibal: At Cannae, small",
+          "tag": "fact",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "element": "worte: Beside Paullus",
+          "tag": "fact",
+          "facts": [
+            "aemilius-nearly-double"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "The place of the speech",
+          "tag": "assumed",
+          "why": "Polybius says only: when all were together"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ende-ebene",
+      "made_from": "411cb54e2ac1",
+      "stage": "cannae",
+      "camera": {
+        "start": "Scene 7. The plain of Cannae down to the sea, 24 km wide",
+        "end": "The same: the camera stands still",
+        "why": "Wider than scene 5, so that both camps stand in one picture"
+      },
+      "happens": "The red column comes over a last low rise, and the plain opens: river, sea, and nothing taller than a man. Far off on a small hill stands the green camp. The two banners stop, one before the other.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "From the west to their camp",
+          "facts": [
+            "camp-fifty-stades"
+          ]
+        },
+        {
+          "id": "lager-rom",
+          "element": "camp",
+          "side": "rome",
+          "do": [
+            "appear"
+          ],
+          "where": "Nine kilometres from the enemy",
+          "facts": [
+            "camp-fifty-stades"
+          ]
+        },
+        {
+          "id": "aemilius-paullus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "aemilius-paullus",
+          "do": [
+            "move"
+          ],
+          "where": "Before the camp",
+          "facts": [
+            "aemilius-fears-the-plain"
+          ]
+        },
+        {
+          "id": "terentius-varro",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "terentius-varro",
+          "do": [
+            "move"
+          ],
+          "where": "Behind him",
+          "facts": [
+            "aemilius-fears-the-plain"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "At Cannae",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At his camp",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Between the camps",
+          "facts": [
+            "camp-fifty-stades"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The view of the next episode: its battle begins on this ground"
+      ],
+      "words": [
+        "Word on the map: 'Neun Kilometer'",
+        "City name: 'Cannae'"
+      ],
+      "sources": [
+        {
+          "element": "roemer: From the west to their camp",
+          "tag": "fact",
+          "facts": [
+            "camp-fifty-stades"
+          ]
+        },
+        {
+          "element": "lager-rom: Nine kilometres from the enemy",
+          "tag": "fact",
+          "facts": [
+            "camp-fifty-stades"
+          ]
+        },
+        {
+          "element": "aemilius-paullus: Before the camp",
+          "tag": "fact",
+          "facts": [
+            "aemilius-fears-the-plain"
+          ]
+        },
+        {
+          "element": "terentius-varro: Behind him",
+          "tag": "fact",
+          "facts": [
+            "aemilius-fears-the-plain"
+          ]
+        },
+        {
+          "element": "lager: At Cannae",
+          "tag": "fact",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "element": "hannibal: At his camp",
+          "tag": "fact",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "element": "wort: Between the camps",
+          "tag": "fact",
+          "facts": [
+            "camp-fifty-stades"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "Side of the river and place of the camp",
+          "tag": "assumed",
+          "why": "Polybius gives only the distance; ours lies north-west of the river"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ende-wechsel",
+      "made_from": "615ed80c1223",
+      "stage": "cannae",
+      "camera": {
+        "start": "Scene 7. The plain of Cannae down to the sea, 24 km wide",
+        "end": "Stands still; the last picture is held four seconds",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Night over the plain. Two fires, one red camp, one green. Between Paullus' and Varro's banner a small light goes to and fro, day by day. It stops at Varro.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "lager-rom",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "North-west",
+          "facts": [
+            "camp-fifty-stades"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "At Cannae",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "id": "aemilius-paullus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "aemilius-paullus",
+          "do": [],
+          "where": "Beside the camp",
+          "facts": [
+            "alternate-days-command"
+          ]
+        },
+        {
+          "id": "terentius-varro",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "terentius-varro",
+          "do": [],
+          "where": "On its other side",
+          "facts": [
+            "alternate-days-command"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "In both camps",
+          "tag": "assumed",
+          "why": "A camp at night has fires; no source names them"
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over Varro",
+          "facts": [
+            "alternate-days-command"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "assumed",
+        "why": "No source gives the hour; night suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "The gap between the two banners is widest here",
+        "Cannot be drawn yet: a sign for the command, which goes from one banner to the other"
+      ],
+      "words": [
+        "Word on the map: 'Morgen führt Varro'",
+        "City name: 'Cannae'"
+      ],
+      "sound": "Crickets; far away one horse",
+      "sources": [
+        {
+          "element": "lager-rom: North-west",
+          "tag": "fact",
+          "facts": [
+            "camp-fifty-stades"
+          ]
+        },
+        {
+          "element": "lager: At Cannae",
+          "tag": "fact",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "element": "aemilius-paullus: Beside the camp",
+          "tag": "fact",
+          "facts": [
+            "alternate-days-command"
+          ]
+        },
+        {
+          "element": "terentius-varro: On its other side",
+          "tag": "fact",
+          "facts": [
+            "alternate-days-command"
+          ]
+        },
+        {
+          "element": "feuer: In both camps",
+          "tag": "assumed",
+          "why": "A camp at night has fires; no source names them"
+        },
+        {
+          "element": "wort: Over Varro",
+          "tag": "fact",
+          "facts": [
+            "alternate-days-command"
+          ]
+        },
+        {
+          "element": "The quarrel is told only later",
+          "tag": "fact",
+          "facts": [
+            "lazenby-consuls-in-agreement"
+          ]
+        }
+      ],
+      "changed_in": 1
+    }
+  ]
+}
