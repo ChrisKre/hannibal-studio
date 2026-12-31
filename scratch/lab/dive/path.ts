@@ -18,15 +18,16 @@ export function camera(t: number): Cam {
   return { x: at(6000, 1500, -4800), y: at(-9000, 1500, -12000), wide };
 }
 /**
- * The way for D: the same as above for two seconds, then faster, because the close map only has to open on its spot.
- * It rests on the standoff from about second 4.3, with a last slow push.
+ * The way for D: the same as above for a second and a half, then faster, because the close map only has to open on its spot.
+ * It rests on the standoff from about second 3.8, with a last slow push.
  */
-const T0 = 2, T1 = 4.3, REST = 25200;
+export const T0 = 1.48;
+const T1 = 3.8, REST = 25200;
 export function cameraD(t: number): Cam {
   if (t <= T0) return camera(t);
   const a = camera(T0), h = 0.02, v = (Math.log(a.wide) - Math.log(camera(T0 - h).wide)) / h, u = cl((t - T0) / (T1 - T0)), d = T1 - T0, end = -0.05;
   const la = Math.log(a.wide), lb = Math.log(REST), l = la * (2 * u ** 3 - 3 * u * u + 1) + v * d * (u ** 3 - 2 * u * u + u) + lb * (3 * u * u - 2 * u ** 3) + end * d * (u ** 3 - u * u);
-  const wide = t < T1 ? Math.exp(l) : NEAR + (REST - NEAR) * (1 - cl((t - T1) / (SECONDS - T1))) ** 1.8, k = sm(t, T0, 3.5), p = camera(Math.min(t, T0 + 0.5));
+  const wide = t < T1 ? Math.exp(l) : NEAR + (REST - NEAR) * (1 - cl((t - T1) / (SECONDS - T1))) ** 1.8, k = sm(t, T0, 3), p = camera(Math.min(t, T0 + 0.5));
   return { x: p.x + (-4800 - p.x) * k, y: p.y + (-12000 - p.y) * k, wide };
 }
 /** From here on the close map of D is drawn picture by picture; before, its first picture is shown smaller. It is then narrower than 44 km. */

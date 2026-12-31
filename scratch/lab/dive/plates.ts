@@ -26,7 +26,8 @@ const write = ctx.fillText.bind(ctx); ctx.fillText = (s: string, ...r: any[]) =>
   m.signs = []; m.texts = []; m.moods = []; m.spot = null; m.troops = "blocks";
   // The far armies sink away before the change, the close ones stand up after it.
   const gone = far ? 1 - sm(-c.wide, -235000, -150000) : sm(-c.wide, -52000, -34000);
-  const a = bare ? 0 : spot ? 1 : gone;
+  // For D both stay: the spot opens beside Hannibal's banner, and the far armies blur with their land.
+  const a = bare ? 0 : spot || wide ? 1 : gone;
   m.marks = a < 0.01 ? [] : m.marks.map((n: any) => ({ ...n, alpha: n.alpha * a }));
   if (!lines) drawFrame(ctx, assets, scene, m, H / 720, { x: at[0]!, y: at[1]!, mpu: (c.wide / 1280) * (far ? P.campaign.k0 : 1) });
   const blob = await new Promise<Blob>((ok) => canvas.toBlob((b) => ok(b!), "image/png"));
