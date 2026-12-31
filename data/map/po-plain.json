@@ -1,0 +1,67 @@
+{
+ "about": "SKETCH",
+ "projection": {
+  "kind": "transverse mercator, WGS 84",
+  "lon0": 10.3,
+  "lat0": 44.88,
+  "k0": 1,
+  "why": "Conformal, centred on the stage."
+ },
+ "stage": {
+  "west": -72000,
+  "east": 72000,
+  "south": -40500,
+  "north": 40500,
+  "cell": 50,
+  "why": "144 by 81 km"
+ },
+ "water": {
+  "west": -150000,
+  "east": 99000,
+  "south": -60000,
+  "north": 79500,
+  "cell": 150,
+  "riverKm2": 400,
+  "plain": {
+   "radius": 1200,
+   "relief": 60,
+   "km2": 3000
+  },
+  "tiles": [
+   "N44_00_E008_00",
+   "N44_00_E009_00",
+   "N44_00_E010_00",
+   "N44_00_E011_00",
+   "N45_00_E008_00",
+   "N45_00_E009_00",
+   "N45_00_E010_00",
+   "N45_00_E011_00"
+  ],
+  "thin": 3,
+  "why": "sketch"
+ },
+ "tiles": [
+  "N44_00_E009_00",
+  "N44_00_E010_00",
+  "N44_00_E011_00",
+  "N45_00_E009_00",
+  "N45_00_E010_00",
+  "N45_00_E011_00"
+ ],
+ "lakes": [],
+ "lakesWhy": "sketch",
+ "relief": {
+  "azimuth": 315,
+  "altitude": 45,
+  "flat": 160,
+  "top": 2500,
+  "why": "Light from the north-west, as on the other stages. top is above the highest ground of the stage (Mont Ventoux lies just outside; the stage stays below about 1,300 m)."
+ },
+ "shots": {
+  "a": {
+   "x": 0,
+   "y": 0,
+   "width": 30000
+  }
+ }
+}
