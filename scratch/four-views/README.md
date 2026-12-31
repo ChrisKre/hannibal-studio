@@ -33,6 +33,7 @@ The banner of the commander is large on the far view, smaller close up, and stan
 | `river-men-to-blocks.mp4` | The way up after the fight: men turn back into blocks, 10 seconds |
 | `river-03-…` to `river-11-….jpg` | Stills of the river scene, numbered by its steps |
 | `river-04-island.mp4` | Hanno's men cross on rafts and swimming, from 50 to 16 km, 10 seconds |
+| `river-04-island.jpg` | The same, cut out of one picture and enlarged |
 | `river-10-flight.mp4` | The ring breaks and the Volcae flee, 10 seconds |
 | `standoff-50km-blocks.jpg`, `bank-15km.jpg`, `slope-15km.jpg` | First pass: at 50 km, at the river's edge, on the steepest ground near there |
 | `far-400km-today.jpg`, `far-400km-trial.jpg` | The ground round the army on the far view, today and on trial |
