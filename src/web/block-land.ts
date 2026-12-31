@@ -369,8 +369,8 @@ export class Land {
     });
   }
   /** The land of a closer campaign view as a scene asks for it (src/scene/country.ts), or null: the land as ever. Gives back its woods. */
-  country(c: Country | null): { wood: Float32Array; track: Uint8Array } | null {
-    const grown = c && !this.g.map ? growCountry(this.g, c) : null;
+  country(c: Country | null, passed: (x: number, y: number) => number): { wood: Float32Array; track: Uint8Array } | null {
+    const grown = c && !this.g.map ? growCountry(this.g, c, passed) : null;
     this.asked = !!c;
     (this.U.ct!.value as T.Texture | null)?.dispose();
     this.U.ct!.value = null;
@@ -380,7 +380,7 @@ export class Land {
     const px = new Uint8Array(w * h * 2);
     for (let j = 0, o = 0; j < h; j++) for (let i = 0; i < w; i++, o++) {
       px[2 * o] = grown.track[o]!;
-      px[2 * o + 1] = 255 * between(grown.wood, ww, wh, 0, 0, WOOD_STEP, i + 0.5, -(j + 0.5));
+      px[2 * o + 1] = 255 * between(grown.shade, ww, wh, 0, 0, WOOD_STEP, i + 0.5, -(j + 0.5));
     }
     const t = new T.DataTexture(px, w, h, T.RGFormat);
     t.magFilter = T.LinearFilter;

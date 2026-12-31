@@ -172,13 +172,15 @@ export class BlockRenderer {
   /** Trees keep clear of these places (src/scene/blocks.ts `clearings`). */
   plant(clear: readonly (readonly [number, number])[]): void {
     this.woods.plant(clear);
+    // The ground under the woods is worked out again: it is bare where the troops of this scene pass.
+    if (this.landShown) this.landShown = "other troops";
   }
   /** The land of a closer campaign view as a scene asks for it, or null: the land as ever. */
   country(c: Country | null): void {
     const key = c?.key ?? "";
     if (key === this.landShown) return;
     this.landShown = key;
-    this.woods.country(c, this.land.country(c));
+    this.woods.country(c, this.land.country(c, (x, y) => this.woods.passed(x, y)));
   }
   private landShown = "";
   /** The realms the ground is coloured by, and how strongly. */

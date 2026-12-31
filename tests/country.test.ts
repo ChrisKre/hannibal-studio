@@ -69,6 +69,16 @@ test("A wood stands where a scene asks for one, also where the land is kept open
   assert.throws(() => scene({ assume: "x", woods: [{ points: [[0, 0], [1, 1]], wide: 9 }] }), /wood/);
 });
 
+test("Where trees make room for troops the ground is not dark either", () => {
+  const [w, h] = [200, 200];
+  const g: BlockGround = { west: -10000, north: 10000, w, h, cell: 100, z: new Float32Array(w * h), raise: 3, wood: new Float32Array(50 * 50), shore: new Float32Array(w * h).fill(9000) };
+  const s = scene({ ...LAND, woods: [{ points: [[-4000, 4000], [4000, 4000]], wide: 900, assume: "test" }] });
+  const { wood, shade } = growCountry(g, countryOf(s, (p) => place(null, p, s.named))!, (x, y) => Math.hypot(x - 200, y - 3800));
+  assert.equal(wood[15 * 50 + 25], 1);
+  assert.equal(shade[15 * 50 + 25], 0, "bare where they stand");
+  assert.equal(shade[15 * 50 + 20], 1, "dark under the trees beside them");
+});
+
 test("The wood along water is added, and not where a view close up shows the land already", () => {
   const [w, h] = [200, 200];
   const g: BlockGround = { west: -10000, north: 10000, w, h, cell: 100, z: new Float32Array(w * h), raise: 3, wood: new Float32Array(50 * 50), shore: Float32Array.from({ length: w * h }, (_, i) => Math.abs((i % w) - 100) * 100 - 100) };
