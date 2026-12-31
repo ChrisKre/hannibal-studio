@@ -183,5 +183,33 @@ test("Trial: who comes into a line or leaves it goes there step by step, and the
   const banner = (t: number) => { const l = planAt(s, land, t).leaders[0]!; return [Math.round(l.x), Math.round(l.y)]; };
   assert.deepEqual(banner(16), banner(8.1));
   assert.throws(() => scene(file([group], { views: "trial", lines: [line({ from: "eins +7", until: "eins +1" })] })), /leaves its line before/);
-  assert.throws(() => scene(file([unit("a", [0, 0], { swims: true })])), /on trial only/);
+  assert.throws(() => scene(file([unit("a", [0, 0], { over: "swims" })])), /on trial only/);
+});
+
+test("Trial: over water each block has its raft, or comes apart into swimmers, and closes up again on the far bank", () => {
+  // A river from north to south, 800 m wide.
+  const wet: Footing = { height: () => 40, shore: (x) => Math.abs(x) - 400 };
+  const at = (over: string, x: number) => planAt(scene(file([unit("a", [x, 0], { blocks: 3, ranks: 1, over })], { views: "trial" })), wet, 1);
+  const seen = (p: ReturnType<typeof at>) => p.blocks.filter((b) => (b.there ?? 1) > 0.05).length;
+  const rafts = (p: ReturnType<typeof at>) => p.props.filter((q) => q.kind === "raft").length;
+  assert.deepEqual([-2000, 0, 2000].map((x) => rafts(at("rafts", x))), [0, 3, 0]);
+  assert.deepEqual([-2000, 0, 2000].map((x) => seen(at("swims", x))), [3, 18, 3]);
+  assert.throws(() => at("flies", 0), /"swims" or "rafts"/);
+});
+
+test("Trial: who flees with haste is farther away, and the last of them fade before the battle ends", () => {
+  const flight = (haste?: number) => {
+    const side = (id: string, at: number[], facing: number) => ({ ...unit(id, at, { blocks: 9 }), side: id === "g" ? "gauls" : "carthage", keys: [{ at: "eins", points: [at], alpha: 1, facing }] });
+    return scene(file([side("a", [0, 0], 90), side("g", [900, 0], 270)], {
+      views: "trial", camera: [{ at: "eins", look: [0, 0], width_km: 5 }], troops: [{ at: 0, look: "men" }],
+      battles: [{ id: "k", from: "eins +1", until: "eins +12", at: [0, 0], ahead: 90, version: 1, assume: "invented",
+        units: [{ id: "a", group: "a", blocks: 25, files: 5, at: [0, -20], facing: 0 }, { id: "g", group: "g", blocks: 25, files: 5, at: [0, 800], facing: 180 }],
+        steps: [{ at: "eins +2", units: ["g"], do: "flee", ways: [[[0, 4000]]], ...(haste ? { haste } : {}) }] }],
+    }));
+  };
+  const them = (s: Scene, t: number) => planAt(s, land, t).blocks.filter((b) => b.of === "g/0");
+  const far = (s: Scene) => { const l = them(s, 9); return l.reduce((n, b) => n + b.x / l.length, 0) - 900; };
+  assert.ok(far(flight(1.6)) > 1.3 * far(flight()), "they run faster");
+  assert.ok(them(flight(1.6), 10).every((b) => (b.there ?? 1) === 1) && them(flight(1.6), 11.95).every((b) => b.there! < 0.1));
+  assert.throws(() => flight(3), /haste/);
 });

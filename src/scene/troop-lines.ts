@@ -220,7 +220,8 @@ export function checkLines(file: SceneFile, beats: BeatTime[]): void {
     }
   }
   for (const g of file.groups) {
-    if (!trial && (g.inside || g.chain || g.blocks !== undefined || g.ranks !== undefined || g.swims)) throw new Error(`group ${g.id}: "inside", "chain", "blocks", "ranks" and "swims" are on trial only ("views": "trial")`);
+    if (!trial && (g.inside || g.chain || g.blocks !== undefined || g.ranks !== undefined || g.over)) throw new Error(`group ${g.id}: "inside", "chain", "blocks", "ranks" and "over" are on trial only ("views": "trial")`);
+    if (g.over && !["swims", "rafts"].includes(g.over)) throw new Error(`group ${g.id}: it goes over water by "swims" or "rafts"`);
     if (g.inside && group(g.inside.camp)?.element !== "camp") throw new Error(`group ${g.id}: "${g.inside.camp}" is no camp`);
     if (g.blocks !== undefined && (g.men || !(Number.isInteger(g.blocks) && g.blocks > 0))) throw new Error(`group ${g.id}: "blocks" is a whole number, for a unit without "men"`);
     if (g.chain && (g.element !== "counter.column" || !file.land?.tracks?.[g.chain.track] || !(g.chain.wagon_after > 0) || !g.men?.length)) throw new Error(`group ${g.id}: a chain is a counter.column with "men", on a track of the scene's "land"`);
