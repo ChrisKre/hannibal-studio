@@ -10,5 +10,8 @@
   "status": "compared",
   "compared": {
     "hash": "973e75d4de2d3ce287c560213832c5530a3ae5e0860831c04c5ba59061f61dfb"
-  }
+  },
+  "disputed_by": [
+    "livy-elephants-turn-near-canusium"
+  ]
 }

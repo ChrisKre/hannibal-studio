@@ -11,5 +11,8 @@
   "hook": "Polybius's count of the dead",
   "compared": {
     "hash": "cbe9c649ff5e13473ca4ce317eb57f749030c9730df8725de5e899d5910d46f5"
-  }
+  },
+  "disputed_by": [
+    "lazenby-appians-zama-losses"
+  ]
 }

@@ -1,8 +1,8 @@
 {
   "event": "zama-battle",
-  "hash": "137ee0f26c518a49cbcefd5f2c671964b4d02af8dfd26974718025ad1451b4df",
+  "hash": "7ec90984294b1c4d45be1d47c5262d6131fe1c6c2a1f5492b23a558da9311acc",
   "verdict": "supported",
-  "reason": "Polybius 15.12, 15.14 and 15.15 with Livy 30.33 and 30.35 put all three men on the field; the guessed place and year fit Hannibal's Dynasty c14.6 (Zama region) and c14.5 (autumn 202).",
+  "reason": "Polybius 15.12, 15.14 and 15.15 and Livy 30.33 and 30.35 put Hannibal, Scipio, Masinissa and the elephants in the battle. The place and the year 202 are marked guessed and nothing contradicts them: Goldsworthy p302 and Hoyos c14.6 put the field in the wider area of Zama, and Hoyos c14.5 dates it to autumn 202.",
   "by": "fact-verifier",
-  "date": "2026-12-30"
+  "date": "2026-12-31"
 }

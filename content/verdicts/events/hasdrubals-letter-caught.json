@@ -1,8 +1,8 @@
 {
   "event": "hasdrubals-letter-caught",
-  "hash": "8e0335786573b00bfe34dc3b201f4c55ee4aea217ca33ed0f4b06c67ef7f30e5",
+  "hash": "9f040ec1878ca7de473b3f15cdf404518618f3c69be8852acbc9f4949d6b9fab",
   "verdict": "supported",
-  "reason": "Livy 27.43 [1]-[5] tells the capture of the riders and the reading of the letter, p240 and c12.4 agree, and nothing contradicts 207.",
+  "reason": "Livy 27.43 [1]-[5] has Hasdrubal's riders to Hannibal taken by Roman foragers near Tarentum and the letter read before the consul Claudius. Nothing in the passages contradicts the guessed 207.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

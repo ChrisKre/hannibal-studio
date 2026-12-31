@@ -1,8 +1,8 @@
 {
   "event": "carthages-fleet-burned",
-  "hash": "812b54e9932da5e0bd59e4849df6642090b4f5c59459f440a1f7d8c43eda3ad1",
+  "hash": "21f7e9fc6bd1084a5c712d21e2c740e3fd54c752e9c6a6a540fd3266ec19aa3f",
   "verdict": "supported",
-  "reason": "Livy 30.43.12-13 gives the burning on Scipio's order and the punishment of the deserters; 201 is marked guessed and nothing in the passage contradicts it.",
+  "reason": "Livy 30.43 [10]-[13] tells of the ships burned at sea and the deserters beheaded or crucified after the peace with Scipio; Lazenby p231 names Scipio as giving the order to burn. The year 201 is marked guessed and nothing contradicts it.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

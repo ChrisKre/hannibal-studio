@@ -1,8 +1,8 @@
 {
   "event": "aegates-battle",
-  "hash": "97f4ca0349c8f3127f1ed174897f3d041365ff8ecdc1cb182434ff39b1b16421",
+  "hash": "8e3db88e6850afe24da6ff035a302321bbdcf531968ef39b18dae689a2651225",
   "verdict": "supported",
-  "reason": "Polybius 1.59 to 1.61 tell of the new Roman fleet and its victory near the islands facing Lilybaeum; no passage contradicts the guessed year 241.",
+  "reason": "Polybius 1.59 tells of the newly built Roman fleet, 1.60 puts it at Aegusa opposite Lilybaeum, and 1.61 gives the Carthaginian defeat. Lazenby p19 dates the victory to 241.",
   "by": "fact-verifier",
-  "date": "2026-12-29"
+  "date": "2026-12-31"
 }

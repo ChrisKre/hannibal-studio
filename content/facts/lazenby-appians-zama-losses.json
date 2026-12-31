@@ -10,5 +10,8 @@
   "status": "compared",
   "compared": {
     "hash": "ca037b36b787ee15bbecf565441126d8f102f4d24219cb363a8a08c870c350da"
-  }
+  },
+  "disputed_by": [
+    "zama-losses"
+  ]
 }

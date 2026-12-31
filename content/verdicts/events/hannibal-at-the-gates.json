@@ -1,8 +1,8 @@
 {
   "event": "hannibal-at-the-gates",
-  "hash": "7d67c8b7850b7871e48eb1843b4547b052ae4b5382e6d28c4ba0d2237cdaf071",
+  "hash": "2c73eca1d1d836e3918d1fac39bfcbec889ba9047e3667994be28f7ec67d054e",
   "verdict": "supported",
-  "reason": "Polybius 9.6 and Livy 26.10-11 put Hannibal himself in camp close to Rome and riding near its walls, and the guessed year 211 agrees with Hoyos 2003 c11.2 and Hoyos 2015 c8.8.",
+  "reason": "Polybius 9.6 and Livy 26.10 [3] put Hannibal himself in camp near Rome and riding up to view its walls. The guessed date 211 is contradicted by nothing; Hoyos c11.2 gives the same year.",
   "by": "fact-verifier",
-  "date": "2026-12-30"
+  "date": "2026-12-31"
 }

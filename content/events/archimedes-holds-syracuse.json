@@ -25,6 +25,13 @@
   },
   "there": [
     {
+      "who": "archimedes",
+      "from": [
+        "livy-one-man-in-syracuse",
+        "archimedes-engines"
+      ]
+    },
+    {
       "who": "marcellus",
       "from": [
         "polybius-harp-ships",

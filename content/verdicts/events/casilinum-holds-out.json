@@ -1,8 +1,8 @@
 {
   "event": "casilinum-holds-out",
-  "hash": "6ed5d88e20d39930f51bc09e0c2441bd6aab6e36ed20898f2dfa1a946bf5f89e",
+  "hash": "ec4b0a4deadd97e40d0758741afe70d85dd905b63ab6394be3a7fae5c5ed7a67",
   "verdict": "supported",
-  "reason": "23.18 has Hannibal camp right by the walls, lead the assaults himself and finally give up the attempt.",
+  "reason": "Livy 23.17.7 has Hannibal lead his army to Casilinum; 23.18.5-9 puts him before its walls until he gives up the attempt and goes to Capua for the winter. The year 216 is marked guessed and nothing contradicts it; Lazenby p92 fits, placing the episode before 215.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

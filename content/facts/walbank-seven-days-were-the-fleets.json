@@ -14,5 +14,8 @@
   "hook": "Seven days to New Carthage: perhaps the ships needed them, not the army",
   "compared": {
     "hash": "f0dca6347e6e49eae084e7dbf04b1a2bacf3b7910d9396a56baa46b164fc5752"
-  }
+  },
+  "disputed_by": [
+    "polybius-seven-days-to-new-carthage"
+  ]
 }
