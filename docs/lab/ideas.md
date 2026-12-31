@@ -47,6 +47,9 @@
 | 35 | [Hannibal live](round-4.md#hannibal-live) | New format | M | High | **Picked** (owner, 31 Dec 2026) as the night at the Rubicon, with Caesar's episode 13: [#945](https://github.com/ChrisKre/hannibal-studio/issues/945). No stream without his yes |
 | 36 | [Fly the camera yourself](#36-fly-the-camera-yourself) | Tools | M | Medium | New |
 | 37 | [The water comes](#37-the-water-comes) | New series | L | Medium | New |
+| 38 | [The land raises its blocks](block-workshop.md#the-land-raises-its-blocks) | Animation | S to M | Low | **Kept** for a series told in blocks: "None for now" (owner, 31 Dec 2026) |
+| 39 | [The block that crumbles](block-workshop.md#the-block-that-crumbles) | Animation | M | Low | **Kept** for a series told in blocks: "None for now" (owner, 31 Dec 2026) |
+| 40 | [Lit from within](block-workshop.md#lit-from-within) | Animation | M | Medium | **Kept** for a series told in blocks: "None for now" (owner, 31 Dec 2026) |
 
 ## Tested
 
