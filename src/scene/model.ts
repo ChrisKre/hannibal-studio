@@ -365,10 +365,21 @@ export interface SceneFile extends Lockable, KitLists {
    * When this scene is in the film, if not always: spans of the script's time. Another scene of the same script, on
    * another stage, fills the rest (a cut from the campaign map to the Rhône, storyboard v3). Without it: always.
    */
-  on_screen?: { from: string; to: string; why: string }[];
+  on_screen?: { from: string; to: string; why: string; opens?: Spot }[];
 }
 
 // ---- Times from beats ----------------------------------------------------------------------------------------------
+
+/**
+ * A scene that opens on its own spot in the picture of the scene before it (dive D, #975; a trial): for `seconds` the film
+ * shows both, then the closer one alone. `on`: the place it opens at, on its stage; `over`: the same place on the other
+ * scene's stage, where the two maps draw it apart.
+ */
+export interface Spot {
+  seconds: number;
+  on: Pair;
+  over?: Pair;
+}
 
 /** Spoken words: anything with a letter or a digit. A dash or a colon is not a word. */
 export const words = (text: string) => text.split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
@@ -557,6 +568,8 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
   for (const x of given.on_screen ?? []) {
     if (timeOf(x.to, beats) <= timeOf(x.from, beats)) throw new Error(`on_screen "${x.from}": "to" comes before "from"`);
     if (!x.why?.trim()) throw new Error(`on_screen "${x.from}": say why the scene is on screen then`);
+    const pair = (p: unknown) => Array.isArray(p) && p.length === 2 && p.every(Number.isFinite);
+    if (x.opens && !(x.opens.seconds > 0 && x.opens.seconds < timeOf(x.to, beats) - timeOf(x.from, beats) && pair(x.opens.on) && (x.opens.over === undefined || pair(x.opens.over)))) throw new Error(`on_screen "${x.from}": "opens" takes seconds shorter than the span, and "on" (and "over") as stage metres [x, y]`);
   }
   for (const x of file.spotlights) {
     if (!x.on?.length) throw new Error(`a spotlight from "${x.from}" names the realms it lifts in "on"`);

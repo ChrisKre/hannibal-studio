@@ -112,7 +112,7 @@
       "at": "uebergang-rauch",
       "seconds": 0,
       "look": [
-        -6500,
+        -6100,
         -12500
       ],
       "width_km": 5
@@ -2386,16 +2386,6 @@
       "light": "golden",
       "hour": "Stunde unbekannt",
       "assume": "No source gives the hour. Low sun is the light round 1 is drawn in."
-    },
-    {
-      "at": "falle-hanno +6",
-      "seconds": 3,
-      "light": "night",
-      "hour": "3. Nacht",
-      "facts": [
-        "hanno-sent-on-the-third-night",
-        "livy-hanno-orders"
-      ]
     },
     {
       "at": "uebergang-rauch",

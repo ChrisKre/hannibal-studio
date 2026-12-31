@@ -14,8 +14,10 @@ import { drawCard, dropCard, loadCard } from "./cards.ts";
 import { drawFrame } from "./frame.ts";
 import { UNITS } from "./ground.ts";
 import { loadScene, lookOf } from "./scene-load.ts";
+import { drawSpot } from "./spot.ts";
+import type { Opening } from "../film/cut.ts";
 
-type Job = { id: number; scene?: string; card?: Card; first: number; count: number } | { done: true };
+type Job = { id: number; scene?: string; opens?: Opening; card?: Card; first: number; count: number } | { done: true };
 
 /** The mark of a film that may not be published (DRAFT): top right, in the frame, never in the release master. */
 export function drawMark(ctx: CanvasRenderingContext2D, text: string, W: number, H: number): void {
@@ -48,16 +50,21 @@ async function main(): Promise<void> {
   for (;;) {
     const job = (await (await fetch(`/job?worker=${worker}`)).json()) as Job;
     if ("done" in job) break;
-    const key = job.scene ? `scene:${job.scene}` : `card:${JSON.stringify(job.card)}`;
+    const key = job.opens ? `spot:${job.opens.at}:${job.scene}` : job.scene ? `scene:${job.scene}` : `card:${JSON.stringify(job.card)}`;
     if (held?.key !== key) {
       held?.drop?.();
       held = null;
       // Several scenes may share a stage: it is kept until a job needs another one.
       const stage = job.card?.stage ?? (await (await fetch(`/content/scenes/${job.scene}.json`)).json() as { stage: string }).stage;
-      if (shown !== null && stage !== shown) await dropBlocks();
+      if (shown !== null && (job.opens || stage !== shown)) await dropBlocks();
       shown = stage;
       let blocks: BlockView;
-      if (job.scene) {
+      if (job.scene && job.opens) {
+        // Two stages at once: the far one is loaded first and let go here, the page keeps the close one.
+        const o = job.opens, far = await loadScene(o.under, look), near = await loadScene(job.scene, look);
+        blocks = near.assets.blocks;
+        held = { key, draw: (t) => drawSpot(ctx, far, near, o, t, scale), drop: () => far.assets.blocks.close() };
+      } else if (job.scene) {
         const { scene, assets } = await loadScene(job.scene, look);
         blocks = assets.blocks;
         held = { key, draw: (t) => drawFrame(ctx, assets, scene, momentOf(scene, t), scale) };

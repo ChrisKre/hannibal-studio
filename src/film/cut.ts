@@ -10,6 +10,8 @@
  * number of workers, so one worker and eight give the same chunks, the same encoded bytes for each, and the same file.
  */
 
+import type { Spot } from "../scene/model.ts";
+
 /** One scene of a script, as the cut needs it: its id, the spans it is on screen (seconds; null: whenever no other is), its length. */
 export interface CutScene {
   id: string;
@@ -21,6 +23,16 @@ export interface Shot {
   scene: string;
   from: number;
   to: number;
+  /** It opens on its spot over the shot before (`opens` of its `on_screen` span). */
+  opens?: Opening;
+}
+/** Two scenes in one picture: `over` goes on below for `seconds` from second `at`, while the next one grows out of its spot. */
+export interface Opening {
+  under: string;
+  at: number;
+  seconds: number;
+  on: [number, number];
+  over?: [number, number];
 }
 /** A run of frames rendered and encoded on its own: frames `first` to `first + count - 1` of the film. */
 export interface Chunk {
@@ -28,6 +40,7 @@ export interface Chunk {
   scene: string;
   first: number;
   count: number;
+  opens?: Opening;
 }
 
 const EPS = 1e-6;
@@ -70,6 +83,17 @@ export function cutOf(scenes: CutScene[]): { shots: Shot[]; seconds: number } {
   return { shots: merged, seconds };
 }
 
+/** Marks the shots that open on their spot. `spots`: scene, second its span begins, and what its file says. Refuses a spot over nothing. */
+export function withSpots(shots: Shot[], spots: readonly { scene: string; at: number; spot: Spot }[]): Shot[] {
+  for (const { scene, at, spot } of spots) {
+    const i = shots.findIndex((s) => s.scene === scene && Math.abs(s.from - at) < ROUNDED);
+    if (i < 1) throw new Error(`${scene} opens on its spot at ${at.toFixed(2)} s, but no other scene is on screen just before it`);
+    if (shots[i]!.to - at < spot.seconds) throw new Error(`${scene} is not on screen long enough to open for ${spot.seconds} s`);
+    shots[i]!.opens = { under: shots[i - 1]!.scene, at: shots[i]!.from, ...spot };
+  }
+  return shots;
+}
+
 /** The number of frames of a film this long: every frame whose second lies before the end. */
 export const frameCount = (seconds: number, fps: number) => Math.ceil(seconds * fps - EPS);
 
@@ -91,9 +115,10 @@ export function chunksOf(shots: Shot[], fps: number, chunk: number, from = 0, to
   const out: Chunk[] = [];
   for (let i = from; i < to; i++) {
     const scene = sceneAt(shots, i, fps);
+    const opens = shots.find((s) => s.opens && s.scene === scene && i / fps >= s.from - EPS && i / fps < s.from + s.opens.seconds - EPS)?.opens;
     const last = out[out.length - 1];
-    if (last && last.scene === scene && i % chunk !== 0) last.count++;
-    else out.push({ index: out.length, scene, first: i, count: 1 });
+    if (last && last.scene === scene && last.opens === opens && i % chunk !== 0) last.count++;
+    else out.push({ index: out.length, scene, first: i, count: 1, ...(opens ? { opens } : {}) });
   }
   return out;
 }
