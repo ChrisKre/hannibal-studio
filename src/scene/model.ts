@@ -155,8 +155,8 @@ export interface Group extends Lockable {
   chain?: Chain;
   blocks?: number;
   ranks?: number;
-  /** On trial: it crosses water swimming, its blocks low in it. */
-  swims?: true;
+  /** On trial: how it crosses water: its blocks come apart into swimmers, or each goes on a raft. */
+  over?: "swims" | "rafts";
   /** Hand keys. A group its intents move needs none: keys here override the compiled motion only where they are set. */
   keys: GroupKey[];
 }

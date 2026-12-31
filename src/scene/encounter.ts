@@ -33,6 +33,8 @@ export interface End {
   how: "flee" | "withdraw";
   /** Where to, each way a list of places; else away from whoever presses them. */
   ways?: Pair[][];
+  /** How much faster than usual they flee, 1 to 1.6: with a short time to get out of the picture. */
+  haste?: number;
   /** The ones who fought them go after them a little. */
   follow?: true;
   /** Why the owner has it so, where he set it by hand. */
@@ -285,7 +287,7 @@ export function stepsOf(s: Scene, b: Battle, sooner: readonly number[] = [], fir
       const first = out[0]!;
       const second = out.find((a) => apart(a, first) > 45 && room(a) > 60) ?? first;
       const to = (deg: number, far: number): Pair => round([u.at[0] + way(deg)[0] * far * L, u.at[1] + way(deg)[1] * far * L]);
-      if (e.how === "flee") put(t, { do: "flee", units: [id], spot, ways: e.ways ?? [[to(first + chance(-12, 25), 9), to(first + chance(-10, 30), 60)], [to(second + chance(-25, 12), 9), to(second + chance(-30, 10), 60)]] });
+      if (e.how === "flee") put(t, { do: "flee", units: [id], spot, ...(e.haste === undefined ? {} : { haste: e.haste }), ways: e.ways ?? [[to(first + chance(-12, 25), 9), to(first + chance(-10, 30), 60)], [to(second + chance(-25, 12), 9), to(second + chance(-30, 10), 60)]] });
       else put(t, { do: "march", units: [id], to: e.ways?.[0] ?? [to(first, 14)], facing: u.facing });
     }
     if (e.follow)

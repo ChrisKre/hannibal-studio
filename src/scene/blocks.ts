@@ -17,9 +17,10 @@ import { groupKit } from "../kits/index.ts";
 import { haltClears } from "../kits/halt/plan.ts";
 import { manning, raisedOn, rampartPlaces } from "../kits/rampart/ground.ts";
 import { courseOf, type RampartNow } from "../kits/rampart/index.ts";
-import type { Camps, Soldier } from "../kits/kit.ts";
+import type { Camps, Puff, Soldier } from "../kits/kit.ts";
 import { clearOf, type Trod, trailGround } from "../kits/trail/index.ts";
 import { onGroup, type SignNow } from "../kits/signs/index.ts";
+import { foamOf } from "../kits/wake/foam.ts";
 import { type Dash, wakeOf } from "../kits/wake/index.ts";
 import { type Air, airOf, type WeatherNow } from "../kits/weather/index.ts";
 import { CLOSE, type Footing, MAP_CELL, TILT } from "./block-ground.ts";
@@ -139,6 +140,8 @@ export interface Flat {
   ropes: { from: [number, number, number]; to: [number, number, number]; alpha: number }[];
   /** The dashed wake behind the ships of a campaign map. */
   dashes: Dash[];
+  /** White water round boats under way, on trial; it lies on the water, under the boats. */
+  foam?: Puff[];
 }
 export interface Plan {
   t: number;
@@ -622,12 +625,12 @@ function fighting(scene: Scene, on: Footing, t: number, troops: Troops): Block[]
     let i = 0;
     list = list.map((q) => (its(q) ? own[i++]! : q));
     const left = onTrial(scene.file) && b.until !== undefined ? (timeOf(b.until, scene.beats) - t) / AFTER.fade : 1;
-    if (left < 1) list = list.map((q) => (its(q) && q.fallen ? { ...q, there: Math.max(0, left) } : q));
+    if (left < 1) list = list.map((q) => (its(q) && (q.fallen || q.act?.flee) ? { ...q, there: Math.max(0, left) } : q));
   }
   return list;
 }
 
-/** On trial (#977), and only where a battle ends before its scene: how many seconds the fallen take to fade, and how long units may still walk to their places. */
+/** On trial (#977), and only where a battle ends before its scene: how many seconds the fallen and the last who flee take to fade, and how long units may still walk to their places. */
 const AFTER = { fade: 1.5, walk: 6 };
 /** The groups after their battle, as they are seen: every man starts where he stood when it ended, and walks to his place in the unit. */
 function handBack(scene: Scene, on: Footing, t: number, blocks: Block[]): Block[] {
@@ -810,7 +813,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
     const k0 = (heavy && !trial && scene.file.battles.length ? tempo.unit_m : CLOSE.unit * u1) * (n.size ?? 1) * (on.map ? 1 + (style.campaign.column.larger - 1) * column : 1);
     const files = on.map ? style.campaign.column.files : 2;
     const track = all.get(keyOf(n));
-    const swims = trial && look === "blocks" && !!scene.file.groups.find((q) => q.id === n.group)?.swims;
+    const swims = trial && look === "blocks" && scene.file.groups.find((q) => q.id === n.group)?.over;
     const wild = Math.max(0.55 + Math.min(0.45, speed / 60), n.engage ?? 0);
     const size = p.block.map((q) => q * k0);
     // In a fight the unit leans on its foe, slowly to and fro; the one that loses is pushed back and loosens (nobody falls).
@@ -904,9 +907,24 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
           const { up, foot } = level(on, b.x, b.y, size[0]!);
           [b.up, b.H, b.z] = [up, tall + foot, b.z - foot / 2];
           if (turns && look === "blocks") b.z -= turns.down * 1.3 * b.H;
-          // Who swims lies low in the water, with a ring round every block.
-          const wet = swims ? smooth(-on.shore(b.x, b.y) / (0.6 * size[0]!)) : 0;
-          if (wet > 0) (b.z -= wet * (0.5 + 0.06 * Math.sin(w * 0.4)) * b.H), flat.rings.push({ x: b.x, y: b.y, z: own, r: 0.85 * size[0]!, id: 31 * id + k, alpha: wet * n.alpha });
+          // Over water: swimming, or each block on a raft.
+          const wet = swims ? smooth(-on.shore(b.x, b.y) / (0.35 * size[0]!)) : 0;
+          // On rafts: each block on one of its own, longer than itself, from bank to bank.
+          if (swims === "rafts" && wet > 0) {
+            const s = 2.1 * size[0]!;
+            props.push({ kind: "raft", x: b.x, y: b.y, z: own + 0.02 * s, h: b.h, s, there: wet * n.alpha });
+            b.z += 0.1 * s * wet;
+          } else if (wet > 0) {
+            // A block in the water comes apart into its swimmers and closes up again on the far bank.
+            for (let i = 0; i < 6; i++) {
+              const [dx, dy] = [((i % 2) - 0.5) * 0.75 + (H(k, 50 + i) - 0.5) * 0.3, (Math.floor(i / 2) - 1) * 0.36 + (H(k, 60 + i) - 0.5) * 0.12];
+              const [px, py] = [b.x + size[0]! * wet * (dx * Math.cos(b.h) + dy * Math.sin(b.h)), b.y + size[0]! * wet * (dy * Math.cos(b.h) - dx * Math.sin(b.h))];
+              const small = 0.24 * size[0]!;
+              blocks.push({ ...b, x: px, y: py, z: own + small * (0.25 + 0.12 * Math.sin(3 * t + i + k)), L: small, W: small, H: small, mark: "none", part: [0, 0, 1, 1], there: wet * n.alpha });
+              flat.rings.push({ x: px, y: py, z: own, r: 0.85 * small, id: 31 * id + 7 * k + i, alpha: wet * n.alpha });
+            }
+            b.there = (b.there ?? 1) * (1 - wet);
+          }
         };
         men.push({ b, forming: Math.max(4 * column * (1 - column), wall ? 4 * wall.spread * (1 - wall.spread) : 0, Math.min(1, 2 * crack)), stand });
       }
@@ -960,7 +978,10 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
         acts("crew", i, id);
       });
       if (!big) canoes.push({ x: bx, y: by, z, h, s, alpha: a });
-      flat.wakes.push({ x: bx, y: by, z, h, s, raft: false, id, alpha: a });
+      if (trial) {
+        const back = (T: number): Pair => (T >= t ? [n.x, n.y] : was(track, T, [n.x, n.y], t));
+        (flat.foam ??= []).push(...foamOf({ x: bx, y: by, h, s, id, alpha: a * (1 - rest) }, t, back, (T) => gone(track, T, back(T)), (x, y) => smooth(-on.shore(x, y) / (0.12 * s)), z, H));
+      } else flat.wakes.push({ x: bx, y: by, z, h, s, raft: false, id, alpha: a });
     } else if (n.element === "raft") {
       const s = CLOSE.raft * u0 * (trial ? (n.size ?? 1) : 1);
       props.push({ kind: "raft", x: n.x, y: n.y, z: z + 0.005 * s * bob, h, s, roll: 0.02 * bob, ...there });

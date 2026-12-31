@@ -313,6 +313,7 @@ export class BlockRenderer {
     this.sheet.value = p.trial ? (this.sheets[1] ??= markSheet(!!this.g.map, true)) : this.sheets[0];
     this.place(this.troops(p), p.props, (p.troops === "blocks" || !!p.trial) && !this.g.map);
     this.effects.dust(p.dust);
+    this.effects.foam(p.flat.foam ?? [], hour);
     this.land.trodden(p.trodden);
     this.effects.draw(p.camps, hour, this.light.fires(p.camps.glows, p.t, hour.night));
     this.land.soil(p.camps.soil);
