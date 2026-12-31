@@ -1,0 +1,35 @@
+{
+  "claim": "Polybius gives Hannibal's camp by the Rhône a palisade (charax): the Roman horsemen, pursuing the Numidians, came close to it and looked at it, and at first light on the day after the assembly the infantry marched out of it; Livy says the consul later found the works (munimenta) deserted",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-45",
+      "words": "συνεγγίσαντες κατὰ τὸ δίωγμα τῷ τῶν Καρχηδονίων χάρακι καὶ κατοπτεύσαντες"
+    },
+    {
+      "source": "polybius-greek-3-45",
+      "words": "τῇ κατὰ πόδας ἡμέρᾳ τῆς ἐκκλησίας ἅμα τῷ φωτὶ"
+    },
+    {
+      "source": "polybius-greek-3-45",
+      "words": "τὴν δὲ τῶν πεζῶν ἐκίνει δύναμιν ἐκ τοῦ χάρακος εἰς πορείαν"
+    },
+    {
+      "source": "polybius-shuckburgh-3-45",
+      "words": "the Romans pursued them up to the Carthaginian entrenchments"
+    },
+    {
+      "source": "livy-latin-21-32",
+      "words": "ubi deserta munimenta"
+    },
+    {
+      "source": "livy-foster-21-32",
+      "words": "finding the works deserted"
+    }
+  ],
+  "status": "compared",
+  "hook": "The camp by the river had a palisade, and at first light the infantry marches out of it",
+  "compared": {
+    "hash": "dc70b58e6c975fd22dcfdfa7f8149a88ff08942d52a1437b2188f89544b6b778"
+  }
+}

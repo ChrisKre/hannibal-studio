@@ -1,0 +1,735 @@
+{
+  "format": 1,
+  "title": "Hannibals Lager am Fluss, ganz nah",
+  "script": "rhone-uebergang-d",
+  "stage": "rhone-crossing",
+  "status": "draft",
+  "timing": {
+    "words_per_minute": 130,
+    "pause": 0.6,
+    "tail": 1.5,
+    "voice": true,
+    "how": "Each beat lasts its speech (content/voice/rhone-uebergang-d.json) plus a pause of 0.6 s; the fight keeps the length its `pace` in the script gives."
+  },
+  "places": {
+    "lager": {
+      "at": [
+        -5500,
+        -13200
+      ],
+      "why": "Where the scene `rhone-am-fluss` has the camp, moved some 600 m towards the river so that the picture shows both. Polybius: by the river itself; the spot is chosen."
+    }
+  },
+  "camera": [
+    {
+      "at": "uebergang-kampf +52.18",
+      "look": [
+        -5690,
+        -13240
+      ],
+      "width_km": 1.75
+    }
+  ],
+  "rivers": [
+    {
+      "id": "rhone",
+      "name": "Rhône",
+      "through": [
+        -7215,
+        -13695
+      ]
+    }
+  ],
+  "troops": [
+    {
+      "at": 0,
+      "look": "men"
+    }
+  ],
+  "time": [
+    {
+      "at": "uebergang-lager",
+      "light": "evening",
+      "hour": "Abend",
+      "assume": "Polybius: they camped that night by the river; evening light for the work before it is chosen."
+    },
+    {
+      "at": "entscheidung-numidier",
+      "seconds": 0,
+      "light": "day",
+      "hour": "Stunde unbekannt",
+      "assume": "The assembly and the council have no hour; day claims nothing here."
+    },
+    {
+      "at": "entscheidung-wahl +2.49",
+      "seconds": 7,
+      "light": "evening",
+      "hour": "Abend",
+      "assume": "Before the sunrise of the march out lies the evening."
+    },
+    {
+      "at": "entscheidung-sieg +1.63",
+      "seconds": 3.5,
+      "light": "night",
+      "hour": "Nacht",
+      "assume": "The night before the march out."
+    },
+    {
+      "at": "entscheidung-rat +4.54",
+      "seconds": 7,
+      "light": "golden",
+      "hour": "Sonnenaufgang",
+      "facts": [
+        "cavalry-screen-toward-the-sea"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "fuss-1",
+      "element": "counter.column",
+      "side": "carthage",
+      "count": 1,
+      "size": 1.3,
+      "basis": "source",
+      "facts": [
+        "army-across-and-camped",
+        "rhone-camp-has-a-palisade"
+      ],
+      "for": "carthaginian-army",
+      "note": "A part of Hannibal's foot. That the foot camped here and marched out at first light is Polybius's; who stood where is chosen.",
+      "banks": [
+        {
+          "at": "uebergang-kampf +37.18",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "army-across-and-camped",
+            "rhone-camp-has-a-palisade"
+          ]
+        }
+      ],
+      "keys": [
+        {
+          "at": "uebergang-kampf +37.18",
+          "line": [
+            [
+              -5776,
+              -13387
+            ],
+            [
+              -5776,
+              -13387
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "uebergang-kampf +37.18",
+          "seconds": 13,
+          "line": [
+            [
+              -5360,
+              -13075
+            ],
+            [
+              -5360,
+              -13075
+            ]
+          ],
+          "ease": "linear"
+        },
+        {
+          "at": "entscheidung-abzug +6.72",
+          "line": [
+            [
+              -5360,
+              -13075
+            ],
+            [
+              -5360,
+              -13075
+            ]
+          ]
+        },
+        {
+          "at": "entscheidung-abzug +6.72",
+          "seconds": 5.86,
+          "line": [
+            [
+              -5170,
+              -12938
+            ],
+            [
+              -5170,
+              -12938
+            ]
+          ],
+          "ease": "linear"
+        },
+        {
+          "at": "entscheidung-abzug +15.38",
+          "seconds": 30,
+          "line": [
+            [
+              -4306,
+              -12110
+            ],
+            [
+              -4306,
+              -12110
+            ]
+          ],
+          "ease": "linear"
+        }
+      ]
+    },
+    {
+      "id": "fuss-2",
+      "element": "counter.column",
+      "side": "carthage",
+      "count": 1,
+      "size": 1.3,
+      "basis": "source",
+      "facts": [
+        "army-across-and-camped",
+        "rhone-camp-has-a-palisade"
+      ],
+      "for": "carthaginian-army",
+      "note": "A part of Hannibal's foot. That the foot camped here and marched out at first light is Polybius's; who stood where is chosen.",
+      "banks": [
+        {
+          "at": "uebergang-kampf +37.18",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "army-across-and-camped",
+            "rhone-camp-has-a-palisade"
+          ]
+        }
+      ],
+      "keys": [
+        {
+          "at": "uebergang-kampf +37.18",
+          "line": [
+            [
+              -6046,
+              -13387
+            ],
+            [
+              -6046,
+              -13387
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "uebergang-kampf +37.18",
+          "seconds": 13,
+          "line": [
+            [
+              -5630,
+              -13075
+            ],
+            [
+              -5630,
+              -13075
+            ]
+          ],
+          "ease": "linear"
+        },
+        {
+          "at": "entscheidung-abzug +7.6",
+          "line": [
+            [
+              -5630,
+              -13075
+            ],
+            [
+              -5630,
+              -13075
+            ]
+          ]
+        },
+        {
+          "at": "entscheidung-abzug +7.6",
+          "seconds": 12,
+          "line": [
+            [
+              -5170,
+              -12938
+            ],
+            [
+              -5170,
+              -12938
+            ]
+          ],
+          "ease": "linear"
+        },
+        {
+          "at": "entscheidung-abzug +25.35",
+          "seconds": 30,
+          "line": [
+            [
+              -4306,
+              -12110
+            ],
+            [
+              -4306,
+              -12110
+            ]
+          ],
+          "ease": "linear"
+        }
+      ]
+    },
+    {
+      "id": "fuss-3",
+      "element": "counter.column",
+      "side": "carthage",
+      "count": 1,
+      "size": 1.3,
+      "basis": "source",
+      "facts": [
+        "army-across-and-camped",
+        "rhone-camp-has-a-palisade"
+      ],
+      "for": "carthaginian-army",
+      "note": "A part of Hannibal's foot. That the foot camped here and marched out at first light is Polybius's; who stood where is chosen.",
+      "banks": [
+        {
+          "at": "uebergang-kampf +37.18",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "army-across-and-camped",
+            "rhone-camp-has-a-palisade"
+          ]
+        }
+      ],
+      "keys": [
+        {
+          "at": "uebergang-kampf +37.18",
+          "line": [
+            [
+              -5776,
+              -13637
+            ],
+            [
+              -5776,
+              -13637
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "uebergang-kampf +37.18",
+          "seconds": 13,
+          "line": [
+            [
+              -5360,
+              -13325
+            ],
+            [
+              -5360,
+              -13325
+            ]
+          ],
+          "ease": "linear"
+        },
+        {
+          "at": "entscheidung-abzug +19.73",
+          "line": [
+            [
+              -5360,
+              -13325
+            ],
+            [
+              -5360,
+              -13325
+            ]
+          ]
+        },
+        {
+          "at": "entscheidung-abzug +19.73",
+          "seconds": 1.88,
+          "line": [
+            [
+              -5300,
+              -13280
+            ],
+            [
+              -5300,
+              -13280
+            ]
+          ],
+          "ease": "linear"
+        },
+        {
+          "at": "entscheidung-abzug +22.5",
+          "seconds": 9.15,
+          "line": [
+            [
+              -5170,
+              -12938
+            ],
+            [
+              -5170,
+              -12938
+            ]
+          ],
+          "ease": "linear"
+        },
+        {
+          "at": "elefanten-floesse +2.91",
+          "seconds": 30,
+          "line": [
+            [
+              -4306,
+              -12110
+            ],
+            [
+              -4306,
+              -12110
+            ]
+          ],
+          "ease": "linear"
+        }
+      ]
+    },
+    {
+      "id": "fuss-4",
+      "element": "counter.column",
+      "side": "carthage",
+      "count": 1,
+      "size": 1.3,
+      "basis": "source",
+      "facts": [
+        "army-across-and-camped",
+        "rhone-camp-has-a-palisade"
+      ],
+      "for": "carthaginian-army",
+      "note": "A part of Hannibal's foot. That the foot camped here and marched out at first light is Polybius's; who stood where is chosen.",
+      "banks": [
+        {
+          "at": "uebergang-kampf +37.18",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "army-across-and-camped",
+            "rhone-camp-has-a-palisade"
+          ]
+        }
+      ],
+      "keys": [
+        {
+          "at": "uebergang-kampf +37.18",
+          "line": [
+            [
+              -6046,
+              -13637
+            ],
+            [
+              -6046,
+              -13637
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "uebergang-kampf +37.18",
+          "seconds": 13,
+          "line": [
+            [
+              -5630,
+              -13325
+            ],
+            [
+              -5630,
+              -13325
+            ]
+          ],
+          "ease": "linear"
+        },
+        {
+          "at": "entscheidung-abzug +23.58",
+          "line": [
+            [
+              -5630,
+              -13325
+            ],
+            [
+              -5630,
+              -13325
+            ]
+          ]
+        },
+        {
+          "at": "entscheidung-abzug +23.58",
+          "seconds": 15.03,
+          "line": [
+            [
+              -5170,
+              -12938
+            ],
+            [
+              -5170,
+              -12938
+            ]
+          ],
+          "ease": "linear"
+        },
+        {
+          "at": "elefanten-floesse +10.85",
+          "seconds": 30,
+          "line": [
+            [
+              -4306,
+              -12110
+            ],
+            [
+              -4306,
+              -12110
+            ]
+          ],
+          "ease": "linear"
+        }
+      ]
+    },
+    {
+      "id": "wache",
+      "element": "counter.horse",
+      "side": "carthage",
+      "count": 1,
+      "size": 1.3,
+      "basis": "source",
+      "facts": [
+        "cavalry-screen-toward-the-sea"
+      ],
+      "for": "carthaginian-cavalry",
+      "note": "Horse that rides before the camp, on the side of the sea. The guard is a guess; that horse stood there at sunrise is Polybius's.",
+      "banks": [
+        {
+          "at": "uebergang-kampf +37.18",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "army-across-and-camped"
+          ]
+        }
+      ],
+      "keys": [
+        {
+          "at": "uebergang-kampf +52.18",
+          "line": [
+            [
+              -5630,
+              -13625
+            ],
+            [
+              -5630,
+              -13625
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "entscheidung-abzug +7.46",
+          "line": [
+            [
+              -5630,
+              -13625
+            ],
+            [
+              -5630,
+              -13625
+            ]
+          ]
+        },
+        {
+          "at": "entscheidung-abzug +7.46",
+          "seconds": 3,
+          "line": [
+            [
+              -5630,
+              -13685
+            ],
+            [
+              -5630,
+              -13685
+            ]
+          ],
+          "ease": "linear"
+        }
+      ]
+    },
+    {
+      "id": "schirm",
+      "element": "counter.horse",
+      "side": "carthage",
+      "count": 1,
+      "size": 1.3,
+      "basis": "source",
+      "facts": [
+        "cavalry-screen-toward-the-sea"
+      ],
+      "for": "carthaginian-cavalry",
+      "note": "More of the horse that Hannibal posts towards the sea at sunrise. Where it came from is chosen.",
+      "banks": [
+        {
+          "at": "uebergang-kampf +37.18",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "army-across-and-camped"
+          ]
+        }
+      ],
+      "keys": [
+        {
+          "at": "entscheidung-rat +4.54",
+          "line": [
+            [
+              -4740,
+              -13640
+            ],
+            [
+              -4740,
+              -13640
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "entscheidung-rat +4.54",
+          "seconds": 13,
+          "line": [
+            [
+              -5240,
+              -13615
+            ],
+            [
+              -5240,
+              -13615
+            ]
+          ],
+          "ease": "linear"
+        },
+        {
+          "at": "entscheidung-abzug +9.67",
+          "seconds": 3,
+          "line": [
+            [
+              -5240,
+              -13685
+            ],
+            [
+              -5240,
+              -13685
+            ]
+          ],
+          "ease": "linear"
+        }
+      ]
+    }
+  ],
+  "halts": [
+    {
+      "groups": [
+        "fuss-1",
+        "fuss-2",
+        "fuss-3",
+        "fuss-4"
+      ],
+      "patrol": [
+        "wache"
+      ],
+      "on": [
+        -5500,
+        -13200
+      ],
+      "from": "uebergang-kampf +56.18",
+      "done": "uebergang-lager +13.14",
+      "sleep": "entscheidung-sieg +5.35",
+      "wake": "entscheidung-rat +0.79",
+      "to": "entscheidung-abzug +6.72",
+      "wood": [
+        [
+          -6140,
+          -13160
+        ],
+        [
+          -6160,
+          -13270
+        ]
+      ],
+      "gates": [
+        50,
+        232
+      ],
+      "palisade": true,
+      "facts": [
+        "army-across-and-camped",
+        "rhone-camp-has-a-palisade"
+      ],
+      "assume": "The ditch, the shape of the line, its gates and who does which work are guesses: no source gives the plan of this camp."
+    }
+  ],
+  "texts": [],
+  "intents": [],
+  "signs": [
+    {
+      "id": "schlacht",
+      "sign": "thought",
+      "from": "entscheidung-wahl +2.5",
+      "to": "entscheidung-rat -0.1",
+      "words": "Erst die Schlacht?",
+      "on": [
+        -5453,
+        -13258
+      ],
+      "source": "Hannibal",
+      "facts": [
+        "boii-urge-no-battle"
+      ],
+      "beside": "left",
+      "of": "carthage"
+    },
+    {
+      "id": "erst-italien",
+      "sign": "word",
+      "from": "entscheidung-rat +0.3",
+      "to": "entscheidung-rat +8.28",
+      "words": "Erst Italien",
+      "on": [
+        -5453,
+        -13258
+      ],
+      "beside": "right",
+      "facts": [
+        "boii-urge-no-battle"
+      ]
+    }
+  ],
+  "sounds": [
+    {
+      "sound": "river-current",
+      "at": "entscheidung-wahl",
+      "until": "entscheidung-abzug.end",
+      "gain": -30
+    },
+    {
+      "sound": "fire-crackle",
+      "at": "entscheidung-wahl",
+      "until": "entscheidung-abzug",
+      "gain": -28
+    }
+  ],
+  "on_screen": [
+    {
+      "from": "entscheidung-wahl",
+      "to": "elefanten-floesse",
+      "why": "Hannibal hesitates in his camp, and at sunrise the foot marches out of it."
+    }
+  ]
+}

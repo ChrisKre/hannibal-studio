@@ -243,7 +243,7 @@ Scene list `volleys`, on close ground only ([#804](https://github.com/ChrisKre/h
 
 ### An army makes camp
 
-Scene list `halts`, on close ground and in the look `men` only. **A trial: no finished scene uses it before the owner has chosen.**
+Scene list `halts`, on close ground and in the look `men` only. For a camp that stands overnight and that the sources name ([decision](../../decisions/2026-12-31-camp-comes-alive.md)); first used in the scene `rhone-lager`.
 
 `{ groups, patrol?, on, from, done, sleep, wake, to, wood, gates, palisade, reach?, facts | assume }`
 
@@ -268,7 +268,7 @@ Scene list `halts`, on close ground and in the look `men` only. **A trial: no fi
 
 ![Digging, evening, morning, marching out: the trial](evidence/halt.jpg)
 
-The trial is made with `scratch/halt/clip.ts`.
+The trial is made with `scratch/halt/clip.ts`, the scene `rhone-lager` with `scratch/halt/rhone-camp.ts`. A body that stands ready to march needs a march in before `from`, even before the picture opens, and a place to walk through if its way out turns sharply: else its men turn on the spot.
 
 ### What the sources give for structures
 
