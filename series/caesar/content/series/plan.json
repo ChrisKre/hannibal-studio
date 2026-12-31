@@ -1932,6 +1932,16 @@
       ],
       "issue": 890,
       "state": "open"
+    },
+    {
+      "id": "die-nacht-am-rubikon-live",
+      "what": "The night at the Rubicon hour by hour, live at the viewer's own hour: the evening in Ravenna, the borrowed mules, the torches that go out, the guide before dawn, the river. Idea 35 of the lab. A stream needs a yes of the owner's own",
+      "episodes": [
+        "der-wuerfel"
+      ],
+      "facts": [],
+      "issue": 945,
+      "state": "open"
     }
   ],
   "research": [
