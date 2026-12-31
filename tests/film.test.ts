@@ -14,7 +14,7 @@ import { chunksOf, cutOf, frameCount, sceneAt } from "../src/film/cut.ts";
 import { renderJobs, scriptCut } from "../src/film/film.ts";
 import { pageAt } from "../src/kits/book/pages.ts";
 import { chromePath } from "../src/map/stills.ts";
-import { type Card, cardScene, cardsOf, END_FREE, nextEpisode } from "../src/scene/cards.ts";
+import { type Card, cardScene, cardsOf, END_FREE, nextEpisode, standsOf } from "../src/scene/cards.ts";
 import { sceneSite } from "../src/scene/command.ts";
 import { inventedStage } from "./invented-stage.ts";
 import { momentOf, resolve as resolveScene, type SceneFile, type Script } from "../src/scene/model.ts";
@@ -91,7 +91,7 @@ test("Cards: one title card, a chapter per told part, a 20 s end screen that nam
   assert.deepEqual([one.page, two.page], ["parchment", "black"], "a dark moment asks for the black page");
   assert.deepEqual([end.seconds, end.over, end.main, end.free], [20, "Nächste Folge", "Ticinus", END_FREE]);
   assert.equal(cardsOf(episode, null).at(-1)!.main, "Ende der Serie");
-  assert.throws(() => cardsOf(episode, null, null as never), /has no cards/);
+  assert.throws(() => cardsOf(episode, null, [], null as never), /has no cards/);
   for (const box of END_FREE) assert.ok(box[0] >= 0 && box[1] >= 0 && box[0] + box[2] <= 1280 && box[1] + box[3] <= 720);
 });
 
@@ -114,6 +114,20 @@ test("Cards: the title opens the map where the episode says, a chapter shows its
   assert.deepEqual(at(0).windows[0]!.map, [640, 360, 1280]);
   assert.ok(at(0).windows[0]!.wider! > 800 && at(2).windows[0]!.wider! < 1 && at(2).windows[0]!.map[2] < 1100);
   assert.deepEqual([at(5).burn!.k, at(7.9).burn!.k, at(7.9).windows[0]!.map[2]], [0, 1, 1280]);
+});
+
+test("Cards: the map shows how things stood when the episode's story begins, the end screen how they stand after it", () => {
+  const on = (id: string, from?: string, to?: string) => ({ id, ...(from ? { date: { from, sure: "guessed", ...(to ? { to } : {}) } } : {}) });
+  const steps = [on("old", "230"), on("landing", "218-09"), on("undated"), on("siege", "210"), on("deal", "209", "208"), on("fall", "207"), on("peace", "201")];
+  const of = (span: { from: string; to?: string }, ...events: string[]) => standsOf({ number: 1, title: "Erfunden", span, events }, steps, 218);
+  // "old" and "peace" are only looked back and ahead to.
+  assert.deepEqual(of({ from: "210", to: "207" }, "old", "siege", "fall", "peace"), { begins: { after: "undated" }, ends: { after: "fall" } });
+  assert.deepEqual(of({ from: "218-11" }, "landing"), { begins: { year: 219 }, ends: { year: 219 } }, "September lies before a span from November");
+  assert.deepEqual(of({ from: "208" }, "deal"), { begins: { after: "siege" }, ends: { after: "deal" } }, "dated 209 to 208, and nothing else is of 208");
+  assert.deepEqual(of({ from: "230" }, "old"), { begins: { year: 231 }, ends: { after: "old" } }, "nothing comes before the first event");
+  assert.deepEqual(standsOf({ number: 1, title: "Erfunden" }, steps, 218), { begins: { year: 218 }, ends: { year: 218 } });
+  const cards = cardsOf({ ...episode, span: { from: "210", to: "207" }, events: ["siege", "fall"] }, null, steps);
+  assert.deepEqual(cards.map((c) => cardScene(c).file.realms![0]!.after), ["undated", "undated", "undated", "fall"]);
 });
 
 /** An invented stage (tests/invented-stage.ts) with two scenes of one script cut between them. */

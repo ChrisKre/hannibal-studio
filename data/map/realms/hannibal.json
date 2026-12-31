@@ -1,5 +1,5 @@
 {
-  "about": "Realms of the Hannibal campaign (docs/features/campaign-map/README.md, #212, #522). An area is a piece of land that changes hands as a whole. `begins` says who held it before the first event of the story, with its facts; after that only the events in content/events/ change it (`changes`). Its colour rests on those facts; its shape is a reading, said in `why`; `open` names what no fact says yet, in German, for the preview. An outline is pieces in order round the area: a border line of data/map/borders.json (forwards or `reverse`) with the `edge` of that stretch (firm: a fact fixes it; approximate: a reading; disputed: readings differ), or `sea` points, which run over the sea and are cut by the coast. `round` is a town's land. A later area lies on top of an earlier one. `sides` maps each realm to the side whose colour it takes (data/block-style.json).",
+  "about": "Realms of the Hannibal campaign (docs/features/campaign-map/README.md, #212, #522). An area is a piece of land that changes hands as a whole. `begins` says who held it before the first event of the story, with its facts; after that only the events in content/events/ change it (`changes`). Its colour rests on those facts; its shape is a reading, said in `why`; `open` names what no fact says yet, in German, for the preview. An outline is pieces in order round the area: a border line of data/map/borders.json (forwards or `reverse`) with the `edge` of that stretch (firm: a fact fixes it; approximate: a reading; disputed: readings differ) and `split` where it parts one land into two areas that changed hands at different times (drawn only while the two have different holders), or `sea` points, which run over the sea and are cut by the coast. `round` is a town's land. A later area lies on top of an earlier one. `sides` maps each realm to the side whose colour it takes (data/block-style.json).",
   "campaign": "hannibal",
   "sides": {"rome": "rome", "carthage": "carthage", "saguntum": "saguntum"},
   "areas": [
@@ -28,14 +28,14 @@
       "id": "lucania",
       "name": "Lukanien",
       "why": "The Lucanians, who went over after Cannae (Livy 22.61). The shape is a reading: Livy names peoples and no borders. The Greek towns on the gulf (Metapontum, Thurii) lie at its edge and went over at times of their own.",
-      "open": "Wann Metapont und Thurioi am Rand der Fläche an Rom zurückfielen.",
+      "open": "Wann Metapont am Rand der Fläche an Rom zurückfiel: Die Karte zeigt es mit Hannibals Rückzug nach Bruttium.",
       "outline": [{"line": "lucania-north", "edge": "approximate"}, {"sea": [[17.3, 40.2], [17.1, 39.75]]}, {"line": "lucania-bruttium", "reverse": true, "edge": "approximate"}, {"sea": [[15.4, 39.8], [14.7, 40.1], [14.7, 40.4]]}, {"line": "silarus-lower", "edge": "approximate"}, {"line": "samnium-lucania", "reverse": true, "edge": "approximate"}]
     },
     {
       "id": "bruttium",
       "name": "Bruttium",
       "why": "The Bruttians, who went over after Cannae (Livy 22.61). The shape is a reading: Livy names peoples and no borders. The Greek towns on its coast (Locri, Croton) went over at times of their own; Regium stayed with Rome and is not shown.",
-      "open": "Wann Kroton und Petelia an Rom zurückfielen. Die Karte zeigt ganz Bruttium auf einmal römisch, mit Hannibals Abfahrt.",
+      "open": "Wann Kroton, Petelia und Thurioi an Rom zurückfielen. Die Karte zeigt ganz Bruttium auf einmal römisch, mit Hannibals Abfahrt.",
       "outline": [{"line": "lucania-bruttium", "edge": "approximate"}, {"sea": [[17.3, 39.75], [17.6, 39.0], [16.7, 37.6], [15.62, 37.65], [15.6, 38.2], [15.62, 38.3], [15.5, 38.6], [15.5, 39.5]]}]
     },
     {
@@ -110,16 +110,23 @@
     },
     {
       "id": "barcid-spain",
-      "name": "Karthagos Spanien",
-      "why": "Carthage's Spain up to the Ebro, with New Carthage its seat: Hamilcar made many Iberians subjects, by Hasdrubal's death Carthage held most of Iberia, and after Hannibal's campaigns all south of the Ebro but Saguntum was Punic (Livy). The inland edge is a reading; Livy says the Olcades were within reach more than under rule. The town of Saguntum lies inside it and has a holder of its own.",
-      "open": "Wann welcher Teil Spaniens an Rom fiel. Die Karte zeigt es auf einmal, 206 v. Chr.; von 209 bis dahin ist hier zu viel Grün.",
-      "outline": [{"line": "ebro-lower", "edge": "firm"}, {"line": "barcid-inland", "edge": "approximate"}, {"line": "tagus", "edge": "approximate"}, {"line": "tagus-guadiana", "edge": "approximate"}, {"line": "guadiana-lower", "edge": "approximate"}, {"sea": [[-7.45, 36.9], [-6, 35.8], [-5.3, 35.9], [-2, 36.5], [0.5, 38.6], [-0.2, 39.4], [1.2, 40.6]]}]
+      "name": "Spaniens Süden und Westen",
+      "why": "Carthage's Spain up to the Ebro, with New Carthage its seat: Hamilcar made many Iberians subjects, by Hasdrubal's death Carthage held most of Iberia, and after Hannibal's campaigns all south of the Ebro but Saguntum was Punic (Livy). The inland edge is a reading; Livy says the Olcades were within reach more than under rule. Its east is an area of its own (`spain-east`), because Rome had that part first.",
+      "open": "Wann welcher Teil des Südens an Rom fiel. Die Karte zeigt es auf einmal, 206 v. Chr.",
+      "outline": [{"line": "barcid-inland-west", "edge": "approximate"}, {"line": "tagus", "edge": "approximate"}, {"line": "tagus-guadiana", "edge": "approximate"}, {"line": "guadiana-lower", "edge": "approximate"}, {"sea": [[-7.45, 36.9], [-6, 35.8], [-5.4, 35.9]]}, {"line": "spain-east-west", "split": true, "edge": "approximate"}]
+    },
+    {
+      "id": "spain-east",
+      "name": "Spaniens Mittelmeerseite",
+      "why": "The part of Carthage's Spain that Rome had first: once Hasdrubal had gone to Italy, the Mediterranean coast and nearly all of Spain that faces east was under Scipio (Livy). New Carthage and Saguntum lie inside it and have holders of their own. Its line to the west is a reading.",
+      "open": "Seit wann zwischen 209 und 207 v. Chr. welcher Teil davon zu Rom hielt. Die Karte zeigt es auf einmal, 207 v. Chr.",
+      "outline": [{"line": "ebro-lower", "edge": "firm"}, {"line": "barcid-inland-east", "edge": "approximate"}, {"line": "spain-east-west", "reverse": true, "split": true, "edge": "approximate"}, {"sea": [[-5.2, 35.95], [-2, 36.5], [0.5, 38.6], [-0.2, 39.4], [1.2, 40.6]]}]
     },
     {
       "id": "beyond-the-ebro",
       "name": "Land zwischen Ebro und Pyrenäen",
-      "why": "The peoples between the Ebro and the Pyrenees whom Hannibal subdued in 218 and left under Hanno (Polybius and Livy name them differently; the Bargusii were restless). The area they lived in is a reading.",
-      "open": "Wer das Land hielt, nachdem Gnaeus Scipio gelandet war. Von 218 bis 206 v. Chr. zeigt die Karte hier wohl zu viel Grün.",
+      "why": "The peoples between the Ebro and the Pyrenees whom Hannibal subdued in 218 and left under Hanno (Polybius and Livy name them differently; the Bargusii were restless). Still in 218 Gnaeus Scipio won the coast as far as the Ebro and the submission of the Ilergetes; after the defeat of 211 the Romans held on here. The area they lived in is a reading.",
+      "open": "Welche Völker im Inland zu welcher Zeit zu Rom hielten: Die Ilergeten wechselten mehrmals, und einige kamen erst 209 v. Chr. dazu.",
       "outline": [{"line": "ebro-lower", "edge": "firm"}, {"line": "segre", "edge": "approximate"}, {"line": "pyrenees-east", "edge": "approximate"}, {"sea": [[3.5, 42.3], [3.5, 41.0], [1.2, 40.5]]}]
     },
     {

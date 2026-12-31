@@ -34,7 +34,14 @@ export interface Borders {
 }
 
 /** One piece of an area's outline. */
-export type Piece = { line: string; reverse?: boolean; edge: Edge; why?: string } | { sea: LonLat[] };
+export type Piece = {
+  line: string;
+  reverse?: boolean;
+  edge: Edge;
+  why?: string;
+  /** A line inside one land that was later split: drawn only while the area on its other side has another holder. */
+  split?: boolean;
+} | { sea: LonLat[] };
 
 export interface RealmArea {
   id: string;
@@ -247,6 +254,8 @@ export function placeRealms(file: RealmFile, borders: Borders, projection: Proje
     }
     return lineXy.get(id)!;
   };
+  /** Whether every area along this line has the same holder: a `split` line is no border then. */
+  const oneHolder = (id: string) => new Set(file.areas.filter((a) => a.outline?.some((p) => "line" in p && p.line === id)).map((a) => held[a.id]?.holder)).size === 1;
   const out: PlacedArea[] = [];
   for (const a of file.areas) {
     const now = held[a.id];
@@ -269,7 +278,7 @@ export function placeRealms(file: RealmFile, borders: Borders, projection: Proje
         const l = lineOf(piece.line);
         const pts = piece.reverse ? [...l].reverse() : l;
         ring.push(...pts);
-        stretches.push({ points: pts, edge: piece.edge });
+        if (!(piece.split && oneHolder(piece.line))) stretches.push({ points: pts, edge: piece.edge });
       }
     }
     out.push({ ...by, ring, stretches });
