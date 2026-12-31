@@ -10,7 +10,7 @@ The three ideas give the battle map what it lacks: **height, time and hearing.**
 | [The field is a sundial](#the-field-is-a-sundial) | Episode 23, Ilipa | Episode 1, Bibracte | S to M | Low | **Build it** for Ilipa, issue #944 |
 | [How far a trumpet carries](#how-far-a-trumpet-carries) | Episode 22, Metaurus | Episode 10, Gergovia | M | Medium | **Kept** for episode 10, issue #953 |
 
-They stand in the [list of ideas](ideas.md) as soon as pull request 931, which changes that page, is merged.
+In the [list of ideas](ideas.md) they are numbers 41 to 43.
 
 ## Cut the land open
 
