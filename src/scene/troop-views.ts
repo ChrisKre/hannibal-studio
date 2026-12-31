@@ -1,0 +1,108 @@
+/**
+ * A trial (#977, round 1 of the reference piece), off unless a scene file says `"views": "trial"`: troops as blocks on both
+ * campaign views and as men in the battle, the change between them, the commander's banner in every view with troops, and a
+ * quieter ground under the armies of the campaign map. Nothing of it is decided. Without the word every scene is drawn as before.
+ * Numbers: `views` in data/block-style.json.
+ */
+import style from "../../data/block-style.json" with { type: "json" };
+import { bannerFoot, COMMANDERS, type LeaderStand } from "../kits/banner/index.ts";
+import type { Footing } from "./block-ground.ts";
+import { type BeatTime, ease, type Group, type Mark, place, type Scene, type SceneFile, timeOf } from "./model.ts";
+import { type Piece, PIECES } from "./pieces.ts";
+
+export const VIEWS = style.views;
+export const onTrial = (file: Pick<SceneFile, "views">): boolean => file.views === "trial";
+
+const clamp = (v: number) => Math.min(1, Math.max(0, v));
+const smooth = (v: number) => clamp(v) ** 2 * (3 - 2 * clamp(v));
+const mix = (a: number, b: number, u: number) => a + (b - a) * u;
+
+/**
+ * The size of units on close ground, in place of `sizeAt`: the same on the screen from the battle out to `hold_km`. Wider than
+ * that they keep their metres, or neighbours would grow into one another.
+ */
+export function unitSize(mpu: number): number {
+  const hold = (VIEWS.hold_km * 1000) / 1280;
+  return VIEWS.size * Math.min(1, hold / mpu);
+}
+
+/** How far the change from blocks to men is at a second: 0 blocks, 1 men; null while nothing changes. */
+export function changing(s: Scene, t: number): number | null {
+  if (!onTrial(s.file)) return null;
+  const k = s.file.troops.findLast((q) => timeOf(q.at, s.beats) <= t);
+  if (!k?.seconds || k.look !== "men") return null;
+  const u = (t - timeOf(k.at, s.beats)) / k.seconds;
+  return u < 1 ? u : null;
+}
+
+/** How many blocks a unit has: one for 1,000 men where it says its number, else the unit of its kind. */
+function gridOf(p: Piece, thousands: number | null): { files: number; ranks: number; count: number } {
+  if (!thousands) return { files: p.files, ranks: p.ranks, count: p.files * p.ranks };
+  const files = Math.min(thousands, Math.max(p.files, Math.ceil(thousands / p.ranks)));
+  return { files, ranks: Math.ceil(thousands / files), count: thousands };
+}
+const kept = new Map<string, Piece & { count: number }>();
+/**
+ * The make of a unit on trial: its large blocks, or its men on the very same ground, a man's block being smaller. So each man
+ * stands inside the block he comes from. `kind`: the kind of piece (pieces.ts).
+ */
+export function unitOnTrial(kind: string, look: "blocks" | "men", men: Group["men"]): Piece & { count: number } {
+  const n = men?.length ? Math.max(1, Math.round(((men[0]!.foot ?? 0) + (men[0]!.horse ?? 0)) / 1000)) : null;
+  const key = `${kind} ${look} ${n}`;
+  let out = kept.get(key);
+  if (out) return out;
+  const [small, large] = [PIECES[kind]!, PIECES[`${kind}.large`]!];
+  const g = gridOf(large, n);
+  if (look === "blocks") out = { ...large, ...g };
+  else {
+    const files = Math.max(1, Math.round((g.files * small.files) / large.files));
+    const ranks = Math.max(1, Math.round((g.ranks * small.ranks) / large.ranks));
+    // As long and as wide as the blocks together.
+    const [deep, wide] = [(g.ranks - 1) * large.gap[0]! + large.block[0]!, (g.files - 1) * large.gap[1]! + large.block[1]!];
+    out = { ...small, files, ranks, count: files * ranks, gap: [deep / ranks, wide / files] };
+  }
+  kept.set(key, out);
+  return out;
+}
+
+/**
+ * One block on its way to men: it sinks into the ground, the front rank first, and its men, who stood in it, are left. `down`:
+ * how far it has sunk, 0 to 1; `up`: how far a man at that rank has straightened up.
+ */
+export function sinks(u: number, rank: number, ranks: number): { down: number; up: number } {
+  const late = VIEWS.change.stagger * (ranks > 1 ? rank / (ranks - 1) : 0);
+  const v = clamp((u - late) / (1 - VIEWS.change.stagger));
+  return { down: smooth(v), up: smooth(v / 0.7) };
+}
+
+/** Refuses what is not understood. */
+export function checkViews(file: SceneFile, beats: BeatTime[]): void {
+  if (file.views !== undefined && !onTrial(file)) throw new Error(`views: "${String(file.views)}" is not known (only "trial")`);
+  for (const k of file.troops ?? []) {
+    if (k.seconds === undefined) continue;
+    timeOf(k.at, beats);
+    if (!onTrial(file)) throw new Error(`troops "${k.at}": a change over "seconds" is on trial only ("views": "trial")`);
+    if (!(k.seconds > 0) || k.look !== "men") throw new Error(`troops "${k.at}": "seconds" is above 0 and leads to men`);
+  }
+  for (const g of file.groups) if (g.leader?.place && !onTrial(file)) throw new Error(`group ${g.id}: a leader's "place" is on trial only ("views": "trial")`);
+}
+
+/**
+ * The commander's banner on close ground: planted where the scene says (`place`), as long as his men stand, or behind the unit
+ * it leads. `deep`: how deep that unit is, in metres; `h`: where it looks.
+ */
+export function bannerClose(s: Scene, g: Group, n: Mark, h: number, deep: number, wide: number, t: number, on: Footing): LeaderStand | null {
+  if (!g.leader) return null;
+  let up = 1;
+  for (const k of g.leader.keys ?? []) {
+    const at = timeOf(k.at, s.beats);
+    if (at > t) break;
+    up = mix(up, k.show === "hidden" ? 0 : 1, k.seconds === 0 ? 1 : ease((t - at) / (k.seconds ?? 1)));
+  }
+  const alpha = up * n.alpha;
+  if (alpha < 0.02) return null;
+  const side = VIEWS.banner * wide;
+  const back = 0.5 * deep + 0.35 * side;
+  const [x, y] = g.leader.place ? place(s.route, g.leader.place, s.named) : [n.x - Math.cos(h) * back, n.y + Math.sin(h) * back];
+  return { of: `${n.group}/${n.index}`, person: g.leader.person, name: COMMANDERS[g.leader.person]!.name, number: "", x, y, z: bannerFoot(on, x, y, side), side, alpha, large: 0, go: 0 };
+}

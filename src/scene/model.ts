@@ -23,6 +23,7 @@ import { compileIntents, type Intent } from "./intents.ts";
 import { CAMPAIGN, CITY_IDS, type Side, SIDES, TROOP_LOOK } from "./settings.ts";
 import { checkSigns, type Sign, type SignNow, signsAt } from "../kits/signs/index.ts";
 import type { Then } from "./block-map.ts";
+import { checkViews, onTrial } from "./troop-views.ts";
 
 export type { Intent } from "./intents.ts";
 
@@ -285,6 +286,8 @@ export const showsAlive = (troops: readonly TroopsKey[]) => troops.some((k) => k
 export interface TroopsKey extends Lockable {
   at: string;
   look: Troops;
+  /** On trial (troop-views.ts): over how many seconds the blocks turn into their men. */
+  seconds?: number;
 }
 /** How far a city is shown, named, lit and enlarged, each 0 to 1. */
 export type CityLook = [shown: number, named: number, lit: number, large: number];
@@ -351,6 +354,8 @@ export interface SceneFile extends Lockable, KitLists {
   cities?: CityKey[];
   /** How troops are drawn, from when on; blocks unless said. */
   troops?: TroopsKey[];
+  /** On trial and off without it (#977, src/scene/troop-views.ts): blocks on both campaign views, men in the battle. */
+  views?: "trial";
   /** Sound cues pinned to beats (#324); the elements' default cues come on top (src/sound/cues.ts). */
   sounds?: Cue[];
   /**
@@ -612,7 +617,8 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
   }
   checkBattles(file.battles, file.groups, beats, (p) => place(route, p, named));
   checkMen(file.groups, beats, (p) => place(route, p, named));
-  checkHosts(file.groups, beats);
+  checkHosts(file.groups, beats, onTrial(file));
+  checkViews(file, beats);
   checkBanks(file, beats);
   checkSigns(scene);
   checkPages(file.pages, (w) => timeOf(w, beats), { groups: file.groups, fighting: [...file.falls.map((x) => x.group), ...file.fights.flatMap((x) => [x.a, x.b]), ...file.battles.flatMap((b) => b.units.map((u) => u.group)), ...(file.halts ?? []).flatMap((x) => x.groups)] });

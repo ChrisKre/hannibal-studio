@@ -34,6 +34,7 @@ import { leafProblems } from "../kits/book/index.ts";
 import { numbersIn, signProblems } from "../kits/signs/index.ts";
 import { countProblems } from "../scene/counts.ts";
 import { MAP_CELL } from "../scene/block-ground.ts";
+import { onTrial } from "../scene/troop-views.ts";
 import { checkUnlinked } from "./outline.ts";
 import { readWorld, worldProblems } from "./world.ts";
 import { checkProposals } from "./proposals.ts";
@@ -672,7 +673,7 @@ export function checkProject(root: string, only?: string[]): Issue[] {
         // One block for 1,000 men on the campaign map, and only there (the owner, 27 Dec 2026, #502).
         const stage = JSON.parse(readFileSync(join(p.root, "data", "map", `${s.file.stage}.json`), "utf8"));
         const cells = Math.min(...Object.values(stage.grids ?? stage).flatMap((q) => (q && typeof q === "object" && typeof (q as { cell?: number }).cell === "number" ? [(q as { cell: number }).cell] : [])));
-        out.push(...countProblems(s.file.groups, cells > MAP_CELL).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));
+        if (!onTrial(s.file)) out.push(...countProblems(s.file.groups, cells > MAP_CELL).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));
         // Intentions that name their story days: no army marches 50 km a day (the old march check).
         const ctx = { time: (w: string) => timeOf(w, s.beats), place: (q: Pos) => place(s.route, q, s.named) };
         out.push(...marchProblems(s.file.intents, s.file.groups, ctx).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));

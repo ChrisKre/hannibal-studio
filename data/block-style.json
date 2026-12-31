@@ -68,6 +68,11 @@
       "dash": 0.0095, "share": 0.55, "fade_seconds": 7, "width": 1.9, "strength": 0.75
     },
     "unit_width": 0.02, "column": { "files": 3, "larger": 1.75 }, "border_block": 0.0052, "border_gap": { "firm": 1.06, "approximate": 1.75, "disputed": 3.2 }, "guard": 4 },
+  "views": {
+    "about": "On trial, not decided (#977): only for a scene that says views: trial (src/scene/troop-views.ts). size: units on close ground against their size in the battle, the same on the screen out to hold_km; change: how much later the last rank of a unit turns from block to men than the first; banner: the width of the commander's cloth on close ground, a share of the picture's width; open_m: how far round a unit that stands no tree grows; ground: what an army of blocks on the campaign map stands on, in place of campaign.trodden",
+    "size": 0.92, "hold_km": 26, "change": { "stagger": 0.35, "low": 0.45 }, "banner": 0.026, "open_m": 320,
+    "ground": { "size": [1.42, 0.1], "top": "#4d4027", "side": "#33291a", "mark": "#4d4027" }
+  },
   "pieces": {
     "about": "files side by side, ranks one behind the other; gap: from middle to middle, [along the march, across]; block: [length, width, height]; mark: on each block close up, once over the whole unit on a campaign map (each: on each block there too); loose: how far a block may stand off its place. large: what a scene drawn as blocks from beginning to end gets in their place (owner, 30 December 2026): fewer, larger blocks on about the same ground; the campaign map and scenes with small men keep the first numbers",
     "block.foot": { "files": 5, "ranks": 5, "gap": [16.4, 16.4], "block": [14.4, 14.4, 13], "mark": "x", "large": { "files": 3, "ranks": 3, "gap": [27.3, 27.3], "block": [24.8, 24.8, 18] } },

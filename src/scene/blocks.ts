@@ -34,6 +34,7 @@ import { kindOfPiece, madeFor, pieceOf, PIECES } from "./pieces.ts";
 import { COLOURS, OTHERS } from "./settings.ts";
 import { shownSpans } from "./shown.ts";
 import { onTheirWay, takeOver, type TakeOver } from "./take-over.ts";
+import { bannerClose, changing, onTrial, sinks, unitOnTrial, unitSize, VIEWS } from "./troop-views.ts";
 
 /** A number between 0 and 1 that follows from its place in the list alone. */
 export const H = (i: number, j = 0): number => {
@@ -158,6 +159,8 @@ export interface Plan {
   /** Where units stand: woods keep clear of them on the campaign map. */
   units: Pair[];
   troops: Troops;
+  /** On trial (troop-views.ts): blocks close up are cut pieces also beside men, and every picture is drawn equally fine. */
+  trial?: true;
   /** What fights leave in the air and on the ground, where a scene draws its troops as a mass or as men; on a campaign map the trail behind an army. */
   dust: Dust[];
   trodden: Trodden | null;
@@ -177,7 +180,7 @@ export function notInBlocks(file: SceneFile, cell: number): string | null {
   if (cell > MAP_CELL && file.ramparts?.length) return "a rampart stands on close ground only: on a campaign map nobody would see it (#526)";
   if (cell > MAP_CELL && file.cuts?.length) return "the land is cut open on close ground only: a campaign map has no slope to show (#942)";
   if (cell > MAP_CELL && file.volleys?.length) return "a volley flies on close ground only: on a campaign map nobody would see it";
-  if (cell <= MAP_CELL && file.groups.some((g) => g.leader)) return "a \"leader\" stands on the campaign map only; close up a person is a counter.hero (#417)";
+  if (cell <= MAP_CELL && !onTrial(file) && file.groups.some((g) => g.leader)) return "a \"leader\" stands on the campaign map only; close up a person is a counter.hero (#417)";
   const missing = [...new Set(file.groups.map((g) => g.element).filter((e): e is string => !!e && !DRAWS.has(e) && !groupKit(e)))];
   if (missing.length) return `blocks draw no ${missing.join(", ")} yet (#435)`;
   if (file.groups.some((g) => !g.element)) return "a group names no element of the catalogue";
@@ -208,8 +211,6 @@ interface Track {
   anew?: number[];
   /** Metres it had gone at each step, without its cuts (`gone`). */
   gone?: number[];
-  /** Its men make camp (`halts`): it keeps looking the way it came, however long it stands. */
-  camps?: boolean;
 }
 type Tracks = Map<string, Track>;
 const STEP = 0.25;
@@ -236,7 +237,6 @@ export function tracks(scene: Scene): Tracks {
     }
   }
   for (const [key, L] of all) L.cuts = cutsOf(scene, key, L.p);
-  for (const g of (scene.file.halts ?? []).flatMap((h) => [...h.groups, ...(h.patrol ?? [])])) for (const [key, L] of all) if (key.startsWith(`${g}/`)) L.camps = true;
   kept.set(scene, all);
   return all;
 }
@@ -301,7 +301,7 @@ function gone(track: Track | undefined, t: number, now: Pair): number {
   return track.gone[Math.min(i, track.gone.length - 1)]! + (c ? far(track.p[i], c.from) + far(c.to, now) : far(track.p[i], now));
 }
 /** The way behind a mark, from where it stands back to `length` metres, at most `most` seconds long; it ends at a cut, or at a halt of `halt` seconds. */
-function behind(track: Track | undefined, t: number, now: Pair, length: number, halt = Infinity, most = 60): Pair[] {
+function behind(track: Track | undefined, t: number, now: Pair, length: number, halt = Infinity, most = Infinity): Pair[] {
   const out: Pair[] = [now];
   let [left, still] = [length, 0];
   const cut = track?.cuts.findLast((c) => c.t <= t)?.t ?? -1;
@@ -347,7 +347,8 @@ function wants(L: Track, i: number, on: Footing): number {
   if (known !== undefined) return known;
   const [p, w] = [L.p[i]!, L.was[i]!];
   const h = ((w.facing - 90) * Math.PI) / 180;
-  const way = behind(L, i * STEP, p, 40 * w.mpu, Infinity, L.camps ? Infinity : 60);
+  // However long it has stood: it goes on looking the way it came (#977).
+  const way = behind(L, i * STEP, p, 40 * w.mpu);
   const from = along(way, 12 * w.mpu, h);
   const come = way.slice(1).reduce((d, q, k) => d + Math.hypot(q[0] - way[k]![0], q[1] - way[k]![1]), 0);
   const e = 200;
@@ -459,14 +460,20 @@ export function clearings(scene: Scene): Pair[] {
     for (const [a, b] of haltClears(h.reach ?? 24)) add([x + a * tall, y + b * tall]);
   }
   const wide = new Map(scene.file.groups.map((g) => [g.id, groupKit(g.element)?.clear]));
+  // On trial a unit that stands has open ground round it, from the first second on (troop-views.ts).
+  const stood = onTrial(scene.file) ? new Set(scene.file.groups.filter((g) => /^counter\.(foot|horse|column)$/.test(g.element ?? "")).map((g) => g.id)) : null;
   const open = new Map(scene.file.groups.map((g) => [g.id, groupKit(g.element)?.open]));
   // Who is only ever on a page fells no tree.
   const unreal = new Set((scene.file.pages ?? []).filter((x) => !x.takes).flatMap((x) => x.groups));
+  if (stood) for (const g of scene.file.groups) if (g.leader?.place) add(place(scene.route, g.leader.place, scene.named));
+  let last: Pair | null = null;
   for (const [key, L] of tracks(scene))
     for (const p of unreal.has(key.slice(0, key.lastIndexOf("/"))) ? [] : L.p) {
       if (!p) continue;
       add(p);
-      const o = open.get(key.slice(0, key.lastIndexOf("/"))) ?? 0;
+      const still = stood?.has(key.slice(0, key.lastIndexOf("/"))) && last && Math.hypot(p[0] - last[0], p[1] - last[1]) < 0.5;
+      last = p;
+      const o = still ? VIEWS.open_m : open.get(key.slice(0, key.lastIndexOf("/"))) ?? 0;
       for (let a = -o; a < o; a += 120) for (let b = -o; b < o; b += 120) if (Math.hypot(a, b) < o) add([p[0] + a, p[1] + b]);
       const r = wide.get(key.slice(0, key.lastIndexOf("/")));
       if (r) for (let i = 0; i < 8; i++) add([p[0] + r * Math.cos((i * Math.PI) / 4), p[1] + r * Math.sin((i * Math.PI) / 4)]);
@@ -715,6 +722,8 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
   const on = raisedOn(bare, ramparts, CLOSE.unit * u0);
   const blocks: Block[] = [];
   const men: (Man & { stand: () => void })[] = [];
+  /** Blocks that are turning into the men who stand in them (troop-views.ts). */
+  const lids: typeof men = [];
   const props: Prop[] = [];
   const portraits: Portrait[] = [];
   const leaders: LeaderStand[] = [];
@@ -752,19 +761,25 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
     const more = { man, ...(siege ? { siege } : {}), ...(gathers ? { gathered: clamp((t - gathers[0]!) / (gathers[1]! - gathers[0]!)) } : {}) };
     if (!groupKit(n.element)?.moves) return more;
     // A people is long and slow: its way counts from where it came into the picture, not a minute only.
-    const way = behind(track, t, [n.x, n.y], 1280 * mpu, Infinity, Infinity);
+    const way = behind(track, t, [n.x, n.y], 1280 * mpu);
     return { ...more, way: { back: (s: number) => along(way, s, h), go: clamp(speed / (0.5 * man)) } };
   };
   /** The kind of unit a mark is and its make: the campaign map counts with blocks and keeps its own. */
   const made = (n: Mark) => madeFor(pieceOf(n.element, n.side), !!on.map || showsAlive(scene.file.troops));
+  /** On trial units on close ground have a make and a size of their own, and blocks may be turning into men (troop-views.ts). */
+  const trial = !on.map && onTrial(scene.file);
+  const change = trial ? changing(scene, t) : null;
+  const pieceAt = (n: Mark, look: "blocks" | "men") => (trial ? unitOnTrial(pieceOf(n.element, n.side), look, scene.file.groups.find((q) => q.id === n.group)?.men) : PIECES[made(n)]!);
+  const u1 = trial ? mpu * unitSize(mpu) : u0;
   /** A unit standing in its square, or stretched into two files along the way it came (`column` 0 to 1). */
-  const unit = (n: Mark, id: number, h: number, speed: number, column: number, way: Pair[], columnWas = column) => {
+  const unit = (n: Mark, id: number, h: number, speed: number, column: number, way: Pair[], columnWas = column, look: "blocks" | "men" = m.troops === "blocks" ? "blocks" : "men") => {
     const name = made(n);
-    const p = PIECES[name]!;
+    const p = pieceAt(n, look);
+    const most = "count" in p ? (p.count as number) : Infinity;
     // On the campaign map the army on the march is the arrow: three files of larger blocks, or it is lost on the land.
     // With weight a unit is as large on its way as in its fight, or it would swell when that begins.
-    const heavy = !on.map && m.troops === "blocks" && weighty(scene.file);
-    const k0 = (heavy && scene.file.battles.length ? tempo.unit_m : CLOSE.unit * u0) * (n.size ?? 1) * (on.map ? 1 + (style.campaign.column.larger - 1) * column : 1);
+    const heavy = trial ? look === "blocks" : !on.map && m.troops === "blocks" && weighty(scene.file);
+    const k0 = (heavy && !trial && scene.file.battles.length ? tempo.unit_m : CLOSE.unit * u1) * (n.size ?? 1) * (on.map ? 1 + (style.campaign.column.larger - 1) * column : 1);
     const files = on.map ? style.campaign.column.files : 2;
     const track = all.get(keyOf(n));
     const wild = Math.max(0.55 + Math.min(0.45, speed / 60), n.engage ?? 0);
@@ -803,6 +818,9 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
       const at = was(track, t - later, [n.x, n.y], t);
       for (let f = 0; f < p.files; f++) {
         const k = r * p.files + f;
+        if (k >= most) continue;
+        // On trial a block that turns into men sinks, and its men straighten up where it stood.
+        const turns = change === null ? null : sinks(change, r, p.ranks);
         const loose = (p.loose ?? 0.25) * (1 + 6 * crack);
         let dx = -(r - (p.ranks - 1) / 2) * p.gap[0]! + (H(k, 4) - 0.5) * 2 * loose;
         let dy = ((p.files - 1) / 2 - f) * p.gap[1]! + (H(k, 13) - 0.5) * 2 * loose;
@@ -845,7 +863,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
         const part: Block["part"] = p.each || !on.map ? [0, 0, 1, 1] : [(p.ranks - 1 - r) / p.ranks, f / p.files, 1 / p.ranks, 1 / p.files];
         // On the campaign map a unit covers whole mountains: it stays nearly level; only a column follows the land.
         block({ x, y, z: 0, h: hd, pitch: step ? step.pitch : 0.09 * Math.cos(w) * wild, ...(step ? { roll: step.roll } : {}), ...seen(n.alpha) }, [size[0]!, size[1]!, tall], n.side, p.mark as MarkSign, part);
-        if (!on.map) acts(n.element === "counter.horse" ? "rider" : "man", k, id, { rank: r, ...walks(dx, order[k]![0], gone(track, Math.max(0, t - later), at) + aside), war: n.engage ?? 0 });
+        if (!on.map && !(trial && look === "blocks")) acts(n.element === "counter.horse" ? "rider" : "man", k, id, { rank: r, ...walks(dx, order[k]![0], gone(track, Math.max(0, t - later), at) + aside), war: n.engage ?? 0, ...(turns ? { up: -(1 - turns.up) * VIEWS.change.low * manOf(size[0]!) } : {}) });
         const b = blocks[blocks.length - 1]!;
         if (!on.map && !p.each) b.front = r === 0 ? 1 : Math.max(column, wall?.spread ?? 0);
         // Its height follows once every block has found its place.
@@ -856,6 +874,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
           if (on.map) return;
           const { up, foot } = level(on, b.x, b.y, size[0]!);
           [b.up, b.H, b.z] = [up, tall + foot, b.z - foot / 2];
+          if (turns && look === "blocks") b.z -= turns.down * 1.3 * b.H;
         };
         men.push({ b, forming: Math.max(4 * column * (1 - column), wall ? 4 * wall.spread * (1 - wall.spread) : 0, Math.min(1, 2 * crack)), stand });
       }
@@ -986,7 +1005,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
         return column;
       };
       const g = scene.file.groups.find((g) => g.id === n.group)!;
-      if (g.men) {
+      if (g.men && !trial) {
         const wide = 1280 * mpu;
         const now: Pair = [n.x, n.y];
         const leader = on.map ? leaderAt(scene, g, n, t, wide, on, speed) : null;
@@ -1026,21 +1045,32 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
         props.push(...all.props);
         continue;
       }
-      const p = PIECES[made(n)]!;
-      const long = (on.map ? style.campaign.column.larger : 1) * (Math.ceil((p.ranks * p.files) / 2) + 1) * p.gap[0]! * CLOSE.unit * u0;
+      const p = pieceAt(n, m.troops === "blocks" ? "blocks" : "men");
+      const long = (on.map ? style.campaign.column.larger : 1) * (Math.ceil((p.ranks * p.files) / 2) + 1) * p.gap[0]! * CLOSE.unit * u1;
       const way = behind(track, t, [n.x, n.y], Math.max(long, 40 * mpu), FORM.moved + FORM.over + 1);
       const hd = headingOf(track, t, on, h);
       unit(n, id, hd, speed, columnAt(t, [n.x, n.y]), way, columnAt(t - 0.25, old));
+      if (change !== null) {
+        // The blocks these men stand in are no neighbours of theirs: nobody makes room for them.
+        const own = men.splice(0);
+        unit(n, id, hd, speed, columnAt(t, [n.x, n.y]), way, columnAt(t - 0.25, old), "blocks");
+        lids.push(...men.splice(0));
+        men.push(...own);
+      }
+      if (trial) {
+        const leader = bannerClose(scene, g, n, hd, ((p.ranks - 1) * p.gap[0]! + p.block[0]!) * CLOSE.unit * u1, 1280 * mpu, t, on);
+        if (leader) leaders.push(leader);
+      }
     }
   }
   // The wake lies under the ships that follow in it; it is ink over the picture, so it is left out there.
   const ships = props.filter((q) => q.kind === "ship");
   flat.dashes = flat.dashes.filter(({ p }) => ships.every((q) => p.every(([x, y]) => Math.hypot(x - q.x, y - q.y) > 0.5 * q.s)));
   makeRoom(men);
-  for (const q of men) q.stand();
+  for (const q of [...men, ...lids]) q.stand();
   const counted = on.map ? men.map((q) => q.b) : [];
   // An army stands on pale trodden ground, or it is lost on land of its own colour; it covers no more than the army's edge.
-  const pale = style.campaign.trodden;
+  const pale = onTrial(scene.file) ? VIEWS.ground : style.campaign.trodden;
   const b = style.campaign.count.share * 1280 * mpu;
   blocks.push(...counted.map((q): Block => ({ ...q, z: q.z - q.H / 2 + (pale.size[1]! * b) / 2, L: q.L + (pale.size[0]! - 1) * b, W: q.W + (pale.size[0]! - 1) * b, H: pale.size[1]! * b, side: "trodden", mark: "none", part: [0, 0, 1, 1] })));
   if (what !== "marks") blocks.push(...fighting(scene, on, t, m.troops));
@@ -1072,5 +1102,5 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
     }
     walking.push(...list.men.filter((_, n) => n % 3 === 0).map((w): Pair => [w.x, w.y]));
   }
-  return { t, view: v, troops: m.troops, dust: alive ? dustAt(scene, bare, t) : [], trodden: alive ? trodden(scene, bare, t) : trods.length ? trailGround(trods, [v.x, v.y], 1280 * mpu) : null, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, air: airOf((m.effects.weather ?? []) as WeatherNow[], t), blocks, props, portraits, leaders, armies, camps, ...(ramparts.length ? { raised: { list: ramparts, u: CLOSE.unit * u0 } } : {}), flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named)), ...counted.map((q): Pair => [q.x, q.y]), ...walking, ...clearOf(trods)] };
+  return { t, view: v, troops: m.troops, ...(onTrial(scene.file) ? { trial: true as const } : {}), dust: alive ? dustAt(scene, bare, t) : [], trodden: alive ? trodden(scene, bare, t) : trods.length ? trailGround(trods, [v.x, v.y], 1280 * mpu) : null, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, air: airOf((m.effects.weather ?? []) as WeatherNow[], t), blocks, props, portraits, leaders, armies, camps, ...(ramparts.length ? { raised: { list: ramparts, u: CLOSE.unit * u0 } } : {}), flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named)), ...counted.map((q): Pair => [q.x, q.y]), ...walking, ...clearOf(trods)] };
 }
