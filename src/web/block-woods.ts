@@ -3,7 +3,8 @@
  * their size on the picture.
  */
 import * as T from "three";
-import { between, type BlockGround, CLOSE, type Footing, isOpen, WOOD_STEP } from "../scene/block-ground.ts";
+import { type Country, LAND, TRACK_FAR, trackHalf, treesAt, wooded } from "../scene/country.ts";
+import { between, type BlockGround, CLOSE, distance, type Footing, isOpen, WOOD_STEP } from "../scene/block-ground.ts";
 import { type CityStand, MAP } from "../scene/block-map.ts";
 import type { Plan } from "../scene/blocks.ts";
 import { treeShape } from "./block-shapes.ts";
@@ -26,6 +27,13 @@ const leaves = (nz: T.Texture) => (q: Shader) => {
 /** Trees stand in squares of 1 km. */
 const KM = 1000;
 const MAX_TREES = 100000;
+/** Numbers kept of each tree of a closer campaign view. */
+const FIELDS = 11;
+/** Metres of a cell in which it is kept how far the nearest place is that troops pass. */
+const PASS = 60;
+const smooth = (u: number) => u * u * (3 - 2 * u);
+/** Where trees may stand: metres between them, and how many places of the whole wood one step is at a level. */
+const lattice = (level: number) => ({ gap: CLOSE.tree_spacing, row: CLOSE.tree_spacing * 0.82, step: 2 ** level });
 
 interface Wood {
   m: Float32Array[];
@@ -42,6 +50,8 @@ export class Woods {
   private clear = new Set<string>();
   private readonly trees = new Map<string, Wood>();
   private shown = "";
+  /** The woods of a closer campaign view, and metres to its tracks (src/scene/country.ts). */
+  private grown: { wood: Float32Array; track: Uint8Array } | null = null;
 
   constructor(scene: T.Scene, g: BlockGround, on: Footing, nz: T.Texture) {
     this.g = g;
@@ -56,6 +66,18 @@ export class Woods {
   plant(clear: readonly (readonly [number, number])[]): void {
     this.clear = new Set(clear.map(([x, y]) => `${Math.round(x / 60)},${Math.round(y / 60)}`));
     this.trees.clear();
+    this.stands.clear();
+    this.passes = null;
+    this.shown = "";
+  }
+
+  private asked: Country | null = null;
+  /** The land's own woods from here on, or null: the woods as ever. */
+  country(c: Country | null, grown: { wood: Float32Array; track: Uint8Array } | null): void {
+    this.asked = c;
+    if (!grown && !this.grown) return;
+    this.grown = grown;
+    this.stands.clear();
     this.shown = "";
   }
 
@@ -93,13 +115,129 @@ export class Woods {
     this.trees.set(key, q);
     return q;
   }
+  /**
+   * The trees of a square of a closer campaign view: x, y, height, turn, size, shade, shape, rank. The same places as in `wood`, and at
+   * level 0 the same trees. Of four trees that stand together one goes on to the next level, so what is left of a wood on a wide picture
+   * stands as evenly as the whole wood; the rank says how early a tree gives way.
+   */
+  private stand(level: number, I: number, J: number): Float32Array {
+    const key = `${level} ${I},${J}`;
+    let q = this.stands.get(key);
+    if (q) return q;
+    const { gap, row, step } = lattice(level);
+    const side = KM * 2 ** level;
+    const g = this.g;
+    const grown = this.grown!;
+    const [ww, wh] = [Math.ceil(g.w / WOOD_STEP), Math.ceil(g.h / WOOD_STEP)];
+    const L: number[] = [];
+    for (let R = Math.ceil((J * side) / (row * step)); R * row * step < (J + 1) * side; R++)
+      for (let K = Math.ceil((I * side) / (gap * step)); K * gap * step < (I + 1) * side; K++) {
+        let [k, r] = [K, R];
+        for (let l = level; l > 0; l--) {
+          const c = Math.floor(hash(k, r, 600 + l) * 4) & 3;
+          [k, r] = [2 * k + (c & 1), 2 * r + (c >> 1)];
+        }
+        // Close up as many as in `wood`; those that stand on wide pictures only grow in between.
+        const more = hash(k, r, 83) > 0.6;
+        if (hash(k, r, 83) > 0.85) continue;
+        const x = (k + (r & 1) * 0.5 + (hash(k, r, 81) - 0.5) * 0.8) * gap;
+        const y = r * row + (hash(k, r, 82) - 0.5) * 0.8 * gap;
+        if (x < g.west || y > g.north || x > g.west + g.w * g.cell || y < g.north - g.h * g.cell) continue;
+        const d = this.on.shore(x, y);
+        if (d < 45) continue;
+        if (between(grown.wood, ww, wh, g.west, g.north, WOOD_STEP * g.cell, x, y) < 0.5) {
+          const grove = fbm(x / 20, y / 20, 34, 171) > 0.6 || (d < 170 && fbm(x / 20, y / 20, 12, 172) > 0.54);
+          if (!grove || !wooded(this.asked!, x, y)) continue;
+        }
+        if (this.cleared(x, y) || isOpen(g, x, y)) continue;
+        // How many levels up it still stands.
+        let [n, a, b] = [level, K, R];
+        while (n < 8) {
+          const c = Math.floor(hash(a >> 1, b >> 1, 601 + n) * 4) & 3;
+          if ((a & 1) !== (c & 1) || (b & 1) !== c >> 1) break;
+          [n, a, b] = [n + 1, a >> 1, b >> 1];
+        }
+        if (more && n === 0) continue;
+        const track = grown.track[Math.min(g.h - 1, Math.floor((g.north - y) / g.cell)) * g.w + Math.min(g.w - 1, Math.floor((x - g.west) / g.cell))]!;
+        L.push(x, y, this.on.height(x, y), hash(k, r, 86) * 6.28, 0.7 + 0.7 * hash(k, r, 84), 0.6 + 0.6 * hash(k, r, 87), Math.floor(hash(k, r, 85) * 4) & 3, 0.25 ** (n + 1) * (1 + 3 * hash(k, r, 611)), track, this.passed(x, y), more ? 1 : 0);
+      }
+    q = new Float32Array(L);
+    this.stands.set(key, q);
+    return q;
+  }
+  /** Metres to the nearest place troops pass at any second of the scene. */
+  private passed(x: number, y: number): number {
+    const g = this.g;
+    const [w, h] = [Math.ceil((g.w * g.cell) / PASS), Math.ceil((g.h * g.cell) / PASS)];
+    if (!this.passes) {
+      const on = new Uint8Array(w * h);
+      for (const q of this.clear) {
+        const [i, j] = q.split(",").map(Number) as [number, number];
+        const [a, b] = [Math.round(i - g.west / PASS), Math.round(g.north / PASS - j)];
+        if (a >= 0 && b >= 0 && a < w && b < h) on[b * w + a] = 1;
+      }
+      this.passes = distance(w, h, (i) => on[i] === 1);
+    }
+    return PASS * this.passes[Math.min(h - 1, Math.max(0, Math.round((g.north - y) / PASS))) * w + Math.min(w - 1, Math.max(0, Math.round((x - g.west) / PASS)))]!;
+  }
+  private passes: Float32Array | null = null;
+  private readonly stands = new Map<string, Float32Array>();
+  /** The trees of a closer campaign view: fewer and larger ones the wider the picture, so that every wood keeps its place and its size. */
+  private showCountry(box: number[], mpu: number, clear: readonly (readonly [number, number, number])[]): void {
+    const { size, dense } = treesAt(mpu);
+    const key = [box, mpu, clear].join();
+    if (key === this.shown) return;
+    this.shown = key;
+    const level = Math.min(8, Math.floor(-Math.log(dense) / Math.log(4) + 1e-9));
+    const side = KM * 2 ** level;
+    const [thin, half] = [mpu > 10, trackHalf(mpu)];
+    for (const o of [...this.woods, ...this.thin]) o.count = 0;
+    const set = thin ? this.thin : this.woods;
+    for (const o of set) if (!o.instanceColor) o.setColorAt(0, new T.Color());
+    const n = [0, 0, 0, 0];
+    for (let j = Math.floor(box[1]! / side); j <= Math.floor(box[3]! / side); j++) for (let i = Math.floor(box[0]! / side); i <= Math.floor(box[2]! / side); i++) {
+      const A = this.stand(level, i, j);
+      for (let q = 0; q < A.length; q += FIELDS) {
+        const rank = A[q + 7]!;
+        // It gives way over a stretch of the zoom, never at once.
+        const there = dense >= 1 ? 1 : clamp((dense - rank) / (0.3 * dense));
+        if (there <= 0) continue;
+        const [x, y, k] = [A[q]!, A[q + 1]!, A[q + 6]!];
+        let s = size * A[q + 4]! * smooth(there) * (A[q + 10] ? smooth(clamp((mpu - 9) / 9)) : 1);
+        if (A[q + 8]! < TRACK_FAR) s *= clamp((A[q + 8]! - half - 6) / (0.45 * size));
+        // A unit is drawn larger than life on a wide picture, and so is the open ground along its way: in every second of the scene the same.
+        s *= clamp((A[q + 9]! - LAND.woods.troops * mpu) / (0.6 * size));
+        for (const [cx, cy, cr] of clear) if (Math.abs(x - cx) < 1.3 * cr && Math.abs(y - cy) < 1.3 * cr) s *= clamp((Math.hypot(x - cx, y - cy) / cr - 1) / 0.25);
+        if (s < 0.05 * size || n[k]! >= MAX_TREES / 4) continue;
+        const o = set[k]!;
+        const m = o.instanceMatrix.array;
+        const at = n[k]!++ * 16;
+        const [c, d] = [Math.cos(A[q + 3]!) * s, Math.sin(A[q + 3]!) * s];
+        m[at] = c; m[at + 1] = 0; m[at + 2] = -d; m[at + 3] = 0;
+        m[at + 4] = 0; m[at + 5] = s; m[at + 6] = 0; m[at + 7] = 0;
+        m[at + 8] = d; m[at + 9] = 0; m[at + 10] = c; m[at + 11] = 0;
+        m[at + 12] = x; m[at + 13] = A[q + 2]! - 0.05 * s; m[at + 14] = -y; m[at + 15] = 1;
+        o.instanceColor!.array.fill(A[q + 5]!, at / 16 * 3, at / 16 * 3 + 3);
+      }
+    }
+    if (this.stands.size > 6000) this.stands.clear();
+    set.forEach((o, k) => {
+      o.count = n[k]!;
+      for (const a of [o.instanceMatrix, o.instanceColor!]) {
+        a.clearUpdateRanges();
+        a.addUpdateRange(0, n[k]! * a.itemSize);
+        a.needsUpdate = true;
+      }
+    });
+  }
   private cleared(x: number, y: number): boolean {
     const [i, j] = [Math.round(x / 60), Math.round(y / 60)];
     for (let b = -3; b <= 3; b++) for (let a = -3; a <= 3; a++) if (a * a + b * b < 9 && this.clear.has(`${i + a},${j + b}`)) return true;
     return false;
   }
   /** The trees of a close picture. */
-  show(box: number[], mpu: number): void {
+  show(box: number[], mpu: number, clear: readonly (readonly [number, number, number])[] = []): void {
+    if (this.grown) return this.showCountry(box, mpu, clear);
     // Wide pictures show woods as dark ground: a tree would be two or three pixels. In between the trees grow out of it,
     // so that a zoom shows no wood jump into the picture.
     const grown = Math.ceil(64 * clamp((CLOSE.trees_from_mpu - mpu) / (CLOSE.trees_from_mpu - CLOSE.trees_full_mpu))) / 64;

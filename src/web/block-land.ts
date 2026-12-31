@@ -12,7 +12,9 @@ import { TRAIL_GLSL } from "../kits/trail/ground.ts";
 import { between, type BlockGround, CLOSE, type Footing, raised, RIVER, WOOD_STEP } from "../scene/block-ground.ts";
 import type { Realms } from "../scene/block-map.ts";
 import type { Plan } from "../scene/blocks.ts";
+import { type Country, growCountry, towardsMap, trackHalf } from "../scene/country.ts";
 import { CITY_IDS, COLOURS, REALMS } from "../scene/settings.ts";
+import { CAMP_LANDS, COUNTRY_CALL, COUNTRY_FS, COUNTRY_LAND, countryUniforms, setCountry } from "./block-country.ts";
 import { F, FINISH, NOISE, shade, two } from "./block-material.ts";
 
 /**
@@ -36,13 +38,15 @@ vec3 c=mix(vec3(.088,.090,.046),vec3(.052,.062,.034),smoothstep(.35,.65,fb(w/90.
 c*=.42+.55*n+.42*b+.5*(l-.4);c=mix(c,vec3(.12,.10,.065),smoothstep(.52,.72,fb(w/31.+20.))*.6);
 c*=.86+.28*n1(w*1.3);
 return mix(c,mix(vec3(.075,.072,.082),mix(vec3(.20,.185,.17),vec3(.150,.152,.160),alp),n1(vec2(w.x/5.+w.y/9.,y/30.))),smoothstep(rocky.x,rocky.y,steep+(fb(w/23.)-.5)*.1));}`;
-const GROUND_MAIN = `{vec2 g=texture2D(gt,(wp.xz-gb.xy)/gb.zw).rg;float d=(g.r-128./255.)*1020.-wide;vec2 w=wp.xz/5.;
+/** River water of close ground on a wide picture: half of the way to the campaign map's, which gives the other half. */
+const WATER_NEAR = "vec3(.85,1.12,1.22)";
+const GROUND_MAIN = `{vec2 g=texture2D(gt,(wp.xz-gb.xy)/gb.zw).rg;float d=(g.r-128./255.)*1020.-wide;vec2 w=wp.xz/5.;${COUNTRY_CALL}
 vec3 c=vec3(0.);if(d>-9.){float sl=1.-normalize(wn).y;c=land(w/grain.x,g.g,sl,wp.y);if(grain.z>0.)c=mix(c,land(w/grain.y,g.g,sl,wp.y),grain.z);
-c=mix(c,vec3(.17,.145,.10)*(.7+.6*fb(w/7.)),1.-smoothstep(8.,42.,d+30.*(fb(w/7.)-.5)));}if(d<9.){
+c=mix(c,vec3(.17,.145,.10)*(.7+.6*fb(w/7.)),1.-smoothstep(8.,42.,d+30.*(fb(w/7.)-.5)));${COUNTRY_LAND}}if(d<9.){
 vec2 F=vec2(dot(wp.xz,flow),dot(wp.xz,vec2(-flow.y,flow.x)))/(5.*grain.x);
 float open=smoothstep(-250.,-480.,d);vec3 A=mix(vec3(.030,.058,.088),vec3(.062,.118,.158),mix(fb(vec2(F.x/26.-tm*.35,F.y/6.)),.15+.6*fb(vec2(F.x/50.-tm*.1,F.y/34.)),open));A=mix(A,vec3(.075,.12,.13),smoothstep(-70.,0.,d)*.5);
 A+=vec3(.26,.31,.35)*step(.86,n1(vec2(F.x/16.-tm*.55,F.y/1.5)))*step(.45,n1(F/40.))*(1.-smoothstep(1.,3.,grain.x));
-A+=vec3(.24,.27,.28)*step(.5,n1(vec2(F.x/6.-tm*.8,F.y/3.)))*smoothstep(-11.,-3.,d)*.7;
+A+=vec3(.24,.27,.28)*step(.5,n1(vec2(F.x/6.-tm*.8,F.y/3.)))*smoothstep(-11.,-3.,d)*.7;if(ctry.x>.5)A=mix(A,A*${WATER_NEAR},ctry.z);
 c=mix(A,c,smoothstep(-2.,3.,d+5.*(n1(w/2.)-.5)));}diffuseColor.rgb=c*1.55;}`;
 
 /** Cities whose land the ground colours: fields and roads around them, and the holder's colour at their walls (#521). tw: place,
@@ -81,7 +85,7 @@ vec4 rv=texture2D(rt,uv);float dd=max(rv.x,rv.y);bool second=rv.y>rv.x;float lum
 vec3 rl=second?cR*.74+.004:cC*1.3+vec3(.0,.008,.002);float q=log2(px),pf=13.*exp2(floor(q));float str=mix(1.,mix(stripes(k,pf),stripes(k,pf*2.),fract(q)),clamp(rv.z,0.,1.));
 float a=(second?.34:.415)+.5*exp(-max(dd,0.)/(16.*px));c=mix(c,rl*(.42+lum*3.6)*1.2,smoothstep(-.4*px,.4*px,dd)*a*ra*str);${TRAIL_GLSL}c=towns(c,wp.xz,sl);
 float rs=G.a,lim=mix(${F(RIVER.least[0])},${F(RIVER.least[1])},smoothstep(${F(RIVER.wide[0])},${F(RIVER.wide[1])},px)),half_=(${F(RIVER.half[0])}+${F(RIVER.half[1])}*rs)*px*(1.+${F(RIVER.wider)}*(1.-smoothstep(${F(RIVER.near[0])},${F(RIVER.near[1])},px)))*smoothstep(lim-.03,lim,rs),e=G.b*25.5;
-if(half_>0.&&inCity<.5){c=mix(c,vec3(.004,.005,.007),(1.-smoothstep(half_+.3*px,half_+1.1*px,e))*.75);c=mix(c,vec3(.050,.135,.235),1.-smoothstep(half_-.3*px,half_+.3*px,e));}
+if(half_>0.&&inCity<.5){c=mix(c,vec3(.004,.005,.007),(1.-smoothstep(half_+.3*px,half_+1.1*px,e))*.75);c=mix(c,mix(vec3(.050,.135,.235),vec3(.052,.112,.165),ctry.z),1.-smoothstep(half_-.3*px,half_+.3*px,e));}
 vec2 wa=w/.55;vec3 A=mix(vec3(.022,.044,.070),vec3(.046,.088,.120),fb(vec2(wa.x/40.-tm*.03,wa.y/14.)));A+=vec3(.05,.08,.09)*.55*step(.76,n1(vec2(wa.x/7.-tm*.2,wa.y/1.2)))*step(.55,n1(wa/21.));
 A+=vec3(.07,.10,.11)*smoothstep(-min(9.*gk,12.),-1.,d)*(.6+.4*step(.5,fract(d/(2.4*gk)+n*.9)));c=mix(A,c,smoothstep(-.35,.35,d+(n-.5)*gk));diffuseColor.rgb=c*1.6;}`;
 /** Snow begins at a height as it is drawn: a map that raises its heights less has it on the same mountains. */
@@ -107,6 +111,8 @@ float sn=airSnow(wp.xz,up,${unit}*grain.x*1.6)*dry;c=mix(c,vec3(.41,.46,.55)*(.8
 const SQUARE = 100;
 /** Squares kept at most; those longest out of view go first. */
 const KEEP = 500;
+/** A closer campaign view keeps the finest land up to 57 km of width: one step coarser, and the hills jump in the middle of a zoom. */
+const FINER = 45;
 
 interface Level {
   w: number;
@@ -179,7 +185,7 @@ export class Land {
       gb: { value: new T.Vector4(g.west, -g.north, g.w * g.cell, g.h * g.cell) }, grain: { value: new T.Vector3(1, 2, 0) },
       cp: { value: Array.from({ length: CAMPS }, () => new T.Vector4()) },
       tw: { value: Array.from({ length: TOWNS }, () => new T.Vector4()) }, tc: { value: Array.from({ length: TOWNS }, () => new T.Vector4()) },
-      tl: { value: Array(TOWNS).fill(0) }, tn: { value: Array.from({ length: SMALL_TOWNS }, () => new T.Vector4()) }, tk: { value: Array.from({ length: SMALL_TOWNS }, () => new T.Color()) }, ...holeUniforms(TOWNS),
+      tl: { value: Array(TOWNS).fill(0) }, tn: { value: Array.from({ length: SMALL_TOWNS }, () => new T.Vector4()) }, tk: { value: Array.from({ length: SMALL_TOWNS }, () => new T.Color()) }, ...holeUniforms(TOWNS), ...countryUniforms(),
       tr: { value: null }, trb: { value: new T.Vector4(0, 0, 1, 1) }, tro: { value: 0 }, wet: { value: new T.Vector2() },
       rt: { value: null }, px: { value: 1 }, ra: { value: 0 }, cC: { value: realmColour(0) }, cR: { value: realmColour(1) },
     };
@@ -188,8 +194,8 @@ export class Land {
       Object.assign(q.uniforms, this.U);
       q.vertexShader = q.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 wp;varying vec3 wn;").replace("#include <begin_vertex>", "#include <begin_vertex>\nwp=position;wn=normal;");
       q.fragmentShader = q.fragmentShader
-        .replace("#include <common>", `#include <common>\nvarying vec3 wp;varying vec3 wn;uniform float tm,wide;uniform vec2 flow;uniform vec3 grain;uniform sampler2D gt;uniform vec4 gb;uniform sampler2D tr;uniform vec4 trb;uniform float tro;uniform vec2 wet;${NOISE}\n${GRAIN}\n${map ? MAP_FS : GROUND_FS}\n${SOIL_FS}\n${whole ? "" : holes}`)
-        .replace("#include <map_fragment>", `${whole ? "" : "hole(wp.xz);"}${map ? mapMain(g.drawn?.heights) : GROUND_MAIN + TRODDEN_MAIN}\ndiffuseColor.rgb=soil(diffuseColor.rgb,wp.xz);${map ? WEATHERED("(texture2D(gt,(wp.xz-gb.xy)/gb.zw).r*255.-128.)*.1", "800.") : WEATHERED("(texture2D(gt,(wp.xz-gb.xy)/gb.zw).r-128./255.)*1020.-wide", "5.")}`)
+        .replace("#include <common>", `#include <common>\nvarying vec3 wp;varying vec3 wn;uniform float tm,wide;uniform vec2 flow;uniform vec3 grain;uniform sampler2D gt;uniform vec4 gb;uniform sampler2D tr;uniform vec4 trb;uniform float tro;uniform vec2 wet;${NOISE}\n${GRAIN}\n${COUNTRY_FS}\n${map ? MAP_FS : GROUND_FS}\n${SOIL_FS}\n${whole ? "" : holes}`)
+        .replace("#include <map_fragment>", `${whole ? "" : "hole(wp.xz);"}${map ? mapMain(g.drawn?.heights) : GROUND_MAIN + TRODDEN_MAIN}\ndiffuseColor.rgb=soil(diffuseColor.rgb,wp.xz);${map ? "" : CAMP_LANDS}${map ? WEATHERED("(texture2D(gt,(wp.xz-gb.xy)/gb.zw).r*255.-128.)*.1", "800.") : WEATHERED("(texture2D(gt,(wp.xz-gb.xy)/gb.zw).r-128./255.)*1020.-wide", "5.")}`)
         // Water has no grain. The land's rock begins where its colour does.
         .replace("#include <normal_fragment_maps>", map
           ? grained(800, [0.03, 0.14], FINISH.grain.campaign, "smoothstep(-.3,.7,(texture2D(gt,(wp.xz-gb.xy)/gb.zw).r*255.-128.)*.1)")
@@ -292,7 +298,7 @@ export class Land {
   /** Shows the squares in a box: west, south, east, north. */
   show(box: number[], mpu: number): void {
     this.frame++;
-    const level = Math.max(0, Math.min(this.levels.length - 1, Math.ceil(Math.log2(mpu / 10 / (this.g.cell / 20)))));
+    const level = Math.max(0, Math.min(this.levels.length - 1, Math.ceil(Math.log2(mpu / (this.asked && !this.g.map ? FINER : 10) / (this.g.cell / 20)) - 1e-9)));
     const l = this.levels[level]!;
     const side = SQUARE * l.cell;
     for (const q of this.squares.values()) q.mesh.visible = false;
@@ -362,6 +368,35 @@ export class Land {
       t ? v.set(t.x, -t.y, t.r, t.shown) : v.set(0, 0, 1, 0);
     });
   }
+  /** The land of a closer campaign view as a scene asks for it (src/scene/country.ts), or null: the land as ever. Gives back its woods. */
+  country(c: Country | null): { wood: Float32Array; track: Uint8Array } | null {
+    const grown = c && !this.g.map ? growCountry(this.g, c) : null;
+    this.asked = !!c;
+    (this.U.ct!.value as T.Texture | null)?.dispose();
+    this.U.ct!.value = null;
+    if (!grown) return null;
+    const { w, h } = this.g;
+    const [ww, wh] = [Math.ceil(w / WOOD_STEP), Math.ceil(h / WOOD_STEP)];
+    const px = new Uint8Array(w * h * 2);
+    for (let j = 0, o = 0; j < h; j++) for (let i = 0; i < w; i++, o++) {
+      px[2 * o] = grown.track[o]!;
+      px[2 * o + 1] = 255 * between(grown.wood, ww, wh, 0, 0, WOOD_STEP, i + 0.5, -(j + 0.5));
+    }
+    const t = new T.DataTexture(px, w, h, T.RGFormat);
+    t.magFilter = T.LinearFilter;
+    t.minFilter = T.LinearMipmapLinearFilter;
+    t.generateMipmaps = true;
+    t.unpackAlignment = 1;
+    t.needsUpdate = true;
+    this.U.ct!.value = t;
+    return grown;
+  }
+  /** Its camps and villages, and how far the colours are on their way to the other drawing's. */
+  countryNow(now: Plan["country"], mpu: number): number {
+    const near = this.g.map ? 1 - Math.max(0, Math.min(1, (mpu - 90) / 230)) : towardsMap(mpu);
+    return setCountry(this.U, this.asked, now, trackHalf(mpu), near);
+  }
+  private asked = false;
   /** The soil of camps. */
   soil(list: readonly Soil[]): void {
     if (list.length > CAMPS) throw new Error(`more than ${CAMPS} camps in one picture`);

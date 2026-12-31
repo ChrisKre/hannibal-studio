@@ -1,6 +1,6 @@
 # Board
 
-One page: the milestone, who does what, what is next, what waits for Chris. Kept by the project Studio_Lead. As of 31 December 2026, 15:20 Berlin time. From the repository and the reports of all six projects.
+One page: the milestone, who does what, what is next, what waits for Chris. Kept by the project Studio_Lead. As of 31 December 2026, 15:50 Berlin time. From the repository and the reports of all six projects.
 
 ## Milestone
 
@@ -9,27 +9,27 @@ One page: the milestone, who does what, what is next, what waits for Chris. Kept
 | Step | State |
 |---|---|
 | 1. Take stock | Done with this page |
-| 2. Four views: very far, campaign far, campaign close, battle | Being planned |
-| 3. Reference piece, 90 seconds | Being planned |
+| 2. Four views: very far, campaign far, campaign close, battle | Round 1 runs since Chris's go-ahead today: test pictures and short clips, with blocks in both campaign views and men only in the battle. The views themselves are a proposal until Chris says yes |
+| 3. Reference piece, 90 seconds | Round 1 is its first trial scene |
 | 4. Every picture knows its look; looks come in versions | After step 3 |
 | 5. New features behind a switch | After step 3 |
 
-**Paused until step 3 is done:** new storyboards, long renders, new looks.
+**Paused until step 3 is done:** new storyboards, long renders, new looks outside round 1.
 
 ## Waits for Chris
 
-1. **[PR 971](https://github.com/ChrisKre/hannibal-studio/pull/971), living camps on every map.** Recommended: merge. It is a tool and changes no finished scene. How a camp looks, and whether the Rhône film gets one, is then judged on the reference piece.
+1. **[PR 971](https://github.com/ChrisKre/hannibal-studio/pull/971), living camps on every map.** Recommended: merge. It is a tool and changes no finished scene, and #977 needs two files that it changes. How a camp looks, and whether the Rhône film gets one, is then judged on the reference piece.
 
 ## Who does what
 
-| Project | Now | Next |
+| Project | Now: round 1 | Next |
 |---|---|---|
-| Hannibal Studio | Nothing runs; pause confirmed | The Rhône scenes in the new look |
-| Cesar | Nothing runs; pause confirmed. Episode 1 has all scenes as working versions, episode 2 an approved storyboard | Nothing before step 3; the bridge at Geneva is an example for step 2 |
-| Arts_Effects | Nothing runs; pause confirmed | Four views: land, roads, cities, signs. After step 3: the drawings Caesar episode 1 lacks ([PR 968](https://github.com/ChrisKre/hannibal-studio/pull/968)) |
-| Armies_Battles | Nothing runs | Four views: troops and commanders. Then the bug below, and men who move one by one ([#835](https://github.com/ChrisKre/hannibal-studio/issues/835)), before horse and elephants ([#862](https://github.com/ChrisKre/hannibal-studio/issues/862)) |
-| Innovator | Nothing runs; pause confirmed | Open |
-| Quality_Manager | Nothing runs; pause confirmed | Step 4 |
+| Hannibal Studio | [#975](https://github.com/ChrisKre/hannibal-studio/issues/975): a plain trial scene for the whole reference piece, first of all, and how its two scene files join | The Rhône scenes in the new look |
+| Arts_Effects | [#976](https://github.com/ChrisKre/hannibal-studio/issues/976): the land of campaign close, 15 to 60 km | After step 3: the drawings Caesar episode 1 lacks ([PR 968](https://github.com/ChrisKre/hannibal-studio/pull/968)) |
+| Armies_Battles | [#977](https://github.com/ChrisKre/hannibal-studio/issues/977): first the fault that turns standing men round, then blocks in both campaign views, blocks that become men, the banner. Builds on PR 971, in a pull request of its own | Men who move one by one ([#835](https://github.com/ChrisKre/hannibal-studio/issues/835)), before horse and elephants ([#862](https://github.com/ChrisKre/hannibal-studio/issues/862)) |
+| Innovator | [#978](https://github.com/ChrisKre/hannibal-studio/issues/978): two dives from campaign far to campaign close | Open |
+| Quality_Manager | [#979](https://github.com/ChrisKre/hannibal-studio/issues/979): one page with before and after for Chris, last of all | Step 4 |
+| Cesar | Paused, no part in round 1. Episode 1 has all scenes as working versions, episode 2 an approved storyboard | Nothing before step 3 |
 
 The scheduled runs (reading, facts, outlines) go on; they draw nothing.
 
@@ -41,7 +41,7 @@ The scheduled runs (reading, facts, outlines) go on; they draw nothing.
 - The new look, and a drawing of the whole film. The last one is older than the latest repairs (PRs 876, 906, 912, 925).
 - Passages between the two maps instead of hard cuts at 3:17, 4:26 and 5:05; fewer cards close together; sound for pages ([list](../lab/whole-episode.md#what-broke)).
 - The final voice, thumbnails in the new look, Chris's yes to the film, his signature under the facts.
-- A bug in the shared troop code: men who stand longer than about a minute turn round by themselves (`src/scene/blocks.ts`, `behind`). Whether it shows in the Rhône film is not checked. Owner: Armies_Battles.
+- A bug in the shared troop code: men who stand longer than about a minute turn round by themselves (`src/scene/blocks.ts`, `behind`). Whether it shows in the Rhône film is not checked. In work with [#977](https://github.com/ChrisKre/hannibal-studio/issues/977).
 - A first real run of the upload command on Chris's PC. It has never been used with finished pictures.
 - A check whether [#285](https://github.com/ChrisKre/hannibal-studio/issues/285), [#361](https://github.com/ChrisKre/hannibal-studio/issues/361), [#449](https://github.com/ChrisKre/hannibal-studio/issues/449) and [#516](https://github.com/ChrisKre/hannibal-studio/issues/516) still hold: they were written before this script.
 
