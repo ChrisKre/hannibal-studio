@@ -94,6 +94,8 @@ export interface City {
   rank: 1 | 2 | 3;
   /** How far its walls reach from its middle, in units of its model (src/kits/cities/index.ts). */
   reach: number;
+  /** The event of the story that founded it: before it no map shows the city. Absent for a city older than the story. */
+  after?: string;
 }
 /** The cities with a model, by the stage's gazetteer names. Who holds one is what the story's events say (src/map/world.ts). */
 export const CITIES = series.cities as readonly City[];

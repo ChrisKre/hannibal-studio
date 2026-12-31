@@ -96,7 +96,7 @@ Each important city has a plan that tells it apart: the round harbour of Carthag
 | Fire | Flames and smoke over the houses | A group `fire` or `blaze` standing in the city, with its facts |
 | Change of hands | Soil and roof take the new holder's colour | An event of the story |
 
-**The story decides what the viewer sees of it:** hidden, visible, named, lit or large ([`cities` in a scene](../scenes/formats.md#scenes-contentscenesidjson)). A scene cannot change who holds a city.
+**The story decides what the viewer sees of it:** hidden, visible, named, lit or large ([`cities` in a scene](../scenes/formats.md#scenes-contentscenesidjson)). A scene cannot change who holds a city, and no scene shows one before the event that founded it (`after` in `data/series.json`, as New Carthage has it).
 
 ![Hidden, visible, named, lit, large](evidence/what-the-viewer-sees.jpg)
 

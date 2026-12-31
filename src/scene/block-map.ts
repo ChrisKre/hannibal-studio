@@ -195,6 +195,18 @@ export function cityStates(input: RealmsInput, then: Then, from?: { then: Then; 
     return [id, { ...(a[id] === b[id] ? {} : { was: a[id]!, turn: u }), ...(siege > 0 ? { siege, by } : {}) }];
   }));
 }
+/** What the viewer sees of the cities (`looks`), without those not founded yet; one founded between two moments comes up with `u`. */
+export function foundedLooks(input: RealmsInput, looks: Record<string, CityLook>, then: Then, from?: { then: Then; u: number }): Record<string, CityLook> {
+  const out = { ...looks };
+  for (const { id, after } of CITIES) {
+    if (!after) continue;
+    const stands = (t: Then) => (isPast(input.world, after, t) ? 1 : 0);
+    const k = from ? stands(from.then) * (1 - from.u) + stands(then) * from.u : stands(then);
+    const [shown, named, lit, large] = looks[id] ?? [1, 1, 0, 0];
+    out[id] = [shown * k, named * k, lit, large];
+  }
+  return out;
+}
 /** The cities the viewer sees in this view, largest share first: a city keeps its share of the picture. */
 export function citiesOf(places: readonly { id: string; label: string; x: number; y: number }[], on: Footing, v: View, sides: Record<string, string | null>, looks: Record<string, CityLook> = {}): CityStand[] {
   return CITIES.flatMap((c, seed) => {
