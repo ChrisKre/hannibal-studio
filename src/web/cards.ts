@@ -42,7 +42,8 @@ export function drawCard(ctx: CanvasRenderingContext2D, c: LoadedCard, t: number
   // Where the camera goes to, in the picture as it is now.
   const { view } = momentOf(c.scene, second), to = card.camera[card.camera.length - 1]!.look, wide = view.mpu * 1280;
   const story = [0.5 + (to[0]! - view.x) / wide, 0.5 - ((to[1]! - view.y) * Math.sin(TILT)) / ((wide * 9) / 16)] as const;
-  drawn.page.draw(ctx, drawn.map, pageAt(card, t, story), t);
+  const { windows, burn } = pageAt(card, t, story);
+  drawn.page.draw(ctx, drawn.map, windows, t, burn && burn.k > 0 ? { ...burn, leaves: true } : undefined);
 }
 /** Frees the page's memory on the graphics card. */
 export const dropCard = (c: LoadedCard): void => c.drawn?.page.drop();

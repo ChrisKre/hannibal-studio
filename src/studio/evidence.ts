@@ -4,21 +4,22 @@
  * for the why; it never writes a citation itself. Pure: the check (src/check/content.ts) and the editor page share it.
  */
 import type { SceneFile } from "../scene/model.ts";
+import { type LeafKind, STATES_NOTHING as LEAVES_STATE_NOTHING } from "../kits/book/index.ts";
 import { KITS } from "../kits/index.ts";
 import { STATES_NOTHING, type SignKind } from "../kits/signs/index.ts";
 
 /** The lists whose things state something: where a thing is, what happens. */
 export const STATING = ["groups", "texts", "signs", "fights", "battles", "intents", ...KITS.map((k) => k.list)] as const;
 
-type Thing = { locked?: boolean; facts?: string[]; assume?: string; why?: string; without_fact?: string; id?: string; sign?: string };
+type Thing = { locked?: boolean; facts?: string[]; assume?: string; why?: string; without_fact?: string; id?: string; sign?: string; page?: string };
 
 /** What backs a thing, or null when nothing does. */
 export function backing(x: Thing): "facts" | "assume" | "why" | "without_fact" | null {
   if (x.facts?.length) return "facts";
   if (x.assume?.trim()) return "assume";
   if (x.why?.trim()) return "why";
-  // A question on the map or a small map in the corner claims nothing.
-  if (x.without_fact?.trim() || STATES_NOTHING.includes(x.sign as SignKind)) return "without_fact";
+  // A question, a small map in the corner or a turn of the picture claims nothing.
+  if (x.without_fact?.trim() || STATES_NOTHING.includes(x.sign as SignKind) || LEAVES_STATE_NOTHING.includes(x.page as LeafKind)) return "without_fact";
   return null;
 }
 

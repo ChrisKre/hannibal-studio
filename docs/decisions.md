@@ -140,6 +140,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Music is free music for now, with the credit in the description. Sound starts sparse. [15 Dec][15c]
 - Subtitles are a German file beside the video, not in the picture. [15 Dec][15c]
 - **Every card that fills the picture is a page of one book, the scorched chronicle:** burnt parchment with ink, spears, thorns and battered shields; black pages with gold only for nights, deaths and the fall of a city. Every episode opens with its title card. [30 Dec](decisions/2026-12-30-scorched-chronicle.md)
+- **Each series has its own motif in that book:** Hannibal is revenge (burnt, glowing edges, thorns), Caesar ambition (pages soaked in red, flaked gold, laurel; purple instead of black). A new series picks its own. [31 Dec](decisions/2026-12-31-a-motif-for-each-series.md)
 - Films aim at 4K with 30 pictures a second. [7 Dec][7g]
 - **The same files give the same film** on the same setup. A picture follows from the scene file and its second; only a fight may be worked out from its first second. Films may be drawn with the graphics card (`--card`); a pixel may then differ now and then by one step of 255. [28 Dec][28c] [26 Dec][26g] [27 Dec][27b] [5 Dec][5c]
 - Each video's public sources page lives on GitHub Pages, in a repository of its own. [15 Dec][15d]
