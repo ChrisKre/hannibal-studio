@@ -7,13 +7,39 @@
     "to": "52"
   },
   "question": "Was opfert man für die Freiheit?",
-  "events": [],
+  "events": [
+    "cenabum-massacre",
+    "vercingetorix-rises",
+    "bituriges-change-sides",
+    "caesar-crosses-the-cevennes",
+    "cenabum-burns",
+    "towns-of-the-bituriges-burn",
+    "siege-of-avaricum"
+  ],
   "threads": [],
   "sets_up": [],
   "pays_off": [],
   "gaps": [
-    "No facts yet. Main passages: Gallic War 7.1 to 7.31",
     "That the execution of Acco helps set off the revolt is Caesar's own account (Gallic War 7.1): a script says it as his"
   ],
-  "note": "Season 1, Gallien. Turning point: the Gauls burn more than twenty of their own towns in a day; for Avaricum the Bituriges beg, and Vercingetorix gives way. Main battle or decision: siege and massacre of Avaricum. Shape, a first idea: origin. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet."
+  "note": "Season 1, Gallien. Turning point: the Gauls burn more than twenty of their own towns in a day; for Avaricum the Bituriges beg, and Vercingetorix gives way. Main battle or decision: siege and massacre of Avaricum. Shape, a first idea: origin. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet.",
+  "seen": {
+    "outline": [
+      "avaricum-is-stormed",
+      "bituriges-burn-their-towns",
+      "bituriges-join-the-revolt",
+      "caesar-rides-day-and-night",
+      "carnutes-strike-at-cenabum",
+      "cenabum-is-burned",
+      "gauls-meet-in-the-woods",
+      "goldsworthy-gergovia-near-clermont",
+      "hunger-before-avaricum",
+      "news-shouted-across-the-fields",
+      "one-after-another-into-the-bolt",
+      "ramp-at-avaricum",
+      "through-six-feet-of-snow",
+      "vercingetorix-gets-the-command",
+      "vercingetorix-is-called-king"
+    ]
+  }
 }

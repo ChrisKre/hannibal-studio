@@ -8,7 +8,7 @@
  * quoted words go into the data: claims, ids and statuses only, so a private book's words never leave the library.
  */
 import { createHash } from "node:crypto";
-import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 import { dirname, join, relative, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -176,6 +176,8 @@ export interface SoundView {
 }
 export interface BoardView extends Omit<Brief, "beats"> {
   id: string;
+  /** The one file that holds all its pictures (`packBoards`); the page unpacks it when the episode is opened. */
+  pack?: string;
   /** The sound of the storyboard's scene (#328); null when the scene cannot be loaded here. */
   sound: SoundView | null;
   /** The takes on this storyboard's scenes (#302). */
@@ -394,6 +396,49 @@ export function pagesData(p: Project, built: string, issues: Issue[] = checkProj
   return { built, repo: REPO_URL, episodes, facts, events, nightly: series.nightly, ...(series.folder ? { elements: null, shared_elements: `${PAGE_URL}#elements`, blocks: [] } : { elements: elementsOf(p.root), blocks: blockElementsOf(p.root) }), sounds: soundsOf(p.root), feedback: BOXES, series: seriesView(p, episodes, fact) };
 }
 
+export interface PackedPicture {
+  file: string;
+  type: string;
+  base64: string;
+}
+/** Puts the pictures of each storyboard into one file, `stills/EPISODE/BRIEF-vN.json`: an artifact holds 512 files at most,
+ *  and a storyboard has about 40 pictures. As WebP where ffmpeg is there, a third smaller; as they are where it is not. */
+export function packBoards(dir: string, data: Pick<PagesData, "episodes">): number {
+  let packs = 0;
+  const packed = new Set<string>();
+  for (const e of data.episodes) for (const b of e.boards) {
+    const files = [...new Set(b.beats.flatMap((x) => [x.still_file, x.also_file, x.prev_still_file]))].filter((f): f is string => !!f && existsSync(join(dir, f)));
+    if (!files.length) continue;
+    const pictures = files.map((file): PackedPicture => {
+      const webp = spawnSync("ffmpeg", ["-loglevel", "error", "-i", join(dir, file), "-c:v", "libwebp", "-quality", "82", "-f", "image2pipe", "pipe:1"], { maxBuffer: 1 << 26 });
+      const small = webp.status === 0 && webp.stdout.length > 0;
+      return { file, type: small ? "image/webp" : file.endsWith(".jpg") ? "image/jpeg" : "image/png", base64: (small ? webp.stdout : readFileSync(join(dir, file))).toString("base64") };
+    });
+    b.pack = `stills/${e.id}/${b.id}-v${b.version}.json`;
+    writeFileSync(join(dir, b.pack), `[\n${pictures.map((x) => JSON.stringify(x)).join(",\n")}\n]\n`);
+    for (const f of files) packed.add(f);
+    packs++;
+  }
+  for (const f of packed) rmSync(join(dir, f));
+  return packs;
+}
+
+/** Takes over the pictures of storyboards that this build has none of (renders are not in git) from the page as it is live. */
+export function keepPictures(data: Pick<PagesData, "episodes">, live: Pick<PagesData, "episodes">): number {
+  let kept = 0;
+  for (const e of data.episodes) for (const b of e.boards) {
+    const was = live.episodes.find((x) => x.id === e.id)?.boards.find((x) => x.id === b.id && x.version === b.version);
+    if (!was?.pack || b.beats.some((x) => x.still_file)) continue;
+    b.pack = was.pack;
+    for (const x of b.beats) {
+      const y = was.beats.find((q) => q.id === x.id);
+      if (y) Object.assign(x, { still_file: y.still_file, also_file: y.also_file, prev_still_file: y.prev_still_file });
+    }
+    kept++;
+  }
+  return kept;
+}
+
 /** Where a board's still is published beside the page, and the render it is copied from (`npm run scene -- stills`). */
 export const stillPath = (episode: string, version: number, beat: string) => `stills/${episode}/v${version}/${beat}.png`;
 const renderOf = (root: string, scene: string, t: number) => join(root, "renders", "scenes", scene, stillName(scene, t));
@@ -589,7 +634,7 @@ const PAGE = join(dirname(fileURLToPath(import.meta.url)), "episode-page.html");
 export function writePages(root: string, args: string[]): number {
   const out = args.find((a) => !a.startsWith("--"));
   if (!out) {
-    console.error("Usage: npm run pages -- OUT   (a folder outside the repository, e.g. /tmp/episode-pages)");
+    console.error("Usage: npm run pages -- OUT [--live=pages.json]   (a folder outside the repository, e.g. /tmp/episode-pages)");
     return 1;
   }
   const dir = resolve(out);
@@ -598,7 +643,6 @@ export function writePages(root: string, args: string[]): number {
   const series = pagesSeries(root);
   const title = series.title ? `${series.title}: Episode pages` : "Episode pages";
   writeFileSync(join(dir, "index.html"), readFileSync(PAGE, "utf8").replace("<title>Episode pages</title>", () => `<title>${title.replace(/&/g, "&amp;").replace(/</g, "&lt;")}</title>`));
-  writeFileSync(join(dir, "data", "pages.json"), JSON.stringify(data));
   // The boards' stills: renders are not in git, so they are copied beside the page when they exist.
   let stills = 0;
   for (const e of data.episodes)
@@ -647,7 +691,11 @@ export function writePages(root: string, args: string[]): number {
             mkdirSync(dirname(join(dir, file)), { recursive: true });
             copyFileSync(join(root, takeClip(ts.set, label)), join(dir, file));
           }
-  if (stills) console.log(`${stills} storyboard stills → ${dir}/stills`);
+  const packs = packBoards(dir, data);
+  const live = args.find((a) => a.startsWith("--live="))?.slice(7);
+  if (live) console.log(`${keepPictures(data, JSON.parse(readFileSync(live, "utf8")) as PagesData)} storyboards keep the pictures of the live page`);
+  writeFileSync(join(dir, "data", "pages.json"), JSON.stringify(data));
+  if (stills) console.log(`${stills} storyboard stills → ${dir}/stills, those of ${packs} storyboards in one file each`);
   // The boards' sound (#328): the scene's mix per music take, rendered from the files and encoded by ffmpeg.
   const sounds = new Set<string>();
   for (const e of data.episodes)

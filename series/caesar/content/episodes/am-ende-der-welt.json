@@ -7,7 +7,17 @@
     "to": "54"
   },
   "question": "Was will Caesar in Britannien?",
-  "events": [],
+  "events": [
+    "first-landing-in-britain",
+    "storm-breaks-the-fleet",
+    "back-from-britain",
+    "morini-submit",
+    "dumnorix-dies",
+    "second-landing-in-britain",
+    "thames-crossing-forced",
+    "cassivellaunus-loses-his-stronghold",
+    "britain-submits"
+  ],
   "threads": [
     "commius",
     "pompeius-und-julia"
@@ -24,7 +34,29 @@
   ],
   "pays_off": [],
   "gaps": [
-    "No facts yet. Main passages: Gallic War 4.20 to 4.38, 5.1 to 5.23; Plutarch, Caesar 11 and 23; Suetonius 7"
+    "No facts yet from Plutarch, Caesar 23, and Suetonius 7, nor on Caesar's tears over Alexander (Plutarch, Caesar 11). The death of Julia, with which the episode is meant to end, has no fact"
   ],
-  "note": "Season 1, Gallien. Turning point: storms wreck his ships, both times. Main battle or decision: the landing; the crossing of the Thames; at the end a letter: his daughter Julia is dead. Shape, a first idea: fog. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet."
+  "note": "Season 1, Gallien. Turning point: storms wreck his ships, both times. Main battle or decision: the landing; the crossing of the Thames; at the end a letter: his daughter Julia is dead. Shape, a first idea: fog. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet.",
+  "seen": {
+    "outline": [
+      "britain-promises-tribute",
+      "caesar-leaves-britain-before-the-equinox",
+      "cassivellaunus-leads-the-britons",
+      "dumnorix-dies-a-free-man",
+      "eagle-bearer-of-the-tenth",
+      "full-moon-breaks-the-fleet",
+      "goldsworthy-thames-crossing-unknown",
+      "landmark-full-moon-date",
+      "landmark-landing-near-walmer-and-deal",
+      "landmark-portus-itius-is-boulogne",
+      "landmark-stronghold-at-wheathampstead",
+      "more-than-800-ships",
+      "morini-submit-to-labienus",
+      "storm-breaks-forty-ships",
+      "stronghold-of-cassivellaunus-falls",
+      "through-the-thames-up-to-the-neck",
+      "twenty-days-of-thanks",
+      "two-legions-sail-to-britain"
+    ]
+  }
 }

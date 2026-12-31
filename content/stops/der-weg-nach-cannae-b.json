@@ -1,0 +1,1056 @@
+{
+ "format": 1,
+ "script": "der-weg-nach-cannae-b",
+ "stage": "campaign",
+ "after": "fabius-b",
+ "covers": [
+  "winter-lage",
+  "winter-fabius",
+  "winter-konsuln",
+  "winter-zeit",
+  "rom-gold",
+  "rom-felder",
+  "wahl-rede",
+  "wahl-varro",
+  "wahl-paullus",
+  "heer-zahl",
+  "heer-sinn",
+  "heer-einsatz",
+  "heer-auszug",
+  "rat-varro",
+  "rat-fabius",
+  "rat-antwort",
+  "falle-wann",
+  "hunger-wahl",
+  "hunger-marsch",
+  "befehl-frage",
+  "befehl-senat",
+  "befehl-rede"
+ ],
+ "rivers": [],
+ "stops": [
+  {
+   "id": "winter-lage-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "winter-lage",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-winters-at-geronium",
+   "place": {
+    "near": "cannae",
+    "east_km": -112.7,
+    "north_km": 33.1
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "hannibal-digs-in-at-geronium"
+   ],
+   "assume": "Where Geronium lay is disputed; the studio places it south-east of Larinum. The army stands in the middle of its land."
+  },
+  {
+   "id": "winter-lage-roemer",
+   "army": "consular-army-of-217",
+   "on": {
+    "card": "winter-lage",
+    "cast": "roemer"
+   },
+   "event": "consuls-take-over-from-fabius",
+   "place": {
+    "near": "cannae",
+    "east_km": -154.7,
+    "north_km": 19.1
+   },
+   "ground": "hills",
+   "doing": "watch",
+   "facts": [
+    "livy-naples-golden-bowls"
+   ],
+   "assume": "No source gives the place of the Roman camp on this map; it stands west of Geronium, on the side of Rome."
+  },
+  {
+   "id": "winter-fabius-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "winter-fabius",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-winters-at-geronium",
+   "place": {
+    "near": "cannae",
+    "east_km": -112.7,
+    "north_km": 33.1
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "hannibal-digs-in-at-geronium"
+   ],
+   "assume": "Where Geronium lay is disputed; the studio places it south-east of Larinum. The army stands in the middle of its land."
+  },
+  {
+   "id": "winter-fabius-roemer",
+   "army": "consular-army-of-217",
+   "on": {
+    "card": "winter-fabius",
+    "cast": "roemer"
+   },
+   "event": "consuls-take-over-from-fabius",
+   "place": {
+    "near": "cannae",
+    "east_km": -154.7,
+    "north_km": 19.1
+   },
+   "ground": "hills",
+   "doing": "watch",
+   "facts": [
+    "livy-naples-golden-bowls"
+   ],
+   "assume": "No source gives the place of the Roman camp on this map; it stands west of Geronium, on the side of Rome."
+  },
+  {
+   "id": "winter-konsuln-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "winter-konsuln",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-winters-at-geronium",
+   "place": {
+    "near": "cannae",
+    "east_km": -112.7,
+    "north_km": 33.1
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "hannibal-digs-in-at-geronium"
+   ],
+   "assume": "Where Geronium lay is disputed; the studio places it south-east of Larinum. The army stands in the middle of its land."
+  },
+  {
+   "id": "winter-konsuln-roemer",
+   "army": "consular-army-of-217",
+   "on": {
+    "card": "winter-konsuln",
+    "cast": "roemer"
+   },
+   "event": "consuls-take-over-from-fabius",
+   "place": {
+    "near": "cannae",
+    "east_km": -154.7,
+    "north_km": 19.1
+   },
+   "ground": "hills",
+   "doing": "watch",
+   "facts": [
+    "livy-naples-golden-bowls"
+   ],
+   "assume": "No source gives the place of the Roman camp on this map; it stands west of Geronium, on the side of Rome."
+  },
+  {
+   "id": "winter-zeit-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "winter-zeit",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-winters-at-geronium",
+   "place": {
+    "near": "cannae",
+    "east_km": -112.7,
+    "north_km": 33.1
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "hannibal-digs-in-at-geronium"
+   ],
+   "assume": "Where Geronium lay is disputed; the studio places it south-east of Larinum. The army stands in the middle of its land."
+  },
+  {
+   "id": "rom-gold-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "rom-gold",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-winters-at-geronium",
+   "place": {
+    "near": "cannae",
+    "east_km": -112.7,
+    "north_km": 33.1
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "hannibal-digs-in-at-geronium"
+   ],
+   "assume": "Where Geronium lay is disputed; the studio places it south-east of Larinum. The army stands in the middle of its land."
+  },
+  {
+   "id": "rom-felder-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "rom-felder",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-winters-at-geronium",
+   "place": {
+    "near": "cannae",
+    "east_km": -112.7,
+    "north_km": 33.1
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "hannibal-digs-in-at-geronium"
+   ],
+   "assume": "Where Geronium lay is disputed; the studio places it south-east of Larinum. The army stands in the middle of its land."
+  },
+  {
+   "id": "rom-felder-roemer",
+   "army": "consular-army-of-217",
+   "on": {
+    "card": "rom-felder",
+    "cast": "roemer"
+   },
+   "event": "consuls-take-over-from-fabius",
+   "place": {
+    "near": "cannae",
+    "east_km": -154.7,
+    "north_km": 19.1
+   },
+   "ground": "hills",
+   "doing": "watch",
+   "facts": [
+    "livy-naples-golden-bowls"
+   ],
+   "assume": "No source gives the place of the Roman camp on this map; it stands west of Geronium, on the side of Rome."
+  },
+  {
+   "id": "wahl-rede-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "wahl-rede",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-winters-at-geronium",
+   "place": {
+    "near": "cannae",
+    "east_km": -112.7,
+    "north_km": 33.1
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "hannibal-digs-in-at-geronium"
+   ],
+   "assume": "Where Geronium lay is disputed; the studio places it south-east of Larinum. The army stands in the middle of its land."
+  },
+  {
+   "id": "wahl-varro-terentius-varro",
+   "army": "terentius-varro",
+   "on": {
+    "card": "wahl-varro",
+    "cast": "terentius-varro"
+   },
+   "event": "consuls-elected-216",
+   "place": {
+    "near": "rome",
+    "east_km": 30.0,
+    "north_km": -20.0
+   },
+   "ground": "plain",
+   "doing": "halt",
+   "facts": [
+    "varro-alone-elected"
+   ],
+   "assume": "No source says where he stood; the banner stands outside Rome, beside the city it speaks of."
+  },
+  {
+   "id": "wahl-varro-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "wahl-varro",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-winters-at-geronium",
+   "place": {
+    "near": "cannae",
+    "east_km": -112.7,
+    "north_km": 33.1
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "hannibal-digs-in-at-geronium"
+   ],
+   "assume": "Where Geronium lay is disputed; the studio places it south-east of Larinum. The army stands in the middle of its land."
+  },
+  {
+   "id": "wahl-paullus-terentius-varro",
+   "army": "terentius-varro",
+   "on": {
+    "card": "wahl-paullus",
+    "cast": "terentius-varro"
+   },
+   "event": "consuls-elected-216",
+   "place": {
+    "near": "rome",
+    "east_km": 30.0,
+    "north_km": -20.0
+   },
+   "ground": "plain",
+   "doing": "halt",
+   "facts": [
+    "paullus-a-match"
+   ],
+   "assume": "No source says where he stood; the banner stands outside Rome, beside the city it speaks of."
+  },
+  {
+   "id": "wahl-paullus-aemilius-paullus",
+   "army": "aemilius-paullus",
+   "on": {
+    "card": "wahl-paullus",
+    "cast": "aemilius-paullus"
+   },
+   "event": "consuls-elected-216",
+   "place": {
+    "near": "rome",
+    "east_km": 70.0,
+    "north_km": -27.0
+   },
+   "ground": "plain",
+   "doing": "halt",
+   "facts": [
+    "paullus-a-match"
+   ],
+   "assume": "No source says where he stood; the banner stands outside Rome, beside the city it speaks of."
+  },
+  {
+   "id": "wahl-paullus-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "wahl-paullus",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-winters-at-geronium",
+   "place": {
+    "near": "cannae",
+    "east_km": -112.7,
+    "north_km": 33.1
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "hannibal-digs-in-at-geronium"
+   ],
+   "assume": "Where Geronium lay is disputed; the studio places it south-east of Larinum. The army stands in the middle of its land."
+  },
+  {
+   "id": "heer-zahl-legionen",
+   "army": "new-legions-of-216",
+   "on": {
+    "card": "heer-zahl",
+    "cast": "legionen"
+   },
+   "event": "rome-raises-eight-legions",
+   "place": {
+    "near": "rome",
+    "east_km": 70.0,
+    "north_km": -24.0
+   },
+   "ground": "plain",
+   "doing": "halt",
+   "facts": [
+    "eight-legions"
+   ],
+   "assume": "Eight groups stand side by side; this is the place of the third one. Where the new legions gathered is not told; they stand outside Rome on the way to the south."
+  },
+  {
+   "id": "heer-zahl-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "heer-zahl",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-winters-at-geronium",
+   "place": {
+    "near": "cannae",
+    "east_km": -112.7,
+    "north_km": 33.1
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "hannibal-digs-in-at-geronium"
+   ],
+   "assume": "Where Geronium lay is disputed; the studio places it south-east of Larinum. The army stands in the middle of its land."
+  },
+  {
+   "id": "heer-sinn-legionen",
+   "army": "new-legions-of-216",
+   "on": {
+    "card": "heer-sinn",
+    "cast": "legionen"
+   },
+   "event": "rome-raises-eight-legions",
+   "place": {
+    "near": "rome",
+    "east_km": 70.0,
+    "north_km": -24.0
+   },
+   "ground": "plain",
+   "doing": "halt",
+   "facts": [
+    "eight-legions"
+   ],
+   "assume": "Eight groups stand side by side; this is the place of the third one. Where the new legions gathered is not told; they stand outside Rome on the way to the south."
+  },
+  {
+   "id": "heer-sinn-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "heer-sinn",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-winters-at-geronium",
+   "place": {
+    "near": "cannae",
+    "east_km": -112.7,
+    "north_km": 33.1
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "hannibal-digs-in-at-geronium"
+   ],
+   "assume": "Where Geronium lay is disputed; the studio places it south-east of Larinum. The army stands in the middle of its land."
+  },
+  {
+   "id": "heer-einsatz-legionen",
+   "army": "new-legions-of-216",
+   "on": {
+    "card": "heer-einsatz",
+    "cast": "legionen"
+   },
+   "event": "rome-raises-eight-legions",
+   "place": {
+    "near": "rome",
+    "east_km": 70.0,
+    "north_km": -24.0
+   },
+   "ground": "plain",
+   "doing": "halt",
+   "facts": [
+    "eight-legions"
+   ],
+   "assume": "Eight groups stand side by side; this is the place of the third one. Where the new legions gathered is not told; they stand outside Rome on the way to the south."
+  },
+  {
+   "id": "heer-einsatz-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "heer-einsatz",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-winters-at-geronium",
+   "place": {
+    "near": "cannae",
+    "east_km": -112.7,
+    "north_km": 33.1
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "hannibal-digs-in-at-geronium"
+   ],
+   "assume": "Where Geronium lay is disputed; the studio places it south-east of Larinum. The army stands in the middle of its land."
+  },
+  {
+   "id": "heer-auszug-legionen",
+   "army": "new-legions-of-216",
+   "on": {
+    "card": "heer-auszug",
+    "cast": "legionen"
+   },
+   "event": "rome-raises-eight-legions",
+   "place": {
+    "near": "rome",
+    "east_km": 70.0,
+    "north_km": -24.0
+   },
+   "ground": "plain",
+   "doing": "halt",
+   "facts": [
+    "eight-legions"
+   ],
+   "assume": "Eight groups stand side by side; this is the place of the third one. Where the new legions gathered is not told; they stand outside Rome on the way to the south."
+  },
+  {
+   "id": "heer-auszug-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "heer-auszug",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-winters-at-geronium",
+   "place": {
+    "near": "cannae",
+    "east_km": -112.7,
+    "north_km": 33.1
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "hannibal-digs-in-at-geronium"
+   ],
+   "assume": "Where Geronium lay is disputed; the studio places it south-east of Larinum. The army stands in the middle of its land."
+  },
+  {
+   "id": "rat-varro-terentius-varro",
+   "army": "terentius-varro",
+   "on": {
+    "card": "rat-varro",
+    "cast": "terentius-varro"
+   },
+   "event": "consuls-elected-216",
+   "place": {
+    "near": "rome",
+    "east_km": 30.0,
+    "north_km": -20.0
+   },
+   "ground": "plain",
+   "doing": "halt",
+   "facts": [
+    "livy-varro-promises-a-quick-end"
+   ],
+   "assume": "No source says where he stood; the banner stands outside Rome, beside the city it speaks of."
+  },
+  {
+   "id": "rat-varro-aemilius-paullus",
+   "army": "aemilius-paullus",
+   "on": {
+    "card": "rat-varro",
+    "cast": "aemilius-paullus"
+   },
+   "event": "consuls-elected-216",
+   "place": {
+    "near": "rome",
+    "east_km": 70.0,
+    "north_km": -27.0
+   },
+   "ground": "plain",
+   "doing": "halt",
+   "facts": [
+    "livy-varro-promises-a-quick-end"
+   ],
+   "assume": "No source says where he stood; the banner stands outside Rome, beside the city it speaks of."
+  },
+  {
+   "id": "rat-varro-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "rat-varro",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-winters-at-geronium",
+   "place": {
+    "near": "cannae",
+    "east_km": -112.7,
+    "north_km": 33.1
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "hannibal-digs-in-at-geronium"
+   ],
+   "assume": "Where Geronium lay is disputed; the studio places it south-east of Larinum. The army stands in the middle of its land."
+  },
+  {
+   "id": "rat-fabius-fabius",
+   "army": "fabius",
+   "on": {
+    "card": "rat-fabius",
+    "cast": "fabius"
+   },
+   "event": "consuls-elected-216",
+   "place": {
+    "near": "rome",
+    "east_km": 30.0,
+    "north_km": -20.0
+   },
+   "ground": "plain",
+   "doing": "halt",
+   "facts": [
+    "livy-fabius-advises-paullus"
+   ],
+   "assume": "No source says where he stood; the banner stands outside Rome, beside the city it speaks of.",
+   "came": {
+    "how": "time",
+    "facts": [
+     "livy-fabius-advises-paullus"
+    ],
+    "assume": "His office is over and he is back in Rome; no source tells the way."
+   }
+  },
+  {
+   "id": "rat-fabius-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "rat-fabius",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-winters-at-geronium",
+   "place": {
+    "near": "cannae",
+    "east_km": -112.7,
+    "north_km": 33.1
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "hannibal-digs-in-at-geronium"
+   ],
+   "assume": "Where Geronium lay is disputed; the studio places it south-east of Larinum. The army stands in the middle of its land."
+  },
+  {
+   "id": "rat-antwort-aemilius-paullus",
+   "army": "aemilius-paullus",
+   "on": {
+    "card": "rat-antwort",
+    "cast": "aemilius-paullus"
+   },
+   "event": "consuls-elected-216",
+   "place": {
+    "near": "rome",
+    "east_km": 95.0,
+    "north_km": -32.0
+   },
+   "ground": "plain",
+   "doing": "march",
+   "facts": [
+    "livy-paullus-fears-the-voters"
+   ],
+   "assume": "No source says where he stood; the banner stands outside Rome, beside the city it speaks of.",
+   "came": {
+    "how": "march",
+    "facts": [
+     "livy-paullus-fears-the-voters"
+    ],
+    "assume": "Livy says that he left the city; the way is ours."
+   }
+  },
+  {
+   "id": "rat-antwort-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "rat-antwort",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-winters-at-geronium",
+   "place": {
+    "near": "cannae",
+    "east_km": -112.7,
+    "north_km": 33.1
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "hannibal-digs-in-at-geronium"
+   ],
+   "assume": "Where Geronium lay is disputed; the studio places it south-east of Larinum. The army stands in the middle of its land."
+  },
+  {
+   "id": "falle-wann-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "falle-wann",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-winters-at-geronium",
+   "place": {
+    "near": "cannae",
+    "east_km": -112.7,
+    "north_km": 33.1
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "hannibal-digs-in-at-geronium"
+   ],
+   "assume": "Where Geronium lay is disputed; the studio places it south-east of Larinum. The army stands in the middle of its land."
+  },
+  {
+   "id": "hunger-wahl-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "hunger-wahl",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-winters-at-geronium",
+   "place": {
+    "near": "cannae",
+    "east_km": -112.7,
+    "north_km": 33.1
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "hannibal-digs-in-at-geronium"
+   ],
+   "assume": "Where Geronium lay is disputed; the studio places it south-east of Larinum. The army stands in the middle of its land."
+  },
+  {
+   "id": "hunger-wahl-roemer",
+   "army": "consular-army-of-217",
+   "on": {
+    "card": "hunger-wahl",
+    "cast": "roemer"
+   },
+   "event": "consuls-take-over-from-fabius",
+   "place": {
+    "near": "cannae",
+    "east_km": -154.7,
+    "north_km": 19.1
+   },
+   "ground": "hills",
+   "doing": "watch",
+   "facts": [
+    "livy-naples-golden-bowls"
+   ],
+   "assume": "No source gives the place of the Roman camp on this map; it stands west of Geronium, on the side of Rome."
+  },
+  {
+   "id": "hunger-marsch-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "hunger-marsch",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-marches-to-cannae",
+   "place": {
+    "near": "cannae",
+    "east_km": -60.0,
+    "north_km": 18.0
+   },
+   "ground": "plain",
+   "doing": "march",
+   "facts": [
+    "livy-hannibal-marches-to-cannae"
+   ],
+   "assume": "The course of the march is not told; the sources give its start and its end.",
+   "came": {
+    "how": "march",
+    "facts": [
+     "livy-hannibal-marches-to-cannae"
+    ],
+    "assume": "How many days it took is not told."
+   }
+  },
+  {
+   "id": "hunger-marsch-roemer",
+   "army": "consular-army-of-217",
+   "on": {
+    "card": "hunger-marsch",
+    "cast": "roemer"
+   },
+   "event": "consuls-take-over-from-fabius",
+   "place": {
+    "near": "cannae",
+    "east_km": -154.7,
+    "north_km": 19.1
+   },
+   "ground": "hills",
+   "doing": "watch",
+   "facts": [
+    "livy-naples-golden-bowls"
+   ],
+   "assume": "No source gives the place of the Roman camp on this map; it stands west of Geronium, on the side of Rome."
+  },
+  {
+   "id": "befehl-frage-roemer",
+   "army": "consular-army-of-217",
+   "on": {
+    "card": "befehl-frage",
+    "cast": "roemer"
+   },
+   "event": "hannibal-marches-to-cannae",
+   "place": {
+    "near": "cannae",
+    "east_km": -91.4,
+    "north_km": 18.8
+   },
+   "ground": "hills",
+   "doing": "wait",
+   "facts": [
+    "romans-ask-instructions"
+   ],
+   "assume": "Polybius gives no place for the army that waited; it stands near Luceria, out of reach of the plain of Cannae.",
+   "came": {
+    "how": "march",
+    "facts": [
+     "romans-ask-instructions"
+    ],
+    "assume": "Polybius says that they are afraid to come closer; the way there is ours."
+   }
+  },
+  {
+   "id": "befehl-frage-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "befehl-frage",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-marches-to-cannae",
+   "place": {
+    "near": "cannae",
+    "east_km": -8.0,
+    "north_km": 0.0
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "hannibal-seizes-cannae"
+   ],
+   "assume": "The army stands beside the hill of Cannae; no source says on which side.",
+   "came": {
+    "how": "march",
+    "facts": [
+     "livy-hannibal-marches-to-cannae"
+    ],
+    "assume": "How many days it took is not told."
+   }
+  },
+  {
+   "id": "befehl-senat-aemilius-paullus",
+   "army": "aemilius-paullus",
+   "on": {
+    "card": "befehl-senat",
+    "cast": "aemilius-paullus"
+   },
+   "event": "senate-orders-battle-216",
+   "place": {
+    "near": "rome",
+    "east_km": 112.0,
+    "north_km": -37.0
+   },
+   "ground": "plain",
+   "doing": "march",
+   "facts": [
+    "senate-orders-battle"
+   ],
+   "assume": "The course of the march is not told.",
+   "came": {
+    "how": "march",
+    "facts": [
+     "senate-orders-battle"
+    ]
+   }
+  },
+  {
+   "id": "befehl-senat-terentius-varro",
+   "army": "terentius-varro",
+   "on": {
+    "card": "befehl-senat",
+    "cast": "terentius-varro"
+   },
+   "event": "senate-orders-battle-216",
+   "place": {
+    "near": "rome",
+    "east_km": 98.0,
+    "north_km": -32.0
+   },
+   "ground": "plain",
+   "doing": "march",
+   "facts": [
+    "senate-orders-battle"
+   ],
+   "assume": "The course of the march is not told.",
+   "came": {
+    "how": "march",
+    "facts": [
+     "senate-orders-battle"
+    ]
+   }
+  },
+  {
+   "id": "befehl-senat-legionen",
+   "army": "new-legions-of-216",
+   "on": {
+    "card": "befehl-senat",
+    "cast": "legionen"
+   },
+   "event": "senate-orders-battle-216",
+   "place": {
+    "near": "rome",
+    "east_km": 80.0,
+    "north_km": -30.0
+   },
+   "ground": "plain",
+   "doing": "march",
+   "facts": [
+    "senate-orders-battle"
+   ],
+   "assume": "The course of the march is not told.",
+   "came": {
+    "how": "march",
+    "facts": [
+     "senate-orders-battle"
+    ]
+   }
+  },
+  {
+   "id": "befehl-senat-roemer",
+   "army": "consular-army-of-217",
+   "on": {
+    "card": "befehl-senat",
+    "cast": "roemer"
+   },
+   "event": "hannibal-marches-to-cannae",
+   "place": {
+    "near": "cannae",
+    "east_km": -91.4,
+    "north_km": 18.8
+   },
+   "ground": "hills",
+   "doing": "wait",
+   "facts": [
+    "romans-ask-instructions"
+   ],
+   "assume": "Polybius gives no place for the army that waited; it stands near Luceria, out of reach of the plain of Cannae."
+  },
+  {
+   "id": "befehl-senat-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "befehl-senat",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-marches-to-cannae",
+   "place": {
+    "near": "cannae",
+    "east_km": -8.0,
+    "north_km": 0.0
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "hannibal-seizes-cannae"
+   ],
+   "assume": "The army stands beside the hill of Cannae; no source says on which side."
+  },
+  {
+   "id": "befehl-rede-legionen",
+   "army": "new-legions-of-216",
+   "on": {
+    "card": "befehl-rede",
+    "cast": "legionen"
+   },
+   "event": "consuls-join-the-army",
+   "place": {
+    "near": "cannae",
+    "east_km": -113.4,
+    "north_km": 5.8
+   },
+   "ground": "hills",
+   "doing": "halt",
+   "facts": [
+    "aemilius-nearly-double"
+   ],
+   "assume": "The place of the speech is not told; Polybius says only that all were together.",
+   "came": {
+    "how": "march",
+    "facts": [
+     "aemilius-nearly-double"
+    ],
+    "assume": "How long the march took is not told."
+   }
+  },
+  {
+   "id": "befehl-rede-aemilius-paullus",
+   "army": "aemilius-paullus",
+   "on": {
+    "card": "befehl-rede",
+    "cast": "aemilius-paullus"
+   },
+   "event": "consuls-join-the-army",
+   "place": {
+    "near": "cannae",
+    "east_km": -106.4,
+    "north_km": 25.8
+   },
+   "ground": "hills",
+   "doing": "halt",
+   "facts": [
+    "aemilius-nearly-double"
+   ],
+   "assume": "The place of the speech is not told; Polybius says only that all were together.",
+   "came": {
+    "how": "march",
+    "facts": [
+     "aemilius-nearly-double"
+    ],
+    "assume": "How long the march took is not told."
+   }
+  },
+  {
+   "id": "befehl-rede-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "befehl-rede",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-marches-to-cannae",
+   "place": {
+    "near": "cannae",
+    "east_km": -8.0,
+    "north_km": 0.0
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "hannibal-seizes-cannae"
+   ],
+   "assume": "The army stands beside the hill of Cannae; no source says on which side."
+  }
+ ],
+ "passing": [
+  {
+   "card": "winter-fabius",
+   "cast": "nachschub",
+   "why": "Men and supplies on the road to the army; they walk through the picture and stop nowhere."
+  },
+  {
+   "card": "winter-konsuln",
+   "cast": "sucher",
+   "why": "Foragers who go out and are caught; Livy names no place."
+  },
+  {
+   "card": "winter-konsuln",
+   "cast": "jaeger",
+   "why": "Roman horsemen who fall on the foragers; they come and go."
+  },
+  {
+   "card": "rom-gold",
+   "cast": "schiffe",
+   "why": "King Hiero's ships sail from Syracuse to Ostia within the beat and stand nowhere."
+  }
+ ],
+ "leaves": [
+  {
+   "army": "messengers-to-carthage",
+   "why": "They sailed to Carthage; this film does not go there."
+  },
+  {
+   "army": "minucius",
+   "why": "He is an officer of a legion now and is named, but no picture shows him."
+  },
+  {
+   "army": "new-legions-of-fabius",
+   "why": "They have become part of the army that watches Hannibal."
+  }
+ ]
+}

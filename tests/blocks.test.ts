@@ -52,11 +52,20 @@ test("Block plan: a second gives the same list whatever was asked before it; eve
   for (const t of [9, 0, 5.1]) planAt(s, plain, t);
   assert.deepEqual(planAt(s, plain, 3.3), first);
   assert.deepEqual(planAt(scene(...groups), plain, 3.3), first, "a scene loaded again");
-  // data/block-style.json: foot and Gauls 5 × 5, a legion 6 × 6, heavy horse 4 × 3.
-  assert.deepEqual(first.blocks.reduce<Record<string, number>>((n, b) => ({ ...n, [`${b.side} ${b.mark}`]: (n[`${b.side} ${b.mark}`] ?? 0) + 1 }), {}), { "carthage x": 25, "gauls x": 25, "rome x": 36, "carthage slash": 12 });
+  // data/block-style.json, `large`: foot, Gauls and a legion 3 × 3, heavy horse 3 × 2.
+  assert.deepEqual(first.blocks.reduce<Record<string, number>>((n, b) => ({ ...n, [`${b.side} ${b.mark}`]: (n[`${b.side} ${b.mark}`] ?? 0) + 1 }), {}), { "carthage x": 9, "gauls x": 9, "rome x": 9, "carthage slash": 6 });
   // Close up every block carries the whole mark; on the campaign map the parts of one mark cover the unit once (27 Dec 2026).
   assert.ok(first.blocks.every((b) => b.part.join() === "0,0,1,1"));
   assert.equal(new Set(planAt(s, { ...plain, map: true }, 3.3).blocks.slice(0, 25).map((b) => b.part.join())).size, 25);
+});
+
+test("Block plan: large blocks only where a scene is drawn as blocks throughout; with small men and on the campaign map a unit stays as it was", () => {
+  const one = file([group("a", "counter.foot", "carthage", stand(-1000, 0))]);
+  const count = (f: SceneFile, on = plain) => planAt(resolve(f, script, null), on, 3.3).blocks.filter((b) => b.side === "carthage").length;
+  assert.equal(count(one), 9);
+  assert.equal(count({ ...one, troops: [{ at: "0", look: "men" }] }), 25);
+  assert.equal(count({ ...one, troops: [{ at: "0", look: "blocks" }, { at: "zwei", look: "men" }] }), 25, "one that changes its look keeps its units");
+  assert.equal(count(one, { ...plain, map: true }), 25);
 });
 
 test("Block plan: units keep their size on the screen close up, and are smaller on wide pictures, without a jump", () => {
@@ -133,7 +142,7 @@ test("Block plan: a unit whose foe dies, or who meets a second one, turns and le
   ];
   const s = resolve(f, script, null);
   // The first unit alone, so that its foes' fading does not matter.
-  const m = motion(s, 1, 15, 25);
+  const m = motion(s, 1, 15, 9);
   assert.ok(m.step < 45 && m.turn < 6, JSON.stringify(m));
 });
 
@@ -389,8 +398,10 @@ function project(): string {
 
 test("Blocks in Chrome: the same second gives the same bytes twice and in two runs; what cannot be drawn is refused", { skip: !hasChrome() && "Chrome not found" }, async () => {
   const dir = project();
+  const it = JSON.parse(readFileSync(join(dir, "content", "scenes", "s.json"), "utf8")) as SceneFile;
+  writeFileSync(join(dir, "content", "scenes", "seite.json"), JSON.stringify({ ...it, groups: [...it.groups, group("g", "counter.foot", "rome", stand(-900, 0))], pages: [{ from: "eins +1", to: "zwei +4", on: [[-900, 0]], km: 0.8, groups: ["g"], why: "test" }] }));
   const still = (out: string, times: number[], name = "s", light?: string) => sceneStills(dir, name, times, { w: 640, h: 360 }, join(dir, out), light);
-  const [one, two, gold, face, no] = await Promise.all([still("one", [2, 7, 2]), still("two", [7, 2]), still("gold", [2], "s", "golden"), still("face", [2, 7, 2], "portraet"), still("no", [1], "schnee").then(() => "", (e: Error) => e.message)]);
+  const [one, two, gold, face, page, no] = await Promise.all([still("one", [2, 7, 2]), still("two", [7, 2]), still("gold", [2], "s", "golden"), still("face", [2, 7, 2], "portraet"), still("page", [0.5, 7, 0.5, 7], "seite"), still("no", [1], "schnee").then(() => "", (e: Error) => e.message)]);
   assert.equal(one[0], one[2]);
   assert.deepEqual([...one.slice(0, 2)].sort(), [...two].sort());
   assert.notEqual(one[0]!.split(" ")[1], one[1]!.split(" ")[1]);
@@ -399,6 +410,9 @@ test("Blocks in Chrome: the same second gives the same bytes twice and in two ru
   assert.match(one[0]!, /^s-blocks-2s000\.png /);
   assert.match(no, /blocks draw no snow yet/);
   assert.equal(face[0], face[2], "the portrait: the same second drawn twice");
+  assert.deepEqual(page.slice(0, 2), page.slice(2), "a page leaves nothing behind");
+  assert.equal(page[0]!.split(" ")[1], (await still("bare", [0.5]))[0]!.split(" ")[1], "before it opens nothing of it is seen");
+  assert.notEqual(page[1]!.split(" ")[1], one[1]!.split(" ")[1]);
 });
 
 test("Editor in Chrome: a unit is taken where it is drawn; a scene blocks cannot draw is listed with the reason", { skip: !hasChrome() && "Chrome not found" }, async () => {

@@ -7,7 +7,16 @@
     "to": "52"
   },
   "question": "Wer belagert hier wen?",
-  "events": [],
+  "events": [
+    "council-at-bibracte",
+    "cavalry-battle-before-alesia",
+    "alesia-shut-in",
+    "gaul-raises-an-army",
+    "mandubii-starve",
+    "last-battle-of-alesia",
+    "vercingetorix-surrenders",
+    "caesar-winters-at-bibracte"
+  ],
   "threads": [
     "wer-erzaehlt-das",
     "labienus",
@@ -37,9 +46,24 @@
       ]
     }
   ],
-  "gaps": [
-    "No facts yet. Main passages: Gallic War 7.63 to 7.90; Plutarch, Caesar 27",
-    "Writers disagree: Vercingetorix is handed over (Gallic War 7.89), or he rides out in his best armour, circles Caesar and sits down at his feet (Plutarch, Caesar 27)"
-  ],
-  "note": "Season 1, Gallien. Turning point: the last day: 60,000 Gauls attack the weak camp under the northern hill; Labienus holds, Caesar comes, known by the colour of his cloak. Main battle or decision: siege of Alesia; Vercingetorix surrenders. Shape, a first idea: siege. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet."
+  "gaps": [],
+  "note": "Season 1, Gallien. Turning point: the last day: 60,000 Gauls attack the weak camp under the northern hill; Labienus holds, Caesar comes, known by the colour of his cloak. Main battle or decision: siege of Alesia; Vercingetorix surrenders. Shape, a first idea: siege. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet.",
+  "seen": {
+    "outline": [
+      "alesia-on-mont-auxois",
+      "all-gaul-votes-at-bibracte",
+      "army-to-save-alesia",
+      "dio-vercingetorix-kneels",
+      "germans-break-the-gallic-cavalry",
+      "goldsworthy-most-peoples-give-in",
+      "last-attack-at-alesia",
+      "lilies-in-front-of-the-ditch",
+      "mandubii-between-the-lines",
+      "peoples-asked-for-men",
+      "plutarch-vercingetorix-rides-out",
+      "prisoners-after-alesia",
+      "two-rings-around-alesia",
+      "vercingetorix-is-handed-over"
+    ]
+  }
 }

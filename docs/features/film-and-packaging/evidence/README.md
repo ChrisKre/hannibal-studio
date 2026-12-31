@@ -15,6 +15,14 @@ Checked on 27 December 2026 from commit `f55e8af`, in the cloud container (4 cor
 
 **What this does not show:** a finished film. The only longer one is a minute of the Rhône half in 4K with sound, from 15 and 16 December, in the old look. The thumbnails and the cards were not drawn today. The public page was not opened, because this container may not reach it.
 
+## The pages of the book, looked at
+
+31 December 2026, cloud container, no graphics card. All eleven pages were drawn on parchment and six on black, over a trial scene on the Hannibal map; the words are for trying only and stand in no episode. The four ways were looked at as pictures halfway through. The two motifs were drawn on title, chapter card, black page and, for the laurel, the end screen. Not looked at: upright format, and a whole page in 4K.
+
+![Pages inside a scene](pages.jpg)
+
+![Left the thorns, right the laurel](motifs.jpg)
+
 ## The Rhône half through the one command
 
 `npm run master -- ueber-die-alpen --no-picture` on 30 December 2026, cloud container, about two minutes. The voice was made anew there with `npm run voice`. The picture was not drawn: the campaign map's heights are too large a download for the container.

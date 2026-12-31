@@ -6,7 +6,9 @@
  */
 import tempo from "../../data/battle-tempo.json" with { type: "json" };
 import { type Battle, type BattleStep, type BattleUnit, type Film, LENGTH, rides, type Runs, type Side, workOut } from "./battle.ts";
-import { H, pieceOf } from "./blocks.ts";
+import { shared, weighty } from "./block-moves.ts";
+import { H } from "./blocks.ts";
+import { pieceOf } from "./pieces.ts";
 import { type Pair, place, type Scene, timeOf } from "./model.ts";
 
 export interface Meet {
@@ -150,6 +152,20 @@ export function stepsOf(s: Scene, b: Battle, sooner: readonly number[] = [], fir
     return Math.min(e ? time(e.at) : Infinity, flees ? time(flees.at) : Infinity);
   };
   const meets = b.meet!.map((m, i) => ({ ...m, i, t: time(m.contact) })).sort((p, q) => p.t - q.t);
+  /** The usual losses. With weight a side's are reckoned as one sum and rounded once: a unit of nine blocks cannot lose one and a half. */
+  const usual = (id: string) => all.get(id)!.unit.blocks * (breaks(id) < Infinity ? LOSS.loser : LOSS.winner);
+  const sides = new Map<string, Map<string, number>>();
+  const lossOf = (id: string) => {
+    if (!weighty(s.file)) return Math.round(usual(id));
+    const side = (u: string) => s.file.groups.find((g) => g.id === all.get(u)!.unit.group)!.side!;
+    const mine = side(id);
+    let of = sides.get(mine);
+    if (!of) {
+      const ids = [...new Set(b.meet!.flatMap((m) => [...m.units, ...m.on]))].filter((u) => side(u) === mine && b.losses?.[u] === undefined && !own("lose", u));
+      sides.set(mine, (of = shared(new Map(ids.map((u) => [u, usual(u)])))));
+    }
+    return of.get(id) ?? Math.round(usual(id));
+  };
   const [counted, swayed] = [new Set<string>(), new Set<string>()];
   const round = (p: Pair): Pair => [Math.round(p[0]), Math.round(p[1])];
 
@@ -222,7 +238,7 @@ export function stepsOf(s: Scene, b: Battle, sooner: readonly number[] = [], fir
       if (counted.has(id) || own("lose", id)) continue;
       counted.add(id);
       const end = Math.min(until - 1, breaks(id), ...(breaks(id) < Infinity ? [] : [stop]));
-      let left = b.losses?.[id] ?? Math.round(all.get(id)!.unit.blocks * (breaks(id) < Infinity ? LOSS.loser : LOSS.winner));
+      let left = b.losses?.[id] ?? lossOf(id);
       const mine = horse && (both || m.units.includes(id));
       const spans = (mine ? touches : [[m.t, end] as Pair]).map(([p, q]): Pair => [p + (horse ? 1.4 : 3), Math.min(q, end - 1.5)]).filter(([p, q]) => q - p > 1);
       const bouts = spans.flatMap(([p, q]) => {

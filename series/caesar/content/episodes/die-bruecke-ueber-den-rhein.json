@@ -7,7 +7,12 @@
     "to": "55"
   },
   "question": "Wann ist ein Sieg ein Verbrechen?",
-  "events": [],
+  "events": [
+    "truce-breaks",
+    "massacre-of-the-usipetes",
+    "cato-accuses-caesar",
+    "first-rhine-bridge"
+  ],
   "threads": [
     "wer-erzaehlt-das"
   ],
@@ -19,8 +24,22 @@
   ],
   "pays_off": [],
   "gaps": [
-    "No facts yet. Main passages: Gallic War 4.1 to 4.19; Plutarch, Caesar 2, 22 and 23, Cato 51",
-    "Writers disagree: the Germans broke the truce first (Gallic War 4.11 to 4.13), or Caesar did (Cato in Plutarch, Caesar 22 and Cato 51; see Suetonius 24)"
+    "No facts yet from Plutarch, Caesar 2 and 23. The facts rest on Gallic War 4 and Plutarch, Caesar 22",
+    "Writers disagree: the Germans broke the truce first (800-riders-beat-5000), or it was broken on Caesar's side (cato-wants-caesar-handed-over, after Plutarch, Caesar 22). No facts yet from Cato 51 and Suetonius 24"
   ],
-  "note": "Season 1, Gallien. Turning point: the Germans' leaders come to talk; Caesar holds them and attacks their camp, with the families in it. Main battle or decision: the attack on the camp; the bridge in ten days; in Rome, Cato wants Caesar handed over to the Germans. Shape, a first idea: political-thriller. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet."
+  "note": "Season 1, Gallien. Turning point: the Germans' leaders come to talk; Caesar holds them and attacks their camp, with the families in it. Main battle or decision: the attack on the camp; the bridge in ten days; in Rome, Cato wants Caesar handed over to the Germans. Shape, a first idea: political-thriller. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet.",
+  "seen": {
+    "outline": [
+      "800-riders-beat-5000",
+      "caesar-430000-germans",
+      "caesar-hunts-women-and-children",
+      "cato-wants-caesar-handed-over",
+      "eighteen-days-beyond-the-rhine",
+      "german-leaders-held-in-the-camp",
+      "landmark-430000-vastly-exaggerated",
+      "landmark-bridge-near-neuwied",
+      "landmark-massacre-near-the-moselle",
+      "rhine-bridge-in-ten-days"
+    ]
+  }
 }

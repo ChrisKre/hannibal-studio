@@ -26,7 +26,11 @@ The scene files are unchanged. `counter.foot` is drawn as foot, as Gauls or as a
 
 **The mark** ([27 December](../../decisions.md)): close up a block that carries the mark carries it whole, drawn lighter so that the side's colour stays the strongest thing; on a campaign map one mark lies over the whole unit. **Battles** are worked out block by block in `src/scene/battle.ts` ([content](../scenes/formats.md#battles-block-by-block)); a fallen block lies flat and dark.
 
-**Tidy blocks** ([#551](https://github.com/ChrisKre/hannibal-studio/issues/551)). A block has one dark edge of its own, smoothed and equally wide everywhere (`blocks.edge` in `data/block-style.json`); the ink leaves blocks alone. The campaign map keeps its light rims, so that a green army shows on green land. In a battle with a `version`, blocks make room as the squares they are, corners and all; two of a unit change places instead of passing each other; a front bends in long curves. Units keep straight rows until their line is broken.
+**Few, large blocks close up** ([decision](../../decisions/2026-12-30-large-blocks.md)). A scene whose troops are blocks from beginning to end gets the `large` make of each kind (`pieces` in `data/block-style.json`, `src/scene/pieces.ts`): 9 blocks for foot, 6 for horse. `src/web/block-pieces.ts` draws them as cut pieces with an outline for each kind, a pale front and a sign in relief (`blocks.piece`). A battle of such a scene names 9 `blocks` and 3 `files` for a usual unit; losses count in these blocks. The campaign map, a scene with small men or a living mass in any second, and the numbers of its battles stay as they were. In the editor such a scene looked at as blocks shows its many blocks as small cut pieces.
+
+![Large blocks in the fight at the Rhône, drawn from a copy of the scene](evidence/large-blocks.jpg)
+
+**Tidy blocks** ([#551](https://github.com/ChrisKre/hannibal-studio/issues/551)). On the campaign map and beside small men a block has one dark edge of its own, smoothed and equally wide everywhere (`blocks.edge` in `data/block-style.json`); the ink leaves blocks alone. The campaign map keeps its light rims, so that a green army shows on green land. In a battle with a `version`, blocks make room as the squares they are, corners and all; two of a unit change places instead of passing each other; a front bends in long curves. Units keep straight rows until their line is broken.
 
 **Which blocks carry the sign.** In close pictures the front row alone, which also shows where a unit looks; in a marching column every block; who runs away carries none. Loose units have no rows and keep it on every block. The plan says how much of its sign a block shows (`front` of a `Block`), so it comes and goes softly when blocks change rows or a column forms.
 
@@ -93,11 +97,13 @@ One part of the picture, one file in `src/web/`, so that work on the land and wo
 |---|---|
 | `blocks.ts` | The troops: blocks, boats, portraits, banners. Also the camera, and the order in which one picture comes together |
 | `troops.ts` | The looks `mass` and `men` |
+| `block-pieces.ts` | Blocks close up, as cut pieces |
 | `block-land.ts` | Land and water, and what is coloured on them: realms, the ground of towns, trails, trodden ground, the soil of camps |
 | `block-woods.ts` | Trees, close up and on the campaign map |
 | `block-effects.ts` | The pieces of camps, wagons and small towns; flames, smoke, dust |
 | `block-light.ts` | Sun, sky and shadows by the hour and the weather, the shade of clouds, the lamps that fires are |
 | `block-weather.ts` | Rain, snow and mist in the air |
+| `block-page.ts` | The page for what is not really happening, and who stands on it |
 | `block-finish.ts` | Hollows, ink and the colour mood over the finished picture |
 | `block-material.ts` | What all of them draw with: noise, soft light, the ink's normals. A change here changes everything |
 | `block-shapes.ts` | Shapes and marks |

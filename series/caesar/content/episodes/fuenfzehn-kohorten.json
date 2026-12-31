@@ -7,12 +7,34 @@
     "to": "54"
   },
   "question": "Glaubt man dem Feind, der einen warnt?",
-  "events": [],
+  "events": [
+    "council-at-samarobriva",
+    "tasgetius-murdered",
+    "sabinus-and-cotta-die",
+    "siege-of-ciceros-camp",
+    "caesar-saves-cicero"
+  ],
   "threads": [],
   "sets_up": [],
   "pays_off": [],
   "gaps": [
-    "No facts yet. Main passages: Gallic War 5.24 to 5.58; Plutarch, Caesar 24"
+    "No facts yet from Plutarch, Caesar 24. The facts rest on Gallic War 5"
   ],
-  "note": "Season 1, Gallien. Turning point: at midnight Cotta gives in: they will leave the camp as Ambiorix advises. Main battle or decision: the ambush, in which a legion and a half is lost; then the siege of Quintus Cicero's camp. Shape, a first idea: trap. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet."
+  "note": "Season 1, Gallien. Turning point: at midnight Cotta gives in: they will leave the camp as Ambiorix advises. Main battle or decision: the ambush, in which a legion and a half is lost; then the siege of Quintus Cicero's camp. Shape, a first idea: trap. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet.",
+  "seen": {
+    "outline": [
+      "ambiorix-offers-safe-passage",
+      "ambush-in-the-valley",
+      "caesar-relieves-cicero",
+      "cicero-besieged-by-the-nervii",
+      "goldsworthy-atuatuca-place-unknown",
+      "greek-letter-on-a-spear",
+      "landmark-samarobriva-is-amiens",
+      "legions-spread-out-for-the-winter",
+      "sabinus-and-cotta-quarrel",
+      "slave-carries-the-letter",
+      "tasgetius-is-killed",
+      "the-last-night-in-the-camp"
+    ]
+  }
 }

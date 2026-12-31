@@ -55,16 +55,19 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - **Every new or changed storyboard says where each army stops on the wide map, and the next film takes it over there.** The owner sees a map of all stops. [30 Dec](decisions/2026-12-30-where-every-army-stops.md)
 - **Nobody walks on or through a river:** boats, rafts or swimming that is drawn. Troops move slowly. [29 Dec][29y]
 - **There is one look, the block style:** a dark, serious 3D ground seen from high above, without a tilted camera, finished with thin ink lines and soft depth. Rules and numbers: [style guide](style.md), `data/block-style.json`. [26 Dec][26b] [26 Dec][26h] [25 Dec][25b]
+- **One exception to the camera: a battle map may open along a line and show the land from the side in the gap,** first in Caesar episode 1. **At Ilipa the field is a sundial,** and the light follows the hour there, noon included. [31 Dec](decisions/2026-12-31-the-land-may-be-cut-open.md)
 - **The series of data-driven map explainers has no fixed look:** the video idea comes first, then its map, from the [six styles tried](design/map-styles.md) or a new one. The block style is Hannibal's. [30 Dec][30b]
 - **The episode on place names is told with road signs at night:** a dark country in which each place in -ow or -itz glows as a yellow place sign. [30 Dec][30c]
 - **Every picture of a war series is drawn with the film's own code, storyboards too,** never with a sketch tool of its own. **The series sets how its troops look,** small men for Hannibal and Caesar; a scene changes that only to try something out. [30 Dec](decisions/2026-12-30-one-code-for-every-picture.md)
 - Pages about looks that are out are deleted, the page of old elements too. [26 Dec][26e] [30 Dec](decisions/2026-12-30-everything-legacy-goes.md)
 - **One empire has one colour everywhere:** Carthage dark green, Rome red, Saguntum violet. [8 Dec][8j] [26 Dec][26b]
+- **Close up, troops shown as blocks are few and large,** 9 to a unit of foot, each kind with an outline of its own and a pale slope at its front. The campaign map and films with small men are not touched. [30 Dec](decisions/2026-12-30-large-blocks.md)
 - A block means troops, a round piece means one person, a portrait square means a main character. Hannibal rides with eight small guards, four on wide maps; the guard is a guess and marked as one. There are no standards, but for the commander's banner on the campaign map. [26 Dec][26b] [27 Dec][27b] [29 Dec][29a]
 - The light follows the hour that the story names; without a source for the hour it is marked as a guess. [7 Dec][7f]
 - **The book style covers everything that tells:** signs, date, chapter and caption. Its headings are easy to read and in dark ink, because red belongs to Rome. Names on the map stay in Cinzel. The other sign styles stay available. [30 Dec][30look] [7 Dec][7f]
 - **The low sun, its dark nights and its weather are the light of every war series from now on,** Hannibal and Caesar, without a setting: [style guide](style.md#light). [30 Dec](decisions/2026-12-30-low-sun-is-the-default.md)
 - **The target look of every war series is the low sun:** warm light on the fight, long shadows, dark land around it, on a richer ground, river, smoke and fire ([picture](style.md#the-target)). The workshops work towards it. [30 Dec][30target]
+- **What is only planned, feared, remembered or told is shown on a page:** the land there turns into the parchment of the scorched chronicle, and the figures on it keep the colour of their side. [30 Dec](decisions/2026-12-30-a-page-for-what-does-not-happen.md)
 - **Light is worked on first,** then terrain and trees, water, the signs and cards, fire and fog, cities and camps: every colour is judged in the light. [30 Dec][30look]
 
 ## The campaign map
@@ -106,6 +109,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Horse rides off and strikes again, except where a source says that it stayed, as at Cannae. [28 Dec][28f]
 - What a unit has lost it lacks in its next fight. Tiredness is not shown. [28 Dec][28f]
 - A fallen block tips over and lies there, dark, until the scene ends. [27 Dec][27c]
+- **Shown as blocks from beginning to end, troops move with weight,** each kind its own way; a side's usual losses are rounded once. The order alone still says who wins and who falls. [30 Dec](decisions/2026-12-30-blocks-have-weight.md)
 - In close pictures the front row of a unit carries its sign, in a marching column every block. [28 Dec][28i]
 - A position is raised ground: troops stand on ramparts and walls as on a hill. An unbroken wall is stormed only with ladders, a ram or a tower that a source names. [28 Dec][28a]
 - Shields and weapons show only in the front rank and only close up. A formation needs a source for that army: tight lines at the Rhône and Cannae, a tight group with shields in front at the gate of New Carthage in 209 BC. [27 Dec][27c] [28 Dec][28d]
@@ -138,6 +142,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Music is free music for now, with the credit in the description. Sound starts sparse. [15 Dec][15c]
 - Subtitles are a German file beside the video, not in the picture. [15 Dec][15c]
 - **Every card that fills the picture is a page of one book, the scorched chronicle:** burnt parchment with ink, spears, thorns and battered shields; black pages with gold only for nights, deaths and the fall of a city. Every episode opens with its title card. [30 Dec](decisions/2026-12-30-scorched-chronicle.md)
+- **Each series has its own motif in that book:** Hannibal is revenge (burnt, glowing edges, thorns), Caesar ambition (pages soaked in red, flaked gold, laurel; purple instead of black). A new series picks its own. [31 Dec](decisions/2026-12-31-a-motif-for-each-series.md)
 - Films aim at 4K with 30 pictures a second. [7 Dec][7g]
 - **The same files give the same film** on the same setup. A picture follows from the scene file and its second; only a fight may be worked out from its first second. Films may be drawn with the graphics card (`--card`); a pixel may then differ now and then by one step of 255. [28 Dec][28c] [26 Dec][26g] [27 Dec][27b] [5 Dec][5c]
 - Each video's public sources page lives on GitHub Pages, in a repository of its own. [15 Dec][15d]

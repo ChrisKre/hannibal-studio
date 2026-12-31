@@ -7,7 +7,7 @@ import { Color } from "three";
 import style from "../../data/block-style.json" with { type: "json" };
 import { type BlockGround, held, TILT } from "../scene/block-ground.ts";
 import { cityScene } from "../kits/cities/index.ts";
-import { clearings, H, sideOf, signsOnMen, type Plan, planAt, sizeAt } from "../scene/blocks.ts";
+import { cameraAt, clearings, H, sideOf, signsOnMen, type Plan, planAt, sizeAt } from "../scene/blocks.ts";
 import { between, borderBlocks, citiesOf, citySides, type CityStand, cityStates, landUnder, MAP, type Realms, type RealmsInput, realmsOf, stateOf, type Then, thenKey, townParts, townsBetween, townsOf, type TownStand } from "../scene/block-map.ts";
 import type { Projection } from "../geo/projection.ts";
 import type { Stage } from "./ground.ts";
@@ -16,6 +16,8 @@ import { burnAt } from "../kits/fire/index.ts";
 import type { Moment, Scene, View } from "../scene/model.ts";
 import { BlockRenderer } from "./blocks.ts";
 import { drawKits } from "../kits/draw.ts";
+import type { PageNow } from "../kits/pages/index.ts";
+import type { PageShown } from "./block-page.ts";
 import { credit } from "./ground.ts";
 import { look, SIGN_FONTS } from "../kits/signs/look.ts";
 import { strip } from "../kits/signs/told.ts";
@@ -194,7 +196,10 @@ export class BlockView {
       if (key !== this.planted) this.r.plant(clear);
       this.planted = key;
     }
-    const plan = planAt(scene, this.r.on, m.t, view, m);
+    // Whoever is on a page is drawn alone, and on the land only as far as the page has not taken him yet.
+    const onLand = m.marks.some((q) => q.page) ? { ...m, marks: m.marks.flatMap((q) => (!q.page ? [q] : q.page.land > 0.001 ? [{ ...q, alpha: q.alpha * q.page.land }] : [])) } : m;
+    const plan = planAt(scene, this.r.on, m.t, view, onLand);
+    const page = this.page(scene, m, view, w, h, u);
     const realms = this.realms(m);
     let cities: CityStand[] = [];
     let towns: TownStand[] = [];
@@ -216,7 +221,7 @@ export class BlockView {
       const up = m.realms?.alpha ?? 0;
       if (realms && up > 0.02) plan.blocks.push(...borderBlocks(realms, this.r.on, view, sideOf).map((b) => ({ ...b, H: b.H * up })));
     }
-    this.r.draw(plan, w, h, { ss: this.ss, cities, clear: towns.map((t) => [t.x, t.y, 0.62 * t.wide * t.shown]) });
+    this.r.draw(plan, w, h, { ss: this.ss, page, cities, clear: towns.map((t) => [t.x, t.y, 0.62 * t.wide * t.shown]) });
     this.townsShown = towns;
     this.armies = plan.armies;
     ctx.save();
@@ -254,6 +259,20 @@ export class BlockView {
     }) }));
     ctx.restore();
     credit(ctx, u);
+  }
+
+  /** The page that is open, where it lies on this picture, and who is on it. */
+  private page(scene: Scene, m: Moment, view: View, w: number, h: number, u: number): { plan: Plan; shown: PageShown } | null {
+    const now = (m.effects.pages as PageNow[])[0];
+    if (!now) return null;
+    this.r.aim(view, w, h);
+    const [x, y] = now.line[0]!;
+    const drawnFor = cameraAt(scene, now.drawn).mpu;
+    const none = Object.fromEntries(Object.keys(m.effects).map((k) => [k, []])) as Moment["effects"];
+    return {
+      plan: planAt(scene, this.r.on, m.t, view, { ...m, leaders: [], effects: none, marks: m.marks.filter((q) => q.page) }, "marks"),
+      shown: { at: this.px([x, y]), line: now.line.map((p) => this.px(p)), r: (now.r / view.mpu) * u, unit: (drawnFor / view.mpu) * u, open: now.open, seed: [Math.abs(x / 97) % 900, Math.abs(y / 89) % 900] },
+    };
   }
 
   /** The box of men on the picture who stand between two corners of the ground, for a sign to keep clear of. */

@@ -46,7 +46,8 @@ Only the picture of the close ground and the [four lights](#light) show today's 
 | Trees | Fuller, leafy crowns |
 | Walls | Courses of stone |
 | Fire and smoke | Soft and glowing, no lumps with an outline |
-| Blocks, marks, sizes, colours, camera, dark mood | Unchanged |
+| Blocks | Close up cut pieces with bright edges and a sign in relief ([the pieces](#the-pieces)) |
+| Marks, colours, camera, dark mood | Unchanged |
 
 ![Mountains: snow, rock and grass on the measured heights](style/mountains.jpg)
 ![Fire and smoke: Saguntum falls](style/fire.jpg)
@@ -85,24 +86,24 @@ The camps are the owner's pick of 26 December. Their plan, size and number of te
 
 ### The pieces
 
-Size, spacing, mark and movement tell the kinds of troops apart. The pieces are listed in `src/scene/block-elements.ts`; those not built yet are shown on the Episode pages at the end of Visual elements, each with test pictures and room for comments.
+Outline, size, spacing, mark and movement tell the kinds of troops apart. **Few, large blocks: decided** (owner, 30 December 2026, [decision](decisions/2026-12-30-large-blocks.md)); the sizes are proposals. The table holds for close pictures drawn as blocks; the campaign map and films with small men keep the first, smaller numbers, which stand beside them in `data/block-style.json`. The pieces are listed in `src/scene/block-elements.ts`; those not built yet are shown on the Episode pages at the end of Visual elements, each with test pictures and room for comments.
 
-| Piece | Blocks | Block size | Mark | Moves |
-|---|---|---|---|---|
-| Foot | 5 × 5, closed | 14 × 14, 13 high | Crossed diagonals | Slowly, in line, pushes |
-| Light troops | 4 × 3, loose | 10 × 10, 8.5 high | A dart | Out in front, throw, fall back |
-| Balearic slingers | 4 × 3, loose | 10 × 10, 8.5 high | A stone | As light troops |
-| Heavy horse | 4 × 3, closed | 24 × 13, 15 high | One diagonal | Fast, in a mass, round the flank |
-| Numidian horse | 4 × 3, loose | 18 × 9, 11 high | One diagonal on each block | Circle, throw, turn away |
-| Elephants | 2 × 2 | 31 × 24, 27 high | Tusks | Heavily, push others aside |
-| Baggage | 2 × 7, a long line | 13 × 9.5, 9 high | Cords | Cannot fight |
-| Legion | 9 groups of 4 with gaps | 12 × 12, 12 high | Crossed diagonals on every block | In groups; the gaps close in the fight |
-| Gauls | 5 × 5, closed | As foot, heights vary a little | Crossed diagonals | As foot (the heights are a drawing choice, not a fact) |
-| Guard | 8, or 4 on wide maps | 9 × 9, 10.5 high | None; gold rim | Rides round Hannibal, opens for a messenger |
-| One person | 1 round piece | | A sign (messenger, scout, standard bearer, guide) or a letter for a named person | Alone |
-| Main character | 1 portrait square, about three blocks wide | | The face from the character sheet, before the side's colour, in a gold frame; on the campaign map closer and lighter, so that it reads at 20 pixels (`data/portraits/`) | With his guard |
+| Piece | Blocks | Block size | Outline | Mark | Moves |
+|---|---|---|---|---|---|
+| Foot | 3 × 3, closed | 25 × 25, 18 high | Square | Crossed diagonals | Slowly, in line, pushes |
+| Light troops | 3 × 2, loose | 17 × 17, 12 high | Narrow at the front | A dart | Out in front, throw, fall back |
+| Balearic slingers | 3 × 2, loose | 17 × 17, 12 high | Eight corners | A stone | As light troops |
+| Heavy horse | 3 × 2, closed | 41 × 23, 21 high | Pointed at the front | One diagonal | Fast, in a mass, round the flank |
+| Numidian horse | 3 × 2, loose | 33 × 15, 16 high | A narrow leaf | One diagonal on each block | Circle, throw, turn away |
+| Elephants | 2 × 2 | 46 × 35, 32 high | A rounded back | Tusks | Heavily, push others aside |
+| Baggage | 2 × 7, a long line | 18 × 13, 12 high | A box | Cords | Cannot fight |
+| Legion | 3 × 3 like a chessboard | 25 × 25, 18 high | Square | Crossed diagonals on every block | In groups; the gaps close in the fight |
+| Gauls | 3 × 3, closed | As foot, heights vary a little | Square | Crossed diagonals | As foot (the heights are a drawing choice, not a fact) |
+| Guard | 8, or 4 on wide maps | 9 × 9, 10.5 high | Square | None; gold rim | Rides round Hannibal, opens for a messenger |
+| One person | 1 round piece | | Round | A sign (messenger, scout, standard bearer, guide) or a letter for a named person | Alone |
+| Main character | 1 portrait square, 45 wide | | Square | The face from the character sheet, before the side's colour, in a gold frame; on the campaign map closer and lighter, so that it reads at 20 pixels (`data/portraits/`) | With his guard |
 
-How many blocks each has is for close views; on the campaign map the number of blocks will follow the number of men. Sizes count only against each other: proposals, kept in `data/block-style.json`. Archers stay out until a video needs them and a source is found ([#421](https://github.com/ChrisKre/hannibal-studio/issues/421)). Roman horse and light troops use the same shapes in red.
+On the campaign map the number of blocks follows the number of men. Sizes count only against each other. A pale slope at the front of the front row shows which way a unit looks. Archers stay out until a video needs them and a source is found ([#421](https://github.com/ChrisKre/hannibal-studio/issues/421)). Roman horse and light troops use the same shapes in red.
 
 ![Foot, heavy horse, Numidian horse, elephants, baggage; light troops, slingers, a legion, Gauls, Hannibal with his guard](style/troops.jpg)
 
@@ -166,6 +167,21 @@ Decided: there is a **ladder of four lights**, and a scene's time track picks th
 **The sides keep their colours in every light:** men, border blocks and cities stand in whiter light than the land, because a yellow sun turns blue grey.
 
 The numbers are in `data/block-style.json`, under `lights` and `air`, once for all series. The kit for sketches takes the sun from there too, but has no shade of clouds, no weather and no lamps.
+
+## What is not really happening
+
+**A plan, a fear, a memory, a doubtful or a rival story and men who are missing stand on a page:** the land turns into scorched parchment, woods and towns into ink, and the figures on it keep the colour of their side ([decided](decisions/2026-12-30-a-page-for-what-does-not-happen.md); [how](features/effects/README.md#a-page)).
+
+![Hannibal fears a landing in Africa: a page lies round Carthage](features/effects/evidence/page.jpg)
+
+| Sign | Says |
+|---|---|
+| A page on the map | This is not happening now. The real land stays visible round it |
+| A dark veil with words | Somebody thinks this. It may stand beside a page: the thought in words, the fear as a picture |
+| A card | The film speaks to the viewer. It fills the picture |
+| A dashed line | A way somebody means to go. It needs no page |
+
+**Rules:** one page at a time; never over a whole battle; real land on at least three sides; no frame and no heading; the voice says whose plan or memory it is.
 
 ## Lettering
 
