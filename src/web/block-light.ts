@@ -77,6 +77,8 @@ export class Light {
     }
   }
 
+  /** How far close ground is on its way to the campaign map's light, 0 to 1 (src/scene/country.ts). */
+  towards = 0;
   /** Two rungs mixed, night over them, then the weather. */
   set(light: Plan["light"], air: Plan["air"]): Hour {
     const { sun, sky } = this;
@@ -84,11 +86,12 @@ export class Light {
     const m3 = (k: "dir" | "sun" | "sky" | "earth" | "tint") => a[k].map((q, i) => mix(mix(q, b[k][i]!, light.mix), n[k][i]!, light.night)) as Three;
     const dir = new T.Vector3(...m3("dir")).normalize();
     const high = this.map || this.fill > 1;
-    if (high) dir.setY(dir.y + HIGH.sun_up).normalize();
+    const up = high ? 1 : this.towards;
+    if (up > 0) dir.setY(dir.y + HIGH.sun_up * up).normalize();
     const { cloud, flash } = air;
     const grey = (c: Three, least = 0) => ((l) => c.map((v) => mix(v, l, Math.max(least, cloud * CLOSED.grey))) as Three)((c[0] + c[1] + c[2]) / 3);
     const s = grey(m3("sun")).map((v, i) => v * (1 - cloud * (1 - CLOSED.sun)) + flash * CLOSED.flash[i]!) as Three;
-    const k = grey(m3("sky"), high ? HIGH.grey : 0).map((v, i) => v * (1 + cloud * (CLOSED.sky - 1)) + 0.12 * flash * CLOSED.flash[i]!) as Three;
+    const k = grey(m3("sky"), up * HIGH.grey).map((v, i) => v * (1 + cloud * (CLOSED.sky - 1)) + 0.12 * flash * CLOSED.flash[i]!) as Three;
     sun.color.setRGB(...s);
     sky.color.setRGB(...k);
     sky.groundColor.setRGB(...m3("earth"));
@@ -107,10 +110,10 @@ export class Light {
     const g = Math.max(0, Math.log2((SHADE.size * wide) / (this.map ? 64000 : 1000)));
     const one = (this.map ? 64000 : 1000) * 2 ** Math.floor(g);
     AIR.airP.value.set(one, 2 * one, g % 1, -SHADE.drift * t);
-    AIR.airF.value.set(w, h, this.map ? SHADE.map_middle : 1, 0);
+    AIR.airF.value.set(w, h, this.map ? SHADE.map_middle : mix(1, SHADE.map_middle, this.towards), 0);
     // Under a closed sky there is no bright patch and no dark one: the light itself is weak already.
     const even = air.cloud;
-    const [q, r] = [this.map ? SHADE.map_sun : SHADE.sun, (this.map ? SHADE.map_sky : SHADE.sky) as number[]];
+    const [q, r] = [mix(SHADE.sun, SHADE.map_sun, this.map ? 1 : this.towards), SHADE.sky.map((v, i) => mix(v, SHADE.map_sky[i]!, this.map ? 1 : this.towards))];
     AIR.airS.value.set(mix(q, 1, even), ...(r.map((v) => mix(v, 1, 0.75 * even)) as Three));
     AIR.airW.value = air.lies;
   }

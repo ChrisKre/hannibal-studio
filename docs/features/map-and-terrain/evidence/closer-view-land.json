@@ -1,0 +1,85 @@
+{
+  "places": {
+    "village": [
+      -1000,
+      -17250
+    ]
+  },
+  "land": {
+    "assume": "The woods, the plan of the camps and every house are drawn, not handed down (#976).",
+    "tracks": [
+      {
+        "points": [
+          [
+            -24000,
+            -16800
+          ],
+          "track-west",
+          "track-bend",
+          "near-camp"
+        ],
+        "assume": "Guess of the studio for the reference piece (#976): no source says where."
+      },
+      {
+        "points": [
+          "near-camp",
+          [
+            -10400,
+            -12300
+          ],
+          "track-bank",
+          [
+            -7560,
+            -13830
+          ]
+        ],
+        "assume": "Guess of the studio for the reference piece (#976): no source says where."
+      },
+      {
+        "points": [
+          "volcae-camp",
+          [
+            -5300,
+            -13900
+          ],
+          "volcae-track"
+        ],
+        "assume": "Guess of the studio for the reference piece (#976): no source says where."
+      },
+      {
+        "points": [
+          "volcae-camp",
+          [
+            -3300,
+            -14800
+          ],
+          "village",
+          [
+            2500,
+            -18900
+          ],
+          [
+            9000,
+            -20300
+          ]
+        ],
+        "assume": "Guess of the studio for the reference piece (#976): no source says where."
+      }
+    ],
+    "villages": [
+      {
+        "at": "village",
+        "assume": "Guess of the studio for the reference piece (#976): no source says where."
+      }
+    ],
+    "open": [
+      {
+        "at": [
+          -6080,
+          -12960
+        ],
+        "r": 2600
+      }
+    ]
+  }
+}
