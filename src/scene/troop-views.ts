@@ -103,8 +103,9 @@ export function bannerClose(s: Scene, g: Group, n: Mark, h: number, deep: number
   const side = mix(small, big, large);
   // Who grows is planted from the beginning where his large cloth has room, so his pole does not wander.
   const room = g.leader.keys?.some((k) => k.show === "large") ? big : small;
-  // Behind a line it stands clear of the troops beside its unit, for the cloth flies over them.
-  const back = 0.5 * deep + (s.file.lines?.some((l) => l.groups.includes(g.id)) ? 1.2 : 0.35) * room;
+  // Behind a line it stands clear of the troops beside its unit. The cloth flies to the east: who looks there has it over his own men, and needs more room.
+  const clear = s.file.lines?.some((l) => l.groups.includes(g.id)) ? VIEWS.banner_clear[0]! + VIEWS.banner_clear[1]! * Math.max(0, Math.cos(h)) : 0.35;
+  const back = 0.5 * deep + clear * room;
   const [x, y] = g.leader.place ? place(s.route, g.leader.place, s.named) : [n.x - Math.cos(h) * back, n.y + Math.sin(h) * back];
   return { of: `${n.group}/${n.index}`, person: g.leader.person, name: COMMANDERS[g.leader.person]!.name, number: "", x, y, z: bannerFoot(on, x, y, side), side, alpha, large, go: 0 };
 }

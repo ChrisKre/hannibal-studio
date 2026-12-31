@@ -27,12 +27,13 @@ The banner of the commander is large on the far view, smaller close up, and stan
 | `sizes-phone.jpg` | The commander at 24 km in four sizes, each as large as on a phone: today, 1.5 times, twice, 2.5 times |
 | `commander-named.mp4` | He grows to twice his size when he is named |
 | `named-5km-before.jpg`, `named-5km.jpg` | The same at 5 km |
+| `plan-24km.jpg` | At twice his size beside the two fronts, with Hanno's planned way (#976) |
 | `hanno-arrives-5km.jpg` | Hanno behind the Volcae, with his name |
 | `standoff-50km-blocks.jpg`, `bank-15km.jpg`, `slope-15km.jpg` | First pass: at 50 km, at the river's edge, on the steepest ground near there |
 | `far-400km-today.jpg`, `far-400km-trial.jpg` | The ground round the army on the far view, today and on trial |
 | `turning-before.jpg`, `turning-after.jpg` | The finished scene `rhone-am-fluss` at 291 s, before and after the repair: its three units at the bank stand up to three degrees otherwise |
 
-The pictures `fronts-*`, `chain-15km.jpg` and `camp-9km.jpg` are drawn with this branch and [PR 985](https://github.com/ChrisKre/hannibal-studio/pull/985) together, which brings the brighter light, the camp of 800 m and the wood behind it. The clip and `way-down.jpg` are drawn without PR 985, only with its size of the camp. Until it is merged this branch alone draws the camps larger on wide pictures.
+The pictures `fronts-*`, `chain-15km.jpg` and `camp-9km.jpg` and those of the commander are drawn on the land of [PR 985](https://github.com/ChrisKre/hannibal-studio/pull/985). The clip `blocks-to-men.mp4` and `way-down.jpg` are older and lack its light and wood.
 
 ## Who stands where
 
@@ -51,7 +52,7 @@ Blocks keep their size in the picture, so on the way down a unit covers less and
 
 ## The commander, larger when he is named
 
-He stands there small from the beginning. A key `{ "at": …, "show": "large", "seconds": 2.5 }` of his `leader` lets him grow, from a tenth of the picture's height to a fifth (`banner_large` in `data/block-style.json`). His pole is planted from the first second where the large cloth has room, so it does not wander. At a phone's size his face is a face from twice the size on. **The size is not decided.** Hanno has no portrait, so his cloth shows a letter; the places of his units are those of the fight in [#975](https://github.com/ChrisKre/hannibal-studio/issues/975).
+He stands there small from the beginning. A key `{ "at": …, "show": "large", "seconds": 2.5 }` of his `leader` lets him grow, from a tenth of the picture's height to a fifth (`banner_large` in `data/block-style.json`). His pole is planted from the first second where the large cloth has room, so it does not wander. It stands to the left of the front and hides no unit (`banner_clear`). Hanno's planned way starts at the northern horsemen and passes between the cloth and the river. At a phone's size his face is a face from twice the size on. **The size is not decided.** Hanno has no portrait, so his cloth shows a letter; the places of his units are those of the fight in [#975](https://github.com/ChrisKre/hannibal-studio/issues/975).
 
 ## What it showed
 
