@@ -1,14 +1,14 @@
 /**
- * node film.ts plates DIR far|near|bare [FROM TO] [--at 1,2]: the pictures of one map, one PNG per frame; bare is far without armies, for the page. LINES=1 only reckons anew where the river lies on them.
- * node film.ts mix DIR OUT.mp4 cloud|cover|page | node film.ts mix DIR OUT_DIR cloud|cover|page --at 1,2.5: both maps joined by mix.ts.
+ * node film.ts plates DIR far|near|bare|wide|spot [FROM TO] [--at 1,2]: the pictures of one map, one PNG per frame; bare is far without armies, for the page. LINES=1 only reckons anew where the river lies on them.
+ * node film.ts mix DIR OUT.mp4 cloud|cover|page|grow|back | node film.ts mix DIR OUT_DIR cloud|cover|page|grow|back --at 1,2.5: both maps joined by mix.ts.
  */
 import { spawn } from "node:child_process"; import { mkdirSync, writeFileSync } from "node:fs"; import { createServer } from "node:http"; import { createRequire } from "node:module"; import { join, resolve } from "node:path";
 import { chromePath, CHROME_FLAGS, serveSite } from "../../../src/map/stills.ts"; import { FPS, H, SECONDS, W } from "./path.ts";
 const { chromium } = createRequire(import.meta.url)("/opt/node22/lib/node_modules/playwright"), ROOT = new URL("../../../", import.meta.url).pathname;
 const args = process.argv.slice(2), i = args.indexOf("--at"), at = i < 0 ? null : args.splice(i, 2)[1]!.split(",").map(Number), [what, dir, a, b, c] = args as string[], N = FPS * SECONDS;
-const dirs = { web: "src/web", scene: "src/scene", kits: "src/kits", voice: "src/voice", geo: "src/map", stages: "data/cache/map", data: "data", content: "content", three: "node_modules/three", portraits: "data/portraits", lab: "scratch/lab/dive" };
+const dirs = { web: "src/web", scene: "src/scene", kits: "src/kits", voice: "src/voice", geo: "src/map", stages: "data/cache/map", data: "data", content: "content", three: "node_modules/three", portraits: "data/portraits", lab: "scratch/lab/dive", land: "docs/features/map-and-terrain/evidence" };
 const { sceneSite } = await import("../../../src/scene/command.ts"), own = sceneSite(ROOT, "/lab/x.ts");
-const site: any = { ...own, dirs: { ...Object.fromEntries(Object.entries(dirs).map(([k, v]) => [k, join(ROOT, v)])), ...own.dirs, plates: resolve(dir!) }, entry: what === "plates" ? "/lab/plates.ts" : "/lab/mix.ts" };
+const site: any = { ...own, dirs: { ...Object.fromEntries(Object.entries(dirs).map(([k, v]) => [k, join(ROOT, v)])), ...own.dirs, plates: resolve(dir!) }, entry: what === "plates" ? "/lab/plates.ts" : /grow|back/.test(b!) ? "/lab/grow.ts" : "/lab/mix.ts" };
 const srv = createServer((q, r) => { if (q.method === "POST") { q.on("data", (d) => console.error(String(d))); r.end(); } else serveSite(site, q, r); }).listen(0, "127.0.0.1"); await new Promise((r) => srv.once("listening", r));
 const browsers: any[] = [];
 const open = async (query: string) => { const x = await chromium.launch({ executablePath: chromePath(), args: CHROME_FLAGS.filter((f) => !f.startsWith("--headless")) }); browsers.push(x); const p = await x.newPage({ viewport: { width: W, height: H } }); p.setDefaultTimeout(600000); p.on("pageerror", (e: Error) => console.error(String(e.stack))); p.on("response", (r: any) => r.status() >= 400 && console.error(r.status(), r.url())); p.on("console", (m: any) => m.type() === "error" && console.error(m.text())); await p.goto(`http://127.0.0.1:${(srv.address() as any).port}/?${query}`); await p.waitForFunction(() => (window as any).draw); return p; };
