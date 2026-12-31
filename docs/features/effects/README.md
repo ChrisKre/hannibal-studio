@@ -18,6 +18,7 @@ An effect follows from its second and a few numbers (where, when, how strong) al
 | Fire with smoke | group, element `blaze` | The same, with smoke that rises and drifts east |
 | Burning camp | a `fire` or `blaze` that stands in a `camp` | The camp's tents burn and char |
 | Smoke signal | `smoke` | A column that keeps its height on the picture and thins at the end |
+| White water, **a trial** ([#976](https://github.com/ChrisKre/hannibal-studio/issues/976), not judged by the owner) | nothing to write: every `boat` under way in a scene with `views: "trial"` | A foam trail straight behind the stern, about one and a half boat lengths, wider and fainter with the distance, and a little at the bow; none round a boat that stands. [Before and after](evidence/boat-foam.jpg), [3 seconds](evidence/boat-foam.mp4) |
 | Strike | `flashes` | A burst of light and a ring that widens |
 | Javelins and arrows | `volleys` | They leave the men who throw, fly in an arc and stay stuck in shields and ground; with `pins` they nail shields together, which the men throw away ([format](../encounters/formats.md#javelins-and-arrows)) |
 | Making camp | `halts` | Close up, on a wide battlefield and on the campaign map: men leave their ranks, dig, fetch wood, raise tents, rest by fires and fall in again; ditch and palisade stay ([format](../encounters/formats.md#an-army-makes-camp)) |

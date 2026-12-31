@@ -20,6 +20,8 @@ void main(){vec2 q=u*.045+vec2(k.x*.137,k.x*.291);float n=texture(nz,q).r,r=leng
 const DUST_FS = `${PUFF_FS}float l=clamp(.55+2.2*(n-texture(nz,q+vec2(-.012,.014)).r)+.25*(u.y-u.x),0.,1.);oc=vec4(mix(vec3(.105,.078,.048),vec3(.33,.265,.175),l)*pale*a,a);}`;
 /** Dust lies flat, low over the ground: the men stand out of it. */
 const DUST_VS = "in vec3 own;out vec2 u;out vec3 k;void main(){u=uv*2.-1.;k=own;gl_Position=projectionMatrix*modelViewMatrix*instanceMatrix*vec4(position.x*SIZE,0.,-position.y*SIZE,1.);}";
+/** Foam lies on the water in broken flecks. */
+const FOAM_FS = `${PUFF_FS}a*=smoothstep(.33,.62,n+.36*(1.-length(u))*k.y);oc=vec4(vec3(.60,.66,.68)*pale*a,a);}`;
 const FLAME_FS = `${PUFF_FS}vec3 c=mix(vec3(.75,.10,.015),vec3(1.9,.95,.28),a*a);oc=vec4(c*a*.45,0.);}`;
 const SMOKE_FS = `${PUFF_FS}float l=clamp(.5+2.6*(n-texture(nz,q+vec2(-.012,.014)).r)+.28*(u.y-u.x),0.,1.);oc=vec4(mix(vec3(.022,.020,.026),vec3(.175,.150,.140),l)*pale*a*.8+(k.z<0.?mix(vec3(.10,.098,.10),vec3(.40,.375,.35),l)*pale*a*.8:vec3(.62,.21,.045)*k.z*(.35+.9*l)*a*.8),a*.8);}`;
 const SHADOW_FS = `${PUFF_FS}oc=vec4(vec3(.010,.013,.022)*a*.30,a*.30);}`;
@@ -41,6 +43,8 @@ export class Effects {
   /** The shade that smoke throws on the land. */
   private readonly shadows: T.InstancedMesh;
   private dusty: T.InstancedMesh | null = null;
+  /** White water, made when a picture first has some. */
+  private foamy: T.InstancedMesh | null = null;
   /** Loose shields, long and round, made when a picture first has one. */
   private loose: Record<string, T.InstancedMesh> | null = null;
 
@@ -95,6 +99,26 @@ export class Effects {
       o.count = list.length;
       o.instanceMatrix.needsUpdate = own.needsUpdate = true;
     }
+  }
+
+  /** White water round the boats, under them. */
+  foam(list: readonly Puff[], hour: Hour): void {
+    if (list.length > MAX_PUFFS) throw new Error(`too much foam: ${list.length} puffs, at most ${MAX_PUFFS}`);
+    if (list.length && !this.foamy) {
+      this.foamy = this.puffs(FOAM_FS, "3.2", false, this.nz, MAX_PUFFS, DUST_VS);
+      (this.foamy.material as T.Material).side = T.DoubleSide;
+      this.foamy.renderOrder = 0.4;
+    }
+    if (!this.foamy) return;
+    const [o, M] = [this.foamy, new T.Matrix4()];
+    const own = o.geometry.attributes.own!;
+    list.forEach((q, i) => {
+      o.setMatrixAt(i, M.makeScale(q.s, q.s, q.s).setPosition(q.x, q.z + 1.5, -q.y));
+      own.setXYZ(i, q.id % 1000, q.alpha, 0);
+    });
+    o.count = list.length;
+    o.instanceMatrix.needsUpdate = own.needsUpdate = true;
+    (o.material as T.ShaderMaterial).uniforms.pale!.value = Math.max(0.3, hour.bright);
   }
 
   /** The shade of smoke, where the sun's way through each puff meets the land. */

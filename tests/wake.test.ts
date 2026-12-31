@@ -2,6 +2,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import style from "../data/block-style.json" with { type: "json" };
+import { foamOf } from "../src/kits/wake/foam.ts";
 import { wakeOf } from "../src/kits/wake/index.ts";
 import type { Footing } from "../src/scene/block-ground.ts";
 import { planAt } from "../src/scene/blocks.ts";
@@ -42,4 +43,35 @@ test("Only the campaign map draws it, and never over the ships that follow", () 
   assert.ok(p.flat.dashes.length > 3);
   for (const d of p.flat.dashes) for (const [x, y] of d.p) for (const q of ships) assert.ok(Math.hypot(x - q.x, y - q.y) > 0.5 * q.s);
   assert.equal(planAt(s, on(false), 9).flat.dashes.length, 0);
+});
+
+const boat = (t: number, still = false) => {
+  // It sets off at second 2, faces east and is carried south as fast as it goes ahead.
+  const way = (T: number): [number, number] => (still || T < 2 ? [0, 0] : [6 * (T - 2), -6 * (T - 2)]);
+  const gone = (T: number) => Math.hypot(...way(T));
+  const [x, y] = way(t);
+  return { x, y, foam: foamOf({ x, y, h: 0, s: 60, id: 3, alpha: 1 }, t, way, gone, () => 1, 0, () => 0.5) };
+};
+
+test("White water: a boat under way has a trail straight behind its stern, also where the river carries it sideways; one that stands has none", () => {
+  assert.equal(boat(30, true).foam.length, 0);
+  assert.equal(boat(1.9).foam.length, 0);
+  const { x, y, foam } = boat(30);
+  const trail = foam.filter((p) => p.x < x - 20);
+  assert.ok(trail.length > 20 && foam.some((p) => p.x > x + 20), "a trail and a bow");
+  assert.ok(trail.every((p) => Math.abs(p.y - y) < 0.35 * 60), "it leaves the stern, not the side");
+  const wide = (from: number, to: number) => Math.max(...trail.filter((p) => x - p.x >= from && x - p.x < to).map((p) => Math.abs(p.y - y)));
+  assert.ok(wide(90, 130) > 1.5 * wide(20, 45), "it widens");
+  const strong = (from: number, to: number) => Math.max(...trail.filter((p) => x - p.x >= from && x - p.x < to).map((p) => p.alpha));
+  assert.ok(strong(90, 130) < 0.5 * strong(30, 60), "it fades");
+});
+
+test("White water does not jump from one frame to the next", () => {
+  const [a, b] = [boat(30).foam, boat(30 + 1 / 30).foam];
+  const at = new Map(a.map((p) => [p.id, p]));
+  for (const p of b) {
+    const o = at.get(p.id);
+    if (o) assert.ok(Math.hypot(p.x - o.x, p.y - o.y) < 0.5 && Math.abs(p.alpha - o.alpha) < 0.1);
+    else assert.ok(p.alpha < 0.15, "a new fleck comes in faint");
+  }
 });
