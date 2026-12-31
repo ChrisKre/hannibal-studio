@@ -45,6 +45,8 @@
 - **Reckoned:** the shadow runs at 8,000 km/h over the Atlantic and 2,400 at Luxor; the dark lasts 4:29 at Gibraltar, 5:43 at Sfax, 6:25 at Luxor (2 to 6 seconds longer than published values, as before). In 2081 it is total in Konstanz, Friedrichshafen and Freiburg, and 99.8 % in Munich.
 - **Not reckoned or left out:** the picture is brightened in the dark, as an eye would do, by a rule of taste; the fields along the Nile are made up and Luxor has no houses; corona, lamps and the orange rim of the shadow are painted.
 
+- **The owner's answer, 31 December:** "We don't need the clip yet. I doubt I will use it for Hannibal". So it waits, and episode 7 does without it. The day itself is fixed: a film would have to be online before 2 August 2027.
+
 ## The king who was never at home
 
 ![1251, the Baltic, 1266, the days in each place](evidence/king.jpg)
