@@ -65,14 +65,14 @@ export const FILMS: Record<string, Film> = {
   },
   // Caesar 10, Gallic War 7.47 to 7.51: the call to retreat at Gergovia.
   horn: {
-    kind: "horn", seconds: 33.5, sound: "gergovia", post: [400, 760], calls: [[8, "#ffdf9a"], [10.6, "#ffdf9a"]], names: [["Gergovia", -900, 2170, 2, 20], ["Caesar und die Zehnte", 520, 440, 4, 34], ["Halt!", 330, 1080, 8.4, 12.5], ["Kein Laut", -900, 930, 14.5, 19.8]],
+    kind: "horn", seconds: 40, sound: "gergovia", post: [400, 760], calls: [[7, "#ffdf9a"], [16, "#ffdf9a"]], hears: [[5.6, 13, "Du hörst, was Caesar hört"], [14, 25.5, "Du hörst, was die Legionen hören"]], names: [["Gergovia", -900, 2170, 1.5, 22], ["Caesar und die Zehnte", 520, 440, 3, 38], ["Halt!", 330, 1080, 8, 13], ["Kein Laut", -900, 1010, 20.5, 25]],
     file: base("gergovia", [-500, 1330], 5, "day", [group("rom", "counter.foot", "rome", [-900, 1000], 0), group("zehn", "counter.foot", "rome", [400, 760], 320), group("gal", "counter.foot", "gauls", [-1500, 2300], 180)], {
       ramparts: [{ side: "gauls", points: [[-2300, 1700], [-1900, 1840], [-1400, 1900], [-900, 1930], [-420, 1950], [-330, 2150]], from: "a", to: "a.end", facts: [], assume: "where the wall ran" }],
       battles: [{ id: "gerg", from: "a", at: [-900, 1500], ahead: 0, version: 2, assume: GUESS,
         units: [...row("r", "rom", [-560, -190, 190, 560], -640, 0), { id: "z0", group: "zehn", blocks: 25, files: 5, at: [1330, -960], facing: 320 }, ...row("g", "gal", [-560, -190, 190, 560], 900, 180)],
-        steps: [{ do: "march", at: "a +0.3", units: ids("r", 4), to: [[0, 250]] }, { do: "march", at: "a +0.3", units: ["z0"], to: [[1240, -760]] }, { do: "march", at: "a +13", units: ids("g", 4), to: [[0, 590]], facing: 180 },
-          { do: "lose", at: "a +24.5", units: ids("r", 4), blocks: 26, until: "a +30" }, { do: "flee", at: "a +30", units: ids("r", 4), ways: [[[-700, -500], [-600, -1100]], [[100, -500], [200, -1100]], [[700, -500], [800, -1100]]] }] }],
-      volleys: ["22.6", "25", "27.4"].map((s) => ({ at: `a +${s}`, shooters: "gal", target: "rom", weapon: "javelin", count: 90, over: 2.2, stuck: 5, assume: "what they threw" })),
+        steps: [{ do: "march", at: "a +0.3", units: ["z0"], to: [[1240, -760]] }, { do: "march", at: "a +2.5", units: ids("r", 4), to: [[0, 250]] }, { do: "march", at: "a +18", units: ids("g", 4), to: [[0, 590]], facing: 180 },
+          { do: "lose", at: "a +30", units: ids("r", 4), blocks: 26, until: "a +35.4" }, { do: "flee", at: "a +35.5", units: ids("r", 4), ways: [[[-700, -500], [-600, -1100]], [[100, -500], [200, -1100]], [[700, -500], [800, -1100]]] }] }],
+      volleys: ["28", "30.4", "32.8"].map((s) => ({ at: `a +${s}`, shooters: "gal", target: "rom", weapon: "javelin", count: 90, over: 2.2, stuck: 5, assume: "what they threw" })),
     }),
   },
   // Hannibal 22, beat `lager-schilde`: one trumpet in the praetor's camp, two in the consul's.
