@@ -90,7 +90,7 @@ Holds for every battle with a `version` (`src/scene/lead.ts`). Units on a march 
 
 ## Blocks with weight
 
-Holds for a scene whose `troops` are `blocks` from its first second to its last (`src/scene/block-moves.ts`). The scene file needs no new word: the same order gives this movement there, and the old one everywhere else.
+Holds for a scene whose `troops` are `blocks` from its first second to its last (`src/scene/block-moves.ts`; the numbers of each kind stand under `heavy_blocks` in `data/battle-tempo.json`). The scene file needs no new word: the same order gives this movement there, and the old one everywhere else.
 
 | When a unit | Its blocks |
 |---|---|

@@ -1330,7 +1330,7 @@ function blocksAt(s: Scene, on: Footing, t: number, troops: Troops = "blocks"): 
     const tall = p.block[2]! * (kindOfPiece(q.unit.piece) === "block.gauls" ? gaulish(q.id) : 1) * K * q.shown * (1 - 0.8 * down);
     const { up, foot: deep } = level(on, x, y, L);
     const foot = deep * (1 - down);
-    if (heavy) return weighed(s, on, t, q, [p.block[0]! * K, p.block[1]! * K, p.block[2]! * (kindOfPiece(q.unit.piece) === "block.gauls" ? 0.9 + 0.2 * H(q.id, 21) : 1) * K]);
+    if (heavy) return weighed(s, on, t, q, [p.block[0]! * K, p.block[1]! * K, p.block[2]! * (1 + (kindOf(q.unit.piece).uneven ?? 0) * (H(q.id, 21) - 0.5)) * K]);
     // Out of a boat he is seen from the bank on. Who is still in the water long after is seen there, and the check names him.
     const seen = q.since < ABOARD + 2 ? (px: number, py: number) => Math.max(gentle(on.shore(px, py) / (0.3 * L)), gentle((q.since - ABOARD) / 2)) : undefined;
     return {

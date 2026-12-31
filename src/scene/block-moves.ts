@@ -5,7 +5,7 @@
  *
  * Only for a scene that draws its troops as blocks from beginning to end (`weighty`); every other scene stays as it was.
  * It says how a block stands on its place, never which place that is: who goes where, who wins, who falls and when comes
- * from battle.ts. The few things a kind of troops does otherwise there (`KINDS`, `surge`, `flees`, `ringed`) stand here too.
+ * from battle.ts. The few things a kind of troops does otherwise there (`kindOf`, `surge`, `flees`, `ringed`) stand here too.
  */
 import tempo from "../../data/battle-tempo.json" with { type: "json" };
 import { type BattleStep, type Film, type Man, part, squareOf } from "./battle.ts";
@@ -28,19 +28,10 @@ const H = (i: number, j = 0) => {
  * lag: how much later the next rank moves, as a share of a stride. mass: how hard it is to shake. charge: block lengths a
  * second on the last stretch, which is `run` lengths long, where it is not the tempo's.
  */
-export interface Kind { step: number; up: number; lag: number; mass: number; /** How much of the stride goes to and fro within the unit; less where neighbours do not step together. */ flow?: number; charge?: number; run?: number }
-const FOOT: Kind = { step: 0.75, up: 0.22, lag: 0.24, mass: 2 };
-export const KINDS: Record<string, Kind> = {
-  "block.foot": FOOT,
-  // Gauls run in, each at his own beat; the legion steps by its groups, one after another (drawing choices, no fact).
-  "block.gauls": { step: 0.85, up: 0.26, lag: 0, mass: 1.6, flow: 0.4, charge: 1.6, run: 9 },
-  "block.legion": { step: 0.75, up: 0.2, lag: 0.33, mass: 2, flow: 0.4 },
-  "block.light": { step: 1.2, up: 0.3, lag: 0, mass: 1 },
-  "block.slingers": { step: 1.2, up: 0.3, lag: 0, mass: 1 },
-  "block.horse": { step: 1.25, up: 0.2, lag: 0.22, mass: 2.4 },
-  "block.numidians": { step: 1.4, up: 0.24, lag: 0.31, mass: 1.4 },
-  "block.elephants": { step: 0.7, up: 0.08, lag: 0.5, mass: 14 },
-};
+export interface Kind { step: number; up: number; lag: number; mass: number; /** How much of the stride goes to and fro within the unit; less where neighbours do not step together. */ flow?: number; /** How far its blocks differ in height, as a share. */ uneven?: number; charge?: number; run?: number }
+/** By kind, in data/battle-tempo.json. */
+const KINDS = tempo.heavy_blocks.kinds as Record<string, Kind>;
+const FOOT = KINDS["block.foot"]!;
 export const kindOf = (piece: string): Kind => KINDS[kindOfPiece(piece)] ?? FOOT;
 const rides = (piece: string) => ["block.horse", "block.numidians"].includes(kindOfPiece(piece));
 
