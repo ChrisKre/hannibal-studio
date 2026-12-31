@@ -2,7 +2,7 @@
  "format": 1,
  "script": "der-weg-nach-cannae-b",
  "stage": "campaign",
- "begins": "The storyboard of the episode before, fabius-b, is from before the rule and has no stops. Its last picture has Hannibal at Geronium, where this one begins.",
+ "after": "fabius-b",
  "covers": [
   "winter-lage",
   "winter-fabius",
@@ -56,7 +56,7 @@
     "card": "winter-lage",
     "cast": "roemer"
    },
-   "event": "hannibal-winters-at-geronium",
+   "event": "consuls-take-over-from-fabius",
    "place": {
     "near": "cannae",
     "east_km": -154.7,
@@ -96,7 +96,7 @@
     "card": "winter-fabius",
     "cast": "roemer"
    },
-   "event": "hannibal-winters-at-geronium",
+   "event": "consuls-take-over-from-fabius",
    "place": {
     "near": "cannae",
     "east_km": -154.7,
@@ -136,7 +136,7 @@
     "card": "winter-konsuln",
     "cast": "roemer"
    },
-   "event": "hannibal-winters-at-geronium",
+   "event": "consuls-take-over-from-fabius",
    "place": {
     "near": "cannae",
     "east_km": -154.7,
@@ -216,7 +216,7 @@
     "card": "rom-felder",
     "cast": "roemer"
    },
-   "event": "hannibal-winters-at-geronium",
+   "event": "consuls-take-over-from-fabius",
    "place": {
     "near": "cannae",
     "east_km": -154.7,
@@ -587,7 +587,14 @@
    "facts": [
     "livy-fabius-advises-paullus"
    ],
-   "assume": "No source says where he stood; the banner stands outside Rome, beside the city it speaks of."
+   "assume": "No source says where he stood; the banner stands outside Rome, beside the city it speaks of.",
+   "came": {
+    "how": "time",
+    "facts": [
+     "livy-fabius-advises-paullus"
+    ],
+    "assume": "His office is over and he is back in Rome; no source tells the way."
+   }
   },
   {
    "id": "rat-fabius-hannibal",
@@ -703,7 +710,7 @@
     "card": "hunger-wahl",
     "cast": "roemer"
    },
-   "event": "hannibal-winters-at-geronium",
+   "event": "consuls-take-over-from-fabius",
    "place": {
     "near": "cannae",
     "east_km": -154.7,
@@ -750,7 +757,7 @@
     "card": "hunger-marsch",
     "cast": "roemer"
    },
-   "event": "hannibal-winters-at-geronium",
+   "event": "consuls-take-over-from-fabius",
    "place": {
     "near": "cannae",
     "east_km": -154.7,
@@ -1030,6 +1037,20 @@
    "card": "rom-gold",
    "cast": "schiffe",
    "why": "King Hiero's ships sail from Syracuse to Ostia within the beat and stand nowhere."
+  }
+ ],
+ "leaves": [
+  {
+   "army": "messengers-to-carthage",
+   "why": "They sailed to Carthage; this film does not go there."
+  },
+  {
+   "army": "minucius",
+   "why": "He is an officer of a legion now and is named, but no picture shows him."
+  },
+  {
+   "army": "new-legions-of-fabius",
+   "why": "They have become part of the army that watches Hannibal."
   }
  ]
 }
