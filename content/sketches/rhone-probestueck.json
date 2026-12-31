@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "title": "Probestück, Runde 1: die Lage an der Rhône bei 24, 50 und 4,5 km (#975)",
+  "title": "Probestück, Runde 1: die Lage an der Rhône bei 24, 50 und 5 km (#975)",
   "script": "rhone-uebergang-d",
   "stage": "rhone-crossing",
   "status": "draft",
@@ -63,10 +63,10 @@
     },
     "village": {
       "at": [
-        2000,
-        -16200
+        -1000,
+        -17250
       ],
-      "why": "Guess of the studio, for the reference piece (#975): a village of the Volcae on the far bank. Livy says that they lived on both banks (volcae-hold-the-far-bank); no source names a village here."
+      "why": "Guess of the studio, for the reference piece (#975): a village of the Volcae on the far bank. Livy says that they lived on both banks (volcae-hold-the-far-bank); no source names a village here. #976 chose the spot: level ground, where the first one was a rocky slope."
     },
     "hanno-island": {
       "at": [
@@ -115,7 +115,7 @@
         -6500,
         -12500
       ],
-      "width_km": 4.5
+      "width_km": 5
     }
   ],
   "rivers": [
@@ -2439,5 +2439,82 @@
       "at": "uebergang-rauch",
       "look": "men"
     }
-  ]
+  ],
+  "land": {
+    "assume": "The woods, the plan of the camps and every house are drawn, not handed down (#976).",
+    "tracks": [
+      {
+        "points": [
+          [
+            -24000,
+            -16800
+          ],
+          "track-west",
+          "track-bend",
+          "near-camp"
+        ],
+        "assume": "Guess of the studio for the reference piece (#976): no source says where."
+      },
+      {
+        "points": [
+          "near-camp",
+          [
+            -10400,
+            -12300
+          ],
+          "track-bank",
+          [
+            -7560,
+            -13830
+          ]
+        ],
+        "assume": "Guess of the studio for the reference piece (#976): no source says where."
+      },
+      {
+        "points": [
+          "volcae-camp",
+          [
+            -5300,
+            -13900
+          ],
+          "volcae-track"
+        ],
+        "assume": "Guess of the studio for the reference piece (#976): no source says where."
+      },
+      {
+        "points": [
+          "volcae-camp",
+          [
+            -3300,
+            -14800
+          ],
+          "village",
+          [
+            2500,
+            -18900
+          ],
+          [
+            9000,
+            -20300
+          ]
+        ],
+        "assume": "Guess of the studio for the reference piece (#976): no source says where."
+      }
+    ],
+    "villages": [
+      {
+        "at": "village",
+        "assume": "Guess of the studio for the reference piece (#976): no source says where."
+      }
+    ],
+    "open": [
+      {
+        "at": [
+          -6080,
+          -12960
+        ],
+        "r": 2600
+      }
+    ]
+  }
 }
