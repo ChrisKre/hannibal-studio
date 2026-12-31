@@ -13,7 +13,7 @@ import * as T from "three";
 import style from "../../data/block-style.json" with { type: "json" };
 import { type BlockGround, type Footing, footing, held, TILT } from "../scene/block-ground.ts";
 import type { Block, Plan, Portrait, Prop } from "../scene/blocks.ts";
-import type { Country } from "../scene/country.ts";
+import { brightAt, type Country } from "../scene/country.ts";
 import { Banners } from "../kits/banner/draw.ts";
 import { raisedOn } from "../kits/rampart/ground.ts";
 import type { CityStand, Realms } from "../scene/block-map.ts";
@@ -277,6 +277,7 @@ export class BlockRenderer {
 
     const towards = this.land.countryNow(p.country, mpu);
     this.light.towards = this.g.map ? 0 : towards;
+    this.light.campaign = this.landShown ? brightAt(mpu, !!this.g.map) : null;
     const hour = (this.hour = this.light.set(p.light, p.air));
     const { dir } = hour;
     this.land.look(p.t, mpu, p.air.rain, hour.night);

@@ -30,7 +30,7 @@ for(int k=0;k<4;k++){float R=k==0?R4.x:k==1?R4.y:k==2?R4.z:R4.w,s=0.;for(int i=0
 s+=clamp((d-.5*(z(q+g)+z(q-g)))/(R*mpp)*1.5-.07,-.25,1.);}oc+=max(0.,s/4.);}
 gl_FragColor=vec4(clamp(oc*${F(FINISH.hollows.strength)},0.,${F(FINISH.hollows.most)}));}`;
 /** The last pass. The ink reaches whole pixels: depth is not smoothed between pixels, and an uneven reach drew dots on slopes. */
-const POST_FS = `uniform sampler2D C,N,A;uniform float lift;uniform vec2 ss;uniform int sub;uniform vec3 tint;${DEPTH}
+const POST_FS = `uniform sampler2D C,N,A;uniform float lift,edge;uniform vec2 ss;uniform int sub;uniform vec3 tint;${DEPTH}
 ${NOISE}
 vec3 soft(sampler2D S,vec2 q){vec2 i=floor(q-.5),f=q-.5-i;i+=.5;
 return mix(mix(texelFetch(S,at(i),0).xyz,texelFetch(S,at(i+vec2(1.,0.)),0).xyz,f.x),mix(texelFetch(S,at(i+vec2(0.,1.)),0).xyz,texelFetch(S,at(i+1.),0).xyz,f.x),f.y);}
@@ -51,7 +51,7 @@ o=mix(o,vec3(.010,.008,.016),E*${F(FINISH.ink.strength)});if(wx.x+wx.y+wx.z>.001
 o*=1.12;o=o*(1.+o*.10)/(1.+o*.66);o=pow(clamp(o,0.,1.),vec3(1./2.2));
 float L=dot(o,vec3(.3,.59,.11));o=mix(vec3(L),o,mix(${GRADE.saturation.map(F)},smoothstep(.04,.30,L)));o=mix(o*vec3(${GRADE.dark.map(F)}),o*vec3(${GRADE.light.map(F)}),smoothstep(.10,.52,L));o=mix(o,o*o*(3.-2.*o),${F(GRADE.contrast)});
 if(pageMany>0)o=pageOver(o,q);
-vec2 r=(v-.5)*vec2(1.25,1.1);o*=1.-${F(GRADE.edge)}*smoothstep(.34,.92,length(r));return o;}
+vec2 r=(v-.5)*vec2(1.25,1.1);o*=1.-edge*smoothstep(.34,.92,length(r));return o;}
 void main(){vec3 o=vec3(0.);for(int j=0;j<sub;j++)for(int i=0;i<sub;i++)o+=finish((floor(gl_FragCoord.xy)+(vec2(float(i),float(j))+.5)/float(sub))*ss);
 o/=float(sub*sub);o+=(grit(uvec2(gl_FragCoord.xy))-.5)*.018;gl_FragColor=vec4(o,1.);}`;
 
@@ -79,7 +79,7 @@ export class Finish {
 
   constructor(nz: T.Texture) {
     this.post = new T.ShaderMaterial({
-      uniforms: { nz: { value: nz }, C: { value: null }, N: { value: null }, A: { value: null }, D: { value: null }, size: { value: new T.Vector2() }, near: { value: 1 }, far: { value: 2 }, lw: { value: 1 }, mpp: { value: 1 }, lift: { value: 1 }, ss: { value: new T.Vector2() }, sub: { value: 1 }, tint: { value: new T.Vector3(1, 1, 1) }, ...weatherUniforms(), ...pageUniforms() },
+      uniforms: { nz: { value: nz }, C: { value: null }, N: { value: null }, A: { value: null }, D: { value: null }, size: { value: new T.Vector2() }, near: { value: 1 }, far: { value: 2 }, lw: { value: 1 }, mpp: { value: 1 }, lift: { value: 1 }, edge: { value: GRADE.edge }, ss: { value: new T.Vector2() }, sub: { value: 1 }, tint: { value: new T.Vector3(1, 1, 1) }, ...weatherUniforms(), ...pageUniforms() },
       vertexShader: "void main(){gl_Position=vec4(position.xy,0.,1.);}",
       fragmentShader: POST_FS,
       depthTest: false,
@@ -118,6 +118,7 @@ export class Finish {
     const u = post.uniforms;
     u.tint!.value.set(...hour.tint);
     u.lift!.value = hour.lift;
+    u.edge!.value = GRADE.edge * hour.edge;
     u.C!.value = rt.textures[0];
     u.N!.value = rt.textures[1];
     u.D!.value = rt.depthTexture;
