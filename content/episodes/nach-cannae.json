@@ -2,6 +2,7 @@
   "number": 11,
   "title": "Nach Cannae",
   "status": "draft",
+  "opens": { "look": [845756, 154971], "width_km": 520 },
   "script": "nach-cannae-b",
   "span": {
     "from": "216",

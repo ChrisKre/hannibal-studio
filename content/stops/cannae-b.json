@@ -1,0 +1,313 @@
+{
+ "format": 1,
+ "script": "cannae-b",
+ "stage": "campaign",
+ "after": "der-weg-nach-cannae-b",
+ "covers": [
+  "lage-ort",
+  "lage-rom",
+  "lage-rekruten",
+  "lage-hannibal",
+  "angebot-stadt",
+  "preis-reiter",
+  "preis-maharbal"
+ ],
+ "rivers": [],
+ "stops": [
+  {
+   "id": "lage-ort-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "lage-ort",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-marches-to-cannae",
+   "place": {
+    "near": "cannae",
+    "east_km": -1,
+    "north_km": -1.5
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "hannibal-seizes-cannae"
+   ],
+   "assume": "The camp stands beside the hill of Cannae; no source says on which side. The banner is drawn a little apart from the Romans, so that both can be read."
+  },
+  {
+   "id": "lage-ort-heer",
+   "army": "new-legions-of-216",
+   "on": {
+    "card": "lage-ort",
+    "cast": "heer"
+   },
+   "event": "romans-approach-cannae",
+   "place": {
+    "near": "cannae",
+    "east_km": -9.5,
+    "north_km": 6
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "camp-fifty-stades"
+   ],
+   "assume": "Polybius gives only the distance, about nine kilometres; ours lies north-west of the river.",
+   "came": {
+    "how": "march",
+    "assume": "The way from the place of the speech to the plain is not told.",
+    "facts": [
+     "camp-fifty-stades"
+    ]
+   }
+  },
+  {
+   "id": "lage-rom-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "lage-rom",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-marches-to-cannae",
+   "place": {
+    "near": "cannae",
+    "east_km": -1,
+    "north_km": -1.5
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "hannibal-seizes-cannae"
+   ],
+   "assume": "The camp stands beside the hill of Cannae; no source says on which side. The banner is drawn a little apart from the Romans, so that both can be read."
+  },
+  {
+   "id": "lage-rom-heer",
+   "army": "new-legions-of-216",
+   "on": {
+    "card": "lage-rom",
+    "cast": "heer"
+   },
+   "event": "romans-approach-cannae",
+   "place": {
+    "near": "cannae",
+    "east_km": -9.5,
+    "north_km": 6
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "camp-fifty-stades"
+   ],
+   "assume": "Polybius gives only the distance, about nine kilometres; ours lies north-west of the river."
+  },
+  {
+   "id": "lage-rekruten-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "lage-rekruten",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-marches-to-cannae",
+   "place": {
+    "near": "cannae",
+    "east_km": -1,
+    "north_km": -1.5
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "hannibal-seizes-cannae"
+   ],
+   "assume": "The camp stands beside the hill of Cannae; no source says on which side. The banner is drawn a little apart from the Romans, so that both can be read."
+  },
+  {
+   "id": "lage-rekruten-heer",
+   "army": "new-legions-of-216",
+   "on": {
+    "card": "lage-rekruten",
+    "cast": "heer"
+   },
+   "event": "romans-approach-cannae",
+   "place": {
+    "near": "cannae",
+    "east_km": -9.5,
+    "north_km": 6
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "camp-fifty-stades"
+   ],
+   "assume": "Polybius gives only the distance, about nine kilometres; ours lies north-west of the river."
+  },
+  {
+   "id": "lage-hannibal-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "lage-hannibal",
+    "cast": "hannibal"
+   },
+   "event": "hannibal-marches-to-cannae",
+   "place": {
+    "near": "cannae",
+    "east_km": -1,
+    "north_km": -1.5
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "hannibal-seizes-cannae"
+   ],
+   "assume": "The camp stands beside the hill of Cannae; no source says on which side. The banner is drawn a little apart from the Romans, so that both can be read."
+  },
+  {
+   "id": "lage-hannibal-heer",
+   "army": "new-legions-of-216",
+   "on": {
+    "card": "lage-hannibal",
+    "cast": "heer"
+   },
+   "event": "romans-approach-cannae",
+   "place": {
+    "near": "cannae",
+    "east_km": -9.5,
+    "north_km": 6
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "camp-fifty-stades"
+   ],
+   "assume": "Polybius gives only the distance, about nine kilometres; ours lies north-west of the river."
+  },
+  {
+   "id": "angebot-stadt-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "angebot-stadt",
+    "cast": "hannibal"
+   },
+   "event": "waiting-before-cannae",
+   "place": {
+    "near": "cannae",
+    "east_km": -2.5,
+    "north_km": 1.5
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "hannibal-camps-by-larger-roman-camp"
+   ],
+   "assume": "On the north bank by now, by the large Roman camp; where exactly is ours."
+  },
+  {
+   "id": "angebot-stadt-heer",
+   "army": "new-legions-of-216",
+   "on": {
+    "card": "angebot-stadt",
+    "cast": "heer"
+   },
+   "event": "waiting-before-cannae",
+   "place": {
+    "near": "cannae",
+    "east_km": -5.5,
+    "north_km": 6.5
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "two-camps-on-the-aufidus"
+   ],
+   "assume": "Two camps, two thirds and one third; the stop stands for the large one north of the river."
+  },
+  {
+   "id": "preis-reiter-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "preis-reiter",
+    "cast": "hannibal"
+   },
+   "event": "cannae-flight",
+   "place": {
+    "near": "cannae",
+    "east_km": 0,
+    "north_km": 0.5
+   },
+   "ground": "plain",
+   "doing": "halt",
+   "facts": [
+    "roman-army-at-cannae"
+   ],
+   "assume": "On the field, south of the river after goldsworthy-right-bank."
+  },
+  {
+   "id": "preis-reiter-terentius-varro",
+   "army": "terentius-varro",
+   "on": {
+    "card": "preis-reiter",
+    "cast": "terentius-varro"
+   },
+   "event": "cannae-flight",
+   "place": {
+    "near": "venusia",
+    "east_km": 0,
+    "north_km": 0
+   },
+   "ground": "hills",
+   "doing": "halt",
+   "facts": [
+    "livy-varro-fifty-or-seventy"
+   ],
+   "assume": "No source tells the way he rode.",
+   "came": {
+    "how": "march",
+    "facts": [
+     "livy-varro-fifty-or-seventy"
+    ],
+    "assume": "He commanded on the field that day; how long the ride took is not told."
+   }
+  },
+  {
+   "id": "preis-maharbal-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "preis-maharbal",
+    "cast": "hannibal"
+   },
+   "event": "cannae-flight",
+   "place": {
+    "near": "cannae",
+    "east_km": 0,
+    "north_km": 0.5
+   },
+   "ground": "plain",
+   "doing": "halt",
+   "facts": [
+    "maharbal-know-how-to-conquer"
+   ],
+   "assume": "On the field; the talk has no place in the sources."
+  }
+ ],
+ "passing": [
+  {
+   "card": "preis-maharbal",
+   "cast": "reiter",
+   "why": "Maharbal's horsemen, part of the army on the field; the picture moves them a little apart from Hannibal."
+  }
+ ],
+ "leaves": [
+  {
+   "army": "fabius",
+   "why": "He stays in Rome; this film does not show him."
+  },
+  {
+   "army": "consular-army-of-217",
+   "why": "It has become part of the army of both consuls."
+  },
+  {
+   "army": "aemilius-paullus",
+   "why": "He is with the army and dies on the field; on the wide map only the army is shown."
+  }
+ ]
+}

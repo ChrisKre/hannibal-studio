@@ -57,6 +57,14 @@ test("Realms: a toy campaign places its areas from shared lines, by year, with s
   for (const p of town!.ring) assert.ok(Math.abs(Math.hypot(p[0] - c[0], p[1] - c[1]) - 20000) < 400, "20 km round");
 });
 
+test("Realms: a line that splits one land is drawn only while its two sides have different holders", () => {
+  const file = structuredClone(toy);
+  for (const a of file.areas) for (const p of a.outline ?? []) if ("line" in p && p.line === "toy-river") p.split = true;
+  const drawn = (holders: [string, string]) => placeRealms(file, borders, P, Object.fromEntries(["east", "west"].map((id, i) => [id, { holder: holders[i]!, kind: "ruled", besieged: false, facts: [] }]))).map((a) => a.stretches.length);
+  assert.deepEqual(drawn(["east", "west"]), [2, 1]);
+  assert.deepEqual(drawn(["west", "west"]), [1, 0], "one holder: the river is no border, the ridge still is");
+});
+
 test("Realms: a line keeps its ends when smoothed, and a river line follows the drawn river", () => {
   const s = smoothLine([[0, 0], [100, 100], [200, 0]]);
   assert.deepEqual(s[0], [0, 0]);
@@ -96,6 +104,17 @@ test("Realms: a realm file names lines, sides, kinds and edges that exist", () =
   bad.areas.push({ id: "x", begins: { holder: "north" }, why: "short", round: { at: [0, 0], km: 5, edge: "firm" } });
   const problems = realmProblems(bad, borders);
   for (const p of ["east: twice", "east: no border line nowhere", "x: side north not in sides", "x: the beginning names its facts, or says in \"assume\" why it is shown so", "x: say why the shape is drawn so"]) assert.ok(problems.includes(p), `${p} in ${problems.join("; ")}`);
+});
+
+test("Realms: Spain and southern Italy change hands when the facts say so, not all at the end (#952)", () => {
+  const file = JSON.parse(readFileSync(join(ROOT, "data", "map", "realms", "hannibal.json"), "utf8")) as RealmFile;
+  const in_ = (year: number) => stateInYear(readWorld(ROOT), file.areas, year);
+  const spain = (year: number) => ["beyond-the-ebro", "spain-east", "barcid-spain"].map((a) => in_(year).areas[a]!.holder);
+  assert.deepEqual(spain(218), ["rome", "carthage", "carthage"], "Gnaeus Scipio wins the coast to the Ebro in 218");
+  assert.deepEqual(spain(207), ["rome", "rome", "carthage"], "Livy 28.1");
+  assert.deepEqual(spain(206), ["rome", "rome", "rome"]);
+  const left = Object.entries(in_(201).places).filter(([, p]) => p.holder === "carthage").map(([id]) => id);
+  assert.ok(!["acerrae", "compsa", "croton", "herdonea", "metapontum", "nuceria", "petelia", "thurii"].some((t) => left.includes(t)), left.join(", "));
 });
 
 test("Realms: the Hannibal campaign's realm file holds against data/map/borders.json and the facts", () => {

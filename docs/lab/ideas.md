@@ -42,7 +42,7 @@
 | 30 | [The war runs backwards](round-3.md#the-war-runs-backwards) | Storytelling | S to M | Low | **Picked** 30 Dec 2026 for Hannibal episode 15, issue #879 |
 | 31 | [The long shadow: an entrance for a new person](#31-the-long-shadow) | Storytelling | M | Low | **Picked** 30 Dec 2026 for Hannibal episode 5, only for Scipio, issue #875 |
 | 32 | [Formations for each army and age](#32-formations-for-each-army-and-age) | Animation | M | Low | **Picked** 30 Dec 2026, with the tortoise for Caesar, issue #890 |
-| 33 | [The shadow comes back](round-4.md#the-shadow-comes-back) | Storytelling, maps | M | Low | **Explore further** (owner, 30 Dec 2026): for the map explainers. The second trial (31 Dec): "Not yet, change it"; what to change is asked |
+| 33 | [The shadow comes back](round-4.md#the-shadow-comes-back) | Storytelling, maps | M | Low | **Kept for later** (owner, 31 Dec 2026), after a [third trial](round-4.md#third-look-one-shadow-from-the-atlantic-to-luxor): "We don't need the clip yet. I doubt I will use it for Hannibal". Nobody works on it until he says so |
 | 34 | [The king who was never at home](round-4.md#the-king-who-was-never-at-home) | New series, datasets | L, the first film M | Medium | **Kept for later** (owner, 31 Dec 2026), after a trial script: nobody works on it until he says so |
 | 35 | [Hannibal live](round-4.md#hannibal-live) | New format | M | High | **Picked** (owner, 31 Dec 2026) as the night at the Rubicon, with Caesar's episode 13: [#945](https://github.com/ChrisKre/hannibal-studio/issues/945). No stream without his yes |
 | 36 | [Fly the camera yourself](#36-fly-the-camera-yourself) | Tools | M | Medium | New |
@@ -50,6 +50,9 @@
 | 38 | [The land raises its blocks](block-workshop.md#the-land-raises-its-blocks) | Animation | S to M | Low | **Kept** for a series told in blocks: "None for now" (owner, 31 Dec 2026) |
 | 39 | [The block that crumbles](block-workshop.md#the-block-that-crumbles) | Animation | M | Low | **Kept** for a series told in blocks: "None for now" (owner, 31 Dec 2026) |
 | 40 | [Lit from within](block-workshop.md#lit-from-within) | Animation | M | Medium | **Kept** for a series told in blocks: "None for now" (owner, 31 Dec 2026) |
+| 41 | [Cut the land open](battle-map.md#cut-the-land-open) | Maps | M | Low | **Picked** 31 Dec 2026 for Caesar episode 1, issue [#942](https://github.com/ChrisKre/hannibal-studio/issues/942), and Hannibal episode 21, issue [#943](https://github.com/ChrisKre/hannibal-studio/issues/943) |
+| 42 | [The field is a sundial](battle-map.md#the-field-is-a-sundial) | Maps | S to M | Low | **Picked** 31 Dec 2026 for Hannibal episode 23, issue [#944](https://github.com/ChrisKre/hannibal-studio/issues/944) |
+| 43 | [How far a trumpet carries](battle-map.md#how-far-a-trumpet-carries) | Maps, sound | M | Medium | **Picked** 31 Dec 2026 for Caesar episode 10, issue [#953](https://github.com/ChrisKre/hannibal-studio/issues/953); waits for the script |
 
 ## Tested
 

@@ -36,6 +36,34 @@
       "facts": [
         "livy-hannibal-left-with-bruttium"
       ]
+    },
+    {
+      "place": "acerrae",
+      "holder": "rome",
+      "facts": [
+        "livy-hannibal-left-with-bruttium"
+      ]
+    },
+    {
+      "place": "herdonea",
+      "holder": "rome",
+      "facts": [
+        "livy-hannibal-left-with-bruttium"
+      ]
+    },
+    {
+      "place": "nuceria",
+      "holder": "rome",
+      "facts": [
+        "livy-hannibal-left-with-bruttium"
+      ]
+    },
+    {
+      "place": "metapontum",
+      "holder": "rome",
+      "facts": [
+        "livy-hannibal-left-with-bruttium"
+      ]
     }
   ]
 }

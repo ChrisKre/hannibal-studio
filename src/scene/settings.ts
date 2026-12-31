@@ -94,6 +94,8 @@ export interface City {
   rank: 1 | 2 | 3;
   /** How far its walls reach from its middle, in units of its model (src/kits/cities/index.ts). */
   reach: number;
+  /** The event of the story that founded it: before it no map shows the city. Absent for a city older than the story. */
+  after?: string;
 }
 /** The cities with a model, by the stage's gazetteer names. Who holds one is what the story's events say (src/map/world.ts). */
 export const CITIES = series.cities as readonly City[];
@@ -125,7 +127,7 @@ export interface CardView {
   look: readonly number[];
   width_km: number;
 }
-/** The series' cards (src/scene/cards.ts): whose shield and spears they carry, the stage and year of the map behind them, the view every card begins with, and where a title opens whose episode names no place. */
+/** The series' cards (src/scene/cards.ts): whose shield and spears they carry, the stage of the map behind them and its year for an episode without a span, the view every card begins with, and where a title opens whose episode names no place. */
 /** What a series' book tells of: `thorn` revenge, burnt pages that still glow; `laurel` ambition, pages with gilded edges, soaked in red. */
 export const MOTIFS = ["thorn", "laurel"] as const;
 export interface CardSettings {

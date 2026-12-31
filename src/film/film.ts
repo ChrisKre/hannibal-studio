@@ -25,6 +25,7 @@ import type { AddressInfo } from "node:net";
 import { cpus, tmpdir, totalmem } from "node:os";
 import { basename, join } from "node:path";
 import { once } from "node:events";
+import { readWorld } from "../check/world.ts";
 import { cardsOf, type Card, type EpisodeLike, nextEpisode } from "../scene/cards.ts";
 import { lightArg, lightQuery, loadScene, needsRoom, needsThree, sceneSite } from "../scene/command.ts";
 import { shownSpans } from "../scene/shown.ts";
@@ -304,7 +305,7 @@ export async function film(root: string, args: string[]): Promise<number> {
       const read = (id: string) => JSON.parse(readFileSync(join(root, "content", "episodes", `${id}.json`), "utf8")) as EpisodeLike;
       const all = readdirSync(join(root, "content", "episodes")).filter((f) => f.endsWith(".json")).map((f) => read(basename(f, ".json")));
       const ep = read(episode);
-      const cards = cardsOf(ep, nextEpisode(ep, all)).filter((c) => !only.length || only.includes(c.id));
+      const cards = cardsOf(ep, nextEpisode(ep, all), readWorld(root).steps).filter((c) => !only.length || only.includes(c.id));
       if (!cards.length) throw new Error(`no card ${only.join(", ")}; the cards are: ${cardsOf(ep, null).map((c) => c.id).join(", ")}`);
       needsStage(root, cards[0]!.stage);
       for (const c of cards) {

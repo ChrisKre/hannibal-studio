@@ -432,7 +432,7 @@ function boardView(e) {
       <p class="meta">${b.approved ? `Approved: version ${Number(b.approved.version)}, ${esc(stamp(b.approved.at))}.` : "Not approved yet. Comment on any card; tick the ones that are right."} Tags: <span class="tag fact">fact</span><span class="tag reckoned">reckoned, said on screen</span><span class="tag assumed">assumed</span><span class="tag invented">invented for the picture</span></p>
       <div class="hdr"><dl><dt>Stages</dt><dd>${h.stages.map((x) => `${esc(x.stage)} (${esc(x.beats)}): ${esc(x.why)}`).join("<br>")}</dd><dt>Theme</dt><dd>${esc(h.theme)}</dd><dt>Light</dt><dd>${esc(h.light)}</dd><dt>Counters</dt><dd>${esc(h.counters)}</dd><dt>Standards</dt><dd>${esc(h.standards)}</dd><dt>Effects</dt><dd>${esc(h.effects)}</dd><dt>Needs</dt><dd>${list(h.needs)}</dd><dt>Open looks</dt><dd>${list(h.open)}</dd><dt>Ideas</dt><dd>${b.ideas && b.ideas.length ? `<ul>${b.ideas.map(ideaLine).join("")}</ul>` : "none"}</dd><dt>Changes</dt><dd>${list(b.changes.map((c) => `v${c.version}: ${c.what}${(c.answers || []).length ? " (answers " + c.answers.map((n) => "#" + n).join(", ") + ")" : ""}`))}</dd></dl></div>`;
     const cards = b.beats.map((x) => `<article class="card" id="board-${esc(x.id)}">
-      ${x.still_file ? picture(e, b, x, "still", `<img ${lens && x.overlay ? 'class="lensed" ' : ""}src="${esc(x.still_file)}" alt="Still of ${esc(x.id)}${x.still === undefined ? "" : ` at ${Number(x.still)} s`}" loading="lazy">${lens && x.overlay ? lensOf(x) : showPlace && x.overlay ? overlayOf(x) : ""}`) + (lens && x.overlay ? lensBox(x) : "") : `<div class="noimg">No still drawn</div>`}
+      ${x.still_file ? picture(e, b, x, "still", `<img ${lens && x.overlay ? 'class="lensed" ' : ""}src="${esc(x.still_file)}" alt="Still of ${esc(x.id)}${x.still === undefined ? "" : ` at ${Number(x.still)} s`}" loading="lazy">${lens && x.overlay ? lensOf(x) : showPlace && x.overlay ? overlayOf(x) : ""}`) + (lens && x.overlay ? lensBox(x) : "") : `<div class="noimg">${x.loading ? "Loading the picture…" : `No still drawn`}</div>`}
       ${x.also_file ? `<figure class="also">${picture(e, b, x, "also", `<img src="${esc(x.also_file)}" alt="Second picture of ${esc(x.id)}${x.also ? `: ${esc(x.also.scene)} at ${Number(x.also.still)} s` : ""}" loading="lazy">`)}${x.also ? `<figcaption class="meta">${esc(x.also.why)}</figcaption>` : ""}</figure>` : ""}
       ${x.prev_still_file ? `<details class="prev"><summary>Version ${Number(b.version) - 1} of this card</summary><img src="${esc(x.prev_still_file)}" alt="The same card in version ${Number(b.version) - 1}" loading="lazy" onerror="this.closest('details').remove()"></details>` : ""}
       <div class="in"><header style="display:flex;flex-wrap:wrap;gap:6px;align-items:baseline"><h2>${esc(x.id)}</h2>${x.span ? `<span class="meta">${Number(x.span[0]).toFixed(1)}–${Number(x.span[1]).toFixed(1)} s</span>` : x.still !== undefined ? `<span class="meta">${Number(x.still)} s</span>` : ""}${x.changed_in === b.version && b.version > 1 ? `<span class="badge">changed in v${Number(b.version)}</span>` : ""}${x.kept ? `<span class="badge kept">kept</span>` : ""}${tick(e.id, "board:" + x.id, "Looks right")}</header>
@@ -620,8 +620,21 @@ function orphans(e, b) {
   return lost.length ? `<h3>Comments on cards that are gone</h3>${lost.map((c) => `<p class="meta">${esc(c.on.slice(6))}</p>` + fbComment(e, b, c)).join("")}` : "";
 }
 
+/** A storyboard's pictures come in one file (`pack`); it is loaded once, when its episode is opened. */
+async function unpack(b) {
+  const pack = b.pack, waits = b.beats.map((x) => [x, x.still_file, x.also_file, x.prev_still_file]);
+  delete b.pack;
+  for (const [x] of waits) { x.loading = !!x.still_file; x.still_file = x.also_file = x.prev_still_file = null; }
+  const at = {};
+  try {
+    for (const p of await (await fetch(pack)).json()) at[p.file] = URL.createObjectURL(new Blob([Uint8Array.from(atob(p.base64), (c) => c.charCodeAt(0))], { type: p.type }));
+  } catch (err) { toast("The pictures of this storyboard could not be loaded. Reload the page to try again.", true); }
+  for (const [x, still, also, prev] of waits) { x.loading = false; x.still_file = at[still] || null; x.also_file = at[also] || null; x.prev_still_file = at[prev] || null; }
+  render();
+}
 function render() {
   const e = cur && ep(cur);
+  if (e) for (const b of e.boards) if (b.pack) unpack(b);
   const y = window.scrollY;
   document.getElementById("view").innerHTML = e ? episode(e) : cur === "elements" && data.elements ? elementsPage() : cur === "sounds" && data.sounds ? soundsPage() : cur === "series" && data.series ? seriesPage() : overview();
   if (!db) st("Saving is not available here: comments and ticks are lost when you leave. Open the page on claude.ai, signed in.");

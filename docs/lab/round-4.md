@@ -36,6 +36,17 @@
 - **Covered at the deepest moment, in our reckoning:** Hamburg 32 %, Berlin 34 %, Köln 42 %, Stuttgart 49 %, München 50 %.
 - **Drawn or stretched:** the corona, the lamps of the towns, the fields; heights are half as steep again; the Sun grows a little more slowly than the camera draws back, so that the bite stays visible.
 
+### Third look: one shadow, from the Atlantic to Luxor
+
+![The Atlantic, Gibraltar in daylight and in the dark, Libya, Luxor, 2081](evidence/eclipse-3.jpg)
+
+- **Why again:** the owner on 31 December: "Not yet, change it". He had not said what bothers him, so this follows the lab's own guess: the second trial jumped between four places, and Hannibal's part felt tacked on.
+- **What is new:** one shadow and one clock, which only runs forward. Hannibal is out. Day turns into night in the picture, at Gibraltar and at Luxor. A small window shows the Sun over Munich at the same second; on the page the viewer picks his town. The end jumps to 3 September 2081, the next total eclipse over Germany, dark at Lake Constance.
+- **Reckoned:** the shadow runs at 8,000 km/h over the Atlantic and 2,400 at Luxor; the dark lasts 4:29 at Gibraltar, 5:43 at Sfax, 6:25 at Luxor (2 to 6 seconds longer than published values, as before). In 2081 it is total in Konstanz, Friedrichshafen and Freiburg, and 99.8 % in Munich.
+- **Not reckoned or left out:** the picture is brightened in the dark, as an eye would do, by a rule of taste; the fields along the Nile are made up and Luxor has no houses; corona, lamps and the orange rim of the shadow are painted.
+
+- **The owner's answer, 31 December:** "We don't need the clip yet. I doubt I will use it for Hannibal". So it waits, and episode 7 does without it. The day itself is fixed: a film would have to be online before 2 August 2027.
+
 ## The king who was never at home
 
 ![1251, the Baltic, 1266, the days in each place](evidence/king.jpg)
@@ -93,6 +104,7 @@ cd scratch/lab/eclipse && python get.py 6 -40 0 75 65 /tmp/geo/med6.npz && pytho
 cd ../king && python ../eclipse/get.py 9 6 44.5 25 56 /tmp/geo/king9.npz && python days.py && python bake.py && python clip.py king.mp4
 cd ../live && python ../eclipse/get.py 12 5.70 44.88 7.40 45.52 /tmp/geo/alps12.npz && python prep.py /tmp/geo/alps12.npz OUT   # then index.html and the fonts Almendra-Bold and Fondamento beside it
 python get.py 9 -14 31 2 41 /tmp/ecl2/gib9.npz && python get.py 11 -7 35 -4 37.2 /tmp/ecl2/gib11.npz && python get.py 11 13.6 40.2 16.6 42 /tmp/ecl2/arp11.npz && SS=.667 python clip2.py eclipse-2.mp4   # in eclipse/, after clip.py's data
+python get.py 12 31.9 25.2 33.2 26.3 /tmp/ecl2/lux12.npz && python get.py 9 27 21 38 30 /tmp/ecl2/lux9.npz && SS=.667 python clip3.py eclipse-3.mp4 && python towns.py towns.json   # in eclipse/, after clip2.py's data; the bed of sound is `noise.py shadow`
 python ../eclipse/get.py 13 12.0 43.9 12.75 44.6 /tmp/rub/r13.npz && python prep_rubicon.py /tmp/rub/r13.npz OUT   # in live/, then night.html as index.html and the two fonts beside it
 ```
 

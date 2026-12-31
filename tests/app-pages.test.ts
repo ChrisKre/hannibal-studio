@@ -8,7 +8,7 @@ import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { afterEach, test } from "node:test";
 import { type Fact, Project, type Script, scriptHash } from "../src/check/content.ts";
-import { boardsOf, pagesData, pagesSeries, writePages } from "../src/app/pages.ts";
+import { boardsOf, keepPictures, packBoards, type PackedPicture, pagesData, pagesSeries, writePages } from "../src/app/pages.ts";
 
 const made: string[] = [];
 afterEach(() => {
@@ -159,4 +159,32 @@ test("a storyboard without a scene shows its drawn pictures", () => {
   assert.equal(b1!.still_file, "stills/two/v2/b1.jpg");
   assert.equal(b1!.also_file, "stills/two/v2/b1-2.png");
   assert.equal(b2!.still_file, null, "never the picture of another version");
+});
+
+test("a storyboard's pictures go into one file; other files stay", () => {
+  const t = project();
+  t.put("content/briefs/s.json", { script: "s", episode: "two", version: 2, beats: [{ id: "b1", sources: [] }, { id: "b2", sources: [] }] });
+  for (const f of ["stills/two/v2/b1.jpg", "stills/two/v2/b1-2.png", "stills/blocks/ram.jpg"]) t.put(`out/${f}`, `picture ${f}`);
+  t.put("renders/boards/s/v2/b1.jpg", "one");
+  t.put("renders/boards/s/v2/b1-2.png", "two");
+  const boards = boardsOf(t.root, "two");
+  const dir = join(t.root, "out");
+  assert.equal(packBoards(dir, { episodes: [{ id: "two", boards }] as unknown as ReturnType<typeof pagesData>["episodes"] }), 1);
+  assert.equal(boards[0]!.pack, "stills/two/s-v2.json");
+  const pictures = JSON.parse(readFileSync(join(dir, boards[0]!.pack!), "utf8")) as PackedPicture[];
+  assert.deepEqual(pictures.map((x) => [x.file, x.type]), [["stills/two/v2/b1.jpg", "image/jpeg"], ["stills/two/v2/b1-2.png", "image/png"]]);
+  assert.match(Buffer.from(pictures[0]!.base64, "base64").toString(), /picture stills\/two\/v2\/b1\.jpg/, "what ffmpeg cannot read stays as it is");
+  assert.ok(!existsSync(join(dir, "stills/two/v2/b1.jpg")));
+  assert.ok(existsSync(join(dir, "stills/blocks/ram.jpg")));
+});
+
+test("a build without pictures keeps those of the live page, of the same version only", () => {
+  const board = (version: number, more = {}) => ({ episodes: [{ id: "two", boards: [{ id: "s", version, beats: [{ id: "b1", still_file: null, ...more }] }] }] }) as unknown as Parameters<typeof keepPictures>[0];
+  const live = board(2, { still_file: "stills/two/v2/b1.jpg" });
+  live.episodes[0]!.boards[0]!.pack = "stills/two/s-v2.json";
+  const same = board(2), newer = board(3);
+  assert.equal(keepPictures(same, live), 1);
+  assert.equal(same.episodes[0]!.boards[0]!.pack, "stills/two/s-v2.json");
+  assert.equal(same.episodes[0]!.boards[0]!.beats[0]!.still_file, "stills/two/v2/b1.jpg");
+  assert.equal(keepPictures(newer, live), 0);
 });

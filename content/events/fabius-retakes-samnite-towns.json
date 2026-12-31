@@ -18,5 +18,14 @@
   ],
   "topics": [
     "allegiance"
+  ],
+  "changes": [
+    {
+      "place": "compsa",
+      "holder": "rome",
+      "facts": [
+        "livy-fabius-retakes-samnite-towns"
+      ]
+    }
   ]
 }

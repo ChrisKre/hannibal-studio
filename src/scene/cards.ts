@@ -9,6 +9,8 @@
  * Cards claim nothing: the map is the series' map, the realms show what their own facts say (as in every scene), and the
  * words are the episode's own title, number and part titles. Spears, thorns and shields are ornament.
  */
+import type { Step } from "../map/world.ts";
+import type { Then } from "./block-map.ts";
 import type { CameraKey, Pair, SceneFile, Script } from "./model.ts";
 import { CARDS, type CardView, type Side, TITLE as SERIES } from "./settings.ts";
 
@@ -28,8 +30,8 @@ export interface Card {
   stage: string;
   /** The camera over the map behind the page: each key a move from second `at` on, `seconds` long. */
   camera: (CardView & { at: number; seconds: number })[];
-  /** The realms of this year BC on the map. */
-  realms: number;
+  /** The moment of the story the map shows: after an event, or at the end of a year BC. */
+  realms: Then;
   /** The series' name, whose shield and spears the page carries, and which chapter it is: every chapter has another piece of skin. */
   series: string;
   side: Side;
@@ -45,6 +47,9 @@ export interface Card {
 export interface EpisodeLike {
   number: number;
   title: string;
+  /** What it tells, and when: from these follows how things stand on its map (`standsOf`). */
+  events?: string[];
+  span?: { from: string; to?: string };
   /** Where the title card's fire opens the map: the place the story begins. The series' own near view without it. */
   opens?: CardView;
   /** `page`: "black" for a part that tells of a night, a death or the fall of a city. `opens`: the land its chapter card shows, else the episode's. */
@@ -75,11 +80,35 @@ export const overlaps = (a: Box, b: Box) => a[0] < b[0] + b[2] && b[0] < a[0] + 
 /** Parts that get no chapter card: the cold open runs before the title, and the title is its own card. */
 const NO_CHAPTER = new Set(["cold-open", "title"]);
 
-/** Every card of an episode. `next` is the next episode of the series outline, if there is one. */
-export function cardsOf(ep: EpisodeLike, next: EpisodeLike | null, of = CARDS): Card[] {
+/** A date BC ("218", "218-11") as a number that grows with time. A year alone counts as its beginning, or as its end. */
+const moment = (date: string, end = false): number => {
+  const [year, month] = date.split("-").map(Number);
+  return -year! * 100 + (month ?? (end ? 99 : 0));
+};
+/**
+ * How things stand on an episode's map: `begins`, right before the first of its events within its span, so that a title
+ * never gives away what the episode tells; `ends`, right after the last one. An event it only looks back or ahead to lies
+ * outside its span and does not count. Without such an event: the end of the year before the span; without a span: `year`.
+ */
+export function standsOf(ep: EpisodeLike, steps: readonly Pick<Step, "id" | "date">[], year: number): { begins: Then; ends: Then } {
+  const { span } = ep;
+  if (!span) return { begins: { year }, ends: { year } };
+  const [from, to] = [moment(span.from), moment(span.to ?? span.from, true)];
+  const told = steps.flatMap((e, i) => (e.date && ep.events?.includes(e.id) && moment(e.date.from) <= to ? [{ i, from: moment(e.date.from), to: moment(e.date.to ?? e.date.from, true) }] : []));
+  const inside = told.filter((e) => e.from >= from);
+  // Dated "209 to 208" in an episode about 208: counts where nothing lies wholly inside.
+  const own = (inside.length ? inside : told.filter((e) => e.to >= from)).map((e) => e.i);
+  const before: Then = { year: Number.parseInt(span.from) + 1 };
+  if (!own.length) return { begins: before, ends: before };
+  return { begins: own[0]! > 0 ? { after: steps[own[0]! - 1]!.id } : before, ends: { after: steps[own.at(-1)!]!.id } };
+}
+
+/** Every card of an episode. `next` is the next episode of the series outline, if there is one; `steps` the story's events in order (src/check/world.ts). */
+export function cardsOf(ep: EpisodeLike, next: EpisodeLike | null, steps: readonly Pick<Step, "id" | "date">[] = [], of = CARDS): Card[] {
   if (!of) throw new Error(`the series "${SERIES}" has no cards: its data/series.json has no "cards" (docs/features/film-and-packaging/formats.md)`);
   const { wide } = of;
-  const base = { page: "parchment", stage: of.stage, realms: of.year, series: SERIES, side: of.side, number: 0 } as const;
+  const { begins, ends } = standsOf(ep, steps, of.year);
+  const base = { page: "parchment", stage: of.stage, realms: begins, series: SERIES, side: of.side, number: 0 } as const;
   const still = [{ ...wide, at: 0, seconds: 0 }];
   const { fire } = TITLE_CLOCK;
   return [
@@ -103,7 +132,7 @@ export function cardsOf(ep: EpisodeLike, next: EpisodeLike | null, of = CARDS): 
       over: `Kapitel ${i + 1}`,
       main: p.title,
     })),
-    { ...base, id: "end", kind: "end", seconds: CARD_SECONDS.end, camera: still, over: next ? "Nächste Folge" : SERIES, main: next ? next.title : "Ende der Serie", free: END_FREE },
+    { ...base, id: "end", kind: "end", realms: ends, seconds: CARD_SECONDS.end, camera: still, over: next ? "Nächste Folge" : SERIES, main: next ? next.title : "Ende der Serie", free: END_FREE },
   ];
 }
 
@@ -126,7 +155,7 @@ export function cardScene(c: Card): { file: SceneFile; script: Script; seconds: 
     camera: c.camera.map((k): CameraKey => ({ at: String(k.at), seconds: k.seconds, look: k.look as Pair, width_km: k.width_km, ease: "in-out" })),
     groups: [],
     texts: [],
-    realms: [{ at: "card", seconds: 0, year: c.realms }],
+    realms: [{ at: "card", seconds: 0, ...c.realms }],
   };
   return { file, script: { title: file.title, beats: [{ id: "card", text: c.main, see: "the card" }] }, seconds: { card: c.seconds } };
 }
