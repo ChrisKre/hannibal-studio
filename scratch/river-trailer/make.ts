@@ -35,28 +35,34 @@ function SHOUT(): string { return "uebergang-geschrei +1.4"; }
 
 /** From the middle of the river towards Hannibal's bank. */
 const BANK = 52;
+const HORSE = -8;
 const bank = ([x, y]: P, by = BANK): P => [Math.round(x - 0.8 * by), Math.round(y + 0.6 * by)];
+/** Down the river along the bank: from there the way over is short and the boats go where their bows point. */
+const DOWN = 260;
+const down = ([x, y]: P): P => [Math.round(x - 0.6 * DOWN), Math.round(y - 0.8 * DOWN)];
 // ---- The boats: larger, and their whole way over the river lies in these seconds. ----------------------------------------
 for (const k of [1, 2, 3]) {
   group(`boote-${k}`).size = 1.8;
   const go = intent(`boote-${k}-ueberfahrt`);
   // From their own bank, a little upstream, straight over: in our scene they wait in the middle of the river and drift down it.
-  const start = go.via[0].points.map((p: P) => bank(p));
+  const start = go.via[0].points.map((p: P) => down(bank(p)));
   const land = go.via.at(-1).points;
   const part = (q: number, sag: number): Any => ({ points: start.map((a: P, i: number) => [0, 1].map((c) => Math.round(a[c]! + q * (land[i][c] - a[c]!) + sag * [-0.6, -0.8][c]!))) });
-  Object.assign(go, { from: `uebergang-boote +${(9 + 0.5 * k).toFixed(1)}`, via: [{ points: start }, part(0.35, 0), part(0.7, 25), { points: land }] });
-  intent(`boote-${k}-warten`).at.points = start;
+  Object.assign(go, { from: `uebergang-boote +${(11 + 0.5 * k).toFixed(1)}`, via: [{ points: start }, part(0.35, 0), part(0.7, 25), { points: land }], facing: 165 });
+  intent(`boote-${k}-warten`).at = { ...intent(`boote-${k}-warten`).at, points: start };
+  intent(`boote-${k}-warten`).facing = 165;
   // As the large boats do: gone while the picture is 50 km wide, where larger boats would lie on each other.
-  armies.intents.push({ ...intent("grosse-boote-weit"), id: `boote-${k}-weit`, group: `boote-${k}` }, { ...intent("grosse-boote-wieder"), id: `boote-${k}-wieder`, group: `boote-${k}`, at: { points: start } });
+  armies.intents.push({ ...intent("grosse-boote-weit"), id: `boote-${k}-weit`, group: `boote-${k}`, vanish: { at: "umweg-insel", seconds: 1 } }, { ...intent("grosse-boote-wieder"), id: `boote-${k}-wieder`, group: `boote-${k}`, at: { points: start }, facing: 165 });
 }
-Object.assign(intent("grosse-boote-fahren"), { from: "uebergang-boote +7", to: "uebergang-kampf +4" });
+Object.assign(intent("grosse-boote-fahren"), { from: "uebergang-boote +7", to: "uebergang-kampf +4", facing: 160 });
 group("grosse-boote").size = 2.4;
+group("pferde").size = 2.2;
 Object.assign(intent("pferde-im-wasser"), { from: "uebergang-boote +8" });
 { // The horses follow from the same bank, a few seconds behind, and stay in the water as long as one sees them.
   const go = intent("pferde-schwimmen");
-  const start = go.via[0].points.map((p: P) => bank(p, -8));
+  const start = go.via[0].points.map((p: P) => down(bank(p, HORSE)));
   intent("pferde-im-wasser").at.points = start;
-  Object.assign(go, { from: "uebergang-boote +12.5", to: "uebergang-kampf +18", via: [{ points: start }, { points: go.via.at(-1).points.map(([x, y]: P) => [x - 45, y + 35]) }], vanish: { at: "uebergang-kampf +26", seconds: 2 } });
+  Object.assign(go, { from: "uebergang-boote +12.5", to: "uebergang-kampf +18", via: [{ points: start }, { points: go.via.at(-1).points.map(([x, y]: P) => [x - 45, y + 35]) }], vanish: { at: "uebergang-kampf +26", seconds: 2 }, facing: 165 });
 }
 
 // ---- The faces: Hannibal behind his boats, Hanno with the shouting. ------------------------------------------------------
