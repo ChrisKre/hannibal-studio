@@ -68,6 +68,13 @@ scene("50km", { ...standoff, camera: [view([1500, -1200], 50)] });
 scene("battle", { ...standoff, camera: [view([-6500, -12500], 5)], troops: [{ at: 0, look: "men" }] });
 // The dive: the blocks stand, the camera sinks from 24 to 5 km, and at about 12 km they turn into their men.
 scene("dive", { ...standoff, camera: [CLOSE, { ...view([-6500, -12500], 4.5, "eins +1", 6) }], troops: [{ at: 0, look: "blocks" }, { at: "eins +2.6", look: "men", seconds: 2.4 }] });
+// The commander named: from second 1 on he grows for 2.5 seconds. The same at 24 and at 5 km.
+const named = units.map((u) => (u.id === "h-front-mitte" ? { ...u, leader: { person: "hannibal", keys: [{ at: "eins +1", show: "large", seconds: 2.5 }] } } : u));
+scene("named", { ...standoff, groups: [...named, ...inside, chain, ...camps] });
+scene("named-5km", { ...standoff, groups: [...named, ...inside, chain, ...camps], camera: [view([-6500, -12500], 5)], troops: [{ at: 0, look: "men" }] });
+// Hanno behind the Volcae: his three units on the places of the fight in #975, his name over the middle one.
+const hanno = ([[-4833, -13185], [-4760, -13476], [-4686, -13767]] as P[]).map((at, i) => ({ ...group({ id: `hanno-${i + 1}`, el: "foot", at, face: 256 }, "carthage"), for: "hanno", facts: ["gauls-caught-from-behind"], banks: [{ at: "eins", river: "rhone", bank: "left", facts: ["gauls-caught-from-behind"] }], ...(i === 1 ? { leader: { person: "hanno" } } : {}) }));
+scene("hanno", { ...standoff, groups: [...units, ...inside, chain, ...hanno, ...camps], camera: [view([-6500, -12500], 5)], troops: [{ at: 0, look: "men" }] });
 // The chain closer by, on its track.
 scene("march", { lines, groups: [...units, ...inside, chain, ...camps], camera: [view([-13800, -12700], 15)] });
 scene("camp", { lines, groups: [...units, ...inside, chain, ...camps], camera: [view([-5200, -12900], 9)] });

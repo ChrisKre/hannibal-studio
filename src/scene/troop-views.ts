@@ -7,7 +7,8 @@
 import style from "../../data/block-style.json" with { type: "json" };
 import { bannerFoot, COMMANDERS, type LeaderStand } from "../kits/banner/index.ts";
 import type { Footing } from "./block-ground.ts";
-import { type BeatTime, ease, type Group, type Mark, place, type Scene, type SceneFile, timeOf } from "./model.ts";
+import { shownAt } from "./host.ts";
+import { type BeatTime, type Group, type Mark, place, type Scene, type SceneFile, timeOf } from "./model.ts";
 import { type Piece, PIECES } from "./pieces.ts";
 
 export const VIEWS = style.views;
@@ -91,21 +92,19 @@ export function checkViews(file: SceneFile, beats: BeatTime[]): void {
 
 /**
  * The commander's banner on close ground: planted where the scene says (`place`), as long as his men stand, or behind the unit
- * it leads. `deep`: how deep that unit is, in metres; `h`: where it looks.
+ * it leads. He is small until a key says "large": then he grows to the size of `banner_large`. `deep`: how deep that unit is, in metres; `h`: where it looks.
  */
 export function bannerClose(s: Scene, g: Group, n: Mark, h: number, deep: number, wide: number, t: number, on: Footing): LeaderStand | null {
   if (!g.leader) return null;
-  let up = 1;
-  for (const k of g.leader.keys ?? []) {
-    const at = timeOf(k.at, s.beats);
-    if (at > t) break;
-    up = mix(up, k.show === "hidden" ? 0 : 1, k.seconds === 0 ? 1 : ease((t - at) / (k.seconds ?? 1)));
-  }
+  const { up, large } = shownAt(g.leader, s.beats, t, 0);
   const alpha = up * n.alpha;
   if (alpha < 0.02) return null;
-  const side = VIEWS.banner * wide;
+  const [small, big] = [VIEWS.banner * wide, VIEWS.banner_large * wide];
+  const side = mix(small, big, large);
+  // Who grows is planted from the beginning where his large cloth has room, so his pole does not wander.
+  const room = g.leader.keys?.some((k) => k.show === "large") ? big : small;
   // Behind a line it stands clear of the troops beside its unit, for the cloth flies over them.
-  const back = 0.5 * deep + (s.file.lines?.some((l) => l.groups.includes(g.id)) ? 1.2 : 0.35) * side;
+  const back = 0.5 * deep + (s.file.lines?.some((l) => l.groups.includes(g.id)) ? 1.2 : 0.35) * room;
   const [x, y] = g.leader.place ? place(s.route, g.leader.place, s.named) : [n.x - Math.cos(h) * back, n.y + Math.sin(h) * back];
-  return { of: `${n.group}/${n.index}`, person: g.leader.person, name: COMMANDERS[g.leader.person]!.name, number: "", x, y, z: bannerFoot(on, x, y, side), side, alpha, large: 0, go: 0 };
+  return { of: `${n.group}/${n.index}`, person: g.leader.person, name: COMMANDERS[g.leader.person]!.name, number: "", x, y, z: bannerFoot(on, x, y, side), side, alpha, large, go: 0 };
 }
