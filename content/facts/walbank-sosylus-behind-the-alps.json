@@ -1,0 +1,14 @@
+{
+  "claim": "Walbank reports the view of Meister that Sosylus was Polybius's main source for Hannibal's route over the Alps",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p769"
+    }
+  ],
+  "status": "compared",
+  "hook": "Whose report lies behind Polybius's story of the Alps? Perhaps that of Sosylus",
+  "compared": {
+    "hash": "dfaea4f9f9106c3e6fe4d92ca29ceef04e961904fb384c8fa06ffd94bc4715ff"
+  }
+}

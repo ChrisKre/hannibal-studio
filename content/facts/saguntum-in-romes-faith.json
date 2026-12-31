@@ -17,7 +17,9 @@
   ],
   "hook": "Rome had a protected friend in Iberia before Hannibal took command",
   "status": "compared",
-  "disputed_by": [],
+  "disputed_by": [
+    "walbank-saguntum-no-formal-alliance"
+  ],
   "compared": {
     "hash": "30649248a5621d9f61d39859a4ce6f2f3ebc88462392e2f10ba9cf3b7442b66a"
   }

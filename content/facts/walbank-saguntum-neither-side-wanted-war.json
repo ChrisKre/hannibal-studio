@@ -1,0 +1,14 @@
+{
+  "claim": "Walbank reports the view of Astin that the road to war began when the opponents of Carthage in Saguntum appealed to Rome after the Roman arbitration, and that neither Rome nor Carthage was looking for war",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p765"
+    }
+  ],
+  "status": "compared",
+  "hook": "One party in one town calls for help, and two great powers slide towards war",
+  "compared": {
+    "hash": "014f842b6c88c602eee8e878eb67ae8c5ba504a79c40eee8b8fdab2d01fc39ed"
+  }
+}

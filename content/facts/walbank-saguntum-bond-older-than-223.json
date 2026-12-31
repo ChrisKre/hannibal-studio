@@ -1,0 +1,14 @@
+{
+  "claim": "Walbank reports that Errington dates the start of the bond between Rome and Saguntum to 223 and lets it arise from the Roman arbitration; he objects that Polybius clearly believed the Saguntines turned to Rome because the bond already existed",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p767"
+    }
+  ],
+  "status": "compared",
+  "hook": "Which came first, Rome's bond with Saguntum or Rome's judgement there?",
+  "compared": {
+    "hash": "6fb3735739cf7c9882bd9f79d038bbfef222c6974077f8186b9524a8ad855f68"
+  }
+}

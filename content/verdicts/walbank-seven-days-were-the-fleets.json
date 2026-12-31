@@ -1,0 +1,9 @@
+{
+  "fact": "walbank-seven-days-were-the-fleets",
+  "hash": "b01865376b39c3c78400961e32c4bf0927709f012195b8bfd3051234a67a3bff",
+  "verdict": "supported",
+  "reason": "Page 780 reports Sumner assigning the seven days to the fleet and explaining the sources' error by the shared day of arrival.",
+  "by": "fact-verifier",
+  "date": "2026-12-31",
+  "doubted": true
+}

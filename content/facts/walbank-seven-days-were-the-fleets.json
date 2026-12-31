@@ -1,0 +1,18 @@
+{
+  "claim": "Walbank reports the view of Sumner that the seven days to New Carthage belong to the fleet: because army and fleet arrived on the same day, the sources wrongly assumed that they had also set out on the same day",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p780"
+    },
+    {
+      "source": "polybius-shuckburgh-10-9",
+      "words": "arriving at New Carthage on the seventh day he pitched his camp on the north of the town"
+    }
+  ],
+  "status": "compared",
+  "hook": "Seven days to New Carthage: perhaps the ships needed them, not the army",
+  "compared": {
+    "hash": "f0dca6347e6e49eae084e7dbf04b1a2bacf3b7910d9396a56baa46b164fc5752"
+  }
+}

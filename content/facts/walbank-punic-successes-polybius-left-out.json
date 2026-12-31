@@ -1,0 +1,17 @@
+{
+  "claim": "Walbank reports the view of Musti that Polybius follows Philinus when he insists that both sides were still strong on land, but leaves out many Punic successes on land in the first part of the war that Philinus, as Diodorus shows, told of",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p758"
+    },
+    {
+      "source": "walbank-polybius-3-1979-p759"
+    }
+  ],
+  "status": "compared",
+  "hook": "Did Carthage win more on land than Polybius lets us see?",
+  "compared": {
+    "hash": "b24c65a432d1c74fc53e8d65e2d476f30f2bd452e38ecab5c70ce0986cd3abc2"
+  }
+}
