@@ -67,6 +67,18 @@ The owner, 30 December 2026, on the bright map of dots: "The look is so bright. 
 ![The country at night](film-style/night-map.jpg)
 ![The gate at night](film-style/night-gate.jpg)
 
+## The opening in it: the first 95 seconds
+
+On 30 December 2026 the owner chose "Blue night, build 95 seconds" and judges the style on it before anything else is made. The clip has the voice, music and noises of the present film; only the pictures are new. **Open:** his judgement.
+
+- **Blue is outside, warm brown is the room.** One warm light in each picture leads the eye.
+- **What the sentence says, the paper does.** 150 lights are the 150 people, then the fence drops in round them, field by field. The plate "Rüterberg" folds down, the older name stands behind it, and at "verschwunden" its letters fall off and leave a faint print.
+- **Lights without a map are signs, not places.** In the shot of the thousands of lost names the lights stand on no map, because we have no list of the places. Only the twelve signs with a name are single real cases.
+
+![A light for each of the 150 people, and the fence](film-style/opening-fence.jpg)
+![The room](film-style/opening-room.jpg)
+![The older name falls off](film-style/opening-name.jpg)
+
 ## What we learned
 
 - **Flat shapes that lie in exactly the same plane turn black** where they overlap. Give each its own height.
@@ -74,6 +86,7 @@ The owner, 30 December 2026, on the bright map of dots: "The look is so bright. 
 - **The names on people and houses are from the list, not their own.** Whether the film has to say so is open.
 - **Cost, measured on the cloud machine (4 cores, no graphics card):** about 13 seconds for a picture of 960 × 540. At ten a second the whole film would take about two days at that size, and several times that at full size. Not tried: the owner's graphics card. The poster and the dots draw a second of film in well under a minute.
 - **Blender draws only the dark paper, the lights are added after.** So the lights are sharp at 1920 × 1080 over a paper picture of half that size, and a new colour costs no new drawing. About 10 seconds for a paper picture, 3 for the lights.
-- **Not tried:** real photos in the paper world, walking figures, and more than 25 seconds in a row.
+- **The opening took about 90 minutes to draw** on the cloud machine: 1,093 pictures of 960 × 540, twelve a second, the lights and words added at 1920 × 1080. The whole film of 21:49 minutes would take about 21 hours like that. Fewer bounces of light and a faster noise filter made it two to three times as fast as the first rounds.
+- **Not tried:** real photos in the paper world.
 
 The pictures and the three clips are in the project's files, folder `episode-1/film-style`.
