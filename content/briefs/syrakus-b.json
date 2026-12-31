@@ -71,7 +71,7 @@
     ],
     "theme": "Block style, signs in the medieval book. No drawn scene; the lane in Leontini, the ship on its stern and the yard of Archimedes could be shown in real men, if the owner wants them.",
     "light": "Given by sources: the night attack of the ships, the night on the wall and the morning after, the last hour before dawn at the harbour. Everything else is assumed and marked on its card.",
-    "counters": "Small men everywhere. Limestone men are Syracuse and the Greek towns of Sicily.",
+    "counters": "Small men everywhere. Limestone men are Greeks: Syracuse and the towns of Sicily.",
     "standards": "Hieronymus, Hippocrates, Archimedes, Marcellus, Appius, Himilco and Hannibal. Archimedes has a banner like a commander: he is one.",
     "effects": "One great fight, the storm on the sea wall (60 to 80 seconds). The storm of Leontini and the land wall take 15 seconds each. Henna is no fight and is not shown as one.",
     "needs": [
@@ -82,7 +82,7 @@
       "Portraits of Archimedes, Hieronymus, Hippocrates, Appius and Himilco"
     ],
     "open": [
-      "Limestone for Syracuse and the Greek towns of Sicily is a proposal",
+      "Limestone for the Greek cities is a proposal",
       "The course of the walls follows the edge of the heights; a map of the ancient city from a book would be better before the scenes are built",
       "The ground of Syracuse and of Henna is new, with this pull request; the coast is today's"
     ]
@@ -214,7 +214,7 @@
         {
           "id": "archimedes",
           "element": "counter.hero",
-          "side": "syracuse",
+          "side": "greeks",
           "for": "archimedes",
           "do": [
             "appear"
@@ -353,7 +353,7 @@
         {
           "id": "hieronymus",
           "element": "counter.hero",
-          "side": "syracuse",
+          "side": "greeks",
           "for": "hieronymus",
           "do": [
             "appear"
@@ -384,7 +384,7 @@
       },
       "effects": [
         "Weather: clear",
-        "Limestone is a new colour: Syracuse and the Greek towns of Sicily",
+        "Limestone is a new colour: the Greek cities",
         "Cannot be drawn yet: a boy's portrait for Hieronymus"
       ],
       "words": [
@@ -446,7 +446,7 @@
         {
           "id": "hieronymus",
           "element": "counter.hero",
-          "side": "syracuse",
+          "side": "greeks",
           "for": "hieronymus",
           "do": [
             "move"
@@ -551,7 +551,7 @@
         {
           "id": "hieronymus",
           "element": "counter.hero",
-          "side": "syracuse",
+          "side": "greeks",
           "for": "hieronymus",
           "do": [],
           "where": "At Syracuse, small",
@@ -653,7 +653,7 @@
         {
           "id": "hieronymus",
           "element": "counter.hero",
-          "side": "syracuse",
+          "side": "greeks",
           "for": "hieronymus",
           "do": [
             "move"
@@ -666,7 +666,7 @@
         {
           "id": "wache",
           "element": "counter.foot",
-          "side": "syracuse",
+          "side": "greeks",
           "do": [
             "move"
           ],
@@ -759,7 +759,7 @@
         {
           "id": "hieronymus",
           "element": "counter.hero",
-          "side": "syracuse",
+          "side": "greeks",
           "for": "hieronymus",
           "do": [
             "move",
@@ -773,7 +773,7 @@
         {
           "id": "verschwoerer",
           "element": "counter.foot",
-          "side": "syracuse",
+          "side": "greeks",
           "do": [
             "appear",
             "move"
@@ -786,7 +786,7 @@
         {
           "id": "wache",
           "element": "counter.foot",
-          "side": "syracuse",
+          "side": "greeks",
           "do": [
             "move"
           ],
@@ -888,7 +888,7 @@
         {
           "id": "haelfte-eins",
           "element": "counter.foot",
-          "side": "syracuse",
+          "side": "greeks",
           "do": [
             "move"
           ],
@@ -900,7 +900,7 @@
         {
           "id": "haelfte-zwei",
           "element": "counter.foot",
-          "side": "syracuse",
+          "side": "greeks",
           "do": [
             "move"
           ],
@@ -912,7 +912,7 @@
         {
           "id": "sprecher",
           "element": "counter.foot",
-          "side": "syracuse",
+          "side": "greeks",
           "do": [
             "move"
           ],
@@ -1019,7 +1019,7 @@
         {
           "id": "buerger",
           "element": "counter.foot",
-          "side": "syracuse",
+          "side": "greeks",
           "do": [
             "move"
           ],
@@ -1031,7 +1031,7 @@
         {
           "id": "hippocrates",
           "element": "counter.hero",
-          "side": "syracuse",
+          "side": "greeks",
           "for": "hippocrates",
           "do": [
             "move"
@@ -1138,7 +1138,7 @@
         {
           "id": "stadtleute",
           "element": "counter.foot",
-          "side": "syracuse",
+          "side": "greeks",
           "do": [],
           "where": "Inside, standing still",
           "facts": [
@@ -1247,7 +1247,7 @@
         {
           "id": "heer",
           "element": "counter.foot",
-          "side": "syracuse",
+          "side": "greeks",
           "do": [
             "move"
           ],
@@ -1259,7 +1259,7 @@
         {
           "id": "bote",
           "element": "counter.horse",
-          "side": "syracuse",
+          "side": "greeks",
           "do": [
             "move"
           ],
@@ -1351,7 +1351,7 @@
         {
           "id": "hippocrates",
           "element": "counter.hero",
-          "side": "syracuse",
+          "side": "greeks",
           "for": "hippocrates",
           "do": [
             "move"
@@ -1364,7 +1364,7 @@
         {
           "id": "kreter",
           "element": "counter.foot",
-          "side": "syracuse",
+          "side": "greeks",
           "do": [
             "move"
           ],
@@ -1463,7 +1463,7 @@
         {
           "id": "hippocrates",
           "element": "counter.hero",
-          "side": "syracuse",
+          "side": "greeks",
           "for": "hippocrates",
           "do": [],
           "where": "In the middle",
@@ -1474,7 +1474,7 @@
         {
           "id": "soldaten",
           "element": "counter.foot",
-          "side": "syracuse",
+          "side": "greeks",
           "do": [
             "move"
           ],
@@ -1571,7 +1571,7 @@
         {
           "id": "soldaten",
           "element": "counter.foot",
-          "side": "syracuse",
+          "side": "greeks",
           "do": [
             "move"
           ],
@@ -1583,7 +1583,7 @@
         {
           "id": "buerger",
           "element": "counter.foot",
-          "side": "syracuse",
+          "side": "greeks",
           "do": [
             "move"
           ],
@@ -1595,7 +1595,7 @@
         {
           "id": "hippocrates",
           "element": "counter.hero",
-          "side": "syracuse",
+          "side": "greeks",
           "for": "hippocrates",
           "do": [
             "move"
@@ -1851,7 +1851,7 @@
         {
           "id": "archimedes",
           "element": "counter.hero",
-          "side": "syracuse",
+          "side": "greeks",
           "for": "archimedes",
           "do": [
             "move"
@@ -1864,7 +1864,7 @@
         {
           "id": "mannschaft",
           "element": "counter.foot",
-          "side": "syracuse",
+          "side": "greeks",
           "do": [
             "appear"
           ],
@@ -2062,7 +2062,7 @@
         {
           "id": "mannschaft",
           "element": "counter.foot",
-          "side": "syracuse",
+          "side": "greeks",
           "do": [],
           "where": "Behind the wall",
           "facts": [
@@ -2166,7 +2166,7 @@
         {
           "id": "schuetzen",
           "element": "counter.foot",
-          "side": "syracuse",
+          "side": "greeks",
           "do": [],
           "where": "Behind the wall",
           "facts": [
@@ -2270,7 +2270,7 @@
         {
           "id": "mannschaft",
           "element": "counter.foot",
-          "side": "syracuse",
+          "side": "greeks",
           "do": [],
           "where": "Behind the wall",
           "facts": [
@@ -2386,7 +2386,7 @@
         {
           "id": "archimedes",
           "element": "counter.hero",
-          "side": "syracuse",
+          "side": "greeks",
           "for": "archimedes",
           "do": [],
           "where": "Behind the wall",
@@ -2516,7 +2516,7 @@
         {
           "id": "mannschaft",
           "element": "counter.foot",
-          "side": "syracuse",
+          "side": "greeks",
           "do": [],
           "where": "Behind the wall",
           "facts": [
@@ -2632,7 +2632,7 @@
         {
           "id": "verteidiger",
           "element": "counter.foot",
-          "side": "syracuse",
+          "side": "greeks",
           "do": [],
           "where": "Behind the wall",
           "facts": [
@@ -3135,7 +3135,7 @@
         {
           "id": "volk",
           "element": "counter.foot",
-          "side": "syracuse",
+          "side": "greeks",
           "do": [
             "appear"
           ],
@@ -3247,7 +3247,7 @@
         {
           "id": "volk",
           "element": "counter.foot",
-          "side": "syracuse",
+          "side": "greeks",
           "do": [],
           "where": "In the theatre",
           "facts": [
@@ -3696,7 +3696,7 @@
         {
           "id": "syrakuser",
           "element": "counter.foot",
-          "side": "syracuse",
+          "side": "greeks",
           "do": [],
           "where": "Inside, at the talks",
           "facts": [
@@ -3811,7 +3811,7 @@
         {
           "id": "buerger",
           "element": "counter.foot",
-          "side": "syracuse",
+          "side": "greeks",
           "do": [
             "move"
           ],
@@ -4168,7 +4168,7 @@
         {
           "id": "verteidiger",
           "element": "counter.foot",
-          "side": "syracuse",
+          "side": "greeks",
           "do": [],
           "where": "Behind the inner wall",
           "facts": [
@@ -4763,7 +4763,7 @@
         {
           "id": "archimedes",
           "element": "counter.hero",
-          "side": "syracuse",
+          "side": "greeks",
           "for": "archimedes",
           "do": [
             "fade"
