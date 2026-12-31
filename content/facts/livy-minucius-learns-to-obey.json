@@ -22,7 +22,9 @@
   "when": "217 BC",
   "hook": "In Livy, Minucius tells his own soldiers to obey the wiser man",
   "status": "compared",
-  "disputed_by": [],
+  "disputed_by": [
+    "hoyos-minucius-confession-too-good"
+  ],
   "compared": {
     "hash": "ea0ed6e6ca9e0b4a71e66d56feabde291ae66ab3f44fea1fd94cc6883b8f30ac"
   }

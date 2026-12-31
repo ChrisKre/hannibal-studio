@@ -1,8 +1,8 @@
 {
   "event": "marcellus-ambushed",
-  "hash": "d013e64062219830adc39210ebd96b9bda241a83ec1fb031d7ece5f2f65a870a",
+  "hash": "58da5f796a2a5962a38268fc07bddcede445a4721e4966f6cb180781f30958ac",
   "verdict": "supported",
-  "reason": "Polybius 10.32 and Livy 27.26-27 both tell of the ambush and his death, and nothing contradicts the guessed 208.",
+  "reason": "Polybius 10.32 and Livy 27.27 [3]-[7], [11] say Marcellus was killed when hidden Numidians attacked his reconnaissance party. The guessed 208 is not contradicted; Lazenby p180 sets the aftermath later than the fighting of 209.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

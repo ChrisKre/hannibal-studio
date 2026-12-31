@@ -1,8 +1,8 @@
 {
   "event": "roman-envoys-at-new-carthage",
-  "hash": "5e8a0cff196317581b2ff2bcf6562bd8a14222d1533168d78c6250d3961d7d90",
+  "hash": "b9d777d06e7b1b4478e3dd8185d35aa14aa3eaa15c847e5ebf838bf6248d5983",
   "verdict": "supported",
-  "reason": "Polybius 3.15 has Hannibal return to New Carthage for the winter, receive the embassy himself and hear the warning about Saguntum; the guessed 220-219 fits Hoyos c7.3 and Goldsworthy p144.",
+  "reason": "Polybius 3.15.3-5 has Hannibal come to New Carthage (Καινὴν πόλιν) for the winter, meet the Roman envoys there in person and be warned off Saguntum; the guessed date 220-219 fits Goldsworthy p144 and Hoyos c7.3.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

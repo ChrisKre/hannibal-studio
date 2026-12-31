@@ -1,8 +1,8 @@
 {
   "event": "hannibal-besieges-cumae",
-  "hash": "bf944e38719f8405d396fb22ec3482af84196bf0afad14d1e21164079de463c0",
+  "hash": "2df27596b038646239d28703aca7d7fb21de69f11135953b9046f9edfd3976eb",
   "verdict": "supported",
-  "reason": "Livy 23.37 has Gracchus defending inside the walls and Hannibal drawing up his line outside, then leaving without success; the same section names Cumae.",
+  "reason": "Livy 23.37 [1]-[10] has Gracchus defend the besieged town from inside its walls, and Hannibal draw up his line before it and leave 'infecta re'; [10] names Cumae. Lazenby p87 dates the attack to 215, and both men are rightly listed as there.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

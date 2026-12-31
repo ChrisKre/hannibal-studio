@@ -143,7 +143,8 @@ export function faultsAt(s: Scene, { drawn, on }: CheckGround, t: number, m: Mom
     }
     for (const [other, those] of stand.slice(i + 1)) {
       const o = groups.get(groupOf(other))!;
-      if (o === g || meets(s, g, o, t)) continue;
+      // Who is on a page and who is real are never in one place.
+      if (o === g || meets(s, g, o, t) || !marks.get(of)!.page !== !marks.get(other)!.page) continue;
       add("others", of, other, list.filter((b) => those.some((q) => Math.hypot(b.x - q.x, b.y - q.y) < INTO * (b.L + q.L))), list.length);
     }
   }

@@ -60,11 +60,13 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - **Every picture of a war series is drawn with the film's own code, storyboards too,** never with a sketch tool of its own. **The series sets how its troops look,** small men for Hannibal and Caesar; a scene changes that only to try something out. [30 Dec](decisions/2026-12-30-one-code-for-every-picture.md)
 - Pages about looks that are out are deleted, the page of old elements too. [26 Dec][26e] [30 Dec](decisions/2026-12-30-everything-legacy-goes.md)
 - **One empire has one colour everywhere:** Carthage dark green, Rome red, Saguntum violet. [8 Dec][8j] [26 Dec][26b]
+- **Close up, troops shown as blocks are few and large,** 9 to a unit of foot, each kind with an outline of its own and a pale slope at its front. The campaign map and films with small men are not touched. [30 Dec](decisions/2026-12-30-large-blocks.md)
 - A block means troops, a round piece means one person, a portrait square means a main character. Hannibal rides with eight small guards, four on wide maps; the guard is a guess and marked as one. There are no standards, but for the commander's banner on the campaign map. [26 Dec][26b] [27 Dec][27b] [29 Dec][29a]
 - The light follows the hour that the story names; without a source for the hour it is marked as a guess. [7 Dec][7f]
 - **The book style covers everything that tells:** signs, date, chapter and caption. Its headings are easy to read and in dark ink, because red belongs to Rome. Names on the map stay in Cinzel. The other sign styles stay available. [30 Dec][30look] [7 Dec][7f]
 - **The low sun, its dark nights and its weather are the light of every war series from now on,** Hannibal and Caesar, without a setting: [style guide](style.md#light). [30 Dec](decisions/2026-12-30-low-sun-is-the-default.md)
 - **The target look of every war series is the low sun:** warm light on the fight, long shadows, dark land around it, on a richer ground, river, smoke and fire ([picture](style.md#the-target)). The workshops work towards it. [30 Dec][30target]
+- **What is only planned, feared, remembered or told is shown on a page:** the land there turns into the parchment of the scorched chronicle, and the figures on it keep the colour of their side. [30 Dec](decisions/2026-12-30-a-page-for-what-does-not-happen.md)
 - **Light is worked on first,** then terrain and trees, water, the signs and cards, fire and fog, cities and camps: every colour is judged in the light. [30 Dec][30look]
 
 ## The campaign map

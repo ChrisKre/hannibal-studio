@@ -1,8 +1,8 @@
 {
   "event": "scipio-retakes-locri",
-  "hash": "a73b681b87b7ee64d4497a0002dfab2cc09995ac3c00f94434583221b982ebed",
+  "hash": "191e1ef344493226ed30773cb2227debfbd63c52ade69cbc8100571d72e1a316",
   "verdict": "supported",
-  "reason": "Livy 29.7 has Hannibal at the walls of Locri and withdrawing once he learns the consul is present, and Hoyos c13.3 puts Scipio himself in the city; the guessed 205 fits the same page.",
+  "reason": "Livy 29.6-7 tells the recovery of Locri and has Hannibal at its walls; Hoyos c13.3 puts Scipio himself in the town, and Livy 29.7 [9] has Hannibal withdraw on sensing the consul's presence. The guessed year 205 agrees with Hoyos c13.3.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

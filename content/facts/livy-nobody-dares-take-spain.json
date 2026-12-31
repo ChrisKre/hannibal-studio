@@ -15,5 +15,8 @@
   "status": "compared",
   "compared": {
     "hash": "c417227f802356ac7b5551118d8fe8c85179e5d89d79a42a841feb2a5f6272d1"
-  }
+  },
+  "disputed_by": [
+    "lazenby-romans-did-not-do-things-like-that"
+  ]
 }

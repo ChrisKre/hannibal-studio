@@ -26,7 +26,8 @@ An effect follows from its second and a few numbers (where, when, how strong) al
 | Highlight | `highlights` | A warm glow runs along a line, such as a river |
 | Fog | `fog` | Dark banks close over the land one side knows nothing of, drift, and tear open again |
 | Weather | `weather` | Rain, a storm with lightning, snow that falls and lies, or mist. The light and the ground change with it ([below](#weather)) |
-| Page of the book | `pages` | The map turns into a page of the scorched chronicle and back ([film and packaging](../film-and-packaging/formats.md#pages-inside-a-scene-pages-773)) |
+| Page | `pages` | The land turns into scorched parchment, for what is planned, feared, remembered or only told ([below](#a-page)) |
+| Page over the whole picture | `leaves` | The map turns into a page of the scorched chronicle and back ([film and packaging](../film-and-packaging/formats.md#pages-inside-a-scene-leaves-773)) |
 | Spotlight | `spotlights`, campaign map only | One realm's land stays lit, the rest goes dark |
 | Night, danger, relief | `moods` | Moonlight, in which fires light what stands round them; the edges darken; a warm light |
 
@@ -55,6 +56,22 @@ Each entry of `weather` is one kind over the whole picture, with its strength an
 **Mist is weather, fog is not knowing.** `fog` covers what one side does not know and hides armies and names; `mist` claims that it was misty. What is invented: the shape of every cloud, bank and puddle, and the wind.
 
 Code: `src/kits/weather/` says what there is at a second, `src/web/block-weather.ts` draws what is in the air, `block-light.ts` the light, `block-land.ts` the ground.
+
+## A page
+
+![A plan, a memory, a doubtful landing and the missing men, each on its page](evidence/page.jpg)
+
+A page shows what is not really happening. When to use it: [style guide](../../style.md#what-is-not-really-happening). The fields: [scene format](../scenes/formats.md#scenes-contentscenesidjson).
+
+- **Who stands on it is seen nowhere else,** and only while it is open: no shadow, no trail, no felled trees. With `takes` he stood there as if he were real, until the page takes him. That is for a story that turns out to be doubtful.
+- **What is real stays real,** also when it stands on the page: a commander, his men, a banner. Names and signs stay readable.
+- **It lies on the ground.** When the camera moves or comes nearer, its edge and its strokes go with the land.
+- **Along a line it opens from the first place on,** as slowly as `opens` says: the way behind an army, with those who did not come along.
+- **Rain and snow** do not fall on it.
+
+**Not possible yet:** a commander with his banner on a page, and a fight worked out block by block on it. The studio refuses both and says why.
+
+What is invented: the shape of the edge, stains and strokes. Code: `src/kits/pages/` says what is open at a second, `src/web/block-page.ts` draws it.
 
 ## Camps
 

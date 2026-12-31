@@ -1,0 +1,14 @@
+{
+  "claim": "Walbank reports the view of Errington that Massalia brought about the Ebro treaty and that Rome went along out of fear of the Gauls; Errington sees no evidence that Rome was interested in Spain",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p760"
+    }
+  ],
+  "status": "compared",
+  "hook": "Did Massalia, and not Rome, want the line at the Ebro?",
+  "compared": {
+    "hash": "2e0d948a0def5587376c2c2a2ef848ec63af6974d38532ca164dae7890694f58"
+  }
+}

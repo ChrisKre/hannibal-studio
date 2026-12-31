@@ -10,5 +10,8 @@
   "status": "compared",
   "compared": {
     "hash": "b99a826cc0a00dd61bea830ea1dc21d329379b51a5b5baa84ad0a20be6d48ba1"
-  }
+  },
+  "disputed_by": [
+    "hoyos-blockade-would-have-worked"
+  ]
 }

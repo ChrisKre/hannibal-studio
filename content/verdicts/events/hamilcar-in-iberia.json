@@ -1,8 +1,8 @@
 {
   "event": "hamilcar-in-iberia",
-  "hash": "2b96451172012efbc3193f78d687cd15467e1d95c01ad30a8f99037a25d11ce9",
+  "hash": "5ac31f089e7b21bbd17def461895e1a1d82e9b2f1286159d0ac5ab2cbe3b4b92",
   "verdict": "supported",
-  "reason": "Polybius 2.1.5-7 (Greek) states the place and that he made many Iberians subject to Carthage; the guessed 237-229 is not contradicted (Hoyos c5.4 and c5.7).",
+  "reason": "Polybius 2.1.5-7 says Hamilcar spent nearly nine years in Iberia and made many Iberians subject to Carthage; no passage contradicts the guessed years, and Hoyos c5.6 still has him campaigning at the end of 229.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

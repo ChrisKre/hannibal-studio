@@ -1,8 +1,8 @@
 {
   "event": "hannibal-leaves-capua-for-rome",
-  "hash": "ba309013d3496d2583bec15ada30d6b0f46f2b0b047e7c768096add40365bddf",
+  "hash": "2f1613318895033ff8c6c5521b46ddeb32c83b9deb9c366ee285a9d47bd004b4",
   "verdict": "supported",
-  "reason": "Polybius 9.5-9.6 and Livy 26.9 tell it; guessed 211 is not contradicted.",
+  "reason": "Polybius 9.5 tells the secret departure with watch-fires left burning; Polybius 9.6 and Livy 26.8 [1] and 26.9 [6] tell how the news reached Rome. Nothing contradicts the guessed year 211.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

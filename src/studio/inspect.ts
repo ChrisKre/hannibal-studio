@@ -7,7 +7,7 @@
  * operation as it is.
  */
 import { waysOf } from "../scene/army-hand.ts";
-import { pieceOf } from "../scene/blocks.ts";
+import { pieceOf } from "../scene/pieces.ts";
 import { fighters } from "../scene/battle.ts";
 import { battleDeeds, type Deed } from "../scene/deeds.ts";
 import { elementOf } from "../scene/elements.ts";

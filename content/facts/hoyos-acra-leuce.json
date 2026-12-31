@@ -10,5 +10,8 @@
   "status": "compared",
   "compared": {
     "hash": "a9790ca4f7206584e0e792f4c94b5b5803711a0de054f2c4064960d165785f40"
-  }
+  },
+  "disputed_by": [
+    "walbank-acra-leuce-on-the-upper-baetis"
+  ]
 }

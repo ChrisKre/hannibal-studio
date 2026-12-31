@@ -10,5 +10,8 @@
   "status": "compared",
   "compared": {
     "hash": "237054b5568fac634e79767862764fc741921fc278b681ce99ca2432706cc8be"
-  }
+  },
+  "disputed_by": [
+    "polybius-six-thousand-surrender"
+  ]
 }

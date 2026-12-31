@@ -4,7 +4,7 @@
  * for the why; it never writes a citation itself. Pure: the check (src/check/content.ts) and the editor page share it.
  */
 import type { SceneFile } from "../scene/model.ts";
-import { type LeafKind, STATES_NOTHING as PAGES_STATE_NOTHING } from "../kits/book/index.ts";
+import { type LeafKind, STATES_NOTHING as LEAVES_STATE_NOTHING } from "../kits/book/index.ts";
 import { KITS } from "../kits/index.ts";
 import { STATES_NOTHING, type SignKind } from "../kits/signs/index.ts";
 
@@ -19,7 +19,7 @@ export function backing(x: Thing): "facts" | "assume" | "why" | "without_fact" |
   if (x.assume?.trim()) return "assume";
   if (x.why?.trim()) return "why";
   // A question, a small map in the corner or a turn of the picture claims nothing.
-  if (x.without_fact?.trim() || STATES_NOTHING.includes(x.sign as SignKind) || PAGES_STATE_NOTHING.includes(x.page as LeafKind)) return "without_fact";
+  if (x.without_fact?.trim() || STATES_NOTHING.includes(x.sign as SignKind) || LEAVES_STATE_NOTHING.includes(x.page as LeafKind)) return "without_fact";
   return null;
 }
 

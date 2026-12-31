@@ -1,8 +1,8 @@
 {
   "event": "twelve-colonies-refuse",
-  "hash": "ebc4ebf0bba1a86941be1d2fefb204ecc40392e18b4c1d155deded9759d7dd20",
+  "hash": "90ff0cc352c2352a8a28f3efce1372126cdebb47174bea2f7e1d3a47f3ec1273",
   "verdict": "supported",
-  "reason": "Livy 27.9 [7] has twelve of the thirty colonies telling the consuls they have no men or money to give, and Goldsworthy p238 states 209.",
+  "reason": "Livy 27.9.7 says twelve of the thirty colonies told the consuls they had no means of giving soldiers and money. The guessed year 209 is confirmed by Goldsworthy p238.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

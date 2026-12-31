@@ -1,8 +1,8 @@
 {
   "event": "gracchus-killed",
-  "hash": "106997e25ea1f02d288b51142289e77fc32e84905ac218ee52dd7accfc296561",
+  "hash": "77f544b260e062da04c147ce75d817ad30cd2695b6f6f9fcc6d565507bc1c983",
   "verdict": "supported",
-  "reason": "25.16 [15]-[24] and 25.17 tell the death; Hannibal receives the body; guessed date uncontradicted.",
+  "reason": "Livy 25.16-17 tells of Gracchus' death in rival versions, with his body or head brought to Hannibal. The event leaves the disputed place open, and no passage contradicts the guessed year 212.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

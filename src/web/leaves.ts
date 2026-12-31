@@ -1,5 +1,5 @@
 /**
- * Draws the pages of the war book inside a scene (scene list `pages`; src/kits/book/): the map turns into the page and the page
+ * Draws the pages of the war book inside a scene (scene list `leaves`; src/kits/book/): the map turns into the page and the page
  * into the map again. A page is laid out for 16:9 and stands in the middle of any other picture. It follows from the scene and its
  * second; what is kept here only saves drawing the same thing again.
  */
@@ -49,7 +49,7 @@ function take(blocks: BlockView, key: string, make: () => Kept): Kept {
   return k;
 }
 /** The page of a moment, the last of its list. */
-export const leafNow = (m: Moment): LeafNow | null => (m.effects.pages?.at(-1) as LeafNow | undefined) ?? null;
+export const leafNow = (m: Moment): LeafNow | null => (m.effects.leaves?.at(-1) as LeafNow | undefined) ?? null;
 
 /** For a turn: draws the picture that stood before it, once, before the picture of the moment is drawn. */
 export function before(blocks: BlockView, scene: Scene, n: LeafNow, W: number, H: number, more: string, draw: (ctx: CanvasRenderingContext2D) => void): void {
@@ -78,7 +78,7 @@ export function drawLeaf(ctx: CanvasRenderingContext2D, blocks: BlockView, scene
   map.getContext("2d")!.drawImage(ctx.canvas, -left, -top);
   const who = x.who ?? [], has = who.map((q) => faces.has(q));
   const px = (p: readonly [number, number]): [number, number] => { const [a, b] = blocks.px([p[0], p[1]]); return [((a - left) * 1280) / w, ((b - top) * 1280) / w]; };
-  const { page } = take(blocks, show(scene, x, w, h) + more, () => ({ key: show(scene, x, w, h) + more, page: new Page(leafLook(x, n, px, has, 3 + (scene.file.pages ?? []).findIndex((q) => q.id === x.id)), w, h, who.flatMap((q) => faces.get(q) ?? [])) }));
+  const { page } = take(blocks, show(scene, x, w, h) + more, () => ({ key: show(scene, x, w, h) + more, page: new Page(leafLook(x, n, px, has, 3 + (scene.file.leaves ?? []).findIndex((q) => q.id === x.id)), w, h, who.flatMap((q) => faces.get(q) ?? [])) }));
   const t = clockOf(n), passage = n.goes > 0 ? { ...way("out", n.goes), leaves: true } : n.came < 1 ? { ...way("in", n.came), leaves: false } : undefined;
   if (w < W || h < H) {
     ctx.globalAlpha = Math.min(n.came, 1 - n.goes);

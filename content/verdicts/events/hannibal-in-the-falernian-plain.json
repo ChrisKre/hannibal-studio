@@ -1,8 +1,8 @@
 {
   "event": "hannibal-in-the-falernian-plain",
-  "hash": "76954dfb29b5fc54365e79cbe03b20dc64bf87fcef645c99fde46c8642a20e49",
+  "hash": "0d932afbcb92cae2db808e4398cbc8816b7ee1c8bfcb6e7f397262be053200ce",
   "verdict": "supported",
-  "reason": "Livy 22.13.9-22.14 and Polybius 3.92.1-7 (Greek) have Hannibal ravage the Falernian plain while Fabius keeps to the hill slopes and Minucius urges battle. No place is given, and the guessed 217 BC is not contradicted.",
+  "reason": "Polybius 3.92 [2]-[7] has Hannibal ravaging the plain while Fabius keeps to the mountain skirts and Minucius presses to go down; Livy 22.13-14 agrees. The year 217 is marked guessed and nothing contradicts it.",
   "by": "fact-verifier",
-  "date": "2026-12-21"
+  "date": "2026-12-31"
 }

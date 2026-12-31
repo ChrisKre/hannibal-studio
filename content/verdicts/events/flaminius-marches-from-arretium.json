@@ -1,8 +1,8 @@
 {
   "event": "flaminius-marches-from-arretium",
-  "hash": "6a429e258ea3e97a4b213fd38b1a1b5cee8aa01703b3ec5f5620f4ad5b5fda78",
+  "hash": "7c8b45e9cad63a467c93b569e47abc5d36151e9034eefae6edf4007cb02c6477",
   "verdict": "supported",
-  "reason": "Livy 22.3 has Flaminius storm out of his council against its advice and set the army moving from Arretium; the guessed year 217 fits Hoyos c7.5.",
+  "reason": "Livy 22.3 [7]-[14] has Flaminius at Arretium break from the council, whose other members all advised waiting for his colleague, and set the column marching. The guessed year 217 fits Hoyos c7.5.",
   "by": "fact-verifier",
-  "date": "2026-12-30"
+  "date": "2026-12-31"
 }

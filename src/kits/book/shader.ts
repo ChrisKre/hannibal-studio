@@ -4,6 +4,9 @@
  */
 export const VERTEX = "varying vec2 v; void main() { v = uv; gl_Position = vec4(position.xy, 0., 1.); }";
 
+/** Goatskin where it is dark and where it is light, burnt, and the ink on it: for the cards and the pages on the map (src/web/block-page.ts). */
+export const SKIN = { dark: "vec3(.50, .36, .20)", light: "vec3(.93, .81, .58)", burnt: "vec3(.12, .065, .035)", ink: "vec3(.10, .050, .022)" };
+
 const NOISE = /* glsl */ `
 precision highp float;
 varying vec2 v;
@@ -79,7 +82,7 @@ void window(sampler2D m, vec4 b, vec4 at, vec4 h, vec2 start) {
 vec3 skin(vec2 q) {
   float grain = cloud(q / 2.6), patch_ = cloud(q / 120.);
   if (black > .5) return mix(mix(vec3(.030, .027, .032), vec3(.036, .012, .022), laurel), mix(vec3(.105, .086, .080), vec3(.125, .040, .070), laurel), patch_ * .8 + .25 * noise(vec2(q.x / 3. + 6. * cloud(q / 50.), q.y / 26.))) * (.75 + .5 * grain);
-  vec3 c = mix(vec3(.50, .36, .20), vec3(.93, .81, .58), smoothstep(.2, .75, patch_)) * (.86 + .24 * grain);
+  vec3 c = mix(${SKIN.dark}, ${SKIN.light}, smoothstep(.2, .75, patch_)) * (.86 + .24 * grain);
   c *= 1. - .24 * smoothstep(.55, .72, cloud(q / 210. + 31.));
   vec2 near = min(p, size - p);
   float burnt = min(near.x, near.y) + (cloud(q / 52. + 11.) - .5) * 92. + (cloud(q / 9.) - .5) * 16.;
@@ -92,7 +95,7 @@ vec3 skin(vec2 q) {
     c = mix(c, vec3(.86, .61, .22) * shine, leaf);
     return mix(c, vec3(.040, .008, .012) * (.7 + .6 * grain), 1. - smoothstep(8., 10., cut_));
   }
-  c *= mix(vec3(1.), vec3(.12, .065, .035), 1. - smoothstep(0., 84., burnt));
+  c *= mix(vec3(1.), ${SKIN.burnt}, 1. - smoothstep(0., 84., burnt));
   c = mix(c, vec3(.012, .009, .008), 1. - smoothstep(8., 10., burnt));
   float glow = exp(-abs(burnt - 10.) / 3.2) * (.45 + .55 * sin(t * 2.3 + cloud(p / 30.) * 22.)) * smoothstep(.46, .62, cloud(q / 63. + vec2(t * .12, 0.)));
   return c + fire(clamp(glow, 0., 1.)) * glow * 1.5;
@@ -125,7 +128,7 @@ void main() {
     lit = mix(lit, vec3(.93, .66, .28) * (candle * .95 + .12) * (.7 + .5 * grain), inked * .7);
   } else {
     lit *= 1. - .32 * tool;
-    lit = mix(lit, vec3(.10, .050, .022), inked * .86);
+    lit = mix(lit, ${SKIN.ink}, inked * .86);
     lit *= min(1., 1. / max(max(lit.r, lit.g), .001));
   }
 

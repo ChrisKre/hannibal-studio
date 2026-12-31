@@ -1,8 +1,8 @@
 {
   "event": "syracuse-falls",
-  "hash": "57f9b7ef752fce1f4b7f7a10da73ae8501c788489edafdd8fb91732ea34a68f6",
+  "hash": "cac816cb38b1fd7ca8fe7935d8b102df455ab5d83c5333bed9e47b2e9b06f213",
   "verdict": "supported",
-  "reason": "25.31 has Marcellus answer the city's envoys on the spot, the city plundered and Archimedes killed by a soldier.",
+  "reason": "Livy 25.31.8-11 tells the capture of Syracuse and the killing of Archimedes there; in 25.31.2-7 Marcellus, besieging the city, answers its envoys, and 25.30.8 has him attack Achradina. The guessed year 212 agrees with Lazenby p115.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

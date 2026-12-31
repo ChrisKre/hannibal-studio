@@ -1,8 +1,8 @@
 {
   "event": "carthage-fails-to-save-syracuse",
-  "hash": "be37626b303c9e251fbfcf2bab6898b1bf4e49e2fe5ab18a47fd6a0d8cdcd611",
+  "hash": "32eca16491019542d7d3b12e74fcc87934104eb59758e37f2ab0a793536280ed",
   "verdict": "supported",
-  "reason": "Livy 25.26.14 has the army and Hippocrates die of disease, 25.27.12 has Bomilcar sail off, and Hoyos c11.2 fits the guessed 212.",
+  "reason": "Livy 25.26 [12]-[14] has the Carthaginian army at Syracuse perish of the plague together with Hippocrates, and 25.27 [12] has Bomilcar sail off to Tarentum. The guessed year 212 agrees with Hoyos c11.2.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

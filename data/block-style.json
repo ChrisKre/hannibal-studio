@@ -35,7 +35,8 @@
   },
   "blocks": {
     "about": "How a block is finished (#551). edge: the one dark line round its top, its width in pixels at 1080 and how much of the block's colour is left in it; it goes on blocks too small to carry it",
-    "edge": { "width": 1.07, "tone": 0.45 }
+    "edge": { "width": 1.07, "tone": 0.45 },
+    "piece": { "about": "a cut piece, how scenes in blocks draw them close up: rim and front: how wide the edge and the pale slope at the front are, against the block's shorter side; tone: how light the top is against its colour; bronze: how much of it is in the edges; relief and gloss: how high the sign stands and how much the piece shines", "rim": 0.075, "front": 0.18, "tone": 1.05, "bronze": 0.2, "relief": 0.9, "gloss": 0.2 }
   },
   "fire": {
     "about": "Fire and smoke: how fast they go, in lives a second of one flame and one puff of smoke, how many times its own radius a fire shines, and how light smoke is by evening. The tempo belongs to the slow fights (docs/features/encounters/formats.md, Tempo)",
@@ -66,16 +67,16 @@
     },
     "unit_width": 0.02, "column": { "files": 3, "larger": 1.75 }, "border_block": 0.0052, "border_gap": { "firm": 1.06, "approximate": 1.75, "disputed": 3.2 }, "guard": 4 },
   "pieces": {
-    "about": "files side by side, ranks one behind the other; gap: from middle to middle, [along the march, across]; block: [length, width, height]; mark: on each block close up, once over the whole unit on a campaign map (each: on each block there too); loose: how far a block may stand off its place",
-    "block.foot": { "files": 5, "ranks": 5, "gap": [16.4, 16.4], "block": [14.4, 14.4, 13], "mark": "x" },
-    "block.light": { "files": 4, "ranks": 3, "gap": [24, 23], "block": [10, 10, 8.5], "mark": "dart", "each": true, "loose": 5 },
-    "block.slingers": { "files": 4, "ranks": 3, "gap": [24, 23], "block": [10, 10, 8.5], "mark": "stone", "each": true, "loose": 5 },
-    "block.horse": { "files": 4, "ranks": 3, "gap": [27, 17], "block": [24, 12.6, 15], "mark": "slash" },
-    "block.numidians": { "files": 4, "ranks": 3, "gap": [30, 24], "block": [18, 8.6, 11], "mark": "slash", "each": true, "loose": 8 },
-    "block.elephants": { "files": 2, "ranks": 2, "gap": [44, 38], "block": [31, 24, 27], "mark": "tusk", "each": true },
-    "block.baggage": { "files": 2, "ranks": 7, "gap": [19, 15], "block": [13, 9.5, 9], "mark": "pack", "each": true, "loose": 1.6 },
-    "block.legion": { "files": 6, "ranks": 6, "gap": [12.6, 12.6], "block": [11.6, 11.6, 12], "mark": "x", "groups_of": 2 },
-    "block.gauls": { "files": 5, "ranks": 5, "gap": [17.5, 17.5], "block": [14, 14, 13], "mark": "x" },
+    "about": "files side by side, ranks one behind the other; gap: from middle to middle, [along the march, across]; block: [length, width, height]; mark: on each block close up, once over the whole unit on a campaign map (each: on each block there too); loose: how far a block may stand off its place. large: what a scene drawn as blocks from beginning to end gets in their place (owner, 30 December 2026): fewer, larger blocks on about the same ground; the campaign map and scenes with small men keep the first numbers",
+    "block.foot": { "files": 5, "ranks": 5, "gap": [16.4, 16.4], "block": [14.4, 14.4, 13], "mark": "x", "large": { "files": 3, "ranks": 3, "gap": [27.3, 27.3], "block": [24.8, 24.8, 18] } },
+    "block.light": { "files": 4, "ranks": 3, "gap": [24, 23], "block": [10, 10, 8.5], "mark": "dart", "each": true, "loose": 5, "large": { "files": 3, "ranks": 2, "gap": [35, 30], "block": [17, 17, 12] } },
+    "block.slingers": { "files": 4, "ranks": 3, "gap": [24, 23], "block": [10, 10, 8.5], "mark": "stone", "each": true, "loose": 5, "large": { "files": 3, "ranks": 2, "gap": [35, 30], "block": [17, 17, 12] } },
+    "block.horse": { "files": 4, "ranks": 3, "gap": [27, 17], "block": [24, 12.6, 15], "mark": "slash", "large": { "files": 3, "ranks": 2, "gap": [44.5, 26], "block": [41.5, 23, 21] } },
+    "block.numidians": { "files": 4, "ranks": 3, "gap": [30, 24], "block": [18, 8.6, 11], "mark": "slash", "each": true, "loose": 8, "large": { "files": 3, "ranks": 2, "gap": [46, 33], "block": [33, 15.5, 16] } },
+    "block.elephants": { "files": 2, "ranks": 2, "gap": [44, 38], "block": [31, 24, 27], "mark": "tusk", "each": true, "large": { "gap": [62, 50], "block": [46, 35, 32] } },
+    "block.baggage": { "files": 2, "ranks": 7, "gap": [19, 15], "block": [13, 9.5, 9], "mark": "pack", "each": true, "loose": 1.6, "large": { "gap": [24, 19], "block": [18, 13, 12] } },
+    "block.legion": { "files": 6, "ranks": 6, "gap": [12.6, 12.6], "block": [11.6, 11.6, 12], "mark": "x", "groups_of": 2, "large": { "files": 3, "ranks": 3, "gap": [27, 23], "block": [24.8, 24.8, 18], "groups_of": 1, "each": true } },
+    "block.gauls": { "files": 5, "ranks": 5, "gap": [17.5, 17.5], "block": [14, 14, 13], "mark": "x", "large": { "files": 3, "ranks": 3, "gap": [28.5, 28.5], "block": [24.4, 24.4, 18] } },
     "block.commander": { "portrait": 45, "guard": 8, "guard_block": [9.4, 9.4, 10.5], "guard_rim": "#8a672f" },
     "block.person": { "round": 30, "rim": "#b98a3a" }
   },

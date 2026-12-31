@@ -31,5 +31,8 @@
   "status": "compared",
   "compared": {
     "hash": "8dd1e95aabcd8d43e884ee49544267dd11c6c213e3cd5651f8cd0909b2812336"
-  }
+  },
+  "disputed_by": [
+    "lazenby-hannos-speech-suspect"
+  ]
 }

@@ -1,8 +1,8 @@
 {
   "event": "marcellus-wins-at-nola-again",
-  "hash": "49d76d4f3297152f6ce25c02c152998276c0eb79b88f8b5216b9ec2b49cbba2f",
+  "hash": "7d06f48bed41bcb427fcc0786e9ff87404e26ba3712e73acfda9cfacde3999b5",
   "verdict": "supported",
-  "reason": "Livy 23.45 has both generals urging on their men in the battle for Nola, and 23.46 has Marcellus return into the town and Hannibal leave it afterwards; the guessed 215 fits Hoyos c11.1.",
+  "reason": "Livy 23.45 has both Marcellus and Hannibal urging on their men in the battle, with Nola as the prize and an earlier repulse from Nola the year before; 23.46 [3] has Marcellus lead his men back into Nola. Nothing contradicts the guessed year 215.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

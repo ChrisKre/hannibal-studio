@@ -1,0 +1,14 @@
+{
+  "claim": "Walbank reports the view of Errington that the story of Hannibal's oath became known only after Hannibal had told it to Antiochus, and that it stood neither in Fabius nor in Silenus",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p764"
+    }
+  ],
+  "status": "compared",
+  "hook": "Did anyone know of the oath before Hannibal told the king?",
+  "compared": {
+    "hash": "f14c638c28f5fb6bcda07590b4f2d5e0f87c7eee5b6e2dc116ec8c00567c4ab8"
+  }
+}

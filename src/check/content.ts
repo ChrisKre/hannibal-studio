@@ -30,7 +30,7 @@ import { readSounds } from "../sound/catalogue.ts";
 import { musicPicks, musicProblems, type MusicFile } from "../sound/music.ts";
 import { beatTimes, words } from "../scene/model.ts";
 import { COMMANDERS } from "../kits/banner/index.ts";
-import { pageProblems } from "../kits/book/index.ts";
+import { leafProblems } from "../kits/book/index.ts";
 import { numbersIn, signProblems } from "../kits/signs/index.ts";
 import { countProblems } from "../scene/counts.ts";
 import { MAP_CELL } from "../scene/block-ground.ts";
@@ -661,8 +661,8 @@ export function checkProject(root: string, only?: string[]): Issue[] {
         out.push(...paceProblems(s, paceSpans(s)).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));
         // Signs over the map (#616): facts behind each, numbers only from facts, one a sentence.
         out.push(...signProblems(s, (f) => p.read<{ claim: string }>("facts", f)?.claim ?? null).map((x) => ({ level: x.level, where: `scenes/${id}`, text: x.text })));
-        // The pages of the book inside a scene (#773): facts behind each, and what they point at stands still.
-        out.push(...pageProblems(s, (f) => p.read<{ claim: string }>("facts", f)?.claim ?? null, {
+        // Pages of the book over the whole picture (#773): facts behind each, and what they point at stands still.
+        out.push(...leafProblems(s, (f) => p.read<{ claim: string }>("facts", f)?.claim ?? null, {
           at: (w) => timeOf(w, s.beats),
           still: (a, b) => { const v = [a, (a + b) / 2, b - 0.001].map((t) => momentOf(s, t).view); return v.every((q) => Math.hypot(q.x - v[0]!.x, q.y - v[0]!.y) < q.mpu && Math.abs(q.mpu / v[0]!.mpu - 1) < 0.001); },
           numbers: numbersIn,

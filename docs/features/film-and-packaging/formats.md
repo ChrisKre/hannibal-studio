@@ -50,12 +50,12 @@ Every episode opens and ends the same way, made from its episode file and the se
 
 Each card goes to `renders/films/cards-EPISODE/CARD.mp4` with its report. [`master`](#the-finished-film-npm-run-master-327) places them between the shots.
 
-## Pages inside a scene (`pages`, #773)
+## Pages inside a scene (`leaves`, #773)
 
-For a sentence or two the picture of a scene turns into a page of the book and back into the map. A scene file lists them in `pages`; `src/kits/book/index.ts` says what is allowed, `leaves.ts` has the layouts, `src/web/leaves.ts` draws them. In the editor they stand in the timeline, in the evidence lens and in the list of things; they are written by the agent's tools (`add` to `pages`), not by a click yet.
+For a sentence or two the picture of a scene turns into a page of the book and back into the map. A scene file lists them in `leaves`; `src/kits/book/index.ts` says what is allowed, `leaves.ts` has the layouts, `src/web/leaves.ts` draws them. In the editor they stand in the timeline, in the evidence lens and in the list of things; they are written by the agent's tools (`add` to `leaves`), not by a click yet.
 
 ```json
-"pages": [{ "id": "heer", "page": "numbers", "from": "am-ebro", "to": "am-ebro.end", "words": "Hannibals Heer", "note": "Mann", "source": "Polybius",
+"leaves": [{ "id": "heer", "page": "numbers", "from": "am-ebro", "to": "am-ebro.end", "words": "Hannibals Heer", "note": "Mann", "source": "Polybius",
   "lines": [{ "words": "am Ebro", "number": 102000, "facts": ["…"] }, { "words": "an der Rhône", "number": 46000, "facts": ["…"] }] }]
 ```
 
@@ -79,6 +79,7 @@ For a sentence or two the picture of a scene turns into a page of the book and b
 - **Who has no portrait** is shown by the shield of their side. One spear stands for 1, 2 or 5 with noughts, so that no row needs more than 22; the page says for how many.
 - **Checked** (`npm run check`): facts or `assume` behind every page but `question` and `turn`; facts behind each telling and number, and the number in one of them; leaders the series knows; one page at a time; the camera stands still under a `plan` and a `thing`. A sign or a text under a page is a warning.
 - **Pictures that are not 16:9** show the page in the middle, dark round it. Ways between two scenes of a film are not built.
+- **Not the same as `pages`:** those turn [a piece of the land](../effects/README.md#a-page) into parchment while the scene goes on, and are the rule for a plan, a fear or a memory. The `plan` here is for a map with nobody on it, only a way.
 
 ## Packaging: titles, thumbnails and the sources page
 

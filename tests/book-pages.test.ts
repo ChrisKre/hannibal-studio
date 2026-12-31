@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { type Leaf, PASS, pageProblems, pages, wayOf } from "../src/kits/book/index.ts";
+import { type Leaf, PASS, leafProblems, leaves, wayOf } from "../src/kits/book/index.ts";
 import { clockOf, each, leafAt } from "../src/kits/book/leaves.ts";
 import { numbersIn } from "../src/kits/signs/index.ts";
 import { backing } from "../src/studio/evidence.ts";
@@ -14,8 +14,8 @@ const leaf = (more: Partial<Leaf>): Leaf => ({ id: "a", page: "question", from: 
 const numbers = leaf({ page: "numbers", words: "Das Heer", note: "Mann", lines: [{ words: "vorher", number: 9000, facts: ["f"] }, { words: "nachher", number: 4000, facts: ["f"] }] });
 
 test("A page is refused when something it needs is missing or something does not belong to it", () => {
-  const refuse = (x: Partial<Leaf>, why: RegExp) => assert.throws(() => pages.check!(leaf(x), told), why);
-  for (const x of [leaf({}), numbers, leaf({ page: "year", words: undefined, number: 220 }), leaf({ page: "turn", words: undefined, to: "2" })]) assert.doesNotThrow(() => pages.check!(x, told));
+  const refuse = (x: Partial<Leaf>, why: RegExp) => assert.throws(() => leaves.check!(leaf(x), told), why);
+  for (const x of [leaf({}), numbers, leaf({ page: "year", words: undefined, number: 220 }), leaf({ page: "turn", words: undefined, to: "2" })]) assert.doesNotThrow(() => leaves.check!(x, told));
   refuse({ page: "karte" as never }, /no page "karte"/);
   refuse({ in: "wipe" as never }, /no way "wipe"/);
   refuse({ words: " " }, /needs "words"/);
@@ -30,14 +30,14 @@ test("A page is refused when something it needs is missing or something does not
 });
 
 test("A page comes, stays and goes; its own clock begins once it can be seen", () => {
-  const now = (t: number) => pages.now(leaf({}), t, told, 0)!;
-  assert.equal(pages.now(leaf({}), 10, told, 0), null);
+  const now = (t: number) => leaves.now(leaf({}), t, told, 0)!;
+  assert.equal(leaves.now(leaf({}), 10, told, 0), null);
   assert.deepEqual([now(1).came, now(1).goes], [0, 0]);
   assert.deepEqual([now(5).came, now(5).goes], [1, 0]);
   assert.ok(Math.abs(now(10 - PASS / 2).goes - 0.5) < 1e-9);
   assert.equal(clockOf(now(1)), 0);
   assert.ok(clockOf(now(5)) > 3);
-  assert.equal(pages.now(leaf({ page: "turn", to: "2" }), 1.5, told, 0)!.came, 0.5);
+  assert.equal(leaves.now(leaf({ page: "turn", to: "2" }), 1.5, told, 0)!.came, 0.5);
   assert.deepEqual([wayOf(leaf({ page: "plan" }), "in"), wayOf(leaf({ page: "plan", out: "fire" }), "out")], ["ink", "fire"]);
 });
 
@@ -53,9 +53,9 @@ test("A spear stands for a round number, and no line needs more than 22", () => 
 });
 
 test("Evidence: a page rests on facts, its numbers stand in them, and what it points at stands still", () => {
-  const run = (list: Leaf[], still = true, more: object = {}) => pageProblems({ file: { pages: list, signs: [], texts: [], ...more } } as unknown as Scene, (f) => (f === "f" ? "He had 9,000 men, later 4,000" : null), { at: Number, still: () => still, numbers: numbersIn, leader: (id) => id === "hannibal" }).map((p) => `${p.level}: ${p.text}`).join("\n");
+  const run = (list: Leaf[], still = true, more: object = {}) => leafProblems({ file: { leaves: list, signs: [], texts: [], ...more } } as unknown as Scene, (f) => (f === "f" ? "He had 9,000 men, later 4,000" : null), { at: Number, still: () => still, numbers: numbersIn, leader: (id) => id === "hannibal" }).map((p) => `${p.level}: ${p.text}`).join("\n");
   assert.equal(run([leaf({}), { ...numbers, id: "b", from: "10", to: "20" }]), "");
-  assert.match(run([leaf({ page: "scene" })]), /error: page a: rests on nothing/);
+  assert.match(run([leaf({ page: "scene" })]), /error: leaf a: rests on nothing/);
   assert.match(run([leaf({ page: "source", source: "Livius", assume: "x" })]), /needs a fact/);
   assert.match(run([{ ...numbers, lines: [numbers.lines![0]!, { words: "nachher", number: 5000, facts: ["f"] }] }]), /none of its facts gives the number 5000/);
   assert.match(run([leaf({ page: "scene", facts: ["g"] })]), /no fact "g"/);
@@ -64,10 +64,10 @@ test("Evidence: a page rests on facts, its numbers stand in them, and what it po
   assert.equal(run([plan]), "");
   assert.match(run([plan], false), /the camera moves under it/);
   assert.match(run([{ ...plan, assume: undefined }]), /what of its way no source gives/);
-  assert.match(run([leaf({}), leaf({ id: "b", from: "9", to: "20" })]), /another page is still there/);
+  assert.match(run([leaf({}), leaf({ id: "b", from: "9", to: "20" })]), /another leaf is still there/);
   assert.equal(backing({ page: "question" }), "without_fact");
   assert.equal(backing({ page: "year" }), null);
-  assert.match(run([leaf({})], true, { signs: [{ id: "s", from: "3", to: "6" }] }), /warning: page a: covers sign s/);
+  assert.match(run([leaf({})], true, { signs: [{ id: "s", from: "3", to: "6" }] }), /warning: leaf a: covers sign s/);
 });
 
 test("Every series with cards says what its book tells of", () => {

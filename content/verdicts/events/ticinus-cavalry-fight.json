@@ -1,8 +1,8 @@
 {
   "event": "ticinus-cavalry-fight",
-  "hash": "deb8d1233facd8bcdb187f56a701fd9462aafda6ff10b230eb65c1c1914e74ba",
+  "hash": "5a48c44286e643582e0cb80b2fcee123fc805aa6f23ffa17c44124610cbe94fb",
   "verdict": "supported",
-  "reason": "Polybius 3.65 and 10.3 set the clash by the Padus with Hannibal, the consul and his son all in the field; Livy 21.47 calls it the first fight, and the guessed date agrees with Goldsworthy p169.",
+  "reason": "Polybius 3.65 has both generals advance along the Padus and fight with their cavalry, and 10.3 puts the fight near the Padus with the son taking part; Livy 21.47 [1] calls it the first battle with Hannibal. The guessed date fits Goldsworthy p169.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

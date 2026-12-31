@@ -1,0 +1,8 @@
+{
+  "fact": "walbank-denarius-born-in-the-war",
+  "hash": "9125545d2089d0c1755727573970154141f331c9f8cd4fbe730acdf1c6ed3bc0",
+  "verdict": "supported",
+  "reason": "Page 760 puts the ten-as denarius at about 211, within the Second Punic War, and rejects 187.",
+  "by": "fact-verifier",
+  "date": "2026-12-31"
+}

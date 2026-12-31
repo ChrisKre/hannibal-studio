@@ -1,8 +1,8 @@
 {
   "event": "war-declared-at-carthage",
-  "hash": "6ab725f21d535a9a8b0dd8812f0448af521138e24a9d9c9eed5527d8f680c5ff",
+  "hash": "6f9ecb2b33bd331863e905436ac93f3158602c895bdbe2a6570deff49f22edd0",
   "verdict": "supported",
-  "reason": "Livy 21.18 sets the declaration before the senate at Carthage, Polybius 3.33 agrees, and nothing contradicts the guessed 218.",
+  "reason": "Livy 21.18.3 and 21.18.14 put the envoys before the senate at Carthage, where the Roman 'said he gave war'; the guessed year 218 fits Walbank p766 and Goldsworthy p145.",
   "by": "fact-verifier",
-  "date": "2026-12-30"
+  "date": "2026-12-31"
 }

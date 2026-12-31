@@ -62,7 +62,7 @@ export async function loadSceneFile(file: SceneFile, script: Script, route: Rout
   blocks.signs = look.signs;
   await blocks.load([...new Set(file.groups.filter((g) => g.element === "counter.hero" && g.for).map((g) => g.for!))]);
   await blocks.leaders(file.groups.flatMap((g) => (g.leader ? [g.leader.person] : [])));
-  await loadFaces(file.pages ?? []);
+  await loadFaces(file.leaves ?? []);
   const campaigns = [...new Set((file.realms ?? []).filter((k) => k.year !== null).map((k) => k.campaign ?? CAMPAIGN))];
   // The cities take their colours from the story too, also where no realms are shown.
   if (blocks.map && !campaigns.length && (await fetch(`/data/realms/${CAMPAIGN}.json`)).ok) campaigns.push(CAMPAIGN);

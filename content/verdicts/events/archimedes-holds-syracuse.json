@@ -1,8 +1,8 @@
 {
   "event": "archimedes-holds-syracuse",
-  "hash": "4322129cb43ee2ee7cee4a1cccbd7506fffe89eaf2ff59b151c7c17f6a78cea1",
+  "hash": "495b03099c3f2ea84adcd89c5357b35304130ef02a5c504d0fd98bd48fab1a03",
   "verdict": "supported",
-  "reason": "Polybius 8.5-8.8 has Marcellus lead the sea attack on Syracuse himself and fail against the machines of Archimedes; nothing contradicts the guessed 214-213, though no passage gives a year for it.",
+  "reason": "Polybius 8.5-8.8 and Livy 24.34 put Archimedes in Syracuse and Marcellus leading the sea attack, which Archimedes' engines defeat. The guessed span 214 to 213 includes the date Lazenby p105 prefers, 213, as well as the one Livy implies, 214.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }
