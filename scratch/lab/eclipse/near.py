@@ -33,7 +33,7 @@ def noise(x,y):
     i,j=math.floor(x),math.floor(y);u,v=x-i,y-j;u=u*u*(3-2*u);v=v*v*(3-2*v)
     return (hsh(i,j)*(1-u)+hsh(i+1,j)*u)*(1-v)+(hsh(i,j+1)*(1-u)+hsh(i+1,j+1)*u)*v
 @nb.njit(fastmath=True,cache=True,parallel=True)
-def render(W,H,fo,eye,X,Y,Z,la0,lo0,F,fg,C,cg,S,SB,sg,sun,sc,amb,green,top,out,dep):
+def render(W,H,fo,eye,X,Y,Z,la0,lo0,F,fg,C,cg,S,SB,sg,sun,sc,amb,green,gh,top,out,dep):
     kx=111.32*math.cos(math.radians(la0));ky=110.95
     be=np.array([.0058,.0135,.0331])*.95;mi=.0016
     for i in nb.prange(H):
@@ -79,8 +79,9 @@ def render(W,H,fo,eye,X,Y,Z,la0,lo0,F,fg,C,cg,S,SB,sg,sun,sc,amb,green,top,out,d
                         sh=min(sh,g/t*14);t+=max(.09,g*.8)
                     v=noise(px*2.1,py*2.1)*.5+noise(px*6.3,py*6.3)*.3+noise(px*19,py*19)*.2
                     st=min(1.,max(0.,(1-nz)*3.2-.25+v*.4));gr=min(1.,max(0.,green+ (v-.5)*1.6-h*.25))
+                    if gh>0: gr=min(1.,.72+v*.4) if h<gh*(.75+.5*v) else 0.   # a green valley in the desert
                     c0=(.36*(1-gr)+.095*gr)*(1-st)+.30*st;c1=(.265*(1-gr)+.140*gr)*(1-st)+.245*st;c2=(.105*(1-gr)+.035*gr)*(1-st)+.17*st
-                    if green>.4 and st<.35:                                      # fields of the plain
+                    if (green>.4 or (gh>0 and gr>.5)) and st<.35:                                      # fields of the plain
                         fi=hsh(int(math.floor(px*1.7+noise(px*.4,py*.4)*3)),int(math.floor(py*2.3+noise(px*.4+9,py*.4)*3)));w=.8+.45*fi;c0*=w*(1.12 if fi>.6 else 1.);c1*=w;c2*=w
                     lf=nl*sh*f;sk=.5+.5*nz
                     r0=c0*(lf*sc[0]+amb[0]*fb*sk);r1=c1*(lf*sc[1]+amb[1]*fb*sk);r2=c2*(lf*sc[2]+amb[2]*fb*sk)
@@ -102,10 +103,10 @@ def render(W,H,fo,eye,X,Y,Z,la0,lo0,F,fg,C,cg,S,SB,sg,sun,sc,amb,green,top,out,d
 def axes(az,el):
     a,e=math.radians(az),math.radians(el);z=np.array([math.sin(a)*math.cos(e),math.cos(a)*math.cos(e),math.sin(e)]);x=np.array([math.cos(a),-math.sin(a),0.]);return x,np.cross(x,z),z
 class Place:
-    def __init__(s,la,lo,fine,fb,fp,coarse,cb,cp,green): s.la,s.lo=la,lo;s.F,s.fg=grid(fine,*fb,fp);s.C,s.cg=grid(coarse,*cb,cp);s.green=green
+    def __init__(s,la,lo,fine,fb,fp,coarse,cb,cp,green): s.la,s.lo=la,lo;s.F,s.fg=grid(fine,*fb,fp);s.C,s.cg=grid(coarse,*cb,cp);s.green=green;s.gh=0.
     def shot(s,W,H,fov,az,el,alt,left,blur,lg,sunpos,sc,amb,off=(0.,0.)):
         fo=H/2/math.tan(math.radians(fov/2));x,y,z=axes(az,el);sx,sy,sz=axes(*sunpos)
         o=np.zeros((H,W,3));d=np.zeros((H,W))
-        render(W,H,fo,np.array([off[0],off[1],alt]),x,y,z,s.la,s.lo,s.F,s.fg,s.C,s.cg,left.astype(np.float64),blur.astype(np.float64),lg,sz,np.array(sc,float),np.array(amb,float),s.green,max(s.F.max(),s.C.max())+.02,o,d)
+        render(W,H,fo,np.array([off[0],off[1],alt]),x,y,z,s.la,s.lo,s.F,s.fg,s.C,s.cg,left.astype(np.float64),blur.astype(np.float64),lg,sz,np.array(sc,float),np.array(amb,float),s.green,s.gh,max(s.F.max(),s.C.max())+.02,o,d)
         q=np.array([sz@x,sz@y,sz@z]);p=(W/2+fo*q[0]/q[2],H/2-fo*q[1]/q[2]) if q[2]>0 else None
         return o.astype(np.float32),d,p,fo
