@@ -8,7 +8,7 @@
 | [The king who was never at home](#the-king-who-was-never-at-home) | A new series on real itineraries | L; the first film M | Explore further: one script |
 | [Hannibal live](#hannibal-live) | A live stream of 18 days, beside the Alps episode | M | Explore further: a trial of one day |
 
-**The owner's answer, 30 December 2026:** explore all three further, and "maybe some are better suited for different series". What came of it stands under each idea as "Second look".
+**The owner's answer, 30 December 2026:** explore all three further, and "maybe some are better suited for different series". What came of it stands under each idea as "Second look". **On 31 December** he answered those: the eclipse "Not yet, change it", the king "Keep it for later", the night at the Rubicon "Yes, with his episode" ([#945](https://github.com/ChrisKre/hannibal-studio/issues/945)).
 
 ## The shadow comes back
 

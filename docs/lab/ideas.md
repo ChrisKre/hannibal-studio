@@ -42,9 +42,9 @@
 | 30 | [The war runs backwards](round-3.md#the-war-runs-backwards) | Storytelling | S to M | Low | **Picked** 30 Dec 2026 for Hannibal episode 15, issue #879 |
 | 31 | [The long shadow: an entrance for a new person](#31-the-long-shadow) | Storytelling | M | Low | **Picked** 30 Dec 2026 for Hannibal episode 5, only for Scipio, issue #875 |
 | 32 | [Formations for each army and age](#32-formations-for-each-army-and-age) | Animation | M | Low | **Picked** 30 Dec 2026, with the tortoise for Caesar, issue #890 |
-| 33 | [The shadow comes back](round-4.md#the-shadow-comes-back) | Storytelling, maps | M | Low | **Explore further** (owner, 30 Dec 2026): a second trial for the map explainers waits for him |
-| 34 | [The king who was never at home](round-4.md#the-king-who-was-never-at-home) | New series, datasets | L, the first film M | Medium | **Explore further** (owner, 30 Dec 2026): a trial script waits for him |
-| 35 | [Hannibal live](round-4.md#hannibal-live) | New format | M | High | **Explore further** (owner, 30 Dec 2026): the night at the Rubicon for Caesar waits for him |
+| 33 | [The shadow comes back](round-4.md#the-shadow-comes-back) | Storytelling, maps | M | Low | **Explore further** (owner, 30 Dec 2026): for the map explainers. The second trial (31 Dec): "Not yet, change it"; what to change is asked |
+| 34 | [The king who was never at home](round-4.md#the-king-who-was-never-at-home) | New series, datasets | L, the first film M | Medium | **Kept for later** (owner, 31 Dec 2026), after a trial script: nobody works on it until he says so |
+| 35 | [Hannibal live](round-4.md#hannibal-live) | New format | M | High | **Picked** (owner, 31 Dec 2026) as the night at the Rubicon, with Caesar's episode 13: [#945](https://github.com/ChrisKre/hannibal-studio/issues/945). No stream without his yes |
 | 36 | [Fly the camera yourself](#36-fly-the-camera-yourself) | Tools | M | Medium | New |
 | 37 | [The water comes](#37-the-water-comes) | New series | L | Medium | New |
 
