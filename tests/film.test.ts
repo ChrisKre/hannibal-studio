@@ -55,6 +55,8 @@ test("Cut: spans in order, a filler for the rest; overlaps, gaps and two fillers
   assert.equal(sceneAt(shots, 60, 30), "near", "a shot holds its first frame");
   assert.throws(() => cutOf([{ id: "a", spans: [[0, 5]], seconds: 10 }, { id: "b", spans: [[4, 10]], seconds: 10 }]), /overlaps/);
   assert.throws(() => cutOf([{ id: "a", spans: [[0, 5]], seconds: 10 }, { id: "b", spans: [[6, 10]], seconds: 10 }]), /no scene is on screen from 5\.00/);
+  // The clock's rounding leaves no gap.
+  assert.deepEqual(cutOf([{ id: "a", spans: [[0, 5]], seconds: 10.001 }, { id: "b", spans: [[5, 10]], seconds: 10.001 }]).shots.map((x) => x.to), [5, 10.001]);
   assert.throws(() => cutOf([{ id: "a", spans: null, seconds: 10 }, { id: "b", spans: null, seconds: 10 }]), /only one scene/);
 });
 

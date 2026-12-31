@@ -31,6 +31,8 @@ export interface Chunk {
 }
 
 const EPS = 1e-6;
+/** Spans are rounded to thousandths of a second and a scene's length is not: a gap this small is none, the shot before it goes on. */
+const ROUNDED = 1.5e-3;
 
 /** The shots of a script in film order. Refuses overlapping spans, two scenes that would both fill, and a gap no scene fills. */
 export function cutOf(scenes: CutScene[]): { shots: Shot[]; seconds: number } {
@@ -46,6 +48,8 @@ export function cutOf(scenes: CutScene[]): { shots: Shot[]; seconds: number } {
   let at = 0;
   const fill = (to: number) => {
     if (to <= at + EPS) return;
+    const last = shots[shots.length - 1];
+    if (last && to <= at + ROUNDED) return void (at = last.to = to);
     if (!fillers[0]) throw new Error(`no scene is on screen from ${at.toFixed(2)} s to ${to.toFixed(2)} s: give one scene no on_screen, or close the gap`);
     shots.push({ scene: fillers[0].id, from: at, to });
   };

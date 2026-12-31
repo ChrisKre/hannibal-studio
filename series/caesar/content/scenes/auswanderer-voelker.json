@@ -1,0 +1,2399 @@
+{
+  "format": 1,
+  "title": "Drei Völker, der Rückweg, die Listen, Ariovist",
+  "script": "die-auswanderer-a",
+  "stage": "gaul-east",
+  "status": "draft",
+  "timing": {
+    "words_per_minute": 130,
+    "pause": 0.6,
+    "tail": 1.5,
+    "voice": true,
+    "how": "Each beat lasts its speech (content/voice/die-auswanderer-a.json) plus a pause of 0.6 s."
+  },
+  "camera": [
+    {
+      "at": "grenze-dumnorix",
+      "look": [
+        -22000,
+        27000
+      ],
+      "width_km": 420
+    }
+  ],
+  "time": [
+    {
+      "at": "grenze-dumnorix",
+      "light": "day",
+      "hour": "Tag",
+      "assume": "No source gives the hour; the light goes with the mood."
+    },
+    {
+      "at": "wende-einsatz",
+      "light": "evening",
+      "hour": "Abend",
+      "assume": "No source gives the hour; the light goes with the mood."
+    },
+    {
+      "at": "wagen-ueberlebende",
+      "light": "night",
+      "hour": "Nacht",
+      "facts": [
+        "survivors-march-through-the-night"
+      ]
+    },
+    {
+      "at": "liste-namen",
+      "light": "evening",
+      "hour": "Abend",
+      "assume": "No source gives the hour; the light goes with the mood."
+    },
+    {
+      "at": "liste-aufbau",
+      "light": "day",
+      "hour": "Tag",
+      "seconds": 1.5,
+      "assume": "No source gives the hour; the light goes with the mood."
+    },
+    {
+      "at": "liste-warum",
+      "light": "evening",
+      "hour": "Abend",
+      "seconds": 1.5,
+      "assume": "No source gives the hour; the light goes with the mood."
+    },
+    {
+      "at": "liste-freund",
+      "light": "golden",
+      "hour": "Tiefe Sonne",
+      "seconds": 1.5,
+      "assume": "No source gives the hour; the light goes with the mood."
+    }
+  ],
+  "rivers": [
+    {
+      "id": "fluss-1",
+      "name": "Fluss",
+      "through": [
+        -15615,
+        90945
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-2",
+      "name": "Fluss",
+      "through": [
+        19515,
+        94733
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-3",
+      "name": "Fluss",
+      "through": [
+        -256860,
+        57225
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-4",
+      "name": "Fluss",
+      "through": [
+        -210015,
+        156900
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-5",
+      "name": "Fluss",
+      "through": [
+        -58282,
+        -25365
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-6",
+      "name": "Fluss",
+      "through": [
+        -238012,
+        4275
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-7",
+      "name": "Fluss",
+      "through": [
+        -164205,
+        40013
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-8",
+      "name": "Fluss",
+      "through": [
+        -296745,
+        17580
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-9",
+      "name": "Fluss",
+      "through": [
+        -238365,
+        -24637
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-10",
+      "name": "Fluss",
+      "through": [
+        94545,
+        -31065
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-11",
+      "name": "Fluss",
+      "through": [
+        -5460,
+        -107535
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-12",
+      "name": "Fluss",
+      "through": [
+        277890,
+        165525
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-13",
+      "name": "Fluss",
+      "through": [
+        -33105,
+        142095
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-14",
+      "name": "Fluss",
+      "through": [
+        178725,
+        112763
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-15",
+      "name": "Fluss",
+      "through": [
+        86805,
+        116333
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-16",
+      "name": "Fluss",
+      "through": [
+        -12787,
+        -46635
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-17",
+      "name": "Fluss",
+      "through": [
+        -215235,
+        152093
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-18",
+      "name": "Fluss",
+      "through": [
+        -203557,
+        122445
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-19",
+      "name": "Fluss",
+      "through": [
+        242175,
+        85575
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-20",
+      "name": "Fluss",
+      "through": [
+        193845,
+        71708
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-21",
+      "name": "Fluss",
+      "through": [
+        294735,
+        -70905
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-22",
+      "name": "Fluss",
+      "through": [
+        -34837,
+        -92445
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-23",
+      "name": "Fluss",
+      "through": [
+        175358,
+        -97035
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-24",
+      "name": "Fluss",
+      "through": [
+        102278,
+        -105187
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-25",
+      "name": "Fluss",
+      "through": [
+        -40275,
+        54068
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-26",
+      "name": "Fluss",
+      "through": [
+        -214425,
+        32775
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-27",
+      "name": "Fluss",
+      "through": [
+        61575,
+        32415
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-28",
+      "name": "Fluss",
+      "through": [
+        144443,
+        -60045
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-29",
+      "name": "Fluss",
+      "through": [
+        -229380,
+        -70335
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-30",
+      "name": "Fluss",
+      "through": [
+        232665,
+        -80265
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-31",
+      "name": "Fluss",
+      "through": [
+        -14745,
+        -114615
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-32",
+      "name": "Fluss",
+      "through": [
+        -230587,
+        161805
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-33",
+      "name": "Fluss",
+      "through": [
+        205275,
+        168158
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-34",
+      "name": "Fluss",
+      "through": [
+        72795,
+        164213
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-35",
+      "name": "Fluss",
+      "through": [
+        -23775,
+        128580
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-36",
+      "name": "Fluss",
+      "through": [
+        206715,
+        122828
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-37",
+      "name": "Fluss",
+      "through": [
+        164655,
+        112860
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-38",
+      "name": "Fluss",
+      "through": [
+        139545,
+        115020
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-39",
+      "name": "Fluss",
+      "through": [
+        243060,
+        104580
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-40",
+      "name": "Fluss",
+      "through": [
+        28238,
+        100485
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-41",
+      "name": "Fluss",
+      "through": [
+        147735,
+        94620
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-42",
+      "name": "Fluss",
+      "through": [
+        151868,
+        69315
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-43",
+      "name": "Fluss",
+      "through": [
+        47940,
+        45825
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-44",
+      "name": "Fluss",
+      "through": [
+        222495,
+        27105
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-45",
+      "name": "Fluss",
+      "through": [
+        289185,
+        25860
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-46",
+      "name": "Fluss",
+      "through": [
+        94358,
+        12675
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-47",
+      "name": "Fluss",
+      "through": [
+        110933,
+        10275
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-48",
+      "name": "Fluss",
+      "through": [
+        -106620,
+        -4545
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-49",
+      "name": "Fluss",
+      "through": [
+        16035,
+        -21997
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-50",
+      "name": "Fluss",
+      "through": [
+        200055,
+        -43980
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-51",
+      "name": "Fluss",
+      "through": [
+        263235,
+        -43267
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-52",
+      "name": "Fluss",
+      "through": [
+        -24825,
+        -44100
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-53",
+      "name": "Fluss",
+      "through": [
+        275130,
+        -134835
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    }
+  ],
+  "groups": [
+    {
+      "id": "dumnorix",
+      "element": "counter.horse",
+      "side": "aedui",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "dumnorix-opens-the-narrow-way"
+      ],
+      "keys": [],
+      "note": "Dumnorix with a few men. How he travelled is invented.",
+      "for": "dumnorix",
+      "men": [
+        {
+          "at": "grenze-dumnorix",
+          "few": true,
+          "assume": "No number is handed down; a few men stand for them."
+        }
+      ],
+      "leader": {
+        "person": "dumnorix",
+        "number": false,
+        "keys": [
+          {
+            "at": "grenze-dumnorix",
+            "show": "large"
+          }
+        ]
+      },
+      "afloat": [
+        {
+          "from": "grenze-dumnorix",
+          "to": "grenze-legionen",
+          "why": "Drawn far larger than life, the men lap over the rivers on their way."
+        }
+      ],
+      "stands": [
+        {
+          "from": "grenze-dumnorix",
+          "to": "grenze-legionen",
+          "in": "river",
+          "why": "He crosses the Saône on his way between the peoples; the place is invented."
+        }
+      ]
+    },
+    {
+      "id": "wartende",
+      "element": "trek",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "two-ways-out"
+      ],
+      "keys": [],
+      "note": "The people, waiting before the narrow way.",
+      "for": "helvetii",
+      "size": 0.5,
+      "stands": [
+        {
+          "from": "grenze-dumnorix",
+          "to": "grenze-legionen",
+          "in": "mountains",
+          "why": "The strip between lake and Jura is narrower than the train."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "grenze-dumnorix",
+          "to": "grenze-legionen",
+          "why": "Drawn far larger than life, the men lap over the rivers on their way."
+        }
+      ]
+    },
+    {
+      "id": "roemer",
+      "element": "counter.column",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "roman-line-on-the-slope",
+        "two-days-of-bread-left"
+      ],
+      "keys": [],
+      "note": "Caesar's army on its way to Bibracte.",
+      "for": "caesar's army",
+      "men": [
+        {
+          "at": "wende-einsatz",
+          "unknown": true,
+          "assume": "One band of small men stands for them; no number is shown."
+        }
+      ],
+      "leader": {
+        "person": "caesar",
+        "number": false,
+        "keys": [
+          {
+            "at": "wende-einsatz",
+            "show": "large"
+          },
+          {
+            "at": "liste-ariovist",
+            "show": "small"
+          }
+        ]
+      },
+      "stands": [
+        {
+          "from": "liste-ariovist",
+          "to": "liste-freund.end",
+          "in": "others",
+          "why": "The leaders of Gaul gather round him."
+        }
+      ]
+    },
+    {
+      "id": "zurueck",
+      "element": "trek",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-turn-and-follow",
+        "plutarch-women-and-children-at-the-wagons"
+      ],
+      "keys": [],
+      "note": "The people with its wagons and families, turned round after Caesar.",
+      "for": "helvetii",
+      "size": 0.6,
+      "afloat": [
+        {
+          "from": "wende-einsatz",
+          "to": "wende-jaeger",
+          "why": "Drawn far larger than life, the men lap over the rivers on their way."
+        }
+      ]
+    },
+    {
+      "id": "brandstellen-1",
+      "element": "blaze",
+      "side": "neutral",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "helvetii-burn-their-homes"
+      ],
+      "keys": [],
+      "note": "The burnt places of the beginning. Where they lay is invented."
+    },
+    {
+      "id": "brandstellen-2",
+      "element": "blaze",
+      "side": "neutral",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "helvetii-burn-their-homes"
+      ],
+      "keys": [],
+      "note": "The burnt places of the beginning. Where they lay is invented."
+    },
+    {
+      "id": "brandstellen-3",
+      "element": "blaze",
+      "side": "neutral",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "helvetii-burn-their-homes"
+      ],
+      "keys": [],
+      "note": "The burnt places of the beginning. Where they lay is invented."
+    },
+    {
+      "id": "brandstellen-4",
+      "element": "blaze",
+      "side": "neutral",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "helvetii-burn-their-homes"
+      ],
+      "keys": [],
+      "note": "The burnt places of the beginning. Where they lay is invented."
+    },
+    {
+      "id": "ueberlebende",
+      "element": "people",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "survivors-march-through-the-night"
+      ],
+      "keys": [],
+      "note": "Those who are left, without wagons. The road north is invented; on the fourth day they are with the Lingones.",
+      "for": "helvetii",
+      "size": 0.9,
+      "afloat": [
+        {
+          "from": "wagen-ueberlebende",
+          "to": "liste-ergeben",
+          "why": "Drawn far larger than life, the men lap over the rivers on their way."
+        }
+      ]
+    },
+    {
+      "id": "glut",
+      "element": "fire",
+      "side": "neutral",
+      "count": 1,
+      "basis": "invented",
+      "keys": [],
+      "note": "The battlefield still glows behind them: for the picture only."
+    },
+    {
+      "id": "boier",
+      "element": "people",
+      "side": "aedui",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "boii-stay-with-the-aedui"
+      ],
+      "keys": [],
+      "note": "The Boii, who may stay with the Aedui. Where they settle is invented.",
+      "for": "boii",
+      "size": 0.45,
+      "afloat": [
+        {
+          "from": "liste-namen",
+          "to": "liste-aufbau",
+          "why": "Drawn far larger than life, the men lap over the rivers on their way."
+        }
+      ]
+    },
+    {
+      "id": "herd-1",
+      "element": "fire",
+      "side": "neutral",
+      "count": 1,
+      "basis": "invented",
+      "keys": [],
+      "note": "A hearth of the Boii: a sign that they stay."
+    },
+    {
+      "id": "herd-2",
+      "element": "fire",
+      "side": "neutral",
+      "count": 1,
+      "basis": "invented",
+      "keys": [],
+      "note": "A hearth of the Boii: a sign that they stay."
+    },
+    {
+      "id": "herd-3",
+      "element": "fire",
+      "side": "neutral",
+      "count": 1,
+      "basis": "invented",
+      "keys": [],
+      "note": "A hearth of the Boii: a sign that they stay."
+    },
+    {
+      "id": "sechstausend",
+      "element": "people",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "six-thousand-flee-by-night"
+      ],
+      "keys": [],
+      "note": "About six thousand who flee by night towards the Rhine and are brought back. The way is invented.",
+      "for": "verbigenus",
+      "size": 0.45,
+      "afloat": [
+        {
+          "from": "liste-fehlen",
+          "to": "liste-aufbau",
+          "why": "Drawn far larger than life, the men lap over the rivers on their way."
+        }
+      ]
+    },
+    {
+      "id": "heimkehr-1",
+      "element": "people",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "sent-home-to-rebuild"
+      ],
+      "keys": [],
+      "note": "They go home to rebuild what they burnt.",
+      "for": "helvetii",
+      "size": 0.5,
+      "afloat": [
+        {
+          "from": "liste-aufbau",
+          "to": "liste-warum",
+          "why": "Drawn far larger than life, the men lap over the rivers on their way."
+        }
+      ],
+      "stands": [
+        {
+          "from": "liste-aufbau",
+          "to": "liste-warum +3.15",
+          "in": "mountains",
+          "why": "The edge of the group laps onto the slopes of the Jura."
+        }
+      ]
+    },
+    {
+      "id": "heimkehr-2",
+      "element": "people",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "sent-home-to-rebuild"
+      ],
+      "keys": [],
+      "note": "They go home to rebuild what they burnt.",
+      "for": "helvetii",
+      "size": 0.5,
+      "afloat": [
+        {
+          "from": "liste-aufbau",
+          "to": "liste-warum",
+          "why": "Drawn far larger than life, the men lap over the rivers on their way."
+        }
+      ],
+      "stands": [
+        {
+          "from": "liste-aufbau",
+          "to": "liste-warum +3.15",
+          "in": "mountains",
+          "why": "The edge of the group laps onto the slopes of the Jura."
+        }
+      ]
+    },
+    {
+      "id": "rauch-1",
+      "element": "blaze",
+      "side": "neutral",
+      "count": 2,
+      "basis": "source",
+      "facts": [
+        "helvetii-burn-their-homes"
+      ],
+      "keys": [],
+      "note": "The burnt places still smoke when they come home: for the picture."
+    },
+    {
+      "id": "rauch-2",
+      "element": "blaze",
+      "side": "neutral",
+      "count": 2,
+      "basis": "source",
+      "facts": [
+        "helvetii-burn-their-homes"
+      ],
+      "keys": [],
+      "note": "The burnt places still smoke when they come home: for the picture."
+    },
+    {
+      "id": "rauch-3",
+      "element": "blaze",
+      "side": "neutral",
+      "count": 2,
+      "basis": "source",
+      "facts": [
+        "helvetii-burn-their-homes"
+      ],
+      "keys": [],
+      "note": "The burnt places still smoke when they come home: for the picture."
+    },
+    {
+      "id": "germanen-1",
+      "element": "counter.foot",
+      "side": "germans",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "sent-home-to-rebuild"
+      ],
+      "keys": [],
+      "note": "Germans who might cross the Rhine: Caesar's fear, no event.",
+      "for": "germans over the rhine 1",
+      "men": [
+        {
+          "at": "liste-aufbau",
+          "few": true,
+          "assume": "No number is handed down; a few men stand for them."
+        }
+      ],
+      "stands": [
+        {
+          "from": "liste-aufbau",
+          "to": "liste-warum",
+          "in": "others",
+          "why": "They stand together; the men are larger than life."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "liste-aufbau",
+          "to": "liste-warum",
+          "why": "Drawn far larger than life, the men lap over the rivers on their way."
+        }
+      ]
+    },
+    {
+      "id": "germanen-2",
+      "element": "counter.foot",
+      "side": "germans",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "sent-home-to-rebuild"
+      ],
+      "keys": [],
+      "note": "Germans who might cross the Rhine: Caesar's fear, no event.",
+      "for": "germans over the rhine 2",
+      "men": [
+        {
+          "at": "liste-aufbau",
+          "few": true,
+          "assume": "No number is handed down; a few men stand for them."
+        }
+      ],
+      "stands": [
+        {
+          "from": "liste-aufbau",
+          "to": "liste-warum",
+          "in": "others",
+          "why": "They stand together; the men are larger than life."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "liste-aufbau",
+          "to": "liste-warum",
+          "why": "Drawn far larger than life, the men lap over the rivers on their way."
+        }
+      ]
+    },
+    {
+      "id": "germanen-3",
+      "element": "counter.foot",
+      "side": "germans",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "sent-home-to-rebuild"
+      ],
+      "keys": [],
+      "note": "Germans who might cross the Rhine: Caesar's fear, no event.",
+      "for": "germans over the rhine 3",
+      "men": [
+        {
+          "at": "liste-aufbau",
+          "few": true,
+          "assume": "No number is handed down; a few men stand for them."
+        }
+      ],
+      "stands": [
+        {
+          "from": "liste-aufbau",
+          "to": "liste-warum",
+          "in": "others",
+          "why": "They stand together; the men are larger than life."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "liste-aufbau",
+          "to": "liste-warum",
+          "why": "Drawn far larger than life, the men lap over the rivers on their way."
+        }
+      ]
+    },
+    {
+      "id": "anfuehrer-1",
+      "element": "counter.foot",
+      "side": "aedui",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "gauls-warn-of-ariovistus"
+      ],
+      "keys": [],
+      "note": "Leaders from almost all Gaul come to Caesar. How many, and from where, is invented.",
+      "for": "leaders of gaul 1",
+      "men": [
+        {
+          "at": "liste-ariovist",
+          "few": true,
+          "assume": "No number is handed down; a few men stand for them."
+        }
+      ],
+      "stands": [
+        {
+          "from": "liste-ariovist",
+          "to": "liste-freund.end",
+          "in": "others",
+          "why": "They stand together; the men are larger than life."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "liste-ariovist",
+          "to": "liste-freund.end",
+          "why": "Drawn far larger than life, the men lap over the rivers on their way."
+        }
+      ]
+    },
+    {
+      "id": "anfuehrer-2",
+      "element": "counter.foot",
+      "side": "gauls",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "gauls-warn-of-ariovistus"
+      ],
+      "keys": [],
+      "note": "Leaders from almost all Gaul come to Caesar. How many, and from where, is invented.",
+      "for": "leaders of gaul 2",
+      "men": [
+        {
+          "at": "liste-ariovist",
+          "few": true,
+          "assume": "No number is handed down; a few men stand for them."
+        }
+      ],
+      "stands": [
+        {
+          "from": "liste-ariovist",
+          "to": "liste-freund.end",
+          "in": "others",
+          "why": "They stand together; the men are larger than life."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "liste-ariovist",
+          "to": "liste-freund.end",
+          "why": "Drawn far larger than life, the men lap over the rivers on their way."
+        }
+      ]
+    },
+    {
+      "id": "anfuehrer-3",
+      "element": "counter.foot",
+      "side": "gauls",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "gauls-warn-of-ariovistus"
+      ],
+      "keys": [],
+      "note": "Leaders from almost all Gaul come to Caesar. How many, and from where, is invented.",
+      "for": "leaders of gaul 3",
+      "men": [
+        {
+          "at": "liste-ariovist",
+          "few": true,
+          "assume": "No number is handed down; a few men stand for them."
+        }
+      ],
+      "stands": [
+        {
+          "from": "liste-ariovist",
+          "to": "liste-freund.end",
+          "in": "others",
+          "why": "They stand together; the men are larger than life."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "liste-ariovist",
+          "to": "liste-freund.end",
+          "why": "Drawn far larger than life, the men lap over the rivers on their way."
+        }
+      ]
+    },
+    {
+      "id": "ariovist",
+      "element": "counter.foot",
+      "side": "germans",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "gauls-warn-of-ariovistus",
+        "ariovistus-friend-under-caesar"
+      ],
+      "keys": [],
+      "note": "Ariovistus. Where he stood is a guess: in the third of the Sequani's land he had taken.",
+      "for": "ariovistus",
+      "men": [
+        {
+          "at": "liste-ariovist",
+          "unknown": true,
+          "assume": "One band of small men stands for them; no number is shown."
+        }
+      ],
+      "leader": {
+        "person": "ariovistus",
+        "number": false,
+        "keys": [
+          {
+            "at": "liste-ariovist",
+            "show": "large"
+          }
+        ]
+      }
+    },
+    {
+      "id": "alle-gallier-1",
+      "element": "trek",
+      "side": "gauls",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "gauls-warn-of-ariovistus"
+      ],
+      "keys": [],
+      "note": "All the Gauls, leaving home like the Helvetii: what the leaders fear, no event.",
+      "for": "gauls",
+      "size": 0.5,
+      "afloat": [
+        {
+          "from": "liste-ariovist",
+          "to": "liste-freund.end",
+          "why": "Drawn far larger than life, the men lap over the rivers on their way."
+        }
+      ]
+    },
+    {
+      "id": "alle-gallier-2",
+      "element": "trek",
+      "side": "gauls",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "gauls-warn-of-ariovistus"
+      ],
+      "keys": [],
+      "note": "All the Gauls, leaving home like the Helvetii: what the leaders fear, no event.",
+      "for": "gauls",
+      "size": 0.5,
+      "afloat": [
+        {
+          "from": "liste-ariovist",
+          "to": "liste-freund.end",
+          "why": "Drawn far larger than life, the men lap over the rivers on their way."
+        }
+      ]
+    },
+    {
+      "id": "alle-gallier-3",
+      "element": "trek",
+      "side": "gauls",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "gauls-warn-of-ariovistus"
+      ],
+      "keys": [],
+      "note": "All the Gauls, leaving home like the Helvetii: what the leaders fear, no event.",
+      "for": "gauls",
+      "size": 0.5,
+      "afloat": [
+        {
+          "from": "liste-ariovist",
+          "to": "liste-freund.end",
+          "why": "Drawn far larger than life, the men lap over the rivers on their way."
+        }
+      ]
+    }
+  ],
+  "intents": [
+    {
+      "id": "wartende-zieht-2",
+      "do": "march",
+      "group": "wartende",
+      "from": "grenze-dumnorix -11.82",
+      "to": "grenze-dumnorix -1.48",
+      "start": [
+        0,
+        -5558
+      ],
+      "via": [
+        [
+          -13843,
+          -22216
+        ],
+        [
+          -21572,
+          -33310
+        ]
+      ],
+      "facts": [
+        "two-ways-out"
+      ],
+      "vanish": {
+        "at": "grenze-legionen",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "dumnorix-bei-den-haeduern",
+      "do": "hold",
+      "group": "dumnorix",
+      "from": "grenze-dumnorix",
+      "at": [
+        -167757,
+        33278
+      ],
+      "facts": [
+        "dumnorix-opens-the-narrow-way"
+      ],
+      "fade": 0.8
+    },
+    {
+      "id": "dumnorix-zieht-1",
+      "do": "march",
+      "group": "dumnorix",
+      "from": "grenze-dumnorix +3.69",
+      "to": "grenze-dumnorix +17.73",
+      "via": [
+        [
+          -106874,
+          23185
+        ],
+        [
+          -84035,
+          18374
+        ]
+      ],
+      "facts": [
+        "dumnorix-opens-the-narrow-way"
+      ],
+      "assume": "Where he met them is not told.",
+      "vanish": {
+        "at": "grenze-legionen",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "zurueck-zieht-4",
+      "do": "march",
+      "group": "zurueck",
+      "from": "wende-einsatz -12.09",
+      "to": "wende-einsatz +15.11",
+      "start": [
+        -207825,
+        -24246
+      ],
+      "via": [
+        [
+          -184396,
+          -13874
+        ],
+        [
+          -176357,
+          -1876
+        ]
+      ],
+      "facts": [
+        "helvetii-turn-and-follow"
+      ],
+      "vanish": {
+        "at": "wende-jaeger",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "nach-bibracte",
+      "do": "march",
+      "group": "roemer",
+      "from": "wende-einsatz -9.07",
+      "to": "wende-einsatz +9.07",
+      "start": [
+        -172333,
+        4683
+      ],
+      "via": [
+        [
+          -175578,
+          24803
+        ]
+      ],
+      "facts": [
+        "two-days-of-bread-left"
+      ],
+      "vanish": {
+        "at": "wende-jaeger",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "brand-1-wieder",
+      "do": "hold",
+      "group": "brandstellen-1",
+      "from": "wende-einsatz +11.18",
+      "at": {
+        "points": [
+          [
+            168000,
+            103000
+          ],
+          [
+            150000,
+            96000
+          ],
+          [
+            128000,
+            80000
+          ]
+        ]
+      },
+      "fade": 1,
+      "facts": [
+        "helvetii-burn-their-homes"
+      ],
+      "vanish": {
+        "at": "wende-jaeger",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "brand-2-wieder",
+      "do": "hold",
+      "group": "brandstellen-2",
+      "from": "wende-einsatz +11.94",
+      "at": {
+        "points": [
+          [
+            113000,
+            78000
+          ],
+          [
+            104000,
+            62000
+          ],
+          [
+            118000,
+            48000
+          ]
+        ]
+      },
+      "fade": 1,
+      "facts": [
+        "helvetii-burn-their-homes"
+      ],
+      "vanish": {
+        "at": "wende-jaeger",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "brand-3-wieder",
+      "do": "hold",
+      "group": "brandstellen-3",
+      "from": "wende-einsatz +12.69",
+      "at": {
+        "points": [
+          [
+            88000,
+            44000
+          ],
+          [
+            78000,
+            33000
+          ],
+          [
+            62000,
+            24000
+          ]
+        ]
+      },
+      "fade": 1,
+      "facts": [
+        "helvetii-burn-their-homes"
+      ],
+      "vanish": {
+        "at": "wende-jaeger",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "brand-4-wieder",
+      "do": "hold",
+      "group": "brandstellen-4",
+      "from": "wende-einsatz +13.45",
+      "at": {
+        "points": [
+          [
+            38000,
+            8000
+          ],
+          [
+            24000,
+            -1000
+          ],
+          [
+            10000,
+            6000
+          ]
+        ]
+      },
+      "fade": 1,
+      "facts": [
+        "helvetii-burn-their-homes"
+      ],
+      "vanish": {
+        "at": "wende-jaeger",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "ueberlebende-zieht-9",
+      "do": "march",
+      "group": "ueberlebende",
+      "from": "wagen-ueberlebende -4.94",
+      "to": "wagen-ueberlebende.end",
+      "start": [
+        -171602,
+        30250
+      ],
+      "via": [
+        [
+          -159566,
+          52166
+        ],
+        [
+          -150110,
+          65269
+        ]
+      ],
+      "facts": [
+        "survivors-march-through-the-night"
+      ],
+      "vanish": {
+        "at": "liste-ergeben",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "glut-steht-10",
+      "do": "hold",
+      "group": "glut",
+      "from": "wagen-ueberlebende",
+      "at": [
+        -175838,
+        15910
+      ],
+      "fade": 0,
+      "vanish": {
+        "at": "wagen-ueberlebende.end",
+        "seconds": 3
+      }
+    },
+    {
+      "id": "boier-zieht-11",
+      "do": "march",
+      "group": "boier",
+      "from": "liste-fehlen -2.17",
+      "to": "liste-fehlen +5.79",
+      "start": [
+        -179727,
+        13800
+      ],
+      "via": [
+        [
+          -194481,
+          30950
+        ]
+      ],
+      "facts": [
+        "boii-stay-with-the-aedui"
+      ],
+      "vanish": {
+        "at": "liste-aufbau",
+        "seconds": 1
+      }
+    },
+    {
+      "id": "herd-1-steht-12",
+      "do": "hold",
+      "group": "herd-1",
+      "from": "liste-fehlen +4.34",
+      "at": [
+        -206303,
+        20216
+      ],
+      "fade": 1,
+      "vanish": {
+        "at": "liste-aufbau",
+        "seconds": 1
+      }
+    },
+    {
+      "id": "herd-2-steht-13",
+      "do": "hold",
+      "group": "herd-2",
+      "from": "liste-fehlen +5.21",
+      "at": [
+        -187651,
+        5140
+      ],
+      "fade": 1,
+      "vanish": {
+        "at": "liste-aufbau",
+        "seconds": 1
+      }
+    },
+    {
+      "id": "herd-3-steht-14",
+      "do": "hold",
+      "group": "herd-3",
+      "from": "liste-fehlen +6.08",
+      "at": [
+        -213150,
+        42716
+      ],
+      "fade": 1,
+      "vanish": {
+        "at": "liste-aufbau",
+        "seconds": 1
+      }
+    },
+    {
+      "id": "sechstausend-zieht-15",
+      "do": "march",
+      "group": "sechstausend",
+      "from": "liste-fehlen +6.66",
+      "to": "liste-fehlen +12.16",
+      "start": [
+        -75100,
+        119440
+      ],
+      "via": [
+        [
+          -66037,
+          123778
+        ],
+        [
+          -58511,
+          125921
+        ]
+      ],
+      "facts": [
+        "six-thousand-flee-by-night"
+      ],
+      "fade": 1
+    },
+    {
+      "id": "sechstausend-zieht-16",
+      "do": "march",
+      "group": "sechstausend",
+      "from": "liste-fehlen +12.74",
+      "to": "liste-fehlen +17.95",
+      "via": [
+        [
+          -66037,
+          123778
+        ],
+        [
+          -75100,
+          119440
+        ]
+      ],
+      "facts": [
+        "six-thousand-flee-by-night"
+      ],
+      "vanish": 1.2
+    },
+    {
+      "id": "rauch-1-steht-19",
+      "do": "hold",
+      "group": "rauch-1",
+      "from": "liste-aufbau",
+      "at": {
+        "points": [
+          [
+            150000,
+            96000
+          ],
+          [
+            128000,
+            80000
+          ]
+        ]
+      },
+      "fade": 1,
+      "facts": [
+        "helvetii-burn-their-homes"
+      ],
+      "vanish": {
+        "at": "liste-aufbau +6.12",
+        "seconds": 1.5
+      }
+    },
+    {
+      "id": "rauch-2-steht-20",
+      "do": "hold",
+      "group": "rauch-2",
+      "from": "liste-aufbau",
+      "at": {
+        "points": [
+          [
+            118000,
+            48000
+          ],
+          [
+            88000,
+            44000
+          ]
+        ]
+      },
+      "fade": 1,
+      "facts": [
+        "helvetii-burn-their-homes"
+      ],
+      "vanish": {
+        "at": "liste-aufbau +8.41",
+        "seconds": 1.5
+      }
+    },
+    {
+      "id": "rauch-3-steht-21",
+      "do": "hold",
+      "group": "rauch-3",
+      "from": "liste-aufbau",
+      "at": {
+        "points": [
+          [
+            38000,
+            8000
+          ],
+          [
+            24000,
+            -1000
+          ]
+        ]
+      },
+      "fade": 1,
+      "facts": [
+        "helvetii-burn-their-homes"
+      ],
+      "vanish": {
+        "at": "liste-aufbau +10.71",
+        "seconds": 1.5
+      }
+    },
+    {
+      "id": "heimkehr-1-zieht-17",
+      "do": "march",
+      "group": "heimkehr-1",
+      "from": "liste-aufbau +0.61",
+      "to": "liste-aufbau +16.82",
+      "start": [
+        -7659,
+        2228
+      ],
+      "via": [
+        [
+          15302,
+          8913
+        ],
+        [
+          34340,
+          24555
+        ]
+      ],
+      "facts": [
+        "sent-home-to-rebuild"
+      ],
+      "vanish": {
+        "at": "liste-warum",
+        "seconds": 1.2
+      }
+    },
+    {
+      "id": "heimkehr-2-zieht-18",
+      "do": "march",
+      "group": "heimkehr-2",
+      "from": "liste-aufbau +1.07",
+      "to": "liste-aufbau +16.82",
+      "start": [
+        41831,
+        44614
+      ],
+      "via": [
+        [
+          60811,
+          48113
+        ],
+        [
+          83427,
+          61730
+        ]
+      ],
+      "facts": [
+        "sent-home-to-rebuild"
+      ],
+      "vanish": {
+        "at": "liste-warum",
+        "seconds": 1.2
+      }
+    },
+    {
+      "id": "germanen-1-zieht-22",
+      "do": "march",
+      "group": "germanen-1",
+      "from": "liste-aufbau +11.47",
+      "to": "liste-aufbau +19.12",
+      "start": [
+        82404,
+        133996
+      ],
+      "via": [
+        [
+          80404,
+          124996
+        ]
+      ],
+      "facts": [
+        "sent-home-to-rebuild"
+      ]
+    },
+    {
+      "id": "germanen-2-zieht-23",
+      "do": "march",
+      "group": "germanen-2",
+      "from": "liste-aufbau +11.47",
+      "to": "liste-aufbau +19.12",
+      "start": [
+        116003,
+        140132
+      ],
+      "via": [
+        [
+          114003,
+          131132
+        ]
+      ],
+      "facts": [
+        "sent-home-to-rebuild"
+      ]
+    },
+    {
+      "id": "germanen-3-zieht-24",
+      "do": "march",
+      "group": "germanen-3",
+      "from": "liste-aufbau +11.47",
+      "to": "liste-aufbau +19.12",
+      "start": [
+        149680,
+        140906
+      ],
+      "via": [
+        [
+          147680,
+          131906
+        ]
+      ],
+      "facts": [
+        "sent-home-to-rebuild"
+      ]
+    },
+    {
+      "id": "caesar-hoert-zu",
+      "do": "hold",
+      "group": "roemer",
+      "from": "liste-ariovist -0.75",
+      "at": [
+        -126076,
+        17997
+      ],
+      "fade": 1,
+      "facts": [
+        "gauls-warn-of-ariovistus"
+      ]
+    },
+    {
+      "id": "anfuehrer-1-zieht-26",
+      "do": "march",
+      "group": "anfuehrer-1",
+      "from": "liste-ariovist +0.3",
+      "to": "liste-ariovist +9.04",
+      "start": [
+        -204578,
+        70239
+      ],
+      "via": [
+        [
+          -156058,
+          40949
+        ]
+      ],
+      "facts": [
+        "gauls-warn-of-ariovistus"
+      ]
+    },
+    {
+      "id": "anfuehrer-2-zieht-27",
+      "do": "march",
+      "group": "anfuehrer-2",
+      "from": "liste-ariovist +0.75",
+      "to": "liste-ariovist +9.04",
+      "start": [
+        -177521,
+        -41891
+      ],
+      "via": [
+        [
+          -145848,
+          -9362
+        ]
+      ],
+      "facts": [
+        "gauls-warn-of-ariovistus"
+      ]
+    },
+    {
+      "id": "anfuehrer-3-zieht-28",
+      "do": "march",
+      "group": "anfuehrer-3",
+      "from": "liste-ariovist +1.2",
+      "to": "liste-ariovist +9.04",
+      "start": [
+        -90669,
+        84076
+      ],
+      "via": [
+        [
+          -110280,
+          45487
+        ]
+      ],
+      "facts": [
+        "gauls-warn-of-ariovistus"
+      ]
+    },
+    {
+      "id": "ariovist-steht-29",
+      "do": "hold",
+      "group": "ariovist",
+      "from": "liste-ariovist +7.23",
+      "at": [
+        41439,
+        100201
+      ],
+      "fade": 1,
+      "facts": [
+        "gauls-warn-of-ariovistus"
+      ]
+    },
+    {
+      "id": "alle-gallier-1-zieht-30",
+      "do": "march",
+      "group": "alle-gallier-1",
+      "from": "liste-ariovist +17.32",
+      "to": "liste-ariovist +25.6",
+      "start": [
+        -158519,
+        91076
+      ],
+      "via": [
+        [
+          -189068,
+          80851
+        ]
+      ],
+      "facts": [
+        "gauls-warn-of-ariovistus"
+      ]
+    },
+    {
+      "id": "alle-gallier-2-zieht-31",
+      "do": "march",
+      "group": "alle-gallier-2",
+      "from": "liste-ariovist +17.32",
+      "to": "liste-ariovist +25.6",
+      "start": [
+        -60217,
+        105924
+      ],
+      "via": [
+        [
+          -86727,
+          95137
+        ]
+      ],
+      "facts": [
+        "gauls-warn-of-ariovistus"
+      ]
+    },
+    {
+      "id": "alle-gallier-3-zieht-32",
+      "do": "march",
+      "group": "alle-gallier-3",
+      "from": "liste-ariovist +17.32",
+      "to": "liste-ariovist +25.6",
+      "start": [
+        -68514,
+        39302
+      ],
+      "via": [
+        [
+          -99149,
+          28612
+        ]
+      ],
+      "facts": [
+        "gauls-warn-of-ariovistus"
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "text": "Häduer",
+      "kind": "label",
+      "from": "grenze-dumnorix +0.74",
+      "to": "grenze-dumnorix.end",
+      "on": [
+        -158968,
+        74400
+      ],
+      "without_fact": "label"
+    },
+    {
+      "text": "Sequaner",
+      "kind": "label",
+      "from": "grenze-dumnorix +0.74",
+      "to": "grenze-dumnorix.end",
+      "on": [
+        -30183,
+        91238
+      ],
+      "without_fact": "label"
+    },
+    {
+      "text": "Helvetier",
+      "kind": "label",
+      "from": "grenze-dumnorix +0.74",
+      "to": "grenze-dumnorix.end",
+      "on": [
+        102771,
+        39793
+      ],
+      "without_fact": "label"
+    },
+    {
+      "text": "Verbranntes Land",
+      "kind": "label",
+      "from": "wende-einsatz +11.33",
+      "to": "wende-einsatz.end",
+      "on": [
+        102771,
+        39793
+      ],
+      "without_fact": "label"
+    },
+    {
+      "text": "130 000 Überlebende, nach Caesar",
+      "kind": "counter",
+      "from": "wagen-ueberlebende +0.49",
+      "to": "wagen-ueberlebende.end",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "survivors-march-through-the-night"
+      ]
+    },
+    {
+      "text": "Boier",
+      "kind": "label",
+      "from": "liste-fehlen +1.45",
+      "to": "liste-fehlen.end",
+      "on": [
+        -201242,
+        56770
+      ],
+      "without_fact": "label"
+    },
+    {
+      "text": "6000 fliehen",
+      "kind": "counter",
+      "from": "liste-fehlen +6.95",
+      "to": "liste-fehlen +15.93",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "six-thousand-flee-by-night"
+      ]
+    },
+    {
+      "text": "Germanen",
+      "kind": "label",
+      "from": "liste-aufbau +12.69",
+      "to": "liste-aufbau +19.88",
+      "on": [
+        115668,
+        156810
+      ],
+      "without_fact": "label"
+    }
+  ],
+  "signs": [
+    {
+      "id": "botschaft-sequaner",
+      "sign": "letter",
+      "from": "grenze-dumnorix +12.71",
+      "to": "grenze-dumnorix +19.95",
+      "words": "Lasst sie ziehen",
+      "way": [
+        [
+          -76268,
+          28277
+        ],
+        [
+          -53239,
+          44705
+        ],
+        [
+          -30337,
+          61220
+        ]
+      ],
+      "of": "aedui",
+      "facts": [
+        "dumnorix-opens-the-narrow-way"
+      ],
+      "assume": "How the word went is not told."
+    },
+    {
+      "id": "enger-weg",
+      "sign": "plan",
+      "from": "grenze-dumnorix +16.99",
+      "to": "grenze-dumnorix.end",
+      "words": "Der Weg am Jura ist frei",
+      "way": [
+        [
+          -19296,
+          -44433
+        ],
+        [
+          -34783,
+          -53258
+        ],
+        [
+          -50215,
+          -49816
+        ],
+        [
+          -73324,
+          -44025
+        ],
+        [
+          -100156,
+          -32527
+        ]
+      ],
+      "of": "helvetii",
+      "beside": "below",
+      "facts": [
+        "dumnorix-opens-the-narrow-way",
+        "two-ways-out"
+      ],
+      "assume": "Beyond the gorge the line is only a direction."
+    },
+    {
+      "id": "grund-gefahr",
+      "sign": "source",
+      "from": "liste-warum +3.78",
+      "to": "liste-warum +15.73",
+      "words": "Gefahr für die Provinz",
+      "source": "Caesar",
+      "screen": [
+        0.2,
+        0.4
+      ],
+      "facts": [
+        "caesars-reason-to-stop-them"
+      ],
+      "of": "rome"
+    },
+    {
+      "id": "grund-triumph",
+      "sign": "source",
+      "from": "liste-warum +8.34",
+      "to": "liste-warum +15.73",
+      "words": "Triumphe",
+      "source": "Sueton",
+      "screen": [
+        0.5,
+        0.4
+      ],
+      "facts": [
+        "suetonius-gaul-for-triumphs"
+      ],
+      "of": "rome"
+    },
+    {
+      "id": "grund-von-selbst",
+      "sign": "source",
+      "from": "liste-warum +11.01",
+      "to": "liste-warum +15.73",
+      "words": "Er kam von selbst",
+      "source": "Cassius Dio",
+      "screen": [
+        0.8,
+        0.4
+      ],
+      "facts": [
+        "dio-gaul-was-quiet"
+      ],
+      "of": "rome"
+    },
+    {
+      "id": "ein-drittel",
+      "sign": "word",
+      "from": "liste-ariovist +10.54",
+      "to": "liste-ariovist +16.57",
+      "words": "Ein Drittel des Landes",
+      "on": [
+        7549,
+        88942
+      ],
+      "beside": "below",
+      "of": "germans",
+      "facts": [
+        "gauls-warn-of-ariovistus"
+      ]
+    },
+    {
+      "id": "freund-roms",
+      "sign": "intro",
+      "from": "liste-freund +0.72",
+      "to": "liste-freund.end",
+      "words": "Ariovist",
+      "on": {
+        "group": "ariovist"
+      },
+      "lines": [
+        {
+          "words": "Freund Roms",
+          "facts": [
+            "ariovistus-friend-under-caesar"
+          ]
+        },
+        {
+          "words": "ernannt, als Caesar Konsul war",
+          "facts": [
+            "ariovistus-friend-under-caesar"
+          ]
+        }
+      ],
+      "facts": [
+        "ariovistus-friend-under-caesar"
+      ]
+    }
+  ],
+  "falls": [],
+  "flashes": [],
+  "arrows": [],
+  "moods": [],
+  "on_screen": [
+    {
+      "from": "grenze-dumnorix",
+      "to": "grenze-legionen",
+      "why": "View 4 of the storyboard: Aedui, Sequani and Helvetii in one picture."
+    },
+    {
+      "from": "wende-einsatz",
+      "to": "wende-jaeger",
+      "why": "View 10: the whole way back that the Helvetii have."
+    },
+    {
+      "from": "wagen-ueberlebende",
+      "to": "liste-ergeben",
+      "why": "View 13: the survivors go north."
+    },
+    {
+      "from": "liste-namen",
+      "to": "liste-freund.end +2.7",
+      "why": "View 15: one picture from the lists to Ariovistus."
+    }
+  ],
+  "realms": [
+    {
+      "at": "grenze-dumnorix",
+      "after": "helvetii-burn-their-towns"
+    }
+  ],
+  "leaves": [
+    {
+      "id": "aufgebrochen",
+      "page": "numbers",
+      "from": "liste-namen +4.77",
+      "to": "liste-namen +18.83",
+      "words": "Wie viele brachen auf?",
+      "note": "Menschen",
+      "lines": [
+        {
+          "words": "nach Caesar",
+          "number": 368000,
+          "facts": [
+            "caesar-368000-on-the-lists"
+          ]
+        },
+        {
+          "words": "nach Plutarch",
+          "number": 300000,
+          "facts": [
+            "plutarch-300000-helvetii"
+          ]
+        },
+        {
+          "words": "nach Appian",
+          "number": 200000,
+          "facts": [
+            "appian-200000-helvetii"
+          ]
+        },
+        {
+          "words": "kehren heim",
+          "number": 110000,
+          "facts": [
+            "caesar-110000-went-home"
+          ]
+        }
+      ],
+      "of": "helvetii"
+    },
+    {
+      "id": "volk-oder-soeldner",
+      "page": "tellings",
+      "from": "liste-namen +19.21",
+      "to": "liste-namen.end",
+      "words": "Ein ganzes Volk?",
+      "of": "helvetii",
+      "lines": [
+        {
+          "words": "Eine sehr große Schar von Söldnern",
+          "source": "Walser",
+          "facts": [
+            "landmark-walser-mercenaries-not-a-people"
+          ],
+          "note": "umstritten"
+        },
+        {
+          "words": "Auf den Listen stehen auch Kinder, Alte und Frauen",
+          "source": "Caesar",
+          "facts": [
+            "caesar-368000-on-the-lists"
+          ],
+          "note": "seine eigene Angabe"
+        }
+      ]
+    },
+    {
+      "id": "pollio",
+      "page": "source",
+      "from": "liste-warum +16.68",
+      "to": "liste-warum.end",
+      "words": "Caesar nahm es in seinen Büchern mit der Wahrheit nicht genau genug",
+      "source": "Asinius Pollio, bei Sueton",
+      "facts": [
+        "pollio-doubts-caesars-book"
+      ],
+      "of": "rome"
+    }
+  ],
+  "pages": [
+    {
+      "id": "angst-vor-den-germanen",
+      "from": "liste-aufbau +10.4",
+      "to": "liste-aufbau.end",
+      "on": [
+        [
+          75085,
+          120552
+        ],
+        [
+          150169,
+          122006
+        ]
+      ],
+      "km": 34,
+      "groups": [
+        "germanen-1",
+        "germanen-2",
+        "germanen-3"
+      ],
+      "opens": 1.5,
+      "closes": 1.2,
+      "why": "Caesar's fear that the Germans cross the Rhine and become neighbours of the province. It did not happen.",
+      "facts": [
+        "sent-home-to-rebuild"
+      ]
+    },
+    {
+      "id": "angst-der-gallier",
+      "from": "liste-ariovist +16.57",
+      "to": "liste-ariovist.end",
+      "on": [
+        [
+          -49159,
+          78024
+        ],
+        [
+          -105880,
+          78770
+        ],
+        [
+          -204000,
+          86914
+        ]
+      ],
+      "km": 48,
+      "groups": [
+        "alle-gallier-1",
+        "alle-gallier-2",
+        "alle-gallier-3"
+      ],
+      "opens": 2,
+      "closes": 1.2,
+      "why": "What the leaders of Gaul warn of: that all Gauls must leave their homes. It has not happened.",
+      "facts": [
+        "gauls-warn-of-ariovistus"
+      ]
+    }
+  ]
+}
