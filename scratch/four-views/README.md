@@ -97,7 +97,7 @@ He stands there small from the beginning. A key `{ "at": …, "show": "large", "
 
 **The island** (`river-04-island.mp4`). At 50 km neither rafts nor swimmers can be recognised: the river is six units wide there. So the camera goes to 16 km for six seconds, one calm move in and one out. That is a trial Studio_Lead agreed to; Chris has not judged it.
 
-**The flight** (`river-10-flight.mp4`). They push Hanno's units apart in the middle and pour through the gap, down towards their villages, for about 14 seconds.
+**The flight** (`river-10-flight.mp4`). They push Hanno's units apart in the middle and pour through the gap, down towards their villages, for about 14 seconds. Livy 21.28 says that they forced a way through where it seemed most open and scattered to their villages (the fact `gauls-caught-from-behind` holds the second half). **That this place is the middle of Hanno's men, and that they run in one stream to the south, is a guess of the studio;** Livy's "scattered" speaks for several ways.
 
 **What is weak.** After the fight the units stand crooked for about three seconds before they are in line. Between his way up the river and the island, and again until the fifth night, Hanno fades out and in.
 

@@ -83,7 +83,8 @@ const again = (of: string): Pair => local(ahead(home[of]!.mid, home[of]!.looks, 
 /** The landed ones go a little inland first and turn there: turning at the edge would swing their rear ranks through the water. */
 const close = (id: string, of: string, i: number) => ({ at: `uebergang-flucht +${((id[0] === "v" ? 6 : 8.5) + 0.1 * i).toFixed(1)}`, units: [id], do: "march", to: [...(id[0] === "v" ? [local(ahead(home[of]!.mid, home[of]!.looks, -330))] : []), again(of)], facing: r(home[of]!.looks) - 129, bends: "each" });
 const battle = {
-  ...sketch.battles[0], from: "uebergang-boote +0.5", until: "uebergang-lager +0.3", facts: ["gauls-caught-from-behind", "shouting-on-both-banks"], assume: why,
+  ...sketch.battles[0], from: "uebergang-boote +0.5", until: "uebergang-lager +0.3", facts: ["gauls-caught-from-behind", "shouting-on-both-banks"],
+  assume: `${why} That the Volcae break out through the middle of Hanno's men and run south in one stream is a guess too; Livy 21.28 only says they forced a way where it seemed open and scattered to their villages.`,
   units: [...front, ...bodies, ...hannos, ...landed],
   steps: [
     { at: "uebergang-boote +1", units: ["h1", "h2", "h3"], do: "march", to: [local(NEAR[1]!)], facing: 127 },
