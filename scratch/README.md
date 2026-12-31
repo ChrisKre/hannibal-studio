@@ -10,6 +10,7 @@ Throw-away code of workshops: measurements and prototypes, kept only so that the
 - `data-clips/`: twelve ways to show data on a map, for the new series of map explainers ([what is open](../docs/features/data-animations/proposal.md)).
 - `map-styles/`: six looks for the data series, on the census of 2022 ([what they showed](../docs/design/map-styles.md)).
 - `film-style/`: five looks for the place names film, in 3D, as a poster and as dots ([what they showed](../docs/design/film-style.md)).
+- `four-views/`: how troops could look from the far map down to the battle, for the reference piece ([what it showed](four-views/README.md)).
 - `lab/`: prototypes of the innovation lab ([ideas](../docs/lab/ideas.md)).
 
 The measurements of the editor workshop (`editor-perf/`) were removed on 26 December 2026; they are in git at `fefc4a6`.

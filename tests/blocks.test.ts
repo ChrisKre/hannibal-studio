@@ -124,6 +124,15 @@ test("Block plan: a unit that turns back wheels, it never spins (#506)", () => {
   assert.ok(motion(s, 0, 12).turn < 5, String(motion(s, 0, 12).turn));
 });
 
+test("Block plan: a unit that has marched and then stands for minutes goes on looking the way it went (#977)", () => {
+  // It goes west, away from the river near it, and halts for two minutes and more.
+  const f = file([group("a", "counter.foot", "carthage", [{ at: "eins", points: [[600, 0]], alpha: 1 }, { at: "eins +1", seconds: 8, points: [[0, 0]], ease: "linear" }])]);
+  const s = resolve({ ...f, timing: { ...f.timing, tail: 170 } }, script, null);
+  const west = (t: number) => Math.cos(planAt(s, plain, t).blocks[0]!.h);
+  assert.ok(s.seconds > 180);
+  for (let t = 12; t < s.seconds; t += 4) assert.ok(west(t) < -0.99, `at ${t} s it looks ${west(t)}`);
+});
+
 test("Block plan: a column forms without one block passing through another (#508)", () => {
   const s = scene(group("h", "counter.column", "carthage", [{ at: "eins", points: [[-9000, 0]], alpha: 1 }, { at: "eins +1", seconds: 14, points: [[-7600, 0]] }]));
   let least = Infinity;

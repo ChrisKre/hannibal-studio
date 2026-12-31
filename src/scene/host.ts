@@ -30,6 +30,8 @@ export interface Leader {
   person: string;
   /** How large he stands there: large while the story is about him (from the start, unless said), small beside others, or not at all. */
   keys?: LeaderKey[];
+  /** On trial (troop-views.ts): where his banner is planted on close ground; without it, behind his unit. */
+  place?: Pos;
   /** False: his men's number does not stand under his name. */
   number?: boolean;
 }
@@ -49,10 +51,10 @@ const R = (i: number, j: number) => {
 };
 
 /** Refuses an army whose order or leader cannot be read. */
-export function checkHosts(groups: readonly Group[], beats: BeatTime[]): void {
+export function checkHosts(groups: readonly Group[], beats: BeatTime[], trial = false): void {
   const led = new Map<string, string>();
   for (const x of groups) {
-    for (const what of ["orders", "leader"] as const) if (x[what] && !x.men) throw new Error(`group ${x.id}: "${what}" is for an army that says its "men"`);
+    for (const what of ["orders", "leader"] as const) if (x[what] && !x.men && !(trial && what === "leader")) throw new Error(`group ${x.id}: "${what}" is for an army that says its "men"`);
     let last = -Infinity;
     for (const k of x.orders ?? []) {
       const t = timeOf(k.at, beats);
