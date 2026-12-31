@@ -1,6 +1,6 @@
 # How blocks could move
 
-A trial for the owner's workshop of 30 December 2026. Throw-away code: no command of the studio uses it, no scene shows it, and the fights are invented. **Nothing here is decided.**
+A trial for the owner's workshop of 30 December 2026. Throw-away code: no command of the studio uses it, no scene shows it, and the fights are invented. The owner said yes to the movement ([decision](../../../docs/decisions/2026-12-30-blocks-have-weight.md)); it lives in `src/scene/block-moves.ts` now.
 
 | File | Does |
 |---|---|
@@ -8,6 +8,7 @@ A trial for the owner's workshop of 30 December 2026. Throw-away code: no comman
 | `orders.ts` | The invented orders: the test fight, a march, six kinds of troops, an encirclement; `large` turns 25 blocks a unit into nine |
 | `today.ts` | The test fight and the march through `src/scene/battle.ts`, for comparison |
 | `bake.ts`, `measure.py` | Works the trials out into files, with overlaps counted; measures them in pixels of a film 4 km wide |
+| `studio.ts` | Invented scenes for the studio's own film command: what became of the trial ([blocks with weight](../../../docs/features/encounters/formats.md#blocks-with-weight)) |
 | `page.js`, `film.mjs` | Draws them with the kit, films them |
 
 ```

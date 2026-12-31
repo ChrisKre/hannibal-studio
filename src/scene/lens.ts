@@ -96,9 +96,10 @@ export function lensOf(s: Scene, t: number): LensItem[] {
   for (const { kit, list, i, x, told } of kitEntries(s)) {
     if (!kit.now(x, t, told, i)) continue;
     const why = x.assume ?? x.why;
+    const facts: string[] = [...new Set<string>([...(x.facts ?? []), ...(x.lines ?? []).flatMap((l: { facts?: string[] }) => l.facts ?? [])])];
     const groups = kit.groups?.(x) ?? [];
     const ground = [...m.marks.filter((k) => groups.includes(k.group)).map((k) => [k.x, k.y] as Pair), ...kit.places(x).map(told.place)];
-    out.push({ id: `${list}/${i}`, what: kit.title?.(x, (id) => id) ?? kit.name, sure: sureOf(x.facts, kit.without_facts), facts: x.facts ?? [], ...(why ? { why } : {}), ...(ground.length ? { shape: { ground, ...(kit.line ? { line: true } : {}) } } : {}) });
+    out.push({ id: `${list}/${i}`, what: kit.title?.(x, (id) => id) ?? kit.name, sure: sureOf(facts, kit.without_facts), facts, ...(why ? { why } : {}), ...(ground.length ? { shape: { ground, ...(kit.line ? { line: true } : {}) } } : {}) });
   }
 
   f.battles.forEach((x, i) => {
