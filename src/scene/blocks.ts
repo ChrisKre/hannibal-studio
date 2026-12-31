@@ -17,9 +17,10 @@ import { groupKit } from "../kits/index.ts";
 import { haltClears } from "../kits/halt/plan.ts";
 import { manning, raisedOn, rampartPlaces } from "../kits/rampart/ground.ts";
 import { courseOf, type RampartNow } from "../kits/rampart/index.ts";
-import type { Camps, Soldier } from "../kits/kit.ts";
+import type { Camps, Puff, Soldier } from "../kits/kit.ts";
 import { clearOf, type Trod, trailGround } from "../kits/trail/index.ts";
 import { onGroup, type SignNow } from "../kits/signs/index.ts";
+import { foamOf } from "../kits/wake/foam.ts";
 import { type Dash, wakeOf } from "../kits/wake/index.ts";
 import { type Air, airOf, type WeatherNow } from "../kits/weather/index.ts";
 import { CLOSE, type Footing, MAP_CELL, TILT } from "./block-ground.ts";
@@ -141,6 +142,8 @@ export interface Flat {
   ropes: { from: [number, number, number]; to: [number, number, number]; alpha: number }[];
   /** The dashed wake behind the ships of a campaign map. */
   dashes: Dash[];
+  /** White water round boats under way, on trial; it lies on the water, under the boats. */
+  foam?: Puff[];
 }
 export interface Plan {
   t: number;
@@ -1013,7 +1016,10 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
         acts("crew", i, id);
       });
       if (!big || trial) canoes.push({ x: bx, y: by, z, h, s, alpha: a });
-      flat.wakes.push({ x: bx, y: by, z, h, s, raft: false, id, alpha: a });
+      if (trial) {
+        const back = (T: number): Pair => (T >= t ? [n.x, n.y] : was(track, T, [n.x, n.y], t));
+        (flat.foam ??= []).push(...foamOf({ x: bx, y: by, h, s, id, alpha: a * (1 - rest) }, t, back, (T) => gone(track, T, back(T)), (x, y) => smooth(-on.shore(x, y) / (0.12 * s)), z, H));
+      } else flat.wakes.push({ x: bx, y: by, z, h, s, raft: false, id, alpha: a });
     } else if (n.element === "raft") {
       const s = CLOSE.raft * u0 * (trial ? (n.size ?? 1) : 1);
       props.push({ kind: "raft", x: n.x, y: n.y, z: z + 0.005 * s * bob, h, s, roll: 0.02 * bob, ...there });
